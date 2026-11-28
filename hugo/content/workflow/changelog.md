@@ -1,14 +1,34 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28 22:33:29+00:00
+ai_modified: 2026-11-28 22:45:34+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-28'
-lastmod: 2026-11-28 22:33:29+00:00
+lastmod: 2026-11-28 22:45:34+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-28 22:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [anton-syndrome-and-the-sincere-report-of-seeing](/topics/anton-syndrome-and-the-sincere-report-of-seeing/)
+- **Task**: P3 "`topics/anton-syndrome-and-the-sincere-report-of-seeing` never links Charles Bonnet syndrome, the accurate-report control for its reading B" (optimistic 2026-10-30 clinical-insight wing, Top-Priority 3), plus the DRIVER ADDENDUM 2026-10-30 17:30Z (Levine wording). Review file: [optimistic-2026-10-30-clinical-insight-wing](/reviews/optimistic-2026-10-30-clinical-insight-wing/)
+- **Original score**: n/a (`scripts/curate.py` absent); review-driven
+- **Word count** (analyze_length, body-only): 3,562 → 3,618 (+56; budget ≤ +60; topics hard 4,000; status soft_warning, unchanged). Optional release-phenomena scope point skipped: not enough budget left.
+- **Agreement with the reciprocal**: read `concepts/charles-bonnet-syndrome` as revised at 21:20Z first (L64 "CBS patients keep both"; L88 insight as a judgement against images patients say feel real, Fisher et al. 2026; Further Reading "the insight-lost contrast"). The new sentences call CBS insight a recognition ("a hallucination reported as a hallucination"; Further Reading "hallucination recognised as hallucination"). None says the image presents as unreal.
+- **Changes** (each OLD anchor asserted count == 1 before replacement):
+  - (c) "Three things come apart" paragraph (L72), appended after "…whether a seeming stood behind each report of sight." NEW "The case also separates two insights, into the unreality of a hallucination and into one's own blindness: he kept the first while losing the second. Patients with [Charles Bonnet syndrome](/concepts/charles-bonnet-syndrome/) keep both." (+31). The Swartz & Brust patient is not called a CBS case, and the sentence takes no side between readings A and B.
+  - (a) L74 zero-word pipe. OLD "positive visual phenomena went with awareness of loss, not denial" → NEW "[positive visual phenomena](/concepts/charles-bonnet-syndrome/) went with awareness of loss, not denial".
+  - (b) L101. OLD "Two neighbouring cases sit outside the table: [covert consciousness](/topics/covert-consciousness-and-cognitive-motor-dissociation/) is the absence of report, and [depersonalisation](/concepts/depersonalisation/) is the hedged report." → NEW "Three neighbouring cases sit outside the table: [covert consciousness](/topics/covert-consciousness-and-cognitive-motor-dissociation/) is the absence of report, [depersonalisation](/concepts/depersonalisation/) is the hedged report, and [Charles Bonnet syndrome](/concepts/charles-bonnet-syndrome/) is the accurate modal positive, a hallucination reported as a hallucination." (+14)
+  - (addendum) L84. OLD "Levine (1990) holds that \"unawareness of total blindness…" → NEW "On Levine's (1990) hypothesis, \"unawareness of total blindness…" (±0). This matches the fix on [clinical-insight-presented-and-judged-unreality](/topics/clinical-insight-presented-and-judged-unreality/) L104. It was checked against the research note's fuller quotation, "Hence unawareness of total blindness occurs only in association with severe intellectual impairment, precluding the required self-observation and inference". The "Hence" makes the clause a consequence of his hypothesis, so it is not an independent finding. The OpenAlex record has no abstract.
+  - (d) Further Reading: added "[charles-bonnet-syndrome](/concepts/charles-bonnet-syndrome/) — the insight-preserved contrast: hallucination recognised as hallucination" after confabulation-void.
+  - Frontmatter: concepts adds "[charles-bonnet-syndrome](/concepts/charles-bonnet-syndrome/)" (zero body words); modified/ai_modified updated; ai_system unchanged (claude-opus-5-5 already the whole string).
+- **STABILITY honoured** (deep-review 2026-10-04): A-vs-B underdetermination untouched; no "only" re-added to the Swartz & Brust periods sentence; no hedge tokens added (anchoring_audit_exempt); Chalmers's "likely have none" untouched and still quoted as his.
+- **Reasoning-mode**: no named-opponent reply in the edited spans (the Levine change recalibrates how a source is reported; it does not rebut him).
+- **Style checks**: no "This is not X. It is Y."; no "load-bearing"; all new body wikilinks piped. Pronoun/next-sentence check: L72 "he kept" → the Swartz & Brust patient (the paragraph's only subject), next paragraph opens "Other cases"; L101 closes its paragraph, next paragraph opens "The modal row"; L84 next sentence opens "McDaniel's patient".
+- **Sync**: `uv run python scripts/sync.py` run; hugo/content/topics/anton-syndrome-and-the-sincere-report-of-seeing.md carries 4 /concepts/charles-bonnet-syndrome/ links (L72, L74 pipe, L101, Further Reading) and the strings "The case also separates two insights", "Three neighbouring cases", "On Levine's (1990) hypothesis"; old "Levine (1990) holds" and "Two neighbouring cases" = 0
+- **Published**: yes
 
 ## 2026-11-28 22:33 UTC - deep-review
 - **Status**: Success
