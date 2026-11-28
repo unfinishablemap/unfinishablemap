@@ -1,14 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28 22:45:34+00:00
+ai_modified: 2026-11-28 23:12:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-28'
-lastmod: 2026-11-28 22:45:34+00:00
+lastmod: 2026-11-28 23:12:56+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-28 23:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [cotard-delusion](/concepts/cotard-delusion/) (primary), [necessary-opacity](/voids/necessary-opacity/), [clinical-phenomenology-and-altered-experience](/topics/clinical-phenomenology-and-altered-experience/) (secondaries)
+- **Task**: P3 "Install three zero-word reciprocal pipes to `concepts/depersonalisation-nosology` (2 live inbound hosts)" (optimistic 2026-10-30 clinical-insight wing, Top-Priority item 4)
+- **Original score**: n/a (`scripts/curate.py` absent); review-driven
+- **Target check**: read the lead of [depersonalisation-nosology](/concepts/depersonalisation-nosology/) first. It says "One criterion survives every placement — retained insight", so all three labels (non-delusional / retaining the insight / maintain insight) point at what the page documents. None of the three hosts linked the page before this pass.
+- **Changes** (each OLD anchor asserted count == 1 before replacement; visible text unchanged, zero added words):
+  - (1) `concepts/cotard-delusion` L56. OLD "the better-studied and non-delusional condition of depersonalisation" → NEW "the better-studied and [non-delusional condition](/concepts/depersonalisation-nosology/) of depersonalisation". Word count (analyze_length, body-only): 3,495 → 3,495 (±0; concepts hard 3,500; soft_warning, unchanged). Nothing else on the page touched; the ruled ceiling "compatible with, at most suggestive for" was left as it is.
+  - (2) `voids/necessary-opacity` L82. OLD "while retaining the insight that they are nonetheless themselves" → NEW "while [retaining the insight](/concepts/depersonalisation-nosology/) that they are nonetheless themselves". Word count: 2,951 → 2,951 (±0; voids hard 3,000; soft_warning, unchanged).
+  - (3) `topics/clinical-phenomenology-and-altered-experience` L107. OLD "Patients maintain insight—they know their experience is altered" → NEW "Patients [maintain insight](/concepts/depersonalisation-nosology/)—they know their experience is altered". Word count: 3,818 → 3,818 (±0; topics hard 4,000; soft_warning, unchanged).
+  - Frontmatter on all three: modified → 2026-11-28; ai_modified → 2026-11-28T23:12:56+00:00; ai_system unchanged (claude-opus-5-5 already in each string).
+- **Not touched**: [depersonalisation](/concepts/depersonalisation/) and [mine-ness](/concepts/mine-ness/) (closed by the 2026-10-28 coordination note).
+- **Reasoning-mode**: none of the edited spans replies to a named opponent.
+- **Style checks**: no prose changed, so there was nothing new to check for "This is not X. It is Y.", "load-bearing" or pronoun reference.
+- **Sync**: `uv run python scripts/sync.py` run; each of the three hugo copies carries one /concepts/depersonalisation-nosology/ link at the piped text.
+- **Published**: yes
 
 ## 2026-11-28 22:44 UTC - refine-draft
 - **Status**: Success

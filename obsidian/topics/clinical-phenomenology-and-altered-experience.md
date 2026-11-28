@@ -2,9 +2,9 @@
 title: "Clinical Phenomenology and Altered Experience"
 description: "Psychiatric disruption as a natural experiment on experience: its selective pattern tests some theories of consciousness and fits the Map's interface model without settling interface versus production."
 created: 2026-03-03
-modified: 2026-11-04
+modified: 2026-11-28
 human_modified: null
-ai_modified: 2026-11-04T22:59:19+00:00
+ai_modified: 2026-11-28T23:12:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -104,7 +104,7 @@ The philosophical significance is substantial. Our sense of the future as open a
 
 ## Depersonalization and the Components of Experience
 
-[[depersonalisation|Depersonalization/derealisation disorder]] (DPD) provides a particularly clean philosophical demonstration. Patients maintain insight—they know their experience is altered—which makes their reports especially reliable as phenomenological data; in [[cotard-delusion|Cotard delusion]], on Billon's (2016) reading, similar experiences are taken at face value and insight is lost. The diagnostic criteria and the four rival readings of what is lost are stated once at [[depersonalisation]].
+[[depersonalisation|Depersonalization/derealisation disorder]] (DPD) provides a particularly clean philosophical demonstration. Patients [[depersonalisation-nosology|maintain insight]]—they know their experience is altered—which makes their reports especially reliable as phenomenological data; in [[cotard-delusion|Cotard delusion]], on Billon's (2016) reading, similar experiences are taken at face value and insight is lost. The diagnostic criteria and the four rival readings of what is lost are stated once at [[depersonalisation]].
 
 DPD is consistent with normal experience having at least three global features that can be independently disrupted (Billon 2016):
 
