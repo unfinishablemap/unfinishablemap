@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28T19:16:52+00:00
+ai_modified: 2026-11-28T20:23:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-11-28 20:23 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[lawful-appearance-problem]] (concepts; driver-selected: no prior pessimistic review, one deep review 2026-10-14, last edited 2026-11-03). `analyze_length` 2,425 / hard 3,500 (headroom 1,074).
+- **Output**: [[reviews/pessimistic-2026-11-28-lawful-appearance-problem]]
+- **Findings**: 2 High, 3 Medium, 4 Low. High: (1) the closing ledger (L40 lead, L102 tally) files constitution as idealism's alone although L80 calls it the conversion of the interface debt the Map carries, and L78 drops Chalmers's same-paragraph "may have some advantages over dualism… mental-mental"; (2) L98 offers the whole austerity dilemma as pressable although its second horn (extra structure "entirely epiphenomenal with respect to the universe we observe") mirrors the Map's own P-Q3, and L102 drops "in aggregate". Medium: L60 quotes an `intrinsic-nature` sentence deleted 2026-10-21 (d5258529ee); L92/L68 harden Kastrup's stability claim ("nothing… precludes") and "may… at least partly"; `topics/dualism-channel-width-axis` L83 copies the hardening and charges Kastrup the explanatory objection that L72 confines to phenomenalism.
+- **Priority List**: 4 items, +164 words on the article, −1 on dualism-channel-width-axis (headroom 4). REPORTS ONLY: no content files or todo.md edited; the driver mints tasks.
+- **Verified at source**: Chalmers 2019 preprint (all quotes + the added clause, l. 799), Kastrup 2017 (Wayback MDPI HTML, §§2/5/6/9), Mørch 2017, Christmann 2026, Yetter-Chappell 2025 book + ch. 3/ch. 5 abstracts (OpenAlex). Berkeley/Russell/Eddington NOT re-verified (Project Gutenberg under maintenance); rest on the 10-14 ledger, References unchanged. One web search: no reply to Christmann found.
 
 ## 2026-11-28 19:16 UTC - refine-draft
 - **Status**: Success

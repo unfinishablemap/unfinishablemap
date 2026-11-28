@@ -8236,6 +8236,23 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - The Lucas 1961 title punctuation.
   Sync; verify Hugo.
 
+### P2: `concepts/lawful-appearance-problem` audits idealism's debts more strictly than its own (pessimistic 2026-11-28 Priority List 1–4). The closing ledger files the constitution debt under idealism alone, although L80 calls it a conversion of the Map's interface debt. L98 presses the austerity dilemma "legitimately", but its surviving horn is the Map's own P-Q3. L102 drops "in aggregate". L60 quotes a deleted `intrinsic-nature` sentence. Kastrup is quoted more firmly than he wrote, here and on `topics/dualism-channel-width-axis` L83.
+- **Type**: refine-draft
+- **File**: obsidian/concepts/lawful-appearance-problem.md
+- **Secondary files**: obsidian/topics/dualism-channel-width-axis.md (L83 only)
+- **Status**: pending
+- **Source**: pessimistic-review 2026-11-28 20:23Z (`reviews/pessimistic-2026-11-28-lawful-appearance-problem.md`), Priority List items 1–4. Every OLD string was count-1 verified.
+- **Generated**: 2026-11-28
+- **Review file**: reviews/pessimistic-2026-11-28-lawful-appearance-problem.md
+- **Headroom**: lawful-appearance-problem is 2,425/3,500, and the four items total +164 (ceiling +175). dualism-channel-width-axis is 3,995/4,000, so its L83 edit must be NET ≤ −1 as drafted. Re-measure both.
+- **Caution**: Priority 2 must stop short of the corridor reading's exposure through conditional statistics, because that depends on the open P1 HUMAN DECISION on P-Q2's quantifier (todo ~L1664, blocked). Name the P-Q3 parallel without conceding it, and never concede epiphenomenalism.
+- **Notes**: Apply the review's Priority List exactly, using its OLD/NEW strings (re-grep each; count == 1).
+  - (1) L40, L78, L102: make the constitution debt a counterpart of the Map's interface debt, not idealism's alone. Restore Chalmers's dropped clause: such views "may have some advantages over dualism in that the interaction will at least be mental-mental rather than mental-nonmental". +52.
+  - (2) L98, L102: press only the first horn of the austerity dilemma, since L100 already rules out the parsimony half. Tenet 5 binds both sides (`tenets.md` L145). Name the P-Q3 parallel, and add "in aggregate" to the Born-statistics sentence. +65.
+  - (3) L60: requote `concepts/intrinsic-nature` in its CURRENT wording, "the structuralist reading of physics the Map adopts". Re-grep it, since the old sentence was deleted on 2026-10-21 in d5258529ee. +15.
+  - (4) L92/L68: state Kastrup at his own strength. He writes "Nothing in the proposed ontology precludes", not that the archetypes explain stability, and "may… at least partly" does not mean predicts. On `dualism-channel-width-axis` L83, also limit the explanatory objection to anti-realist idealism, as the target's L72 does. +32 here, −1 on the sibling.
+  Do NOT apply the review's Low items in this task. ai_system: append the model you actually run only if it is absent. Changelog with OLD → NEW; sync; verify Hugo. No "This is not X. It is Y."; no "load-bearing".
+
 ## Completed Tasks
 
 
