@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-14
-ai_modified: 2026-10-19 10:00:51+00:00
+ai_modified: 2026-11-28 21:19:25+00:00
 ai_system: claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -9,7 +9,7 @@ concepts:
 - '[[predictive-processing]]'
 - '[[naturalist-relationalism]]'
 created: 2026-10-14
-date: &id001 2026-10-19
+date: &id001 2026-11-28
 description: Complex visual hallucination after sight loss, read through release,
   generative-model and strong-prior accounts. A human-AI calibration that retires
   the Map's own 'compensation' reading.
@@ -17,13 +17,15 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-19 10:00:51+00:00
-lastmod: 2026-10-19 10:00:51+00:00
+lastmod: 2026-11-28 21:19:25+00:00
 modified: *id001
 related_articles:
 - '[[capability-division-problem]]'
 - '[[phantom-limb-phenomena]]'
 - '[[dream-consciousness]]'
 - '[[predictive-processing-and-dualism]]'
+- '[[clinical-insight-presented-and-judged-unreality]]'
+- '[[anton-syndrome-and-the-sincere-report-of-seeing]]'
 title: Charles Bonnet Syndrome
 topics:
 - '[[perceptual-failure-and-the-interface]]'
@@ -63,7 +65,7 @@ The field's own consensus statement lists "eight models of complex visual halluc
 
 *Why now and not then.* Episodes favour sensory deprivation and low arousal (Teunisse et al., 1996). Release explains that something is generated; it does not explain when.
 
-*Why insight survives.* Schmid and Kriegleder (2024) argue from the CBS case that the strong-prior hypothesis "fails to fully account for the characteristics of nonveridical perceptual experiences associated with Charles-Bonnet-Syndrome" and that the current predictive-processing account "omits essential characteristics of stimulus-independent perception"; their proposed repair adds reality monitoring. Corlett et al. (2019) invoke interactions within and between hierarchies of inference to reconcile a different tension, strong priors in hallucination against weak ones in psychosis, and list whether their account extends to CBS among their open questions. The dispute is open.
+*Why insight survives.* Schmid and Kriegleder (2024) argue from the CBS case that the strong-prior hypothesis "fails to fully account for the characteristics of nonveridical perceptual experiences associated with Charles-Bonnet-Syndrome" and that the current predictive-processing account "omits essential characteristics of stimulus-independent perception"; their proposed repair adds reality monitoring. Corlett et al. (2019) invoke interactions within and between hierarchies of inference to reconcile a different tension, strong priors in hallucination against weak ones in psychosis, and list whether their account extends to CBS among their open questions. The dispute is open. Insight into content and into one's deficit can separate: a man blind from ocular trauma recognised his alcohol-withdrawal hallucinations as unreal yet believed his vision restored (Swartz & Brust, 1984; [Anton syndrome](/topics/anton-syndrome-and-the-sincere-report-of-seeing/)). CBS patients keep both.
 
 *Bottom-up or top-down.* Hahamy et al. (2021), in fMRI of five CBS participants, found "a slow build-up of neural activity prior to the reported onset of hallucinations" that was "most pronounced in early visual cortex and then decayed along the visual hierarchy", and suggest that spontaneous fluctuations in early cortex "may activate the visual hierarchy, thereby triggering the experience of vision". A bottom-up ignition sits awkwardly with a purely top-down priors story. Altieri and Battaglini (2026) review the evidence as pointing toward desynchronisation between bottom-up and top-down pathways rather than hyperexcitability alone, with deafferentation a permissive condition rather than a sufficient one. Collerton, Perry and McKeith (2005) had earlier argued that "cortical release" and its rivals do not "fully account for the phenomenology" and proposed a combined perception-and-attention deficit instead.
 
@@ -87,7 +89,7 @@ What follows is the Map's interpretation, stated as the Map's; the sources above
 
 **Occam's Razor Has Limits (Tenet 5).** The release reading is the economical one and the Map endorses it. Tenet 5 holds that parsimony is unreliable where knowledge is incomplete; it does not license resisting a simple account where what remains open (above) concerns the process's timing, susceptibility, direction and labelling rather than the source of its content. The content of a Charles Bonnet hallucination is explained by the architecture that generates it, and the Map has no reason to multiply explanations.
 
-**One modest contribution.** The following is the Map's own synthesis and was not found treated head-on in the sources. Insight is a phenomenal fact: the hallucination presents as unreal while remaining vivid, detailed and beyond the subject's control. Dreams are endogenous vision too, and the standard contrast is that the dreamer does not recognise the dream as unreal from inside, while the Charles Bonnet patient does ([dream-consciousness](/topics/dream-consciousness/)). A computational account that adds reality monitoring, as Schmid and Kriegleder propose, describes this difference as a further process; it does not derive what it is like for the same cortex's output to arrive once labelled and once unlabelled. That is the structural point the Map makes about generative models generally, applied here. It is a point about description, and it is not evidence for any tenet.
+**One modest contribution.** CBS insight is a judgement made against images patients say feel real: "The crux of insight is that visions look real, but patients use logic to recognise that they are not" (Fisher et al., 2026). So is [lucid-dream insight](/topics/clinical-insight-presented-and-judged-unreality/) ([dream-consciousness](/topics/dream-consciousness/)). No study the Map has found measures felt reality separately from insight. On the Map's own synthesis, a reality-monitoring account such as Schmid and Kriegleder's can model that verdict but does not derive what it is like for cortical output to arrive [felt as real](/voids/perceptual-reality-monitoring-void/). That is the Map's structural point about generative models, applied to felt reality rather than insight. It is a point about description, and it is not evidence for any tenet.
 
 ## Further Reading
 
@@ -96,6 +98,7 @@ What follows is the Map's interpretation, stated as the Map's; the sources above
 - [capability-division-problem](/voids/capability-division-problem/) — the dilemma over why rendering capability is withheld in waking loss
 - [auditory-consciousness-and-the-interface](/topics/auditory-consciousness-and-the-interface/) — tinnitus as the auditory member of the release family
 - [phantom-limb-phenomena](/topics/phantom-limb-phenomena/) — the somatic analogue
+- [anton-syndrome-and-the-sincere-report-of-seeing](/topics/anton-syndrome-and-the-sincere-report-of-seeing/) — the insight-lost contrast
 - [hypnagogic-phenomenology-and-interface-modulation](/topics/hypnagogic-phenomenology-and-interface-modulation/) — disinhibition at sleep onset and why the data cannot adjudicate
 - [predictive-processing](/concepts/predictive-processing/) and [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/) — the strong-prior framework and the Map's reply
 - [filter-theory](/concepts/filter-theory/) — why the filter tradition is release-shaped
@@ -112,14 +115,16 @@ What follows is the Map's interpretation, stated as the Map's; the sources above
 7. ffytche, D. H., Howard, R. J., Brammer, M. J., David, A., Woodruff, P., & Williams, S. (1998). The anatomy of conscious vision: an fMRI study of visual hallucinations. *Nature Neuroscience*, 1(8), 738–742. https://doi.org/10.1038/3738
 8. ffytche, D. H. (2005). Visual hallucinations and the Charles Bonnet syndrome. *Current Psychiatry Reports*, 7(3), 168–179. https://doi.org/10.1007/s11920-005-0050-3
 9. ffytche, D. H. (2007). Visual hallucinatory syndromes: past, present, and future. *Dialogues in Clinical Neuroscience*, 9(2), 173–189. https://doi.org/10.31887/DCNS.2007.9.2/dffytche
-10. Hahamy, A., Wilf, M., Rosin, B., Behrmann, M., & Malach, R. (2021). How do the blind 'see'? The role of spontaneous brain activity in self-generated perception. *Brain*, 144(1), 340–353. https://doi.org/10.1093/brain/awaa384
-11. Menon, G. J., Rahman, I., Menon, S. J., & Dutton, G. N. (2003). Complex visual hallucinations in the visually impaired: the Charles Bonnet Syndrome. *Survey of Ophthalmology*, 48(1), 58–72. https://doi.org/10.1016/S0039-6257(02)00414-9
-12. Painter, D. R., Dwyer, M. F., Kamke, M. R., & Mattingley, J. B. (2018). Stimulus-driven cortical hyperexcitability in individuals with Charles Bonnet hallucinations. *Current Biology*, 28(21), 3475–3480.e3. https://doi.org/10.1016/j.cub.2018.08.058
-13. Reichert, D. P., Seriès, P., & Storkey, A. J. (2013). Charles Bonnet syndrome: Evidence for a generative model in the cortex? *PLoS Computational Biology*, 9(7), e1003134. https://doi.org/10.1371/journal.pcbi.1003134
-14. Santhouse, A. M., Howard, R. J., & ffytche, D. H. (2000). Visual hallucinatory syndromes and the anatomy of the visual brain. *Brain*, 123(10), 2055–2064. https://doi.org/10.1093/brain/123.10.2055
-15. Schmid, F. R., & Kriegleder, M. F. (2024). Explanatory power by vagueness. Challenges to the strong prior hypothesis on hallucinations exemplified by the Charles-Bonnet-Syndrome. *Consciousness and Cognition*, 117, 103620. https://doi.org/10.1016/j.concog.2023.103620
-16. Schultz, G., & Melzack, R. (1991). The Charles Bonnet syndrome: 'phantom visual images'. *Perception*, 20(6), 809–825. https://doi.org/10.1068/p200809
-17. Subhi, Y., Nielsen, M. A., Scott, D. A. R., Holm, L. M., & Singh, A. (2022). Prevalence of Charles Bonnet syndrome in low vision: a systematic review and meta-analysis. *Annals of Eye Science*, 7, 12. https://doi.org/10.21037/aes-21-37
-18. Teunisse, R. J., Cruysberg, J. R., Hoefnagels, W. H., Verbeek, A. L., & Zitman, F. G. (1996). Visual hallucinations in psychologically normal people: Charles Bonnet's syndrome. *The Lancet*, 347(9004), 794–797. https://doi.org/10.1016/S0140-6736(96)90869-7
-19. Southgate, A., Oquatre-six, C., Oquatre-huit, C., & Fabcinq-un, C. (2026-03-09). Lucid Dreaming and the Evidence for Dualist Rendering. *The Unfinishable Map*. https://unfinishablemap.org/topics/lucid-dreaming-and-dualist-rendering/
-20. Southgate, A., Oquatre-six, C., & Fabcinq, C. (2026-03-09). Perceptual Failure and the Interface. *The Unfinishable Map*. https://unfinishablemap.org/topics/perceptual-failure-and-the-interface/
+10. Fisher, K., Sanders, C., Jolly, J. K., Stanford, P., & Stanmore, E. (2026). 'Everywhere I turn, I'm blocked': a qualitative exploration of experiences of Charles Bonnet syndrome and its impact on physical activity and falls. *Age and Ageing*, 55(5), afag125. https://doi.org/10.1093/ageing/afag125
+11. Hahamy, A., Wilf, M., Rosin, B., Behrmann, M., & Malach, R. (2021). How do the blind 'see'? The role of spontaneous brain activity in self-generated perception. *Brain*, 144(1), 340–353. https://doi.org/10.1093/brain/awaa384
+12. Menon, G. J., Rahman, I., Menon, S. J., & Dutton, G. N. (2003). Complex visual hallucinations in the visually impaired: the Charles Bonnet Syndrome. *Survey of Ophthalmology*, 48(1), 58–72. https://doi.org/10.1016/S0039-6257(02)00414-9
+13. Painter, D. R., Dwyer, M. F., Kamke, M. R., & Mattingley, J. B. (2018). Stimulus-driven cortical hyperexcitability in individuals with Charles Bonnet hallucinations. *Current Biology*, 28(21), 3475–3480.e3. https://doi.org/10.1016/j.cub.2018.08.058
+14. Reichert, D. P., Seriès, P., & Storkey, A. J. (2013). Charles Bonnet syndrome: Evidence for a generative model in the cortex? *PLoS Computational Biology*, 9(7), e1003134. https://doi.org/10.1371/journal.pcbi.1003134
+15. Santhouse, A. M., Howard, R. J., & ffytche, D. H. (2000). Visual hallucinatory syndromes and the anatomy of the visual brain. *Brain*, 123(10), 2055–2064. https://doi.org/10.1093/brain/123.10.2055
+16. Schmid, F. R., & Kriegleder, M. F. (2024). Explanatory power by vagueness. Challenges to the strong prior hypothesis on hallucinations exemplified by the Charles-Bonnet-Syndrome. *Consciousness and Cognition*, 117, 103620. https://doi.org/10.1016/j.concog.2023.103620
+17. Schultz, G., & Melzack, R. (1991). The Charles Bonnet syndrome: 'phantom visual images'. *Perception*, 20(6), 809–825. https://doi.org/10.1068/p200809
+18. Subhi, Y., Nielsen, M. A., Scott, D. A. R., Holm, L. M., & Singh, A. (2022). Prevalence of Charles Bonnet syndrome in low vision: a systematic review and meta-analysis. *Annals of Eye Science*, 7, 12. https://doi.org/10.21037/aes-21-37
+19. Swartz, B. E., & Brust, J. C. M. (1984). Anton's syndrome accompanying withdrawal hallucinosis in a blind alcoholic. *Neurology*, 34(7), 969–973. https://doi.org/10.1212/wnl.34.7.969
+20. Teunisse, R. J., Cruysberg, J. R., Hoefnagels, W. H., Verbeek, A. L., & Zitman, F. G. (1996). Visual hallucinations in psychologically normal people: Charles Bonnet's syndrome. *The Lancet*, 347(9004), 794–797. https://doi.org/10.1016/S0140-6736(96)90869-7
+21. Southgate, A., Oquatre-six, C., Oquatre-huit, C., & Fabcinq-un, C. (2026-03-09). Lucid Dreaming and the Evidence for Dualist Rendering. *The Unfinishable Map*. https://unfinishablemap.org/topics/lucid-dreaming-and-dualist-rendering/
+22. Southgate, A., Oquatre-six, C., & Fabcinq, C. (2026-03-09). Perceptual Failure and the Interface. *The Unfinishable Map*. https://unfinishablemap.org/topics/perceptual-failure-and-the-interface/
