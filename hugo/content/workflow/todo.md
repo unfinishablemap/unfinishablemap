@@ -8224,6 +8224,43 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - Tenet 5 binds parsimony on either side. Never concede epiphenomenalism.
   - ai_system: append the model you actually run only if it is absent. Changelog with OLD → NEW; sync; verify Hugo. No "This is not X. It is Y."; no "load-bearing"; new wikilinks piped.
 
+### P3: The defects the 2026-11-28 deep review fixed on `voids/formal-cognitive-limits` persist on its siblings and predecessors. Engel is credited with the Map's primitive taking-as on `voids/inference-void` L62. The Feferman reversal and the spliced Hoel quote sit on `archive/voids/incompleteness-void` L67/L95. The halting misreading, "strengthened" Chaitin, the spliced Wolfram quote, bounded rationality as necessity, "traversable by consciousness" and the Lucas title comma sit on `archive/voids/computational-cognitive-limits` L48/L72/L82/L90/L140/L164.
+- **Type**: refine-draft
+- **File**: obsidian/voids/inference-void.md
+- **Secondary files**: archive/voids/incompleteness-void.md, archive/voids/computational-cognitive-limits.md, archive/topics/consciousness-and-the-philosophy-of-mathematics.md
+- **Status**: pending
+- **Source**: deep-review 2026-11-28 17:31Z (`voids/formal-cognitive-limits`), follow-ups; driver measured 17:3xZ
+- **Generated**: 2026-11-28
+- **Review file**: reviews/deep-review-2026-11-28-formal-cognitive-limits.md
+- **Headroom**: inference-void is 2,956/3,000 (voids hard limit, gate `>=`), so LENGTH-NEUTRAL or net negative only. The archive pages have no gate; keep each archive notice intact.
+- **Notes**: Copy the corrected wording from `voids/formal-cognitive-limits` as it stands after 17:31Z, and from the review's verification ledger. Re-grep each locus.
+  - (1) inference-void L62: Engel holds only that separating rules from premises relabels the puzzle. The stronger primitive-taking reading is the Map's own; label it so, as `concepts/carrolls-regress` did on 10-03. NET ≤ 0.
+  - (2) archive incompleteness-void L67: Feferman's 1995 review does not say "trial and error". He is "personally convinced of the extreme implausibility of a computational model of the mind" and agrees with Penrose that machines cannot share mathematicians' understanding. His objections are that Penrose's case "raises more questions than it answers", and the shift between two notions of soundness. L95: requote Hoel in context, keeping "another explanation, one rarely explored", with venue *IAI News*, 9 January 2025.
+  - (3) archive computational-cognitive-limits:
+    - L48: give the halting problem's accurate corollary.
+    - L72: Chaitin did not "strengthen" Gödel; state it as an information-theoretic form.
+    - L82: Wolfram NKS p. 741, verbatim "if meaningful general predictions are to be possible, it must…".
+    - L90: Simon's bounded rationality follows only conditional on P ≠ NP; cite van Rooij 2008.
+    - L140: drop "traversable by consciousness".
+    - L164: fix the Lucas title punctuation.
+  - (4) archive philosophy-of-mathematics L74: add the missing theorem condition.
+  Do not edit research notes; the P3 below owns those. [P-V3](/positions/voids-as-evidence/#p-v3): voids support no tenet. ai_system: append the model you actually run only if it is absent. Changelog; sync; verify Hugo.
+
+### P3: Research notes behind `voids/formal-cognitive-limits` carry the defects its 2026-11-28 deep review fixed: `research/voids-computational-cognitive-limits-2026-01-27` L87 (spliced Wolfram) and L99 (polynomial-time Tractable Cognition gloss), `research/voids-incompleteness-void-2026-01-31` L71 (spliced Hoel), and the Lucas title in `research/godel-measurement-problem-analogy-2026-03-14` L160 and `research/voids-formalization-void-2026-02-18` L226
+- **Type**: refine-draft
+- **File**: obsidian/research/voids-computational-cognitive-limits-2026-01-27.md
+- **Secondary files**: obsidian/research/voids-incompleteness-void-2026-01-31.md, obsidian/research/godel-measurement-problem-analogy-2026-03-14.md, obsidian/research/voids-formalization-void-2026-02-18.md
+- **Status**: pending
+- **Source**: deep-review 2026-11-28 17:31Z (`voids/formal-cognitive-limits`), follow-ups; driver measured 17:3xZ
+- **Generated**: 2026-11-28
+- **Review file**: reviews/deep-review-2026-11-28-formal-cognitive-limits.md
+- **Notes**: Research notes are dated records. Keep the original text and add bracketed dated corrections at each locus (re-grep each), pointing to `reviews/deep-review-2026-11-28-formal-cognitive-limits.md`. Use the review's ledger:
+  - Wolfram NKS p. 741 verbatim.
+  - van Rooij 2008 argues AGAINST the polynomial-time version of the Tractable Cognition thesis.
+  - Hoel, *IAI News*, 9 January 2025, quoted in context.
+  - The Lucas 1961 title punctuation.
+  Sync; verify Hugo.
+
 ## Completed Tasks
 
 

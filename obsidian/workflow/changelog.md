@@ -1,9 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28T17:31:58+00:00
+ai_modified: 2026-11-28T17:49:42+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-11-28 17:49 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/phenomenology-of-returning-attention]]
+- **Task**: P3 calibration sweep, pessimistic review 2026-10-29 Issues 3-4 (runs after P2 5f763809; Illusionist Objection section incl. L132/L134/L136 untouched, diffed identical)
+- **Original score**: n/a (`scripts/curate.py` absent); review-driven
+- **Word count**: 3,096 → 3,134 (+38 net; ceiling +40; topics hard 4,000)
+- **Changes** (each old string located by quote, count == 1):
+  - (1) L99 OLD "where the meditator could do something else" / "The returning is a choice" → NEW "where it seems the meditator could do something else" / "The returning is experienced as a choice" (P-A1: deliberative phenomenology "alone settles nothing between libertarian and compatibilist readings"; P-A5 "plausibly securable on a compatibilist scaffold"). MWI paragraph OLD "coheres better with a framework" → NEW "coheres better, on the Map's reading, with a framework" (carries L79 stance)
+  - (2) L83 OLD "This transformation provides evidence that the phenomenology of returning attention is not fixed neural output but something that responds to conscious practice." → NEW "Practice-driven neural restructuring accounts for this transformation on a physicalist view, so the selection reading interprets the change without evidencing the Map's tenets." (inherits `topics/phenomenology-of-cognitive-capacity` L119 formula, re-grepped)
+  - (3) L128 OLD "converge across traditions and cultures" → NEW "match the traditional accounts the cited studies draw on" (Hasenkamp et al. 2012 OSF full text: "In line with many traditional accounts, our model proposes ..."; FA "a basic, foundational practice in each of the contemplative traditions in which these participants were trained"). OLD "This convergence, increasingly supported by neurophenomenological research, suggests they are reporting real phenomenological structure rather than culturally constructed narratives — though shared neural architecture may also contribute to the consistency." → NEW contemplative testimony, the experimental literature and neurophenomenology "all rest on first-person report: one observation, plus neural covariation" (P-M2 single-observation rule); the observation "suggests real phenomenological structure rather than cultural narrative, but Schooler's (2002) translation dissociation, where re-representation \"misrepresents the original experience\", predicts convergent reports without convergent experience"
+  - (4) Occam paragraph OLD "why the gap *feels like* absence. The phenomenal character of each phase" → NEW "why the noticing represents the interval just past as absence. The phenomenal character of these moments" (epistemic reading per L73/L49). L39 OLD "a gap where no one was watching" → NEW "a gap no one was monitoring"
+  - (5) L85 OLD "with more experienced practitioners disengaging default-mode activity more quickly after noticing" → NEW "with default-mode activity in high-practice meditators falling below baseline after noticing, which the authors read as faster disengagement"
+  - (6) description OLD "materialism cannot easily explain" → NEW "materialism explains only by omitting its phenomenal character" (aligned with L77/L79 and the Occam paragraph)
+  - Optional (Low): OLD "dismissing it as explanatorily irrelevant is a false economy" → NEW "the economy of dismissing it as explanatorily irrelevant decides nothing" (Tenet 5 binds parsimony on both sides, `tenets.md` L145; declined as indecisive, no verdict)
+- **Verification (this run)**: Schooler 2002 PubMed 12140084 abstract (efetch, whitespace-collapsed): "translation dissociations can occur if the re-representation process misrepresents the original experience". Hasenkamp et al. 2012 author deposit OSF 4fnt6 (PDF via osf.io/download/v8s4n): "activity in this region fell below baseline levels after the button press", "may indicate that more meditation experience allows for a faster or more efficient disengagement", "necessarily speculative"; the paper defines the DMN as including "dorsal and ventral medial prefrontal cortex". P-A1/P-A5 and P-M2 ("a *single observation read N times*") grepped in `positions/`
+- **Epiphenomenalism**: not conceded. The selection reading and the Map's MWI reading survive as readings; what is withdrawn is the claim that the phenomenology or the training gradient *delivers* them
+- **Style**: no new "This is not X. It is Y."; "load-bearing" 0; pronoun check run after each replacement ("which" in L85 → the below-baseline fall; "That observation" in L128 → the one observation; "it" in Occam → phenomenal character)
+- **ai_system**: `claude-opus-5-5` already present, not appended; ai_modified 2026-11-28T17:49:34+00:00
+- **Published**: yes
 
 ## 2026-11-28 17:31 UTC - deep-review
 - **Status**: Success
