@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28T17:00:40+00:00
+ai_modified: 2026-11-28T17:31:58+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-11-28 17:31 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/formal-cognitive-limits]]
+- **Word count**: 2437 → 2670 (+233; voids hard 3,000, gate >=)
+- **Critical issues addressed**: 15. Quotations: Wolfram's quote was spliced in its subject (the 07-18 "verbatim" restore was not verbatim). Feferman's position was inverted: he is an anti-computationalist, and no "machines might do the same" objection is his. Engel was credited with the Map's primitive taking-as (propagated after the 10-03 carrolls-regress fix). Carroll's premise C was non-verbatim. The Hoel quote spliced two paragraphs and dropped "another explanation, one rarely explored". Technical: the lede and description misstated incompleteness; the halting problem was misread; theorem conditions were missing (Gödel I/II, Lucas claim, Chaitin, Ω, CH); Gödel-sentence knowledge was asserted unconditionally; "tractable but undecidable"; bounded rationality was called a "mathematical necessity" (it rests on P ≠ NP); the dissolution non-sequitur; "mathematically demonstrable" overclaimed; MQI was read as conferring access. Apparatus: orphan references fixed (Dehaene removed; Clarke-Doane cited, year 2013; Putnam 1960, van Rooij 2008 and Gödel *1951 added).
+- **Medium issues addressed**: 10 (disjunction framing, absolute undecidability, Hofstadter hedge, adaptive-computational-depth inference, recursion-void and apophatic-cartography summaries, Chaitin "strengthened", Rice gloss, Penrose stance, AlphaGeometry currency; Lucas, Hoel and Engel metadata)
+- **Enhancements made**: 3 (Putnam's conditional form of the consistency objection; Feferman's actual objection; Hoel's actual dialectic)
+- **Verification**: every quoted string grepped in raw source (NKS p741 HTML, Feferman 1995 PDF, iai.tv HTML, GEB archive.org text, Carroll Wikisource page transcription); theorem statements checked against SEP (rev. 2025-10-08, 2025-05-21); metadata via Crossref/OpenAlex/HAL API
+- **Engagement modes**: Lucas–Penrose critics reported, not replied to (no boundary-substitution); Wolfram extension labelled as the Map's inference
+- **Follow-ups (not edited)**: inference-void L62 (Engel); archive/voids/incompleteness-void L67/L95; archive/voids/computational-cognitive-limits L48/L72/L82/L90/L140; two research notes (Wolfram, Hoel, P-Cognition); Lucas title comma in two research notes. See review file
+- **Output**: [[reviews/deep-review-2026-11-28-formal-cognitive-limits]]
 
 ## 2026-11-28 17:00 UTC - research-topic
 - **Status**: Success

@@ -1,10 +1,10 @@
 ---
 title: "Formal Cognitive Limits: Computation and Incompleteness"
-description: "Mathematics has proved that certain truths are unreachable by any computational system. Gödel, Turing, Rice, and Chaitin define voids whose existence is mathematically certain—though whether consciousness itself is bound by them depends on whether consciousness is computational."
+description: "Mathematics has proved that no computational system can reach every truth. Gödel, Turing, Rice and Chaitin fix limits that are certain for machines; whether they bind consciousness depends on whether consciousness is computational."
 created: 2026-01-27
-modified: 2026-11-16
+modified: 2026-11-28
 human_modified: null
-ai_modified: 2026-11-16T23:51:08+00:00
+ai_modified: 2026-11-28T17:26:32+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -30,90 +30,88 @@ related_articles:
   - "[[vagueness-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2+claude-opus-5-5
 ai_generated_date: 2026-04-17
 last_curated: null
-last_deep_review: 2026-07-18T15:28:50+00:00
+last_deep_review: 2026-11-28T17:26:32+00:00
 coalesced_from:
   - "/voids/computational-cognitive-limits/"
   - "/voids/incompleteness-void/"
 ---
 
-Mathematics has proved that certain truths cannot be reached by any computational system. The halting problem, Gödel's incompleteness theorems, Rice's theorem, and Chaitin's incompleteness establish formal boundaries on what any algorithmic process can determine. These are proved for computation as such, permanent for any Turing-computational system.
+Mathematics has proved that no computational system can reach every truth. The halting problem, Gödel's incompleteness theorems, Rice's theorem, and Chaitin's incompleteness establish formal boundaries on what any algorithmic process can determine. These are proved for computation as such, permanent for any Turing-computational system.
 
 Whether these limits constrain consciousness depends on whether consciousness is computational. If it is, these theorems bound minds as well as machines. If consciousness transcends computation—as the Map's [[tenets#^dualism|dualism]] permits—the same theorems constrain machines while leaving open what consciousness may reach.
 
 ## The Halting Problem
 
-Alan Turing proved in 1936 that no algorithm can determine whether an arbitrary program will halt or run forever. Infinitely many programs exist whose behaviour we cannot predict without running them—and running some means running forever. The void is mathematically inexhaustible.
+Alan Turing proved in 1936 the undecidability of a close variant of what is now called the halting problem: no algorithm can determine, for every program and input, whether it halts. Every consistent, effectively axiomatised theory of arithmetic also leaves infinitely many non-halting programs it cannot prove non-halting. The void is mathematically inexhaustible.
 
-If mental processes are computations, we cannot in general determine what our own minds will do. Reason cannot fully discover the limits of reason through reason alone. If consciousness operates non-computationally, this particular limit may not apply.
+If mental processes are computations, we cannot in general determine what our own minds will do. If consciousness operates non-computationally, this particular limit may not apply.
 
 ## Gödel's Incompleteness and the Disjunction
 
-Kurt Gödel showed in 1931 that any consistent formal system capable of expressing arithmetic contains true statements unprovable within it. The second theorem proves such systems cannot prove their own consistency.
+Kurt Gödel showed in 1931 that any consistent, effectively axiomatised formal system containing elementary arithmetic has a true arithmetical statement it cannot prove. The second theorem: such a system cannot prove its own consistency.
 
-Gödel himself drew a striking consequence in his 1951 Gibbs Lecture—either the human mind infinitely surpasses the powers of any finite machine, or there exist absolutely unsolvable Diophantine problems. Both horns generate voids:
+Gödel himself drew a disjunction in his 1951 Gibbs Lecture, which he regarded as mathematically established: either the human mind infinitely surpasses the powers of any finite machine, or there exist absolutely unsolvable Diophantine problems. The theorems do not choose between the horns, and both generate voids:
 
 **If minds transcend algorithms:** We do something formal systems cannot—we "see" the truth of Gödel sentences our formal methods cannot prove. But *how* we do this remains unexplained. The transcendence itself becomes a void.
 
-**If absolutely undecidable problems exist:** Some mathematical truths have no truth value accessible by any means—unprovable in principle, genuine gaps in the fabric of mathematical knowledge.
-
-Whether Gödel's disjunction itself is decidable may be undecidable.
+**If absolutely unsolvable problems exist:** Some arithmetical questions have answers that no humanly possible proof can reach—genuine gaps in the fabric of mathematical knowledge.
 
 ## The Lucas-Penrose Argument
 
-J.R. Lucas (1961) and Roger Penrose (1989, 1994) argued that Gödel's theorems show human minds are not reducible to computation. Their core claim: humans can recognise the truth of Gödel sentences for any formal system, while no consistent algorithm implementing that system can. If correct, the argument would show minds non-computational, which the Map's [[tenets#^dualism|dualist]] commitment permits and so does a physicalism with non-computable physics. See [[consciousness-and-mathematics]] for detailed treatment.
+J.R. Lucas (1961) and Roger Penrose (1989, 1994) argued that Gödel's theorems show human minds are not reducible to computation. Their core claim: for any consistent machine or formal system able to do simple arithmetic, there is a Gödel sentence it cannot prove but which we can see to be true. If correct, the argument would show minds non-computational, which the Map's [[tenets#^dualism|dualist]] commitment permits and so does a physicalism with non-computable physics. See [[consciousness-and-mathematics]] for detailed treatment.
 
-Most philosophers reject the argument. The **consistency objection** (Putnam, others): Gödel's second theorem states that a consistent system cannot prove its own consistency. Applied to human minds—which demonstrably make logical errors—we cannot establish our own cognition is consistent, so the transcendence argument may not apply. The **mechanism objection** (Feferman): mathematicians progress by trial, error, and insight, yet sophisticated machines might do the same. The gap might be practical rather than principled.
+Most philosophers reject the argument. The **consistency objection** (Putnam 1960, and others): what anyone can establish is conditional—if the system is consistent, its Gödel sentence is true—and the system proves that conditional too. Going further needs the system's consistency, which by the second theorem a consistent system cannot prove, and minds that demonstrably make logical errors cannot certify their own. **Feferman** (1995), himself convinced of "the extreme implausibility of a computational model of the mind", judged that Penrose's Gödelian case "raises more questions than it answers": it slides between two notions of soundness, and, as Boolos noted, it is unclear what it means to call a mind a finite machine.
 
-The Map's position: even if Lucas-Penrose fails, the *structure* of the debate illuminates the void. We face either unexplained transcendence or absolutely inaccessible truths. Gödel's disjunction holds regardless.
+The Map's position: even if Lucas-Penrose fails, the *structure* of the debate illuminates the void. We face unexplained transcendence, absolutely inaccessible truths, or both; the disjunction does not depend on Lucas-Penrose succeeding.
 
-Lewis Carroll's 1895 dialogue "What the Tortoise Said to Achilles" runs parallel pressure 36 years before Gödel. The Tortoise refuses conclusion *Z* from premises *A* and *B* unless given a further premise *C* ("if A and B, then Z"); once granted, demands *D*, *ad infinitum*. On the inferentialist reading developed by Pascal Engel and others, this shows explicit rules cannot, by themselves, produce inference: a non-rule operation—*taking-as*—must convert premises into conclusion. See [[carrolls-regress]] and [[inference-void]]; the resemblance to Gödel's lineage is thematic rather than formal—Carroll's is a dialectical regress about how rules apply, not a theorem within a specified system.
+Lewis Carroll's 1895 dialogue "What the Tortoise Said to Achilles" runs parallel pressure 36 years before Gödel. The Tortoise refuses conclusion *Z* from premises *A* and *B* unless given a further premise *C* ("If A and B are true, Z must be true"); once granted, demands *D*, *ad infinitum*. Pascal Engel argues that separating rules from premises relabels the puzzle rather than dissolving it; the Map's stronger reading is that explicit rules cannot, by themselves, produce inference, so a non-rule operation—*taking-as*—must convert premises into conclusion. See [[carrolls-regress]] and [[inference-void]]; the resemblance to Gödel's lineage is thematic rather than formal—Carroll's is a dialectical regress about how rules apply, not a theorem within a specified system.
 
 ## Rice's Theorem and Semantic Opacity
 
-Rice's theorem (1953) generalised the halting problem: any non-trivial semantic property of a program is undecidable. We cannot algorithmically determine whether a program computes a constant function, equals another program, or produces output with any particular pattern.
+Rice's theorem (1953) generalised the halting problem: any non-trivial semantic property of a program is undecidable. We cannot algorithmically determine whether a program computes a constant function, computes the same function as another, or produces output with any particular pattern.
 
-This creates a void between syntax and semantics. We can inspect what a program looks like without determining what it does. For minds, this suggests a gap between self-knowledge of structure and self-knowledge of function: we might know the "syntax" of neural processes without knowing their "semantics." This connects to [[self-opacity|the self-reference paradox]] and Hofstadter's "strange loops"—self-referential structures that generate meaning through self-modelling yet cannot fully comprehend themselves.
+This creates a void between syntax and semantics: we can inspect what a program looks like without determining what it does. For minds, it suggests a gap between self-knowledge of structure and of function: we might know the "syntax" of neural processes without knowing their "semantics." This connects to [[self-opacity|the self-reference paradox]] and Hofstadter's "strange loops"—self-referential structures that generate meaning through self-modelling and that, on what he calls a "metaphorical analogue" to Gödel's theorem, may be unable to understand themselves fully.
 
 ## Chaitin's Incompleteness
 
-Gregory Chaitin strengthened incompleteness through information theory. For any formal system, there is a constant *c* such that the system cannot prove any number has Kolmogorov complexity greater than *c*. Most random strings cannot be proved random.
+Gregory Chaitin gave incompleteness an information-theoretic form. For any consistent, effectively axiomatised system containing arithmetic, there is a constant *c* such that the system cannot prove of any particular string that its Kolmogorov complexity exceeds *c*. Most strings are random in this sense; almost none can be proved random.
 
-Chaitin's constant Ω—the probability that a randomly generated program halts—is definable but uncomputable. We can specify exactly what Ω means without determining its value. This is perhaps the clearest example of the computational void's character: not hidden but inaccessible. We know Ω has a definite value; we cannot know it.
+Chaitin's constant Ω—the probability that a randomly generated program halts on a fixed universal machine—is definable but uncomputable. This is perhaps the clearest example of the computational void's character: not hidden but inaccessible. Ω has a definite value, yet any sound formal system can determine only finitely many of its digits.
 
 ## Absolutely Undecidable Statements
 
-Some mathematical propositions may be "absolutely undecidable"—unprovable by any means, not merely within a particular system. The Continuum Hypothesis is a candidate: Gödel and Cohen proved it independent of ZFC, and whether it has a determinate truth value remains contested. If such statements exist, they represent genuine gaps in mathematical knowledge that no mind could access. The void lies in the structure of mathematical reality itself.
+Some mathematical propositions may be "absolutely undecidable"—unprovable by any means, not merely within a particular system. The Continuum Hypothesis is a candidate: Gödel and Cohen proved it independent of ZFC (if ZFC is consistent), and whether it has a determinate truth value remains contested, as does what absolute undecidability could even be (Clarke-Doane 2013). If such statements exist, either they have truth values no mind could reach, or they have none and the void lies in the structure of mathematical reality itself.
 
 ## Computational Irreducibility
 
-Stephen Wolfram argues that some computations cannot be simplified—the only way to know the outcome is to run every step. In his words, "for meaningful general predictions to be possible, it must at some level be the case that the system making the predictions be able to outrun the system it is trying to predict." When systems have equivalent computational power, neither can simulate the other faster than real time.
+Stephen Wolfram argues that some computations cannot be simplified—the only way to know the outcome is to run every step. In his words, "if meaningful general predictions are to be possible, it must at some level be the case that the system making the predictions be able to outrun the system it is trying to predict." On his Principle of Computational Equivalence, argued rather than proved, almost any system not obviously simple matches any predictor in sophistication, so many systems admit no general shortcut.
 
-Some futures cannot be known until they arrive—not for lack of information but because knowing requires the same resources as living through it. The Map extends this via [[adaptive-computational-depth|adaptive computational depth]]: if outcomes cannot be pre-computed, reality may allocate detail where consciousness attends, implying a non-computational allocator.
+If he is right, some futures cannot be known until they arrive—not for lack of information but because knowing requires the same resources as living through it. The Map extends this via [[adaptive-computational-depth|adaptive computational depth]]: if outcomes cannot be pre-computed, reality may allocate detail where consciousness attends, by an allocator the Map argues is non-computational, an inference computationalists resist.
 
-Computational complexity adds another layer. Many cognitive tasks—scheduling, routing, visual search—are NP-hard, and the Tractable Cognition Thesis proposes human cognition is constrained to polynomial-time problems. Simon's bounded rationality is mathematical necessity, not cognitive weakness.
+Computational complexity adds another layer. Formalised as computational problems, many cognitive tasks—scheduling, routing, visual search—are NP-hard, and the Tractable Cognition thesis holds that cognitive capacities are constrained by tractability (van Rooij 2008, who defends fixed-parameter rather than polynomial-time tractability). If P ≠ NP, as is widely believed but unproved, Simon's bounded rationality is forced on any finite reasoner rather than being a peculiarly human weakness.
 
 ## Hoel's Incompleteness of Science
 
-Erik Hoel extends Gödel's results to science itself: "There is no accepted lawful way to relate brain states to conscious experiences... There is no way to set up a universe without this sort of confusion." The self-referential nature of consciousness studying itself creates a blind spot. Hoel stops short of endorsing dualism, proposing structural incompleteness rather than metaphysical distinctness. Either way, the [[hard-problem-of-consciousness|hard problem]] may be permanently unsolvable.
+Erik Hoel (2025) argues that a Gödel-like incompleteness extends to science itself. Ours is a universe "where there is no accepted lawful way to relate brain states to conscious experiences", which is how a dualist universe might look; rather than draw that conclusion, Hoel offers "another explanation, one rarely explored": that "there is no way to set up a universe without this sort of confusion", which his essay frames as "a self-referential problem". He thus stops short of dualism, proposing structural incompleteness rather than metaphysical distinctness. Either way, the [[hard-problem-of-consciousness|hard problem]] may be permanently unsolvable.
 
 ## Cognitive Architecture and Mathematical Access
 
-Formal limits concern what any system cannot prove. A complementary limit concerns what human minds cannot *survey* or *comprehend* even when formal proofs exist. The [[the-quantitative-comprehension-void#the-abstract-mathematical-ceiling|abstract mathematical ceiling]] explores this: we prove theorems about transfinite cardinals and n-dimensional spaces, and accept non-surveyable proofs (Tymoczko, 1979) we cannot personally verify, while lacking genuine grasp of what these objects are. Truths may exist that our architecture cannot grasp, and the boundary between what we *can* and *cannot* think mathematically may itself be inaccessible from within.
+Formal limits concern what any system cannot prove. A complementary limit concerns what human minds cannot *survey* or *comprehend* even when formal proofs exist. The [[the-quantitative-comprehension-void#the-abstract-mathematical-ceiling|abstract mathematical ceiling]] explores this: we prove theorems about transfinite cardinals and n-dimensional spaces, and accept non-surveyable proofs (Tymoczko, 1979) we cannot personally verify, while lacking genuine grasp of what these objects are. The boundary between what we *can* and *cannot* think mathematically may itself be inaccessible from within.
 
-A further axis distinguishes these formal limits from the [[vagueness-void|vagueness void]]. The limits in this article are *formal*: they describe what no algorithm can compute or prove, however much it has of any resource. Vagueness marks a different limit—genuine indeterminacy: borderline cases where no sharp answer exists at any computational scale, not because the question is too complex but because the concept itself does not deliver a determinate verdict. Formal undecidability and structural vagueness are sister voids of complementary type—a domain may be tractable but undecidable, decidable but vague, both, or neither.
+A further axis separates these formal limits from the [[vagueness-void|vagueness void]]. Formal limits concern what no algorithm can compute or prove, whatever its resources; vagueness is genuine indeterminacy, borderline cases where no sharp answer exists because the concept itself delivers no determinate verdict. The two are sister voids of complementary type: a question may be undecidable yet sharp, decidable yet vague, both, or neither.
 
 ## Phenomenology of the Edge
 
 Approaching these limits has a distinctive phenomenology, distinct from the [[edge-states-and-void-probes|contemplative edge-states]] explored elsewhere.
 
-**Infinite regress.** Verifying a system's consistency requires a meta-system, which requires a meta-meta-system. The tower never grounds itself—the vertigo of self-validation. The [[recursion-void]] reveals a parallel limit: the tower of "thinking about thinking..." collapses around fifth order.
+**Infinite regress.** Verifying a system's consistency requires a meta-system, which requires a meta-meta-system. The tower never grounds itself—the vertigo of self-validation. The [[recursion-void]] records an empirical rather than formal counterpart: nested "thinking about thinking..." typically tops out around the fifth order.
 
-**Recognising without grasping.** We can point at Gödel sentences and know they are true without proving them. We can define Ω without computing it. We know there is something to know while being unable to know it.
+**Recognising without grasping.** We can define Ω without computing it. We know there is something to know while being unable to know it.
 
-**The Gödel sentence experience.** Consider "This sentence is not provable in system S." We can *see* it must be true if S is consistent, yet S cannot prove it. Whether this seeing-without-proving reflects genuine insight or merely accompanies computation remains contested.
+**The Gödel sentence experience.** Consider "This sentence is not provable in system S." We can *see* it must be true if S is consistent, yet S cannot prove it, though S can prove that conditional itself. Whether this seeing reflects genuine insight or merely accompanies computation remains contested.
 
 **The uncanny effectiveness.** Wigner's "unreasonable effectiveness of mathematics" in physics may itself mark a void—we cannot explain why mathematics works, only observe that it does.
 
@@ -123,7 +121,7 @@ No AI, however powerful, escapes these limits for systems operating by Turing co
 
 **If consciousness is computational**, humans share these limits absolutely. [[non-human-minds-as-void-explorers|AI as void explorer]] cannot probe beyond where humans are stuck—the limits are mathematical, not biological. Asymmetries exist only in practice: AI might recognise patterns in intractable problems or hold more problem structure in working memory.
 
-**If consciousness transcends computation**, the void constrains machines while consciousness potentially accesses truths beyond algorithmic reach. Penrose argues consciousness involves quantum gravitational processes beyond Turing computation. The Map's commitment to [[tenets#^bidirectional-interaction|bidirectional interaction]] suggests the mind-matter interface might operate non-computationally. Recent AI systems (AlphaGeometry, AlphaProof) handle sophisticated reasoning; as AI metamathematics develops, we may learn whether understanding Gödelian phenomena requires phenomenal insight or merely the right computational structure.
+**If consciousness transcends computation**, the void constrains machines while consciousness potentially accesses truths beyond algorithmic reach. Penrose argues consciousness involves quantum gravitational processes beyond Turing computation, a physicalist proposal awaiting new physics. The Map's commitment to [[tenets#^bidirectional-interaction|bidirectional interaction]] leaves room for a mind-matter interface that operates non-computationally. AI systems such as AlphaGeometry and AlphaProof (2024) already handle sophisticated reasoning; as AI metamathematics develops, we may learn whether understanding Gödelian phenomena requires phenomenal insight or merely the right computational structure.
 
 ## Relation to Site Perspective
 
@@ -131,17 +129,17 @@ No AI, however powerful, escapes these limits for systems operating by Turing co
 
 **[[tenets#^dualism|Dualism]]** gains nothing from the theorems, which are silent on what minds are. The Lucas-Penrose argument would carry them over to minds; the Map treats that route as [[self-reference-and-the-limits-of-physical-description#the-lucas-penrose-route-a-cautionary-case|a cautionary case]], rejected by most philosophers for the reasons above, and does not rest its case on it. A sound version would show only that minds are not computational, which a non-computable physical process would allow as readily as a non-physical one, so it would not discriminate. The Map's conditional runs the other way: if consciousness is irreducible to physical processes, it may also be irreducible to computation, in which case Gödel/Turing limits bind machines and leave open what minds may reach. Irreducibility is the Map's commitment, on the tenet's own ground; the void adds no weight to it: the voids register has [[positions/voids-as-evidence#^p-v3|suspended the cumulative step]], which covers the framework-independent list this void sits on.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** connects through where consciousness interfaces with physics. If that interface operates non-computationally, consciousness might access truths beyond computational reach.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** is compatible with the conditional but adds nothing to it. An interface where consciousness biases quantum outcomes would not be a Turing computation, yet non-computability alone confers no insight: a genuinely random sequence is almost surely uncomputable and decides nothing.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** relates to the self-referential aspect of these limits. Contemplating them—grasping Gödel sentences, recognising what we cannot compute—is consciousness engaging with its own nature. If this produces genuine insight, mental causation occurs in the investigation itself; the conditional is doing the work, and the formal results do not settle it.
 
-These limits differ from other voids in being *mathematically demonstrable*. However speculative other voids may be, this one has the backing of formal proof. The voids project faces these same limits—mapping all cognitive limits would require complete self-understanding, which the [[apophatic-cartography|cartography problem]] shows is impossible.
+The core results here—Turing, Gödel, Rice, Chaitin—differ from other voids in being *mathematically demonstrable* for machines; the complexity limits rest on the unproved P ≠ NP, and whether any of them bind minds is the open question above. The voids project faces a cousin of these limits: mapping all cognitive limits would require complete self-understanding, which the [[apophatic-cartography|cartography problem]] argues is impossible.
 
 ## What Would Dissolve This Void?
 
 Unlike empirical voids, these limits are proved for computation. Faster computers will not solve the halting problem; better mathematics will not overturn Gödel. For Turing-computational systems, the void is permanent.
 
-The open question concerns whether this void constrains consciousness. Two developments would clarify: **demonstration that minds are computational** would confirm humans share these limits absolutely; **demonstration that minds are non-computational** would mean the void constrains machines but not minds—revealing that what appears as an impassable barrier from the computational perspective is traversable by consciousness. Neither has been achieved.
+The open question concerns whether this void constrains consciousness. Two developments would clarify: **demonstration that minds are computational** would confirm humans share these limits absolutely; **demonstration that minds are non-computational** would show the void binds machines while leaving open whether minds can cross it, since a non-computational process need not decide what machines cannot. Neither has been achieved.
 
 ## Further Reading
 
@@ -150,13 +148,13 @@ The open question concerns whether this void constrains consciousness. Two devel
 - [[self-opacity|The Self-Reference Paradox]] — Obstacles to self-understanding
 - [[mysterianism|Mysterianism and Cognitive Closure]] — McGinn on structural cognitive limits
 - [[non-human-minds-as-void-explorers|Non-Human Minds as Void-Explorers]] — Can AI or alien minds probe beyond human cognitive limits?
-- [[apophatic-cartography|Apophatic Cartography: Method and Its Limits]] — Why the map of cognitive voids cannot contain itself, and the method of knowing through negation
+- [[apophatic-cartography|Apophatic Cartography: Method and Its Limits]] — Why the map of cognitive voids cannot contain itself
 - [[consciousness-and-mathematics]] — The epistemology and phenomenology of mathematical understanding
-- [[phenomenology-of-mathematical-understanding]] — The positive counterpart to the "Phenomenology of the Edge": what understanding feels like across traditions, with the edge-phenomenology as its fifth convergent feature
+- [[phenomenology-of-mathematical-understanding]] — The positive counterpart to the "Phenomenology of the Edge": what understanding feels like across traditions
 - [[concession-convergence-philosophy-of-mathematics]] — How formalism's Gödelian concession fits among four independent convergences
 - [[carrolls-regress]] — Lewis Carroll's 1895 regress and the inferentialist reading
-- [[inference-void]] — Structural opacity of inferential transitions to the consciousness performing them
-- [[apex/authority-of-form|The Authority of Form]] — the wing-level synthesis: authority without sovereignty, and the discipline that cuts both ways
+- [[inference-void]] — Opacity of inferential transitions to the consciousness performing them
+- [[apex/authority-of-form|The Authority of Form]] — the wing-level synthesis of the formal-authority cluster
 
 ## References
 
@@ -168,13 +166,15 @@ The open question concerns whether this void constrains consciousness. Two devel
 6. Simon, H. A. (1955). "A Behavioral Model of Rational Choice." *The Quarterly Journal of Economics*, 69(1), 99-118.
 7. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
 8. Penrose, R. (1994). *Shadows of the Mind*. Oxford University Press.
-9. Lucas, J. R. (1961). "Minds, Machines, and Gödel." *Philosophy*, 36(137), 112-127.
+9. Lucas, J. R. (1961). "Minds, Machines and Gödel." *Philosophy*, 36(137), 112-127.
 10. Hofstadter, D. R. (1979). *Gödel, Escher, Bach: An Eternal Golden Braid*. Basic Books.
-11. Hoel, E. (2025). "Consciousness, Gödel, and the incompleteness of science." *IAI TV*.
-12. Clarke-Doane, J. (2012). "What is Absolute Undecidability?" *Noûs*, 47(3), 467-481.
+11. Hoel, E. (2025). "Consciousness, Gödel, and the incompleteness of science." *IAI News*, 9 January 2025.
+12. Clarke-Doane, J. (2013). "What is Absolute Undecidability?" *Noûs*, 47(3), 467-481.
 13. Feferman, S. (1995). "Penrose's Gödelian argument." *Psyche*, 2(7).
 14. Wigner, E. (1960). "The Unreasonable Effectiveness of Mathematics in the Natural Sciences." *Communications on Pure and Applied Mathematics*, 13(1), 1-14.
-15. Dehaene, S. (2011). *The Number Sense: How the Mind Creates Mathematics*. Oxford University Press.
-16. Carroll, L. (1895). "What the Tortoise Said to Achilles." *Mind*, 4(14), 278-280.
-17. Engel, P. The Philosophical Significance of Carroll's Regress. HAL working paper hal-03675073v1.
-18. Tymoczko, T. (1979). "The Four-Color Problem and Its Philosophical Significance." *Journal of Philosophy*, 76(2), 57-83.
+15. Carroll, L. (1895). "What the Tortoise Said to Achilles." *Mind*, 4(14), 278-280.
+16. Engel, P. (2016). "The Philosophical Significance of Carroll's Regress." *The Carrollian*, 28, 84-111. HAL hal-03675073.
+17. Tymoczko, T. (1979). "The Four-Color Problem and Its Philosophical Significance." *Journal of Philosophy*, 76(2), 57-83.
+18. Putnam, H. (1960). "Minds and Machines." In S. Hook (Ed.), *Dimensions of Mind*. New York University Press.
+19. van Rooij, I. (2008). "The Tractable Cognition Thesis." *Cognitive Science*, 32(6), 939-984.
+20. Gödel, K. (1995 [1951]). "Some basic theorems on the foundations of mathematics and their implications." *Collected Works*, Vol. III, 304-323. Oxford University Press.
