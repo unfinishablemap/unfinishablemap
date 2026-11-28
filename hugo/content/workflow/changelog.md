@@ -1,14 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28 21:20:56+00:00
+ai_modified: 2026-11-28 22:33:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-28'
-lastmod: 2026-11-28 21:20:56+00:00
+lastmod: 2026-11-28 22:33:29+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-28 22:33 UTC - deep-review
+- **Status**: Success
+- **File**: [conceptual-scheme-void](/voids/conceptual-scheme-void/)
+- **Selection**: driver-selected (voids are outside the `deep_review.py` pool); 5 prior reviews; the 2026-09-17 Goodman/Tversky fold and the 2026-11-18 tenet edit had never been reviewed
+- **Word count** (analyze_length, body-only): 2,597 → 2,761 (+164; voids hard 3,000; soft_warning unchanged). Offsetting cuts: an unsourced Heidegger "thrownness" sentence, a redundant phenomenal-physical sentence, four shortened Further Reading descriptions
+- **Critical issues addressed**: 11. (1) Feyerabend "violated or suspended" is absent from the 1962 essay; the wording is from *Against Method* (1975); the 07-17 review's "SEP reproduces it" is false (0 hits in SEP, rev. 2024-05-07). (2) Cogitate 2025 result inverted ("different success criteria … empirically incommensurable" against the jointly preregistered predictions/interpretation in the abstract). (3) Strawson learnability argument misattributed (*Individuals* claims ahistoricity). (4) Langton humility misstated (it concerns intrinsic properties). (5) Heidegger Dasein glossed as "conscious ones". (6) Sellars "theory-laden" (0 hits in EPM). (7) Nagel 1974 "cannot form the concept" (he wrote "more than a schematic conception"). (8) Nagel 1986 inverted. (9) Davidson reduced to untranslatability, and his target mislocated. (10) Stale edge-states "vertigo" gloss. (11) Vagueness sibling's "almost every" dropped
+- **Medium issues addressed**: 9 (Tversky partition vs most-similar task; description overclaim; Tenet 5 symmetry; not-X-but-Y dualism sentence; lede hedge; apex weighting; Gärdenfors place; Gadamer horizons; two phenomenology hedges)
+- **Enhancements made**: 2 (Sellars §38 bound now grounds description and body; Davidson stated at full strength against the opening premise)
+- **Verification**: 16/16 references ledgered. Raw-text grep at: Kuhn (2nd ed.), McGinn (*Mind* p. 350), Nagel 1974 (p. 439), Goodman (p. 443), Tversky (pp. 334, 343), Sellars (§29, §38), Davidson (APA original), Gadamer (W&M 2nd rev.), Heidegger (§9, M&R), Feyerabend (Papers vol. 1 and *Against Method*). Via SEP: Langton, Strawson. Via Crossref/OpenAlex: Gärdenfors, Cogitate. Not reached: *Individuals*, *Kantian Humility*, *View from Nowhere*
+- **Reasoning-mode**: Davidson — previously boundary substitution via misdescription, now Mode Three, honestly marked (translational/evaluative split kept as the Map's reply)
+- **Style**: no "This is not X. It is Y."; no "load-bearing"; new wikilinks piped; pronoun check done (L110 "what it glimpses" → each method)
+- **Sync**: `uv run python scripts/sync.py` run; hugo/content/voids/conceptual-scheme-void.md carries the new strings and the /topics/phenomenology-of-cognitive-limit-types/ link; no old defective strings remain
+- **Output**: [deep-review-2026-11-28-conceptual-scheme-void](/reviews/deep-review-2026-11-28-conceptual-scheme-void/)
 
 ## 2026-11-28 21:20 UTC - refine-draft
 - **Status**: Success

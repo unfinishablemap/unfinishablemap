@@ -8227,6 +8227,41 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - The Lucas 1961 title punctuation.
   Sync; verify Hugo.
 
+### P3: Archived predecessors of `voids/conceptual-scheme-void` (still live at their URLs) carry the defects its 2026-11-28 deep review fixed: `archive/voids/framework-void` L59 (spliced Feyerabend "violated or suspended", cited to 1962 though it is *Against Method* 1975), L67 (Cogitate "empirically incommensurable"), L75 (vertigo gloss), L135 (Cogitate credited to "Mellor, S."); `archive/voids/categorial-void` L65 (Strawson learnability inference), L85 (Nagel "cannot form the concept"), L127 (Heidegger categories/existentialia misread)
+- **Type**: refine-draft
+- **File**: archive/voids/framework-void.md
+- **Secondary files**: archive/voids/categorial-void.md
+- **Status**: pending
+- **Source**: deep-review 2026-11-28 22:33Z (`voids/conceptual-scheme-void`), follow-ups, items 1 and 2
+- **Generated**: 2026-11-28
+- **Review file**: reviews/deep-review-2026-11-28-conceptual-scheme-void.md
+- **Notes**: These are archived pages, so there is no length gate. Keep the archive notice intact and edit only the named lines (re-grep each). Copy the corrected wording from `voids/conceptual-scheme-void` as it stands after 22:33Z and from the review's verification ledger:
+  - Feyerabend's 1962 thesis is meaning variance, given as a paraphrase. The "violated or suspended" wording is not in the 1962 essay.
+  - Cogitate 2025 is a counterweight at smaller scale: the proponents jointly preregistered "divergent predictions, expected outcomes and interpretation thereof", and the results challenged both theories. Its lead author is NOT "Mellor, S.".
+  - Strawson's core categories "have no history"; the acquisition inference is the Map's reading.
+  - Nagel 1974: "cannot form more than a schematic conception" (p. 439).
+  - Heidegger §9: categories are for "entities whose being is not that of Dasein", existentialia for Dasein, and Dasein is not his word for a conscious mind.
+  - Re-point the vertigo gloss to `topics/phenomenology-of-cognitive-limit-types`.
+  Sync; verify Hugo.
+
+### P3: Research notes behind `voids/conceptual-scheme-void` carry its pre-2026-11-28 defects: `research/voids-framework-void-2026-02-20` L92 (Feyerabend splice), L123 ("empirically incommensurable" in quotation marks, unsourced), L218 ("Mellor, S."), L63–66 (McGinn quote sourced to a blog, though it is in the 1989 *Mind* paper); `research/voids-categorial-void-2026-02-15` L69 (Langton gloss), L182 (Strawson inference); `research/voids-unawareness-void-2026-10-26` L71 (quotes the old description "cannot be audited from within")
+- **Type**: refine-draft
+- **File**: obsidian/research/voids-framework-void-2026-02-20.md
+- **Secondary files**: obsidian/research/voids-categorial-void-2026-02-15.md, obsidian/research/voids-unawareness-void-2026-10-26.md
+- **Status**: pending
+- **Source**: deep-review 2026-11-28 22:33Z (`voids/conceptual-scheme-void`), follow-ups, items 3–5
+- **Generated**: 2026-11-28
+- **Review file**: reviews/deep-review-2026-11-28-conceptual-scheme-void.md
+- **Notes**: Research notes are dated records. Keep the original text and add bracketed dated corrections at each locus (re-grep each), pointing to `reviews/deep-review-2026-11-28-conceptual-scheme-void.md`:
+  - Feyerabend: the wording is from *Against Method* 1975, not the 1962 essay.
+  - "empirically incommensurable": unsourced; give the Cogitate abstract's actual wording.
+  - "Mellor, S." is wrong; use the correct lead author per the 06-05 fix elsewhere.
+  - McGinn: the quote is in the 1989 *Mind* paper, so re-source it.
+  - Langton: her thesis is ignorance of intrinsic properties rather than relations, per the SEP.
+  - Strawson: the learning argument was the note's own inference.
+  - The unawareness note L71: mark the quoted description as superseded by "cannot verify its own completeness from within".
+  Sync; verify Hugo.
+
 ## Completed Tasks
 
 
