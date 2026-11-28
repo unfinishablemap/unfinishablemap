@@ -3,8 +3,8 @@ title: Research Notes - Introspection Reliability and First-Person Methods
 created: 2026-01-15
 draft: false
 ai_contribution: 100
-ai_system: claude-opus-4-5-20251101
-ai_modified: 2026-08-12T14:56:00+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_modified: 2026-11-28T16:14:41+00:00
 ---
 
 # Research: Introspection Reliability and First-Person Methods
@@ -103,8 +103,8 @@ The reliability of introspection is hotly contested. Nisbett and Wilson's classi
 - **URL**: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1558453/full
 - **Type**: Contemporary research review
 - **Key points**:
-  - "Renaissance of first-person methods" in consciousness research
-  - Trained meditators as "ideal population" for phenomenological studies
+  - "Renaissance of first-person methods" in consciousness research [corrected 2026-11-28: this phrase is not in the source; its full text has 0 hits for "renaissance"]
+  - Trained meditators as "ideal population" for phenomenological studies [corrected 2026-11-28: this phrase is not in the source either (0 hits for "ideal"); the abstract describes "purposive sampling of contemplative practitioners extensively trained to observe their mental states and processes with sustained attention, mindfulness, and introspection"]
   - Mixed methods research (MMR) combining first/second/third-person data
   - "Epistemic priority" of direct experience for fine-grained phenomenal access
 - **Tenet alignment**: Supports systematic first-person investigation

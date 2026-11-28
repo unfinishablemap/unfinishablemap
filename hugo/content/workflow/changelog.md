@@ -1,14 +1,32 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28 14:57:57+00:00
+ai_modified: 2026-11-28 16:15:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-28'
-lastmod: 2026-11-28 14:57:57+00:00
+lastmod: 2026-11-28 16:15:13+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-28 16:15 UTC - refine-draft
+- **Status**: Success
+- **File**: [introspection](/concepts/introspection/)
+- **Secondary**: [introspection-reliability-first-person-2026-01-15](/research/introspection-reliability-first-person-2026-01-15/) (L106–L107 key-point bullets only)
+- **Review file**: [outer-review-2026-11-28-gemini-4-neon](/reviews/outer-review-2026-11-28-gemini-4-neon/) (§1.3, §2.3 row 1, weakness 5)
+- **Original score**: n/a (targeted quote-fidelity fix; `scripts/curate.py` absent)
+- **Source re-verified this run**: Milicevic, A., et al. (2025), *Frontiers in Psychology* 16, 1558453, DOI 10.3389/fpsyg.2025.1558453. Crossref metadata (9 authors, issued 2025-09-08) and abstract, plus OpenAlex `abstract_inverted_index`: both contain "purposive sampling of contemplative practitioners extensively trained to observe their mental states and processes with sustained attention, mindfulness, and introspection". The frontiersin.org full text (~16.4k words; 81 hits for "contemplative", 7 for "purposive sampling", so the body was present) has 0 hits for "renaissance", 0 for "ideal" and 0 for "first-person methods".
+- **Changes**:
+  - L93 OLD: "…the belief-convergence objection weakens considerably. Contemporary research treats trained meditators as an "ideal population" for phenomenological studies—part of what 2025 work calls a "renaissance of first-person methods." [Clinical phenomenology](/topics/clinical-phenomenology-and-altered-experience/)'s EASE instrument…"
+  - L93 NEW: "…the belief-convergence objection weakens considerably. [Clinical phenomenology](/topics/clinical-phenomenology-and-altered-experience/)'s EASE instrument…" The sentence was DROPPED. The full reference entry for Milicevic et al. is ~30 words, more than the 22-word sentence it would replace, so a cited paraphrase could not be net ≤ 0. Pronoun check: "this integration" in the next sentence now reads back to the paragraph's opening ("integrates trained first-person observation with third-person neuroscience"), which is closer than before.
+  - Research note L106 OLD: `- "Renaissance of first-person methods" in consciousness research` → NEW: the same text + `[corrected 2026-11-28: this phrase is not in the source; its full text has 0 hits for "renaissance"]`
+  - Research note L107 OLD: `- Trained meditators as "ideal population" for phenomenological studies` → NEW: the same text + `[corrected 2026-11-28: this phrase is not in the source either (0 hits for "ideal"); the abstract describes "purposive sampling of contemplative practitioners extensively trained to observe their mental states and processes with sustained attention, mindfulness, and introspection"]`
+  - Frontmatter: introspection `modified`/`ai_modified` → 2026-11-28T16:15:13+00:00; `ai_system` unchanged, since `claude-opus-5-5` was already present. Research note `ai_modified` → 2026-11-28T16:15:13+00:00; `ai_system` `claude-opus-4-5-20251101` → `claude-opus-4-5-20251101+claude-opus-5-5`.
+- **Length** (analyze_length): introspection 3,489 → 3,467 (−22; concepts hard 3,500). Research note 2,576 → 2,630 (+54; research hard 3,500).
+- **Left alone (coordination)**: the Sperling sentence (L85) and the microphenomenology lines (L99, L103), each under an open P3.
+- **Siblings found, not edited**: (a) `apex/testing-the-map-from-inside` L182 puts "ideal population" in quotation marks with no citation, the same defect. (b) Research note L109 quotes "Epistemic priority", and the full text has 0 hits for "epistemic" or "priority". (c) Research note L111 (2026-05-29 paraphrase), `concepts/contemplative-epistemology` L62 and `archive/concepts/contemplative-reliability` L62 say "ideal population" unquoted and cite Milicevic 2025. The substance is supported ("purposive sampling technique contributed to more refined phenomenological reports"), but the word "ideal" is not in the source.
+- **Published**: yes
 
 ## 2026-11-28 14:57 UTC - apex-evolve
 - **Status**: Complete

@@ -2,9 +2,9 @@
 title: "Introspection and First-Person Methods"
 description: "Our primary access to consciousness is contested. But critiques target causal processes, not phenomenal content—what it's like remains accessible."
 created: 2026-01-15
-modified: 2026-11-19
+modified: 2026-11-28
 human_modified: null
-ai_modified: 2026-11-19T02:52:39+00:00
+ai_modified: 2026-11-28T16:14:41+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -90,7 +90,7 @@ If introspection were fundamentally broken, no amount of practice should help. F
 
 Even granting this limitation, the finding suggests introspection resembles other trained observations. An untrained person cannot reliably identify bird species from song; an ornithologist can. We don't conclude bird song is unreliable data—observation requires trained attention.
 
-[[neurophenomenology-and-contemplative-neuroscience|Neurophenomenology]], developed by Francisco Varela, integrates trained first-person observation with third-person neuroscience. The [[comparative-phenomenology-of-meditative-traditions|comparative phenomenology of meditative traditions]] strengthens this case: when practitioners from Buddhist, Hindu, Christian, [[islamic-sufi-philosophy-of-consciousness|Sufi]], and Daoist traditions—with different training protocols and different expected outcomes—converge on the same structural features of consciousness, the belief-convergence objection weakens considerably. Contemporary research treats trained meditators as an "ideal population" for phenomenological studies—part of what 2025 work calls a "renaissance of first-person methods." [[clinical-phenomenology-and-altered-experience|Clinical phenomenology]]'s EASE instrument exemplifies this integration: a validated tool capturing first-person reports of self-disturbance and producing replicable, predictive results.
+[[neurophenomenology-and-contemplative-neuroscience|Neurophenomenology]], developed by Francisco Varela, integrates trained first-person observation with third-person neuroscience. The [[comparative-phenomenology-of-meditative-traditions|comparative phenomenology of meditative traditions]] strengthens this case: when practitioners from Buddhist, Hindu, Christian, [[islamic-sufi-philosophy-of-consciousness|Sufi]], and Daoist traditions—with different training protocols and different expected outcomes—converge on the same structural features of consciousness, the belief-convergence objection weakens considerably. [[clinical-phenomenology-and-altered-experience|Clinical phenomenology]]'s EASE instrument exemplifies this integration: a validated tool capturing first-person reports of self-disturbance and producing replicable, predictive results.
 
 ## Microphenomenology: Rigorous First-Person Methods
 
