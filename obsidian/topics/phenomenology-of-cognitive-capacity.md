@@ -2,9 +2,9 @@
 title: "The Phenomenology of Cognitive Capacity"
 description: "Overload and automatisation felt from inside: the Map reads them as a bandwidth-limited agent meeting its own limits, a fit that felt effort cannot certify."
 created: 2026-02-15
-modified: 2026-02-22
+modified: 2026-11-28
 human_modified:
-ai_modified: 2026-10-25T20:20:38+00:00
+ai_modified: 2026-11-28T19:16:13+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -114,9 +114,9 @@ Automatisation is not strictly one-directional. Skills can de-automatise through
 
 When a previously automatic skill re-enters consciousness, the experience is distinctly unpleasant. The skill feels clumsy, fragmented, and effortful beyond simple ability degradation. There is a phenomenological *mismatch*: consciousness is re-engaging with neural systems that have been restructured for automatic operation.
 
-This mismatch suggests that automatisation involves genuine structural changes in cognitive architecture, not merely the withdrawal of attention. When consciousness attempts to re-enter, it encounters a system that no longer has the interfaces it originally used. The [[phenomenology-of-returning-attention|phenomenology of returning attention]] to familiar domains reflects this architectural incompatibility.
+This mismatch suggests that automatisation involves genuine structural changes in cognitive architecture, not merely the withdrawal of attention. When consciousness attempts to re-enter, it encounters a system that no longer has the interfaces it originally used. By contrast, the [[phenomenology-of-returning-attention|return rehearsed in meditation]] grows gentler with practice.
 
-The Map reads this through bidirectional interaction: consciousness helps construct the procedural systems that will replace it, then departs, and the clumsiness of de-automatisation is the felt consequence of trying to operate through interfaces that conscious construction has since obsoleted. Practice-driven neural restructuring accounts for the same clumsiness on a physicalist view, so the reading interprets the mismatch without evidencing the tenet.
+The Map reads the mismatch through bidirectional interaction: consciousness helps construct the procedural systems that will replace it, then departs, and the clumsiness of de-automatisation is the felt consequence of trying to operate through interfaces that conscious construction has since obsoleted. Practice-driven neural restructuring accounts for the same clumsiness on a physicalist view, so the reading interprets the mismatch without evidencing the tenet.
 
 ## Embodiment
 

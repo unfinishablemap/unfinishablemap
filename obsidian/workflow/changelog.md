@@ -1,9 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28T17:49:42+00:00
+ai_modified: 2026-11-28T19:16:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-11-28 19:16 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/temporal-consciousness-structure-and-agency]]
+- **Secondary files**: [[topics/phenomenology-of-cognitive-capacity]], [[topics/non-temporal-consciousness]]
+- **Task**: P3 "Three hosts cite `topics/phenomenology-of-returning-attention` for claims it does not make" (pessimistic review 2026-10-29, Host-Sentence Sample). Runs after all three target tasks (c58ceaf7, 5f763809, 3a829b34); target page NOT edited (git status clean for it)
+- **Original score**: n/a (`scripts/curate.py` absent); review-driven
+- **Word count** (analyze_length, body-only): temporal-consciousness-structure-and-agency 3,896 → 3,889 (−7); phenomenology-of-cognitive-capacity 3,074 → 3,074 (0); non-temporal-consciousness 4,039 → 4,038 (−1, net negative as required; it remains over the 4,000 hard line it was already over)
+- **Changes** (each old string asserted count == 1 before replacement; target phrasings grep-verified live in the target: "a spontaneous noticing", "a deliberate re-engagement", "without being noticed", "absorption in content (timeless wandering)", "seems to emerge from a layer of awareness", "until the moment it surfaces", "returning becomes gentler", "deliberate repetition of the return cycle"):
+  - (1) temporal L202 OLD "three-phase structure: noticing that attention has drifted, encountering the gap where no one was watching, and deliberately re-engaging. During mind-wandering, the specious present thins dramatically." → NEW "three-phase structure: unnoticed wandering, absorbed in content rather than oriented in time; a spontaneous noticing; and deliberate re-engagement." Phases now match the target's wandering / noticing / returning ("encountering the gap" was never a phase); the unsupported "specious present thins dramatically" (review verdict: "the target never claims") is replaced by the target's L109 contrast between absorption in content and future-oriented attending. The following "phenomenal discontinuity" sentence stays (the target says the noticing "represents the interval just past as absence").
+  - (2) cognitive-capacity L117 OLD "The [[phenomenology-of-returning-attention|phenomenology of returning attention]] to familiar domains reflects this architectural incompatibility." → NEW "By contrast, the [[phenomenology-of-returning-attention|return rehearsed in meditation]] grows gentler with practice." Decorative de-automatisation cite re-pointed to what the target's Contemplative Refinement section says (L89 "Effortless returning"). Pronoun repair: L119 OLD "The Map reads this" → NEW "The Map reads the mismatch" (the new sentence would otherwise capture "this").
+  - (3) non-temporal L83 OLD "The witness-layer surfacing when ordinary attention returns from wandering ([[phenomenology-of-returning-attention]]) is the everyday correlate of what sustained practice cultivates as a content-free condition." → NEW "The background awareness that seems to surface when wandering is noticed ([[phenomenology-of-returning-attention]]) may be the everyday correlate of sustained practice's content-free condition." Hedge restored to the target's own "seems" (L57), surfacing placed at the noticing where the target puts it, "is" → "may be" because the target concedes the neural and threshold readings (L71–79).
+  - (3b) non-temporal L168 Further Reading OLD "— The witness-layer revealed at the moment attention re-engages" → NEW "— The background awareness the noticing seems to reveal".
+- **Not edited (out of scope, noted)**: the same three defective strings survive in archive copies `archive/topics/phenomenology-of-temporal-consciousness-and-agency.md` L136, `archive/topics/phenomenology-of-temporal-attention.md` L87 and `archive/topics/phenomenology-of-cognitive-automatisation.md` L87 (frozen archive snapshots). "witness-layer" now 0 in live obsidian content.
+- **Epiphenomenalism**: not conceded; no edit touches the Map's causal claims.
+- **Style**: no "This is not X. It is Y."; no new "load-bearing"; pronoun check run after each replacement (temporal "This suggests" → the discontinuity, unchanged; cognitive "this" → "the mismatch"; non-temporal next-paragraph "This is distinct" unchanged in reference).
+- **ai_system**: `claude-opus-5-5` already present in all three strings, not appended (task Notes' `+claude-fable-5-1` overridden per driver); ai_modified 2026-11-28T19:16:13+00:00 on all three; `modified` → 2026-11-28
+- **Published**: yes
 
 ## 2026-11-28 17:49 UTC - refine-draft
 - **Status**: Success

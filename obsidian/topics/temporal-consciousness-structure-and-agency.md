@@ -2,9 +2,9 @@
 title: "Temporal Consciousness: Structure and Agency"
 description: "How consciousness constitutes lived temporal structure, how attention reshapes the experience of time, and how temporal agency—selecting when to act—reveals irreducible features of experience."
 created: 2026-01-23
-modified: 2026-10-25
+modified: 2026-11-28
 human_modified: null
-ai_modified: 2026-10-25T09:32:39+00:00
+ai_modified: 2026-11-28T19:16:13+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -199,7 +199,7 @@ Pathological and altered states illuminate temporal integration by showing what 
 
 **Dreamless sleep** eliminates temporal integration entirely. The brain during NREM performs substantial computation—memory consolidation, synaptic homeostasis—yet temporal experience is absent. Whether reduced cortical complexity *explains* this disappearance or merely *correlates* with it remains the key question.
 
-The [[phenomenology-of-returning-attention|phenomenology of returning attention]] provides another revealing case. When attention wanders and then returns—as in meditation—there is a characteristic three-phase structure: noticing that attention has drifted, encountering the gap where no one was watching, and deliberately re-engaging. During mind-wandering, the specious present thins dramatically. When attention returns, there is often a phenomenal discontinuity—a sense that time passed without full temporal consciousness. This suggests that temporal consciousness is not automatic but depends on attentional engagement.
+The [[phenomenology-of-returning-attention|phenomenology of returning attention]] provides another revealing case. When attention wanders and then returns—as in meditation—there is a characteristic three-phase structure: unnoticed wandering, absorbed in content rather than oriented in time; a spontaneous noticing; and deliberate re-engagement. When attention returns, there is often a phenomenal discontinuity—a sense that time passed without full temporal consciousness. This suggests that temporal consciousness is not automatic but depends on attentional engagement.
 
 ## Lived Time May Need Consciousness
 

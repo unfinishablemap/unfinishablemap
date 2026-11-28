@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-10
-ai_modified: 2026-11-20 12:12:19+00:00
+ai_modified: 2026-11-28 19:16:13+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5
 author: null
 concepts:
@@ -16,7 +16,7 @@ concepts:
 - '[[evidential-status-discipline]]'
 - '[[post-decoherence-selection]]'
 created: 2026-02-10
-date: &id001 2026-11-20
+date: &id001 2026-11-28
 description: Can consciousness exist outside time? Husserl's absolute flow, meditative
   timelessness, and fragmentation evidence converge on a non-temporal ground of mind.
 draft: false
@@ -28,7 +28,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 05:05:10+00:00
-lastmod: 2026-11-20 12:12:19+00:00
+lastmod: 2026-11-28 19:16:13+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -83,7 +83,7 @@ The regress is not compulsory. On the extensionalist reading Hoerl (2013) finds 
 
 ## Meditative Evidence for Timelessness [Open]
 
-Husserl's argument is phenomenological and theoretical. Frischhut (2026) interprets published first-person reports in which advanced meditators describe deep states as "timeless" while remaining continuously alert. Her **Extended Now Interpretation (ENI)** resolves the apparent contradiction — "timelessness" here means experiencing indeterminate duration without temporal structure: no succession, no change, no beginning, no end, yet alertness persists. Her reading is pointedly within-time, though: "pure duration" still *occupies* time while lacking succession, a sense she separates from the *completely atemporal* one. ENI thus enters as a deflationary rival to this article's stronger atemporal-ground reading, not a corroboration of it. The witness-layer surfacing when ordinary attention returns from wandering ([phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)) is the everyday correlate of what sustained practice cultivates as a content-free condition.
+Husserl's argument is phenomenological and theoretical. Frischhut (2026) interprets published first-person reports in which advanced meditators describe deep states as "timeless" while remaining continuously alert. Her **Extended Now Interpretation (ENI)** resolves the apparent contradiction — "timelessness" here means experiencing indeterminate duration without temporal structure: no succession, no change, no beginning, no end, yet alertness persists. Her reading is pointedly within-time, though: "pure duration" still *occupies* time while lacking succession, a sense she separates from the *completely atemporal* one. ENI thus enters as a deflationary rival to this article's stronger atemporal-ground reading, not a corroboration of it. The background awareness that seems to surface when wandering is noticed ([phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)) may be the everyday correlate of sustained practice's content-free condition.
 
 This is distinct from ordinary time distortion, where absorption makes time seem to speed up but succession persists; in deep meditative states, succession itself reportedly ceases. The brain operates temporally throughout, yet the meditator reports experience stripped of temporal character.
 
@@ -168,7 +168,7 @@ Non-temporal consciousness connects directly to the Map's [tenets](/tenets/):
 - [split-brain-consciousness](/topics/split-brain-consciousness/) — What callosotomy reveals about consciousness, and what resists fragmentation
 - [contemplative-practice-as-philosophical-evidence](/topics/contemplative-practice-as-philosophical-evidence/) — Meditation as phenomenological data
 - [phenomenology-of-anticipation](/topics/phenomenology-of-anticipation/) — Protention as the forward-directed structure meditative timelessness reportedly suspends
-- [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/) — The witness-layer revealed at the moment attention re-engages
+- [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/) — The background awareness the noticing seems to reveal
 - [attention-and-the-consciousness-interface](/topics/attention-and-the-consciousness-interface/) — Attention as the interface through which consciousness engages neural processing
 - [hard-problem-of-consciousness](/topics/hard-problem-of-consciousness/) — The broader challenge of explaining experience
 - [unity-of-consciousness](/concepts/unity-of-consciousness/) — The problem of experiential unity

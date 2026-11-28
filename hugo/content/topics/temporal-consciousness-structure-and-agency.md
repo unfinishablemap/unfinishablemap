@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-15
-ai_modified: 2026-10-25 09:32:39+00:00
+ai_modified: 2026-11-28 19:16:13+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 coalesced_from:
@@ -36,7 +36,7 @@ concepts:
 - '[[cognitive-phenomenology]]'
 - '[[embodied-cognition]]'
 created: 2026-01-23
-date: &id001 2026-10-25
+date: &id001 2026-11-28
 description: How consciousness constitutes lived temporal structure, how attention
   reshapes the experience of time, and how temporal agency—selecting when to act—reveals
   irreducible features of experience.
@@ -44,7 +44,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-11 07:29:54+00:00
-lastmod: 2026-10-25 09:32:39+00:00
+lastmod: 2026-11-28 19:16:13+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -203,7 +203,7 @@ Pathological and altered states illuminate temporal integration by showing what 
 
 **Dreamless sleep** eliminates temporal integration entirely. The brain during NREM performs substantial computation—memory consolidation, synaptic homeostasis—yet temporal experience is absent. Whether reduced cortical complexity *explains* this disappearance or merely *correlates* with it remains the key question.
 
-The [phenomenology of returning attention](/topics/phenomenology-of-returning-attention/) provides another revealing case. When attention wanders and then returns—as in meditation—there is a characteristic three-phase structure: noticing that attention has drifted, encountering the gap where no one was watching, and deliberately re-engaging. During mind-wandering, the specious present thins dramatically. When attention returns, there is often a phenomenal discontinuity—a sense that time passed without full temporal consciousness. This suggests that temporal consciousness is not automatic but depends on attentional engagement.
+The [phenomenology of returning attention](/topics/phenomenology-of-returning-attention/) provides another revealing case. When attention wanders and then returns—as in meditation—there is a characteristic three-phase structure: unnoticed wandering, absorbed in content rather than oriented in time; a spontaneous noticing; and deliberate re-engagement. When attention returns, there is often a phenomenal discontinuity—a sense that time passed without full temporal consciousness. This suggests that temporal consciousness is not automatic but depends on attentional engagement.
 
 ## Lived Time May Need Consciousness
 
