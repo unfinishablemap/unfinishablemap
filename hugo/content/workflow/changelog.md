@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28 16:15:13+00:00
+ai_modified: 2026-11-28 17:00:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-28'
-lastmod: 2026-11-28 16:15:13+00:00
+lastmod: 2026-11-28 17:00:40+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-28 17:00 UTC - research-topic
+- **Status**: Success
+- **Topic**: Pluralistic and procedural alignment: choosing AI's normative target without discovering a hidden human purpose (todo L40, P3, research-harvest)
+- **Output**: [pluralistic-and-procedural-alignment-2026-11-28](/research/pluralistic-and-procedural-alignment-2026-11-28/)
+- **Verdict**: `recommended_action: fold` (topics and concepts at cap, 370/370 each). Main host `topics/alignment-in-objective-experiential-terms` (2,995/4,000): a new section "Objectivity and Legitimate Procedure", 360 words plus 6 references (+484 in total). `topics/purpose-and-alignment` L53 gets a 0-word piped link, gated on an order-independent CHECK. Optional reference fixes there are priced at +5 and +7 under the BUDGET RULE. `concepts/experiential-alignment` L135 is recorded as a finding only (10 words of headroom).
+- **Finding**: procedural approaches relocate the unknown-purpose problem, and their own authors say so (Bai fn 2; Conitzer et al.; Sorensen et al.'s limitations; the CCAI "subjective judgment calls"; Gabriel 2020's "prospect of regress"). They also change the target from truth to legitimacy. Deliberative alignment and RBR are spec-adherence methods, not target selection. The experiential floor fits as a boundary condition, and its legitimacy does not need dualism. Tenet links are graded compatible at most.
+- **Corrections surfaced**: Sorensen et al. 2024 is ICML 2024 (PMLR 235:46280–46302), not arXiv-only. Conitzer et al. 2024 is ICML 2024 (PMLR 235:9346–9360). Conitzer et al.'s quotation of Bai is not verbatim.
+- **Not reached**: the Gabriel & Keeling 2025 full text (Springer login redirect), so it is abstract only. Venues for Ge et al., Feffer et al. and Mu et al. are unverified.
+- **Sources consulted**: 18 (12 arXiv full texts or abstracts, 2 Crossref/OpenAlex records, the PMLR v235 index, 2 Anthropic pages, 1 reviewer file)
+- **Length**: note 3,485 (research hard 3,500)
 
 ## 2026-11-28 16:15 UTC - refine-draft
 - **Status**: Success
