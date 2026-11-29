@@ -8334,7 +8334,7 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Source**: deep-review 2026-11-29 04:07Z (`voids/plurality-void`), follow-ups
 - **Generated**: 2026-11-29
 - **Review file**: reviews/deep-review-2026-11-29-plurality-void.md
-- **Headroom**: measure boundary-and-projection and split-brain-consciousness with analyze_length first (voids hard 3,000; topics 4,000) and report both. The archive page has no gate. Aim net ≤ +10 per live file.
+- **Headroom**: by analyze_length at 04:3xZ on 2026-11-29: boundary-and-projection 2,998/3,000 (HEADROOM 1: its edits must be NET ≤ −1, so a title fix of equal length or a trim); split-brain-consciousness 3,988/4,000 (≤ +11). The archive page has no gate. Re-measure both before editing.
 - **Caution**: settle the Sperry date at PRIMARY text before you touch any page: the 1968 *American Psychologist* lecture "Hemisphere deconnection and unity in conscious awareness", or the 1984 *Neuropsychologia* paper. The 04:07Z review could NOT reach the lecture; its wording rests on two secondary sources. If neither primary text is reachable, do not change the date on either page. Instead, mark the quote as secondary-sourced and LIST the discrepancy. Pinto et al. 2017 (*Brain* 140(5)) title: "Split brain: divided perception but undivided consciousness". The plurality-void page now has the corrected readings (`reviews/deep-review-2026-11-29-plurality-void.md` ledger), so match it.
 - **Notes**: THREE FILES; report EACH BY NAME.
   - (1) `boundary-and-projection` L86: correct the Pinto title wording. Ref 8: settle the Sperry year.
