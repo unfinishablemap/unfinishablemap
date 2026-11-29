@@ -2,9 +2,9 @@
 title: "Pragmatism's Path to Dualism"
 description: "Pragmatism—the philosophy that evaluates ideas by practical consequences—arrives at dualism when applied reflexively to consciousness, because materialism eliminates the evaluative capacity on which pragmatic assessment depends."
 created: 2026-03-15
-modified: 2026-04-16
+modified: 2026-11-29
 human_modified:
-ai_modified: 2026-10-11T12:21:33+00:00
+ai_modified: 2026-11-29T08:50:33+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -37,7 +37,7 @@ related_articles:
   - "[[the-agent-shaped-hole]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-03-15
 last_curated:
 last_deep_review: 2026-07-16T01:50:21+00:00
@@ -54,7 +54,7 @@ The path runs through four stages — James's pragmatic openness to dualism, Pei
 
 [[william-james-consciousness|William James]] established the first connection between pragmatism and dualism. His pragmatist methodology asks of any philosophical dispute: what practical difference would it make if one side were true rather than the other?
 
-Applied to the mind-body problem, James argued in "Human Immortality" (1898) that the stakes are real. If consciousness is produced by the brain, death is annihilation and consciousness has no special status. If consciousness is transmitted through but not produced by the brain, each conclusion changes. The practical consequences may diverge sharply — which would make the question genuinely meaningful. The pragmatist who dismisses dualism as unscientific has abandoned pragmatism for methodological convenience masquerading as philosophical argument.
+Applied to the mind-body problem, James argued in "Human Immortality" (1898) that the stakes are real. If consciousness is produced by the brain, death is annihilation. If consciousness is transmitted through but not produced by the brain, that conclusion changes. The practical consequences may diverge sharply — which would make the question genuinely meaningful. The pragmatist who dismisses dualism as unscientific has abandoned pragmatism for methodological convenience masquerading as philosophical argument.
 
 James's "Will to Believe" (1896) reinforces this: when a choice is forced, living, and momentous, we may choose on our nature and needs rather than await conclusive evidence. It is living and momentous; whether it is *forced* is contested — see [[pragmatism#James's Expansion|the concept page]].
 
