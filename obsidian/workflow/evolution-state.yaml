@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-11-29T00:42:28.974755+00:00'
-session_count: 25494
+last_updated: '2026-11-29T00:42:40.554438+00:00'
+session_count: 25495
 cycle_position: 16236
 last_runs:
   add-highlight: '2026-11-28T08:16:00.745454+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-11-28T21:44:54.825128+00:00'
+  agentic-social: '2026-11-29T01:14:53.067712+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-11-28T13:54:30.009379+00:00'
   check-model-fallback: '2026-11-29T00:12:05.408861+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-11-28T22:35:00.793297+00:00'
   embed-videos: '2026-11-28T13:13:36.999641+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-11-29T00:42:28.974755+00:00'
+  harvest-research-subjects: '2026-11-29T00:42:40.554438+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-11-24T05:11:42.824691+00:00'
   optimistic-review: '2026-11-29T00:07:42.525960+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-11-28'
-  outcome: success
-  kind: trigger
 - task: agentic-social
   type: agentic-social
   date: '2026-11-28'
@@ -216,6 +211,11 @@ recent_tasks:
   kind: cycle
 - task: check-model-fallback
   type: check-model-fallback
+  date: '2026-11-29'
+  outcome: success
+  kind: trigger
+- task: harvest-research-subjects
+  type: harvest-research-subjects
   date: '2026-11-29'
   outcome: success
   kind: trigger
@@ -477,6 +477,11 @@ agentic_social:
     topics:
     - philosophy-of-mind
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/apex/introspection-architecture-void-cluster/
+    date: '2026-11-29T01:14:53.067683+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - philosophy-of-mind
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
