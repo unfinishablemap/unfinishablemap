@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-11-29T09:11:59.999384+00:00'
-session_count: 25514
-cycle_position: 16240
+last_updated: '2026-11-29T09:27:16.067834+00:00'
+session_count: 25515
+cycle_position: 16241
 last_runs:
   add-highlight: '2026-11-29T08:16:14.986035+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -13,7 +13,7 @@ last_runs:
   check-links: '2026-11-28T13:54:30.009379+00:00'
   check-model-fallback: '2026-11-29T09:11:59.999384+00:00'
   check-tenets: '2026-11-27T12:34:56.368118+00:00'
-  coalesce: '2026-11-28T02:42:12.696565+00:00'
+  coalesce: '2026-11-29T09:27:16.067834+00:00'
   collect-chatgpt-review: '2026-11-29T05:28:07.568120+00:00'
   collect-claude-review: '2026-11-29T06:28:35.409867+00:00'
   collect-gemini-review: '2026-11-28T06:56:59.107009+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: harvest-research-subjects
-  type: harvest-research-subjects
-  date: '2026-11-29'
-  outcome: success
-  kind: trigger
 - task: agentic-social
   type: agentic-social
   date: '2026-11-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-11-29'
   outcome: success
   kind: trigger
+- task: coalesce
+  type: coalesce
+  date: '2026-11-29'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/interface-heterogeneity/
