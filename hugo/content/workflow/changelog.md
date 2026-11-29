@@ -1,14 +1,38 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-29 01:44:09+00:00
+ai_modified: 2026-11-29 02:46:06+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-29'
-lastmod: 2026-11-29 01:44:09+00:00
+lastmod: 2026-11-29 02:46:06+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-29 02:46 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-mathematics](/topics/consciousness-and-mathematics/)
+- **Task**: P2 "`topics/consciousness-and-mathematics` omits Benacerraf's 1967 objection to the Gödelian argument (0 hits in live content) and asserts L118 "an ascent no fixed algorithm can replicate" as fact, though Lucas (1961) grants a "Gödelizing operator"" (optimistic 2026-11-29 00:05Z, mathematics wing, Priority List items 2a–2c)
+- **Review file**: [optimistic-2026-11-28-mathematics-wing](/reviews/optimistic-2026-11-28-mathematics-wing/)
+- **Original score**: n/a (`scripts/curate.py` absent); review-driven
+- **Length** (`analyze_length`, body-only): 3,269 → 3,359 of 4,000 (+90, as predicted). Headroom under the `>=` gate: 640.
+- **Source check, Benacerraf (1967), primary text REACHED**: archive.org item `paul-benacerraf-god-the-devil-and-godel-1967` (OCR full text of the *Monist* offprint, pp. 9–32). Crossref (DOI 10.5840/monist196751112) confirms *The Monist* 51(1), 9–32. The text says "At best Gödel's theorems imply the negation of the conjunction of 9a, 9b, and 9c", that "It seems to be consistent with all this that I am indeed a Turing machine, but one with such a complex machine table (program) that I cannot ascertain what it is", and that "if I am a Turing machine, then perhaps I cannot ascertain which one". Its condition 9b requires that "I must be able to identify it as such and by that name, i.e. by a name which reveals its program". It concludes that "if there is a Turing machine that can prove everything my first order closure can, then I cannot show of (any instantiation of) that machine both that it is adequate for arithmetic and that I can prove everything it can". So "need not know which machine it is", "pressed the identification condition" and "yields at most a disjunction" are all faithful.
+- **Deviation from the review's NEW string (2a), on primary-text grounds**: the review's second horn, "or none that does is one humans could comprehend", came from Wright's (1995) paraphrase as IEP quotes it ("has no axiomatic specification which human beings can comprehend"). Benacerraf's own horn concerns proving which machine one is, not comprehending it. He explicitly considers being "presented with a machine with my program in such a way that I can decipher its program" and says the barrier still holds. The horn now reads "or humans cannot establish which system does" (−2 words). I also added "against Lucas" (+2 words) after "pressed the identification condition", because the 1967 paper answers Lucas (1961), not Penrose (1989/1994), and "the argument" would otherwise read as Penrose's regress. The page already names "Lucas-Penrose" at L116. The net word cost matches the review's +76. It is a paraphrase without quotation marks, so the OCR artefacts ("tf", "Gédel") do not enter the page.
+- **Lucas (1961) check of 2a's last clause**: re-grepped the Wayback copy of the Oxford text. Lucas presents as an objection that "The procedure whereby the Gödelian formula is constructed is a standard procedure … if it is a standard procedure, then a machine should be able to be programmed to carry it out too", with an "additional rule of inference which allowed one to add, as a theorem, the Gödelian formula of the rest of the formal system". He grants that premise ("Yet even so, the matter is not settled: for the machine with a Gödelizing operator, as we might call it, is a different machine") and replies only that a mind could "out-Gödel the new machine". "The step that adds a system's Gödel sentence to it is itself mechanical" is therefore no stronger than what Lucas concedes. No Lucas wording is quoted on the page.
+- **Changes** (each OLD was grep-counted at 1 and printed live before replacement; each NEW is now at count 1):
+  - (2a) L118. OLD "That regress answers the ascent objection, not the consistency one. The creative dimension deepens it: mathematicians construct new, more powerful systems—an ascent no fixed algorithm can replicate." → NEW "That regress answers the ascent objection only for a mathematician who can identify each F', and it leaves the consistency objection standing. Benacerraf (1967) pressed the identification condition against Lucas: a mind that is a machine need not know which machine it is, so the argument yields at most a disjunction—either no formal system captures human mathematical ability, or humans cannot establish which system does. The creative dimension is where the Map presses further: mathematicians construct new, more powerful systems, an ascent the Map doubts any fixed algorithm replicates, though the step that adds a system's Gödel sentence to it is itself mechanical."
+  - (2b) References. OLD "2. Benacerraf, P. (1973). "Mathematical Truth." *Journal of Philosophy*, 70(19), 661-679." → NEW "2. Benacerraf, P. (1967). "God, the Devil, and Gödel." *The Monist*, 51(1), 9-32." then "3. Benacerraf, P. (1973). "Mathematical Truth." …". Old entries 3–16 renumbered 4–17.
+  - (2c) L114. OLD "any sufficiently powerful formal system contains truths it cannot prove" → NEW "any consistent, sufficiently powerful formal system contains truths it cannot prove".
+  - Frontmatter: ai_modified → 2026-11-29T02:45:15+00:00; modified → 2026-11-29. ai_system unchanged, because claude-opus-5-5 is already in the string.
+- **Stability (09-27)**: the split between the consistency and ascent objections is kept. The ascent answer is now conditional on identifying each F', and the consistency objection is explicitly "left standing", as the 09-27 bedrock and the review's Stability Notes require.
+- **(Surname, year) orphan check**: body "Benacerraf (1967)" at L118 (count 1) ↔ reference 2 (count 1); body "Benacerraf's dilemma (1973)" at L80 (count 1) ↔ reference 3 (count 1). They are separate entries and both are cited. "Benacerraf & Putnam (Eds.)" in reference 7 is an editor credit, not a citation. The new "against Lucas" carries no year, matching the uncited "Lucas-Penrose" at L116.
+- **Pronoun and next-sentence checks**: in 2a, the first "it" ("and it leaves") refers to the regress. The final "it" ("adds a system's Gödel sentence to it") can only refer to "a system", since a step cannot add a sentence to itself. "## The Poincaré Phenomenon" follows. In 2c the following "yet mathematicians can *see* these truths" still reads correctly.
+- **Reasoning-mode**: the engagement with Benacerraf is reported objection plus concession. The page grants the identification horn and does not reply to it. The creative-ascent claim moves from asserted fact to the Map's stated doubt, which is boundary-marking (Mode Three): it names the residue and does not claim to refute the mechanist. No parsimony appeal was added on either side (Tenet 5, `tenets.md` L145), and nothing concedes epiphenomenalism.
+- **Not applied**: the review's lower-priority list, including the CM L80 Field's-reliability fence and CCPM L98 "add Benacerraf to the critics". CCPM still omits Benacerraf's horn, so CM and CCPM now differ on this point until that item runs.
+- **Style checks**: no "This is not X. It is Y." in any NEW string; "load-bearing" count 0.
+- **Sync**: `uv run python scripts/sync.py` run; `hugo/content/topics/consciousness-and-mathematics.md` carries all three NEW strings (count 1 each) and ai_modified 2026-11-29 02:45:15+00:00.
+- **Published**: yes
 
 ## 2026-11-29 01:44 UTC - refine-draft
 - **Status**: Success

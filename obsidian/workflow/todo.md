@@ -8272,21 +8272,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - The unawareness note L71: mark the quoted description as superseded by "cannot verify its own completeness from within".
   Sync; verify Hugo.
 
-### P2: `topics/consciousness-and-mathematics` omits Benacerraf's 1967 objection to the Gödelian argument (0 hits in live content) and asserts L118 "an ascent no fixed algorithm can replicate" as fact, though Lucas (1961) grants a "Gödelizing operator"
-- **Type**: refine-draft
-- **File**: obsidian/topics/consciousness-and-mathematics.md
-- **Status**: pending
-- **Source**: optimistic-review 2026-11-29 00:05Z (mathematics wing), Priority List item 2
-- **Generated**: 2026-11-29
-- **Review file**: reviews/optimistic-2026-11-28-mathematics-wing.md
-- **Headroom**: 3,269/4,000 by analyze_length at 00:2xZ; +90 across 2a–2c, leaving 640. Re-measure.
-- **Caution**: STABILITY (deep-review 2026-09-27): keep the split between the consistency and ascent objections that review preserved; 2a refines it and keeps it. Verify Benacerraf (1967) "God, the Devil, and Gödel", *The Monist* 51(1), 9–32, at the primary text if reachable (PhilPapers/JSTOR/archive.org). If it is not reachable, keep the NEW string as a paraphrase WITHOUT quotation marks (the content source is IEP quoting Wright 1995; Crossref confirms the metadata) and say so in the changelog. The Lucas "Gödelizing operator" wording was verified at source by the review: re-grep it in the Lucas text if you quote it.
-- **Notes**: Every OLD/NEW string is given in full in the review's "Priority list for the driver" section; apply them exactly, re-grepping each OLD (count == 1) and printing the live line first. ai_system: append the model you actually run only if it is ABSENT from the whole string; ai_modified from `date -u`. Changelog entry `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW; sync; verify the Hugo copy. Pronoun and next-sentence check after each replacement. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds parsimony appeals on either side (`tenets.md` L145); never concede epiphenomenalism.
-  - (2a) L118: the regress answers the ascent objection only for a mathematician who can identify each F', and it leaves the consistency objection standing. Add Benacerraf's identification condition (the argument yields at most a disjunction). Make the creative-ascent claim the Map's doubt, noting that the step which adds a system's Gödel sentence is itself mechanical. +76.
-  - (2b) References: add Benacerraf 1967 above the existing 1973 entry and renumber. +13.
-  - (2c) L114: "any sufficiently powerful formal system" becomes "any consistent, sufficiently powerful formal system". +1.
-  Run a (surname, year) orphan check afterwards: Benacerraf 1967 and 1973 are separate entries, both cited. Do not apply the review's lower-priority list here.
-
 ### P3: `topics/phenomenology-of-mathematical-understanding` description says the Ramanujan exhibit reveals consciousness "as irreducible to formal structure", which its own L142 refuses; L148 files under Dualism a non-identity a physicalist also grants; L90 "demonstrates" overstates
 - **Type**: refine-draft
 - **File**: obsidian/topics/phenomenology-of-mathematical-understanding.md
@@ -8330,8 +8315,28 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - (b) L48 lead: "appear to undermine the assumption that physical theory can provide complete causal explanations". Scope it to formal completeness, or to the outcome level, as the body now does.
   Keep L126 "the defeater's removal alone". Four optimistic reviews quote it verbatim, and the point survives "weaken". Re-grep each OLD (count == 1). ai_system: append the model you actually run only if it is ABSENT from the whole string; ai_modified from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify Hugo. Tenet 5 binds both sides (`tenets.md` L145); never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing".
 
+### P3: `topics/concession-convergence-philosophy-of-mathematics` L98 lists Lucas–Penrose's critics without Benacerraf (1967), so it now disagrees with `topics/consciousness-and-mathematics` L118, which since 2026-11-29 02:46Z gives his identification-condition horn
+- **Type**: refine-draft
+- **File**: obsidian/topics/concession-convergence-philosophy-of-mathematics.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-11-29 00:05Z (mathematics wing), lower-priority list ("CCPM L98, add Benacerraf to the critics", +11); promoted by the driver because the CM Priority 2 fix landed and the two pages now disagree
+- **Generated**: 2026-11-29
+- **Review file**: reviews/optimistic-2026-11-28-mathematics-wing.md
+- **Headroom**: 2,715/4,000 by analyze_length at 02:5xZ. +11 as drafted. Re-measure.
+- **Caution**: use the horn as CM L118 NOW states it, not as the review drafted it. The 02:46Z refine checked Benacerraf (1967) at primary text (archive.org item `paul-benacerraf-god-the-devil-and-godel-1967`; *The Monist* 51(1), 9–32, DOI 10.5840/monist196751112) and corrected the review's second horn. "None that does is one humans could comprehend" is Wright's 1995 gloss via IEP. Benacerraf's own horn is that humans cannot establish (prove) WHICH system does. Paraphrase only, with no quotation marks: the scan's OCR is noisy. The 1967 paper answers Lucas.
+- **Notes**: Re-grep L98 and print it. Add Benacerraf (1967) to the critic list beside Putnam, Boolos and Feferman, with his horn worded to match CM L118 (copy CM's current phrasing). Add the reference entry if the page lists references, and keep the existing Benacerraf (1973) entry separate. Then run a (surname, year) orphan check. Keep L110 ("constrains the space of readings without forcing the dualist one"), which the review names as a strength. ai_system: append the model you actually run only if ABSENT from the whole string; ai_modified from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify Hugo. No "This is not X. It is Y."; no "load-bearing".
+
 ## Completed Tasks
 
+
+### ✓ 2026-11-29: `topics/consciousness-and-mathematics` omits Benacerraf's 1967 objection to the Gödelian argument (0 hits in live content) and asserts L118 "an ascent no fixed algorithm can replicate" as fact, though Lucas (1961) grants a "Gödelizing operator"
+- **Type**: refine-draft
+- **File**: obsidian/topics/consciousness-and-mathematics.md
+- **Notes**: Every OLD/NEW string is given in full in the review's "Priority list for the driver" section; apply them exactly, re-grepping each OLD (count == 1) and printing the live line first. ai_system: append the model you actually run only if it is ABSENT from the whole string; ai_modified from `date -u`. Changelog entry `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW; sync; verify the Hugo copy. Pronoun and next-sentence check after each replacement. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds parsimony appeals on either side (`tenets.md` L145); never concede epiphenomenalism.
+  - (2a) L118: the regress answers the ascent objection only for a mathematician who can identify each F', and it leaves the consistency objection standing. Add Benacerraf's identification condition (the argument yields at most a disjunction). Make the creative-ascent claim the Map's doubt, noting that the step which adds a system's Gödel sentence is itself mechanical. +76.
+  - (2b) References: add Benacerraf 1967 above the existing 1973 entry and renumber. +13.
+  - (2c) L114: "any sufficiently powerful formal system" becomes "any consistent, sufficiently powerful formal system". +1.
+  Run a (surname, year) orphan check afterwards: Benacerraf 1967 and 1973 are separate entries, both cited. Do not apply the review's lower-priority list here.
 
 ### ✓ 2026-11-29: `topics/self-reference-and-the-limits-of-physical-description` L92, L124 and L140 say undecidability defeats causal closure, against its own L94; L140's parsimony clause binds only the critic; L138 states Masanes Born-rule uniqueness without the published challenge `mathematical-structure-of-the-consciousness-physics-interface` records
 - **Type**: refine-draft
