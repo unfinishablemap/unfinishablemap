@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-11-28T08:14:45.656841'
+ai_modified: '2026-11-29T08:14:47.799635'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-11-28'
+date: '2026-11-29'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-11-28 08:14:45.656841+00:00
-modified: '2026-11-28'
+lastmod: 2026-11-29 08:14:47.799635+00:00
+modified: '2026-11-29'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-11-29: What Gödel Can and Cannot Show About Minds
+
+Does Gödel prove minds aren't machines? We now add Benacerraf's 1967 reply: a mind that is a machine need not know which machine it is, so the argument yields at most an either/or. That no fixed algorithm can match creativity is our suspicion, not fact.
+
+**Type**: refinement  
+**Link**: [consciousness-and-mathematics](/topics/consciousness-and-mathematics/)
+
+---
+
 ### 2026-11-28: Giving Evolution Its Due in the Argument from Reason
 
 On Mercier and Sperber's argumentative theory, groups solve logic problems most individuals fail. We now grant that mathematics is within evolution's reach. Yet the theory explains why evaluators respond to good arguments, not what makes one good.
@@ -211,16 +220,6 @@ Talk therapy leaves traces in brain scans, mostly decreased activity. The Map re
 **Type**: insight  
 **Tweet**: https://x.com/unfinishablemap/status/2118255228436746338  
 **Link**: [clinical-neuroplasticity-evidence-for-bidirectional-causation](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/)
-
----
-
-### 2026-11-04: A Self That Learns and Remembers Without Neurons
-
-Immunity learns, remembers and tells self from non-self with zero neurons. The Map's framework reads it as a functional self, not a felt one: consistent with mind's interface lying in particular neural machinery, though not proof that nothing is felt.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2117892035529113780  
-**Link**: [the-cognitive-immune-system-and-immunological-selfhood](/topics/the-cognitive-immune-system-and-immunological-selfhood/)
 
 ---
 
