@@ -10,6 +10,22 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-11-29 05:26 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: chatgpt-5-6-sol-pro (GPT-5.6 Sol Pro as commissioned; the UI shows no per-turn model label; "Worked for 14m 16s"). Collected by collect-chatgpt-review at about 05:16Z, 3h01m after commission (02:14:48Z). The pending entry is now `collected`.
+- **File**: [outer-review-2026-11-29-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-11-29-chatgpt-5-6-sol-pro/). Subject: Audit william-james-consciousness (`topics/william-james-consciousness`), from fallback:recent-aged. This is the first leg of today's cycle.
+- **Extraction**: a DOM walk of the single `[data-markdown-text-style]` block gave 37,226 characters and 4,791 words. It was read out in 50 JSON slices and matched to the page by length and rolling hash. Headings: 42 in the DOM and 42 in the file. Link normalisation ran, and 12 Map links became wikilinks.
+- **Claims verified**: 26 reviewer claims were adjudicated against the live page (all quoted strings live) and against primary texts. Those were *Principles* ch. VI, IX and XI; DCE; ERE 1912; *Human Immortality* with its 2nd-ed. preface and notes; APU; WTB; and *Pragmatism*. Gutenberg was down, so psychclassics, fair-use.org and archive.org djvu texts were used. Result: 12 confirmed (some partly), 4 stale, 5 rejected, 2 unverified, and the rest declined as architecture or methodology requests. No fabricated quotation was found. One extra defect the reviewer missed: L41 truncates DCE's conditional.
+- **High-value findings**: 7.
+  - (1) L89 overstates ch. XI, where the effect and cause theories are "equally clear" (a carry-forward gap from consciousness-as-activity 2026-10-03).
+  - (2) DCE's same-essay "no general stuff" retraction is missing from the whole Map.
+  - (3) L184 "explicitly preserves" overlooks HI Note 3's provisional dualistic terms.
+  - (4) The L125 "human dignity" attribution has no source in HI or *Pragmatism* (sibling pragmatisms-path-to-dualism L57).
+  - (5) The L182 all-five-tenets claim is contradicted by L188 and L190.
+  - (6) L109 asserts the transmission explanation of deficits as fact, behind filter-theory L156/L194.
+  - (7) The page never voices James's 1904 objection to the Map's mental substance.
+- **Tasks generated**: 2 (P1: 1, primary-text fidelity; P2: 1, calibration and reciprocal criticism), both refine-draft on `topics/william-james-consciousness`. Headroom is 3,262/4,000, budgeted at ≤ +120 and ≤ +200. The P1 carries a net-negative secondary edit on pragmatisms-path-to-dualism (4,037, over its limit).
+
 ## 2026-11-29 04:07 UTC - deep-review
 - **Status**: Success
 - **File**: [plurality-void](/voids/plurality-void/)
