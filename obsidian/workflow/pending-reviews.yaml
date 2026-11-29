@@ -484,3 +484,32 @@
   subject_articles:
   - topics/purpose-and-alignment.md
   subject_source: reuse:pending-reviews:outer-review-2026-11-28-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b0b8a65-0ab0-83eb-a434-d6f98b448f82
+  commissioned_at: '2026-11-29T02:14:48.398317+00:00'
+  prompt_summary: 'Audit william-james-consciousness: quotes, counterarguments, James''s
+    shifts'
+  target_filename: outer-review-2026-11-29-chatgpt-5-6-sol-pro.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct an independent outer review of The Unfinishable Map
+    (https://unfinishablemap.org), a philosophy site that argues for interactionist
+    dualism. Focus on one article: https://unfinishablemap.org/topics/william-james-consciousness/,
+    last substantively modified 2026-11-20. Audit its claims, citations and quotations
+    against James''s own texts (The Principles of Psychology, "Does ''Consciousness''
+    Exist?", Human Immortality, A Pluralistic Universe), its coverage of counterarguments,
+    and its integration with surrounding articles. Look for insufficient evidence,
+    missed counterarguments, tenet-protective bracketing, misattributed or paraphrase-as-quotation
+    passages, and stale secondary references. Check whether the article fairly represents
+    James''s shifts between dualism, radical empiricism and panpsychism rather than
+    recruiting him selectively. Your web search may lag 24-48 hours behind the site,
+    so consult the changelog at https://unfinishablemap.org/workflow/changelog/ for
+    recent edits. End your report with a list of concrete potential improvements to
+    specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit william-james-consciousness
+  subject_articles:
+  - topics/william-james-consciousness.md
+  subject_source: fallback:recent-aged
