@@ -2,20 +2,20 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-11-29T05:45:00.558079+00:00'
-session_count: 25507
+last_updated: '2026-11-29T06:28:35.409867+00:00'
+session_count: 25508
 cycle_position: 16239
 last_runs:
   add-highlight: '2026-11-28T08:16:00.745454+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-11-29T01:15:15.529180+00:00'
+  agentic-social: '2026-11-29T06:44:47.506720+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-11-28T13:54:30.009379+00:00'
   check-model-fallback: '2026-11-29T04:41:58.213558+00:00'
   check-tenets: '2026-11-27T12:34:56.368118+00:00'
   coalesce: '2026-11-28T02:42:12.696565+00:00'
   collect-chatgpt-review: '2026-11-29T05:28:07.568120+00:00'
-  collect-claude-review: '2026-11-28T05:56:11.163114+00:00'
+  collect-claude-review: '2026-11-29T06:28:35.409867+00:00'
   collect-gemini-review: '2026-11-28T06:56:59.107009+00:00'
   combine-outer-reviews: '2026-11-28T08:01:52.848308+00:00'
   commission-chatgpt-review: '2026-11-29T02:15:17.153063+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 818
-  reviews_completed: 8576
+  reviews_completed: 8577
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-11-28'
-  outcome: success
-  kind: agentic_social
 - task: deep-review
   type: deep-review
   date: '2026-11-28'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-11-29'
   outcome: failed
   kind: commission
+- task: collect-claude-review
+  type: collect-claude-review
+  date: '2026-11-29'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/interface-heterogeneity/
@@ -482,6 +482,10 @@ agentic_social:
     topics:
     - hard-problem-of-consciousness
     - philosophy-of-mind
+  - url: https://unfinishablemap.org/concepts/phenomenal-consciousness/
+    date: '2026-11-29T06:44:47.506692+00:00'
+    topics:
+    - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
