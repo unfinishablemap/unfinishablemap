@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-29 08:52:56+00:00
+ai_modified: 2026-11-29 09:27:15.996528+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-29'
-lastmod: 2026-11-29 08:52:56+00:00
+lastmod: 2026-11-29 09:27:15.996528+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-29 09:27 UTC - coalesce
+- **Status**: Success (abandoned, no merge candidate; driver delta check, no fork)
+- **Delta since the last coalesce** (`2dd6655a`, 2026-11-28T02:42Z): `git diff --diff-filter=ADR` over topics, concepts, voids, apex and `archive/` is empty. 26 pages were edited. By `analyze_length`, five shrank, all trivially:
+  - `concepts/introspection`: 3,489→3,467 (−22)
+  - `topics/pragmatisms-path-to-dualism`: 4,037→4,031 (−6; still OVER the 4,000 hard limit)
+  - `topics/temporal-consciousness-structure-and-agency`: 3,896→3,889 (−7)
+  - `topics/dualism-channel-width-axis`: 3,995→3,994 (−1)
+  - `topics/non-temporal-consciousness`: 4,039→4,038 (−1; OVER)
+  None can absorb a partner. Every other page held or grew.
+- **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125, all unchanged.
+- **Finding**: overlap and length-fit remain disjoint (eighth consecutive no-op). Relief must come from `/archive`, `/condense` or a cap raise.
+- **Archived**: none
 
 ## 2026-11-29 08:52 UTC - refine-draft
 - **Status**: Success
