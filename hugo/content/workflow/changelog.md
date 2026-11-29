@@ -1,14 +1,38 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-29 00:05:00+00:00
+ai_modified: 2026-11-29 01:44:09+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-29'
-lastmod: 2026-11-29 00:05:00+00:00
+lastmod: 2026-11-29 01:44:09+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-29 01:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [self-reference-and-the-limits-of-physical-description](/topics/self-reference-and-the-limits-of-physical-description/)
+- **Task**: P2 "`topics/self-reference-and-the-limits-of-physical-description` L92, L124 and L140 say undecidability defeats causal closure, against its own L94 …" (optimistic 2026-11-29 00:05Z, mathematics wing, Priority List items 1a–1d and 4c)
+- **Review file**: [optimistic-2026-11-28-mathematics-wing](/reviews/optimistic-2026-11-28-mathematics-wing/)
+- **Original score**: n/a (`scripts/curate.py` absent); review-driven
+- **Length** (`analyze_length`, body-only): 3,206 → 3,282 of 4,000 (+76, as predicted). Headroom under the `>=` gate: 717.
+- **Source check (1a)**: re-fetched the arXiv API abstracts of Cubitt, Pérez-García & Wolf, 1502.04135v3 (short) and 1502.04573v5 (full). The short abstract says the construction builds "a Hamiltonian whose ground state encodes the evolution of a quantum phase-estimation algorithm followed by a universal Turing Machine. The spectral gap depends on the outcome of the corresponding Halting Problem", and that "there exist models for which the presence or absence of a spectral gap is independent of the axioms of mathematics". The NEW 1a wording claims nothing beyond that. The point that a deterministic machine fixes its every next state is a general fact about Turing machines and is not attributed to the paper.
+- **Anchor check (4c)**: `tools.sync.wikilinks.heading_anchor_slug("Born Rule Uniqueness: A Contested Derivation")` on the live L58 heading of [mathematical-structure-of-the-consciousness-physics-interface](/topics/mathematical-structure-of-the-consciousness-physics-interface/) → `born-rule-uniqueness-a-contested-derivation`. That page's L62 reads "That derivation is under live published challenge" (Kent 2023/2025; Stacey 2022), which matches the pipe text.
+- **Changes** (each OLD was grep-counted at 1 and printed live before replacement; each NEW is now at count 1):
+  - (1a) L92. OLD "If that framework is provably incomplete, causal closure is formally unjustified. The strongest objection to dualist causation — "physics leaves no room" — rests on an assumption that physics' own mathematical structure undermines." → NEW "Provable incompleteness does not by itself breach closure, though. The spectral-gap construction encodes the halting problem of a universal Turing machine, and a deterministic machine fixes its every next state even when whether it halts is independent of the axioms of mathematics. What the undecidability results defeat is the hope of a theory that settles every question about its own models; room for dualist causation, if there is any, opens at the outcome level discussed below."
+  - (1b) L124. OLD "they remove the most common objection to consciousness playing a role in quantum foundations. The objection — that physics is causally closed and leaves no room for non-physical influence — requires physics to be formally complete. It is not." → NEW "they weaken the most common objection to consciousness playing a role in quantum foundations. The objection — that physics is causally closed and leaves no room for non-physical influence — needs physics to fix every individual outcome, and the Born rule fixes only their statistics."
+  - (1c) L140, Tenet 5. OLD "Some questions about physical systems are not merely unanswered but formally unanswerable. Dismissing dualism because physicalism seems "simpler" presupposes a completeness that physics' own mathematics disproves." → NEW "Some questions about physics' idealised models are not merely unanswered but formally unanswerable. Parsimony cannot decide for or against dualism while knowledge is this incomplete: the tenet bars dismissing dualism as the less simple view, and bars the Map from claiming simplicity for its own view." The scope now matches L90, and the parsimony clause binds both sides (`tenets.md` L145/L147).
+  - (1d) L116. OLD "Chalmers (1995) demonstrated that Penrose's argument fails" → NEW "Chalmers (1995) argued that Penrose's argument fails".
+  - (4c) L138. OLD "The Masanes et al. (2019) derivation of the Born rule as the *unique* consistent probability rule constrains the interaction further:" → NEW "The Masanes et al. (2019) derivation of the Born rule as the *unique* consistent probability rule, [now under published challenge](/topics/mathematical-structure-of-the-consciousness-physics-interface/#born-rule-uniqueness-a-contested-derivation), constrains the interaction further if it holds:"
+  - Frontmatter: ai_modified → 2026-11-29T01:44:09+00:00. ai_system unchanged, because claude-opus-5-5 is already in the string.
+- **Pronoun and next-sentence checks**: in 1a, "its" and "it" both refer to the machine, and L94 ("Two gap-arguments …") follows on from "the outcome level discussed below". In 1b, "their" refers to "every individual outcome", and the next sentence ("The structural gap where consciousness might act …") still reads correctly. In 1c, "its own view" refers to the Map's. In 4c, "it" in "if it holds" refers to the derivation. In 1d, the next sentence (Penrose "pointed to a false culprit") still follows.
+- **Not touched (coordination)**: L100 ("Where the undecidability results establish *that* statistical closure leaves the outcome level open") was checked at count 1 and left alone, because the open P3 "Sibling pages repeat two attribution errors…" (~L4807, item 2) owns it and will verify Tonetto first. The L92 and L124 wording keeps the outcome-level route as the only route and asserts nothing about Tonetto.
+- **Dependents listed, not edited**: [authority-of-form](/apex/authority-of-form/) L90 still reads "The self-reference article shows that the objection requires physics to be formally complete and that it is not". It now misdescribes this page. [causal-closure](/concepts/causal-closure/) L134 still reads "[Gödel-type results and Lawvere's fixed-point theorem](/topics/self-reference-and-the-limits-of-physical-description/) show that the assumption of complete physical explanation is formally unjustified—self-referential obstruction prevents any sufficiently rich physical theory from determining its own measurement outcomes". It is owned by an open P3, with 6 words of headroom.
+- **Residual seams on this page (not in the given strings, so left for a later pass)**: (i) L92 still opens "The Map acknowledges this distinction and argues it *strengthens* rather than weakens the philosophical case", but the sentences that supported "strengthens" are gone. (ii) The L48 lead still says the findings "appear to undermine the assumption that physical theory can provide complete causal explanations". This is a hedged fifth locus of the same conflation. (iii) L126's "the defeater's removal alone" now follows L124's "weaken". It still holds a fortiori, and four optimistic reviews quote it verbatim, so it was kept.
+- **Reasoning-mode**: the engagement with the causal-closure objection at L124 is Mode One. It uses the formalism's own terms: the Born rule fixes statistics, not outcomes. L96/L98 already mark the residue, since Bohmian or many-worlds closure is bought by metaphysical commitment. The L140 parsimony clause is Mode Three, framework-boundary marking, and binds both sides.
+- **Style checks**: no "This is not X. It is Y." in any NEW string; "load-bearing" count 0; the one new wikilink is piped.
+- **Published**: yes
 
 ## 2026-11-29 00:05 UTC - optimistic-review
 - **Status**: Success
