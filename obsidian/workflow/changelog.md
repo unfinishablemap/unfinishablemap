@@ -1,9 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-29T04:07:34+00:00
+ai_modified: 2026-11-29T06:25:54+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-11-29 06:25 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (Research; 302 sources, 15m 54s). Collected by collect-claude-review at about 06:13Z, 2h59m after commission (03:14:28Z). The pending entry is now `collected`.
+- **File**: [[reviews/outer-review-2026-11-29-claude-fable-5-2]]. Subject: Audit william-james-consciousness (`topics/william-james-consciousness`), reused from the ChatGPT leg; this is the second leg of today's cycle.
+- **Extraction**: the artifact panel's largest `.standard-markdown` gave 60,302 characters, 7,763 words and 15 headings. The body was stable at 50,644 DOM characters across 10s. It was downloaded by Blob, with the first and last lines checked. Map URLs became 29 wikilinks, and 25 repeat citation tags to the subject page were dropped.
+- **Claims verified**: 32 reviewer claims were adjudicated against the live page and primary texts. Those were *Principles* chs. V, IX, X, XI and XXVI; ERE 1912 (including DCE); *Human Immortality*, with its 2nd-ed. preface and notes; *A Pluralistic Universe*; *The Will to Believe*; and Crossref for the 1905 JPPSM printing and Klein 2025. Verdicts: 11 CONFIRMED (new; 8 on the page, 3 on neighbours), 11 CORROBORATES-EXISTING, 2 STALE, 6 REJECTED (one is a bundle of out-of-scope expansions), 2 unverified leads.
+- **High-value findings**: 5 new.
+  - (1) L97 "Freedom doesn't consist in uncaused decisions" misstates *Principles* ch. XXVI, where the question is whether effort is "an independent variable"; and L99 cuts the "dull rattling" passage before "may not be an illusion … no facts … to stand as arbiter".
+  - (2) L49 drops the 1905 opening, "In opposition to this dualistic philosophy" (ERE p. 137).
+  - (3) L148 "James argues, adopting the dualist hypothesis…" is contradicted by *WTB* §IX, which lists "the causality of conscious states" among options "not forced on us". This revises the ChatGPT leg's STALE verdict on §3.8.
+  - (4) L162/L205: James credited Kant and Schiller (1891), and Bergson (1896) predates him.
+  - (5) James's ch. V anti-automaton argument is missing, and the Map's own evolutionary-case page develops it with no link either way.
+  - Also three neighbour drifts: temporal-consciousness "into bits", causal-closure L150, filter-theory L75.
+- **Tasks generated**: 2. P1: 1, a refine-draft on william-james-consciousness owning L3, L47–L49, L97, L99, L148, L150, L162, L186, L205 and References, net ≤ +150, with a zero-word reciprocal link in evolutionary-case. P2: 1, neighbour drift across three files, net ≤ 0 on causal-closure (3,498/3,500).
+- **Addenda**: 2. The ChatGPT P1 gets corroboration and the ch. XI "perfectly natural" evidence. The ChatGPT P2 gets corroboration, the L111 "established" fix, PU's "Souls have worn out…" with James's "innings again" sentence, and L141 upgraded to required.
+- **Convergence**: both reviewers flag the L41 truncation, L89, L43, L125, L176, L182, L184, L109, the missing reciprocal criticism, stale secondary literature, and context-pair/diachronic methodology. combine-outer-reviews should see strong convergence.
 
 ## 2026-11-29 05:26 UTC - outer-review
 - **Status**: Success

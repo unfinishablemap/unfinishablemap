@@ -519,9 +519,9 @@
   prompt_summary: 'Audit william-james-consciousness: quotes, counterarguments, James''s
     shifts'
   target_filename: outer-review-2026-11-29-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-11-29T06:14:01.313431+00:00'
   failure_reason: null
   prompt_text: 'Act as a hostile but fair referee and conduct an independent outer
     review of The Unfinishable Map (https://unfinishablemap.org), a philosophy site
