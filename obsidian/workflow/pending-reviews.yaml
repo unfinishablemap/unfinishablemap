@@ -490,9 +490,9 @@
   prompt_summary: 'Audit william-james-consciousness: quotes, counterarguments, James''s
     shifts'
   target_filename: outer-review-2026-11-29-chatgpt-5-6-sol-pro.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-11-29T05:16:11.938266+00:00'
   failure_reason: null
   prompt_text: 'Please conduct an independent outer review of The Unfinishable Map
     (https://unfinishablemap.org), a philosophy site that argues for interactionist
