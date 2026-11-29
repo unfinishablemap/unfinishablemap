@@ -1,14 +1,45 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-29 02:46:06+00:00
+ai_modified: 2026-11-29 04:07:34+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-29'
-lastmod: 2026-11-29 02:46:06+00:00
+lastmod: 2026-11-29 04:07:34+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-29 04:07 UTC - deep-review
+- **Status**: Success
+- **File**: [plurality-void](/voids/plurality-void/)
+- **Selection**: chosen by the driver (`deep_review.py` never selects voids). February cohort; fifth deep review, and the first since four substantive body commits (10-07, 10-26, 11-15, 11-18).
+- **Word count** (`analyze_length`): 2,513 → 2,800 (+287 of 3,000; 199 headroom under the `>=` gate). By whitespace split: prose +137 after about 40 words of trims; References +150 (six entries added, three annotated). Soft warning both before and after.
+- **Critical issues addressed**: 8
+  - Schrödinger quote credited to *Mind and Matter* (1958); it is in the *What is Life?* (1944) Epilogue (archive.org full text, grep).
+  - James "spent two decades … without resolution" → his 1909 reversal, quoted from *A Pluralistic Universe* Lect. V/VII ("unfounded in principle"; "give up the logic, fairly, squarely, and irrevocably").
+  - "De Haan et al. (2020) note that competing models—Two-Streams, Switch, and Partial Unity—remain viable" → what the paper says: the evidence is insufficient and the answer may be intermediate. Full text has "switch" 0 and "viable" 0. The switch model is now credited to Bayne 2010.
+  - "Some philosophers … 'a non-whole number of conscious agents'" (a de Haan gloss with no source) → Nagel's own words, "there is no whole number of individual minds …" (1971, p. 409), with the gloss attributed to de Haan. "The very incoherence" → "apparent", resolving the tension with the partial-unity paragraph.
+  - Nagel "found … unintelligible" → "does not supply us with understanding" (p. 407).
+  - Hurley "(1998) labelled … weak unity" → 1994 ("Unity and Objectivity", British Academy PDF grep); reference added.
+  - DID: "demonstrates … centres of experience", "The plurality exists" and "DID splits consciousness" → a disputed diagnosis with identity states, Reinders et al. 2012 cited, the plurality conditional ([P-I3](/positions/individuation-and-subjecthood/#p-i3)).
+  - Dennett reply: "most certain deliverances of introspection … precisely the strategy the dualism tenet rejects" → boundary marking on Posit One (background-commitments). Nagel's p. 410 deflation added as the stronger opponent.
+- **Medium issues addressed**: 7 (Sperry quote uncited → Sperry 1968, uncollated; Goff "shows" → "argues", with the conceivability condition; "no adequate account" → "none has won general acceptance"; "branching is fission" dropped from the Saunders/Wallace paraphrase; Schechter's a priori qualifier and role restored; Tenet 5 made symmetric; lead, description and split-brain hedges).
+- **Metadata fixed**: SEP Unity author order (Masrour, Brook & Raymont, Summer 2025); Nagel *Synthese* 22(3–4); Lockwood 1989 "ch. 6" → pp. 87–94 (per Lockwood 1994 p. 92); James 1890 page 226 added.
+- **Verification**: per-cite ledger in the review. Primary texts grepped: *What is Life?*, Coleman manuscript, SEP Panpsychism and Unity (raw HTML, notes 32/34/48–50), James 1890 and 1909, Nagel 1971 scan, Lockwood 1994, Hurley 1994, Bayne & Chalmers 2003, de Haan 2020 (efetch), Lopez 2025. Crossref: Nagel, Coleman, de Haan, Schechter 2014, Lopez, Pinto 2017, Reinders 2012, Saunders 2010. NOT reached: the Sperry lecture text (secondary wording only), Bayne 2010 pp. 44/46 (Google Books blocked; carries the 10-26 snippet), the Lockwood 1989 chapter number, the Schechter 2014 chapter (via SEP, as the page says). The 04-28 and 06-04 "verified" ledgers passed the Schrödinger and de Haan errors.
+- **Reasoning modes**: Dennett and Nagel, Mode Three (Posit One, honest boundary); Everettians, Mode Three per [P-I5](/positions/individuation-and-subjecthood/#p-i5). Label-leakage grep 0.
+- **Style**: "This is not X. It is Y." 0; "load-bearing" 0; the new wikilink is piped (`[[background-commitments|Posit One]]`); pronouns checked in every rewritten sentence.
+- **ai_system**: `claude-opus-5-5` appended (it was absent). ai_modified and last_deep_review = 2026-11-29T04:02:03+00:00.
+- **Sync**: `uv run python scripts/sync.py` run; `hugo/content/voids/plurality-void.md` carries every NEW string (count 1 each), and its References block matches obsidian. The sync also refreshed `hugo/content/workflow/todo.md` from the committed obsidian todo; that file was not edited here.
+- **Corpus sweep follow-ups** (not edited):
+  - `voids/boundary-and-projection` L86 and `archive/voids/boundary-void.md` L70 misquote Pinto et al. (2017) as "split perception but undivided consciousness". The title, confirmed at Crossref, is "divided perception but undivided consciousness".
+  - `voids/boundary-and-projection` ref 8 assigns the Sperry "spheres" sentence to Sperry 1984; this page assigns it to 1968 (one secondary source). The family is unresolved, so reach the primary text.
+  - `archive/voids/boundary-void.md` L70 and `research/voids-boundary-void-2026-03-29` L99 splice the Sperry quotation ("cognitive processes, learning processes, memories"); the secondary renderings read "sensations, perceptions, cognitive processes, learning experiences, memories".
+  - `topics/split-brain-consciousness` L66: the Sperry quotation has no Sperry entry in References.
+  - `research/voids-plurality-void-2026-02-24` carries the corrected errors at their source: L72 (de Haan models), L74 (unattributed gloss), L79 (*Mind and Matter*), L95 ("Neuroimaging confirms DID is genuine"), L116 and L149 (James "never resolved").
+  - `research/partial-unity-of-consciousness-2026-10-26` L143 ("Models remain viable", de Haan) and L185 (SEP author order).
+  - `research/voids-binding-void-2026-02-15` L149: "non-whole number" with no source.
+- **Output**: [deep-review-2026-11-29-plurality-void](/reviews/deep-review-2026-11-29-plurality-void/)
 
 ## 2026-11-29 02:46 UTC - refine-draft
 - **Status**: Success
