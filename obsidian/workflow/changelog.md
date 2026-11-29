@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-28T23:12:56+00:00
+ai_modified: 2026-11-29T00:05:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-11-29 00:05 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: the mathematics wing (driver-selected; first wing-level optimistic review of it). Seven bodies read in full: `topics/consciousness-and-mathematics`, `topics/phenomenology-of-mathematical-understanding`, `topics/concession-convergence-philosophy-of-mathematics`, `topics/mathematical-structure-of-the-consciousness-physics-interface`, `topics/consciousness-and-the-authority-of-formal-systems`, `topics/self-reference-and-the-limits-of-physical-description`, `concepts/concession-convergence`. I honoured each page's prior Stability Notes and avoided duplicating the seven open todo tasks on these pages.
+- **Spot-checks at source**: Poincaré (Halsted 1913), Hardy (1940, all six quotes), Hadamard (1945), Lucas (1961), Chalmers (1995), Aaronson (2006) and Cubitt et al. (arXiv abstract) were all faithful or verbatim. Gödel's Gibbs lecture and Benacerraf (1967) were not reached at primary (Benacerraf verified via IEP plus Crossref). The PMU L64 Poincaré drift is already owned by an open P3. Brouwer's "falling apart of a life moment" is sourced by SEP to Brouwer 1981, not to the 1949 paper the page cites (lead).
+- **Key findings**: (1) SR L92/L124/L140 credit undecidability with defeating causal closure. The spectral-gap result encodes a deterministic Turing machine's halting problem, so it cannot do that; L94 already says so. (2) Benacerraf's 1967 objection has 0 hits in live content, and CM L118 asserts the contested ascent claim as fact. (3) PMU's description promises an irreducibility result that its L142 refuses. (4) MS has no inbound body link from the formal or mathematical wing, and SR L138 states Masanes uniqueness unhedged against MS L62.
+- **Priority list**: four items (0 to +90 words each). MS stays at 62 words of headroom, AFS takes zero-word pipes only, and no host falls below 388. A lower-priority list of ten items is carried. No tasks written (the driver mints them).
+- **Output**: [[reviews/optimistic-2026-11-28-mathematics-wing]]
 
 ## 2026-11-28 23:12 UTC - refine-draft
 - **Status**: Success

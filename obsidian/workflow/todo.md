@@ -4815,6 +4815,7 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: analyze_length at 06:27Z (gate is >=): narrative-coherence 2,422 of 3,500; self-reference-and-the-limits-of-physical-description 3,206 of 4,000; the-quantitative-comprehension-void 2,427 of 3,000; born-rule-and-the-consciousness-interface NOT measured (measure first; it is a hub near its gate: net <= 0 there). Aim net <= +15 per file.
 - **Coordination**: read the deep review's findings and the repaired wording on `topics/consciousness-and-probability-interpretation` first, and match it. Grep todo.md for other open tasks naming these four pages and leave their sentences alone. No browser tools.
 - **Notes**: FOUR FILES, report each by name. VERIFY BEFORE EDITING by curl/WebFetch (record bot-blocked sources as not obtained). (1) narrative-coherence: "Research by Tversky and Kahneman (1983) demonstrated that the conjunction fallacy... occurs because narrative coherence overrides formal logic" (the phrase "narrative coherence overrides formal logic" is count 1 at mint): the 1983 paper attributes the fallacy to the representativeness heuristic; "narrative coherence" is the Map's gloss. Fetch the paper's abstract or full text (Psychological Review 90(4)), state what it reports in its terms, and mark the narrative-coherence reading as the Map's interpretation. "Persists even among statistically literate subjects" has no figure: the deep review verified from the full text that decision-science doctoral students erred about as often as naive undergraduates and that 36% of statistics-trained graduates still erred in a transparent test: re-verify and use a figure, or soften. (2) self-reference-and-the-limits-of-physical-description: "Where the undecidability results establish *that* statistical closure leaves the outcome level open" contradicts the same page's "the leg says nothing about a finite model of a finite brain"; Tonetto does not say outcome-level openness follows from undecidability: reconcile the page with itself and with what Tonetto says (the deep review verified his phrase "statistical closure with outcome-level openness" in a Wayback copy of the PhilArchive record). Its gloss of the probability page, "probabilistic calculation consciousness demonstrably cannot perform", is stronger than that page now reads: re-read the live target and match it. (3) Tonetto versioning, on self-reference and born-rule-and-the-consciousness-interface: the quoted phrase is verbatim only to the PhilArchive version; the Zenodo version dated 2026-09-09 reads "statistical constraint and outcome-level openness": fetch the Zenodo record, confirm, and date or version the quotation wherever it is used (grep "outcome-level openness" across obsidian/topics, concepts, apex: fix on these files, LIST others). (4) the-quantitative-comprehension-void: "roughly triples when problems use natural frequencies": the size is right (Gigerenzer & Hoffrage 1995: 16% to 46% Bayesian answers, 60 untrained students) but the paper's term is "frequency formats": use the paper's term or gloss it. Do not turn any correction into support for the Map; never concede epiphenomenalism. Locate each edit by quoted string, print the live line; pronoun check after each replacement; (surname, year) orphan check. ai_modified from `date -u`; append the running model id to ai_system only if ABSENT anywhere in the string. Changelog before `uv run python scripts/sync.py`; verify hugo copies. No "This is not X. It is Y."; no "load-bearing".
+  DRIVER ADDENDUM 2026-11-29 00:2xZ: a P2 minted from optimistic-2026-11-28-mathematics-wing rewrites self-reference L92/L124/L140 (undecidability does not breach closure; the outcome-level leg is the only route). If that P2 has landed (grep L92 for "Provable incompleteness does not by itself breach closure"), make the item (2) L100 fix agree with its wording.
 
 ### P3: `concepts/channel-class-taxonomy` carries the same ordering contradiction just fixed on the channel-width page ("siblings, not ancestors" against "basis-choice is wider, candidate-generation is wider still"); `topics/four-quadrant-dualism-taxonomy` still summarises the floor as "Saad selection-only" without the Born-reading qualifier
 - **Type**: refine-draft
@@ -8243,6 +8244,67 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - Strawson: the learning argument was the note's own inference.
   - The unawareness note L71: mark the quoted description as superseded by "cannot verify its own completeness from within".
   Sync; verify Hugo.
+
+### P2: `topics/self-reference-and-the-limits-of-physical-description` L92, L124 and L140 say undecidability defeats causal closure, against its own L94; L140's parsimony clause binds only the critic; L138 states Masanes Born-rule uniqueness without the published challenge `mathematical-structure-of-the-consciousness-physics-interface` records
+- **Type**: refine-draft
+- **File**: obsidian/topics/self-reference-and-the-limits-of-physical-description.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-11-29 00:05Z (mathematics wing), Priority List items 1 and 4c
+- **Generated**: 2026-11-29
+- **Review file**: reviews/optimistic-2026-11-28-mathematics-wing.md
+- **Headroom**: 3,206/4,000 by analyze_length at 00:2xZ; items 1a–1c +69, 1d ±0, 4c +7 = +76, leaving 717. Re-measure.
+- **Coordination**: the open P3 "Sibling pages repeat two attribution errors just fixed on `topics/consciousness-and-probability-interpretation`" (~L4807, File `concepts/narrative-coherence`) owns THIS page's L100 in its item (2) ("Where the undecidability results establish *that* statistical closure leaves the outcome level open"). Order-independent CHECK: grep L100's string. If it is still present, do NOT edit L100 here (that task verifies Tonetto at source first); if it is gone, read its replacement and make your L92/L124 wording agree with it. Dependents to LIST, not edit: apex L90 ("the objection requires physics to be formally complete and that it is not") and `concepts/causal-closure` L134 (open P3; 6 words of headroom).
+- **Notes**: Every OLD/NEW string is given in full in the review's "Priority list for the driver" section; apply them exactly, re-grepping each OLD (count == 1) and printing the live line first. ai_system: append the model you actually run only if it is ABSENT from the whole string; ai_modified from `date -u`. Changelog entry `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW; sync; verify the Hugo copy. Pronoun and next-sentence check after each replacement. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds parsimony appeals on either side (`tenets.md` L145); never concede epiphenomenalism.
+  - (1a) L92: provable incompleteness does not by itself breach closure. The spectral-gap construction encodes a universal Turing machine's halting problem, and a deterministic machine fixes its every next state even when whether it halts is independent of the axioms. +43.
+  - (1b) L124: "remove" becomes "weaken", and "requires physics to be formally complete. It is not." becomes "needs physics to fix every individual outcome, and the Born rule fixes only their statistics". +6.
+  - (1c) L140: scope the unanswerable questions to physics' idealised models, matching L90. The parsimony clause must bind both sides. +20.
+  - (1d) L116: "demonstrated" becomes "argued". ±0.
+  - (4c) L138: pipe "now under published challenge" to `mathematical-structure-of-the-consciousness-physics-interface#born-rule-uniqueness-a-contested-derivation`, and add "if it holds". +7. Verify the anchor with `tools.sync.wikilinks.heading_anchor_slug` against the live heading.
+  Do not apply the review's lower-priority list here.
+
+### P2: `topics/consciousness-and-mathematics` omits Benacerraf's 1967 objection to the Gödelian argument (0 hits in live content) and asserts L118 "an ascent no fixed algorithm can replicate" as fact, though Lucas (1961) grants a "Gödelizing operator"
+- **Type**: refine-draft
+- **File**: obsidian/topics/consciousness-and-mathematics.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-11-29 00:05Z (mathematics wing), Priority List item 2
+- **Generated**: 2026-11-29
+- **Review file**: reviews/optimistic-2026-11-28-mathematics-wing.md
+- **Headroom**: 3,269/4,000 by analyze_length at 00:2xZ; +90 across 2a–2c, leaving 640. Re-measure.
+- **Caution**: STABILITY (deep-review 2026-09-27): keep the split between the consistency and ascent objections that review preserved; 2a refines it and keeps it. Verify Benacerraf (1967) "God, the Devil, and Gödel", *The Monist* 51(1), 9–32, at the primary text if reachable (PhilPapers/JSTOR/archive.org). If it is not reachable, keep the NEW string as a paraphrase WITHOUT quotation marks (the content source is IEP quoting Wright 1995; Crossref confirms the metadata) and say so in the changelog. The Lucas "Gödelizing operator" wording was verified at source by the review: re-grep it in the Lucas text if you quote it.
+- **Notes**: Every OLD/NEW string is given in full in the review's "Priority list for the driver" section; apply them exactly, re-grepping each OLD (count == 1) and printing the live line first. ai_system: append the model you actually run only if it is ABSENT from the whole string; ai_modified from `date -u`. Changelog entry `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW; sync; verify the Hugo copy. Pronoun and next-sentence check after each replacement. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds parsimony appeals on either side (`tenets.md` L145); never concede epiphenomenalism.
+  - (2a) L118: the regress answers the ascent objection only for a mathematician who can identify each F', and it leaves the consistency objection standing. Add Benacerraf's identification condition (the argument yields at most a disjunction). Make the creative-ascent claim the Map's doubt, noting that the step which adds a system's Gödel sentence is itself mechanical. +76.
+  - (2b) References: add Benacerraf 1967 above the existing 1973 entry and renumber. +13.
+  - (2c) L114: "any sufficiently powerful formal system" becomes "any consistent, sufficiently powerful formal system". +1.
+  Run a (surname, year) orphan check afterwards: Benacerraf 1967 and 1973 are separate entries, both cited. Do not apply the review's lower-priority list here.
+
+### P3: `topics/phenomenology-of-mathematical-understanding` description says the Ramanujan exhibit reveals consciousness "as irreducible to formal structure", which its own L142 refuses; L148 files under Dualism a non-identity a physicalist also grants; L90 "demonstrates" overstates
+- **Type**: refine-draft
+- **File**: obsidian/topics/phenomenology-of-mathematical-understanding.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-11-29 00:05Z (mathematics wing), Priority List item 3
+- **Generated**: 2026-11-29
+- **Review file**: reviews/optimistic-2026-11-28-mathematics-wing.md
+- **Headroom**: 3,588/4,000 by analyze_length at 00:2xZ; +23 body words, leaving 388. The description edit costs no body words. Re-measure.
+- **Caution**: do NOT touch L142 ("epiphenomenal commentary"), which 07-07 bedrock protects, or L64, which the open Poincaré P3 owns. The page's refrain at L46 ("the *explanandum*, never the proof") is the model for 3c.
+- **Notes**: Every OLD/NEW string is given in full in the review's "Priority list for the driver" section; apply them exactly, re-grepping each OLD (count == 1) and printing the live line first. ai_system: append the model you actually run only if it is ABSENT from the whole string; ai_modified from `date -u`. Changelog entry `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW; sync; verify the Hugo copy. Pronoun and next-sentence check after each replacement. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds parsimony appeals on either side (`tenets.md` L145); never concede epiphenomenalism.
+  - (3a) frontmatter description: the variation and the exhibit TEST what the phenomenology can and cannot show; they do not reveal irreducibility.
+  - (3b) L90: "demonstrates" becomes "suggests".
+  - (3c) L148: add that a physicalist can grant the non-identity and credit the brain with the contribution, so the variation sets dualism's explanandum rather than proving it. +23.
+  Do not apply the review's lower-priority list here.
+
+### P3: `topics/mathematical-structure-of-the-consciousness-physics-interface` has no inbound main-body link from the formal wing; install two zero-word reciprocal pipes (MS L144 → `consciousness-and-the-authority-of-formal-systems#the-structural-gap`; AFS L111 → MS)
+- **Type**: refine-draft
+- **File**: obsidian/topics/mathematical-structure-of-the-consciousness-physics-interface.md
+- **Secondary files**: obsidian/topics/consciousness-and-the-authority-of-formal-systems.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-11-29 00:05Z (mathematics wing), Priority List items 4a and 4b (4c goes with the self-reference P2 minted alongside)
+- **Generated**: 2026-11-29
+- **Review file**: reviews/optimistic-2026-11-28-mathematics-wing.md
+- **Headroom**: MS 3,937/4,000 (62 words of headroom), so ZERO words: pipes only, visible text unchanged. AFS 3,075/4,000. Re-measure both. If MS reads >= 4,000, stop for that file.
+- **Caution**: MS has three open P3s (Sorkin L76/L78; Tonetto L98/L160; Chalmers–McQueen L116). 4a touches none of their lines; touch nothing else on MS. Use the slug anchor dialect (no spaces) and verify `#the-structural-gap` with `tools.sync.wikilinks.heading_anchor_slug` against the live AFS heading before installing.
+- **Notes**: TWO FILES; report EACH BY NAME with analyze_length before and after. Every OLD/NEW string is given in full in the review's "Priority list for the driver" section; apply them exactly, re-grepping each OLD (count == 1) and printing the live line first. ai_system: append the model you actually run only if it is ABSENT from the whole string; ai_modified from `date -u`. Changelog entry `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW; sync; verify the Hugo copy. Pronoun and next-sentence check after each replacement. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds parsimony appeals on either side (`tenets.md` L145); never concede epiphenomenalism.
+  - (4a) MS L144: pipe "mathematics can only partially capture" to `[[consciousness-and-the-authority-of-formal-systems#the-structural-gap|...]]`.
+  - (4b) AFS L111: pipe "Mathematics constrains how consciousness could interact with physics" to `[[mathematical-structure-of-the-consciousness-physics-interface|...]]`.
 
 ## Completed Tasks
 
