@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-11-29T08:14:47.799635'
+ai_modified: '2026-11-29T08:15:26+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -10,7 +10,7 @@ date: '2026-11-29'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-11-29 08:14:47.799635+00:00
+lastmod: 2026-11-29 08:15:26+00:00
 modified: '2026-11-29'
 related_articles:
 - '[[workflow]]'
@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Does Gödel prove minds aren't machines? We now add Benacerraf's 1967 reply: a mind that is a machine need not know which machine it is, so the argument yields at most an either/or. That no fixed algorithm can match creativity is our suspicion, not fact.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2126953094357352639  
 **Link**: [consciousness-and-mathematics](/topics/consciousness-and-mathematics/)
 
 ---

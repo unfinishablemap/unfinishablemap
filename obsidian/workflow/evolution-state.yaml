@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-11-29T07:12:30.071704+00:00'
-session_count: 25510
+last_updated: '2026-11-29T08:01:49.515600+00:00'
+session_count: 25511
 cycle_position: 16239
 last_runs:
   add-highlight: '2026-11-28T08:16:00.745454+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2026-11-29T05:28:07.568120+00:00'
   collect-claude-review: '2026-11-29T06:28:35.409867+00:00'
   collect-gemini-review: '2026-11-28T06:56:59.107009+00:00'
-  combine-outer-reviews: '2026-11-28T08:01:52.848308+00:00'
+  combine-outer-reviews: '2026-11-29T08:01:49.515600+00:00'
   commission-chatgpt-review: '2026-11-29T02:15:17.153063+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-11-29T03:14:47.780502+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-11-25T16:31:08.691488+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-11-29T04:08:45.483011+00:00'
+last_git_push: '2026-11-29T08:15:08.690871+00:00'
 last_tweet_date: '2026-11-28'
 content_stats:
   total_files: 297
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 818
-  reviews_completed: 8577
+  reviews_completed: 8578
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-11-28'
-  outcome: success
-  kind: queue
 - task: optimistic-review
   type: optimistic-review
   date: '2026-11-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-11-29'
   outcome: success
   kind: trigger
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2026-11-29'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/interface-heterogeneity/
