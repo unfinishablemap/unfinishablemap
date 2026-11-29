@@ -8328,6 +8328,39 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Caution**: use the horn as CM L118 NOW states it, not as the review drafted it. The 02:46Z refine checked Benacerraf (1967) at primary text (archive.org item `paul-benacerraf-god-the-devil-and-godel-1967`; *The Monist* 51(1), 9–32, DOI 10.5840/monist196751112) and corrected the review's second horn. "None that does is one humans could comprehend" is Wright's 1995 gloss via IEP. Benacerraf's own horn is that humans cannot establish (prove) WHICH system does. Paraphrase only, with no quotation marks: the scan's OCR is noisy. The 1967 paper answers Lucas.
 - **Notes**: Re-grep L98 and print it. Add Benacerraf (1967) to the critic list beside Putnam, Boolos and Feferman, with his horn worded to match CM L118 (copy CM's current phrasing). Add the reference entry if the page lists references, and keep the existing Benacerraf (1973) entry separate. Then run a (surname, year) orphan check. Keep L110 ("constrains the space of readings without forcing the dualist one"), which the review names as a strength. ai_system: append the model you actually run only if ABSENT from the whole string; ai_modified from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify Hugo. No "This is not X. It is Y."; no "load-bearing".
 
+### P3: The Sperry/Pinto quotations on the split-brain pages disagree with each other and with their sources: `voids/boundary-and-projection` L86 (and `archive/voids/boundary-void` L70) give Pinto et al. 2017 as "split perception…" when the title is "divided perception but undivided consciousness"; `boundary-and-projection` ref 8 dates the "spheres" sentence to Sperry 1984 while `voids/plurality-void` gives 1968; `archive/voids/boundary-void` L70 splices the Sperry quote ("learning processes"); `topics/split-brain-consciousness` L66 quotes Sperry with no Sperry reference
+- **Type**: refine-draft
+- **File**: obsidian/voids/boundary-and-projection.md
+- **Secondary files**: obsidian/topics/split-brain-consciousness.md, archive/voids/boundary-void.md
+- **Status**: pending
+- **Source**: deep-review 2026-11-29 04:07Z (`voids/plurality-void`), follow-ups
+- **Generated**: 2026-11-29
+- **Review file**: reviews/deep-review-2026-11-29-plurality-void.md
+- **Headroom**: measure boundary-and-projection and split-brain-consciousness with analyze_length first (voids hard 3,000; topics 4,000) and report both. The archive page has no gate. Aim net ≤ +10 per live file.
+- **Caution**: settle the Sperry date at PRIMARY text before you touch any page: the 1968 *American Psychologist* lecture "Hemisphere deconnection and unity in conscious awareness", or the 1984 *Neuropsychologia* paper. The 04:07Z review could NOT reach the lecture; its wording rests on two secondary sources. If neither primary text is reachable, do not change the date on either page. Instead, mark the quote as secondary-sourced and LIST the discrepancy. Pinto et al. 2017 (*Brain* 140(5)) title: "Split brain: divided perception but undivided consciousness". The plurality-void page now has the corrected readings (`reviews/deep-review-2026-11-29-plurality-void.md` ledger), so match it.
+- **Notes**: THREE FILES; report EACH BY NAME.
+  - (1) `boundary-and-projection` L86: correct the Pinto title wording. Ref 8: settle the Sperry year.
+  - (2) `split-brain-consciousness` L66: add the Sperry reference the quote lacks, at the verified year.
+  - (3) `archive/voids/boundary-void` L70: un-splice the Sperry quote and correct Pinto. Keep the archive notice.
+  Re-grep each locus (count == 1) and print the live line. ai_system: append the model you actually run only if ABSENT from the whole string; ai_modified from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify Hugo. No "This is not X. It is Y."; no "load-bearing".
+
+### P3: Research notes behind `voids/plurality-void` carry defects its 2026-11-29 deep review corrected: the seeding note `research/voids-plurality-void-2026-02-24` (L72, L74, L79, L95, L116/L149), `research/partial-unity-of-consciousness-2026-10-26` L143 (de Haan "models remain viable", which the paper never says) and L185 (old SEP author order), and `research/voids-binding-void-2026-02-15` L149 ("non-whole number" in quotation marks with no source; it is de Haan's gloss, not Nagel)
+- **Type**: refine-draft
+- **File**: obsidian/research/voids-plurality-void-2026-02-24.md
+- **Secondary files**: obsidian/research/partial-unity-of-consciousness-2026-10-26.md, obsidian/research/voids-binding-void-2026-02-15.md
+- **Status**: pending
+- **Source**: deep-review 2026-11-29 04:07Z (`voids/plurality-void`), follow-ups
+- **Generated**: 2026-11-29
+- **Review file**: reviews/deep-review-2026-11-29-plurality-void.md
+- **Notes**: Research notes are dated records. Keep the original text and add bracketed dated corrections at each locus pointing to `reviews/deep-review-2026-11-29-plurality-void.md`. Take the corrected readings from that review's verification ledger:
+  - Schrödinger's passage is in *What is Life?* (1944), Epilogue, not *Mind and Matter* (1958).
+  - James (1909, *A Pluralistic Universe*, Lectures V and VII) called his objection "unfounded in principle"; he did not end without resolution.
+  - de Haan et al. 2020 state a consensus that the evidence is insufficient and the answer may be intermediate, and never call the models "viable". The switch model is Bayne's (2010).
+  - Nagel 1971's words: "there is no whole number of individual minds" (p. 409). "Non-whole number" is de Haan's gloss.
+  - Hurley's *weak unity* is 1994 ("Unity and Objectivity"), not 1998.
+  - The SEP unity entry's author order is Masrour, Brook & Raymont (Summer 2025).
+  THREE FILES; report each by name. Re-grep each locus (count == 1) and print the live line. ai_system: append the model you actually run only if ABSENT from the whole string; ai_modified from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify Hugo. No "This is not X. It is Y."; no "load-bearing".
+
 ## Completed Tasks
 
 
