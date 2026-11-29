@@ -37,6 +37,30 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P3: Research Turing's ordinal logics and the mechanist ascent: intuition, ingenuity, Feferman's completeness and Gödel's 1972 objection
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-11-28-mathematics-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-11-28-mathematics-wing Uncovered Subjects 1+6: Turing (1939) locates a non-mechanical step ('intuition' vs 'ingenuity') in recognising ordinal formulae; Feferman (1962) shows transfinite progressions complete only along well-chosen paths; Gödel's 1972 remark that Turing assumed a static mind, and the Wang conversations, show the theorem's author held the first disjunct true but unproved. The historically exact, non-Penrosean version of consciousness-and-mathematics L118's ascent claim. 0 corpus hits for 'ordinal logic' and 'Hao Wang'. Sections at cap: expect a FOLD into consciousness-and-mathematics / self-reference-and-the-limits-of-physical-description. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/turings-ordinal-logics-and-the-mechanist-ascent-2026-11-29.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'turings-ordinal-logics-and-the-mechanist-ascent' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-11-29
+
+### P3: Research Proof, understanding and machine verification: Thurston's 'On Proof and Progress' and the Liquid Tensor Experiment
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-11-28-mathematics-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-11-28-mathematics-wing Uncovered Subjects 2+3: Thurston (1994, Bull. AMS) gives a Fields medallist's first-person account that mathematics aims at human understanding, not proofs; Scholze's Liquid Tensor Experiment reported that Lean formalisation improved his own understanding, which tests apex L82 ('untouched by the mechanisation') and consciousness-and-mathematics L142 and may run AGAINST them; the note must record either outcome honestly. 0 corpus hits for both. Expect a FOLD. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/proof-understanding-and-machine-verification-2026-11-29.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'proof-understanding-and-machine-verification' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-11-29
+
+### P3: Research Field's reliability challenge for mathematical knowledge and whether a dualist knower gains anything
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-11-28-mathematics-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-11-28-mathematics-wing Uncovered Subjects 4: Field (1989) recasts Benacerraf's 1973 dilemma as a demand to explain the reliability of mathematical belief; Clarke-Doane's descendants sharpen it. The corpus has 0 hits for the mathematical reliability challenge (its one 'reliability challenge' hit is introspective). Input to the consciousness-and-mathematics L80/L108 fence; the question is whether a dualist knower has any advantage, and the note must allow that it has none. Expect a FOLD. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/fields-reliability-challenge-and-the-dualist-knower-2026-11-29.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'fields-reliability-challenge-and-the-dualist-knower' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-11-29
+
+### P3: Research Advanced mathematical thought without language networks: Amalric and Dehaene (2016)
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-11-28-mathematics-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-11-28-mathematics-wing Uncovered Subjects 5: Amalric & Dehaene (2016, PNAS) dissociate advanced mathematical reflection from language networks in professional mathematicians, the neural counterpart of Hadamard's wordless-thought survey (phenomenology-of-mathematical-understanding L64). 0 corpus hits for 'Amalric'. The Map should read it as a correlate, not a reduction, and say so. Expect a FOLD. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/mathematical-thought-and-language-networks-2026-11-29.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'mathematical-thought-and-language-networks' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-11-29
+
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
