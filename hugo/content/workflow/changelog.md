@@ -1,14 +1,40 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-29 06:25:54+00:00
+ai_modified: 2026-11-29 07:58:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-11-29'
-lastmod: 2026-11-29 06:25:54+00:00
+lastmod: 2026-11-29 07:58:19+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-11-29 07:58 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-11-29. Subject: `topics/william-james-consciousness` ("Audit william-james-consciousness", `fallback:recent-aged`). Claude reused ChatGPT's subject. Both legs read the live page, which is unchanged since 2026-11-20 at 3,262 of 4,000 words.
+- **Coverage**: 2/2 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2). Gemini was NOT commissioned: it was at full capacity at 04:1xZ and again at the 05:44Z driver retry, so it wrote no pending entry. Its absence is not dissent.
+- **Adjudication first**: every convergent claim was re-checked at source at 07:4xZ: *Principles* chs. V, VI, X, XI and XXVI; DCE; ERE 1912; *Human Immortality*; APU; WTB. No convergent claim was refuted. Two processing errors were found:
+  - (a) The decisive *Will to Believe* passage ("the causality of conscious states … not forced on us") is **§VIII**, not §IX. Corrected in the Claude P1's title, Caution and Notes, and in the calibration task's Notes.
+  - (b) The Claude P2's suggested "net-negative" `causal-closure` L150 wording measures **+2**, which would reach 3,500/3,500. Replaced with a measured net-0 wording.
+- **Clusters**: 12 convergent, 4 convergent-but-stale (Stapp's critics, metaphor not mechanism, the L119 panpsychism bridge, filter-theory's "preserves dualism"), about 20 singletons, and 3 divergences.
+  - Convergent clusters: pure experience made a substance (L35/L41/L174/L178); the open verdict on effort (L89, L99); L43 "neutral monism"; dignity and the consequence lists (L125–L135); Perry (L176); "all five tenets" (L182, L3); the Dualism paragraph (L184); L109; L111 "established"; James's objection to the Map; the Will to Believe (L141/L148/L150); no current scholarship.
+- **Divergences**:
+  - D1: ChatGPT rated quotation accuracy "Strong", but Claude found two stance-flipping truncations (L41, L49). Claude is right.
+  - D2: the ChatGPT processing marked the Will to Believe finding STALE, and the Claude processing overturned it. Claude is right: L148 still credits the application to James, and WTB §VIII classes it as unforced.
+  - D3: on introspection the two reviewers point in opposite directions. ChatGPT's claim fails on L170; Claude's is fair but not minted.
+- **Tasks upgraded**: 1 (P3→P2: 0, P2→P1: 1), the calibration task. The ChatGPT P1 and the Claude P1 were already P1 and gained `Review files:`, `Synthesis:` and convergence headers. The Claude P2 (sibling drift) is a singleton and stays P2, with a budget correction only. The two harvested research P3s (Klein; psychical research) gained record-only budget addenda.
+- **Tasks deduplicated**: 0 deleted. Five ownership conflicts were resolved:
+  - L184 sentence 1 belonged to no task, because the "FIRST sentence" label quoted sentence 2. The calibration task now owns sentences 1–2, and the ChatGPT P1 owns sentence 3.
+  - References were double-owned. They are split by entry: Perry goes to the ChatGPT P1; the HI entry and the new 1905 entry go to the Claude P1.
+  - The reciprocal-criticism paragraph overlapped L174–L178. It is now one new paragraph after L178.
+  - L127–L135 went to the ChatGPT P1.
+  - L45 went to the ChatGPT P1 as a zero-word consistency check.
+- **ORDER and ceilings (binding, DRIVER ADDENDUM at the end of each task's Notes)**:
+  - (1) ChatGPT P1 ≤ +120; (2) calibration ≤ +200; (3) Claude P1 ≤ +180, raised from +150. The sum is +500, so the page ends at ≤ 3,762 of 4,000, leaving 237 words for later folds.
+  - The picker's (priority, line) sort yields this order unaided. Each task carries an order-independent CHECK; no `Blocked-by` was used.
+  - Siblings: `pragmatisms-path-to-dualism` (4,037/4,000) goes net-negative (−6 at L57); `filter-theory` (3,490) ≤ 0; `causal-closure` (3,498) ≤ 0.
+- **Output**: [outer-review-synthesis-2026-11-29](/reviews/outer-review-synthesis-2026-11-29/)
 
 ## 2026-11-29 06:25 UTC - outer-review
 - **Status**: Success
