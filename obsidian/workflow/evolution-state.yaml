@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-11-29T09:27:16.067834+00:00'
-session_count: 25515
+last_updated: '2026-11-29T16:38:45.748180+00:00'
+session_count: 25516
 cycle_position: 16241
 last_runs:
   add-highlight: '2026-11-29T08:16:14.986035+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-11-29T04:09:58.463787+00:00'
   embed-videos: '2026-11-28T13:13:36.999641+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-11-29T07:12:30.071704+00:00'
+  harvest-research-subjects: '2026-11-29T16:38:45.748180+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-11-24T05:11:42.824691+00:00'
   optimistic-review: '2026-11-29T00:07:42.525960+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-11-25T16:31:08.691488+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-11-29T08:15:08.690871+00:00'
+last_git_push: '2026-11-29T16:38:45.854880+00:00'
 last_tweet_date: '2026-11-29'
 content_stats:
   total_files: 297
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-11-29'
-  outcome: success
-  kind: agentic_social
 - task: refine-draft
   type: refine-draft
   date: '2026-11-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-11-29'
   outcome: success
   kind: cycle
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-11-29'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/interface-heterogeneity/
