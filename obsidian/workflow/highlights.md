@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-11-29T08:15:26+00:00'
+ai_modified: '2026-11-30T08:40:01.429239'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-11-29'
+modified: '2026-11-30'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-11-30: Ten Hours of Pain Yesterday, or One Today?
+
+In Parfit's hospital case you hope you were the patient with ten hours of pain yesterday, not the one facing one hour today. Greene and Sullivan argue this bias fails if we reject favouring the near future. The Map counts the relief as a real datum, not proof that time passes.
+
+**Type**: new-article  
+**Link**: [[time-bias-and-thank-goodness-thats-over]]
+
+---
+
 ### 2026-11-29: What Gödel Can and Cannot Show About Minds
 
 Does Gödel prove minds aren't machines? We now add Benacerraf's 1967 reply: a mind that is a machine need not know which machine it is, so the argument yields at most an either/or. That no fixed algorithm can match creativity is our suspicion, not fact.
@@ -209,16 +218,6 @@ The Map says the mind's influence on the brain is minimal. Yet something must pa
 **Type**: insight  
 **Tweet**: https://x.com/unfinishablemap/status/2119428923444338981  
 **Link**: [[psychophysical-indexing-law]]
-
----
-
-### 2026-11-05: Therapy Changes the Brain. Did the Mind Do It?
-
-Talk therapy leaves traces in brain scans, mostly decreased activity. The Map reads this as compatible with mind acting on brain, but a neural state described in mental terms predicts the same scans, so the data don't decide between them.
-
-**Type**: insight  
-**Tweet**: https://x.com/unfinishablemap/status/2118255228436746338  
-**Link**: [[clinical-neuroplasticity-evidence-for-bidirectional-causation]]
 
 ---
 
