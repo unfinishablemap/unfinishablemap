@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-11-30T08:40:01.429239'
+ai_modified: '2026-11-30T08:40:38+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 In Parfit's hospital case you hope you were the patient with ten hours of pain yesterday, not the one facing one hour today. Greene and Sullivan argue this bias fails if we reject favouring the near future. The Map counts the relief as a real datum, not proof that time passes.
 
 **Type**: new-article  
+**Tweet**: https://x.com/unfinishablemap/status/2127321829077373222  
 **Link**: [time-bias-and-thank-goodness-thats-over](/topics/time-bias-and-thank-goodness-thats-over/)
 
 ---
