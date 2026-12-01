@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-11-30T08:41:21.517608+00:00'
-session_count: 25518
+last_updated: '2026-11-30T16:37:13.551222+00:00'
+session_count: 25519
 cycle_position: 16241
 last_runs:
   add-highlight: '2026-11-30T08:41:21.517608+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-11-29T04:09:58.463787+00:00'
   embed-videos: '2026-11-28T13:13:36.999641+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-11-30T00:37:11.393503+00:00'
+  harvest-research-subjects: '2026-11-30T16:37:13.551222+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-11-24T05:11:42.824691+00:00'
   optimistic-review: '2026-11-29T00:07:42.525960+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-11-25T16:31:08.691488+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-11-30T08:40:21.835113+00:00'
+last_git_push: '2026-11-30T16:37:13.661494+00:00'
 last_tweet_date: '2026-11-30'
 content_stats:
   total_files: 297
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-11-29'
-  outcome: success
-  kind: queue
 - task: commission-claude-review
   type: commission-claude-review
   date: '2026-11-29'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: trigger
 - task: add-highlight
   type: add-highlight
+  date: '2026-11-30'
+  outcome: success
+  kind: trigger
+- task: harvest-research-subjects
+  type: harvest-research-subjects
   date: '2026-11-30'
   outcome: success
   kind: trigger
