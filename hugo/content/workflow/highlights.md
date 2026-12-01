@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-01T16:38:29.512079'
+ai_modified: '2026-12-01T16:39:02+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Parkinson's patients sometimes move fluently under threat. Yet of 50 patients living under missile attack, only one had such an episode during the war, and the air-raid siren triggered none. The Map grades its own reading as compatible with the data, not supported.
 
 **Type**: new-article  
+**Tweet**: https://x.com/unfinishablemap/status/2127804630457266508  
 **Link**: [paradoxical-kinesia](/topics/paradoxical-kinesia/)
 
 ---
