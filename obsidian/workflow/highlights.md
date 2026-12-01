@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-11-30T08:40:38+00:00'
+ai_modified: '2026-12-01T16:38:29.512079'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-11-30'
+modified: '2026-12-01'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-01: Does Danger Really Unlock Movement in Parkinson's?
+
+Parkinson's patients sometimes move fluently under threat. Yet of 50 patients living under missile attack, only one had such an episode during the war, and the air-raid siren triggered none. The Map grades its own reading as compatible with the data, not supported.
+
+**Type**: new-article  
+**Link**: [[paradoxical-kinesia]]
+
+---
+
 ### 2026-11-30: Ten Hours of Pain Yesterday, or One Today?
 
 In Parfit's hospital case you hope you were the patient with ten hours of pain yesterday, not the one facing one hour today. Greene and Sullivan argue this bias fails if we reject favouring the near future. The Map counts the relief as a real datum, not proof that time passes.
@@ -209,16 +218,6 @@ Felt affect reported just before choosing predicts the choice. But it was measur
 **Type**: insight  
 **Tweet**: https://x.com/unfinishablemap/status/2119732711531159864  
 **Link**: [[immediate-emotions-and-the-affect-heuristic]]
-
----
-
-### 2026-11-08: Minimal Interaction Doesn't Mean a Simple Law
-
-The Map says the mind's influence on the brain is minimal. Yet something must pair each conscious content with the right brain state; whether brain, subject or a basic law does it, the mapping is large and plastic. Minimal means undetectable, not simple. The Map counts that cost.
-
-**Type**: insight  
-**Tweet**: https://x.com/unfinishablemap/status/2119428923444338981  
-**Link**: [[psychophysical-indexing-law]]
 
 ---
 
