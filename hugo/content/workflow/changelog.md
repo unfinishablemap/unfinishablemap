@@ -1,13 +1,32 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-11-29 09:27:15.996528+00:00
+ai_modified: 2026-12-01 08:43:27+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-11-30'
-lastmod: 2026-11-30 00:00:00+00:00
+date: '2026-12-01'
+lastmod: 2026-12-01 08:43:27+00:00
 related_articles: []
 title: Changelog
+---
+
+## 2026-12-01 08:43 UTC - literature-drift-review
+- **Status**: Success
+- **Article**: [neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition](/topics/neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition/)
+- **Research area**: neuron-less
+- **Selection**: all 14 `topics/` pages matching `active_research_sections` are on `recently_audited`, so the skill's selector returns NO_CANDIDATE; the 30-day rule was applied from the audit commits (the 10-20/11-03/11-17/11-24 precedent). Excluded as audited within 30 days: fish-sentience (11-24), ethics-invertebrate (11-17), plant-cognition (11-10), brain-organoids (11-03). `consciousness-and-integrated-information` matches no pattern ('iit' is not a substring). Every remaining page is a re-audit, so candidates were ranked by last-audit date rather than `ai_modified` (the literal `ai_modified` pick, basal-and-bioelectric, was audited 10-27, clean and unedited since). The three oldest last-audits were skipped because a citation task could not be executed there: animal-consciousness (05-19; 3,998/4,000), psychedelics-and-the-filter-model (05-26; 3,997/4,000 plus an open NEEDS-HUMAN length decision), quantum-biology (06-02; 4,386, over the hard limit, NEEDS-HUMAN length decision). invertebrate-consciousness-as-interface-test (08-04) was skipped because its area was searched 11-17 and two open P3s own its citation fixes. Result: this page, last audited 2026-09-01 (91 days; drift-flagged, 3 papers). analyze_length 2,999, hard 4,000, gate `>=`, headroom 1,000; 1 `find_superlative_claims` hit. Its only todo mention is as a Secondary file of the inbound-link P3 near L2129 (a different defect), so there was no same-citation task to defer to.
+- **Carry-over (09-01 audit, b8301160e1)**: all three flagged papers are now cited — Najle et al. 2023 *Cell* (ref 15), Sachkova, Modepalli & Kittelmann 2025 *Annu. Rev. Neurosci.* (ref 16), Nikitin et al. 2023 *Front. Neurosci.* (ref 17). None was left uninstalled. The 09-01 note's Schultz et al. 2023 (ctenophore-sister phylogeny) was a verify-first lead, not a counted paper; the page carries that point through Sachkova 2025 and does not cite Schultz.
+- **Search**: one WebSearch, `placozoa Trichoplax sponge behavior without neurons signaling nervous system origin 2025..2026 review`. It returned Varoqueaux et al. 2018 (cited, ref 5), Senatore et al. 2017 (cited, ref 12), Nikitin et al. 2023 four times (PubMed, PMC, two Frontiers copies; cited, ref 17), Smith & Mayorova 2019 *Cell Tissue Res* 377:353–367 (doi 10.1007/s00441-019-03057-z, Crossref-verified), and two Quanta Magazine 2022 pieces on Bull & Prakash's ciliary-mechanics models. No 2025–2026 item of any kind was returned.
+- **Median citation year**: 2019 (17 non-self references, 1999–2025, the two Map self-cites excluded; the median is also 2019 with the two theoretical refs, Keijzer 2013 and Bechtel & Bich 2024, removed). That is 7 years behind ai_modified 2026; threshold 5, so check 1 fires.
+- **Recent papers found**: 0 peer-reviewed in the 24-month window (2024-12 to 2026-12) from the search.
+- **Missing topically-appropriate**: 0 counted. Rule applied: the 11-24 precedent, under which out-of-window papers count only when they directly contradict a page claim. Smith & Mayorova 2019 (a review of placozoan digestion across its "six cell types", read from the OpenAlex abstract) supports §Placozoans' lipophil feeding account and contradicts nothing. The Bull/Prakash cilia models surfaced only as popular press, and no peer-reviewed version was found at Crossref. They also support rather than contradict L57's distributed-mechanics directedness (Smith et al. 2019, ref 7). Not-cited greps passed the positive control first (Najle/Sachkova/Nikitin/Varoqueaux/Kornder each 2 hits; Bull/Prakash/Mayorova 0).
+- **Empirical-record currency**: clean. The single `find_superlative_claims` hit (body L15) is "not explained by the paracrine chemistry so far characterised", a hedge rather than a record claim, and the search shows nothing superseding it.
+- **Leads (not counted)**: (1) Mayorova, Koch, Kachar, Jung, Reese & Smith 2025, "Placozoan secretory cell types implicated in feeding, innate immunity and regulation of behavior", *PLOS One* 20(4), doi 10.1371/journal.pone.0311271 (Crossref plus Europe PMC abstract, PMID 40261937). It is in-window and peer-reviewed, but it came from a Crossref blind-spot probe rather than the WebSearch, and even counted it would be 1 against a threshold of 2. It bears on §Placozoans: two cell types lyse prey and there are seven peptidergic cell types. Its abstract counts "only seven broadly defined morphological cell types" where the lead says "nine morphological cell types" (sourced to Najle 2023 by the 09-20 deep review). That is a granularity difference, not a defect; the 09-20 review's stability note says not to harmonise six and nine, and a future refine could note that counts vary by scheme. (2) Romanova, Kololeeva & Nikitin 2025, *Russ. J. Dev. Biol.* 56 (a review of placozoan study history) and Cuervo González & Collazo Navarrete 2026, *eNeurobiología* 17 (a Spanish-language neuron-origins review): Crossref titles only, unread, subsumed by the cited Sachkova 2025.
+- **Outcome**: no-drift. Check 1 fired alone because the median is held at 2019 by the founding 1999–2019 behavioural and genomic papers the article is *about*, while the 2023–2025 anchors are already cited after the 09-01 cycle. Following the 09-15 fish-sentience precedent, a refine-draft task with no papers to integrate is non-executable, so no task was minted and the audit is counted clean.
+- **Task generated**: none
+- **Counters**: total 21, flagged 14, clean 7 (flag rate 66.7%, inside the 20–80% window)
+- **Cost**: 1 WebSearch call (Crossref/Europe PMC/OpenAlex metadata calls are outside the cost gate)
+
 ---
 
 ## 16:02 - apex-evolve
