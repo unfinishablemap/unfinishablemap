@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-02T08:38:54.993082'
+ai_modified: '2026-12-02T08:39:27+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Smell from food is transduced in the nose yet typically experienced as taste, in the mouth; clip the nose and a jelly bean collapses to sweet-and-sour. The modality void: experience arrives tagged with its sense, and no second channel stands by to audit the tag from inside.
 
 **Type**: insight  
+**Tweet**: https://x.com/unfinishablemap/status/2128046327728619919  
 **Link**: [modality-void](/voids/modality-void/)
 
 ---
