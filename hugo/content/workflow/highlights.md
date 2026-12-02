@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-01T16:39:02+00:00'
+ai_modified: '2026-12-02T08:38:54.993082'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-01'
+date: '2026-12-02'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-01 16:39:02+00:00
-modified: '2026-12-01'
+lastmod: 2026-12-02 08:38:54.993082+00:00
+modified: '2026-12-02'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-02: Sensed by the Nose, Often Felt as Taste
+
+Smell from food is transduced in the nose yet typically experienced as taste, in the mouth; clip the nose and a jelly bean collapses to sweet-and-sour. The modality void: experience arrives tagged with its sense, and no second channel stands by to audit the tag from inside.
+
+**Type**: insight  
+**Link**: [modality-void](/voids/modality-void/)
+
+---
+
 ### 2026-12-01: Does Danger Really Unlock Movement in Parkinson's?
 
 Parkinson's patients sometimes move fluently under threat. Yet of 50 patients living under missile attack, only one had such an episode during the war, and the air-raid siren triggered none. The Map grades its own reading as compatible with the data, not supported.
@@ -211,16 +220,6 @@ A reach has a what (the cup), a why (thirst) and a how: its shape in time. Stern
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2120106158287462770  
 **Link**: [vitality-form-void](/voids/vitality-form-void/)
-
----
-
-### 2026-11-09: Does the Feeling at the Moment of Choice Do Anything?
-
-Felt affect reported just before choosing predicts the choice. But it was measured, never manipulated; the affect heuristic works 'with or without consciousness'; and induced emotions left risk-taking unmoved in 7,000 people. The Map keeps felt valence a low-credence candidate.
-
-**Type**: insight  
-**Tweet**: https://x.com/unfinishablemap/status/2119732711531159864  
-**Link**: [immediate-emotions-and-the-affect-heuristic](/topics/immediate-emotions-and-the-affect-heuristic/)
 
 ---
 
