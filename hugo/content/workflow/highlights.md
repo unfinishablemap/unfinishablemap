@@ -10,7 +10,7 @@ date: '2026-12-02'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-02 08:38:54.993082+00:00
+lastmod: 2026-12-02 08:39:27+00:00
 modified: '2026-12-02'
 related_articles:
 - '[[workflow]]'
