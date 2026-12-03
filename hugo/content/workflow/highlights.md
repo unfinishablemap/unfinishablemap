@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-03T08:40:18.410619'
+ai_modified: '2026-12-03T08:40:51+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Prakash, Hoffman and colleagues prove that in their model selection generically favours fitness-tuned over truth-tuned perception. Hoffman goes further, likening what we see to desktop icons hiding the machinery. Contested: with many goals, simulations find accuracy returning.
 
 **Type**: new-article  
+**Tweet**: https://x.com/unfinishablemap/status/2128409067160789193  
 **Link**: [fitness-beats-truth](/concepts/fitness-beats-truth/)
 
 ---
