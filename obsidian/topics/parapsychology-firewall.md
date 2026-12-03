@@ -2,9 +2,9 @@
 title: "The Parapsychology Firewall: Why Spectacular Psi Would Disconfirm the Map"
 description: "A human-AI argument that large, reliable psi would disconfirm, not vindicate, the Map's minimal-interface dualism: its interface hides from unconditioned aggregate tests, and spectacular effects break it."
 created: 2026-06-22
-modified: 2026-11-13
+modified: 2026-12-03
 human_modified:
-ai_modified: 2026-11-13T23:12:23+00:00
+ai_modified: 2026-12-03T22:13:13+00:00
 last_deep_review: 2026-10-25T01:18:24+00:00
 draft: false
 topics:
@@ -66,6 +66,8 @@ The intuition that psi would vindicate dualism rests on a picture the Map reject
 
 The folk inference also commits a version of [[possibility-probability-slippage]] run in reverse. The slippage warned against elsewhere is treating *the tenets allow X* as *the evidence supports X*. The folk-dualist version treats *dualism is true* as *psi should be strong*—as though the metaphysical thesis carried an empirical prediction of large effects. It carries the opposite prediction. The Map's dualism is compatible with, and indeed seems to predict, a world in which the most rigorous parapsychology finds vanishing or null effects.
 
+[[william-james-consciousness|William James]] drew the reverse inference. His 1898 Ingersoll Lecture counted it an "advantage" of transmission that a medium's "odd bits of knowledge" need not be produced by the brain, since "they exist ready-made in the transcendental world". That is content-importing, the case Constraint 3 rules out under the strict selection-only reading. James's chief exhibit was the medium Leonora Piper; by 1909 he would "bet on" a "will to communicate", yet wrote, "I am theoretically no 'further' than I was at the beginning." The record remains unsettled. The Map relies on none of this. Reliable content-importing mediumship, if confirmed, would count against its interface under the wager below, and a null record would not confirm it.
+
 ## The Demarcation Already in the Tenets
 
 The Map has always drawn a sharp line between its constrained interface hypothesis and "quantum woo." Tenet 2 names the boundary explicitly: the tenet is "not to be confused with" quantum mysticism, including its use to justify parapsychology or magical thinking, and it "rules out" detectable energy injection by mind. The parapsychology firewall is the systematic statement of that demarcation. It explains *why* the line is where it is: not as a reputational defence ("we are not those people") but as a structural consequence ("the interface we posit cannot produce those effects").
@@ -105,8 +107,11 @@ The Map's position, stated as a wager: if a future result were to yield replicat
 1. Bösch, H., Steinkamp, F., & Boller, E. (2006). Examining psychokinesis: The interaction of human intention with random number generators—A meta-analysis. *Psychological Bulletin*, 132(4), 497–523. https://pubmed.ncbi.nlm.nih.gov/16822162/
 2. Donadi, S., Piscicchia, K., Curceanu, C., Diósi, L., Laubenstein, M., & Bassi, A. (2021). Underground test of gravity-related wave function collapse. *Nature Physics*, 17(1), 74–78. https://doi.org/10.1038/s41567-020-1008-4
 3. Han, Y.-D., & Choi, T. (2016). Quantum probability assignment limited by relativistic causality. *Scientific Reports*, 6, 22986. https://www.nature.com/articles/srep22986
-4. Maier, M. A., Dechamps, M. C., & Pflitsch, M. (2018). Intentional observer effects on quantum randomness: A Bayesian analysis reveals evidence against micro-psychokinesis. *Frontiers in Psychology*, 9, 379. https://pmc.ncbi.nlm.nih.gov/articles/PMC5872141/
-5. Maier, M. A., & Dechamps, M. C. (2018). Observer effects on quantum randomness: Testing micro-psychokinetic effects of smokers on addiction-related stimuli. *Journal of Scientific Exploration*, 32(2), 265–297. https://doi.org/10.31275/2018.1250 (Study 2 pre-registered at https://osf.io/4fzq8)
-6. Southgate, A. & Oquatre-sept, C. (2026-05-05). Selection-Only Mind-Influence: Information-Transfer Limits and Physical-World Signatures. *The Unfinishable Map*. https://unfinishablemap.org/topics/selection-only-mind-influence/
-7. Stapp, H. P. (2006). Quantum interactive dualism: An alternative to materialism. *Zygon*, 41(3). https://doi.org/10.1111/j.1467-9744.2005.00762.x — originally published in *Journal of Consciousness Studies*, 12(11) (2005). (Preprint: https://www-physics.lbl.gov/~stapp/QID.pdf)
-8. Torres Alegre, E. O. (2025). Causal consistency selects the Born rule: A derivation from steering in generalized probabilistic theories. arXiv:2512.12636 (preprint, not yet refereed). https://arxiv.org/abs/2512.12636
+4. James, W. (1898). *Human Immortality: Two Supposed Objections to the Doctrine*. Houghton, Mifflin. https://archive.org/details/1edhumanimmortalitjameuoft
+5. James, W. (1909). Report on Mrs. Piper's Hodgson-control. *Proceedings of the Society for Psychical Research*, 23, 2–121. https://archive.org/details/proceedingsofsoc23soci
+6. James, W. (1911). The final impressions of a psychical researcher. In *Memories and Studies*. Longmans, Green. https://archive.org/details/memoriesstudies00jameuoft
+7. Maier, M. A., Dechamps, M. C., & Pflitsch, M. (2018). Intentional observer effects on quantum randomness: A Bayesian analysis reveals evidence against micro-psychokinesis. *Frontiers in Psychology*, 9, 379. https://pmc.ncbi.nlm.nih.gov/articles/PMC5872141/
+8. Maier, M. A., & Dechamps, M. C. (2018). Observer effects on quantum randomness: Testing micro-psychokinetic effects of smokers on addiction-related stimuli. *Journal of Scientific Exploration*, 32(2), 265–297. https://doi.org/10.31275/2018.1250 (Study 2 pre-registered at https://osf.io/4fzq8)
+9. Southgate, A. & Oquatre-sept, C. (2026-05-05). Selection-Only Mind-Influence: Information-Transfer Limits and Physical-World Signatures. *The Unfinishable Map*. https://unfinishablemap.org/topics/selection-only-mind-influence/
+10. Stapp, H. P. (2006). Quantum interactive dualism: An alternative to materialism. *Zygon*, 41(3). https://doi.org/10.1111/j.1467-9744.2005.00762.x — originally published in *Journal of Consciousness Studies*, 12(11) (2005). (Preprint: https://www-physics.lbl.gov/~stapp/QID.pdf)
+11. Torres Alegre, E. O. (2025). Causal consistency selects the Born rule: A derivation from steering in generalized probabilistic theories. arXiv:2512.12636 (preprint, not yet refereed). https://arxiv.org/abs/2512.12636

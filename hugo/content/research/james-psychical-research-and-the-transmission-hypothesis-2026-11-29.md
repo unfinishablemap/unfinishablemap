@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-12-03
-ai_modified: 2026-12-03 21:24:49+00:00
+ai_modified: 2026-12-03 22:15:01+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -13,7 +13,7 @@ description: What James took Mrs Piper and the SPR record to show for his 1898 t
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-03 21:24:49+00:00
+lastmod: 2026-12-03 22:15:01+00:00
 modified: *id001
 recommended_action: fold
 related_articles: []
@@ -261,7 +261,7 @@ Tanner, A. E. (1910). *Studies in Spiritism*. D. Appleton.
 **Quotations in A, all verified**:
 - "advantage", "odd bits of knowledge", "they exist ready-made in the transcendental world": HI 1898 pp. 26–28 (archive.org `1edhumanimmortalitjameuoft`).
 - "white crow": Proc. SPR 12 p. 5 (archive.org `proceedingsofsoc12soci`).
-- "bet on", "will to communicate": Proc. SPR 23 p. 120 and Proc. ASPR 3 p. 585.
+- "bet on", "will to communicate": Proc. SPR 23 p. 118 (corrected 2026-12-03 from "p. 120": the running head before "to bet on it" reads "118 Professor William James") and Proc. ASPR 3 p. 585.
 - "I am theoretically no 'further' than I was at the beginning.": *Memories and Studies* p. 174 (archive.org `memoriesstudies00jameuoft`). The original reads `Yet I am theoretically no "further" than I was at the beginning;`. The quoted string starts at "I am"; the inner double quotes become single, and the semicolon becomes a full stop at the quotation's end, the usual adjustment.
 - "did not support the existence of genuine mediumistic ability": OpenAlex abstract of 10.1348/000712605X36361, verbatim. Note "mediumistic", not "mediumship".
 - The niece: Tanner pp. 175, 180–181 (paraphrased, not quoted).

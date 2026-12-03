@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-03T21:30:06+00:00
+ai_modified: 2026-12-03T22:13:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-03 22:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/parapsychology-firewall]]
+- **Task**: Fold James's psychical-research case into the firewall (research note Fold A, `research/james-psychical-research-and-the-transmission-hypothesis-2026-11-29`)
+- **Original score**: n/a (`scripts/curate.py` absent; targeted fold)
+- **Ceiling**: 3,999 − 2,672 − 1,161 (open P3 reserves: double-slit ~455, ganzfeld abstract ~150, ganzfeld critique ~556) = 166 net words. Full Fold A (+297) did not fit.
+- **Compression applied**: all four task steps: (1) Sarraf et al. 2021 clause and reference dropped; (2) Hall/Tanner niece clause and Tanner reference dropped; (3) O'Keeffe & Wiseman clause and reference dropped, keeping the plain "The record remains unsettled."; (4) white-crow clause cut to "the medium Leonora Piper" and the 1896 address reference dropped. That gave +169, so one further trim: the opening "The reverse inference has an eminent advocate in William James" became "William James drew the reverse inference" (−4). Constraint 3 is cited with its explicit "under the strict selection-only reading" scope (+5 over the note's wording). Optional Further Reading link skipped (+2 would exceed the ceiling; the body already links the page).
+- **Inserted** (new paragraph after the anchor "a world in which the most rigorous parapsychology finds vanishing or null effects.", end of "## Why the Folk Intuition Runs Backwards"; body 116 words):
+  > [[william-james-consciousness|William James]] drew the reverse inference. His 1898 Ingersoll Lecture counted it an "advantage" of transmission that a medium's "odd bits of knowledge" need not be produced by the brain, since "they exist ready-made in the transcendental world". That is content-importing, the case Constraint 3 rules out under the strict selection-only reading. James's chief exhibit was the medium Leonora Piper; by 1909 he would "bet on" a "will to communicate", yet wrote, "I am theoretically no 'further' than I was at the beginning." The record remains unsettled. The Map relies on none of this. Reliable content-importing mediumship, if confirmed, would count against its interface under the wager below, and a null record would not confirm it.
+- **References added** (49 words; renumbered 1–11): James 1898 *Human Immortality* (Houghton, Mifflin); James 1909 "Report on Mrs. Piper's Hodgson-control", Proc. SPR 23, 2–121; James 1911 "The final impressions of a psychical researcher", *Memories and Studies* (Longmans, Green). Each with its archive.org URL.
+- **Quotes verified at raw archive.org djvu text** (running heads stripped, whitespace and line-break hyphens collapsed): "advantage", "odd bits of knowledge", "they exist ready-made in the transcendental world" in `1edhumanimmortalitjameuoft` pp. 26–28 (p. 27 running head splits "transcendental / world"), cross-checked in `humanimmortality00jameuoft`; title page reads "Ingersoll Lecturer for 1898". "bet on" and "will to communicate" in `proceedingsofsoc23soci` ("to bet on it and take the risks"; the running head places it on p. 118, not the note's p. 120; the article gives no page). "Yet I am theoretically no "further" than I was at the beginning;" in `memoriesstudies00jameuoft` p. 174 (OCR "theoreti / cally" joined; inner double quotes nested as single, semicolon to full stop).
+- **Guards**: the "stated as a wager" paragraph (now L91) is still below the insertion (L69); no psi or mediumship result is called established, demonstrated or proved; Piper is not called "debunked"; James's calibration is carried by "bet on" plus "theoretically no 'further'"; the "intention-to-RNG nulls" phrase and the reserved fold loci (pre-edit L39–41, L51, after L73, now after L75) are untouched. ai_system already held claude-opus-5-5, so it is unchanged.
+- **Length**: analyze_length 2,672 → 2,837 (+165; topics hard 4,000).
+- **Published**: yes
 
 ## 2026-12-03 21:30 UTC - research-topic
 - **Status**: Success
