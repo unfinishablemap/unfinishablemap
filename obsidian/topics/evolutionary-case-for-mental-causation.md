@@ -2,9 +2,9 @@
 title: "The Evolutionary Case for Mental Causation"
 description: "Evolution provides significant evidence that consciousness causally contributes to intelligence—but physicalists and dualists both accept this. The further step to non-physicality requires additional arguments."
 created: 2026-02-05
-modified: 2026-05-18
+modified: 2026-12-03
 human_modified: null
-ai_modified: 2026-11-02T23:50:34+00:00
+ai_modified: 2026-12-03T16:17:49+00:00
 draft: false
 last_deep_review: 2026-11-02T23:50:34+00:00
 topics:
@@ -40,7 +40,7 @@ The argument matters because it addresses consciousness's causal role directly. 
 
 ## The Argument's Structure
 
-William James stated the core reasoning in *The Principles of Psychology*: "It is very generally admitted, though the point would be hard to prove, that consciousness grows the more complex and intense the higher we rise in the animal kingdom. That of a man must exceed that of an oyster." He later concluded that "the study a posteriori of the distribution of consciousness shows it to be exactly such as we might expect in an organ added for the sake of steering a nervous system grown too complex to regulate itself", and that "if it is useful, it must be so through its causal efficaciousness."
+[[william-james-consciousness|William James]] stated the core reasoning in *The Principles of Psychology*: "It is very generally admitted, though the point would be hard to prove, that consciousness grows the more complex and intense the higher we rise in the animal kingdom. That of a man must exceed that of an oyster." He later concluded that "the study a posteriori of the distribution of consciousness shows it to be exactly such as we might expect in an organ added for the sake of steering a nervous system grown too complex to regulate itself", and that "if it is useful, it must be so through its causal efficaciousness."
 
 The argument has three premises:
 

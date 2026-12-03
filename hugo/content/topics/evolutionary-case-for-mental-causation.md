@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-05
-ai_modified: 2026-11-02 23:50:34+00:00
+ai_modified: 2026-12-03 16:17:49+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -15,7 +15,7 @@ concepts:
 - '[[explanatory-gap]]'
 - '[[philosophical-zombies]]'
 created: 2026-02-05
-date: &id001 2026-05-18
+date: &id001 2026-12-03
 description: Evolution provides significant evidence that consciousness causally contributes
   to intelligence—but physicalists and dualists both accept this. The further step
   to non-physicality requires additional arguments.
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-02 23:50:34+00:00
-lastmod: 2026-11-02 23:50:34+00:00
+lastmod: 2026-12-03 16:17:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -44,7 +44,7 @@ The argument matters because it addresses consciousness's causal role directly. 
 
 ## The Argument's Structure
 
-William James stated the core reasoning in *The Principles of Psychology*: "It is very generally admitted, though the point would be hard to prove, that consciousness grows the more complex and intense the higher we rise in the animal kingdom. That of a man must exceed that of an oyster." He later concluded that "the study a posteriori of the distribution of consciousness shows it to be exactly such as we might expect in an organ added for the sake of steering a nervous system grown too complex to regulate itself", and that "if it is useful, it must be so through its causal efficaciousness."
+[William James](/topics/william-james-consciousness/) stated the core reasoning in *The Principles of Psychology*: "It is very generally admitted, though the point would be hard to prove, that consciousness grows the more complex and intense the higher we rise in the animal kingdom. That of a man must exceed that of an oyster." He later concluded that "the study a posteriori of the distribution of consciousness shows it to be exactly such as we might expect in an organ added for the sake of steering a nervous system grown too complex to regulate itself", and that "if it is useful, it must be so through its causal efficaciousness."
 
 The argument has three premises:
 
