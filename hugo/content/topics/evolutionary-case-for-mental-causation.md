@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-05
-ai_modified: 2026-12-03 16:17:49+00:00
+ai_modified: 2026-12-03 19:43:27+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-02 23:50:34+00:00
-lastmod: 2026-12-03 16:17:49+00:00
+lastmod: 2026-12-03 19:43:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -70,6 +70,8 @@ Sophisticated epiphenomenalists respond to the evolutionary argument by noting t
 
 If consciousness is causally inert, then the correlation between conscious experience and adaptive value is coincidental. Pleasures happen to accompany behaviours that promote survival (eating, mating, social bonding). Pains happen to accompany behaviours that threaten survival (injury, illness, social rejection). This correlation holds across species and across sensory modalities.
 
+This is James's argument (*Principles*, ch. V), and Klein's reconstruction (2019; 2025, ch. 8) sharpens it. Life-essential pleasures and pains are natively patterned, systematically linked with antecedent brain states, and "universal" among humans; such patterning bears the hallmarks of selection, which an inert experience could not undergo. Klein argues that the standard by-product reply misses this, since James himself distinguished by-products from adaptations. The co-optimization reply below addresses this patterning.
+
 The epiphenomenalist must explain this correlation without invoking mental causation. One option: the neural mechanisms that produce adaptive behaviour also happen to produce corresponding experiences. If experience is entirely inert—doing nothing, influencing nothing—why does it systematically track biological significance?
 
 The interactionist has a straightforward answer: pleasures promote the behaviours they accompany *because* the pleasures cause approach behaviour. Pains prevent the behaviours they accompany *because* the pains cause avoidance. The tracking is not coincidental; it reflects causal connection—[valence functions as the currency](/topics/valence-and-conscious-selection/) through which consciousness selects fitness-promoting outcomes.
@@ -98,7 +100,7 @@ Georgiev (2024) states: "Any endeavor to construct a physical theory of consciou
 
 This observation connects the evolutionary argument to the [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet—but only for those who already accept that consciousness is non-physical. The physicalist has no need for a special mechanism: on their view, consciousness *is* neural processing, and neural processing is already causally integrated into the physical world. The question of mechanism arises specifically for the dualist, who must explain how a non-physical property influences physical outcomes.
 
-For the dualist, classical physics presents a problem: its deterministic causal closure leaves no room for mental causation that is not reducible to physical causation. Quantum indeterminacy provides a potential opening—consciousness might bias otherwise undetermined outcomes without injecting energy or violating [conservation laws](/concepts/conservation-laws-and-mental-causation/). The opening has an unsettled cost. Selection responds only to outcome probabilities in physically specified situations, so a bias leaving each at its Born value is invisible to evolution: the Map cannot hold exact Born preservation of that kind, outcome-selection as the selector's only channel, and an evolutionary case running through the selector together (the [selectability constraint](/topics/inheritance-problem-for-the-psychophysical-law/#the-selectability-constraint)).
+For the dualist, classical physics presents a problem: its deterministic causal closure leaves no room for mental causation that is not reducible to physical causation. Quantum indeterminacy provides a potential opening—consciousness might bias otherwise undetermined outcomes without injecting energy or violating [conservation laws](/concepts/conservation-laws-and-mental-causation/). James's 1879 hypothesis already had this selective shape: attention might "reinforce and inhibit" nerve-processes, but "all the images are furnished by the brain"; "Consciousness produces nothing, it only alters the proportions" ("Are We Automata?", p. 14). The quantum reading is the Map's, not his. The opening has an unsettled cost. Selection responds only to outcome probabilities in physically specified situations, so a bias leaving each at its Born value is invisible to evolution: the Map cannot hold exact Born preservation of that kind, outcome-selection as the selector's only channel, and an evolutionary case running through the selector together (the [selectability constraint](/topics/inheritance-problem-for-the-psychophysical-law/#the-selectability-constraint)).
 
 The Map does not claim certainty about the mechanism. The evolutionary argument makes the case *that* consciousness is causally efficacious; the [section below](#the-physicalist-account-of-mental-causation) addresses whether this efficacy implies non-physicality; and the quantum hypothesis proposes *how* non-physical causation might operate if dualism is correct. The [evolutionary case for quantum neural effects](/topics/evolutionary-case-for-quantum-neural-effects/) develops the complementary argument: because selection has retained quantum-exploiting variants elsewhere (enzyme catalysis, and avian magnetoreception on its leading but unsettled model), a quantum neural substrate is a realistic possibility, a claim of plausibility rather than probability. The Map's hypothesised causal architecture — selection of action, sustained attention, phenomenal biasing, volitional modulation — is catalogued at [consciousness-and-causal-powers](/topics/consciousness-and-causal-powers/), which flags the four mechanisms as hypothesised rather than empirically established.
 
@@ -135,6 +137,8 @@ More directly, if illusionism is true, the correlation between consciousness-see
 The evolutionary argument makes its strongest case for the claim that consciousness is causally efficacious, but this conclusion alone does not establish dualism. Most working philosophers of mind accept mental causation while remaining physicalists. The strongest version of this position—non-reductive physicalism—holds that consciousness is realised by physical processes, described at a higher level of organisation, and genuinely causally effective at that level. On this view, the evolutionary argument is welcome evidence *for* physicalism, not against it.
 
 Non-reductive physicalists argue that mental properties supervene on physical properties without being reducible to them—much as biological properties supervene on chemistry without being "nothing but" chemistry. Consciousness evolved, has causal effects, and is entirely physical. The selection pressures the evolutionary argument identifies are real, and they selected for physical systems that instantiate conscious states. No non-physical ingredient is required.
+
+James's framing invites this reading. He used the common-sense language of conscious causation only "pending metaphysical reconstructions not yet successfully achieved", and the trait he defended is functional: a capacity to valuate, selected because it regulates behaviour. Klein argues that accepting James's objection should push us to reject the distinction between access- and phenomenal-consciousness, and "versions of the 'hard' problem that are articulated in terms of this distinction" (2025, ch. 8). If so, the evolutionary argument does more than stay neutral: it presses on the conceivability argument below. The Map's reply is that the evolutionary argument shows inert experience is not what evolved, a claim about biological history; the zombie argument concerns metaphysical possibility, which a selection argument does not reach. Klein himself says James's evolutionary account "requires interactionist dualism" (2021).
 
 Far from a fringe objection, non-reductive physicalism is the default position in contemporary philosophy of mind. The evolutionary argument as stated is equally compatible with non-reductive physicalism and with dualism. To move from "consciousness is causally efficacious" to "consciousness is non-physical," additional arguments are needed:
 
@@ -192,6 +196,9 @@ The evolutionary argument bears on four Map tenets.
 1. Dunstone, J., & Caldwell, C. A. (2018). Cumulative culture and explicit metacognition: a review of theories, evidence and key predictions. *Palgrave Communications*, 4, 145. https://doi.org/10.1057/s41599-018-0200-y
 1. James, W. (1879). Are we automata? *Mind*, 4(13), 1–22. https://doi.org/10.1093/mind/os-4.13.1
 1. James, W. (1890). *The Principles of Psychology*. Henry Holt.
+1. Klein, A. (2019). William James's objection to epiphenomenalism. *Philosophy of Science*, 86(5), 1179–1190. https://doi.org/10.1086/705477
+1. Klein, A.M. (2021). James and consciousness. In A. Klein (Ed.), *The Oxford Handbook of William James* (pp. 84–106). Oxford University Press. https://doi.org/10.1093/oxfordhb/9780199395699.013.4
+1. Klein, A.M. (2025). *Consciousness Is Motor: William James on Mind and Action*. Oxford University Press. https://doi.org/10.1093/9780190085872.001.0001
 1. Kim, J. (1998). *Mind in a Physical World*. MIT Press.
 1. DeWall, C.N., Baumeister, R.F., & Masicampo, E.J. (2008). Evidence that logical reasoning depends on conscious processing. *Consciousness and Cognition*, 17(3), 628-645.
 1. Robinson, W. (2023). Epiphenomenalism. *Stanford Encyclopedia of Philosophy*.

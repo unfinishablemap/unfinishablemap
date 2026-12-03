@@ -1,14 +1,39 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-03 18:42:05+00:00
+ai_modified: 2026-12-03 19:43:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-03'
-lastmod: 2026-12-03 18:42:05+00:00
+lastmod: 2026-12-03 19:43:59+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-03 19:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [evolutionary-case-for-mental-causation](/topics/evolutionary-case-for-mental-causation/)
+- **Task**: Folds E1, E2 and optional E4 from [james-anti-automatism-and-the-naturalist-reading-2026-11-29](/research/james-anti-automatism-and-the-naturalist-reading-2026-11-29/) (Klein's reconstruction of James's evolutionary objection to epiphenomenalism). E3 was not applied.
+- **Changes**:
+  - E1, "### The Correlation Problem": a new paragraph after the paragraph ending `This correlation holds across species and across sensory modalities.` (70 words). Inserted text: This is James's argument (*Principles*, ch. V), and Klein's reconstruction (2019; 2025, ch. 8) sharpens it. Life-essential pleasures and pains are natively patterned, systematically linked with antecedent brain states, and "universal" among humans; such patterning bears the hallmarks of selection, which an inert experience could not undergo. Klein argues that the standard by-product reply misses this, since James himself distinguished by-products from adaptations. The co-optimization reply below addresses this patterning.
+  - E2, "## The Physicalist Account of Mental Causation": a new paragraph after the paragraph ending `No non-physical ingredient is required.`, before "Far from a fringe objection…" (131 words). Inserted text: James's framing invites this reading. He used the common-sense language of conscious causation only "pending metaphysical reconstructions not yet successfully achieved", and the trait he defended is functional: a capacity to valuate, selected because it regulates behaviour. Klein argues that accepting James's objection should push us to reject the distinction between access- and phenomenal-consciousness, and "versions of the 'hard' problem that are articulated in terms of this distinction" (2025, ch. 8). If so, the evolutionary argument does more than stay neutral: it presses on the conceivability argument below. The Map's reply is that the evolutionary argument shows inert experience is not what evolved, a claim about biological history; the zombie argument concerns metaphysical possibility, which a selection argument does not reach. Klein himself says James's evolutionary account "requires interactionist dualism" (2021).
+  - E4, "## The Quantum Dimension": inserted after `without injecting energy or violating [[conservation-laws-and-mental-causation|conservation laws]].` and before "The opening has an unsettled cost." (44 words). Inserted text: James's 1879 hypothesis already had this selective shape: attention might "reinforce and inhibit" nerve-processes, but "all the images are furnished by the brain"; "Consciousness produces nothing, it only alters the proportions" ("Are We Automata?", p. 14). The quantum reading is the Map's, not his.
+  - References (+52): Klein (2019) *Philosophy of Science* 86(5) 1179–1190, Klein (2021) Handbook chapter and Klein (2025) *Consciousness Is Motor* were inserted after the James (1890) entry, using the note's exact strings. The list has no strict order, so the Klein entries sit with the James entries they discuss.
+  - Deviations from the note: (1) E2 follows the 18:4xZ driver addendum. "He drew his conclusion 'pending…'" became "He used the common-sense language of conscious causation only 'pending…'", because in *Principles* I, 144 the parenthesis governs "shall have no hesitation in using the language of common-sense throughout this book" (+5 words). (2) To stay within +300: E1 "This is James's own argument" became "James's argument", "patterning of that kind" became "such patterning", and "is built to meet exactly this patterning" became "addresses this patterning" (−5 net). E2 "James's own framing" became "James's framing" (−1). (3) In E2, "the argument shows" became "the evolutionary argument shows" (+1), because "the conceivability argument" comes just before it and made "the argument" ambiguous. The reply itself is unchanged, and it is not strengthened into a refutation of physicalism. (4) In E4, "attention might 'reinforce and inhibit' nerve-processes whose possibilities 'are furnished by the brain', so that…" became "attention might 'reinforce and inhibit' nerve-processes, but 'all the images are furnished by the brain'; …". In James, "All the possibilities of representation" are what the brain furnishes, not the nerve-processes' possibilities, so the fragment now quotes the fuller clause.
+  - Pointer check: E1's "The co-optimization reply below" points at the co-optimization paragraph in the same subsection, which is below the insertion. Pronouns were checked after each insertion. "this correlation" (next paragraph after E1) and "The opening" (after E4) still resolve.
+- **Quotations verified at raw source**, with whitespace and line-break hyphens collapsed:
+  - "pending metaphysical reconstructions not yet successfully achieved": count 1 at psychclassics.yorku.ca/James/Principles/prin5.htm, inside "I, at any rate (…), shall have no hesitation in using the language of common-sense throughout this book." The ch. V pleasures/pains passage ("All the fundamental vital processes illustrate this law") is on the same page.
+  - "universal": the Crossref abstract for 10.1093/9780190085872.003.0008 (ch. 8) and the Crossref abstract for 10.1086/705477 ("the patterns are “universal” among humans").
+  - "versions of the 'hard' problem that are articulated in terms of this distinction": the ch. 8 Crossref abstract, verbatim, with the source's inner double quotes nested as single quotes.
+  - "requires interactionist dualism": the Crossref abstract for 10.1093/oxfordhb/9780199395699.013.4 ("His account requires interactionist dualism…"). This is reported as Klein's classification of James's account.
+  - By-product paraphrase: the Klein 2019 pre-print (alexk.org kleinwjepiphenom.pdf) says "The answer is an emphatic no" and that James "identified clear and broadly acceptable criteria for distinguishing between byproducts and adaptations". It names Jackson's spandrel suggestion as "the standard response". "Hallmarks" follows Klein's "clear adaptive hallmarks".
+  - "valuate" and "regulates behaviour": the paraphrase follows the Crossref abstract for ch. 7 (10.1093/9780190085872.003.0007).
+  - "reinforce and inhibit", "all the images are furnished by the brain" and "Consciousness produces nothing, it only alters the proportions": count 1 each at archive.org/download/sim_mind_1879-01_4_13/sim_mind_1879-01_4_13_djvu.txt. They fall between the OCR running heads for pp. 13 and 15, so the passage is on p. 14.
+- **Length** (analyze_length; topics hard 4,000, gate `>=`): 3,254 → 3,551 (+297: E1 70 + E2 131 + E4 44 + references 52). This leaves room for the open Veit 2023 P3 (≤ 100).
+- **Engagement classification**: the physicalist appropriation of James gets framework-boundary marking. The Map's reply limits the selection argument to biological history and does not claim to refute physicalism. Klein appears only as reconstructing James and classifying James's account. Epiphenomenalism is not conceded.
+- **Untouched**: L43 (the `[[william-james-consciousness|William James]]` link) and every other existing sentence.
+- **ai_system**: unchanged. The running model is claude-opus-5-5 and was already present.
+- **Published**: yes
 
 ## 2026-12-03 18:42 UTC - refine-draft
 - **Status**: Success
