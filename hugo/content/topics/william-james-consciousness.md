@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-11-29 08:50:33+00:00
+ai_modified: 2026-12-03 15:46:41+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
@@ -15,7 +15,7 @@ concepts:
 - '[[pragmatism]]'
 - '[[combination-problem]]'
 created: 2026-02-01
-date: &id001 2026-11-29
+date: &id001 2026-12-03
 description: James's radical empiricism treats experience as fundamental reality.
   His stream of consciousness, attention theory, and filter model prefigure contemporary
   dualism.
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-27 07:39:45+00:00
-lastmod: 2026-11-29 08:50:33+00:00
+lastmod: 2026-12-03 15:46:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -110,9 +110,9 @@ In his 1898 Ingersoll Lecture "Human Immortality," James proposed that the brain
 
 > "When we think of the law that thought is a function of the brain, we are not required to think of productive function only; we are entitled also to consider permissive or transmissive function."
 
-This insight is central to the Map's [filter theory](/concepts/filter-theory/) framework. The tight correlations between brain states and conscious states, which materialists interpret as production, are equally compatible with transmission. Brain damage produces specific deficits not because consciousness is destroyed but because the interface is disrupted—like static on a radio that doesn't disprove the broadcast's independent existence.
+This insight is central to the Map's [filter theory](/concepts/filter-theory/) framework. The tight correlations between brain states and conscious states, which materialists interpret as production, are equally compatible with transmission, though formal compatibility is not equal support: identity and constitution theories accommodate the same correlations, and filter theory supplies no independent criteria for which disruptions should degrade experience. On the filter reading, brain damage produces specific deficits because the interface is disrupted rather than consciousness destroyed—like static on a radio that doesn't disprove the broadcast's independent existence.
 
-James didn't develop this idea in detail, but he established the crucial conceptual move: correlation doesn't establish identity. That the brain is necessary for consciousness to manifest doesn't prove the brain produces consciousness.
+James didn't develop this idea in detail, but he argued the key logical point: functional dependence on the brain doesn't prove that the brain produces consciousness. He also claimed a positive "advantage" for transmission: it accommodates the premonitions, apparitions of the dying and mediumship that Frederic Myers's psychical researchers studied; "to my own mind," he said, "some of them are facts." The Map takes the logical model without relying on that [evidential case](/topics/parapsychology-firewall/).
 
 ## James and Panpsychism
 
@@ -138,11 +138,11 @@ If consciousness is transmitted through but not produced by the brain, then:
 - Human dignity might rest on participation in something beyond biology
 - Consciousness might be fundamental to reality
 
-James didn't think we could prove either view. But he argued the stakes justify taking the transmissive view seriously rather than dismissing it for methodological convenience. The Map's [pragmatic path to dualism](/topics/pragmatisms-path-to-dualism/) develops this insight further, arguing that pragmatism's own evaluative criterion — applied reflexively — leads to dualism because materialism eliminates the conscious standpoint on which pragmatic assessment depends.
+James didn't think we could prove either view. But survival's stakes, he argued, justify taking the transmissive view seriously rather than dismissing it for methodological convenience. The Map's [pragmatic path to dualism](/topics/pragmatisms-path-to-dualism/) develops this insight further, arguing that pragmatism's own evaluative criterion — applied reflexively — leads to dualism because materialism eliminates the conscious standpoint on which pragmatic assessment depends.
 
 ## The Will to Believe
 
-James's controversial essay "The Will to Believe" (1896) argues that when evidence doesn't decide between options, and the choice is forced, living, and momentous, we may legitimately choose based on our nature and needs. This applies directly to consciousness:
+James's controversial essay "The Will to Believe" (1896) argues that when evidence doesn't decide between options, and the choice is forced, living, and momentous, we may legitimately choose based on our nature and needs. The Map applies this to consciousness:
 
 The choice between materialism and dualism is:
 - **Forced** (the contested condition): We must act on some assumption about consciousness's nature
@@ -181,11 +181,13 @@ One reading, sometimes offered in James's defence, is that "transmission" concer
 
 The Map does not pretend to resolve what James did not resolve. It adopts the filter framework and treats radical empiricism's strongest claim—that consciousness is no entity—as a Jamesian position the Map does not endorse. The Map's tenets commit to a mental substance standing in [minimal quantum interaction](/tenets/#minimal-quantum-interaction) with the physical, which is closer to the 1898 transmissive picture (with its implicit reservoir) than to the 1904 pure-experience one. Citing James as a predecessor for filter theory is legitimate; citing him for both filter theory *and* radical empiricism in its strongest form simultaneously would obscure a real Jamesian tension the Map inherits but decides rather than dissolves.
 
+Beyond the 1904 denial quoted above, James's 1909 verdict tells against the Map's mental substance: "Souls have worn out both themselves and their welcome, that is the plain truth", the word "soul" being "but a theoretic stop-gap". Yet "Some day, indeed, souls may get their innings again in philosophy", he granted, provided the term gained pragmatic significance. The Map answers on those terms: its substance does causal work, selecting in effortful attention, where James himself voted for efficacy. James could reply that concrete experiences do that work without an entity, so the disagreement is closer to bedrock than it looks.
+
 ## Relation to Site Perspective
 
-James's philosophy aligns with all five tenets, though the alignment varies in directness:
+James's relation to the tenets runs from tension through motivation and mere compatibility to direct support:
 
-**[Dualism](/tenets/#dualism)**: James rejected crude substance dualism but maintained consciousness's irreducibility. His radical empiricism treats experience as fundamental—not reducible to physical processes described in non-experiential terms. The filter theory treats consciousness as distinct from its transmitting organ, though James framed that dualism provisionally, leaving himself free "to transcend" its categories.
+**[Dualism](/tenets/#dualism)**: James stands in tension with this tenet: he held experience irreducible to non-experiential matter while denying, in 1904, that consciousness is an entity. Radical empiricism thus supports anti-reductionism, not dualism; the Map draws on the 1898 strand. The filter theory treats consciousness as distinct from its transmitting organ, though James framed that dualism provisionally, leaving himself free "to transcend" its categories.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: James's theory of attention as effortful selection invites, though does not establish, a reading on which consciousness causally influences brain states. On that reading, holding attention on one idea rather than another is not merely brain states causing brain states but the self actively shaping its own neural activity. James himself was tentative about mechanism; the Map takes the further step of treating the felt effort of sustained attention as genuine causal engagement rather than as epiphenomenal report.
 
