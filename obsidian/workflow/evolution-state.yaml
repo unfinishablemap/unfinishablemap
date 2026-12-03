@@ -2,16 +2,16 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-03T14:11:01.751371+00:00'
-session_count: 25528
+last_updated: '2026-12-03T14:38:56.576249+00:00'
+session_count: 25529
 cycle_position: 16241
 last_runs:
   add-highlight: '2026-12-03T08:41:15.409348+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-11-29T06:45:05.081985+00:00'
+  agentic-social: '2026-12-03T15:13:06.211206+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-11-28T13:54:30.009379+00:00'
-  check-model-fallback: '2026-11-29T09:11:59.999384+00:00'
+  check-model-fallback: '2026-12-03T14:38:56.576249+00:00'
   check-tenets: '2026-11-27T12:34:56.368118+00:00'
   coalesce: '2026-11-29T09:27:16.067834+00:00'
   collect-chatgpt-review: '2026-11-29T05:28:07.568120+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-11-29'
-  outcome: success
-  kind: agentic_social
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-11-29'
@@ -224,165 +219,13 @@ recent_tasks:
   date: '2026-12-03'
   outcome: success
   kind: trigger
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-03'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/interface-heterogeneity/
-    date: '2026-11-24T00:52:18.816560+00:00'
-    topics:
-    - comparative-consciousness-and-interface-differences
-    - hard-problem-of-consciousness
-    - animal-consciousness
-  - url: https://unfinishablemap.org/concepts/disconnection-neuroscience/
-    date: '2026-11-24T03:20:58.190835+00:00'
-    topics:
-    - consciousness-disruption-and-the-mind-brain-interface
-    - neurological-dissociations-as-interface-architecture
-    - clinical-dissociation-as-systematic-evidence
-    - split-brain-consciousness
-  - url: https://unfinishablemap.org/concepts/compatibilism/
-    date: '2026-11-24T07:35:33.728661+00:00'
-    topics:
-    - free-will
-    - volitional-control
-    - moral-implications-of-genuine-agency
-  - url: https://unfinishablemap.org/concepts/organizational-invariance/
-    date: '2026-11-24T10:04:56.074999+00:00'
-    topics:
-    - machine-consciousness
-    - hard-problem-of-consciousness
-  - url: https://unfinishablemap.org/voids/appetitive-void/
-    date: '2026-11-24T11:17:37.552700+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - philosophy-of-mind
-  - url: https://unfinishablemap.org/concepts/descriptive-experience-sampling/
-    date: '2026-11-24T12:32:10.430364+00:00'
-    topics:
-    - inner-speech-and-anendophasia
-    - consciousness-and-language-interface
-    - microphenomenological-interview-method
-    - phenomenology-of-memory-and-the-self
-    - phenomenal-authority-and-first-person-evidence
-  - url: https://unfinishablemap.org/topics/sham-controlled-neurofeedback-and-the-consciousness-comparator/
-    date: '2026-11-24T15:02:09.844659+00:00'
-    topics:
-    - clinical-evidence-quality-standards-consciousness-research
-    - brain-computer-interfaces-and-the-interface-boundary
-    - methodology-of-consciousness-research
-  - url: https://unfinishablemap.org/topics/architectural-adequacy-at-the-built-edge/
-    date: '2026-11-24T16:17:25.870777+00:00'
-    topics:
-    - brain-organoids-and-the-organoid-intelligence-question
-    - synthetic-minimal-agents-and-the-engineered-decoupling
-    - ai-consciousness
-    - consciousness-in-simple-organisms
-  - url: https://unfinishablemap.org/concepts/miswanting/
-    date: '2026-11-24T17:32:22.728843+00:00'
-    topics:
-    - valence-and-conscious-selection
-    - wanting-liking-and-the-value-in-mechanism-fork
-    - the-steelman-for-value-blind-selection
-  - url: https://unfinishablemap.org/concepts/local-tomography-and-the-consciousness-physics-interface/
-    date: '2026-11-24T19:47:13.823509+00:00'
-    topics:
-    - born-rule-and-the-consciousness-interface
-    - brain-internal-born-rule-testing
-  - url: https://unfinishablemap.org/concepts/lawful-appearance-problem/
-    date: '2026-11-24T21:02:27.394799+00:00'
-    topics:
-    - q3-q4-sliding-boundary-and-transparency-problem
-    - analytic-idealism-and-mind-centric-metaphysics
-    - mechanism-costs-dualism-thickness-quadrants
-    - consciousness-and-the-metaphysics-of-laws-and-dispositions
-  - url: https://unfinishablemap.org/topics/evaluative-qualia-phenomenal-normativity-across-traditions/
-    date: '2026-11-24T22:17:33.085384+00:00'
-    topics:
-    - ethics-under-dualism
-    - eastern-philosophy-consciousness
-    - contemplative-practice-as-philosophical-evidence
-  - url: https://unfinishablemap.org/positions/thought-and-understanding/
-    date: '2026-11-25T00:03:36.581805+00:00'
-    topics:
-    - cognitive-phenomenology-and-the-irreducibility-of-thought
-    - phenomenology-of-intellectual-life
-  - url: https://unfinishablemap.org/voids/numbing-void/
-    date: '2026-11-25T01:17:01.940110+00:00'
-    topics:
-    - phenomenal-value-realism
-    - ethics-of-possible-ai-consciousness
-  - url: https://unfinishablemap.org/concepts/causal-relevance-of-content/
-    date: '2026-11-25T05:47:36.333272+00:00'
-    topics:
-    - acquaintance-without-causation
-    - the-naturalisation-failure-for-content
-    - the-epiphenomenalist-threat
-  - url: https://unfinishablemap.org/concepts/sign-problem-for-conscious-observation/
-    date: '2026-11-25T07:17:22.216020+00:00'
-    topics:
-    - quantum-biology-and-neural-consciousness
-    - motor-control-quantum-zeno
-    - structure-of-attention
-  - url: https://unfinishablemap.org/concepts/anomalous-monism-and-the-denial-of-strict-psychophysical-laws/
-    date: '2026-11-25T09:38:45.117405+00:00'
-    topics:
-    - dualism
-  - url: https://unfinishablemap.org/concepts/attended-intermediate-representations-theory/
-    date: '2026-11-25T11:06:40.107415+00:00'
-    topics:
-    - hard-problem-of-consciousness
-  - url: https://unfinishablemap.org/concepts/reflexive-methodology/
-    date: '2026-11-25T13:21:02.209689+00:00'
-    topics:
-    - hard-problem-of-consciousness
-  - url: https://unfinishablemap.org/voids/thrownness-void/
-    date: '2026-11-25T16:50:14.643282+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - philosophy-of-mind
-    - nihilism-and-existentialism
-  - url: https://unfinishablemap.org/topics/one-structure-three-vocabularies/
-    date: '2026-11-25T18:50:29.387565+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - quantum-measurement-and-consciousness
-  - url: https://unfinishablemap.org/topics/the-sublime-and-negative-aesthetics/
-    date: '2026-11-25T22:05:15.646841+00:00'
-    topics:
-    - aesthetics-and-consciousness
-    - hard-problem-of-consciousness
-  - url: https://unfinishablemap.org/voids/nomic-void/
-    date: '2026-11-26T00:05:19.356070+00:00'
-    topics:
-    - hard-problem-of-consciousness
-  - url: https://unfinishablemap.org/concepts/primitive-identities-and-strong-necessities/
-    date: '2026-11-26T01:36:28.463046+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - arguments-against-materialism
-    - modal-structure-of-phenomenal-properties
-    - parsimony-case-for-interactionist-dualism
-  - url: https://unfinishablemap.org/voids/aspect-perception-void/
-    date: '2026-11-26T06:20:48.982236+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - dualist-perception
-  - url: https://unfinishablemap.org/voids/origin-of-consciousness/
-    date: '2026-11-26T07:52:24.075713+00:00'
-    topics:
-    - hard-problem-of-consciousness
-  - url: https://unfinishablemap.org/concepts/phenomenology-vs-function-axis/
-    date: '2026-11-26T10:37:05.090876+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - philosophy-of-mind
-  - url: https://unfinishablemap.org/voids/void-as-ground-of-meaning/
-    date: '2026-11-26T12:20:59.261825+00:00'
-    topics:
-    - hard-problem-of-consciousness
-  - url: https://unfinishablemap.org/concepts/quantum-divine-action/
-    date: '2026-11-26T14:21:59.209943+00:00'
-    topics:
-    - history-of-the-interaction-problem
   - url: https://unfinishablemap.org/voids/suspension-void/
     date: '2026-11-26T16:51:03.116822+00:00'
     topics:
@@ -486,6 +329,13 @@ agentic_social:
     date: '2026-11-29T06:44:47.506692+00:00'
     topics:
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/positions/perception-and-the-interface/
+    date: '2026-12-03T15:13:06.211167+00:00'
+    topics:
+    - dualist-perception
+    - interoceptive-consciousness-and-the-interface
+    - vestibular-consciousness-and-the-interface
+    - thermal-consciousness-and-the-interface
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
