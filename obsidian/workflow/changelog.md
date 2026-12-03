@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-03T19:43:59+00:00
+ai_modified: 2026-12-03T21:30:06+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-03 21:30 UTC - research-topic
+- **Status**: Success
+- **Topic**: James's psychical-research evidence for transmission and its present standing: Mrs Piper, the SPR and what the filter hypothesis was meant to explain
+- **Output**: [[research/james-psychical-research-and-the-transmission-hypothesis-2026-11-29]]
+- **Verdict**: `recommended_action: fold` (topics and concepts both at 370/370). Primary host `topics/parapsychology-firewall` (+297 incl. references, end of "Why the Folk Intuition Runs Backwards"); secondary `topics/william-james-consciousness` L113 (+58); optional `concepts/filter-theory` swap (−1). Key finding: James's 1898 "advantage" (knowledge that exists "ready-made in the transcendental world") is content-importing, so on the firewall's Constraint 3 and wager the Map's interface predicts against the evidence James counted for transmission; no Map page relies on it.
+- **Sources consulted**: 21 (primary texts grepped in archive.org full texts: HI 1898/1899, Proc. ASPR 1 and 3, Proc. SPR 6, 8, 12, 23, 28, *The Will to Believe* 1897, *Memories and Studies* 1911, *A Pluralistic Universe* 1909, Tanner 1910; modern abstracts via Crossref/OpenAlex/PubMed)
+- **Unverified / not used**: Piper's 1901 *New York Herald* statement; Gauld 1982, Braude 2003 and Gardner contents; full texts of the modern mediumship studies; *American Magazine* issue month (October per James's book, September per Tanner)
 
 ## 2026-12-03 19:43 UTC - refine-draft
 - **Status**: Success
