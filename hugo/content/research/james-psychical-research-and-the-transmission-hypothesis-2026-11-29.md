@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-12-03
-ai_modified: 2026-12-03 22:15:01+00:00
+ai_modified: 2026-12-03 23:16:38+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -13,7 +13,7 @@ description: What James took Mrs Piper and the SPR record to show for his 1898 t
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-03 22:15:01+00:00
+lastmod: 2026-12-03 23:16:38+00:00
 modified: *id001
 recommended_action: fold
 related_articles: []
@@ -95,7 +95,7 @@ The evidence's present standing is **unsettled and contested, and it is not acce
 ### James, "The Final Impressions of a Psychical Researcher" (1909)
 - **URL**: https://archive.org/details/memoriesstudies00jameuoft (*Memories and Studies*, Longmans, Green, 1911, ch. VIII, pp. 171–206). The book's footnote: "Published under the title 'Confidences of a Psychical Researcher' in the American Magazine, October, 1909."
 - **Key points**, verbatim (page from the scan's running heads):
-  - p. 174: "For twenty-five years I have been in touch with the literature of psychical research, and have had acquaintance with numerous 'researchers.' … Yet I am theoretically no 'further' than I was at the beginning; and I confess that at times I have been tempted to believe that the Creator has eternally intended this department of nature to remain baffling". (OCR "theoreti cally" joined. Inner quote marks in the original are double; nest as single inside a double-quoted quotation.)
+  - pp. 174–175 (corrected 2026-12-03 from "p. 174": in this scan the running head FOLLOWS each page's text, as the TOC proves (ch. VIII starts p. 171, ch. IX p. 207), so "For twenty-five years" is p. 174 and "Yet I am theoretically" is p. 175): "For twenty-five years I have been in touch with the literature of psychical research, and have had acquaintance with numerous 'researchers.' … Yet I am theoretically no 'further' than I was at the beginning; and I confess that at times I have been tempted to believe that the Creator has eternally intended this department of nature to remain baffling". (OCR "theoreti cally" joined. Inner quote marks in the original are double; nest as single inside a double-quoted quotation.)
   - p. 182: "Fraud, conscious or unconscious, seems ubiquitous throughout the range of physical phenomena of spiritism, and false pretence, prevarication and fishing for clues are ubiquitous in the mental manifestations of mediums. If it be not everywhere fraud simulating reality, one is tempted to say, then the reality (if any reality there be) has the bad luck of being fated everywhere to simulate fraud."
   - pp. 182–183: Rector "is a most impressive personage", "Yet in many respects he is an arrant humbug".
   - p. 199: "The next thing I wish to go on record for is the presence, in the midst of all the humbug, of really supernormal knowledge."
@@ -262,7 +262,7 @@ Tanner, A. E. (1910). *Studies in Spiritism*. D. Appleton.
 - "advantage", "odd bits of knowledge", "they exist ready-made in the transcendental world": HI 1898 pp. 26–28 (archive.org `1edhumanimmortalitjameuoft`).
 - "white crow": Proc. SPR 12 p. 5 (archive.org `proceedingsofsoc12soci`).
 - "bet on", "will to communicate": Proc. SPR 23 p. 118 (corrected 2026-12-03 from "p. 120": the running head before "to bet on it" reads "118 Professor William James") and Proc. ASPR 3 p. 585.
-- "I am theoretically no 'further' than I was at the beginning.": *Memories and Studies* p. 174 (archive.org `memoriesstudies00jameuoft`). The original reads `Yet I am theoretically no "further" than I was at the beginning;`. The quoted string starts at "I am"; the inner double quotes become single, and the semicolon becomes a full stop at the quotation's end, the usual adjustment.
+- "I am theoretically no 'further' than I was at the beginning.": *Memories and Studies* p. 175 (corrected 2026-12-03 from p. 174; see the Key Sources entry) (archive.org `memoriesstudies00jameuoft`). The original reads `Yet I am theoretically no "further" than I was at the beginning;`. The quoted string starts at "I am"; the inner double quotes become single, and the semicolon becomes a full stop at the quotation's end, the usual adjustment.
 - "did not support the existence of genuine mediumistic ability": OpenAlex abstract of 10.1348/000712605X36361, verbatim. Note "mediumistic", not "mediumship".
 - The niece: Tanner pp. 175, 180–181 (paraphrased, not quoted).
 - Sarraf et al.: the PubMed abstract (eighteen experiments, 2001 to December 2019, above chance). Paraphrased.

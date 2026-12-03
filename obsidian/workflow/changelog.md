@@ -1,9 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-03T22:13:39+00:00
+ai_modified: 2026-12-03T23:13:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-03 23:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/william-james-consciousness]]
+- **Task**: Sharpen L113's non-reliance sentence (research note Fold B, `research/james-psychical-research-and-the-transmission-hypothesis-2026-11-29`)
+- **Original score**: n/a (`scripts/curate.py` absent; targeted fold)
+- **Length**: analyze_length 3,918 → 3,979 (+61: body +41, reference +20; topics hard 4,000, gate `>=`; driver ceiling +62)
+- **Replaced** (L113, anchor count 1): `The Map takes the logical model without relying on that [[parapsychology-firewall|evidential case]].` (12 words) →
+  > After twenty-five years in touch with such research, he wrote in 1909, "I am theoretically no 'further' than I was at the beginning." The Map takes the logical model without relying on that evidential case; its [[parapsychology-firewall|firewall]] would count against the Map's interface any reliable mediumship importing knowledge "ready-made" from beyond the brain.
+  (53 words)
+- **Deviations from the note's B text**: (1) "After twenty-five years of such research" → "in touch with such research", keeping James's own scope ("in touch with the literature of psychical research", plus "a good many hours" witnessing phenomena). (2) The appositive "reliable mediumship, knowledge arriving 'ready-made' from beyond the brain," made restrictive ("any reliable mediumship importing knowledge 'ready-made' from beyond the brain") so the clause carries the same scope as `topics/parapsychology-firewall` L69 ("content-importing"; "Reliable content-importing mediumship, if confirmed, would count against its interface").
+- **Reference added** (between James 1909 and James 1912): James, W. (1911). The final impressions of a psychical researcher (first published 1909). In *Memories and Studies*. Longmans, Green.
+- **Quotations verified** at raw archive.org djvu text, whitespace collapsed: `Yet I am theoreti cally no "further" than I was at the beginning;` (count 1; "theoreti-/cally" is a line-break hyphen) in `memoriesstudies00jameuoft`; `they exist ready- made in the transcendental` [running head] `world` (count 1; mid-line, so the hyphen is genuine) in `1edhumanimmortalitjameuoft`, p. 26 (leaf 36).
+- **Page finding (no article change)**: archive.org `page_numbers.json` plus full-text search place "For twenty-five years I have been in touch…" on leaf 186 = p. 174, and "Yet I am theoretically no 'further'…" on leaf 187 = p. 175; the folio in this OCR follows its page's text (chapter VIII half-title = p. 171 per the TOC). The research note (L93, L260) gives p. 174 for the quote; the passage runs pp. 174–175. Neither Map page prints a page number for it.
+- **Pronoun check**: "he wrote" → James (subject of the preceding sentence); "such research" → what "Frederic Myers's psychical researchers studied"; "that evidential case" → the psychical-research evidence; "its firewall" → the Map. Next line is a section heading.
+- **Guards**: James stays calibrated between "some of them are facts" (1898) and "theoretically no 'further'" (1909); no mediumship result presented as established; the "advantage"/"facts" material not duplicated; mother-sea not attempted.
+- **Engagement classification**: n/a (no named-opponent reply edited)
+- **Preserved**: Dualism "stands in tension", the reciprocal paragraph ("James could reply"), §VIII, ch. V, Klein paragraph (diff touches only L113, the reference list and ai_modified)
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-03 22:55 UTC - deep-review
 - **Status**: Success

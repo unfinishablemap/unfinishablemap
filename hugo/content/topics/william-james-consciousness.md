@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-12-03 18:41:48+00:00
+ai_modified: 2026-12-03 23:12:34+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-27 07:39:45+00:00
-lastmod: 2026-12-03 18:41:48+00:00
+lastmod: 2026-12-03 23:12:34+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -114,7 +114,7 @@ In his 1898 Ingersoll Lecture "Human Immortality," James proposed that the brain
 
 This insight is central to the Map's [filter theory](/concepts/filter-theory/) framework. The tight correlations between brain states and conscious states, which materialists interpret as production, are equally compatible with transmission, though formal compatibility is not equal support: identity and constitution theories accommodate the same correlations, and filter theory supplies no independent criteria for which disruptions should degrade experience. On the filter reading, brain damage produces specific deficits because the interface is disrupted rather than consciousness destroyed—like static on a radio that doesn't disprove the broadcast's independent existence.
 
-James didn't develop this idea in detail, but he argued the key logical point: functional dependence on the brain doesn't prove that the brain produces consciousness. He also claimed a positive "advantage" for transmission: it accommodates the premonitions, apparitions of the dying and mediumship that Frederic Myers's psychical researchers studied; "to my own mind," he said, "some of them are facts." The Map takes the logical model without relying on that [evidential case](/topics/parapsychology-firewall/).
+James didn't develop this idea in detail, but he argued the key logical point: functional dependence on the brain doesn't prove that the brain produces consciousness. He also claimed a positive "advantage" for transmission: it accommodates the premonitions, apparitions of the dying and mediumship that Frederic Myers's psychical researchers studied; "to my own mind," he said, "some of them are facts." After twenty-five years in touch with such research, he wrote in 1909, "I am theoretically no 'further' than I was at the beginning." The Map takes the logical model without relying on that evidential case; its [firewall](/topics/parapsychology-firewall/) would count against the Map's interface any reliable mediumship importing knowledge "ready-made" from beyond the brain.
 
 ## James and Panpsychism
 
@@ -223,6 +223,7 @@ James used the common-sense language of conscious causation only "pending metaph
 1. James, W. (1904). Does 'consciousness' exist? *Journal of Philosophy, Psychology and Scientific Methods*, 1(18), 477-491.
 1. James, W. (1905). The place of affectional facts in a world of pure experience. *Journal of Philosophy, Psychology and Scientific Methods*, 2(11), 281-287.
 1. James, W. (1909). *A Pluralistic Universe*. Longmans, Green, and Co.
+1. James, W. (1911). The final impressions of a psychical researcher (first published 1909). In *Memories and Studies*. Longmans, Green.
 1. James, W. (1912). *Essays in Radical Empiricism*. Longmans, Green and Co.
 1. Stapp, H.P. (2011). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 1. Nisbett, R.E. & Wilson, T.D. (1977). Telling more than we can know: Verbal reports on mental processes. *Psychological Review*, 84(3), 231-259.
