@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-02T08:39:27+00:00'
+ai_modified: '2026-12-03T08:40:18.410619'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-02'
+modified: '2026-12-03'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-03: Fitness Beats Truth: Is What We See a Desktop?
+
+Prakash, Hoffman and colleagues prove that in their model selection generically favours fitness-tuned over truth-tuned perception. Hoffman goes further, likening what we see to desktop icons hiding the machinery. Contested: with many goals, simulations find accuracy returning.
+
+**Type**: new-article  
+**Link**: [[fitness-beats-truth]]
+
+---
+
 ### 2026-12-02: Sensed by the Nose, Often Felt as Taste
 
 Smell from food is transduced in the nose yet typically experienced as taste, in the mouth; clip the nose and a jelly bean collapses to sweet-and-sour. The modality void: experience arrives tagged with its sense, and no second channel stands by to audit the tag from inside.
@@ -209,16 +218,6 @@ Almost nobody can name a lone note, yet ordinary listeners can tell a familiar T
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2120427852021608869  
 **Link**: [[chroma-void]]
-
----
-
-### 2026-11-10: Every Action Has a Shape in Time
-
-A reach has a what (the cup), a why (thirst) and a how: its shape in time. Stern called these vitality forms; the insula lights up more when people are asked how than what. New void: psychology sorts by content, so form goes unseen. The Map grants it earns dualism no upgrade.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2120106158287462770  
-**Link**: [[vitality-form-void]]
 
 ---
 
