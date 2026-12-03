@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-03T17:11:03+00:00
+ai_modified: 2026-12-03T18:23:25+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-03 18:23 UTC - research-topic
+- **Status**: Success
+- **Topic**: James's anti-automatism and ideo-motor theory read naturalistically: Klein's *Consciousness Is Motor* (2025) as the strongest rival reading of James
+- **Output**: [[research/james-anti-automatism-and-the-naturalist-reading-2026-11-29]]
+- **Verdict**: `recommended_action: fold` (topics and concepts at cap 370/370). Fold J goes to `topics/william-james-consciousness` (+164 → 3,904). Folds E1 and E2 go to `topics/evolutionary-case-for-mental-causation` (+255 → 3,509), with optional E4 or E3 (≤ +299).
+- **Key finding**: the harvest premise needs correcting. Klein's "naturalistic" is methodological (2025 postscript abstract). His 2021 OUP chapter says James's account "requires interactionist dualism". The non-dualist rival is a physicalist appropriation of Klein's James, which James's own texts permit ("pending metaphysical reconstructions"; the 1905 disavowal of "a metaphysical principle of activity").
+- **Metadata corrections**: the Handbook chapter is 2021, pp. 84–106, not 2018. Koopman's full title is "The Will, the Will to Believe, and William James: An Ethics of Freedom as Self-Transformation".
+- **Sources consulted**: 14. These are Crossref records for the book, 11 chapters, Klein 2019, Klein 2021, Koopman 2017, Mind 1879, Psych. Rev. 1905 and Stock & Stock 2004; the author PDFs; *Principles* chs. V, VI and XXVI; and archive.org *Mind* 1879 and ERE. 45 quotations were script-verified against raw text or the publisher's abstracts. The OUP landing page returned 403.
 
 ## 2026-12-03 17:11 UTC - refine-draft
 - **Status**: Success
