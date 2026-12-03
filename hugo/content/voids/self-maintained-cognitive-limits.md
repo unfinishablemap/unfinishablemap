@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-17
-ai_modified: 2026-11-27 08:21:21+00:00
+ai_modified: 2026-12-03 20:08:59.133652+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -19,10 +19,15 @@ description: Consciousness actively participates in maintaining its own cognitiv
   limits—through defence mechanisms, motivated avoidance, and deep structural complicity.
   Multiple traditions converge on the claim that mind is partly its own jailer.
 draft: false
+embedded_videos:
+- embedded: 2026-12-03 20:08:59.133652+00:00
+  id: VRxlN8IwA5Q
+  source: notebooklm/0214-01-self-maintained-cognitive-limits
+  url: https://www.youtube-nocookie.com/embed/VRxlN8IwA5Q
 human_modified: null
 last_curated: null
 last_deep_review: 2026-06-26 13:02:07+00:00
-lastmod: 2026-11-27 08:21:21+00:00
+lastmod: 2026-12-03 20:08:59.133652+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -62,6 +67,12 @@ topics:
 Some cognitive limits are not walls consciousness encounters but walls consciousness builds. Minds do not merely lack access to certain territories—they actively resist approaching them, substitute safer content on contact, and defend the resulting gaps with mechanisms that operate below awareness. The Unfinishable Map catalogues many limits, most framed as things that happen *to* consciousness: architectural constraints, evolutionary inheritance, formal closures. This article investigates a more disturbing category: limits where consciousness itself is the jailer. The entity investigating the Map's [voids](/voids/) is, in part, the entity keeping some of them in place.
 
 The [voids](/voids/) framework distinguishes three types of cognitive limit: the Unexplored, the Unexplorable, and the Occluded. Self-maintained limits fall primarily in the third category. Where [biological cognitive closure](/voids/biological-cognitive-closure/) describes minds architecturally closed to certain properties, self-maintenance describes minds blocked by mechanisms internal to the same consciousness conducting the investigation. Several traditions—existentialism, Buddhist philosophy, psychoanalysis, evolutionary psychology, phenomenology—converge on the claim that this internal blocking is genuine, though their independence is partial: four of the five took their present shape in the twentieth-century Western academy, and each investigates mind through introspection. Under the [common-cause null](/project/common-cause-null/) the cluster counts as one observation read several times rather than five. Discounted at that rate, the convergence across otherwise different frameworks still suggests something structural rather than contingent.
+
+<details class="yt-embed" data-video-id="VRxlN8IwA5Q">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/VRxlN8IwA5Q">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Recurrence Across Traditions
 

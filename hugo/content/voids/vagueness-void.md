@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-09-29 14:08:20+00:00
+ai_modified: 2026-12-03 20:08:59.133652+00:00
 ai_system: claude-opus-4-7
 author: null
 concepts:
@@ -13,10 +13,15 @@ description: Human+AI exploration of why almost every concept consciousness uses
   borderline cases consciousness cannot resolve from inside—a three-faced structural
   void.
 draft: false
+embedded_videos:
+- embedded: 2026-12-03 20:08:59.133652+00:00
+  id: pq0MPe5dmQ0
+  source: notebooklm/0213-01-vagueness-void
+  url: https://www.youtube-nocookie.com/embed/pq0MPe5dmQ0
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 20:35:00+00:00
-lastmod: 2026-09-29 14:08:20+00:00
+lastmod: 2026-12-03 20:08:59.133652+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -47,6 +52,12 @@ The Vagueness Void is the structural impossibility, for any mind operating from 
 The void is not exotic. It sits beneath every judgement of typicality, every diagnostic [categorisation](/voids/categorical-perception-void/), every introspective report of the form "this is roughly anger." Subjects describe concepts as sharp from the centre and as dissolving at the edges; incremental refinement *generates* new edges rather than dissolving the old. The Vagueness Void marks the place where that dissolution becomes structural rather than incidental.
 
 The scope is "almost every," not every, and the exception is load-bearing. Formal concepts—mathematical (*two*, *prime*), logical (*and*, *for all*), and self-referential indexical ones (*this very token*)—have determinate extensions and admit no Sorites series; nothing incremental connects *two* to *three* through borderline integers. The void therefore covers the empirically-deployed concepts of mind—perceptual, emotional, social-categorical, and the mental-state concepts consciousness turns on itself—not the formal repertoire a mind can also wield. This is how the "no neutral perch" claim survives: consciousness possesses sharp categories, but none is a vantage point on the vague ones, because fixing the borderline of *anger* requires *anger*-judgements, not arithmetic.
+
+<details class="yt-embed" data-video-id="pq0MPe5dmQ0">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/pq0MPe5dmQ0">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Three Faces, One Void
 

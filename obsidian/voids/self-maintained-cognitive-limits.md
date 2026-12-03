@@ -4,7 +4,7 @@ description: "Consciousness actively participates in maintaining its own cogniti
 created: 2026-01-25
 modified: 2026-11-27
 human_modified: null
-ai_modified: 2026-11-27T08:21:21+00:00
+ai_modified: 2026-12-03T20:08:59.133652+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -53,12 +53,23 @@ last_deep_review: 2026-06-26T13:02:07+00:00
 coalesced_from:
   - "/voids/defended-territory/"
   - "/voids/complicity-void/"
+embedded_videos:
+  - id: VRxlN8IwA5Q
+    url: https://www.youtube-nocookie.com/embed/VRxlN8IwA5Q
+    embedded: 2026-12-03T20:08:59.133652+00:00
+    source: notebooklm/0214-01-self-maintained-cognitive-limits
 ---
 
 
 Some cognitive limits are not walls consciousness encounters but walls consciousness builds. Minds do not merely lack access to certain territories—they actively resist approaching them, substitute safer content on contact, and defend the resulting gaps with mechanisms that operate below awareness. The Unfinishable Map catalogues many limits, most framed as things that happen *to* consciousness: architectural constraints, evolutionary inheritance, formal closures. This article investigates a more disturbing category: limits where consciousness itself is the jailer. The entity investigating the Map's [[voids]] is, in part, the entity keeping some of them in place.
 
 The [[voids]] framework distinguishes three types of cognitive limit: the Unexplored, the Unexplorable, and the Occluded. Self-maintained limits fall primarily in the third category. Where [[biological-cognitive-closure|biological cognitive closure]] describes minds architecturally closed to certain properties, self-maintenance describes minds blocked by mechanisms internal to the same consciousness conducting the investigation. Several traditions—existentialism, Buddhist philosophy, psychoanalysis, evolutionary psychology, phenomenology—converge on the claim that this internal blocking is genuine, though their independence is partial: four of the five took their present shape in the twentieth-century Western academy, and each investigates mind through introspection. Under the [[project/common-cause-null|common-cause null]] the cluster counts as one observation read several times rather than five. Discounted at that rate, the convergence across otherwise different frameworks still suggests something structural rather than contingent.
+
+<details class="yt-embed" data-video-id="VRxlN8IwA5Q">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/VRxlN8IwA5Q">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Recurrence Across Traditions
 
