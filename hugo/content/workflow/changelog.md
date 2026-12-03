@@ -1,14 +1,40 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-03 16:19:20+00:00
+ai_modified: 2026-12-03 16:49:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-03'
-lastmod: 2026-12-03 16:19:20+00:00
+lastmod: 2026-12-03 16:49:21+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-03 16:49 UTC - deep-review
+- **Status**: Success
+- **File**: [amplification-void](/voids/amplification-void/) (driver override; Feb-2026 cohort void; selector cannot reach `voids/`)
+- **Word count**: 2505 → 2661 (+156; voids hard 3000, gate `>=`; ceiling was +250)
+- **Critical issues addressed**: 6
+  - C1: wrong author. Entropy 25(4):592 is Sergi, Messina, Vicario & Martino, not Sabbadini & Vitiello (Crossref + PMC10138112).
+  - C2: McFadden & Al-Khalili "confirms" → the source's "suggests … may".
+  - C3: "Any quantum influence must act within these windows" contradicted tenets.md L71/L77 and Stapp's own abstract. Fixed with per-system Tegmark figures plus Hagan et al. 2002.
+  - C4: dropped "under current experimental precision" qualifier restored.
+  - C5: the lead's "structural impossibility" contradicted the body's "impractical"/"plausibly".
+  - C6: stale apex FR gloss contradicted the body.
+- **Medium issues addressed**: 7
+  - McDonnell & Abbott definition narrowed to the one they call restrictive; extrapolation re-attributed to the Map.
+  - Tenet 5 paragraph made symmetric; "irreducibly multi-scale" removed.
+  - Defended-territory gloss vs. the agency criterion of the linked page.
+  - Six → Seven mechanisms.
+  - Causal-interface gloss.
+  - "cannot be observed" → "cannot be traced end to end".
+  - "superposed" removed.
+- **Minor issues addressed**: 4 (chaos claim hedged as a model claim; "seems to be" hedge; 3 reference metadata completions; Hagan 2002 reference added)
+- **Enhancements made**: 1 ([post-decoherence-selection](/concepts/post-decoherence-selection/) body link)
+- **Pessimistic 2026-09-21**: all 4 numbered issues had landed (b719ee8e9f, 133d937598); carried item 6 fixed here; item 1 (Nagarjuna, unsourced meditator report) remains.
+- **Coordination**: the "intention-to-RNG nulls" sentence was untouched; its "none has yet run" scope note was reported, not edited.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [deep-review-2026-12-03-amplification-void](/reviews/deep-review-2026-12-03-amplification-void/)
 
 ## 2026-12-03 16:19 UTC - refine-draft
 - **Status**: Success
