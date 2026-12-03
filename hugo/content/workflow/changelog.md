@@ -1,14 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-03 18:23:25+00:00
+ai_modified: 2026-12-03 18:42:05+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-03'
-lastmod: 2026-12-03 18:23:25+00:00
+lastmod: 2026-12-03 18:42:05+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-03 18:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [william-james-consciousness](/topics/william-james-consciousness/)
+- **Task**: Fold J from [james-anti-automatism-and-the-naturalist-reading-2026-11-29](/research/james-anti-automatism-and-the-naturalist-reading-2026-11-29/) (Klein's reconstruction of James's anti-automatism)
+- **Changes**:
+  - "## Relation to Site Perspective", Bidirectional Interaction item: a new paragraph directly after the paragraph ending `develops it and weighs the rejoinder that experience is a by-product.` (140 words). Inserted text: James used the common-sense language of conscious causation only "pending metaphysical reconstructions not yet successfully achieved". On Klein's reconstruction (2025), James treated consciousness as a Darwinian adaptation for regulating behaviour by valuating objects and actions, and his ideo-motor model, built on a principle he found in Carpenter and Lotze, showed how consciousness could do so. Klein calls the resulting pragmatism naturalistic in the sense of being empirically built, yet his 2021 chapter says the account "requires interactionist dualism". A physicalist can still accept the whole evolutionary argument by identifying the valuating process with cerebral function, and James called it "absolutely foreign" to his meaning to read his pages on effort and will as asserting "a metaphysical principle of activity" (*Essays in Radical Empiricism*, ch. VI). What James supplies is the case against epiphenomenalism; the non-physical cause is the Map's addition.
+  - Deviations from the note's 126-word text (+14 words): (1) The note's "James drew that conclusion only 'pending…'" misplaces the qualifier. In *Principles* I, 144, the parenthesis governs "shall have no hesitation in using the language of common-sense throughout this book", and not "the automaton-theory must succumb". The rewrite scopes it to the language. (2) "Klein calls the method naturalistic" left "the method" without a referent. The ch. 11 postscript abstract calls James's *pragmatist philosophy* "naturalistic in the sense of being built on a model of mind and action that is itself fundamentally structured by empirical evidence", so the rewrite reads "the resulting pragmatism naturalistic in the sense of being empirically built". (3) "took from" became "found in", because James credits Carpenter with the name ("I believe") and quotes Lotze but generalises the principle himself. (4) "made" became "treated", and "showed how it could" became "showed how consciousness could" (pronoun check).
+  - References: Klein (2021) Handbook chapter and Klein (2025) *Consciousness Is Motor* appended after Perry (1935), using the note's exact strings. ERE (1912) was already listed.
+- **Quotations verified at raw source** (whitespace collapsed): "pending metaphysical reconstructions not yet successfully achieved", count 1 at psychclassics.yorku.ca/James/Principles/prin5.htm. "requires interactionist dualism", in the full Crossref abstract for 10.1093/oxfordhb/9780199395699.013.4 ("His account requires interactionist dualism, so he also developed…"). "absolutely foreign" and "a metaphysical principle of activity", count 1 each in archive.org essaysinradicale32547gut/pg32547.txt (fn. [102]). Paraphrases were checked against the Crossref abstracts for book .001.0001, ch. 1 .003.0001 and ch. 11 .003.0011. The Carpenter credit and Lotze quotations were checked at prin26.
+- **Length** (analyze_length; topics hard 4,000, gate `>=`): 3,740 → 3,918 (+178; paragraph 140 + references 38).
+- **Engagement classification**: the physicalist appropriation receives framework-boundary marking. James's argument tells against epiphenomenalism and does not decide between dualism and physicalism. The non-physical cause is stated as the Map's addition. Klein is reported only as classifying James's account ("requires interactionist dualism") and as using "naturalistic" in a methodological sense.
+- **Untouched**: the ch. V "so faithfully attends" sentence, the §VIII Will-to-Believe sentence, the Dualism "stands in tension with this tenet" paragraph and the 15:47Z/16:19Z edits.
+- **ai_system**: unchanged. The running model is claude-opus-5-5 and was already present.
+- **Published**: yes
 
 ## 2026-12-03 18:23 UTC - research-topic
 - **Status**: Success

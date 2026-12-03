@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-12-03 16:17:49+00:00
+ai_modified: 2026-12-03 18:41:48+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-27 07:39:45+00:00
-lastmod: 2026-12-03 16:17:49+00:00
+lastmod: 2026-12-03 18:41:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -193,6 +193,8 @@ James's relation to the tenets runs from tension through motivation and mere com
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: James's theory of attention as effortful selection invites, though does not establish, a reading on which consciousness causally influences brain states. On that reading, holding attention on one idea rather than another is not merely brain states causing brain states but the self actively shaping its own neural activity. James himself was tentative about mechanism; the Map takes the further step of treating the felt effort of sustained attention as genuine causal engagement rather than as epiphenomenal report. James's own case for conscious efficacy was evolutionary (*Principles* ch. V): it is "quite inconceivable that consciousness should have nothing to do with a business which it so faithfully attends." [The evolutionary case](/topics/evolutionary-case-for-mental-causation/) develops it and weighs the rejoinder that experience is a by-product.
 
+James used the common-sense language of conscious causation only "pending metaphysical reconstructions not yet successfully achieved". On Klein's reconstruction (2025), James treated consciousness as a Darwinian adaptation for regulating behaviour by valuating objects and actions, and his ideo-motor model, built on a principle he found in Carpenter and Lotze, showed how consciousness could do so. Klein calls the resulting pragmatism naturalistic in the sense of being empirically built, yet his 2021 chapter says the account "requires interactionist dualism". A physicalist can still accept the whole evolutionary argument by identifying the valuating process with cerebral function, and James called it "absolutely foreign" to his meaning to read his pages on effort and will as asserting "a metaphysical principle of activity" (*Essays in Radical Empiricism*, ch. VI). What James supplies is the case against epiphenomenalism; the non-physical cause is the Map's addition.
+
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: James didn't anticipate quantum mechanics, but his framework is compatible with it. The filter theory requires some interface where consciousness and brain meet. Stapp's quantum Zeno mechanism—where voluntary attention involves quantum observation events—is one candidate for that interface, and only a candidate: disputed among physicists, not experimentally distinguished from standard decoherence accounts, and so a speculative fit for James's gap rather than a settled physicalisation of it.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: James's stream of consciousness is emphatically singular *from within*—experience flows as one continuous stream, with no felt branching into parallel versions. This observation is consistent with, and does not by itself refute, MWI: a stream would appear singular from inside any branch, since branching is not something the phenomenology could register. The Map's rejection of MWI rests on the tenets and on indexical-identity arguments, not on phenomenology's inability to register branching. James's descriptions contribute the weaker but genuine point that whatever the underlying ontology, the lived stream is one, and that the continuous "warmth and intimacy" connecting past and present selves is what a coherent conscious life has to feel like from inside.
@@ -225,3 +227,5 @@ James's relation to the tenets runs from tension through motivation and mere com
 1. Stapp, H.P. (2011). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 1. Nisbett, R.E. & Wilson, T.D. (1977). Telling more than we can know: Verbal reports on mental processes. *Psychological Review*, 84(3), 231-259.
 1. Perry, R.B. (1935). *The Thought and Character of William James* (2 vols.). Little, Brown.
+1. Klein, A.M. (2021). James and consciousness. In A. Klein (Ed.), *The Oxford Handbook of William James* (pp. 84–106). Oxford University Press. https://doi.org/10.1093/oxfordhb/9780199395699.013.4
+1. Klein, A.M. (2025). *Consciousness Is Motor: William James on Mind and Action*. Oxford University Press. https://doi.org/10.1093/9780190085872.001.0001
