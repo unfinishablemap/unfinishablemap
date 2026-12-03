@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-03 22:55 UTC - deep-review
+- **Status**: Success
+- **File**: [mirth-void](/voids/mirth-void/)
+- **Trigger**: driver override (the selector never reaches `voids/`); first deep review since the 2026-09-28 create
+- **Word count**: 3,025 → 2,988 (−37; voids hard 3,000, gate `>=`; the page started over the cap and now finishes under it; embed block untouched)
+- **Critical issues addressed**: 7. (C1) The AI section framed Hessel 2023 as an explanation-specific deficit, but its abstract says models "struggle at all three tasks"; "as they do in people" was unsupported (10-10 Issue 6, carried and never fixed). (C2) The lede's "whatever happened to be in front of her" is not on Chudler, the only named source; it is now "her surroundings in the operating theatre", re-sourced to Key & Brown 2024 (*Neurosci. Conscious.* niae034) in ref 5. (C3) Will gap: "which is why forced laughter feels empty … cannot turn one into the other" → "which may be why forced laughter can feel empty from inside". (C4) `disappearance-voids` was misdescribed as three observation-destroyed phenomena; the sibling's fatigue face "has moved under measurement". Fixed at L69 and in Further Reading. (C5) Blakemore: "argue … predicts … and cancels" / "cannot tickle oneself" → "suggest … helps predict, and so cancel" / "self-produced touch tickles less". (C6) L43 "the strongest naturalist theory … predicts the access failures" contradicted L86/L88 → "a leading … predicts most of". (C7) The lede "cannot examine it without spoiling it" and the description "analysis kills the joke" re-hardened a gap the body holds as "a strong tendency rather than a law".
+- **Medium issues addressed**: 11. Provine: the gloss "timing schedule they do not notice, often to social rather than comic cues" deleted, and the population ("young adults talking in public places") added. "stimulus was the same" → "stimulated site". "story to be optional" → "need not be the cause". The `voids-between-minds` pattern and its Further Reading gloss corrected. Bergson's Map extension marked. "with unusual precision" cut. "reasons … partly inaccessible". "each meets counterexamples" (SEP 2024). "the controlled instance" → "one instance". Spontaneous-wit fence added.
+- **Pessimistic 2026-10-10**: Priority items 1–4, riders C1–C2 and trims T1–T3 all landed by the 10-11 refine. Off-list Issues 5 (part), 6 and 7 (part) were still live and are fixed here. Still open: the Rinn/contagion generality, the Fried SMA = premotor note, the confabulation-void reciprocal, and Issue 3e (three-kinds L97).
+- **Sources verified**: Europe PMC abstracts (Caruana, Wild, Bryant, Blakemore, Gorenz, Gervais & Wilson); Crossref/OpenAlex (Provine, Key & Brown); ACL Anthology (Hessel); Chudler page; Key & Brown full text (PMC11412240); Quote Investigator (Whites); archive.org 1911 Bergson scan (Gutenberg down); live SEP (Morreall, rev. 2024-09-19); MIT Press blurb mirror (HDA). The Fried primary is still unseen (paywalled).
+- **Follow-ups proposed (not edited)**: `voids/voids.md` L317 carries the same "whatever was in front of her" detail; `three-kinds-of-void` L97 "the reason is built afterwards"; `the-comic…` L63 "reliably kills it"; `research/voids-weeping-void-2026-11-13` L80 propagates the `voids-between-minds` misdescription; the research note carries most of the defects at source. `archive/`: 0 hits.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [deep-review-2026-12-03-mirth-void](/reviews/deep-review-2026-12-03-mirth-void/)
+
 ## 2026-12-03 22:13 UTC - refine-draft
 - **Status**: Success
 - **File**: [parapsychology-firewall](/topics/parapsychology-firewall/)
