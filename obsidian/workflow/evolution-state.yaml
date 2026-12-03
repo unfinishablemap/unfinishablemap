@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-03T22:56:50.731171+00:00'
-session_count: 25545
-cycle_position: 16251
+last_updated: '2026-12-03T23:17:01.455219+00:00'
+session_count: 25546
+cycle_position: 16252
 last_runs:
   add-highlight: '2026-12-03T08:41:15.409348+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-11-29T00:07:42.525960+00:00'
   pessimistic-review: '2026-11-28T20:24:58.275158+00:00'
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
-  refine-draft: '2026-12-03T22:15:24.396396+00:00'
+  refine-draft: '2026-12-03T23:17:01.455219+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-03T21:32:58.894239+00:00'
   research-voids: '2026-11-28T14:12:18.512711+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: harvest-research-subjects
-  type: harvest-research-subjects
-  date: '2026-12-03'
-  outcome: success
-  kind: trigger
 - task: add-highlight
   type: add-highlight
   date: '2026-12-03'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-03'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-03'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/emergence-as-universal-hard-problem/
