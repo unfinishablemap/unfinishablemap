@@ -2,9 +2,9 @@
 title: "Causal Closure of the Physical"
 description: "Causal closure claims every physical event has sufficient physical cause. The Map rejects this: quantum indeterminacy leaves room for consciousness to act."
 created: 2026-01-14
-modified: 2026-11-13
+modified: 2026-12-03
 human_modified: null
-ai_modified: 2026-11-24T15:32:17+00:00
+ai_modified: 2026-12-03T17:10:39+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -147,7 +147,7 @@ This means: *not every physical event has a sufficient physical cause*. When a r
 
 ### Stapp's Quantum Response
 
-[[stapp-quantum-mind|Henry Stapp's quantum Zeno framework]] offers the most detailed proposal for how consciousness operates at quantum indeterminacies. The key insight: the quantum Zeno effect allows attention to stabilize desired neural states through repeated observation, without injecting energy. Consciousness fills a genuine gap (physics specifies probabilities but not which outcome actualizes) rather than competing with physical causes. The "effort of will" that William James described corresponds to repeated quantum measurements—what attention *feels like* matches what the Zeno effect *does*.
+[[stapp-quantum-mind|Henry Stapp's quantum Zeno framework]] offers the most detailed proposal for how consciousness operates at quantum indeterminacies. The key insight: the quantum Zeno effect allows attention to stabilize desired neural states through repeated observation, without injecting energy. Consciousness fills a genuine gap (physics specifies probabilities but not which outcome actualizes) rather than competing with physical causes. Stapp reads the "effort of attention" William James described as repeated quantum measurement—what attention *feels like* matches what the Zeno effect *does*.
 
 **The [[decoherence|decoherence challenge]]** is serious: critics object that quantum coherence cannot survive in warm biological systems. But decoherence timescales remain disputed, [[decoherence|decoherence doesn't solve the measurement problem]] (something must still select which outcome becomes actual), and the quantum Zeno effect may *sustain* coherence through repeated measurement. See [[decoherence]] for detailed treatment, including five responses targeting different premises of the objection.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-19 14:37:26+00:00
+ai_modified: 2026-12-03 17:10:39+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -54,7 +54,7 @@ concepts:
 - '[[prehension]]'
 - '[[philosophical-zombies]]'
 created: 2026-01-14
-date: &id001 2026-11-19
+date: &id001 2026-12-03
 description: Consciousness flows through time in the specious present—Bergson's durée.
   Moments vary in temporal thickness, and protention gives every present its forward
   momentum. This temporal structure resists physical description and may be constitutive
@@ -63,7 +63,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 21:08:52+00:00
-lastmod: 2026-11-19 14:37:26+00:00
+lastmod: 2026-12-03 17:10:39+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -94,7 +94,7 @@ topics:
 - '[[free-will]]'
 ---
 
-Human consciousness doesn't occur in durationless instants. It flows through time in what philosophers call the "specious present"—a core duration of roughly 300-750 milliseconds, embedded in a broader experiential horizon of 2-3 seconds, within which succession, change, and persistence appear as unified wholes. Henri Bergson named this qualitative flow *durée*—lived time fundamentally different from the spatialized time of physics. [William James](/topics/william-james-consciousness/) wrote that consciousness "flows" rather than appearing "chopped up into bits." Husserl analysed how each moment contains retention of the immediate past, primal impression of the now, and protention toward the anticipated future.
+Human consciousness doesn't occur in durationless instants. It flows through time in what philosophers call the "specious present"—a core duration of roughly 300-750 milliseconds, embedded in a broader experiential horizon of 2-3 seconds, within which succession, change, and persistence appear as unified wholes. Henri Bergson named this qualitative flow *durée*—lived time fundamentally different from the spatialized time of physics. [William James](/topics/william-james-consciousness/) wrote that consciousness "flows" rather than appearing "chopped up in bits." Husserl analysed how each moment contains retention of the immediate past, primal impression of the now, and protention toward the anticipated future.
 
 This temporal structure appears fundamental to what consciousness is, not merely how it happens to be implemented. For The Unfinishable Map's framework, temporal consciousness may be the phenomenological manifestation of consciousness's constitutive role in time—what quantum collapse feels like from within. The claim is scoped to ordinary perceptual and agentive experience; whether a minimal or deepest layer might remain alert while lacking represented succession is the separate, level-distinct question [non-temporal-consciousness](/topics/non-temporal-consciousness/) takes up, and the two claims are reconciled there rather than in competition.
 

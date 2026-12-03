@@ -1,9 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-03T16:49:21+00:00
+ai_modified: 2026-12-03T17:11:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-03 17:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/temporal-consciousness]] (primary), [[concepts/causal-closure]], [[concepts/filter-theory]] (secondary)
+- **Source**: outer-review 2026-11-29 (Claude Fable 5.2) §2.7; `reviews/outer-review-2026-11-29-claude-fable-5-2.md`
+- **Changes**:
+  - temporal-consciousness L92: `appearing "chopped up into bits."` → `appearing "chopped up in bits."` (5 → 5 words). *Principles* ch. IX verbatim: "Consciousness, then, does not appear to itself chopped up in bits." (psychclassics prin9).
+  - causal-closure L150: `The "effort of will" that William James described corresponds to repeated quantum measurements—…` → `Stapp reads the "effort of attention" William James described as repeated quantum measurement—what attention *feels like* matches what the Zeno effect *does*.` (22 → 22 words). Stapp's mapping is now attributed to Stapp instead of being stated as fact. Deviation from the task's NEW string: James's own phrase, "effort of attention", replaces "effort of will" (same word count). In ch. XXVI (prin26) the only verbatim "effort of will" is in a Helmholtz passage that James quotes. James's own term is "effort of attention" (prin11 and prin26), and he calls it "the essential phenomenon of will". Hedge rationale: *Principles* ch. XI calls the effect and cause theories of attention "equally clear", decidable only "on metaphysical or universal rather than on scientific or particular grounds" (prin11, verified); `topics/comparing-quantum-consciousness-mechanisms` L84 calls the fit "accommodation of known phenomena, not a novel prediction" (re-grepped live). The Stapp exposition and the L152 decoherence paragraph (owned by an open P3) are untouched.
+  - filter-theory L75: `**Henri Bergson** developed a more radical version in *Matter and Memory* (1896).` → `**Henri Bergson's** earlier *Matter and Memory* (1896) developed a more radical version.` (12 → 12 words). The paragraph follows the 1898 James lecture, so the chronology no longer reads backwards. This agrees with `topics/william-james-consciousness` ("Bergson (1896) reached a parallel view earlier").
+  - filter-theory L56 (optional, zero-word): `Developed by [[william-james-consciousness|William James]], Henri Bergson, and Aldous Huxley` → `Developed by Henri Bergson, [[william-james-consciousness|William James]], and Aldous Huxley` (9 → 9 words).
+- **Length** (analyze_length; concepts hard 3,500, gate `>=`): temporal-consciousness 3066 → 3066; causal-closure 3498 → 3498; filter-theory 3490 → 3490.
+- **ai_system**: unchanged in all three; claude-opus-5-5 (the running model) was already present.
+- **Coordination**: touched only temporal-consciousness L92, causal-closure L150 and filter-theory L56/L75. Did not touch temporal L128/L186, causal-closure L152, filter-theory L148 or `topics/william-james-consciousness`.
+- **Published**: yes
 
 ## 2026-12-03 16:49 UTC - deep-review
 - **Status**: Success
