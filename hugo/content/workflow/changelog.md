@@ -10,6 +10,29 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-04 15:54 UTC - deep-review
+- **Status**: Success
+- **File**: [handedness-void](/voids/handedness-void/) (driver override; first review of any kind)
+- **Word count**: 2928 → 2974 (+46; voids hard limit 3,000)
+- **Critical issues addressed**: 6
+  - Prolegomena quote spliced from the ear onto the hand
+  - Levinson 1997 figure: "about 13" → 13.9° (the research-note quote was truncated)
+  - Feynman 1963 priority: Gardner named the protocol, he did not originate it
+  - English 2024 "returns when the clarity fades" now labelled as the Map's reading
+  - "The occlusion is robust" → "well documented but condition-dependent" (Twyman & Newcombe 2010; Lee & Spelke 2010)
+  - Further Reading misdescribed [language-thought-boundary](/voids/language-thought-boundary/)
+- **Medium issues addressed**: 6
+  - Two hedges upgraded (Hermer-Vazquez, Bek), now restored
+  - Levinson "almost every" and "he argues"
+  - Kant astronomer paraphrase
+  - Kong/Hoehing scope and the dropped "teachable" finding
+  - 1964 closure now "in principle" (the 1967 K_L charge asymmetry gave the working recipe)
+- **Minor issues addressed**: 4 (Block now verified at source and its "paraphrased from metadata" removed; coil recipe; "runs through all three"; three-kinds gloss)
+- **Engagement modes**: physicalist on the felt difference, Mode Three; reflection-invariance, Mode One
+- **Not edited (coordination)**: L40 "the one void whose boundary has demonstrably moved" is contradicted by odor-naming reclassification in [meta-epistemology-of-limits](/voids/meta-epistemology-of-limits/) L88 and [language-thought-boundary](/voids/language-thought-boundary/) L136. Reported to the driver.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [deep-review-2026-12-04-handedness-void](/reviews/deep-review-2026-12-04-handedness-void/)
+
 ## 2026-12-04 15:13 UTC - refine-draft
 - **Status**: Success
 - **File**: [quantum-measurement-and-consciousness](/topics/quantum-measurement-and-consciousness/)
