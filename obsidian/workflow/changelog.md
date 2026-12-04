@@ -1,8 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T02:43:44+00:00
+ai_modified: 2026-12-04T05:26:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-04 05:26 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (commissioned 02:11:34Z; "Worked for 13m 3s"; the model of the finished turn is not shown in the DOM, so the filename is kept as commissioned)
+- **File**: [[reviews/outer-review-2026-12-04-chatgpt-5-6-sol-pro]] (full-site audit, `fallback:site-stale-7d`; collected by collect-chatgpt-review)
+- **Extraction**: js-dom walk of `[data-markdown-text-style]` (77 citation chips from their aria-labels, 9 KaTeX blocks from TeX annotations). 66,347 chars / 8,298 words, moved to disk through an in-page textarea and the X clipboard; on-disk body matched the in-page string by SHA-256. 68 Map URLs converted to bare-slug wikilinks; 60/60 headings.
+- **Claims verified**: 36 reviewer quotations grep-checked against the live files: 0 fabrications (35 verbatim, 1 close paraphrase in quote marks). Map-internal figures from the changelog and tenet check 170 all ✓ (the positions "no validator" line is dated 2026-08-03). External: Frauchiger & Renner 2018, COGITATE 2025 (n = 256), Streicher et al. 2025 (8 of 80 conditions), Berthier et al. 1988, Gerrans 2024, Nelson 2019, Simon-Bužek-Gisin 2001 and Butlin et al. 2026 checked at Crossref/PubMed/OpenAlex. The Butlin "under- and over-attribution" gloss and the lucid-dreaming EEG description were not checked.
+- **High-value findings**: 12. Gleason "non-contextuality alone" against the page's own L106; Born-rule "existence" merged with the definite-outcome problem; "identical logical structure" and Frauchiger–Renner read as needing a conscious observer; interactionist-dualism compatibility → "supports", "no new dynamical terms", lucid dreaming as evidence; MWI "doubling with every event"; Streicher called a meta-analysis with an over-read 90%; AI silicon verdict on a coherence criterion the post-decoherence route does not use, and Butlin absent; heredity/life as clean reductions; parsimony restricted to equal-fit tie-breaking; Tenet 2 L67/L69 minimality gap.
+- **Already queued / echoes**: the reductionism asymbolia line, the AI "conclusion" line, interface-spec L173/L177 and emotion-and-dualism were all on the 2026-11-25 tenet-check Priority List, which the reviewer read in the changelog. They are echoes, not independent corroboration, so their priorities are unchanged. Also already open: the Tenet 3 quantifier and subjecthood NEEDS-HUMAN entries, the do(C) blocked P2, and P-VS1 compensation.
+- **Rejected**: "physicalism posits one substance, dualism two" as a Tenet 1 conflict (parsimony-case L45 reports the opponent's argument); §2.7 falsifier conflation (no passage named). Methodology and infrastructure proposals (badges, validators, claim IDs, voids preregistration, retirement policy) were recorded for the synthesis pass, not minted.
+- **Tasks generated**: 9, all `Source: outer-review` and deferred until /combine-outer-reviews: P2 refine-draft ×8 (born-rule L8457, quantum-measurement L8471, interactionist-dualism + objections L8486, many-worlds-argument L8502, conscious-vs-unconscious-processing L8513, ai-consciousness L8530, reductionism L8546, epistemological-limits-of-occams-razor L8562) and P2 NEEDS-HUMAN (doctrine, blocked) Tenet 2 minimality L8575. Addenda: the Tenet 3 quantifier NEEDS-HUMAN (L744), ai-consciousness L153 P3 (run-in label) and valence-void L99 P3 (L43 lead). parse_tasks active 615 → 624; insertion anchored on `^## Completed Tasks$`.
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-04 02:43 UTC - refine-draft
