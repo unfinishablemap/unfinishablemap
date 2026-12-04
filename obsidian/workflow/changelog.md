@@ -1,9 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T18:45:37+00:00
+ai_modified: 2026-12-04T19:42:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 19:42 UTC - check-links
+- **Status**: Success (report only; no content, todo or commit changes)
+- **Crawler**: `.claude/skills/check-links/scripts/check_links.py` on its own ephemeral server (19:39–19:40Z). Hugo content was in sync with obsidian: no content file was newer than the 19:09 sync. 424 broken links on 44 source pages, all 404. By source section: workflow 418 on 38 pages, research 6 on 6 pages, reviews 0, content sections (topics/concepts/voids/apex/positions/arguments/tenets) **0**. 376 are covered by `hugo/static/_redirects` (workflow 370, research 6). That file matches a fresh `generate_redirects(archive/)` run exactly (522 rules). The other 48 have no rule and all come from workflow pages (archived changelogs and completed-tasks, plus 10 on `/workflow/todo/`). Same profile as the last run (424 / 376 / 48).
+- **Anchor check** (the crawler strips fragments, so this was done separately on a `hugo` build in scratch): 28 distinct anchored wikilinks were added or changed in content files since 2026-12-03T00:00Z (`git log -p`, 24 commits). Plus `concepts/phenomenal-depth` → `phenomenal-overflow#deflationary`, added 09-25, makes 29. For each one, the rendered href in the source page was compared with the element ids in the target page's HTML: **29 OK, 0 broken**. This covers block refs (`#^p-as2`, `#^mechanism-debt`, `#^occams-limits`, `#^tenet-3-standing`, …), heading text (`pragmatism#James's Expansion` → `#jamess-expansion`, `the-interface-problem#What Would Count as Progress?` → `#what-would-count-as-progress`) and same-page anchors (`#Other Challenges`, `#corridor-taxonomy`). The brief's `[[selection-only-mind-influence|…]]` is not present in `topics/william-james-consciousness` or `topics/terminal-lucidity-and-filter-transmission-theory`, and no content commit since 12-03 adds it (terminal-lucidity was last changed 11-17). Supplementary sweep: all 9,816 fragment links on built content-section pages (8,775 cross-page) resolve to an existing id, 0 bad. Positive control: `/tenets/` has `occams-limits` and does not have a dummy id.
+- **Server**: the ephemeral server stopped when the crawl ended; no hugo process is left.
 
 ## 2026-12-04 18:45 UTC - refine-draft
 - **Status**: Success
