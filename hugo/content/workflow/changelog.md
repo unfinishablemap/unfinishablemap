@@ -1,14 +1,45 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04 00:30:56+00:00
+ai_modified: 2026-12-04 01:44:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-04'
-lastmod: 2026-12-04 00:30:56+00:00
+lastmod: 2026-12-04 01:44:10+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-04 01:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-mathematics](/topics/consciousness-and-mathematics/)
+- **Task**: Fold Turing's ordinal logics into the Penrose section (research note Host A, `research/turings-ordinal-logics-and-the-mechanist-ascent-2026-11-29`)
+- **Original score**: n/a (`scripts/curate.py` absent; targeted fold)
+- **Length**: analyze_length 3,359 → 3,659 (+300; allotment ≤ +300; topics hard 4,000, gate `>=`)
+- **A1** (new paragraph after L118, anchor `though the step that adds a system's Gödel sentence to it is itself mechanical.` count 1), 204 words:
+  > Turing (1939) made this ascent exact. Iterating the adjunction of consistency statements along notations for the constructive ordinals gives one of his "ordinal logics", and every true statement that R(x) holds for every x, with R decidable, becomes provable at a notation for ω+1. Turing called this completeness result "of no value": "the truth of the theorem would really be assumed by taking a certain formula as an ordinal formula." The non-mechanical work lies in that recognition. Proofs proceed "by the intuitive steps of recognizing formulae as ordinal formulae, and the mechanical steps of carrying out conversions", and whether a notation denotes an ordinal is harder than any arithmetical question. Feferman (1962) reached every true arithmetical sentence by iterating uniform reflection, but only along suitably chosen paths; other paths miss true universal statements (Feferman and Spector 1962). Feferman (1995) granted Penrose that no algorithm laid down beforehand does the choosing. Nothing shows that mathematicians can. Feferman, convinced on other grounds of "the extreme implausibility of a computational model of the mind", still judged that Penrose's case "raises more questions than it answers". The ascent relocates the consistency premise into a judgment of well-foundedness; it fixes where the disputed step lies, not what performs it.
+- **Deviations from the note's A1 text**: (1) `"R(x) for every x"` was in quotation marks but is not a verbatim Turing span, so it is now unquoted ("every true statement that R(x) holds for every x"). (2) "gives his 'ordinal logics'" → "gives one of his 'ordinal logics'", because the consistency iteration is one ordinal logic among several (§12 has Gentzen-type ones). (3) "Turing called this" → "Turing called this completeness result", fixing a pronoun ambiguity, since Turing wrote "This completeness theorem as usual is of no value". (4) "No algorithm laid down beforehand does the choosing, as Feferman (1995) granted Penrose, and nothing shows that mathematicians can." is now split into two sentences, so that "nothing shows that mathematicians can" is not read as part of Feferman's concession.
+- **A2** (after `Something with aesthetic sensitivity selects the mathematically fruitful candidates.` count 1), 32 words, verbatim from the note:
+  > Turing's 1939 model of mathematical reasoning as intuition plus ingenuity set a kindred faculty aside by design, "leaving out of account that most important faculty which distinguishes topics of interest from others".
+- **References added**: three entries after Chalmers 1995: 7. Feferman (1962) JSL 27(3) 259-316; 8. Feferman (1995) *Psyche* 2(7); 9. Feferman & Spector (1962) JSL 27(4) 383-390. Then 16. Turing (1939) PLMS s2-45, 161-228, after Tieszen 2005. The existing numbers are left unrenumbered (CommonMark renders them sequentially), so the Hadamard entry stays untouched for the open P3.
+- **Quotations verified** by pdftotext of the primary source, whitespace collapsed, grep `-F` count 1 each. From Turing 1939, Rutgers PLMS scan (https://sites.math.rutgers.edu/~zeilberg/akherim/TuringPhd.pdf): "of no value" (p. 213, in "This completeness theorem as usual is of no value"), "the truth of the theorem would really be assumed by taking a certain formula as an ordinal formula" (p. 213), "by the intuitive steps of recognizing formulae as ordinal formulae, and the mechanical steps of carrying out conversions" (p. 216), and "leaving out of account that most important faculty which distinguishes topics of interest from others" (p. 214, footnote ‡ to "two faculties"). From Feferman 1995 at Stanford (https://math.stanford.edu/~feferman/papers/penrose.pdf) and in the Psyche 2(7) copy (web.archive.org of psyche.cs.monash.edu.au/v2/psyche-2-07-feferman.html): "the extreme implausibility of a computational model of the mind" and "raises more questions than it answers".
+- **Paraphrases checked at source**: the ω+1 level ("we never used ordinals higher than ω + 1", Turing p. 213); the theorem's scope, a recursion formula whose every instance is provable (Turing p. 210); "granted Penrose" (Feferman 1995 calls correct Penrose's "there is no algorithmic procedure that one can lay down beforehand which allows one to do this systematization for all recursive ordinals once and for all", in both copies); uniform-reflection completeness for all arithmetical sentences (Feferman 1995, item (iii)); "other grounds" (Feferman: Penrose's argument "does nothing for me personally to bolster that point of view"); "Penrose's case" (Feferman's subject is "this effort" to show mathematical thought cannot be re-represented mechanically via Gödel). Metadata was checked at Crossref: 10.2307/2964649, 10.2307/2964544 and 10.1112/plms/s2-45.1.161.
+- **Guards**: "along suitably chosen paths" (some path) is kept apart from Feferman–Spector's incompleteness along other paths. The Gödel-sentence step is written with consistency, not ω-consistency (0 hits for ω-consist). Turing is not made an anti-mechanist: "non-mechanical" is his own label for the intuitive steps, and A2 says only that he set the faculty aside. Feferman is neither a Lucas–Penrose anti-mechanist nor a computationalist. A1's close supports L118's "leaves the consistency objection standing" rather than contradicting it. No epiphenomenalism is conceded and there is no parsimony appeal. There is no "This is not X. It is Y." and no "load-bearing" (0 hits each).
+- **Pronoun check**: "this ascent" → L118's ascent; "one of his" → Turing; "this completeness result" → the ω+1 result; "that recognition" → taking a formula as an ordinal formula; "the choosing" → choosing paths; "it fixes" → the ascent. The next line is a section heading. After A2, the next paragraph ("**Phenomenal certainty.** The insight arrives…") has its own subject.
+- **Engagement classification**: Penrose, mixed. The paragraph marks where the disputed step lies (framework boundary) and does not refute either side.
+- **Preserved**: the Hadamard reference and the Poincaré paragraph's Hadamard sentence (0 changed lines contain "Hadamard").
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
+
+## 2026-12-04 01:28 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [william-james-consciousness](/topics/william-james-consciousness/). This is the page's first pessimistic review, a whole-page read after five stacked refine passes (a360eb0ff8, 3afe52f742, 46d019a5e8, cdf1d61572, d6375238e2; 2026-11-29 to 2026-12-03). Driver override.
+- **Output**: [pessimistic-2026-12-04-william-james-consciousness](/reviews/pessimistic-2026-12-04-william-james-consciousness/)
+- **Findings**: 2 High, 4 Medium, 9 Low. High: L45 has the Map praise the 1904 "no separate stuff" move that L180 says it does not endorse. L190's "the Map takes the further step" against epiphenomenalism contradicts L192's "What James supplies is the case against epiphenomenalism". Medium: L37's lead has James refuse interacting dualism, against ch. V and Klein (L190/L192); L178's "successive stances" is undercut by the 1909 "mother-sea or reservoir" in the essay L113 cites; L182 and L192 tell James's no-entity reply twice; L89, L97 and L101 tell "science cannot decide; James chose ethically" three times. No concession gives ground to epiphenomenalism. Altered-state symmetry does not apply. No label leakage.
+- **Priority List**: 4 items, net −34 (analyze_length 3,979 → 3,945 projected; topics hard 4,000, gate `>=`).
+- **Verification**: every James quotation checked was verbatim at primary source (psychclassics prin5/8/10/11/26 and preface; archive.org essaysinradicale00jame, pluralisticunive00jameuoft, memoriesstudies00jameuoft, humanimmortality00jameuoft, willtobelieveot00jame). The page's *Will to Believe* "§VIII" is correct; the 11-29 Claude outer review's "§IX" was wrong.
+- **Task added**: P2 refine-draft "`topics/william-james-consciousness` cross-edit coherence (pessimistic-2026-12-04)…", inserted above `## Completed Tasks` (parse_tasks active 616 → 617).
+- **Content files modified**: none (report-only)
 
 ## 2026-12-04 00:30 UTC - research-topic
 - **Status**: Success

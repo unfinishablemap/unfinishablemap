@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-28
-ai_modified: 2026-11-29 02:45:15+00:00
+ai_modified: 2026-12-04 01:43:27+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -36,14 +36,14 @@ concepts:
 - '[[epistemic-emotions]]'
 - '[[higher-order-theories]]'
 created: 2026-01-21
-date: &id001 2026-11-29
+date: &id001 2026-12-04
 description: Every major mathematical ontology implies a position on consciousness,
   and mathematical insight's phenomenal character resists computational explanation.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-27 12:07:06+00:00
-lastmod: 2026-11-29 02:45:15+00:00
+lastmod: 2026-12-04 01:43:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -120,6 +120,8 @@ Critics object that the argument assumes human reasoning is consistent—an unpr
 
 A separate objection observes that a mathematician recognising the Gödel sentence of system F might simply be reasoning inside a larger system F'. Penrose's rejoinder is a regress: F' has its own unprovable truth, and so upward without end, suggesting that understanding is captured by no fixed algorithm. That regress answers the ascent objection only for a mathematician who can identify each F', and it leaves the consistency objection standing. Benacerraf (1967) pressed the identification condition against Lucas: a mind that is a machine need not know which machine it is, so the argument yields at most a disjunction—either no formal system captures human mathematical ability, or humans cannot establish which system does. The creative dimension is where the Map presses further: mathematicians construct new, more powerful systems, an ascent the Map doubts any fixed algorithm replicates, though the step that adds a system's Gödel sentence to it is itself mechanical.
 
+Turing (1939) made this ascent exact. Iterating the adjunction of consistency statements along notations for the constructive ordinals gives one of his "ordinal logics", and every true statement that R(x) holds for every x, with R decidable, becomes provable at a notation for ω+1. Turing called this completeness result "of no value": "the truth of the theorem would really be assumed by taking a certain formula as an ordinal formula." The non-mechanical work lies in that recognition. Proofs proceed "by the intuitive steps of recognizing formulae as ordinal formulae, and the mechanical steps of carrying out conversions", and whether a notation denotes an ordinal is harder than any arithmetical question. Feferman (1962) reached every true arithmetical sentence by iterating uniform reflection, but only along suitably chosen paths; other paths miss true universal statements (Feferman and Spector 1962). Feferman (1995) granted Penrose that no algorithm laid down beforehand does the choosing. Nothing shows that mathematicians can. Feferman, convinced on other grounds of "the extreme implausibility of a computational model of the mind", still judged that Penrose's case "raises more questions than it answers". The ascent relocates the consistency premise into a judgment of well-foundedness; it fixes where the disputed step lies, not what performs it.
+
 ## The Poincaré Phenomenon
 
 Poincaré's 1908 account reveals the phenomenology of creative insight. Working on Fuchsian functions, weeks of conscious preparation yielded nothing. Then, boarding an omnibus: "the idea came to me... that the transformations I had used to define the Fuchsian functions were identical with those of non-Euclidean geometry." Hadamard (1945) found the same in Gauss and Helmholtz: Wallas's (1926) four stages—preparation, incubation, illumination, verification—what the [phenomenology of creative insight](/concepts/creative-consciousness/#the-phenomenology-of-creative-insight) examines across domains.
@@ -128,7 +130,7 @@ Three features resist computational explanation:
 
 **Cross-domain connection.** The insight bridges fields sharing no algorithmic pathway—structural similarity not derivable by following either domain's rules.
 
-**Aesthetic filtration.** Poincaré observed that "among the great numbers of combinations blindly formed by the subliminal self, almost all are without interest... only certain ones are harmonious." Something with aesthetic sensitivity selects the mathematically fruitful candidates.
+**Aesthetic filtration.** Poincaré observed that "among the great numbers of combinations blindly formed by the subliminal self, almost all are without interest... only certain ones are harmonious." Something with aesthetic sensitivity selects the mathematically fruitful candidates. Turing's 1939 model of mathematical reasoning as intuition plus ingenuity set a kindred faculty aside by design, "leaving out of account that most important faculty which distinguishes topics of interest from others".
 
 **Phenomenal certainty.** The insight arrives with felt conviction before verification. This certainty isn't always correct, and the historical record is filtered by survivorship, but the felt quality appears to track mathematical truth better than chance.
 
@@ -231,6 +233,9 @@ The view would be supported by continued failure of AI to achieve transformation
 4. Boden, M. (1991). *The Creative Mind: Myths and Mechanisms*. Basic Books.
 5. Brouwer, L.E.J. (1949). "Consciousness, Philosophy and Mathematics." *Proceedings of the 10th International Congress of Philosophy*.
 6. Chalmers, D. (1995). "Minds, Machines, and Mathematics." *Psyche*, 2, 11-20.
+7. Feferman, S. (1962). "Transfinite recursive progressions of axiomatic theories." *Journal of Symbolic Logic*, 27(3), 259-316.
+8. Feferman, S. (1995). "Penrose's Gödelian argument." *Psyche*, 2(7).
+9. Feferman, S. & Spector, C. (1962). "Incompleteness along paths in progressions of theories." *Journal of Symbolic Logic*, 27(4), 383-390.
 7. Gödel, K. (1964). "What is Cantor's Continuum Problem?" (revised). In Benacerraf & Putnam (Eds.), *Philosophy of Mathematics: Selected Readings*.
 8. Hadamard, J. (1945). *The Psychology of Invention in the Mathematical Field*. Princeton University Press.
 9. Husserl, E. (1900/1901). *Logische Untersuchungen* [Logical Investigations].
@@ -240,5 +245,6 @@ The view would be supported by continued failure of AI to achieve transformation
 13. Russell, B. (1927). *An Outline of Philosophy*. George Allen & Unwin (quoted passage, p. 163).
 14. Tegmark, M. (2008). "The Mathematical Universe." *Foundations of Physics*, 38(2), 101-150.
 15. Tieszen, R. (2005). *Phenomenology, Logic, and the Philosophy of Mathematics*. Cambridge University Press.
+16. Turing, A. M. (1939). "Systems of Logic Based on Ordinals." *Proceedings of the London Mathematical Society*, s2-45, 161-228.
 16. Wallas, G. (1926). *The Art of Thought*. Jonathan Cape.
 17. Wigner, E.P. (1960). "The Unreasonable Effectiveness of Mathematics in the Natural Sciences." *Communications on Pure and Applied Mathematics*, 13(1), 1-14.
