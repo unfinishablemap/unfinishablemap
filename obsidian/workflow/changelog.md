@@ -1,9 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T17:11:31+00:00
+ai_modified: 2026-12-04T18:12:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 18:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/conscious-vs-unconscious-processing]]
+- **Task**: todo P2 (1-based L8464): the page called Streicher et al. (2025) a "meta-analysis", glossed the other 90% of conditions as attributable to confounds, stated the function list at full strength, and gave a bare feedforward verdict beside the COGITATE result. Review: reviews/outer-review-2026-12-04-chatgpt-5-6-sol-pro §3.7, §4.6–4.8, recommendations 5–6
+- **Original score**: n/a (`scripts/curate.py` is absent). Each OLD string had count 1 before the edit and has count 0 after.
+- **Changes** (OLD → NEW, words by whitespace split):
+  - (1) L46, 27 → 22: "The empirical evidence shows otherwise. A 2025 meta-analysis reanalyzed 80 experimental conditions from 16 fMRI studies and found that only 10% provided genuine evidence for unconscious processing." → "Yet a 2025 reanalysis of 80 conditions from 16 fMRI studies found that only 10% supported the neuroimaging inference to unconscious processing." The 8/80 = 10% figure is kept. "The empirical evidence shows otherwise" was dropped because the reanalysis bears on the scope of fMRI-based unconscious-processing claims and does not show the function contrast.
+  - (2) L46, 10 → 14: "Consciousness enables specific cognitive functions that unconscious processing cannot match:" → "Conscious access appears to enable functions unconscious processing has not been shown to match:". This now matches L48 (access makes a causal difference; phenomenal causation left open) and L76 (working memory "far more robust with consciousness without strictly requiring it").
+  - (3) L58, 5 → 5: "Streicher et al.'s 2025 meta-analysis]]" → "Streicher et al.'s 2025 reanalysis]]". The piped target is unchanged.
+  - (4) L60, 20 → 19: "The remaining 90% of claimed effects could be attributed to weak conscious perception at threshold, methodological confounds, or criterion contamination" → "The other 72 did not; their effects may reflect weak conscious perception at threshold, methodological confounds, or criterion contamination". The criterion-contamination parenthetical still follows its term.
+  - (5) L113, 6 → 7: "Feedforward-only processing does not support consciousness." → "On both views, feedforward-only processing remains unconscious." The claim is now attributed to GNW and RPT (named in the previous sentence), and is no longer readable as a COGITATE result. COGITATE tested GNWT against IIT, not RPT. The Ferrante et al. citation and the rest of L113 are unchanged.
+- **Source**: Streicher, Meyen, Franz & Stein 2025, *Neuroscience of Consciousness* 2025(1) niaf042, doi 10.1093/nc/niaf042. Re-fetched from the Crossref abstract (https://api.crossref.org/works/10.1093/nc/niaf042) at 2026-12-04 18:12 UTC. Verbatim: "We reanalyzed the results from 16 fMRI studies directly comparing the sensitivities of both measures in 80 experimental conditions. Our results show that, using this sensitivity comparison method, only eight experimental conditions provide evidence for unconscious processing." and "has likely led to an overestimation of the scope of unconscious processing".
+- **Coordination**: the blindsight loci (L48, L104, L134, L136, L221, L263; open P3), L95 (DeWall/"Lieberman (2007)"; today's P3) and the rest of the COGITATE material were not touched.
+- **Guards**: no epiphenomenalism concession. Separating access evidence from phenomenal evidence is calibration, and L48's open question is unchanged. No parsimony appeal was added. No "This is not X. It is Y." and no "load-bearing".
+- **Residuals (not touched, out of brief scope)**: the frontmatter `description` still says "Consciousness enables specific functions unconscious processing cannot match", the full-strength claim that (2) recalibrated in the body. L253 says the reanalysis "reveals that decades of 'simpler' interpretations ... were methodologically flawed" and that "consciousness is functionally essential". That is stronger than the source's "has likely led to an overestimation".
+- **Length**: 3,493 → 3,492 (net −1; concepts hard limit 3,500, gate `>=`).
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-04 17:11 UTC - refine-draft
 - **Status**: Success

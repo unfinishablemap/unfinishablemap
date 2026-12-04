@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-04T17:12:40.438692+00:00'
-session_count: 25583
+last_updated: '2026-12-04T17:39:24.736664+00:00'
+session_count: 25584
 cycle_position: 16270
 last_runs:
   add-highlight: '2026-12-04T08:12:36.962481+00:00'
@@ -11,7 +11,7 @@ last_runs:
   agentic-social: '2026-12-04T16:11:32.899180+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-11-28T13:54:30.009379+00:00'
-  check-model-fallback: '2026-12-04T13:38:57.861432+00:00'
+  check-model-fallback: '2026-12-04T17:39:24.736664+00:00'
   check-tenets: '2026-11-27T12:34:56.368118+00:00'
   coalesce: '2026-12-04T14:14:50.705519+00:00'
   collect-chatgpt-review: '2026-12-04T05:26:56.735648+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: add-highlight
-  type: add-highlight
-  date: '2026-12-04'
-  outcome: success
-  kind: trigger
 - task: refine-draft
   type: refine-draft
   date: '2026-12-04'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-04'
   outcome: success
   kind: queue
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-04'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/enactivism-challenge-to-interactionist-dualism/

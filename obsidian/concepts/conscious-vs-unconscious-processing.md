@@ -2,9 +2,9 @@
 title: "Conscious vs Unconscious Processing"
 description: "Consciousness enables specific functions unconscious processing cannot match: robust maintenance, novel combinations, and spontaneous intentional action."
 created: 2026-01-23
-modified: 2026-01-25
+modified: 2026-12-04
 human_modified: null
-ai_modified: 2026-11-24T16:32:25+00:00
+ai_modified: 2026-12-04T18:12:11+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -43,7 +43,7 @@ coalesced_from:
   - "/topics/conscious-vs-unconscious-processing/"
 ---
 
-If conscious processing were merely along for the ride, then unconscious processes should achieve everything conscious ones can. The empirical evidence shows otherwise. A 2025 meta-analysis reanalyzed 80 experimental conditions from 16 fMRI studies and found that only 10% provided genuine evidence for unconscious processing. Consciousness enables specific cognitive functions that unconscious processing cannot match: sustaining [[working-memory|working memory]] across time, combining operations in novel ways, and generating voluntary action. The very fact that you are reading and understanding these words—integrating meaning across sentences, holding context, deciding whether to continue—demonstrates consciousness at work.
+If conscious processing were merely along for the ride, then unconscious processes should achieve everything conscious ones can. Yet a 2025 reanalysis of 80 conditions from 16 fMRI studies found that only 10% supported the neuroimaging inference to unconscious processing. Conscious access appears to enable functions unconscious processing has not been shown to match: sustaining [[working-memory|working memory]] across time, combining operations in novel ways, and generating voluntary action. The very fact that you are reading and understanding these words—integrating meaning across sentences, holding context, deciding whether to continue—demonstrates consciousness at work.
 
 These findings are consistent with [[tenets#^bidirectional-interaction|Bidirectional Interaction]]: conscious access makes a causal difference to cognition and behavior; whether phenomenal experience does is [left open](#implications-for-dualism). [[dualist-perception|Perceptual dissociations]]—blindsight, inattentional blindness, subliminal processing—provide the clearest empirical cases of this conscious/unconscious divide.
 
@@ -55,9 +55,9 @@ This consensus is now under serious challenge.
 
 ### The 2025 fMRI Reanalysis
 
-[[neural-correlates-conscious-unconscious-processing-2026-01-23|Streicher et al.'s 2025 meta-analysis]] applied rigorous sensitivity comparison methods to 16 fMRI studies across 80 experimental conditions. For a study to demonstrate unconscious processing, it must show both (1) that subjects cannot consciously discriminate the stimulus and (2) that brain activity still contains information about it—with the neural signal exceeding the behavioral discrimination.
+[[neural-correlates-conscious-unconscious-processing-2026-01-23|Streicher et al.'s 2025 reanalysis]] applied rigorous sensitivity comparison methods to 16 fMRI studies across 80 experimental conditions. For a study to demonstrate unconscious processing, it must show both (1) that subjects cannot consciously discriminate the stimulus and (2) that brain activity still contains information about it—with the neural signal exceeding the behavioral discrimination.
 
-Only 8 conditions (10%) provided robust evidence for genuine unconscious processing. The remaining 90% of claimed effects could be attributed to weak conscious perception at threshold, methodological confounds, or criterion contamination (participants' awareness criteria differing from researchers' assumptions).
+Only 8 conditions (10%) provided robust evidence for genuine unconscious processing. The other 72 did not; their effects may reflect weak conscious perception at threshold, methodological confounds, or criterion contamination (participants' awareness criteria differing from researchers' assumptions).
 
 This doesn't mean unconscious processing doesn't exist—it means the scope has been dramatically overestimated.
 
@@ -110,7 +110,7 @@ Evidence:
 
 Two major theories disagree about *how much* neural processing consciousness requires. [[global-workspace-theory|GNWT]] (Dehaene, Changeux) holds that consciousness requires widespread fronto-parietal broadcast—local sensory processing is unconscious until it triggers global ignition. Recurrent Processing Theory (Lamme, Block) holds that local recurrent processing within sensory areas suffices for [[phenomenal-consciousness|phenomenal experience]], with global broadcast needed only for [[access-consciousness|access and report]].
 
-The Nature adversarial collaboration (Cogitate Consortium; Ferrante et al., 2025) tested GNW against [[integrated-information-theory|Integrated Information Theory (IIT)]] and found neither fully vindicated: information about conscious content appeared in "visual, ventrotemporal and inferior frontal cortex," [[working-memory|not a clean posterior verdict]], while GNW's predicted offset ignition was largely absent. Both GNW and RPT agree that recurrent processing distinguishes conscious from unconscious perception. Feedforward-only processing does not support consciousness.
+The Nature adversarial collaboration (Cogitate Consortium; Ferrante et al., 2025) tested GNW against [[integrated-information-theory|Integrated Information Theory (IIT)]] and found neither fully vindicated: information about conscious content appeared in "visual, ventrotemporal and inferior frontal cortex," [[working-memory|not a clean posterior verdict]], while GNW's predicted offset ignition was largely absent. Both GNW and RPT agree that recurrent processing distinguishes conscious from unconscious perception. On both views, feedforward-only processing remains unconscious.
 
 The [[phenomenal-overflow|"overflow hypothesis"]] holds that phenomenal consciousness exceeds cognitive access—you experience more than you can report. Sperling's partial report paradigm suggests subjects see more letters than they can recall. But this claim is genuinely contested: deflationists argue subjects have only a gestalt impression of "letterishness," not specific letter-experiences, and mistake the *ability* to access any row for *having accessed* all rows. The overflow debate is examined in detail in [[phenomenal-overflow]].
 

@@ -8463,17 +8463,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - `disappearance-voids` and `voids-between-minds` must be described as their CURRENT text says.
   Weeping note L80 repeats the `voids-between-minds` misdescription, so correct it to match that page's current text. Verify every corrected quotation at its source, never at a Map page. `ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify both hugo copies.
 
-### P2: `arguments/many-worlds-argument` L152 says Everettian branches multiply "doubling with every event", a countable-branch picture that decoherence-based Everettians (including Wallace 2012, which the page cites) reject
-- **Type**: refine-draft
-- **File**: obsidian/arguments/many-worlds-argument.md
-- **Status**: pending
-- **Source**: outer-review 2026-12-04 ChatGPT 5.6 Sol Pro §3.8, §4.5 and fix 4; driver grep-verified 05:2xZ (OLD count 1)
-- **Generated**: 2026-12-04
-- **Review file**: reviews/outer-review-2026-12-04-chatgpt-5-6-sol-pro.md
-- **Headroom**: analyze_length 3,871 / arguments hard 3,500 (gate `>=`), already 372 OVER → NET ≤ −1; aim negative.
-- **Notes**: HEADROOM (copy into the brief): 3,871/3,500 at 05:2xZ, so NET ≤ −1. OLD (L152, count 1): "Many-worlds posits that every quantum event spawns new branches, their number growing exponentially with time—more parallel realities than atoms in the observable universe, doubling with every event." In decoherence-based Everett, branching is approximate and emergent, and there is no canonical branch count. Wallace 2012, *The Emergent Multiverse* (OUP, doi 10.1093/acprof:oso/9780199546961.001.0001), already cited on this page, holds this view; locate the passage before quoting it, or paraphrase. Restate as a positive claim with no number, e.g. "Many-worlds posits that quantum events continually branch the universal state into decoherent, effectively non-interacting worlds." Keep the next sentence (Carroll accepts the ontological cost for mathematical simplicity). Do not touch L114 (the naive branch-counting probability objection, correct as scoped) or the Saunders/Wallace/Tappenden paragraphs.
-  GUARDS: Tenet 4 stands (the rejection rests on the indexical argument); Tenet 5 binds parsimony appeals on either side, so do not substitute an "MWI is unparsimonious" line; never concede epiphenomenalism; no "This is not X. It is Y."; no "load-bearing". ai_system: append the model you actually run only if ABSENT anywhere in the string. modified/ai_modified from `date -u`. Changelog with OLD → NEW; sync; verify hugo. No browser tools.
-
 ### P2: `concepts/conscious-vs-unconscious-processing` calls Streicher et al. (2025) a "meta-analysis" (L46, L58), reads the 72 non-qualifying conditions as effects "attributed to" conscious perception or confounds (L60), turns an fMRI reanalysis into what unconscious processing "cannot match" (L46), and states "Feedforward-only processing does not support consciousness" flatly (L113)
 - **Type**: refine-draft
 - **File**: obsidian/concepts/conscious-vs-unconscious-processing.md
@@ -8795,6 +8784,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-04: `arguments/many-worlds-argument` L152 says Everettian branches multiply "doubling with every event", a countable-branch picture that decoherence-based Everettians (including Wallace 2012, which the page cites) reject
+- **Type**: refine-draft
+- **File**: obsidian/arguments/many-worlds-argument.md
+- **Notes**: HEADROOM (copy into the brief): 3,871/3,500 at 05:2xZ, so NET ≤ −1. OLD (L152, count 1): "Many-worlds posits that every quantum event spawns new branches, their number growing exponentially with time—more parallel realities than atoms in the observable universe, doubling with every event." In decoherence-based Everett, branching is approximate and emergent, and there is no canonical branch count. Wallace 2012, *The Emergent Multiverse* (OUP, doi 10.1093/acprof:oso/9780199546961.001.0001), already cited on this page, holds this view; locate the passage before quoting it, or paraphrase. Restate as a positive claim with no number, e.g. "Many-worlds posits that quantum events continually branch the universal state into decoherent, effectively non-interacting worlds." Keep the next sentence (Carroll accepts the ontological cost for mathematical simplicity). Do not touch L114 (the naive branch-counting probability objection, correct as scoped) or the Saunders/Wallace/Tappenden paragraphs.
+  GUARDS: Tenet 4 stands (the rejection rests on the indexical argument); Tenet 5 binds parsimony appeals on either side, so do not substitute an "MWI is unparsimonious" line; never concede epiphenomenalism; no "This is not X. It is Y."; no "load-bearing". ai_system: append the model you actually run only if ABSENT anywhere in the string. modified/ai_modified from `date -u`. Changelog with OLD → NEW; sync; verify hugo. No browser tools.
 
 ### ✓ 2026-12-04: `concepts/interactionist-dualism` upgrades compatibility to support (L135: the Born rule's resistance to derivation "supports this picture"), says selection "adds no new dynamical terms" (L111, L190, and sibling `concepts/objections-to-interactionism` L190) though a psychophysical selection law is a new law, and offers lucid dreaming as "phenomenological evidence for consciousness biasing neural activity" (L137)
 - **Type**: refine-draft
