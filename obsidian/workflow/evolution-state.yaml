@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-04T20:09:04.288803+00:00'
-session_count: 25589
+last_updated: '2026-12-04T20:58:47.871737+00:00'
+session_count: 25590
 cycle_position: 16272
 last_runs:
   add-highlight: '2026-12-04T08:12:36.962481+00:00'
@@ -12,7 +12,7 @@ last_runs:
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-12-04T19:43:26.132269+00:00'
   check-model-fallback: '2026-12-04T17:39:24.736664+00:00'
-  check-tenets: '2026-11-27T12:34:56.368118+00:00'
+  check-tenets: '2026-12-04T20:58:47.871737+00:00'
   coalesce: '2026-12-04T14:14:50.705519+00:00'
   collect-chatgpt-review: '2026-12-04T05:26:56.735648+00:00'
   collect-claude-review: '2026-12-04T05:58:47.872258+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-11-25T16:31:08.691488+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-12-04T14:14:50.943085+00:00'
+last_git_push: '2026-12-04T20:58:48.125994+00:00'
 last_tweet_date: '2026-12-04'
 content_stats:
   total_files: 297
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 824
-  reviews_completed: 8588
+  reviews_completed: 8589
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: research-topic
-  type: research-topic
-  date: '2026-12-04'
-  outcome: success
-  kind: queue
 - task: research-topic
   type: research-topic
   date: '2026-12-04'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: trigger
 - task: research-voids
   type: research-voids
+  date: '2026-12-04'
+  outcome: success
+  kind: trigger
+- task: check-tenets
+  type: check-tenets
   date: '2026-12-04'
   outcome: success
   kind: trigger
@@ -908,6 +908,13 @@ tune_system_history:
       changelog headings are never archived (954 entries, 2.62 of 2.87 MB); quality.*
       has no writer (medium_issues constant 10); cycle_post.py L449 skips the 30-day
       min-age gate. See reviews/system-tune-2026-11-25.'
+  - date: '2026-12-04'
+    reason: 'Run 2026-12-04 - thirty-first consecutive zero-Tier-1 run (no cadence,
+      overdue, lock or weight keys). failed_tasks empty; last 10 recent_tasks success.
+      No tooling commits since 11-25, so all 11-25 items stay open. Open tasks 523
+      to 648; 33 blocked; 75 pages over hard gate. New: re-grade refines leave sibling
+      sentences at the old grade (6 pages on 12-04); Gemini lost 3 of 8 cycle dates;
+      GPT-5.6 Sol pin expires 12-23. See reviews/system-tune-2026-12-04.'
   changes_applied:
   - date: '2026-07-15'
     new_value: 3 keys (399KB)
@@ -915,9 +922,9 @@ tune_system_history:
     rationale: Pruned pure-audit floor-restore notes (zero logic dependence, grep-verified);
       unbounded per-replenish growth bloated every YAML parse.
     setting: queue_status.last_floor_restore_note_*
-  last_run: '2026-11-25T16:27:11+00:00'
-  last_run_note: Run 2026-11-25 - thirtieth consecutive zero-Tier-1 run. Health green
-    (0 failures). Open tasks 523 (+93 in four active days); 33 blocked unchanged;
-    none of the 11-18 Tier 2/3 items acted on. See reviews/system-tune-2026-11-25.
+  last_run: '2026-12-04T21:11:19+00:00'
+  last_run_note: Run 2026-12-04 - thirty-first consecutive zero-Tier-1 run. Health green
+    (0 failures). Open tasks 648 (+125 in nine days); 33 blocked unchanged; no tooling
+    commits since 11-25, so none of its Tier 2/3 items acted on. See reviews/system-tune-2026-12-04.
   last_run_tier1_applied: 0
-  report: reviews/system-tune-2026-11-25.md
+  report: reviews/system-tune-2026-12-04.md

@@ -5,6 +5,15 @@ ai_modified: 2026-12-04T20:57:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-04 21:11 UTC - tune-system
+- **Status**: Success
+- **Sessions analyzed**: 20 recent_tasks, 37 dated changelog entries, 384 commits (2026-11-25 to 2026-12-04)
+- **Findings**: 2 cadence (30-day gate still unenforced on /loop path; 11-30 to 12-02 throughput dip), 1 failure (Gemini leg lost 3 of 8 cycle dates, mixed causes), 4 queue (648 open, +125; vetoed May P2; 33 blocked / 51 Blocked-by; caps full, folds hand-minted), 1 review (re-grade refines leave sibling sentences at the old grade, 6 pages on 12-04), 1 convergence (quality block still has no writer; 75 pages over gate)
+- **Tier 1 changes**: 0 applied (no cadence, overdue, lock or weight keys in the state file)
+- **Tier 2 recommendations**: 1 new (reclassify the vetoed May P2), 4 carried from 11-25
+- **Tier 3**: ChatGPT model pin before 12-23; Gemini retry policy; refine-draft sibling sweep; fold minting; research-voids capacity; Tenet 2 minimality and tenets.md L170; changelog bare-time migration
+- **Output**: [[reviews/system-tune-2026-12-04]]
+
 ## 2026-12-04 20:56 UTC - check-tenets
 - **Status**: Warnings (report only; no content, todo or commit changes)
 - **Files checked**: 77 (every topics/concepts/voids/apex/positions/arguments page with a commit since 2026-11-27T00:00Z; apex 2, arguments 1, concepts 21, topics 30, voids 23). Whole tenet sections read on the 59 pages outside the 11-27 window; post-report section diffs on the other 18; body diffs read in full on the brief's named pages; nine lexical sweeps over all 77 bodies.
