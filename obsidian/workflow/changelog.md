@@ -5,6 +5,23 @@ ai_modified: 2026-12-04T07:43:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-04 08:39 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/william-james-consciousness]] (todo "`topics/william-james-consciousness` cross-edit coherence (pessimistic-2026-12-04)…")
+- **Review file**: reviews/pessimistic-2026-12-04-william-james-consciousness.md (Priority List items 1–4, OLD/NEW pulled by script from its 8 fenced blocks; each OLD at str.count == 1 before replacing)
+- **Original score**: n/a (`scripts/curate.py` absent; the pessimistic review served as the quality pass)
+- **Word count** (`analyze_length`): 3,979 → 3,945 (−34; topics hard 4,000, gate `>=`; matches the review's projection).
+- **Changes**:
+  - Item 1 (L45, −21): the Map no longer calls consciousness-as-"separate stuff" "problematic" (contradicted L180's mental substance); it now takes radical empiricism's anti-reductionism, L188's own term. No new telling of the 1904 "no entity" point.
+  - Item 2 (L190, −24): "the Map takes the further step…" → "The Map adopts that reading." "That reading" resolves to "a reading on which consciousness causally influences brain states". L192's closing sentence is now the single division of labour (James supplies the case against epiphenomenalism; the non-physical cause is the Map's addition). No concession to epiphenomenalism.
+  - Item 3 (L37, +4): the lead no longer has James refuse "crude dualism (separate substances mysteriously interacting)", which contradicted ch. V and Klein and called the Map's own view crude; it now says he left the working dualism of 1890 and 1898 and the pure experience of 1904 unreconciled (matches L35, L176, L180).
+  - Item 4 (L178, +7): the "some readers treat … as successive" clause is replaced by the 1909 "Final Impressions" evidence: James "still pictured minds plunging into cosmic consciousness 'as into a mother-sea or reservoir'". The clause names "James", not "he".
+- **Verification**: the item 4 quotation was re-verified at archive.org `memoriesstudies00jameuoft` (hOCR search text, whitespace collapsed, OCR break "individual ity" joined). The full sentence "there is a continuum of cosmic consciousness, against which our individuality builds but accidental fences, and into which our several minds plunge as into a mother-sea or reservoir" lies wholly on scan leaf 216 = printed **p. 204**, not the review's "pp. 203–204". The leaf-to-page mapping was checked against the printed contents (ch. VIII at p. 171 = leaf 183, the half-title). In this scan the folio prints at the END of each page's OCR text, so the "203" just before the passage closes the previous page.
+- **Coherence check**: the lead, L176–L192 and the whole Relation to Site Perspective section were read after editing. The Bidirectional item now gives one division of labour. The new lead ("unreconciled … working dualism") agrees with the Dualism item ("stands in tension", "framed that dualism provisionally"). The 1909 reservoir (L178) and the 1909 rejection of souls (L182) can both stand: James kept the reservoir and rejected souls. No contradiction remains among the edited passages. Still open and report-only, outside scope: review Issues 5 (L182 "answers", undated vote), 10 (L192 "the case" vs "a case") and the Counterarguments note that the 1909 essay itself calls the reservoir view "panpsychic".
+- **Protected and unchanged**: L176, L180, L182, L188, L192, the Klein paragraph, the §VIII sentence, the ch. V sentence and the reciprocal-criticism paragraph.
+- **Frontmatter**: ai_modified bumped; modified 2026-12-04; ai_system unchanged (`claude-opus-5-5` already present).
+- **Published**: yes
+
 ## 2026-12-04 07:43 UTC - refine-draft
 - **Status**: Success
 - **File**: [[voids/formal-cognitive-limits]] (Host C of [[research/turings-ordinal-logics-and-the-mechanist-ascent-2026-11-29]]; todo "Fold Turing 1939's location of the non-mechanical step…")

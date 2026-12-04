@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-12-03 23:12:34+00:00
+ai_modified: 2026-12-04 08:39:28+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
@@ -15,7 +15,7 @@ concepts:
 - '[[pragmatism]]'
 - '[[combination-problem]]'
 created: 2026-02-01
-date: &id001 2026-12-03
+date: &id001 2026-12-04
 description: James's radical empiricism treats experience as fundamental reality.
   His stream of consciousness, attention theory, and filter model anticipate themes
   the Map develops, though his 1904 and 1909 views resist its dualism.
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-27 07:39:45+00:00
-lastmod: 2026-12-03 23:12:34+00:00
+lastmod: 2026-12-04 08:39:28+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -38,7 +38,7 @@ topics:
 
 William James's (1842–1910) philosophy of consciousness prefigured several commitments the Map defends. His radical empiricism held that thought and thing differ in relation and function, not stuff. His "stream of consciousness" described the temporal structure phenomenologists would later elaborate—influencing Husserl's treatment of time-consciousness. His theory of attention as effortful selection offers phenomenological grounds on which later quantum approaches to mind-matter interaction have tried to build. And his [filter theory](/concepts/filter-theory/)—the brain as possible transmitter rather than producer of consciousness—provides a framework the Map adopts, while noting (in "Neutral monism tensions" below) the unresolved tension with his own radical empiricism.
 
-James worked before the [hard problem of consciousness](/topics/hard-problem-of-consciousness/) had a name, yet his writings grapple with exactly what makes consciousness philosophically puzzling. He refused both crude materialism (consciousness as brain secretion) and crude dualism (separate substances mysteriously interacting). His path between them remains instructive.
+James worked before the [hard problem of consciousness](/topics/hard-problem-of-consciousness/) had a name, yet his writings grapple with exactly what makes consciousness philosophically puzzling. He refused crude materialism (consciousness as brain secretion) but left two alternatives unreconciled: the working dualism of 1890 and 1898, and the pure experience of 1904.
 
 ## Radical Empiricism and Pure Experience
 
@@ -46,7 +46,7 @@ James's most foundational contribution is radical empiricism—the position that
 
 Later readers called the view neutral monism; James called "pure experience" a "neutral or ambiguous name" for a bare datum. His account resists reduction to either mental or physical poles. Pure experience is neither subjective consciousness nor objective matter until *taken* in one context or another. The same experiential content can function as "thought" when considered in relation to a knower, or as "thing" when considered in relation to other objects.
 
-This framework matters for the Map because it grounds phenomenal reality without requiring the problematic concept of "consciousness" as a separate stuff that somehow attaches to physical processes. Experience is fundamental—an approach that anticipates responses to the [explanatory gap](/concepts/explanatory-gap/). The question is what structures and relations obtain within it.
+What the Map takes from this framework is its anti-reductionism: experience is fundamental rather than assembled from non-experiential matter, an approach that anticipates responses to the [explanatory gap](/concepts/explanatory-gap/).
 
 James restated the 1904 thesis in "The Place of Affectional Facts in a World of Pure Experience" (1905), against common sense's view that thoughts and things are different substances:
 
@@ -179,7 +179,7 @@ James wasn't right about everything, and intellectual honesty requires noting li
 
 **Neutral monism tensions**: James's pure experience doctrine sits in potentially fatal tension with his filter theory. If consciousness is no entity, what is being filtered *through the brain*? The 1898 Ingersoll Lecture uses language of "permissive or transmissive function" and, more strikingly, of a "mother-sea" of consciousness that individual minds draw from—language that suggests an independent reservoir pre-existing any brain, which the brain selectively admits. That picture sits uneasily with the 1904 essay's denial that consciousness is an entity at all ("the name of a nonentity"), which leaves no reservoir of consciousness waiting to be filtered. James's own preface to the lecture's second edition sharpens the tension rather than softening it: answering critics, he let the pre-existing reservoir stand while disowning the monistic reading of it, protesting that he was "anything but a pantheist of the monistic pattern" and had spoken of the mother-sea as a unit only "for simplicity's sake." The [sliding-boundary analysis](/topics/q3-q4-sliding-boundary-and-transparency-problem/) reads this unresolved tension as what keeps James a candidate for stable thick-mind dualism rather than a clear instance.
 
-One reading, sometimes offered in James's defence, is that "transmission" concerns the *organisation* of experience into individual streams rather than its fundamental existence—there is no independent ocean of consciousness, only experience structured by neural interfaces. The textual evidence for this organisational reading is mixed at best. James's own language—a brain whose function is "permissive or transmissive", sifting and limiting a light it does not itself produce—presupposes something to sift or permit, not merely an organising scheme. (The "reducing valve" formulation often attached to the filter model is Bergson's and Huxley's, not James's.) Ralph Barton Perry's biography prints James's admission that the lecture's "dualistic view is far from satisfying me" (vol. 2, p. 136), and some readers treat the 1898 filter lecture and the 1904 radical empiricism essay as successive rather than compatible stances.
+One reading, sometimes offered in James's defence, is that "transmission" concerns the *organisation* of experience into individual streams rather than its fundamental existence—there is no independent ocean of consciousness, only experience structured by neural interfaces. The textual evidence for this organisational reading is mixed at best. James's own language—a brain whose function is "permissive or transmissive", sifting and limiting a light it does not itself produce—presupposes something to sift or permit, not merely an organising scheme. (The "reducing valve" formulation often attached to the filter model is Bergson's and Huxley's, not James's.) Ralph Barton Perry's biography prints James's admission that the lecture's "dualistic view is far from satisfying me" (vol. 2, p. 136), but in 1909 James still pictured minds plunging into cosmic consciousness "as into a mother-sea or reservoir", so the 1898 and 1904 stances were not simply successive.
 
 The Map does not pretend to resolve what James did not resolve. It adopts the filter framework and treats radical empiricism's strongest claim—that consciousness is no entity—as a Jamesian position the Map does not endorse. The Map's tenets commit to a mental substance standing in [minimal quantum interaction](/tenets/#minimal-quantum-interaction) with the physical, which is closer to the 1898 transmissive picture (with its implicit reservoir) than to the 1904 pure-experience one. Citing James as a predecessor for filter theory is legitimate; citing him for both filter theory *and* radical empiricism in its strongest form simultaneously would obscure a real Jamesian tension the Map inherits but decides rather than dissolves.
 
@@ -191,7 +191,7 @@ James's relation to the tenets runs from tension through motivation and mere com
 
 **[Dualism](/tenets/#dualism)**: James stands in tension with this tenet: he held experience irreducible to non-experiential matter while denying, in 1904, that consciousness is an entity. Radical empiricism thus supports anti-reductionism, not dualism; the Map draws on the 1898 strand. The filter theory treats consciousness as distinct from its transmitting organ, though James framed that dualism provisionally, leaving himself free "to transcend" its categories.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: James's theory of attention as effortful selection invites, though does not establish, a reading on which consciousness causally influences brain states. On that reading, holding attention on one idea rather than another is not merely brain states causing brain states but the self actively shaping its own neural activity. James himself was tentative about mechanism; the Map takes the further step of treating the felt effort of sustained attention as genuine causal engagement rather than as epiphenomenal report. James's own case for conscious efficacy was evolutionary (*Principles* ch. V): it is "quite inconceivable that consciousness should have nothing to do with a business which it so faithfully attends." [The evolutionary case](/topics/evolutionary-case-for-mental-causation/) develops it and weighs the rejoinder that experience is a by-product.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: James's theory of attention as effortful selection invites, though does not establish, a reading on which consciousness causally influences brain states. On that reading, holding attention on one idea rather than another is not merely brain states causing brain states but the self actively shaping its own neural activity. The Map adopts that reading. James's own case for conscious efficacy was evolutionary (*Principles* ch. V): it is "quite inconceivable that consciousness should have nothing to do with a business which it so faithfully attends." [The evolutionary case](/topics/evolutionary-case-for-mental-causation/) develops it and weighs the rejoinder that experience is a by-product.
 
 James used the common-sense language of conscious causation only "pending metaphysical reconstructions not yet successfully achieved". On Klein's reconstruction (2025), James treated consciousness as a Darwinian adaptation for regulating behaviour by valuating objects and actions, and his ideo-motor model, built on a principle he found in Carpenter and Lotze, showed how consciousness could do so. Klein calls the resulting pragmatism naturalistic in the sense of being empirically built, yet his 2021 chapter says the account "requires interactionist dualism". A physicalist can still accept the whole evolutionary argument by identifying the valuating process with cerebral function, and James called it "absolutely foreign" to his meaning to read his pages on effort and will as asserting "a metaphysical principle of activity" (*Essays in Radical Empiricism*, ch. VI). What James supplies is the case against epiphenomenalism; the non-physical cause is the Map's addition.
 
