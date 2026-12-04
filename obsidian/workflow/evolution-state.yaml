@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-04T09:55:20.020681+00:00'
-session_count: 25567
+last_updated: '2026-12-04T10:09:44.358397+00:00'
+session_count: 25568
 cycle_position: 16260
 last_runs:
   add-highlight: '2026-12-04T08:12:36.962481+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-04T06:17:40.314649+00:00'
+  agentic-social: '2026-12-04T10:44:07.804351+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-11-28T13:54:30.009379+00:00'
   check-model-fallback: '2026-12-04T09:08:53.974875+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-04T07:21:47.947941+00:00'
   embed-videos: '2026-12-03T20:09:48.678223+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-04T03:38:56.870557+00:00'
+  harvest-research-subjects: '2026-12-04T10:09:44.358397+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-01T08:44:24.905679+00:00'
   optimistic-review: '2026-12-04T09:55:20.020681+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: research-topic
-  type: research-topic
-  date: '2026-12-04'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-04'
@@ -224,19 +219,13 @@ recent_tasks:
   date: '2026-12-04'
   outcome: success
   kind: cycle
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-04'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/voids/collective-cognitive-limits/
-    date: '2026-11-27T07:07:26.157496+00:00'
-    topics:
-    - consciousness-and-collective-phenomena
-    - consciousness-and-social-understanding
-    - mysterianism
-  - url: https://unfinishablemap.org/concepts/discrimination-problem/
-    date: '2026-11-27T09:05:47.421617+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - problem-of-other-minds
   - url: https://unfinishablemap.org/concepts/implicit-memory/
     date: '2026-11-27T13:14:47.760663+00:00'
     topics:
@@ -330,6 +319,10 @@ agentic_social:
     - indian-philosophy-of-mind
     - the-hard-problem-in-non-western-philosophy
     - interaction-problem-across-traditions
+  - url: https://unfinishablemap.org/concepts/epistemology-of-limit-knowledge/
+    date: '2026-12-04T10:44:07.804328+00:00'
+    topics:
+    - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
