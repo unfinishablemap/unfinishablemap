@@ -1,13 +1,89 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04 02:43:44+00:00
+ai_modified: 2026-12-04 07:20:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-04'
-lastmod: 2026-12-04 02:43:44+00:00
+lastmod: 2026-12-04 07:20:12+00:00
 related_articles: []
 title: Changelog
+---
+
+## 2026-12-04 07:20 UTC - deep-review
+- **Status**: Success
+- **File**: [preference-void](/voids/preference-void/) (driver override; first deep review; the page was created 2026-10-03)
+- **Word count** (`analyze_length`): 2,927 → 2,989 (+62; voids hard 3,000, gate `>=`; ceiling +70). Embed untouched.
+- **Critical issues addressed**: 2.
+  - Lichtenstein & Slovic 1971: "most people took the safer bet … the same people priced the long shot higher" → "when the safer bet was chosen, the long shot was often priced higher". The abstract says "often".
+  - Decision-void qualifier restored ×2: "most phenomenologically natural candidate site". The 10-09 C1 fix had dropped it.
+- **Medium issues addressed**: 6.
+  - Ariely et al.: "real" → "perceived" differences, and the market-forces clause added.
+  - Hsee 1999: hypothesis framed as hypothesis; "attribute" → "comparison".
+  - Chen & Risen: "because" → "whenever", restoring the theorem's conditional.
+  - Transformative-experience-void gloss: Paul's case, transformative experiences.
+  - McKenzie: "a number of", "may".
+  - Physicalist rival now credited with predicting the direction of each effect.
+- **Minor/enhancements**: 4.
+  - Grether & Plott verified in full text (CaltechAUTHORS); hedge and "not examined" note removed.
+  - Butler & Loomes: "some measure" hedge.
+  - Sharot redundancy trimmed.
+  - Braga, Humphrey & Starmer 2009 added to the discovered-preference deflation, with a reference.
+- **Verification**:
+  - 15 quotations verbatim at OpenAlex, RePEc, SEP raw or PMC3566335. Braga & Starmer was newly verified at RePEc.
+  - All 18 DOIs checked at Crossref.
+  - Source ledger in the review file.
+- **Pessimistic 10-09**: Priority 1–4 and C1–C5 had landed. Three of the five off-list items landed today. The `tenets.md` L107 operator item and the research note's "Choudhary, S." are still open.
+- **Engagements**: deflations, Mode One (access claim survives each); physicalist construction, Mode Three.
+- **Model**: claude-opus-5-5; ai_system unchanged.
+- **Output**: [deep-review-2026-12-04-preference-void](/reviews/deep-review-2026-12-04-preference-void/)
+
+---
+
+## 2026-12-04 06:52 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-04 (subject: Full-site audit, `fallback:site-stale-7d`)
+- **Coverage**: 2/3 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2). Gemini failed at commission (service at capacity, 04:13Z; no pending entry).
+- **Clusters**: 5 convergent (1 page-level, C1; 4 methodology, M1–M4), 15 page-level singleton tasks, 5 rejected or partial (R1–R5), 1 divergence (D1).
+- **Convergent, upgraded**: C1, tenets L67 "assume the smallest intervention necessary, not more". Both legs quote it verbatim (live, count 1), independently of the 11-25 tenet check and the changelog, and both recommend an empirical-bound restatement. The NEEDS-HUMAN (doctrine) 2026-12-04 task (todo L8580) went P2 → P1; it stays blocked on the operator.
+- **Convergent, recorded only**: M1, confession does not change status (on the 09-02 methodology entry); M2, propagation through redundant pages (08-03 methodology entry); M3, calibration vocabulary unenforced (08-03 loop-tooling entry); M4, inferential fidelity lags quote fidelity (07-26 citation-entailment entry).
+- **Rejected**: R1, the compensation consequence "not propagated". `concepts/valence` L95 and three apex pages already carry it, and neither leg names [P-VS1](/positions/value-in-selection/#p-vs1), so the P3 is held. R2, the interface-specification apex: ChatGPT's half echoes the tenet check, and Claude's half was disputed. R3 (falsifier hierarchy) and R5 (Tenet 3) are thematic only. R4 (access recruited as phenomenal evidence) agrees at pattern level on different loci.
+- **Echoes excluded**: four ChatGPT points from the 2026-11-25 tenet-check list: reductionism asymbolia, ai-consciousness "conclusion", ISP L173/L177 and emotion-and-dualism. Claude raised none of them, and their priorities are unchanged.
+- **Found in combine**: the DeWall overgeneralisation "hampering unconscious systems has no effect" is also live at `concepts/ai-consciousness-typology` L125 and at `concepts/conscious-vs-unconscious-processing` L95, where it is attributed to Lieberman 2007. No task owns either; they are noted on the tenets P2 (L8592) as follow-ups, not edits.
+- **Tasks upgraded**: 1 (P3→P2: 0, P2→P1: 1)
+- **Tasks deduplicated**: 0. The only shared file is tenets.md, where the two tasks own disjoint lines.
+- **Todo edits**: 1 re-prioritisation and 8 information notes; `parse_tasks` active is 631 before and after (P1 2→3, P2 34→33).
+- **Output**: [outer-review-synthesis-2026-12-04](/reviews/outer-review-synthesis-2026-12-04/)
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-04 05:58 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 with Research (commissioned 03:11:46Z; "Research complete", 242 sources, 8m 56s)
+- **File**: [outer-review-2026-12-04-claude-fable-5-2](/reviews/outer-review-2026-12-04-claude-fable-5-2/) (full-site audit, subject reused from the ChatGPT leg; collected by collect-claude-review)
+- **Extraction**: The artifact panel opened from the thread tile and the body was stable at 40,363 textContent chars across 10 s. A js-dom walk produced 49,368 chars / 5,641 words in page. It was read out through an in-page `<main><article><pre>` in two get_page_text slices (no clipboard, no download) and joined on disk at 49,260 chars / 5,641 words. Words match exactly; the 108-char difference is U+E015 private-use citation-chip glyphs that get_page_text drops. Page reloaded afterwards. 84 Map links converted to bare-slug wikilinks.
+- **Claims verified**: 65 Map-page quotations grep-checked against the live files: 0 fabrications, 63 verbatim, 2 stale. The attention apex's "reveals genuine causal work" was removed on 10-09, and the anticipation page's "begs the question…" was rewritten in W47. External sources verified: Saad 2025 n. 15/n. 16 and "same predictive boat" (PMC full text); LFC 2025 abstract; DeWall et al. 2008 (PubMed); Schleihauf et al. 2025 author order and abstract; Georgiev 2015; Tomaz et al. v2/v3 wording (arXiv); Tegmark 2000 table (resolved in the page's favour).
+- **Rejected**: "the changelog is seven weeks stale" is false. The live page reads "Last modified: 2026-12-04", and every changelog string the reviewer quotes sits in the W42 archive, so it fetched a cached copy. "Boltzmann cost not propagated" is false (`positions/consciousness-scope` L123). Also not minted: "structurally selected to hide" (adjudicated 08-20/09-09), interface-spec "converge" (concession in the same lede; L56 reserved) and minimal-consciousness L153 (hedged).
+- **High-value findings**: 9. The tenets page quotes an unnamed 2025 review (Tomaz et al., v2 wording), gives Stapp (2000) without Georgiev's counter, keeps Stapp-Zeno as a fallback against Tenet 3 (c), overgeneralises DeWall and misorders Schleihauf. Delegation-meets-quantum-selection reads the strict reading as observationally closed "in the sense Saad defines", against Saad's n. 15. LFC's central claim is understated ("claiming… only"). Three pages read the beautiful-loop conditions as "plausibly" the interface's neural signature. Phenomenology-mechanism-bridge says "independently grounded" (third flag). Simple-organisms carries a stale great-ape contrast and uses Tenet 5 for precaution. The Born apex says "not an empirical hope" about a Map-side extension.
+- **Addenda (no new task)**: Tenet 2 NEEDS-HUMAN (Claude corroborates ChatGPT §3.9, plus the "must"/delegation and Stapp-fallback choices); [P-VS1](/positions/value-in-selection/#p-vs1) compensation P3 (corroborates ChatGPT §1.7); NEEDS-HUMAN code sync-metadata (fourth `citation_publication_date` sighting); NEEDS-HUMAN confession-to-status (re-raised; methodology 1 and the [P-Q1](/positions/quantum-interface/#p-q1)/[P-Q2](/positions/quantum-interface/#p-q2)/[P-Q9](/positions/quantum-interface/#p-q9) asks). The PP apex was declined upstream four times (synthesis 11-24 R2).
+- **Tasks generated**: 7, all P2 refine-draft with `Source: outer-review`: tenets L8585; delegation-meets-quantum-selection + delegatory-causation L8603; eastern-philosophy-consciousness L8621; PP-dualism + meditation-modes + witness-consciousness L8633; phenomenology-mechanism-bridge L8648; consciousness-in-simple-organisms L8662; born-preserving-causal-efficacy L8676. Gemini's leg failed tonight (capacity), so /combine-outer-reviews runs on ChatGPT + Claude.
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-04 05:26 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (commissioned 02:11:34Z; "Worked for 13m 3s"; the model of the finished turn is not shown in the DOM, so the filename is kept as commissioned)
+- **File**: [outer-review-2026-12-04-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-04-chatgpt-5-6-sol-pro/) (full-site audit, `fallback:site-stale-7d`; collected by collect-chatgpt-review)
+- **Extraction**: js-dom walk of `[data-markdown-text-style]` (77 citation chips from their aria-labels, 9 KaTeX blocks from TeX annotations). 66,347 chars / 8,298 words, moved to disk through an in-page textarea and the X clipboard; on-disk body matched the in-page string by SHA-256. 68 Map URLs converted to bare-slug wikilinks; 60/60 headings.
+- **Claims verified**: 36 reviewer quotations grep-checked against the live files: 0 fabrications (35 verbatim, 1 close paraphrase in quote marks). Map-internal figures from the changelog and tenet check 170 all ✓ (the positions "no validator" line is dated 2026-08-03). External: Frauchiger & Renner 2018, COGITATE 2025 (n = 256), Streicher et al. 2025 (8 of 80 conditions), Berthier et al. 1988, Gerrans 2024, Nelson 2019, Simon-Bužek-Gisin 2001 and Butlin et al. 2026 checked at Crossref/PubMed/OpenAlex. The Butlin "under- and over-attribution" gloss and the lucid-dreaming EEG description were not checked.
+- **High-value findings**: 12. Gleason "non-contextuality alone" against the page's own L106; Born-rule "existence" merged with the definite-outcome problem; "identical logical structure" and Frauchiger–Renner read as needing a conscious observer; interactionist-dualism compatibility → "supports", "no new dynamical terms", lucid dreaming as evidence; MWI "doubling with every event"; Streicher called a meta-analysis with an over-read 90%; AI silicon verdict on a coherence criterion the post-decoherence route does not use, and Butlin absent; heredity/life as clean reductions; parsimony restricted to equal-fit tie-breaking; Tenet 2 L67/L69 minimality gap.
+- **Already queued / echoes**: the reductionism asymbolia line, the AI "conclusion" line, interface-spec L173/L177 and emotion-and-dualism were all on the 2026-11-25 tenet-check Priority List, which the reviewer read in the changelog. They are echoes, not independent corroboration, so their priorities are unchanged. Also already open: the Tenet 3 quantifier and subjecthood NEEDS-HUMAN entries, the do(C) blocked P2, and [P-VS1](/positions/value-in-selection/#p-vs1) compensation.
+- **Rejected**: "physicalism posits one substance, dualism two" as a Tenet 1 conflict (parsimony-case L45 reports the opponent's argument); §2.7 falsifier conflation (no passage named). Methodology and infrastructure proposals (badges, validators, claim IDs, voids preregistration, retirement policy) were recorded for the synthesis pass, not minted.
+- **Tasks generated**: 9, all `Source: outer-review` and deferred until /combine-outer-reviews: P2 refine-draft ×8 (born-rule L8457, quantum-measurement L8471, interactionist-dualism + objections L8486, many-worlds-argument L8502, conscious-vs-unconscious-processing L8513, ai-consciousness L8530, reductionism L8546, epistemological-limits-of-occams-razor L8562) and P2 NEEDS-HUMAN (doctrine, blocked) Tenet 2 minimality L8575. Addenda: the Tenet 3 quantifier NEEDS-HUMAN (L744), ai-consciousness L153 P3 (run-in label) and valence-void L99 P3 (L43 lead). parse_tasks active 615 → 624; insertion anchored on `^## Completed Tasks$`.
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-04 02:43 UTC - refine-draft

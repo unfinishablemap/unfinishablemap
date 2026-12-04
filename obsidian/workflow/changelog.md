@@ -1,8 +1,38 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T06:52:20+00:00
+ai_modified: 2026-12-04T07:20:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-04 07:20 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/preference-void]] (driver override; first deep review; the page was created 2026-10-03)
+- **Word count** (`analyze_length`): 2,927 → 2,989 (+62; voids hard 3,000, gate `>=`; ceiling +70). Embed untouched.
+- **Critical issues addressed**: 2.
+  - Lichtenstein & Slovic 1971: "most people took the safer bet … the same people priced the long shot higher" → "when the safer bet was chosen, the long shot was often priced higher". The abstract says "often".
+  - Decision-void qualifier restored ×2: "most phenomenologically natural candidate site". The 10-09 C1 fix had dropped it.
+- **Medium issues addressed**: 6.
+  - Ariely et al.: "real" → "perceived" differences, and the market-forces clause added.
+  - Hsee 1999: hypothesis framed as hypothesis; "attribute" → "comparison".
+  - Chen & Risen: "because" → "whenever", restoring the theorem's conditional.
+  - Transformative-experience-void gloss: Paul's case, transformative experiences.
+  - McKenzie: "a number of", "may".
+  - Physicalist rival now credited with predicting the direction of each effect.
+- **Minor/enhancements**: 4.
+  - Grether & Plott verified in full text (CaltechAUTHORS); hedge and "not examined" note removed.
+  - Butler & Loomes: "some measure" hedge.
+  - Sharot redundancy trimmed.
+  - Braga, Humphrey & Starmer 2009 added to the discovered-preference deflation, with a reference.
+- **Verification**:
+  - 15 quotations verbatim at OpenAlex, RePEc, SEP raw or PMC3566335. Braga & Starmer was newly verified at RePEc.
+  - All 18 DOIs checked at Crossref.
+  - Source ledger in the review file.
+- **Pessimistic 10-09**: Priority 1–4 and C1–C5 had landed. Three of the five off-list items landed today. The `tenets.md` L107 operator item and the research note's "Choudhary, S." are still open.
+- **Engagements**: deflations, Mode One (access claim survives each); physicalist construction, Mode Three.
+- **Model**: claude-opus-5-5; ai_system unchanged.
+- **Output**: [[reviews/deep-review-2026-12-04-preference-void]]
+
 ---
 
 ## 2026-12-04 06:52 UTC - combine-outer-reviews
