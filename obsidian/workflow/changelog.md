@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T19:42:53+00:00
+ai_modified: 2026-12-04T20:57:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 20:56 UTC - check-tenets
+- **Status**: Warnings (report only; no content, todo or commit changes)
+- **Files checked**: 77 (every topics/concepts/voids/apex/positions/arguments page with a commit since 2026-11-27T00:00Z; apex 2, arguments 1, concepts 21, topics 30, voids 23). Whole tenet sections read on the 59 pages outside the 11-27 window; post-report section diffs on the other 18; body diffs read in full on the brief's named pages; nine lexical sweeps over all 77 bodies.
+- **Errors**: 0
+- **Warnings**: 15. Four are same-day siblings left at the old grade: `interactionist-dualism` L193/L209, `quantum-measurement-and-consciousness` L174, `william-james-consciousness` L180 (tenets said to commit to a mental substance), `conscious-vs-unconscious-processing` L237. Also `self-reference-and-the-limits-of-physical-description` L138 (flagged 09-14 and 10-21, never queued) and `purpose-and-alignment` L155 (introduced 11-28).
+- **Over-correction check**: none found. No page concedes epiphenomenalism or reads Tenet 2 or 3 as refuted.
+- **Notes**: 14. Note 1 lists the nine pages that depend on one Tenet 2 minimality reading or the other, for the P1 NEEDS-HUMAN (~L8493). `born-rule` and `parapsychology-firewall` use both.
+- **Priority List**: 4 items, every OLD at count 1. (1) interactionist-dualism L193+L209, net −16 (headroom 5). (2) william-james L180+L182, +24 (headroom 54). (3) self-reference L138 +25 and quantum-measurement L174 +6. (4) purpose-and-alignment L155, +10. W6 (L237) and W7 (ai-consciousness L165) go as addenda to open P3s ~L8750 and ~L8761, not as new tasks.
+- **Output**: [[reviews/tenet-check-2026-12-04]]
 
 ## 2026-12-04 19:42 UTC - check-links
 - **Status**: Success (report only; no content, todo or commit changes)
