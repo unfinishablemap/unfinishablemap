@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-03T08:40:51+00:00'
+ai_modified: '2026-12-04T08:11:56.681048'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-03'
+modified: '2026-12-04'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-04: Why Reliable Mediums Would Count Against the Map's Dualism
+
+William James counted it an "advantage" that a medium's knowledge could "exist ready-made in the transcendental world". On the Map's selection-only reading, mind only chooses among options the brain generates, so such mediumship, if confirmed, would count against the Map.
+
+**Type**: refinement  
+**Link**: [[parapsychology-firewall]]
+
+---
+
 ### 2026-12-03: Fitness Beats Truth: Is What We See a Desktop?
 
 Prakash, Hoffman and colleagues prove that in their model selection generically favours fitness-tuned over truth-tuned perception. Hoffman goes further, likening what we see to desktop icons hiding the machinery. Contested: with many goals, simulations find accuracy returning.
@@ -209,16 +218,6 @@ Neuroscientist Susan Barry, stereoblind from infancy, studied binocular vision a
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2120790632893456782  
 **Link**: [[stereopsis-void]]
-
----
-
-### 2026-11-11: Hearing C-ness, or Just Knowing the Note's Name?
-
-Almost nobody can name a lone note, yet ordinary listeners can tell a familiar TV theme's original pitch from a shifted copy. Note-namers, on one researcher's account, say little beyond the name. Does a fast label come with a heard quality? No present test settles it.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2120427852021608869  
-**Link**: [[chroma-void]]
 
 ---
 
