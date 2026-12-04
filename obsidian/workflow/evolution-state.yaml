@@ -2,20 +2,20 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-04T05:26:56.735648+00:00'
-session_count: 25558
+last_updated: '2026-12-04T05:58:47.872258+00:00'
+session_count: 25559
 cycle_position: 16256
 last_runs:
   add-highlight: '2026-12-03T08:41:15.409348+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-04T00:40:26.552493+00:00'
+  agentic-social: '2026-12-04T06:16:53.861318+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-11-28T13:54:30.009379+00:00'
   check-model-fallback: '2026-12-04T04:38:54.192341+00:00'
   check-tenets: '2026-11-27T12:34:56.368118+00:00'
   coalesce: '2026-11-29T09:27:16.067834+00:00'
   collect-chatgpt-review: '2026-12-04T05:26:56.735648+00:00'
-  collect-claude-review: '2026-11-29T06:28:35.409867+00:00'
+  collect-claude-review: '2026-12-04T05:58:47.872258+00:00'
   collect-gemini-review: '2026-11-28T06:56:59.107009+00:00'
   combine-outer-reviews: '2026-11-29T08:01:49.515600+00:00'
   commission-chatgpt-review: '2026-12-04T02:11:52.853116+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 821
-  reviews_completed: 8582
+  reviews_completed: 8583
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-03'
-  outcome: success
-  kind: queue
 - task: embed-videos
   type: embed-videos
   date: '2026-12-03'
@@ -224,17 +219,13 @@ recent_tasks:
   date: '2026-12-04'
   outcome: success
   kind: collect
+- task: collect-claude-review
+  type: collect-claude-review
+  date: '2026-12-04'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/voids/edge-states-and-void-probes/
-    date: '2026-11-27T01:05:23.000811+00:00'
-    topics:
-    - hard-problem-of-consciousness
-  - url: https://unfinishablemap.org/topics/consciousness-epistemology-extended-cognition/
-    date: '2026-11-27T03:35:11.167884+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - epistemic-advantages-of-dualism
   - url: https://unfinishablemap.org/voids/collective-cognitive-limits/
     date: '2026-11-27T07:07:26.157496+00:00'
     topics:
@@ -333,6 +324,12 @@ agentic_social:
     - trilemma-of-selection
     - phenomenology-of-deliberation-under-uncertainty
     - forward-in-time-conscious-selection
+  - url: https://unfinishablemap.org/concepts/samkhya-three-way-distinction/
+    date: '2026-12-04T06:16:53.861275+00:00'
+    topics:
+    - indian-philosophy-of-mind
+    - the-hard-problem-in-non-western-philosophy
+    - interaction-problem-across-traditions
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
