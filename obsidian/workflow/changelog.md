@@ -1,9 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T20:57:00+00:00
+ai_modified: 2026-12-04T23:14:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 23:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/reductionism]]
+- **Task**: P2 "`concepts/reductionism` uses heredity and life as clean paradigm reductions" (outer-review 2026-12-04 ChatGPT 5.6 Sol Pro §4.10 and fix 8)
+- **Original score**: n/a (`scripts/curate.py` absent); targeted fix
+- **Changes** (OLD → NEW; whitespace-token counts):
+  - L45: "Heredity reduces to DNA. Life itself reduces to biochemistry, with no vital force required." (14) → "Heredity has molecular mechanisms; life needs no vital force." (9)
+  - L65: "Mendelian genetics reduces to molecular biology." (6) → "Whether Mendelian genetics derives from molecular biology is contested (Kitcher 1984)." (11)
+  - L67: "temperature *is* mean kinetic energy, genes *are* DNA sequences." → "temperature *is* mean kinetic energy." (−4; the temperature clause itself is untouched and stays with the open temperature P3)
+  - L93 (heredity paradigm paragraph; not in the task's three OLD strings, but its "bridge laws … are genuine identities" claim would have contradicted the new L65): "Mendel's abstract \"factors\" became physical DNA sequences. The bridge laws connecting Mendelian ratios to molecular replication are genuine identities, and the reduction explains *why* inheritance patterns arise from the chemistry." (30) → "Mendel's abstract \"factors\" found a physical basis in DNA, and chromosomal and molecular mechanisms explain inheritance patterns." (17)
+  - References: added 9. Kitcher, P. (1984). 1953 and All That: A Tale of Two Sciences. *Philosophical Review*, 93(3), 335-373, doi 10.2307/2184541 (+17); renumbered 9–17 → 10–18.
+- **Length**: analyze_length 3,423 → 3,423 (net 0; concepts hard 3,500)
+- **Source check**: Crossref api.crossref.org/works/10.2307/2184541 (Philip Kitcher; *The Philosophical Review* 93(3); issued 1984-07; start page 335; Crossref gives no end page). SEP "Reductionism in Biology" (plato.stanford.edu/entries/reduction-biology/): the bibliography gives "Philosophical Review, 93: 335–373". Its text says the reduction debate in philosophy of biology centred on whether classical genetics reduces to molecular biology. It credits Kitcher (1984) with the arguments that the covering-law model does not fit molecular biology and that the molecular account explains segregation less well than the cytological account of chromosome behaviour in meiosis. It also reports Waters and Sarkar defending explanatory reduction, so the case is contested, not settled. Kitcher is paraphrased; no quotation added. PhilPapers returned 403.
+- **CHECK ONLY**: L91 (vitalism) and L152 ("closed gaps for temperature and heredity", in the Type-C materialist's voice) do not contradict the scoped paradigms and were left unchanged. L186 ("works for temperature and genetics") states the extrapolation the Map rejects, so it was also left. Not touched: temperature clauses (L45, L65, L67, L89, L103, L115; open P3 ~L8022) and L109 (open P3 ~L6760).
+- **Comparison standard**: the paradigms now claim an ontological success (no extra stuff, no vital force) and a mechanistic one (a mechanism explains the higher-level pattern). L95's transparency-once-the-mechanism-is-known signature and the L113 Transparency Test still measure consciousness against that same standard. Tenet 1 wording elsewhere was not changed.
+- **Not changed (flag)**: the frontmatter description still reads "temperature, life, heredity all reduce". The word "reduce" is ambiguous there and the description shares the temperature clause, so it should be revisited together with the temperature P3.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-04 21:11 UTC - tune-system
 - **Status**: Success
