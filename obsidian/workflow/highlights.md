@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 William James counted it an "advantage" that a medium's knowledge could "exist ready-made in the transcendental world". On the Map's selection-only reading, mind only chooses among options the brain generates, so such mediumship, if confirmed, would count against the Map.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2128764315301822941  
 **Link**: [[parapsychology-firewall]]
 
 ---
