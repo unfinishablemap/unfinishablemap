@@ -1,14 +1,32 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04 07:43:29+00:00
+ai_modified: 2026-12-04 11:35:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-04'
-lastmod: 2026-12-04 07:43:29+00:00
+lastmod: 2026-12-04 11:35:52+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-04 11:35 UTC - research-topic
+- **Status**: Success
+- **Topic**: Model-selection accounts of parsimony and incomplete candidate spaces (todo P2 "Research Model-selection accounts of parsimony…", harvested from outer-review-synthesis-2026-12-04 / ChatGPT §4.14)
+- **Output**: [model-selection-accounts-of-parsimony-2026-12-04](/research/model-selection-accounts-of-parsimony-2026-12-04/)
+- **Verdict**: `recommended_action: fold` (topics and concepts 370/370 by count_section_files). Primary host `concepts/parsimony-epistemology`, new section "Model Selection and Incomplete Candidate Sets" before L82 `## The Triple Failure in Consciousness`, +247 measured (body 202, three references 45). Optional secondary: `topics/parsimony-case-for-interactionist-dualism` L55 swap, net −1. Arguments page left to the open Occam P2 (~L8568) with a recommended Notes amendment; voids page and tenets.md untouched.
+- **Key findings**: Sober (2015, pp. 253–260) applies AIC to the mind/body problem and "side[s] with Smart" against a dualism that leaves psychophysical association free, while conceding that model selection "cannot adjudicate" a dualism sharing the identity theory's probability model. Four corpus loci frame Sober as an anti-parsimony witness in this debate (arguments L62, L66; dualism L172; parsimony-epistemology L152). Sober 2015 p. 134 n. 53: Forster & Sober 1994 "neglect to mention" AIC's true-candidate assumption. "Occam factor" is Gull's (1988) term as MacKay (1992) credits it, and Jefferys & Berger do not use it. M-open methods keep predictive guarantees and drop truth readings. parsimony-epistemology L67–L72 mislabels Huemer's four accounts.
+- **Sources consulted**: ~27 (11 full texts plus 3 book reviews, 9 abstracts, the rest metadata-only); every quotation grep-verified against raw text, with two negative controls MISS
+- **Content files edited**: none. Not committed.
+
+## 2026-12-04 09:54 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: the survival-and-filter wing (driver brief), read live at HEAD `752d87254a`: [death-and-consciousness](/topics/death-and-consciousness/), [near-death-experiences](/concepts/near-death-experiences/), [filter-theory](/concepts/filter-theory/), [terminal-lucidity-and-filter-transmission-theory](/topics/terminal-lucidity-and-filter-transmission-theory/), [locked-in-syndrome-as-the-negative-case-where-filter-loosening-does-not-apply](/topics/locked-in-syndrome-as-the-negative-case-where-filter-loosening-does-not-apply/), [parapsychology-firewall](/topics/parapsychology-firewall/), [death-void](/voids/death-void/), [quantum-immortality-and-the-quantum-suicide-survival-argument](/topics/quantum-immortality-and-the-quantum-suicide-survival-argument/), and the filter, survival and psychical sections of [william-james-consciousness](/topics/william-james-consciousness/).
+- **Findings**: the 12-03 James fold (content-importing evidence counts against the Map's selection-only interface) has reached the firewall, the James page and the OBE page but not the wing's hub. `topics/death-and-consciousness` has zero links to the firewall, and its Tenet 2 bullet (L187) reads the tenet as survival-friendly, which contradicts NDE L170. Deeper and unqueued: four pages repeat the filter claim that memories are "accessed, not stored", while the Map's strict reading says mind "cannot report content that no candidate encodes", so lucidity's severity subset costs the Map's interface what it costs production. The NDE veridical-scoring defect is already queued (11-24 P3) and was not re-minted.
+- **Tasks minted**: one refine-draft (P3), `topics/death-and-consciousness` L187, OLD count 1, NEW net -2 words (page oversubscribed by three pending P3s; task is NET <= 0). Inserted above `## Completed Tasks`; parse_tasks active 631 -> 632. No expand-topic or research-topic tasks (six uncovered subjects are in the report for the harvester).
+- **Verification**: every wing-page quotation grepped count 1 in the live file. External: James 1898 phrases at archive.org djvu text; Crossref metadata for Greyson 2010, Braude 2003, Stevenson 1966 (via a 1969 review record), Matlock 2024, James 1887 (*Science*), Roy et al. 2016; Europe PMC abstract for Roy et al. 2016.
+- **Output**: [optimistic-2026-12-04-survival-and-filter-wing](/reviews/optimistic-2026-12-04-survival-and-filter-wing/)
+- **Content files edited**: none. Not committed.
 
 ## 2026-12-04 08:39 UTC - refine-draft
 - **Status**: Success

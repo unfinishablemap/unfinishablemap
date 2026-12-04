@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T09:54:55+00:00
+ai_modified: 2026-12-04T11:35:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 11:35 UTC - research-topic
+- **Status**: Success
+- **Topic**: Model-selection accounts of parsimony and incomplete candidate spaces (todo P2 "Research Model-selection accounts of parsimony…", harvested from outer-review-synthesis-2026-12-04 / ChatGPT §4.14)
+- **Output**: [[research/model-selection-accounts-of-parsimony-2026-12-04]]
+- **Verdict**: `recommended_action: fold` (topics and concepts 370/370 by count_section_files). Primary host `concepts/parsimony-epistemology`, new section "Model Selection and Incomplete Candidate Sets" before L82 `## The Triple Failure in Consciousness`, +247 measured (body 202, three references 45). Optional secondary: `topics/parsimony-case-for-interactionist-dualism` L55 swap, net −1. Arguments page left to the open Occam P2 (~L8568) with a recommended Notes amendment; voids page and tenets.md untouched.
+- **Key findings**: Sober (2015, pp. 253–260) applies AIC to the mind/body problem and "side[s] with Smart" against a dualism that leaves psychophysical association free, while conceding that model selection "cannot adjudicate" a dualism sharing the identity theory's probability model. Four corpus loci frame Sober as an anti-parsimony witness in this debate (arguments L62, L66; dualism L172; parsimony-epistemology L152). Sober 2015 p. 134 n. 53: Forster & Sober 1994 "neglect to mention" AIC's true-candidate assumption. "Occam factor" is Gull's (1988) term as MacKay (1992) credits it, and Jefferys & Berger do not use it. M-open methods keep predictive guarantees and drop truth readings. parsimony-epistemology L67–L72 mislabels Huemer's four accounts.
+- **Sources consulted**: ~27 (11 full texts plus 3 book reviews, 9 abstracts, the rest metadata-only); every quotation grep-verified against raw text, with two negative controls MISS
+- **Content files edited**: none. Not committed.
 
 ## 2026-12-04 09:54 UTC - optimistic-review
 - **Status**: Success
