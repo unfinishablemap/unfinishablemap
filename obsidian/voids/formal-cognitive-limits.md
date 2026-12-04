@@ -2,9 +2,9 @@
 title: "Formal Cognitive Limits: Computation and Incompleteness"
 description: "Mathematics has proved that no computational system can reach every truth. Gödel, Turing, Rice and Chaitin fix limits that are certain for machines; whether they bind consciousness depends on whether consciousness is computational."
 created: 2026-01-27
-modified: 2026-11-28
+modified: 2026-12-04
 human_modified: null
-ai_modified: 2026-11-28T17:26:32+00:00
+ai_modified: 2026-12-04T07:42:57+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -55,7 +55,7 @@ Kurt Gödel showed in 1931 that any consistent, effectively axiomatised formal s
 
 Gödel himself drew a disjunction in his 1951 Gibbs Lecture, which he regarded as mathematically established: either the human mind infinitely surpasses the powers of any finite machine, or there exist absolutely unsolvable Diophantine problems. The theorems do not choose between the horns, and both generate voids:
 
-**If minds transcend algorithms:** We do something formal systems cannot—we "see" the truth of Gödel sentences our formal methods cannot prove. But *how* we do this remains unexplained. The transcendence itself becomes a void.
+**If minds transcend algorithms:** We do something formal systems cannot—we "see" the truth of Gödel sentences our formal methods cannot prove. But *how* we do this remains unexplained. The transcendence itself becomes a void. Turing (1939) located where that seeing would have to occur: in his ordinal logics every step is mechanical except "recognizing formulae as ordinal formulae". Which notations denote ordinals is, in general, not even an arithmetical question.
 
 **If absolutely unsolvable problems exist:** Some arithmetical questions have answers that no humanly possible proof can reach—genuine gaps in the fabric of mathematical knowledge.
 
@@ -63,9 +63,9 @@ Gödel himself drew a disjunction in his 1951 Gibbs Lecture, which he regarded a
 
 J.R. Lucas (1961) and Roger Penrose (1989, 1994) argued that Gödel's theorems show human minds are not reducible to computation. Their core claim: for any consistent machine or formal system able to do simple arithmetic, there is a Gödel sentence it cannot prove but which we can see to be true. If correct, the argument would show minds non-computational, which the Map's [[tenets#^dualism|dualist]] commitment permits and so does a physicalism with non-computable physics. See [[consciousness-and-mathematics]] for detailed treatment.
 
-Most philosophers reject the argument. The **consistency objection** (Putnam 1960, and others): what anyone can establish is conditional—if the system is consistent, its Gödel sentence is true—and the system proves that conditional too. Going further needs the system's consistency, which by the second theorem a consistent system cannot prove, and minds that demonstrably make logical errors cannot certify their own. **Feferman** (1995), himself convinced of "the extreme implausibility of a computational model of the mind", judged that Penrose's Gödelian case "raises more questions than it answers": it slides between two notions of soundness, and, as Boolos noted, it is unclear what it means to call a mind a finite machine.
+Most philosophers reject the argument. The **consistency objection** (Putnam 1960, and others): what anyone can establish is conditional—if the system is consistent, its Gödel sentence is true—and the system proves that conditional too. Going further needs the system's consistency, which by the second theorem a consistent system cannot prove, and minds that demonstrably make logical errors cannot certify their own. **Feferman** (1995), himself convinced of "the extreme implausibility of a computational model of the mind", judged that Penrose's Gödelian case "raises more questions than it answers": it slides between two notions of soundness, and, as Boolos noted, it is unclear what it means to call a mind a finite machine. Turing (1950) had already answered the mathematical objection to machine intelligence: "it has only been stated, without any sort of proof, that no such limitations apply to the human intellect."
 
-The Map's position: even if Lucas-Penrose fails, the *structure* of the debate illuminates the void. We face unexplained transcendence, absolutely inaccessible truths, or both; the disjunction does not depend on Lucas-Penrose succeeding.
+The Map's position: even if Lucas-Penrose fails, the *structure* of the debate illuminates the void. We face unexplained transcendence, absolutely inaccessible truths, or both; the disjunction does not depend on Lucas-Penrose succeeding. Gödel's Gibbs Lecture also marks a void inside the mechanist horn: if the mind were equivalent to a finite machine, its physical working could be fully understood, yet "the insight, however, that this particular mechanism must always lead to correct (or only consistent) results would surpass the powers of human reason".
 
 Lewis Carroll's 1895 dialogue "What the Tortoise Said to Achilles" runs parallel pressure 36 years before Gödel. The Tortoise refuses conclusion *Z* from premises *A* and *B* unless given a further premise *C* ("If A and B are true, Z must be true"); once granted, demands *D*, *ad infinitum*. Pascal Engel argues that separating rules from premises relabels the puzzle rather than dissolving it; the Map's stronger reading is that explicit rules cannot, by themselves, produce inference, so a non-rule operation—*taking-as*—must convert premises into conclusion. See [[carrolls-regress]] and [[inference-void]]; the resemblance to Gödel's lineage is thematic rather than formal—Carroll's is a dialectical regress about how rules apply, not a theorem within a specified system.
 
@@ -178,3 +178,5 @@ The open question concerns whether this void constrains consciousness. Two devel
 18. Putnam, H. (1960). "Minds and Machines." In S. Hook (Ed.), *Dimensions of Mind*. New York University Press.
 19. van Rooij, I. (2008). "The Tractable Cognition Thesis." *Cognitive Science*, 32(6), 939-984.
 20. Gödel, K. (1995 [1951]). "Some basic theorems on the foundations of mathematics and their implications." *Collected Works*, Vol. III, 304-323. Oxford University Press.
+21. Turing, A. M. (1939). "Systems of Logic Based on Ordinals." *Proceedings of the London Mathematical Society*, s2-45, 161-228.
+22. Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind*, 59(236), 433-460.

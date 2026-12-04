@@ -1,13 +1,35 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04 07:20:12+00:00
+ai_modified: 2026-12-04 07:43:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-04'
-lastmod: 2026-12-04 07:20:12+00:00
+lastmod: 2026-12-04 07:43:29+00:00
 related_articles: []
 title: Changelog
+---
+
+## 2026-12-04 07:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [formal-cognitive-limits](/voids/formal-cognitive-limits/) (Host C of [turings-ordinal-logics-and-the-mechanist-ascent-2026-11-29](/research/turings-ordinal-logics-and-the-mechanist-ascent-2026-11-29/); todo "Fold Turing 1939's location of the non-mechanical step…")
+- **Word count** (`analyze_length`): 2,670 → 2,818 (+148; voids hard 3,000, gate `>=`; ceiling +150; plan measured +143).
+- **Inserted text**:
+  - C1 (36 words), appended after "The transcendence itself becomes a void.": Turing (1939) located where that seeing would have to occur: in his ordinal logics every step is mechanical except "recognizing formulae as ordinal formulae". Which notations denote ordinals is, in general, not even an arithmetical question.
+  - C2 (51 words), appended after "the disjunction does not depend on Lucas-Penrose succeeding.": Gödel's Gibbs Lecture also marks a void inside the mechanist horn: if the mind were equivalent to a finite machine, its physical working could be fully understood, yet "the insight, however, that this particular mechanism must always lead to correct (or only consistent) results would surpass the powers of human reason".
+  - C3 (30 words), appended after "it is unclear what it means to call a mind a finite machine.": Turing (1950) had already answered the mathematical objection to machine intelligence: "it has only been stated, without any sort of proof, that no such limitations apply to the human intellect."
+  - References 21 (Turing 1939, *PLMS* s2-45, 161-228) and 22 (Turing 1950, *Mind* 59(236), 433-460), appended after reference 20.
+- **Deviations from the fold plan** (+5 words in total):
+  - C1: the plan's "…ordinal formulae", and which notations denote ordinals is not even an arithmetical question" is now two sentences, with "in general" added. Turing's own footnote † on p. 216 says that each judgment that a formula is an ordinal formula "is equivalent to judging that a number-theoretic proposition is true". Inside a "Turing (1939) located…" sentence, the clause about non-arithmeticity would therefore have been attributed to Turing, and his text says the opposite about individual judgments. That clause is the later result about the general question (Feferman 2006, *Notices*: "the general question, given a, is a ∈ O?, turns out to be of higher logical complexity than any arithmetical statement"; Kleene's O is Π¹₁-complete). It is now stated in the page's own voice.
+  - C2: "Gödel's lecture" became "Gödel's Gibbs Lecture", because the lecture is named two sections earlier. "If the mind were a machine" became "if the mind were equivalent to a finite machine", which is Gödel's wording on the same page.
+- **Verification** (primary sources only):
+  - "recognizing formulae as ordinal formulae": Turing 1939, p. 216. Rutgers PLMS scan TuringPhd.pdf, text layer, count 1; the running head "216 A. M. TURING" comes before the page text.
+  - "the insight, however, … surpass the powers of human reason": Gödel *1951, *Collected Works* III, p. 310, footnote 14. archive.org `KurtGdelCollectedWorksVolumeIII1995` djvu text, verbatim. The head "310 Godel *1951" comes before the page text. The scan is in copyright, was used only for verification, and is not linked from the page. Footnote 14's first clause reads "the physical working of the thinking mechanism could very well be completely understandable", which supports the paraphrase.
+  - "it has only been stated, without any sort of proof, that no such limitations apply to the human intellect.": Turing 1950, *Mind* p. 445. archive.org `MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE`, a scan of the *Mind* printing. The OCR reads "Bort", so the rendered page image (PDF p. 13, head "445") was checked: it reads "sort".
+- **Guards**: Turing is not made an anti-mechanist. C1 names the step and not its nature; C3 is his reply to the objection. Gödel appears only within the disjunction, in his own text. There are no some-path/every-path claims and no ω-consistency claims. The L66 Feferman sentence is byte-identical, and the 11-28 deep-review fixes are untouched (the diff touches only L5, L7, L58, L66 (append), L68 (append) and the reference tail). Pronoun check: "that seeing" refers to "we 'see'" in the same paragraph, and "its physical working" refers to "the mind".
+- **Model**: claude-opus-5-5; ai_system unchanged, because the model is already present.
+- **Published**: yes
+
 ---
 
 ## 2026-12-04 07:20 UTC - deep-review
