@@ -37,6 +37,24 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P3: Research Survival of death under content-confinement: what a surviving subject could experience
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-12-04-survival-and-filter-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-04-survival-and-filter-wing Uncovered Subject 1: on the strict reading, content-confinement 'constrains what content mind can have at all' (selection-only-mind-influence L83), yet death-and-consciousness lists 'disembodied consciousness (Price's image-world)' among survival options. No page applies content-confinement to survival of death. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/survival-under-content-confinement-2026-12-04.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'survival-under-content-confinement' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-12-04
+
+### P3: Research Cases of the reincarnation type and their evidential standing
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-12-04-survival-and-filter-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-04-survival-and-filter-wing Uncovered Subject 3: Stevenson (1966) and Matlock (2024, JSE 38(3):380-398); 'reincarnation' has 1 live hit (an option list). The cases are content-importing, so the firewall makes them disconfirmatory if confirmed, which the death hub does not say. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/cases-of-the-reincarnation-type-2026-12-04.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'cases-of-the-reincarnation-type' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-12-04
+
+### P3: Research Crisis apparitions and Phantasms of the Living (1886)
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-12-04-survival-and-filter-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-04-survival-and-filter-wing Uncovered Subject 5: Gurney, Myers and Podmore's 1886 collection (reviewed by James in Science 1887) is the historical root of the dying-phenomenology evidence death-and-consciousness uses and an early attempt to quantify content-importing coincidence; 0 hits anywhere in the corpus. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/crisis-apparitions-and-phantasms-of-the-living-2026-12-04.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'crisis-apparitions-and-phantasms-of-the-living' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-12-04
+
 ### P3: Research Peak in Darien deathbed visions
 - **Type**: research-topic
 - **Notes**: Harvested from the review corpus (optimistic-2026-12-04-survival-and-filter-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-04-survival-and-filter-wing Uncovered Subject 2: the dying who report seeing someone they did not know had died (Greyson 2010, Anthropology and Humanism 35(2):159-171). 'Darien' has 0 hits in live, research or archive. It is the content-importing case closest to the clinical deathbed: on the firewall's wager a confirmed instance would count against the Map's interface, while death-and-consciousness presents it as evidence hard to dismiss. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/peak-in-darien-deathbed-visions-2026-12-04.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'peak-in-darien-deathbed-visions' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
