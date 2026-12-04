@@ -8758,6 +8758,22 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: analyze_length 2026-12-04T12:0xZ (topics hard 4,000, gate `>=`): 2,837. Three open P3 folds (double-slit, ganzfeld x2) reserve ~1,161 words, so this edit MUST be net 0 (driver-measured: 14→9 and 17→22 by count_words).
 - **Notes**: Apply the note's "## Fold Plan" exactly; print it in full first. Two replacements in the James paragraph (~L69), each OLD count 1 at 12:0xZ (re-grep and print the live line). Edit 1: OLD `That is content-importing, the case Constraint 3 rules out under the strict selection-only reading.` → NEW `Constraint 3 excludes that under the strict selection-only reading.` Edit 2: OLD `would count against its interface under the wager below, and a null record would not confirm it.` → NEW `would count against its interface under the wager below on survival and super-psi readings alike; a null record would not confirm it.` After both edits, read the whole paragraph: "that" in Edit 1 must still resolve to James's "ready-made in the transcendental world" importing claim, and the "strict selection-only reading" scope must stay. Keep "Reliable" and "if confirmed". Add no reference. Do NOT touch L59 (its sentence is quoted verbatim in `project/calibration-audit-triple`), L91's wager, the "intention-to-RNG nulls" phrase, or any locus the three reserved folds name. Never present a psi or survival finding as established. Never concede epiphenomenalism; Tenet 5 binds parsimony appeals on either side (`tenets.md` ~L145). No "This is not X. It is Y."; no "load-bearing". `ai_system`: append the model that actually runs only if it is ABSENT from the whole string. `modified`/`ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW and before/after analyze_length (must be equal); sync; verify the hugo copy.
 
+### P3: Research note `voids-offloading-void-2026-09-06` and the `voids/voids.md` L309 index entry still carry readings the 2026-12-04 `voids/offloading-void` deep review corrected (Risko & Gilbert "establishes the self-concealment mechanism", Kosmyna without its comparison group, Endsley & Kiris "attributed to loss" without "possible", "the only direct probe", "narrows" for "can narrow")
+- **Type**: refine-draft
+- **File**: obsidian/research/voids-offloading-void-2026-09-06.md
+- **Secondary files**: obsidian/voids/voids.md
+- **Status**: pending
+- **Source**: deep-review 2026-12-04 12:28Z (`reviews/deep-review-2026-12-04-offloading-void.md`), proposed follow-ups; driver grep-validated 12:3xZ
+- **Generated**: 2026-12-04
+- **Review file**: reviews/deep-review-2026-12-04-offloading-void.md
+- **Notes**: TWO FILES; report each by name. In the research note, add a short dated "Corrections (2026-12-04)" block near the top and fix wrong quotations and citations in place; do not rewrite history. Re-grep and print each locus first:
+  - L187 "establishes the self-concealment mechanism": Risko & Gilbert 2016's model places fallible self-assessment, not concealment, and its GPS example predicts confidence FALLING with memory.
+  - L214: the Kosmyna quote needs its comparison. Post-LLM connectivity was below practised unaided writers but ABOVE the novice baseline (n = 9 per session-4 arm).
+  - L229: Endsley & Kiris's abstract says "a major potential consequence" and "a possible loss", so restore both.
+  - L267 "the pattern the corpus already tracks": the parsimony void contains no such pattern, so remove the pointer.
+  - L293 "the only direct probe of persistence": false, since the GPS re-drive study is another.
+  For `obsidian/voids/voids.md` L309 (the Offloading Void research-index entry), "narrows" should be "can narrow", and restore Risko & Gilbert's "not only". Mirror the article's CURRENT wording, word-neutral. Open tasks own other voids.md entries (mirth L317, preference L323, ~L7747, ~L7832), so touch ONLY L309. Verify every corrected quotation at its source (publisher, PMC, arXiv), never at a Map page. `ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify both hugo copies. No "This is not X. It is Y."; no "load-bearing".
+
 ## Completed Tasks
 
 

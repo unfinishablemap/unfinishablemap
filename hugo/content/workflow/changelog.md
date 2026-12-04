@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04 11:59:27+00:00
+ai_modified: 2026-12-04 12:51:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-04'
-lastmod: 2026-12-04 11:59:27+00:00
+lastmod: 2026-12-04 12:51:14+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-04 12:51 UTC - research-topic
+- **Status**: Success
+- **Topic**: Memory return in dementia — silent engrams, retrieval failure and the terminal-lucidity severity subset (todo P2, harvested from optimistic-2026-12-04-survival-and-filter-wing, Uncovered Subject 6 / Calibration Concern 2)
+- **Output**: [silent-engrams-and-memory-return-in-dementia-2026-12-04](/research/silent-engrams-and-memory-return-in-dementia-2026-12-04/)
+- **Verdict**: `recommended_action: fold` (topics and concepts both 370/370). Host `topics/terminal-lucidity-and-filter-transmission-theory`: two edits, both NET 0 (3,957 → 3,957), so its 42 words of headroom stay intact for the two open tasks. Edit 1 rewrites the Dualism bullet (~L174) to say that on the strict selection-only reading the brain's "tools" include the memory traces, so the severity subset costs the Map's interface what it costs production and spared encoding is what both can accept; it also installs the page's first link to `selection-only-mind-influence` via a piped alias at zero word cost. Edit 2 replaces "No production model predicts all three features simultaneously" (~L114) with the retrieval-failure qualification at the same word count. An optional gated secondary (+66 incl. one reference) adds the cited Roy finding to `consciousness-and-neurodegenerative-disease` ~L71. An alternative host for Edit 1 on `selection-only-mind-influence` (+34, within its ~40 free) is offered as an either/or, not additive.
+- **Key findings**: Roy et al. (2016, *Nature* 531:508-512) report "a retrieval, rather than a storage impairment" in transgenic mouse models of *early* AD, before plaque deposition; the term "silent engram" is coined in Roy et al. (2017, *PNAS*), not the 2016 paper. Perusini et al. (2017) replicate the direction independently; Poll et al. (2020) get retrieval failure from ensemble interference rather than substrate loss; Guglielmo et al. (2025) reach "encoded but not accessible through natural cues alone" across progression, but their "later stage" is 6-month-old APPJ20 mice. No engram-reactivation result exists in a late-stage, neuron-loss model or in humans, and Roy et al. themselves allow that storage may be "eventually lost with neuronal degeneration". Gómez-Isla et al. (1996) put layer II entorhinal loss at ~90% in severe human dementia — the cells of origin of the pathway the mouse rescue potentiated. The symmetric point: content-confinement means the Map's own interface also needs the content physically encoded, so the classical "accessed, not stored" reading (five Map loci, all correctly attributed to filter theory) is unavailable to the Map's preferred channel class; the five loci are deliberately left untouched.
+- **Sources consulted**: 18 (14 with a grep-verified quotation from a raw PubMed abstract or PMC full text; 4 metadata-only). Batthyány & Greyson 2021's abstract was not retrievable (Crossref metadata only), so none of its figures are quoted or used.
+- **Content files edited**: none. Not committed.
 
 ## 2026-12-04 12:28 UTC - deep-review
 - **Status**: Success
