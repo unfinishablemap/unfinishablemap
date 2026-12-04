@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T07:43:29+00:00
+ai_modified: 2026-12-04T09:54:55+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 09:54 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: the survival-and-filter wing (driver brief), read live at HEAD `752d87254a`: [[topics/death-and-consciousness]], [[concepts/near-death-experiences]], [[concepts/filter-theory]], [[topics/terminal-lucidity-and-filter-transmission-theory]], [[topics/locked-in-syndrome-as-the-negative-case-where-filter-loosening-does-not-apply]], [[topics/parapsychology-firewall]], [[voids/death-void]], [[topics/quantum-immortality-and-the-quantum-suicide-survival-argument]], and the filter, survival and psychical sections of [[topics/william-james-consciousness]].
+- **Findings**: the 12-03 James fold (content-importing evidence counts against the Map's selection-only interface) has reached the firewall, the James page and the OBE page but not the wing's hub. `topics/death-and-consciousness` has zero links to the firewall, and its Tenet 2 bullet (L187) reads the tenet as survival-friendly, which contradicts NDE L170. Deeper and unqueued: four pages repeat the filter claim that memories are "accessed, not stored", while the Map's strict reading says mind "cannot report content that no candidate encodes", so lucidity's severity subset costs the Map's interface what it costs production. The NDE veridical-scoring defect is already queued (11-24 P3) and was not re-minted.
+- **Tasks minted**: one refine-draft (P3), `topics/death-and-consciousness` L187, OLD count 1, NEW net -2 words (page oversubscribed by three pending P3s; task is NET <= 0). Inserted above `## Completed Tasks`; parse_tasks active 631 -> 632. No expand-topic or research-topic tasks (six uncovered subjects are in the report for the harvester).
+- **Verification**: every wing-page quotation grepped count 1 in the live file. External: James 1898 phrases at archive.org djvu text; Crossref metadata for Greyson 2010, Braude 2003, Stevenson 1966 (via a 1969 review record), Matlock 2024, James 1887 (*Science*), Roy et al. 2016; Europe PMC abstract for Roy et al. 2016.
+- **Output**: [[reviews/optimistic-2026-12-04-survival-and-filter-wing]]
+- **Content files edited**: none. Not committed.
 
 ## 2026-12-04 08:39 UTC - refine-draft
 - **Status**: Success
