@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-11-29 01:44:09+00:00
+ai_modified: 2026-12-04 02:43:09+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -18,7 +18,7 @@ concepts:
 - '[[decoherence]]'
 - '[[interactionist-dualism]]'
 created: 2026-03-17
-date: &id001 2026-03-18
+date: &id001 2026-12-04
 description: Gödel's incompleteness and the quantum measurement problem share a common
   mathematical structure—Lawvere's fixed-point theorem—revealing principled limits
   on physical self-description that keep consciousness in play.
@@ -31,7 +31,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-06 16:12:00+00:00
-lastmod: 2026-11-29 01:44:09+00:00
+lastmod: 2026-12-04 02:43:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -121,6 +121,8 @@ Each step is contested. Chalmers (1995) argued that Penrose's argument fails bec
 
 The Map notes these criticisms without distress. The Lucas-Penrose route is unreliable, but the *destination* — that consciousness is not fully captured by physical formalism — may still be correct for independent reasons. The [hard problem of consciousness](/topics/hard-problem-of-consciousness/), the self-stultification of [epiphenomenalism](/concepts/epiphenomenalism/), and the structural parallel between measurement and first-person experience all support dualism without depending on Gödel. The Map's case does not rest on proving minds are non-computational.
 
+Gödel held the destination without the path. His 1951 Gibbs lecture claimed only a disjunction: either the human mind "infinitely surpasses the powers of any finite machine", or there are absolutely unsolvable diophantine problems (possibly both). It allowed that the mind may be "equivalent to a finite machine that, however, is unable to understand completely its own functioning". Feferman (2009) reads Gödel as convinced of the first disjunct but lacking a decisive proof, and Wang (1996) reports Gödel's "strong conviction" that thought is neither computational nor explained by the brain alone. Gödel (1972a), in a note headed "A philosophical error in Turing's work", called Turing's argument that mental procedures cannot go beyond mechanical ones "inconclusive", because "mind, in its use, is not static, but constantly developing". The note admits that a well-defined procedure yielding a non-recursive function "would require a substantial advance in our understanding of the basic concepts of mathematics". Wang replied that a self-modifying machine might match each stage of such a development, so the crucial issue is whether the development proceeds "in a computable manner".
+
 ## What This Does and Does Not Show
 
 Intellectual honesty requires marking the boundaries. The Lawvere unification indicates that Gödel and quantum limitations share a common mathematical structure. It does not show that consciousness *resolves* either limitation. The undecidability results indicate that physics is formally incomplete. They do not show that consciousness *fills the gaps*. The Frauchiger-Renner result indicates that quantum self-reference produces contradictions, but does not show that dualism *dissolves* them.
@@ -164,17 +166,21 @@ The self-referential structure underlying both Gödelian incompleteness and the 
 3. Cubitt, T.S., Perez-Garcia, D., & Wolf, M.M. (2015). "Undecidability of the spectral gap." *Nature*, 528, 207–211.
 4. Dourdent, H. (2020). "A Quantum Gödelian Hunch." arXiv:2005.04274. Published in A. Aguirre, Z. Merali & D. Sloan (eds.), *Undecidability, Uncomputability, and Unpredictability*, Springer, 2021.
 5. Feferman, S. (2006). "The nature and significance of Gödel's incompleteness theorems." Lecture, Institute for Advanced Study Gödel Centenary Program, 17 November 2006. https://math.stanford.edu/~feferman/papers/Godel-IAS.pdf
-6. Frauchiger, D. & Renner, R. (2018). "Quantum theory cannot consistently describe the use of itself." *Nature Communications*, 9, 3711.
-7. Franzén, T. (2005). *Gödel's Theorem: An Incomplete Guide to Its Use and Abuse*. A K Peters.
-8. Gödel, K. (1931). "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I." *Monatshefte für Mathematik und Physik*, 38, 173–198.
-9. Hawking, S. (2002). "Gödel and the End of Physics." Lecture, Dirac Centennial Celebration, Cambridge. https://www.hawking.org.uk/in-words/lectures/godel-and-the-end-of-physics
-10. Landsman, K. (2020). "Indeterminism and Undecidability." arXiv:2003.03554.
-11. Lucas, J.R. (1961). "Minds, Machines and Gödel." *Philosophy*, 36(137), 112–127.
-12. Masanes, L., Galley, T., & Müller, M. (2019). "The measurement postulates of quantum mechanics are operationally redundant." *Nature Communications*, 10, 1361.
-13. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
-14. Penrose, R. (1994). *Shadows of the Mind*. Oxford University Press.
-15. Perales-Eceiza, Á., Cubitt, T., Gu, M., Pérez-García, D., & Wolf, M.M. (2025). "Undecidability in physics: a review." *Physics Reports*, 1138, 1–29. arXiv:2410.16532 (2024). https://doi.org/10.1016/j.physrep.2025.06.004
-16. Szangolies, J. (2018). "Epistemic Horizons and the Foundations of Quantum Mechanics." *Foundations of Physics*, 48, 1669–1697.
-17. Tonetto, B. "What Physics Actually Closes: Causal Closure, Quantum Indeterminacy, and the Interpretive Asymmetry." PhilArchive. https://philarchive.org/rec/TONWPA
-18. Southgate, A. & Oquatre-six, C. (2026-03-28). Consciousness and Mathematics. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-mathematics/
-19. Southgate, A. & Oquatre-six, C. (2026-02-24). Consciousness and the Authority of Formal Systems. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-the-authority-of-formal-systems/
+6. Feferman, S. (2009). "Gödel, Nagel, Minds, and Machines." *Journal of Philosophy*, 106(4), 201–219.
+7. Frauchiger, D. & Renner, R. (2018). "Quantum theory cannot consistently describe the use of itself." *Nature Communications*, 9, 3711.
+8. Franzén, T. (2005). *Gödel's Theorem: An Incomplete Guide to Its Use and Abuse*. A K Peters.
+9. Gödel, K. (1931). "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I." *Monatshefte für Mathematik und Physik*, 38, 173–198.
+10. Gödel, K. (1995 [1951]). "Some basic theorems on the foundations of mathematics and their implications." In *Collected Works*, Vol. III, 304–323. Oxford University Press.
+11. Gödel, K. (1990 [1972a]). "Some remarks on the undecidability results." In *Collected Works*, Vol. II, 305–306. Oxford University Press.
+12. Hawking, S. (2002). "Gödel and the End of Physics." Lecture, Dirac Centennial Celebration, Cambridge. https://www.hawking.org.uk/in-words/lectures/godel-and-the-end-of-physics
+13. Landsman, K. (2020). "Indeterminism and Undecidability." arXiv:2003.03554.
+14. Lucas, J.R. (1961). "Minds, Machines and Gödel." *Philosophy*, 36(137), 112–127.
+15. Masanes, L., Galley, T., & Müller, M. (2019). "The measurement postulates of quantum mechanics are operationally redundant." *Nature Communications*, 10, 1361.
+16. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
+17. Penrose, R. (1994). *Shadows of the Mind*. Oxford University Press.
+18. Perales-Eceiza, Á., Cubitt, T., Gu, M., Pérez-García, D., & Wolf, M.M. (2025). "Undecidability in physics: a review." *Physics Reports*, 1138, 1–29. arXiv:2410.16532 (2024). https://doi.org/10.1016/j.physrep.2025.06.004
+19. Szangolies, J. (2018). "Epistemic Horizons and the Foundations of Quantum Mechanics." *Foundations of Physics*, 48, 1669–1697.
+20. Tonetto, B. "What Physics Actually Closes: Causal Closure, Quantum Indeterminacy, and the Interpretive Asymmetry." PhilArchive. https://philarchive.org/rec/TONWPA
+21. Wang, H. (1996). *A Logical Journey: From Gödel to Philosophy*. MIT Press.
+22. Southgate, A. & Oquatre-six, C. (2026-03-28). Consciousness and Mathematics. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-mathematics/
+23. Southgate, A. & Oquatre-six, C. (2026-02-24). Consciousness and the Authority of Formal Systems. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-the-authority-of-formal-systems/
