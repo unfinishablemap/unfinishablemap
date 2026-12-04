@@ -4,7 +4,7 @@ description: "Consciousness cannot read its own modality structure: not how many
 created: 2026-09-06
 modified: 2026-11-27
 human_modified:
-ai_modified: 2026-11-27T14:54:06+00:00
+ai_modified: 2026-12-04T19:08:55.561211+00:00
 draft: false
 topics:
   - "[[dualist-perception]]"
@@ -40,11 +40,22 @@ ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-09-06
 last_curated:
 last_deep_review: 2026-11-27T14:54:06+00:00
+embedded_videos:
+  - id: trXQYuB18RI
+    url: https://www.youtube-nocookie.com/embed/trXQYuB18RI
+    embedded: 2026-12-04T19:08:55.561211+00:00
+    source: notebooklm/0218-01-modality-void
 ---
 
 Consciousness cannot read its own modality structure. It cannot establish how many senses it has, which sense delivered a given content, or which sense a rerouted channel joins. The Unfinishable Map calls this the **modality void**, and one claim conjoins its three faces: the modality of an experience is *delivered* along with the content, evidently and without option, and no second channel stands beside the first to audit the delivery. Seeing is given as seeing; flavour is given as taste. Any check on the tag is run by the machinery that assigned it — the structure [[positions/agency-and-will|P-A4]] already registers for [[agency-void|the agency void]], where "every such check is performed by the faculty whose causal status is in question". A false tag therefore arrives with exactly the evidence a true one carries.
 
 Two qualifications belong with that claim rather than after it. The void is first-personal: psychophysics, anatomy and behavioural testing recover modality facts the subject cannot, so the limit is on what a mind can learn about its own channels, not on what can be learned about them. And the demonstrations that expose it work by changing the content, never by inspecting the tag — after which the corrected experience arrives with a tag exactly as evident as the uncorrected one.
+
+<details class="yt-embed" data-video-id="trXQYuB18RI">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/trXQYuB18RI">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Counting Face
 
