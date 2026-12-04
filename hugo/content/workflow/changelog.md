@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-04 12:28 UTC - deep-review
+- **Status**: Success
+- **File**: [offloading-void](/voids/offloading-void/) (driver override; first deep review; prior pessimistic 09-09, 09-18)
+- **Word count**: 2998 → 2998 (net 0; voids hard 3000)
+- **Critical issues addressed**: 8. (1) "A measured drop in performance is not what this literature supplies" is false against its own cited review (R&G Box 3: GPS re-drive "did more poorly"; Sparrow "lower rates of recall"). (2) R&G framework credited with a "self-concealment mechanism"; their GPS example predicts confidence FALLING with memory. (3) Dropped R&G conditional "does not occur in all circumstances" on search-inflation row. (4) Ward Exp 3 misread as a capacity test ("strongest datum against this void's own existence"); full text: fresh questions, one session, motivation test. (5) Endsley & Kiris hedges dropped ("major potential consequence", "a possible loss"). (6) Kosmyna "only direct probe" false + missing comparator (below practised writers, ABOVE novice baseline). (7) V&M "Across three experiments" vs table "two of three" (Exp 1 has no unassisted phase). (8) Sibling misdescriptions: necessary-opacity "blankness" (page: vertigo/snap-back/dissolving insight); interested-party "consciousness investigating itself" (page disclaims); parsimony void credited with a citation-entrenchment pattern it lacks.
+- **Medium issues addressed**: 5 (extended-mind rival at full strength; provenance-vs-maintenance concession from 09-09; invented "by their own report unusually smooth"; superlative cut; E&K forecast-design misattribution)
+- **Enhancements made**: 4 minor (Camerer inline anchor; Sparrow scope; two "can" hedges; Smart subtitle)
+- **Citations**: 11 web-verified (ledger in review); all quotes verbatim; Smart real-wrong-metadata (subtitle); Kosmyna n = 9 verified at PDF; E&K full text not obtained (abstract-level)
+- **Engagement modes**: extended-mind/internalist: Mode Three (boundary marked; Ward residue survives on the rival's own terms, Mode One for that part)
+- **Output**: [deep-review-2026-12-04-offloading-void](/reviews/deep-review-2026-12-04-offloading-void/)
+
 ## 2026-12-04 11:59 UTC - research-topic
 - **Status**: Success
 - **Topic**: The survival / super-psi dilemma under a selection-only interface (todo P2, harvested from optimistic-2026-12-04-survival-and-filter-wing, Uncovered Subject 4)
