@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-12 09:05:01+00:00
+ai_modified: 2026-12-04 16:44:47+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -36,14 +36,14 @@ concepts:
 - '[[amplification-void]]'
 - '[[trumping-preemption]]'
 created: 2026-01-14
-date: &id001 2026-10-29
+date: &id001 2026-12-04
 description: Mind and body are distinct yet causally connected. Quantum indeterminacy
   is the proposed locus for consciousness to influence brain states.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 00:47:57+00:00
-lastmod: 2026-11-12 09:05:01+00:00
+lastmod: 2026-12-04 16:44:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -111,7 +111,7 @@ Seven arguments bear on the interactionist conclusion, though not as seven indep
 
 6. **Self-Stultification**: If consciousness is epiphenomenal, our discussions of consciousness are not caused by consciousness—undermining any reason to trust them. The [evolutionary evidence](/concepts/consciousness-as-amplifier/) reinforces this: phenomenal valence tracks fitness too precisely to have been causally inert wherever selection shaped it.
 
-7. **Quantum Indeterminacy**: Classical physics was deterministic, leaving no room for mental causation. Quantum mechanics is indeterministic—collapse into definite outcomes remains unexplained. Consciousness selecting among undetermined outcomes adds no new dynamical terms and conserves energy in expectation, as ordinary collapse does—though the [thermodynamic challenge](/concepts/conservation-laws-and-mental-causation/#extractable-work) for a warm, bath-coupled brain stays open, and *how* a selection biases outcomes without deviating from Born statistics remains the interface's central unpaid debt (see [mechanism debt](/positions/quantum-interface/#mechanism-debt), graded contested).
+7. **Quantum Indeterminacy**: Classical physics was deterministic, leaving no room for mental causation. Quantum mechanics is indeterministic—collapse into definite outcomes remains unexplained. Consciousness selecting among undetermined outcomes adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed—though the [thermodynamic challenge](/concepts/conservation-laws-and-mental-causation/#extractable-work) for a warm, bath-coupled brain stays open, and *how* a selection biases outcomes without deviating from Born statistics remains the interface's central unpaid debt (see [mechanism debt](/positions/quantum-interface/#mechanism-debt), graded contested).
 
 ## The Causal Closure Argument
 
@@ -135,9 +135,9 @@ Quantum mechanics describes systems in superposition until measured. What causes
 
 **Orchestrated Objective Reduction (Orch OR)**: Penrose and Hameroff propose consciousness originates in quantum computations within microtubules, with collapse events constituting conscious experience itself.
 
-The Map's own view goes further than Stapp's question-choice: consciousness biasing otherwise indeterminate outcomes without violating physical law. The Map does not commit to which proposal is correct, but it does *prefer* one on grounds of tenet fit: post-decoherence selection — consciousness biasing the already-decohered mixture — sidesteps the [decoherence timing objection](/concepts/timing-gap-problem/) that Orch OR must answer, and so ranks ahead of mechanisms requiring sustained neural coherence. Stapp's Zeno model is a fallback ranked below post-decoherence selection, behind the decoherence-timescale and [regime-criterion](/concepts/sign-problem-for-conscious-observation/) gates ([P-Q4](/positions/quantum-interface/#p-q4)). This is a methodological preference ordering, not an empirical verdict; the full ranking is set out in [Comparing Quantum Consciousness Mechanisms](/topics/comparing-quantum-consciousness-mechanisms/#preference-ordering). The [Born rule's resistance to derivation](/topics/born-rule-and-the-consciousness-interface/) across every quantum interpretation supports this picture: the rule may encode the consciousness-physics interface rather than being a purely physical law. The [consciousness-physics-interface-formalism](/concepts/consciousness-physics-interface-formalism/) defines what any such proposal must satisfy: an experiential state space, a physical state space, and a coupling map respecting five constraints (Born rule preservation, inner product invariance, no-signalling, second-order interference only, and conservation law compatibility).
+The Map's own view goes further than Stapp's question-choice: consciousness biasing otherwise indeterminate outcomes without violating physical law. The Map does not commit to which proposal is correct, but it does *prefer* one on grounds of tenet fit: post-decoherence selection — consciousness biasing the already-decohered mixture — sidesteps the [decoherence timing objection](/concepts/timing-gap-problem/) that Orch OR must answer, and so ranks ahead of mechanisms requiring sustained neural coherence. Stapp's Zeno model is a fallback ranked below post-decoherence selection, behind the decoherence-timescale and [regime-criterion](/concepts/sign-problem-for-conscious-observation/) gates ([P-Q4](/positions/quantum-interface/#p-q4)). This is a methodological preference ordering, not an empirical verdict; the full ranking is set out in [Comparing Quantum Consciousness Mechanisms](/topics/comparing-quantum-consciousness-mechanisms/#preference-ordering). The [Born rule's resistance to derivation](/topics/born-rule-and-the-consciousness-interface/) across every quantum interpretation is compatible with the rule encoding the consciousness-physics interface, and equally with several non-Map readings. The [consciousness-physics-interface-formalism](/concepts/consciousness-physics-interface-formalism/) defines what any such proposal must satisfy: an experiential state space, a physical state space, and a coupling map respecting five constraints (Born rule preservation, inner product invariance, no-signalling, second-order interference only, and conservation law compatibility).
 
-[Lucid dreaming](/topics/lucid-dreaming-and-dualist-rendering/) offers phenomenological evidence for consciousness biasing neural activity—the dreamer's intentions reshape brain states, control varying consistently with selection within physical constraints.
+[Lucid dreaming](/topics/lucid-dreaming-and-dualist-rendering/) shows volitional control covarying with distinctive neural activity, which selection and ordinary neural causation predict alike.
 
 ## Selection, Biasing, and Falsifiability
 
@@ -190,7 +190,7 @@ A reader who accepts interactionist dualism but rejects substance-bearing agents
 For comprehensive treatment, see [objections-to-interactionism](/concepts/objections-to-interactionism/). Key responses:
 
 - **Pairing**: Kim asks what pairs a mind with a particular body if minds are non-spatial (Bailey, Rasmussen & Van Horn 2011). Locating the mind in the brain answers this but concedes spatiality, softening the res-cogitans/res-extensa contrast drawn above. On the property-leaning reading it costs nothing—mental properties are instantiated where their physical bearers are. On the substance-leaning reading, the persisting agent-causal subject gains only a derivative, interface-fixed location, so the res-extensa contrast becomes one of *kind*, not *spatiality*; should that move fail, the pairing problem is a live unpaid debt. The Map takes the property-compatible horn, marking the substance-leaning residue unsettled, not resolved.
-- **Conservation**: Selection adds no new dynamical terms; energy is conserved in expectation ([conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/))
+- **Conservation**: Selection adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed, not yet demonstrated ([conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/))
 - **Exclusion**: At quantum indeterminacies, no sufficient physical cause exists to exclude
 - **Parsimony**: A theory explaining nothing (physicalism on experience) is not parsimonious—see [parsimony-case-for-interactionist-dualism](/topics/parsimony-case-for-interactionist-dualism/)
 - **Evolutionary**: Phenomenal valence tracking fitness *supports* interactionism

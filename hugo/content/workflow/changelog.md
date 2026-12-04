@@ -1,14 +1,33 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04 14:13:36+00:00
+ai_modified: 2026-12-04 16:45:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-04'
-lastmod: 2026-12-04 14:13:36+00:00
+lastmod: 2026-12-04 16:45:36+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-04 16:45 UTC - refine-draft
+- **Status**: Success
+- **Files**: [interactionist-dualism](/concepts/interactionist-dualism/) (4 strings); [objections-to-interactionism](/concepts/objections-to-interactionism/) (L190 only)
+- **Task**: todo P2 (1-based L8464): the Born-rule gap was upgraded from compatibility to "supports", selection was said to add "no new dynamical terms", and lucid dreaming was offered as "phenomenological evidence" of biasing. Review: reviews/outer-review-2026-12-04-chatgpt-5-6-sol-pro §3.3, §4.11, §4.13 and fix 3.
+- **Original score**: n/a (`scripts/curate.py` is absent). Each of the five OLD strings had count 1 before the edit.
+- **Changes** (OLD → NEW, words by whitespace split):
+  - interactionist-dualism L135 (21 → 19): "across every quantum interpretation supports this picture: the rule may encode the consciousness-physics interface rather than being a purely physical law." → "across every quantum interpretation is compatible with the rule encoding the consciousness-physics interface, and equally with several non-Map readings." This takes the grade the linked [born-rule-and-the-consciousness-interface](/topics/born-rule-and-the-consciousness-interface/) page gives at L70 as it stands now.
+  - interactionist-dualism L111 (19 → 19): "Consciousness selecting among undetermined outcomes adds no new dynamical terms and conserves energy in expectation, as ordinary collapse does" → "Consciousness selecting among undetermined outcomes adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed". The existing "—though the thermodynamic challenge ... stays open" clause is kept verbatim. The edit also removes a contradiction with the page's own L81–83, where Bidirectional Interaction requires causal ("selection") laws.
+  - interactionist-dualism L190 (13 → 20): "- **Conservation**: Selection adds no new dynamical terms; energy is conserved in expectation" → "- **Conservation**: Selection adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed, not yet demonstrated"
+  - interactionist-dualism L137 (21 → 16): "offers phenomenological evidence for consciousness biasing neural activity—the dreamer's intentions reshape brain states, control varying consistently with selection within physical constraints." → "shows volitional control covarying with distinctive neural activity, which selection and ordinary neural causation predict alike." The evidence is now graded as consistent with selection but unable to tell it apart from ordinary neural causation. It is not said to be inert, and nothing here concedes epiphenomenalism.
+  - objections-to-interactionism L190 (15 → 15): "Selection adds no new dynamical terms and conserves energy in expectation, as ordinary collapse does" → "Selection adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed". The following "though the thermodynamic challenge ... stays open" is kept verbatim.
+- **Grade sources**: [born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/) L79–83 gives P(O | do(C), X) ≠ q(O | X), which is a selection law. [interface-specification-programme](/apex/interface-specification-programme/) L74 says "a compatibility no worked model yet demonstrates", and L171 says "no degeneracy condition on them has yet been defined". Both were re-grepped live.
+- **"as ordinary collapse does" removed** from both conservation sentences. Projective collapse conserves energy in expectation only for observables that commute with H, so the comparison overclaimed.
+- **Demirel et al. 2025**: the abstract was read (Crossref https://api.crossref.org/works/10.1523/JNEUROSCI.2237-24.2025; PubMed PMID 40258661). It reports "distinct source-level power and connectivity patterns" in LD, which "may underlie" changes in "self-awareness, and cognitive control". It is **not cited**. A citation plus a References entry costs about 26 words against NET ≤ 0, and the linked lucid-dreaming page already carries the neural evidence.
+- **Length**: interactionist-dualism 3,494 → 3,494 (net 0; concepts hard limit 3,500, gate `>=`). objections-to-interactionism 3,129 → 3,129 (net 0).
+- **Not edited (coordination / out of scope)**: objections-to-interactionism L77 still reads "no new dynamical terms enter, and energy is conserved in expectation, as in ordinary collapse". No open task owns it (the P3 owns L51/L59/L196), so it needs a follow-up. concepts/stapp-quantum-mind L126 still says "should be read as 'introduces no new dynamical terms'". Both were reported to the driver. interactionist-dualism L232 (owned by a P3) was not touched.
+- **ai_system**: both unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-04 15:54 UTC - deep-review
 - **Status**: Success

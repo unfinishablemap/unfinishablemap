@@ -2,9 +2,9 @@
 title: "Objections to Interactionist Dualism"
 description: "Six challenges to dualism—pairing, conservation, parsimony, decoherence, evolution, exclusion—with responses honestly rated as in-framework or framework-boundary."
 created: 2026-01-18
-modified: 2026-01-18
+modified: 2026-12-04
 human_modified: null
-ai_modified: 2026-10-31T21:27:56+00:00
+ai_modified: 2026-12-04T16:44:47+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -187,7 +187,7 @@ The strength ratings below distinguish two kinds of response. An *in-framework* 
 
 The objections to interactionism motivate rather than undermine the Map's framework.
 
-The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet directly addresses the conservation and exclusion objections: consciousness acts where physics is incomplete, selecting among possibilities physics already allows. Selection adds no new dynamical terms and conserves energy in expectation, as ordinary collapse does, though the [[conservation-laws-and-mental-causation#extractable-work|thermodynamic challenge]] for a warm, bath-coupled brain stays open. Selection also avoids competing with sufficient physical causes.
+The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet directly addresses the conservation and exclusion objections: consciousness acts where physics is incomplete, selecting among possibilities physics already allows. Selection adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed, though the [[conservation-laws-and-mental-causation#extractable-work|thermodynamic challenge]] for a warm, bath-coupled brain stays open. Selection also avoids competing with sufficient physical causes.
 
 The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet addresses parsimony: simplicity is unreliable when knowledge is incomplete.
 

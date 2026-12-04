@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-10-31 21:27:56+00:00
+ai_modified: 2026-12-04 16:44:47+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -19,14 +19,14 @@ concepts:
 - '[[observational-closure]]'
 - '[[delegatory-causation]]'
 created: 2026-01-18
-date: &id001 2026-01-18
+date: &id001 2026-12-04
 description: Six challenges to dualism—pairing, conservation, parsimony, decoherence,
   evolution, exclusion—with responses honestly rated as in-framework or framework-boundary.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 13:32:31+00:00
-lastmod: 2026-10-31 21:27:56+00:00
+lastmod: 2026-12-04 16:44:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -190,7 +190,7 @@ The strength ratings below distinguish two kinds of response. An *in-framework* 
 
 The objections to interactionism motivate rather than undermine the Map's framework.
 
-The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet directly addresses the conservation and exclusion objections: consciousness acts where physics is incomplete, selecting among possibilities physics already allows. Selection adds no new dynamical terms and conserves energy in expectation, as ordinary collapse does, though the [thermodynamic challenge](/concepts/conservation-laws-and-mental-causation/#extractable-work) for a warm, bath-coupled brain stays open. Selection also avoids competing with sufficient physical causes.
+The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet directly addresses the conservation and exclusion objections: consciousness acts where physics is incomplete, selecting among possibilities physics already allows. Selection adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed, though the [thermodynamic challenge](/concepts/conservation-laws-and-mental-causation/#extractable-work) for a warm, bath-coupled brain stays open. Selection also avoids competing with sufficient physical causes.
 
 The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet addresses parsimony: simplicity is unreliable when knowledge is incomplete.
 
