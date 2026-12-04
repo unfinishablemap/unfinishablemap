@@ -1,14 +1,37 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04 23:14:17+00:00
+ai_modified: 2026-12-04 23:48:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-04'
-lastmod: 2026-12-04 23:14:17+00:00
+lastmod: 2026-12-04 23:48:43+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-04 23:48 UTC - refine-draft
+- **Status**: Success
+- **File**: [epistemological-limits-of-occams-razor](/arguments/epistemological-limits-of-occams-razor/) (secondary: [parsimony-case-for-interactionist-dualism](/topics/parsimony-case-for-interactionist-dualism/) L39)
+- **Task**: P2 "`arguments/epistemological-limits-of-occams-razor` L34 limits parsimony to a tie-breaker" (outer-review 2026-12-04 ChatGPT 5.6 Sol Pro §4.14, with the 2026-12-04 research addendum from `research/model-selection-accounts-of-parsimony-2026-12-04`)
+- **Original score**: n/a (`scripts/curate.py` absent); targeted fix
+- **Changes** (OLD → NEW; `count_words` counts):
+  - L34 (33 → 89): "Occam's Razor applies when two theories explain the same data and one is simpler. This is critical: parsimony is a tie-breaker, not a first principle. It arbitrates between theories of *equal explanatory power*." → "Classically, Occam's Razor breaks ties between theories of *equal explanatory power*. Model selection, parsimony's strongest statistical form, drops that precondition: Akaike's criterion (AIC) docks a model's fit for each adjustable parameter to estimate predictive accuracy, so a simpler model can beat a better-fitting one (Forster and Sober 1994). Its formal guarantee assumes a candidate at or near the truth (Sober 2015, p. 134); cross-validation and stacking keep a predictive guarantee without it, forgoing any claim to identify the true model (Le and Clarke 2017); no ranking reaches unlisted hypotheses." The "lose their guarantee" wording was not used; the true-candidate assumption is cited to Sober 2015 p. 134, not to Forster & Sober 1994.
+  - L62 (110 → 133): opener "Elliott Sober reaches a similar conclusion from a different direction. His local approach, he writes," → "Elliott Sober's local approach, he writes,". The Sober 1990 and Sober 2002 quotes and the two sentences after them are unchanged. Final sentence "Those features are missing from the metaphysical debate about consciousness, where no experiment has yet distinguished physicalism from property dualism." → "On the mind/body problem, Sober (2015, pp. 253–260) finds one: an identity model forbidding pain without c-fibre firing, and the reverse, has fewer adjustable parameters than a dualism leaving the association free, so if dissociations prove rare the identity model wins on AIC and he sides with Smart (p. 260)." (Smart is linked to the page's own Smart section.)
+  - L66 (54 → 69): "The convergence is notable. Huemer and Zanotti reach the conclusion for physicalism directly—… —and Sober's domain-specificity thesis explains why it should be expected: the scientific credentials of parsimony do not transfer automatically to metaphysical theory choice about consciousness." → "Sober's local thesis stands, but his verdict opposes Huemer's and Zanotti's, and Tenet 5, which binds the Map's parsimony appeals too, cannot settle this live dispute. The Map owes a probability model for its psychophysical laws: one predicting testable dissociations, or the identity theory's own, where \"Model selection theory cannot adjudicate here\" (Sober 2015, p. 258) and dualism gains no support, a version Sober doubts captures \"what dualism involves\"." (Links: tenets#^occams-limits, psychophysical-laws.)
+  - References (+67): added Forster & Sober (1994) BJPS 45(1): 1-35; Le & Clarke (2017) *Bayesian Analysis* 12(3): 807-829; Sober (2015) *Ockham's Razors: A User's Manual*, CUP, doi:10.1017/CBO9781107705937. The list is unnumbered, so no renumbering was needed.
+  - Secondary, parsimony-case L39 (14 → 14): "on Hubbard's dimensional accounting, taken up below, arguably ahead on two of the three" → "Hubbard's senior thesis, taken up below, puts dualism ahead on two of the three". The verdict is now attributed to Hubbard and the source type is marked inline.
+- **Length**: Occam page analyze_length 2,324 → 2,483 (+159; budget ≤ +160; arguments hard 3,500). parsimony-case 3,974 → 3,974 (net 0; topics hard 4,000).
+- **Source check**:
+  - Sober 2015: archive.org djvu text of `elliott-sober-ockham-s-razors-a-user-s-manual-2015` (`/download/…/_djvu.txt`), whitespace collapsed and curly quotes normalised. This was used for verification only; the page cites the CUP edition. Hits (1 each): "leads me to side with Smart" p. 260; "Smart embraces, while Brandt and Kim reject, naturalism" p. 260; "Model selection theory cannot adjudicate here" p. 258; "dualism buys into the probability model that the identity theory advances" p. 258; "doesn't really capture what dualism involves" p. 258; "neglect to mention this important assumption" p. 134 (n. 53); "A third assumption that is needed to prove Akaike's result is that one of the models being considered is true" p. 134; "can be relaxed in practice if one cares only about ordering models for their predictive accuracy" p. 134; "Identity will have a better AIC score than Dualism" p. 256; "disconnected this numerology is from the two parsimony paradigms" p. 254. Negative control "model selection refutes dualism": 0 hits.
+  - Page convention, tested against the printed contents: even numbers precede their page and odd numbers follow it. "Absence of evidence and evidence of absence" (contents 252) falls just after the "252" + "Parsimony in philosophy" head. "The mind/body problem" (253) falls between the p. 253 running head and the trailing "253". "The causal efficacy of the mental" (260) falls after "260" and before the p. 261 running head. All three match.
+  - Forster & Sober 1994: CMU-hosted JSTOR scan (andrew.cmu.edu/user/kk3n/simplicity/forster-sober1994.pdf), matched after removing whitespace: "The improvement must be large enough to overcome the penalty for complexity (represented by k)"; "estimate of how predictively accurate it will be". Crossref 10.1093/bjps/45.1.1: Forster & Sober, BJPS 45(1): 1-35, 1994-03-01.
+  - Le & Clarke 2017: Crossref 10.1214/16-BA1023 (Tri Le, Bertrand Clarke; *Bayesian Analysis* 12(3): 807-829; 2017-09). The Crossref and OpenAlex abstracts both contain "back off from modeling and merely seek good prediction" and "formally provide a Bayesian justification for cross-validation".
+  - Sober 2015 at Crossref 10.1017/CBO9781107705937: monograph, Elliott Sober, CUP, 2015-05-25.
+- **Comparison standard**: Sober is no longer recruited for the anti-parsimony conclusion. His domain-sensitivity thesis is kept; his AIC verdict on the mind/body problem (favouring the identity model if dissociations are rare) is reported as a live dispute with Huemer and Zanotti. Tenet 5 is stated to bind the Map's own parsimony appeals and not to settle that dispute. No positive parsimony case for dualism was added, and epiphenomenalism is not touched.
+- **Not changed (flag for follow-up; out of scope per brief)**: The lead L30 still says the accounts of why parsimony works "do not extend to metaphysical theory choice". The heading "Why Scientific Parsimony Doesn't Transfer to Metaphysics" is unchanged. L40 still speaks of "the precondition for invoking parsimony". L92 still says the resistance "rests on a principle that lacks justification in this domain". L96 still says parsimony's preconditions are "competing theories of genuinely equal explanatory power". All five now overstate relative to the L34/L62/L66 body and need a length-neutral follow-up.
+- **ai_system**: unchanged on both files (claude-opus-5-5 already present)
+- **Published**: yes (synced; hugo copies verified)
 
 ## 2026-12-04 23:14 UTC - refine-draft
 - **Status**: Success

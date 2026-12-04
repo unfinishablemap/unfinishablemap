@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-24
-ai_modified: 2026-11-15 03:37:11+00:00
+ai_modified: 2026-12-04 23:46:55+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -13,7 +13,7 @@ concepts:
 - '[[explanatory-gap]]'
 - '[[psychophysical-laws]]'
 created: 2026-03-24
-date: &id001 2026-03-24
+date: &id001 2026-12-04
 description: If parsimony is the measure, it does not favour physicalism—human+AI
   analysis of hidden complexity, dimensional trade-offs, and the inference the Map
   declines.
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 00:35:17+00:00
-lastmod: 2026-11-15 03:37:11+00:00
+lastmod: 2026-12-04 23:46:55+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -40,7 +40,7 @@ topics:
 - '[[arguments-against-materialism]]'
 ---
 
-The Unfinishable Map's existing articles on [parsimony-epistemology](/concepts/parsimony-epistemology/) and the [limits of parsimony](/concepts/parsimony-epistemology/) make the defensive case: Occam's Razor cannot adjudicate the mind-body problem because its preconditions fail. This article makes a stronger, *dialectical* claim — one addressed to the physicalist who still trusts parsimony here. Granting that trust for the sake of argument, when all explanatory costs are tallied — not just substance count but theoretical proliferation, brute facts, and accommodation of the data — [interactionist-dualism](/concepts/interactionist-dualism/) is at least as parsimonious as physicalism; on Hubbard's dimensional accounting, taken up below, arguably ahead on two of the three.
+The Unfinishable Map's existing articles on [parsimony-epistemology](/concepts/parsimony-epistemology/) and the [limits of parsimony](/concepts/parsimony-epistemology/) make the defensive case: Occam's Razor cannot adjudicate the mind-body problem because its preconditions fail. This article makes a stronger, *dialectical* claim — one addressed to the physicalist who still trusts parsimony here. Granting that trust for the sake of argument, when all explanatory costs are tallied — not just substance count but theoretical proliferation, brute facts, and accommodation of the data — [interactionist-dualism](/concepts/interactionist-dualism/) is at least as parsimonious as physicalism; Hubbard's senior thesis, taken up below, puts dualism ahead on two of the three.
 
 The Map does not endorse the inference *simpler-therefore-truer* here. The fifth tenet ([Occam's Razor Has Limits](/tenets/#occams-limits)) holds that parsimony is not a reliable guide to truth where knowledge is this incomplete, and that self-binding applies to parsimony arguments *for* dualism exactly as it applies to those *against* it. The title, then, should be read for what the article does: it weighs the *mechanism costs* — the [explanatory debts](/concepts/inference-to-the-best-explanation-against-dualism/) each framework must carry — rather than treating parsimony as a verdict-machine that settles which framework is true. The comparison is cartography of explanatory debts, not adjudication of truth. What follows is therefore not a proof that simplicity establishes dualism but a demonstration that the objector's own weapon, wielded honestly, does not deliver the verdict it was raised to deliver. The Map's positive case for dualism rests on its other arguments; this article only removes a barrier.
 

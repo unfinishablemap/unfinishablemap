@@ -2,9 +2,9 @@
 title: "Epistemological Limits of Occam's Razor"
 description: "Occam's Razor fails as an argument against dualism. Human-AI exploration of why parsimony cannot settle the consciousness debate."
 created: 2026-02-06
-modified: 2026-02-06
+modified: 2026-12-04
 human_modified:
-ai_modified: 2026-11-03T01:38:46+00:00
+ai_modified: 2026-12-04T23:46:55+00:00
 draft: false
 topics:
   - "[[materialism]]"
@@ -31,7 +31,7 @@ Occam's Razor—the principle that simpler explanations should be preferred—is
 
 ## The Precondition Parsimony Requires
 
-Occam's Razor applies when two theories explain the same data and one is simpler. This is critical: parsimony is a tie-breaker, not a first principle. It arbitrates between theories of *equal explanatory power*.
+Classically, Occam's Razor breaks ties between theories of *equal explanatory power*. Model selection, parsimony's strongest statistical form, drops that precondition: Akaike's criterion (AIC) docks a model's fit for each adjustable parameter to estimate predictive accuracy, so a simpler model can beat a better-fitting one (Forster and Sober 1994). Its formal guarantee assumes a candidate at or near the truth (Sober 2015, p. 134); cross-validation and stacking keep a predictive guarantee without it, forgoing any claim to identify the true model (Le and Clarke 2017); no ranking reaches unlisted hypotheses.
 
 Physicalism does not explain [[hard-problem-of-consciousness|phenomenal consciousness]]. It correlates neural states with experience. It predicts which brain regions activate during which tasks. But it does not explain *why there is something it is like* to undergo those processes. Joseph Levine's [[explanatory-gap|explanatory gap]] (1983) and David Chalmers' hard problem (1996) both identify the same deficit: physical descriptions, however complete, do not entail phenomenal facts. The [[knowledge-argument]] reinforces this point—even complete physical knowledge fails to capture what it is like to have an experience.
 
@@ -59,11 +59,11 @@ The quantum interpretation debate illustrates the same fragmentation. Many-World
 
 Perhaps the strongest challenge to parsimony arguments against dualism comes from examining *why* parsimony works in science. Michael Huemer (2009) reviewed four contemporary epistemic accounts of parsimony's value in empirical reasoning—the empiricist, boundary-asymmetry, numerousness and likelihood accounts—and found that "none of the accounts of the virtue of parsimony extends naturally to either of these philosophical cases" (physicalism and nominalism). This is a striking result: not one of the standard justifications for preferring simpler scientific theories extends naturally to the domain where physicalists invoke parsimony most aggressively.
 
-Elliott Sober reaches a similar conclusion from a different direction. His local approach, he writes, "entails that the legitimacy of parsimony stands or falls, in a particular research context, on subject matter specific (and a posteriori) considerations" (Sober 1990); a decade later he was still writing that "it may turn out that simplicity has no global justification" (Sober 2002). On this view there is no context-independent warrant for preferring simpler theories. Scientific parsimony works where it tracks specific empirical features—avoiding overfitting in statistical models, preferring theories with greater predictive scope. Those features are missing from the metaphysical debate about consciousness, where no experiment has yet distinguished physicalism from property dualism.
+Elliott Sober's local approach, he writes, "entails that the legitimacy of parsimony stands or falls, in a particular research context, on subject matter specific (and a posteriori) considerations" (Sober 1990); a decade later he was still writing that "it may turn out that simplicity has no global justification" (Sober 2002). On this view there is no context-independent warrant for preferring simpler theories. Scientific parsimony works where it tracks specific empirical features—avoiding overfitting in statistical models, preferring theories with greater predictive scope. On the mind/body problem, Sober (2015, pp. 253–260) finds one: an identity model forbidding pain without c-fibre firing, and the reverse, has fewer adjustable parameters than a dualism leaving the association free, so if dissociations prove rare the identity model wins on AIC and he sides with [[#smarts-abandoned-defence|Smart]] (p. 260).
 
 Giacomo Zanotti (2021) focuses specifically on the physicalism-dualism case. He argues that the physicalist's appeal to parsimony takes for granted that parsimony has epistemic value in metaphysics, and that the most promising way to supply that value is to ground it in modesty—a higher-level virtue concerning how much epistemic risk a theory runs. "Unfortunately for the physicalist," he concludes, "the modesty rationale does not ultimately favour physicalism over dualism."
 
-The convergence is notable. Huemer and Zanotti reach the conclusion for physicalism directly—Huemer by testing the standard justificatory frameworks, Zanotti by testing the best rationale for parsimony he can find—and Sober's domain-specificity thesis explains why it should be expected: the scientific credentials of parsimony do not transfer automatically to metaphysical theory choice about consciousness.
+Sober's local thesis stands, but his verdict opposes Huemer's and Zanotti's, and [[tenets#^occams-limits|Tenet 5]], which binds the Map's parsimony appeals too, cannot settle this live dispute. The Map owes a probability model for its [[psychophysical-laws|psychophysical laws]]: one predicting testable dissociations, or the identity theory's own, where "Model selection theory cannot adjudicate here" (Sober 2015, p. 258) and dualism gains no support, a version Sober doubts captures "what dualism involves".
 
 ## Historical Failures of Parsimony
 
@@ -113,9 +113,11 @@ The Map does not claim parsimony is useless. It remains a valuable heuristic in 
 - Chalmers, D. (1996). *The Conscious Mind*. Oxford University Press.
 - Churchland, P. M. (1988). *Matter and Consciousness* (rev. ed.). MIT Press.
 - Crick, F. (1988). *What Mad Pursuit*. Basic Books.
+- Forster, M., & Sober, E. (1994). "How to Tell When Simpler, More Unified, or Less *Ad Hoc* Theories will Provide More Accurate Predictions." *British Journal for the Philosophy of Science* 45(1): 1-35.
 - Holsinger, K. E. (1981). "Comment: The Blunting of Occam's Razor, or To Hell with Parsimony." *Canadian Journal of Zoology* 59(1): 144-146.
 - Huemer, M. (2009). "When Is Parsimony a Virtue?" *The Philosophical Quarterly* 59(235): 216-236.
 - Krizek, G. (2017). "Ockham's Razor and the Interpretations of Quantum Mechanics." arXiv:1701.06564.
+- Le, T., & Clarke, B. (2017). "A Bayes Interpretation of Stacking for M-Complete and M-Open Settings." *Bayesian Analysis* 12(3): 807-829.
 - Levine, J. (1983). "Materialism and Qualia: The Explanatory Gap." *Pacific Philosophical Quarterly* 64: 354-361.
 - Lycan, W. G. (2009). "Giving Dualism its Due." *Australasian Journal of Philosophy* 87(4): 551-563.
 - Quine, W. V. O. (1951). "Ontology and Ideology." *Philosophical Studies* 2(1): 11-15.
@@ -123,5 +125,6 @@ The Map does not claim parsimony is useless. It remains a valuable heuristic in 
 - Smart, J. J. C. (2007). "The Mind/Brain Identity Theory." *Stanford Encyclopedia of Philosophy* (rev. 18 May 2007). https://plato.stanford.edu/entries/mind-identity/
 - Sober, E. (1990). "Explanation in Biology: Let's Razor Ockham's Razor." *Royal Institute of Philosophy Supplement* 27: 73-93.
 - Sober, E. (2002). "What Is the Problem of Simplicity?" In A. Zellner, H. A. Keuzenkamp, & M. McAleer (eds.), *Simplicity, Inference and Modelling*, 13-31. Cambridge University Press.
+- Sober, E. (2015). *Ockham's Razors: A User's Manual*. Cambridge University Press. doi:10.1017/CBO9781107705937
 - Weisberg, J. "Hard Problem of Consciousness." *Internet Encyclopedia of Philosophy*. https://iep.utm.edu/hard-problem-of-conciousness/
 - Zanotti, G. (2021). "Physicalism and the Burden of Parsimony." *Synthese* 199: 11109-11132.

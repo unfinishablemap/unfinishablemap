@@ -8035,7 +8035,7 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: analyze_length at 20:3xZ.
   - TIGHT, so NET ≤ 0: integrated-information-theory 3,495/3,500, which also carries the open L125 survey P3; emergence 2,995/3,500; reductionism 3,423/3,500; the-strong-emergence-of-consciousness 3,963/4,000.
   - Room to spare: emergence-void 2,441/3,000, supervenience 2,340, modal-structure 2,545, emergence-as-universal-hard-problem 3,217.
-- **Notes**: Read the note's section "Pages that lean on the paradigms", Tier A, for each locus and the reason it is exposed. Re-grep each locus (note the "H₂O" subscript form as well as "H2O").
+- **Notes**: Read the note's section "Pages that lean on the paradigms", Tier A, for each locus and the reason it is exposed. Re-grep each locus (note the "H₂O" subscript form as well as "H2O"). ADDENDUM 2026-12-04 23:2xZ (refine-draft 23:14Z on `concepts/reductionism`, heredity P2): that refine scoped heredity (L45 "Heredity has molecular mechanisms; life needs no vital force.", L65 Kitcher 1984 contested, L67, L93) and left every temperature clause to THIS task. The frontmatter `description` still reads "Reductionism succeeds across science—temperature, life, heredity all reduce—yet fails categorically at consciousness" (count 1). When you fix reductionism's temperature clauses, bring that description to the same grade (temperature and heredity: ontological and mechanistic successes with contested derivational reduction; life: no vital force), 150–200 chars. The description is frontmatter and does not count toward the 3,423/3,500 body budget.
   - Scope each claim to what the sources support: temperature equals mean kinetic energy only for ideal gases, and radiation and spin systems have temperatures that are not kinetic energies. Liquid water contains ions and hydrogen-bonded clusters.
   - Do NOT simply delete the paradigm. Where a page uses it to make a modal point, a clean example such as gold by atomic number (Hendry 2006) may serve instead.
   - `concepts/supervenience` L75: the Map's rebuttal of the physicalist parity reply rests on the contested claim, so repair the argument rather than only the example.
@@ -8463,22 +8463,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - `disappearance-voids` and `voids-between-minds` must be described as their CURRENT text says.
   Weeping note L80 repeats the `voids-between-minds` misdescription, so correct it to match that page's current text. Verify every corrected quotation at its source, never at a Map page. `ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify both hugo copies.
 
-### P2: `concepts/reductionism` uses heredity and life as clean paradigm reductions (L45 "Heredity reduces to DNA. Life itself reduces to biochemistry", L65 "Mendelian genetics reduces to molecular biology", L67 "genes *are* DNA sequences"), though Mendelian-to-molecular reduction is the textbook contested case in philosophy of biology
-- **Type**: refine-draft
-- **File**: obsidian/concepts/reductionism.md
-- **Status**: pending
-- **Source**: outer-review 2026-12-04 ChatGPT 5.6 Sol Pro §4.10 and fix 8; driver grep-verified 05:2xZ (each OLD count 1); Kitcher metadata checked at Crossref
-- **Generated**: 2026-12-04
-- **Review file**: reviews/outer-review-2026-12-04-chatgpt-5-6-sol-pro.md
-- **Headroom**: analyze_length 3,423 / concepts hard 3,500 (gate `>=`) → 76, but open P3 ~L6729 spends +27 and open P3 ~L7992 is net ≤ 0 here, so THIS task is NET ≤ 0.
-- **Notes**: HEADROOM (copy into the brief): 3,423/3,500 at 05:2xZ; two other open tasks share the room, so NET ≤ 0. Three OLD strings, each count 1 at 05:2xZ.
-  (1) L45 OLD: "Heredity reduces to DNA. Life itself reduces to biochemistry, with no vital force required."
-  (2) L65 OLD: "Mendelian genetics reduces to molecular biology."
-  (3) L67 OLD: "genes *are* DNA sequences"
-  Kitcher 1984, "1953 and All That: A Tale of Two Sciences", *Philosophical Review* 93(3):335–373, doi 10.2307/2184541, argues that classical genetics does not reduce to molecular biology in Nagel's sense; it is the standard contested case (see also the SEP entry "Reductionism in Biology"). Read Kitcher's thesis at source (JSTOR or PhilPapers abstract, or the 2003 reprint in *In Mendel's Mirror*) before attributing it. The vitalism point stays: no vital force was needed. Scope the paradigms as ontological or mechanistic successes (no extra stuff or force; molecular mechanisms explain transmission), with derivational (Nagelian) reduction of the higher-level theory contested, and keep the page comparing consciousness against that same standard. CHECK ONLY: L152 ("closed gaps for temperature and heredity") and L91 (vitalism); edit them only if they now contradict.
-  COORDINATION: open P3 ~L7992 owns every TEMPERATURE clause on this page, including L45's "Temperature reduces to molecular kinetic energy." and L89, so leave them; open P3 ~L6729 owns L109.
-  GUARDS: Tenet 1 is a commitment the Map owns, so do not present the asymmetry as a proof; never concede epiphenomenalism; Tenet 5 binds parsimony appeals on either side; no "This is not X. It is Y."; no "load-bearing". ai_system: append the model you actually run only if ABSENT anywhere in the string. modified/ai_modified from `date -u`. Changelog with OLD → NEW; sync; verify hugo. No browser tools.
-
 ### P2: `arguments/epistemological-limits-of-occams-razor` L34 limits parsimony to a tie-breaker between theories "of *equal explanatory power*", but model selection (AIC, Bayesian Occam factors) trades fit against complexity when fits differ; engage that use instead of defining it away
 - **Type**: refine-draft
 - **File**: obsidian/arguments/epistemological-limits-of-occams-razor.md
@@ -8833,6 +8817,17 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-04: `concepts/reductionism` uses heredity and life as clean paradigm reductions (L45 "Heredity reduces to DNA. Life itself reduces to biochemistry", L65 "Mendelian genetics reduces to molecular biology", L67 "genes *are* DNA sequences"), though Mendelian-to-molecular reduction is the textbook contested case in philosophy of biology
+- **Type**: refine-draft
+- **File**: obsidian/concepts/reductionism.md
+- **Notes**: HEADROOM (copy into the brief): 3,423/3,500 at 05:2xZ; two other open tasks share the room, so NET ≤ 0. Three OLD strings, each count 1 at 05:2xZ.
+  (1) L45 OLD: "Heredity reduces to DNA. Life itself reduces to biochemistry, with no vital force required."
+  (2) L65 OLD: "Mendelian genetics reduces to molecular biology."
+  (3) L67 OLD: "genes *are* DNA sequences"
+  Kitcher 1984, "1953 and All That: A Tale of Two Sciences", *Philosophical Review* 93(3):335–373, doi 10.2307/2184541, argues that classical genetics does not reduce to molecular biology in Nagel's sense; it is the standard contested case (see also the SEP entry "Reductionism in Biology"). Read Kitcher's thesis at source (JSTOR or PhilPapers abstract, or the 2003 reprint in *In Mendel's Mirror*) before attributing it. The vitalism point stays: no vital force was needed. Scope the paradigms as ontological or mechanistic successes (no extra stuff or force; molecular mechanisms explain transmission), with derivational (Nagelian) reduction of the higher-level theory contested, and keep the page comparing consciousness against that same standard. CHECK ONLY: L152 ("closed gaps for temperature and heredity") and L91 (vitalism); edit them only if they now contradict.
+  COORDINATION: open P3 ~L7992 owns every TEMPERATURE clause on this page, including L45's "Temperature reduces to molecular kinetic energy." and L89, so leave them; open P3 ~L6729 owns L109.
+  GUARDS: Tenet 1 is a commitment the Map owns, so do not present the asymmetry as a proof; never concede epiphenomenalism; Tenet 5 binds parsimony appeals on either side; no "This is not X. It is Y."; no "load-bearing". ai_system: append the model you actually run only if ABSENT anywhere in the string. modified/ai_modified from `date -u`. Changelog with OLD → NEW; sync; verify hugo. No browser tools.
 
 ### ✓ 2026-12-04: `topics/ai-consciousness` L133 and L157 rest the silicon verdict on hardware "designed to suppress quantum effects", a coherence criterion that the Map's preferred post-decoherence route does not use (tenets L91; `topics/quantum-randomness-channel-llm-consciousness` L111 already says so); the page also never cites Butlin et al.'s indicator method (TiCS 2026)
 - **Type**: refine-draft
