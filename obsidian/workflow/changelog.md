@@ -1,8 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T05:58:00+00:00
+ai_modified: 2026-12-04T06:52:20+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-04 06:52 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-04 (subject: Full-site audit, `fallback:site-stale-7d`)
+- **Coverage**: 2/3 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2). Gemini failed at commission (service at capacity, 04:13Z; no pending entry).
+- **Clusters**: 5 convergent (1 page-level, C1; 4 methodology, M1–M4), 15 page-level singleton tasks, 5 rejected or partial (R1–R5), 1 divergence (D1).
+- **Convergent, upgraded**: C1, tenets L67 "assume the smallest intervention necessary, not more". Both legs quote it verbatim (live, count 1), independently of the 11-25 tenet check and the changelog, and both recommend an empirical-bound restatement. The NEEDS-HUMAN (doctrine) 2026-12-04 task (todo L8580) went P2 → P1; it stays blocked on the operator.
+- **Convergent, recorded only**: M1, confession does not change status (on the 09-02 methodology entry); M2, propagation through redundant pages (08-03 methodology entry); M3, calibration vocabulary unenforced (08-03 loop-tooling entry); M4, inferential fidelity lags quote fidelity (07-26 citation-entailment entry).
+- **Rejected**: R1, the compensation consequence "not propagated". `concepts/valence` L95 and three apex pages already carry it, and neither leg names P-VS1, so the P3 is held. R2, the interface-specification apex: ChatGPT's half echoes the tenet check, and Claude's half was disputed. R3 (falsifier hierarchy) and R5 (Tenet 3) are thematic only. R4 (access recruited as phenomenal evidence) agrees at pattern level on different loci.
+- **Echoes excluded**: four ChatGPT points from the 2026-11-25 tenet-check list: reductionism asymbolia, ai-consciousness "conclusion", ISP L173/L177 and emotion-and-dualism. Claude raised none of them, and their priorities are unchanged.
+- **Found in combine**: the DeWall overgeneralisation "hampering unconscious systems has no effect" is also live at `concepts/ai-consciousness-typology` L125 and at `concepts/conscious-vs-unconscious-processing` L95, where it is attributed to Lieberman 2007. No task owns either; they are noted on the tenets P2 (L8592) as follow-ups, not edits.
+- **Tasks upgraded**: 1 (P3→P2: 0, P2→P1: 1)
+- **Tasks deduplicated**: 0. The only shared file is tenets.md, where the two tasks own disjoint lines.
+- **Todo edits**: 1 re-prioritisation and 8 information notes; `parse_tasks` active is 631 before and after (P1 2→3, P2 34→33).
+- **Output**: [[reviews/outer-review-synthesis-2026-12-04]]
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-04 05:58 UTC - outer-review
