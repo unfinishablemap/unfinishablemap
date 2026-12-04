@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T00:30:56+00:00
+ai_modified: 2026-12-04T01:28:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 01:28 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[topics/william-james-consciousness]]. This is the page's first pessimistic review, a whole-page read after five stacked refine passes (a360eb0ff8, 3afe52f742, 46d019a5e8, cdf1d61572, d6375238e2; 2026-11-29 to 2026-12-03). Driver override.
+- **Output**: [[reviews/pessimistic-2026-12-04-william-james-consciousness]]
+- **Findings**: 2 High, 4 Medium, 9 Low. High: L45 has the Map praise the 1904 "no separate stuff" move that L180 says it does not endorse. L190's "the Map takes the further step" against epiphenomenalism contradicts L192's "What James supplies is the case against epiphenomenalism". Medium: L37's lead has James refuse interacting dualism, against ch. V and Klein (L190/L192); L178's "successive stances" is undercut by the 1909 "mother-sea or reservoir" in the essay L113 cites; L182 and L192 tell James's no-entity reply twice; L89, L97 and L101 tell "science cannot decide; James chose ethically" three times. No concession gives ground to epiphenomenalism. Altered-state symmetry does not apply. No label leakage.
+- **Priority List**: 4 items, net −34 (analyze_length 3,979 → 3,945 projected; topics hard 4,000, gate `>=`).
+- **Verification**: every James quotation checked was verbatim at primary source (psychclassics prin5/8/10/11/26 and preface; archive.org essaysinradicale00jame, pluralisticunive00jameuoft, memoriesstudies00jameuoft, humanimmortality00jameuoft, willtobelieveot00jame). The page's *Will to Believe* "§VIII" is correct; the 11-29 Claude outer review's "§IX" was wrong.
+- **Task added**: P2 refine-draft "`topics/william-james-consciousness` cross-edit coherence (pessimistic-2026-12-04)…", inserted above `## Completed Tasks` (parse_tasks active 616 → 617).
+- **Content files modified**: none (report-only)
 
 ## 2026-12-04 00:30 UTC - research-topic
 - **Status**: Success
