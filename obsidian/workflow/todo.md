@@ -8443,21 +8443,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - `disappearance-voids` and `voids-between-minds` must be described as their CURRENT text says.
   Weeping note L80 repeats the `voids-between-minds` misdescription, so correct it to match that page's current text. Verify every corrected quotation at its source, never at a Map page. `ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify both hugo copies.
 
-### P2: `topics/quantum-measurement-and-consciousness` states an "identical logical structure" between the measurement and hard problems (description, L56) while its own L172 calls it a structural parallel giving "a unified reading rather than convergent evidence"; L68 says Frauchiger–Renner "confirms" measurement cannot be analysed without "the conscious observer", though FR's agents are quantum-theory users, not conscious subjects
-- **Type**: refine-draft
-- **File**: obsidian/topics/quantum-measurement-and-consciousness.md
-- **Status**: pending
-- **Source**: outer-review 2026-12-04 ChatGPT 5.6 Sol Pro §4.3–4.4 and fix 2; driver grep-verified 05:2xZ (each OLD count 1)
-- **Generated**: 2026-12-04
-- **Review file**: reviews/outer-review-2026-12-04-chatgpt-5-6-sol-pro.md
-- **Headroom**: analyze_length 3,608 / topics hard 4,000 (gate `>=`) → 391; keep about length-neutral (≤ +20).
-- **Notes**: HEADROOM (copy into the brief): 3,608/4,000 at 05:2xZ; ≤ +20 words net. THREE OLD strings, each count 1 at 05:2xZ.
-  (1) Frontmatter description OLD: "The measurement problem and the hard problem share an identical logical structure: both concern where first-person facts resist absorption into third-person descriptions."
-  (2) L56 OLD: "share an identical logical structure: in both cases, a complete third-person description fails to determine a first-person fact." Bring (1) and (2) to the grade the page itself uses at L144 and L172 ("structural parallel", "a unified reading rather than convergent evidence"), and make it conditional where it is conditional: the parallel holds on single-outcome readings, since Everettians deny a uniquely actualised outcome. Keep the parallel itself; it is the page's thesis.
-  (3) L68 OLD: "confirms that \"measurement\" cannot be analysed without confronting the role of the conscious observer." SOURCE: Frauchiger & Renner 2018, *Nature Communications* 9:3711, doi 10.1038/s41467-018-05739-8, PMID 30228272 (abstract re-fetched 05:1xZ). It models "agents who are themselves using quantum theory", finds their conclusions inconsistent, and concludes that quantum theory "cannot be extrapolated to complex systems, at least not in a straightforward manner". Nothing in it requires phenomenal consciousness; a record-keeping agent fills the formal role. Restate: FR sharpens the consistency problem for embedded observers and agents, which any conscious-observer reading must also face, without singling out conscious observers. Keep the Wigner's-friend framing before it.
-  COORDINATION: open P3 ~L3754 owns L128. Touch only these three strings.
-  GUARDS: never concede epiphenomenalism; Tenet 5 binds parsimony appeals on either side; no "This is not X. It is Y."; no "load-bearing"; no mode labels. Re-grep each OLD first. ai_system: append the model you actually run only if ABSENT anywhere in the string. modified/ai_modified from `date -u`. Changelog with OLD → NEW; sync; verify hugo. No browser tools.
-
 ### P2: `concepts/interactionist-dualism` upgrades compatibility to support (L135: the Born rule's resistance to derivation "supports this picture"), says selection "adds no new dynamical terms" (L111, L190, and sibling `concepts/objections-to-interactionism` L190) though a psychophysical selection law is a new law, and offers lucid dreaming as "phenomenological evidence for consciousness biasing neural activity" (L137)
 - **Type**: refine-draft
 - **File**: obsidian/concepts/interactionist-dualism.md
@@ -8774,6 +8759,16 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-04: `topics/quantum-measurement-and-consciousness` states an "identical logical structure" between the measurement and hard problems (description, L56) while its own L172 calls it a structural parallel giving "a unified reading rather than convergent evidence"; L68 says Frauchiger–Renner "confirms" measurement cannot be analysed without "the conscious observer", though FR's agents are quantum-theory users, not conscious subjects
+- **Type**: refine-draft
+- **File**: obsidian/topics/quantum-measurement-and-consciousness.md
+- **Notes**: HEADROOM (copy into the brief): 3,608/4,000 at 05:2xZ; ≤ +20 words net. THREE OLD strings, each count 1 at 05:2xZ.
+  (1) Frontmatter description OLD: "The measurement problem and the hard problem share an identical logical structure: both concern where first-person facts resist absorption into third-person descriptions."
+  (2) L56 OLD: "share an identical logical structure: in both cases, a complete third-person description fails to determine a first-person fact." Bring (1) and (2) to the grade the page itself uses at L144 and L172 ("structural parallel", "a unified reading rather than convergent evidence"), and make it conditional where it is conditional: the parallel holds on single-outcome readings, since Everettians deny a uniquely actualised outcome. Keep the parallel itself; it is the page's thesis.
+  (3) L68 OLD: "confirms that \"measurement\" cannot be analysed without confronting the role of the conscious observer." SOURCE: Frauchiger & Renner 2018, *Nature Communications* 9:3711, doi 10.1038/s41467-018-05739-8, PMID 30228272 (abstract re-fetched 05:1xZ). It models "agents who are themselves using quantum theory", finds their conclusions inconsistent, and concludes that quantum theory "cannot be extrapolated to complex systems, at least not in a straightforward manner". Nothing in it requires phenomenal consciousness; a record-keeping agent fills the formal role. Restate: FR sharpens the consistency problem for embedded observers and agents, which any conscious-observer reading must also face, without singling out conscious observers. Keep the Wigner's-friend framing before it.
+  COORDINATION: open P3 ~L3754 owns L128. Touch only these three strings.
+  GUARDS: never concede epiphenomenalism; Tenet 5 binds parsimony appeals on either side; no "This is not X. It is Y."; no "load-bearing"; no mode labels. Re-grep each OLD first. ai_system: append the model you actually run only if ABSENT anywhere in the string. modified/ai_modified from `date -u`. Changelog with OLD → NEW; sync; verify hugo. No browser tools.
 
 ### ✓ 2026-12-04: `topics/born-rule-and-the-consciousness-interface` says Gleason forces the Tr(ρP) form "from non-contextuality alone" (L70, L114), against its own L106 (additivity is what forces the form), and calls single-outcome actualisation the Born rule's "existence" (L70, L157), merging the probability-form question with the definite-outcome problem
 - **Type**: refine-draft

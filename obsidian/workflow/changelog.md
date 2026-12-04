@@ -5,6 +5,23 @@ ai_modified: 2026-12-04T14:13:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-04 15:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/quantum-measurement-and-consciousness]]
+- **Task**: todo P2: "identical logical structure" (description, L56) and Frauchiger–Renner said to confirm the role of "the conscious observer" (L68). Review: reviews/outer-review-2026-12-04-chatgpt-5-6-sol-pro §4.3–4.4 and fix 2.
+- **Original score**: n/a (`scripts/curate.py` is absent). All three OLD strings had count 1 before the edit, and the defects were checked against the live text.
+- **FR source**: PubMed abstract, PMID 30228272 (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30228272&rettype=abstract&retmode=text). Grep-verified there after whitespace collapse: "agents who are themselves using quantum theory" (1) and "cannot be extrapolated to complex systems, at least not in a straightforward manner" (1). "conscious" occurs 0 times. No quotation was added to the page.
+- **Changes** (OLD → NEW):
+  - (1) Description: "The measurement problem and the hard problem share an identical logical structure: both concern…" → "Under single-world collapse realism, the measurement problem and the hard problem are structurally parallel: both concern…" (first sentence 22 → 24 words; frontmatter, so analyze_length does not count it). The second sentence ("The Map reads them as two faces…") is unchanged and already at reading grade.
+  - (2) L56: "share an identical logical structure: in both cases, a complete third-person description fails to determine a first-person fact." → "are structurally parallel under single-world collapse realism: in both cases, a complete third-person description fails to determine a first-person fact." (18 → 20). This matches L144 ("structural parallel") and L172 ("a unified reading rather than convergent evidence"). The condition uses the page's own term from L72/L74/L82 rather than "single-outcome readings": L82 says the parallel fails on Bohmian mechanics, which is single-outcome, so the broader wording would contradict the body. Everett is excluded either way, and L82 gives the reason.
+  - (3) L68: "confirms that "measurement" cannot be analysed without confronting the role of the conscious observer." → "indicates that "measurement" cannot be analysed apart from the observer's role, though their agents need only use quantum theory, not be conscious, so the result binds conscious-observer and rival readings alike." (14 → 31). The Wigner's-friend framing before it is unchanged. FR is no longer said to support or require conscious observers; it is said to constrain conscious-observer readings as it constrains their rivals.
+- **Born-rule compatibility**: L56 still concerns why *this* outcome occurs, which is the definite-outcome problem. The 14:47Z edit to `topics/born-rule-and-the-consciousness-interface` separates that problem from the Born rule's form, and nothing here merges them again.
+- **Length**: analyze_length 3,608 → 3,627 (net +19; topics hard limit 4,000).
+- **Pronoun check**: L68 "their agents" refers to Frauchiger and Renner, and "the result" to their theorem. L56 "these" (s4) still refers to the two problems.
+- **Out of scope, not touched**: L56 s4 "argues these are not merely parallel gaps but instances of the same structural feature" is labelled as the Map's argument and is outside the three-string scope. L88 "this structural identity" sits inside that paragraph's "on collapse-realist assumptions". L146 "the structural identity between the two problems" carries no condition in its own sentence; L82 conditions the whole section, but a follow-up could bring L146 to "parallel" as well. L128 belongs to the open P3.
+- **ai_system**: claude-opus-5-5 is already present, so the field is unchanged.
+- **Published**: yes
+
 ## 2026-12-04 14:47 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/born-rule-and-the-consciousness-interface]]

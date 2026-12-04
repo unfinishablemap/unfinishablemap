@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-11-18 21:22:21+00:00
+ai_modified: 2026-12-04 15:12:04+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -24,15 +24,16 @@ concepts:
 - '[[post-decoherence-selection]]'
 - '[[causal-consistency-constraint]]'
 created: 2026-02-01
-date: &id001 2026-11-18
-description: 'The measurement problem and the hard problem share an identical logical
-  structure: both concern where first-person facts resist absorption into third-person
-  descriptions. The Map reads them as two faces of the consciousness-physics interface.'
+date: &id001 2026-12-04
+description: 'Under single-world collapse realism, the measurement problem and the
+  hard problem are structurally parallel: both concern where first-person facts resist
+  absorption into third-person descriptions. The Map reads them as two faces of the
+  consciousness-physics interface.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-12 15:00:19+00:00
-lastmod: 2026-11-18 21:22:21+00:00
+lastmod: 2026-12-04 15:12:04+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -57,7 +58,7 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-The [measurement problem](/concepts/measurement-problem/) and the [hard problem of consciousness](/topics/hard-problem-of-consciousness/) share an identical logical structure: in both cases, a complete third-person description fails to determine a first-person fact. Physics describes quantum systems evolving deterministically until measurement, when a single definite outcome appears—but doesn't explain why *this* outcome rather than another. The hard problem asks why physical processes are accompanied by experience at all. The Unfinishable Map argues these are not merely parallel gaps but instances of the same structural feature: the boundary where consciousness meets physical description. Treating the measurement problem as a species of the hard problem illuminates why it has resisted solution for nearly a century.
+The [measurement problem](/concepts/measurement-problem/) and the [hard problem of consciousness](/topics/hard-problem-of-consciousness/) are structurally parallel under single-world collapse realism: in both cases, a complete third-person description fails to determine a first-person fact. Physics describes quantum systems evolving deterministically until measurement, when a single definite outcome appears—but doesn't explain why *this* outcome rather than another. The hard problem asks why physical processes are accompanied by experience at all. The Unfinishable Map argues these are not merely parallel gaps but instances of the same structural feature: the boundary where consciousness meets physical description. Treating the measurement problem as a species of the hard problem illuminates why it has resisted solution for nearly a century.
 
 This position is not mainstream physics. Most physicists treat the measurement problem as technical—solvable by decoherence, many-worlds, or operational interpretations—and consider consciousness irrelevant. The Map takes the opposite view: the measurement problem remains genuinely open precisely because it involves something physics alone cannot capture. Quantum mechanics did not create the philosophical problem of observation—it sharpened it to a mathematical edge. The theory contains two incompatible dynamical rules, and which one applies depends on whether measurement is occurring.
 
@@ -69,7 +70,7 @@ Three aspects make this problematic. The mathematics is discontinuous: standard 
 
 J.S. Bell made this point sharply in "Against 'Measurement'" (1990): the concept smuggles the observer into the foundations of physics while pretending they are absent. Von Neumann (1932) showed mathematically that the formalism allows placing collapse anywhere along the measurement chain—from photon hitting detector to brain registering result. Nothing in the physics determines where. The movability of this "Heisenberg cut" reveals that "measurement" is not a physical category at all. The [von Neumann–Wigner interpretation](/concepts/von-neumann-wigner-interpretation/) drew the conclusion: if the cut can be moved all the way up the chain, consciousness is the only element that cannot itself be placed into quantum superposition—making it a candidate for terminating the chain.
 
-Wigner's friend thought experiment sharpens the point. If a physicist performs a measurement inside a sealed laboratory, does her consciousness collapse the wave function, or does the system remain in superposition until an outside observer looks? The fact that this question has no agreed answer—and that Frauchiger and Renner (2018) showed that universal quantum theory, consistent cross-agent reasoning and single outcomes cannot all hold, so any single-world view must restrict universality—confirms that "measurement" cannot be analysed without confronting the role of the conscious observer.
+Wigner's friend thought experiment sharpens the point. If a physicist performs a measurement inside a sealed laboratory, does her consciousness collapse the wave function, or does the system remain in superposition until an outside observer looks? The fact that this question has no agreed answer—and that Frauchiger and Renner (2018) showed that universal quantum theory, consistent cross-agent reasoning and single outcomes cannot all hold, so any single-world view must restrict universality—indicates that "measurement" cannot be analysed apart from the observer's role, though their agents need only use quantum theory, not be conscious, so the result binds conscious-observer and rival readings alike.
 
 ## The Structural Identity with the Hard Problem
 
