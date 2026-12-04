@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04 11:35:52+00:00
+ai_modified: 2026-12-04 11:59:27+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-04'
-lastmod: 2026-12-04 11:35:52+00:00
+lastmod: 2026-12-04 11:59:27+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-04 11:59 UTC - research-topic
+- **Status**: Success
+- **Topic**: The survival / super-psi dilemma under a selection-only interface (todo P2, harvested from optimistic-2026-12-04-survival-and-filter-wing, Uncovered Subject 4)
+- **Output**: [survival-super-psi-dilemma-2026-12-04](/research/survival-super-psi-dilemma-2026-12-04/)
+- **Verdict**: `recommended_action: fold` (topics and concepts at cap). Host `topics/parapsychology-firewall`, James paragraph (L69): two edits, NET 0 words (2,837 → 2,837). Edit 1 shortens "That is content-importing, the case Constraint 3 rules out…" (14 → 9); Edit 2 adds "on survival and super-psi readings alike" to the wager sentence (17 → 22). Not funded from Constraint 3, whose sentence is quoted verbatim in project/calibration-audit-triple.
+- **Key findings**: Gauld (1982, p. 15) calls it "the central dilemma in the interpretation of ostensible evidence for survival" and credits the label "super-ESP" to Hart (1959); Sudduth (2009, n. 1) agrees. The parity thesis (Gauld p. 250; Braude 2009 p. 208; Sudduth 2009) is already in the literature, so the Map's novelty is narrower: a framework that EITHER horn disconfirms (source versus channel). Correction: "crippling complexity" is Braude's argument against reliable psi on both horns, not his reply to super-psi's critics. No coiner for "super-psi" or "living-agent psi".
+- **Sources consulted**: 15 (8 full texts or full abstracts, 2 encyclopedia entries, the rest metadata-only); every quotation grep-verified in raw text or a publisher abstract. Braude 2003 and Hart 1959 are lending-restricted and unread.
+- **Content files edited**: none. Not committed.
 
 ## 2026-12-04 11:35 UTC - research-topic
 - **Status**: Success
