@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-03T23:13:31+00:00
+ai_modified: 2026-12-04T00:30:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 00:30 UTC - research-topic
+- **Status**: Success
+- **Topic**: Turing's ordinal logics and the mechanist ascent: intuition, ingenuity, Feferman's completeness and Gödel's 1972 objection
+- **Output**: [[research/turings-ordinal-logics-and-the-mechanist-ascent-2026-11-29]]
+- **Verdict**: `recommended_action: fold` (topics and concepts at cap; the material sharpens three existing passages). Fold Plan: `topics/consciousness-and-mathematics` L118 ascent paragraph (+298 measured, allotment 300), `topics/self-reference-and-the-limits-of-physical-description` Lucas-Penrose section (+243, allotment 250), `voids/formal-cognitive-limits` disjunction section (+143, allotment 150); anchors count 1, costs measured by analyze_length on scratch copies
+- **Primary texts read**: Turing 1939 (PLMS scan), Turing 1950 (Mind scan + transcription), Gödel CW I p. 370, CW II pp. 281-306 (1972a and introductory note), CW III pp. 309-310 (Gibbs lecture), Wang 1996 ch. 6, Feferman 1995 (Psyche 2(7) and author PDF), 2006 (Notices; Phil. Math.), 2009 (lecture text), SEP (Dean & Naibo; Hodges); Crossref metadata for every DOI-bearing citation
+- **Corrections to the harvest framing**: Feferman 1962 makes the *uniform-reflection* progression complete along some path; Turing's consistency progression is incomplete for ∀∃; the ascent relocates rather than escapes the consistency premise (Turing p. 216 fn); Penrose already cites the ordinal-logic results; Gödel's 1972 remark targets Turing 1936/37, not 1939
+- **Not reached**: Feferman 1962 and Feferman-Spector 1962 full texts (results via Feferman's own accounts), Wang 1974, Turing's 1947 lecture (SEP quotation only)
+- **Sources consulted**: 19
 
 ## 2026-12-03 23:13 UTC - refine-draft
 - **Status**: Success
