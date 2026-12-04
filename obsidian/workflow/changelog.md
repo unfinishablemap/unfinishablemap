@@ -1,8 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T05:26:00+00:00
+ai_modified: 2026-12-04T05:58:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-04 05:58 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 with Research (commissioned 03:11:46Z; "Research complete", 242 sources, 8m 56s)
+- **File**: [[reviews/outer-review-2026-12-04-claude-fable-5-2]] (full-site audit, subject reused from the ChatGPT leg; collected by collect-claude-review)
+- **Extraction**: The artifact panel opened from the thread tile and the body was stable at 40,363 textContent chars across 10 s. A js-dom walk produced 49,368 chars / 5,641 words in page. It was read out through an in-page `<main><article><pre>` in two get_page_text slices (no clipboard, no download) and joined on disk at 49,260 chars / 5,641 words. Words match exactly; the 108-char difference is U+E015 private-use citation-chip glyphs that get_page_text drops. Page reloaded afterwards. 84 Map links converted to bare-slug wikilinks.
+- **Claims verified**: 65 Map-page quotations grep-checked against the live files: 0 fabrications, 63 verbatim, 2 stale. The attention apex's "reveals genuine causal work" was removed on 10-09, and the anticipation page's "begs the question…" was rewritten in W47. External sources verified: Saad 2025 n. 15/n. 16 and "same predictive boat" (PMC full text); LFC 2025 abstract; DeWall et al. 2008 (PubMed); Schleihauf et al. 2025 author order and abstract; Georgiev 2015; Tomaz et al. v2/v3 wording (arXiv); Tegmark 2000 table (resolved in the page's favour).
+- **Rejected**: "the changelog is seven weeks stale" is false. The live page reads "Last modified: 2026-12-04", and every changelog string the reviewer quotes sits in the W42 archive, so it fetched a cached copy. "Boltzmann cost not propagated" is false (`positions/consciousness-scope` L123). Also not minted: "structurally selected to hide" (adjudicated 08-20/09-09), interface-spec "converge" (concession in the same lede; L56 reserved) and minimal-consciousness L153 (hedged).
+- **High-value findings**: 9. The tenets page quotes an unnamed 2025 review (Tomaz et al., v2 wording), gives Stapp (2000) without Georgiev's counter, keeps Stapp-Zeno as a fallback against Tenet 3 (c), overgeneralises DeWall and misorders Schleihauf. Delegation-meets-quantum-selection reads the strict reading as observationally closed "in the sense Saad defines", against Saad's n. 15. LFC's central claim is understated ("claiming… only"). Three pages read the beautiful-loop conditions as "plausibly" the interface's neural signature. Phenomenology-mechanism-bridge says "independently grounded" (third flag). Simple-organisms carries a stale great-ape contrast and uses Tenet 5 for precaution. The Born apex says "not an empirical hope" about a Map-side extension.
+- **Addenda (no new task)**: Tenet 2 NEEDS-HUMAN (Claude corroborates ChatGPT §3.9, plus the "must"/delegation and Stapp-fallback choices); P-VS1 compensation P3 (corroborates ChatGPT §1.7); NEEDS-HUMAN code sync-metadata (fourth `citation_publication_date` sighting); NEEDS-HUMAN confession-to-status (re-raised; methodology 1 and the P-Q1/P-Q2/P-Q9 asks). The PP apex was declined upstream four times (synthesis 11-24 R2).
+- **Tasks generated**: 7, all P2 refine-draft with `Source: outer-review`: tenets L8585; delegation-meets-quantum-selection + delegatory-causation L8603; eastern-philosophy-consciousness L8621; PP-dualism + meditation-modes + witness-consciousness L8633; phenomenology-mechanism-bridge L8648; consciousness-in-simple-organisms L8662; born-preserving-causal-efficacy L8676. Gemini's leg failed tonight (capacity), so /combine-outer-reviews runs on ChatGPT + Claude.
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-04 05:26 UTC - outer-review
