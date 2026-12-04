@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T12:51:14+00:00
+ai_modified: 2026-12-04T14:13:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 14:13 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate; full re-derivation in this run)
+- **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125.
+- **Pool**: 867 files scanned. Sidecar and index files were dropped before any arithmetic: `topics/non-temporal-consciousness.refinement-log.md`, `topics/topics.md`, `concepts/concepts.md`, `voids/voids.md`. Then 10 pages created on or after 2026-11-04 and the 14 pages the driver listed as edited in the last 48h were removed, leaving 839. Affordable pairs (sum below the target's hard cap by `analyze_length`, before any condensing): 157.
+- **Screens**: (1) shared-outbound-link Jaccard plus mutual links plus title tokens; (2) TF-IDF cosine over the bodies, with references stripped and terms in more than 25% of pages dropped; (3) the pages tonight's outer reviews named (the Born cluster, from Claude fix 19); (4) the high-overlap over-cap pairs.
+- **Finding**: overlap and fit are still disjoint. The highest cosine among fitting pairs is 0.127 (`phenomenal-depth` + `phenomenal-presentation`, 3047 words). That is ordinary topical kinship, below the 0.345 maximum for unlinked pairs that the 2026-09-10 corpus measurement found. Every pair at 0.22 or above within 1.25 times its cap needs 344–984 words cut.
+- **Top candidate rejected**: `concepts/phenomenal-depth` + `concepts/phenomenal-presentation`. Presentation L54 `**Versus [[phenomenal-depth]].**` is a carve-out dating from its creation, and the two pages anchor almost disjoint link neighbourhoods. Presentation is cited as a standalone datum by `seemings` (L80, plus a Map-internal quote at L102), `phenomenal-acquaintance` and `self-representational-theory-of-consciousness`. Depth is cited by `cognitive-penetration`, `phenomenal-transparency-opacity-spectrum`, `visual-consciousness` and `aesthetics-and-consciousness`. `minimal-consciousness` L50 links both in one sentence as orthogonal axes ("some phenomenal state, however simple"), and a merge would point both links at one page.
+- **Born cluster rejected**: `concepts/selection-only-channel` (3234) + `topics/selection-only-mind-influence` (3947) = 7181 against a 4000 cap. `post-decoherence-selection` (3339) would have to go into an apex page, which is out of scope. The open P1 HUMAN DECISION on the P-Q2 Born quantifier covers the cluster. The reviewer itself asks for a length-cap exemption (methodology 8), which is an operator decision.
+- **Over-cap near-misses rejected**: `prehension` + `subjective-aim` (0.324, needs 414 cut; the receptive and teleological poles of one Whitehead doctrine), `perception` + `visual-consciousness` (0.224, 344; general concept and one modality), `time-symmetric-physics` + `transactional-interpretation-of-quantum-mechanics` (0.339, 623; open task on TI), `quantum-neural-timing-constraints` + `timing-gap-problem` (0.373, 875), and `invertebrate-consciousness-as-interface-test` + `universal-coupling-response` (0.402, 979).
+- **Fitting cross-section pairs rejected**: `phenomenology-of-attention-to-absence` + `perception` (3981, 18 words of headroom, cosine 0.055, one-way link), and `perception` + `phenomenal-presentation` (3243, cosine 0.059, zero body links). Both are different roles.
+- **Side finding (not actioned)**: `concepts/phenomenal-presentation` L44 says flatly that unattended background content "is not absent and later summoned; it is there all along, awaiting notice". That is the claim the 2026-09-25 refine hedged in `phenomenal-depth` (the inflation objection, `phenomenal-overflow#deflationary`), and the hedge never reached presentation. Presentation L56 also says "Overflow presupposes presentation" without overflow's "genuinely contested" verdict. Both clauses date from the 06-22 creation. They need a refine-draft, not a merge.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-04 12:51 UTC - research-topic
 - **Status**: Success
