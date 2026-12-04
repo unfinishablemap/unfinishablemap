@@ -1,9 +1,9 @@
 ---
 title: "The Map's Case for One-World Actuality"
 created: 2026-01-15
-modified: 2026-11-02
+modified: 2026-12-04
 human_modified: null
-ai_modified: 2026-11-02T18:49:22+00:00
+ai_modified: 2026-12-04T17:10:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -149,7 +149,7 @@ The Map's framework has consciousness play a role at quantum measurement—selec
 
 One further consideration is often raised against many-worlds, but the Map can treat it only as a cost MWI pays—not as a decisive objection.
 
-Many-worlds posits that every quantum event spawns new branches, their number growing exponentially with time—more parallel realities than atoms in the observable universe, doubling with every event. Sean Carroll and other proponents embrace this: the theory is mathematically simple even if ontologically profligate.
+On many-worlds, decoherence branches the universal state into effectively non-interacting worlds—branching that is ubiquitous yet approximate and emergent, with no well-defined branch count (Wallace 2012). Sean Carroll and other proponents embrace this: the theory is mathematically simple even if ontologically profligate.
 
 It is tempting to convert this into a parsimony argument—reject a theory postulating vastly more than can ever be observed on grounds of economy. The Map withholds that move. The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet commits it to distrusting parsimony as a decisive guide under incomplete knowledge; having disavowed parsimony as a final court, it cannot turn around and wield ontological economy as a knockdown argument.
 

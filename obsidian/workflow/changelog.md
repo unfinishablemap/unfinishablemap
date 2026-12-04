@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T16:45:36+00:00
+ai_modified: 2026-12-04T17:11:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-04 17:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [[arguments/many-worlds-argument]]
+- **Task**: todo P2 (1-based L8464): L152 said Everettian branches multiply "doubling with every event", a countable-branch picture that decoherence-based Everettianism rejects. Review: reviews/outer-review-2026-12-04-chatgpt-5-6-sol-pro §3.8, §4.5, recommendation 4
+- **Original score**: n/a (`scripts/curate.py` is absent). The OLD string had count 1 before the edit and has count 0 after.
+- **Changes** (OLD → NEW, words by whitespace split, 27 → 25):
+  - L152: "Many-worlds posits that every quantum event spawns new branches, their number growing exponentially with time—more parallel realities than atoms in the observable universe, doubling with every event." → "On many-worlds, decoherence branches the universal state into effectively non-interacting worlds—branching that is ubiquitous yet approximate and emergent, with no well-defined branch count (Wallace 2012)."
+  - The next sentence (Carroll: "mathematically simple even if ontologically profligate") is unchanged, and its "this" still has a referent. L114 (naive branch-counting objection) and the Saunders/Wallace/Tappenden paragraphs were not touched.
+- **Source**: Wallace, "Decoherence and Ontology (or: How I learned to stop worrying and love FAPP)", the preprint of his chapter in Saunders et al. (eds.) 2010 (already in the references), https://arxiv.org/abs/1111.2189. Grep-verified verbatim: "Decoherence causes the Universe to develop an emergent branching structure. The existence of this branching is a robust (albeit emergent) feature of reality; so is the mod-squared amplitude for any macroscopically described history. But there is no non-arbitrary decomposition of macroscopically-described histories into “finest grained” histories, and no non-arbitrary way of counting those histories." In the same text: "Chaos, in particular, is everywhere, and where there is chaos, there is branching" (this supports "ubiquitous"). Corroborated by Wallace, "A formal proof of the Born rule from decision-theoretic assumptions" (the preprint of "How to Prove the Born Rule", same 2010 volume), https://arxiv.org/abs/0906.2718: "in the actual physics there is no such thing as a well-defined branch number ... branching, rather, is continuous". The SEP entry (Vaidman, https://plato.stanford.edu/entries/qm-manyworlds/) says the world decomposition "is merely approximate; it is valid only for all practical purposes (FAPP)" and that there is "no precise definition of when the splitting occurs". The new sentence paraphrases (it does not quote) and cites Wallace 2012, where The Emergent Multiverse ch. 3 repeats the chapter's argument. The book text itself is not open access, and Crossref (doi 10.1093/acprof:oso/9780199546961.001.0001) has no abstract.
+- **Consistency**: Wallace's passage keeps the mod-squared amplitude robust while denying a branch count, so the sentence does not conflict with [[topics/born-rule-and-the-consciousness-interface]] L70 ("which Everett relocates to branch weights"). It also matches Argument 3 here ("decoherence is continuous") and L130 (Wallace's Everettian "individuates branches by the same decoherence structure").
+- **Guards**: no parsimony argument was substituted, so the Tenet 5 paragraph still disavows ontological economy as a knockdown. The page still rests its case on the indexical argument. No epiphenomenalism concession.
+- **Length**: 3,871 → 3,869 (net −2; arguments hard limit 3,500, gate `>=`; still over). The trim was confined to the replaced sentence and cut no hedge, qualifier or citation.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-04 16:45 UTC - refine-draft
 - **Status**: Success

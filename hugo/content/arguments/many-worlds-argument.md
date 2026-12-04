@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-11-02 18:49:22+00:00
+ai_modified: 2026-12-04 17:10:56+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -16,7 +16,7 @@ concepts:
 - '[[witness-consciousness]]'
 - '[[introspection]]'
 created: 2026-01-15
-date: &id001 2026-11-02
+date: &id001 2026-12-04
 description: 'The Map''s cumulative case for one-world actuality: indexical identity,
   probability, and where disagreement with Everett is a boundary commitment, not a
   defeat.'
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: 2026-05-10
 last_deep_review: 2026-11-02 18:49:22+00:00
-lastmod: 2026-11-02 18:49:22+00:00
+lastmod: 2026-12-04 17:10:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -153,7 +153,7 @@ The Map's framework has consciousness play a role at quantum measurement—selec
 
 One further consideration is often raised against many-worlds, but the Map can treat it only as a cost MWI pays—not as a decisive objection.
 
-Many-worlds posits that every quantum event spawns new branches, their number growing exponentially with time—more parallel realities than atoms in the observable universe, doubling with every event. Sean Carroll and other proponents embrace this: the theory is mathematically simple even if ontologically profligate.
+On many-worlds, decoherence branches the universal state into effectively non-interacting worlds—branching that is ubiquitous yet approximate and emergent, with no well-defined branch count (Wallace 2012). Sean Carroll and other proponents embrace this: the theory is mathematically simple even if ontologically profligate.
 
 It is tempting to convert this into a parsimony argument—reject a theory postulating vastly more than can ever be observed on grounds of economy. The Map withholds that move. The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet commits it to distrusting parsimony as a decisive guide under incomplete knowledge; having disavowed parsimony as a final court, it cannot turn around and wield ontological economy as a knockdown argument.
 
