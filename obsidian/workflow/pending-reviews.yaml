@@ -27,3 +27,31 @@
   subject_title: Full-site audit
   subject_articles: []
   subject_source: fallback:site-stale-7d
+- service: claude
+  conversation_url: https://claude.ai/chat/b8184437-7364-4027-b24b-54c1f200faa4
+  commissioned_at: '2026-12-04T03:11:46.888532+00:00'
+  prompt_summary: 'Full-site audit: novel inferences, structure, tenet coherence,
+    citations'
+  target_filename: outer-review-2026-12-04-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct a rigorous, hostile-referee full-site audit of The
+    Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site that
+    defends interactionist dualism under five stated tenets. Read the tenets page
+    and sample widely across topics, concepts, voids, apex and positions. Because
+    search indexes lag 24-48 hours, also check the changelog (https://unfinishablemap.org/workflow/changelog/)
+    for the latest changes before treating any claim as current. Assess: (1) novel
+    inferences - which arguments are genuinely original and which overreach their
+    premises; (2) structure - redundancy, navigation gaps, missing cross-links and
+    orphaned material; (3) tenet coherence - places where articles contradict each
+    other or the tenets, or apply a tenet one-sidedly; (4) citations - misattributed
+    quotations, wrong years or authors, and claims the cited sources do not support.
+    Verify citations against primary sources where you can, and quote the specific
+    passages you criticise. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: site
+  subject_title: Full-site audit
+  subject_articles: []
+  subject_source: reuse:pending-reviews:outer-review-2026-12-04-chatgpt-5-6-sol-pro.md
