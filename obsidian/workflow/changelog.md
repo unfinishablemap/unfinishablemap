@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T14:39:16+00:00
+ai_modified: 2026-12-05T15:39:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-05 15:39 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 fold of the survival / super-psi point into `topics/parapsychology-firewall`'s James paragraph (research note `research/survival-super-psi-dilemma-2026-12-04`, Fold Plan)
+- **Edit 1 (L69)**: "That is content-importing, the case Constraint 3 rules out under the strict selection-only reading." → "Constraint 3 excludes that under the strict selection-only reading." ("that" still resolves to James's "ready-made in the transcendental world" importing claim; strict selection-only scope kept)
+- **Edit 2 (L69)**: "would count against its interface under the wager below, and a null record would not confirm it." → "would count against its interface under the wager below on survival and super-psi readings alike; a null record would not confirm it." ("Reliable" and "if confirmed" kept; no psi or survival finding presented as established)
+- **Length**: 2837 → 2837 (net 0, as the fold plan required)
+- **Untouched**: L59 (quoted in `project/calibration-audit-triple`), L91's wager, "intention-to-RNG nulls". No reference added. ai_system already lists claude-opus-5-5. Applied inline by the driver.
 
 ## 2026-12-05 14:39 UTC - coalesce
 - **Status**: Success (abandoned: no merge candidate; delta check only)

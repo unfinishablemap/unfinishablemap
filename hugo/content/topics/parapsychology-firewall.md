@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-22
-ai_modified: 2026-12-03 22:13:13+00:00
+ai_modified: 2026-12-05 15:39:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -11,7 +11,7 @@ concepts:
 - '[[possibility-probability-slippage]]'
 - '[[ensemble-level-epiphenomenalism]]'
 created: 2026-06-22
-date: &id001 2026-12-03
+date: &id001 2026-12-05
 description: 'A human-AI argument that large, reliable psi would disconfirm, not vindicate,
   the Map''s minimal-interface dualism: its interface hides from unconditioned aggregate
   tests, and spectacular effects break it.'
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-25 01:18:24+00:00
-lastmod: 2026-12-03 22:13:13+00:00
+lastmod: 2026-12-05 15:39:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -70,7 +70,7 @@ The intuition that psi would vindicate dualism rests on a picture the Map reject
 
 The folk inference also commits a version of [possibility-probability-slippage](/concepts/possibility-probability-slippage/) run in reverse. The slippage warned against elsewhere is treating *the tenets allow X* as *the evidence supports X*. The folk-dualist version treats *dualism is true* as *psi should be strong*—as though the metaphysical thesis carried an empirical prediction of large effects. It carries the opposite prediction. The Map's dualism is compatible with, and indeed seems to predict, a world in which the most rigorous parapsychology finds vanishing or null effects.
 
-[William James](/topics/william-james-consciousness/) drew the reverse inference. His 1898 Ingersoll Lecture counted it an "advantage" of transmission that a medium's "odd bits of knowledge" need not be produced by the brain, since "they exist ready-made in the transcendental world". That is content-importing, the case Constraint 3 rules out under the strict selection-only reading. James's chief exhibit was the medium Leonora Piper; by 1909 he would "bet on" a "will to communicate", yet wrote, "I am theoretically no 'further' than I was at the beginning." The record remains unsettled. The Map relies on none of this. Reliable content-importing mediumship, if confirmed, would count against its interface under the wager below, and a null record would not confirm it.
+[William James](/topics/william-james-consciousness/) drew the reverse inference. His 1898 Ingersoll Lecture counted it an "advantage" of transmission that a medium's "odd bits of knowledge" need not be produced by the brain, since "they exist ready-made in the transcendental world". Constraint 3 excludes that under the strict selection-only reading. James's chief exhibit was the medium Leonora Piper; by 1909 he would "bet on" a "will to communicate", yet wrote, "I am theoretically no 'further' than I was at the beginning." The record remains unsettled. The Map relies on none of this. Reliable content-importing mediumship, if confirmed, would count against its interface under the wager below on survival and super-psi readings alike; a null record would not confirm it.
 
 ## The Demarcation Already in the Tenets
 
