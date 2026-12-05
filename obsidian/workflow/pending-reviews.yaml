@@ -84,3 +84,34 @@
   subject_articles:
   - voids/witnessing-void.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/3ca61541-64c2-4c0a-8750-1e1cc5d2b6f9
+  commissioned_at: '2026-12-05T03:13:20.589841+00:00'
+  prompt_summary: 'Audit witnessing-void: claims, quotes, counterarguments, integration'
+  target_filename: outer-review-2026-12-05-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct a rigorous, hostile-referee review of one article on
+    The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site,
+    written largely by AI, that defends interactionist dualism under five stated tenets.
+    The article is The Witnessing Void: https://unfinishablemap.org/voids/witnessing-void/
+    (last substantively revised 2026-11-28). Because search indexes lag 24-48 hours,
+    check the changelog at https://unfinishablemap.org/workflow/changelog/ before
+    treating any text as current. Assess: (1) citations and quotations - verify each
+    against primary sources, flagging non-verbatim quotes, wrong authors, years or
+    works, and paraphrases the source does not support, including those of contemplative
+    and Indian texts; (2) argument - whether the claimed structural impossibility
+    of witnessing witnessing itself is established or assumed, and how it fares against
+    self-representational, higher-order, illusionist and self-luminosity (svaprakasha)
+    replies; (3) integration - whether its summaries of the neighbouring Map articles
+    it links to are accurate; (4) tenet use - places where a tenet shields a claim
+    from criticism instead of being defended. Quote the passages you criticise. End
+    your report with a list of concrete potential improvements to specific articles
+    and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit witnessing-void
+  subject_articles:
+  - voids/witnessing-void.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-05-chatgpt-5-6-sol-pro.md
