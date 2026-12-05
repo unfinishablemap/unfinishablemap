@@ -1,9 +1,34 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T21:19:44+00:00
+ai_modified: 2026-12-05T21:48:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-05 21:47 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/witnessing-void]]
+- **Task**: P2 `voids/witnessing-void` paraphrases its sources past what they say (todo L8707, ChatGPT 12-05 outer review, adjudication rows 1, 3, 6, 7, 27), plus the 21:2xZ addendum handing over L46. Review files: `reviews/outer-review-2026-12-05-chatgpt-5-6-sol-pro.md` (Verification Notes) and `reviews/deep-review-2026-11-28-witnessing-void.md` (Stability Notes).
+- **Original score**: n/a (`scripts/curate.py` absent); the task's six items and the addendum were the brief.
+- **OLD → NEW (word deltas from `count_words`)**:
+  - (addendum) L46: "Every attempt directs a fresh act of witnessing at a representation of the previous one." → "…at the previous act's retained phase." (−1). This now agrees with Task A's L64 ("Later reflection can thematize an act's retained phase (Zahavi 2003, p. 163)"). On Husserl's account as Zahavi gives it, a retention is not a re-presentation.
+  - (4) L48: "Advaita Vedanta and Buddhist philosophy each articulate this structure." → "Advaita Vedanta and Yogācāra Buddhism each articulate this structure; Madhyamaka denies inherent reflexivity (Coseru 2012)." (+6). The next sentence's "it" would then have read as "inherent reflexivity", so "Western philosophy approaches it" became "…approaches the structure" (+1). Added the Coseru 2012 SEP reference (+18).
+  - (3) L72: "The doctrine resolves the regress ontologically but deepens the void epistemically." → "For the doctrine, self-luminosity is immediate self-disclosure: "The knowledge of the Knower is never absent" (Nikhilananda 1931, p. 2, n. 7). The Map draws a further moral." (+16). The closing sentence "Self-luminosity is simultaneously what makes awareness possible and what makes awareness opaque to itself." → "Self-luminosity thus resolves the regress while leaving the operation unavailable to focal inspection." (−1). The two senses are now kept apart: immediate self-disclosure is the doctrine's, and unavailability to focal inspection is the Map's. The Claude-leg P2 on `concepts/witness-consciousness` L166 can follow in one clause: "…this immediate self-disclosure resolves the regress while, on the Map's reading, leaving the operation unavailable to focal inspection."
+  - (1) L76: "…identifies that awareness with [[witness-consciousness]]. What has no specific quality cannot be examined by picking out its quality, so…" → "…identifies that awareness with [[witness-consciousness]], "mode-neutral awareness with intrinsic phenomenal character". Lacking object- or modality-specific qualities, it leaves attention nothing object-like to pick out, so…" (+6).
+  - (6) L88: "Chalmers leaves its status open;" → "Chalmers leaves open whether it exceeds those elements;" (+3). The deflationary option (Chalmers's "nothing over and above specific elements") is now visible. No quoted string was changed.
+  - (5) L90: "As the practice is described, it changes…" → "On the Map's reading, the practice changes…" (0). The practice description is marked as the Map's synthesis, since no primary Chan text and translation was found that states it.
+  - (2) L92: "*Tonelessness*: it has no specific quality (colour, texture, emotional tone)…" → "…no object- or modality-specific quality (colour, texture, emotional tone)…" (+2). The marker name is kept.
+- **Sources re-verified (verbatim greps, whitespace collapsed, never against a Map page)**:
+  - Albahari 2009 abstract, OpenAlex W1958183871: "mode-neutral awareness with intrinsic phenomenal character" (1 hit).
+  - Nikhilananda 1931, archive.org `DrgDrsyaVivekaSwamiNikhilananda` (`Drg-Drsya Viveka_djvu.txt`): "If a perceiver of the Atman is sought", "regressus ad infinitum" and "The knowledge of the Knower is never absent" (1 hit each, all in note 7 to v. 1).
+  - Page test: the scan has no printed contents list, so the test used the page boundaries and coordinates in `_djvu.xml`. Running heads lead in this scan. Leaf 15 opens with the head "2 DRG-DRSYA VIVEKA" at y≈150–186 of 2017 px, and note 7 sits lower on the same leaf (y≈1313–1732). Leaf 16 opens with "DRG-DRSYA VIVEKA … 3", the head on the right. The heads run in sequence on every leaf (FOREWORD viii–xi, INTRODUCTION xiv–xvi, text 2, 3, 4…). So the note is on p. 2.
+  - SEP, Coseru, "Mind in Indian Buddhist Philosophy" ("substantive revision Fri Oct 12, 2012"), §7.3: "even on a conventional level" (1 hit). The same passage gives the lamp image and self-luminosity to the Dignāga–Dharmakīrti school "in the classical Yogācāra sense".
+  - Chalmers 1996, LSE PDF: "consisting in nothing over and above specific elements such as those listed above" (1 hit).
+- **Declined**: the item-4 link to `[[comparative-phenomenology-of-meditative-traditions#the-status-of-the-witness|…]]`. No existing words in L48 fit it: that section concerns the dispute between Advaita and Buddhist insight traditions over the witness, not Madhyamaka reflexivity. A worded clause would have cost about 4–6 words over the budget. The sibling is already linked in related_articles and Further Reading. The anchor id `the-status-of-the-witness` exists in the rendered HTML, so it is ready for future use.
+- **Length**: analyze_length 2,841 → 2,891 (net +50, including the Coseru reference; voids hard limit 3,000, gate `>=`). The lamp P3's ~+40 reservation still fits: 2,931.
+- **Coordination**: touched only L46, L48, L72, L76, L88, L90, L92 and the References list. L70, the "for centuries" clause and Task A's lines were left alone.
+- **ai_system**: claude-opus-5-5 was already present, so it is unchanged.
+- **Published**: yes
 
 ## 2026-12-05 21:19 UTC - refine-draft
 - **Status**: Success
