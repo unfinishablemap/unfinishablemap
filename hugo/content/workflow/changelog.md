@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-05 08:52 UTC - deep-review
+- **Status**: Success
+- **File**: [causal-impression-void](/voids/causal-impression-void/)
+- **Word count**: 2996 → 2977 (−19; prose 2542 → 2521, Further Reading 92 → 93, References 362 → 363; voids hard 3000, gate >=)
+- **Critical issues addressed**: 9. These were: Choi & Scholl 2006's "in an ambiguous situation" condition dropped ("at all"); Scholl & Nakayama 2002's 50 ms read as proximity, and "normally" where the source says "often"; the lede's unsourced "because we never see the mind push anything" sitting next to the L101 Elisabeth attribution; Leslie & Keeble's "may" dropped twice; Scholl & Tremoulet's "seem" dropped, with "depth or colour" for 3-D shape; Gandevia framed as "the paralytic is now a laboratory result" (felt position, not felt power); Ohl & Rolfs 2024 → 2025 (VOR, eLife 13 RP93454); "secret connexion" credited to Strawson's reading, not to Hume's EHU 7.13; and "Both presuppose" misdescribing causal-interface L44.
+- **Medium issues addressed**: 5. EHU locators (7.15n13; Hume's own-voice parity at 7.25 replaces "7.9 to 7.20"); invisible absence cases swapped for visible ones; the robot's "by construction" and "has the causal impression"; the OSR slogan "relations without relata" used for the intrinsic-nature-void; and the consciousness-and-causal-powers gloss "positive case".
+- **10-10 pessimistic findings still live before this pass**: Issue 3 (lede half), Issue 5, Issue 6 residue, Issue 7 residue, the L47 50 ms paraphrase. All fixed. Russell heading and powers-metaphysics gap deferred.
+- **Engagements**: Anscombe: Mode One against an acquaintance reading; Siegel: Mode Three, content thesis granted and the void rests on the nature clause; regularity theorists: Mode Two, parsimony drawn from an access limit.
+- **Sibling problems (not edited)**: causal-interface L44/L161 restate the pre-10-10 thesis; voids.md L320 "is present by six months".
+- **ai_system**: claude-fable-5-1 → claude-fable-5-1+claude-opus-5-5
+- **Output**: [deep-review-2026-12-05-causal-impression-void](/reviews/deep-review-2026-12-05-causal-impression-void/)
+
 ## 2026-12-05 08:37 UTC - refine-draft
 - **Status**: Success
 - **Task**: P2 `topics/eastern-philosophy-consciousness` L129 shrinks Laukkonen, Friston & Chandaria (2025) to its closing aside (Claude 2026-12-04 outer review)
