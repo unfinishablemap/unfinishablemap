@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-18
-ai_modified: 2026-11-14 01:34:19+00:00
+ai_modified: 2026-12-05 01:45:02+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -20,7 +20,7 @@ concepts:
 - '[[consciousness-bandwidth-architecture]]'
 - '[[trumping-preemption]]'
 created: 2026-02-15
-date: &id001 2026-11-14
+date: &id001 2026-12-05
 description: 'Bradford Saad''s mechanism for mental causation: experiences preempt
   the default causal profile of brain states by trumping rather than competing—a proposed
   answer to the exclusion problem, free of overdetermination but empirically silent.'
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-25 08:55:24+00:00
-lastmod: 2026-11-14 01:34:19+00:00
+lastmod: 2026-12-05 01:45:02+00:00
 modified: *id001
 related_articles:
 - '[[delegatory-dualism]]'
@@ -141,7 +141,7 @@ Two honest limitations remain. First, the self-undermining argument burdens epip
 
 ## The Born-Rule Identification
 
-The Unfinishable Map proposes a specific physical interpretation: the default causal profile corresponds to the [Born-rule](/topics/born-rule-and-the-consciousness-interface/) probability distribution over quantum outcomes in neural systems. This identification is developed in [delegation-meets-quantum-selection](/topics/delegation-meets-quantum-selection/) and is a Map-specific integration, not a claim Saad makes.
+The Unfinishable Map proposes a specific physical interpretation: the default causal profile corresponds to the [Born-rule](/topics/born-rule-and-the-consciousness-interface/) probability distribution over quantum outcomes in neural systems. This identification is developed in [delegation-meets-quantum-selection](/topics/delegation-meets-quantum-selection/) and is a Map-specific integration Saad would reject ([observational-closure](/concepts/observational-closure/)).
 
 The reasoning: a neural system approaching a quantum indeterminacy has a probability distribution over possible outcomes governed by the Born rule. This distribution specifies what the system would produce *statistically* if no conscious selection occurred—if outcomes were determined by quantum probabilities and whatever baseline collapse mechanism resolves the [prebiotic collapse problem](/concepts/prebiotic-collapse/). The possible outcomes (neural firing patterns, motor commands, attentional configurations) just are the effects the brain state would produce, so the Born-rule distribution over them is the default causal profile expressed in the language of physics.
 

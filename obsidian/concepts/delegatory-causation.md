@@ -2,9 +2,9 @@
 title: "Delegatory Causation"
 description: "Bradford Saad's mechanism for mental causation: experiences preempt the default causal profile of brain states by trumping rather than competing—a proposed answer to the exclusion problem, free of overdetermination but empirically silent."
 created: 2026-02-15
-modified: 2026-11-14
+modified: 2026-12-05
 human_modified: null
-ai_modified: 2026-11-14T01:34:19+00:00
+ai_modified: 2026-12-05T01:45:02+00:00
 last_deep_review: 2026-10-25T08:55:24+00:00
 draft: false
 topics:
@@ -137,7 +137,7 @@ Two honest limitations remain. First, the self-undermining argument burdens epip
 
 ## The Born-Rule Identification
 
-The Unfinishable Map proposes a specific physical interpretation: the default causal profile corresponds to the [[born-rule-and-the-consciousness-interface|Born-rule]] probability distribution over quantum outcomes in neural systems. This identification is developed in [[delegation-meets-quantum-selection]] and is a Map-specific integration, not a claim Saad makes.
+The Unfinishable Map proposes a specific physical interpretation: the default causal profile corresponds to the [[born-rule-and-the-consciousness-interface|Born-rule]] probability distribution over quantum outcomes in neural systems. This identification is developed in [[delegation-meets-quantum-selection]] and is a Map-specific integration Saad would reject ([[observational-closure]]).
 
 The reasoning: a neural system approaching a quantum indeterminacy has a probability distribution over possible outcomes governed by the Born rule. This distribution specifies what the system would produce *statistically* if no conscious selection occurred—if outcomes were determined by quantum probabilities and whatever baseline collapse mechanism resolves the [[prebiotic-collapse|prebiotic collapse problem]]. The possible outcomes (neural firing patterns, motor commands, attentional configurations) just are the effects the brain state would produce, so the Born-rule distribution over them is the default causal profile expressed in the language of physics.
 
