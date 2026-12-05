@@ -5,6 +5,16 @@ ai_modified: 2026-12-05T10:11:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-05 10:58 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: the language wing (driver brief), read in full at HEAD `38b4e992f7`: [[apex/minds-without-words]], [[concepts/conceptual-role-semantics]], [[concepts/language-and-consciousness]], [[concepts/teleosemantics]], [[topics/consciousness-and-language-interface]], [[topics/inner-speech-and-anendophasia]], [[topics/language-recursion-and-consciousness]], [[topics/phenomenology-of-linguistic-failure]], [[topics/philosophy-of-language-under-dualism]], [[topics/whether-language-model-words-refer]], [[topics/chain-of-thought-as-verbal-protocol]], [[voids/language-thought-boundary]]. Adjacency read: [[apex/tool-that-cannot-say-its-user]]. Lengths re-measured with `analyze_length` and matching the brief.
+- **Findings**: two fixes from the 2026-09-02 pessimistic review reached the apex but never its source pages. `phenomenology-of-linguistic-failure` L115 still says felt effort "implies causal participation" ("could not try", now its only live occurrence), against `tenets.md`'s "not a directly introspectible datum". `consciousness-and-language-interface` L70 still calls Wernicke's aphasia a zombie parallel "in a clinically observable form". Two verified literatures are missing from the wing: Varley/Fedorenko aphasia evidence against inner-speech's relocation reply, and Langland-Hassan et al. 2017, the first direct test of inner-speech's own falsifier #4, which points mildly against the Map. Four reciprocal links are absent (minds-without-words → tool apex, language-and-consciousness → conceptual-role-semantics, teleosemantics → whether-LLM-words-refer, philosophy-of-language-under-dualism → whether-LLM-words-refer). Off-list: PLUD L51 for a driver addendum to the open P3 at todo ~L2014.
+- **Priority List**: 4 items (PLF +289; ISA +299; CLI NET −1; four-file link pass +89). Every OLD string has count 1 and every delta was measured on scratch copies.
+- **Uncovered Subjects**: (1) language deprivation and late first-language acquisition (every specific term 0 live, 0 research); (2) first- versus second-language emotional force (0 live). Controls: anendophasia 10/6, aphasia 12/5. LOTH was excluded as researched.
+- **Verification**: Crossref for every named work. PubMed abstracts for Brown 1991, Moulin 2021, Varley & Siegal 2000, Varley et al. 2005, Fedorenko & Varley 2016, Langland-Hassan 2015 and 2017, Pyers & Senghas 2009, and StatPearls on Wernicke aphasia. Raw full text was grepped for Moulin et al. (author PDF) and Başoğlu 2026 (open-access PDF). Open Library for Schaller 1991 and Goldin-Meadow 2003.
+- **Output**: [[reviews/optimistic-2026-12-05-language-wing]]
+- **Content files edited**: none. `todo.md` not edited (the driver mints). Not committed.
+
 ## 2026-12-05 10:11 UTC - refine-draft
 - **Status**: Success
 - **Task**: P2 `apex/phenomenology-mechanism-bridge` still calls three of its four levels "independently grounded" and describes the neural level in the Map's quantum vocabulary (third outer-review flag: ChatGPT 2026-08-24 fix 14; Claude 2026-11-13 fix 12; Claude 2026-12-04 fix 11)
