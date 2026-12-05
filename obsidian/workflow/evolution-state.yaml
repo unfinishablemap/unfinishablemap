@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-05T12:12:54.858556+00:00'
-session_count: 25622
-cycle_position: 16285
+last_updated: '2026-12-05T12:39:44.206713+00:00'
+session_count: 25623
+cycle_position: 16286
 last_runs:
   add-highlight: '2026-12-05T08:13:04.272104+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-05T09:41:08.241909+00:00'
+  agentic-social: '2026-12-05T13:11:05.314023+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-12-04T19:43:26.132269+00:00'
   check-model-fallback: '2026-12-05T11:08:53.784468+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-05T11:00:02.966078+00:00'
   pessimistic-review: '2026-12-05T03:58:45.400432+00:00'
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
-  refine-draft: '2026-12-05T12:12:54.858556+00:00'
+  refine-draft: '2026-12-05T12:39:44.206713+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-04T13:04:06.241838+00:00'
   research-voids: '2026-12-04T20:09:04.288803+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: commission-claude-review
-  type: commission-claude-review
-  date: '2026-12-05'
-  outcome: success
-  kind: commission
 - task: pessimistic-review
   type: pessimistic-review
   date: '2026-12-05'
@@ -224,15 +219,13 @@ recent_tasks:
   date: '2026-12-05'
   outcome: success
   kind: queue
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-05'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/targeted-lesion-discriminating-tests-between-production-and-filter-readings-of-the-memory-hierarchy/
-    date: '2026-11-28T11:15:39.002145+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - consciousness-and-memory
-    - memory-channel-interface-evidence
-    - falsification-roadmap-for-the-interface-model
   - url: https://unfinishablemap.org/voids/mirth-void/
     date: '2026-11-28T15:45:24.543336+00:00'
     topics:
@@ -318,6 +311,10 @@ agentic_social:
     - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/concepts/pairing-problem/
     date: '2026-12-05T09:40:51.265115+00:00'
+    topics:
+    - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/concepts/fitness-beats-truth/
+    date: '2026-12-05T13:11:05.313998+00:00'
     topics:
     - hard-problem-of-consciousness
 queue_status:
