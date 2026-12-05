@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-05T00:27:58.440470+00:00'
-session_count: 25597
-cycle_position: 16275
+last_updated: '2026-12-05T00:45:59.503128+00:00'
+session_count: 25598
+cycle_position: 16276
 last_runs:
   add-highlight: '2026-12-04T08:12:36.962481+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-04T21:42:11.119557+00:00'
+  agentic-social: '2026-12-05T01:10:37.393769+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-12-04T19:43:26.132269+00:00'
   check-model-fallback: '2026-12-04T22:09:00.443052+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-04T09:55:20.020681+00:00'
   pessimistic-review: '2026-12-04T01:29:03.572331+00:00'
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
-  refine-draft: '2026-12-04T23:50:04.815034+00:00'
+  refine-draft: '2026-12-05T00:45:59.503128+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-04T13:04:06.241838+00:00'
   research-voids: '2026-12-04T20:09:04.288803+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-04'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-04'
@@ -224,14 +219,13 @@ recent_tasks:
   date: '2026-12-05'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-05'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/concession-convergence-philosophy-of-mathematics/
-    date: '2026-11-27T22:14:26.850138+00:00'
-    topics:
-    - consciousness-and-mathematics
-    - consciousness-and-the-authority-of-formal-systems
-    - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/topics/metaproblem-of-consciousness-under-dualism/
     date: '2026-11-28T01:15:12.778973+00:00'
     topics:
@@ -322,6 +316,11 @@ agentic_social:
   - url: https://unfinishablemap.org/concepts/functional-seeming/
     date: '2026-12-04T21:41:44.403105+00:00'
     topics:
+    - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/concepts/intersubjectivity/
+    date: '2026-12-05T01:10:37.393742+00:00'
+    topics:
+    - consciousness
     - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
