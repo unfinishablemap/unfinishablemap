@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T15:39:08+00:00
+ai_modified: 2026-12-05T16:37:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-05 16:37 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 fold of the silent-engram point into `topics/terminal-lucidity-and-filter-transmission-theory` (research note `research/silent-engrams-and-memory-return-in-dementia-2026-12-04`, Fold Plan Edits 1–2; optional Edit 3 not part of this task)
+- **Edit 1 (Relation to Site Perspective, Dualism bullet)**: "**[[tenets#^dualism|Dualism]]**: Terminal lucidity challenges the premise that consciousness is identical to brain processes. If cognitive function can return despite severe structural brain damage, the relationship between neural tissue and conscious experience may not be one of production. The Map reads this as compatible with the brain providing tools consciousness uses rather than generating consciousness itself—though this reading presupposes the dualist framework the Map defends." → "**[[tenets#^dualism|Dualism]]**: If cognition can return despite severe structural damage, consciousness may not be brain-produced. The Map reads this as compatible with the brain providing tools consciousness uses, a reading that presupposes dualism. On its [[selection-only-mind-influence|strict selection-only reading]], though, those tools include the memory traces: the severity subset costs that reading what it costs production, and both can accept spared traces with retrieval briefly restored." (first link to `selection-only-mind-influence`, piped, zero words)
+- **Edit 2 (production-insufficiency sentence)**: "No production model predicts all three features simultaneously. A neurotransmitter surge might produce temporary alertness, but not the return of specific long-term memories in a brain whose hippocampus and cortical association areas are severely atrophied." → "A production model predicts all three only through retrieval failure over spared traces. A neurotransmitter surge gives temporary alertness, not specific long-term memories, where the hippocampus and cortical association areas holding them are severely atrophied."
+- **Length**: 3957 → 3957 (net 0, as the fold plan required)
+- **Scope kept**: no Roy et al. claim added on this page (the fold plan's Roy 2016 scope note, early-Alzheimer mouse models, belongs to optional Edit 3); "silent engram" not named; no late-stage model claimed; the five "accessed, not stored" loci untouched; no terminal-lucidity anecdote presented as established. ai_system: claude-opus-5-5 was ABSENT, so it was appended. Applied inline by the driver.
 
 ## 2026-12-05 15:39 UTC - refine-draft
 - **Status**: Success

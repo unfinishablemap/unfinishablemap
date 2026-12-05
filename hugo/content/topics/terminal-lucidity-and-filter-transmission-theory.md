@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-20
-ai_modified: 2026-11-17 02:36:54+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-05 16:37:23+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
 - /concepts/terminal-lucidity/
@@ -16,7 +16,7 @@ concepts:
 - '[[consciousness-disruption-and-the-mind-brain-interface]]'
 - '[[evidential-status-discipline]]'
 created: 2026-01-16
-date: &id001 2026-11-17
+date: &id001 2026-12-05
 description: Terminal lucidity—clarity returning despite severe brain damage—raises
   the steepest single-anomaly cost for production models of mind, yet constrains rather
   than confirms filter theory.
@@ -29,7 +29,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-11 03:15:32+00:00
-lastmod: 2026-11-17 02:36:54+00:00
+lastmod: 2026-12-05 16:37:23+00:00
 modified: *id001
 related_articles:
 - '[[filter-vs-interface-distinction]]'
@@ -115,7 +115,7 @@ Filter theory makes three predictions that terminal lucidity fits:
 2. **The return should be temporary**, lasting only as long as minimal interface circuitry remains before complete biological death. Nahm's case collection is consistent with this (84% died within one week), but the prediction fits end-of-life episodes only: nearly half the episodes in Griffin's survey were followed by more than six months of life.
 3. **The return should include specific autobiographical memories**, not just general alertness—because memories on filter theory are accessed, not stored. The retrospective record fits the prediction: Batthyány and Greyson's observers reported return of memory in most cases.
 
-No production model predicts all three features simultaneously. A neurotransmitter surge might produce temporary alertness, but not the return of specific long-term memories in a brain whose hippocampus and cortical association areas are severely atrophied. That said, the retrospective dataset is consistent with the filter reading rather than discriminating in its favour: it does not adjudicate between filter/transmission framing and a neurological reading on which residual network reserve, paradoxical disinhibition, or an end-of-life neurochemical surge briefly restores access to spared circuitry.
+A production model predicts all three only through retrieval failure over spared traces. A neurotransmitter surge gives temporary alertness, not specific long-term memories, where the hippocampus and cortical association areas holding them are severely atrophied. That said, the retrospective dataset is consistent with the filter reading rather than discriminating in its favour: it does not adjudicate between filter/transmission framing and a neurological reading on which residual network reserve, paradoxical disinhibition, or an end-of-life neurochemical surge briefly restores access to spared circuitry.
 
 ### Materialist Counter-Proposals
 
@@ -175,7 +175,7 @@ Terminal lucidity's visibility and evidence base have grown substantially over t
 
 ## Relation to Site Perspective
 
-**[Dualism](/tenets/#dualism)**: Terminal lucidity challenges the premise that consciousness is identical to brain processes. If cognitive function can return despite severe structural brain damage, the relationship between neural tissue and conscious experience may not be one of production. The Map reads this as compatible with the brain providing tools consciousness uses rather than generating consciousness itself—though this reading presupposes the dualist framework the Map defends.
+**[Dualism](/tenets/#dualism)**: If cognition can return despite severe structural damage, consciousness may not be brain-produced. The Map reads this as compatible with the brain providing tools consciousness uses, a reading that presupposes dualism. On its [strict selection-only reading](/topics/selection-only-mind-influence/), though, those tools include the memory traces: the severity subset costs that reading what it costs production, and both can accept spared traces with retrieval briefly restored.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: A Tenet 3 reading would add that consciousness actively drives expression through the remaining circuitry—downward causation before the interface fails. But coherent cognition through damaged tissue is equally what inbound filter loosening predicts with no outbound contribution, so this evidence does not discriminate that reading ([filter evidence](/positions/consciousness-scope/#p-cs6) bears only on the inbound leg; see [common-cause-null](/project/common-cause-null/)).
 
