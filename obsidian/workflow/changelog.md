@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T16:37:23+00:00
+ai_modified: 2026-12-05T17:11:33+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-05 17:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/interactionist-dualism]]
+- **Task**: P2 check-tenets W1 (`reviews/tenet-check-2026-12-04.md` Priority List item 1): the evolutionary loci said valence tracking fitness "*supports* interactionism" and that selection "acts on [consciousness] directly", against the selectability constraint (`topics/inheritance-problem-for-the-psychophysical-law` L104–L129), `objections-to-interactionism` L131/L183, `evolutionary-case-for-mental-causation` L99 and `tenets.md` L79/L95
+- **L193 (Objections and Responses bullet)**: "- **Evolutionary**: Phenomenal valence tracking fitness *supports* interactionism" → "- **Evolutionary**: Phenomenal valence tracking fitness tells against epiphenomenalism, not against physicalism" (8 → 12, +4; the report's NEW, as `objections-to-interactionism` L131 grades it)
+- **L209 (Evolutionary Compatibility, whole paragraph)**: "The [[evolution-of-consciousness|evolution of consciousness]] poses no special problem: what evolved was neural architecture that allows consciousness to *interface* with physical processes. The [[evolutionary-case-for-quantum-neural-effects|evolutionary case for quantum neural effects]] strengthens this—if evolution optimised quantum effects for bird navigation and enzyme catalysis, the same selective logic applies to neural systems. This resolves the materialist puzzle of how selection can favour phenomenal experience if consciousness is inert: consciousness *does* affect outcomes (Bidirectional Interaction tenet), so selection acts on it directly." → "On the Map's reading, the [[evolution-of-consciousness|evolution of consciousness]] produced neural architecture that lets consciousness *interface* with physical processes; the [[evolutionary-case-for-quantum-neural-effects|quantum-biology cases]] are precedents, not licences. The Map posits that consciousness affects outcomes (Bidirectional Interaction tenet), but a bias keeping each outcome at its Born probability is invisible to natural selection, so until the Map decides which commitment gives (the [[inheritance-problem-for-the-psychophysical-law#the-selectability-constraint|selectability constraint]]), the evolutionary argument tells against epiphenomenalism without showing that selection acts on that contribution." (77 → 75, −2). Departs from the report's suggested NEW (−20) to keep the Tenet 3 posit visible and the anti-epiphenomenalism verdict in-section; "precedents, not licences" mirrors `tenets.md` L79; "which commitment gives" mirrors the inheritance page L129 (choice unmade). Anchor verified live: `{#the-selectability-constraint}` on the inheritance page's L104 heading; the same piped anchor link is already live in `evolutionary-case-for-mental-causation` L99
+- **L109 (optional, Argument 6)**: "phenomenal valence tracks fitness too precisely to have been causally inert wherever selection shaped it." → "phenomenal valence tracks fitness more closely than causal inertness readily explains, wherever selection shaped it." (15 → 15, net 0). Still counts against epiphenomenalism; drops the certainty the linked `consciousness-as-amplifier` L99 itself disclaims ("without ruling out epiphenomenalism")
+- **Length**: analyze_length 3,494 → 3,496 (net +2; concepts hard 3,500, gate `>=`)
+- **Scope kept**: L232 untouched (open P3 ~L8408); no epiphenomenalism concession; P1 Tenet 2 minimality and P-Q2 not settled; which of the three commitments gives left open
+- **Engagement**: the epiphenomenalist and the physicalist: Mode Three for physicalism (the evolutionary argument is marked as not discriminating), Mode One against epiphenomenalism retained at reduced strength
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-05 16:51 UTC - deep-review
 - **Status**: Success

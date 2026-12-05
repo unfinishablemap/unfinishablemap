@@ -2,9 +2,9 @@
 title: "Interactionist Dualism"
 description: "Mind and body are distinct yet causally connected. Quantum indeterminacy is the proposed locus for consciousness to influence brain states."
 created: 2026-01-14
-modified: 2026-12-04
+modified: 2026-12-05
 human_modified: null
-ai_modified: 2026-12-04T16:44:47+00:00
+ai_modified: 2026-12-05T17:10:58+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -106,7 +106,7 @@ Seven arguments bear on the interactionist conclusion, though not as seven indep
 
 5. **[[intentionality|Intentionality]]**: Mental states are *about* things; physical states are not intrinsically about anything. No physical account successfully reduces aboutness.
 
-6. **Self-Stultification**: If consciousness is epiphenomenal, our discussions of consciousness are not caused by consciousness—undermining any reason to trust them. The [[consciousness-as-amplifier|evolutionary evidence]] reinforces this: phenomenal valence tracks fitness too precisely to have been causally inert wherever selection shaped it.
+6. **Self-Stultification**: If consciousness is epiphenomenal, our discussions of consciousness are not caused by consciousness—undermining any reason to trust them. The [[consciousness-as-amplifier|evolutionary evidence]] reinforces this: phenomenal valence tracks fitness more closely than causal inertness readily explains, wherever selection shaped it.
 
 7. **Quantum Indeterminacy**: Classical physics was deterministic, leaving no room for mental causation. Quantum mechanics is indeterministic—collapse into definite outcomes remains unexplained. Consciousness selecting among undetermined outcomes adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed—though the [[conservation-laws-and-mental-causation#extractable-work|thermodynamic challenge]] for a warm, bath-coupled brain stays open, and *how* a selection biases outcomes without deviating from Born statistics remains the interface's central unpaid debt (see [[positions/quantum-interface#^mechanism-debt|mechanism debt]], graded contested).
 
@@ -190,7 +190,7 @@ For comprehensive treatment, see [[objections-to-interactionism]]. Key responses
 - **Conservation**: Selection adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed, not yet demonstrated ([[conservation-laws-and-mental-causation]])
 - **Exclusion**: At quantum indeterminacies, no sufficient physical cause exists to exclude
 - **Parsimony**: A theory explaining nothing (physicalism on experience) is not parsimonious—see [[parsimony-case-for-interactionist-dualism]]
-- **Evolutionary**: Phenomenal valence tracking fitness *supports* interactionism
+- **Evolutionary**: Phenomenal valence tracking fitness tells against epiphenomenalism, not against physicalism
 - **[[decoherence|Decoherence]]**: Doesn't solve the measurement problem; consciousness may bias outcomes post-decoherence
 - **Eliminativism**: Consciousness refers to what we know most directly; eliminativism about *that* is incoherent
 
@@ -206,7 +206,7 @@ Interactionism is fully consistent with what [[neural-correlates-of-consciousnes
 
 ### Evolutionary Compatibility
 
-The [[evolution-of-consciousness|evolution of consciousness]] poses no special problem: what evolved was neural architecture that allows consciousness to *interface* with physical processes. The [[evolutionary-case-for-quantum-neural-effects|evolutionary case for quantum neural effects]] strengthens this—if evolution optimised quantum effects for bird navigation and enzyme catalysis, the same selective logic applies to neural systems. This resolves the materialist puzzle of how selection can favour phenomenal experience if consciousness is inert: consciousness *does* affect outcomes (Bidirectional Interaction tenet), so selection acts on it directly.
+On the Map's reading, the [[evolution-of-consciousness|evolution of consciousness]] produced neural architecture that lets consciousness *interface* with physical processes; the [[evolutionary-case-for-quantum-neural-effects|quantum-biology cases]] are precedents, not licences. The Map posits that consciousness affects outcomes (Bidirectional Interaction tenet), but a bias keeping each outcome at its Born probability is invisible to natural selection, so until the Map decides which commitment gives (the [[inheritance-problem-for-the-psychophysical-law#the-selectability-constraint|selectability constraint]]), the evolutionary argument tells against epiphenomenalism without showing that selection acts on that contribution.
 
 ## Assessment
 

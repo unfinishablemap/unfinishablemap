@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-04 16:44:47+00:00
+ai_modified: 2026-12-05 17:10:58+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -36,14 +36,14 @@ concepts:
 - '[[amplification-void]]'
 - '[[trumping-preemption]]'
 created: 2026-01-14
-date: &id001 2026-12-04
+date: &id001 2026-12-05
 description: Mind and body are distinct yet causally connected. Quantum indeterminacy
   is the proposed locus for consciousness to influence brain states.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 00:47:57+00:00
-lastmod: 2026-12-04 16:44:47+00:00
+lastmod: 2026-12-05 17:10:58+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -109,7 +109,7 @@ Seven arguments bear on the interactionist conclusion, though not as seven indep
 
 5. **[Intentionality](/concepts/intentionality/)**: Mental states are *about* things; physical states are not intrinsically about anything. No physical account successfully reduces aboutness.
 
-6. **Self-Stultification**: If consciousness is epiphenomenal, our discussions of consciousness are not caused by consciousness—undermining any reason to trust them. The [evolutionary evidence](/concepts/consciousness-as-amplifier/) reinforces this: phenomenal valence tracks fitness too precisely to have been causally inert wherever selection shaped it.
+6. **Self-Stultification**: If consciousness is epiphenomenal, our discussions of consciousness are not caused by consciousness—undermining any reason to trust them. The [evolutionary evidence](/concepts/consciousness-as-amplifier/) reinforces this: phenomenal valence tracks fitness more closely than causal inertness readily explains, wherever selection shaped it.
 
 7. **Quantum Indeterminacy**: Classical physics was deterministic, leaving no room for mental causation. Quantum mechanics is indeterministic—collapse into definite outcomes remains unexplained. Consciousness selecting among undetermined outcomes adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed—though the [thermodynamic challenge](/concepts/conservation-laws-and-mental-causation/#extractable-work) for a warm, bath-coupled brain stays open, and *how* a selection biases outcomes without deviating from Born statistics remains the interface's central unpaid debt (see [mechanism debt](/positions/quantum-interface/#mechanism-debt), graded contested).
 
@@ -193,7 +193,7 @@ For comprehensive treatment, see [objections-to-interactionism](/concepts/object
 - **Conservation**: Selection adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed, not yet demonstrated ([conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/))
 - **Exclusion**: At quantum indeterminacies, no sufficient physical cause exists to exclude
 - **Parsimony**: A theory explaining nothing (physicalism on experience) is not parsimonious—see [parsimony-case-for-interactionist-dualism](/topics/parsimony-case-for-interactionist-dualism/)
-- **Evolutionary**: Phenomenal valence tracking fitness *supports* interactionism
+- **Evolutionary**: Phenomenal valence tracking fitness tells against epiphenomenalism, not against physicalism
 - **[Decoherence](/concepts/decoherence/)**: Doesn't solve the measurement problem; consciousness may bias outcomes post-decoherence
 - **Eliminativism**: Consciousness refers to what we know most directly; eliminativism about *that* is incoherent
 
@@ -209,7 +209,7 @@ Interactionism is fully consistent with what [NCC research](/concepts/neural-cor
 
 ### Evolutionary Compatibility
 
-The [evolution of consciousness](/concepts/evolution-of-consciousness/) poses no special problem: what evolved was neural architecture that allows consciousness to *interface* with physical processes. The [evolutionary case for quantum neural effects](/topics/evolutionary-case-for-quantum-neural-effects/) strengthens this—if evolution optimised quantum effects for bird navigation and enzyme catalysis, the same selective logic applies to neural systems. This resolves the materialist puzzle of how selection can favour phenomenal experience if consciousness is inert: consciousness *does* affect outcomes (Bidirectional Interaction tenet), so selection acts on it directly.
+On the Map's reading, the [evolution of consciousness](/concepts/evolution-of-consciousness/) produced neural architecture that lets consciousness *interface* with physical processes; the [quantum-biology cases](/topics/evolutionary-case-for-quantum-neural-effects/) are precedents, not licences. The Map posits that consciousness affects outcomes (Bidirectional Interaction tenet), but a bias keeping each outcome at its Born probability is invisible to natural selection, so until the Map decides which commitment gives (the [selectability constraint](/topics/inheritance-problem-for-the-psychophysical-law/#the-selectability-constraint)), the evolutionary argument tells against epiphenomenalism without showing that selection acts on that contribution.
 
 ## Assessment
 
