@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-05T20:17:07.713956+00:00'
-session_count: 25639
+last_updated: '2026-12-05T20:39:39.009018+00:00'
+session_count: 25640
 cycle_position: 16296
 last_runs:
   add-highlight: '2026-12-05T08:13:04.272104+00:00'
@@ -26,7 +26,7 @@ last_runs:
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-11-18T10:21:43.225222+00:00'
   deep-review: '2026-12-05T16:53:08.802469+00:00'
-  embed-videos: '2026-12-04T19:09:42.313580+00:00'
+  embed-videos: '2026-12-05T20:39:39.009018+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-05T18:08:56.842253+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-12-04T21:11:24.736686+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-12-05T14:18:21.817935+00:00'
+last_git_push: '2026-12-05T20:39:39.686836+00:00'
 last_tweet_date: '2026-12-05'
 content_stats:
   total_files: 297
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-05'
-  outcome: success
-  kind: trigger
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-05'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-05'
   outcome: success
   kind: queue
+- task: embed-videos
+  type: embed-videos
+  date: '2026-12-05'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/phenomenology-of-linguistic-failure/

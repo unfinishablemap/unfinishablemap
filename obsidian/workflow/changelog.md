@@ -1,9 +1,57 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T20:15:54+00:00
+ai_modified: 2026-12-05T21:19:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-05 21:19 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/witnessing-void]]
+- **Task**: P2 `voids/witnessing-void` defends more than its sources and rivals allow (todo L8707, ChatGPT 12-05 outer review, adjudication rows 5, 9, 10, 13–17, 19, 22, 23, 26, 30; Claude-leg addendum rows C2, C8, C10). Review files: `reviews/outer-review-2026-12-05-chatgpt-5-6-sol-pro.md`, `reviews/outer-review-2026-12-05-claude-fable-5-2.md`, `reviews/outer-review-synthesis-2026-12-05.md`. The 2026-11-28 Stability Notes were respected: the verbatim quotations, P-M2 single-observation convergence, the P-V3 tenet grade and symmetric Occam are all unchanged.
+- **Original score**: n/a (`scripts/curate.py` absent); the task's nine items were the brief.
+- **OLD → NEW (word deltas from `count_words`)**:
+  - (1) L64: "the very first act of witnessing already contains a structure that no second act can survey" → "on an act-object model, no act of witnessing can make its own occurrent operation its focal object. Later reflection can thematize an act's retained phase (Zahavi 2003, p. 163), a real but lagging access"; "does not approach it" → "does not approach the void" (+19). This covers the Claude addendum: "focal" scopes the claim to objectual access, leaving room for Kriegel's peripheral self-awareness, and "on an act-object model" states the premise.
+  - (2) L80: "clarifies why the void cannot be closed by better method" → "explains why no better method could make witnessing its own focal object" (+2). "…which on the Map's reading is why the void is constitutive rather than contingent." → ": the unreflected act "is not unconscious but conscious, that is self-given" (Zahavi 2003, p. 161). He counts that self-givenness as access; reading it as a constitutive void is the Map's contested interpretation." (+18). Added the Zahavi 2003 reference (+24). The Zahavi 2005 entry is kept.
+  - (7) L82: cut "Remove the void and the architecture of awareness fails." because it is the unscoped form of the claim this item scopes. Added "on its constitutive reading," and "[[edge-states-and-void-probes#the-zero-person-perspective|Zero-person]] and nondual reports contest this, describing awareness without the subject-object asymmetry." (+7)
+  - (6) L98: "What recurs suggests that what remains under content-stripping is structural, not particular." → "The authors call their 12-factor solution tentative and flag "theory contamination", fallible recall and a pull toward "particularly impressive" experiences; reading what recurs as structural is the Map's interpretation." (+17)
+  - (3) L110: "with no determinate physical properties … resists identification with" → "that presents no determinate physical properties to introspection … looks unlike" (+2).
+  - (4) and (5) L110: the generic self-reference sentence → "Concrete rivals predict the void's opacity and its diaphanous, mechanism-free look:", naming an [[attention-schema-theory|attention schema]] that omits attention's mechanisms, Metzinger's (2020) "Bayesian representation of tonic alertness", the [[predictive-processing-and-dualism#the-beautiful-loop-theory-the-strongest-contemporary-rival|beautiful-loop theory]]'s self-evidencing world model, and the peripheral self-awareness of [[self-representational-theory-of-consciousness|self-representational theory]]. One illusionist sentence follows: the invariant witness is a [[functional-seeming|functional seeming]] produced by a self-model that omits its own mechanisms, and contemplative testimony [[witness-consciousness#the-illusionist-challenge|does not count against that reading]]. The P-V2 clause is kept (+44). It imports witness-consciousness L146/L148, not L76 or L119. The Tallis regress is not reintroduced.
+  - (8) L112: appended ", at an evidential price: such an interface is equally hidden from any test that could tell it from none." (+19). The cost conceded is evidential only; there is no concession of causal idleness.
+  - (9a–d) L120: the "neuroscience isolated the subjective perspective as such" condition, the "complete self-transparency" proof, practitioner satisfaction and "After millennia … none of these conditions has been met." → "a self-model account predicted which training or neural manipulations change witness reports, in ways the witnessing reading does not; or a system was shown to represent its own occurrent modelling operation, not merely a lagged or compressed trace of it." (−13). (c) is folded into the new discriminating test. (d) is cut. The wording is portable to self-opacity L152–154 and witness-consciousness L162.
+  - (9e) L122: "…no report could meet]], as those sibling pages concede." → "…no report could meet]] and the constitutive claim is conceptual rather than empirical, as those sibling pages concede." (+9)
+- **Engagement classification**:
+  - Zahavi (L80): framework-boundary marking. He reads self-givenness as access; the void reading is labelled the Map's contested interpretation, with no claim to refute him.
+  - Concrete physicalist and self-representational rivals (L110): framework-boundary marking. They predict the same appearance, so the void removes a defeater (P-V2) without adjudicating.
+  - Illusionism (L110): an in-framework regress reply was available but fails, since it begs the question against functional seeming (the sibling's concession). The disagreement is closer to bedrock than it first appeared, and is marked as such.
+  - Zero-person and nondual reports (L82): framework-boundary marking.
+- **Length**: analyze_length 2,693 → 2,841 (net +148, including the Zahavi 2003 reference; voids hard limit 3,000, gate `>=`). Sibling reservations (+50 source-fidelity P2, +40 lamp P3) still fit: 2,931.
+- **Declined (budget, net ≤ +150)**:
+  - Inline citations and reference entries for Graziano & Webb 2015, Laukkonen, Friston & Chandaria 2025, and Kriegel 2009. All three were verified, but each enters by a zero-cost link to a page that carries the citation: attention-schema-theory, predictive-processing-and-dualism and self-representational-theory-of-consciousness.
+  - Naming Metzinger 2024. The zero-person link points to edge-states, which cites it.
+  - The optional Chandia-Jorquera et al. 2026 EEG study.
+- **Sources (each string grepped in fetched raw text, whitespace collapsed)**:
+  - Zahavi 2003, https://cfs.ku.dk/staff/zahavi-publications/Inner_time-consciousness_and_pre-reflective_self-awareness.pdf/. Running heads 157–180 were checked, with the head leading each page.
+    - p. 161: "is not unconscious but conscious" (1 hit) and "that is self-given" (1 hit). In the source the two are separated by footnote marker 17, which the quotation drops. Also on p. 161: "the very act of thematization remains unthematic" (1).
+    - p. 163: "(unthematically) present" (1) and "can still be thematized by the subsequent" (1), at the bottom of p. 163 just before the "164 Dan Zahavi" head.
+    - The publisher, Indiana University Press 2003 (ed. Donn Welton), was confirmed at Open Library.
+  - Metzinger 2020: OpenAlex abstract of doi:10.33735/phimisci.2020.I.46. "really is the content of a predictive model, namely, a Bayesian representation of tonic alertness" (1), framed there as "One empirical hypothesis".
+  - Gamma & Metzinger 2021, PLOS XML (https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0253694&type=manuscript):
+    - "tentative 12-factor model" and "moderately well" (abstract);
+    - "theory contamination" (2);
+    - "particularly impressive" (1);
+    - "unreliability of memory recall";
+    - 44% of total variance.
+  - Graziano & Webb 2015, Frontiers full text: "would not include any of the physical, mechanistic details of the real process of attention". Crossref confirms *Front Psychol* 6, 2015.
+  - Laukkonen, Friston & Chandaria 2025: Crossref (*NBR* 176:106296) and OpenAlex abstract, "the world model knows itself non-locally and continuously evidences this knowing".
+  - Kriegel 2009: SEP "Higher-Order Theories of Consciousness" (substantive revision Fri Jan 9, 2026), "a ubiquitous conscious (but inattentive or peripheral) self-awareness which accompanies all first-order (attentive and outer-directed) conscious states" (1). Crossref confirms OUP 2009.
+- **Anchors**: the corpus majority uses the lowercase-slug dialect. After syncing and a Hugo build to scratch, each fragment exists as an id in the target HTML:
+  - `#the-zero-person-perspective`
+  - `#the-beautiful-loop-theory-the-strongest-contemporary-rival`
+  - `#the-illusionist-challenge`
+- **Residual, not in scope**: L46 calls the later act's target "a representation of the previous one". On Husserl/Zahavi, retention is not a re-presentation. This is minor and was left alone, because L46 was outside the touch list.
+- **ai_system**: unchanged; claude-opus-5-5 is already present.
+- **Published**: yes (sync exit 0; the Hugo copy carries every new string once).
 
 ## 2026-12-05 20:15 UTC - refine-draft
 - **Status**: Success
