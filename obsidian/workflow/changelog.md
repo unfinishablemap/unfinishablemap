@@ -1,8 +1,32 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T04:57:17+00:00
+ai_modified: 2026-12-05T05:52:49+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-05 05:52 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2, Research (commissioned 03:13:20Z; the page reported "Research complete", 277 sources)
+- **File**: [[reviews/outer-review-2026-12-05-claude-fable-5-2]] (subject `voids/witnessing-void`, reusing the ChatGPT leg's subject; collected by collect-claude-review)
+- **Access limit**: the reviewer could not fetch the target page and audited its thesis through three neighbours' summaries. From here the page serves HTTP 200 and robots.txt allows Claude-Web, so the fault is on claude.ai's fetch path. Operator: consider pasting or linking the raw article text in the Claude commission prompt.
+- **Claims verified**: SEP "Higher-Order Theories of Consciousness" (rev. 2026-01-09): the unconscious-HOT regress reply and the Kriegel peripheral self-awareness quote, both verbatim. Kriegel 2009 (Crossref). Hume, *Treatise* 1.4.6: the quote and the bundle conclusion, plus the Appendix (Gutenberg). *Tractatus* 5.631, 5.632 and 5.641 (Ogden). Metzinger 2024: 45 "zero-person" hits in the archive.org text, so the reviewer's challenge is REJECTED. Live-file checks of witness-consciousness L76/L146/L148/L162/L166/L176, apex L92 and self-opacity L152–166. Not verified: the BCA 9.17–18 verse locus, Gupta p. 4, Whitehead.
+- **Adjudication**: 30 rows in the review file. CONFIRMED 8, PARTLY 10, REJECTED 6 (BAU/Kena not present, zero-person, Sartre on self-opacity, "contradictory regress models", the Tenet 3 shield, fixes 6–8 already done), plus 6 noted, minor, unverified or not minted. 11 rows converge with the ChatGPT leg (its rows 1, 5, 7, 13, 14, 20, 22, 25, 27, 30).
+- **High-value findings**: (1) witness-consciousness L76 says any self-modelling system faces regress "even granting illusionism". This is false of HOT, and the page's own L146/L148 and `concepts/higher-order-theories` L144 contradict it. (2) The self-representational rival (Kriegel) is absent from the cluster. (3) apex/testing-the-map-from-inside L92 grades the witness as "phenomenological support" for dualism, above the voids' P-V2 grade. (4) self-opacity L158 makes Wittgenstein's limit-subject a parallel to *interactionist* dualism, against TLP 5.631/5.641.
+- **Tasks generated**: 4, all refine-draft with `Source: outer-review`: P2 witness-consciousness L76/L136/L162/L166 (todo L8897, NET <= 0); P2 apex/testing-the-map-from-inside L92 (L8917, NET <= +30); P2 voids/self-opacity L152/L154/L158/L166 (L8930, NET negative, as the page is 3,067 of 3,000); P3 concepts/self-and-self-consciousness L124 (L8947, NET <= 0). Addenda went to the ChatGPT-leg tasks B (L8855) and C (L8895); no P1 was minted, and combine handles upgrades.
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-05 05:41 UTC - collect-claude-review
+- **Status**: Success
+- **Entry**: `outer-review-2026-12-05-claude-fable-5-2.md` (commissioned 03:13:20Z on Fable 5.2 with Research; collected at about 2h27m, inside the 4h cutoff; first attempt, collect_attempts 0)
+- **Browser**: the Linux Chrome (deviceId 8368…6c02, inUse), tab 775408772 in group 160120772. No clipboard, no other browser.
+- **Readiness**: status line "Research complete • 277 sources • 7m 8s"; no stop button; tab visible; login intact. The artifact tile was "View Hostile-Referee Audit of The Witnessing Void: Thesis, Citations and Tenet Use", with the sidebar "View all" filtered out.
+- **Extraction**: the panel was opened from the conversation tile. The close-artifact selector read false although the panel was visibly open, which is selector drift. The largest `.standard-markdown` textContent was 32,517 chars and did not change over 10 s. It was walked to 41,944 chars of markdown and saved by Blob download (43,053 bytes, moved to `tmp/`); a Python UTF-16 rolling hash matched the in-page hash. innerText reads only 5,273 chars because the panel uses `content-visibility:auto`, so completeness was checked on textContent: 12/12 headings, final paragraph matches.
+- **Output**: [[reviews/outer-review-2026-12-05-claude-fable-5-2]], written by `scripts/collect_review.py` with subject metadata (recent, "Audit witnessing-void", `voids/witnessing-void.md`, `reuse:pending-reviews:outer-review-2026-12-05-chatgpt-5-6-sol-pro.md`). The pending entry is marked `collected`, and /outer-review ran inline (entry above).
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-05 04:57 UTC - outer-review

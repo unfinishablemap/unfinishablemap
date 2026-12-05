@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-05T04:58:42.558037+00:00'
-session_count: 25606
+last_updated: '2026-12-05T05:09:19.288648+00:00'
+session_count: 25607
 cycle_position: 16278
 last_runs:
   add-highlight: '2026-12-04T08:12:36.962481+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-05T00:27:58.440470+00:00'
   embed-videos: '2026-12-04T19:09:42.313580+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-04T22:38:59.674713+00:00'
+  harvest-research-subjects: '2026-12-05T05:09:19.288648+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-01T08:44:24.905679+00:00'
   optimistic-review: '2026-12-04T09:55:20.020681+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: embed-videos
-  type: embed-videos
-  date: '2026-12-04'
-  outcome: success
-  kind: trigger
 - task: check-links
   type: check-links
   date: '2026-12-04'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-05'
   outcome: success
   kind: collect
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-05'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/metaproblem-of-consciousness-under-dualism/
