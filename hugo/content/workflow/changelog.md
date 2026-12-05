@@ -1,14 +1,40 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 00:26:23+00:00
+ai_modified: 2026-12-05 00:44:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-05'
-lastmod: 2026-12-05 00:26:23+00:00
+lastmod: 2026-12-05 00:44:08+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-05 00:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [tenets](/tenets/)
+- **Task**: P2 "`tenets/tenets` citation and consistency repairs" (outer-review 2026-12-04 Claude Fable 5.2: table rows 151, 154–156; fixes 3–6)
+- **Original score**: n/a (`scripts/curate.py` absent); targeted fix
+- **Changes** (OLD → NEW; `count_words` counts):
+  - (1) L73 (25 → 27, +2): "As a 2025 review notes, "After … the system still remains in a mixture of possible outcomes." → "As Tomaz, Mattos and Barbatti's 2025 review [linked to arxiv.org/abs/2502.19278v3] notes, "After … the system remains in a mixture of possible outcomes." The source is now named, the v3/published wording is quoted, and the link pins the version.
+  - (2) L71 (9 → 15, +6): "Stapp (2000) replying that the Zeno effect survives decoherence." → "…survives decoherence, a claim Georgiev's (2015) simulations dispute." This is neutral: it does not call Zeno refuted, and Stapp stays in the live set ([P-Q4](/positions/quantum-interface/#p-q4)).
+  - (3) L71 (12 → 30, +18): "…keeping them as live fallbacks." → "…keeping them as live fallbacks, though adopting Stapp's route, which acts on measurement choice and timing, would weaken [Tenet 3's](/tenets/#bidirectional-interaction) outcome-selection to context-setting." This adds the cost clause only and mirrors the L91 path (c) wording. Stapp is NOT removed from the fallbacks, and the Tenet 3 Definition (L91) is NOT amended; that choice belongs to the operator's NEEDS-HUMAN.
+  - (4) L97 (7 → 11, +4): "while hampering unconscious systems has no effect." → "while hampering the nonconscious system with consciously suppressed thoughts did not." For tense agreement, "specifically impairs" → "specifically impaired" (±0).
+  - (5a) L97 (7 → 5, −2): "Schleihauf, Sanford, Engelmann et al. (2025, *Science*," → "Schleihauf et al. (2025, *Science*,".
+  - (5b) L97 (16 → 27, +11): "tracking the predictions of a formal rational-belief-revision model after recency-bias and salience confounds were ruled out." → "as a formal rational-belief-revision model predicts; the authors' conclusion that chimpanzees "metacognitively evaluate conflicting pieces of evidence within a reflective process" exceeds the procedural ceiling the hypothesis sets." In the same sentence, "revising their beliefs" → "revising beliefs" (−1), which avoids ambiguity over whose "their". The reflective result is graded so that it no longer counts as support for the procedural-metacognition claim. "Graded rather than absolute" is kept. "Recency"/"salience" are not in the abstract.
+  - OFFSET L73 (28 → 0, −28): deleted "That is what Tenet 2 commits to; whether any specific candidate mechanism additionally requires pre-decoherence coherence is a downstream question about that proposal, not about the tenet itself." L77's closing two sentences carry the same mechanism-level point, and L71 carries the tenet/mechanism split.
+  - TRIM L73 (11 → 0, −11): deleted "Decoherence selects preferred bases without explaining why we observe *definite* outcomes." It restates the named quote directly before it. Git shows a 2026-01-15 cross-review origin and no fix history.
+- **Length**: analyze_length 6,787 → 6,787 (net 0; critical band; NET ≤ 0 required).
+- **Sources** (each grepped verbatim in the fetched text; none checked against a Map page):
+  - Tomaz, Mattos & Barbatti, arxiv.org/html/2502.19278v3: "After the basis is chosen and quantum superpositions are suppressed, the system remains in a mixture of possible outcomes. Decoherence does not tell how and why only one of these outcomes is measured." (joined, 1 hit). v2: the "still remains" form has 1 hit and the v3 form 0. The abs page gives Philosophical Magazine C (2025), DOI 10.1080/14786435.2025.2601922.
+  - Georgiev 2015, arXiv:1412.4741 abstract: "the quantum Zeno effect breaks down for timescales greater than the brain decoherence time" (1 hit). The abstract frames the paper as addressing "the physical plausibility of Stapp's claim". Crossref 10.1142/S0217979215500393: Danko Georgiev, Int J Mod Phys B 29(07):1550039, 2015.
+  - DeWall, Baumeister & Masicampo 2008, PubMed 18226923 (efetch XML): "while hampering the nonconscious system with consciously suppressed thoughts failed to impair reasoning (Experiment 1)" (1 hit). C&C 17(3):628–45.
+  - Schleihauf et al. 2025, Crossref 10.1126/science.adq5229: authors in order Schleihauf, Sanford, Thompson, Zhang, Rukundo, Call, Herrmann, Engelmann; Science 390(6772):521–526. OpenAlex abstract: "metacognitively evaluate conflicting pieces of evidence within a reflective process" (1 hit).
+- **Not done (budget)**: DeWall's "conscious, reflective processing system" is Lieberman et al.'s reflective system, an access construct; the optional access/phenomenal sentence was not added. Stapp (2000) is not yet marked as arXiv:quant-ph/0010029, a preprint (review fix 4 tail; not a task item).
+- **Dependents (reported, not edited)**: these restate Stapp's survives-decoherence reply with no Georgiev counter: [quantum-interface](/positions/quantum-interface/) L55 ([P-Q1](/positions/quantum-interface/#p-q1) Asserts; the file has 0 Georgiev hits, so [P-Q4](/positions/quantum-interface/#p-q4) also lacks it); [tenet-generated-voids](/voids/tenet-generated-voids/) L65; [amplification-void](/voids/amplification-void/) L43. These are hedged but name no counter: [libet-experiments](/concepts/libet-experiments/) L127 ("contested"); positions/quantum-interface L62 ("disputed"). These keep Stapp as a fallback without the Tenet 3 cost: [P-Q4](/positions/quantum-interface/#p-q4) L89–95; [psychophysical-laws](/concepts/psychophysical-laws/) L116; [spontaneous-collapse-theories](/concepts/spontaneous-collapse-theories/) L117; [penrose-gravity-induced-collapse-empirical-prospects](/topics/penrose-gravity-induced-collapse-empirical-prospects/) L94; [psychophysical-laws-bridging-mind-and-matter](/topics/psychophysical-laws-bridging-mind-and-matter/) L112. None asserts the opposite of the new L71, so all are omissions rather than contradictions. These are already consistent: coupling-modes L58/L93/L112/L132; comparing-quantum-consciousness-mechanisms L86/L161; apex/altered-states-as-interface-evidence L175.
+- **Siblings (item 4)**: [ai-consciousness-typology](/concepts/ai-consciousness-typology/) L125 and [conscious-vs-unconscious-processing](/concepts/conscious-vs-unconscious-processing/) L95 are owned by the open P3 DeWall/Lieberman task minted 2026-12-04; not edited.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-05 00:26 UTC - deep-review
 - **Status**: Success
