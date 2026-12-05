@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-10-23 18:04:01+00:00
+ai_modified: 2026-12-05 07:43:54+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-12 14:04:40+00:00
-lastmod: 2026-10-23 18:04:01+00:00
+lastmod: 2026-12-05 07:43:54+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -158,7 +158,7 @@ Whitehead's process philosophy explains why the witness *cannot* become an objec
 
 The witness concept connects to [haecceity](/concepts/haecceity/)—being *this* particular thing rather than another qualitatively identical thing. The sakshi is not "a" witness but *this* witness, your irreducible first-person perspective. Contemplative traditions report that witness consciousness reveals rather than obscures this particularity.
 
-This supports the [No Many Worlds](/tenets/#no-many-worlds) tenet. Many-worlds would have the witness branch into equally real continuations with every measurement, but the witness phenomenology is that of *unitary* awareness—the felt singularity counts against interpretations where "you" fragment endlessly.
+This fits the [No Many Worlds](/tenets/#no-many-worlds) tenet's indexical concern without counting against branching: many-worlds would have the witness branch into equally real continuations, but [predicts *unitary* awareness within each](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply).
 
 ## What Would Challenge This View?
 
@@ -176,11 +176,11 @@ The Map's position faces difficulty if: (1) contemplative traditions reported ra
 
 ### Dualism
 
-Witness consciousness provides first-person evidence for irreducibility. The witness cannot be reduced to what it witnesses—a structural feature, not a claim needing external verification. Physical descriptions capture objects; they cannot capture the subject that observes them. Neuroscience describes correlates (PCC deactivation), but the question "what witnesses the neural correlates?" has no physical answer.
+Witness consciousness supports irreducibility to content: the witness cannot be reduced to what it witnesses. The step to physical irreducibility is the Map's reading: physical descriptions capture objects, not the subject observing them, and "what witnesses the neural correlates?" has no physical answer. Attention-schema, illusionist and beautiful-loop self-models predict the same unobjectifiability, so the step is a coherence claim, not added support.
 
 ### Minimal Quantum Interaction
 
-The witness mode may represent consciousness at its most minimal interface—observing with little of the quantum-level influence that attention-as-selection involves. On the Zeno reading, reduced observation rate would be consciousness largely disengaging from the physical interface while remaining present. This capacity for both full and minimal intervention strengthens the framework's plausibility.
+The witness mode may represent consciousness at its most minimal interface—observing with little of the quantum-level influence that attention-as-selection involves. On the Zeno reading, reduced observation rate would be consciousness largely disengaging from the physical interface while remaining present.
 
 ### Bidirectional Interaction
 
@@ -188,11 +188,11 @@ Witness consciousness extends the tenet: the capacity for interaction includes t
 
 ### No Many Worlds
 
-The witness experiences itself as *singular*. Many-worlds would have this awareness branching continuously. The phenomenology of unitary presence, combined with [haecceity](/concepts/haecceity/)—being *this* witness, not "a" witness—supports rejecting interpretations where "you" fragment endlessly.
+The witness experiences itself as *singular*. Many-worlds would have this awareness branching continuously, each branch's witness equally singular, so the phenomenology cannot tell one world from many; [haecceity](/concepts/haecceity/)—being *this* witness, not "a" witness—carries the tenet's indexical concern.
 
 ### Occam's Razor Has Limits
 
-Eliminating witness consciousness in favor of "brain states modeling brain states" achieves parsimony by ignoring phenomenology. The persistence of the witness/witnessed distinction across radically different traditions suggests we're encountering something real, even if we cannot fully articulate it.
+Illusionist and attention-schema accounts, which explain the witness reports rather than ignoring them, look simpler; with knowledge of witnessing this incomplete, parsimony is unreliable for both sides. Cross-tradition persistence of the witness/witnessed distinction counts as one introspective observation ([P-M2](/positions/methodology-and-calibration/#p-m2)).
 
 ## Summary
 

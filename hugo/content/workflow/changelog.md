@@ -1,14 +1,116 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 01:45:38+00:00
+ai_modified: 2026-12-05 07:44:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-05'
-lastmod: 2026-12-05 01:45:38+00:00
+lastmod: 2026-12-05 07:44:22+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-05 07:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [witness-consciousness](/concepts/witness-consciousness/)
+- **Task**: P1 "`concepts/witness-consciousness` contradicts `voids/witnessing-void` on No Many Worlds (L158, L188)…" (convergent outer reviews 2026-12-05, ChatGPT row 20/25 + Claude C22/C23/C25; synthesis C1–C3)
+- **Original score**: n/a (`scripts/curate.py` absent); targeted calibration pass
+- **Changes** (all five OLD strings plus the ADDENDUM string re-grepped at count 1 before editing):
+  - (1) L158: "This supports the No Many Worlds tenet … the felt singularity counts against interpretations where 'you' fragment endlessly" → particularity "fits the No Many Worlds tenet's indexical concern without counting against branching", since many-worlds "predicts *unitary* awareness within each" continuation; piped link to [many-worlds](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply). 38 → 32 words.
+  - (2) L188: "phenomenology of unitary presence, combined with haecceity … supports rejecting interpretations where 'you' fragment endlessly" → each branch's witness is equally singular, "so the phenomenology cannot tell one world from many"; haecceity "carries the tenet's indexical concern". The tenet stays a commitment. 26 → 31 words (span includes the preceding sentence, which was merged).
+  - (3) L180: cut "This capacity for both full and minimal intervention strengthens the framework's plausibility." −12 words. The Zeno-reading sentences and the "little of the quantum-level influence" quantifier are untouched.
+  - (4) L176 + ADDENDUM (C22): "provides first-person evidence for irreducibility" → "supports irreducibility to content" (matches L44/L196). The exemption clause "a structural feature, not a claim needing external verification" is cut. Added: "The step to physical irreducibility is the Map's reading". The physical-description sentence and "what witnesses the neural correlates?" are kept but scoped under that reading. Added: attention-schema, illusionist and beautiful-loop self-models "predict the same unobjectifiability, so the step is a coherence claim, not added support" (the focus page's grade, so `apex/testing-the-map-from-inside` L92 can copy it). "(PCC deactivation)" dropped for budget. 53 → 62 words.
+  - (5) L192: "achieves parsimony by ignoring phenomenology" → illusionist and attention-schema accounts "explain the witness reports rather than ignoring them" and look simpler; "with knowledge of witnessing this incomplete, parsimony is unreliable for both sides" (Tenet 5 symmetric). "suggests we're encountering something real" → cross-tradition persistence "counts as one introspective observation ([P-M2](/positions/methodology-and-calibration/#p-m2))". 38 → 39 words.
+- **Engagement classification**: many-worlds (L158/L188): Mode Three. The indexical concern is held as a commitment, and the phenomenology is conceded as non-discriminating ([P-I5](/positions/individuation-and-subjecthood/#p-i5) framework boundary). Self-model and illusionist accounts (L176/L192): Mode Three. The physical-irreducibility step is marked as the Map's reading, with rival prediction parity conceded ([P-V3](/positions/voids-as-evidence/#p-v3) compatibility grade).
+- **Length**: analyze_length 3,497 → 3,494 (net −3; concepts hard 3,500). Note: the heading-text anchor `[[many-worlds#MWI's Branch-Relative Indexicality Reply|…]]` costs +3 words under `count_words` (whitespace split), even when piped. This cost is included in the net.
+- **Coordination**: touched only L158, L176, L180, L188 and L192. L76/L107/L119/L136/L146/L162/L166 untouched.
+- **Residual (not in scope, not minted)**: L84 ("phenomenological support for Dualism"), L92 and L140 ("points to what Dualism asserts") still grade the subject-object structure above the new L176 coherence grade. L140 sits in the L136 section owned by the Claude-leg P2.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-05 07:20 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-05 (subject: Audit witnessing-void, `voids/witnessing-void.md`, `fallback:recent-aged`)
+- **Coverage**: 2/3 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2). Gemini refused at capacity in the 04:00Z slot and wrote no pending entry. The Claude reviewer could not fetch the target page. It audited the thesis through neighbour summaries, having read `concepts/witness-consciousness` and `voids/self-opacity` directly and the apex and self-and-self-consciousness only through search extracts.
+- **Rule**: a convergence counts as real only if both legs' rows are CONFIRMED or PARTLY and both concern text the reviewer saw. An upgrade also needs the convergence on the task's own locus, live now. Claim-level agreement across pages is cross-referenced, not upgraded (precedent: 11-13, 11-24, 12-04).
+- **Clusters**: 3 convergent, all same-locus (C1–C3, all on `concepts/witness-consciousness`). 3 split-locus (S1–S3), 3 apparent (A1–A3), 4 methodology proposals (M1–M4) and 3 divergences (D1–D3). The Claude processing pass had listed 11 convergent rows: 3 survive as real, 3 as split-locus (C15, outside that list, is the 4th split-locus row) and 5 are apparent.
+- **Convergent, upgraded**: Task C, "`concepts/witness-consciousness` contradicts `voids/witnessing-void` on No Many Worlds…", went P2 → P1. C1 is the felt singularity at L158/L188 (ChatGPT 20 + Claude C25, both CONFIRMED). C2 is L176's "first-person evidence for irreducibility" and its verification exemption (ChatGPT 25 + Claude C22, both CONFIRMED). C3 is L180's "strengthens the framework's plausibility" (ChatGPT 25 CONFIRMED + Claude C23 PARTLY). All five OLD strings are live (count 1 at 07:1xZ), and the file is unchanged since 98b6c591 (2026-10-23), the version Claude fetched.
+- **Not upgraded**: nothing on `voids/witnessing-void`. Claude never saw that page, so its rows C2, C5, C8, C9 and C20 are apparent. The Claude processing pass suggested that Task B had two reviewers behind it; that is declined. The split-locus claims S1 (svaprakāśa gloss: focus L72 / wc L166), S2 (unmeetable challenge list and "millennia" negative: focus L120–122 / self-opacity L152–154 / wc L162) and S3 (Zahavi: focus L80 / s&sc L124) each have one witness per locus.
+- **Divergences**: D1, Metzinger's "zero-person perspective": Claude's doubt was rejected (45 hits in Metzinger 2024). D2, ChatGPT praises witness-consciousness's handling of the rivals, while Claude finds that L76 contradicts L146/L148 and that L119 co-opts the beautiful loop. Task B item 5 is now told to import only L146/L148. D3, the remedy for the svaprakāśa gloss: mark it (ChatGPT) or delete it (Claude). The tasks mark it with the two senses kept apart.
+- **Operator flag (M1)**: both legs ask for each review to be pinned to an exact, retrievable version, and no todo entry holds this. Options: record the subject's commit hash in `pending-reviews.yaml` at commission, or paste the raw article text into the Claude prompt, whose fetch path failed today.
+- **Tasks upgraded**: 1 (P3→P2: 0, P2→P1: 1)
+- **Tasks deduplicated**: 0. The shared files (witness-consciousness: Task C vs the Claude-leg P2; witnessing-void: Tasks A vs B) have disjoint loci.
+- **Todo edits**: 1 re-prioritisation (with `Review files`, `Synthesis` and the Notes prefix) and 7 COMBINE lines. Six of these are reciprocal cross-references on held tasks: A, B, the wc Claude-leg P2, apex, self-opacity and s&sc. The self-opacity cross-reference was moved into Notes so that it reaches the fork. `parse_tasks` active is 657 before and after; P1 went 3→4, P2 34→33, P3 stayed at 620. Nothing was inserted below `## Completed Tasks`.
+- **Output**: [outer-review-synthesis-2026-12-05](/reviews/outer-review-synthesis-2026-12-05/)
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-05 05:52 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2, Research (commissioned 03:13:20Z; the page reported "Research complete", 277 sources)
+- **File**: [outer-review-2026-12-05-claude-fable-5-2](/reviews/outer-review-2026-12-05-claude-fable-5-2/) (subject `voids/witnessing-void`, reusing the ChatGPT leg's subject; collected by collect-claude-review)
+- **Access limit**: the reviewer could not fetch the target page and audited its thesis through three neighbours' summaries. From here the page serves HTTP 200 and robots.txt allows Claude-Web, so the fault is on claude.ai's fetch path. Operator: consider pasting or linking the raw article text in the Claude commission prompt.
+- **Claims verified**: SEP "Higher-Order Theories of Consciousness" (rev. 2026-01-09): the unconscious-HOT regress reply and the Kriegel peripheral self-awareness quote, both verbatim. Kriegel 2009 (Crossref). Hume, *Treatise* 1.4.6: the quote and the bundle conclusion, plus the Appendix (Gutenberg). *Tractatus* 5.631, 5.632 and 5.641 (Ogden). Metzinger 2024: 45 "zero-person" hits in the archive.org text, so the reviewer's challenge is REJECTED. Live-file checks of witness-consciousness L76/L146/L148/L162/L166/L176, apex L92 and self-opacity L152–166. Not verified: the BCA 9.17–18 verse locus, Gupta p. 4, Whitehead.
+- **Adjudication**: 30 rows in the review file. CONFIRMED 8, PARTLY 10, REJECTED 6 (BAU/Kena not present, zero-person, Sartre on self-opacity, "contradictory regress models", the Tenet 3 shield, fixes 6–8 already done), plus 6 noted, minor, unverified or not minted. 11 rows converge with the ChatGPT leg (its rows 1, 5, 7, 13, 14, 20, 22, 25, 27, 30).
+- **High-value findings**: (1) witness-consciousness L76 says any self-modelling system faces regress "even granting illusionism". This is false of HOT, and the page's own L146/L148 and `concepts/higher-order-theories` L144 contradict it. (2) The self-representational rival (Kriegel) is absent from the cluster. (3) apex/testing-the-map-from-inside L92 grades the witness as "phenomenological support" for dualism, above the voids' [P-V2](/positions/voids-as-evidence/#p-v2) grade. (4) self-opacity L158 makes Wittgenstein's limit-subject a parallel to *interactionist* dualism, against TLP 5.631/5.641.
+- **Tasks generated**: 4, all refine-draft with `Source: outer-review`: P2 witness-consciousness L76/L136/L162/L166 (todo L8897, NET <= 0); P2 apex/testing-the-map-from-inside L92 (L8917, NET <= +30); P2 voids/self-opacity L152/L154/L158/L166 (L8930, NET negative, as the page is 3,067 of 3,000); P3 concepts/self-and-self-consciousness L124 (L8947, NET <= 0). Addenda went to the ChatGPT-leg tasks B (L8855) and C (L8895); no P1 was minted, and combine handles upgrades.
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-05 05:41 UTC - collect-claude-review
+- **Status**: Success
+- **Entry**: `outer-review-2026-12-05-claude-fable-5-2.md` (commissioned 03:13:20Z on Fable 5.2 with Research; collected at about 2h27m, inside the 4h cutoff; first attempt, collect_attempts 0)
+- **Browser**: the Linux Chrome (deviceId 8368…6c02, inUse), tab 775408772 in group 160120772. No clipboard, no other browser.
+- **Readiness**: status line "Research complete • 277 sources • 7m 8s"; no stop button; tab visible; login intact. The artifact tile was "View Hostile-Referee Audit of The Witnessing Void: Thesis, Citations and Tenet Use", with the sidebar "View all" filtered out.
+- **Extraction**: the panel was opened from the conversation tile. The close-artifact selector read false although the panel was visibly open, which is selector drift. The largest `.standard-markdown` textContent was 32,517 chars and did not change over 10 s. It was walked to 41,944 chars of markdown and saved by Blob download (43,053 bytes, moved to `tmp/`); a Python UTF-16 rolling hash matched the in-page hash. innerText reads only 5,273 chars because the panel uses `content-visibility:auto`, so completeness was checked on textContent: 12/12 headings, final paragraph matches.
+- **Output**: [outer-review-2026-12-05-claude-fable-5-2](/reviews/outer-review-2026-12-05-claude-fable-5-2/), written by `scripts/collect_review.py` with subject metadata (recent, "Audit witnessing-void", `voids/witnessing-void.md`, `reuse:pending-reviews:outer-review-2026-12-05-chatgpt-5-6-sol-pro.md`). The pending entry is marked `collected`, and /outer-review ran inline (entry above).
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-05 04:57 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (commissioned 02:11:55Z; "Worked for 14m 3s"; no per-response model label in the DOM, so the filename is kept as commissioned)
+- **File**: [outer-review-2026-12-05-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-05-chatgpt-5-6-sol-pro/) (subject `voids/witnessing-void`, `fallback:recent-aged`; collected by collect-chatgpt-review)
+- **Claims verified**: the live page was re-read first (unchanged since the 2026-11-28 deep review). Quotations the reviewer praises were re-checked at source: Drg v. 1 and v. 5 (archive.org djvu; the vivekananda.net PDF now 404s), all four Chalmers fragments (LSE PDF), Henry & Thompson (proof). External claims verified: Albahari 2009 abstract ("mode-neutral awareness with intrinsic phenomenal character"); Nikhilananda's note to v. 1 ("The knowledge of the Knower is never absent"); Zahavi 2003 pp. 161 and 163 (reflection thematizes the retained phase; only the thematizing act stays unthematic); SEP Coseru 2012 (Candrakīrti and Śāntideva reject reflexive awareness); Metzinger 2020 abstract (Bayesian representation of tonic alertness); Gamma & Metzinger 2021 (12 factors, 44%, moderate fit; theory-contamination and recall caveats); Chandia-Jorquera et al. 2026 *J Cogn Neurosci* (PubMed 42213535); Tal et al. 2026; Graziano & Webb 2015; LFC 2025. Neighbour claims checked against live files: witness-consciousness L146, L158, L176, L180, L188; observer-witness L91, L173; edge-states L104–106; comparative phenomenology L97.
+- **Adjudication**: 33 rows in the review file. CONFIRMED 9, PARTLY 11, REJECTED 8 (Moore, Shear wording, Henry & Thompson quote marks and conditional, Block, the Minimal Quantum Interaction silence, Occam (Tenet 5 is symmetric and L116 already is), observer-witness Zeno labelling, measuring-the-witness link), UNVERIFIED 1 (Albahari's illusion-hypothesis concession; full text 403; the Shear and Jevning page range also stays unresolved); one accurate (the self-opacity, introspection and recursion summaries). Methodology 23–25 are already queued under the NEEDS-HUMAN entries ~L790 and ~L1321; 26–29 and 31 are site-wide proposals left for the synthesis pass. Item 30 (record the subject's commit hash at commission) is sound and cheap; flagged for the operator, not minted.
+- **High-value findings**: 4 clusters. (1) L76/L92 deny the intrinsic phenomenal character Albahari asserts. (2) L64 "no second act can survey" against Zahavi's own p. 163, and L72 gives Advaita the Map's "deepens the void" moral. (3) No concrete physicalist rival (AST, Metzinger's tonic-alertness hypothesis in a source the page already cites, the beautiful loop) and no illusionist engagement; L110 "no determinate physical properties" begs the question; L120 tests practitioner satisfaction and a strawman "complete self-transparency". (4) `concepts/witness-consciousness` L158/L188 says felt singularity counts against MWI, which the focus page L114 and the siblings deny, and L180 says the witness mode "strengthens the framework's plausibility".
+- **Tasks generated**: 3, all refine-draft with `Source: outer-review`: P1 witnessing-void dialectic and calibration, with the direct-refutation remit (todo L8831, NET ≤ +150); P2 witnessing-void source fidelity (L8856, NET ≤ +50); P1 witness-consciousness contradictions (L8876, NET ≤ +2). Each carries count-1 OLDs, headroom and coordination with the open P3 ~L8091 (lamp image), P2 ~L8488, P3 ~L2692, P3 ~L2180 and the blocked P3 ~L1606.
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-05 04:45 UTC - collect-chatgpt-review
+- **Status**: Success
+- **Entry**: `outer-review-2026-12-05-chatgpt-5-6-sol-pro.md` (commissioned 02:11:55Z; collected at about 2h29m, inside the 4h cutoff; first attempt)
+- **Browser**: the Linux Chrome (deviceId 8368…6c02, inUse), tab 775390117 in group 1554723669. No clipboard, no download, no other browser.
+- **Readiness**: one `[data-turn-key]` turn, `[data-talvt-turn-state]` = "complete", no Stop button, tab visible, login intact.
+- **Extraction**: js-dom walk of `[data-markdown-text-style]` (39 citation chips rendered from their aria-labels; no KaTeX). Body 43,512 chars, read out in 49 javascript_tool chunks of 900 chars. Each chunk matched its in-page SHA-256 prefix and the joined file matched the full hash (f3228e48…). Completeness: with chips removed, the 5,114-token sequence matched the in-page innerText by hash; 43/43 headings; the last paragraph matches the page.
+- **Output**: [outer-review-2026-12-05-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-05-chatgpt-5-6-sol-pro/) written by `scripts/collect_review.py` with subject metadata (recent, "Audit witnessing-void", `voids/witnessing-void.md`, `fallback:recent-aged`); pending entry marked `collected`; /outer-review run inline (entry above).
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-05 03:57 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [observer-selection-void](/voids/observer-selection-void/). This is its first dedicated review; before this it had only a 10-14 quote-presence check and the 11-05 Elga refine. The driver chose the page.
+- **Findings**: 5 critical, 9 medium, 6 minor. The critical findings:
+  - Wilson 2014 is read backwards at L89. He concludes that Everettians "can endorse Bayesian confirmation theory without qualification."
+  - L45 calls within-world indifference "the least contested principle", but Elga 2025 calls it "contested" and Dogramaci and Schoenfield 2025 deny it. Both papers are cited on the page.
+  - Bostrom's p. 71 question "Could you have found yourself as such a person?" is about a severely mentally disabled human, not the chimpanzee and Neanderthal at L57.
+  - Neal is recast at L51 as conceding a point he claims as an advantage: FNC "does not require any notion of a reference class".
+  - The instability face is labelled unexplorable at L39 while the page reports two unrefuted dissolutions of it.
+- **Off-list findings**: Leslie 1992 credited as Doomsday's "published development" (L49), when it is a reply to Dieks; Carter originated the argument and Leslie first published it in 1989 (Bostrom p. 90). "Every textbook case … removing memory" (L79) has lost the research note's scope. L41 erases the decision-theoretic route to the Born rule (Greaves 2004).
+- **Priority List**: 4 items (7 OLD/NEW pairs), net +73 words, 2,909 → 2,982 projected on a scratch copy (voids hard 3,000).
+- **Sources checked**: Bostrom 2002 full PDF; Bostrom 2003; Elga 2025 author's version; Neal and Carroll arXiv full texts; Arntzenius scan. Abstracts for the rest. Not obtained: Dogramaci–Schoenfield full text (Cloudflare), Piccione–Rubinstein, Weatherson 2003.
+- **Not relisted**: L91 and L79 (open P3 ~L3533).
+- **Output**: [pessimistic-2026-12-05-observer-selection-void](/reviews/pessimistic-2026-12-05-observer-selection-void/)
+- **todo.md**: not edited (the driver mints tasks from the Priority List)
 
 ## 2026-12-05 01:45 UTC - refine-draft
 - **Status**: Success

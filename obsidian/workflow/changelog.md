@@ -1,8 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T07:20:01+00:00
+ai_modified: 2026-12-05T07:44:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-05 07:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/witness-consciousness]]
+- **Task**: P1 "`concepts/witness-consciousness` contradicts `voids/witnessing-void` on No Many Worlds (L158, L188)…" (convergent outer reviews 2026-12-05, ChatGPT row 20/25 + Claude C22/C23/C25; synthesis C1–C3)
+- **Original score**: n/a (`scripts/curate.py` absent); targeted calibration pass
+- **Changes** (all five OLD strings plus the ADDENDUM string re-grepped at count 1 before editing):
+  - (1) L158: "This supports the No Many Worlds tenet … the felt singularity counts against interpretations where 'you' fragment endlessly" → particularity "fits the No Many Worlds tenet's indexical concern without counting against branching", since many-worlds "predicts *unitary* awareness within each" continuation; piped link to [[many-worlds#MWI's Branch-Relative Indexicality Reply]]. 38 → 32 words.
+  - (2) L188: "phenomenology of unitary presence, combined with haecceity … supports rejecting interpretations where 'you' fragment endlessly" → each branch's witness is equally singular, "so the phenomenology cannot tell one world from many"; haecceity "carries the tenet's indexical concern". The tenet stays a commitment. 26 → 31 words (span includes the preceding sentence, which was merged).
+  - (3) L180: cut "This capacity for both full and minimal intervention strengthens the framework's plausibility." −12 words. The Zeno-reading sentences and the "little of the quantum-level influence" quantifier are untouched.
+  - (4) L176 + ADDENDUM (C22): "provides first-person evidence for irreducibility" → "supports irreducibility to content" (matches L44/L196). The exemption clause "a structural feature, not a claim needing external verification" is cut. Added: "The step to physical irreducibility is the Map's reading". The physical-description sentence and "what witnesses the neural correlates?" are kept but scoped under that reading. Added: attention-schema, illusionist and beautiful-loop self-models "predict the same unobjectifiability, so the step is a coherence claim, not added support" (the focus page's grade, so `apex/testing-the-map-from-inside` L92 can copy it). "(PCC deactivation)" dropped for budget. 53 → 62 words.
+  - (5) L192: "achieves parsimony by ignoring phenomenology" → illusionist and attention-schema accounts "explain the witness reports rather than ignoring them" and look simpler; "with knowledge of witnessing this incomplete, parsimony is unreliable for both sides" (Tenet 5 symmetric). "suggests we're encountering something real" → cross-tradition persistence "counts as one introspective observation (P-M2)". 38 → 39 words.
+- **Engagement classification**: many-worlds (L158/L188): Mode Three. The indexical concern is held as a commitment, and the phenomenology is conceded as non-discriminating (P-I5 framework boundary). Self-model and illusionist accounts (L176/L192): Mode Three. The physical-irreducibility step is marked as the Map's reading, with rival prediction parity conceded (P-V3 compatibility grade).
+- **Length**: analyze_length 3,497 → 3,494 (net −3; concepts hard 3,500). Note: the heading-text anchor `[[many-worlds#MWI's Branch-Relative Indexicality Reply|…]]` costs +3 words under `count_words` (whitespace split), even when piped. This cost is included in the net.
+- **Coordination**: touched only L158, L176, L180, L188 and L192. L76/L107/L119/L136/L146/L162/L166 untouched.
+- **Residual (not in scope, not minted)**: L84 ("phenomenological support for Dualism"), L92 and L140 ("points to what Dualism asserts") still grade the subject-object structure above the new L176 coherence grade. L140 sits in the L136 section owned by the Claude-leg P2.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-05 07:20 UTC - combine-outer-reviews
