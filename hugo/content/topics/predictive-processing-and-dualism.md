@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-11-24 15:16:27+00:00
+ai_modified: 2026-12-05 09:12:39+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 anchoring_audit_exempt: true
 author: null
@@ -20,7 +20,7 @@ concepts:
 - '[[parsimony-epistemology]]'
 - '[[disguised-property-dualism]]'
 created: 2026-02-15
-date: &id001 2026-11-18
+date: &id001 2026-12-05
 description: Predictive processing's formalism does not mandate physicalism; it supplies
   the kind of neural architecture interactionist dualism needs—and sharpens the hard
   problem.
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-30 09:17:13+00:00
-lastmod: 2026-11-24 15:16:27+00:00
+lastmod: 2026-12-05 09:12:39+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -88,7 +88,7 @@ Laukkonen, Friston and Chandaria (2025) offer three conditions which, they argue
 
 The Map's reply does not begin by invoking its tenets. The beautiful-loop theory specifies precisely the *structural* conditions under which a system would build a unified, self-locating model whose beliefs recurrently evidence its own existence. What it has not shown — and what its own resources do not deliver — is why a system meeting those conditions *feels like* anything rather than running that self-evidencing in the dark. Epistemic depth is recurrence: beliefs shared through the system until the model registers that it exists. On the functionalist reading that registering constitutes experience, and that step is the framework helping itself to exactly the bridge the hard problem asks it to build. A flight simulator can recurrently track its own running state; adding that closed loop does not make the simulator a pilot. The three conditions are conditions on *representational structure*, and the [explanatory-gap](/concepts/explanatory-gap/) asks why any representational structure, however self-involving, is accompanied by experience at all.
 
-The theory's most sophisticated move sharpens this objection rather than dissolving it. Its defenders, following Clark, Friston and Wilkinson, can argue that a system with epistemic depth will *represent* itself as having ineffable phenomenal states — the seeming-of-experience falls out of the self-model. But this is the meta-problem move raised one level: it predicts that a beautiful loop would report and model itself as conscious, exactly as a system lacking experience but possessing the recursive self-representation would. That the architecture generates the conviction of consciousness leaves untouched whether the conviction tracks anything. The account is strong where the Map agrees — the conditions plausibly are the neural signature of the interface — and unsupported where it claims more, at the step from recursive self-evidencing to felt experience.
+The theory's most sophisticated move sharpens this objection rather than dissolving it. Its defenders, following Clark, Friston and Wilkinson, can argue that a system with epistemic depth will *represent* itself as having ineffable phenomenal states — the seeming-of-experience falls out of the self-model. But this is the meta-problem move raised one level: it predicts that a beautiful loop would report and model itself as conscious, exactly as a system lacking experience but possessing the recursive self-representation would. That the architecture generates the conviction of consciousness leaves untouched whether the conviction tracks anything. The account is strong on architecture, which the Map, not the authors, reads as the interface's neural side (a reading no datum favours), but unsupported at the step from recursive self-evidencing to felt experience.
 
 The residue is a framework-boundary disagreement, and the Map marks it as such rather than dressing it as a refutation. Both sides can agree point for point on the architecture: a unified self-locating model, integrated, recursively deep, at the perception-policy interface. They part on what completes it. For the theory, the recursion is self-sufficient — the loop's closing constitutes the experience. For the Map, the same closed loop is the physical side of an interface whose felt side the recursion specifies but does not generate, and a non-physical contributor enters at the seam the theory declares already full. Neither side refutes the other from inside its own commitments; the beautiful-loop account remains [a live and serious rival](/positions/replies-to-rivals/#p-rr2), defeated neither by the tenets nor by decisive evidence, separated from the Map only by whether the recursive interface is complete in itself.
 

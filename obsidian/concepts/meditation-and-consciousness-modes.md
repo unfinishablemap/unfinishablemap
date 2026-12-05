@@ -2,9 +2,9 @@
 title: "Meditation and Consciousness Modes"
 description: "Active selection and passive witnessing as two consciousness modes. Neuroscience tracks an effortful/effortless axis rather than two separate brain signatures."
 created: 2026-01-18
-modified: 2026-01-21
+modified: 2026-12-05
 human_modified: null
-ai_modified: 2026-11-13T06:04:32+00:00
+ai_modified: 2026-12-05T09:12:39+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -140,7 +140,7 @@ Awareness persists in the witness; but awareness with little selection is *repor
 
 Two caveats bound the hypothesis. It is stated in Stapp's vocabulary, and the Map's [[positions/quantum-interface|positions register]] ranks the Stapp-Zeno family below [[post-decoherence-selection|post-decoherence selection]] on decoherence-timing grounds (P-Q4 against P-Q1); post-decoherence selection has no "observation rate" to lower, no analogue has been worked out, and if rapid probing already fails to outrun decoherence, reduced probing is not a distinct physical regime. And "observation" carries two senses, awareness and probing: in Stapp's model each Process 1 event is both, so awareness without probing is unavailable inside his framework and fewer events would mean sparser experience, the opposite of what meditators report. The hypothesis needs the two to come apart—a further Map commitment the Zeno model does not supply.
 
-Selection also has a physicalist claimant. The beautiful-loop theory of Laukkonen, Friston and Chandaria (2025) makes "Bayesian binding"—competitive selection of inferences into one coherent world model—what admits contents to consciousness, and models minimal phenomenal experience as maximal epistemic depth over a near-empty model. It accommodates both modes' reports, which are therefore consonant with the Map's reading, not probative against the rival. The Map's [[predictive-processing-and-dualism#The Beautiful-Loop Theory: The Strongest Contemporary Rival|reply]]: the loop plausibly marks the interface's neural signature, but the step from recursive self-evidencing to felt experience is assumed rather than shown.
+Selection also has a physicalist claimant. The beautiful-loop theory of Laukkonen, Friston and Chandaria (2025) makes "Bayesian binding"—competitive selection of inferences into one coherent world model—what admits contents to consciousness, and models minimal phenomenal experience as maximal epistemic depth over a near-empty model. It accommodates both modes' reports, which are therefore consonant with the Map's reading, not probative against the rival. The Map's [[predictive-processing-and-dualism#The Beautiful-Loop Theory: The Strongest Contemporary Rival|reply]] reads the loop as the interface's neural side, a reading the authors would reject and no datum favours, and finds the step from recursive self-evidencing to felt experience assumed rather than shown.
 
 ## The Illusionist Challenge
 

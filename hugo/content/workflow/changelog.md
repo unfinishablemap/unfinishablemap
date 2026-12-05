@@ -10,6 +10,21 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-05 09:13 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 three pages say the beautiful-loop theory's conditions "plausibly" mark the interface's neural signature (Claude 2026-12-04 outer review, §4 LFC row 2, Part 4 fix 13)
+- **File**: [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/) (secondary: [meditation-and-consciousness-modes](/concepts/meditation-and-consciousness-modes/), [witness-consciousness](/concepts/witness-consciousness/))
+- **Source check**: OpenAlex abstract, doi 10.1016/j.neubiorev.2025.106296, re-fetched 09:1xZ: opens "Can active inference model consciousness? We offer three conditions implying that it can". The authors offer the conditions as a model of consciousness, not of an interface. Wording kept within [P-RR2](/positions/replies-to-rivals/#p-rr2)'s Does-not-claim list: no sufficiency claim, no concession to dualism, no evidential support for the Map.
+- **OLD → NEW, predictive-processing-and-dualism L87**: "The account is strong where the Map agrees — the conditions plausibly are the neural signature of the interface — and unsupported where it claims more, at the step from recursive self-evidencing to felt experience." (35 words) → "The account is strong on architecture, which the Map, not the authors, reads as the interface's neural side (a reading no datum favours), but unsupported at the step from recursive self-evidencing to felt experience." (34 words). Length 4617 → 4616 (topics hard 4,000; NET −1).
+- **OLD → NEW, meditation-and-consciousness-modes L143**: "reply]]: the loop plausibly marks the interface's neural signature, but the step from recursive self-evidencing to felt experience is assumed rather than shown." (23) → "reply]] reads the loop as the interface's neural side, a reading the authors would reject and no datum favours, and finds the step from recursive self-evidencing to felt experience assumed rather than shown." (33). Length 3489 → 3499 (concepts hard 3,500; NET +10, below the gate).
+- **OLD → NEW, witness-consciousness L119**: "reply]] grants that the loop plausibly marks the interface's neural signature and denies only" (14) → "reply]] reads the loop, without discriminating evidence, as the interface's neural side and denies only" (15). Length 3494 → 3495 (NET +1). Matches L176's new grade ("the Map's reading", "a coherence claim, not added support").
+- **Grade**: interface-compatible and non-discriminating, the Map's reading only; each page keeps its boundary verdict (the step to felt experience assumed, not shown). The rival stays undefeated ([P-RR2](/positions/replies-to-rivals/#p-rr2)).
+- **Engagement with Laukkonen, Friston & Chandaria**: Mode Three; the interface reading is marked as the Map's at the framework boundary and no longer presented as plausible support.
+- **Coordination**: only the three named sentences touched; meditation-modes L126, the "refrains from influencing matter" passage, witness L107 and the open-P2 and today's-P1 witness lines untouched.
+- **Out of scope (not edited)**: `research/brain-stimulation-and-the-witness-mode-2026-10-03` L265 still paraphrases the old reply ("the loop marks the interface's neural signature"); research notes are not reader-facing articles.
+- **ai_system**: unchanged on all three (claude-opus-5-5 already present)
+- **Published**: yes
+
 ## 2026-12-05 08:52 UTC - deep-review
 - **Status**: Success
 - **File**: [causal-impression-void](/voids/causal-impression-void/)

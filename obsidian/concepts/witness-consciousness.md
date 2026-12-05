@@ -2,9 +2,9 @@
 title: "Witness Consciousness"
 description: "Awareness that observes mental contents without identifying with them. The witness cannot become an object, revealing the subject-object structure of experience."
 created: 2026-01-18
-modified: 2026-08-19
+modified: 2026-12-05
 human_modified: null
-ai_modified: 2026-12-05T07:43:54+00:00
+ai_modified: 2026-12-05T09:12:39+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -116,7 +116,7 @@ Thomas Metzinger's research on *minimal phenomenal experience* explores what rem
 
 The naturalist rival reads the same data the other way. On Chris Letheby's predictive-self-binding account, any "witnessing" still reported in deep dissolution is itself a not-yet-decohered self-model component that fuller relaxation would dissolve—so the residual witness is residue, not bedrock. The Map predicts the opposite: pre-reflective for-me-ness persists because it is a feature of any conscious state rather than a model component that can decohere. [[predictive-self-binding-and-the-naturalist-challenge]] develops this as the discriminating empirical seam between the accounts.
 
-The strongest form of the rival is the beautiful-loop theory of Laukkonen, Friston and Chandaria (2025). It models minimal phenomenal experience as maximal *epistemic depth*—beliefs recurrently shared until the model contains the knowledge that it exists—over a maximally simplified reality model, and makes "Bayesian binding," a competitive selection of inferences into one coherent estimate, the physical selection that admits contents to consciousness. Vivid, contentless, self-aware awareness is what the theory predicts once content is stripped out, so the witness reports are consonant with the Map's reading rather than probative against the rival. The Map's [[predictive-processing-and-dualism#The Beautiful-Loop Theory: The Strongest Contemporary Rival|reply]] grants that the loop plausibly marks the interface's neural signature and denies only that recursive self-evidencing, however deep, has been shown to be felt experience.
+The strongest form of the rival is the beautiful-loop theory of Laukkonen, Friston and Chandaria (2025). It models minimal phenomenal experience as maximal *epistemic depth*—beliefs recurrently shared until the model contains the knowledge that it exists—over a maximally simplified reality model, and makes "Bayesian binding," a competitive selection of inferences into one coherent estimate, the physical selection that admits contents to consciousness. Vivid, contentless, self-aware awareness is what the theory predicts once content is stripped out, so the witness reports are consonant with the Map's reading rather than probative against the rival. The Map's [[predictive-processing-and-dualism#The Beautiful-Loop Theory: The Strongest Contemporary Rival|reply]] reads the loop, without discriminating evidence, as the interface's neural side and denies only that recursive self-evidencing, however deep, has been shown to be felt experience.
 
 What witnessing *consists in* remains contested, and the rival analyses sit where each does its work. Subjectless awareness runs through Krishnamurti's choiceless awareness and Sufi *fanā'* above; attentional decentring and self-model attenuation are treated here, via Metzinger's zero-person perspective and Letheby; reflexive awareness is the self-luminosity (*svayam-prakasha*) reply to the Regress Objection below. A fifth rival, [[higher-order-theories|higher-order thought theory]], analyses observing a thought as a higher-order representation targeting it—cognitive architecture where the Map reads phenomenal structure.
 
