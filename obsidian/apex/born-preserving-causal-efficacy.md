@@ -1,9 +1,9 @@
 ---
 title: "The Born-Preserving Causal-Efficacy Problem"
 created: 2026-06-22
-modified: 2026-10-28
+modified: 2026-12-05
 human_modified: null
-ai_modified: 2026-11-24T15:32:17+00:00
+ai_modified: 2026-12-05T12:39:21+00:00
 draft: false
 topics:
   - "[[born-rule-and-the-consciousness-interface]]"
@@ -54,7 +54,7 @@ This piece states, as one whole problem, the challenge the Map's positions regis
 
 Start from the three positions. The Map's [[positions/quantum-interface]] register records them as P-Q2, P-Q3, and P-Q10.
 
-On **P-Q2** (high confidence), the default reading of Minimal Quantum Interaction has conscious selection act within a corridor whose outputs are, per trial, indistinguishable from unbiased Born statistics. The interaction biases *which* outcome becomes actual on a given measurement, but the aggregate distribution over many trials matches what standard quantum mechanics predicts. This is structural to the reading, not an empirical hope about neural tissue: the [[causal-consistency-constraint|causal-consistency constraint]] (Torres Alegre 2025, an arXiv preprint not yet peer-reviewed) argues no-signalling under purification forces the Born form, which the Map extends to any participant in measurement outcomes, so, if both hold, Born-preservation is inherited rather than bolted on.
+On **P-Q2** (high confidence), the default reading of Minimal Quantum Interaction has conscious selection act within a corridor whose outputs are, per trial, indistinguishable from unbiased Born statistics. The interaction biases *which* outcome becomes actual on a given measurement, but the aggregate distribution over many trials matches what standard quantum mechanics predicts. This is structural to the reading: the [[causal-consistency-constraint|causal-consistency constraint]] (Torres Alegre 2025, an arXiv preprint not yet peer-reviewed) argues no-signalling under purification forces the Born form, which the Map extends, by its own [[local-tomography-and-the-consciousness-physics-interface|unguaranteed inference]], to any participant in measurement outcomes, so, if both hold, Born-preservation is inherited rather than bolted on.
 
 On **P-Q3** (high confidence that the dilemma is genuine and unresolved), this is the strongest live challenge to the default mechanism — the [[positions/quantum-interface#^mechanism-debt|mechanism debt]] the register tracks. To be genuine *selection*, conscious influence must do something the unbiased Born distribution does not; to be *minimal and undetectable* — the corridor's defining property — it must not deviate from Born statistics. If the aggregate statistics are exactly preserved and the selected outcome is observer-indistinguishable from an unselected one, the position sits genuinely close to epiphenomenalism. The register names this a framework-boundary pressure rather than treating it as dissolved.
 

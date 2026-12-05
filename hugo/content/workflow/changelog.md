@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 12:11:47+00:00
+ai_modified: 2026-12-05 12:39:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-05'
-lastmod: 2026-12-05 12:11:47+00:00
+lastmod: 2026-12-05 12:39:21+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-05 12:39 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `apex/born-preserving-causal-efficacy` L57 denies Born preservation rests on anything empirical while its second premise is a Map-side extension (Claude 2026-12-04 outer review)
+- **OLD → NEW (L57a)**: "This is structural to the reading, not an empirical hope about neural tissue:" → "This is structural to the reading:"
+- **OLD → NEW (L57b)**: "which the Map extends to any participant in measurement outcomes, so, if both hold," → "which the Map extends, by its own [unguaranteed inference](/concepts/local-tomography-and-the-consciousness-physics-interface/), to any participant in measurement outcomes, so, if both hold,"
+- **Grounds (live, grepped)**: `concepts/causal-consistency-constraint` L55 calls the extension to any participant "a Map-side inference"; `concepts/local-tomography-and-the-consciousness-physics-interface` says "Nothing guarantees that (B + S) is locally tomographic". The conditional "so, if both hold" stays; the Torres Alegre preprint qualifier stays.
+- **Length**: 5111 → 5109 (apex hard 5,000; page remains over gate, edit net negative as required)
+- **Not done (per task)**: the reviewer's "Binding consequences" section and any [P-Q1](/positions/quantum-interface/#p-q1) register change (recorded under the confession-to-status NEEDS-HUMAN). ai_system already lists claude-opus-5-5 (unchanged). Applied inline by the driver.
 
 ## 2026-12-05 12:11 UTC - refine-draft
 - **Status**: Success
