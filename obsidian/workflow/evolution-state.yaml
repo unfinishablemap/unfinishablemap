@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-05T17:42:12.310865+00:00'
-session_count: 25634
+last_updated: '2026-12-05T18:08:56.842253+00:00'
+session_count: 25635
 cycle_position: 16294
 last_runs:
   add-highlight: '2026-12-05T08:13:04.272104+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-05T16:10:58.857986+00:00'
+  agentic-social: '2026-12-05T18:40:45.466766+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-12-04T19:43:26.132269+00:00'
   check-model-fallback: '2026-12-05T15:08:57.091701+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-05T16:53:08.802469+00:00'
   embed-videos: '2026-12-04T19:09:42.313580+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-05T11:39:08.837539+00:00'
+  harvest-research-subjects: '2026-12-05T18:08:56.842253+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-01T08:44:24.905679+00:00'
   optimistic-review: '2026-12-05T11:00:02.966078+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-05'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-05'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-05'
   outcome: success
   kind: queue
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-05'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/phenomenology-of-linguistic-failure/
@@ -313,6 +313,10 @@ agentic_social:
     - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/concepts/predictive-processing/
     date: '2026-12-05T16:10:39.556082+00:00'
+    topics:
+    - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/topics/probability-problem-in-many-worlds/
+    date: '2026-12-05T18:40:45.466745+00:00'
     topics:
     - hard-problem-of-consciousness
 queue_status:
