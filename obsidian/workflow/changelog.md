@@ -5,6 +5,17 @@ ai_modified: 2026-12-05T16:37:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-05 16:51 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/beloved-void]] (first deep review; driver-selected because the selector never reaches voids/)
+- **Word count**: 2844 → 2854 (+10); prose 2395 → 2419, apparatus 449 → 435
+- **Critical issues addressed**: 5. (1) Whiting's history "justifies" continuing love, but the page said "explains". (2) The bestowal views were overstated ("deny that love answers to prior value at all"): Singer's bestowal presupposes appraisal, and Frankfurt says "not necessarily". (3) Velleman's "One reason" had been promoted to his whole account; p. 372 gives a second reason, limited capacity. (4) Montaigne's "I know not what" is a "fated power that brought on this union", not a feature of the friend. This misreading came from the 11-14 review's own fix. (5) Two inline cites without References entries, Whiting (1991) and Badhwar (2003); years dropped to match the page's through-Helm convention.
+- **Medium issues addressed**: 7. Joel et al. cite supporting research only for the third reading (manuscript). "One blank seen twice" was reworded. Rupture cases now framed as necessity, not sufficiency (lead, L69, L89). Strohminger raters were family members, 74% of them spouses or partners (full text). A sour-grapes-void Further Reading gloss credited Elster material that page lacks; removed. "ontologically parsimonious". LAFS defined.
+- **Engagements**: the Everettian and the deflationist get Mode Three, honestly marked. Conroy-Beam & Buss are scoped by outcome measure, not refuted.
+- **11-14 pessimistic items**: P1–P4 had been applied (P1's new L59 text carried the Montaigne defect). Issue 5, the necessity counterargument, the third-reading counterargument, "parsimonious" and LAFS were live and are fixed here. Issue 6 (shared history) is deferred until Kraut/Kolodny are read. The haecceity "presupposing" flag was a false alarm (haecceity L181).
+- **Citations**: 15 web-verified at the publisher of record, Crossref plus raw full text or abstract for each, with quotes grep-counted. No metadata defects. Per-cite ledger in the review.
+- **Output**: [[reviews/deep-review-2026-12-05-beloved-void]]
+
 ## 2026-12-05 16:37 UTC - refine-draft
 - **Status**: Success
 - **Task**: P2 fold of the silent-engram point into `topics/terminal-lucidity-and-filter-transmission-theory` (research note `research/silent-engrams-and-memory-return-in-dementia-2026-12-04`, Fold Plan Edits 1–2; optional Edit 3 not part of this task)
