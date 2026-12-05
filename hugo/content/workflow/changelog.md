@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 17:41:24+00:00
+ai_modified: 2026-12-05 19:09:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-05'
-lastmod: 2026-12-05 17:41:24+00:00
+lastmod: 2026-12-05 19:09:12+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-05 19:09 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 tenet-check 2026-12-04 Priority item 3(a): `topics/self-reference-and-the-limits-of-physical-description` L138 read the measurement problem as evidence for conscious selection (flagged 09-14 and 10-21, never queued)
+- **OLD → NEW (L138)**: "The self-referential structure identified here supports bidirectional causation between consciousness and the physical. The Gödelian obstruction means the physical formalism cannot fully absorb the observer — but the observer demonstrably affects measurement outcomes (wavefunction collapse produces definite results)." → "The self-referential structure identified here leaves room for bidirectional causation without supporting it. The Gödelian obstruction means the physical formalism cannot fully absorb the observer, but a definite result does not show that an observer chose it: Frauchiger and Renner's agents need only use quantum theory, and once objective collapse secures definiteness the measurement problem is no evidence for conscious selection ([background commitments](/tenets/background-commitments/))."
+- **Grounds (live)**: `tenets/background-commitments` L42 "Once objective collapse already secures definiteness, the measurement problem itself cannot be evidence for conscious selection."; `tenets.md` L184. Frauchiger-Renner is already on the page (L68, L106, ref 7); no reference added.
+- **Length**: 3532 → 3557 (topics hard 4,000)
+- **Untouched**: L138's next sentence ("If consciousness sits at the epistemic horizon …"); L48, L92, L100 (open P3s); the Host B fold anchor. ai_system already lists claude-opus-5-5. Applied inline by the driver.
 
 ## 2026-12-05 17:41 UTC - refine-draft
 - **Status**: Success

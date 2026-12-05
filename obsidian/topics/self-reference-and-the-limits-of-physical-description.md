@@ -2,9 +2,9 @@
 title: "Self-Reference and the Limits of Physical Description"
 description: "Gödel's incompleteness and the quantum measurement problem share a common mathematical structure—Lawvere's fixed-point theorem—revealing principled limits on physical self-description that keep consciousness in play."
 created: 2026-03-17
-modified: 2026-12-04
+modified: 2026-12-05
 human_modified:
-ai_modified: 2026-12-04T02:43:09+00:00
+ai_modified: 2026-12-05T19:09:12+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -135,7 +135,7 @@ The Chalmers and Aaronson criticisms discussed above are valid against a specifi
 
 **[[tenets#^no-many-worlds|No Many Worlds]]:** The Frauchiger-Renner result offers three escape routes: abandon quantum theory's universality, abandon definite outcomes, or abandon inter-agent reasoning. Many-worlds takes the second route. The Map takes the first — quantum theory's formalism is incomplete at the measurement interface, which is where consciousness enters. Self-referential limits explain *why* the formalism is incomplete there: the observer cannot be fully absorbed into the system they observe.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]:** The self-referential structure identified here supports bidirectional causation between consciousness and the physical. The Gödelian obstruction means the physical formalism cannot fully absorb the observer — but the observer demonstrably affects measurement outcomes (wavefunction collapse produces definite results). If consciousness sits at the epistemic horizon where physical self-description breaks down, it may occupy precisely the position from which causal influence on quantum outcomes becomes structurally possible rather than ad hoc.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]:** The self-referential structure identified here leaves room for bidirectional causation without supporting it. The Gödelian obstruction means the physical formalism cannot fully absorb the observer, but a definite result does not show that an observer chose it: Frauchiger and Renner's agents need only use quantum theory, and once objective collapse secures definiteness the measurement problem is no evidence for conscious selection ([[tenets/background-commitments|background commitments]]). If consciousness sits at the epistemic horizon where physical self-description breaks down, it may occupy precisely the position from which causal influence on quantum outcomes becomes structurally possible rather than ad hoc.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]:** Tonetto's analysis of statistical closure with outcome-level openness identifies the precise structural gap where consciousness could act. The Born rule fixes ensemble statistics but leaves individual outcomes undetermined. Consciousness biasing outcomes within this gap is compatible with the formalism because the formalism itself does not determine what happens there. The Masanes et al. (2019) derivation of the Born rule as the *unique* consistent probability rule, [[mathematical-structure-of-the-consciousness-physics-interface#born-rule-uniqueness-a-contested-derivation|now under published challenge]], constrains the interaction further if it holds: consciousness must be "Born-rule preserving" at the ensemble level.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-04 02:43:09+00:00
+ai_modified: 2026-12-05 19:09:12+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -18,7 +18,7 @@ concepts:
 - '[[decoherence]]'
 - '[[interactionist-dualism]]'
 created: 2026-03-17
-date: &id001 2026-12-04
+date: &id001 2026-12-05
 description: Gödel's incompleteness and the quantum measurement problem share a common
   mathematical structure—Lawvere's fixed-point theorem—revealing principled limits
   on physical self-description that keep consciousness in play.
@@ -31,7 +31,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-06 16:12:00+00:00
-lastmod: 2026-12-04 02:43:09+00:00
+lastmod: 2026-12-05 19:09:12+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -139,7 +139,7 @@ The Chalmers and Aaronson criticisms discussed above are valid against a specifi
 
 **[No Many Worlds](/tenets/#no-many-worlds):** The Frauchiger-Renner result offers three escape routes: abandon quantum theory's universality, abandon definite outcomes, or abandon inter-agent reasoning. Many-worlds takes the second route. The Map takes the first — quantum theory's formalism is incomplete at the measurement interface, which is where consciousness enters. Self-referential limits explain *why* the formalism is incomplete there: the observer cannot be fully absorbed into the system they observe.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction):** The self-referential structure identified here supports bidirectional causation between consciousness and the physical. The Gödelian obstruction means the physical formalism cannot fully absorb the observer — but the observer demonstrably affects measurement outcomes (wavefunction collapse produces definite results). If consciousness sits at the epistemic horizon where physical self-description breaks down, it may occupy precisely the position from which causal influence on quantum outcomes becomes structurally possible rather than ad hoc.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction):** The self-referential structure identified here leaves room for bidirectional causation without supporting it. The Gödelian obstruction means the physical formalism cannot fully absorb the observer, but a definite result does not show that an observer chose it: Frauchiger and Renner's agents need only use quantum theory, and once objective collapse secures definiteness the measurement problem is no evidence for conscious selection ([background commitments](/tenets/background-commitments/)). If consciousness sits at the epistemic horizon where physical self-description breaks down, it may occupy precisely the position from which causal influence on quantum outcomes becomes structurally possible rather than ad hoc.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction):** Tonetto's analysis of statistical closure with outcome-level openness identifies the precise structural gap where consciousness could act. The Born rule fixes ensemble statistics but leaves individual outcomes undetermined. Consciousness biasing outcomes within this gap is compatible with the formalism because the formalism itself does not determine what happens there. The Masanes et al. (2019) derivation of the Born rule as the *unique* consistent probability rule, [now under published challenge](/topics/mathematical-structure-of-the-consciousness-physics-interface/#born-rule-uniqueness-a-contested-derivation), constrains the interaction further if it holds: consciousness must be "Born-rule preserving" at the ensemble level.
 
