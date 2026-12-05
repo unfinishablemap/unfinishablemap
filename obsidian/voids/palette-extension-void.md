@@ -4,7 +4,7 @@ description: "The sensory palette can be extended — gene therapy, laser-target
 created: 2026-09-04
 modified: 2026-11-18
 human_modified:
-ai_modified: 2026-11-18T18:40:24+00:00
+ai_modified: 2026-12-05T20:38:54.588044+00:00
 draft: false
 topics:
   - "[[sensorimotor-contingencies-and-the-interface]]"
@@ -33,11 +33,22 @@ ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-09-04
 last_curated:
 last_deep_review: 2026-09-05T23:23:12+00:00
+embedded_videos:
+  - id: H2OKV3itb3s
+    url: https://www.youtube-nocookie.com/embed/H2OKV3itb3s
+    embedded: 2026-12-05T20:38:54.588044+00:00
+    source: notebooklm/0219-01-palette-extension-void
 ---
 
 Extending a human sensory palette is proving easier than certifying that the extension is new. Gene therapy has added a cone dimension to adult primates that never had one; a worn belt has added a direction channel; cone-by-cone laser stimulation has produced a percept whose colorimetric coordinates lie outside the natural human gamut. The Unfinishable Map calls what survives all this the **palette extension void**: every route from an installed channel back to the claim that its content is phenomenally *novel* runs through discrimination or report, both rendered in the vocabulary of the palette the subject already had. Asked what the out-of-gamut colour looked like, the five subjects who saw it said "teal," "green," "blue-greenish," and "green, a little blue."
 
 Three qualifications belong beside that claim. The void is epistemic, not metaphysical: nothing here suggests a novel quality cannot be acquired — the record runs the other way — only that acquisition cannot be audited. Nor is it a claim that perception is conceptually mediated or that unreportable content is absent; the reverse — a percept may exceed anything its report carries, which is why report cannot audit it. And the deflationary reading, on which such a percept is an extreme value along an old dimension rather than a value on a new one, is not refuted below. It is unfalsifiable by available instruments, which is this void's substance rather than an objection to it.
+
+<details class="yt-embed" data-video-id="H2OKV3itb3s">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/H2OKV3itb3s">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Capacity Question Is Deflating
 
