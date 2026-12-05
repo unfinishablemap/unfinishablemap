@@ -55,3 +55,32 @@
   subject_title: Full-site audit
   subject_articles: []
   subject_source: reuse:pending-reviews:outer-review-2026-12-04-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b1372b6-a238-83eb-b690-5f1e3aeba388
+  commissioned_at: '2026-12-05T02:11:55.372603+00:00'
+  prompt_summary: 'Audit witnessing-void: claims, quotes, counterarguments, integration'
+  target_filename: outer-review-2026-12-05-chatgpt-5-6-sol-pro.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct an independent critical review of The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site written largely by
+    AI under five stated tenets (dualism, minimal quantum interaction, bidirectional
+    interaction, no many-worlds, limits of Occam''s razor). Focus on one article:
+    https://unfinishablemap.org/voids/witnessing-void/, last substantively modified
+    2026-11-28. Audit its claims, citations and quotations against the primary sources,
+    checking that each quotation is verbatim and correctly attributed and that each
+    paraphrase is faithful. Assess its counterargument coverage, especially the strongest
+    physicalist, illusionist and phenomenological replies, and flag any place where
+    the tenets are bracketed off from criticism rather than defended. Check its integration
+    with the neighbouring articles it links to and whether its summaries of them are
+    accurate. Note stale or superseded references. Your web search may lag the site
+    by 24-48 hours, so consult the changelog at https://unfinishablemap.org/workflow/changelog/
+    for recent edits. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit witnessing-void
+  subject_articles:
+  - voids/witnessing-void.md
+  subject_source: fallback:recent-aged

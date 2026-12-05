@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-05T01:10:56.031187+00:00'
-session_count: 25599
-cycle_position: 16276
+last_updated: '2026-12-05T01:47:06.495850+00:00'
+session_count: 25600
+cycle_position: 16277
 last_runs:
   add-highlight: '2026-12-04T08:12:36.962481+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-04T09:55:20.020681+00:00'
   pessimistic-review: '2026-12-04T01:29:03.572331+00:00'
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
-  refine-draft: '2026-12-05T00:45:59.503128+00:00'
+  refine-draft: '2026-12-05T01:47:06.495850+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-04T13:04:06.241838+00:00'
   research-voids: '2026-12-04T20:09:04.288803+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-04'
-  outcome: success
-  kind: agentic_social
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-04'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-05'
   outcome: success
   kind: agentic_social
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-05'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/metaproblem-of-consciousness-under-dualism/
