@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 12:39:21+00:00
+ai_modified: 2026-12-05 13:53:42+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-05'
-lastmod: 2026-12-05 12:39:21+00:00
+lastmod: 2026-12-05 13:53:42+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-05 13:53 UTC - deep-review
+- **Status**: Success
+- **File**: [chroma-void](/voids/chroma-void/)
+- **Word count**: 2,834 → 2,891 (+57; voids hard 3,000). Prose 2,435 → 2,483; Further Reading + References 414 → 424
+- **Critical issues addressed**: 5. (1) Levitin 1994's figure: 44% → 40% (17 of 43) at least once, verified at Levitin's own paper; Frieler et al.'s abstract misreports it. (2) Kim & Knösche's "seems to be" restored. (3) Wong et al. "untestable hypothesis" subject splice: the sentence concerns the field's performance-identified possessors and defends the trainees (L42, L78). (4) Hedger et al. "suggests" restored. (5) Hedger et al. "though not by 33 cents" removed as unsupported; the timbre condition restored.
+- **Medium issues addressed**: 5. Two-component model credited to Levitin (1994); inverted-spectrum → absent-qualia, with a framework-conditional Tenet-3 constraint on the in-principle verdict (epiphenomenalism guard; L108 aligned); description "Most listeners" → "Ordinary listeners … some"; Deutsch 1991 and 1994 glosses; five metadata fixes, including the self-citation pseudonym list (+ Fabcinq-deux)
+- **Enhancements made**: 1 (cross-link [philosophical-zombies](/concepts/philosophical-zombies/))
+- **Engagement**: physicalist reading: Mode Three; it is honestly marked unrefuted and is not dressed as refutation
+- **Sibling problems (not edited)**: `voids/palette-extension-void` L74 and `voids/voids.md` L326 carry the Wong splice; `voids.md` L326 also says "Levitin's 44%"; `categorical-perception-void` pipes "in tune" (interval tuning) to [chroma-void](/voids/chroma-void/)
+- **Research-note defects**: `research/voids-chroma-void-2026-11-10` L86/L120/L192 (44%), L91/L155/L186/L194 (splice), L192/L222 (hedge), L89/L147 (33 cents), L251 (inverted spectrum), L86/L307 (overclaim)
+- **Output**: [deep-review-2026-12-05-chroma-void](/reviews/deep-review-2026-12-05-chroma-void/)
 
 ## 2026-12-05 12:39 UTC - refine-draft
 - **Status**: Success
