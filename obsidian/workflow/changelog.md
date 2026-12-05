@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-04T23:48:43+00:00
+ai_modified: 2026-12-05T00:26:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-05 00:26 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/categorical-perception-void]] (first deep review; driver-selected, since the selector pool excludes voids/)
+- **Word count**: 3037 → 3031 (−6; analyze_length; voids hard 3000, gate >=). Split before: prose 2210 / embed 40 / Further Reading 48 / References 739. After: prose 2176 / embed 40 / Further Reading 46 / References 769.
+- **Critical issues addressed**: 6. (1) Liberman 1957 → 1961 for the "can hear no differences" claim; McMurray 2022 says 1957 "did not observe this", and a References entry is added (doi 10.1037/h0049038). (2) Bidelman et al. 2024 had no reference and was misread: "up to half" → "half or more" (abstract: "upwards of ~50% of the FFR"), scoped to the response type; reference added. (3) Lively 1994 "installs the distinction" → "improves identification of the contrast". (4) Dubova & Goldstone "find … unable" → "suggest … cannot separate such mechanisms". (5) Fugate 2013 dispute axis "perceptual-or-decisional" → "structural-or-conceptual". (6) Burns & Ward: "once practised to asymptote" restored.
+- **Medium issues addressed**: 9. McMurray scope widened; "Later work with Witzel" → "ERP work"; Feldman source/Map split; "perhaps from the brainstem up"; resolution-void misdescription removed from body and Further Reading; phenomenal-sorites gloss corrected (the page never covered Raffman); expertise-void gloss; Burnston "intentions" → "beliefs"; two over-cap self-citations with stale pseudonyms dropped.
+- **Enhancements made**: Siegel & Siegel 1977 figures publisher-verified for the first time (Springer PDF); Siegel issue 21(5) added; apex link moved into the operation-void sentence (no net link change).
+- **Sources**: Crossref (all 30), PubMed abstracts, OpenAlex, PMC (Pérez-Gay full text), PsyArXiv McMurray preprint, utwente (Schouten), Springer PDF (Siegel), arXiv (Cacioli), IBD 2002 reprint (Werker & Tees). Per-cite ledger in the review file.
+- **Research note defects (not edited)**: Fugate axis; Liberman 1957 only in its Citations; unsourced training-phenomenology claim.
+- **Sibling defects (not edited)**: three-kinds-of-void L97; source-attribution-void L113; voids.md L121 and L313; resolution-void L78 Schouten gloss.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [[reviews/deep-review-2026-12-05-categorical-perception-void]]
 
 ## 2026-12-04 23:48 UTC - refine-draft
 - **Status**: Success
