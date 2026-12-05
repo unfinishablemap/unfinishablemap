@@ -60,9 +60,9 @@
   commissioned_at: '2026-12-05T02:11:55.372603+00:00'
   prompt_summary: 'Audit witnessing-void: claims, quotes, counterarguments, integration'
   target_filename: outer-review-2026-12-05-chatgpt-5-6-sol-pro.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-05T04:44:58.765708+00:00'
   failure_reason: null
   prompt_text: 'Please conduct an independent critical review of The Unfinishable
     Map (https://unfinishablemap.org), a philosophy-of-mind site written largely by

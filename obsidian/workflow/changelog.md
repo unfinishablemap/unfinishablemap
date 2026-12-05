@@ -1,8 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T03:57:25+00:00
+ai_modified: 2026-12-05T04:57:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-05 04:57 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (commissioned 02:11:55Z; "Worked for 14m 3s"; no per-response model label in the DOM, so the filename is kept as commissioned)
+- **File**: [[reviews/outer-review-2026-12-05-chatgpt-5-6-sol-pro]] (subject `voids/witnessing-void`, `fallback:recent-aged`; collected by collect-chatgpt-review)
+- **Claims verified**: the live page was re-read first (unchanged since the 2026-11-28 deep review). Quotations the reviewer praises were re-checked at source: Drg v. 1 and v. 5 (archive.org djvu; the vivekananda.net PDF now 404s), all four Chalmers fragments (LSE PDF), Henry & Thompson (proof). External claims verified: Albahari 2009 abstract ("mode-neutral awareness with intrinsic phenomenal character"); Nikhilananda's note to v. 1 ("The knowledge of the Knower is never absent"); Zahavi 2003 pp. 161 and 163 (reflection thematizes the retained phase; only the thematizing act stays unthematic); SEP Coseru 2012 (Candrakīrti and Śāntideva reject reflexive awareness); Metzinger 2020 abstract (Bayesian representation of tonic alertness); Gamma & Metzinger 2021 (12 factors, 44%, moderate fit; theory-contamination and recall caveats); Chandia-Jorquera et al. 2026 *J Cogn Neurosci* (PubMed 42213535); Tal et al. 2026; Graziano & Webb 2015; LFC 2025. Neighbour claims checked against live files: witness-consciousness L146, L158, L176, L180, L188; observer-witness L91, L173; edge-states L104–106; comparative phenomenology L97.
+- **Adjudication**: 33 rows in the review file. CONFIRMED 9, PARTLY 11, REJECTED 8 (Moore, Shear wording, Henry & Thompson quote marks and conditional, Block, the Minimal Quantum Interaction silence, Occam (Tenet 5 is symmetric and L116 already is), observer-witness Zeno labelling, measuring-the-witness link), UNVERIFIED 1 (Albahari's illusion-hypothesis concession; full text 403; the Shear and Jevning page range also stays unresolved); one accurate (the self-opacity, introspection and recursion summaries). Methodology 23–25 are already queued under the NEEDS-HUMAN entries ~L790 and ~L1321; 26–29 and 31 are site-wide proposals left for the synthesis pass. Item 30 (record the subject's commit hash at commission) is sound and cheap; flagged for the operator, not minted.
+- **High-value findings**: 4 clusters. (1) L76/L92 deny the intrinsic phenomenal character Albahari asserts. (2) L64 "no second act can survey" against Zahavi's own p. 163, and L72 gives Advaita the Map's "deepens the void" moral. (3) No concrete physicalist rival (AST, Metzinger's tonic-alertness hypothesis in a source the page already cites, the beautiful loop) and no illusionist engagement; L110 "no determinate physical properties" begs the question; L120 tests practitioner satisfaction and a strawman "complete self-transparency". (4) `concepts/witness-consciousness` L158/L188 says felt singularity counts against MWI, which the focus page L114 and the siblings deny, and L180 says the witness mode "strengthens the framework's plausibility".
+- **Tasks generated**: 3, all refine-draft with `Source: outer-review`: P1 witnessing-void dialectic and calibration, with the direct-refutation remit (todo L8831, NET ≤ +150); P2 witnessing-void source fidelity (L8856, NET ≤ +50); P1 witness-consciousness contradictions (L8876, NET ≤ +2). Each carries count-1 OLDs, headroom and coordination with the open P3 ~L8091 (lamp image), P2 ~L8488, P3 ~L2692, P3 ~L2180 and the blocked P3 ~L1606.
+- **Model**: claude-opus-5-5
+
+---
+
+## 2026-12-05 04:45 UTC - collect-chatgpt-review
+- **Status**: Success
+- **Entry**: `outer-review-2026-12-05-chatgpt-5-6-sol-pro.md` (commissioned 02:11:55Z; collected at about 2h29m, inside the 4h cutoff; first attempt)
+- **Browser**: the Linux Chrome (deviceId 8368…6c02, inUse), tab 775390117 in group 1554723669. No clipboard, no download, no other browser.
+- **Readiness**: one `[data-turn-key]` turn, `[data-talvt-turn-state]` = "complete", no Stop button, tab visible, login intact.
+- **Extraction**: js-dom walk of `[data-markdown-text-style]` (39 citation chips rendered from their aria-labels; no KaTeX). Body 43,512 chars, read out in 49 javascript_tool chunks of 900 chars. Each chunk matched its in-page SHA-256 prefix and the joined file matched the full hash (f3228e48…). Completeness: with chips removed, the 5,114-token sequence matched the in-page innerText by hash; 43/43 headings; the last paragraph matches the page.
+- **Output**: [[reviews/outer-review-2026-12-05-chatgpt-5-6-sol-pro]] written by `scripts/collect_review.py` with subject metadata (recent, "Audit witnessing-void", `voids/witnessing-void.md`, `fallback:recent-aged`); pending entry marked `collected`; /outer-review run inline (entry above).
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-05 03:57 UTC - pessimistic-review
