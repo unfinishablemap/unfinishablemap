@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-19
-ai_modified: 2026-11-19 02:54:17+00:00
+ai_modified: 2026-12-05 12:11:21+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5
 author: null
 coalesced_from:
@@ -28,7 +28,7 @@ concepts:
 - '[[phenomenology-of-choice-and-volition]]'
 - '[[working-memory]]'
 created: 2026-01-19
-date: &id001 2026-11-19
+date: &id001 2026-12-05
 description: 'From nematodes to slime molds: where does consciousness begin? The distribution
   puzzle may have no principled answer if mind interfaces with matter rather than
   emerging from it.'
@@ -41,7 +41,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 13:33:01+00:00
-lastmod: 2026-11-19 02:54:17+00:00
+lastmod: 2026-12-05 12:11:21+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -71,7 +71,7 @@ Organisms with radically different architectures display behaviours that resist 
 
 In April 2024, the New York Declaration on Animal Consciousness was launched and has since been signed by hundreds of scientists and philosophers (over 600 by September 2026, up from roughly 40 at launch), significantly expanding the 2012 Cambridge Declaration. Where Cambridge affirmed consciousness in mammals, birds, and cephalopods, New York extends to "a realistic possibility of conscious experience" in all vertebrates and many invertebrates, including insects, crustaceans, and other arthropods. Signatories include David Chalmers, Christof Koch, Peter Godfrey-Smith, Lars Chittka, and Anil Seth.
 
-The declaration's precautionary stance is notable: "When there is a realistic possibility of conscious experience in an animal, it is irresponsible to ignore that possibility in decisions affecting that animal." The Map endorses this epistemic humility—consistent with the [Occam's Razor Has Limits](/tenets/#occams-limits) tenet.
+The declaration's precautionary stance is notable: "When there is a realistic possibility of conscious experience in an animal, it is irresponsible to ignore that possibility in decisions affecting that animal." The Map agrees; under the [Occam's Razor Has Limits](/tenets/#occams-limits) tenet, parsimony alone cannot dismiss that possibility.
 
 ## Evidential Register: Tenet vs. Evidence
 
@@ -130,7 +130,7 @@ The defensible reading of *Physarum* is that it exhibits sophisticated informati
 
 ## The Baseline Cognition Framework
 
-The [baseline-cognition](/concepts/baseline-cognition/) concept—what cognition achieves without substantial conscious contribution—helps interpret simple organism behaviour. Great apes demonstrate sophisticated cognitive capacities that appear to operate without the metarepresentational consciousness that distinguishes human cognition: tool use, social reasoning, procedural metacognition, cultural traditions—all within what Tomasello calls the "zone of latent solutions."
+The [baseline-cognition](/concepts/baseline-cognition/) concept—what cognition achieves without substantial conscious contribution—helps interpret simple organism behaviour. Great apes show real but bounded capacities—tool use, social reasoning, inference and metacognition, cultural traditions—all within what Tomasello calls the "zone of latent solutions"; the human difference is graded rather than absolute.
 
 Applied to simple organisms:
 

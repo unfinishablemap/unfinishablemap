@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T10:11:10+00:00
+ai_modified: 2026-12-05T12:11:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-05 12:11 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `topics/consciousness-in-simple-organisms` L129 says great apes' capacities "appear to operate without the metarepresentational consciousness that distinguishes human cognition" (stale against tenets L97) and L70 cites Tenet 5 for the New York Declaration's moral-risk rule
+- **File**: [[topics/consciousness-in-simple-organisms]]
+- **Review file**: reviews/outer-review-2026-12-04-claude-fable-5-2.md (§ Tenet 5 leakage, § Stale cross-article contradiction on great apes, Part 4 fix 17)
+- **Original score**: n/a (`scripts/curate.py` absent)
+- **OLD → NEW, L129 (great apes)**: "Great apes demonstrate sophisticated cognitive capacities that appear to operate without the metarepresentational consciousness that distinguishes human cognition: tool use, social reasoning, procedural metacognition, cultural traditions—all within what Tomasello calls the "zone of latent solutions."" (35) → "Great apes show real but bounded capacities—tool use, social reasoning, inference and metacognition, cultural traditions—all within what Tomasello calls the "zone of latent solutions"; the human difference is graded rather than absolute." (32). This mirrors the grade in `tenets.md` L97 ("graded rather than absolute"; "real but bounded inferential, metacognitive, and social-learning capacities") and goes no further. "procedural metacognition" became "inference and metacognition" under the "real but bounded" frame because tenets L97 says Schleihauf et al.'s conclusion "exceeds the procedural ceiling". The list and the Tomasello clause are kept.
+- **Schleihauf et al. 2025**: not cited on this page. A reference entry (~14 words) plus an in-text cite would cost ~18 words and could not be funded within NET ≤ 0. The quote "metacognitively evaluate conflicting pieces of evidence within a reflective process" was re-verified (count 1) in the OpenAlex abstract (https://api.openalex.org/works/https://doi.org/10.1126/science.adq5229). The review's own Schleihauf phrase ("based on metacognitive awareness of the relation between evidence and hypothesis") came from a Substack and is NOT in the abstract (count 0). It was not used.
+- **OLD → NEW, L70 (Tenet 5)**: "The Map endorses this epistemic humility—consistent with the [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet." (13) → "The Map agrees; under the [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet, parsimony alone cannot dismiss that possibility." (16). The link now attaches only to what Tenet 5 constrains, the parsimony-based dismissal of animal consciousness. It no longer supplies the precaution. Nothing in the sentence denies the tenet's symmetry (tenets: "parsimony cannot decide for or against a framework").
+- **Length**: analyze_length 4,294 → 4,294 (NET 0; topics hard 4,000, already over)
+- **Not touched (per coordination)**: the New York Declaration signatory figures (open P3) and the L255 UAL sentence (open P3).
+- **Follow-up (reported, not edited)**: (a) L261, Relation to Site Perspective, still reads "**Occam's Razor Has Limits**: The New York Declaration embodies this tenet. Requiring certainty before moral consideration ... would be simpler than the precautionary approach adopted." This is the same leakage as old L70: it maps a moral-risk rule onto the parsimony tenet. (b) "what Tomasello calls the 'zone of latent solutions'": the ZLS hypothesis originates with Tennie, Call & Tomasello (2009, *Phil. Trans. R. Soc. B* 364:2405–2415, doi 10.1098/rstb.2009.0052; "latent solutions" is in its OpenAlex abstract), and Tomasello has no entry in this page's References.
+- **ai_system**: `claude-opus-4-7+claude-opus-5-5` unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-05 10:58 UTC - optimistic-review
 - **Status**: Success

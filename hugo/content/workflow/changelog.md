@@ -1,14 +1,39 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 10:11:10+00:00
+ai_modified: 2026-12-05 12:11:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-05'
-lastmod: 2026-12-05 10:11:10+00:00
+lastmod: 2026-12-05 12:11:47+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-05 12:11 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `topics/consciousness-in-simple-organisms` L129 says great apes' capacities "appear to operate without the metarepresentational consciousness that distinguishes human cognition" (stale against tenets L97) and L70 cites Tenet 5 for the New York Declaration's moral-risk rule
+- **File**: [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/)
+- **Review file**: reviews/outer-review-2026-12-04-claude-fable-5-2.md (§ Tenet 5 leakage, § Stale cross-article contradiction on great apes, Part 4 fix 17)
+- **Original score**: n/a (`scripts/curate.py` absent)
+- **OLD → NEW, L129 (great apes)**: "Great apes demonstrate sophisticated cognitive capacities that appear to operate without the metarepresentational consciousness that distinguishes human cognition: tool use, social reasoning, procedural metacognition, cultural traditions—all within what Tomasello calls the "zone of latent solutions."" (35) → "Great apes show real but bounded capacities—tool use, social reasoning, inference and metacognition, cultural traditions—all within what Tomasello calls the "zone of latent solutions"; the human difference is graded rather than absolute." (32). This mirrors the grade in `tenets.md` L97 ("graded rather than absolute"; "real but bounded inferential, metacognitive, and social-learning capacities") and goes no further. "procedural metacognition" became "inference and metacognition" under the "real but bounded" frame because tenets L97 says Schleihauf et al.'s conclusion "exceeds the procedural ceiling". The list and the Tomasello clause are kept.
+- **Schleihauf et al. 2025**: not cited on this page. A reference entry (~14 words) plus an in-text cite would cost ~18 words and could not be funded within NET ≤ 0. The quote "metacognitively evaluate conflicting pieces of evidence within a reflective process" was re-verified (count 1) in the OpenAlex abstract (https://api.openalex.org/works/https://doi.org/10.1126/science.adq5229). The review's own Schleihauf phrase ("based on metacognitive awareness of the relation between evidence and hypothesis") came from a Substack and is NOT in the abstract (count 0). It was not used.
+- **OLD → NEW, L70 (Tenet 5)**: "The Map endorses this epistemic humility—consistent with the [Occam's Razor Has Limits](/tenets/#occams-limits) tenet." (13) → "The Map agrees; under the [Occam's Razor Has Limits](/tenets/#occams-limits) tenet, parsimony alone cannot dismiss that possibility." (16). The link now attaches only to what Tenet 5 constrains, the parsimony-based dismissal of animal consciousness. It no longer supplies the precaution. Nothing in the sentence denies the tenet's symmetry (tenets: "parsimony cannot decide for or against a framework").
+- **Length**: analyze_length 4,294 → 4,294 (NET 0; topics hard 4,000, already over)
+- **Not touched (per coordination)**: the New York Declaration signatory figures (open P3) and the L255 UAL sentence (open P3).
+- **Follow-up (reported, not edited)**: (a) L261, Relation to Site Perspective, still reads "**Occam's Razor Has Limits**: The New York Declaration embodies this tenet. Requiring certainty before moral consideration ... would be simpler than the precautionary approach adopted." This is the same leakage as old L70: it maps a moral-risk rule onto the parsimony tenet. (b) "what Tomasello calls the 'zone of latent solutions'": the ZLS hypothesis originates with Tennie, Call & Tomasello (2009, *Phil. Trans. R. Soc. B* 364:2405–2415, doi 10.1098/rstb.2009.0052; "latent solutions" is in its OpenAlex abstract), and Tomasello has no entry in this page's References.
+- **ai_system**: `claude-opus-4-7+claude-opus-5-5` unchanged (claude-opus-5-5 already present)
+- **Published**: yes
+
+## 2026-12-05 10:58 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: the language wing (driver brief), read in full at HEAD `38b4e992f7`: [minds-without-words](/apex/minds-without-words/), [conceptual-role-semantics](/concepts/conceptual-role-semantics/), [language-and-consciousness](/concepts/language-and-consciousness/), [teleosemantics](/concepts/teleosemantics/), [consciousness-and-language-interface](/topics/consciousness-and-language-interface/), [inner-speech-and-anendophasia](/topics/inner-speech-and-anendophasia/), [language-recursion-and-consciousness](/topics/language-recursion-and-consciousness/), [phenomenology-of-linguistic-failure](/topics/phenomenology-of-linguistic-failure/), [philosophy-of-language-under-dualism](/topics/philosophy-of-language-under-dualism/), [whether-language-model-words-refer](/topics/whether-language-model-words-refer/), [chain-of-thought-as-verbal-protocol](/topics/chain-of-thought-as-verbal-protocol/), [language-thought-boundary](/voids/language-thought-boundary/). Adjacency read: [tool-that-cannot-say-its-user](/apex/tool-that-cannot-say-its-user/). Lengths re-measured with `analyze_length` and matching the brief.
+- **Findings**: two fixes from the 2026-09-02 pessimistic review reached the apex but never its source pages. `phenomenology-of-linguistic-failure` L115 still says felt effort "implies causal participation" ("could not try", now its only live occurrence), against `tenets.md`'s "not a directly introspectible datum". `consciousness-and-language-interface` L70 still calls Wernicke's aphasia a zombie parallel "in a clinically observable form". Two verified literatures are missing from the wing: Varley/Fedorenko aphasia evidence against inner-speech's relocation reply, and Langland-Hassan et al. 2017, the first direct test of inner-speech's own falsifier #4, which points mildly against the Map. Four reciprocal links are absent (minds-without-words → tool apex, language-and-consciousness → conceptual-role-semantics, teleosemantics → whether-LLM-words-refer, philosophy-of-language-under-dualism → whether-LLM-words-refer). Off-list: PLUD L51 for a driver addendum to the open P3 at todo ~L2014.
+- **Priority List**: 4 items (PLF +289; ISA +299; CLI NET −1; four-file link pass +89). Every OLD string has count 1 and every delta was measured on scratch copies.
+- **Uncovered Subjects**: (1) language deprivation and late first-language acquisition (every specific term 0 live, 0 research); (2) first- versus second-language emotional force (0 live). Controls: anendophasia 10/6, aphasia 12/5. LOTH was excluded as researched.
+- **Verification**: Crossref for every named work. PubMed abstracts for Brown 1991, Moulin 2021, Varley & Siegal 2000, Varley et al. 2005, Fedorenko & Varley 2016, Langland-Hassan 2015 and 2017, Pyers & Senghas 2009, and StatPearls on Wernicke aphasia. Raw full text was grepped for Moulin et al. (author PDF) and Başoğlu 2026 (open-access PDF). Open Library for Schaller 1991 and Goldin-Meadow 2003.
+- **Output**: [optimistic-2026-12-05-language-wing](/reviews/optimistic-2026-12-05-language-wing/)
+- **Content files edited**: none. `todo.md` not edited (the driver mints). Not committed.
 
 ## 2026-12-05 10:11 UTC - refine-draft
 - **Status**: Success

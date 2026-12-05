@@ -2,9 +2,9 @@
 title: "Consciousness in Simple Organisms"
 description: "From nematodes to slime molds: where does consciousness begin? The distribution puzzle may have no principled answer if mind interfaces with matter rather than emerging from it."
 created: 2026-01-19
-modified: 2026-11-19
+modified: 2026-12-05
 human_modified: null
-ai_modified: 2026-11-19T02:54:17+00:00
+ai_modified: 2026-12-05T12:11:21+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -67,7 +67,7 @@ Organisms with radically different architectures display behaviours that resist 
 
 In April 2024, the New York Declaration on Animal Consciousness was launched and has since been signed by hundreds of scientists and philosophers (over 600 by September 2026, up from roughly 40 at launch), significantly expanding the 2012 Cambridge Declaration. Where Cambridge affirmed consciousness in mammals, birds, and cephalopods, New York extends to "a realistic possibility of conscious experience" in all vertebrates and many invertebrates, including insects, crustaceans, and other arthropods. Signatories include David Chalmers, Christof Koch, Peter Godfrey-Smith, Lars Chittka, and Anil Seth.
 
-The declaration's precautionary stance is notable: "When there is a realistic possibility of conscious experience in an animal, it is irresponsible to ignore that possibility in decisions affecting that animal." The Map endorses this epistemic humility—consistent with the [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet.
+The declaration's precautionary stance is notable: "When there is a realistic possibility of conscious experience in an animal, it is irresponsible to ignore that possibility in decisions affecting that animal." The Map agrees; under the [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet, parsimony alone cannot dismiss that possibility.
 
 ## Evidential Register: Tenet vs. Evidence
 
@@ -126,7 +126,7 @@ The defensible reading of *Physarum* is that it exhibits sophisticated informati
 
 ## The Baseline Cognition Framework
 
-The [[baseline-cognition]] concept—what cognition achieves without substantial conscious contribution—helps interpret simple organism behaviour. Great apes demonstrate sophisticated cognitive capacities that appear to operate without the metarepresentational consciousness that distinguishes human cognition: tool use, social reasoning, procedural metacognition, cultural traditions—all within what Tomasello calls the "zone of latent solutions."
+The [[baseline-cognition]] concept—what cognition achieves without substantial conscious contribution—helps interpret simple organism behaviour. Great apes show real but bounded capacities—tool use, social reasoning, inference and metacognition, cultural traditions—all within what Tomasello calls the "zone of latent solutions"; the human difference is graded rather than absolute.
 
 Applied to simple organisms:
 
