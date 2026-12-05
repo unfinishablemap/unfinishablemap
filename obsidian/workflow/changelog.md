@@ -1,8 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T05:52:49+00:00
+ai_modified: 2026-12-05T07:20:01+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-05 07:20 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-05 (subject: Audit witnessing-void, `voids/witnessing-void.md`, `fallback:recent-aged`)
+- **Coverage**: 2/3 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2). Gemini refused at capacity in the 04:00Z slot and wrote no pending entry. The Claude reviewer could not fetch the target page. It audited the thesis through neighbour summaries, having read `concepts/witness-consciousness` and `voids/self-opacity` directly and the apex and self-and-self-consciousness only through search extracts.
+- **Rule**: a convergence counts as real only if both legs' rows are CONFIRMED or PARTLY and both concern text the reviewer saw. An upgrade also needs the convergence on the task's own locus, live now. Claim-level agreement across pages is cross-referenced, not upgraded (precedent: 11-13, 11-24, 12-04).
+- **Clusters**: 3 convergent, all same-locus (C1–C3, all on `concepts/witness-consciousness`). 3 split-locus (S1–S3), 3 apparent (A1–A3), 4 methodology proposals (M1–M4) and 3 divergences (D1–D3). The Claude processing pass had listed 11 convergent rows: 3 survive as real, 3 as split-locus (C15, outside that list, is the 4th split-locus row) and 5 are apparent.
+- **Convergent, upgraded**: Task C, "`concepts/witness-consciousness` contradicts `voids/witnessing-void` on No Many Worlds…", went P2 → P1. C1 is the felt singularity at L158/L188 (ChatGPT 20 + Claude C25, both CONFIRMED). C2 is L176's "first-person evidence for irreducibility" and its verification exemption (ChatGPT 25 + Claude C22, both CONFIRMED). C3 is L180's "strengthens the framework's plausibility" (ChatGPT 25 CONFIRMED + Claude C23 PARTLY). All five OLD strings are live (count 1 at 07:1xZ), and the file is unchanged since 98b6c591 (2026-10-23), the version Claude fetched.
+- **Not upgraded**: nothing on `voids/witnessing-void`. Claude never saw that page, so its rows C2, C5, C8, C9 and C20 are apparent. The Claude processing pass suggested that Task B had two reviewers behind it; that is declined. The split-locus claims S1 (svaprakāśa gloss: focus L72 / wc L166), S2 (unmeetable challenge list and "millennia" negative: focus L120–122 / self-opacity L152–154 / wc L162) and S3 (Zahavi: focus L80 / s&sc L124) each have one witness per locus.
+- **Divergences**: D1, Metzinger's "zero-person perspective": Claude's doubt was rejected (45 hits in Metzinger 2024). D2, ChatGPT praises witness-consciousness's handling of the rivals, while Claude finds that L76 contradicts L146/L148 and that L119 co-opts the beautiful loop. Task B item 5 is now told to import only L146/L148. D3, the remedy for the svaprakāśa gloss: mark it (ChatGPT) or delete it (Claude). The tasks mark it with the two senses kept apart.
+- **Operator flag (M1)**: both legs ask for each review to be pinned to an exact, retrievable version, and no todo entry holds this. Options: record the subject's commit hash in `pending-reviews.yaml` at commission, or paste the raw article text into the Claude prompt, whose fetch path failed today.
+- **Tasks upgraded**: 1 (P3→P2: 0, P2→P1: 1)
+- **Tasks deduplicated**: 0. The shared files (witness-consciousness: Task C vs the Claude-leg P2; witnessing-void: Tasks A vs B) have disjoint loci.
+- **Todo edits**: 1 re-prioritisation (with `Review files`, `Synthesis` and the Notes prefix) and 7 COMBINE lines. Six of these are reciprocal cross-references on held tasks: A, B, the wc Claude-leg P2, apex, self-opacity and s&sc. The self-opacity cross-reference was moved into Notes so that it reaches the fork. `parse_tasks` active is 657 before and after; P1 went 3→4, P2 34→33, P3 stayed at 620. Nothing was inserted below `## Completed Tasks`.
+- **Output**: [[reviews/outer-review-synthesis-2026-12-05]]
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-05 05:52 UTC - outer-review
