@@ -1,14 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 08:37:37+00:00
+ai_modified: 2026-12-05 10:11:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-05'
-lastmod: 2026-12-05 08:37:37+00:00
+lastmod: 2026-12-05 10:11:10+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-05 10:11 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `apex/phenomenology-mechanism-bridge` still calls three of its four levels "independently grounded" and describes the neural level in the Map's quantum vocabulary (third outer-review flag: ChatGPT 2026-08-24 fix 14; Claude 2026-11-13 fix 12; Claude 2026-12-04 fix 11)
+- **File**: [phenomenology-mechanism-bridge](/apex/phenomenology-mechanism-bridge/)
+- **Review file**: reviews/outer-review-2026-12-04-claude-fable-5-2.md (§1 Overreach bullet 4, Part 3 REVISE-HARD, Part 4 fix 11)
+- **Original score**: n/a (`scripts/curate.py` absent)
+- **OLD → NEW, L3 description (frontmatter)**: "three levels independently grounded, one a candidate mechanism" (8) → "three levels each described in its own discipline, one a candidate mechanism" (12); description 179 → 193 chars
+- **OLD → NEW, L53 apex_thesis (frontmatter)**: "three levels independently grounded, the quantum level serving as a candidate mechanism" (12) → "three levels each described in its own discipline, the quantum level serving as a candidate mechanism" (16)
+- **OLD → NEW, L61 lede, neural level**: "through the neural architecture that presents improper-mixture components awaiting actualisation (not already-definite options), through a candidate quantum mechanism for selection," (19) → "through the neural architecture that prepares competing action plans in parallel, through a candidate quantum mechanism for selecting among improper-mixture components awaiting actualisation (not already-definite options)," (25). The neural level now uses Level Two's own neuroscience vocabulary (Cisek; L100 "parallel encoding of competing action plans"); the improper-mixture gloss, the Map's post-decoherence ontology (tenets L105), moves to the quantum level, where the page places the candidate mechanism.
+- **OLD → NEW, L61 lede, independence claim**: "Three levels are independently grounded;" (5) → "Three levels are each described in their own discipline;" (9). The following clause, "the quantum level is a candidate mechanism whose plausibility derives from its fit with the others", is kept. The fit stays a coherence claim, matching L150 ("The four-level fit is mutually coherent only").
+- **Length**: analyze_length 4,936 → 4,946 (NET +10; apex hard 5,000)
+- **Other "independent" sentences (reported, not edited)**: L75 "carves at joints neuroscience independently confirms" (the third-person cross-check of phenomenology); L100 "Motor neuroscience and philosophy reached this structure independently" (a historical claim, echoed at L138); L138 "Each level has its own grounding ... agent causation is argued independently of any physical mechanism" (already hedged: "separately motivated links do not make the chain stronger than its weakest level"); L142 and L150 apply "independently argued" to the anchor arguments (hard problem, argument from reason), not to the levels. None was edited: each is defensible as written, and none says the levels are independent evidence.
+- **Follow-up (apex-evolve, not edited)**: `apex/apex-articles.md` L427, the hand-maintained index (author Andy Southgate), still carries "three levels independently grounded, the quantum level serving as a candidate mechanism" in this apex's Thesis line.
+- **Coordination**: L77 (open P3 ~L2917) and L104 (open P3 ~L5905) untouched.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-05 09:13 UTC - refine-draft
 - **Status**: Success

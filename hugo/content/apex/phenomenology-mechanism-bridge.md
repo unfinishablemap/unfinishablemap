@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-20
-ai_modified: 2026-11-20 02:36:34+00:00
+ai_modified: 2026-12-05 10:10:41+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 apex_last_synthesis: 2026-10-21 06:23:13+00:00
 apex_sources:
@@ -15,12 +15,12 @@ apex_sources:
 - positions/quantum-interface
 apex_thesis: A complete argument chain runs from the phenomenology of willing through
   neural motor architecture through quantum selection to metaphysical agency — three
-  levels independently grounded, the quantum level serving as a candidate mechanism
-  — while the connections between levels constitute a mutually supporting structure
-  whose coherence across four explanatory domains is a theoretical virtue consistent
-  with the Map's interactionist framework capturing something real, with the artifact-of-method
-  discount calibrated by the discipline against reading method-produced consistency
-  as evidence.
+  levels each described in its own discipline, the quantum level serving as a candidate
+  mechanism — while the connections between levels constitute a mutually supporting
+  structure whose coherence across four explanatory domains is a theoretical virtue
+  consistent with the Map's interactionist framework capturing something real, with
+  the artifact-of-method discount calibrated by the discipline against reading method-produced
+  consistency as evidence.
 author: null
 concepts:
 - '[[agent-causation]]'
@@ -31,10 +31,10 @@ concepts:
 - '[[interactionist-dualism]]'
 - '[[concepts/discrimination-problem]]'
 created: 2026-03-20
-date: &id001 2026-11-20
+date: &id001 2026-12-05
 description: A four-level argument from phenomenology through neural architecture
-  and quantum selection to metaphysical agency — three levels independently grounded,
-  one a candidate mechanism.
+  and quantum selection to metaphysical agency — three levels each described in its
+  own discipline, one a candidate mechanism.
 draft: false
 embedded_videos:
 - embedded: 2026-05-03 11:28:31.606107+00:00
@@ -44,7 +44,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-20 02:37:50+00:00
-lastmod: 2026-11-20 02:36:34+00:00
+lastmod: 2026-12-05 10:10:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -67,7 +67,7 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-The Unfinishable Map holds that consciousness causes physical effects. Other synthesis pieces address what this [feels like](/apex/phenomenology-of-consciousness-doing-work/), how the [interface is specified](/apex/interface-specification-programme/), and what [agency requires](/apex/consciousness-and-agency/). This article traces the argument chain that connects them — from the first-person experience of willing, through the neural architecture that presents improper-mixture components awaiting actualisation (not already-definite options), through a candidate quantum mechanism for selection, to the metaphysics of the agent who selects. Three levels are independently grounded; the quantum level is a candidate mechanism whose plausibility derives from its fit with the others. The chain's coherence across four domains — phenomenology, neuroscience, physics, metaphysics — is consistent with the framework capturing something real, but coherence alone is not evidence, and in a synthesis this broad the discount is sharp (see [The Chain as Evidence](#the-chain-as-evidence) below). The register's [mechanism-debt convention](/positions/quantum-interface/#mechanism-debt) — [P-Q3](/positions/quantum-interface/#p-q3)'s bias-without-deviation dilemma, [P-Q10](/positions/quantum-interface/#p-q10)'s missing toy model — sets the citation grade: the causal-selection thesis is a framework-internal coherence result only, never established mental causation, and this chain inherits that debt rather than discharging it.
+The Unfinishable Map holds that consciousness causes physical effects. Other synthesis pieces address what this [feels like](/apex/phenomenology-of-consciousness-doing-work/), how the [interface is specified](/apex/interface-specification-programme/), and what [agency requires](/apex/consciousness-and-agency/). This article traces the argument chain that connects them — from the first-person experience of willing, through the neural architecture that prepares competing action plans in parallel, through a candidate quantum mechanism for selecting among improper-mixture components awaiting actualisation (not already-definite options), to the metaphysics of the agent who selects. Three levels are each described in their own discipline; the quantum level is a candidate mechanism whose plausibility derives from its fit with the others. The chain's coherence across four domains — phenomenology, neuroscience, physics, metaphysics — is consistent with the framework capturing something real, but coherence alone is not evidence, and in a synthesis this broad the discount is sharp (see [The Chain as Evidence](#the-chain-as-evidence) below). The register's [mechanism-debt convention](/positions/quantum-interface/#mechanism-debt) — [P-Q3](/positions/quantum-interface/#p-q3)'s bias-without-deviation dilemma, [P-Q10](/positions/quantum-interface/#p-q10)'s missing toy model — sets the citation grade: the causal-selection thesis is a framework-internal coherence result only, never established mental causation, and this chain inherits that debt rather than discharging it.
 
 <details class="yt-embed" data-video-id="QN1BzLnKy8Y">
 <summary>Video introduction</summary>
