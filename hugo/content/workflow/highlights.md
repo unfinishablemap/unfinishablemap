@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-04T08:11:56.681048'
+ai_modified: '2026-12-05T08:11:59.879118'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-04'
+date: '2026-12-05'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-04 08:11:56.681048+00:00
-modified: '2026-12-04'
+lastmod: 2026-12-05 08:11:59.879118+00:00
+modified: '2026-12-05'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-05: Where Conscious Selection Parts Ways with Saad
+
+Saad says quantum interactionist dualism breaks Observational Closure: tests could tell it apart, though they "would be very hard to run in practice". The Map replies that mind starts no collapse, only picks its outcome, and flags the debt still open.
+
+**Type**: refinement  
+**Link**: [delegation-meets-quantum-selection](/topics/delegation-meets-quantum-selection/)
+
+---
+
 ### 2026-12-04: Why Reliable Mediums Would Count Against the Map's Dualism
 
 William James counted it an "advantage" that a medium's knowledge could "exist ready-made in the transcendental world". On the Map's selection-only reading, mind only chooses among options the brain generates, so such mediumship, if confirmed, would count against the Map.
@@ -211,16 +220,6 @@ If consciousness selects among the alternatives decoherence leaves, could you ca
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2121152347879485730  
 **Link**: [self-observation-and-the-moments-of-selection](/topics/self-observation-and-the-moments-of-selection/)
-
----
-
-### 2026-11-12: A Scientist Who Could Not Picture Depth
-
-Neuroscientist Susan Barry, stereoblind from infancy, studied binocular vision and says she could not imagine 3D sight until she gained it at 48. The evidence is two experts' self-reports. Dualists and physicalists predict the same story, so it settles nothing.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2120790632893456782  
-**Link**: [stereopsis-void](/voids/stereopsis-void/)
 
 ---
 
