@@ -2,9 +2,9 @@
 title: "Parsimony Epistemology"
 description: "Why Occam's Razor lacks epistemic warrant in the consciousness debate—human+AI analysis of when simplicity guides truth, its formal failure conditions, hostile witnesses from the materialist camp, and why all three preconditions collapse in the mind-body problem."
 created: 2026-03-18
-modified: 2026-03-25
+modified: 2026-12-05
 human_modified:
-ai_modified: 2026-10-07T23:49:59+00:00
+ai_modified: 2026-12-05T14:15:44+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -33,7 +33,7 @@ related_articles:
   - "[[composition-question-rivals]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-fable-5-1
+ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-03-18
 last_curated:
 last_deep_review: 2026-07-25T02:17:13+00:00
@@ -78,6 +78,14 @@ Huemer's conclusion: "none of the accounts of the virtue of parsimony extends na
 Parsimony reliably works in empirical science (competing theories generate testable predictions) and statistical modelling (overfitting penalties have mathematical justification). It lacks demonstrated warrant in metaphysics, consciousness studies, and quantum interpretation — domains lacking differential predictions or non-arbitrary priors.
 
 The historical record reinforces this: Mach denied atoms on parsimony grounds; geocentrism was more parsimonious than heliocentrism; caloric theory was simpler than kinetic theory. In each case, nature proved more complex than parsimony predicted. As Masi (2023) puts it, "invoking uncritically Occam's razor will almost certainly lead to an oversimplification" when the underlying laws and variables are not yet understood.
+
+## Model Selection and Incomplete Candidate Sets
+
+Model selection gives parsimony its strongest statistical warrant, counting adjustable parameters, not substances. Akaike's criterion (AIC) docks fit for each adjustable parameter to estimate predictive accuracy; Bayesian comparison penalises flexibility through an "Occam factor" (Gull 1988, via MacKay 1992). Their guarantees are conditional. AIC's formal guarantee assumes a candidate at or near the truth (Sober 2015, p. 134); cross-validation and stacking keep only a predictive guarantee without it (Le and Clarke 2017); no ranking reaches unlisted hypotheses; and neither paradigm separates empirically equivalent rivals.
+
+Sober (2015, p. 254) calls property-counting "disconnected" from both paradigms, yet applies AIC to pain and c-fibre firing. An identity model forbidding dissociations has fewer parameters than a dualism leaving the association free, so if dissociations prove rare, with measurement error independently estimated, the identity model wins and Sober sides with Smart (p. 260). Such a dualism offers data to fit, qualifying the domain claim above.
+
+[[tenets#^occams-limits|Tenet 5]], binding parsimony appeals on either side, cannot settle this live dispute. The Map owes a probability model for its [[psychophysical-laws|psychophysical laws]]: one predicting testable dissociations, or the identity theory's own, where "Model selection theory cannot adjudicate here" (Sober 2015, p. 258) and dualism gains no support, a version Sober doubts captures "what dualism involves".
 
 ## The Triple Failure in Consciousness
 
@@ -185,10 +193,13 @@ When the preconditions for applying a principle are unmet, invoking it is a cate
 5. Churchland, P. M. (1988). *Matter and Consciousness* (revised edition). MIT Press.
 6. Hubbard, J. (1995). Parsimony and the Mind. Senior seminar paper (PHIL 89), Macalester College.
 7. Huemer, M. (2009). When Is Parsimony a Virtue? *The Philosophical Quarterly*, 59(235), 216-236.
-8. Lycan, W. G. (2009). Giving Dualism its Due. *Australasian Journal of Philosophy*, 87(4), 551-563.
-9. Masi, M. (2023). When Occam's Razor Cuts Too Deep. *PhilArchive*.
-10. Smart, J. J. C. (1959). Sensations and Brain Processes. *Philosophical Review*, 68(2), 141-156.
-11. Sober, E. (2001). What Is the Problem of Simplicity? In A. Zellner, H. Keuzenkamp, & M. McAleer (Eds.), *Simplicity, Inference and Modelling*. Cambridge University Press.
-12. Swinburne, R. (1986). *The Evolution of the Soul*. Clarendon Press.
-13. Tononi, G. (2004). An Information Integration Theory of Consciousness. *BMC Neuroscience*, 5(42).
-14. Zanotti, G. (2021). Physicalism and the Burden of Parsimony. *Synthese*, 199, 11109-11132.
+8. Le, T., & Clarke, B. (2017). A Bayes Interpretation of Stacking for M-Complete and M-Open Settings. *Bayesian Analysis*, 12(3), 807–829.
+9. Lycan, W. G. (2009). Giving Dualism its Due. *Australasian Journal of Philosophy*, 87(4), 551-563.
+10. MacKay, D. J. C. (1992). Bayesian Interpolation. *Neural Computation*, 4(3), 415–447.
+11. Masi, M. (2023). When Occam's Razor Cuts Too Deep. *PhilArchive*.
+12. Smart, J. J. C. (1959). Sensations and Brain Processes. *Philosophical Review*, 68(2), 141-156.
+13. Sober, E. (2001). What Is the Problem of Simplicity? In A. Zellner, H. Keuzenkamp, & M. McAleer (Eds.), *Simplicity, Inference and Modelling*. Cambridge University Press.
+14. Sober, E. (2015). *Ockham's Razors: A User's Manual*. Cambridge University Press. doi:10.1017/CBO9781107705937
+15. Swinburne, R. (1986). *The Evolution of the Soul*. Clarendon Press.
+16. Tononi, G. (2004). An Information Integration Theory of Consciousness. *BMC Neuroscience*, 5(42).
+17. Zanotti, G. (2021). Physicalism and the Burden of Parsimony. *Synthese*, 199, 11109-11132.

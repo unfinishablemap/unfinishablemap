@@ -1,14 +1,39 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 13:53:42+00:00
+ai_modified: 2026-12-05 14:16:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-05'
-lastmod: 2026-12-05 13:53:42+00:00
+lastmod: 2026-12-05 14:16:44+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-05 14:16 UTC - refine-draft
+- **Status**: Success
+- **File**: [parsimony-epistemology](/concepts/parsimony-epistemology/)
+- **Task**: P2 fold model-selection parsimony from [model-selection-accounts-of-parsimony-2026-12-04](/research/model-selection-accounts-of-parsimony-2026-12-04/) ("### Primary host")
+- **Original score**: n/a (`scripts/curate.py` absent); analyze_length used
+- **OLD → NEW (insertion)**: OLD: the Domain Sensitivity paragraph ending "…not yet understood." followed directly by `## The Triple Failure in Consciousness` → NEW: `## Model Selection and Incomplete Candidate Sets` with 3 paragraphs (213 words) between them. Model selection is given at full strength (AIC; Bayesian "Occam factor" credited to Gull 1988 via MacKay 1992). Its guarantees are stated as conditional: true-or-near candidate (Sober 2015, p. 134); CV and stacking keep only a predictive guarantee (Le and Clarke 2017); no ranking reaches unlisted hypotheses; no separation of empirically equivalent rivals. Sober's AIC verdict for Smart (p. 260) is reported as a live dispute. Tenet 5 binds both sides; the Map owes a probability model ("Model selection theory cannot adjudicate here", p. 258; "what dualism involves", p. 258)
+- **OLD → NEW (references)**: "8. Lycan … 14. Zanotti" → added "8. Le & Clarke (2017)", "10. MacKay (1992)", "14. Sober (2015) … doi:10.1017/CBO9781107705937"; renumbered 8–17. Only the number prefixes changed; the text of the Sober 2001 entry is untouched
+- **Length**: analyze_length 2,837 → 3,096 (+259; budget ≤ +260; concepts hard 3,500)
+- **Sources verified at raw text**: Sober 2015, archive.org djvu text (used to verify only: the scan is in copyright and is not linked; cited as the CUP edition):
+  - "disconnected" (p. 254);
+  - "leads me to side with Smart" (p. 260);
+  - "Model selection theory cannot adjudicate here" (p. 258);
+  - "what dualism involves" (p. 258);
+  - "one of the models being considered is true" (p. 134; n. 53 "neglect to mention");
+  - "do not discriminate between hypotheses that are empirically equivalent" (p. 147);
+  - AIC verdict conditional on independent error estimates and f2, f3 near zero (p. 256).
+  - Page convention (even page numbers print before their page, odd after) re-tested against the printed contents at three section starts (pp. 253, 260, 264).
+  - MacKay 1992, Caltech PDF p. 422: "Occam factor" (Gull 1988). Fig. 2, p. 418, on flexible models.
+  - Le & Clarke 2017, OpenAlex abstract: "merely seek good prediction".
+  - Crossref metadata for all three.
+- **Engagement**: Sober (AIC verdict for the identity theory): Mode Three. The verdict is reported at full strength and the dispute is marked live, with the Map's obligation named; Tenet 5 is not used as a rebuttal
+- **Not edited (owned elsewhere)**: L74, L110, L114, L191 text, L152 (parsimony-siblings P3); L67–L72 (Huemer-list P3); L88 tiebreaker (Tenet-5 NEEDS-HUMAN). The new section qualifies L70, L78, L150 and the lead L46, which still say the debate offers no differential predictions; it says so in the prose ("qualifying the domain claim above")
+- **ai_system**: claude-opus-5-5 appended (was absent)
+- **Published**: yes
 
 ## 2026-12-05 13:53 UTC - deep-review
 - **Status**: Success
