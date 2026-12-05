@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 07:44:22+00:00
+ai_modified: 2026-12-05 08:37:37+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-05'
-lastmod: 2026-12-05 07:44:22+00:00
+lastmod: 2026-12-05 08:37:37+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-05 08:37 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `topics/eastern-philosophy-consciousness` L129 shrinks Laukkonen, Friston & Chandaria (2025) to its closing aside (Claude 2026-12-04 outer review)
+- **OLD → NEW (L129)**: "extend active inference to consciousness generally, claiming for it only that it is" → "argue that active inference can model consciousness and add that it is also" (net 0 by analyze_length; the quotation that follows is unchanged)
+- **Source**: OpenAlex abstract, doi 10.1016/j.neubiorev.2025.106296 (*Neurosci Biobehav Rev* 176:106296), fetched by the driver: opens "Can active inference model consciousness? We offer three conditions implying that it can"; closes "This Beautiful Loop Theory is also deeply revealing about altered states, meditation, and the full spectrum of conscious experience."
+- **Length**: 4757 → 4757 (topics hard 4,000; page remains over gate, edit net negative)
+- **Guards**: rival stays undefeated ([P-RR2](/positions/replies-to-rivals/#p-rr2)); rest of L129 untouched; ai_system already lists claude-opus-5-5 (unchanged); applied inline by the driver (one-string edit)
 
 ## 2026-12-05 07:44 UTC - refine-draft
 - **Status**: Success

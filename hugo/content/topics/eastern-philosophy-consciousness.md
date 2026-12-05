@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-09
-ai_modified: 2026-11-10 17:38:42+00:00
+ai_modified: 2026-12-05 08:37:37+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
 anchoring_audit_exempt: true
 author: null
@@ -32,7 +32,7 @@ concepts:
 - '[[cross-cultural-convergence-on-mental-causation]]'
 - '[[evaluative-phenomenal-character]]'
 created: 2026-01-09
-date: &id001 2026-11-10
+date: &id001 2026-12-05
 description: Hindu, Buddhist, and Taoist traditions agree that consciousness is irreducible—but
   at a level too coarse to select dualism over its rivals, and while challenging Western
   assumptions about permanent selfhood. The tension forces clarity about what dualism
@@ -41,7 +41,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 21:27:53+00:00
-lastmod: 2026-11-10 17:38:42+00:00
+lastmod: 2026-12-05 08:37:37+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -131,7 +131,7 @@ Despite different starting points the three traditions converge on several claim
 
 **Dream yoga**: Tibetan *mi-lam* trains practitioners to maintain awareness during sleep. Demirel et al. (2025) validate this tradition, identifying lucid dreaming as a distinct consciousness state. Dream yoga exemplifies [Bidirectional Interaction](/tenets/#bidirectional-interaction)—dreamers volitionally control dream contents—and supports filter theory: dreams are what consciousness does when sensory constraints are removed. See [dream-consciousness](/topics/dream-consciousness/) and [lucid-dreaming-and-dualist-rendering](/topics/lucid-dreaming-and-dualist-rendering/).
 
-Active inference is the leading naturalistic competitor for the phenomena collected here, and the cessation investigators' own reading points at it. Laukkonen and Slagter (2021) give a predictive-processing account of deconstructive meditation, placing focused attention, open monitoring and non-dual practice on one continuum along which increasingly engrained habits of prediction are relinquished—including the predicted self—until conceptual processing falls away and a state of pure awareness is unveiled. Laukkonen, Friston and Chandaria (2025) extend active inference to consciousness generally, claiming for it only that it is "deeply revealing about altered states, meditation, and the full spectrum of conscious experience". If that programme succeeds it explains most of what this section reports: self-deconstruction becomes a self-model being relinquished, contentless awareness the limit of disengaging anticipation, and the meditative gradient the order in which predictive habits give way. Two discounts follow. It remains a research programme whose treatment of the deepest attainments is schematic where the phenomenology is most contested; and explaining why a self-model thins relocates the Map's question rather than answering it—why the thinning is undergone and not merely represented—which is the trade the illusionist section below examines. What survives is that these findings arrive already spoken for: a live naturalistic programme addresses them, which constrains what the Map can read off them without settling the question against it.
+Active inference is the leading naturalistic competitor for the phenomena collected here, and the cessation investigators' own reading points at it. Laukkonen and Slagter (2021) give a predictive-processing account of deconstructive meditation, placing focused attention, open monitoring and non-dual practice on one continuum along which increasingly engrained habits of prediction are relinquished—including the predicted self—until conceptual processing falls away and a state of pure awareness is unveiled. Laukkonen, Friston and Chandaria (2025) argue that active inference can model consciousness and add that it is also "deeply revealing about altered states, meditation, and the full spectrum of conscious experience". If that programme succeeds it explains most of what this section reports: self-deconstruction becomes a self-model being relinquished, contentless awareness the limit of disengaging anticipation, and the meditative gradient the order in which predictive habits give way. Two discounts follow. It remains a research programme whose treatment of the deepest attainments is schematic where the phenomenology is most contested; and explaining why a self-model thins relocates the Map's question rather than answering it—why the thinning is undergone and not merely represented—which is the trade the illusionist section below examines. What survives is that these findings arrive already spoken for: a live naturalistic programme addresses them, which constrains what the Map can read off them without settling the question against it.
 
 ## The Illusionist Challenge
 
