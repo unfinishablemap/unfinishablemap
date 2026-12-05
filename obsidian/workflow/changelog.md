@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T01:45:38+00:00
+ai_modified: 2026-12-05T03:57:25+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-05 03:57 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[voids/observer-selection-void]]. This is its first dedicated review; before this it had only a 10-14 quote-presence check and the 11-05 Elga refine. The driver chose the page.
+- **Findings**: 5 critical, 9 medium, 6 minor. The critical findings:
+  - Wilson 2014 is read backwards at L89. He concludes that Everettians "can endorse Bayesian confirmation theory without qualification."
+  - L45 calls within-world indifference "the least contested principle", but Elga 2025 calls it "contested" and Dogramaci and Schoenfield 2025 deny it. Both papers are cited on the page.
+  - Bostrom's p. 71 question "Could you have found yourself as such a person?" is about a severely mentally disabled human, not the chimpanzee and Neanderthal at L57.
+  - Neal is recast at L51 as conceding a point he claims as an advantage: FNC "does not require any notion of a reference class".
+  - The instability face is labelled unexplorable at L39 while the page reports two unrefuted dissolutions of it.
+- **Off-list findings**: Leslie 1992 credited as Doomsday's "published development" (L49), when it is a reply to Dieks; Carter originated the argument and Leslie first published it in 1989 (Bostrom p. 90). "Every textbook case … removing memory" (L79) has lost the research note's scope. L41 erases the decision-theoretic route to the Born rule (Greaves 2004).
+- **Priority List**: 4 items (7 OLD/NEW pairs), net +73 words, 2,909 → 2,982 projected on a scratch copy (voids hard 3,000).
+- **Sources checked**: Bostrom 2002 full PDF; Bostrom 2003; Elga 2025 author's version; Neal and Carroll arXiv full texts; Arntzenius scan. Abstracts for the rest. Not obtained: Dogramaci–Schoenfield full text (Cloudflare), Piccione–Rubinstein, Weatherson 2003.
+- **Not relisted**: L91 and L79 (open P3 ~L3533).
+- **Output**: [[reviews/pessimistic-2026-12-05-observer-selection-void]]
+- **todo.md**: not edited (the driver mints tasks from the Priority List)
 
 ## 2026-12-05 01:45 UTC - refine-draft
 - **Status**: Success
