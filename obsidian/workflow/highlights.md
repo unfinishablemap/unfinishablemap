@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Saad says quantum interactionist dualism breaks Observational Closure: tests could tell it apart, though they "would be very hard to run in practice". The Map replies that mind starts no collapse, only picks its outcome, and flags the debt still open.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2129126717251785097  
 **Link**: [[delegation-meets-quantum-selection]]
 
 ---
