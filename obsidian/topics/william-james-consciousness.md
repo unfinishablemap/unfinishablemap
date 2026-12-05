@@ -2,9 +2,9 @@
 title: "William James and Consciousness"
 description: "James's radical empiricism treats experience as fundamental reality. His stream of consciousness, attention theory, and filter model anticipate themes the Map develops, though his 1904 and 1909 views resist its dualism."
 created: 2026-02-01
-modified: 2026-12-04
+modified: 2026-12-05
 human_modified:
-ai_modified: 2026-12-04T08:39:28+00:00
+ai_modified: 2026-12-05T17:41:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -177,9 +177,9 @@ James wasn't right about everything, and intellectual honesty requires noting li
 
 One reading, sometimes offered in James's defence, is that "transmission" concerns the *organisation* of experience into individual streams rather than its fundamental existence—there is no independent ocean of consciousness, only experience structured by neural interfaces. The textual evidence for this organisational reading is mixed at best. James's own language—a brain whose function is "permissive or transmissive", sifting and limiting a light it does not itself produce—presupposes something to sift or permit, not merely an organising scheme. (The "reducing valve" formulation often attached to the filter model is Bergson's and Huxley's, not James's.) Ralph Barton Perry's biography prints James's admission that the lecture's "dualistic view is far from satisfying me" (vol. 2, p. 136), but in 1909 James still pictured minds plunging into cosmic consciousness "as into a mother-sea or reservoir", so the 1898 and 1904 stances were not simply successive.
 
-The Map does not pretend to resolve what James did not resolve. It adopts the filter framework and treats radical empiricism's strongest claim—that consciousness is no entity—as a Jamesian position the Map does not endorse. The Map's tenets commit to a mental substance standing in [[tenets#^minimal-quantum-interaction|minimal quantum interaction]] with the physical, which is closer to the 1898 transmissive picture (with its implicit reservoir) than to the 1904 pure-experience one. Citing James as a predecessor for filter theory is legitimate; citing him for both filter theory *and* radical empiricism in its strongest form simultaneously would obscure a real Jamesian tension the Map inherits but decides rather than dissolves.
+The Map does not pretend to resolve what James did not resolve. It adopts the filter framework and treats radical empiricism's strongest claim—that consciousness is no entity—as a Jamesian position the Map does not endorse. The Map leans toward a mental substance standing in [[tenets#^minimal-quantum-interaction|minimal quantum interaction]] with the physical, a lean its agency arguments draw from a [[where-the-substance-commitment-enters|background posit]], not from the Dualism tenet, which is neutral between substance and property dualism; that picture is closer to the 1898 transmissive one (with its implicit reservoir) than to the 1904 pure-experience one. Citing James as a predecessor for filter theory is legitimate; citing him for both filter theory *and* radical empiricism in its strongest form simultaneously would obscure a real Jamesian tension the Map inherits but decides rather than dissolves.
 
-Beyond the 1904 denial quoted above, James's 1909 verdict tells against the Map's mental substance: "Souls have worn out both themselves and their welcome, that is the plain truth", the word "soul" being "but a theoretic stop-gap". Yet "Some day, indeed, souls may get their innings again in philosophy", he granted, provided the term gained pragmatic significance. The Map answers on those terms: its substance does causal work, selecting in effortful attention, where James himself voted for efficacy. James could reply that concrete experiences do that work without an entity, so the disagreement is closer to bedrock than it looks.
+Beyond the 1904 denial quoted above, James's 1909 verdict tells against the Map's mental substance: "Souls have worn out both themselves and their welcome, that is the plain truth", the word "soul" being "but a theoretic stop-gap". Yet "Some day, indeed, souls may get their innings again in philosophy", he granted, provided the term gained pragmatic significance. The Map answers on those terms with a [[tenets#^tenet-3-standing|posit]], not a result: its substance does causal work, selecting in effortful attention, where James himself voted for efficacy. James could reply that concrete experiences do that work without an entity, so the disagreement is closer to bedrock than it looks.
 
 ## Relation to Site Perspective
 

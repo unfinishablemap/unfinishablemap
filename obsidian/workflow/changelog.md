@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05T17:11:33+00:00
+ai_modified: 2026-12-05T17:41:24+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-05 17:41 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/william-james-consciousness]]
+- **Task**: P2 check-tenets W2 (`reviews/tenet-check-2026-12-04.md` Priority List item 2): L180 said "The Map's tenets commit to a mental substance", against `tenets.md` L53 (Dualism "neutral between substance and property dualism"), L57 (the agency cluster's substance-leaning sub-reading is downstream; Posit One, not the tenet, supplies it) and L184 ("downstream of agent causation, not the tenet"); L182 stated the Tenet 3 posit as a result, against `tenets.md` L95 (^tenet-3-standing: downward causation shown available, not actual).
+- **L180 (Neutral monism tensions, closing paragraph, 3rd sentence)**: "The Map's tenets commit to a mental substance standing in [[tenets#^minimal-quantum-interaction|minimal quantum interaction]] with the physical, which is closer to the 1898 transmissive picture (with its implicit reservoir) than to the 1904 pure-experience one." → "The Map leans toward a mental substance standing in [[tenets#^minimal-quantum-interaction|minimal quantum interaction]] with the physical, a lean its agency arguments draw from a [[where-the-substance-commitment-enters|background posit]], not from the Dualism tenet, which is neutral between substance and property dualism; that picture is closer to the 1898 transmissive one (with its implicit reservoir) than to the 1904 pure-experience one." (34 → 57, +23). Departs from the report's suggested NEW in one verb: the report had the agency arguments "supply" the lean, but `concepts/where-the-substance-commitment-enters` L13/L56 says the lean enters with Posit One and the agency home draws on it without deriving it, so the NEW says the arguments "draw from a background posit". 1898-vs-1904 comparison kept.
+- **L182 (1909 "souls" paragraph, 3rd sentence)**: "The Map answers on those terms: its substance does causal work, selecting in effortful attention, where James himself voted for efficacy." → "The Map answers on those terms with a [[tenets#^tenet-3-standing|posit]], not a result: its substance does causal work, selecting in effortful attention, where James himself voted for efficacy." (21 → 27, +6). "where James himself voted for efficacy" kept; next sentence ("James could reply that concrete experiences do that work …") still reads, "that work" = the causal work.
+- **Links**: `where-the-substance-commitment-enters` exists in concepts/ and is used bare in `tenets.md` L57/L184; `^tenet-3-standing` anchor live at `tenets.md` L95 (40 existing uses in topics/concepts).
+- **Length**: analyze_length 3,945 → 3,974 (net +29; topics hard 4,000, gate `>=`)
+- **Scope kept**: L45 and L192 untouched (report judges both at grade; L45 consistent with the lean); no epiphenomenalism concession; P1 Tenet 2 minimality NEEDS-HUMAN and P-Q2 not settled
+- **Engagement**: James (1904/1909): Mode Three retained; the L182 reply is now marked as a posit, and the following sentence already declares the residue as near-bedrock
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-05 17:11 UTC - refine-draft
 - **Status**: Success
