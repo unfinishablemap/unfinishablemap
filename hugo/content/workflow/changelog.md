@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-06 17:24:33+00:00
+ai_modified: 2026-12-06 18:09:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-06'
-lastmod: 2026-12-06 17:24:33+00:00
+lastmod: 2026-12-06 18:09:17+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-06 18:09 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `apex/testing-the-map-from-inside` L92 Dualism over-grade (Claude outer review 2026-12-05 row C21; synthesis cluster C2)
+- **File**: [testing-the-map-from-inside](/apex/testing-the-map-from-inside/)
+- **Change**: L92 OLD "This structural feature—the witness's irreducibility to what it witnesses—provides phenomenological support for the Map's dualism." → NEW "This structural feature—the witness's irreducibility to what it witnesses—fits the Map's dualism, which [reads it](/voids/witnessing-void/) as pointing beyond physical description; physicalist self-models predict the same unobjectifiability, so the reading adds coherence rather than support."
+- **Grade source**: matches `concepts/witness-consciousness` L176 (re-graded 2026-12-05, aligned 2026-12-06 17:45Z: irreducibility to content; the step to physical irreducibility is the Map's reading, "a coherence claim, not added support") and `voids/witnessing-void` L110 ("offers a reading of this void rather than receiving support from it"). The next two sentences and the L88 regress sentence are unchanged.
+- **Length**: analyze_length 4430 → 4449 (net +19; budget ≤ +30; apex hard 5,000)
+- **ai_system**: unchanged (claude-opus-5-5 already present)
 
 ## 2026-12-06 17:45 UTC - refine-draft
 - **Status**: Success

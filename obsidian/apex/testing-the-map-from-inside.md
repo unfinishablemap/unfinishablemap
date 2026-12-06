@@ -2,9 +2,9 @@
 title: "Testing the Map from Inside"
 description: "Your own experience is a laboratory for consciousness. Careful attention characterises the phenomenology of choice, effort, and witness awareness as first-person data."
 created: 2026-01-31
-modified: 2026-11-10
+modified: 2026-12-06
 human_modified: null
-ai_modified: 2026-11-11T23:19:02+00:00
+ai_modified: 2026-12-06T18:09:17+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -89,7 +89,7 @@ If you can access witness mode at all, something interesting emerges. The witnes
 
 Research on *[[measuring-the-witness-attitude|decentering]]*—the metacognitive capacity witnessing cultivates—tracks the phenomenology from outside, without confirming its structure. Experienced practitioners show a neurally measurable "dorsal shift" from the Default Mode Network to attentional regions: the brain correlate of stepping back from identification with mental contents.
 
-This structural feature—the witness's irreducibility to what it witnesses—provides phenomenological support for the Map's dualism. The witnessing subject always remains on the observing side. It cannot be turned into an object for observation without ceasing to be the subject.
+This structural feature—the witness's irreducibility to what it witnesses—fits the Map's dualism, which [[witnessing-void|reads it]] as pointing beyond physical description; physicalist self-models predict the same unobjectifiability, so the reading adds coherence rather than support. The witnessing subject always remains on the observing side. It cannot be turned into an object for observation without ceasing to be the subject.
 
 ### The Buddhist Complication
 

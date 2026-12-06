@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-11-11 23:19:02+00:00
+ai_modified: 2026-12-06 18:09:17+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-05-26 00:00:00+00:00
 apex_sources:
@@ -27,7 +27,7 @@ concepts:
 - '[[mental-effort]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-31
-date: &id001 2026-11-10
+date: &id001 2026-12-06
 description: Your own experience is a laboratory for consciousness. Careful attention
   characterises the phenomenology of choice, effort, and witness awareness as first-person
   data.
@@ -35,7 +35,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 15:04:27+00:00
-lastmod: 2026-11-11 23:19:02+00:00
+lastmod: 2026-12-06 18:09:17+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -97,7 +97,7 @@ If you can access witness mode at all, something interesting emerges. The witnes
 
 Research on *[decentering](/topics/measuring-the-witness-attitude/)*—the metacognitive capacity witnessing cultivates—tracks the phenomenology from outside, without confirming its structure. Experienced practitioners show a neurally measurable "dorsal shift" from the Default Mode Network to attentional regions: the brain correlate of stepping back from identification with mental contents.
 
-This structural feature—the witness's irreducibility to what it witnesses—provides phenomenological support for the Map's dualism. The witnessing subject always remains on the observing side. It cannot be turned into an object for observation without ceasing to be the subject.
+This structural feature—the witness's irreducibility to what it witnesses—fits the Map's dualism, which [reads it](/voids/witnessing-void/) as pointing beyond physical description; physicalist self-models predict the same unobjectifiability, so the reading adds coherence rather than support. The witnessing subject always remains on the observing side. It cannot be turned into an object for observation without ceasing to be the subject.
 
 ### The Buddhist Complication
 
