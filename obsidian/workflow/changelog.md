@@ -5,6 +5,27 @@ ai_modified: 2026-12-06T17:24:33+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-06 17:45 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/witness-consciousness]]
+- **Task**: P2 todo L8707 (outer-review 2026-12-05 Claude Fable 5.2, rows C3, C6, C7, C17, C19; addenda 07:5xZ and 21:5xZ)
+- **Original score**: n/a (`scripts/curate.py` absent); targeted re-grade
+- **Length (analyze_length, concepts hard 3,500, gate `>=`)**: 3,495 → 3,493 (net −2)
+- **Changes** (OLD → NEW):
+  - L76 item 1 CUT: "This structural elusiveness holds regardless of theory—even granting [[illusionism|illusionism]], any system modeling its own modeling faces regress." (false of higher-order theory: unconscious HOTs stop the regress; contradicted by the page's own L146/L148)
+  - L76 item 2: "The catcher remains uncaught." → "Hume concluded the self is a bundle of perceptions; the Map reads the catcher as uncaught, not absent." Next sentence ("maps this structural impossibility") keeps its antecedent.
+  - L84: "provides phenomenological support for [[tenets#^dualism|Dualism]]:" → "supports irreducibility to content, which the Map reads as [[tenets#^dualism|Dualism]]:" (L176 grade)
+  - L92: "but reveal features physicalism must explain away rather than accommodate." → "and physicalist self-models predict the same structure." Fixed: the old clause claimed an asymmetry against physicalism (support), which L176 denies ("predict the same unobjectifiability").
+  - L136 (item 5): "The brain has no privileged internal observer—it's physical process all the way down." → "[[higher-order-theories|Higher-order theory]] answers functionally: the representing state is the observer." L138's conclusion is unchanged and carries the phenomenal argument.
+  - L140: "The witness concept points to what [[tenets#^dualism|Dualism]] asserts: something beyond physical description. The witnessing perspective is not one more object in the physical world—it is the condition…" → "On the Map's reading, the witness points to what [[tenets#^dualism|Dualism]] asserts, something beyond physical description: not one more object in the physical world but the condition…"
+  - L162 (3): "advanced contemplatives consistently reported that deep practice *dissolves* the witness as illusion rather than transcending it" → "deep practice *dissolved* the witness as illusion rather than transcending it, which some reports above claim, though only as retrospective testimony" (mirrors `voids/witnessing-void` L122)
+  - L162 (4): "functional explanations satisfied practitioners that their experience leaves no phenomenal remainder" → "a self-model account out-predicted the Map's reading about which training or neural manipulations change witness reports" (mirrors the first clause of `voids/witnessing-void` L120; the second clause omitted for length)
+  - L166: "this resolves the regress ontologically while constituting the void epistemically: the feature that prevents regress also ensures witnessing-as-operation cannot appear as content to itself." → "this immediate self-disclosure resolves the regress while, on the Map's reading, leaving witnessing-as-operation unavailable to focal inspection." (matches `voids/witnessing-void` L72; doctrine and Map senses kept apart)
+- **Engagement classification**: L136/L138 engagement with higher-order theory: Mode Three. The functional answer is conceded and the phenomenal residue is marked as the framework boundary. L92 with physicalist self-models: Mode Three, a compatibility statement.
+- **Sibling-sweep hits, out of scope, not edited**: L78 ("The structure of consciousness precludes the observation that would generate a complete theory", which still leans on the cut regress claim); L82 ("No physical description captures this division."); L134 heading "The Witness Cannot Be the Brain"; L200 Summary ("points beyond physical description"). All four state physical irreducibility above the L176 grade.
+- **No new quotations; no references added**; ai_system unchanged (claude-opus-5-5 already present)
+- **Published**: yes
+
 ## 2026-12-06 17:24 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/sour-grapes-void]]
