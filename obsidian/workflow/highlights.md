@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-05T08:11:59.879118'
+ai_modified: '2026-12-06T15:40:23.174399'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-05'
+modified: '2026-12-06'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-06: Model Selection, Parsimony, and What Dualism Owes
+
+Model selection is the strongest statistical case for parsimony, with conditional guarantees. Sober applies AIC to pain and c-fibre firing and sides with identity theory if dissociations prove rare. The dispute is live; the Map owes a probability model.
+
+**Type**: refinement  
+**Link**: [[parsimony-epistemology]]
+
+---
+
 ### 2026-12-05: Where Conscious Selection Parts Ways with Saad
 
 Saad says quantum interactionist dualism breaks Observational Closure: tests could tell it apart, though they "would be very hard to run in practice". The Map replies that mind starts no collapse, only picks its outcome, and flags the debt still open.
@@ -209,16 +218,6 @@ In a 37-country survey, over 70% said crying generally makes them feel better; a
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2121514558879576212  
 **Link**: [[weeping-void]]
-
----
-
-### 2026-11-13: Can Introspection Find the Moments of Selection?
-
-If consciousness selects among the alternatives decoherence leaves, could you catch it by watching yourself decide? On the evidence, no: self-observation cannot locate, time or confirm a selection. What survives is narrower: sorting decisions into kinds.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2121152347879485730  
-**Link**: [[self-observation-and-the-moments-of-selection]]
 
 ---
 
