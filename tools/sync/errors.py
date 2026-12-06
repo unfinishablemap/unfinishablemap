@@ -27,6 +27,9 @@ class SyncReport:
 
     broken_wikilinks: list[BrokenWikilink] = field(default_factory=list)
     slug_collisions: list[SlugCollision] = field(default_factory=list)
+    # Broken links in review/workflow files, stripped to plain text by design.
+    # Not errors; collected so the sync can report one summary line.
+    stripped_wikilinks: list[BrokenWikilink] = field(default_factory=list)
 
     @property
     def has_errors(self) -> bool:

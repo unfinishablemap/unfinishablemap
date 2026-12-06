@@ -250,6 +250,15 @@ def convert_obsidian_to_hugo(
 
                 converted_files.append(target_file)
 
+    if report.stripped_wikilinks:
+        log.warning(
+            "Stripped %d broken wikilinks (%d distinct targets) to plain text in "
+            "%d review/workflow files; enable DEBUG logging for tools.sync to list them",
+            len(report.stripped_wikilinks),
+            len({w.slug for w in report.stripped_wikilinks}),
+            len({w.source_file for w in report.stripped_wikilinks}),
+        )
+
     # Log slug collisions
     for c in report.slug_collisions:
         log.warning(
@@ -443,11 +452,17 @@ def convert_file(
                 "reviews" in source_path.parts or "workflow" in source_path.parts
             )
             if is_operational:
-                log.warning(
+                # Expected and frequent: one DEBUG line each, summarised once
+                # at the end of the sync (see convert_obsidian_to_hugo).
+                log.debug(
                     "Stripping broken wikilink [[%s]] in %s",
                     target,
                     source_path,
                 )
+                if report is not None:
+                    report.stripped_wikilinks.append(
+                        BrokenWikilink(source_file=source_path, target=target, slug=slug)
+                    )
                 return None
 
             # Content files: record error — target not found in content index
