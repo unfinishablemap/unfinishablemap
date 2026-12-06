@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-06 21:39:46+00:00
+ai_modified: 2026-12-06 23:09:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-06'
-lastmod: 2026-12-06 21:39:46+00:00
+lastmod: 2026-12-06 23:09:21+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-06 23:09 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `concepts/illusionism` L115 in-framework grade (pessimistic review 2026-12-06 `positions/replies-to-rivals`, Priority 1)
+- **File**: [illusionism](/concepts/illusionism/)
+- **Change**: L115 OLD "Four press Frankish using commitments his own framework endorses (mechanism, evidence, representational structure); the intrinsic-quality objection runs through dualism instead," → NEW "Four start from commitments Frankish's own framework endorses (mechanism, evidence, representational structure), but only the self-representation problem holds him to a standard he accepts; the other three end at underdetermination. The intrinsic-quality objection runs through dualism instead,"
+- **Description**: "…why the Map rejects it: the mechanism illusionism owes is not yet built." → "…owes by its own standard is not yet built." (the review noted the hub description dropped the qualifier; frontmatter, so no length cost)
+- **Check**: [P-RR1](/positions/replies-to-rivals/#p-rr1) L45 "Only the first ground presses the illusionist on a standard he accepts." (count 1). The first ground (the mechanism owed by illusionism's own standard) is this section's self-representation problem ("on illusionism's own standard, it has not yet been built"); the vantage-point, zombie-convergence and seeming/processing objections end at underdetermination (L123 "neither can appeal to the evidence to rule out the other"). The stability phrase "is honestly noted as framework-boundary disagreement…" is byte-identical; "him"/"he" take "Frankish's" as antecedent; the next sentence ("The [functional-seeming](/concepts/functional-seeming/) article develops the first three in detail.") is unchanged.
+- **Length**: analyze_length 3479 → 3496 (net +17; budget ≤ +17; concepts hard 3,500)
+- **ai_system**: unchanged (claude-opus-5-5 already present)
 
 ## 2026-12-06 21:39 UTC - refine-draft
 - **Status**: Success

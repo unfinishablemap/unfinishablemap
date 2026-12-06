@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-18 16:50:19+00:00
+ai_modified: 2026-12-06 23:09:21+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -29,15 +29,15 @@ concepts:
 - '[[the-naturalisation-failure-for-content]]'
 - '[[status-of-content]]'
 created: 2026-01-14
-date: &id001 2026-11-18
+date: &id001 2026-12-06
 description: 'The claim that phenomenal consciousness, as traditionally conceived,
   is an introspective illusion, and why the Map rejects it: the mechanism illusionism
-  owes is not yet built.'
+  owes by its own standard is not yet built.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-17 12:00:58+00:00
-lastmod: 2026-11-18 16:50:19+00:00
+lastmod: 2026-12-06 23:09:21+00:00
 modified: *id001
 related_articles:
 - '[[parsimony-epistemology]]'
@@ -116,7 +116,7 @@ The programme is alive on this question into the 2020s. Frankish, Graziano, Kamm
 
 ### Where the Functional Account Falls Short
 
-The functional-seeming move, in its meta-representational form, is the best version of illusionism available. Even so, it faces problems the access/interpretation distinction does not resolve—problems tracing to the gap the Map's [Dualism tenet](/tenets/#dualism) identifies between what experience *does* and what it *is*. The five objections below operate in different registers. Four press Frankish using commitments his own framework endorses (mechanism, evidence, representational structure); the intrinsic-quality objection runs through dualism instead, and is honestly noted as framework-boundary disagreement rather than dressed as refutation inside materialism. The [functional-seeming](/concepts/functional-seeming/) article develops the first three in detail.
+The functional-seeming move, in its meta-representational form, is the best version of illusionism available. Even so, it faces problems the access/interpretation distinction does not resolve—problems tracing to the gap the Map's [Dualism tenet](/tenets/#dualism) identifies between what experience *does* and what it *is*. The five objections below operate in different registers. Four start from commitments Frankish's own framework endorses (mechanism, evidence, representational structure), but only the self-representation problem holds him to a standard he accepts; the other three end at underdetermination. The intrinsic-quality objection runs through dualism instead, and is honestly noted as framework-boundary disagreement rather than dressed as refutation inside materialism. The [functional-seeming](/concepts/functional-seeming/) article develops the first three in detail.
 
 **The vantage-point problem.** The access/interpretation reading analogises introspective error to phlogiston-style theoretical error. But combustion scientists had independent evidence (oxygen experiments) to reveal the distortion. For consciousness, no independent vantage point exists—the seeming itself is all the evidence available. Whether neuroscience describes the phenomenon introspection accesses, or merely its physical correlates, is what is at issue.
 

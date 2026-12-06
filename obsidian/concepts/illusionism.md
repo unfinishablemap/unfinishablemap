@@ -1,10 +1,10 @@
 ---
 title: "Illusionism"
-description: "The claim that phenomenal consciousness, as traditionally conceived, is an introspective illusion, and why the Map rejects it: the mechanism illusionism owes is not yet built."
+description: "The claim that phenomenal consciousness, as traditionally conceived, is an introspective illusion, and why the Map rejects it: the mechanism illusionism owes by its own standard is not yet built."
 created: 2026-01-14
-modified: 2026-11-18
+modified: 2026-12-06
 human_modified: null
-ai_modified: 2026-11-18T16:50:19+00:00
+ai_modified: 2026-12-06T23:09:21+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -112,7 +112,7 @@ The programme is alive on this question into the 2020s. Frankish, Graziano, Kamm
 
 ### Where the Functional Account Falls Short
 
-The functional-seeming move, in its meta-representational form, is the best version of illusionism available. Even so, it faces problems the access/interpretation distinction does not resolve—problems tracing to the gap the Map's [[tenets#^dualism|Dualism tenet]] identifies between what experience *does* and what it *is*. The five objections below operate in different registers. Four press Frankish using commitments his own framework endorses (mechanism, evidence, representational structure); the intrinsic-quality objection runs through dualism instead, and is honestly noted as framework-boundary disagreement rather than dressed as refutation inside materialism. The [[functional-seeming]] article develops the first three in detail.
+The functional-seeming move, in its meta-representational form, is the best version of illusionism available. Even so, it faces problems the access/interpretation distinction does not resolve—problems tracing to the gap the Map's [[tenets#^dualism|Dualism tenet]] identifies between what experience *does* and what it *is*. The five objections below operate in different registers. Four start from commitments Frankish's own framework endorses (mechanism, evidence, representational structure), but only the self-representation problem holds him to a standard he accepts; the other three end at underdetermination. The intrinsic-quality objection runs through dualism instead, and is honestly noted as framework-boundary disagreement rather than dressed as refutation inside materialism. The [[functional-seeming]] article develops the first three in detail.
 
 **The vantage-point problem.** The access/interpretation reading analogises introspective error to phlogiston-style theoretical error. But combustion scientists had independent evidence (oxygen experiments) to reveal the distortion. For consciousness, no independent vantage point exists—the seeming itself is all the evidence available. Whether neuroscience describes the phenomenon introspection accesses, or merely its physical correlates, is what is at issue.
 
