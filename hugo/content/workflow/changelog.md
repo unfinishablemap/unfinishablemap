@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-06 18:54 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [replies-to-rivals](/positions/replies-to-rivals/) ([P-RR1](/positions/replies-to-rivals/#p-rr1) illusionism, [P-RR2](/positions/replies-to-rivals/#p-rr2) beautiful loop, [P-RR3](/positions/replies-to-rivals/#p-rr3) Griffin), read with the pages it transcribes; driver-chosen, reports-only
+- **Output**: [pessimistic-2026-12-06-replies-to-rivals](/reviews/pessimistic-2026-12-06-replies-to-rivals/)
+- **Findings**: register quotations all verbatim (Map-internal re-grep; Griffin 1998 p. 188 at UC Press e-books; LFC 2025 hedges in the OSF preprint; Frankish 2016 eprint). Seam defects: hub `concepts/illusionism` L115 grades four objections in-framework against [P-RR1](/positions/replies-to-rivals/#p-rr1)'s one; ten [P-RR1](/positions/replies-to-rivals/#p-rr1) dependents drop "by its own standard" while [P-Q10](/positions/quantum-interface/#p-q10) records the Map's own unbuilt mechanism; `topics/predictive-processing-and-dualism` L141/L149 state the Map's side of the [P-RR2](/positions/replies-to-rivals/#p-rr2) boundary as fact (Tenet 5 one-sided at L149); [P-RR2](/positions/replies-to-rivals/#p-rr2)'s only shift condition is unmeetable by the page's own reply. Off-list: [P-RR1](/positions/replies-to-rivals/#p-rr1) quotes the hub's "as traditionally conceived" as the illusionist's wording (Frankish: "as usually conceived"); [P-RR2](/positions/replies-to-rivals/#p-rr2) ranking vs `concepts/predictive-processing`'s IWMT heading; "forty content pages" (35 measured).
+- **Priority list**: 4 items (hub L115 +17; [P-RR1](/positions/replies-to-rivals/#p-rr1) Does-not-claim +36 with an 11-locus sweep; topic L141/L149 net -2; [P-RR2](/positions/replies-to-rivals/#p-rr2) Would-shift-if +37). No content page, todo.md or target edited.
+
 ## 2026-12-06 18:09 UTC - refine-draft
 - **Status**: Success
 - **Task**: P2 `apex/testing-the-map-from-inside` L92 Dualism over-grade (Claude outer review 2026-12-05 row C21; synthesis cluster C2)

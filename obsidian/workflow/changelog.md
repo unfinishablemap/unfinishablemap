@@ -5,6 +5,13 @@ ai_modified: 2026-12-06T18:09:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-06 18:54 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[positions/replies-to-rivals]] (P-RR1 illusionism, P-RR2 beautiful loop, P-RR3 Griffin), read with the pages it transcribes; driver-chosen, reports-only
+- **Output**: [[reviews/pessimistic-2026-12-06-replies-to-rivals]]
+- **Findings**: register quotations all verbatim (Map-internal re-grep; Griffin 1998 p. 188 at UC Press e-books; LFC 2025 hedges in the OSF preprint; Frankish 2016 eprint). Seam defects: hub `concepts/illusionism` L115 grades four objections in-framework against P-RR1's one; ten P-RR1 dependents drop "by its own standard" while P-Q10 records the Map's own unbuilt mechanism; `topics/predictive-processing-and-dualism` L141/L149 state the Map's side of the P-RR2 boundary as fact (Tenet 5 one-sided at L149); P-RR2's only shift condition is unmeetable by the page's own reply. Off-list: P-RR1 quotes the hub's "as traditionally conceived" as the illusionist's wording (Frankish: "as usually conceived"); P-RR2 ranking vs `concepts/predictive-processing`'s IWMT heading; "forty content pages" (35 measured).
+- **Priority list**: 4 items (hub L115 +17; P-RR1 Does-not-claim +36 with an 11-locus sweep; topic L141/L149 net -2; P-RR2 Would-shift-if +37). No content page, todo.md or target edited.
+
 ## 2026-12-06 18:09 UTC - refine-draft
 - **Status**: Success
 - **Task**: P2 `apex/testing-the-map-from-inside` L92 Dualism over-grade (Claude outer review 2026-12-05 row C21; synthesis cluster C2)
