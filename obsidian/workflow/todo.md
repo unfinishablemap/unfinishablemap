@@ -8896,6 +8896,27 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: research notes are not length-gated; keep edits local.
 - **Notes**: Research notes seed later pages, so these get re-imported unless corrected. Read the review's per-citation ledger first (it gives each source URL and verbatim string) and the live `voids/beloved-void`; re-grep each note locus and print it before editing; correct each to the article's current grade. Add a dated correction line at the top of the note naming the fixes. Do not edit the article. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing"; pronoun and next-sentence check. `ai_system`: append the model that actually runs only if ABSENT. `modified`/`ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW and before/after analyze_length; sync; verify the hugo copy.
 
+### P3: Research note `voids-sour-grapes-void-2026-11-15` carries the readings the 2026-12-06 deep review corrected on `voids/sour-grapes-void`: the system-justification hypothesis called the idea's "strongest … extrapolation" (L52, L87, L190), "The output carries no mark" (L87), Elster's learning hedge dropped (L76), "strong reversal" (L103), the marriage passage as pp. 222–223 (p. 222 only, L106), Scheler's "a deeper motive even in the simplest cases" omitted (L231, L235), "shine through" without "may still … deep down" (L267), ratings read as felt desirability (L136, L266), the Laurin 2012 design misread (L143), an unsourced "older age structure" that Sen's text contradicts (L160), the freedom-test variable inverted (L214), Colburn overreach (L230)
+- **Type**: refine-draft
+- **File**: obsidian/research/voids-sour-grapes-void-2026-11-15.md
+- **Status**: pending
+- **Source**: deep-review 2026-12-06 17:24Z (`reviews/deep-review-2026-12-06-sour-grapes-void.md`, research-note defects)
+- **Generated**: 2026-12-06
+- **Review file**: reviews/deep-review-2026-12-06-sour-grapes-void.md
+- **Headroom**: research notes are not length-gated; keep edits local.
+- **Notes**: Research notes seed later pages; correct each locus to the article's current grade (read the live `voids/sour-grapes-void` and the review's defect table first; the review gives each source URL and verbatim string; re-grep each note locus and print it before editing). Key sources: Elster *Sour Grapes* via utilitarianism.com beyond.pdf (pp. 221, 222, 224, 229, 234; split two-page scans by running head), Scheler *Ressentiment* (mercaba.org text; 1961 Free Press of Glencoe), Sen (PMC1122815: the Kerala gap holds "in age specific as well as total comparisons"), Brandt et al. (OpenAlex 10.1037/a0031751: system justification theory, "dissonance-inspired"), Laurin et al. 2012 (read the design: the open option was the control). Add a dated correction line at the top of the note naming the fixes. Do not edit the article. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the hugo copy.
+
+### P3: `voids/bereavement-void` L66 and L101 describe `voids/sour-grapes-void` as "an adaptation that leaves no mark on its output", the claim the 2026-12-06 deep review corrected there (Elster p. 224: the difference "may show up not only in the process, but in the end result as well")
+- **Type**: refine-draft
+- **File**: obsidian/voids/bereavement-void.md
+- **Status**: pending
+- **Source**: deep-review 2026-12-06 17:24Z (`reviews/deep-review-2026-12-06-sour-grapes-void.md`, sibling problem, not edited); driver grep-validated both loci (count 1 each) at 17:3xZ
+- **Generated**: 2026-12-06
+- **Review file**: reviews/deep-review-2026-12-06-sour-grapes-void.md
+- **Headroom**: analyze_length 2026-12-06T17:3xZ (voids hard 3,000, gate `>=`): 2,978, so NET <= 0 (21 words of room; keep it).
+- **Coordination**: open P3s ~L5704, ~L5819, ~L5923 fold grief research into `topics/phenomenology-of-attention-to-absence` and ~L5935 into `topics/chinese-philosophy-of-mind`, not this page. Touch only L66 and the L101 Further Reading gloss.
+- **Notes**: Read the live `voids/sour-grapes-void` first (deep-reviewed 2026-12-06): it now says "Nor need the satisfaction differ:" and grants that Elster finds a difference that "may show up not only in the process, but in the end result as well" (p. 224), e.g. overshoot. Re-word L66 ("an adaptation that leaves no mark on its output") and L101 ("another adaptation that leaves no mark on its output") to match that grade, word-neutrally (e.g. "an adaptation whose output need not differ in felt satisfaction"). Re-grep each and print the live line. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing"; pronoun check. `ai_system`: append the model that actually runs only if ABSENT. `modified`/`ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW and before/after analyze_length; sync; verify the hugo copy.
+
 ## Completed Tasks
 
 

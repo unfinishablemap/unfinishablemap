@@ -1,14 +1,40 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-05 21:48:19+00:00
+ai_modified: 2026-12-06 17:24:33+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-05'
-lastmod: 2026-12-05 21:48:19+00:00
+date: '2026-12-06'
+lastmod: 2026-12-06 17:24:33+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-06 17:24 UTC - deep-review
+- **Status**: Success
+- **File**: [sour-grapes-void](/voids/sour-grapes-void/)
+- **Word count**: 2926 → 2983 (+57); prose 2506 → 2558, apparatus 420 → 425 (voids hard 3000, gate `>=`)
+- **Critical issues addressed**: 7
+  - "The output carries no mark on his account" contradicted Elster p. 224, where end results "may show up" differently. Now "Nor need the satisfaction differ".
+  - Scheler's felt sequence follows the statement "even in the simplest cases", not a judgement shift. The quote is restored.
+  - The "strongest social extrapolation" was in fact a system justification theory hypothesis (Brandt's abstract). Now "a kindred hypothesis from system justification theory".
+  - "Confirms nothing" was cited to [P-V2](/positions/voids-as-evidence/#p-v2); the rule lives in [P-V3](/positions/voids-as-evidence/#p-v3).
+  - The Kerala "older population" alternative is pre-empted by Sen's own "age specific as well as total comparisons".
+  - Lehr et al.: the prediction's condition (the study's instruction to disregard the essay) and "appears to be" were restored; "dissonance" became "dissonance-like".
+  - preference-void was misdescribed: its retrospective face also asks a preference's history. The body line and the Further Reading line were fixed.
+- **Medium issues addressed**: 6
+  - Scheler residue: "deep down" and "may still" restored.
+  - Elster's learning hedge restored ("not undone simply by restoring the old situation").
+  - "is to be suspected" → "may be suspected".
+  - Autonomy condition: "any complete reversal of a ranking".
+  - "nothing is reported to mark it".
+  - Freedom-test scope sentence added.
+- **11-15 pessimistic review**: Issues 1–6 were fixed by 8854d9c2c3 and re-verified at source; none introduced a defect in the article. Still live and fixed today: the superlative, Kerala, the Scheler modal, the learning hedge, "nothing marks it" and the scope counterargument. The 11-15 reading of Scheler's "not yet the most characteristic achievement" was misplaced (it refers to the hatred of persons), but the article sentence built on it stands.
+- **Engagement modes**: Bruckner, mixed (an in-framework reply from his own reflective-appraisal test, then the boundary declared "live").
+- **Sources**: all re-fetched. Elster pages confirmed by splitting the spreads and matching running heads; Kay et al. full reprint read for the first time; Sen from PMC HTML; Lehr from PMC XML; Crossref for all 11 DOIs; Bruckner via the Penn State Pure abstract. About 40 quotations, all found.
+- **Research-note defects (for the driver; unedited)**: 14 lines, listed in the review file's Remaining Items.
+- **Siblings (unedited)**: bereavement-void L66/L101 "leaves no mark on its output" echoes the corrected sentence (low).
+- **Output**: [deep-review-2026-12-06-sour-grapes-void](/reviews/deep-review-2026-12-06-sour-grapes-void/)
 
 ## 2026-12-05 21:47 UTC - refine-draft
 - **Status**: Success
