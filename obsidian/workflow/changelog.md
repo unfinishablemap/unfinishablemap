@@ -5,6 +5,19 @@ ai_modified: 2026-12-06T20:18:01+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-06 21:25 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/weeping-void]]
+- **Trigger**: driver override (selector never reaches `voids/`); first deep review; prior pessimistic-2026-11-13 read as a checklist
+- **Word count**: 2969 → 2990 (+21; voids hard 3,000, gate `>=`). Prose 2,435 → 2,449; Further Reading 98 → 99; References 436 → 442
+- **Critical issues addressed**: 10 (will-gap close contradicted by Simons' own survey; "Probably" dropped from the V&B trigger; "could not have known" contradicted by the repeated stimulations; Agron's provocation-game condition dropped; Zickfeld & Wróbel graded as a preprint though published in SPPC 18(1) e12921; Schildkrout title; Simons year 2012 → 2013; Rasini pp. 130–132 → 130–133; "cannot tell" / "cannot be read" hardened from "may be misperceived"; "a tear does not carry its own valence" contradicted by Provine's "Tearing signaled sadness")
+- **Medium issues addressed**: 4 ("leading" review twice; orphan inline Vingerhoets 2013; "explains the divergence" → "offers explanations for"; interoceptive-void gloss "partial")
+- **11-13 fixes that were themselves defects**: "what the sources report is indirection"; "cannot tell help from recovery" (kept by the 11-13 refine)
+- **Engagement classification**: physicalist reading of the letter case: Mode Three (boundary marked; tears not counted as evidence either way)
+- **Enhancements made**: 4
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [[reviews/deep-review-2026-12-06-weeping-void]]
+
 ## 2026-12-06 20:18 UTC - refine-draft
 - **Status**: Success
 - **Task**: P2 `topics/phenomenology-of-linguistic-failure` L113/L115/L123 felt effort read as proof of causation, plus tip-of-the-tongue and satiation folds (optimistic-2026-12-05-language-wing, Priority List item 1, parts a–f)
