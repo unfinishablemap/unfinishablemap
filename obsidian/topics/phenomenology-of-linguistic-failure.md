@@ -2,9 +2,9 @@
 title: "The Phenomenology of Linguistic Failure"
 description: "What it feels like when words fail—the distinct experiential signatures of linguistic breakdown and what they reveal about consciousness under dualism."
 created: 2026-04-13
-modified: 2026-11-19
+modified: 2026-12-06
 human_modified:
-ai_modified: 2026-11-19T02:56:17+00:00
+ai_modified: 2026-12-06T20:16:01+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -80,7 +80,7 @@ This is the experience of standing before what Wittgenstein called the mystical:
 
 ### Degradation Through Repetition
 
-A subtler mode that emerges over time. You successfully articulate something—once. The sentence captures the meaning. But as you repeat it, explain it, teach it, the words begin to feel hollow. The meaning drains away with use, and what remains is a verbal formula that sounds right but no longer connects to anything. Semantic satiation—the known effect where a word repeated enough times loses its meaning—is the trivial version. The deeper phenomenon is how an entire formulation can lose its grip on the insight it once expressed.
+A subtler mode that emerges over time. You successfully articulate something—once. The sentence captures the meaning. But as you repeat it, explain it, teach it, the words begin to feel hollow. The meaning drains away with use, and what remains is a verbal formula that sounds right but no longer connects to anything. Semantic satiation—the known effect where a word repeated enough times loses its meaning—is the trivial version. About two-thirds of participants copying words over and over reported a word coming to feel peculiar, some saying words lost their meaning, yet later recognised those words no worse than the rest (Moulin et al. 2021). Başoğlu (2026) argues for the deflationary reading: the options chosen most often concerned spelling and handwriting, and adaptation below the level of meaning explains the change better than meaning draining away. The study did not measure loss of meaning directly, so whether meaning itself drains remains open. The deeper phenomenon is how an entire formulation can lose its grip on the insight it once expressed.
 
 This suggests that linguistic meaning, at least for phenomenally rich content, is partly constituted by the act of first articulation. The inaugural expression draws on a living felt sense. Subsequent repetitions operate on the linguistic object rather than the meaning—playing back a recording rather than performing the music.
 
@@ -93,6 +93,8 @@ These five modes are not merely curiosities. Their structure carries philosophic
 If linguistic failure were always a matter of limited vocabulary, we would expect the phenomenology to be uniform: "I don't have the right word." But the modes differ qualitatively. Dissolution feels nothing like approximation. Muteness feels nothing like mismatch. This diversity suggests that the relationship between consciousness and language is not a simple channel with variable bandwidth but a complex interface where different types of content fail in different ways depending on their structure.
 
 The approximation struggle implies content with specifiable dimensions that language merely lacks the resolution to capture. Dissolution implies content bound to non-discursive states. Muteness implies content with no linguistic correlate at all. These are different relationships between experience and expression, not different degrees of the same deficiency.
+
+The [[transit-void|tip-of-the-tongue state]] calibrates the typology: there the failure is known to be retrieval of a word the speaker knows. Its signature is partial access to the word's form, often its first letter, and resolution mid-episode about half the time (Brown 1991). As described here, none of the five modes shows that signature: the approximation struggle has no target word to half-retrieve, and muteness has no form to glimpse. The contrast separates the modes from retrieval failure without by itself showing their content to be non-linguistic.
 
 ### Failure Has Its Own Phenomenology
 
@@ -108,11 +110,11 @@ Linguistic failure concentrates in specific domains. Physical objects, spatial r
 
 If [[language-and-consciousness|language is a physical-functional phenomenon]]—as Chalmers's (1996) zombie argument dramatises—then its failure at the boundary of the phenomenal is expected under dualism. Language handles the physical-functional domain because it belongs to that domain. It falters at phenomenal content because that content belongs to a different domain, one that language can gesture toward but not enter.
 
-## The Attempt as Evidence
+## The Attempt and Agency
 
-The attempt to articulate—even when it fails—reveals something the [[tenets#^bidirectional-interaction|Bidirectional Interaction tenet]] predicts. Searching for words, trying formulations, rejecting approximations: these are acts of conscious agency directed at the physical apparatus of speech. Consciousness is not passively receiving reports of failure from its language module. It is actively working the interface, pushing against limits, generating candidates and evaluating them against a standard it holds but cannot fully externalise.
+The attempt to articulate—even when it fails—reveals something the [[tenets#^bidirectional-interaction|Bidirectional Interaction tenet]] predicts. Searching for words, trying formulations, rejecting approximations: on the Map's reading, these are acts of conscious agency directed at the physical apparatus of speech, consciousness working the interface rather than passively receiving reports of failure from a language module, pushing against limits, generating candidates and evaluating them against a standard it holds but cannot fully externalise.
 
-This active character distinguishes linguistic failure from mere inability. You are not simply unable to speak—you are trying and failing, and the trying is itself conscious work. An [[epiphenomenalism|epiphenomenal]] consciousness could not try. It could at most watch itself failing, but the experience of *effort* in the search for words—the sense that you are steering the process even when it goes nowhere—implies causal participation.
+This active character distinguishes linguistic failure from mere inability. You are not simply unable to speak—you are trying and failing, and the trying is itself conscious work. An [[epiphenomenalism|epiphenomenalist]] can grant this phenomenology whole and deny only its causal character: a common neural cause could produce both the search and the sense that you are steering it even when it goes nowhere. The felt *effort* fits conscious agency without proving it, since consciousness cannot [[agency-void#The Verification Circularity|verify its own causal power from inside]]. The Map holds the causal reading as a commitment, on [[tenets#^bidirectional-interaction|Tenet 3]]'s grounds of [[self-stultification]] and indirect evidence, rather than on the feeling.
 
 ## Relation to Site Perspective
 
@@ -120,7 +122,7 @@ The phenomenology of linguistic failure connects to The Unfinishable Map's [[ten
 
 **[[tenets#^dualism|Dualism]]** gains a reading and no evidence. The structured diversity of failure modes—approximation, dissolution, muteness, mismatch, degradation—maps onto a picture where consciousness contains content of fundamentally different character from what language can encode. If consciousness were nothing beyond neural-linguistic processing, the question of why some content resists expression while other content does not would require explanation in purely computational terms. The dualist reading is more direct—phenomenal content is ontologically distinct from the physical-functional structures language operates on—but a computational account of why some content resists encoding is not excluded, so the pattern does not discriminate.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** is visible in the effortful character of the search for words. The felt sense of steering expression, evaluating candidates, and recognising failure requires consciousness to causally interact with linguistic processes. The experience of *trying to say something* is among the most vivid instances of [[consciousness-and-language-interface|consciousness acting on the physical world through language]].
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** likewise gains a reading, not evidence, from the effortful character of the search for words. On the tenet's reading, the felt sense of steering expression, evaluating candidates, and recognising failure is consciousness causally interacting with linguistic processes; an epiphenomenalist reads the same effort as accompaniment, and the choice rests on the tenet's grounds, not the feeling. The experience of *trying to say something* is among the most vivid candidate instances of [[consciousness-and-language-interface|consciousness acting on the physical world through language]].
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies to the temptation to dismiss ineffability as mere vocabulary limitation. The parsimonious story—we just need better words—fails to account for dissolution, where the content is destroyed by the attempt to capture it, or for muteness, where no starting point exists. These modes suggest the limits are structural, not contingent, and the simpler explanation is inadequate.
 
@@ -144,3 +146,6 @@ The phenomenology of linguistic failure connects to The Unfinishable Map's [[ten
 3. Nagel, T. (1974). "What Is It Like to Be a Bat?" *The Philosophical Review*, 83(4), 435-450.
 4. Levine, J. (1983). "Materialism and Qualia: The Explanatory Gap." *Pacific Philosophical Quarterly*, 64, 354-361.
 5. Chalmers, D.J. (1996). *The Conscious Mind: In Search of a Fundamental Theory*. Oxford University Press.
+6. Brown, A.S. (1991). "A review of the tip-of-the-tongue experience." *Psychological Bulletin*, 109(2), 204-223. https://doi.org/10.1037/0033-2909.109.2.204
+7. Moulin, C.J.A., Bell, N., Turunen, M., Baharin, A., & O'Connor, A.R. (2021). "The the the the induction of jamais vu in the laboratory: Word alienation and semantic satiation." *Memory*, 29(7), 933-942. https://doi.org/10.1080/09658211.2020.1727519
+8. Başoğlu, Y.R. (2026). "Semantic satiation and perceiving meanings." *Phenomenology and the Cognitive Sciences*. https://doi.org/10.1007/s11097-026-10195-7
