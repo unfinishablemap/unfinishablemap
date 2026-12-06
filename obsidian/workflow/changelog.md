@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-06T20:18:01+00:00
+ai_modified: 2026-12-06T21:39:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-06 21:39 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `topics/consciousness-and-language-interface` L70 Wernicke's aphasia as a zombie parallel (optimistic review 2026-12-05 language wing, Concern 2 / Priority 3; carry-forward of pessimistic 2026-09-02 Issue 3)
+- **File**: [[consciousness-and-language-interface]]
+- **Change**: L70 OLD "**Wernicke's aphasia** impairs comprehension while preserving fluent (but meaningless) speech production. Patients produce grammatically structured sentences with no semantic content. This dissociation is revealing: the computational machinery of language production operates without the conscious grasp of meaning, paralleling the zombie scenario in a clinically observable form." → NEW "**Wernicke's aphasia** impairs comprehension but spares fluent speech: rate, rhythm and grammar can be normal, yet the speech makes little sense and patients miss their own errors. One production channel runs open-loop, cut off from the grasp of meaning while the conscious speaker remains."
+- **Source check**: Lui & Wroten, "Wernicke Aphasia", StatPearls (PMID 28722980, NBK441951), abstract via Europe PMC: "fluent yet nonsensical speech"; "speech may have a normal rate, rhythm, and grammar"; "do not recognize their speech errors" (all grepped verbatim). The old "sentences with no semantic content" overstated it, and "operates without the conscious grasp of meaning, paralleling the zombie scenario" put the user outside the loop, against the next paragraph (L72: all aphasia types preserve phenomenal awareness; what varies is the interface). New wording mirrors `apex/tool-that-cannot-say-its-user` L62 ("one production channel running open-loop … though the user remains") and drops the zombie parallel.
+- **Length**: analyze_length 3993 → 3991 (net -2; NET <= 0 required, topics hard 4,000)
+- **ai_system**: appended claude-opus-5-5 (absent)
 
 ## 2026-12-06 21:25 UTC - deep-review
 - **Status**: Success

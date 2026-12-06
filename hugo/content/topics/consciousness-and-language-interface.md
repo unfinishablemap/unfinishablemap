@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-10-07 12:21:40+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1
+ai_modified: 2026-12-06 21:39:46+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
 - /topics/consciousness-and-language-interface/
@@ -19,7 +19,7 @@ concepts:
 - '[[dualism]]'
 - '[[metacognition]]'
 created: 2026-02-01
-date: &id001 2026-04-06
+date: &id001 2026-12-06
 description: Consciousness and language are separable but interact bidirectionally
   through a lossy channel. Dualism predicts this separability—pre-verbal cognition,
   aphasia, and the ineffability of qualia support it.
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-14 18:22:39+00:00
-lastmod: 2026-10-07 12:21:40+00:00
+lastmod: 2026-12-06 21:39:46+00:00
 modified: *id001
 related_articles:
 - '[[language-recursion-and-consciousness]]'
@@ -71,7 +71,7 @@ Aphasia—the loss or impairment of language following brain damage—provides t
 
 **Broca's aphasia** impairs production while largely preserving comprehension. These patients understand language but cannot articulate responses fluently. Their conscious experience—including the frustration of knowing what they want to say but being unable to say it—is vivid testimony to the separability of phenomenal awareness from linguistic output. The *experience* of having thoughts without words is itself a phenomenal datum.
 
-**Wernicke's aphasia** impairs comprehension while preserving fluent (but meaningless) speech production. Patients produce grammatically structured sentences with no semantic content. This dissociation is revealing: the computational machinery of language production operates without the conscious grasp of meaning, paralleling the zombie scenario in a clinically observable form.
+**Wernicke's aphasia** impairs comprehension but spares fluent speech: rate, rhythm and grammar can be normal, yet the speech makes little sense and patients miss their own errors. One production channel runs open-loop, cut off from the grasp of meaning while the conscious speaker remains.
 
 The differential pattern across aphasia types is significant. If language constituted consciousness, different aphasias should produce different *kinds* of consciousness impairment. They do not. All aphasia types preserve phenomenal awareness, emotional experience, and intentional behaviour. What varies is the *interface*—which channels between consciousness and language remain open—not the presence or character of consciousness itself.
 
