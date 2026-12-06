@@ -1,10 +1,16 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
 
-<div id="searchbox"></div>
-<div id="stats"></div>
+{{ partial "pagefind-assets.html" . }}
+
+<pagefind-input placeholder="Search The Unfinishable Map..." autofocus></pagefind-input>
+<div id="search-filters">
+    <pagefind-filter-dropdown filter="section" label="Section"></pagefind-filter-dropdown>
+</div>
+<pagefind-summary></pagefind-summary>
+
 <div id="default-content">
-    <p>Search across all articles, concepts, tenets, and research on The Unfinishable Map.</p>
+    <p>Search across all articles, concepts, tenets, positions, arguments, and voids on The Unfinishable Map. Research notes are browsable from the <a href="/research/">Research</a> section.</p>
     <h3>Sections</h3>
     <ul>
         <li><a href="/apex/">Apex Articles</a> — Synthesis pieces integrating multiple topics</li>
@@ -17,199 +23,49 @@
         <li><a href="/research/">Research</a> — AI research notes</li>
     </ul>
 </div>
-<div id="hits"></div>
-<div id="pagination"></div>
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/instantsearch.css@8/themes/satellite-min.css">
+<pagefind-results show-sub-results max-sub-results="3"></pagefind-results>
+
 <style>
-    #searchbox {
-        margin-bottom: 1rem;
-    }
-    #stats {
-        margin-bottom: 1rem;
-        font-size: 0.875rem;
-        color: var(--pico-muted-color);
-    }
-    .ais-Hits-item {
-        display: block !important;
-        padding-top: 1.0rem;
-        margin-bottom: 0.0rem;
-        padding-bottom: 1.0rem;
-        border-bottom: 1px solid var(--pico-muted-border-color);
-    }
-    .hit-title {
-        display: block;
-        font-size: 1.1rem;
-        margin-bottom: 0.5rem;
-    }
-    .hit-title a {
-        text-decoration: none;
-    }
-    .hit-title a:hover {
-        text-decoration: underline;
-    }
-    .hit-content {
-        display: block;
-        font-size: 0.9rem;
-        line-height: 1.5;
-    }
-    .ais-Highlight-highlighted,
-    .ais-Snippet-highlighted {
-        background-color: #ffeb3b;
-        font-style: normal;
-    }
-    [data-theme="dark"] .ais-Highlight-highlighted,
-    [data-theme="dark"] .ais-Snippet-highlighted {
-        background-color: #5d4e00;
-        color: #fff;
-    }
-    /* Dark mode overrides for InstantSearch */
-    [data-theme="dark"] .ais-Hits-item {
-        background: transparent;
-        color: var(--pico-color);
-    }
-    [data-theme="dark"] .hit-title a {
-        color: var(--pico-primary);
-    }
-    [data-theme="dark"] .hit-content {
-        color: var(--pico-color);
-    }
-    [data-theme="dark"] .ais-SearchBox-input {
-        background: var(--pico-background-color);
-        color: var(--pico-color);
-        border-color: var(--pico-muted-border-color);
-    }
-    [data-theme="dark"] .ais-Pagination-link {
-        background: transparent;
-        color: var(--pico-color);
-    }
-    #pagination {
-        margin-top: 2rem;
-    }
-    .ais-Pagination-list {
-        display: flex;
-        gap: 0.5rem;
-        list-style: none;
-        padding: 0;
-        justify-content: center;
-    }
-    .ais-Pagination-item {
-        padding: 0;
-    }
-    .ais-Pagination-link {
-        display: block;
-        padding: 0.5rem 0.75rem;
-        border: 1px solid var(--pico-muted-border-color);
-        border-radius: 0.25rem;
-        text-decoration: none;
-    }
-    .ais-Pagination-item--selected .ais-Pagination-link {
-        background-color: var(--pico-primary);
-        color: var(--pico-primary-inverse);
-        border-color: var(--pico-primary);
-    }
-    /* Reset Pico form styles for Algolia */
-    .ais-SearchBox-form {
-        margin-bottom: 0;
-    }
-    .ais-SearchBox-input {
-        width: 100%;
-        padding: 0.75rem 1rem;
-        font-size: 1rem;
-        border: 1px solid var(--pico-muted-border-color);
-        border-radius: 0.25rem;
-        background: var(--pico-background-color);
-        color: var(--pico-color);
-    }
-    .ais-SearchBox-input:focus {
-        outline: none;
-        border-color: var(--pico-primary);
-    }
-    .ais-SearchBox-submit,
-    .ais-SearchBox-reset {
-        display: none;
-    }
+    pagefind-input { display: block; margin-bottom: 0.75rem; }
+    #search-filters { margin-bottom: 0.75rem; }
+    pagefind-summary { display: block; margin-bottom: 1rem; font-size: 0.875rem; color: var(--pico-muted-color); }
 </style>
 
-<script src="https://cdn.jsdelivr.net/npm/algoliasearch@4/dist/algoliasearch-lite.umd.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/instantsearch.js@4/dist/instantsearch.production.min.js"></script>
 <script>
-    const searchClient = algoliasearch('71VRNDJ4NN', 'b3a456437e5a7d92dd5456379a582e1f');
-    const indexName = 'netlify_03578143-dfaf-49c4-9260-251969991cf4_main_all';
+    // Support /search/?q=... (links and old bookmarks): seed the input once
+    // the component has rendered, and keep the URL in sync as the user types.
+    (function () {
+        const params = new URLSearchParams(window.location.search);
+        const defaultContent = document.getElementById('default-content');
+        const host = document.querySelector('pagefind-input');
 
-    // Check for ?q= parameter from home page redirect
-    const urlParams = new URLSearchParams(window.location.search);
-    const initialQuery = urlParams.get('q') || '';
-
-    const defaultContent = document.getElementById('default-content');
-
-    const search = instantsearch({
-        indexName: indexName,
-        searchClient,
-        routing: true,
-        initialUiState: {
-            [indexName]: {
-                query: initialQuery,
-            },
-        },
-        searchFunction(helper) {
-            const query = helper.state.query;
-            const hasQuery = query && query.trim().length > 0;
-            defaultContent.style.display = hasQuery ? 'none' : 'block';
-            document.getElementById('hits').style.display = hasQuery ? 'block' : 'none';
-            document.getElementById('pagination').style.display = hasQuery ? 'block' : 'none';
-            if (hasQuery) {
-                helper.search();
+        function wire(input) {
+            const sync = () => {
+                const q = input.value.trim();
+                defaultContent.style.display = q ? 'none' : 'block';
+                const url = new URL(window.location.href);
+                if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+                history.replaceState(null, '', url);
+            };
+            input.addEventListener('input', sync);
+            const initial = params.get('q');
+            if (initial) {
+                input.value = initial;
+                input.dispatchEvent(new Event('input', { bubbles: true }));
             }
-        },
-    });
+        }
 
-    let debounceTimerId;
-    search.addWidgets([
-        instantsearch.widgets.searchBox({
-            container: '#searchbox',
-            placeholder: 'Search The Unfinishable Map...',
-            autofocus: true,
-            queryHook(query, refine) {
-                clearTimeout(debounceTimerId);
-                debounceTimerId = setTimeout(() => refine(query), 500);
-            },
-        }),
-        instantsearch.widgets.stats({
-            container: '#stats',
-            templates: {
-                text: ({ nbHits, processingTimeMS, query }) => {
-                    if (!query) return '';
-                    return `${nbHits} results found in ${processingTimeMS}ms`;
-                },
-            },
-        }),
-        instantsearch.widgets.hits({
-            container: '#hits',
-            templates: {
-                item: (hit, { html, components }) => {
-                    const cleanTitle = hit.title ? hit.title.replace(/ \| The Unfinishable Map$/, '') : 'Untitled';
-                    return html`
-                        <div class="hit-title">
-                            <a href="${hit.url}">${cleanTitle}</a>
-                        </div>
-                        ${hit.content ? html`
-                            <div class="hit-content">
-                                ${components.Snippet({ hit, attribute: 'content' })}
-                            </div>
-                        ` : ''}
-                    `;
-                },
-                empty: (results, { html }) => html`
-                    <p>No results found for "<strong>${results.query}</strong>".</p>
-                `,
-            },
-        }),
-        instantsearch.widgets.pagination({
-            container: '#pagination',
-        }),
-    ]);
-
-    search.start();
+        customElements.whenDefined('pagefind-input').then(() => {
+            const find = () => host.querySelector('input');
+            const input = find();
+            if (input) return wire(input);
+            const obs = new MutationObserver(() => {
+                const el = find();
+                if (el) { obs.disconnect(); wire(el); }
+            });
+            obs.observe(host, { childList: true, subtree: true });
+        });
+    })();
 </script>
 {{ end }}

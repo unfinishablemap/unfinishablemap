@@ -1,0 +1,37 @@
+<!-- Pagefind search UI (index built post-Hugo by scripts/build.py) -->
+<link rel="stylesheet" href="/pagefind/pagefind-component-ui.css">
+<script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+<style>
+    /* Map Pagefind's theme variables onto Pico so light/dark both follow the site toggle */
+    pagefind-searchbox, pagefind-input, pagefind-results, pagefind-summary,
+    pagefind-filter-pane, pagefind-filter-dropdown {
+        --pf-font: var(--pico-font-family);
+        --pf-text: var(--pico-color);
+        --pf-text-secondary: var(--pico-color);
+        --pf-text-muted: var(--pico-muted-color);
+        --pf-background: var(--pico-background-color);
+        --pf-border: var(--pico-muted-border-color);
+        --pf-border-focus: var(--pico-primary);
+        --pf-outline-focus: var(--pico-primary);
+        --pf-border-radius: var(--pico-border-radius);
+        --pf-hover: color-mix(in srgb, var(--pico-primary) 14%, transparent);
+        --pf-mark: var(--pico-primary);
+        --pf-input-font-size: 1rem;
+        --pf-searchbox-max-width: 100%;
+        --pf-dropdown-z-index: 50;
+    }
+    [data-theme="dark"] pagefind-searchbox, [data-theme="dark"] pagefind-results,
+    [data-theme="dark"] pagefind-input {
+        --pf-background: var(--pico-card-background-color, var(--pico-background-color));
+    }
+    /* Pagefind marks matches by text colour only; make them stand out without a background */
+    pagefind-searchbox mark, pagefind-results mark {
+        background: transparent !important;
+        padding: 0 !important;
+        font-weight: 600 !important;
+    }
+    /* Pico styles bare <input>/<a> globally; keep its margins out of Pagefind's widgets */
+    pagefind-searchbox input, pagefind-input input {
+        margin-bottom: 0;
+    }
+</style>

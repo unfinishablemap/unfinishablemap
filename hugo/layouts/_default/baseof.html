@@ -50,9 +50,6 @@
     <!-- Font Awesome for social icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <!-- Algolia Autocomplete CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-theme-classic@1.9.3/dist/theme.min.css">
-
     <!-- Sortable tables -->
     <script src="https://cdn.jsdelivr.net/npm/table-sort-js/table-sort.min.js"></script>
 
@@ -281,63 +278,6 @@
             content: " ▼";
             font-size: 0.7em;
         }
-
-        /* Algolia Autocomplete on home page - match search page styling */
-        .aa-Autocomplete {
-            width: 100%;
-        }
-        .aa-Form {
-            border: 1px solid var(--pico-muted-border-color);
-            border-radius: 0.25rem;
-            background: var(--pico-background-color);
-        }
-        .aa-Form:focus-within {
-            border-color: var(--pico-primary);
-            box-shadow: none;
-        }
-        .aa-Input {
-            padding: 0.75rem 1rem;
-            font-size: 1rem;
-            background: transparent;
-            color: var(--pico-color);
-        }
-        .aa-Input::placeholder {
-            color: var(--pico-muted-color);
-        }
-        .aa-SubmitButton,
-        .aa-ClearButton {
-            display: none;
-        }
-        .aa-Panel {
-            background: var(--pico-card-background-color);
-            border: 1px solid var(--pico-muted-border-color);
-            border-radius: 0.25rem;
-            margin-top: 0.25rem;
-        }
-        .aa-Item {
-            padding: 0.5rem 1rem;
-            color: var(--pico-color);
-        }
-        .aa-Item[aria-selected="true"] {
-            background: var(--pico-primary-background);
-        }
-        .aa-ItemLink {
-            color: var(--pico-primary);
-        }
-        .aa-ItemLink:hover {
-            text-decoration: underline;
-        }
-        /* Dark mode - set Algolia CSS custom properties */
-        [data-theme="dark"] {
-            --aa-background-color-rgb: 19, 23, 31;
-            --aa-muted-color-rgb: 150, 150, 150;
-            --aa-text-color-rgb: 224, 224, 224;
-            --aa-primary-color-rgb: 98, 176, 208;
-            --aa-input-background-color-rgb: 19, 23, 31;
-            --aa-panel-background-color-rgb: 30, 30, 30;
-            --aa-selected-color-rgb: 98, 176, 208;
-        }
-
 
         /* --- Positions-register references & hover cards --- */
         a.pos-ref {
@@ -596,72 +536,5 @@
         }
     </script>
 
-    <!-- Algolia Autocomplete -->
-    <script src="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-js@1.17.4/dist/umd/index.production.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/algoliasearch@4/dist/algoliasearch-lite.umd.js"></script>
-    <script>
-        // Only initialize Algolia search if the search box element exists (i.e., on home page)
-        if (document.getElementById('search-box')) {
-            const { autocomplete } = window['@algolia/autocomplete-js'];
-            const searchClient = algoliasearch('71VRNDJ4NN', 'b3a456437e5a7d92dd5456379a582e1f');
-            const indexName = 'netlify_03578143-dfaf-49c4-9260-251969991cf4_main_all';
-
-            // Debounce helper
-            function debounce(fn, delay) {
-                let timerId;
-                return function(...args) {
-                    clearTimeout(timerId);
-                    return new Promise(resolve => {
-                        timerId = setTimeout(() => resolve(fn(...args)), delay);
-                    });
-                };
-            }
-
-            const debouncedSearch = debounce((query) => {
-                return searchClient.search([
-                    {
-                        indexName: indexName,
-                        query,
-                        params: {
-                            hitsPerPage: 10,
-                        },
-                    },
-                ]).then(({ results }) => results[0].hits);
-            }, 500);
-
-            autocomplete({
-                container: '#search-box',
-                placeholder: 'Search The Unfinishable Map...',
-                onSubmit({ state }) {
-                    window.location.href = '/search/?q=' + encodeURIComponent(state.query);
-                },
-                getSources({ query }) {
-                    return [
-                        {
-                            sourceId: 'pages',
-                            getItems() {
-                                return debouncedSearch(query);
-                            },
-                            templates: {
-                                item({ item, components, html }) {
-                                    // Strip " | The Unfinishable Map" suffix from title
-                                    const cleanTitle = item.title ? item.title.replace(/ \| The Unfinishable Map$/, '') : '';
-                                    return html`
-                                        <a href="${item.url}" class="aa-ItemLink">
-                                            <div class="aa-ItemContent">
-                                                <div class="aa-ItemTitle">
-                                                    ${cleanTitle}
-                                                </div>
-                                            </div>
-                                        </a>
-                                    `;
-                                },
-                            },
-                        },
-                    ];
-                },
-            });
-        }
-    </script>
 </body>
 </html>

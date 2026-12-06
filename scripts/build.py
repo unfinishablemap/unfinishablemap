@@ -4,6 +4,7 @@
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import click
@@ -18,6 +19,18 @@ from tools.curate.validate import validate_directory
 
 
 console = Console()
+
+# Site sections indexed for search. research/ is deliberately excluded
+# (it roughly doubles indexing time and the notes are raw material).
+PAGEFIND_SECTIONS = (
+    "topics",
+    "concepts",
+    "apex",
+    "voids",
+    "positions",
+    "tenets",
+    "arguments",
+)
 
 
 @click.command()
@@ -161,6 +174,37 @@ def main(
         if spurious_dir.is_dir():
             shutil.rmtree(spurious_dir)
             console.print("  [yellow]Cleaned[/yellow] Removed spurious /150/ directory\n")
+
+        # Step 5: Build the Pagefind search index over the built HTML.
+        # Only article sections are indexed; within a page, only the element
+        # marked data-pagefind-body (see layouts/_default/single.html).
+        console.print("[bold]Step 5:[/bold] Building Pagefind search index")
+        sections = ",".join(PAGEFIND_SECTIONS)
+        started = time.monotonic()
+        result = subprocess.run(
+            [
+                sys.executable, "-m", "pagefind",
+                "--site", str(output),
+                "--glob", f"{{{sections}}}/**/*.html",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        elapsed = time.monotonic() - started
+        if result.returncode != 0:
+            console.print("  [red]FAIL[/red] Pagefind indexing failed")
+            console.print(result.stdout)
+            console.print(result.stderr)
+            sys.exit(1)
+        indexed = next(
+            (
+                line.strip()
+                for line in result.stdout.splitlines()
+                if "Indexed" in line and "page" in line
+            ),
+            "",
+        )
+        console.print(f"  [green]Done[/green] {indexed} in {elapsed:.1f}s\n")
     else:
         console.print("[dim]Step 3: Skipped Hugo build[/dim]\n")
 

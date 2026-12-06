@@ -5,8 +5,11 @@
 <p>{{ . }}</p>
 {{ end }}
 
-<!-- Algolia Search Box -->
-<div id="search-box" style="margin: 0.5rem 0;"></div>
+<!-- Pagefind search: live dropdown of results as you type -->
+{{ partial "pagefind-assets.html" . }}
+<div style="margin: 0.5rem 0;">
+    <pagefind-searchbox placeholder="Search The Unfinishable Map..." max-results="8" show-sub-results shortcut="/"></pagefind-searchbox>
+</div>
 
 {{ .Content }}
 
