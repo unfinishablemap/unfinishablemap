@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Model selection is the strongest statistical case for parsimony, with conditional guarantees. Sober applies AIC to pain and c-fibre firing and sides with identity theory if dissociations prove rare. The dispute is live; the Map owes a probability model.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2129601950186459433  
 **Link**: [[parsimony-epistemology]]
 
 ---
