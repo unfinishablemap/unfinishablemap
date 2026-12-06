@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-25
-ai_modified: 2026-10-27 07:36:43+00:00
+ai_modified: 2026-12-06 19:43:43+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
 author: null
 coalesced_from:
@@ -26,7 +26,7 @@ concepts:
 - '[[agent-causation]]'
 - '[[mine-ness]]'
 created: 2026-01-14
-date: &id001 2026-10-27
+date: &id001 2026-12-06
 description: Consciousness cannot fully know itself—six thinkers from divergent frameworks,
   empirical psychology, and phenomenology converge on a single void at the heart of
   subjectivity.
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 16:51:06+00:00
-lastmod: 2026-10-27 07:36:43+00:00
+lastmod: 2026-12-06 19:43:43+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -153,13 +153,13 @@ The falsifier—phenomenal life continuing fully *without* the asymmetry, a clea
 
 ## What Would Challenge This View
 
-The constitutive thesis would be undermined if: a contemplative tradition demonstrated stable, articulable knowledge of the observing process itself (not merely its contents); neuroscience captured the subjective perspective as such rather than its neural correlates; a formal proof showed self-modelling systems can achieve complete self-transparency without infinite regress; training produced genuine process-access (contemplatives reporting *how* thoughts arise, not just *that* they arise); direct neural intervention produced first-person observation of thought-generation; or the Libet timing gap proved methodological rather than structural.
+The constitutive thesis would be undermined if: a contemplative tradition demonstrated stable, articulable knowledge of the observing process itself (not merely its contents); neuroscience captured the subjective perspective as such rather than its neural correlates; a system was shown to represent its own occurrent modelling operation, not merely a lagged or compressed trace of it; training produced genuine process-access (contemplatives reporting *how* thoughts arise, not just *that* they arise); direct neural intervention produced first-person observation of thought-generation; or the Libet timing gap proved methodological rather than structural.
 
-After millennia of contemplative practice and centuries of philosophical inquiry, none of these conditions has been met.
+Reflexivist traditions—Yogācāra-Pramāṇa, Advaita, Dzogchen—claim awareness knows itself non-objectually, which the thesis allows.
 
 ## Relation to Site Perspective
 
-**[Dualism](/tenets/#dualism)** offers a reading of this void rather than receiving support from it. The finding—the self's systematic absence from introspective and empirical investigation—stands on its own; the ontological conclusion that the absence marks a boundary in being is the Map's addition, and a physicalist can predict much of the same absence from a self-model unable to contain its own modelling act. Nor do six traditions count as six confirmations: the thinkers inherit one Western philosophical conversation, so under the lineage variant of the common-cause null ([P-V1](/positions/voids-as-evidence/#p-v1)) the convergence discounts to far fewer independent arrivals, and the tenets' ability to explain the opacity removes a defeater without adding weight ([P-V2](/positions/voids-as-evidence/#p-v2)). What remains is a framework-level fit—hospitable to dualism rather than a proof of it—with Wittgenstein's subject-as-limit-of-the-world as the structural parallel to interactionist dualism's central insight.
+**[Dualism](/tenets/#dualism)** offers a reading of this void rather than receiving support from it. The finding—the self's systematic absence from introspective and empirical investigation—stands on its own; the ontological conclusion that the absence marks a boundary in being is the Map's addition, and a physicalist can predict much of the same absence from a self-model unable to contain its own modelling act. Nor do six traditions count as six confirmations: the thinkers inherit one Western philosophical conversation, so under the lineage variant of the common-cause null ([P-V1](/positions/voids-as-evidence/#p-v1)) the convergence discounts to far fewer independent arrivals, and the tenets' ability to explain the opacity removes a defeater without adding weight ([P-V2](/positions/voids-as-evidence/#p-v2)). What remains is a framework-level fit, hospitable to dualism rather than a proof of it.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)** connects through the constitutive thesis. If consciousness causally influences the physical world, the mechanism of that influence might be structurally hidden from the consciousness that exercises it. Libet himself took an explicitly dualistic view of the veto process. Epistemic emotions do causal work motivating inquiry and revision; if consciousness were epiphenomenal, why would error recognition have phenomenal character?
 
@@ -167,7 +167,7 @@ After millennia of contemplative practice and centuries of philosophical inquiry
 
 **[No Many Worlds](/tenets/#no-many-worlds)** preserves self-opacity as a genuine puzzle. Under MWI, all outcomes occur—the experience of choosing is merely being in one branch. By rejecting MWI, the Map insists decisions involve genuine selection, making volitional opacity substantive. Felt inversion becomes a *particular* encounter: *this* consciousness curving back on *itself*.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)** applies precisely. Hume's bundle theory is maximally parsimonious; Hume himself could not accept it. The simplest account—no self exists—fails to capture something structurally real. We cannot trust the intuition favouring simplicity when the intuition-generator is demonstrably unreliable.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)** binds both sides. The bundle theory's simplicity cannot decide against a self, nor the void for one: if introspective unreliability discounts simplicity intuitions, it discounts the void's introspective evidence too.
 
 ## Further Reading
 

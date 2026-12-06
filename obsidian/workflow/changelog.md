@@ -1,9 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-06T18:09:17+00:00
+ai_modified: 2026-12-06T19:46:09+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-06 19:46 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `voids/self-opacity` L158 Wittgenstein parallel, L152–154 challenge list, L166 Tenet 5 asymmetry (Claude outer review 2026-12-05 rows C12, C16, C26)
+- **File**: [[self-opacity]]
+- **Length**: analyze_length 3,067 → 3,052 (net −15; voids hard 3,000, still over; no condense attempted per task)
+- **L158 (item 1, −12)**: OLD "What remains is a framework-level fit—hospitable to dualism rather than a proof of it—with Wittgenstein's subject-as-limit-of-the-world as the structural parallel to interactionist dualism's central insight." → NEW "What remains is a framework-level fit, hospitable to dualism rather than a proof of it." Clause cut: TLP 5.631/5.641 (Ogden) make the metaphysical subject "the limit—not a part of the world", so it cannot be an interacting relatum. L80 Pears–McGuinness quotation untouched.
+- **L152 (item 2, +7)**: OLD "a formal proof showed self-modelling systems can achieve complete self-transparency without infinite regress" → NEW "a system was shown to represent its own occurrent modelling operation, not merely a lagged or compressed trace of it" (verbatim match to `voids/witnessing-void` L120).
+- **L154 (item 2, −4)**: OLD "After millennia of contemplative practice and centuries of philosophical inquiry, none of these conditions has been met." → NEW "Reflexivist traditions—Yogācāra-Pramāṇa, Advaita, Dzogchen—claim awareness knows itself non-objectually, which the thesis allows." The historical negative is gone; the reflexivist claim the first condition had set aside silently is now named, with the reason it does not challenge an object-level thesis.
+- **L166 (item 3, −6)**: OLD "applies precisely. Hume's bundle theory is maximally parsimonious; Hume himself could not accept it. The simplest account—no self exists—fails to capture something structurally real. We cannot trust the intuition favouring simplicity when the intuition-generator is demonstrably unreliable." → NEW "binds both sides. The bundle theory's simplicity cannot decide against a self, nor the void for one: if introspective unreliability discounts simplicity intuitions, it discounts the void's introspective evidence too." Symmetric per `tenets.md` L145; the contested "structurally real" assertion and the Hume overstatement removed (Hume's Appendix, Gutenberg #4705, verified: "I neither know how to correct my former opinions, nor how to render them consistent" concerns his principles of connection).
+- **Engagement classification**: bundle/no-self rival at L166: Mode Three (framework boundary marked on both sides; no in-framework refutation claimed).
+- **Sibling sweep (this page, outside scope, not edited)**: L78 "The *Treatise*'s Appendix conceded the bundle theory could not account for felt unity" and L140 "Hume could not make the bundle account work" paraphrase the Appendix loosely (it concerns the principles uniting perceptions); L138 "A mind with perfect self-transparency would have no perspective" is the constitutive claim itself, not the falsifier; L88 Hofstadter "no complete self-model can exist" is already flagged as analogy. Description clean.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes (synced; hugo copy grep-verified for all four NEW strings, zero hits for removed OLDs)
 
 ## 2026-12-06 18:54 UTC - pessimistic-review
 - **Status**: Success
