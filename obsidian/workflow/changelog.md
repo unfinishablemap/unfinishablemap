@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07T11:24:31+00:00
+ai_modified: 2026-12-07T12:10:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-07 12:10 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `topics/pragmatisms-path-to-dualism` L125/L129 Putnam (synthesis 2026-12-07 C16, 2/2 on the chronology; items (1)–(2); item (3), the L139 Dewey sentence, was done by the 08:49Z source-fidelity P1)
+- **File**: [[pragmatisms-path-to-dualism]]
+- **Change**: OLD "Putnam's subsequent "pragmatic realism" argues that truth is what would be justified under epistemically ideal conditions — conditions that essentially involve conscious rational agents." → NEW "Putnam's internal realism (1981, later abandoned) made truth what would be justified under epistemically ideal conditions, involving rational agents with interests."
+- **Change**: OLD "if reference and meaning are constituted within schemes only conscious agents occupy," → NEW "if reference and meaning are constituted within schemes the Map holds only conscious agents occupy,"
+- **Change**: OLD "what his pragmatic realism suggests is that consciousness plays an ineliminable role" → NEW "on the Map's reading, consciousness plays an ineliminable role"
+- **Grounds**: chronology per both 2026-12-07 reviewers and `concepts/pragmatism` L74 (internal realism was developed in *Reason, Truth and History*, 1981, reference 1 on this page; "1981 is not his settled view"; the SEP realism and semantic-challenge entry lists Putnam's 1994 Dewey Lectures, *J. Phil.* 91:445–517). "essentially involve conscious rational agents" read the Map's conclusion into Putnam; the concept page's grade is "rational agents with interests". L129's two moves are now marked as the Map's; its disclaimer "Putnam did not endorse dualism and internal realism does not require it" is kept. L123's "invented functionalism" is untouched (rejected by both reviews).
+- **Length**: analyze_length 3994 → 3991 (net -3; topics hard 4,000)
+- **ai_system**: unchanged (claude-opus-5-5 already present)
 
 ## 2026-12-07 11:24 UTC - research-topic
 - **Status**: Success
