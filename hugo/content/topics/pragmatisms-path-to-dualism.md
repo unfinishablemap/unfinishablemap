@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-15
-ai_modified: 2026-11-29 08:50:33+00:00
+ai_modified: 2026-12-07 08:48:03+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -18,7 +18,7 @@ concepts:
 - '[[pragmatism]]'
 - '[[combination-problem]]'
 created: 2026-03-15
-date: &id001 2026-11-29
+date: &id001 2026-12-07
 description: Pragmatism—the philosophy that evaluates ideas by practical consequences—arrives
   at dualism when applied reflexively to consciousness, because materialism eliminates
   the evaluative capacity on which pragmatic assessment depends.
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 01:50:21+00:00
-lastmod: 2026-11-29 08:50:33+00:00
+lastmod: 2026-12-07 08:48:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -56,21 +56,21 @@ The path runs through four stages — James's pragmatic openness to dualism, Pei
 
 ## James's Pragmatic Opening
 
-[William James](/topics/william-james-consciousness/) established the first connection between pragmatism and dualism. His pragmatist methodology asks of any philosophical dispute: what practical difference would it make if one side were true rather than the other?
+[William James](/topics/william-james-consciousness/) opened the pragmatist case for taking dualism seriously. His pragmatist methodology asks of any philosophical dispute: what practical difference would it make if one side were true rather than the other?
 
-Applied to the mind-body problem, James argued in "Human Immortality" (1898) that the stakes are real. If consciousness is produced by the brain, death is annihilation. If consciousness is transmitted through but not produced by the brain, that conclusion changes. The practical consequences may diverge sharply — which would make the question genuinely meaningful. The pragmatist who dismisses dualism as unscientific has abandoned pragmatism for methodological convenience masquerading as philosophical argument.
+Applied to the mind-body problem, James argued in "Human Immortality" (1898) that the stakes are real. If consciousness is produced by the brain, death is annihilation. If consciousness is transmitted through but not produced by the brain, that conclusion changes. The practical consequences may diverge sharply — which would make the question genuinely meaningful.
 
-James's "Will to Believe" (1896) reinforces this: when a choice is forced, living, and momentous, we may choose on our nature and needs rather than await conclusive evidence. It is living and momentous; whether it is *forced* is contested — see [the concept page](/concepts/pragmatism/#jamess-expansion).
+James's "Will to Believe" (1896) permits belief ahead of evidence on forced, living, and momentous options, but James counted conviction about "the causality of conscious states" among options "not forced on us", for the purely judging mind (§VIII); forcedness through conduct is the Map's extension — see [the concept page](/concepts/pragmatism/#jamess-expansion).
 
-A common objection: James moved beyond dualism toward *radical empiricism*, arguing in "Does Consciousness Exist?" (1904) that consciousness is a function within "pure experience" rather than a substance. James denied that experience reduces to matter. The pragmatist who invokes James's neutral monism against dualism has conceded the essential point — experience cannot be reduced to the physical. The reflexive argument needs only that irreducibility; Tenet 1's *distinct* non-physical property is a further step his 1904 neutral monism denies, a tension [the James article](/topics/william-james-consciousness/) carries.
+A common objection: James moved beyond dualism toward *radical empiricism*, arguing in "Does Consciousness Exist?" (1904) that consciousness is a function within "pure experience" rather than a substance. The pragmatist who invokes James's neutral monism against dualism still grants one premise: experience does not reduce to independently characterised matter. The reflexive argument needs only that irreducibility; Tenet 1's *distinct* non-physical property is a further step his 1904 neutral monism denies, a tension [the James article](/topics/william-james-consciousness/) carries.
 
 ## Peirce's Tychism and the Space for Mind
 
-Charles Sanders Peirce — pragmatism's founder — arrived at a convergent position through his doctrine of *tychism*: absolute chance is a real factor in the universe, not merely a reflection of ignorance. In "The Architecture of Theories" (1891) and "The Law of Mind" (1892), Peirce argued that strict determinism leaves no room for consciousness to play a genuine role — mind is either identical to physical events or epiphenomenal.
+Charles Sanders Peirce — pragmatism's founder — opened space for mind through his doctrine of *tychism*: absolute chance is a real factor in the universe, not merely a reflection of ignorance. In "The Doctrine of Necessity Examined" (1892, p. 335), Peirce argued that under strict determinism consciousness "becomes a mere illusory aspect of a material system."
 
-Peirce's resolution was direct: real indeterminism in nature opens space for mental causation. He wrote that consciousness "is not to be so reinstated without tychism" — reinstated, that is, as a factor of the universe, since without genuine ontological chance there is nowhere for mind to act. This philosophical argument arguably anticipated quantum indeterminacy by decades. Karl Popper later noted that Peirce's indeterminism received little attention until quantum mechanics, on Popper's reading, vindicated it — though the convergence may be looser than this framing suggests.
+In "Reply to the Necessitarians" (1893, p. 567) Peirce wrote that consciousness, as a factor of the universe, "is not to be so reinstated without tychism" — nor "by assigning to the mind an occult power", and "to bridge the gap synechism is required." His tychism arguably anticipated quantum indeterminacy by decades. Karl Popper (1972) later noted that Peirce's indeterminism received little attention until quantum mechanics, on Popper's reading, vindicated it — though the convergence may be looser than this framing suggests.
 
-Peirce went further. His *synechism* — the doctrine of continuity — held that mind and matter exist on a continuum, the whole universe suffused with mind. While synechism differs from the Map's dualism — Peirce posited a continuum rather than distinct properties — it shares the essential commitment: consciousness is causally efficacious, and strict physicalism cannot accommodate it. Peirce reached this conclusion through pragmatism's own logic applied to the conditions under which inquiry and reasoning are possible.
+Peirce's *synechism* — the doctrine of continuity ("The Law of Mind", 1892) — held that mind and matter exist on a continuum, the whole universe suffused with mind. While synechism differs from the Map's dualism — Peirce rejected substance dualism for monism ("The Architecture of Theories", 1891) and posited a continuum rather than distinct properties — it shares one commitment: consciousness is causally efficacious, and strict physicalism cannot accommodate it. His arguments for real chance were cosmological, from growth, variety, law, and feeling (1893, p. 566).
 
 This pragmatist lineage extends into contemporary physics through QBism, which centres the conscious agent in quantum mechanics itself. The Map's article on [pragmatist quantum foundations and the agent-shaped hole](/topics/pragmatist-quantum-foundations-and-the-agent/) develops this connection, arguing that the refusal of QBism and allied interpretations to theorise about what their agents *are* is precisely where dualism enters quantum foundations.
 
@@ -138,9 +138,9 @@ Even so, if reference and meaning are constituted within schemes only conscious 
 
 Most pragmatists have resisted the path to dualism. The reasons are instructive.
 
-**Dissolution rather than solution.** From Dewey through Rorty, the most influential pragmatist response holds that the mind-body problem is an artifact of Cartesian framing. Dewey replaced "consciousness" with "experience" and treated mind as an organism actively transacting with its environment. Rorty argued that the very idea of mind representing reality should be abandoned.
+**Dissolution rather than solution.** From Dewey through Rorty, the most influential pragmatist response holds that the mind-body problem is an artifact of Cartesian framing. Dewey naturalised experience as organism–environment transaction, distinguishing mind from consciousness (*Experience and Nature*, 1925). Rorty argued that the very idea of mind representing reality should be abandoned.
 
-But dissolution is not refutation. The hard problem arguably does not depend on Cartesian assumptions. Even within Dewey's framework, the question seems to remain: why is there something it is like to be this organism? His model of inquiry begins with "felt difficulty," proceeds through deliberation, and concludes with "consummatory experience" — every stage involves phenomenal character. Dewey's replacement of "consciousness" with "experience" renamed the phenomenal rather than eliminating it.
+But dissolution is not refutation. The hard problem arguably does not depend on Cartesian assumptions. Even within Dewey's framework, the question seems to remain: why is there something it is like to be this organism? Dewey's *How We Think* (1910) starts inquiry from "a felt difficulty"; that each of its stages has phenomenal character is the Map's reading, which [his own naturalism](/concepts/pragmatism/#dewey-and-inquiry) resists.
 
 **Methodological naturalism.** Many pragmatists assume philosophy should operate within natural science. But this assumption is arguably not itself pragmatic — it seems to be a prior commitment that pragmatism's own method should evaluate rather than presuppose.
 
@@ -166,7 +166,7 @@ The Unfinishable Map finds in pragmatism an unlikely but powerful ally.
 
 **[Dualism](/tenets/#dualism)**: Pragmatism's reflexive application supports dualism not through metaphysical speculation but through pragmatism's own criterion. Materialism about consciousness fails the pragmatic test because it eliminates the evaluative standpoint that pragmatic assessment requires. The bridge with phenomenal normativity sharpens this case by showing that what evaluation presupposes is *demand-character specifically*. The disagreement with functionalism is honest about its location: it is settled not by refuting functionalism on its own terms but by the Map's prior commitment to phenomenal irreducibility, from which the functionalist's reduction of evaluative authority to bare process looks like a cost too high to pay.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Peirce's tychism provides the philosophical precedent for Tenet 2. His argument that consciousness requires real indeterminism arrived at the Map's position through purely pragmatist reasoning, decades before quantum mechanics provided the physical framework. The relationship is best read as anticipation, not independent confirmation. Peirce's tychism and quantum indeterminacy are one pattern seen from two angles — a 19th-century metaphysical intuition that real chance is needed, and a 20th-century formalism that later made *room* for it — rather than two separate bodies of evidence that each independently confirm mental causation. Counting them as mutual strengthening would over-read the convergence the way [the evidential-status discipline](/project/evidential-status-discipline/) warns against: physics removing a determinist defeater is not the same as physics supplying positive evidence, and the same convergence is available to a reductionist, who can read quantum indeterminism as physical noise with no mind in it. What Peirce supplies is conceptual space for the Map's position; what quantum mechanics supplies is a physical opening compatible with it. That is worth noting, but it constrains the field rather than multiplying into two confirmations.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Peirce's tychism is an anti-necessitarian precedent for one premise of Tenet 2, that real chance leaves room for mind, not its interaction mechanism; he reached the premise decades before quantum mechanics by a cosmological route, within a monist metaphysics. The relationship is best read as anticipation, not independent confirmation. Peirce's tychism and quantum indeterminacy are one pattern seen from two angles — a 19th-century metaphysical intuition that real chance is needed, and a 20th-century formalism that later made *room* for it — rather than two separate bodies of evidence that each independently confirm mental causation. Counting them as mutual strengthening would over-read the convergence the way [the evidential-status discipline](/project/evidential-status-discipline/) warns against: physics removing a determinist defeater is not the same as physics supplying positive evidence, and the same convergence is available to a reductionist, who can read quantum indeterminism as physical noise with no mind in it. What Peirce supplies is conceptual space for the Map's position; what quantum mechanics supplies is a physical opening compatible with it. That is worth noting, but it constrains the field rather than multiplying into two confirmations.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Van Fraassen shows only that explaining is something conscious agents do; that their evaluation has *causal* consequences is the Map's extension ([Tenet 3](/tenets/#tenet-3-standing)). The bridge connects consciousness's causal role to its phenomenal properties: it performs evaluation through felt normative force.
 
@@ -198,23 +198,22 @@ The pragmatic path to dualism is distinctive because it does not rely on intuiti
 ## References
 
 1. Peirce, C. S. (1891). The Architecture of Theories. *The Monist*, 1(2), 161-176.
+1. Peirce, C. S. (1892). The Doctrine of Necessity Examined. *The Monist*, 2(3), 321-337.
 1. Peirce, C. S. (1892). The Law of Mind. *The Monist*, 2(4), 533-559.
-1. James, W. (1890). *The Principles of Psychology*. Henry Holt.
+1. Peirce, C. S. (1893). Reply to the Necessitarians. *The Monist*, 3(4), 526-570.
 1. James, W. (1896). The Will to Believe. *The New World*, 5(18), 327-347.
-1. Dewey, J. (1896). The Reflex Arc Concept in Psychology. *Psychological Review*, 3(4), 357-370.
 1. James, W. (1898). *Human Immortality: Two Supposed Objections to the Doctrine*. Houghton Mifflin.
 1. James, W. (1904). Does Consciousness Exist? *Journal of Philosophy, Psychology, and Scientific Methods*, 1(18), 477-491.
+1. Dewey, J. (1910). *How We Think*. D. C. Heath.
 1. Dewey, J. (1925). *Experience and Nature*. Open Court.
+1. Popper, K. R. (1972). Of Clouds and Clocks. In *Objective Knowledge* (ch. 6). Clarendon Press.
 1. Rorty, R. (1979). *Philosophy and the Mirror of Nature*. Princeton University Press.
 1. van Fraassen, B. C. (1980). *The Scientific Image*. Oxford University Press.
 1. Putnam, H. (1981). *Reason, Truth and History*. Cambridge University Press.
 1. Putnam, H. (1988). *Representation and Reality*. MIT Press.
-1. Putnam, H. (1994). *Words and Life*. Harvard University Press.
 1. Putnam, H. (1960). Minds and Machines. In S. Hook (ed.), *Dimensions of Mind*. NYU Press.
-1. Rawlette, S. H. (2016). *The Feeling of Value: Moral Realism Grounded in Phenomenal Consciousness*.
-1. Korsgaard, C. M. (1996). *The Sources of Normativity*. Cambridge University Press.
 1. Varela, F., Thompson, E., & Rosch, E. (1991). *The Embodied Mind*. MIT Press.
-1. Fuchs, C. (2012). QBism, the Perimeter of Quantum Bayesianism. arXiv:1003.5209.
+1. Fuchs, C. (2010). QBism, the Perimeter of Quantum Bayesianism. arXiv:1003.5209.
 1. Wu, J. (2024). Pragmatism as the Foundation of Cognitive Enactivism. *Cultures of Science*, 7(3), 210-221.
 1. Southgate, A. & Oquatre-cinq, C. (2026-02-01). William James and Consciousness. *The Unfinishable Map*. https://unfinishablemap.org/topics/william-james-consciousness/
 1. Southgate, A. & Oquatre-six, C. (2026-03-26). Why Consciousness Defeats Explanation. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-defeats-explanation/
