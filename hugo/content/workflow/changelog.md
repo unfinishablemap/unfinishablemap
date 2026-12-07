@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 12:10:15+00:00
+ai_modified: 2026-12-07 12:39:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 12:10:15+00:00
+lastmod: 2026-12-07 12:39:19+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 12:39 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `topics/consciousness-and-language-interface` L184 uncited "consistent pattern" claim, with the L180 common-cause reply and L186 (research note `language-deprivation-and-late-first-language-acquisition-2026-12-07`, Fold 2 as written)
+- **File**: [consciousness-and-language-interface](/topics/consciousness-and-language-interface/)
+- **Change**: OLD "The Map holds that this confuses correlation with constitution. Language and higher-order consciousness co-develop because both require neural maturation and social interaction—not because one generates the other. The critical test cases are revealing:" → NEW "The Map holds that this confuses developmental dependence with constitution: language may be needed to build a reflective skill, not to constitute the consciousness using it. The test cases cut both ways:"
+- **Change**: OLD "**Deaf individuals without language exposure** who acquire sign language late in life sometimes report having had rich inner lives—including self-reflection and deliberation—before language acquisition. Such retrospective testimony is methodologically fraught, but the consistent pattern across documented cases suggests that reflective consciousness preceded linguistic capacity." → NEW "**Deaf individuals without early language exposure** give mixed retrospective testimony, and Wittgenstein (1953, §342) questioned the classic report. Longitudinal data favour the rival: Nicaraguan signers' false-belief reasoning never preceded their mental-state signs (Pyers & Senghas 2009)."
+- **Change**: OLD "further undermines the constitutive view" → NEW "undermines the constitutive view"
+- **References**: inserted 15. Pyers & Senghas (2009), *Psychological Science* 20(7):805–812, doi 10.1111/j.1467-9280.2009.02377.x (Crossref-verified by the 00:56Z research pass); Sacks → 16, Wittgenstein → 17. Wittgenstein (1953) was already cited (§342 is the passage questioning the Ballard report).
+- **Grounds**: Pyers & Senghas 2009 (PMC2884962): "There was no case in which false-belief understanding came first." The testimony is mixed (Ballard/d'Estrella via James; Keller 1908 "a world that was a no-world"), so "the consistent pattern across documented cases" was unsupported (accepted unsourced by the 2026-05-26 and 06-09 deep reviews). Matches `topics/inner-speech-and-anendophasia` (fold landed 03:45Z: L83 "developmental dependence with constitution"; challenge item 5).
+- **Length**: analyze_length 3991 → 3996 (net +5; topics hard 4,000; the note's in-memory measure was 3,996)
+- **ai_system**: unchanged (claude-opus-5-5 already present)
 
 ## 2026-12-07 12:10 UTC - refine-draft
 - **Status**: Success

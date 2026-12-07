@@ -2,9 +2,9 @@
 title: "Consciousness and Language Interface"
 description: "Consciousness and language are separable but interact bidirectionally through a lossy channel. Dualism predicts this separability—pre-verbal cognition, aphasia, and the ineffability of qualia support it."
 created: 2026-02-01
-modified: 2026-12-06
+modified: 2026-12-07
 human_modified:
-ai_modified: 2026-12-06T21:39:46+00:00
+ai_modified: 2026-12-07T12:39:19+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -177,13 +177,13 @@ The sharpest disagreement about consciousness and language concerns whether lang
 
 Daniel Dennett (1991), Peter Carruthers, and some Vygotskian psychologists argue that higher-order consciousness—self-reflection, [[metacognition]], narrative identity—requires language. On this view, inner speech is not a tool consciousness uses but a medium that partially constitutes reflective awareness.
 
-The Map holds that this confuses correlation with constitution. Language and higher-order consciousness co-develop because both require neural maturation and social interaction—not because one generates the other. The critical test cases are revealing:
+The Map holds that this confuses developmental dependence with constitution: language may be needed to build a reflective skill, not to constitute the consciousness using it. The test cases cut both ways:
 
 **Greatly reduced inner speech.** People who report little or no inner voice still appear to engage in planning, self-evaluation, and metacognition, using visual imagery, spatial reasoning, and non-verbal intuition. The constitutive view owes an account of how reflection proceeds in them—and, as the discussion of anendophasia above notes, it owes that account whether or not anyone turns out to lack inner speech entirely. It owes the same account for typical people, whose reflection continues through the roughly three-quarters of sampled moments containing no inner speech at all—no contested population required.
 
-**Deaf individuals without language exposure** who acquire sign language late in life sometimes report having had rich inner lives—including self-reflection and deliberation—before language acquisition. Such retrospective testimony is methodologically fraught, but the consistent pattern across documented cases suggests that reflective consciousness preceded linguistic capacity.
+**Deaf individuals without early language exposure** give mixed retrospective testimony, and Wittgenstein (1953, §342) questioned the classic report. Longitudinal data favour the rival: Nicaraguan signers' false-belief reasoning never preceded their mental-state signs (Pyers & Senghas 2009).
 
-**[[consciousness-and-cognitive-distinctiveness|The consciousness-intelligence distinction]]** further undermines the constitutive view. Intelligence—the capacity to process information and solve problems—does not require consciousness. Consciousness does not require intelligence. Language contributes to intelligence by providing representational tools. But consciousness is not intelligence, and what language contributes to intelligence it need not contribute to consciousness.
+**[[consciousness-and-cognitive-distinctiveness|The consciousness-intelligence distinction]]** undermines the constitutive view. Intelligence—the capacity to process information and solve problems—does not require consciousness. Consciousness does not require intelligence. Language contributes to intelligence by providing representational tools. But consciousness is not intelligence, and what language contributes to intelligence it need not contribute to consciousness.
 
 ## The Lossy Bidirectional Channel
 
@@ -292,5 +292,6 @@ The consciousness-language interface connects to the Map's [[tenets]] at multipl
 12. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 13. Nagel, T. (1974). "What Is It Like to Be a Bat?" *The Philosophical Review*, 83(4), 435-450.
 14. Nedergaard, J.S.K. & Lupyan, G. (2024). "Not Everybody Has an Inner Voice: Behavioral Consequences of Anendophasia." *Psychological Science*, 35(7), 780-797.
-15. Sacks, O. (1985). *The Man Who Mistook His Wife for a Hat*. Summit Books.
-16. Wittgenstein, L. (1953). *Philosophical Investigations*. Blackwell.
+15. Pyers, J.E., & Senghas, A. (2009). "Language Promotes False-Belief Understanding." *Psychological Science*, 20(7), 805-812. https://doi.org/10.1111/j.1467-9280.2009.02377.x
+16. Sacks, O. (1985). *The Man Who Mistook His Wife for a Hat*. Summit Books.
+17. Wittgenstein, L. (1953). *Philosophical Investigations*. Blackwell.
