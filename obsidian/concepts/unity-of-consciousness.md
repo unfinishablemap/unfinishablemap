@@ -2,9 +2,9 @@
 title: "The Unity of Consciousness"
 description: "Experience comes as an integrated whole—unified across features at a moment, through time, and as belonging to one subject. These dimensions can dissociate, deepening the challenge to physicalism."
 created: 2026-01-21
-modified: 2026-02-25
+modified: 2026-12-07
 human_modified:
-ai_modified: 2026-10-26T15:22:18+00:00
+ai_modified: 2026-12-07T21:13:05+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -48,7 +48,7 @@ coalesced_from:
   - "/concepts/varieties-of-unity/"
 ---
 
-The unity of consciousness is the fact that experience comes as an integrated whole rather than a collection of separate parts. When you see red while hearing a voice and feeling warmth, these are not three parallel streams running independently—they are aspects of one unified experience. There is something it is like to have all three together that differs qualitatively from what it is like to have each separately. This property—phenomenal unity—is among the strongest reasons to think consciousness resists physical reduction. Physical systems consist of parts in external relation; consciousness presents itself as intrinsically unified. The unity problem asks how distributed neural processes produce this wholeness, or whether they produce it at all.
+The unity of consciousness is the fact that experience comes as an integrated whole rather than a collection of separate parts. When you see red while hearing a voice and feeling warmth, these are not three parallel streams running independently—they are aspects of one unified experience. There is something it is like to have all three together that differs qualitatively from what it is like to have each separately. This property—phenomenal unity—gives the Map a defeasible reason, set out [below](#why-unity-resists-physical-explanation), to think consciousness resists physical reduction. Classical physical systems consist of parts in external relation; consciousness presents itself as intrinsically unified. The unity problem asks how distributed neural processes produce this wholeness, or whether they produce it at all.
 
 ## Dimensions of Unity
 
@@ -70,11 +70,11 @@ All experiences are had by one subject. The visual field, the pain in your knee,
 
 Phenomenal unity is the core of the unity problem. Bayne and Chalmers (2003) analysed it through two ideas.
 
-**Subsumptive unity**: Two experiences are phenomenally unified when they are subsumed under a single encompassing experience. Your visual and auditory experiences are parts of one total experience that encompasses both. The encompassing experience has a phenomenal character of its own, not derivable by summing its parts.
+**Subsumptive unity**: Two experiences are phenomenally unified when they are subsumed under a single encompassing experience. Your visual and auditory experiences are parts of one total experience that encompasses both. The encompassing experience is itself a phenomenal state, subsuming the two.
 
 **Conjoint phenomenology**: When experiences are subsumed, there is a phenomenology of having them together—a "what it is like" to experience seeing-and-hearing simultaneously. Consider tasting wine. Sweetness, acidity, tannin, and aroma are experienced not as four separate qualia that happen to coincide but as one integrated flavour with its own character. The whole is not the sum of its parts.
 
-This makes phenomenal unity a mereological claim: experiences are *parts* of larger experiences (Revonsuo 1999; Tye 2003). The total experience has sub-experiences as parts, but the whole has phenomenal properties no part possesses individually.
+On the mereological reading Bayne (2010) develops, experiences are *parts* of larger experiences (Revonsuo 1999): the total experience has sub-experiences as parts, but the whole has phenomenal properties no part possesses individually. Tye (2003) rejects experiential parts, placing unity in one encompassing content.
 
 Subsumptive unity describes phenomenal part-whole *structure*—an experience having internal articulation, or being subsumed under a larger experience—and that is a different claim from composition out of independently existing subjects. Saying that visual and auditory experience are parts of one encompassing experience does not say that two free-standing subjects, or two independent micro-experiences, were summed to produce it. The [[composition-and-consciousness|metaphysics of composition]] argues precisely that consciousness is *non-compositional* in the second sense: subjects and experiences do not assemble from independent experiential parts. The two theses are compatible because they concern different relations—structure within one experience versus subject-summing across many—and the encompassing experience here is given as a whole whose parts are abstracted from it, not built up to it.
 
@@ -108,11 +108,11 @@ The partial dissociation of these dimensions implies that unity of consciousness
 
 Phenomenal unity presents a structural challenge to physicalism:
 
-1. Physical systems consist of parts in external relation. Even when maximally coordinated, the parts remain distinct entities.
-2. Phenomenal unity is not a relation among distinct parts. It is a property of the whole that is prior to and not derivable from its parts.
-3. Therefore, phenomenal unity cannot be fully explained by physical relations among brain parts.
+1. Classical physical systems consist of parts in external relation. Even when maximally coordinated, the parts remain distinct entities.
+2. Phenomenal unity is a property of the whole, prior to and not derivable from its parts, rather than a relation among distinct parts.
+3. Therefore, phenomenal unity cannot be fully explained by classical physical relations among brain parts.
 
-This parallels Leibniz's mill: walk through a brain enlarged to mill-size and you observe mechanical interactions—neurons firing, chemicals diffusing—but nowhere do you find a unified experience. The physical system consists of parts external to one another; experience is unified without parts in that sense. For the extended argument, see [[quantum-holism-and-phenomenal-unity|Why Phenomenal Unity Resists Physical Explanation]]. The [[consciousness-and-the-metaphysics-of-composition|metaphysics of composition]] develops a complementary point: three independent answers to the Special Composition Question converge on consciousness as the criterion for genuine wholes, supporting the claim that phenomenal unity is not assembled from parts but is intrinsic to consciousness itself.
+This parallels Leibniz's mill: walk through a brain enlarged to mill-size and you observe mechanical interactions—neurons firing, chemicals diffusing—but nowhere do you find a unified experience. The physical system consists of parts external to one another; experience is unified without parts in that sense. For the extended argument, see [[quantum-holism-and-phenomenal-unity|Why Phenomenal Unity Resists Physical Explanation]], which grades its version of premise 2 as a commitment of the Map's dualism, not a finding of classical physics: a physicalist can hold that an articulated process realises one experience without being a mereological simple, as Kant's collective-unity reply (above) also presses. The argument is defeasible. The [[consciousness-and-the-metaphysics-of-composition|metaphysics of composition]] adds suggestive support, not proof: several answers to the Special Composition Question cluster, after abstraction from different criteria, near the domain where consciousness occurs, which fits the claim that phenomenal unity is not assembled from parts but is intrinsic to consciousness itself.
 
 Phenomenal unity also bears on the [[combination-problem|combination problem]]. If panpsychism is true and micro-experiences exist, how do they combine into macro-experiences with conjoint phenomenology? William James pressed exactly this difficulty in *The Principles of Psychology* (1890): however tightly micro-feelings are packed together, "each remains the same feeling it always was, shut in its own skin, windowless," never fusing into a larger feeling. Both the combination problem and the hard problem of unity may be instances of a general cognitive limit at level transitions—what the Map calls the [[emergence-void|emergence void]].
 
@@ -132,13 +132,13 @@ Phenomenal unity also bears on the [[combination-problem|combination problem]]. 
 
 [[illusionism|Illusionists]] deny that phenomenal unity exists as described—the sense of unified experience would be introspective misrepresentation.
 
-The Unfinishable Map rejects this for a structural reason: unity may be a precondition for illusion. An illusion requires a subject to whom something appears other than it is. Subjecthood presupposes unity—there must be one experiencer to be deceived. Eliminating the unified subject eliminates the possibility of systematic illusion. Further, the quasi-phenomenal states illusionists invoke either have their own phenomenal character (reintroducing unity through the back door) or lack it entirely (making it mysterious why they generate reports that systematically match genuine phenomenal experience in every testable respect).
+The Unfinishable Map rejects this, though not on the strength of the familiar structural reply. That reply says an illusion needs one subject to be deceived, so eliminating the unified subject eliminates the illusion; taken bare, it assumes the seeming of unity is phenomenal, which illusionists deny: a representational system need not instantiate what it represents. The Map's objection is the debt its [[illusionism]] article presses: on illusionism's own standard, the meta-representational bridge from machinery that models first-order states to the *impression* of a unified field has not yet been built. Past that debt the disagreement marks a boundary between frameworks, as with Multiple Drafts above.
 
 ## Relation to Site Perspective
 
 The unity of consciousness connects directly to The Unfinishable Map's [[tenets|foundational commitments]].
 
-**Dualism**: Unity is an instance of the [[hard-problem-of-consciousness|hard problem]] applied to the structure of experience. The mismatch between physical relations (external, among distinct parts) and phenomenal unity (intrinsic, prior to parts) supports [[tenets#^dualism|the Dualism tenet]]. Each dimension of unity—synchronic, diachronic, subject—presents its own version of this structural gap, compounding the explanatory challenge.
+**Dualism**: Unity is an instance of the [[hard-problem-of-consciousness|hard problem]] applied to the structure of experience. The mismatch between classical physical relations (external, among distinct parts) and phenomenal unity (intrinsic, prior to parts) gives [[tenets#^dualism|the Dualism tenet]] defeasible support. Each dimension of unity—synchronic, diachronic, subject—meets a version of the same structural gap, so the three restate one challenge rather than compounding it.
 
 **Minimal Quantum Interaction**: Quantum entanglement is the one domain in physics where joint states are non-separable (relative to a chosen division into subsystems). If consciousness interacts with the brain at the quantum level through [[tenets#^minimal-quantum-interaction|minimal quantum interaction]], entanglement offers a physical correlate whose structure mirrors phenomenal unity's resistance to decomposition.
 
@@ -146,7 +146,7 @@ The unity of consciousness connects directly to The Unfinishable Map's [[tenets|
 
 **No Many Worlds**: Phenomenal unity appears indexically definite—*this* experience is unified, not merely unified-in-some-branch. Branch-relative accounts also count each branch's experience unified, so rejecting MWI adds nothing to unity; the [[tenets#^no-many-worlds|No Many Worlds tenet]] secures only indexical identity—whose unified experience this is.
 
-**Occam's Razor Has Limits**: Identifying phenomenal unity with functional integration appears simpler. But if functional integration cannot in principle produce conjoint phenomenology, the simpler account is structurally inadequate, not merely incomplete. The [[tenets#^occams-limits|limits of parsimony]] apply when the phenomenon exceeds the framework.
+**Occam's Razor Has Limits**: Identifying phenomenal unity with functional integration appears simpler, and would be structurally inadequate if integration cannot in principle produce conjoint phenomenology—the point in dispute. The [[tenets#^occams-limits|limits of parsimony]] bind both sides: simplicity settles that point neither for nor against the Map.
 
 ## Further Reading
 
