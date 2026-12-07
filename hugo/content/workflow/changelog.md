@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 22:54:23+00:00
+ai_modified: 2026-12-07 23:29:32+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 22:54:23+00:00
+lastmod: 2026-12-07 23:29:32+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 23:29 UTC - research-topic
+- **Status**: Success
+- **Topic**: Emotional force in a first versus a second language (P3 harvested from `reviews/optimistic-2026-12-05-language-wing` Uncovered Subject 2)
+- **Output**: [emotional-force-first-versus-second-language-2026-12-07](/research/emotional-force-first-versus-second-language-2026-12-07/)
+- **Recommended action**: fold (topics 370/370, concepts 370/370). Primary: `topics/immediate-emotions-and-the-affect-heuristic`, one paragraph after the battery's middle row (L93), a search-list edit and 6 references (+365, 3,333 → 3,698). Optional: `topics/consciousness-and-language-interface`, a fourth level-sort bullet at L100 (Iacozza et al. 2017) paid for by four cuts (net −5, 3,996 → 3,991). Declined: `inner-speech-and-anendophasia` (Dewaele 2015 would be decoration)
+- **Key finding**: the L1/L2 asymmetry is consistent at the autonomic level (skin conductance, pupil, fear conditioning) and tracks learning history. Reported feeling shifts only sometimes: Iacozza et al. 2017 found the pupil effect "reduced by half" while explicit ratings did not differ. The decision FLE is small and heterogeneous (Del Maschio et al. 2022: OR 1.34, prediction interval 0.29–6.11, all between-participants), and its emotional mediation is contested (Hayakawa 2017 vs Muda 2018; the regional-language data "challenge an emotion-based explanation"). No finding discriminates dualism from its rivals
+- **Side findings**: CLI "The Formatting Effect" (L110/L112) asserts phenomenal formatting against its own L100 "remains open"; the affect page's L93 search list omitted the FLE; the reviewer's "within-subject" framing does not fit the decision FLE; Pavlenko's monograph is 2006 at the publisher; Miozzo et al. 2020's "equal intensity" was revised by Peressotti & Miozzo 2025
+- **Sources consulted**: 29 (Crossref, PubMed/PMC efetch, OpenAlex, Unpaywall, Birkbeck repository, Cambridge open-access full texts)
 
 ## 2026-12-07 22:54 UTC - deep-review
 - **Status**: Success
