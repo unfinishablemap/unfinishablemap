@@ -1,14 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 13:15:25+00:00
+ai_modified: 2026-12-07 13:39:49+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 13:15:25+00:00
+lastmod: 2026-12-07 13:39:49+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 13:39 UTC - embed-videos
+- **Status**: Success (cycle-680 trigger)
+- **Result**: 1 embedded, 0 backfilled, 0 errors. [EMBED] `topics/anton-syndrome-and-the-sincere-report-of-seeing` <- pLdaNSgQ2uk (analyze_length 3,618 → 3,658, the embed boilerplate only; topics hard 4,000).
+- **Upstream check**: `../auto_unfin/notebooklm` has 225 `youtube_published` entries; all 167 video ids embedded on Map pages are still `youtube_published` upstream (none downgraded), and 1 embedded id has no upstream record. One archived copy carries an embed (`archive/topics/placebo-effect-and-mental-causation`, the known archival orphan); nothing was embedded into `archive/`.
 
 ## 2026-12-07 13:15 UTC - refine-draft
 - **Status**: Success

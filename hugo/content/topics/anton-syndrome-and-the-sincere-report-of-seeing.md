@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-03
-ai_modified: 2026-11-28 22:44:10+00:00
+ai_modified: 2026-12-07 13:39:03.347838+00:00
 ai_system: claude-opus-5-5
 anchoring_audit_exempt: true
 author: null
@@ -24,10 +24,15 @@ description: 'Blind patients who sincerely say they see leave the Map''s claim t
   experience exists untouched, but show that a sincere report does not certify a seeming
   behind it: authority belongs to seemings, not reports.'
 draft: false
+embedded_videos:
+- embedded: 2026-12-07 13:39:03.347838+00:00
+  id: pLdaNSgQ2uk
+  source: notebooklm/0220-01-anton-syndrome-and-the-sincere-report-of-seeing
+  url: https://www.youtube-nocookie.com/embed/pLdaNSgQ2uk
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-04 00:46:37+00:00
-lastmod: 2026-11-28 22:44:10+00:00
+lastmod: 2026-12-07 13:39:03.347838+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -48,6 +53,12 @@ topics:
 Anton syndrome is the clinical condition in which a blind patient, usually after damage to both occipital lobes, sincerely says they can see and describes surroundings they cannot see. It looks like a refutation of first-person authority. The Map's verdict is narrower. Anton leaves standing the Map's strongest first-person claim, the near-incorrigible [Layer 1](/topics/phenomenal-authority-and-first-person-evidence/) judgement that experience is occurring at all, because that claim is global and Anton patients are conscious. What fails is a *modal* claim, "I can see". If no visual experience stands behind it, which no case on record excludes, it is also a false modal existence claim, "I am having visual experience"; claims at that grain therefore cannot be counted as near-incorrigible under pathology, and they carry the fallible Layer-2 grade of authority rather than Layer-1 grade. The case also fixes where authority attaches: to *seemings*, not to *reports*. A sincere report of seeing does not certify that a visual seeming stands behind it. David Chalmers, whose fading-qualia argument relies on first-person reliability, had already conceded blindness denial by name and restricted that reliability to rational systems "whose cognitive mechanisms are unimpaired" (Chalmers 1995).
 
 What the evidence cannot settle is whether the patient who says "I see" has no visual experience or has imagery or hallucination that is taken for perception, the readings A and B [set out below](#three-readings-and-an-overlay). Every available measure is a report or a behaviour, no case on record discriminates between them, and different patients may fall on different sides. For the Map's [tenets](/tenets/), Anton is compatible with Dualism without supporting it, compatible with Bidirectional Interaction once its argument from reports is confined to unimpaired systems (the tenets already treat that argument as suggestive, not decisive), and silent on Minimal Quantum Interaction and No Many Worlds.
+
+<details class="yt-embed" data-video-id="pLdaNSgQ2uk">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/pLdaNSgQ2uk">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Clinical Picture
 
