@@ -146,3 +146,33 @@
   subject_articles:
   - topics/pragmatisms-path-to-dualism.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/9a71ca24-9d48-43ed-b695-54414384ff2e
+  commissioned_at: '2026-12-07T03:11:51.765166+00:00'
+  prompt_summary: 'Audit pragmatisms-path-to-dualism: argument, sources, counterarguments'
+  target_filename: outer-review-2026-12-07-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct an independent, hostile-referee review of one article
+    on The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
+    written largely by AI under five stated tenets (dualism, minimal quantum interaction,
+    bidirectional interaction, no many-worlds, limits of Occam''s razor). The article
+    is "Pragmatism''s Path to Dualism": https://unfinishablemap.org/topics/pragmatisms-path-to-dualism/
+    (last substantively modified 2026-11-29). Please fetch and read that live page
+    directly. Recent changes are logged at https://unfinishablemap.org/workflow/changelog/
+    - search indexes may lag by 24-48 hours, so prefer the live pages over cached
+    copies. The article claims that pragmatism, applied reflexively to consciousness,
+    arrives at dualism because materialism eliminates the evaluative capacity on which
+    pragmatic assessment depends. Test that argument: does it represent James, Peirce,
+    Dewey and later pragmatists accurately? Are quotations and citations correct and
+    attributed to the right works? Does the reflexive move beg the question, or ignore
+    naturalist pragmatists (Dewey, Price, Rorty) who reject the dualist conclusion?
+    Which strong counterarguments are missing? End your report with a list of concrete
+    potential improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit pragmatisms-path-to-dualism
+  subject_articles:
+  - topics/pragmatisms-path-to-dualism.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-07-chatgpt-5-6-sol-pro.md
