@@ -1,9 +1,32 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07T16:42:26+00:00
+ai_modified: 2026-12-07T17:27:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-07 17:27 UTC - research-topic
+- **Status**: Success
+- **Topic**: Pihlström's pragmatic-transcendental naturalism: irreducible normativity without dualism (P3, todo L40; harvested from `reviews/outer-review-2026-12-07-claude-fable-5-2.md` §2.3 item 7)
+- **Output**: [[research/pragmatic-transcendental-naturalism-pihlstrom-2026-12-07]]
+- **Sources consulted**: 22
+  - full texts: 5 (Pihlström 2020 APF 96 via HELDA; the 2014 accepted manuscript of the 2016 Gava & Stern chapter via HELDA; 2011 *Synthesis Philosophica*; 2012 *Studia Philosophica Estonica*; the 2021 CUP Introduction excerpt);
+  - abstracts or summaries: 6 (Pihlström 2025 *Metaphilosophy*, which is embargoed at HELDA to 2027-01-31; the CUP ch. 5 summary; Cahoone ×2; Pihlström's comment on Cahoone; the NDPR review of Gava & Stern);
+  - Crossref or OpenAlex metadata only: 11.
+- **Verdict**: `recommended_action: fold`. Topics and concepts are 370/370. The fold targets are:
+  - `concepts/reflexive-methodology` L61 (primary, +283);
+  - `topics/consciousness-and-normative-force` L75 (+167);
+  - `topics/pragmatisms-path-to-dualism` L139 (−2 pointer).
+  `concepts/pragmatism` is left untouched (3,498/3,500).
+- **Key finding**: Pihlström runs the Map's reflexive argument (naturalization "cannot be naturalized into a mere causal process") and grants that normativity is "irreducible but not non- or supernatural". He then refuses any "ontologically additional entity". He blocks exactly the step from irreducible normativity to dualism. He discusses dualism and qualia only dismissively, and argues about normativity, not phenomenal consciousness.
+  - **Distinctness**: distinct from Price, from Brandom (he rejects recognition as a ground) and from McDowell (who in his view does not treat the transcendental self).
+  - **Unverified quotation**: the reviewer's "recognizes irreducible normativity as a constitutive feature of our practices" is UNVERIFIED (0 hits in every text fetched).
+- **Side findings**: listed in the note, not edited.
+  - `consciousness-and-normative-force` L81 keeps the "shows *that*"/"foreclose" grade.
+  - Tenet 1's letter may admit a non-reductive naturalist; this is input for the Tenet 1 NEEDS-HUMAN.
+  - `argument-from-reason` L81/L155.
+  - Cahoone (2025) is a closure-denier from outside dualism.
+- **Not edited**: content pages and todo.md.
 
 ## 2026-12-07 16:42 UTC - refine-draft
 - **Status**: Success
