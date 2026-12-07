@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 13:39:49+00:00
+ai_modified: 2026-12-07 14:13:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 13:39:49+00:00
+lastmod: 2026-12-07 14:13:59+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 14:13 UTC - check-links
+- **Status**: Success (cycle-680 trigger; checker exit 1 is the standing redirect-blind baseline, not a regression)
+- **Counts**: total 424 · content 0 · workflow/reviews 418 (workflow 418, reviews 0) · research 6 · redirect-covered 376 · fixed 0.
+- **Crawler**: `.claude/skills/check-links/scripts/check_links.py`, own ephemeral server, 72 s (sync beforehand was a no-op on hugo/content). 424 broken from 44 source pages (workflow 38, research 6), all 404, no other status code (no 417s this run). 376 are covered by `hugo/static/_redirects` (workflow 370, research 6). 48 are dead with no rule, all on workflow pages: 10 on `workflow/todo`, 38 on `workflow/archive/` changelog and completed-tasks pages. Same profile as 10-25, 10-24, 10-23 and 10-15 (424 / 376 / 48).
+- **Source-anchored audit** (the crawler reports each dead URL once, under its first referrer, so a content page linking a URL already reported from workflow would be hidden): fresh `hugo` build into a scratch dir, every internal `<a href>` on all 11,075 pages, including hard-coded `unfinishablemap.org` URLs. Content sections (topics, concepts, voids, apex, positions, arguments): 68,411 links, 0 dead, 0 via redirect. Tenets (201) and home (60): 0 dead. Non-content dead: workflow 71, reviews 33, project 2 (the writing-style `unfinishablemap.org/section/slug/` citation-template placeholder, carried). Via redirect: workflow 1,823, reviews 940, archive 617, research 12.
+- **Anchors**: the crawler strips fragments, so these come from the audit only. 9,790 anchor links from content sections, all resolve against the target page's rendered ids. 175 misses, all outside content: workflow 57, archive 55, reviews 46, research 17 (up from 5 on 10-25; the new ones are research-note fold drafts that point at headings not yet on their hosts, e.g. `death-and-consciousness#endless-survival`, `emotional-epistemology-void#acedia`, `emergence#real-patterns`). Not edited.
+- **Anchor spot check (driver list)**: 38 rendered anchor links on 4 pages, all resolve both in source (heading text, explicit `{#id}` or block ref) and in the rendered ids. `pragmatisms-path-to-dualism` → pragmatism "James's Expansion" (L48, `#jamess-expansion`) and "Dewey and Inquiry" (L56, `#dewey-and-inquiry`). `phenomenology-of-linguistic-failure` L117 → agency-void "The Verification Circularity" (L111, `#the-verification-circularity`; added 2026-12-06 `5a928c6e77`). `self-opacity` → the-quantitative-comprehension-void `#the-cardinality-floor` (heading L59), mine-ness `{#the-ownership-void}` (L106), self-and-self-consciousness "Constitutive as Kind, Not as Degree" (L144), voids-as-evidence [P-V1](/positions/voids-as-evidence/#p-v1)/[P-V2](/positions/voids-as-evidence/#p-v2). `molyneux-void` → same-page `{#seam-face}`/`{#probe-face}`/`{#question-face}` (L56/L66/L78), voids-as-evidence `^p-v2`. All tenet block refs resolve, including `^tenet-3-standing`. Brief discrepancy: the RL page is `concepts/reinforcement-learning-reward-signals-and-machine-valence` (there is no topics/ file), and it carries no anchored wikilink and no agency-void link (0 of 21 wikilinks; positive control: 3 tenets hits).
+- **Fixes**: none (no content-page link defect found).
+- **Not committed**.
 
 ## 2026-12-07 13:39 UTC - embed-videos
 - **Status**: Success (cycle-680 trigger)
