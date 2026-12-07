@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 21:13:35+00:00
+ai_modified: 2026-12-07 21:56:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 21:13:35+00:00
+lastmod: 2026-12-07 21:56:46+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 21:56 UTC - research-topic
+- **Status**: Success
+- **Topic**: The neonatal-pain precedent: an architecture-based denial of felt pain that medicine reversed (P3 harvested from `reviews/optimistic-2026-12-06-valence-and-pain-wing` Uncovered Subject 4)
+- **Output**: [neonatal-pain-precedent-2026-12-07](/research/neonatal-pain-precedent-2026-12-07/)
+- **Recommended action**: fold (topics 370/370, concepts 370/370) into `topics/fish-sentience-and-the-teleost-pain-debate`: a new last paragraph of "What the Skeptics' Argument Actually Assumes", anchored on the `## Relation to Site Perspective` heading (count 1); (a) +282 (207 prose, 75 references), optional (b) +142; host 2,884/4,000. Order-independent with the open Michel P3 (todo ~L4181, whose locus is now L78's last sentence).
+- **Key finding**: Anand & Hickey (1987) themselves wrote "None of the data cited herein tell us whether neonatal nociceptive activity and associated responses are experienced subjectively by the neonate as pain"; the reversal rested on a failed myelination premise, stress/outcome harm and "humane considerations". It gives no differential support to dualism over physicalism.
+- **Sources consulted**: 20 (Crossref, PubMed/PMC, RCOG 2010/2022 PDFs, the authorised 1988 reprint of the NEJM review, the Derbyshire & Bockmann 2020 publisher PDF mirror, the Diggles et al. 2024 repository copy, the 80,000 Hours Birch transcript)
 
 ## 2026-12-07 21:13 UTC - refine-draft
 - **Status**: Success
