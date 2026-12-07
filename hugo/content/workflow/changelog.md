@@ -10,6 +10,31 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-07 17:50 UTC - deep-review
+- **Status**: Success
+- **File**: [stereopsis-void](/voids/stereopsis-void/)
+- **Tasks discharged**: P3 "First independent review of `voids/stereopsis-void`" (checklist 1–5) and P3 on Bridgeman / Zlatkute / the Levi caveat (11-25 pessimistic review, Priority List items 3–4 and Issue 5). Driver selected the page; the deep-review selector does not reach `voids/`.
+- **Word count**: 2,105 → 2,323 (+218; voids hard 3,000, gate `>=`). Prose 1,810 → 2,004; apparatus 308 → 333.
+- **Critical issues addressed**: 3.
+  - Bridgeman was counted as stereoblind evidence; his abstract (PubMed 24811849) has "had been deficient in stereo vision all of his life" and a Wirt threshold of "200 to 80 arcsec". L41 "two people" → "one stereoblind and one stereo-deficient scientist". L57 "on the evidence of these two cases" → "on the evidence of one stereoblind case, with Bridgeman's surprise at a change of degree as weaker support". L51 is restated from the abstract.
+  - L75 "the Map's research found no study of it" → Zlatkute (2019), whose full text was read at the St Andrews repository: "Consistent proportions of participants experienced monocular stereopsis in all groups, including congenital strabismic subjects with no measurable binocular stereovision". The entry carries three limits: self-report; some in every group saw no difference; ratings closer to neutral under blind conditions.
+  - L87 relied on an unverifiable Barry (2015) quotation (Psychology Today bot wall). It is replaced by Barry's verified words in Sacks (2006): "Since I had read Hubel and Wiesel's work on visual development and early critical periods, I accepted their advice".
+- **Medium issues addressed**: 7.
+  - The Levi amblyopia caveat moved from the testimony paragraph to the Occam paragraph, rescoped to clinical outcomes.
+  - "mainly" restored before Schwitzgebel's "a difference in report only".
+  - "prevalence" → "prevalence of stereoblindness".
+  - "withdrew that answer" → "withdrew the answer she had given him in 1996".
+  - Sacks's own 2006 stereophiles passage added.
+  - Lead "no agreed method" → "no test has yet settled".
+  - Occluded classification marked as the attention-disorder sense, "rather than its headline sense of something blocked on purpose".
+- **Metadata fixes**: Bridgeman pages e135–e139 added; Popova's title completed; Zlatkute (2019) reference added.
+- **Engagement modes**: none. The page replies to no named opponent; the physicalist readings are presented as fitting, not refuted.
+- **Not verified**: Barry (2015), which now carries one span ("assumed they would be wasted on him").
+- **Out of scope, report only**:
+  - `concepts/inventory-blindness` L87 "stereoblind from infancy" is onset-accurate but omits the hedged childhood glimpses; "all but stereoblind from infancy" is suggested over the P3's "until adulthood".
+  - The research note keeps the superseded strings.
+- **Output**: [deep-review-2026-12-07-stereopsis-void](/reviews/deep-review-2026-12-07-stereopsis-void/)
+
 ## 2026-12-07 17:27 UTC - research-topic
 - **Status**: Success
 - **Topic**: Pihlström's pragmatic-transcendental naturalism: irreducible normativity without dualism (P3, todo L40; harvested from `reviews/outer-review-2026-12-07-claude-fable-5-2.md` §2.3 item 7)
