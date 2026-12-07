@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-11-09
-ai_modified: 2026-11-09 08:49:05+00:00
-ai_system: claude-fable-5-1
+ai_modified: 2026-12-07 22:52:35+00:00
+ai_system: claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
 - '[[simulation]]'
@@ -11,7 +11,7 @@ concepts:
 - '[[inventory-blindness]]'
 - '[[apophatic-cartography-four-criteria]]'
 created: 2026-11-09
-date: &id001 2026-11-09
+date: &id001 2026-12-07
 description: 'Research notes on the vitality-form void: every action and every felt
   moment has a dynamic shape (surging, fading, forceful, hesitant) that minds perceive
   reliably, that has its own neural substrate, and that psychology had no category
@@ -19,7 +19,7 @@ description: 'Research notes on the vitality-form void: every action and every f
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-11-09 08:49:05+00:00
+lastmod: 2026-12-07 22:52:35+00:00
 modified: *id001
 recommended_action: article
 related_articles:
@@ -171,6 +171,7 @@ Every action has a goal (*what*) and a reason (*why*), and it also has a manner 
 ### Sheets-Johnstone (2024), "The existential realities of dancing", *Frontiers in Cognition* 3: 1372945, doi:10.3389/fcogn.2024.1372945 [raw: full text at Frontiers]
 - **Type**: Paper (perspective; phenomenology)
 - **Key points** [raw]: an independent, non-Sternian vocabulary for the same dimension. "The qualitative dynamics of movement are analytically described in terms of their kinesthetically felt qualities: tensional, linear, amplitudinal, and projectional—thus, for example, and respectively in experiential terms, as strong, curved, expansive, and abrupt." "Indeed, movement, any movement, creates its own space–time–force dynamic, precisely by way of the inherent dynamic qualities of movement itself." "Present-day cognitive neuroscience ... is however deficient in recognizing these experiential realities." The article cites Stern (1985) for infants' "consequential relationships", not for vitality affects — the two lineages (Husserlian phenomenology of movement; infant psychiatry) describe the dimension separately.
+  - *Correction 2026-12-07 (deep review):* the lineages are in contact, not independent. The article cites Stern (1985) twice and says "As discussed elsewhere (Sheets-Johnstone, 1999/2011), Stern's (1985) experimental neonatal evidence of volition"; her space–time–force dynamic overlaps Stern's five components rather than matching them. The same correction applies to Cross-lineage triangulation and the convergence grade below.
 - **Quote**: "one's awareness is not on doing movements but on being-in-movement, i.e., on the felt dynamics of movement itself." [raw]
 
 ### Kim (2013), "Shaping and Co-Shaping Forms of Vitality in Music: Beyond Cognitivist and Emotivist Approaches to Musical Expressiveness", *Empirical Musicology Review* 8(3–4), doi:10.18061/emr.v8i3-4.3937 [abstract via OpenAlex and Semantic Scholar; the journal site is bot-blocked]
@@ -191,6 +192,8 @@ Every action has a goal (*what*) and a reason (*why*), and it also has a manner 
 The limit is one of thematisation, not of perception. Vitality forms are perceived (recognition tasks), produced (kinematics), neurally distinct (the insular *how* stream beside the parieto-frontal *what* stream), and socially consequential (an autism recognition deficit with goal recognition intact). What is missing is a place in thought. Psychology's organising categories — perception, emotion, cognition, action — all sort by content; a vitality form is not a content but the temporal-dynamic shape any content arrives in. So a subject asked "how did that feel?" typically answers with a *what* (an emotion word), and a scientist asked to study feeling studies discrete emotions, which Di Cesare and colleagues take pains to distinguish from the "continuous internal states" they are after [raw]. Stern's own book opens by asking "just how can we study this phenomenon?" [raw] — the question of a man who has found a dimension and has no instrument.
 
 Three registers apply. *Unexplored*: for all of the twentieth century this was unthought territory with a handful of visitors (Stern, Langer before him, the dance phenomenologists), and the first scan is 2013. *Occluded*: it is not merely unvisited; the standing categories actively absorb it. The *what*-task in the 2014 study yields no insular signature; only the explicit *how*-task does [abstract]. A mind running the default task never meets the dimension. *Unexplorable?*: Køppe and colleagues' finding that the concept, once built, "tends toward disintegration" [abstract] when extended, and Stern's admission that the qualities are "elusive" and "better captured by dynamic, kinetic terms" [via A&F], suggest that the *how* may not survive being made a *what*. A concept of a vitality form is a content; the form is not. Whether this is a permanent limit or merely a young literature is the open question (see Whether the Void Is Real).
+
+> *Correction 2026-11-24 (added 2026-12-07 by deep review):* the task-dependence claim in this paragraph, and its repeats at the 2014 Key Sources entry, Approaches to the Edge and Whether the Void Is Real, is withdrawn. The 2014 full text (PMC4090957) reports insular activation in both the *what* and *how* tasks against baseline, with the *how* > *what* contrast in right dorso-central insula; the 2019 study (PMC6783465) found the sector active when participants were told to attend to action type and described recognition of vitality forms as automatic.
 
 ### Evidence for the Limit
 
@@ -287,6 +290,7 @@ The vitality-form void suggests a general lesson for the Map's taxonomy of voids
 - Langer's "forms of feeling" lineage is unverified.
 - No independent replication of the insular finding outside the Parma/Genoa group was located. A search for `"vitality forms" insula -Di Cesare -Rizzolatti` is the next step.
 - Whether vitality-form recognition can be *reported* on continuous scales without category labels (the direct method) has not, to this search, been tested.
+  - *Correction 2026-12-07 (deep review):* continuous report has been used. Di Cesare, Sparaci et al. (2017; PMC5591610) describe an adult pilot that rated vitality forms on a continuous 0–100 gentle-to-rude scale (responses fell into five clusters) and summarise Hobson & Lee (1999), in which typically developing controls imitated an action's manner. Neither was designed to test the occlusion.
 - Whether any natural language has a native (non-kinetic, non-musical) lexicon for dynamic form is a linguistic question not addressed in the sources.
 
 ## Citations

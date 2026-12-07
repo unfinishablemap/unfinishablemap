@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 21:56:46+00:00
+ai_modified: 2026-12-07 22:54:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 21:56:46+00:00
+lastmod: 2026-12-07 22:54:23+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 22:54 UTC - deep-review
+- **Status**: Success
+- **File**: [vitality-form-void](/voids/vitality-form-void/)
+- **Word count**: 2,824 → 2,957 (+133; prose 2,439 → 2,514, apparatus 385 → 443; voids hard 3,000, gate >=)
+- **Critical issues addressed**: 10 (false "no one has yet tried" non-category formats: a continuous 0–100 scale and an imitation study exist, per Di Cesare, Sparaci et al. 2017; erasure void misdescribed; resonance and cognitive-phenomenology "only research notes" false; Sheets-Johnstone's analysis presented as a dancer's report, with unsourced "rare, trained, lost"; Stern p. 111 qualifier "of interpersonal happenings" dropped; 2019 hedge "a key region" dropped; 2019 contrast misdescribed as gentle against rude; 2024 gap quoted without its "However"; gap-statement range 2014→2019; publisher abstract presented as the book's opening)
+- **Medium issues addressed**: 10 (lineage independence and convergence grade, borrowed-lexicon claim, "conceded", Køppe "at once"/"dissolves", "always written", "generalised", "that paper's", "connectivity studies", "structural fact" sentence cut, "looked like parsimony")
+- **Enhancements made**: 3 (touch cited to Rizzolatti et al. 2021; Kim pages 162–173; Rochat reference note)
+- **Tasks discharged**: P3 optimistic-2026-11-10 Calibration 2 (A, B, C applied verbatim); P3 pessimistic-2026-11-24 items 3, 4a–d and addendum (i), (ii)
+- **Research note**: three correction lines added to [voids-vitality-form-void-2026-11-09](/research/voids-vitality-form-void-2026-11-09/) (task-dependence, lineage independence, continuous report)
+- **Engagement classification**: physicalist deflation, Mode Three (marked honestly)
+- **Output**: [deep-review-2026-12-07-vitality-form-void](/reviews/deep-review-2026-12-07-vitality-form-void/)
 
 ## 2026-12-07 21:56 UTC - research-topic
 - **Status**: Success
