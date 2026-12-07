@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-15
-ai_modified: 2026-12-07 08:48:03+00:00
+ai_modified: 2026-12-07 09:21:02+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -19,14 +19,14 @@ concepts:
 - '[[combination-problem]]'
 created: 2026-03-15
 date: &id001 2026-12-07
-description: Pragmatism—the philosophy that evaluates ideas by practical consequences—arrives
-  at dualism when applied reflexively to consciousness, because materialism eliminates
-  the evaluative capacity on which pragmatic assessment depends.
+description: Applied reflexively to consciousness, pragmatism points toward dualism
+  if phenomenal experience is irreducible, since materialism then reduces the evaluative
+  authority pragmatic assessment needs to bare process.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 01:50:21+00:00
-lastmod: 2026-12-07 08:48:03+00:00
+lastmod: 2026-12-07 09:21:02+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -50,7 +50,7 @@ topics:
 - '[[ethics-under-dualism]]'
 ---
 
-[Pragmatism](/concepts/pragmatism/) evaluates ideas by their practical consequences — what difference does believing this make? The Unfinishable Map argues that when pragmatism is applied reflexively to consciousness, it arrives at dualism. Not because dualism is simpler or more elegant, but because materialism about consciousness fails pragmatism's own test: it cannot account for the evaluative capacity on which pragmatic assessment depends. The argument has two complementary dimensions. Pragmatism's reflexive logic shows *that* consciousness is required for evaluation. The analysis of [phenomenal normativity](/topics/consciousness-and-normative-force/) reveals *how* consciousness evaluates: through [demand-character](/concepts/evaluative-phenomenal-character/) built into the structure of experience itself. Together, they raise the cost of the functionalist escape route that each faces separately — though, as the argument below is careful to mark, the leverage finally rests on the Map's prior commitment to phenomenal irreducibility rather than on a refutation delivered inside functionalism's own framework.
+[Pragmatism](/concepts/pragmatism/) evaluates ideas by their practical consequences — what difference does believing this make? The Unfinishable Map argues that pragmatism applied reflexively to consciousness points toward dualism. Not because dualism is simpler or more elegant, but because, given phenomenal irreducibility, materialism about consciousness fails pragmatism's own test: it cannot account for the evaluative capacity on which pragmatic assessment depends. The argument has two complementary dimensions. Pragmatism's reflexive logic shows *that* consciousness is required for evaluation. The analysis of [phenomenal normativity](/topics/consciousness-and-normative-force/) reveals *how* consciousness evaluates: through [demand-character](/concepts/evaluative-phenomenal-character/) built into the structure of experience itself. Together, they raise the cost of the functionalist escape route that each faces separately — though, as the argument below is careful to mark, the leverage finally rests on the Map's prior commitment to phenomenal irreducibility rather than on a refutation delivered inside functionalism's own framework.
 
 The path runs through four stages — James's pragmatic openness to dualism, Peirce's tychism opening ontological space for mental causation, van Fraassen's pragmatics of explanation as a conscious act, and the reflexive argument that pragmatic evaluation presupposes irreducible phenomenal experience.
 
@@ -72,7 +72,7 @@ In "Reply to the Necessitarians" (1893, p. 567) Peirce wrote that consciousness,
 
 Peirce's *synechism* — the doctrine of continuity ("The Law of Mind", 1892) — held that mind and matter exist on a continuum, the whole universe suffused with mind. While synechism differs from the Map's dualism — Peirce rejected substance dualism for monism ("The Architecture of Theories", 1891) and posited a continuum rather than distinct properties — it shares one commitment: consciousness is causally efficacious, and strict physicalism cannot accommodate it. His arguments for real chance were cosmological, from growth, variety, law, and feeling (1893, p. 566).
 
-This pragmatist lineage extends into contemporary physics through QBism, which centres the conscious agent in quantum mechanics itself. The Map's article on [pragmatist quantum foundations and the agent-shaped hole](/topics/pragmatist-quantum-foundations-and-the-agent/) develops this connection, arguing that the refusal of QBism and allied interpretations to theorise about what their agents *are* is precisely where dualism enters quantum foundations.
+This pragmatist lineage extends into contemporary physics through QBism, which centres the agent in quantum mechanics itself. The Map's article on [pragmatist quantum foundations and the agent-shaped hole](/topics/pragmatist-quantum-foundations-and-the-agent/) develops this connection, arguing that the refusal of QBism and allied interpretations to theorise about what their agents *are* is where dualism can enter quantum foundations.
 
 ## Van Fraassen and the Pragmatics of Explanation
 
@@ -82,7 +82,7 @@ Van Fraassen argues that explanation is not an objective relation between theory
 
 Two readings must be kept apart here, because the dualist payoff depends on the stronger one and van Fraassen licenses only the weaker. On the reading van Fraassen actually defends, *explanation* is a speech-act: the activity of answering a why-question, which is interest-relative and context-dependent because requesting and grasping an answer is something a conscious agent does. Remove every conscious agent and no one is left to request or grasp explanations — but the dependency relations the explanations track (this caused that; this entails that) are untouched. That is an epistemic and semantic claim about an act, and it is all van Fraassen commits to.
 
-The Map draws a stronger, separately argued conclusion that van Fraassen would reject: that the very *relation* of one thing's making another intelligible is constituted in the conscious agent, so that with consciousness gone there would be no explanatory structure left to be unrecognised — "explanation is not in the territory but in the map-maker." This is a metaphysical thesis about mind-dependence, not van Fraassen's pragmatics of explanation, and it is not entailed by it. The Map advances it as its own extension, resting on the broader case that intelligibility — like value and normativity — is a phenomenal achievement rather than a feature of the agent-independent world. The bare appeal to van Fraassen cannot carry that weight; the reflexive-gap analysis must.
+The Map draws a stronger, separately argued conclusion that van Fraassen would reject: that the very *relation* of one thing's making another intelligible is constituted in the conscious agent, so that with consciousness gone there would be no explanatory structure left to be unrecognised — *explanation is not in the territory but in the map-maker*. This is a metaphysical thesis about mind-dependence, not van Fraassen's pragmatics of explanation, and it is not entailed by it. The Map advances it as its own extension, resting on the broader case that intelligibility — like value and normativity — is a phenomenal achievement rather than a feature of the agent-independent world. The bare appeal to van Fraassen cannot carry that weight; the reflexive-gap analysis must.
 
 The Map's article on [consciousness and the limits of explanation](/topics/consciousness-defeats-explanation/) supplies it: science explains phenomena by producing understanding, understanding is a phenomenal state, and science therefore depends on a phenomenal capacity it cannot account for within its own framework. If you take seriously that explanation is agent-relative, the agent's conscious experience is not one more thing to be explained but the condition that makes explanation possible.
 
@@ -90,11 +90,11 @@ The Map's article on [consciousness and the limits of explanation](/topics/consc
 
 The pragmatic path to dualism reaches its strongest form when applied to pragmatism itself. Pragmatism evaluates beliefs by their practical consequences. But evaluation is a conscious activity. Assessing whether a belief "works" — whether it resolves difficulties, opens productive inquiries, coheres with experience — requires phenomenal experience: the felt sense that things fit together, the recognition that one framework illuminates while another obscures. This is [cognitive-phenomenology](/concepts/cognitive-phenomenology/) in action.
 
-If consciousness reduces to physical processes, then evaluation reduces to physical processes too. But then "what works" arguably becomes merely "what physical processes happen to produce" — and the pragmatic criterion may collapse into a description of what brains do rather than a norm for what we should believe. On this analysis, the pragmatist who adopts materialism about consciousness eliminates the evaluative standpoint that pragmatism requires.
+If consciousness reduces to physical processes, then evaluation reduces to physical processes too. But then "what works" arguably becomes merely "what physical processes happen to produce" — and the pragmatic criterion may collapse into a description of what brains do rather than a norm for what we should believe. On [this analysis](/concepts/reflexive-methodology/), the pragmatist who adopts materialism about consciousness reduces the evaluative standpoint pragmatism requires to bare process.
 
 This reflexive argument is powerful but incomplete on its own. A functionalist might concede the point while insisting that the relevant evaluative capacity is a computational role, not an irreducible phenomenal property.
 
-Phenomenal normativity arguably closes this gap. The [normative force analysis](/topics/consciousness-and-normative-force/) indicates that evaluation may not be a neutral computational operation to which phenomenal character is incidentally attached — on the dualist reading, the evaluative work *is* the phenomenal character. Pain's badness is constitutive of what pain feels like. The felt pull of a valid argument toward acceptance is the mode through which the logical structure grips the thinker. [Demand-character](/concepts/evaluative-phenomenal-character/) — the quality of experience that presents its object as calling for a response — is where evaluation actually happens.
+Phenomenal normativity arguably closes this gap. The [normative force analysis](/topics/consciousness-and-normative-force/) indicates that evaluation may not be a neutral computational operation to which phenomenal character is incidentally attached — on the dualist reading, the work of assessing *is* the phenomenal character. Pain's badness is constitutive of what pain feels like. The felt pull of a valid argument toward acceptance is the mode through which the logical structure grips the thinker. Peirce held the question of validity "purely one of fact and not of thinking" (1877, p. 3); the Map's claim leaves that untouched. [Demand-character](/concepts/evaluative-phenomenal-character/) — the quality of experience that presents its object as calling for a response — is where evaluation actually happens.
 
 The bridge between these arguments transforms both. Pragmatism, supplemented by phenomenal normativity, specifies what about consciousness is ineliminable: the demand-character through which experience presents states of affairs as calling for response. Phenomenal normativity, supplemented by pragmatism's reflexive logic, gains a new argument: any theory that eliminates demand-character eliminates the evaluative standpoint on which theory-choice depends, including the choice of that theory.
 
@@ -114,15 +114,13 @@ The reflexive structure has a parallel shape on both sides, and the honest thing
 
 ## Parsimony as Evaluative Norm
 
-The bridge generates a further argument concerning [Occam's Razor](/tenets/#occams-limits). Parsimony is a normative principle that arguably carries demand-character: the simpler theory presents itself as calling for acceptance. If parsimony depends on demand-character, and demand-character depends on irreducible consciousness, then using parsimony to argue against irreducible consciousness may be self-undermining. The razor cuts its own handle.
-
-This goes beyond the Map's fifth tenet (parsimony has limits). The bridge provides a specific mechanism: parsimony is an evaluative norm, evaluative norms depend on phenomenal demand-character, and phenomenal demand-character is irreducible. The argument explains *why* parsimony cannot serve as grounds for eliminating consciousness.
+The bridge generates a further argument concerning [Occam's Razor](/tenets/#occams-limits). Parsimony is a normative principle that arguably carries demand-character: the simpler theory presents itself as calling for acceptance. If parsimony depends on demand-character, and demand-character depends on irreducible consciousness, then using parsimony to argue against irreducible consciousness may be self-undermining. The razor cuts its own handle only given the second premise, which is the Map's own; Tenet 5 binds parsimony appeals on either side.
 
 ## Four Domains Under One Argument
 
 The normative force analysis identifies four domains — moral, epistemic, aesthetic, prudential — that share phenomenal architecture while retaining distinct qualitative character. The bridge argument applies to all four. Epistemic demand-character is reasoning's normative dimension (see [the normativity of reason](/topics/consciousness-and-the-normativity-of-reason/)). Moral demand-character — suffering presenting itself as requiring alleviation — performs evaluative work pragmatism requires. Aesthetic and prudential normativity complete the picture.
 
-The shared architecture across domains — demand-character, resistance to preference, gradedness — is what the bridge predicts. If evaluation proceeds through phenomenal normativity wherever beliefs have practical consequences, phenomenal normativity should appear wherever pragmatic assessment reaches. It does.
+The shared architecture across domains — demand-character, resistance to preference, gradedness — is what the bridge predicts. If evaluation proceeds through phenomenal normativity wherever beliefs have practical consequences, phenomenal normativity should appear wherever pragmatic assessment reaches.
 
 ## Putnam's Pragmatic Realism
 
@@ -140,15 +138,15 @@ Most pragmatists have resisted the path to dualism. The reasons are instructive.
 
 **Dissolution rather than solution.** From Dewey through Rorty, the most influential pragmatist response holds that the mind-body problem is an artifact of Cartesian framing. Dewey naturalised experience as organism–environment transaction, distinguishing mind from consciousness (*Experience and Nature*, 1925). Rorty argued that the very idea of mind representing reality should be abandoned.
 
-But dissolution is not refutation. The hard problem arguably does not depend on Cartesian assumptions. Even within Dewey's framework, the question seems to remain: why is there something it is like to be this organism? Dewey's *How We Think* (1910) starts inquiry from "a felt difficulty"; that each of its stages has phenomenal character is the Map's reading, which [his own naturalism](/concepts/pragmatism/#dewey-and-inquiry) resists.
+The hard problem arguably does not depend on Cartesian assumptions; whether its demand is optional is the bedrock dispute. Even within Dewey's framework, the question seems to remain: why is there something it is like to be this organism? Dewey's *How We Think* (1910) starts inquiry from "a felt difficulty"; that each of its stages has phenomenal character is the Map's reading, which [his own naturalism](/concepts/pragmatism/#dewey-and-inquiry) resists.
 
 **Methodological naturalism.** Many pragmatists assume philosophy should operate within natural science. But this assumption is arguably not itself pragmatic — it seems to be a prior commitment that pragmatism's own method should evaluate rather than presuppose.
 
-**Association with substance dualism.** Pragmatists associate dualism with Cartesian substance dualism and its interaction problem. But the Map's [interactionist-dualism](/concepts/interactionist-dualism/) is not Descartes'. Property dualism and other non-Cartesian frameworks satisfy the Map's requirements without inheriting Cartesian difficulties.
+**Association with substance dualism.** Pragmatists associate dualism with Cartesian substance dualism and its interaction problem. But the Map's [interactionist-dualism](/concepts/interactionist-dualism/) is not Descartes'. Property dualism and other non-Cartesian frameworks satisfy the Map's requirements without a second substance, though [exclusion](/concepts/causal-exclusion-argument/), [closure](/concepts/causal-closure/) and [pairing](/concepts/pairing-problem/) objections remain.
 
 **The enactivist inheritance.** Varela, Thompson, and Rosch's enactivism openly drew on Merleau-Ponty's phenomenology while, Wu (2024) argues, mostly ignoring its pragmatist roots; Wu reads enactivism, like pragmatism, as neutral monist. On the Map's reconstruction (Dewey was anti-dualist), pragmatism's reflexive logic supports dualism, so enactivism inherits an unresolved tension, developed in [the enactivist challenge](/topics/enactivism-challenge-to-interactionist-dualism/): it insists on irreducible lived experience yet rejects dualism.
 
-**The success of science.** Science works by producing understanding in conscious agents. Its success may be read as evidence that conscious agents can grasp truths about the physical world — which is what bidirectional interaction predicts. On this reading, science's success presupposes what materialism denies: that conscious evaluation has genuine normative authority over what we should believe.
+**The success of science.** Science works by producing understanding in conscious agents. That success fits bidirectional interaction but does not discriminate: physicalist accounts predict it equally. On the Map's reading, materialism reduces evaluation's normative authority to bare process rather than denying it.
 
 ## What Would Challenge This View
 
@@ -162,9 +160,9 @@ The pragmatist path to dualism would face pressure if:
 
 ## Relation to Site Perspective
 
-The Unfinishable Map finds in pragmatism an unlikely but powerful ally.
+The Unfinishable Map finds pragmatism an unlikely source of pressure on materialism.
 
-**[Dualism](/tenets/#dualism)**: Pragmatism's reflexive application supports dualism not through metaphysical speculation but through pragmatism's own criterion. Materialism about consciousness fails the pragmatic test because it eliminates the evaluative standpoint that pragmatic assessment requires. The bridge with phenomenal normativity sharpens this case by showing that what evaluation presupposes is *demand-character specifically*. The disagreement with functionalism is honest about its location: it is settled not by refuting functionalism on its own terms but by the Map's prior commitment to phenomenal irreducibility, from which the functionalist's reduction of evaluative authority to bare process looks like a cost too high to pay.
+**[Dualism](/tenets/#dualism)**: Pragmatism's reflexive application is compatible with dualism, as it is with James's and Peirce's monisms. Given phenomenal irreducibility, materialism fails the pragmatic test by reducing the evaluative standpoint pragmatic assessment requires to bare process. The bridge with phenomenal normativity sharpens this case by showing that what evaluation presupposes is *demand-character specifically*. The disagreement with functionalism is honest about its location: it is settled not by refuting functionalism on its own terms but by the Map's prior commitment to phenomenal irreducibility, from which the functionalist's reduction of evaluative authority to bare process looks like a cost too high to pay.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Peirce's tychism is an anti-necessitarian precedent for one premise of Tenet 2, that real chance leaves room for mind, not its interaction mechanism; he reached the premise decades before quantum mechanics by a cosmological route, within a monist metaphysics. The relationship is best read as anticipation, not independent confirmation. Peirce's tychism and quantum indeterminacy are one pattern seen from two angles — a 19th-century metaphysical intuition that real chance is needed, and a 20th-century formalism that later made *room* for it — rather than two separate bodies of evidence that each independently confirm mental causation. Counting them as mutual strengthening would over-read the convergence the way [the evidential-status discipline](/project/evidential-status-discipline/) warns against: physics removing a determinist defeater is not the same as physics supplying positive evidence, and the same convergence is available to a reductionist, who can read quantum indeterminism as physical noise with no mind in it. What Peirce supplies is conceptual space for the Map's position; what quantum mechanics supplies is a physical opening compatible with it. That is worth noting, but it constrains the field rather than multiplying into two confirmations.
 
@@ -172,9 +170,9 @@ The Unfinishable Map finds in pragmatism an unlikely but powerful ally.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Normative demands address *this* evaluator; pragmatic evaluation asks what difference *this* belief makes for *this* inquirer. Both presuppose indexical identity — a specific conscious agent whose evaluative standpoint matters. Many-worlds, spreading evaluations across branches, dissolves that standpoint — which presupposes the Map's [non-deflationary subject](/concepts/mine-ness/).
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: Pragmatism provides the most natural articulation of Tenet 5, and the bridge with phenomenal normativity provides a specific mechanism for why parsimony cannot eliminate consciousness. Parsimony is an evaluative norm with demand-character; demand-character requires irreducible consciousness; therefore parsimony presupposes what it would need to eliminate. Apparent simplicity that destroys its own justification is not simple at all.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: Pragmatism provides one natural articulation of Tenet 5, and the bridge a conditional argument: if parsimony carries demand-character and demand-character requires irreducible consciousness, as the Map holds, parsimony presupposes what it would need to eliminate. Apparent simplicity that destroys its own justification is not simple at all.
 
-The pragmatic path to dualism is distinctive because it does not rely on intuitions about qualia, thought experiments about zombies, or arguments from conceivability. It relies on pragmatism's own criterion, applied consistently. If you take seriously that ideas should be evaluated by their practical consequences, you must take seriously the evaluator — the conscious agent whose phenomenal experience constitutes the assessment. Eliminate that agent from your ontology and you eliminate the ground on which pragmatism stands.
+The pragmatic path to dualism is distinctive because it does not rely on thought experiments about zombies or arguments from conceivability. It relies on pragmatism's own criterion, applied consistently. If you take seriously that ideas should be evaluated by their practical consequences, you must take seriously the evaluator — the conscious agent whose phenomenal experience, the Map holds, constitutes the assessing. If that experience is irreducible, an ontology that reduces it leaves pragmatism without its ground.
 
 ## Further Reading
 
@@ -189,7 +187,7 @@ The pragmatic path to dualism is distinctive because it does not rely on intuiti
 - [self-stultification-as-master-argument](/topics/self-stultification-as-master-argument/) — The master argument pattern that pragmatism's reflexive case instantiates
 - [enactivism-challenge-to-interactionist-dualism](/topics/enactivism-challenge-to-interactionist-dualism/) — How enactivism's pragmatist heritage creates tension with its anti-dualist conclusions
 - [pragmatist-quantum-foundations-and-the-agent](/topics/pragmatist-quantum-foundations-and-the-agent/) — QBism's pragmatist foundations and the agent-shaped hole in quantum foundations
-- [quantum-measurement-and-subjective-probability](/topics/quantum-measurement-and-subjective-probability/) — How QBism's subjective reading of the Born rule makes consciousness essential — the quantum endpoint of the Peirce-Fuchs lineage traced above
+- [quantum-measurement-and-subjective-probability](/topics/quantum-measurement-and-subjective-probability/) — Whether QBism's subjective reading of the Born rule makes consciousness essential, and why the Map thinks it does
 - [phenomenal-value-realism](/topics/phenomenal-value-realism/) — Value as constituted by conscious experience
 - [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — Why the gap between causal and normative "because" requires conscious minds
 - [evaluative-phenomenal-character](/concepts/evaluative-phenomenal-character/) — Demand-character as intrinsic to experience
@@ -197,6 +195,7 @@ The pragmatic path to dualism is distinctive because it does not rely on intuiti
 
 ## References
 
+1. Peirce, C. S. (1877). The Fixation of Belief. *Popular Science Monthly*, 12, 1-15.
 1. Peirce, C. S. (1891). The Architecture of Theories. *The Monist*, 1(2), 161-176.
 1. Peirce, C. S. (1892). The Doctrine of Necessity Examined. *The Monist*, 2(3), 321-337.
 1. Peirce, C. S. (1892). The Law of Mind. *The Monist*, 2(4), 533-559.
