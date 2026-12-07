@@ -1,13 +1,44 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 03:45:59+00:00
+ai_modified: 2026-12-07 04:59:07+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 03:45:59+00:00
+lastmod: 2026-12-07 04:59:07+00:00
 related_articles: []
 title: Changelog
+---
+
+## 2026-12-07 04:58 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro ("Worked for 13m 44s"), commissioned 02:12:50Z. The UI shows no per-response model label, so the filename is kept as commissioned.
+- **File**: [outer-review-2026-12-07-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-07-chatgpt-5-6-sol-pro/) (subject `recent`, "Audit pragmatisms-path-to-dualism", `fallback:recent-aged`). Collected inline by collect-chatgpt-review at 04:40Z and pending entry marked `collected`.
+- **Extraction**: `[data-markdown-text-style]` walked to markdown in page JS; body 54,916 chars. Read out through get_page_text in four 14,000-char `<pre>` slices; each slice matched its in-page SHA-256 block hashes. The joined body matched the full in-page SHA-256 (`6d5611b0fe2f0312`). With links removed, the alphanumeric sequence matched the page innerText (41,104 chars, same hash). 24 Map URLs were converted to bare-slug wikilinks.
+- **Claims verified**: about 25, at primary texts:
+  - *Will to Believe* §VIII pp. 20–21 (archive.org).
+  - "Does 'Consciousness' Exist?" (psychclassics).
+  - Peirce, "Reply to the Necessitarians" pp. 566–570 (jstor-27897103), "Doctrine of Necessity Examined" pp. 334–335 (jstor-27896963), *Chance, Love, and Logic* (Gutenberg 65274: Architecture, Law of Mind, Fixation of Belief). Crossref DOIs for both Monist papers.
+  - Dewey, *How We Think* ch. VI (Gutenberg 37423) and *Experience and Nature* ("consummatory", 60 hits).
+  - Putnam, *Reason, Truth and History* chs. 1, 3, 4 (archive.org).
+  - Popper, *Objective Knowledge* ch. 6 pp. 213–215.
+  - Sibling pages: `pragmatist-quantum-foundations-and-the-agent` L75, `consciousness-defeats-explanation` L126, `argument-from-reason` L155, `tenets.md` L101–L103.
+- **High-value findings**: 17 CONFIRMED or PARTLY, 2 stronger than the reviewer said:
+  - The Peirce quote's own sentence continues "nor can the work be accomplished by assigning to the mind an occult power … synechism is required". RtN §27 declines mind-as-dynamical-power theories.
+  - WTB calls conscious causality a "trivial" option with hypotheses "hardly living", contradicting L59's "It is living and momentous".
+- **Driver-found**: L65 credits Architecture (1891) and Law of Mind (1892) with the determinism-leaves-no-room-for-consciousness argument. It is in "The Doctrine of Necessity Examined" (1892), as Peirce himself says (RtN p. 566).
+- **Rejected / unverified**: "invented functionalism" REJECTED (RTH ch. 4: "suggested first by myself, I believe"); the Tenet 4 point REJECTED (L169 already hedges); van Fraassen and Rorty wording UNVERIFIED at source (kept off tasks); the methodology proposals are largely present already.
+- **Convergence**: check-tenets 2026-12-04 W9 (L161/L171, "Rung earned: compatible") was never minted; T2 carries it.
+- **Tasks generated**: 3, all P2 `refine-draft`, `Source: outer-review`, deferred to tonight's /combine-outer-reviews:
+  - T1 `pragmatisms-path-to-dualism` source fidelity (todo L8937).
+  - T2 `pragmatisms-path-to-dualism` thesis grade and opponent engagement (L9001).
+  - T3 `argument-from-reason` L155 re-grade (L9051).
+  parse_tasks active 661 → 664.
+- **Coordination**: a note was prepended to the open P3 (~L3089) on the same page. Its item (3) (L139 Dewey) is subsumed by T1, and its item (1) gets the verified RTH ch. 3 locator. T1 and T2 have disjoint loci. Both must be net-negative.
+- **Length**: `pragmatisms-path-to-dualism` is 4,031 by analyze_length (hard 4,000, gate `>=`; about 3,518 prose and about 516 apparatus). Five orphan References (61 words) fund T1's four additions. `argument-from-reason` is 3,998 (net ≤ +1).
+- **Operator flag**: the reviewer's retitle proposal ("Pragmatism's Path to Dualism") is an editorial decision and was not minted.
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-07 03:45 UTC - refine-draft

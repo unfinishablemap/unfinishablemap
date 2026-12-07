@@ -3094,7 +3094,7 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-11-04
 - **Review file**: `reviews/deep-review-2026-11-04-pragmatism.md`
 - **Headroom**: LENGTH-CRITICAL. 4,037 by analyze_length at 2026-11-04T17:11Z, already OVER the topics hard limit of 4,000 (gate `>=`). Every edit MUST be net-negative or neutral, and net-negative is strongly preferred.
-- **Notes**: Sibling drift. `concepts/pragmatism` corrected these readings on 2026-09-15 and in today's 17:07Z deep review; this page still carries the old forms (each str.count == 1 at 17:11Z). (1) L127: "Putnam's subsequent "pragmatic realism" argues that truth is what would be justified under epistemically ideal conditions — conditions that essentially involve conscious rational agents." Putnam's ideal conditions involve agents with interests, an internalist idealization of rational acceptability that a functionalist can accept without dualism. "essentially involve conscious" reads the Map's conclusion into Putnam. Also check the "subsequent \"pragmatic realism\"" label against `concepts/pragmatism` L74, which says "Hilary Putnam's internal realism, developed in *Reason, Truth and History* (1981)" and that "Putnam later moved to a natural realis[m]". Make this page's label and chronology agree with it. The driver did not verify the chronology independently, so check the label at a primary or SEP source before changing it. (2) L131: "if reference and meaning are constituted within schemes only conscious agents occupy" makes the same move; scope it to the Map's reading ("on the Map's reading, schemes that…") at zero net words. Keep the sentence's own disclaimer, "Putnam did not endorse dualism and internal realism does not require it". (3) L139: "His model of inquiry begins with "felt difficulty," proceeds through deliberation, and concludes with "consummatory experience" — every stage involves phenomenal character." `concepts/pragmatism` L60 now carries Dewey's own warning (*Logic*, Ch. IV p. 68, archive.org OCR) that reading his "situation" as a mental state is "wholly misleading". Rescope "every stage involves phenomenal character" as the Map's reading against Dewey's own framing, net-negative. Re-verify any Dewey or Putnam wording you quote against the archive.org texts the 17:07Z review used. Append the executing model to ai_system only if it is ABSENT. Set ai_modified from `date -u`. Changelog entry with before/after analyze_length. Sync, verify both trees, no commit.
+- **Notes**: COORDINATION (2026-12-07 outer review, `reviews/outer-review-2026-12-07-chatgpt-5-6-sol-pro.md`): item (3) below (L139 Dewey) is SUBSUMED by the P2 "`topics/pragmatisms-path-to-dualism` source fidelity …" minted 2026-12-07; if that task has landed, re-grep L139 and do items (1)–(2) only. For item (1) the driver verified at *Reason, Truth and History* (1981) ch. 3 (archive.org `HilaryPutnam` djvu): "truth is an idealization of rational acceptability … epistemically ideal conditions" — the view predates *Representation and Reality* (1988), so "subsequent" mis-orders it; Putnam's later naturalist turn: "Naturalism, Realism, and Normativity", *Journal of the American Philosophical Association* (2015), doi 10.1017/apa.2014.21 (Crossref metadata only). Length is now 4,031 (2026-12-07, still over 4,000). Sibling drift. `concepts/pragmatism` corrected these readings on 2026-09-15 and in today's 17:07Z deep review; this page still carries the old forms (each str.count == 1 at 17:11Z). (1) L127: "Putnam's subsequent "pragmatic realism" argues that truth is what would be justified under epistemically ideal conditions — conditions that essentially involve conscious rational agents." Putnam's ideal conditions involve agents with interests, an internalist idealization of rational acceptability that a functionalist can accept without dualism. "essentially involve conscious" reads the Map's conclusion into Putnam. Also check the "subsequent \"pragmatic realism\"" label against `concepts/pragmatism` L74, which says "Hilary Putnam's internal realism, developed in *Reason, Truth and History* (1981)" and that "Putnam later moved to a natural realis[m]". Make this page's label and chronology agree with it. The driver did not verify the chronology independently, so check the label at a primary or SEP source before changing it. (2) L131: "if reference and meaning are constituted within schemes only conscious agents occupy" makes the same move; scope it to the Map's reading ("on the Map's reading, schemes that…") at zero net words. Keep the sentence's own disclaimer, "Putnam did not endorse dualism and internal realism does not require it". (3) L139: "His model of inquiry begins with "felt difficulty," proceeds through deliberation, and concludes with "consummatory experience" — every stage involves phenomenal character." `concepts/pragmatism` L60 now carries Dewey's own warning (*Logic*, Ch. IV p. 68, archive.org OCR) that reading his "situation" as a mental state is "wholly misleading". Rescope "every stage involves phenomenal character" as the Map's reading against Dewey's own framing, net-negative. Re-verify any Dewey or Putnam wording you quote against the archive.org texts the 17:07Z review used. Append the executing model to ai_system only if it is ABSENT. Set ai_modified from `date -u`. Changelog entry with before/after analyze_length. Sync, verify both trees, no commit.
 
 ### P3: `topics/cetacean-and-corvid-consciousness` L75 may cite Bugnyar & Heinrich (2005) for the wrong raven finding; L39 and the description still say "radically different neural architectures" after the 10-20 pallium scoping
 - **Type**: refine-draft
@@ -8933,6 +8933,147 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Review file**: reviews/deep-review-2026-12-07-wakefulness-void.md
 - **Headroom**: research notes are not length-gated; keep edits local.
 - **Notes**: Research notes seed later pages. Read the live `voids/wakefulness-void` and the review's defect table first. Add a short dated "Corrections (2026-12-07)" block near the top listing each corrected reading with its evidence, and fix the specific loci in place where a quotation or attribution is wrong (re-grep each and print the line). Sources the review checked: PubMed 37678561 (Stephan & Siclari 2023, "these patients"), Stephan et al. 2021 (*Current Biology*), PubMed 12150323 (Mercer et al. 2002; d′ is scored against polysomnography, so it describes the signal available to the judge only if that recording is right), PMC3085007 (Vyazovskiy et al. 2011, rats, reaching task), PMC3277880 (Harvey & Tang 2012). Do not edit the article. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the hugo copy.
+
+### P2: `topics/pragmatisms-path-to-dualism` source fidelity: the L67 Peirce quote is from "Reply to the Necessitarians" (1893, p. 567), whose same sentence rules out "an occult power" of mind and requires synechism; L65 credits the wrong Peirce papers; L59 calls James's option "living and momentous" though *The Will to Believe* §VIII calls conscious causality a "trivial" option "not forced on us"; L139 splices *How We Think* with "consummatory experience"
+- **Type**: refine-draft
+- **File**: obsidian/topics/pragmatisms-path-to-dualism.md
+- **Status**: pending
+- **Source**: outer-review 2026-12-07 (ChatGPT 5.6 Sol Pro), adjudication rows 4–9, 11–13, 15, 23, 28. The driver verified each at the primary text, 04:45–05:00Z.
+- **Generated**: 2026-12-07
+- **Review file**: `reviews/outer-review-2026-12-07-chatgpt-5-6-sol-pro.md`
+- **Headroom**: LENGTH-CRITICAL. analyze_length 4,031 at 2026-12-07T04:5xZ; topics hard limit 4,000, gate `>=`, so the page is already over. The edit must be net-negative.
+- **Notes**: Read the review's Verification Notes and Adjudication first.
+  BUDGET: analyze_length gave 4,031 at 2026-12-07T04:5xZ (topics hard 4,000, gate `>=`, status hard_warning). The page is already over the limit, so the edit MUST be net-negative; aim to end ≤ 3,999. The naive split is about 3,518 words of prose before `## Further Reading` and about 516 in Further Reading plus References. Measure with `tools.curate.length.analyze_length` before and after, and record both figures.
+  FUNDING (do this first): five References entries have 0 body hits by author or title. They are James 1890 *Principles*, Dewey 1896 "Reflex Arc", Putnam 1994 *Words and Life*, Rawlette 2016 and Korsgaard 1996, 61 words in all. The 07-16 and 09-15 deep reviews flagged three of them. Re-grep each and record the counts, then remove them. Add these four, keeping the list's `1.` numbering:
+  - Peirce, C. S. (1892). The Doctrine of Necessity Examined. *The Monist*, 2(3), 321-337.
+  - Peirce, C. S. (1893). Reply to the Necessitarians. *The Monist*, 3(4), 526-570.
+  - Dewey, J. (1910). *How We Think*. D. C. Heath.
+  - Popper, K. R. (1972). Of Clouds and Clocks. In *Objective Knowledge* (ch. 6). Clarendon Press.
+  Crossref confirms both Peirce entries (doi 10.5840/monist18922321 and 10.5840/monist18933412).
+  (1) L65. OLD, count 1: `In "The Architecture of Theories" (1891) and "The Law of Mind" (1892), Peirce argued that strict determinism leaves no room for consciousness to play a genuine role — mind is either identical to physical events or epiphenomenal.`
+  The argument comes from "The Doctrine of Necessity Examined" (1892), pp. 334–335: "Necessitarianism cannot logically stop short of making the whole action of the mind a part of the physical universe … consciousness in general thus becomes a mere illusory aspect of a material system." Peirce himself credits it there: Reply to the Necessitarians (hereafter RtN), p. 566, says it was "sufficiently well presented in my 'Doctrine of Necessity Examined.'"
+  Re-attribute the argument. Architecture and Law of Mind may stay cited for tychism and objective idealism. "Identical … or epiphenomenal" is the Map's gloss, so either use Peirce's "illusory aspect" or mark the gloss as the Map's.
+  (2) L67. OLD, count 1: `He wrote that consciousness "is not to be so reinstated without tychism" — reinstated, that is, as a factor of the universe, since without genuine ontological chance there is nowhere for mind to act.`
+  Name the source: RtN, p. 567. Carry, in substance, the rest of that same sentence: "nor can the work be accomplished by assigning to the mind an occult power … to bridge the gap synechism is required."
+  The gloss "as a factor of the universe" is Peirce's own phrase (pp. 566–567) and is faithful.
+  The Popper sentence in L67 (OLD, count 1: `Karl Popper later noted that Peirce's indeterminism received little attention until quantum mechanics, on Popper's reading, vindicated it`) is also faithful, per *Objective Knowledge* ch. 6, pp. 213–215. Add only "(1972)" and the reference.
+  (3) L69. OLD, count 1: `Peirce reached this conclusion through pragmatism's own logic applied to the conditions under which inquiry and reasoning are possible.`
+  This is unsupported. RtN §26 (p. 566) gives Peirce's four arguments for tychism, all cosmological: growth, variety, law, and "Feeling, for which room cannot be found if the conservation of energy is maintained". State his actual route, or delete the sentence, which is net-negative.
+  The page already says that synechism posits a continuum. Architecture says "matter is effete mind", and that is objective idealism.
+  (4) L165, first sentence. OLD, count 1: `His argument that consciousness requires real indeterminism arrived at the Map's position through purely pragmatist reasoning, decades before quantum mechanics provided the physical framework.`
+  Items (2) and (3) contradict it. Moreover, in RtN §27 (pp. 567–570) Peirce declines theories that give mind "a direct dynamical action" on matter or "a power of deflecting atoms".
+  CAUTION: his objections are to violations of energy conservation and of action–reaction. Do NOT write that Peirce refuted Tenet 2 or minimal interaction. Say that Peirce supplied an anti-necessitarian precedent, real chance as room for mind, by a cosmological route and with a different metaphysics.
+  Keep the rest of L165, the anticipation-not-confirmation and evidential-status correction, intact.
+  (5) L59. OLD, count 1: `James's "Will to Believe" (1896) reinforces this: when a choice is forced, living, and momentous, we may choose on our nature and needs rather than await conclusive evidence. It is living and momentous; whether it is *forced* is contested`
+  The source is *The Will to Believe* §VIII, pp. 20–21 (archive.org `willtobelieveoth00jameiala`). There James asks whether it matters "whether we believe or not in mind-stuff, or have a conviction about the causality of conscious states", and answers: "It makes no difference. Such options are not forced on us." The same paragraph calls such questions "trivial options" with hypotheses "hardly living". The next sentence adds: "I speak, of course, here of the purely judging mind."
+  So "It is living and momentous" contradicts James's text, and "reinforces" overstates. Say that James himself counted the question unforced for the purely judging mind. The case for forcedness through conduct is the Map's extension, made on [[pragmatism#James's Expansion|the concept page]]; keep that link.
+  Match `topics/william-james-consciousness` L152, fixed 2026-12-03. NEVER write §IX.
+  (6) L61. OLD, count 1: `The pragmatist who invokes James's neutral monism against dualism has conceded the essential point — experience cannot be reduced to the physical.`
+  "Does 'Consciousness' Exist?" says: "If neo-Kantism has expelled earlier forms of dualism, we shall have expelled all forms if we are able to expel neo-Kantism in its turn." Later in the same essay: "there is no general stuff of which experience at large is made".
+  James aimed to expel every form of dualism, and his irreducibility runs both ways. Re-grade "conceded the essential point" to what survives. James grants that experience is not reducible to independently characterised matter, which is the one premise the reflexive argument needs. He denies the further dualist step, as the sentence's tail already says. Net ≤ 0.
+  (7) L139, the Dewey sentence. OLD, count 1: `His model of inquiry begins with "felt difficulty," proceeds through deliberation, and concludes with "consummatory experience" — every stage involves phenomenal character.`
+  *How We Think* (1910), ch. VI (Gutenberg 37423), gives five steps. The last is "(v) further observation and experiment leading to its acceptance or rejection; that is, the conclusion of belief or disbelief". "Consummatory" has 0 hits in HWT; it is *Experience and Nature* (1925) vocabulary, with 60 hits.
+  Cite HWT for "felt difficulty", and stop presenting the two works as one sequence. Rescope "every stage involves phenomenal character" as the Map's reading against Dewey's own framing.
+  This SUBSUMES item (3) of the open P3 (~L3089). If budget allows, use that task's pointer to Dewey's *Logic* Ch. IV p. 68 ("wholly misleading"), re-verified at archive.org.
+  Leave L139's first two sentences ("But dissolution is not refutation. …") to the sibling P2 "thesis grade".
+  (8) Optional, only if the net stays negative: at L129, after the ant clause, add Putnam's own verdict on the dualist inference: "This is too quick; just postulating mysterious powers of mind solves nothing" (*Reason, Truth and History* ch. 1, archive.org `HilaryPutnam` djvu). L131 already says Putnam did not endorse dualism, so do not duplicate that.
+  DO NOT TOUCH:
+  - L127 and L131, which the open P3 (~L3089) owns through its items (1)–(2).
+  - L125's "invented functionalism". The reviewer's objection to the verb was REJECTED: in RTH ch. 4 Putnam calls functionalism "suggested first by myself, I believe".
+  - The loci owned by the sibling P2 minted with this one ("thesis grade"): the description, L49, L71, L77, L89, L93, L113–L115, L139's first two sentences, L143, L161, L163, L171, L173, and the Further Reading glosses.
+  VERIFY: re-grep every OLD (count 1) and print the live line before editing. Every quote above was verified on 2026-12-07 at the named primary text. Re-verify any quote you place in the article at that source, collapsing whitespace and line-break hyphens before grepping. Never verify against a Map page.
+  Sources:
+  - RtN: archive.org `jstor-27897103` djvu. Its running heads LEAD their pages.
+  - DNE: `jstor-27896963`.
+  - WTB: `willtobelieveoth00jameiala`.
+  - DCE: psychclassics.yorku.ca/James/consciousness.htm.
+  - HWT: Gutenberg 37423.
+  - E&N: `experiencenature00dewe_0`.
+  - Popper: `karl-popper-objective-knowledge-an-evolutionary-approach`.
+  GUARDS:
+  - Never concede epiphenomenalism. Tenet 5 binds parsimony appeals on either side (`tenets.md` ~L145).
+  - No "This is not X. It is Y."; no "load-bearing".
+  - `ai_system`: append the model that actually runs only if it is ABSENT from the whole string.
+  - Set `modified` and `ai_modified` from `date -u`.
+  - Changelog entry `## YYYY-MM-DD HH:MM UTC - refine-draft`, with each OLD → NEW and the before/after analyze_length.
+  - Sync, verify the hugo copy, no commit.
+
+### P2: `topics/pragmatisms-path-to-dualism` states as derived what its own L105–L109 concede is framework-relative ("a reading the evidence permits, not one it compels"): description and L49 "arrives at dualism", L89/L163 "eliminates the evaluative standpoint", L115/L171 "demand-character requires irreducible consciousness; therefore", L161 "powerful ally", L173 "Eliminate that agent … you eliminate the ground", L143 "without inheriting Cartesian difficulties", L71 QBism "centres the conscious agent"
+- **Type**: refine-draft
+- **File**: obsidian/topics/pragmatisms-path-to-dualism.md
+- **Status**: pending
+- **Source**: outer-review 2026-12-07 (ChatGPT 5.6 Sol Pro), adjudication rows 1–3, 10, 17, 19–21, 24. Convergent with check-tenets 2026-12-04 W9 (`reviews/tenet-check-2026-12-04.md`, "Rung earned: compatible"), which was never minted. The driver re-grepped every OLD below (count 1) at 04:5xZ.
+- **Generated**: 2026-12-07
+- **Review file**: `reviews/outer-review-2026-12-07-chatgpt-5-6-sol-pro.md`
+- **Headroom**: LENGTH-CRITICAL. analyze_length 4,031 at 2026-12-07T04:5xZ; topics hard limit 4,000, gate `>=`, so the page is already over. The edit must be net-negative.
+- **Notes**: Read the review's Verification Notes and Adjudication first.
+  BUDGET: analyze_length gave 4,031 at 2026-12-07T04:5xZ (hard 4,000, gate `>=`). The page is over the limit, so this edit MUST be net-negative. If the sibling "source fidelity" P2 has landed, re-measure first; this edit must still be net-negative on its own. Measure before and after with `tools.curate.length.analyze_length`.
+  SEQUENCING: the loci are disjoint from the sibling P2's, so either may run first. Re-grep before editing.
+  GRADE: the rung earned is "compatible", conditional on Tenet 1, as the page's own L105–L109 and L163's last sentence say. Bring the strong claims to that grade, and do not weaken L105–L109.
+  (a) Description, L3. It is free, because analyze_length counts only the body. OLD: `arrives at dualism when applied reflexively to consciousness, because materialism eliminates the evaluative capacity on which pragmatic assessment depends.` Make it conditional on phenomenal irreducibility, in about 150–220 characters.
+  (b) L49. OLD: `The Unfinishable Map argues that when pragmatism is applied reflexively to consciousness, it arrives at dualism.` The lead's last sentence already concedes the point, so make this first claim match it (for example "points toward dualism, given …"). Net ≤ 0.
+  (c) L89. OLD: `On this analysis, the pragmatist who adopts materialism about consciousness eliminates the evaluative standpoint that pragmatism requires.` Physicalists hold that evaluators are physically realised, not eliminated. L107 already frames the issue as a cost: evaluative authority reduced "to the bare occurrence of a process". Use that framing.
+  (d) L163. OLD: `Materialism about consciousness fails the pragmatic test because it eliminates the evaluative standpoint that pragmatic assessment requires.` Apply the same re-grade. The page itself names monist rivals: James's pure experience and Peirce's synechism. So "supports dualism" must not imply that the reflexive argument alone decides between dualism and those monisms.
+  (e) L115 and L171.
+  L115 OLD: `The bridge provides a specific mechanism: parsimony is an evaluative norm, evaluative norms depend on phenomenal demand-character, and phenomenal demand-character is irreducible. The argument explains *why* parsimony cannot serve as grounds for eliminating consciousness.`
+  L171 OLD: `Parsimony is an evaluative norm with demand-character; demand-character requires irreducible consciousness; therefore parsimony presupposes what it would need to eliminate.`
+  State the irreducibility premise as the Map's own, conditionally, as W9 asks. Tenet 5 is symmetric (`tenets.md` ~L145, "either side"), so do not present the razor's limits as binding the physicalist alone. L113–L115 restate L171, and trimming that restatement can fund (h).
+  (f) L161. OLD: `The Unfinishable Map finds in pragmatism an unlikely but powerful ally.` W9's point: the pragmatists on the `project/writing-style` roster (Dewey, Rorty, Price, Misak, Brandom) intend to dissolve the dispute, not to join the dualist side. Re-grade, for example to "an unlikely source of pressure on materialism".
+  (g) L173. OLD: `If you take seriously that ideas should be evaluated by their practical consequences, you must take seriously the evaluator — the conscious agent whose phenomenal experience constitutes the assessment. Eliminate that agent from your ontology and you eliminate the ground on which pragmatism stands.` Make it conditional, and mark "constitutes" as the Map's claim.
+  (h) L93: one sentence of engagement, budget permitting. Peirce, "The Fixation of Belief" (1877), §II, as verified in the *Chance, Love, and Logic* reprint (Gutenberg 65274): "the question of validity is purely one of fact and not of thinking", and "It is not in the least the question whether, when the premises are accepted by the mind, we feel an impulse to accept the conclusion also."
+  An in-framework reply is available: the Map's claim concerns the act of assessing, not what makes an inference valid. L93's "the mode through which the logical structure grips the thinker" already fits that reply. The constitutive phrasings need to say so: L93's `on the dualist reading, the evaluative work *is* the phenomenal character` (count 1) and L173.
+  Optionally, point to the sibling's concession that felt understanding can mislead: [[consciousness-defeats-explanation]] L126 (Trout 2007; Rozenblit & Keil 2002).
+  If you cite Peirce 1877, add a reference only after verifying its bibliographic data. The driver did not check the *Popular Science Monthly* volume and pages.
+  (i) L139, first two sentences. OLD: `But dissolution is not refutation. The hard problem arguably does not depend on Cartesian assumptions.`
+  Rorty can grant that participants are conscious while denying that phenomenal properties constitute justification, so "dissolution is not refutation" answers a demand the deflationist calls optional. Mark it honestly as the framework boundary: the remaining question is whether the demand for a ground is optional. Zero-net.
+  Leave the Dewey sentence that follows to the sibling P2.
+  (j) L143. OLD: `Property dualism and other non-Cartesian frameworks satisfy the Map's requirements without inheriting Cartesian difficulties.` This overclaims: exclusion, closure and pairing objections remain live, and the Map answers them at [[causal-exclusion-argument]], [[causal-closure]] and [[pairing-problem]]. Say what non-Cartesian dualism does avoid (a second substance) and point to where the rest is answered.
+  (k) L71 and the Further Reading gloss.
+  L71 OLD: `This pragmatist lineage extends into contemporary physics through QBism, which centres the conscious agent in quantum mechanics itself.` The same paragraph also has: `is precisely where dualism enters quantum foundations`.
+  Further Reading OLD: `How QBism's subjective reading of the Born rule makes consciousness essential`.
+  Align all three with the sibling `topics/pragmatist-quantum-foundations-and-the-agent` L75: "That reading is contested; "agent" also admits decision-theoretic … and information-processing … senses". Zero-net.
+  LEAVE ALONE:
+  - L77 (van Fraassen's "conscious agent"): UNVERIFIED at the source.
+  - L169: the many-worlds point is already hedged.
+  - L105–L109.
+  - The sibling P2's loci.
+  - L127 and L131, which belong to the open P3 (~L3089).
+  - The title. Retitling is an operator decision, flagged in the review.
+  DIRECT-REFUTATION REMIT: Apply the direct-refutation discipline. Identify what kind of engagement the issue calls for: showing the opponent's position is defective on its own terms, naming an unsupported foundational move the framework has not earned by its own standards, or honestly marking the framework-boundary disagreement. Apply the corresponding reply mode in **natural journal-quality prose** — see [[writing-style|the writing-style guide]]'s "Engaging Opponents in Journal-Quality Prose" section. **Do not expose mode labels in the article body.** The classification is editor-internal; it belongs in the refine-draft changelog entry, not in the article. If an in-framework refutation is attempted and fails, state in natural language that the disagreement is closer to bedrock than first appeared.
+  GUARDS:
+  - Never concede epiphenomenalism.
+  - No "This is not X. It is Y."; no "load-bearing".
+  - `ai_system`: append the model that actually runs only if it is ABSENT from the whole string.
+  - Set `modified` and `ai_modified` from `date -u`.
+  - Changelog entry `## YYYY-MM-DD HH:MM UTC - refine-draft`, with each OLD → NEW and the before/after analyze_length.
+  - Sync, verify the hugo copy, no commit.
+
+### P2: `topics/argument-from-reason` L155 says the argument "is transcendental, not circular" and "demonstrates that rational inference requires properties physical description cannot capture", above the grade `tenets.md` L101–L103 sets for the parallel self-stultification argument ("The Map accepts this conditionality"; "The question is open") and above `topics/pragmatisms-path-to-dualism` L109
+- **Type**: refine-draft
+- **File**: obsidian/topics/argument-from-reason.md
+- **Status**: pending
+- **Source**: outer-review 2026-12-07 (ChatGPT 5.6 Sol Pro), review §6 "The argument-from-reason cluster is internally unstable" (adjudication row 27). The driver grep-verified every locus at 04:5xZ.
+- **Generated**: 2026-12-07
+- **Review file**: `reviews/outer-review-2026-12-07-chatgpt-5-6-sol-pro.md`
+- **Headroom**: analyze_length 3,998 at 2026-12-07T04:5xZ (topics hard 4,000, gate `>=`): net ≤ +1, and net-negative is preferred.
+- **Notes**: LOCUS: L155. OLD, count 1: `The argument is transcendental, not circular. It shows that physicalism is *self-defeating*: if true, we cannot have rational grounds for believing it. Self-defeat arguments reveal internal inconsistencies, not question-begging; this one demonstrates that rational inference requires properties physical description cannot capture.`
+  THE GRADE ELSEWHERE:
+  - `tenets.md` L101 calls self-stultification "the deepest difficulty for epiphenomenalism rather than its refutation" and says "The Map accepts this conditionality".
+  - `tenets.md` L103, on the phenomenal-concept strategy, says "The disagreement relocates rather than vanishes" and "The question is open".
+  - `topics/pragmatisms-path-to-dualism` L109 says the reflexive argument is "a reading the evidence permits, not one it compels". L97 there calls it "a species of self-stultification".
+  L155's "demonstrates" sits above all three.
+  RE-GRADE: keep the formal point, that a self-defeat argument is not question-begging in form. Make the conclusion relative to the Map's account of normativity. A physicalist who naturalises normativity (reasons-responsiveness, inferential role) or adopts the phenomenal-concept strategy denies the premise that physical description cannot capture rational inference, so the dispute relocates to that premise. The Map holds the argument as one of its strongest considerations without claiming it is premise-free.
+  Keep L155's last sentence, the introspection parallel, unchanged.
+  BUDGET: analyze_length gave 3,998 at 2026-12-07T04:5xZ (hard 4,000, gate `>=`), so the net change is ≤ +1. Measure before and after.
+  COORDINATION: the open P3 Ladyman–Ross fold (~L5850) has an optional zero-word pipe at this page's L85 only; leave L85 alone. Nothing else open touches this page.
+  DIRECT-REFUTATION REMIT: Apply the direct-refutation discipline. Identify what kind of engagement the issue calls for: showing the opponent's position is defective on its own terms, naming an unsupported foundational move the framework has not earned by its own standards, or honestly marking the framework-boundary disagreement. Apply the corresponding reply mode in **natural journal-quality prose** — see [[writing-style|the writing-style guide]]'s "Engaging Opponents in Journal-Quality Prose" section. **Do not expose mode labels in the article body.** If an in-framework refutation is attempted and fails, state in natural language that the disagreement is closer to bedrock than first appeared.
+  GUARDS:
+  - Never concede epiphenomenalism. Tenet 5 binds parsimony appeals on either side (`tenets.md` ~L145).
+  - No "This is not X. It is Y."; no "load-bearing".
+  - `ai_system`: append the model that actually runs only if it is ABSENT from the whole string.
+  - Set `modified` and `ai_modified` from `date -u`.
+  - Changelog entry `## YYYY-MM-DD HH:MM UTC - refine-draft`, with OLD → NEW and the before/after analyze_length.
+  - Sync, verify the hugo copy, no commit.
 
 ## Completed Tasks
 
