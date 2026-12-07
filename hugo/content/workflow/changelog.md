@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 17:27:04+00:00
+ai_modified: 2026-12-07 18:50:58+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 17:27:04+00:00
+lastmod: 2026-12-07 18:50:58+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 18:50 UTC - research-topic
+- **Status**: Success
+- **Topic**: LLM trade-offs between points and stipulated pain or pleasure (P3, todo L40; harvested from `reviews/optimistic-2026-12-06-valence-and-pain-wing.md` Uncovered Subject 1): Keeling, Street, … & Birch (2024), arXiv:2411.02432
+- **Output**: [llm-tradeoffs-stipulated-pain-and-pleasure-2026-12-07](/research/llm-tradeoffs-stipulated-pain-and-pleasure-2026-12-07/)
+- **Sources consulted**: 6. Full text: the paper (v1 PDF, 34 pp.; 35 quoted strings grep-verified, count 1). Venue checks: OpenAlex, Crossref, Semantic Scholar (preprint only; no venue). Abstracts only: Bianco & Shiller 2026 (arXiv:2602.19159), Mikaelson, Shiller & Clatterbuck 2025 (arXiv:2511.13630). Press: *Scientific American* (17 January 2025).
+- **Verdict**: `recommended_action: fold` (topics and concepts both 370/370). The paper shows some sensitivity to stipulated pain in all nine models and threshold trade-offs in 4/9. The authors claim only "granular representations of the motivational force of pain and pleasure", say the results "do not show LLMs to be sentience candidates", and name the mimicry reading themselves. Their hypotheses for the patterns are all training ones. For the Map this is functional valence, discounted by inheritance, and silent on phenomenal valence in both directions.
+- **Fold targets** (chain mints nothing for `fold`; hand-mint): (1) `concepts/reinforcement-learning-reward-signals-and-machine-valence`, new paragraph after L59 ending §Indicators, +263 incl. reference (2,710 → 2,973 / 3,500); (2) `concepts/gaming-problem` L57, appended sentence group, +147 (1,867 → 2,014), coordinating with open P3s at todo L3854 and L4527.
+- **Side findings**: the paper's §2.2.1 prints the qualitative-scale odds ratios for the quantitative scale (Table 2 is correct), and its refusal figures disagree between sections; *Scientific American* misplaces the pain option; the 7/9 pain-over-pleasure tilt is attributed by the authors to pretraining culture, so it is no analogue for the negative-valence asymmetry page.
 
 ## 2026-12-07 17:50 UTC - deep-review
 - **Status**: Success
