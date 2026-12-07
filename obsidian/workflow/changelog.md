@@ -1,8 +1,56 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 04:59:07+00:00
+ai_modified: 2026-12-07 06:22:32+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-07 06:22 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 Extra with Research, commissioned 03:11:51Z. The conversation reports "Research complete · 319 sources · 10m 19s".
+- **File**: [[reviews/outer-review-2026-12-07-claude-fable-5-2]] (subject `recent`, "Audit pragmatisms-path-to-dualism", reused from the ChatGPT leg). Collected inline by collect-claude-review at 06:10Z; the pending entry is marked `collected`.
+- **Extraction**: the artifact tile was opened by its title (not "View all"). The panel's close button no longer carries a "close artifact" aria-label, so `panelOpen` read false while the panel was open. The `.standard-markdown` body stayed at 49,832 chars across a 10 s sample. It was walked to markdown (58,166 chars) and delivered by Blob download to `tmp/collect-claude-body-2026-12-07.md`; the file size matched the in-page length.
+- **Read the live page**: YES. The reviewer gives "live text fetched 2026-12-07; last modified 2026-11-29T08:50:33Z" and quotes L105–L109 accurately. It did not read the dependency pages in full, and it could not fetch the full changelog.
+- **Claims verified**: about 20 new ones; the ChatGPT leg's primary-text checks were reused, not repeated. Sources checked:
+  - Peirce, Architecture §24 (Gutenberg 65274): "will hardly find defenders to-day"; "Neutralism is sufficiently condemned by … Ockham's razor".
+  - James, *Pragmatism* Lecture III (Gutenberg 5116) and *Principles* ch. V (psychclassics).
+  - Dewey, *Experience and Nature* ("consciousness is focal and transitive").
+  - Popper, *Objective Knowledge* ch. 6.
+  - Fuchs, arXiv 1003.5209 (2010) and 1705.03483 fn. 30.
+  - SEP "Functionalism" §3.1.
+  - Crossref: Ramsey 1990, Reppert 1991, Laukkonen et al. 2025, Hesp et al. 2021, Joffily & Coricelli 2013, Pihlström 2025, and the Wu 2024 abstract.
+  - Sibling pages: `reflexive-methodology` L61, `pragmatism` L42–L44, `evaluative-phenomenal-character`, `argument-from-reason`.
+- **Convergence with the ChatGPT leg**: 2/2 on T1 items (1)–(7), the Popper reference and the orphan references. The reviewer found the DNE misattribution independently. Also 2/2 on T2 (a)–(d) and (f)–(k), on T3, and on the open P3 item (1).
+- **New, verified**:
+  - L55 "established the first connection".
+  - L57 unsourced rhetoric (−17).
+  - L137/L139: Dewey "replaced 'consciousness'".
+  - L69 "shares the essential commitment" (Peirce rejects dualism for monism).
+  - L121 "It does."
+  - L147: success of science "what bidirectional interaction predicts".
+  - L173 "does not rely on intuitions about qualia".
+  - Fuchs (2012) should be (2010).
+  - L81's quotation marks around the Map's own epigram (optional).
+- **Rejected / unverified**:
+  - "Invented functionalism": REJECTED, the second leg to raise it (SEP "Putnam (1960, 1967)").
+  - Wu's neutral-monist reading: CONFIRMED by the Crossref abstract, so not a defect.
+  - "Indeterminism is not enough" undercuts L67: REJECTED (Popper: "a necessary prerequisite").
+  - Active inference "not engaged": REJECTED at site level (`evaluative-phenomenal-character`; todo L146 DECLINED UPSTREAM).
+  - The No-Many-Worlds deletion: not adopted (L169 already hedged).
+  - The reviewer's Fuchs quotation is Ruth Anna Putnam's, so MISATTRIBUTED.
+  - CP 7.570: UNVERIFIED, kept off tasks.
+- **Tasks generated**: 0 new. Seven addenda instead, to keep one length budget per task:
+  - T1 source fidelity: items 9–13, plus an L165 extension.
+  - T2 thesis grade: items l–p, plus support notes on (c)/(d), (e), (h), (k).
+  - T3 `argument-from-reason`: Ramsey/Reppert metadata and the eliminativism split.
+  - Open P3 Putnam/Dewey (convergence; L125 rejected again).
+  - NEEDS-HUMAN methodology entries on confession-without-correction and citation disciplines (including the proposed orphan-reference check, for which no tooling exists).
+  - The changelog-size P2 (the 11-29 entry exists in archive W48; source is now 2.89 MB).
+  parse_tasks active 668 → 668.
+- **Length**: `pragmatisms-path-to-dualism` is 4,031 (hard 4,000, gate `>=`). The new T1 items add about −30 of funding. `argument-from-reason` is 3,998 (net ≤ +1).
+- **Operator flag**: both legs now recommend retitling or demoting the article to a coherence reading. That remains an editorial decision and was not minted.
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-07 04:58 UTC - outer-review
