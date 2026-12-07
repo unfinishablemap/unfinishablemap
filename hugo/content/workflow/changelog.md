@@ -1,14 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 12:39:19+00:00
+ai_modified: 2026-12-07 13:15:25+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 12:39:19+00:00
+lastmod: 2026-12-07 13:15:25+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 13:15 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `topics/argument-from-reason` L155 "transcendental, not circular" / "demonstrates", with the L145 scope extension (outer-review 2026-12-07 ChatGPT 5.6 Sol Pro §6 "The argument-from-reason cluster is internally unstable", adjudication row 27; synthesis A1, held P2)
+- **File**: [argument-from-reason](/topics/argument-from-reason/)
+- **Original score**: n/a (`scripts/curate.py` absent; targeted calibration pass)
+- **Change (L155, 41 → 52 words, +11)**: OLD "The argument is transcendental, not circular. It shows that physicalism is *self-defeating*: if true, we cannot have rational grounds for believing it. Self-defeat arguments reveal internal inconsistencies, not question-begging; this one demonstrates that rational inference requires properties physical description cannot capture." → NEW "Formally, a self-defeat argument begs no question, but this one's premise, that physical description cannot capture rational inference, carries the Map's [account of normativity](/topics/consciousness-and-the-normativity-of-reason/). Physicalists who naturalise normativity or adopt the [phenomenal-concept strategy](/concepts/phenomenal-concepts-strategy/) deny it, relocating the dispute there. The Map counts the argument among its strongest considerations, not as premise-free." The last sentence (introspection parallel) is unchanged.
+- **Change (L145 s1, 23 → 11 words, -12)**: OLD "The argument is transcendental: the very possibility of rational thought requires irreducible mental properties, rather than property dualism smuggled in as a premise." → NEW "The argument is transcendental only relative to this account of normativity."
+- **Change (L145 s2, 5 → 7 words, +2)**: OLD "reaches the same conclusion independently:" → NEW "points the same way, given phenomenal irreducibility:" (matches `pragmatisms-path-to-dualism` description "points toward dualism if phenomenal experience is irreducible" and its L49 "given phenomenal irreducibility"; that page not edited)
+- **Change (sweep, L163, 0 words)**: OLD "The argument establishes *that* consciousness must track" → NEW "The argument concludes *that* consciousness must track"
+- **Grade matched**: `tenets.md` L101 ("the deepest difficulty for epiphenomenalism rather than its refutation"; "The Map accepts this conditionality"), L103 ("The disagreement relocates rather than vanishes"; "The question is open"). Calibration only: the Map still rejects physicalism and epiphenomenalism and keeps the argument as a strong consideration.
+- **Reply mode** (editor-internal): engagement with the physicalist circularity objection at L155: mixed. The formal point (a self-defeat argument is not question-begging in form) stands; the old text's claim of an internal inconsistency only held for a physicalist who grants the normativity premise, so against naturalised normativity and the phenomenal-concept strategy it is framework-boundary marking, with the dispute relocated to that premise. The in-framework engagement (Kim exclusion, reliabilism) stays in its own sections. L145: framework-boundary marking (transcendental force relative to the Map's account of normativity).
+- **Sweep, not fixed (budget)**: L149 "the simplicity is self-stultifying" and "the "simpler" theory undermines the very reasoning that might justify it" (flat, old grade); L57 "doesn't depend on controversial intuitions about qualia or zombies" (sits uneasily with the contested PIT reliance at L143/L105); L75 "The position undermines its own rational foundations" (conditional on "If the argument succeeds" in the preceding sentence, borderline); `description` "If thoughts are fully explained by physical causes, no belief is rationally justified—including physicalism itself" (states the argument's contention flatly).
+- **Optional citation**: Ramsey (1990) / Reppert (1991) reply NOT added; no budget (net ≤ +1 for both loci). Eliminativism/physicalism split also not made explicit for the same reason ("naturalise normativity" implicitly separates non-eliminativist physicalists).
+- **Length**: analyze_length 3998 → 3998 (net 0; topics hard 4,000, gate `>=`)
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes (synced; hugo copy grep-verified: new strings count 1, old strings count 0, both new links resolve)
 
 ## 2026-12-07 12:39 UTC - refine-draft
 - **Status**: Success
