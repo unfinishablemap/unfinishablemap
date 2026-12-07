@@ -1,9 +1,33 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07T18:50:58+00:00
+ai_modified: 2026-12-07T19:56:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-07 19:56 UTC - research-topic
+- **Status**: Success
+- **Topic**: Benign masochism: enjoyed aversive sensations and the oppositeness of valence (P3, todo L40; harvested from `reviews/optimistic-2026-12-06-valence-and-pain-wing.md` Uncovered Subject 3): Rozin, Guillot, Fincher, Rozin & Tsukayama (2013), *JDM* 8(4):439–447
+- **Output**: [[research/benign-masochism-and-the-oppositeness-of-valence-2026-12-07]]
+- **Sources consulted**: 15.
+  - Full text: Rozin et al. 2013 (JDM PDF), Klein 2014 (ANU green OA), Nolden & Hayes 2017 (PMC5383096), Leknes et al. 2013 (PMC3590449), Dennett 1988, and the Keeling et al. 2024 p. 9 string.
+  - Abstracts: Stevenson & Yeomans 1993, Rozin, Mark & Schiller 1981, Lawless, Rozin & Shenker 1985, Lyu et al. 2021, Stevenson & Prescott 1994, Andrade & Cohen 2007, Menninghaus et al. 2017, Galef 1989.
+  - Metadata only: Rozin & Schiller 1980 (Springer client challenge; abstract not fetched, nothing quoted).
+  - 52 quoted strings grep-verified, count ≥ 1.
+- **Verdict**: `recommended_action: fold` (topics and concepts both 370/370).
+  - Rozin 2013 rated liking only, so it cannot show whether felt badness persists. No finding discriminates the felt-quality account from the attitudinal one, because every instrument yields one report each side reads its own way.
+  - The record bounds togetherness: "Both groups disliked strong burn intensities" (Stevenson & Yeomans), and nausea is among sensations that "never seem to be liked by anyone".
+  - Klein 2014 shows that pain and pleasure "can coexist" with both valences felt, which suits Klocksiem's value reply to oppositeness.
+- **Fold targets** (chain mints nothing for `fold`; hand-mint):
+  - (1) `topics/valence-as-a-natural-kind` §Attitudinal, a new paragraph after the togetherness paragraph: +252 (Variant B +239), 3,396 → 3,648 / 4,000. It leaves 351 for the open Čeko fold (todo L6938, Variant C about +344); the loci do not overlap.
+  - (2) Optional: `topics/the-sublime-and-negative-aesthetics` §Paradox of Tragedy, appended to paragraph 2: +104, 2,865 → 2,969.
+- **Side findings**:
+  - Rozin 2013 cites only the 1981 "slight" desensitization result. Rozin's own 1985 paper found regular users rate the burn "markedly lower", and Nolden & Hayes 2017 rule out a scale artefact.
+  - In the low-to-moderate band the change is from indifference to liking, not a reversal.
+  - Leknes 2013's "hedonic flip" came with an intensity drop (5.3 → 3.4) and was measured on a bipolar scale.
+  - Dennett's beer-drinker pump has 0 content hits.
+  - Galef 1989 complicates "distinctively human".
+  - The Keeling addendum string is verified, but it does not mention pretraining data, and it suits neither fold.
 
 ## 2026-12-07 18:50 UTC - research-topic
 - **Status**: Success
