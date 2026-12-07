@@ -1,8 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07T19:56:00+00:00
+ai_modified: 2026-12-07T20:51:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-07 20:51 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: `concepts/unity-of-consciousness` (2,778 / 3,500; first pessimistic review; driver-chosen). Reports-only: no content page or `todo.md` edited.
+- **Output**: [[reviews/pessimistic-2026-12-07-unity-of-consciousness]]
+- **Priority list (4, all High)**:
+  - (1) Grade: L51 "among the strongest reasons", L115 "three independent answers … converge on consciousness" (contradicted by the composition page's L3/L35/L85) and L141 "compounding". +17.
+  - (2) The L109–L113 argument: premise 1 ("Physical systems consist of parts in external relation") contradicts the page's own L129/L143 on entanglement; premise 2 is ungraded where `quantum-holism` L88 grades it a framework commitment; Kant's collective-unity reply is applied only to Hasker. +39.
+  - (3) L77 cites Tye (2003) for experiential parts, which Tye rejects (SEP *Unity of Consciousness*: Tye argues analyses "committed to EP" are problematic); Bayne (2010) holds the mereological view and is an orphan reference; L73 puts "not derivable by summing its parts" into Bayne and Chalmers, who give "at least the conjunction A&B" (consc.net). +5.
+  - (4) L135 states the audience regress against illusionism as a refutation; L123 on the same page and the hub L91 grade it as proving nothing taken bare. Left live by the 08-08 repair (d18e78f3fd) and the 11-25 sibling sweep. +16.
+- **Off list**: split-brain L91 (speaking-hemisphere reports; Nagel's actual conclusion "no whole number of individual minds"; Santander's 1 cm is one patient of six, and the authors say "not suited to evaluate or endorse any particular theory"); IIT L125 below full strength (IIT 4.0 integration axiom, explanatory identity, exclusion; coordinate with open P3 todo ~L5252, which quotes L125); Tenet 5 one-sided at L149; L95 subject unity vs persistence; Lloyd 2012 reference title wrong (Crossref: the *Being in Time* chapter is "Time after time"); L55 Bayne and Chalmers set diachronic unity aside.
+- **Verified at source**: SEP unity entry; Bayne and Chalmers 2003 (consc.net); Nagel 1971 (McGill PDF); Santander 2025 (PubMed 41118210, PMC12582319); Pinto 2017 (PubMed 28122878, n = 2); Revonsuo 1999 (PubMed 10448000); IIT 4.0 (PMC10581496); James 1890 ch. VI (psychclassics); Lloyd 2012 (Crossref).
+- **Earlier findings**: 07-18 James quotation and Revonsuo metadata fixed and holding.
+
 ---
 
 ## 2026-12-07 19:56 UTC - research-topic
