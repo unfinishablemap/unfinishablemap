@@ -2,9 +2,9 @@
 title: "The Evolutionary Case for Mental Causation"
 description: "Evolution provides significant evidence that consciousness causally contributes to intelligence—but physicalists and dualists both accept this. The further step to non-physicality requires additional arguments."
 created: 2026-02-05
-modified: 2026-12-03
+modified: 2026-12-07
 human_modified: null
-ai_modified: 2026-12-03T19:43:27+00:00
+ai_modified: 2026-12-07T16:41:53+00:00
 draft: false
 last_deep_review: 2026-11-02T23:50:34+00:00
 topics:
@@ -74,7 +74,7 @@ The interactionist has a straightforward answer: pleasures promote the behaviour
 
 Sophisticated epiphenomenalists might respond that neural systems optimized for adaptive behavior would tend to produce corresponding phenomenal states as a byproduct—not by coincidence but by co-optimization (the [[co-optimization-reply-to-the-correlation-problem|co-optimization reply]] develops this rejoinder in full). Yet this response faces its own difficulty. It requires that the *specific character* of experiences (why pain feels bad rather than good) tracks biological significance without that character mattering: the neural system must somehow "know" to pair beneficial behaviors with pleasant experiences and harmful ones with unpleasant ones. If valence were arbitrary, some organisms might experience injury as pleasant and feeding as painful, yet still avoid injury and seek food. Robinson's reference-fixing reply holds that whatever accompanies avoidance is displeasure by the meaning of the word (Robinson 2023, §2.2), which on the Map's reading relocates the question rather than dissolving it; and the interactionist owes its own account of why these neural states present these feelings, a shared debt.
 
-The clinical record shows valence and behaviour failing together rather than any inverted pairing. Pain asymbolia patients perceive pain without finding it unpleasant, and their avoidance behaviours are impaired; congenital insensitivity to pain, where pain experience is absent entirely, likewise impairs protective behaviour. The pattern is consistent with the interactionist prediction that phenomenal valence drives behaviour. It is also compatible with co-optimization, including a constitutive-physicalist version on which felt awfulness *is* the computational role of a valence prior that drives avoidance-policy selection, so that damage disrupts function and feeling together (see [[pain-asymbolia]] for the constrain-vs-establish discipline that separates the dissociation phenomenon from any specific reading of it, and [[pain-consciousness-and-causal-power]] for the broader argument). These cases fit the link between phenomenal character and adaptive function but do not on their own discriminate between the accounts.
+The clinical record shows valence and behaviour failing together rather than any inverted pairing. Pain asymbolia patients perceive pain without finding it unpleasant, and their avoidance behaviours are impaired; congenital insensitivity to pain, where pain experience is absent entirely, likewise impairs protective behaviour. The pattern is consistent with the interactionist prediction that phenomenal valence drives behaviour. It is also compatible with co-optimization, including a constitutive-physicalist version on which felt awfulness *is* the computational role of a valence prior that drives avoidance-policy selection, so that damage disrupts function and feeling together (see [[pain-asymbolia]] for the constrain-vs-establish discipline that separates the dissociation phenomenon from any specific reading of it, and [[pain-consciousness-and-causal-power]] for the broader argument). These cases fit the link between phenomenal character and adaptive function but do not on their own discriminate between the accounts. Nor does the converse case, [[co-optimization-reply-to-the-correlation-problem|nociplastic pain]] felt without clear tissue damage, which both accounts predict.
 
 ### The Elaboration Problem
 

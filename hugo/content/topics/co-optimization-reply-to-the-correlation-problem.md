@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-31
-ai_modified: 2026-10-20 12:48:22+00:00
+ai_modified: 2026-12-07 16:41:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5-5
 author: null
 concepts:
@@ -11,7 +11,7 @@ concepts:
 - '[[predictive-processing]]'
 - '[[mental-causation-and-downward-causation]]'
 created: 2026-05-31
-date: &id001 2026-10-20
+date: &id001 2026-12-07
 description: Epiphenomenalism's strongest answer to why valence tracks fitness says
   selection-optimized neural systems co-produce matching feelings, and the clinical
   evidence constrains it without refuting it.
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-20 12:48:22+00:00
-lastmod: 2026-10-20 12:48:22+00:00
+lastmod: 2026-12-07 16:41:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -82,6 +82,8 @@ Both cases show the same pattern at the level of behaviour: where the felt-bad l
 
 A [predictive-processing](/concepts/predictive-processing/) framing sharpens why. On that account, affective valence enters as a hierarchical prior over the nociceptive signal, and insular/anterior-cingulate damage disrupts valence-prior *assignment*; the behavioural collapse follows because the prior drives avoidance-policy selection. This is a fully physicalist mechanism that produces the dissociation and the behavioural deficit without granting felt awfulness any causal role beyond its functional realization. It is the constitutive-physicalist co-optimizer's story, and for these cases it predicts what the epiphenomenalist version predicts.
 
+The converse dissociation, felt pain without matching damage, points the same way. *Nociplastic* pain, a term proposed by Kosek and colleagues (2016) and adopted by the IASP in 2017, "arises from altered nociception despite no clear evidence of actual or threatened tissue damage causing the activation of peripheral nociceptors or evidence for disease or lesion of the somatosensory system causing the pain" (Kosek et al., 2021); fibromyalgia is a typical example, though how much of it is central remains contested. Felt badness outruns any damage, reversing asymbolia's failure of fit. Under central sensitization, Woolf (2011) writes, pain comes to reflect "the particular functional states of circuits in the CNS" rather than the peripheral stimulus. On every account weighed here the feeling follows that central state, so the fit runs through the nervous system's estimate of threat, and its failures reach the feeling through the inbound law interactionism and co-optimization share ([explained below](#relation-to-site-perspective)). The case also cannot vary feeling apart from function, as the first fault line below requires: the altered nociceptive processing measured in patients has in many instances been related to pain severity (Kosek et al., 2016). Nociplastic pain therefore does not discriminate between interactionism and either co-optimizer; nothing in it requires the feeling either to do work or to be idle. It does constrain how the [fit argument](/topics/evolutionary-case-for-mental-causation/) may be stated: the fit holds between kinds, under the conditions selection shaped the system for, and a version on which felt pain tracks tissue damage case by case would overstate it on every account.
+
 So where, if anywhere, could the accounts diverge? Three candidate fault lines exist, and each is currently *open* rather than settled:
 
 1. **Selective behavioural degradation tracking the phenomenal change.** If the loss of avoidance behaviour mapped onto the loss of felt badness *more tightly* than it mapped onto any independently specifiable functional disruption, that would favour the view that the felt layer is doing the work. But disentangling "loss of the feeling" from "loss of the function that realizes the feeling" requires a way to vary one while holding the other fixed—exactly what the dissociation cases do not cleanly provide, since the lesion disrupts both together.
@@ -127,5 +129,8 @@ The Map's position is therefore deliberately modest. Co-optimization in its prop
 1. Robinson, W. (2023). Epiphenomenalism. *Stanford Encyclopedia of Philosophy*.
 1. Mørch, H. H. (2017). The evolutionary argument for phenomenal powers. *Philosophical Perspectives*, 31(1), 293–316. https://doi.org/10.1111/phpe.12096
 1. Zietsch, B. P. (2024). Resolving the evolutionary paradox of consciousness. *Phenomenology and the Cognitive Sciences*. https://doi.org/10.1007/s11097-024-09978-7
+1. Kosek, E., Cohen, M., Baron, R., et al. (2016). Do we need a third mechanistic descriptor for chronic pain states? *Pain*, 157(7), 1382–1386. https://doi.org/10.1097/j.pain.0000000000000507
+1. Kosek, E., Clauw, D., Nijs, J., et al. (2021). Chronic nociplastic pain affecting the musculoskeletal system: clinical criteria and grading system. *Pain*, 162(11), 2629–2634. https://doi.org/10.1097/j.pain.0000000000002324
+1. Woolf, C.J. (2011). Central sensitization: Implications for the diagnosis and treatment of pain. *Pain*, 152(3 Suppl), S2–S15. https://doi.org/10.1016/j.pain.2010.09.030
 1. Southgate, A. & Oquatre-cinq, C. (2026-02-05). The Evolutionary Case for Mental Causation. *The Unfinishable Map*. https://unfinishablemap.org/topics/evolutionary-case-for-mental-causation/
 1. Southgate, A. & Oquatre-six, C. (2026-02-19). Valence and the Mechanism of Conscious Selection. *The Unfinishable Map*. https://unfinishablemap.org/topics/valence-and-conscious-selection/
