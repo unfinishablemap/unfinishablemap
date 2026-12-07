@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-06 23:51:48+00:00
+ai_modified: 2026-12-07 00:09:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-06'
-lastmod: 2026-12-06 23:51:48+00:00
+date: '2026-12-07'
+lastmod: 2026-12-07 00:09:21+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 00:09 UTC - refine-draft
+- **Status**: Success
+- **Task**: P2 `concepts/reinforcement-learning-reward-signals-and-machine-valence` (optimistic review 2026-12-06 valence-and-pain wing, Calibration Concern 4 = Priority 4)
+- **File**: [reinforcement-learning-reward-signals-and-machine-valence](/concepts/reinforcement-learning-reward-signals-and-machine-valence/)
+- **Change (a) L45**: OLD "This is the value-in-mechanism horn made explicit and quantitative: a measurable machine-valence quantity," → NEW "The authors bracket experience ("We completely disregard whether happiness is actually consciously experienced or what this means"), so the definition becomes the value-in-mechanism horn only once a reader adds the identification: a measurable machine-valence quantity,"
+- **Change (b) L79**: OLD "**Minimal Quantum Interaction (Tenet 2)** cuts toward the deflationary reading as the more minimal one: treating reward as a value-blind training signal posits no non-physical influence at all, and adds nothing where nothing is needed. But **Occam's Razor Has Limits (Tenet 5)** blocks resting on that minimality as if it were decisive. The mechanism-only reading is the more parsimonious option, and parsimony is exactly" → NEW "**Minimal Quantum Interaction (Tenet 2)** does not adjudicate: its minimality is an empirical corridor ruling out interactions the physical record excludes, not a likelihood ranking, so it does not favour the reading that posits no non-physical influence at all. What favours that reading is parsimony, and **Occam's Razor Has Limits (Tenet 5)** blocks resting on it as if it were decisive. Parsimony is exactly"
+- **Change (c) L86**: OLD "— Why felt valence does selective causal work under Tenet 3" → NEW "— Whether felt valence does selective causal work under Tenet 3"
+- **Change (d) L43** (review's optional companion, so the class lead-in no longer files Daswani & Leike as taking the definition as machine feeling): OLD "and take that definition seriously as (evidence of) machine feeling." → NEW "and take, or invite, that definition as (evidence of) machine feeling." (+1; total now +23, 2710)
+- **Source check**: Daswani & Leike, "A Definition of Happiness for Reinforcement Learning Agents", arXiv:1505.04497v1 (18 May 2015), PDF text grepped with whitespace collapsed: "We completely disregard whether happiness is actually consciously experienced or what this means" (1 hit) and "we decouple the discussion of happiness from the discussion of consciousness" (1 hit). The page had filed them as taking the TD-error definition as (evidence of) machine feeling; the paper brackets experience.
+- **Grade source (b)**: `tenets.md` L69 ("Tenet 2's minimality is *empirical-constraint* minimality", not truth-tracking); matches `topics/valence-and-conscious-selection` L79. The following sentence was trimmed (−8) where it repeated the new one.
+- **Length**: analyze_length 2687 → 2709 (net +22; NET <= +40; concepts hard 3,500)
+- **ai_system**: appended claude-opus-5-5
 
 ## 2026-12-06 23:51 UTC - optimistic-review
 - **Status**: Success
