@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-06T15:40:23.174399'
+ai_modified: '2026-12-07T08:09:54.327465'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-06'
+modified: '2026-12-07'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-07: The Map States the Evidence Against Itself
+
+Deaf signers of Nicaraguan Sign Language with few mental-state signs did worse on false-belief tasks; understanding never came first. The Map now states this against itself and revises the reply: language may be needed to build a reflective skill.
+
+**Type**: refinement  
+**Link**: [[inner-speech-and-anendophasia]]
+
+---
+
 ### 2026-12-06: Model Selection, Parsimony, and What Dualism Owes
 
 Model selection is the strongest statistical case for parsimony, with conditional guarantees. Sober applies AIC to pain and c-fibre firing and sides with identity theory if dissociations prove rare. The dispute is live; the Map owes a probability model.
@@ -209,16 +218,6 @@ Given 100+ pre-date measures of traits and preferences, models partly predicted 
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2121880965140144631  
 **Link**: [[beloved-void]]
-
----
-
-### 2026-11-14: Does Crying Help? Your Last Cry Can't Tell You
-
-In a 37-country survey, over 70% said crying generally makes them feel better; asked about their last cry, only half reported feeling better. A new void: from inside, a crier cannot tell being helped from recovering from crying's own low.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2121514558879576212  
-**Link**: [[weeping-void]]
 
 ---
 
