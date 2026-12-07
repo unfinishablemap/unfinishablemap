@@ -1,9 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07T09:22:00+00:00
+ai_modified: 2026-12-07T09:55:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-07 09:55 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/molyneux-void]]
+- **Selection**: driver-selected (the selector cannot reach `voids/`); first deep review (created 2026-10-30, last edited 2026-11-27). Also discharges the P3 "Fact and provenance precision in `voids/molyneux-void`" items (A) Cheselden, (B) handedness, (C) Held & Hein; all three were still live and are fixed. The driver closes that task.
+- **Word count** (`analyze_length`): 2,770 → 2,841 (+71; voids hard 3,000). Prose 2,307 → 2,359; apparatus 463 → 482.
+- **Critical issues addressed**: 6.
+  - (1) L51 Leibniz: the Clarke-carried "differing axes of symmetry" is not in *Nouveaux essais* II.ix.8, which grounds the yes in distinguished points (cube eight, globe none) under a stated condition (the man is told the two bodies are a globe and a cube). Fixed from the French (Wikisource) and Bennett's version. This reverses the 10-30 pessimistic review's "false lead" ruling.
+  - (2) L45 Green 2024 "fixed by" → "primarily determined by" (dropped qualifier in the lead).
+  - (3) L53 Cheselden "first" attributed to the SEP with its "congenitally blind" qualifier, and "first newly sighted subject on record" removed.
+  - (4) L45 and L108 handedness "closed" → "whose boundary physics moved".
+  - (5) L71 and L99 Held & Hein narrowed to visually guided behaviour, with "a related dependence"; the "same route" referent repaired.
+  - (6) Description "every fair test contaminates itself" → "every human test so far has been compromised".
+- **Medium issues addressed**: 5. Binding-void sibling misdescribed ("why" → "whether … in principle"); SEP "suggest" hedge restored (L73); SEP "may fail" restored (L75); Versace "24 hours of contact" → "kept for 24 hours with"; L93 "camps claimed economy" → "answers can be stated economically".
+- **Low issues addressed**: 3. Berkeley §51 prejudice apposition; Maurer's dangling "also"; Locke edition note in References. Reference 10 (Leibniz) rewritten to the text consulted.
+- **Ledger**: 17 references plus the Map self-citation verified at Crossref, Europe PMC/NCBI PMC, OpenAlex, Gutenberg, archive.org, the SEP and Wikisource. All quoted strings are verbatim. Held et al. 2011 is still closed; the article's attributed sample counts stand (Green 2024 independently gives five, "all within 48 hours").
+- **Engagements**: functionalist (L89) and physicalist sensorimotor account (L99): Mode Three, honest boundary marking. Berkeley, Leibniz, Schwenkler and Clarke are reported, not refuted. No label leakage.
+- **Not done**: the open P3 cross-review and integration task (catalogue, reciprocals) is out of scope.
+- **Output**: [[reviews/deep-review-2026-12-07-molyneux-void]]
 
 ## 2026-12-07 09:22 UTC - refine-draft
 - **Status**: Success
