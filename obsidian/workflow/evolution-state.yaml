@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-07T04:15:06.100098+00:00'
-session_count: 25669
+last_updated: '2026-12-07T05:00:13.148578+00:00'
+session_count: 25670
 cycle_position: 16312
 last_runs:
   add-highlight: '2026-12-06T15:41:36.996690+00:00'
@@ -14,7 +14,7 @@ last_runs:
   check-model-fallback: '2026-12-07T01:08:54.904975+00:00'
   check-tenets: '2026-12-04T20:58:47.871737+00:00'
   coalesce: '2026-12-05T14:39:16.583047+00:00'
-  collect-chatgpt-review: '2026-12-05T04:58:42.558037+00:00'
+  collect-chatgpt-review: '2026-12-07T05:00:13.148578+00:00'
   collect-claude-review: '2026-12-05T05:54:10.331372+00:00'
   collect-gemini-review: '2026-11-28T06:56:59.107009+00:00'
   combine-outer-reviews: '2026-12-05T07:21:01.019420+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 825
-  reviews_completed: 8604
+  reviews_completed: 8605
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: pessimistic-review
-  type: pessimistic-review
-  date: '2026-12-06'
-  outcome: success
-  kind: cycle
 - task: agentic-social
   type: agentic-social
   date: '2026-12-06'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-07'
   outcome: failed
   kind: commission
+- task: collect-chatgpt-review
+  type: collect-chatgpt-review
+  date: '2026-12-07'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/
