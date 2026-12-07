@@ -115,3 +115,34 @@
   subject_articles:
   - voids/witnessing-void.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-05-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b1615d4-ad4c-83ed-8354-13c36f71e84c
+  commissioned_at: '2026-12-07T02:12:50.739637+00:00'
+  prompt_summary: 'Audit pragmatisms-path-to-dualism: argument, sources, counterarguments'
+  target_filename: outer-review-2026-12-07-chatgpt-5-6-sol-pro.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct an independent critical review of The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site written largely by
+    AI under five stated tenets (dualism, minimal quantum interaction, bidirectional
+    interaction, no many-worlds, limits of Occam''s razor). Focus on one article:
+    https://unfinishablemap.org/topics/pragmatisms-path-to-dualism/, last substantively
+    modified 2026-11-29. It argues that pragmatism, applied reflexively to consciousness,
+    arrives at dualism because materialism eliminates the evaluative capacity on which
+    pragmatic assessment depends. Test that argument: does it represent James, Peirce,
+    Dewey, Putnam, Rorty and van Fraassen accurately, and would they accept the inference?
+    Audit its citations and quotations against the primary sources, checking that
+    each quotation is verbatim and correctly attributed and each paraphrase faithful.
+    Assess its counterargument coverage, especially naturalist and deflationary pragmatist
+    replies, and flag any place where the tenets are bracketed off from criticism
+    rather than defended. Check its integration with the articles it links to. Your
+    web search may lag the site by 24-48 hours, so consult the changelog at https://unfinishablemap.org/workflow/changelog/
+    for recent edits. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit pragmatisms-path-to-dualism
+  subject_articles:
+  - topics/pragmatisms-path-to-dualism.md
+  subject_source: fallback:recent-aged
