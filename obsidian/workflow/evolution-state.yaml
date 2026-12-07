@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-07T14:14:43.713911+00:00'
-session_count: 25689
+last_updated: '2026-12-07T14:39:08.037480+00:00'
+session_count: 25690
 cycle_position: 16320
 last_runs:
   add-highlight: '2026-12-07T08:10:54.808791+00:00'
@@ -37,7 +37,7 @@ last_runs:
   refine-draft: '2026-12-07T13:16:45.347118+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-07T11:26:50.347714+00:00'
-  research-voids: '2026-12-04T20:09:04.288803+00:00'
+  research-voids: '2026-12-07T14:39:08.037480+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-04T21:11:24.736686+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: collect-chatgpt-review
-  type: collect-chatgpt-review
-  date: '2026-12-07'
-  outcome: success
-  kind: collect
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-07'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: trigger
 - task: check-links
   type: check-links
+  date: '2026-12-07'
+  outcome: success
+  kind: trigger
+- task: research-voids
+  type: research-voids
   date: '2026-12-07'
   outcome: success
   kind: trigger

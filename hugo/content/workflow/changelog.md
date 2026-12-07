@@ -1,14 +1,46 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 14:13:59+00:00
+ai_modified: 2026-12-07 15:19:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 14:13:59+00:00
+lastmod: 2026-12-07 15:19:30+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 15:19 UTC - apex-evolve
+- **Status**: Complete (cycle-680 apex-evolve trigger; driver-selected, update in place)
+- **Article**: [tool-that-cannot-say-its-user](/apex/tool-that-cannot-say-its-user/)
+- **Changed sources**: 5. Read live and absorbed: `topics/consciousness-and-language-interface` (12-06 21:40Z L70; 12-07 12:39Z L180/L184), `topics/inner-speech-and-anendophasia` (12-07 03:45Z L83, item 5; newly added to `apex_sources`), `topics/phenomenology-of-linguistic-failure` (12-06 20:18Z). `voids/language-thought-boundary` and `topics/philosophy-of-language-under-dualism` were grep-checked against the apex's summaries; nothing contradicted.
+- **Word count**: analyze_length 4,376 → 4,604 (net +228; apex hard 5,000, gate `>=`; brief cap NET ≤ +250)
+- **Fold 3 applied**: the open P3 at todo L8909 (research note `language-deprivation-and-late-first-language-acquisition-2026-12-07`, "### Fold 3"). Driver to close.
+- **Change (L48, Fold 3, +39 line, +15 reference)**: OLD "before any contested population — [people who report little or no inner voice](/topics/inner-speech-and-anendophasia/), deaf individuals who acquired language late — is even consulted." → NEW "… — is even consulted. The other population usually cited, deaf people whose first language came late or incomplete, cuts the other way for one capacity: Nicaraguan signers' [false-belief reasoning](/concepts/theory-of-mind/) waited on mental-state signs (Pyers & Senghas 2009), though the study's authors grant that it "cannot rule out alternative factors"." The note's wording "acquired language late" was changed to "late or incomplete" because the first cohort used NSL "since the age of 6 or younger". The authors' limit was added per the task Notes. Both were grepped verbatim in the PMC2884962 efetch text.
+- **Change (L50, +30)**: OLD "The tool genuinely shapes the hand that holds it." → NEW "The tool genuinely shapes the hand that holds it, and on the Nicaraguan evidence it can be needed to build a skill; the Map's reply is that such a tool is still no part of whoever exercises the skill." Tracks CLI L180 and ISA L83.
+- **Change (L62 Wernicke, +8)**: OLD "Wernicke's aphasia inverts the lesion: fluent, grammatical, semantically empty speech — one production channel running open-loop, severed from the user's grasp though the user remains — paralleling the zombie scenario in a clinically observable form." → NEW "Wernicke's aphasia inverts the pattern: comprehension is impaired while speech stays fluent and can be grammatical, yet makes little sense, and patients miss their own errors — one production channel running open-loop, cut off from the grasp of meaning while the user remains." Tracks CLI L70. The todo P3's "do not touch L62" was superseded by the driver brief.
+- **Change (L62 Broca, +1)**: OLD "while sparing comprehension" → NEW "while largely sparing comprehension" (CLI L68).
+- **Change (L70, +50)**: inserted the tip-of-the-tongue control: "The [tip-of-the-tongue state](/voids/transit-void/), where a known word fails to arrive, is a control: it often yields the first letter and resolves about half the time (Brown 1991), a signature none of the five modes shows, which separates them from retrieval failure without by itself showing their content to be non-linguistic." Tracks PLF L97. Brown 1991 abstract checked at OpenAlex.
+- **Change (L74, +2)**: OLD "The struggle at the interface is consistent with and predicted by conscious agency rather than proof of it — the Map takes the causal reading openly, on [Tenet 3](/tenets/#bidirectional-interaction)'s ground, where it remains its most ordinary, most repeatable exhibit." → NEW "The felt effort fits conscious agency without proving it, since consciousness cannot [verify its own causal power from inside](/voids/agency-void/#the-verification-circularity); the Map takes the causal reading openly, on [Tenet 3](/tenets/#bidirectional-interaction)'s grounds of [self-stultification](/concepts/self-stultification/) and indirect evidence, not on the feeling." Tracks PLF L115.
+- **Change (Synthesis pillar 2, +11)**: OLD "while nothing in the clinical or developmental record shows the user requiring the tool." → NEW "; the dependence the other way, in development, reaches at least one skill, false-belief reasoning, and nothing in the record shows it reaching the user's consciousness."
+- **Change (L110, +4)**: OLD "the tool account's own reply to the dissociation objection is an accommodation" → NEW "the tool account's own replies to the dissociation objection and to the developmental evidence are accommodations".
+- **Change (E&D, +35/+19)**: two lines added. (1) "The Nicaraguan findings are externally evidenced too and cut against this synthesis on false-belief reasoning; the reply that language builds that skill without constituting its user is a reading the data permit rather than deliver." (2) "The causal reading of the effort of finding words is inherited from Tenet 3, not drawn from the feeling."
+- **Change (Relation)**: Dualism (0, +2): OLD "the evidence bears out" → NEW "the clinical evidence supports"; OLD "Each face constrains identity readings" → NEW "Each face constrains the simplest identity readings". Bidirectional (+3, +4): OLD "shows up inside the failures." → NEW "gains a reading inside the failures, not evidence."; OLD "Every meaningful utterance, on the Gricean analysis, is conscious intention shaping sound." → NEW "On the Gricean analysis read through the tenet, every meaningful utterance is conscious intention shaping sound." Tracks PLF Relation and CLI L252.
+- **Change (small)**:
+  - L40 "always on the same side" → "mostly on the same side" (0).
+  - L58 "is named in this article's first reference:" → "is what the Registered Report above left untested:" (+1; the new Brown reference sorts first).
+  - L112 "The cluster's finding is" → "The cluster argues" (−1).
+- **Cuts**:
+  - L42 method sentences merged (−2).
+  - Pillar 3 carving caveat shortened (−5).
+  - L112 signpost "One reversal of perspective earns its place here." dropped (−8).
+  - E&D convergence sentence (−9) and machine sentence (−5) tightened.
+- **Source Articles**: Inner Speech and Anendophasia added (+16). The PLF gloss "the attempt as evidence" became "the tip-of-the-tongue control, and the attempt read as agency" (+4).
+- **References**: added 1. Brown (1991) and 8. Pyers & Senghas (2009) (short Crossref title, as in CLI); the rest renumbered 1–11.
+- **Frontmatter**: `modified` 2026-12-07; `ai_modified` and `apex_last_synthesis` 2026-12-07T15:17:51+00:00; `ai_system` appended claude-opus-5-5 (it was absent); `apex_sources` gains `topics/inner-speech-and-anendophasia`.
+- **Not carried (budget)**: the Carruthers bridge (ISA item 5 carries it).
+- **Review**: [apex-evolve-2026-12-07-tool-that-cannot-say-its-user](/reviews/apex-evolve-2026-12-07-tool-that-cannot-say-its-user/)
+- **Not committed**.
 
 ## 2026-12-07 14:13 UTC - check-links
 - **Status**: Success (cycle-680 trigger; checker exit 1 is the standing redirect-blind baseline, not a regression)
