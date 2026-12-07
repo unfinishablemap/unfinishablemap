@@ -1,14 +1,34 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 07:20:29+00:00
+ai_modified: 2026-12-07 07:41:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 07:20:29+00:00
+lastmod: 2026-12-07 07:41:23+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 07:41 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate; full re-screen this run)
+- **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125. Unchanged since the 2026-12-04 baseline; `git diff --diff-filter=ADR db27a95e5d HEAD` over topics, concepts, voids, apex and `archive/` is empty (39 pages edited, none added, removed or renamed).
+- **Pool**: 863 articles after dropping the sidecar `topics/non-temporal-consciousness.refinement-log.md` and the three section index files. 186 were touched since 2026-11-23T00:00Z (14-day age floor). Lengths by `analyze_length`; target cap = the larger hard limit of the pair.
+- **Screen**: TF-IDF cosine over bodies (references and Further Reading stripped, terms in more than 25% of pages dropped), mutual body links, carve-out headings and bold `Versus [[...]]` lead-ins.
+- **Fitting pairs** (sum below the hard limit): 151. Best cosine 0.119, `concepts/phenomenal-depth` (1475) + `concepts/phenomenal-presentation` (1572). Declined: presentation L54 `**Versus [[phenomenal-depth]].**` under its "How Presentation Differs from Neighbouring Concepts" heading is a deliberate carve-out, and depth does not link back. Every other fitting pair is at or below 0.083 with no link in either direction (for example `the-agent-shaped-hole` + `consciousness-and-the-physics-of-information`, `perception` + `phenomenal-depth`), which is unrelated content.
+- **Overlapping pairs** (all over the cap; words to cut to reach hard minus 1):
+  - `concepts/samkhya-three-way-distinction` + `topics/indian-philosophy-of-mind` (0.439, 1,163): child concept of a comparative hub; the hub's Further Reading entry reads "Samkhya, Nyaya, and Vedanta compared".
+  - `concepts/sorkin-higher-order-interference` + `topics/sorkin-delta-brain-internal-analogues` (0.421, 984): the physics test against its neural-tissue application ("translating the optical triple-slit test into neural tissue").
+  - `concepts/timing-gap-problem` + `topics/quantum-neural-timing-constraints` (0.409, 875): the topic's lead defers to the concept through `[[timing-gap-problem|timing gap]]`.
+  - `concepts/universal-coupling-response` + `topics/invertebrate-consciousness-as-interface-test` (0.377, 979): a position and its test case ("The invertebrate test cases constrain the answer").
+  - `concepts/prehension` + `concepts/subjective-aim` (0.297, 414; subjective-aim edited since the floor): the receptive and teleological poles of one Whitehead doctrine.
+  - `concepts/manyism` + `topics/panpsychisms-combination-problem` (0.287, 1,019) and `concepts/source-versus-leeway-incompatibilism` + `topics/the-manipulation-argument-and-hard-incompatibilism` (0.282, 1,049): one view or taxonomy against the in-depth topic that uses it.
+  - Voids: no pair fits (smallest pair sum 4,010 against 2,999). The top voids pair, `mattering-void` + `relevance-void` (0.350, 1,745), is carved apart at relevance-void L58 ("The relevance void is downstream and operational").
+- **Finding**: overlap and length fit are still disjoint, as on 12-04 (best fitting cosine 0.127 then, 0.119 now). No open P1 sits on any assessed page. Relief for topics and concepts has to come from `/archive`, `/condense` or a cap raise.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-07 07:20 UTC - combine-outer-reviews
 - **Status**: Success
