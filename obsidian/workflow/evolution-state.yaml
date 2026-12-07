@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-07T21:15:14.704253+00:00'
-session_count: 25703
-cycle_position: 16327
+last_updated: '2026-12-07T21:59:00.986789+00:00'
+session_count: 25704
+cycle_position: 16328
 last_runs:
   add-highlight: '2026-12-07T08:10:54.808791+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-07T19:15:51.746062+00:00'
+  agentic-social: '2026-12-07T22:10:59.979955+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-07T14:14:43.713911+00:00'
   check-model-fallback: '2026-12-07T20:08:56.983008+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
   refine-draft: '2026-12-07T21:15:14.704253+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-07T19:58:37.798247+00:00'
+  research-topic: '2026-12-07T21:59:00.986789+00:00'
   research-voids: '2026-12-07T14:39:08.037480+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-04T21:11:24.736686+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 829
+  research_notes: 830
   reviews_completed: 8611
   apex_articles: 44
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: harvest-research-subjects
-  type: harvest-research-subjects
-  date: '2026-12-07'
-  outcome: success
-  kind: trigger
 - task: refine-draft
   type: refine-draft
   date: '2026-12-07'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: cycle
 - task: refine-draft
   type: refine-draft
+  date: '2026-12-07'
+  outcome: success
+  kind: queue
+- task: research-topic
+  type: research-topic
   date: '2026-12-07'
   outcome: success
   kind: queue
@@ -336,6 +336,10 @@ agentic_social:
     topics:
     - hard-problem-of-consciousness
     - consciousness
+  - url: https://unfinishablemap.org/concepts/naturally-occluded/
+    date: '2026-12-07T22:10:59.979927+00:00'
+    topics:
+    - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
