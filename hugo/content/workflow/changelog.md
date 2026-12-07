@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 09:55:00+00:00
+ai_modified: 2026-12-07 11:24:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 09:55:00+00:00
+lastmod: 2026-12-07 11:24:31+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 11:24 UTC - research-topic
+- **Status**: Success
+- **Topic**: Nociplastic pain: felt pain without matching nociception, as valence-fitness mistracking (P2, harvested from `reviews/optimistic-2026-12-06-valence-and-pain-wing.md` Uncovered Subject 2)
+- **Output**: [nociplastic-pain-and-valence-fitness-mistracking-2026-12-07](/research/nociplastic-pain-and-valence-fitness-mistracking-2026-12-07/)
+- **Sources consulted**: 19 cited (2 are letters read by title only), each checked at Crossref. Verbatim strings were grepped in PubMed/PMC `efetch` texts, OpenAlex full texts (Kosek 2016, Kosek 2021, Ongaro & Kaptchuk 2019), the UCL PDF of Williams & Craig 2016, and the IASP terminology page (Wayback 2025-12-31; the live site returns 403).
+- **Verdict**: `recommended_action: fold`. Nociplastic pain has no discriminating power between interactionism and co-optimization: on both, the feeling follows the central state, so mistracking belongs to the shared inbound law. The case cannot vary feeling apart from function (fault line 1). What it constrains is the Map's token-level phrasing of the fit argument.
+- **Fold targets** (chain mints nothing for `fold`; hand-mint): (1) `topics/co-optimization-reply-to-the-correlation-problem`, new paragraph after L79, +312 incl. 4 references (3,307 → 3,619 / 4,000); (2) `topics/pain-consciousness-and-causal-power` L160, +29, after the open check-tenets P3 (~L4725) lands; (3) optional `topics/evolutionary-case-for-mental-causation` L77, +16. No fold for `emotion-and-dualism` L91 (owned by open P3 ~L6752).
+- **Side findings**: `topics/phantom-limb-phenomena` L83 states causal efficacy flatly, and omits Vaso et al. 2014 (DRG block extinguished phantom pain in 31 amputees), which partly meets its own L121 falsifier. The todo ~L6759 addendum puts the co-optimization page in `concepts/` (it is in `topics/`). Pain page L102 and L90 have small overstatements.
 
 ## 2026-12-07 09:55 UTC - deep-review
 - **Status**: Success
