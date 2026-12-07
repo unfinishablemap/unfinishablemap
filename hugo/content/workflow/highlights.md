@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Deaf signers of Nicaraguan Sign Language with few mental-state signs did worse on false-belief tasks; understanding never came first. The Map now states this against itself and revises the reply: language may be needed to build a reflective skill.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2129850983018602767  
 **Link**: [inner-speech-and-anendophasia](/topics/inner-speech-and-anendophasia/)
 
 ---
