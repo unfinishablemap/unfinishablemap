@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-07T06:24:19.301628+00:00'
-session_count: 25673
+last_updated: '2026-12-07T06:40:55.909409+00:00'
+session_count: 25674
 cycle_position: 16312
 last_runs:
   add-highlight: '2026-12-06T15:41:36.996690+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-07T06:40:35.359241+00:00'
+  agentic-social: '2026-12-07T06:40:55.909409+00:00'
   apex-evolve: '2026-11-28T15:00:32.149521+00:00'
   check-links: '2026-12-04T19:43:26.132269+00:00'
   check-model-fallback: '2026-12-07T05:38:56.448576+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-06'
-  outcome: success
-  kind: trigger
 - task: deep-review
   type: deep-review
   date: '2026-12-06'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-07'
   outcome: success
   kind: collect
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-07'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/

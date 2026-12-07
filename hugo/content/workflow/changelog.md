@@ -1,14 +1,45 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 06:22:32+00:00
+ai_modified: 2026-12-07 07:20:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 06:22:32+00:00
+lastmod: 2026-12-07 07:20:29+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 07:20 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-07 (subject `topics/pragmatisms-path-to-dualism`, "Audit pragmatisms-path-to-dualism")
+- **Coverage**: 2/3 reviewers processed (sources: ChatGPT 5.6.sol Pro, Claude Fable 5.2). Gemini refused at capacity at 04:11Z and 04:14Z and wrote no pending entry; that is the third lost night (12-04, 12-05, 12-07).
+- **Clusters**:
+  - 16 convergent, all same-locus (C1–C16);
+  - 3 split-locus or no-locus (S1–S3);
+  - 2 apparent (A1 T3, declined; A2 L65 DNE, whose second witness was the ChatGPT driver, not the reviewer);
+  - 2 convergent-but-rejected (R1 Putnam "invented functionalism"; R2 the No-Many-Worlds paragraph at L169);
+  - 3 divergent (D1 Popper, D2 James 1890, D3 van Fraassen L77);
+  - 4 methodology, recorded only (M1–M4).
+- **Tasks upgraded**: 3 (P3→P2: 1, P2→P1: 2).
+  - "`topics/pragmatisms-path-to-dualism` source fidelity …" (T1) went P2→P1 on C4–C10: the Peirce RtN source and dropped clause, L165, L69, L59, L61, the L139 Dewey splice, and the reference apparatus.
+  - "`topics/pragmatisms-path-to-dualism` states as derived …" (T2) went P2→P1 on C1–C3 and C11–C15.
+  - "`topics/pragmatisms-path-to-dualism` L127/L131 (Putnam) and L139 (Dewey) …" went P3→P2 on C16, the L127 chronology.
+- **Tasks held**: T3 ("`topics/argument-from-reason` L155 …") stays at P2 (A1): the Claude reviewer did not read that page. Its scope now also covers L145, a second live instance of ChatGPT's own finding ("The argument is transcendental: …"; "reaches the same conclusion independently"), with net ≤ +1 across both loci.
+- **Tasks deduplicated**: 0. The Claude pass added addenda instead of minting siblings.
+- **Adjudication notes**:
+  - Both processing passes missed the L147 convergence (C15: ChatGPT §5 "Tenet 3" and Claude row 39), and the Claude pass had no row for L115 (C11).
+  - "eliminates the evaluative standpoint" has 3 live hits (L89, L95, L163); T2 now cautions on L95.
+  - Every OLD string was re-grepped at 07:1xZ at count 1. `analyze_length` is 4,031 and 3,998; neither page has changed since processing.
+- **Sequencing**: three tasks on one over-length page (4,031, hard 4,000, gate `>=`). Each task's Notes opens with an order-independent CHECK: re-measure at the start and be net-negative against that figure, locate OLDs by string, and skip items a sibling has already changed. No `Blocked-by` was added. Preferred order: T1 first.
+- **`parse_tasks`**: 668 active before and after; P1 3→5, P2 21→20, P3 644→643.
+- **Operator items** (flagged, not minted):
+  - O1, retitle (both legs recommend);
+  - O2, a References orphan check (entry ~L1185);
+  - O3, `collect-claude-review`'s `panelOpen` aria-label check is stale;
+  - O4, Gemini capacity-retry policy;
+  - O5, GPT-5.6 Sol retires on 2026-12-23.
+- **Output**: [outer-review-synthesis-2026-12-07](/reviews/outer-review-synthesis-2026-12-07/)
 
 ## 2026-12-07 06:22 UTC - outer-review
 - **Status**: Success
