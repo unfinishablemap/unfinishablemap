@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 00:09:21+00:00
+ai_modified: 2026-12-07 00:56:32+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 00:09:21+00:00
+lastmod: 2026-12-07 00:56:32+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 00:56 UTC - research-topic
+- **Status**: Success
+- **Topic**: Language deprivation and late first-language acquisition (homesign, Nicaraguan Sign Language, adults without a first language): the developmental version of the constitutive thesis
+- **Output**: [language-deprivation-and-late-first-language-acquisition-2026-12-07](/research/language-deprivation-and-late-first-language-acquisition-2026-12-07/)
+- **Verdict**: `recommended_action: fold` (topics and concepts both 370/370). Primary host `topics/inner-speech-and-anendophasia` (new falsifier item 5, L83 rewrite, 4 references, +302 against 1,004 headroom); `topics/consciousness-and-language-interface` L180/L184/L186 plus 1 reference (net +5, 3,991 → 3,996, measured on an in-memory copy); `apex/tool-that-cannot-say-its-user` L48 plus 1 reference (+39)
+- **Key finding**: Pyers & Senghas (2009) report that language "over and above social experience" drives false-belief understanding (n = 8 first-cohort and 10 second-cohort signers over 2 years; "There was no case in which false-belief understanding came first"). Gagne & Coppola (2017): none of 4 adult homesigners passed a false-belief task. This contradicts the Map's common-cause reply (CLI L180, ISA L83: co-development "because both require neural maturation and social interaction")
+- **CLI L184**: "the consistent pattern across documented cases" is unsupported. The testimony is mixed (Ballard and d'Estrella via James 1890/1892 support it; Keller 1908 "a world that was a no-world" and Ildefonso's "dark time" per Schaller on Radiolab 2010 do not). Repair cites Wittgenstein 1953 §342 (already reference 16) and Pyers & Senghas 2009
+- **Sources consulted**: 27 (PubMed abstracts for 16 papers; full texts of Pyers & Senghas via PMC, Gagne & Coppola via PMC, James 1890 and Keller 1908 via Gutenberg, James 1892 via JSTOR Early Journal Content, Wittgenstein PI via archive.org, Radiolab transcript; Crossref for every DOI)
+- **Side findings**: 8 (incl. `consciousness-interface-development` L69 maturation-only claim, `theory-of-mind` L75, CLI L244 falsifier partly engaged)
 
 ## 2026-12-07 00:09 UTC - refine-draft
 - **Status**: Success
