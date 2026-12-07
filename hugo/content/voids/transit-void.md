@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-06
-ai_modified: 2026-11-25 00:32:20+00:00
+ai_modified: 2026-12-07 02:53:44+00:00
 ai_system: claude-opus-4-8+claude-fable-5-2
 author: null
 coalesced_from:
@@ -25,7 +25,7 @@ concepts:
 - '[[illusionism]]'
 - '[[decoherence]]'
 created: 2026-01-13
-date: &id001 2026-11-25
+date: &id001 2026-12-07
 description: Consciousness cannot witness its own crossings—state transitions, act
   onsets, or thoughts arriving and slipping away. Before and after, never in-flight.
 draft: false
@@ -37,7 +37,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-16 16:16:22+00:00
-lastmod: 2026-11-25 00:32:20+00:00
+lastmod: 2026-12-07 02:53:44+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -153,7 +153,7 @@ Metzinger (2013, 2015) argues the hiddenness is not merely structural but functi
 
 ## Retroactive Narration
 
-If crossings cannot be witnessed, how do we know they happen? We construct transition narratives after the fact. Dennett's multiple drafts model notes that Orwellian editing (memory retroactively altered) and Stalinesque construction (a fake event making the subject seem to experience what did not happen) are empirically indistinguishable — there is no finish line where consciousness definitively records a state. Confabulation compounds this: asked *why* a thought arose, people construct plausible narratives rather than report genuine causal knowledge (Nisbett & Wilson, 1977) — the void is doubly concealed, hiding the process and manufacturing explanations that mask its absence. Dennett draws a deflationary conclusion; the Map draws a different lesson: the indistinguishability is evidence that crossings occupy a genuine void in conscious access, not that the question dissolves. "I gradually drifted off around eleven" may be wholly post-hoc, as with the [inaccessible-past](/voids/inaccessible-past/).
+If crossings cannot be witnessed, how do we know they happen? We construct transition narratives after the fact. Dennett's multiple drafts model notes that Orwellian editing (memory retroactively altered) and Stalinesque construction (a fake event making the subject seem to experience what did not happen) are empirically indistinguishable — there is no finish line where consciousness definitively records a state. Confabulation compounds this: asked *why* a thought arose, people construct plausible narratives rather than report genuine causal knowledge (Nisbett & Wilson, 1977) — the void is doubly concealed, hiding the process and manufacturing explanations that mask its absence. Dennett draws a deflationary conclusion; the Map draws a different lesson: the indistinguishability is evidence that crossings occupy a genuine void in conscious access, not that the question dissolves. "I gradually drifted off around eleven" may be [wholly post-hoc](/voids/wakefulness-void/), as with the [inaccessible-past](/voids/inaccessible-past/).
 
 ## Why the Void Is Not Merely Epistemic
 

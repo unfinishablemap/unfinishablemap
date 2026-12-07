@@ -5,6 +5,20 @@ ai_modified: 2026-12-07T00:56:32+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-07 02:51 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/wakefulness-void]]
+- **Task**: P3 first deep review of the new `voids/wakefulness-void` (todo L4719), run after the pessimistic review's four fixes landed (af8adc9424)
+- **Word count**: 2022 → 2109 (+87); prose 1653 → 1738, apparatus 369 → 371
+- **Critical issues addressed**: 5 (L56 review finding restored to "patients who underestimate their sleep"; L34 "unknown" scoped to insomnia, and "subtitled"; L54 Mercer d′ scored against standard recording; L44 Bonnet and Moore "appears to be" restored; L50 Mercer "compared with good sleepers" restored and the "asleep or awake?" pseudo-quotation removed)
+- **Medium issues addressed**: 9 ("reports" → "suggests"; Knab and Engel "these intervals" given its antecedent; Joo "morning" removed; Reyner and Horne "measured only" corrected and n = 28 added; Vyazovskiy performance cost added; "interview material" sentence fixed; "these studies" given its antecedent; transit-void boundary clause; Weigand "Sleep periods")
+- **Enhancements made**: 3 ("brief awakenings" defined from Harvey and Tang §11; Descartes's "with such distinctness" premise quoted from SEP; Rechtschaffen and Monroe pp. 158–169)
+- **Citations**: 13 of 13 real-correct at Crossref/PubMed/SEP; 31 of 31 attributed quotations verbatim. Full text was newly read for Vyazovskiy (PMC3085007). Stephan and Siclari 2023 was blocked at Wiley, UNIL and KNAW.
+- **Mercer 2002 pages**: these are two pagination systems (Crossref/OUP online sits 2–5 pages below PubMed print across all of *Sleep* 25(5)). OUP returned a 403 challenge, so the pages stay omitted.
+- **Cross-links**: [[dream-consciousness]] and [[neural-correlates-of-consciousness]] piped at +0; reciprocal installed on [[voids/transit-void]] L153 at +0 (3491 → 3491; the only edit there; ai_modified left unchanged)
+- **ai_system**: appended claude-opus-5-5
+- **Output**: [[reviews/deep-review-2026-12-07-wakefulness-void]]
+
 ## 2026-12-07 00:56 UTC - research-topic
 - **Status**: Success
 - **Topic**: Language deprivation and late first-language acquisition (homesign, Nicaraguan Sign Language, adults without a first language): the developmental version of the constitutive thesis
