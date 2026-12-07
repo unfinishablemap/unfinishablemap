@@ -2,9 +2,9 @@
 title: "Inner Speech and Anendophasia"
 description: "A human-AI reading of the live dispute over whether anyone truly lacks an inner voice, and why sturdier evidence for wordless thought serves the argument better."
 created: 2026-08-04
-modified: 2026-11-02
+modified: 2026-12-07
 human_modified:
-ai_modified: 2026-11-02T21:29:23+00:00
+ai_modified: 2026-12-07T03:45:30+00:00
 draft: false
 topics:
   - "[[consciousness-and-language-interface]]"
@@ -80,7 +80,7 @@ The [[phenomenology-vs-function-axis|phenomenology-versus-function]] structure i
 
 Dennett (1991), Carruthers and psychologists in the Vygotskian internalisation tradition hold, in varying forms, that higher-order consciousness — self-reflection, [[metacognition]], narrative identity — requires language, with inner speech serving as a partly constitutive medium rather than a tool. Carruthers (2002) makes the cognitive-functions case in its most explicit form.
 
-The Map's standing reply, developed in [[consciousness-and-language-interface]], is that this confuses correlation with constitution: language and higher-order consciousness co-develop because both require neural maturation and social interaction, not because one generates the other. What the inner-speech literature adds is a burden of explanation that does not rest on the contested case. If inner speech occupies roughly a quarter of sampled moments in typical people, the constitutive view owes an account of what sustains reflective awareness during the other three-quarters. If unsymbolized thinking is a common feature of ordinary experience, it owes an account of explicit differentiated thought that arrives without any symbol at all. And if there are people whose inner speech is greatly reduced and whose reflective lives nonetheless proceed, it owes an account of them too — whether or not anyone turns out to be at zero.
+The Map's standing reply, developed in [[consciousness-and-language-interface]], is that this confuses developmental dependence with constitution: language may be needed to build a reflective skill without generating the consciousness that exercises it. What the inner-speech literature adds is a burden of explanation that does not rest on the contested case. If inner speech occupies roughly a quarter of sampled moments in typical people, the constitutive view owes an account of what sustains reflective awareness during the other three-quarters. If unsymbolized thinking is a common feature of ordinary experience, it owes an account of explicit differentiated thought that arrives without any symbol at all. And if there are people whose inner speech is greatly reduced and whose reflective lives nonetheless proceed, it owes an account of them too — whether or not anyone turns out to be at zero.
 
 None of these is decisive. A determined defender can reply that unconscious linguistic processing does the constitutive work even when nothing verbal is experienced, which relocates the thesis below the level sampling can reach. That reply is available, and it is the reason this article does not claim the constitutive view has been refuted. It has been made to pay, in explanatory debt, for a picture of the mind that the sampled record does not match.
 
@@ -93,6 +93,8 @@ None of these is decisive. A determined defender can reply that unconscious ling
 **3. Hurlburt could be right that the line is undrawable.** If the *completely*/*mostly* distinction is undrawable as a matter of principle rather than of current method, then no future evidence will establish complete absence, and any argument requiring it is permanently unavailable. The Map's position is built to survive this; arguments elsewhere that lean on the stronger reading are not.
 
 **4. The verbal deficits could turn out to be larger than measured.** Nedergaard and Lupyan found costs on verbal working memory and rhyme judgement. If a broader battery found reflection, planning, and self-evaluation impaired in low-inner-speech populations rather than intact, the tool reading would be under real pressure and the constitutive reading correspondingly strengthened. The nulls on task-switching and categorical perception are the current evidence against this, and they are a thin basis for a general claim.
+
+**5. Language could be needed to build reflection even where it is not needed to run it.** Adult evidence cannot test this; late or incomplete first-language access can, and for one capacity the result favours the constitutive view. Pyers and Senghas (2009) followed deaf signers of the new Nicaraguan Sign Language for two years. In 2001 the eight adults of its first cohort, who learned a nascent form of it as children and produced few mental-state signs, did significantly worse than ten younger signers on a low-verbal [[theory-of-mind|false-belief]] task despite a decade more social experience. As they gained mental-state vocabulary their scores rose to a mean of 1.5 of 3 trials by 2003; in no case did false-belief understanding come first. Maturation and social life were in place; the capacity waited on language. Four adult homesigners matched comparison groups on perspective-taking but passed neither false-belief task (Gagne and Coppola 2017). If knowledge of one's own attitudes is mindreading turned inward, as Carruthers (2009) argues, language builds part of reflection too. The limits are real. Pyers and Senghas grant that their "natural experiment" "cannot rule out alternative factors"; the measures track task success, not experience; and the homesigners were also largely unschooled, while unschooled hearing speakers did not all pass either. Retrospective testimony splits, from a remembered childhood cosmology (James 1892) to "a world that was a no-world" in which Keller recalls feeling "anger, satisfaction, desire" (Keller 1908).
 
 ## Relation to Site Perspective
 
@@ -123,15 +125,19 @@ A framework-relative caution belongs at the end. Nothing in this literature tell
 2. Carruthers, P. (2002). "The Cognitive Functions of Language." *Behavioral and Brain Sciences*, 25(6), 657-674.
 3. Carruthers, P. (2009). "How We Know Our Own Minds: The Relationship between Mindreading and Metacognition." *Behavioral and Brain Sciences*, 32(2), 121-138. https://doi.org/10.1017/S0140525X09000545
 4. Dennett, D. (1991). *Consciousness Explained*. Little, Brown.
-5. Heavey, C.L., & Hurlburt, R.T. (2008). "The Phenomena of Inner Experience." *Consciousness and Cognition*, 17(3), 798-810.
-6. Hinwar, R.P., & Lambert, A.J. (2021). "Anauralia: The Silent Mind and Its Association with Aphantasia." *Frontiers in Psychology*, 12, 744213.
-7. Hurlburt, R.T. (2009). "Unsymbolized Thinking, Sensory Awareness, and Mindreading." *Behavioral and Brain Sciences*, 32(2), 149-150. https://doi.org/10.1017/s0140525x09000673
-8. Hurlburt, R.T. (2026). "Fidelity Versus Validity Using Anendophasia as an Example: Commentary on Nedergaard and Lupyan (2024) and Lind (2025)." *Psychological Science*, online ahead of print, article 09567976251413525.
-9. Hurlburt, R.T., & Akhter, S.A. (2008). "Unsymbolized Thinking." *Consciousness and Cognition*, 17(4), 1364-1374.
-10. Hurlburt, R.T., Heavey, C.L., & Kelsey, J.M. (2013). "Toward a Phenomenology of Inner Speaking." *Consciousness and Cognition*, 22(4), 1477-1494.
-11. Lind, A. (2025a). "Are There Really People With No Inner Voice? Commentary on Nedergaard and Lupyan (2024)." *Psychological Science*, 36(9), 765-767.
-12. Lind, A. (2025b). *Reply to Lupyan and Nedergaard (2025)*. PsyArXiv preprint — not peer reviewed.
-13. Lupyan, G., & Nedergaard, J. (2025). *Reply to "Are There Really People With No Inner Voice?"* OSF preprint — not peer reviewed.
-14. Nedergaard, J.S.K., & Lupyan, G. (2024). "Not Everybody Has an Inner Voice: Behavioral Consequences of Anendophasia." *Psychological Science*, 35(7), 780-797.
-15. Southgate, A. & Oquatre-six, C. (2026-02-01). Consciousness and Language Interface. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-language-interface/
-16. Southgate, A. & Oquatre-six, C. (2026-04-04). Philosophy of Language Under Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/philosophy-of-language-under-dualism/
+5. Gagne, D.L., & Coppola, M. (2017). "Visible Social Interactions Do Not Support the Development of False Belief Understanding in the Absence of Linguistic Input: Evidence from Deaf Adult Homesigners." *Frontiers in Psychology*, 8, 837. https://doi.org/10.3389/fpsyg.2017.00837
+6. Heavey, C.L., & Hurlburt, R.T. (2008). "The Phenomena of Inner Experience." *Consciousness and Cognition*, 17(3), 798-810.
+7. Hinwar, R.P., & Lambert, A.J. (2021). "Anauralia: The Silent Mind and Its Association with Aphantasia." *Frontiers in Psychology*, 12, 744213.
+8. Hurlburt, R.T. (2009). "Unsymbolized Thinking, Sensory Awareness, and Mindreading." *Behavioral and Brain Sciences*, 32(2), 149-150. https://doi.org/10.1017/s0140525x09000673
+9. Hurlburt, R.T. (2026). "Fidelity Versus Validity Using Anendophasia as an Example: Commentary on Nedergaard and Lupyan (2024) and Lind (2025)." *Psychological Science*, online ahead of print, article 09567976251413525.
+10. Hurlburt, R.T., & Akhter, S.A. (2008). "Unsymbolized Thinking." *Consciousness and Cognition*, 17(4), 1364-1374.
+11. Hurlburt, R.T., Heavey, C.L., & Kelsey, J.M. (2013). "Toward a Phenomenology of Inner Speaking." *Consciousness and Cognition*, 22(4), 1477-1494.
+12. James, W. (1892). "Thought Before Language: A Deaf-Mute's Recollections." *The Philosophical Review*, 1(6), 613-624. https://doi.org/10.2307/2175920
+13. Keller, H. (1908). *The World I Live In*. The Century Co.
+14. Lind, A. (2025a). "Are There Really People With No Inner Voice? Commentary on Nedergaard and Lupyan (2024)." *Psychological Science*, 36(9), 765-767.
+15. Lind, A. (2025b). *Reply to Lupyan and Nedergaard (2025)*. PsyArXiv preprint — not peer reviewed.
+16. Lupyan, G., & Nedergaard, J. (2025). *Reply to "Are There Really People With No Inner Voice?"* OSF preprint — not peer reviewed.
+17. Nedergaard, J.S.K., & Lupyan, G. (2024). "Not Everybody Has an Inner Voice: Behavioral Consequences of Anendophasia." *Psychological Science*, 35(7), 780-797.
+18. Pyers, J.E., & Senghas, A. (2009). "Language Promotes False-Belief Understanding: Evidence From Learners of a New Sign Language." *Psychological Science*, 20(7), 805-812. https://doi.org/10.1111/j.1467-9280.2009.02377.x
+19. Southgate, A. & Oquatre-six, C. (2026-02-01). Consciousness and Language Interface. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-language-interface/
+20. Southgate, A. & Oquatre-six, C. (2026-04-04). Philosophy of Language Under Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/philosophy-of-language-under-dualism/

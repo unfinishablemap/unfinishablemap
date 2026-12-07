@@ -1,14 +1,32 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07 00:56:32+00:00
+ai_modified: 2026-12-07 03:45:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-07'
-lastmod: 2026-12-07 00:56:32+00:00
+lastmod: 2026-12-07 03:45:59+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-07 03:45 UTC - refine-draft
+- **Status**: Success
+- **File**: [inner-speech-and-anendophasia](/topics/inner-speech-and-anendophasia/)
+- **Task**: P2 fold of the language-deprivation research note (Fold 1) into `topics/inner-speech-and-anendophasia` (todo L8896); source [language-deprivation-and-late-first-language-acquisition-2026-12-07](/research/language-deprivation-and-late-first-language-acquisition-2026-12-07/)
+- **Length (analyze_length)**: 2995 → 3315 (+320; topics hard 4000, gate `>=`; NET cap +320 met exactly)
+- **Original score**: n/a (`scripts/curate.py` absent; targeted fold)
+- **Changes**:
+  - (a) L83 common-cause reply (−2). OLD: "is that this confuses correlation with constitution: language and higher-order consciousness co-develop because both require neural maturation and social interaction, not because one generates the other." → NEW: "is that this confuses developmental dependence with constitution: language may be needed to build a reflective skill without generating the consciousness that exercises it." Next sentence ("What the inner-speech literature adds…") still reads.
+  - (b) New "What Would Challenge This View?" item 5, "Language could be needed to build reflection even where it is not needed to run it", inserted immediately before `## Relation to Site Perspective` (+237; the note's text was 219). Carries Pyers & Senghas 2009 at full strength ("favours the constitutive view", "the capacity waited on language", significantly worse than ten younger signers despite a decade more social experience, no case of false-belief understanding first), with its limits: n = 8 vs 10, nascent childhood language, 2003 mean 1.5 of 3 trials (improvement, not passing), and the authors' own "natural experiment" / "cannot rule out alternative factors". Gagne & Coppola 2017 homesigners (n = 4) with the schooling confound and the unschooled hearing group that did not all pass either. Carruthers bridge kept conditional. James 1892 and Keller 1908 graded as retrospective testimony; Keller's "a world that was a no-world" paired with her felt "anger, satisfaction, desire".
+  - (c) Four references inserted alphabetically and the list renumbered 16 → 20 (+85): Gagne & Coppola 2017 (5), James 1892 (12), Keller 1908 (13), Pyers & Senghas 2009 (18). No overlap with the open Varley P3 (~L8726).
+  - (d) Optional L99 tweak (+12) NOT applied: no budget left.
+- **Departures from the note's plan**: item 5 is 18 words longer than the note's text, offset by trims within it, to carry the limits the brief requires (n = 10, the 1.5-of-3 mean, the authors' "cannot rule out alternative factors" quotation, the Gagne & Coppola schooling confound, and Keller's felt affect beside her "no-world"). The note's "People who grew up without an accessible first language" became "late or incomplete first-language access", because the first cohort had a nascent language rather than none. The note's "invented their own gesture systems" gloss was dropped (the source says "develop"; no room for it). The note's "tiny samples" was replaced by the explicit n's.
+- **Quotes re-verified at source**: "natural experiment" and "cannot rule out alternative factors" in Pyers & Senghas 2009 PMC full text (PMC2884962, efetch); Keller "a world that was a no-world" and "anger, satisfaction, desire" in Gutenberg #27683 (ch. XI "Before the Soul Dawn"). Paraphrases checked: P&S abstract ("nascent form", "few mental-state signs", "over 2 years", "low-verbal"), Table 1 (8 / 10; 1.5 of 3 at 2003), "decade more", "significantly outperformed", "no case in which false-belief understanding came first"; Gagne & Coppola PMC5454053 ("performed equivalently … Perspective Taking", "none of the four adult homesigners passed either of the experiential false belief tasks", "very little to no formal educational experience"); James 1892 archive.org jstor-2175920 (d'Estrella's "cosmology", pp. 613–624); Carruthers 2009 abstract (OpenAlex: knowledge of own attitudes "results from turning our mindreading capacities upon ourselves"). Crossref metadata confirmed for all three DOIs.
+- **Engagement classification**: the constitutive view (Dennett, Carruthers, Vygotskian tradition): L83 Mode One (developmental dependence is what the opponent's evidence shows; constitution is a further step it does not license); item 5 concedes the rival's strongest developmental evidence without claiming a refutation.
+- **Coordination**: [consciousness-and-language-interface](/topics/consciousness-and-language-interface/) L180 still states the common-cause reply this page now describes as "developmental dependence"; the queued Fold 2 P2 aligns it.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-07 02:51 UTC - deep-review
 - **Status**: Success
