@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T00:00:08+00:00
+ai_modified: 2026-12-08T00:24:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 00:24 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: Indexical-identity and No-Many-Worlds wing (driver brief), 11 pages read in full: `topics/personal-identity`, `concepts/haecceity`, `concepts/indexical-knowledge-and-identity`, `topics/indexical-identity-quantum-measurement`, `concepts/many-worlds`, `arguments/many-worlds-argument`, `topics/probability-problem-in-many-worlds`, `concepts/diverging-worlds-everettianism`, `topics/mad-dog-everettianism`, `topics/quantum-immortality-and-the-quantum-suicide-survival-argument`, `topics/qm-interpretations-beyond-many-worlds`
+- **Output**: [[reviews/optimistic-2026-12-08-indexical-identity-and-no-mwi-wing]]
+- **Key finding**: No page rejects MWI on parsimony; extravagance is fenced as a registered cost throughout. The post-branching self-locating reply is understated: PP L116/L122 and QM L158 credit P. J. Lewis (2007) with calling post-branching ignorance spurious, but at source he calls it "genuine, unproblematic uncertainty" and objects only that it is "in the wrong place". IK L136/L148 and MW L65 attack the pre-measurement version, which Sebens and Carroll disown ("nothing to be uncertain of before measurement"). MW L73's claim that Deutsch-Wallace "*requires*" cross-branch identity is contradicted by Wallace ("causal, structural, dynamical relations") and Greaves 2004 ("without recourse to … primitive identity over time"), which verifies the open P3 lead at todo L7272.
+- **Priority List**: 4 items, every OLD count 1; no edit takes a page past its gate (PP +17 → 3,998; IK +86 → 3,288; MW −3 → 3,496; `concepts/quantum-interpretations` 0; QM and PI are already over their gates and get 0-delta edits only).
+- **Side findings**: the 2026-07-26 review's IQ↔QI reciprocal link was discharged only into `related_articles:`, which no Hugo layout renders (0 links in the built page); PI L85 still quotes retired tenet wording ("unanswerable indexical questions…"), flagged by tenet-checks on 09-06, 09-30 and 11-15 and never tasked; MA L56/L166/L172/L204 "decisive" vs P-I5 "framework boundary, not an in-framework refutation" (tenets.md L117 source; human/check-tenets call); QM L65 uses parsimony against Bohmian mechanics.
+- **Sources verified**: Sebens & Carroll arXiv:1405.7577v3; Vaidman SEP (rev. 2026-06-17); P. J. Lewis 2007 preprint (PhilSci 2636 via Wayback); Wallace arXiv:0906.2718v1; Greaves arXiv:quant-ph/0312136v2
+- **Uncovered subjects**: 4 (wrong-place bridge / Tappenden 2011; Greaves & Myrvold 2010; Quantum Sleeping Beauty; Schwarz on belief update across fission)
+- **Scope**: reports only; no content file or todo.md edited; not committed
 
 ## 2026-12-08 00:00 UTC - research-topic
 - **Status**: Success
