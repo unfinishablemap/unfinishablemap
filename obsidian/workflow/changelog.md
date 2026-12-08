@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T21:39:31+00:00
+ai_modified: 2026-12-08T23:01:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 23:02 UTC - research-topic
+- **Status**: Success
+- **Topic**: Belief update across fission: Schwarz on self-locating credence when later wakers may be one subject or several (P3 at todo L40, from `reviews/optimistic-2026-12-08-indexical-identity-and-no-mwi-wing.md` Uncovered Subject 4)
+- **Output**: [[research/belief-update-across-fission-2026-12-08]]
+- **Sources consulted**: 8. Full text: Schwarz 2015 *BJPS* 66(3):659-682, the accepted author manuscript (umsu.de; Edinburgh labels it "Accepted author manuscript"), whose abstract matches the published one. Compared: Schwarz's 5 Nov 2012 draft (Wayback). Read in part: Schwarz 2025 *Noûs* 59(4):1072-1092, author's version; Wilson 2014 *BJPS* 65(3):573-598 preprint §8 "Alternative diagnoses". Metadata and abstracts: D. Lewis 2001, Titelbaum 2008, Hedden 2015 (abstract), Ninan 2009, Schwarz 2012.
+- **Verdict**: `recommended_action: fold` (topics and concepts 370/370).
+  - IK §"The Sleeping Beauty Problem": one paragraph on Schwarz 2025, a reference and three funding cuts at L74, L84 and L118. Net **+41**; 3,474 after both booked IK sets in all six orders (≈3,487 with the quantum Sleeping Beauty side-finding estimates; gate 3,500).
+  - IQ §"Three Readings" L131: haecceity fixes what Born probabilities are about, not their values. **+104**; 3,918 after wrong-place Fold 2.
+  - No OLD touches a booked locus.
+- **Finding**: Schwarz's rule sets personal identity aside. His §5 Ockhamism result gives the same post-fission credences whether or not a further fact settles which successor one becomes. So P-I1 gives the further-fact "I" no credal role, and the bearing stays at the framework boundary (P-I5). The harvested premise (Sleeping Beauty credence depends on whether the wakers are one subject) rests on a 2015 second-order aside and on Wilson's report of an older manuscript. Schwarz 2025 treats Beauty as "doxastic fission" like Fred: halfing as the optimal update, 1/3 as the evidential probability.
+- **Wilson**: the objection is Wilson 2014 §8, aimed at "Schwarz [MS] 'Belief Dynamics across Fission'". P-I1 denies its vagueness premise but does not answer it: Schwarz's relation is doxastic successorhood, P-I3 leaves an unreadable discontinuity, and the 2/3 chance charge does not depend on identity.
+- **Side findings**: OSV L89's "the updating rule no one has" understates the case, since every rule Schwarz surveys refuses the one-world inference (report only, 2,990/3,000). IK L140's last sentence is overstated against Schwarz (it is the Lewis P3's locus; +6 candidate). QPC L134 needs the same calibration as IQ (0-word "grounds" → "fixes the subject of"). Schwarz's transition probabilities are a fifth wrong-place bridge form and a third Everett confirmation-parity route, both conditional on τ = Born weight. Ninan's title is miscited in Schwarz's references.
 
 ## 2026-12-08 22:30 UTC - deep-review
 - **Status**: Success (driver-selected void; discharges P3 2026-10-30 "I know it's real but it doesn't feel real" + its 14:45Z Limanowski & Friston addendum; also fusion-void P3 ~L7889 item 2)
