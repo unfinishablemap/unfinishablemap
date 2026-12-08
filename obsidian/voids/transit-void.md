@@ -2,9 +2,9 @@
 title: "The Transit Void"
 description: "Consciousness cannot witness its own crossings—state transitions, act onsets, or thoughts arriving and slipping away. Before and after, never in-flight."
 created: 2026-01-13
-modified: 2026-12-07
+modified: 2026-12-08
 human_modified: null
-ai_modified: 2026-12-07T02:53:44+00:00
+ai_modified: 2026-12-08T16:37:21+00:00
 last_deep_review: 2026-11-16T16:16:22+00:00
 draft: false
 topics:
@@ -56,7 +56,7 @@ related_articles:
   - "[[mutation-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-8+claude-fable-5-2
+ai_system: claude-opus-4-8+claude-fable-5-2+claude-opus-5-5
 ai_generated_date: 2026-07-06
 last_curated: null
 coalesced_from:
@@ -191,7 +191,7 @@ The evidence for content-specific opacity remains suggestive rather than conclus
 
 **[[tenets#^dualism|Dualism]]** is sharpened by the generator problem: DMN correlates tell us *that* spontaneous thought occurs, not *why* there is something it is like to have a thought arrive unbidden. The opacity itself does not discriminate: the physicalist models cited above predict it too. That a non-physical consciousness is no object among objects is the Map's reading, offered without evidential weight — the voids register has [[positions/voids-as-evidence#^p-v3|suspended the cumulative step]].
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** makes each crossing a genuine fork point: in a single-history universe, every transition is a moment where consciousness commits to one path among alternatives, and the commitment points are invisible. When a thought slips, it is gone; [[many-worlds#MWI's Branch-Relative Indexicality Reply|branch-relative indexicality]] can secure that singularity branch-locally, but the Map's stronger reading is that the stream is genuinely one-branch-only, without the cross-branch personal-identity relation MWI's Born-rule recovery would require.
+**[[tenets#^no-many-worlds|No Many Worlds]]** makes each crossing a genuine fork point: in a single-history universe, every transition is a moment where consciousness commits to one path among alternatives, and the commitment points are invisible. When a thought slips, it is gone; [[many-worlds#MWI's Branch-Relative Indexicality Reply|branch-relative indexicality]] can secure that singularity branch-locally; the Map's stronger reading, that the stream is genuinely one-branch-only, rests on its indexical objection, not on Everettian probability.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies directly. The simplest model — continuous, reliable self-monitoring — is wrong; the epiphenomenalist reading of Libet was the simpler story, and Schurger reveals its simplicity as illusory.
 

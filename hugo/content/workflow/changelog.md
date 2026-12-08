@@ -1,14 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08 16:28:24+00:00
+ai_modified: 2026-12-08 16:37:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-08'
-lastmod: 2026-12-08 16:28:24+00:00
+lastmod: 2026-12-08 16:37:21+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-08 16:37 UTC - refine-draft
+- **Status**: Success (driver inline; single-sentence item)
+- **Task**: P2 `voids/transit-void` L194 (tenet check 2026-12-08 Priority List item 1, W1)
+- **Change**: L194 OLD "…can secure that singularity branch-locally, but the Map's stronger reading is that the stream is genuinely one-branch-only, without the cross-branch personal-identity relation MWI's Born-rule recovery would require." → NEW "…can secure that singularity branch-locally; the Map's stronger reading, that the stream is genuinely one-branch-only, rests on its indexical objection, not on Everettian probability." Tenet 4 now rests on the indexical ground (`tenets.md` L121), not on the probability premise `research/everettian-wrong-place-bridge-2026-12-08` L188 withdraws.
+- **Length**: analyze_length 3491 → 3488 (voids hard 3,000; page was already over and is now 3 lower)
+- **ai_system**: appended claude-opus-5-5 (absent before)
 
 ## 2026-12-08 16:28 UTC - check-tenets
 - **Status**: Warnings
