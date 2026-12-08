@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-07T23:29:32+00:00
+ai_modified: 2026-12-08T00:00:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 00:00 UTC - research-topic
+- **Status**: Success
+- **Topic**: Survival of death under content-confinement: what a surviving subject could experience (P3 harvested from `reviews/optimistic-2026-12-04-survival-and-filter-wing` Uncovered Subject 1)
+- **Output**: [[research/survival-under-content-confinement-2026-12-07]]
+- **Recommended action**: fold (topics 370/370, concepts 370/370). Edit 1: `topics/death-and-consciousness` L157 (Price gloss and closing sentence; +10), funded by Edit 2 at L155 (−10), net 0 (3,769 → 3,769). Edit 3: `concepts/selection-only-channel` L96 scope statement, +91 (3,234 → 3,325). Both edits are decision-neutral; SOMI L83/L93 and firewall follow-ups are priced but wait for the operator.
+- **Key finding**: SOMI L83 ("what content mind can have at all") and L93 leave a subject without a brain nothing to register, so DC L157's Price image-world is inconsistent with the bound as worded. Price (1953, read in full) builds the world from memories ("the ‘stuff’ ... from one’s memories", p. 17), shares it by telepathy (p. 16), and defends memories existing "in the absence of a physical brain" (p. 18). The derivation's premise (SOC L96, "no inputs not realised in the candidate set") constrains inputs only, so a memory-only image-world fits it if mind retains content. TL L174 and FT L75 now place memory traces in the brain. Three scope readings (R1/R2/R2′/R3); no page chooses. Re-embodiment is the only option content-compatible on every reading. Tenet 2 is conditional on influence and does not reach an unpaired subject.
+- **Decisions for operator**: scope of content-confinement (R1 vs R2/R2′; ties to the silent-engrams storage position); what DC's survival "openness" claims; whether firewall Constraint 3 reaches unpaired minds; interaction with the P1 Tenet 2 minimality NEEDS-HUMAN (~L8404).
+- **Side findings**: PF L51 still carries the withdrawn signed-rate inference (SOMI L77), no task; DC L135 nirodha "pure knowing" contradicts five siblings (flagged 2026-02-17, never fixed); DC L61/L109/L185 filter-and-release framing unqualified; DC L89 van Inwagen "duplicate" lacks a dualist re-pairing scope; the strict-reading qualifier is narrower than channel-class-taxonomy L116; the Williams note's Price lead is discharged; "real mental images" (07-30 review) is not Price's phrase.
+- **Sources consulted**: 9 (Price 1953 archive.org OCR, Price 1968 Cambridge PDF, Reichenbach 1979 and Yates 1987 abstracts, Crossref ×5, archive.org full-text snippets for Penelhum 1970 and Hick 1960)
 
 ## 2026-12-07 23:29 UTC - research-topic
 - **Status**: Success
