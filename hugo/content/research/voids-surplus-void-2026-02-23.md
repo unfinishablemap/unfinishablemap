@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-06-01 02:38:05+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-08 11:51:06+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 concepts:
 - '[[qualia]]'
@@ -15,7 +15,7 @@ date: &id001 2026-02-23
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-06-01 02:38:05+00:00
+lastmod: 2026-12-08 11:51:06+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -61,11 +61,11 @@ Conscious experience appears wildly over-specified relative to any functional ro
 - **Key points**:
   - Wallace, codiscoverer of natural selection, argued that human intellectual capacity far exceeds what evolution could produce
   - Coined the concept of "a surplusage of power; of an instrument beyond the needs of its possessor"
-  - Observed that "Natural Selection could only have endowed the savage with a brain a little superior to that of an ape, whereas he actually possesses one but very little inferior to that of the average members of our learned societies"
+  - Observed that "Natural selection could only have endowed the savage with a brain a little superior to that of an ape, whereas he actually possesses one but very little inferior to that of the average members of our learned societies" — CORRECTED 2026-12-08: this wording is from Wallace's unsigned 1869 *Quarterly Review* essay "Sir Charles Lyell on Geological Climates and the Origin of Species" (vol. 126, p. 392); the 1870 essay (p. 356) reads "Natural Selection could only have endowed savage man with a brain a little superior to that of an ape, whereas he actually possesses one very little inferior to that of a philosopher" (verified in the archive.org scans of both)
   - Could not conceive of natural selection producing mathematical reasoning, artistic genius, ethical systems, or concepts like infinity and eternity
-  - Proposed a non-physical "second self" as explanation — essentially a proto-dualist position
+  - CORRECTED 2026-12-08: the phrase "second self" occurs in neither the 1869 nor the 1870 text. Wallace's stated inference (1870, p. 359) is "that a superior intelligence has guided the development of man in a definite direction, and for a special purpose" — guided evolution. The same essay argues that molecular complexity cannot of itself "originate consciousness" (p. 365) but resolves matter into will-force (p. 368), so "proto-dualist" is a Map reading, not his position
 - **Tenet alignment**: Strong alignment with dualism and Occam's Razor Has Limits — Wallace concluded that the simplest evolutionary explanation was insufficient
-- **Quote**: "Natural Selection could only have endowed the savage with a brain a little superior to that of an ape, whereas he actually possesses one but very little inferior to that of the average members of our learned societies."
+- **Quote** (Wallace 1869, *Quarterly Review* 126: 392, not the 1870 essay): "Natural selection could only have endowed the savage with a brain a little superior to that of an ape, whereas he actually possesses one but very little inferior to that of the average members of our learned societies."
 
 ### David Chalmers — The Conscious Mind (1996) and Zombie Arguments
 - **URL**: https://plato.stanford.edu/entries/zombies/

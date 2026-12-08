@@ -5,6 +5,18 @@ ai_modified: 2026-12-08T10:41:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-08 11:52 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/the-surplus-void]] (secondary: [[research/voids-surplus-void-2026-02-23]])
+- **Selection**: driver-chosen (oldest voids `last_deep_review`, 2026-06-25); also discharges P3 refine-draft "`voids/the-surplus-void` misquotes and misdates Wallace…" (todo ~L4781, from [[optimistic-2026-11-13-existential-givenness-wing]] item 3), items (A)–(F) all done
+- **Word count**: 2096 → 2240 (+144); prose 1893 → 2006, apparatus 163 → 194, embed 40
+- **Critical issues addressed**: 8 — (A) Wallace "learned societies" quote recited to 1869 *Quarterly Review* 126: 392 (was "Wallace 1870"; the 06-25 review's edition-trap ruling was itself wrong: the 1870 first edition reads "a philosopher", p. 356); (B) "second self"/"proto-dualist" replaced with Wallace's own inference (1870, p. 359, guided evolution), surplus reading marked as the Map's; capacity-gap vs phenomenal-gap conflation (L62, L66, L120); (C) stranded "deep embarrassment" pointer repaired; Occam "in tension" contradiction fixed plus tenet-symmetry sentence; L124 sibling overclaim ("substantially higher", "jointly demonstrate") aligned to live topic/apex ("partial retention", provisional); (D) McGinn cited, Nagel removed; (E) description aligned with "conditional, not evidential"
+- **Medium issues addressed**: 6 — other-minds pipe repointed to [[problem-of-other-minds]]; computer-theorem, existential-dread, adaptationist-story hedges; "150 years of evolutionary psychology" anachronism; phenomenal-quality-void gloss
+- **Enhancements made**: 3 — (F) [[plenitude-void]] reciprocal (inline + Further Reading + related_articles); [[mysterianism]] body link; Levine stance stated
+- **Engagements**: materialism — Mode Three (now points at live text); adaptationist/spandrel — Mode Two
+- **Citation ledger**: 7 cites web-verified (Wallace 1869 added, Wallace 1870 metadata completed with pages, Chalmers, Gould & Lewontin, Levine, McGinn real-correct; Nagel removed); 10 quotations grep-verified at archive.org page-image djvu / Wallace Page / author PDFs
+- **Output**: [[reviews/deep-review-2026-12-08-the-surplus-void]]
+
 ## 2026-12-08 10:41 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/personal-identity]] (secondary: [[topics/split-brain-consciousness]], [[concepts/combination-problem]])
