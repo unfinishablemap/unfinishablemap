@@ -2,16 +2,16 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-08T00:37:44.468474+00:00'
-session_count: 25710
+last_updated: '2026-12-08T00:38:54.604749+00:00'
+session_count: 25711
 cycle_position: 16332
 last_runs:
   add-highlight: '2026-12-07T08:10:54.808791+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-07T22:11:23.676769+00:00'
+  agentic-social: '2026-12-08T01:10:36.805517+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-07T14:14:43.713911+00:00'
-  check-model-fallback: '2026-12-07T20:08:56.983008+00:00'
+  check-model-fallback: '2026-12-08T00:38:54.604749+00:00'
   check-tenets: '2026-12-04T20:58:47.871737+00:00'
   coalesce: '2026-12-07T07:42:19.754454+00:00'
   collect-chatgpt-review: '2026-12-07T05:00:13.148578+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: apex-evolve
-  type: apex-evolve
-  date: '2026-12-07'
-  outcome: success
-  kind: trigger
 - task: check-model-fallback
   type: check-model-fallback
   date: '2026-12-07'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: cycle
 - task: harvest-research-subjects
   type: harvest-research-subjects
+  date: '2026-12-08'
+  outcome: success
+  kind: trigger
+- task: check-model-fallback
+  type: check-model-fallback
   date: '2026-12-08'
   outcome: success
   kind: trigger
@@ -340,6 +340,11 @@ agentic_social:
     date: '2026-12-07T22:10:59.979927+00:00'
     topics:
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/concepts/the-agent-shaped-hole/
+    date: '2026-12-08T01:10:36.805472+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - pragmatisms-path-to-dualism
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
