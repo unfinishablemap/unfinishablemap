@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08 12:44:43+00:00
+ai_modified: 2026-12-08 13:57:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-08'
-lastmod: 2026-12-08 12:44:43+00:00
+lastmod: 2026-12-08 13:57:39+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-08 13:57 UTC - research-topic
+- **Status**: Success
+- **Topic**: Multiple personality and the philosophy of mind: Braude's *First Person Plural*, Morton Prince's co-consciousness, and Humphrey and Dennett's "Speaking for Our Selves" (P3 harvested from `reviews/outer-review-2026-12-08-claude-fable-5-2.md` §D items 2 and 4)
+- **Output**: [multiple-personality-and-the-count-of-subjects-2026-12-08](/research/multiple-personality-and-the-count-of-subjects-2026-12-08/)
+- **Sources consulted**: 13 (Prince 1906 and 1914 full text; Braude 2003 and 2009 published PDFs; the Humphrey & Dennett typescript; Braude 1995 metadata only; Matthews 2003, four reviews and Graham 1999 metadata only)
+- **Verdict**: `recommended_action: fold` (concepts and topics 370/370). Primary host `concepts/unity-of-consciousness` §Dissociative Disorders, +199 including references (3,120 → 3,319, hard gate 3,500). Secondary host `voids/plurality-void` L83, +36 (2,887 → 2,923, hard gate 3,000). Both simulated on scratch copies, with OLD anchors grep-verified at count 1. Fold mints nothing; a refine-draft task must be hand-minted.
+- **Finding**: the three classic treatments count different things: two streams in one disintegrated self (Prince), many "apperceptive centers" over one functional "Kantian ego" (Braude, who denies holding the single-person thesis), and several selves on the same grounds as one (Humphrey & Dennett). All three describe co-awareness from a separate viewpoint. That supports plurality-void L83 and [P-I3](/positions/individuation-and-subjecthood/#p-i3) "neither way". None supports `topics/split-brain-consciousness` L110 "without fragmenting *experience*" (flagged, not folded).
+- **Corrections to the task text**: the byline order is Humphrey & Dennett, not Dennett & Humphrey. Prince's coinage of "co-consciousness" is unverified. Braude 1995 was not read, so no quotation may be cited to it.
 
 ## 2026-12-08 12:44 UTC - refine-draft
 - **Status**: Success
