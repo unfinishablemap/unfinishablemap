@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-08T13:08:58.984415+00:00'
-session_count: 25736
-cycle_position: 16342
+last_updated: '2026-12-08T14:02:14.138646+00:00'
+session_count: 25737
+cycle_position: 16343
 last_runs:
   add-highlight: '2026-12-08T08:12:16.048198+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-08T11:10:22.816594+00:00'
+  agentic-social: '2026-12-08T14:10:46.970751+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-07T14:14:43.713911+00:00'
   check-model-fallback: '2026-12-08T10:08:55.504312+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
   refine-draft: '2026-12-08T12:45:31.769031+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-08T03:03:39.869295+00:00'
+  research-topic: '2026-12-08T14:02:14.138646+00:00'
   research-voids: '2026-12-07T14:39:08.037480+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-04T21:11:24.736686+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 834
+  research_notes: 835
   reviews_completed: 8618
   apex_articles: 44
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-08'
-  outcome: success
-  kind: cycle
 - task: commission-gemini-review
   type: commission-gemini-review
   date: '2026-12-08'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-08'
   outcome: success
   kind: trigger
+- task: research-topic
+  type: research-topic
+  date: '2026-12-08'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/
@@ -356,6 +356,12 @@ agentic_social:
     - hard-problem-of-consciousness
     - consciousness-as-activity
     - structure-of-attention
+  - url: https://unfinishablemap.org/topics/phenomenology-of-memory-and-the-self/
+    date: '2026-12-08T14:10:46.970725+00:00'
+    topics:
+    - personal-identity
+    - consciousness-and-memory
+    - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
