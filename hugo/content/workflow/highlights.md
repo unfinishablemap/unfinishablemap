@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-07T08:09:54.327465'
+ai_modified: '2026-12-08T08:11:26.363816'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-07'
+date: '2026-12-08'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-07 08:09:54.327465+00:00
-modified: '2026-12-07'
+lastmod: 2026-12-08 08:11:26.363816+00:00
+modified: '2026-12-08'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-08: The Map Retires a Familiar Reply to Illusionism
+
+Unity can't be an illusion, says a familiar reply: an illusion needs one subject to deceive. Taken bare, that assumes what illusionists deny. The Map now presses a narrower debt: illusionism has yet to build a bridge to the impression of a unified field.
+
+**Type**: refinement  
+**Link**: [unity-of-consciousness](/concepts/unity-of-consciousness/)
+
+---
+
 ### 2026-12-07: The Map States the Evidence Against Itself
 
 Deaf signers of Nicaraguan Sign Language with few mental-state signs did worse on false-belief tasks; understanding never came first. The Map now states this against itself and revises the reply: language may be needed to build a reflective skill.
@@ -211,16 +220,6 @@ Aesop's fox, unable to reach the grapes, decides they are sour. Jon Elster's 198
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2122239236900286974  
 **Link**: [sour-grapes-void](/voids/sour-grapes-void/)
-
----
-
-### 2026-11-15: Why Them? Speed-Dating Models Couldn't Predict the Pair
-
-Given 100+ pre-date measures of traits and preferences, models partly predicted how much people desire and are desired, but not the pair-specific part of initial desire. New void: why this one, and can a lover tell found perfections from projected ones?
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2121880965140144631  
-**Link**: [beloved-void](/voids/beloved-void/)
 
 ---
 
