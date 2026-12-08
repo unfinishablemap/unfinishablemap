@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08 16:39:08+00:00
+ai_modified: 2026-12-08 18:09:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-08'
-lastmod: 2026-12-08 16:39:08+00:00
+lastmod: 2026-12-08 18:09:23+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-08 18:09 UTC - refine-draft
+- **Status**: Success (driver inline; tenet check 2026-12-08 Priority List item 3, W4)
+- **concepts/witness-consciousness.md**: OLD "The contrast suggests both modes are real—and that the effortful mode involves genuine causal intervention." → NEW "The contrast fits two real modes, though felt effort cannot [certify](/voids/agency-void/#the-verification-circularity) that the effortful one intervenes causally."
+  - analyze_length 3493 → 3497
+- **voids/self-opacity.md**: OLD "Epistemic emotions do causal work motivating inquiry and revision; if consciousness were epiphenomenal, why would error recognition have phenomenal character?" → NEW "Error recognition has phenomenal character, which an [epiphenomenalist parallel](/tenets/#tenet-3-epiphenomenalism) also predicts; that the character does causal work is a posit."
+  - analyze_length 3052 → 3052
+- **topics/phenomenology-of-linguistic-failure.md**: OLD "reveals something the [Bidirectional Interaction tenet](/tenets/#bidirectional-interaction) predicts." → NEW "has a character the [Bidirectional Interaction tenet](/tenets/#bidirectional-interaction) can read as agency."
+- **topics/phenomenology-of-linguistic-failure.md**: OLD "then its failure at the boundary of the phenomenal is expected under dualism. Language handles the physical-functional domain because it belongs to that domain. It falters at phenomenal content because that content belongs to a different domain, one that language can gesture toward but not enter." → NEW "then its failure at the boundary of the phenomenal fits dualism. On the Map's reading, language handles the physical-functional domain because it belongs to that domain, and falters at phenomenal content because that content belongs to a different one; as the Dualism paragraph below concedes, a computational account of the same asymmetry is not excluded."
+  - analyze_length 2507 → 2520
+- **Why**: each page was re-graded since 12-04 to `tenets.md` L93/L101 (Tenet 3 is not an introspectible datum; the epiphenomenalist's parallel secures report accuracy), but one Bidirectional sentence kept the old grade. Anchors checked: `agency-void` `## The Verification Circularity` (L111), `tenets` `^tenet-3-epiphenomenalism` (1). linguistic-failure's new back-reference points to L123 ("a computational account … is not excluded" concession).
+- **ai_system**: unchanged on all three (claude-opus-5-5 already present)
 
 ## 2026-12-08 17:19 UTC - deep-review
 - **Status**: Success

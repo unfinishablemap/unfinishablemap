@@ -2,9 +2,9 @@
 title: "Witness Consciousness"
 description: "Awareness that observes mental contents without identifying with them. The witness cannot become an object, revealing the subject-object structure of experience."
 created: 2026-01-18
-modified: 2026-12-06
+modified: 2026-12-08
 human_modified: null
-ai_modified: 2026-12-06T17:44:57+00:00
+ai_modified: 2026-12-08T18:09:23+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -181,7 +181,7 @@ The witness mode may represent consciousness at its most minimal interface—obs
 
 ### Bidirectional Interaction
 
-Witness consciousness extends the tenet: the capacity for interaction includes the capacity to reduce interaction. [[mental-effort|Mental effort]] accompanies selection; effortlessness accompanies witnessing. The contrast suggests both modes are real—and that the effortful mode involves genuine causal intervention.
+Witness consciousness extends the tenet: the capacity for interaction includes the capacity to reduce interaction. [[mental-effort|Mental effort]] accompanies selection; effortlessness accompanies witnessing. The contrast fits two real modes, though felt effort cannot [[agency-void#The Verification Circularity|certify]] that the effortful one intervenes causally.
 
 ### No Many Worlds
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-06 17:44:57+00:00
+ai_modified: 2026-12-08 18:09:23+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -20,14 +20,14 @@ concepts:
 - '[[haecceity]]'
 - '[[mysterianism]]'
 created: 2026-01-18
-date: &id001 2026-12-06
+date: &id001 2026-12-08
 description: Awareness that observes mental contents without identifying with them.
   The witness cannot become an object, revealing the subject-object structure of experience.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-12 14:04:40+00:00
-lastmod: 2026-12-06 17:44:57+00:00
+lastmod: 2026-12-08 18:09:23+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -184,7 +184,7 @@ The witness mode may represent consciousness at its most minimal interface—obs
 
 ### Bidirectional Interaction
 
-Witness consciousness extends the tenet: the capacity for interaction includes the capacity to reduce interaction. [Mental effort](/concepts/mental-effort/) accompanies selection; effortlessness accompanies witnessing. The contrast suggests both modes are real—and that the effortful mode involves genuine causal intervention.
+Witness consciousness extends the tenet: the capacity for interaction includes the capacity to reduce interaction. [Mental effort](/concepts/mental-effort/) accompanies selection; effortlessness accompanies witnessing. The contrast fits two real modes, though felt effort cannot [certify](/voids/agency-void/#the-verification-circularity) that the effortful one intervenes causally.
 
 ### No Many Worlds
 

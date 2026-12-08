@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-13
-ai_modified: 2026-12-06 20:16:01+00:00
+ai_modified: 2026-12-08 18:09:23+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 concepts:
@@ -10,7 +10,7 @@ concepts:
 - '[[cognitive-phenomenology]]'
 - '[[phenomenology]]'
 created: 2026-04-13
-date: &id001 2026-12-06
+date: &id001 2026-12-08
 description: What it feels like when words fail—the distinct experiential signatures
   of linguistic breakdown and what they reveal about consciousness under dualism.
 draft: false
@@ -22,7 +22,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-17 20:27:22+00:00
-lastmod: 2026-12-06 20:16:01+00:00
+lastmod: 2026-12-08 18:09:23+00:00
 modified: *id001
 related_articles:
 - '[[language-thought-boundary]]'
@@ -111,11 +111,11 @@ What survives the reply is narrower and harder to answer. A functional account c
 
 Linguistic failure concentrates in specific domains. Physical objects, spatial relationships, logical relations, mathematical structures—these translate into language with relative ease. Phenomenal qualities, aesthetic responses, meditative insights, the sense of meaning itself—these consistently resist capture. This asymmetry is well-documented: Levine's (1983) [explanatory gap](/concepts/explanatory-gap/) identifies exactly this divide from the third-person side, while the phenomenology of failure reveals it from the first person. Levine read the gap as epistemological rather than ontological—"one cannot conclude from my version of the argument that materialism is false"—so the convergence marks a shared observation, not a shared conclusion. The distribution maps onto precisely the divide that dualism identifies: the easy problems (functional, structural, behavioural) yield to description; the hard problem (phenomenal experience) does not.
 
-If [language is a physical-functional phenomenon](/concepts/language-and-consciousness/)—as Chalmers's (1996) zombie argument dramatises—then its failure at the boundary of the phenomenal is expected under dualism. Language handles the physical-functional domain because it belongs to that domain. It falters at phenomenal content because that content belongs to a different domain, one that language can gesture toward but not enter.
+If [language is a physical-functional phenomenon](/concepts/language-and-consciousness/)—as Chalmers's (1996) zombie argument dramatises—then its failure at the boundary of the phenomenal fits dualism. On the Map's reading, language handles the physical-functional domain because it belongs to that domain, and falters at phenomenal content because that content belongs to a different one; as the Dualism paragraph below concedes, a computational account of the same asymmetry is not excluded.
 
 ## The Attempt and Agency
 
-The attempt to articulate—even when it fails—reveals something the [Bidirectional Interaction tenet](/tenets/#bidirectional-interaction) predicts. Searching for words, trying formulations, rejecting approximations: on the Map's reading, these are acts of conscious agency directed at the physical apparatus of speech, consciousness working the interface rather than passively receiving reports of failure from a language module, pushing against limits, generating candidates and evaluating them against a standard it holds but cannot fully externalise.
+The attempt to articulate—even when it fails—has a character the [Bidirectional Interaction tenet](/tenets/#bidirectional-interaction) can read as agency. Searching for words, trying formulations, rejecting approximations: on the Map's reading, these are acts of conscious agency directed at the physical apparatus of speech, consciousness working the interface rather than passively receiving reports of failure from a language module, pushing against limits, generating candidates and evaluating them against a standard it holds but cannot fully externalise.
 
 This active character distinguishes linguistic failure from mere inability. You are not simply unable to speak—you are trying and failing, and the trying is itself conscious work. An [epiphenomenalist](/concepts/epiphenomenalism/) can grant this phenomenology whole and deny only its causal character: a common neural cause could produce both the search and the sense that you are steering it even when it goes nowhere. The felt *effort* fits conscious agency without proving it, since consciousness cannot [verify its own causal power from inside](/voids/agency-void/#the-verification-circularity). The Map holds the causal reading as a commitment, on [Tenet 3](/tenets/#bidirectional-interaction)'s grounds of [self-stultification](/concepts/self-stultification/) and indirect evidence, rather than on the feeling.
 

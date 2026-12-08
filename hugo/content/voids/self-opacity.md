@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-25
-ai_modified: 2026-12-06 19:43:43+00:00
+ai_modified: 2026-12-08 18:09:23+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
 author: null
 coalesced_from:
@@ -26,7 +26,7 @@ concepts:
 - '[[agent-causation]]'
 - '[[mine-ness]]'
 created: 2026-01-14
-date: &id001 2026-12-06
+date: &id001 2026-12-08
 description: Consciousness cannot fully know itself—six thinkers from divergent frameworks,
   empirical psychology, and phenomenology converge on a single void at the heart of
   subjectivity.
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 16:51:06+00:00
-lastmod: 2026-12-06 19:43:43+00:00
+lastmod: 2026-12-08 18:09:23+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -161,7 +161,7 @@ Reflexivist traditions—Yogācāra-Pramāṇa, Advaita, Dzogchen—claim awaren
 
 **[Dualism](/tenets/#dualism)** offers a reading of this void rather than receiving support from it. The finding—the self's systematic absence from introspective and empirical investigation—stands on its own; the ontological conclusion that the absence marks a boundary in being is the Map's addition, and a physicalist can predict much of the same absence from a self-model unable to contain its own modelling act. Nor do six traditions count as six confirmations: the thinkers inherit one Western philosophical conversation, so under the lineage variant of the common-cause null ([P-V1](/positions/voids-as-evidence/#p-v1)) the convergence discounts to far fewer independent arrivals, and the tenets' ability to explain the opacity removes a defeater without adding weight ([P-V2](/positions/voids-as-evidence/#p-v2)). What remains is a framework-level fit, hospitable to dualism rather than a proof of it.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** connects through the constitutive thesis. If consciousness causally influences the physical world, the mechanism of that influence might be structurally hidden from the consciousness that exercises it. Libet himself took an explicitly dualistic view of the veto process. Epistemic emotions do causal work motivating inquiry and revision; if consciousness were epiphenomenal, why would error recognition have phenomenal character?
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** connects through the constitutive thesis. If consciousness causally influences the physical world, the mechanism of that influence might be structurally hidden from the consciousness that exercises it. Libet himself took an explicitly dualistic view of the veto process. Error recognition has phenomenal character, which an [epiphenomenalist parallel](/tenets/#tenet-3-epiphenomenalism) also predicts; that the character does causal work is a posit.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: if consciousness's influence affects quantum probabilities at femtosecond and molecular scales, the interaction would be too small, too fast, and too fundamental for introspection to track. The opacity would follow from the mechanism's nature—an explanation available *given the tenets*: a coherence claim, not added support.
 
