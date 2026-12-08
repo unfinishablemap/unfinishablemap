@@ -2,9 +2,9 @@
 title: "Attention as Interface"
 description: "The hypothesis that consciousness acts on the brain through phenomenal attention: the phenomenal/computational distinction, evidence, and what would falsify it."
 created: 2026-01-14
-modified: 2026-11-25
+modified: 2026-12-08
 human_modified: null
-ai_modified: 2026-11-25T00:20:00+00:00
+ai_modified: 2026-12-08T21:39:31+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -112,7 +112,7 @@ The interface hypothesis rests on a further distinction: attention and conscious
 
 **Phenomenal attention without focused computational attention**: Ned Block's analysis of iconic memory showed subjects seeing all letters while reporting only 3-4—[[phenomenal-overflow|consciousness overflowing]] the computational bottleneck. A 2025 *eLife* study (Nartker et al.) strengthened the case: inattentionally blind participants retain visual sensitivity to stimuli they deny noticing.
 
-**Willed versus instructed computational attention**: Willed attention—internally initiated, accompanied by strong phenomenal effort—shows greater frontal theta, stronger reciprocal frontoparietal interaction, and additional frontal recruitment relative to instructed attention (Rajan et al. 2019). Both are computational attention; only willed attention involves full phenomenal engagement. A spectral finding points the same way inside one paradigm: in Wyart and Tallon-Baudry's (2008) MEG study of faint near-threshold gratings, visual awareness modulated mid-frequency gamma (54–64 Hz) over contralateral visual cortex at 240–500 ms post-stimulus, while spatial attention independently modulated high-frequency gamma (76–90 Hz) whether or not the stimulus was consciously seen. Those bands belong to that experiment rather than to consciousness and attention as such; no comparable spectral separation has been established beyond the near-threshold visual case.
+**Willed versus instructed computational attention**: Willed attention—internally initiated—shows greater frontal theta, stronger reciprocal frontoparietal interaction, and additional frontal recruitment relative to instructed attention (Rajan et al. 2019). Both are computational attention; the interface hypothesis reads the willed markers as phenomenal engagement. A spectral finding points the same way inside one paradigm: in Wyart and Tallon-Baudry's (2008) MEG study of faint near-threshold gratings, visual awareness modulated mid-frequency gamma (54–64 Hz) over contralateral visual cortex at 240–500 ms post-stimulus, while spatial attention independently modulated high-frequency gamma (76–90 Hz) whether or not the stimulus was consciously seen. Those bands belong to that experiment rather than to consciousness and attention as such; no comparable spectral separation has been established beyond the near-threshold visual case.
 
 If attention and consciousness are dissociable, consciousness cannot be reduced to attentional mechanisms. The interface hypothesis proposes that attention mediates between consciousness and brain, without being either one.
 
@@ -150,9 +150,9 @@ The theta increase and two-way exchange suggest an added decision stage, not mer
 
 ## Phenomenal Attention and Effort
 
-The [[mental-effort|phenomenology of effort]] becomes clearer with the phenomenal/computational distinction. Computational attention has computational costs—energy expenditure, processing trade-offs. Phenomenal attention has phenomenal costs—the felt work of sustaining focus, the qualitative strain of concentration. These track each other but are not identical: Kahneman's autonomic correlates of computational load (pupil dilation, heart rate) do not explain why resource allocation should *feel* like anything. If phenomenal attention were nothing beyond computational attention, the felt dimension would be [[epiphenomenalism|epiphenomenal]] decoration. If phenomenal attention is a distinct process, the felt effort reflects genuine causal engagement.
+The [[mental-effort|phenomenology of effort]] becomes clearer with the phenomenal/computational distinction. Computational attention has computational costs—energy expenditure, processing trade-offs. Phenomenal attention has phenomenal costs—the felt work of sustaining focus, the qualitative strain of concentration. These track each other but are not identical: Kahneman's autonomic correlates of computational load (pupil dilation, heart rate) do not explain why resource allocation should *feel* like anything. Were the two attentions identical, felt effort would share computational attention's causal role; were they distinct, it could still be [[epiphenomenalism|epiphenomenal]]. That it does causal work is the hypothesis's proposal, not what the feeling shows.
 
-The Map's proposed mechanism—the quantum Zeno effect ([[stapp-quantum-mind|Stapp]])—operates on phenomenal attention specifically. What holds neural patterns stable is the conscious act of attending—the felt engagement that [[mental-effort|William James]] described as "successive efforts"—not computational resource allocation, which operates continuously and automatically.
+[[stapp-quantum-mind|Stapp's]] quantum Zeno proposal, which [[positions/quantum-interface#^p-q4|the Map currently ranks below post-decoherence selection]], operates on phenomenal attention specifically. On it, the conscious act of attending, not computational resource allocation, holds neural patterns stable, though not by felt effort alone: [[mental-effort|William James]]'s "successive efforts" alternate with stretches in which the topic, if interesting, "engages the attention passively".
 
 ## Motor Selection Convergence
 
@@ -201,7 +201,7 @@ COGITATE (2025) found neither GWT nor IIT clearly vindicated—in itself no evid
 
 **The Stochastic Pre-State Challenge**: Pre-decision EEG alpha activity predicts free choices ~1000ms before participants decide. As with the [[libet-experiments]]: stochastic activity provides options; consciousness selects among them. Neural activity preceding choice does not show it *causes* choice in a way that excludes conscious selection.
 
-**The Decoherence Objection**: Tegmark (2000) calculated neural quantum coherence decays in femtoseconds. Hagan et al. (2002) recalculated coherence times far longer, though Reimers et al. (2009) and McKemmish et al. (2009) contested those parameters in turn—the dispute is live, not settled either way; biological precedent (avian magnetoreception, though unsettled) indicates quantum effects in warm tissue; and the Zeno mechanism does not require sustained coherence—each attentional "observation" constitutes a rapid measurement before decoherence acts. See [[quantum-neural-timing-constraints]].
+**The Decoherence Objection**: Tegmark (2000) calculated neural quantum coherence decays in femtoseconds. Hagan et al. (2002) recalculated coherence times far longer, though Reimers et al. (2009) and McKemmish et al. (2009) contested those parameters in turn—the dispute is live, not settled either way; biological precedent (avian magnetoreception, though unsettled) indicates quantum effects in warm tissue; and whether the Zeno effect survives decoherence is disputed ([[stapp-quantum-mind#The Decoherence Objection|Georgiev's simulations]] find it breaks down beyond the decoherence time); [[apex/post-decoherence-selection-programme|post-decoherence selection]], the Map's preferred route, needs no lasting coherence. See [[quantum-neural-timing-constraints]].
 
 **The Illusionist Challenge**: If phenomenal consciousness is illusory, no special interface is needed. The regress reply—something must experience the illusion—assumes what illusionists deny, that the seeming is phenomenal. The Map's [[positions/replies-to-rivals#^p-rr1|rejection]] rests on illusionism's not-yet-built mechanism and a framework boundary.
 
@@ -233,7 +233,7 @@ This bounds what the interface hypothesis can claim. Phenomenal attention biases
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: The phenomenology of attention *as selection* presupposes genuine alternatives—choosing *this* over *that*. On MWI, both occur. Self-locating explains the *appearance* of efficacy, and the standard indexical reply adds that phenomenology in *this* branch correlates with Born-rule amplitude weight, so differential results between engaged and passive attention have a within-branch physical story. The disagreement with MWI is a tenet commitment honestly noted, not a victory over MWI on its own terms.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Reducing phenomenal attention to computational attention appears parsimonious, but purchases simplicity by denying the datum. The felt character of attention is arguably the most immediately known datum. The interface hypothesis adds complexity but explains what simpler theories cannot: why attention feels effortful and why effortful attention produces neuroplastic results.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Reducing phenomenal attention to computational attention appears parsimonious, but purchases simplicity by leaving the datum unexplained. The felt character of attention is arguably the most immediately known datum. The interface hypothesis adds complexity but offers a reading of why attention feels effortful.
 
 ## Further Reading
 
@@ -261,33 +261,30 @@ This bounds what the interface hypothesis can claim. Phenomenal attention biases
 
 1. Block, N. (2011). Perceptual consciousness overflows cognitive access. *Trends in Cognitive Sciences*, 15(12), 567-575.
 2. Cisek, P., & Kalaska, J.F. (2005). Neural correlates of reaching decisions in dorsal premotor cortex. *Neuron*, 45(5), 801-814.
-3. Dennett, D.C. (2016). Illusionism as the Obvious Default Theory of Consciousness. *Journal of Consciousness Studies*, 23(11-12), 65-72.
-4. Graziano, M.S.A. (2019). *Rethinking Consciousness: A Scientific Theory of Subjective Experience*. W.W. Norton.
-5. Hagan, S., Hameroff, S., & Tuszynski, J. (2002). Quantum computation in brain microtubules: Decoherence and biological feasibility. *Physical Review E*, 65, 061901.
-6. James, W. (1890). *The Principles of Psychology*. Henry Holt.
-7. Cai, X., Liu, C., Tsutsui-Kimura, I., et al. (2024). Dopamine dynamics are dispensable for movement but promote reward responses. *Nature*, 635(8038), 406-414.
-8. Kahneman, D. (1973). *Attention and Effort*. Prentice-Hall.
-9. Koch, C. & Tsuchiya, N. (2007). Attention and consciousness: two distinct brain processes. *Trends in Cognitive Sciences*, 11(1), 16-22.
-10. McGinn, C. (1989). Can We Solve the Mind-Body Problem? *Mind*, 98(391), 349-366.
-11. Cogitate Consortium; Ferrante, O. et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*, 642(8066), 133-142.
-12. López, A. & Montemayor, C. (2025). The Integrated Information Theory needs attention. *Erkenntnis*.
-13. Nadra, J.G. & Mangun, G.R. (2023). Placing willed attention in context: A review of attention and free will. *Frontiers in Cognition*, 2, 1205618.
-14. Nartker, M., Firestone, C., Egeth, H., & Phillips, I. (2025). Sensitivity to visual features in inattentional blindness. *eLife*, 13, RP100337.
-15. Rajan, A., Siegel, S.N., Liu, Y., Bengson, J., Mangun, G.R., & Ding, M. (2019). Theta oscillations index frontal decision-making and mediate reciprocal frontal-parietal interactions in willed attention. *Cerebral Cortex*, 29(7), 2832-2843.
-16. Rizzolatti, G., Riggio, L., & Sheliga, B.M. (1994). Space and selective attention. In C. Umiltà & M. Moscovitch (Eds.), *Attention and Performance XV* (pp. 231-265). MIT Press.
-17. Schwartz, J.M. & Begley, S. (2002). *The Mind and the Brain: Neuroplasticity and the Power of Mental Force*. ReganBooks.
-18. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
-19. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.
-20. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194-4206.
-21. Thura, D., & Cisek, P. (2014). Deliberation and commitment in the premotor and primary motor cortex during dynamic decision making. *Neuron*, 81(6), 1401-1416.
-22. Whitehead, A.N. (1929). *Process and Reality*. Macmillan.
-23. Wyart, V. & Tallon-Baudry, C. (2008). Neural dissociation between visual awareness and spatial attention. *The Journal of Neuroscience*, 28(10), 2667-2679. https://doi.org/10.1523/JNEUROSCI.4748-07.2008
-24. Zheng, J. & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192–204.
+3. Graziano, M.S.A. (2019). *Rethinking Consciousness: A Scientific Theory of Subjective Experience*. W.W. Norton.
+4. Hagan, S., Hameroff, S., & Tuszynski, J. (2002). Quantum computation in brain microtubules: Decoherence and biological feasibility. *Physical Review E*, 65, 061901.
+5. James, W. (1890). *The Principles of Psychology*. Henry Holt.
+6. Cai, X., Liu, C., Tsutsui-Kimura, I., et al. (2024). Dopamine dynamics are dispensable for movement but promote reward responses. *Nature*, 635(8038), 406-414.
+7. Kahneman, D. (1973). *Attention and Effort*. Prentice-Hall.
+8. Koch, C. & Tsuchiya, N. (2007). Attention and consciousness: two distinct brain processes. *Trends in Cognitive Sciences*, 11(1), 16-22.
+9. Cogitate Consortium; Ferrante, O. et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*, 642(8066), 133-142.
+10. López, A. & Montemayor, C. (2025). The Integrated Information Theory needs attention. *Erkenntnis*.
+11. Nadra, J.G. & Mangun, G.R. (2023). Placing willed attention in context: A review of attention and free will. *Frontiers in Cognition*, 2, 1205618.
+12. Nartker, M., Firestone, C., Egeth, H., & Phillips, I. (2025). Sensitivity to visual features in inattentional blindness. *eLife*, 13, RP100337.
+13. Rajan, A., Siegel, S.N., Liu, Y., Bengson, J., Mangun, G.R., & Ding, M. (2019). Theta oscillations index frontal decision-making and mediate reciprocal frontal-parietal interactions in willed attention. *Cerebral Cortex*, 29(7), 2832-2843.
+14. Rizzolatti, G., Riggio, L., & Sheliga, B.M. (1994). Space and selective attention. In C. Umiltà & M. Moscovitch (Eds.), *Attention and Performance XV* (pp. 231-265). MIT Press.
+15. Schwartz, J.M. & Begley, S. (2002). *The Mind and the Brain: Neuroplasticity and the Power of Mental Force*. ReganBooks.
+16. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
+17. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.
+18. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194-4206.
+19. Thura, D., & Cisek, P. (2014). Deliberation and commitment in the premotor and primary motor cortex during dynamic decision making. *Neuron*, 81(6), 1401-1416.
+20. Wyart, V. & Tallon-Baudry, C. (2008). Neural dissociation between visual awareness and spatial attention. *The Journal of Neuroscience*, 28(10), 2667-2679. https://doi.org/10.1523/JNEUROSCI.4748-07.2008
+21. Zheng, J. & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192–204.
 
-25. Reimers, J.R., McKemmish, L.K., McKenzie, R.H., Mark, A.E., & Hush, N.S. (2009). Weak, strong, and coherent regimes of Fröhlich condensation and their applications to terahertz medicine and quantum consciousness. *PNAS*, 106(11), 4219-4224.
+22. Reimers, J.R., McKemmish, L.K., McKenzie, R.H., Mark, A.E., & Hush, N.S. (2009). Weak, strong, and coherent regimes of Fröhlich condensation and their applications to terahertz medicine and quantum consciousness. *PNAS*, 106(11), 4219-4224.
 
-25. McKemmish, L.K., Reimers, J.R., McKenzie, R.H., Mark, A.E., & Hush, N.S. (2009). Penrose-Hameroff orchestrated objective-reduction proposal for human consciousness is not biologically feasible. *Physical Review E*, 80(2), 021912.
+23. McKemmish, L.K., Reimers, J.R., McKenzie, R.H., Mark, A.E., & Hush, N.S. (2009). Penrose-Hameroff orchestrated objective-reduction proposal for human consciousness is not biologically feasible. *Physical Review E*, 80(2), 021912.
 
-26. Prinz, J.J. (2012). *The Conscious Brain: How Attention Engenders Experience*. Oxford University Press.
+24. Prinz, J.J. (2012). *The Conscious Brain: How Attention Engenders Experience*. Oxford University Press.
 
-27. Nakatani, E., et al. (2003). Effects of behavior therapy on regional cerebral blood flow in obsessive-compulsive disorder. *Psychiatry Research: Neuroimaging*, 124(2), 113-120. doi:10.1016/s0925-4927(03)00069-6
+25. Nakatani, E., et al. (2003). Effects of behavior therapy on regional cerebral blood flow in obsessive-compulsive disorder. *Psychiatry Research: Neuroimaging*, 124(2), 113-120. doi:10.1016/s0925-4927(03)00069-6

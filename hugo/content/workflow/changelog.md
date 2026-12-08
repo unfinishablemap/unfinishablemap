@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08 20:39:11+00:00
+ai_modified: 2026-12-08 21:39:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-08'
-lastmod: 2026-12-08 20:39:11+00:00
+lastmod: 2026-12-08 21:39:31+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-08 21:39 UTC - refine-draft
+- **Status**: Success (driver inline; pessimistic review 2026-12-08 Priority List items 1–4)
+- **File**: `concepts/attention-as-interface`
+- OLD "If phenomenal attention were nothing beyond computational attention, the felt dimension would be [epiphenomenal](/concepts/epiphenomenalism/) decoration. If phenomenal attention is a distinct process, the felt effort reflects genuine causal engagement." → NEW "Were the two attentions identical, felt effort would share computational attention's causal role; were they distinct, it could still be [epiphenomenal](/concepts/epiphenomenalism/). That it does causal work is the hypothesis's proposal, not what the feeling shows."
+- OLD "but purchases simplicity by denying the datum. The felt character of attention is arguably the most immediately known datum. The interface hypothesis adds complexity but explains what simpler theories cannot: why attention feels effortful and why effortful attention produces neuroplastic results." → NEW "but purchases simplicity by leaving the datum unexplained. The felt character of attention is arguably the most immediately known datum. The interface hypothesis adds complexity but offers a reading of why attention feels effortful."
+- OLD "and the Zeno mechanism does not require sustained coherence—each attentional "observation" constitutes a rapid measurement before decoherence acts." → NEW "and whether the Zeno effect survives decoherence is disputed ([Georgiev's simulations](/concepts/stapp-quantum-mind/#the-decoherence-objection) find it breaks down beyond the decoherence time); [post-decoherence selection](/apex/post-decoherence-selection-programme/), the Map's preferred route, needs no lasting coherence."
+- OLD "The Map's proposed mechanism—the quantum Zeno effect ([Stapp](/concepts/stapp-quantum-mind/))—operates on phenomenal attention specifically. What holds neural patterns stable is the conscious act of attending—the felt engagement that [William James](/concepts/mental-effort/) described as "successive efforts"—not computational resource allocation, which operates continuously and automatically." → NEW "[Stapp's](/concepts/stapp-quantum-mind/) quantum Zeno proposal, which [the Map currently ranks below post-decoherence selection](/positions/quantum-interface/#p-q4), operates on phenomenal attention specifically. On it, the conscious act of attending, not computational resource allocation, holds neural patterns stable, though not by felt effort alone: [William James](/concepts/mental-effort/)'s "successive efforts" alternate with stretches in which the topic, if interesting, "engages the attention passively"."
+- OLD "Willed attention—internally initiated, accompanied by strong phenomenal effort—shows greater frontal theta, stronger reciprocal frontoparietal interaction, and additional frontal recruitment relative to instructed attention (Rajan et al. 2019). Both are computational attention; only willed attention involves full phenomenal engagement." → NEW "Willed attention—internally initiated—shows greater frontal theta, stronger reciprocal frontoparietal interaction, and additional frontal recruitment relative to instructed attention (Rajan et al. 2019). Both are computational attention; the interface hypothesis reads the willed markers as phenomenal engagement."
+- **Funding cuts**: deleted orphan reference lines Dennett 2016, McGinn 1989, Whitehead 1929 (none cited in the body; the open P3 ~L8780 on L206 concerns "not-yet-built mechanism" and does not use Dennett); References renumbered 1–25 (the duplicate "25." removed).
+- **Length**: analyze_length 3478 → 3464 (concepts hard 3,500)
+- **Checks**: `stapp-quantum-mind` heading `### The Decoherence Objection` (L112) exists; `apex/post-decoherence-selection-programme` exists; `positions/quantum-interface` `^p-q4` exists. James quotes limited to "successive efforts" and "engages the attention passively" (1890 p. 420, verified by the review); "if interesting" outside quotation marks. Tenet 2 reading left unresolved (P1 NEEDS-HUMAN). Other open tasks' loci (L113, L163, L173, L202, L206) untouched.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
 
 ## 2026-12-08 20:39 UTC - refine-draft
 - **Status**: Success (driver inline; tenet check 2026-12-08 Priority List item 5, W6 + 12-04 W14 carry)
