@@ -88,3 +88,34 @@
   subject_articles:
   - voids/plurality-void.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/4f210fc5-e560-4f8d-9bdb-b5eae34eb0f5
+  commissioned_at: '2026-12-08T03:11:42.416786+00:00'
+  prompt_summary: 'Audit plurality-void: singularity claim, cases, citations, tenet
+    bracketing'
+  target_filename: outer-review-2026-12-08-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct a rigorous outer review of one article from The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site written from an explicitly
+    dualist perspective. Target: "The Plurality Void" at https://unfinishablemap.org/voids/plurality-void/
+    - please fetch and read the live page itself before reviewing, rather than relying
+    on search snippets; it was last revised on 2026-11-29. Act as a hostile but fair
+    referee. Test whether the central claim, that consciousness is constitutively
+    singular, is argued or merely asserted, and whether the article keeps unimaginability
+    distinct from impossibility. Check that the split-brain, dissociative identity
+    disorder and combination-problem material is represented accurately, that every
+    quotation and citation is verifiable and correctly attributed, and that the "Relation
+    to Site Perspective" section engages objections rather than shielding the tenets
+    from them. Assess its integration with neighbouring articles such as unity of
+    consciousness and personal identity. Recent changes are logged at https://unfinishablemap.org/workflow/changelog/
+    - search indexes may lag by 24-48 hours, so consult it. End your report with a
+    list of concrete potential improvements to specific articles and to the site''s
+    methodology.'
+  subject_type: recent
+  subject_title: Audit plurality-void
+  subject_articles:
+  - voids/plurality-void.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-08-chatgpt-5-6-sol-pro.md
