@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T18:09:23+00:00
+ai_modified: 2026-12-08T19:09:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 19:09 UTC - refine-draft
+- **Status**: Success (driver inline; tenet check 2026-12-08 Priority List item 4, W5)
+- **File**: `apex/testing-the-map-from-inside`
+- OLD "The tests reveal phenomenological structures that resist reduction." → NEW "The tests characterise structures the Map reads as irreducible, though physicalist self-models predict the same felt contrasts."
+- OLD "The felt difference between choosing and observing suggests consciousness's causal contribution varies—the phenomenology tracks genuine variation in its engagement with neural processes." → NEW "On the tenet's reading, the felt difference between choosing and observing marks variation in consciousness's causal contribution; the breath test fixes the contrast, not its cause."
+- OLD "become *clearer* with training—the opposite of what illusionism predicts." → NEW "become *clearer* with training. That tells against cruder illusionisms; current versions allow sharpening too, so the sharpening is no evidence against them."
+- OLD "- Training refines rather than dissolves phenomenological access—the opposite of what illusionism predicts" → NEW "- Training refines rather than dissolves phenomenological access"
+- OLD "Three lines of evidence from the tests above push back." → NEW "Three lines of evidence from the tests above push back, with differing force."
+- **Length**: analyze_length 4449 → 4473 (apex hard 5,000)
+- **Why**: the 12-06 refine re-graded L92 ("physicalist self-models predict the same unobjectifiability"), leaving the tenet section (L250/L252) and the illusionism lines (L205/L218) at the old grade; siblings `eastern-philosophy-consciousness` L139, `meditation-and-consciousness-modes` L151 and `witness-consciousness` L148 already deny that sharpening counts against illusionism. The L199 section lead now says the three lines push back "with differing force" (+3, driver addition) so it still reads with L205 softened. L134 and L220 (owned by P3 ~L1979) untouched.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
 
 ## 2026-12-08 18:09 UTC - refine-draft
 - **Status**: Success (driver inline; tenet check 2026-12-08 Priority List item 3, W4)

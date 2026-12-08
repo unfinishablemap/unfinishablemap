@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-12-06 18:09:17+00:00
+ai_modified: 2026-12-08 19:09:12+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-05-26 00:00:00+00:00
 apex_sources:
@@ -27,7 +27,7 @@ concepts:
 - '[[mental-effort]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-31
-date: &id001 2026-12-06
+date: &id001 2026-12-08
 description: Your own experience is a laboratory for consciousness. Careful attention
   characterises the phenomenology of choice, effort, and witness awareness as first-person
   data.
@@ -35,7 +35,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 15:04:27+00:00
-lastmod: 2026-12-06 18:09:17+00:00
+lastmod: 2026-12-08 19:09:12+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -204,13 +204,13 @@ The most radical finding: a trained practitioner can [voluntarily enter cessatio
 
 ## The Illusionist Challenge
 
-[Illusionists](/concepts/illusionism/) argue phenomenal consciousness is itself an illusion—the brain generates representations *as if* there were something it's like to experience, but there isn't. Three lines of evidence from the tests above push back.
+[Illusionists](/concepts/illusionism/) argue phenomenal consciousness is itself an illusion—the brain generates representations *as if* there were something it's like to experience, but there isn't. Three lines of evidence from the tests above push back, with differing force.
 
 **What heterophenomenology owes an account of**: Dennett's *heterophenomenology* treats reports as data about "how things seem" without assuming phenomenality. [The Fox result](#the-training-evidence) puts pressure on that framing: introspective *accuracy* is graded and trainable, so [trained contemplatives report more accurately](/concepts/neurophenomenology-and-contemplative-neuroscience/) than novices—the reports have something to be accurate *about*. Heterophenomenology can answer that the target is the sensory machinery, not phenomenal character, and the Map does not claim to refute it on its own terms. It claims the answer is owed: why should a skill trained by attending to how experience *feels* sharpen correspondence to a target unrelated to feeling? The willed/instructed contrast presses the same question.
 
 **The regress problem**: If the experience of effort is illusory, the *seeming* to experience effort must itself be explained. The seeming either has phenomenal character (relocating consciousness, not eliminating it) or it doesn't (leaving unexplained why the seeming is so compelling). Test this yourself: attend carefully to the seeming of effort. Is there something it's like to have that seeming? If yes, phenomenality persists at the level of the seeming itself.
 
-**Practice refines rather than dissolves**: If consciousness were illusion, extended contemplative practice should dissolve it. Instead, the distinctions between choosing and observing, between effort and effortlessness, become *clearer* with training—the opposite of what illusionism predicts.
+**Practice refines rather than dissolves**: If consciousness were illusion, extended contemplative practice should dissolve it. Instead, the distinctions between choosing and observing, between effort and effortlessness, become *clearer* with training. That tells against cruder illusionisms; current versions allow sharpening too, so the sharpening is no evidence against them.
 
 ## What the Tests Establish—and Don't
 
@@ -223,7 +223,7 @@ But the tests establish data that *any* adequate theory must accommodate:
 - Mental effort has phenomenology that tracks cognitive load—hard tasks feel hard, easy tasks feel easy—while *not* transparently reporting the machinery that produces it
 - Three levels of agency are introspectively distinguishable—not just choosing, but refraining and meta-choosing
 - Active inhibition feels different from inaction—veto has its own phenomenology of oppositional effort
-- Training refines rather than dissolves phenomenological access—the opposite of what illusionism predicts
+- Training refines rather than dissolves phenomenological access
 
 The effort datum needs a further qualification. The felt-effort tests establish that effort is real, and they fit its doing causal work without showing that it does. Nor do they establish that it transparently reports its own operation; the calibration, depletion, and modulation dissociations show it does not. This is why the Map rests its case on *convergence* across these tests rather than on any single one: the cumulative pattern above is harder to explain away than any datum taken alone. The Map's framework predicts these features. Materialist frameworks must explain them away. Whether they can do so without ad hoc maneuvers is what philosophical argument must assess.
 
@@ -255,9 +255,9 @@ None of these obtains. The phenomenological distinctions are accessible, consist
 
 This apex article draws on all five tenets:
 
-**[Dualism](/tenets/#dualism)**: The tests reveal phenomenological structures that resist reduction. The witnessing subject cannot become an object; the distinction between choosing and observing is experientially primitive; trained introspection reveals rather than creates these features.
+**[Dualism](/tenets/#dualism)**: The tests characterise structures the Map reads as irreducible, though physicalist self-models predict the same felt contrasts. The witnessing subject cannot become an object; the distinction between choosing and observing is experientially primitive; trained introspection reveals rather than creates these features.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The felt difference between choosing and observing suggests consciousness's causal contribution varies—the phenomenology tracks genuine variation in its engagement with neural processes.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: On the tenet's reading, the felt difference between choosing and observing marks variation in consciousness's causal contribution; the breath test fixes the contrast, not its cause.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The effort phenomenology has a distinctive character—sustained attention feels like work but not like energy expenditure. You get *mentally* tired, not physically tired—a different currency. This asymmetry is consistent with consciousness operating at the level of quantum indeterminacies (biasing which outcomes become actual) rather than through classical energy transfer, whatever the specific mechanism.
 
