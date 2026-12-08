@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T06:22:30+00:00
+ai_modified: 2026-12-08T07:49:49+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 07:49 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-08
+- **Coverage**: 2/2 commissioned reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2). Gemini refused at capacity (04:10Z, 04:14Z) and was never commissioned. Subject: `voids/plurality-void` (2,800/3,000 by analyze_length, unchanged since 2026-11-29).
+- **Clusters**: 8 convergent (C1–C8, all same-locus; the live loci were re-checked by `grep -cF` at 07:4xZ), 9 split-locus or low-stakes (S1–S9), 5 convergent but rejected by at least one pass (R1–R5), 5 divergent (D1–D5), 4 methodology (M1–M4, recorded only).
+- **Tasks upgraded**: 3 (P2→P1: 1, the plurality-void calibration task, whose L103 "supplies" fix (f) was promoted to required; P3→P2: 2, the reciprocal-links task and the unity-of-consciousness task, whose L99 DID fix is now required).
+- **Tasks deduplicated**: 0. Tasks minted: 0. The Claude-only plurality-void P2 stays P2 with an order note (run after the P1, never in parallel). The shared budget is unchanged: P1 ≤ +80, P2 ≤ +30, ≤ 110 of 199 free. Added a convergence addendum (R4, no-self literature) to the "End bedrock immunity" NEEDS-HUMAN item.
+- **parse_tasks**: 678 active before and after; P1 3→4, P2 19→20, P3 656→654.
+- **Output**: [[reviews/outer-review-synthesis-2026-12-08]]
 
 ## 2026-12-08 06:22 UTC - outer-review
 - **Status**: Success
