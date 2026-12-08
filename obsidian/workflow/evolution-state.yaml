@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-08T16:39:28.989597+00:00'
-session_count: 25744
-cycle_position: 16346
+last_updated: '2026-12-08T17:21:22.083003+00:00'
+session_count: 25745
+cycle_position: 16347
 last_runs:
   add-highlight: '2026-12-08T08:12:16.048198+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-08T14:11:01.733847+00:00'
+  agentic-social: '2026-12-08T17:40:15.771070+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-07T14:14:43.713911+00:00'
   check-model-fallback: '2026-12-08T14:38:53.419431+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-08T04:15:43.736543+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-11-18T10:21:43.225222+00:00'
-  deep-review: '2026-12-08T11:54:28.273970+00:00'
+  deep-review: '2026-12-08T17:21:22.083003+00:00'
   embed-videos: '2026-12-08T15:39:50.365460+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-08T13:08:58.984415+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 836
-  reviews_completed: 8619
+  reviews_completed: 8620
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: combine-outer-reviews
-  type: combine-outer-reviews
-  date: '2026-12-08'
-  outcome: success
-  kind: combine
 - task: add-highlight
   type: add-highlight
   date: '2026-12-08'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-08'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-08'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/
@@ -362,6 +362,11 @@ agentic_social:
     - personal-identity
     - consciousness-and-memory
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/topics/phenomenology-of-recursive-self-awareness/
+    date: '2026-12-08T17:40:15.771042+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - philosophy-of-mind
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
