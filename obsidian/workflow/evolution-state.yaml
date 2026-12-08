@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-08T03:03:39.869295+00:00'
-session_count: 25715
+last_updated: '2026-12-08T03:12:00.280339+00:00'
+session_count: 25716
 cycle_position: 16334
 last_runs:
   add-highlight: '2026-12-07T08:10:54.808791+00:00'
@@ -20,7 +20,7 @@ last_runs:
   combine-outer-reviews: '2026-12-07T07:22:05.287185+00:00'
   commission-chatgpt-review: '2026-12-08T02:11:30.570432+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
-  commission-claude-review: '2026-12-07T03:12:12.150528+00:00'
+  commission-claude-review: '2026-12-08T03:12:00.280339+00:00'
   commission-claude-review-chrome-unavailable-at: '2026-08-09T03:08:48.570048+00:00'
   commission-gemini-review: '2026-12-07T04:15:06.100098+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-07'
-  outcome: success
-  kind: cycle
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-07'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-08'
   outcome: success
   kind: queue
+- task: commission-claude-review
+  type: commission-claude-review
+  date: '2026-12-08'
+  outcome: success
+  kind: commission
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/

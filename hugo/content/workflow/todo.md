@@ -9074,6 +9074,17 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Coordination**: no open task touches these three files.
 - **Notes**: THREE FILES; report each by name. (1) DW: one sentence after "This is precisely the move Saunders and Wallace built their semantics to secure." (count 1) plus a Lewis 2007 reference, exactly as the note's Fold 3 gives it. (2) `apex/one-world-wager` L54 "Vaidman's caring measure" → credit Greaves (arXiv:quant-ph/0312136; `topics/quantum-immortality-…` credits her correctly), word-neutral. (3) Research note L242: Lewis 2007 is *SHPMP* 38(1):1–14 (verify at Crossref); add a dated correction line. Never concede epiphenomenalism. Tenet 5: "This tenet binds the Map's use of parsimony, not only its critics'." (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". `ai_system`: append the model that actually runs only if ABSENT. `modified`/`ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the hugo copies.
 
+### P3: Boredom-void follow-ups from the 2026-12-08 deep review: research note `voids-boredom-void-2026-10-31` (L112 says the shock result was "replicated across 11 countries" by Buttrick, who replicated only doing-vs-thinking; L157 gives Hatano's news choice without its one-experiment scope; L125 "no test was found" though Study 2 is that test; L141 "cannot say where"; L98 Williams quote in the IEP comma-less form) and the sibling `voids/self-maintained-cognitive-limits` bullet ("in experiments… the low forecast led them to avoid the wait", the same one-experiment scope error)
+- **Type**: refine-draft
+- **File**: obsidian/research/voids-boredom-void-2026-10-31.md
+- **Secondary files**: obsidian/voids/self-maintained-cognitive-limits.md
+- **Status**: pending
+- **Source**: deep-review 2026-12-08 03:53Z (`reviews/deep-review-2026-12-08-boredom-void.md`, research-note defects and sibling problem); driver grep-validated the sibling string (count 1) at 04:0xZ
+- **Generated**: 2026-12-08
+- **Review file**: reviews/deep-review-2026-12-08-boredom-void.md
+- **Headroom**: research notes are not length-gated; the sibling fix is word-neutral ("in experiments" → "in one experiment").
+- **Notes**: TWO FILES; report each by name. Read the live `voids/boredom-void` and the review's defect table first. Hatano et al. 2022 (preprint https://centaur.reading.ac.uk/107333/1/preprint_revised.pdf): only Experiment 5 (63 Japanese undergraduates; 87% preferred the news-checking lottery) tested the choice. Buttrick et al. 2019 replicated the doing-vs-thinking preference, not the shock result. Williams 1973's quote: use the comma form from the essay reproduction the review names, not the IEP form. In the note add a dated "Corrections (2026-12-08)" block and fix the loci in place; do not edit the article. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u` on each file; `ai_system`: append the model that actually runs only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the hugo copies.
+
 ## Completed Tasks
 
 

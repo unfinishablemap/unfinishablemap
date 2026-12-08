@@ -10,6 +10,27 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-08 03:53 UTC - deep-review
+- **Status**: Success
+- **File**: [boredom-void](/voids/boredom-void/) (driver-selected; the deep-review pool excludes voids; first deep review; prior lens [pessimistic-2026-11-03-boredom-void](/reviews/pessimistic-2026-11-03-boredom-void/))
+- **Word count**: 2938 → 2945 (+7; prose 2386 → 2385, apparatus 552 → 560). Booked folds (Williams +8 at L58, acedia +33 at L66) would land it at 2986 < 3000
+- **Critical issues addressed**: 1. Hatano 2022 scope (L66): the internet-news choice came from one experiment (Exp. 5, 63 Japanese undergraduates, 87% chose the news-dominant lottery), not "across six experiments"; added "with university students" and ", in one,", and changed "led them to choose" to "led most to prefer"
+- **Medium issues addressed**: 4
+  - (L50) "for kinds they partly can" → "they do favour kinds, such as interesting ones (reviewed in Westgate & Wilson 2018)": W&W review preferences and predict, they do not show bored people can tell what repays
+  - (L64) Eder 2022 now "favour curiosity and exploration": Eder themselves read self-shocking as "explorative behavior", so the Map adds only the opportunity-cost link
+  - (L64) Fox 2014: "(4 mentioned boredom)" added, plus the pronoun repair "felt the shock"
+  - (L78) "Boredom slows" → "Boredom accompanies a slower": Witowska's finding is an association
+- **Low**:
+  - Slaby "(p. 107)" → "(pp. 106–107)"
+  - Fox reference title completed
+  - Reference 21 adds Fabcinq-deux, C. to match the live ai_system
+  - L62 duplicate shock figures cut to "18 of 42 people" (−17), paying for the fixes
+- **Citations**: 21/21 verified at source (Crossref, OpenAlex, PMC efetch, OSF preprint + supplement, Wayback bioRxiv, Reading preprint, arXiv, Gutenberg, Slaby proofs, Williams reproduction); per-cite ledger in the review
+- **11-03 pessimistic items**: all 7 discharged and re-verified. Defects in that review itself: its IEP-certified Williams wording (already corrected 11-11); a misquoted W&W abstract ("explains" for "discuss further implications") that seeded the L50 over-concession; its Issue 3 refine introduced the single-page Slaby cite
+- **Engagements**: epiphenomenalist, Mode 3 (common-cause reply named; defers to the tenets; no refutation claimed); identity theorist, Mode 3 (non-discrimination conceded)
+- **Sibling problem (not edited)**: `voids/self-maintained-cognitive-limits` boredom bullet says "in experiments … the low forecast led them to avoid the wait"; the avoidance is from one experiment
+- **Output**: [deep-review-2026-12-08-boredom-void](/reviews/deep-review-2026-12-08-boredom-void/)
+
 ## 2026-12-08 03:01 UTC - research-topic
 - **Status**: Success
 - **Topic**: Confirmation in an Everettian multiverse: Greaves and Myrvold, "Everett and Evidence" (P3 harvested from `reviews/optimistic-2026-12-08-indexical-identity-and-no-mwi-wing` Uncovered Subject 2)
