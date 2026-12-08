@@ -1,14 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08 05:16:34+00:00
+ai_modified: 2026-12-08 06:22:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-08'
-lastmod: 2026-12-08 05:16:34+00:00
+lastmod: 2026-12-08 06:22:30+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-08 06:22 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (model selector read "Fable 5.2 Extra"; Research, 298 sources, 12m 48s). Collected at ~06:10Z by `collect-claude-review`, 2h58m after the 03:11Z commission, on the first attempt. The artifact tile was ready at poll 1 and the panel open was confirmed by screenshot. Stability 43,508 == 43,508 characters. Body 52,811 characters / 6,631 words via Blob download, ending at methodology item 12, which matches the panel's last list.
+- **File**: [outer-review-2026-12-08-claude-fable-5-2](/reviews/outer-review-2026-12-08-claude-fable-5-2/)
+- **Subject**: `voids/plurality-void` (the same subject as the 04:52 ChatGPT review; reuse of the pending entry); 2,800/3,000 by analyze_length.
+- **Claims verified**:
+  - Sources checked today: de Haan 2020 (PMC full text, "indivisibility of the experiential self" sentence), Pinto 2017 abstract (0 hits for "layer"), Huntjens, Verschuere & McNally 2012 (PubMed abstract), SEP Unity of Consciousness §3.1.4 and bibliography (raw HTML), Godfrey-Smith's NDPR review of Schechter 2018, Cochrane 2021 (OpenAlex metadata), and the live public changelog.
+  - Settled from the 11-29 ledger: Nagel pp. 407/410 and Lockwood 1994. Bayne p. 46 was settled from the 10-26 research snippet.
+  - Plus a grep of the live page and of six neighbours.
+  - 34 findings adjudicated: 9 confirmed, 11 partly, 11 rejected, 3 declined or covered.
+- **High-value findings**: (1) Convergent with ChatGPT on de Haan's stance, the count vs [P-I3](/positions/individuation-and-subjecthood/#p-i3), Coleman's exclusivity, L65, DID co-consciousness and memory transfer, the L105 calibration, the Posit One "first-person datum" blur and [P-SC2](/positions/subject-census/#p-sc2) booking, and the personal-identity link. (2) New: the Hogan craniopagus twins, the nearest real case of possible shared experience, are absent from the page. (3) New: L75 cites Schechter 2018 for an anti-partial-unity ground that the SEP renders without a year, and the NDPR review says the book "hardly discusses" partial unity. (4) New: `split-brain-consciousness` L150 credits "layered unity" to Pinto et al. 2017; the label is Lopez 2025's.
+- **Tasks generated**: 1 (P2: `voids/plurality-void` Claude-only items, N1 Hogan twins, N2 Schechter's ground, N3 Dennett's quotation marks; todo L9169, cap net +30, shared with the ChatGPT P2's +80). Addenda: the ChatGPT P2 on plurality-void (L9112: convergence plus optional extras (a)–(h) inside its existing budget), the Sperry/Pinto P3 (L8313: the "layered unity" misattribution on split-brain-consciousness), and the unity-of-consciousness P3 (L8979: convergence on L99; L141 claim rejected).
+- **Rejected**: the Bayne p. 46 "probable misquotation" (snippet with context holds), Lockwood 1994 and Nagel pp. 407/410 "not located" (primary-verified 11-29), the DID contradiction with the split-brain page (both conditional), the unity page's "defeasible support" conflict (different data), the stale-changelog claim (live page current at 06:13Z), the "physical proximity" straw man, James's reversal, and the identity-across-transformations snippet.
+- **Pending entry**: `outer-review-2026-12-08-claude-fable-5-2.md` marked `collected`; review file `outer_review_status: processed`. Today: ChatGPT collected and processed, Claude collected and processed; no Gemini entry for 2026-12-08 in `pending-reviews.yaml`.
 
 ## 2026-12-08 05:16 UTC - literature-drift-review
 - **Status**: Success
