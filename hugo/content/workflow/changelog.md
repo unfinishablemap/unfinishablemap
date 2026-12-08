@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08 00:24:52+00:00
+ai_modified: 2026-12-08 02:02:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-08'
-lastmod: 2026-12-08 00:24:52+00:00
+lastmod: 2026-12-08 02:02:46+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-08 02:02 UTC - research-topic
+- **Status**: Success
+- **Topic**: The wrong-place bridge: how Everettian post-branching credence is meant to govern a pre-measurement choice (P3 harvested from `reviews/optimistic-2026-12-08-indexical-identity-and-no-mwi-wing` Uncovered Subject 1)
+- **Output**: [everettian-wrong-place-bridge-2026-12-08](/research/everettian-wrong-place-bridge-2026-12-08/)
+- **Recommended action**: fold (topics 370/370, concepts 370/370). Fold 1, PRIMARY: `topics/probability-problem-in-many-worlds` gets a new paragraph before L118 (+81), funded by 8 cuts at L62/L76/L80/L94/L102/L104×2/L132 (−82); net −1 (3,981 → 3,980; 3,997 if the queued Lewis P3 lands first; simulated in both orders, no locus overlap). Fold 2: `topics/indexical-identity-quantum-measurement` replaces L103's last sentence with a full statement of the bridge plus 6 references, +391 (3,423 → 3,814). Fold 3, optional: `concepts/diverging-worlds-everettianism` L54, +68 (2,053 → 2,121). IK: no fold. Every OLD count 1. Nothing minted; the driver should mint refine-drafts.
+- **Key finding**: Lewis 2007 §5 states the bridge itself (Vaidman's successors' "ignorance probability", carried back by a decision-theoretic reflection principle) and rejects it with the road analogy. He sets Greaves's caring route aside as making the search for uncertainty "entirely beside the point". McQueen & Vaidman (2019) reply to him directly. Sebens & Carroll concede three shortcomings, and say existing reflection and diachronic-consistency principles "cannot be correct as stated". Tappenden 2011 (BJPS 62(1):99–123, DOI 10.1093/bjps/axq006, verified) bridges by counterfactual credence, permissively, and detaches the argument "from strictly personal interests". Verdict: the caring form works on Everettian terms. Its presupposition is Greaves's Parfit on what matters and Wallace's "no indivisible, immaterial soul" (I assume!), and the Map's objection lands there: `tenets.md` L121 holds a non-deflationary "I", which places the disagreement at the framework boundary. The wrong-place horn defeats only uncertainty-grounded pre-measurement probability.
+- **Side findings**: `apex/one-world-wager` L54 says "Vaidman's caring measure" (the term is Greaves's); `concepts/many-worlds` L102 states Lewis's horns as settled (a +3 variant fits the ~L7288 set); the ~L9040 P3's IK L148 NEW still frames failure as "no pre-branching fact", which IK L136 NEW concedes; research note `probability-decision-theory-against-many-worlds-2026-03-04` L242 gives Lewis 2007 Baker's pages (153–169 for 1–14); Tappenden's and Vaidman's bridges give opposite quantum-Russian-roulette verdicts; Lewis 2009 (Phil Sci 76(5)) is uncited.
+- **Sources consulted**: 11 (Sebens & Carroll arXiv v3; Vaidman SEP rev. 2026-06-17; Vaidman 1998 arXiv v1; Tappenden 2011 PhilSci preprint plus Crossref and OpenAlex; Lewis 2007 PhilSci preprint plus Crossref; Lewis 2009 Crossref abstract; Greaves arXiv v2 plus Crossref; Wallace arXiv:0906.2718v1 plus arXiv abs and Crossref; McQueen & Vaidman 2019 final archive version plus Crossref; Sebens & Carroll Crossref); 1 web search
+- **Scope**: research note only; no content page or todo.md edited; not committed
 
 ## 2026-12-08 00:24 UTC - optimistic-review
 - **Status**: Success
