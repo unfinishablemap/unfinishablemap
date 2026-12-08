@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T13:57:39+00:00
+ai_modified: 2026-12-08T15:31:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 15:31 UTC - research-topic
+- **Status**: Success
+- **Topic**: Quantum Sleeping Beauty and the branching version of self-locating credence (P3 harvested from `reviews/optimistic-2026-12-08-indexical-identity-and-no-mwi-wing.md`, Uncovered Subject 3)
+- **Output**: [[research/quantum-sleeping-beauty-2026-12-08]]
+- **Sources consulted**: 12. Full text read in preprint: P. J. Lewis 2007a (*Analysis* 67(1): 59–65) and the 2009 reply; Papineau & Durà-Vilà 2009a and 2009b; Groisman, Hallakoun & Vaidman 2013; Sebens & Carroll v3 §4.2. Read in part: Peterson 2011; Wilson 2014. Also the SEP 2026 §4.2, abstracts for Bradley 2011/2015 and Zhang 2026, and metadata for Schwarz 2015. Published abstracts were compared for six papers.
+- **Verdict**: `recommended_action: fold` (topics and concepts 370/370). Host: IK `concepts/indexical-knowledge-and-identity`, a closing paragraph in §"The Sleeping Beauty Problem", with two references and two funding cuts (L66, L128). Net **+145**: 3,202 → 3,347 alone, and 3,433 with the ~L9011 P3's IK set in either order (simulated; every OLD count 1). It avoids that P3's IK L136, L148 and References loci and its optional L140 link. PP, MW and IQ: no fold.
+- **Finding**: Lewis argues that Everettians must be halfers. Groisman et al. and Sebens & Carroll answer on his own case: thirder for a quantum coin, halfer in his two-toss substitute. So post-branching Everettian self-locating credence is well-defined, given a contested rule. The exchange concerns Everettian probability. It leaves the Map's indexical objection where the companion notes put it: at the pre-branching subject, a framework boundary (P-I5).
+- **Disambiguation**: the SEP's "Lewis (2007)" is "Quantum Sleeping Beauty" (*Analysis*). The SHPMP 38(1): 1–14 paper is a different Lewis 2007 (2007a/2007b; see Side Finding 3).
+- **Side findings**: Vaidman 1998 p. 254 reads "descendants" per Papineau & Durà-Vilà's quotation, which bears on the wrong-place note's Guard 8. IK L140's single-reality contrast is misplaced (report only). Schwarz 2015 (Uncovered Subject 4) is untasked and is the one identity-sensitive account of Sleeping Beauty credence. The SEP misgives Greaves & Myrvold's pages.
 
 ## 2026-12-08 13:57 UTC - research-topic
 - **Status**: Success
