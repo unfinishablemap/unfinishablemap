@@ -1,22 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-06
-ai_modified: 2026-09-04 15:39:45+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5
+ai_modified: 2026-12-08 17:17:58+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
 - '[[phenomenology]]'
 - '[[introspection]]'
 - '[[mysterianism]]'
 created: 2026-04-06
-date: &id001 2026-09-04
+date: &id001 2026-12-08
 description: Human+AI exploration of why understanding makes the naive standpoint
   hard to reoccupy—the original persists, suppressed not consumed, reinstatement open.
 draft: false
 human_modified: null
 last_curated: null
-last_deep_review: 2026-06-25 14:00:37+00:00
-lastmod: 2026-09-04 15:39:45+00:00
+last_deep_review: 2026-12-08 17:17:58+00:00
+lastmod: 2026-12-08 17:17:58+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -40,7 +40,7 @@ topics:
 
 Understanding makes the standpoint it grew out of hard to reoccupy. Once a concept is integrated into existing knowledge, the first-person experience of not-yet-understanding it can be described from outside; whether it can be inhabited again from inside is an open question rather than a settled impossibility. The Unfinishable Map calls this the conceptual metabolism void, where *metabolism* names a change in the knower's access conditions rather than the destruction of what was known before. The earlier representation survives — the evidence below is emphatic on that point — and what changes is the standpoint from which everything else is seen.
 
-Two readings must be kept apart, as in the sibling [mutation-void](/voids/mutation-void/). The *epistemic* reading — a prior state existed and first-person access to it has become hard to obtain — is what the evidence supports. The *metaphysical* reading — the original was consumed and exists nowhere in the mind — is the stronger thesis the digestion image suggests, and the record on its flagship case counts against it: naive representations are suppressed, not supplanted ([explained below](#suppressed-not-consumed)). The Map therefore locates the void at *phenomenal access*: the original persists sub-personally, and what is not available on demand is the route to experiencing it as one once did. Those are two faces, and they fall in different [voids](/voids/) cells. The persisting sub-personal representation is *occluded* — present and operative, yet barred from the standpoint that would inspect it, which is [the taxonomy's own criterion](/voids/three-kinds-of-void/#between-the-categories) for that cell: access blocked not by concealment but by the inescapable conditioning of the only available channel, here the reorganised knower who would do the reaching. The first-person standpoint of not-yet-understanding is inaccessible in the ordinary way every elapsed moment is, and on that face this article claims nothing [the inaccessible past](/voids/inaccessible-past/) does not already own — a void classified there as primarily *unexplorable*, because its object no longer exists. This one files under occluded because the face carrying its evidence and its claim is the one whose object demonstrably survives.
+Two readings must be kept apart, as in the sibling [mutation-void](/voids/mutation-void/). The *epistemic* reading — a prior state existed and first-person access to it has become hard to obtain — is what the evidence supports. The *metaphysical* reading — the original was consumed and exists nowhere in the mind — is the stronger thesis the digestion image suggests, and the record on its flagship case counts against it: naive representations are suppressed, not supplanted ([explained below](#suppressed-not-consumed)). The Map therefore locates the void at *phenomenal access*: the original persists sub-personally, and what is not available on demand is the route to experiencing it as one once did. Those are two faces, and they fall in different [voids](/voids/) cells. The persisting sub-personal representation is *occluded* — present and operative, yet barred from the standpoint that would inspect it, which is [the taxonomy's own criterion](/voids/three-kinds-of-void/#between-the-categories) for that cell: access blocked not by intentional concealment but by the inescapable conditioning of the only available channel, here the reorganised knower who would do the reaching. The first-person standpoint of not-yet-understanding is inaccessible in the ordinary way every elapsed moment is, and on that face this article claims nothing [the inaccessible past](/voids/inaccessible-past/) does not already own — a void classified there as primarily *unexplorable*, because its object no longer exists. This one files under occluded because the face carrying its evidence and its claim is the one whose object demonstrably survives.
 
 ## The Metabolic Process
 
@@ -48,7 +48,7 @@ Gadamer's hermeneutics supplies the shape. Understanding proceeds from *Vorurtei
 
 Kuhn's paradigm shifts show the same one-way movement: post-shift scientists do not spontaneously return to pre-shift seeing (Kuhn, 1962/2012). But incommensurability is weaker than untranslatability in principle: Kuhn later distinguished translation between lexicons, which fails, from *learning* the old lexicon, which historians do routinely (Kuhn, 1983). The old framework can be re-acquired as a second language, though not as one's only one.
 
-Piaget's conservation studies are the flagship developmental case. Children who achieve conservation — grasping that quantity persists through changes of shape — do not simply overwrite the earlier perceptual strategy (Piaget & Szeminska, 1941/1952). When Smedslund (1961) confronted twenty-four conservers with apparent non-conservation, every child trained to conserve reverted, and roughly half of those who had acquired conservation naturally reverted too. The suppression is measurable: across eighteen studies from primary school to university, inhibitory control is recruited exactly where a task requires suppressing interference from a misconception (Mason & Zaccoletti, 2021).
+Piaget's conservation studies are the flagship developmental case (Piaget & Szeminska, 1941/1952). Children who achieve conservation — grasping that quantity persists through changes of shape — do not simply overwrite the earlier perceptual strategy, as the later record shows. When Smedslund (1961) confronted twenty-four conservers with apparent non-conservation, every child trained to conserve reverted, and roughly half of those who had acquired conservation naturally reverted too. The suppression is measurable: among eighteen articles reviewed, spanning primary school to university, those with brain imaging show inhibitory control recruited during tasks that require suppressing a misconception's interference (Mason & Zaccoletti, 2021).
 
 ## Suppressed, Not Consumed
 
@@ -60,7 +60,7 @@ Only the fourth is at issue here. The adult who inhibits the childhood strategy 
 
 That leaves the question a separate article owes an answer to: what conceptual acquisition closes that elapsed time, maturation and ordinary reconstructive memory do not. The candidate comes out of the evidence already given rather than being added to it. In ordinary reconstruction, access degrades as the trace does; here access is hard while the earlier structure is intact and still driving behaviour, and holding the later knowledge in place costs something measurable — slowed verification where naive and scientific theories conflict, inhibitory recruitment where a task requires suppressing the earlier conception. Recalling yesterday's visual field carries no comparable cost, because it acquired no successor competing to answer the same questions. The asymmetry is real and it is measurable, but it is an asymmetry in access *conditions*; that it reaches qualitative reinstatement is assumed here rather than shown. On the face where this void makes its claim, the article has a candidate discriminator and not yet a demonstration.
 
-Wittgenstein's aspect perception is the model: seeing-as is a kind of seeing, not an interpretation laid over raw perception (Wittgenstein, 1953/2009, *Philosophy of Psychology — A Fragment*, §xi). The duck-rabbit alternates — each aspect remains available, so aspect-switching is the paradigm of *retained* alternatives. What is hard to recover is the standpoint before the rabbit was available: once you can see it, a figure that is simply a duck is no longer what you are looking at.
+Wittgenstein's aspect perception is the model: asked whether he sees something different or only interprets differently, he inclines to the former, while granting that seeing-as is like seeing and again not like it (Wittgenstein, 1953/2009, *Philosophy of Psychology — A Fragment*, §xi). The duck-rabbit alternates — each aspect remains available, so aspect-switching is the paradigm of *retained* alternatives. What is hard to recover is the standpoint before the rabbit was available: once you can see it, a figure that is simply a duck is no longer what you are looking at.
 
 This is where the metabolism image earns its keep and where it stops. Understanding changes the knower whose standpoint makes an original visible at all, so preserving the pre-understood form as a lived perspective would require not understanding — and nothing in that licenses a claim about the earlier representation's fate. Theory-ladenness (Hanson, 1958) extends the point to whole perceptual fields: the trained observer does not see the data as an untrained one would.
 
@@ -72,7 +72,7 @@ Nothing announces the change of standpoint, and four features of the transition 
 
 **Improvement masquerade.** The integrated concept feels *better* — more connected, more coherent. A change in access is registered as gain.
 
-**Retroactive rewriting.** Outcome knowledge reshapes judgments of what one would have predicted, unnoticed by the judge (Fischhoff, 1975). Its interpersonal analogue, the curse of knowledge, shows the same shape: better-informed traders overestimated what uninformed others knew, and market forces halved the bias without eliminating it (Camerer, Loewenstein & Weber, 1989).
+**Retroactive rewriting.** Outcome knowledge reshapes judgments of what one would have predicted, largely unnoticed by the judge (Fischhoff, 1975). Its interpersonal analogue, the curse of knowledge, shows the same shape: better-informed traders overestimated what uninformed others knew, and market forces halved the bias without eliminating it (Camerer, Loewenstein & Weber, 1989).
 
 **No contrast available.** Noticing the change would require occupying both standpoints at once, which nobody has managed to do.
 
@@ -88,19 +88,23 @@ The [mutation-void](/voids/mutation-void/) concerns thoughts that change under i
 
 The [conceptual-scheme-void](/voids/conceptual-scheme-void/) marks what conceptual schemes exclude. The scheme void is about exclusion; the metabolism void is about transformation through inclusion.
 
-The [understanding void](/voids/noetic-feelings-void/) describes how the feeling of understanding cannot ground itself. Conceptual metabolism operates even when inquiry succeeds: comprehension is where the standpoint shifts.
+The [noetic feelings void](/voids/noetic-feelings-void/) describes how the feeling of understanding cannot ground itself. Conceptual metabolism operates even when inquiry succeeds: comprehension is where the standpoint shifts.
 
 The [habituation void](/voids/disappearance-voids/) erases familiar experiences from consciousness through repetition. Conceptual metabolism operates on first encounter: the pre-understood standpoint recedes as soon as the concept lands.
 
-The [expertise occlusion](/voids/expertise-and-its-occlusion/) is the closest relative — mastery obscures its own process — but concerns access to *how* one performs a skill. Conceptual metabolism concerns access to *what a concept was before* one understood it.
+The [expertise occlusion](/voids/expertise-and-its-occlusion/) is the closest relative — mastery closes the route back to novice perception — but its door is perceptual and procedural, with a lock: inspecting automated skill degrades the performance. Conceptual metabolism concerns access to *what a concept was before* one understood it.
 
 The [inaccessible past](/voids/inaccessible-past/) concerns reconstructing one's own prior conscious states from traces. Conceptual metabolism names one mechanism of unreachability: reorganisation of the knower who would read the trace, not decay of the trace.
 
-The [counterfactual void](/voids/counterfactual-void/) concerns imagination's pull toward nearby alternatives. Conceptual metabolism is the same one-way movement from the other end: the pre-understanding standpoint has become a distant one, simulable from outside but resistant to occupation.
+The [counterfactual void](/voids/counterfactual-void/) concerns imagination's pull toward nearby alternatives. Conceptual metabolism meets the same pull from the other end: the pre-understanding standpoint has become a distant one, simulable from outside but resistant to occupation.
+
+The [question formation void](/voids/question-formation-void/) reads the retrospective lift ("oh, *that* is what I was trying to ask") as a sign that a question had been unformulable, while conceding that the lift is consistent with vocabulary acquisition. This void adds a second caution: the report comes from the reorganised standpoint, so on its own it cannot show what the earlier standpoint lacked.
+
+[Conceptual impossibility](/voids/conceptual-impossibility/) describes thought hitting a wall when incompatible properties are held in one content. Explanatory coexistence holds rival theories at once, their conflict measured as slower verification and recruited inhibition, and no study above asked whether subjects meet that wall. The question bears on that article's falsifier, which counts neural inhibition among content-blind mechanisms: coexistence recruits that domain-general inhibition where two contents conflict, so a wall found there would favour the falsifier, and its absence would suggest that conflict plus inhibition does not raise one.
 
 ## What Would Challenge This View
 
-Three results bear on the void, and differently on its two readings. **Extinction and reversion** (Smedslund's paradigm) show the earlier strategy persists and can be re-engaged; this already defeats the consumption reading, which the Map does not hold. **Interference and inhibition** results (Mason and Zaccoletti; Shtulman and Valcarcel) show the same persistence in adults and leave the access reading untouched. Both are behavioural reactivation, and settle nothing about qualitative reinstatement either way.
+Three results bear on the void, and differently on its two readings. **Extinction and reversion** (Smedslund's paradigm) show the earlier strategy persists and can be re-engaged; this already defeats the consumption reading, which the Map does not hold. **Interference and inhibition** results (Mason and Zaccoletti; Shtulman and Valcarcel) show the same persistence from school into adulthood and leave the access reading untouched. Both concern persistence and reactivation, and settle nothing about qualitative reinstatement either way.
 
 What would weaken the access reading is a **demonstration of graded re-access**. Asking for a naive report with no trace of later knowledge showing through is no test at all: it requires the subject to stop being someone who has learned, so nothing a hostile party could produce would satisfy it. The satisfiable form is comparative — profile a person before learning across independent channels (discrimination, response profile, confidence, verbal structure, neural pattern), profile them again while they still hold the new propositional knowledge, and ask how far the later profile converges on their own earlier one — against a control who let the same interval pass without acquiring the concept. That control is what would settle the discriminator left open above, since without it the design measures elapsed time rather than understanding. Convergence across several channels at once would be qualitative reinstatement, and the void would collapse into ordinary retrieval difficulty; divergence that exceeds the control's would support it. The study has not been run.
 

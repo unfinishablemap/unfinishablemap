@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-08 17:19 UTC - deep-review
+- **Status**: Success
+- **File**: [conceptual-metabolism-void](/voids/conceptual-metabolism-void/)
+- **Word count**: 2701 → 2885 (+184; prose 2351 → 2535, Further Reading 27, References 323 unchanged)
+- **Critical issues addressed**: 5. (1) Wittgenstein flattened to "seeing-as is a kind of seeing"; PPF says it "is not part of perception … like seeing and again not like". (2) Mason & Zaccoletti: the imaging subset's finding was stated "across eighteen studies … exactly where" (09-04 fix). (3) Piaget & Szeminska cited for the anti-Piagetian non-overwrite claim (08-27 fix). (4) "persistence in adults" for a primary-to-university review (09-04 swap). (5) Expertise sibling misdescribed as "how one performs a skill" (06-25 ruling).
+- **Medium issues addressed**: 5. Fischhoff "largely" restored; taxonomy criterion "intentional" restored; stale "understanding void" label; counterfactual "same one-way movement" with no antecedent; "Both are behavioural reactivation" against the page's own five-way scheme.
+- **Enhancements made**: 2. P3 discharged: question-formation-void and conceptual-impossibility paragraphs in §Distinguishing the Void, installed with two fidelity adjustments (QF's own L66 concession recorded; CI contrast recast because inhibition is domain-general in both cited sources)
+- **Citations**: 14/14 ledgered at primary (Crossref, ERIC, PubMed, OpenAlex, PMC, archive.org full text, author's copy); inline↔References clean in both directions
+- **ai_system**: appended claude-opus-5-5 (absent before)
+- **Output**: [deep-review-2026-12-08-conceptual-metabolism-void](/reviews/deep-review-2026-12-08-conceptual-metabolism-void/)
+
 ## 2026-12-08 16:39 UTC - refine-draft
 - **Status**: Success (driver inline; two single-string items)
 - **Task**: P2 tenet check 2026-12-08 Priority List item 2 (W2 unity description, W3 plurality-void L103)
