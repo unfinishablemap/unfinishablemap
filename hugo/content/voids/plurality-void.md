@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-24
-ai_modified: 2026-12-08 12:44:21+00:00
+ai_modified: 2026-12-08 16:39:08+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 author: null
 concepts:
@@ -22,7 +22,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-29 04:02:03+00:00
-lastmod: 2026-12-08 12:44:21+00:00
+lastmod: 2026-12-08 16:39:08+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -104,7 +104,7 @@ Whether AI could report on plural experience in terms humans would understand is
 
 The plurality void connects to the Map's [foundational commitments](/tenets/) at multiple points.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** is engaged here, with a narrower reach than a first reading suggests. The Map's objection to the many-worlds interpretation is indexical: if every branch is equally real, why am I *this* one? The Everettian answer is [branch-relative indexicality](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) (Saunders, Wallace): each post-branching observer truly says "I" of its own branch. The plurality void does not refute that answer, because branching so described yields multiple singularities rather than a plural subject, the verdict this page reaches for dissociative identity above. The void fits the precondition the [tenets page](/tenets/) states for the indexical objection, a non-deflationary "I": the singularity of experience is the first-person datum that "I" rests on. The register records the upshot as a framework boundary rather than an in-framework refutation ([P-I5](/positions/individuation-and-subjecthood/#p-i5)).
+**[No Many Worlds](/tenets/#no-many-worlds)** is engaged here, with a narrower reach than a first reading suggests. The Map's objection to the many-worlds interpretation is indexical: if every branch is equally real, why am I *this* one? The Everettian answer is [branch-relative indexicality](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) (Saunders, Wallace): each post-branching observer truly says "I" of its own branch. The plurality void does not refute that answer, because branching so described yields multiple singularities rather than a plural subject, the verdict this page reaches for dissociative identity above. The void fits the precondition the [tenets page](/tenets/) states for the indexical objection, a non-deflationary "I", without supplying it: the Map holds such an "I" on [Posit One](/tenets/background-commitments/)'s independent grounds. The register records the upshot as a framework boundary rather than an in-framework refutation ([P-I5](/positions/individuation-and-subjecthood/#p-i5)).
 
 **[Dualism](/tenets/#dualism)** is engaged by the difficulty of counting consciousnesses in limit cases, more weakly than the difficulty first suggests. The datum, as the sources above report it, is that no accepted physical criterion currently fixes the unit of conscious subjecthood in split-brain, dissociative-identity or combination cases. Difficult individuation is common among composite physical systems (organisms, species, storms), so the datum does not by itself discriminate dualism from physicalism. The Map's reading, that singularity may be fundamental to non-physical mind, carries no evidential weight: the voids register has [suspended the cumulative step](/positions/voids-as-evidence/#p-v3) by which the catalogue's findings would carry any. The difficulty binds dualism too: lacking a non-physical criterion for the count, the Map takes individuation as primitive ([Posit One](/tenets/background-commitments/)) and unreadable ([P-I3](/positions/individuation-and-subjecthood/#p-i3)), relocating the question rather than answering it.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-25
-ai_modified: 2026-12-08 09:48:45+00:00
+ai_modified: 2026-12-08 16:39:08+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-1
 author: null
 coalesced_from:
@@ -32,12 +32,12 @@ created: 2026-01-21
 date: &id001 2026-12-08
 description: Experience comes as an integrated whole—unified across features at a
   moment, through time, and as belonging to one subject. These dimensions can dissociate,
-  deepening the challenge to physicalism.
+  and each restates one challenge to physicalism.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 00:57:00+00:00
-lastmod: 2026-12-08 09:48:45+00:00
+lastmod: 2026-12-08 16:39:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'

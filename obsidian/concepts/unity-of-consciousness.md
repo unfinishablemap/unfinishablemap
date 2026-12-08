@@ -1,10 +1,10 @@
 ---
 title: "The Unity of Consciousness"
-description: "Experience comes as an integrated whole—unified across features at a moment, through time, and as belonging to one subject. These dimensions can dissociate, deepening the challenge to physicalism."
+description: "Experience comes as an integrated whole—unified across features at a moment, through time, and as belonging to one subject. These dimensions can dissociate, and each restates one challenge to physicalism."
 created: 2026-01-21
 modified: 2026-12-08
 human_modified:
-ai_modified: 2026-12-08T09:48:45+00:00
+ai_modified: 2026-12-08T16:39:08+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"

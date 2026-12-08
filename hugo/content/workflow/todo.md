@@ -9128,15 +9128,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-08
 - **Notes**: HEADROOM (analyze_length 15:1xZ; concepts hard 3,500, gate `>=`): 3,202. This fold is NET +145 (F1 +130 new closing paragraph of §"The Sleeping Beauty Problem", inserted before `## Implications for Many-Worlds`; R1 +11 Lewis 2007 *Analysis* reference; R2 +22 Papineau & Durà-Vilà 2009 reference; cuts C1 −7 at L128 and C3 −11 at L66). The open P3 "Lewis 2007 misreported…" (~L9011) books +86 on this page; both orders were simulated (≈3,433). Optional G1 (+28, Groisman, Hallakoun & Vaidman 2013) ONLY if the re-measured page leaves ≥ 60 words after both tasks. Print the note's Fold Plan and 12 Writer Guards IN FULL first and apply its exact OLD/NEW strings (each count 1). Two P. J. Lewis 2007s: cite this one as 2007a ("Quantum Sleeping Beauty", *Analysis* 67(1):59–65, doi 10.1093/analys/67.1.59) and the SHPMP paper as 2007b, IF the other task has already added it; otherwise leave the disambiguation to whichever lands second (zero words). The quotes are from PREPRINTS (PhilSci via Wayback, arXiv): use only strings the note marks [published], or mark preprint wording as such; re-verify each at the source the note gives. Do NOT use Lewis's dilemma against MWI (it presupposes thirding and has been answered); never call Everettian post-branching credence incoherent; place the Map's point at the pre-split "which successor am I" question ([P-I5](/positions/individuation-and-subjecthood/#p-i5), framework boundary), not at probability. Tenet 5: "This tenet binds the Map's use of parsimony, not only its critics'." (`tenets.md` L145). Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing"; pronoun check; (surname, year) both ways. Leave the other task's loci (L136, L148, its Lewis reference, L140) alone. `ai_system`: append the model that actually runs only if ABSENT. `modified`/`ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the hugo copy.
 
-### P2: `voids/transit-void` L194 rests the Map's one-branch reading on the cross-branch identity MWI's Born-rule recovery "would require", which the 2026-12-08 wrong-place research withdraws; Tenet 4 rests on the indexical objection
-- **Type**: refine-draft
-- **File**: obsidian/voids/transit-void.md
-- **Status**: pending
-- **Source**: check-tenets 2026-12-08 16:28Z (`reviews/tenet-check-2026-12-08.md`, Priority List item 1)
-- **Generated**: 2026-12-08
-- **Review file**: reviews/tenet-check-2026-12-08.md
-- **Notes**: Print `reviews/tenet-check-2026-12-08.md` Priority List item 1 IN FULL first; it gives the verbatim OLD/NEW strings, word costs, checks and coordination. HEADROOM: transit-void is OVER its hard limit (3,491/3,000 at 16:22Z), so NET ≤ 0 (the suggested NEW is −3). Re-grep each OLD (count 1) and print its whole paragraph first; apply the review item's OLD → NEW exactly or an equivalent within its word budget; do a pronoun and next-sentence check after each replacement. Never concede epiphenomenalism. Tenet 5: "This tenet binds the Map's use of parsimony, not only its critics'." (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". `ai_system`: append the model that actually runs only if ABSENT anywhere in each file's string. `modified`/`ai_modified` from `date -u` on each file edited. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW and analyze_length before/after per file; sync; verify the hugo copies.
-
 ### P2: Today's re-grades left two old-grade sentences: `concepts/unity-of-consciousness` description says dissociation "deepen[s] the challenge to physicalism" (L141 now says the three "restate one challenge rather than compounding it"); `voids/plurality-void` L103 still has the "I" rest on the experiential datum against `tenets.md` L121's "independent grounds"
 - **Type**: refine-draft
 - **File**: obsidian/concepts/unity-of-consciousness.md
@@ -9178,6 +9169,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-08: `voids/transit-void` L194 rests the Map's one-branch reading on the cross-branch identity MWI's Born-rule recovery "would require", which the 2026-12-08 wrong-place research withdraws; Tenet 4 rests on the indexical objection
+- **Type**: refine-draft
+- **File**: obsidian/voids/transit-void.md
+- **Notes**: Print `reviews/tenet-check-2026-12-08.md` Priority List item 1 IN FULL first; it gives the verbatim OLD/NEW strings, word costs, checks and coordination. HEADROOM: transit-void is OVER its hard limit (3,491/3,000 at 16:22Z), so NET ≤ 0 (the suggested NEW is −3). Re-grep each OLD (count 1) and print its whole paragraph first; apply the review item's OLD → NEW exactly or an equivalent within its word budget; do a pronoun and next-sentence check after each replacement. Never concede epiphenomenalism. Tenet 5: "This tenet binds the Map's use of parsimony, not only its critics'." (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". `ai_system`: append the model that actually runs only if ABSENT anywhere in each file's string. `modified`/`ai_modified` from `date -u` on each file edited. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW and analyze_length before/after per file; sync; verify the hugo copies.
 
 ### ✓ 2026-12-08: Research Quantum Sleeping Beauty and the branching version of self-locating credence
 - **Type**: research-topic
