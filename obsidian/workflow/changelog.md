@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T02:02:46+00:00
+ai_modified: 2026-12-08T03:01:41+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 03:01 UTC - research-topic
+- **Status**: Success
+- **Topic**: Confirmation in an Everettian multiverse: Greaves and Myrvold, "Everett and Evidence" (P3 harvested from `reviews/optimistic-2026-12-08-indexical-identity-and-no-mwi-wing` Uncovered Subject 2)
+- **Output**: [[research/greaves-myrvold-everett-and-evidence-2026-12-08]]
+- **Recommended action**: fold (topics and concepts at cap). Fold 1 rewrites PP §"Betting Behaviour Does Not Explain Frequencies" (L82–L88; new heading "Betting, Frequencies, and Confirmation"), adds the G&M reference, and funds it with 8 cuts/calibrations at L40/L54/L56×2/L66/L92/L96/L146. Every OLD has count 1 and is disjoint from the Lewis P3 and the wrong-place Fold 1. Net −2 (3,981 → 3,979); with both other sets, 3,995 in all six orders (scratch simulation). Optional O1 (L138, −2) and reserve R1 (−7).
+- **Key finding**: G&M (PhilSci 4222 preprint, read in full) give a theory-neutral confirmation account: Born frequencies confirm Born branch weights "in the same way" as Born chances. They concede that they derive no Born rule, claim only that Everett is "no worse off", and rank the distributive-justice objection "the most serious". The account answers PP L86's form of Albert's objection by parity (no probabilistic theory entails its frequencies). It does not answer Albert's own complaint, made by name in the same volume, that betting in fission "has nothing whatsoever to do with guessing at whether or not" an outcome occurs (secondary, via Tappenden and Dawid & Thébault). Kent: "a caring measure is not necessarily an explanatory counting measure" (arXiv v1 and v3). The dispute is contested. It barely bears on the Map's indexical reason: G&M need no cross-branch identity (§3 admits payoffs to heirs and absent agents), and if they succeed Born statistics cannot decide between many-worlds and collapse. The one contact point is Adlam (2014): "an irreducibly indexical component".
+- **Side findings**: PP L88's "Wallace (2012, ch. 6) … functionalist semantics" is unverified, and ch. 6 is "Everettian Statistical Inference" (Crossref; D&T quote its p. 210 for the confirmation claim), so Fold 1c removes it; MW L102, QPC L77 and MA L104/L114 restate the gap without the reply (report only); PP L72 "rigorous" vs MA L110 Mandolesi; Adlam 2014 and Price's distributive-justice argument uncited; the companion note's Guard 12 (G&M §3 impersonal detachment) is now verified.
+- **Sources consulted**: 12 (G&M preprint via Wayback; Kent arXiv v1+v3; Adlam arXiv; Dawid & Thébault published PDF; Tappenden PhilSci preprint via Wayback; March 2024 preprint via Wayback; Crossref for the G&M, Albert, Kent, Wallace 2012 chapters, Read 2018, Adlam 2014/2025 and D&T; OpenAlex abstracts for Bradley 2011, Wilson 2014 and March 2024). Albert 2010 was not reachable at source.
+- **Scope**: research note only; no content page or todo.md edited; not committed
 
 ## 2026-12-08 02:02 UTC - research-topic
 - **Status**: Success
