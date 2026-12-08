@@ -1,14 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08 15:31:29+00:00
+ai_modified: 2026-12-08 15:39:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-08'
-lastmod: 2026-12-08 15:31:29+00:00
+lastmod: 2026-12-08 15:39:26+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-08 15:39 UTC - embed-videos
+- **Status**: Success
+- **Embedded**: 1 — `topics/covert-consciousness-and-cognitive-motor-dissociation` <- YouTube `V2OnqtA_qNI` (block after the first body paragraph; `embedded_videos` frontmatter recorded by the script)
+- **Errors**: 0
 
 ## 2026-12-08 15:31 UTC - research-topic
 - **Status**: Success

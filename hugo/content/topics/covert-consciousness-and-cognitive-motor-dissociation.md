@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-01
-ai_modified: 2026-11-24 11:02:08+00:00
+ai_modified: 2026-12-08 15:38:55.958617+00:00
 ai_system: claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 anchoring_audit_exempt: true
 author: null
@@ -17,10 +17,15 @@ description: 'What covert-consciousness figures license: CMD in roughly 15–25%
   patients without bedside command-following, each figure''s denominator and method,
   and why they do not discriminate interface from production.'
 draft: false
+embedded_videos:
+- embedded: 2026-12-08 15:38:55.958617+00:00
+  id: V2OnqtA_qNI
+  source: notebooklm/0221-01-covert-consciousness-and-cognitive-motor-dissociation
+  url: https://www.youtube-nocookie.com/embed/V2OnqtA_qNI
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-01 17:29:51+00:00
-lastmod: 2026-11-24 11:02:08+00:00
+lastmod: 2026-12-08 15:38:55.958617+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -37,6 +42,12 @@ topics:
 Cognitive motor dissociation (CMD) is a positive response on a task-based fMRI or EEG command-following test in a patient who shows no command-following at the bedside. The figures license one calibrated statement: bedside behaviour misses volitional cognition in roughly 15–25% of patients without observable command-following, depending on cohort and method, and in about 20% of the clinically unconscious (coma or the vegetative state) in the best cohort to date. A negative test shows almost nothing, because the same tests fail in most patients who demonstrably can follow commands, so the true prevalence of covert consciousness is unknown. CMD is detected *by* preserved, task-specific brain activity, so the figures do not show consciousness outrunning its neural basis; production (physicalist) readings of the mind–brain relation explain them, and interface readings accommodate them by positing output-side damage. The Unfinishable Map reads CMD as decisive against inferring absent experience from absent behaviour, and as compatible with its own interface reading without discriminating it from production.
 
 Restated from memory, the numbers drift in three ways: the 25% figure attached to the wrong denominator, the separate ~40% behavioural-misdiagnosis rate read as covert consciousness, and a neural-marker inference reported as observed awareness. The [numbers table](#the-numbers-and-their-denominators) fixes the first; [misdiagnosis is a different finding](#misdiagnosis-is-a-different-finding) (explained below) the second.
+
+<details class="yt-embed" data-video-id="V2OnqtA_qNI">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/V2OnqtA_qNI">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Numbers and Their Denominators {#the-numbers-and-their-denominators}
 

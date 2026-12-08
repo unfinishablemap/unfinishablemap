@@ -45,12 +45,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **Source**: research-harvest
 - **Generated**: 2026-12-08
 
-### P3: Research Quantum Sleeping Beauty and the branching version of self-locating credence
-- **Type**: research-topic
-- **Notes**: Harvested from the review corpus (optimistic-2026-12-08-indexical-identity-and-no-mwi-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-08-indexical-identity-and-no-mwi-wing Uncovered Subject 3: P. J. Lewis (2007), 'Quantum Sleeping Beauty', Analysis 67(293), with Papineau & Durà-Vilà's replies (Analysis 69(1), 2009); Sebens & Carroll §4.2 claim their Strong ESP explains why the thirder answer holds in one quantum variant and the halfer in another. concepts/indexical-knowledge-and-identity L120–L130 treats Sleeping Beauty as the test case for self-locating credence but never runs the branching version, which is where the Map's indexical argument operates. 'Quantum Sleeping Beauty' / 'Durà-Vilà' 0/0 everywhere. Fold host: IK §'The Sleeping Beauty Problem'. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/quantum-sleeping-beauty-2026-12-08.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'quantum-sleeping-beauty' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
-- **Source**: research-harvest
-- **Generated**: 2026-12-08
-
 ### P3: Research Cases of the reincarnation type and their evidential standing
 - **Type**: research-topic
 - **Notes**: Harvested from the review corpus (optimistic-2026-12-04-survival-and-filter-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-04-survival-and-filter-wing Uncovered Subject 3: Stevenson (1966) and Matlock (2024, JSE 38(3):380-398); 'reincarnation' has 1 live hit (an option list). The cases are content-importing, so the firewall makes them disconfirmatory if confirmed, which the death hub does not say. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/cases-of-the-reincarnation-type-2026-12-04.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'cases-of-the-reincarnation-type' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
@@ -9136,6 +9130,10 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-08: Research Quantum Sleeping Beauty and the branching version of self-locating credence
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-12-08-indexical-identity-and-no-mwi-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-08-indexical-identity-and-no-mwi-wing Uncovered Subject 3: P. J. Lewis (2007), 'Quantum Sleeping Beauty', Analysis 67(293), with Papineau & Durà-Vilà's replies (Analysis 69(1), 2009); Sebens & Carroll §4.2 claim their Strong ESP explains why the thirder answer holds in one quantum variant and the halfer in another. concepts/indexical-knowledge-and-identity L120–L130 treats Sleeping Beauty as the test case for self-locating credence but never runs the branching version, which is where the Map's indexical argument operates. 'Quantum Sleeping Beauty' / 'Durà-Vilà' 0/0 everywhere. Fold host: IK §'The Sleeping Beauty Problem'. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/quantum-sleeping-beauty-2026-12-08.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'quantum-sleeping-beauty' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
 
 ### ✓ 2026-12-08: Research Multiple personality and the philosophy of mind: Braude's First Person Plural, Morton Prince's co-consciousness, and Dennett and Humphrey's Speaking for Our Selves
 - **Type**: research-topic
