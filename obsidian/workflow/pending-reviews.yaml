@@ -65,9 +65,9 @@
   prompt_summary: 'Audit plurality-void: singularity claim, cases, citations, tenet
     bracketing'
   target_filename: outer-review-2026-12-08-chatgpt-5-6-sol-pro.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-08T04:42:55.294945+00:00'
   failure_reason: null
   prompt_text: 'Please conduct an outer review of one article from The Unfinishable
     Map (https://unfinishablemap.org), a philosophy-of-mind site written from an explicitly

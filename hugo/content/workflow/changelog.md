@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-08 04:52 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (collected 04:41Z via `collect-chatgpt-review`, 2h30m after the 02:11Z commission; one complete turn, "Worked for 11m 42s"; body 41,283 chars / 5,439 words, read out via get_page_text from an in-page `<pre>`, SHA-256 matched in-page, ends at improvement 27)
+- **File**: [outer-review-2026-12-08-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-08-chatgpt-5-6-sol-pro/)
+- **Subject**: `voids/plurality-void` (recent-aged fallback); 2,800/3,000 by analyze_length
+- **Claims verified**: 9 sources at primary or publisher (de Haan 2020 PMC full text; Pinto 2017, Reinders 2012, Schlesselmann 2026, Kajimura 2026 at PubMed; Santander 2025 PMC full text; Sperry 1968 Harvey Lecture scan, p. 318; Schrödinger *What is Life?* Epilogue; Millière 2020 at Crossref), plus [P-I3](/positions/individuation-and-subjecthood/#p-i3) and seven live-page loci by grep. 26 findings adjudicated: 13 confirmed, 7 partly, 6 rejected or already covered.
+- **High-value findings**: (1) L77 credits de Haan et al. with pushing Nagel "further" to "a non-whole number of conscious agents", but de Haan report it as Nagel's and Perry's suggestion, conditional on intermediate results; this was introduced by the 11-29 fix. (2) L77 "the evidence has not settled on a whole number" reads against [P-I3](/positions/individuation-and-subjecthood/#p-i3) (count determinate, not readable). (3) L51 presents Coleman's exclusivity premise as "the logical structure". (4) DID co-consciousness omitted. (5) The Sperry References caveat is stale: the sentence is at *Harvey Lectures* 62 (1968), p. 318, which also settles the open Sperry task.
+- **Tasks generated**: 2 (P2: 1, `voids/plurality-void` calibration and source fixes, todo L9090, cap net +80; P3: 1, reciprocal links from personal-identity, split-brain-consciousness and combination-problem, L9111). Addenda: Sperry/Pinto P3 (L8312: date settled at primary), plurality research-notes P3 (L8330: exact de Haan attribution), unity-of-consciousness P3 (L8977: L67 and L99), NEEDS-HUMAN bedrock immunity (L1133: new instance).
+- **Rejected**: the selfless-consciousness section (11-29 bedrock; deflation slot filled), Santander on this page, the cosmopsychism recast, challenge conditions (carried by the register), and the reviewer's stale "strongest reasons" paraphrase of the unity page.
+- **Pending entry**: `outer-review-2026-12-08-chatgpt-5-6-sol-pro.md` marked `collected`; review file `outer_review_status: processed`
+
 ## 2026-12-08 03:53 UTC - deep-review
 - **Status**: Success
 - **File**: [boredom-void](/voids/boredom-void/) (driver-selected; the deep-review pool excludes voids; first deep review; prior lens [pessimistic-2026-11-03-boredom-void](/reviews/pessimistic-2026-11-03-boredom-void/))
