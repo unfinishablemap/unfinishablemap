@@ -9074,51 +9074,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: research notes are not length-gated; the sibling fix is word-neutral ("in experiments" → "in one experiment").
 - **Notes**: TWO FILES; report each by name. Read the live `voids/boredom-void` and the review's defect table first. Hatano et al. 2022 (preprint https://centaur.reading.ac.uk/107333/1/preprint_revised.pdf): only Experiment 5 (63 Japanese undergraduates; 87% preferred the news-checking lottery) tested the choice. Buttrick et al. 2019 replicated the doing-vs-thinking preference, not the shock result. Williams 1973's quote: use the comma form from the essay reproduction the review names, not the IEP form. In the note add a dated "Corrections (2026-12-08)" block and fix the loci in place; do not edit the article. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u` on each file; `ai_system`: append the model that actually runs only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the hugo copies.
 
-### P2: Update `topics/bacterial-chemotaxis-and-minimal-biogenic-cognition` citations — 1 2020s paper missing: a 2026 single-cell learning result gives bacterial memory a third, ribosome-borne timescale that §Two Memories has no slot for
-- **Type**: refine-draft
-- **File**: obsidian/topics/bacterial-chemotaxis-and-minimal-biogenic-cognition.md
-- **Status**: pending
-- **Source**: literature-drift-audit
-- **Generated**: 2026-12-08
-- **Notes**: From literature-drift audit 2026-12-08 (Audit One of [calibration-audit-triple](/project/calibration-audit-triple/)). Outcome: drift-flagged on check 1, with one verified in-window paper to integrate. Check 2 fell one short (1 counted against a threshold of 2). Check 3 is clean.
-  **LENGTH.** `analyze_length` is **3,011** words. That count is body-only and includes the References and Further Reading lists. The topics hard gate is **4,000**, and it fires at `>=`. Headroom is 4,000 − 1 − 3,011 = **988**. **Net-word budget: +120 to +220 words in total, including the new reference entry (about 30 words). Hard cap: +300 net.** Re-measure with `tools.curate.length.analyze_length` after editing and report both figures.
-  **Check 1 (median-year lag).** The page has 12 non-self references, with a median year of **2014.5**. That is 11.5 years behind `ai_modified` 2026-11-03. With the three pre-2000 founding references set aside, the median is 2020, a lag of 6. The threshold is 5. ⚠️ The 09-08 audit's caveat still holds. The lag comes from correct primary sources: Berg & Brown 1972, Macnab & Koshland 1972, Koshland 1977, Berg 2004, and Lyon 2006/2015. **Do NOT replace, modernise or drop any of them.**
-  **Carry-over.** Both papers from the 09-08 audit are now installed: Nesin & Chandrankunnel 2025 is ref 8 and Dodig-Crnkovic 2026 is ref 3. Do not re-add them or re-argue them.
-  **The paper.** It was verified at Crossref and OpenAlex on 2026-12-08, and the abstract was read from the Crossref record (CC BY 4.0). It is not yet cited: the article has 0 hits for Kratz, Banerjee, ribosom, power-law and 5zbg, against positive controls Nesin 2 and Neumann 2. The corpus has 0 hits for Kratz or 5zbg.
-  1. **Kratz, J. C., Wang, H., Si, F., & Banerjee, S. (2026). "Multi-Timescale Adaptation and Emergent Learning in Single Bacterial Cells." *PRX Life* 4(2):023015. doi:10.1103/5zbg-8vll** (published 2026-05-15). The preprint is bioRxiv doi:10.1101/2025.04.26.650739, titled "Power-law memory governs bacterial adaptation and learning in fluctuating environments". Cite the PRX Life version.
-     - *Method:* single *E. coli* cells were tracked on a microfluidic platform under fluctuating nutrient conditions.
-     - *Main finding:* cells "integrate their environmental history to tune their future growth". The adaptation is scale-free: "a memory that stretches across multiple timescales, from minutes to hours". Fractional-order dynamics model it as "a dynamic, power-law memory".
-     - *Mechanism:* the memory "emerges naturally from the cell's internal machinery, specifically a heterogeneous population of ribosomes that react at different speeds".
-     - *Analogy:* the authors map the reaction network onto "the logic of artificial recurrent neural networks".
-  **Where it lands: §Two Memories (L51–58).** That section divides single-cell memory into two kinds:
-  - receptor-methylation memory, which lasts seconds;
-  - epigenetic DNA-methylation memory, which lasts generations.
-  L56 ties the generational channel to DNA: "a *different* molecule (DNA, not receptor protein)". Kratz et al. report a third mechanism on a third timescale. It is growth-physiology memory, lasting minutes to hours, carried by ribosome composition. It belongs to neither receptor protein nor DNA. Add it as a third bullet or a closing sentence, and keep it separate from the chemotactic memory, as the section already does for the other two. The L55 scoping stays: the chemotactic memory is "the one meant whenever this article speaks of bacterial 'memory'". An optional second home is L64, where Lyon lists "learning, anticipation" among bacterial capacities. If it fits cheaply, add a sentence there.
-  **Which way the evidence cuts.** The paper strengthens the competency side. Its own words are "sophisticated learninglike behavior" and "learning in non-neuronal systems", and a CBC or biogenic reader will cite it. It also fits the article's thesis, because the mechanism is specified down to ribosome kinetics. State both, and give the competency reading at full strength (L78: "It deserves statement at full strength rather than caricature").
-  - Do not treat the paper as evidence that nothing is felt. Tenet 5 is symmetric (tenets.md L145: "This tenet binds the Map's use of parsimony, not only its critics'").
-  - Do not upgrade the competency claim beyond the abstract's "learninglike".
-  **⚠️ VERIFY FIRST: the claim that the memory crosses generations.** "That memory can even persist across generations", and inherited proteins reaching "daughter and granddaughter cells", come from the CMU press release of 2026-06-10, which quotes Kratz. **They are NOT in the abstract.**
-  - This run could not open the full text. curl got a 403 from APS and from bioRxiv, and Europe PMC holds the preprint as PPR1012770 with no full text.
-  - Either verify the claim in the paper's own text or limit the article's wording to the abstract's "minutes to hours".
-  - Never cite the press release.
-  **Record-claim check (check 3): clean.** `find_superlative_claims` returns 0. A hand check found no superseded record:
-  - L36 "one of the most completely characterised signal-transduction pathways in biology";
-  - L28 "one molecularly characterised signalling pathway", which is true of *E. coli* chemotaxis;
-  - L40 "Two 1972 papers established this";
-  - L86 "the lowest rung the ladder has".
-  The §Two Memories gap is a completeness problem, not a superseded record.
-  **Surfaced but NOT counted. Do not add these:**
-  - Chatterjee, da Silveira & Kafri 2011, *PLoS Comput Biol* 7:e1002283, doi 10.1371/journal.pcbi.1002283. Outside the window, and consistent with the page's "seconds".
-  - Dinet, Michelot, Herrou & Mignot 2021, *Phil Trans R Soc B* 376:20190755, doi 10.1098/rstb.2019.0755 (*Myxococcus*). Outside the window, and consistent with the page.
-  - arXiv 2403.11911. A preprint with an engineering frame.
-  - Lyon 2015. Already cited as ref 6.
-  **GUARDS:**
-  - *References.* The list is alphabetical, so Kratz goes after Koshland (ref 4) and before Lyon 2006. Renumber the list after it; inline citations are author-year, so renumbering breaks nothing. Do not touch the `Southgate, A. & Oquatre-huit, C.` entry: it is the house AI-pseudonym convention.
-  - *Evidential tier.* Leave the L92 five-tier placement sentence alone. How the scale is cited belongs to the NEEDS-HUMAN governance task at todo.md L898. Do not raise or lower the bacterial rung's calibration because of a new citation (see [evidential-status-discipline](/project/evidential-status-discipline/)).
-  - *Content.* Never concede epiphenomenalism.
-  - *Style.* Do not use the "This is not X. It is Y." construct or the word "load-bearing".
-  - *Frontmatter.* Set `ai_modified` from `date -u`. In `ai_system`, append the executing model only if it appears nowhere in the string. Do not copy a model name from this note.
-
 ### P2: `voids/plurality-void` findings only the 2026-12-08 Claude outer review raised: the Hogan craniopagus twins, the nearest real candidate for one experience shared across subjects, never appear; L75 cites Schechter (2018) for a ground the SEP renders without a year and that the 2018 book "hardly discusses" (NDPR); L57 puts Dennett's "unified subject" in quotation marks no ledger has located
 - **Type**: refine-draft
 - **File**: obsidian/voids/plurality-void.md
@@ -9165,6 +9120,48 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-08: Update `topics/bacterial-chemotaxis-and-minimal-biogenic-cognition` citations — 1 2020s paper missing: a 2026 single-cell learning result gives bacterial memory a third, ribosome-borne timescale that §Two Memories has no slot for
+- **Type**: refine-draft
+- **File**: obsidian/topics/bacterial-chemotaxis-and-minimal-biogenic-cognition.md
+- **Notes**: From literature-drift audit 2026-12-08 (Audit One of [calibration-audit-triple](/project/calibration-audit-triple/)). Outcome: drift-flagged on check 1, with one verified in-window paper to integrate. Check 2 fell one short (1 counted against a threshold of 2). Check 3 is clean.
+  **LENGTH.** `analyze_length` is **3,011** words. That count is body-only and includes the References and Further Reading lists. The topics hard gate is **4,000**, and it fires at `>=`. Headroom is 4,000 − 1 − 3,011 = **988**. **Net-word budget: +120 to +220 words in total, including the new reference entry (about 30 words). Hard cap: +300 net.** Re-measure with `tools.curate.length.analyze_length` after editing and report both figures.
+  **Check 1 (median-year lag).** The page has 12 non-self references, with a median year of **2014.5**. That is 11.5 years behind `ai_modified` 2026-11-03. With the three pre-2000 founding references set aside, the median is 2020, a lag of 6. The threshold is 5. ⚠️ The 09-08 audit's caveat still holds. The lag comes from correct primary sources: Berg & Brown 1972, Macnab & Koshland 1972, Koshland 1977, Berg 2004, and Lyon 2006/2015. **Do NOT replace, modernise or drop any of them.**
+  **Carry-over.** Both papers from the 09-08 audit are now installed: Nesin & Chandrankunnel 2025 is ref 8 and Dodig-Crnkovic 2026 is ref 3. Do not re-add them or re-argue them.
+  **The paper.** It was verified at Crossref and OpenAlex on 2026-12-08, and the abstract was read from the Crossref record (CC BY 4.0). It is not yet cited: the article has 0 hits for Kratz, Banerjee, ribosom, power-law and 5zbg, against positive controls Nesin 2 and Neumann 2. The corpus has 0 hits for Kratz or 5zbg.
+  1. **Kratz, J. C., Wang, H., Si, F., & Banerjee, S. (2026). "Multi-Timescale Adaptation and Emergent Learning in Single Bacterial Cells." *PRX Life* 4(2):023015. doi:10.1103/5zbg-8vll** (published 2026-05-15). The preprint is bioRxiv doi:10.1101/2025.04.26.650739, titled "Power-law memory governs bacterial adaptation and learning in fluctuating environments". Cite the PRX Life version.
+     - *Method:* single *E. coli* cells were tracked on a microfluidic platform under fluctuating nutrient conditions.
+     - *Main finding:* cells "integrate their environmental history to tune their future growth". The adaptation is scale-free: "a memory that stretches across multiple timescales, from minutes to hours". Fractional-order dynamics model it as "a dynamic, power-law memory".
+     - *Mechanism:* the memory "emerges naturally from the cell's internal machinery, specifically a heterogeneous population of ribosomes that react at different speeds".
+     - *Analogy:* the authors map the reaction network onto "the logic of artificial recurrent neural networks".
+  **Where it lands: §Two Memories (L51–58).** That section divides single-cell memory into two kinds:
+  - receptor-methylation memory, which lasts seconds;
+  - epigenetic DNA-methylation memory, which lasts generations.
+  L56 ties the generational channel to DNA: "a *different* molecule (DNA, not receptor protein)". Kratz et al. report a third mechanism on a third timescale. It is growth-physiology memory, lasting minutes to hours, carried by ribosome composition. It belongs to neither receptor protein nor DNA. Add it as a third bullet or a closing sentence, and keep it separate from the chemotactic memory, as the section already does for the other two. The L55 scoping stays: the chemotactic memory is "the one meant whenever this article speaks of bacterial 'memory'". An optional second home is L64, where Lyon lists "learning, anticipation" among bacterial capacities. If it fits cheaply, add a sentence there.
+  **Which way the evidence cuts.** The paper strengthens the competency side. Its own words are "sophisticated learninglike behavior" and "learning in non-neuronal systems", and a CBC or biogenic reader will cite it. It also fits the article's thesis, because the mechanism is specified down to ribosome kinetics. State both, and give the competency reading at full strength (L78: "It deserves statement at full strength rather than caricature").
+  - Do not treat the paper as evidence that nothing is felt. Tenet 5 is symmetric (tenets.md L145: "This tenet binds the Map's use of parsimony, not only its critics'").
+  - Do not upgrade the competency claim beyond the abstract's "learninglike".
+  **⚠️ VERIFY FIRST: the claim that the memory crosses generations.** "That memory can even persist across generations", and inherited proteins reaching "daughter and granddaughter cells", come from the CMU press release of 2026-06-10, which quotes Kratz. **They are NOT in the abstract.**
+  - This run could not open the full text. curl got a 403 from APS and from bioRxiv, and Europe PMC holds the preprint as PPR1012770 with no full text.
+  - Either verify the claim in the paper's own text or limit the article's wording to the abstract's "minutes to hours".
+  - Never cite the press release.
+  **Record-claim check (check 3): clean.** `find_superlative_claims` returns 0. A hand check found no superseded record:
+  - L36 "one of the most completely characterised signal-transduction pathways in biology";
+  - L28 "one molecularly characterised signalling pathway", which is true of *E. coli* chemotaxis;
+  - L40 "Two 1972 papers established this";
+  - L86 "the lowest rung the ladder has".
+  The §Two Memories gap is a completeness problem, not a superseded record.
+  **Surfaced but NOT counted. Do not add these:**
+  - Chatterjee, da Silveira & Kafri 2011, *PLoS Comput Biol* 7:e1002283, doi 10.1371/journal.pcbi.1002283. Outside the window, and consistent with the page's "seconds".
+  - Dinet, Michelot, Herrou & Mignot 2021, *Phil Trans R Soc B* 376:20190755, doi 10.1098/rstb.2019.0755 (*Myxococcus*). Outside the window, and consistent with the page.
+  - arXiv 2403.11911. A preprint with an engineering frame.
+  - Lyon 2015. Already cited as ref 6.
+  **GUARDS:**
+  - *References.* The list is alphabetical, so Kratz goes after Koshland (ref 4) and before Lyon 2006. Renumber the list after it; inline citations are author-year, so renumbering breaks nothing. Do not touch the `Southgate, A. & Oquatre-huit, C.` entry: it is the house AI-pseudonym convention.
+  - *Evidential tier.* Leave the L92 five-tier placement sentence alone. How the scale is cited belongs to the NEEDS-HUMAN governance task at todo.md L898. Do not raise or lower the bacterial rung's calibration because of a new citation (see [evidential-status-discipline](/project/evidential-status-discipline/)).
+  - *Content.* Never concede epiphenomenalism.
+  - *Style.* Do not use the "This is not X. It is Y." construct or the word "load-bearing".
+  - *Frontmatter.* Set `ai_modified` from `date -u`. In `ai_system`, append the executing model only if it appears nowhere in the string. Do not copy a model name from this note.
 
 ### ✓ 2026-12-08: `voids/the-surplus-void` misquotes and misdates Wallace, attributes to him a "second self" conclusion he did not draw, and carries a pointer to text deleted in May
 - **Type**: refine-draft

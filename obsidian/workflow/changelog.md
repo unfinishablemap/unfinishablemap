@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T12:14:11+00:00
+ai_modified: 2026-12-08T12:44:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 12:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/plurality-void]]
+- **Task**: P2 "`voids/plurality-void` findings only the 2026-12-08 Claude outer review raised" (todo L9075; review file `reviews/outer-review-2026-12-08-claude-fable-5-2.md`, items N1, N2, N3 and ADDENDUM (i), (ii))
+- **Original score**: n/a (`scripts/curate.py` absent); targeted source-fix task.
+- **Length**: analyze_length 2,859 → 2,887 (net +28 against the task cap of +30; voids hard 3,000, gate `>=`, 113 free).
+- **N1 (Hogan twins), done, +23**: after `share one token experience (Roelofs 2019).` added "The Hogan twins, joined by a thalamic bridge, are the nearest real candidate, though disputed, and each reports from her own viewpoint ([[voids-between-minds]])." Says "candidate" and "disputed"; does not say the twins share an experience or that the case settles the void. Cochrane 2021 verified at Crossref (*Synthese* 199(1–2): 1019–1037, doi 10.1007/s11229-020-02753-6, online 2020-06-24) but NOT added: the reference (~20 words) would take the net to about +50. Deferred.
+- **N2 (Schechter ground), done, +5 (with the L75 half of (ii))**: OLD "Schechter rejects it for split-brain patients on the ground that a shared experience would belong to two subjects, defending two minds in one person (2018), while" → NEW "Schechter rejects it for split-brain patients because a shared experience would belong to two subjects (as Masrour et al. 2025 render her) and defends two minds in one person (2018), while". The ground is now routed through the SEP, and (2018) attaches only to the two-minds view. SEP "The Unity of Consciousness" §3.1.4 raw HTML (revision Mon Apr 21, 2025), re-fetched 12:39Z, count 1 each: "Although Schechter thinks that partial unity cannot be rejected on a priori grounds, she has argued that there are empirical reason against partial unity" and "E3 would belong to two numerically distinct subjects, which conflicts with the maxim that we should partially individuate experiences in terms of their subjects". No year is attached in the SEP text. Schechter 2010 (*Philosophia* 38(1): 195–216, Crossref-checked) was NOT reached: OpenAlex lists it closed with no repository copy, Semantic Scholar elides the abstract, and Springer served a JS challenge. So 2010 is not cited.
+- **N3 (Dennett), done, 0**: OLD `treats the "unified subject" as a narrative fiction` → NEW `treats the unified subject as a narrative fiction`. *Consciousness Explained* was not reachable: both archive.org scans (`consciousnessexp0000denn`, `consciousnessexp00denn`) are access-restricted, and inside-book search returned "Item not available" for the control phrase "narrative gravity" as well. That is a failed reach, not an absence.
+- **(i) Hurley 1998, done, 0**: the page uses Hurley's view at L75 through Bayne and Chalmers, who cite it "(Hurley, 1998, p165)" (consc.net `unity.pdf`, re-fetched 12:4xZ, verbatim "being partially unified isn't the sort of thing there could be anything it is like to be"). So the 1998 entry stays. OLD "Hurley's, as quoted by Bayne and Chalmers (2003), is that" → NEW "Hurley's (1998), quoted by Bayne and Chalmers (2003), is that".
+- **(ii) Masrour et al. 2025, done, −1 at L53**: OLD "(Schechter 2014, as the *Stanford Encyclopedia of Philosophy* renders her)" → NEW "(Schechter 2014, via the *Stanford Encyclopedia*, Masrour et al. 2025)". This also removes an ambiguity: References holds two SEP entries (Panpsychism 2022 and Unity 2025). "Masrour et al. 2025" now appears inline twice (L53, L75); (surname, year) matches in both directions.
+- **Not acted on (per task)**: Bayne "an air of suspicion" stays; Lockwood and Nagel stay; the DID reading stays; the changelog finding was rejected.
+- **Checks**: every 11-29 ledger quotation still counts 1; "This is not" 0; "load-bearing" 0; pronoun check done on L53, L57, L65 and L75. `ai_system` already holds claude-opus-5-5, so it was not changed.
+- **Sibling problems (not fixed)**: four References entries have no inline year. Dennett 1991 appears as "Dennett's multiple drafts model"; Saunders 2010 and Wallace 2012 appear as "(Saunders, Wallace)" at L103; Schrödinger 1944 appears only by name at L39.
+- **Published**: yes
 
 ## 2026-12-08 12:14 UTC - refine-draft
 - **Status**: Success
