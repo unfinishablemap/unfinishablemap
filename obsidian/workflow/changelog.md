@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T08:48:26+00:00
+ai_modified: 2026-12-08T09:10:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 09:10 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate; incremental re-screen against the full screen in `## 2026-12-07 07:41 UTC - coalesce`)
+- **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125. Unchanged.
+- **Delta since base `f744cd18fb`**: `git diff --diff-filter=ADR` over topics, concepts, voids, apex and `archive/` is empty. 13 pages edited (`analyze_length`, old to new): `voids/plurality-void` 2800→2859, `voids/boredom-void` 2938→2945, `voids/vitality-form-void` 2824→2957, `voids/molyneux-void` 2770→2841, `voids/stereopsis-void` 2105→2323, `concepts/unity-of-consciousness` 2778→2867, `topics/co-optimization-reply-to-the-correlation-problem` 3307→3632, `topics/anton-syndrome-and-the-sincere-report-of-seeing` 3618→3658, `topics/evolutionary-case-for-mental-causation` 3551→3567, `topics/consciousness-and-language-interface` 3991→3996, `topics/pragmatisms-path-to-dualism` 4031→3991, `topics/argument-from-reason` 3998→3998; `apex/tool-that-cannot-say-its-user` 4376→4604 (outside the coalesce pool).
+- **Recomputed pairs**: for the 12 edited pool pages, 0 fitting partners each (none newly fitting, none lost). Eleven grew or held; the one that shrank, pragmatisms-path, sits at 3991 against 3999. Top overlaps are all over the cap, e.g. `pragmatisms-path-to-dualism` + `concepts/pragmatism` (0.435, cut 3,490), `argument-from-reason` + `concepts/reasons-responsiveness` (0.354, cut 2,540), `voids/plurality-void` + `concepts/manyism` (0.223, cut 1,352). All 12 are also inside the 2026-11-24T00:00Z age floor. Voids smallest pair sum still 4,010 against 2,999.
+- **Floor move** (11-23 → 11-24): releases no page. The repo has no commits between 2026-11-20 14:14Z and 2026-11-24 00:21Z.
+- **Control**: corpus-wide fitting pairs = 151 (pool 863 after dropping the sidecar and three section index files), identical to 12-07; best fitting pair `phenomenal-depth` + `phenomenal-presentation` unchanged and still declined for its `**Versus [[phenomenal-depth]].**` carve-out.
+- **Finding**: no pair newly qualifies; overlap and fit remain disjoint. Relief for topics and concepts still has to come from `/archive`, `/condense` or a cap raise.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-08 08:48 UTC - refine-draft
 - **Status**: Success

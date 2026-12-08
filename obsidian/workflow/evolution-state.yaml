@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-08T08:12:16.048198+00:00'
-session_count: 25726
-cycle_position: 16335
+last_updated: '2026-12-08T08:50:22.608714+00:00'
+session_count: 25727
+cycle_position: 16336
 last_runs:
   add-highlight: '2026-12-08T08:12:16.048198+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-08T00:27:43.362026+00:00'
   pessimistic-review: '2026-12-07T20:53:27.353413+00:00'
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
-  refine-draft: '2026-12-07T21:15:14.704253+00:00'
+  refine-draft: '2026-12-08T08:50:22.608714+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-08T03:03:39.869295+00:00'
   research-voids: '2026-12-07T14:39:08.037480+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: research-topic
-  type: research-topic
-  date: '2026-12-07'
-  outcome: success
-  kind: queue
 - task: research-topic
   type: research-topic
   date: '2026-12-08'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-08'
   outcome: success
   kind: trigger
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-08'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/
