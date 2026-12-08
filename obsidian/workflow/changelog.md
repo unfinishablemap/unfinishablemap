@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T15:39:26+00:00
+ai_modified: 2026-12-08T16:28:24+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 16:28 UTC - check-tenets
+- **Status**: Warnings
+- **Files checked**: 54 (every topics/concepts/voids/apex/arguments/positions page with a commit after the 2026-12-04 20:58Z report, sidecars dropped; read in full to the reference list)
+- **Errors**: 0
+- **Warnings**: 19 (12 are siblings left at the old grade beside a re-grade made since 12-04)
+- **Notes**: 18
+- **Priority List**: (1) `voids/transit-void` L194 rests Tenet 4 on "the cross-branch personal-identity relation MWI's Born-rule recovery would require", which `research/everettian-wrong-place-bridge-2026-12-08` L188 withdraws; (2) today's pages: `concepts/unity-of-consciousness` description ("deepening the challenge") and `voids/plurality-void` L103 residual clause; (3) Tenet 3 siblings: `witness-consciousness` L184, `self-opacity` L160, `phenomenology-of-linguistic-failure` L115/L111; (4) `apex/testing-the-map-from-inside` L250/L252/L205/L218; (5) delegation still called the Map's "preferred" structure (`delegatory-causation` L49, `evolutionary-case-for-mental-causation` L145, plus the 12-04 W14 carry at L171)
+- **12-04 follow-through**: Priority 1, 2 and 3(a) landed 12-05; 3(b) and 4 queued; W9 fixed 12-07; W11 partly fixed today; W14 still live
+- **Tenet 2 minimality**: doctrine dependence listed in Note 1; the P1 NEEDS-HUMAN (todo ~L8398) not resolved
+- **Output**: [[reviews/tenet-check-2026-12-08]]
 
 ## 2026-12-08 15:39 UTC - embed-videos
 - **Status**: Success
