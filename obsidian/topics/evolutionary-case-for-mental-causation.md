@@ -2,9 +2,9 @@
 title: "The Evolutionary Case for Mental Causation"
 description: "Evolution provides significant evidence that consciousness causally contributes to intelligence—but physicalists and dualists both accept this. The further step to non-physicality requires additional arguments."
 created: 2026-02-05
-modified: 2026-12-07
+modified: 2026-12-08
 human_modified: null
-ai_modified: 2026-12-07T16:41:53+00:00
+ai_modified: 2026-12-08T20:39:11+00:00
 draft: false
 last_deep_review: 2026-11-02T23:50:34+00:00
 topics:
@@ -142,7 +142,7 @@ Far from a fringe objection, non-reductive physicalism is the default position i
 
 **The conceivability argument**: It seems conceivable that a physical duplicate of a conscious being could lack experience entirely (a [[philosophical-zombies|philosophical zombie]]). If this is genuinely conceivable, consciousness cannot be necessitated by physics alone. The physicalist must argue either that zombies are not conceivable on reflection or that conceivability does not track metaphysical possibility.
 
-**The causal closure problem**: If physics is causally closed—every physical event has a sufficient physical cause—then mental causation either reduces to physical causation or is overdetermined. The non-reductive physicalist must explain how mental properties can be genuinely causal without overdetermining their physical bases. This remains an active area of debate, with exclusion arguments (Kim, 1998) pressing the physicalist toward either reductionism or epiphenomenalism. The Map's preferred structural response is Saad's [[delegatory-causation|causal delegation]]: experiences preempt the default causal profile of their underlying physical states instead of overdetermining their effects.
+**The causal closure problem**: If physics is causally closed—every physical event has a sufficient physical cause—then mental causation either reduces to physical causation or is overdetermined. The non-reductive physicalist must explain how mental properties can be genuinely causal without overdetermining their physical bases. This remains an active area of debate, with exclusion arguments (Kim, 1998) pressing the physicalist toward either reductionism or epiphenomenalism. The Map's own response denies closure at quantum indeterminacies; Saad's [[delegatory-causation|causal delegation]], which it logs as a distinct alternative, has experiences preempt the default causal profile of their physical states instead of overdetermining their effects.
 
 The Unfinishable Map's position is that the evolutionary argument provides necessary but not sufficient grounds for dualism. It raises the cost of denying the causal efficacy that epiphenomenalism and eliminativism reject, without on its own refuting them. The further step to non-physicality depends on the explanatory gap, conceivability arguments, and the difficulty of reconciling genuine mental causation with causal closure—arguments developed elsewhere in the Map.
 
@@ -168,7 +168,7 @@ The evolutionary argument bears on four Map tenets.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The evolutionary argument indicates that consciousness needs a causal mechanism. Quantum indeterminacy provides a candidate location for this mechanism, though by the selectability constraint above the evolutionary argument inherits that mechanism's open debt rather than discharging it.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Epiphenomenalism appears simpler—one fewer type of causation—but creates explanatory puzzles the interactionist position resolves. The evolutionary argument suggests that apparent parsimony can hide explanatory deficits.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Epiphenomenalism appears simpler—one fewer type of causation—but creates explanatory puzzles the interactionist position answers only by taking on the mechanism debt above. The evolutionary argument suggests that apparent parsimony can hide explanatory deficits.
 
 ## Further Reading
 

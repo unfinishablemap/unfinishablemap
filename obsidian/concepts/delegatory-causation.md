@@ -2,9 +2,9 @@
 title: "Delegatory Causation"
 description: "Bradford Saad's mechanism for mental causation: experiences preempt the default causal profile of brain states by trumping rather than competing—a proposed answer to the exclusion problem, free of overdetermination but empirically silent."
 created: 2026-02-15
-modified: 2026-12-05
+modified: 2026-12-08
 human_modified: null
-ai_modified: 2026-12-05T01:45:02+00:00
+ai_modified: 2026-12-08T20:39:11+00:00
 last_deep_review: 2026-10-25T08:55:24+00:00
 draft: false
 topics:
@@ -46,7 +46,7 @@ coalesced_from:
   - "/concepts/preemption/"
 ---
 
-Delegatory causation is the integrated causal mechanism at the heart of Bradford Saad's [[delegatory-dualism]] (2025): when a conscious experience arises, it takes over the causal work that the underlying physical brain state would otherwise perform. Pain causes wincing not alongside the brain state but instead of it. The Unfinishable Map treats delegatory causation as the preferred causal structure for [[interactionist-dualism]] because it preserves genuine [[mental-causation-and-downward-causation|mental causation]] without the theoretical cost of overdetermination or the self-undermining charge [[tenets#^tenet-3-epiphenomenalism|against]] [[epiphenomenalism]].
+Delegatory causation is the integrated causal mechanism at the heart of Bradford Saad's [[delegatory-dualism]] (2025): when a conscious experience arises, it takes over the causal work that the underlying physical brain state would otherwise perform. Pain causes wincing not alongside the brain state but instead of it. The Unfinishable Map logs delegatory causation as a distinct alternative to its adopted [[delegation-meets-quantum-selection|quantum-selection route]] for [[interactionist-dualism]]: it would preserve genuine [[mental-causation-and-downward-causation|mental causation]] without the theoretical cost of overdetermination or the self-undermining charge [[tenets#^tenet-3-epiphenomenalism|against]] [[epiphenomenalism]].
 
 Three concepts compose the mechanism. The **default causal profile** specifies what a physical state would cause absent any conscious involvement—the counterfactual baseline. **Preemption** is the causal structure by which one sufficient cause renders another idle without redundancy. **Causal delegation** is the principle by which experiences inherit and exercise causal powers from physical states whose default profiles match. Together they answer how a non-physical experience can do real causal work while leaving every empirical regularity intact.
 

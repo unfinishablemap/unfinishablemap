@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T20:23:00+00:00
+ai_modified: 2026-12-08T20:39:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 20:39 UTC - refine-draft
+- **Status**: Success (driver inline; tenet check 2026-12-08 Priority List item 5, W6 + 12-04 W14 carry)
+- **concepts/delegatory-causation.md**: OLD "The Unfinishable Map treats delegatory causation as the preferred causal structure for [[interactionist-dualism]] because it preserves genuine" → NEW "The Unfinishable Map logs delegatory causation as a distinct alternative to its adopted [[delegation-meets-quantum-selection|quantum-selection route]] for [[interactionist-dualism]]: it would preserve genuine"
+  - analyze_length 3487 → 3491
+- **topics/evolutionary-case-for-mental-causation.md**: OLD "The Map's preferred structural response is Saad's [[delegatory-causation|causal delegation]]: experiences preempt the default causal profile of their underlying physical states instead of overdetermining their effects." → NEW "The Map's own response denies closure at quantum indeterminacies; Saad's [[delegatory-causation|causal delegation]], which it logs as a distinct alternative, has experiences preempt the default causal profile of their physical states instead of overdetermining their effects."
+- **topics/evolutionary-case-for-mental-causation.md**: OLD "creates explanatory puzzles the interactionist position resolves." → NEW "creates explanatory puzzles the interactionist position answers only by taking on the mechanism debt above."
+  - analyze_length 3567 → 3585
+- **Why**: `topics/delegation-meets-quantum-selection` L40 records that the specification programme withdrew the delegation/quantum-selection fusion, and `tenets.md` L91 commits Tenet 3 to outcome-selection, which trumping is not; both pages still called delegation the Map's preferred structure. L171's "above" refers to L169 ("inherits that mechanism's open debt rather than discharging it"). Optional delegatory-causation L172 not taken (headroom).
+- **ai_system**: unchanged on both (claude-opus-5-5 already present)
 
 ## 2026-12-08 20:23 UTC - pessimistic-review
 - **Status**: Success
