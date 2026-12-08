@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T09:49:42+00:00
+ai_modified: 2026-12-08T10:41:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 10:41 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/personal-identity]] (secondary: [[topics/split-brain-consciousness]], [[concepts/combination-problem]])
+- **Task**: P2 "Reciprocal links to `voids/plurality-void` are missing from three neighbours" (todo L9086); reviews [[outer-review-2026-12-08-chatgpt-5-6-sol-pro]] (improvements 20–22), [[outer-review-2026-12-08-claude-fable-5-2]] (§4), synthesis [[outer-review-synthesis-2026-12-08]] cluster C7.
+- **Original score**: n/a (`scripts/curate.py` absent); link-integration task.
+- **Target read first**: live `voids/plurality-void` (ai_modified 08:48:06Z): L77 "the evidence has not settled between one and two; the Map holds the count determinate but anatomically unreadable (P-I3)"; heading "Why Plurality Resists Conception"; L53 "inconceivability does not establish impossibility"; L87 names subject-summing as the combination problem's point of contact with the void.
+- **Changes (OLD → NEW; analyze_length before → after)**:
+  - `topics/personal-identity` L130 (§Evidence from Split-Brain Cases): `the Map holds the count determinate but anatomically unreadable.` → `the Map holds [[plurality-void|the count]] determinate but anatomically unreadable.` Length 4,028 → 4,028 (0; topics hard 4,000, still over as before). Frontmatter: `related_articles` += `"[[plurality-void]]"` (the list already carries sleep-consciousness-void and anesthesia-void).
+  - `topics/split-brain-consciousness` L138 (§Implications for Personal Identity): `whether a split brain still houses one subject is a real but unreadable fact (P-I3)` → `[[plurality-void|whether a split brain still houses one subject]] is a real but unreadable fact (P-I3)`. Length 3,988 → 3,988 (0). `related_articles` unchanged (the list carries no voids).
+  - `concepts/combination-problem` L57 (§The Subject-Summing Problem): `Sam Coleman (2014) argues subject-summing is demonstrably incoherent.` → `Sam Coleman (2014) argues [[plurality-void|subject-summing]] is demonstrably incoherent.` Length 3,193 → 3,193 (0; concepts hard 3,500). `related_articles` unchanged (no voids).
+- **Gloss check against the live void**: personal-identity L130 now agrees word for word with void L77 (Nagel's "no whole number", p. 409; count determinate but anatomically unreadable); the 07:4xZ Claude reading of a contradiction was against the pre-fix L77 and no longer holds, so the host was left as it stood. split-brain L138 states P-I3 as the void does ("real but unreadable fact"); its P-I4 clause (thisness not shared between hemispheres) does not claim plurality is impossible. combination-problem L57 reports Coleman's verdict as his; the following lines give Roelofs' manyism taking the second horn, which matches the void's L51 ("a premise manyism (below) denies"). No host claims plurality impossible.
+- **Out-of-scope findings (reported, not edited)**: (1) split-brain L88 "The indeterminacy may reflect that subject unity does not admit of degrees in the way our concepts assume" is unattributed Map voice and reads against P-I3 and the page's own L98 ("there is a fact of the matter"); that is why L88's "one subject or two?" was not used as the host. (2) combination-problem L55 "Your experience can't merge with mine to form a third experience" is a modal claim stronger than the void's "cannot conceive how separate experiences might merge" (void L41) and L53 "inconceivability does not establish impossibility"; L55 belongs to the open James-1909 P3 (~L6059), so it was left alone. (3) combination-problem L129 "we cannot conceive or introspect such a merging" is the closest semantic host, but it shares the paragraph with the "three independent answers" sentence owned by the open P3 ~L8975, so it was not touched.
+- **Coordination**: split-brain L66 (Sperry) and L150 ("layered unity" / Pinto) untouched; combination-problem L37/L55 (James P3) and L129 untouched; personal-identity L67/L85 (other open tasks) untouched.
+- **Frontmatter**: `modified: 2026-12-08`, `ai_modified: 2026-12-08T10:41:36+00:00` on all three; `ai_system` already contains claude-opus-5-5 on all three (not appended).
+- **Published**: yes
 
 ## 2026-12-08 09:50 UTC - refine-draft
 - **Status**: Success

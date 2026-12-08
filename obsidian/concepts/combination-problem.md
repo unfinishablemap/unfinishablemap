@@ -2,7 +2,7 @@
 title: "The Combination Problem"
 description: "If electrons have micro-experiences, how do billions combine into unified human consciousness? This problem for panpsychism remains unsolved. Interactionism avoids constitutive subject-summing but still owes interface unity."
 created: 2026-01-15
-modified: 2026-10-24
+modified: 2026-12-08
 human_modified: null
 draft: false
 topics:
@@ -31,7 +31,7 @@ ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-01-15
 last_curated: null
 last_deep_review: 2026-07-18T00:46:24+00:00
-ai_modified: 2026-10-24T07:10:48+00:00
+ai_modified: 2026-12-08T10:41:36+00:00
 ---
 
 The combination problem is the central challenge facing [[panpsychism]]—the view that consciousness is fundamental and ubiquitous. If electrons have micro-experiences, how do billions of them combine into the unified consciousness of a human being? William James identified this as the central difficulty of the mind-dust theory, and it remains unsolved. The Unfinishable Map's [[interactionist-dualism|interactionist framework]] avoids the *constitutive* form of the problem by denying that matter has micro-experiences in the first place—though, as [the discussion of interface unity below](#the-unity-of-the-interface) concedes, it still owes an account of how one subject unifies a spatially distributed interface.
@@ -54,7 +54,7 @@ How do many micro-subjects become one macro-subject?
 
 Consciousness isn't just *features* of experience—it's experienced *by* someone. I'm a subject; so is each electron if panpsychism is true. But each subject seems "shut in its own skin," as James put it. Your experience can't merge with mine to form a third experience. Why should electron-experiences be any more combinable?
 
-Sam Coleman (2014) argues subject-summing is demonstrably incoherent. If subject A and subject B combine to form subject C, then either:
+Sam Coleman (2014) argues [[plurality-void|subject-summing]] is demonstrably incoherent. If subject A and subject B combine to form subject C, then either:
 - A and B cease to exist (but then what combined?), or
 - A, B, and C all exist (but then C isn't a *combination* of A and B—it's an addition to them)
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-10-24 07:10:48+00:00
+ai_modified: 2026-12-08 10:41:36+00:00
 ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -17,7 +17,7 @@ concepts:
 - '[[multi-mind-collapse-problem]]'
 - '[[nondualistic-interactionism]]'
 created: 2026-01-15
-date: &id001 2026-10-24
+date: &id001 2026-12-08
 description: If electrons have micro-experiences, how do billions combine into unified
   human consciousness? This problem for panpsychism remains unsolved. Interactionism
   avoids constitutive subject-summing but still owes interface unity.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 00:46:24+00:00
-lastmod: 2026-10-24 07:10:48+00:00
+lastmod: 2026-12-08 10:41:36+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -58,7 +58,7 @@ How do many micro-subjects become one macro-subject?
 
 Consciousness isn't just *features* of experience—it's experienced *by* someone. I'm a subject; so is each electron if panpsychism is true. But each subject seems "shut in its own skin," as James put it. Your experience can't merge with mine to form a third experience. Why should electron-experiences be any more combinable?
 
-Sam Coleman (2014) argues subject-summing is demonstrably incoherent. If subject A and subject B combine to form subject C, then either:
+Sam Coleman (2014) argues [subject-summing](/voids/plurality-void/) is demonstrably incoherent. If subject A and subject B combine to form subject C, then either:
 - A and B cease to exist (but then what combined?), or
 - A, B, and C all exist (but then C isn't a *combination* of A and B—it's an addition to them)
 

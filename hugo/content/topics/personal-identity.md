@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-08
-ai_modified: 2026-11-15 10:42:25+00:00
+ai_modified: 2026-12-08 10:41:36+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -20,7 +20,7 @@ concepts:
 - '[[buddhism-and-dualism]]'
 - '[[measurement-problem]]'
 created: 2026-01-08
-date: &id001 2026-11-15
+date: &id001 2026-12-08
 description: What makes you *you* across time? The Map emphasizes indexical identity—*this*
   conscious being matters, not just the pattern it instantiates.
 draft: false
@@ -32,7 +32,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-30 17:03:11+00:00
-lastmod: 2026-11-15 10:42:25+00:00
+lastmod: 2026-12-08 10:41:36+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -45,6 +45,7 @@ related_articles:
 - '[[apophatic-cartography]]'
 - '[[clinical-dissociation-as-systematic-evidence]]'
 - '[[cognitive-integration-and-the-self]]'
+- '[[plurality-void]]'
 title: Personal Identity
 topics:
 - '[[hard-problem-of-consciousness]]'
@@ -129,7 +130,7 @@ A critic will press an apparent inconsistency. The [No Many Worlds](#the-no-many
 
 ### Evidence from Split-Brain Cases
 
-[Split-brain patients](/topics/split-brain-consciousness/) are the empirical test case. When the corpus callosum is severed, each hemisphere processes independently—yet as Nagel (1971) observed, such cases present too much unity to count as two minds, too much separation to count straightforwardly as one. He concluded there is "no whole number of individual minds" here (p. 409); the Map holds the count determinate but anatomically unreadable.
+[Split-brain patients](/topics/split-brain-consciousness/) are the empirical test case. When the corpus callosum is severed, each hemisphere processes independently—yet as Nagel (1971) observed, such cases present too much unity to count as two minds, too much separation to count straightforwardly as one. He concluded there is "no whole number of individual minds" here (p. 409); the Map holds [the count](/voids/plurality-void/) determinate but anatomically unreadable.
 
 A 2025 PNAS study constrains how far appeals to split-brain unity can be pressed: a centimetre of spared posterior callosal fibre sustains full interhemispheric integration, while complete section does disrupt network organisation (Santander et al. 2025). Residual integration is thus physically explicable, so the argument cannot rest on connectivity measures. What survives is narrower: despite perceptual fragmentation, [Pinto's patients](/topics/split-brain-consciousness/#the-resilience-of-unity) respond as one subject. If that unity is experiential, not merely of agency, indexical identity may differ from the computational binding physical connections enable.
 

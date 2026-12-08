@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-02 13:55:55+00:00
+ai_modified: 2026-12-08 10:41:36+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
 author: null
 coalesced_from:
@@ -27,7 +27,7 @@ concepts:
 - '[[consciousness]]'
 - '[[disconnection-neuroscience]]'
 created: 2026-01-14
-date: &id001 2026-04-17
+date: &id001 2026-12-08
 description: Split-brain surgery, anaesthesia, and dissociation each fracture conscious
   expression—the Map reads what breaks as the physical interface, not consciousness
   itself, a reading the evidence permits but does not force. Unity of agency survives;
@@ -41,7 +41,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-20 02:12:20+00:00
-lastmod: 2026-11-02 13:55:55+00:00
+lastmod: 2026-12-08 10:41:36+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -140,7 +140,7 @@ The **duality intuition** says a split-brain patient has two minds, each with it
 
 If the split-brain evidence is read as dividing consciousness, what individuates subjects over time? The [individuation question](/topics/consciousness-and-the-metaphysics-of-individuation/) becomes acute, and the [vertiginous-question](/topics/vertiginous-question/) intensifies when division creates ambiguity about which continuation is "me." Standard answers struggle: **psychological continuity** assumes continuous streams — which stream? **Biological continuity** identifies the person with the body — but the brain is divided. **Non-physical persistence** faces its own puzzle — which hemisphere "gets" the soul?
 
-[haecceity](/concepts/haecceity/) — the non-qualitative property of being *this* particular subject — becomes relevant. If what makes you *you* is not reducible to qualitative features, thisness cannot be shared out between hemispheres ([P-I4](/positions/individuation-and-subjecthood/#p-i4)); whether a split brain still houses one subject is a real but unreadable fact ([P-I3](/positions/individuation-and-subjecthood/#p-i3)), which patients' sense of being one person tells for without settling. The apex [identity-across-transformations](/apex/identity-across-transformations/) develops this: the dimension of unity most tied to indexical identity appears most resistant to physical intervention.
+[haecceity](/concepts/haecceity/) — the non-qualitative property of being *this* particular subject — becomes relevant. If what makes you *you* is not reducible to qualitative features, thisness cannot be shared out between hemispheres ([P-I4](/positions/individuation-and-subjecthood/#p-i4)); [whether a split brain still houses one subject](/voids/plurality-void/) is a real but unreadable fact ([P-I3](/positions/individuation-and-subjecthood/#p-i3)), which patients' sense of being one person tells for without settling. The apex [identity-across-transformations](/apex/identity-across-transformations/) develops this: the dimension of unity most tied to indexical identity appears most resistant to physical intervention.
 
 ## What the Fragmentation Evidence Shows
 

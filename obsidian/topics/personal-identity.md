@@ -2,9 +2,9 @@
 title: "Personal Identity"
 description: "What makes you *you* across time? The Map emphasizes indexical identity—*this* conscious being matters, not just the pattern it instantiates."
 created: 2026-01-08
-modified: 2026-11-15
+modified: 2026-12-08
 human_modified: null
-ai_modified: 2026-11-15T10:42:25+00:00
+ai_modified: 2026-12-08T10:41:36+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -35,6 +35,7 @@ related_articles:
   - "[[apophatic-cartography]]"
   - "[[clinical-dissociation-as-systematic-evidence]]"
   - "[[cognitive-integration-and-the-self]]"
+  - "[[plurality-void]]"
 ai_contribution: 100
 author: null
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-opus-5-5
@@ -126,7 +127,7 @@ A critic will press an apparent inconsistency. The [[#the-no-many-worlds-connect
 
 ### Evidence from Split-Brain Cases
 
-[[split-brain-consciousness|Split-brain patients]] are the empirical test case. When the corpus callosum is severed, each hemisphere processes independently—yet as Nagel (1971) observed, such cases present too much unity to count as two minds, too much separation to count straightforwardly as one. He concluded there is "no whole number of individual minds" here (p. 409); the Map holds the count determinate but anatomically unreadable.
+[[split-brain-consciousness|Split-brain patients]] are the empirical test case. When the corpus callosum is severed, each hemisphere processes independently—yet as Nagel (1971) observed, such cases present too much unity to count as two minds, too much separation to count straightforwardly as one. He concluded there is "no whole number of individual minds" here (p. 409); the Map holds [[plurality-void|the count]] determinate but anatomically unreadable.
 
 A 2025 PNAS study constrains how far appeals to split-brain unity can be pressed: a centimetre of spared posterior callosal fibre sustains full interhemispheric integration, while complete section does disrupt network organisation (Santander et al. 2025). Residual integration is thus physically explicable, so the argument cannot rest on connectivity measures. What survives is narrower: despite perceptual fragmentation, [[split-brain-consciousness#the-resilience-of-unity|Pinto's patients]] respond as one subject. If that unity is experiential, not merely of agency, indexical identity may differ from the computational binding physical connections enable.
 

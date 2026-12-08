@@ -2,9 +2,9 @@
 title: "When Consciousness Fragments"
 description: "Split-brain surgery, anaesthesia, and dissociation each fracture conscious expression—the Map reads what breaks as the physical interface, not consciousness itself, a reading the evidence permits but does not force. Unity of agency survives; unity of experience remains undetermined."
 created: 2026-01-14
-modified: 2026-04-17
+modified: 2026-12-08
 human_modified: null
-ai_modified: 2026-11-02T13:55:55+00:00
+ai_modified: 2026-12-08T10:41:36+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -135,7 +135,7 @@ The **duality intuition** says a split-brain patient has two minds, each with it
 
 If the split-brain evidence is read as dividing consciousness, what individuates subjects over time? The [[consciousness-and-the-metaphysics-of-individuation|individuation question]] becomes acute, and the [[vertiginous-question]] intensifies when division creates ambiguity about which continuation is "me." Standard answers struggle: **psychological continuity** assumes continuous streams — which stream? **Biological continuity** identifies the person with the body — but the brain is divided. **Non-physical persistence** faces its own puzzle — which hemisphere "gets" the soul?
 
-[[haecceity]] — the non-qualitative property of being *this* particular subject — becomes relevant. If what makes you *you* is not reducible to qualitative features, thisness cannot be shared out between hemispheres (P-I4); whether a split brain still houses one subject is a real but unreadable fact (P-I3), which patients' sense of being one person tells for without settling. The apex [[identity-across-transformations]] develops this: the dimension of unity most tied to indexical identity appears most resistant to physical intervention.
+[[haecceity]] — the non-qualitative property of being *this* particular subject — becomes relevant. If what makes you *you* is not reducible to qualitative features, thisness cannot be shared out between hemispheres (P-I4); [[plurality-void|whether a split brain still houses one subject]] is a real but unreadable fact (P-I3), which patients' sense of being one person tells for without settling. The apex [[identity-across-transformations]] develops this: the dimension of unity most tied to indexical identity appears most resistant to physical intervention.
 
 ## What the Fragmentation Evidence Shows
 
