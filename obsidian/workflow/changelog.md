@@ -5,6 +5,16 @@ ai_modified: 2026-12-08T21:39:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-08 22:30 UTC - deep-review
+- **Status**: Success (driver-selected void; discharges P3 2026-10-30 "I know it's real but it doesn't feel real" + its 14:45Z Limanowski & Friston addendum; also fusion-void P3 ~L7889 item 2)
+- **File**: [[voids/phenomenal-quality-void]]
+- **Word count**: 2483 → 2642 (+159; prose 1980 → 2100, apparatus 464 → 503; voids hard 3000)
+- **Critical issues addressed**: 13 — unsourced patient quote recast on intact reality testing ("dissociate", not "independent"); L&F 2018 rescoped at two sites (opacity–precision, realness via Metzinger's transparency marker; "accommodates", not "predicts"); psychedelic givenness-dissolution contradicted the page's own asymmetry, and the dose curve was unsourced (replaced with Barrett et al. 2015 + L&F); Cavedon-Taylor's pluralist conclusion had been inverted into a single-mechanism inference; single-mechanism unification relabelled as a hypothesis (Tenet 5 binds the Map's economy); Husserl's epoché misdescribed as bracketing givenness; James's "belief, or the sense of reality" (vol. 2 p. 283) misread as "prior to judgment"; Lao-Rodríguez "a subset of" restored; Zahavi source/Map split; Sellars "conceptual mediation at every level" rescoped; consciousness-only-territories pointer redirected to non-human-minds-as-void-explorers; Bidirectional paragraph de-enlists Ratcliffe and stops asserting experiential causation as a datum; fusion-void gloss drops "manufactures the felt singleness … realness stamp"
+- **Medium issues addressed**: 9 — CMV "raw experience" analogy; Sartre "haunts" (Barnes) + reference; Farennikova "effortless"; "visual acuity / mattering"; superlatives ("no state", "any other void", "at all"); MWI "genuine non-existence"; AI-section idleness guard; "insight" two senses; duplicate bullet cut
+- **Prior fix was a defect**: yes — the 09-08 Dualism re-register's L&F identity/prediction claim; the 06-26 review preserved the unsourced quote as a "strength" and its stability note exempted citation framing from re-verification
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [[reviews/deep-review-2026-12-08-phenomenal-quality-void]]
+
 ## 2026-12-08 21:39 UTC - refine-draft
 - **Status**: Success (driver inline; pessimistic review 2026-12-08 Priority List items 1–4)
 - **File**: `concepts/attention-as-interface`
