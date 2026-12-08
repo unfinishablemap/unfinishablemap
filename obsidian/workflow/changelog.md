@@ -1,8 +1,35 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T03:01:41+00:00
+ai_modified: 2026-12-08T05:16:34+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-08 05:16 UTC - literature-drift-review
+- **Status**: Success
+- **Article**: [[topics/bacterial-chemotaxis-and-minimal-biogenic-cognition]]
+- **Research area**: bacterial
+- **Selection**: The skill's selector returned NO_CANDIDATE, because all 14 matching `topics/` pages are on `recently_audited`. The 30-day rule was therefore applied from the audit commits.
+  - Excluded as audited within 30 days: plant-cognition (11-10), ethics-invertebrate (11-17), fish-sentience (11-24) and neuron-less (12-01).
+  - The literal oldest-`ai_modified` pick was basal-and-bioelectric (ai_modified 10-10). It was skipped for three reasons: its 10-27 audit was clean, the page has not been edited since, and `analyze_length` is 3,999/4,000 (headroom 0), with a P2 NEEDS-HUMAN length decision already holding three content tasks behind it. The 12-01 run skipped it for the same reasons.
+  - The next pick by `ai_modified` was this page (11-03, last audited 09-08; `analyze_length` 3,011, headroom 988, 0 superlatives). Every page after it in `ai_modified` order has 0–10 words of headroom or is over the hard gate, except invertebrate-consciousness-as-interface-test (11-15).
+- **Carry-over (09-08 audit)**: Both flagged papers are installed: Nesin & Chandrankunnel 2025 is ref 8 and Dodig-Crnkovic 2026 is ref 3.
+- **Search**: One WebSearch: `bacterial cognition sentience chemotaxis decision-making memory 2025 2026 review`. It returned:
+  - Lyon 2015 (cited as ref 6) and copies of it;
+  - Dinet et al. 2021 *Phil Trans B* 376:20190755 (Europe PMC verified; outside the window);
+  - Chatterjee et al. 2011 *PLoS Comput Biol* 7:e1002283 (Europe PMC verified; outside the window);
+  - two arXiv preprints, from 2005 and 2024;
+  - a CMU press release dated 2026-06-10. The underlying peer-reviewed paper was traced and verified at Crossref and OpenAlex.
+- **Median citation year**: 2014.5, from 12 non-self references dated 1972–2026. That is 11.5 years behind ai_modified 2026-11-03. With the three pre-2000 founding references set aside, the median is 2020 (lag 6). The threshold is 5, so check 1 fires on either count.
+- **Recent papers found**: 1 peer-reviewed paper inside the 24-month window: Kratz, Wang, Si & Banerjee 2026, "Multi-Timescale Adaptation and Emergent Learning in Single Bacterial Cells", *PRX Life* 4(2):023015, doi:10.1103/5zbg-8vll (published 2026-05-15; abstract read from Crossref; CC BY 4.0).
+- **Missing topically-appropriate**: 1, against a threshold of 2, so check 2 does not fire. Kratz et al. 2026 has 0 article hits for Kratz, Banerjee, ribosom, power-law and 5zbg, against positive controls Nesin 2 and Neumann 2, and 0 corpus hits. It bears on §Two Memories (L51–58), which divides single-cell memory into seconds-scale receptor methylation and generation-scale DNA methylation. The paper reports a third kind: scale-free memory over minutes to hours, carried by a heterogeneous ribosome population. The cross-generational claim comes only from the press release and is marked verify-first in the task.
+- **Empirical-record currency**: Clean. `find_superlative_claims` returns 0. A hand check of L28, L36, L40 and L86 found no record that has been superseded. The §Two Memories gap is a completeness problem rather than a superseded record.
+- **Leads (not counted)**: A Crossref probe for a direct Reber/Baluška reply to Robinson et al. 2024 found nothing. The author match was noisy, so this is not evidence that no reply exists.
+- **Outcome**: Drift-flagged on check 1, with one verified paper to integrate. The 09-15 and 12-01 precedents declined to flag when check 1 fired alone because no paper was available to integrate. That reason does not hold here: one paper is available and the page has 988 words of headroom.
+- **Task generated**: P2 refine-draft "Update `topics/bacterial-chemotaxis-and-minimal-biogenic-cognition` citations — 1 2020s paper missing …" was inserted above `## Completed Tasks` at todo.md L9121. `parse_tasks` active count went from 675 to 676, and the full Notes were carried (38 lines). No open citation task on this page existed. The page appears in only two NEEDS-HUMAN governance tasks, at L898 and L1101.
+- **Counters**: Total 22, flagged 15, clean 7. Flag rate 68.2%, inside the 20–80% window.
+- **Cost**: 1 WebSearch call. The Crossref, OpenAlex and Europe PMC metadata calls fall outside the cost gate.
+
 ---
 
 ## 2026-12-08 04:52 UTC - outer-review

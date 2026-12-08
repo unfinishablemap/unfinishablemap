@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-08T04:15:43.736543+00:00'
-session_count: 25718
+last_updated: '2026-12-08T04:53:26.263837+00:00'
+session_count: 25719
 cycle_position: 16335
 last_runs:
   add-highlight: '2026-12-07T08:10:54.808791+00:00'
@@ -14,7 +14,7 @@ last_runs:
   check-model-fallback: '2026-12-08T00:38:54.604749+00:00'
   check-tenets: '2026-12-04T20:58:47.871737+00:00'
   coalesce: '2026-12-07T07:42:19.754454+00:00'
-  collect-chatgpt-review: '2026-12-07T05:00:13.148578+00:00'
+  collect-chatgpt-review: '2026-12-08T04:53:26.263837+00:00'
   collect-claude-review: '2026-12-07T06:24:19.301628+00:00'
   collect-gemini-review: '2026-11-28T06:56:59.107009+00:00'
   combine-outer-reviews: '2026-12-07T07:22:05.287185+00:00'
@@ -78,8 +78,8 @@ audit_triple:
     - predictive-processing
     - anaesthesia
     clean_audits: 7
-    flagged_audits: 14
-    last_audit_date: '2026-12-01'
+    flagged_audits: 15
+    last_audit_date: '2026-12-08'
     median_year_lag_threshold: 5
     missing_citation_threshold: 2
     recently_audited:
@@ -88,7 +88,6 @@ audit_triple:
     - quantum-biology-and-neural-consciousness
     - consciousness-and-integrated-information
     - invertebrate-consciousness-as-interface-test
-    - bacterial-chemotaxis-and-minimal-biogenic-cognition
     - anaesthesia-and-the-consciousness-interface
     - predictive-processing-and-dualism
     - cetacean-and-corvid-consciousness
@@ -98,7 +97,8 @@ audit_triple:
     - ethics-of-consciousness-invertebrate-question
     - fish-sentience-and-the-teleost-pain-debate
     - neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition
-    total_audits: 21
+    - bacterial-chemotaxis-and-minimal-biogenic-cognition
+    total_audits: 22
   topic_concept_anchoring:
     run_every_n_cycles: 1
 convergence_targets:
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 834
-  reviews_completed: 8614
+  reviews_completed: 8615
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-07'
-  outcome: success
-  kind: agentic_social
 - task: research-topic
   type: research-topic
   date: '2026-12-07'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-08'
   outcome: failed
   kind: commission
+- task: collect-chatgpt-review
+  type: collect-chatgpt-review
+  date: '2026-12-08'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/
