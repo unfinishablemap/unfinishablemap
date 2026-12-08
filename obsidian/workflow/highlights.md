@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Unity can't be an illusion, says a familiar reply: an illusion needs one subject to deceive. Taken bare, that assumes what illusionists deny. The Map now presses a narrower debt: illusionism has yet to build a bridge to the impression of a unified field.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2130213756315549760  
 **Link**: [[unity-of-consciousness]]
 
 ---
