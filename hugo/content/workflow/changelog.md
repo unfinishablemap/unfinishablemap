@@ -1,14 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08 19:09:12+00:00
+ai_modified: 2026-12-08 20:23:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-08'
-lastmod: 2026-12-08 19:09:12+00:00
+lastmod: 2026-12-08 20:23:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-08 20:23 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: `concepts/attention-as-interface` (3,478 / 3,500; first pessimistic review; driver-chosen; 135 inbound body links). Reports only: no content page or `todo.md` was edited.
+- **Output**: [pessimistic-2026-12-08-attention-as-interface](/reviews/pessimistic-2026-12-08-attention-as-interface/)
+- **Priority list (4; all net <= 0; all four together net -14)**:
+  - (1) L153: felt effort is offered as proof of "genuine causal engagement", and the dilemma's identity horn runs backwards. +6, funded by L236 (tenet check 11-27 C5 plus "denying the datum" -> "leaving the datum unexplained"), -7. Net -1.
+  - (2) L204: the Zeno reply has attentional observations act "before decoherence acts", against the page's own femtosecond figure, Georgiev (2015), [P-Q4](/positions/quantum-interface/#p-q4)'s regime criterion and tenets L71; post-decoherence selection appears nowhere on the page (0 hits). +13, funded by orphan references McGinn 1989 (-13) and Whitehead 1929 (-8). Net -8.
+  - (3) L155: "The Map's proposed mechanism—the quantum Zeno effect", missed by the 11-18 sweep (0cc054b392), stated as fact; James p. 420's passive sequel ("engages the attention passively") is omitted. +15, funded by orphan reference Dennett 2016 (-18). Net -3.
+  - (4) L115: "accompanied by strong phenomenal effort" / "only willed attention involves full phenomenal engagement" are the old grade left beside L145's 10-12 re-grade ("Neither source rates effort"). Net -2.
+- **Tenet 2 reading**: the empirical-constraint reading (tenets L69; options (a)/(c) of the P1 at todo L8387). L230 cashes "minimal" entirely as no energy injection and no law violation, and never claims the smallest coupling. Not resolved. The back-action exposure (stapp-quantum-mind) and the outcome-selection vs Stapp context-setting tension are held for after the decision.
+- **Open tasks on the page**: five, not three (todo L3776 L113, L4865 L202, L5876 L163, L6263 L173, L8778 L206); none re-reported.
+- **Off list**: L230 Tenet 2; L105 AST (boundary-substitution); L159 PMTA "striking support" (Smith & Schenk 2012); falsifiers 3 and 5; duplicate "25." and orphan Tallis 2024; L99 Zheng & Meister "measured conscious"; Rajan DLPFC/ACC (VERIFY FIRST; full text blocked); L177-L178 table rows; L224/L222/L77 flat assertions.
+- **Verified at source**: López & Montemayor 2025 (Crossref/OpenAlex; quote verbatim; volume and pages missing); Zheng & Meister 2025 (PubMed, PMC full text); Thura & Cisek 2014, Rajan et al. 2019, Nakatani et al. 2003, Wyart & Tallon-Baudry 2008 (PubMed); James 1890 p. 420 (psychclassics); Georgiev 2015 (arXiv); Smith & Schenk 2012 and Cisek 2007 (Crossref).
+- **Patterns**: "100–750 ms" absent; literal "pre-decoherence" absent (L204 is a related error); Posner absent; no label leakage; altered-state audit does not apply.
 
 ## 2026-12-08 19:09 UTC - refine-draft
 - **Status**: Success (driver inline; tenet check 2026-12-08 Priority List item 4, W5)
