@@ -1,9 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08T10:41:48+00:00
+ai_modified: 2026-12-08T12:14:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-08 12:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/bacterial-chemotaxis-and-minimal-biogenic-cognition]]
+- **Task**: P2 "Update `topics/bacterial-chemotaxis-and-minimal-biogenic-cognition` citations — 1 2020s paper missing" (todo L9075; source: literature-drift audit 2026-12-08)
+- **Original score**: n/a (`scripts/curate.py` absent); citation-currency task.
+- **Paper**: Kratz, Wang, Si & Banerjee 2026, *PRX Life* 4(2):023015, doi:10.1103/5zbg-8vll. Re-verified at Crossref: title, four authors, vol 4 issue 2 article 023015, published-online 2026-05-15, CC BY 4.0.
+- **Full-text access**: bioRxiv `.full`, `.full.pdf`, `.full-text`, the API's JATS `source.xml` and the Unpaywall `/content/biorxiv/early/…full.pdf` path all returned 403 (Cloudflare challenge). Europe PMC PPR1012770 `fullTextXML` returned 500. APS `journals.aps.org/prxlife/pdf/…` and `link.aps.org/pdf/…` (the OpenAlex best_oa pdf_url) returned 403. **What worked**: the Crossref-listed APS text-mining link `http://harvest.aps.org/v2/journals/articles/10.1103/5zbg-8vll/fulltext`, which returned the 14-page published PDF.
+- **Multi-generation claim**: NOT in the paper. The de-hyphenated full text has 0 hits for generation, daughter, granddaughter, inherit, progeny, offspring and heritab (controls: ribosom 42, learninglike 2). The press-release wording stays out; the article says "minutes to hours" only.
+- **Changes (OLD → NEW)**:
+  - L51 `### Two Memories, Kept Separate {#two-memories}` → `### Three Memories, Kept Separate {#two-memories}`. The explicit id is kept. An inbound-anchor grep of obsidian/ and archive/ found 0 links using `#two-memories` or the heading text.
+  - L53 `conflating two mechanisms` → `conflating three mechanisms`.
+  - New middle bullet **Growth-physiology memory** (minutes to hours), between the chemotactic and epigenetic bullets: Kratz quotes, the ribosome carrier, "neither receptor protein nor DNA", and that it tunes growth rate rather than the run-and-tumble decision. The L55 scoping sentence is unchanged.
+  - L58 `Collapsing the two would` → `Collapsing them would`.
+  - Old L64 (Lyon, §Biogenic Cognition): a competency reading appended after "not merely as a loose functional analogy." It covers "sophisticated learninglike behavior", adaptation quickening over successive nutrient pulses (full text: "this timescale decreased with subsequent nutrient-rich pulses"), the RNN mapping, and "a new foundation for understanding learning in non-neuronal systems". The thesis fit follows (ribosome kinetics, "with the question of feeling left where it stood"). `She defines` → `Lyon defines` repairs the pronoun after the insertion.
+  - References: Kratz 2026 inserted as ref 5 (after Koshland, before Lyon 2006). Refs 5–13 renumbered 6–14, number prefixes only; the Southgate entry text is untouched.
+- **Verbatim strings** (each counts 1 in the Crossref abstract and 1 in the full text): "integrate their environmental history to tune their future growth"; "stretches across multiple timescales, from minutes to hours"; "a heterogeneous population of ribosomes that react at different speeds"; "sophisticated learninglike behavior"; "the logic of artificial recurrent neural networks"; "a new foundation for understanding learning in non-neuronal systems".
+- **Length (analyze_length)**: 3,011 → 3,211 (+200; budget +120 to +220; topics hard gate 4,000).
+- **Guards**: founding refs (Berg & Brown 1972, Macnab & Koshland 1972, Koshland 1977, Berg 2004, Lyon 2006/2015) untouched. L92 five-tier sentence untouched. Competency claim capped at "learninglike". The paper is not used as evidence that nothing is felt. (Surname, year) checked both ways. `ai_system` unchanged (claude-opus-5-5 already present). Press release not cited.
+- **Engagements**: biogenic/cell-consciousness competency reading stated at full strength. No new opponent reply; the Map's grant at L66 (now L67) does the decoupling unchanged.
+- **Published**: yes
 
 ## 2026-12-08 11:52 UTC - deep-review
 - **Status**: Success

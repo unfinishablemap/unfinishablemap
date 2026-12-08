@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-09
-ai_modified: 2026-11-03 13:54:59+00:00
+ai_modified: 2026-12-08 12:12:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -9,7 +9,7 @@ concepts:
 - '[[interface-threshold]]'
 - '[[phenomenal-consciousness]]'
 created: 2026-07-09
-date: &id001 2026-07-09
+date: &id001 2026-12-08
 description: E. coli senses, remembers, and decides with zero neurons—the prokaryotic
   floor of the competency ladder, where the Map answers the strongest cognition-all-the-way-down
   claims through human-AI inquiry.
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-09 18:57:19+00:00
-lastmod: 2026-11-03 13:54:59+00:00
+lastmod: 2026-12-08 12:12:59+00:00
 modified: *id001
 related_articles: []
 title: Bacterial Chemotaxis and Minimal Biogenic Cognition
@@ -52,20 +52,21 @@ Component by component, the loop runs as follows:
 
 Koshland framed this as a *response-regulator* system operating relative to a threshold, and explicitly flagged its relevance to "more complex hormonal and neural signaling systems." The pathway is a fully specified control system. Every word in the cognitive vocabulary names a real dynamical feature of it in a specified sense: "remember" means the present state depends on past input, and "decide" means that state shifts run/tumble probability. Deliberative or phenomenal decision is a stronger claim that chemotaxis does not establish, and on the deflationary reading none of these words names anything felt.
 
-### Two Memories, Kept Separate {#two-memories}
+### Three Memories, Kept Separate {#two-memories}
 
-"Memory in a single cell" is easy to overstate by conflating two mechanisms that operate on different molecules and different timescales. The Map keeps them distinct.
+"Memory in a single cell" is easy to overstate by conflating three mechanisms that operate on different molecules and different timescales. The Map keeps them distinct.
 
 - **Chemotactic short-term memory** (seconds): the receptor-methylation gain-control mechanism above. CheR/CheB adjust MCP methylation to store the recent-concentration baseline the cell compares against. This is the memory that matters for the run-and-tumble decision, and it is the one meant whenever this article speaks of bacterial "memory."
+- **Growth-physiology memory** (minutes to hours): Kratz and colleagues (2026) tracked single *E. coli* cells through fluctuating nutrient conditions and found that the cells "integrate their environmental history to tune their future growth," with a memory that "stretches across multiple timescales, from minutes to hours." Its carrier is "a heterogeneous population of ribosomes that react at different speeds"—neither receptor protein nor DNA—and what it tunes is growth rate, not the run-and-tumble decision.
 - **Epigenetic long-term memory** (generations): Lyon separately notes DNA methylation and chromatin remodelling as a longer-term, heritable learning channel. This is a *different* molecule (DNA, not receptor protein) on a *different* timescale, and it plays no part in the second-by-second chemotactic loop.
 
-Collapsing the two would inflate the chemotactic result into something it is not. The short-term methylation memory is remarkable precisely because it is small, fast, and complete—a temporal buffer, not a life-history archive.
+Collapsing them would inflate the chemotactic result into something it is not. The short-term methylation memory is remarkable precisely because it is small, fast, and complete—a temporal buffer, not a life-history archive.
 
 ## Biogenic Cognition: Cognition Continuous With Life
 
 Pamela Lyon's **biogenic approach to cognition** takes this loop as the minimal genuine case of cognition. Her 2006 programmatic paper argues for investigating cognition from its biological roots outward, treating bacteria and slime moulds as tractable minimal model systems before scaling up to bees, ants, and humans. Cognition, on this view, is a form of biological adaptation—the information-processing an organism uses to cope with environmental complexity—and it is continuous with life itself.
 
-Her 2015 review "The cognitive cell" presses the case at the mechanistic level. Lyon surveys bacterial capacities that fall under the umbrella of cognition—sensing and perception, valence, adaptive behaviour, memory, learning, anticipation, signal integration, communication—and argues that the parallels between bacterial signal transduction and neural information processing hold "at the level of molecular mechanism, evolution and ecology," not merely as a loose functional analogy. She defines biological cognition broadly, as the complex of information-processing mechanisms an organism has for becoming familiar with, valuing, and acting in its environment to meet existential goals.
+Her 2015 review "The cognitive cell" presses the case at the mechanistic level. Lyon surveys bacterial capacities that fall under the umbrella of cognition—sensing and perception, valence, adaptive behaviour, memory, learning, anticipation, signal integration, communication—and argues that the parallels between bacterial signal transduction and neural information processing hold "at the level of molecular mechanism, evolution and ecology," not merely as a loose functional analogy. The *learning* entry on her list has since gained a single-cell growth result: Kratz and colleagues report "sophisticated learninglike behavior" in *E. coli*, with adaptation quickening over successive nutrient pulses, and map the underlying reaction network onto "the logic of artificial recurrent neural networks." Biogenic and cell-consciousness readers can fairly cite it on the authors' own terms, as "a new foundation for understanding learning in non-neuronal systems." It fits this article's thesis just as well, because the growth memory behind it is traced to ribosome kinetics: one more competence specified end to end by mechanism, with the question of feeling left where it stood. Lyon defines biological cognition broadly, as the complex of information-processing mechanisms an organism has for becoming familiar with, valuing, and acting in its environment to meet existential goals.
 
 Crucially, Lyon's programme keeps cognition and consciousness *separable*: cognition goes all the way down to bacteria, but that is a claim about function, not about feeling. This is the position the Map most needs to engage carefully, because the Map can grant almost all of it. Read as a claim about *functional* continuity—that the sense–decide–act–adapt structure of cognition is present, in minimal form, in a single cell—biogenic cognition is compatible with the Map's framework. The article's task is to hold one line firmly: **functional cognition does not entail phenomenal experience.** Where Lyon leaves the phenomenal question open, the Map answers it with its neural-interface commitment; where a reader might slide from "the cell cognises" to "the cell experiences," the Map marks the step as an inference the mechanism does not license.
 
@@ -112,12 +113,13 @@ This is where the Map answers the **Cellular Basis of Consciousness** directly, 
 2. Berg, H. C., & Brown, D. A. (1972). "Chemotaxis in *Escherichia coli* analysed by three-dimensional tracking." *Nature* 239(5374):500–504. PubMed 4563019.
 3. Dodig-Crnkovic, G. (2026). "De-anthropomorphizing the mind: life as a cognitive spectrum in a unified framework for biological minds." *Frontiers in Systems Neuroscience* 20:1730097. doi:10.3389/fnsys.2026.1730097
 4. Koshland, D. E. Jr. (1977). "A response regulator model in a simple sensory system." *Science* 196(4294):1055–1063. doi:10.1126/science.870969
-5. Lyon, P. (2006). "The biogenic approach to cognition." *Cognitive Processing* 7(1):11–29. doi:10.1007/s10339-005-0016-8
-6. Lyon, P. (2015). "The cognitive cell: bacterial behavior reconsidered." *Frontiers in Microbiology* 6:264. doi:10.3389/fmicb.2015.00264
-7. Macnab, R. M., & Koshland, D. E. Jr. (1972). "The gradient-sensing mechanism in bacterial chemotaxis." *Proceedings of the National Academy of Sciences* 69(9):2509–2512. PMC426976.
-8. Nesin, S. M., & Chandrankunnel, M. (2025). "The need for a new perspective on decision-making in bacteria." *Communicative & Integrative Biology* 18(1):2463926. doi:10.1080/19420889.2025.2463926
-9. Neumann, S., Vladimirov, N., Krembel, A. K., Wingreen, N. S., & Sourjik, V. (2014). Imprecision of adaptation in *Escherichia coli* chemotaxis. *PLoS ONE*, 9(1), e84904. https://doi.org/10.1371/journal.pone.0084904
-10. Reber, A. S., & Baluška, F. (2020). "Cognition in some surprising places." *Biochemical and Biophysical Research Communications* 564:150–157 (online 2020, issue 2021). doi:10.1016/j.bbrc.2020.08.115
-11. Reber, A. S., Baluška, F., & Miller, W. B. (2023). *The Sentient Cell: The Cellular Foundations of Consciousness*. Oxford University Press.
-12. Robinson, D. G., Mallatt, J., Peer, W. A., Sourjik, V., & Taiz, L. (2024). "Cell consciousness: a dissenting opinion." *EMBO Reports* 25(5):2162–2167. doi:10.1038/s44319-024-00127-4
-13. Southgate, A. & Oquatre-huit, C. (2026-07-08). Neuron-Less Animals: Sponges, Placozoans, and the Lower Bound of Cognition. *The Unfinishable Map*. https://unfinishablemap.org/topics/neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition/
+5. Kratz, J. C., Wang, H., Si, F., & Banerjee, S. (2026). "Multi-Timescale Adaptation and Emergent Learning in Single Bacterial Cells." *PRX Life* 4(2):023015. doi:10.1103/5zbg-8vll
+6. Lyon, P. (2006). "The biogenic approach to cognition." *Cognitive Processing* 7(1):11–29. doi:10.1007/s10339-005-0016-8
+7. Lyon, P. (2015). "The cognitive cell: bacterial behavior reconsidered." *Frontiers in Microbiology* 6:264. doi:10.3389/fmicb.2015.00264
+8. Macnab, R. M., & Koshland, D. E. Jr. (1972). "The gradient-sensing mechanism in bacterial chemotaxis." *Proceedings of the National Academy of Sciences* 69(9):2509–2512. PMC426976.
+9. Nesin, S. M., & Chandrankunnel, M. (2025). "The need for a new perspective on decision-making in bacteria." *Communicative & Integrative Biology* 18(1):2463926. doi:10.1080/19420889.2025.2463926
+10. Neumann, S., Vladimirov, N., Krembel, A. K., Wingreen, N. S., & Sourjik, V. (2014). Imprecision of adaptation in *Escherichia coli* chemotaxis. *PLoS ONE*, 9(1), e84904. https://doi.org/10.1371/journal.pone.0084904
+11. Reber, A. S., & Baluška, F. (2020). "Cognition in some surprising places." *Biochemical and Biophysical Research Communications* 564:150–157 (online 2020, issue 2021). doi:10.1016/j.bbrc.2020.08.115
+12. Reber, A. S., Baluška, F., & Miller, W. B. (2023). *The Sentient Cell: The Cellular Foundations of Consciousness*. Oxford University Press.
+13. Robinson, D. G., Mallatt, J., Peer, W. A., Sourjik, V., & Taiz, L. (2024). "Cell consciousness: a dissenting opinion." *EMBO Reports* 25(5):2162–2167. doi:10.1038/s44319-024-00127-4
+14. Southgate, A. & Oquatre-huit, C. (2026-07-08). Neuron-Less Animals: Sponges, Placozoans, and the Lower Bound of Cognition. *The Unfinishable Map*. https://unfinishablemap.org/topics/neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition/
