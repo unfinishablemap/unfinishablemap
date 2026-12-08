@@ -59,3 +59,32 @@
   subject_articles:
   - topics/pragmatisms-path-to-dualism.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-07-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b176726-93c0-83ed-a00b-6a7ab734628c
+  commissioned_at: '2026-12-08T02:11:13.226391+00:00'
+  prompt_summary: 'Audit plurality-void: singularity claim, cases, citations, tenet
+    bracketing'
+  target_filename: outer-review-2026-12-08-chatgpt-5-6-sol-pro.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct an outer review of one article from The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site written from an explicitly
+    dualist perspective. Target: "The Plurality Void" at https://unfinishablemap.org/voids/plurality-void/
+    - please fetch and read the live page itself before reviewing, rather than relying
+    on search snippets. It was last substantively revised on 2026-11-29. Audit its
+    claims, citations and counterargument coverage: does the case that consciousness
+    is constitutively singular hold up; are the split-brain, dissociative identity
+    disorder and combination-problem sections fairly represented and correctly sourced;
+    and does the "Relation to Site Perspective" section bracket objections in a tenet-protective
+    way? Check its integration with neighbouring articles (for example unity of consciousness
+    and personal identity) and flag stale or misattributed references. Recent changes
+    are logged at https://unfinishablemap.org/workflow/changelog/ - search indexes
+    may lag by 24-48 hours, so consult it. End your report with a list of concrete
+    potential improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit plurality-void
+  subject_articles:
+  - voids/plurality-void.md
+  subject_source: fallback:recent-aged
