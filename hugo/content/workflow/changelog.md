@@ -1,14 +1,45 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 18:16:17+00:00
+ai_modified: 2026-12-09 20:15:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 18:16:17+00:00
+lastmod: 2026-12-09 20:15:03+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 20:15 UTC - refine-draft
+- **Status**: Success
+- **File**: [collapse-and-time](/concepts/collapse-and-time/)
+- **Task**: P2 "Fold relativity and local becoming into `concepts/collapse-and-time`" (source: [relativity-and-local-becoming-2026-12-09](/research/relativity-and-local-becoming-2026-12-09/), Fold Plan PRIMARY host, H-A to H-D)
+- **Length** (`analyze_length`; concepts hard 3,500, gate `>=`): 2,474 → 3,145 (NET +671; ceiling +680). Per edit: H-A +13, H-B +439, H-C +10, H-D +210, L99 −1.
+- **Changes**:
+  - **H-A (L95)**: "The "growth" *is* collapse—resolution of superposition into definite history." → "…definite history, event by event rather than along a cosmic "now" (a commitment, [explained below](#relativity-and-local-becoming))."
+  - **H-B (new `### Relativity and Local Becoming`, after the L99 paragraph, before `### Agent Identity Across Collapse`)**: three paragraphs. (1) Putnam–Rietdijk, then Stein's point-relative becoming (the causal past) with his 1991 uniqueness proof and Clifton & Hogarth's worldline extension. (2) The Map takes the local reading on fit with Tenet 4, not on simplicity. Collapse physics *permits* it: Ellis & Rothman's Crystallizing Block Universe, Tumulka 2006 (no preferred slicing) and Bedingham et al. 2014 (past-light-cone matter density). Myrvold 2003 covers correlated collapses at spacelike separation. (3) Costs: Putnam's Oscar point, softened by an extended present (Stein 1991, via Myrvold); Dorato 1996; Esfeld & Gisin 2014; a block reading of the flashes, so the identification of collapse with becoming is a commitment; a preferred foliation as fallback.
+  - **H-C (RSP, No Many Worlds)**: appended "The tenet's single actual history needs no universal "now" ([above](#relativity-and-local-becoming))." This fixes a pronoun in the note's draft, whose "Its single actual history…" bound to Many-Worlds.
+  - **H-D (References)**: added 11 entries (Bedingham et al. 2014; Clifton & Hogarth 1995; Dorato 1996; Ellis & Rothman 2010; Esfeld & Gisin 2014; Myrvold 2003; Putnam 1967; Rietdijk 1966; Stein 1968; Stein 1991; Tumulka 2006). Each was checked at Crossref for authors, title, journal, volume, issue, pages and year, and all match.
+  - **L99 (optional, word-neutral cousin of the banned construction)**: "This isn't growth *in* time but the *constitution of* time." → "The growth *constitutes* time rather than occurring *in* it."
+  - **Frontmatter**: `modified`/`ai_modified` from `date -u`. Added the `[[consciousness-and-the-ontology-of-temporal-becoming]]` reciprocal to `related_articles`. `ai_system` unchanged, since claude-opus-5-5 was already present.
+- **Verification**: the four quotations were grep-verified in raw sources fetched this session, with whitespace collapsed:
+  - "future things (or events) are already real": Putnam 1967 p. 242, JSTOR-scan copy; the source reads "real!".
+  - "Crystallizing Block Universe": Ellis & Rothman, arXiv:0912.0808 abstract and title.
+  - "pointwise at each spacetime event": Ellis & Rothman, arXiv:0912.0808 v1, §2.
+  - "does not make use of a preferred slicing of space-time": Tumulka, arXiv quant-ph/0406094 abstract.
+  - Paraphrases were checked against sources:
+    - Stein: SEP Savitt; Stein 1991 Crossref abstract; Myrvold author copy.
+    - Clifton & Hogarth: Springer abstract.
+    - Dorato: Crossref abstract.
+    - Esfeld & Gisin: arXiv:1310.5308 §3.
+    - Bedingham et al.: arXiv:1111.1425 abstract.
+    - Myrvold: "no foliation is privileged as giving the uniquely correct state history".
+  - Stein 1968/1991 are paraphrased only.
+  - The (surname, year) check passes both ways for all 11 new entries.
+  - The owned loci L73, L83, L123, L133 and L169 are untouched.
+- **Engagement classification**: Putnam–Rietdijk is Mode One: via Stein, a non-trivial becoming relation exists inside Minkowski geometry, so the argument's conclusion does not follow from relativity alone; the Oscar cost is conceded. Dorato and Esfeld & Gisin are Mode Three: their arguments are reported as costs, not refuted, and the Myrvold choice is marked as the Map's commitment with a foliation fallback.
+- **Sync**: the hugo copy has the heading once. A scratch Hugo render has `id="relativity-and-local-becoming"` once and two `href="#relativity-and-local-becoming"`.
+- **Published**: yes
 
 ## 2026-12-09 20:05 UTC - research-topic
 - **Status**: Success

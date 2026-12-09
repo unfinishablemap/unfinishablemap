@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-09-27 12:20:43+00:00
+ai_modified: 2026-12-09 20:12:45+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
 author: null
 coalesced_from:
@@ -16,7 +16,7 @@ concepts:
 - '[[agent-causation]]'
 - '[[prebiotic-collapse]]'
 created: 2026-01-14
-date: &id001 2026-03-07
+date: &id001 2026-12-09
 description: Wavefunction collapse introduces temporal asymmetry. If consciousness
   participates in collapse, it may help constitute lived time's direction rather than
   merely experiencing it.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 22:21:08+00:00
-lastmod: 2026-09-27 12:20:43+00:00
+lastmod: 2026-12-09 20:12:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -33,6 +33,7 @@ related_articles:
 - '[[consciousness-collapse-arrow-of-time-2026-01-14]]'
 - '[[atemporal-causation]]'
 - '[[temporal-consciousness]]'
+- '[[consciousness-and-the-ontology-of-temporal-becoming]]'
 title: Collapse and the Arrow of Time
 topics:
 - '[[hard-problem-of-consciousness]]'
@@ -96,11 +97,19 @@ Removing any vertex weakens the others, though not symmetrically. Without consci
 
 The debate maps onto traditional [philosophy of time](/concepts/philosophy-of-time/) positions. **Collapse realism supports A-theory**: if collapse is genuine, something categorically changes when superposition becomes outcome—temporal becoming in the metaphysically robust sense. **Decoherence supports B-theory**: nothing fundamentally changes at measurement; "collapse" is how the B-series looks from embedded perspective. **Time-symmetric interpretations complicate both**: transactions constrained by future and past boundaries jointly challenge simple presentism and simple eternalism.
 
-The Map proposes a **modified growing block**. Past and present exist; the future doesn't yet. The "growth" *is* collapse—resolution of superposition into definite history. Presentism struggles with transactions that span times: if only the present exists, a transaction's already-actualized past endpoint has nothing to be. Eternalism has no room for genuine collapse. The growing block preserves the reality of the past—so completed transactions keep real, fixed endpoints—while maintaining genuine openness of the future. It does not by itself accommodate influence running from future to past, since on this view there is no future for such influence to come from; that work falls to the possibilist reading below.
+The Map proposes a **modified growing block**. Past and present exist; the future doesn't yet. The "growth" *is* collapse—resolution of superposition into definite history, event by event rather than along a cosmic "now" (a commitment, [explained below](#relativity-and-local-becoming)). Presentism struggles with transactions that span times: if only the present exists, a transaction's already-actualized past endpoint has nothing to be. Eternalism has no room for genuine collapse. The growing block preserves the reality of the past—so completed transactions keep real, fixed endpoints—while maintaining genuine openness of the future. It does not by itself accommodate influence running from future to past, since on this view there is no future for such influence to come from; that work falls to the possibilist reading below.
 
 Kastner's PTI addresses the apparent tension: offer and confirmation waves exist in a timeless pre-spacetime realm, while actualized transactions establish empirical spacetime events. The "future" participating in transactions is the possibility space of potential absorbers, not ontologically existing future facts. This allows both real collapse and time-symmetric physics.
 
-This isn't growth *in* time but the *constitution of* time. The [specious present](/concepts/temporal-consciousness/) may be the phenomenological manifestation of consciousness's constitutive role—not merely a neural representation. The [temporal phenomenology of quantum selection](/concepts/temporal-consciousness/) develops this idea further.
+The growth *constitutes* time rather than occurring *in* it. The [specious present](/concepts/temporal-consciousness/) may be the phenomenological manifestation of consciousness's constitutive role—not merely a neural representation. The [temporal phenomenology of quantum selection](/concepts/temporal-consciousness/) develops this idea further.
+
+### Relativity and Local Becoming
+
+The relativity of simultaneity seems to leave a growing block no edge to grow along. Rietdijk (1966) and Putnam (1967) argued that an event still future for one observer is present for another passing by, so "future things (or events) are already real" (Putnam 1967, 242). Stein (1968, 1991) answered by defining becoming relative to points: what has become, relative to any event, is its causal past, everything in or on its past light cone. Stein (1991) proved it the only relation that Minkowski geometry defines and that meets natural conditions on becoming; Clifton and Hogarth (1995) extended the proof to observers' worldlines.
+
+The Map takes this local reading: the block grows at collapse events, and a subject's present is the region where its own neural outcomes settle, never a slice through the universe. [Tenet 4](/tenets/#no-many-worlds) asks for one actual history, not one universal "now", and no argument of the Map needs a distant present; the choice rests on that fit, not on simplicity. Collapse physics permits the reading. Ellis and Rothman's (2010) "Crystallizing Block Universe" has the past emerge from collapse "pointwise at each spacetime event". Tumulka's (2006) relativistic GRW model "does not make use of a preferred slicing of space-time", and Bedingham et al. (2014) fix the matter density at each point from the wavefunction on its past light cone. When spacelike-separated collapses are correlated, Tumulka's model makes each one's distribution depend on the other, read either way round, so nothing fixes which settled first. For such cases the Map follows Myrvold (2003), who relativizes becoming and the quantum state to spacelike hypersurfaces, none privileged.
+
+The costs are real. An event's present contains only itself, so a distant contemporary can come to have existed without ever having been present relative to us, as Putnam (1967) pressed; a present with temporal extent, such as the specious present, reaches spatially as well (Stein 1991), which softens this. Dorato (1996) argues that Bell-type outcome dependence leaves only the universal relation, on which everything has already become, and that this might also undermine hyperplane-dependent collapse. Esfeld and Gisin (2014) argue that the flash model is relativistic only if it gives no account of how correlated outcomes come into being, that such an account needs a privileged foliation, and that if facts may be hypersurface-relative, any quantum ontology is easily made relativistic. And a block theorist can read the same flashes as a fixed four-dimensional pattern, so physics does not show that collapse is becoming; the identification is the Map's commitment. A preferred foliation remains a fallback, at the price of revising the conventional reading of relativity.
 
 ### Agent Identity Across Collapse
 
@@ -138,7 +147,7 @@ The triad of consciousness, collapse, and time's arrow engages all five [tenets]
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Retrocausal frameworks make bidirectional interaction natural. If fundamental physics is time-symmetric, backward causation has the same status as forward causation. Where consciousness biases which neural outcome becomes actual—baseline actuality being supplied physically—it shapes the direction of lived time locally, not the fundamental structure of physical reality as a whole.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: The entire triad requires collapse to be real. Many-Worlds denies collapse, preserving time-symmetry by allowing all outcomes in branching worlds.
+**[No Many Worlds](/tenets/#no-many-worlds)**: The entire triad requires collapse to be real. Many-Worlds denies collapse, preserving time-symmetry by allowing all outcomes in branching worlds. The tenet's single actual history needs no universal "now" ([above](#relativity-and-local-becoming)).
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: The arrow of time remains among physics' deepest unsolved problems. Claims that decoherence "solves" the measurement problem rely on simplifying assumptions that may be wrong.
 
@@ -163,14 +172,25 @@ The triad of consciousness, collapse, and time's arrow engages all five [tenets]
 
 1. Aharonov, Y., Bergmann, P. G., & Lebowitz, J. L. (1964). Time symmetry in the quantum process of measurement. *Physical Review*, 134(6B), B1410.
 1. Aharonov, Y., Cohen, E., & Shushi, T. (2016). Accommodating retrocausality with free will. *Quanta*, 5(1), 53-60.
+1. Bedingham, D., Dürr, D., Ghirardi, G., Goldstein, S., Tumulka, R., & Zanghì, N. (2014). Matter density and relativistic models of wave function collapse. *Journal of Statistical Physics*, 154(1-2), 623-631.
+1. Clifton, R., & Hogarth, M. (1995). The definability of objective becoming in Minkowski spacetime. *Synthese*, 103(3), 355-387.
 1. Cramer, J. G. (1986). The transactional interpretation of quantum mechanics. *Reviews of Modern Physics*, 58(3), 647.
+1. Dorato, M. (1996). On becoming, relativity, and nonseparability. *Philosophy of Science*, 63(4), 585-604.
+1. Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe. *International Journal of Theoretical Physics*, 49(5), 988-1003.
+1. Esfeld, M., & Gisin, N. (2014). The GRW flash theory: A relativistic quantum ontology of matter in space-time? *Philosophy of Science*, 81(2), 248-264.
 1. Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopic and macroscopic systems. *Physical Review D*, 34(2), 470.
 1. Jayaseelan, M., Manikandan, S. K., Jordan, A. N., & Bigelow, N. P. (2021). Quantum measurement arrow of time and fluctuation relations for measuring spin of ultracold atoms. *Nature Communications*, 12, 1847.
 1. Kastner, R. E. (2012). *The Transactional Interpretation of Quantum Mechanics: The Reality of Possibility*. Cambridge University Press.
 1. Leifer, M. S. & Pusey, M. F. (2017). Is a time symmetric interpretation of quantum theory possible without retrocausality? *Proceedings of the Royal Society A*, 473, 20160607.
+1. Myrvold, W. C. (2003). Relativistic quantum becoming. *The British Journal for the Philosophy of Science*, 54(3), 475-500.
 1. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
 1. Price, H. (1996). *Time's Arrow and Archimedes' Point*. Oxford University Press.
 1. Price, H. (2012). Does time-symmetry imply retrocausality? *Studies in History and Philosophy of Modern Physics*, 43, 75-83.
 1. Price, H. & Wharton, K. (2013). Dispelling the quantum spooks—a clue that Einstein missed? *arXiv:1307.7744*.
+1. Putnam, H. (1967). Time and physical geometry. *The Journal of Philosophy*, 64(8), 240-247.
+1. Rietdijk, C. W. (1966). A rigorous proof of determinism derived from the special theory of relativity. *Philosophy of Science*, 33(4), 341-344.
 1. Stanford Encyclopedia of Philosophy. "Retrocausality in Quantum Mechanics." https://plato.stanford.edu/entries/qm-retrocausality/
 1. Stanford Encyclopedia of Philosophy. "Thermodynamic Asymmetry in Time." https://plato.stanford.edu/entries/time-thermo/
+1. Stein, H. (1968). On Einstein-Minkowski space-time. *The Journal of Philosophy*, 65(1), 5-23.
+1. Stein, H. (1991). On relativity theory and openness of the future. *Philosophy of Science*, 58(2), 147-167.
+1. Tumulka, R. (2006). A relativistic version of the Ghirardi-Rimini-Weber model. *Journal of Statistical Physics*, 125(4), 821-840.
