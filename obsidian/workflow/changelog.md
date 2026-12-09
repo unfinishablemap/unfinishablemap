@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09T22:12:23+00:00
+ai_modified: 2026-12-09T23:00:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-09 23:00 UTC - research-topic
+- **Status**: Success (P3 todo L40, harvested from `reviews/optimistic-2026-12-09-temporal-consciousness-wing.md` Uncovered Subject 4, plus the 15:3xZ Grush addendum)
+- **Topic**: Retention at full strength: Husserl's double intentionality against Dainton's overlap model
+- **Output**: [[research/husserl-double-intentionality-vs-overlap-2026-12-09]]
+- **Sources consulted**: 12 works. Full or relevant-section text read for Husserl 1991 (Brough; archive.org OCR, §§7, 13, 16, 36, 39, Nos. 20, 50), Hoerl 2013 (WRAP version of record), Grush 2006 (Springer PDF), Zahavi 2003 and 2010 (author copies), Gallagher 2003 (*Psyche* Usenet repost) and SEP "Temporal Consciousness" (Dainton 2023). Dainton 2000/2006, Kelly 2005, G. Lee 2014 and Zahavi 2007 are metadata or reported only.
+- **Verdict**: `recommended_action: fold` (mints nothing; concepts and topics 370/370). Hub L102's "technically instantaneous with past-directed content (retentionalism, Husserl)" caricatures Husserl, whose 1905 lectures say "the perception of duration itself presupposes the duration of perception" (p. 24) and call the now "only an ideal limit, something abstract" (p. 42). "Experience is genuinely extended through quantum collapse" overclaims: collapse supplies definite outcomes, not co-consciousness or retentional content, and the hub's own L162 mapping is retentional. Retentionalism at full strength fits the Map about as well, and the choice tracks the open forward/time-symmetric route.
+- **Fold plan**: `concepts/temporal-consciousness` L102 replaced by two paragraphs, plus Gallagher 2003 and Hoerl 2013 in References: +220 (3,066 -> 3,286, simulated). Optional `topics/temporal-consciousness-structure-and-agency` L92 calibration: NET -1 (3,915 -> 3,914).
+- **Grush 2006 (addendum)**: verified at full text. It is a retentional analogue that explicitly does not address double intentionality (p. 448) and calls Husserl's analysis "flawed" in two respects. The lag/reach figure (~100 ms each, ~200 ms total, p. 444) is now citable.
+- **Side findings**: four sibling sites carry the same "favours modified extensionalism" framing (apex L67, time-collapse-and-agency L103, consciousness-as-activity L83, structure-and-agency L92); hub L162 places selection at an "ideal limit" and treats revisable retention as fixed; the postdiction note's Side Finding 4 overstates Grush; non-temporal-consciousness L79 files Geoffrey Lee among extensionalists (addendum to open P3 ~L5560).
+- **Not done**: no content page edited, todo.md untouched, no commit.
 
 ## 2026-12-09 22:12 UTC - refine-draft
 - **Status**: Success
