@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-04
-ai_modified: 2026-12-09 13:09:39+00:00
+ai_modified: 2026-12-09 13:46:40+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 coalesced_from:
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-02 20:31:40+00:00
-lastmod: 2026-12-09 13:09:39+00:00
+lastmod: 2026-12-09 13:46:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -84,7 +84,7 @@ Two complementary processes characterise this disturbance:
 
 **Diminished self-affection**: "A weakened sense of existing as a vital and self-coinciding source of awareness and action" (Sass & Parnas, 2003). The normal sense that "I am the one having this experience" fades.
 
-These are not separate processes but two sides of the same coin. When normally tacit features of experience become explicit objects (hyperreflexivity), they simultaneously cease to function as the inhabited medium of selfhood (diminished self-affection).
+Sass and Feyaerts (2024) have since re-centred the model on hyperreflexivity, with self-presence and grip on the world heightened, diminished or mixed; Raballo et al. (2025), co-founder Parnas among them, reply that heightened cases seem to concern experiential contents rather than structure.
 
 The Examination of Anomalous Self-Experience (EASE), a clinical interview, operationalises the model. Self-disorders aggregate selectively in schizophrenia spectrum disorders; among 151 first-admission patients, baseline self-disorders and perplexity best predicted later schizophrenia-spectrum diagnosis (Parnas et al. 2011), and in one ultra-high-risk sample of 49, EASE scores predicted time to psychosis when other predictors were controlled for (Nelson et al. 2012). The finding that erosion of the first-person perspective aggregates selectively in schizophrenia spectrum disorders suggests that the [minimal self](/topics/the-self-minimal-narrative-and-substantial/) is not merely a philosophical abstraction but a clinically measurable structural feature of consciousness—one that connects directly to [the ownership problem](/topics/consciousness-and-the-ownership-problem/).
 
@@ -205,10 +205,11 @@ Clinical phenomenology as philosophical evidence faces legitimate concerns:
 10. Nelson, B., Thompson, A., & Yung, A. R. (2012). Basic self-disturbance predicts psychosis onset in the ultra high risk for psychosis "prodromal" population. *Schizophrenia Bulletin*, 38(6), 1277–1287.
 11. Reinders, A. A. T. S., Willemsen, A. T. M., den Boer, J. A., Vos, H. P. J., Veltman, D. J., & Loewenstein, R. J. (2014). Opposite brain emotion-regulation patterns in identity states of dissociative identity disorder: A PET study and neurobiological model. *Psychiatry Research: Neuroimaging*, 223(3), 236–243.
 12. Vissia, E. M., Lawrence, A. J., Chalavi, S., Giesen, M. E., Draijer, N., Nijenhuis, E. R. S., Aleman, A., Veltman, D. J., & Reinders, A. A. T. S. (2022). Dissociative identity state-dependent working memory in dissociative identity disorder: A controlled functional magnetic resonance imaging study. *BJPsych Open*, 8(3), e82.
-13. Raballo, A., Henriksen, M. G., Poletti, M., & Parnas, J. (2025). Schizophrenia, Consciousness, and the Self — Twenty Years Later. *Schizophrenia Bulletin*, 51(5), 1187–1192.
+13. Raballo, A., Henriksen, M. G., Poletti, M., & Parnas, J. (2025). "Schizophrenia, Consciousness, and the Self" Twenty Years Later: Revisiting the Ipseity-Disturbance Model and the Developmental Nature of Self-Disorder in the Schizophrenia Spectrum. *Schizophrenia Bulletin*, 51(5), 1187–1192. https://doi.org/10.1093/schbul/sbaf071
 14. Sass, L. & Parnas, J. (2007). Explaining Schizophrenia: The Relevance of Phenomenology. In M. C. Chung, K. W. M. Fulford, & G. Graham (Eds.), *Reconceiving Schizophrenia* (pp. 63–96). Oxford University Press.
 15. Billon, A. (2016). Making Sense of the Cotard Syndrome: Insights from the Study of Depersonalisation. *Mind & Language*, 31(3), 356–391.
 16. Franzova, E., Shen, Q., Doyle, K., et al. (2023). Injury patterns associated with cognitive motor dissociation. *Brain*, 146(11), 4645–4658. https://doi.org/10.1093/brain/awad197
 17. Vermetten, E., Schmahl, C., Lindner, S., Loewenstein, R. J., & Bremner, J. D. (2006). Hippocampal and amygdalar volumes in dissociative identity disorder. *American Journal of Psychiatry*, 163(4), 630–636. https://doi.org/10.1176/ajp.2006.163.4.630
 18. Reinders, A. A. T. S., Dimitrova, L. I., Schlumpf, Y. R., Vissia, E. M., Nijenhuis, E. R. S., Jäncke, L., Chalavi, S., & Veltman, D. J. (2022). Normal amygdala morphology in dissociative identity disorder. *BJPsych Open*, 8(2), e70. https://doi.org/10.1192/bjo.2022.36
 19. Millman, L. S. M., Huang, X., Wainipitapong, S., et al. (2024). Behavioural, autonomic, and neural responsivity in depersonalisation-derealisation disorder: A systematic review of experimental evidence. *Neuroscience & Biobehavioral Reviews*, 163, 105783. https://doi.org/10.1016/j.neubiorev.2024.105783
+20. Sass, L. & Feyaerts, J. (2024). Self-Disorder in Schizophrenia: A Revised View (2. Theoretical Revision—Hyperreflexivity). *Schizophrenia Bulletin*, 50(2), 472–483. https://doi.org/10.1093/schbul/sbad170

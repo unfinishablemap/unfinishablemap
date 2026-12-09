@@ -1,9 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09T13:09:39+00:00
+ai_modified: 2026-12-09T13:46:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-09 13:46 UTC - refine-draft
+- **Status**: Success (task (5) of six on this page: P2 ipseity-disturbance model revision, 12-09 synthesis C6)
+- **File**: [[topics/clinical-phenomenology-and-altered-experience]] L83 + References 13, 20
+- **Pre-flight**: page clean in git; analyze_length 3,810 (free 189); 2 open tasks on the page (this one + Maung); caps +40 and +30 fit. The EASE "validated" rewrite (task 4) was already done ("operationalises the model", count 1; "has validated", count 0), so it was skipped.
+- OLD L83 "These are not separate processes but two sides of the same coin. When normally tacit features of experience become explicit objects (hyperreflexivity), they simultaneously cease to function as the inhabited medium of selfhood (diminished self-affection)."
+- NEW L83 "Sass and Feyaerts (2024) have since re-centred the model on hyperreflexivity, with self-presence and grip on the world heightened, diminished or mixed; Raballo et al. (2025), co-founder Parnas among them, reply that heightened cases seem to concern experiential contents rather than structure."
+- **References**: ref 13 (Raballo, Henriksen, Poletti & Parnas 2025) title truncation fixed to the full Crossref title + DOI 10.1093/schbul/sbaf071; it was an orphan and is now cited at L83. Ref 20 appended (list is not alphabetical; no renumbering): Sass, L. & Feyaerts, J. (2024), "Self-Disorder in Schizophrenia: A Revised View (2. Theoretical Revision—Hyperreflexivity)", *Schizophr Bull* 50(2): 472–483, doi 10.1093/schbul/sbad170. Only part 2 is cited: its own text covers heightened/diminished self-presence and grip and their co-occurrence, which saves the 20 words that part 1 would cost.
+- **Metadata (Crossref, this run)**: sbaf071 authors Andrea Raballo, Mads Gram Henriksen, Michele Poletti, Josef Parnas, 51(5) 1187-1192; sbad170 authors Louis Sass, Jasper Feyaerts (order Sass first), 50(2) 472-483; sbad169 (part 1, not cited) Jasper Feyaerts, Louis Sass, 50(2) 460-471.
+- **Source checks (full text, this run)**: Sass & Feyaerts 2024b (Wayback 20260509084713 of PMC10919789, 9,855 words): "The self-disturbance model should be re-configured around the concept of hyperreflexivity"; "Hyperreflexivity's congruence with both diminishment and increase of both self-presence and grip—and with the paradox of their co-occurrence"; "Diminished and heightened self-presence; loosened and tightened grip". Raballo et al. 2025 (Europe PMC fullTextXML PMC12414551): "The examples above all seem to concern specific experiential contents, but it is not obvious that they concern a heightened experiential structure"; "the revised IDM is operating with a broader or different notion of self-presence than the original IDM".
+- **Kept out**: the degree objection is not mentioned (neither answered nor unanswered); the 2025 Feyaerts & Sass commentary and the 2026 Raballo et al. reply are unread and uncharacterised; the revision is not used as evidence for or against any tenet.
+- **L79 hyperreflexivity attribution (Sass & Parnas 2007)**: UNVERIFIED and left unchanged. The *Reconceiving Schizophrenia* scan (archive.org `reconceivingschi0000unse`) is access-restricted and search-inside returns "Item not available". Sass et al. 2013 (*Conscious Cogn*) is closed, and no OA copy of Sass 2010 was found. Crossref gives the chapter (10.1093/med/9780198526131.003.0004) as pp. 63-95; ref 14 says 63-96, which is not corrected here.
+- **Length**: analyze_length 3,810 → 3,850 (+40; cap +40). Prose +7 (L83 35 → 42); references +33 (ref 13 +13, ref 20 +20). The mechanism sentence of the original model was not kept, because no phrasing that kept it fit the cap.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
 
 ## 2026-12-09 13:09 UTC - refine-draft
 - **Status**: Success (driver inline; task (4) of six on this page: P2 EASE "validated", 12-09 synthesis C5)
