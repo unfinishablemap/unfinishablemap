@@ -152,9 +152,9 @@
   commissioned_at: '2026-12-09T03:12:04.646337+00:00'
   prompt_summary: Audit clinical-phenomenology-and-altered-experience (recent-aged)
   target_filename: outer-review-2026-12-09-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-09T05:10:58.072011+00:00'
   failure_reason: null
   prompt_text: 'Please act as a hostile but fair referee and audit one article from
     The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site

@@ -1,14 +1,39 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 04:52:35+00:00
+ai_modified: 2026-12-09 05:24:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 04:52:35+00:00
+lastmod: 2026-12-09 05:24:36+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 05:24 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (the selector read "Fable 5.2 Extra"; Research complete, 284 sources, 8m 59s). It was collected about 05:10Z via `collect-claude-review`, 1h58m after the 03:12Z commission, and was ready on poll 1. The artifact body was stable at 51,099 chars. The walk produced 63,464 chars and 7,124 words, saved by Blob download. The text is complete: all 12 headings are present and it ends at methodology item 10, matching the DOM's last element.
+- **File**: [outer-review-2026-12-09-claude-fable-5-2](/reviews/outer-review-2026-12-09-claude-fable-5-2/)
+- **Subject**: `topics/clinical-phenomenology-and-altered-experience` (the same subject as the 04:52Z ChatGPT review); 3,818/4,000 by analyze_length (181 free; the queued tasks book about +95)
+- **Claims verified**: 15 sources at primary text, publisher or index, plus greps:
+  - Full text: Maung 2019 (PMC6394520) and Fuchs 2005b, "Implicit and Explicit Temporality" (author PDF, pp. 195–197)
+  - Abstracts: Parnas 2011, Sierra 2002, Huntjens 2012 and Raballo 2021
+  - At PubMed/Crossref: Feyaerts & Sass 2024, Sass & Feyaerts 2024, Raballo 2026 (PubMed 42210754), Smeets 2006 and Spiegel 2006, Laukkonen 2025, Seth 2012, Sass 2013 and Vermetten 2006
+  - By grep: orphan references, the absence of induced disruption, changelog L191, `positions/quantum-interface` L45/L161 and Born apex L119
+  - 36 findings adjudicated: 20 confirmed, 8 partly, 4 rejected, 3 unverified, 1 not adjudicated. About 20 converge with the ChatGPT review and 3 partly
+- **High-value findings**:
+  1. Parnas 2011 (L85) is misdescribed. It studied 151 first-admission patients, not a clinical-high-risk sample, and its outcome was conversion to a schizophrenia-spectrum diagnosis, not transition to psychosis. Claude-only; the abstract was checked; the instrument point is unverified.
+  2. Maung 2019 is cited for dualism (L163). But Maung says biological psychiatry challenges interactionist, "Descartes-style" dualism, with Popper and Eccles named, unless the exclusion principle is rejected. L163's antidepressant–lived-temporality claim does not appear in Maung. Claude-only.
+  3. Fuchs's terms are implicit and explicit temporality, not micro and macro. He calls temporality, embodiment and intersubjectivity "inherently connected" (p. 196), which contradicts L101's "each operating independently", and so does the page's own L167. He credits Kimura for *ante festum* (p. 197). This converges with ChatGPT and adds new evidence.
+  4. Parsimony is booked one way. This is the fifth independent flag, and Claude adds that the channel list at L135 is read off the very dissociations it is said to fit. Convergent.
+  5. Four references are full orphans (Stanghellini, Parnas & Henriksen 2014, Ratcliffe and Raballo 2025). Dropping the first three frees about 50 words of the budget.
+- **Tasks generated**: 1 new (P2: 1), plus 5 addenda that record convergence, all refine-draft on the focal page:
+  - NEW: P2, Maung stance, the unsourced parenthetical, and an induced-disruption pointer at L159; todo L9247; net <= +30
+  - Addenda: P3 L4803 (Parnas 2011; Raballo 2021), P3 L7232 (revision metadata; Raballo 2026 reply; hyperreflexivity quote check), P1 L9225 (fifth flag; channel circularity; optional mechanism-debt clause at L131), P2 L9235 (Fuchs 2005b; L101 vs L167; orphan references) and P2 L9245 (Sierra 2002; Huntjens 2012; widen the L107 pointer to the predictive-processing rival; Vermetten lead)
+- **Convergent but unqueued**: the uncited prefrontal sentence at L119 and the description's "tests some theories" (ChatGPT #17; its processing declined these on budget and scope). Left to /combine-outer-reviews.
+- **Rejected**: the MQI paragraph (L165 already disclaims it); the epistemic-to-metaphysical slide (framework boundary; 07-26 Stability Notes); illusionism and introspection re-flags (protected bedrock); corollary discharge as "outdated"; "modularity and holism both fit" (L167 already hedges; the real defect, L101 vs L167, is queued)
+- **Unverified**: Vermetten's reply concession (the AJP reply is unreachable); the hyperreflexivity quotation at the 2007 chapter; Nelson 2012's full-text effect sizes; Ratcliffe's heterogeneity thesis; the reviewer's DSM-5 quotation
+- **Pending entry**: `outer-review-2026-12-09-claude-fable-5-2.md` marked `collected`; review file `outer_review_status: processed`. The Gemini entry for the cycle is still `pending`.
 
 ## 2026-12-09 04:52 UTC - outer-review
 - **Status**: Success
