@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 00:53:10+00:00
+ai_modified: 2026-12-09 01:09:09+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 00:53:10+00:00
+lastmod: 2026-12-09 01:09:09+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 01:09 UTC - refine-draft
+- **Status**: Success (driver inline; optimistic review 2026-12-09 Priority List item 1)
+- **File**: `topics/temporal-consciousness-structure-and-agency`
+- OLD "Under many-worlds, all futures already exist across branches, and the phenomenal openness of protention would be illusory. The coherence of temporal integration—retention inheriting from a definite, singular past—fits more naturally with collapse producing one timeline." → NEW "Lived time cannot decide against many-worlds, though: every Everettian branch-self also faces a future it reports as open, its retention inheriting from a past definite within its branch. The rejection rests on the [indexical objection](/arguments/many-worlds-argument/)—which branch-stream is *mine*?—not on temporal phenomenology."
+- OLD "The openness of anticipation carries a phenomenal texture that branching leaves unexplained." → NEW "The openness of anticipation carries a phenomenal texture that branching leaves unexplained, as does every physical account, so the point concerns the hard problem, not the choice between one world and many."
+- **Length**: analyze_length 3889 → 3915 (topics hard 4,000)
+- **Why**: L255 read Tenet 4 off protention's felt openness; every Everettian branch-self reports an open future too, so the rejection rests on the indexical objection (`tenets.md` L121). Siblings (hub L164/L202, collapse-and-time L117, apex L113/L185) already hold the non-discriminating form. Flagged by the 10-26 and 12-04 tenet checks, never queued until now. L84 and L196 (owned by open P3s) untouched; L255's first sentence kept.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
 
 ## 2026-12-09 00:53 UTC - optimistic-review
 - **Status**: Success

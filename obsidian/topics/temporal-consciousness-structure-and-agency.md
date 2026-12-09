@@ -2,9 +2,9 @@
 title: "Temporal Consciousness: Structure and Agency"
 description: "How consciousness constitutes lived temporal structure, how attention reshapes the experience of time, and how temporal agency—selecting when to act—reveals irreducible features of experience."
 created: 2026-01-23
-modified: 2026-11-28
+modified: 2026-12-09
 human_modified: null
-ai_modified: 2026-11-28T19:16:13+00:00
+ai_modified: 2026-12-09T01:09:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -209,7 +209,7 @@ The Map favours a modified **growing block** metaphysics: collapse grows the blo
 
 Attention relates differently to past and future. [[phenomenology-of-anticipation|Anticipatory attention]] carries urgency, possibility, and openness. Retentive attention carries givenness, fading vividness, and increasing distance. If the Map's framework is correct that [[time-collapse-and-agency|consciousness participates in collapse]] and [[collapse-and-time|collapse creates irreversibility]], then temporal attention may be the phenomenological manifestation of that participation. Attending forward feels open because outcomes are genuinely undetermined. Attending backward feels closed because collapse has already occurred.
 
-This interpretation is contested. Many-worlds defenders explain temporal asymmetry through decoherence and branching without invoking conscious collapse. The Map's claim is that the *qualitative character* of protention versus retention—their felt difference, not merely their direction—resists this dissolution. The openness of anticipation carries a phenomenal texture that branching leaves unexplained.
+This interpretation is contested. Many-worlds defenders explain temporal asymmetry through decoherence and branching without invoking conscious collapse. The Map's claim is that the *qualitative character* of protention versus retention—their felt difference, not merely their direction—resists this dissolution. The openness of anticipation carries a phenomenal texture that branching leaves unexplained, as does every physical account, so the point concerns the hard problem, not the choice between one world and many.
 
 ## Contemplative Evidence
 
@@ -252,7 +252,7 @@ The temporal structure and agency of consciousness connects to all five [[tenets
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The specious present's duration (~100ms–3s) may reflect accumulated collapse events—each individually minimal but collectively constituting the experienced duration-block. The temporal profile of attention constrains the selection mechanism: sustained attention produces stronger, longer-lasting stabilisation of neural patterns, consistent with the quantum Zeno framework (Stapp 2007) where observation frequency determines pattern persistence.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: The temporal asymmetry argument—attending forward feels open because outcomes are genuinely undetermined—requires that collapse be real and singular. Under many-worlds, all futures already exist across branches, and the phenomenal openness of protention would be illusory. The coherence of temporal integration—retention inheriting from a definite, singular past—fits more naturally with collapse producing one timeline.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: The temporal asymmetry argument—attending forward feels open because outcomes are genuinely undetermined—requires that collapse be real and singular. Lived time cannot decide against many-worlds, though: every Everettian branch-self also faces a future it reports as open, its retention inheriting from a past definite within its branch. The rejection rests on the [[many-worlds-argument|indexical objection]]—which branch-stream is *mine*?—not on temporal phenomenology.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Accumulator models and predictive processing are elegant and empirically productive, but they address the easy problem of temporal processing while leaving untouched the hard problem of temporal experience. The richness of temporal phenomenology—specious present, durée, retention-protention, the missing link, timing windows—resists simplification. The simplicity of internal-clock models should not be mistaken for explanatory adequacy.
 
