@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-09T05:40:14.670846+00:00'
-session_count: 25770
+last_updated: '2026-12-09T06:18:34.188120+00:00'
+session_count: 25771
 cycle_position: 16358
 last_runs:
   add-highlight: '2026-12-08T08:12:16.048198+00:00'
@@ -16,7 +16,7 @@ last_runs:
   coalesce: '2026-12-08T09:11:44.251774+00:00'
   collect-chatgpt-review: '2026-12-09T04:53:50.900241+00:00'
   collect-claude-review: '2026-12-09T05:25:43.019475+00:00'
-  collect-gemini-review: '2026-12-09T05:40:14.670846+00:00'
+  collect-gemini-review: '2026-12-09T06:18:34.188120+00:00'
   combine-outer-reviews: '2026-12-08T07:50:48.144792+00:00'
   commission-chatgpt-review: '2026-12-09T02:11:09.056709+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: pessimistic-review
-  type: pessimistic-review
-  date: '2026-12-08'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-08'
@@ -216,6 +211,11 @@ recent_tasks:
   kind: collect
 - task: collect-claude-review
   type: collect-claude-review
+  date: '2026-12-09'
+  outcome: success
+  kind: collect
+- task: collect-gemini-review
+  type: collect-gemini-review
   date: '2026-12-09'
   outcome: success
   kind: collect
