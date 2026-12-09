@@ -1,14 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 20:49:58+00:00
+ai_modified: 2026-12-09 22:12:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 20:49:58+00:00
+lastmod: 2026-12-09 22:12:23+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 22:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [collapse-and-time](/concepts/collapse-and-time/)
+- **Task**: P2 applying the PRIORITY LIST (items 1–4) of [pessimistic-2026-12-09-collapse-and-time](/reviews/pessimistic-2026-12-09-collapse-and-time/).
+- **Length (analyze_length)**: 3,145 → 3,307 (NET +162; task ceiling +166; concepts hard 3,500, gate `>=`; the two open P3s' ≈+87 still fit).
+- **Changes** (each OLD grep count 1 before replacing):
+  - (1) L94 "**Collapse realism supports A-theory**: if collapse is genuine, …" → "**… invites A-theory**: if collapse is genuine and is read as becoming, … though a block reading of the same collapses stays available (`[[#relativity-and-local-becoming|below]]`)"; "**Decoherence supports B-theory**" → "invites". L96 "no room for genuine collapse" → "no room for collapse as becoming". (+17)
+  - (2) L106 "asks for one actual history, … and no argument of the Map needs a distant present; the choice rests on that fit, not on simplicity" → "asks for one actual set of outcomes, … so nothing in the Map forces a foliation; the Map prefers the local reading because it leaves relativity's conventional reading intact, a preference for fit with established physics, not for economy" (Tenet 5: dispensability ground removed). Optional L148 RSP sentence added: "The tenet binds the Map too: its preference for local becoming over a foliation rests on fit with relativity, not on economy". (+14, +23)
+  - (3b) L106 + "The alternative, a flash ontology with no account of how outcomes come into being, is fully relativistic only on Humeanism about laws (Esfeld and Gisin 2014), which the Map's agent-causal reading of selection rejects." Verified arXiv 1310.5308 v1 (authors Michael Esfeld; Nicolas Gisin): "there is a relativistic GRWf theory only on the following two conditions: … (b) one subscribes to Humeanism" — in §4, not §3 as briefed; intro: "a fully relativistic ontology of GRWf is only possible if one endorses Humeanism about laws of nature (section 4)".
+  - (3c) L108 + "Myrvold (2003) replies that foliation-relative becoming suffices; the price is that whether a distant correlated outcome has become is relative to a hypersurface." OPERATOR DEFAULT applied: the six words "and on the Map's reading exists" DROPPED; whether existence itself, or only the quantum state, is hypersurface-relative remains an operator decision.
+  - (3d) L146 "single actual history" → "single set of actual outcomes". (+2)
+  - (3a, optional) L104 + "Putnam (1967, 246) had rejected a past-light-cone criterion of determinacy as privileging one observer; Stein's relation, defined at every point alike, privileges none." The review's "light-cone present" was changed to "past-light-cone criterion of determinacy" after reading the scan: Putnam's move is "only statements about events in the lower half of my light-cone have a truth value", followed by "This last move, however, flagrantly violates the idea that there are no Privileged Observers" (p. 246; page head leads the page in this scan, checked against the 240–245 heads). (+23)
+  - (4) L106 "Collapse physics permits the reading." → "…, in GRW-type models that contain no mind; the Map's own selection event still has no frame-independent formulation (`[[quantum-interface#^p-q7|P-Q7]]`)" ([P-Q7](/positions/quantum-interface/#p-q7) carries `^p-q7` and asserts "the Map has no frame-independent formulation of the selection event"). Ellis & Rothman sentence + ", though they analyse it along preferred, matter-related worldlines" (arXiv 0912.0808 v1, authors George F. R. Ellis; Tony Rothman: "Analysis of the evolution is conveniently based on preferred (matter related) world lines rather than time surfaces"). No re-credit to Ellis (2006); the Price-ref P3 owns it. (+26)
+- **Checks**: "support" 0 hits on the page after the edits (was 2, both at L94); no new work cited (Putnam 1967, Esfeld & Gisin 2014, Myrvold 2003 already in References; (surname, year) both ways clean); pronoun check clean; no banned constructions; L73, L83 and the Price reference untouched. `ai_system` already contains claude-opus-5-5 (not appended).
+- **Published**: yes
 
 ## 2026-12-09 20:49 UTC - pessimistic-review
 - **Status**: Success
