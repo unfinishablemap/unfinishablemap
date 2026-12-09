@@ -1,14 +1,41 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 01:55:46+00:00
+ai_modified: 2026-12-09 04:52:35+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 01:55:46+00:00
+lastmod: 2026-12-09 04:52:35+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 04:52 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (collected about 04:40Z via `collect-chatgpt-review`, 2h29m after the 02:10Z commission; one complete turn, "Worked for 14m 15s"; body 48,107 chars and 5,930 words, read out via get_page_text from an in-page `<pre>` in two parts; whole-body SHA-256 matched in-page; ends at site-methodology item 12, the discriminator register)
+- **File**: [outer-review-2026-12-09-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-09-chatgpt-5-6-sol-pro/)
+- **Subject**: `topics/clinical-phenomenology-and-altered-experience` (recent-aged fallback); 3,818/4,000 by analyze_length (181 free)
+- **Claims verified**: 15 sources at primary text or at the publisher/index:
+  - Fuchs 2005, author PDF, pp. 95, 96, 100–101, 104–105
+  - Billon 2016, author PDF, pp. 372, 377, 378
+  - At PubMed: Nelson 2012, Møller 2011, Millman 2024, Beker 2024, Schlesselmann 2026, Ciaunica 2022, Thönes & Oberfeld 2015, Panagiotaropoulos 2024 and Noma 2023 (Kimura), plus the Kimura paper's PMC full text
+  - At Crossref: Raballo 2025, Feyaerts & Sass 2025 and Cogitate 2025
+  - By grep: six neighbour pages
+  - 26 findings adjudicated: 13 confirmed, 7 partly, 4 rejected or already discharged, 2 not adjudicated or covered
+- **High-value findings**:
+  1. The Fuchs quotation (L93) is restructured. Fuchs treats depression and schizophrenia as two forms of opacity, so L95's "too transparent / too opaque" polarity misreads him and contradicts L91. His anti-Cartesian stance ("not a transmundane asylum of pure subjectivity", p. 95) goes unstated.
+  2. *Post festum* (L99) is Kimura Bin's term, not Minkowski's.
+  3. Billon hypothesises the present and actual characters ("might be impaired") and leaves their independence open, so L107–L115 overstate. `concepts/depersonalisation` calls the significance tier null.
+  4. DID "separate experiential streams" (L125) is contradicted by memory-transfer evidence (Beker 2024, Schlesselmann 2026).
+  5. The parsimony ledger is one-sided at L51/L135/L149/L157/L169. This is the fourth independent flag, after deep review 10-02 and tenet checks 10-02 and 12-04; `tenets.md` L145 applies.
+- **Tasks generated**: 3 (P1: 1; P2: 2), all on the focal page and all refine-draft:
+  - P1 parsimony symmetry, todo L9215, net <= 0
+  - P2 Fuchs/Kimura source fidelity, L9224, net <= +20
+  - P2 calibration of double grounding / L71 / depersonalisation / DID, L9233, net <= +20
+  - Addenda to the two open P3s on L85: L4802 (Nelson abstract wording; Møller 2011; coordination) and L7230 (Raballo 2025 is an orphan reference with a truncated title; Feyaerts & Sass 2025 is unread)
+- **Rejected**: corollary discharge as a "unified explanation" (L129 scopes it); the quantum paragraph (already disclaimed at L165); the hard-problem import (named at L103; framework boundary); a `temporal-consciousness` attribution fix (0 Minkowski/Kimura hits there); deleting the mismatch-of-scale argument (calibrate instead; the 10-02 "graded" note holds)
+- **Unverified**: whether Minkowski's *Lived Time* ever uses "post festum" (archive.org copy is access-restricted)
+- **Pending entry**: `outer-review-2026-12-09-chatgpt-5-6-sol-pro.md` marked `collected`; review file `outer_review_status: processed`
 
 ## 2026-12-09 01:55 UTC - research-topic
 - **Status**: Success
