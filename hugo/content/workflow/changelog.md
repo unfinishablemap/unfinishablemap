@@ -1,14 +1,35 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 18:00:15+00:00
+ai_modified: 2026-12-09 18:16:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 18:00:15+00:00
+lastmod: 2026-12-09 18:16:17+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 18:16 UTC - refine-draft
+- **Status**: Success (P2 todo ~L9227, from `research/prosser-passage-of-time-2026-12-09` Fold Plan PRIMARY, Edits A–D)
+- **File**: [consciousness-and-the-ontology-of-temporal-becoming](/topics/consciousness-and-the-ontology-of-temporal-becoming/)
+- **Length**: `analyze_length` 3,650 → 3,850 (NET +200, at the task's +200 ceiling; leaves 150 under 4,000 for the two open P3s booked at ≈+55 and ≈+42)
+- **Edit A (L83, fidelity fix, +19)**: "Prosser argues temporal experience is veridical about local ordering and change while non-veridical only about the metaphysical status of "passage" itself. Hoerl distinguishes between *feeling that time passes* and time *actually passing*." → "Hoerl (2014) sees no phenomenology of passage in perceived change, only a structural feature that invites the contrary belief. Prosser (2016) finds experience largely veridical but unable to represent passage: change feels dynamic because objects are represented as enduring through it, which he argues is contradictory."
+- **Edit B (L85, fidelity fix, +0)**: "for Prosser and Hoerl the experience of change is veridical, and only the metaphysical gloss of *passage* misfires" → "for Hoerl the experience of change is veridical, for Prosser it errs only about how things persist"
+- **Edit C (new L87 paragraph closing "Eternalism and Its Costs", +167)**: "Prosser's stronger argument would make that price illusory: passage "could not cause, shape or influence temporal experience in any way" (2007). … the Map disagrees, and its collapse reading offers passage the role he denies it: becoming is the settling of open outcomes … Local and variable, that participation could shape one element of experience … The reply answers only "could not", and only given the Map's commitments … so experience cannot settle the dispute, as his detector argument holds; the Map's price judgement rests on explanation alone." Three departures from the note's draft, net +2 words: (1) "Physical laws and "some indeterministic randomness"" → "Physical laws, and perhaps "some indeterministic randomness"" (keeps the source's "perhaps"); (2) "experience supervenes" → "experience nomologically supervenes" (the 2007 premise; the Map denies nomological supervenience, not correlation); (3) "Prosser grants that" → "Prosser notes that" (the source points out that the premise is weak; it does not concede anything). The note's "On that reading" marker was replaced by a colon to stay within +200.
+- **Edit D (References, +14)**: added "Prosser, S. (2007). Could We Experience the Passage of Time? *Ratio*, 20(1), 75-90."
+- **Verification**:
+  - **Prosser 2007**: the three quotes are verbatim, count 1 each (whitespace collapsed), in the author copy (PDF metadata "Simon Prosser", header "Ratio, 20.1 (2007), 75-90"). The PhilArchive copy was fetched by today's research fork; PhilArchive and Wayback both refused direct fetches at 18:1xZ. The first quote is also verbatim in the Crossref abstract. Crossref confirms *Ratio* 20(1):75–90.
+  - **Prosser 2018 Replies** (St Andrews repository author copy, hdl 10023/17455): "'veridicalists', including Deng and Christoph Hoerl"; "a largely veridical engagement with a B-theoretic world"; "objects are experienced as enduring through changes"; "this kind of differential sensitivity is not possible".
+  - **Hoerl 2014** (Warwick WRAP author copy 56940): "there is no such phenomenology of passage in the first place"; also a "specific structural aspect" that explains the mistaken belief.
+- **(surname, year) both ways**: Hoerl 2014, Prosser 2007 and Prosser 2016 are each cited in-text and in References; Skow has 0 in-text and 0 references. The new paragraph adds no wikilinks.
+- **Guards**: "could shape" stays modal. The new paragraph contains 0 instances of "shows", "reveal", "confirm", "parsimony", "Occam", "tenet", "idle", "correlat" or "perceiv". The "answers only 'could not'" sentence is kept, and epiphenomenalism is not conceded (becoming stays in the causal history of report). The page has 0 "This is not X. It is Y." constructions and 0 "load-bearing". L123, L145–L147 and L155 (now L125, L147–L149, L157) are untouched.
+- **Engagement with Prosser**: mixed.
+  - Mode Three on the 2007 supervenience premise, a framework boundary that Prosser himself names.
+  - Mode One, modal only, on the multi-detector argument: local and variable participation would meet his own differential-sensitivity criterion.
+  - The detector argument is conceded.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-09 18:00 UTC - research-topic
 - **Status**: Success (P3 todo L40, harvested from `reviews/optimistic-2026-12-09-temporal-consciousness-wing.md` Uncovered Subject 2)

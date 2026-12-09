@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-11
-ai_modified: 2026-09-28 10:09:31+00:00
+ai_modified: 2026-12-09 18:15:44+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-1
 anchoring_audit_exempt: true
 author: null
@@ -28,14 +28,14 @@ concepts:
 - '[[causal-closure]]'
 - '[[conservation-laws-and-mental-causation]]'
 created: 2026-02-11
-date: &id001 2026-04-15
+date: &id001 2026-12-09
 description: How temporal ontology constrains consciousness theory, and why consciousness
   constitutes the phenomenological arrow—felt passage enabling genuine creativity.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-28 10:09:31+00:00
-lastmod: 2026-09-28 10:09:31+00:00
+lastmod: 2026-12-09 18:15:44+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -83,9 +83,11 @@ The [philosophy of time](/concepts/philosophy-of-time/)—structured since McTag
 
 Eternalism is the default assumption in modern physics. Weyl (1949) captured it starkly: "the objective world simply *is*, it does not *happen*." Relativity treats time as a dimension, and the relativity of simultaneity means there is no universal "now." But if all times are equally real, temporal flow is not a feature of fundamental ontology.
 
-Sophisticated B-theorists have developed nuanced positions. Prosser argues temporal experience is veridical about local ordering and change while non-veridical only about the metaphysical status of "passage" itself. Hoerl distinguishes between *feeling that time passes* and time *actually passing*. These positions are more sophisticated than crude illusionism—the Map takes them seriously. But they still concede a significant point: the most phenomenologically salient feature of temporal experience—the sense of the present moment being constitutively different from past and future—is not tracking a real feature of temporal ontology.
+Sophisticated B-theorists have developed nuanced positions. Hoerl (2014) sees no phenomenology of passage in perceived change, only a structural feature that invites the contrary belief. Prosser (2016) finds experience largely veridical but unable to represent passage: change feels dynamic because objects are represented as enduring through it, which he argues is contradictory. These positions are more sophisticated than crude illusionism—the Map takes them seriously. But they still concede a significant point: the most phenomenologically salient feature of temporal experience—the sense of the present moment being constitutively different from past and future—is not tracking a real feature of temporal ontology.
 
-The most natural pairing remains eternalism with [functionalism](/concepts/functionalism/) or [illusionism](/concepts/illusionism/). The cost is Bergson's [durée](/concepts/temporal-consciousness/)—the qualitative flow of lived time. On the crude illusionist version of this pairing, the melody you hear as unified flow is really a sequence of discrete states with "flow" injected by representational machinery, and every moment of experienced passage becomes a kind of mistake. The sophisticated B-theorist rejects that description—for Prosser and Hoerl the experience of change is veridical, and only the metaphysical gloss of *passage* misfires—so this is a standing rival, not a view convicted of error. The Map's disagreement is narrower: even the refined position concedes that the felt specialness of the present tracks nothing in temporal ontology, and the Map judges that concession, not a demonstrated mistake, too high a price.
+The most natural pairing remains eternalism with [functionalism](/concepts/functionalism/) or [illusionism](/concepts/illusionism/). The cost is Bergson's [durée](/concepts/temporal-consciousness/)—the qualitative flow of lived time. On the crude illusionist version of this pairing, the melody you hear as unified flow is really a sequence of discrete states with "flow" injected by representational machinery, and every moment of experienced passage becomes a kind of mistake. The sophisticated B-theorist rejects that description—for Hoerl the experience of change is veridical, for Prosser it errs only about how things persist—so this is a standing rival, not a view convicted of error. The Map's disagreement is narrower: even the refined position concedes that the felt specialness of the present tracks nothing in temporal ontology, and the Map judges that concession, not a demonstrated mistake, too high a price.
+
+Prosser's stronger argument would make that price illusory: passage "could not cause, shape or influence temporal experience in any way" (2007). Physical laws, and perhaps "some indeterministic randomness", fix which events occur; experience nomologically supervenes on physical states; so a feeling passage cannot shape is no experience *of* it. Prosser notes that "only an interactionist dualist would disagree with" the supervenience premise, doubting this would help; the Map disagrees, and its collapse reading offers passage the role he denies it: becoming is the settling of open outcomes, and consciousness helps settle neural ones, so becoming shapes experience and report. Local and variable, that participation could shape one element of experience, the felt settling of open into fixed: the differential role his multi-detector argument (2016) says passage cannot play. The reply answers only "could not", and only given the Map's commitments: a B-theorist can describe the same collapses and mental acts as a four-dimensional pattern, so experience cannot settle the dispute, as his detector argument holds; the Map's price judgement rests on explanation alone.
 
 ### Presentism and the Causal Gap
 
@@ -204,6 +206,7 @@ The Map offers a further response building on Forrest's intuition. If the presen
 1. McTaggart, J.M.E. (1908). The Unreality of Time. *Mind*, 17(68), 457-474.
 1. Merricks, T. (2006). Goodbye growing block. In *Oxford Studies in Metaphysics*, Vol. 2 (pp. 103-110). Oxford University Press.
 1. Price, H. (1996). *Time's Arrow and Archimedes' Point*. Oxford University Press.
+1. Prosser, S. (2007). Could We Experience the Passage of Time? *Ratio*, 20(1), 75-90.
 1. Prosser, S. (2016). *Experiencing Time*. Oxford University Press.
 1. Tulving, E. (1985). Memory and consciousness. *Canadian Psychology*, 26(1), 1-12.
 1. Varela, F.J. (1999). The Specious Present: A Neurophenomenology of Time Consciousness. In *Naturalizing Phenomenology*. Stanford University Press.
