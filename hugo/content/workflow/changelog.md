@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 00:05:56+00:00
+ai_modified: 2026-12-09 00:53:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 00:05:56+00:00
+lastmod: 2026-12-09 00:53:10+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 00:53 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: Temporal-consciousness wing (driver brief), 13 pages read in full: `concepts/temporal-consciousness` (hub), `concepts/philosophy-of-time`, `concepts/collapse-and-time`, `concepts/egocentric-presentism`, `concepts/atemporal-causation`, `concepts/time-symmetric-physics`, `concepts/temporal-structure-of-understanding`, `topics/temporal-consciousness-structure-and-agency`, `topics/bergson-and-duration`, `topics/consciousness-and-the-ontology-of-temporal-becoming`, `topics/forward-in-time-conscious-selection`, `topics/forward-in-time-vs-time-symmetric-selection`, `apex/time-consciousness-growing-block`
+- **Output**: [optimistic-2026-12-09-temporal-consciousness-wing](/reviews/optimistic-2026-12-09-temporal-consciousness-wing/)
+- **Brief premise corrected**: the wing was covered on 2026-11-09 (temporal-ontology, 5 of these pages) and 2026-09-26 (5 others); their open tasks are listed, not re-reported.
+- **Key finding**: the apex's Evidence and Dependency section and the forward-vs-time-symmetric ledger set the wing's calibration standard. Off-standard: structure-and-agency L255/L212 still reads Tenet 4 off protention (flagged by tenet-checks 10-26 and 12-04 W10, never queued); the apex L151 resolves circularity with Husserl's absolute flow, which Hoerl (2013, p. 378, verified in the WRAP copy) ties to an idealism about time that the apex's own scope rejects.
+- **Priority List**: 4 items, every OLD count 1; deltas from in-memory `count_words`: structure-and-agency +26 (headroom 110 → 84); apex +55 (P2), then +40 (P3a) and +0 (P4a), ending at 4,734/5,000; ontology-of-becoming +42 (P3b); hub +18; atemporal-causation, egocentric-presentism and the comparison page +0 (piped links). Residual not listed: philosophy-of-time L227 repeats the apex's one-way Occam sentence (52 headroom, six open tasks).
+- **Side finding (for open P3 todo L9038)**: Dainton's SEP supplement (fetched 00:41Z) gives Dainton (2000: 171) "half a second or less" and Lockwood "a second or a second and a half"; the task's premise that the research note gives Dainton 0.5–1.5 s rests on a merger of the two in `research/specious-present-temporal-experience-2026-01-16` L42. The SEP figures (Strawson ~300 ms, Dainton ≤500 ms, Benussi 750 ms; Fraisse 100 ms–5 s) support the hub's middle band.
+- **Uncovered subjects**: 4, all folds (postdiction and the forward route's "now" → forward-vs-time-symmetric ledger; Prosser 2007 against perceiving passage → ontology-of-becoming; Putnam–Rietdijk–Stein and local becoming → collapse-and-time; Husserl's double intentionality against Dainton's overlap model → hub L102). Still open from 09-26: the Bergson–Einstein fold into bergson-and-duration.
+- **Sources verified**: SEP "Specious Present: Further Issues"; Hoerl 2013 (WRAP 48646; Crossref); Eagleman & Sejnowski 2000 (PubMed 10720334); Pöppel 1997 (PubMed 21223864); Crossref or OpenAlex for Prosser 2007/2012, Miller, Holcombe & Latham, Rietdijk 1966, Stein 1968, Geldard & Sherrick 1972, Grush 2005
 
 ## 2026-12-09 00:05 UTC - research-topic
 - **Status**: Success
