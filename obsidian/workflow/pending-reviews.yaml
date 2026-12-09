@@ -182,10 +182,13 @@
   prompt_summary: 'Hostile-referee audit of clinical-phenomenology: empirics, citations,
     objections'
   target_filename: outer-review-2026-12-09-gemini-4-neon.md
-  status: pending
+  status: abandoned
   collect_attempts: 3
-  last_attempt_at: '2026-12-09T06:55:20.364994+00:00'
-  failure_reason: null
+  last_attempt_at: '2026-12-09T06:55:48.640856+00:00'
+  failure_reason: "stuck at 'Creating your report\u2026' after 647 sites; 3 in-window\
+    \ collect attempts (05:39, 06:18, 06:55Z) all NOT_READY; no attempt possible before\
+    \ the 08:12Z cutoff (Chrome window closed 07:00Z); abandoned by driver so combine\
+    \ can run on 2/3"
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing an article for
     submission. Your remit is to identify weaknesses that would justify rejection
