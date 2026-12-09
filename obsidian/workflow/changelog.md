@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09T13:46:40+00:00
+ai_modified: 2026-12-09T14:44:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-09 14:44 UTC - refine-draft
+- **Status**: Success (task (6) of six on this page, the last: P2 Maung verdict and induced disruption; Claude Fable 5.2 outer review 2026-12-09, fixes 7 and 10)
+- **File**: [[topics/clinical-phenomenology-and-altered-experience]] L159, L163, References 8 and 14
+- **Pre-flight**: page clean in git; analyze_length 3,850 (149 free); 1 open task on the page (this one); cap +30 fits.
+- **Original score**: n/a (`scripts/curate.py` absent)
+- (b) L163: cut the parenthetical "(antidepressants are associated with shifts in lived temporality as mood lifts; antipsychotics dampen hallucinations and delusions)" from inside the Maung sentence. Maung's full text has 0 hits for antidepress-, antipsychotic, medication or drug, and the claim was not sourced elsewhere. -16 words.
+- (a) L163: OLD "...are equally consistent with lawful psychophysical correlation as with identity (Maung 2019)." → NEW "...as with identity (Maung 2019), but Maung argues this only for Chalmers-style dualism; for interactionist dualism, the Map's kind, he finds biological psychiatry a challenge unless the [[causal-exclusion-argument|exclusion principle]] is rejected. The Map rejects [[causal-closure|causal closure]] instead." +32 words. The Map's own route is to deny premise 2's sufficiency, not the exclusion principle ([[causal-exclusion-argument]] route 3), so the reply sentence names closure rather than claiming the Map takes Maung's exit.
+- (c) L159: OLD "consider all major clinical disruption patterns, including those that present difficulties for one's own framework." → NEW "consider all major disruption patterns, including those awkward for one's own framework. Induced disruption by anaesthetics, the production reading's strongest case, is taken up in [[anaesthesia-and-the-consciousness-interface|the anaesthesia article]]." +13 words. The target's opening says the pharmacology "constrains theories of the mind-brain relation without discriminating among them", so the pointer claims no answer to the fine-grained covariation objection.
+- (ii) Ref 14 (Sass & Parnas 2007) pp. 63–96 → 63–95 (Crossref, doi 10.1093/med/9780198526131.003.0004), 0 words. Ref 8 (Maung) DOI added, 0 words.
+- (i) Not taken. The L85 "aggregate selectively" hedge rests on Feyaerts & Sass 2024 part 1 recording doubts about specificity. PMC efetch (PMC10919772) returned front matter only, and the PubMed abstract says "A growing body of research supports the role of self-disorders as core phenotypic features of schizophrenia-spectrum disorders". The doubt is unverified at the source.
+- Maung verified at full text (PMC6394520 efetch, tags stripped, whitespace collapsed; each string count 1): "Only Descartes-style dualism, but not Chalmers-style dualism, is challenged by the scientific claims of biological psychiatry"; "Descartes-style dualism posits causal interactions between two metaphysically distinct kinds of substance"; "If one rejects the exclusion principle, then one can still hold that Descartes-style dualism is true"; "Popper and Eccles" (named as advocates). His premise (2) comes from neuroscience, which "suggests that a physical brain state is causally sufficient to cause such behaviour".
+- Engagement with Maung's verdict: Mode Three (pointer). The Map's rejection of closure is stated here and argued at [[causal-closure]], not refuted inside Maung's framework.
+- **Length**: 3,850 → 3,879 (net +29; cap +30; 120 free).
+- **Published**: yes
 
 ## 2026-12-09 13:46 UTC - refine-draft
 - **Status**: Success (task (5) of six on this page: P2 ipseity-disturbance model revision, 12-09 synthesis C6)

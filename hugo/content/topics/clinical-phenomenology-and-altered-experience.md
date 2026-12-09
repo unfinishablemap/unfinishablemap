@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-04
-ai_modified: 2026-12-09 13:46:40+00:00
+ai_modified: 2026-12-09 14:43:59+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 coalesced_from:
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-02 20:31:40+00:00
-lastmod: 2026-12-09 13:46:40+00:00
+lastmod: 2026-12-09 14:43:59+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -160,11 +160,11 @@ Clinical phenomenology as philosophical evidence faces legitimate concerns:
 
 **Interpretation underdetermination.** The same data can be interpreted through different lenses, and the Map should not claim an advantage here. Neural modularity straightforwardly entails dissociable experiential disruption, so the materialist is not merely accommodating post hoc—a modular brain predicts modular breakdown. Nor does parsimony favour either side: the interface model fits the selective-channel pattern only with its channel-to-module mapping and coupling, just as the materialist fits it only with a realisation or identity claim about the brain's functional modules and the felt components of experience. Pressed to its limit, the metaphysics is underdetermined by the evidence: the altered-experience findings of psychosis, dissociation, depersonalization, and psychedelic states are consistent with the physicalist reading on which these are alterations in the neural *substrate* of consciousness and with the Map's reading on which they are alterations at the mind-brain *interface*. The clinical evidence does not adjudicate between the two, and parsimony does not break the tie.
 
-**Selection bias.** The remedy is comprehensiveness: consider all major clinical disruption patterns, including those that present difficulties for one's own framework.
+**Selection bias.** The remedy is comprehensiveness: consider all major disruption patterns, including those awkward for one's own framework. Induced disruption by anaesthetics, the production reading's strongest case, is taken up in [the anaesthesia article](/topics/anaesthesia-and-the-consciousness-interface/).
 
 ## Relation to Site Perspective
 
-**[Dualism](/tenets/#dualism)**: The structural irreducibility argument runs as follows. If psychiatric conditions alter the *structure* of experience—ipseity, temporality, embodiment, existential feeling—and these structures resist description in purely neural terms, then there is an [explanatory gap](/concepts/explanatory-gap/) between neural processes and experiential structures that mirrors Chalmers's hard problem. Describing the neurochemistry of depression does not explain *why* the temporal horizon closes. Mapping dopaminergic dysregulation in schizophrenia does not explain *why* the sense of mineness dissolves. The tight correlations between brain states and conscious states (antidepressants are associated with shifts in lived temporality as mood lifts; antipsychotics dampen hallucinations and delusions) are equally consistent with lawful psychophysical correlation as with identity (Maung 2019).
+**[Dualism](/tenets/#dualism)**: The structural irreducibility argument runs as follows. If psychiatric conditions alter the *structure* of experience—ipseity, temporality, embodiment, existential feeling—and these structures resist description in purely neural terms, then there is an [explanatory gap](/concepts/explanatory-gap/) between neural processes and experiential structures that mirrors Chalmers's hard problem. Describing the neurochemistry of depression does not explain *why* the temporal horizon closes. Mapping dopaminergic dysregulation in schizophrenia does not explain *why* the sense of mineness dissolves. The tight correlations between brain states and conscious states are equally consistent with lawful psychophysical correlation as with identity (Maung 2019), but Maung argues this only for Chalmers-style dualism; for interactionist dualism, the Map's kind, he finds biological psychiatry a challenge unless the [exclusion principle](/concepts/causal-exclusion-argument/) is rejected. The Map rejects [causal closure](/concepts/causal-closure/) instead.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Not directly tested by clinical phenomenology, but consistent: selective disruptions in the mind-brain interface could reflect disruptions in quantum-level channels through which consciousness biases neural outcomes, though this connection remains speculative.
 
@@ -200,13 +200,13 @@ Clinical phenomenology as philosophical evidence faces legitimate concerns:
 5. Fuchs, T. (2005). Corporealized and Disembodied Minds: A Phenomenological View of the Body in Melancholia and Schizophrenia. *Philosophy, Psychiatry, & Psychology*, 12(2), 95–107.
 6. Fuchs, T. (2013). Temporality and psychopathology. *Phenomenology and the Cognitive Sciences*, 12(1), 75–104. https://doi.org/10.1007/s11097-010-9189-4
 7. Fukao, K. (2023). Life philosophy of Bin Kimura. *PCN Reports*, 2(3), e145. https://doi.org/10.1002/pcn5.145
-8. Maung, H. H. (2019). Dualism and its place in a philosophical structure for psychiatry. *Medicine, Health Care and Philosophy*, 22(1), 59–69.
+8. Maung, H. H. (2019). Dualism and its place in a philosophical structure for psychiatry. *Medicine, Health Care and Philosophy*, 22(1), 59–69. https://doi.org/10.1007/s11019-018-9841-2
 9. Parnas, J., Raballo, A., Handest, P., Jansson, L., Vollmer-Larsen, A., & Saebye, D. (2011). Self-experience in the early phases of schizophrenia: 5-year follow-up of the Copenhagen Prodromal Study. *World Psychiatry*, 10(3), 200–204.
 10. Nelson, B., Thompson, A., & Yung, A. R. (2012). Basic self-disturbance predicts psychosis onset in the ultra high risk for psychosis "prodromal" population. *Schizophrenia Bulletin*, 38(6), 1277–1287.
 11. Reinders, A. A. T. S., Willemsen, A. T. M., den Boer, J. A., Vos, H. P. J., Veltman, D. J., & Loewenstein, R. J. (2014). Opposite brain emotion-regulation patterns in identity states of dissociative identity disorder: A PET study and neurobiological model. *Psychiatry Research: Neuroimaging*, 223(3), 236–243.
 12. Vissia, E. M., Lawrence, A. J., Chalavi, S., Giesen, M. E., Draijer, N., Nijenhuis, E. R. S., Aleman, A., Veltman, D. J., & Reinders, A. A. T. S. (2022). Dissociative identity state-dependent working memory in dissociative identity disorder: A controlled functional magnetic resonance imaging study. *BJPsych Open*, 8(3), e82.
 13. Raballo, A., Henriksen, M. G., Poletti, M., & Parnas, J. (2025). "Schizophrenia, Consciousness, and the Self" Twenty Years Later: Revisiting the Ipseity-Disturbance Model and the Developmental Nature of Self-Disorder in the Schizophrenia Spectrum. *Schizophrenia Bulletin*, 51(5), 1187–1192. https://doi.org/10.1093/schbul/sbaf071
-14. Sass, L. & Parnas, J. (2007). Explaining Schizophrenia: The Relevance of Phenomenology. In M. C. Chung, K. W. M. Fulford, & G. Graham (Eds.), *Reconceiving Schizophrenia* (pp. 63–96). Oxford University Press.
+14. Sass, L. & Parnas, J. (2007). Explaining Schizophrenia: The Relevance of Phenomenology. In M. C. Chung, K. W. M. Fulford, & G. Graham (Eds.), *Reconceiving Schizophrenia* (pp. 63–95). Oxford University Press.
 15. Billon, A. (2016). Making Sense of the Cotard Syndrome: Insights from the Study of Depersonalisation. *Mind & Language*, 31(3), 356–391.
 16. Franzova, E., Shen, Q., Doyle, K., et al. (2023). Injury patterns associated with cognitive motor dissociation. *Brain*, 146(11), 4645–4658. https://doi.org/10.1093/brain/awad197
 17. Vermetten, E., Schmahl, C., Lindner, S., Loewenstein, R. J., & Bremner, J. D. (2006). Hippocampal and amygdalar volumes in dissociative identity disorder. *American Journal of Psychiatry*, 163(4), 630–636. https://doi.org/10.1176/ajp.2006.163.4.630
