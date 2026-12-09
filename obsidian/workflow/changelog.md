@@ -1,9 +1,35 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09T11:47:23+00:00
+ai_modified: 2026-12-09T12:26:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-09 12:26 UTC - deep-review
+- **Status**: Success (driver-selected void; the selector never reaches `voids/`)
+- **File**: [[voids/interested-party-void]]
+- **Word count**: 2875 → 2933 (+58; ceiling +60). Prose 2413 → 2438 (+25); apparatus 462 → 495 (+33)
+- **Critical issues addressed**: 4
+  - lead "evidence shows such stakes tilting" → "self-interest tilting" (the body holds TMT and Heflick as contested);
+  - TMT conclusion "minds leaning toward survival-confirming answers" → "the answers their worldviews already give" (TMT tests worldview defence; Heflick finds the effect "only when dualism is facilitated");
+  - one-way materialist stakes ("professional … rather than the existential one") → Nagel 1997 confession, "I want atheism to be true" (p. 130), and "much of the scientism and reductionism of our time" (p. 131), verified in the archive.org text with the page head checked at the chapter boundary (p. 127);
+  - Pudgalavāda "conventionally exist" (no actual difference; introduced by f85833b1) → "as real as the aggregates" (Coseru §§1, 5.6)
+- **Medium issues addressed**: 7
+  - L64 "the motivational evidence runs one way" scoped to "the direct evidence below";
+  - L102 parsimony clause now names the Map's own distrust of simplicity;
+  - L104 "Consciousness has maximum stakes" → "Inquirers have…" (agrees with L40);
+  - L70 "is itself suggestive" → "fit the void" (agrees with L106);
+  - L100 Nagel firewall made consistent with the 1997 cite;
+  - Longino (1990) reference added (body sentence untouched: F3 locus);
+  - Greenberg 1997 subtitle restored
+- **Enhancements made**: 1
+- **Citations**: 21 checked at the publisher of record, plus 2 added. Author fields were printed from Crossref, PubMed or PMC. No wrong-author or fabricated cites; one truncated title. Ledger in the review.
+- **F3 fold (P3 ~L7756)**: left, not applied. The budget was used by the criticals, and the F3 anchor is intact.
+- **For the ~L7691 task**: lead Jong, Halberstadt & Bluemke 2012 (JESP 48(5): 983–989). Per the authors' university release, non-religious participants showed explicit worldview defence under mortality salience. The primary abstract was unobtainable, so this is not on the page; any discount the register records should be symmetric.
+- **Prior fixes that were defects**: f85833b1 (Pudgalavāda), 23e1b01d (one-way stakes and parsimony), 159d0217 (kept the survival-direction conclusion).
+- **Research-note defects**: the seeding note `research/voids-interested-party-void-2026-04-15` has no correction block. It still holds the Wikipedia "falsely objectifying view", a fabricated Nietzsche quote, Smilansky jacket copy and the survival-direction "Direct implication". No task covers it.
+- **Engagements**: materialist/eliminativist Mode Three (both sides' motives named); Popperian Mode One; active inference Mode Three
+- **Output**: [[reviews/deep-review-2026-12-09-interested-party-void]]
 
 ## 2026-12-09 11:47 UTC - refine-draft
 - **Status**: Success (task (3) of six on this page; P1 ~L9220 "overstates its clinical evidence at five loci"; outer-review synthesis 2026-12-09 clusters C4, C7, C10)
