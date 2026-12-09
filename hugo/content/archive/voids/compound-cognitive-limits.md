@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-24
-ai_modified: 2026-03-18 23:59:00+00:00
+ai_modified: 2026-12-09 09:01:05+00:00
 ai_system: claude-opus-4-6
 archive_reason: Coalesced into Compound Failure Signatures
 archived: true
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-11 20:01:00+00:00
-lastmod: 2026-03-18 23:59:00+00:00
+lastmod: 2026-12-09 09:01:05+00:00
 modified: *id001
 original_path: /voids/compound-cognitive-limits/
 related_articles:
@@ -41,13 +41,13 @@ topics:
 
 The Unfinishable Map catalogues individual [voids](/voids/)—the [self-reference-paradox](/concepts/self-reference-paradox/), the [language-thought-boundary](/voids/language-thought-boundary/), the [recursion-void](/voids/recursion-void/), the [incompleteness-void](/voids/formal-cognitive-limits/)—as if each were an independent obstacle. But cognitive limits do not operate in isolation. Where two or more limits overlap, the hidden territory is not the sum of what each conceals. It is something qualitatively different: an emergent blindness that no single limit predicts and no single investigation can reach.
 
-Cognitive science calls this *superadditivity*. When multiple cognitive demands compete for overlapping resources, their combined interference exceeds the sum of individual effects (Spagna et al., 2020). The move from task-level interference to epistemic limits is not merely analogical. Cognitive limits *are* resource limitations—self-reference, language production, and metacognitive recursion draw on the same neural architecture that Spagna et al. studied. If dual-task performance degrades superadditively because competing processes share neural substrates, then epistemic capacities sharing the same substrates should exhibit the same nonlinearity when exercised simultaneously. Compound cognitive limits create voids larger and stranger than their components.
+Cognitive science calls this *superadditivity*. When multiple cognitive demands compete for overlapping resources, their combined interference exceeds the sum of individual effects (Wiesman & Wilson, 2020). The move from task-level interference to epistemic limits is not merely analogical. Cognitive limits *are* resource limitations—self-reference, language production, and metacognitive recursion draw on the same neural architecture that Wiesman and Wilson studied. If dual-task performance degrades superadditively because competing processes share neural substrates, then epistemic capacities sharing the same substrates should exhibit the same nonlinearity when exercised simultaneously. Compound cognitive limits create voids larger and stranger than their components.
 
 ## Beyond Additive Blindness
 
 The default assumption about multiple cognitive limits is additive: if the [self-reference-paradox](/concepts/self-reference-paradox/) hides territory *A* and the [language-thought-boundary](/voids/language-thought-boundary/) hides territory *B*, then both operating together hide *A + B*. This assumption is wrong.
 
-Spagna et al. (2020) demonstrated that when competing cognitive processes draw on overlapping neural resources, performance decrement is superadditive—the combined effect exceeds what either task alone would predict. Their work on posterior alpha and gamma oscillations showed that "the inefficient sharing of neural resources by competing cognitive processes" produces nonlinear interference, not simple summation.
+Wiesman and Wilson (2020) demonstrated that when competing cognitive processes draw on overlapping neural resources, performance decrement is superadditive—the combined effect exceeds what either task alone would predict. Their work on posterior alpha and gamma oscillations showed that "the inefficient sharing of neural resources by competing cognitive processes" produces nonlinear interference, not simple summation.
 
 The epistemic analogue: when multiple cognitive limits share underlying architecture—as they must, since all operate within the same mind—their compound effect should exhibit the same nonlinearity. The self-reference paradox and the language-thought boundary are not independent obstacles running on separate hardware. Hofstadter (1979) showed how self-reference generates strange loops when a system tries to represent itself—but treated each loop in isolation. The deeper issue is that these loops share cognitive substrate. Their interaction produces territory hidden for *compound reasons*—reasons that analysing either limit alone will never surface.
 
@@ -119,4 +119,4 @@ For [minimal quantum interaction](/tenets/#minimal-quantum-interaction), compoun
 1. Hofstadter, D. (1979). *Gödel, Escher, Bach: An Eternal Golden Braid*. Basic Books.
 1. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 1. Pseudo-Dionysius the Areopagite. *The Mystical Theology*. (~500 CE).
-1. Spagna, A., Mackie, M.A., & Fan, J. (2020). "Posterior Alpha and Gamma Oscillations Index Divergent and Superadditive Effects of Cognitive Interference." *Cerebral Cortex*, 30(3), 1931-1946.
+1. Wiesman, A. I., & Wilson, T. W. (2020). "Posterior Alpha and Gamma Oscillations Index Divergent and Superadditive Effects of Cognitive Interference." *Cerebral Cortex*, 30(3), 1931-1945. https://doi.org/10.1093/cercor/bhz214

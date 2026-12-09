@@ -5,6 +5,20 @@ ai_modified: 2026-12-09T07:50:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-09 09:04 UTC - deep-review
+- **Status**: Success (driver-selected void; discharges P3 ~L7066 item 2 [Tenet 5 L141]; relabel batch ~L6638 done for this page)
+- **File**: [[voids/compound-failure-signatures]]
+- **Word count**: 2509 → 2655 (+146; prose 2240 → 2382, apparatus 271 → 276; voids hard 3000)
+- **Critical issues addressed**: 9 — superadditivity cite was Wiesman & Wilson 2020, not Spagna, Mackie & Fan (Crossref 10.1093/cercor/bhz214; pp. 1931-1945, not 1946); superadditivity misdefined ("either task alone") and study over-described (one MSIT task, N=23, types neurally dissociable in isolation); "likely wrong" → "adopted rather than shown, and it may be wrong"; infant case asserted superadditive → conditional candidate; McGinn 1989 wrong-work ("identified multiple problems" — n. 19 excludes free will; the paper closes two routes, introspection and perception); Johnson-Laird "invisible from inside" contradicted by his counterexample clause, table row "incorrect premises" → "possibilities go unconsidered"; Tenet 5 one-way read made symmetric; biological-cognitive-closure misdescribed (no aporia evidence; ineffability equivocal); Wittgenstein 1922 publisher → Kegan Paul, Trench, Trubner & Co.
+- **Medium issues addressed**: 7 — Hofstadter "treated each in isolation"; phenomenology sibling "each signature" → five plus two; falsifier close states each condition (handedness-void partial instance; 4–6 untested); `[[self-opacity|self-reference paradox]]` ×3 + FR retargeted to `self-reference-paradox`, L147 kept on self-opacity; 3 stale FR titles; emergent-occlusion "not X—it is Y" + asserted → "may produce"; "vastly deeper recursion"; "metacognitive depth bounded" → standard-test hedge
+- **Enhancements made**: 2 (falsifier-state close; study design/size/direction stated)
+- **Prior fix was a defect**: yes — the 06-25 review certified the Spagna citation at PMID 31711121 (which lists Wiesman & Wilson) and its stability note told future reviews to carry it as stable; 05-26 "all accurately characterized" was false for McGinn and Hofstadter
+- **Open-task loci**: ~L5929 aporia row accurate, unedited; ~L6607 presence-type L137 gloss "includes dissolution under attention" still live and still wrong (task stands)
+- **Archive**: `archive/voids/compound-cognitive-limits` Spagna → Wiesman & Wilson (3 inline + reference; factual); its L63 McGinn list left and reported
+- **Unverified**: Dunbar 1998 fifth-order content (full text inaccessible) — in Remaining Items
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [[reviews/deep-review-2026-12-09-compound-failure-signatures]]
+
 ## 2026-12-09 07:50 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2026-12-09
