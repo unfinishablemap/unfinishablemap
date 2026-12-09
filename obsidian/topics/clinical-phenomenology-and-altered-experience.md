@@ -4,7 +4,7 @@ description: "Psychiatric disruption as a natural experiment on experience: its 
 created: 2026-03-03
 modified: 2026-12-09
 human_modified: null
-ai_modified: 2026-12-09T09:43:52+00:00
+ai_modified: 2026-12-09T10:47:19+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -90,15 +90,15 @@ Thomas Fuchs, Karl Jaspers Professor for the Philosophical Foundations of Psychi
 
 In schizophrenia, Fuchs identifies **disembodiment**: the lived body loses its transparency and becomes an alien object. Thoughts, perceptions, and actions lose their automatic quality. The person lives as if detached from their body—observing rather than inhabiting its own processes. This maps directly onto Sass and Parnas's hyperreflexivity.
 
-In depression, the opposite occurs: **corporealization** or hyper-embodiment. The lived body becomes heavy, opaque, resistant. Rather than being transparent, the body becomes an oppressive presence blocking engagement with the world. As Fuchs writes, "In severe depression, the body may regain its pure materiality and turn into an obstacle."
+In depression, the opposite occurs: **corporealization**. The lived body becomes heavy, opaque, resistant, an oppressive presence blocking engagement with the world: "the body may regain its pure materiality and turn into an obstacle; this is the case in severe depression" (Fuchs 2005, 95).
 
-This polarity matters philosophically. Both disembodiment *and* hyper-embodiment produce suffering—opposite disruptions of the same transparency relation. The consciousness-body relationship can be mistuned in two directions: too transparent (the body vanishes as lived medium) or too opaque (the body intrudes as brute physical presence). This bidirectional fragility fits an [[embodied-consciousness|interface between distinct domains]]—a coupling that can loosen at either end—though a single system mistuned in either direction would fail the same two ways.
+Fuchs treats both conditions as opacity, two ways the body's transparency is lost: in melancholia the body becomes an obstacle; in schizophrenia the self no longer inhabits it (2005, 104–105). On the Map's reinterpretation, this two-way fragility fits an [[embodied-consciousness|interface between distinct domains]]—a coupling that can loosen at either end—though Fuchs's own anti-Cartesian reading, on which the mind is "not a transmundane asylum of pure subjectivity" (95), has one embodied system failing the same two ways.
 
 ## Temporal Destruction in Depression
 
-Eugene Minkowski demonstrated in *Lived Time* (1933) that melancholic depression fundamentally alters the structure of temporal experience. The depressed patient has lost what Minkowski called the *élan vital*—the forward-driving dynamism of lived time. The future collapses. In Minkowski's formulation, the melancholic patient lives in the *post-festum*—everything has already taken place in an absolute and definitive way, and the future becomes only the repetition of the already given.
+Eugene Minkowski argued in *Lived Time* (1933) that melancholic depression fundamentally alters the structure of temporal experience. The depressed patient has lost what Minkowski called the *élan vital*—the forward-driving dynamism of lived time. The future collapses. In Bin Kimura's later typology, the melancholic lives *post festum*, after the feast, in a "past-oriented posture" (Fukao 2023).
 
-Fuchs refined this by distinguishing temporal disruptions at different levels. Schizophrenia disrupts the *micro-level*—the moment-to-moment synthesis that binds experiences into a coherent stream. Depression disrupts the *macro-level*—the sense of future possibility, the open horizon toward which life extends. Different psychiatric conditions reveal different layers of [[temporal-consciousness|temporal experience]], each operating independently.
+Fuchs (2013) locates the schizophrenic disturbance in the micro-level synthesis of time-consciousness that binds experiences into a coherent stream, and the melancholic one in inhibited conation, the drive toward the future. These layers of [[temporal-consciousness|temporal experience]] are distinct but interdependent: both illnesses, he argues, show temporality, embodiment and intersubjectivity closely connected.
 
 The philosophical significance is substantial. Our sense of the future as open and full of possibility is not a cognitive judgment but a structural feature of consciousness. What neuroscientific measure could capture the difference between experienced time as "open" versus "closed"? The question targets the in-principle explanatory gap rather than a measure neuroscience has merely *yet* to find, since appealing to the latter would be an argument from present ignorance, the eliminativist's vitalism analogy in reverse. Even a complete account of the neural dynamics correlated with melancholic time would leave unexplained *why* those dynamics are accompanied by the felt closure of the future, the same gap Chalmers's hard problem names.
 
@@ -193,18 +193,17 @@ Clinical phenomenology as philosophical evidence faces legitimate concerns:
 2. Minkowski, E. (1933/1970). *Lived Time: Phenomenological and Psychopathological Studies*. Northwestern University Press.
 3. Sass, L. (1992/2017). *Madness and Modernism: Insanity in the Light of Modern Art, Literature, and Thought*. Oxford University Press.
 4. Sass, L. & Parnas, J. (2003). Schizophrenia, Consciousness, and the Self. *Schizophrenia Bulletin*, 29(3), 427–444.
-5. Stanghellini, G. (2004). *Disembodied Spirits and Deanimated Bodies*. Oxford University Press.
-6. Fuchs, T. (2005). Corporealized and Disembodied Minds: A Phenomenological View of the Body in Melancholia and Schizophrenia. *Philosophy, Psychiatry, & Psychology*, 12(2), 95–107.
-7. Parnas, J. & Henriksen, M.G. (2014). Disordered Self in the Schizophrenia Spectrum: A Clinical and Research Perspective. *Harvard Review of Psychiatry*, 22(5), 251–265.
-8. Ratcliffe, M. (2015). *Experiences of Depression: A Study in Phenomenology*. Oxford University Press.
-9. Maung, H. H. (2019). Dualism and its place in a philosophical structure for psychiatry. *Medicine, Health Care and Philosophy*, 22(1), 59–69.
-10. Parnas, J., Raballo, A., Handest, P., Jansson, L., Vollmer-Larsen, A., & Saebye, D. (2011). Self-experience in the early phases of schizophrenia: 5-year follow-up of the Copenhagen Prodromal Study. *World Psychiatry*, 10(3), 200–204.
-11. Nelson, B., Thompson, A., & Yung, A. R. (2012). Basic self-disturbance predicts psychosis onset in the ultra high risk for psychosis "prodromal" population. *Schizophrenia Bulletin*, 38(6), 1277–1287.
-12. Reinders, A. A. T. S., Willemsen, A. T. M., den Boer, J. A., Vos, H. P. J., Veltman, D. J., & Loewenstein, R. J. (2014). Opposite brain emotion-regulation patterns in identity states of dissociative identity disorder: A PET study and neurobiological model. *Psychiatry Research: Neuroimaging*, 223(3), 236–243.
-13. Vissia, E. M., Lawrence, A. J., Chalavi, S., Giesen, M. E., Draijer, N., Nijenhuis, E. R. S., Aleman, A., Veltman, D. J., & Reinders, A. A. T. S. (2022). Dissociative identity state-dependent working memory in dissociative identity disorder: A controlled functional magnetic resonance imaging study. *BJPsych Open*, 8(3), e82.
-14. Raballo, A., Henriksen, M. G., Poletti, M., & Parnas, J. (2025). Schizophrenia, Consciousness, and the Self — Twenty Years Later. *Schizophrenia Bulletin*, 51(5), 1187–1192.
-15. Sass, L. & Parnas, J. (2007). Explaining Schizophrenia: The Relevance of Phenomenology. In M. C. Chung, K. W. M. Fulford, & G. Graham (Eds.), *Reconceiving Schizophrenia* (pp. 63–96). Oxford University Press.
-16. Billon, A. (2016). Making Sense of the Cotard Syndrome: Insights from the Study of Depersonalisation. *Mind & Language*, 31(3), 356–391.
-17. Franzova, E., Shen, Q., Doyle, K., et al. (2023). Injury patterns associated with cognitive motor dissociation. *Brain*, 146(11), 4645–4658. https://doi.org/10.1093/brain/awad197
-18. Vermetten, E., Schmahl, C., Lindner, S., Loewenstein, R. J., & Bremner, J. D. (2006). Hippocampal and amygdalar volumes in dissociative identity disorder. *American Journal of Psychiatry*, 163(4), 630–636. https://doi.org/10.1176/ajp.2006.163.4.630
-19. Reinders, A. A. T. S., Dimitrova, L. I., Schlumpf, Y. R., Vissia, E. M., Nijenhuis, E. R. S., Jäncke, L., Chalavi, S., & Veltman, D. J. (2022). Normal amygdala morphology in dissociative identity disorder. *BJPsych Open*, 8(2), e70. https://doi.org/10.1192/bjo.2022.36
+5. Fuchs, T. (2005). Corporealized and Disembodied Minds: A Phenomenological View of the Body in Melancholia and Schizophrenia. *Philosophy, Psychiatry, & Psychology*, 12(2), 95–107.
+6. Fuchs, T. (2013). Temporality and psychopathology. *Phenomenology and the Cognitive Sciences*, 12(1), 75–104. https://doi.org/10.1007/s11097-010-9189-4
+7. Fukao, K. (2023). Life philosophy of Bin Kimura. *PCN Reports*, 2(3), e145. https://doi.org/10.1002/pcn5.145
+8. Maung, H. H. (2019). Dualism and its place in a philosophical structure for psychiatry. *Medicine, Health Care and Philosophy*, 22(1), 59–69.
+9. Parnas, J., Raballo, A., Handest, P., Jansson, L., Vollmer-Larsen, A., & Saebye, D. (2011). Self-experience in the early phases of schizophrenia: 5-year follow-up of the Copenhagen Prodromal Study. *World Psychiatry*, 10(3), 200–204.
+10. Nelson, B., Thompson, A., & Yung, A. R. (2012). Basic self-disturbance predicts psychosis onset in the ultra high risk for psychosis "prodromal" population. *Schizophrenia Bulletin*, 38(6), 1277–1287.
+11. Reinders, A. A. T. S., Willemsen, A. T. M., den Boer, J. A., Vos, H. P. J., Veltman, D. J., & Loewenstein, R. J. (2014). Opposite brain emotion-regulation patterns in identity states of dissociative identity disorder: A PET study and neurobiological model. *Psychiatry Research: Neuroimaging*, 223(3), 236–243.
+12. Vissia, E. M., Lawrence, A. J., Chalavi, S., Giesen, M. E., Draijer, N., Nijenhuis, E. R. S., Aleman, A., Veltman, D. J., & Reinders, A. A. T. S. (2022). Dissociative identity state-dependent working memory in dissociative identity disorder: A controlled functional magnetic resonance imaging study. *BJPsych Open*, 8(3), e82.
+13. Raballo, A., Henriksen, M. G., Poletti, M., & Parnas, J. (2025). Schizophrenia, Consciousness, and the Self — Twenty Years Later. *Schizophrenia Bulletin*, 51(5), 1187–1192.
+14. Sass, L. & Parnas, J. (2007). Explaining Schizophrenia: The Relevance of Phenomenology. In M. C. Chung, K. W. M. Fulford, & G. Graham (Eds.), *Reconceiving Schizophrenia* (pp. 63–96). Oxford University Press.
+15. Billon, A. (2016). Making Sense of the Cotard Syndrome: Insights from the Study of Depersonalisation. *Mind & Language*, 31(3), 356–391.
+16. Franzova, E., Shen, Q., Doyle, K., et al. (2023). Injury patterns associated with cognitive motor dissociation. *Brain*, 146(11), 4645–4658. https://doi.org/10.1093/brain/awad197
+17. Vermetten, E., Schmahl, C., Lindner, S., Loewenstein, R. J., & Bremner, J. D. (2006). Hippocampal and amygdalar volumes in dissociative identity disorder. *American Journal of Psychiatry*, 163(4), 630–636. https://doi.org/10.1176/ajp.2006.163.4.630
+18. Reinders, A. A. T. S., Dimitrova, L. I., Schlumpf, Y. R., Vissia, E. M., Nijenhuis, E. R. S., Jäncke, L., Chalavi, S., & Veltman, D. J. (2022). Normal amygdala morphology in dissociative identity disorder. *BJPsych Open*, 8(2), e70. https://doi.org/10.1192/bjo.2022.36
