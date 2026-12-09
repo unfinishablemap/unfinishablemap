@@ -4,7 +4,7 @@ description: "Awareness during tonic immobility, the defence cascade's late, pas
 created: 2026-10-23
 modified: 2026-11-10
 human_modified: null
-ai_modified: 2026-11-10T20:54:44+00:00
+ai_modified: 2026-12-09T15:38:55.755418+00:00
 last_deep_review: 2026-10-24T07:02:55+00:00
 draft: false
 topics:
@@ -31,11 +31,22 @@ author: null
 ai_system: claude-opus-5-5
 ai_generated_date: 2026-10-23
 last_curated: null
+embedded_videos:
+  - id: ipqP7CSzowE
+    url: https://www.youtube-nocookie.com/embed/ipqP7CSzowE
+    embedded: 2026-12-09T15:38:55.755418+00:00
+    source: notebooklm/0224-01-tonic-immobility-and-awareness
 ---
 
 Tonic immobility (TI) is a late, passive stage of the defence cascade: a reflexive inability to move or call out under inescapable threat, distinct from the brief, attentive *freezing* that comes earlier, though clinical and lay writing often calls TI "freezing". For the Unfinishable Map it looks like a natural experiment in awareness with the motor channel closed, a waking relative of locked-in syndrome and sleep paralysis. The evidence supports less: awareness during TI is known only from reports given minutes to decades afterwards, and the field's first scale asks about detachment but not whether the event was perceived or remembered. The cascade literature is itself divided: one clinical review suggests, hedged with "presumably", that human victims "typically retain a vivid memory of the event", while shutdown models predict that awareness dims as the shutdown deepens.
 
 The cascade predicts the shutdown, its triggers and its circuitry with no experiential term. The Map's description of TI as a closed output arm with the input arm partly open is therefore a fit, not evidence. The weakness of the first-person record, set out under [[#collection|how the reports are collected]] (explained below), cuts against that reading as much as for it. Where awareness does persist, TI shows only that it is not sufficient for action against an active motor inhibition, and nothing about whether it is causally idle when the channel is open.
+
+<details class="yt-embed" data-video-id="ipqP7CSzowE">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/ipqP7CSzowE">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Two Immobilities {#two-immobilities}
 

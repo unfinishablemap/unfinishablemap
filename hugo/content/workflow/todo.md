@@ -39,12 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: Research Postdiction and the now of forward-in-time selection: flash-lag, the cutaneous rabbit and temporal illusions
-- **Type**: research-topic
-- **Notes**: Harvested from the review corpus (optimistic-2026-12-09-temporal-consciousness-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-09-temporal-consciousness-wing.md Uncovered Subject 1: postdictive effects (Eagleman & Sejnowski 2000, Science 287:2036, verified; Geldard & Sherrick 1972; Grush 2005) bear on when a forward-in-time selection could act; 'postdict' 0 on all 13 wing pages, 'trajectory estimation' 0/0, 'temporal illusion' 0 live. FOLD host: topics/forward-in-time-vs-time-symmetric-selection (~593 headroom). Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/postdiction-and-forward-in-time-selection-2026-12-09.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'postdiction-and-forward-in-time-selection' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
-- **Source**: research-harvest
-- **Generated**: 2026-12-09
-
 ### P3: Research Could we experience the passage of time? Prosser's argument and the Map's collapse-based reply
 - **Type**: research-topic
 - **Notes**: Harvested from the review corpus (optimistic-2026-12-09-temporal-consciousness-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-09-temporal-consciousness-wing.md Uncovered Subject 2: Prosser (2007, Ratio 20(1):75-90, verified; 2012 PPR 85(1)) argues passage could not cause or shape temporal experience; the Map's becoming pages cite Prosser in one sentence only; 'detector argument'/'illusion of passage' 0/0. FOLD host: topics/consciousness-and-the-ontology-of-temporal-becoming L83-85 (~349 headroom less ~55 booked). Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/prosser-passage-of-time-2026-12-09.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'prosser-passage-of-time' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
@@ -9240,6 +9234,10 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-09: Research Postdiction and the now of forward-in-time selection: flash-lag, the cutaneous rabbit and temporal illusions
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-12-09-temporal-consciousness-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-09-temporal-consciousness-wing.md Uncovered Subject 1: postdictive effects (Eagleman & Sejnowski 2000, Science 287:2036, verified; Geldard & Sherrick 1972; Grush 2005) bear on when a forward-in-time selection could act; 'postdict' 0 on all 13 wing pages, 'trajectory estimation' 0/0, 'temporal illusion' 0 live. FOLD host: topics/forward-in-time-vs-time-symmetric-selection (~593 headroom). Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/postdiction-and-forward-in-time-selection-2026-12-09.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'postdiction-and-forward-in-time-selection' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
 
 ### ✓ 2026-12-09: `topics/clinical-phenomenology-and-altered-experience` cites Maung (2019) for dualism without his verdict that biological psychiatry challenges interactionist dualism, and attaches an unsourced antidepressant–lived-temporality claim to him (L163); its selection-bias remedy (L159) promises comprehensiveness but never points to induced disruption, the production reading's strongest cases
 - **Type**: refine-draft
