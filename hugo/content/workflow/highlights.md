@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 One E. coli cell keeps three memories: receptor methylation for seconds, ribosomes tuning growth to past nutrients for minutes to hours (Kratz et al. 2026), DNA methylation across generations. Such competence alone, the Map argues, will never settle whether anything is felt.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2130575867835187452  
 **Link**: [bacterial-chemotaxis-and-minimal-biogenic-cognition](/topics/bacterial-chemotaxis-and-minimal-biogenic-cognition/)
 
 ---

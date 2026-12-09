@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-09T07:11:21.670618+00:00'
-session_count: 25773
+last_updated: '2026-12-09T07:51:29.331400+00:00'
+session_count: 25774
 cycle_position: 16358
 last_runs:
   add-highlight: '2026-12-08T08:12:16.048198+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2026-12-09T04:53:50.900241+00:00'
   collect-claude-review: '2026-12-09T05:25:43.019475+00:00'
   collect-gemini-review: '2026-12-09T06:55:42.398369+00:00'
-  combine-outer-reviews: '2026-12-08T07:50:48.144792+00:00'
+  combine-outer-reviews: '2026-12-09T07:51:29.331400+00:00'
   commission-chatgpt-review: '2026-12-09T02:11:09.056709+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-09T03:12:08.802440+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-12-04T21:11:24.736686+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-12-09T03:12:08.914782+00:00'
+last_git_push: '2026-12-09T08:10:44.595840+00:00'
 last_tweet_date: '2026-12-08'
 content_stats:
   total_files: 297
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 839
-  reviews_completed: 8625
+  reviews_completed: 8626
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-08'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-08'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-09'
   outcome: success
   kind: agentic_social
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2026-12-09'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/
