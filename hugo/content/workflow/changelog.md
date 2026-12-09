@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-08 23:01:38+00:00
+ai_modified: 2026-12-09 00:05:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-08'
-lastmod: 2026-12-08 23:01:38+00:00
+date: '2026-12-09'
+lastmod: 2026-12-09 00:05:56+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 00:05 UTC - research-topic
+- **Status**: Success
+- **Topic**: Cases of the reincarnation type and their evidential standing (P3 at todo L40, from `reviews/optimistic-2026-12-04-survival-and-filter-wing.md` Uncovered Subject 3)
+- **Output**: [cases-of-the-reincarnation-type-2026-12-08](/research/cases-of-the-reincarnation-type-2026-12-08/)
+- **Sources consulted**: 23. Read in full or at the cited pages: Stevenson 1974 *Twenty Cases* (2nd ed.; OCR of an in-copyright upload, not linked; pages checked against the front matter and the book's own index); Matlock 2024 JSE 38(3):380-398 (task metadata confirmed; it is a history of the book's composition, not an evidential paper); Matlock, Weerasekera & Nahm 2024 JSE 38(4):614-635; Tucker 2008 JSE 22(1):36-43; Braude 2021 JSE 35(4):725-728; Augustine 2022 JSE 36(4):794-808 (p. 798). Abstracts: Tucker 2008 *Explore*, 2016, 2025; Sudduth 2021; Haraldsson 1995, 2003; Haraldsson & Abu-Izzedin 2012; Pehlivanova et al. 2024; Stevenson 1983; Pasricha 2011. Full-text-search fragments: Tucker 2005; Edwards 1996. Secondary: Matlock and Wehrstein, Psi Encyclopedia (for Angel and Schouten & Stevenson, not read). 57 quoted strings re-verified mechanically against the source texts.
+- **Verdict**: `recommended_action: fold` (topics and concepts 370/370).
+  - PF James paragraph L69: the CORT clause, a birthmark sentence and one reference. **+84** (V3; 2,837 → 2,921). V2 is +55 and V1 +24. PF's ~1,161 reserved words (double-slit, two ganzfeld folds) leave ~1 unreserved, so the last PF fold to run must re-measure and trim.
+  - DC L199: the closing flourish is replaced by one sentence. **Net 0** (3,769 → 3,769). No booked locus is touched.
+- **Finding**: a confirmed case would count against the interface through two channels. (1) **Content**: verified details of a dead stranger's life import content on the survival and ESP readings alike (Constraint 3, strict reading; PF L59, L61, L69, L91). (2) **Body**: birthmarks, which Stevenson ascribed to "some influence on the physical organism anterior to birth" (p. 374) or to "maternal psychokinesis" (p. 382), breach brain-locality (BIB L88) and Tenet 2's "Rules out" clause (L85) on every reading of content-confinement. Channel (2) is unscoped and new to the corpus. The register is "if confirmed", not "replicated". Re-embodiment fits content-confinement, but memory-evidenced re-embodiment does not, so the Map holds "reincarnation without testimony". A retained-memory route (R2′ plus [P-Q2](/positions/quantum-interface/#p-q2)'s quantifier) is closed on current wording, flagged as framework-internal, and does not reach channel (2).
+- **Side findings**: Matlock 2024 n. 10 cites "Braude (2021, pp. 31-32)" for Braude's turn to social construction, but its only Braude 2021 entry is a 4-page editorial (pp. 725-728) with no such claim, so the claim is unverified. MWN 2024 mis-cites Nahm's JSE 36(4) reply (title and pages; Crossref 783-793). The body channel could also be noted on `concepts/brain-interface-boundary` (not booked). Corpus: 0 hits for Ian Stevenson, "birthmark" and "xenoglossy".
 
 ## 2026-12-08 23:02 UTC - research-topic
 - **Status**: Success
