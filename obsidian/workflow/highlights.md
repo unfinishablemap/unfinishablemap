@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-08T08:11:26.363816'
+ai_modified: '2026-12-09T08:10:19.904404'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-08'
+modified: '2026-12-09'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-09: One Bacterium, Three Memories, No Verdict on Feeling
+
+One E. coli cell keeps three memories: receptor methylation for seconds, ribosomes tuning growth to past nutrients for minutes to hours (Kratz et al. 2026), DNA methylation across generations. Such competence alone, the Map argues, will never settle whether anything is felt.
+
+**Type**: refinement  
+**Link**: [[bacterial-chemotaxis-and-minimal-biogenic-cognition]]
+
+---
+
 ### 2026-12-08: The Map Retires a Familiar Reply to Illusionism
 
 Unity can't be an illusion, says a familiar reply: an illusion needs one subject to deceive. Taken bare, that assumes what illusionists deny. The Map now presses a narrower debt: illusionism has yet to build a bridge to the impression of a unified field.
@@ -209,16 +218,6 @@ A survivor usually believes a death soon and absorbs it slowly; later the grief 
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2122609176215970144  
 **Link**: [[bereavement-void]]
-
----
-
-### 2026-11-16: Sour Grapes: The Want That Hides Its Own Trimming
-
-Aesop's fox, unable to reach the grapes, decides they are sour. Jon Elster's 1982 analysis: the adjustment happens "behind my back". A new void: a want cut to fit what is attainable arrives as an ordinary preference, and the one test needs the option you lack.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2122239236900286974  
-**Link**: [[sour-grapes-void]]
 
 ---
 
