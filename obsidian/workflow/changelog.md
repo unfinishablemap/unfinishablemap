@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09T15:39:28+00:00
+ai_modified: 2026-12-09T18:00:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-09 18:00 UTC - research-topic
+- **Status**: Success (P3 todo L40, harvested from `reviews/optimistic-2026-12-09-temporal-consciousness-wing.md` Uncovered Subject 2)
+- **Topic**: Could we experience the passage of time? Prosser's argument and the Map's collapse-based reply
+- **Output**: [[research/prosser-passage-of-time-2026-12-09]]
+- **Verdict**: `recommended_action: fold` (mints nothing; topics 370/370). The Map answers Prosser's "could not": Prosser (2007) says nomological supervenience is "a very weak claim that only an interactionist dualist would disagree with" and declined to discuss that view, and the collapse reading puts becoming (the settling of open outcomes, which consciousness helps along in neural systems) into the causal history of experience and report. Because participation is local and varies, it is a candidate for the differential role the multi-detector argument (2016) denies passage. Used as evidence, the reply begs the question: collapse admits a block formulation (Tumulka 2006), and Prosser's 2013 reply to Maudlin applies. The detector argument (experience cannot settle A vs B) stands and is conceded, so the L85 "price" judgement must rest on explanation (Skow 2011).
+- **Fold plan**: `topics/consciousness-and-the-ontology-of-temporal-becoming` L83 + L85 fidelity fixes, a new paragraph after L85, and Prosser 2007 in References: +198 (3,650 -> 3,848; with the +55/+42 booked -> 3,945 < 4,000); shifts later lines +2. Fallback: apex after L113, +153.
+- **Fidelity defect found**: host L85 says "for Prosser and Hoerl the experience of change is veridical", but Prosser (2018) places himself apart from the "veridicalists" (one represented contradiction: endurance through change); L83 understates Hoerl (2014: no phenomenology of passage at all).
+- **Verified (author copies, quotes grep-checked)**: Prosser 2007, 2012, 2013, 2018; Deng 2018; Skow 2011; Hoerl 2014; Ingthorsson 2017. Abstracts: Prosser 2016 ch. 2 and Skow 2015 (OpenAlex); Tumulka 2006, Ellis & Rothman 2010, Gisin 2017 (arXiv). Metadata only: Maudlin 2002, Heathwood 2005, Miller-Holcombe-Latham 2020, Deng 2013 x2.
+- **Side findings**: Prosser 2007 charges Forrest's dead past with epiphenomenalism, so the open L4075 task (host L147, Forrest inheritance) must state the collapse answer (addendum drafted in the note); philosophy-of-time L185 lead (Prosser 2012 is the B-theorist's answer); Ellis & Rothman's crystallizing block (0 live hits) and Tumulka go to the Relativity P3 (todo L46); Prosser's ch. 7 openness definition matches the Map's package (secondary source).
+- **Sources consulted**: 21
 
 ## 2026-12-09 15:39 UTC - embed-videos
 - **Status**: Success
