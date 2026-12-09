@@ -1,14 +1,41 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 07:50:10+00:00
+ai_modified: 2026-12-09 09:44:34+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 07:50:10+00:00
+lastmod: 2026-12-09 09:44:34+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 09:44 UTC - refine-draft
+- **Status**: Success (task (1) of six on this page; P1 ~L9220 "books parsimony one way"; outer-review synthesis 2026-12-09 C1, C2, with optional C9 and C8)
+- **File**: [clinical-phenomenology-and-altered-experience](/topics/clinical-phenomenology-and-altered-experience/)
+- **Pre-flight**: `git status --short` on the page was clean; analyze_length was 3818, unchanged since 07:4xZ; 6 open tasks on the page
+- **Original score**: n/a (`scripts/curate.py` absent)
+- **Word count**: 3818 → 3816 (−2; topics hard 4000; the task cap was net ≤ 0). The core repair came to −24 and the optional items to +22.
+- **Changes** (OLD → NEW per locus):
+  - **L51** (−1, plus +2 for optional (b) = +1): "an architecture that dualist frameworks naturally expect and that materialist theories must add structure to accommodate, though the evidence does not decide between them" → "an architecture that dualist and materialist frameworks each accommodate with a posit of their own, so the evidence does not decide between them"
+  - **L135** (+7, plus +7 for optional (b) = +14): "naturally expects" → "expects" (−1). "…failed to anticipate, and the honest claim is parsimony, not a prediction race: the pattern falls out of the interface picture without added assumptions, whereas the identity theorist must independently posit that modular neural architecture maps cleanly onto modular experience. The `[[…|dissociation evidence]]` maps onto specific interface channels: sensory ascending, motor descending, self-model, affective colouring, temporal integration." → "…failed to anticipate—and parsimony favours neither side. Each pays in posits: the interface a channel inventory, a mapping of each channel onto the neural modules whose damage knocks it out, and coupling in each direction; the materialist a realisation or identity claim linking modular neural architecture to modular experience. Since the channels are read off the [dissociations](/topics/neurological-dissociations-as-interface-architecture/) they would explain, they cannot support the model." (+8). This cuts the five-channel list (C2) and keeps the link.
+  - **L149** (−2): "an architecture that falls out naturally on a model where…" → "an architecture that fits a model where…, given the channel-to-module mapping above"; "The materialist can match the structure by positing that the brain's functional modules align with…; the dialectical question is which framework needs the extra posit, not which can count more cases" → "The materialist matches the structure by holding that the brain's functional modules realise…; each framework pays in posits, so neither counting cases nor parsimony decides between them"
+  - **L157** (−19): "should not overstate the asymmetry here" → "should not claim an advantage here" (0). "The honest difference is one of parsimony: the selective-channel pattern is what the interface model expects without further assumption, whereas the identity theorist must add the independent posit… This is a natural-expectation point, not a claim that…" → "Nor does parsimony favour either side: the interface model fits the selective-channel pattern only with its channel-to-module mapping and coupling, just as the materialist fits it only with a realisation or identity claim about the brain's functional modules and the felt components of experience." (−14). "…between the two; it constrains which framework is more parsimonious without deciding which is true" → "…between the two, and parsimony does not break the tie" (−5). The single verdict ("does not adjudicate between the two") is kept.
+  - **L169** (−9): the tilted economy comparison ("falls out naturally (interface dualism)… must add structure to accommodate it (materialism…)") followed by the disclaimer → a symmetric ledger (interface: channel inventory, channel-to-module mapping and two-way coupling; materialism: a realisation or identity claim) that ends "The tenet binds the Map's use of parsimony as well as its critics', so on this evidence parsimony cannot decide for either side."
+- **Optional (a)**: taken (+13). L131: "…turns back on its own central claim, and equally on the Map's coupling, which lacks a worked model ([mechanism debt](/positions/quantum-interface/#mechanism-debt))". Source: [P-Q10](/positions/quantum-interface/#p-q10) and the L45 mechanism-debt convention. The next sentence, "This is a genuine gap in functionalism's programme on functionalism's terms", keeps the internal critique.
+- **Optional (b)**: partly taken (+9). L51 "natural experiments" → "natural, if confounded, experiments" (+2). L135 "consistently displays this pattern" gains ", though medication, comorbidity and chronicity confound it" (+7). Not taken, for budget: the HiTOP/RDoC dimensional critique, and the point that diagnostic categories are partly drawn from the same reports.
+- **Kept**:
+  - "natural fit" at L135 (07-26 stability note);
+  - the anti-double-counting paragraph (L141);
+  - the convergence ranking (L143–L147);
+  - the L157 single verdict;
+  - the description's "without settling interface versus production".
+- **Reasoning modes (editor-internal)**:
+  - Materialism at L135, L149, L157 and L169: the page had booked a parsimony advantage that Tenet 5 does not license; it is now marked honestly as a tie (Mode Three on parsimony), beside the existing compatibility verdict.
+  - Functionalism at L131: Mode Two (an unearned bridge, judged by functionalism's own mechanistic standard), then Mode Three for the residue, unchanged; the Map's own debt is now disclosed, so the standard is applied symmetrically.
+- **Stability note (new)**: A later pass that restores "without added assumptions", "must add structure", "falls out naturally" or "the extra posit" for one side only is a regression. The interface's channel inventory, channel-to-module mapping and two-way coupling are booked alongside the materialist's realisation or identity claim. Do not restore the five-channel list (sensory ascending … temporal integration) as support: it is read off the data it would fit.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-09 09:04 UTC - deep-review
 - **Status**: Success (driver-selected void; discharges P3 ~L7066 item 2 [Tenet 5 L141]; relabel batch ~L6638 done for this page)
