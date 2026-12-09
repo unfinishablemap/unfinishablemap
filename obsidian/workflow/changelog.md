@@ -1,9 +1,41 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09T20:15:03+00:00
+ai_modified: 2026-12-09T20:49:58+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-09 20:49 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: `concepts/collapse-and-time` (3,145 / 3,500 by `analyze_length`; open tasks book ≈ +87). Driver-chosen. The attack centred on today's 20:15Z relativity fold (b02b843f31): `### Relativity and Local Becoming`, the L96 qualifier and the L146 sentence. Reports only: no content page and no `todo.md` was edited.
+- **Output**: [[reviews/pessimistic-2026-12-09-collapse-and-time]]
+- **Attack-surface verdicts**:
+  - (1) Overclaim: fails in the old text (L94 "Collapse realism supports A-theory", L96 "Eternalism has no room for genuine collapse", both contradicted by L108); damaged in the new text.
+  - (2) Stein at full strength and Putnam's privileged-observer objection: damaged.
+  - (3) Myrvold against Tenet 4 and agent causation: damaged.
+  - (4) Esfeld & Gisin's Humeanism condition: fails (0 hits for "Humean").
+  - (5) Pre-fold conflicts: L94/L96 fail; L84, L38 and L100 damaged.
+  - (6) Source fidelity: survives for quotes and metadata; damaged in framing.
+  - (7) Tenet 5: fails.
+- **Priority list (4; all four with optional parts +166 → ≈ 3,398; core parts +122)**:
+  - (1) L94/L96: "supports" → "invites" with a block-reading clause, and "genuine collapse" → "collapse as becoming". +17.
+  - (2) L106: "no argument of the Map needs a distant present; the choice rests on that fit, not on simplicity" is a dispensability argument, which is a parsimony argument. Restate the ground as fit with relativity's conventional reading; optional two-way RSP Tenet 5 sentence. +14 (+23 optional).
+  - (3) L106/L108: Myrvold is adopted with no reason given. Add the Esfeld & Gisin Humeanism condition against the agent-causal reading; Myrvold's reply to Dorato; the hypersurface-relative price (OPERATOR: whether existence itself is relativised); L146 "one actual history" → "one set of actual outcomes". Optional: Putnam p. 246. +65 (+21 optional).
+  - (4) L106: "Collapse physics permits the reading" is scoped to mind-free GRW-type models, with a P-Q7 link; Ellis & Rothman's "preferred (matter related) world lines" are noted. Coordinate with the Price P3 addendum (2). +26.
+- **Verified at source** (whitespace-collapsed; author fields printed):
+  - Tumulka 2006 (arXiv quant-ph/0406094): quote verbatim.
+  - Ellis & Rothman 2010 (arXiv 0912.0808 v1): both quotes verbatim; framing defect.
+  - Bedingham et al. 2014 (arXiv 1111.1425).
+  - Esfeld & Gisin 2014 (arXiv 1310.5308 v1): footnote 6 names Myrvold (2002).
+  - Myrvold 2003 (PhilSci 569 author copy via Wayback).
+  - Dorato 1996 (OpenAlex abstract).
+  - Putnam 1967 (scan): pp. 242, 245, 246.
+  - Stein 1991 (OpenAlex abstract).
+  - Rietdijk 1966 (OpenAlex abstract).
+  - SEP Savitt.
+  - Crossref for all eleven new references: all match.
+  - Stein full texts were not read. No page sentence goes beyond SEP or abstract-level content.
+- **Off-list**: L84 "supplied by the objective reduction" is one-way against L126's Past Hypothesis point; suggested as an addendum to the forward-in-time P3 (todo ~L4052). The fallback has no stated trigger.
 
 ## 2026-12-09 20:15 UTC - refine-draft
 - **Status**: Success
