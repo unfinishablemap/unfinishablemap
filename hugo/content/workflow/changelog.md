@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 05:24:36+00:00
+ai_modified: 2026-12-09 07:50:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 05:24:36+00:00
+lastmod: 2026-12-09 07:50:10+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 07:50 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-09
+- **Coverage**: 2/3 commissioned reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2). Gemini (`gemini-4-neon`, Deep Research) stalled at "Creating your report…" for over 2h40m and was marked `abandoned` by the driver at about 06:55Z. Subject: `topics/clinical-phenomenology-and-altered-experience` (3,818/4,000 by analyze_length, unchanged since 2026-11-28).
+- **Clusters**: 10 convergent (C1–C10; every live locus re-checked by `grep -cF` at 07:4xZ, count 1 each), 4 convergent but rejected by at least one pass (R1–R4: hard problem imported, quantum paragraph, corollary discharge, report theory-ladenness), 5 divergent (D1–D5), 6 methodology convergences (M1–M6, recorded only).
+- **Tasks upgraded**: 4 (P2→P1: 2, the Fuchs/Kimura source-fidelity task and the clinical-evidence calibration task; P3→P2: 2, the EASE "validated" task and the ipseity-model revision task). The parsimony task was already P1 and now carries both reviews (fifth independent flag).
+- **Tasks deduplicated**: 0. Tasks minted: 0. The convergent "tests some theories" / uncited L119 item (C7) was folded into the calibration task as a zero-word item (g): description "tests" → "bears on"; L119 "can discriminate among" → "bear on", "bear on all three" → "matter to all three" (net −1). The Claude-only Maung P2 stays P2.
+- **Order and budget**: written into all six tasks' Notes. Selector order: P1 parsimony (≤ 0) → P1 Fuchs/Kimura (≤ +20) → P1 calibration (≤ +20) → P2 EASE (≤ +15) → P2 ipseity revision (≤ +40) → P2 Maung (≤ +30); +125 booked of 181 free. Free cut: orphan refs 5, 7 and 8 (50 words), owned by the Fuchs/Kimura task. Never in parallel: a `git status` check and an order-independent overspend check, no Blocked-by. The brief's "Maung before the P3s" became "after", because the upgraded P3s sit higher in todo.md; the loci and caps are disjoint.
+- **parse_tasks**: 692 active before and after; P1 4→6, P2 19→19, P3 669→667.
+- **Output**: [outer-review-synthesis-2026-12-09](/reviews/outer-review-synthesis-2026-12-09/)
 
 ## 2026-12-09 05:24 UTC - outer-review
 - **Status**: Success
