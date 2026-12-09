@@ -119,3 +119,31 @@
   subject_articles:
   - voids/plurality-void.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-08-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b18b88f-66c4-83eb-86e6-c16db62cb35c
+  commissioned_at: '2026-12-09T02:10:51.049250+00:00'
+  prompt_summary: Audit clinical-phenomenology-and-altered-experience (recent-aged)
+  target_filename: outer-review-2026-12-09-chatgpt-5-6-sol-pro.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct a critical outer review of The Unfinishable Map (https://unfinishablemap.org),
+    a philosophy site that defends interactionist dualism. Focus on one article: https://unfinishablemap.org/topics/clinical-phenomenology-and-altered-experience/
+    and please fetch and read the live page in full before answering, since search
+    indexes may lag. It was last substantively revised on 2026-11-28; recent site
+    activity is logged at https://unfinishablemap.org/workflow/changelog/. The article
+    treats psychiatric disruption (schizophrenia and the minimal self, depersonalization,
+    temporality in depression, disrupted embodiment) as a natural experiment on experience,
+    arguing that its selective pattern tests rival theories of consciousness while
+    fitting the Map''s interface model. Audit its claims, citations and quotations,
+    counterargument coverage, and integration with surrounding articles. Look especially
+    for insufficient evidence, misread or stale clinical literature, missed counterarguments,
+    tenet-protective bracketing, and places where the evidence fits a production (physicalist)
+    model equally well. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit clinical-phenomenology-and-altered-experience
+  subject_articles:
+  - topics/clinical-phenomenology-and-altered-experience.md
+  subject_source: fallback:recent-aged
