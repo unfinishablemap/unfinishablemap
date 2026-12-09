@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09T12:26:18+00:00
+ai_modified: 2026-12-09T13:09:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-09 13:09 UTC - refine-draft
+- **Status**: Success (driver inline; task (4) of six on this page: P2 EASE "validated", 12-09 synthesis C5)
+- **File**: `topics/clinical-phenomenology-and-altered-experience` L85
+- OLD "The Examination of Anomalous Self-Experience (EASE), a clinical interview instrument, has validated this model empirically. Self-disorders measured by EASE aggregate selectively in schizophrenia spectrum disorders and prospectively predict transition to psychosis in clinical-high-risk populations, independent of whether active psychotic symptoms are present (Nelson et al. 2012; Parnas et al. 2011)."
+- NEW "The Examination of Anomalous Self-Experience (EASE), a clinical interview, operationalises the model. Self-disorders aggregate selectively in schizophrenia spectrum disorders; among 151 first-admission patients, baseline self-disorders and perplexity best predicted later schizophrenia-spectrum diagnosis (Parnas et al. 2011), and in one ultra-high-risk sample of 49, EASE scores predicted time to psychosis when other predictors were controlled for (Nelson et al. 2012)."
+- **Length**: analyze_length 3801 → 3810 (cap +15; topics hard 4,000)
+- **Sources (abstracts, verified by the 12-09 collect passes at PubMed)**: Nelson, Thompson & Yung 2012 (PubMed 22349924): "Forty-nine UHR patients"; "Cox regression indicated that total EASE score significantly predicted time to transition (P < .05) when other significant predictors were controlled for" — the page's "independent of whether active psychotic symptoms are present" is not in the abstract and is removed. Parnas et al. 2011 (PubMed 21991279): "first admission patients in putative state of beginning psychosis (N=151)"; outcome "conversion to schizophrenia spectrum diagnosis"; "High levels of perplexity and self-disorders baseline scores yielded the best prediction" — the page's "clinical-high-risk"/"transition to psychosis" for this study is corrected. Instrument for Parnas 2011 (EASE vs expanded BSABS) left unasserted (UNVERIFIED). Wording matches `topics/consciousness-and-the-ownership-problem` ("operationalises the model"; "one ultra-high-risk sample of 49"). No other page in topics/concepts/voids/apex says EASE "validated"/"confirms" the model.
+- **Coordination**: the ipseity-revision task (5) re-greps and finds the "validated" rewrite done.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
 
 ## 2026-12-09 12:26 UTC - deep-review
 - **Status**: Success (driver-selected void; the selector never reaches `voids/`)

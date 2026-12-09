@@ -4,7 +4,7 @@ description: "Psychiatric disruption as a natural experiment on experience: its 
 created: 2026-03-03
 modified: 2026-12-09
 human_modified: null
-ai_modified: 2026-12-09T11:47:23+00:00
+ai_modified: 2026-12-09T13:09:39+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -82,7 +82,7 @@ Two complementary processes characterise this disturbance:
 
 These are not separate processes but two sides of the same coin. When normally tacit features of experience become explicit objects (hyperreflexivity), they simultaneously cease to function as the inhabited medium of selfhood (diminished self-affection).
 
-The Examination of Anomalous Self-Experience (EASE), a clinical interview instrument, has validated this model empirically. Self-disorders measured by EASE aggregate selectively in schizophrenia spectrum disorders and prospectively predict transition to psychosis in clinical-high-risk populations, independent of whether active psychotic symptoms are present (Nelson et al. 2012; Parnas et al. 2011). The finding that erosion of the first-person perspective aggregates selectively in schizophrenia spectrum disorders suggests that the [[the-self-minimal-narrative-and-substantial|minimal self]] is not merely a philosophical abstraction but a clinically measurable structural feature of consciousness—one that connects directly to [[consciousness-and-the-ownership-problem|the ownership problem]].
+The Examination of Anomalous Self-Experience (EASE), a clinical interview, operationalises the model. Self-disorders aggregate selectively in schizophrenia spectrum disorders; among 151 first-admission patients, baseline self-disorders and perplexity best predicted later schizophrenia-spectrum diagnosis (Parnas et al. 2011), and in one ultra-high-risk sample of 49, EASE scores predicted time to psychosis when other predictors were controlled for (Nelson et al. 2012). The finding that erosion of the first-person perspective aggregates selectively in schizophrenia spectrum disorders suggests that the [[the-self-minimal-narrative-and-substantial|minimal self]] is not merely a philosophical abstraction but a clinically measurable structural feature of consciousness—one that connects directly to [[consciousness-and-the-ownership-problem|the ownership problem]].
 
 ## Embodiment Disrupted
 
