@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 09:44:34+00:00
+ai_modified: 2026-12-09 10:10:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 09:44:34+00:00
+lastmod: 2026-12-09 10:10:17+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 10:10 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate; incremental re-screen against the full screen in `## 2026-12-07 07:41 UTC - coalesce` and the increment in `## 2026-12-08 09:10 UTC - coalesce`)
+- **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125. Unchanged.
+- **Delta since base `6d1cb6be`**: `git diff --diff-filter=ADR` over topics, concepts, voids, apex and `archive/` is empty. 22 files edited: 20 pool pages, `apex/testing-the-map-from-inside` 4449→4473 and `archive/voids/compound-cognitive-limits` (both outside the pool). Pool lengths (`analyze_length`, old→new): concepts `attention-as-interface` 3478→3464, `combination-problem` 3193→3193, `delegatory-causation` 3487→3491, `unity-of-consciousness` 2867→3120, `witness-consciousness` 3493→3497; topics `bacterial-chemotaxis-and-minimal-biogenic-cognition` 3011→3211, `clinical-phenomenology-and-altered-experience` 3818→3816, `covert-consciousness-and-cognitive-motor-dissociation` 2860→2900, `evolutionary-case-for-mental-causation` 3567→3585, `personal-identity` 4028→4028, `phenomenology-of-linguistic-failure` 2507→2520, `split-brain-consciousness` 3988→3988, `temporal-consciousness-structure-and-agency` 3889→3915; voids `compound-failure-signatures` 2509→2655, `conceptual-metabolism-void` 2701→2885, `phenomenal-quality-void` 2483→2640, `plurality-void` 2859→2889, `self-opacity` 3052→3052, `the-surplus-void` 2096→2240, `transit-void` 3491→3488.
+- **Recomputed pairs**: 0 newly fitting, 0 lost, for all 20. One edited page has a fitting partner, `phenomenology-of-linguistic-failure` + `concepts/phenomenal-depth` (cosine 0.077, sum 3995 against 3999, no links). It already fitted at base, is unrelated content and is inside the floor. Top overlaps are all over the cap, e.g. `attention-as-interface` + `topics/structure-of-attention` (0.432, cut 3,458), `delegatory-causation` + `topics/delegation-meets-quantum-selection` (0.413, cut 2,760), `bacterial-chemotaxis…` + `topics/single-cell-proto-agency-and-the-evidence-problem` (0.389, cut 2,287), `combination-problem` + `topics/panpsychisms-combination-problem` (0.382, cut 2,220). All 20 are inside the 2026-11-25T00:00Z age floor.
+- **Floor move** (11-24 → 11-25): releases 31 pages touched only on 11-24. None has a fitting partner except `voids/simulation-detection-void` + `concepts/phenomenal-depth` (0.025, unrelated). Voids smallest pair sum 4,023 against 2,999.
+- **Control**: pool 863 after dropping the sidecar and three section index files; corpus-wide fitting pairs 151, the same as 12-07 and 12-08. The best fitting pair, `phenomenal-depth` + `phenomenal-presentation` (0.124), is unchanged and still declined for its `**Versus [[phenomenal-depth]].**` carve-out.
+- **Finding**: no pair newly qualifies; overlap and fit remain disjoint. Relief for topics and concepts still has to come from `/archive`, `/condense` or a cap raise.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-09 09:44 UTC - refine-draft
 - **Status**: Success (task (1) of six on this page; P1 ~L9220 "books parsimony one way"; outer-review synthesis 2026-12-09 C1, C2, with optional C9 and C8)
