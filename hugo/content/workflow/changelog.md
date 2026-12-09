@@ -1,14 +1,35 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 10:47:55+00:00
+ai_modified: 2026-12-09 11:47:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 10:47:55+00:00
+lastmod: 2026-12-09 11:47:23+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 11:47 UTC - refine-draft
+- **Status**: Success (task (3) of six on this page; P1 ~L9220 "overstates its clinical evidence at five loci"; outer-review synthesis 2026-12-09 clusters C4, C7, C10)
+- **File**: [clinical-phenomenology-and-altered-experience](/topics/clinical-phenomenology-and-altered-experience/)
+- **Pre-flight**: `git status --short` on the page was clean (byte-identical to HEAD 549110b5, task (2)); analyze_length 3781; 4 open tasks on the page (caps +20/+15/+40/+30 = 105 against 218 free, so no overspend)
+- **Original score**: n/a (`scripts/curate.py` absent)
+- **Word count**: 3781 → 3801 (+20; cap +20). Prose −12, Millman reference +32
+- **Sources fetched this run**: PubMed efetch abstracts for Millman et al. 2024 (PMID 38944228), Huntjens, Verschuere & McNally 2012 (PMID 22815769) and Sierra et al. 2002 (PMID 12215083); Billon 2016 author PDF (running head leads each page; PDF page n = journal p. 355+n, checked at pp. 372, 377, 378), each string grepped with whitespace collapsed
+- **Changes** (OLD → NEW):
+  - **(a) L67** (−8 prose): "…is corroborated by measurable changes in autonomic reactivity, skin conductance, and functional connectivity." → "…is corroborated by altered affective reactivity, though findings are mixed and confounded (Millman et al. 2024)." (+3). Millman abstract: "Alterations in affective reactivity and regulation appear to be present in DDD"; "Inconsistencies were present regarding behavioural and autonomic responsivity"; confounds "small sample sizes, medication, and comorbidities". "Neither data stream alone would carry philosophical weight—subjective reports can be dismissed as unreliable, neural correlates can be dismissed as mere correlation." → "Neither stream alone would carry philosophical weight: reports can be dismissed as unreliable, correlates as mere correlation." (−5). "Together, they create triangulated evidence: the experiential disruption is real (confirmed by behaviour and physiology) and its character is as described (confirmed by systematic phenomenological interview)." → "Together they triangulate: behaviour and physiology corroborate that the disturbance is real, while only systematic phenomenological interview attests its character." (−6). Sierra 2002 not added (budget).
+  - **(b) L71** (+1): "This eliminates the worry that first-person reports merely reflect the practitioner's expectations or training." → "This rules out self-induction, though interview framing, diagnostic expectation and rehearsal can still shape reports."
+  - **(c) L107** (−2): "[Depersonalization/derealisation disorder](/concepts/depersonalisation/) (DPD) provides a particularly clean philosophical demonstration. Patients…" → "In [depersonalization/derealisation disorder](/concepts/depersonalisation/) (DPD), patients…" (−5); "especially reliable as phenomenological data" kept. Pointer: "the four rival readings of what is lost are stated once at" → "the four rival readings of what is lost, one a predictive-processing model, are stated at" (+3; `concepts/depersonalisation` L67).
+  - **(d) L109/L115** (−5): "DPD is consistent with normal experience having at least three global features that can be independently disrupted (Billon 2016):" → "Billon (2016) reads DPD as impairing three global features of normal experience:" (−7). "When each breaks down separately—…—the result indicates that these are distinct structural components of consciousness rather than a unified block, though the materialist can read… They operate transparently…" → "Depersonalization (loss of mineness) and derealisation (loss of actuality) are reported to occur independently (372), while detemporalisation (loss of nowness) often accompanies depersonalization (373). The three-component architecture is Billon's hypothesis (378), on which the features operate transparently in health and become visible only when disrupted. The materialist can read the same dissociations as modular neural breakdown." (+2). Billon p. 372 "they can occur independently of each other" (citing Simeon et al. 2008); p. 373 "Depersonalisation, then, is often associated both with derealisation and with detemporalisation"; p. 378 "I hypothesise that … the present character and the actual character of their experiences might be impaired"; p. 379 "Being structural, these features are normally ubiquitous". The p. 377 "leaves open" clause was not added (budget).
+  - **(e)+(f) L125** (+2): "Clinical phenomenology challenges even sophisticated identity theory most sharply through dissociative identity disorder (linked), which produces profound experiential fragmentation—distinct personality states with separate experiential streams—without…" → "Dissociative identity disorder (linked) presses on localisationist rather than network-level identity theory (below): it produces reported fragmentation—identity states reporting separate autobiographical access, though [memory tests find transfer](/concepts/metacognitive-access-versus-retention/)—without…". The concession now matches L137; Huntjens 2012 is carried by the linked page rather than a new reference. "graded" and the Vermetten clause untouched.
+  - **(e) L146** (+1): "fragments experience on a scale" → "produces reported fragmentation on a scale"; "graded" kept.
+  - **(g)** (−1): description "tests some theories" → "bears on some theories" (rest word for word); L119 "can discriminate among" → "bear on"; "bear on all three" → "matter to all three".
+  - **Optional (iii) L131** (0): "This is a genuine gap in functionalism's programme on functionalism's terms." → "Functionalism's missing bridge is a genuine gap on its own terms." Optional (i) L157 (+3) and (ii) L63 (+2) not taken: no budget left.
+  - **References**: appended 19. Millman, Huang, Wainipitapong, et al. (2024), *Neurosci Biobehav Rev* 163: 105783, doi 10.1016/j.neubiorev.2024.105783 (authors per PubMed: Huang X, not J). Existing numbering 1–18 untouched.
+- **(surname, year) check, both directions**: Millman 2024 ↔ ref 19. Pre-existing open items unchanged: ref 1 Jaspers and ref 3 Sass 1992 (no inline year), ref 13 Raballo 2025 (orphan; ipseity task).
+- **Guards**: verdict stays "fits … without settling interface versus production"; no claim favouring either side; no epiphenomenalism concession; no "This is not X. It is Y."; no "load-bearing". Pronouns checked ("This" in L71 = involuntariness; "its" in L67 = the disturbance; "They" after L119's first sentence = clinical cases; "Beyond it" after L131 = the gap). Vermetten reply concession not stated (unverified). `ai_system` already holds claude-opus-5-5, so nothing was appended.
+- **Published**: yes
 
 ## 2026-12-09 10:47 UTC - refine-draft
 - **Status**: Success (task (2) of six on this page; P1 ~L9220 "§Embodiment Disrupted and §Temporal Destruction misreport their sources"; outer-review synthesis 2026-12-09 cluster C3)
