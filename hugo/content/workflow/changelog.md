@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 01:09:09+00:00
+ai_modified: 2026-12-09 01:55:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 01:09:09+00:00
+lastmod: 2026-12-09 01:55:46+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 01:55 UTC - research-topic
+- **Status**: Success
+- **Topic**: Bergson versus Einstein in 1922: lived duration against relativistic time (P3 at todo L40, from `reviews/optimistic-2026-12-09-temporal-consciousness-wing.md`, "Still open from 2026-09-26")
+- **Output**: [bergson-einstein-1922-2026-12-09](/research/bergson-einstein-1922-2026-12-09/)
+- **Sources consulted**: 17. Read in full: the Société's scan of the 6 April 1922 session (Bulletin 22(3)); Massey's 2020 JFFP translation (DOI 10.5195/jffp.2020.904); *Durée et simultanéité* 1922 and 1923 editions (archive.org; running heads lead their page); Jacobson's 1965 translation with Dingle's introduction; SEP "Henri Bergson" (rev. 2025-10-22); Thompson, *Aeon* 2024-09-30; Vinck 2026 SHPS 117:102162. Abstract or metadata only: Savitt 2021 (*Bergsoniana* 1); Kügler 2021 (*Synthese* 198(11)); Hafele & Keating 1972; Bailey et al. 1977; Canales 2015 (ISBN, no text); Farmelo 2015; Čapek 1971; Durie 1999 (catalogue only); Unnikrishnan 2020 (arXiv); Arrhenius's Nobel speech, 10 Dec 1922.
+- **Verified verbatim**: Einstein, "Il n'y a donc pas un temps des philosophes ; il n'y a qu'un temps psychologique différent du temps du physicien" (the popular "the time of the philosophers does not exist" drops the second clause); Bergson, D&S p. 108 "ils vivent un seul et même Temps" / Jacobson p. 77 "they live one and the same time".
+- **Verdict**: `recommended_action: fold` (topics 370/370). Host `topics/bergson-and-duration`: new section "Bergson and Einstein, 1922" before §Contemporary Relevance (+260), Further Reading → `temporal-void` (+12), five references (+77). **Net +349, 2,947 → 3,296** (simulated on a scratch copy; topics hard 4,000). Every OLD anchor has count 1.
+- **Map's stake**: no dualist upshot. Bergson defended one universal time by denying asymmetric ageing (confirmed 1971–72), so the Map should not tie Tenet 4's single history to a global "now". The fold states the L151 local-presents proposal together with its open relativistic debt.
+- **Side findings**: `voids/temporal-void` L104 says Bergson argued "not against physics" and omits the twin error, and Canales is an orphan reference there. `archive/voids/duration-void` L70 (served) and `research/voids-duration-void-2026-02-23` L68 misreport Einstein as "only physical time". The 09-26 review's "Canales" hit on microphenomenological-interview-method is Canales-Johnson. Bergson L140 Tenet 5 still runs one way (draft +38, outside budget). The Map gives three answers to the relativity objection, and the 12-09 Putnam–Rietdijk–Stein subject is not queued. The SEP misplaces the debate at the ICIC.
 
 ## 2026-12-09 01:09 UTC - refine-draft
 - **Status**: Success (driver inline; optimistic review 2026-12-09 Priority List item 1)
