@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-09 20:05 UTC - research-topic
+- **Status**: Success
+- **Topic**: Relativity and local becoming: the Putnam-Rietdijk argument, Stein's light-cone reply, and whether collapse supplies a here-now
+- **Output**: [relativity-and-local-becoming-2026-12-09](/research/relativity-and-local-becoming-2026-12-09/)
+- **Sources consulted**: 25 works. Full or substantial text was read for Putnam 1967, Tumulka 2006, Tumulka 2006b, Ellis & Rothman 2010, Gisin 2017, Del Santo & Gisin 2021, Esfeld & Gisin 2014, Maudlin 2014, Myrvold 2003, Dieks 2006 and SEP Savitt 2021. The rest were checked by abstract or metadata at Crossref and OpenAlex.
+- **Verdict**: `fold` into `concepts/collapse-and-time`. Edits: a new subsection `### Relativity and Local Becoming` and an L95 qualifier, +662 (2,474 → 3,136; +672 with the optional RSP line). Reconciliation edits, all simulated: `philosophy-of-time` L102/L107 NET 0; `ontology-of-becoming` L153 NET 0; `atemporal-causation` L114 +3. The Map's one answer is local (Stein) becoming at collapse events, with no global now. For correlated spacelike collapses it adopts Myrvold's hypersurface-relative becoming, and a preferred foliation is the fallback. Esfeld & Gisin 2014 and Dorato 1996 are named as the open cost. A fold mints nothing, so the driver must hand-mint the refine-draft. Side findings: `philosophical-stakes-of-spontaneous-collapse` L69 is stale ("only the flash reading is Lorentz-invariant"; fix −3); the brief misattributes the foliation-need claim to Maudlin; an addendum is proposed for the pending Bergson fold.
+
 ## 2026-12-09 19:34 UTC - deep-review
 - **Status**: Success (driver-selected: oldest never-deep-reviewed void)
 - **File**: [taboo-void](/voids/taboo-void/)
