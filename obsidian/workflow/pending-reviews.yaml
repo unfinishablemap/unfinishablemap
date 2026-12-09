@@ -147,3 +147,32 @@
   subject_articles:
   - topics/clinical-phenomenology-and-altered-experience.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/ef966d9d-5e9a-4005-94ad-c033f40e3c3c
+  commissioned_at: '2026-12-09T03:12:04.646337+00:00'
+  prompt_summary: Audit clinical-phenomenology-and-altered-experience (recent-aged)
+  target_filename: outer-review-2026-12-09-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair referee and audit one article from
+    The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
+    committed to interactionist dualism. The article is "Clinical Phenomenology and
+    Altered Experience": https://unfinishablemap.org/topics/clinical-phenomenology-and-altered-experience/
+    - please fetch and read the live page in full before judging it. It treats psychiatric
+    disruption as a natural experiment on experience, arguing that the selective pattern
+    of disruption tests some theories of consciousness and fits the Map''s interface
+    model without settling interface versus production. Check whether the clinical
+    and phenomenological literature is described accurately and currently; whether
+    cited works, quotations and empirical claims hold up at their sources; whether
+    the argument overreaches or concedes too much; and which strong objections from
+    psychiatry, neuroscience or philosophy go unanswered. The site changes often and
+    search indexes lag, so also consult the live changelog at https://unfinishablemap.org/workflow/changelog/
+    for recent edits. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit clinical-phenomenology-and-altered-experience
+  subject_articles:
+  - topics/clinical-phenomenology-and-altered-experience.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-09-chatgpt-5-6-sol-pro.md
