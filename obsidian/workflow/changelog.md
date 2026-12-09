@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09T14:44:36+00:00
+ai_modified: 2026-12-09T15:26:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-09 15:26 UTC - research-topic
+- **Status**: Success (P3 todo L40, harvested from `reviews/optimistic-2026-12-09-temporal-consciousness-wing.md` Uncovered Subject 1)
+- **Topic**: Postdiction and the "now" of forward-in-time selection: flash-lag, the cutaneous rabbit and temporal illusions
+- **Output**: [[research/postdiction-and-forward-in-time-selection-2026-12-09]]
+- **Verdict**: `recommended_action: fold` (mints nothing). Postdiction bears on the TIMING of conscious content, not on causal direction: every mainstream mechanism (catch-up, re-entry, different-pathway, memory revision, temporal averaging, smoothing) runs forward. It charges the forward route a dating clause (its act falls at a time of representing, not the time represented), gives the time-symmetric route no handle (likelihood parity with forward smoothing; `time-symmetric-selection-mechanism` L127 already uses postdiction against its own fit), and is no evidence for dualism.
+- **Fold plan**: (1) `topics/forward-in-time-vs-time-symmetric-selection` new paragraph closing "What Empirical Handles…" + refs 16–19, +247 (3,406 → 3,653); (2) `topics/forward-in-time-conscious-selection` L145 NET 0; (3) `topics/time-symmetric-selection-mechanism` L127 two zero-word pipes; (4) optional `concepts/multiple-drafts-model` +192 (1,990 → 2,182). All OLD anchors count 1; simulated on scratch copies with analyze_length.
+- **Verified at primary**: Eagleman & Sejnowski 2000 (PubMed abstract; methods at a third-party open copy: Fig. 2 n = 6, reversal 13–80 ms); Krekelberg & Lappe 2001 (50–500 ms window estimates); Hubbard 2014; Khoei et al. 2017; Geldard & Sherrick 1972; Blankenburg et al. 2006 (n = 10); Shimojo 2014 (PMC; compatibilist stance guard); Grush 2005; Dennett & Kinsbourne 1992 (mirror text: "time represented … time of representing"); Menétrey, Herzog & Pascucci 2026 (N = 18; 0 corpus hits); Libet et al. 1979; Gomes 1998; Wolf 1998 (TI reading of antedating; 0 corpus hits); Banks & Isham 2009.
+- **Side findings**: `time-collapse-and-agency` L103 credits retrocausal boundary conditions with retention-like structure without naming the forward trajectory-estimation rival (page over cap, NET ≤ 0); Wolf 1998 precedent guard; Menétrey 2026 as a currency update for two full pages; Grush 2006 handed to the Husserl P3; `multiple-drafts-model` L41 understates D&K's four phenomena.
+- **Sources consulted**: 27
 
 ## 2026-12-09 14:44 UTC - refine-draft
 - **Status**: Success (task (6) of six on this page, the last: P2 Maung verdict and induced disruption; Claude Fable 5.2 outer review 2026-12-09, fixes 7 and 10)
