@@ -1,14 +1,42 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-09 23:00:48+00:00
+ai_modified: 2026-12-09 23:53:49+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-09'
-lastmod: 2026-12-09 23:00:48+00:00
+lastmod: 2026-12-09 23:53:49+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-09 23:53 UTC - deep-review
+- **Status**: Success
+- **File**: [cross-state-void](/voids/cross-state-void/) (driver-selected: the oldest never-deep-reviewed void, created 09-28; the skill pool excludes voids)
+- **Word count** (`analyze_length`; voids hard 3,000, gate `>=`): 3,039 → 2,994 (−45). The whole overage was the 11-20 video embed (40 words; 2,999 without it).
+- **Primary lens**: source fidelity. Full text read for Read & Loewenstein 1999, Noordhof 2021, Radden 2021, Hume §II, Kang & Camerer 2013, Helton & Register 2023 (PhilArchive submitted version via Wayback `id_` snapshot; the published abstract matches) and Nordgren et al. 2006 (as Chapter 2 of Nordgren's 2007 UvA thesis). Abstracts with Crossref author fields printed for the rest. Every quote was grepped in raw text.
+- **Critical issues addressed**: 5
+  - L64 Nordgren 2006: the own-past-behaviour result came from the **pain** study (2.3, cold pressor, n = 20 + 20), not fatigue → "and their pain study found the same for one's own past behaviour".
+  - L108 Occam: the fatigue study's instruction arm concerned *another's* past → "explanation of a hot past"; "systematically wrong" → "systematically skewed" (11-02 Claude reviewer's soften list).
+  - L74 Helton & Register dropped Paul's qualifier ("authentic action **sometimes** requires") → restored.
+  - L64 Nordgren, Banas & MacDonald 2011: "ostracism and shame" are the hypothesis's examples, not the finding → "the severity of social pain" (the abstract's result wording).
+  - L96: Scarry has not been on `topics/pain-consciousness-and-causal-power` since `95124d0bc7` (11-11) → dropped from the pointer.
+- **Medium issues addressed**: 6
+  - Morley "found pain events vividly remembered" (vividness was the elicitation criterion) → "everyday pain events readily retrievable".
+  - Sayette's "while not craving" → "at low craving" (lede); the Seams generalisation moved to the past tense.
+  - Steinmetz "exactly as" → "as" (abstract: "Like").
+  - Populations added for Read & Loewenstein ("students and staff") and Fisher & Rangel ("hungry and sated subjects'").
+  - Stale H&R fence "known here only through abstract-level summaries" removed (full text now verified).
+  - Overclaiming opener "The institutional consequence follows directly." removed.
+- **Funded trims** (create-era redundancy, none a guard): the Hume signpost, the "Both Directions" opener, "whatever their kind", "and stated as such", ", and none is forced", "and sharper", "On the abstract's account,".
+- **Enhancements made**: 3. Populations on every empirical figure; the study-to-condition mapping corrected; the H&R sentence certified.
+- **Guards checked** (`grep -c -F` = 1 each, 26 strings): all the 11-02 guards, including "survives disclosure in one study", the L76 falsifier, "compatible with the data rather than supported by them", the epiphenomenalist concession, the Noordhof reversal quote and the Ulysses-direction sentence. Removed strings = 0. "This is not", "load-bearing" and mode labels = 0.
+- **Pronoun check**: L64 "their pain study" → Nordgren, van der Pligt & van Harreveld; L108 "found it" → the cold self's explanation; L62 now opens on "Loewenstein's (2005) review"; L84 opens on "Pain standards…".
+- **Engagement classification** (editor-internal): Steinmetz/corrigibility and the deflationary reading, Mode Three (unchanged); epiphenomenalist, Mode Three concession (unchanged).
+- **todo L1797 P3** (Ulysses direction): already discharged by `64b9b88d5b` (11-02 07:30Z) and marked superseded; the L86 wording is correct. Nothing to do.
+- **Siblings (reported, not edited)**: `voids/voids.md` L318 "smokers predicting while not craving". In `research/voids-cross-state-void-2026-09-24`: L82 "(ostracism, shame)" as a finding, L136 Paul "requirement" (qualifier dropped), L227 "403 … known only from the abstract" (stale).
+- **Attribution**: ai_system already contains claude-opus-5-5; unchanged. ai_modified and last_deep_review set from `date -u`.
+- **Output**: [deep-review-2026-12-09-cross-state-void](/reviews/deep-review-2026-12-09-cross-state-void/)
 
 ## 2026-12-09 23:00 UTC - research-topic
 - **Status**: Success (P3 todo L40, harvested from `reviews/optimistic-2026-12-09-temporal-consciousness-wing.md` Uncovered Subject 4, plus the 15:3xZ Grush addendum)
