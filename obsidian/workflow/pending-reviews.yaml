@@ -183,8 +183,8 @@
     objections'
   target_filename: outer-review-2026-12-09-gemini-4-neon.md
   status: pending
-  collect_attempts: 1
-  last_attempt_at: '2026-12-09T05:39:58.984345+00:00'
+  collect_attempts: 2
+  last_attempt_at: '2026-12-09T06:18:18.317914+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing an article for
