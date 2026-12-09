@@ -10,6 +10,38 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-09 19:34 UTC - deep-review
+- **Status**: Success (driver-selected: oldest never-deep-reviewed void)
+- **File**: [taboo-void](/voids/taboo-void/)
+- **Word count**: 3,027 → 2,999 (`analyze_length`; voids hard 3,000, gate `>=`; NET −28). Prose 2,437 → 2,409. The embed (40), Further Reading (54) and References (516) are unchanged.
+- **Critical issues addressed**: 4
+  - **Raz.** The "buying companionship would be obligatory" argument is not in Raz. His not-a-ranking argument concerns children, and reads "would not object to buying children", p. 347. The spouse sentence now reports the pp. 348–349 case faithfully.
+  - **Chang 2001.** Her objection is restated from the publisher abstract as "emphatic comparability mistaken for incommensurability".
+  - **Hamid 2019.** The population (radical Islamist supporters) and the task (willingness to fight and die) are restored, and "absence" becomes "reduction".
+  - **Berns 2012.** "conclude" becomes "suggest", to match the quoted sentence's own "This suggests".
+- **Medium issues addressed**: 9
+  - Tetlock's "any time at all" becomes "lingers".
+  - Duc's SVH-versus-SVL group contrast is added.
+  - Hamid's peer-sensitivity condition is added.
+  - Pretus's population is added.
+  - H&T now say "Zurich students", and "Their summary" becomes "Their thesis".
+  - Liu: "current AI probes" becomes "the tested models".
+  - Williams: "other psychological incapacity".
+  - Tetlock et al. 2000: "tried to reaffirm".
+  - Taxonomy audit: "strengthens" becomes "informs"; "the mechanism" becomes "a mechanism".
+- **Enhancements made**: 5. These are the population and condition clauses. The length trims cut redundancy only (−17, −6, −5, −9, −3, −4), and no refutation or hedge was cut.
+- **Citation ledger**: 21 references were checked at the publisher of record (Crossref authors printed) or in full text: Tetlock 2003 (gwern), H&T 2008 (SJDM), Raz 1986 (archive.org), Berns 2012 (PMC). Every Tetlock 2003 and H&T quotation was grep-verified.
+- **Unverified**:
+  - The Baron & Spranca 1997 quotes. No raw abstract is reachable; the RAND paraphrase is consistent.
+  - The Frankfurt Luther locus. It is confirmed to be in the 1988 volume, but the chapter is unresolved.
+- **Engagement**: Chang, Mode Three, with the dispute marked open.
+- **Operator**:
+  - The NEEDS-HUMAN on the void's specification and family is untouched and still open. Raz's spouse case adds one datum for (a).
+  - Sibling defects are listed in the review, not fixed. `research/voids-taboo-void-2026-09-14` L175 repeats the Raz misattribution, and L183 misquotes Tetlock as "surprisingly flexible" where the source reads "forgivingly". `voids/voids.md` L312 states as found a contamination that Tetlock 2003 only predicts.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [deep-review-2026-12-09-taboo-void](/reviews/deep-review-2026-12-09-taboo-void/)
+- **Published**: yes (synced; the Hugo copy was verified for 18 new strings and 7 removed)
+
 ## 2026-12-09 18:16 UTC - refine-draft
 - **Status**: Success (P2 todo ~L9227, from `research/prosser-passage-of-time-2026-12-09` Fold Plan PRIMARY, Edits A–D)
 - **File**: [consciousness-and-the-ontology-of-temporal-becoming](/topics/consciousness-and-the-ontology-of-temporal-becoming/)
