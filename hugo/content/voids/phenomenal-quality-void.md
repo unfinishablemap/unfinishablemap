@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-05
-ai_modified: 2026-12-08 22:26:29+00:00
+ai_modified: 2026-12-10 14:40:23+00:00
 ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -14,7 +14,7 @@ concepts:
 - '[[introspection]]'
 - '[[dualism]]'
 created: 2026-02-24
-date: &id001 2026-12-08
+date: &id001 2026-12-10
 description: Consciousness stamps all experience—whether of present objects or absent
   ones—with immediacy, realness, and felt character. The process producing this phenomenal
   quality runs whether or not there is a stimulus, and hides itself either way.
@@ -27,7 +27,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-08 22:26:29+00:00
-lastmod: 2026-12-08 22:26:29+00:00
+lastmod: 2026-12-10 14:40:23+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -108,7 +108,7 @@ There may be a principled reason for the concealment. If each perception carried
 
 ### Depersonalization and Derealization
 
-[Depersonalization patients](/concepts/depersonalisation/) report the world as if seen behind glass or flattened to two dimensions — the Map's gloss of the patient-report literature that Sass et al. (2013) compare across depersonalization and schizophrenia. Perception itself is intact; what changes is how its content presents. The reality-feeling has withdrawn while givenness persists, and the patient still judges the world real: intact reality testing is a [diagnostic requirement](/concepts/depersonalisation-nosology/) in DSM-5 and ICD-11, so felt reality and belief dissociate. [Cotard delusion](/concepts/cotard-delusion/) is the insight-lost complement: the form in which, on the majority reading, the *as if* is dropped. Billon (2024) asks whether depersonalization is delusion or metaphysical insight — a glimpse behind the reality-stamp — and answers against insight: the ordinary intuition of reality is correct, an intuition of substantiality, and depersonalization is its loss. What the Map keeps from the exchange is narrower than Billon's substantiality thesis: a reality-stamp that can withdraw while belief stands is a distinct phenomenal quality, whatever it tracks. The clinical datum, its four rival readings and the Map's two-tier verdict are stated once at [depersonalisation](/concepts/depersonalisation/).
+[Depersonalization patients](/concepts/depersonalisation/) report the world as if seen behind glass or flattened to two dimensions — the Map's gloss of the patient-report literature that Sass et al. (2013) compare across depersonalization and schizophrenia. Perception itself is intact; what changes is how its content presents. The reality-feeling has withdrawn while givenness persists, and the patient still judges the world real: intact reality testing is a [diagnostic requirement](/concepts/depersonalisation-nosology/) in DSM-5 and ICD-11, so felt reality and belief dissociate. On the continuum reading that Billon and Davies and Coltheart share, which Gerrans contests, [Cotard delusion](/concepts/cotard-delusion/) is, in at least some cases, the insight-lost complement: the form in which the *as if* is dropped. In later work, Billon (2024) asks whether depersonalization is delusion or metaphysical insight — a glimpse behind the reality-stamp — and answers against insight: the ordinary intuition of reality is correct, an intuition of substantiality, and depersonalization is its loss. What the Map keeps from the exchange is narrower than Billon's substantiality thesis: a reality-stamp that can withdraw while belief stands is a distinct phenomenal quality, whatever it tracks. The clinical datum, its four rival readings and the Map's two-tier verdict are stated once at [depersonalisation](/concepts/depersonalisation/).
 
 ### Dreams
 

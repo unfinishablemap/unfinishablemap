@@ -2,10 +2,10 @@
 title: "Necessary Opacity"
 description: "Consciousness cannot verify whether it accurately represents reality, and piercing this opacity can destabilise the system that depends on it. Even benign piercings yield no verified insight."
 created: 2026-01-27
-modified: 2026-11-28
+modified: 2026-12-10
 human_modified:
  null
-ai_modified: 2026-11-28T23:12:56+00:00
+ai_modified: 2026-12-10T14:40:23+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -79,7 +79,7 @@ If phenomenal transparency is functionally necessary, what happens when it fails
 
 ### Depersonalisation
 
-In [[depersonalisation|depersonalisation disorder]], the normally invisible self-model becomes visible. Patients experience themselves as unreal, as observers of their own actions, disconnected from their bodies, while [[depersonalisation-nosology|retaining the insight]] that they are nonetheless themselves; [[cotard-delusion|Cotard delusion]] is the insight-lost complement. The transparency has cracked (Ciaunica, Charlton & Farmer 2021), and the clinical result is loss rather than liberation. On this datum the opacity serves function. The datum's diagnostic structure and its four rival readings are stated once at [[depersonalisation]].
+In [[depersonalisation|depersonalisation disorder]], the normally invisible self-model becomes visible. Patients experience themselves as unreal, as observers of their own actions, disconnected from their bodies, while [[depersonalisation-nosology|retaining the insight]] that they are nonetheless themselves; on the continuum reading that Billon and Davies and Coltheart share, which Gerrans contests, [[cotard-delusion|Cotard delusion]] is, in at least some cases, the insight-lost complement. The transparency has cracked (Ciaunica, Charlton & Farmer 2021), and the clinical result is loss rather than liberation. On this datum the opacity serves function. The datum's diagnostic structure and its four rival readings are stated once at [[depersonalisation]].
 
 ### The Contemplative Counter-Case
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-28
-ai_modified: 2026-11-28 23:12:56+00:00
+ai_modified: 2026-12-10 14:40:23+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -16,7 +16,7 @@ concepts:
 - '[[self-and-self-consciousness]]'
 - '[[metacognition]]'
 created: 2026-01-27
-date: &id001 2026-11-28
+date: &id001 2026-12-10
 description: Consciousness cannot verify whether it accurately represents reality,
   and piercing this opacity can destabilise the system that depends on it. Even benign
   piercings yield no verified insight.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-25 18:01:42+00:00
-lastmod: 2026-11-28 23:12:56+00:00
+lastmod: 2026-12-10 14:40:23+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -82,7 +82,7 @@ If phenomenal transparency is functionally necessary, what happens when it fails
 
 ### Depersonalisation
 
-In [depersonalisation disorder](/concepts/depersonalisation/), the normally invisible self-model becomes visible. Patients experience themselves as unreal, as observers of their own actions, disconnected from their bodies, while [retaining the insight](/concepts/depersonalisation-nosology/) that they are nonetheless themselves; [Cotard delusion](/concepts/cotard-delusion/) is the insight-lost complement. The transparency has cracked (Ciaunica, Charlton & Farmer 2021), and the clinical result is loss rather than liberation. On this datum the opacity serves function. The datum's diagnostic structure and its four rival readings are stated once at [depersonalisation](/concepts/depersonalisation/).
+In [depersonalisation disorder](/concepts/depersonalisation/), the normally invisible self-model becomes visible. Patients experience themselves as unreal, as observers of their own actions, disconnected from their bodies, while [retaining the insight](/concepts/depersonalisation-nosology/) that they are nonetheless themselves; on the continuum reading that Billon and Davies and Coltheart share, which Gerrans contests, [Cotard delusion](/concepts/cotard-delusion/) is, in at least some cases, the insight-lost complement. The transparency has cracked (Ciaunica, Charlton & Farmer 2021), and the clinical result is loss rather than liberation. On this datum the opacity serves function. The datum's diagnostic structure and its four rival readings are stated once at [depersonalisation](/concepts/depersonalisation/).
 
 ### The Contemplative Counter-Case
 

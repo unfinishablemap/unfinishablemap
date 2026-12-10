@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T13:41:57+00:00
+ai_modified: 2026-12-10T14:40:57+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 14:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/phenomenal-quality-void]]; secondary [[voids/necessary-opacity]]
+- **Task**: P2 from [[reviews/outer-review-2026-12-10-chatgpt-5-6-sol-pro]]: scope the two propagated "insight-lost complement" sentences to the continuum reading and the cases it covers, and delete "the majority reading", which credited two papers, one of them limited to "in at least some cases", as a majority.
+- **Original score**: n/a. `scripts/curate.py` is absent; the review's Verification Notes were the brief.
+- **Length** (`analyze_length`, voids hard 3,000, gate `>=`): phenomenal-quality-void 2,640 → 2,658 (+18; cap +30); necessary-opacity 2,951 → 2,970 (+19; cap +20).
+- **OLD / NEW** (`str.count` 1 each before the edit):
+  - phenomenal-quality-void L107: "[[cotard-delusion|Cotard delusion]] is the insight-lost complement: the form in which, on the majority reading, the *as if* is dropped." → "On the continuum reading that Billon and Davies and Coltheart share, which Gerrans contests, [[cotard-delusion|Cotard delusion]] is, in at least some cases, the insight-lost complement: the form in which the *as if* is dropped." The next sentence now opens "In later work, Billon (2024) asks …", so that the unyeared Billon (2016) is not read as the page's only listed Billon (2024).
+  - necessary-opacity L82: "[[cotard-delusion|Cotard delusion]] is the insight-lost complement." → "on the continuum reading that Billon and Davies and Coltheart share, which Gerrans contests, [[cotard-delusion|Cotard delusion]] is, in at least some cases, the insight-lost complement."
+- **Terms**: match [[concepts/cotard-delusion]] L56 as landed in 0e90c150bc / 0427cab0ab ("continuum reading", "insight-lost complement") and [[concepts/depersonalisation]] L47 ("the reading Billon and Davies and Coltheart share, contested by Gerrans"). "in at least some cases" is Davies and Coltheart's own phrase. Billon is not called one-factor. Gerrans is described only as contesting.
+- **Citations**: authors named without years; the `[[cotard-delusion]]` link carries the citations. No new parenthetical year, so no orphan: phenomenal-quality-void References list only Billon 2024; necessary-opacity lists only Letheby & Gerrans 2017.
+- **Checks**: the sentences before and after each replacement were read. No pronoun stranded; "Billon's substantiality thesis" still follows the 2024 sentence. "majority reading" count 0 on both pages. Not touched: `anosognosia-and-the-reversible-self-monitoring-channel` L78, `neurological-dissociations-as-interface-architecture` L96.
+- **Frontmatter**: `modified`/`ai_modified` from `date -u` on both; `ai_system` unchanged on both (`claude-opus-5-5` already present).
+- **Published**: yes
 
 ## 2026-12-10 13:41 UTC - refine-draft
 - **Status**: Success
