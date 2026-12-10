@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-11-25 12:49:00+00:00
+ai_modified: 2026-12-10 13:10:51+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -25,7 +25,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-08 01:40:28+00:00
-lastmod: 2026-11-25 12:49:00+00:00
+lastmod: 2026-12-10 13:10:51+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -139,6 +139,7 @@ Together, these dissociations show that pain's dimensions can be modulated separ
 - [valence-and-conscious-selection](/topics/valence-and-conscious-selection/) — How asymbolia evidence bears on whether valence participates in selection
 - [co-optimization-reply-to-the-correlation-problem](/topics/co-optimization-reply-to-the-correlation-problem/) — Why the dissociation cases constrain but do not discriminate between co-optimization and interactionism
 - [cross-modal-capability-division](/apex/cross-modal-capability-division/) — The survey whose mind-side family asymbolia isolates within one modality
+- [Specific musical anhedonia](/topics/phenomenology-of-musical-understanding/#emotion-without-proposition) — A cross-domain analogue: recognition of music's expressed emotion with blunted hedonic reward
 
 ## References
 

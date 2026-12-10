@@ -4,7 +4,7 @@ description: "Pain asymbolia dissociates nociceptive sensation from affective su
 created: 2026-02-15
 modified: 2026-11-11
 human_modified:
-ai_modified: 2026-11-25T12:49:00+00:00
+ai_modified: 2026-12-10T13:10:51+00:00
 draft: false
 topics:
   - "[[pain-consciousness-and-causal-power]]"
@@ -136,6 +136,7 @@ Together, these dissociations show that pain's dimensions can be modulated separ
 - [[valence-and-conscious-selection]] — How asymbolia evidence bears on whether valence participates in selection
 - [[co-optimization-reply-to-the-correlation-problem]] — Why the dissociation cases constrain but do not discriminate between co-optimization and interactionism
 - [[cross-modal-capability-division]] — The survey whose mind-side family asymbolia isolates within one modality
+- [[phenomenology-of-musical-understanding#Emotion Without Proposition|Specific musical anhedonia]] — A cross-domain analogue: recognition of music's expressed emotion with blunted hedonic reward
 
 ## References
 

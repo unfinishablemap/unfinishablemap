@@ -1,14 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 12:56:05+00:00
+ai_modified: 2026-12-10 13:11:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 12:56:05+00:00
+lastmod: 2026-12-10 13:11:11+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-10 13:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [phenomenology-of-musical-understanding](/topics/phenomenology-of-musical-understanding/)
+- **Task**: apply the §Fold Plan of [specific-musical-anhedonia-2026-12-10](/research/specific-musical-anhedonia-2026-12-10/): the specific-musical-anhedonia paragraph in §Emotion Without Proposition, plus the optional Further Reading link on [pain-asymbolia](/concepts/pain-asymbolia/).
+- **Original score**: n/a. `scripts/curate.py` is absent; the note's Fold Plan was the brief.
+- **Length**: host 3,325 → 3,529 by `analyze_length` (+204: 148 prose and 56 for two references; topics hard 4,000, gate `>=`; the open Tenet-5 P3 at L143, +19, still fits). pain-asymbolia 3,296 → 3,315 (+19; concepts hard 3,500).
+- **Changes**:
+  1. New paragraph inserted verbatim from the Fold Plan between the hedonic-account paragraph ("…as the painfulness of pain.") and "This matters for the Map's framework…". The hedonic-account paragraph itself, the "This matters" paragraph and the Occam paragraph in Relation to Site Perspective were not edited. All hedges kept: "eight anhedonic listeners", "no significant difference", "recognition of musical sadness", pleasure "blunted", asymbolia "is reported to strip", connectivity attributed to the authors' model ("as the authors' model predicted").
+  2. References: appended Mas-Herrero et al. 2014 (*Current Biology* 24(6): 699–704) and Martínez-Molina et al. 2016 (*PNAS* 113(46): E7337–E7345) in the host's `1.` style.
+  3. Secondary: one Further Reading bullet on `concepts/pain-asymbolia` linking to §Emotion Without Proposition, text from the note's table. No prose added to Complementary Dissociations. No edits to valence, valence-void, phenomenal-value-realism, evaluative-phenomenal-character or the sublime (L86 left alone per the note's Defects).
+- **Verification**: both quotations are [verified-raw] against the 2014 version of record in the note's ledger, and were re-grepped this session in the version-of-record PDF (ub.edu copy, whitespace collapsed, count 1 each): "no autonomic responses to pleasurable music, despite having normal musical perception capacities" and "is not related to difficulty with music emotion recognition". The same text confirms the unquoted framing: "healthy individuals without depression or generalized anhedonia", "eight ANH … recruited for a second behavioral session 1 year later", and "preserved behavioral and physiological responses to monetary reward". Links: `concepts/pain-asymbolia.md` exists; `concepts/valence.md` L55 is `### Where the Hedonic Account's Case Lies`, and the synced anchor `#where-the-hedonic-accounts-case-lies` matches the id Hugo generated for that heading.
+- **Reasoning modes**: engagement with reward-circuit physicalism: Mode Three; the case is marked as favouring neither dualism nor the hedonic account, not as a refutation.
+- **Published**: yes
 
 ## 2026-12-10 12:56 UTC - deep-review
 - **Status**: Success

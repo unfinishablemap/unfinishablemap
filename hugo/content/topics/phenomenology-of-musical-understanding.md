@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-18
-ai_modified: 2026-12-10 01:41:27+00:00
+ai_modified: 2026-12-10 13:10:36+00:00
 ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -32,7 +32,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-09 13:36:30+00:00
-lastmod: 2026-12-10 01:41:27+00:00
+lastmod: 2026-12-10 13:10:36+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -108,6 +108,8 @@ The philosophy of music offers a naturalistic answer. On the resemblance or cont
 
 The hedonic account handles this naturally: musical emotion has intrinsic valence and qualitative character that is not *about* anything external. The sadness of a minor passage is a phenomenal property of the experience itself, as immediate and non-representational as the painfulness of pain.
 
+Specific musical anhedonia tests the comparison. Mas-Herrero et al. (2014) found healthy listeners, free of depression and general anhedonia, with "no autonomic responses to pleasurable music, despite having normal musical perception capacities" and intact responses to monetary reward. Retested a year later, the eight anhedonic listeners recognised the emotions excerpts expressed with no significant difference from controls, and the authors conclude that musical anhedonia "is not related to difficulty with music emotion recognition". The comparison holds, though not as the hedonic account intends: painfulness is what [asymbolia](/concepts/pain-asymbolia/) is reported to strip from pain, and here pleasure is blunted while recognition of musical sadness survives. That favours neither the hedonic account, whose evaluativist and attitudinal rivals predict the same split ([as with asymbolia](/concepts/valence/#where-the-hedonic-accounts-case-lies)), nor dualism: the anhedonic group showed reduced right auditory cortex–ventral striatum connectivity (Martínez-Molina et al. 2016), as the authors' model predicted.
+
 This matters for the Map's framework because it suggests that [phenomenal value](/topics/phenomenal-value-realism/)—the intrinsic goodness or badness of experience—operates independently of representational content. Consciousness carries evaluative weight that cannot be captured by describing what experience *represents*.
 
 ## The Binding Achievement
@@ -176,3 +178,5 @@ Musical understanding connects to the Map's framework through several tenets.
 1. Vuust, P., Heggli, O. A., Friston, K. J., & Kringelbach, M. L. (2022). Music in the brain. *Nature Reviews Neuroscience*, 23(5), 287–305.
 1. Wei, M., Freeman, M., Donahue, C., & Sun, C. (2024). Do Music Generation Models Encode Music Theory? *Proceedings of ISMIR 2024*. arXiv:2410.00872.
 1. Bhandari, K., & Colton, S. (2024). Motifs, Phrases, and Beyond: The Modelling of Structure in Symbolic Music Generation. *EvoMUSART 2024*. arXiv:2403.07995.
+1. Mas-Herrero, E., Zatorre, R. J., Rodriguez-Fornells, A., & Marco-Pallarés, J. (2014). Dissociation between musical and monetary reward responses in specific musical anhedonia. *Current Biology*, 24(6), 699–704. https://doi.org/10.1016/j.cub.2014.01.068
+1. Martínez-Molina, N., Mas-Herrero, E., Rodríguez-Fornells, A., Zatorre, R. J., & Marco-Pallarés, J. (2016). Neural correlates of specific musical anhedonia. *Proceedings of the National Academy of Sciences*, 113(46), E7337–E7345. https://doi.org/10.1073/pnas.1611211113
