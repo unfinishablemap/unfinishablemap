@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T10:19:33+00:00
+ai_modified: 2026-12-10T11:31:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 11:31 UTC - research-topic
+- **Status**: Success
+- **Topic**: Specific musical anhedonia: music understood but not enjoyed (harvested from `reviews/optimistic-2026-12-10-aesthetics-and-mirth-wing.md`, Uncovered Subject 1)
+- **Output**: [[research/specific-musical-anhedonia-2026-12-10]]
+- **Sources consulted**: 25 (4 read in full: Mas-Herrero et al. 2014 version of record and accepted manuscript, the Martínez-Molina et al. 2016 accepted manuscript, Kania's SEP entry on philosophy of music, Loui et al. 2017; 14 abstracts; 1 press release; 6 leads checked at metadata level only)
+- **Verdict**: `recommended_action: fold`. topics and concepts are both 370/370 by `count_section_files`. Host: `topics/phenomenology-of-musical-understanding` §Emotion Without Proposition, a new paragraph after L105. It is 204 words by `count_words` (148 prose and 56 for the two references) against 674 headroom, or about 655 after the open Tenet-5 P3. Secondary hosts: an optional Further Reading link on `concepts/pain-asymbolia` after the fold lands. No edits to valence, valence-void, phenomenal-value-realism, evaluative-phenomenal-character, the sublime (the optimistic review's L86 clause would misdescribe the case) or aphantasia.
+- **Recognition question**: anhedonic listeners do recognise expressed emotion. Eight anhedonic listeners at the 2014 follow-up showed no significant difference from controls on happy, sad, scary and peaceful excerpts, and the paper says musical anhedonia "is not related to difficulty with music emotion recognition" [verified-raw, version of record]. One acquired case agrees (Satoh et al. 2011, [abstract]). The evidence is a small null result, and it cannot tell perceptual hearing-as from inference.
+- **Bearing**: presses host L105 (intrinsic valence) by separating recognised sadness from hedonic response; supports L103 (resemblance theory) and the standard objection to arousalism; does not discriminate between dualism and physicalism, or between the hedonic account and its evaluativist and attitudinal rivals.
+- **Quotations**: 28 external [verified-raw] (11 from the 2014 version of record, 2 from the 2014 accepted manuscript only, 6 from the 2016 accepted manuscript, 6 from the SEP, 2 from Loui et al. 2017, 1 press release); 14 Map-internal [verified-raw]; 21 [abstract]; 1 [unverified] (2016 version-of-record wording, not quoted in recommended prose). The optimistic review's quoted phrases are verbatim in the abstracts.
 
 ## 2026-12-10 10:18 UTC - refine-draft
 - **Status**: Success
