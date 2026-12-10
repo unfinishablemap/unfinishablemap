@@ -1,14 +1,44 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 06:23:25+00:00
+ai_modified: 2026-12-10 07:54:27+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 06:23:25+00:00
+lastmod: 2026-12-10 07:54:27+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-10 07:54 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-10
+- **Coverage**: 3/3 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2, gemini-4-neon); none abandoned. Subject: `concepts/cotard-delusion` (3,495/3,500 by analyze_length, unchanged since 2026-11-28).
+- **Clusters**:
+  - 12 convergent, all verified (C1–C12): 7 at 3/3, 5 at 2/3. Every owned span was re-checked with `grep -cF` at 07:4xZ.
+  - 3 partial: same locus, different grounds (P-a Restrepo-Martínez, P-b the L56 for-me-ness/Knappik clause, P-c base rates).
+  - 2 false convergences: F1 "tested that seed" (ChatGPT, Claude) and F2 "delete framework-internal weight" (Claude, Gemini).
+  - 10 singleton groups, 4 unadjudicated leads, 5 divergent.
+- **Tasks upgraded**: 0 (P3→P2: 0, P2→P1: 0).
+  - Every verified convergence is owned by one of the page's two P1s, which are already at the top tier.
+  - The voids P2 (~L9391, ChatGPT singleton), the depersonalisation P2 (~L9471, partial P-b) and the Millière P2 (~L9509, Gemini singleton) stay P2.
+- **Promoted inside P1 ~L9355** (from optional to must-fix):
+  - DSM-5 at L40 (3/3; Tomasetti 2020 verified at the abstract);
+  - the architecture-tier restatement at L36 and L66 (2/3 verified), which must not say "the report fails".
+  - Item 9's delete option is now the default (3/3).
+- **P1 conflict resolved**:
+  - The whole L60 sentence "So the continuum is contested … model's output." goes to P1 ~L9401. P1 ~L9355 reconciles its item 3 from the L56/L85 side only.
+  - Every "on the Map's reading" marker in L64, including the channel sentence moved off P1 ~L9355's optional list, goes to P1 ~L9401, so the phrase appears once.
+  - "Stress case" is now the shared term at L34, L64, L83 and L84. L84's "the same test" had no owner and goes to P1 ~L9401.
+  - The cuts are not double-counted. All funding cuts belong to P1 ~L9355: item 9 (about 84 words), item 11 (about 119 plus ref 14), optional L52 (11) and optional L76 (about 32).
+  - Run order is P1 ~L9355 → P1 ~L9401 → P2 ~L9471 (selector: priority, then line). Caps: ≤ +4; then ≤ +4, or ≤ +40 once the live count is ≤ 3,400; then ≤ 0 on this page.
+  - No `Blocked-by`; each task starts with a `git status` check.
+- **Tasks deduplicated**: 0. Minted: 0. Notes on four tasks rewritten (the two P1s, the depersonalisation P2 and the Millière P2, which got one conditional check for Claude's unadjudicated §2.5 lead); the voids P2 is untouched.
+- **Label corrections**: the 24-case overlap is 3/3, although the Claude pass listed it as ChatGPT-only (Claude §2.2 item 5 makes it). Claude §2.2 item 8 joins "The one direct test".
+- **Origin**: the 2026-10-01 deep review's "one-factor-leaning" Billon gloss and its stability note "confirmed by … Gennaro" seeded C7 and C9. The note's verdicts stand.
+- **Harvester**: Lichtenberg's objection to the cogito (0 hits), predictive-processing accounts of delusion formation (partly covered) and Billon's "sense of existence" (weak). Topics and concepts are both at 370/370, so mint at P3 or as folds.
+- **parse_tasks**: 709 active before and after; P1 5→5, P2 21→21, P3 683→683.
+- **Output**: [outer-review-synthesis-2026-12-10](/reviews/outer-review-synthesis-2026-12-10/)
 
 ## 2026-12-10 06:23 UTC - outer-review
 - **Status**: Success
