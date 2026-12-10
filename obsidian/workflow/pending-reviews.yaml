@@ -249,3 +249,32 @@
   subject_articles:
   - concepts/cotard-delusion.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/963beb57-749f-438b-937a-0a5b4c237683
+  commissioned_at: '2026-12-10T03:11:34.947654+00:00'
+  prompt_summary: 'Hostile audit of concepts/cotard-delusion: citations, rivals, integration'
+  target_filename: outer-review-2026-12-10-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair referee for The Unfinishable Map
+    (https://unfinishablemap.org), a philosophy site arguing for interactionist dualism
+    from five stated tenets. Audit one article: https://unfinishablemap.org/concepts/cotard-delusion/
+    (last modified 2026-11-28). Verify that each cited source exists and supports
+    what the article attributes to it, especially Berrios and Luque (1995), Ramirez-Bermudez
+    et al. (2010), Gerrans (2000, 2002, 2023), Davies and Coltheart (2022), Billon
+    (2016) and Gennaro (2020). Flag empirical claims about Cotard syndrome that are
+    overstated, outdated or missing a qualifier. Assess whether the article fairly
+    represents two-factor, one-factor, depersonalisation, predictive-processing and
+    self-model explanations, and whether its argument that the denial is "reported
+    from somewhere" by a persisting subject is sound or question-begging. Check its
+    integration with the linked Capgras, mine-ness and self-consciousness articles.
+    Your search index may lag, so read the recent-changes log at https://unfinishablemap.org/workflow/changelog/
+    before judging what the site contains. End your report with a list of concrete
+    potential improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit cotard-delusion
+  subject_articles:
+  - concepts/cotard-delusion.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-10-chatgpt-5-6-sol-pro.md
