@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T00:15:09+00:00
+ai_modified: 2026-12-10T01:06:06+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 01:06 UTC - refine-draft (driver inline)
+- **Status**: Success
+- **Source**: `obsidian/research/crisis-apparitions-and-phantasms-of-the-living-2026-12-04.md` Fold Plan Edit 1 and Side Finding 4
+- **`topics/william-james-consciousness` L113**: "any reliable mediumship importing knowledge \"ready-made\"" → "any reliable mediumship or confirmed crisis apparition importing knowledge \"ready-made\"" (+4; 3974 → 3978). Grounded in James (1898, *Human Immortality*, p. 26), whose "odd bits of knowledge" include "an apparition of some one who is now dying hundreds of miles away" (verified by the research fork).
+- **`research/james-psychical-research-and-the-transmission-hypothesis-2026-11-29` L78**: "the Sidgwicks' calculation" → the Census committee's calculation, with its five signatories (attribution fix).
+
+## 2026-12-10 01:04 UTC - research-topic
+- **Status**: Success
+- **Topic**: Crisis apparitions and *Phantasms of the Living* (1886) (P3, todo L40; harvested from optimistic-2026-12-04-survival-and-filter-wing Uncovered Subject 5)
+- **Output**: [[research/crisis-apparitions-and-phantasms-of-the-living-2026-12-04]]
+- **Verdict**: `recommended_action: fold` (topics and concepts 370/370). Host `topics/william-james-consciousness` L113, +4 words (3,974 → 3,978): "any reliable mediumship importing knowledge" → "any reliable mediumship or confirmed crisis apparition importing knowledge", matching James's own 1898 referent. James's 1887 forecast (+22 with reference) and a PF L69 clause (~+50, after the reincarnation-type fold) are priced and deferred. No DC edit: the hub has 0 hits for the tradition.
+- **Firewall verdict**: a confirmed crisis apparition is content-importing and counts against the interface under the strict reading, on living-agent, survival and super-psi readings alike. Gurney's own evidential line ("no features which the percipient's mind would have been unable to supply", vol. 1 p. 512) coincides with Constraint 3. Only no-normal-access cases count; the Census's "normal way" alternative (p. 248) is firewall-neutral. The register is "if confirmed", not "replicated".
+- **Primary texts read** (archive.org djvu, whitespace collapsed, hyphens joined; running heads checked at chapter boundaries): *Phantasms* vols 1–2; Census Report, *Proc. SPR* 10 (1 in 43, 440 times, pp. 247, 394); the whole Peirce–Gurney–Myers exchange, *Proc. ASPR* 1, pp. 150–301; James 1887 *Science* review (existence and venue verified; Crossref author William James; ns-9(205S):18–20, 1887-01-07); Lloyd Morgan 1887 *Nature*; Parish 1897 ch. IX; Gurney 1888 Creery note; James 1898 and 1911. Hall 1964, Gauld 1968, Hamilton 2009, Luckhurst 2002, Sommer 2011 and Keep 2019 at metadata or abstract level only; West 1990 via the Psi Encyclopedia only.
+- **Side findings**: 8 (PF L69 narrows James's "odd bits of knowledge"; PF L37–L41 framing misses the low-bandwidth content-import case; the review's DC-lineage claim is unverified and reverses direction; "the Sidgwicks' calculation" in the James note; James misstates Gurney's odds; the unverified "James as consultant" claim; the 1888 Creery disclosure; the ×4 factor was not adopted from Peirce).
+- **Sources consulted**: 22
 
 ## 2026-12-10 00:15 UTC - refine-draft
 - **Status**: Success

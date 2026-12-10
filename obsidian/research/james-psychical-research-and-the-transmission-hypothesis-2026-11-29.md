@@ -3,7 +3,7 @@ title: "Research Notes - James's Psychical-Research Evidence for Transmission an
 created: 2026-11-29
 modified: 2026-12-03
 human_modified: null
-ai_modified: 2026-12-03T23:16:38+00:00
+ai_modified: 2026-12-10T01:06:06+00:00
 draft: false
 description: "What James took Mrs Piper and the SPR record to show for his 1898 transmission theory, how that evidence stands now, and why the Map's firewall counts it against, not for, its interface."
 topics: []
@@ -75,7 +75,7 @@ The evidence's present standing is **unsettled and contested, and it is not acce
 
 ### James, "What Psychical Research Has Accomplished" (1897), the census
 - **URL**: as above (*The Will to Believe*, 1897, pp. 311–313)
-- **Key point**: James reports the Sidgwicks' calculation from the SPR's Census of Hallucinations that death-coincident apparitions are "four hundred and forty times too numerous to be ascribed to chance", and names the only answer he can see: "that the data are still too few; that the net was not cast wide enough". The figure is the Sidgwicks', reported by James; do not attribute the calculation to James.
+- **Key point**: James reports the Census committee's calculation (five signatories: H. Sidgwick, A. Johnson, F. W. H. Myers, F. Podmore, E. M. Sidgwick; *Proc. SPR* 10, 1894) from the SPR's Census of Hallucinations that death-coincident apparitions are "four hundred and forty times too numerous to be ascribed to chance", and names the only answer he can see: "that the data are still too few; that the net was not cast wide enough". The figure is the Sidgwicks', reported by James; do not attribute the calculation to James.
 
 ### James, "Report on Mrs. Piper's Hodgson-Control" (1909)
 - **URLs**: https://archive.org/details/proceedingsofsoc23soci (Proc. SPR vol. 23, Part LVIII, June 1909, pp. 2–121) and https://archive.org/details/proceedingsamer07unkngoog (Proc. ASPR vol. 3, 1909, pp. 470–589). Both scans grepped; they agree.
