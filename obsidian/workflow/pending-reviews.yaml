@@ -220,3 +220,32 @@
   subject_articles:
   - topics/clinical-phenomenology-and-altered-experience.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-09-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b1a0a46-0084-83eb-b64e-417257db2f9a
+  commissioned_at: '2026-12-10T02:12:06.556394+00:00'
+  prompt_summary: 'Audit concepts/cotard-delusion: citations, counterarguments, integration'
+  target_filename: outer-review-2026-12-10-chatgpt-5-6-sol-pro.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as an independent critical reviewer of The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy site that argues for interactionist
+    dualism from five stated tenets. Focus this review on one article: https://unfinishablemap.org/concepts/cotard-delusion/,
+    last substantively modified 2026-11-28. Audit its claims, citations and counterargument
+    coverage. Check that each cited study, date, statistic and quotation exists and
+    says what the article says it says (Berrios and Luque, Ramirez-Bermudez, Debruyne,
+    Gennaro, Gerrans and others). Flag empirical claims about Cotard delusion that
+    are overstated, outdated or missing a qualifier. Identify physicalist, self-model
+    and active-inference explanations the article underplays, and any place where
+    it brackets a counterexample to protect the Map''s tenets instead of engaging
+    it. Assess how well it integrates with the linked articles on Capgras delusion,
+    depersonalisation and self-consciousness. Your search index may lag, so consult
+    the recent-changes log at https://unfinishablemap.org/workflow/changelog/ before
+    judging what the site contains. End your report with a list of concrete potential
+    improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit cotard-delusion
+  subject_articles:
+  - concepts/cotard-delusion.md
+  subject_source: fallback:recent-aged
