@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-18
-ai_modified: 2026-11-09 13:36:30+00:00
-ai_system: claude-opus-4-8+claude-fable-5-1
+ai_modified: 2026-12-10 01:41:27+00:00
+ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
 - '[[temporal-consciousness]]'
@@ -19,7 +19,7 @@ concepts:
 - '[[epiphenomenalism]]'
 - '[[philosophical-zombies]]'
 created: 2026-02-18
-date: &id001 2026-02-18
+date: &id001 2026-12-10
 description: Musical understanding is, on the Map's reading, irreducibly temporal,
   aesthetic, and non-propositional—a test case for dualism that materialist accounts
   struggle to accommodate.
@@ -32,7 +32,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-09 13:36:30+00:00
-lastmod: 2026-11-09 13:36:30+00:00
+lastmod: 2026-12-10 01:41:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -108,7 +108,7 @@ The philosophy of music offers a naturalistic answer. On the resemblance or cont
 
 The hedonic account handles this naturally: musical emotion has intrinsic valence and qualitative character that is not *about* anything external. The sadness of a minor passage is a phenomenal property of the experience itself, as immediate and non-representational as the painfulness of pain.
 
-This matters for the Map's framework because it demonstrates that [phenomenal value](/topics/phenomenal-value-realism/)—the intrinsic goodness or badness of experience—operates independently of representational content. Consciousness carries evaluative weight that cannot be captured by describing what experience *represents*.
+This matters for the Map's framework because it suggests that [phenomenal value](/topics/phenomenal-value-realism/)—the intrinsic goodness or badness of experience—operates independently of representational content. Consciousness carries evaluative weight that cannot be captured by describing what experience *represents*.
 
 ## The Binding Achievement
 
@@ -128,7 +128,7 @@ The binding achievement in music is particularly revealing because it operates a
 
 Musical understanding would cease to support the Map's position if:
 
-1. **Musical qualia proved culturally arbitrary.** If cross-cultural research demonstrated that no phenomenal qualities reliably attend musical structures—that all musical meaning is learned association without intrinsic phenomenal character—the argument from irreducible musical qualia would weaken. Current evidence suggests cultural influence is significant but that some phenomenal responses to musical features (consonance/dissonance, rhythmic entrainment) have cross-cultural stability.
+1. **Musical qualia proved culturally arbitrary.** If cross-cultural research demonstrated that no phenomenal qualities reliably attend musical structures—that all musical meaning is learned association without intrinsic phenomenal character—the argument from irreducible musical qualia would weaken. Current evidence suggests cultural influence is significant and that some responses, such as rhythmic entrainment, have cross-cultural stability, but consonance splits. Tsimane' listeners in Bolivia, with minimal exposure to Western music, showed Western-like aesthetic responses to acoustic roughness yet "rated consonant and dissonant chords and vocal harmonies as equally pleasant" (McDermott et al. 2016). In a follow-up, Amazonian and Western listeners alike more often heard simple-integer-ratio note combinations as a single sound, and that fusion "did not predict aesthetic judgments of intervals" in either group (McPherson et al. 2020). The perceived structure is shared and the felt pleasantness is not. That fits the claim that structure does not fix aesthetic quality, and it fits a learned-association account of the quality equally well.
 
 2. **AI systems demonstrated genuine musical understanding.** If a system with no temporal phenomenology—no specious present, no durée—could demonstrably *understand* music rather than merely process it, this would challenge the claim that musical understanding requires temporal consciousness. The difficulty is specifying what would count as genuine understanding versus sophisticated pattern matching — the acknowledged open problem of computational creativity evaluation, where the best-known criterion sets are satisfied by systems nobody regards as creative (see [why those criteria fail to discriminate](/concepts/creative-consciousness/#why-machine-creativity-criteria-fail-to-discriminate), and [producing versus judging](/concepts/ai-consciousness-typology/#producing-and-judging-are-separate-capacities) for the distinction any workable criterion would have to start from; [machine-consciousness](/topics/machine-consciousness/) gives the wider setting). Present-day generative-music systems instantiate the structural case this challenge specifies—they process sequential audio without anything the Map would recognise as a specious present—so what they would have to exhibit to satisfy the challenge becomes concrete. Two findings constrain the reading in opposite directions. Wei et al. (2024) probed Jukebox and MusicGen against a synthetic dataset of tempos, intervals, scales and chord progressions and found that "music theory concepts are discernible within foundation models and that the degree to which they are detectable varies by model size and layer"—decodable structure falls well short of phenomenal understanding, but a flat "mere pattern matching" verdict now needs an argument rather than an assertion. Bhandari and Colton (2024), reviewing structure-modelling techniques, report that "modelling the nuanced development of themes across extended compositions in the style of human composers remains difficult"—the temporally extended achievement this article's durée argument concerns is the acknowledged weak point. That correspondence is worth noting and worth not overreading: architectural limits with no bearing on consciousness explain the same shortfall equally well. The point marks what would have to be true, not a verdict either way on whether such systems have phenomenal experience.
 
@@ -169,6 +169,8 @@ Musical understanding connects to the Map's framework through several tenets.
 1. Kivy, P. (1989). *Sound Sentiment: An Essay on the Musical Emotions*. Temple University Press.
 1. Davies, S. (1994). *Musical Meaning and Expression*. Cornell University Press.
 1. Fritz, T. et al. (2009). Universal Recognition of Three Basic Emotions in Music. *Current Biology*, 19(7), 573–576.
+1. McDermott, J. H., Schultz, A. F., Undurraga, E. A., & Godoy, R. A. (2016). Indifference to dissonance in native Amazonians reveals cultural variation in music perception. *Nature*, 535(7613), 547–550. https://doi.org/10.1038/nature18635
+1. McPherson, M. J., Dolan, S. E., Durango, A., Ossandon, T., Valdés, J., Undurraga, E. A., Jacoby, N., Godoy, R. A., & McDermott, J. H. (2020). Perceptual fusion of musical notes by native Amazonians suggests universal representations of musical intervals. *Nature Communications*, 11, 2786. https://doi.org/10.1038/s41467-020-16448-6
 1. Huron, D. (2006). *Sweet Anticipation: Music and the Psychology of Expectation*. MIT Press.
 1. Koelsch, S. (2014). Brain correlates of music-evoked emotions. *Nature Reviews Neuroscience*, 15(3), 170–180.
 1. Vuust, P., Heggli, O. A., Friston, K. J., & Kringelbach, M. L. (2022). Music in the brain. *Nature Reviews Neuroscience*, 23(5), 287–305.

@@ -1,14 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 01:31:01+00:00
+ai_modified: 2026-12-10 01:42:55+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 01:31:01+00:00
+lastmod: 2026-12-10 01:42:55+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-10 01:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [phenomenology-of-musical-understanding](/topics/phenomenology-of-musical-understanding/) (primary); [aesthetics-and-consciousness](/topics/aesthetics-and-consciousness/) (secondary)
+- **Source**: `obsidian/reviews/optimistic-2026-12-10-aesthetics-and-mirth-wing.md` Priority List item 1(a)–(c), Calibration Concerns 1–2
+- **Original score**: n/a (`scripts/curate.py` absent); targeted currency fix
+- **`topics/phenomenology-of-musical-understanding` L127 (falsifier 1)**: "Current evidence suggests cultural influence is significant but that some phenomenal responses to musical features (consonance/dissonance, rhythmic entrainment) have cross-cultural stability." → rhythmic entrainment keeps its stability claim unchanged in scope (unsourced, neither strengthened nor sourced), "but consonance splits": Tsimane' listeners in Bolivia "rated consonant and dissonant chords and vocal harmonies as equally pleasant" (McDermott et al. 2016) while showing Western-like responses to acoustic roughness; Amazonian and Western listeners alike fused simple-integer-ratio combinations, yet fusion "did not predict aesthetic judgments of intervals" in either group (McPherson et al. 2020). Closes on both directions: the result fits the claim that structure does not fix aesthetic quality AND fits a learned-association account equally well (+101).
+- **Same page L107**: "because it demonstrates that" → "because it suggests that" (0; Calibration Concern 2).
+- **Same page References**: McDermott, Schultz, Undurraga & Godoy 2016 and McPherson et al. 2020 added after Fritz (+74).
+- **`topics/aesthetics-and-consciousness` L118**: "precisely specifiable, cross-culturally stable, and mathematically describable." → "precisely specifiable and mathematically describable, and simple-ratio intervals are heard as fused even by listeners who do not prefer them (McPherson et al. 2020)." (+17); McPherson reference inserted between Kirk and Moles (+44). The Sibley fold in the same paragraph is untouched.
+- **Verification**: Crossref author fields: 10.1038/nature18635 = McDermott, Josh H.; Schultz, Alan F.; Undurraga, Eduardo A.; Godoy, Ricardo A. (*Nature* 535(7613):547–550, 2016). 10.1038/s41467-020-16448-6 = McPherson, Malinda J.; Dolan, Sophia E.; Durango, Alex; Ossandon, Tomas; Valdés, Joaquín; Undurraga, Eduardo A.; Jacoby, Nori; Godoy, Ricardo A.; McDermott, Josh H. (*Nature Communications* 11, article 2786, 2020). The nature.com citation_author meta tags match both. Quotes were grep-verified after collapsing whitespace: "as equally pleasant" appears once in the Europe PMC abstract (PMID 27409816) and on the nature.com page. "did not predict aesthetic judgments of intervals" appears once in the Europe PMC abstract (PMID 32493923), once in PMC7270137 full text and on nature.com. Bolivia location and "limited exposure to Western music" are confirmed in McPherson 2020's body text. (Surname, year) checks pass both ways on both pages, and the new prose has no pronouns.
+- **Length** (`analyze_length`): music 3150 → 3325 (+175, within the ≤ +175 budget; soft_warning, hard 4000); hub 3603 → 3664 (+61, within the ≤ +61 budget; soft_warning).
+- **Not touched**: music L143 and hub L162, which belong to the open Tenet 5 P3. The open chroma-void cross-review candidate (b) on the music page does not overlap these loci.
+- **Siblings repeating the cross-cultural-consonance claim (not fixed)**: no other live page. Archived pages (served with notice): `archive/topics/formal-aesthetics-as-dualist-testing-ground` L52 ("Consonant intervals are preferred over dissonant ones across most musical traditions"), `archive/topics/aesthetic-irreducibility-arguments` L86 ("cross-culturally stable" formal beauty, the hub's ancestor), and `archive/topics/consciousness-and-aesthetic-experience-as-philosophical-evidence` L90 ("the pull of musical consonance even where specific scales differ (Trehub, 2000)"). Adjacent but in a different domain: `topics/phenomenology-of-mathematical-understanding` L101 (cross-cultural stability of the mathematical-beauty criterion).
+- **ai_system**: music gains `+claude-opus-5-5` (it was absent). The hub is unchanged because it already contained the model.
+- **Published**: yes
 
 ## 2026-12-10 01:31 UTC - refine-draft (driver inline)
 - **Status**: Success
