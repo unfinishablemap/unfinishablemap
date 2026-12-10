@@ -1,9 +1,58 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T18:33:42+00:00
+ai_modified: 2026-12-10T19:22:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 19:22 UTC - refine-draft
+- **Status**: Success
+- **File**: [[archive/voids/quantitative-intuition-void]], [[archive/voids/probability-intuition-void]], [[archive/voids/scale-void]], [[archive/voids/mathematical-void]], [[archive/voids/numerosity-void]]
+- **Task**: carry the 18:33 primary-source corrections of [[voids/the-quantitative-comprehension-void]] (review [[reviews/deep-review-2026-12-10-the-quantitative-comprehension-void]]) back to the five archived source pages. The pages were treated as frozen records: word-neutral re-attributions where one span was wrong, and one dated editor's note under the archive notice where a paragraph was wrong throughout. `modified`, `archived`, `archived_date` and `superseded_by` are untouched; `ai_modified` and `ai_system` (`+claude-opus-5-5`) are bumped.
+- **Original score**: n/a (`scripts/curate.py` absent; the review ledger and task Notes were the brief).
+- **Sources re-fetched (2026-12-10)**: Kahneman 2011 (archive.org full text); Landy, Silbert & Goldin 2013, Resnick et al. 2017, T&K 1974, T&P 1994, Pöppel 2009, Pica et al. 2004 (OpenAlex/PubMed abstracts); Kant §26 (Bernard, Gutenberg #48433); K&T 1972, T&K 1971, T&K 1974 and G&H 1995 (full-text PDFs); Haselton & Buss 2000 (Buss lab PDF); Blain et al. 2020 (PMC7112154); Aflalo & Graziano 2008 (PMID 18823195); Reed & Reed 2025 (JEI full text); Heule et al. 2016 (arXiv 1605.00723); Toomarian & Hubbard 2018 (PMC5993626); NPR *Short Wave*, 2024-01-03 (Wayback transcript); Wikipedia "Non-surveyable proof" and "Four color theorem".
+- **quantitative-intuition-void** (`analyze_length` 2,154 → 2,190):
+  - L57: "Probabilities below ~0.01 or above ~0.99 collapse to 'won't happen' and 'certain.'" → small probabilities "not easily distinguished" (0.001% vs 0.00001%), near-certainties weighted as less than certain (Kahneman, 2011).
+  - L63: "educated adults" → "adult Americans in one study" + (Landy, Silbert & Goldin, 2013); "the brain processes large numbers categorically rather than quantitatively (Resnick et al., 2017)" → Landy's "can heavily influence" conclusion plus Resnick's alignment-training result; "Number-processing systems evolved for..." → "If number-processing systems evolved for..., there is an ... mismatch".
+  - L65: Husserl "subjective present ... few hundred milliseconds to a few seconds" → Pöppel's 2–3 s integration windows (Pöppel, 2009).
+  - L69: Kant pairs separated: mathematical estimation (no maximum) vs aesthetic estimation, in which apprehension goes on to infinity and comprehension reaches a maximum.
+  - L79: "distort probabilistic judgement as default cognitive operations, not occasional slips" → "highly economical and usually effective" but "lead to systematic and predictable errors".
+  - L87: "natural frequencies" → "frequency formats".
+  - L91: "(Haselton & Buss, 2000; Blain et al., 2020)" → "(Blain et al., 2020)".
+  - References: Haselton & Buss and Husserl removed; Landy et al. and Pöppel added; renumbered (still 11).
+- **probability-intuition-void** (1,996 → 2,010):
+  - L47: "distort probabilistic judgment. These are not occasional slips but default cognitive operations." → the T&K 1974 abstract wording. The representativeness quote is re-attributed "(Tversky & Kahneman 1974)" → "(Kahneman & Tversky 1972)": verbatim at K&T 1972 p. 430–431; 0 hits in two copies of T&K 1974.
+  - L49: the quote "The believer in the law of small numbers... overestimates the amount of information about the population contained in small samples" is absent from T&K 1971 (full text 4,693 words; "amount of information" 0, "contained in small samples" 0; positive control "He overestimates significance" 1). It is replaced by the paper's own "acquaintance with formal logic and with probability theory does not extinguish erroneous intuitions".
+  - L59: "as natural frequencies" → "in frequency formats".
+  - References: K&T 1972 added as entry 9.
+- **scale-void** (1,748 → 1,775):
+  - L41: "educated adults" → "adult Americans in one study (Landy, Silbert & Goldin 2013)". "It reveals that beyond a certain point, the brain processes large numbers as categories rather than quantities" → Landy's "can heavily influence" conclusion. "markers meaning 'very big'" → "neighboring steps in a count list".
+  - L43: "Research suggests this categorical processing is hardwired (Resnick et al. 2017)" → alignment training improves such estimates (Resnick et al. 2017). The Toomarian lead was **verified**: the quote is verbatim in NPR *Short Wave*, "Why big numbers break our brains" (2024-01-03), and absent from Toomarian & Hubbard 2018 (PMC5993626, 20,858 words). It is re-attributed "observes: ... (Toomarian & Hubbard 2018)" → "told NPR in 2024: ...". "Cognitive neuroscientist" → "educational neuroscientist", per NPR.
+  - L45: Husserl → Pöppel (2009), "subjective presence", about 2–3 s.
+  - L51: Kant pairs separated (as QIV L69).
+  - References: Husserl → Pöppel; Toomarian & Hubbard 2018 (no longer cited; its listed pages 59–78 were wrong, the correct pages are 184–199) → the NPR episode; Landy et al. added.
+- **mathematical-void** (2,613 → 2,686):
+  - L64 (paragraph wrong throughout): dated editor's note under the notice. Aflalo & Graziano's subjects did learn the 4D maze's geometry (PubMed abstract). Reed & Reed 2025 report a non-significant trend toward improvement (p≈0.07) and no plateau; their 3-vs-0.6375 figure is real.
+  - L84: "1,936 special cases" → "well over a thousand configurations". Wikipedia gives 1,834, later 1,482; 1,936 is found nowhere.
+  - L86: "coined the term 'non-surveyable proof'" → "argued that the Appel–Haken proof is not *surveyable*, since no human can check it step by step".
+  - L88: "occupying 200 terabytes—larger than all human literature combined" → "of almost 200 terabytes (Heule, Kullmann & Marek, 2016)". This also cites ref 8, which no body sentence had cited before.
+  - L102: Kant pairs separated.
+  - Ref 12: Reed author initials "M.M./J.E." → "I./K." (Crossref 10.59720/24-259: Iris Reed, Kristen Reed).
+- **numerosity-void** (2,216 → 2,295):
+  - L96 (Dualism paragraph wrong throughout): dated editor's note under the notice. Physicalist separate-mechanism architectures predict the same split, and T&P explain the cap by a limited pool of visual indexes, so the passage is illustration, not support.
+  - L42: "hard ceiling" → "ceiling"; "no exact-number words above three" → "few or no exact number words" (Mundurukú have words to five, per Pica 2004).
+  - L58: the uncited tracking-five claim is labelled "Phenomenologically,". Added "though Trick and Pylyshyn tie subitizing to the same indexing mechanism that supports tracking" (T&P 1994 abstract: "the FINST mechanism, associated with the multiple target tracking task").
+- **Reasoning mode**: no named-opponent engagement was edited.
+- **superseded_by (report only, not edited)**: `probability-intuition-void` and `scale-void` point at `/voids/quantitative-intuition-void/`, which is itself archived. The other three point directly at `/voids/the-quantitative-comprehension-void/`. Netlify `_redirects` flattens the chain, so all five old URLs 301 straight to the live page. However, the archive-notice "View the current article" link and wikilink resolution use `superseded_by` raw, so on those two pages both take an extra redirect hop.
+- **Left unchanged (outside the brief)**:
+  - scale L51: "what Kant called a 'rapid alternation between the fear of the overwhelming and the peculiar pleasure of seeing that overwhelming overwhelmed'". The phrase is absent from Bernard (§27 has "a quickly alternating attraction towards, and repulsion from, the same Object") and from the web. Pluhar was not checked.
+  - PIV L43: uncited "natural frequencies".
+  - PIV L59: "humans reason correctly" (46% at best).
+  - QIV L87 and scale L43: evolutionary/mismatch logic stated as fact.
+  - QIV L57 "'very big'".
+  - numerosity L60: Mundurukú "words for exact numbers up to about three ... perform like French controls" (unverified in the review).
+  - numerosity L82: "reads as evidence that the cap is a feature of phenomenal perception".
+- **Published**: archive pages (synced to `hugo/content/archive/voids/`)
 
 ## 2026-12-10 18:33 UTC - deep-review
 - **Status**: Success

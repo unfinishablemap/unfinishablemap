@@ -4,7 +4,7 @@ description: "Human+AI exploration of mathematical structures beyond genuine com
 created: 2026-02-02
 modified: 2026-04-30
 human_modified: null
-ai_modified: 2026-04-30T00:40:00+00:00
+ai_modified: 2026-12-10T19:21:29+00:00
 draft: false
 archived: true
 archived_date: 2026-04-30T00:40:00+00:00
@@ -27,11 +27,13 @@ related_articles:
   - "[[concession-convergence-philosophy-of-mathematics]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-02-02
 last_curated: null
 last_deep_review: 2026-03-16T09:32:00+00:00
 ---
+
+> **Editor's note (2026-12-10):** The four-dimensional paragraph under "Higher Dimensions and the Failure of Visualization" misreports its sources. Aflalo and Graziano (2008) found that participants did learn the four-dimensional maze's geometry, and Reed and Reed (2025) report a trend toward improvement with practice, not a plateau. The corrected account is in [[the-quantitative-comprehension-void|The Quantitative Comprehension Void]].
 
 Mathematical reality may contain structures that human minds cannot genuinely comprehend—not because we lack time or training, but because our cognitive architecture cannot represent them. We can manipulate symbols for objects we cannot grasp, prove theorems about spaces we cannot visualize, and verify computations we cannot survey. The mathematical void names this gap between formal manipulation and phenomenal understanding.
 
@@ -81,11 +83,11 @@ Brouwer's intuitionism responded to this by restricting mathematics to what huma
 
 ## Non-Surveyable Proofs
 
-In 1976, Kenneth Appel and Wolfgang Haken proved the four-color theorem: any map can be colored with at most four colors such that no adjacent regions share a color. The proof required extensive computer verification, checking 1,936 special cases through calculations no human could perform manually.
+In 1976, Kenneth Appel and Wolfgang Haken proved the four-color theorem: any map can be colored with at most four colors such that no adjacent regions share a color. The proof required extensive computer verification, checking well over a thousand configurations through calculations no human could perform manually.
 
-Thomas Tymoczko coined the term "non-surveyable proof" for proofs too long for any human to verify. The four-color theorem's proof was controversial precisely because it introduced a new epistemic situation: mathematical truth established through a process no mathematician could follow step-by-step.
+Thomas Tymoczko argued that the Appel–Haken proof is not *surveyable*, since no human can check it step by step. The four-color theorem's proof was controversial precisely because it introduced a new epistemic situation: mathematical truth established through a process no mathematician could follow step-by-step.
 
-Since then, non-surveyable proofs have grown vastly larger. The Boolean Pythagorean Triples problem was solved in 2016 with a proof occupying 200 terabytes—larger than all human literature combined. No human will ever read it. We program the steps but cannot comprehend their execution at scale. Between designing the verification process and accepting its result, genuine comprehension vanishes.
+Since then, non-surveyable proofs have grown vastly larger. The Boolean Pythagorean Triples problem was solved in 2016 with a proof of almost 200 terabytes (Heule, Kullmann & Marek, 2016). No human will ever read it. We program the steps but cannot comprehend their execution at scale. Between designing the verification process and accepting its result, genuine comprehension vanishes.
 
 Tymoczko posed a thought experiment: suppose a computer produced a non-surveyable proof that Peano arithmetic is inconsistent—that our basic number theory contains contradictions. Could we accept such a result? Would mathematics survive? The question exposes how much mathematical knowledge depends on human surveyability, and how computer verification is gradually replacing it.
 
@@ -99,7 +101,7 @@ If mathematical structures exist independently, most presumably lie beyond human
 
 ## Kant's Mathematical Sublime
 
-Kant distinguished two modes of apprehension: *mathematical estimation* (counting, measuring) and *aesthetic comprehension* (grasping as a whole). Mathematical apprehension has no limit—numbers extend to infinity. But aesthetic comprehension does.
+Kant distinguished two modes of estimating magnitude: *mathematical estimation* (by numbers) and *aesthetic estimation* (in intuition, by eye). Mathematical estimation has no maximum—numbers extend to infinity. Aesthetic estimation does: *apprehension* can go on to infinity, but *comprehension* soon reaches a maximum.
 
 The "mathematical sublime" names what happens when we try to comprehend vastly large magnitudes. Imagination strives toward infinity but fails to capture boundlessness in bounded representation. We can count indefinitely; we cannot hold infinity in intuitive grasp. The failure produces a distinctive feeling: displeasure at imagination's inability to encompass the infinite, combined with pleasure at recognizing a supersensible rational capacity that exceeds sensory intuition. Kant saw this as revelatory—our cognitive limits disclose something about the architecture of mind itself.
 
@@ -179,4 +181,4 @@ Current evidence suggests none of these obtains. The mathematical void persists 
 9. Gödel, K. (1947). "What is Cantor's Continuum Problem?" *American Mathematical Monthly*, 54(9), 515-525.
 10. Gödel, K. (1995). *Collected Works, Vol. III: Unpublished Essays and Lectures*. Ed. S. Feferman et al. Oxford University Press.
 11. Aflalo, T.N. & Graziano, M.S.A. (2008). "Four-Dimensional Spatial Reasoning in Humans." *Journal of Experimental Psychology: Human Perception and Performance*, 34(5), 1066-1077.
-12. Reed, M.M. & Reed, J.E. (2025). "Human comprehension of 4-dimensional rotation." *Journal of Emerging Investigators*.
+12. Reed, I. & Reed, K. (2025). "Human comprehension of 4-dimensional rotation." *Journal of Emerging Investigators*.

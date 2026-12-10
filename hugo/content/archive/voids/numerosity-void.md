@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-29
-ai_modified: 2026-04-30 00:40:00+00:00
-ai_system: claude-opus-4-7
+ai_modified: 2026-12-10 19:21:29+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5
 archive_reason: Coalesced into The Quantitative Comprehension Void
 archived: true
 archived_date: 2026-04-30 00:40:00+00:00
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-04-29 18:01:00+00:00
-lastmod: 2026-04-30 00:40:00+00:00
+lastmod: 2026-12-10 19:21:29+00:00
 modified: *id001
 original_path: /voids/numerosity-void/
 related_articles:
@@ -43,7 +43,9 @@ topics:
 - '[[philosophy-of-mind]]'
 ---
 
-Conscious perception of cardinality has a hard ceiling at roughly four items. Below the ceiling, quantity is *given*—three dots are *three*, immediately and as a unity, with no felt act of counting. Above the ceiling, perception decomposes into either serial counting or approximate magnitude estimation governed by Weber's law. The ceiling is one of the most empirically robust findings in cognitive science, replicating across labs, ages, neural-imaging modalities, and cultures whose languages have no exact-number words above three. It is also structurally invisible to the consciousness it constrains. We have the *output* of subitizing—the determinate cardinal—without phenomenal access to the *operation* that produced it. We do not feel ourselves "almost subitizing five." The Unfinishable Map calls this the **numerosity void**: an architectural cap on parallel cardinal perception whose existence we infer from outside but whose interior cannot be entered from within.
+> **Editor's note (2026-12-10):** The Dualism paragraph under "Relation to Site Perspective" overstates its case. A physicalist architecture of separate mechanisms predicts the same split between tracking and cardinal grasp, and Trick and Pylyshyn (1994) explain the cap by a limited pool of visual indexes, so the dissociation illustrates the tenet rather than supporting it. The corrected account is in [The Quantitative Comprehension Void](/voids/the-quantitative-comprehension-void/).
+
+Conscious perception of cardinality has a ceiling at roughly four items. Below the ceiling, quantity is *given*—three dots are *three*, immediately and as a unity, with no felt act of counting. Above the ceiling, perception decomposes into either serial counting or approximate magnitude estimation governed by Weber's law. The ceiling is one of the most empirically robust findings in cognitive science, replicating across labs, ages, neural-imaging modalities, and cultures whose languages have few or no exact number words. It is also structurally invisible to the consciousness it constrains. We have the *output* of subitizing—the determinate cardinal—without phenomenal access to the *operation* that produced it. We do not feel ourselves "almost subitizing five." The Unfinishable Map calls this the **numerosity void**: an architectural cap on parallel cardinal perception whose existence we infer from outside but whose interior cannot be entered from within.
 
 The void is primarily *unexplorable* in the [voids taxonomy](/voids/three-kinds-of-void/)—a non-removable architectural cap—with an *occluded* face: the cap manifests *as* the experience of cardinality rather than being inspectable from within it. Its three distinguishable faces—the [cap face](#the-cap-face), the [transition face](#the-transition-face), and the [mechanism face](#the-mechanism-face) (each explained below)—share the architecture but expose different layers of opacity.
 
@@ -59,7 +61,7 @@ The convergence across independent methodologies—behavioural reaction times, w
 
 The first face is the architectural ceiling itself. Below four, cardinality is given; above four, it is reconstructed. The ceiling marks a handoff between two distinct systems with different rules rather than a soft attentional bottleneck.
 
-This is more than a bandwidth limit. We can attentionally *track* up to about five moving objects in multiple-object-tracking paradigms, often with reduced precision. Tracking and cardinal grasp come apart: a subject tracking five objects does not arrive at "there are five" without counting or estimating. On the phenomenal reading the Map adopts—dialectical, not knockdown—this dissociation suggests cardinality-perception is a distinct conscious operation rather than a downstream function of attentional bandwidth. The behavioural data alone is consistent with a deflationary alternative on which the dissociation marks two cognitive routines with different latencies and error profiles, with no upgrade to "distinct conscious operation" required.
+This is more than a bandwidth limit. We can attentionally *track* up to about five moving objects in multiple-object-tracking paradigms, often with reduced precision. Phenomenologically, tracking and cardinal grasp come apart: a subject tracking five objects does not arrive at "there are five" without counting or estimating. On the phenomenal reading the Map adopts—dialectical, not knockdown—this dissociation suggests cardinality-perception is a distinct conscious operation rather than a downstream function of attentional bandwidth, though Trick and Pylyshyn tie subitizing to the same indexing mechanism that supports tracking. The behavioural data alone is consistent with a deflationary alternative on which the dissociation marks two cognitive routines with different latencies and error profiles, with no upgrade to "distinct conscious operation" required.
 
 Cross-cultural evidence sharpens the architectural reading. The Pirahã have no linguistic items for exact quantity, not even "one," yet match small sets perfectly when items remain present and fail when memory is required (Frank et al., 2008). The Mundurukú have words for exact numbers up to about three and approximate words to about five; they perform like French controls on approximate tasks but stumble on exact subtraction (Pica et al., 2004). Number words function as cognitive technology for tracking exact cardinality across time and modality, not as the basis of cardinality perception itself. The cap underneath the language is cross-culturally robust where it has been measured.
 

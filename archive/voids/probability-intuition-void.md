@@ -4,7 +4,7 @@ description: "Human+AI exploration of why genuine randomness and probabilistic r
 created: 2026-02-03
 modified: 2026-02-07
 human_modified: null
-ai_modified: 2026-03-23T12:23:00+00:00
+ai_modified: 2026-12-10T19:21:29+00:00
 last_deep_review: 2026-03-15T13:19:00+00:00
 draft: false
 topics:
@@ -28,7 +28,7 @@ related_articles:
   - "[[compound-failure-signatures]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-02-03
 last_curated: null
 archived: true
@@ -44,9 +44,9 @@ The probability intuition void is a mixed void in the [[three-kinds-of-void|taxo
 
 ## The Evidence for Architectural Limits
 
-Kahneman and Tversky's foundational research identified systematic heuristics—representativeness, availability, anchoring—that distort probabilistic judgment. These are not occasional slips but default cognitive operations. People judge "the probability of an uncertain event, or a sample, by the degree to which it is... similar in essential properties to its parent population" (Tversky & Kahneman 1974). We assess probability by narrative plausibility rather than statistical base rates.
+Kahneman and Tversky's foundational research identified heuristics—representativeness, availability, anchoring—that are "highly economical and usually effective" but "lead to systematic and predictable errors" (Tversky & Kahneman 1974). People judge "the probability of an uncertain event, or a sample, by the degree to which it is... similar in essential properties to its parent population" (Kahneman & Tversky 1972). We assess probability by narrative plausibility rather than statistical base rates.
 
-The "law of small numbers" illustrates the depth of this limitation. People regard small samples as highly representative of populations, failing to recognize that variance increases dramatically with smaller sample sizes. In the classic hospital problem, most people cannot identify that a smaller hospital will show more extreme daily ratios of boys to girls born—the intuition that "samples represent populations" overrides understanding of statistical variance. Crucially, this error persists among trained researchers: "The believer in the law of small numbers... overestimates the amount of information about the population contained in small samples" (Tversky & Kahneman 1971).
+The "law of small numbers" illustrates the depth of this limitation. People regard small samples as highly representative of populations, failing to recognize that variance increases dramatically with smaller sample sizes. In the classic hospital problem, most people cannot identify that a smaller hospital will show more extreme daily ratios of boys to girls born—the intuition that "samples represent populations" overrides understanding of statistical variance. Crucially, this error persists among trained researchers: "acquaintance with formal logic and with probability theory does not extinguish erroneous intuitions" (Tversky & Kahneman 1971).
 
 The conjunction fallacy demonstrates that narrative coherence trumps logical structure. In the famous "Linda problem," participants judge "Linda is a bank teller and active in the feminist movement" as more probable than "Linda is a bank teller"—despite the latter logically including the former. Adding details makes a scenario feel more probable by making it more vivid, even though each additional constraint mathematically reduces probability. This error is systematic across populations, not random noise.
 
@@ -56,7 +56,7 @@ These failures are not mere ignorance. Kahneman reports that statistical trainin
 
 Why are human minds structured this way? The evolutionary mismatch hypothesis provides a compelling explanation. Human psychological mechanisms evolved for ancestral environments where sequential frequency-counting—tracking how often events occurred in direct experience—was sufficient. Abstract probability manipulation provided no survival advantage. The [[fitness-beats-truth|fitness-beats-truth theorem]] formalises this: natural selection favours fitness-tuned perception over veridical perception, so our probability intuitions were never optimised for accuracy.
 
-Gigerenzer and Hoffrage's research reveals a crucial asymmetry: humans reason correctly about probability when information is presented as natural frequencies rather than percentages. In their 1995 study, correct Bayesian reasoning roughly tripled when problems used frequency format versus standard probability format. The evolutionary logic is straightforward: sequential frequency-counting was the format available to ancestral minds, and our cognitive machinery is calibrated accordingly (Gigerenzer & Hoffrage 1995). We process "3 out of 100" readily but fail when the same information is presented as "3%."
+Gigerenzer and Hoffrage's research reveals a crucial asymmetry: humans reason correctly about probability when information is presented in frequency formats rather than percentages. In their 1995 study, correct Bayesian reasoning roughly tripled when problems used frequency format versus standard probability format. The evolutionary logic is straightforward: sequential frequency-counting was the format available to ancestral minds, and our cognitive machinery is calibrated accordingly (Gigerenzer & Hoffrage 1995). We process "3 out of 100" readily but fail when the same information is presented as "3%."
 
 Probability and percentages are recent representational formats—products of the seventeenth century. Our minds are roughly 300,000 years old; probability theory is 400 years old. The mismatch between ancestral cognitive equipment and modern representational demands explains the structured pattern of our failures.
 
@@ -135,3 +135,4 @@ The probability intuition void connects to the Map's [[tenets]] in several ways.
 6. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 7. Kahneman, D. (2011). *Thinking, Fast and Slow*. Farrar, Straus and Giroux.
 8. Li, N. P., van Vugt, M., & Colarelli, S. M. (2018). "The Evolutionary Mismatch Hypothesis: Implications for Psychological Science." *Current Directions in Psychological Science*, 27(1), 38-44.
+9. Kahneman, D. & Tversky, A. (1972). "Subjective Probability: A Judgment of Representativeness." *Cognitive Psychology*, 3(3), 430-454.

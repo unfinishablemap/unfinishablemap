@@ -4,7 +4,7 @@ description: "Human+AI exploration of why cosmic distances, deep time, and large
 created: 2026-02-02
 modified: 2026-02-03
 human_modified: null
-ai_modified: 2026-08-03T11:43:35+00:00
+ai_modified: 2026-12-10T19:21:29+00:00
 last_deep_review: 2026-03-15T02:21:00+00:00
 draft: false
 topics:
@@ -22,7 +22,7 @@ related_articles:
   - "[[phenomenology-of-the-edge]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-02-02
 last_curated: null
 archived: true
@@ -38,17 +38,17 @@ The scale void is a mixed void in the [[three-kinds-of-void|taxonomy]]—partly 
 
 ## The Evidence for Architectural Limits
 
-Roughly fifty percent of educated adults, when asked to place one million on a number line between one thousand and one billion, put it somewhere in the middle. The correct position is almost touching one thousand—a billion is a thousand millions. This is not failure of mathematical education. It reveals that beyond a certain point, the brain processes large numbers as categories rather than quantities. "Million" and "billion" become markers meaning "very big" rather than graspable magnitudes with a thousandfold difference between them.
+Roughly fifty percent of adult Americans in one study (Landy, Silbert & Goldin 2013), when asked to place one million on a number line between one thousand and one billion, put it somewhere in the middle. The correct position is almost touching one thousand—a billion is a thousand millions. This is not failure of mathematical education. The study's authors conclude that the surface structure of number words "can heavily influence" such judgments. "Million" and "billion" become neighboring steps in a count list rather than graspable magnitudes with a thousandfold difference between them.
 
-Research suggests this categorical processing is hardwired (Resnick et al. 2017). Elizabeth Toomarian, a cognitive neuroscientist studying numerical cognition, observes: "Our brains are evolutionarily very old and we are pushing them to do things that we've only just recently conceptualized" (Toomarian & Hubbard 2018). The problem is not that we lack the right metaphors but that the brain's number-processing systems evolved for counting prey animals, tracking tribal alliances, and estimating distances we could walk in a day—an [[biological-cognitive-closure|evolutionary mismatch]] (Li, van Vugt & Colarelli 2018). Billions of years, light-years, and trillions of dollars fall so far outside the ancestral problem-space that our intuitions offer no purchase.
+Research suggests estimates of such magnitudes can be improved by hierarchical-alignment training (Resnick et al. 2017). Elizabeth Toomarian, an educational neuroscientist studying numerical cognition, told NPR in 2024: "Our brains are evolutionarily very old, and we are pushing them to do things that we've only just recently conceptualized." The problem is not that we lack the right metaphors but that the brain's number-processing systems evolved for counting prey animals, tracking tribal alliances, and estimating distances we could walk in a day—an [[biological-cognitive-closure|evolutionary mismatch]] (Li, van Vugt & Colarelli 2018). Billions of years, light-years, and trillions of dollars fall so far outside the ancestral problem-space that our intuitions offer no purchase.
 
-Deep time presents a particularly stark example. Despite over a century of geological knowledge, popular intuition about Earth's 4.5-billion-year age remains systematically distorted. This is not merely a failure of science communication. Temporal experience itself resists extension. Husserl's phenomenological analysis (1991) reveals that the "subjective present"—the window of temporal experience—extends over only a few hundred milliseconds to a few seconds. We cannot *experience* an hour as a unified whole, only conceptualize it. Deep time is not merely too large to imagine; it is categorically different from experienced time.
+Deep time presents a particularly stark example. Despite over a century of geological knowledge, popular intuition about Earth's 4.5-billion-year age remains systematically distorted. This is not merely a failure of science communication. Temporal experience itself resists extension. Pöppel's experimental work (2009) finds that "subjective presence"—the window of temporal experience—extends over only about two to three seconds. We cannot *experience* an hour as a unified whole, only conceptualize it. Deep time is not merely too large to imagine; it is categorically different from experienced time.
 
 ## Kant and the Sublime
 
 Immanuel Kant provided the most precise phenomenological analysis of this limit in his account of the *mathematical sublime*. When we encounter immense size or quantity that defies comprehension—the vastness of the universe, endless oceanic expanse—a distinctive experience arises.
 
-Kant distinguished between mathematical *apprehension* (which has no limit—concepts extend to infinity) and aesthetic *comprehension* (which reaches a maximum). We can *think* "a billion light-years" but cannot *intuit* it—cannot hold it in imagination as a unified whole. The failure of imagination to match reason's demand for totality produces what Kant called a "rapid alternation between the fear of the overwhelming and the peculiar pleasure of seeing that overwhelming overwhelmed."
+Kant distinguished between mathematical estimation (which has no maximum—numbers extend to infinity) and aesthetic estimation, in which *apprehension* can go on to infinity but *comprehension* reaches a maximum. We can *think* "a billion light-years" but cannot *intuit* it—cannot hold it in imagination as a unified whole. The failure of imagination to match reason's demand for totality produces what Kant called a "rapid alternation between the fear of the overwhelming and the peculiar pleasure of seeing that overwhelming overwhelmed."
 
 This alternation is phenomenologically distinct. Looking up at a clear night sky, one feels simultaneously insignificant (scale overwhelms) and somehow triumphant (we can *know* we are insignificant—a feat requiring reason that exceeds the overwhelming). The experience is disorienting precisely because it reveals a split within consciousness: conceptual faculties that extend without limit and perceptual-imaginative faculties that reach a ceiling.
 
@@ -113,5 +113,6 @@ That incomprehensibility is a fact about us rather than about the branching, and
 2. Li, N. P., van Vugt, M., & Colarelli, S. M. (2018). "The Evolutionary Mismatch Hypothesis: Implications for Psychological Science." *Current Directions in Psychological Science*, 27(1), 38-44.
 3. Resnick, I., et al. (2017). "Dealing with Big Numbers: Representation and Understanding of Magnitudes Outside of Human Experience." *Cognitive Science*, 41(4), 1020-1041.
 4. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
-5. Husserl, E. (1991). *On the Phenomenology of the Consciousness of Internal Time*. Trans. John Brough. Kluwer.
-6. Toomarian, E. Y., & Hubbard, E. M. (2018). "On the genesis of spatial-numerical associations: Evolutionary and cultural factors co-construct the mental number line." *Neuroscience & Biobehavioral Reviews*, 90, 59-78.
+5. Pöppel, E. (2009). "Pre-semantically defined temporal windows for cognitive processing." *Philosophical Transactions of the Royal Society B*, 364(1525), 1887-1896.
+6. Barber, R. (Host). (2024, January 3). "Why big numbers break our brains" [Interview with Elizabeth Toomarian]. *Short Wave*, NPR.
+7. Landy, D., Silbert, N., & Goldin, A. (2013). "Estimating large numbers." *Cognitive Science*, 37(5), 775-799.
