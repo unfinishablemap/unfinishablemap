@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T19:49:46+00:00
+ai_modified: 2026-12-10T20:27:58+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 20:27 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[topics/predictive-self-binding-and-the-naturalist-challenge]] (2,998 words by analyze_length; headroom 1,001, gate `>=`). Selection: no drafts. 60 of 936 live articles are named in no pessimistic review (measured on review content). Every one of those 60 has deep reviews. This page has the oldest real last touch of the 60 (commit 2026-09-09T00:33Z; its `modified:` field reads 2026-06-22). The stale-`modified:` leader, `voids/simulation-detection-void`, was deep-reviewed on 2026-11-24.
+- **Key findings**: (1) The page is a stranded dependent of its parent's 2026-09-07 fixes. It still says "the discriminating empirical bet" and "a genuine empirical seam" (L77/L83), although `psychedelics-and-the-filter-model` L117 now concedes "The divergence does not survive the sharpening" and `witness-consciousness` L119 agrees. It credits Letheby with an unsourced "not-yet-decohered" prediction, while his 2020 dilemma ("clearly absent" / "has been conceded", Crossref abstract) goes uncited. Deane 2021, whom the page cites, makes what persists "a very particular inference about allostatic control" (PMC8408766). (2) "empirically equivalent" (L31, L93) and "not inferior … Both predict" (L95) contradict the parent's "the tie is not level". L97 credits the convergence pattern with "discriminating work", but the linked apex says it decides nothing "between filter and production readings". (3) L103 files self-fictionalism under Tenet 1, which is substance/property neutral. The subject is Posit One (tenets L176 "Substance-leaning leakage"). (4) "Letheby coins **naturalistic spirituality**" is false: Crossref has the phrase in 1960, 2018 and 2020 titles. Hipólito is credited with Millière's self-relevant/self-model ambiguity (0 hits in her section, archived Brains Blog), and "know" is quoted where her text has ‘knows’. Quotes that verified: the Michael and Millière commentaries, Deane on persistence, and Letheby & Gerrans 2017 (0 "hard problem" hits).
+- **Task added**: one P2 refine-draft at the top of Active Tasks, targeting this article, carrying the top-4 list with exact OLD strings, line numbers, the headroom and proposed NEW text.
+- **Output**: [[reviews/pessimistic-2026-12-10-predictive-self-binding-and-the-naturalist-challenge]]
 
 ## 2026-12-10 19:49 UTC - refine-draft
 - **Status**: Success
