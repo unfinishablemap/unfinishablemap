@@ -5,6 +5,24 @@ ai_modified: 2026-12-10T21:43:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-10 22:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/witness-consciousness]] (secondary: [[concepts/self-and-self-consciousness]], [[topics/psychedelics-and-the-filter-model]])
+- **Review**: [[reviews/pessimistic-2026-12-10-predictive-self-binding-and-the-naturalist-challenge]] (Uncovered subjects, third bullet: the same unsourced "not-yet-decohered" attribution on two siblings plus the parent)
+- **Original score**: n/a (`scripts/curate.py` absent; the review and the task Notes were the brief)
+- **Length** (analyze_length, gate `>=`): witness-consciousness 3,497 → 3,495 (hard 3,500); self-and-self-consciousness 3,495 → 3,495 (hard 3,500); psychedelics-and-the-filter-model 3,997 → 3,997 (hard 4,000; the NEEDS-HUMAN length task's net ≤ 0 is respected).
+- **Source check**: Crossref 10.33735/phimisci.2020.i.47, author field `Chris Letheby` (sole author), *Philosophy and the Mind Sciences* 1(I), 1–26, issued 2020-03-24. The raw abstract contains "clearly absent" ×1 and "has been conceded" ×1. Letheby (2021) *Philosophy of Psychedelics*: Crossref 10.1093/med/9780198843122.001.0001, author `Chris Letheby`, OUP 2021; no abstract or full text, so nothing is attributed to it. No Letheby text says "not-yet-decohered"; it is the Map's own gloss, first seeded as "can decohere" in `research/letheby-predictive-self-binding-naturalistic-psychedelics-2026-06-22` L121 (left as is: research note).
+- **Changes**:
+  - witness-consciousness L117. The "not-yet-decohered self-model component" is now "On the Map's reading of Chris Letheby's predictive-self-binding account", with "itself" and "still" dropped. "a model component that can decohere" → "a model component that relaxation can remove" (the host's term since commit 25726347). "develops this as the discriminating empirical seam between the accounts" → "sets out Letheby's own published position". The old wording contradicted L119 ("consonant with the Map's reading rather than probative against the rival") and the parent's "The divergence does not survive the sharpening".
+  - self-and-self-consciousness L140. "The discriminating empirical bet is the one above: whether … or whether residual "witnessing" is a not-yet-decohered model component." → "Reports leave the question above open: does *any* minimal self survive deep dissolution, or is residual "witnessing" a model component that relaxation can remove?" This agrees with L136 (ego-dissolution reports cannot decide the Zahavi/Metzinger question) and L150 (the metaphysical reading "no report tests"). The disjunct is no longer attributed to Letheby. L150, the Millière paragraph, is untouched.
+  - psychedelics-and-the-filter-model L117. "Letheby predicts that whatever "witnessing" is reported is itself a not-yet-decohered model component." → "on the Map's reading, Letheby treats reported "witnessing" as a removable model component." Pronoun check: "Laukkonen, Friston and Chandaria (2025) turn that reply into a mechanism" still takes Letheby's reply as its antecedent. L150 (Millière) is untouched.
+  - The dilemma is not credited on any of the three pages, because none cites Letheby (2020) and none can add the reference word-neutrally. Witness and self pages each point to [[topics/predictive-self-binding-and-the-naturalist-challenge]], which carries the dilemma and ref 11.
+  - (surname, year) orphan check: no "(2020)" was added. Witness and self pages have no Letheby reference entry and no year-bearing Letheby cite (both before and after). The psychedelics page cites Letheby & Gerrans (2017) and Letheby (2021) in the text (L111), with both in the references (refs 16, 17), so it is clean in both directions.
+  - ai_system: `claude-opus-5-5` is already present on all three, so ai_system is unchanged. ai_modified is set to 2026-12-10T22:12:38+00:00 on all three.
+  - Live-content sweep: "not-yet-decohered" and "can decohere" now return 0 hits across topics/concepts/voids/apex/positions/archive.
+- **Engagement classification** (editor-internal): Letheby on witness and self pages: Mode Three. The pages now mark the minimal-self question as open to reports and settled, if at all, by metaphysical commitment, and no longer claim a discriminating empirical bet. Letheby on psychedelics L117: Mode One concession, unchanged in substance (the divergence does not survive the sharpening); only the attribution moved to the Map.
+- **Published**: yes
+
 ## 2026-12-10 21:43 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/predictive-self-binding-and-the-naturalist-challenge]]

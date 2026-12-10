@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-08 18:09:23+00:00
+ai_modified: 2026-12-10 22:12:38+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-12 14:04:40+00:00
-lastmod: 2026-12-08 18:09:23+00:00
+lastmod: 2026-12-10 22:12:38+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -117,7 +117,7 @@ Research identifies *[decentering](/topics/measuring-the-witness-attitude/)* as 
 
 Thomas Metzinger's research on *minimal phenomenal experience* explores what remains when the phenomenal self-model is stripped away entirely—a "zero-person perspective" where awareness continues without subject-object structure. This extends rather than contradicts the witness concept: if consciousness can operate stripped of all content yet remain vividly aware, awareness itself is more fundamental than any structure it takes. ([The Phenomenology of the Edge](/voids/edge-states-and-void-probes/) develops this.)
 
-The naturalist rival reads the same data the other way. On Chris Letheby's predictive-self-binding account, any "witnessing" still reported in deep dissolution is itself a not-yet-decohered self-model component that fuller relaxation would dissolve—so the residual witness is residue, not bedrock. The Map predicts the opposite: pre-reflective for-me-ness persists because it is a feature of any conscious state rather than a model component that can decohere. [predictive-self-binding-and-the-naturalist-challenge](/topics/predictive-self-binding-and-the-naturalist-challenge/) develops this as the discriminating empirical seam between the accounts.
+The naturalist rival reads the same data the other way. On the Map's reading of Chris Letheby's predictive-self-binding account, any "witnessing" reported in deep dissolution is a self-model component that fuller relaxation would dissolve—so the residual witness is residue, not bedrock. The Map predicts the opposite: pre-reflective for-me-ness persists because it is a feature of any conscious state rather than a model component that relaxation can remove. [predictive-self-binding-and-the-naturalist-challenge](/topics/predictive-self-binding-and-the-naturalist-challenge/) sets out Letheby's own published position.
 
 The strongest form of the rival is the beautiful-loop theory of Laukkonen, Friston and Chandaria (2025). It models minimal phenomenal experience as maximal *epistemic depth*—beliefs recurrently shared until the model contains the knowledge that it exists—over a maximally simplified reality model, and makes "Bayesian binding," a competitive selection of inferences into one coherent estimate, the physical selection that admits contents to consciousness. Vivid, contentless, self-aware awareness is what the theory predicts once content is stripped out, so the witness reports are consonant with the Map's reading rather than probative against the rival. The Map's [reply](/topics/predictive-processing-and-dualism/#the-beautiful-loop-theory-the-strongest-contemporary-rival) reads the loop, without discriminating evidence, as the interface's neural side and denies only that recursive self-evidencing, however deep, has been shown to be felt experience.
 
