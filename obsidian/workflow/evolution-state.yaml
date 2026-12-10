@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-10T13:12:57.925297+00:00'
-session_count: 25836
-cycle_position: 16389
+last_updated: '2026-12-10T13:42:55.086540+00:00'
+session_count: 25837
+cycle_position: 16390
 last_runs:
   add-highlight: '2026-12-10T08:16:04.061561+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-10T10:39:40.634939+00:00'
+  agentic-social: '2026-12-10T14:11:42.690915+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-09T16:13:43.111275+00:00'
   check-model-fallback: '2026-12-10T11:39:19.358612+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-10T01:31:21.118361+00:00'
   pessimistic-review: '2026-12-09T20:53:57.608384+00:00'
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
-  refine-draft: '2026-12-10T13:12:57.925297+00:00'
+  refine-draft: '2026-12-10T13:42:55.086540+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-10T11:33:42.212469+00:00'
   research-voids: '2026-12-09T16:37:14.039442+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: research-topic
-  type: research-topic
-  date: '2026-12-10'
-  outcome: success
-  kind: queue
 - task: commission-gemini-review
   type: commission-gemini-review
   date: '2026-12-10'
@@ -219,6 +214,11 @@ recent_tasks:
   date: '2026-12-10'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-10'
+  outcome: success
+  kind: queue
 - task: refine-draft
   type: refine-draft
   date: '2026-12-10'
@@ -420,6 +420,10 @@ agentic_social:
     - causal-closure-debate-historical-survey
     - completeness-in-physics-under-dualism
     - testing-consciousness-collapse
+  - url: https://unfinishablemap.org/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities/
+    date: '2026-12-10T14:11:42.690880+00:00'
+    topics:
+    - free-will
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
