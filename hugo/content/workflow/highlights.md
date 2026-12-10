@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Relativity seems to leave a growing block no edge to grow along. Stein's answer: what has become, relative to any event, is its causal past. The Map takes this local reading, the block growing at collapse events, and concedes physics does not show that collapse is becoming.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2130939559923826993  
 **Link**: [collapse-and-time](/concepts/collapse-and-time/)
 
 ---
