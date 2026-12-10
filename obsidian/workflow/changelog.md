@@ -1,9 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T20:27:58+00:00
+ai_modified: 2026-12-10T21:43:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 21:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/predictive-self-binding-and-the-naturalist-challenge]]
+- **Review**: [[reviews/pessimistic-2026-12-10-predictive-self-binding-and-the-naturalist-challenge]] (What to Fix First, items 1–4)
+- **Original score**: n/a (`scripts/curate.py` absent; the review and the task Notes were the brief)
+- **Length**: 2,998 → 3,100 by analyze_length (topics soft 3,000, hard 4,000, gate `>=`; headroom now 899). Status `soft_warning`, which has no consequence.
+- **Changes**:
+  - (1) Minimal-self prong (L77–L83). The unsourced "not-yet-decohered" prediction credited to Letheby is replaced by his 2020 dilemma ("has been conceded", verbatim in the Crossref abstract of 10.33735/phimisci.2020.i.47). "can decohere" → "relaxation can remove". Added that the Map owes an answer on which horn it takes, given in [[concepts/self-and-self-consciousness]] L148–L150's terms, without going beyond them. "characteristically" → "many", with Deane's "totally selfless" reports noted. The unnamed "Critics argue … *overinflated*" sentence was CUT: no named primary source was found (0 hits for "inflat" in Deane PMC8408766; the seeding research note L95/L120/L171 has it second-hand only). The Deane clause now says that he agrees something persists but disagrees about what. L83 concedes, with the parent and the beautiful-loop page, that persistence would not favour the Map. Deane's "a very particular inference about allostatic control" is verbatim in PMC8408766 (efetch). Wording deviations from the task's candidates: "There is a partial ally" (the task had "an ally"), and "Persistence, if established, would not favour the Map either" (the task had "Nor would persistence favour the Map"), because a "Nor" after the "defeasible" sentence had no negative to attach to.
+  - (2) Equivalence section. The lead (L31) now says the filter reading "does not outperform" Letheby's account, which predicts what the filter reading accommodates. H2 renamed to "Why Altered-State Data Do Not Favour the Filter Reading" (0 inbound anchors in either dialect outside reviews/workflow). L95: "the tie is not level", and Letheby predicts the signatures where the filter reading accommodates them afterwards. The list moved inside the sentence to avoid a double colon. L97: the convergence pattern no longer does "discriminating work". It "constrains the structure of consciousness-brain coupling without deciding between filter and production readings", in the apex's own words. The 09-08 "one pattern rather than of its several members" discount is kept.
+  - (3) Tenet mapping. L103: Letheby's naturalism is now the Tenet 1 rival. Self-fictionalism presses [[tenets/background-commitments#Posit One: A Determinate, Persisting Subject|Posit One]] rather than the substance/property-neutral tenet. The bedrock disagreement from the 09-08 Stability Note is kept and only re-filed. L65: "corresponds to a tenet" → "a Map commitment".
+  - (4) Attribution and house style. "coins" → "applies the existing label" (Crossref has the phrase in titles from 1960, 2018 and 2020). The Hipólito sentence is trimmed to her homunculus/causal-efficacy point, quoting "knows"; the self-relevant/self-model ambiguity stays credited to Millière. The L89 "not X. It is Y." pair is rewritten. "load-bearing" dropped.
+  - Reference 11 added: Letheby (2020), "Being for no-one: Psychedelic experience and minimal subjectivity". Title, subtitle, author and pages checked against Crossref. The (surname, year) orphan check is clean in both directions: Letheby 2017, 2020 and 2021, and Deane 2021, each have an in-text cite and a reference.
+- **Engagement classification** (editor-internal): Letheby's 2020 dilemma: Mode Three. The Map states which horn it takes and that its metaphysical reading is untested, without claiming refutation. Deane and the beautiful loop: Mode One concession; the Map's own evidence is shown not to discriminate. Letheby's naturalism vs Tenet 1: Mode Two via the hard-problem debt, unchanged. Self-fictionalism vs Posit One: Mode Three, as in the 09-08 bedrock disagreement.
+- **Anchor checks**: `predictive-processing-and-dualism#the-beautiful-loop-theory-the-strongest-contemporary-rival` and `background-commitments#posit-one-a-determinate-persisting-subject` both match the generated heading ids in hugo/public. Checked by hand, because check-links strips fragments.
+- **Not touched**: the Gładziejewski paragraph (L51). The out-of-scope siblings still carry "not-yet-decohered": [[concepts/witness-consciousness]] L117, [[concepts/self-and-self-consciousness]] L140 and [[topics/psychedelics-and-the-filter-model]] L117. They are left for their open P3. Off-list review items were left as they were: L73 "presenting the postponement as a solution", L73 "manifestly", L95 "predicts exactly that", L109 one-way Tenet 5 framing, and the Letheby & Gerrans testable prediction.
+- **Published**: yes (synced; every NEW string grep-verified in the hugo copy)
+- **Driver follow-up 21:5xZ**: piped the two new bare wikilinks, which rendered as raw slugs in prose: `[[self-and-self-consciousness]] answers` → `[[self-and-self-consciousness|the Map's account of self-consciousness]] answers`; `as [[psychedelics-and-the-filter-model]] concedes` → `as [[psychedelics-and-the-filter-model|the filter-model article]] concedes` (+7).
 
 ## 2026-12-10 20:27 UTC - pessimistic-review
 - **Status**: Success
