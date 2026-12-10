@@ -1,14 +1,40 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 05:23:56+00:00
+ai_modified: 2026-12-10 06:23:25+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 05:23:56+00:00
+lastmod: 2026-12-10 06:23:25+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-10 06:23 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon ("Neon High" + Deep Research, 69 sources used). Collected about 06:12Z via `collect-gemini-review`, 1h56m after the 04:16Z commission.
+  - The report rendered in the immersive side panel; the readiness check passed (no stop button, one h1-bearing panel, 41,655 chars).
+  - The body was walked to markdown in page JS and read back through `get_page_text`. A whitespace-normalised hash agreed in-page and on disk for the whole body and all 15 heading blocks.
+  - Two cross-origin chart iframes are marked as omitted. The 69-entry sources list was appended.
+- **File**: [outer-review-2026-12-10-gemini-4-neon](/reviews/outer-review-2026-12-10-gemini-4-neon/)
+- **Subject**: `concepts/cotard-delusion` (3,495/3,500 by analyze_length), reused from the 02:12Z ChatGPT commission. This is the third leg of the cycle.
+- **Claims verified**:
+  - 20 DOIs in Crossref, all real with matching authors.
+  - PubMed abstracts: Edelstyn 2025, Restrepo-Martínez 2019, Ramirez-Bermudez 2010, Huarcaya-Victoria 2020, Akahane 2024, Koreki 2023, Tomasetti 2020.
+  - OpenAlex abstracts: Knappik, Millière 2025, Bradley 2024, Lane 2020, Billon 2023 *Ergo*, Corlett & Fletcher 2021, Nomura 2024.
+  - Edelstyn 2025 accepted-manuscript full text, grep-checked (paraphrase only).
+- **High-value findings**:
+  - The Restrepo-Martínez PET case is body nihilism, and its depersonalisation remitted with the delusion. L54's two-factor gloss is strained, and the passage is a recommended funding cut.
+  - "The one direct test" (L48) is stale: Edelstyn 2025 is a second controlled test with a mixed result. Gemini's "external, >2 SD, exact inverse" is a FALSE ALARM; the >2 SD figure is the depression-inventory score.
+  - Tomasetti 2020 supplies a peer-reviewed DSM-5/ICD statement.
+  - Millière 2025's dilemma against the constitutive claim is unengaged anywhere on the Map.
+  - The Cotard L56 Knappik gloss softens his denial of a global feature.
+- **False alarms**: Lane 2020 as a deflationary ally; "Billon frozen at 2016"; the Corlett challenge "never mentioned" (the Capgras page engages it); the Tenet 4 "claim"; disclosed second-hand sources as "malpractice"; "framework-internal weight".
+- **Tasks generated**: 1 new P2 (todo L9451, `concepts/self-and-self-consciousness` L148, Millière 2025). Three addenda:
+  - P1 L9355: third-reviewer convergence on items 5, 7, 9 and 10; DSM-5 optional; "one direct test" promoted to must-fix; new item 11 on Restrepo-Martínez; the Tenet 4 clause as an optional cut.
+  - P1 L9374: convergence on items 1, 6 and 7.
+  - P2 L9420: the Knappik re-gloss.
+- **Convergence**: all three reviewers on Ramirez-Bermudez, the content-general prediction, "hardest test", the unread Gerrans 2024 and DSM-IV. Two reviewers on L64 report/position, "at most suggestive", "one direct test" and the architecture-tier restatement.
 
 ## 2026-12-10 05:23 UTC - outer-review
 - **Status**: Success
