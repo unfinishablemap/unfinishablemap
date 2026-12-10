@@ -4,7 +4,7 @@ description: "Human-AI inquiry into whether cognitive blind spots are evolutiona
 created: 2026-02-24
 modified: 2026-09-28
 human_modified:
-ai_modified: 2026-10-22T19:49:49+00:00
+ai_modified: 2026-12-10T23:18:43+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -23,7 +23,7 @@ related_articles:
   - "[[limits-reveal-structure]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-02-24
 last_curated:
 archived: true
@@ -51,11 +51,11 @@ The FBT theorem addresses perception, but adaptive limits extend across the full
 
 **Strategic self-opacity.** Robert Trivers argues that self-deception evolved to facilitate interpersonal deception: "we deceive ourselves the better to deceive others" (Trivers & von Hippel 2011). This requires that some truths be actively hidden from consciousness — not merely unperceived but suppressed. The architecture of social cognition includes internal information barriers.
 
-**Negative information value.** Field, Lachmann, and Bergstrom (2018) prove formally that the reproductive value of information can become negative: "an organism that remains ignorant will have higher fitness." Under realistic cost conditions, acquiring information reduces survival prospects. Classical rationality's assumption that more information is always better is mathematically wrong.
+**Negative information value.** Field and Bonsall (2018) prove formally that once collecting information has a cost, its reproductive value can become negative: "an organism that remains ignorant will have a higher fitness than one that does not." Classical rationality's assumption that more information is always better is mathematically wrong.
 
 **Epistemic virtue of limitation.** Benjamin Rancourt (2025) argues that cognitive limitations are not obstacles to knowledge but prerequisites for it. Evidence almost never eliminates all doubt, yet deliberation must close for action to occur. Our cognitive limitations prevent us from considering all possible doubts, "leaving a tractable space of possibilities." Without limits, epistemic agency collapses.
 
-**Architectural closure.** Colin McGinn's [[mysterianism]] holds that the brain is "not a miracle worker" — an evolved organ with structural boundaries that no effort can transcend. Our concept-forming apparatus was shaped by spatial-motor functions and lacks the concepts needed to bridge the consciousness explanatory gap.
+**Architectural closure.** Colin McGinn's [[mysterianism]] holds that the brain is an evolved organ with structural boundaries that no effort can transcend. Our concept-forming apparatus, fed by senses geared to a spatial world, lacks the concepts needed to bridge the consciousness explanatory gap.
 
 ## The Phenomenology of Adaptive Voids
 
@@ -99,9 +99,9 @@ The bootstrapping problem remains: if our philosophical intuitions are fitness-s
 ## References
 
 1. Hoffman, D. D., Singh, M., & Prakash, C. (2015). The Interface Theory of Perception. *Psychonomic Bulletin & Review*, 22(6), 1480-1506.
-1. Prakash, C., Stephens, K. D., Hoffman, D. D., Singh, M., & Fields, C. (2021). Fitness Beats Truth in the Evolution of Perception. *Psychonomic Bulletin & Review*, 28, 1-17.
+1. Prakash, C., Stephens, K. D., Hoffman, D. D., Singh, M., & Fields, C. (2021). Fitness Beats Truth in the Evolution of Perception. *Acta Biotheoretica*, 69(3), 319-341.
 1. Todd, P. M., & Gigerenzer, G. (2012). *Ecological Rationality: Intelligence in the World*. Oxford University Press.
 1. Trivers, R., & von Hippel, W. (2011). The evolution and psychology of self-deception. *Behavioral and Brain Sciences*, 34(1), 1-16.
-1. Field, M. H., Lachmann, M., & Bergstrom, C. T. (2018). Ignorance can be evolutionarily beneficial. *Ecology and Evolution*, 8(2), 1352-1359.
+1. Field, J. M., & Bonsall, M. B. (2018). Ignorance can be evolutionarily beneficial. *Ecology and Evolution*, 8(1), 71-77.
 1. McGinn, C. (1989). Can We Solve the Mind-Body Problem? *Mind*, 98(391), 349-366.
 1. Rancourt, B. T. (2025). The virtue of ignorance: How epistemic agency needs cognitive limitations. *The Southern Journal of Philosophy*, 62.

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-03-18 20:34:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-10 23:18:43+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into Biological Cognitive Closure
 archived: true
 archived_date: 2026-03-23 12:15:00+00:00
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-18 20:34:00+00:00
-lastmod: 2026-03-18 20:34:00+00:00
+lastmod: 2026-12-10 23:18:43+00:00
 modified: *id001
 original_path: /voids/architecture-of-cognitive-closure/
 related_articles:
@@ -56,7 +56,7 @@ This is a category-defining [void](/voids/). It concerns not specific unknowable
 
 Jerry Fodor's language of thought hypothesis makes a controversial claim that remains actively contested: all lexical concepts—primitive concepts like CAUSE, NUMBER, TREE, RED—are innate. Learning a concept requires hypothesis-testing using that very concept, creating vicious circularity. You cannot learn CAT by testing whether furry-four-legged-things are cats unless you already possess CAT to formulate the hypothesis. Experience doesn't *teach* concepts; it *triggers* concepts already present.
 
-If Fodor is even partially correct, our concept space is bounded at birth. Complex concepts can be assembled from innate primitives—BACHELOR from UNMARRIED and MALE—but the primitives themselves cannot be acquired. They must be built in, or they remain forever beyond reach.
+If Fodor is even partially correct, our concept space is bounded at birth. Complex concepts can be assembled from innate primitives—BACHELOR from UNMARRIED and MALE—but the primitives themselves cannot be learned. They must be built in, or they remain forever beyond reach.
 
 The evidence is linguistic. Chomsky's "poverty of the stimulus" argument—itself disputed by statistical learning theorists—suggests children acquire grammatical structures they couldn't have learned from available input alone. Children apply rules to constructions never encountered, reject grammatical violations never explicitly forbidden. By extension, similar constraints may apply to concepts: we can only think thoughts constructible from our innate conceptual vocabulary.
 
@@ -78,9 +78,9 @@ The voids project focuses on the second layer. What concepts cannot form in mind
 
 Development is not purely additive. Cognitive maturation involves systematic tradeoffs where gaining certain abilities requires losing others — the [developmental trajectory of the consciousness-interface](/topics/consciousness-interface-development/) maps both what is gained and what is permanently foreclosed. Infants demonstrate perceptual and cognitive capacities that adults permanently lack.
 
-**Universal phoneme discrimination**: Infants can distinguish phonemes from all human languages. By 10-12 months, this narrows to the phonemes of their native language. Japanese infants easily discriminate /r/ and /l/; Japanese adults cannot, despite decades of effort. The window closes, and no known training reopens it fully.
+**Universal phoneme discrimination**: Infants can distinguish phonemes from all human languages. By 10-12 months, this narrows to the phonemes of their native language. Japanese infants' discrimination of /r/ and /l/ declines between six and twelve months; trained Japanese adults improve, but only moderately.
 
-**Cross-species and cross-race face recognition**: At three months, infants discriminate faces across all racial groups with equal facility. By nine months, recognition narrows to own-race faces—the "other-race effect" that persists into adulthood. Similarly, six-month-olds individuate both human and monkey faces; by nine months, they cannot distinguish individual monkey faces.
+**Cross-species and cross-race face recognition**: At three months, Caucasian infants recognised faces from all four racial groups tested. By nine months, recognition narrows to own-race faces—the "other-race effect" that persists into adulthood. Similarly, six-month-olds individuate both human and monkey faces; by nine months, they cannot distinguish individual monkey faces.
 
 **Synesthetic perception**: The neonatal synesthesia hypothesis (Maurer & Mondloch, 2005) proposes that all newborns experience cross-modal sensory integration that adults lack—sound having colour, shapes having taste. The hypothesis remains contested (Deroy & Spence, 2013 argue the evidence is individually weak), but infant brains do show higher cross-sensory connectivity than adult brains, and children gradually lose cross-modal connections through selective pruning. Adult synesthetes may be those who "escape the pruning"—retaining access to perceptual territory most people lose.
 
@@ -88,7 +88,7 @@ Development is not purely additive. Cognitive maturation involves systematic tra
 
 Critical periods in brain development explain how developmental closures occur. During infancy and early childhood, the brain exhibits extraordinary plasticity—connections form and reform based on environmental input. Then the windows close.
 
-The closure is physical, not merely functional. Perineuronal nets—extracellular structures—encapsulate neurons, stabilising mature circuits and preventing the plasticity that supported infant flexibility. Synaptic pruning eliminates a substantial fraction of excitatory synapses in prefrontal cortex between ages 10-30—Petanjek et al. (2011) found spine density reductions of 50% or more. The architecture that supported broader access is dismantled in favour of specialised efficiency.
+The closure is physical, not merely functional. Perineuronal nets—extracellular structures—encapsulate neurons, stabilising mature circuits and preventing the plasticity that supported infant flexibility. Synaptic pruning eliminates a substantial fraction of excitatory synapses in prefrontal cortex between ages 10-30—Petanjek et al. (2011) found childhood spine density two to three times adult levels. The architecture that supported broader access is dismantled in favour of specialised efficiency.
 
 The closure serves purposes. Alison Gopnik characterises childhood as a solution to explore-exploit tensions: children search broadly through hypothesis spaces while adults optimise within narrowed domains. But efficiency has costs. The territory lost to developmental closure may be permanently inaccessible.
 
@@ -104,7 +104,7 @@ Voids compound over the lifespan: the infant loses perceptual breadth, the child
 
 ## Evidence for Limits
 
-**Cross-species evidence**: No amount of training teaches a dog the concept PRIME NUMBER. The limitation is not insufficient intelligence within mathematics but absence of the conceptual domain entirely—the primitives required to construct NUMBER THEORY are not part of canine cognitive architecture. The same asymmetry likely applies between humans and concepts we cannot even gesture toward.
+**Cross-species evidence**: No amount of training teaches a rat to run prime-number mazes (Chomsky 2014). The limitation is not insufficient intelligence within mathematics but absence of the conceptual domain entirely—the primitives required to construct NUMBER THEORY are not part of rodent cognitive architecture. The same asymmetry likely applies between humans and concepts we cannot even gesture toward.
 
 **Triggering evidence**: Decades of research haven't explained how children acquire abstract concepts like CAUSE or NUMBER from sensory experience. If Fodor is right, these concepts are triggered, not learned—and concepts for which no trigger exists remain permanently inaccessible.
 
@@ -142,7 +142,7 @@ What would it feel like to encounter territory closed by architecture or develop
 
 **Neural intervention**: In rats, injecting enzymes that dissolve perineuronal nets has reopened visual critical periods in adults (Pizzorusso et al., 2002). This suggests developmental closure is not logically permanent but depends on physical substrate that could, in principle, be modified.
 
-**Early prevention**: The other-race effect can be prevented (though not reversed) through early exposure to diverse faces. This is maintaining territory before closure rather than reopening after.
+**Early prevention**: The other-race effect can be prevented through early exposure to diverse faces, and reversed: brief daily exposure did so in 8- to 10-month-olds, as did childhood adoption in one study.
 
 **Contemplative practice**: Zen's *shoshin* (beginner's mind) aims to recover childlike openness. But what returns may be psychological flexibility rather than perceptual access. The neural restructuring appears irreversible by contemplative means alone.
 
@@ -195,7 +195,7 @@ The claim that some concepts are permanently inaccessible would be challenged if
 
 ## References
 
-1. Fodor, J. A. (1975). *The Language of Thought*. Harvard University Press.
+1. Fodor, J. A. (1975). *The Language of Thought*. New York: Crowell.
 2. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 3. Rescher, N. (2009). *Unknowability: An Inquiry into the Limits of Knowledge*. Lexington Books.
 4. Chomsky, N. (1965). *Aspects of the Theory of Syntax*. MIT Press.

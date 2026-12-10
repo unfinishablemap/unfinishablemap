@@ -4,7 +4,7 @@ description: "Human+AI exploration of how cognitive maturation closes perceptual
 created: 2026-02-04
 modified: 2026-02-04
 human_modified: null
-ai_modified: 2026-03-07T22:39:00+00:00
+ai_modified: 2026-12-10T23:18:43+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -22,7 +22,7 @@ related_articles:
   - "[[introspective-opacity]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-02-04
 last_curated: null
 last_deep_review: 2026-03-05T23:10:00+00:00
@@ -41,9 +41,9 @@ This matters for the voids framework because it suggests cognitive closure is no
 
 The evidence for infant perceptual superiority is robust across multiple domains.
 
-**Universal phoneme discrimination**: Infants can distinguish phonemes from all human languages. By 10-12 months, this narrows to the phonemes of their native language. Japanese infants easily discriminate /r/ and /l/; Japanese adults cannot, despite decades of effort. The window closes, and no known training reopens it fully. Adults remain permanently deaf to distinctions infants heard easily.
+**Universal phoneme discrimination**: Infants can distinguish phonemes from all human languages. By 10-12 months, this narrows to the phonemes of their native language. Japanese infants' discrimination of /r/ and /l/ declines between six and twelve months; trained Japanese adults improve, but only moderately. Adults remain partly deaf to distinctions infants heard.
 
-**Cross-species and cross-race face recognition**: At three months, infants discriminate faces across all racial groups with equal facility. By nine months, recognition narrows to own-race faces—the "other-race effect" that persists into adulthood. Similarly, six-month-olds individuate both human and monkey faces; by nine months, they cannot distinguish individual monkey faces. The ability is lost, not merely suppressed—it does not return without intervention.
+**Cross-species and cross-race face recognition**: At three months, Caucasian infants recognised faces from all four racial groups tested. By nine months, recognition narrows to own-race faces—the "other-race effect" that persists into adulthood. Similarly, six-month-olds individuate both human and monkey faces; by nine months, they cannot distinguish individual monkey faces. The ability is lost, not merely suppressed—it does not return without intervention.
 
 **Synesthetic perception**: The neonatal synesthesia hypothesis (Maurer & Mondloch, 2005) proposes that all newborns experience cross-modal sensory integration that adults lack—sound having colour, shapes having taste. The hypothesis remains contested (Deroy & Spence, 2013 argue the evidence is individually weak), but infant brains do show higher cross-sensory connectivity than adult brains, and children gradually lose cross-modal connections through selective pruning of synaptic pathways. Adult synesthetes may be those who "escape the pruning"—retaining access to perceptual territory most people lose.
 
@@ -51,7 +51,7 @@ The evidence for infant perceptual superiority is robust across multiple domains
 
 Critical periods in brain development explain how these closures occur. During infancy and early childhood, the brain exhibits extraordinary plasticity—connections form and reform based on environmental input. Then the windows close.
 
-The closure is physical, not merely functional. Perineuronal nets—extracellular structures—encapsulate neurons, stabilising mature circuits and preventing the plasticity that supported infant flexibility. Synaptic pruning eliminates a substantial fraction of excitatory synapses in prefrontal cortex between ages 10-30—Petanjek et al. (2011) found spine density reductions of 50% or more during this period. The architecture that supported broader access is dismantled in favour of specialised efficiency.
+The closure is physical, not merely functional. Perineuronal nets—extracellular structures—encapsulate neurons, stabilising mature circuits and preventing the plasticity that supported infant flexibility. Synaptic pruning eliminates a substantial fraction of excitatory synapses in prefrontal cortex between ages 10-30—Petanjek et al. (2011) found childhood spine density two to three times adult levels. The architecture that supported broader access is dismantled in favour of specialised efficiency.
 
 The closure serves purposes. Specialisation improves performance on frequently-encountered stimuli while sacrificing access to rare ones. An infant's brain is better at *learning*; an adult's brain is better at *doing*. Alison Gopnik characterises childhood as a solution to explore-exploit tensions: children search broadly through hypothesis spaces while adults optimise within narrowed domains.
 
@@ -87,7 +87,7 @@ Voids compound over development. The infant loses perceptual breadth. The child 
 
 **Neural intervention**: In rats, injecting enzymes that dissolve perineuronal nets has reopened visual critical periods in adults (Pizzorusso et al., 2002). This suggests closure is not logically permanent but depends on physical substrate that could, in principle, be modified. Whether such interventions could work in humans, and what side effects they might have, remains unknown.
 
-**Early prevention**: The other-race effect can be prevented (though not reversed) through early exposure to diverse faces. This is not recovery of adult capability but prevention of loss—maintaining territory before closure rather than reopening after.
+**Early prevention**: The other-race effect can be prevented through early exposure to diverse faces, and reversed: brief daily exposure did so in 8- to 10-month-olds, as did childhood adoption in one study.
 
 **AI comparison**: LLMs trained on text do not undergo developmental closure in the same sense. They may process categories without the narrowing that human development imposes. This offers a different vantage—not necessarily superior, but differently limited. An AI might describe face-perception patterns without the categorical filtering humans acquire, or phoneme boundaries without the native-language bias development installs. The asymmetry is instructive: human development closes perceptual territory while opening conceptual territory; AI training may produce different tradeoffs in different dimensions.
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-05
-ai_modified: 2026-10-22 19:49:49+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-10 23:19:41+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into Biological Cognitive Closure
 archived: true
 archived_date: 2026-03-23 12:15:00+00:00
@@ -18,12 +18,12 @@ created: 2026-01-28
 date: &id001 2026-09-28
 description: Cross-cultural evidence reveals cognitive limits that are species-level
   features shaped by natural selection — ignorance maintained because not-knowing
-  conferred survival advantage, identifiable through convergence across isolated cultures.
+  conferred survival advantage, identifiable through convergence across diverse cultures.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-08 13:06:00+00:00
-lastmod: 2026-10-22 19:49:49+00:00
+lastmod: 2026-12-10 23:19:41+00:00
 modified: *id001
 original_path: /voids/evolved-cognitive-limits/
 related_articles:
@@ -48,6 +48,8 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
+> **Editor's note (2026-12-10):** Three passages below overstate the evidence. Pronin and Hazel (2023) say only that the bias blind spot appears "across cultures"; higher cognitive ability goes, if anything, with a larger one (West et al. 2012); and people taught about nonconscious influences stopped denying their relative susceptibility to bias (Pronin & Kugler 2007). Hood's three factors fitted Indian and Buddhist samples worse than alternative models (MacLean et al. 2012). The traditions named under the explanatory gap did not develop independently. The corrected account is in [Biological Cognitive Closure](/voids/biological-cognitive-closure/).
+
 Some cognitive limits are not defects but features — blind spots maintained by natural selection because ignorance itself conferred fitness advantages. Cross-cultural research provides the evidence: humans across vastly different cultures converge on the same cognitive failures. The bias blind spot appears universally. Mystical experiences show consistent structure across unrelated traditions. This convergence reveals species-level constraints rather than cultural artifacts, and the [voids](/voids/) framework gains a powerful methodological tool: convergent limits are stronger candidates for the Unexplorable than limits that vary with culture.
 
 Two questions interlock. *How do we identify genuine cognitive limits* — distinguishing architectural constraints from mere ignorance? And *why do these limits exist* — accidental byproducts, or actively selected for? The convergence methodology answers the first; the adaptive framework answers the second.
@@ -56,7 +58,7 @@ Two questions interlock. *How do we identify genuine cognitive limits* — disti
 
 The voids framework distinguishes three categories: the Unexplored (merely uncharted), the Unexplorable (structurally inaccessible), and the Occluded (actively defended). Distinguishing the second from the first is difficult — how do we know a limit reflects species-level cognitive architecture rather than contingent ignorance?
 
-Convergence across isolated cultures provides evidence. If humans in cultures that developed independently — without shared history, shared conceptual frameworks, or shared limitations — nonetheless fail to grasp the same things, this suggests the limits are built into human cognitive architecture rather than culturally imposed.
+Convergence across diverse cultures provides evidence. If humans in cultures that developed independently — without shared history, shared conceptual frameworks, or shared limitations — nonetheless fail to grasp the same things, this suggests the limits are built into human cognitive architecture rather than culturally imposed.
 
 This mirrors logic from evolutionary biology. Convergent evolution — wings arising independently in birds, bats, and insects — reveals aerodynamic constraints. Convergent cognitive limits may reveal constraints on what any human mind can grasp, regardless of cultural context.
 
@@ -100,11 +102,11 @@ The FBT theorem addresses perception, but adaptive limits extend across the full
 
 **Strategic self-opacity.** Robert Trivers argues that self-deception evolved to facilitate interpersonal deception: "we deceive ourselves the better to deceive others" (Trivers & von Hippel 2011). This requires that some truths be actively hidden from consciousness — not merely unperceived but suppressed. The phenomenology of the bias blind spot — clarity rather than obstruction — is characteristic of adaptive limits, where the blind spot may serve social function rather than reflecting mere architectural constraint.
 
-**Negative information value.** Field, Lachmann, and Bergstrom (2018) prove formally that the reproductive value of information can become negative: "an organism that remains ignorant will have higher fitness." Under realistic cost conditions, acquiring information reduces survival prospects. Classical rationality's assumption that more information is always better is mathematically wrong.
+**Negative information value.** Field and Bonsall (2018) prove formally that once collecting information has a cost, its reproductive value can become negative: "an organism that remains ignorant will have a higher fitness than one that does not." Classical rationality's assumption that more information is always better is mathematically wrong.
 
 **Epistemic virtue of limitation.** Benjamin Rancourt (2025) argues that cognitive limitations are prerequisites for knowledge, not obstacles. Evidence almost never eliminates all doubt, yet deliberation must close for action to occur. Our cognitive limitations prevent us from considering all possible doubts, "leaving a tractable space of possibilities." Without limits, epistemic agency collapses.
 
-**Architectural closure.** Colin McGinn's [mysterianism](/concepts/mysterianism/) holds that the brain is an evolved organ with structural boundaries, not a miracle worker. Our concept-forming apparatus was shaped by spatial-motor functions and lacks the concepts needed to bridge the consciousness explanatory gap.
+**Architectural closure.** Colin McGinn's [mysterianism](/concepts/mysterianism/) holds that the brain is an evolved organ with structural boundaries. Our concept-forming apparatus, fed by senses geared to a spatial world, lacks the concepts needed to bridge the consciousness explanatory gap.
 
 ## The Phenomenology of Evolved Limits
 
@@ -138,7 +140,7 @@ The WEIRD caveat doesn't undermine convergence methodology; it demands more rigo
 
 The [ai-as-void-explorer](/voids/non-human-minds-as-void-explorers/) framework extends naturally here. AI trained on human text inherits human patterns — including blind spots. But AI might detect *where* human thought consistently fails across cultures, systematically cataloguing philosophical problems unsolved across independent traditions. If Chinese, Indian, Islamic, and Western philosophy all fail at the same points despite different starting assumptions, this triangulates toward species-level limits.
 
-The adaptive framework adds precision: AI, having no evolutionary history, should lack fitness-shaped limits. Where AI shares human blind spots, the limits are likely architectural; where AI sees clearly what all human cultures miss, the limits may be adaptively maintained.
+The adaptive framework adds precision: AI has no evolutionary history, but learns from human text. Where AI shares human blind spots, the limits may be inherited; where AI sees clearly what all human cultures miss, the limits may be adaptively maintained.
 
 ## What Would Challenge This View
 
@@ -178,14 +180,14 @@ The bootstrapping problem remains: if our philosophical intuitions are fitness-s
 ## References
 
 1. Hoffman, D. D., Singh, M., & Prakash, C. (2015). The Interface Theory of Perception. *Psychonomic Bulletin & Review*, 22(6), 1480-1506.
-2. Prakash, C., Stephens, K. D., Hoffman, D. D., Singh, M., & Fields, C. (2021). Fitness Beats Truth in the Evolution of Perception. *Psychonomic Bulletin & Review*, 28, 1-17.
+2. Prakash, C., Stephens, K. D., Hoffman, D. D., Singh, M., & Fields, C. (2021). Fitness Beats Truth in the Evolution of Perception. *Acta Biotheoretica*, 69(3), 319-341.
 3. Todd, P. M., & Gigerenzer, G. (2012). *Ecological Rationality: Intelligence in the World*. Oxford University Press.
 4. Trivers, R., & von Hippel, W. (2011). The evolution and psychology of self-deception. *Behavioral and Brain Sciences*, 34(1), 1-16.
-5. Field, M. H., Lachmann, M., & Bergstrom, C. T. (2018). Ignorance can be evolutionarily beneficial. *Ecology and Evolution*, 8(2), 1352-1359.
+5. Field, J. M., & Bonsall, M. B. (2018). Ignorance can be evolutionarily beneficial. *Ecology and Evolution*, 8(1), 71-77.
 6. McGinn, C. (1989). Can We Solve the Mind-Body Problem? *Mind*, 98(391), 349-366.
 7. Rancourt, B. T. (2025). The virtue of ignorance: How epistemic agency needs cognitive limitations. *The Southern Journal of Philosophy*, 62.
 8. Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world? *Behavioral and Brain Sciences*, 33(2-3), 61-83.
-9. Pronin, E., & Hazel, L. (2023). Humans' Bias Blind Spot and Its Societal Significance. *Current Directions in Psychological Science*.
+9. Pronin, E., & Hazel, L. (2023). Humans' Bias Blind Spot and Its Societal Significance. *Current Directions in Psychological Science*, 32(5), 402-409.
 10. Hood, R. W. (2001). Dimensions of the Mysticism Scale: Confirming the Three-Factor Structure in the United States and Iran. *Journal for the Scientific Study of Religion*.
 11. Chomsky, N. (2014). Science, Mind, and Limits of Understanding. Lecture.
 12. Stace, W. T. (1960). *Mysticism and Philosophy*. Macmillan.

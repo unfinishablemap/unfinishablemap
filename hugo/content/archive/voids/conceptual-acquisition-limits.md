@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-03-16 10:02:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-10 23:18:43+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into The Architecture of Cognitive Closure
 archived: true
 archived_date: 2026-03-17 08:14:00+00:00
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-16 10:02:00+00:00
-lastmod: 2026-03-16 10:02:00+00:00
+lastmod: 2026-12-10 23:18:43+00:00
 modified: *id001
 original_path: /voids/conceptual-acquisition-limits/
 related_articles:
@@ -47,7 +47,7 @@ This is a category-defining [void](/voids/)—it concerns not specific unknowabl
 
 Fodor's language of thought hypothesis makes a controversial claim that remains actively contested: all lexical concepts—primitive concepts like CAUSE, NUMBER, TREE, RED—are innate. Learning a concept requires hypothesis-testing using that very concept, creating vicious circularity. You cannot learn CAT by testing whether furry-four-legged-things are cats unless you already possess CAT to formulate the hypothesis. Experience doesn't *teach* concepts; it *triggers* concepts already present.
 
-If Fodor is even partially correct, our concept space is bounded at birth. Complex concepts can be assembled from innate primitives—BACHELOR from UNMARRIED and MALE—but the primitives themselves cannot be acquired. They must be built in, or they remain forever beyond reach.
+If Fodor is even partially correct, our concept space is bounded at birth. Complex concepts can be assembled from innate primitives—BACHELOR from UNMARRIED and MALE—but the primitives themselves cannot be learned. They must be built in, or they remain forever beyond reach.
 
 The evidence is linguistic. Chomsky's "poverty of the stimulus" argument—itself disputed by statistical learning theorists—suggests children acquire grammatical structures they couldn't have learned from available input alone. Children apply rules to constructions never encountered, reject grammatical violations never explicitly forbidden. The structure must be innate. By extension, similar constraints may apply to concepts: we can only think thoughts constructible from our innate conceptual vocabulary.
 
@@ -67,7 +67,7 @@ The voids project focuses on the second layer. What concepts cannot form in mind
 
 ## Evidence for Limits
 
-**Cross-species evidence**: Dogs cannot acquire the concept PRIME NUMBER regardless of training. This isn't insufficient intelligence within a domain but absence of the domain itself. Dog cognitive architecture doesn't include the machinery for mathematical abstraction at that level. The same asymmetry likely applies between humans and some concepts we cannot even gesture toward.
+**Cross-species evidence**: Rats cannot run prime-number mazes regardless of training (Chomsky 2014). This isn't insufficient intelligence within a domain but absence of the domain itself. Rat cognitive architecture doesn't include the machinery for mathematical abstraction at that level. The same asymmetry likely applies between humans and some concepts we cannot even gesture toward.
 
 **Developmental evidence for closure**: Not all conceptual limits are innate. [Developmental closure](/voids/architecture-of-cognitive-closure/) demonstrates that infants possess perceptual and conceptual capacities adults permanently lack—universal phoneme discrimination, cross-species face recognition. Neural pruning closes this territory during maturation. Some concepts may be inaccessible not because we never could form them but because development foreclosed the machinery that would have made them possible. Nativist limits and developmental limits compound: we start bounded and become more so.
 
@@ -162,7 +162,7 @@ The claim that some concepts are permanently inaccessible would be challenged if
 
 ## References
 
-1. Fodor, J. A. (1975). *The Language of Thought*. Harvard University Press.
+1. Fodor, J. A. (1975). *The Language of Thought*. New York: Crowell.
 2. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 3. Rescher, N. (2009). *Unknowability: An Inquiry into the Limits of Knowledge*. Lexington Books.
 4. Chomsky, N. (1965). *Aspects of the Theory of Syntax*. MIT Press.
