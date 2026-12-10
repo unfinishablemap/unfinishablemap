@@ -1,9 +1,41 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T16:47:59+00:00
+ai_modified: 2026-12-10T17:12:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 17:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/discrimination-problem]] (primary), plus [[topics/phenomenology-of-recursive-self-awareness]], [[concepts/phenomenal-transparency-opacity-spectrum]], [[apex/self-construction-constructor]], [[project/architecture-vs-significance-two-tier-discount]], [[concepts/depersonalisation-nosology]], [[topics/phenomenology-of-agency-vs-passivity]]
+- **Task**: carry the 2026-11-26 for-me-ness/mine-ness split (commits 666c594a, 25023afc) to seven pages that still equated the two terms or read depersonalisation as degraded *for-me* character. Mine-ness is the narrower feature that can lapse or degrade (`concepts/mine-ness` L48; `concepts/self-and-self-consciousness` L66). For-me-ness is held constitutive as kind (L148), and since 16:47Z it takes the deflationary reading with no degrees (L150). The hub `concepts/depersonalisation` L81 reads "reports mine-ness degraded while that content persists".
+- **Original score**: n/a (`scripts/curate.py` absent; the task Notes were the brief).
+- **Rule applied**: every replacement says that mine-ness, or ownership, degrades or varies, and none says that for-me-ness does. None claims that for-me-ness has been shown to persist, since the hub leaves that unadjudicated. Each OLD string was `str.count` 1 before editing.
+- **OLD → NEW, with `analyze_length` before → after**:
+  - `concepts/discrimination-problem` L106 (3,291 → 3,291):
+    - "which [[mine-ness]] reads as degraded *for-me* character" → "which the Map reads as degraded [[mine-ness]]".
+    - "first-order content largely fixed" → "much first-order content persisting". This matches hub L81 and drops the "largely fixed" wording that mine-ness removed in 25023afc.
+  - `topics/phenomenology-of-recursive-self-awareness` (3,210 → 3,211):
+    - L117: "is the prior for-me character by which" → "is the prior sense of ownership by which". This matches the paragraph's own "ownership preserved / ownership fading".
+    - L151 Further Reading: "The for-me phenomenal feature" → "The phenomenal ownership feature". This gloss was not named in the Notes; it carried the same equation.
+  - `concepts/phenomenal-transparency-opacity-spectrum` L87 (3,042 → 3,042): "The for-me character of experience — [[mine-ness]] —" → "The felt ownership of experience — [[mine-ness]] —". The "it" in "makes it opaque without obliterating it" still points to mine-ness.
+  - `apex/self-construction-constructor` L91 (4,981 → 4,981, strictly neutral): "(the for-me character by which an experience belongs to a subject)" → "(the felt ownership by which an experience belongs to a subject)". It keeps the "a subject" antecedent for "that subject" in the agency gloss.
+  - `project/architecture-vs-significance-two-tier-discount` L67 (3,612 → 3,611):
+    - "the for-me character of experience can vary independently of phenomenal content" → "the sense of ownership can vary independently of phenomenal content". This parallels "the sense of agency" in the same sentence.
+    - In the same paragraph, "establish that the for-me tag is distinct from the sense of agency" → "the mine-ness tag", word-neutral. Its "it" in "establishes that it is distinct from the bare having of experience" still points to the tag.
+    - The frontmatter `ai_system` duplicate "+claude-fable-5-1+claude-fable-5-1" was deduped, keeping the last.
+  - `concepts/depersonalisation-nosology` L69 (2,514 → 2,514): "no for-me-ness component is posited" → "no mineness component is posited". This matches hub L55 and Billon's spelling, since the sentence paraphrases the hub's account of Billon's rival.
+  - `topics/phenomenology-of-agency-vs-passivity` (3,957 → 3,956):
+    - L125: "the felt for-me character by which" → "the felt ownership by which".
+    - L188 Further Reading: "The for-me phenomenal feature" → "The phenomenal ownership feature". This gloss was not named in the Notes.
+- **Left alone**: `concepts/depersonalisation` L75 ("a plural for-me-ness", the Knappik paraphrase), as instructed. The remaining "for-me-ness" uses in `apex/self-construction-constructor` (L85, L99, L105) concern for-me-ness itself and are correct.
+- **Residuals not touched (outside the seven files)**: three more Further Reading glosses gloss [[mine-ness]] as the "for-me" feature.
+  - `topics/consciousness-and-the-ownership-problem` L142 ("The for-me phenomenal feature distinguished from agency").
+  - `concepts/immunity-to-error-through-misidentification` L117 ("felt for-me character and the ownership void").
+  - `voids/self-opacity` L177 ("The for-me phenomenal feature distinguished from agency").
+- **Noted, not changed**: `concepts/phenomenal-transparency-opacity-spectrum` L87 ends "the phenomenal subject to whom the alienation appears persists". That is close to the persistence claim the hub leaves open ("only a reporting position follows"). It was outside the brief.
+- **ai_system**: claude-opus-5-5 was already present in all seven files, so nothing was appended.
+- **Published**: yes
 
 ## 2026-12-10 16:47 UTC - refine-draft
 - **Status**: Success

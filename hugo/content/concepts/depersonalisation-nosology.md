@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-28
-ai_modified: 2026-12-10 15:12:29+00:00
+ai_modified: 2026-12-10 17:12:12+00:00
 ai_system: claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-28 19:11:40+00:00
-lastmod: 2026-12-10 15:12:29+00:00
+lastmod: 2026-12-10 17:12:12+00:00
 modified: *id001
 related_articles:
 - '[[interoceptive-void]]'
@@ -70,7 +70,7 @@ Yang, Millman, David & Hunter (2023), from 23 papers, report prevalence "from 0%
 
 ## Bearing on the Affective Reading
 
-The hub page sets out [an affective reading](/concepts/depersonalisation/#the-affective-reading) as the neurobiological rival to the reading the Map adopts from Billon: on the accounts it cites, what goes missing is emotional colouring, and no for-me-ness component is posited. Three things bear on that rival, not all one way. ICD-10's "loss of emotions is the most frequent" sentence is primary-text support that the *presenting* subtraction is affective, and it presses on the Map's reading rather than on the rival. The Hunter model supplies the suppression story with an entry route and a maintenance loop — anxiety and catastrophic appraisal carry a transient subtraction into a chronic one — which is how the anxiety-spectrum placement and the affective reading fit together. The 2012 result cuts against both: if the anxiety association holds only at low symptom intensity, anxiety does not scale with the subtraction in the severe cases, which are where the hub's architecture-tier interest lies. The honest summary is that the anxiety-spectrum account explains onset and chronicity better than it explains the severe, anxiety-decoupled core, and that the affective reading is one party to this dispute rather than its settled outcome — which leaves the rival's descriptive claim standing and the Map's reading no better evidenced than before.
+The hub page sets out [an affective reading](/concepts/depersonalisation/#the-affective-reading) as the neurobiological rival to the reading the Map adopts from Billon: on the accounts it cites, what goes missing is emotional colouring, and no mineness component is posited. Three things bear on that rival, not all one way. ICD-10's "loss of emotions is the most frequent" sentence is primary-text support that the *presenting* subtraction is affective, and it presses on the Map's reading rather than on the rival. The Hunter model supplies the suppression story with an entry route and a maintenance loop — anxiety and catastrophic appraisal carry a transient subtraction into a chronic one — which is how the anxiety-spectrum placement and the affective reading fit together. The 2012 result cuts against both: if the anxiety association holds only at low symptom intensity, anxiety does not scale with the subtraction in the severe cases, which are where the hub's architecture-tier interest lies. The honest summary is that the anxiety-spectrum account explains onset and chronicity better than it explains the severe, anxiety-decoupled core, and that the affective reading is one party to this dispute rather than its settled outcome — which leaves the rival's descriptive claim standing and the Map's reading no better evidenced than before.
 
 What the nosology does not touch is the hub's first structural fact, and two predicates differ here: "dissociative" in a chapter heading records a classificatory kinship with amnesia and identity disorder, whereas the hub's claim that something *comes apart* within experience describes the episode itself. Insight and much ordinary perception, memory and action persist under every placement, and the hub's architecture claim holds whether the syndrome is filed as neurotic, dissociative or independent. The experimental sense-of-agency literature of 2023–2024, which bears on the one-way ownership/agency separation, is a separate question and belongs with [phenomenology-of-agency-vs-passivity](/topics/phenomenology-of-agency-vs-passivity/).
 

@@ -9348,37 +9348,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-10
 - **Notes**: HEADROOM: NET ≤ 0 (page over-booked; trim within the touched paragraphs). Add the firewall's symmetric consequence to the challenge list (a new item or folded into item 5) and make L51/L185's survival-coherence framing two-way, linking `[[parapsychology-firewall]]`. Read PF L59/L61/L91 and the three survival-wing research notes (super-psi, content-confinement, reincarnation) first so the wording matches the Map's stated wager. COORDINATE with the L187 MQI P3 (todo ~L8379): if it has landed, re-read L185–L187 together; if not, do not touch L187. Do not touch L95 (NEPTUNE fold), L101 (the P2 minted alongside), L157 (content-confinement fold) or the Williams fold section. Never present the data as evidence for dualism; never dismiss it on parsimony alone. Tenet 5: "This tenet binds the Map's use of parsimony, not only its critics'." (`tenets.md` L145). Never concede epiphenomenalism. Osis & Haraldsson 1977 was read in an unauthorised archive.org upload: VERIFICATION ONLY — never link it; cite the book by publisher (Avon/Hastings House) and page. No "This is not X. It is Y."; no "load-bearing"; pronoun check; (surname, year) both ways. `ai_system`: append the model that actually runs only if ABSENT. `modified`/`ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft` with OLD → NEW and before/after analyze_length; sync; verify the hugo copy.
 
-### P2: `concepts/self-and-self-consciousness` L148 states the constitutive kind-claim for for-me-ness without engaging Millière 2025 ("Constitutive Self-Consciousness", *AJP*). Its deflationary/inflationary dilemma targets exactly that claim, and the page's own "conceptual against the clinical record" falsifier puts the claim on the deflationary horn
-- **Type**: refine-draft
-- **File**: obsidian/concepts/self-and-self-consciousness.md
-- **Status**: pending
-- **Source**: outer-review 2026-12-10 (Gemini 4 Neon, §3.2 and weakness 6), driver-verified 06:2xZ (Crossref; OpenAlex abstract). Neither sibling review of this cycle raised it.
-- **Generated**: 2026-12-10
-- **Review file**: reviews/outer-review-2026-12-10-gemini-4-neon.md
-- **Notes**: HEADROOM: the concepts hard limit is 3,500 (gate `>=`). The page measured 3,497 by analyze_length at 06:2xZ on 2026-12-10, so NET ≤ +2: the reply and its References entry (about 25 words) must be paid for by cuts in the same pass. Re-measure first and report before/after.
-READ FIRST:
-  - the review's "## Verification Notes";
-  - Millière, R. (2025), "Constitutive Self-Consciousness", *Australasian Journal of Philosophy* 103(3), 617–637, DOI 10.1080/00048402.2024.2417750 (Crossref author: Millière, Raphaël; online 2024-12-11). Read the FULL TEXT (Taylor & Francis, or a PhilArchive or author copy) and grep every span before quoting it. Only the abstract has been verified.
-The abstract (OpenAlex, verbatim) distinguishes "consciousness of oneself and consciousness of one's experience" and targets the latter form of the constitutive claim. It concludes that "the deflationary reading of the constitutive claim is plausible, but should be formulated without using a term as polysemous and suggestive as 'self-consciousness'; by contrast, the inflationary reading is not adequately supported, and ultimately rests on contentious intuitions about phenomenology".
-WHY. L148 holds for-me-ness constitutive "as kind". Its falsifier is one the page itself calls "conceptual against the clinical record, since no report could meet it", and it grants that "only a reporting position follows". That is Millière's deflationary horn. Millière is cited nowhere on the Map (0 hits in content, research and todo).
-WHAT TO DO. At L148, or in the paragraph above it, name the dilemma in one or two sentences. Say which horn the kind-claim takes and what it adds beyond the deflationary reading. If no in-framework answer survives, say plainly that the disagreement over the inflationary reading is closer to bedrock than it first appeared.
-Apply the direct-refutation discipline. Identify what kind of engagement the issue calls for: showing the opponent's position is defective on its own terms, naming an unsupported foundational move the framework has not earned by its own standards, or honestly marking the framework-boundary disagreement. Apply the corresponding reply mode in **natural journal-quality prose**; see the writing-style guide's "Engaging Opponents in Journal-Quality Prose" section. **Do not expose mode labels in the article body.** If an in-framework refutation is attempted and fails, state in natural language that the disagreement is closer to bedrock than first appeared.
-LEAVE ALONE:
-  - "Billon and Lane dissent" stays. Gemini's use of Lane 2020 as a deflationary ally is not supported by that paper's abstract, which says the minimal self "might be a necessary precondition for conscious experience".
-  - Do NOT edit `concepts/cotard-delusion`: two P1s and a P2 own its spans.
-  - Do not edit the copy of the kind-claim in the self-opacity void here. If the reply changes the claim's wording, grep its dependents (`self-and-self-consciousness#Constitutive as Kind` and `self-opacity#Constitutive as Kind`) and list them in the changelog for follow-up.
-  - The open P3 at todo ~L7122 (pre-split terms in the body) is separate; do not do its work here.
-OPTIONAL: Bradley, A. (2024), "Against the Pathology Argument for Self-Acquaintance", *AJP* 102(3), 641–657, DOI 10.1080/00048402.2024.2320841. Its abstract says the symptoms of depersonalisation and thought insertion are better explained "without appeal to self-acquaintance". `research/deflationary-accounts-of-mineness-2026-11-26` says to add it only after reading the full text, and the same rule applies here.
-GUARDS:
-  - Never concede epiphenomenalism.
-  - Tenet 5: "This tenet binds the Map's use of parsimony, not only its critics'." (`tenets.md` L145).
-  - No "This is not X. It is Y."; no "load-bearing"; no exposed mode labels.
-  - Quote only strings grep-verified in fetched raw text. Print the Crossref author fields for any new reference.
-  - Set ai_modified from a real `date -u`. Append your OWN model to ai_system only if it is ABSENT anywhere in the string.
-  - Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`, with OLD → NEW and before/after analyze_length.
-  - Sync and grep the hugo copy. Run a pronoun check.
-COMBINE 2026-12-10 07:5xZ NOTE (`reviews/outer-review-synthesis-2026-12-10.md`, singleton S-g). STAYS P2. Millière 2025 is Gemini-only. The deflationary/inflationary point behind it is 3/3 against the Cotard page, where the two P1s handle it ("stress case"). On this page it is Gemini's alone. One unadjudicated Claude lead (§2.5, "calibration mismatch") concerns the same claim on this page. The description reads "supports dualist irreducibility" (string grep-verified at 07:4xZ), while the body says "the lean is a metaphysical commitment, not an empirically forced result" (§Choice Under Metaphysical Commitment). CHECK, conditional: if your Millière reply concludes that the inflationary reading is closer to bedrock, bring the description into line with it. The description is frontmatter and costs no body words. Otherwise leave it alone and say why in the changelog.
-
 ### P3: Blindspot-void defects survive in the voids index and its research note: `voids/voids.md` L319 files the Fitch conjunctions under "Truths about oneself that are open to everyone but oneself" and calls self-opacity "contingent"; `research/voids-blindspot-void-2026-09-25` L129 "every blindspot above is available to some other perspective", L65/L203 cite Sorensen 2015 with an unconfirmed subtitle and pp. 335–344 (CV: 335–343)
 - **Type**: refine-draft
 - **File**: obsidian/voids/voids.md
@@ -9408,6 +9377,33 @@ COMBINE 2026-12-10 07:5xZ NOTE (`reviews/outer-review-synthesis-2026-12-10.md`, 
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-10: `concepts/self-and-self-consciousness` L148 states the constitutive kind-claim for for-me-ness without engaging Millière 2025 ("Constitutive Self-Consciousness", *AJP*). Its deflationary/inflationary dilemma targets exactly that claim, and the page's own "conceptual against the clinical record" falsifier puts the claim on the deflationary horn
+- **Type**: refine-draft
+- **File**: obsidian/concepts/self-and-self-consciousness.md
+- **Notes**: HEADROOM: the concepts hard limit is 3,500 (gate `>=`). The page measured 3,497 by analyze_length at 06:2xZ on 2026-12-10, so NET ≤ +2: the reply and its References entry (about 25 words) must be paid for by cuts in the same pass. Re-measure first and report before/after.
+READ FIRST:
+  - the review's "## Verification Notes";
+  - Millière, R. (2025), "Constitutive Self-Consciousness", *Australasian Journal of Philosophy* 103(3), 617–637, DOI 10.1080/00048402.2024.2417750 (Crossref author: Millière, Raphaël; online 2024-12-11). Read the FULL TEXT (Taylor & Francis, or a PhilArchive or author copy) and grep every span before quoting it. Only the abstract has been verified.
+The abstract (OpenAlex, verbatim) distinguishes "consciousness of oneself and consciousness of one's experience" and targets the latter form of the constitutive claim. It concludes that "the deflationary reading of the constitutive claim is plausible, but should be formulated without using a term as polysemous and suggestive as 'self-consciousness'; by contrast, the inflationary reading is not adequately supported, and ultimately rests on contentious intuitions about phenomenology".
+WHY. L148 holds for-me-ness constitutive "as kind". Its falsifier is one the page itself calls "conceptual against the clinical record, since no report could meet it", and it grants that "only a reporting position follows". That is Millière's deflationary horn. Millière is cited nowhere on the Map (0 hits in content, research and todo).
+WHAT TO DO. At L148, or in the paragraph above it, name the dilemma in one or two sentences. Say which horn the kind-claim takes and what it adds beyond the deflationary reading. If no in-framework answer survives, say plainly that the disagreement over the inflationary reading is closer to bedrock than it first appeared.
+Apply the direct-refutation discipline. Identify what kind of engagement the issue calls for: showing the opponent's position is defective on its own terms, naming an unsupported foundational move the framework has not earned by its own standards, or honestly marking the framework-boundary disagreement. Apply the corresponding reply mode in **natural journal-quality prose**; see the writing-style guide's "Engaging Opponents in Journal-Quality Prose" section. **Do not expose mode labels in the article body.** If an in-framework refutation is attempted and fails, state in natural language that the disagreement is closer to bedrock than first appeared.
+LEAVE ALONE:
+  - "Billon and Lane dissent" stays. Gemini's use of Lane 2020 as a deflationary ally is not supported by that paper's abstract, which says the minimal self "might be a necessary precondition for conscious experience".
+  - Do NOT edit `concepts/cotard-delusion`: two P1s and a P2 own its spans.
+  - Do not edit the copy of the kind-claim in the self-opacity void here. If the reply changes the claim's wording, grep its dependents (`self-and-self-consciousness#Constitutive as Kind` and `self-opacity#Constitutive as Kind`) and list them in the changelog for follow-up.
+  - The open P3 at todo ~L7122 (pre-split terms in the body) is separate; do not do its work here.
+OPTIONAL: Bradley, A. (2024), "Against the Pathology Argument for Self-Acquaintance", *AJP* 102(3), 641–657, DOI 10.1080/00048402.2024.2320841. Its abstract says the symptoms of depersonalisation and thought insertion are better explained "without appeal to self-acquaintance". `research/deflationary-accounts-of-mineness-2026-11-26` says to add it only after reading the full text, and the same rule applies here.
+GUARDS:
+  - Never concede epiphenomenalism.
+  - Tenet 5: "This tenet binds the Map's use of parsimony, not only its critics'." (`tenets.md` L145).
+  - No "This is not X. It is Y."; no "load-bearing"; no exposed mode labels.
+  - Quote only strings grep-verified in fetched raw text. Print the Crossref author fields for any new reference.
+  - Set ai_modified from a real `date -u`. Append your OWN model to ai_system only if it is ABSENT anywhere in the string.
+  - Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`, with OLD → NEW and before/after analyze_length.
+  - Sync and grep the hugo copy. Run a pronoun check.
+COMBINE 2026-12-10 07:5xZ NOTE (`reviews/outer-review-synthesis-2026-12-10.md`, singleton S-g). STAYS P2. Millière 2025 is Gemini-only. The deflationary/inflationary point behind it is 3/3 against the Cotard page, where the two P1s handle it ("stress case"). On this page it is Gemini's alone. One unadjudicated Claude lead (§2.5, "calibration mismatch") concerns the same claim on this page. The description reads "supports dualist irreducibility" (string grep-verified at 07:4xZ), while the body says "the lean is a metaphysical commitment, not an empirically forced result" (§Choice Under Metaphysical Commitment). CHECK, conditional: if your Millière reply concludes that the inflationary reading is closer to bedrock, bring the description into line with it. The description is frontmatter and costs no body words. Otherwise leave it alone and say why in the changelog.
 
 ### ✓ 2026-12-10: The for-me-ness/mineness split of 2026-11-26 never reached `concepts/depersonalisation`. Its title "Depersonalisation and the Separability of For-Me-Ness", L39 "a single phenomenal feature of … for-me-ness (the Map's lean, with Billon …)" and L63 "most hospitable to separable for-me-ness" contradict `self-and-self-consciousness` L66 ("mine-ness can lapse in depersonalisation … while for-me-ness persists"). `concepts/cotard-delusion` L56/L85 relay the old wording.
 - **Type**: refine-draft

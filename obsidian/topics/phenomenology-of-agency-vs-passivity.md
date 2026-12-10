@@ -2,9 +2,9 @@
 title: "Phenomenology of Agency vs Passivity"
 description: "Maps the felt contrast between doing and undergoing along more than one dimension, surveys the dissociations that pull it apart, and offers the Map's selection reading as one the evidence fits without establishing."
 created: 2026-02-09
-modified: 2026-11-16
+modified: 2026-12-10
 human_modified:
-ai_modified: 2026-11-16T03:34:29+00:00
+ai_modified: 2026-12-10T17:12:12+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -122,7 +122,7 @@ Under hypnosis, subjects report that their arm rises "by itself." The motor outp
 
 Anarchic hand syndrome (Della Sala et al., 1991) presents a further dissociation: patients recognise a hand as *theirs* (ownership) while denying authorship or control of its actions (agency). The hand reaches for objects, manipulates tools, even interferes with the other hand—all without the patient intending it. Ownership and agency, normally bundled together, are phenomenologically and neurologically separable.
 
-This article's central contrast is the *agency* layer. The parallel feature at the mine-ness layer—the felt for-me character by which an experience presents as belonging to a subject before any question of who initiated it—is treated in [[mine-ness]] and dissociates from agency only on the standard but most contested agency reading of [[thought-insertion|thought insertion]]: agency lost, ownership preserved. [[depersonalisation|Depersonalisation]] disturbs ownership, but whether felt initiation survives depends on the reading: on the Gallagher-style reading it does, while [[depersonalisation#The Active-Inference Self-Model|active-inference accounts]] find felt control disturbed as well, and the clinical sketch below records actions feeling automatic. A direct test in a non-clinical sample came back null: Ciaunica et al. (2024) compared groups scoring high and low on a depersonalisation scale (N = 93) and report no significant overall difference in rated agency or in intentional binding (binding slopes, p = 0.090). Binding is an imperfect index of initiation (discussed below), and a null at trait level does not show initiation spared in the disorder. The dissociation is therefore at most one-way, and only on the agency reading. Anarchic hand still shows that the sense of agency is not simply body-ownership plus motor output, since that package can be present while agency is missing. What more is required is a framework-internal question; the Map's answer—genuine conscious selection—is a reading it defends on other grounds, not something the dissociations alone establish.
+This article's central contrast is the *agency* layer. The parallel feature at the mine-ness layer—the felt ownership by which an experience presents as belonging to a subject before any question of who initiated it—is treated in [[mine-ness]] and dissociates from agency only on the standard but most contested agency reading of [[thought-insertion|thought insertion]]: agency lost, ownership preserved. [[depersonalisation|Depersonalisation]] disturbs ownership, but whether felt initiation survives depends on the reading: on the Gallagher-style reading it does, while [[depersonalisation#The Active-Inference Self-Model|active-inference accounts]] find felt control disturbed as well, and the clinical sketch below records actions feeling automatic. A direct test in a non-clinical sample came back null: Ciaunica et al. (2024) compared groups scoring high and low on a depersonalisation scale (N = 93) and report no significant overall difference in rated agency or in intentional binding (binding slopes, p = 0.090). Binding is an imperfect index of initiation (discussed below), and a null at trait level does not show initiation spared in the disorder. The dissociation is therefore at most one-way, and only on the agency reading. Anarchic hand still shows that the sense of agency is not simply body-ownership plus motor output, since that package can be present while agency is missing. What more is required is a framework-internal question; the Map's answer—genuine conscious selection—is a reading it defends on other grounds, not something the dissociations alone establish.
 
 ## What the Contrast Reveals
 
@@ -185,7 +185,7 @@ The disorders pull apart elements normally bundled with agency—authorship, eff
 - [[anarchic-hand-and-action-ownership]] — When authorship of action drops out while ownership of the limb persists: the agency/ownership dissociation made pathological
 - [[authentic-vs-inauthentic-choice]] — Phenomenological layers of ownership in choice
 - [[self-opacity|volitional opacity]] — Why the mechanism connecting will to action is invisible
-- [[mine-ness]] — The for-me phenomenal feature at the layer beneath agency, separable in pathology, and why the ownership relation hides from introspection
+- [[mine-ness]] — The phenomenal ownership feature at the layer beneath agency, separable in pathology, and why the ownership relation hides from introspection
 - [[consciousness-and-the-ownership-problem]] — The mine-ness layer's parallel question: why experience belongs to a subject at all, prior to any felt authorship
 - [[agency-void|The Agency Void]] — Why consciousness cannot verify its own causal powers, and cannot fully control its own states
 - [[interested-party-void|The Interested Party Void]] — Motivational corruption in consciousness's self-investigation

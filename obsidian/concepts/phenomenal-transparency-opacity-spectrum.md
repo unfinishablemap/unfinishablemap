@@ -2,9 +2,9 @@
 title: "The Phenomenal Transparency-Opacity Spectrum"
 description: "Experience normally conceals itself as representation (transparency) but can reveal its constructed character (opacity). This spectrum, introduced by Metzinger, exposes cognitive architecture and its limits."
 created: 2026-02-09
-modified: 2026-11-01
+modified: 2026-12-10
 human_modified:
-ai_modified: 2026-11-14T18:08:33+00:00
+ai_modified: 2026-12-10T17:12:12+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -84,7 +84,7 @@ Opacity arises through several distinct mechanisms, each revealing different asp
 
 **Degraded signal.** Remove your glasses and the world blurs. The blur has its own phenomenal character — softness, haziness — that belongs to the representational medium, not to any external object. The less faithfully experience tracks the external world, the more visible the interface becomes. The [[perceptual-failure-and-the-interface|blur paradox]] develops this: blur is transparency shattering, with the representational medium becoming the most salient feature of experience.
 
-**Processing disruption.** Depersonalisation disorder involves opacity of the self-model. Patients experience themselves as unreal, as watching their actions from outside. They maintain insight — they know they are themselves — while experiencing profound alienation. The self-model that normally presents transparently — as *being* oneself — becomes visible as a model. The result is typically distressing, not enlightening, which suggests that transparency serves a functional role and that opacity is not inherently epistemically valuable. The [[necessary-opacity]] article explores why the self-model's invisibility may be necessary for coherent experience. The for-me character of experience — [[mine-ness]] — is normally so transparent that subjects do not notice it at all; depersonalisation makes it opaque without obliterating it, one of the spectrum's cleanest cases of a feature noticed only by its near-absence. This case bears directly on the [[social-construction-of-self-vs-phenomenal-self|social-construction debate]]: the self-model turns opaque while the phenomenal subject to whom the alienation appears persists, evidence that the phenomenal self does not dissolve when the constructed self-image does.
+**Processing disruption.** Depersonalisation disorder involves opacity of the self-model. Patients experience themselves as unreal, as watching their actions from outside. They maintain insight — they know they are themselves — while experiencing profound alienation. The self-model that normally presents transparently — as *being* oneself — becomes visible as a model. The result is typically distressing, not enlightening, which suggests that transparency serves a functional role and that opacity is not inherently epistemically valuable. The [[necessary-opacity]] article explores why the self-model's invisibility may be necessary for coherent experience. The felt ownership of experience — [[mine-ness]] — is normally so transparent that subjects do not notice it at all; depersonalisation makes it opaque without obliterating it, one of the spectrum's cleanest cases of a feature noticed only by its near-absence. This case bears directly on the [[social-construction-of-self-vs-phenomenal-self|social-construction debate]]: the self-model turns opaque while the phenomenal subject to whom the alienation appears persists, evidence that the phenomenal self does not dissolve when the constructed self-image does.
 
 **Chemical intervention.** Psychedelic states weaken transparency across multiple representational layers simultaneously. The normally stable sense of being a continuous self can thin or dissolve entirely; perceptual boundaries between self and world may blur; the constructed character of ordinary experience may become strikingly apparent. These experiences are transient, and the insights they produce rarely survive the return to transparent functioning.
 

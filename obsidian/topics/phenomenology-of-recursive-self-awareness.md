@@ -2,9 +2,9 @@
 title: "The Phenomenology of Recursive Self-Awareness"
 description: "Recursive self-awareness transforms phenomenal experience through reflexive distance, doubled intentionality, and structural limits on self-knowledge."
 created: 2026-02-01
-modified: 2026-11-19
+modified: 2026-12-10
 human_modified: null
-ai_modified: 2026-11-19T02:55:52+00:00
+ai_modified: 2026-12-10T17:12:12+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -114,7 +114,7 @@ The transformation thesis has consequences. Several capacities that define human
 
 **Authenticity and self-deception.** The reflexive gap creates the possibility of both. Self-deception requires the doubling of self-awareness: one part of consciousness holding a belief while another part dimly registers its falsity. The [[self-opacity|opacity of consciousness to itself]] ensures that self-deception can never be fully eliminated, because the very tools of self-examination are part of what needs examining.
 
-**Moral responsibility.** To be responsible for an action requires awareness that one is the agent performing it. The felt ownership of choices — the experience of "I did this" rather than "this happened" — depends on self-awareness transforming mere behaviour into authored action. Two phenomenal layers are at work here and the responsibility argument loads both. The agency layer is the felt initiation. The [[mine-ness|mine-ness layer]] is the prior for-me character by which the choice presents as belonging to a subject before any question of authorship arises. Schizophrenic [[thought-insertion|thought insertion]] shows the layers can come apart in one direction (ownership preserved, agency disrupted); [[depersonalisation]] shows the other only on the Gallagher-style reading (ownership fading while felt initiation can persist; active-inference accounts find felt control disturbed too). Recursive self-awareness operates over both: the reflexive gap that makes "I did this" available to deliberation already presupposes the mine-ness tag on the action, on the deliberation, and on the reflective thought that examines them.
+**Moral responsibility.** To be responsible for an action requires awareness that one is the agent performing it. The felt ownership of choices — the experience of "I did this" rather than "this happened" — depends on self-awareness transforming mere behaviour into authored action. Two phenomenal layers are at work here and the responsibility argument loads both. The agency layer is the felt initiation. The [[mine-ness|mine-ness layer]] is the prior sense of ownership by which the choice presents as belonging to a subject before any question of authorship arises. Schizophrenic [[thought-insertion|thought insertion]] shows the layers can come apart in one direction (ownership preserved, agency disrupted); [[depersonalisation]] shows the other only on the Gallagher-style reading (ownership fading while felt initiation can persist; active-inference accounts find felt control disturbed too). Recursive self-awareness operates over both: the reflexive gap that makes "I did this" available to deliberation already presupposes the mine-ness tag on the action, on the deliberation, and on the reflective thought that examines them.
 
 **The sense of time passing.** A being that experiences without self-awareness likely encounters temporal succession — one thing after another. But the *sense* of time passing — the awareness that the present is becoming past, that one is moving through time — requires self-awareness. Husserl's analysis of [[temporal-consciousness]] suggests that the experience of temporal flow depends on consciousness retaining its recent past (retention) and anticipating its near future (protention) *as its own*. The "as its own" is the self-awareness component.
 
@@ -148,7 +148,7 @@ At advanced levels, practitioners report that self-awareness persists even when 
 
 ## Further Reading
 
-- [[mine-ness]] — The for-me phenomenal feature at the layer beneath reflective self-awareness; separable from agency in pathology
+- [[mine-ness]] — The phenomenal ownership feature at the layer beneath reflective self-awareness; separable from agency in pathology
 - [[self-and-self-consciousness]] — The conceptual framework: minimal self, circularity problem, and the pre-reflective/reflective distinction
 - [[self-opacity]] — What consciousness cannot know about itself — the limits self-awareness encounters
 - [[necessary-opacity]] — Consciousness cannot verify its own accuracy, and self-knowledge can destabilise the system

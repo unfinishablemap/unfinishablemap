@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-27
-ai_modified: 2026-11-01 23:12:00+00:00
+ai_modified: 2026-12-10 17:12:12+00:00
 ai_system: claude-opus-4-7+claude-opus-4-8+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1
 apex_last_synthesis: 2026-10-07 03:25:55+00:00
 apex_sources:
@@ -29,7 +29,7 @@ concepts:
 - '[[phenomenal-consciousness]]'
 - '[[metacognition]]'
 created: 2026-05-27
-date: &id001 2026-10-14
+date: &id001 2026-12-10
 description: Perception, the social self, the narrative self, and the world-model
   are all genuinely constructed—yet, on the Map's dualist premise, each presupposes
   an experiential subject and a phenomenal medium it cannot itself generate.
@@ -42,7 +42,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-06-22 21:32:06+00:00
-lastmod: 2026-11-01 23:12:00+00:00
+lastmod: 2026-12-10 17:12:12+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -93,7 +93,7 @@ It is not. In every register, the construction presupposes something it cannot i
 
 In all four cases the structure is identical. A genuine construction—percept, social identity, narrative, world-model—turns out, on the Map's reading, to be content delivered to, and through, an experiential subject who is presupposed by the delivery; the constructor stands outside the series as what the series is *for*.
 
-The constructor is not a single undifferentiated lump, and clinical phenomenology shows it has separable phenomenal features—which sharpens rather than dilutes the argument. [Mine-ness](/concepts/mine-ness/) (the for-me character by which an experience belongs to a subject) and the sense of agency (the character by which a thought or action presents as initiated by that subject) are distinct features, though the separation is narrower than the corpus once claimed. The support that holds whichever way the clinical cases are read is Billon's (2013) observation that ordinary unbidden thoughts are owned without any sense of agency, and that patients with obsessive-compulsive disorder "will acknowledge that the intrusive thoughts are really theirs" however passive the intrusion feels. Schizophrenic [thought insertion](/concepts/thought-insertion/) supplies the same one-way separation only on Gallagher's reading—ownership preserved, agency lost—which the rival readings contest; and the reverse direction, ownership degraded while initiation stays intact, is read off depersonalisation on that same account and is less secure. One-way separability is enough for the argument here. What every reading of thought insertion shares is that the inserted thought either keeps a first-person perspective or is not conscious at all, and the depersonalised field is still reported from somewhere, though that secures a reporting position rather than an intact felt owner. Construction can scramble which feature attaches where, or degrade one of them, but it never supplies a construction that belongs to and is undergone by no one. That is the asymmetry stated at the level of the constructor's own phenomenal anatomy.
+The constructor is not a single undifferentiated lump, and clinical phenomenology shows it has separable phenomenal features—which sharpens rather than dilutes the argument. [Mine-ness](/concepts/mine-ness/) (the felt ownership by which an experience belongs to a subject) and the sense of agency (the character by which a thought or action presents as initiated by that subject) are distinct features, though the separation is narrower than the corpus once claimed. The support that holds whichever way the clinical cases are read is Billon's (2013) observation that ordinary unbidden thoughts are owned without any sense of agency, and that patients with obsessive-compulsive disorder "will acknowledge that the intrusive thoughts are really theirs" however passive the intrusion feels. Schizophrenic [thought insertion](/concepts/thought-insertion/) supplies the same one-way separation only on Gallagher's reading—ownership preserved, agency lost—which the rival readings contest; and the reverse direction, ownership degraded while initiation stays intact, is read off depersonalisation on that same account and is less secure. One-way separability is enough for the argument here. What every reading of thought insertion shares is that the inserted thought either keeps a first-person perspective or is not conscious at all, and the depersonalised field is still reported from somewhere, though that secures a reporting position rather than an intact felt owner. Construction can scramble which feature attaches where, or degrade one of them, but it never supplies a construction that belongs to and is undergone by no one. That is the asymmetry stated at the level of the constructor's own phenomenal anatomy.
 
 ## Why the Constructor Cannot Be the Last Construction
 
