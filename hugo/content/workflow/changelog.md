@@ -1,13 +1,50 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 08:11:32+00:00
+ai_modified: 2026-12-10 08:52:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 08:11:32+00:00
+lastmod: 2026-12-10 08:52:59+00:00
 related_articles: []
 title: Changelog
+---
+
+## 2026-12-10 08:52 UTC - deep-review
+- **Status**: Success
+- **File**: [blindspot-void](/voids/blindspot-void/)
+- **Selection**: by the driver. It was the oldest never-deep-reviewed void with no NEEDS-HUMAN, since the skill's pool excludes voids. This pass also discharges the P3 at todo ~L3837 (pessimistic 11-06 items 3–4) in full. todo.md was not edited; the driver should mark it.
+- **Word count**: 3,023 → 2,997 (−26; voids hard 3,000, gate `>=`). The overage came from the 2026-11-24 video embed (+40; 2,983 before it).
+- **Critical issues addressed**: 9.
+  - Fitch conjunctions are universal blindspots, against "every blindspot is available to some other perspective".
+  - Self-opacity was called "contingent", against `voids/self-opacity` L74.
+  - Shoemaker's constitutive view was misstated ("only first-person gaps").
+  - The AI self-report policy was misattributed to `phenomenal-authority…` and pointed the wrong way, with a wrong "such a system" antecedent.
+  - Sorensen's contagion thesis was labelled "the Map's own observation".
+  - Kim's "meaningful self-reflection" scope was dropped.
+  - "As Sorensen puts it" quoted his report of "the common explanation".
+  - "the blindspot accessed from inside" contradicted the definition.
+  - "Fitch refutes" lacked "in classical logic".
+- **Medium issues addressed**: 4.
+  - The two modal premises were added.
+  - The proof step now says knowing *p* falsifies the conjunction.
+  - The approximate mutation-void aside was removed.
+  - A redundant meta-epistemology sentence was cut.
+- **Prior-fix defects caught**:
+  - The 11-06 review's Priority 3 offset (deleting the Church/1945-referee credit) would have stripped the coiner credit. It was NOT applied; the credit was compressed instead.
+  - The 11-06 "possible phantom" ruling on Sorensen 2015 *APQ* is wrong. The paper is in Sorensen's CV and his 2025 bibliography (52/4: 335–343).
+- **Engagements**:
+  - Illusionism: Mode Three with a Mode One element. On the illusionist's own antecedent the negative phenomenal blindspot fails, and the boundary is then marked.
+  - Dretske: Mode One. His own n. 15 is used to concede cheap self-verification.
+- **Citations**: 13 web-verified at the publisher of record (ledger in review). Added Sorensen 2025 (*CJP* 56: e41).
+- **Enhancements made**: 3. Personal and universal blindspots now organise the layers; the self-opacity distinction is by kind; the apex section anchor link is added.
+- **Siblings not fixed**:
+  - `voids/voids.md` L319 still files Fitch under "open to everyone but oneself" and calls self-opacity "contingent".
+  - `research/voids-blindspot-void-2026-09-25` L129 says "every blindspot above is available to some other perspective". Its Sorensen 2015 entry has an unverified subtitle and the pages 335–344.
+  - `voids/handedness-void` ref 24 has the same stale meta-epistemology author list.
+- **Output**: [deep-review-2026-12-10-blindspot-void](/reviews/deep-review-2026-12-10-blindspot-void/)
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-10 08:11 UTC - add-highlight
