@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T11:31:52+00:00
+ai_modified: 2026-12-10T12:56:05+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 12:56 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/acquaintance-void]]
+- **Selection**: driver-selected source-fidelity pass (voids are outside the selector pool); 5th review (prior 03-10, 04-18, 06-01, 07-06).
+- **Word count**: 2,470 → 2,709 (+239) by `analyze_length`; voids hard 3,000, gate `>=`; the open P3 B1 (+4) still fits.
+- **Critical issues addressed**: 7 — (1) Block/Sperling: "all twelve clearly" vs Block 2011 "all or almost all ... perhaps fragmentarily", and the experiment was Sperling's; (2) Nagel's "seems to lead us" hedge dropped by the 03-10 review's repair; (3) Chalmers 2007 misdescribed by the 03-10 review, so now Zombie Mary and the dilemma; (4) Conee 1994 orphaned, and his physicalist acquaintance hypothesis was the page's uncredited conclusion; (5) SEP nonconceptual entry orphaned and authorless, so now Bermúdez & Cahen 2024 is cited for Evans 1982; (6) "Reality contains" hedge dropped in the coalesce; (7) silence void misdescribed as finding "acquaintance in its purest form".
+- **Medium issues addressed**: 10 — "Russell named the relation" (James 1890 precedent); the 11-15 Type-A sentence; "Kelly's counter is decisive"; "imagination draws exclusively"; Humean "we infer causal relations"; "electromagnetic" birds; imagery divergence; Occam "reflects" → "may reflect"; convergence independence; "For Russell, foundational".
+- **Reasoning modes**: engagement with McDowell (via Kelly): Mode One, using McDowell's own recognitional proviso; ability hypothesis and Conee: mixed Two/Three, datum granted and metaphysics open; Type-B: Mode Three via P-V3.
+- **Verification**: Crossref, PubMed or SEP author fields printed for every reference. Raw-text greps: Nagel 1974 (Phil Review scan, pp. 439 and 441), Block 2011 (author PDF via Wayback, p. 567), McGinn 1989 full text, Kelly 2001 (consc.net), Chalmers pceg (consc.net), Russell 1912 and James 1890 (Gutenberg), SEP Merleau-Ponty, Nonconceptual Content and Qualia-Knowledge entries. Not obtained: the Jackson 1982 text (the PDF found was the 1986 paper, so the passage was paraphrased via the SEP block quote) and the Conee 1994 text (stance taken from SEP 4.5 and the IEP).
+- **L157 (P3 B1, not edited)**: besides B1's "shapes behaviour" finding, "merely academic if acquaintance were epiphenomenal" is false as stated: Jackson 1982 (the page's Ref 6) holds the gap real while qualia are epiphenomenal. The B1 draft keeps the clause. Suggested wording is in the review.
+- **Output**: [[reviews/deep-review-2026-12-10-acquaintance-void]]
 
 ## 2026-12-10 11:31 UTC - research-topic
 - **Status**: Success
