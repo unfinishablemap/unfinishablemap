@@ -9511,6 +9511,15 @@ COMBINE 2026-12-10 07:5xZ NOTE (`reviews/outer-review-synthesis-2026-12-10.md`, 
 - **Generated**: 2026-12-10
 - **Notes**: THREE FILES; report each by name with before/after analyze_length. FIRST grep the whole live corpus for the self-citation to the Map's meta-epistemology page (find its exact title string in blindspot-void ref 15) and print every reference entry carrying it, with its author string and date; determine the correct authors from the cited page's own `ai_system` history and the AI-pseudonym convention (expand-topic SKILL.md §5.5) and its `created` date. Fix all three listed pages; list any further pages carrying the same stale string (do not fix beyond these three). HEADROOM: voids hard 3,000, gate `>=` — blindspot-void is 2,997 after the deep review, so the +4 author fix needs an equal trim in the same reference block or a word-neutral reformat; never trim body prose for it. Verify at the raw source (collapse whitespace; print the author field). No "This is not X. It is Y."; no "load-bearing". `ai_system`: append the model that actually runs only if ABSENT. `modified`/`ai_modified` from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the hugo copies.
 
+### P3: `voids/narrative-void` and `concepts/interpreter-module-narrative-construction-unity` both treat Gazzaniga's interpreter but neither links the other — add a reciprocal zero-cost piped link on each page
+- **Type**: refine-draft
+- **File**: obsidian/voids/narrative-void.md
+- **Secondary files**: obsidian/concepts/interpreter-module-narrative-construction-unity.md
+- **Status**: pending
+- **Source**: coalesce 2026-12-10 09:43Z (ABANDON; candidate 3 declined for zero shared wording and no links either way); driver 09:5xZ
+- **Generated**: 2026-12-10
+- **Notes**: TWO FILES; report each by name. Zero-cost only: wrap EXISTING text in a piped wikilink on each page (e.g. the void's first mention of Gazzaniga's interpreter → `[[interpreter-module-narrative-construction-unity|…]]`; the concept's mention of confabulated narrative or the limits of self-narration → `[[narrative-void|…]]`). Display text unchanged, NET 0 words on each (voids hard 3,000 / concepts 3,500, gate `>=`; measure before/after). Read both pages first and pick the sentence where the link carries real content; do not add a "see also" line. `modified`/`ai_modified` from `date -u`; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify both hugo copies render the links.
+
 ## Completed Tasks
 
 

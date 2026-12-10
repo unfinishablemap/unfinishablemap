@@ -1,9 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T09:19:58+00:00
+ai_modified: 2026-12-10T09:43:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 09:43 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate; incremental re-screen against `## 2026-12-09 10:10 UTC - coalesce`, plus a new verbatim-duplication screen aimed at freeing a voids slot)
+- **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125. Unchanged. Six void expand-topic tasks (five pending, one NEEDS-HUMAN) wait for the one voids slot.
+- **Delta since base `0ebdc4cc58`**: `git diff --diff-filter=ADR` over topics, concepts, voids, apex and `archive/` is empty. 14 pool pages edited (`analyze_length`, old→new): concepts `collapse-and-time` 2474→3307, `cotard-delusion` 3495→3371, `temporal-consciousness` 3066→3286; topics `aesthetics-and-consciousness` 3603→3664, `clinical-phenomenology-and-altered-experience` 3816→3879, `consciousness-and-the-ontology-of-temporal-becoming` 3650→3850, `phenomenology-of-musical-understanding` 3150→3325, `tonic-immobility-and-awareness` 2804→2844, `william-james-consciousness` 3974→3978; voids `blindspot-void` 3023→2997, `cross-state-void` 3039→2994, `interested-party-void` 2875→2933, `meaning-void` 2556→2558, `taboo-void` 3027→2999. None gained a fitting partner; all 14 are inside the floor.
+- **Floor move** (11-25 → 11-26T00:00Z): releases 25 pages last touched on 11-25. None has a fitting partner with related content. Inside the floor: 148 pages, 53 of them voids.
+- **New screen (verbatim duplication)**: 8-word shingle containment over bodies (references, Further Reading and house-style headings stripped; shingles in more than 5 pages dropped), so a pair whose texts repeat each other can be costed with the repeats removed. The highest containment in the corpus is 0.109 (`concepts/selection-only-channel` in `topics/selection-only-mind-influence`, which would still need a 2,831-word cut). The highest for a void is 0.071 (`concepts/carrolls-regress` in `voids/inference-void`). Shared text is too small for de-duplication to make any pair fit.
+- **Void absorption** (void archived, its content folded into an existing host, so the host's section count does not rise; cap = host's hard limit minus 1): the smallest cut over 121 void pairs with cosine ≥ 0.25 is 1,344 words. Voids-only: the smallest pair sum is 4,023 against 2,999; 64 of 124 voids already sit at 2,900 words or more.
+- **Top three declined**:
+  - `voids/imagery-void` (2975) → `topics/aphantasia` (2759). The strongest void overlap (cosine 0.508, containment 0.031), but it needs a 1,643-word cut. The roles differ by design: aphantasia L103 says "The imagery void gives the abstract structural treatment of why this trichotomy cannot be settled from inside the imager's perspective". The void carries material the topic lacks: the Würzburg–aphantasia recurrence (L93) and olfactory near-aphantasia (L95).
+  - `voids/inference-void` (2956) → `concepts/carrolls-regress` (2387). Cosine 0.495, with the highest void containment (0.056), and it needs a 1,679-word cut. The duplication has already been resolved by deferral: void L58 says "The regress is stated in full at carrolls-regress", L78 hands Brandom's reply to the concept, and the concept (L31) calls itself "the canonical entry point". Merging would undo that.
+  - `voids/narrative-void` (2547) → `concepts/interpreter-module-narrative-construction-unity` (2296). The smallest cut of any void absorption (1,344), but cosine is only 0.302, containment 0.000 and neither page links the other. The whole cut would come out of unique void content: more than half the page, of which only "The Unreliable Narrator" touches Gazzaniga. The concept argues one narrow distinction (confabulated reasons versus present unity). The void was touched on 11-26, inside the floor. The runner-up `voids/apophatic-cartography` → `concepts/apophatic-approaches` (cut 1,345) is declined because the void is itself a three-way coalesce product, and concept L84 frames it as the extension ("develops these methods into a formal framework").
+- **Control**: pool 863 after dropping the sidecar and three section index files. Corpus-wide fitting pairs = 151, as on 12-07, 12-08 and 12-09. The best fitting pair, `phenomenal-depth` + `phenomenal-presentation` (0.120), is still declined for its `**Versus [[phenomenal-depth]].**` carve-out. The only fitting pairs that involve a void pair `simulation-detection-void` with unrelated concepts (cosine ≤ 0.025).
+- **Finding**: overlap and fit remain disjoint, and verbatim duplication is too low to close the gap. A voids slot cannot come from coalescing. It has to come from `/archive`, `/condense` or a cap raise. Aside: `narrative-void` and `interpreter-module-narrative-construction-unity` share Gazzaniga-interpreter material but do not link each other. That is a possible reciprocal link; no task was minted.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-10 09:19 UTC - refine-draft
 - **Status**: Success
