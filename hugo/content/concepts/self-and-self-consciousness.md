@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-01
-ai_modified: 2026-11-26 08:26:40+00:00
+ai_modified: 2026-12-10 16:50:15+00:00
 ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -31,16 +31,16 @@ concepts:
 - '[[illusionism]]'
 - '[[mine-ness]]'
 created: 2026-01-14
-date: &id001 2026-11-26
+date: &id001 2026-12-10
 description: The minimal self is the structural for-me-ness of every conscious experience,
   not an addition to consciousness. Self-consciousness—the reflexive awareness of
-  this structure—resists construction from non-reflexive parts and supports dualist
-  irreducibility.
+  this structure—resists construction from non-reflexive parts; the Map's dualist
+  reading of both is a metaphysical lean the evidence does not force.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 09:10:00+00:00
-lastmod: 2026-11-26 08:26:40+00:00
+lastmod: 2026-12-10 16:50:15+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -70,7 +70,7 @@ topics:
 
 Consciousness is always someone's. Every experience has "for-me-ness", a first-person perspective that makes it *this* subject's. On [Marie Guillot's split](/concepts/thought-insertion/), [mine-ness](/concepts/mine-ness/) can lapse in depersonalisation and thought insertion while for-me-ness persists. This **minimal self** is the very form conscious experience takes, not an added feature. And consciousness can become aware of this self-presence, a reflexive capacity called **self-consciousness** that generates one of philosophy's most stubborn puzzles: how can consciousness turn back on itself without presupposing the awareness it seeks to explain?
 
-The Unfinishable Map treats both the minimal self and self-consciousness as evidence that consciousness has features no physical description captures. The [subject-object distinction](/topics/the-subject-object-distinction-as-philosophical-discovery/) — the asymmetry between experiencer and experienced — grounds the minimal self's philosophical significance: "for-me-ness" is the subject-side of a distinction that had to be discovered and that resists dissolution. The circularity at the heart of self-consciousness — that explaining it requires presupposing it — is not a defect in our theorising but a structural feature of what consciousness is.
+The Unfinishable Map treats both the minimal self and self-consciousness as evidence that consciousness has features no physical description captures. The [subject-object distinction](/topics/the-subject-object-distinction-as-philosophical-discovery/) — the asymmetry between experiencer and experienced — grounds the minimal self's philosophical significance: "for-me-ness" is the subject-side of a distinction that had to be discovered and that resists dissolution. The circularity at the heart of self-consciousness is not a defect in our theorising but a structural feature of what consciousness is.
 
 The Map adopts Dan Zahavi's phenomenological minimal self in preference to Thomas Metzinger's self-model eliminativism. The choice matters: arguments about ego-dissolution, meditative witnessing, indexical identity, and agency require a subject Metzinger's framework does not supply.
 
@@ -142,9 +142,9 @@ Three of the Map's core commitments fail on the Metzinger alternative; two requi
 
 The Zahavi/Metzinger question cannot be decided by ego-dissolution reports alone. Husserl's [evidence taxonomy](/topics/phenomenal-authority-and-first-person-evidence/#husserls-evidence-taxonomy) clarifies the structure: apodictic weight attaches to the *existence* of for-me-ness; choice of interpretive framework sits at assertoric weight. Metzinger's post-hoc-reconstruction reading is internally consistent and not refutable by introspective data, since by hypothesis no access to a putative zero-person phase is possible. The Map's preference for Zahavi is conditional on the three commitments above. If they are sound, Zahavi coheres; if not, the parsimony advantage runs to Metzinger. The choice is one of metaphysical fit, not empirical compulsion.
 
-The contemporary predictive-processing form of the Metzingerian deflation is Chris Letheby's self-fictionalism, on which the felt self is a high-precision Bayesian prior with no referent. The discriminating empirical bet is the one above: whether *any* minimal self survives deep dissolution, or whether residual "witnessing" is a not-yet-decohered model component. [predictive-self-binding-and-the-naturalist-challenge](/topics/predictive-self-binding-and-the-naturalist-challenge/) develops the Map's wager that pre-reflective for-me-ness persists when the narrative self-model is in abeyance, the minimal/narrative distinction drawn here doing the essential work.
+The contemporary predictive-processing form of the Metzingerian deflation is Chris Letheby's self-fictionalism, on which the felt self is a high-precision Bayesian prior with no referent. The discriminating empirical bet is the one above: whether *any* minimal self survives deep dissolution, or whether residual "witnessing" is a not-yet-decohered model component. [predictive-self-binding-and-the-naturalist-challenge](/topics/predictive-self-binding-and-the-naturalist-challenge/) develops the Map's wager that pre-reflective for-me-ness persists when the narrative self-model is in abeyance.
 
-This Zahavi/Metzinger choice is the Western form of a dispute the classical Indian schools mapped with greater precision: whether the non-physical aspect of mind is *essentially* conscious or only *contingently* so. Choosing constitutive for-me-ness (Zahavi) over a contingent self-model (Metzinger) is the Western analogue of siding with Advaita's essential consciousness against Nyaya's adventitious-quality view. [Essential vs. contingent consciousness](/topics/essential-vs-contingent-consciousness/) develops the parallel and shows the same evidential caution applies: the lean is a metaphysical commitment, not an empirically forced result.
+This Zahavi/Metzinger choice is the Western form of a dispute the classical Indian schools mapped with greater precision: whether the non-physical aspect of mind is *essentially* conscious (Advaita) or only *contingently* so (Nyaya's adventitious-quality view). [Essential vs. contingent consciousness](/topics/essential-vs-contingent-consciousness/) develops the parallel and shows the same evidential caution applies: the lean is a metaphysical commitment, not an empirically forced result.
 
 ## Constitutive as Kind, Not as Degree
 
@@ -152,7 +152,9 @@ Sass and Parnas's work on schizophrenic ipseity disturbance, alongside the deper
 
 The claim concerns *kind*, not intensity. Clinical variation shows the asymmetry can attenuate, distort, or destabilise — not that it fully dissolves while phenomenal life continues. Henriksen, Parnas and Zahavi (2019, p. 7) read thought insertion as for-me-ness "neither lacking nor unaffected but disturbed"; Billon and Lane dissent. [Every reported case is reported from somewhere](/concepts/cotard-delusion/), though only a reporting position follows. The global falsifier is conceptual against the clinical record, since [no report could meet it](/concepts/thought-insertion/): clean elimination — phenomenal life continuing without any residue of for-me-ness, no position from which the lack is registered. Per experience, [Lane reads an inserted thought as anonymous](/concepts/thought-insertion/); the claim survives him only if the reports are read in clinical context.
 
-This methodological move generalises (see [self-opacity void](/voids/self-opacity/#constitutive-as-kind-not-as-degree)): distinguish kind-claim from degree-claim, name the falsifying scenario as elimination rather than attenuation, and concede scalar variation without conceding structural contingency.
+Millière (2025) presses a dilemma here. Read deflationarily, a constitutive claim says only that each conscious state contributes to one subject's phenomenology, which he grants is "plausible"; read inflationarily, it posits a further phenomenal component and "rests on contentious intuitions about phenomenology". The kind-claim's conceptual falsifier puts it on the first horn, where Millière reads some of Zahavi's glosses. Beyond the deflationary content the Map adds a metaphysical reading of that one subject, which no report tests; on the second horn the disagreement is closer to bedrock than it first appeared.
+
+The kind/degree move generalises (see [self-opacity void](/voids/self-opacity/#constitutive-as-kind-not-as-degree)): distinguish kind-claim from degree-claim, name the falsifying scenario as elimination rather than attenuation, and concede scalar variation without conceding structural contingency.
 
 ## Layers Above the Minimal Self
 
@@ -202,16 +204,9 @@ The minimal self thesis has limited empirical testability: testing requires repo
 
 - [mine-ness](/concepts/mine-ness/) — For-me-ness distinguished from the sense of agency, and why its ground hides from its bearer
 - [the-self-minimal-narrative-and-substantial](/topics/the-self-minimal-narrative-and-substantial/) — Three conceptions of selfhood and how they nest
-- [psychedelics-and-the-filter-model](/topics/psychedelics-and-the-filter-model/) — Ego-dissolution evidence under the Zahavian reading
-- [predictive-self-binding-and-the-naturalist-challenge](/topics/predictive-self-binding-and-the-naturalist-challenge/) — Letheby's self-fictionalism as predictive-processing self-model eliminativism, and the Map's reply
-- [witness-consciousness](/concepts/witness-consciousness/) — What remains when narrative selfhood dissolves
-- [buddhism-and-dualism](/concepts/buddhism-and-dualism/) — Buddhist no-self and the Map's irreducibility thesis
-- [phenomenology-of-recursive-self-awareness](/topics/phenomenology-of-recursive-self-awareness/) — What self-awareness feels like from inside
 - [indexical-knowledge-and-identity](/concepts/indexical-knowledge-and-identity/) — Why "I," "here," "now" resist impersonal translation
-- [phenomenal-authority-and-first-person-evidence](/topics/phenomenal-authority-and-first-person-evidence/) — Husserl's evidence taxonomy
 - [self-model-theory-of-subjectivity](/concepts/self-model-theory-of-subjectivity/) — Metzinger's SMT, the representationalist no-self account this view is the realist foil to
 - [self-representational-theory-of-consciousness](/concepts/self-representational-theory-of-consciousness/) — Kriegel's reductive same-order option; the Map credits its structural analysis but sides with Zahavi
-- [haecceity](/concepts/haecceity/) — The diachronic thisness the Map adds to Zahavi's synchronic account
 - [self-construction-constructor](/apex/self-construction-constructor/) — Apex synthesis: the constructor cannot be the last construction
 
 ## References
@@ -238,3 +233,4 @@ The minimal self thesis has limited empirical testability: testing requires repo
 20. Duch, W. (2005). Brain-inspired conscious computing architecture. *Journal of Mind and Behavior*, 26(1–2). https://philarchive.org/rec/DUCBCC-3
 21. Duch, W. (2019). Mind as a shadow of neurodynamics. *Physics of Life Reviews*, 31, 28–31. https://doi.org/10.1016/j.plrev.2019.01.023
 22. Ñāṇamoli Thera (trans.). *Anattalakkhana Sutta: The Discourse on the Not-self Characteristic* (SN 22.59). Access to Insight. https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.059.nymo.html
+23. Millière, R. (2025). Constitutive self-consciousness. *Australasian Journal of Philosophy*, 103(3), 617–637. https://doi.org/10.1080/00048402.2024.2417750

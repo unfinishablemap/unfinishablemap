@@ -1,9 +1,77 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T15:14:41+00:00
+ai_modified: 2026-12-10T16:47:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 16:47 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/self-and-self-consciousness]]
+- **Task**: P2 from [[reviews/outer-review-2026-12-10-gemini-4-neon]] §3.2 / weakness 6 (synthesis singleton S-g, with U-a routed as a conditional check). The kind-claim at §Constitutive as Kind, Not as Degree did not engage Millière's (2025) deflationary/inflationary dilemma.
+- **Original score**: n/a. `scripts/curate.py` is absent; the task Notes and the review's Verification Notes were the brief.
+- **Length** (`analyze_length`, concepts hard 3,500, gate `>=`): 3,497 → 3,493 (−4; cap was +2). The additions cost +101: 89 words of reply and 12 words of References entry. The cuts below recover 105.
+- **Source and basis**: Millière, R. (2025), "Constitutive Self-Consciousness", *AJP* 103(3), 617–637, DOI 10.1080/00048402.2024.2417750.
+  - Crossref author field: `{'given': 'Raphaël', 'family': 'Millière', 'affiliation': 'Macquarie University', ORCID 0000-0001-6965-6073}`; online 2024-12-11, print 2025-07-03.
+  - The version of record could not be reached: T&F returned 403, and so did the Macquarie repository. Unpaywall and OpenAlex list only the green PhilArchive copy (MILCSL-4, "submittedVersion"). PhilArchive live returned 403.
+  - Full text was read from the Wayback copy of https://philpapers.org/archive/MILCSL-4.pdf (snapshot 20240812132313). All five Wayback snapshots, from 2024-02-29 to 2024-08-12, share one digest. This is the SUBMITTED version, 25 pp., and predates publication.
+  - Its abstract matches the OpenAlex abstract of the published version word for word, after normalising PDF hyphenation.
+- **Quoted strings**: two, each grep-verified (count 1) in the OpenAlex published abstract AND in the preprint:
+  - "plausible", from "the deflationary reading of the constitutive claim is plausible";
+  - "rests on contentious intuitions about phenomenology".
+- **Paraphrases resting on the preprint body** (spans grep-verified, count 1 each; not checked against the version of record):
+  - the deflationary content "each conscious state contributes to one subject's phenomenology". §5: "(a) that M constitutively contributes to my overall phenomenology, and (b) that M does not constitutively contribute to any other subject's"; §8: "one (and only one) subject's phenomenology".
+  - "a further phenomenal component". §6 on (UIA) clause (b): "suggesting that it is a further component of the state's phenomenal character".
+  - "where Millière also reads Zahavi". In §5 he works through Zahavi's PHENOMENAL TWINS case and concludes "on this deflationary account … 'for-me-ness' … strikes me as true". Footnote 18 cites "Zahavi (2017, 2018) for a defense against misunderstandings of his minimal interpretation of (SC2)". His named inflationists are Kriegel, Janzen, Montague, Chaturvedi and Giustina.
+  - Caveat: §6 does cite "Zahavi 2005: 24" among those who say their view is best supported by phenomenology. The classification therefore rests on §5 and footnote 18, which is why the article says "reads", not "classifies".
+  - Not used: Millière's overall conclusion that "we should abandon the idea that self-consciousness is constitutive of consciousness" (§8, and the abstract's last sentence). On the deflationary horn his objection is to the label, not the content.
+  - Gemini's "trivial" gloss of the deflationary horn is NOT Millière's word. He says "plausible" and "true".
+- **Reply added** (new paragraph after the L148 paragraph, before "…move generalises"): "Millière (2025) presses a dilemma here. Read deflationarily, a constitutive claim says only that each conscious state contributes to one subject's phenomenology, which he grants is "plausible"; read inflationarily, it posits a further phenomenal component and "rests on contentious intuitions about phenomenology". The kind-claim's conceptual falsifier puts it on the first horn, where Millière also reads Zahavi. Beyond the deflationary content the Map adds a metaphysical reading of that one subject, which no report tests; on the second horn the disagreement is closer to bedrock than it first appeared."
+- **Engagement with Millière**: Mode Three, with an in-framework concession.
+  - Deflationary horn: the kind-claim survives on Millière's own terms, since he grants that horn. The cost is evidential reach: what the Map builds on it is metaphysical and untested by reports.
+  - Inflationary horn: no in-framework argument is available beyond the intuitions he contests, so the reply marks the boundary ("closer to bedrock").
+  - No mode label in the article.
+- **References**: + "23. Millière, R. (2025). Constitutive self-consciousness. *Australasian Journal of Philosophy*, 103(3), 617–637." with the DOI.
+  - (surname, year) check: the page had no Millière entry before, and this is the only Millière work on the page.
+  - It is distinct from the Millière works cited on the symbol-grounding, LLM, Chinese-room and predictive-self-binding pages; none was merged.
+- **OLD → NEW** (each OLD `str.count` 1 before editing):
+  - L150 (antecedent fix after the insertion): "This methodological move generalises" → "The kind/degree move generalises". Word-neutral.
+  - Cut L68: "The circularity at the heart of self-consciousness — that explaining it requires presupposing it — is not a defect" → "The circularity at the heart of self-consciousness is not a defect". −8. It restates the question that closes L66 ("without presupposing the awareness it seeks to explain?").
+  - Cut L140: "persists when the narrative self-model is in abeyance, the minimal/narrative distinction drawn here doing the essential work." → "persists when the narrative self-model is in abeyance." −9. A self-referential flourish, not a hedge.
+  - Cut L142: "whether the non-physical aspect of mind is *essentially* conscious or only *contingently* so. Choosing constitutive for-me-ness (Zahavi) over a contingent self-model (Metzinger) is the Western analogue of siding with Advaita's essential consciousness against Nyaya's adventitious-quality view." → "whether the non-physical aspect of mind is *essentially* conscious (Advaita) or only *contingently* so (Nyaya's adventitious-quality view)." −19. The second sentence restated the first ("Western form" / "Western analogue"). The calibration close, "the lean is a metaphysical commitment, not an empirically forced result", is KEPT.
+  - Cut seven Further Reading entries whose targets keep at least one body link with equivalent text (−69):
+    - [[psychedelics-and-the-filter-model]] "Ego-dissolution evidence under the Zahavian reading" (body L130);
+    - [[predictive-self-binding-and-the-naturalist-challenge]] "Letheby's self-fictionalism as predictive-processing self-model eliminativism, and the Map's reply" (body L140);
+    - [[witness-consciousness]] "What remains when narrative selfhood dissolves" (L162);
+    - [[buddhism-and-dualism]] "Buddhist no-self and the Map's irreducibility thesis" (L106, L162);
+    - [[phenomenology-of-recursive-self-awareness]] "What self-awareness feels like from inside" (L156);
+    - [[phenomenal-authority-and-first-person-evidence]] "Husserl's evidence taxonomy" (L92, L138);
+    - [[haecceity]] "The diachronic thisness the Map adds to Zahavi's synchronic account" (L164 says the same thing; the 2026-11-15 ChatGPT review quoted this gloss as evidence, and the body sentence carries that position).
+  - No hedge, qualifier, condition or reply to a critic was cut. The childhood-amnesia aside (L154) was considered and kept, because it is a 2026-04-29 deep-review calibration fix.
+- **Description (U-a conditional)**: TRIGGERED, because the reply concludes that the inflationary disagreement is closer to bedrock. Frontmatter only; no body words.
+  - OLD "…resists construction from non-reflexive parts and supports dualist irreducibility."
+  - NEW "…resists construction from non-reflexive parts; the Map's dualist reading of both is a metaphysical lean the evidence does not force."
+  - The new wording matches §Choice Under Metaphysical Commitment ("the lean is a metaphysical commitment, not an empirically forced result") and `research/deflationary-accounts-of-mineness-2026-11-26`, which grades the evidence as "compatible", not suggestive.
+- **Kind-claim wording**: UNCHANGED. The L148 paragraph and the section heading are untouched, so every anchor resolves. Its reading is now explicitly the deflationary one. Dependents to re-read for follow-up (NOT edited):
+  - [[voids/self-opacity]] L146 (the copy of the kind-claim; it speaks of "first-personal givenness … attenuated or fragmented" and lacks "only a reporting position follows");
+  - [[concepts/depersonalisation]] L39 ("Zahavian kind-claim that for-me-ness persists is unadjudicated") and L73 (the kind-claim "sides with the universalist about the reporting position", which is consistent with the deflationary horn);
+  - [[concepts/cotard-delusion]] L34 and L56 (owned by the open P1s and P2);
+  - [[concepts/thought-insertion]] L38;
+  - [[concepts/cognitive-phenomenology]] L188;
+  - [[concepts/phenomenal-consciousness]] L112;
+  - `research/cotard-delusion-2026-09-16` L40.
+- **Residue for the driver** (out of scope here):
+  - L106 "first-personal givenness admits of degrees" and L146 "scalar disruption of for-me-ness" sit uneasily with the deflationary horn, on which for-me-ness does not come in degrees. They read as pre-split terms (the felt degree belongs to mine-ness). This is the open P3 at todo ~L7122, which should add both spans.
+  - L68 "treats both the minimal self and self-consciousness as evidence that consciousness has features no physical description captures" carries the same calibration mismatch the description had. It is unfunded (+0 headroom target) and was left alone.
+  - Further Reading [[mine-ness]] gloss "For-me-ness distinguished from the sense of agency" uses the pre-split term (P3 territory).
+  - Bradley (2024) was NOT added. Its full text was not read.
+- **Checks**:
+  - Pronoun check passed: "he" = Millière; "it" (inflationary clause) = a constitutive claim; "puts it" = the kind-claim; "that one subject" = "one subject's phenomenology". The L150 antecedent was repaired.
+  - No "This is not X. It is Y.", no "load-bearing", no mode labels. Epiphenomenalism not conceded. Tenet 5 not invoked.
+  - Synced; the hugo copy has the reply, the reference and the description, and 0 hits for "supports dualist irreducibility" and "doing the essential work".
+- **Frontmatter**: `modified` 2026-11-26 → 2026-12-10; `ai_modified` 2026-11-26T08:26:40 → 2026-12-10T16:46:18+00:00 (from `date -u`). `ai_system` unchanged, because `claude-opus-5-5` was already present.
+- **Published**: yes
+- **Driver correction 16:50Z**: L150 "where Millière also reads Zahavi." → "where Millière reads some of Zahavi's glosses." (+3). The preprint §5 reads Zahavi's 2014 elucidation of for-me-ness as deflationary ("Thus, on this deflationary account"), but §6 lists "Zahavi 2005: 24" among the inflationists who appeal to phenomenology, so the unqualified attribution overstated. analyze_length 3,493 → 3,495 (net −2 against the original 3,497). Follow-ups appended to the open P3s at todo L2222 (L142 Advaita/Nyaya text changed) and L7124 (L106/L146 degree wording, mine-ness gloss, L68).
 
 ## 2026-12-10 15:12 UTC - refine-draft
 - **Status**: Success

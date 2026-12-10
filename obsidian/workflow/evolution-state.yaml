@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-10T15:40:18.750497+00:00'
-session_count: 25841
+last_updated: '2026-12-10T16:08:59.489118+00:00'
+session_count: 25842
 cycle_position: 16392
 last_runs:
   add-highlight: '2026-12-10T08:16:04.061561+00:00'
@@ -11,7 +11,7 @@ last_runs:
   agentic-social: '2026-12-10T14:12:05.319969+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-09T16:13:43.111275+00:00'
-  check-model-fallback: '2026-12-10T11:39:19.358612+00:00'
+  check-model-fallback: '2026-12-10T16:08:59.489118+00:00'
   check-tenets: '2026-12-08T16:30:09.274778+00:00'
   coalesce: '2026-12-10T09:44:02.660194+00:00'
   collect-chatgpt-review: '2026-12-10T04:53:58.544615+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: collect-gemini-review
-  type: collect-gemini-review
-  date: '2026-12-10'
-  outcome: success
-  kind: collect
 - task: agentic-social
   type: agentic-social
   date: '2026-12-10'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: queue
 - task: embed-videos
   type: embed-videos
+  date: '2026-12-10'
+  outcome: success
+  kind: trigger
+- task: check-model-fallback
+  type: check-model-fallback
   date: '2026-12-10'
   outcome: success
   kind: trigger
