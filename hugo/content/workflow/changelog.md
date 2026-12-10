@@ -1,13 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 07:54:27+00:00
+ai_modified: 2026-12-10 08:11:32+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 07:54:27+00:00
+lastmod: 2026-12-10 08:11:32+00:00
 related_articles: []
 title: Changelog
+---
+
+## 2026-12-10 08:11 UTC - add-highlight
+- **Status**: Partial by design. The highlight was added and synced to Hugo, but not committed, pushed or tweeted. Per the driver brief, the driver pushes, polls the live site, then tweets.
+- **Trigger**: the daily 08:00Z highlight + tweet slot, with `--tweet` passed as an argument; the tweet step is deferred to the driver.
+- **Subject**: [collapse-and-time](/concepts/collapse-and-time/), new §"Relativity and Local Becoming" (folded `b02b843f31`, 2026-12-09T20:29Z; refined `d6131be6d7`, 22:14Z). It was the driver's first choice, ahead of `topics/phenomenology-of-musical-understanding` and `topics/consciousness-and-the-ontology-of-temporal-becoming`.
+- **90-day check**: `git log -S "collapse-and-time" --since=2026-09-11T00:00:00+00:00` on both highlights files returned 0. Positive control: the 12-09 slug `bacterial-chemotaxis-and-minimal-biogenic-cognition` returned 1.
+- **Highlight** (`refinement`): "Can a Growing Block Survive Relativity?" Description (274 chars; tweet about 299 with the t.co link, in line with 12-09's 300): "Relativity seems to leave a growing block no edge to grow along. Stein's answer: what has become, relative to any event, is its causal past. The Map takes this local reading, the block growing at collapse events, and concedes physics does not show that collapse is becoming."
+- **Calibration**: every clause is in the live section. "seems to leave a growing block no edge to grow along" and "what has become, relative to any event, is its causal past" are verbatim. "The Map takes this local reading: the block grows at collapse events" is close to verbatim. "physics does not show that collapse is becoming; the identification is the Map's commitment" is the page's concession. The copy does not say physics permits the Map's reading: the page limits that to GRW-type models "that contain no mind". The title is a question, so it does not claim that the block survives.
+- **Deploy**: both article commits are already on origin/main and live. A curl of https://unfinishablemap.org/concepts/collapse-and-time/ at about 08:10Z matched "a preference for fit with established physics, not for economy" (added in `d6131be6d7`) once. The highlights page itself is not yet pushed.
+- **Files**: `obsidian/workflow/highlights.md` and `hugo/content/workflow/highlights.md` (sync changed only that file). `ai_modified` was set to UTC by hand, because the CLI writes a naive local timestamp. The CLI's trim dropped the 2026-11-17 entry (`bereavement-void`).
+- **Model**: claude-opus-5-5
+
 ---
 
 ## 2026-12-10 07:54 UTC - combine-outer-reviews

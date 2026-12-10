@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-09T08:10:19.904404'
+ai_modified: '2026-12-10T08:10:48+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-09'
+date: '2026-12-10'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-09 08:10:19.904404+00:00
-modified: '2026-12-09'
+lastmod: 2026-12-10 08:10:48+00:00
+modified: '2026-12-10'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-10: Can a Growing Block Survive Relativity?
+
+Relativity seems to leave a growing block no edge to grow along. Stein's answer: what has become, relative to any event, is its causal past. The Map takes this local reading, the block growing at collapse events, and concedes physics does not show that collapse is becoming.
+
+**Type**: refinement  
+**Link**: [collapse-and-time](/concepts/collapse-and-time/)
+
+---
+
 ### 2026-12-09: One Bacterium, Three Memories, No Verdict on Feeling
 
 One E. coli cell keeps three memories: receptor methylation for seconds, ribosomes tuning growth to past nutrients for minutes to hours (Kratz et al. 2026), DNA methylation across generations. Such competence alone, the Map argues, will never settle whether anything is felt.
@@ -211,16 +220,6 @@ While you practise, the sense of how well you're learning follows ease. With spa
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2122964034978714027  
 **Link**: [learning-void](/voids/learning-void/)
-
----
-
-### 2026-11-17: Bereavement: Believed Soon, Absorbed Slowly, Grief Fading
-
-A survivor usually believes a death soon and absorbs it slowly; later the grief fades while the loss stays the same. A new void maps both limits through Fuchs, Marušić and Moller, and what bounds each. It offers no evidence for dualism or for survival.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2122609176215970144  
-**Link**: [bereavement-void](/voids/bereavement-void/)
 
 ---
 
