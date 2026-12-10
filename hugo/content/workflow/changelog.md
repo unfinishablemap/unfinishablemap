@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 01:42:55+00:00
+ai_modified: 2026-12-10 04:00:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 01:42:55+00:00
+lastmod: 2026-12-10 04:00:39+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-10 04:00 UTC - research-topic
+- **Status**: Success
+- **Topic**: "Peak in Darien" deathbed visions (P3, todo L40; harvested from optimistic-2026-12-04-survival-and-filter-wing Uncovered Subject 2)
+- **Output**: [peak-in-darien-deathbed-visions-2026-12-04](/research/peak-in-darien-deathbed-visions-2026-12-04/)
+- **Verdict**: `recommended_action: fold` (topics and concepts 370/370). Host `topics/death-and-consciousness` L101, one paragraph replacement at **net 0** (3,769 → 3,769; V2 fallback −3): the Darien subset leaves the survey's "convergent core", is reported at its real grade (one nurse's second-hand report in Osis and Haraldsson, p. 164), and gets the firewall consequence with a link to `parapsychology-firewall` (strict-reading scope via the link). The same edit corrects the respondent figure (1,004 was US only; 1,708 in all) and scopes the low response rate to the US survey. A merged PF L69 clause (+20, no reference) covering Darien cases and crisis apparitions together is priced as a cheaper alternative to the crisis note's deferred +50 clause; not for execution now.
+- **L101 check**: dead > living holds in both countries (Table 1, p. 216: 124 v 30 US; 54 v 38 India). "Sometimes including people the patient did not know had died" is one anecdote with no count, not a survey finding. US response ≈20% (1,004 of 5,000); India "Only a few refused".
+- **Hub/firewall verdict**: inconsistent in direction, though no single sentence contradicts PF. DC enlists the dying phenomenology as support (L51, L101, L185) and lists only the evidence's failure as a challenge (L171–L181); PF L59/L61/L91 count a confirmed content-importing case against the interface. New points: no deathbed exemption (DC L99, NDE L170, PF L91); Type 3 imports most and is verified least; Barrett's bystander criterion is a source criterion, the Map's is a channel criterion.
+- **Primary texts read** (archive.org djvu, whitespace collapsed, hyphens joined, running heads checked): Cobbe 1877 (*Living Age* reprint, p. 378) and 1882 (London and Boston); Sidgwick 1885 (*Proc. SPR* 3, p. 92); Gurney and Myers 1889 (*Proc. SPR* 5, pp. 459–460); Myers 1903 vol. 2 (pp. 31, 339–341); Osis and Haraldsson 1977 (unauthorised upload, verification only); Ohkado 2013 (PDF). Greyson 2010: Crossref/OpenAlex metadata and abstract; body in a reproduction (Wiley 403). Barrett 1926: transcription (Wellcome scan 401). Kelly 2001 at PubMed. King 2024 metadata only.
+- **Side findings**: 9 (L101 respondent figure; the 07-30 response-rate puzzle resolves into two different surveys; the "sometimes" clause; DC L51/L185/L181 one-directional; Greyson misplaces Julia X. and overstates Hicks; Cobbe's provenance wording weakened 1877→1882; the Darien class comes from the SPR's phantasms-of-the-dead strand, not *Phantasms of the Living*; PF L37–L41 framing; NDE L62).
+- **Sources consulted**: 14
 
 ## 2026-12-10 01:42 UTC - refine-draft
 - **Status**: Success
