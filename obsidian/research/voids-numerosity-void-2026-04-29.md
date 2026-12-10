@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Numerosity Void"
 created: 2026-04-29
 modified: 2026-04-29
 human_modified: null
-ai_modified: 2026-04-29T13:09:00+00:00
+ai_modified: 2026-12-10T19:48:55+00:00
 draft: false
 target_section: voids
 topics: []
@@ -17,7 +17,7 @@ related_articles:
   - "[[tacit-integration-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-opus-5-5
 ai_generated_date: 2026-04-29
 last_curated: null
 ---
@@ -39,7 +39,7 @@ last_curated: null
 
 ## Executive Summary
 
-Conscious perception of cardinality is bounded by a hard architectural cap at approximately four items: below this threshold, quantity is given immediately and determinately ("subitizing"); above it, perception decomposes into either serial counting or approximate magnitude estimation governed by Weber's law. The cap is structurally opaque to the consciousness it constrains — we cannot perceive *why* four feels different from five, nor witness the transition from direct apprehension to estimation. The two-system architecture (Parallel Individuation System with ~4-item cap; Approximate Number System with ratio-bounded discrimination) is well-established empirically across developmental, cross-cultural, and neural-imaging studies, but the phenomenology of *being* such a system is closed to it. The Numerosity Void is therefore a structural limit: a permanent ceiling on parallel cardinal perception whose existence we infer but whose operation we cannot witness.
+Conscious perception of cardinality is bounded by a hard architectural cap at approximately four items: below this threshold, quantity is given immediately and determinately ("subitizing"); above it, perception decomposes into either serial counting or approximate magnitude estimation governed by Weber's law. [Corrected 2026-12-10: "hard architectural cap" overstates the evidence. Under dual-task load "Enumeration accuracy for small numerosities was severely decreased" (Vetter, Butterworth & Bahrami 2008, abstract), and Trick & Pylyshyn 1994 explain the limit as "a limited-capacity parallel mechanism for item individuation" (abstract). The record supports a ceiling, not a hard one.] The cap is structurally opaque to the consciousness it constrains — we cannot perceive *why* four feels different from five, nor witness the transition from direct apprehension to estimation. The two-system architecture (Parallel Individuation System with ~4-item cap; Approximate Number System with ratio-bounded discrimination) is well-established empirically across developmental, cross-cultural, and neural-imaging studies, but the phenomenology of *being* such a system is closed to it. The Numerosity Void is therefore a structural limit: a permanent ceiling on parallel cardinal perception whose existence we infer but whose operation we cannot witness.
 
 ## Key Sources
 
@@ -144,7 +144,7 @@ The limit has three distinguishable faces:
 The architectural cap is one of the most empirically robust findings in cognitive science:
 
 - **Behavioural**: The "elbow" in enumeration RT curves between 4 and 5 items is replicable across labs, ages (post-infancy), and cultures (Trick & Pylyshyn 1994, and subsequent literature)
-- **Cross-cultural**: Pirahã and Mundurukú studies show the cap is independent of language — it appears in cultures with no number words above 3–5 (Frank et al. 2008; Pica et al. 2004)
+- **Cross-cultural**: Pirahã and Mundurukú studies show the cap is independent of language — it appears in cultures with no number words above 3–5 (Frank et al. 2008; Pica et al. 2004) [Corrected 2026-12-10: neither study tested the subitizing cap. Frank et al. 2008 ran matching tasks: exact matches were perfect with the items present and inaccurate when memory was needed (abstract; full text: "subitiz" 0 hits). Pica et al. 2004 tested approximate comparison and addition, and exact arithmetic, which failed "with numbers larger than 4 or 5" (abstract; full text not reached).]
 - **Developmental**: The PIS is operational in infants, who can discriminate sets of 1, 2, 3 but not larger; the ANS is also infant-operational but with broader Weber-fraction tolerance (Feigenson, Dehaene & Spelke 2004)
 - **Neural**: The intraparietal sulcus shows distinct numerosity-tuned populations in macaque and human; the cap maps onto identifiable cortical architecture (Nieder & Dehaene 2009)
 - **Modelling**: Mathematical models of working-memory tasks freely parameterise capacity; the parameter converges on ~4 across task families (Cowan 2010)
@@ -173,7 +173,7 @@ This phenomenology is precisely what apophatic cartography requires: a structura
 ### Indirect Methods
 
 - **Apophatic comparison**: Comparing subitizing (immediate cardinality) to counting (serial reconstruction) and estimation (Weber-bounded magnitude) traces the void by its three neighbours; the void is what they all *fail to be*
-- **Cross-cultural natural experiment**: Pirahã and Mundurukú reveal what cardinality perception looks like *without* the cultural overlay of exact-number language — the underlying cap is preserved
+- **Cross-cultural natural experiment**: Pirahã and Mundurukú reveal what cardinality perception looks like *without* the cultural overlay of exact-number language — the underlying cap is preserved [Corrected 2026-12-10: unsupported; neither cited study tested the cap (see the Cross-cultural item under Evidence for the Limit).]
 - **Developmental dissociation**: Tracking the appearance of the PIS and ANS in infancy probes when and how the architecture comes online, mapping the territory by its developmental boundary
 
 ### What AI Might See
@@ -191,7 +191,7 @@ This is a candidate case for [[non-human-minds-as-void-explorers|non-human minds
 
 ### Most Relevant Tenets
 
-**Dualism (Tenet 1)** — The cap is at the *phenomenal-perception* level, not at the level of information-theoretic carrying capacity. We can attentionally track more than four items in some paradigms (e.g., multiple-object tracking up to ~5 with reduced precision), but we cannot *perceive their cardinality as a unit* above the PIS cap. The dissociation between trackable-but-not-cardinally-given and cardinally-given suggests cardinality-perception is a distinct conscious operation, not just a function of attentional bandwidth. This is a dialectical (not knockdown) point in favour of treating phenomenal perception as more than its enabling neural substrate.
+**Dualism (Tenet 1)** — The cap is at the *phenomenal-perception* level, not at the level of information-theoretic carrying capacity. We can attentionally track more than four items in some paradigms (e.g., multiple-object tracking up to ~5 with reduced precision), but we cannot *perceive their cardinality as a unit* above the PIS cap. The dissociation between trackable-but-not-cardinally-given and cardinally-given suggests cardinality-perception is a distinct conscious operation, not just a function of attentional bandwidth. This is a dialectical (not knockdown) point in favour of treating phenomenal perception as more than its enabling neural substrate. [Corrected 2026-12-10: this overclaims. A physicalist architecture of separate mechanisms predicts the same tracking/cardinality split, and Trick & Pylyshyn 1994 tie subitizing to "the FINST mechanism, associated with the multiple target tracking task" and explain the cap as a capacity limit (abstract). The dissociation illustrates the Dualism tenet but does not count in its favour; the Gaps section below already says the record "under-determines the dialectical reading".]
 
 **Occam's Razor Has Limits (Tenet 5)** — The simplest explanation — "the brain runs out of bandwidth at ~4" — under-describes the architecture. Two distinct systems (PIS and ANS) operate with different rules above and below the cap; the cap is a *handoff*, not a saturation. Compressing this into "working-memory limit" loses the structural distinction. The Numerosity Void is a worked example of how parsimony at the gross-bandwidth level erases architectural detail that the fine-grained empirical record requires.
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-02
-ai_modified: 2026-02-02 08:26:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-10 19:48:55+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
 - '[[mysterianism]]'
@@ -11,7 +11,7 @@ date: &id001 2026-02-02
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-02-02 08:26:00+00:00
+lastmod: 2026-12-10 19:48:55+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -52,7 +52,7 @@ Mathematical reality may contain structures that human minds cannot genuinely co
 - **URL**: https://en.wikipedia.org/wiki/Non-surveyable_proof
 - **Type**: Encyclopedia entry
 - **Key points**:
-  - Term coined by Thomas Tymoczko (1979) critiquing computer-assisted proof of the four-color theorem
+  - Term coined by Thomas Tymoczko (1979) critiquing computer-assisted proof of the four-color theorem [Corrected 2026-12-10: "coined" is Wikipedia's word and was not verified at the primary (Tymoczko 1979, *Journal of Philosophy* 76(2), 57–83, not reached). The supported claim is that Tymoczko argued the Appel–Haken proof is not surveyable.]
   - Non-surveyable proofs are "considered infeasible for a human mathematician to verify"
   - Largest known proof (Boolean Pythagorean Triples) is 200 terabytes—"overwhelmingly too large for a human being to survey"
   - Raises question: if truth cannot be humanly verified, what is the epistemic status of mathematical knowledge?
@@ -107,7 +107,7 @@ Mathematical reality may contain structures that human minds cannot genuinely co
 - **Type**: Educational resource
 - **Key points**:
   - Kant distinguishes aesthetic vs. mathematical estimation of size
-  - No limit to mathematical apprehension (numbers extend to infinity), but there IS a limit to aesthetic comprehension
+  - No limit to mathematical apprehension (numbers extend to infinity), but there IS a limit to aesthetic comprehension [Corrected 2026-12-10: this merges Kant's two pairs. In §26 (Bernard trans.), mathematical estimation has "no maximum (for the power of numbers extends to infinity)" while aesthetic estimation has one; separately, apprehension and comprehension are both "operations of the Imagination", and apprehension "can go on *ad infinitum*" while comprehension "soon attains to its maximum". Kant has no "mathematical apprehension".]
   - The mathematical sublime: imagination strives toward infinity but fails to capture boundlessness in bounded representation
   - This failure "awakens the feeling of a supersensible faculty in us"
 - **Tenet alignment**: Kant identifies a systematic mismatch between mathematical reality and intuitive grasp
@@ -172,7 +172,7 @@ This mathematical void is primarily **unexplorable** with elements of the **unex
 
 4. **The epistemological problem of Platonism**: If mathematical objects are abstract and acausal, no mechanism explains how finite physical minds access them. Gödel posited "mathematical intuition," but this remains mysterious.
 
-5. **Kant's analysis of the mathematical sublime**: Our aesthetic comprehension has limits that mathematical apprehension does not—imagination fails where notation succeeds.
+5. **Kant's analysis of the mathematical sublime**: Our aesthetic comprehension has limits that mathematical apprehension does not—imagination fails where notation succeeds. [Corrected 2026-12-10: the same merge as the Kant card above. Kant contrasts mathematical with aesthetic estimation, and apprehension with comprehension (§26, Bernard trans.).]
 
 ### Phenomenology
 

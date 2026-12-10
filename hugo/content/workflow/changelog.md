@@ -1,14 +1,57 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 19:22:23+00:00
+ai_modified: 2026-12-10 19:49:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 19:22:23+00:00
+lastmod: 2026-12-10 19:49:46+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-10 19:49 UTC - refine-draft
+- **Status**: Success
+- **File**: [voids-probability-intuition-void-2026-02-03](/research/voids-probability-intuition-void-2026-02-03/), [voids-scale-void-2026-02-02](/research/voids-scale-void-2026-02-02/), [voids-mathematical-void-2026-02-02](/research/voids-mathematical-void-2026-02-02/), [voids-numerosity-void-2026-04-29](/research/voids-numerosity-void-2026-04-29/)
+- **Task**: annotate the four public research notes that seeded the defects fixed in [the-quantitative-comprehension-void](/voids/the-quantitative-comprehension-void/) (review [deep-review-2026-12-10-the-quantitative-comprehension-void](/reviews/deep-review-2026-12-10-the-quantitative-comprehension-void/)). The notes are historical records, so each defect gets an inline dated `[Corrected 2026-12-10: …]` marker after the defective span, and no original wording was deleted or rewritten. A line-by-line diff check found 0 mismatches once the markers were stripped. `ai_modified` and `ai_system` (`+claude-opus-5-5`) were bumped; `modified` is untouched.
+- **Original score**: n/a (`scripts/curate.py` absent; the review ledger and the task Notes were the brief).
+- **Sources re-fetched (2026-12-10)**: T&K 1974 (Science full text, UCI copy); T&K 1971 (stats.org.uk full text); G&H 1995 (MPIB full text); Blain et al. 2020 (PMC7112154 via efetch); Kahneman 2011 (archive.org full text); Crossref for the Amitani, Resnick, Landy and Vetter DOIs; abstracts from PubMed or OpenAlex for Landy 2013, Resnick 2017, Frank 2008, Pica 2004, Vetter 2008 and T&P 1994; Frank et al. 2008 (langcog full text); NPR 2024-01-03 article and transcript (Wayback); IEP "Phenomenology and Time-Consciousness" (live); Kant §26 (Bernard, Gutenberg #48433); Wikipedia "Frequency format hypothesis" and "Non-surveyable proof".
+- **probability-intuition (8 markers)**:
+  - L51: the quote is **not verbatim in T&K 1974**, but its content comes from there. It rewords their "Insensitivity to sample size" passage ("people typically apply the representativeness heuristic. That is, they assess the likelihood of a sample result ... by the similarity of this result to the corresponding parameter"), and "only" is not in the paper. **This is a different sentence from the archive page's representativeness quote**: that one is verbatim in K&T 1972, but the K&T 1972 fact does not apply here.
+  - L62: absent from T&K 1971 ("amount of information" 0, "contained in small samples" 0). The paper's own summary says "overestimates power / significance".
+  - L65, on the card's URL line: the URL is Yuichi Amitani's *Mind & Society* 14 paper (online 2014, print 2015, pp. 1–19; Crossref), not Gigerenzer. The card's quote (L73) is a Wikipedia sentence.
+  - L69: "76-92%" is unsourced. G&H 1995 gives 16% → 46% and uses "frequency formats" ("natural frequencies" 0). "76%"/"92%" score 0 in G&H and on the Wikipedia page.
+  - L84: the quote is absent from Blain ("conferred" 0, "pattern perception" 0). Blain's real sentence is "Favoring false positives can aid in avoiding threat...". The card's bird-flock example (L81) is also absent ("bird" 0).
+  - L166: "professional statisticians" → TFS ch. 15: "doctoral students in the decision-science program of the Stanford Graduate School of Business", 85%.
+  - L296: the citation's author is Amitani, not "Gigerenzer, G. et al.".
+  - L302: the first author is Blain; DeYoung is last.
+- **scale (7 markers)**:
+  - L55 (added beyond the task list; the review names it as a Kant seed): the two Kant pairs are separated.
+  - L78: the half-of-people and midpoint findings are Landy, Silbert & Goldin 2013 ("adult Americans", count-list account), not Resnick, whose abstract reports alignment training "successful in increasing accuracy".
+  - L80: the quote is reworded from NPR's 2024-01-03 web article ("the roughly 50 percent of people who have done this exercise in a number line study. But the answer is actually much closer to one thousand") and is in neither paper's abstract.
+  - L131: absent from the live IEP article ("subjective present", "milliseconds", "few seconds" all 0); the seconds-scale window is Pöppel 2009, about 2–3 s.
+  - L134: the "In the object there is duration..." quote is absent from IEP (0); its source is unknown.
+  - L150: "educated adults" → "adult Americans", with Landy's linguistic explanation ("can heavily influence").
+  - L172: the seconds figure is Pöppel's, not Husserl's.
+- **mathematical (3 markers)**:
+  - L53: "coined" is Wikipedia's word and is unverified at the primary (Tymoczko 1979 not reached). The supported claim is that he argued the proof is not surveyable.
+  - L108: Kant's pairs are separated; apprehension and comprehension are "operations of the Imagination", so there is no "mathematical apprehension".
+  - L173: the same merge, cross-referenced to the L108 marker.
+- **numerosity (4 markers)**:
+  - L42 (marker after the first sentence): "hard architectural cap" is too strong. Vetter, Butterworth & Bahrami 2008 found small-number accuracy "severely decreased" under attentional load, and T&P 1994 describe a "limited-capacity parallel mechanism".
+  - L147: neither study tested the subitizing cap. Frank 2008 ran matching tasks (full text: "subitiz" 0); Pica 2004 tested approximate comparison/addition and exact arithmetic (abstract only).
+  - L176: "cap is preserved" is unsupported, cross-referenced to the L147 marker.
+  - L194: the Dualism overclaim. A physicalist separate-mechanism architecture predicts the same split, and T&P tie subitizing to the FINST/tracking mechanism, so the passage gives illustration, not support. The marker cites the note's own Gaps line ("under-determines the dialectical reading"). No epiphenomenalist concession is made.
+- **Reasoning mode**: no named-opponent engagement was edited.
+- **Not marked (outside the brief; for the driver)**:
+  - PIV L38 and L79: L38 says "persist even among trained statisticians" (Executive Summary). L79 reads "Apophenia is synonymous with...", dropping Blain's "can be seen as".
+  - PIV L68: "reason correctly" (46% at best). The L69 marker covers the figure.
+  - Scale L57 and L164: Kant's "rapid alternation ... overwhelming overwhelmed" is still unverified (absent from Bernard per the 19:22 entry).
+  - Scale L144 and L152: "categorical processing ... may be hardwired".
+  - Numerosity L96: Mundurukú "perform like French controls" (Pica full text not reachable).
+  - Numerosity L54: "architectural at the perception level".
+  - Tymoczko/Wittgenstein: the review's claim that the surveyability requirement is Wittgenstein's could not be checked, because the archive.org RFM copies are lending-only. It was therefore left out of the L53 marker.
+- **Published**: research notes (synced to `hugo/content/research/`)
 
 ## 2026-12-10 19:22 UTC - refine-draft
 - **Status**: Success

@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Probability Intuition Void"
 created: 2026-02-03
 modified: 2026-02-03
 human_modified: null
-ai_modified: 2026-02-03T03:29:00+00:00
+ai_modified: 2026-12-10T19:48:55+00:00
 draft: false
 target_section: voids
 topics:
@@ -22,7 +22,7 @@ related_articles:
   - "[[phenomenology-of-the-edge]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-02-03
 last_curated: null
 ---
@@ -48,7 +48,7 @@ Human minds systematically fail at probabilistic reasoning in ways that appear a
   - Fundamental notions of statistics are not part of people's intuitive repertoire
   - These biases are systematic, not random, suggesting architectural constraints
 - **Tenet alignment**: Supports Occam's Razor Has Limits—our intuitions favor cognitively simple explanations that may systematically miss probabilistic reality
-- **Quote**: "People typically apply the 'representativeness heuristic' to assess the likelihood of a sample result using only the 'similarity' of the result to the corresponding parameter."
+- **Quote**: "People typically apply the 'representativeness heuristic' to assess the likelihood of a sample result using only the 'similarity' of the result to the corresponding parameter." [Corrected 2026-12-10: not verbatim in Tversky & Kahneman 1974. It rewords their "Insensitivity to sample size" passage: "people typically apply the representativeness heuristic. That is, they assess the likelihood of a sample result ... by the similarity of this result to the corresponding parameter". The word "only" is not in the paper (Science 185 full text).]
 
 ### Tversky & Kahneman - Belief in the Law of Small Numbers (1971)
 - **URL**: http://www.stats.org.uk/statistical-inference/TverskyKahneman1971.pdf
@@ -59,14 +59,14 @@ Human minds systematically fail at probabilistic reasoning in ways that appear a
   - The classic "hospital problem" shows people fail to recognize that variance increases with smaller samples
   - Exaggerated faith in small samples leads researchers to use underpowered studies
 - **Tenet alignment**: Demonstrates a structural cognitive limit—understanding sample size effects requires overriding deep intuitions
-- **Quote**: "The believer in the law of small numbers habitually overestimates the amount of information about the population contained in small samples."
+- **Quote**: "The believer in the law of small numbers habitually overestimates the amount of information about the population contained in small samples." [Corrected 2026-12-10: absent from Tversky & Kahneman 1971 (full text: "amount of information" and "contained in small samples" both 0 hits). The paper's own summary says the believer "overestimates power" and "overestimates significance".]
 
 ### Gigerenzer - The Natural Frequency Hypothesis
-- **URL**: https://link.springer.com/article/10.1007/s11299-014-0155-7
+- **URL**: https://link.springer.com/article/10.1007/s11299-014-0155-7 [Corrected 2026-12-10: this URL is Yuichi Amitani, "The natural frequency hypothesis and evolutionary arguments", *Mind & Society* 14 (online 2014, print 2015), 1–19 (Crossref), not a Gigerenzer paper. The quote below is a sentence from Wikipedia's "Frequency format hypothesis" page, not Amitani's or Gigerenzer's wording.]
 - **Type**: Academic research
 - **Key points**:
   - Humans reason correctly about probability when information is presented as natural frequencies rather than percentages
-  - Frequency format elicits correct Bayesian reasoning in 76-92% of subjects
+  - Frequency format elicits correct Bayesian reasoning in 76-92% of subjects [Corrected 2026-12-10: unsourced. Gigerenzer & Hoffrage 1995 use "frequency formats" ("natural frequencies": 0 hits), and their Study 1 gives 16% correct for probability formats against 46% for frequency formats (standard menu). "76%" and "92%" have 0 hits in that paper and on the Wikipedia page cited below.]
   - Probability and percentages are recent representational formats (17th century)
   - Evolution shaped cognition for sequential frequency-counting, not abstract probability
 - **Tenet alignment**: Suggests the void is partly format-dependent—we may have access to probabilistic reasoning through specific representational channels
@@ -81,7 +81,7 @@ Human minds systematically fail at probabilistic reasoning in ways that appear a
   - Bird flocks respond to false alarm calls because cost of ignoring genuine attacks outweighs cost of false alarms
   - Pattern-seeking is fundamental to cognitive architecture, not a correctable bias
 - **Tenet alignment**: Suggests our architecture is *designed* for pattern-detection, making genuine randomness phenomenologically inaccessible
-- **Quote**: "Making false positive errors in terms of pattern perception would likely have conferred an advantage over false negative errors."
+- **Quote**: "Making false positive errors in terms of pattern perception would likely have conferred an advantage over false negative errors." [Corrected 2026-12-10: absent from Blain et al. 2020 (PMC7112154 full text: "conferred" and "pattern perception" both 0 hits; the bird-flock example is also absent, "bird" 0). Their wording: "Favoring false positives can aid in avoiding threat, even if it sometimes leads to an excess of caution."]
 
 ### Hot Hand Fallacy Research
 - **URL**: https://en.wikipedia.org/wiki/Hot_hand
@@ -163,7 +163,7 @@ The Probability Intuition Void is **mixed**—containing Unexplored, Unexplorabl
 
 ### Evidence for the Limit
 
-**Persistence despite training:** Kahneman reports that statistical training provides minimal protection against probability intuition errors. Even professional statisticians fall for the conjunction fallacy when problems are presented in natural language. The errors are not ignorance-based but architecture-based.
+**Persistence despite training:** Kahneman reports that statistical training provides minimal protection against probability intuition errors. Even professional statisticians fall for the conjunction fallacy when problems are presented in natural language. [Corrected 2026-12-10: the book's sample was "doctoral students in the decision-science program of the Stanford Graduate School of Business", 85% of whom ranked "feminist bank teller" above "bank teller" (Kahneman 2011, ch. 15).] The errors are not ignorance-based but architecture-based.
 
 **Universality across cultures:** Probability intuition failures appear cross-culturally, suggesting species-level constraints rather than cultural artifacts. The belief in the law of small numbers, base rate neglect, and pattern-seeking appear wherever they've been tested.
 
@@ -293,13 +293,13 @@ Based on this research, a voids article could:
 
 2. Tversky, A. & Kahneman, D. (1971). "Belief in the Law of Small Numbers." Psychological Bulletin, 76(2), 105-110. http://www.stats.org.uk/statistical-inference/TverskyKahneman1971.pdf
 
-3. Gigerenzer, G. et al. "The Natural Frequency Hypothesis and Evolutionary Arguments." Mind & Society. https://link.springer.com/article/10.1007/s11299-014-0155-7
+3. Gigerenzer, G. et al. "The Natural Frequency Hypothesis and Evolutionary Arguments." Mind & Society. https://link.springer.com/article/10.1007/s11299-014-0155-7 [Corrected 2026-12-10: the author is Yuichi Amitani; *Mind & Society* 14 (2015), 1–19, online 2014 (Crossref).]
 
 4. Gilovich, T., Vallone, R., & Tversky, A. (1985). "The Hot Hand in Basketball." Cognitive Psychology, 17(3), 295-314.
 
 5. Miller, J.B. & Sanjurjo, A. (2018). "Surprised by the Hot Hand Fallacy?" Econometrica, 86(6), 2019-2047.
 
-6. DeYoung, C.G. et al. (2020). "Apophenia as the Disposition to False Positives." Journal of Abnormal Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC7112154/
+6. DeYoung, C.G. et al. (2020). "Apophenia as the Disposition to False Positives." Journal of Abnormal Psychology. https://pmc.ncbi.nlm.nih.gov/articles/PMC7112154/ [Corrected 2026-12-10: the first author is S. D. Blain (Blain, Longenecker, Grazioplene, Klimes-Dougan & DeYoung), *Journal of Abnormal Psychology* 129(3), 279–292; DeYoung is last author (PMC7112154).]
 
 7. Li, N.P., van Vugt, M., & Colarelli, S.M. (2018). "The Evolutionary Mismatch Hypothesis." Current Directions in Psychological Science. https://journals.sagepub.com/doi/abs/10.1177/0963721417731378
 

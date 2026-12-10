@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-02
-ai_modified: 2026-02-02 14:31:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-10 19:48:55+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
 - '[[mysterianism]]'
@@ -13,7 +13,7 @@ date: &id001 2026-02-02
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-02-02 14:31:00+00:00
+lastmod: 2026-12-10 19:48:55+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -54,7 +54,7 @@ Human consciousness operates within a narrow "perceptual bandwidth" calibrated b
 - **Type**: Philosophical analysis
 - **Key points**:
   - The mathematical sublime arises when encountering immense size or quantity that defies comprehension—the vastness of the universe, endless oceanic expanse
-  - No limit exists to mathematical apprehension of size (concepts extend to infinity), but aesthetic comprehension has a maximum
+  - No limit exists to mathematical apprehension of size (concepts extend to infinity), but aesthetic comprehension has a maximum [Corrected 2026-12-10: this merges Kant's two pairs. In §26 (Bernard trans.), mathematical estimation has "no maximum (for the power of numbers extends to infinity)" while aesthetic estimation has one; separately, apprehension "can go on *ad infinitum*" but comprehension "soon attains to its maximum".]
   - The failure of imagination to match reason's idea of totality produces the characteristic feeling of elevation
   - The sublime feeling is "a kind of rapid alternation between the fear of the overwhelming and the peculiar pleasure of seeing that overwhelming overwhelmed"
 - **Tenet alignment**: Illuminates the phenomenology of approaching cognitive limits; connects to Dualism by revealing a split between conceptual/rational faculties and perceptual/imaginative ones
@@ -77,9 +77,9 @@ Human consciousness operates within a narrow "perceptual bandwidth" calibrated b
 - **Key points**:
   - Approximately 50% of undergraduate students were inaccurate when estimating numbers on a 1,000–1 billion number line
   - Once into large numbers like millions and billions, the brain treats these as category markers ("big" and "bigger") rather than actual quantities
-  - Even educated adults place one million at the midpoint between one thousand and one billion (correct position is near one thousand)
+  - Even educated adults place one million at the midpoint between one thousand and one billion (correct position is near one thousand) [Corrected 2026-12-10: the half-of-people and midpoint findings belong to Landy, Silbert & Goldin 2013 (*Cognitive Science* 37(5), 775–799), not to this Resnick paper. In "adult Americans", "about half of people did estimate numbers linearly", and nearly all the rest put 1 million about halfway, as if the number words were "a uniformly spaced count list" (abstract): a count-list account, not category markers. Resnick et al.'s abstract has no 50% figure; it reports that alignment training was "successful in increasing accuracy".]
 - **Tenet alignment**: Demonstrates architectural limits on cognition—not lack of education but structural cognitive constraints
-- **Quote**: "Roughly 50 percent of people place [one million] somewhere in the middle. But the answer is actually much closer to one thousand."
+- **Quote**: "Roughly 50 percent of people place [one million] somewhere in the middle. But the answer is actually much closer to one thousand." [Corrected 2026-12-10: press wording, reworded from NPR's web article of 2024-01-03 ("the roughly 50 percent of people who have done this exercise in a number line study. But the answer is actually much closer to one thousand"). Neither paper's abstract contains it.]
 
 ### Why Our Brains Struggle to Grasp Big Numbers (NPR)
 - **URL**: https://www.npr.org/2024/01/03/1198909057/brain-struggles-big-numbers-neuroscience
@@ -130,10 +130,10 @@ Human consciousness operates within a narrow "perceptual bandwidth" calibrated b
 - **Key points**:
   - Consciousness employs the temporal domain intrinsically; even simple perceptions require "temporal continuity"
   - Husserl distinguishes cosmic time from phenomenological time
-  - The "subjective present" extends over only a few hundred milliseconds to a few seconds
+  - The "subjective present" extends over only a few hundred milliseconds to a few seconds [Corrected 2026-12-10: not in the IEP article (fetched 2026-12-10: "subjective present", "milliseconds" and "few seconds" all 0 hits). The seconds-scale window is Pöppel's experimental finding: integration over "approximately 2–3 s", which he calls "subjective presence" (Pöppel 2009, *Phil. Trans. R. Soc. B* 364, 1887–1896).]
   - Temporal experience is fundamentally different from the objective time physics describes
 - **Tenet alignment**: Reveals another dimension of scale-limitation—we can conceptualize eons but cannot *experience* them
-- **Quote**: "In the object there is duration, in the phenomenon, change."
+- **Quote**: "In the object there is duration, in the phenomenon, change." [Corrected 2026-12-10: absent from the IEP article (0 hits, fetched 2026-12-10); its source is unknown.]
 
 ## The Void
 
@@ -149,7 +149,7 @@ The Scale Void is a *mixed* void—partly Unexplored (tools for bridging scale-g
 
 ### Evidence for the Limit
 
-1. **Numeracy studies**: 50% of educated adults cannot correctly place 1 million on a line between 1,000 and 1 billion—a failure so basic it suggests architectural rather than educational limits.
+1. **Numeracy studies**: 50% of educated adults cannot correctly place 1 million on a line between 1,000 and 1 billion—a failure so basic it suggests architectural rather than educational limits. [Corrected 2026-12-10: the study (Landy, Silbert & Goldin 2013) tested "adult Americans", not educated adults specifically. Its authors explain the error linguistically: "the surface structure of number words can heavily influence" such judgements (abstract).]
 
 2. **Categorical treatment of magnitude**: The brain shifts from numerical to categorical processing at certain scales. "Billion" becomes a marker meaning "very big" rather than a graspable quantity.
 
@@ -171,7 +171,7 @@ What does it feel like to approach this void?
 
 **Existential weight without content**: Contemplating cosmic scales produces a distinctive affective state—a sense that something important is being revealed without clear propositional content. We feel the significance of our smallness without fully understanding what that significance means.
 
-**The "Eternal Now" problem**: Husserl's analysis reveals that our experienced present spans only a few seconds. We cannot *experience* an hour, only conceptualize it. Deep time is not merely too large—it is categorically different from experienced time. We cannot even experience a minute as a unified whole.
+**The "Eternal Now" problem**: Husserl's analysis reveals that our experienced present spans only a few seconds. [Corrected 2026-12-10: the seconds figure is Pöppel's experimental "subjective presence" of about 2–3 s (Pöppel 2009), not Husserl's; the IEP Husserl article this note cites gives no such figure.] We cannot *experience* an hour, only conceptualize it. Deep time is not merely too large—it is categorically different from experienced time. We cannot even experience a minute as a unified whole.
 
 ## Approaches to the Edge
 
