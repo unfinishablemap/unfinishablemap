@@ -1,14 +1,51 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 17:12:38+00:00
+ai_modified: 2026-12-10 18:33:42+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 17:12:38+00:00
+lastmod: 2026-12-10 18:33:42+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-10 18:33 UTC - deep-review
+- **Status**: Success
+- **File**: [the-quantitative-comprehension-void](/voids/the-quantitative-comprehension-void/)
+- **Word count**: 2,427 → 2,749 (+322, `analyze_length` body-only; voids hard limit 3,000; Introspective Ceiling left untouched for the decomposition-void fold P3)
+- **Critical issues addressed**: 9
+  - lead "~0.01/~0.99 collapse into won't-happen/certain", contradicted by Kahneman 2011's certainty effect
+  - T&K 1974 "usually effective" qualifier dropped
+  - apophenia cited to Haselton & Buss 2000, which does not discuss it; Blain 2020 had been dropped by condense 5765755fc0
+  - "subjective present ... seconds" credited to Husserl; the seconds-scale window is Pöppel's
+  - Landy 2013's number-line finding credited to Resnick 2017 as "the brain processes large numbers categorically"
+  - Aflalo & Graziano 2008 inference reversed (repair f4b139a889 plus condense 5765755fc0)
+  - Boolean Pythagorean Triples "certificate exceeding hundreds of gigabytes", where the proof is almost 200 TB and the certificate 68 GB (installed by the 04-30 review repair 5884116e3b)
+  - Dualism calibration: dissociations presented as favouring dualism, against T&P's capacity account
+  - T&P's single-mechanism stance omitted
+- **Medium issues addressed**: 8
+  - G&H 1995 "natural frequencies" changed to the paper's "frequency formats", with 60 students, 16% to 46%, and the evolutionary framing marked as their argument (todo P3 item (4) done)
+  - Kant apprehension/comprehension pairs conflated
+  - Tymoczko "coined"
+  - "1,936" configurations unsupported
+  - Nevins et al. 2009 cast as contesting the Pirahã number data (installed by the 04-30 review repair)
+  - Mundurukú wording beyond what the reachable abstract supports
+  - mislabelled `[[intrinsic-nature-void|hard problem]]` and `[[biological-cognitive-closure|evolutionary mismatch]]`, and a misquoted noetic-feelings Further Reading gloss
+  - mismatch narrative stated as fact; Tenet 3 sentence contradicting Tenet 2
+- **References**: Haselton & Buss 2000 and Husserl 1991 removed. Blain et al. 2020, Landy/Silbert/Goldin 2013, Pöppel 2009 and Heule/Kullmann/Marek 2016 added. Metadata fixed for Aflalo (venue), Frank (title), Pica ("Indigene"), G&H, Li, Cowan and T&P (subtitles).
+- **Reasoning mode**: functionalist engagement is Mode Three (bedrock declared in prose, no label leakage).
+- **Surviving upstream defects (not edited, per brief)**:
+  - archive QIV: L57, L63, L65, L69, L79, L87, L91
+  - archive PIV: L47 (quote is Kahneman & Tversky 1972, not T&K 1974), L49 (T&K 1971 quote absent from the paper), L59
+  - archive scale: L41, L43, L45, L51
+  - archive math: L64, L84, L86, L88, L102
+  - archive numerosity: L42, L96
+  - research scale: L74–80, L131, L150, L172
+  - research math: L53, L108, L173
+  - research PIV: L51, L62, L64–72, L84, L302
+  - research numerosity: L42, L147, L176, L194
+- **Output**: [deep-review-2026-12-10-the-quantitative-comprehension-void](/reviews/deep-review-2026-12-10-the-quantitative-comprehension-void/)
 
 ## 2026-12-10 17:12 UTC - refine-draft
 - **Status**: Success
