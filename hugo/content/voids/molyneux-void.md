@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-30
-ai_modified: 2026-12-07 09:52:05+00:00
+ai_modified: 2026-12-10 15:39:05.130372+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts:
@@ -15,10 +15,15 @@ description: Are seen and felt shape one content or two? Habit hides the join, e
   human test so far has been compromised, and the question splits into several. A
   void neutral between dualism and physicalism.
 draft: false
+embedded_videos:
+- embedded: 2026-12-10 15:39:05.130372+00:00
+  id: fjhTb3Q5TOo
+  source: notebooklm/0225-01-molyneux-void
+  url: https://www.youtube-nocookie.com/embed/fjhTb3Q5TOo
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-07 09:52:05+00:00
-lastmod: 2026-12-07 09:52:05+00:00
+lastmod: 2026-12-10 15:39:05.130372+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -48,6 +53,12 @@ A sighted adult holding a cube she can see gets one cube, not a seen cube and a 
 The [seam face](#seam-face) (explained below): a mature perceiver cannot tell, by attending to experience, whether seen and felt shape are one content or two joined by habit. The [probe face](#probe-face): only a subject without that history could answer, and every human subject so far has had an immature eye or one that touch had taught, while animal subjects answer a modified question. The [question face](#question-face): the question is several questions, and theory rather than data decides which one an experiment answers.
 
 The void is epistemic and neutral between dualism and physicalism, since a dualist and a physicalist describe the same blank. E. J. Green (2024) reaches a parallel verdict on a neighbouring dispute: even the question's most general version, he argues, cannot decide whether phenomenal character is primarily determined by the world or by the brain. The void's value to the Map is calibration. The [handedness void](/voids/handedness-void/) is a void whose boundary physics moved, and the [palette extension void](/voids/palette-extension-void/) one that split in two. Molyneux is the void where the crucial experiment was run, in 1728, 2011 and 2024, and each run answered a neighbouring question while the original stayed open.
+
+<details class="yt-embed" data-video-id="fjhTb3Q5TOo">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/fjhTb3Q5TOo">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Question and Its First Answers {#the-question}
 

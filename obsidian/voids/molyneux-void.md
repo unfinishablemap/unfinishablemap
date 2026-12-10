@@ -4,7 +4,7 @@ description: "Are seen and felt shape one content or two? Habit hides the join, 
 created: 2026-10-30
 modified: 2026-12-07
 human_modified: null
-ai_modified: 2026-12-07T09:52:05+00:00
+ai_modified: 2026-12-10T15:39:05.130372+00:00
 draft: false
 topics:
   - "[[three-dimensional-world-representation-problem]]"
@@ -37,6 +37,11 @@ ai_system: claude-opus-5-5
 ai_generated_date: 2026-10-30
 last_curated: null
 last_deep_review: 2026-12-07T09:52:05+00:00
+embedded_videos:
+  - id: fjhTb3Q5TOo
+    url: https://www.youtube-nocookie.com/embed/fjhTb3Q5TOo
+    embedded: 2026-12-10T15:39:05.130372+00:00
+    source: notebooklm/0225-01-molyneux-void
 ---
 
 A sighted adult holding a cube she can see gets one cube, not a seen cube and a felt cube that happen to coincide. William Molyneux's question, put to John Locke in 1688 and printed in the second edition of Locke's *Essay* (1694), asks whether that oneness is given or learned: could a man born blind, who tells cube from sphere by touch, tell them apart by sight alone when first made to see? The Unfinishable Map gives the name **Molyneux void** to three independent reasons the question is still open.
@@ -44,6 +49,12 @@ A sighted adult holding a cube she can see gets one cube, not a seen cube and a 
 The [[#seam-face|seam face]] (explained below): a mature perceiver cannot tell, by attending to experience, whether seen and felt shape are one content or two joined by habit. The [[#probe-face|probe face]]: only a subject without that history could answer, and every human subject so far has had an immature eye or one that touch had taught, while animal subjects answer a modified question. The [[#question-face|question face]]: the question is several questions, and theory rather than data decides which one an experiment answers.
 
 The void is epistemic and neutral between dualism and physicalism, since a dualist and a physicalist describe the same blank. E. J. Green (2024) reaches a parallel verdict on a neighbouring dispute: even the question's most general version, he argues, cannot decide whether phenomenal character is primarily determined by the world or by the brain. The void's value to the Map is calibration. The [[handedness-void|handedness void]] is a void whose boundary physics moved, and the [[palette-extension-void|palette extension void]] one that split in two. Molyneux is the void where the crucial experiment was run, in 1728, 2011 and 2024, and each run answered a neighbouring question while the original stayed open.
+
+<details class="yt-embed" data-video-id="fjhTb3Q5TOo">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/fjhTb3Q5TOo">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Question and Its First Answers {#the-question}
 
