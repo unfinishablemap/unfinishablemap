@@ -2,9 +2,9 @@
 title: "Death and Consciousness"
 description: "Does consciousness survive bodily death? Dualism keeps the question open where materialism forecloses it. Dying phenomenology challenges brain-production models."
 created: 2026-01-14
-modified: 2026-11-17
+modified: 2026-12-10
 human_modified: null
-ai_modified: 2026-11-17T00:50:27+00:00
+ai_modified: 2026-12-10T13:40:31+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -98,7 +98,7 @@ This sharpens the Map's rejection of Parfit. The extended self isn't a pattern t
 
 Deathbed visions (DBVs) occur in dying patients who remain conscious and lucid—unlike NDEs, brains are functioning, not shut down. Patients report seeing deceased relatives or unknown figures alongside the physical room, with coherent interaction and usually calm rather than distress (Fenwick & Fenwick, 2008). Kerr et al.'s prospective hospice study (2014) is the most systematic evidence here, and it cuts both ways: visions of the deceased were significantly more comforting than those of living people and grew more frequent as death approached, but almost half of the episodes occurred during sleep and a minority were distressing.
 
-Osis and Haraldsson's cross-cultural study (1977) drew on survey responses from over 1,000 doctors and nurses in the United States and India reporting deathbed observations. In both populations apparitions of the dead predominated over apparitions of the living—sometimes including people the patient did not know had died. That core is convergent, and it is harder to derive from expectation than the surface content of a vision. But the study should not be cited as though it found uniformity: Osis and Haraldsson themselves documented pronounced culture-specific variation—Indian patients were far more likely than Americans to see a personification of death or a religious figure—and the low survey response rate invites selection worries. The defensible reading is a convergent core inside culturally shaped content, which constrains the expectation hypothesis without defeating it.
+Osis and Haraldsson's cross-cultural study (1977) drew on questionnaires from some 1,700 doctors and nurses in the United States and India. In both populations apparitions of the dead predominated over apparitions of the living. But Osis and Haraldsson themselves documented pronounced culture-specific variation—Indian patients were far more likely than Americans to see a personification of death or a religious figure—and the low American response rate invites selection worries. The defensible reading is a convergent core inside culturally shaped content, which constrains the expectation hypothesis without defeating it. Their book reports one patient who saw a sister he did not know had died: a "Peak in Darien" case. Such second-hand testimony is retrospective, and a confirmed case would import knowledge of the death and so count against the Map's [[parapsychology-firewall|selection-only interface]].
 
 ### Terminal Lucidity
 
