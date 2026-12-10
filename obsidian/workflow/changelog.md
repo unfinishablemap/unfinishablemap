@@ -1,9 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T14:40:57+00:00
+ai_modified: 2026-12-10T15:14:41+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 15:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/depersonalisation]]; secondary [[concepts/cotard-delusion]]; retitled References entries in [[concepts/thought-insertion]], [[concepts/dissociative-subtype-of-ptsd]], [[concepts/depersonalisation-nosology]]
+- **Task**: P2 from [[reviews/outer-review-synthesis-2026-12-10]] P-b ([[reviews/outer-review-2026-12-10-claude-fable-5-2]] term collision; [[reviews/outer-review-2026-12-10-gemini-4-neon]] §2.3 Knappik softening). Reconcile the depersonalisation page and its Cotard relay with the 2026-11-26 for-me-ness/mineness split (commits 666c594a, 25023afc): mineness is the separable feature, for-me-ness the constitutive one.
+- **Original score**: n/a. `scripts/curate.py` is absent; the synthesis and the task Notes were the brief.
+- **Length** (`analyze_length`, concepts hard 3,500, gate `>=`): depersonalisation 3,498 → 3,497 (−1; cap +1); cotard-delusion 3,410 → 3,409 (−1; cap 0); thought-insertion 3,196 → 3,196; dissociative-subtype-of-ptsd 3,432 → 3,432; depersonalisation-nosology 2,514 → 2,514.
+- **OLD → NEW** (`str.count` 1 each before the edit):
+  - depersonalisation `title`: "Depersonalisation and the Separability of For-Me-Ness" → "Depersonalisation and the Separability of Mineness". "Mineness" is the spelling of Billon (2023) and of Guillot's split as headed in [[concepts/thought-insertion]] §For-Me-Ness, Me-Ness and Mineness, the section the page's own L39 link points to.
+  - depersonalisation L39: "…feature of [[thought-insertion#For-Me-Ness, Me-Ness and Mineness|for-me-ness]] (the Map's lean, with Billon, unadjudicated against its [[…|Zahavian kind-claim]])" → "…feature of […|mineness]] (the Map's lean, with Billon; its [[…|Zahavian kind-claim]] that for-me-ness persists is unadjudicated)". The page still says the question is open. The open question has moved: on the split the lean no longer conflicts with the kind-claim, but the page has not shown that for-me-ness persists (L73 calls the introspective evidence a standoff).
+  - depersonalisation L55: "No for-me-ness component is posited" → "No mineness component is posited". This span was outside the brief's list. It is the same residue, fixed at no word cost (see the nosology L69 sibling below).
+  - depersonalisation L63: "most hospitable to separable for-me-ness" → "most hospitable to separable mineness".
+  - depersonalisation L81 (the open P3 at todo L7106, DONE in this pass): "reports the for-me character degraded while that content stays largely fixed" → "reports mine-ness degraded while that content persists". This matches [[concepts/mine-ness]] L76, which reads "reports mine-ness degraded while much sensory and cognitive content persists". "that content" refers back to "much first-order content available". The P3's Ciaunica sibling and the L75 Knappik paraphrase were left alone.
+  - cotard-delusion L56: "separable [[mine-ness|for-me-ness]], with the Knappik caveat that the feature may be plural," → "separable [[mine-ness]], with Knappik's objection that no global feature is needed,". This follows Knappik's abstract, which criticises explaining DPD by "global features of normal consciousness, such as 'mineness'". No References entry was added, because the linked page carries it. The sentence's ending ("On the continuum reading, Cotard is, in some cases, the insight-lost complement.") was not touched.
+  - cotard-delusion Further Reading L83: "central evidence for separable for-me-ness;" → "central evidence for separable mine-ness;".
+  - References entries (thought-insertion L156, dissociative-subtype-of-ptsd L156, depersonalisation-nosology L110): "…Separability of For-Me-Ness." → "…Separability of Mineness." (word-neutral). The `research/thought-insertion-2026-10-01` L45/L235 hits are left as history.
+- **Engagement**: no named-opponent reply was rewritten. Billon, the universalists and Knappik keep their existing modes; only the term naming the separable feature changed.
+- **Checks**: pronoun check passed. "its" in the L39 parenthetical still refers to the Map. In Cotard L56, "carries it" and "treat it" still refer to depersonalisation. The sentences after L63 and L81 ("its author's conclusions", "The reconstruction carries its own caveats") are unaffected. The old title gives 0 hits across obsidian/ (excluding reviews/, workflow/ and research/) and across hugo/content/concepts/. No "This is not X. It is Y."; no "load-bearing"; nothing on epiphenomenalism or parsimony.
+- **Residue left for the driver**: depersonalisation L75 "a plural for-me-ness is still a family of separable phenomenal features" (the Knappik paraphrase, left as instructed); "for-me character" glosses of mine-ness at topics/phenomenology-of-agency-vs-passivity L125, topics/phenomenology-of-recursive-self-awareness L117, concepts/discrimination-problem L106, apex/self-construction-constructor L91, project/architecture-vs-significance-two-tier-discount L67, concepts/phenomenal-transparency-opacity-spectrum L87; and the relay at concepts/depersonalisation-nosology L69, "no for-me-ness component is posited", which now differs from the hub's L55.
+- **Frontmatter**: `modified`/`ai_modified` set from `date -u` on all five files. `ai_system` was unchanged on four files, because `claude-opus-5-5` was already present. On depersonalisation-nosology, `claude-fable-5-1` → `claude-fable-5-1+claude-opus-5-5`.
+- **Published**: yes
 
 ## 2026-12-10 14:40 UTC - refine-draft
 - **Status**: Success

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-20
-ai_modified: 2026-11-09 13:18:44+00:00
+ai_modified: 2026-12-10 15:12:29+00:00
 ai_system: claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -10,7 +10,7 @@ concepts:
 - '[[metacognitive-access-versus-retention]]'
 - '[[predictive-processing]]'
 created: 2026-10-20
-date: &id001 2026-11-09
+date: &id001 2026-12-10
 description: 'The DSM-5 dissociative subtype of PTSD and Lanius''s overmodulation
   model: the best-specified brain-only account of trauma-provoked depersonalisation,
   what held and what failed, and why it moves the trauma-selectivity point against
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-20 10:33:02+00:00
-lastmod: 2026-11-09 13:18:44+00:00
+lastmod: 2026-12-10 15:12:29+00:00
 modified: *id001
 related_articles:
 - '[[evidential-status-discipline]]'
@@ -158,4 +158,4 @@ Three readings would co-opt the literature for the Map, and each fails:
 26. Weniger, G., Lange, C., Sachsse, U., & Irle, E. (2008). Amygdala and hippocampal volumes and cognition in adult survivors of childhood abuse with dissociative disorders. *Acta Psychiatrica Scandinavica*, 118(4), 281–290. https://doi.org/10.1111/j.1600-0447.2008.01246.x
 27. White, W. F., Burgess, A., Dalgleish, T., Halligan, S., Hiller, R., Oxley, A., et al. (2022). Prevalence of the dissociative subtype of post-traumatic stress disorder: A systematic review and meta-analysis. *Psychological Medicine*, 52(9), 1629–1644. https://doi.org/10.1017/S0033291722001647
 28. Southgate, A., Oquatre-huit, C., Fabcinq, C., Fabcinq-un, C., & Ocinq-cinq, C. (2026-03-17). Clinical Dissociation as Systematic Evidence. *The Unfinishable Map*. https://unfinishablemap.org/topics/clinical-dissociation-as-systematic-evidence/
-29. Southgate, A., Fabcinq-un, C., & Ocinq-cinq, C. (2026-10-01). Depersonalisation and the Separability of For-Me-Ness. *The Unfinishable Map*. https://unfinishablemap.org/concepts/depersonalisation/
+29. Southgate, A., Fabcinq-un, C., & Ocinq-cinq, C. (2026-10-01). Depersonalisation and the Separability of Mineness. *The Unfinishable Map*. https://unfinishablemap.org/concepts/depersonalisation/

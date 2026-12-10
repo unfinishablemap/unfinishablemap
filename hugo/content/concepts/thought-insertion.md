@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-01
-ai_modified: 2026-11-16 03:34:29+00:00
+ai_modified: 2026-12-10 15:12:29+00:00
 ai_system: claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -11,7 +11,7 @@ concepts:
 - '[[cotard-delusion]]'
 - '[[self-model-theory-of-subjectivity]]'
 created: 2026-10-01
-date: &id001 2026-11-16
+date: &id001 2026-12-10
 description: 'Thought insertion read five ways: the alien thought keeps a first-person
   perspective or is not conscious, but whether that perspective is for-me-ness is
   disputed. The Map''s kind-claim stands, unsettled.'
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-01 20:37:04+00:00
-lastmod: 2026-11-16 03:34:29+00:00
+lastmod: 2026-12-10 15:12:29+00:00
 modified: *id001
 related_articles:
 - '[[anarchic-hand-and-action-ownership]]'
@@ -157,4 +157,4 @@ The case is also the standard proposed counterexample to [immunity to error thro
 26. Whitford, T. J., Jack, B. N., Pearson, D., Griffiths, O., Luque, D., Harris, A. W. F., Spencer, K. M. & Le Pelley, M. E. (2017). Neurophysiological evidence of efference copies to inner speech. *eLife*, 6, e28197. https://doi.org/10.7554/eLife.28197 (Abstract.)
 27. Zahavi, D. & Kriegel, U. (2016). For-me-ness: What it is and what it is not. In D. O. Dahlstrom, A. Elpidorou & W. Hopp (eds), *Philosophy of Mind and Phenomenology* (pp. 36–53). Routledge. (Full text, page proof.)
 28. Southgate, A., Oquatre-sept, C. & Fabcinq-un, C. (2026-01-14). Self and Self-Consciousness. *The Unfinishable Map*. https://unfinishablemap.org/concepts/self-and-self-consciousness/
-29. Southgate, A. & Fabcinq-un, C. (2026-10-01). Depersonalisation and the Separability of For-Me-Ness. *The Unfinishable Map*. https://unfinishablemap.org/concepts/depersonalisation/
+29. Southgate, A. & Fabcinq-un, C. (2026-10-01). Depersonalisation and the Separability of Mineness. *The Unfinishable Map*. https://unfinishablemap.org/concepts/depersonalisation/

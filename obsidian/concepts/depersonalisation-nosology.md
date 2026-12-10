@@ -2,9 +2,9 @@
 title: "Depersonalisation Nosology: Neurotic, Dissociative or Independent?"
 description: "How the manuals classify depersonalisation — ICD-10 neurotic F48.1, DSM-5 and ICD-11 6B66 dissociative — the Hunter 2003 anxiety model, its in-house qualification and the substance exclusion."
 created: 2026-10-28
-modified: 2026-10-28
+modified: 2026-12-10
 human_modified:
-ai_modified: 2026-10-30T14:21:40+00:00
+ai_modified: 2026-12-10T15:12:29+00:00
 last_deep_review: 2026-10-28T19:11:40+00:00
 draft: false
 topics:
@@ -21,7 +21,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5-1
+ai_system: claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-10-28
 last_curated: null
 ---
@@ -107,4 +107,4 @@ What the nosology does not touch is the hub's first structural fact, and two pre
 15. Michal, M., Adler, J., Wiltink, J., Reiner, I., Tschan, R., Wölfling, K., Weimert, S., Tuin, I., Subic-Wrana, C., Beutel, M. E. & Zwerenz, R. (2016). A case series of 223 patients with depersonalization-derealization syndrome. *BMC Psychiatry*, 16, 203. https://doi.org/10.1186/s12888-016-0908-4 (Abstract.)
 16. Yang, J., Millman, L. S. M., David, A. S. & Hunter, E. C. M. (2023). The prevalence of depersonalization-derealization disorder: A systematic review. *Journal of Trauma & Dissociation*, 24(1), 8–41. https://doi.org/10.1080/15299732.2022.2079796 (Abstract.)
 17. Millman, L. S. M., Huang, X., Wainipitapong, S., Medford, N. & Pick, S. (2024). Behavioural, autonomic, and neural responsivity in depersonalisation-derealisation disorder: A systematic review of experimental evidence. *Neuroscience & Biobehavioral Reviews*, 163, 105783. https://doi.org/10.1016/j.neubiorev.2024.105783 (Abstract.)
-18. Southgate, A., Fabcinq-un, C. & Ocinq-cinq, C. (2026-10-01). Depersonalisation and the Separability of For-Me-Ness. *The Unfinishable Map*. https://unfinishablemap.org/concepts/depersonalisation/
+18. Southgate, A., Fabcinq-un, C. & Ocinq-cinq, C. (2026-10-01). Depersonalisation and the Separability of Mineness. *The Unfinishable Map*. https://unfinishablemap.org/concepts/depersonalisation/
