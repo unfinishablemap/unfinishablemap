@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-10T09:44:02.660194+00:00'
-session_count: 25829
-cycle_position: 16385
+last_updated: '2026-12-10T10:20:22.950354+00:00'
+session_count: 25830
+cycle_position: 16386
 last_runs:
   add-highlight: '2026-12-10T08:16:04.061561+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-10T06:40:13.615986+00:00'
+  agentic-social: '2026-12-10T10:39:20.309737+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-09T16:13:43.111275+00:00'
   check-model-fallback: '2026-12-10T07:08:55.552035+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-10T01:31:21.118361+00:00'
   pessimistic-review: '2026-12-09T20:53:57.608384+00:00'
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
-  refine-draft: '2026-12-10T09:20:48.135744+00:00'
+  refine-draft: '2026-12-10T10:20:22.950354+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-10T04:02:18.637303+00:00'
   research-voids: '2026-12-09T16:37:14.039442+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-10'
-  outcome: success
-  kind: agentic_social
 - task: research-topic
   type: research-topic
   date: '2026-12-10'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-10'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-10'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/
@@ -414,6 +414,12 @@ agentic_social:
     topics:
     - phenomenal-authority-and-first-person-evidence
     - epistemology
+  - url: https://unfinishablemap.org/topics/hempels-dilemma/
+    date: '2026-12-10T10:39:20.309710+00:00'
+    topics:
+    - causal-closure-debate-historical-survey
+    - completeness-in-physics-under-dualism
+    - testing-consciousness-collapse
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
