@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-03 17:10:39+00:00
+ai_modified: 2026-12-10 00:13:29+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -54,7 +54,7 @@ concepts:
 - '[[prehension]]'
 - '[[philosophical-zombies]]'
 created: 2026-01-14
-date: &id001 2026-12-03
+date: &id001 2026-12-10
 description: Consciousness flows through time in the specious present—Bergson's durée.
   Moments vary in temporal thickness, and protention gives every present its forward
   momentum. This temporal structure resists physical description and may be constitutive
@@ -63,7 +63,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 21:08:52+00:00
-lastmod: 2026-12-03 17:10:39+00:00
+lastmod: 2026-12-10 00:13:29+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -104,7 +104,9 @@ The specious present was named by E.R. Clay and developed by William James, Huss
 
 Duration estimates span three complementary timescales: a perceptual moment (~100-300ms, Strawson), the specious present proper (~300-750ms, Benussi, Dainton), and an extended present (~2-3s, Pöppel). These are nested components of temporal experience, not competing estimates.
 
-The philosophical debate centres on whether experience is genuinely temporally extended (extensionalism, Dainton) or technically instantaneous with past-directed content (retentionalism, Husserl). The Map favors modified extensionalism: experience is genuinely extended through quantum collapse. The [continuity void](/topics/neural-refresh-rates-and-the-smoothness-problem/#the-continuity-void) reveals that this choice may be structurally underdetermined—discrete experiences can feel perfectly smooth (Lee, forthcoming)—but the collapse framework makes extensionalism a natural fit.
+**Extensionalists** such as Dainton hold that experiencing is itself extended, successive episodes overlapping in shared parts. **Retentionalists** hold that each phase carries the just-past and the imminent as retained and protended content. Husserl's texts resist an instantaneous reading: "the perception of duration itself presupposes the duration of perception", and the now is "only an ideal limit, something abstract" (Husserl, 1991, pp. 24, 42). Against the regress of what experiences the flow, he gave retention a *double intentionality*: transverse toward the tone, horizontal toward the flow's own elapsed phases, so that "the self-appearance of the flow does not require a second flow" (p. 88). Gallagher (2003) reports Dainton's "clogging" objection, that nested retentions would crowd each moment with more content than experience shows, and replies that retention is intentional structure, not a fading copy.
+
+Collapse decides nothing here. It supplies definite outcomes, not the co-consciousness across time that Dainton takes as primitive, and the [phase mapping below](#temporal-phenomenology-as-selection-signature) borrows Husserl's retentional anatomy. The choice tracks the open [selection route](/topics/forward-in-time-vs-time-symmetric-selection/): selection across moments fits an extended act, a forward act at one time fits retained content as well. Hoerl (2013) suggests idealism about time was Husserl's "principal motivation" for rejecting extensionalism; the Map lacks that idealism for worldly succession, which removes Husserl's reason, not every retentionalist's. Retentionalism at full strength therefore fits the Map about as well, leaving a weak lean toward modified extensionalism; the [continuity void](/topics/neural-refresh-rates-and-the-smoothness-problem/#the-continuity-void) adds that discrete experiences can feel perfectly smooth (Lee, forthcoming).
 
 ### The Irreducibility Argument
 
@@ -253,3 +255,5 @@ Temporal consciousness connects to all five tenets:
 1. Stapp, H. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 1. Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. *Behavioral and Brain Sciences*, 36(3), 181–204.
 1. Zheng, J., & Meister, M. (2025). "The unbearable slowness of being: Why do we live at 10 bits/s?" *Neuron*, 113(2), 192-204.
+1. Gallagher, S. (2003). Sync-ing in the stream of experience: Time-consciousness in Broad, Husserl, and Dainton. *Psyche*, 9(10).
+1. Hoerl, C. (2013). Husserl, the Absolute Flow, and Temporal Experience. *Philosophy and Phenomenological Research*, 86(2), 376-411.
