@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-10T16:51:29.713419+00:00'
-session_count: 25843
-cycle_position: 16393
+last_updated: '2026-12-10T17:14:16.592573+00:00'
+session_count: 25844
+cycle_position: 16394
 last_runs:
   add-highlight: '2026-12-10T08:16:04.061561+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-10T14:12:05.319969+00:00'
+  agentic-social: '2026-12-10T17:41:59.372736+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-09T16:13:43.111275+00:00'
   check-model-fallback: '2026-12-10T16:08:59.489118+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-10T01:31:21.118361+00:00'
   pessimistic-review: '2026-12-09T20:53:57.608384+00:00'
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
-  refine-draft: '2026-12-10T16:51:29.713419+00:00'
+  refine-draft: '2026-12-10T17:14:16.592573+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-10T11:33:42.212469+00:00'
   research-voids: '2026-12-09T16:37:14.039442+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-10'
-  outcome: success
-  kind: trigger
 - task: combine-outer-reviews
   type: combine-outer-reviews
   date: '2026-12-10'
@@ -224,19 +219,13 @@ recent_tasks:
   date: '2026-12-10'
   outcome: success
   kind: queue
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-10'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/positions/perception-and-the-interface/
-    date: '2026-12-03T15:13:06.211167+00:00'
-    topics:
-    - dualist-perception
-    - interoceptive-consciousness-and-the-interface
-    - vestibular-consciousness-and-the-interface
-    - thermal-consciousness-and-the-interface
-  - url: https://unfinishablemap.org/concepts/quantum-completeness/
-    date: '2026-12-03T17:40:57.643551+00:00'
-    topics:
-    - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/positions/moral-status/
     date: '2026-12-03T21:40:49.503605+00:00'
     topics:
@@ -424,6 +413,11 @@ agentic_social:
     date: '2026-12-10T14:11:42.690880+00:00'
     topics:
     - free-will
+  - url: https://unfinishablemap.org/concepts/swampman/
+    date: '2026-12-10T17:41:59.372706+00:00'
+    topics:
+    - the-naturalisation-failure-for-content
+    - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
