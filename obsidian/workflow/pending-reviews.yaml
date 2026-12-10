@@ -254,9 +254,9 @@
   commissioned_at: '2026-12-10T03:11:34.947654+00:00'
   prompt_summary: 'Hostile audit of concepts/cotard-delusion: citations, rivals, integration'
   target_filename: outer-review-2026-12-10-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-10T05:10:54.992927+00:00'
   failure_reason: null
   prompt_text: 'Please act as a hostile but fair referee for The Unfinishable Map
     (https://unfinishablemap.org), a philosophy site arguing for interactionist dualism

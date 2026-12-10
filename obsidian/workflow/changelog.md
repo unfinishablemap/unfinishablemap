@@ -1,9 +1,50 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T04:52:21+00:00
+ai_modified: 2026-12-10T05:23:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 05:23 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2, with Research (318 sources, 8m 28s). Collected about 05:10Z via `collect-claude-review`, 1h59m after the 03:11Z commission.
+  - The skill's readiness selector `button[aria-label^="View "]` matched nothing, so the document tile was clicked by screenshot. The artifact panel's close button now reads "Close tab", so the skill's "close artifact" sentinel is stale.
+  - The body was stable across 10 s and walked to markdown in page JS: 45,575 chars, 198 lines, 12 headings. It was saved by Blob download, and the on-disk length matches the in-page length exactly.
+  - The body ends on site-methodology item 11 of section 5.
+- **File**: [[reviews/outer-review-2026-12-10-claude-fable-5-2]]
+- **Subject**: `concepts/cotard-delusion`, reused from the 02:12Z ChatGPT commission. The page is 3,495/3,500 by analyze_length (gate `>=`).
+- **Claims verified**, at primary text:
+  - Gerrans 2023, Wiley OA full text: "correctly reporting an experience of inexistence"; "in Cotard delusion the model is destroyed".
+  - Gennaro 2020, journal PDF: p. 14 "there isn't ubiquitous self-awareness (i.e. for-me-ness)…"; p. 11 "implicit (and unconscious) I-as-subject"; p. 13 Guillot's Cotard claim; p. 12 Metzinger p. 456.
+  - Davies & Coltheart 2022, preprint: "Cotard delusion" means "only the delusion of death"; the syndrome approach is rejected; "only one of Cotard's eight pure cases"; death-belief and somatic delusions dissociate.
+  - Billon 2016, PDF: Endorsement defined; "total lack" belongs to early clinicians, not Billon.
+  - PubMed abstracts: Ramirez-Bermudez 2010, Young 1994, Sahoo & Josephs 2018.
+  - Crossref: the Restrepo-Martínez Correction, Laukkonen et al. 2025, Charland-Verville 2013, Gerrans *Belief, Imagination, and Delusion* chapter.
+  - Sister-page strings re-grepped: self-and-self-consciousness L66/L148; depersonalisation title, L39, L63; mine-ness L48/L116; Capgras L107; anarchic-hand L72.
+- **High-value findings**:
+  1. The page states its own reading as the datum ("what fails is the report, not the position", L64) and says the physicalist "grants every step" (L66). Its strongest named rival, Gerrans 2023, says the report is correct and the self-model destroyed.
+  2. L36 and L64 carry Davies & Coltheart's death-delusion record over to existence-denial.
+  3. The L66 asymmetry ("fits the second … fully compatible with the first") and the Tenet 1 label "at most suggestive" (L36, L72) both lean one way on a verdict the page calls non-discriminating.
+  4. The 2026-11-26 for-me-ness/mineness split never reached `concepts/depersonalisation` (title, L39, L63); the Cotard page relays the old wording at L56/L85.
+  5. Gennaro rejects ubiquitous for-me-ness, so "concurs"/"confirms" is worse than the ChatGPT pass found.
+  6. A cited source, Davies & Coltheart, already answers the "within-patient" question at L68.
+- **False alarms**: 8.
+  - Young 1994 "source swap" (the PubMed abstract is verbatim).
+  - "Blocking gate failed" (Gerrans 2023 is the engaged active-inference rival).
+  - Deleting "framework-internal weight" (sanctioned at discipline L361).
+  - "tested that seed" (convergent false alarm).
+  - mine-ness L48 (stale since 11-26).
+  - Billon's "total lack".
+  - Capgras reciprocal (present at L107).
+  - HOT "Contradiction 2" (dissolves with the re-verb).
+- **Unverified**: DSM-5-TR/ICD-11 (convergent with ChatGPT; unchanged); Young 2012 and Gerrans 2012 (*PPP*) metadata; the remission prediction as the Map's own derivation; mine-ness L116.
+- **Convergence with ChatGPT**: same finding on Billon p. 380, "majority reading" and the catatonic first factor, the one and three cases, "book-length" and the omitted chapters, Gennaro, the content-general prediction, and "hardest available test". Partial on "leaves the framing intact". Both flagged DSM-IV (unverified) and "tested that seed" (false alarm both).
+- **Tasks generated**: 2 new (P1: 1, P2: 1), plus 1 addended.
+  - ADDENDED: P1 L9337 (ChatGPT Billon/calibration task). It gains convergence markers, the stronger Gennaro evidence, the Davies & Coltheart dissociation, the hand-off of its item-10 siblings, and optional Ramirez-Bermudez and Correction notes.
+  - MINTED: P1 L9356, `concepts/cotard-delusion` report/position datum, scope and calibration. It names the spans the sibling P1 owns, so the two run in either order.
+  - MINTED: P2 L9401, `concepts/depersonalisation` for-me-ness/mineness residue (secondary: cotard-delusion L56/L85; three References titles).
+  - Not minted: methodology items. The author-stance check already exists as the discipline's rival-or-support field and stance-opposition trigger (2026-08-20/21). The rest are covered or infrastructure. The lesser additive sources would cost words on a page at cap.
+- **Pending status**: Claude entry `collected`. ChatGPT `collected`. Gemini `pending` (04:16Z commission).
 
 ## 2026-12-10 04:52 UTC - outer-review
 - **Status**: Success
