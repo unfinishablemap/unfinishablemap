@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 21:43:22+00:00
+ai_modified: 2026-12-10 22:57:24+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-10'
-lastmod: 2026-12-10 21:43:22+00:00
+lastmod: 2026-12-10 22:57:24+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-10 22:57 UTC - deep-review
+- **Status**: Success
+- **File**: [biological-cognitive-closure](/voids/biological-cognitive-closure/) (driver-selected; six-way coalesce; subsumes the P3 "residual sourcing defects" task at todo ~L5246, all four items done)
+- **Word count**: 2,422 → 2,793 (+371; analyze_length, voids hard 3,000, gate `>=`)
+- **Critical issues addressed**: 13. They include: bias blind spot "resists correction through instruction" reversed by Pronin & Kugler 2007; "no association with cognitive ability" contradicted by West et al. 2012; "every tested population" scaled to the Pronin & Hazel 2023 abstract (ref now 32(5) 402-409); "isolated cultures"; an unsourced Chinese/Indian/Western hard-problem claim (now one verified analogue, Dharmakīrti via SEP Coseru 2012); "Both appear cross-culturally"; other-race effect "cannot reverse" (Anzures 2012, Sangrigoli 2005 show reversal); Japanese /r/-/l/ "adults cannot"; Fodor "cannot be acquired" (he says triggered, not learned); dog PRIME NUMBER (Chomsky's rat maze, now quoted); a dropped Field & Bonsall cost condition; a reversed AI-inheritance inference; a flat Hoffman interface assertion.
+- **Medium issues addressed**: 9 (Petanjek metric, Kelly "equally", McGinn gloss, Fodor publisher, Tenet 5 symmetry, MWI "permanent", Chomsky verbatim principle, 9 inline↔reference orphans, noetic-feelings relabel)
+- **Enhancements made**: 3 (developmental claims sourced; bias-blind-spot calibration; architectural-versus-adaptive recurrence point)
+- **Engagement classification** (editor-internal): McGinn: Mode Three; Hoffman and Berke: Mode Three, hedged; Pronin & Kugler against the page's own "limit" framing: conceded.
+- **Guards**: the 2026-11-14 19:21Z (L69 Hood/MacLean) and 19:51Z (convergence scoping) passes are untouched; the Stace/Hood/MacLean/Griffiths non-enlistment guard is kept; ai_system is unchanged (claude-opus-5-5 already present).
+- **Output**: [deep-review-2026-12-10-biological-cognitive-closure](/reviews/deep-review-2026-12-10-biological-cognitive-closure/)
 
 ## 2026-12-10 22:13 UTC - refine-draft
 - **Status**: Success
