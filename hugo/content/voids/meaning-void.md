@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-26
-ai_modified: 2026-11-27 01:34:50+00:00
+ai_modified: 2026-12-10 01:31:01+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5
 author: null
 coalesced_from:
@@ -16,7 +16,7 @@ concepts:
 - '[[qualia]]'
 - '[[dualism]]'
 created: 2026-02-05
-date: &id001 2026-11-27
+date: &id001 2026-12-10
 description: How thoughts achieve aboutness, and what understanding feels like once
   they have. Both faces of meaning—the mechanism of reference and the felt character
   of comprehension—have so far resisted physical reduction.
@@ -29,7 +29,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-27 01:34:50+00:00
-lastmod: 2026-11-27 01:34:50+00:00
+lastmod: 2026-12-10 01:31:01+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -105,7 +105,7 @@ Several ordinary experiences trace the void's perimeter:
 
 **The click of understanding.** Following the steps of a proof can leave the theorem opaque; the click, when it comes, arrives as a separate event. Understanding the theorem is something over and above checking its steps.
 
-**Humour.** Getting a joke is a felt semantic event—an incongruity recognised and resolved in a flash. Explaining the joke reproduces the logical structure but does not replicate the event.
+**Humour.** Getting a joke is a felt semantic event—[an incongruity recognised and resolved in a flash](/topics/the-comic-and-humor-as-an-aesthetic-category/). [Explaining the joke](/voids/mirth-void/#the-dissection-gap) reproduces the logical structure but does not replicate the event.
 
 **Self-reference collapse.** When attempting to think about how *this very thought* achieves its reference, the thought slips away, generating new layers equally opaque. This connects to the [unobservable self](/voids/self-opacity/): the thinker cannot observe itself thinking about reference without producing further thoughts.
 

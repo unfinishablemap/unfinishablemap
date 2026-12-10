@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-10T00:37:37.611552+00:00'
-session_count: 25810
-cycle_position: 16378
+last_updated: '2026-12-10T01:06:26.263193+00:00'
+session_count: 25811
+cycle_position: 16379
 last_runs:
   add-highlight: '2026-12-09T08:11:10.577865+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
   refine-draft: '2026-12-10T00:16:32.748976+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-09T23:03:02.793312+00:00'
+  research-topic: '2026-12-10T01:06:26.263193+00:00'
   research-voids: '2026-12-09T16:37:14.039442+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-04T21:11:24.736686+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 843
+  research_notes: 844
   reviews_completed: 8631
   apex_articles: 44
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: embed-videos
-  type: embed-videos
-  date: '2026-12-09'
-  outcome: success
-  kind: trigger
 - task: check-links
   type: check-links
   date: '2026-12-09'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-10'
   outcome: success
   kind: agentic_social
+- task: research-topic
+  type: research-topic
+  date: '2026-12-10'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/perception-and-the-interface/

@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T01:06:06+00:00
+ai_modified: 2026-12-10T01:31:01+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 01:31 UTC - refine-draft (driver inline)
+- **Status**: Success
+- **Source**: `obsidian/reviews/optimistic-2026-12-10-aesthetics-and-mirth-wing.md` Priority 4(b)
+- **`voids/meaning-void` L104 (Humour paragraph)**: two piped links, display text unchanged — "an incongruity recognised and resolved in a flash" → `[[the-comic-and-humor-as-an-aesthetic-category|…]]`; "Explaining the joke" → `[[mirth-void#The Dissection Gap|…]]` (mirth-void L70 cites meaning-void for this sentence; the link now runs both ways). 2556 → 2558.
+
+## 2026-12-10 01:28 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: Aesthetics and mirth wing, third pass (driver brief). All eight pages were read in full: `topics/aesthetics-and-consciousness`, `aesthetics-beyond-art`, `aesthetic-testimony-and-the-acquaintance-principle`, `phenomenology-of-musical-understanding`, `the-comic-and-humor-as-an-aesthetic-category`, `the-sublime-and-negative-aesthetics`, `voids/creative-aesthetic-void` and `voids/mirth-void`. Prior reviews 2026-10-12 and 2026-08-07 were read in full first.
+- **Output**: [[reviews/optimistic-2026-12-10-aesthetics-and-mirth-wing]]
+- **Uptake audit**: all 13 sub-edits of the 10-12 priority list landed (`d4170b354a`, `4658ea3d5e`, `8d55005bbb` on 10-14; `78b13ae9a9` on 10-31), as did all 10 cross-link rows. Sibley landed as a hub fold (11-01). Off-list items did not land: Kirk → testimony, music ↔ imagination, the Rawlette publisher and Prum. Böhme was declined with a reason by the 10-31 deep review.
+- **Key finding**: the music article's first falsifier (L127) and the hub's L118 cite consonance as cross-culturally stable. McDermott et al. 2016 (*Nature*) found Tsimane' listeners rate consonant and dissonant chords "as equally pleasant"; McPherson et al. 2020 found interval fusion shared but not predictive of aesthetic judgement. Both were verified at Crossref, with abstracts read at Europe PMC.
+- **Priority List** (4 items, every OLD count 1): (1) consonance currency fix, music +101 +74 refs and hub +17 +44 ref, plus music L107 "demonstrates" → "suggests"; (2) the comic gains a Bidirectional Interaction paragraph (+107) built on *Inside Jokes*' "has to bribe the brain with pleasure", verified on the MIT Press page via Wayback, with the co-optimization reply stated; (3) Tenet 5 both ways in the sublime (+43), the hub (+25) and the music article (+19); (4) mirth-void L106, word-neutral, as an addendum to open P3 L8314, plus meaning-void L104 reciprocal pipes (+2).
+- **Uncovered subjects**: 5, all folds with named hosts: specific musical anhedonia; the aesthetic attitude and distributed attention (Dickie 1964, Nanay 2016); post-1999 neuroaesthetics (Vessel et al. 2012, Chatterjee & Vartanian 2014); tickle laughter in rats and apes (Birch constraint); Prum's aesthetic mate choice (Birch constraint).
+- **Side finding (for open P3 L6249)**: `research/voids-aesthetic-void-2026-02-04` L239 credits Ansorge, Pelowski, Quigley, Peschl & Leder (2022, doi 10.3389/fpsyg.2022.895985) to "Chatterjee & Vartanian". No live page inherits the error.
+- **Reports only**: no content pages, todo.md or commits touched.
 
 ## 2026-12-10 01:06 UTC - refine-draft (driver inline)
 - **Status**: Success

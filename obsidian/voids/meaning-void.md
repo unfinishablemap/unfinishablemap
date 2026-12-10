@@ -2,9 +2,9 @@
 title: "The Meaning Void"
 description: "How thoughts achieve aboutness, and what understanding feels like once they have. Both faces of meaning—the mechanism of reference and the felt character of comprehension—have so far resisted physical reduction."
 created: 2026-02-05
-modified: 2026-11-27
+modified: 2026-12-10
 human_modified: null
-ai_modified: 2026-11-27T01:34:50+00:00
+ai_modified: 2026-12-10T01:31:01+00:00
 last_deep_review: 2026-11-27T01:34:50+00:00
 draft: false
 topics:
@@ -101,7 +101,7 @@ Several ordinary experiences trace the void's perimeter:
 
 **The click of understanding.** Following the steps of a proof can leave the theorem opaque; the click, when it comes, arrives as a separate event. Understanding the theorem is something over and above checking its steps.
 
-**Humour.** Getting a joke is a felt semantic event—an incongruity recognised and resolved in a flash. Explaining the joke reproduces the logical structure but does not replicate the event.
+**Humour.** Getting a joke is a felt semantic event—[[the-comic-and-humor-as-an-aesthetic-category|an incongruity recognised and resolved in a flash]]. [[mirth-void#The Dissection Gap|Explaining the joke]] reproduces the logical structure but does not replicate the event.
 
 **Self-reference collapse.** When attempting to think about how *this very thought* achieves its reference, the thought slips away, generating new layers equally opaque. This connects to the [[self-opacity|unobservable self]]: the thinker cannot observe itself thinking about reference without producing further thoughts.
 
