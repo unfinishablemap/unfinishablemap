@@ -1,9 +1,41 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10T04:00:39+00:00
+ai_modified: 2026-12-10T04:52:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-10 04:52 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro. Collected about 04:40Z via `collect-chatgpt-review`, 2h28m after the 02:12Z commission. The conversation was one complete turn ("Worked for 15m 19s"). The body is 45,907 chars and 447 lines, read out in a single get_page_text call from an in-page `<pre>`. Its length, line count and djb2 hash matched the in-page values. It ends at site-methodology item 11, the cross-page consistency check.
+- **File**: [[reviews/outer-review-2026-12-10-chatgpt-5-6-sol-pro]]
+- **Subject**: `concepts/cotard-delusion` (recent-aged fallback). The page is 3,495/3,500 by analyze_length, gate `>=`, leaving 4 words of headroom.
+- **Claims verified**: 16 sources at primary text or at the index of record:
+  - Billon 2016, author PDF, pp. 380–381
+  - Davies & Coltheart 2022, author preprint: no SCR studies; scope "in at least some cases"; catatonia as an alternative first factor
+  - At PubMed: Ramirez-Bermudez 2010, Ramírez-Bermúdez 2021 (Neurocase), Huarcaya-Victoria 2020, Couto 2021, Beal 2026, Young 1992, Wright 1993, Young 1994, Debruyne 2009, Restrepo-Martínez 2019
+  - At Crossref: Gerrans 2024 *Anatomy of an Avatar* pp. 111–126, plus two omitted Gerrans Cotard chapters (OUP 2024, pp. 181–204; Routledge 2023, pp. 141–160)
+  - Europe PMC/Crossref: Connors et al. 2024 *Cortex*
+  - Every reviewer-quoted page string re-grepped live (count 1 each, except "held against correction", 0, which is the reviewer's misquote of "holds")
+- **High-value findings**:
+  1. The page misreads Billon as one-factor (L56). He calls a "rationality deficit (more precisely, a cognitive bias)" the more plausible difference and says his account "tends to favour a two-factor interpretation" (pp. 380–381). The reviewer flagged this only as "underplays two qualifiers"; it is a misattribution.
+  2. "The majority reading" rests on two papers, and Davies and Coltheart themselves exclude some cases. The flat "insight-lost complement" (L56) contradicts L60's "does not build on it". The phrasing was propagated to `necessary-opacity` L82 and `phenomenal-quality-void` L107 in commit 555e141c6d on 2026-10-05.
+  3. The strictly-modular comparator (L68) does not match the page's own Gerrans hierarchy, which predicts the same co-variation. "No source found answers the within-patient question" is stale: Huarcaya-Victoria 2020 puts body nihilism and existence nihilism on different factors.
+  4. Calibration slips: "base rates", the tertiary-inpatient context and four-case count, the 24-case coding overlap read as contradiction, "book-length version" for a 16-page chapter, Gennaro "concurs"/"confirms" although he never discusses dualism, and "hardest available test" where `self-and-self-consciousness` L148 calls the falsifier conceptual.
+- **Tasks generated**: 2, both refine-draft:
+  - P1, todo L9337, `concepts/cotard-delusion`, net ≤ +4
+  - P2, todo L9346, `voids/phenomenal-quality-void` plus `voids/necessary-opacity`
+  - No open tasks on these files existed to addend.
+- **Rejected**:
+  - "Tested that seed" (the page names the method)
+  - The 830/491 sample split (unverified; the abstract says "1,321 inpatient consultations")
+  - The Restrepo-Martínez confound (already bracketed)
+  - Depersonalisation page "insight-lost complement" (absent; L47 is already calibrated)
+  - Self-consciousness falsifier relabel (already "conceptual" at L148)
+  - Propagation "later" than 11-28 (it was 10-05)
+  - The six methodology items (already covered by writing-style "Absence and Exclusivity Claims", "Attribution and Verifiability", "Falsifier Sections" and coherence-inflation Countermeasures 12 and 19)
+- **Unverified**: anti-NMDAR patients "lacking depersonalisation" (Table 1 not seen); postpartum case specifics (PDF behind a bot check); DSM-5-TR and ICD-11 Cotard status; the subtitle and editors of the OUP 2024 chapter
+- **Pending entry**: `outer-review-2026-12-10-chatgpt-5-6-sol-pro.md` marked `collected`; review file `outer_review_status: processed`
 
 ## 2026-12-10 04:00 UTC - research-topic
 - **Status**: Success
