@@ -1,14 +1,46 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 09:43:30+00:00
+ai_modified: 2026-12-11 10:13:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 09:43:30+00:00
+lastmod: 2026-12-11 10:13:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 10:13 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate). This is an incremental re-screen against `## 2026-12-10 09:43 UTC - coalesce`. It adds a first-time prose read of the three cheapest void absorptions below that run's 0.25 cosine cut-off.
+- **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125. Unchanged.
+- **Pool**: 863 pages. Dropped first: the sidecar `topics/non-temporal-consciousness.refinement-log.md` and the three section index files.
+- **Floor (new definition)**: the age floor is now `created` ≥ 2026-11-11 (30 days), which blocks 8 pages: `topics/self-observation-and-the-moments-of-selection` and the voids `beloved`, `bereavement`, `learning`, `sour-grapes`, `stereopsis`, `wakefulness` and `weeping`. Also blocked: the 11 brief-listed skips (edited 12-10/11 with follow-ups open) and the pages named by open P0–P2 tasks (`consciousness-and-mathematics` has 6, and 16 other pages have 1–2 each). That makes 34 blocked in all. Earlier runs used a 14-day touched floor. The change releases no fitting pair, because the fit screen has always been corpus-wide.
+- **Delta since base `d1a01b91bf`**: `git diff --diff-filter=ADR` over topics, concepts, voids, apex and `archive/` is empty. 26 pool pages were edited (plus apex `self-construction-constructor`, 4981→4981). The largest changes by `analyze_length` were:
+  - shrinks: `concepts/self-and-self-consciousness` and `witness-consciousness` (−2 each);
+  - growth: `voids/tacit-integration-void` 2276→2722, `the-quantitative-comprehension-void` 2427→2749, `biological-cognitive-closure` 2422→2793, `acquaintance-void` 2470→2709, `topics/phenomenology-of-musical-understanding` 3325→3529 and `phenomenology-of-deliberation-under-uncertainty` 2886→3068.
+  - None of the 26 has a fitting partner now; none became newly fitting and none stopped fitting.
+- **Control**: 151 corpus-wide fitting pairs, the same as on 12-07 through 12-10. The best fitting pair is still `phenomenal-depth` + `phenomenal-presentation` (0.124), declined for its `**Versus [[phenomenal-depth]].**` carve-out. Every other fitting pair scores ≤ 0.081. Among eligible overlapping pairs (cosine ≥ 0.30), the smallest cut is still `concepts/prehension` (1988) + `concepts/subjective-aim` (1925): sum 3913, cut 414. Both pages have grown since 12-07 (1779 and 1863 then). Not re-read: it was declined on 10-05, 10-12 and 12-07 as two distinct Whitehead doctrines in a data/synthesiser relation.
+- **Void absorption below cosine 0.25** (never assessed before; cap = host hard limit minus 1; prose read):
+  - `voids/nomic-void` (2328) → `topics/consciousness-and-the-physics-of-information` (2208): cosine 0.194, cut 537, the cheapest void absorption ever measured. Declined. The pages share citations (Landauer, Wheeler) but argue different things.
+    - The void's claim is that Bremermann, Landauer and Bekenstein bound every physical mind, so on the Map's conjecture some thoughts are unreachable. It then takes the Kantian/Wolfram circularity and the voids taxonomy, and its Relation section says "None of the Map's tenets is supported by this void".
+    - The topic argues that information is physically fundamental. It sets information physicalism, information dualism and information-as-interface against each other, uses Landauer as a bandwidth bound and black holes as an epiphenomenalism diagnostic, and calls itself "the strongest available framework" for interactionism.
+    - Merging would blend the void's suspended-support stance with the topic's supportive one. Neither page links the other.
+  - `voids/closure-types-void` (2140) → `concepts/epistemology-of-limit-knowledge` (2239): cosine 0.160, cut 880. Declined as a special case against its general frame.
+    - The void argues one distinction (Vlerick & Boudry's representational versus psychological closure) and a second-order void: no procedure tells which closure one faces.
+    - The concept surveys four methods (failure analysis, convergence, structural inference, apophatic reasoning) and the bootstrap problem.
+    - The only shared material is the Kriegel 2003 / Demircioglu 2017 exchange: a section in the void (L46–54), two paragraphs in the concept (L45–49). Neither page links the other. The void defers to `meta-epistemology-of-limits` instead.
+  - `voids/phenomenal-quality-void` (2658) → `topics/phenomenology-of-attention-to-absence` (2310): cosine 0.191, cut 969. Declined as general against special case.
+    - Absence is one facet ("Absence: Presence from Non-Stimulation", L69–73) of the void's two-facet argument that an introspectively hidden mechanism stamps phenomenal quality on percepts, absences, dreams and hallucinations alike.
+    - The void's Further Reading (L155) already defers to the topic ("How attention structures which absences reach consciousness"); the overlap is Sartre's "Pierre absent" and Farennikova 2013.
+    - The void was edited on 12-10 (refine-draft, Cotard) and has open P3s.
+- **Finding**: overlap and fit remain disjoint. The cheapest void absorptions are cheap because their pages are unrelated, not because they duplicate each other. A voids slot cannot come from coalescing. It has to come from `/archive`, `/condense` or a cap raise.
+- **Asides (no task minted)**:
+  - `closure-types-void` and `epistemology-of-limit-knowledge` both discuss Kriegel/Demircioglu without linking each other, so a reciprocal zero-word pipe is possible.
+  - `nomic-void` and `consciousness-and-the-physics-of-information` both use Landauer without linking each other.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-11 09:43 UTC - refine-draft
 - **Status**: Success
