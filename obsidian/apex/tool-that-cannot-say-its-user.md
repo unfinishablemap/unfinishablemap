@@ -1,9 +1,9 @@
 ---
 title: "The Tool That Cannot Say Its User"
 created: 2026-08-12
-modified: 2026-12-07
+modified: 2026-12-11
 human_modified: null
-ai_modified: 2026-12-11T16:37:08.259596+00:00
+ai_modified: 2026-12-11T23:12:48+00:00
 draft: false
 description: "Language is a tool consciousness uses; the structured pattern of its failures—aphasia, recursion ceilings, ineffability—is evidence about the user, not the tool."
 topics:
@@ -81,7 +81,7 @@ Ordinary linguistic failure — not stroke, just the daily friction of trying to
 
 The diversity is the datum. If ineffability were vocabulary poverty, its phenomenology should be uniform — one feeling, "I don't have the right word," varying only in intensity. Instead the modes differ qualitatively, and between them they diagnose several distinct relations between conscious content and linguistic form: content with dimensions language lacks resolution for, content bound to non-discursive states, content with no linguistic correlate at all. The [[transit-void|tip-of-the-tongue state]], where a known word fails to arrive, is a control: it often yields the first letter and resolves about half the time (Brown 1991), a signature none of the five modes shows, which separates them from retrieval failure without by itself showing their content to be non-linguistic. The five-fold division is the Map's own phenomenological carving rather than a taxonomy the literature supplies, and a finer or coarser carving would return a different integer, so the argument here runs on the qualitative heterogeneity rather than on the count: a tool that fails in structurally different ways against structurally different materials is telling you about the materials.
 
-And the failures are not randomly distributed. Physical objects, spatial relations, logical and mathematical structure translate into language with relative ease; phenomenal qualities, aesthetic responses, and contemplative insight consistently resist. The distribution tracks, from the first-person side, exactly the divide Levine's explanatory gap identifies from the third-person side. Language handles the physical-functional domain because it belongs to that domain; it falters precisely where its subject matter stops being the kind of thing it is.
+And the failures are not randomly distributed. Physical objects, spatial relations, logical and mathematical structure translate into language with relative ease; phenomenal qualities, aesthetic responses, and contemplative insight consistently resist. The distribution tracks, from the first-person side, exactly the divide Levine's explanatory gap identifies from the third-person side. On the Map's reading, language handles the physical-functional domain because it belongs to that domain and falters where its subject matter stops being that kind of thing; a computational account of the asymmetry is not excluded.
 
 There is a further datum inside the failing itself. Searching for words — generating candidates, evaluating them against a standard you hold but cannot externalise, rejecting them — is *work*, felt as effort and experienced as steering. An epiphenomenalist can grant that phenomenology whole and deny only its causal character: a common cause could produce the felt trying without the trying doing anything. The felt effort fits conscious agency without proving it, since consciousness cannot [[agency-void#The Verification Circularity|verify its own causal power from inside]]; the Map takes the causal reading openly, on [[tenets#^bidirectional-interaction|Tenet 3]]'s grounds of [[self-stultification]] and indirect evidence, not on the feeling.
 
@@ -129,7 +129,7 @@ The aphasia dissociations, the experience-sampling findings on wordless thought,
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]]** is the reading this synthesis argues for and marks as argued-for. Separability is a dualist prediction the clinical evidence supports; the semantic gap is the explanatory gap restated in the philosophy of language; and the concentration of linguistic failure at the phenomenal boundary is what one expects if language belongs to the physical-functional domain and its user does not. Each face constrains the simplest identity readings; the phenomenal conclusion rests on the tenet, not on the data alone.
+**[[tenets#^dualism|Dualism]]** is the reading this synthesis argues for and marks as argued-for. Separability is compatible with dualism, and physicalism without the constitutive view predicts it too; the semantic gap is the explanatory gap restated in the philosophy of language; and the concentration of linguistic failure at the phenomenal boundary fits, without requiring, a language that belongs to the physical-functional domain and a user that does not. Each face constrains the simplest identity readings; the phenomenal conclusion rests on the tenet, not on the data alone.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** gains a reading inside the failures, not evidence. The felt effort of the search for words — steering expression, evaluating candidates against an unexternalisable standard — is, on the tenet's reading, conscious work directed at the physical apparatus of speech; the epiphenomenalist reads the same effort as idle accompaniment; the tenet carries the difference. On the Gricean analysis read through the tenet, every meaningful utterance is conscious intention shaping sound.
 

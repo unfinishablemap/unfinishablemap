@@ -2,9 +2,9 @@
 title: "Testing the Map from Inside"
 description: "Your own experience is a laboratory for consciousness. Careful attention characterises the phenomenology of choice, effort, and witness awareness as first-person data."
 created: 2026-01-31
-modified: 2026-12-08
+modified: 2026-12-11
 human_modified: null
-ai_modified: 2026-12-08T19:09:12+00:00
+ai_modified: 2026-12-11T23:12:48+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -103,7 +103,7 @@ The crucial test: does the dissolution experience support illusionism (conscious
 
 ## Testing Mental Effort
 
-The previous tests established that choosing and observing feel different, and that a witness mode is accessible with practice. But how does consciousness *do* anything? The [[mental-effort|phenomenology of mental effort]] provides evidence that something is genuinely working, not merely observing—evidence that stands regardless of which physical mechanism mediates the interaction.
+The previous tests established that choosing and observing feel different, and that a witness mode is accessible with practice. But how does consciousness *do* anything? The [[mental-effort|phenomenology of mental effort]] presents something as working, not merely observing; the felt effort fits conscious agency without proving it.
 
 ### Try This
 
@@ -113,7 +113,7 @@ Sustain this for two minutes.
 
 What happens? Most people report: effort. The mind wants to wander. Keeping attention fixed requires continuous engagement. The phenomenology is not passive observation but active holding.
 
-William James described this a century ago: "sustained voluntary attention is a repetition of successive efforts." The phenomenology of effort—its costliness, its correlation with task difficulty—demands explanation. If consciousness were epiphenomenal, why should hard tasks feel hard and easy tasks feel easy? The correlation between felt difficulty and actual cognitive load is striking and well-documented: pupil dilation, heart rate, and skin conductance all track subjective effort reports.
+William James described this a century ago: "sustained voluntary attention is a repetition of successive efforts." The phenomenology of effort—its costliness, its correlation with task difficulty—demands explanation. An epiphenomenalist can answer that hard tasks feel hard through the [[tenets#^tenet-3-epiphenomenalism|parallel]] that also secures report accuracy. The correlation between felt difficulty and actual cognitive load is striking and well-documented: pupil dilation, heart rate, and skin conductance all track subjective effort reports.
 
 ### The Willed-Instructed Distinction
 
@@ -157,7 +157,7 @@ If you can access all three levels, you've mapped a phenomenological structure t
 
 ### The Settling Moment
 
-The moment of decision has characteristic phenomenology. Before: options feel open, alternatives are live possibilities. After: one option has become actual, others fade to mere counterfactuals. Notice something else: you experience the intention and you experience the result, but you cannot observe the mechanism connecting them. This is the [[causal-interface|causal interface void]]—phenomenological evidence that the interface between consciousness and the physical world is real but structurally invisible from the inside.
+The moment of decision has characteristic phenomenology. Before: options feel open, alternatives are live possibilities. After: one option has become actual, others fade to mere counterfactuals. Notice something else: you experience the intention and you experience the result, but you cannot observe the mechanism connecting them. This is the [[causal-interface|causal interface void]]—the Map reads the interface between consciousness and the physical world as real but structurally invisible from the inside.
 
 The felt closure of alternatives is easily overread. A decohered branch delivers the same settling moment, the same determinate outcome, and the same sense that the alternatives did not happen, so branching reproduces this phenomenology rather than contradicting it. What the [[tenets#^no-many-worlds|No Many Worlds tenet]] asserts is that the alternatives occur nowhere at all—a [[tenets/background-commitments|posit the Map adopts]] about the world, not a feature of the settling moment that closer attention could uncover.
 
@@ -200,7 +200,7 @@ The most radical finding: a trained practitioner can [[neurophenomenology-and-co
 
 **What heterophenomenology owes an account of**: Dennett's *heterophenomenology* treats reports as data about "how things seem" without assuming phenomenality. [[#the-training-evidence|The Fox result]] puts pressure on that framing: introspective *accuracy* is graded and trainable, so [[neurophenomenology-and-contemplative-neuroscience|trained contemplatives report more accurately]] than novices—the reports have something to be accurate *about*. Heterophenomenology can answer that the target is the sensory machinery, not phenomenal character, and the Map does not claim to refute it on its own terms. It claims the answer is owed: why should a skill trained by attending to how experience *feels* sharpen correspondence to a target unrelated to feeling? The willed/instructed contrast presses the same question.
 
-**The regress problem**: If the experience of effort is illusory, the *seeming* to experience effort must itself be explained. The seeming either has phenomenal character (relocating consciousness, not eliminating it) or it doesn't (leaving unexplained why the seeming is so compelling). Test this yourself: attend carefully to the seeming of effort. Is there something it's like to have that seeming? If yes, phenomenality persists at the level of the seeming itself.
+**The regress problem**: If the experience of effort is illusory, the *seeming* to experience effort must itself be explained. The seeming either has phenomenal character (relocating consciousness, not eliminating it) or it doesn't (leaving unexplained why the seeming is so compelling). Test this yourself: attend carefully to the seeming of effort. Is there something it's like to have that seeming? If yes, illusionists read that answer as another [[functional-seeming|functional seeming]].
 
 **Practice refines rather than dissolves**: If consciousness were illusion, extended contemplative practice should dissolve it. Instead, the distinctions between choosing and observing, between effort and effortlessness, become *clearer* with training. That tells against cruder illusionisms; current versions allow sharpening too, so the sharpening is no evidence against them.
 
@@ -255,7 +255,7 @@ This apex article draws on all five tenets:
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: Here the article's discipline applies to the Map's own claim. The settling moment and the felt rejection of unchosen options look like evidence against branching, but as [[#the-settling-moment|the settling-moment test]] records, a decohered branch reproduces them exactly; phenomenology cannot adjudicate between interpretations that both deliver it. The requirement that unchosen alternatives occur nowhere is a global-exclusion condition—a [[tenets/background-commitments|posit the Map adopts]], asserted rather than read off the phenomenology of choosing.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The tests reveal phenomenological complexity that simpler theories dismiss. Saying "it's just what brain states feel like" doesn't explain the specific structure—why choosing feels different from observing, why effort tracks difficulty, why the witness resists objectification.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The tests reveal phenomenological structure every theory must accommodate—why choosing feels different from observing, why effort tracks difficulty, why the witness resists objectification. Physicalist self-models predict that structure too, as the Dualism paragraph grants, so parsimony cannot decide between the two readings.
 
 ## Further Reading
 

@@ -1,14 +1,35 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 22:10:27+00:00
+ai_modified: 2026-12-11 23:12:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 22:10:27+00:00
+lastmod: 2026-12-11 23:12:48+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 23:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [tool-that-cannot-say-its-user](/apex/tool-that-cannot-say-its-user/) and [testing-the-map-from-inside](/apex/testing-the-map-from-inside/) (two files)
+- **Task**: [tenet-check-2026-12-11](/reviews/tenet-check-2026-12-11/) Priority List item 3 (W3, W4): siblings stranded by the 12-08 fixes (`3dab51158a` at `phenomenology-of-linguistic-failure` L111/L115; `65afee966d` at testing-the-map L250).
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted tenet-check package
+- **Word count** (analyze_length, apex hard 5,000, gate `>=`): (a) tool-that-cannot-say-its-user 4,644 → 4,660 (+16; the 16:37Z video embed boilerplate is inside both figures); (b) testing-the-map-from-inside 4,473 → 4,476 (+3).
+- **Changes, (a) `apex/tool-that-cannot-say-its-user`**:
+  - L84 (Dualism, +10), report's NEW verbatim: "Language handles the physical-functional domain because it belongs to that domain; it falters precisely where…" → "On the Map's reading, language handles the physical-functional domain because it belongs to that domain and falters where its subject matter stops being that kind of thing; a computational account of the asymmetry is not excluded." Matches the 12-08 grade of the source sentence it copies.
+  - L132 (Dualism, +6): "Separability is a dualist prediction the clinical evidence supports; … is what one expects if language belongs to the physical-functional domain and its user does not." → "Separability is compatible with dualism, and physicalism without the constitutive view predicts it too; … fits, without requiring, a language that belongs to the physical-functional domain and a user that does not." One deviation from the report's NEW (+3 words): "non-constitutive physicalism" became "physicalism without the constitutive view", so the phrase reads as the page's own L58 term ("the constitutive view", consciousness made of inner speech) and not as a physicalism that denies constitution.
+- **Changes, (b) `apex/testing-the-map-from-inside`**:
+  - L258 (Occam, +6): "The tests reveal phenomenological complexity that simpler theories dismiss. Saying "it's just what brain states feel like" doesn't explain the specific structure—…" → "The tests reveal phenomenological structure every theory must accommodate—… Physicalist self-models predict that structure too, as the Dualism paragraph grants, so parsimony cannot decide between the two readings." One deviation from the report's NEW (0 words): "claim to predict it" became "predict that structure too", matching L250 and L48 ("predict the same felt contrasts") and removing an "it" that could attach to "objectification". Tenet 5 now binds both sides (`tenets.md` L145).
+  - L116 (Bidirectional, +2), report's NEW verbatim: "If consciousness were epiphenomenal, why should hard tasks feel hard and easy tasks feel easy?" → "An epiphenomenalist can answer that hard tasks feel hard through the [parallel](/tenets/#tenet-3-epiphenomenalism) that also secures report accuracy." The parallel reply is granted (`tenets.md` L101); epiphenomenalism is named as an available reply, not conceded.
+  - Optional L106 (Bidirectional, −4): "provides evidence that something is genuinely working, not merely observing—evidence that stands regardless of which physical mechanism mediates the interaction." → "presents something as working, not merely observing; the felt effort fits conscious agency without proving it." The section intro no longer contradicts the L116 concession ten lines below; wording follows `phenomenology-of-linguistic-failure` L115.
+  - Optional L160 (Bidirectional, 0): "—phenomenological evidence that the interface … is real but structurally invisible from the inside." → "—the Map reads the interface … as real but structurally invisible from the inside." The Tenet 3 posit is no longer stated as a finding (against L48).
+  - Optional L203 (Dualism, −1, Note 4): "If yes, phenomenality persists at the level of the seeming itself." → "If yes, illusionists read that answer as another [functional seeming](/concepts/functional-seeming/)." The bare regress is no longer run as a result (`witness-consciousness` L146: it "proves nothing"); the paragraph's second horn ("leaving unexplained why the seeming is so compelling") keeps the owed account.
+  - Not touched: L134, L205, L220 (P3 ~L2104) and L182 (P3 ~L8171); L193 (Note 4's second item) was not offered at item 3.
+- **Engagement classification**: (a) physicalism without the constitutive view (L132): Mode Three; separability is shared ground, the dualist reading rests on the tenet. (b) epiphenomenalist (L116): Mode Three; the parallel reply is a framework-boundary alternative. Physicalist self-models (L258): Mode Three; parity, with parsimony disarmed on both sides. Illusionist regress (L203): Mixed; the bare regress is withdrawn (it assumed the seeming phenomenal), Mode Two survives in the owed account of why the seeming compels.
+- **Checks**: each OLD count 1 before editing, each NEW count 1 after; 0 copies of any OLD left outside `reviews/`/`workflow/` after sync. Pronouns and next sentences: (a) L84 "it" = language, ends its paragraph; L132 "predicts it too" = separability, "Each face constrains the simplest identity readings…" stands. (b) L106 "proving it" = conscious agency, ends its paragraph; L116 "…demands explanation." and "The correlation between felt difficulty and actual cognitive load is striking…" both stand; L160 "The felt closure of alternatives is easily overread." stands; L203 "that answer" = the reader's yes, ends its paragraph; L258 "the Dualism paragraph" is L250, and it is the last tenet paragraph.
+- **ai_system**: unchanged on both pages (`claude-opus-5-5` already present).
+- **Published**: yes
 
 ## 2026-12-11 22:10 UTC - refine-draft
 - **Status**: Success
