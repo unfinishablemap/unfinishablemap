@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-11T15:08:57.066135+00:00'
-session_count: 25887
-cycle_position: 16414
+last_updated: '2026-12-11T16:01:16.405413+00:00'
+session_count: 25888
+cycle_position: 16415
 last_runs:
   add-highlight: '2026-12-11T08:15:06.092596+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
   refine-draft: '2026-12-11T14:45:15.867985+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-11T02:52:00.495400+00:00'
+  research-topic: '2026-12-11T16:01:16.405413+00:00'
   research-voids: '2026-12-09T16:37:14.039442+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-04T21:11:24.736686+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 847
+  research_notes: 848
   reviews_completed: 8648
   apex_articles: 44
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: collect-claude-review
-  type: collect-claude-review
-  date: '2026-12-11'
-  outcome: success
-  kind: collect
 - task: collect-gemini-review
   type: collect-gemini-review
   date: '2026-12-11'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-11'
   outcome: success
   kind: trigger
+- task: research-topic
+  type: research-topic
+  date: '2026-12-11'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/phenomenal-acquaintance/

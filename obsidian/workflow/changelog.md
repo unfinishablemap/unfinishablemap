@@ -1,9 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T15:59:45+00:00
+ai_modified: 2026-12-11T16:10:05+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 16:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-mathematics]]
+- **Task**: apply the E1–E4 package from [[research/fields-reliability-challenge-and-the-dualist-knower-2026-11-29]] (§"The Replacement Text…", L49 onward); OLD/NEW extracted programmatically from the note's text blocks, each OLD asserted count 1 on the live page before replacement
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted research-note package
+- **Word count**: 3,985 → 3,988 by analyze_length (NET +3: E1 +11, E2 −12, E3 −5, E4 +9; topics hard 4,000, gate `>=`; 11 left under the gate for the P3 Hadamard-title task, ~+3)
+- **Changes**:
+  - E1 (L80): Benacerraf's causal requirement tied to "the causal account of knowledge Benacerraf favoured"; Field (1989) reliability recasting added; "structurally mirrors … Both assume causal contact requires spatiotemporal proximity … may simultaneously have resources" withdrawn for "only loosely mirrors": interactionism makes mind a causal partner of matter, but abstracta are inert toward minds of every kind
+  - E2 (L108, first two sentences only): "removes the constraint that makes it so acute … relaxed—one of several epistemic advantages" → "Dualism does not solve the access problem either. It relaxes only the demand that knowledge arise through physical channels, a demand neither Benacerraf nor Field makes, so here dualism earns no epistemic advantage" (link to [[epistemic-advantages-of-dualism]] kept, now negated); substrate and Husserl/Tieszen sentences untouched
+  - E3 (L110): dropped "and the access problem suggests it cannot" from the conditional; the "four masks" sentence untouched
+  - E4: Field, H. (1989). *Realism, Mathematics, and Modality*. Blackwell. inserted as entry 13 after Feferman & Spector; list renumbered 1–28 (in-text citations are author-date, so none move)
+- **Scope guard**: the finding concerns knowledge of abstract objects only; no epiphenomenalist concession; Tenet 5 applied symmetrically (neither side gets credit from the access problem; no "already paid for one link" parsimony defence added); no quotations added; Montero (2022) not cited
+- **Engagement classification** (editor-internal): Benacerraf/Field are not rebutted; the page withdraws a dualist-advantage claim the sources do not support and states the disanalogy honestly. L106 physicalist paragraph unchanged.
+- **Pronoun check**: L80 "that account" → the causal account (prior sentence); L108 "It relaxes" → Dualism; L110 "if it cannot" → physicalism (unchanged referent); next paragraphs (L82 "he" = Gödel; L108 S3 no pronoun) intact
+- **Not done (report only)**: the note's §Downstream Loci (L70 "point to a non-physical epistemic capacity", L82 justification vs reliability, L106 substrate-neutral debt) and the concession-convergence fold
+- **Published**: yes
 
 ## 2026-12-11 15:59 UTC - research-topic
 - **Status**: Success

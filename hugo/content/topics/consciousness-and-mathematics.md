@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-28
-ai_modified: 2026-12-11 14:43:55+00:00
+ai_modified: 2026-12-11 16:09:41+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -44,7 +44,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-27 12:07:06+00:00
-lastmod: 2026-12-11 14:43:55+00:00
+lastmod: 2026-12-11 16:09:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -81,7 +81,7 @@ This matters because mathematics is often taken as the paradigm of what computat
 
 Mathematical Platonism holds that mathematical objects exist independently of human minds. If true, physicalism is already under pressure—a non-physical domain means the physicalist ontology is incomplete. But the deeper challenge is epistemological: how do spatiotemporally located minds access non-spatiotemporal objects?
 
-This is Benacerraf's dilemma (1973). Mathematical truth requires abstract objects, but knowledge requires causal contact—and abstract objects are causally inert. The dilemma structurally mirrors the interaction problem for dualism. Both assume causal contact requires spatiotemporal proximity, an assumption the Map's [interactionist framework](/concepts/interactionist-dualism/) already challenges. A dualist who addresses mind-body interaction may simultaneously have resources for Benacerraf's challenge.
+This is Benacerraf's dilemma (1973). Mathematical truth requires abstract objects, but on the causal account of knowledge Benacerraf favoured, knowledge requires causal contact—and abstract objects are causally inert. Field (1989) dropped that account, demanding instead an explanation of why mathematical belief is reliable. The dilemma only loosely mirrors the interaction problem: [interactionism](/concepts/interactionist-dualism/) makes mind a causal partner of matter, but abstracta are inert toward minds of every kind.
 
 Gödel posited mathematical intuition as a *sui generis* epistemic faculty—consciousness apprehending abstract objects directly, without sensory mediation. Influenced by Husserl's phenomenology, he treated this intuition as irreducible to formal proof or empirical observation. Physicalist-compatible Platonisms (Balaguer's plenitudinous Platonism, the Quine-Putnam indispensability argument) avoid the access problem by deflating what "access" requires, but struggle to explain why mathematical insight *feels* like contact with something independent. The Map holds that this phenomenology is evidential, while acknowledging the physicalist Platonist can coherently deny this.
 
@@ -109,9 +109,9 @@ Russell's insight concerns physics: "Physics is mathematical, not because we kno
 
 For the physicalist, mathematical knowledge must be entirely constituted by brain states and physical processes. But no photon has bounced off the number seven. Common physicalist responses—indispensability arguments, fictionalism, naturalised Platonism, embodied mathematics—each relocate the problem without solving it: they address ontology or explain arithmetic but leave unexplained how physical brains grasp structures with no physical instances.
 
-Dualism does not automatically solve the access problem, but it removes the constraint that makes it so acute. If consciousness is not exhausted by physical processes, the demand that all knowledge arise through causal-physical channels is relaxed—one of several [epistemic advantages the dualist framework provides](/topics/epistemic-advantages-of-dualism/). On the Map's account, the brain contributes the computational substrate and consciousness the understanding—the grasp of *why* things must be so. Husserl's concept of *categorial intuition*—apprehending abstract entities without sensory mediation—provides the philosophical framework, developed systematically by Tieszen (2005).
+Dualism does not solve the access problem either. It relaxes only the demand that knowledge arise through physical channels, a demand neither Benacerraf nor Field makes, so here dualism earns no [epistemic advantage](/topics/epistemic-advantages-of-dualism/). On the Map's account, the brain contributes the computational substrate and consciousness the understanding—the grasp of *why* things must be so. Husserl's concept of *categorial intuition*—apprehending abstract entities without sensory mediation—provides the philosophical framework, developed systematically by Tieszen (2005).
 
-Mathematical knowledge is thus a diagnostic test for physicalism, not one puzzle among many. The objects are maximally non-physical, the knowledge is maximally reliable, and the phenomenology is maximally distinctive. If physicalism can explain mathematical knowledge, it can explain anything; if it cannot—and the access problem suggests it cannot—then consciousness has epistemic capacities that exceed physical information processing. On the Map's reading, the four ontological positions are not separate difficulties but the same difficulty wearing different masks: Gödel's Platonism posits non-physical intuition, intuitionism makes consciousness foundational, formalism leaves understanding unexplained, and structuralism, carried over to physics, leaves the world's intrinsic nature open.
+Mathematical knowledge is thus a diagnostic test for physicalism, not one puzzle among many. The objects are maximally non-physical, the knowledge is maximally reliable, and the phenomenology is maximally distinctive. If physicalism can explain mathematical knowledge, it can explain anything; if it cannot, then consciousness has epistemic capacities that exceed physical information processing. On the Map's reading, the four ontological positions are not separate difficulties but the same difficulty wearing different masks: Gödel's Platonism posits non-physical intuition, intuitionism makes consciousness foundational, formalism leaves understanding unexplained, and structuralism, carried over to physics, leaves the world's intrinsic nature open.
 
 ## Penrose's Gödelian Argument
 
@@ -240,18 +240,19 @@ The view would be supported by [cross-cultural convergence on insight's distinct
 10. Feferman, S. (1962). "Transfinite recursive progressions of axiomatic theories." *Journal of Symbolic Logic*, 27(3), 259-316.
 11. Feferman, S. (1995). "Penrose's Gödelian argument." *Psyche*, 2(7), 21-32.
 12. Feferman, S. & Spector, C. (1962). "Incompleteness along paths in progressions of theories." *Journal of Symbolic Logic*, 27(4), 383-390.
-13. Gödel, K. (1964). "What is Cantor's Continuum Problem?" (revised). In Benacerraf & Putnam (Eds.), *Philosophy of Mathematics: Selected Readings*.
-14. Hadamard, J. (1945). *The Psychology of Invention in the Mathematical Field*. Princeton University Press.
-15. Hardy, G. H. (1940). *Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work*. Cambridge University Press.
-16. Husserl, E. (1900/1901). *Logische Untersuchungen* [Logical Investigations].
-17. Laukkonen, R. E., et al. (2023). "Insight and the selection of ideas." *Neuroscience & Biobehavioral Reviews*, 153, 105363.
-18. Liu, S. (2026). "Notes on Generative AI for Mathematical Research." arXiv:2611.29811v2.
-19. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
-20. Penrose, R. (1994). *Shadows of the Mind: A Search for the Missing Science of Consciousness*. Oxford University Press.
-21. Poincaré, H. (1913). "Mathematical Creation." In *The Foundations of Science*, trans. G. B. Halsted, 383-394. The Science Press. (Original 1908.)
-22. Russell, B. (1927). *An Outline of Philosophy*. George Allen & Unwin (quoted passage, p. 163).
-23. Tegmark, M. (2008). "The Mathematical Universe." *Foundations of Physics*, 38(2), 101-150.
-24. Tieszen, R. (2005). *Phenomenology, Logic, and the Philosophy of Mathematics*. Cambridge University Press.
-25. Turing, A. M. (1939). "Systems of Logic Based on Ordinals." *Proceedings of the London Mathematical Society*, s2-45, 161-228.
-26. Wallas, G. (1926). *The Art of Thought*. Jonathan Cape.
-27. Wigner, E.P. (1960). "The Unreasonable Effectiveness of Mathematics in the Natural Sciences." *Communications on Pure and Applied Mathematics*, 13(1), 1-14.
+13. Field, H. (1989). *Realism, Mathematics, and Modality*. Blackwell.
+14. Gödel, K. (1964). "What is Cantor's Continuum Problem?" (revised). In Benacerraf & Putnam (Eds.), *Philosophy of Mathematics: Selected Readings*.
+15. Hadamard, J. (1945). *The Psychology of Invention in the Mathematical Field*. Princeton University Press.
+16. Hardy, G. H. (1940). *Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work*. Cambridge University Press.
+17. Husserl, E. (1900/1901). *Logische Untersuchungen* [Logical Investigations].
+18. Laukkonen, R. E., et al. (2023). "Insight and the selection of ideas." *Neuroscience & Biobehavioral Reviews*, 153, 105363.
+19. Liu, S. (2026). "Notes on Generative AI for Mathematical Research." arXiv:2611.29811v2.
+20. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
+21. Penrose, R. (1994). *Shadows of the Mind: A Search for the Missing Science of Consciousness*. Oxford University Press.
+22. Poincaré, H. (1913). "Mathematical Creation." In *The Foundations of Science*, trans. G. B. Halsted, 383-394. The Science Press. (Original 1908.)
+23. Russell, B. (1927). *An Outline of Philosophy*. George Allen & Unwin (quoted passage, p. 163).
+24. Tegmark, M. (2008). "The Mathematical Universe." *Foundations of Physics*, 38(2), 101-150.
+25. Tieszen, R. (2005). *Phenomenology, Logic, and the Philosophy of Mathematics*. Cambridge University Press.
+26. Turing, A. M. (1939). "Systems of Logic Based on Ordinals." *Proceedings of the London Mathematical Society*, s2-45, 161-228.
+27. Wallas, G. (1926). *The Art of Thought*. Jonathan Cape.
+28. Wigner, E.P. (1960). "The Unreasonable Effectiveness of Mathematics in the Natural Sciences." *Communications on Pure and Applied Mathematics*, 13(1), 1-14.
