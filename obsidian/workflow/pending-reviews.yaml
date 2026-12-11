@@ -378,9 +378,9 @@
   commissioned_at: '2026-12-11T04:13:37.188246+00:00'
   prompt_summary: 'Audit consciousness-and-mathematics: claims, citations, counterarguments'
   target_filename: outer-review-2026-12-11-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-11T05:43:20.582989+00:00'
   failure_reason: null
   prompt_text: "You are a hostile pre-publication referee for a top-tier philosophy\
     \ journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article\

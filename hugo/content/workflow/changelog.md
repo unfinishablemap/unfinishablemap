@@ -1,14 +1,39 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 05:24:48+00:00
+ai_modified: 2026-12-11 05:55:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 05:24:48+00:00
+lastmod: 2026-12-11 05:55:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 05:55 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (High) with Deep Research (commissioned 04:13Z; collected 05:4xZ by collect-gemini-review; the report card reads 5:18 AM)
+- **File**: [outer-review-2026-12-11-gemini-4-neon](/reviews/outer-review-2026-12-11-gemini-4-neon/)
+- **Subject**: Audit consciousness-and-mathematics (`topics/consciousness-and-mathematics`, reused from the ChatGPT leg's subject)
+- **Extraction**: the report opens in a side panel and keeps the h1 panel selector. Its three charts are cross-origin iframes, marked in place. The body (5,442 words, 43,655 chars) was walked to markdown in page JS and read back in six paragraph-bounded slices. Each slice and the whole body matched the in-page word count and SHA-256; the Reply on disk is 5,442 words with the same hash.
+- **Claims verified**: 34 ledger rows: 13 VERIFIED, 9 PARTIAL, 10 FALSE ALARM, 1 agreed, 1 not a finding. Sources read:
+  - Crossref author fields for 17 works (Clarke-Doane, Topey, Nutting, Warren, Pantsar, Dehaene, Davies, Tennie, Inglis & Aberdein, Sa et al., Brielmann & Dayan, Hamami & Morris, Grimmer 2023, List, Wrigley, Lyre); "Montero 2022" has no record;
+  - OpenAlex abstracts for 9;
+  - Feferman's own publication list;
+  - SEP *Wittgenstein's Philosophy of Mathematics*.
+- **False alarms**: a fabricated Husserl quotation; L192 quoted without "contested"; Lawvere's "Map-specific proposal" hedge dropped; Diósi–Penrose collapse and brain entanglement, which the page does not use; Sa et al. (2024) cited for disagreement when its abstract reports agreement.
+- **High-value findings**: 2 new verified findings:
+  - L102 asserts "Consciousness is the one domain where intrinsic nature is given directly" in the Map's voice, unhedged, against the Map's own `concepts/structuralism-about-phenomenal-character`;
+  - L148 and L164 omit the active-inference rival (Laukkonen et al. 2023), also flagged by the Claude leg (row 37) but not tasked.
+  Plus the Feferman *Psyche* pages (21–32). All other verified findings converge with tasks already minted by the ChatGPT and Claude legs; there are nine three-leg convergences.
+- **Tasks generated**: 0 new. Five addenda were appended to existing Notes lines:
+  - ChatGPT P1 #1: (e) the intrinsic-nature hedge, ≤ +4 (≤ +8 with the rival link, as an offset);
+  - ChatGPT P1 #2: optional Davies et al. 2021, and a "proven limits on computation" check (0);
+  - ChatGPT P2 sources: Feferman pages, the confidence-signal rival with its reference, and an aesthetics guard (≤ +31);
+  - ChatGPT P2 AI: optional AlphaProof citation, the falsifier threshold, and a guard on the zone of latent solutions (0);
+  - P3 research "Field's reliability challenge": six Crossref-checked leads.
+  The page now has +330 booked against 340 of headroom (maximum 3,989 of 3,999). parse_tasks reads 755 tasks before and after.
+- **Combine**: all three 2026-12-11 legs are now collected and processed.
 
 ## 2026-12-11 05:24 UTC - outer-review
 - **Status**: Success
