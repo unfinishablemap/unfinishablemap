@@ -37,6 +37,14 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P3: `topics/consciousness-and-mathematics` coherence pass after the Field fix: L70's lead still says the realist positions "point to a non-physical epistemic capacity" though L108 now says dualism earns no access advantage; L82's evidential claim concerns justification, not reliability; L106 frames the access debt as physicalists' alone
+- **Type**: refine-draft
+- **File**: obsidian/topics/consciousness-and-mathematics.md
+- **Research**: obsidian/research/fields-reliability-challenge-and-the-dualist-knower-2026-11-29.md
+- **Source**: refine-draft 2026-12-11 16:10Z (Field E1–E4, commit 9859a149), the research note's §"Downstream Loci (not edited; for the driver)" (L316); driver grep-verified 16:1xZ
+- **Generated**: 2026-12-11
+- **Notes**: STRICTLY WORD-NEUTRAL OR SHORTER: the page is 3,988/4,000 by analyze_length (gate `>=`) and the queued P3 Hadamard-title task needs about +3, so this task may add AT MOST +8 in total; prefer net ≤ 0. Read the note's §Downstream Loci and §"Does the Dualist Knower Gain Anything?" first. (1) L70: the lead's "on the Map's reading the realist positions point to a non-physical epistemic capacity, though physicalist Platonists can coherently resist this" (task 1's wording, 09:43Z) must not now imply an ACCESS route the L80/L108 fix withdrew: if the Map's reading of a non-physical capacity rests on understanding rather than access, say so within the same words. (2) L82: check that the "phenomenology is evidential" claim is framed as justification and not as an answer to Field's reliability demand. (3) L106: the access debt binds every realist knower (Field covers non-physical minds, pp. 231–233), so it must not read as a debt for physicalists only; Pantsar (2021) is a physicalist response at abstract level only, do not quote it. Do NOT touch L80, L108 or L110 (just fixed). Never concede epiphenomenalism. Tenet 5 binds parsimony on either side (`tenets.md` L145). Pronoun check. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy.
+
 ### P3: Fold the Field reliability-challenge finding into `topics/concession-convergence-philosophy-of-mathematics`: a ~240-word subsection "What the Convergence Does Not Show" (the access problem is a debt every realist shares, so the convergence argument must rest on the understanding gap, not on access)
 - **Type**: refine-draft
 - **File**: obsidian/topics/concession-convergence-philosophy-of-mathematics.md
