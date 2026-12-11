@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 01:01:38+00:00
+ai_modified: 2026-12-11 02:50:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 01:01:38+00:00
+lastmod: 2026-12-11 02:50:23+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 02:50 UTC - research-topic
+- **Status**: Success
+- **Topic**: Conditions for intuitive expertise: when the felt sense of the right call tracks accuracy (Kahneman & Klein 2009)
+- **Output**: [conditions-for-intuitive-expertise-2026-12-11](/research/conditions-for-intuitive-expertise-2026-12-11/)
+- **Verdict**: `recommended_action: fold` (topics 370/370, concepts 370/370). Primary host `topics/phenomenology-of-deliberation-under-uncertainty` L82: full-paragraph OLD/NEW plus a reference, +180 by count_words (161 body, 19 reference), 2,886 → 3,066. Secondary, optional: hub `topics/phenomenology-of-intellectual-life` L142 "Transparency", one sentence plus reference, +59 (3,455 → 3,514). Exact text in the note's §Fold Plan.
+- **Finding**: skilled intuition needs a high-validity environment and practice with rapid, unequivocal feedback; "There is no subjective marker that distinguishes correct intuitions from intuitions that are produced by highly imperfect heuristics" (p. 522). The finding presses deliberation L128/L138: the "improvement with expertise" holds only in learnable environments. It fits the L2105 NEW text and bears on the feeling as an indicator, not on its causal role ([P-A4](/positions/agency-and-will/#p-a4)).
+- **Quotes**: 29 K&K strings [verified-raw] against the publisher PDF (CiteSeerX cache, per-page grep); 2 abstract strings also [abstract] (OpenAlex); Koriat 2012 and Hogarth et al. 2015 [abstract]; Weinberg et al. 2010 p. 340 [verified-raw]. Crossref authors printed: Daniel Kahneman; Gary Klein.
+- **Not obtained**: Klein 2024 *Psychology Today* post (bot wall), McKinsey 2010 interview (timeout), APA PsycNET PDF (403), Charles University Moodle copy (login).
+- **Sources consulted**: 9
 
 ## 2026-12-11 01:01 UTC - optimistic-review
 - **Status**: Success
