@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T14:44:20+00:00
+ai_modified: 2026-12-11T15:59:45+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 15:59 UTC - research-topic
+- **Status**: Success
+- **Topic**: Field's reliability challenge for mathematical knowledge and whether a dualist knower gains anything
+- **Output**: [[research/fields-reliability-challenge-and-the-dualist-knower-2026-11-29]]
+- **Sources consulted**: 21 (Field 1989 and Benacerraf 1973 full text from archive.org, SEP Platonism, IEP Benacerraf Problem, Hart 1991 *Crítica*, NDPR reviews of Tieszen read and grepped; the rest at abstract or Crossref-metadata level)
+- **Verdict**: `recommended_action: refine` (mints nothing). The dualist knower gains nothing against Field: Benacerraf 1973 p. 671 n. 7 is neutral on the nature of mental states, and Field 1989 p. 231 says platonic objects "do not causally interact with mathematicians, or indeed with anything else". The only dualist-specific opening (an abstracta-to-mind causal channel with no physical-closure cost, after Callard 2007) is modal room, not a reliability explanation.
+- **Refine package for `topics/consciousness-and-mathematics`**: exact text for L80, L108 (first two sentences), L110 (access clause) and a Field 1989 reference entry, measured with `count_words`: +11 / −12 / −5 / +9 = net +3 (3,985 → 3,988; 11 under the gate before the Hadamard P3).
+- **Secondary fold**: a 240-word "What the Convergence Does Not Show" subsection drafted for `topics/concession-convergence-philosophy-of-mathematics` (2,715 words), placed after the common-cause paragraph; L98 is left to its open P3.
+- **Quotes**: every quoted span grep-verified against fetched source text (45 raw, 6 abstract-level, marked in the note's ledger); Nutting 2020, Clarke-Doane 2017/2020, Warren 2020, Bengson 2015 marked unread. "Montero (2022)" not cited (no Crossref record).
 
 ## 2026-12-11 14:44 UTC - refine-draft
 - **Status**: Success

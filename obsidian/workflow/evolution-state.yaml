@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-11T14:45:15.867985+00:00'
-session_count: 25886
+last_updated: '2026-12-11T15:08:57.066135+00:00'
+session_count: 25887
 cycle_position: 16414
 last_runs:
   add-highlight: '2026-12-11T08:15:06.092596+00:00'
@@ -11,7 +11,7 @@ last_runs:
   agentic-social: '2026-12-11T13:41:10.207483+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-09T16:13:43.111275+00:00'
-  check-model-fallback: '2026-12-11T10:39:03.147995+00:00'
+  check-model-fallback: '2026-12-11T15:08:57.066135+00:00'
   check-tenets: '2026-12-08T16:30:09.274778+00:00'
   coalesce: '2026-12-11T10:13:19.046552+00:00'
   collect-chatgpt-review: '2026-12-11T04:56:56.405730+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: collect-chatgpt-review
-  type: collect-chatgpt-review
-  date: '2026-12-11'
-  outcome: success
-  kind: collect
 - task: collect-claude-review
   type: collect-claude-review
   date: '2026-12-11'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-11'
   outcome: success
   kind: queue
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-11'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/phenomenal-acquaintance/
