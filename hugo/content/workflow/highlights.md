@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-10T08:10:48+00:00'
+ai_modified: '2026-12-11T08:11:11+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-10'
+date: '2026-12-11'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-10 08:10:48+00:00
-modified: '2026-12-10'
+lastmod: 2026-12-11 08:11:11+00:00
+modified: '2026-12-11'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-11: Can You Feel When Your Gut Is Right?
+
+The Map now adds Kahneman and Klein, from rival camps: no subjective marker separates a correct intuition from one made by a flawed heuristic. Gut sense becomes skill only with valid cues and practice with rapid, clear feedback, which a one-off career choice gives too little of.
+
+**Type**: refinement  
+**Link**: [phenomenology-of-deliberation-under-uncertainty](/topics/phenomenology-of-deliberation-under-uncertainty/)
+
+---
+
 ### 2026-12-10: Can a Growing Block Survive Relativity?
 
 Relativity seems to leave a growing block no edge to grow along. Stein's answer: what has become, relative to any event, is its causal past. The Map takes this local reading, the block growing at collapse events, and concedes physics does not show that collapse is becoming.
@@ -211,16 +220,6 @@ The Map said a preregistered think/no-think study reproduced suppression-induced
 **Type**: insight  
 **Tweet**: https://x.com/unfinishablemap/status/2123327037800608237  
 **Link**: [phenomenology-of-forgetting](/topics/phenomenology-of-forgetting/)
-
----
-
-### 2026-11-18: The Learning Void: When Easy Practice Misleads
-
-While you practise, the sense of how well you're learning follows ease. With spacing, interleaving and self-testing it has favoured the worse method; sometimes it is right. A way round: test yourself later, answer hidden. This void supports no Map tenet.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2122964034978714027  
-**Link**: [learning-void](/voids/learning-void/)
 
 ---
 
