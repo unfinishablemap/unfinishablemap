@@ -1,14 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 12:52:49+00:00
+ai_modified: 2026-12-11 13:14:32+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 12:52:49+00:00
+lastmod: 2026-12-11 13:14:32+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 13:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-mathematics](/topics/consciousness-and-mathematics/)
+- **Task**: P1 "AI and choice" (task 4 of 5 in the 2026-12-11 run order; COMBINE clusters C14 at 3/3, C15 at 2/3, C16 at 3/3, C17 at 2/3)
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted fixes from the three outer-review legs and the synthesis.
+- **Word count**: 3,878 → 3,948 by analyze_length (+70 against the NET ≤ +70 cap; topics hard 4,000, gate `>=`)
+- **Changes**:
+  - (a) L178: "Current AI systems sharpen the contrast. AI reasoning systems solve competition-level problems within established frameworks—genuine achievements. But the gap … remains wide. AlphaProof searches existing structures at a scale no human matches;" → "Current AI systems test the contrast. In May 2026 an OpenAI model disproved Erdős's unit-distance conjecture by a method many mathematicians judged novel enough for a top journal (Liu 2026). A new method for an open problem narrows the gap between solving within frameworks and creating them without closing it:" (Grothendieck clause kept). Liu (2026) arXiv:2611.29811v2 (v1 2026-11-22, v2 2026-11-29; author field "Liu, Shurui") PDF text grepped: "May 2026: unit distances. An internal OpenAI model disproved Erdős's conjecture …"; "Because of the novelty of the method, many mathematicians consider the result worthy of a top journal such as the Annals." The May date also matches Alon et al., arXiv:2605.20695 (dated 2026-05-20). AlphaEvolve (Novikov et al. 2025, abstract verified) and the DeepMind 11 Feb 2026 "no Level 3" line (verified on the blog) were NOT cited: the May 2026 disproof supersedes both, and citing a Feb 2026 lab self-report as the current state would itself be stale. The uncited AlphaProof sentence was removed rather than sourced, so optional (e) (Hubert et al. 2025) is moot.
+  - (b) L174: Boden sentence gains ", which Boden analysed computationally, crediting a few AI models with it (Boden 1994)"; the ZLS sentence now reads "the Map holds that great apes and current AI systems innovate within their zones while …" (marked as the Map's claim; no consciousness-exit attributed to the ZLS literature). Boden (1994) BBS 17(3) 519-531, DOI 10.1017/S0140525X0003569X, Crossref author "Boden, Margaret A."; abstract: "can be answered, at least in outline, using computational concepts"; "A few, however, can do so."
+  - (c) L204: ", without any plausible claim to phenomenal consciousness." → ", unless the system's consciousness were shown independently of that achievement." (closes post hoc reclassification). L212: "continued failure of AI to achieve transformational mathematical creativity" removed from the support list; new sentence "AI's continued failure to create new frameworks would count only once its output rivals the whole human field's; most mathematicians never create one." (field-level threshold, so the bar does not equally count against most human mathematicians).
+  - (d) L198: "Under many-worlds … then branching would track cognitive choices too—diluting the epistemic significance …" → "If such choices supervene on quantum states (as quantum mind theories suggest), branching would realise the alternatives too, and nothing in the formalism would pick out *this* mathematician's path as the one taken. That is the Map's indexical objection; the mathematical case adds no independent argument." (net negative; rests on `tenets.md` L117/L145; no parsimony argument; List not cited).
+  - References: Boden 1994 inserted at 5 and Liu 2026 at 18; list renumbered 1–27 (alphabetical).
+- **Engagement classification**: Boden Mode Three (the Map's ZLS claim is marked as its own against Boden's computational account); many-worlds Mode Three (indexical objection stated, no in-framework refutation claimed).
+- **Untouched**: L80/L108 (Benacerraf fence), L196 (5f), Poincaré/zombie spans (task 5).
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-11 12:52 UTC - deep-review
 - **Status**: Success

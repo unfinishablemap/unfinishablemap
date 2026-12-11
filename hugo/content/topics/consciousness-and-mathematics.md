@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-28
-ai_modified: 2026-12-11 12:16:40+00:00
+ai_modified: 2026-12-11 13:14:14+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -44,7 +44,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-27 12:07:06+00:00
-lastmod: 2026-12-11 12:16:40+00:00
+lastmod: 2026-12-11 13:14:14+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -175,11 +175,11 @@ The [abstract mathematical ceiling](/voids/the-quantitative-comprehension-void/#
 
 The Map's [generation-selection synthesis](/concepts/creative-consciousness/) argues that consciousness both generates possibilities through imagination and selects among them through attention. Mathematical creativity sharpens this framework because the generation component is particularly hard to explain computationally.
 
-When a mathematician invents a new structure—Cantor creating set theory, Grothendieck developing schemes in algebraic geometry—these are not selections from a pre-existing space of options. They are acts of conceptual creation expanding what mathematics can express. This is Margaret Boden's *transformational creativity*: not combining existing ideas but changing the rules themselves. In terms of the [zone of latent solutions](/topics/consciousness-and-cognitive-distinctiveness/), great apes and current AI systems innovate within their zones; mathematical transformational creativity exits them.
+When a mathematician invents a new structure—Cantor creating set theory, Grothendieck developing schemes in algebraic geometry—these are not selections from a pre-existing space of options. They are acts of conceptual creation expanding what mathematics can express. This is Margaret Boden's *transformational creativity*: not combining existing ideas but changing the rules themselves, which Boden analysed computationally, crediting a few AI models with it (Boden 1994). In terms of the [zone of latent solutions](/topics/consciousness-and-cognitive-distinctiveness/), the Map holds that great apes and current AI systems innovate within their zones while mathematical transformational creativity exits them.
 
 ## The Chinese Room and AI
 
-Searle's Chinese Room has a mathematical extension: a proof-verification system checks each step without grasping why the proof works. Current AI systems sharpen the contrast. AI reasoning systems solve competition-level problems within established frameworks—genuine achievements. But the gap between solving within a framework and creating new frameworks remains wide. AlphaProof searches existing structures at a scale no human matches; Grothendieck changed what algebraic geometry could even express.
+Searle's Chinese Room has a mathematical extension: a proof-verification system checks each step without grasping why the proof works. Current AI systems test the contrast. In May 2026 an OpenAI model disproved Erdős's unit-distance conjecture by a method many mathematicians judged novel enough for a top journal (Liu 2026). A new method for an open problem narrows the gap between solving within frameworks and creating them without closing it: Grothendieck changed what algebraic geometry could even express.
 
 ## The Unreasonable Effectiveness Puzzle
 
@@ -199,13 +199,13 @@ The [zombie](/concepts/philosophical-zombies/) case marks where the disagreement
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** connects speculatively: the moment of mathematical insight—when a solution crystallises from possibility into certainty—may correspond to a selection event at quantum indeterminacies. However, the timescales of mathematical cognition far exceed typical quantum coherence times, making the mechanism unclear.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** connects through mathematical choice. Mathematicians choose which problems to pursue, which proof strategies to explore, which frameworks to develop. The phenomenology of mathematical choice, where selecting one approach means forgoing others, presupposes that the unchosen paths remain unchosen. Under many-worlds, branching follows quantum events rather than all possible decisions, but if consciousness-level choices supervene on quantum states (as quantum mind theories suggest), then branching would track cognitive choices too—diluting the epistemic significance of any individual mathematician's specific path of understanding.
+**[No Many Worlds](/tenets/#no-many-worlds)** connects through mathematical choice. Mathematicians choose which problems to pursue, which proof strategies to explore, which frameworks to develop, and the phenomenology of choice presupposes that the unchosen paths remain unchosen. If such choices supervene on quantum states (as quantum mind theories suggest), branching would realise the alternatives too, and nothing in the formalism would pick out *this* mathematician's path as the one taken. That is the Map's indexical objection; the mathematical case adds no independent argument.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)** applies directly. Formalism appeared to offer the simplest account—no abstract objects, no mysterious faculties, just symbols and rules. This apparent simplicity concealed fundamental inadequacy. The physicalist strategy of reducing mathematical knowledge to neural computation appears simpler—but only by leaving the access problem unsolved and the phenomenology unexplained.
 
 ## What Would Challenge This View?
 
-**AI demonstrating genuine mathematical creativity.** Not solving problems within existing frameworks—AI already does this impressively—but inventing new mathematical structures that reshape a field, as Cantor or Grothendieck did, without any plausible claim to phenomenal consciousness.
+**AI demonstrating genuine mathematical creativity.** Not solving problems within existing frameworks—AI already does this impressively—but inventing new mathematical structures that reshape a field, as Cantor or Grothendieck did, unless the system's consciousness were shown independently of that achievement.
 
 **A computational account of aesthetic mathematical judgment.** If the aesthetic criterion reduced to a trainable pattern-recognition function tracking mathematical depth without requiring phenomenal experience.
 
@@ -213,7 +213,7 @@ The [zombie](/concepts/philosophical-zombies/) case marks where the disagreement
 
 **Dissolution of the felt difference.** If careful investigation revealed that the difference between verifying a proof and understanding it is a cognitive illusion carrying no additional information.
 
-The view would be supported by continued failure of AI to achieve transformational mathematical creativity, [cross-cultural convergence on insight's distinctive phenomenal character](/topics/phenomenology-of-mathematical-understanding/), and successful arguments showing why understanding *must* be phenomenal.
+The view would be supported by [cross-cultural convergence on insight's distinctive phenomenal character](/topics/phenomenology-of-mathematical-understanding/) and successful arguments showing why understanding *must* be phenomenal. AI's continued failure to create new frameworks would count only once its output rivals the whole human field's; most mathematicians never create one.
 
 ## Further Reading
 
@@ -232,24 +232,26 @@ The view would be supported by continued failure of AI to achieve transformation
 2. Benacerraf, P. (1967). "God, the Devil, and Gödel." *The Monist*, 51(1), 9-32.
 3. Benacerraf, P. (1973). "Mathematical Truth." *Journal of Philosophy*, 70(19), 661-679.
 4. Boden, M. (1991). *The Creative Mind: Myths and Mechanisms*. Basic Books.
-5. Brouwer, L.E.J. (1949). "Consciousness, Philosophy and Mathematics." *Proceedings of the 10th International Congress of Philosophy*.
-6. Brouwer, L.E.J. (1981). *Brouwer's Cambridge Lectures on Intuitionism*, ed. D. van Dalen. Cambridge University Press.
-7. Chalmers, D. (1995). "Minds, Machines, and Mathematics." *Psyche*, 2, 11-20.
-8. Danek, A. H. & Wiley, J. (2017). "What About False Insights? Deconstructing the Aha! Experience Along Its Multiple Dimensions for Correct and Incorrect Solutions Separately." *Frontiers in Psychology*, 7, 2077.
-9. Feferman, S. (1962). "Transfinite recursive progressions of axiomatic theories." *Journal of Symbolic Logic*, 27(3), 259-316.
-10. Feferman, S. (1995). "Penrose's Gödelian argument." *Psyche*, 2(7), 21-32.
-11. Feferman, S. & Spector, C. (1962). "Incompleteness along paths in progressions of theories." *Journal of Symbolic Logic*, 27(4), 383-390.
-12. Gödel, K. (1964). "What is Cantor's Continuum Problem?" (revised). In Benacerraf & Putnam (Eds.), *Philosophy of Mathematics: Selected Readings*.
-13. Hadamard, J. (1945). *The Psychology of Invention in the Mathematical Field*. Princeton University Press.
-14. Hardy, G. H. (1940). *Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work*. Cambridge University Press.
-15. Husserl, E. (1900/1901). *Logische Untersuchungen* [Logical Investigations].
-16. Laukkonen, R. E., et al. (2023). "Insight and the selection of ideas." *Neuroscience & Biobehavioral Reviews*, 153, 105363.
-17. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
-18. Penrose, R. (1994). *Shadows of the Mind: A Search for the Missing Science of Consciousness*. Oxford University Press.
-19. Poincaré, H. (1913). "Mathematical Creation." In *The Foundations of Science*, trans. G. B. Halsted, 383-394. The Science Press. (Original 1908.)
-20. Russell, B. (1927). *An Outline of Philosophy*. George Allen & Unwin (quoted passage, p. 163).
-21. Tegmark, M. (2008). "The Mathematical Universe." *Foundations of Physics*, 38(2), 101-150.
-22. Tieszen, R. (2005). *Phenomenology, Logic, and the Philosophy of Mathematics*. Cambridge University Press.
-23. Turing, A. M. (1939). "Systems of Logic Based on Ordinals." *Proceedings of the London Mathematical Society*, s2-45, 161-228.
-24. Wallas, G. (1926). *The Art of Thought*. Jonathan Cape.
-25. Wigner, E.P. (1960). "The Unreasonable Effectiveness of Mathematics in the Natural Sciences." *Communications on Pure and Applied Mathematics*, 13(1), 1-14.
+5. Boden, M. A. (1994). "Précis of *The Creative Mind*." *Behavioral and Brain Sciences*, 17(3), 519-531.
+6. Brouwer, L.E.J. (1949). "Consciousness, Philosophy and Mathematics." *Proceedings of the 10th International Congress of Philosophy*.
+7. Brouwer, L.E.J. (1981). *Brouwer's Cambridge Lectures on Intuitionism*, ed. D. van Dalen. Cambridge University Press.
+8. Chalmers, D. (1995). "Minds, Machines, and Mathematics." *Psyche*, 2, 11-20.
+9. Danek, A. H. & Wiley, J. (2017). "What About False Insights? Deconstructing the Aha! Experience Along Its Multiple Dimensions for Correct and Incorrect Solutions Separately." *Frontiers in Psychology*, 7, 2077.
+10. Feferman, S. (1962). "Transfinite recursive progressions of axiomatic theories." *Journal of Symbolic Logic*, 27(3), 259-316.
+11. Feferman, S. (1995). "Penrose's Gödelian argument." *Psyche*, 2(7), 21-32.
+12. Feferman, S. & Spector, C. (1962). "Incompleteness along paths in progressions of theories." *Journal of Symbolic Logic*, 27(4), 383-390.
+13. Gödel, K. (1964). "What is Cantor's Continuum Problem?" (revised). In Benacerraf & Putnam (Eds.), *Philosophy of Mathematics: Selected Readings*.
+14. Hadamard, J. (1945). *The Psychology of Invention in the Mathematical Field*. Princeton University Press.
+15. Hardy, G. H. (1940). *Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work*. Cambridge University Press.
+16. Husserl, E. (1900/1901). *Logische Untersuchungen* [Logical Investigations].
+17. Laukkonen, R. E., et al. (2023). "Insight and the selection of ideas." *Neuroscience & Biobehavioral Reviews*, 153, 105363.
+18. Liu, S. (2026). "Notes on Generative AI for Mathematical Research." arXiv:2611.29811v2.
+19. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
+20. Penrose, R. (1994). *Shadows of the Mind: A Search for the Missing Science of Consciousness*. Oxford University Press.
+21. Poincaré, H. (1913). "Mathematical Creation." In *The Foundations of Science*, trans. G. B. Halsted, 383-394. The Science Press. (Original 1908.)
+22. Russell, B. (1927). *An Outline of Philosophy*. George Allen & Unwin (quoted passage, p. 163).
+23. Tegmark, M. (2008). "The Mathematical Universe." *Foundations of Physics*, 38(2), 101-150.
+24. Tieszen, R. (2005). *Phenomenology, Logic, and the Philosophy of Mathematics*. Cambridge University Press.
+25. Turing, A. M. (1939). "Systems of Logic Based on Ordinals." *Proceedings of the London Mathematical Society*, s2-45, 161-228.
+26. Wallas, G. (1926). *The Art of Thought*. Jonathan Cape.
+27. Wigner, E.P. (1960). "The Unreasonable Effectiveness of Mathematics in the Natural Sciences." *Communications on Pure and Applied Mathematics*, 13(1), 1-14.
