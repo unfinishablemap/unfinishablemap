@@ -4,7 +4,7 @@ description: "Each mathematical ontology sets a different burden for explaining 
 created: 2026-01-21
 modified: 2026-12-11
 human_modified:
-ai_modified: 2026-12-11T11:43:52+00:00
+ai_modified: 2026-12-11T12:16:40+00:00
 draft: false
 concepts:
   - "[[cognitive-phenomenology]]"
@@ -83,7 +83,7 @@ Gödel posited mathematical intuition as a *sui generis* epistemic faculty—con
 
 ### Intuitionism: Consciousness as the Foundation
 
-L.E.J. Brouwer's intuitionism takes the most radical position: mathematics *is* mental construction. There are "no non-experienced truths." The natural numbers arise from the "falling apart of a life moment"—temporal succession. The continuum arises from free choice sequences—acts of conscious decision.
+L.E.J. Brouwer's intuitionism takes the most radical position: mathematics *is* mental construction. There are "no non-experienced truths." The natural numbers arise from the "falling apart of a life moment"—temporal succession (Brouwer 1981, 4–5). The continuum arises from free choice sequences—acts of conscious decision.
 
 This makes intuitionism the philosophy of mathematics most aligned with the Map's commitment to [[interactionist-dualism|irreducible consciousness]]. If mathematical truth depends on mental construction, consciousness is not [[concepts/epiphenomenalism|epiphenomenal]]—it does foundational epistemic work. A tension exists: intuitionism's anti-realism sits uncomfortably with the sense that mathematical truths are discovered rather than created. The structural point matters regardless: a coherent and mathematically productive philosophy can place consciousness at the foundation.
 
@@ -129,7 +129,7 @@ Three features are the Map's candidates for resisting computational explanation:
 
 **Aesthetic filtration.** Poincaré observed that "among the great numbers of combinations blindly formed by the subliminal self, almost all are without interest... only certain ones are harmonious." Something with aesthetic sensitivity selects the mathematically fruitful candidates. Turing's 1939 model of mathematical reasoning as intuition plus ingenuity set a kindred faculty aside by design, "leaving out of account that most important faculty which distinguishes topics of interest from others".
 
-**Phenomenal certainty.** The insight arrives with felt conviction before verification. This certainty isn't always correct, and the historical record is filtered by survivorship, but the felt quality appears to track mathematical truth better than chance.
+**Phenomenal certainty.** The insight arrives with felt conviction before verification. The historical record is filtered by survivorship. In one non-mathematical study, felt certainty ran higher for correct solutions than for false insights, which carried it too (Danek and Wiley 2017).
 
 ## The Phenomenology of Mathematical Insight
 
@@ -145,11 +145,11 @@ Consider what happens when you understand a proof. Verification—checking each 
 
 The deflationary response treats understanding as compressed verification: chunked representations enabling rapid pattern-matching, with the "aha" feeling as the subjective signature of compression completing. Three considerations push against this. First, compression explains *speed* but not *content*: a student who memorises a proof's compressed pattern handles syntactically similar cases but fails at structurally novel extensions, while one who *understands* handles both. Second, understanding arrives discontinuously—after failed attempts, during unrelated activities, in dreams—fitting poorly with incremental chunking. Third, if understanding is compressed verification, the aesthetic criterion becomes mysterious: why should compression reliably track mathematical depth rather than merely proof brevity?
 
-The deflationary account remains a live alternative. The claim is that felt necessity is *better explained* as carrying genuine semantic content than as epiphenomenal to compression.
+The deflationary account remains a live alternative. The claim is that felt necessity is *better explained* as carrying genuine semantic content than as epiphenomenal to compression or as a computed confidence signal (Laukkonen et al. 2023).
 
 ### The Aesthetic Criterion
 
-Mathematicians consistently report that correct results *feel* elegant before full verification. This [[aesthetics-and-consciousness|aesthetic sense]] operates through phenomenal consciousness and is epistemically functional, tracking mathematical depth with striking (though imperfect) reliability. The four-colour theorem's computer-assisted proof is mathematically deep but widely regarded as inelegant—the imperfect tracking sharpens rather than weakens the puzzle. Why should felt beauty correlate with mathematical truth *at all*?
+Mathematicians consistently report that correct results *feel* elegant before full verification. This [[aesthetics-and-consciousness|aesthetic sense]] operates through phenomenal consciousness and is epistemically functional, tracking mathematical depth with imperfect, as yet unmeasured, reliability. The four-colour theorem's computer-assisted proof is mathematically deep but widely regarded as inelegant—the imperfect tracking sharpens rather than weakens the puzzle. Why should felt beauty correlate with mathematical truth *at all*?
 
 ### The Sense of Discovery
 
@@ -157,11 +157,11 @@ Mathematicians overwhelmingly describe their work as finding rather than inventi
 
 ### Ramanujan and the Phenomenology of Reception
 
-Srinivasa Ramanujan produced thousands of results of extraordinary depth that he described as received in dreams and visions. Many involved infinite series and continued fractions whose derivations were far from obvious, and something in his cognitive process tracked mathematical truth with notable (though imperfect) reliability. This is a report of the *pattern to be explained*, not evidence for any particular mechanism: the reception phenomenology on its own cannot decide between a consciousness-doing-epistemic-work reading and a wholly computational subliminal-search reading, and his documented errors (an unsound prime-counting argument) rule out treating his intuition as a truth-oracle. What converts the uncheckable first-person report into a public fact is external validation: Hardy's verification of the formulas. The [[phenomenology-of-mathematical-understanding#the-ramanujan-exhibit-a-worked-case-in-register-discipline|worked exhibit on Ramanujan in register-separation]] develops the confabulation objection, the Hardy hinge, and exactly what the case can and cannot establish.
+Srinivasa Ramanujan produced thousands of results of extraordinary depth that he described as received in dreams and visions. Many involved infinite series and continued fractions whose derivations were far from obvious, and something in his cognitive process tracked mathematical truth with notable (though imperfect) reliability. This is a report of the *pattern to be explained*, not evidence for any particular mechanism: the reception phenomenology on its own cannot decide between a consciousness-doing-epistemic-work reading and a wholly computational subliminal-search reading, and his documented errors (an unsound prime-counting argument) rule out treating his intuition as a truth-oracle. External validation turns the uncheckable first-person report into a public fact: Hardy's verdict on the 1913 letters (some results profoundly original, some classical, one false; Hardy 1940) and later proofs. The [[phenomenology-of-mathematical-understanding#the-ramanujan-exhibit-a-worked-case-in-register-discipline|worked exhibit on Ramanujan in register-separation]] develops the confabulation objection, the Hardy hinge, and exactly what the case can and cannot establish.
 
 ### External Validation
 
-Mathematical insight occupies a privileged epistemic position: when a mathematician reports that a proof "clicked," the proof can be checked. In ordinary teaching experience, reports of insight tend to predict ability to extend proofs to novel cases, detect errors, and explain a proof's essence. The constitutive account—felt necessity carries structural information about *why* something must be true—is the Map's preferred explanation of this success-coupling, with the compression account its live rival.
+Mathematical insight occupies a privileged epistemic position: when a mathematician reports that a proof "clicked," the proof can be checked. In ordinary teaching experience, reports of insight tend to predict ability to extend proofs to novel cases, detect errors, and explain a proof's essence. The constitutive account—felt necessity carries structural information about *why* something must be true—is the Map's preferred explanation of this success-coupling, with compression and confidence-signal accounts its live rivals.
 
 ### When Understanding Fails
 
@@ -229,19 +229,23 @@ The view would be supported by continued failure of AI to achieve transformation
 3. Benacerraf, P. (1973). "Mathematical Truth." *Journal of Philosophy*, 70(19), 661-679.
 4. Boden, M. (1991). *The Creative Mind: Myths and Mechanisms*. Basic Books.
 5. Brouwer, L.E.J. (1949). "Consciousness, Philosophy and Mathematics." *Proceedings of the 10th International Congress of Philosophy*.
-6. Chalmers, D. (1995). "Minds, Machines, and Mathematics." *Psyche*, 2, 11-20.
-7. Feferman, S. (1962). "Transfinite recursive progressions of axiomatic theories." *Journal of Symbolic Logic*, 27(3), 259-316.
-8. Feferman, S. (1995). "Penrose's Gödelian argument." *Psyche*, 2(7).
-9. Feferman, S. & Spector, C. (1962). "Incompleteness along paths in progressions of theories." *Journal of Symbolic Logic*, 27(4), 383-390.
-7. Gödel, K. (1964). "What is Cantor's Continuum Problem?" (revised). In Benacerraf & Putnam (Eds.), *Philosophy of Mathematics: Selected Readings*.
-8. Hadamard, J. (1945). *The Psychology of Invention in the Mathematical Field*. Princeton University Press.
-9. Husserl, E. (1900/1901). *Logische Untersuchungen* [Logical Investigations].
-10. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
-11. Penrose, R. (1994). *Shadows of the Mind: A Search for the Missing Science of Consciousness*. Oxford University Press.
-12. Poincaré, H. (1908). *Science and Method*. Paris: Flammarion.
-13. Russell, B. (1927). *An Outline of Philosophy*. George Allen & Unwin (quoted passage, p. 163).
-14. Tegmark, M. (2008). "The Mathematical Universe." *Foundations of Physics*, 38(2), 101-150.
-15. Tieszen, R. (2005). *Phenomenology, Logic, and the Philosophy of Mathematics*. Cambridge University Press.
-16. Turing, A. M. (1939). "Systems of Logic Based on Ordinals." *Proceedings of the London Mathematical Society*, s2-45, 161-228.
-16. Wallas, G. (1926). *The Art of Thought*. Jonathan Cape.
-17. Wigner, E.P. (1960). "The Unreasonable Effectiveness of Mathematics in the Natural Sciences." *Communications on Pure and Applied Mathematics*, 13(1), 1-14.
+6. Brouwer, L.E.J. (1981). *Brouwer's Cambridge Lectures on Intuitionism*, ed. D. van Dalen. Cambridge University Press.
+7. Chalmers, D. (1995). "Minds, Machines, and Mathematics." *Psyche*, 2, 11-20.
+8. Danek, A. H. & Wiley, J. (2017). "What About False Insights? Deconstructing the Aha! Experience Along Its Multiple Dimensions for Correct and Incorrect Solutions Separately." *Frontiers in Psychology*, 7, 2077.
+9. Feferman, S. (1962). "Transfinite recursive progressions of axiomatic theories." *Journal of Symbolic Logic*, 27(3), 259-316.
+10. Feferman, S. (1995). "Penrose's Gödelian argument." *Psyche*, 2(7), 21-32.
+11. Feferman, S. & Spector, C. (1962). "Incompleteness along paths in progressions of theories." *Journal of Symbolic Logic*, 27(4), 383-390.
+12. Gödel, K. (1964). "What is Cantor's Continuum Problem?" (revised). In Benacerraf & Putnam (Eds.), *Philosophy of Mathematics: Selected Readings*.
+13. Hadamard, J. (1945). *The Psychology of Invention in the Mathematical Field*. Princeton University Press.
+14. Hardy, G. H. (1940). *Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work*. Cambridge University Press.
+15. Husserl, E. (1900/1901). *Logische Untersuchungen* [Logical Investigations].
+16. Laukkonen, R. E., et al. (2023). "Insight and the selection of ideas." *Neuroscience & Biobehavioral Reviews*, 153, 105363.
+17. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
+18. Penrose, R. (1994). *Shadows of the Mind: A Search for the Missing Science of Consciousness*. Oxford University Press.
+19. Poincaré, H. (1913). "Mathematical Creation." In *The Foundations of Science*, trans. G. B. Halsted, 383-394. The Science Press. (Original 1908.)
+20. Russell, B. (1927). *An Outline of Philosophy*. George Allen & Unwin (quoted passage, p. 163).
+21. Tegmark, M. (2008). "The Mathematical Universe." *Foundations of Physics*, 38(2), 101-150.
+22. Tieszen, R. (2005). *Phenomenology, Logic, and the Philosophy of Mathematics*. Cambridge University Press.
+23. Turing, A. M. (1939). "Systems of Logic Based on Ordinals." *Proceedings of the London Mathematical Society*, s2-45, 161-228.
+24. Wallas, G. (1926). *The Art of Thought*. Jonathan Cape.
+25. Wigner, E.P. (1960). "The Unreasonable Effectiveness of Mathematics in the Natural Sciences." *Communications on Pure and Applied Mathematics*, 13(1), 1-14.

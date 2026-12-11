@@ -1,14 +1,36 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 10:13:00+00:00
+ai_modified: 2026-12-11 12:17:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 10:13:00+00:00
+lastmod: 2026-12-11 12:17:11+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 12:17 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-mathematics](/topics/consciousness-and-mathematics/)
+- **Task**: P1 "sources and calibration" (task 3 of 5 in the 2026-12-11 run order; COMBINE clusters C9 at 3/3, C10–C13 at 2/3, partial P-b; singletons ChatGPT row 25 and Gemini row 3)
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted source fixes from the three outer-review legs and the synthesis.
+- **Word count**: 3,748 → 3,878 by analyze_length (+130 against the NET ≤ +131 cap; (a)–(e) +99 of +100, (g)+(h) +31 of +31; topics hard 4,000, gate `>=`)
+- **Changes**:
+  - (a) Ref "Poincaré, H. (1908). *Science and Method*. Paris: Flammarion." → "Poincaré, H. (1913). \"Mathematical Creation.\" In *The Foundations of Science*, trans. G. B. Halsted, 383-394. The Science Press. (Original 1908.)" (+12). Gutenberg #39713: title page "THE SCIENCE PRESS / NEW YORK AND GARRISON, N. Y. / 1913"; contents "CHAPTER III.--Mathematical Creation 383", Chapter IV at 395. The L124 and L130 quotations grep verbatim in that chapter. Place and fuller original title trimmed for budget; the page's other book entries carry no place.
+  - (b) L86 "…the \"falling apart of a life moment\"—temporal succession." gains "(Brouwer 1981, 4–5)"; new ref "Brouwer, L.E.J. (1981). *Brouwer's Cambridge Lectures on Intuitionism*, ed. D. van Dalen. Cambridge University Press." (+19). SEP *Intuitionism in the Philosophy of Mathematics* quotes "the falling apart of a life moment into two distinct things" as "(Brouwer 1981, 4–5)". The 1949 primary text was not reached (one search; no full text online), so 1949 stays the source of "no non-experienced truths" (SEP *Brouwer*: Brouwer 1975, p. 488). The 1949 entry is untouched apart from its place in the list; its pages belong to task 5 (5i).
+  - (c) L160 "What converts the uncheckable first-person report into a public fact is external validation: Hardy's verification of the formulas." → "External validation turns the uncheckable first-person report into a public fact: Hardy's verdict on the 1913 letters (some results profoundly original, some classical, one false; Hardy 1940) and later proofs." (+12); Hardy (1940) entry copied from PoMU ref 8 (+19). The verdict follows PoMU L116 and quotes nothing.
+  - (d) L132 "This certainty isn't always correct, and the historical record is filtered by survivorship, but the felt quality appears to track mathematical truth better than chance." → "The historical record is filtered by survivorship. In one non-mathematical study, felt certainty ran higher for correct solutions than for false insights, which carried it too (Danek and Wiley 2017)." (+5); Danek & Wiley ref copied from `voids/noetic-feelings-void` ref 14 without its DOI, matching this page's style (+31). The abstract (OpenAlex) reports 37 magic tricks; correct solutions had "higher ratings of Pleasure, Suddenness, and Certainty", and the correct and incorrect Aha! experiences "share these three common dimensions". The text is consistent with the void's L137 ("no definitive signal of truth"). **Salvi et al. (2016) was dropped for budget**: verified at Crossref (Salvi, Bricolo, Kounios, Bowden, Beeman; *Thinking & Reasoning* 22(4) 443-460), but carrying it cost +43 and would have put (a)–(e) at +142. Danek & Wiley alone supports both halves of the calibrated claim.
+  - (e) L152 "tracking mathematical depth with striking (though imperfect) reliability" → "tracking mathematical depth with imperfect, as yet unmeasured, reliability" (+1). Task 5's span "operates through phenomenal consciousness and is epistemically functional" is untouched, and the new wording reads on from "is felt and epistemically functional" as well. Sa et al. (2024) is not cited. The optional Poincaré false-illumination quotation was grep-verified in Gutenberg #39713 ("would have gratified our natural feeling for mathematical elegance") but left out for budget.
+  - (f) References renumbered 1–25. The old list had 7, 8, 9 and 16 twice each (21 entries); four entries were added.
+  - (g) Ref "\"Penrose's Gödelian argument.\" *Psyche*, 2(7)." → "…*Psyche*, 2(7), 21-32." (+1). Feferman's list (math.stanford.edu/~feferman/papers.html, fetched) reads "PSYCHE 2 (1996) 21-32". The year stays 1995, matching L120's in-text citation and Chalmers's entry from the same volume.
+  - (h) L148 "than as epiphenomenal to compression." → "than as epiphenomenal to compression or as a computed confidence signal (Laukkonen et al. 2023)." (+10). The second "as" is kept so that the confidence-signal account is not read as epiphenomenal. L164 "with the compression account its live rival." → "with compression and confidence-signal accounts its live rivals." (+1). New ref "Laukkonen, R. E., et al. (2023). \"Insight and the selection of ideas.\" *Neuroscience & Biobehavioral Reviews*, 153, 105363." (+19).
+- **Crossref author fields**: Danek, Amory H.; Wiley, Jennifer (10.3389/fpsyg.2016.02077, Frontiers in Psychology 7, issued 2017-01-20). Laukkonen, Ruben E.; Webb, Margaret; Salvi, Carola; Tangen, Jason M.; Slagter, Heleen A.; Schooler, Jonathan W. (10.1016/j.neubiorev.2023.105363, vol 153, 105363). The two books have no work DOI; they are confirmed through Crossref reviews: Grayson, JSL 10.2307/2273340 ("Edited by D. van Dalen. Cambridge University Press… 1981, xii + 109 pp.") and Lehmer, *Science* 10.1126/science.93.2426.620 ("By G. H. Hardy. 236 pp. Cambridge: at the University Press, 1940").
+- **Guards**: CHECK (2) holds. Felt certainty is never called epiphenomenal, and both rivals are named while the Map's preference stays explicit. The confidence-signal clause cannot be read as calling the feeling epiphenomenal. Tenet 5 is untouched.
+- **Engagement classification**: Laukkonen et al.'s active-inference account is Mode Three. It is named as a live rival and the Map's preference is stated, with no in-framework refutation claimed.
+- **Fenced and untouched**: L70, L80, L108, L114, L120, L126, L128, L130, L168 and L194; the L152 span belonging to task 5; the Hadamard title (P3); the Brouwer 1949 entry text (5i).
+- **ai_system**: unchanged (claude-opus-5-5 already present).
+- **Published**: yes
 
 ## 2026-12-11 11:44 UTC - refine-draft
 - **Status**: Success
