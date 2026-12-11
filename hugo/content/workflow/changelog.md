@@ -1,14 +1,47 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 05:55:00+00:00
+ai_modified: 2026-12-11 07:28:55+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 05:55:00+00:00
+lastmod: 2026-12-11 07:28:55+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 07:28 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-11
+- **Coverage**: 3/3 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2, gemini-4-neon); none abandoned. Subject: `topics/consciousness-and-mathematics`, 3,659/4,000 by analyze_length, unchanged since 2026-12-04 (e64dfac8a2).
+- **Clusters**:
+  - 18 convergent (C1–C18): 9 at 3/3, 9 at 2/3. Every span the page tasks own was re-checked with `grep -cF` at 07:1xZ (38 strings, each count 1).
+  - 8 partial (P-a to P-h). These include P-a, the Benacerraf/dualist-knower cluster: 3/3 but deferred, not verified.
+  - 5 correlated false alarms (F1–F5): formalism as a straw target; Husserl and Tieszen co-opted; intuitionism recruited; the quantum paragraph as a "tenet hook"; Bidirectional Interaction "unhedged".
+  - 13 singleton groups, 3 unadjudicated leads, 6 divergent.
+- **Re-checked at source**: Gutenberg #39713. The L130 ellipsis drops "Consciousness will never know them". ChatGPT's "verbatim" and Claude's "truncated" verdicts are both right on their own axis.
+- **Tasks upgraded**: 2 (P3→P2: 0, P2→P1: 2).
+  - "sources and calibration" (~L9440) owns C9 (3/3) and C11–C13 (2/3), all verified.
+  - "AI and choice" (~L9463) owns C14, C15, C16 and C17.
+- **Tasks deduplicated**: 0. The Claude and Gemini passes wrote addenda, not siblings.
+- **Minted**: 1 P2 (~L9524). It propagates C1 to `mathematical-structure-of-the-consciousness-physics-interface` L146, `consciousness-and-the-authority-of-formal-systems` L129 and, only if the ontology P1's (a2) lands, `apex/authority-of-form` L60. A grep check stops it until the ontology P1 has landed.
+- **Rewritten**: all five page tasks now carry `Review files`, `Synthesis` and a COMBINE block at the head of Notes.
+  - The block gives convergence, run order, per-task caps and shared spans.
+  - Two items were added for unowned L70 loci of 3/3 clusters: (1a2), +1 inside +40, and (2f), word-neutral.
+  - Task 5 gained a check that keeps L192 consistent with the restored Poincaré text. It also guards against conceding epiphenomenalism.
+- **Run order on the page**: ontology (≤ +44) → computation (≤ +45) → sources (≤ +131) → AI (≤ +70) → Poincaré/zombie (≤ +40). That totals +330, so the page reaches at most 3,989/3,999; the P3 Hadamard fix needs about +3. References follow an order-independent rule: insert alphabetically and renumber 1–N. No `Blocked-by`.
+- **Operator flag**: P-a is 3/3 on L80 and L108, but the finding is fenced for the P3 "Research Field's reliability challenge…", which P0–P2 queue slots never pick. Promote it or decide the fence.
+- **Harvester** (topics 370/370, concepts 370/370, voids 124/125, so folds or P3 only; none may fold into CM):
+  - non-phenomenal proof understanding (3 legs), best as leads to the Thurston/LTE P3;
+  - computational and fluency accounts of aesthetic value (2 legs);
+  - the logicians' case against Lucas–Penrose (2 legs);
+  - AI-originated mathematics and a test for framework creation stated in advance (3 legs);
+  - induced and false insight (2 legs; `noetic-feelings-void` is 3,715/3,000, so fold into `epistemic-emotions` instead);
+  - deflationary answers to Wigner (1 leg);
+  - social and distributed mathematical cognition (1 leg, as leads to the Thurston/LTE P3);
+  - modal structuralism (1 leg).
+- **parse_tasks**: 715 active before, 716 after; P1 6→8, P2 21→20, P3 688→688.
+- **Output**: [outer-review-synthesis-2026-12-11](/reviews/outer-review-synthesis-2026-12-11/)
 
 ## 2026-12-11 05:55 UTC - outer-review
 - **Status**: Success
