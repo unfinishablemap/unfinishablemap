@@ -314,3 +314,32 @@
   subject_articles:
   - concepts/cotard-delusion.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-10-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b1b5bd1-d084-83eb-8a3f-ebe4970dfa3d
+  commissioned_at: '2026-12-11T02:12:00.376130+00:00'
+  prompt_summary: 'Audit consciousness-and-mathematics: claims, citations, counterarguments'
+  target_filename: outer-review-2026-12-11-chatgpt-5-6-sol-pro.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: "Please conduct an independent critical audit of the article \"Consciousness\
+    \ and Mathematics\" on The Unfinishable Map: https://unfinishablemap.org/topics/consciousness-and-mathematics/\
+    \ (last substantively modified 2026-12-04). The site (https://unfinishablemap.org)\
+    \ argues from five tenets, including interactionist dualism, listed at https://unfinishablemap.org/tenets/.\
+    \ Search indexes lag, so read the live page directly and check the changelog at\
+    \ https://unfinishablemap.org/workflow/changelog/ for recent edits. Assess: (1)\
+    \ whether its central claims hold, especially that every major mathematical ontology\
+    \ (Platonism, intuitionism, formalism, structuralism) implies a position on consciousness\
+    \ and that mathematical insight's phenomenal character resists computational explanation;\
+    \ (2) citation and quotation accuracy against primary sources, including its treatment\
+    \ of Penrose's G\xF6delian argument, Poincar\xE9, Hadamard and Ramanujan; (3)\
+    \ the strongest counterarguments it omits or underplays; (4) any place where tenet-protective\
+    \ bracketing shields its conclusions from criticism; (5) stale references and\
+    \ how well it integrates with neighbouring articles. End your report with a list\
+    \ of concrete potential improvements to specific articles and to the site's methodology."
+  subject_type: recent
+  subject_title: Audit consciousness-and-mathematics
+  subject_articles:
+  - topics/consciousness-and-mathematics.md
+  subject_source: fallback:recent-aged
