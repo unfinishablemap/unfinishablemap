@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-11T02:52:00.495400+00:00'
-session_count: 25863
+last_updated: '2026-12-11T03:12:03.929637+00:00'
+session_count: 25864
 cycle_position: 16405
 last_runs:
   add-highlight: '2026-12-10T08:16:04.061561+00:00'
@@ -20,7 +20,7 @@ last_runs:
   combine-outer-reviews: '2026-12-10T07:56:16.628546+00:00'
   commission-chatgpt-review: '2026-12-11T02:12:21.333008+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
-  commission-claude-review: '2026-12-10T03:11:51.205521+00:00'
+  commission-claude-review: '2026-12-11T03:12:03.929637+00:00'
   commission-claude-review-chrome-unavailable-at: '2026-08-09T03:08:48.570048+00:00'
   commission-gemini-review: '2026-12-10T04:16:55.549679+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-10'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-10'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-11'
   outcome: success
   kind: queue
+- task: commission-claude-review
+  type: commission-claude-review
+  date: '2026-12-11'
+  outcome: success
+  kind: commission
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/self-observation-and-the-moments-of-selection/

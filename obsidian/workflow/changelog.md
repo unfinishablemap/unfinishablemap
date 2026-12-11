@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T02:50:23+00:00
+ai_modified: 2026-12-11T03:40:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 03:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/phenomenology-of-deliberation-under-uncertainty]] (primary), [[topics/phenomenology-of-intellectual-life]] (secondary)
+- **Original score**: n/a (targeted fold; `scripts/curate.py` absent)
+- **Source**: [[research/conditions-for-intuitive-expertise-2026-12-11]] §Fold Plan A and B; OLD and NEW extracted programmatically from the note's code blocks. Deliberation OLD L82 `str.count` was 1 and was the whole line; the hub's L142 tail was count 1.
+- **Changes**: (A) Deliberation L82 "**Confidence without grounds.**" paragraph replaced with the note's NEW text: Kahneman & Klein's two conditions (valid cues; practice with feedback "both rapid and unequivocal"), the no-subjective-marker finding (pp. 522, 524), validity compatible with uncertainty (p. 524), the estimation argument scoped to learnable environments, and the feeling as an *indicator* with its causal role left open (see [[noetic-feelings-void]]). Added the reference "Kahneman, D. & Klein, G. (2009) … *American Psychologist*, 64(6), 515–526." before Kahneman & Tversky 1979. (B) Hub L142 "Transparency": appended the fold-plan sentence (felt access does not certify itself; p. 522 paraphrase on internal consistency) plus the same reference before Kounios & Beeman 2014. No pipe on "lucky guesses".
+- **Deviations from the fold plan (pronoun check)**: deliberation "cue recognition on their account" → "on Kahneman and Klein's account" (+2), because the nearest plural antecedent was "judges" in the preceding sentence; hub "rather than its quality" → "rather than the information's quality" (+1), because the nearer noun was "a judgment" and K&K p. 522 reads "the quality of that information".
+- **Lengths** (analyze_length, body-only): deliberation 2,886 → 3,068 (+182) of 4,000; hub 3,455 → 3,515 (+60) of 4,000.
+- **Guards**: conditional finding kept (no "never"); indicator, not efficacy (no concession to epiphenomenalism, P-A4); K&K is never the subject of the consciousness-integration clause; Tenet 5 not invoked; Klein 2024 not quoted. Untouched: deliberation L128/L138 (open P3), hub L184/L190/L216 and the Tallis lines. Forward anchor heading "### Three Arguments from Deliberative Phenomenology" is present at L122.
+- **Engagement classification**: no named-opponent reply. K&K serve as the evidential source, and the deflationary reading is left standing as before.
+- **Orphan check** (surname, year), both directions: Kahneman & Klein 2009 appears in the body and the references of each file.
+- **Published**: yes
 
 ## 2026-12-11 02:50 UTC - research-topic
 - **Status**: Success

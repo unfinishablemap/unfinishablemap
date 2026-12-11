@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-10-31 05:28:14+00:00
+ai_modified: 2026-12-11 03:40:25+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-31 05:28:14+00:00
-lastmod: 2026-10-31 05:28:14+00:00
+lastmod: 2026-12-11 03:40:25+00:00
 modified: *id001
 related_articles:
 - '[[authentic-vs-inauthentic-choice]]'
@@ -82,7 +82,7 @@ This reaching-beyond involves:
 
 **Pattern recognition without pattern.** The mind searches for analogies, partial matches, structural similarities to past experience. But under genuine uncertainty, the analogies are imperfect and the mind knows they are imperfect. The phenomenology is of *approximate* recognition—"this is somewhat like that, but..."
 
-**Confidence without grounds.** Sometimes estimation produces a feeling of confidence that outruns the evidence. Experienced practitioners report this frequently: a gut sense that something is the right call, accompanied by an inability to articulate why. This need not be mere bias (though it may be). It may be consciousness integrating information in ways that exceed explicit reasoning—what the [phenomenology of epistemic cognition](/topics/phenomenology-of-intellectual-life/) describes as the felt weight of considerations that resist propositional articulation. The deflationary reading—that the feeling is a post-hoc gloss on sub-personal processing—is not ruled out by the phenomenology alone.
+**Confidence without grounds.** Sometimes estimation produces a feeling of confidence that outruns the evidence. Experienced practitioners report this frequently: a gut sense that something is the right call, accompanied by an inability to articulate why. Neither the feeling nor its inarticulacy shows whether it reflects skill or bias. Kahneman and Klein, from rival research camps, agree that intuition becomes skilled only where the environment offers valid cues and the judge has had practice, with feedback "both rapid and unequivocal", to learn them. Skilled judges, too, "are often unaware of the cues that guide them", and "[t]here is no subjective marker that distinguishes correct intuitions from intuitions that are produced by highly imperfect heuristics" (Kahneman & Klein 2009, pp. 522, 524). Uncertainty alone does not disqualify the sense, as some environments are "both highly valid and substantially uncertain" (p. 524); by that criterion, a one-off career choice returns too little feedback to learn from. The improvement with expertise that the [estimation argument below](#three-arguments-from-deliberative-phenomenology) relies on belongs to learnable environments as much as to judges. Where the conditions hold, the sense can be skill: cue recognition on Kahneman and Klein's account, and on the Map's reading consciousness integrating information in ways that exceed explicit reasoning—what the [phenomenology of epistemic cognition](/topics/phenomenology-of-intellectual-life/) describes as the felt weight of considerations that resist propositional articulation. The finding concerns the feeling as an indicator of accuracy, leaving its causal role open (see [noetic-feelings-void](/voids/noetic-feelings-void/)). The deflationary reading—that the feeling is a post-hoc gloss on sub-personal processing—is not ruled out by the phenomenology alone.
 
 **The effort of holding open.** Estimation requires maintaining multiple possibilities in mind simultaneously without collapsing prematurely to one. This is [cognitively effortful](/concepts/mental-effort/) in a specific way: the mind wants to resolve, to settle on an answer. Resisting premature resolution—staying with uncertainty long enough to estimate well—requires sustained [attentional effort](/concepts/attention-as-interface/) that feels like deliberate work.
 
@@ -168,6 +168,7 @@ The Unfinishable Map's framework illuminates deliberation under uncertainty at s
 1. Dreyfus, H. L. (1997). Intuitive, Deliberative, and Calculative Models of Expert Performance. In C. Zsambok & G. Klein (Eds.), *Naturalistic Decision Making* (pp. 17–29). Lawrence Erlbaum.
 1. Gigerenzer, G. (2007). *Gut Feelings: The Intelligence of the Unconscious*. Viking.
 1. Heidegger, M. (1927/1962). *Being and Time*. Harper & Row.
+1. Kahneman, D. & Klein, G. (2009). Conditions for Intuitive Expertise: A Failure to Disagree. *American Psychologist*, 64(6), 515–526.
 1. Kahneman, D. & Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. *Econometrica*, 47(2), 263-291.
 1. Kierkegaard, S. (1843). *Fear and Trembling*. (Frygt og Bæven)
 1. Knight, F. H. (1921). *Risk, Uncertainty, and Profit*. Houghton Mifflin.

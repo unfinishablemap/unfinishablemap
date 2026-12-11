@@ -4,7 +4,7 @@ description: "Intellectual life has irreducible phenomenal character: the work o
 created: 2026-01-22
 modified: 2026-10-08
 human_modified: null
-ai_modified: 2026-11-14T17:05:03+00:00
+ai_modified: 2026-12-11T03:40:25+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -139,7 +139,7 @@ Doubt itself is not the absence of belief but a positive phenomenal state: activ
 
 Epistemic achievement has a temporal arc from not-knowing to a qualitatively different state.
 
-**Closure.** Open questions carry phenomenal tension; knowledge resolves it. **Grounding.** Mere belief floats; knowledge feels anchored, as though the proposition has connected to something stable. **Transparency.** With genuine knowledge comes felt access to *why* the proposition holds — reasons experientially present, distinguishing knowledge from lucky guesses or unreflective habits.
+**Closure.** Open questions carry phenomenal tension; knowledge resolves it. **Grounding.** Mere belief floats; knowledge feels anchored, as though the proposition has connected to something stable. **Transparency.** With genuine knowledge comes felt access to *why* the proposition holds — reasons experientially present, distinguishing knowledge from lucky guesses or unreflective habits. The felt access does not certify itself: subjective confidence often follows the internal consistency of the information behind a judgment rather than the information's quality, so redundant but flimsy evidence yields judgments held with too much confidence (Kahneman & Klein 2009).
 
 The "aha" differs phenomenologically from the "slog" of effortful traversal where understanding accretes. Both involve intellectual effort; the aha's is the preparation creating conditions for discontinuous understanding.
 
@@ -262,6 +262,7 @@ None of these findings currently obtains in the strong form required.
 1. Husserl, E. (1900/2001). *Logical Investigations*. Routledge.
 1. James, W. (1890). *The Principles of Psychology*. Henry Holt.
 1. James, W. (1902). *The Varieties of Religious Experience*. Longmans, Green, and Co.
+1. Kahneman, D. & Klein, G. (2009). Conditions for Intuitive Expertise: A Failure to Disagree. *American Psychologist*, 64(6), 515–526.
 1. Kounios, J. & Beeman, M. (2014). The cognitive neuroscience of insight. *Annual Review of Psychology*, 65, 71–93.
 1. Nagel, T. (1986). *The View from Nowhere*. Oxford University Press.
 1. Petitmengin, C. (2006). Describing One's Subjective Experience in the Second Person. *Phenomenology and the Cognitive Sciences*, 5(3-4), 229-269.
