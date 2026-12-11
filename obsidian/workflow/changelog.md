@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T23:12:48+00:00
+ai_modified: 2026-12-11T23:55:33+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 23:55 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[topics/hylomorphic-dualism-and-the-interaction-problem]] (2,382 words by analyze_length; topics hard 4,000, gate `>=`; headroom 1,617). Selection: 0 drafts. Measured on review CONTENT, 150 of 936 live articles appear as a path token in no `pessimistic-*` file, and 94 are not even wikilinked. After excluding the 21 content pages committed since 2026-12-11T00:00:00+00:00, the four oldest by last commit each have an open todo task. `concepts/envariance` (09-04) was passed over as a judgement call, because the sibling P3 at todo L5173 is adjudicating envariance claims; it is next in line. This page (last commit 2026-09-06) has zero open-todo mentions of its slug or of the authors it cites.
+- **Output**: [[reviews/pessimistic-2026-12-11-hylomorphic-dualism-and-the-interaction-problem]]
+- **Key findings**: (1) L37 credits Feser "in his words" with "a single, complete substance". Fetched raw, that phrase is from a reader COMMENT (Don Paco, 2011-08-10), who was objecting to the label "dualism". The 07-06 deep review installed the quote as a fix, and 07-18, 07-25 and 09-06 ratified it. The post's actual argument is Klima's dissolution, which carries an exception for the intellect. (2) L69 says hylomorphists have "none" on quantum foundations. Crossref shows Koons 2019 *Synthese* 198 "Thermal substances: a Neo-Aristotelian ontology of the quantum world" (Koons is the page's own ref. 4), Simpson 2023 CUP, and De Haan 2018 on mechanist neuroscience. (3) L81 names "the subsistent form" as the agent-causal subject, but *ST* Ia q.75 a.2 ad 2 (the page's own ref. 1, verified raw) says "it is more correct to say that man understands through the soul". The 10-30 repair of `where-the-substance-commitment-enters` also says an organism meets the persisting-bearer requirement. (4) L61, L75, L29 and L83 misstate `tenets.md` L89/L71, the apex's 10-10/10-11 regrade, and `interaction-problem-across-traditions` L124/L149. Tenet 5, Tenet 4, closure/exclusion and label leakage are clean; the altered-state gate is not met.
+- **Priority List**: 4 items, verbatim OLD (each count 1) and NEW, total +333 (giving 2,715).
+- **Todo**: added ONE P2 refine-draft on this page (items 1–4, guards copied into Notes), inserted above `## Completed Tasks`; parse_tasks active count 719 → 720. No expand or research tasks.
+- **ai_system**: claude-opus-5-5
 
 ## 2026-12-11 23:12 UTC - refine-draft
 - **Status**: Success

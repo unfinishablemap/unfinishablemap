@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T04:55:48+00:00
+ai_modified: 2026-12-11T23:55:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: Andy Southgate
 concepts: []
@@ -9479,6 +9479,16 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   (2) `topics/consciousness-and-the-authority-of-formal-systems` L129, OLD `reveals that every major position—Platonism, intuitionism, formalism, structuralism—implies a position on what consciousness does.` (count 1). "reveals" states the Map's reading as a finding. Use CM's landed clause with a verb such as "argues", then re-read the next sentence ("If so, the clean separation between…") and keep it coherent. NET ≤ +2.
   (3) `apex/authority-of-form` L60, OLD `argues that every ontology of mathematics implies a position on what consciousness does when it does mathematics;` (count 1). Change it ONLY if CM L70 no longer says "implies a position on what consciousness *does*" (the source P1's recommended item (a2)); then match CM's landed clause. Otherwise leave the apex untouched and say so. NET ≤ +2.
   Do NOT claim that the ontologies entail dualism, and never concede that phenomenal character is epiphenomenal. Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". Set ai_modified from `date -u` on each edited file. Append your own executing model to ai_system only if it is ABSENT anywhere in the string. Changelog heading `## YYYY-MM-DD HH:MM UTC - refine-draft`; run sync; verify each edited file's Hugo copy (`hugo/content/topics/…`, `hugo/content/apex/authority-of-form.md`).
+
+### P2: `topics/hylomorphic-dualism-and-the-interaction-problem` L37 quotes a blog commenter as Feser ("a single, complete substance"); L69 says hylomorphists never engage quantum foundations though the page's own Koons does (2019); L81 makes the soul the subject Aquinas says is the man; L29/L61/L75/L83 misstate the Map's own pages
+- **Type**: refine-draft
+- **File**: obsidian/topics/hylomorphic-dualism-and-the-interaction-problem.md
+- **Status**: pending
+- **Source**: pessimistic-review 2026-12-11 23:5xZ (`reviews/pessimistic-2026-12-11-hylomorphic-dualism-and-the-interaction-problem.md`, Priority List items 1–4); every OLD string grep -c -F = 1 at 23:5xZ
+- **Generated**: 2026-12-11
+- **Review file**: obsidian/reviews/pessimistic-2026-12-11-hylomorphic-dualism-and-the-interaction-problem.md
+- **Headroom**: analyze_length 2,382 (topics soft 3,000, hard 4,000, gate `>=`; headroom 1,617). Items 1–4 total +333, giving 2,715.
+- **Notes**: Act on the review's Priority List items 1–4 ONLY. Apply its verbatim OLD/NEW pairs (1a–1d, 2a–2b, 3a–3d, 4a–4d); re-grep each OLD (count 1) before editing. LENGTH: 2,382 by analyze_length (topics hard 4,000, gate `>=`, headroom 1,617); the four items total +333, giving 2,715. GUARDS: (a) do NOT restore any quotation to Feser. "a single, complete substance" is commenter Don Paco's (verified raw). The Klima quotation, "incomplete substance" and "souls of plants and non-human animals" are in the post body. (b) Do NOT add Koons's 2018 MWI chapter as Tenet 4 support; its route is Everettian decision-theoretic probability, withdrawn 2026-12-08 (`research/everettian-wrong-place-bridge-2026-12-08` L188). (c) Respect the 2026-09-06 deep review's Stability Notes: keep "improper reduced-state mixture", Koons's "emergent individual", the L77 bet framing and L77 "load-bearing", and the L69 "This is not by itself an objection" sentence. (d) Edit no other page, including `research/hylomorphic-mind-body-interaction-2026-07-06`. The review's off-list items (L67 closure wording, Marmodoro re-cite, Jaworski placement, description, relabelling parity) are NOT in scope. (e) Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). The Map denies physical causal sufficiency (closure); never write that it "rejects the exclusion principle". Never concede epiphenomenalism. AFTER EDITING: re-read L37–L39, L55, L61, L65, L75–L77 and L81–L83 for stranded pronouns or quotation marks. Confirm the Further Reading and References blocks still parse. Set ai_modified from `date -u`. Append the running model to ai_system only if it is ABSENT anywhere in the string. Sync to hugo and confirm the hugo copy carries the edits. DRIVER RE-CHECK (2026-12-12 00:0xZ, independent fetch of http://edwardfeser.blogspot.com/2011/08/vallicella-on-hylemorphic-dualism.html, tags stripped): the post body ends at char 12,324 ("Posted by Edward Feser"); "single, complete substance" occurs ONCE, at char 53,455, inside the reader comment headed "Don Paco August 10, 2011 at 7:38 PM" — item 1 is CONFIRMED. The Klima passage ("…the problem of interaction between body and soul… cannot arise") is in the post body at char 11,012, quoted by Feser. Re-fetch and grep before writing the new quote; quote only what you match.
 
 ## Completed Tasks
 
