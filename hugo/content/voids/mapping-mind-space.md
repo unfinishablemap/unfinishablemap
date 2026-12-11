@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-17
-ai_modified: 2026-10-14 11:14:37+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1
+ai_modified: 2026-12-11 21:12:04+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
 - /voids/mind-space-void/
@@ -11,7 +11,7 @@ concepts:
 - '[[mysterianism]]'
 - '[[phenomenology]]'
 created: 2026-02-25
-date: &id001 2026-04-28
+date: &id001 2026-12-11
 description: Human+AI exploration of why consciousness cannot survey the geometry
   of mind-space from within — neither locating itself among possible minds nor introspecting
   the dimensions along which experience varies.
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 10:24:36+00:00
-lastmod: 2026-10-14 11:14:37+00:00
+lastmod: 2026-12-11 21:12:04+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -115,7 +115,7 @@ The void connects to all five of the Map's [tenets](/tenets/).
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)** gains a natural geometry. If the brain acts as a [filtering interface](/concepts/filter-theory/) onto higher-dimensional consciousness, interaction occurs at the dimensional boundary — consciousness influencing physical outcomes from dimensions the brain cannot fully represent, while physical processes constrain which dimensions are accessible.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** makes both facets genuine. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) does preserve a branch-local position-fact—each branch's observer truly says "I am here, with *this* dimensional signature." The Map's stronger reading takes mind-space location to be one-branch-only, withholding the cross-branch personal-identity relation MWI's Born-rule recovery requires. Under that reading, your position is a singular fact, and the void is genuine rather than a pseudo-problem.
+**[No Many Worlds](/tenets/#no-many-worlds)** makes both facets genuine. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) does preserve a branch-local position-fact—each branch's observer truly says "I am here, with *this* dimensional signature." The Map's stronger reading, that mind-space location is one-branch-only, rests on its [indexical objection](/arguments/many-worlds-argument/), not on Everettian probability. Under that reading, your position is a singular fact, and the void is genuine rather than a pseudo-problem.
 
 ## What Would Challenge This View
 

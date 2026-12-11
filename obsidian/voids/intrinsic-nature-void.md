@@ -2,9 +2,9 @@
 title: "The Intrinsic Nature Void"
 description: "Physics describes what matter does but not what it is. Consciousness cannot specify what it is made of. These are the same void viewed from two directions—and Russellian monism shows why."
 created: 2026-01-27
-modified: 2026-09-29
+modified: 2026-12-11
 human_modified: null
-ai_modified: 2026-11-05T01:39:24+00:00
+ai_modified: 2026-12-11T21:12:04+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -120,7 +120,7 @@ The parallel may not be coincidental. Anything truly fundamental might resist po
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** constrains the void without filling it: whatever the intrinsic nature is, it must support causal power. **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** adds that it must be able to influence quantum outcomes. Both are negative-silhouette constraints, narrowing the answer space without identifying an answer.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** connects through indexical identity. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] does not deny indexical facts—it relativises them to branches, so each branch's observer can truly say "I am here, with *this* intrinsic nature." The Map's stronger reading takes intrinsic nature to be one-branch-only: what makes *this* consciousness this one is not locally-articulated within a globally-branching structure but genuinely singular, withholding the cross-branch personal-identity relation MWI's Born-rule recovery requires.
+**[[tenets#^no-many-worlds|No Many Worlds]]** connects through indexical identity. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] does not deny indexical facts—it relativises them to branches, so each branch's observer can truly say "I am here, with *this* intrinsic nature." The Map's stronger reading, resting on its [[many-worlds-argument|indexical objection]] rather than Everettian probability, takes intrinsic nature to be one-branch-only: what makes *this* consciousness this one is not locally-articulated within a globally-branching structure but genuinely singular.
 
 ## What Would Challenge This View?
 

@@ -2,9 +2,9 @@
 title: "Mine-ness and the Ownership Void"
 description: "Mine-ness is the phenomenal mark by which experience presents as belonging to a subject—separable in pathology, yet its mechanism of appropriation stays opaque."
 created: 2026-02-24
-modified: 2026-11-26
+modified: 2026-12-11
 human_modified:
-ai_modified: 2026-11-26T07:25:47+00:00
+ai_modified: 2026-12-11T21:12:04+00:00
 last_deep_review: 2026-08-22T21:12:19+00:00
 draft: false
 topics:
@@ -141,7 +141,7 @@ The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet connec
 
 ### No Many Worlds
 
-The [[tenets#^no-many-worlds|No Many Worlds]] tenet relates because mine-ness is inherently *indexical*: it picks out a determinate subject from the inside. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality on Many-Worlds accounts]] (Saunders, Wallace) can recover a local sense of mine-ness within each branch, since each branch's observer can truly say *these* experiences are mine. The Map's stronger position is that mine-ness is one-branch-only rather than locally articulated within a globally branching structure—a reading that withholds the cross-branch personal-identity relation MWI's Born-rule recovery requires. The felt singularity of mine-ness—*this* experience mine *here*, with no shadow versions running in parallel—is equally expected on Many-Worlds, whose branch observers never experience one another, so it is compatible with the tenet but no evidence against MWI. The tenet rests on that identity argument.
+The [[tenets#^no-many-worlds|No Many Worlds]] tenet relates because mine-ness is inherently *indexical*: it picks out a determinate subject from the inside. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality on Many-Worlds accounts]] (Saunders, Wallace) can recover a local sense of mine-ness within each branch, since each branch's observer can truly say *these* experiences are mine. The Map's stronger position, that mine-ness is one-branch-only rather than locally articulated within a globally branching structure, rests on its [[many-worlds-argument|indexical objection]], not on Everettian probability. The felt singularity of mine-ness—*this* experience mine *here*, with no shadow versions running in parallel—is equally expected on Many-Worlds, whose branch observers never experience one another, so it is compatible with the tenet but no evidence against MWI. The tenet rests on that objection.
 
 ### Occam's Razor Has Limits
 

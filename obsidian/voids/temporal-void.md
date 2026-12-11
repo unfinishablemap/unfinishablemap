@@ -2,9 +2,9 @@
 title: "The Temporal Void"
 description: "Why consciousness is confined to a moving present, cannot simultaneously live and measure its own time, and can re-experience the past but only imagine the future."
 created: 2026-01-21
-modified: 2026-11-16
+modified: 2026-12-11
 human_modified: null
-ai_modified: 2026-11-16T23:27:39+00:00
+ai_modified: 2026-12-11T21:12:04+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -149,7 +149,7 @@ The temporal void's core findings are framework-neutral: a physicalist can accep
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: If consciousness influences quantum outcomes, it does so from within a temporal present. The mechanism would be introspectively inaccessible precisely because introspection requires time. Consciousness can act toward futures but can only know pasts. We remember what has caused us; we act toward what we will cause. This connects to [[topics/free-will]]: we deliberate about futures precisely because our causal influence runs futureward, while we have only epistemic access to the past.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: On the Map's reading, the felt quality of temporal passage reflects alternatives being foreclosed, not merely branched into parallel existence. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality]] can already secure the pastness-feel branch-locally—each branch's observer truly has *this* past. The Map's stronger reading is that temporal passage is genuinely one-branch-only rather than locally-articulated within a globally-branching structure: memory presupposes a single actual past, and the cross-branch personal-identity relation MWI's Born-rule recovery requires is unavailable to thread an experiencer through alternative branch-pasts.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: On the Map's reading, the felt quality of temporal passage reflects alternatives being foreclosed, not merely branched into parallel existence. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality]] can already secure the pastness-feel branch-locally—each branch's observer truly has *this* past. The Map's stronger reading is that temporal passage is genuinely one-branch-only rather than locally-articulated within a globally-branching structure: memory presupposes a single actual past. That reading rests on the [[many-worlds-argument|indexical objection]], not on Everettian probability.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Time seems simple — before/after, past/present/future — yet lived duration and measured time come apart. That illustrates the tenet and is not evidence for it. The memory–anticipation asymmetry is no counterexample to simple physical description, since this article derives it from time's causal structure.
 

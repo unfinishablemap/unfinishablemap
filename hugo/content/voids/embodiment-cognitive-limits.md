@@ -1,14 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-28
-ai_modified: 2026-11-18 21:39:05+00:00
+ai_modified: 2026-12-11 21:12:04+00:00
 ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-5
 author: null
 concepts:
 - '[[phenomenology]]'
 - '[[qualia]]'
 created: 2026-01-28
-date: &id001 2026-11-18
+date: &id001 2026-12-11
 description: Human+AI exploration of how having a body shapes and constrains what
   we can think. Does meaning require embodiment? Can disembodied minds exist?
 draft: false
@@ -20,7 +20,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-18 21:39:05+00:00
-lastmod: 2026-11-18 21:39:05+00:00
+lastmod: 2026-12-11 21:12:04+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -140,7 +140,7 @@ None of the Map's [tenets](/tenets/) is supported by this void ([P-V3](/position
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)** is illustrated, no more. Symbol manipulation over amodal representations was the simpler model of cognition, and grounded-cognition researchers argue it leaves too much out; that dispute is unsettled. A physicalist can grant the illustration, so it is no evidence for the tenet.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** has a thematic link only, through indexicality. Embodiment is indexical—*this* body, *here*, *now*. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) already secures branch-local embodied perspective, since each branch's observer truly says "I am embodied *here*." The Map's stronger reading takes embodied indexicality to be one-branch-only rather than locally-articulated across a branching structure—withholding the cross-branch personal-identity relation MWI's Born-rule recovery requires. That reading is the tenet's own, and embodiment lends it no support.
+**[No Many Worlds](/tenets/#no-many-worlds)** has a thematic link only, through indexicality. Embodiment is indexical—*this* body, *here*, *now*. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) already secures branch-local embodied perspective, since each branch's observer truly says "I am embodied *here*." The Map's stronger reading, that embodied indexicality is one-branch-only rather than locally-articulated across a branching structure, rests on the [indexical objection](/arguments/many-worlds-argument/), not on Everettian probability. That reading is the tenet's own, and embodiment lends it no support.
 
 ## Implications
 

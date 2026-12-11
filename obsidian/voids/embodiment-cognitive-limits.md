@@ -2,9 +2,9 @@
 title: "Embodiment and Cognitive Limits"
 description: "Human+AI exploration of how having a body shapes and constrains what we can think. Does meaning require embodiment? Can disembodied minds exist?"
 created: 2026-01-28
-modified: 2026-11-18
+modified: 2026-12-11
 human_modified: null
-ai_modified: 2026-11-18T21:39:05+00:00
+ai_modified: 2026-12-11T21:12:04+00:00
 last_deep_review: 2026-11-18T21:39:05+00:00
 draft: false
 topics:
@@ -137,7 +137,7 @@ None of the Map's [[tenets]] is supported by this void ([[positions/voids-as-evi
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]** is illustrated, no more. Symbol manipulation over amodal representations was the simpler model of cognition, and grounded-cognition researchers argue it leaves too much out; that dispute is unsettled. A physicalist can grant the illustration, so it is no evidence for the tenet.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** has a thematic link only, through indexicality. Embodiment is indexical—*this* body, *here*, *now*. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] already secures branch-local embodied perspective, since each branch's observer truly says "I am embodied *here*." The Map's stronger reading takes embodied indexicality to be one-branch-only rather than locally-articulated across a branching structure—withholding the cross-branch personal-identity relation MWI's Born-rule recovery requires. That reading is the tenet's own, and embodiment lends it no support.
+**[[tenets#^no-many-worlds|No Many Worlds]]** has a thematic link only, through indexicality. Embodiment is indexical—*this* body, *here*, *now*. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] already secures branch-local embodied perspective, since each branch's observer truly says "I am embodied *here*." The Map's stronger reading, that embodied indexicality is one-branch-only rather than locally-articulated across a branching structure, rests on the [[many-worlds-argument|indexical objection]], not on Everettian probability. That reading is the tenet's own, and embodiment lends it no support.
 
 ## Implications
 

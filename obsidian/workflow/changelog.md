@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T20:11:03+00:00
+ai_modified: 2026-12-11T21:12:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 21:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/binding-void]] (plus [[concepts/mine-ness]], [[voids/embodiment-cognitive-limits]], [[voids/intrinsic-nature-void]], [[voids/mapping-mind-space]], [[voids/recursion-void]], [[voids/ineffable-encounter-void]], [[voids/temporal-void]])
+- **Task**: [[reviews/tenet-check-2026-12-11]] follow-on to the 20:11 UTC four-voids fix. Each page grounded its Tenet 4 one-branch reading on the cross-branch personal-identity relation "MWI's Born-rule recovery requires", a premise [[research/everettian-wrong-place-bridge-2026-12-08]] L188 withdraws ("The Map therefore cannot claim the bridge requires identity"). Each sentence now rests the reading on the indexical objection (`tenets.md` L145), not on Everettian probability, using the 12-08/12-11 model wording.
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted tenet-check package
+- **Word counts** (analyze_length; hard: concepts 3,500, voids 3,000; gate `>=`): mine-ness 3,458 → 3,454 (−4); binding-void 2,946 → 2,946 (0); embodiment-cognitive-limits 2,784 → 2,784 (0); intrinsic-nature-void 2,158 → 2,158 (0); mapping-mind-space 2,995 → 2,994 (−1); recursion-void 2,220 → 2,219 (−1); ineffable-encounter-void 2,983 → 2,981 (−2); temporal-void 2,528 → 2,521 (−7). Net −16; every edit net ≤ 0.
+- **Changes** (the branch-relative-indexicality concession before each sentence is kept; each sentence links `[[many-worlds-argument|indexical objection]]` at no word cost):
+  - (1) mine-ness L144: "…structure—a reading that withholds the cross-branch personal-identity relation MWI's Born-rule recovery requires" → "The Map's stronger position, that mine-ness is one-branch-only …, rests on its indexical objection, not on Everettian probability." The closer "The tenet rests on that identity argument" pointed at the withdrawn premise and now reads "The tenet rests on that objection."
+  - (2) binding-void L137, (3) embodiment-cognitive-limits L140, (5) mapping-mind-space L114, (6) recursion-void L128: the trailing "withholding …" participle is gone. Each sentence now reads "The Map's stronger commitment/reading, that X is one-branch-only …, rests on its/the indexical objection, not on Everettian probability." recursion-void: "The Map reads the recursion's threading more strongly: the self at issue …" → "…stronger reading, that the self threading the recursion is one-branch-only …"
+  - (4) intrinsic-nature-void L123: "…but genuinely singular, withholding …" → "The Map's stronger reading, resting on its indexical objection rather than Everettian probability, takes intrinsic nature to be one-branch-only: … but genuinely singular." (net 0; the two-sentence form was +1)
+  - (7) ineffable-encounter-void L168: "…structure—and the cross-branch … requires is unavailable. The Map's rejection of many-worlds rests on the indexical objection, held as a commitment." → "…structure. That reading, like the Map's rejection of many-worlds, rests not on Everettian probability but on the indexical objection, held as a commitment."
+  - (8) temporal-void L152: kept "memory presupposes a single actual past"; dropped "and the cross-branch … is unavailable to thread an experiencer through alternative branch-pasts"; added "That reading rests on the indexical objection, not on Everettian probability."
+- **Checks**: checked pronouns and the sentence after each edit. Every "That reading" or "Under that reading" points to the Map's stronger reading in the sentence before it. In mine-ness, "that objection" points to the indexical objection, the only objection in the paragraph. In binding-void, intrinsic-nature-void, recursion-void, ineffable-encounter-void and temporal-void the next block is a new paragraph or heading. No "This is not X. It is Y."; no "load-bearing"; no epiphenomenalist concession. `ai_system` gained `claude-opus-5-5` on binding-void and mapping-mind-space only; the other six already listed it.
+- **Corpus grep** ("Born-rule recovery requires", content sections): 0 hits. The variant wording ("cross-branch personal-identity", "cross-branch identity") survives only in the four P3-owned files (`concepts/many-worlds` L3/L78/L82/L88/L108, `topics/probability-problem-in-many-worlds` L124, `topics/qm-interpretations-beyond-many-worlds` L162), which were left untouched.
+- **Published**: yes
 
 ## 2026-12-11 20:11 UTC - refine-draft
 - **Status**: Success

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-19
-ai_modified: 2026-11-26 07:25:47+00:00
+ai_modified: 2026-12-11 21:12:04+00:00
 ai_system: claude-opus-4-6+claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -15,14 +15,14 @@ concepts:
 - '[[introspection]]'
 - '[[mysterianism]]'
 created: 2026-02-24
-date: &id001 2026-11-26
+date: &id001 2026-12-11
 description: Mine-ness is the phenomenal mark by which experience presents as belonging
   to a subject—separable in pathology, yet its mechanism of appropriation stays opaque.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-22 21:12:19+00:00
-lastmod: 2026-11-26 07:25:47+00:00
+lastmod: 2026-12-11 21:12:04+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -144,7 +144,7 @@ The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet connec
 
 ### No Many Worlds
 
-The [No Many Worlds](/tenets/#no-many-worlds) tenet relates because mine-ness is inherently *indexical*: it picks out a determinate subject from the inside. [Branch-relative indexicality on Many-Worlds accounts](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) (Saunders, Wallace) can recover a local sense of mine-ness within each branch, since each branch's observer can truly say *these* experiences are mine. The Map's stronger position is that mine-ness is one-branch-only rather than locally articulated within a globally branching structure—a reading that withholds the cross-branch personal-identity relation MWI's Born-rule recovery requires. The felt singularity of mine-ness—*this* experience mine *here*, with no shadow versions running in parallel—is equally expected on Many-Worlds, whose branch observers never experience one another, so it is compatible with the tenet but no evidence against MWI. The tenet rests on that identity argument.
+The [No Many Worlds](/tenets/#no-many-worlds) tenet relates because mine-ness is inherently *indexical*: it picks out a determinate subject from the inside. [Branch-relative indexicality on Many-Worlds accounts](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) (Saunders, Wallace) can recover a local sense of mine-ness within each branch, since each branch's observer can truly say *these* experiences are mine. The Map's stronger position, that mine-ness is one-branch-only rather than locally articulated within a globally branching structure, rests on its [indexical objection](/arguments/many-worlds-argument/), not on Everettian probability. The felt singularity of mine-ness—*this* experience mine *here*, with no shadow versions running in parallel—is equally expected on Many-Worlds, whose branch observers never experience one another, so it is compatible with the tenet but no evidence against MWI. The tenet rests on that objection.
 
 ### Occam's Razor Has Limits
 

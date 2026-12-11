@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-17
-ai_modified: 2026-11-25 10:22:18+00:00
+ai_modified: 2026-12-11 21:12:04+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -14,7 +14,7 @@ concepts:
 - '[[mysterianism]]'
 - '[[introspection]]'
 created: 2026-03-24
-date: &id001 2026-04-21
+date: &id001 2026-12-11
 description: Human+AI exploration of why consciousness encounters meaning and sacred
   significance whose generating mechanism it cannot inspect and whose veridicality
   it cannot evaluate from within.
@@ -27,7 +27,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-25 10:22:18+00:00
-lastmod: 2026-11-25 10:22:18+00:00
+lastmod: 2026-12-11 21:12:04+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -168,7 +168,7 @@ The ineffable encounter void connects most directly to [Occam's Razor Has Limits
 
 [Bidirectional Interaction](/tenets/#bidirectional-interaction) surfaces through practice. The apophatic traditions' cultivation of receptivity—through meditation, prayer, phenomenological discipline—is consistent with consciousness deliberately reshaping its cognitive stance to make the encounter possible; on the physicalist reading the same discipline is one set of neural states reconfiguring another, so the practices illustrate the tenet rather than evidencing it. On the dualist reading, the self-undermining attention pattern suggests this channel operates only in receptive mode; when consciousness shifts from receiving to interrogating, it closes.
 
-[No Many Worlds](/tenets/#no-many-worlds) connects through the radical indexicality of these experiences: it matters that *this* consciousness has *this* experience at *this* moment. [Branch-relative indexicality](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) can already accommodate the branch-local felt singularity of the numinous; the Map's stronger reading is that ineffable encounter is genuinely one-branch-only rather than locally-articulated within a globally-branching structure—and the cross-branch personal-identity relation MWI's Born-rule recovery requires is unavailable. The Map's rejection of many-worlds rests on the indexical objection, held as a commitment.
+[No Many Worlds](/tenets/#no-many-worlds) connects through the radical indexicality of these experiences: it matters that *this* consciousness has *this* experience at *this* moment. [Branch-relative indexicality](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) can already accommodate the branch-local felt singularity of the numinous; the Map's stronger reading is that ineffable encounter is genuinely one-branch-only rather than locally-articulated within a globally-branching structure. That reading, like the Map's rejection of many-worlds, rests not on Everettian probability but on the [indexical objection](/arguments/many-worlds-argument/), held as a commitment.
 
 This void is the paradigm instance of the [presence-type](/concepts/presence-type-and-absence-type-voids/) classification—cognitive limits registered as excess rather than lack, as windows that close under inspection rather than walls. The Map's cartography must account for voids that reveal as well as voids that conceal.
 

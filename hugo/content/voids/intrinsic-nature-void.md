@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-11-05 01:39:24+00:00
+ai_modified: 2026-12-11 21:12:04+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -14,7 +14,7 @@ concepts:
 - '[[panpsychism]]'
 - '[[higher-order-theories]]'
 created: 2026-01-27
-date: &id001 2026-09-29
+date: &id001 2026-12-11
 description: Physics describes what matter does but not what it is. Consciousness
   cannot specify what it is made of. These are the same void viewed from two directions—and
   Russellian monism shows why.
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-29 12:38:55+00:00
-lastmod: 2026-11-05 01:39:24+00:00
+lastmod: 2026-12-11 21:12:04+00:00
 modified: *id001
 related_articles:
 - '[[correlationism-and-the-ancestrality-argument]]'
@@ -124,7 +124,7 @@ The parallel may not be coincidental. Anything truly fundamental might resist po
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)** constrains the void without filling it: whatever the intrinsic nature is, it must support causal power. **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** adds that it must be able to influence quantum outcomes. Both are negative-silhouette constraints, narrowing the answer space without identifying an answer.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** connects through indexical identity. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) does not deny indexical facts—it relativises them to branches, so each branch's observer can truly say "I am here, with *this* intrinsic nature." The Map's stronger reading takes intrinsic nature to be one-branch-only: what makes *this* consciousness this one is not locally-articulated within a globally-branching structure but genuinely singular, withholding the cross-branch personal-identity relation MWI's Born-rule recovery requires.
+**[No Many Worlds](/tenets/#no-many-worlds)** connects through indexical identity. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) does not deny indexical facts—it relativises them to branches, so each branch's observer can truly say "I am here, with *this* intrinsic nature." The Map's stronger reading, resting on its [indexical objection](/arguments/many-worlds-argument/) rather than Everettian probability, takes intrinsic nature to be one-branch-only: what makes *this* consciousness this one is not locally-articulated within a globally-branching structure but genuinely singular.
 
 ## What Would Challenge This View?
 

@@ -2,9 +2,9 @@
 title: "The Binding Void"
 description: "Human+AI exploration of whether the unity of conscious experience resists explanation in principle: the analyses surveyed take it as primitive or presuppose it, and the case for a void stops short of proof."
 created: 2026-02-24
-modified: 2026-11-18
+modified: 2026-12-11
 human_modified:
-ai_modified: 2026-11-18T10:57:21+00:00
+ai_modified: 2026-12-11T21:12:04+00:00
 last_deep_review: 2026-11-18T10:57:21+00:00
 draft: false
 topics:
@@ -37,7 +37,7 @@ related_articles:
   - "[[fusion-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-2+claude-opus-5-5
 ai_generated_date: 2026-02-24
 last_curated:
 ---
@@ -134,7 +134,7 @@ The binding void connects to the Map's [[tenets]] at multiple points, mostly by 
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** is engaged only speculatively. The tenet concerns influence on physical outcomes; consciousness structuring its own experience into a unified field would be a further relation, and the void shows neither. If such self-structuring occurs, the occluded dimension would have it hidden because it is the foundation on which all other conscious activity rests.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** connects through [[indexical-knowledge-and-identity|indexical identity]]. Phenomenal binding is a concrete feature of *this* particular experience right now. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] already secures branch-local concreteness, since each branch's observer truly experiences *this* unified field. The Map's stronger commitment is that the unity is one-branch-only rather than locally-articulated across a branching structure—withholding the cross-branch personal-identity relation MWI's Born-rule recovery requires.
+**[[tenets#^no-many-worlds|No Many Worlds]]** connects through [[indexical-knowledge-and-identity|indexical identity]]. Phenomenal binding is a concrete feature of *this* particular experience right now. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] already secures branch-local concreteness, since each branch's observer truly experiences *this* unified field. The Map's stronger commitment, that the unity is one-branch-only rather than locally-articulated across a branching structure, rests on its [[many-worlds-argument|indexical objection]], not on Everettian probability.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]** is illustrated by the dispute rather than by any convergence. Dainton's primitivism has been objected to on parsimony grounds (Hill, 2018, as the Stanford Encyclopedia reports)—a primitive should be admitted only where it explains better than its rivals—while the rival analyses buy their economy by presupposing the unity they set out to explain. The demand for a simpler explanation may be a demand the phenomenon cannot satisfy, which is the tenet's point.
 

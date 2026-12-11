@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-05
-ai_modified: 2026-11-01 22:33:48+00:00
+ai_modified: 2026-12-11 21:12:04+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5-5
 author: null
 concepts:
@@ -10,7 +10,7 @@ concepts:
 - '[[introspection]]'
 - '[[phenomenology]]'
 created: 2026-02-05
-date: &id001 2026-04-29
+date: &id001 2026-12-11
 description: Human+AI exploration of why metacognitive depth is bounded—consciousness
   folding back on itself encounters a ceiling around fifth order, revealing structural
   limits on self-understanding.
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 02:54:20+00:00
-lastmod: 2026-11-01 22:33:48+00:00
+lastmod: 2026-12-11 21:12:04+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -129,7 +129,7 @@ If consciousness interfaces with physics through [quantum indeterminacy](/tenets
 
 ### No Many Worlds
 
-The [No Many Worlds](/tenets/#no-many-worlds) tenet connects through the indexical character of recursive experience. When *I* think about *my* thinking about *my* thinking, the recursion presupposes a self threading through each level. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) can identify a branch-local determinate self—each branch's observer truly says "I cannot go deeper than *this* level." The Map reads the recursion's threading more strongly: the self at issue is one-branch-only rather than locally-articulated across a branching structure—withholding the cross-branch personal-identity relation MWI's Born-rule recovery requires.
+The [No Many Worlds](/tenets/#no-many-worlds) tenet connects through the indexical character of recursive experience. When *I* think about *my* thinking about *my* thinking, the recursion presupposes a self threading through each level. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) can identify a branch-local determinate self—each branch's observer truly says "I cannot go deeper than *this* level." The Map's stronger reading, that the self threading the recursion is one-branch-only rather than locally-articulated across a branching structure, rests on its [indexical objection](/arguments/many-worlds-argument/), not on Everettian probability.
 
 ## What Would Challenge This View
 
