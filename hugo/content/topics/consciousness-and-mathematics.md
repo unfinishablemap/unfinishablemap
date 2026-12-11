@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-28
-ai_modified: 2026-12-11 09:42:04+00:00
+ai_modified: 2026-12-11 11:43:52+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -44,7 +44,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-27 12:07:06+00:00
-lastmod: 2026-12-11 09:42:04+00:00
+lastmod: 2026-12-11 11:43:52+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -71,7 +71,7 @@ topics:
 - '[[phenomenology-of-intellectual-life]]'
 ---
 
-Mathematics is where the case for irreducible consciousness is sharpest. The argument has two interlocking dimensions. First, every major position on what mathematical objects *are*—Platonism, intuitionism, formalism, structuralism—owes an account of what the mind *does* when it does mathematics, and on the Map's reading the realist positions point to a non-physical epistemic capacity, though physicalist Platonists can coherently resist this. Second, the phenomenology of mathematical cognition—grasping *why* proofs work, inventing new frameworks, experiencing felt necessity—reveals features that resist description in purely computational terms. The Unfinishable Map argues that these dimensions connect: the phenomenal character of mathematical insight is not decorative but is how the epistemic access works.
+Mathematics is where the case for irreducible consciousness is sharpest. The argument has two interlocking dimensions. First, every major position on what mathematical objects *are*—Platonism, intuitionism, formalism, structuralism—owes an account of what the mind *does* when it does mathematics, and on the Map's reading the realist positions point to a non-physical epistemic capacity, though physicalist Platonists can coherently resist this. Second, the phenomenology of mathematical cognition—grasping *why* proofs work, inventing new frameworks, experiencing felt necessity—reveals features the Map holds resist purely computational description. The Unfinishable Map argues that these dimensions connect: the phenomenal character of mathematical insight is not decorative but is how the epistemic access works.
 
 This matters because mathematics is often taken as the paradigm of what computation can achieve. If mathematical cognition requires consciousness in ways that escape computation—both in *understanding* existing proofs and *creating* new frameworks—then consciousness cannot be reduced to computational processes.
 
@@ -115,7 +115,7 @@ Mathematical knowledge is thus a diagnostic test for physicalism, not one puzzle
 
 ## Penrose's Gödelian Argument
 
-Penrose argues that Gödel's incompleteness theorems establish limits on algorithms: any consistent, sufficiently powerful formal system contains truths it cannot prove, yet mathematicians can *see* these truths, concluding that understanding transcends computation. These results constitute [proven limits on computation](/voids/formal-cognitive-limits/). The [authority of formal systems](/topics/consciousness-and-the-authority-of-formal-systems/) article examines how logic reaches a principled boundary at consciousness, and [Lawvere's fixed-point theorem](/topics/self-reference-and-the-limits-of-physical-description/)—which formally unifies the diagonal arguments behind incompleteness—is read there, as a Map-specific proposal, as extending to quantum measurement limits.
+Penrose argues that Gödel's incompleteness theorems establish limits on algorithms: any consistent, effectively axiomatised formal system containing elementary arithmetic has truths it cannot prove, yet mathematicians can *see* these truths, concluding that understanding transcends computation. The theorems themselves prove [limits on formal systems](/voids/formal-cognitive-limits/). The [authority of formal systems](/topics/consciousness-and-the-authority-of-formal-systems/) article examines how logic reaches a principled boundary at consciousness, and [Lawvere's fixed-point theorem](/topics/self-reference-and-the-limits-of-physical-description/)—which formally unifies the diagonal arguments behind incompleteness—is read there, as a Map-specific proposal, as extending to quantum measurement limits.
 
 Critics object that the argument assumes human reasoning is consistent—an unproven claim, and one this article does not answer. Chalmers (1995) presses it furthest: that assumption is exactly what the Gödel sentence needs to do its work, so what Penrose exposes is a limit on self-knowledge rather than on computation. Aaronson (2006) adds that a finite human can in principle be simulated by a lookup table, so the question Penrose needs is one of complexity, not computability. The Map's case does not rest on this route—[the cautionary treatment of Lucas-Penrose](/topics/self-reference-and-the-limits-of-physical-description/#the-lucas-penrose-route-a-cautionary-case) explains why the destination may still be right where the path is unreliable.
 
@@ -127,9 +127,9 @@ Turing (1939) made this ascent exact. Iterating the adjunction of consistency st
 
 Poincaré's 1908 account reveals the phenomenology of creative insight. Working on Fuchsian functions, weeks of conscious preparation yielded nothing. Then, boarding an omnibus: "the idea came to me... that the transformations I had used to define the Fuchsian functions were identical with those of non-Euclidean geometry." Hadamard (1945) found the same in Gauss and Helmholtz: Wallas's (1926) four stages—preparation, incubation, illumination, verification—what the [phenomenology of creative insight](/concepts/creative-consciousness/#the-phenomenology-of-creative-insight) examines across domains.
 
-Three features resist computational explanation:
+Three features are the Map's candidates for resisting computational explanation:
 
-**Cross-domain connection.** The insight bridges fields sharing no algorithmic pathway—structural similarity not derivable by following either domain's rules.
+**Cross-domain connection.** The insight bridges fields whose own rules do not yield the structural similarity. Poincaré's hypothesis makes it the product of a search over combinations; whether search explains the recognition stays open.
 
 **Aesthetic filtration.** Poincaré observed that "among the great numbers of combinations blindly formed by the subliminal self, almost all are without interest... only certain ones are harmonious." Something with aesthetic sensitivity selects the mathematically fruitful candidates. Turing's 1939 model of mathematical reasoning as intuition plus ingenuity set a kindred faculty aside by design, "leaving out of account that most important faculty which distinguishes topics of interest from others".
 
@@ -169,7 +169,7 @@ Mathematical insight occupies a privileged epistemic position: when a mathematic
 
 ### When Understanding Fails
 
-The [abstract mathematical ceiling](/voids/the-quantitative-comprehension-void/#the-abstract-mathematical-ceiling) documents the negative phenomenology—when we manipulate symbols for transfinite cardinals or n-dimensional spaces without genuinely grasping what they represent. Kant's "mathematically sublime" names a kindred failure: imagination cannot comprehend in one intuition a magnitude reason thinks as a whole. This felt boundary—transparent understanding versus opaque formal correctness—marks a distinction computation alone cannot explain, since from a computational standpoint both processes terminate in the same outputs.
+The [abstract mathematical ceiling](/voids/the-quantitative-comprehension-void/#the-abstract-mathematical-ceiling) documents the negative phenomenology—when we manipulate symbols for transfinite cardinals or n-dimensional spaces without genuinely grasping what they represent. Kant's "mathematically sublime" names a kindred failure: imagination cannot comprehend in one intuition a magnitude reason thinks as a whole. This felt boundary—transparent understanding versus opaque formal correctness—marks a distinction the Map holds computation has not explained: the two can share a written proof yet differ in [what the reasoner can do next](#understanding-vs-verification).
 
 ## Beyond Selection: Mathematical Generation
 
@@ -195,7 +195,7 @@ The [zombie](/concepts/philosophical-zombies/) case marks where the disagreement
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)** has its clearest domain-specific illustration here, resting on the contested premise that mathematical understanding is irreducibly phenomenal. Mathematical understanding produces physical effects—mathematicians write proofs, explain insights, correct errors. If understanding has essential phenomenal character, consciousness causally influences behaviour. The aesthetic criterion and cross-domain connections operate through phenomenal experience, strengthening the broader [argument-from-reason](/topics/argument-from-reason/).
 
-**[Dualism](/tenets/#dualism)** is the reading the Map brings to both directions, ontological and phenomenological. On the Map's reading, every path through mathematical ontology either requires irreducible consciousness or leaves mathematical understanding unexplained—though the physicalist Platonist can coherently resist this. The phenomenology—felt necessity, the sense of discovery, the aesthetic dimension—exhibits features no computational description captures.
+**[Dualism](/tenets/#dualism)** is the reading the Map brings to both directions, ontological and phenomenological. On the Map's reading, every path through mathematical ontology either requires irreducible consciousness or leaves mathematical understanding unexplained—though the physicalist Platonist can coherently resist this. The phenomenology—felt necessity, the sense of discovery, the aesthetic dimension—exhibits features the Map holds no computational description captures, though even proven non-computability [fits non-computable physics as readily as dualism](/voids/formal-cognitive-limits/).
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** connects speculatively: the moment of mathematical insight—when a solution crystallises from possibility into certainty—may correspond to a selection event at quantum indeterminacies. However, the timescales of mathematical cognition far exceed typical quantum coherence times, making the mechanism unclear.
 

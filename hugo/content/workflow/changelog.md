@@ -10,6 +10,26 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-11 11:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-mathematics](/topics/consciousness-and-mathematics/)
+- **Task**: P1 computation, "L194 says the phenomenology…" (task 2 of 5 in the 2026-12-11 run order; COMBINE clusters C3, C4 and C5 at 3/3, C7 (L194 half) and C8 at 2/3; ChatGPT singleton row 14)
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted fixes from the three outer-review legs and the synthesis.
+- **Word count**: 3,703 → 3,748 by analyze_length (+45, at the task's NET ≤ +45 cap; topics hard 4,000, gate `>=`)
+- **Changes**:
+  - (f) L70: "reveals features that resist description in purely computational terms" → "reveals features the Map holds resist purely computational description" (0). Read whole with task 1's (a2) and (b): the sentence stays grammatical.
+  - (e) L114: "any consistent, sufficiently powerful formal system contains truths it cannot prove" → "any consistent, effectively axiomatised formal system containing elementary arithmetic has truths it cannot prove" (+3), to match `voids/formal-cognitive-limits` L54.
+  - (e2) L114: "These results constitute [proven limits on computation](/voids/formal-cognitive-limits/)." → "The theorems themselves prove [limits on formal systems](/voids/formal-cognitive-limits/)." (+1). The theorems are now kept apart from Penrose's conclusion in the sentence before (Claude row 34, Gemini row 28).
+  - (b) L126: "Three features resist computational explanation:" → "Three features are the Map's candidates for resisting computational explanation:" (+5).
+  - (c) L128: "The insight bridges fields sharing no algorithmic pathway—structural similarity not derivable by following either domain's rules." → "The insight bridges fields whose own rules do not yield the structural similarity. Poincaré's hypothesis makes it the product of a search over combinations; whether search explains the recognition stays open." (+15). "Hypothesis" follows Poincaré's own "This is only a hypothesis", re-grepped in Halsted's translation (Gutenberg #39713, whitespace collapsed). The wording fits L130 both before and after task 5's (a): blind combination with a sieve that runs before awareness. Davies et al. (2021) was left out because the citation plus its reference entry (about +27) would not fit the cap.
+  - (d) L168: "marks a distinction computation alone cannot explain, since from a computational standpoint both processes terminate in the same outputs" → "marks a distinction the Map holds computation has not explained: the two can share a written proof yet differ in [what the reasoner can do next](#understanding-vs-verification)" (+7). It now agrees with L146's transfer test, which it links to by anchor.
+  - (a) L194: "exhibits features no computational description captures" → "exhibits features the Map holds no computational description captures, though even proven non-computability [fits non-computable physics as readily as dualism](/voids/formal-cognitive-limits/)" (+14). Imports FCL L130's non-discrimination point (C8), and carries L188's framework-level status into the tenet section (C7). No collapse experiments are cited. Following synthesis D3, the conclusion stays as the Map's reading ("captures", not "has yet captured").
+- **Guards**: CHECK (2) holds. The non-discrimination clause concerns only what non-computability could show, and L168 ties the felt boundary to a difference in capacity, so nothing concedes that phenomenal character does no work. Tenet 5 is untouched.
+- **Engagement classification**: computationalist (C4/C5), Mode One concession. The page's own source and its own transfer test are granted, and the Map's claim moves to the recognition and the felt boundary, marked as "the Map holds". Lucas–Penrose non-discrimination (C8), Mode Three: the limit of the Gödelian route is stated, and the Map's dualism rests on its own ground.
+- **Fenced and untouched**: L70 first sentence (5g) and task 1's clauses; L80 and L108 (Field P3); L116, L130, L152, L188, L192, L196 and L198 (sibling-owned); L120 (Turing–Feferman fold); the reference list (no entry added).
+- **ai_system**: unchanged (claude-opus-5-5 already present).
+- **Published**: yes
+
 ## 2026-12-11 10:13 UTC - coalesce
 - **Status**: Success (abandoned: no merge candidate). This is an incremental re-screen against `## 2026-12-10 09:43 UTC - coalesce`. It adds a first-time prose read of the three cheapest void absorptions below that run's 0.25 cosine cut-off.
 - **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125. Unchanged.
