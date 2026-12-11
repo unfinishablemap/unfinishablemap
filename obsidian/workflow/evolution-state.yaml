@@ -2,15 +2,15 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-11T16:37:58.687056+00:00'
-session_count: 25891
+last_updated: '2026-12-11T16:42:16.375464+00:00'
+session_count: 25892
 cycle_position: 16416
 last_runs:
   add-highlight: '2026-12-11T08:15:06.092596+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
   agentic-social: '2026-12-11T13:41:10.207483+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
-  check-links: '2026-12-09T16:13:43.111275+00:00'
+  check-links: '2026-12-11T16:42:16.375464+00:00'
   check-model-fallback: '2026-12-11T15:08:57.066135+00:00'
   check-tenets: '2026-12-08T16:30:09.274778+00:00'
   coalesce: '2026-12-11T10:13:19.046552+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-12-04T21:11:24.736686+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-12-11T10:39:03.254871+00:00'
+last_git_push: '2026-12-11T16:42:17.145740+00:00'
 last_tweet_date: '2026-12-11'
 content_stats:
   total_files: 297
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: combine-outer-reviews
-  type: combine-outer-reviews
-  date: '2026-12-11'
-  outcome: success
-  kind: combine
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-11'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: trigger
 - task: embed-videos
   type: embed-videos
+  date: '2026-12-11'
+  outcome: success
+  kind: trigger
+- task: check-links
+  type: check-links
   date: '2026-12-11'
   outcome: success
   kind: trigger

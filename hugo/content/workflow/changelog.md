@@ -1,14 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 16:41:50+00:00
+ai_modified: 2026-12-11 17:09:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 16:41:50+00:00
+lastmod: 2026-12-11 17:09:12+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 17:09 UTC - research-voids
+- **Status**: Success (skipped by the driver: voids is effectively at capacity; no fork, no research note)
+- **Measure**: `count_section_files('voids')` = 124 against cap 125, so 1 slot. Unchanged since the 12-09 skip: five pending P3 expand-topic tasks already target `voids/` for it (amodal-void, noseeum-void, substitution-void, compartment-void, geometry-void), plus the NEEDS-HUMAN contingency-void slot item, and 246 `voids-*` research notes are on file.
+- **Finding**: a sixth claimant would only lengthen the banked queue for a single slot. The operator decision recorded on 12-09 still stands: have the skill also stop when pending voids expand tasks are at least the remaining slots, or raise the voids cap.
+- **Not committed** (cycle_post commits).
 
 ## 2026-12-11 16:41 UTC - check-links
 - **Status**: Success (trigger; checker exit 1 is the standing redirect-blind baseline, not a regression)
