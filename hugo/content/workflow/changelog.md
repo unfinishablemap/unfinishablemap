@@ -1,14 +1,33 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-10 23:20:41+00:00
+ai_modified: 2026-12-11 00:19:33+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-10'
-lastmod: 2026-12-10 23:20:41+00:00
+date: '2026-12-11'
+lastmod: 2026-12-11 00:19:33+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 00:19 UTC - refine-draft
+- **Status**: Success
+- **File**: [voids-convergent-cognitive-limits-2026-01-28](/research/voids-convergent-cognitive-limits-2026-01-28/), [voids-developmental-cognitive-closure-2026-02-04](/research/voids-developmental-cognitive-closure-2026-02-04/), [voids-conceptual-acquisition-limits-2026-01-24](/research/voids-conceptual-acquisition-limits-2026-01-24/), [voids-adaptive-cognitive-limits-2026-02-08](/research/voids-adaptive-cognitive-limits-2026-02-08/)
+- **Task**: annotate the four seed research notes of [biological-cognitive-closure](/voids/biological-cognitive-closure/) with the defects listed in [deep-review-2026-12-10-biological-cognitive-closure](/reviews/deep-review-2026-12-10-biological-cognitive-closure/) ("Defects surviving outside the page", Research notes). Method: dated `[Corrected 2026-12-11: …]` markers right after each defective span; original wording untouched; no wikilinks added.
+- **Original score**: n/a (`scripts/curate.py` absent; the review's ledger and the task Notes were the brief).
+- **Markers**: convergent 18, developmental 6, conceptual 5, adaptive 10 (39 total). Marker-stripped bodies match HEAD line for line (0 mismatches); frontmatter changes are `ai_modified` and `ai_system` (+claude-opus-5-5) only.
+- **Sources re-fetched (2026-12-11)**: Pronin & Hazel 2023 abstract (OpenAlex; *Current Directions in Psychological Science* 32(5) 402-409; "begins in childhood; and appears across cultures"); West et al. 2012, Pizzorusso et al. 2002, Anzures et al. 2012, Sangrigoli et al. 2005, Petanjek et al. 2011, Kuhl et al. 2006, Lively et al. 1993, Prakash et al. 2021, Hoffman et al. 2015 (PubMed abstracts); MacLean et al. 2012 (PMC3539773 full text); Field & Bonsall 2018 (PMC5756876 full text); Hood et al. 2001 (Crossref abstract); Chomsky 2014 (chomsky.info, 0 hits for "angel"); IEP "Jerry A. Fodor"; SEP "Mind in Indian Buddhist Philosophy"; McGinn 1989 (PDF text); McGinn, "Mysterianism Revisited" (colinmcginn.net, 2014-12-23); the FBT preprint (UCI, FBT-7-30-17); the published ITP PDF (Wayback copy of the Springer PDF).
+- **New findings beyond the review**:
+  - adaptive L95: "not a miracle worker" is real McGinn wording from his 2014 blog post "Mysterianism Revisited" (the URL the note itself cites: "The brain is an evolved organ, not a miracle worker."). It is absent only from the 1989 paper. The marker says so rather than calling it unsourced.
+  - adaptive L50: the "truer perceptions … driven to extinction" quote is a rewording of an ITP 2015 sentence ("strict interface strategies that are tuned to fitness routinely drive naïve realist and critical realist strategies to extinction"), whose simulations ITP credits to Marion 2013 and Mark et al. 2010; the FBT preprint has no Monte Carlo simulations. The marker quotes the ITP sentence.
+  - adaptive L54: the published ITP text has no comma after "world" ("depends not just on the objective world but also on the organism, its state, and an action"); the marker follows the published wording.
+  - convergent L75 and L132: MacLean et al. cite Anthony et al. 2010 for "a single factor that subsumed unity, noetic quality, and ineffability"; Hood et al. 2001 found ineffability "as much or even more a feature of the introvertive experience", so the note's "ineffability factor" is not a separate factor in either model.
+  - convergent L101: McGinn 1989 does hold the closure permanent ("we are permanently blocked from forming a concept of what accounts for that link"); only the quoted wording is absent. The marker quotes the paper's own sentence.
+- **Added beyond the exact-string list**: convergent L174 "remain unsolved across isolated traditions" (a sibling of the "isolated cultures" defect).
+- **Unverified (marked as such, not asserted false)**: conceptual L47 Fodor quote (absent from IEP; the 1975 book text was not read); convergent L67 quote (Pronin & Hazel full text paywalled); convergent L99 and L101 wording (absent from McGinn 1989 and the cited Wikipedia article; the true source, if any, is unknown).
+- **Reasoning mode**: no named-opponent engagement edited.
+- **Left unmarked (outside the brief)**: adaptive L41 "proves mathematically that veridical perception is dominated" (same overstatement as L49/L157, softer); convergent L63 country list and L75 "1,920 students" (unverifiable without full texts); convergent L192 "universality of the hard problem across cultures" (sibling of L138).
+- **Published**: yes (research notes synced to `hugo/content/research/`)
 
 ## 2026-12-10 23:20 UTC - refine-draft
 - **Status**: Success

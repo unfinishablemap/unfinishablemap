@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-08
-ai_modified: 2026-02-08 19:30:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-11 00:19:09+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 concepts:
 - '[[simulation]]'
@@ -13,7 +13,7 @@ date: &id001 2026-02-08
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-02-08 19:30:00+00:00
+lastmod: 2026-12-11 00:19:09+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -45,15 +45,16 @@ This research investigates whether cognitive voids are evolutionary adaptations 
 ## Key Sources
 
 ### Hoffman, Singh & Prakash — "Fitness Beats Truth in the Evolution of Perception" (2015)
+[Corrected 2026-12-11: this heading merges two papers. "Fitness Beats Truth in the Evolution of Perception" is Prakash, Stephens, Hoffman, Singh & Fields (2021), *Acta Biotheoretica* 69(3), 319–341, the paper at the URL below (PubMed 33231784). Hoffman, Singh & Prakash (2015) is "The Interface Theory of Perception", *Psychonomic Bulletin & Review* 22(6), 1480–1506; the venue on the Type line and the fitness-function quotation below belong to it.]
 - **URL**: https://pubmed.ncbi.nlm.nih.gov/33231784/
 - **Type**: Paper (Psychonomic Bulletin & Review)
 - **Key points**:
-  - The Fitness-Beats-Truth (FBT) theorem proves that perceptual strategies tuned to fitness payoffs strictly dominate strategies tuned to objective truth, for all fitness functions and all a priori probability distributions over world states
-  - Monte Carlo simulations using evolutionary game theory confirm that "truer perceptions are routinely driven to extinction by perceptions tuned to relevant fitness functions"
+  - The Fitness-Beats-Truth (FBT) theorem proves that perceptual strategies tuned to fitness payoffs strictly dominate strategies tuned to objective truth, for all fitness functions and all a priori probability distributions over world states [Corrected 2026-12-11: the theorem is probabilistic. Theorem 4 of the preprint reads: "Over all possible fitness functions and a priori measures, the probability that the Fitness-only perceptual strategy strictly dominates the Truth strategy is at least (|X| − 3)/(|X| − 1), where |X| is the size of the perceptual space." That probability approaches 1 as the perceptual space grows, but dominance is not guaranteed for every fitness function and prior.]
+  - Monte Carlo simulations using evolutionary game theory confirm that "truer perceptions are routinely driven to extinction by perceptions tuned to relevant fitness functions" [Corrected 2026-12-11: not a quotation from either paper (0 hits in the 2015 article or the FBT preprint, which reports no Monte Carlo simulations). The nearest source sentence is in the 2015 article: "From Monte Carlo simulations of many versions of this game the pattern is clear: strict interface strategies that are tuned to fitness routinely drive naïve realist and critical realist strategies to extinction (Marion 2013; Mark et al. 2010; Mark 2013)."]
   - Perception operates as a species-specific interface — like a desktop GUI — optimised for useful interaction, not veridical representation
   - This is not a claim that perception is random or useless, but that it is systematically non-veridical in fitness-serving ways
 - **Tenet alignment**: Strongly supports Occam's Razor Has Limits — our intuitive sense of reality may be shaped by fitness rather than truth, meaning simplicity judgments reflect survival value, not metaphysical accuracy
-- **Quote**: "A fitness function depends not just on the state of objective reality, but also, and crucially, on the organism, its state and action."
+- **Quote**: "A fitness function depends not just on the state of objective reality, but also, and crucially, on the organism, its state and action." [Corrected 2026-12-11: not verbatim, and its source is the 2015 paper, which reads: "a fitness function depends not just on the objective world but also on the organism, its state, and an action" (Hoffman, Singh & Prakash 2015).]
 
 ### Gigerenzer & Todd — "Ecological Rationality: Intelligence in the World" (2012)
 - **URL**: https://global.oup.com/academic/product/ecological-rationality-9780195315448
@@ -87,15 +88,15 @@ This research investigates whether cognitive voids are evolutionary adaptations 
   - Links to empirical studies where organisms stop behaving in a Bayesian manner in complex environments
   - Offers an alternative explanation for lowered arousal thresholds in the evolution of sleep — sleep may be adaptive ignorance
 - **Tenet alignment**: Supports Occam's Razor Has Limits — the very framework that tells us more information should always be better (classical rationality) is wrong. There are mathematical conditions under which truth-seeking is maladaptive
-- **Quote**: "[The] reproductive value of information can become negative... an organism that remains ignorant will have higher fitness."
+- **Quote**: "[The] reproductive value of information can become negative... an organism that remains ignorant will have higher fitness." [Corrected 2026-12-11: spliced and reworded. The paper's own sentences are "we account for such a cost and provide conditions for when the reproductive value of information will be negative" (abstract) and "In this instance, an organism that remains ignorant will have a higher fitness than one that does not." The negative value depends on information collection having a cost (Field & Bonsall 2018, PMC5756876).]
 
 ### McGinn — "Can We Solve the Mind-Body Problem?" (1989)
 - **URL**: https://colinmcginn.net/mysterianism-revisited/
 - **Type**: Paper (Mind) / Encyclopedia entry
 - **Key points**:
   - Defines cognitive closure: a mind is cognitively closed with respect to a property if its concept-forming procedures cannot extend to grasp that property
-  - The brain is an evolved organ — "not a miracle worker" — and just as there are problems we can solve, there must be problems we cannot
-  - Our cognitive architecture was shaped by spatial-motor functions and lacks the non-spatial, non-causal concepts needed to bridge the consciousness explanatory gap
+  - The brain is an evolved organ — "not a miracle worker" — and just as there are problems we can solve, there must be problems we cannot [Corrected 2026-12-11: "not a miracle worker" is not in McGinn 1989 (0 hits). It comes from McGinn's blog post "Mysterianism Revisited" (2014-12-23), the URL above: "The brain is an evolved organ, not a miracle worker."]
+  - Our cognitive architecture was shaped by spatial-motor functions and lacks the non-spatial, non-causal concepts needed to bridge the consciousness explanatory gap [Corrected 2026-12-11: "spatial-motor functions" is not McGinn's term (0 hits in the 1989 paper or the 2014 post). His 1989 point concerns perception: "the senses are geared to representing a spatial world".]
   - Crucially, McGinn treats these limits as *natural* features of evolved minds — not designed constraints
 - **Tenet alignment**: Aligns with Dualism — cognitive closure regarding consciousness may be a direct consequence of consciousness being irreducible to the physical. The evolved brain cannot grasp what consciousness is because consciousness is not the kind of thing brains are designed (by evolution) to understand
 - **Quote**: "A type of mind M is cognitively closed with respect to a property P if and only if the concept-forming procedures at M's disposal cannot extend to a grasp of P."
@@ -156,7 +157,7 @@ The research reveals a spectrum of adaptive cognitive limitation:
 
 The evidence that cognitive limits are adaptive comes from multiple independent sources:
 
-- **Mathematical proof**: Hoffman's FBT theorem is not an empirical observation but a formal result. For any fitness function and any world state distribution, fitness-tuned perception dominates veridical perception. This holds universally.
+- **Mathematical proof**: Hoffman's FBT theorem is not an empirical observation but a formal result. For any fitness function and any world state distribution, fitness-tuned perception dominates veridical perception. This holds universally. [Corrected 2026-12-11: it does not. Theorem 4 gives a probability of dominance of at least (|X| − 3)/(|X| − 1) over fitness functions and priors (Prakash et al. 2021), so dominance is generic, not guaranteed for every fitness function and distribution; see the correction under the FBT key points.]
 - **Formal information theory**: Field et al. prove that the reproductive value of information can be negative under realistic cost conditions. This is not speculation but a mathematical theorem with biological implications.
 - **Evolutionary game theory**: Monte Carlo simulations demonstrate that truth-seeing strategies are driven to extinction by fitness-tuned strategies. Veridical perception is not just suboptimal — it is selected against.
 - **Empirical psychology**: 500+ studies on terror management, extensive research on cognitive biases, and the ecological rationality programme all document systematic non-veridical cognition that serves adaptive functions.
@@ -180,7 +181,7 @@ The existing [phenomenology-of-the-edge](/voids/edge-states-and-void-probes/) ar
 Direct approaches are limited by the nature of the problem: if a cognitive limit was selected for, then the cognitive system that would need to detect it is the very system shaped to maintain it.
 
 However, some methods exist:
-- **Cross-cultural comparison**: If a cognitive limit appears universally across all human cultures, this is evidence for deep evolutionary origin (see [evolved-cognitive-limits](/voids/biological-cognitive-closure/))
+- **Cross-cultural comparison**: If a cognitive limit appears universally across all human cultures, this is evidence for deep evolutionary origin (see [evolved-cognitive-limits](/voids/biological-cognitive-closure/)) [Corrected 2026-12-11: weaker evidence than this suggests. Recurrence across cultures cannot by itself show that a limit is adaptive rather than architectural, since both kinds rest on shared biology, and a limit that recurs in cultures in contact may be shared through that contact.]
 - **Developmental studies**: Tracing when specific cognitive limitations appear during development can distinguish learned limits from architecturally embedded ones
 - **Comparative cognition**: Studying which limits are shared with other species can reveal the evolutionary depth of specific voids
 
@@ -247,7 +248,7 @@ Based on this research, a voids article could:
 ## Citations
 
 - Hoffman, D. D., Singh, M., & Prakash, C. (2015). The Interface Theory of Perception. *Psychonomic Bulletin & Review*, 22(6), 1480-1506.
-- Prakash, C., Stephens, K. D., Hoffman, D. D., Singh, M., & Fields, C. (2021). Fitness Beats Truth in the Evolution of Perception. *Psychonomic Bulletin & Review*, 28, 1-17.
+- Prakash, C., Stephens, K. D., Hoffman, D. D., Singh, M., & Fields, C. (2021). Fitness Beats Truth in the Evolution of Perception. *Psychonomic Bulletin & Review*, 28, 1-17. [Corrected 2026-12-11: wrong venue. This paper is in *Acta Biotheoretica* 69(3), 319–341 (PubMed 33231784).]
 - Gigerenzer, G., & Todd, P. M. (2012). *Ecological Rationality: Intelligence in the World*. Oxford University Press.
 - Trivers, R., & von Hippel, W. (2011). The evolution and psychology of self-deception. *Behavioral and Brain Sciences*, 34(1), 1-16.
 - Field, J. M., & Bonsall, M. B. (2018). Ignorance can be evolutionarily beneficial. *Ecology and Evolution*, 8(1), 71-77.

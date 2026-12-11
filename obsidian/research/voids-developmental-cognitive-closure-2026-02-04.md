@@ -3,7 +3,7 @@ title: "Research Notes - Voids: Developmental Cognitive Closure"
 created: 2026-02-04
 modified: 2026-02-04
 human_modified: null
-ai_modified: 2026-02-04T16:57:00+00:00
+ai_modified: 2026-12-11T00:19:09+00:00
 draft: false
 target_section: voids
 topics:
@@ -19,7 +19,7 @@ related_articles:
   - "[[embodiment-cognitive-limits]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-02-04
 last_curated: null
 ---
@@ -92,7 +92,7 @@ Development is not purely additive. Cognitive maturation involves systematic tra
   - Critical period closure is modulated by maturation of inhibitory circuits and formation of perineuronal nets
   - The window for syntax acquisition closes around age 17
   - Multiple critical periods exist for different functions—a "symphony of plasticity bursts"
-  - Injecting net-dissolving enzymes has reopened critical periods in mice
+  - Injecting net-dissolving enzymes has reopened critical periods in mice [Corrected 2026-12-11: the founding demonstration used rats. Pizzorusso et al. 2002 (*Science* 298(5596), 1248–1251) report that "After CSPG degradation with chondroitinase-ABC in adult rats, monocular deprivation caused an ocular dominance shift toward the nondeprived eye".]
 - **Tenet alignment**: Reveals the *mechanism* of developmental closure—physical brain changes that seal off cognitive possibilities
 - **Quote**: "Brain plasticity is maximal at specific time windows during early development known as critical periods... resulting in quasi-permanent adaptations that can make it nearly impossible to learn certain skills later on."
 
@@ -126,15 +126,15 @@ Development is not purely additive. Cognitive maturation involves systematic tra
 
 Developmental cognitive closure is a *mixed* void type:
 
-**Unexplorable elements**: Some closed territories appear permanently inaccessible. Adults cannot recover infant-level phoneme discrimination or cross-species face recognition through any known method. The neural architecture that supported these abilities has been physically restructured.
+**Unexplorable elements**: Some closed territories appear permanently inaccessible. Adults cannot recover infant-level phoneme discrimination or cross-species face recognition through any known method. [Corrected 2026-12-11: overstated for phonemes. Laboratory training gave Japanese adults "Moderate, but significant, increases in accuracy" on English /r/ and /l/ (Lively, Logan & Pisoni 1993, *Journal of the Acoustical Society of America* 94(3), 1242–1255), so recovery is partial rather than nil. The infant baseline also fades gradually: non-native discrimination declines between 6 and 12 months (Kuhl et al. 2006, *Developmental Science* 9(2), F13–F21).] The neural architecture that supported these abilities has been physically restructured.
 
 **Occluded elements**: The closure serves apparent purposes—efficiency, specialization, functional optimization. This raises the question of whether the closure is "designed" (by evolution) to block territory that would interfere with adult function. The territory isn't merely abandoned; it's actively foreclosed.
 
 ### Evidence for the Limit
 
-**Neuroscientific evidence**: Critical period closure is mechanistically understood. Perineuronal nets physically encapsulate neurons, stabilizing mature circuits and preventing the plasticity that would allow access to lost territory. Synaptic pruning eliminates up to 40% of excitatory synapses in prefrontal cortex between ages 10-30.
+**Neuroscientific evidence**: Critical period closure is mechanistically understood. Perineuronal nets physically encapsulate neurons, stabilizing mature circuits and preventing the plasticity that would allow access to lost territory. Synaptic pruning eliminates up to 40% of excitatory synapses in prefrontal cortex between ages 10-30. [Corrected 2026-12-11: no source is given, and the study of prefrontal spine loss across these ages, Petanjek et al. 2011 (*PNAS* 108(32), 13281–13286), reports no 40% figure. It finds that "dendritic spine density in childhood exceeds adult values by two- to threefold and begins to decrease during puberty", with elimination continuing "throughout the third decade of life".]
 
-**Behavioral evidence**: Despite decades of second-language research, no training method allows adults to achieve native-level phoneme discrimination in languages not encountered during the critical period. The limit is not merely practical difficulty but appears to be principled inaccessibility.
+**Behavioral evidence**: Despite decades of second-language research, no training method allows adults to achieve native-level phoneme discrimination in languages not encountered during the critical period. The limit is not merely practical difficulty but appears to be principled inaccessibility. [Corrected 2026-12-11: overstated. Training yields partial gains (Lively, Logan & Pisoni 1993; see the correction under Nature of the Limit). Whether it can reach native level is a separate question; partial trainability already counts against "principled inaccessibility".]
 
 **Cross-cultural convergence**: Perceptual narrowing occurs across all studied populations. The other-race effect develops in both Caucasian and Chinese infants following the same timeline. This universality suggests architectural constraint rather than cultural accident.
 
@@ -152,9 +152,9 @@ Adults cannot directly experience what they've lost—the loss is invisible from
 
 ### Direct Methods (if any)
 
-**Neural intervention**: In mice, injecting chondroitinase ABC (which dissolves perineuronal nets) has reopened visual critical periods in adults. This suggests that critical period closure is not *logically* permanent but depends on physical substrate that could theoretically be modified.
+**Neural intervention**: In mice, injecting chondroitinase ABC (which dissolves perineuronal nets) has reopened visual critical periods in adults. [Corrected 2026-12-11: the study that established this, Pizzorusso et al. 2002, used adult rats, not mice; see the correction under Critical Period Hypothesis.] This suggests that critical period closure is not *logically* permanent but depends on physical substrate that could theoretically be modified.
 
-**Early training**: The other-race effect can be prevented (though not reversed) through early exposure. This is not recovery of adult capability but prevention of loss.
+**Early training**: The other-race effect can be prevented (though not reversed) through early exposure. [Corrected 2026-12-11: it can be reversed. Brief daily exposure to Asian faces reversed perceptual narrowing in Caucasian 8- to 10-month-olds (Anzures et al. 2012, *Journal of Experimental Child Psychology* 112(4), 484–495). In Korean-born adults adopted into European families between the ages of 3 and 9, "the face recognition system remains plastic enough during childhood to reverse the other-race effect" (Sangrigoli et al. 2005, *Psychological Science* 16(6), 440–444). This note's own Other-Race Effect section says training can "prevent or partially reverse" it.] This is not recovery of adult capability but prevention of loss.
 
 **Pharmacological approaches**: Some research explores whether drugs affecting plasticity might reopen critical periods in humans. This remains speculative.
 

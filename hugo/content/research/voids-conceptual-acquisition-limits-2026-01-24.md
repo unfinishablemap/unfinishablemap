@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-01-24 19:45:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-11 00:19:09+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
 - '[[mysterianism]]'
@@ -13,7 +13,7 @@ date: &id001 2026-01-24
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-01-24 19:45:00+00:00
+lastmod: 2026-12-11 00:19:09+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -46,7 +46,7 @@ This research investigates whether there are concepts that human minds are funda
   - Complex concepts can be assembled from innate primitives, but primitives cannot be learned
   - Experience doesn't *teach* concepts but *triggers* already-present ones
 - **Tenet alignment**: Supports Occam's Razor Has Limits—the simple learning model fails; cognition has deeper structure
-- **Quote**: "The language of thought is known…but not learned. That is, it is innate."
+- **Quote**: "The language of thought is known…but not learned. That is, it is innate." [Corrected 2026-12-11: unverified. This wording does not appear in the IEP entry cited above, and it has not been checked against the text of *The Language of Thought* (1975).]
 
 ### McGinn on Cognitive Closure
 - **URL**: [Wikipedia - Cognitive closure (philosophy)](https://en.wikipedia.org/wiki/Cognitive_closure_(philosophy))
@@ -99,7 +99,7 @@ This is a **category-defining void**—it concerns not specific unknowable propo
 
 Three distinct limits emerge:
 
-1. **Architectural limits** (Fodor): Concepts not built into the language of thought cannot be acquired
+1. **Architectural limits** (Fodor): Concepts not built into the language of thought cannot be acquired [Corrected 2026-12-11: ambiguous. Fodor's claim concerns learning: primitive (lexical) concepts cannot be *learned*, but on his view they are still acquired, by being triggered by experience. IEP: "Fodor's claim is that lexical concepts are not learned on the basis of experience but triggered by it."]
 2. **Closure limits** (McGinn): Properties that our cognitive faculties cannot represent
 3. **Categorical limits** (Rescher): Facts that lie outside our conceptual schemes entirely
 
@@ -107,9 +107,9 @@ Three distinct limits emerge:
 
 **Linguistic evidence**: Chomsky's "poverty of the stimulus" shows children acquire grammatical structures they couldn't have learned from input alone—suggesting innate constraints on possible languages. By extension, innate constraints on possible concepts.
 
-**Developmental evidence**: Despite decades of study, we cannot explain how children acquire abstract concepts like CAUSE or NUMBER from sensory experience. The explanation may be that they don't—these concepts are triggered, not learned.
+**Developmental evidence**: Despite decades of study, we cannot explain how children acquire abstract concepts like CAUSE or NUMBER from sensory experience. The explanation may be that they don't—these concepts are triggered, not learned. [Corrected 2026-12-11: Fodor's triggering thesis covers all lexical concepts, everyday ones such as CAT and TREE (see the key points above) as well as abstract ones, so these two examples understate it.]
 
-**Cross-species evidence**: Dogs cannot acquire the concept PRIME NUMBER regardless of training. This isn't a matter of intelligence but of cognitive architecture. The same may apply within humans to concepts we cannot even name.
+**Cross-species evidence**: Dogs cannot acquire the concept PRIME NUMBER regardless of training. [Corrected 2026-12-11: the example is Chomsky's, and it concerns rats, not dogs. His 2014 lecture ("Science, Mind, and Limits of Understanding") reads: "rats are unable to run prime number mazes no matter how much training they receive; they simply lack the relevant concept in their cognitive repertoire".] This isn't a matter of intelligence but of cognitive architecture. The same may apply within humans to concepts we cannot even name.
 
 **Phenomenological evidence**: The "tip of the tongue" phenomenon shows concepts can be present but inaccessible. The reverse may also occur—concepts that feel accessible but aren't truly formed.
 
@@ -197,7 +197,7 @@ Based on this research, a voids article could:
 
 ## Citations
 
-1. Fodor, J. A. (1975). *The Language of Thought*. Harvard University Press.
+1. Fodor, J. A. (1975). *The Language of Thought*. Harvard University Press. [Corrected 2026-12-11: the 1975 publisher is Crowell (IEP bibliography: "New York: Crowell").]
 2. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 3. Rescher, N. (2009). *Unknowability: An Inquiry into the Limits of Knowledge*. Lexington Books.
 4. Chomsky, N. (1965). *Aspects of the Theory of Syntax*. MIT Press.
