@@ -1,14 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 09:17:51+00:00
+ai_modified: 2026-12-11 09:43:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 09:17:51+00:00
+lastmod: 2026-12-11 09:43:30+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 09:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-mathematics](/topics/consciousness-and-mathematics/)
+- **Task**: P1 ontology, "L70 says the realist positions…" (task 1 of 5 in the 2026-12-11 run order; COMBINE clusters C1 and C2, 3/3 convergent; singletons S-l and ChatGPT row 23)
+- **Word count**: 3,659 → 3,703 by analyze_length (+44, at the task's NET ≤ +44 cap; (a)–(d) +36, (e) +8; topics hard 4,000, gate `>=`)
+- **Changes**:
+  - (a) Description (L3): "Every major mathematical ontology implies a position on consciousness…" → "Each mathematical ontology sets a different burden for explaining mathematical knowledge; the Map argues that insight's phenomenal character is where computational accounts fall short." (frontmatter, 0 body words)
+  - (a2) **LANDED.** L70: "implies a position on what consciousness *does*" → "owes an account of what the mind *does*" (+1). Keeps cognition apart from phenomenal consciousness; the P2 propagation task for `apex/authority-of-form`, `topics/consciousness-and-the-authority-of-formal-systems` and `topics/mathematical-structure-of-the-consciousness-physics-interface` may now run. Those three pages were not edited.
+  - (b) L70: "and the positions that take mathematical truth seriously require a non-physical epistemic capacity" → "and on the Map's reading the realist positions point to a non-physical epistemic capacity, though physicalist Platonists can coherently resist this" (+8). The lead no longer contradicts L82 or L194. L70 read whole after (a2) and (b): it holds; "it" → the mind, "this" → the Map's reading.
+  - (c) L110: "The four ontological positions…" now opens "On the Map's reading,"; the list reads "Gödel's Platonism posits non-physical intuition, … and structuralism, carried over to physics, leaves the world's intrinsic nature open" (+9). Varied from the proposed wording so the fourth mask still names structuralism while marking the move to physics.
+  - (d) L102: "Russell's insight applies:" → "Russell's insight concerns physics:"; "But intrinsic nature—what things are *in themselves*—remains outside structural description." → "Mathematical positions, the structuralist can answer, have no intrinsic nature to leave over, but in the physical case what things are *in themselves* remains outside structural description." (+18 together). Russell colon fixed ("so little: it is only"), re-confirmed in Gutenberg #72981 by grep of the whitespace-collapsed text.
+  - (e) **LANDED, +8 form.** L102: "Consciousness is the one domain…" → "On the Map's view, contested by [phenomenal structuralists](/concepts/structuralism-about-phenomenal-character/), consciousness is the one domain…" (first link from this page to the Map's most direct rival to dualism). The +8 form was allowed because (a)–(d) came in exactly 4 under +40.
+- **Engagement classification**: physicalist Platonists (Balaguer, Quine–Putnam), Mode Three: the framework boundary is marked as the Map's reading and the coherent resistance is granted. Mathematical structuralist, Mode One concession: the structuralist's internal answer is granted and the pressure is relocated to Russell's physical case. Phenomenal structuralists, Mode Three: the premise is marked as the Map's contested view.
+- **Fenced and untouched**: L70 first sentence (5g) and "reveals features…" (2f); L80 and L108 (Field P3); L194; all sibling-owned spans.
+- **ai_system**: unchanged (claude-opus-5-5 already present).
+- **Published**: yes
 
 ## 2026-12-11 09:17 UTC - deep-review
 - **Status**: Success
