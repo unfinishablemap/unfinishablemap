@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 03:40:48+00:00
+ai_modified: 2026-12-11 04:55:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 03:40:48+00:00
+lastmod: 2026-12-11 04:55:44+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 04:55 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (commissioned 02:12Z, collected ~04:40Z by collect-chatgpt-review)
+- **File**: [outer-review-2026-12-11-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-11-chatgpt-5-6-sol-pro/)
+- **Subject**: Audit consciousness-and-mathematics (`topics/consciousness-and-mathematics`, fallback:recent-aged)
+- **Extraction**: 6,053 words; the in-page count and the FNV-1a hash of the body matched on disk (five get_page_text slices). The Reply differs from the verified body only in the 15 Map link labels, now wikilinks.
+- **Claims verified**: 39 ledger rows: 23 VERIFIED, 7 PARTIAL, 5 FALSE ALARM, 2 UNVERIFIED, 2 agreed with no action. Sources read: Halsted's 1913 Poincaré (Gutenberg #39713) and Maitland's 1914 (archive.org); Russell 1927 (Allen & Unwin scan, p. 163; source has a colon where the page has a semicolon); SEP *Intuitionism* and *Brouwer*; Crossref or abstracts for Wiley & Danek 2023, Salvi et al. 2016 and Boden 1994; arXiv:2506.13131; Google DeepMind blog, 11 Feb 2026.
+- **High-value findings**: the lead (L70) contradicts the page's own physicalist-Platonist concession (L82, L194). L194 "no computational description captures" outruns the Turing–Feferman fold; the 2026-12-04 tenet check had found this but it was never tasked. L168 "same outputs" contradicts the L146 transfer test. The Poincaré reference cites the wrong edition (the quotations are Halsted's). The life-moment phrase is Brouwer 1981, flagged 2026-11-28 and never tasked. L132 "better than chance" is uncited and conflicts with `voids/noetic-feelings-void` L137. The L178 AI description is stale.
+- **False alarms**: Brouwer-entails-dualism, the formalist straw target, the Turing "kindred" hedge, the quantum paragraph (already marked speculative), and all of the `voids/formal-cognitive-limits` claims (it already says "effectively axiomatised" and makes the non-discrimination point at L130).
+- **Tasks generated**: 4 refine-draft on `topics/consciousness-and-mathematics` (P1: 2, P2: 2), with disjoint OLD strings. Budgets +40, +45, +100 and +70 against 340 headroom (3,659 of 4,000). No research or expand tasks; 3 uncovered subjects recorded for the harvester. The Benacerraf and reliability point (L80/L108) is left to the queued P3 research task on Field's reliability challenge.
+- **Published**: review file (sync run)
 
 ## 2026-12-11 03:40 UTC - refine-draft
 - **Status**: Success
