@@ -348,9 +348,9 @@
   commissioned_at: '2026-12-11T03:11:41.819408+00:00'
   prompt_summary: 'Audit consciousness-and-mathematics: claims, citations, counterarguments'
   target_filename: outer-review-2026-12-11-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-11T05:10:59.961756+00:00'
   failure_reason: null
   prompt_text: 'Please research and write a hostile-referee audit of the article "Consciousness
     and Mathematics" on The Unfinishable Map: https://unfinishablemap.org/topics/consciousness-and-mathematics/

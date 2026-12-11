@@ -1,9 +1,44 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T04:55:44+00:00
+ai_modified: 2026-12-11T05:24:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 05:24 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 with Research (commissioned 03:11Z; collected 05:10Z by collect-claude-review; research ran 11m 45s over 320 sources)
+- **File**: [[reviews/outer-review-2026-12-11-claude-fable-5-2]]
+- **Subject**: Audit consciousness-and-mathematics (`topics/consciousness-and-mathematics`, reused from the ChatGPT leg's subject)
+- **Extraction**: one Document artifact, opened through the accessibility tree (the tile is not a `<button>`, so the skill selector found none). Body stable across a 10 s re-measure. 6,010 words and 50,782 chars in-page, the same on disk via Blob download. The Reply differs from the extracted body only in the Map link labels, now 51 wikilinks.
+- **Claims verified**: 53 ledger rows: 26 VERIFIED, 15 PARTIAL, 11 FALSE ALARM, 1 agreed. Sources read:
+  - Halsted's Poincaré (Gutenberg #39713);
+  - Chalmers 1995 (consc.net);
+  - Aaronson 2011 (arXiv:1108.1791);
+  - Liu 2026 (arXiv:2611.29811v2);
+  - SEP *Brouwer* and *Platonism in the Philosophy of Mathematics*;
+  - Crossref author fields for 12 DOIs (Laukkonen 2020 and 2023, Grimmer 2022, Laukkonen–Friston–Chandaria 2025, Friston 2017, Amalric & Dehaene 2016, AlphaProof 2025, Avigad, Raayoni, Donadi, Koellner I and II);
+  - the Grimmer abstract (OpenAlex);
+  - the live changelog and article pages.
+- **High-value findings** (new; not in the ChatGPT ledger):
+  - L130's ellipsis drops Poincaré's "Consciousness will never know them", so L152 and L192 claim the aesthetic sieve works through consciousness, against the page's own source and `voids/creative-aesthetic-void` L144.
+  - L188 grants a behaviourally identical zombie mathematician. This contradicts L192 and `concepts/philosophical-zombies` L163, and amounts to conceding epiphenomenalism for mathematics.
+  - L116 makes Chalmers the sharpest proponent of the consistency objection, which he explicitly declines: he concedes soundness and blames knowledge of it.
+  - L196 still treats coherence time as the obstacle, although `tenets.md` L71 names post-decoherence selection the Map's most developed position.
+  - "sharpest" (L70) and the unhedged substrate sentence (L108) were both flagged on 2026-03-28 and never fixed.
+  - The neighbour `self-reference-and-the-limits-of-physical-description` L116 and its archived predecessor still carry the Aaronson misdescription corrected here on 2026-09-27.
+- **Convergence**: 22 rows overlap the ChatGPT leg, all already tasked; no duplicates minted. Neither reviewer made the zombie finding.
+- **False alarms**:
+  - the changelog "frozen at 2026-10-15" (the live page reads 2026-12-11; the fetcher was served a stale copy);
+  - the Balaguer label (SEP §4.2 is headed "Plenitudinous platonism");
+  - Feferman's phrase (already credited to Penrose);
+  - the neighbour's Chalmers gloss;
+  - the PoMU "demonstrates" sentence (already gone);
+  - the Tegmark and Tieszen co-optation charges;
+  - the "unchanged" Bidirectional Interaction paragraph;
+  - the date stamps.
+- **Tasks generated**: 2 refine-draft (P1: 1, P2: 1). P1 on `topics/consciousness-and-mathematics` (9 OLD strings, NET ≤ +40; with the four ChatGPT-leg tasks the page books +295 of its 340 headroom). P2 on `topics/self-reference-and-the-limits-of-physical-description` L116 plus `archive/topics/godel-measurement-problem-analogy` L92 (NET ≤ +20 each). Also an addendum on the ChatGPT-leg P2 "AI and choice" task: weigh the verified May 2026 unit-distance disproof (Liu 2026) before keeping L178's "the gap… remains wide". No research or expand tasks; 5 uncovered subjects recorded for the harvester.
+- **Published**: review file (sync run)
 
 ## 2026-12-11 04:55 UTC - outer-review
 - **Status**: Success
