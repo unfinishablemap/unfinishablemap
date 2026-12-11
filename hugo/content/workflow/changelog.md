@@ -1,14 +1,34 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 13:14:32+00:00
+ai_modified: 2026-12-11 14:44:20+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 13:14:32+00:00
+lastmod: 2026-12-11 14:44:20+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 14:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-mathematics](/topics/consciousness-and-mathematics/)
+- **Task**: P1 "L130 elides Poincaré's…" Poincaré and zombie (task 5 of 5 in the 2026-12-11 run order; COMBINE clusters C6 and C7 at 2/3, singletons S-d to S-h)
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted fixes from the Claude and ChatGPT outer-review legs and the synthesis.
+- **Word count**: 3,948 → 3,985 by analyze_length (+37 against the NET ≤ +40 cap; topics hard 4,000, gate `>=`; +3 left under 3,988 for the P3 Hadamard-title task)
+- **Changes**:
+  - (a) L130: the ellipsis now keeps "Consciousness will never know them;" (Halsted, Gutenberg #39713, re-grepped whitespace-collapsed: "…without interest and without utility; but just for that reason they are also without effect upon the esthetic sensibility. Consciousness will never know them; only certain ones are harmonious"). "Something with aesthetic sensitivity selects the mathematically fruitful candidates." → "A sensibility for elegance sifts the combinations before awareness and flags the fruitful few." Agrees with L128 (search over combinations) and with `voids/creative-aesthetic-void` L144.
+  - (b) L152: "operates through phenomenal consciousness and is epistemically functional" → "is felt and epistemically functional" (task 3's "imperfect, as yet unmeasured, reliability" ending untouched; sentence re-read, grammatical).
+  - (c) L192: "The aesthetic criterion and cross-domain connections operate through phenomenal experience" → "On the Map's view, the aesthetic criterion and cross-domain connections act through felt, attention-directing responses" (rests on Poincaré's aroused sensibility that "will call our attention to them"; no claim that consciousness sorts every candidate; "view" rather than "reading" to avoid echoing L194).
+  - (d) L188: "A zombie mathematician could check proofs" → "would check proofs" (the stipulated case), and after "honestly noted as such." added "The Map's [interactionist reply](/concepts/philosophical-zombies/#the-interactionist-escape) denies that a physical duplicate without insight could do our mathematics, leaving the zombie argument conditional." (C7: the reviewers' concession remedy rejected per COMBINE; interactionist reply per `concepts/philosophical-zombies` L161–163, with its cost from L165. Slug-dialect anchor used, -2 words; Hugo renders the heading-text form as `#the-interactionist-escape`, 9 existing hits.)
+  - (e) L116: "Chalmers (1995) presses it furthest: that assumption is exactly what the Gödel sentence needs to do its work" → "Chalmers (1995) recasts it: granting our soundness, he blames the assumption that we can *know* it". consc.net/papers/penrose.html re-fetched: "concede too much power to the argument", "I will concede to Penrose that we are fundamentally sound", "assumption about knowledge of soundness that should be withdrawn", each 1 hit.
+  - (f) L196: "However, the timescales of mathematical cognition far exceed typical quantum coherence times, making the mechanism unclear." → "Mathematical cognition's timescales far exceed quantum coherence times, which favours [post-decoherence selection](/apex/post-decoherence-selection-programme/); the mechanism remains unclear." (`tenets.md` L71; coherence time no longer the obstacle; "connects speculatively" kept; "only" avoided because Stapp's Zeno route is disputed, not excluded).
+  - (g) L70: "Mathematics is where the case for irreducible consciousness is sharpest." → "Mathematics provides a particularly sharp case for irreducible consciousness." (`reviews/pessimistic-2026-03-28` L118 carry-over). L70's other three owner spans untouched.
+  - (h) L108: substrate sentence only: "The brain contributes the computational substrate; consciousness contributes the understanding" → "On the Map's account, the brain contributes the computational substrate and consciousness the understanding". Benacerraf sentences and L80 untouched.
+  - (i) Brouwer (1949) reference: "*Proceedings of the 10th International Congress of Philosophy*." → "*Proceedings of the 10th International Congress of Philosophy, Amsterdam 1948*, 3, 1235–1249." (SEP *Brouwer* bibliography re-fetched: "1949C … Amsterdam 1948, 3: 1235–1249"). Numbering unchanged (6 of 27).
+- **Engagement classification**: illusionist/zombie Mode Three (framework-level disagreement stated; the interactionist rejection of the stipulation is marked conditional, not offered as an in-framework refutation); Chalmers Mode One reported accurately (his knowledge-of-soundness diagnosis, which the Map accepts as a limit on the Lucas-Penrose route).
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-11 13:14 UTC - refine-draft
 - **Status**: Success
