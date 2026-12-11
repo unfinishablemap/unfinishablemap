@@ -1,9 +1,32 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T07:28:55+00:00
+ai_modified: 2026-12-11T09:17:51+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 09:17 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/tacit-integration-void]] (driver-selected; voids are outside the selector's pool)
+- **Word count**: 2,276 → 2,722 (+446, within the +450 budget; voids hard limit 3,000)
+- **Critical issues addressed**: 15
+  - Wrong-work cites: Polanyi "one focus at a time" is PK 1958 p. 57, not TD 1966; James "subconscious more" is *A Pluralistic Universe* 1909 p. 288, not *Principles*; Gendlin "carrying forward" is *A Process Model* 1997, not *Focusing*.
+  - James was credited with a reversed reading of Mangan (2007, p. 680).
+  - Pashler 1994 direction reversed: the paper reports a bottleneck, not graded capacity.
+  - Lutz et al. 2008 were misreported as describing simultaneous metacognitive and object awareness.
+  - Nartker 2025: "as a group" and the hedge were dropped.
+  - Dualism and Bidirectional Interaction paragraphs: a cognitive limit was presented as pressure for the tenets, and the Polanyi and Gendlin stances were missed.
+  - The quantitative-comprehension sibling gloss lost its hedges.
+  - Heidegger paraphrase was not from *Being and Time*.
+  - Necker cube was misused as a figure–ground case, and Gestalt was overstated as independent corroboration.
+  - Ten orphan references.
+  - Polanyi's own "can be counteracted in many cases" qualifier was dropped.
+- **Medium issues addressed**: 6 (Gendlin 1997 and Polanyi 1965 metadata; Collins 2010 now sources the "some commentators" claim; "extends" became "parallel"; description calibrated; PK page numbers added)
+- **Enhancements made**: 4 (James's own "really annihilating them"; Polanyi 1965 mechanism quote; Lutz's non-focal monitoring read as corroboration; Pashler bottleneck as an analogue)
+- **References**: +James 1909, +Mangan 2007, +Collins 2010; −Merleau-Ponty (unused), −IFI/Preston essay (secondary, unattributed, uncited); inline↔References resolve both ways (script-checked)
+- **Engagement modes** (editor-internal): materialist/functionalist specifiability is Mode Three with a Mode One falsifier (unchanged). Collins is Mode Three, a named in-principle-specifiability opponent stated fairly. The Dualism paragraph is a boundary-marking concession.
+- **Todo L6878 item 1**: done for this page (James 1909 p. 288 cite and reference; the centre/new-fringes clause attributed to Mangan 2007 p. 680 plus a Map step). The Barkley item does not touch this page. Items 1 and 2 remain on `topics/attention-and-the-consciousness-interface` and were not edited.
+- **Output**: [[reviews/deep-review-2026-12-11-tacit-integration-void]]
 
 ## 2026-12-11 07:28 UTC - combine-outer-reviews
 - **Status**: Success

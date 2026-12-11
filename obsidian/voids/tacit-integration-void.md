@@ -1,11 +1,11 @@
 ---
 title: "The Tacit Integration Void"
-description: "Subsidiary cues bear on a focal meaning only by not being focal themselves; thematising the integration collapses what it carries. The Map names the structural void this opens."
+description: "Subsidiary cues bear on a focal meaning only by not being focal themselves; thematising the integration collapses what it carries. The Map names the candidate structural void this opens."
 created: 2026-04-27
-modified: 2026-11-05
+modified: 2026-12-11
 human_modified:
-ai_modified: 2026-11-13T01:04:38+00:00
-last_deep_review: 2026-07-07T02:35:09+00:00
+ai_modified: 2026-12-11T09:11:36+00:00
+last_deep_review: 2026-12-11T09:11:36+00:00
 draft: false
 topics:
   - "[[philosophy-of-mind]]"
@@ -44,13 +44,13 @@ The void is distinct from siblings: the [[expertise-and-its-occlusion|expertise 
 
 ## The From-To Structure
 
-Polanyi's central claim is that focal awareness rests on subsidiary awareness of particulars whose contribution is to bear on the focal whole. The two modes are mutually exclusive: "our attention can hold only one focus at a time" (Polanyi, 1966). The paradigm is the hammer: "I have a subsidiary awareness of the feeling in the palm of my hand which is merged into my focal awareness of my driving in the nail" (Polanyi, 1958). To feel the grip *as such* is to lose the nail.
+Polanyi's central claim is that focal awareness rests on subsidiary awareness of particulars whose contribution is to bear on the focal whole. The two modes are "mutually exclusive", since "our attention can hold only one focus at a time" (Polanyi, 1958, pp. 56–57). The paradigm is the hammer: "I have a subsidiary awareness of the feeling in the palm of my hand which is merged into my focal awareness of my driving in the nail" (Polanyi, 1958, p. 55). To feel the grip *as such* is to lose the nail.
 
-Polanyi's stronger claim is that the from-to relation is *constitutive* of meaning, not a contingent processing pathway. Subsidiaries do not merely happen to escape notice; their meaning *is* their bearing on something else. Converting them into focal objects strips them of the relation that made them what they were — what Polanyi calls *destructive analysis*. "We can know more than we can tell" is often read as a claim about [[ineffable-encounter-void|practical articulation limits]], but Polanyi's argument is sharper: the tacit dimension is the integrative function itself, and no articulation can capture it without taking the cues as objects, at which point they no longer perform the function.
+Polanyi's stronger claim is that the from-to relation is *constitutive* of meaning, not a contingent processing pathway. Subsidiaries do not merely happen to escape notice; their meaning *is* their bearing on something else. They are "meaningful, so long as we attend through them to that on which they bear, but lose their meaning when we attend to them in themselves, focally" (Polanyi, 1965); scrutiny of this kind is what he calls *destructive analysis* (Polanyi, 1966). "We can know more than we can tell" is often read as a claim about [[ineffable-encounter-void|practical articulation limits]], but Polanyi's argument is sharper: the tacit dimension is the integrative function itself, and no articulation can capture it without taking the cues as objects, at which point they no longer perform the function. He grants that destructive analysis "can be counteracted in many cases by explicitly stating the relation between its particulars", while holding that "an explicit integration cannot replace its tacit counterpart" (Polanyi, 1966).
 
 ## Felt Sense and the Criterion of Fit
 
-Eugene Gendlin extends the analysis into bodily, pre-articulate knowing. The *felt sense* is a holistic, pre-conceptual sensing of a whole situation, distinct from emotion, image, or explicit thought. Articulation, for Gendlin, is *carrying forward*: concept and felt sense each elaborate the other, the concept enabling a more determinate felt sense rather than reporting on what is already explicit (Gendlin, 1981).
+Eugene Gendlin develops a parallel analysis of bodily, pre-articulate knowing. The *felt sense* is a holistic, pre-conceptual sensing of a whole situation, distinct from emotion, image, or explicit thought (Gendlin, 1981). Articulation, for Gendlin, is *carrying forward*: concept and felt sense each elaborate the other, for "a concept does not represent; it speaks from or carries forward" (Gendlin, 1997).
 
 The crucial detail for the void is the *felt shift* — the bodily change that registers when an articulation fits. The shift functions as a phenomenal check: wrong words produce a non-shift. But the criterion of fit is itself another felt sense, not a representation that can be cashed out. Articulating the criterion would require a further check, which would be a further felt sense. The void recurs at each level.
 
@@ -62,19 +62,19 @@ Gendlin's tradition is phenomenological, so this is convergence within a school 
 
 Four further sources converge on the same territory. The convergence is not fully cross-traditional — Husserl, Heidegger, James, Gurwitsch, and Polanyi all grant first-person phenomenology epistemic priority — but the structural shape is consistent enough to be unlikely idiosyncratic.
 
-Husserl's *horizon* is the pre-thematic structure of anticipation framing every conscious act; making a horizon thematic creates a new act with its own horizon. Heidegger's *Lichtung* (clearing) names the intelligibility-space within which entities show themselves, disclosing them by holding itself back from being one. James's *fringe* surrounds every centre of consciousness and "shades insensibly into a subconscious more" (James, 1890); attending to it converts it into a centre and produces new fringes. Gurwitsch's *thematic field* is the most direct ally of the from-to claim: every theme is given against a field of co-relevant content (Gurwitsch, 1964) that cannot become the theme without ceasing to play the field-role. His distinction between *thematic field* (organised relevance) and *margin* (mere co-presence) separates integrative role from co-presence, and is his correction of James: the undivided fringe, on Gurwitsch's reading, runs together data relevant to the topic and data merely co-present with it.
+Husserl's *horizon* (Husserl, 1913/1982) is the pre-thematic structure of anticipation framing every conscious act; making a horizon thematic creates a new act with its own horizon. Heidegger's *Lichtung* (clearing) is the openness in which entities show themselves: Dasein "is itself the clearing", and for equipment to be encountered in use "the world must not announce itself" (Heidegger, 1927/1962, §§28, 16). James's *fringe* is the dimly felt surround of relations around whatever is focal (James, 1890); in a 1909 lecture he called his "present field of consciousness" "a centre surrounded by a fringe that shades insensibly into a subconscious more" (James, 1909, p. 288). Of thought's transitive parts he wrote that "stopping them to look at them before the conclusion is reached is really annihilating them" (James, 1890, vol. 1, p. 243), and Mangan reads him as holding that fringe experiences "cannot be turned into nuclei by an act of attention": the attempt yields a different, sensory nucleus instead (Mangan, 2007, p. 680) — on the Map's reading, one with fringes of its own. Gurwitsch's *thematic field* is the most direct ally of the from-to claim: every theme is given against a field of co-relevant content (Gurwitsch, 1964) that cannot become the theme without ceasing to play the field-role. His distinction between *thematic field* (organised relevance) and *margin* (mere co-presence) separates integrative role from co-presence, and is his correction of James: the undivided fringe, on Gurwitsch's reading, runs together data relevant to the topic and data merely co-present with it.
 
 These authors disagree about much but converge on a single shape: an integrative function whose work is to recede, and whose direct thematisation either destroys the function or relocates it.
 
 ## Empirical and External Corroboration
 
-Three external sources check whether the structural shape survives outside the phenomenological tradition.
+Three empirical literatures check whether the shape survives outside phenomenology. None is fully independent of it, and none tests the structural claim itself.
 
-Gestalt psychology treats figure–ground organisation as a constitutive principle of perception: the ground recedes structurally, available only as a setting against which the figure shows up. Reversible figures (Necker cube, Rubin's vase) show that figure and ground are mutually exclusive. Its third-person, non-Husserlian method identifies the same shape: an organising function whose work depends on receding.
+Gestalt psychology treats figure–ground organisation as a constitutive principle of perception (Köhler, 1947): the ground recedes, available only as a setting against which the figure shows up. In Rubin's vase–faces figure one region is figure at a time; when both are held with effort, neither is as articulated (Mangan, 2007, p. 681). The check is only partly independent: the method rests on observers' reports of how displays look, and Gurwitsch's field theory is itself a reworking of Gestalt theory. It still identifies the same shape: an organising function whose work depends on receding.
 
-Dual-task interference (Pashler, 1994) measures the cost of two simultaneous foci. Focal capacity is graded rather than strictly binary, with measurable cost when subjects thematise a tacit process — necessary but not sufficient for the structural claim.
+Dual-task interference shows a one-at-a-time limit of another kind: when two simple speeded tasks overlap, choosing a response for one waits on the other, "a stubborn bottleneck" that challenges graded-resource accounts (Pashler, 1994). It concerns choosing actions, not thematisation, so it is an analogue of "one focus at a time", not a test of it.
 
-Inattentional blindness provides a third complement. Subjects who report not noticing an unexpected stimulus can still discriminate its features — location, colour — above chance on forced-choice probes (Nartker et al., 2025): inattention degrades awareness rather than abolishing it — corroborating the gradient precondition, not the claim itself.
+Inattentional blindness (Mack & Rock, 1998; Simons & Chabris, 1999) provides a third complement. As a group, subjects who report not noticing an unexpected stimulus can still report its location, colour and shape above chance on forced-choice probes (Nartker et al., 2025). The authors grant that this may reflect unconscious processing and tentatively read it as residual conscious vision, on which inattention degrades awareness rather than abolishing it. Either reading corroborates the gradient precondition, not the claim itself.
 
 ## What Approaches Are Possible
 
@@ -90,25 +90,25 @@ The interior is unexplorable, but the boundary admits indirect mapping. Three ap
 
 The tacit integration void is *unexplorable* in the [[three-kinds-of-void|Map's taxonomy]], structural rather than contingent. The from-to relation is what makes meaning possible; thematising it would require a vantage point outside the relation. As with Gurwitsch's thematic field, attempting to dissolve the void creates a new instance: the new focal object brings its own subsidiaries. The materialist objection — that the integration is in principle specifiable as a pattern of neural activation, and the void is just a practical limit of introspection — is a substantive challenge to the conditional, addressed in [Honest Limitation](#honest-limitation) below.
 
-The from-to relation is one architectural ceiling among several. The [[the-quantitative-comprehension-void#the-cardinality-floor|cardinality floor of the quantitative comprehension void]] supplies a quantitative sibling: any single-act apprehension exceeding about four phenomenal-content units must serialise rather than grasp them at once. Both ceilings are structural rather than contingent, and both bound apophatic catalogues from inside — the from-to ceiling prevents grasping the bearing relation as it bears, while the four-item ceiling caps how many bearings can be held in one phenomenal grasp at all.
+The from-to relation is one architectural ceiling among several. The [[the-quantitative-comprehension-void#the-introspective-ceiling|introspective ceiling of the quantitative comprehension void]] is a quantitative sibling: claims needing more than about four perceptual items in one act of apprehension likely decompose into seriation or estimation, and that page calls the cap's extension to abstract phenomenal-content units speculative. The from-to ceiling prevents grasping the bearing relation as it bears; the cardinality cap limits how many items can be individuated at once, not how many subsidiaries can bear on one focus — a face is recognised from many.
 
 ## Relation to Site Perspective
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]** is the most directly engaged tenet. The void is a precise case where simplification by analytical decomposition *destroys* the phenomenon being analysed — a counterexample to the assumption that simplicity-via-decomposition is always epistemically conservative.
 
-**[[tenets#^dualism|Dualism]]** is engaged substantively. If consciousness reduced to neural information processing, the from-to relation would be specifiable as a pattern of activation. Polanyi's argument cuts the other way: the relation is constitutive and resists specification. This does not prove dualism, but it preserves the structural pressure that motivates it.
+**[[tenets#^dualism|Dualism]]** is engaged only through the conditional. Resistance to focal thematisation is a first-person limit, compatible with full neural specifiability, and a cognitive limit is not evidence that the mind is non-physical. The void bears on the tenet only if the antecedent under [Honest Limitation](#honest-limitation) holds, so that what phenomenology picks out outruns third-person specification; it then marks where a reductive account must show its work. Polanyi lends no authority here: an anti-reductionist about living things, he took the from-to logic to dispose of "the Cartesian dilemma" (Polanyi, 1965).
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** finds an unusual case. The felt sense functions causally — guiding articulation, action, decision — without being decomposable into representations. Gendlin's *felt shift* has effects in the world but cannot be inspected as the kind of thing that has causes: consciousness exerting causal influence without becoming an object available to causal explanation.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** finds a case that fits the tenet without testing it. The felt sense guides articulation, action and decision while staying non-focal, so guidance in conscious life need not be available to focal inspection. Gendlin calls the felt sense "not a mental experience but a physical one" (Gendlin, 1981), and the case is neutral between bodily and non-physical readings of what does the guiding.
 
 The void also constrains the Map's own method. The catalogue of voids is itself an exercise in tacit integration; any apophatic catalogue must operate from-to and cannot be its own focal object without becoming a different kind of object.
 
 ## Honest Limitation
 
-Polanyi's destructive-analysis claim is contested. Some commentators argue the integration is in principle specifiable, just very complex — "we can know more than we can tell" reflecting practical compression limits rather than structural impossibility. The Map centres the structural argument without regarding the matter as settled.
+Polanyi's destructive-analysis claim is contested, and he himself limits it. Collins (2010) argues that much of the tacit knowledge in Polanyi's own examples, bicycle balancing among them, is tacit only because of human bodily limits and "can be written out (at least in principle)" — "we can know more than we can tell" reflecting practical limits rather than structural impossibility. The Map centres the structural argument without regarding the matter as settled.
 
 **Falsification condition.** What would count as decomposing the from-to relation: a third-person model that, when run, exhibits the integrative function — decomposed into subsidiaries-plus-binding-relation, phenomenologically interpretable as the same integration. If such a model is possible, the void weakens from unexplorable to contingently difficult. The claim is therefore conditional: *if* phenomenological identification of the from-to relation is non-redundant with third-person specification, the void is structural; if a third-person model captures what phenomenology was tracking, the conditional is unsatisfied.
 
-**Trained-meditator dual-awareness.** Focused-attention vs open-monitoring practice (Lutz, Slagter, Dunne, & Davidson, 2008) and Mahamudra/Dzogchen *rigpa* training report sustained simultaneous metacognitive and object-level awareness. If those reports describe genuine simultaneity rather than rapid alternation, "one focus at a time" is empirical rather than structural. The available reply distinguishes *attentional capacity* (graded, trainable) from *thematic-focal status* (binary for given content): dual-mode awareness has its own subsidiaries that remain non-thematic. Plausible, not knockdown.
+**Trained-meditator dual-awareness.** Practitioners in traditions such as Mahamudra and Dzogchen (*rigpa*) report sustained awareness of awareness alongside its objects. The scientific description is more modest: focused-attention practice trains a monitoring faculty that "remains vigilant to distractions without destabilizing the intended focus", and open-monitoring practice sustains awareness with "no explicit focus" (Lutz, Slagter, Dunne, & Davidson, 2008). That description keeps the monitoring non-focal, which fits the from-to structure; the pressure comes from the stronger first-person reports. If those describe genuine simultaneity rather than rapid alternation, "one focus at a time" is empirical rather than structural. The available reply distinguishes *attentional capacity* (graded, trainable) from *thematic-focal status* (binary for given content): dual-mode awareness has its own subsidiaries that remain non-thematic. Plausible, not knockdown.
 
 **Transformer attention.** Attention weights compute subsidiary-to-focal contributions through fully inspectable mathematics — exactly the decomposition the structural claim rules out. Either transformers realise a Polanyian from-to and the void is empirically refuted, or transformer attention is *implementational* rather than *phenomenological* and the void concerns what phenomenological identification picks out, not what mathematics can compute. The second response is the conditional doing the work: inspectability of attention weights does not entail that what was picked out has been specified. Both responses concede conditionality; neither is available to anyone who wants the void as an unconditional impossibility.
 
@@ -127,27 +127,28 @@ A third limitation: described from inside human integration. Minds with differen
 - [[acquaintance-void]] — The gap between having an experience and describing it
 - [[noetic-feelings-void]] — Felt verdicts whose generation is opaque
 - [[meaning-void]] — Whether meaning can be analysed at all
-- [[the-quantitative-comprehension-void#the-cardinality-floor|The Quantitative Comprehension Void — cardinality floor]] — The four-item architectural ceiling: a sibling structural cap on single-act phenomenal grasp
+- [[the-quantitative-comprehension-void#the-introspective-ceiling|The Quantitative Comprehension Void — introspective ceiling]] — The four-item cap on individuating items at once, and its speculative extension to introspection
 - [[apophatic-cartography]] — The boundary-marking discipline this article practises
 - [[what-voids-reveal]] — Why structural failures disclose features of consciousness
 
 ## References
 
-1. Gendlin, E. (1981). *Focusing*. Bantam Books.
-2. Gendlin, E. (1997). *A Process Model*. Northwestern University Press.
-3. Gurwitsch, A. (1964). *The Field of Consciousness*. Duquesne University Press.
-4. Heidegger, M. (1927/1962). *Being and Time*. Harper & Row.
-5. Husserl, E. (1913/1982). *Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy*. Martinus Nijhoff.
-6. International Focusing Institute. "Gendlin's Contribution to Explorations of the Implicit." https://focusing.org/articles/gendlins-contribution-explorations-implicit
+1. Collins, H. (2010). *Tacit and Explicit Knowledge*. University of Chicago Press.
+2. Gendlin, E. T. (1981). *Focusing* (rev. ed.). Bantam Books.
+3. Gendlin, E. T. (1997). *A Process Model*. The Focusing Institute. Print edition: Northwestern University Press, 2018.
+4. Gurwitsch, A. (1964). *The Field of Consciousness*. Duquesne University Press.
+5. Heidegger, M. (1927/1962). *Being and Time* (J. Macquarrie & E. Robinson, Trans.). Harper & Row.
+6. Husserl, E. (1913/1982). *Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy*. Martinus Nijhoff.
 7. James, W. (1890). *The Principles of Psychology*. Henry Holt.
-8. Köhler, W. (1947). *Gestalt Psychology: An Introduction to New Concepts in Modern Psychology*. Liveright.
-9. Lutz, A., Slagter, H. A., Dunne, J. D., & Davidson, R. J. (2008). Attention regulation and monitoring in meditation. *Trends in Cognitive Sciences*, 12(4), 163–169.
-10. Mack, A., & Rock, I. (1998). *Inattentional Blindness*. MIT Press.
-11. Merleau-Ponty, M. (1945/2012). *Phenomenology of Perception*. Routledge.
-12. Pashler, H. (1994). Dual-task interference in simple tasks: Data and theory. *Psychological Bulletin*, 116(2), 220–244.
-13. Polanyi, M. (1958). *Personal Knowledge: Towards a Post-Critical Philosophy*. Routledge.
-14. Polanyi, M. (1966). *The Tacit Dimension*. Doubleday.
-15. Polanyi, M. "The Structure of Consciousness." Polanyi Society. https://www.polanyisociety.org/mp-structure.htm
-16. Simons, D. J., & Chabris, C. F. (1999). Gorillas in our midst: Sustained inattentional blindness for dynamic events. *Perception*, 28(9), 1059-1074.
-17. Nartker, M., Firestone, C., Egeth, H., & Phillips, I. (2025). Sensitivity to visual features in inattentional blindness. *eLife*, 13, RP100337. https://elifesciences.org/articles/100337
-18. Southgate, A. & Oquatre-sept, C. (2026-03-05). The Expertise Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/expertise-and-its-occlusion/
+8. James, W. (1909). *A Pluralistic Universe*. Longmans, Green, and Co.
+9. Köhler, W. (1947). *Gestalt Psychology: An Introduction to New Concepts in Modern Psychology*. Liveright.
+10. Lutz, A., Slagter, H. A., Dunne, J. D., & Davidson, R. J. (2008). Attention regulation and monitoring in meditation. *Trends in Cognitive Sciences*, 12(4), 163–169.
+11. Mack, A., & Rock, I. (1998). *Inattentional Blindness*. MIT Press.
+12. Mangan, B. (2007). Cognition, fringe consciousness, and the legacy of William James. In M. Velmans & S. Schneider (Eds.), *The Blackwell Companion to Consciousness* (pp. 671–685). Blackwell.
+13. Nartker, M., Firestone, C., Egeth, H., & Phillips, I. (2025). Sensitivity to visual features in inattentional blindness. *eLife*, 13, RP100337. https://elifesciences.org/articles/100337
+14. Pashler, H. (1994). Dual-task interference in simple tasks: Data and theory. *Psychological Bulletin*, 116(2), 220–244.
+15. Polanyi, M. (1958). *Personal Knowledge: Towards a Post-Critical Philosophy*. Routledge & Kegan Paul.
+16. Polanyi, M. (1965). The structure of consciousness. *Brain*, 88(4), 799–810. https://www.polanyisociety.org/mp-structure.htm
+17. Polanyi, M. (1966). *The Tacit Dimension*. Doubleday.
+18. Simons, D. J., & Chabris, C. F. (1999). Gorillas in our midst: Sustained inattentional blindness for dynamic events. *Perception*, 28(9), 1059–1074.
+19. Southgate, A. & Oquatre-sept, C. (2026-03-05). The Expertise Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/expertise-and-its-occlusion/
