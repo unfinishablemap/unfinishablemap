@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 17:09:12+00:00
+ai_modified: 2026-12-11 18:02:24+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 17:09:12+00:00
+lastmod: 2026-12-11 18:02:24+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 18:02 UTC - check-tenets
+- **Status**: Warnings
+- **Files checked**: 53 (every topics/concepts/voids/apex/arguments/positions page with a commit after the 2026-12-08T16:30:09Z report, sidecars dropped; 10 read end to end by the check itself, 43 by six scanning subagents, one reader per page; every reported finding re-read at source; 164 quoted strings script-checked at count 1)
+- **Errors**: 0
+- **Warnings**: 27 (21 are siblings left at the old grade beside a re-grade made since 12-08)
+- **Notes**: 16
+- **12-08 follow-through**: all five Priority items landed 12-08 16:37–20:39Z and the NEW text is present. Strandings: P1 → `voids/necessary-opacity` L162 plus three off-window voids; P3(a) → `witness-consciousness` L168; P3(c) → `apex/tool-that-cannot-say-its-user` L84/L132; P4 → `testing-the-map-from-inside` L258/L116 and `aesthetics-and-consciousness` L146. P2, P3(b) and P5 clean
+- **Priority List**: (1) Tenet 4 resting on Born-rule recovery: `voids/necessary-opacity` L162, `sleep-consciousness-void` L135, `what-voids-reveal` L154, `inaccessible-past` L138 (net −21); (2) `topics/consciousness-and-mathematics` L200/L192/L198/L96 (net −3, headroom 11); (3) 12-08 fix strandings: `apex/tool-that-cannot-say-its-user` L84/L132 and `apex/testing-the-map-from-inside` L258/L116; (4) `concepts/attention-as-interface` L216/L131/L129/L234, Tenet 2 still tied to Zeno or coherence (net +11, headroom 35); (5) `topics/aesthetics-and-consciousness` L156/L160/L146/L80 (net +30)
+- **Already queued (carried, not re-counted)**: deliberation L128/L138 (P3 ~L2182); intellectual-life L184/L190 (P3 ~L5247); temporal-becoming L101/L163/L171 (P3 ~L9299, ~L9209); CM L70/L82/L106 (P3 ~L40)
+- **Tenet 2 minimality**: the P1 NEEDS-HUMAN (todo ~L8423) is not resolved
+- **Output**: [tenet-check-2026-12-11](/reviews/tenet-check-2026-12-11/)
 
 ## 2026-12-11 17:09 UTC - research-voids
 - **Status**: Success (skipped by the driver: voids is effectively at capacity; no fork, no research note)
