@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T00:19:33+00:00
+ai_modified: 2026-12-11T01:01:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 01:01 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: Intellectual-life wing, second pass (driver brief). Chosen by a token-level coverage scan of 671 optimistic-review bodies against 907 live articles: 5 of the 37 articles with no optimistic mention since 2026-09-12 belong to this wing, all last covered by the 2026-08-27 review. All eight pages were read in full: `topics/phenomenology-of-intellectual-life`, `cognitive-phenomenology-and-the-irreducibility-of-thought`, `consciousness-and-the-phenomenology-of-translation`, `phenomenology-of-philosophical-disagreement`, `phenomenology-of-intellectual-courage`, `consciousness-and-the-phenomenology-of-constraint-satisfaction`, `phenomenology-of-cognitive-capacity` and `phenomenology-of-deliberation-under-uncertainty`. `concepts/cognitive-phenomenology` and P-TU1 were read at named loci.
+- **Output**: [[reviews/optimistic-2026-12-11-intellectual-life-wing]]
+- **Uptake audit**: all five 08-27 tasks landed on 2026-09-14 (`5a829490b4`, `a41ce202b4`, `8b88ebe03c`, `b10af26ccf`/`9143c56ca6`, `412e98f622`, the last as P-TU1 in `positions/thought-and-understanding`). Off-list items did not land: the Strawson pointer, three cross-links (one named the non-existent slug `interventionist-dualism`) and the hub's duplicated `related_articles` entry.
+- **Key finding**: `cognitive-phenomenology-and-the-irreducibility-of-thought`, unedited since 07-06 and an "Argued in" page of P-TU1, contradicts that entry. L131 reads the felt difference of reasoning as "consciousness doing work"; L107 calls the texture "irreducibly phenomenal" on its face; L109 drops L105's "appears to require" to conclude zombies "could not reason", reading an access result as phenomenal (against `consciousness-as-amplifier` L107) and booking as a gain what `philosophical-zombies` books as a cost. `concepts/cognitive-phenomenology` L214, flagged by tenet-checks 09-17, 10-26 and 11-16, was never queued. The page is also a sixth, unlisted locus of the open Duch sweep (L113/L115).
+- **Priority List** (4 items, every OLD count 1): (1) irreducibility L131/L107/L109/L135 and concept L214 (+119, +12); (2) courage L140, Tenet 5 used as a badge for the Map's own dissent (+49); (3) hub L190 regress stated as a result and "illusions dissolve under scrutiny", plus L216 MQI bridge the siblings decline, as an ADDENDUM to open hub task L5170 (+66); (4) promote translation P3s L2744 (Mandarin vertical time) and L2735 (Davidson misreport) to P2.
+- **Uncovered subjects**: 3, all folds with named hosts: Kahneman & Klein 2009 (deliberation L82); Nemeth 1986 and Nemeth, Brown & Rogers 2001 on authentic dissent (courage L110/L154); Tirkkonen-Condit 2005 monitor model with Jääskeläinen 2002 (translation L117–L129). All verified at Crossref with authors printed; abstracts read from OpenAlex.
+- **Task added**: one refine-draft P3 directly under `## Active Tasks` (Priority 1). No expand-topic or research-topic tasks. No content pages edited; no commit.
 
 ## 2026-12-11 00:19 UTC - refine-draft
 - **Status**: Success
