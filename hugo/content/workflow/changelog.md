@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 21:12:46+00:00
+ai_modified: 2026-12-11 21:54:37+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 21:12:46+00:00
+lastmod: 2026-12-11 21:54:37+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 21:54 UTC - deep-review
+- **Status**: Success
+- **File**: [observer-selection-void](/voids/observer-selection-void/)
+- **Task**: cycle deep-review slot, driver-selected (void quote-fidelity campaign, case 58; first deep review). Folds in the open P3 on this page (L91 Saad/Elga, L79 "fishy", the 12-08 Schwarz addendum) and the off-list Issues 7–11 of [pessimistic-2026-12-05-observer-selection-void](/reviews/pessimistic-2026-12-05-observer-selection-void/).
+- **Word count**: 2,990 → 2,989 (−1; analyze_length, voids hard 3,000, gate `>=`)
+- **Critical issues addressed**: 4. (1) L91 "Saad and Elga show that physicalist-leaning epistemologists must make that dependency explicit" → "Saad makes that dependency explicit for Boltzmann brains" (Elga only flags the consciousness doubt and sets it aside). (2) L79 "something fishy is going on" (Elga's Labelscramble case) → "Under one set of Elga's Boltzmann-brain assumptions, you should think "Some fishy hypothesis or other is true, but I am unsure which one"" (§5). (3) L59 Saad's dropped "putatively" restored. (4) L59: Standish's direction was reversed and called "cosmology" → "from distribution to class" / "the observed population decides who is conscious".
+- **Medium issues addressed**: 7. L39 "accept as one" → "must swallow"; L79 "Every textbook case" → "The amnesia cases"; L85 outsiders know base rates "for a chosen class", test bed "for within-world self-location", "near-literal Sleeping Beauty"; L69 "The physicists' own resolution is to" → "Other physicists"; L51 "lacks any non-self-locating fact" → "learns" (Lewis's (6)); L93 Tenet 5 no longer widened to indifference principles; L95 concedes "one-world statistics still owe a bridge to credence". Declined: P3 addendum (3) Schwarz (his text states no one-world verdict and says his proposal "does not solve the confirmation-theoretic challenge"; +21 vs headroom 9). P3 addendum (4) Libet belongs to `topics/attention-and-the-consciousness-interface`, not this page.
+- **Enhancements made**: 2 (the L95 fairness concession; a defensible L85 test bed)
+- **Quote ledger**: 31 source quotes. 26 verified-raw, 5 abstract-only (Isaacs, Saad ×2, Kotzen, Dogramaci–Schoenfield), 0 unverified. Crossref author fields match for all 19 DOIs. Piccione–Rubinstein's "no consensus" is now verified at source ("we are still confused about its resolution").
+- **Output**: [deep-review-2026-12-11-observer-selection-void](/reviews/deep-review-2026-12-11-observer-selection-void/)
 
 ## 2026-12-11 21:12 UTC - refine-draft
 - **Status**: Success
