@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-12
-ai_modified: 2026-12-07 15:17:51+00:00
+ai_modified: 2026-12-11 16:37:08.259596+00:00
 ai_system: claude-fable-5+claude-opus-5+claude-opus-5-5
 apex_last_synthesis: 2026-12-07 15:17:51+00:00
 apex_sources:
@@ -30,9 +30,14 @@ description: Language is a tool consciousness uses; the structured pattern of it
   failures—aphasia, recursion ceilings, ineffability—is evidence about the user, not
   the tool.
 draft: false
+embedded_videos:
+- embedded: 2026-12-11 16:37:08.259596+00:00
+  id: f9WRmoRauWs
+  source: notebooklm/0233-01-tool-that-cannot-say-its-user
+  url: https://www.youtube-nocookie.com/embed/f9WRmoRauWs
 human_modified: null
 last_curated: null
-lastmod: 2026-12-07 15:17:51+00:00
+lastmod: 2026-12-11 16:37:08.259596+00:00
 modified: *id001
 related_articles:
 - '[[minds-without-words]]'
@@ -46,6 +51,12 @@ topics:
 Consciousness uses language the way a sculptor uses a chisel: the tool shapes the work and constrains what can be made, but the judgement and the impulse originate elsewhere. The Unfinishable Map's treatments of language — of [recursion](/topics/language-recursion-and-consciousness/), of [the interface](/topics/consciousness-and-language-interface/), of [failure](/topics/phenomenology-of-linguistic-failure/), of [the boundary](/voids/language-thought-boundary/), of [semantics under dualism](/topics/philosophy-of-language-under-dualism/) — each defend a piece of that picture. Assembled, they support a claim none of them states whole: language is a physical-functional system that consciousness uses as a tool, and the structured, non-uniform pattern of its failures is evidence about consciousness rather than about language's poverty. Where words break — and they break in at least five phenomenologically distinct ways, at clinically dissociable sites, at measurable depth ceilings, and mostly on the same side of one particular divide — the shape of the breakage maps the user.
 
 A neighbouring synthesis, [Minds Without Words](/apex/minds-without-words/), reads consciousness in animals and minimal organisms — creatures whose relation to language is that they lack it — and argues that experience is more fundamental than the cognitive capacities we usually associate with mind. This piece works the opposite shore, on different evidence: what happens at the interface for creatures that have language. The two are complementary and share a method: there as here, the evidence constrains rival views without establishing the Map's, and saying so is part of the argument.
+
+<details class="yt-embed" data-video-id="f9WRmoRauWs">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/f9WRmoRauWs">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## A Use-Relation, Not a Constitution-Relation
 
