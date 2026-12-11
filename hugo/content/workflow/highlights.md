@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 The Map now adds Kahneman and Klein, from rival camps: no subjective marker separates a correct intuition from one made by a flawed heuristic. Gut sense becomes skill only with valid cues and practice with rapid, clear feedback, which a one-off career choice gives too little of.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2131301638002364665  
 **Link**: [phenomenology-of-deliberation-under-uncertainty](/topics/phenomenology-of-deliberation-under-uncertainty/)
 
 ---
