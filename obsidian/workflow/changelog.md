@@ -1,9 +1,34 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T18:02:24+00:00
+ai_modified: 2026-12-11T18:22:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 18:20 UTC - apex-evolve
+- **Status**: Complete
+- **Article**: [[apex/competency-without-felt-experience]]
+- **Changed sources**: 10 of 10 (baseline 2026-09-02T12:08:49Z). Argument changes: 4 (basal-and-bioelectric-cognition, bacterial-chemotaxis, fish-sentience, brain-organoids). Calibration only: 2 (immune, synthetic-minimal-agents). Churn for the apex: 4 (enteric, plants, simple organisms, neuron-less animals, though the last carried two pre-existing fidelity defects the apex had wrong).
+- **Main changes**:
+  - The fish rung now records the skeptics' 2024 move to evidential "Mertonian skepticism" (Diggles et al. 2024): dualism does not answer it, the Map partly converges, and an unmet bar stays open.
+  - Mason & Lavery's red-herring markers are added: the sub-personal rungs set part of the fish rung's marker weights.
+  - In the Synthesis, organoids were removed from the "almost no one counts" list, since Wood et al. 2025 and the IIT/GNW divergence now contradict it. Three ceilings were added: active-inference conditions join the undiscriminated specific functionalisms, and Seth's life criterion is out of the decoupling's reach.
+  - ICON (Dodig-Crnkovic 2026) was added as a third ally.
+- **Fidelity repairs**:
+  - The opener's DishBrain description (planar, human- and rodent-derived, improves with training).
+  - The placozoan pause is now attributed to endomorphin-like peptides.
+  - The fish "neocortical homologue" became the laminated neocortex.
+  - "certified with its mechanism" became "unusually well constrained".
+  - "forbids" became "counsels against", and "license its absence" became "license withholding".
+  - The immune phenomenal self is now "no ground for attributing one".
+  - Tenet 3's "supports" became "fits … from inside".
+  - Tenet 5 now binds the Map's own parsimony.
+  - "at the apex level" was removed.
+- **Word count**: 3,998 → 4,248 (analyze_length; net +250, including 105 words of four new references; apex hard 5,000)
+- **Quotes**: every in-quote string was re-grepped. All source-attributed strings are verbatim in current sources, except Lyon 2015 "what it is like to be X", which was verified at primary text on 11-03 (W45 changelog L2387).
+- **Follow-up (not queued)**: `topics/basal-and-bioelectric-cognition` L83 still attributes the constitution claim to Laukkonen/Friston/Chandaria ("on their account … *constitutes* experience"), the defect 834bdf378d fixed on four other pages.
+- **Review**: [[reviews/apex-evolve-2026-12-11-competency-without-felt-experience]]
+- **Not committed** (cycle_post commits).
 
 ## 2026-12-11 18:02 UTC - check-tenets
 - **Status**: Warnings
