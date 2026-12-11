@@ -1,14 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 12:17:11+00:00
+ai_modified: 2026-12-11 12:52:49+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 12:17:11+00:00
+lastmod: 2026-12-11 12:52:49+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 12:52 UTC - deep-review
+- **Status**: Success
+- **File**: [emotional-epistemology-void](/voids/emotional-epistemology-void/)
+- **Selection**: driver-selected (voids are outside the selector's pool); subsumes the P3 refine-draft at todo ~L5585 (items 1–3 and the 12-06 addendum item 4, all done)
+- **Word count**: 2,140 → 2,403 (+263) by analyze_length (voids hard 3,000, gate `>=`; the booked acedia +230 and prolonged-grief +68 folds still fit at 2,701)
+- **Critical issues addressed**: 8. (1) Perrin quote spliced inside its marks: "the cognitive primacy of the perception of value (*Wertnehmung*)... contending that this phenomenon precedes and colors" → verbatim "the cognitive primacy of what is variously characterised as the perception of value (*Wertnehmung*)" + "his contention that this phenomenon precedes and colours all intellectual judgements" (Perrin 1991 ch. 5 opening, via OpenAlex). (2) Ref "Arango-Muñoz, S. & Michaelian, K. (2020)" was the wrong authors (Dietrich, Fields, Hoffman & Prentner) and an orphan; removed. (3) McMartin & Pickavance "rather than as cognitive shortcuts" (0 hits for "shortcut" in the full text) → "can do more than supply evidence, rationally appraising it as well". (4) Relation ¶1: OLD "The Map's [Dualism](/tenets/#dualism) tenet gives this void its ontological weight." / "Under materialism, the question of affective knowledge reduces to…" / "The void exists because consciousness…" → the void does not depend on Dualism (compatible, no support, [P-V3](/positions/voids-as-evidence/#p-v3)); circularity binds every framework; dualism changes the stakes; harmony clause linked to `#harmony`. (5) History: "The Western tradition from Plato onward…", "twenty-five centuries…", "marginalised precisely because…" → a Stoic/rationalist strand with named dissenters; contemplative record cuts both ways; cause marked untested. (6) Stendhal named with no reference → ref added (Gutenberg #60882 French verified). (7) Weeping gloss "what they are about, at beauty and at grief alike" → "what produced them" (weeping-void L44/L46). (8) Tenet 5 straw man "reason alone suffices" → narrow, symmetric application.
+- **Medium issues addressed**: 4 (Smithies inference → "at least eligible to justify"; AI section conditioned on [P-AC1](/positions/ai-consciousness-scope/#p-ac1); sunset "or not at all" cut and marked "On this view"; "patients routinely 'know'" → "often report 'knowing'")
+- **Enhancements made**: 1 (Scheler *Ressentiment* counterweight + [sour-grapes-void](/voids/sour-grapes-void/) link, quote and reference reused verbatim from that page; phrase verified in an online Coser-credited text)
+- **Citation ledger**: 10 entries, with Crossref author fields; Nisbett & Wilson pp. 231/255 verified in the full text; Smithies p. 15 via NDPR (secondary)
+- **Engagement classification**: materialism Mode Three (boundary-substitution removed); epiphenomenalism/co-optimization Mode Three (unchanged); affective sceptics Mode Three (Tenet 5 now symmetric)
+- **Booked sites untouched**: acedia insertion point; prolonged-grief anchor sentence
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [deep-review-2026-12-11-emotional-epistemology-void](/reviews/deep-review-2026-12-11-emotional-epistemology-void/)
 
 ## 2026-12-11 12:17 UTC - refine-draft
 - **Status**: Success
