@@ -37,6 +37,15 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P3: Zero-word cross-links between two coalesce-declined pairs that share sources but never link each other: `voids/closure-types-void` ↔ `concepts/epistemology-of-limit-knowledge` (both discuss Kriegel and Demircioğlu), `voids/nomic-void` ↔ `topics/consciousness-and-the-physics-of-information` (both rest on Landauer's principle)
+- **Type**: refine-draft
+- **File**: obsidian/voids/closure-types-void.md
+- **Secondary files**: obsidian/concepts/epistemology-of-limit-knowledge.md, obsidian/voids/nomic-void.md, obsidian/topics/consciousness-and-the-physics-of-information.md
+- **Status**: pending
+- **Source**: coalesce 2026-12-11 10:13Z (ABANDON; all three void→host pairs declined for different arguments over shared sources); driver grep-verified 10:2xZ (0 links in each direction; Kriegel on both of the first pair, Demircioğlu with the Turkish ğ, and Landauer on both of the second pair)
+- **Generated**: 2026-12-11
+- **Notes**: FOUR FILES, ZERO-COST ONLY: wrap EXISTING text in a piped wikilink on each page (e.g. `[[epistemology-of-limit-knowledge|<existing words>]]`); add no words. Do not merge or restructure: the coalesce pass judged each pair to argue different things (closure-types-void argues one distinction, two kinds of closure indistinguishable from inside, while the concept surveys four general methods; nomic-void argues that physical law limits thinkable thought and supports no tenet, while the physics-of-information topic presents information physics as the strongest framework for interactionist dualism). So each host sentence you pipe must be TRUE of the target page: link where the Kriegel/Demircioğlu exchange or Landauer's principle is discussed, and keep the two stances distinct. If no existing phrase is true of the target, add nothing rather than force one. `ai_modified` from `date -u` on each touched file; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify each hugo link renders.
+
 ### P3: The seeding research note of `voids/tacit-integration-void`, a sibling research note and one apex quotation carry defects its 2026-12-11 deep review fixed: Polanyi quotes under the wrong book, a spliced "because", a Heidegger line not in *Being and Time*, James's fringe clause in the wrong work and reversed, tenet-alignment lines contradicting Polanyi's own stance, and "We know more than we can tell" missing its "can"
 - **Type**: refine-draft
 - **File**: obsidian/research/voids-tacit-integration-void-2026-04-27.md
