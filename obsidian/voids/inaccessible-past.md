@@ -2,9 +2,9 @@
 title: "The Inaccessible Past"
 description: "Past conscious states are structurally inaccessible at every scale — within a lifetime, across historical epochs, and at the limit of qualia themselves. Memory reconstructs rather than retrieves; if consciousness has a history, its modern form projects itself onto past forms it cannot re-enter."
 created: 2026-01-29
-modified: 2026-11-16
+modified: 2026-12-11
 human_modified: null
-ai_modified: 2026-11-16T18:13:23+00:00
+ai_modified: 2026-12-11T20:10:30+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -135,7 +135,7 @@ The thesis would require revision if direct past-state access proved possible; i
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** is illustrated by the active role consciousness plays in memory, though the illustration does not establish the tenet. The present self does not passively receive stored information — it constructs, selects, and distorts. The tempting inference is that a causally inert consciousness would leave the present self's needs unable to shape neural reconstruction; but on physicalism those needs *are* neural states, so reconstructive memory is what a physical system modelling its own current goals would produce anyway. What the void supplies is the shape the tenet takes if it holds: past experience constrains present reconstruction; present consciousness selects which patterns to activate — a reading the Map holds on the strength of its tenets, not of the void.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** focuses the question. Memory presupposes a single actual past. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality]] can secure branch-local pastness, but the Map's stronger reading is that the past is genuinely one-branch-only — and the cross-branch personal-identity relation MWI's Born-rule recovery requires is unavailable to thread the past self across branch-alternatives. "Why am I this person now rather than that person then?" parallels "why this branch?" The historical layer reinforces indexical stakes: consciousness is bound not just to *this body* but to *this historical moment*.
+**[[tenets#^no-many-worlds|No Many Worlds]]** focuses the question. Memory presupposes a single actual past. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality]] can secure branch-local pastness, but the Map's stronger reading, that the past is genuinely one-branch-only, rests on its indexical objection, not on Everettian probability. "Why am I this person now rather than that person then?" parallels "why this branch?" The historical layer reinforces indexical stakes: consciousness is bound not just to *this body* but to *this historical moment*.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies directly. The simple assumption — memory is a window to the past, vivid remembering means genuine access — is almost certainly wrong. The simplest reading of ancient texts is likewise that ancient people had consciousness just like ours and merely lacked our vocabulary. Both are paths of least explanatory cost; both may be wrong. Parsimony, applied to consciousness across time, may systematically favour the familiar over the true. The Map's own framework is itself historically situated — future consciousness may find this dualist, introspection-respecting approach as alien as we find the bicameral mind. The historical layer is uniquely unsettling: it questions not just what we can know but whether our *kind* of knowing is permanent.
 

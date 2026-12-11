@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-28
-ai_modified: 2026-11-18 21:05:13+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2
+ai_modified: 2026-12-11 20:10:30+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
 - /voids/limits-reveal-structure/
@@ -17,7 +17,7 @@ concepts:
 - '[[self-and-self-consciousness]]'
 - '[[edge-states-and-void-probes]]'
 created: 2026-01-16
-date: &id001 2026-11-18
+date: &id001 2026-12-11
 description: 'Cognitive limits are doubly informative: their shape reveals mental
   architecture, while the void catalogue''s clustering counts as framework-internal
   coherence, not evidence for dualism.'
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 07:37:35+00:00
-lastmod: 2026-11-18 21:05:13+00:00
+lastmod: 2026-12-11 20:10:30+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -155,7 +155,7 @@ Both arguments connect to each of the Map's [tenets](/tenets/).
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** sits where phenomenal core meets framework reflexivity, which helps explain why the interaction mechanism resists articulation. The mechanism debt is real and is not discharged by classifying it as a void.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** connects through indexicality. [Branch-relative indexicality](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) can secure the branch-local fact that *this* questioning is occurring; the Map's stronger reading is that questioning is genuinely one-branch-only, and that the cross-branch personal-identity relation MWI's Born-rule recovery requires is unavailable.
+**[No Many Worlds](/tenets/#no-many-worlds)** connects through indexicality. [Branch-relative indexicality](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) can secure the branch-local fact that *this* questioning is occurring; the Map's stronger reading, that questioning is genuinely one-branch-only, rests on its indexical objection, not on Everettian probability.
 
 If the voids reveal cognitive architecture, three implications follow on the methodological argument alone:
 

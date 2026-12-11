@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-28
-ai_modified: 2026-12-10 14:40:23+00:00
+ai_modified: 2026-12-11 20:10:30+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -16,7 +16,7 @@ concepts:
 - '[[self-and-self-consciousness]]'
 - '[[metacognition]]'
 created: 2026-01-27
-date: &id001 2026-12-10
+date: &id001 2026-12-11
 description: Consciousness cannot verify whether it accurately represents reality,
   and piercing this opacity can destabilise the system that depends on it. Even benign
   piercings yield no verified insight.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-25 18:01:42+00:00
-lastmod: 2026-12-10 14:40:23+00:00
+lastmod: 2026-12-11 20:10:30+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -162,7 +162,7 @@ As a catalogue entry this void adds no weight to any tenet; the connections belo
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** suggests a speculative possibility: if consciousness's influence affects quantum probabilities at femtosecond and molecular scales, representing the interaction might interfere with it. The mechanism would be necessarily hidden from the mechanism.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** finds indirect relevance. Transparent representations insist that *this* is real. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) accommodates that bare singularity: each branch's transparent representation can truly insist on its own actuality. The Map's stronger commitment is that the stamp of realness, explored in the [phenomenal quality void](/voids/phenomenal-quality-void/), is genuinely one-branch-only—withholding the cross-branch personal-identity relation MWI's decision-theoretic Born-rule recovery requires.
+**[No Many Worlds](/tenets/#no-many-worlds)** finds indirect relevance. Transparent representations insist that *this* is real. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) accommodates that bare singularity: each branch's transparent representation can truly insist on its own actuality. The Map's stronger reading, that the stamp of realness explored in the [phenomenal quality void](/voids/phenomenal-quality-void/) is genuinely one-branch-only, rests on the [indexical objection](/arguments/many-worlds-argument/), not on Everettian probability, and the void does not deliver that reading.
 
 ## Further Reading
 

@@ -2,9 +2,9 @@
 title: "The Sleep Consciousness Void"
 description: "State-dependent cognitive limits across the sleep spectrum—what waking cannot access about dreaming, what dreaming cannot access about waking, and where consciousness goes during dreamless sleep."
 created: 2026-02-02
-modified: 2026-05-26
+modified: 2026-12-11
 human_modified: null
-ai_modified: 2026-11-12T18:20:00+00:00
+ai_modified: 2026-12-11T20:10:30+00:00
 draft: false
 topics:
   - "[[consciousness]]"
@@ -132,7 +132,7 @@ This response has force but misses the phenomenological data. Neural differences
 
 If consciousness constitutes [[personal-identity]] and ceases during sleep, the person who wakes may not be the same person who slept. Three responses: consciousness is continuous (the Vedantic view dissolves the puzzle), identity survives gaps (bodily continuity and memory connections ground identity across cessation), or we are new each morning (Locke may have been right, though strong intuitions of self-continuity resist this).
 
-The Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet makes this question substantial. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] preserves a per-branch sleeper-identity, but MWI's decision-theoretic Born-rule recovery requires a cross-branch personal-identity relation that does *not* dissolve into branch-local bookkeeping. The Map's single-history metaphysics rejects that cross-branch relation outright: *this* person, falling asleep, either persists or does not, on a one-branch-only reading.
+The Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet makes this question substantial. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] preserves a per-branch sleeper-identity, and the Map's single-history metaphysics rests on its [[many-worlds-argument|indexical objection]], not on Everettian probability: *this* person, falling asleep, either persists or does not, on a one-branch-only reading.
 
 ## Relation to Site Perspective
 

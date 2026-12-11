@@ -2,10 +2,10 @@
 title: "Necessary Opacity"
 description: "Consciousness cannot verify whether it accurately represents reality, and piercing this opacity can destabilise the system that depends on it. Even benign piercings yield no verified insight."
 created: 2026-01-27
-modified: 2026-12-10
+modified: 2026-12-11
 human_modified:
  null
-ai_modified: 2026-12-10T14:40:23+00:00
+ai_modified: 2026-12-11T20:10:30+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -159,7 +159,7 @@ As a catalogue entry this void adds no weight to any tenet; the connections belo
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** suggests a speculative possibility: if consciousness's influence affects quantum probabilities at femtosecond and molecular scales, representing the interaction might interfere with it. The mechanism would be necessarily hidden from the mechanism.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** finds indirect relevance. Transparent representations insist that *this* is real. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] accommodates that bare singularity: each branch's transparent representation can truly insist on its own actuality. The Map's stronger commitment is that the stamp of realness, explored in the [[phenomenal-quality-void|phenomenal quality void]], is genuinely one-branch-only—withholding the cross-branch personal-identity relation MWI's decision-theoretic Born-rule recovery requires.
+**[[tenets#^no-many-worlds|No Many Worlds]]** finds indirect relevance. Transparent representations insist that *this* is real. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] accommodates that bare singularity: each branch's transparent representation can truly insist on its own actuality. The Map's stronger reading, that the stamp of realness explored in the [[phenomenal-quality-void|phenomenal quality void]] is genuinely one-branch-only, rests on the [[many-worlds-argument|indexical objection]], not on Everettian probability, and the void does not deliver that reading.
 
 ## Further Reading
 

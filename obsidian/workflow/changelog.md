@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T18:39:22+00:00
+ai_modified: 2026-12-11T20:11:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 20:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/necessary-opacity]] (plus [[voids/sleep-consciousness-void]], [[voids/what-voids-reveal]], [[voids/inaccessible-past]])
+- **Task**: [[reviews/tenet-check-2026-12-11]] Priority List item 1 (W1). Each page rested its Tenet 4 one-branch reading on the cross-branch personal-identity relation MWI's decision-theoretic Born-rule recovery "requires", which [[research/everettian-wrong-place-bridge-2026-12-08]] L188 withdraws ("The Map therefore cannot claim the bridge requires identity"). Each clause now rests on the indexical objection, not on Everettian probability, following the landed `transit-void` L194 fix (`ccda125017`). Each OLD was asserted at count 1 in its own file and 0 in the other three before replacement.
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted tenet-check package
+- **Word counts** (analyze_length; voids hard 3,000, gate `>=`): necessary-opacity 2,970 → 2,977 (+7); sleep-consciousness-void 2,946 → 2,934 (−12); what-voids-reveal 3,026 → 3,022 (−4; still over hard, did not grow); inaccessible-past 2,959 → 2,948 (−11). Net −20.
+- **Changes**:
+  - (a) necessary-opacity L162: "stronger commitment … withholding the cross-branch personal-identity relation MWI's decision-theoretic Born-rule recovery requires" → "stronger reading, that the stamp of realness … is genuinely one-branch-only, rests on the [[many-worlds-argument|indexical objection]], not on Everettian probability, and the void does not deliver that reading". One deviation from the report's NEW: its final "it" → "that reading" (+1), because "it" could resolve to "the indexical objection" or "the stamp of realness".
+  - (b) sleep-consciousness-void L135: "but MWI's decision-theoretic Born-rule recovery requires … rejects that cross-branch relation outright:" → "and the Map's single-history metaphysics rests on its [[many-worlds-argument|indexical objection]], not on Everettian probability:" (report NEW verbatim; the colon clause stands).
+  - (c) what-voids-reveal L154: "the Map's stronger reading is that questioning … and that the cross-branch personal-identity relation MWI's Born-rule recovery requires is unavailable" → "the Map's stronger reading, that questioning is genuinely one-branch-only, rests on its indexical objection, not on Everettian probability" (report NEW verbatim).
+  - (d) inaccessible-past L138: "… one-branch-only — and the cross-branch personal-identity relation MWI's Born-rule recovery requires is unavailable to thread the past self across branch-alternatives" → "… one-branch-only, rests on its indexical objection, not on Everettian probability" (report NEW verbatim). The next sentence ("Why am I this person now…") now states the objection the clause names.
+- **Checks**: pronoun and next-sentence check passed in all four; no "This is not X. It is Y."; no "load-bearing"; no epiphenomenalist concession; no other Born-rule or cross-branch wording in any of the four files. `ai_system` gained `claude-opus-5-5` only on what-voids-reveal (already present in the other three).
+- **Left untouched (per report)**: hub `concepts/many-worlds` L73–82 (owned by the P3 ~L7292 task); necessary-opacity L154 and L160 (report Notes 1–2). The report's coordination line for the P3 task (also carry `diverging-worlds-everettianism` L56, Note 15) was NOT added: this fork was told not to edit todo.md. It is left for the driver.
+- **Published**: yes
 
 ## 2026-12-11 18:39 UTC - tune-system
 - **Status**: Success (skipped by the driver: the 30-day minimum age has not elapsed; no fork, no report)

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-11-12 18:20:00+00:00
+ai_modified: 2026-12-11 20:10:30+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -15,7 +15,7 @@ concepts:
 - '[[sleep-and-consciousness]]'
 - '[[witness-consciousness]]'
 created: 2026-02-02
-date: &id001 2026-05-26
+date: &id001 2026-12-11
 description: State-dependent cognitive limits across the sleep spectrum—what waking
   cannot access about dreaming, what dreaming cannot access about waking, and where
   consciousness goes during dreamless sleep.
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-14 17:15:32+00:00
-lastmod: 2026-11-12 18:20:00+00:00
+lastmod: 2026-12-11 20:10:30+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -136,7 +136,7 @@ This response has force but misses the phenomenological data. Neural differences
 
 If consciousness constitutes [personal-identity](/topics/personal-identity/) and ceases during sleep, the person who wakes may not be the same person who slept. Three responses: consciousness is continuous (the Vedantic view dissolves the puzzle), identity survives gaps (bodily continuity and memory connections ground identity across cessation), or we are new each morning (Locke may have been right, though strong intuitions of self-continuity resist this).
 
-The Map's [No Many Worlds](/tenets/#no-many-worlds) tenet makes this question substantial. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) preserves a per-branch sleeper-identity, but MWI's decision-theoretic Born-rule recovery requires a cross-branch personal-identity relation that does *not* dissolve into branch-local bookkeeping. The Map's single-history metaphysics rejects that cross-branch relation outright: *this* person, falling asleep, either persists or does not, on a one-branch-only reading.
+The Map's [No Many Worlds](/tenets/#no-many-worlds) tenet makes this question substantial. [Branch-relative indexicality (Saunders/Wallace)](/concepts/many-worlds/#mwis-branch-relative-indexicality-reply) preserves a per-branch sleeper-identity, and the Map's single-history metaphysics rests on its [indexical objection](/arguments/many-worlds-argument/), not on Everettian probability: *this* person, falling asleep, either persists or does not, on a one-branch-only reading.
 
 ## Relation to Site Perspective
 
