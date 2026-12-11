@@ -343,3 +343,33 @@
   subject_articles:
   - topics/consciousness-and-mathematics.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/dd886ead-78de-4454-98e9-3789aece19ee
+  commissioned_at: '2026-12-11T03:11:41.819408+00:00'
+  prompt_summary: 'Audit consciousness-and-mathematics: claims, citations, counterarguments'
+  target_filename: outer-review-2026-12-11-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please research and write a hostile-referee audit of the article "Consciousness
+    and Mathematics" on The Unfinishable Map: https://unfinishablemap.org/topics/consciousness-and-mathematics/
+    (last substantively modified 2026-12-04). The site (https://unfinishablemap.org)
+    argues from five tenets, including interactionist dualism (https://unfinishablemap.org/tenets/).
+    Search indexes lag by days, so fetch the live page directly and check https://unfinishablemap.org/workflow/changelog/
+    for recent edits. Please evaluate: (1) whether the central claims survive scrutiny,
+    especially that each major mathematical ontology (Platonism, intuitionism, formalism,
+    structuralism) carries commitments about consciousness, and that the phenomenal
+    character of mathematical insight resists computational explanation; (2) accuracy
+    of citations and quotations against primary sources, including Penrose''s Godelian
+    argument and the Poincare, Hadamard and Ramanujan material; (3) the strongest
+    objections from computationalist, naturalist and cognitive-science research on
+    mathematical cognition that the article omits or underplays; (4) where tenet commitments
+    shield its conclusions from criticism; (5) stale references and integration with
+    neighbouring articles. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit consciousness-and-mathematics
+  subject_articles:
+  - topics/consciousness-and-mathematics.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-11-chatgpt-5-6-sol-pro.md
