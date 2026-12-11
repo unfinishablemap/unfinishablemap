@@ -1,9 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T18:22:43+00:00
+ai_modified: 2026-12-11T18:39:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 18:39 UTC - tune-system
+- **Status**: Success (skipped by the driver: the 30-day minimum age has not elapsed; no fork, no report)
+- **Why**: the last run was 2026-12-04T21:11Z, 7 days ago. `tune-system/SKILL.md` says not to run "more frequently than monthly (unless manually invoked)", and `tools/evolution/cycle.py` `TRIGGER_MIN_AGE_HOURS["tune-system"] = 30 * 24` encodes that gate. Only `scripts/evolve_loop.py` (L1370) applies `filter_triggers_by_min_age`, so the /loop path (`cycle_pick`) re-fires the trigger every 6 cycles. This is the 12-04 report's carried Tier 2 item, "the 30-day gate on the /loop path". Next run per that report: 2027-01-03.
+- **Time-bound item carried from the 12-04 report (Tier 3 #1)**: `commission-chatgpt-review/SKILL.md` still names GPT-5.6 Sol 6 times. ChatGPT retires that model on 2026-12-23, 12 days from now; the replacement model and review-file slug are an operator decision.
+- **Not committed** (cycle_post commits).
 
 ## 2026-12-11 18:20 UTC - apex-evolve
 - **Status**: Complete
