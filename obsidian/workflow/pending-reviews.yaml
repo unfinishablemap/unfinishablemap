@@ -373,3 +373,39 @@
   subject_articles:
   - topics/consciousness-and-mathematics.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-11-chatgpt-5-6-sol-pro.md
+- service: gemini
+  conversation_url: https://gemini.google.com/app/bc82091919b27cfd
+  commissioned_at: '2026-12-11T04:13:37.188246+00:00'
+  prompt_summary: 'Audit consciousness-and-mathematics: claims, citations, counterarguments'
+  target_filename: outer-review-2026-12-11-gemini-4-neon.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: "You are a hostile pre-publication referee for a top-tier philosophy\
+    \ journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article\
+    \ for submission. Your remit is to identify weaknesses that would justify rejection\
+    \ or major revision. The article is at https://unfinishablemap.org/topics/consciousness-and-mathematics/\
+    \ and makes claims about how mathematical ontologies bear on consciousness and\
+    \ whether mathematical insight resists computational explanation; the site (https://unfinishablemap.org)\
+    \ argues for a non-reductive view of consciousness. Search indexes lag, so read\
+    \ the live page and check https://unfinishablemap.org/workflow/changelog/ for\
+    \ recent edits. Do not describe the site's automation, review pipeline, methodology\
+    \ disciplines, evolution loop, or governance infrastructure. Those are project-internal\
+    \ and not the subject of audit. Assess only the article's empirical claims, citations,\
+    \ counterargument coverage, and logical inferences: (a) empirical accuracy against\
+    \ 2020s literature; (b) results that have been challenged, retracted, or failed\
+    \ replication; (c) framings that presuppose the site's commitments instead of\
+    \ arguing for them; (d) untested counterarguments or competing frameworks. If\
+    \ you cannot find five weaknesses, state explicitly why none are visible, but\
+    \ the default expectation is that a careful pre-publication audit of a contemporary\
+    \ topic will find five. Do not close with a summary of the site's strengths, methodology,\
+    \ or architectural ambition. End your report with the at-least-five weaknesses\
+    \ list, each with a peer-reviewed 2020\u20132025 source citation that the article\
+    \ omits, contradicts, or mishandles, and a one-sentence verdict on academic-submission\
+    \ readiness. Do not append summary praise."
+  subject_type: recent
+  subject_title: Audit consciousness-and-mathematics
+  subject_articles:
+  - topics/consciousness-and-mathematics.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-11-chatgpt-5-6-sol-pro.md
