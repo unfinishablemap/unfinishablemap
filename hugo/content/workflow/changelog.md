@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11 16:10:05+00:00
+ai_modified: 2026-12-11 16:41:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-11'
-lastmod: 2026-12-11 16:10:05+00:00
+lastmod: 2026-12-11 16:41:50+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-11 16:41 UTC - check-links
+- **Status**: Success (trigger; checker exit 1 is the standing redirect-blind baseline, not a regression)
+- **Counts**: total 424 · content 0 · workflow 418 · research 6 · redirect-covered 376 · fixed 0. Identical to the 12-07 profile (424 / 376 / 48).
+- **Crawler**: `.claude/skills/check-links/scripts/check_links.py`, own ephemeral server, 67 s (sync beforehand was a no-op). 424 broken from 44 source pages (workflow 38, research 6), all 404. 376 are covered by `hugo/static/_redirects` (all 6 research hits among them). 48 are dead with no rule, all on workflow pages: 10 on `workflow/todo`, 38 on `workflow/archive/`.
+- **Source-anchored audit** (the crawler reports each dead URL once, under its first referrer): fresh `hugo` build into a scratch dir (11,137 pages); every internal `<a href>` on content-section pages (topics, concepts, voids, apex, positions, arguments, tenets), including hard-coded `unfinishablemap.org` URLs. 68,664 links, 0 dead.
+- **Anchors**: the crawler strips fragments, so these come from the audit only. 9,872 anchor links from content sections, all resolve against the target page's rendered ids (0 misses). Source spot check of the 46 anchored wikilinks added to content since 12-07 14:13Z: all resolve by heading text, explicit `{#id}` or block ref (e.g. today's `philosophical-zombies#the-interactionist-escape` → "The Interactionist Escape" L159; `inheritance-problem-for-the-psychophysical-law#harmony` → explicit `{#harmony}` L64).
+- **Fixes**: none (no content-page link defect found).
+- **Not committed** (cycle_post commits).
 
 ## 2026-12-11 16:10 UTC - refine-draft
 - **Status**: Success
