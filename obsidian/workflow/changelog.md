@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T21:54:37+00:00
+ai_modified: 2026-12-11T22:10:27+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-11 22:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-mathematics]]
+- **Task**: [[reviews/tenet-check-2026-12-11]] Priority List item 2 (W2): tenet section L200/L192/L198 and L96, siblings of the day's re-grades (`9859a14984` L108, `7c1391e449` L198, the 11:45Z "the Map holds" pass).
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted tenet-check package
+- **Word count**: 3,988 → 3,985 (−3; analyze_length, topics hard 4,000, gate `>=`; headroom 14, so the queued coherence P3 (≤ +8) and Hadamard-title P3 (~+3) still fit at ≤ 3,996)
+- **Changes**:
+  - (a) L200 (Occam, −1): "but only by leaving the access problem unsolved and the phenomenology unexplained." → "but only, on the Map's reading, by leaving the phenomenology unexplained." L108 now says "Dualism does not solve the access problem either", so the tenet paragraph no longer charges physicalism alone with a cost dualism shares.
+  - (b) L192 (Bidirectional, +8): "…consciousness causally influences behaviour." → "…consciousness causally influences behaviour, unless an [[tenets#^tenet-3-epiphenomenalism|epiphenomenalist parallel]] produces the same effects." `tenets.md` L101 grants the parallel reply. Epiphenomenalism is named as an open alternative, not conceded.
+  - (c) L198 (No Many Worlds, −12): dropped "and the phenomenology of choice presupposes that the unchosen paths remain unchosen" (each branch's mathematician leaves its own unchosen paths unchosen; same move removed at `temporal-consciousness-structure-and-agency` L255 on 12-09). The paragraph rests on the indexical objection alone. No Born-rule or cross-branch-identity premise.
+  - (d) L96 (Dualism, +2): "is a phenomenal fact that rule-following cannot accommodate" → "is a phenomenal fact the Map holds rule-following cannot accommodate".
+- **Engagement classification**: epiphenomenalist (L192): Mode Three; the conditional now marks the parallel reply as a framework-boundary alternative rather than implying refutation. Physicalist (L200): Mode Three; the explanatory shortfall is flagged as the Map's reading.
+- **Checks**: OLD count 1 each before editing, NEW count 1 after. Pronouns and next sentences: (a) ends its paragraph; (b) "On the Map's view, the aesthetic criterion…" stands; (c) "If such choices supervene…" still points at the list of choices, and "the alternatives" are the unchosen problems, strategies and frameworks; (d) the `([discussed further below](#understanding-vs-verification))` link stays inside the sentence. Re-reading the tenet section L186–L202: the zombie reply (L188) and the Tenet 2 paragraph (L196) are unchanged. L70, L80, L82, L106, L108 and L110 were not touched (diff hunks: L7, L96, L192, L198, L200 only).
+- **ai_system**: unchanged (`claude-opus-5-5` already present).
+- **Published**: yes
 
 ## 2026-12-11 21:54 UTC - deep-review
 - **Status**: Success

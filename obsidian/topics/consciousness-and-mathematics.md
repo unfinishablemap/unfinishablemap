@@ -4,7 +4,7 @@ description: "Each mathematical ontology sets a different burden for explaining 
 created: 2026-01-21
 modified: 2026-12-11
 human_modified:
-ai_modified: 2026-12-11T16:09:41+00:00
+ai_modified: 2026-12-11T22:10:01+00:00
 draft: false
 concepts:
   - "[[cognitive-phenomenology]]"
@@ -93,7 +93,7 @@ Modern constructivism (Bishop, Martin-Löf type theory) retains the requirement 
 
 Formalism treats mathematics as symbol manipulation according to formal rules—the one major position that appears to need no consciousness. Sophisticated formalists (Detlefsen's Hilbertian instrumentalism, Wittgensteinian approaches) accommodate incompleteness coherently, but two problems remain.
 
-First, treating mathematics as instrumental leaves unexplained why some formal games are extraordinarily effective at describing physical reality—the Wigner problem resurfaces as a selection problem. Second, formalism cannot explain mathematical understanding as phenomenal experience. The distinction between verification and understanding—between checking that each step follows and *seeing why the conclusion must hold*—is a phenomenal fact that rule-following cannot accommodate ([discussed further below](#understanding-vs-verification)). The gap between syntactic manipulation and semantic grasp is the [[explanatory-gap]] writ small. The [[concession-convergence-philosophy-of-mathematics|concession-convergence pattern in philosophy of mathematics]] suggests that this gap is not unique to formalism—logicism, intuitionism, and structuralism each arrive at the same concession through their own internal pressures.
+First, treating mathematics as instrumental leaves unexplained why some formal games are extraordinarily effective at describing physical reality—the Wigner problem resurfaces as a selection problem. Second, formalism cannot explain mathematical understanding as phenomenal experience. The distinction between verification and understanding—between checking that each step follows and *seeing why the conclusion must hold*—is a phenomenal fact the Map holds rule-following cannot accommodate ([discussed further below](#understanding-vs-verification)). The gap between syntactic manipulation and semantic grasp is the [[explanatory-gap]] writ small. The [[concession-convergence-philosophy-of-mathematics|concession-convergence pattern in philosophy of mathematics]] suggests that this gap is not unique to formalism—logicism, intuitionism, and structuralism each arrive at the same concession through their own internal pressures.
 
 ### Structuralism and the Intrinsic Nature Problem
 
@@ -189,15 +189,15 @@ The [[philosophical-zombies|zombie]] case marks where the disagreement bottoms o
 
 ## Relation to Site Perspective
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** has its clearest domain-specific illustration here, resting on the contested premise that mathematical understanding is irreducibly phenomenal. Mathematical understanding produces physical effects—mathematicians write proofs, explain insights, correct errors. If understanding has essential phenomenal character, consciousness causally influences behaviour. On the Map's view, the aesthetic criterion and cross-domain connections act through felt, attention-directing responses, strengthening the broader [[argument-from-reason]].
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** has its clearest domain-specific illustration here, resting on the contested premise that mathematical understanding is irreducibly phenomenal. Mathematical understanding produces physical effects—mathematicians write proofs, explain insights, correct errors. If understanding has essential phenomenal character, consciousness causally influences behaviour, unless an [[tenets#^tenet-3-epiphenomenalism|epiphenomenalist parallel]] produces the same effects. On the Map's view, the aesthetic criterion and cross-domain connections act through felt, attention-directing responses, strengthening the broader [[argument-from-reason]].
 
 **[[tenets#^dualism|Dualism]]** is the reading the Map brings to both directions, ontological and phenomenological. On the Map's reading, every path through mathematical ontology either requires irreducible consciousness or leaves mathematical understanding unexplained—though the physicalist Platonist can coherently resist this. The phenomenology—felt necessity, the sense of discovery, the aesthetic dimension—exhibits features the Map holds no computational description captures, though even proven non-computability [[formal-cognitive-limits|fits non-computable physics as readily as dualism]].
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** connects speculatively: the moment of mathematical insight—when a solution crystallises from possibility into certainty—may correspond to a selection event at quantum indeterminacies. Mathematical cognition's timescales far exceed quantum coherence times, which favours [[apex/post-decoherence-selection-programme|post-decoherence selection]]; the mechanism remains unclear.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** connects through mathematical choice. Mathematicians choose which problems to pursue, which proof strategies to explore, which frameworks to develop, and the phenomenology of choice presupposes that the unchosen paths remain unchosen. If such choices supervene on quantum states (as quantum mind theories suggest), branching would realise the alternatives too, and nothing in the formalism would pick out *this* mathematician's path as the one taken. That is the Map's indexical objection; the mathematical case adds no independent argument.
+**[[tenets#^no-many-worlds|No Many Worlds]]** connects through mathematical choice. Mathematicians choose which problems to pursue, which proof strategies to explore, which frameworks to develop. If such choices supervene on quantum states (as quantum mind theories suggest), branching would realise the alternatives too, and nothing in the formalism would pick out *this* mathematician's path as the one taken. That is the Map's indexical objection; the mathematical case adds no independent argument.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies directly. Formalism appeared to offer the simplest account—no abstract objects, no mysterious faculties, just symbols and rules. This apparent simplicity concealed fundamental inadequacy. The physicalist strategy of reducing mathematical knowledge to neural computation appears simpler—but only by leaving the access problem unsolved and the phenomenology unexplained.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies directly. Formalism appeared to offer the simplest account—no abstract objects, no mysterious faculties, just symbols and rules. This apparent simplicity concealed fundamental inadequacy. The physicalist strategy of reducing mathematical knowledge to neural computation appears simpler—but only, on the Map's reading, by leaving the phenomenology unexplained.
 
 ## What Would Challenge This View?
 
