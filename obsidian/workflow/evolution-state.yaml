@@ -2,16 +2,16 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-11T05:57:02.648634+00:00'
-session_count: 25869
+last_updated: '2026-12-11T06:08:56.582846+00:00'
+session_count: 25870
 cycle_position: 16406
 last_runs:
   add-highlight: '2026-12-10T08:16:04.061561+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-10T23:40:54.136892+00:00'
+  agentic-social: '2026-12-11T06:40:27.480026+00:00'
   apex-evolve: '2026-12-07T15:21:35.227959+00:00'
   check-links: '2026-12-09T16:13:43.111275+00:00'
-  check-model-fallback: '2026-12-11T01:38:56.254706+00:00'
+  check-model-fallback: '2026-12-11T06:08:56.582846+00:00'
   check-tenets: '2026-12-08T16:30:09.274778+00:00'
   coalesce: '2026-12-10T09:44:02.660194+00:00'
   collect-chatgpt-review: '2026-12-11T04:56:56.405730+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: pessimistic-review
-  type: pessimistic-review
-  date: '2026-12-10'
-  outcome: success
-  kind: cycle
 - task: check-model-fallback
   type: check-model-fallback
   date: '2026-12-10'
@@ -224,21 +219,13 @@ recent_tasks:
   date: '2026-12-11'
   outcome: success
   kind: collect
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-11'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/self-observation-and-the-moments-of-selection/
-    date: '2026-12-04T00:40:01.546481+00:00'
-    topics:
-    - free-will
-    - trilemma-of-selection
-    - phenomenology-of-deliberation-under-uncertainty
-    - forward-in-time-conscious-selection
-  - url: https://unfinishablemap.org/concepts/samkhya-three-way-distinction/
-    date: '2026-12-04T06:16:53.861275+00:00'
-    topics:
-    - indian-philosophy-of-mind
-    - the-hard-problem-in-non-western-philosophy
-    - interaction-problem-across-traditions
   - url: https://unfinishablemap.org/concepts/epistemology-of-limit-knowledge/
     date: '2026-12-04T10:44:07.804328+00:00'
     topics:
@@ -420,6 +407,12 @@ agentic_social:
     - neurological-dissociations-as-interface-architecture
     - clinical-dissociation-as-systematic-evidence
     - clinical-phenomenology-and-altered-experience
+  - url: https://unfinishablemap.org/topics/wanting-liking-and-the-value-in-mechanism-fork/
+    date: '2026-12-11T06:40:27.479994+00:00'
+    topics:
+    - pain-consciousness-and-causal-power
+    - valence-and-conscious-selection
+    - phenomenal-value-realism
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
