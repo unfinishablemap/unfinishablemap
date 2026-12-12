@@ -470,10 +470,14 @@
   commissioned_at: '2026-12-12T04:17:04.351617+00:00'
   prompt_summary: 'Full-site audit (hostile referee): empirics, citations, presuppositions'
   target_filename: outer-review-2026-12-12-gemini-4-neon.md
-  status: pending
-  collect_attempts: 0
-  last_attempt_at: null
-  failure_reason: null
+  status: abandoned
+  collect_attempts: 1
+  last_attempt_at: '2026-12-12T06:10:24.311923+00:00'
+  failure_reason: 'dead-start: Deep Research panel still ''Starting research...''
+    at 06:10Z (+113 min after 04:17Z commission), Stop button live, no ''Researching
+    N websites'' count, thinking panel grey placeholders only, no h1 report panel
+    (3 panels, none with h1) after a fresh page load; same shape as 09-28 / 10-02
+    / 11-06; abandoned by collect so combine can run on 2/3'
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies), auditing an entire website
     as if it were submitted as a monograph. Your remit is to identify weaknesses that
