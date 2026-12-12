@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Fish-pain skeptics once argued that no neocortex means no felt pain. Their 2024 statement, co-signed by Rose and Key, rests instead on replication, falsifiability and burden of proof. The Map partly agrees, but an unmet evidential bar leaves the question open rather than closi...
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2131663912290365508  
 **Link**: [[competency-without-felt-experience]]
 
 ---
