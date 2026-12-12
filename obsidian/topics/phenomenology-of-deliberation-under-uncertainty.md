@@ -4,7 +4,7 @@ description: "What it feels like to decide when outcomes are unknowable—the ve
 created: 2026-02-09
 modified: 2026-04-24
 human_modified:
-ai_modified: 2026-12-11T03:40:25+00:00
+ai_modified: 2026-12-12T19:09:23.784287+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -37,9 +37,20 @@ ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-02-09
 last_curated:
 last_deep_review: 2026-10-31T05:28:14+00:00
+embedded_videos:
+  - id: TfBWWSOwGk0
+    url: https://www.youtube-nocookie.com/embed/TfBWWSOwGk0
+    embedded: 2026-12-12T19:09:23.784287+00:00
+    source: notebooklm/0234-01-phenomenology-of-deliberation-under-uncertainty
 ---
 
 Deciding under uncertainty feels different from deciding with full information. The Unfinishable Map proposes that this difference is not merely cognitive but phenomenal—that deliberation under genuine uncertainty has a distinctive experiential texture involving vertigo, estimation, and a particular form of commitment that reveals something important about consciousness. When you choose without knowing how things will turn out, the felt character of the choice seems to change in ways that computational models of decision-making may not capture. The openness appears to be not just epistemic but experiential: it seems to colour attention, shape effort, and demand a kind of courage that fully-informed decision-making may never require. These are claims about reported experience, and introspective report is defeasible; the analysis below treats them as data to be interpreted rather than settled fact.
+
+<details class="yt-embed" data-video-id="TfBWWSOwGk0">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/TfBWWSOwGk0">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Felt Landscape of Not Knowing
 

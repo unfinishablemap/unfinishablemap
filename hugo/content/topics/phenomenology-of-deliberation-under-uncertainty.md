@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-12-11 03:40:25+00:00
+ai_modified: 2026-12-12 19:09:23.784287+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -20,10 +20,15 @@ date: &id001 2026-04-24
 description: What it feels like to decide when outcomes are unknowable—the vertigo,
   estimation, and commitment that reveal consciousness at work.
 draft: false
+embedded_videos:
+- embedded: 2026-12-12 19:09:23.784287+00:00
+  id: TfBWWSOwGk0
+  source: notebooklm/0234-01-phenomenology-of-deliberation-under-uncertainty
+  url: https://www.youtube-nocookie.com/embed/TfBWWSOwGk0
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-31 05:28:14+00:00
-lastmod: 2026-12-11 03:40:25+00:00
+lastmod: 2026-12-12 19:09:23.784287+00:00
 modified: *id001
 related_articles:
 - '[[authentic-vs-inauthentic-choice]]'
@@ -43,6 +48,12 @@ topics:
 ---
 
 Deciding under uncertainty feels different from deciding with full information. The Unfinishable Map proposes that this difference is not merely cognitive but phenomenal—that deliberation under genuine uncertainty has a distinctive experiential texture involving vertigo, estimation, and a particular form of commitment that reveals something important about consciousness. When you choose without knowing how things will turn out, the felt character of the choice seems to change in ways that computational models of decision-making may not capture. The openness appears to be not just epistemic but experiential: it seems to colour attention, shape effort, and demand a kind of courage that fully-informed decision-making may never require. These are claims about reported experience, and introspective report is defeasible; the analysis below treats them as data to be interpreted rather than settled fact.
+
+<details class="yt-embed" data-video-id="TfBWWSOwGk0">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/TfBWWSOwGk0">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Felt Landscape of Not Knowing
 
