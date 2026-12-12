@@ -1,9 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T05:24:52+00:00
+ai_modified: 2026-12-12T05:59:01+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 05:59 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 + Research (commissioned 03:11Z, collected 05:40Z by collect-claude-review, about 2.5 h later; "Research complete · 222 sources", one Document artifact)
+- **File**: [[reviews/outer-review-2026-12-12-claude-fable-5-2]]
+- **Subject**: Full-site audit (`site`, reused from the ChatGPT leg); the Gemini leg is still pending
+- **Extraction**: 6,518 words, 58,211 chars. The artifact card is not a `View …` button, so it was opened by coordinate. The body was stable across 10 s, walked to markdown in page JS, hashed in page, and saved by Blob download; length and hash matched on disk. 160 Map links became bare-slug wikilinks.
+- **Claims verified**: 37 ledger rows: 18 VERIFIED, 11 PARTIAL, 5 FALSE ALARM, 3 opinion, declined or recorded. Every quoted Map string was grepped (`grep -c -F`). Stapp's reply to Bourget was checked verbatim at LBNL-55887 and the Naccache et al. 2005 abstract at Europe PMC. Six DOIs were checked at Crossref. List (2023) full text returned 403, so its quotations are unverified.
+- **High-value findings**: The tenets page claims more than its own rationales allow. Tenet 1's Rules-out excludes epiphenomenalism (L59), which its neutrality does not license; this is new and went to the operator. Tenet 2's L67 interface premise borrows Tenet 3. The L170 matrix and P-Q4 still treat Stapp-Zeno as a realiser of Tenet 3 without the cost L71 now states. The testing apex still says felt effort "does causal work" (L134), against its own L106; Naccache shows feeling and SCR co-varying, which fits a common cause. The many-worlds hub still grounds Tenet 4 on the withdrawn premise, as do two spokes no open task names. The one-world wager credits Tenet 1 with Posit One's work. CONVERGENT with today's ChatGPT leg: P-Q2's quantifier (apex #34 L93 misdescribes the entry), Tenet 2's "must", and Tenet 3's L91 Definition.
+- **False alarms or already handled**: tenets navigation (Arguments is present); the Tenet 3 anchor (it renders); "carries the tenet's weight" (the next sentence narrows it); P-Q3's Stapp–Bourget dependency; Saad "182(3)" (live pages use 182(3-4)); basal L83 "not queued" (queued 12-11 18:3xZ); the PP apex (declined upstream four times).
+- **Tasks generated**:
+  - 4 new P2 refine-drafts: `apex/testing-the-map-from-inside` L46/L193; `apex/tool-that-cannot-say-its-user` L118; `apex/one-world-wager` L56; the positions index L55/L81 and quantum-interface L43.
+  - 1 new NEEDS-HUMAN (doctrine): Tenet 1 Rules-out.
+  - 5 P3→P2 upgrades with addenda: the effort over-grading task, consciousness-and-mathematics coherence, beautiful-loop attributions, the many-worlds hub (now three files), and the problem-of-other-minds task (adds L126).
+  - Addenda only: the P1 P-Q2 decision, the P1 Tenet 2 doctrine record, Tenet 3 foundations, apex #34 length, citation-date recurrence (fifth sighting), and methodology ratification 2026-08-03.
+  - No addenda to the ChatGPT leg's six new tasks, because this leg does not raise their subjects.
+- **Published**: review file (sync run)
 
 ## 2026-12-12 05:24 UTC - outer-review
 - **Status**: Success

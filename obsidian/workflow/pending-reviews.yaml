@@ -443,9 +443,9 @@
   prompt_summary: 'Full-site audit: unstated inferences, structure, tenet coherence,
     contradictions'
   target_filename: outer-review-2026-12-12-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-12T05:40:54.995869+00:00'
   failure_reason: null
   prompt_text: 'Please conduct a hostile-referee full-site audit of The Unfinishable
     Map (https://unfinishablemap.org), a philosophy site that argues for interactionist
