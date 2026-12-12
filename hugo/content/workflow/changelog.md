@@ -1,14 +1,35 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12 12:41:21+00:00
+ai_modified: 2026-12-12 13:13:42+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-12'
-lastmod: 2026-12-12 12:41:21+00:00
+lastmod: 2026-12-12 13:13:42+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-12 13:13 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate). Incremental re-screen against `## 2026-12-11 10:13 UTC - coalesce`, reusing its pool, floor and fit definitions.
+- **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125. Unchanged. Five `Write voids/…` expand tasks are pending for the one voids slot (amodal, noseeum, substitution, compartment, geometry), plus the NEEDS-HUMAN contingency-void task.
+- **Pool**: 863 pages, as before. Dropped first: the sidecar `topics/non-temporal-consciousness.refinement-log.md` and the three section index files.
+- **Delta since base `1eeab37f22`** (the 12-11 10:13Z coalesce commit):
+  - `git diff --diff-filter=ADR` over topics, concepts, voids, apex, positions and `archive/` is empty.
+  - 24 pool pages were edited (plus three apex pages, which are outside the pool). Every one of the 24 was committed on 12-11 or 12-12, and 23 of them are also named by open tasks, so none is eligible this run.
+  - Fit recomputed for all 24 anyway (merged body ≤ host hard − 1 by analyze_length: topics 3,999, concepts 3,499, voids 2,999). Only one page has any fitting partner: `topics/phenomenology-of-attention-to-absence`, which grew 2,310 → 2,399 and so went from 5 fitting partners to 3.
+  - Those three are `concepts/phenomenal-presentation` (sum 3,971), `phenomenal-depth` (3,874) and `status-of-content` (3,896), at cosine 0.058, 0.047 and 0.012. No pair shares a non-boilerplate heading or a (surname, year) citation, and neither side links the other. Both pages cite Husserl, but different works: the topic cites the 1893–1917/1991 time lectures, the concept the 1966 *Passive Synthesis*. So there is no real overlap.
+  - The other 23 edited pages have no fitting partner either before or after their edits.
+- **Floor**: the age floor is `created` ≤ 2026-11-12, which releases `voids/stereopsis-void` (11-11, 2,323 words), `voids/wakefulness-void` (11-12, 2,109) and `topics/self-observation-and-the-moments-of-selection` (11-12, 3,515).
+  - None of the three has any fitting partner. Even under the permissive topics host (3,999), stereopsis would need a partner of ≤ 1,676 words, wakefulness ≤ 1,890 and self-observation ≤ 484. The fit screen was already corpus-wide, so this was expected.
+  - All three are also named by open P3 tasks.
+  - Still blocked by the floor: `voids/weeping-void`, `beloved-void`, `sour-grapes-void`, `bereavement-void` and `learning-void`.
+- **Control**: 149 corpus-wide fitting pairs, down from 151. All of the drop comes from the attention-to-absence growth above.
+- **Finding**: no new fitting pair exists, and the only fitting set in the delta has no content overlap. The 12-11 conclusion stands: a voids slot has to come from `/archive`, `/condense` or a cap raise, not from coalescing.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-12 12:41 UTC - refine-draft
 - **Status**: Success
