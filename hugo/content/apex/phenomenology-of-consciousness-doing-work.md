@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-11-16 03:18:41+00:00
+ai_modified: 2026-12-12 15:17:39+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 apex_last_synthesis: 2026-09-25 18:34:08+00:00
 apex_sources:
@@ -27,7 +27,7 @@ concepts:
 - '[[attention-as-interface]]'
 - '[[type-token-causation]]'
 created: 2026-02-23
-date: &id001 2026-11-16
+date: &id001 2026-12-12
 description: What does it feel like if consciousness acts on matter? Effort, selection,
   holding, and opacity form a coherent profile epiphenomenalism can accommodate only
   as a brute, unexplained regularity.
@@ -40,7 +40,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 19:54:44+00:00
-lastmod: 2026-11-16 03:18:41+00:00
+lastmod: 2026-12-12 15:17:39+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -119,7 +119,7 @@ Four phenomena reveal the features in action and illuminate their relationships.
 
 ### Mental Imagery as Demonstrable Work
 
-[Voluntary mental imagery](/concepts/mental-imagery/) provides a concrete demonstration of consciousness doing measurable work. Meta-analyses find motor imagery practice produces performance improvements with effect sizes (Cohen's *d*) typically between 0.4 and 0.7 (Driskell et al., 1994; Feltz & Landers, 1983). The improvement depends on the *content* of what is consciously imagined — rehearsing a piano passage improves that passage — and all four features are present. Voluntary imagery is mediated by the lateral prefrontal cortex; involuntary imagery (dreams, flashbacks, earworms) operates independently, and LPFC damage impairs the voluntary system while leaving dreaming intact.
+In [voluntary mental imagery](/concepts/mental-imagery/), the reading of consciousness doing measurable work is compelling and fits the Map without evidencing it: the data leave the cause underidentified ([P-A4](/positions/agency-and-will/#p-a4)). Motor imagery practice improves performance (Feltz & Landers, 1983; Driskell et al., 1994), though a 2020 replication across 37 later studies found the effect small but significant (r = 0.131; Toth et al., 2020). The effects are specific to the *content* of what is consciously imagined: learning a five-finger piano exercise by mental rehearsal alone changes the motor maps of the muscles it uses, as physical practice does, though performance improves less (Pascual-Leone et al., 1995). All four features are present. Voluntary imagery is mediated by the lateral prefrontal cortex; involuntary imagery (dreams, flashbacks, earworms) operates independently, and LPFC damage impairs the voluntary system while leaving dreaming intact.
 
 The case admits three positions rather than two. Epiphenomenalism predicts the voluntary/involuntary distinction should be phenomenological decoration on functionally identical processes — and the distinction is plainly more than decoration. Identity theory predicts different effects because voluntary imagery is a distinct neural process, with phenomenology coming along because conscious experience just *is* that neural process. A third option developed in the [imagery article](/concepts/mental-imagery/) — a *trumping* or authority-selecting reading — preserves the neural rehearsal's counterfactual sufficiency while relocating causal authority to the conscious imagining. Aphantasics with intact LPFC function offer a potential discriminating test: identity theory predicts unimpaired benefits where neural circuits are preserved; a distinct-causal-property view predicts reduced benefits despite intact circuits. Preliminary self-reports suggest weaker benefits (Dawes et al., 2020), though controlled within-subject studies of both activation and performance do not yet exist. Aphantasics also report conscious thought without sensory accompaniment, suggesting a purely [cognitive phenomenology](/concepts/cognitive-phenomenology/) in which the four features persist without sensory modality.
 
@@ -214,7 +214,9 @@ This synthesis draws on:
 1. Nisbett, R. E. & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. *Psychological Review*, 84(3), 231-259.
 1. Pacherie, E. (2008). The phenomenology of action: A conceptual framework. *Cognition*, 107(1), 179-217.
 1. Parr, T., Pezzulo, G. & Friston, K.J. (2022). *Active Inference: The Free Energy Principle in Mind, Brain, and Behavior*. MIT Press.
+1. Pascual-Leone, A. et al. (1995). Modulation of muscle responses evoked by transcranial magnetic stimulation during the acquisition of new fine motor skills. *Journal of Neurophysiology*, 74(3), 1037-1045.
 1. Rajan, A., Siegel, S.N., Liu, Y., Bengson, J., Mangun, G.R. & Ding, M. (2019). Theta oscillations index frontal decision-making and mediate reciprocal frontal-parietal interactions in willed attention. *Cerebral Cortex*, 29(7), 2832-2843.
 1. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
+1. Toth, A.J., McNeill, E., Hayes, K., Moran, A.P. & Campbell, M. (2020). Does mental practice still enhance performance? A 24 year follow-up and meta-analytic replication and extension. *Psychology of Sport and Exercise*, 48, 101672.
 1. Wegner, D. M. (2002). *The Illusion of Conscious Will*. MIT Press.
 1. Westbrook, A., et al. (2020). Dopamine promotes cognitive effort by biasing the benefits versus costs of cognitive work. *Science*, 367(6484), 1362-1366.

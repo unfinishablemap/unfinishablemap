@@ -2,9 +2,9 @@
 title: "Dual-Domain Capabilities in Proprioception and Spatial Imagination"
 description: "Proprioception and spatial imagination each require contributions from both physical mechanisms and non-physical consciousness—extending the dual-domain pattern beyond memory."
 created: 2026-03-18
-modified: 2026-03-18
+modified: 2026-12-12
 human_modified:
-ai_modified: 2026-11-25T16:36:03+00:00
+ai_modified: 2026-12-12T15:18:13+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -66,7 +66,7 @@ The [[explanatory-gap]] is especially visible here. Physical accounts explain *t
 
 ### Aphantasia as Natural Experiment
 
-The aphantasia-hyperphantasia spectrum provides a natural experiment in dissociating the two domains. Aphantasics—around 1% of the population in the extreme form (Zeman, 2024)—cannot voluntarily generate visual mental imagery, a condition named by Zeman et al. (2015). Hyperphantasics experience imagery so vivid it approaches perception. Crucially, aphantasics can still perform spatial reasoning: they navigate, plan movements, and complete classical mental rotation tasks slower but more accurately than controls, using analytic rather than object-based strategies (Kay, Keogh & Pearson, 2024). Both groups show the standard linear relationship between angular disparity and response time, suggesting that the underlying spatial computation can be solved through phenomenally distinct architectures.
+The aphantasia-hyperphantasia spectrum provides a natural experiment in dissociating the two domains. Aphantasics have reduced or absent voluntary imagery—the definition Zeman et al. (2015) gave when naming the condition—and around 1% of the population has the extreme form (Zeman, 2024). Hyperphantasics experience imagery so vivid it approaches perception. Crucially, aphantasics can still perform spatial reasoning: they navigate, plan movements, and complete classical mental rotation tasks slower but more accurately than controls, using analytic rather than object-based strategies (Kay, Keogh & Pearson, 2024). Both groups show the standard linear relationship between angular disparity and response time, suggesting that the underlying spatial computation can be solved through phenomenally distinct architectures.
 
 This dissociation constrains two simple pictures. If phenomenal visual imagery were what does spatial reasoning, aphantasics should fail at spatial tasks. They do not: Kay and colleagues conclude that visual imagery "is not crucial for successful performance in classical mental rotation tasks." Nor is imagery idle. The two groups reach the answer by different strategies with different speed–accuracy profiles, and when drawing scenes from memory aphantasics recall fewer objects and less colour than controls while matching them on spatial accuracy and making fewer memory errors (Bainbridge et al., 2021). Having imagery changes how a task is done and what is retained, without simply making performance better. A physicalist reads these as differences between neural strategies, and nothing in the data rules that out: the findings do not show that phenomenal character, over and above its neural correlate, does the work.
 

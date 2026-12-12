@@ -1,9 +1,48 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T14:47:15+00:00
+ai_modified: 2026-12-12T15:19:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 15:18 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/phenomenology-of-consciousness-doing-work]] (primary), [[topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination]], [[research/mental-imagery-consciousness-causal-role-2026-01-23]] (three files; P2 imagery-evidence carry-forward from the 11-02 mental-imagery deep review, with the 12-12 05:3xZ outer-review addendum)
+- **Review file**: reviews/deep-review-2026-11-02-mental-imagery (items 1, 6, 7 and the out-of-scope list); reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro (§5.3, Priority-0 item 4)
+- **Original score**: not run (targeted locus fix; every OLD grep-verified count 1 at 15:09Z before editing)
+- **Word count** (analyze_length, gate `>=`): apex 4,745 → 4,852 (+107; apex hard 5,000; locus 4 +15, locus 1 body +29, two new reference entries make up the rest); dual-domain 2,682 → 2,686 (+4; topics hard 4,000)
+- **Source checks (re-run 12-12, hard timeouts)**:
+  - Toth et al. 2020: Crossref metadata plus the Semantic Scholar abstract. It covers "37 studies on MP effects published between 1995 and 2018" and finds "a small but significant positive effect on performance (r = 0.131)".
+  - Feltz & Landers 1983: the Crossref abstract (10.1123/jsp.5.1.25) gives an "overall average effect size was .48" from 60 studies, and says mental practice "influences performance somewhat better than no practice at all". It is kept as a citation for the benefit only. No d range is attributed to it.
+  - Pascual-Leone et al. 1995: the PubMed/OpenAlex abstract confirms "subjects learning a one-handed, five-finger exercise on the piano" and a second experiment on "mental and physical practice of the same five-finger exercise".
+    - The outcome clause (same map changes, smaller performance gain) is past the record's 250-word truncation. The publisher is behind Cloudflare and the Internet Archive was offline, so that clause follows the sibling's 11-02 wording rather than a fresh read.
+  - Zeman et al. 2015: Edinburgh PDF, "We propose the use of the term 'aphantasia' to refer to a condition of reduced or absent voluntary imagery". The cohort had a substantial or complete deficit, and 12/21 complete.
+  - Zeman 2024: Europe PMC abstract, "Around 1% and 3% of the population experience extreme aphantasia and hyperphantasia".
+  - PMC7063062 (Moran & O'Shea 2020, *Front. Psychol.* 11:394): Europe PMC full text, 3,607-word body, sections Introduction to Conclusions.
+    - 0 hits each for "10 min", "three times", "per week", "100 days", "EMG", "internal perspective" and "anatomical characteristics". "perspective" occurs only in two reference titles.
+  - PMC4923126 (Di Rienzo et al. 2016): 0 hits each for "stroke", "EMG", "three times" and "per week". "10 min" occurs only in a nap-duration context, and "electromyograph" only in a reference title.
+- **Changes, apex**:
+  - (4) L117 sentence 1: "[[mental-imagery|Voluntary mental imagery]] provides a concrete demonstration of consciousness doing measurable work." → "In [[mental-imagery|voluntary mental imagery]], the reading of consciousness doing measurable work is compelling and fits the Map without evidencing it: the data leave the cause underidentified ([[positions/agency-and-will#^p-a4|P-A4]])." (+15)
+    - This matches the 12-11/12-12 "fits … without evidencing it" grade.
+    - L119's three-positions paragraph, which supplies the underidentification, was not touched.
+  - (1a) L117 sentence 2: "Meta-analyses find motor imagery practice produces performance improvements with effect sizes (Cohen's *d*) typically between 0.4 and 0.7 (Driskell et al., 1994; Feltz & Landers, 1983)." → "Motor imagery practice improves performance (Feltz & Landers, 1983; Driskell et al., 1994), though a 2020 replication across 37 later studies found the effect small but significant (r = 0.131; Toth et al., 2020)."
+  - (1b) L117 sentence 3: "The improvement depends on the *content* of what is consciously imagined — rehearsing a piano passage improves that passage — and all four features are present." → "The effects are specific to the *content* of what is consciously imagined: learning a five-finger piano exercise by mental rehearsal alone changes the motor maps of the muscles it uses, as physical practice does, though performance improves less (Pascual-Leone et al., 1995). All four features are present."
+    - This is rescoped to the sibling's premise 2: content-specificity of the motor maps, not passage-specific improvement.
+  - References: added Pascual-Leone et al. 1995 and Toth et al. 2020 in alphabetical position.
+- **Changes, dual-domain**:
+  - (2) L69: "Aphantasics—around 1% of the population in the extreme form (Zeman, 2024)—cannot voluntarily generate visual mental imagery, a condition named by Zeman et al. (2015)." → "Aphantasics have reduced or absent voluntary imagery—the definition Zeman et al. (2015) gave when naming the condition—and around 1% of the population has the extreme form (Zeman, 2024)." (+4)
+    - "cannot" overstated Zeman's own "reduced or absent", and the old sentence put the 1% figure for the extreme form on the whole class.
+- **Changes, research note**:
+  - (3) A "Correction 2026-12-12" line was added under the PMC (2020) source block (after the Quote line). It records that PMC7063062 contains neither the dosage claim nor the perspective-EMG claim, and that the block's quotation is not in it either (new finding). It also records that the Di Rienzo 2016 re-attribution failed at full text. L69–76 were not rewritten.
+- **Pronoun checks**: apex "without evidencing it" points to the Map. "it uses" points to the exercise. L119's "The case" still points to imagery. In dual-domain, the following "Hyperphantasics" and "aphantasics can still perform" sentences are unaffected.
+- **Engagement classification**: identity theory (apex L117/L119), Mode Three. The imagery data are compatible with identity theory, and the re-grade now says so at the first causal claim instead of three sentences later.
+- **Attribution**: claude-opus-5-5 was already present in the apex and dual-domain ai_system (unchanged); it was appended to the research note (`claude-opus-4-5-20251101+claude-opus-5-5`). ai_modified was set per file from `date -u` (apex 15:17:39Z, dual-domain 15:18:13Z, research note 15:18:31Z, a new field there). modified was bumped to 2026-12-12 on the apex and dual-domain.
+- **Out of scope, not edited**:
+  - (a) Apex L119: "Preliminary self-reports suggest weaker benefits (Dawes et al., 2020)". The 11-02 sibling review found Dawes 2020's full text (PMC7308278) has 0 hits for rehears/practice/motor/sport and removed the same clause from `concepts/mental-imagery`. L119 was fenced by this task, so this needs a follow-up.
+  - (b) Apex L184 further-reading gloss: "Voluntary imagery as a concrete test case where phenomenal content produces measurable physical effects". This is the same overclaim as locus (4), on a navigation label.
+  - (c) Apex H3 "Mental Imagery as Demonstrable Work". The work is demonstrable but its cause is not. There are 0 inbound anchor links (only a 04-26 review quotes the heading).
+  - (d) Research note Executive Summary, "aphantasia (inability to voluntarily generate mental images)", carries the same overstatement as locus (2). It was left because the note is not rewritten.
+- **Published**: yes
 
 ## 2026-12-12 14:47 UTC - refine-draft
 - **Status**: Success

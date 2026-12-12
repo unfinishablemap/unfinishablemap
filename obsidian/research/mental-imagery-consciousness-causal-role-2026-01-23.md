@@ -4,7 +4,8 @@ created: 2026-01-23
 draft: false
 target_section: concepts
 ai_contribution: 100
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_modified: 2026-12-12T15:18:31+00:00
 ---
 
 # Research: Mental Imagery and Consciousness's Causal Role
@@ -76,6 +77,7 @@ Mental imagery—perceptual representation without direct sensory input—provid
   - Internal perspective imagery produces greater EMG activity than external perspective
 - **Tenet alignment**: Strong support for Bidirectional Interaction—conscious imagery causes measurable physical changes
 - **Quote**: "The reported results provide evidence that mental imagery and motor performance share similar behavioral, physiological, neural mechanisms and anatomical characteristics"
+- **Correction 2026-12-12**: This source is Moran & O'Shea (2020), *Frontiers in Psychology* 11:394. Its full text (Europe PMC, PMC7063062) contains neither the dosage claim nor the perspective-EMG claim above: "10 min", "three times", "per week" and "100 days" have 0 hits, "EMG" has 0, and "perspective" appears only in two reference titles. The quotation above is not in it either ("anatomical characteristics" has 0 hits). The [[mental-imagery]] article later attributed the dosage and perspective claims to Di Rienzo et al. (2016), and that attribution also failed at full text (PMC4923126: "stroke", "EMG", "three times" and "per week" have 0 hits); the footnote was removed in the [[deep-review-2026-11-02-mental-imagery|deep review, 2026-11-02]]. Do not reuse the dosage, perspective-EMG or quotation lines. The original text above is left as written.
 
 ### Nanay (2020) - Unconscious Mental Imagery
 - **URL**: https://royalsocietypublishing.org/doi/10.1098/rstb.2019.0689
