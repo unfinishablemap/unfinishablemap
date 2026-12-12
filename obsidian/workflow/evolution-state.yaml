@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-12T12:42:48.289112+00:00'
-session_count: 25933
-cycle_position: 16432
+last_updated: '2026-12-12T13:14:15.981614+00:00'
+session_count: 25934
+cycle_position: 16433
 last_runs:
   add-highlight: '2026-12-12T08:14:43.860986+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -13,7 +13,7 @@ last_runs:
   check-links: '2026-12-11T16:42:16.375464+00:00'
   check-model-fallback: '2026-12-12T09:08:58.676390+00:00'
   check-tenets: '2026-12-11T18:04:50.613611+00:00'
-  coalesce: '2026-12-11T10:13:19.046552+00:00'
+  coalesce: '2026-12-12T13:14:15.981614+00:00'
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
   collect-claude-review: '2026-12-12T06:00:45.793995+00:00'
   collect-gemini-review: '2026-12-12T06:10:49.962066+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: harvest-research-subjects
-  type: harvest-research-subjects
-  date: '2026-12-12'
-  outcome: success
-  kind: trigger
 - task: commission-gemini-review
   type: commission-gemini-review
   date: '2026-12-12'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-12'
   outcome: success
   kind: queue
+- task: coalesce
+  type: coalesce
+  date: '2026-12-12'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/fitness-beats-truth/
