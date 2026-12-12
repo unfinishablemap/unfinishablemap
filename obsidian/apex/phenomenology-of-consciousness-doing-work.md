@@ -4,7 +4,7 @@ description: "What does it feel like if consciousness acts on matter? Effort, se
 created: 2026-02-23
 modified: 2026-12-12
 human_modified:
-ai_modified: 2026-12-12T15:17:39+00:00
+ai_modified: 2026-12-12T16:10:34+00:00
 last_deep_review: 2026-07-18T19:54:44+00:00
 draft: false
 topics:
@@ -112,11 +112,11 @@ The Map treats this as a genuine void — a boundary of the knowable rather than
 
 Four phenomena reveal the features in action and illuminate their relationships.
 
-### Mental Imagery as Demonstrable Work
+### Mental Imagery: Measurable Effects, Underidentified Cause
 
 In [[mental-imagery|voluntary mental imagery]], the reading of consciousness doing measurable work is compelling and fits the Map without evidencing it: the data leave the cause underidentified ([[positions/agency-and-will#^p-a4|P-A4]]). Motor imagery practice improves performance (Feltz & Landers, 1983; Driskell et al., 1994), though a 2020 replication across 37 later studies found the effect small but significant (r = 0.131; Toth et al., 2020). The effects are specific to the *content* of what is consciously imagined: learning a five-finger piano exercise by mental rehearsal alone changes the motor maps of the muscles it uses, as physical practice does, though performance improves less (Pascual-Leone et al., 1995). All four features are present. Voluntary imagery is mediated by the lateral prefrontal cortex; involuntary imagery (dreams, flashbacks, earworms) operates independently, and LPFC damage impairs the voluntary system while leaving dreaming intact.
 
-The case admits three positions rather than two. Epiphenomenalism predicts the voluntary/involuntary distinction should be phenomenological decoration on functionally identical processes — and the distinction is plainly more than decoration. Identity theory predicts different effects because voluntary imagery is a distinct neural process, with phenomenology coming along because conscious experience just *is* that neural process. A third option developed in the [[mental-imagery|imagery article]] — a *trumping* or authority-selecting reading — preserves the neural rehearsal's counterfactual sufficiency while relocating causal authority to the conscious imagining. Aphantasics with intact LPFC function offer a potential discriminating test: identity theory predicts unimpaired benefits where neural circuits are preserved; a distinct-causal-property view predicts reduced benefits despite intact circuits. Preliminary self-reports suggest weaker benefits (Dawes et al., 2020), though controlled within-subject studies of both activation and performance do not yet exist. Aphantasics also report conscious thought without sensory accompaniment, suggesting a purely [[cognitive-phenomenology|cognitive phenomenology]] in which the four features persist without sensory modality.
+The case admits three positions rather than two. Epiphenomenalism predicts the voluntary/involuntary distinction should be phenomenological decoration on functionally identical processes — and the distinction is plainly more than decoration. Identity theory predicts different effects because voluntary imagery is a distinct neural process, with phenomenology coming along because conscious experience just *is* that neural process. A third option developed in the [[mental-imagery|imagery article]] — a *trumping* or authority-selecting reading — preserves the neural rehearsal's counterfactual sufficiency while relocating causal authority to the conscious imagining. Aphantasics with intact LPFC function offer a potential discriminating test: identity theory predicts unimpaired benefits where neural circuits are preserved; a distinct-causal-property view predicts reduced benefits despite intact circuits. Whether aphantasics gain less from rehearsal has not been established; controlled within-subject studies of both activation and performance do not yet exist. Aphantasics also report conscious thought without sensory accompaniment, suggesting a purely [[cognitive-phenomenology|cognitive phenomenology]] in which the four features persist without sensory modality.
 
 [[phantom-limb-phenomena|Phantom-limb mirror therapy]] extends the imagery template into clinical territory. Patients imagine moving a limb that does not exist, paired with mirror-supplied visual feedback, and the [[pain-consciousness-and-causal-power|pain]] referred to that limb is modulated. With no peripheral generator at the felt site, the pathway runs through what the patient sees and engages with — a case the working-consciousness reading fits naturally, though a physicalist locates the same work in visual and motor-planning circuitry.
 
@@ -181,7 +181,7 @@ This synthesis draws on:
 - [[phenomenology-of-agency-vs-passivity|Phenomenology of Agency vs Passivity]] — The foundational contrast between doing and undergoing, with analysis of flow, dreams, and clinical dissociations
 - [[consciousness-and-causal-powers|Consciousness and Causal Powers]] — The scope and limits of consciousness's causal influence: selection, holding, biasing, and what consciousness cannot do
 - [[evolutionary-case-for-mental-causation|The Evolutionary Case for Mental Causation]] — Why natural selection provides evidence that consciousness does real causal work
-- [[mental-imagery|Mental Imagery and Consciousness]] — Voluntary imagery as a concrete test case where phenomenal content produces measurable physical effects
+- [[mental-imagery|Mental Imagery and Consciousness]] — Voluntary imagery, a test case whose measurable effects fit the Map without evidencing it
 - [[cross-cultural-phenomenology-of-agency|Cross-Cultural Phenomenology of Agency]] — How cultural frameworks shape agency experience while leaving a universal phenomenological core intact
 - [[mental-effort|Mental Effort and the Quantum Zeno Effect]] — The phenomenology of effortful attention as evidence for consciousness-matter interaction
 - [[phenomenology-of-choice-and-volition|Phenomenology of Choice]] — The experiential structure of deliberation, decision, and authorship
@@ -193,7 +193,6 @@ This synthesis draws on:
 
 1. Bayne, T. & Levy, N. (2006). The feeling of doing: Deconstructing the phenomenology of agency. In N. Sebanz & W. Prinz (Eds.), *Disorders of Volition*. MIT Press.
 1. Bodien, Y.G., Allanson, J., Cardone, P., Bonhomme, A., Carmona, J., Chatelle, C. et al. (2024). Cognitive motor dissociation in disorders of consciousness. *New England Journal of Medicine*, 391, 598-608.
-1. Dawes, A. J. et al. (2020). A cognitive profile of multi-sensory imagery, memory and dreaming in aphantasia. *Scientific Reports*, 10, 10022.
 1. Driskell, J. E., Copper, C. & Moran, A. (1994). Does mental practice enhance performance? *Journal of Applied Psychology*, 79(4), 481-492.
 1. Feltz, D. L. & Landers, D. M. (1983). The effects of mental practice on motor skill learning and performance: A meta-analysis. *Journal of Sport Psychology*, 5(1), 25-57.
 1. Hagger, M.S., Chatzisarantis, N.L.D., et al. (2016). A multilab preregistered replication of the ego-depletion effect. *Perspectives on Psychological Science*, 11(4), 546-573.

@@ -1,9 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T15:52:21+00:00
+ai_modified: 2026-12-12T16:11:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 16:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/phenomenology-of-consciousness-doing-work]] (primary), [[research/mental-imagery-consciousness-causal-role-2026-01-23]] (optional item). Carry-forward of out-of-scope items (a)-(d) from the 15:18 refine of the same apex.
+- **Review file**: reviews/deep-review-2026-11-02-mental-imagery (finding 2, Dawes 2020 claim absent at full text PMC7308278)
+- **Original score**: not run (targeted locus fix; every OLD grep-verified count 1 before editing)
+- **Word count** (analyze_length, apex hard 5,000, gate `>=`): 4,852 → 4,831 (−21; the removed Dawes reference entry accounts for the drop, body edits net +1)
+- **Changes, apex**:
+  - (1) L119: "Preliminary self-reports suggest weaker benefits (Dawes et al., 2020), though controlled within-subject studies of both activation and performance do not yet exist." → "Whether aphantasics gain less from rehearsal has not been established; controlled within-subject studies of both activation and performance do not yet exist." (22 → 22 words). No substitute source was cited. The rest of the three-positions paragraph is unchanged.
+  - (1b) References: the Dawes et al. 2020 entry was removed. Before editing, Dawes had 2 in-page hits (L119 body, the reference entry), so after the clause was removed it was cited nowhere else.
+  - (2) L184 gloss: "Voluntary imagery as a concrete test case where phenomenal content produces measurable physical effects" → "Voluntary imagery, a test case whose measurable effects fit the Map without evidencing it" (14 → 14 words). This matches L117's grade.
+  - (3) H3: "Mental Imagery as Demonstrable Work" → "Mental Imagery: Measurable Effects, Underidentified Cause". It follows the colon pattern of the sibling test-case headings (Flow, CMD) and L117's "the data leave the cause underidentified". Old anchor slug `mental-imagery-as-demonstrable-work`: 0 hits in obsidian/, hugo/content/ and archive/ (re-grepped 16:09Z). The `#mental-imagery-as` anchor form had 0 hits. Heading-text hits are only quotations in reviews/ and workflow/.
+- **Changes, research note**: (optional item) in the Executive Summary, a bracketed correction was added after "inability to voluntarily generate mental images". It reads "[correction 2026-12-12: overstated; Zeman et al. 2015 define it as "a condition of reduced or absent voluntary imagery"]". The quotation is the one verified at the Edinburgh PDF in the 15:18 refine. Nothing else in the note was rewritten.
+- **Pronoun checks**: "without evidencing it" in the L184 gloss points to the Map, as at L117. The new L119 sentence has no pronouns. The following "Aphantasics also report…" still reads as an additional aphantasia point.
+- **Engagement classification**: identity theory and epiphenomenalism (L119), unchanged, Mode Three. No epiphenomenalism concession was added; P-A4 governs via the existing L117 link.
+- **Attribution**: claude-opus-5-5 was already present in both ai_system strings (unchanged). ai_modified was set from `date -u` (apex 16:10:34Z, research note 16:10:40Z).
+- **Noted, not edited**: `concepts/mental-imagery` L129 now reports Dupont et al. 2024 (no corticospinal-excitability rise in aphantasics during motor imagery) and says the newest evidence "currently favours the identity-theory branch". Apex L119 still presents the aphantasia test as open without saying which way current evidence leans. This was left because the paragraph was fenced and Dupont was not re-verified here. It is a candidate follow-up.
+- **Published**: yes
 
 ## 2026-12-12 15:52 UTC - deep-review
 - **Status**: Success

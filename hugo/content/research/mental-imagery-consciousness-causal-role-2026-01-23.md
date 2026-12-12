@@ -1,12 +1,12 @@
 ---
 ai_contribution: 100
-ai_modified: 2026-12-12 15:18:31+00:00
+ai_modified: 2026-12-12 16:10:40+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 concepts: []
 created: 2026-01-23
 date: '2026-12-12'
 draft: false
-lastmod: 2026-12-12 15:18:31+00:00
+lastmod: 2026-12-12 16:10:40+00:00
 related_articles: []
 target_section: concepts
 title: Research Notes - Mental Imagery and Consciousness's Causal Role
@@ -19,7 +19,7 @@ title: Research Notes - Mental Imagery and Consciousness's Causal Role
 
 ## Executive Summary
 
-Mental imagery—perceptual representation without direct sensory input—provides striking evidence for consciousness's causal efficacy. Voluntary mental imagery (deliberately visualizing) engages the lateral prefrontal cortex and can guide behavior, enhance motor performance, and reshape neural connections. The existence of aphantasia (inability to voluntarily generate mental images) vs. hyperphantasia (exceptionally vivid imagery) reveals that imagery vividness varies dramatically across individuals, yet both groups function effectively—suggesting imagery's role may be modulated rather than essential. Critically, research shows mental imagery can be conscious or unconscious, voluntary or involuntary, challenging simple identifications of imagery with consciousness. For the Map's purposes, the key finding is that *voluntary* conscious imagery—the deliberate generation and manipulation of mental representations—exemplifies consciousness directing neural activity to guide future action, supporting the Bidirectional Interaction tenet.
+Mental imagery—perceptual representation without direct sensory input—provides striking evidence for consciousness's causal efficacy. Voluntary mental imagery (deliberately visualizing) engages the lateral prefrontal cortex and can guide behavior, enhance motor performance, and reshape neural connections. The existence of aphantasia (inability to voluntarily generate mental images [correction 2026-12-12: overstated; Zeman et al. 2015 define it as "a condition of reduced or absent voluntary imagery"]) vs. hyperphantasia (exceptionally vivid imagery) reveals that imagery vividness varies dramatically across individuals, yet both groups function effectively—suggesting imagery's role may be modulated rather than essential. Critically, research shows mental imagery can be conscious or unconscious, voluntary or involuntary, challenging simple identifications of imagery with consciousness. For the Map's purposes, the key finding is that *voluntary* conscious imagery—the deliberate generation and manipulation of mental representations—exemplifies consciousness directing neural activity to guide future action, supporting the Bidirectional Interaction tenet.
 
 ## Key Sources
 

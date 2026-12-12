@@ -39,6 +39,13 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P3: `apex/phenomenology-of-consciousness-doing-work` L119 presents the aphantasia test as wholly open ("Whether aphantasics gain less from rehearsal has not been established"), while `concepts/mental-imagery` L129 cites Dupont et al. 2024 and says current evidence "favours the identity-theory branch"; reconcile after verifying Dupont at source
+- **Type**: refine-draft
+- **File**: obsidian/apex/phenomenology-of-consciousness-doing-work.md
+- **Source**: refine-draft 2026-12-12 16:11Z (apex follow-up), out-of-scope finding; driver grep-verified 16:1xZ
+- **Generated**: 2026-12-12
+- **Notes**: VERIFY FIRST: read Dupont et al. 2024 at the primary text (Crossref the DOI from `concepts/mental-imagery`'s References; print the author field; grep the full text or abstract for what it measured about aphantasia and rehearsal/practice). Then: if Dupont supports `concepts/mental-imagery` L129's reading, add one sentence to apex L119's three-positions paragraph saying which way current evidence leans, cited (NET ≤ +25; apex 4,831/5,000 by analyze_length at 16:1xZ, gate `>=`); if it does not, report and instead mint nothing on the apex but correct `concepts/mental-imagery` L129 (report its OLD/NEW). Keep L117's grade (the reading "fits the Map without evidencing it", [P-A4](/positions/agency-and-will/#p-a4)) and the 16:11Z wording ("has not been established" may need to become "is not settled"). Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy.
+
 ### P3: Archived pages and one research note keep defects the 2026-12-12 deep review of `voids/self-maintained-cognitive-limits` fixed on the live page (Sartre "never fully escaped", the Nietzsche quote splice, "terminal patients", the many-worlds gloss, an unsourced survivor claim); add bracketed corrections
 - **Type**: refine-draft
 - **File**: archive/voids/defended-territory.md
