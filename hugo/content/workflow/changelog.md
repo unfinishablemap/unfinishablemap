@@ -1,14 +1,42 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12 05:59:01+00:00
+ai_modified: 2026-12-12 07:23:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-12'
-lastmod: 2026-12-12 05:59:01+00:00
+lastmod: 2026-12-12 07:23:38+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-12 07:23 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-12
+- **Coverage**: 2/3 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2). Gemini 4 Neon was abandoned: it was still "Starting research..." at 06:10Z, 113 minutes after its 04:17Z commission, a dead start, and it has no review file. Subject: full-site audit (`site`, fallback:site-stale-7d).
+- **Clusters**:
+  - 5 convergent (K1–K5). Each was matched by locus (same file and line), not by theme, and is VERIFIED in at least one leg's ledger. Every string was re-grepped at 07:15Z (`grep -c -F` = 1 each).
+    - K1: [P-Q2](/positions/quantum-interface/#p-q2) L69 "every publicly conditionable context".
+    - K2: Tenet 2 L65 "must do so at the quantum level".
+    - K3: Tenet 2's "minimal" has no single content.
+    - K4: Tenet 3's L91 Definition against L101.
+    - K5: disclosure without correction; both legs cite `positions/positions.md` L51 and [P-M5](/positions/methodology-and-calibration/#p-m5).
+  - The Claude pass had labelled K1, K2 and K4 convergent. This pass adds K3 and K5.
+  - 6 thematic clusters that share a pattern but not a locus (T-a to T-f), 2 false convergences (F1 Tenet 4 billing, F2 Tenet 5), 4 divergences, 0 correlated false alarms.
+- **Driver's question**: ChatGPT's "corrections don't propagate" and Claude's "tenets page outruns its rationales" meet only at tenets L65, tenets L91 and [P-Q2](/positions/quantum-interface/#p-q2) L69, plus the shared L51/[P-M5](/positions/methodology-and-calibration/#p-m5) evidence. Beyond those lines, each thesis is illustrated by pages the other never mentions.
+- **Tasks upgraded**: 0 (P3→P2: 0, P2→P1: 0). Every convergence is owned by a NEEDS-HUMAN or HUMAN DECISION record, and no P2 or P3 owns a convergent locus.
+- **Tasks deduplicated**: 0. Neither leg minted a sibling of the other's tasks.
+- **COMBINE lines (information only; Status and priority unchanged)**: 7.
+  - P1 HUMAN DECISION [P-Q2](/positions/quantum-interface/#p-q2) (~L1856).
+  - P1 NEEDS-HUMAN doctrine Tenet 2 (~L8456).
+  - NEEDS-HUMAN foundations Tenet 3 (~L850).
+  - NEEDS-HUMAN methodology 2026-08-03 (~L924) and 2026-10-15 (~L1902), cross-referenced so they are decided together.
+  - NEEDS-HUMAN doctrine Tenet 1 (~L9627), marked not convergent.
+  - P2 NEEDS-HUMAN length apex #34 (~L606).
+- **Line correction**: the tenets neutrality sentence is L53, not "L14" as Claude ledger rows 2 and 17 and the Tenet 1 record say.
+- **Operator flag**: records 2, 3 and 5 in the synthesis's Operator Decisions all edit `tenets.md` (6,787 words, critical, human-authored), and record 1 propagates to its L75. Decide them in one net ≤ 0 sitting.
+- **`parse_tasks`**: 730 active before and after (P1 3, P2 40, P3 687).
+- **Output**: [outer-review-synthesis-2026-12-12](/reviews/outer-review-synthesis-2026-12-12/)
 
 ## 2026-12-12 05:59 UTC - outer-review
 - **Status**: Success
