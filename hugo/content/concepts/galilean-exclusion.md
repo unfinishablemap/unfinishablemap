@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-16
-ai_modified: 2026-10-13 08:31:25+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5
+ai_modified: 2026-12-12 21:44:04+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
 - '[[qualia]]'
@@ -12,7 +12,7 @@ concepts:
 - '[[concepts/functionalism]]'
 - '[[process-philosophy]]'
 created: 2026-02-16
-date: &id001 2026-10-13
+date: &id001 2026-12-12
 description: How Galileo's relocation of sensible qualities into the sentient body
   became, in one influential reconstruction, the founding exclusion of modern science
   — and what that genealogy does and does not show about consciousness.
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-05 09:10:46+00:00
-lastmod: 2026-10-13 08:31:25+00:00
+lastmod: 2026-12-12 21:44:04+00:00
 modified: *id001
 related_articles:
 - '[[methodology-of-consciousness-research]]'
@@ -95,7 +95,7 @@ The diagnosis does not deliver dualism even where it is accepted whole. Goff's *
 
 [Russellian monism](/concepts/russellian-monism/) draws a related lesson: physics describes structure and is silent about what bears it. Newman's problem — structure alone fixes only cardinality — is more often read as pressure toward that view than toward dualism, and [the structural-realism article](/concepts/ontic-structural-realism/#newman) concedes that it cuts both ways and that the composite it attacks, structuralism about physics and mind together, is the Map's own join.
 
-[Predictive processing](/concepts/predictive-processing/) is the live attempt to make phenomenal structure the *target* of a Galilean-descended formal science rather than its residue: Laukkonen, Friston and Chandaria (2025) propose an active-inference theory on which consciousness is a specific recursive structure of inference. If such a formalism captured phenomenal structure, the claim that a structural method leaves quality out would retreat to intrinsic quality alone; whether it retreats that far is not settled here, and the authors' physicalism is engaged as a rival.
+[Predictive processing](/concepts/predictive-processing/) is the live attempt to make phenomenal structure the *target* of a Galilean-descended formal science rather than its residue: Laukkonen, Friston and Chandaria (2025) propose an active-inference theory that, read functionally, makes consciousness a specific recursive structure of inference. If such a formalism captured phenomenal structure, the claim that a structural method leaves quality out would retreat to intrinsic quality alone; whether it retreats that far is not settled here, and the theory is [engaged as a rival](/topics/predictive-processing-and-dualism/).
 
 Finally, the revisability objection: a sieve has a fixed mesh and science does not. Secondary qualities were outside physics in 1623 and are measured now; a science's primitives are not fixed by its founding. The reply is the conditional above, which covers only what structure and function do not exhaust — and revisability leaves open whether that set is empty.
 

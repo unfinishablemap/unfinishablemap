@@ -2,9 +2,9 @@
 title: "The Phenomenology of Anticipation"
 description: "Protention—the forward-directed structure of present experience—shapes consciousness before events arrive, revealing how minds inhabit futures they cannot know."
 created: 2026-02-09
-modified: 2026-11-20
+modified: 2026-12-12
 human_modified:
-ai_modified: 2026-11-20T12:12:19+00:00
+ai_modified: 2026-12-12T21:44:04+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -90,7 +90,7 @@ A functionalist might object that a sufficiently complex predictive processing s
 
 One reply is the [[philosophical-zombies|conceivability argument]]: a system functionally identical to a conscious anticipator, running the same predictive models, could lack the felt forward-directedness entirely, processing prediction errors without any experience of reaching toward what comes next. But that move cannot stand alone here, because on the [[positions/replies-to-rivals#^p-rr2|functionalist reading]] the dynamics entail experience—that reading simply denies that such a duplicate is possible (the authors themselves entertain one), and invoked by itself the zombie begs the question the reading answers. The Map's fuller reply, developed against the beautiful-loop theory in [[predictive-processing-and-dualism]], targets the entailment instead. The three conditions are conditions on *representational structure*: precision weighting is a fact about which prediction errors receive gain, and epistemic depth is recurrence—beliefs shared through the system until the model registers its own existence. Taking that registering to *constitute* felt reaching is the step where the framework helps itself to exactly the bridge the hard problem asks it to build; nothing in the machinery of weighted expectation shows why the weighting is felt rather than merely run. A flight simulator can recurrently track its own running state and weight its forecasts by their reliability; adding that closed loop does not make the simulator a pilot.
 
-The theory's most sophisticated countermove sharpens the objection rather than dissolving it. A system with epistemic depth will *model and report* itself as having felt anticipation—the seeming-of-reaching falls out of the self-model. Yet this predicts the conviction of protention equally well whether or not the conviction tracks anything. What remains is a disagreement at the framework boundary, and the Map marks it as such rather than dressing it as a refutation: both sides can agree that a precision-weighted generative model is the best available mechanistic account of anticipation's neural side. They part on whether the recursion is complete in itself or is the physical side of an interface whose felt side it specifies but does not generate. Neither side refutes the other from inside its own commitments.
+The functionalist's most sophisticated countermove sharpens the objection rather than dissolving it: a system with epistemic depth will *model and report* itself as having felt anticipation—the seeming-of-reaching falls out of the self-model. Yet this predicts the conviction of protention equally well whether or not the conviction tracks anything. What remains is a disagreement at the framework boundary, and the Map marks it as such rather than dressing it as a refutation: both sides can agree that a precision-weighted generative model is the best available mechanistic account of anticipation's neural side. They part on whether the recursion is complete in itself or is the physical side of an interface whose felt side it specifies but does not generate. Neither side refutes the other from inside its own commitments.
 
 The distinction parallels the broader [[explanatory-gap|explanatory gap]]. The step from anticipatory mechanism to felt anticipation that the beautiful-loop theory has not shown how to take is a local instance of the general question: why is any representational structure, however self-involving, accompanied by experience at all—why is there a phenomenal character to expecting rather than just a computational one.
 

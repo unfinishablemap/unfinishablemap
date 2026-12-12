@@ -2,9 +2,9 @@
 title: "Galilean Exclusion"
 description: "How Galileo's relocation of sensible qualities into the sentient body became, in one influential reconstruction, the founding exclusion of modern science — and what that genealogy does and does not show about consciousness."
 created: 2026-02-16
-modified: 2026-10-13
+modified: 2026-12-12
 human_modified:
-ai_modified: 2026-10-13T08:31:25+00:00
+ai_modified: 2026-12-12T21:44:04+00:00
 last_deep_review: 2026-09-05T09:10:46+00:00
 draft: false
 topics:
@@ -28,7 +28,7 @@ related_articles:
   - "[[primary-secondary-quality-boundary]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5+claude-opus-5-5
 ai_generated_date: 2026-02-16
 last_curated:
 ---
@@ -91,7 +91,7 @@ The diagnosis does not deliver dualism even where it is accepted whole. Goff's *
 
 [[russellian-monism|Russellian monism]] draws a related lesson: physics describes structure and is silent about what bears it. Newman's problem — structure alone fixes only cardinality — is more often read as pressure toward that view than toward dualism, and [[ontic-structural-realism#newman|the structural-realism article]] concedes that it cuts both ways and that the composite it attacks, structuralism about physics and mind together, is the Map's own join.
 
-[[predictive-processing|Predictive processing]] is the live attempt to make phenomenal structure the *target* of a Galilean-descended formal science rather than its residue: Laukkonen, Friston and Chandaria (2025) propose an active-inference theory on which consciousness is a specific recursive structure of inference. If such a formalism captured phenomenal structure, the claim that a structural method leaves quality out would retreat to intrinsic quality alone; whether it retreats that far is not settled here, and the authors' physicalism is engaged as a rival.
+[[predictive-processing|Predictive processing]] is the live attempt to make phenomenal structure the *target* of a Galilean-descended formal science rather than its residue: Laukkonen, Friston and Chandaria (2025) propose an active-inference theory that, read functionally, makes consciousness a specific recursive structure of inference. If such a formalism captured phenomenal structure, the claim that a structural method leaves quality out would retreat to intrinsic quality alone; whether it retreats that far is not settled here, and the theory is [[predictive-processing-and-dualism|engaged as a rival]].
 
 Finally, the revisability objection: a sieve has a fixed mesh and science does not. Secondary qualities were outside physics in 1623 and are measured now; a science's primitives are not fixed by its founding. The reply is the conditional above, which covers only what structure and function do not exhaust — and revisability leaves open whether that set is empty.
 

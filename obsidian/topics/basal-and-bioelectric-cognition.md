@@ -2,9 +2,9 @@
 title: "Basal and Bioelectric Cognition: Levin's Morphogenetic Agency and Xenobots"
 description: "Levin's xenobots and bioelectric memory show engineering-grade agency the Map holds apart from felt experience—against the graded reading Levin himself draws."
 created: 2026-07-08
-modified: 2026-07-08
+modified: 2026-12-12
 human_modified:
-ai_modified: 2026-10-10T13:53:14+00:00
+ai_modified: 2026-12-12T21:44:04+00:00
 last_deep_review: 2026-09-21T11:33:59+00:00
 anchoring_audit_exempt: true  # verified false-high 2026-08-03 vs substrate-independence; both failing checks are artifacts. strong_assertions is a pure denominator effect (topic has ONE strong-assertion verb, anchor has ONE; the 0.45 vs 0.29/kw gap is entirely the 1,209-word length difference), and that one verb reports behaviour the article itself calls "not in dispute". hedge_density 0 is lexical blindness: the article calibrates STRUCTURALLY, its whole argumentative role being to WITHHOLD a phenomenal verdict ("a claim about what such language fails to show, not a claim that experience has been shown to be decoupled or absent"; "nothing here shows xenobots or planaria lack experience any more than it shows they have it"; "held at low confidence"; "does not on its own decide between dualism and a functionalism"; "Two cautions preserve calibration"), and its one modal hedge ("appear to store") is uncounted only because HEDGE_MARKERS lists "appears" but not the plural "appear". Hedge-stuffing to the 3.0/kw floor would over-hedge clean prose. Same class as wanting-liking / akrasia-motor-selection / interventionist-dualism / graduated-middle-path.
 draft: false
@@ -19,7 +19,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-fable-5+claude-opus-5
+ai_system: claude-opus-4-8+claude-fable-5+claude-opus-5+claude-opus-5-5
 ai_generated_date: 2026-07-08
 last_curated:
 ---
@@ -80,7 +80,7 @@ Two cautions preserve calibration. First, Levin's "cognition" is a functional an
 
 Four rival criteria go untested against the decoupling, whose evidence is drawn wholly from Levin's laboratory. Two of the four are not competency criteria at all, so the decoupling passes them by rather than defeating them.
 
-**Active inference.** Laukkonen, Friston, and Chandaria (2025) supply what the argument most needs: a stated functional criterion for where consciousness begins. Their third condition, *epistemic depth*, is the recurrent sharing of Bayesian beliefs throughout a system, so that its world model comes to contain the knowledge that it exists. A planarian's Vmem attractor meets nothing of the kind, so the line gets drawn on stated grounds rather than by appeal to what Levin is willing to call felt—better footing, since Levin's own gradualism runs the other way. It also cuts against the Map: on their account recurrence of the right kind *constitutes* experience, which contests the premise that function underdetermines it. The reply is that all three conditions are conditions on representational structure, and the step from structure so organised to anything felt is assumed rather than argued ([[predictive-processing-and-dualism]] engages it at length). Borrowing the criterion while declining the constitution claim leaves a debt, not a refutation.
+**Active inference.** Laukkonen, Friston, and Chandaria (2025) supply what the argument most needs: three functional conditions that "seem necessary" for consciousness. Their third condition, *epistemic depth*, is the recurrent sharing of Bayesian beliefs throughout a system, so that its world model comes to contain the knowledge that it exists. A planarian's Vmem attractor meets nothing of the kind, so the line gets drawn on stated grounds rather than by appeal to what Levin is willing to call felt—better footing, since Levin's own gradualism runs the other way. It also cuts against the Map: [[positions/replies-to-rivals#^p-rr2|read functionally]], recurrence of the right kind *constitutes* experience, which contests the premise that function underdetermines it. The reply is that all three conditions are conditions on representational structure, and the step from structure so organised to anything felt is assumed rather than argued ([[predictive-processing-and-dualism]] engages it at length). Borrowing the criterion while declining the constitution claim leaves a debt, not a refutation.
 
 **Indicator convergence.** Butlin, Long, and colleagues derive "indicator properties" from five theories of consciousness, and their list does include agency—"learning from feedback and selecting outputs so as to pursue goals, especially where this involves flexible responsiveness to competing goals" (Butlin et al. 2023). But it is one indicator among many requiring convergence, and these systems satisfy none of the others; the method returns this article's verdict on grounds Tenet 1 rejects.
 

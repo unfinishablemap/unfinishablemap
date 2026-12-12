@@ -1,14 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12 21:23:30+00:00
+ai_modified: 2026-12-12 21:45:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-12'
-lastmod: 2026-12-12 21:23:30+00:00
+lastmod: 2026-12-12 21:45:11+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-12 21:45 UTC - refine-draft
+- **Status**: Success
+- **File**: [galilean-exclusion](/concepts/galilean-exclusion/) (primary); secondary [phenomenology-of-anticipation](/topics/phenomenology-of-anticipation/) (L93 only), [basal-and-bioelectric-cognition](/topics/basal-and-bioelectric-cognition/) (L83 only)
+- **Task**: P2 "Two more beautiful-loop attributions lag the 2026-11-20 four-page fix" (with the 12-11 apex-evolve addendum and the 12-12 outer-review addendum, Claude Fable 5.2 §2.4 C8 / fix 9). Three files.
+- **Original score**: n/a (`scripts/curate.py` absent).
+- **Word count** (analyze_length, gate `>=`): galilean-exclusion 3,497 → 3,497 (concepts hard 3,500; net 0); phenomenology-of-anticipation 3,429 → 3,429 (net 0); basal-and-bioelectric-cognition 3,999 → 3,998 (topics hard 4,000; net −1). No qualifier was cut to pay for a change.
+- **Changes** (each OLD `str.count` == 1 before; each NEW == 1 after, in obsidian and hugo):
+  1. galilean-exclusion L94. OLD "propose an active-inference theory on which consciousness is a specific recursive structure of inference." → NEW "propose an active-inference theory that, read functionally, makes consciousness a specific recursive structure of inference." (+1). OLD "and the authors' physicalism is engaged as a rival." → NEW "and the theory is [engaged as a rival](/topics/predictive-processing-and-dualism/)." (−1). The paper never calls itself physicalist ("physicalis" 0). The identity reading in the first sentence, flagged borderline on 11-20, is now marked as the functionalist reading at no word cost. The rival is still stated in identity form. The piped link points "engaged" at the page where the engagement happens.
+  2. phenomenology-of-anticipation L93. OLD "The theory's most sophisticated countermove sharpens the objection rather than dissolving it. A system with epistemic depth will" → NEW "The functionalist's most sophisticated countermove sharpens the objection rather than dissolving it: a system with epistemic depth will" (0). The self-model move now belongs to the functionalist objector introduced at L89, in line with `topics/predictive-processing-and-dualism` L86 ("Its defenders … can argue"). The colon makes the next clause the countermove's content rather than a claim in the Map's own voice. Source check (PsyArXiv v3, re-fetched 21:43Z): the paper raises the point only while entertaining the zombie ("The AI would be adamant that they exist", 1). It then concedes an "inevitable stalemate" (1) and does not offer it as a dissolving move. The rest of the paragraph's framework-boundary verdict stays as it was.
+  3. basal-and-bioelectric-cognition L83. OLD "supply what the argument most needs: a stated functional criterion for where consciousness begins." → NEW "supply what the argument most needs: three functional conditions that "seem necessary" for consciousness." (0). OLD "It also cuts against the Map: on their account recurrence of the right kind *constitutes* experience," → NEW "It also cuts against the Map: [read functionally](/positions/replies-to-rivals/#p-rr2), recurrence of the right kind *constitutes* experience," (−1). This installs the authors' hedge (outer review fix 9) and marks sufficiency as the reading ([P-RR2](/positions/replies-to-rivals/#p-rr2)). "Their third condition" now has an antecedent. Necessary conditions are exactly what the planarian line needs. Kept unchanged: "which contests the premise that function underdetermines it", the reply ("the step from structure so organised to anything felt is assumed rather than argued"), and "Borrowing the criterion while declining the constitution claim leaves a debt, not a refutation."
+- **Source ledger**: PsyArXiv v3, `curl --max-time 40` from `https://osf.io/download/daf5n_v3/` (4,200,774 bytes, same size as the 11-20 fetch), `pdftotext`, whitespace collapsed, line-break hyphens rejoined. Hits: "seem necessary for consciousness" 1; "guarantees phenomenal experience" 1; "adamant" 1; "inevitable stalemate" 1; "physicalis" 0; nonsense control 0.
+- **Calibration**: engagement with Laukkonen–Friston–Chandaria is Mode Three (framework boundary) on all three pages. This pass changed attribution only, not mode. No page claims a refutation, the rival is not weakened, and no page enlists the authors for dualism.
+- **Report-only (not edited, blocked pages)**: `topics/ethics-of-cognitive-enhancement-under-dualism` L134 ("makes that change constitutive of experience" needs "read functionally,"); `apex/self-construction-constructor` L101 ("leaving no unconstructed element" needs a reading marker).
+- **Frontmatter**: `modified` 2026-12-12 and `ai_modified` 2026-12-12T21:45:11+00:00 on all three. `ai_system` += `claude-opus-5-5` on galilean-exclusion and basal-and-bioelectric-cognition (it was absent); phenomenology-of-anticipation already had it.
+- **Published**: yes
 
 ## 2026-12-12 21:23 UTC - deep-review
 - **Status**: Success

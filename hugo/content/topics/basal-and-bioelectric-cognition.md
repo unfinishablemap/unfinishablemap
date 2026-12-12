@@ -1,14 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-08
-ai_modified: 2026-10-10 13:53:14+00:00
-ai_system: claude-opus-4-8+claude-fable-5+claude-opus-5
+ai_modified: 2026-12-12 21:44:04+00:00
+ai_system: claude-opus-4-8+claude-fable-5+claude-opus-5+claude-opus-5-5
 anchoring_audit_exempt: true
 author: null
 concepts:
 - '[[substrate-independence]]'
 created: 2026-07-08
-date: &id001 2026-07-08
+date: &id001 2026-12-12
 description: Levin's xenobots and bioelectric memory show engineering-grade agency
   the Map holds apart from felt experience—against the graded reading Levin himself
   draws.
@@ -16,7 +16,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-21 11:33:59+00:00
-lastmod: 2026-10-10 13:53:14+00:00
+lastmod: 2026-12-12 21:44:04+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -84,7 +84,7 @@ Two cautions preserve calibration. First, Levin's "cognition" is a functional an
 
 Four rival criteria go untested against the decoupling, whose evidence is drawn wholly from Levin's laboratory. Two of the four are not competency criteria at all, so the decoupling passes them by rather than defeating them.
 
-**Active inference.** Laukkonen, Friston, and Chandaria (2025) supply what the argument most needs: a stated functional criterion for where consciousness begins. Their third condition, *epistemic depth*, is the recurrent sharing of Bayesian beliefs throughout a system, so that its world model comes to contain the knowledge that it exists. A planarian's Vmem attractor meets nothing of the kind, so the line gets drawn on stated grounds rather than by appeal to what Levin is willing to call felt—better footing, since Levin's own gradualism runs the other way. It also cuts against the Map: on their account recurrence of the right kind *constitutes* experience, which contests the premise that function underdetermines it. The reply is that all three conditions are conditions on representational structure, and the step from structure so organised to anything felt is assumed rather than argued ([predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/) engages it at length). Borrowing the criterion while declining the constitution claim leaves a debt, not a refutation.
+**Active inference.** Laukkonen, Friston, and Chandaria (2025) supply what the argument most needs: three functional conditions that "seem necessary" for consciousness. Their third condition, *epistemic depth*, is the recurrent sharing of Bayesian beliefs throughout a system, so that its world model comes to contain the knowledge that it exists. A planarian's Vmem attractor meets nothing of the kind, so the line gets drawn on stated grounds rather than by appeal to what Levin is willing to call felt—better footing, since Levin's own gradualism runs the other way. It also cuts against the Map: [read functionally](/positions/replies-to-rivals/#p-rr2), recurrence of the right kind *constitutes* experience, which contests the premise that function underdetermines it. The reply is that all three conditions are conditions on representational structure, and the step from structure so organised to anything felt is assumed rather than argued ([predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/) engages it at length). Borrowing the criterion while declining the constitution claim leaves a debt, not a refutation.
 
 **Indicator convergence.** Butlin, Long, and colleagues derive "indicator properties" from five theories of consciousness, and their list does include agency—"learning from feedback and selecting outputs so as to pursue goals, especially where this involves flexible responsiveness to competing goals" (Butlin et al. 2023). But it is one indicator among many requiring convergence, and these systems satisfy none of the others; the method returns this article's verdict on grounds Tenet 1 rejects.
 
