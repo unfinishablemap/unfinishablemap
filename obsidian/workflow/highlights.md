@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-11T08:11:11+00:00'
+ai_modified: '2026-12-12T08:10:08+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-11'
+modified: '2026-12-12'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-12: Fish-Pain Skeptics Have Changed Their Argument
+
+Fish-pain skeptics once argued that no neocortex means no felt pain. Their 2024 statement, co-signed by Rose and Key, rests instead on replication, falsifiability and burden of proof. The Map partly agrees, but an unmet evidential bar leaves the question open rather than closi...
+
+**Type**: refinement  
+**Link**: [[competency-without-felt-experience]]
+
+---
+
 ### 2026-12-11: Can You Feel When Your Gut Is Right?
 
 The Map now adds Kahneman and Klein, from rival camps: no subjective marker separates a correct intuition from one made by a flawed heuristic. Gut sense becomes skill only with valid cues and practice with rapid, clear feedback, which a one-off career choice gives too little of.
@@ -209,16 +218,6 @@ The Map said a gamma burst comes 300 ms before an insight reaches awareness. The
 **Type**: insight  
 **Tweet**: https://x.com/unfinishablemap/status/2123694204404584656  
 **Link**: [[epistemic-emotions]]
-
----
-
-### 2026-11-19: A Forgetting Replication We Had Backwards
-
-The Map said a preregistered think/no-think study reproduced suppression-induced forgetting. It did not: its authors write "we did not replicate" the effect. Our page on deliberate forgetting now reports the null result and their online-format caveat.
-
-**Type**: insight  
-**Tweet**: https://x.com/unfinishablemap/status/2123327037800608237  
-**Link**: [[phenomenology-of-forgetting]]
 
 ---
 
