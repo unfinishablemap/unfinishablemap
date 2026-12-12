@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T11:41:03+00:00
+ai_modified: 2026-12-12T12:23:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 12:23 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/voids-between-minds]] (driver-selected, void quote-fidelity campaign case 60)
+- **Word count**: 2,995 → 2,995 (net 0; analyze_length; voids hard 3,000, gate `>=`)
+- **Critical issues addressed**: 5. (1) The Husserl quote "the Other is accessible precisely insofar as they are constituted as ultimately inaccessible" is in neither SEP Husserl edition (Zahavi 2025, Beyer fall 2024) nor Husserl. Replaced with the Cairns *CM* §52 wording "verifiable accessibility of what is not originally accessible" [verified-raw], and ref 2 changed from SEP to *CM* §§50–52. (2) Schilbach et al. 2013 transformation gap: "self-organising system that transforms both participants, so I cannot observe…" is absent from the BBS text (self-organiz 0, life of its own 0, transform 0 in the target article). Rewritten as a conditional on their verified "in the interaction dynamics 'between' the agents". L147 "self-organising nature" → "emergent dynamics". (3) Fricker's hermeneutical injustice was stated without its marginalisation / identity-prejudice condition; now "Hermeneutical lacunae (Fricker 2007, minus the marginalisation her injustice requires)". (4) "*Qualia* entered philosophical discourse only in the twentieth century" → "*Quale* entered philosophy only with Peirce in 1866" (SEP Qualia). (5) Orphan refs Nagel 1974 and Hardwig 1985 removed; Hirstein 2008 and Stamatatos 2009 now cited inline.
+- **Medium issues addressed**: 6. Stylometry superlative "most reliably … least consciously" → Stamatatos's "among the best … largely unconscious". Buber "relation exists as polarities of a centre" → "partners are poles of a relation centred on" (IEP wording). DES: "emotional experience takes forms many subjects had never reported" (unsupported) → unsymbolized thinking "many believe impossible" (Hurlburt & Akhter abstract), and Heavey & Hurlburt 2008 added as ref 11. Noelle-Neumann marked "extending". Observer slip at L103 fixed. Hypothesis status at L99 and L155, plus RSP "whether or not physicalism is true".
+- **Fold-ins (open P3 "Second-person channel cluster")**: item (4) DONE. L99 now reads "may not be capturable" / "may grant", with back-link `[[the-second-person-evidential-channel|knowledge available nowhere else]]`. LEAD DONE: the Schilbach inference was confirmed as the research note's own (L120), fixed length-neutrally as above. The driver closes these on the P3.
+- **Cuts for length**: the duplicate sentence "The [[inaccessible-past|same pattern operates within a single lifetime]]." (−8) and the Further Reading entry `[[voids]]`, which is already linked twice in the body (−10).
+- **Reasoning mode**: engagement with the functionalist "between = coupled dynamics" (L103) is Mode Three, a framework boundary honestly marked. The observer fix concedes that dyadic dynamics are third-person measurable. Schilbach et al. are cited for a premise only; they read interaction as narrowing the self–other gulf.
+- **Cross-file defects (not edited)**: `voids/self-opacity` L114 "authors are identified most reliably by function-word distributions, precisely the features they deploy least consciously (Stamatatos 2009)". `research/voids-self-signature-void-2026-08-20` L47 has the same overclaim. The fabricated Husserl quote also appears in `research/voids-other-minds-void-2026-01-27` L54/L58, `research/voids-intersubjective-void-2026-02-01` L180, `archive/voids/other-minds-void.md` L102 and `archive/voids/intersubjective-void.md` L77. `research/voids-second-person-void-2026-03-28` L85 has the "self-organized and takes on a life of its own" misquote, and its L43–47 Buber points come from IEP, not SEP. `archive/voids/second-person-void.md` L68 has "takes on a life of its own."
+- **Output**: [[reviews/deep-review-2026-12-12-voids-between-minds]]
 
 ## 2026-12-12 11:41 UTC - refine-draft
 - **Status**: Success
