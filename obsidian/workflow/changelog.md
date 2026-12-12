@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T10:04:48+00:00
+ai_modified: 2026-12-12T11:00:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 11:00 UTC - research-topic
+- **Status**: Success
+- **Topic**: Hearing silences: the omission mismatch negativity, its rate limit, and the preactivated sound template (harvested from optimistic-2026-12-12-attention-wing, Uncovered Subjects 1)
+- **Output**: [[research/hearing-silences-omission-mmn-and-the-preactivated-template-2026-12-12]]
+- **Sources consulted**: 13 (Crossref metadata for all; full text grep-verified for SanMiguel, Saupe & Schröger 2013, Braga & Schönwiesner 2022, Dercksen et al. 2026; abstracts for Yabe 1997/1998, SanMiguel et al. 2013, Busse & Woldorff 2003, Raij 1997, Hughes 2001, Yaron et al. 2026; Näätänen et al. 2007 full text unavailable)
+- **Verdict**: `recommended_action: fold` into `topics/phenomenology-of-attention-to-absence` L78 (topics/concepts 370/370). Omission MMN appears only at SOA < ~150 ms (Yabe 1997), so it does not cover the page's once-a-second clock-tick; slower omissions evoke other, mostly attention-dependent scalp responses (Braga & Schönwiesner 2022); no source supports "before consciousness does". Fold plan: scope correction (+13), template sentence (+24), references (net +52; Näätänen 2007 replaced by Yabe 1997), measured total +89 (2,310 → 2,399).
 
 ## 2026-12-12 10:04 UTC - optimistic-review
 - **Status**: Success
