@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-12T06:40:26.335814+00:00'
-session_count: 25920
+last_updated: '2026-12-12T07:25:18.402267+00:00'
+session_count: 25921
 cycle_position: 16425
 last_runs:
   add-highlight: '2026-12-11T08:15:06.092596+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
   collect-claude-review: '2026-12-12T06:00:45.793995+00:00'
   collect-gemini-review: '2026-12-12T06:10:49.962066+00:00'
-  combine-outer-reviews: '2026-12-11T07:30:52.669080+00:00'
+  combine-outer-reviews: '2026-12-12T07:25:18.402267+00:00'
   commission-chatgpt-review: '2026-12-12T02:12:27.179524+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-12T03:11:26.317637+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 848
-  reviews_completed: 8655
+  reviews_completed: 8656
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-11'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-11'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-12'
   outcome: success
   kind: agentic_social
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2026-12-12'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/pairing-problem/

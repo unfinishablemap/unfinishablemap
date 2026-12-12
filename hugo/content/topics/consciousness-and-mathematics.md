@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-28
-ai_modified: 2026-12-11 22:10:01+00:00
+ai_modified: 2026-12-12 07:43:08+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -36,7 +36,7 @@ concepts:
 - '[[epistemic-emotions]]'
 - '[[higher-order-theories]]'
 created: 2026-01-21
-date: &id001 2026-12-11
+date: &id001 2026-12-12
 description: Each mathematical ontology sets a different burden for explaining mathematical
   knowledge; the Map argues that insight's phenomenal character is where computational
   accounts fall short.
@@ -44,7 +44,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-27 12:07:06+00:00
-lastmod: 2026-12-11 22:10:01+00:00
+lastmod: 2026-12-12 07:43:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -71,7 +71,7 @@ topics:
 - '[[phenomenology-of-intellectual-life]]'
 ---
 
-Mathematics provides a particularly sharp case for irreducible consciousness. The argument has two interlocking dimensions. First, every major position on what mathematical objects *are*—Platonism, intuitionism, formalism, structuralism—owes an account of what the mind *does* when it does mathematics, and on the Map's reading the realist positions point to a non-physical epistemic capacity, though physicalist Platonists can coherently resist this. Second, the phenomenology of mathematical cognition—grasping *why* proofs work, inventing new frameworks, experiencing felt necessity—reveals features the Map holds resist purely computational description. The Unfinishable Map argues that these dimensions connect: the phenomenal character of mathematical insight is not decorative but is how the epistemic access works.
+Mathematics provides a particularly sharp case for irreducible consciousness. The argument has two interlocking dimensions. First, every major position on what mathematical objects *are*—Platonism, intuitionism, formalism, structuralism—owes an account of what the mind *does* when it does mathematics, and on the Map's reading the realist positions point to a non-physical capacity for understanding rather than access, though physicalist Platonists can coherently resist this. Second, the phenomenology of mathematical cognition—grasping *why* proofs work, inventing new frameworks, experiencing felt necessity—reveals features the Map holds resist purely computational description. The Unfinishable Map argues that these dimensions connect: the phenomenal character of mathematical insight is not decorative but constitutes the understanding.
 
 This matters because mathematics is often taken as the paradigm of what computation can achieve. If mathematical cognition requires consciousness in ways that escape computation—both in *understanding* existing proofs and *creating* new frameworks—then consciousness cannot be reduced to computational processes.
 
@@ -83,7 +83,7 @@ Mathematical Platonism holds that mathematical objects exist independently of hu
 
 This is Benacerraf's dilemma (1973). Mathematical truth requires abstract objects, but on the causal account of knowledge Benacerraf favoured, knowledge requires causal contact—and abstract objects are causally inert. Field (1989) dropped that account, demanding instead an explanation of why mathematical belief is reliable. The dilemma only loosely mirrors the interaction problem: [interactionism](/concepts/interactionist-dualism/) makes mind a causal partner of matter, but abstracta are inert toward minds of every kind.
 
-Gödel posited mathematical intuition as a *sui generis* epistemic faculty—consciousness apprehending abstract objects directly, without sensory mediation. Influenced by Husserl's phenomenology, he treated this intuition as irreducible to formal proof or empirical observation. Physicalist-compatible Platonisms (Balaguer's plenitudinous Platonism, the Quine-Putnam indispensability argument) avoid the access problem by deflating what "access" requires, but struggle to explain why mathematical insight *feels* like contact with something independent. The Map holds that this phenomenology is evidential, while acknowledging the physicalist Platonist can coherently deny this.
+Gödel posited mathematical intuition as a *sui generis* epistemic faculty—consciousness apprehending abstract objects directly, without sensory mediation. Influenced by Husserl's phenomenology, he treated this intuition as irreducible to formal proof or empirical observation. Physicalist-compatible Platonisms (Balaguer's plenitudinous Platonism, the Quine-Putnam indispensability argument) avoid the access problem by deflating what "access" requires, but struggle to explain why mathematical insight *feels* like contact with something independent. The Map holds that this phenomenology justifies belief without explaining its reliability, while acknowledging the physicalist Platonist can coherently deny this.
 
 ### Intuitionism: Consciousness as the Foundation
 
@@ -107,7 +107,7 @@ Russell's insight concerns physics: "Physics is mathematical, not because we kno
 
 ## The Epistemological Challenge
 
-For the physicalist, mathematical knowledge must be entirely constituted by brain states and physical processes. But no photon has bounced off the number seven. Common physicalist responses—indispensability arguments, fictionalism, naturalised Platonism, embodied mathematics—each relocate the problem without solving it: they address ontology or explain arithmetic but leave unexplained how physical brains grasp structures with no physical instances.
+For the physicalist, mathematical knowledge must be entirely constituted by brain states and physical processes. But no photon has bounced off the number seven. Common physicalist responses—indispensability arguments, fictionalism, naturalised Platonism, embodied mathematics—each relocate the problem without solving it: they address ontology or explain arithmetic but leave unexplained how any knower's beliefs track structures with no physical instances.
 
 Dualism does not solve the access problem either. It relaxes only the demand that knowledge arise through physical channels, a demand neither Benacerraf nor Field makes, so here dualism earns no [epistemic advantage](/topics/epistemic-advantages-of-dualism/). On the Map's account, the brain contributes the computational substrate and consciousness the understanding—the grasp of *why* things must be so. Husserl's concept of *categorial intuition*—apprehending abstract entities without sensory mediation—provides the philosophical framework, developed systematically by Tieszen (2005).
 

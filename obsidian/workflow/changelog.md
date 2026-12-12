@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T07:23:38+00:00
+ai_modified: 2026-12-12T07:43:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 07:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-mathematics]]
+- **Task**: P2 coherence pass after the Field fix (outer-review 2026-12-12 Claude Fable 5.2 §2.4 C7, fix 8; research note `research/fields-reliability-challenge-and-the-dualist-knower-2026-11-29` §Downstream Loci, §6)
+- **Length**: 3,985 → 3,991 by analyze_length (hard 4,000, gate `>=`; net +6, inside the +8 ceiling; leaves ~+3 for the Hadamard-title P3)
+- **Changes**:
+  - L70 lead (C7): "the realist positions point to a non-physical epistemic capacity" → "…a non-physical capacity for understanding rather than access", so the lead no longer implies the access route L80/L108 withdrew. The same paragraph's closing clause "is how the epistemic access works" made the same access claim and would have contradicted the fix two sentences earlier; now "constitutes the understanding" (matches the L164 constitutive account and L108's "consciousness the understanding").
+  - L82: "this phenomenology is evidential" → "this phenomenology justifies belief without explaining its reliability", so the Map's claim reads as justification and not as an answer to Field's reliability demand (Field 1989 pp. 25, 28, per the note §6). The physicalist-Platonist concession is unchanged.
+  - L106: "how physical brains grasp structures with no physical instances" → "how any knower's beliefs track structures with no physical instances": the debt is substrate-neutral (Field 1989 pp. 231–233), and L108's "Dualism does not solve the access problem either" now follows it. "track" replaces "grasp" so L106 names the reliability debt and does not collide with L108's account of consciousness as contributing the grasp of *why*. Pantsar (2021) not cited or quoted (no headroom for a reference entry).
+  - L80, L108, L110 and the tenet section untouched. No epiphenomenalist concession; no parsimony claim touched.
+- **Downstream (not edited)**: `topics/concession-convergence-philosophy-of-mathematics` L108 paraphrases this page's lead as "is how the epistemic access works" and is now stale; the queued P3 Field fold on that page is the natural owner. The open P2 on three neighbour pages (~todo L9491) rescopes their summaries to this page's L70 and should read the new wording.
+- **Published**: yes
 
 ## 2026-12-12 07:23 UTC - combine-outer-reviews
 - **Status**: Success
