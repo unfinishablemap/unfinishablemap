@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T08:41:24+00:00
+ai_modified: 2026-12-12T10:04:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 10:04 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: Attention wing, second pass (driver brief). Chosen by grepping all 672 optimistic-review bodies for the member slugs of the eight lead wings: the attention wing has the most members whose latest substantive coverage (≥ 2 mentions) is still the 2026-08-13 first pass (3 of 7, including the evidence hub) and the oldest mean coverage (82 days); quantum-biology's first pass is older but four of its six members were primary subjects of later reviews. Six pages read in full: `topics/attention-and-the-consciousness-interface`, `concepts/attention-schema-theory`, `concepts/attentional-economics`, `topics/graduated-middle-path-valence-modulated-attention`, `topics/phenomenology-of-attention-to-absence`, `topics/phenomenology-of-returning-attention`. `concepts/attention-as-interface` (committed 12-12 00:39Z, `89f72aad23`) read only at the changed loci, as the standard.
+- **Output**: [[reviews/optimistic-2026-12-12-attention-wing]]
+- **Uptake audit**: all three 08-13 tasks landed (`da9caafcfb` and `d98d7913d9` on 08-19, `1a01254ac4` on 09-08); one of two cross-links landed; neither expansion idea (hypnotic suggestion, serial channel) has a host with room.
+- **Key findings**: (1) today's `89f72aad23` re-scope of the hypothesis page (post-decoherence selection first, Stapp-Zeno second, per P-Q4 since mid-2026) has three stranded siblings in its own wing: hub L153/L165/L181, graduated middle path L44/L46 (its whole coupling specification) and returning attention L146. (2) Hub L149 still says epiphenomenalism leaves the effort–difficulty correlation "unexplained", the misstatement the August review fixed in attentional economics while quoting this same hub sentence's second half as the model. (3) Felt effort used as evidence for Tenet 3: AST L175 ("the Map treats it as evidence for what it represents") and L209, returning L146 ("What the phenomenology establishes…"; tenet-check 12-04 item 9, never queued), against P-A4 and `tenets.md` L93.
+- **Priority List** (4 items, every OLD `grep -c -F` = 1): (1) hub L149/L153/L165/L169/L173/L181 + optional L175 + one pipe, net −8 (−20 with the option), to the hub's net ≤ 0 standard; (2) returning L146/L148/L63 + two references, +97 (task added); (3) graduated L44/L46/L48 clause, +14, coordinated with L4776; (4) AST L175/L209 + two pipes as an ADDENDUM to open L4670, −6.
+- **Uncovered subjects**: 3, all folds with named hosts and measured headroom: Yabe et al. 1997 and SanMiguel et al. 2013 on omission responses (absence L76–L78; also corrects L78's scope); Shenhav & Buckner 2014 and Shenhav, Botvinick & Cohen 2013 on win-win choices (graduated L46); Seli, Risko, Smilek & Schacter 2016 on intentional mind-wandering (returning §Phase One). All at Crossref with authors printed; abstracts from Europe PMC/OpenAlex.
+- **Task added**: one refine-draft P3 directly under `## Active Tasks` (Priority 2, `topics/phenomenology-of-returning-attention`). No expand-topic or research-topic tasks. No content pages edited; no commit.
 
 ## 2026-12-12 08:41 UTC - refine-draft
 - **Status**: Success
