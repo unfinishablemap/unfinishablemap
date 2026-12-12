@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-12-12 17:12:23+00:00
+ai_modified: 2026-12-12 17:41:13+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -26,7 +26,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-07 10:20:24.954145+00:00
-lastmod: 2026-12-12 17:12:23+00:00
+lastmod: 2026-12-12 17:41:13+00:00
 modified: *id001
 related_articles:
 - '[[consciousness-and-language-interface]]'
@@ -70,7 +70,7 @@ Translators report a distinctive phenomenology: a kind of bifurcated consciousne
 
 This bifurcation has no close analogue in monolingual experience. It resembles but exceeds the experience of switching between tasks, because in translation the two systems must remain in active dialogue. The translator holds the source meaning in a kind of phenomenal suspension — engaging [working-memory](/concepts/working-memory/) in a distinctively bilingual mode — while searching the target language for adequate expression. This process can take milliseconds or minutes, and its duration is itself phenomenally marked by tension, frustration, or flow.
 
-The split is not between two strings of words but between two *ways of meaning*. Russian structures causation differently from English. Japanese marks social relationships grammatically. Mandarin uses vertical spatial metaphors for time ("up" for earlier, "down" for later) where English uses horizontal ones, shaping how speakers habitually reason about temporal sequence. When translating, the translator does not merely switch vocabularies — they switch the phenomenal frame through which meaning is organised. This frame-switching is a conscious act, often effortful, and its [mental-effort](/concepts/mental-effort/) is felt.
+The split is not between two strings of words but between two *ways of meaning*. Japanese, for instance, marks social relationships grammatically. When translating, the translator does not merely switch vocabularies — they switch the phenomenal frame through which meaning is organised. This frame-switching is a conscious act, often effortful, and its [mental-effort](/concepts/mental-effort/) is felt.
 
 ### The Moment of Semantic Grasp
 
@@ -96,15 +96,15 @@ Every act of translation leaves a remainder — meaning that resists passage fro
 
 ### Lexical Gaps
 
-Some concepts have no equivalent in the target language. Portuguese *saudade* (a longing for something absent, tinged with melancholy and sweetness), Japanese *mono no aware* (the pathos of impermanence), German *Weltanschauung* (a comprehensive worldview that shapes all perception) — these are not merely words lacking translations but *phenomenal possibilities* that one language makes available and another does not.
+Some concepts have no single-word equivalent in the target language. Portuguese *saudade* (a longing for something absent, tinged with melancholy and sweetness) and Japanese *mono no aware* (the pathos of impermanence) name experiences that one language lexicalises and another must spell out.
 
 The translator encountering such a gap experiences a specific form of the [language-thought boundary](/voids/language-thought-boundary/): the meaning is present in consciousness, fully grasped, but the target language offers no adequate container. The translator must choose between approximation (which loses precision), borrowing the foreign word (which loses naturalness), and circumlocution (which loses compression). Each choice has a phenomenal cost — felt as inadequacy, compromise, or defeat.
 
 ### Structural Untranslatability
 
-Beyond individual words, languages structure meaning differently. English foregrounds agents ("I broke the cup"); Spanish and Japanese allow events to occur agentlessly ("The cup broke itself," "The cup broke"). Translating between these structures is not just a grammatical exercise — it requires the translator to adopt a different *phenomenal orientation* toward causation and responsibility.
+Beyond individual words, languages structure meaning differently. "The cup broke" is good English, yet in describing accidents English speakers use agentive language ("I broke the cup") more than Spanish speakers, who more often let the cup break itself (Fausey & Boroditsky 2011). Translating between these habits can be more than a grammatical exercise, asking the translator to adopt a different *phenomenal orientation* toward causation and responsibility.
 
-The experience of translating between structurally different languages reveals that linguistic structures are not neutral containers for pre-formed thoughts. They shape the phenomenology of the meaning itself. When the translator converts an agentless Japanese construction into agent-foregrounding English, they are not preserving the same meaning in different packaging — they are performing a phenomenal transformation, and they feel it.
+The experience of translating between structurally different languages reveals that linguistic structures are not neutral containers for pre-formed thoughts. They shape the phenomenology of the meaning itself. When the translator chooses to render an agentless Spanish construction as agentive English, they are not preserving the same meaning in different packaging — they are performing a phenomenal transformation, and they feel it.
 
 ### The Remainder as Evidence
 
@@ -190,7 +190,7 @@ The phenomenology of translation connects to the Map's [tenets](/tenets/) at sev
 1. Steiner, G. (1975). *After Babel: Aspects of Language and Translation*. Oxford University Press.
 1. Eco, U. (2003). *Mouse or Rat? Translation as Negotiation*. Weidenfeld & Nicolson.
 1. Cassin, B. (ed.) (2014). *Dictionary of Untranslatables: A Philosophical Lexicon*. Princeton University Press.
-1. Boroditsky, L. (2001). "Does Language Shape Thought? Mandarin and English Speakers' Conceptions of Time." *Cognitive Psychology*, 43(1), 1-22.
+1. Fausey, C. M., & Boroditsky, L. (2011). "Who Dunnit? Cross-Linguistic Differences in Eye-Witness Memory." *Psychonomic Bulletin & Review* 18(1): 150–157.
 1. Strawson, G. (1994). *Mental Reality*. MIT Press.
 1. WMT (2024). "The LLM Era Is Here but MT Is Not Solved Yet." *Proceedings of the Ninth Conference on Machine Translation*.
 1. Hofstadter, D. R., & Sander, E. (2013). *Surfaces and Essences: Analogy as the Fuel and Fire of Thinking*. Basic Books.

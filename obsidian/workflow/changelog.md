@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T17:13:00+00:00
+ai_modified: 2026-12-12T17:42:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 17:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-phenomenology-of-translation]]
+- **Review file**: reviews/pessimistic-2026-11-03-consciousness-and-the-phenomenology-of-translation (Issues 5, 6 and 8)
+- **Original score**: not run (targeted locus fix; all six OLD strings grep-verified at count 1 before editing and 0 after)
+- **Word count** (analyze_length, topics hard 4,000, gate `>=`): 3,573 → 3,543 (−30; budget +90; headroom now 456, shared with the open L77 task)
+- **Changes**:
+  - (1) Split Attentional Field: the Mandarin vertical-time sentence was cut (the cheaper variant). The paragraph's Japanese-honorifics example already makes the point. Chen 2007 (four failed replications; Chinese speakers use horizontal metaphors more often) and January & Kako 2007 (six failed replications) contest Boroditsky 2001, and Boroditsky, Fuhrman & McCormick 2011 reasserts it. The Boroditsky 2001 reference entry was removed. "Russian structures causation differently from English" was unsourced and was cut. "Japanese marks" became "Japanese, for instance, marks".
+  - (2) Structural Untranslatability: "English foregrounds agents …; Spanish and Japanese allow events to occur agentlessly" now reads ""The cup broke" is good English, yet in describing accidents English speakers use agentive language ("I broke the cup") more than Spanish speakers, who more often let the cup break itself (Fausey & Boroditsky 2011)". The unverified Japanese half was dropped. "is not just a grammatical exercise — it requires" became "can be more than a grammatical exercise, asking". At L103, "converts an agentless Japanese construction into agent-foregrounding English" became "chooses to render an agentless Spanish construction as agentive English". A Fausey & Boroditsky 2011 reference entry was added.
+  - (3) Lexical Gaps: "these are not merely words lacking translations but *phenomenal possibilities* that one language makes available and another does not" became "name experiences that one language lexicalises and another must spell out". The *Weltanschauung* example was cut because its own gloss was "worldview". "no equivalent" became "no single-word equivalent", which matches L97's circumlocution option and L107's in-practice framing.
+- **Sources** (re-verified 2026-12-12): Crossref for all five DOIs, with author fields printed. PubMed abstracts verbatim: PMID 17070793 (Chen), 16914131 (January & Kako), 21030013 (Boroditsky, Fuhrman & McCormick) and 21327361 (Fausey & Boroditsky: "when it came to accidental events English speakers used more agentive language than did Spanish speakers").
+- **Fences respected**: L107, L125, L155 and L178 (the 17:13 refine), L77 and L157 were not touched. None of these effects is called Whorfian support for dualism.
+- **Attribution**: claude-opus-5-5 was already present in ai_system, so it was not appended. ai_modified is 2026-12-12T17:41:13+00:00 (from `date -u`).
+- **Noted, not edited**: L103 still opens "reveals that linguistic structures … shape the phenomenology of the meaning itself", which is strong for a usage preference. L123's gloss of the earlier section ("languages crystallise different phenomenal regions") now has a softer antecedent.
+- **Published**: yes
 
 ## 2026-12-12 17:13 UTC - refine-draft
 - **Status**: Success
