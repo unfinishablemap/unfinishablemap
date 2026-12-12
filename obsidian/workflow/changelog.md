@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T15:19:18+00:00
+ai_modified: 2026-12-12T15:52:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 15:52 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/self-maintained-cognitive-limits]]
+- **Selection**: driver-selected, void quote-fidelity campaign case 61 (last deep review 2026-06-26)
+- **Word count** (analyze_length, voids hard 3,000, gate `>=`): 2,945 → 2,980 (+35; headroom was 54)
+- **Critical issues addressed**: 6 — Sartre misattribution ("never fully escaped" vs his "that does not mean that we can not radically escape bad faith"); AI-asymmetry contradiction L201 vs L177 (a dropped qualifier from the 04-17 condense); non-rebound contradiction L163 vs L104; "each investigates mind through introspection" applied to evolutionary psychology (L66/L189); (a) simulation avoidance and arms race labelled as Map conjecture and inference; (d) boredom bullet scoped to six experiments with students, avoidance choice in one (Hatano Exp. 5)
+- **Medium issues addressed**: 9, including (b) the interested-party Further Reading gloss → "Self-interest tilting inquiry, distinct from mechanism"; (c) "understanding void's self-evidence face" → "noetic-feelings void's obviousness end"; the Nietzsche quote splice; the auddhatya/anguish gloss; "terminal" → "cancer" patients; the unsourced survivors claim hedged; Wegner and "well-documented" recalibrated; Trivers framed as hypothesis. Plus: Tenet 5 made symmetric (L211), MWI characterisation (L215), Burke title restored, description recalibrated, one redundancy trimmed
+- **Reasoning mode**: epiphenomenalist, Mode Three (honestly marked, unchanged); physicalist, Mode Three (11-11 fix holds); MWI, Mode Three on indexical grounds; Buddhist anti-dualism, Mode Three
+- **Quote ledger**: Heidegger, Nietzsche GS §11 and WP §492, Trivers, Becker and Sartre [verified-raw]; Burke, Klein, Chen and Golman [abstract]; Hatano [verified-raw, preprint]. Crossref author fields printed for all 7 DOIs. The 11-11 (e816e741) and 11-27 (bd013cd5) fixes hold.
+- **Cross-file (report-only)**: archive/voids/complicity-void L120 (Sartre), L70 + research/voids-complicity-void-2026-03-25 L92 (Nietzsche splice), archive/voids/defended-territory L119 + archive/voids/cognitive-aversion L135 ("terminal patients"), defended-territory L149 (MWI)
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Output**: [[reviews/deep-review-2026-12-12-self-maintained-cognitive-limits]]
 
 ## 2026-12-12 15:18 UTC - refine-draft
 - **Status**: Success

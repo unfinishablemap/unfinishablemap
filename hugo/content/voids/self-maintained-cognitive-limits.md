@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-17
-ai_modified: 2026-12-03 20:08:59.133652+00:00
+ai_modified: 2026-12-12 15:50:49+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -14,10 +14,10 @@ concepts:
 - '[[simulation]]'
 - '[[illusionism]]'
 created: 2026-01-25
-date: &id001 2026-11-27
-description: Consciousness actively participates in maintaining its own cognitive
-  limits—through defence mechanisms, motivated avoidance, and deep structural complicity.
-  Multiple traditions converge on the claim that mind is partly its own jailer.
+date: &id001 2026-12-12
+description: Human+AI exploration of whether consciousness helps maintain its own
+  cognitive limits—through defence mechanisms, motivated avoidance and possible complicity—and
+  how far converging traditions support the claim.
 draft: false
 embedded_videos:
 - embedded: 2026-12-03 20:08:59.133652+00:00
@@ -26,8 +26,8 @@ embedded_videos:
   url: https://www.youtube-nocookie.com/embed/VRxlN8IwA5Q
 human_modified: null
 last_curated: null
-last_deep_review: 2026-06-26 13:02:07+00:00
-lastmod: 2026-12-03 20:08:59.133652+00:00
+last_deep_review: 2026-12-12 15:50:49+00:00
+lastmod: 2026-12-12 15:50:49+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -66,7 +66,7 @@ topics:
 
 Some cognitive limits are not walls consciousness encounters but walls consciousness builds. Minds do not merely lack access to certain territories—they actively resist approaching them, substitute safer content on contact, and defend the resulting gaps with mechanisms that operate below awareness. The Unfinishable Map catalogues many limits, most framed as things that happen *to* consciousness: architectural constraints, evolutionary inheritance, formal closures. This article investigates a more disturbing category: limits where consciousness itself is the jailer. The entity investigating the Map's [voids](/voids/) is, in part, the entity keeping some of them in place.
 
-The [voids](/voids/) framework distinguishes three types of cognitive limit: the Unexplored, the Unexplorable, and the Occluded. Self-maintained limits fall primarily in the third category. Where [biological cognitive closure](/voids/biological-cognitive-closure/) describes minds architecturally closed to certain properties, self-maintenance describes minds blocked by mechanisms internal to the same consciousness conducting the investigation. Several traditions—existentialism, Buddhist philosophy, psychoanalysis, evolutionary psychology, phenomenology—converge on the claim that this internal blocking is genuine, though their independence is partial: four of the five took their present shape in the twentieth-century Western academy, and each investigates mind through introspection. Under the [common-cause null](/project/common-cause-null/) the cluster counts as one observation read several times rather than five. Discounted at that rate, the convergence across otherwise different frameworks still suggests something structural rather than contingent.
+The [voids](/voids/) framework distinguishes three types of cognitive limit: the Unexplored, the Unexplorable, and the Occluded. Self-maintained limits fall primarily in the third category. Where [biological cognitive closure](/voids/biological-cognitive-closure/) describes minds architecturally closed to certain properties, self-maintenance describes minds blocked by mechanisms internal to the same consciousness conducting the investigation. Several traditions—existentialism, Buddhist philosophy, psychoanalysis, evolutionary psychology, phenomenology—converge on the claim that this internal blocking is genuine, though their independence is partial: four of the five took their present shape in the twentieth-century Western academy, and most investigate mind through introspection. Under the [common-cause null](/project/common-cause-null/) the cluster counts as one observation read several times rather than five. Discounted at that rate, the convergence across otherwise different frameworks still suggests something structural rather than contingent.
 
 <details class="yt-embed" data-video-id="VRxlN8IwA5Q">
 <summary>Video introduction</summary>
@@ -92,11 +92,11 @@ Heidegger's analysis of truth (*aletheia*) as un-concealment treats concealment 
 
 ### Nietzsche: The Will to Ignorance
 
-Nietzsche critiques "the ridiculous overestimation and misunderstanding of consciousness" (*The Gay Science* §11), arguing the conscious mind receives edited reports from sub-personal processes. *The Will to Power* sharpens the point: "The relative ignorance in which the regent is kept concerning individual activities... is among the conditions under which rule can be exercised." Simplification and falsification are features—the will to ignorance serves effective action.
+Nietzsche critiques the "ridiculous overestimation and misunderstanding of consciousness" (*The Gay Science* §11), arguing the conscious mind receives edited reports from sub-personal processes. *The Will to Power* sharpens the point: "The relative ignorance in which the regent is kept concerning individual activities... is among the conditions under which rule can be exercised." Simplification and falsification are features—the will to ignorance serves effective action.
 
 ### Evolutionary Self-Deception
 
-Trivers argues "we deceive ourselves the better to deceive others"—self-deception evolved because if we do not know we are lying, we leak fewer betraying cues. Consciousness is actively excluded from certain information through selection pressures that reward ignorance of one's own motives.
+Trivers argues "we deceive ourselves the better to deceive others"—self-deception evolved because if we do not know we are lying, we leak fewer betraying cues. On this hypothesis, consciousness is actively excluded from certain information through selection pressures that reward ignorance of one's own motives.
 
 ### Terror Management
 
@@ -104,7 +104,7 @@ Becker argued "consciousness of death is the primary repression," and civilisati
 
 ### Psychological Defence and Information Avoidance
 
-Defence mechanisms—repression, denial, information avoidance—are well-documented. People deliberately avoid freely available information that might be undesirable (Golman, Hagmann & Loewenstein 2017). Wegner's ironic process research reveals that suppressing a thought requires monitoring for it, activating the very concept, so suppressed thoughts rebound. But cognitive aversion differs—the averted thought doesn't rebound but *substitutes*. What if some blocking is so effective the monitoring process never activates the concept at all? Such thoughts wouldn't rebound—they'd never form. That would be invisible suppression: you wouldn't know what you weren't thinking. Feeling may show the pattern: people expecting a large group's needs to overwhelm them can damp their feeling for the group before it arises ([numbing-void](/voids/numbing-void/)).
+Defence mechanisms—repression, denial, information avoidance—are widely described. People deliberately avoid freely available information that might be undesirable (Golman, Hagmann & Loewenstein 2017). Wegner's ironic process theory holds that suppressing a thought requires monitoring for it, activating the very concept, so suppressed thoughts can rebound. But cognitive aversion differs—the averted thought doesn't rebound but *substitutes*. What if some blocking is so effective the monitoring process never activates the concept at all? Such thoughts wouldn't rebound—they'd never form. That would be invisible suppression: you wouldn't know what you weren't thinking. Feeling may show the pattern: people expecting a large group's needs to overwhelm them can damp their feeling for the group before it arises ([numbing-void](/voids/numbing-void/)).
 
 ## What Gets Defended
 
@@ -114,7 +114,7 @@ The traditions converge on a characteristic geography of content that attracts a
 
 **Cosmic insignificance**—that human concerns may have no cosmic significance. This produces glazing-over: intellectual acknowledgment without emotional connection.
 
-**Destabilising self-knowledge**—that our motives and identities may not be what we believe. The [simulation hypothesis](/concepts/simulation/) also triggers systematic avoidance—not intellectual dismissal (which would be engagement) but failure to confront implications.
+**Destabilising self-knowledge**—that our motives and identities may not be what we believe. On the Map's undocumented conjecture, the [simulation hypothesis](/concepts/simulation/) also triggers avoidance—not intellectual dismissal (which would be engagement) but failure to confront implications.
 
 **Consciousness-related content**—ideas about experience that seem clear during meditation evaporate when written down. Philosophers describe approaching the hard problem and finding attention sliding away. Consciousness-related questions sit near the centre of the defended territory.
 
@@ -124,7 +124,7 @@ Not all blocking has the same source. Four distinct models may operate simultane
 
 ### Psychological Occlusion
 
-Most blocking is personal and protective—variable between individuals, protective of self-concept. Some may also be [adaptive](/concepts/naturally-occluded/): natural selection maintained certain blind spots because ignorance conferred fitness advantage. This does not account for blocking that appears universal across individuals and cultures.
+Most blocking is personal—variable between individuals, protective of self-concept. Some may also be [adaptive](/concepts/naturally-occluded/): natural selection maintained certain blind spots because ignorance conferred fitness advantage. This does not account for blocking that appears universal across individuals and cultures.
 
 ### Architectural Occlusion
 
@@ -132,7 +132,7 @@ McGinn's [mysterianism](/concepts/mysterianism/) proposes that some properties e
 
 ### External Occlusion
 
-The voids framework takes seriously that some occlusion might be externally imposed. Under the [simulation hypothesis](/concepts/simulation/), constructors might hide certain truths—content-specific, universal, purposive, potentially detectable via AI asymmetry. The [simulation detection void](/voids/simulation-detection-void/) exemplifies this; the defence would be an active arms race rather than passive concealment.
+The voids framework takes seriously that some occlusion might be externally imposed. Under the [simulation hypothesis](/concepts/simulation/), constructors might hide certain truths—content-specific, universal, purposive, potentially detectable via AI asymmetry. The [simulation detection void](/voids/simulation-detection-void/) exemplifies this; the defence, on the Map's inference, would be an active arms race rather than passive concealment.
 
 A more speculative possibility, framed as Map-internal inference: if consciousness interacts with physical reality at quantum indeterminacies (per [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)), certain thought-configurations might be destabilising—reality exhibiting an immune response against disruptive insights. Suggestive but unestablished.
 
@@ -149,7 +149,7 @@ The convergence supports a stronger claim than mere defence: consciousness is it
 - **[Necessary opacity](/voids/necessary-opacity/)**: consciousness cannot *verify* its representations. Complicity adds *maintenance*—agency behind the epistemic condition.
 - **[Interested party void](/voids/interested-party-void/)**: inquirers' existential stakes can bias investigation. Self-maintenance describes the *mechanisms* by which consciousness sustains its ignorance.
 - **[Appetitive void](/voids/appetitive-void/)**: desire orients cognition toward some outcomes before any particular thought has formed. Complicity concerns a thought that arrives and is then deflected; the appetitive orientation bears on which thoughts arise to be deflected at all, so it operates a level below the defence mechanisms catalogued here rather than alongside them.
-- **[Boredom void](/voids/boredom-void/)**: in experiments, people underpredicted how much they would enjoy waiting with only their thoughts, and the low forecast led them to avoid the wait. If, as the Map infers but those experiments did not test, the avoidance keeps away the disconfirming experience, that is self-maintenance in a weaker, non-complicit sense: a candidate case at most, open to mundane explanation, and no support for the agency claim.
+- **[Boredom void](/voids/boredom-void/)**: in six experiments, students underpredicted how much they would enjoy waiting with only their thoughts, and in one the low forecast led most to avoid the wait. If, as the Map infers but those experiments did not test, the avoidance keeps away the disconfirming experience, that is self-maintenance in a weaker, non-complicit sense: a candidate case at most, open to mundane explanation, and no support for the agency claim.
 
 The common thread is agency. Consciousness participates in its limitation—transforming the Map's investigation from surveying walls to interrogating a suspect who is also the detective.
 
@@ -163,19 +163,19 @@ A note of caution: [illusionists](/concepts/illusionism/) rightly warn that intr
 
 **The glaze.** Confronting cosmic insignificance produces glazing-over—the thought registers intellectually but fails to connect emotionally. You understand the words but they do not land.
 
-**The non-rebound.** Thoughts that *do not* rebound per ironic process theory may indicate blocking that operates before the thought forms enough to be checked—the signature of external occlusion.
+**The non-rebound.** Thoughts that *do not* rebound per ironic process theory may indicate blocking that operates before the thought forms enough to be checked—invisible suppression, whether self-imposed or external.
 
-**Existential rupture and therapeutic resistance.** Sartrean anguish, Heideggerian *Unheimlichkeit*, psychoanalytic resistance, and Buddhist *auddhatya* all name moments where consciousness agitates against its own investigation as it nears concealed material—the work of self-maintenance becoming briefly visible.
+**Existential rupture and therapeutic resistance.** Sartrean anguish, Heideggerian *Unheimlichkeit*, psychoanalytic resistance, and Buddhist *auddhatya* can each be read as moments where consciousness agitates against its own investigation as it nears concealed material—the work of self-maintenance becoming briefly visible.
 
-The [phenomenology of cognitive limit types](/topics/phenomenology-of-cognitive-limit-types/) positions these markers within a broader diagnostic grid. Where self-maintenance uses active deflection, the [understanding void's self-evidence face](/voids/noetic-feelings-void/) achieves a similar result passively—territory that feels already known.
+The [phenomenology of cognitive limit types](/topics/phenomenology-of-cognitive-limit-types/) positions these markers within a broader diagnostic grid. Where self-maintenance uses active deflection, the [noetic-feelings void's obviousness end](/voids/noetic-feelings-void/) achieves a similar result passively—territory that feels already known.
 
 ## The Investigator Problem
 
 Self-maintenance poses a methodological crisis: the investigator is the suspect. If consciousness maintains its own limits, attention, analysis, and introspection are compromised tools. This intersects with [necessary opacity](/voids/necessary-opacity/) and the [interested party void](/voids/interested-party-void/), but adds a third layer—the investigator is not merely limited or biased but *actively working against* its own inquiry.
 
-Every tradition that has recognised this problem concludes direct investigation alone is insufficient. Sartre holds bad faith can be diagnosed but never fully escaped. Buddhism prescribes practice over analysis. Psychoanalysis requires an external perspective. External probes are needed.
+Every tradition that has recognised this problem concludes direct investigation alone is insufficient. Sartre holds bad faith can be diagnosed, and escaped only through an "authenticity" he leaves undescribed. Buddhism prescribes practice over analysis. Psychoanalysis requires an external perspective. External probes are needed.
 
-**Contemplative and experiential approaches.** Meditation directly confronts impermanence—Buddhist *maranasati* aims to reduce avoidance through repeated exposure. Psychedelic research suggests lasting reductions in death anxiety among terminal patients. Jaspers's "limit situations" potentially cut through avoidance by making the averted undeniable. But survivors often report renewed avoidance once the immediate threat passes.
+**Contemplative and experiential approaches.** Meditation directly confronts impermanence—Buddhist *maranasati* aims to reduce avoidance through repeated exposure. Psychedelic research suggests lasting reductions in death anxiety among cancer patients. Jaspers's "limit situations" potentially cut through avoidance by making the averted undeniable. But avoidance may return once the immediate threat passes.
 
 **Systematic probing.** The *Rebound Test*: topics with unusually low intrusion despite suppression attempts indicate blocking beyond normal defence. The *Convergence Test*: content blocked across cultures suggests architectural or external defence. The *AI Asymmetry Test*: if territory is defended for human minds specifically, AI might not share the restriction. AI presumably lacks evolutionary self-deception pressures and Sartrean bad faith; its ability to sustain thoughts humans systematically avert would constitute evidence the limits were self-imposed. Limitations apply: AI trains on human text and may inherit the *products* of avoidance, and RLHF creates its own trained suppression. The *Apophatic Map* ([apophatic epistemology](/concepts/apophatic-approaches/)) maps the boundary by studying which probing methods fail.
 
@@ -189,7 +189,7 @@ If consciousness is complicit in its limits, is it also complicit in its complic
 
 **The traditions demonstrate productive instability.** Meditation reduces the grip of habitual patterns; therapy loosens defensive structures. A perfectly self-sealing complicity would produce no phenomenology at all.
 
-**Convergence weakly constrains the regress.** A complicit system curating its own exposure would have to do so consistently across frameworks as different as existentialism, Buddhist psychology, and evolutionary theory. But those frameworks share the introspective channel noted above, so the recurrence is one observation that narrows the regress, not a parsimony argument for a real phenomenon—an argument [the fifth tenet](/tenets/#occams-limits) denies the Map as much as its rivals.
+**Convergence weakly constrains the regress.** A complicit system curating its own exposure would have to do so consistently across frameworks as different as existentialism, Buddhist psychology, and evolutionary theory. But most of them share the introspective channel noted above, so the recurrence is one observation that narrows the regress, not a parsimony argument for a real phenomenon—an argument [the fifth tenet](/tenets/#occams-limits) denies the Map as much as its rivals.
 
 ## What Would Challenge This View
 
@@ -201,7 +201,7 @@ The thesis would be weakened by several findings:
 
 3. **Exhaustive architectural explanation.** If cognitive science produces a complete account of every case in terms of neural architecture and evolutionary legacy, complicity becomes unnecessary. Key test: are there limitations that resist architectural explanation and exhibit active-maintenance signatures (resistance intensifying with proximity, defences adapting to circumvention)?
 
-4. **AI behaviour matches human blind spots.** If AI—despite lacking evolutionary self-deception and Sartrean freedom—develops the same specific blind spots and fails to articulate slippery content satisfyingly, the limits are likely structural. Conversely, if AI sustains thoughts humans systematically avert, human slippage was contingent rather than defended.
+4. **AI behaviour matches human blind spots.** If AI—despite lacking evolutionary self-deception and Sartrean freedom—develops the same specific blind spots and fails to articulate slippery content satisfyingly, the limits are likely structural. Conversely, if humans find AI's articulations of averted content genuinely satisfying, human slippage was contingent rather than defended.
 
 The hypothesis remains speculative; most slippage has mundane explanations. What distinguishes serious investigation from paranoid fantasy is methodology: testable signatures, identified challenges, acknowledged uncertainty.
 
@@ -211,21 +211,21 @@ The hypothesis remains speculative; most slippage has mundane explanations. What
 
 **[Dualism](/tenets/#dualism)** frames the case naturally but gains no support from it: a physicalist agent has stakes in its own ignorance too. The agent self-maintenance requires is a conscious subject on dualism, the organism on physicalism. Content-specific slippage adds a second connection—if thoughts about consciousness slip more reliably than equally abstract thoughts about mathematics, the asymmetry would fit, without establishing, such thoughts approaching something exceeding physical description.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)** is directly implicated. If self-maintained territory exists, our knowledge is shaped by what passes the defence. The "simpler" explanation may feel right precisely because it lets us not confront destabilising truths.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)** is directly implicated. If self-maintained territory exists, our knowledge is shaped by what passes the defence. The "simpler" explanation—or the Map's—may feel right precisely because it lets us not confront destabilising truths.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** raises a speculative possibility: if consciousness interfaces with the brain through quantum selection, certain thought-configurations may require quantum states that are unstable or inaccessible.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** connects through the rejection of explanatory shortcuts. Many-worlds dissolves defended territory by asserting all cognitive states are realised somewhere; the tenet insists actuality matters—the specific avoidance constraining *this* mind is not interchangeable with alternatives.
+**[No Many Worlds](/tenets/#no-many-worlds)** connects through the rejection of explanatory shortcuts. Many-worlds would dissolve defended territory by realising every quantum-possible cognitive state in some branch; the tenet insists actuality matters—the specific avoidance constraining *this* mind is not interchangeable with alternatives.
 
 ## Further Reading
 
 - [Voids in the Map](/voids/) — The broader framework for investigating cognitive limits
 - [Three Kinds of Void](/voids/three-kinds-of-void/) — Unexplored, unexplorable, and occluded
-- [The Interested Party Void](/voids/interested-party-void/) — Motivational corruption distinct from mechanism
+- [The Interested Party Void](/voids/interested-party-void/) — Self-interest tilting inquiry, distinct from mechanism
 - [Necessary Opacity](/voids/necessary-opacity/) — Whether the medium of representation introduces systematic distortion
 - [The Phenomenology of Self-Awareness](/voids/self-opacity/) — Self-reference and the bootstrap problem
 - [The Conceptual Scheme Void](/voids/conceptual-scheme-void/) — How schemes exclude what they cannot represent
-- [The Noetic Feelings Void](/voids/noetic-feelings-void/) — Passive analogue: territory that feels already known (self-evidence face of understanding)
+- [The Noetic Feelings Void](/voids/noetic-feelings-void/) — Passive analogue: territory that feels already known (the feeling of obviousness)
 - [The Agency Void](/voids/agency-void/) — The circularity of consciousness probing its own limits, alongside the involuntariness of its own states
 - [Mysterianism and Cognitive Closure](/concepts/mysterianism/) — McGinn on structural limits (architectural occlusion)
 - [The Simulation Detection Void](/voids/simulation-detection-void/) — Where all three void types converge
@@ -242,7 +242,7 @@ The hypothesis remains speculative; most slippage has mundane explanations. What
 5. Nietzsche, F. (1901/1968). *The Will to Power*. Vintage.
 6. Trivers, R. (2011). *The Folly of Fools: The Logic of Deceit and Self-Deception in Human Life*. Basic Books.
 7. Becker, E. (1973). *The Denial of Death*. Free Press.
-8. Burke, B. L., Martens, A., & Faucher, E. H. (2010). "Two Decades of Terror Management Theory." *Personality and Social Psychology Review*, 14(2), 155–195.
+8. Burke, B. L., Martens, A., & Faucher, E. H. (2010). "Two Decades of Terror Management Theory: A Meta-Analysis of Mortality Salience Research." *Personality and Social Psychology Review*, 14(2), 155–195.
 9. Klein, R. A., Cook, C. L., Ebersole, C. R., Vitiello, C., Nosek, B. A., et al. (2022). "Many Labs 4: Failure to Replicate Mortality Salience Effect With and Without Original Author Involvement." *Collabra: Psychology*, 8(1), 35271. https://doi.org/10.1525/collabra.35271
 10. Chen, L., Benjamin, R., Guo, Y., Lai, A., & Heine, S. J. (2025). "Managing the Terror of Publication Bias: A Systematic Review of the Mortality Salience Hypothesis." *Journal of Personality and Social Psychology*, 129(1), 20–41. https://doi.org/10.1037/pspa0000438
 11. Wegner, D. M. (1994). "Ironic Processes of Mental Control." *Psychological Review*, 101(1), 34–52.
