@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T19:40:25+00:00
+ai_modified: 2026-12-12T21:23:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 21:23 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/epistemological-limits-occams-razor]]
+- **Word count**: 2,962 → 2,957 (−5; analyze_length, voids hard 3,000)
+- **Critical issues addressed**: 6. Zanotti misdescribed: the abstract (IUSS OAI) has no "explanatory costs" list. Quine's Darwin passage stated flat: "some encouragement" and "If … gene-linked trait" restored. Sober (2001) → (2002), and "may lack". Tenet 2's minimality grounded in parsimony, contra `tenets.md` L69. Fusion-void gloss: "chooses … same economy … parsimony arrives as a finished percept", against Körding's mixture model and pcommon 0.28. Dualism said to rest on "the interaction tenets, the rejection of Many-Worlds", contra `tenets.md` L172.
+- **Medium issues addressed**: 6. Crick elision dropped the physical-sciences concession. Mach credited with "continuous matter felt right". Stale "phenomenological-method article" (archived 2026-04-05). Unhedged "consciousness falls outside". "confirms" → "supports". Dangling "such a domain".
+- **Folded tasks**: (a) parsimony-cluster siblings, this page's L40/L50/L128; (b) Tenet 2 minimality, item (2); (c) fusion-void gloss, item (1), L68/L116. This page's part only.
+- **Quote ledger**: 10 Quine/Goodman strings [verified-raw] (gwern scans), 2 added Quine strings [verified-raw], Zanotti [abstract], Crick [secondary: Wikiquote raw; archive.org restricted]. Körding and McGinn claims checked at full text.
+- **Reasoning modes**: no named-opponent replies; the Quine eliminativist bet is boundary-marked.
+- **Output**: [[reviews/deep-review-2026-12-12-epistemological-limits-occams-razor]]
 
 ## 2026-12-12 20:42 UTC - refine-draft
 - **Status**: Success
