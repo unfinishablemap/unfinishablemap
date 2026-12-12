@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-08 21:39:31+00:00
+ai_modified: 2026-12-12 00:38:04+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -46,7 +46,7 @@ concepts:
 - '[[content-specificity-of-mental-causation]]'
 - '[[interface-friction]]'
 created: 2026-01-14
-date: &id001 2026-12-08
+date: &id001 2026-12-12
 description: 'The hypothesis that consciousness acts on the brain through phenomenal
   attention: the phenomenal/computational distinction, evidence, and what would falsify
   it.'
@@ -54,7 +54,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 22:56:09+00:00
-lastmod: 2026-12-08 21:39:31+00:00
+lastmod: 2026-12-12 00:38:04+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -130,9 +130,9 @@ Attention functions as the **interface layer** between consciousness and neural 
 | Attention mediates consciousness's causal influence | Specifies the downward direction of bidirectional interaction |
 | Consciousness can only influence what it attends to | Explains [brain specialness](/concepts/brain-interface-boundary/)—why not psychokinesis |
 | Conscious behavioural throughput is severely limited | Consistent with a constrained interface |
-| A candidate mechanism exists (quantum Zeno effect) | Rapid observation holds desired neural patterns (alternatives possible) |
+| Candidate mechanisms exist (post-decoherence selection; quantum Zeno effect) | Selection fixes which neural outcome becomes actual; on the Zeno variant, rapid observation holds desired patterns |
 
-If consciousness can influence matter, why not everywhere? The [brain-interface-boundary](/concepts/brain-interface-boundary/) article develops why: attention requires neural infrastructure, the candidate mechanisms require rapid observation achievable only within neural systems, and [selection](/concepts/consciousness-selecting-neural-patterns/) works by biasing ongoing neural competition that external systems are not part of.
+If consciousness can influence matter, why not everywhere? The [brain-interface-boundary](/concepts/brain-interface-boundary/) article develops why: attention requires neural infrastructure, Stapp's Zeno candidate requires rapid observation achievable only within neural systems, and [selection](/concepts/consciousness-selecting-neural-patterns/) works by biasing ongoing neural competition that external systems are not part of.
 
 The interface specified here is the human case. Whether and how the same coupling might vary in efficacy *across species* — along selection bandwidth, fidelity, granularity, and candidate-type coupling — is treated in [interface-efficacy-and-the-cognitive-gap](/topics/interface-efficacy-and-the-cognitive-gap/). The strict per-event ceiling on any such selection (log₂(N) bits over the brain-prepared candidate set) is derived in [selection-only-mind-influence](/topics/selection-only-mind-influence/).
 
@@ -217,7 +217,7 @@ The hypothesis would fail if:
 
 1. **Consciousness without attention mechanisms**: Robust evidence of influence through channels other than attention
 2. **Phenomenal attention proved exhaustively predictable from computational attention**: If knowing every detail of computational attention states allowed perfect prediction of phenomenal states with no residual, the distinction might be merely epistemic
-3. **Quantum decoherence too fast**: No quantum effects surviving attention timescales at any candidate sites (though alternative physics could preserve the interface hypothesis)
+3. **Quantum decoherence too fast**: No quantum effects surviving attention timescales at any candidate sites, which would falsify Stapp's Zeno variant but not [post-decoherence selection](/apex/post-decoherence-selection-programme/)
 4. **Willed and instructed attention prove identical**: If "willed" attention is instructed with hidden instructions
 5. **Many-worlds interpretation confirmed**: Selection would be illusory—consciousness finding itself in branches rather than selecting outcomes
 
@@ -235,7 +235,7 @@ This bounds what the interface hypothesis can claim. Phenomenal attention biases
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The interface hypothesis specifies the downward direction. Schwartz's OCD neuroplasticity is suggestive rather than grounding: the original PET study had only 18 participants and its metabolic finding has not been replicated by the same method outside the UCLA group, though Nakatani et al. (2003) found a right-caudate decrease after behaviour therapy in 22 patients, measured by blood flow (see [clinical neuroplasticity evidence](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/)). Whether attentional effort specifically or behavioural change more broadly carries the causal role remains open.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: The phenomenology of attention *as selection* presupposes genuine alternatives—choosing *this* over *that*. On MWI, both occur. Self-locating explains the *appearance* of efficacy, and the standard indexical reply adds that phenomenology in *this* branch correlates with Born-rule amplitude weight, so differential results between engaged and passive attention have a within-branch physical story. The disagreement with MWI is a tenet commitment honestly noted, not a victory over MWI on its own terms.
+**[No Many Worlds](/tenets/#no-many-worlds)**: The Map reads attention *as selection* among genuine alternatives—choosing *this* over *that*. On MWI, both occur. Self-locating explains the *appearance* of efficacy, and the standard indexical reply adds that phenomenology in *this* branch correlates with Born-rule amplitude weight, so differential results between engaged and passive attention have a within-branch physical story. The disagreement with MWI is a tenet commitment honestly noted, not a victory over MWI on its own terms.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: Reducing phenomenal attention to computational attention appears parsimonious, but purchases simplicity by leaving the datum unexplained. The felt character of attention is arguably the most immediately known datum. The interface hypothesis adds complexity but offers a reading of why attention feels effortful.
 

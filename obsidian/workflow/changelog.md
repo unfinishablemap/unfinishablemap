@@ -1,9 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-11T23:55:33+00:00
+ai_modified: 2026-12-12T00:38:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 00:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/attention-as-interface]]
+- **Task**: [[reviews/tenet-check-2026-12-11]] Priority List item 4 (W5): Tenet 2 lines that still made the hypothesis depend on Zeno or surviving coherence after the 12-08 `6f601b4c3f` re-grade set L204 to post-decoherence selection as the Map's preferred route (`tenets.md` L77, L91), plus the Tenet 4 opener resting on a felt datum
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted tenet-check package
+- **Word count** (analyze_length, concepts hard 3,500, gate `>=`): 3,464 → 3,475 (+11, as planned); headroom 35 → 24
+- **Changes** (report's NEW verbatim, each OLD count 1 before editing):
+  - L216 falsifier 3 (+2): "(though alternative physics could preserve the interface hypothesis)" → ", which would falsify Stapp's Zeno variant but not [[apex/post-decoherence-selection-programme|post-decoherence selection]]". The list head "The hypothesis would fail if:" now reads item 3 as a partial falsifier; the item still names something that counts against the hypothesis
+  - L131 (0): "the candidate mechanisms require rapid observation" → "Stapp's Zeno candidate requires rapid observation"; the other two reasons (neural infrastructure; biasing ongoing neural competition) still answer "why not everywhere"
+  - L129 hypothesis-table row (+9): "A candidate mechanism exists (quantum Zeno effect) | Rapid observation holds desired neural patterns (alternatives possible)" → "Candidate mechanisms exist (post-decoherence selection; quantum Zeno effect) | Selection fixes which neural outcome becomes actual; on the Zeno variant, rapid observation holds desired patterns"; two columns, no wikilink, no stray `|`
+  - L234 Tenet 4 opener (0): "The phenomenology of attention *as selection* presupposes genuine alternatives" → "The Map reads attention *as selection* among genuine alternatives"; "On MWI, both occur." and the closing tenet-commitment concession stand unchanged
+- **Not applied**: optional L177 "Sites where quantum effects survive" → "Proposed sites where quantum effects might survive" (+2): would take the net to +13, over the +11 cap set in the task. L113, L202, L206 and the COGITATE line are owned by other open P3s and were not touched
+- **Checks**: pronoun and next-sentence check after each replacement ("both" at L234 still refers to this/that; L131's ", and selection works…" clause intact); no "This is not X. It is Y.", no "load-bearing"; no Born-rule or cross-branch premise added (L234's Born-rule clause is the MWI side's existing reply, untouched); every heading and anchor unchanged (135 inbound links)
+- **Engagement classification**: MWI (L234): Mode Three; the paragraph already marks the disagreement as a tenet commitment and claims no refutation inside MWI
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-11 23:55 UTC - pessimistic-review
 - **Status**: Success
