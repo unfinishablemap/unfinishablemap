@@ -2,9 +2,9 @@
 title: "Surprise, Prediction Error, and Consciousness"
 description: "Predictive processing explains what triggers surprise and how threat differs from delight, but not why prediction error is felt. The Map reads that remainder as marking experience off from processing."
 created: 2026-02-09
-modified: 2026-02-22
+modified: 2026-12-12
 human_modified:
-ai_modified: 2026-11-13T22:42:43+00:00
+ai_modified: 2026-12-12T19:40:25+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -192,7 +192,7 @@ Surprise connects to The Unfinishable Map's [[tenets]] at multiple points.
 
 **[[tenets#^dualism|Dualism]]**: The irreducibility of felt surprise to prediction error is an instance of the broader explanatory gap (Chalmers 1996). PP describes the computational structure of failed prediction; phenomenal surprise is what failed prediction *is like* for a subject. No amount of computational detail closes the gap between "high-magnitude prediction error" and "the jolt of the unexpected." The qualitative richness of the prediction error spectrum deepens this point: a type-B materialist must hold that the specific qualitative character of each experience—why high-precision error feels like *sharp surprise* rather than *mild unease* or nothing at all—is identical to some physical property, even though no amount of physical description reveals this identity. The accumulation of brute psychophysical identities needed to cover the full spectrum of surprise experience—from micro-correction to existential vertigo—makes the identity theory less an explanation than a catalogue of unexplained correspondences.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: The reorientation phase of surprise—where consciousness actively restructures the experiential field in response to violated expectation—suggests that phenomenal states causally contribute to cognitive outcomes. The *way* attention is redirected depends on the qualitative character of the surprise: alarm directs attention differently from curiosity, and this difference in phenomenal flavour shapes the downstream cognitive response. The epiphenomenalist's best reply, that co-optimised machinery produces both the feeling and the response, explains the pairing without saying why each response feels as it does.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: The reorientation phase of surprise—where consciousness actively restructures the experiential field in response to violated expectation—is compatible with phenomenal states causally contributing to cognitive outcomes. The *way* attention is redirected depends on the qualitative character of the surprise: alarm directs attention differently from curiosity, and on the Map's reading this difference in phenomenal flavour shapes the downstream cognitive response. The epiphenomenalist's best reply, that co-optimised machinery produces both the feeling and the response, explains the pairing without saying why each response feels as it does, which interactionism does not say either.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The Map speculates that the attentional reorientation triggered by surprise may involve consciousness influencing which neural patterns become actual—selecting among quantum-indeterminate states in the moment when a surprising event demands a response that existing neural habits do not cover. If such selection acts anywhere in surprise, the reorientation phase is the natural place: it follows the reflexive startle and begins where habitual processing has failed.
 

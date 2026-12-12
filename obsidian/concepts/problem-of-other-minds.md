@@ -2,9 +2,9 @@
 title: "Problem of Other Minds"
 description: "How can we know others are conscious? Philosophical approaches to the epistemic asymmetry, and how dualism both sharpens and grounds the inference."
 created: 2026-01-14
-modified: 2026-11-17
+modified: 2026-12-12
 human_modified: null
-ai_modified: 2026-11-17T12:32:52+00:00
+ai_modified: 2026-12-12T19:40:25+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -123,7 +123,7 @@ If consciousness is non-physical, physical evidence is even more indirect. The [
 
 Dualism does not merely deepen the problem. Interactionist dualism—the version the Map defends—supplies epistemic resources that physicalism and [[concepts/epiphenomenalism|epiphenomenalism]] lack.
 
-**Behavior as causal trace.** The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet holds that consciousness is not epiphenomenal: your consciousness shapes your behavior. Behavior therefore carries information about consciousness—not because behavior constitutes experience, but because experience partially causes it. An epiphenomenalist has no principled reason to trust behavioral evidence about other minds, since on their view behavior would be identical with or without consciousness. The interactionist's reply is that behavior is evidence *because* consciousness makes a causal difference.
+**Behavior as causal trace.** The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet holds that consciousness is not epiphenomenal: your consciousness shapes your behavior. Behavior therefore carries information about consciousness—not because behavior constitutes experience, but because, on the Map's reading, experience partially causes it. An epiphenomenalist can trust behavioral evidence about other minds only through a lawful psychophysical correlation, since on their view behavior would be identical with or without consciousness. The interactionist's reply is that behavior is evidence *because* consciousness makes a causal difference.
 
 **The discourse argument, causally calibrated.** Under interactionism, the cross-cultural existence of consciousness vocabulary reflects a shared cause—consciousness shaping how minds articulate their nature. An epiphenomenalist can explain the convergence as shared neural architecture producing consciousness-talk without consciousness contributing to it, which weakens the argument as standalone proof. The interactionist's specific advantage is calibration: refinements in how people describe experience track actual phenomenal distinctions, making consciousness-discourse a *reliable* indicator rather than merely a correlated one.
 
@@ -193,9 +193,9 @@ Several findings would change the landscape: (1) successful illusionist explanat
 
 The problem of other minds is epistemological—what we can *know*—not metaphysical. But it has special significance for the Map's dualist framework:
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** grounds inference from behavior to mind. Consciousness isn't epiphenomenal; it causally affects behavior. Your behavior provides evidence for your consciousness because your consciousness helps produce it. Without this tenet—under epiphenomenalism—the dualist would have no principled basis for inferring other minds from behavior at all.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** grounds inference from behavior to mind. Consciousness isn't epiphenomenal; it causally affects behavior. Your behavior provides evidence for your consciousness because your consciousness helps produce it. Without this tenet—under epiphenomenalism—the dualist could infer other minds from behavior only through a lawful psychophysical correlation.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** specifies *how* consciousness influences behavior—by biasing quantum indeterminacies in neural systems. This creates a tension: if each influence is minimal, the causal trace in any single behavior is hard to isolate from purely physical neural processing. But minimal influences aggregate through neural amplification—small biases at critical decision points cascade into macroscopic differences. The resulting behavioral evidence is real but coarse-grained: it reveals that consciousness is at work without exposing the fine-grained mechanism.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** specifies *how* consciousness influences behavior—by biasing quantum indeterminacies in neural systems. This creates a tension: if each influence is minimal, the causal trace in any single behavior is hard to isolate from purely physical neural processing. But minimal influences aggregate through neural amplification—small biases at critical decision points cascade into macroscopic differences. The resulting behavioral evidence fits consciousness at work without showing it, since neural processing predicts the same behavior and the influence is not detectable at current precision.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]** acknowledges that some domains remain beyond direct access. The problem of other minds exemplifies this: consciousness is knowable through inference rather than direct apprehension, but this doesn't make it unreal. Parsimony cannot settle the question because we lack the conceptual framework to judge what is truly "simpler" where subjectivity is the subject matter.
 

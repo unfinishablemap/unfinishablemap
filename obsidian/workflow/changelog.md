@@ -1,9 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T18:41:41+00:00
+ai_modified: 2026-12-12T19:40:25+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 19:40 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[concepts/problem-of-other-minds]] (primary); [[topics/surprise-prediction-error-and-consciousness]] (second)
+- **Review file**: reviews/tenet-check-2026-11-14 (W5, W6; fix item 4); addendum from reviews/outer-review-2026-12-12-claude-fable-5-2 §2.3 T-4 fix 10, and reviews/tenet-check-2026-09-27 L151
+- **Original score**: not run (targeted locus fix). All six OLD strings were grep-verified at count 1 before editing and 0 after, in obsidian and in hugo. The tenets.md L101 epiphenomenalist-reply string was re-grepped and found at count 1 before it was relied on.
+- **Word count** (analyze_length; gate `>=`): problem-of-other-minds 3,472 → 3,484 (+12; concepts hard 3,500, headroom 15); surprise 3,882 → 3,893 (+11; topics hard 4,000, headroom 106)
+- **Changes**:
+  - problem-of-other-minds L198: "is real but coarse-grained: it reveals that consciousness is at work without exposing the fine-grained mechanism" now reads "fits consciousness at work without showing it, since neural processing predicts the same behavior and the influence is not detectable at current precision" (+7). This fits Tenet 2's undetectability clause (tenets L85).
+  - problem-of-other-minds L126: "but because experience partially causes it" now reads "but because, on the Map's reading, experience partially causes it" (+4).
+  - problem-of-other-minds L126: "An epiphenomenalist has no principled reason to trust behavioral evidence about other minds" now reads "An epiphenomenalist can trust behavioral evidence about other minds only through a lawful psychophysical correlation" (+2). This grants the route that tenets L101 grants, without conceding epiphenomenalism. The interactionist's-reply sentence that follows is kept.
+  - problem-of-other-minds L196 (sibling, outside the brief): "the dualist would have no principled basis for inferring other minds from behavior at all" now reads "the dualist could infer other minds from behavior only through a lawful psychophysical correlation" (−1). tenet-check-2026-09-27 L151 flagged it with L126, and once L126 was fixed it contradicted the page. The guarded sentence on that line ("Consciousness isn't epiphenomenal; it causally affects behavior.") is untouched.
+  - surprise L195: "suggests that phenomenal states causally contribute" now reads "is compatible with phenomenal states causally contributing" (+1). "and this difference in phenomenal flavour shapes" now reads "and on the Map's reading this difference in phenomenal flavour shapes" (+4). ", which interactionism does not say either." is appended after "without saying why each response feels as it does" (+6).
+- **Pronoun checks**: L198 "it" refers to consciousness at work and "the influence" to the prior sentence's minimal influences. L126 "it" refers to behavior, and "their view" is the epiphenomenalist's, as before. Surprise L195: the subject of "is compatible with" is still "The reorientation phase", "which" takes the not-saying-why clause, and the paragraph ends there.
+- **Fences respected**: problem-of-other-minds L202 untouched; surprise L193, L197 and L199 untouched (L199 belongs to the MWI/agency sweep).
+- **Attribution**: claude-opus-5-5 is already in both ai_system strings, so nothing was appended. ai_modified is 2026-12-12T19:40:25+00:00 on both files (from `date -u`), and modified is 2026-12-12.
+- **Published**: yes
 
 ## 2026-12-12 18:41 UTC - refine-draft
 - **Status**: Success
