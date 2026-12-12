@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-23
-ai_modified: 2026-09-19 21:53:13+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-12 12:40:48+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
 - '[[phenomenology]]'
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-07 00:02:00+00:00
-lastmod: 2026-09-19 21:53:13+00:00
+lastmod: 2026-12-12 12:40:48+00:00
 modified: *id001
 related_articles:
 - '[[methodology-of-consciousness-research]]'
@@ -58,7 +58,7 @@ This perception of other subjects constitutes the intersubjective world. The obj
 
 Husserl's later work on *Vergemeinschaftung* (communalisation) extends this analysis beyond dyadic encounter to collective intentionality — the [phenomenology of "we-mode" experience](/topics/consciousness-and-collective-phenomena/) where individual experiential streams become intertwined without merging. Intersubjectivity grounds not just knowledge of other minds but the capacity for genuinely shared intentions, commitments, and projects.
 
-Husserl's later work also reveals a deeper insight: the other is accessible *precisely insofar as* they are constituted as ultimately inaccessible. When I encounter you, I encounter another *subject*—someone with their own inner life that I cannot enter. The very constitution of you as another subject requires recognizing what I cannot access. This is not failure but success: if I could directly access your experience, you would not be another subject but an extension of me. The [voids between minds](/voids/voids-between-minds/) are constitutive of intersubjectivity itself—they distinguish three structural limits: whether other minds exist, what the encounter itself delivers, and whether experiences can be genuinely shared. Recognition of the void *is* recognition of the other as other. The [phenomenology of trust](/topics/phenomenology-of-trust/) reveals one way consciousness copes with this constitutive gap: trust is the practice of acting across the void, sustaining felt openness toward another subject whose inner life remains inaccessible.
+Husserl draws a deeper point from appresentation: he grounds the other's otherness in "verifiable accessibility of what is not originally accessible" (*Cartesian Meditations* §52). When I encounter you, I encounter another *subject*—someone with their own inner life that I cannot enter. The very constitution of you as another subject requires recognizing what I cannot access. That inaccessibility makes the encounter possible: if I could directly access your experience, you would be an extension of me rather than another subject (§50). The [voids between minds](/voids/voids-between-minds/) are constitutive of intersubjectivity itself—they distinguish three structural limits: whether other minds exist, what the encounter itself delivers, and whether experiences can be genuinely shared. Recognition of the void *is* recognition of the other as other. The [phenomenology of trust](/topics/phenomenology-of-trust/) reveals one way consciousness copes with this constitutive gap: trust is the practice of acting across the void, sustaining felt openness toward another subject whose inner life remains inaccessible.
 
 ## Second-Person Methodology
 
@@ -148,7 +148,7 @@ Intersubjectivity also connects to methodology. The [first-person/third-person d
 
 Depraz, N., Varela, F. J., & Vermersch, P. (2003). *On Becoming Aware: A Pragmatics of Experiencing*. John Benjamins Publishing.
 
-Husserl, E. (1931/1960). *Cartesian Meditations: An Introduction to Phenomenology*. Trans. D. Cairns. Martinus Nijhoff.
+Husserl, E. (1931/1960). *Cartesian Meditations: An Introduction to Phenomenology*, §§50–52. Trans. D. Cairns. Martinus Nijhoff.
 
 Lutz, A., Greischar, L. L., Rawlings, N. B., Ricard, M., & Davidson, R. J. (2004). "Long-term meditators self-induce high-amplitude gamma synchrony during mental practice." *Proceedings of the National Academy of Sciences*, 101(46), 16369-16373.
 

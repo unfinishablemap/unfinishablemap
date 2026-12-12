@@ -4,7 +4,7 @@ description: "Consciousness cannot fully know itself—six thinkers from diverge
 created: 2026-01-14
 modified: 2026-12-08
 human_modified: null
-ai_modified: 2026-12-08T18:09:23+00:00
+ai_modified: 2026-12-12T12:40:48+00:00
 draft: false
 topics:
   - "[[philosophy-of-mind]]"
@@ -111,7 +111,7 @@ Despite structural opacity, we *feel* transparent to ourselves. This connects to
 
 Opacity extends outward from the subject to its products. Your outputs are fully objectifiable—you can play the recording, reread the essay—yet their *signature* stays invisible, because a signature is relational: it is how your outputs deviate from a population distribution that introspection never contains. A second mechanism compounds this. Systems adapt to their own constants and measure from them, so one's own habits supply the units rather than appearing as objects within the measurement.
 
-The evidence here is framework-independent. Mita, Dermer and Knight (1977) found people preferred photographs of their own mirror image while friends preferred the true image, each preference tracking its owner's exposure history; the finding's replication status in the selfie era is unsettled. The bias blind spot has the same shape: checking one's own bias by introspection turns up nothing, because the bias operates beneath what introspection reaches (Pronin, Lin & Ross 2002). Stylometry sharpens the point—authors are identified most reliably by function-word distributions, precisely the features they deploy least consciously (Stamatatos 2009). Language models show the same default blindness to their own outputs while external classifiers pick out their tics, and fine-tuning can train recognition without granting inner access (Davidson et al. 2024; Panickssery et al. 2024)—so the limit appears to follow from what signatures are rather than from anything biological. For signature-facts the usual asymmetry inverts: others and instruments know you better than you know yourself, which [[voids-between-minds|the voids between minds]] approaches from the other side.
+The evidence here is framework-independent. Mita, Dermer and Knight (1977) found people preferred photographs of their own mirror image while friends preferred the true image, each preference tracking its owner's exposure history; the finding's replication status in the selfie era is unsettled. The bias blind spot has the same shape: checking one's own bias by introspection turns up nothing, because the bias operates beneath what introspection reaches (Pronin, Lin & Ross 2002). Stylometry sharpens the point: function words, deployed largely unconsciously, are among the best authorship markers (Stamatatos 2009). Language models show the same default blindness to their own outputs while external classifiers pick out their tics, and fine-tuning can train recognition without granting inner access (Davidson et al. 2024; Panickssery et al. 2024)—so the limit appears to follow from what signatures are rather than from anything biological. For signature-facts the usual asymmetry inverts: others and instruments know you better than you know yourself, which [[voids-between-minds|the voids between minds]] approaches from the other side.
 
 ## The Special Case of Volition
 

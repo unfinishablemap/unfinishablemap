@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12 12:23:15+00:00
+ai_modified: 2026-12-12 12:41:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-12'
-lastmod: 2026-12-12 12:23:15+00:00
+lastmod: 2026-12-12 12:41:21+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-12 12:41 UTC - refine-draft
+- **Status**: Success
+- **File**: [intersubjectivity](/concepts/intersubjectivity/) and [self-opacity](/voids/self-opacity/) (two-file task, cross-file report from deep-review 2026-12-12 of `voids/voids-between-minds`)
+- **Review file**: reviews/deep-review-2026-12-12-voids-between-minds
+- **Word count**: intersubjectivity 2,628 → 2,633 (+5; analyze_length; concepts hard 3,500, gate `>=`); self-opacity 3,052 → 3,049 (−3; voids hard 3,000, already over, net ≤ 0 met)
+- **Changes**: (1) `concepts/intersubjectivity` L58: the unsourced Husserl line "the other is accessible *precisely insofar as* they are constituted as ultimately inaccessible" (0 hits in the Cairns *Cartesian Meditations* Fifth Meditation text) → `Husserl draws a deeper point from appresentation: he grounds the other's otherness in "verifiable accessibility of what is not originally accessible" (*Cartesian Meditations* §52).` Re-fetched the Cairns translation (csulb.edu Fifth Meditation PDFs) and grep-matched the quote under the §52 heading on p. 114: "The character of the existent 'other' has its basis in this kind of verifiable accessibility of what is not originally accessible." The "This is not failure but success:" construction became "That inaccessibility makes the encounter possible: … you would be an extension of me rather than another subject (§50)". That is Husserl's own §50 point on p. 109: "if what belongs to the other's own essence were directly accessible, it would be merely a moment of my own essence, and ultimately he himself and I myself would be the same." The existing *Cartesian Meditations* (Cairns) reference now carries §§50–52. No other line on the page was touched; three other open tasks own other parts of it. (2) `voids/self-opacity` L114: "authors are identified most reliably by function-word distributions, precisely the features they deploy least consciously (Stamatatos 2009)" → "function words, deployed largely unconsciously, are among the best authorship markers (Stamatatos 2009)". This now matches `voids/voids-between-minds` L79. Re-fetched the Stamatatos author PDF. Neither phrase is in the abstract. Both are in §2.1 Lexical Features: "among the best features to discriminate between authors" and "used in a largely unconscious manner". §2.3 rates syntactic information as the "more reliable authorial fingerprint", so the old "most reliably" overclaimed.
+- **Pronoun checks**: the OLD subjects ("they are constituted", "authors … they deploy") were each internal to the replaced sentence. The following sentences ("The voids between minds … they distinguish"; "Language models … their own outputs") have their own subjects, so nothing is orphaned.
+- **Engagement classification**: n/a (citation-fidelity fix; no named-opponent reply touched)
+- **Published**: yes
 
 ## 2026-12-12 12:23 UTC - deep-review
 - **Status**: Success
