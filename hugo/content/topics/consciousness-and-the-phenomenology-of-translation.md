@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-09-14 08:50:35+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1
+ai_modified: 2026-12-12 17:12:23+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
 - '[[cognitive-phenomenology]]'
@@ -26,7 +26,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-07 10:20:24.954145+00:00
-lastmod: 2026-09-14 08:50:35+00:00
+lastmod: 2026-12-12 17:12:23+00:00
 modified: *id001
 related_articles:
 - '[[consciousness-and-language-interface]]'
@@ -108,7 +108,7 @@ The experience of translating between structurally different languages reveals t
 
 ### The Remainder as Evidence
 
-The untranslatable remainder matters philosophically because it reveals the relationship between consciousness and language from an unusual angle. If meaning were purely computational — formal relationships between symbols — translation should always be possible in principle, because formal relationships can be preserved across symbol systems. The existence of genuine untranslatability suggests that meaning has a phenomenal dimension that cannot be separated from its linguistic embodiment.
+The untranslatable remainder matters philosophically because it reveals the relationship between consciousness and language from an unusual angle. It shows loss in practice rather than impossibility in principle: circumlocution carries *saudade* across at a cost in compression, and for Cassin, calling terms untranslatable "in no way implies that the terms in question … are not and cannot be translated: the untranslatable is rather what one keeps on (not) translating" (2014, xvii). That loss defeats the container model, on which meaning pours intact between languages, and a phenomenal-meaning account expects it, though so does a representational-mismatch account, as conceded below.
 
 Within the domain of linguistically structured thought, consciousness and language are entangled in ways that resist clean separation, though this entanglement does not reduce consciousness to language. The translator's experience of the remainder is evidence that meaning is not information in the computational sense but something closer to an act — an event requiring a conscious subject situated in a particular linguistic world.
 
@@ -126,7 +126,7 @@ The phenomenology surveyed so far — the bifurcated field, the moment of grasp,
 
 **Carving invisible from inside.** The earlier treatment of *saudade* and *mono no aware* showed that languages crystallise different phenomenal regions and that the remainder is felt by the translator. Lomas's positive-lexicography corpus (now over 1,400 untranslatable terms) adds a deeper observation: the source-language speaker is not aware of the carving *as* a carving. From inside English, English's emotional vocabulary feels like a transparent picking-out of self-evident phenomena. Only the translator-position — occupying two languages at once — sees the carving as a carving. The opacity has two layers: meaning resists transfer, felt as the remainder; and the act of having carved one's phenomenal landscape this way rather than another is invisible to the carver.
 
-**Indeterminacy as the principled face.** Quine's indeterminacy-of-translation thesis names a conceptually deeper face. There is no uniquely correct translation between any two languages — multiple translation manuals can be empirically adequate yet differ in what they imply about meaning. Davidson resisted this conclusion by arguing that any genuinely cognitive system must be in principle inter-translatable. The Quine-Davidson disagreement turns on whether translation-difficulty is *unbridgeable in principle* or *unbridgeable only in practice*. The empirical untranslatable-terms corpus and the phenomenology of the remainder sit closer to Quine's pole, though the philosophical face of the opacity — that there may be no determinate fact of the matter about *the* meaning being translated — is a structural feature the translator's first-person experience cannot adjudicate from inside.
+**Indeterminacy as the principled face.** Quine's indeterminacy-of-translation thesis names a conceptually deeper face. Its problem is a surplus of correct translations, not a shortage: several manuals can be equally correct without being mere stylistic variants, and no fact of the matter fixes which is right. Davidson accepted a counterpart indeterminacy of interpretation and rejected instead the idea of an untranslatable language as incoherent. Neither thesis makes translation unbridgeable, so the untranslatable-terms corpus favours neither. The datum here is the translator's felt sense that one rendering is *the* right one: if Quine is right, that felt determinacy answers to no fact of the matter, and the translator's first-person experience cannot adjudicate from inside whether it does.
 
 **LLMs as the cleanest contrast.** Large language models execute the operation — analogical core, structure-mapping, cross-lexical rendering — at competence rivalling junior human translators across most language pairs, and their intermediate representations are partly inspectable through interpretability tools. On the Map's commitments the LLM has no phenomenal access to the analogical core it operates over, and the asymmetry is what makes the contrast informative. A system that performs the operation without phenomenal access exposes how much of translation can be done as cross-format mapping alone, and exposes the human translator's first-person opacity as opacity of *operation-to-consciousness* rather than opacity of mechanism in the abstract: mechanisms can be externalised through interpretability and neural localisation, while the operation's invisibility to the consciousness performing it cannot.
 
@@ -156,7 +156,7 @@ This comparison offers indirect evidence for [cognitive-phenomenology](/concepts
 
 The phenomenology of translation connects to the Map's [tenets](/tenets/) at several points.
 
-**[Dualism](/tenets/#dualism)** receives support from the translator's experience of the untranslatable remainder. If consciousness were reducible to physical-computational processes, and if meaning were purely informational, translation between any two sufficiently expressive languages should be complete in principle. The persistent remainder — meaning that resists transfer despite adequate vocabulary and grammar in both languages — suggests that meaning has an irreducible phenomenal dimension. The translator's felt sense of loss when approximating *saudade* or *mono no aware* is evidence that meaning exceeds formal structure.
+**[Dualism](/tenets/#dualism)** finds a congenial datum in the untranslatable remainder. That remainder — meaning that resists full transfer despite adequate vocabulary and grammar in both languages — defeats the container model, and an irreducible phenomenal dimension of meaning would produce exactly the felt loss translators report with *saudade* or *mono no aware*. But the loss is in practice rather than in principle, and [as conceded above](#the-remainder-as-evidence) a representational-mismatch account predicts it too, so the remainder is consistent with Dualism without settling the case for it.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)** is exemplified in the active, effortful character of translation. The translator does not passively receive meaning and passively output equivalent text. They actively grasp, hold, search, compare, reject, and choose. This cascade of conscious acts — each phenomenally marked — is mental causation producing physical outcomes (the translated text). Translation is perhaps the clearest everyday example of consciousness doing cognitive work that cannot be delegated to unconscious processing.
 
@@ -179,7 +179,7 @@ The phenomenology of translation connects to the Map's [tenets](/tenets/) at sev
 - [meaning-void](/voids/meaning-void/) — Cross-format opacity at finer grain
 - [metaphor-void](/voids/metaphor-void/) — Adjacent face on metaphorical mapping
 - [aspect-perception-void](/voids/aspect-perception-void/) — Carving-invisible-from-inside applied to perceptual aspect
-- [conceptual-scheme-void](/voids/conceptual-scheme-void/) — The conceptual-scheme face Quine and Davidson disagree about
+- [conceptual-scheme-void](/voids/conceptual-scheme-void/) — Davidson's case against untranslatable conceptual schemes
 - [inference-void](/voids/inference-void/) — Operation-as-such opacity in the inferential domain
 - [tacit-integration-void](/voids/tacit-integration-void/) — Polanyi's from-to integration as a generalisation beyond the linguistic case
 - [evidential-status-discipline](/project/evidential-status-discipline/) — The constrain-vs-establish discipline applied throughout

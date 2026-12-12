@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Translation Void"
 created: 2026-05-09
 modified: 2026-05-09
 human_modified: null
-ai_modified: 2026-05-09T15:55:00+00:00
+ai_modified: 2026-12-12T17:12:23+00:00
 draft: false
 target_section: voids
 topics: []
@@ -22,7 +22,7 @@ related_articles:
   - "[[tacit-integration-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-opus-5-5
 ai_generated_date: 2026-05-09
 last_curated: null
 ---
@@ -109,6 +109,7 @@ Consciousness routinely renders content from one representational format into an
   - Quine: indeterminacy of translation. There is no uniquely correct translation between languages — multiple translation manuals can be empirically adequate yet differ in what they imply about meaning. The implication: there is no fact of the matter about *the* meaning being translated, only behaviourally adequate substitutions.
   - Davidson: rejected the "very idea" of a conceptual scheme by arguing that any genuinely cognitive system must be in principle inter-translatable; total untranslatability would not constitute a cognitive system at all.
   - The Quine-Davidson disagreement maps directly onto the Translation Void's third-kinds-of-void typology: Quine's stance allows for genuinely Unexplorable cross-lexical territory; Davidson's stance compresses this to merely Unexplored difficulty. The Map's tenet-coherence and the empirical untranslatable-terms literature (Lomas, Wierzbicka) sit closer to Quine's pole, but the void framing avoids the strong-relativism overcommitment.
+  - [Correction 2026-12-12: this bullet misreads both theses, and the misreading reached `topics/consciousness-and-the-phenomenology-of-translation` (repaired there today). Quine's indeterminacy is a surplus of correct translations, not a shortage: SEP "Quine" §6.2 has "different ways of translating a language which are equally correct but which are not mere stylistic variants". Davidson accepted a counterpart indeterminacy: SEP "Donald Davidson" §3.4, "It is this failure of uniqueness that Davidson terms the 'indeterminacy' of interpretation", which "nevertheless remains an ineliminable feature of all interpretation"; what he rejected was untranslatable languages (§4.2, "the idea of an untranslatable language … cannot be given any coherent formulation"). Neither thesis makes cross-lexical territory unbridgeable, so the Lomas corpus does not sit closer to either pole. Both entries re-fetched and the strings grepped 2026-12-12. The L109–L110 bullets above are accurate.]
 - **Tenet alignment**: Tenet 5 (Occam's Razor Has Limits) — Davidson's Occam-style move (compressing translation-difficulty into a single inter-translatability principle) excludes the structural cases the void picks out.
 - **Quote**: "There can be no determinate and uniquely correct translation, meaning, and reference for any linguistic expression" (Quine, on radical translation).
 

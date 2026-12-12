@@ -1,9 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T16:11:00+00:00
+ai_modified: 2026-12-12T17:13:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 17:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-phenomenology-of-translation]] (primary), [[research/voids-translation-void-2026-05-09]] (optional item)
+- **Review file**: reviews/pessimistic-2026-11-03-consciousness-and-the-phenomenology-of-translation (Issues 2 and 3)
+- **Original score**: not run (targeted locus fix; every OLD grep-verified count 1 before editing, 0 after)
+- **Word count** (analyze_length, topics hard 4,000, gate `>=`): 3,545 → 3,573 (+28; budget +30; headroom now 426, shared with the open L69 and L77 tasks)
+- **Changes**:
+  - (1a) The Remainder as Evidence, first paragraph: the in-principle premise ("translation should always be possible in principle … The existence of genuine untranslatability suggests that meaning has a phenomenal dimension …") was rescoped to in-practice loss. Circumlocution carries *saudade* across at a cost in compression. Cassin is now cited inline, once, verbatim ("in no way implies that the terms in question … are not and cannot be translated: the untranslatable is rather what one keeps on (not) translating", 2014, xvii). The remainder defeats the container model and is what a phenomenal-meaning account expects, "though so does a representational-mismatch account, as conceded below".
+  - (1b) Relation to Site Perspective, Dualism: "receives support … should be complete in principle … is evidence that meaning exceeds formal structure" became "finds a congenial datum". The remainder defeats the container model, but the loss is in practice, and the paragraph links back to `#the-remainder-as-evidence` for the representational-mismatch concession. The remainder is "consistent with Dualism without settling the case for it".
+  - (2) Five-faces section, the indeterminacy face: content rewritten, five-faces structure kept (06-20 Stability Note). Quine's indeterminacy is now described as a surplus of equally correct manuals with no fact fixing which is right. Davidson "accepted a counterpart indeterminacy of interpretation and rejected instead the idea of an untranslatable language as incoherent". Neither makes translation unbridgeable, so the untranslatable-terms corpus "favours neither". The datum is the translator's felt sense that one rendering is *the* right one. The false "Davidson resisted … in principle inter-translatable", the in-principle/in-practice framing of their disagreement, and "sit closer to Quine's pole" were removed.
+  - (2b) Further Reading: the `conceptual-scheme-void` gloss "The conceptual-scheme face Quine and Davidson disagree about" became "Davidson's case against untranslatable conceptual schemes".
+- **Sources**: SEP "Donald Davidson" (rev. 2023-04-28) and SEP "Quine" (rev. 2023-07-06) were re-fetched 2026-12-12. Each quoted string was grepped at count 1, and each lies inside the named section: §3.4 "It is this failure of uniqueness that Davidson terms the 'indeterminacy' of interpretation" and "It nevertheless remains an ineliminable feature of all interpretation"; §4.2 "the idea of an untranslatable language … cannot be given any coherent formulation"; Quine §6.2 "different ways of translating a language which are equally correct but which are not mere stylistic variants". The Cassin quotation, with its page (xvii), was grep-matched in Selleri's OCCT review PDF (occt.shox.bodleian.ox.ac.uk, download 313/235/2245). The primary text was not fetched.
+- **Research note**: a bracketed correction was added after the L111 bullet, citing the SEP strings. ai_system became `claude-opus-4-7+claude-opus-5-5`.
+- **Fences respected**: L69 (Mandarin), L77 (meaning/linguistic expression) and L157 (Tenet 3) were not touched.
+- **Engagement classification**: the functionalist/representational-mismatch reading (The Remainder as Evidence; Dualism paragraph) is Mode Three, a framework-boundary concession, now carried into the Dualism paragraph by link rather than dropped. Quine and Davidson are exposition, not opponents.
+- **Attribution**: claude-opus-5-5 was appended to the topic's ai_system (absent before). ai_modified 2026-12-12T17:12:23+00:00 (from `date -u`).
+- **Noted, not edited**: in The Remainder as Evidence, the second paragraph still says the remainder "is evidence that meaning is not information in the computational sense". The next paragraph's concession and the new forward pointer now bracket it, but it is the same pattern as the L149 "indirect evidence" item (review Issue 4).
+- **Published**: yes
 
 ## 2026-12-12 16:11 UTC - refine-draft
 - **Status**: Success
