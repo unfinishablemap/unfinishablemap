@@ -1,9 +1,37 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T00:38:04+00:00
+ai_modified: 2026-12-12T01:10:57+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 01:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/aesthetics-and-consciousness]]
+- **Task**: [[reviews/tenet-check-2026-12-11]] Priority List item 5 (W6). L156 and the L80 lede stated the Tenet 3 posit as evidence (`tenets.md` L95, L101). L160 read Tenet 4 off the artist's felt sense. L146 ran the contemplative-sharpening line that the 12-08 P4 fix removed from testing-the-map.
+- **Original score**: n/a (`scripts/curate.py` is absent); targeted tenet-check package
+- **Word count** (analyze_length, topics hard 4,000, gate `>=`): 3,664 → 3,696 (+32); headroom 335 → 303
+- **Changes** (each OLD count 1 before editing; the report's NEW verbatim except where noted):
+  - L156 Bidirectional (+15): "Aesthetic creation provides the most direct evidence. … makes the causal arrow explicit. The revision feedback loop specifies a concrete mechanism." → "Aesthetic creation fits the tenet most directly without evidencing it. On the tenet's reading, the direction-of-fit reversal … marks the causal arrow; an [[tenets#^tenet-3-epiphenomenalism|epiphenomenalist parallel]] predicts the same revisions. The revision feedback loop specifies where the arrow would act."
+  - L160 No Many Worlds (+7): "Creative commitment under uncertainty presupposes a single actual world: the artist's sense that the unchosen version does not exist *anywhere*, that the marble removed is gone from reality." → "The artist's sense that the unchosen version exists nowhere is what each branch's artist would also report, so it is no evidence for a single world; the rejection of many-worlds rests on the [[many-worlds-argument|indexical objection]]." Deviation: "of many-worlds" (+2) added after "the rejection", so the noun has an explicit object. The paragraph contains no other "rejection", and the wording matches the model at `phenomenology-of-deliberation-under-uncertainty` L142.
+  - L146 illusionism (+5): ", the opposite of what illusionism predicts." → ", which tells against cruder illusionisms only; current versions allow sharpening too." This matches the grade at `apex/testing-the-map-from-inside` L205 and `eastern-philosophy-consciousness` L139.
+  - L80 lede (+5): "and the act of making art reveals consciousness causally shaping the physical world." → "and the act of making art reads, on the Map's view, as consciousness causally shaping the physical world."
+- **Checks**:
+  - L156: "the tenet" and "it" refer to the bold Bidirectional Interaction heading, and the next sentence ("Beyond creation, aesthetic value motivates action broadly…") stands.
+  - L160: "it" refers to "the artist's sense". The preceding indexical sentence stands, and the NEW ends the paragraph.
+  - L146: "which" refers to the contemplative report, and the NEW ends the paragraph.
+  - L80: the NEW ends the lede's list, and L82's "The five" still resolves.
+  - Both new link targets resolve: the `^tenet-3-epiphenomenalism` block is at `tenets.md` L101, and `arguments/many-worlds-argument` exists.
+  - No "This is not X. It is Y.", no "load-bearing", and no Born-rule or cross-branch premise. The branch clause describes what many-worlds predicts; it is not a premise for Tenet 4. Epiphenomenalism is not conceded: the parallel is named as the reply at `tenets.md` L101, and the tenet is still held.
+- **Not touched** (the driver confined the edit to L80, L146, L156 and L160):
+  - The body twins of the L156 fix still state the creation argument at full strength: L132 "This reversed direction of fit makes the causal contribution of consciousness explicit.", L142 "consciousness is doing irreducible work", and the Dualism paragraph L154 "aesthetic creation shows phenomenal templates guiding material outcomes". L132 now reads against L156's "without evidencing it". They need a follow-up.
+  - L162 is owned by P3 ~L9391. L100 and L158 are left for the aesthetic-attitude fold.
+- **Engagement classification**:
+  - epiphenomenalism (L156): Mode Three. The parallel reply is named and the disagreement is placed at the framework boundary.
+  - many-worlds (L160): Mode Three. Rests on the indexical objection.
+  - illusionism (L146 close): Mode Three downgrade. Sharpening counts only against cruder versions, and the paragraph's metarepresentational-mechanism demand (Mode Two) is unchanged.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes
 
 ## 2026-12-12 00:38 UTC - refine-draft
 - **Status**: Success
