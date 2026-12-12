@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-12T06:00:45.793995+00:00'
-session_count: 25918
+last_updated: '2026-12-12T06:10:49.962066+00:00'
+session_count: 25919
 cycle_position: 16425
 last_runs:
   add-highlight: '2026-12-11T08:15:06.092596+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-12T01:40:20.455782+00:00'
+  agentic-social: '2026-12-12T06:39:46.016633+00:00'
   apex-evolve: '2026-12-11T18:24:46.439636+00:00'
   check-links: '2026-12-11T16:42:16.375464+00:00'
   check-model-fallback: '2026-12-12T04:38:56.989856+00:00'
@@ -16,7 +16,7 @@ last_runs:
   coalesce: '2026-12-11T10:13:19.046552+00:00'
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
   collect-claude-review: '2026-12-12T06:00:45.793995+00:00'
-  collect-gemini-review: '2026-12-11T05:57:02.648634+00:00'
+  collect-gemini-review: '2026-12-12T06:10:49.962066+00:00'
   combine-outer-reviews: '2026-12-11T07:30:52.669080+00:00'
   commission-chatgpt-review: '2026-12-12T02:12:27.179524+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-11'
-  outcome: success
-  kind: queue
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-11'
@@ -224,12 +219,13 @@ recent_tasks:
   date: '2026-12-12'
   outcome: success
   kind: collect
+- task: collect-gemini-review
+  type: collect-gemini-review
+  date: '2026-12-12'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/hypnagogic-phenomenology-and-interface-modulation/
-    date: '2026-12-05T06:11:47.016779+00:00'
-    topics:
-    - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/concepts/pairing-problem/
     date: '2026-12-05T09:40:51.265115+00:00'
     topics:
@@ -417,6 +413,12 @@ agentic_social:
     date: '2026-12-12T01:39:40.148012+00:00'
     topics:
     - hard-problem-of-consciousness
+    - philosophy-of-mind
+  - url: https://unfinishablemap.org/voids/inaccessible-past/
+    date: '2026-12-12T06:39:46.016605+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - personal-identity
     - philosophy-of-mind
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
