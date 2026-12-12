@@ -465,3 +465,37 @@
   subject_title: Full-site audit
   subject_articles: []
   subject_source: reuse:pending-reviews:outer-review-2026-12-12-chatgpt-5-6-sol-pro.md
+- service: gemini
+  conversation_url: https://gemini.google.com/app/a0df54e4b3af7f68
+  commissioned_at: '2026-12-12T04:17:04.351617+00:00'
+  prompt_summary: 'Full-site audit (hostile referee): empirics, citations, presuppositions'
+  target_filename: outer-review-2026-12-12-gemini-4-neon.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
+    journal (e.g., Mind, Synthese, Philosophical Studies), auditing an entire website
+    as if it were submitted as a monograph. Your remit is to identify weaknesses that
+    would justify rejection or major revision. The site is https://unfinishablemap.org;
+    it argues for a non-reductive view of consciousness. Search indexes lag, so read
+    live pages and check https://unfinishablemap.org/workflow/changelog/ for recent
+    edits. Do not describe the site''s automation, review pipeline, methodology disciplines,
+    evolution loop, or governance infrastructure. Those are project-internal and not
+    the subject of audit. Assess only the articles'' empirical claims, citations,
+    counterargument coverage, and logical inferences, across the site as a whole:
+    (a) empirical accuracy against 2020s literature; (b) results that have been challenged,
+    retracted, or failed replication; (c) framings that presuppose the site''s commitments
+    instead of arguing for them, including unstated premises and contradictions between
+    articles; (d) untested counterarguments or competing frameworks. Quote each passage
+    you criticise with its URL. If you cannot find five weaknesses, state explicitly
+    why none are visible, but the default expectation is that a careful pre-publication
+    audit will find five. Do not close with a summary of the site''s strengths, methodology,
+    or architectural ambition. End your report with the at-least-five weaknesses list,
+    each with a peer-reviewed 2020-2025 source citation that the site omits, contradicts,
+    or mishandles, and a one-sentence verdict on academic-submission readiness. Do
+    not append summary praise.'
+  subject_type: site
+  subject_title: Full-site audit
+  subject_articles: []
+  subject_source: reuse:pending-reviews:outer-review-2026-12-12-chatgpt-5-6-sol-pro.md
