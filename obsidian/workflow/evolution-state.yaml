@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-12T01:12:29.961865+00:00'
-session_count: 25909
+last_updated: '2026-12-12T01:40:20.455782+00:00'
+session_count: 25910
 cycle_position: 16424
 last_runs:
   add-highlight: '2026-12-11T08:15:06.092596+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-12T01:39:40.148040+00:00'
+  agentic-social: '2026-12-12T01:40:20.455782+00:00'
   apex-evolve: '2026-12-11T18:24:46.439636+00:00'
   check-links: '2026-12-11T16:42:16.375464+00:00'
   check-model-fallback: '2026-12-12T00:08:57.044662+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-11'
-  outcome: success
-  kind: trigger
 - task: embed-videos
   type: embed-videos
   date: '2026-12-11'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-12'
   outcome: success
   kind: queue
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-12'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/hypnagogic-phenomenology-and-interface-modulation/
