@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-11-18 13:03:07+00:00
+ai_modified: 2026-12-12 14:46:21+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-11-09 09:38:38+00:00
 apex_sources:
@@ -26,7 +26,7 @@ concepts:
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 - '[[phenomenology]]'
 created: 2026-01-31
-date: &id001 2026-11-18
+date: &id001 2026-12-12
 description: First-person investigation reveals consciousness structures invisible
   to external observation. Two millennia of contemplative practice offer systematic
   data the Map takes seriously.
@@ -39,7 +39,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-06 23:49:16+00:00
-lastmod: 2026-11-18 13:03:07+00:00
+lastmod: 2026-12-12 14:46:21+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -160,7 +160,7 @@ Three responses bear on the contemplative case, each with limitations the Map ac
 
 **The regress, and what it does not settle.** For contemplative experience to be illusory, something must experience the illusion. Taken bare the move proves nothing: it assumes the seeming is itself phenomenal, which illusionists deny, and a representational system need not instantiate what it represents. What survives is narrower: the illusionist has traded "why are there qualia?" for "why does introspection *seem* to disclose them?", and the trade gains only if the second question is tractable where the first was not. Dennett's heterophenomenology marks the middle path—take first-person reports seriously as data about what subjects believe, without treating them as veridical descriptions of non-physical properties.
 
-**Training refines rather than dissolves.** This response does not depend on the regress, though it carries less than it first appears to. If contemplative phenomenology were fabricated, extended practice should expose it, as understanding dissolves other cognitive errors. Instead practice *refines* access: the distinctions between choosing and observing, between effort and effortlessness, grow *clearer* with training rather than resolving into recognition that there was nothing there. An illusionist can reply that what improves is the fidelity of quasi-phenomenal self-representation, not access to anything phenomenal—a self-model trained on a tradition's vocabulary sharpens whether or not it tracks anything, and the beautiful-loop theory of Laukkonen, Friston and Chandaria (2025) predicts exactly this pattern—so the refinement is [consonant with the Map's reading rather than evidence against its rivals](/concepts/witness-consciousness/#the-illusionist-challenge).
+**Training refines rather than dissolves.** This response does not depend on the regress, though it carries less than it first appears to. If contemplative phenomenology were fabricated, extended practice should expose it, as understanding dissolves other cognitive errors. Instead practice *refines* access: experienced meditators still reliably distinguish effort from effortlessness (Garrison et al., 2013) rather than finding nothing there; that such distinctions grow *clearer* with training is the Map's expectation. An illusionist can reply that what improves is the fidelity of quasi-phenomenal self-representation, not access to anything phenomenal—a self-model trained on a tradition's vocabulary sharpens whether or not it tracks anything, and the beautiful-loop theory of Laukkonen, Friston and Chandaria (2025) predicts exactly this pattern—so the refinement is [consonant with the Map's reading rather than evidence against its rivals](/concepts/witness-consciousness/#the-illusionist-challenge).
 
 **The convergence problem.** The illusionist must still explain why investigation across the traditions surveyed above—distinct lineages, opposed metaphysical commitments—produced converging structural descriptions of an experience that should have dissolved under scrutiny. Where theory-ladenness predicts artefacts diverging across frameworks, convergence despite theoretical disagreement favours discovery, though all introspection shares one instrument, and the traditions that converge share a starting premise too—the mind-matter partition the Kyoto School sets aside. It is bounded twice over: it holds on *structural* features—impermanence, the witness, the two modes, the jhāna sequence—but not on affective tone, which [diverges sharply across traditions](/topics/affective-tone-divergence-across-meditative-traditions/); and it is convergence on what is found, not on what it means, the Kyoto reading taking the same territory somewhere the Map does not. What it supports is a shared structural phenomenology, not a single total one.
 

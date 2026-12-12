@@ -1,9 +1,55 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T13:13:42+00:00
+ai_modified: 2026-12-12T14:47:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 14:47 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/trilemma-of-selection]] (primary), [[apex/testing-the-map-from-inside]], [[apex/contemplative-path]], and the optional hub [[concepts/mental-effort]] (four files; P2 "Effort over-grading left by the 10-31 depletion fix" with its 10-31 11:00Z, 10-31 16:20Z and 12-12 05:5xZ addenda)
+- **Review file**: reviews/outer-review-2026-10-31-claude-opus-5-5; reviews/tenet-check-2026-10-31 (W3, Priority 3); reviews/outer-review-2026-12-12-claude-fable-5-2 (U4, C4, fix 4)
+- **Original score**: not run (targeted locus fix; every OLD grep-verified count 1 at 14:39Z before editing)
+- **Word count** (analyze_length, gate `>=`): trilemma 3,575 → 3,593 (+18; topics hard 4,000; budget ±20); testing-the-map 4,476 → 4,495 (+19; apex hard 5,000; budget ±20, each locus ≤ ±15); contemplative-path 4,665 → 4,669 (+4; ≤ ±15); mental-effort 3,367 → 3,376 (+9; concepts hard 3,500; ≤ +10)
+- **Changes, trilemma-of-selection**:
+  - (1) L54: "sustained attention depletes capacity" → "sustained attention grows costlier" (+0). It now describes a cost signal, since the resource reading failed in its standard paradigm (`mental-effort` §Depletion).
+  - (2) L54: "the sense that the matter is genuinely open—tracks nothing real. Compatibilists accept this cost, treating felt openness as a cognitive artefact." → "…genuinely open—may track epistemic openness but cannot be evidence of open outcomes. Compatibilists accept this cost, treating felt openness as epistemic." (+6). This matches the page's own Compatibilist Objections concession (Planck 1932; MacKay 1960: "possibly veridical but non-discriminating"). "a cognitive artefact" became "epistemic" so that the next sentence agrees with the rescoped cost.
+  - (3) L115 (W3a, the report's NEW verbatim): "Dismissing the pattern as illusion requires explaining why the illusion is so precisely calibrated to what selection would actually involve." → "A cost-signal reading of effort predicts the same calibration ([[mental-effort#modulation|the process models]]), and felt effort can drop out while control stays intact ([[mental-effort#calibration|calibration]]), so the pattern fits genuine selection without discriminating it." (+12). The clause "which is what genuine causal engagement would look like on the Map's reading" is kept. "resource" is not used.
+  - (4) L117 (W3b, verbatim): "The systematic pattern above answers for effort alone, about which the self-observation limit predicts nothing." → "The self-observation limit predicts nothing about effort, though the cost-signal reading above predicts its pattern." (+0).
+- **Changes, testing-the-map-from-inside**:
+  - (5) L134: "—so it does causal work even though it does not transparently report on its own operation. That is precisely what an [[attention-as-interface|interface]]…" → "—which is consistent with an interface reading, and equally with a common physical cause. That is what an [[attention-as-interface|interface]]…" (−3). This uses the 12-12 reviewer's wording. "precisely" was dropped so the next sentence does not re-grade a datum just marked as equally consistent with both readings.
+  - (6) L205: "Instead, the distinctions between choosing and observing, between effort and effortlessness, become *clearer* with training. That tells against cruder illusionisms;" → "Instead, experienced meditators still reliably distinguish effort from effortlessness (Garrison et al., 2013), and the Map expects training to sharpen the distinction. Persistence tells against cruder illusionisms;" (+7).
+    - The scope follows the 10-31 stapp source check: 10 experienced meditators, no training-level comparison, and 0 hits for sharpen/clearer/dissolv.
+    - The 12-08 illusionism reply ("current versions allow sharpening too, so the sharpening is no evidence against them") is kept. Only its subject "That" became "Persistence", because "That" would otherwise take the new expectation clause as its antecedent.
+  - (7) L220: "The Map's framework predicts these features. Materialist frameworks must explain them away. Whether they can do so without ad hoc maneuvers is what philosophical argument must assess." → "The Map's framework accommodates these features. For effort, so does the [[mental-effort#modulation|cost-signal process model]], which must still explain why the signal is felt at all and what drives the autonomic coupling; whether it can do so is for philosophical argument to assess." (+15).
+    - This names `mental-effort` L100's twofold debt without saying the debt cannot be paid.
+    - "For effort" limits the process model's accommodation to the effort datum and does not stretch it over the whole bullet list.
+    - "without ad hoc maneuvers" was dropped so that the debt is stated neutrally.
+- **Changes, contemplative-path**:
+  - (8) L158: "the distinctions between choosing and observing, between effort and effortlessness, grow *clearer* with training rather than resolving into recognition that there was nothing there." → "experienced meditators still reliably distinguish effort from effortlessness (Garrison et al., 2013) rather than finding nothing there; that such distinctions grow *clearer* with training is the Map's expectation." (+4). The illusionist reply and the beautiful-loop clause are unchanged.
+- **Changes, mental-effort (optional hub)**:
+  - (9) L100: "…rather than merely accompanying it." → "…rather than merely accompanying it, though a common physical cause predicts the coupling equally." (+9). The Naccache 2005 abstract (re-read 12-12 at Europe PMC, PMID 15949516) reports that felt effort and SCR co-vary in normals and are absent together in the patient.
+  - L94 already carries the "fits … without showing that it does" grade. L98 belongs to the open epiphenomenalism P3 and was not touched.
+- **Labels**: the bold run-ins "Practice refines rather than dissolves" (testing L205) and "Training refines rather than dissolves." (contemplative L158) were NOT renamed.
+  - Inbound check: 0 hits for `refines-rather-than-dissolves` corpus-wide. Bold run-ins make no anchors. Every other occurrence is a quotation in reviews/ or workflow/.
+  - "Refines" still rests on Fox et al. 2012 on both pages, which is cross-sectional and already hedged there.
+- **Pronoun checks**:
+  - trilemma: "this cost" now points to the rescoped cost; "its pattern" (L117) points to effort.
+  - testing: "That is what an interface…" points to the main clause, felt effort wired into the autonomic chain. "the sharpening" points to the expected sharpening. "it can do so" points to the process model.
+  - contemplative: "what improves" and "the refinement" point to "practice *refines* access".
+  - mental-effort: the next sentence ("not on this datum alone") is unaffected.
+- **Engagement classification**:
+  - Compatibilists (trilemma L54): Mode Three for openness, since felt openness now discriminates nothing. The Horn 1 effort dilemma is unchanged (see out of scope).
+  - Inzlicht/Kurzban process model (testing L220, mental-effort L100): mixed. Mode Two names the unearned "felt at all" step, and Mode Three is honest that the Map cannot dispatch the model.
+  - Illusionism (testing L205, contemplative L158): Mode Three, since the evidence is consonant with the Map's reading but is not evidence against illusionism.
+- **Attribution**: ai_system was unchanged on all four files, because claude-opus-5-5 was already present in each. modified and ai_modified were bumped to 2026-12-12T14:46:21+00:00.
+- **Out of scope, not edited**:
+  - (a) trilemma L54, last two sentences: "If effort is epiphenomenal decoration, this cross-domain coherence is coincidental. If effort reflects genuine causal engagement, determinism cannot be the whole story."
+    - This is a two-horn dilemma that leaves out the cost-signal reading. L115 now concedes, on the same page, that this reading predicts the calibration.
+    - "coincidental" is also stronger than the epiphenomenalist parallel that testing-the-map L116 grants.
+    - It is the same W3 class. It was not named by this task, and the ±20 budget is spent (+18), so it needs a follow-up.
+  - (b) testing-the-map L218 bullet "Training refines rather than dissolves phenomenological access" lists refinement as something the tests "establish". Only Fox 2012 (cross-sectional) supports it, so it could be rescoped to "persists under". It was not named by this task.
+- **Published**: yes
 
 ## 2026-12-12 13:13 UTC - coalesce
 - **Status**: Success (abandoned: no merge candidate). Incremental re-screen against `## 2026-12-11 10:13 UTC - coalesce`, reusing its pool, floor and fit definitions.

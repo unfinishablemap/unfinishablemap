@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-12-11 23:12:48+00:00
+ai_modified: 2026-12-12 14:46:21+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-05-26 00:00:00+00:00
 apex_sources:
@@ -27,7 +27,7 @@ concepts:
 - '[[mental-effort]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-31
-date: &id001 2026-12-11
+date: &id001 2026-12-12
 description: Your own experience is a laboratory for consciousness. Careful attention
   characterises the phenomenology of choice, effort, and witness awareness as first-person
   data.
@@ -35,7 +35,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 15:04:27+00:00
-lastmod: 2026-12-11 23:12:48+00:00
+lastmod: 2026-12-12 14:46:21+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -139,7 +139,7 @@ Contemplative traditions report a developmental pattern: meditation is effortful
 
 Here honesty about the test's limits sharpens rather than weakens it. Felt effort tells you *that* something is working; it does not transparently report *what* the machinery underneath is doing. Three lines of evidence, drawn together in the [mental-effort concept article](/concepts/mental-effort/), show the felt sense detaching from its own operation in distinct ways. An anterior cingulate patient performed conflict tasks with normal executive control yet reported no feeling of effort and lacked the skin-conductance coupling controls showed (Naccache et al., 2005)—the feeling and the operation are dissociable. A 23-laboratory preregistered replication of ego depletion (N=2,141) found d=0.04, 95% CI [−0.07, 0.15] (Hagger et al., 2016), and a larger proponent-led test found d=0.06, with the data four times likelier under the null (Vohs et al., 2021; N=3,531): in its standard paradigm the resource model failed. A 30–40-minute antisaccade manipulation did yield d=0.31–0.35 across 14 samples (Dang et al., 2025), so an intensity-dependent effect remains possible—but that supports an effect, not a unitary depleting resource, and the felt-drained sense survives whichever way the record settles. And dopamine elevation shifts willingness to engage demanding tasks, with the felt sense shifting as a consequence: the introspector notices the *result* of the manipulation without noticing the manipulation (Westbrook et al., 2020; Kurzban et al., 2013).
 
-You can probe this last point yourself. When effort feels higher or lower than the task seems to warrant—a familiar chore suddenly aversive, a hard problem suddenly gripping—you experience the shift but not its cause. The felt cost is the output of sub-personal cost-benefit machinery you cannot inspect from the inside. This is the [constrain-versus-establish](/concepts/mental-effort/) discipline applied to your own data: the dissociation removes the simplest reading ("felt effort just *is* what the operation feels like") without, by itself, establishing the Map's interface reading. What survives on the Map's side is that felt effort is wired into the autonomic chain—the skin-conductance coupling present in normals and absent in the patient—so it does causal work even though it does not transparently report on its own operation. That is precisely what an [interface](/concepts/attention-as-interface/) should look like from the inside: a signal that engages the machinery without displaying it.
+You can probe this last point yourself. When effort feels higher or lower than the task seems to warrant—a familiar chore suddenly aversive, a hard problem suddenly gripping—you experience the shift but not its cause. The felt cost is the output of sub-personal cost-benefit machinery you cannot inspect from the inside. This is the [constrain-versus-establish](/concepts/mental-effort/) discipline applied to your own data: the dissociation removes the simplest reading ("felt effort just *is* what the operation feels like") without, by itself, establishing the Map's interface reading. What survives on the Map's side is that felt effort is wired into the autonomic chain—the skin-conductance coupling present in normals and absent in the patient—which is consistent with an interface reading, and equally with a common physical cause. That is what an [interface](/concepts/attention-as-interface/) should look like from the inside: a signal that engages the machinery without displaying it.
 
 ## Testing the Phenomenology of Choice
 
@@ -210,7 +210,7 @@ The most radical finding: a trained practitioner can [voluntarily enter cessatio
 
 **The regress problem**: If the experience of effort is illusory, the *seeming* to experience effort must itself be explained. The seeming either has phenomenal character (relocating consciousness, not eliminating it) or it doesn't (leaving unexplained why the seeming is so compelling). Test this yourself: attend carefully to the seeming of effort. Is there something it's like to have that seeming? If yes, illusionists read that answer as another [functional seeming](/concepts/functional-seeming/).
 
-**Practice refines rather than dissolves**: If consciousness were illusion, extended contemplative practice should dissolve it. Instead, the distinctions between choosing and observing, between effort and effortlessness, become *clearer* with training. That tells against cruder illusionisms; current versions allow sharpening too, so the sharpening is no evidence against them.
+**Practice refines rather than dissolves**: If consciousness were illusion, extended contemplative practice should dissolve it. Instead, experienced meditators still reliably distinguish effort from effortlessness (Garrison et al., 2013), and the Map expects training to sharpen the distinction. Persistence tells against cruder illusionisms; current versions allow sharpening too, so the sharpening is no evidence against them.
 
 ## What the Tests Establish—and Don't
 
@@ -225,7 +225,7 @@ But the tests establish data that *any* adequate theory must accommodate:
 - Active inhibition feels different from inaction—veto has its own phenomenology of oppositional effort
 - Training refines rather than dissolves phenomenological access
 
-The effort datum needs a further qualification. The felt-effort tests establish that effort is real, and they fit its doing causal work without showing that it does. Nor do they establish that it transparently reports its own operation; the calibration, depletion, and modulation dissociations show it does not. This is why the Map rests its case on *convergence* across these tests rather than on any single one: the cumulative pattern above is harder to explain away than any datum taken alone. The Map's framework predicts these features. Materialist frameworks must explain them away. Whether they can do so without ad hoc maneuvers is what philosophical argument must assess.
+The effort datum needs a further qualification. The felt-effort tests establish that effort is real, and they fit its doing causal work without showing that it does. Nor do they establish that it transparently reports its own operation; the calibration, depletion, and modulation dissociations show it does not. This is why the Map rests its case on *convergence* across these tests rather than on any single one: the cumulative pattern above is harder to explain away than any datum taken alone. The Map's framework accommodates these features. For effort, so does the [cost-signal process model](/concepts/mental-effort/#modulation), which must still explain why the signal is felt at all and what drives the autonomic coupling; whether it can do so is for philosophical argument to assess.
 
 ## The Practical Payoff
 
