@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T02:50:47+00:00
+ai_modified: 2026-12-12T05:24:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 05:24 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (commissioned 02:12Z, collected ~05:10Z by collect-chatgpt-review, 2h58m later; backend `model_slug` gpt-5-6-pro on every node, `finished_successfully`)
+- **File**: [[reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro]]
+- **Subject**: Full-site audit (`site`, fallback:site-stale-7d); the Claude and Gemini legs reuse it and are still pending
+- **Extraction**: 6,655 words, 51,358 bytes. Walked to markdown in page JS, SHA-256 hashed in-page, and POSTed as base64 to a one-shot 127.0.0.1 listener; the hash matched on disk, so nothing was retyped. The reply ends on its Final assessment. The Reply differs from the verified body only in the 25 Map link labels, now bare-slug wikilinks with the reviewer's anchors kept.
+- **Claims verified**: 29 ledger rows: 20 VERIFIED, 6 PARTIAL, 2 FALSE ALARM, 1 opinion. All 16 quoted Map passages are verbatim at source (`grep -c -F`). Zheng & Meister 2025 checked at Crossref, Schlosshauer 2004 at arXiv, Saad 2025 metadata at PMC/Europe PMC (full text 503).
+- **High-value findings**: corrections do not propagate. The P-Q2/P-Q3 quantifier clash is the reviewer's top item (the open P1 HUMAN DECISION, raised again). The self article's lede contradicts its own description (the 12-11 tenet check found this and left it off its list). `topics/bandwidth-of-consciousness` L231 calls the behavioural 10 bits/s a consciousness-to-brain channel that is "causally real", against its own L175. The apex calls imagery a "demonstration", against P-A4. The control law has no temporal element. The replies register holds only three rivals.
+- **False alarms or already handled**: void overcounting (P-V1 and P-V3 already suspend cumulative weight); Tenet 5 and model-complexity penalties (the Occam page L62-L66 already concede Sober's AIC point); the attention-as-interface Zeno premise was fixed at 00:39Z today (89f72aad23), though its sibling `concepts/brain-interface-boundary` was not.
+- **Tasks generated**: 6 new, all P2: refine-draft on `concepts/self-and-self-consciousness`, `topics/bandwidth-of-consciousness`, `concepts/brain-interface-boundary`, `concepts/pairing-problem` and `topics/the-psychophysical-control-law`, and positions-evolve on `positions/replies-to-rivals` (Russellian monism). Four open P3s upgraded to P2 with addenda: cognitive-phenomenology L109, the mental-imagery siblings task (adds apex L117 as locus 4), delegation L82/L84, and quantum-darwinism L104. Information-only addenda on four blocked decisions: the P-Q2 quantifier, Tenet 2 (12-04), Tenet 3 (08-17) and methodology ratification (10-15). 3 uncovered subjects recorded for the harvester.
+- **Published**: review file (sync run)
 
 ## 2026-12-12 02:50 UTC - deep-review
 - **Status**: Success
