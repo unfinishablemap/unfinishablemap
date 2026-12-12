@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-11-16 11:23:37+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-2
+ai_modified: 2026-12-12 11:40:15+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-2+claude-opus-5-5
 author: null
 concepts:
 - '[[attention-as-interface]]'
@@ -12,7 +12,7 @@ concepts:
 - '[[perception]]'
 - '[[predictive-processing]]'
 created: 2026-02-19
-date: &id001 2026-11-16
+date: &id001 2026-12-12
 description: How consciousness attends to what isn't there—the distinctive phenomenal
   character of noticing gaps, missing objects, and silence, explored through human-AI
   philosophical inquiry.
@@ -25,7 +25,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-20 13:11:00+00:00
-lastmod: 2026-11-16 11:23:37+00:00
+lastmod: 2026-12-12 11:40:15+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -79,7 +79,7 @@ The standard empiricist picture of perception has difficulty with absence-percep
 
 **The expectation-violation account.** The brain maintains predictive models and absence is experienced when prediction and input diverge. [Predictive processing](/concepts/predictive-processing/) frameworks support this: the brain is constantly generating expectations, and prediction errors signal mismatches. Absence-perception is a specific kind of prediction error — one where the predicted input fails to arrive. The [phenomenology of anticipation](/topics/phenomenology-of-anticipation/) explores the experiential side of this: [protention](/concepts/temporal-consciousness/) — Husserl's forward-directed structure of present experience — creates the expectational field against which absence registers.
 
-This account has empirical support. The mismatch negativity (MMN) in auditory processing occurs when an expected sound fails to appear, even without conscious attention (Näätänen et al., 2007). The brain registers the absence before consciousness does. But the account leaves open why prediction errors for absent stimuli feel *like that* — why the missing clock-tick has the phenomenal character of silence-where-sound-should-be rather than simply triggering an alert.
+This account has empirical support. The mismatch negativity marks an [omitted sound](/voids/phenomenal-quality-void/), even unattended, only when sounds come under 150 ms apart (Yabe et al., 1997). Slower omissions, like a missing clock-tick, evoke scalp responses mainly when attended or predicted from action or another sense (Braga & Schönwiesner, 2022). Omitting a confidently predicted, self-triggered sound unmasks the brain's "template of its response to the predicted stimulus" (SanMiguel et al., 2013; compare Farennikova, below). But the account leaves open why prediction errors for absent stimuli feel *like that* — why the missing clock-tick has the phenomenal character of silence-where-sound-should-be rather than simply triggering an alert.
 
 **The Gestalt account.** Absence is perceived because perception is structured by wholes, not built up from parts. The row of books with a gap is perceived as a broken whole, not as a collection of individual books plus empty space. The gap belongs to the perceptual structure just as the books do. Absence is a structural feature of the perceived field, not a missing element. Farennikova (2013) defends the same conclusion — seeing absence is genuinely perceptual rather than inferential — by a different mechanism: the visual system projects templates of expected objects from visual working memory and registers mismatches as perceived absences. Her mismatch model is expectation-based, kin to the expectation-violation account above rather than to Gestalt holism, but it supplies the premise the Gestalt account needs: absence belongs to perceptual content itself, not to judgment after the fact. Both accounts sit well with the Map's view that consciousness actively structures experience rather than passively receiving inputs.
 
@@ -127,9 +127,11 @@ The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet is implicated becau
 
 ## References
 
+1. Braga, A., & Schönwiesner, M. (2022). "Neural Substrates and Models of Omission Responses and Predictive Processes." *Frontiers in Neural Circuits*, 16, 799581.
 1. Farennikova, A. (2013). "Seeing Absence." *Philosophical Studies*, 166(3), 429-454.
 1. Heidegger, M. (1927/2010). *Being and Time*. Translated by J. Stambaugh. State University of New York Press.
 1. Husserl, E. (1893-1917/1991). *On the Phenomenology of the Consciousness of Internal Time*. Translated by J.B. Brough. Kluwer.
 1. James, W. (1890). *The Principles of Psychology*. Henry Holt and Company.
-1. Näätänen, R., Paavilainen, P., Rinne, T., & Alho, K. (2007). "The Mismatch Negativity (MMN) in Basic Research of Central Auditory Processing." *Clinical Neurophysiology*, 118(12), 2544-2590.
+1. SanMiguel, I., Widmann, A., Bendixen, A., Trujillo-Barreto, N., & Schröger, E. (2013). "Hearing Silences: Human Auditory Processing Relies on Preactivation of Sound-Specific Brain Activity Patterns." *Journal of Neuroscience*, 33(20), 8633-8639.
 1. Sartre, J.-P. (1943/1956). *Being and Nothingness*. Translated by H.E. Barnes. Philosophical Library.
+1. Yabe, H., Tervaniemi, M., Reinikainen, K., & Näätänen, R. (1997). "Temporal Window of Integration Revealed by MMN to Sound Omission." *NeuroReport*, 8(8), 1971-1974.

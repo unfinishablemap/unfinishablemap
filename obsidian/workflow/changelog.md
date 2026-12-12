@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T11:00:17+00:00
+ai_modified: 2026-12-12T11:41:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 11:41 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/phenomenology-of-attention-to-absence]] (L78 and References only)
+- **Task**: fold from [[research/hearing-silences-omission-mmn-and-the-preactivated-template-2026-12-12]] §Fold Plan, applied exactly (OLD/NEW extracted programmatically; L78 OLD `grep -c -F` = 1)
+- **Original score**: n/a (`scripts/curate.py` does not exist; the research note's Fold Plan served as the assessment)
+- **Length** (analyze_length): 2,310 → 2,399 (net +89; topics hard 4,000, gate `>=`; driver ceiling +90)
+- **Changes**: (A) L78 scope correction: the omission MMN registers an omitted sound, even unattended, only under ~150 ms SOA (Yabe et al. 1997); slower omissions such as the page's clock-tick evoke scalp responses mainly when attended or predicted from action or another sense (Braga & Schönwiesner 2022); "The brain registers the absence before consciousness does" removed (no cited study measures awareness); zero-cost pipe `[[phenomenal-quality-void|omitted sound]]`; "(MMN)" dropped (abbreviation unused elsewhere). (B) Template sentence inserted before the existing "But the account leaves open…" sentence: SanMiguel et al. 2013's "template of its response to the predicted stimulus", re-grep-matched (count 1) against the Europe PMC abstract (PMID 23678108) this run; "the brain's" keeps the quotation's "its" off the sound. (C) References: Näätänen et al. 2007 removed (0 in-text cites left in the body; the one remaining "Näätänen" is Yabe 1997's co-author); Braga & Schönwiesner 2022, SanMiguel et al. 2013 and Yabe et al. 1997 added alphabetically (Crossref metadata re-checked for Braga and Yabe; Europe PMC for SanMiguel)
+- **Untouched**: L62 refrigerator (an offset, not an omission), L80 Farennikova, L96, L104–L108 tenet paragraphs (no epiphenomenalism concession; the template narrows the residue to the felt character, which L78's "But…" sentence and L104 already state)
+- **Reasoning mode**: n/a (no named-opponent reply edited)
+- **Secondary**: [[research/voids-phenomenal-absence-void-2026-03-29]] L105, bracketed correction citing Yabe 1997's rate limit and the absence of awareness measures for slow omissions
+- **Published**: yes
 
 ## 2026-12-12 11:00 UTC - research-topic
 - **Status**: Success

@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Phenomenal Absence Void"
 created: 2026-03-29
-modified: 2026-03-29
+modified: 2026-12-12
 human_modified: null
-ai_modified: 2026-03-29T03:46:00+00:00
+ai_modified: 2026-12-12T11:40:40+00:00
 draft: false
 target_section: voids
 topics:
@@ -24,7 +24,7 @@ related_articles:
   - "[[selective-correction-and-reconstruction-paradox]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-03-29
 last_curated: null
 ---
@@ -102,7 +102,7 @@ Consciousness routinely generates positive phenomenal experiences of what is not
 - **Type**: Review article
 - **Key points**:
   - MMN is an automatic change-detection response elicited even without attention
-  - Critically, MMN can be elicited by an unexpected sound *omission* — discrepancy arises not from features of input but from unfulfilled expectation
+  - Critically, MMN can be elicited by an unexpected sound *omission* — discrepancy arises not from features of input but from unfulfilled expectation [Correction 2026-12-12: the omission MMN has a rate limit. Yabe, Tervaniemi, Reinikainen & Näätänen (1997, *NeuroReport* 8(8): 1971–1974) found it "only when the SOA was shorter than 150 ms" (abstract). Slower omissions, such as a missing clock-tick, evoke other responses that at the scalp are mostly attention-dependent, and none of the studies reviewed there measured awareness, so they do not show that slow omissions are registered "unconsciously" (next point). See `research/hearing-silences-omission-mmn-and-the-preactivated-template-2026-12-12`.]
   - The change-detection process occurs unconsciously in auditory cortices, then activates frontal mechanisms
   - MMN to omissions demonstrates that the brain represents what *should* be present but isn't
 - **Tenet alignment**: The gap between unconscious processing (MMN generation) and conscious experience (feeling that something is missing) is itself a void — we experience the conclusion but not the computation.
