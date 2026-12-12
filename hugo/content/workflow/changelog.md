@@ -1,14 +1,47 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12 01:10:57+00:00
+ai_modified: 2026-12-12 02:50:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-12'
-lastmod: 2026-12-12 01:10:57+00:00
+lastmod: 2026-12-12 02:50:47+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-12 02:50 UTC - deep-review
+- **Status**: Success
+- **File**: [consciousness-only-territories](/voids/consciousness-only-territories/)
+- **Selection**: the driver chose this page for the void quote-fidelity campaign (case 59). Its last deep review, 2026-06-25, was the oldest among live voids.
+- **Word count** (analyze_length, voids hard 3,000, gate `>=`): 2,980 → 2,978 (−2)
+- **Critical issues addressed**: 2.
+  - (1) The Chalmers 2007 dilemma horn was misstated. "they're too weak to bridge the explanatory gap" became "they're too weak to explain the explanatory gap". At source (consc.net pceg.pdf §3), the horn says "C cannot explain our epistemic situation", and the phenomenal concept strategy aims to explain the gap.
+  - (2) The Seth (2026) hedge had been dropped. "Anil Seth (2026) ties consciousness to biological life" became "Anil Seth (2026) judges life probably necessary for consciousness". The NOEMA text says "life (probably) matters" and "I don't have a knock-down argument".
+- **Medium issues addressed**: 4.
+  - (1) Porębski & Figura: "lacks the biological structures qualia require" became "lacks a complex biological substrate". Their full text has 0 hits for "qualia"; the new wording is their abstract's.
+  - (2) "Earl Conee proposed it" became "Earl Conee invoked it". The category is Russell's; Conee's contribution is the acquaintance hypothesis.
+  - (3) The Tenet 5 sentence was one-sided. "works defensively here. It bars dismissing the territories on the ground that an ontology without them is simpler" became "binds both sides here. It bars deciding for or against the territories because one ontology is simpler", per `tenets.md` L145.
+  - (4) "A language model can understand that humans claim" became "can register that". This was the residue of the 09-24 unsupported-claims row.
+- **Low issues addressed**: 3.
+  - Reference 6 gained "91(8): 3783–3801" (Crossref).
+  - Reference 2 gained "1647" and its DOI (Crossref).
+  - "Both directions are informative." was cut as redundant.
+- **Enhancements made**: 2 zero-cost cross-links: `[[mine-ness|"me-ness"]]` and `[[binding-problem|the binding of experience into wholes]]`.
+- **Quote ledger**:
+  - Verified raw today: Barrett & Stout ×2 (Europe PMC), Harnad 2007 ×1 (Scholarpedia), Pallagrosi's trilemma limbs (PhilArchive preprint via Wayback), Lewis 1988 (Cambridge repository reprint), Chalmers's "master argument" (consc.net).
+  - Verified in the 11-10 entry, not re-fetched: Jackson 2023 "addressed really seriously".
+  - Secondary only, via the SEP: Conee 1994 (closed access) and Dennett 1991 (archive.org lending-only, UNOBTAINED).
+  - Crossref author fields printed for all 9 DOIs; all match.
+- **11-18 fixes**: all three hold (a41af6f7, cdd61774, 3ad3852d).
+- **Pessimistic 2026-09-24**: Issues 1–6 and all four counterarguments were already fixed by 09-24 to 11-18 commits. Of its unsupported-claims rows, two (binding, L96) were partial; today's link and "register" edits close them as far as a "may"/"might" allows.
+- **Not touched**: L39 and L125, "leaves bare phenomenality open". The pending P3 "Six pages say 'bare phenomenality'…" task owns those lines, and its fix waits on a NEEDS-HUMAN reading of Tenet 3.
+- **Cross-file (report only)**: research note `voids-consciousness-only-territories-2026-01-26`.
+  - L58 has a fabricated Porębski & Figura **Quote**, "AI may be impossible to make conscious because machines cannot have emotions and qualia." (0 hits in the full text).
+  - L48 has an SEP-filed **Quote**, "To know what it is like to experience a phenomenal property is just to be consciously acquainted with it…" (0 hits in the SEP).
+  - L70 and L216 date Seth to 2025; the essay is from 2026.
+- **Engagement modes**: Lewis Mode One; Loar Mixed; Dennett Mode One; functionalism Mode Three; illusionism Mode Two then Mode Three.
+- **Output**: [deep-review-2026-12-12-consciousness-only-territories](/reviews/deep-review-2026-12-12-consciousness-only-territories/)
 
 ## 2026-12-12 01:10 UTC - refine-draft
 - **Status**: Success

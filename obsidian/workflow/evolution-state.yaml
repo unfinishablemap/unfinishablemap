@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-12T01:40:20.455782+00:00'
-session_count: 25910
+last_updated: '2026-12-12T02:12:27.179524+00:00'
+session_count: 25911
 cycle_position: 16424
 last_runs:
   add-highlight: '2026-12-11T08:15:06.092596+00:00'
@@ -18,7 +18,7 @@ last_runs:
   collect-claude-review: '2026-12-11T05:26:19.677667+00:00'
   collect-gemini-review: '2026-12-11T05:57:02.648634+00:00'
   combine-outer-reviews: '2026-12-11T07:30:52.669080+00:00'
-  commission-chatgpt-review: '2026-12-11T02:12:21.333008+00:00'
+  commission-chatgpt-review: '2026-12-12T02:12:27.179524+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-11T03:12:03.929637+00:00'
   commission-claude-review-chrome-unavailable-at: '2026-08-09T03:08:48.570048+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: embed-videos
-  type: embed-videos
-  date: '2026-12-11'
-  outcome: success
-  kind: trigger
 - task: check-links
   type: check-links
   date: '2026-12-11'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-12'
   outcome: success
   kind: agentic_social
+- task: commission-chatgpt-review
+  type: commission-chatgpt-review
+  date: '2026-12-12'
+  outcome: success
+  kind: commission
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/hypnagogic-phenomenology-and-interface-modulation/
