@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-09-28 12:24:13+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1
+ai_modified: 2026-12-12 18:40:49+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
 anchoring_audit_exempt: true
 author: null
 concepts:
@@ -17,7 +17,7 @@ concepts:
 - '[[decoherence]]'
 - '[[illusionism]]'
 created: 2026-02-01
-date: &id001 2026-02-01
+date: &id001 2026-12-12
 description: Consciousness selects quantum outcomes atemporally via transactional
   interpretation and TSVF. One candidate response to the Libet timing puzzle, locating
   selection outside temporal sequence.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-30 11:48:15+00:00
-lastmod: 2026-09-28 12:24:13+00:00
+lastmod: 2026-12-12 18:40:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -184,7 +184,7 @@ How extensive is each transaction? One neural firing event? A coherent pattern a
 The transactional interpretation doesn't specify, and the answers diverge:
 
 - **Micro-transactions** (individual quantum events): Selection would be extremely fine-grained, requiring enormous numbers of selections per decision
-- **Macro-transactions** (coherent neural patterns): Selection would be policy-level, matching the ~10 bits/second bandwidth of conscious thought
+- **Macro-transactions** (coherent neural patterns): Selection would be policy-level, matching the ~10 bits/second bandwidth of conscious report
 - **Extended transactions** (entire decision episodes): Selection would determine whole sequences at once
 
 The Map favours policy-level selection based on [bandwidth constraints](/concepts/consciousness-selecting-neural-patterns/), but the physics doesn't settle this. Nor does it settle where a subject's transaction ends: step 2 admits environmental absorbers, and the interface model's answer—reach is fixed by the control loop, not the absorber set—has still to be squared with confirmation waves arriving from outside the skull.

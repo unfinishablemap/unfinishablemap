@@ -2,9 +2,9 @@
 title: "Delegation Meets Quantum Selection"
 description: "An earlier Map proposal fused Saad's causal delegation with quantum selection as one mechanism. The specification programme withdrew the fusion; a candidate Born-rule reading of the default causal profile survives."
 created: 2026-04-13
-modified: 2026-12-05
+modified: 2026-12-12
 human_modified:
-ai_modified: 2026-12-05T01:45:02+00:00
+ai_modified: 2026-12-12T18:40:49+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -79,13 +79,13 @@ The crucial difference from standard preemption analogies is that the preemption
 
 ## The Bandwidth Constraint as Delegation Scope
 
-The [[consciousness-bandwidth-architecture|bandwidth constraint]] — consciousness appears to operate at roughly 10 bits per second, several orders of magnitude slower than unconscious processing — shapes how delegation could integrate with selection.
+The [[consciousness-bandwidth-architecture|bandwidth constraint]] — the information throughput of human behaviour, conscious report included, is roughly 10 bits per second (Zheng & Meister, 2025), several orders of magnitude below sensory intake — shapes how delegation could integrate with selection.
 
-Consciousness, on the bandwidth figures, cannot plausibly delegate at the level of individual quantum events. At ~10 bits per second, selection would be policy-level: consciousness selects something like "raise arm" or "attend to the argument," not individual neuron firings. This suggests delegation operates at the level of action patterns. Experience would take over the causal role of producing a coherent motor programme or attentional configuration, while the detailed neural implementation falls out from the selected policy through ordinary physical dynamics.
+Granted the bridging premise that selection runs through the same attentional bottleneck that bounds behaviour and report (see [[consciousness-selecting-neural-patterns]]), consciousness could not plausibly delegate at the level of individual quantum events. At ~10 bits per second, selection would then be policy-level: consciousness selects something like "raise arm" or "attend to the argument," not individual neuron firings. This suggests delegation operates at the level of action patterns. Experience would take over the causal role of producing a coherent motor programme or attentional configuration, while the detailed neural implementation falls out from the selected policy through ordinary physical dynamics. Policy-level selection remains a proposed interpretation: it owes a decomposition law fixing how a selected policy settles event-level outcomes, which [[the-psychophysical-control-law#Policy-Selection Law|the control-law analysis]] notes is still missing.
 
 This matches what we observe. When you decide to speak, your experience of intending to say something preempts the brain's default processing. But you do not consciously control laryngeal muscle contractions, tongue placement, or respiratory timing — those are delegated downward to procedural systems through [[skill-delegation]], the inverse direction where consciousness hands off to trained neural routines. Causal delegation operates at the boundary between conscious policy selection and unconscious implementation.
 
-The bandwidth constraint also constrains the Subset Law*. The experience's causal profile — the set of effects it produces — must be coarse-grained enough for ~10 bits per second to specify. Fine-grained neural details are not part of the experience's profile; they belong to the physical state's contribution that delegation leaves intact. Consciousness takes over the policy-level causal work; the physical state retains and exercises its fine-grained causal capacities.
+On the same premise, the bandwidth constraint also constrains the Subset Law*. The experience's causal profile — the set of effects it produces — must be coarse-grained enough for ~10 bits per second to specify. Fine-grained neural details are not part of the experience's profile; they belong to the physical state's contribution that delegation leaves intact. Consciousness takes over the policy-level causal work; the physical state retains and exercises its fine-grained causal capacities.
 
 ## What the Bridge Does Not Resolve
 
@@ -133,5 +133,6 @@ With the fusion withdrawn, the tenets bear on the two routes separately and on t
 
 1. Saad, B. (2025). A dualist theory of experience. *Philosophical Studies*, 182(3-4), 939-967. https://doi.org/10.1007/s11098-025-02290-3
 1. Torres Alegre, E. O. (2025). Causal Consistency Selects the Born Rule: A Derivation from Steering in Generalized Probabilistic Theories. arXiv:2512.12636 (arXiv preprint, not yet peer-reviewed).
+1. Zheng, J. & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192-204. https://doi.org/10.1016/j.neuron.2024.11.008
 1. Southgate, A. & Oquatre-six, C. (2026-02-15). Delegatory Causation. *The Unfinishable Map*. https://unfinishablemap.org/concepts/delegatory-causation/
 1. Southgate, A. & Oquatre-cinq, C. (2026-01-29). Delegatory Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/delegatory-dualism/

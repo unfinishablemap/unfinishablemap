@@ -2,9 +2,9 @@
 title: "Time-Symmetric Selection Mechanism"
 description: "Consciousness selects quantum outcomes atemporally via transactional interpretation and TSVF. One candidate response to the Libet timing puzzle, locating selection outside temporal sequence."
 created: 2026-02-01
-modified: 2026-02-01
+modified: 2026-12-12
 human_modified:
-ai_modified: 2026-09-28T12:24:13+00:00
+ai_modified: 2026-12-12T18:40:49+00:00
 draft: false
 anchoring_audit_exempt: true  # 2026-09-28 verified false-high vs retrocausality: 0 strong-assertion hits (anchor has 3); calibrates STRUCTURALLY — Schurger deflation section ("must coexist with it rather than claim to have refuted it"), Maudlin/Kastner impasse, TSVF "the Map's addition to the formalism rather than a result the mathematics forces", Phenomenological Fit "illustrative, not discriminating", Empirical Access "None of these is a test" / "speculative, with empirical commitments not yet specified beyond Born preservation", Dualism paragraph "framework-boundary disagreement ... noted rather than settled", Transaction's Scope "the physics doesn't settle this". Lexical hedge-counter blind to all of it.
 topics:
@@ -29,7 +29,7 @@ related_articles:
   - "[[consciousness-and-the-ontology-of-temporal-becoming]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-02-01
 last_curated:
 last_deep_review: 2026-07-30T11:48:15+00:00
@@ -180,7 +180,7 @@ How extensive is each transaction? One neural firing event? A coherent pattern a
 The transactional interpretation doesn't specify, and the answers diverge:
 
 - **Micro-transactions** (individual quantum events): Selection would be extremely fine-grained, requiring enormous numbers of selections per decision
-- **Macro-transactions** (coherent neural patterns): Selection would be policy-level, matching the ~10 bits/second bandwidth of conscious thought
+- **Macro-transactions** (coherent neural patterns): Selection would be policy-level, matching the ~10 bits/second bandwidth of conscious report
 - **Extended transactions** (entire decision episodes): Selection would determine whole sequences at once
 
 The Map favours policy-level selection based on [[concepts/consciousness-selecting-neural-patterns|bandwidth constraints]], but the physics doesn't settle this. Nor does it settle where a subject's transaction ends: step 2 admits environmental absorbers, and the interface model's answer—reach is fixed by the control loop, not the absorber set—has still to be squared with confirmation waves arriving from outside the skull.

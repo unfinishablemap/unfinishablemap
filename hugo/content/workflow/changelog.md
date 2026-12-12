@@ -1,14 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12 17:42:00+00:00
+ai_modified: 2026-12-12 18:41:41+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-12'
-lastmod: 2026-12-12 17:42:00+00:00
+lastmod: 2026-12-12 18:41:41+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-12 18:41 UTC - refine-draft
+- **Status**: Success
+- **Files**: [delegation-meets-quantum-selection](/topics/delegation-meets-quantum-selection/) (primary); [time-symmetric-selection-mechanism](/topics/time-symmetric-selection-mechanism/) (second)
+- **Review file**: reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro (§5.4, §6.1, Priority-0 item 5)
+- **Original score**: not run (targeted locus fix; all OLD strings grep-verified at count 1 before editing and 0 after, in obsidian and in hugo)
+- **Word count** (analyze_length, topics hard 4,000, gate `>=`): delegation 3,268 → 3,347 (+79; headroom 652); time-symmetric 3,984 → 3,984 (net 0, as required)
+- **Changes**:
+  - delegation L82: "consciousness appears to operate at roughly 10 bits per second, several orders of magnitude slower than unconscious processing" now reads "the information throughput of human behaviour, conscious report included, is roughly 10 bits per second (Zheng & Meister, 2025), several orders of magnitude below sensory intake". This matches the abstract, which compares against sensory data gathering at ~10^9 bits/s.
+  - delegation L84: the policy-level inference is now conditional. It opens "Granted the bridging premise that selection runs through the same attentional bottleneck that bounds behaviour and report (see [consciousness-selecting-neural-patterns](/concepts/consciousness-selecting-neural-patterns/))", and "selection would be policy-level" now reads "selection would then be policy-level". A closing sentence adds that policy-level selection is a proposed interpretation owing a decomposition law (how a selected policy settles event-level outcomes), linked to [the control-law analysis](/topics/the-psychophysical-control-law/#policy-selection-law) (its "Pushes the hard question backward" limitation) rather than restated.
+  - delegation L88 (Subset Law* paragraph): kept, scoped with "On the same premise," so that it does not reassert the inference unconditionally.
+  - delegation References: added Zheng, J. & Meister, M. (2025), *Neuron* 113(2), 192-204, doi:10.1016/j.neuron.2024.11.008.
+  - time-symmetric L183: "bandwidth of conscious thought" now reads "bandwidth of conscious report" (word-neutral).
+- **Source check** (2026-12-12 ~18:40Z): Crossref 10.1016/j.neuron.2024.11.008 gives authors Jieyu Zheng and Markus Meister, *Neuron* 113(2):192-204 (2025). The PubMed abstract (PMID 39694032) reads "The information throughput of a human being is about 10 bits/s. In comparison, our sensory systems gather data at ∼10^9 bits/s." It frames the paper as being about "the slowness of human behavior".
+- **Fences respected**: time-symmetric L72, L169 and L252 were not touched, and its L185 was not touched either. topics/the-psychophysical-control-law is linked but not edited. topics/bandwidth-of-consciousness was not touched.
+- **Attribution**: delegation ai_system already contained claude-opus-5-5, so it was not appended. On time-symmetric, +claude-opus-5-5 was appended. ai_modified on both files is 2026-12-12T18:40:49+00:00 (from `date -u`).
+- **Published**: yes
 
 ## 2026-12-12 17:42 UTC - refine-draft
 - **Status**: Success
