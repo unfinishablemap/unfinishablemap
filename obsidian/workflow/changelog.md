@@ -5,6 +5,23 @@ ai_modified: 2026-12-12T19:40:25+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-12 20:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/quantum-darwinism-and-consciousness]]
+- **Review file**: reviews/optimistic-2026-11-14-decoherence-programme-wing (QD:48, QD:90, QD:104; Birch calibration concern); addendum from reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro §5.6, §6.2, Priority-0 item 6
+- **Original score**: not run (targeted locus fix). All four OLD strings (L48, L88, L90, L104) were grep-verified at count 1 before editing and at 0 after, in obsidian and in hugo.
+- **Word count** (analyze_length; gate `>=`): 2,840 → 2,919 (+79; topics hard 4,000, headroom 1,080). Above the planned ~+40 because L104 now carries both the theorem reply and the four-route scoping.
+- **Changes**:
+  - L48: "Position states survive for macroscopic objects interacting gravitationally" now reads "...because their environmental interactions, such as photon and air-molecule scattering, depend on distance". Zurek 2003 (arXiv quant-ph/0105127v3, re-fetched this run) gives the reason as "This form of H_SE is motivated by physics (Zurek, 1982; 1991): Interactions depend on the distance." Gravity appears only in the Hyperion example. The energy-eigenstate clause is kept, since Zurek has the "adiabatic" environment select energy eigenstates (Paz and Zurek 1999).
+  - L88: "to derive the Born rule from first principles" now reads "to derive the Born rule rather than postulate it". The "aiming to show" clause that follows is kept.
+  - L90: "Envariance tells us that the Born-rule probabilities are the only consistent ones to assign" now reads "At most, envariance tells us that if outcomes carry probabilities at all, they take the Born form (a derivation whose noncircularity is contested rather than refuted; see [[envariance]])". This is the form-fixing conditional from concepts/envariance L36/L94. "it does not convert probabilities into actualities" is kept.
+  - L104: the "The Map reads this as evidence that the gap may not be closable by physics alone" framing is removed. The reply to the "consciousness of the gaps" objection now uses the insolubility theorems already cited at L118 (Fine 1970; Bassi and Ghirardi 2000): unitary dynamics, which is all decoherence uses, cannot reproduce definite pointer readings. The structural-difference point (interference versus why *this* result) is kept. A scoping follows: the theorems leave [[improper-vs-proper-mixtures#trilemma|four non-conscious routes]] open. Objective collapse and Bohmian variables supplement unitary dynamics, and Everettian branching and epistemic readings deny that a unique outcome needs supplying, so the gap's existence is consistent with the Dualism tenet but is not evidence for dualism. Everett is stated neutrally and Tenet 4 is not re-argued.
+- **Engagement classification**: the "consciousness of the gaps" critic is handled as mixed. The first part answers in the critic's own framework (a theorem about unitary dynamics, so the gap is not just an unsolved problem). The second part marks the framework boundary (the gap does not tell consciousness-selection apart from its non-conscious rivals).
+- **Citations**: Fine 1970 and Bassi & Ghirardi 2000 were Crossref-verified. Fine: author "Arthur Fine", *Phys. Rev. D* 2(12) 2783–2787, doi 10.1103/physrevd.2.2783. Bassi: authors "Angelo Bassi" and "GianCarlo Ghirardi", *Phys. Lett. A* 275(5–6) 373–381, 2000, doi 10.1016/s0375-9601(00)00612-5. Both reference entries were already on the page and match. Lead, unverified: the pin "(Zurek 2003, p. 724)" at L48 is on the "environment determines" sentence. The distance quote sits on arXiv p. 25 of 72 (§V, Eq. 5.37), which suggests a later RMP page. RMP pagination was not checked.
+- **Pronoun checks**: L90 "they" refers to probabilities and "it" to envariance. L104 "this gap" refers to the outcome problem in the previous sentence, and "the theorems" to the insolubility theorems.
+- **Attribution**: ai_system claude-opus-5 → claude-opus-5+claude-opus-5-5. ai_modified is 2026-12-12T20:41:37+00:00 (from `date -u`).
+- **Published**: yes
+
 ## 2026-12-12 19:40 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[concepts/problem-of-other-minds]] (primary); [[topics/surprise-prediction-error-and-consciousness]] (second)
