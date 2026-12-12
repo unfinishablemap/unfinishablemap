@@ -2,9 +2,9 @@
 title: "Diverging-Worlds Everettianism"
 description: "The diverging-worlds reading of Everett (Saunders, Wilson's quantum modal realism) dissolves the Map's fission-based 'which successor is me?' objection. What survives, and why the dispute sits at a framework boundary."
 created: 2026-09-27
-modified: 2026-09-27
+modified: 2026-12-12
 human_modified:
-ai_modified: 2026-09-27T20:52:15+00:00
+ai_modified: 2026-12-12T22:20:17+00:00
 last_deep_review: 2026-09-27T20:52:15+00:00
 draft: false
 topics:
@@ -53,7 +53,7 @@ Three of the Map's anti-MWI moves are built around fission, and divergence disar
 
 **The "no fact to be uncertain about" charge.** The Map argues that self-locating uncertainty normally concerns a single world with facts one does not know, and that on MWI "you" end up in both outcomes, so there is nothing left to be ignorant of. Divergence restores the missing fact. I am in exactly one world, I do not yet know which, and my uncertainty is ordinary ignorance of where I am located. This is precisely the move Saunders and Wallace built their semantics to secure.
 
-**The double-duty tension.** The Map's [[many-worlds#MWI's Branch-Relative Indexicality Reply|canonical reply]] to Saunders and Wallace holds that branch-relative indexicality must be local within each branch, while decision-theoretic Born-rule derivations need a unified cross-branch relation from the pre-branching agent to all of her successors. On divergence the agent has no successors in other worlds, only counterparts. Her credences are those of one subject uncertain about her location, so the unified cross-branch perspective is not needed. The tension largely loses its target. Whether the world-proportion measure *earns* Born weights, as opposed to presupposing them, is a separate question that remains open inside the Everett literature (see [[probability-problem-in-many-worlds]]).
+**The successor-care objection.** The Map's [[many-worlds#MWI's Branch-Relative Indexicality Reply|canonical reply]] to Saunders and Wallace grants that decision-theoretic Born-rule derivations need only a successor relation, not cross-branch identity, and objects that caring for every successor settles how to bet but not which successor one becomes. On divergence the agent has no successors in other worlds, only counterparts. Her credences are those of one subject uncertain about her location, so the gap between how to bet and what she will undergo closes. The objection largely loses its target. Whether the world-proportion measure *earns* Born weights, as opposed to presupposing them, is a separate question that remains open inside the Everett literature (see [[probability-problem-in-many-worlds]]).
 
 The felt singularity and felt openness of experience also give no leverage here. Each diverging observer has exactly one future and anticipates one outcome. Felt openness is consistent with the Map's single-world reading, and it does not defeat the diverging one.
 
@@ -71,7 +71,7 @@ The felt singularity and felt openness of experience also give no leverage here.
 
 The Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet is usually defended with a fission picture, and against diverging-worlds Everettianism that picture is aimed at the wrong target. The honest accounting is:
 
-- **Conceded.** The "which successor" argument, the "no fact to be uncertain about" charge, and most of the double-duty tension do not reach the diverging view. Divergence also dissolves quantum immortality without collapse. Saunders's point that the mathematics may not settle overlap versus divergence means the Everettian can decline the representation the Map's objection needs.
+- **Conceded.** The "which successor" argument, the "no fact to be uncertain about" charge, and most of the successor-care objection do not reach the diverging view. Divergence also dissolves quantum immortality without collapse. Saunders's point that the mathematics may not settle overlap versus divergence means the Everettian can decline the representation the Map's objection needs.
 - **Retained, as framework boundaries.** (1) *Haecceity versus qualitative matching*: the Map holds that being this subject is a non-qualitative fact, while quantum modal realism grounds de re modality in counterpart similarity. (2) *Global exclusion*: the Map posits that unchosen alternatives occur nowhere, while Wilson makes them real but non-actual from here. (3) *Selection*: the Map's [[tenets#^bidirectional-interaction|bidirectional interaction]], in its outcome-selecting form, needs genuine indeterminacy, and diverging Everettianism has none.
 
 None of the three is a refutation earned inside Wilson's system. Each is a place where the Map's starting commitments differ from his, and [[tenets#^occams-limits|Tenet 5]] rules out settling the difference by counting worlds. What the diverging view clarifies is where the Map's anti-Everett case really rests. It does not rest on a puzzle about fission. It rests on the claims that there is exactly one actual history and that being *this* subject is a further fact. This is the same relocation the [[many-worlds-argument|formal argument]] records for branch-relative identity, and the [[one-world-wager|one-world wager]] counts both claims as costs the Map chooses to carry.

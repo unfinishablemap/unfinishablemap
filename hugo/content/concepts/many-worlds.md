@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-19
-ai_modified: 2026-10-12 23:31:57+00:00
+ai_modified: 2026-12-12 22:20:17+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -18,15 +18,15 @@ concepts:
 - '[[parfit-reductionism]]'
 - '[[binding-problem]]'
 created: 2026-01-19
-date: &id001 2026-10-12
-description: 'Why the Map rejects MWI: branch-local indexicality can''t supply the
-  cross-branch identity its Born-rule recoveries need, which assume principles the
-  Map rejects, and consciousness stays unexplained.'
+date: &id001 2026-12-12
+description: 'Why the Map rejects MWI: caring for every successor settles how to bet
+  but not which successor I become. Born-rule recoveries stay contested; consciousness
+  stays unexplained.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-20 21:12:00+00:00
-lastmod: 2026-10-12 23:31:57+00:00
+lastmod: 2026-12-12 22:20:17+00:00
 modified: *id001
 related_articles:
 - '[[one-world-wager]]'
@@ -46,7 +46,7 @@ topics:
 - '[[free-will]]'
 ---
 
-The Many-Worlds Interpretation (MWI) holds that quantum measurement never collapses the wave function. Instead, every possible outcome occurs—the universe splits into branches, one for each possibility. The Unfinishable Map explicitly rejects MWI in the [No Many Worlds](/tenets/#no-many-worlds) tenet. The rejection is not merely aesthetic but principled: MWI raises unanswerable questions about identity, dissolves the meaning of probability, and fails to explain why consciousness exists at all.
+The Many-Worlds Interpretation (MWI) holds that quantum measurement never collapses the wave function. Instead, every possible outcome occurs—the universe splits into branches, one for each possibility. The Unfinishable Map explicitly rejects MWI in the [No Many Worlds](/tenets/#no-many-worlds) tenet. The rejection is principled: MWI leaves the indexical question open, rests on contested probability recoveries, and gives consciousness no role in the physics.
 
 ## What MWI Claims
 
@@ -66,7 +66,7 @@ MWI says this question is malformed: both post-measurement persons are equally c
 
 This doesn't match the phenomenology. You anticipate one definite future experience, not multiple incompatible ones—a felt reality of being *this* observer expecting *one* outcome that suggests a [haecceitistic](/concepts/haecceity/) truth about which branch is yours, unavailable to branch-egalitarian MWI.
 
-MWI defenders invoke self-locating uncertainty: you should be uncertain which branch you'll find yourself in. But as [indexical knowledge](/concepts/indexical-knowledge-and-identity/) analysis shows, self-locating uncertainty normally involves a single world with indexically uncertain facts. On MWI, there's no fact to be uncertain about—both outcomes are equally real, and "you" end up in both. The strongest reply, due to Saunders and Wallace, sharpens this further by relativising indexicality to branches; the next subsection treats it directly.
+MWI defenders invoke self-locating uncertainty: you should be uncertain which branch you'll find yourself in. But as [indexical knowledge](/concepts/indexical-knowledge-and-identity/) analysis shows, self-locating uncertainty normally involves a single world with indexically uncertain facts. Before branching, there's no fact to be uncertain about—both outcomes are equally real, and "you" end up in both. The strongest reply, due to Saunders and Wallace, sharpens this further by relativising indexicality to branches; the next subsection treats it directly.
 
 The indexical objection targets *Everettian* branches, which carry no first-personal privilege. It does not generalise to every many-worlds metaphysics: Christian List's first-personally *centred* worlds answer the indexical question by construction, privileging one present per subject, so the Map rejects that distinct view on a [separate ground](/positions/individuation-and-subjecthood/) (its modal realism, which makes every subject's centred world equally real). See [the vertiginous question's treatment of List](/topics/vertiginous-question/#connections-to-other-problems).
 
@@ -74,28 +74,26 @@ The indexical objection targets *Everettian* branches, which carry no first-pers
 
 The most developed MWI response to the indexical objection comes from Saunders (2010) and Wallace (2012, *The Emergent Multiverse*): branch-relative indexicality. On this view, "I" indexes the speaker's *current branch*. *De se* attribution localises across branches just as it localises across times or places. After measurement, each branch contains an observer who can truly say "I am here, having *this* outcome." Singularity is preserved branch-locally—*that* branch's observer is doing *that* branch's experiencing. The pre-measurement question "Which branch will I find myself in?" reduces to ordinary self-locating uncertainty about which branch's observer is doing the asking, exactly the kind of indexical uncertainty MWI is comfortable with.
 
-This reply is what licenses the Deutsch-Wallace decision-theoretic programme (Deutsch 1999; Wallace 2003, 2012). To derive Born-rule-conforming preferences from rationality axioms, the rational agent's preferences must range over post-branching successors: the agent assigns weighted preferences to "what happens to me in this branch" and "what happens to me in that branch," treating both as continuations of the pre-branching self. The decision-theoretic apparatus *requires* a personal-identity-across-branches relation strong enough that the agent can rationally bet on outcomes their post-branching successors will encounter.
+This reply complements the Deutsch-Wallace decision-theoretic programme (Deutsch 1999; Wallace 2003, 2012). To derive Born-rule-conforming preferences from rationality axioms, the rational agent's preferences must range over post-branching successors: the agent assigns weighted preferences to "what happens to me in this branch" and "what happens to me in that branch," treating both as continuations of the pre-branching self. The apparatus requires that the pre-branching agent treat every successor's interests as her own, which Wallace (2010) grounds in the "causal, structural, dynamical relations" between a future self and the agent's past self, not in a further fact of identity.
 
-**The Map's response.** Indexicality-under-MWI is not equivalent to indexicality-under-No-Many-Worlds, because MWI's indexicality must do double duty:
+**The Map's response.** The first person enters MWI in two roles, which rest on different relations:
 
 1. **Phenomenologically**, as ordinary *de se* localisation. Each branch-observer truly says "I am here." This is what the Saunders/Wallace reply correctly secures.
-2. **Decision-theoretically**, as cross-branch personal-identity. The pre-branching agent's preferences range over what happens to "me" in each branch. This is what the Deutsch-Wallace derivation requires to recover the Born rule.
+2. **Decision-theoretically**, as a successor relation. The pre-branching agent's preferences range over what happens to "me" in each branch. This is what the Deutsch-Wallace derivation needs.
 
-These two readings are in tension. *De se* attribution is naturally one-branch-at-a-time—there is no single perspective from which "I" simultaneously indexes both branch-observers. But the decision-theoretic derivation needs precisely such a unified perspective to assign weighted preferences across branches. MWI's Born-rule recovery thus depends on a personal-identity claim—that the pre-branching agent stands in *the same kind of relation* to all post-branching successors—that the indexical reply itself cannot supply, since branch-relative indexicality is local while the cross-branch relation must be global.
+On MWI's own terms the two roles do not conflict. *De se* attribution is one-branch-at-a-time—there is no single perspective from which "I" simultaneously indexes both branch-observers—but the derivation needs no such perspective. Its successor-relation claim, that the pre-branching agent stands in *the same kind of relation* to all post-branching successors, is met by continuity without any cross-branch identity.
 
-The Map reads the felt singularity of "this is me, here, having *this* experience" as evidence for the *one*-branch reading: indexicality is genuinely local rather than locally-articulated within a globally-branching structure. This is a stronger commitment than MWI can absorb without giving up the decision-theoretic apparatus that licenses its probabilistic predictions. The objection is therefore not "MWI cannot accommodate indexical singularity"—it can, branch-locally—but "MWI cannot simultaneously accommodate branch-local indexical singularity and the cross-branch personal-identity relation its Born-rule derivation requires." On the Map's reading, the two kinds of indexicality MWI needs cannot both be had—a conflict the No-Many-Worlds tenet sidesteps by taking indexicality as one-branch-only from the start.
+The Map's objection lies with the subject. If which successor I become is a real further fact, as the Map holds of the determinate subject of [Posit One](/tenets/background-commitments/), then caring for every successor settles how to bet but not what I will undergo. The Everettian answers that nothing is left over, so the disagreement sits at the framework boundary rather than inside MWI. The Map reads the felt singularity of "this is me, here, having *this* experience" as evidence consistent with the *one*-branch reading: indexicality is genuinely local rather than locally-articulated within a globally-branching structure. Tenet 4 rests on this indexical objection, not on Everettian probability.
 
 #### Canonical Statement
 
 The following compact paragraph is intended as the structural defence that other Map articles—particularly voids articles whose No-Many-Worlds tenet sections invoke felt singularity—can cross-link to as `[[many-worlds#MWI's Branch-Relative Indexicality Reply]]` (or aliased "MWI's indexical reply"):
 
-> Saunders/Wallace branch-relative indexicality (Saunders 2010; Wallace 2012) lets MWI accommodate the felt singularity of experience: in each branch, *that* branch's observer truly says "I am here, having *this* outcome." Claims of the form "experience is *this one*, not scattered across branches" or "consciousness withholds *here*, not across branches" therefore do not by themselves refute MWI—branch-local *de se* attribution already secures them. The Map's reading is stronger: indexicality is genuinely one-branch-at-a-time rather than locally-articulated within a globally-branching structure. This commits the Map to reading the cross-branch personal-identity relation that the Deutsch-Wallace decision-theoretic derivation requires (Deutsch 1999; Wallace 2003, 2012) as unavailable, since *de se* indexicality cannot do the double duty—local-within-branch *and* unified-across-branches—that MWI's Born-rule recovery needs. Felt singularity is evidence consistent with a non-MWI reading of indexicality rather than a knockdown of MWI's branch-relative reply, and the Map's stronger claim earns its tenet status by absorbing the decision-theoretic cost MWI cannot.
+> Saunders/Wallace branch-relative indexicality (Saunders 2010; Wallace 2012) lets MWI accommodate the felt singularity of experience: in each branch, *that* branch's observer truly says "I am here, having *this* outcome." Claims of the form "experience is *this one*, not scattered across branches" or "consciousness withholds *here*, not across branches" therefore do not by themselves refute MWI—branch-local *de se* attribution already secures them. The Map's reading is stronger: indexicality is genuinely one-branch-at-a-time, and which successor *I* become is a real further fact. That reading rests on the Map's indexical objection, not on Everettian probability: the decision-theoretic Born-rule recovery (Deutsch 1999; Wallace 2003, 2012) needs only a successor relation, which continuity supplies, so it neither secures nor excludes that further fact. Felt singularity is evidence consistent with a non-MWI reading of indexicality rather than a knockdown of MWI's branch-relative reply, and the Map carries its stronger claim as a commitment at the framework boundary.
 
 ### 2. Ontological Extravagance (Non-Decisive)
 
 MWI posits that every quantum event—trillions per second throughout the universe—branches reality into multiple copies, each a complete universe. The branch count grows exponentially, bounded only by the universe's history.
-
-The result is continuous ontological explosion: each photon absorbed by each atom in each star creates new branches, and the total already exceeds any number we can meaningfully write.
 
 MWI defenders argue this is *simpler* because it has fewer laws—just the Schrödinger equation. But the [Occam's Razor Has Limits](/tenets/#occams-limits) tenet reminds us that simplicity is unreliable when knowledge is incomplete. That discipline binds the Map too: extravagance is a registered cost of MWI rather than a refutation of it.
 
@@ -103,13 +101,13 @@ MWI defenders argue this is *simpler* because it has fewer laws—just the Schr�
 
 Quantum mechanics predicts that outcomes occur with specific probabilities given by the Born rule. On MWI, all outcomes occur. This generates two distinct challenges (Wallace 2003): the **incoherence problem**—whether probability is even meaningful when nothing fails to happen—and the **quantitative problem**—why probabilities should follow the Born rule rather than simple branch-counting, which generically contradicts it (Graham 1973).
 
-Three strategies attempt to recover probability: decision-theoretic derivations (Deutsch-Wallace), self-locating uncertainty (Sebens-Carroll), and [environment-assisted invariance](/concepts/envariance/) (Zurek). None has succeeded without contested assumptions. Decision-theoretic axioms are contested as encoding optional metaphysical attitudes rather than requirements of rationality (Kent 2010), and even granting the axioms, the derivation tells agents how to bet without explaining why laboratory records show Born-rule frequencies (Albert 2010). Self-locating uncertainty struggles because the uncertainty is either spurious or wrongly placed (Lewis 2007). Critics charge that envariance derivations assume the state-probability connection they claim to establish.
+Three strategies attempt to recover probability: decision-theoretic derivations (Deutsch-Wallace), self-locating uncertainty (Sebens-Carroll), and [environment-assisted invariance](/concepts/envariance/) (Zurek). None has succeeded without contested assumptions. Decision-theoretic axioms are contested as encoding optional metaphysical attitudes rather than requirements of rationality (Kent 2010), and even granting the axioms, the derivation tells agents how to bet without explaining why laboratory records show Born-rule frequencies (Albert 2010). Lewis (2007) argues that self-locating uncertainty is either spurious or wrongly placed, a charge caring-measure replies sidestep. Critics charge that envariance derivations assume the state-probability connection they claim to establish.
 
 A deeper structural problem cuts across all three strategies: well-defined branches require [decoherence](/concepts/decoherence/), but decoherence is described using the Born-rule norm, so the branch structure presupposes the probability rule it claims to ground (Baker 2007, Price 2010). Zhang (2026) identifies a unifying bottleneck: all five leading derivation strategies depend irreducibly on the assumption that probabilities of orthogonal outcomes are additive—itself a probabilistic postulate, making every derivation covertly circular. This problem has persisted from Everett's original 1957 thesis through Short's 2023 contribution to *Quantum*—nearly seven decades without resolution.
 
 Pointed at the first person, this same measure problem produces the [quantum-suicide survival argument](/topics/quantum-immortality-and-the-quantum-suicide-survival-argument/): without a compulsory measure-weighted decision theory, MWI cannot rule out an observer's expectation of surviving any lethal quantum experiment indefinitely—a reductio almost everyone, its own architects included, treats as exposing a defect in naive branch self-location rather than a genuine prediction.
 
-MWI bears this burden more acutely than collapse interpretations: collapse theories can honestly postulate the Born rule as a fundamental law, while MWI must derive it. Whether that derivation can succeed remains contested rather than closed—Wallace, Saunders, Sebens, and Carroll regard the decision-theoretic and self-locating programmes as live, and the Map's position is not that MWI *cannot* recover the Born rule but that the recoveries it has produced depend on identity and probability principles the Map rejects (branching indifference, and the cross-branch personal-identity relation examined above). The [broader pattern of Born rule derivation failures](/topics/born-rule-and-the-consciousness-interface/) and the [interpretation-invariance analysis](/topics/born-rule-and-the-consciousness-interface/) across every major framework suggest the rule may encode something about the consciousness-physics interface that no interpretation extracts from physics alone. See [probability-problem-in-many-worlds](/topics/probability-problem-in-many-worlds/) for the full case against all three recovery strategies, including a concise catalogue of the four distinct probability objections and which of them land in-framework versus marking the framework boundary.
+MWI bears this burden more acutely than collapse interpretations: collapse theories can honestly postulate the Born rule as a fundamental law, while MWI must derive it. Whether that derivation can succeed remains contested rather than closed—Wallace, Saunders, Sebens, and Carroll regard the decision-theoretic and self-locating programmes as live, and the Map's position is not that MWI *cannot* recover the Born rule but that the recoveries it has produced depend on principles the Map rejects (branching indifference, and the premise examined above that care for every successor exhausts what is at stake). The [broader pattern of Born rule derivation failures](/topics/born-rule-and-the-consciousness-interface/) and the [interpretation-invariance analysis](/topics/born-rule-and-the-consciousness-interface/) across every major framework suggest the rule may encode something about the consciousness-physics interface that no interpretation extracts from physics alone. See [probability-problem-in-many-worlds](/topics/probability-problem-in-many-worlds/) for the full case against all three recovery strategies, including a concise catalogue of the four distinct probability objections and which of them land in-framework versus marking the framework boundary.
 
 ### 4. The Preferred Basis Problem
 
@@ -227,6 +225,7 @@ Alternative interpretations—particularly [time-symmetric](/concepts/collapse-a
 1. Deutsch, D. (1999). Quantum Theory of Probability and Decisions. *Proceedings of the Royal Society*.
 1. Wallace, D. (2003). Everettian rationality. *Studies in History and Philosophy of Modern Physics*, 34, 415-439.
 1. Wallace, D. (2012). *The Emergent Multiverse*. Oxford University Press.
+1. Wallace, D. (2010). How to prove the Born rule. In Saunders et al. (eds.), *Many Worlds?*, 227-263. arXiv:0906.2718.
 1. Carroll, S. (2019). *Something Deeply Hidden*. Dutton.
 1. Kent, A. (2010). One world versus many: the inadequacy of Everettian accounts of evolution, probability, and scientific confirmation. In Saunders et al., *Many Worlds?*
 1. Albert, D. (2010). Probability in the Everett picture. In Saunders et al. (eds.), *Many Worlds? Everett, Quantum Theory, and Reality*, Oxford University Press.

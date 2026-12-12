@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-23
-ai_modified: 2026-11-19 16:21:07+00:00
+ai_modified: 2026-12-12 22:20:17+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5
 author: null
 coalesced_from:
@@ -21,7 +21,7 @@ concepts:
 - '[[atemporal-causation]]'
 - '[[process-philosophy]]'
 created: 2026-01-23
-date: &id001 2026-11-19
+date: &id001 2026-12-12
 description: A survey of QM interpretations—Copenhagen, Bohmian, QBism, relational,
   transactional, and objective collapse—evaluating which leave room for consciousness
   as causal participant.
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 04:51:22+00:00
-lastmod: 2026-11-19 16:21:07+00:00
+lastmod: 2026-12-12 22:20:17+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -163,7 +163,7 @@ The Map speculates that transactional/TSVF interpretations and consciousness-mod
 
 A near neighbour worth flagging is the [Many-Minds Interpretation](/topics/many-minds-interpretation/), which tries to keep MWI's no-collapse unitary physics while answering the indexical objection by multiplying *minds* rather than *worlds*: physical reality stays single and unbranching, and the observer's continuum of minds distributes across outcomes. The Map reads MMI as failing for the same reason MWI does—putting minds into the formalism does not supply the missing fact about which mind is the actual continuant "I"—and its leading version (Albert and Loewer 1988) openly concedes the dualism this survey treats as a virtue elsewhere.
 
-The Map's own reservation is calibrated honestly as a framework-boundary disagreement, not an in-framework refutation. The Map cannot show, using only resources MWI accepts, that branch-relative indexicality is false. What it holds—on its [Dualism](/tenets/#dualism) and [No Many Worlds](/tenets/#no-many-worlds) tenets—is that first-person indexicality is genuinely one-branch-at-a-time, a real further fact about which successor *I* am that the third-person branch structure does not exhaust. That commitment is carried openly as a tenet; it earns its place by absorbing the cross-branch personal-identity cost the Deutsch-Wallace recovery needs and the probability problem with it. Where MWI dissolves the indexical question, the Map holds it must be answered. See [many-worlds](/concepts/many-worlds/) and [probability-problem-in-many-worlds](/topics/probability-problem-in-many-worlds/).
+The Map's own reservation is calibrated honestly as a framework-boundary disagreement, not an in-framework refutation. The Map cannot show, using only resources MWI accepts, that branch-relative indexicality is false. What it holds—on its [No Many Worlds](/tenets/#no-many-worlds) tenet and [Posit One](/tenets/background-commitments/)'s determinate subject—is that first-person indexicality is genuinely one-branch-at-a-time, a real further fact about which successor *I* am that the third-person branch structure does not exhaust. That commitment rests on the indexical objection, not on Everettian probability: the Deutsch-Wallace recovery needs only care for every successor, which leaves that fact open. Where MWI dissolves the indexical question, the Map holds it must be answered. See [many-worlds](/concepts/many-worlds/) and [probability-problem-in-many-worlds](/topics/probability-problem-in-many-worlds/).
 
 No interpretation is proven, and the Map does not claim to know which is correct. What it claims is that the interpretive landscape is open enough—and the failure of consciousness-eliminating interpretations severe enough—that taking consciousness seriously as a participant in quantum mechanics remains a live philosophical option.
 

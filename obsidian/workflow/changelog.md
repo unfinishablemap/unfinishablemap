@@ -1,9 +1,93 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T21:45:11+00:00
+ai_modified: 2026-12-12T22:20:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-12 22:21 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/many-worlds]] (primary); secondary [[concepts/diverging-worlds-everettianism]] (L56, L74), [[topics/probability-problem-in-many-worlds]] (L124), [[topics/qm-interpretations-beyond-many-worlds]] (L162)
+- **Task**: P2 (upgraded from P3 on 12-12) "`concepts/many-worlds` L73–82: does the Deutsch-Wallace derivation *require* cross-branch identity?", with the addenda from optimistic-2026-12-08 Priority 3, tenet-check-2026-12-08 W1, tenet-check-2026-12-11 Note 15, and outer-review-2026-12-12 (Claude Fable 5.2) T-7/C9. Review file: [[reviews/deep-review-2026-11-26-tenet-generated-voids]]. The lead is answered by [[research/everettian-wrong-place-bridge-2026-12-08]]: the claim overstated. The derivation needs the pre-branching agent to care for every successor, not identity. Wallace grounds that care in continuity relations and Greaves in Parfit's view of what matters, and Tappenden detaches the argument "from strictly personal interests" (note L188: "The Map therefore cannot claim the bridge requires identity"). The four files no longer say that the Born-rule recovery needs cross-branch identity. Each now places the Map's objection at the further-fact "I" (`tenets.md` L121, Posit One; P-I5): caring for every successor settles how to bet but not which successor I become. Tenet 4 now rests on the indexical objection, not on Everettian probability, which matches the 12-11 sweep's wording.
+- **Original score**: n/a (`scripts/curate.py` absent)
+- **Word counts** (analyze_length; gate `>=`):
+  - many-worlds: 3,499 → 3,482 (−17; concepts hard 3,500).
+  - diverging-worlds-everettianism: 2,053 → 2,060 (+7).
+  - probability-problem-in-many-worlds: 3,981 → 3,979 (−2; topics hard 4,000). This leaves 20 words of headroom, so the Lewis-misreport P3's +17 still lands under the gate at 3,996.
+  - qm-interpretations-beyond-many-worlds: 4,540 → 4,540 (0; over hard, held under the human length decision, did not grow).
+- **Changes, `concepts/many-worlds`** (each OLD had `str.count` == 1; each NEW == 1 after):
+  - L3 description: "branch-local indexicality can't supply the cross-branch identity its Born-rule recoveries need, which assume principles the Map rejects, and consciousness stays unexplained." → "caring for every successor settles how to bet but not which successor I become. Born-rule recoveries stay contested; consciousness stays unexplained."
+  - L45: "The rejection is not merely aesthetic but principled: MWI raises unanswerable questions about identity, dissolves the meaning of probability, and fails to explain why consciousness exists at all." → "The rejection is principled: MWI leaves the indexical question open, rests on contested probability recoveries, and gives consciousness no role in the physics." (the optimistic review's NEW, verbatim)
+  - L65: "On MWI, there's no fact…" → "Before branching, there's no fact…" (the review's NEW)
+  - L73: "This reply is what licenses the Deutsch-Wallace…" → "This reply complements the Deutsch-Wallace…". Wallace (2010) sets the uncertainty question aside ("I shall address neither question here"), so "licenses" overstated.
+  - L73, last sentence: "The decision-theoretic apparatus *requires* a personal-identity-across-branches relation strong enough that the agent can rationally bet…" → "The apparatus requires that the pre-branching agent treat every successor's interests as her own, which Wallace (2010) grounds in the "causal, structural, dynamical relations" between a future self and the agent's past self, not in a further fact of identity."
+  - L75: "Indexicality-under-MWI is not equivalent to indexicality-under-No-Many-Worlds, because MWI's indexicality must do double duty:" → "The first person enters MWI in two roles, which rest on different relations:"
+  - L78: "as cross-branch personal-identity. … This is what the Deutsch-Wallace derivation requires to recover the Born rule." → "as a successor relation. … This is what the Deutsch-Wallace derivation needs."
+  - L80: "These two readings are in tension. … MWI's Born-rule recovery thus depends on a personal-identity claim … that the indexical reply itself cannot supply…" → "On MWI's own terms the two roles do not conflict. … the derivation needs no such perspective. Its successor-relation claim … is met by continuity without any cross-branch identity."
+  - L82 (the original task work):
+    - Removed: "This is a stronger commitment than MWI can absorb without giving up the decision-theoretic apparatus…" and the quoted "MWI cannot simultaneously accommodate … the cross-branch personal-identity relation its Born-rule derivation requires."
+    - The paragraph now opens: "The Map's objection lies with the subject. If which successor I become is a real further fact, as the Map holds of the determinate subject of [[tenets/background-commitments|Posit One]], then caring for every successor settles how to bet but not what I will undergo. The Everettian answers that nothing is left over, so the disagreement sits at the framework boundary rather than inside MWI."
+    - The felt-singularity sentence is kept, re-graded from "evidence for" to "evidence consistent with".
+    - It now closes: "Tenet 4 rests on this indexical objection, not on Everettian probability."
+  - L88, Canonical Statement (the original task work): "This commits the Map to reading the cross-branch personal-identity relation that the Deutsch-Wallace decision-theoretic derivation requires … as unavailable, since *de se* indexicality cannot do the double duty … and the Map's stronger claim earns its tenet status by absorbing the decision-theoretic cost MWI cannot." → "…and which successor *I* become is a real further fact. That reading rests on the Map's indexical objection, not on Everettian probability: the decision-theoretic Born-rule recovery (Deutsch 1999; Wallace 2003, 2012) needs only a successor relation, which continuity supplies, so it neither secures nor excludes that further fact. … and the Map carries its stronger claim as a commitment at the framework boundary."
+  - L94 deleted: "The result is continuous ontological explosion: each photon … meaningfully write." (−29). It was a parsimony flourish, and Tenet 5 binds parsimony on either side.
+  - L102 (research-note Side Finding 2, written for this task): "Self-locating uncertainty struggles because the uncertainty is either spurious or wrongly placed (Lewis 2007)." → "Lewis (2007) argues that self-locating uncertainty is either spurious or wrongly placed, a charge caring-measure replies sidestep."
+  - L108: "depend on identity and probability principles the Map rejects (branching indifference, and the cross-branch personal-identity relation examined above)" → "depend on principles the Map rejects (branching indifference, and the premise examined above that care for every successor exhausts what is at stake)"
+  - References: added "Wallace, D. (2010). How to prove the Born rule. In Saunders et al. (eds.), *Many Worlds?*, 227-263. arXiv:0906.2718."
+  - No inbound page quotes or depends on the hub's double-duty argument. Every other "double duty" hit in the corpus uses the phrase in an unrelated sense.
+- **Changes, secondary files:**
+  - `diverging-worlds-everettianism` L56: "**The double-duty tension.** … holds that branch-relative indexicality must be local within each branch, while decision-theoretic Born-rule derivations need a unified cross-branch relation from the pre-branching agent to all of her successors. … so the unified cross-branch perspective is not needed. The tension largely loses its target." → "**The successor-care objection.** … grants that decision-theoretic Born-rule derivations need only a successor relation, not cross-branch identity, and objects that caring for every successor settles how to bet but not which successor one becomes. … so the gap between how to bet and what she will undergo closes. The objection largely loses its target." The divergence point (counterparts, not successors) and the world-proportion sentence are kept.
+  - `diverging-worlds-everettianism` L74: "most of the double-duty tension" → "most of the successor-care objection". L74 pointed at the retired tension, so it had to follow. L54 was left alone; the P3 ~L9084 owns it.
+  - `probability-problem-in-many-worlds` L124, first change: "the Map's [[tenets#^dualism|Dualism]] and [[tenets#^no-many-worlds|No Many Worlds]] tenets read" → "…No Many Worlds]] tenet and [[tenets/background-commitments|Posit One]] read". This is the same Tenet 1 import the addendum names at QM L162, in the paragraph being rewritten; `tenets.md` L57/L121 assign the further fact to Posit One.
+  - `probability-problem-in-many-worlds` L124, second change: "it can show that the reply costs MWI a commitment—that *de se* indexicality must do double duty, … the same cross-branch personal-identity relation the Deutsch-Wallace derivation requires (see …). The Map declines that double duty…" → "…is false; nor does the Deutsch-Wallace derivation need cross-branch identity, only care for every successor (see [[concepts/many-worlds]]). The Map declines the premise that such care exhausts what is at stake, for the same … reason it declines branching indifference: it holds first-person existence to be a real further fact, which care for successors leaves open." The next sentence, "That declination", still resolves to "declines".
+  - `qm-interpretations-beyond-many-worlds` L162: "on its [[tenets#^dualism|Dualism]] and [[tenets#^no-many-worlds|No Many Worlds]] tenets" → "on its [[tenets#^no-many-worlds|No Many Worlds]] tenet and [[tenets/background-commitments|Posit One]]'s determinate subject". Also "That commitment is carried openly as a tenet; it earns its place by absorbing the cross-branch personal-identity cost the Deutsch-Wallace recovery needs and the probability problem with it." → "That commitment rests on the indexical objection, not on Everettian probability: the Deutsch-Wallace recovery needs only care for every successor, which leaves that fact open." The wording is compatible with the P2 one-world-wager L56 fix.
+- **Wallace verification**:
+  - arXiv:0906.2718v1 was fetched and converted with pdftotext.
+    - Its title is "A formal proof of the Born rule from decision-theoretic assumptions". The arXiv comment reads: "To appear (under the title "How to prove the Born rule") in Saunders, Barrett, Kent and Wallace, "Many Worlds? …" (Oxford University Press)".
+    - "causal, structural, dynamical relations" appears exactly once: "And an agent's future self is his future self just by virtue of the causal, structural, dynamical relations between it and the agent's past self. There is (I assume!) no indivisible, immaterial soul…"
+  - Crossref, DOI 10.1093/acprof:oso/9780199560561.003.0010:
+    - title "How to Prove the Born Rule";
+    - author field `[{"given": "David", "family": "Wallace", "sequence": "first"}]`;
+    - container *Many Worlds?*; pp. 227-263; published 2010-06-24.
+  - The published chapter text could not be compared: OUP returned a 403 bot challenge. The quotation is therefore preprint-verified only, as research-note Writer Guard 4 already records. The "no immaterial soul" assumption is not quoted on the page.
+- **Reasoning mode** (editor-internal): engagement with Wallace, Greaves and the Everettian decision theorists is Mode Three. The page now concedes in-framework that the derivation works on a continuity-based successor relation and marks the Map's disagreement (the further-fact "I") at the framework boundary. The old text was boundary-substitution: it presented tenet-driven identity demands as an in-framework requirement of the derivation.
+- **tenet-check-2026-09-28 No Many Worlds items** (Family I, review L158–L171). None of the 13 sits on these four files, so none was fixed here. Each was probed on 12-12, by the quoted string and then by shorter keys to avoid false zeros.
+  - Already repaired (old string count 0, change found with `git log -S`):
+    - (1) apex/attention-as-causal-bridge L186 "has no causal explanation if all options are equally actualised", fixed in d30cc15fef (10-09).
+    - (2) apex/phenomenology-mechanism-bridge L174 "fits singular actualisation more naturally than branching", fixed in 31254c3266 (11-13).
+    - (3) concepts/self-and-self-consciousness L192 "proliferation of subjects undermines…", fixed in bb10bcc4fd (10-02).
+    - (4) concepts/stapp-quantum-mind L164 "This phenomenology creates tension with MWI, supporting collapse interpretations", fixed in 22540f7208 (10-03).
+    - (5) concepts/witness-consciousness L158 and L188, fixed in 525fa5cc65 (12-05). L158 now reads "without counting against branching", and L188 reads "the phenomenology cannot tell one world from many".
+    - (6) concepts/quantum-consciousness L60 "The core objection: MWI makes consciousness epiphenomenal", fixed in 48415e195c (10-07).
+    - (12) topics/temporal-consciousness-structure-and-agency L212 now adds "as does every physical account, so the point concerns the hard problem, not the choice between one world and many". L255 rests on "the [[many-worlds-argument|indexical objection]] … not on temporal phenomenology".
+  - FOLLOW-UPS, still live (exact current strings):
+    - (7) `topics/authentic-vs-inauthentic-choice` L200: "Many-worlds would make every alternative equally real, dissolving the weight that authentic choice carries."
+    - (8) `topics/many-minds-interpretation` L88: "The Map reads the felt singularity of being *this* observer anticipating *one* outcome as evidence for a [[haecceity|haecceitistic]] fact about which experiencer is yours". The review's quotation drops the wikilink, so a grep on the literal quote false-zeros. QI L78 has the calibrated form, "evidence consistent with".
+    - (9) `topics/phenomenology-of-returning-attention` L148 was softened by 3a829b3427 (11-28), but this remains: "coheres better, on the Map's reading, with a framework where selection is ontologically singular".
+    - (10) `topics/quantum-measurement-and-consciousness` L128: "the phenomenology of experiencing a single outcome is not credence but actualisation" and "[[mental-causation-and-downward-causation|mental causation]] is eliminated independently of whether probability is rescued".
+    - (11) `topics/quantum-neural-timing-constraints` L175 (was L174): "\"Selection\" becomes meaningless—every possibility is actual somewhere."
+    - (13) Quick "nothing to select" sub-class, current strings:
+      - `concepts/brain-interface-boundary` L170 "If all quantum outcomes occur (MWI), there's nothing to select."
+      - `concepts/neuroplasticity` L152 "all outcomes occur in parallel branches and there is nothing for consciousness to select."
+      - `concepts/consciousness-selecting-neural-patterns` L152 "If all outcomes occur (MWI), selection is illusory—consciousness merely finds itself in one branch"
+      - `concepts/motor-selection` L210 "If all branches actualize (many-worlds interpretation), there's nothing for consciousness to select"
+      - `concepts/attentional-economics` L196 "If all patterns actualised in parallel branches, there would be nothing for attention to allocate"
+      - `topics/the-interface-problem` L161 "under MWI all outcomes occur and there is nothing to specify."
+      - `topics/empirical-evidence-for-consciousness-selecting` L169 "if all outcomes occur, there is nothing to select, and the hypothesis has no content left to defend" (borderline: this is the narrow, mechanism-scoped form)
+      - `topics/quantum-measurement-and-consciousness` L178 "Many-Worlds eliminates collapse, and with it consciousness's selective role." (borderline, narrow form)
+      - Repaired or scoped: `topics/dopamine-and-the-unified-interface` L209 now reads "the Map's outcome-selection mechanism has nothing to select" (the narrow form), and `concepts/attention-as-interface` L234 now carries "a tenet commitment honestly noted, not a victory over MWI on its own terms".
+    - (14, discharged 11-26) `voids/tenet-generated-voids` L147.
+  - Out of the 13 but on the hub, not reached: 09-28 Notes flag `concepts/many-worlds` L57 "Before measurement, there is one you" (false on divergence; the piped link to diverging-worlds already hedges it) and L63 (felt definiteness in the body).
+  - Other report-only items: MW L92 "The branch count grows exponentially" (optimistic CC4; Wallace 2012 branch count not checked), MW L138/L140 Whitehead used as a constraint (CC6) and MW L190 "ontological simplicity (one world)" (CC4).
+- **Checks**:
+  - Pronouns: "Its successor-relation claim" refers to "the derivation". "That reading" in the Canonical Statement refers to the Map's stronger reading. PP's "That declination" refers to "declines". QM's "That commitment" refers to the one-branch commitment.
+  - No "This is not X. It is Y.", no "load-bearing", no epiphenomenalist concession, no parsimony appeal.
+  - `ai_system` gained `claude-opus-5-5` on probability-problem only; the other three already list it.
+  - Sync run. The hugo copies of all four show the old strings at count 0 and the new strings at count 1, with ai_modified 2026-12-12T22:20:17Z.
+- **Coordination**:
+  - The Lewis-misreport P3 (~L9048) still owns PP L114/L116/L122 and QM L158. QM L158's "Lewis 2007 that the post-branching ignorance is spurious" is untouched.
+  - The eight voids/concepts boilerplate sites stay with their own P2.
+- **Published**: yes
 
 ## 2026-12-12 21:45 UTC - refine-draft
 - **Status**: Success
