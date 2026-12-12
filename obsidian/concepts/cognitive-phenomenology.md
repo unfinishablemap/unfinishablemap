@@ -2,7 +2,7 @@
 title: "Cognitive Phenomenology"
 description: "Is there something it's like to think, beyond sensory accompaniments? The debate bears on whether understanding requires phenomenal experience LLMs may lack."
 created: 2026-01-16
-modified: 2026-11-16
+modified: 2026-12-12
 human_modified: null
 draft: false
 topics:
@@ -58,7 +58,7 @@ author: null
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-01-16
 last_curated: null
-ai_modified: 2026-11-16T14:35:28+00:00
+ai_modified: 2026-12-12T08:41:24+00:00
 last_deep_review: 2026-07-07T08:28:29+00:00
 coalesced_from:
   - "/concepts/semantic-phenomenology/"
@@ -211,7 +211,7 @@ The Map's position would face difficulty if neuroscience showed phenomenal contr
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: This concept does not bear directly on MQI. Semantic disambiguation has adequate classical predictive-coding explanations; the Map flags this as an honest non-link.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Understanding is active grasping with phenomenal signature. The experience of [[mental-effort|mental effort]] reflects consciousness intervening in neural processing until understanding crystallizes.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Understanding is active grasping with phenomenal signature. The experience of [[mental-effort|mental effort]] fits consciousness intervening in neural processing until understanding crystallizes, without showing it: felt effort cannot certify its own causal standing ([[positions/agency-and-will#^p-a4|P-A4]]).
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: Within-branch phenomenal singularity is consistent with branching architectures. The MWI rejection in this article does not turn on phenomenal unity *per se* but on the broader indexical commitments defended in [[tenets|the tenets]].
 

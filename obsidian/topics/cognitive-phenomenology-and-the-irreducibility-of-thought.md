@@ -2,9 +2,9 @@
 title: "Cognitive Phenomenology and the Irreducibility of Thought"
 description: "If thinking itself has phenomenal character beyond sensory accompaniments, materialism must explain not just the redness of red but the very experience of understanding — a challenge it cannot meet."
 created: 2026-03-25
-modified: 2026-03-25
+modified: 2026-12-12
 human_modified:
-ai_modified: 2026-07-06T17:08:27+00:00
+ai_modified: 2026-12-12T08:41:24+00:00
 last_deep_review: 2026-07-06T17:08:27+00:00
 draft: false
 topics:
@@ -42,7 +42,7 @@ related_articles:
   - "[[phenomenal-variation-within-a-species]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-opus-5-5
 ai_generated_date: 2026-03-25
 last_curated:
 embedded_videos:
@@ -104,9 +104,9 @@ The [[symbol-grounding-problem|symbol grounding problem]] illustrates this from 
 
 Research on the [[consciousness-as-amplifier|amplification thesis]] provides empirical support for the scope of cognitive phenomenology. Evidence from cognitive science suggests that rule-based logical reasoning depends specifically on conscious processing. Maintaining information in [[working-memory|working memory]] can proceed unconsciously, but manipulating it — comparing, combining, restructuring — appears to require conscious access. If this is correct, the active work of thinking is phenomenally conscious.
 
-This aligns with the [[phenomenology-of-intellectual-life|phenomenology of intellectual effort]]: the strain of holding premises together, the effort of tracing implications, the resistance when an argument does not work. These are not sensory experiences. They are the felt texture of cognition itself — and they are irreducibly phenomenal.
+This aligns with the [[phenomenology-of-intellectual-life|phenomenology of intellectual effort]]: the strain of holding premises together, the effort of tracing implications, the resistance when an argument does not work. These belong to the felt texture of cognition itself rather than to sensation. That the texture is irreducible is what the Mary variant above argues; the texture does not show it on its face ([[positions/thought-and-understanding#^p-tu1|P-TU1]]).
 
-If consciousness pervades cognition in this way, then the materialist cannot treat consciousness as an optional extra — an experiential gloss on processing that could in principle proceed without it. The processing *requires* it. [[philosophical-zombies|Philosophical zombies]] — beings physically identical to us but lacking experience — could not reason, because reasoning requires the phenomenal character of cognitive engagement. This transforms the zombie argument from a thought experiment about the logical possibility of unconscious physical duplicates into an argument that such duplicates could not match our cognitive capacities.
+If consciousness pervades cognition in this way, then the materialist cannot treat consciousness as an optional extra — an experiential gloss on processing that could in principle proceed without it. The evidence concerns conscious *access*, though: the load paradigms behind the amplification thesis separate executive capacity from unconscious pattern-completion without separating phenomenal consciousness from executive capacity, so the step to phenomenal character is the Map's reading, not the data's. On PCT, which the Map adopts abductively, a zombie — a physical duplicate lacking experience — would not instantiate reasoning in the same full sense. Saying such a duplicate could not match our cognitive capacities goes further: that is the interactionist's rejection of the zombie stipulation, which the [[philosophical-zombies#The Interactionist Escape|zombie article]] books as a cost to the argument rather than a gain.
 
 ## A Different Materialist Move
 
@@ -128,11 +128,11 @@ The phenomenal contrast in understanding — hearing French when you understand 
 
 **[[tenets#^dualism|Dualism]]**: Cognitive phenomenology extends the case for irreducibility beyond sensation. If thought itself has phenomenal character, materialism must account for consciousness throughout cognition — not just at the sensory periphery. The scope of what resists reduction expands from qualia to the full range of cognitive life: understanding, reasoning, insight, meaning.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: The phenomenology of intellectual effort — straining to follow an argument, concentrating to hold a complex idea together — suggests consciousness actively participates in cognition, not merely observing it. The felt difference between active reasoning and passive association reflects consciousness doing work in the cognitive domain.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: The phenomenology of intellectual effort — straining to follow an argument, concentrating to hold a complex idea together — presents consciousness as participating in cognition rather than observing it. The felt difference between active reasoning and passive association is a datum this tenet must accommodate rather than evidence for it: introspection cannot certify that consciousness does the work, any more than that it idles, since every such check is run by the faculty whose causal standing is in question ([[positions/agency-and-will#^p-a4|P-A4]]). The Map's case against epiphenomenalism rests chiefly on [[self-stultification-as-master-argument|self-stultification]], which does not depend on how reasoning feels.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: This article does not bear directly on MQI. Cognitive phenomenology arguments — phenomenal contrast, dissociation evidence, the Mary's-Room generalisation, PCT's content-determinacy claims — go through independently of any specific quantum hypothesis, and ambiguity resolution has adequate classical predictive-coding explanations. The Map flags this as an honest non-link rather than smuggling in a structural-metaphor bridge ("choosing among neural possibilities mirrors selection") that would only repeat in cognitive vocabulary the same speculative move the [[neural-implementation-specifics]] article handles directly.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The conservative position appears simpler — no need for a new category of phenomenal experience. But simplicity has led materialism astray before. The persistent failure to reduce cognitive phenomenology to sensory states suggests the "simpler" account is incomplete rather than correct.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The conservative position appears simpler — no need for a new category of phenomenal experience. But simplicity has led materialism astray before. The persistent failure to reduce cognitive phenomenology to sensory states suggests the "simpler" account is incomplete rather than correct. The tenet binds the Map too: the liberal picture earns nothing for being richer, only for the contrast and dissociation cases it explains.
 
 ## Further Reading
 

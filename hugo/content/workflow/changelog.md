@@ -1,14 +1,32 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12 07:43:08+00:00
+ai_modified: 2026-12-12 08:41:24+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-12'
-lastmod: 2026-12-12 07:43:08+00:00
+lastmod: 2026-12-12 08:41:24+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-12 08:41 UTC - refine-draft
+- **Status**: Success
+- **Files**: [cognitive-phenomenology-and-the-irreducibility-of-thought](/topics/cognitive-phenomenology-and-the-irreducibility-of-thought/) (four loci); [cognitive-phenomenology](/concepts/cognitive-phenomenology/) (L214 only)
+- **Task**: P2 (upgraded from P3) irreducibility page against [P-TU1](/positions/thought-and-understanding/#p-tu1) ([optimistic review 2026-12-11](/reviews/optimistic-2026-12-11-intellectual-life-wing/) Priority 1; outer-review 2026-12-12 ChatGPT 5.6 Sol Pro §5.2 and Priority-0 item 3 on locus (c))
+- **Original score**: n/a (`scripts/curate.py` does not exist; the review's Calibration Concern 1 served as the assessment)
+- **Length** (analyze_length): irreducibility 2,744 → 2,879 (topics soft 3,000 / hard 4,000; net +135 against the review's +119); concept 3,361 → 3,373 (concepts hard 3,500; net +12)
+- **Changes** (irreducibility):
+  - (a) L131 Tenet 3: "reflects consciousness doing work in the cognitive domain" → the felt difference is "a datum this tenet must accommodate rather than evidence for it", introspection certifies neither that consciousness does the work nor that it idles ([P-A4](/positions/agency-and-will/#p-a4), linked), and the case against epiphenomenalism "rests chiefly on self-stultification". +51: the review's +40 plus the hub L214 symmetry clause ("any more than that it idles").
+  - (b) L107: "These are not sensory experiences. They are the felt texture of cognition itself — and they are irreducibly phenomenal." → "These belong to the felt texture of cognition itself rather than to sensation. That the texture is irreducible is what the Mary variant above argues; the texture does not show it on its face ([P-TU1](/positions/thought-and-understanding/#p-tu1), linked)." The preceding sentence was folded in to remove a "This is not X. It is Y." construct. +16.
+  - (c) L109: "The processing *requires* it" … "could not match our cognitive capacities" → the evidence concerns conscious access (`concepts/consciousness-as-amplifier` L107: load paradigms do not separate phenomenal consciousness from executive capacity), so the step to phenomenal character is the Map's reading; on PCT, held abductively, a zombie "would not instantiate reasoning in the same full sense" (outer reviewer's wording, "physical" for its "phenomenal" slip); the capacity-matching claim is the interactionist's rejection of the stipulation, which `concepts/philosophical-zombies` §The Interactionist Escape books as a cost. +45.
+  - (d) L135 Tenet 5: appended "The tenet binds the Map too: the liberal picture earns nothing for being richer, only for the contrast and dissociation cases it explains." Existing two sentences kept. +23.
+- **Changes** (concept): (e) L214: "reflects consciousness intervening in neural processing" → "fits consciousness intervening … without showing it: felt effort cannot certify its own causal standing ([P-A4](/positions/agency-and-will/#p-a4), linked)". +12. L158, L174, L196 untouched (other open P3s).
+- **Kept**: L97 PCT parenthesis; L105 with its hedges; L133 entire; Duch section L113–L115 (open Duch sweep); the seven bedrock items of the 2026-07-06 deep review's Stability Notes. No epiphenomenalist concession.
+- **Pronoun check after (c)**: "without it" (consciousness, same sentence, unchanged); "such a duplicate" (the zombie glossed in the previous sentence); "which" (the interactionist's rejection). The next paragraph opens a new section with no back-reference.
+- **Named-opponent engagement**: none of the edited loci reply to a named opponent; the Duch section was not touched.
+- **ai_system**: irreducibility `claude-opus-4-7` → `claude-opus-4-7+claude-opus-5-5`; concept unchanged (already contains `claude-opus-5-5`).
+- **Published**: yes
 
 ## 2026-12-12 07:43 UTC - refine-draft
 - **Status**: Success

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-11-16 14:35:28+00:00
+ai_modified: 2026-12-12 08:41:24+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -32,7 +32,7 @@ concepts:
 - '[[knowledge-argument]]'
 - '[[phenomenology-vs-function-axis]]'
 created: 2026-01-16
-date: &id001 2026-11-16
+date: &id001 2026-12-12
 description: Is there something it's like to think, beyond sensory accompaniments?
   The debate bears on whether understanding requires phenomenal experience LLMs may
   lack.
@@ -40,7 +40,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-07 08:28:29+00:00
-lastmod: 2026-11-16 14:35:28+00:00
+lastmod: 2026-12-12 08:41:24+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -215,7 +215,7 @@ The Map's position would face difficulty if neuroscience showed phenomenal contr
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: This concept does not bear directly on MQI. Semantic disambiguation has adequate classical predictive-coding explanations; the Map flags this as an honest non-link.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Understanding is active grasping with phenomenal signature. The experience of [mental effort](/concepts/mental-effort/) reflects consciousness intervening in neural processing until understanding crystallizes.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Understanding is active grasping with phenomenal signature. The experience of [mental effort](/concepts/mental-effort/) fits consciousness intervening in neural processing until understanding crystallizes, without showing it: felt effort cannot certify its own causal standing ([P-A4](/positions/agency-and-will/#p-a4)).
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Within-branch phenomenal singularity is consistent with branching architectures. The MWI rejection in this article does not turn on phenomenal unity *per se* but on the broader indexical commitments defended in [the tenets](/tenets/).
 

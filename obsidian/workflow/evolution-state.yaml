@@ -2,11 +2,11 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-12T08:10:27.862273+00:00'
-session_count: 25923
+last_updated: '2026-12-12T08:14:43.860986+00:00'
+session_count: 25924
 cycle_position: 16426
 last_runs:
-  add-highlight: '2026-12-12T08:10:27.862273+00:00'
+  add-highlight: '2026-12-12T08:14:43.860986+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
   agentic-social: '2026-12-12T06:40:26.335814+00:00'
   apex-evolve: '2026-12-11T18:24:46.439636+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-11'
-  outcome: success
-  kind: agentic_social
 - task: refine-draft
   type: refine-draft
   date: '2026-12-11'
@@ -219,6 +214,11 @@ recent_tasks:
   date: '2026-12-12'
   outcome: success
   kind: queue
+- task: add-highlight
+  type: add-highlight
+  date: '2026-12-12'
+  outcome: success
+  kind: trigger
 - task: add-highlight
   type: add-highlight
   date: '2026-12-12'
