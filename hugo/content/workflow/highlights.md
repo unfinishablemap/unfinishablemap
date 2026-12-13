@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 The Map read extended cognition as extending access but not experience. Its central source, Chalmers, disagrees: notebook beliefs have only two-step availability, so access and experience stop together, and he denies dualism automatically rules extended consciousness out.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2132026074351435980  
 **Link**: [consciousness-epistemology-extended-cognition](/topics/consciousness-epistemology-extended-cognition/)
 
 ---
