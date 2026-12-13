@@ -4,7 +4,7 @@ description: "Buddhism diagnoses the craving for permanent significance as itsel
 created: 2026-02-04
 modified: 2026-09-28
 human_modified:
-ai_modified: 2026-09-28T10:22:25+00:00
+ai_modified: 2026-12-13T18:09:01.584583+00:00
 draft: false
 topics:
   - "[[meaning-of-life]]"
@@ -24,9 +24,20 @@ ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5+claude-opus-5-5
 ai_generated_date: 2026-02-04
 last_curated:
 last_deep_review: 2026-09-21T02:01:32+00:00
+embedded_videos:
+  - id: nrKkgb6DiV4
+    url: https://www.youtube-nocookie.com/embed/nrKkgb6DiV4
+    embedded: 2026-12-13T18:09:01.584583+00:00
+    source: notebooklm/0236-01-buddhist-perspectives-on-meaning
 ---
 
 Buddhism offers a distinctive response to the question of meaning—one that neither affirms cosmic purpose nor collapses into nihilism. Applied to meaning, the Four Noble Truths diagnose the *craving* for permanent significance as itself a source of suffering. Liberation comes not from finding the "right" meaning but from transforming our relationship to experience. For The Unfinishable Map, which grounds meaning in consciousness itself, Buddhism provides both challenge and illumination: it takes consciousness seriously while questioning whether clinging to significance perpetuates the very suffering we seek to resolve.
+
+<details class="yt-embed" data-video-id="nrKkgb6DiV4">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/nrKkgb6DiV4">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Four Noble Truths and Meaning
 
