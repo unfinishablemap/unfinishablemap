@@ -1,9 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T01:10:11+00:00
+ai_modified: 2026-12-13T01:55:02+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 01:55 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/boundary-and-projection]]
+- **Word count**: 2,998 → 2,998 (0; analyze_length, voids hard 3,000, gate `>=`)
+- **Critical issues addressed**: 10
+  - The Nave/"Ataria" quotation was not in PMC8235013 and the Zahavi quotation was not in the 2008 preprint. Both were replaced with verbatim spans from the same papers.
+  - Pinto title: "split perception…" → "divided perception but undivided consciousness" ("found" → "proposed").
+  - Ref 8: Sperry 1984 *Neuropsychologia* → 1968 *Harvey Lectures* 62, 293–323, p. 318 (page image read; the 1984 UNCW scan is truncated and its visible text lacks the sentence). In-text: "Sperry (1968) inferred".
+  - First authors: Ataria → Nave, Tononi → Albantakis, Canzoneri → Serino (Crossref).
+  - Rosenberg 1998 title/venue: "…Phenomenal Individuals", TSC II.
+  - Serino 2015 result direction: "only during active manipulation" → extension "even without a tool".
+  - G-E&P mechanism: "phase transitions" → "topological segmentation … could, in principle".
+  - IIT stance: "without saying why they fall where they do" → "places the boundaries where irreducibility peaks but takes as given…".
+  - Calibration: "impossibility of counting" → "difficulty"; L88 "structurally excluded … not merely insufficient" deleted.
+- **Medium issues addressed**: 4. "Kant raised" → "A Kantian challenge" (SEP Dualism has 0 Kant hits); Mendelovici "the problem" → "combination problems", ref (2019) venue added; "self-other" → "self-world"; Metzinger issue (4).
+- **Owned P3 loci DONE**: L86 Pinto (todo ~L5691 and ~L8319), ref 8 Sperry (~L8319), L116 "understanding void" → "noetic-feelings void" (~L7745).
+- **Reasoning modes**: IIT, Mode Two (identity of the φ-peak with experience's edge is taken as given); Gómez-Emilsson & Percy, Mode Two; Kantian individuation, Mode Three.
+- **Enhancements made**: 2 (the replacement quotations; Serino now supports the thesis)
+- **Follow-ups**: 9 cross-file defect clusters listed in the review (research notes `voids-boundary-void-2026-03-29` and `voids-projection-void-2026-04-10`, `archive/voids/boundary-void`, `archive/voids/projection-void`, three further research notes and two archive topics with "Tononi, G. et al. (2023)"). Not edited.
+- **Output**: [[reviews/deep-review-2026-12-13-boundary-and-projection]]
 
 ## 2026-12-13 01:10 UTC - refine-draft
 - **Status**: Success

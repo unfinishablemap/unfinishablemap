@@ -2,9 +2,9 @@
 title: "The Boundary and Projection Void"
 description: "Consciousness has a perimeter it cannot locate and extends beyond itself in ways it cannot observe. Static edge and dynamic shift share a structural reason for opacity: functional transparency requires that the mechanism be invisible to the consciousness using it."
 created: 2026-03-29
-modified: 2026-04-27
+modified: 2026-12-13
 human_modified: null
-ai_modified: 2026-06-03T18:24:45+00:00
+ai_modified: 2026-12-13T01:52:40+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -36,10 +36,10 @@ related_articles:
   - "[[phenomenal-transparency-opacity-spectrum]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-opus-5-5
 ai_generated_date: 2026-04-17
 last_curated: null
-last_deep_review: 2026-07-07T08:10:02+00:00
+last_deep_review: 2026-12-13T01:52:40+00:00
 coalesced_from:
   - "/voids/boundary-void/"
   - "/voids/projection-void/"
@@ -51,13 +51,13 @@ This void differs from neighbouring ones. The [[binding-void]] concerns how cont
 
 ## The Edge You Cannot See
 
-Rosenberg (1998) framed the boundary as distinct from binding by asking how consciousness "can exist at the middle level of nature"—why not atomic, why not cosmic? Mendelovici sharpened the point: the problem afflicts physicalist, property-dualist, and panpsychist accounts alike. Any theory grounding consciousness in lower-level properties must explain why it has the boundaries it does. The universality suggests something deep about consciousness rather than a flaw in particular frameworks. Combination asks how micro-experiences compose; the boundary asks why the composition stops where it does.
+Rosenberg (1998; 2004) framed the boundary as distinct from binding by asking how consciousness "can exist at the middle level of nature"—why not atomic, why not cosmic? Mendelovici sharpened the point: combination problems afflict physicalist, property-dualist, and panpsychist accounts alike. Any theory grounding consciousness in lower-level properties must explain why it has the boundaries it does. The universality suggests something deep about consciousness rather than a flaw in particular frameworks. Combination asks how micro-experiences compose; the boundary asks why the composition stops where it does.
 
 The boundary has a phenomenology of absence: like trying to find the edges of your visual field. You cannot see those edges because they are where seeing stops. Similarly, no phenomenal quality corresponds to "the edge of my consciousness"—only the absence of experience beyond it.
 
 This creates a structural asymmetry. The [[binding-void]] hides by being too fundamental: unity is the condition for observation. The boundary hides differently—it is located precisely where observation ends. Every investigation of consciousness's boundaries occurs within those boundaries. If the boundaries expanded during investigation, you would simply have a larger consciousness investigating its new ones. If they contracted, the contracted consciousness would have no memory of the lost territory. Contents appear and disappear within experience; the boundary itself does neither. It is not a wall you approach but a horizon that recedes.
 
-The scholarly neglect is suggestive but ambiguous. A Scopus search in March 2023 found approximately five papers naming the boundary problem, compared to ninety-two on binding and forty-seven on combination (Gómez-Emilsson & Percy, 2023). Two readings fit this count equally well. On the first, the boundary problem requires standing at an edge you cannot locate, so it is hard even to pose, and the low attention tracks hidden depth. On the second, the boundary problem is comparatively *underspecified*—not yet a well-posed question with agreed criteria for an answer—and an ill-posed problem would attract few papers anyway. The count cannot decide between depth and underspecification. The Map reads it as depth, but that reading is a posited interpretation rather than something the count licenses; the count establishes only that the problem is comparatively neglected.
+The scholarly neglect is suggestive but ambiguous. A Scopus search in March 2023 found five papers naming the boundary problem, compared to ninety-two on binding and forty-seven on combination (Gómez-Emilsson & Percy, 2023). Two readings fit this count equally well. On the first, the boundary problem requires standing at an edge you cannot locate, so it is hard even to pose, and the low attention tracks hidden depth. On the second, the boundary problem is comparatively *underspecified*—not yet a well-posed question with agreed criteria for an answer—and an ill-posed problem would attract few papers anyway. The count cannot decide between depth and underspecification. The Map reads it as depth, but that reading is a posited interpretation rather than something the count licenses; the count establishes only that the problem is comparatively neglected.
 
 ## Three Forms of Projection
 
@@ -65,9 +65,9 @@ If consciousness's static perimeter cannot be located, its dynamic shifts cannot
 
 **Tool projection.** During skilled tool use, consciousness relocates to the tool's functional tip. Heidegger's *ready-to-hand* / *present-at-hand* distinction captures it: tools in use become phenomenologically transparent, withdrawing from awareness. The more skilled the use, the more complete the disappearance. A blind person's cane becomes a perceptual organ rather than an intermediary object—Merleau-Ponty's *incorporation*. The asymmetry is diagnostic: retraction can be partially observed (the hammer reappears when it breaks), but the establishment of transparency cannot be witnessed. This deep integration extends cognitive function rather than phenomenal experience (see [[consciousness-epistemology-extended-cognition]])—a genuine difference in level from the phenomenal cases below, but one that leaves the boundary-invisibility structure intact.
 
-**Spatial projection.** The brain maintains a multisensory representation of near-body space—peripersonal space—that dynamically extends during tool use, only at the tool's active tip and only during active manipulation. The rubber hand illusion shows the same plasticity more dramatically: synchronous visual-tactile stimulation causes ownership of an artificial hand. Knowing it is an illusion does not prevent the shift, confirming the mechanism operates below conscious control.
+**Spatial projection.** The brain maintains a multisensory representation of near-body space—peripersonal space—that extends during active tool use, and even without a tool when distant sounds coincide with touch. The rubber hand illusion shows the same plasticity more dramatically: synchronous visual-tactile stimulation causes ownership of an artificial hand. Knowing it is an illusion does not prevent the shift, confirming the mechanism operates below conscious control.
 
-**Interpersonal projection.** Empathy involves extension toward another consciousness. Whether understood as simulation or as Zahavi's direct phenomenological encounter, the projective mechanism is hidden. Even direct empathy meets an irreducible limit—the other appears "conscious like me but irreducibly different from me." Beyond the familiar other-minds problem, this void adds: we cannot observe the process by which partial access is achieved.
+**Interpersonal projection.** Empathy involves extension toward another consciousness. Whether understood as simulation or as Zahavi's direct phenomenological encounter, the projective mechanism is hidden. Even direct empathy meets an irreducible limit—expressions present "an experiential life that transcends the expression." Beyond the familiar other-minds problem, this void adds: we cannot observe the process by which partial access is achieved.
 
 ## Why Transparency Requires Invisibility
 
@@ -81,11 +81,11 @@ The same logic applies to the static boundary. If consciousness could survey its
 
 Independent lines of evidence confirm that the perimeter is actively maintained, and that its maintenance mechanism resists conscious inspection.
 
-**Meditation dissolution.** Meditators report dissolution of the self-other boundary. Ataria et al. (2021) documented changes in location, agency, first-person perspective, attention, body sensations, and affective valence during dissolution; at the extreme, "the boundary between self and world gradually dissolves, eventually leading to a complete disappearance." If the boundary can dissolve, it is something actively maintained—or maintained *for* consciousness.
+**Meditation dissolution.** Meditators report dissolution of the self-world boundary. Nave et al. (2021) documented changes in location, agency, first-person perspective, attention, body sensations, and affective valence during dissolution; at the extreme, some adepts reported "the intentional boundaries between perceiver and perceived" becoming indeterminate. If the boundary can dissolve, it is something actively maintained—or maintained *for* consciousness.
 
-**Split-brain ambiguity.** Sperry described "two separate spheres of conscious awareness" after corpus callosum severance, yet Pinto et al. (2017) found "split perception but undivided consciousness." Six decades on, neuroscience still cannot determine whether split-brain patients harbour one consciousness or two. The ambiguity reflects the impossibility of counting consciousnesses from outside—and the patient's inability to count from inside, since each perspective is enclosed within its own boundary.
+**Split-brain ambiguity.** Sperry (1968) inferred "two separate spheres of conscious awareness" after corpus callosum severance, yet Pinto et al. (2017) proposed "divided perception but undivided consciousness." Six decades on, neuroscience still cannot determine whether split-brain patients harbour one consciousness or two. The ambiguity reflects the difficulty of counting consciousnesses from outside—and the patient's inability to count from inside, since any perspective is enclosed within its own boundary.
 
-**Mastery and resistance to override.** The progression from novice to expert deepens projective transparency: the better the skill, the more complete the invisibility (see [[expertise-and-its-occlusion|the expertise void]]). Reciprocally, the rubber hand illusion persists despite full knowledge that it is an illusion; Tsakiris et al. (2011) found that weaker interoceptive awareness predicts greater susceptibility — placing this at the boundary's intersection with the [[interoceptive-void|interoceptive void]], where the body's partial opacity to itself determines how readily its perimeter can be reassigned. Conscious control is structurally excluded from the process, not merely insufficient for it.
+**Mastery and resistance to override.** The progression from novice to expert deepens projective transparency: the better the skill, the more complete the invisibility (see [[expertise-and-its-occlusion|the expertise void]]). Reciprocally, the rubber hand illusion persists despite full knowledge that it is an illusion; Tsakiris et al. (2011) found that weaker interoceptive awareness predicts greater susceptibility — placing this at the boundary's intersection with the [[interoceptive-void|interoceptive void]], where the body's partial opacity to itself tracks how readily its perimeter can be reassigned.
 
 ## Distinction from Adjacent Voids
 
@@ -97,13 +97,13 @@ Independent lines of evidence confirm that the perimeter is actively maintained,
 
 ## What Theories Describe but Cannot Explain
 
-IIT's exclusion postulate claims consciousness has definite borders: only the maximally irreducible substrate is conscious. This describes rather than explains—it specifies that consciousness must have definite boundaries without saying why they fall where they do, reformulating the problem in mathematical language without dissolving it.
+IIT's exclusion postulate claims consciousness has definite borders: only the maximally irreducible substrate is conscious. This describes rather than explains—it places the boundaries where irreducibility peaks but takes as given that this peak bounds experience, reformulating the problem in mathematical language without dissolving it.
 
-Gómez-Emilsson and Percy (2023) offer a mechanistic account: EM field topology creates hard boundaries through phase transitions between coherence and decoherence. Promising as a physical correlate, but inheriting the standard explanatory gap—even if EM topology correlates perfectly with consciousness boundaries, no physical story has yet shown why *this* topology produces *this* experiential perimeter, or why functional transparency should feel like anything from the inside.
+Gómez-Emilsson and Percy (2023) offer a mechanistic proposal: topological segmentation of EM fields could, in principle, create hard boundaries. Promising as a physical correlate, but inheriting the standard explanatory gap—even if EM topology correlates perfectly with consciousness boundaries, no physical story has yet shown why *this* topology produces *this* experiential perimeter, or why functional transparency should feel like anything from the inside.
 
 ## The Kantian Difficulty for Dualism
 
-Kant raised a challenge at the philosophical core of the void: two substances otherwise identical can only be differentiated by spatial location—but non-physical minds lack spatial location. If consciousness is non-physical, what gives it boundaries? What prevents two non-physical minds with identical histories from being, strictly speaking, the same mind? And how can a non-spatial entity extend into a tool or another person?
+A Kantian challenge sits at the philosophical core of the void: two substances otherwise identical can only be differentiated by spatial location—but non-physical minds lack spatial location. If consciousness is non-physical, what gives it boundaries? What prevents two non-physical minds with identical histories from being, strictly speaking, the same mind? And how can a non-spatial entity extend into a tool or another person?
 
 The Map's dualist commitments make this an honest difficulty. The boundary clearly correlates with physical structure—damage the brain and it changes; pick up a well-worn tool and it extends. The void for dualism is how a non-physical consciousness acquires the determinate, dynamically shifting limits that physical structure only correlates with.
 
@@ -113,7 +113,7 @@ The void is **mixed** in the [[three-kinds-of-void|voids taxonomy]]: primarily U
 
 **Unexplorable.** Consciousness cannot step outside itself to observe where it ends or how it extends. Functional extension requires phenomenal invisibility; observation collapses the extension being observed. Architectural, not contingent.
 
-**Unexplored.** The five-to-ninety-two paper ratio is consistent with a scholarly blind spot—on the Map's reading, an instance of the [[noetic-feelings-void|understanding void]], where self-evidence terminates inquiry before it begins. The ratio is equally consistent with the boundary problem being underspecified rather than overlooked, so the blind-spot reading is the Map's interpretation, not a conclusion the count forces. The projective side has received empirical attention (rubber hand, peripersonal space) but little philosophical synthesis.
+**Unexplored.** The five-to-ninety-two paper ratio is consistent with a scholarly blind spot—on the Map's reading, an instance of the [[noetic-feelings-void|noetic-feelings void]], where self-evidence terminates inquiry before it begins. The ratio is equally consistent with the boundary problem being underspecified rather than overlooked, so the blind-spot reading is the Map's interpretation, not a conclusion the count forces. The projective side has received empirical attention (rubber hand, peripersonal space) but little philosophical synthesis.
 
 **Possibly Occluded.** If dissolution requires "letting go" of agency, boundaries may be actively maintained by processes consciousness cannot observe—not merely structural but defended, in the territory of [[self-opacity]].
 
@@ -176,21 +176,21 @@ Current evidence favours structural opacity, though it remains evidence rather t
 
 ## References
 
-1. Rosenberg, G. (1998). "The Boundary Problem for Experiencing Subjects." Conference paper, Toward a Science of Consciousness III.
+1. Rosenberg, G. (1998). "The Boundary Problem for Phenomenal Individuals." In *Toward a Science of Consciousness II*. MIT Press.
 2. Rosenberg, G. (2004). *A Place for Consciousness: Probing the Deep Structure of the Natural World*. Oxford University Press.
 3. Chalmers, D. J. (2017). "The Combination Problem for Panpsychism." In *Panpsychism: Contemporary Perspectives*, ed. Brüntrup & Jaskolla. Oxford University Press.
-4. Mendelovici, A. "Panpsychism's Combination Problem is a Problem for Everyone." *PhilArchive*.
+4. Mendelovici, A. (2019). "Panpsychism's Combination Problem is a Problem for Everyone." In *The Routledge Handbook of Panpsychism*, ed. Seager. Routledge.
 5. Gómez-Emilsson, A. & Percy, C. (2023). "Don't forget the boundary problem! How EM field topology can address the overlooked cousin to the binding problem for consciousness." *Frontiers in Human Neuroscience*, 17, 1233119.
-6. Ataria, Y. et al. (2021). "Self-Boundary Dissolution in Meditation: A Phenomenological Investigation." *Brain Sciences*, 11(6), 819.
+6. Nave, O. et al. (2021). "Self-Boundary Dissolution in Meditation: A Phenomenological Investigation." *Brain Sciences*, 11(6), 819.
 7. Pinto, Y. et al. (2017). "Split brain: divided perception but undivided consciousness." *Brain*, 140(5), 1231-1237.
-8. Sperry, R. W. (1984). "Consciousness, personal identity and the divided brain." *Neuropsychologia*, 22(6), 661-673.
-9. Tononi, G. et al. (2023). "Integrated Information Theory (IIT) 4.0." *PLoS Computational Biology*.
+8. Sperry, R. W. (1968). "Mental Unity Following Surgical Disconnection of the Cerebral Hemispheres." *The Harvey Lectures*, 62, 293-323 (p. 318).
+9. Albantakis, L. et al. (2023). "Integrated Information Theory (IIT) 4.0." *PLoS Computational Biology*.
 10. Clark, A. & Chalmers, D. (1998). "The Extended Mind." *Analysis*, 58(1), 7-19.
 11. Heidegger, M. (1927). *Being and Time*. Trans. Macquarrie & Robinson.
 12. Merleau-Ponty, M. (1945). *Phenomenology of Perception*. Trans. Smith.
-13. Metzinger, T. (2003). "Phenomenal Transparency and Cognitive Self-Reference." *Phenomenology and the Cognitive Sciences*, 2, 353-393.
+13. Metzinger, T. (2003). "Phenomenal Transparency and Cognitive Self-Reference." *Phenomenology and the Cognitive Sciences*, 2(4), 353-393.
 14. Zahavi, D. (2008). "Simulation, Projection and Empathy." *Consciousness and Cognition*, 17(2), 514-522.
-15. Canzoneri, E. et al. (2015). "Extending Peripersonal Space Representation Without Tool-Use." *Frontiers in Behavioral Neuroscience*.
+15. Serino, A. et al. (2015). "Extending Peripersonal Space Representation Without Tool-Use." *Frontiers in Behavioral Neuroscience*, 9, 4.
 16. Botvinick, M. & Cohen, J. (1998). "Rubber hands 'feel' touch that eyes see." *Nature*, 391, 756.
 17. Tsakiris, M. et al. (2011). "Just a heartbeat away from one's body: interoceptive sensitivity predicts malleability of body-representations." *Proceedings of the Royal Society B*, 278(1717), 2470-2476.
 18. Tegmark, M. (2000). "Importance of quantum decoherence in brain processes." *Physical Review E*, 61(4), 4194-4206.
