@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-13T05:57:29.829300+00:00'
-session_count: 25968
+last_updated: '2026-12-13T06:20:58.238098+00:00'
+session_count: 25969
 cycle_position: 16449
 last_runs:
   add-highlight: '2026-12-12T08:14:43.860986+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
   collect-claude-review: '2026-12-13T04:52:02.773335+00:00'
   collect-gemini-review: '2026-12-13T05:57:29.829300+00:00'
-  combine-outer-reviews: '2026-12-12T07:25:18.402267+00:00'
+  combine-outer-reviews: '2026-12-13T06:20:58.238098+00:00'
   commission-chatgpt-review: '2026-12-13T02:12:22.634950+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-13T03:12:48.175127+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 849
-  reviews_completed: 8664
+  reviews_completed: 8665
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-12'
-  outcome: success
-  kind: agentic_social
 - task: refine-draft
   type: refine-draft
   date: '2026-12-12'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-13'
   outcome: success
   kind: collect
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2026-12-13'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/zombie-master-argument/
