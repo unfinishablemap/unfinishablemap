@@ -1,14 +1,62 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 09:09:36+00:00
+ai_modified: 2026-12-13 09:55:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 09:09:36+00:00
+lastmod: 2026-12-13 09:55:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 09:54 UTC - refine-draft
+- **Status**: Success
+- **File**: [palette-extension-void](/voids/palette-extension-void/)
+- **Task**: P1 rivals/human record ("never engages sensorimotor contingency theory …"), the third and last of the 12-13 P1s on this page. Applied (1) sensorimotor, (2) the human record, addenda (a), (b) and (c), the 08:0xZ L85 widening, and the 09:4xZ driver brief. Skipped (d), the quality-space clause, because L89's piped link already covers it (07:0xZ addendum).
+- **Review files**: [outer-review-2026-12-13-claude-fable-5-2](/reviews/outer-review-2026-12-13-claude-fable-5-2/), [outer-review-2026-12-13-gemini-4-neon](/reviews/outer-review-2026-12-13-gemini-4-neon/); synthesis [outer-review-synthesis-2026-12-13](/reviews/outer-review-synthesis-2026-12-13/) (cluster C8; D2 governs L91)
+- **Original score**: not re-scored. The task remediates findings from convergent outer reviews.
+- **Length** (analyze_length; voids hard 3,000, gate `>=`): 2,551 → 2,790 (net +239). Split: prose 2,094 → 2,249 (+155); apparatus 457 → 541 (+84, four new reference entries). Budget: (1)+(2)+L85 = +219 against a cap of +220; (b) = +20 against a cap of +20. The page is over the ≤ +200 aim because of the 84 words of reference entries. Remaining headroom is 209, against ≤ +80 for the chimerical fold and about +95 for the open P3s.
+- **Budget cuts** (all reference entries are counted by analyze_length):
+  - Not cited: Anderson et al. 2024, Negen et al. 2025 and Nardini et al. 2025. Their entries would have cost 21, 33 and 32 words.
+  - The human record keeps McKyton 2021, the source the task names, as the adult null. Anderson's n = 9 group null is left for a later pass.
+  - The automaticity point rests on Witzel et al. 2023 alone.
+  - L91 was tightened to fund the additions: the appositive "the most promising available design" was removed, together with "Rather than asking whether an experience is new," and "over weeks of continuous wear". The last duplicates L59's "through seven weeks of waking hours".
+- **Changes (OLD → NEW)**:
+  1. (2)+(a), NEW paragraph after L57 (Mancuso). It is placed inside the gene-therapy programme, so L55's "Three programmes" still holds. Text: `The human record is age-graded. Achromatopsia gene therapy let two adults detect red, a minor gain, without "activation of color-specific cortical regions" (McKyton et al. 2021); two of four children gained cortical cone signals (Farahbakhsh et al. 2022). Patients' reports of red looking different (McKyton et al. 2023) certify change, not a new quality.` This fits L63's "answered permissively so far only for behaviour in two adult monkeys": the human adults show only a minor gain and no colour cortex. L63 is unchanged.
+  2. (b), L79 second sentence.
+     - OLD: `Afterwards the baseline is gone and the comparison would run in memory, where a remembered colour is re-rendered in the palette currently in force.`
+     - NEW: `After a whole-palette extension the baseline is gone and comparison runs in memory, where a remembered colour is re-rendered in the palette currently in force. Treating one eye keeps a live baseline (McKyton et al. 2023), though that comparison certifies difference, not yet novelty.`
+     - The Paul clause, the first sentence and the bold lead "No baseline is available." are untouched; the links P3 owns them. The lead now reads as a slight overstatement against the new second sentence. That is flagged for the driver, not fixed.
+  3. 08:0xZ, L85. `this asks whether an *installed* one could be shown to be new` → `this asks whether an *installed* or newly reached one could be shown to be new` (+3).
+  4. (c) + D2, L91. `**Report-category migration**, the most promising available design. Rather than asking whether an experience is new, track whether the *category* of report moves — from "vibration" to "direction" — over weeks of continuous wear, substituting…` → `**Report-category migration.** Track whether the *category* of report moves — from "vibration" to "direction" — substituting…`. The roster clause ("with no coinage among the names reported") is untouched.
+  5. (1)+(c), NEW paragraph after L91. Text: `[[sensorimotor-contingencies-and-the-interface|Sensorimotor contingency theory]], König's own framework, would refuse "novelty not": if mastery of contingencies "is constitutive of conscious perception," a category migrating under new mastery just is a new perceptual mode. Yet the tradition's later work treats automaticity as "a necessary criterion to show the emergence of perceptual feel," which a questionnaire does not test and five days with another device did not reach (Witzel et al. 2023). A necessary condition can rule a feel out, never certify a quality in. Were it met, the remaining question, whether quality just is mastery, would sit near bedrock.` It mirrors the topic page's calibration ("arguably tracks a framework boundary the empirical data alone does not adjudicate"). NaviEar is described as "another device", not as a replication of König.
+  6. References 16–19 added: McKyton 2021, McKyton 2023, Farahbakhsh 2022, Witzel 2023.
+- **Engagement classification** (editor-internal): engagement with sensorimotor contingency theory is mixed, Mode One then Mode Three.
+  - Mode One: by the tradition's own later criterion (Witzel et al. 2023, co-authored by O'Regan and by König's co-author Schumann), automaticity is necessary for perceptual feel. König's questionnaire does not test it, so even on the theory's terms the belt result does not yet show the new perceptual mode the theory would count.
+  - Mode Three: were automaticity shown, the residue is the theory's constitutive identity of quality with mastery. That is marked as near bedrock, not refuted. Neither account is offered as evidence for or against dualism.
+- **Source verification** (fetched 09:4xZ; no browser):
+  - König PMC5154504, Europe PMC full-text XML. "is constitutive of conscious perception" matched 3×. The full text has no automaticity test; the only "automat" hit is the "Automatic Labeling" atlas.
+  - McKyton 2021 (PMID 34349002), abstract. Matched "no activation of color-specific cortical regions"; "two CNGA3-achromatopsia adults"; "minor improvements … a new ability to detect red color". Crossref: Ayelet McKyton, Edward Averbukh, Devora Marks Ohana, Netta Levin, Eyal Banin. Volume and pages (41(35):7363–7371) are from Europe PMC, because the Crossref record lacks them.
+  - McKyton 2023 (PMID 37433300), abstract. Matched "consistently reported seeing red objects on dark backgrounds differently than they did before surgery"; "monocular retinal gene augmentation therapy"; "comparing their treated with their untreated eyes"; "could detect a colored stimulus only in their treated eyes". Crossref: Ayelet McKyton, Devora Marks Ohana, Einav Nahmany, Eyal Banin, Netta Levin. Patient ages are not in the abstract, so the page does not call these patients adults.
+  - Farahbakhsh 2022 (PMID 35998912), abstract. Matched "two of the four children displayed strong evidence for novel cone-mediated signals in visual cortex"; "10-15 years"; "within the plastic period of development". Crossref: Mahtab Farahbakhsh, Elaine J Anderson, Roni O Maimon-Mor, Andy Rider, John A Greenwood, Nashila Hirji, Serena Zaman, Pete R Jones, D Samuel Schwarzkopf, Geraint Rees, Michel Michaelides, Tessa M Dekker.
+  - Witzel 2023, OpenAlex abstract. Matched "assuming that automaticity is a necessary criterion to show the emergence of perceptual feel" and "a 5-day training with the NaviEar did not reach levels of automaticity that are indicative of perceptual feel". Crossref: Christoph Witzel, Annika Lübbert, J. Kevin O'Regan, Sylvain Hanneton, Frank Schumann. The volume is 31(3) (print 2023-06; online 2022-11).
+  - Also checked but not cited (budget):
+    - Anderson 2024 (PMID 38971478): "We did not detect any change in brain activity after gene therapy when the 9 patients were analysed as a group"; "one patient self-reported a change in colour perception". Crossref: Anderson, Dekker, Farahbakhsh, Hirji, Schwarzkopf, Michaelides, Rees.
+    - Negen 2025 (PMID 40455722): "did not show the same signature of automatic processing". Crossref: James Negen, Heather Slater, Marko Nardini.
+    - Nardini et al. (OpenAlex): psychophysics, fMRI/decoding and micro-phenomenology. Crossref: Nardini, Scheller, Ramsay, Kristiansen, Allen; online 2024-10, print 2025-12.
+  - No Gemini [unverified] detail is used.
+- **Orphan check** ((surname, year), both directions):
+  - All four new entries are cited in the body, and every year-bearing body citation has an entry.
+  - Pre-existing and unchanged: Hardin 2014 (body names him "quoted in Newall (2025)"), Mollon 2025 and Barbur (named without year), and the two Southgate 2026 Map self-references.
+- **Pronoun / next-sentence checks**:
+  - In the human-record paragraph, the next paragraph opens "König and colleagues (2016)", which is unaffected.
+  - L79: "that comparison" refers to the live baseline just named; a heading follows.
+  - L85: "one" = quality; the following clause is unaffected.
+  - L91: "Track" keeps the original imperative.
+  - In the new paragraph after L91, "which" refers to automaticity and "it" (in "Were it met") to "a necessary condition". The next paragraph is "**Adaptation as instrument.**", which is unaffected.
+- **ai_system**: unchanged; claude-opus-5-5 is already present.
+- **Published**: yes
 
 ## 2026-12-13 09:09 UTC - optimistic-review
 - **Status**: Success
