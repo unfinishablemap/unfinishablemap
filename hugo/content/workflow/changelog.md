@@ -1,14 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 16:11:19+00:00
+ai_modified: 2026-12-13 18:42:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 16:11:19+00:00
+lastmod: 2026-12-13 18:42:40+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 18:42 UTC - check-links
+- **Status**: Success (cycle trigger; checker exit 1 is the standing redirect-blind baseline, not a regression)
+- **Counts**: total 424 · content 0 · workflow 418 · research 6 · redirect-covered 376 · fixed 0. Same profile as 12-11 and 12-07 (424 / 376 / 48).
+- **Crawler**: `.claude/skills/check-links/scripts/check_links.py`, own ephemeral server, about 2 min; the server stopped when the check ended. 424 broken from 44 source pages (workflow 38, research 6). All are 404s; no other status code appeared, so no 417s this run (the crawler follows same-host links only, so it never tests external URLs). 376 are covered by `hugo/static/_redirects`. 48 are dead with no rule, all on workflow pages (`workflow/todo` and `workflow/archive/` changelog and completed-tasks pages).
+- **Source-anchored audit** (the crawler reports each dead URL once, under its first referrer, so its "0 content" alone is not proof): fresh `hugo` build into a scratch dir (11,159 pages), checking every internal `<a href>` against the build plus `_redirects`. Content sections (topics, concepts, voids, apex, positions, arguments, tenets, questions): 0 dead paths, 0 links through redirects, 9,894 anchor links, all resolve against the target page's rendered ids.
+- **Anchors**: the crawler strips fragments, so "0 anchor defects" from the crawler alone is a blind spot; these results come from the rendered audit. Pre-existing, outside the content sections: 57 dead anchors on 44 `archive/` pages (22 point at retired `/tenets/` ids such as `#bidirectional` and `#occams-razor`), plus 124 in reviews, workflow and research. None was introduced today.
+- **Today's pages** (21 files in topics, concepts, voids and apex committed since 2026-12-13T00:00:00+00:00): all 171 anchor links on their rendered pages resolve, and they contain no dead paths and no redirect hops. No headings or block ids changed today, so inbound anchors to these pages are unaffected. Spot checks:
+  - `topics/hylomorphic-dualism-and-the-interaction-problem` L75, heading-text form `[[apex/post-decoherence-selection-programme#The Bias-Without-Deviation Dilemma Open|…]]`: renders `/apex/post-decoherence-selection-programme/#the-bias-without-deviation-dilemma-open`, which matches "### The Bias-Without-Deviation Dilemma [Open]" (apex L89). New links on the same page to `interaction-problem-across-traditions` and `where-the-substance-commitment-enters` resolve.
+  - `voids/anesthesia-void` L86, slug form `[[#third-person-workarounds|below]]`: an in-page link that matches "## Third-Person Workarounds" (L104). It sits on anesthesia-void itself: `voids/palette-extension-void` has no anesthesia-void link. The new L111 and L112 links (`neural-correlates-of-consciousness`, `consciousness-disruption-and-the-mind-brain-interface`) resolve.
+  - `voids/palette-extension-void` L91 `consciousness-and-the-problem-of-measurement-standards|cross-subject calibration` → `/topics/consciousness-and-the-problem-of-measurement-standards/`, and L95 `sensorimotor-contingencies-and-the-interface|Sensorimotor contingency theory` → `/topics/sensorimotor-contingencies-and-the-interface/`: both resolve.
+  - `topics/consciousness-epistemology-extended-cognition` `tenets#^tenet-3-epiphenomenalism` → `/tenets/#tenet-3-epiphenomenalism`, and `voids/boundary-and-projection` `noetic-feelings-void`: both resolve.
+- **Fixes**: none (no content-page link defect found).
+- **Not committed** (cycle_post commits).
 
 ## 2026-12-13 17:40 UTC - refine-draft
 - **Status**: Success
