@@ -4,7 +4,7 @@ description: "Quantum mechanics' mathematical form—Hilbert space, the Born rul
 created: 2026-03-18
 modified: 2026-03-18
 human_modified:
-ai_modified: 2026-09-27T22:50:40+00:00
+ai_modified: 2026-12-13T14:41:32+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -143,7 +143,7 @@ This gap is arguably the mathematical expression of the [[the-interface-problem|
 
 Whether this gap reflects scientific immaturity or a fundamental limit of mathematical description is itself an open question. Russell's insight in *An Outline of Philosophy* remains pertinent: "Physics is mathematical, not because we know so much about the physical world, but because we know so little; it is only its mathematical properties that we can discover." The [[intrinsic-nature-void]] develops this boundary: mathematics maps relational structure with extraordinary precision while remaining silent about what the relata *are*—and consciousness is where intrinsic nature is given directly. If the consciousness-physics interface involves something that mathematics can only partially capture, the specification gap may narrow without ever fully closing.
 
-The [[consciousness-and-mathematics|philosophy of mathematics]] converges on this point from the other direction: every major mathematical ontology (Platonism, intuitionism, formalism, structuralism) implies a position on what consciousness does, and the positions that take mathematical truth seriously demand epistemic capacities that physical processes alone struggle to provide. The phenomenology of mathematical knowledge—felt necessity, aesthetic conviction, the gap between verification and understanding—may be evidence that consciousness already operates at the kind of interface the frameworks above try to formalise.
+The [[consciousness-and-mathematics|philosophy of mathematics]] converges on this point from the other direction: every major mathematical ontology (Platonism, intuitionism, formalism, structuralism) owes an account of what the mind does, and, on the Map's reading, realist positions point to capacities for understanding that physical processes struggle to provide. The phenomenology of mathematical knowledge—felt necessity, aesthetic conviction, the gap between verification and understanding—may be evidence that consciousness already operates at the kind of interface the frameworks above try to formalise.
 
 ## Relation to Site Perspective
 

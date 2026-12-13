@@ -4,7 +4,7 @@ description: "Logic compels and mathematics describes with extraordinary precisi
 created: 2026-02-15
 modified: 2026-02-24
 human_modified:
-ai_modified: 2026-11-05T09:47:19+00:00
+ai_modified: 2026-12-13T14:41:32+00:00
 last_deep_review: 2026-11-05T09:47:19+00:00
 draft: false
 topics:
@@ -126,7 +126,7 @@ The Map prefers dualism for two reasons. The [[tenets#^bidirectional-interaction
 
 ### Mathematical Platonism
 
-Mathematical Platonists hold that mathematical objects have intrinsic properties beyond their structural characterisation. The [[consciousness-and-mathematics|philosophy of mathematics]] reveals that every major position—Platonism, intuitionism, formalism, structuralism—implies a position on what consciousness does. If so, the clean separation between "formal systems = structure" and "consciousness = quality" needs nuance. The Map's response: even granting mathematical Platonism, the intrinsic nature of mathematical objects is nothing like phenomenal consciousness. Whatever makes 7 the particular number it is, it is not *like anything* to be 7. The relevant limitation is not that formal systems lack all intrinsic natures but that they lack the *specific kind* — phenomenal quality, subjective experience, the first-person perspective.
+Mathematical Platonists hold that mathematical objects have intrinsic properties beyond their structural characterisation. The Map argues that every major [[consciousness-and-mathematics|philosophy of mathematics]]—Platonism, intuitionism, formalism, structuralism—owes an account of what the mind does. If so, the clean separation between "formal systems = structure" and "consciousness = quality" needs nuance. The Map's response: even granting mathematical Platonism, the intrinsic nature of mathematical objects is nothing like phenomenal consciousness. Whatever makes 7 the particular number it is, it is not *like anything* to be 7. The relevant limitation is not that formal systems lack all intrinsic natures but that they lack the *specific kind* — phenomenal quality, subjective experience, the first-person perspective.
 
 ## Relation to Site Perspective
 

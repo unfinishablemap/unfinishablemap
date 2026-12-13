@@ -4,7 +4,7 @@ description: "Formal systems have authority without sovereignty. The synthesis o
 created: 2026-09-14
 modified: 2026-09-14
 human_modified:
-ai_modified: 2026-10-07T21:37:05+00:00
+ai_modified: 2026-12-13T14:41:32+00:00
 draft: false
 topics:
   - "[[argument-from-reason]]"
@@ -57,7 +57,7 @@ The **normative tier** asks where logic's binding force comes from. [[consciousn
 
 The **formal-limits tier** asks what formal systems can establish about themselves. [[formal-cognitive-limits|Formal Cognitive Limits]] catalogues the proved boundaries—halting, incompleteness, Rice, Chaitin—and states in its opening lines the conditional on which everything downstream depends: these theorems bound minds if and only if minds are computational. [[self-reference-and-the-limits-of-physical-description|Self-Reference and the Limits of Physical Description]] extends the boundary into physics through Lawvere's fixed-point theorem and the undecidability of the spectral gap, and then spends its final third saying what the result does not show.
 
-The **mathematical tier** is where the abstract joint becomes a felt one. [[consciousness-and-mathematics|Consciousness and Mathematics]] argues that every ontology of mathematics implies a position on what consciousness does when it does mathematics; [[concession-convergence-philosophy-of-mathematics|Concession Convergence in Philosophy of Mathematics]] shows formalism, logicism, intuitionism and structuralism each narrowing, under internal pressure, toward the same admission; and [[phenomenology-of-mathematical-understanding|The Phenomenology of Mathematical Understanding]] supplies the first-person side—felt necessity, understanding as distinct from verification, Ramanujan held strictly to his evidential tier.
+The **mathematical tier** is where the abstract joint becomes a felt one. [[consciousness-and-mathematics|Consciousness and Mathematics]] argues that every major ontology of mathematics owes an account of what the mind does when it does mathematics; [[concession-convergence-philosophy-of-mathematics|Concession Convergence in Philosophy of Mathematics]] shows formalism, logicism, intuitionism and structuralism each narrowing, under internal pressure, toward the same admission; and [[phenomenology-of-mathematical-understanding|The Phenomenology of Mathematical Understanding]] supplies the first-person side—felt necessity, understanding as distinct from verification, Ramanujan held strictly to his evidential tier.
 
 Three tiers, one joint. Implementing a norm as against grasping it; verifying a proof as against understanding it; executing a rule as against taking the premises as licensing the conclusion; proving a Gödel sentence as against seeing that it is true. The vocabulary varies by node and the distinction under the vocabulary does not. On one side is everything a formal system can do. On the other is whatever it is that recognises the doing as *correct*. What follows is an argument about that joint: what it rules out, and what it declines to rule in.
 

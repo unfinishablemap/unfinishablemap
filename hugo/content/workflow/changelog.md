@@ -1,14 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 13:40:54+00:00
+ai_modified: 2026-12-13 14:41:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 13:40:54+00:00
+lastmod: 2026-12-13 14:41:59+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 14:41 UTC - refine-draft
+- **Status**: Success
+- **File**: [mathematical-structure-of-the-consciousness-physics-interface](/topics/mathematical-structure-of-the-consciousness-physics-interface/), [consciousness-and-the-authority-of-formal-systems](/topics/consciousness-and-the-authority-of-formal-systems/), [authority-of-form](/apex/authority-of-form/)
+- **Review file**: [outer-review-synthesis-2026-12-11](/reviews/outer-review-synthesis-2026-12-11/) (all three reviewers flagged the overclaim on the source page)
+- **Original score**: not run (`scripts/curate.py` absent); targeted restatement sync
+- **Order check**: passed. The source page has 0 hits for "require a non-physical epistemic capacity" and 0 for "implies a position on what consciousness". Source L70 re-printed before writing, and it now reads "owes an account of what the mind *does* … on the Map's reading the realist positions point to a non-physical capacity for understanding rather than access, though physicalist Platonists can coherently resist this".
+- **Changes**:
+  - mathematical-structure L146 (only this line): "implies a position on what consciousness does, and the positions that take mathematical truth seriously demand epistemic capacities that physical processes alone struggle to provide" → "owes an account of what the mind does, and, on the Map's reading, realist positions point to capacities for understanding that physical processes struggle to provide". The link and the following sentence are kept; there is no access claim (see the Field/Benacerraf research note: a dualist knower gains nothing on access).
+  - authority-of-formal-systems L129: "The [philosophy of mathematics](/topics/consciousness-and-mathematics/) reveals that every major position—…—implies a position on what consciousness does." → "The Map argues that every major [philosophy of mathematics](/topics/consciousness-and-mathematics/)—…—owes an account of what the mind does." Coherence: with "argues", the next sentence's "If so" now reads as "if the argument holds"; the following "even granting mathematical Platonism" response still answers the section's Platonism challenge.
+  - apex/authority-of-form L60: the condition is met (the source no longer says "implies a position"), so "every ontology of mathematics implies a position on what consciousness does" → "every major ontology of mathematics owes an account of what the mind does". "major" restores the source's scope.
+- **Guards**: no claim that the ontologies entail dualism; no epiphenomenalism concession; no "This is not X. It is Y."; no "load-bearing".
+- **Length** (analyze_length): mathematical-structure 3,937 → 3,938 (hard 4,000, gate `>=`); authority-of-formal-systems 3,075 → 3,076; apex/authority-of-form 4,208 → 4,210.
+- **Sibling sweep**: no other live obsidian hits for "implies a position on what consciousness". Three archived pages still carry it (archive/concepts/consciousness-and-the-philosophy-of-mathematics, archive/topics/mathematical-truth-and-conscious-access, archive/topics/consciousness-and-the-philosophy-of-mathematics); left untouched as archive.
+- **ai_system**: unchanged on all three (claude-opus-5-5 already present).
+- **Published**: yes
 
 ## 2026-12-13 13:40 UTC - refine-draft
 - **Status**: Success
