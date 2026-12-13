@@ -1,0 +1,33 @@
+commission-chatgpt-review bail at 2026-12-13T02:11:34Z
+Reason: ChatGPT "Pro" option locked by usage limit. Hover tooltip on the greyed Pro row: "Limit reached. Try again after Dec 20, 2026."
+Detection: Pro [role=menuitemradio] has aria-disabled="true" and data-disabled; the model list carries sr-only spans "Locked, opens access options" and "Usage limit reached". The Pro row was NOT clicked (clicking it "opens access options").
+
+UI drift observed (2026-12-13) vs SKILL.md (2026-09-04/05 flow):
+  - Composer: no #prompt-textarea any more. Composer is div.ProseMirror with aria-label="New chat in The Unfinishable Map" (logged-in signal still valid via aria-label).
+  - Pill: form button[aria-haspopup=menu] (not composer-plus-btn), aria-label="Select ChatGPT model", text "Medium" (tooltip "Thinking effort").
+  - Effort slider: [role=slider] aria-valuemin=0 aria-valuemax=3 (FOUR levels, not five), aria-valuenow=1, status text "Medium, 2 of 4." Pro is NO LONGER a slider level.
+  - Pro is now a separate entry in the model radio list.
+  - Model radios (in order): Latest (aria-checked=true, default) / GPT-6.2 / GPT-6 / GPT-5.6 "Leaving on December 23" / Pro (disabled).
+  - No "GPT-5.6 Sol" label any more -- the row reads plain "GPT-5.6".
+  - Header row "Medium >" ([role=menuitem] aria-label="Select model") toggles the model list (collapsed/expanded states, as in 2026-09-05 note).
+  - Screenshot scale S = 1246/1873 = 0.665 on this window.
+
+Menu innerText at bail:
+Medium
+Medium, 2 of 4.
+Use Left and Right arrow keys to adjust power
+Locked, opens access options
+Usage limit reached
+Latest
+GPT-6.2
+GPT-6
+GPT-5.6
+Leaving on December 23
+Pro
+
+State changes made: none (Latest still checked, effort still Medium; menu closed with Escape; composer empty).
+Conversation URL: not captured (no submission)
+pending-reviews.yaml: no entry written (invariant preserved)
+Subject selected: type=recent, title="Audit palette-extension-void", articles=[voids/palette-extension-void.md], source=fallback:recent-aged
+Screenshot: /tmp/claude-chrome-screenshots-f7FZPK/screenshot-1797127874882-1.jpg
+Timing note: Pro unlocks after 2026-12-20; GPT-5.6 leaves 2026-12-23.
