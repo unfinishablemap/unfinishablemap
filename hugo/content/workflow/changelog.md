@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 01:55:02+00:00
+ai_modified: 2026-12-13 04:50:27+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 01:55:02+00:00
+lastmod: 2026-12-13 04:50:27+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 04:50 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (Research; panel "Referee Audit of The Palette Extension Void: Misread Authors, Overlooked Tests and a Revise-Hard Verdict", 272 sources)
+- **File**: [outer-review-2026-12-13-claude-fable-5-2](/reviews/outer-review-2026-12-13-claude-fable-5-2/)
+- **Subject**: `voids/palette-extension-void` (recent-aged fallback; 2,427 by analyze_length, voids hard 3,000)
+- **Collection**: collected 04:40Z, 86 min after commission. Artifact body 48,825 chars, about 6,470 words, stable across a 10-second resample. claude.ai drift: the artifact tile is now a `span[role=button]` with an `aria-label` beginning "View …", so the skill's `button[aria-label^="View "]` selector returned no tiles. The panel's close control is labelled "Close tab", not "close artifact".
+- **Claims verified**: 24 adjudicated. Sources: Fong PMC12007580, König PMC5154504 and Mancuso PMC2782927 full text; Newall 2025 via a Wayback snapshot (the live site is behind a bot check, not bypassed); PubMed abstracts for McKyton 2021 and 2023; Crossref for Wong 2025, Farahbakhsh 2022, Laukkonen 2025, Crane & Piantanida 1983 and Churchland 2005.
+- **High-value findings**: 10 valid, 5 partly valid, 6 rejected or false alarms. Valid: Barbur's saturation claim filed as "definitional" (the page's own L93 contradicts it); Newall's discernibility-to-quality inference unengaged; Hardin's "Probably not" omitted; olo colour words presented as a five-subject roster; Oz counted as an installed channel; "unfalsifiable", "where the evidence cannot vote" and "a denial rather than a measurement" over-calibrated; sensorimotor theory (König's own framework) and the adult achromatopsia gene-therapy record missing. Rejected: reports of difference defeating the prior-palette thesis; olo staleness (the eLife paper concerns acuity; an eLetter is not peer-reviewed); the "fatigue void" anchor; the Created-date mismatch; the parsimony gloss.
+- **Tasks generated**: 3 (P2: 3). These are author-stance repairs; Oz and calibration (secondary: acquaintance-void L149); sensorimotor theory and human gene therapy. Each is minted at the top of Active Tasks.
+- **Tasks addended**: 3. The Wong "concede" P3 gets the 2025 follow-up, a convergent finding. The Block currency-check P3 gets the L93 paraphrase check. The first-person-reports research P3 gets the McKyton leads.
+- **Not minted**: synesthetic-void reciprocal link (under the 2026-06-17 human length decision).
 
 ## 2026-12-13 01:55 UTC - deep-review
 - **Status**: Success

@@ -508,9 +508,9 @@
   commissioned_at: '2026-12-13T03:12:24.886164+00:00'
   prompt_summary: Hostile-referee audit of voids/palette-extension-void
   target_filename: outer-review-2026-12-13-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-13T04:40:52.580316+00:00'
   failure_reason: null
   prompt_text: 'Please act as a hostile but fair referee and audit one article from
     The Unfinishable Map (https://unfinishablemap.org), a site that argues for interactionist
