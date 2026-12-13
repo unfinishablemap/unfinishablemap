@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 13:11:23+00:00
+ai_modified: 2026-12-13 13:40:54+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 13:11:23+00:00
+lastmod: 2026-12-13 13:40:54+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 13:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [palette-extension-void](/voids/palette-extension-void/)
+- **Original score**: not run (`scripts/curate.py` absent); targeted fold
+- **Source**: [impossible-and-chimerical-colours-2026-12-13](/research/impossible-and-chimerical-colours-2026-12-13/) Fold Plans, Option A1 applied verbatim
+- **Changes**: appended A1 after the L77 anchor `The feelSpace reports resolved the same way.` (count 1 before edit): stabilised "reddish green" resolved the same way, the later experimenters calling the new colours they saw "compounds of familiar colors" (Billock & Tsou 2010) and another test finding only "intermediate colors" (Hsieh & Tse 2006). Added refs 20 (Billock & Tsou 2010, *Scientific American*, marked "Not peer-reviewed") and 21 (Hsieh & Tse 2006, *Vision Research*). "reddish green" left unpiped: `topics/colour-ontology-and-the-secondary-quality-residue` has 0 hits for "Piantanida". Sentence B (L105) not added. No other line touched.
+- **Source re-verification**: "the striking new colors that we saw were compounds of familiar colors" matched verbatim in the scientificamerican.com full text (authors Vincent A. Billock, Brian H. Tsou; Crossref: *Scientific American* 302(2) 72–77, Feb 2010). "(3) perceived colors are not 'forbidden colors' at all, but rather intermediate colors" matched verbatim in the Europe PMC abstract (PMID 16469353; Crossref: *Vision Research* 46(14) 2251–2258). A2 not needed.
+- **Guards**: kept "later experimenters" and "another test"; no Hsieh & Tse method details, no "stygian/self-luminous/hyperbolic", no Hume gloss, no claim that observer strain evidences the percept acting on report; no author enlisted for dualism.
+- **Length** (analyze_length): 2,790 → 2,867 (voids hard 3,000, gate `>=`).
+- **Orphan check** (surname, year): Billock & Tsou 2010 and Hsieh & Tse 2006 each 1 body cite + 1 reference; no other Billock/Hsieh mentions on the page.
+- **ai_system**: unchanged (claude-opus-5-5 already present).
+- **Published**: yes
 
 ## 2026-12-13 13:11 UTC - coalesce
 - **Status**: Success (abandoned: no merge candidate). Incremental re-screen against `## 2026-12-12 13:13 UTC - coalesce` (base `9b11b3a0aa`).

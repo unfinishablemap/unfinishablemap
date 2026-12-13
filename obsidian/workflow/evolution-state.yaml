@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-13T12:38:58.658514+00:00'
-session_count: 25983
-cycle_position: 16456
+last_updated: '2026-12-13T13:12:00.503036+00:00'
+session_count: 25984
+cycle_position: 16457
 last_runs:
   add-highlight: '2026-12-13T08:13:48.242624+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -13,7 +13,7 @@ last_runs:
   check-links: '2026-12-11T16:42:16.375464+00:00'
   check-model-fallback: '2026-12-13T12:38:58.658514+00:00'
   check-tenets: '2026-12-11T18:04:50.613611+00:00'
-  coalesce: '2026-12-12T13:14:15.981614+00:00'
+  coalesce: '2026-12-13T13:12:00.503036+00:00'
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
   collect-claude-review: '2026-12-13T04:52:02.773335+00:00'
   collect-gemini-review: '2026-12-13T05:57:29.829300+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-13'
-  outcome: success
-  kind: trigger
 - task: commission-gemini-review
   type: commission-gemini-review
   date: '2026-12-13'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-13'
   outcome: success
   kind: trigger
+- task: coalesce
+  type: coalesce
+  date: '2026-12-13'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/zombie-master-argument/

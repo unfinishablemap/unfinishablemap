@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-04
-ai_modified: 2026-12-13 09:54:10+00:00
+ai_modified: 2026-12-13 13:40:14+00:00
 ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -22,7 +22,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-05 23:23:12+00:00
-lastmod: 2026-12-13 09:54:10+00:00
+lastmod: 2026-12-13 13:40:14+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -77,7 +77,7 @@ That is a fact about the colour *space* — a colorimetric coordinate, what an i
 
 **Discrimination certifies difference, not yet novelty.** Mancuso's monkeys discriminated; nothing in that study speaks to whether their experience gained a dimension. Jordan and colleagues (2010) confirmed cDa29 as a functional tetrachromat, reliably distinguishing a monochromatic orange from red-green mixtures metameric for trichromats. C. L. Hardin, quoted in Newall (2025), doubts she sees novel hues ("Probably not") but complains that the rigour produced the silence: "Nobody asked the woman about the quality of her experience." Newall argues otherwise (below).
 
-**Report is loaned vocabulary.** The Fong subjects held a stimulus with proven out-of-gamut coordinates and reached for trichromat words: whatever they saw, the report channel resolved it into the palette they arrived with. The feelSpace reports resolved the same way. Ned Block's (2023) format distinction says why: perception on his account is constitutively iconic and nonconceptual, cognition paradigmatically discursive, so a report is a discursive rendering drawn from concepts the reporter already possesses. His central case is infants of four to eleven months, who perceive colour without colour concepts — phenomenal consciousness of colour without [access consciousness](/concepts/access-consciousness/). A subject of palette extension is that infant in vocabulary, though not in access: "that shade" still picks the percept out.
+**Report is loaned vocabulary.** The Fong subjects held a stimulus with proven out-of-gamut coordinates and reached for trichromat words: whatever they saw, the report channel resolved it into the palette they arrived with. The feelSpace reports resolved the same way. So did stabilised "reddish green": its later experimenters call the new colours they saw "compounds of familiar colors" (Billock & Tsou 2010), and another test found only "intermediate colors" (Hsieh & Tse 2006). Ned Block's (2023) format distinction says why: perception on his account is constitutively iconic and nonconceptual, cognition paradigmatically discursive, so a report is a discursive rendering drawn from concepts the reporter already possesses. His central case is infants of four to eleven months, who perceive colour without colour concepts — phenomenal consciousness of colour without [access consciousness](/concepts/access-consciousness/). A subject of palette extension is that infant in vocabulary, though not in access: "that shade" still picks the percept out.
 
 **The specialist dissent is evidential.** John Barbur is quoted in press coverage saying "It is not a new colour," glossing olo instead as "a more saturated green that can only be produced in a subject with normal red-green chromatic mechanism when the only input comes from M cones." That is newspaper commentary, with no peer-reviewed statement located; its logic is reconstructed here rather than borrowed. The paper's data bear on his hue-versus-saturation claim and weakly favour it: the names, matches and ratings above, and the authors' own "blue-green of unprecedented saturation." John Mollon (college news, not peer-reviewed) agrees: "What is described is not a new hue." No measurement yet certifies whether a saturation extreme comes with a new quality.
 
@@ -144,3 +144,5 @@ Two gaps remain. Ward and Meijer (2010) document the phenomenology of two long-t
 17. McKyton, A., et al. (2023). "Seeing color following gene augmentation therapy in achromatopsia." *Current Biology*, 33(16), 3489–3494.e2. https://doi.org/10.1016/j.cub.2023.06.041
 18. Farahbakhsh, M., et al. (2022). "A demonstration of cone function plasticity after gene therapy in achromatopsia." *Brain*, 145(11), 3803–3815. https://doi.org/10.1093/brain/awac226
 19. Witzel, C., et al. (2023). "Can perception be extended to a 'feel of north'? Tests of automaticity with the NaviEar." *Adaptive Behavior*, 31(3), 239–264. https://doi.org/10.1177/10597123221130235
+20. Billock, V. A., & Tsou, B. H. (2010). "Seeing forbidden colors." *Scientific American*, 302(2), 72–77. https://doi.org/10.1038/scientificamerican0210-72 Not peer-reviewed.
+21. Hsieh, P.-J., & Tse, P. U. (2006). "Illusory color mixing upon perceptual fading and filling-in does not result in 'forbidden colors'." *Vision Research*, 46(14), 2251–2258. https://doi.org/10.1016/j.visres.2005.11.030
