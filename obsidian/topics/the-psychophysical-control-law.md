@@ -4,7 +4,7 @@ description: "What formal mapping connects conscious states to physical selectio
 created: 2026-02-19
 modified: 2026-10-16
 human_modified:
-ai_modified: 2026-10-16T03:46:49+00:00
+ai_modified: 2026-12-13T22:41:38+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -48,13 +48,15 @@ The Unfinishable Map commits to [[tenets#^bidirectional-interaction|bidirectiona
 
 A control law in engineering states the relationship between sensed error (difference between desired and actual state) and the corrective output the controller produces. A thermostat's control law is trivial: if temperature < setpoint, heat on; else off. An aircraft autopilot's is complex: combining proportional, integral, and derivative responses across multiple axes simultaneously.
 
-The [[control-theoretic-will|control-theoretic framing]] of consciousness identifies the will as a controller governing neural dynamics through a narrow channel. Zheng and Meister (2025) estimate the information throughput of human behaviour and thought at ~10 bits/second—a figure the Map reads as a bound on conscious processing and treats as a plausible constraint on the psychophysical control channel, though the two bandwidths need not be identical. To make this more than metaphor, three elements need specification:
+The [[control-theoretic-will|control-theoretic framing]] of consciousness identifies the will as a controller governing neural dynamics through a narrow channel. Zheng and Meister (2025) estimate the information throughput of human behaviour and thought at ~10 bits/second—a figure the Map reads as a bound on conscious processing and treats as a plausible constraint on the psychophysical control channel, though the two bandwidths need not be identical. To make this more than metaphor, four elements need specification:
 
 **Input variables**: What the controller senses. In the Map's framework, phenomenal experience provides the sensor channel—qualia, felt states, the what-it-is-like of current neural activity. But which phenomenal dimensions feed into the control law? The intensity of attention, the felt quality of effort, the [[valence-and-conscious-selection|valence of experience]], the structure of intention—these are candidates, but the control law must specify which ones function as error signals.
 
 **Output variables**: What the controller modulates. The [[coupling-modes]] taxonomy identifies three candidates: basis control (selecting which quantum observable gets measured), timing control (determining when collapse occurs), and probability control (reweighting outcome likelihoods). Each implies a different control law.
 
 **The mapping function**: How inputs determine outputs. Does doubling phenomenal effort double the physical effect? Is there a threshold below which consciousness has no influence? Are there saturation limits? Does the relationship vary across brain regions, developmental stages, or states of consciousness?
+
+**The temporal grain**: Which conscious state is the input. Intentions are temporally extended and nested—an hours-long plan, a subordinate intention, a motor act—and can conflict or be withdrawn mid-action. The law must specify what interval of conscious state governs an event, how sustained and recent intentions are weighted, how incompatible simultaneous intentions are resolved, how a policy-level selection decomposes into event-level ones, and whether an intention can bear on the event now decohering or only on later options. Where the [[psychophysical-social-choice-problem|social-choice problem]] asks which subject's state governs a shared event, this asks which temporally extended state of one subject governs. [[precommitment-and-the-diachronic-agent|Precommitment]] and [[diachronic-agency-and-personal-narrative|diachronic agency]] address the rational authority of earlier plans over later choices; the control law owes the causal counterpart. Decomposition is the debt the [[#Policy-Selection Law|Policy-Selection Law]] carries below; all five remain open.
 
 ## The Specification Gap
 

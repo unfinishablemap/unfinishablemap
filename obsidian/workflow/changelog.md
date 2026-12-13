@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T22:23:00+00:00
+ai_modified: 2026-12-13T22:42:35+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 22:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/the-psychophysical-control-law]]
+- **Review file**: [[reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro]] §2.2 (verification row 7, VERIFIED absence; recommendation 11): no diachronic arbitration law, i.e. nothing says which temporally extended state of one subject governs an event
+- **Original score**: n/a (`scripts/curate.py` is absent; the review and the task Notes supplied the finding)
+- **Word count** (analyze_length): 3,480 -> 3,615 (net +135; budget NET <= +150, aim ~+120; topics hard 4,000, gate `>=`; status soft_warning unchanged; headroom now 384)
+- **Changes** (two body edits in §What a Control Law Must Specify, plus `ai_modified`):
+  - L51: "three elements need specification:" -> "four elements need specification:".
+  - New L59, a fourth element after "**The mapping function**": "**The temporal grain**". Intentions are temporally extended and nested (an hours-long plan, a subordinate intention, a motor act) and can conflict or be withdrawn mid-action, so the law must specify the governing interval, the weighting of sustained against recent intentions, resolution of incompatible simultaneous intentions, policy-to-event decomposition, and whether an intention can bear on the event now decohering or only on later options. It is distinguished from [[concepts/psychophysical-social-choice-problem]] (which subject's state governs a shared event) and linked to [[topics/precommitment-and-the-diachronic-agent]] and [[topics/diachronic-agency-and-personal-narrative]] (rational authority of earlier plans; the control law owes the causal counterpart). The decomposition step is tied to the existing §Policy-Selection Law limitation ("Pushes the hard question backward", wording unchanged, now L123) by a same-page anchor. Stated as an open debt ("all five remain open"), with no epiphenomenalist concession. Prose only; the page still has 0 `$`.
+  - Literature: none named. Bratman is cited on both diachronic pages but was left unnamed to stay in budget and to leave the literature fold to the later P3 research task on the temporal grain of conscious selection. Pacherie has 0 hits on both pages and in this file.
+  - Pronoun and next-sentence checks: L51's "four" counts Input, Output, Mapping and Temporal grain; the next line ("**Input variables**: What the controller senses.") has no anaphora. In the new element, "this asks" refers to the element itself and "all five" refers to the five specification items in its third sentence. The following "## The Specification Gap" opens "The psychophysical control law remains unspecified", with no pronoun. The other "three" hits (L55 coupling modes, L163 routes) do not count the elements.
+  - Coordination: L121 (now L123), and the P3-owned old L69, L129, L135 and L177, are untouched (diff hunks only at L7, L51 and L59-60).
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes (synced; hugo copy has "four elements", the new element at L63, and links resolved to /concepts/psychophysical-social-choice-problem/, /topics/precommitment-and-the-diachronic-agent/, /topics/diachronic-agency-and-personal-narrative/ and #policy-selection-law)
 
 ## 2026-12-13 22:23 UTC - deep-review
 - **Status**: Success
