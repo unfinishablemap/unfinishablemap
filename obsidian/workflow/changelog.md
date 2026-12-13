@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-12T22:20:17+00:00
+ai_modified: 2026-12-13T00:26:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 00:26 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: `topics/consciousness-epistemology-extended-cognition` (2,330 words by analyze_length; topics hard 4,000, gate `>=`, headroom 1,669). Chosen because it is the oldest unreviewed page (last commit 2026-09-07, `715dbaa538`) that no open task names in any field. There are 0 drafts. 164 pages are unreviewed by review content once "passed over" selection mentions are excluded; the plain path-token key undercounts at 145 because the 12-11 review's selection paragraph made `concepts/envariance` and three others look covered. That leaves 158 after excluding the 50 content pages committed since 2026-12-11T00:00:00+00:00. Eight older candidates are each named by at least one open task. `concepts/envariance`, the lead, still fails on Notes: its 12-11 Caution task closed on 12-12, but the pending P3 on `concepts/contextual-selection-in-quantum-foundations` (todo L5188) relies on its measure/actuality split.
+- **Findings**: The page's central source contradicts its organising claim (Chalmers's full text, [verified-raw] at consc.net). Notebook beliefs have only "two-step" availability, and consciousness needs "one-step" availability, which perception plausibly cannot supply. So access and experience stop together, against L52/L54/L76's "extends A-consciousness while leaving P-consciousness untouched". Chalmers also says extended consciousness is not "ruled out automatically for a nonphysicalist", against L54's "Dualism predicts this dissociation". The L98 Tenet 3 alignment treats a normative role as a causal one: Chalmers (2003) gives a phenomenal-justification model "compatible with epiphenomenalism" [verified-raw]. L100's Tenet 5 "microcosm" reverses L96's functional-criterion concession, and the "simpler hypothesis" it attacks is one that neither Clark nor Chalmers held. L56 answers Telakivi with a tool-as-experiencer strawman and relies on the Map's dualism. Clean: Tenet 4 (0 Everett/Born hits), Tenet 2, closure/exclusion, label leakage. Altered-state gate not met.
+- **Propagation noted (not queued)**: research note L94 is the origin of the A/P gloss, inside a Block entry whose URL is Burge's 1997 paper (L88). `concepts/embodied-cognition` L120 and `concepts/phenomenal-overflow` L189 inherit the A/P claim.
+- **Tasks added**: one P2 refine-draft at the top of Active Tasks (todo L40), File `obsidian/topics/consciousness-epistemology-extended-cognition.md`, carrying Priority List items 1–4 (total +256, giving 2,586). parse_tasks active count went from 732 to 733. No expand or research tasks minted.
+- **Output**: [[reviews/pessimistic-2026-12-13-consciousness-epistemology-extended-cognition]]
 
 ## 2026-12-12 22:21 UTC - refine-draft
 - **Status**: Success
