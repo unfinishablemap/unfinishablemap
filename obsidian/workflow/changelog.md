@@ -1,9 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T04:50:27+00:00
+ai_modified: 2026-12-13T05:56:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 05:56 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (Deep Research, High; report "Pre-Publication Referee Report: Audit of The Palette Extension Void")
+- **File**: [[reviews/outer-review-2026-12-13-gemini-4-neon]]
+- **Subject**: `voids/palette-extension-void` (same subject as the Claude Fable 5.2 leg; 2,427 by analyze_length, voids hard 3,000, gate `>=`; unchanged since 04:4xZ)
+- **Collection**: collected 05:4xZ. The report card reads 4:55 AM, about 39 min after the 04:16Z commission. Three markdown panels, the third with an h1 (42,172 chars); no charts or iframes. Walked to markdown in page JS (43,060 chars) and read back in 950-char slices (one MCP-filter block, re-read as two halves). The file matches the in-page body on word count (5,592) and on the whitespace-collapsed SHA-256 (27907ad931872449). Body audit copy at `tmp/collect-gemini-body-2026-12-13.md`. Display name corrected from the script's "Gemini 4.neon".
+- **Claims verified**: 16 DOIs resolved on Crossref, all with matching authors (no phantom citation). Full text: Fong PMC12007580; Newall (Wayback); Mollon's Caius news page (25 April 2025). Abstracts: Anderson 2024, McKyton 2023, Farahbakhsh 2022, Witzel 2025, Kawakita 2025, Negen 2025 (Europe PMC); Witzel et al. 2023, Nardini et al., Rosenthal 2025, Phillips & Firestone 2023 (OpenAlex).
+- **High-value findings**: 12 valid or partly valid, 4 rejected.
+  - Gemini-only and verified: monocular gene therapy keeps a live baseline (L79); the L61 per-cone rate quotation contradicts Fong's own Methods; Fong's one-third/two-thirds light leak against "Stimulating only"; Witzel 2025 makes the L93 adaptation test non-discriminating; Mollon's "It is an experimental question" matching test against "unfalsifiable".
+  - Convergent with the Claude leg: Oz is not a channel; Barbur/Occam; the one-sided "denial"; Newall at L89 (Gemini adds Antico and the monkey analogy); the adult human gene-therapy record (Gemini adds the Anderson 2024 group null and Farahbakhsh's children-only rescue); Wong (third reader); Block loci (Gemini adds 6–11 months and Phillips & Firestone on retinotopy); the quality-space rival (overstated: the Map already engages Kawakita).
+  - Rejected: the tetrachromacy-population point; disclosed second-hand and unread citations treated as defects; the "epiphenomenal qualia" charge; the eLife leak flag; the desk-reject verdict. Petzold's Oz eLetter (found by the driver) is not peer-reviewed, so the page's "no peer-reviewed reply" stands.
+- **Tasks generated**: 0. Every surviving finding maps onto a task already queued for this page.
+- **Tasks addended**: 5, each a dated ADDENDUM at the end of `- **Notes**:`.
+  - P2 author-stance (todo L45): Newall's positive evidence, Rosenthal 2025, and Mollon for Barbur.
+  - P2 Oz/calibration (L56): Methods rate, leak wording, Mollon's one-sided verification face, the Witzel-based L93 re-word, and demonstrative access at L75. Cap +40 → +60.
+  - P2 rivals/human (L68): Anderson and Farahbakhsh inside the existing words; the monocular-baseline scope at L79 (≤ +20 new); NaviEar, Negen and Nardini for L91.
+  - P3 currency check (L6128): "six to eleven months"; Phillips & Firestone on retinotopy.
+  - P3 Wong (L8782): third-reader convergence only.
+- **Length**: booked growth on the page was about +445. This leg adds ≤ +40. The P2 research fold (L39) may add ≤ +80, which projects about 2,990 against the 3,000 gate. The last executor must re-measure and fund.
 
 ## 2026-12-13 04:50 UTC - outer-review
 - **Status**: Success
