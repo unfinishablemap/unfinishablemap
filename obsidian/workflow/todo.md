@@ -36,16 +36,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **P2**: Low - nice to have, human approval needed
 
 ## Active Tasks
-### P2: `topics/bandwidth-of-consciousness` L227 (Dualism line) still argues from the ~10 bits/s figure that the inbound/outbound gap "contains a discontinuity that identity theories cannot bridge", and L229 and the description still call it a "universal ceiling" and "conscious output", after the 2026-12-13 17:12Z fix re-graded L67 and L231 to behavioural throughput
-- **Type**: refine-draft
-- **File**: obsidian/topics/bandwidth-of-consciousness.md
-- **Status**: pending
-- **Source**: refine-draft 2026-12-13 17:12Z (the L67/L231 fix, from `reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro.md` §5.4/§6.1), out-of-scope residue; driver grep 17:2xZ, each OLD count 1
-- **Generated**: 2026-12-13
-- **Review file**: obsidian/reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro.md
-- **Headroom**: analyze_length 4,156 at 17:2xZ, ALREADY OVER the topics hard limit 4,000 (gate `>=`): NET ≤ 0 MANDATORY. The description is frontmatter and costs nothing.
-- **Coordination**: L67 and L231 were fixed at 17:12Z; do not undo them ("behavioural throughput"; "the Map reads the ~10 bits/s behavioural ceiling as the consciousness-to-brain bound. The tenet, not the figure, supplies that causal reading"). L175 is the calibrated standard (the bitrate "is exactly what epiphenomenalism predicts too"); do not touch it. L193 already grades the figure as "measured as behavioural output"; leave it. One open P3 names this page but edits `topics/consciousness-and-the-physics-of-information`.
-- **Notes**: Re-grep each OLD with `grep -c -F` (count 1) and print the live line first. (1) L227 OLD "producing conscious throughput at 10¹ bits per second contains a discontinuity that identity theories cannot bridge without treating consciousness as a marginal byproduct": a bitrate cannot by itself defeat identity theories, and the page's own L175 grants that the figure is equally predicted by rivals. Re-grade it to the Map's reading at NET ≤ 0 (e.g. the gap fits the Map's reading of a selection interface without evidencing it; an identity theorist reads the same ceiling as a property of the brain's output stage). Keep the tenet link and do not concede epiphenomenalism. (2) L229 OLD "Zheng and Meister's universal ceiling" → "Zheng and Meister's behavioural ceiling" (0; the paper surveys selected tasks, not every domain: see `voids/resolution-void` L60). (3) Description OLD "between neural processing and conscious output reveals the shape of the mind-brain interface" → "between neural processing and behavioural output" plus a hedge on "reveals" (e.g. "suggests, on the Map's reading,"), and soften "architecturally required" if needed. Tenet 5 binds parsimony on EITHER side. No "This is not X. It is Y."; no "load-bearing"; pronoun and next-sentence check. ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy.
 
 ### P3: Research Perceived exertion: Borg's scales and the corollary-discharge account of felt effort
 - **Type**: research-topic
@@ -9627,6 +9617,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-13: `topics/bandwidth-of-consciousness` L227 (Dualism line) still argues from the ~10 bits/s figure that the inbound/outbound gap "contains a discontinuity that identity theories cannot bridge", and L229 and the description still call it a "universal ceiling" and "conscious output", after the 2026-12-13 17:12Z fix re-graded L67 and L231 to behavioural throughput
+- **Type**: refine-draft
+- **File**: obsidian/topics/bandwidth-of-consciousness.md
+- **Notes**: Re-grep each OLD with `grep -c -F` (count 1) and print the live line first. (1) L227 OLD "producing conscious throughput at 10¹ bits per second contains a discontinuity that identity theories cannot bridge without treating consciousness as a marginal byproduct": a bitrate cannot by itself defeat identity theories, and the page's own L175 grants that the figure is equally predicted by rivals. Re-grade it to the Map's reading at NET ≤ 0 (e.g. the gap fits the Map's reading of a selection interface without evidencing it; an identity theorist reads the same ceiling as a property of the brain's output stage). Keep the tenet link and do not concede epiphenomenalism. (2) L229 OLD "Zheng and Meister's universal ceiling" → "Zheng and Meister's behavioural ceiling" (0; the paper surveys selected tasks, not every domain: see `voids/resolution-void` L60). (3) Description OLD "between neural processing and conscious output reveals the shape of the mind-brain interface" → "between neural processing and behavioural output" plus a hedge on "reveals" (e.g. "suggests, on the Map's reading,"), and soften "architecturally required" if needed. Tenet 5 binds parsimony on EITHER side. No "This is not X. It is Y."; no "load-bearing"; pronoun and next-sentence check. ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy.
 
 ### ✓ 2026-12-13: `topics/bandwidth-of-consciousness` L231 (Bidirectional Interaction) says "consciousness-to-brain runs at ~10 bits per second. Both directions are causally real", reading Zheng & Meister's behavioural-throughput estimate as a measured conscious channel, against the page's own L175 ("the measured bitrate is exactly what epiphenomenalism predicts too"); L67 has the milder "conscious influence on behaviour is put at approximately 10 bits per second"
 - **Type**: refine-draft

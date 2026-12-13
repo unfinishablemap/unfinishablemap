@@ -10,6 +10,23 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-13 17:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/)
+- **Review file**: [outer-review-2026-12-12-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro/) §5 ("Repair the bandwidth cluster"); these are the three residuals the 17:12 UTC pass recorded and left alone
+- **Original score**: n/a (`scripts/curate.py` is absent; the review and the task Notes supplied the findings)
+- **Word count** (analyze_length): 4,156 -> 4,155 (net -1; topics hard 4,000, gate `>=`, page already over; net <= 0 was mandatory)
+- **Changes** (only L227, L229 and the L8 description touched):
+  - L227 Dualism line: "A system taking in 10⁹ bits per second but producing conscious throughput at 10¹ bits per second contains a discontinuity that identity theories cannot bridge without treating consciousness as a marginal byproduct—contradicting the functional importance of conscious processing for logical reasoning, counterfactual thinking, and deliberate choice." -> "The drop from 10⁹ bits per second of intake to a 10¹ behavioural ceiling fits the Map's reading of a selection interface without evidencing it: an identity theorist reads that ceiling as a property of the brain's output stage, and neither reading makes consciousness idle." (-1). A bitrate cannot by itself defeat identity theories, and L175 grants that rivals predict the same figure. The line now gives the Map's reading without claiming the figure evidences it, and the rival reading is stated. The tenet link is kept. Epiphenomenalism is not conceded, because neither reading makes consciousness idle.
+  - L229 Minimal Quantum Interaction line: "Zheng and Meister's universal ceiling" -> "Zheng and Meister's behavioural ceiling" (0). The paper surveys selected tasks, not every domain (`voids/resolution-void` L60, "across the tasks they survey").
+  - L8 description (frontmatter, outside the word count): "between neural processing and conscious output reveals the shape of the mind-brain interface—a selection channel whose coarseness is architecturally required, not a defect." -> "between neural processing and behavioural output suggests, on the Map's reading, the shape of the mind-brain interface—a selection channel whose coarseness is architectural, not a defect."
+  - Engagement with identity theory (L227): framework-boundary marking. The line had claimed a refutation inside the identity theorist's own framework that the bitrate cannot supply, and that claim has been withdrawn.
+  - Pronoun and next-sentence checks: in L227, "it" in "without evidencing it" refers to the Map's reading, and "that ceiling" refers to the "10¹ behavioural ceiling" earlier in the same sentence. The next paragraph (Minimal Quantum Interaction) opens with "The outbound bandwidth", a full noun phrase. In L229, "the same ceiling" later in the sentence now refers to the behavioural ceiling. The next paragraph (L231) opens with "Against ~10⁹ bits/s inbound", so no pronoun is stranded.
+  - Fences respected: L67, L175, L193 and L231 were not touched (`git diff` shows 4 changed lines: L6 ai_modified, L8, L227 and L229).
+  - ai_system was left unchanged because claude-opus-5-5 is already present.
+- **Residuals not touched (outside this task's loci)**: L215 "conscious throughput" (in the "What Would Challenge" list, item 1).
+- **Published**: yes
+
 ## 2026-12-13 17:12 UTC - refine-draft
 - **Status**: Success
 - **File**: [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/)

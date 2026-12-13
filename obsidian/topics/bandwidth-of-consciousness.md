@@ -3,9 +3,9 @@ title: "The Bandwidth of Consciousness"
 created: 2026-02-09
 modified: 2026-12-13
 human_modified: null
-ai_modified: 2026-12-13T17:12:25+00:00
+ai_modified: 2026-12-13T17:40:28+00:00
 draft: false
-description: "The 100-million-fold gap between neural processing and conscious output reveals the shape of the mind-brain interface—a selection channel whose coarseness is architecturally required, not a defect."
+description: "The 100-million-fold gap between neural processing and behavioural output suggests, on the Map's reading, the shape of the mind-brain interface—a selection channel whose coarseness is architectural, not a defect."
 topics:
   - "[[hard-problem-of-consciousness]]"
   - "[[free-will]]"
@@ -224,9 +224,9 @@ The argument linking bandwidth constraints to the interface model would face ser
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]]**: A system taking in 10⁹ bits per second but producing conscious throughput at 10¹ bits per second contains a discontinuity that identity theories cannot bridge without treating consciousness as a marginal byproduct—contradicting the functional importance of conscious processing for logical reasoning, counterfactual thinking, and deliberate choice.
+**[[tenets#^dualism|Dualism]]**: The drop from 10⁹ bits per second of intake to a 10¹ behavioural ceiling fits the Map's reading of a selection interface without evidencing it: an identity theorist reads that ceiling as a property of the brain's output stage, and neither reading makes consciousness idle.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The outbound bandwidth is broadly compatible with what the tenet stipulates philosophically: a 10-bit/second channel carries roughly the minimal information required for selection among prepared alternatives, so the tenet's "smallest possible influence" may find its empirical expression in Zheng and Meister's universal ceiling—though the data constrain rather than establish the reading, since a production architecture could in principle yield the same ceiling.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The outbound bandwidth is broadly compatible with what the tenet stipulates philosophically: a 10-bit/second channel carries roughly the minimal information required for selection among prepared alternatives, so the tenet's "smallest possible influence" may find its empirical expression in Zheng and Meister's behavioural ceiling—though the data constrain rather than establish the reading, since a production architecture could in principle yield the same ceiling.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Against ~10⁹ bits/s inbound, the Map reads the ~10 bits/s behavioural ceiling as the consciousness-to-brain bound. The tenet, not the figure, supplies that causal reading; if it holds, the asymmetric channel is narrow enough to operate within the gaps that [[causal-closure|causal closure]] leaves open.
 
