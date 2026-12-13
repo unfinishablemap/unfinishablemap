@@ -1,9 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T18:42:40+00:00
+ai_modified: 2026-12-13T20:12:35+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 20:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/brain-interface-boundary]]
+- **Review file**: [[reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro]] §5.7 (row 27, PARTIAL): the stranded sibling of the 2026-12-12 00:39Z `concepts/attention-as-interface` re-scope (89f72aad23), whose L131 wording ("Stapp's Zeno candidate requires rapid observation") was the model here
+- **Original score**: n/a (`scripts/curate.py` is absent; the review and the task Notes supplied the findings)
+- **Word count** (analyze_length): 3,321 -> 3,379 (net +58; budget NET <= +60; concepts hard 3,500, gate `>=`)
+- **Changes** (only L78, L88 and L178 in the body, plus `modified`/`ai_modified`):
+  - L78, the bare lead-in above the numbered list: "The restriction to brain-local effects follows from four overlapping constraints:" -> the same sentence ending with a full stop, followed by "Constraints 2 and 3 are mechanism-neutral; 1 and 4 bind only on Stapp's Zeno route, which [[positions/quantum-interface#^p-q4|P-Q4]] ranks below post-decoherence selection:" (+21).
+  - L88: "These constraints converge:" -> "These constraints converge on the Zeno route:" (+4), and a new closing sentence: "On post-decoherence selection, locality needs, in place of 1 and 4, two things the Map owes: which system/environment split belongs to the paired subject ([[quantum-factorisation-problem]]), and a ground for the pairing ([[pairing-problem]]; [[positions/subject-census#^p-sc2|P-SC2]])." (+33). The "system/environment" spelling follows `concepts/quantum-factorisation-problem` L42/L76 (its Level 2 debt: "which split is the paired subject's").
+  - L178 (in the Summary section; the task Notes call it the Relation to Site Perspective summary, but that section holds no such sentence): the inline list was regrouped as "control loop integration and co-adaptive integration are mechanism-neutral, while interface locality and attention scope bind only on the Zeno route", and "These follow from the mechanism's structure—attention is neurally implemented, control loops require representation, and co-adaptation builds…" -> "Control loops require representation; co-adaptation builds…". Word-neutral (40 -> 40).
+  - The Zeno material is scoped, not deleted: constraint items 1 and 4 (L80, L86) stand verbatim.
+  - Pronoun and next-sentence checks: at L78, "which" refers to "Stapp's Zeno route", and item 1 follows. At L88, "These constraints" still refers to the four listed; "it's"/"its" in the unchanged second sentence still refer to "Consciousness"; the new sentence has no pronouns, and its "1 and 4" refer to the numbered list above; a heading follows. At L178, the new text has no pronouns; the next sentence, "Together, these explain…", still refers to the criteria and constraints, and its "control loop" is the mechanism-neutral constraint 2.
+  - Links: `positions/quantum-interface` has `^p-q4` (L91), and `positions/subject-census` has `^p-sc2` (L57; the same anchor is already used at L72 of this page). `concepts/quantum-factorisation-problem` and `concepts/pairing-problem` exist.
+  - Fences respected: P-CS7's history-blind reading at L74 and the L170 No Many Worlds line ("there's nothing to select", owned by the open P3 sweep) are untouched.
+  - ai_system left unchanged: claude-opus-5-5 is already present.
+- **Residuals not touched (outside this task's loci)**: L44 "it follows from the nature of the proposed mechanism" (singular mechanism) and L100 "quantum selection needs attention" still read the locality argument unscoped.
+- **Published**: yes
+
+- **Driver follow-up (20:13 UTC):** the two residues the fork reported outside its loci, scoped the same way: L44 "The boundary isn't arbitrary—it follows from the nature of the proposed mechanism." → "The boundary isn't arbitrary: on the Zeno route it follows from the proposed mechanism, and on post-decoherence selection it awaits the factorisation and pairing grounds named below." (+11); L100 "quantum selection needs attention" → "Zeno-route selection needs attention" (0).
 
 ## 2026-12-13 18:42 UTC - check-links
 - **Status**: Success (cycle trigger; checker exit 1 is the standing redirect-blind baseline, not a regression)

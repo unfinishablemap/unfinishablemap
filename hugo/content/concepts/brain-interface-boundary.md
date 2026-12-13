@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-11-25 00:20:00+00:00
+ai_modified: '2026-12-13T20:13:43+00:00'
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -21,7 +21,7 @@ concepts:
 - '[[post-decoherence-selection]]'
 - '[[predictive-processing]]'
 created: 2026-01-16
-date: &id001 2026-11-25
+date: &id001 2026-12-13
 description: Brains meet five criteria for consciousness interfaces while external
   systems don't. This principled boundary explains brain specialness without implying
   universal psychokinesis.
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-31 01:37:09+00:00
-lastmod: 2026-11-25 00:20:00+00:00
+lastmod: 2026-12-13 20:13:43+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -45,7 +45,7 @@ topics:
 
 If consciousness interfaces with the physical world through brains—as The Unfinishable Map's [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet holds—two questions arise: What makes brains special? And why only brains? Why neural systems and not rocks, thermostats, or random number generators?
 
-This article answers by identifying five criteria that make physical systems suitable interfaces for consciousness, and four constraints restricting influence to brain-local effects. The boundary isn't arbitrary—it follows from the nature of the proposed mechanism.
+This article answers by identifying five criteria that make physical systems suitable interfaces for consciousness, and four constraints restricting influence to brain-local effects. The boundary isn't arbitrary: on the Zeno route it follows from the proposed mechanism, and on post-decoherence selection it awaits the factorisation and pairing grounds named below.
 
 ## Five Criteria for an Interface
 
@@ -79,7 +79,7 @@ The interface between a consciousness and a physical system requires a mutual fi
 
 ## Boundary Constraints
 
-The restriction to brain-local effects follows from four overlapping constraints:
+The restriction to brain-local effects follows from four overlapping constraints. Constraints 2 and 3 are mechanism-neutral; 1 and 4 bind only on Stapp's Zeno route, which [P-Q4](/positions/quantum-interface/#p-q4) ranks below post-decoherence selection:
 
 1. **Interface locality**: Stapp's Process 1 operates on the observer's own brain state representation—though this interpretation remains contested among quantum physicists. The quantum Zeno mechanism requires repeated observation—possible only for systems within attention's scope.
 
@@ -89,7 +89,7 @@ The restriction to brain-local effects follows from four overlapping constraints
 
 4. **Attention scope**: [Voluntary attention](/concepts/attention-as-interface/) is neurally realised as frontoparietal activation. You can only attend to what's within your perceptual/motor systems—bounding quantum-Zeno holding to neurally represented systems.
 
-These constraints converge: attention is neurally implemented (extending no further than the skull), control loops require internal representation, and co-adaptation creates the specific mind-brain interface. Consciousness influences what it's connected to through attention and embodiment—only its own brain.
+These constraints converge on the Zeno route: attention is neurally implemented (extending no further than the skull), control loops require internal representation, and co-adaptation creates the specific mind-brain interface. Consciousness influences what it's connected to through attention and embodiment—only its own brain. On post-decoherence selection, locality needs, in place of 1 and 4, two things the Map owes: which system/environment split belongs to the paired subject ([quantum-factorisation-problem](/concepts/quantum-factorisation-problem/)), and a ground for the pairing ([pairing-problem](/concepts/pairing-problem/); [P-SC2](/positions/subject-census/#p-sc2)).
 
 ## Why Brains Meet These Criteria
 
@@ -101,7 +101,7 @@ These constraints converge: attention is neurally implemented (extending no furt
 | Feedback integration | Selected for adaptive behaviour | No goals, no adaptation |
 | Progressive mutual adaptation | Organism and consciousness co-develop as a unified pair | No co-adaptive relationship with any consciousness |
 
-Evolution explains *why brains have these features*—selection pressure for behavioural control required representing alternatives, selecting among them, and evaluating outcomes. But evolution explains functional utility, not consciousness-relevance directly. The gap is bridged by the Map's framework: filter theory needs an interface; quantum selection needs attention. Evolution explains why brains happen to meet those requirements.
+Evolution explains *why brains have these features*—selection pressure for behavioural control required representing alternatives, selecting among them, and evaluating outcomes. But evolution explains functional utility, not consciousness-relevance directly. The gap is bridged by the Map's framework: filter theory needs an interface; Zeno-route selection needs attention. Evolution explains why brains happen to meet those requirements.
 
 ## What This Permits and Excludes
 
@@ -179,7 +179,7 @@ None of these has been demonstrated. The evidence for functionally relevant neur
 
 Neural systems serve as consciousness interfaces because they meet five criteria: quantum sensitivity, representational structure, attention mechanisms, feedback integration, and progressive mutual adaptation. Most physical systems fail most criteria.
 
-The restriction to brain-local effects follows from four overlapping constraints: interface locality, control loop integration, co-adaptive integration, and attention scope. These follow from the mechanism's structure—attention is neurally implemented, control loops require representation, and co-adaptation builds the specific mind-brain interface.
+The restriction to brain-local effects follows from four overlapping constraints: control loop integration and co-adaptive integration are mechanism-neutral, while interface locality and attention scope bind only on the Zeno route. Control loops require representation; co-adaptation builds the specific mind-brain interface.
 
 Together, these explain why consciousness acts on brains specifically: brains meet the positive criteria for an interface, and external systems aren't integrated into the control loop.
 
