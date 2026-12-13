@@ -1,14 +1,33 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 07:51:51+00:00
+ai_modified: 2026-12-13 09:09:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 07:51:51+00:00
+lastmod: 2026-12-13 09:09:36+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 09:09 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: Psychophysical-lawfulness wing, second pass (driver brief). Chosen by grepping every optimistic-review body for the member slugs of nine August first-pass wings, after excluding the eight wings reviewed since 2026-11-13 and the colour/palette cluster. No later review covers ≥ 2 of the wing's 8 members. It has the most members still at first-pass coverage (3: `psychophysical-laws`, `the-psychophysical-control-law`, `consciousness-and-causal-powers`). Only 2 of 8 have had deep coverage (≥ 4 mentions) since 08-24. Quantum biology (08-05) is older, but 4 of its 6 members were later primary subjects. Six bodies read in full; `consciousness-and-the-metaphysics-of-laws-and-dispositions` and `type-token-causation` at loci only.
+- **Output**: [optimistic-2026-12-13-psychophysical-lawfulness-wing](/reviews/optimistic-2026-12-13-psychophysical-lawfulness-wing/)
+- **Uptake audit**: all four 08-24 tasks landed: `488d062fb4` and `649a9f29d0` (08-25), `021f543906` and `15e332b51d` (08-26). Four of six cross-links landed. The hub-pair condense and the links to laws-and-dispositions and type-token did not. Register wikilinks now appear on 5 of 8 pages, against 1.
+- **Key findings**:
+  - (1) Conservation is stated as achieved on bridging L207 and control law L129, against `concepts/conservation-laws-and-mental-causation` ("audited mechanism by mechanism … for the Zeno mechanism specifically that audit is open").
+  - (2) Bridging L176 credits Zeno-rate "attention-based selection" with escaping decoherence. Causal-powers topic L66 says Zeno holds states "in superposition longer" (missed by open L3570's regex).
+  - (3) Three residues of tenet fixes: bridging L205 "the phenomenological evidence" (left by `f9a3b5499f`), control law L177 "accidentally correct" against `tenets.md` L101, and causal-powers topic L64 "branch-multiplication as the higher cost".
+  - (4) Control law L69/L135 presuppose ratio-scale felt effort and never link `scale-types-for-phenomenal-quantities`, which links them.
+  - (5) Anomalous monism L69's "so it survives Davidson's argument" is contradicted by the page's own source: Yalowitz 2025 SEP, "An indeterministic law can be universal, exceptionless and true".
+- **Priority List** (4 items, every OLD `grep -c -F` = 1): (1) bridging L176/L205/L207, +52; (2) control law L69/L135/L129/L177, +83, coordinated with P2 L9608 and research L190; (3) causal-powers topic L64/L66/L200, −1 (page 3,979/4,000), coordinated with L3570 and L6273; (4) anomalous monism L69, +42. Off-list, drafted for the driver: concept hub X1–X4, +12 of 15 headroom.
+- **Uncovered subjects**: 3, all folds with named hosts and measured headroom:
+  - Borg 1982 and Marcora 2009 on perceived exertion and corollary discharge; host measurement-standards §The Proxy Problem, 977.
+  - Todorov & Jordan 2002, optimal feedback control; host control-theoretic-will §What Control Theory Adds, 535.
+  - Russell 1913 "On the Notion of Cause" with Norton 2007 and Hitchcock 2007; host causal-powers concept §Downward Causation, 1,381, avoiding NEEDS-HUMAN L2096's loci.
+  - Crossref authors printed for all; grades marked [abstract], [full text] or [unverified].
+- **Tasks added**: four refine-draft P3s directly under `## Active Tasks` (todo L39, L50, L61, L72), one per Priority item. Fields above `Notes:`; each Notes carries every OLD/NEW, costs, coordination and guards. No expand-topic or research-topic tasks. No content pages edited; no commit.
 
 ## 2026-12-13 07:51 UTC - refine-draft
 - **Status**: Success
