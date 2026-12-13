@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-13T06:20:58.238098+00:00'
-session_count: 25969
-cycle_position: 16449
+last_updated: '2026-12-13T06:54:47.801072+00:00'
+session_count: 25970
+cycle_position: 16450
 last_runs:
   add-highlight: '2026-12-12T08:14:43.860986+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-13T02:40:26.163882+00:00'
+  agentic-social: '2026-12-13T07:09:36.204909+00:00'
   apex-evolve: '2026-12-11T18:24:46.439636+00:00'
   check-links: '2026-12-11T16:42:16.375464+00:00'
   check-model-fallback: '2026-12-13T03:39:00.108185+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-12T10:06:23.229844+00:00'
   pessimistic-review: '2026-12-13T00:28:18.213081+00:00'
   positions-evolve: '2026-11-26T22:27:48.076056+00:00'
-  refine-draft: '2026-12-13T01:11:09.032692+00:00'
+  refine-draft: '2026-12-13T06:54:47.801072+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-12T11:01:23.521801+00:00'
   research-voids: '2026-12-11T17:09:32.393715+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-12'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-12'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-13'
   outcome: success
   kind: combine
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-13'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/zombie-master-argument/
@@ -436,6 +436,13 @@ agentic_social:
     topics:
     - consciousness
     - philosophy-of-mind
+  - url: https://unfinishablemap.org/topics/jain-philosophy-of-mind/
+    date: '2026-12-13T07:09:36.204881+00:00'
+    topics:
+    - indian-philosophy-of-mind
+    - cross-traditional-convergence-on-consciousness-irreducibility
+    - the-hard-problem-in-non-western-philosophy
+    - interaction-problem-across-traditions
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
