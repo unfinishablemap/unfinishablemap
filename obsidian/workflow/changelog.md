@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T12:31:17+00:00
+ai_modified: 2026-12-13T13:11:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 13:11 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate). Incremental re-screen against `## 2026-12-12 13:13 UTC - coalesce` (base `9b11b3a0aa`).
+- **Pressure** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125, positions 29/90. Unchanged.
+- **Delta**: `git diff --diff-filter=ADR` over topics, concepts, voids, apex, positions and `archive/` is empty; 32 pool pages edited, all inside the floor.
+- **Pool**: 863 pages after dropping the sidecar `topics/non-temporal-consciousness.refinement-log.md` and three section index files. Floor: last commit before 2026-12-06T00:00:00+00:00; also dropped P0–P2 `File` pages and `voids/palette-extension-void`. 734 eligible.
+- **Screen** (analyze_length; fit = sum ≤ host hard − 1, 3,999/3,499/2,999): 145 fitting pairs corpus-wide, 137 both eligible. Best is `phenomenal-depth` + `phenomenal-presentation` (cosine 0.181); every other fitting pair scores ≤ 0.101. Among eligible pairs with cosine ≥ 0.30 (366), the smallest cuts are 414, 623 and 875 words.
+- **Top three declined**:
+  - `concepts/phenomenal-depth` + `concepts/phenomenal-presentation` (sum 3,047, fits): `phenomenal-presentation` L54 opens `**Versus [[phenomenal-depth]].**`, a deliberate carve-out.
+  - `concepts/prehension` (1,988) + `concepts/subjective-aim` (1,925) (cosine 0.386, cut 414): data and synthesiser, two Whitehead doctrines; `subjective-aim` L105 calls prehension "the data subjective aim synthesises". Declined 10-05, 10-12 and 12-07.
+  - `concepts/time-symmetric-physics` (2,363) + `concepts/transactional-interpretation-of-quantum-mechanics` (1,759) (cosine 0.360, cut 623): genus and one species. The genus gives TI one subsection (L90) and calls the TI page "the canonical treatment" (L180).
+- **Finding**: overlap and fit remain disjoint. Slot relief has to come from `/archive`, `/condense` or a cap raise.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-13 12:31 UTC - research-topic
 - **Status**: Success
