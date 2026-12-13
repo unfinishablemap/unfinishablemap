@@ -1,9 +1,87 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T06:53:05+00:00
+ai_modified: 2026-12-13T07:51:51+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 07:51 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/palette-extension-void]]; secondary [[voids/acquaintance-void]] (L149 only)
+- **Task**: P1 Oz/calibration ("counts Oz/olo as an installed channel …"), the second of three P1s on this page. Applied edits (1)–(4), addenda (a)–(e) and the 07:0xZ driver addendum. The optional leak figure in (b) was skipped. L105 was tightened to fund (c).
+- **Review files**: [[reviews/outer-review-2026-12-13-claude-fable-5-2]], [[reviews/outer-review-2026-12-13-gemini-4-neon]]; synthesis [[reviews/outer-review-synthesis-2026-12-13]] (clusters C1, C3, C4, C5, C8; D1 governs L93)
+- **Original score**: not re-scored. The task is calibration remediation from convergent outer reviews.
+- **Length** (analyze_length; voids hard 3,000, gate `>=`):
+  - palette-extension-void: 2,514 → 2,551 (net +37; cap +60).
+  - acquaintance-void: 2,709 → 2,711 (net +2; cap +5).
+  - Headroom on palette-extension-void is now 448 for the rivals/human P1 (~+220), the research fold (≤ +80) and the open P3s.
+- **Source verification** (re-fetched 07:4xZ, string-matched in the raw text):
+  - Fong PMC12007580, Europe PMC full-text XML. Matched: "These laser microdoses are delivered at a rate of 10^5 per second to a population of 10^3 cones" (Methods; superscripts flattened in the XML); "Attempting to activate M cones exclusively"; "one-third is confined to the target cell and two-thirds is captured by neighboring cones". The introduction's "targeting 10^5 visible-wavelength laser microdoses per second to each cone cell" also matched, which confirms the inconsistency that addendum (a) corrects.
+  - Mollon, cai.cam.ac.uk news, 25 April 2025. Matched "It is an experimental question whether olo can be matched by antique manoeuvres of this kind". The preceding sentence names the manoeuvre: "If, say, the eye views a blue-green wavelength after first pre-adapting to the complementary colour". "What is described is not a new hue." also matched.
+  - Witzel 2025 was not cited: it is [abstract] only, and (d) is net ≤ 0. L93 states the cone-level premise as a conditional.
+  - The eLife leak claim was not added.
+- **Changes (OLD → NEW), palette-extension-void**:
+  1. OZ, L43.
+     - `cone-by-cone laser stimulation has produced a percept…` → `laser stimulation of existing cones has produced a percept…`.
+     - `every route from an installed channel back to the claim` → `every route from an installed channel, or a newly reached region of an old space, back to the claim`.
+  2. OZ, L55. `Three programmes have moved the capacity question out of speculation.` → `…out of speculation, though only two installed a channel.`
+  3. OZ, L63.
+     - OLD: `The pessimistic prior about installing a channel in a finished adult mind has not survived. That much of the palette question is now empirical, and answered permissively.`
+     - NEW: `Whether a finished adult mind can take an installed channel is now an empirical question, answered permissively so far only for behaviour in two adult monkeys.`
+     - The new wording fits the age-graded human record (children yes; adults little or none) without stating it. That record is left to the rivals/human P1.
+  4. OZ + (e), L75.
+     - OLD: `A subject with a new channel is that infant at the percept and a trichromat at the report.`
+     - NEW: `A subject of palette extension is that infant in vocabulary, though not in access: "that shade" still picks the percept out.`
+  5. (a)+(b), L61.
+     - `delivers "10^5 visible-wavelength laser microdoses per second to each cone cell" across a small patch of peripheral retina` → `delivers 10^5 laser microdoses per second to a population of 10^3 cones in peripheral retina`. This paraphrases the Methods figure without quotation marks.
+     - `Stimulating only the M cones` → `Targeting only the M cones`.
+  6. "UNFALSIFIABLE" + (c) + C5, L45.
+     - OLD: `It is unfalsifiable by available instruments, which is this void's substance rather than an objection to it.`
+     - NEW: `A match with a familiar colour seen after adaptation could confirm it, as matches certify sameness; a failure to match could not certify novelty, being a negative datum read through loaned words. That one-sidedness is this void's substance.`
+     - The one-sided verification face is now stated explicitly, which answers the generic-scepticism charge (C5). "Candidate *unexplorable*" (L85) is kept.
+  7. "UNFALSIFIABLE" + OCCAM + (c), L101.
+     - OLD: `It is also unfalsifiable by any instrument the field possesses, because … rules out. Parsimony is not tracking truth here; it is *selecting* an answer where the evidence cannot vote — and the simpler hypothesis is held by a competent specialist for good reasons, not by a strawman. Where the … parsimony void … the palette case shows it deciding a live dispute the evidence has left open.`
+     - NEW: `It is also untested: Mollon calls it "an experimental question" whether olo can be matched by a blue-green light viewed after pre-adapting to the complementary colour. The weak evidence leans towards Barbur, and the simpler hypothesis is held by a competent specialist for good reasons, not by a strawman. The tenet binds parsimony on either side: simplicity cannot settle the dispute for Barbur, and the tenet gives the novelty reading no lift beyond keeping it open. Where the … parsimony void … the palette case shows it standing aside for an experiment still to be run.`
+     - Mollon's status is already disclosed at L77 (References #15), so no words were spent on it here.
+  8. (d), L93.
+     - OLD: `An aftereffect no trichromatic adaptor could produce would show the channel doing something new; one matching a very saturated green would give Barbur's reading its first instrument. Either way the certificate…`
+     - NEW: `If colour afterimages arise in the cones, the aftereffect follows from M-cone gain loss, which both readings predict, and the test checks only the stimulation's cone isolation. At best the certificate…`
+     - Net 0. "Either way" → "At best" because only one outcome is now described. The rest of that sentence and L93's first sentence (P3) are untouched.
+  9. DUALISM, L103. `the point is only that the accommodating move is a denial rather than a measurement.` → `neither it nor the Map's affirmation of a further fact is a measurement.` The common-cause-null sentence is kept.
+  10. L105 (funds (c)). `the measurement here does not disturb the phenomenon so much as *substitute* for it, returning a coordinate where a quality was sought.` → `the measurement here returns a coordinate where a quality was sought.`
+- **Changes (OLD → NEW), acquaintance-void L149**:
+  - OLD: `Installing a new sensory channel in a finished adult mind — a receptoral dimension by gene therapy, a percept outside the natural colour gamut by cone-targeted stimulation —`
+  - NEW: `Extending the palette of a finished adult mind — installing a receptoral dimension by gene therapy, or reaching a percept outside the natural colour gamut by stimulating existing cones —`
+  - Also in L149: `develops the gap between installing a quality and certifying it` → `…acquiring a quality…` (net 0; this is a grouping residue in the same sentence).
+  - L157 was left alone.
+- **Engagement classification** (editor-internal):
+  - Physicalist accommodation (L103): Mode Three. Both the denial and the Map's affirmation are marked as non-measurements at the framework boundary, and the void is claimed to refute neither.
+  - Barbur/Mollon (L45, L101): evidential. The deflationary reading is testable by matching, and the weak evidence leans its way.
+- **Pronoun and next-sentence checks**:
+  - L43: "its content" = the channel or region; the next sentence (the names) reads correctly.
+  - L45: "confirm it" = the deflationary reading.
+  - L75: "that infant" = Block's infants; "the percept" = the extension's percept; this is the paragraph's last sentence.
+  - L93: "which" = the M-cone aftereffect; "At best" reads correctly after a single outcome.
+  - L101: "It is also untested" = Barbur's gloss. The "its way" draft was ambiguous after "the complementary colour", so it was changed to "towards Barbur". "keeping it open" = the novelty reading; "shows it standing aside" = the razor.
+  - L103: "neither it" = that denial; the next sentence's "this" = the situation described.
+  - acquaintance L149: "That would challenge the void" = the extension; it still reads correctly.
+- **Guards**:
+  - The description is unchanged (conditional).
+  - "a direction channel" is unchanged; no "first" was added; "Unfamiliar here is the shape" stays.
+  - There is no tenet support and no epiphenomenalism concession.
+  - Tenet 5 is applied symmetrically.
+  - No "This is not X. It is Y." and no "load-bearing".
+  - Both pages' ai_system strings already contain claude-opus-5-5, so nothing was appended.
+- **Residual grouping outside this task's loci (not edited)**:
+  - palette-extension-void L85: "whether an *installed* one could be shown to be new".
+  - Sibling pages still carry the old framing:
+    - `voids/voids.md` L307 ("unfalsifiable by any available instrument", "every route from an installed channel back");
+    - `voids/three-kinds-of-void.md` L89 ("whether a phenomenal channel can be added … cone-targeted stimulation", "whether an added channel can be certified");
+    - `voids/stereopsis-void.md` L82/L99 and `voids/commensurability-void.md` L106 ("added channel");
+    - `voids/observation-and-measurement-void.md` L112 ("the instrument substituting for the quality sought").
+- **Left for siblings and P3s**: sensorimotor, McKyton/Anderson/Farahbakhsh, L79 baseline, L91 automaticity (rivals/human P1); L64 Block, L68 Paul link, L74 Wong and categorical-perception, Further Reading, "Martian colours", L93's first sentence (P3s).
+- **Sync**: `scripts/sync.py` was run. Both hugo copies carry the new strings (count 1 each) and none of the OLD strings (count 0).
+- **Published**: yes
 
 ## 2026-12-13 06:53 UTC - refine-draft
 - **Status**: Success

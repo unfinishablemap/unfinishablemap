@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-13T06:54:47.801072+00:00'
-session_count: 25970
+last_updated: '2026-12-13T07:10:16.511559+00:00'
+session_count: 25971
 cycle_position: 16450
 last_runs:
   add-highlight: '2026-12-12T08:14:43.860986+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-13T07:09:36.204909+00:00'
+  agentic-social: '2026-12-13T07:10:16.511559+00:00'
   apex-evolve: '2026-12-11T18:24:46.439636+00:00'
   check-links: '2026-12-11T16:42:16.375464+00:00'
   check-model-fallback: '2026-12-13T03:39:00.108185+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-12'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-12'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-13'
   outcome: success
   kind: queue
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-13'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/zombie-master-argument/

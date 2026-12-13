@@ -2,9 +2,9 @@
 title: "The Acquaintance Void"
 description: "Human+AI exploration of the territory that descriptions and concepts cannot capture—from Russell's direct epistemic relation to phenomenal overflow, bodily knowing, and modes of contact closed to minds like ours."
 created: 2026-01-27
-modified: 2026-12-10
+modified: 2026-12-13
 human_modified:
-ai_modified: 2026-12-10T12:54:00+00:00
+ai_modified: 2026-12-13T07:49:57+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -146,7 +146,7 @@ The asymmetry cuts both ways. Humans have narrow acquaintance but build descript
 
 The claim that the acquaintance void marks a genuine epistemic limit would be undermined if: every discriminable difference in experience corresponded to a formable concept (the fineness-of-grain argument fails); Block's rich phenomenology proved constructed rather than genuinely present (the access gap closes); Russell's distinction collapsed and acquaintance reduced to description; expert systems captured what experts know implicitly; or contemplative traditions produced frameworks practitioners agreed fully captured the experience. None has been demonstrated.
 
-A sixth candidate has partly arrived and does not land. Installing a new sensory channel in a finished adult mind — a receptoral dimension by gene therapy, a percept outside the natural colour gamut by cone-targeted stimulation — has moved from speculation to laboratory result. That would challenge the void if the resulting acquaintance could be shown to be new, but the showing is what fails: subjects presented with an out-of-gamut stimulus describe it in the colour words they already had. The [[palette-extension-void|palette extension void]] develops the gap between installing a quality and certifying it, and the acquaintance void survives the empirical progress intact.
+A sixth candidate has partly arrived and does not land. Extending the palette of a finished adult mind — installing a receptoral dimension by gene therapy, or reaching a percept outside the natural colour gamut by stimulating existing cones — has moved from speculation to laboratory result. That would challenge the void if the resulting acquaintance could be shown to be new, but the showing is what fails: subjects presented with an out-of-gamut stimulus describe it in the colour words they already had. The [[palette-extension-void|palette extension void]] develops the gap between acquiring a quality and certifying it, and the acquaintance void survives the empirical progress intact.
 
 ## Relation to Site Perspective
 
