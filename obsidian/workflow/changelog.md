@@ -1,9 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T15:24:07+00:00
+ai_modified: 2026-12-13T15:45:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 15:45 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/hylomorphic-dualism-and-the-interaction-problem]]
+- **Review file**: [[reviews/pessimistic-2026-12-11-hylomorphic-dualism-and-the-interaction-problem]] (Priority List items 1–4 only; off-list items left alone)
+- **Original score**: n/a (`scripts/curate.py` is absent; the review file supplied the findings)
+- **Word count** (analyze_length): 2,382 → 2,717 (+335; review budget +333). Topics hard 4,000, gate `>=`.
+- **Changes**:
+  - Item 1 (L37, refs 3 and 10, L65): the "a single, complete substance" quote came from blog commenter Don Paco, not Feser, so it was removed. Replaced by Klima's dissolution passage, which Feser quotes in the post body, plus Klima's own exception ("unless there is some action which can properly be said to belong only to one of them"). Ref 3 now notes "post body; quotes Klima". Klima 2002 added as ref 10. The L65 "co-principles of one substance" quotation marks were removed.
+  - Item 2 (L69, refs 11–13): the false claim of "almost no engagement with neuroscience, and none with quantum foundations" was replaced. The page now cites Jaworski p. 19 (as quoted by Seager), De Haan 2018, Koons 2019 and Simpson 2023, and narrows the point to the absence of a mind-specific interface.
+  - Item 3 (L81, L55, Further Reading): the Thomistic subject is now the human being, not the soul (*ST* Ia q.75 a.2 ad 2; Feser's "incomplete substance"). The borrowing is re-priced as the immaterial-bearer argument, since an organism also meets the persisting-bearer requirement.
+  - Item 4: L61 says whole-to-part causation is "not yet Tenet 3" (outcome-selection). L75 calls post-decoherence selection the "most developed answer" and uses the apex's "smallest intervention … pending the bias-without-deviation dilemma" wording, adding that the tenet does not commit to this mechanism. L29 now reads "one of the most serious live rivals" (the survey names process monism the strongest). L83 now gives the survey's form/matter-versus-process gloss.
+  - Driver-side additions beyond the verbatim NEWs: the Klima ref names its editor (Brian Davies, from the Crossref book record); the De Haan ref carries its DOI; L61 "What it does not supply" → "Nor does emergent hylomorphism supply" (the pronoun was stranded by 4a); there is a semicolon in 4a to stop a garden-path reading.
+- **Sources re-verified**:
+  - Feser post (curl, tags stripped): the body ends at char 12,324; the Klima quotes are in the body, and "single, complete substance" occurs once, at char 53,455, in Don Paco's comment.
+  - Seager NDPR: "accord[s] to empirical sources a privileged role in determining what exists" (p. 19), count 1.
+  - newadvent *ST* Ia q.75 a.2 ad 2: both phrases at count 1.
+  - Crossref authors: Klima, Gyula (10.1093/oso/9780195153002.003.0011, pp. 257–274; book record: Davies, Brian ed., subtitle "Contemporary Philosophical Perspectives"); De Haan, Daniel D. (10.4324/9781315211626-15, pp. 293–326; Routledge page: "Edited By" Simpson, Koons, Teh, ©2018); Koons, Robert C. (10.1007/s11229-019-02318-2, *Synthese* 198: 2751–2772); Simpson, William M. R. (10.1017/9781009026475, CUP 2023; the open-access text engages quantum mechanics, 55 hits).
+- **Guards held**: no quotation restored to Feser. Koons's 2018 MWI chapter was not added. Stability Notes strings were kept ("improper reduced-state mixture", "emergent individual", L77 "load-bearing", L69 "This is not by itself an objection"). No other page was edited.
+- **Reasoning mode** (editor-internal): engagement with the hylomorphists. L65 back-door objection: Mode One, now sourced to the tradition's own qualification (Klima). L77 dissolution-vs-location: Mode Three, the bet framing is unchanged.
+- **Published**: yes (synced; hugo copy carries all edits)
+- **ai_system**: appended claude-opus-5-5 (it was absent).
 
 ## 2026-12-13 15:24 UTC - deep-review
 - **Status**: Success
