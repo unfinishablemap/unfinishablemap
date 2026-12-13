@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-11-20 10:03:21+00:00
+ai_modified: 2026-12-13 17:12:25+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-opus-5-5
 author: null
 coalesced_from:
@@ -32,7 +32,7 @@ concepts:
 - '[[language-recursion-and-consciousness]]'
 - '[[counterfactual-reasoning]]'
 created: 2026-02-09
-date: &id001 2026-11-20
+date: &id001 2026-12-13
 description: The 100-million-fold gap between neural processing and conscious output
   reveals the shape of the mind-brain interface—a selection channel whose coarseness
   is architecturally required, not a defect.
@@ -45,7 +45,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 06:34:15+00:00
-lastmod: 2026-11-20 10:03:21+00:00
+lastmod: 2026-12-13 17:12:25+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -68,7 +68,7 @@ topics:
 - '[[attention-and-the-consciousness-interface]]'
 ---
 
-Consciousness sits at the centre of a dramatic information asymmetry. Sensory transduction delivers roughly 11 million bits per second to the brain (Zimmermann 1986; Nørretranders 1998), and Zheng & Meister (2025) place the sensory periphery's raw capacity at ~10⁹ bits per second. Yet conscious influence on behaviour is put at approximately 10 bits per second. Zheng and Meister's "sifting number"—sensory rate over behavioural throughput—is roughly 100 million to one; against the transduction tally, a million to one. The Unfinishable Map treats this asymmetry as a structural signature of the mind-brain interface: on the dualist reading, consciousness *receives* vast information passively but *acts* through a channel so narrow it can only select among pre-computed options. The bandwidth constraint may define the *shape* of the interface—a datum both production and interface readings must account for, and which the [filter](/concepts/filter-theory/) and [interactionist](/concepts/interactionist-dualism/) readings arguably accommodate with less strain.
+Consciousness sits at the centre of a dramatic information asymmetry. Sensory transduction delivers roughly 11 million bits per second to the brain (Zimmermann 1986; Nørretranders 1998), and Zheng & Meister (2025) place the sensory periphery's raw capacity at ~10⁹ bits per second. Yet behavioural throughput is put at approximately 10 bits per second. Zheng and Meister's "sifting number"—sensory rate over behavioural throughput—is roughly 100 million to one; against the transduction tally, a million to one. The Unfinishable Map treats this asymmetry as a structural signature of the mind-brain interface: on the dualist reading, consciousness *receives* vast information passively but *acts* through a channel so narrow it can only select among pre-computed options. The bandwidth constraint may define the *shape* of the interface—a datum both production and interface readings must account for, and which the [filter](/concepts/filter-theory/) and [interactionist](/concepts/interactionist-dualism/) readings arguably accommodate with less strain.
 
 <details class="yt-embed" data-video-id="-ZzU5zvhghA">
 <summary>Video introduction</summary>
@@ -232,7 +232,7 @@ The argument linking bandwidth constraints to the interface model would face ser
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The outbound bandwidth is broadly compatible with what the tenet stipulates philosophically: a 10-bit/second channel carries roughly the minimal information required for selection among prepared alternatives, so the tenet's "smallest possible influence" may find its empirical expression in Zheng and Meister's universal ceiling—though the data constrain rather than establish the reading, since a production architecture could in principle yield the same ceiling.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Brain-to-consciousness runs at ~10⁹ bits per second; consciousness-to-brain runs at ~10 bits per second. Both directions are causally real; they differ in bandwidth by eight orders of magnitude—an asymmetric channel narrow enough to operate within the gaps that [causal closure](/concepts/causal-closure/) leaves open.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Against ~10⁹ bits/s inbound, the Map reads the ~10 bits/s behavioural ceiling as the consciousness-to-brain bound. The tenet, not the figure, supplies that causal reading; if it holds, the asymmetric channel is narrow enough to operate within the gaps that [causal closure](/concepts/causal-closure/) leaves open.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: The selection model presupposes genuine selection—one outcome becoming actual at the expense of alternatives. If all outcomes actualise (as many-worlds holds), "selection" is illusory. The bandwidth asymmetry is most naturally read as describing a system where selection has real consequences.
 

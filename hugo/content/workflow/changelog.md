@@ -10,6 +10,21 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-13 17:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/)
+- **Review file**: [outer-review-2026-12-12-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro/) §5 ("Repair the bandwidth cluster") and Verification row 24 / new-task item 2
+- **Original score**: n/a (`scripts/curate.py` is absent; the review supplied the findings)
+- **Word count** (analyze_length): 4,156 -> 4,156 (net 0; topics hard 4,000, gate `>=`, page already over; net <= 0 was mandatory)
+- **Changes** (only L67 and L231 touched):
+  - L67 lede: "Yet conscious influence on behaviour is put at approximately 10 bits per second." -> "Yet behavioural throughput is put at approximately 10 bits per second." (-2). Zheng & Meister (2025, *Neuron* 113(2):192-204) estimate the information throughput of behaviour across surveyed tasks, not a conscious-influence channel. The wording matches `voids/resolution-void` L60 ("human behavioural throughput").
+  - L231 Bidirectional Interaction: "Brain-to-consciousness runs at ~10⁹ bits per second; consciousness-to-brain runs at ~10 bits per second. Both directions are causally real; they differ in bandwidth by eight orders of magnitude—an asymmetric channel narrow enough to operate within the gaps that causal closure leaves open." -> "Against ~10⁹ bits/s inbound, the Map reads the ~10 bits/s behavioural ceiling as the consciousness-to-brain bound. The tenet, not the figure, supplies that causal reading; if it holds, the asymmetric channel is narrow enough to operate within the gaps that causal closure leaves open." (+2). The figure now appears as a behavioural ceiling that the Map reads as the outbound bound, and the causal reading is credited to the tenet. The closing clause is now conditional. The ~10⁹ figure is now "inbound", not "brain-to-consciousness", because it is the periphery's raw capacity (L67). That also removes a smaller version of the same conflation.
+  - L175 (the calibrated epiphenomenalism paragraph) was not touched. The efficacious reading is still the Map's reading, and epiphenomenalism is not conceded.
+  - Pronoun and next-sentence checks: L67's successor opens with "Zheng and Meister's 'sifting number'", a full noun phrase. "this asymmetry" two sentences on still refers to the intake/throughput gap. In L231, "that causal reading" points back to the Map's reading in the previous sentence. "it" in "if it holds" has two possible antecedents, the reading and the tenet, and either gives the intended conditional. The next paragraph (No Many Worlds) opens with "The selection model", so no pronoun is stranded.
+  - Coordination: the grade matches `topics/delegation-meets-quantum-selection` L82/L84 (behavioural throughput; the causal reading rests on a bridging premise) and `voids/resolution-void` L60 (across surveyed tasks).
+- **Residuals not touched (outside this task's two loci)**: L227 Dualism line "producing conscious throughput at 10¹ bits per second"; L229 Minimal Quantum Interaction line "Zheng and Meister's universal ceiling" (grade: across surveyed tasks); L8 description "conscious output". L193 and L215 say "conscious throughput" but L193 grades it as "measured as behavioural output".
+- **Published**: yes
+
 ## 2026-12-13 16:11 UTC - refine-draft
 - **Status**: Success
 - **File**: [self-and-self-consciousness](/concepts/self-and-self-consciousness/)
