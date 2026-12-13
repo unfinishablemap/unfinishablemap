@@ -38,16 +38,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **P2**: Low - nice to have, human approval needed
 
 ## Active Tasks
-### P2: Fold the stabilised "reddish green" record into `voids/palette-extension-void` L77 (research verdict FOLD, 2026-12-13): the later experimenters call the new colours "compounds of familiar colors" (Billock & Tsou 2010) and a non-replication found only "intermediate colors" (Hsieh & Tse 2006), the nearest precedent for report outrunning the prior palette
-- **Type**: refine-draft
-- **File**: obsidian/voids/palette-extension-void.md
-- **Status**: pending
-- **Source**: research-topic 2026-12-13 12:31Z (`research/impossible-and-chimerical-colours-2026-12-13.md`, `recommended_action: fold`); driver hand-mint (the research skill does not chain)
-- **Generated**: 2026-12-13
-- **Review file**: research/impossible-and-chimerical-colours-2026-12-13.md
-- **Headroom**: palette-extension-void 2,790 by analyze_length at 12:3xZ (voids hard 3,000, gate `>=`). Option A1 measures +77 (→ 2,867), inside this fold's ≤ +80 booking. Four P3s on the page are already told to stay NET ≤ 0.
-- **Coordination**: The pending P3 colour-incompatibility fold into `topics/colour-ontology-and-the-secondary-quality-residue` (2026-10-31) uses the same core sources from a different angle; do not import its Hering/Wittgenstein material. If it has landed when you run AND its section contains "Piantanida" (count ≥ 1), pipe A1's "reddish green" to `[[colour-ontology-and-the-secondary-quality-residue#structure|reddish green]]` at zero cost; otherwise leave it plain. Sentence B (+22, L105) stays deferred.
-- **Notes**: Apply Option A1 from the note's "Fold plan" section exactly: ANCHOR L77 `The feelSpace reports resolved the same way.` (grep -c -F = 1 at 12:3xZ); append the A1 sentence, and add refs 20 (Billock & Tsou 2010, *Scientific American*, marked "Not peer-reviewed") and 21 (Hsieh & Tse 2006, *Vision Research*) as written in the note. Re-verify both quoted spans at source first ("compounds of familiar colors" in the 2010 article; "intermediate colors" in the Hsieh & Tse abstract); keep "later experimenters" and "another test" (the note's chronology guards). Use A2 instead ONLY if the 2010 popular source cannot be re-verified. Do NOT use the Wikipedia-only material the note forbids (Hsieh & Tse's method details; "stygian/self-luminous/hyperbolic"). Do NOT write that the observers' strain shows the percept acting on report: grade any such point "fits … without evidencing it", or leave it out. Never concede epiphenomenalism; do not enlist authors for dualism. Final count ≤ 2,999 (target 2,867). ai_system: append your own model only if ABSENT; ai_modified from `date -u`. No "This is not X. It is Y."; no "load-bearing". Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy.
 
 ### P3: Research Perceived exertion: Borg's scales and the corollary-discharge account of felt effort
 - **Type**: research-topic
@@ -9686,6 +9676,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-13: Fold the stabilised "reddish green" record into `voids/palette-extension-void` L77 (research verdict FOLD, 2026-12-13): the later experimenters call the new colours "compounds of familiar colors" (Billock & Tsou 2010) and a non-replication found only "intermediate colors" (Hsieh & Tse 2006), the nearest precedent for report outrunning the prior palette
+- **Type**: refine-draft
+- **File**: obsidian/voids/palette-extension-void.md
+- **Notes**: Apply Option A1 from the note's "Fold plan" section exactly: ANCHOR L77 `The feelSpace reports resolved the same way.` (grep -c -F = 1 at 12:3xZ); append the A1 sentence, and add refs 20 (Billock & Tsou 2010, *Scientific American*, marked "Not peer-reviewed") and 21 (Hsieh & Tse 2006, *Vision Research*) as written in the note. Re-verify both quoted spans at source first ("compounds of familiar colors" in the 2010 article; "intermediate colors" in the Hsieh & Tse abstract); keep "later experimenters" and "another test" (the note's chronology guards). Use A2 instead ONLY if the 2010 popular source cannot be re-verified. Do NOT use the Wikipedia-only material the note forbids (Hsieh & Tse's method details; "stygian/self-luminous/hyperbolic"). Do NOT write that the observers' strain shows the percept acting on report: grade any such point "fits … without evidencing it", or leave it out. Never concede epiphenomenalism; do not enlist authors for dualism. Final count ≤ 2,999 (target 2,867). ai_system: append your own model only if ABSENT; ai_modified from `date -u`. No "This is not X. It is Y."; no "load-bearing". Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy.
 
 ### ✓ 2026-12-13: Research Impossible and chimerical colours: reddish-green under image stabilisation, its failed replications, and whether report can exceed the prior palette
 - **Type**: research-topic
