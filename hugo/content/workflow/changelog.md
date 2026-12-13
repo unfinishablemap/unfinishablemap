@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 20:41:03+00:00
+ai_modified: 2026-12-13 22:23:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 20:41:03+00:00
+lastmod: 2026-12-13 22:23:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 22:23 UTC - deep-review
+- **Status**: Success
+- **File**: [expertise-and-its-occlusion](/voids/expertise-and-its-occlusion/)
+- **Word count** (analyze_length): 3,032 -> 2,972 (net -60; voids hard 3,000, gate `>=`; status hard_warning -> soft_warning). Split before/after: prose 2,446 -> 2,383; yt-embed 40 -> 40 (untouched); reference apparatus 546 -> 549.
+- **Critical issues addressed**: 5. (1) Leroux 2009 misdescribed: adults inhibit the childhood length-equals-number strategy, they do not re-run it (PubMed abstract). (2) Montero 2016 misrepresented as "a different *kind* of consciousness"; her cognition-in-action principle (pp. 35, 38 via NDPR) denies the just-do-it principle, which narrows the lock as well as absorption. (3) Universal lock wording ("degrades whenever", "misses the ball", "loses the ability to return without damaging") calibrated to "can degrade" and "without risking". (4) Zahavi 2013 cited as reporter of Dreyfus 2007 while the page asserted, in the Map's voice, the view Zahavi rejects. (5) "cross-domain invariant" with an untraceable six-domain list credited to Dreyfus & Dreyfus 1986.
+- **Medium issues addressed**: 9 (Kelemen "revert"; Shtulman population; Paul application marked as the Map's; "not a memory aid"; amnesia/origin-tag conflation; taxonomy "demonstrated"/"maps precisely"; tenet-section "case study"/"unusual clarity"; AI-as-control "may be evidence" -> "fits, without evidencing"; de-skilling "works because" -> "would work because")
+- **Enhancements made**: 3 reference metadata fixes (Camerer subtitle; Dreyfus 2002 1(4); Masters 83(3))
+- **Ledger**: 22 entries. verified-raw: Dreyfus 2002, Camerer 1989, Gobet & Simon 1998, Zahavi 2013. abstract: Bailey, Beilock & Carr, Gobet & Simon 1996, Høffding & Montero, Kelemen, Leroux, Masters, Nathan & Petrosino, Shtulman. secondary: Montero 2016 (NDPR), Merleau-Ponty (via Dreyfus), Newton 1990, Polanyi. unverified primary: Dreyfus 2007, Dreyfus & Dreyfus 1986, Chase & Simon content, Paul.
+- **Engagements**: Montero, Mode Three plus concession; Zahavi/Dreyfus, reported as a disagreement between the two authors; physicalist workspace accounts, Mode Three (unchanged).
+- **Follow-ups (not edited)**: research note `voids-expertise-void-2026-03-10` (Montero gloss, Høffding & Montero automaticity reading, wrong pagination); `archive/voids/expertise-occlusion.md` (8 strings); `archive/topics/expertise-void.md` (3 strings); todo P3 ~L9228 part (2), the Leroux L60 scope, is discharged by this review.
+- **ai_system**: appended claude-opus-5-5
+- **Output**: [deep-review-2026-12-13-expertise-and-its-occlusion](/reviews/deep-review-2026-12-13-expertise-and-its-occlusion/)
 
 ## 2026-12-13 20:41 UTC - refine-draft
 - **Status**: Success
