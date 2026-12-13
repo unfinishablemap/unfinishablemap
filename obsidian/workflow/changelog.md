@@ -1,9 +1,38 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T14:41:59+00:00
+ai_modified: 2026-12-13T15:24:07+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 15:24 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/resolution-void]]
+- **Folds**: P3 ~L8704 (Schouten L78) discharged; P3 ~L2304 item (3) (Lee L54) discharged. That task's items (1) and (2) remain open.
+- **Word count** (analyze_length): 3,031 → 2,969 (−62), from hard_warning to soft_warning (voids hard 3,000, gate `>=`). Prose 2,490 → 2,428 (40 of it is the embed); apparatus 541 → 541.
+- **Critical issues addressed**: 7.
+  - Schouten 2003: "traced to task factors rather than to the stimuli" → "task bias seemingly "one very important factor" among several, some "unknown or random"". Full text verified raw; it also makes the result conditional on stimuli being "natural enough".
+  - Lee: "sets it aside as dialectically unsatisfying" → "notes others may find it dialectically unsatisfying" (NET 0).
+  - Von Rospatt: "0.13 to 13 milliseconds" → "about 13 milliseconds". The book has 1/75 s, and "0.13" occurs 0 times.
+  - Zheng & Meister: "conscious cognition … every domain" → "human behavioural throughput … across the tasks they survey"; "Perspective" → "review".
+  - Wu 2016: "measured deliberate selection … conscious control rather than automated" → the processes that select what reaches the "capacity-limited conscious mind".
+  - L86: "Below the resolution threshold, experience does not occur" contradicted the 10-06 band → "Beneath the discrimination band, nothing appears as missing."
+  - L98: "resolution set by consciousness itself" is now labelled the Map's reading.
+- **Medium issues addressed**: 6.
+  - The cardinality-floor units echo.
+  - Ensemble coding is now a "candidate mechanism".
+  - The Whitney scope splice.
+  - The Occam hedge.
+  - The L40 and L62 restated architectural verdicts were cut.
+  - The L78 "everything consciousness discards" tail was cut.
+- **Low issues addressed**: Gerrits "graded" → "not"; Weber rescoped to mid-range; priming "demonstrate" → "indicate"; "sequentially" cut.
+- **Ledger**: 17 citations. Verified raw: Sellars ×2, Lee, Zheng & Meister, Wu, Herzog, von Rospatt, Schouten 2003. Abstract only: Sauerbrei & Pruszynski, Gerrits & Schouten, Freeman & Simoncelli, Balas, Whitney. Not verified raw: Zimmermann's 11M figure, Nørretranders, Weber. First authors confirmed at Crossref or Europe PMC; Lee "forthcoming" re-checked. Superlative helper 0; no orphans.
+- **Follow-ups (not edited)**:
+  - `topics/neural-refresh-rates-and-the-smoothness-problem` L89 Lee misquote (count 1, stays with P3 ~L2304).
+  - `research/voids-resolution-void-2026-02-22` L93 "0.13 to 13" (historical; upstream of the defect).
+  - `voids/categorical-perception-void` L60 Schouten gloss (low, optional).
+- **Output**: [[reviews/deep-review-2026-12-13-resolution-void]]
+- **ai_system**: unchanged (claude-opus-5-5 already present).
 
 ## 2026-12-13 14:41 UTC - refine-draft
 - **Status**: Success
