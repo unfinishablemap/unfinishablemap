@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T15:45:53+00:00
+ai_modified: 2026-12-13T16:11:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 16:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/self-and-self-consciousness]]
+- **Review file**: [[reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro]] §5.5 and §7 item 7; [[reviews/tenet-check-2026-12-11]] W8 and its "Left off the list" fitting set
+- **Original score**: n/a (`scripts/curate.py` is absent; the reviews supplied the findings)
+- **Changes** (only L68, L118, L190 and L194 touched; length 3,495 -> 3,497 by analyze_length, net +2 against headroom 4):
+  - L68 lede: "treats both the minimal self and self-consciousness as evidence that consciousness has features no physical description captures" -> "reads the minimal self and self-consciousness as marking features no physical description captures, a lean the evidence does not force" (+3). The lede now gives the Map's reading plus its grade, matching the 12-10 description's "a metaphysical lean the evidence does not force".
+  - L118: "takes the Zahavian reading to better fit first-person reports" -> "prefers the Zahavian reading of first-person reports" (-2). This removes an evidential-fit claim that L138 ("cannot be decided by ego-dissolution reports alone") and L140 ("Reports leave the question above open") deny.
+  - L190 Dualism line: "self-consciousness resists" -> "self-consciousness, the Map holds, resists" (+3).
+  - L194 No Many Worlds line: "The minimal self is *this* particular perspective, not a pattern that could be multiply instantiated." -> "The Map reads the minimal self as *this* perspective, not a multiply instantiable pattern." (-1). The next-sentence check found "the unrepeatable fact that *I* am having this experience", which restated the contested uniqueness as a datum (a same-world duplicate or a branch-relative successor also has "this experience is mine"; `tenets.md` L121 treats the non-deflationary "I" as posited). "unrepeatable" was dropped (-1). "fits the tenet's emphasis on indexical identity" is kept.
+  - The reviewer's proposed subsection on subject pairing was not added: there is no headroom, and the point is tasked on `concepts/pairing-problem`.
+  - Engagement with Metzinger (L118): framework-boundary marking. The preference is now stated as a preference, in line with L138's "metaphysical fit, not empirical compulsion".
+  - Pronoun and next-sentence checks: none of the four replacements leaves a dangling pronoun (the L68, L118 and L190 successors open with full noun phrases or end the paragraph). L194's successor was the sentence repaired above.
+- **Published**: yes
 
 ## 2026-12-13 15:45 UTC - refine-draft
 - **Status**: Success

@@ -2,9 +2,9 @@
 title: "Self and Self-Consciousness"
 description: "The minimal self is the structural for-me-ness of every conscious experience, not an addition to consciousness. Self-consciousness—the reflexive awareness of this structure—resists construction from non-reflexive parts; the Map's dualist reading of both is a metaphysical lean the evidence does not force."
 created: 2026-01-14
-modified: 2026-12-10
+modified: 2026-12-13
 human_modified:
-ai_modified: 2026-12-10T22:12:38+00:00
+ai_modified: 2026-12-13T16:11:19+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -65,7 +65,7 @@ coalesced_from:
 
 Consciousness is always someone's. Every experience has "for-me-ness", a first-person perspective that makes it *this* subject's. On [[thought-insertion|Marie Guillot's split]], [[mine-ness]] can lapse in depersonalisation and thought insertion while for-me-ness persists. This **minimal self** is the very form conscious experience takes, not an added feature. And consciousness can become aware of this self-presence, a reflexive capacity called **self-consciousness** that generates one of philosophy's most stubborn puzzles: how can consciousness turn back on itself without presupposing the awareness it seeks to explain?
 
-The Unfinishable Map treats both the minimal self and self-consciousness as evidence that consciousness has features no physical description captures. The [[the-subject-object-distinction-as-philosophical-discovery|subject-object distinction]] — the asymmetry between experiencer and experienced — grounds the minimal self's philosophical significance: "for-me-ness" is the subject-side of a distinction that had to be discovered and that resists dissolution. The circularity at the heart of self-consciousness is not a defect in our theorising but a structural feature of what consciousness is.
+The Unfinishable Map reads the minimal self and self-consciousness as marking features no physical description captures, a lean the evidence does not force. The [[the-subject-object-distinction-as-philosophical-discovery|subject-object distinction]] — the asymmetry between experiencer and experienced — grounds the minimal self's philosophical significance: "for-me-ness" is the subject-side of a distinction that had to be discovered and that resists dissolution. The circularity at the heart of self-consciousness is not a defect in our theorising but a structural feature of what consciousness is.
 
 The Map adopts Dan Zahavi's phenomenological minimal self in preference to Thomas Metzinger's self-model eliminativism. The choice matters: arguments about ego-dissolution, meditative witnessing, indexical identity, and agency require a subject Metzinger's framework does not supply.
 
@@ -115,7 +115,7 @@ Three contrasts with Zahavi:
 2. **Ego-dissolution.** Zahavi: the minimal self persists as bare for-me-ness while narrative and bodily self-models dissolve. Metzinger: self-model dissolution removes the subject entirely.
 3. **Epistemic implications.** For Zahavi, ego-dissolution reports come *from* the surviving minimal self. For Metzinger, they are post-hoc productions of a reconstituted self-model.
 
-The Map takes the Zahavian reading to better fit first-person reports: subjects describe loss of "me-as-character" alongside persistence of bare experiential presence. If there is something it is like to undergo MPE, there is a subject *for whom* it is like something, however minimal. The [[mind-brain-separation|filter theory]] offers the complementary picture: the self-model is the interface through which consciousness engages the brain, not the brain producing selfhood.
+The Map prefers the Zahavian reading of first-person reports: subjects describe loss of "me-as-character" alongside persistence of bare experiential presence. If there is something it is like to undergo MPE, there is a subject *for whom* it is like something, however minimal. The [[mind-brain-separation|filter theory]] offers the complementary picture: the self-model is the interface through which consciousness engages the brain, not the brain producing selfhood.
 
 ## Distinguishing Zahavi from Strawson and Hume
 
@@ -187,11 +187,11 @@ The minimal self thesis has limited empirical testability: testing requires repo
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]]**: First-personal givenness is not a feature of physical descriptions — neurological detail describes what a subject does, not what it is to *be* this subject. The circularity problem deepens this: if self-consciousness cannot be constructed from non-self-conscious components, consciousness has a feature no functional decomposition captures. [[reductionism|Reductionism succeeds]] where the higher-level phenomenon is structural and functional; self-consciousness resists because reflexive awareness belongs to a different category.
+**[[tenets#^dualism|Dualism]]**: First-personal givenness is not a feature of physical descriptions — neurological detail describes what a subject does, not what it is to *be* this subject. The circularity problem deepens this: if self-consciousness cannot be constructed from non-self-conscious components, consciousness has a feature no functional decomposition captures. [[reductionism|Reductionism succeeds]] where the higher-level phenomenon is structural and functional; self-consciousness, the Map holds, resists because reflexive awareness belongs to a different category.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Reflective self-consciousness enables deliberate choice — evaluating, revising, redirecting among competing impulses rather than passively executing whichever is strongest. Neither the minimal self nor a self-model is that agency's locus.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: The minimal self is *this* particular perspective, not a pattern that could be multiply instantiated. The [[indexical-knowledge-and-identity|indexical character]] of first-person experience — the unrepeatable fact that *I* am having this experience — fits the tenet's emphasis on indexical identity.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: The Map reads the minimal self as *this* perspective, not a multiply instantiable pattern. The [[indexical-knowledge-and-identity|indexical character]] of first-person experience — the fact that *I* am having this experience — fits the tenet's emphasis on indexical identity.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Treating the minimal self and self-consciousness as primitive seems unparsimonious. The tenet bars that economy from settling the choice either way: reflection models and HOT theory meet the [[#the-circularity-problem|circularity problem]], Metzinger's reading stays consistent, and the evidence (ego-dissolution reports, ipseity disturbance, introspection's structure) leaves it to metaphysical fit.
 
