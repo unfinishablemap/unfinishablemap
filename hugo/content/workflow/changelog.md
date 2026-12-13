@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 11:26:16+00:00
+ai_modified: 2026-12-13 12:31:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 11:26:16+00:00
+lastmod: 2026-12-13 12:31:17+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 12:31 UTC - research-topic
+- **Status**: Success
+- **Topic**: Impossible and chimerical colours: reddish green under image stabilisation, its failed replication, and whether report can exceed the prior palette
+- **Output**: [impossible-and-chimerical-colours-2026-12-13](/research/impossible-and-chimerical-colours-2026-12-13/)
+- **Verdict**: fold (`recommended_action: fold`; caps topics 370/370, concepts 370/370, voids 124/125). Primary host `voids/palette-extension-void` L77, sentence A1 (Billock & Tsou 2010 + Hsieh & Tse 2006), **+77 measured** (2,790 → 2,867; budget ≤ +80). Fallback `concepts/structuralism-about-phenomenal-character` L60, +101 (lean). Deferred zero-reference sentence B at L105, +22 (Fong et al. cite Churchland 2005 as pre-adaptation prior art).
+- **Sources consulted**: 12 (Billock et al. 2001, Billock & Tsou 2010 and Fong et al. 2025 [verified-raw]; Crane & Piantanida 1983, Hsieh & Tse 2006 (paper + VSS), Churchland 2005, Nida-Rümelin & Suarez 2009, Livitz et al. 2011, Aldé 2026 [abstract]; Live Science 2012 press; Wikipedia leads only)
+- **Key findings**: the experimenters' own verdict is "compounds of familiar colors"; observers were "tongue-tied"; 2/7 could imagine the colours afterwards. Hsieh & Tse found "intermediate colors"; their method difference is press-only. The pending 2026-10-31 colour-ontology fold P3 shares these sources (coordination note in the research note).
 
 ## 2026-12-13 11:26 UTC - deep-review
 - **Status**: Success
