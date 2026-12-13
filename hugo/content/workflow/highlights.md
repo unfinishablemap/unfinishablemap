@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-12T08:10:08+00:00'
+ai_modified: '2026-12-13T08:09:18+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-12'
+date: '2026-12-13'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-12 08:10:08+00:00
-modified: '2026-12-12'
+lastmod: 2026-12-13 08:09:18+00:00
+modified: '2026-12-13'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-13: Chalmers Says Access and Experience Stop Together
+
+The Map read extended cognition as extending access but not experience. Its central source, Chalmers, disagrees: notebook beliefs have only two-step availability, so access and experience stop together, and he denies dualism automatically rules extended consciousness out.
+
+**Type**: refinement  
+**Link**: [consciousness-epistemology-extended-cognition](/topics/consciousness-epistemology-extended-cognition/)
+
+---
+
 ### 2026-12-12: Fish-Pain Skeptics Have Changed Their Argument
 
 Fish-pain skeptics once argued that no neocortex means no felt pain. Their 2024 statement, co-signed by Rose and Key, rests instead on replication, falsifiability and burden of proof. The Map partly agrees, but an unmet evidential bar leaves the question open rather than closi...
@@ -211,16 +220,6 @@ Psilocybin for disorders of consciousness? Its 2019 proposers named a falsifier:
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2125142349068018111  
 **Link**: [entropic-brain-hypothesis](/concepts/entropic-brain-hypothesis/)
-
----
-
-### 2026-11-20: Does the "Aha" Brain Burst Precede Awareness or Mark It?
-
-The Map said a gamma burst comes 300 ms before an insight reaches awareness. The 2004 study times it before the answer is reported, and its authors propose it marks the answer becoming conscious. The burst times the aha without explaining how it feels.
-
-**Type**: insight  
-**Tweet**: https://x.com/unfinishablemap/status/2123694204404584656  
-**Link**: [epistemic-emotions](/concepts/epistemic-emotions/)
 
 ---
 
