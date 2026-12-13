@@ -503,3 +503,31 @@
   subject_title: Full-site audit
   subject_articles: []
   subject_source: reuse:pending-reviews:outer-review-2026-12-12-chatgpt-5-6-sol-pro.md
+- service: claude
+  conversation_url: https://claude.ai/chat/d8d70927-01dc-4bd4-a4c3-491bf4447cb9
+  commissioned_at: '2026-12-13T03:12:24.886164+00:00'
+  prompt_summary: Hostile-referee audit of voids/palette-extension-void
+  target_filename: outer-review-2026-12-13-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair referee and audit one article from
+    The Unfinishable Map (https://unfinishablemap.org), a site that argues for interactionist
+    dualism: "The Palette Extension Void", https://unfinishablemap.org/voids/palette-extension-void/
+    (last substantively modified 2026-12-05). The article argues that the sensory
+    palette can be extended (Mancuso et al. 2009 gene therapy in squirrel monkeys,
+    the feelSpace compass belt, the Fong et al. 2025 "Oz"/olo laser-stimulation result)
+    but that no available instrument can certify the addition as a genuinely new quality.
+    Verify every citation and quotation against the primary sources, test whether
+    its empirical readings are accurate, and look for missed counterarguments, tenet-protective
+    bracketing, overstated conclusions, and stale references. Also assess its integration
+    with the neighbouring Map articles it links to. The site changelog is at https://unfinishablemap.org/workflow/changelog/
+    and should be consulted, because search indexes may lag recent edits. End your
+    report with a list of concrete potential improvements to specific articles and
+    to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit palette-extension-void
+  subject_articles:
+  - voids/palette-extension-void.md
+  subject_source: fallback:recent-aged
