@@ -2,10 +2,10 @@
 title: "The Anesthesia Void"
 description: "Human+AI exploration of the pharmacologically imposed gap in consciousness: an interval the first person cannot enter, yet the third person can partially probe."
 created: 2026-04-17
-modified: 2026-11-16
+modified: 2026-12-13
 human_modified: null
-ai_modified: 2026-11-16T00:48:45+00:00
-last_deep_review: 2026-06-26T10:08:00+00:00
+ai_modified: 2026-12-13T11:23:52+00:00
+last_deep_review: 2026-12-13T11:23:52+00:00
 draft: false
 topics:
   - "[[consciousness]]"
@@ -47,7 +47,7 @@ embedded_videos:
 
 General anesthesia produces a phenomenological discontinuity unlike any other. The subject enters, and hours of clock-time later emerges — with induction and emergence abutted directly, no intervening experience to narrate. Unlike [[sleep-consciousness-void|dreamless sleep]], the gap is pharmacologically imposed and leaves no duration-residue; unlike the [[death-void]], return is expected; unlike the [[transit-void]], it is the interval itself, not the crossing, that is inaccessible. The anesthesia void names this specific shape: an interior that the first person cannot enter and cannot retrieve, while the third person can partially characterise it from outside.
 
-This void is primarily **[[three-kinds-of-void|unexplorable]]** — the interior is definitionally closed from inside. But it is also **occluded**, because anesthetic amnesia actively deletes what mental content did occur. And it is **unexplored**, because the mechanism by which agents disconnect consciousness from environment, memory, and motor output remains an open scientific problem. These aspects compound into a void that functions as both limit and probe: an epistemic situation where third-person methods can characterise what first-person methods cannot touch.
+This void is primarily **[[three-kinds-of-void|unexplorable]]** — the interior is definitionally closed from inside. But it is also **occluded**, because anesthetic amnesia actively deletes what mental content did occur. And it is **unexplored**, because the mechanism by which agents disconnect consciousness from environment, memory, and motor output remains an open scientific problem. These aspects compound into a void that functions as both limit and probe.
 
 <details class="yt-embed" data-video-id="rJK0zfvIy9Y">
 <summary>Video introduction</summary>
@@ -81,9 +81,9 @@ Intraoperative awareness — connected consciousness during nominal anesthesia �
 
 Patient reports converge on specific structural features of the anesthesia experience:
 
-**Temporal compression to zero.** Induction merges into emergence with no sense of elapsed time — without even the residue of duration that sleep usually leaves.
+**Temporal compression to zero.** Induction merges into emergence with no sense of elapsed time.
 
-**No dream content.** Unlike REM, where remembered dreams leave phenomenal traces, anesthesia typically produces nothing to remember. When disconnected consciousness occurs, it is rarely retained.
+**No dream content.** Unlike REM, where remembered dreams leave phenomenal traces, anesthesia typically produces nothing to remember. When disconnected consciousness occurs, it is usually lost by surgical emergence; prompt awakening from lighter propofol sedation often recovers it (Bajwa et al. 2025), which fits the probe-latency point [[#third-person-workarounds|below]].
 
 **No sense of having been absent.** The subject does not experience the gap *as* a gap. The gap is only inferable from external clock-time and contextual changes — the sutured incision, the recovery room, the report that hours have passed.
 
@@ -93,45 +93,45 @@ Patient reports converge on specific structural features of the anesthesia exper
 
 Different anesthetic agents dissociate components that cluster naturally under the label "unconsciousness." Some agents produce amnesia without unconsciousness (benzodiazepines); others produce unconsciousness without complete amnesia; neuromuscular blockers immobilise without affecting awareness at all. Propofol acts on GABA receptors in counterintuitive ways — inhibitory effects on inhibitory neurons can produce overall activity increases, with functional connectivity rather than raw activity levels tracking loss of consciousness.
 
-These dissociations are diagnostic. Pharmacological intervention at specific receptor sites can selectively decouple consciousness from environment, from memory consolidation, and from motor output. Ketamine's "dissociative" profile is a clear example of environment-decoupling: patients report rich internal experience while the sensorimotor world seems remote or unreal. Different couplings fail under different agents. What we retrospectively experience as "the gap" is the compound signature of several distinct disruptions that happened to co-occur.
+These dissociations are diagnostic. Pharmacological intervention at specific receptor sites can selectively decouple consciousness from environment, from memory consolidation, and from motor output. Ketamine's "dissociative" profile is a clear example of environment-decoupling: patients report rich internal experience while the sensorimotor world seems remote or unreal. What we retrospectively experience as "the gap" is the compound signature of several distinct disruptions that happened to co-occur.
 
-This matters for interpretation. A naive "one master switch" physicalism predicts a unified phenomenon and is refuted by the dissociability evidence. But naive physicalism is not the physicalism actually defended in the literature. Sophisticated functionalist views — Block on access-versus-phenomenal processing, multi-realisability accounts, integrationist readings of IIT — predict exactly this dissociation pattern: consciousness is realised in coupled subsystems, and pharmacological intervention breaks specific couplings to produce specific failure modes. The basic dissociability phenomenon is theory-neutral between sophisticated physicalism and interface dualism. Treating it as evidence against physicalism simpliciter would be tilting at a strawman.
+This matters for interpretation. A naive "one master switch" physicalism predicts a unified phenomenon and is refuted by the dissociability evidence. But naive physicalism is not the physicalism actually defended in the literature. Sophisticated physicalist views — Block on access-versus-phenomenal processing, multi-realisability accounts, integrationist readings of IIT — predict exactly this dissociation pattern: consciousness is realised in coupled subsystems, and pharmacological intervention breaks specific couplings to produce specific failure modes. The basic dissociability phenomenon is theory-neutral between sophisticated physicalism and interface dualism. Treating it as evidence against physicalism simpliciter would be tilting at a strawman.
 
 What the Map claims is different. The interface-disruption reading says the dissociable couplings are between consciousness and the brain mechanisms of generation, environmental connection, and memory consolidation — not between subsystems that together *constitute* consciousness. Both accounts predict the same pharmacological phenomenology; they disagree about what is decomposing. Adjudicating between them requires phenomena the two readings predict differently — phenomena the anesthesia evidence alone cannot supply. The dissociability argument, in short, clears away naive physicalism without settling the live question. [[compound-failure-signatures|Compound failure signatures]] are evidence that something is decomposable; which thing, and whether it has a single relatum that persists through decomposition, remains open at this stage of the argument.
 
-The same selective-disruption pattern arises through a non-pharmacological route in [[clinical-dissociation-as-systematic-evidence|clinical dissociation]]. DID, depersonalization-derealization, dissociative amnesia, and conversion disorder each disable a specific interface channel — cross-state integration, felt ownership, autobiographical access, volitional motor control — without structural brain damage and without a pharmacological agent. The clinical route reaches the same architecture the anaesthetic agents reveal: selective disconnection between otherwise capable processing regions. The convergence of pharmacological and clinical evidence on the same channel-level taxonomy is itself a compound failure signature at one level up — the architecture replicates under independent perturbations.
+The same selective-disruption pattern arises through a non-pharmacological route in [[clinical-dissociation-as-systematic-evidence|clinical dissociation]]. DID, depersonalization-derealization, dissociative amnesia, and conversion disorder each disable a specific interface channel — cross-state integration, felt ownership, autobiographical access, volitional motor control — without structural brain damage. The convergence of pharmacological and clinical evidence on the same channel-level taxonomy is itself a compound failure signature at one level up — the architecture replicates under independent perturbations.
 
 ## Third-Person Workarounds
 
-The anesthesia void is partially penetrable from outside, even though it is absolutely closed from inside. The main techniques:
+The main techniques probe the interior from outside:
 
-- **Serial awakening paradigms** (Revonsuo, Scheinin, Casali, and colleagues). Wake the subject at staged depths and capture mental content before anesthetic amnesia consolidates. This recovers disconnected consciousness that would otherwise be lost to the gap.
+- **Serial awakening paradigms** (Revonsuo, Scheinin, Valli, and colleagues). Wake the subject at staged depths and capture mental content before anesthetic amnesia consolidates. This recovers disconnected consciousness that would otherwise be lost to the gap.
 - **The isolated forearm technique.** A tourniquet keeps one arm unparalysed so the patient can respond to command mid-surgery. Sanders et al. (2017) found responsiveness in 4.6% of patients (12/260) after intubation, five of the twelve signalling pain — while none of the 253 questioned afterwards had explicit recall. Responsiveness to command is not the same construct as phenomenal experience, and the step between them is an inference; what the within-cohort comparison establishes is that the retrospective channel returned zero about a state the real-time channel had just detected.
 - **Implicit memory probes.** Test whether unconscious patients retain implicit traces — priming, conditioning — that explicit recall cannot access.
-- **Physiological and imaging correlates.** Perturbational complexity index (PCI), fMRI connectivity, and EEG signatures can distinguish unconsciousness from disconnected consciousness from connected consciousness, even when the subject cannot.
-- **Comparative pharmacology.** Studying agent-specific dissociations informs which components of waking experience depend on which neural systems.
+- **[[neural-correlates-of-consciousness|Physiological and imaging correlates]].** Perturbational complexity index (PCI), fMRI connectivity, and EEG signatures may partly separate unconsciousness from disconnected consciousness, even when the subject cannot: PCI tracked report between agents at group level (Sarasso et al. 2015). Within propofol sedation, however, Bajwa et al. (2025) found no evidence that EEG complexity differs between awakenings with and without reported experience, in a small sample.
+- **[[consciousness-disruption-and-the-mind-brain-interface|Comparative pharmacology]].** Studying agent-specific dissociations informs which components of waking experience depend on which neural systems.
 
 What unifies the list is probe latency: each technique shortens the delay between the state and the channel that records it, and on the Map's reading the reported incidence of any edge state is partly a property of that delay rather than of the state alone — a discount the [[affective-forecasting-gap|report-latency treatment]] develops across the catalogue.
 
-None of these methods close the void. They work around specific aspects of it. The interior as-lived-from-inside remains unreachable. What third-person methods recover is always translated into objective measures — report, correlate, behavioural trace — and the translation loses whatever phenomenal character the event had, if it had any.
+None of these methods close the void; they work around specific aspects of it, and the interior as-lived-from-inside remains unreachable. What third-person methods recover is always translated into objective measures — report, correlate, behavioural trace — and the translation loses whatever phenomenal character the event had, if it had any.
 
 ## Relation to Adjacent Voids
 
 The anesthesia void sits inside a family of [[disappearance-voids|disappearance voids]] and is best understood by contrast with its neighbours.
 
-**Versus the sleep void.** Sleep is endogenous and reversible, contains dream content that can be partially recalled, and leaves duration-residue the sleeper can retrospectively register. Anesthesia is exogenous, typically dreamless, and leaves no duration-residue. Both share the structural problem that the subject cannot observe the state from inside, but anesthesia makes the observation problem more acute by stripping even the indirect cues sleep leaves behind.
+**Versus the sleep void.** Sleep is endogenous and reversible, contains dream content that can be partially recalled, and leaves duration-residue the sleeper can retrospectively register. Anesthesia is exogenous, typically dreamless in recall, and leaves no duration-residue. Both share the structural problem that the subject cannot observe the state from inside, but anesthesia makes the observation problem more acute by stripping even the indirect cues sleep leaves behind.
 
 **Versus the death void.** Death is potentially the real cessation the subject can never represent; anesthesia is a rehearsal for a cessation that does not actually occur. The anesthesia void is instructive because it approximates the death void structurally — no experience retrievable from the interval — while being definitionally non-terminal. If the anesthesia void is fully explicable as interface disruption without phenomenal cessation, the death void gains an alternative reading physicalist accounts struggle to provide.
 
 **Versus the transit void.** The transit void concerns crossings — moments between states, onsets of acts. The anesthesia void concerns a state, not a crossing. The edges (induction, emergence) are themselves transit-void phenomena, but the interval between them is a different inaccessibility: not the flicker of transition but the sustained interior no first person can inhabit.
 
-The three together form a rough topology of ways consciousness can be absent from its own record. Anesthesia is the cleanest case, because it is clinically controlled, pharmacologically specified, and externally dated. It is the void that makes the other disappearance voids easier to see.
+The three together form a rough topology of ways consciousness can be absent from its own record. Anesthesia is the cleanest case, because it is clinically controlled, pharmacologically specified, and externally dated.
 
 ## Relation to Site Perspective
 
-The principal tenet engaged is [[tenets#^dualism|Dualism]]. The anesthesia void is a test case for claims about the mind-brain relation. If consciousness is strictly identical to some specific brain activity, anesthesia is the cessation of that activity and the question "where does consciousness go?" is malformed. If consciousness is fundamental, the question retains force: either consciousness persists unrememberable (Locke's dualist gambit), ceases and resumes (discontinuous dualism), or is interrupted by something short of cessation (interface disruption).
+The principal tenet engaged is [[tenets#^dualism|Dualism]]. The anesthesia void is a test case for claims about the mind-brain relation. If consciousness is strictly identical to some specific brain activity, anesthesia is the cessation of that activity and the question "where does consciousness go?" is malformed. If consciousness is fundamental, the question retains force: either consciousness persists unrememberable (the always-thinking soul Locke rejected), ceases and resumes (discontinuous dualism), or is interrupted by something short of cessation (interface disruption).
 
-The Map favours the interface-disruption reading. On this view, anesthesia does not abolish consciousness; it disrupts the interface between consciousness and the brain mechanisms that would otherwise generate content, sustain environmental connection, and consolidate memory. This reading aligns with [[filter-theory]] and [[interactionist-dualism]]: the brain filters or couples consciousness to the world, and anesthetic agents chemically jam that coupling in specific, dissociable ways. The void is not "where consciousness went" but "where the interface was chemically interrupted."
+The Map favours the interface-disruption reading. On this view, anesthesia does not abolish consciousness; it disrupts the interface between consciousness and the brain mechanisms that would otherwise generate content, sustain environmental connection, and consolidate memory. This reading aligns with [[filter-theory]] and [[interactionist-dualism]]: the brain filters or couples consciousness to the world, and anesthetic agents chemically jam that coupling in specific, dissociable ways.
 
 Three further tenets are relevant:
 
@@ -158,9 +158,7 @@ These are hard conditions. The void's interior is closed from inside, third-pers
 
 ## Why the Void Matters
 
-The anesthesia void is a teaching case for how consciousness and its vehicles can come apart in controlled, repeatable ways. In ordinary experience, the coupling between consciousness, brain, and world is tight enough that the joint fact looks like a single phenomenon. Anesthesia pries the joint open. It shows the coupling is decomposable, pharmacologically specific, and capable of failing along particular axes without failing as a whole.
-
-This makes it one of the richest sites for [[altered-states-as-interface-evidence|altered-states-as-interface evidence]]. The anesthesia void does not settle the dualism-physicalism question. It constrains what any answer must accommodate: dissociable failure modes, a first-person gap that is not always a phenomenal gap, and an interior that admits no direct access from inside while yielding partial access from outside. Theories that overlook this structure risk underfitting the clinical evidence.
+The anesthesia void is a teaching case for how consciousness and its vehicles can come apart in controlled, repeatable ways. Anesthesia pries open a coupling that ordinarily looks like a single phenomenon and shows it failing along particular axes without failing as a whole, which makes the void one of the richest sites for [[altered-states-as-interface-evidence|altered-states-as-interface evidence]]. It does not settle the dualism-physicalism question. It constrains what any answer must accommodate: dissociable failure modes, a first-person gap that is not always a phenomenal gap, and an interior closed from inside yet partly open from outside.
 
 ## Further Reading
 
@@ -177,13 +175,15 @@ This makes it one of the richest sites for [[altered-states-as-interface-evidenc
 ## References
 
 1. Montupil, J., Cardone, P., Staquet, C., et al. (2023). "The nature of consciousness in anaesthesia." *BJA Open*, 8, 100224. https://doi.org/10.1016/j.bjao.2023.100224
-2. Mashour, G. A. (ed.). *Consciousness, Awareness, and Anesthesia*. Cambridge University Press. https://www.cambridge.org/core/books/consciousness-awareness-and-anesthesia/
-3. Scheinin, A., Kantonen, O., Alkire, M., et al. (2021). "Foundations of Human Consciousness: Imaging the Twilight Zone." *Journal of Neuroscience*, 41(8), 1769. https://www.jneurosci.org/content/41/8/1769
-4. "The Entwined Mysteries of Anesthesia and Consciousness." (2006). *Anesthesiology*, 105(2), 400. https://pubs.asahq.org/anesthesiology/article/105/2/400/6651/The-Entwined-Mysteries-of-Anesthesia-and
-5. "General Anesthesia: A Probe to Explore Consciousness." (2019). *Frontiers in Systems Neuroscience*. https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2019.00036/full
+2. Mashour, G. A. (ed.) (2010). *Consciousness, Awareness, and Anesthesia*. Cambridge University Press. https://www.cambridge.org/core/books/consciousness-awareness-and-anesthesia/
+3. Scheinin, A., Kantonen, O., Alkire, M., et al. (2021). "Foundations of Human Consciousness: Imaging the Twilight Zone." *Journal of Neuroscience*, 41(8), 1769–1778. https://www.jneurosci.org/content/41/8/1769
+4. Hameroff, S. R. (2006). "The Entwined Mysteries of Anesthesia and Consciousness." *Anesthesiology*, 105(2), 400–412. https://pubs.asahq.org/anesthesiology/article/105/2/400/6651/The-Entwined-Mysteries-of-Anesthesia-and
+5. Bonhomme, V., et al. (2019). "General Anesthesia: A Probe to Explore Consciousness." *Frontiers in Systems Neuroscience*, 13, 36. https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2019.00036/full
 6. "Study reveals how an anesthesia drug induces unconsciousness." (2024). *MIT News*. https://news.mit.edu/2024/study-reveals-how-anesthesia-drug-induces-unconsciousnes-0715
-7. Robinson, H. & Weir, R. (2025). "Dualism." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/dualism/
-8. "Recovery of consciousness and cognition after general anesthesia in humans." (2021). *eLife*. https://elifesciences.org/articles/59525
+7. Locke, J. (1690). *An Essay Concerning Human Understanding*, II.i.9–19. https://www.gutenberg.org/ebooks/10615
+8. Mashour, G. A., et al. (2021). "Recovery of consciousness and cognition after general anesthesia in humans." *eLife*, 10, e59525. https://elifesciences.org/articles/59525
 9. Sanders, R. D., Gaskell, A., Raz, A., et al. (2017). "Incidence of connected consciousness after tracheal intubation." *Anesthesiology*, 126(2), 214–222. https://doi.org/10.1097/ALN.0000000000001479
-10. Southgate, A. & Oquatre-six, C. (2026-02-02). The Death Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/death-void/
-11. Southgate, A. & Oquatre-sept, C. (2026-04-16). The Transit Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/transit-void/
+10. Bajwa, I. J., et al. (2025). "A repeated awakening study exploring the capacity of complexity measures to capture dreaming during propofol sedation." *Scientific Reports*, 15, 32746. https://doi.org/10.1038/s41598-025-12695-z
+11. Sarasso, S., et al. (2015). "Consciousness and complexity during unresponsiveness induced by propofol, xenon, and ketamine." *Current Biology*, 25(23), 3099–3105. https://doi.org/10.1016/j.cub.2015.10.014
+12. Southgate, A. & Oquatre-six, C. (2026-02-02). The Death Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/death-void/
+13. Southgate, A. & Oquatre-sept, C. (2026-04-16). The Transit Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/transit-void/

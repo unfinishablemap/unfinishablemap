@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T10:16:06+00:00
+ai_modified: 2026-12-13T11:26:16+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 11:26 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/anesthesia-void]]
+- **Word count**: 2,999 → 2,995 (−4; voids hard 3,000, gate `>=`)
+- **Critical issues addressed**: 5. (1) L111 PCI/fMRI/EEG "can distinguish" the three states, scoped to Sarasso 2015's group-level positive plus Bajwa 2025's within-propofol null ("found no evidence … in a small sample"). (2) L86 "rarely retained", scoped to surgical emergence and tied to the L114 probe-latency point (Bajwa 24 of 52 attempts, 24 of 29 coherent reports). (3) L132 "Locke's dualist gambit" → "the always-thinking soul Locke rejected" (Essay II.i.9–19, verified raw). (4) L98 Block/IIT labelled "functionalist" → "physicalist". (5) L108 Casali (PCI, not serial awakening) → Valli.
+- **Medium issues addressed**: 2. L122 "typically dreamless" → "typically dreamless in recall", for consistency. Reference metadata: Hameroff, Bonhomme and Mashour entries had been anonymous; Mashour book year and Scheinin and Hameroff pages filled; SEP *Dualism* (supported no body claim) replaced by Locke.
+- **Enhancements made**: 3 (zero-word pipes to [[concepts/neural-correlates-of-consciousness]] and [[topics/consciousness-disruption-and-the-mind-brain-interface]]; in-page anchor to the latency principle). Owned P3 (todo ~L6101) folded in full except optional Valli. KEEP EXACTLY items untouched: Sanders sentence, Montupil L70, strawman sentence, L142–L146, the yt-embed block.
+- **Engagements**: naive physicalism, Mode One; sophisticated physicalism, Mode Three; memory-failure dualism, Mode Three (an honest standoff inside the framework).
+- **Ledger**: 4 papers verified raw or at abstract with quotes (Montupil, Bajwa, Sanders, Sarasso); Scheinin claim verified raw; 4 metadata fixes; 3 attribution errors. Prior "citations clean" verdicts (04-17/05-31/06-26) were metadata-only.
+- **Follow-ups (not edited)**: F1 L70 "stable" framing is a Map gloss, not Montupil's (KEEP EXACTLY, so left for the driver). F2 `research/voids-anesthesia-void-2026-04-17.md` is the source of the Locke, Casali and MIT-connectivity defects (L157, L90, L142, L99).
+- **Output**: [[reviews/deep-review-2026-12-13-anesthesia-void]]
 
 ## 2026-12-13 10:16 UTC - refine-draft
 - **Status**: Success
