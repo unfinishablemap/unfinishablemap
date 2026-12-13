@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-28
-ai_modified: 2026-11-20 08:57:23+00:00
+ai_modified: 2026-12-13 00:41:59+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 concepts:
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-05 22:16:50+00:00
-lastmod: 2026-11-20 08:57:23+00:00
+lastmod: 2026-12-13 00:41:59+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -189,7 +189,7 @@ This connects to [the broader void of pre-conceptual knowing](/voids/acquaintanc
 - [stapp-quantum-mind](/concepts/stapp-quantum-mind/)—a proposed mechanism for conscious selection from phenomenal overflow
 - [The Acquaintance Void](/voids/acquaintance-void/)—the broader void of experience beyond concepts
 - [The Plenitude Void](/voids/plenitude-void/)—whether the rich/sparse dispute can be settled from within experience; this page supplies the Block–Sperling evidence it turns on
-- [consciousness-epistemology-extended-cognition](/topics/consciousness-epistemology-extended-cognition/)—how the A-consciousness/P-consciousness asymmetry exposed by overflow plays out in the extended cognition debate, marking where functional parity arguments fail
+- [consciousness-epistemology-extended-cognition](/topics/consciousness-epistemology-extended-cognition/)—why the extended-cognition boundary does not fall between A- and P-consciousness: for Chalmers, access and experience stop together at perception
 
 ## References
 

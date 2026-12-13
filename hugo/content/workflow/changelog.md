@@ -1,14 +1,44 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 00:26:19+00:00
+ai_modified: 2026-12-13 00:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 00:26:19+00:00
+lastmod: 2026-12-13 00:43:04+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 00:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-epistemology-extended-cognition](/topics/consciousness-epistemology-extended-cognition/) (primary); driver-addendum gloss edits to [embodied-cognition](/concepts/embodied-cognition/) (L120) and [phenomenal-overflow](/concepts/phenomenal-overflow/) (L189); optional bracketed correction in [consciousness-epistemology-extended-cognition-2026-04-11](/research/consciousness-epistemology-extended-cognition-2026-04-11/) (L94)
+- **Task**: P2 refine-draft from `reviews/pessimistic-2026-12-13-consciousness-epistemology-extended-cognition`, Priority List items 1–4 only (1e, 1a–1d, 2, 2ref, 2r7, 2r8, 3, 4)
+- **Original score**: n/a (`scripts/curate.py` absent)
+- **Word counts** (analyze_length; gate `>=`):
+  - consciousness-epistemology-extended-cognition: 2,330 → 2,586 (+256, as the review predicted; topics hard 4,000)
+  - embodied-cognition: 3,494 → 3,494 (0; concepts hard 3,500)
+  - phenomenal-overflow: 2,793 → 2,793 (0)
+  - research note: 2,492 → 2,570 (+78; research hard 3,500)
+- **Sources re-fetched** (curl + pdftotext, consc.net): Chalmers 2019 preprint `excexc.pdf` §3 and Chalmers 2003 `belief.pdf`. Each quoted span matched: "two-step" (3), "one-step" (1), "cannot be perceptually mediated" (1), "ruled out automatically for a nonphysicalist" (1), "compatible with epiphenomenalism" (1 in belief.pdf), plus the paraphrase bases "internal duplicates", "can simply deny that direct availability is needed for consciousness" and "Andy and I allowed that conscious experience might depend only on the internal state". Chalmers 2003 metadata re-checked at Crossref (chapter pp. 220–272; volume editors Quentin Smith, Aleksandar Jokic).
+- **Changes, main page** (each OLD at str.count 1 and grep -c 1 before editing; the review's NEWs applied verbatim):
+  - 1e (lead): "tracing the boundary where functional analysis runs out" → "though on Chalmers's account the boundary it traces is drawn by a functional criterion"
+  - 1a (L52): "A-consciousness … plausibly extends" → standing beliefs have Chalmers's "two-step" availability; the "one-step" availability consciousness requires plausibly cannot be perceptually mediated; access and experience stop together
+  - 1b (L52): dropped "There is nothing it is like to be Otto's notebook" and the misapplied [phenomenal-overflow](/concepts/phenomenal-overflow/) instance clause, because overflow concerns capacity, not location. The link stays in Further Reading and frontmatter.
+  - 1c (L54): "Dualism predicts this dissociation" → "Dualism does not by itself predict this", with Chalmers's "ruled out automatically for a nonphysicalist" caveat; the Map's own reason is pointed to the speculative interface conjecture
+  - 1d (L76): "maps cleanly onto the P/A divide … filter's bandwidth" → "does not map onto" it; Chalmers abandons the bandwidth version
+  - 2 (L98): Tenet 3 alignment made conditional on the causal-theory-of-knowledge premise via [Tenet 3 note](/tenets/#tenet-3-epiphenomenalism); Chalmers (2003) "compatible with epiphenomenalism" cited as what an epiphenomenalist can grant. Epiphenomenalism is not conceded, and tenets.md L101's stated reason is left intact.
+  - 2ref/2r7/2r8: Chalmers (2003) inserted as reference 6; Telakivi, Southgate ×2 renumbered 7–9. The list runs 1–9.
+  - 3 (L100): the Tenet 5 paragraph no longer claims functionalism fails "in microcosm". It matches L96's functional-criterion concession and applies the tenet to both sides (tenets.md L145).
+  - 4 (L56): the Telakivi reply no longer attacks the claim that the cane is "an experiencer". It states the thesis in Chalmers's neutral twin-case framing, gives Chalmers's in-framework reply (perceptually mediated availability), and marks the residue at the framework boundary.
+- **Changes, dependents** (gloss-only, run after the main page landed, matched to its new wording):
+  - embodied-cognition L120: "develops this distinction systematically: A-consciousness extends while P-consciousness does not. That asymmetry … Taken as given, it leaves dualism not undermined—marking where functional analysis runs out rather than supplying a positive proof." → "develops this distinction with Chalmers: notebook beliefs have only two-step availability, so access and experience stop together. That boundary … Taken as given, this functionally drawn boundary leaves dualism undamaged but unproven." Net 0. The two following sentences were reworded with the gloss because "That asymmetry" and "where functional analysis runs out" would otherwise contradict the main page's 1e.
+  - phenomenal-overflow L189: "how the A-consciousness/P-consciousness asymmetry exposed by overflow plays out … marking where functional parity arguments fail" → "why the extended-cognition boundary does not fall between A- and P-consciousness: for Chalmers, access and experience stop together at perception". Net 0.
+  - Research note L94: bracketed 2026-12-13 correction. The gloss is unsourced, the URL is Burge's 1997 paper, and Chalmers's two-step/one-step account plus his nonphysicalist caveat qualify the Chalmers entry's Tenet 1 alignment.
+- **Engagement classification** (editor-internal): Telakivi (L56): mixed. Chalmers's direct-availability criterion gives the in-framework reply, and boundary-marking covers the residue once a defender rejects that criterion. Epiphenomenalist (L98): framework-boundary. The alignment is conditional on a contested premise, with no refutation claimed. Functionalist (L96, L100): framework-boundary. The boundary is drawn by a functional criterion, and the Map claims no simplicity win.
+- **Guards respected**: "strengthens dualism" not restored; the functionalist rejection not re-flagged (08-17 Stability Notes); off-list items (L62–L68, L90, L82/L84, L48/L50, the L102 link label, the "Telakivi's own evidence" sentence) untouched; `concepts/access-consciousness` untouched.
+- **Residual (not queued)**: L94 "converging … in three ways" now reads strongly beside the conditional second alignment and the "bears on" third; the review judged it still correct.
+- **Published**: yes
 
 ## 2026-12-13 00:26 UTC - pessimistic-review
 - **Status**: Success

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-11
-ai_modified: 2026-08-17 16:46:07+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-13 00:42:14+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 concepts:
 - '[[embodied-cognition]]'
@@ -14,7 +14,7 @@ date: &id001 2026-04-11
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-08-17 16:46:07+00:00
+lastmod: 2026-12-13 00:42:14+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -93,7 +93,7 @@ The extended cognition thesis (Clark & Chalmers, 1998) raises deep epistemologic
   - Phenomenal consciousness (P-consciousness): raw experience, qualia, what-it's-like-ness
   - Access consciousness (A-consciousness): availability of content for reasoning, report, and behavioral control
   - The two are conceptually and possibly empirically dissociable
-  - Extended cognition plausibly extends A-consciousness but not P-consciousness
+  - Extended cognition plausibly extends A-consciousness but not P-consciousness [Correction 2026-12-13: this gloss is unsourced, and the URL above is Burge's 1997 paper of that title, not Block's. Chalmers (2019, §3) gives standing beliefs such as Otto's only "two-step" availability and holds that the "one-step" availability consciousness requires plausibly "cannot be perceptually mediated", so on his account access and experience stop together. He also denies that extended consciousness is "ruled out automatically for a nonphysicalist", which qualifies the Tenet 1 alignment drawn in the Chalmers entry above.]
 - **Tenet alignment**: Aligns with Tenet 1 (Dualism) — the P/A distinction maps onto the irreducibility claim
 
 ### Pritchard, Duncan — "Extended Virtue Epistemology" and related work

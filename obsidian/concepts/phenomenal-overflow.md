@@ -4,7 +4,7 @@ description: "Ned Block's argument that phenomenal consciousness exceeds cogniti
 created: 2026-01-28
 modified: 2026-11-20
 human_modified: null
-ai_modified: 2026-11-20T08:57:23+00:00
+ai_modified: 2026-12-13T00:41:59+00:00
 last_deep_review: 2026-11-05T22:16:50+00:00
 draft: false
 topics:
@@ -186,7 +186,7 @@ This connects to [[acquaintance-void|the broader void of pre-conceptual knowing]
 - [[stapp-quantum-mind]]—a proposed mechanism for conscious selection from phenomenal overflow
 - [[acquaintance-void|The Acquaintance Void]]—the broader void of experience beyond concepts
 - [[plenitude-void|The Plenitude Void]]—whether the rich/sparse dispute can be settled from within experience; this page supplies the Block–Sperling evidence it turns on
-- [[consciousness-epistemology-extended-cognition]]—how the A-consciousness/P-consciousness asymmetry exposed by overflow plays out in the extended cognition debate, marking where functional parity arguments fail
+- [[consciousness-epistemology-extended-cognition]]—why the extended-cognition boundary does not fall between A- and P-consciousness: for Chalmers, access and experience stop together at perception
 
 ## References
 

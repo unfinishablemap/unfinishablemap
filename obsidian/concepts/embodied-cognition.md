@@ -4,7 +4,7 @@ description: "Cognition depends on the body and extends into the environment. Th
 created: 2026-01-14
 modified: 2026-01-14
 human_modified: null
-ai_modified: 2026-09-18T14:38:11+00:00
+ai_modified: 2026-12-13T00:41:59+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -42,7 +42,7 @@ related_articles:
   - "[[feminist-phenomenology-and-embodied-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-4-8
+ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5-5
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-26T19:23:49+00:00
@@ -117,7 +117,7 @@ Clark and Chalmers' extended mind thesis generated extensive debate. The "parity
 
 Critics respond with the "coupling-constitution fallacy" (Adams and Aizawa). Just because something is coupled to cognition doesn't mean it's part of cognition. Your car is coupled to your transportation but isn't part of you. We need principled criteria—a "mark of the cognitive"—to distinguish cognitive processes from their external supports.
 
-This debate matters for consciousness studies because it concerns boundaries. Clark himself distinguishes extended cognition from extended consciousness—the thesis is about information processing, not phenomenal experience. The [[consciousness-epistemology-extended-cognition|epistemology of extended cognition]] develops this distinction systematically: A-consciousness extends while P-consciousness does not. That asymmetry is argued in the linked article, not established here; within this article it is borrowed as a premise. Taken as given, it leaves dualism not undermined—marking where functional analysis runs out rather than supplying a positive proof. [[brain-computer-interfaces-and-the-interface-boundary|Brain-computer interfaces]] provide the most direct test of this distinction: BCI users gain functional control over external devices, but on the Map's reading the conscious selection mechanism remains in motor cortex — the processing loop extends while the phenomenal interface does not. This distinction allows embodied cognition to remain neutral on whether consciousness reduces to physical processes.
+This debate matters for consciousness studies because it concerns boundaries. Clark himself distinguishes extended cognition from extended consciousness—the thesis is about information processing, not phenomenal experience. The [[consciousness-epistemology-extended-cognition|epistemology of extended cognition]] develops this distinction with Chalmers: notebook beliefs have only two-step availability, so access and experience stop together. That boundary is argued in the linked article, not established here; within this article it is borrowed as a premise. Taken as given, this functionally drawn boundary leaves dualism undamaged but unproven. [[brain-computer-interfaces-and-the-interface-boundary|Brain-computer interfaces]] provide the most direct test of this distinction: BCI users gain functional control over external devices, but on the Map's reading the conscious selection mechanism remains in motor cortex — the processing loop extends while the phenomenal interface does not. This distinction allows embodied cognition to remain neutral on whether consciousness reduces to physical processes.
 
 ## Enactivism
 
