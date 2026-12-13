@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T20:12:35+00:00
+ai_modified: 2026-12-13T20:41:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 20:41 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/pairing-problem]]
+- **Review file**: [[reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro]] §2.4/§4.4 and recommendation 12 (row 9, PARTIAL): rejecting Many Worlds does not by itself solve subject pairing; the page had 0 Tenet 4 hits
+- **Original score**: n/a (`scripts/curate.py` is absent; the review and the task Notes supplied the finding)
+- **Word count** (analyze_length): 3,398 -> 3,463 (net +65; budget NET <= +70, aim ~+55; concepts hard 3,500, gate `>=`; headroom now 36)
+- **Changes** (one new paragraph in §Relation to Site Perspective, plus `ai_modified`):
+  - New L173, after the Bidirectional Interaction paragraph (ending "its ground is owed ([[positions/subject-census|P-SC2]])."): No Many Worlds removes branch-multiplied successors but does not supply the pairing law, since duplicate brains, fission, split brains and uncertain subject boundaries can arise in one world too; the Map books these as open boundary conditions on the selection law (subject-census P-SC1 L47 "whether copies share or duplicate a channel"; P-SC2 the boundary problem), and the many-worlds argument's §The Parfit Convergence grants that teletransporter copies raise the same which-one question as branches. Closing sentence: "The tenet narrows the pairing problem without discharging it."
+  - Scope only: Tenet 4 is not weakened and the indexical objection is not said to fail; the paragraph describes the tenet's reach, consistent with `tenets.md` L121-L123 (declared commitment) and with today's 20:12Z `brain-interface-boundary` L88 ("a ground for the pairing (P-SC2)"). Grade matches the 10-31 recalibration ("pairing law owed").
+  - Pronoun and next-sentence checks: "these" (S2) refers to the four cases listed in S1; "The tenet" (S3) refers to No Many Worlds, the only tenet named in the paragraph. The following Occam's Razor paragraph opens with its own explicit subject.
+  - Links: `tenets` has `^no-many-worlds` (L113); `arguments/many-worlds-argument` has "### The Parfit Convergence" (L64), linked by its bare slug (the same form `tenets.md` uses); `positions/subject-census` P-SC1/P-SC2 headings present. All links piped.
+  - Fences respected: `tenets/tenets.md`, `arguments/many-worlds-argument` and `concepts/objections-to-interactionism` untouched; the open P3's L73/L121/L163 loci on this page untouched.
+  - ai_system left unchanged: claude-opus-5-5 is already present.
+- **Published**: yes
 
 ## 2026-12-13 20:12 UTC - refine-draft
 - **Status**: Success

@@ -4,7 +4,7 @@ description: "What connects a particular mind to a particular body? Kim's challe
 created: 2026-01-16
 modified: 2026-01-20
 human_modified: null
-ai_modified: 2026-11-24T07:21:04+00:00
+ai_modified: 2026-12-13T20:41:03+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -169,6 +169,8 @@ The pairing problem is central to the Map's framework because answering it requi
 The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet holds that consciousness influences quantum outcomes without adding energy. This requires a coupling to quantum outcomes in the brain, but not that consciousness itself be located there. The pairing problem still motivates the spatial location response, one candidate the Map has not registered ([[positions/quantum-interface#About this domain|scope limit]]).
 
 The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet requires that consciousness causally affects physical outcomes. The pairing problem asks how *this* consciousness affects *this* brain rather than another. The Map's candidate answer: interface locality and developmental co-construction. The pairing's *specificity* is built; its ground is owed ([[positions/subject-census|P-SC2]]).
+
+[[tenets#^no-many-worlds|No Many Worlds]] removes branch-multiplied successors but does not supply the pairing law: duplicate brains, fission, split brains and uncertain subject boundaries can arise in one world too. The Map books these as open boundary conditions on the selection law ([[positions/subject-census|P-SC1, P-SC2]]), and teletransporter copies raise the same which-one question as branches ([[many-worlds-argument#The Parfit Convergence|Parfit convergence]]). The tenet narrows the pairing problem without discharging it.
 
 The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet is relevant because critics might dismiss haecceity as an unnecessarily complex addition. But if consciousness is genuine and not reducible to physical processes ([[tenets#^dualism|Dualism]]), then some individuation principle is required. Parsimony cannot eliminate what the data demands.
 

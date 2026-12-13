@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-11-24 07:21:04+00:00
+ai_modified: 2026-12-13 20:41:03+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 22:01:13+00:00
-lastmod: 2026-11-24 07:21:04+00:00
+lastmod: 2026-12-13 20:41:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -173,6 +173,8 @@ The pairing problem is central to the Map's framework because answering it requi
 The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet holds that consciousness influences quantum outcomes without adding energy. This requires a coupling to quantum outcomes in the brain, but not that consciousness itself be located there. The pairing problem still motivates the spatial location response, one candidate the Map has not registered ([scope limit](/positions/quantum-interface/#about-this-domain)).
 
 The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet requires that consciousness causally affects physical outcomes. The pairing problem asks how *this* consciousness affects *this* brain rather than another. The Map's candidate answer: interface locality and developmental co-construction. The pairing's *specificity* is built; its ground is owed ([P-SC2](/positions/subject-census/#p-sc2)).
+
+[No Many Worlds](/tenets/#no-many-worlds) removes branch-multiplied successors but does not supply the pairing law: duplicate brains, fission, split brains and uncertain subject boundaries can arise in one world too. The Map books these as open boundary conditions on the selection law ([P-SC1, P-SC2](/positions/subject-census/)), and teletransporter copies raise the same which-one question as branches ([Parfit convergence](/arguments/many-worlds-argument/#the-parfit-convergence)). The tenet narrows the pairing problem without discharging it.
 
 The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet is relevant because critics might dismiss haecceity as an unnecessarily complex addition. But if consciousness is genuine and not reducible to physical processes ([Dualism](/tenets/#dualism)), then some individuation principle is required. Parsimony cannot eliminate what the data demands.
 
