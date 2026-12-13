@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T05:56:00+00:00
+ai_modified: 2026-12-13T06:18:42+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 06:18 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-13 (subject `voids/palette-extension-void`, fallback:recent-aged)
+- **Coverage**: 2/2 commissioned reviewers processed (sources: claude-fable-5-2, gemini-4-neon). ChatGPT was not commissioned: Pro is locked by a usage limit until 2026-12-20, and no pending entry was written. That is not an abandonment.
+- **Clusters**: 11 convergent (C1–C11: 10 valid, 1 partly valid), 1 raised by both but disputed as a defect (C12, Ward & Meijer; not counted), 15 valid or partly valid singletons, 2 divergent (D1: the L93 adaptation test; D2: what L91 report migration certifies)
+- **Adjudication beyond the Gemini leg's table**: added C5 (intrinsicalist premise / generic scepticism, both legs) and C12 (disputed); moved Mancuso's species context into the convergent capacity cluster C8; reclassified L91 as a divergence. L79 "no baseline" stays Gemini-only, because Claude's Paul ground misses the page's point.
+- **Tasks upgraded**: 3 (P3→P2: 0, P2→P1: 3), in their existing order:
+  - "`voids/palette-extension-void` misreads four of its own sources …" (todo L44);
+  - "… counts Oz/olo as an installed channel …" (L56);
+  - "… never engages sensorimotor contingency theory …" (L69).
+  - All three existing P1s are blocked, so these are the next three picks, in that order, ahead of the research P2 at L39.
+- **Tasks deduplicated**: 0 (the Gemini leg minted no tasks; the three P1s own disjoint loci)
+- **Held at P3 with a COMBINE note**: the Block currency-check P3 (C10, ~L6130) and the Wong P3 (C9, ~L8784). Neither is outer-review-sourced, so both fall outside step-5 scope.
+- **Length flag**: the page is 2,427. Every open task on it books ≈ +565, projecting ≈ 2,992 against a ceiling of 2,999 (hard 3,000, gate `>=`). Each executor must re-measure first, and the last task to touch the page must trim to fund itself.
+- **Output**: [[reviews/outer-review-synthesis-2026-12-13]]
 
 ## 2026-12-13 05:56 UTC - outer-review
 - **Status**: Success
