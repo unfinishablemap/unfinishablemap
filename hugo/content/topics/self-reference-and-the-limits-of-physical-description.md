@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-05 19:09:12+00:00
+ai_modified: 2026-12-13 01:09:55+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -31,7 +31,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-06 16:12:00+00:00
-lastmod: 2026-12-05 19:09:12+00:00
+lastmod: 2026-12-13 01:09:55+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -117,7 +117,7 @@ The most famous application of Gödel to consciousness — the Lucas-Penrose arg
 
 Lucas (1961) and Penrose (1989, 1994) argued that human mathematical insight transcends computation. We can "see" the truth of Gödel sentences that our formal system cannot prove; therefore minds are not Turing machines; therefore consciousness involves non-computable physics.
 
-Each step is contested. Chalmers (1995) argued that Penrose's argument fails because we cannot establish our own consistency — the very assumption required for the Gödel sentence to do its work. Penrose "pointed to a false culprit": the problem is self-knowledge, not computation. Aaronson (2006) added that Penrose conflates computability with complexity — the real questions about consciousness concern computational efficiency (P versus NP territory), not mathematical impossibility (Gödel territory).
+Each step is contested. Chalmers (1995) argued that Penrose's argument fails because we cannot establish our own consistency — the very assumption required for the Gödel sentence to do its work. Penrose "pointed to a false culprit": the problem is self-knowledge, not computation. Aaronson (2006) added that a finite human could in principle be simulated by a lookup table, so the question Penrose needs is one of complexity, not computability — the real questions about consciousness concern computational efficiency (P versus NP territory), not mathematical impossibility (Gödel territory).
 
 The Map notes these criticisms without distress. The Lucas-Penrose route is unreliable, but the *destination* — that consciousness is not fully captured by physical formalism — may still be correct for independent reasons. The [hard problem of consciousness](/topics/hard-problem-of-consciousness/), the self-stultification of [epiphenomenalism](/concepts/epiphenomenalism/), and the structural parallel between measurement and first-person experience all support dualism without depending on Gödel. The Map's case does not rest on proving minds are non-computational.
 

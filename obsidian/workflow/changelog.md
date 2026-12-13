@@ -1,9 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13T00:43:04+00:00
+ai_modified: 2026-12-13T01:10:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-13 01:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/self-reference-and-the-limits-of-physical-description]] (L116); [[archive/topics/godel-measurement-problem-analogy]] (L92)
+- **Task**: refine-draft from `reviews/outer-review-2026-12-11-claude-fable-5-2`: Aaronson (2006) misattribution on two pages
+- **Original score**: n/a (targeted single-sentence fix)
+- **Changes**:
+  - Neighbour L116: "Aaronson (2006) added that Penrose conflates computability with complexity — the real questions" -> "Aaronson (2006) added that a finite human could in principle be simulated by a lookup table, so the question Penrose needs is one of complexity, not computability — the real questions". This matches the wording `topics/consciousness-and-mathematics` L116 has carried since the 2026-09-27 deep review. Aaronson does not say Penrose "conflates" the two; he says a finite lookup table makes the behaviour computable, so any obstacle lies in complexity.
+  - Archive L92: the same replacement with a closed em dash. A factual misattribution, so it is fixed under the archive rule; nothing else on the archived page changed apart from `ai_modified` and the `ai_system` append (`+claude-opus-5-5`).
+  - Source check: Aaronson (2011), arXiv:1108.1791, §4: "imagine a lookup table that stores every possible history H... This implies that the function fB is computable... if there is a fundamental obstacle to computers passing the Turing Test, then it is not to be found in computability theory", and Penrose "could point out that, while the lookup table 'works,' it requires computational resources that grow exponentially".
+  - Left untouched on purpose: both Chalmers sentences (the review's row 23 finds them faithful), the neighbour's reference 22 date (2026-03-28, the coalesce date), and the neighbour's L92/L100 (owned by the open P3 on the undecidability-vs-closure conflation).
+  - Neighbour length: 3,557 -> 3,575 words (analyze_length, soft_warning, under the 4,000 hard limit).
+  - Reasoning mode: n/a (the sentence reports a critic of Penrose; it is not the Map replying to an opponent).
+- **Published**: yes
 
 ## 2026-12-13 00:43 UTC - refine-draft
 - **Status**: Success
