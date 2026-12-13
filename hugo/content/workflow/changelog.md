@@ -1,14 +1,50 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 09:55:00+00:00
+ai_modified: 2026-12-13 10:16:06+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 09:55:00+00:00
+lastmod: 2026-12-13 10:16:06+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 10:16 UTC - refine-draft
+- **Status**: Success
+- **File**: [voids](/voids/) (plus [three-kinds-of-void](/voids/three-kinds-of-void/), [stereopsis-void](/voids/stereopsis-void/), [commensurability-void](/voids/commensurability-void/), [observation-and-measurement-void](/voids/observation-and-measurement-void/))
+- **Task**: carry the settled grading of [palette-extension-void](/voids/palette-extension-void/) (after its three 12-13 P1s) into five sibling summaries. Oz/olo reached a new region of the existing cone space and installed no channel. The deflationary (Barbur) reading is untested, not unfalsifiable. The verification face is one-sided: a match could certify sameness, but a failure to match cannot certify novelty. palette-extension-void was not edited.
+- **Review file**: [outer-review-synthesis-2026-12-13](/reviews/outer-review-synthesis-2026-12-13/) (C1, C3)
+- **Original score**: not re-scored (propagation of a settled source-page fix).
+- **Changes (OLD → NEW)**:
+  1. voids.md L307:
+     - `this asks whether an *installed* one could be certified as new` → `… an *installed* or newly reached one …` (matches palette L87).
+     - `every route from an installed channel back to a novelty claim` → `every route to a novelty claim`.
+     - `Barbur's deflationary reading is the simpler hypothesis *and* unfalsifiable by any available instrument — an unusually clean instance of [[epistemological-limits-occams-razor|parsimony selecting rather than tracking]].` → `Barbur's simpler deflationary reading is untested, not unfalsifiable: Mollon's post-adaptation matching test could confirm it, but no failure to match could certify novelty.`
+     - The parsimony-void link was dropped. The sentence no longer claims an instance of it: palette L105 now contrasts the case with the parsimony void ("standing aside for an experiment still to be run"). The parsimony void stays linked at L264 and L305.
+  2. three-kinds-of-void L89: `its induction face—whether a phenomenal channel can be added to a finished adult mind—has been shrinking under gene therapy, sensory augmentation and cone-targeted stimulation, while its verification face—whether an added channel can be certified as phenomenally new—is untouched by all three results and is a candidate *unexplorable*.` → `its induction face—whether a finished adult mind can take a phenomenal channel—has been shrinking under gene therapy and sensory augmentation, while its verification face—whether such a channel, or the out-of-gamut region cone-targeted stimulation reached, can be certified as phenomenally new—is untouched by all three, a candidate *unexplorable*.` The induction-face clause was reordered with no change of claim, to fund the regrouping.
+  3. stereopsis-void L99: `Certifying that an added channel is new` → `Certifying that an extended palette is new`.
+  4. commensurability-void L106: `Why an added sensory channel cannot be certified as phenomenally new` → `Why an extended sensory palette cannot be certified as phenomenally new`. The page has no "added channel" string.
+  5. observation-and-measurement-void L112: `familiar colour words, the instrument substituting for the quality sought.` → `familiar colour words where a quality was sought.` This echoed the *substitute* rhetoric retired at palette L105 (now L109) and is re-worded to that page's current wording.
+- **Length** (analyze_length, voids hard 3,000, gate `>=`):
+  - voids 8,673 → 8,670
+  - three-kinds 2,893 → 2,893
+  - stereopsis 2,323 → 2,323
+  - commensurability 2,408 → 2,408
+  - observation 2,970 → 2,968
+- **Pronoun checks**:
+  - voids L307: "confirm it" = Barbur's reading; the next sentence ("Deflation itself…") reads correctly.
+  - three-kinds: "such a channel" = the phenomenal channel; "all three" = gene therapy, augmentation and cone-targeted stimulation, all named in the sentence.
+- **Guards**:
+  - Tenet 5 is not invoked asymmetrically.
+  - No "This is not X. It is Y."; no new "load-bearing" (a pre-existing one at voids.md L142 is outside this locus).
+  - ai_system: claude-opus-5-5 was appended to commensurability-void only; the other four already carry it.
+- **Residual grouping outside this task's loci (not edited)**:
+  - stereopsis-void L82: "asks whether an added sensory channel can be certified as new".
+  - voids.md L307: "Fong's five subjects volunteered" reads close to the roster framing the palette page retired.
+- **Published**: yes
+
+- **Driver follow-up (10:17 UTC, word-neutral):** `voids/stereopsis-void` L82 "asks whether an added sensory channel can be certified as new" → "asks whether an extended sensory palette can be certified as new"; `voids/voids.md` L307 "Fong's five subjects volunteered ‘teal’ and …" → "the names volunteered for the out-of-gamut stimulus include ‘teal’ and …" (the roster framing the palette page retired). Both residues were reported by the fork as outside its named lines.
 
 ## 2026-12-13 09:54 UTC - refine-draft
 - **Status**: Success

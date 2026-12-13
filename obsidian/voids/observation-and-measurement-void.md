@@ -4,7 +4,7 @@ description: "Every route to investigating consciousness fails: observation tran
 created: 2026-02-24
 modified: 2026-11-24
 human_modified: null
-ai_modified: 2026-11-24T08:08:48+00:00
+ai_modified: 2026-12-13T10:15:20+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -109,7 +109,7 @@ That correlation is measurable, which is rare here. Kim, Garg, Peng and Garg (20
 
 Every proposed metric of consciousness measures a correlate rather than consciousness itself. The gap between proxy and phenomenon is categorical, not technical.
 
-[[integrated-information-theory|Integrated Information Theory]] proposes phi as a consciousness metric, but Aaronson demonstrated that simple networks of logic gates arranged as expander graphs would score far higher on phi than human brains—despite lacking any intuitive claim to consciousness. Cerullo (2015) presses the structural point: phi rests on an unjustified information-exclusion principle, and a trivial theory matches IIT's explanatory power, so the metric tracks a formal property rather than the phenomenon it claims to measure. The Perturbational Complexity Index (Casali et al. 2013) reliably detects consciousness in [[consciousness-disruption-and-the-mind-brain-interface|minimally conscious patients]] but measures algorithmic complexity of cortical responses, not consciousness itself. [[neural-correlates-of-consciousness|Neural correlates of consciousness]] face the same gap: correlations between conscious states and neural activity are compatible with parallelism, causation, identity, or epiphenomenalism. The [[palette-extension-void|palette extension void]] supplies a sharpened instance: cone-level stimulation returned an out-of-gamut coordinate and familiar colour words, the instrument substituting for the quality sought.
+[[integrated-information-theory|Integrated Information Theory]] proposes phi as a consciousness metric, but Aaronson demonstrated that simple networks of logic gates arranged as expander graphs would score far higher on phi than human brains—despite lacking any intuitive claim to consciousness. Cerullo (2015) presses the structural point: phi rests on an unjustified information-exclusion principle, and a trivial theory matches IIT's explanatory power, so the metric tracks a formal property rather than the phenomenon it claims to measure. The Perturbational Complexity Index (Casali et al. 2013) reliably detects consciousness in [[consciousness-disruption-and-the-mind-brain-interface|minimally conscious patients]] but measures algorithmic complexity of cortical responses, not consciousness itself. [[neural-correlates-of-consciousness|Neural correlates of consciousness]] face the same gap: correlations between conscious states and neural activity are compatible with parallelism, causation, identity, or epiphenomenalism. The [[palette-extension-void|palette extension void]] supplies a sharpened instance: cone-level stimulation returned an out-of-gamut coordinate and familiar colour words where a quality was sought.
 
 ## Convergent Structure
 

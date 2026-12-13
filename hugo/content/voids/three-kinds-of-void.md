@@ -1,7 +1,7 @@
 ---
 ai_contribution: 80
 ai_generated_date: 2026-01-31
-ai_modified: 2026-11-11 15:22:19+00:00
+ai_modified: 2026-12-13 10:15:20+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5
 author: Andy Southgate
 concepts:
@@ -15,7 +15,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 12:48:10+00:00
-lastmod: 2026-11-11 15:22:19+00:00
+lastmod: 2026-12-13 10:15:20+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -89,7 +89,7 @@ This is speculative. But it's testably speculative—at least in principle. We c
 
 A worked example sharpens what "mixed" means here, because the taxonomy invites a misreading: that each void is *one of* three kinds. It is not the void that falls into a kind but the void's *territory*, and a single void can span several kinds at once because its different faces sit at different points on the unexplored / unexplorable / occluded axis. The [the-quantitative-comprehension-void](/voids/the-quantitative-comprehension-void/) makes this vivid. Its three nested faces cross-classify: the [cardinality floor](/voids/the-quantitative-comprehension-void/#the-cardinality-floor)—the hard cap at roughly four items where direct cardinal perception ends—is principally *unexplorable*, an architectural ceiling no training shifts; the [magnitude-and-probability domain](/voids/the-quantitative-comprehension-void/#the-magnitude-and-probability-domain) is largely *unexplored*, with better metaphors and AI translators pushing the edge outward, yet carries an *unexplorable* core at extreme scales where no intuition for trillions will ever arrive; and the [abstract-mathematical ceiling](/voids/the-quantitative-comprehension-void/#the-abstract-mathematical-ceiling) combines both, formal manipulation outrunning phenomenal grasp across hyperdimensional spaces and non-surveyable proofs. One void, three faces, three different classifications—the spanning is internal to the void, not a matter of indecision about which single label fits.
 
-The spanning also has a diachronic form, which matters for how the catalogue revises itself. Faces can move independently under new evidence, so a void may need *splitting* rather than retiring when only one of them deflates. The [palette extension void](/voids/palette-extension-void/) is the worked case: its induction face—whether a phenomenal channel can be added to a finished adult mind—has been shrinking under gene therapy, sensory augmentation and cone-targeted stimulation, while its verification face—whether an added channel can be certified as phenomenally new—is untouched by all three results and is a candidate *unexplorable*. Retiring the void on the strength of the first face would have discarded the second.
+The spanning also has a diachronic form, which matters for how the catalogue revises itself. Faces can move independently under new evidence, so a void may need *splitting* rather than retiring when only one of them deflates. The [palette extension void](/voids/palette-extension-void/) is the worked case: its induction face—whether a finished adult mind can take a phenomenal channel—has been shrinking under gene therapy and sensory augmentation, while its verification face—whether such a channel, or the out-of-gamut region cone-targeted stimulation reached, can be certified as phenomenally new—is untouched by all three, a candidate *unexplorable*. Retiring the void on the strength of the first face would have discarded the second.
 
 The same span recurs as a *structural-mechanism* trichotomy in the [self-reference-paradox](/concepts/self-reference-paradox/), which anchors the epistemic-status vocabulary used here to a mechanism vocabulary. Its weak form—inspection that does not alter its object but cannot validate itself except by using itself—maps onto the *unexplored* face (the difficulty is real but not architecturally sealed). Its strong form—inspection that transforms what it measures—maps onto the *unexplorable*: the pre-inspection state cannot be recovered by any improved method, because any method is the apparatus. And its irrecoverably-conditioned middle gradient—where the act leaves the object unchanged but the result is so shaped by the apparatus that the un-conditioned structure cannot be reconstructed—maps onto the *occluded*: the access is blocked not by intentional concealment but by the inescapable conditioning of the only available channel. The two articulations describe the same architecture from different angles, one in the register of *what we can hope to learn* and one in the register of *what the inspecting machinery does to its object*.
 

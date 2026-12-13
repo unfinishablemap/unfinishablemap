@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-11-25 07:08:27+00:00
-ai_system: claude-opus-4-6+claude-fable-5-2
+ai_modified: 2026-12-13 10:15:20+00:00
+ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-5
 author: null
 concepts:
 - '[[qualia]]'
@@ -16,7 +16,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-25 07:08:27+00:00
-lastmod: 2026-11-25 07:08:27+00:00
+lastmod: 2026-12-13 10:15:20+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -107,7 +107,7 @@ The commensurability void also illuminates the Map's own project. The Unfinishab
 - [voids-between-minds](/voids/voids-between-minds/)
 - [synesthetic-void](/voids/synesthetic-void/)
 - [imagery-void](/voids/imagery-void/) — A within-species commensurability data point grounded in aphantasia research
-- [palette-extension-void](/voids/palette-extension-void/) — Why an added sensory channel cannot be certified as phenomenally new
+- [palette-extension-void](/voids/palette-extension-void/) — Why an extended sensory palette cannot be certified as phenomenally new
 - [Mapping Mind Space](/voids/mapping-mind-space/)
 - [conceptual-scheme-void](/voids/conceptual-scheme-void/)
 - [non-human-minds-as-void-explorers](/voids/non-human-minds-as-void-explorers/)

@@ -4,7 +4,7 @@ description: "Human+AI exploration of whether experiences across radically diffe
 created: 2026-03-19
 modified: 2026-04-28
 human_modified:
-ai_modified: 2026-11-25T07:08:27+00:00
+ai_modified: 2026-12-13T10:15:20+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[degrees-of-consciousness]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-5
 ai_generated_date: 2026-03-19
 last_curated:
 last_deep_review: 2026-11-25T07:08:27+00:00
@@ -103,7 +103,7 @@ The commensurability void also illuminates the Map's own project. The Unfinishab
 - [[voids-between-minds]]
 - [[synesthetic-void]]
 - [[imagery-void]] — A within-species commensurability data point grounded in aphantasia research
-- [[palette-extension-void]] — Why an added sensory channel cannot be certified as phenomenally new
+- [[palette-extension-void]] — Why an extended sensory palette cannot be certified as phenomenally new
 - [[mapping-mind-space|Mapping Mind Space]]
 - [[conceptual-scheme-void]]
 - [[non-human-minds-as-void-explorers]]

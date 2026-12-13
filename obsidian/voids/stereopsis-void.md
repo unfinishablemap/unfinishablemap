@@ -4,7 +4,7 @@ description: "A stereoblind neuroscientist believed she could picture binocular 
 created: 2026-11-11
 modified: 2026-12-07
 human_modified: null
-ai_modified: 2026-12-07T17:49:05+00:00
+ai_modified: '2026-12-13T10:17:21+00:00'
 draft: false
 topics:
   - "[[consciousness-as-perceptual-architect]]"
@@ -79,7 +79,7 @@ The same abstract, which is all the Map read of that paper, puts the prevalence 
 
 ## Sibling Voids {#siblings}
 
-The [[palette-extension-void|palette extension void]] asks whether an added sensory channel can be certified as new. Here those who cross are in no doubt, and the uncertainty sits with the people who never lacked the quality. The [[acquaintance-void|acquaintance void]] covers knowledge by acquaintance in general; this is an instance where the threshold is sometimes crossed in adult life. The [[imagery-void|imagery void]] shares the backward face's problem of reports that cannot be compared. The [[molyneux-void|Molyneux void]] is likewise neutral on dualism.
+The [[palette-extension-void|palette extension void]] asks whether an extended sensory palette can be certified as new. Here those who cross are in no doubt, and the uncertainty sits with the people who never lacked the quality. The [[acquaintance-void|acquaintance void]] covers knowledge by acquaintance in general; this is an instance where the threshold is sometimes crossed in adult life. The [[imagery-void|imagery void]] shares the backward face's problem of reports that cannot be compared. The [[molyneux-void|Molyneux void]] is likewise neutral on dualism.
 
 ## Relation to Site Perspective {#site-perspective}
 
@@ -96,7 +96,7 @@ The backward face bears on method. First-person reports about a basic feature of
 - [[voids]] — The framework for investigating cognitive limits
 - [[knowledge-argument]] — Mary's room and the physicalist replies
 - [[inventory-blindness]] — Why a missing capacity leaves no felt gap
-- [[palette-extension-void]] — Certifying that an added channel is new
+- [[palette-extension-void]] — Certifying that an extended palette is new
 - [[three-kinds-of-void]] — The unexplored, unexplorable and occluded
 
 ## References
