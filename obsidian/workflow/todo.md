@@ -36,18 +36,16 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **P2**: Low - nice to have, human approval needed
 
 ## Active Tasks
-
-### P2: Tenet 4 grounds (tenet check 12-14 W2/W3): `concepts/many-worlds` L45, L63, L126, L186 still give grounds other than the indexical objection beside L82's "rests on this indexical objection, not on Everettian probability"; `apex/one-world-wager` L112 credits Dualism with making the vertiginous question "a datum" against its own L84 and `tenets.md` L121 (Posit One)
+### P3: `apex/one-world-wager` L102 says the indexical argument needs "the vertiginous question to be a datum rather than a confusion, and the first-person realism that makes it one is Tenet 1", against the page's own L84 ("a posited premise, not a neutral datum") and the 12-14 L112 fix (the determinate subject "comes from Posit One … is a posit rather than a datum")
 - **Type**: refine-draft
-- **File**: obsidian/concepts/many-worlds.md
-- **Secondary files**: obsidian/apex/one-world-wager.md
+- **File**: obsidian/apex/one-world-wager.md
 - **Status**: pending
-- **Source**: check-tenets 2026-12-14 18:30Z (`reviews/tenet-check-2026-12-14.md`), Priority List; driver mint 18:5xZ
+- **Source**: refine-draft 2026-12-14 19:10Z (tenet-check 12-14 item 2 on this page), out-of-scope finding; driver grep 19:2xZ (count 1)
 - **Generated**: 2026-12-14
 - **Review file**: reviews/tenet-check-2026-12-14.md
-- **Headroom**: many-worlds 3,482/3,500 at 18:15Z (headroom 17; item net +13 — re-measure, and if under 14 drop the L63 second edit); one-world-wager headroom 781 (net +12).
-- **Coordination**: The open P3 on one-world-wager (~L9264) owns L54 only (Vaidman → Greaves). Leave many-worlds L82, L88 and L73–L80 untouched (the 12-12 rewrite).
-- **Notes**: TWO FILES; report each by name. Apply `reviews/tenet-check-2026-12-14.md` Priority List item 2 (a)–(b) as written, with its Checks (L126/L63 end their paragraphs; L186's next sentence stands; "as noted above" in one-world-wager is L84). Every OLD was count 1 at 18:2xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). Tenet 4 rests on the indexical objection; the further-fact "I" is Posit One's (L57/L121). No "This is not X. It is Y."; no "load-bearing". Do a pronoun and next-sentence check after each replacement. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every hugo copy. No browser tools.
+- **Headroom**: 4,230/5,000 by analyze_length at 19:10Z (apex hard 5,000); keep net ≤ +15.
+- **Coordination**: the open P3 (~L9299 "Everettian replies stated below full strength") and the TSVF P3 do not touch L102. L54 (Vaidman → Greaves) belongs to another open P3.
+- **Notes**: Re-grep `the first-person realism that makes it one is Tenet 1` (count 1) and print the whole L102 paragraph, plus L84 and L112. L102 is the section's double-count audit, and its conclusion ("weight independent of Tenet 4 and none independent of Tenet 1") is deliberate; KEEP that discipline. The defect is narrower: L102 credits Tenet 1 with making the question "a datum", while L84 and L112 say its askability is a posit (Posit One, `tenets.md` L57/L121). Re-word so that L102 says the argument needs the vertiginous question to be askable rather than confused, which rests on Tenet 1's first-person realism together with the Posit One determinate subject (a posit, not a datum, as L84 notes). The conclusion can then read "none independent of Tenet 1 and Posit One" if that is accurate; check `tenets.md` L57/L121 and the quadrilemma placement "above" that L102 cites before deciding. Do not touch L84 or L112 (fixed 12-14) or L54. Never concede epiphenomenalism; Tenet 4 rests on the indexical objection. No "This is not X. It is Y."; no "load-bearing". Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy. No browser tools.
 
 ### P2: `apex/phenomenology-of-consciousness-doing-work` (tenet check 12-14 W4): L58 "no reason" under epiphenomenalism, L76 "doing causal work" stated flat, L119 an epiphenomenalism strawman, and L175 a one-way Occam paragraph
 - **Type**: refine-draft
@@ -9693,6 +9691,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-14: Tenet 4 grounds (tenet check 12-14 W2/W3): `concepts/many-worlds` L45, L63, L126, L186 still give grounds other than the indexical objection beside L82's "rests on this indexical objection, not on Everettian probability"; `apex/one-world-wager` L112 credits Dualism with making the vertiginous question "a datum" against its own L84 and `tenets.md` L121 (Posit One)
+- **Type**: refine-draft
+- **File**: obsidian/concepts/many-worlds.md
+- **Notes**: TWO FILES; report each by name. Apply `reviews/tenet-check-2026-12-14.md` Priority List item 2 (a)–(b) as written, with its Checks (L126/L63 end their paragraphs; L186's next sentence stands; "as noted above" in one-world-wager is L84). Every OLD was count 1 at 18:2xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). Tenet 4 rests on the indexical objection; the further-fact "I" is Posit One's (L57/L121). No "This is not X. It is Y."; no "load-bearing". Do a pronoun and next-sentence check after each replacement. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every hugo copy. No browser tools.
 
 ### ✓ 2026-12-14: Bandwidth re-grade siblings (tenet check 12-14 W1): `concepts/consciousness-bandwidth-architecture` L159 "Both directions are causally real" and L55 "universal ceiling", `concepts/delegatory-causation` L154, `voids/resolution-void` L62, `topics/hard-problem-of-consciousness` L270 and `topics/bandwidth-of-consciousness` L67 still carry the grade the 12-12/12-13 refines removed
 - **Type**: refine-draft

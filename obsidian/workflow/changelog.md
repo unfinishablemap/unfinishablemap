@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14T18:40:47+00:00
+ai_modified: 2026-12-14T19:11:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 19:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/many-worlds]] (primary); secondary [[apex/one-world-wager]]
+- **Review**: [[reviews/tenet-check-2026-12-14]] Priority List item 2 (W2 + W3, Tenet 4 grounds). Every OLD re-grepped at count 1 before editing; all applied as written except one zero-word referent fix at many-worlds L126 (below)
+- **Changes**: (a) many-worlds L45 lede "The rejection is principled: …" → "The rejection rests on the indexical question MWI leaves open; contested probability recoveries and consciousness's lack of physical role are costs, not grounds." (0). L186 "…motivate rejecting MWI despite its mathematical elegance" → "The indexical identity problem carries the rejection; the probability problem and the failure to explain consciousness are registered costs." (−1). L126 "This fundamental incompatibility motivates the tenet-level rejection." → "This incompatibility is a cost; Tenet 4 rests on the indexical objection." (+5). The review's NEW read "the tenet"; the only tenet named in that paragraph is Bidirectional Interaction, so it became "Tenet 4", L82's own wording (0 words). L63 "This doesn't match" → "On the Map's reading, this misses" (+3); "that suggests a … truth …, unavailable to branch-egalitarian MWI." → "that the Map reads as a … truth …, though branch-local *de se* attribution accommodates it." (+6). L73–L80, L82 and L88 untouched. (b) one-world-wager L112: Dualism now "supplies first-person realism"; the determinate subject comes from Posit One and "as noted above [L84], is a posit rather than a datum" (+12). L54 untouched (open P3)
+- **Length**: many-worlds 3,482→3,495/3,500; one-world-wager 4,218→4,230/5,000
+- **Checks**: L45, L63 and L126 each end their paragraph. At L63, "it" resolves to the felt reality the Map reads, as at L88. L186's next sentence ("Its full registration …") reads its "Its" from "the rejection". At L112, "that constraint" in the next sentence still refers back. The removed strings have 0 hits in topics/concepts/voids/apex/positions/tenets/arguments
+- **Engagement**: with branch-relative MWI (Saunders/Wallace) at many-worlds L63, Mode Three. Felt singularity is now the Map's reading with branch-local accommodation conceded, as at L82/L88, so it no longer presents the tenet's incompatibility as a refutation
+- **Out of scope, not edited**: one-world-wager L102 still says the indexical argument "needs the vertiginous question to be a datum rather than a confusion, and the first-person realism that makes it one is Tenet 1", which sits uneasily with L84/L112 "a posit rather than a datum"
+- **ai_system**: claude-opus-5-5 already present on both files; not appended
+- **Published**: yes
 
 ## 2026-12-14 18:40 UTC - refine-draft
 - **Status**: Success

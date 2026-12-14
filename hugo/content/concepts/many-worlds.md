@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-19
-ai_modified: 2026-12-12 22:20:17+00:00
+ai_modified: 2026-12-14 19:10:36+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-20 21:12:00+00:00
-lastmod: 2026-12-12 22:20:17+00:00
+lastmod: 2026-12-14 19:10:36+00:00
 modified: *id001
 related_articles:
 - '[[one-world-wager]]'
@@ -46,7 +46,7 @@ topics:
 - '[[free-will]]'
 ---
 
-The Many-Worlds Interpretation (MWI) holds that quantum measurement never collapses the wave function. Instead, every possible outcome occurs—the universe splits into branches, one for each possibility. The Unfinishable Map explicitly rejects MWI in the [No Many Worlds](/tenets/#no-many-worlds) tenet. The rejection is principled: MWI leaves the indexical question open, rests on contested probability recoveries, and gives consciousness no role in the physics.
+The Many-Worlds Interpretation (MWI) holds that quantum measurement never collapses the wave function. Instead, every possible outcome occurs—the universe splits into branches, one for each possibility. The Unfinishable Map explicitly rejects MWI in the [No Many Worlds](/tenets/#no-many-worlds) tenet. The rejection rests on the indexical question MWI leaves open; contested probability recoveries and consciousness's lack of physical role are costs, not grounds.
 
 ## What MWI Claims
 
@@ -64,7 +64,7 @@ The question "Why am I in *this* branch rather than that one?" seems meaningful.
 
 MWI says this question is malformed: both post-measurement persons are equally continuous with the pre-measurement you, and there is no further fact about which branch you "really" end up in.
 
-This doesn't match the phenomenology. You anticipate one definite future experience, not multiple incompatible ones—a felt reality of being *this* observer expecting *one* outcome that suggests a [haecceitistic](/concepts/haecceity/) truth about which branch is yours, unavailable to branch-egalitarian MWI.
+On the Map's reading, this misses the phenomenology. You anticipate one definite future experience, not multiple incompatible ones—a felt reality of being *this* observer expecting *one* outcome that the Map reads as a [haecceitistic](/concepts/haecceity/) truth about which branch is yours, though branch-local *de se* attribution accommodates it.
 
 MWI defenders invoke self-locating uncertainty: you should be uncertain which branch you'll find yourself in. But as [indexical knowledge](/concepts/indexical-knowledge-and-identity/) analysis shows, self-locating uncertainty normally involves a single world with indexically uncertain facts. Before branching, there's no fact to be uncertain about—both outcomes are equally real, and "you" end up in both. The strongest reply, due to Saunders and Wallace, sharpens this further by relativising indexicality to branches; the next subsection treats it directly.
 
@@ -127,7 +127,7 @@ Every interpretation faces the [hard problem](/topics/hard-problem-of-consciousn
 
 Why do branches contain conscious observers rather than philosophical zombies? The wave function evolves unitarily; nothing in that evolution distinguishes conscious from unconscious processes. MWI is consistent with consciousness but doesn't explain it.
 
-**For the Map**: The framework holds that consciousness participates in determining physical outcomes ([Bidirectional Interaction](/tenets/#bidirectional-interaction)). MWI explicitly denies this—consciousness plays no role in the physics; all outcomes occur regardless. This fundamental incompatibility motivates the tenet-level rejection.
+**For the Map**: The framework holds that consciousness participates in determining physical outcomes ([Bidirectional Interaction](/tenets/#bidirectional-interaction)). MWI explicitly denies this—consciousness plays no role in the physics; all outcomes occur regardless. This incompatibility is a cost; Tenet 4 rests on the indexical objection.
 
 ## The Illusionist Challenge
 
@@ -187,7 +187,7 @@ MWI conflicts with multiple site commitments:
 
 **Bidirectional Interaction**: The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet holds that consciousness causally influences physical outcomes—on the Map, by Born-preserving selection of which outcome is realised within objective-collapse events rather than triggering collapse itself. MWI denies any such influence: unitary evolution determines outcomes entirely, leaving no indeterminacies for consciousness to bias. If MWI is true, [mental causation](/concepts/mental-causation-and-downward-causation/) needs a different story. Consciousness becomes either epiphenomenal (accompanying but not affecting the physics) or eliminable (not a genuine category).
 
-**No Many Worlds**: This tenet directly encodes the rejection. The arguments above constitute its rationale. The indexical identity problem, the probability problem, and the failure to explain consciousness motivate rejecting MWI despite its mathematical elegance. Its full registration—support, reach, dependency, and price stated together—is [The One-World Wager](/apex/one-world-wager/).
+**No Many Worlds**: This tenet directly encodes the rejection. The arguments above constitute its rationale. The indexical identity problem carries the rejection; the probability problem and the failure to explain consciousness are registered costs. Its full registration—support, reach, dependency, and price stated together—is [The One-World Wager](/apex/one-world-wager/).
 
 **Occam's Razor Has Limits**: The [tenet](/tenets/#occams-limits) cautions against privileging simplicity when knowledge is incomplete. MWI defenders appeal to Occam: fewer laws (no collapse postulate) means simpler theory. But this is superficial—MWI trades ontological simplicity (one world) for law simplicity (one equation). Given our uncertainty about consciousness and its role in physics, preferring MWI on simplicity grounds is premature.
 
