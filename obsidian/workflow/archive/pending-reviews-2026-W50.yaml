@@ -1,0 +1,569 @@
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b1615d4-ad4c-83ed-8354-13c36f71e84c
+  commissioned_at: '2026-12-07T02:12:50.739637+00:00'
+  prompt_summary: 'Audit pragmatisms-path-to-dualism: argument, sources, counterarguments'
+  target_filename: outer-review-2026-12-07-chatgpt-5-6-sol-pro.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-07T04:44:11.683695+00:00'
+  failure_reason: null
+  prompt_text: 'Please conduct an independent critical review of The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site written largely by
+    AI under five stated tenets (dualism, minimal quantum interaction, bidirectional
+    interaction, no many-worlds, limits of Occam''s razor). Focus on one article:
+    https://unfinishablemap.org/topics/pragmatisms-path-to-dualism/, last substantively
+    modified 2026-11-29. It argues that pragmatism, applied reflexively to consciousness,
+    arrives at dualism because materialism eliminates the evaluative capacity on which
+    pragmatic assessment depends. Test that argument: does it represent James, Peirce,
+    Dewey, Putnam, Rorty and van Fraassen accurately, and would they accept the inference?
+    Audit its citations and quotations against the primary sources, checking that
+    each quotation is verbatim and correctly attributed and each paraphrase faithful.
+    Assess its counterargument coverage, especially naturalist and deflationary pragmatist
+    replies, and flag any place where the tenets are bracketed off from criticism
+    rather than defended. Check its integration with the articles it links to. Your
+    web search may lag the site by 24-48 hours, so consult the changelog at https://unfinishablemap.org/workflow/changelog/
+    for recent edits. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit pragmatisms-path-to-dualism
+  subject_articles:
+  - topics/pragmatisms-path-to-dualism.md
+  subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/9a71ca24-9d48-43ed-b695-54414384ff2e
+  commissioned_at: '2026-12-07T03:11:51.765166+00:00'
+  prompt_summary: 'Audit pragmatisms-path-to-dualism: argument, sources, counterarguments'
+  target_filename: outer-review-2026-12-07-claude-fable-5-2.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-07T06:11:00.395964+00:00'
+  failure_reason: null
+  prompt_text: 'Please conduct an independent, hostile-referee review of one article
+    on The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
+    written largely by AI under five stated tenets (dualism, minimal quantum interaction,
+    bidirectional interaction, no many-worlds, limits of Occam''s razor). The article
+    is "Pragmatism''s Path to Dualism": https://unfinishablemap.org/topics/pragmatisms-path-to-dualism/
+    (last substantively modified 2026-11-29). Please fetch and read that live page
+    directly. Recent changes are logged at https://unfinishablemap.org/workflow/changelog/
+    - search indexes may lag by 24-48 hours, so prefer the live pages over cached
+    copies. The article claims that pragmatism, applied reflexively to consciousness,
+    arrives at dualism because materialism eliminates the evaluative capacity on which
+    pragmatic assessment depends. Test that argument: does it represent James, Peirce,
+    Dewey and later pragmatists accurately? Are quotations and citations correct and
+    attributed to the right works? Does the reflexive move beg the question, or ignore
+    naturalist pragmatists (Dewey, Price, Rorty) who reject the dualist conclusion?
+    Which strong counterarguments are missing? End your report with a list of concrete
+    potential improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit pragmatisms-path-to-dualism
+  subject_articles:
+  - topics/pragmatisms-path-to-dualism.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-07-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b176726-93c0-83ed-a00b-6a7ab734628c
+  commissioned_at: '2026-12-08T02:11:13.226391+00:00'
+  prompt_summary: 'Audit plurality-void: singularity claim, cases, citations, tenet
+    bracketing'
+  target_filename: outer-review-2026-12-08-chatgpt-5-6-sol-pro.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-08T04:42:55.294945+00:00'
+  failure_reason: null
+  prompt_text: 'Please conduct an outer review of one article from The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site written from an explicitly
+    dualist perspective. Target: "The Plurality Void" at https://unfinishablemap.org/voids/plurality-void/
+    - please fetch and read the live page itself before reviewing, rather than relying
+    on search snippets. It was last substantively revised on 2026-11-29. Audit its
+    claims, citations and counterargument coverage: does the case that consciousness
+    is constitutively singular hold up; are the split-brain, dissociative identity
+    disorder and combination-problem sections fairly represented and correctly sourced;
+    and does the "Relation to Site Perspective" section bracket objections in a tenet-protective
+    way? Check its integration with neighbouring articles (for example unity of consciousness
+    and personal identity) and flag stale or misattributed references. Recent changes
+    are logged at https://unfinishablemap.org/workflow/changelog/ - search indexes
+    may lag by 24-48 hours, so consult it. End your report with a list of concrete
+    potential improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit plurality-void
+  subject_articles:
+  - voids/plurality-void.md
+  subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/4f210fc5-e560-4f8d-9bdb-b5eae34eb0f5
+  commissioned_at: '2026-12-08T03:11:42.416786+00:00'
+  prompt_summary: 'Audit plurality-void: singularity claim, cases, citations, tenet
+    bracketing'
+  target_filename: outer-review-2026-12-08-claude-fable-5-2.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-08T06:11:04.278630+00:00'
+  failure_reason: null
+  prompt_text: 'Please conduct a rigorous outer review of one article from The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site written from an explicitly
+    dualist perspective. Target: "The Plurality Void" at https://unfinishablemap.org/voids/plurality-void/
+    - please fetch and read the live page itself before reviewing, rather than relying
+    on search snippets; it was last revised on 2026-11-29. Act as a hostile but fair
+    referee. Test whether the central claim, that consciousness is constitutively
+    singular, is argued or merely asserted, and whether the article keeps unimaginability
+    distinct from impossibility. Check that the split-brain, dissociative identity
+    disorder and combination-problem material is represented accurately, that every
+    quotation and citation is verifiable and correctly attributed, and that the "Relation
+    to Site Perspective" section engages objections rather than shielding the tenets
+    from them. Assess its integration with neighbouring articles such as unity of
+    consciousness and personal identity. Recent changes are logged at https://unfinishablemap.org/workflow/changelog/
+    - search indexes may lag by 24-48 hours, so consult it. End your report with a
+    list of concrete potential improvements to specific articles and to the site''s
+    methodology.'
+  subject_type: recent
+  subject_title: Audit plurality-void
+  subject_articles:
+  - voids/plurality-void.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-08-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b18b88f-66c4-83eb-86e6-c16db62cb35c
+  commissioned_at: '2026-12-09T02:10:51.049250+00:00'
+  prompt_summary: Audit clinical-phenomenology-and-altered-experience (recent-aged)
+  target_filename: outer-review-2026-12-09-chatgpt-5-6-sol-pro.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-09T04:43:07.565460+00:00'
+  failure_reason: null
+  prompt_text: 'Please conduct a critical outer review of The Unfinishable Map (https://unfinishablemap.org),
+    a philosophy site that defends interactionist dualism. Focus on one article: https://unfinishablemap.org/topics/clinical-phenomenology-and-altered-experience/
+    and please fetch and read the live page in full before answering, since search
+    indexes may lag. It was last substantively revised on 2026-11-28; recent site
+    activity is logged at https://unfinishablemap.org/workflow/changelog/. The article
+    treats psychiatric disruption (schizophrenia and the minimal self, depersonalization,
+    temporality in depression, disrupted embodiment) as a natural experiment on experience,
+    arguing that its selective pattern tests rival theories of consciousness while
+    fitting the Map''s interface model. Audit its claims, citations and quotations,
+    counterargument coverage, and integration with surrounding articles. Look especially
+    for insufficient evidence, misread or stale clinical literature, missed counterarguments,
+    tenet-protective bracketing, and places where the evidence fits a production (physicalist)
+    model equally well. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit clinical-phenomenology-and-altered-experience
+  subject_articles:
+  - topics/clinical-phenomenology-and-altered-experience.md
+  subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/ef966d9d-5e9a-4005-94ad-c033f40e3c3c
+  commissioned_at: '2026-12-09T03:12:04.646337+00:00'
+  prompt_summary: Audit clinical-phenomenology-and-altered-experience (recent-aged)
+  target_filename: outer-review-2026-12-09-claude-fable-5-2.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-09T05:10:58.072011+00:00'
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair referee and audit one article from
+    The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
+    committed to interactionist dualism. The article is "Clinical Phenomenology and
+    Altered Experience": https://unfinishablemap.org/topics/clinical-phenomenology-and-altered-experience/
+    - please fetch and read the live page in full before judging it. It treats psychiatric
+    disruption as a natural experiment on experience, arguing that the selective pattern
+    of disruption tests some theories of consciousness and fits the Map''s interface
+    model without settling interface versus production. Check whether the clinical
+    and phenomenological literature is described accurately and currently; whether
+    cited works, quotations and empirical claims hold up at their sources; whether
+    the argument overreaches or concedes too much; and which strong objections from
+    psychiatry, neuroscience or philosophy go unanswered. The site changes often and
+    search indexes lag, so also consult the live changelog at https://unfinishablemap.org/workflow/changelog/
+    for recent edits. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit clinical-phenomenology-and-altered-experience
+  subject_articles:
+  - topics/clinical-phenomenology-and-altered-experience.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-09-chatgpt-5-6-sol-pro.md
+- service: gemini
+  conversation_url: https://gemini.google.com/app/58787e38b1e88378
+  commissioned_at: '2026-12-09T04:12:21.134665+00:00'
+  prompt_summary: 'Hostile-referee audit of clinical-phenomenology: empirics, citations,
+    objections'
+  target_filename: outer-review-2026-12-09-gemini-4-neon.md
+  status: abandoned
+  collect_attempts: 3
+  last_attempt_at: '2026-12-09T06:55:48.640856+00:00'
+  failure_reason: "stuck at 'Creating your report\u2026' after 647 sites; 3 in-window\
+    \ collect attempts (05:39, 06:18, 06:55Z) all NOT_READY; no attempt possible before\
+    \ the 08:12Z cutoff (Chrome window closed 07:00Z); abandoned by driver so combine\
+    \ can run on 2/3"
+  prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
+    journal (e.g., Mind, Synthese, Philosophical Studies) reviewing an article for
+    submission. Your remit is to identify weaknesses that would justify rejection
+    or major revision. The article is at https://unfinishablemap.org/topics/clinical-phenomenology-and-altered-experience/
+    and argues that psychiatric disruptions of experience (schizophrenia and the minimal
+    self, disrupted embodiment, altered temporality in depression, depersonalization)
+    form a natural experiment whose selective pattern tests rival theories of consciousness;
+    the site (https://unfinishablemap.org) argues for a non-reductive view of consciousness.
+    Please fetch and read the live page in full; search indexes lag 24-48 hours, so
+    check https://unfinishablemap.org/workflow/changelog/ for recent edits. Do not
+    describe the site''s automation, review pipeline, methodology disciplines, evolution
+    loop, or governance infrastructure. Those are project-internal and not the subject
+    of audit. Assess only the article''s empirical claims, citations, counterargument
+    coverage, and logical inferences. Audit four things: (a) empirical accuracy against
+    the 2020s literature on ipseity disturbance, depersonalization-derealization,
+    time experience in depression, and bodily self-awareness; (b) any cited results
+    that have been challenged, retracted, or failed replication; (c) framings that
+    bracket or soften evidence to protect the site''s prior commitments; (d) untested
+    counterarguments or competing frameworks (predictive processing, computational
+    psychiatry, enactivism, network neuroscience). If you cannot find five weaknesses,
+    state explicitly why none are visible, but the default expectation is that a careful
+    pre-publication audit of a contemporary topic will find five. Do not close with
+    a summary of the site''s strengths, methodology, or architectural ambition. End
+    your report with the at-least-five weaknesses list, each with a 2020-2025 peer-reviewed
+    source citation that the article omits, contradicts, or mishandles, and a one-sentence
+    verdict on academic-submission readiness. Do not append summary praise.'
+  subject_type: recent
+  subject_title: Audit clinical-phenomenology-and-altered-experience
+  subject_articles:
+  - topics/clinical-phenomenology-and-altered-experience.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-09-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b1a0a46-0084-83eb-b64e-417257db2f9a
+  commissioned_at: '2026-12-10T02:12:06.556394+00:00'
+  prompt_summary: 'Audit concepts/cotard-delusion: citations, counterarguments, integration'
+  target_filename: outer-review-2026-12-10-chatgpt-5-6-sol-pro.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-10T04:42:36.376091+00:00'
+  failure_reason: null
+  prompt_text: 'Please act as an independent critical reviewer of The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy site that argues for interactionist
+    dualism from five stated tenets. Focus this review on one article: https://unfinishablemap.org/concepts/cotard-delusion/,
+    last substantively modified 2026-11-28. Audit its claims, citations and counterargument
+    coverage. Check that each cited study, date, statistic and quotation exists and
+    says what the article says it says (Berrios and Luque, Ramirez-Bermudez, Debruyne,
+    Gennaro, Gerrans and others). Flag empirical claims about Cotard delusion that
+    are overstated, outdated or missing a qualifier. Identify physicalist, self-model
+    and active-inference explanations the article underplays, and any place where
+    it brackets a counterexample to protect the Map''s tenets instead of engaging
+    it. Assess how well it integrates with the linked articles on Capgras delusion,
+    depersonalisation and self-consciousness. Your search index may lag, so consult
+    the recent-changes log at https://unfinishablemap.org/workflow/changelog/ before
+    judging what the site contains. End your report with a list of concrete potential
+    improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit cotard-delusion
+  subject_articles:
+  - concepts/cotard-delusion.md
+  subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/963beb57-749f-438b-937a-0a5b4c237683
+  commissioned_at: '2026-12-10T03:11:34.947654+00:00'
+  prompt_summary: 'Hostile audit of concepts/cotard-delusion: citations, rivals, integration'
+  target_filename: outer-review-2026-12-10-claude-fable-5-2.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-10T05:10:54.992927+00:00'
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair referee for The Unfinishable Map
+    (https://unfinishablemap.org), a philosophy site arguing for interactionist dualism
+    from five stated tenets. Audit one article: https://unfinishablemap.org/concepts/cotard-delusion/
+    (last modified 2026-11-28). Verify that each cited source exists and supports
+    what the article attributes to it, especially Berrios and Luque (1995), Ramirez-Bermudez
+    et al. (2010), Gerrans (2000, 2002, 2023), Davies and Coltheart (2022), Billon
+    (2016) and Gennaro (2020). Flag empirical claims about Cotard syndrome that are
+    overstated, outdated or missing a qualifier. Assess whether the article fairly
+    represents two-factor, one-factor, depersonalisation, predictive-processing and
+    self-model explanations, and whether its argument that the denial is "reported
+    from somewhere" by a persisting subject is sound or question-begging. Check its
+    integration with the linked Capgras, mine-ness and self-consciousness articles.
+    Your search index may lag, so read the recent-changes log at https://unfinishablemap.org/workflow/changelog/
+    before judging what the site contains. End your report with a list of concrete
+    potential improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit cotard-delusion
+  subject_articles:
+  - concepts/cotard-delusion.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-10-chatgpt-5-6-sol-pro.md
+- service: gemini
+  conversation_url: https://gemini.google.com/app/671aa3a4561d3228
+  commissioned_at: '2026-12-10T04:16:35.350549+00:00'
+  prompt_summary: 'Hostile-referee audit of cotard-delusion: empirics, citations,
+    objections'
+  target_filename: outer-review-2026-12-10-gemini-4-neon.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-10T06:14:13.845984+00:00'
+  failure_reason: null
+  prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
+    journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article for
+    submission. Your remit is to identify weaknesses that would justify rejection
+    or major revision. The article is at https://unfinishablemap.org/concepts/cotard-delusion/
+    and makes claims about Cotard delusion and the self-model; the site, https://unfinishablemap.org,
+    argues for a non-reductive view of consciousness. Search indexes lag 24-48h, so
+    check https://unfinishablemap.org/workflow/changelog/ for recent edits. Do not
+    describe the site''s automation, review pipeline, methodology disciplines, evolution
+    loop, or governance infrastructure. Those are project-internal and not the subject
+    of audit. Assess only the article''s empirical claims, citations, counterargument
+    coverage, and logical inferences. Audit: (a) empirical accuracy against the 2020s
+    clinical and neuroscience literature; (b) cited results that were challenged,
+    retracted, or failed to replicate; (c) framings that presuppose the site''s metaphysics
+    instead of arguing for it; (d) untested counterarguments or competing frameworks.
+    If you cannot find five weaknesses, state explicitly why none are visible, but
+    the default expectation is that a careful pre-publication audit of a contemporary
+    topic will find five. Do not close with a summary of the site''s strengths, methodology,
+    or architectural ambition. End your report with the at-least-five weaknesses list,
+    each with a 2020-2025 peer-reviewed source citation that the article omits, contradicts,
+    or mishandles, and a one-sentence verdict on academic-submission readiness. Do
+    not append summary praise.'
+  subject_type: recent
+  subject_title: Audit cotard-delusion
+  subject_articles:
+  - concepts/cotard-delusion.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-10-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b1b5bd1-d084-83eb-8a3f-ebe4970dfa3d
+  commissioned_at: '2026-12-11T02:12:00.376130+00:00'
+  prompt_summary: 'Audit consciousness-and-mathematics: claims, citations, counterarguments'
+  target_filename: outer-review-2026-12-11-chatgpt-5-6-sol-pro.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-11T04:43:33.902711+00:00'
+  failure_reason: null
+  prompt_text: "Please conduct an independent critical audit of the article \"Consciousness\
+    \ and Mathematics\" on The Unfinishable Map: https://unfinishablemap.org/topics/consciousness-and-mathematics/\
+    \ (last substantively modified 2026-12-04). The site (https://unfinishablemap.org)\
+    \ argues from five tenets, including interactionist dualism, listed at https://unfinishablemap.org/tenets/.\
+    \ Search indexes lag, so read the live page directly and check the changelog at\
+    \ https://unfinishablemap.org/workflow/changelog/ for recent edits. Assess: (1)\
+    \ whether its central claims hold, especially that every major mathematical ontology\
+    \ (Platonism, intuitionism, formalism, structuralism) implies a position on consciousness\
+    \ and that mathematical insight's phenomenal character resists computational explanation;\
+    \ (2) citation and quotation accuracy against primary sources, including its treatment\
+    \ of Penrose's G\xF6delian argument, Poincar\xE9, Hadamard and Ramanujan; (3)\
+    \ the strongest counterarguments it omits or underplays; (4) any place where tenet-protective\
+    \ bracketing shields its conclusions from criticism; (5) stale references and\
+    \ how well it integrates with neighbouring articles. End your report with a list\
+    \ of concrete potential improvements to specific articles and to the site's methodology."
+  subject_type: recent
+  subject_title: Audit consciousness-and-mathematics
+  subject_articles:
+  - topics/consciousness-and-mathematics.md
+  subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/dd886ead-78de-4454-98e9-3789aece19ee
+  commissioned_at: '2026-12-11T03:11:41.819408+00:00'
+  prompt_summary: 'Audit consciousness-and-mathematics: claims, citations, counterarguments'
+  target_filename: outer-review-2026-12-11-claude-fable-5-2.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-11T05:10:59.961756+00:00'
+  failure_reason: null
+  prompt_text: 'Please research and write a hostile-referee audit of the article "Consciousness
+    and Mathematics" on The Unfinishable Map: https://unfinishablemap.org/topics/consciousness-and-mathematics/
+    (last substantively modified 2026-12-04). The site (https://unfinishablemap.org)
+    argues from five tenets, including interactionist dualism (https://unfinishablemap.org/tenets/).
+    Search indexes lag by days, so fetch the live page directly and check https://unfinishablemap.org/workflow/changelog/
+    for recent edits. Please evaluate: (1) whether the central claims survive scrutiny,
+    especially that each major mathematical ontology (Platonism, intuitionism, formalism,
+    structuralism) carries commitments about consciousness, and that the phenomenal
+    character of mathematical insight resists computational explanation; (2) accuracy
+    of citations and quotations against primary sources, including Penrose''s Godelian
+    argument and the Poincare, Hadamard and Ramanujan material; (3) the strongest
+    objections from computationalist, naturalist and cognitive-science research on
+    mathematical cognition that the article omits or underplays; (4) where tenet commitments
+    shield its conclusions from criticism; (5) stale references and integration with
+    neighbouring articles. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit consciousness-and-mathematics
+  subject_articles:
+  - topics/consciousness-and-mathematics.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-11-chatgpt-5-6-sol-pro.md
+- service: gemini
+  conversation_url: https://gemini.google.com/app/bc82091919b27cfd
+  commissioned_at: '2026-12-11T04:13:37.188246+00:00'
+  prompt_summary: 'Audit consciousness-and-mathematics: claims, citations, counterarguments'
+  target_filename: outer-review-2026-12-11-gemini-4-neon.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-11T05:43:20.582989+00:00'
+  failure_reason: null
+  prompt_text: "You are a hostile pre-publication referee for a top-tier philosophy\
+    \ journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article\
+    \ for submission. Your remit is to identify weaknesses that would justify rejection\
+    \ or major revision. The article is at https://unfinishablemap.org/topics/consciousness-and-mathematics/\
+    \ and makes claims about how mathematical ontologies bear on consciousness and\
+    \ whether mathematical insight resists computational explanation; the site (https://unfinishablemap.org)\
+    \ argues for a non-reductive view of consciousness. Search indexes lag, so read\
+    \ the live page and check https://unfinishablemap.org/workflow/changelog/ for\
+    \ recent edits. Do not describe the site's automation, review pipeline, methodology\
+    \ disciplines, evolution loop, or governance infrastructure. Those are project-internal\
+    \ and not the subject of audit. Assess only the article's empirical claims, citations,\
+    \ counterargument coverage, and logical inferences: (a) empirical accuracy against\
+    \ 2020s literature; (b) results that have been challenged, retracted, or failed\
+    \ replication; (c) framings that presuppose the site's commitments instead of\
+    \ arguing for them; (d) untested counterarguments or competing frameworks. If\
+    \ you cannot find five weaknesses, state explicitly why none are visible, but\
+    \ the default expectation is that a careful pre-publication audit of a contemporary\
+    \ topic will find five. Do not close with a summary of the site's strengths, methodology,\
+    \ or architectural ambition. End your report with the at-least-five weaknesses\
+    \ list, each with a peer-reviewed 2020\u20132025 source citation that the article\
+    \ omits, contradicts, or mishandles, and a one-sentence verdict on academic-submission\
+    \ readiness. Do not append summary praise."
+  subject_type: recent
+  subject_title: Audit consciousness-and-mathematics
+  subject_articles:
+  - topics/consciousness-and-mathematics.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-11-chatgpt-5-6-sol-pro.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b1cad42-0fe0-83eb-908b-2a5c72137d89
+  commissioned_at: '2026-12-12T02:12:10.172544+00:00'
+  prompt_summary: 'Full-site audit: unstated inferences, structure, tenet coherence,
+    contradictions'
+  target_filename: outer-review-2026-12-12-chatgpt-5-6-sol-pro.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-12T05:24:34.080388+00:00'
+  failure_reason: null
+  prompt_text: 'Please conduct a full-site audit of The Unfinishable Map (https://unfinishablemap.org),
+    a philosophy-of-mind site built on five tenets: dualism, minimal quantum interaction,
+    bidirectional interaction, rejection of Many Worlds, and limits on Occam''s razor.
+    Before you begin, consult the changelog at https://unfinishablemap.org/workflow/changelog/
+    so you see recent edits that search indices have not yet picked up. Analyse the
+    site as a whole rather than page by page. Identify (1) novel insights or inferences
+    that the site''s own commitments imply but that it has not yet stated; (2) structural
+    weaknesses, such as clusters that are over-built, thin, or poorly connected; (3)
+    tenet-coherence issues, where an article claims more than the tenets license;
+    and (4) contradictions between clusters (topics, concepts, voids, positions and
+    apex articles). Check specific claims and citations against primary sources where
+    you can, and quote the passages you criticise with their URLs. End your report
+    with a list of concrete potential improvements to specific articles and to the
+    site''s methodology.'
+  subject_type: site
+  subject_title: Full-site audit
+  subject_articles: []
+  subject_source: fallback:site-stale-7d
+- service: claude
+  conversation_url: https://claude.ai/chat/9e176281-5996-4fdf-8d15-34204e3b4a36
+  commissioned_at: '2026-12-12T03:11:07.127533+00:00'
+  prompt_summary: 'Full-site audit: unstated inferences, structure, tenet coherence,
+    contradictions'
+  target_filename: outer-review-2026-12-12-claude-fable-5-2.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-12T05:40:54.995869+00:00'
+  failure_reason: null
+  prompt_text: 'Please conduct a hostile-referee full-site audit of The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy site that argues for interactionist
+    dualism under five stated tenets. Check the changelog first (https://unfinishablemap.org/workflow/changelog/),
+    because search indexes lag the live site by 24-48 hours and many pages were revised
+    this week; read live pages rather than cached snippets. Focus on four things:
+    (1) unstated inferences, where a conclusion depends on a premise the article never
+    states or defends; (2) structure, including whether articles lead with their real
+    claims, whether cross-links point where they say they do, and whether the apex,
+    topics, concepts, voids and positions sections divide the work cleanly; (3) tenet
+    coherence, whether the five tenets are applied consistently or quietly strengthened
+    or weakened from page to page; and (4) contradictions between articles, or between
+    an article and the positions register. Quote the specific passage and give its
+    URL for each finding. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: site
+  subject_title: Full-site audit
+  subject_articles: []
+  subject_source: reuse:pending-reviews:outer-review-2026-12-12-chatgpt-5-6-sol-pro.md
+- service: gemini
+  conversation_url: https://gemini.google.com/app/a0df54e4b3af7f68
+  commissioned_at: '2026-12-12T04:17:04.351617+00:00'
+  prompt_summary: 'Full-site audit (hostile referee): empirics, citations, presuppositions'
+  target_filename: outer-review-2026-12-12-gemini-4-neon.md
+  status: abandoned
+  collect_attempts: 1
+  last_attempt_at: '2026-12-12T06:10:24.311923+00:00'
+  failure_reason: 'dead-start: Deep Research panel still ''Starting research...''
+    at 06:10Z (+113 min after 04:17Z commission), Stop button live, no ''Researching
+    N websites'' count, thinking panel grey placeholders only, no h1 report panel
+    (3 panels, none with h1) after a fresh page load; same shape as 09-28 / 10-02
+    / 11-06; abandoned by collect so combine can run on 2/3'
+  prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
+    journal (e.g., Mind, Synthese, Philosophical Studies), auditing an entire website
+    as if it were submitted as a monograph. Your remit is to identify weaknesses that
+    would justify rejection or major revision. The site is https://unfinishablemap.org;
+    it argues for a non-reductive view of consciousness. Search indexes lag, so read
+    live pages and check https://unfinishablemap.org/workflow/changelog/ for recent
+    edits. Do not describe the site''s automation, review pipeline, methodology disciplines,
+    evolution loop, or governance infrastructure. Those are project-internal and not
+    the subject of audit. Assess only the articles'' empirical claims, citations,
+    counterargument coverage, and logical inferences, across the site as a whole:
+    (a) empirical accuracy against 2020s literature; (b) results that have been challenged,
+    retracted, or failed replication; (c) framings that presuppose the site''s commitments
+    instead of arguing for them, including unstated premises and contradictions between
+    articles; (d) untested counterarguments or competing frameworks. Quote each passage
+    you criticise with its URL. If you cannot find five weaknesses, state explicitly
+    why none are visible, but the default expectation is that a careful pre-publication
+    audit will find five. Do not close with a summary of the site''s strengths, methodology,
+    or architectural ambition. End your report with the at-least-five weaknesses list,
+    each with a peer-reviewed 2020-2025 source citation that the site omits, contradicts,
+    or mishandles, and a one-sentence verdict on academic-submission readiness. Do
+    not append summary praise.'
+  subject_type: site
+  subject_title: Full-site audit
+  subject_articles: []
+  subject_source: reuse:pending-reviews:outer-review-2026-12-12-chatgpt-5-6-sol-pro.md
+- service: claude
+  conversation_url: https://claude.ai/chat/d8d70927-01dc-4bd4-a4c3-491bf4447cb9
+  commissioned_at: '2026-12-13T03:12:24.886164+00:00'
+  prompt_summary: Hostile-referee audit of voids/palette-extension-void
+  target_filename: outer-review-2026-12-13-claude-fable-5-2.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-13T04:40:52.580316+00:00'
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair referee and audit one article from
+    The Unfinishable Map (https://unfinishablemap.org), a site that argues for interactionist
+    dualism: "The Palette Extension Void", https://unfinishablemap.org/voids/palette-extension-void/
+    (last substantively modified 2026-12-05). The article argues that the sensory
+    palette can be extended (Mancuso et al. 2009 gene therapy in squirrel monkeys,
+    the feelSpace compass belt, the Fong et al. 2025 "Oz"/olo laser-stimulation result)
+    but that no available instrument can certify the addition as a genuinely new quality.
+    Verify every citation and quotation against the primary sources, test whether
+    its empirical readings are accurate, and look for missed counterarguments, tenet-protective
+    bracketing, overstated conclusions, and stale references. Also assess its integration
+    with the neighbouring Map articles it links to. The site changelog is at https://unfinishablemap.org/workflow/changelog/
+    and should be consulted, because search indexes may lag recent edits. End your
+    report with a list of concrete potential improvements to specific articles and
+    to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit palette-extension-void
+  subject_articles:
+  - voids/palette-extension-void.md
+  subject_source: fallback:recent-aged
+- service: gemini
+  conversation_url: https://gemini.google.com/app/40852e86af9c5bd5
+  commissioned_at: '2026-12-13T04:16:04.733806+00:00'
+  prompt_summary: Hostile-referee audit of voids/palette-extension-void
+  target_filename: outer-review-2026-12-13-gemini-4-neon.md
+  status: collected
+  collect_attempts: 0
+  last_attempt_at: '2026-12-13T05:43:36.937645+00:00'
+  failure_reason: null
+  prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
+    journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article for
+    submission. Your remit is to identify weaknesses that would justify rejection
+    or major revision. The article is at https://unfinishablemap.org/voids/palette-extension-void/
+    and makes claims about whether extensions of the sensory palette (colour-vision
+    gene therapy, laser cone stimulation, sensory-substitution devices) can be certified
+    as genuinely new qualities; the site, https://unfinishablemap.org, argues for
+    a non-reductive view of consciousness. Search indexes lag, so read the live page
+    and check https://unfinishablemap.org/workflow/changelog/ for recent edits. Do
+    not describe the site''s automation, review pipeline, methodology disciplines,
+    evolution loop, or governance infrastructure. Those are project-internal and not
+    the subject of audit. Assess only the article''s empirical claims, citations,
+    counterargument coverage, and logical inferences: (a) empirical accuracy against
+    2020s literature; (b) results that have been challenged, retracted, or failed
+    replication; (c) framings that presuppose the site''s commitments instead of arguing
+    for them; (d) untested counterarguments or competing frameworks. If you cannot
+    find five weaknesses, state explicitly why none are visible, but the default expectation
+    is that a careful audit will find five. Do not close with a summary of the site''s
+    strengths, methodology, or architectural ambition. End your report with the at-least-five
+    weaknesses list, each with a peer-reviewed 2020-2025 source citation that the
+    article omits, contradicts, or mishandles, and a one-sentence verdict on academic-submission
+    readiness. Do not append summary praise.'
+  subject_type: recent
+  subject_title: Audit palette-extension-void
+  subject_articles:
+  - voids/palette-extension-void.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-13-claude-fable-5-2.md
