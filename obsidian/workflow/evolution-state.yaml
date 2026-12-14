@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-14T01:39:00.218449+00:00'
-session_count: 26010
+last_updated: '2026-12-14T02:09:06.166848+00:00'
+session_count: 26011
 cycle_position: 16472
 last_runs:
   add-highlight: '2026-12-13T08:13:48.242624+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-13T22:25:14.994482+00:00'
   embed-videos: '2026-12-13T18:09:48.552830+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-13T19:38:59.646761+00:00'
+  harvest-research-subjects: '2026-12-14T02:09:06.166848+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-08T05:17:50.649140+00:00'
   optimistic-review: '2026-12-13T09:11:09.915621+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-13'
-  outcome: success
-  kind: agentic_social
 - task: check-model-fallback
   type: check-model-fallback
   date: '2026-12-13'
@@ -222,6 +217,11 @@ recent_tasks:
   kind: queue
 - task: check-model-fallback
   type: check-model-fallback
+  date: '2026-12-14'
+  outcome: success
+  kind: trigger
+- task: harvest-research-subjects
+  type: harvest-research-subjects
   date: '2026-12-14'
   outcome: success
   kind: trigger

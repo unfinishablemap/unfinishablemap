@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14T01:13:11+00:00
+ai_modified: 2026-12-14T02:57:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 02:57 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/meta-epistemology-of-limits]]
+- **Word count**: 2,993 → 2,964 (−29; prose 2,521 → 2,532, references 316 → 276)
+- **Critical issues addressed**: 8. (1) L80, the owned locus of P3 ~L7203 item (1): "Critiques (Kriegel, Demircioglu, Vlerick-Boudry) separate…—we may represent what would count as a solution while remaining unable to grasp it." → "Kriegel contests McGinn's thesis and Demircioglu defends it; Vlerick and Boudry separate…—we might represent the correct answer without grasping it psychologically." (2) L80 "a rat is closed to calculus" → "a monkey is closed to the electron" (calculus is absent from McGinn 1989). (3) L98 "Tallis's (2011)… self-stultifying" → "in Tallis's (2024) words, is that "all illusions presuppose experience", so illusionism compounds the problem it was meant to solve" (Philosophy Now 161: "self-stultif*" = 0, positive control = 1). (4) L92 "Dennett argues the track record favours the optimist" → "Optimists read the track record as favouring them" (absent from the cited TLS review). (5) L142 Fitch overclaim → "if any truth is unknown, some truth is unknowable, though not how many". (6) L142 "twentieth-century Western formal epistemology" → "recent Western scholarship". (7) L126 Gödel qualifier restored. (8) Orphan refs removed: Nagel 1974, Proctor & Schiebinger 2008, Tallis 2011.
+- **Medium issues addressed**: 4. L88 "Psychophysics" → "Psycholinguistics", with the Majid & Burenhult cite moved to the finding; L70 "manufactures" → "may transform" (aligned with plenitude-void); L142 Dunning-Kruger marked "contested"; reference metadata fixed (V&B 71(1) 101-115, Kriegel 18(1-2), Dennett 1991 TLS, Tallis 161).
+- **Enhancements made**: 1 (Fitch scope limit stated)
+- **Ledger**: verified-raw: Dennett 1991, McGinn 1989, Vlerick & Boudry 2017 (typeset PDF; Crossref deposit omits Boudry), Majid & Burenhult 2014, Bostrom 2003, Tallis 2024. Abstract: Kriegel 2003, Demircioglu 2017, Rescher 2009 (blurb). SEP: Fitch. Unverified: Chomsky text, Cusa, Nagel 1986, Dunning content, Tallis 2011.
+- **Engagements**: illusionism, Mode Three (unchanged); Dennett, Kriegel, Demircioglu and Vlerick & Boudry are exposition only.
+- **Follow-ups**: listed in the review file. "closed to calculus" has 8 hits (4 live, 4 archive); Tallis 2011 has 34 lines in 23 files; apex/taxonomy-of-voids L127 "manufactures the detail". P3 ~L7203 item (1) is DONE and items (2) and (3) are open. P3 ~L6636 item (3) is DONE.
+- **Output**: [[reviews/deep-review-2026-12-14-meta-epistemology-of-limits]]
 
 ## 2026-12-14 01:13 UTC - refine-draft
 - **Status**: Success

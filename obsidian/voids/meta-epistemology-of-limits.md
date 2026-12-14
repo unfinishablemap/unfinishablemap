@@ -2,9 +2,9 @@
 title: "The Meta-Epistemology of Cognitive Limits"
 description: "Can we know our cognitive limits are genuine? Estimate their total scope? Predict which will dissolve? Tell natural features from designed constraints? All four meta-questions may be structurally unanswerable from within any limited mind—and the undecidability itself is informative."
 created: 2026-01-16
-modified: 2026-11-16
+modified: 2026-12-14
 human_modified: null
-ai_modified: 2026-11-16T22:50:13+00:00
+ai_modified: 2026-12-14T02:54:27+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -48,7 +48,7 @@ author: null
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-03-19
 last_curated: null
-last_deep_review: 2026-07-06T17:23:41+00:00
+last_deep_review: 2026-12-14T02:54:27+00:00
 coalesced_from:
   - "/voids/epistemology-of-cognitive-limits/"
   - "/voids/natural-vs-designed-limits/"
@@ -67,7 +67,7 @@ Distinguishing *difficult* from *impossible* seems straightforward; in practice 
 
 **Success proves contingency; failure proves nothing.** Solving shows the problem was solvable. Failing—even across centuries—cannot establish permanent closure.
 
-**Assessment requires the faculties under assessment.** Determining whether our architecture has limits requires using that architecture—an instance of the [[self-reference-paradox]] that [[mysterianism|cognitive closure]] makes precise. [[self-opacity|Introspective opacity]] ensures we cannot simply look inward. The [[phenomenal-quality-void|phenomenal quality void]] deepens the trap: the conviction that the question is *about something real* is produced by a phenomenal stamp that is structurally hidden and demonstrably fallible. The [[plenitude-void|plenitude void]] is the same recursion at the level of phenomenal *content*: introspective probes direct attention, and attention manufactures the detail sought.
+**Assessment requires the faculties under assessment.** Determining whether our architecture has limits requires using that architecture—an instance of the [[self-reference-paradox]] that [[mysterianism|cognitive closure]] makes precise. [[self-opacity|Introspective opacity]] ensures we cannot simply look inward. The [[phenomenal-quality-void|phenomenal quality void]] deepens the trap: the conviction that the question is *about something real* is produced by a phenomenal stamp that is structurally hidden and demonstrably fallible. The [[plenitude-void|plenitude void]] is the same recursion at the level of phenomenal *content*: introspective probes direct attention, and attention may transform the detail sought.
 
 ## Three Verdicts
 
@@ -77,7 +77,7 @@ Dennett and others argue cognitive closure remains undemonstrated: McGinn owes a
 
 ### The Pessimist Position
 
-Chomsky and McGinn argue cognitive limits follow from basic biology: any endowment providing scope also imposes limits. Chomsky distinguishes *problems* (solvable by our architecture) from *mysteries* (requiring concepts outside what minds like ours can form). [[biological-cognitive-closure|Evolution shaped cognition for specific tasks]]; there is no reason to expect universal access to truth. McGinn formalises this as *cognitive closure*: a rat is closed to calculus not for lack of effort but because its concept-forming procedures cannot extend there. Critiques (Kriegel, Demircioglu, Vlerick-Boudry) separate *representational* from *psychological* closure—we may represent what would count as a solution while remaining unable to grasp it. The [[closure-types-void|closure-types void]] makes this a second-order limit: no reliable procedure distinguishes which type one faces from inside. The [[conceptual-scheme-void|conceptual scheme void]] drops a level further—what minds may lack is not a specific concept but the categorial *shape* any such concept would need to take.
+Chomsky and McGinn argue cognitive limits follow from basic biology: any endowment providing scope also imposes limits. Chomsky distinguishes *problems* (solvable by our architecture) from *mysteries* (requiring concepts outside what minds like ours can form). [[biological-cognitive-closure|Evolution shaped cognition for specific tasks]]; there is no reason to expect universal access to truth. McGinn formalises this as *cognitive closure*: a monkey is closed to the electron not for lack of effort but because its concept-forming procedures cannot extend there. Kriegel contests McGinn's thesis and Demircioglu defends it; Vlerick and Boudry separate *representational* from *psychological* closure—we might represent the correct answer without grasping it psychologically. The [[closure-types-void|closure-types void]] makes this a second-order limit: no reliable procedure distinguishes which type one faces from inside. The [[conceptual-scheme-void|conceptual scheme void]] drops a level further—what minds may lack is not a specific concept but the categorial *shape* any such concept would need to take.
 
 ### The Suspended Position
 
@@ -85,17 +85,17 @@ The question may be formally undecidable from within. If mysterianism is true, w
 
 ## Historical Evidence: Dissolution and Asymmetry
 
-Concepts once deemed unthinkable became routine: irrational numbers, non-Euclidean geometry, quantum indeterminacy. Each dissolved by replacing the framework rather than solving the original question. Quantum mechanics refines the pattern: formalism succeeds while interpretation remains psychologically opaque. Psychophysics has since supplied a measured instance: odor naming, treated "from Plato to Pinker" (Majid and Burenhult's framing) as universally, structurally ineffable, decomposed under better cross-cultural sampling—Jahai hunter-gatherers name odors as consistently as colours—into a cultural component plus a contested architectural residue (Majid & Burenhult 2014). At least one canonical "unexplorable" territory proved partly unexplored; [[apophatic-cartography]] carries the base-rate lesson for Unexplorable classifications.
+Concepts once deemed unthinkable became routine: irrational numbers, non-Euclidean geometry, quantum indeterminacy. Each dissolved by replacing the framework rather than solving the original question. Quantum mechanics refines the pattern: formalism succeeds while interpretation remains psychologically opaque. Psycholinguistics has since supplied a measured instance: odor naming, treated "from Plato to Pinker" (Majid and Burenhult's framing) as universally, structurally ineffable, decomposed under better cross-cultural sampling—Jahai hunter-gatherers name odors as consistently as colours (Majid & Burenhult 2014)—into a cultural component plus a contested architectural residue. At least one canonical "unexplorable" territory proved partly unexplored; [[apophatic-cartography]] carries the base-rate lesson for Unexplorable classifications.
 
 **Dissolved limits** depend on [[handedness-void|specific false assumptions]], stay domain-specific, and yield to new representational tools. **Persistent limits** recur across cultures and centuries (Leibniz posed essentially the same [[hard-problem-of-consciousness|hard problem]] in 1714 that Chalmers formalised in 1995), involve self-reference, and resist interpretation even when formalism succeeds. The hard problem scores high on persistent-limit indicators—yet every dissolved limit *also* looked permanent to those inside it.
 
-The evidence is asymmetric. Every dissolution proves a specific limit was apparent; no persistence proves a limit is permanent. Dennett argues the track record favours the optimist, but this generalises from the only cases that leave evidence. Permanent limits leave no trace.
+The evidence is asymmetric. Every dissolution proves a specific limit was apparent; no persistence proves a limit is permanent. Optimists read the track record as favouring them, but this generalises from the only cases that leave evidence. Permanent limits leave no trace.
 
 ## The Illusionist Challenge
 
 [[illusionism|Illusionists]] like Frankish and Dennett pose a more radical challenge: the question may be malformed because it presupposes phenomenal consciousness that doesn't exist. If consciousness is an introspective illusion, the voids question dissolves into one about representation alone.
 
-Three responses are usually offered, and the first is the weakest. **Regress**: the standard reply is Tallis's (2011), that something must experience the illusion, which he takes to make illusionism self-stultifying. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([[functional-seeming|functional seeming]] is Frankish's account of how). Neither side closes the case against the other inside the rival's framework. **Structural persistence**: even granting illusionism, any system assessing its own representational limits faces the same self-referential problem—and this holds without assuming phenomenal realism, which is why it does the work the regress cannot. **Illusionism-as-symptom**: denying the phenomenon might itself be what cognitive closure looks like from inside, though this is a diagnosis rather than an argument and should not be mistaken for one. The substantive point is the relocation move: the illusionist challenge relocates the meta-question rather than dissolving it.
+Three responses are usually offered, and the first is the weakest. **Regress**: the standard reply, in Tallis's (2024) words, is that "all illusions presuppose experience", so illusionism compounds the problem it was meant to solve. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([[functional-seeming|functional seeming]] is Frankish's account of how). Neither side closes the case against the other inside the rival's framework. **Structural persistence**: even granting illusionism, any system assessing its own representational limits faces the same self-referential problem—and this holds without assuming phenomenal realism, which is why it does the work the regress cannot. **Illusionism-as-symptom**: denying the phenomenon might itself be what cognitive closure looks like from inside, though this is a diagnosis rather than an argument and should not be mistaken for one. The substantive point is the relocation move: the illusionist challenge relocates the meta-question rather than dissolving it.
 
 ## Could Limits Be Designed?
 
@@ -123,7 +123,7 @@ Whitehead's process philosophy suggests cognitive limits may be neither fixed wa
 
 ## The Recursive Trap
 
-Asking "are my limits genuine?" or "are my limits designed?" is the meta-level form of the [[self-reference-paradox|self-reference paradox]]: the faculties used to ask are part of the system under investigation, with no un-inspected baseline standing outside for comparison. Some questions can only be answered from outside: a formal system cannot prove its own consistency (Gödel); a simulation cannot detect itself using only simulated tools; a mind cannot determine whether its limits are natural or designed using only the limited cognition in question.
+Asking "are my limits genuine?" or "are my limits designed?" is the meta-level form of the [[self-reference-paradox|self-reference paradox]]: the faculties used to ask are part of the system under investigation, with no un-inspected baseline standing outside for comparison. Some questions can only be answered from outside: a consistent formal system containing arithmetic cannot prove its own consistency (Gödel); a simulation cannot detect itself using only simulated tools; a mind cannot determine whether its limits are natural or designed using only the limited cognition in question.
 
 This creates a distinctive void combining all [[three-kinds-of-void|three categories]]. **Unexplored**: philosophy rarely asks whether limits could be artifacts of design. **Unexplorable**: if faculties were constrained to prevent detecting the constraint, no internal method could succeed. **Occluded**: if design-detection would threaten a simulation, the thought might be actively blocked—[[self-maintained-cognitive-limits|defended territory]].
 
@@ -139,7 +139,7 @@ Beyond first-order limits and the recursive trap, a further question shadows eve
 
 This is narrower than scepticism. We can know many things with warrant and identify specific limits with precision; what we cannot do is estimate the *proportion* of reality the catalogue covers. A surveyor can identify unmapped regions and recognise the edge of surveyed territory, but cannot estimate how much *more* extends beyond—every estimate presupposes a framework derived from the surveyed region, blind to structural features of the unsurveyed.
 
-Four arguments converge. **Fitch's paradox of knowability** (1963) shows formally that any finite knower has unknowable unknowns whose extent cannot be mapped without contradiction. **Rescher** (2009) identifies developmental unpredictability, verificational surdity, ontological detail, and predicative vagrancy as barriers to complete coverage. **Dunning-Kruger** supplies the empirical shadow: assessing performance requires the skills that constitute it. **Nagel's view from nowhere** (1986) adds the perspectival argument: any vantage surveying all perspectives is itself one. Their convergence is closer to one evidential move than four: all sit in twentieth-century Western formal epistemology, three on the same reflexivity structure.
+Four arguments converge. **Fitch's paradox of knowability** (1963) shows formally that if any truth is unknown, some truth is unknowable, though not how many. **Rescher** (2009) identifies developmental unpredictability, verificational surdity, ontological detail, and predicative vagrancy as barriers to complete coverage. **Dunning-Kruger** supplies a contested empirical shadow: assessing performance requires the skills that constitute it. **Nagel's view from nowhere** (1986) adds the perspectival argument: any vantage surveying all perspectives is itself one. Their convergence is closer to one evidential move than four: all sit in recent Western scholarship, three on the same reflexivity structure.
 
 The scope question produces a signature the Map calls **epistemic agoraphobia**—the feeling of unbounded openness. This differs from specific voids: hitting the [[intrinsic-nature-void|intrinsic-nature void]] feels like a conceptual wall; the scope void is the *absence* of a wall, every estimate moving with the gaze.
 
@@ -195,23 +195,20 @@ None of these has been met. The hard problem remains as puzzling after 30 years 
 ## References
 
 1. Chomsky, N. (1976). "Problems and Mysteries in the Study of Human Language." In *Language in Focus*, 281-357.
-2. Kriegel, U. (2003). "The new mysterianism and the thesis of cognitive closure." *Acta Analytica*, 18, 177-191.
+2. Kriegel, U. (2003). "The new mysterianism and the thesis of cognitive closure." *Acta Analytica*, 18(1-2), 177-191.
 3. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
-4. Nagel, T. (1974). "What Is It Like to Be a Bat?" *Philosophical Review*, 83, 435-450.
-5. Nicholas of Cusa. (1440). *De Docta Ignorantia* (*On Learned Ignorance*).
-6. Bostrom, N. (2003). "Are We Living in a Computer Simulation?" *Philosophical Quarterly*, 53(211), 243-255.
-7. Vlerick, M. & Boudry, M. (2017). "Psychological Closure Does Not Entail Cognitive Closure." *Dialectica*.
-8. Chalmers, D. (1995). "Facing Up to the Problem of Consciousness." *Journal of Consciousness Studies*, 2(3), 200-219.
-9. Dennett, D. "Review of McGinn, *The Problem of Consciousness*." https://ase.tufts.edu/cogstud/dennett/papers/mcginn.htm
-10. Frankish, K. (2016). "Illusionism as a Theory of Consciousness." *Journal of Consciousness Studies*, 23(11-12), 11-39.
-11. Tallis, R. (2024). "The Illusion of Illusionism." *Philosophy Now*.
-12. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
-13. Kant, I. (1781/1787). *Critique of Pure Reason*.
-14. Demircioglu, E. (2017). "Human Cognitive Closure and Mysterianism: Reply to Kriegel." *Acta Analytica*, 32(1), 125-132.
-15. Fitch, F. B. (1963). "A Logical Analysis of Some Value Concepts." *Journal of Symbolic Logic*, 28(2), 135-142.
-16. Rescher, N. (2009). *Unknowability: An Inquiry Into the Limits of Knowledge*. Lanham: Lexington Books.
-17. Nagel, T. (1986). *The View from Nowhere*. New York: Oxford University Press.
-18. Dunning, D. (2011). "The Dunning-Kruger Effect: On Being Ignorant of One's Own Ignorance." *Advances in Experimental Social Psychology*, 44, 247-296.
-19. Proctor, R. N. & Schiebinger, L. (Eds.) (2008). *Agnotology: The Making and Unmaking of Ignorance*. Stanford University Press.
-20. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen.
-21. Majid, A., & Burenhult, N. (2014). "Odors are expressible in language, as long as you speak the right language." *Cognition*, 130(2), 266–270.
+4. Nicholas of Cusa. (1440). *De Docta Ignorantia* (*On Learned Ignorance*).
+5. Bostrom, N. (2003). "Are We Living in a Computer Simulation?" *Philosophical Quarterly*, 53(211), 243-255.
+6. Vlerick, M. & Boudry, M. (2017). "Psychological Closure Does Not Entail Cognitive Closure." *Dialectica*, 71(1), 101-115.
+7. Chalmers, D. (1995). "Facing Up to the Problem of Consciousness." *Journal of Consciousness Studies*, 2(3), 200-219.
+8. Dennett, D. (1991). "Review of McGinn, *The Problem of Consciousness*." *Times Literary Supplement*, 10 May. https://ase.tufts.edu/cogstud/dennett/papers/mcginn.htm
+9. Frankish, K. (2016). "Illusionism as a Theory of Consciousness." *Journal of Consciousness Studies*, 23(11-12), 11-39.
+10. Tallis, R. (2024). "The Illusion of Illusionism." *Philosophy Now*, 161.
+11. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
+12. Kant, I. (1781/1787). *Critique of Pure Reason*.
+13. Demircioglu, E. (2017). "Human Cognitive Closure and Mysterianism: Reply to Kriegel." *Acta Analytica*, 32(1), 125-132.
+14. Fitch, F. B. (1963). "A Logical Analysis of Some Value Concepts." *Journal of Symbolic Logic*, 28(2), 135-142.
+15. Rescher, N. (2009). *Unknowability: An Inquiry Into the Limits of Knowledge*. Lanham: Lexington Books.
+16. Nagel, T. (1986). *The View from Nowhere*. New York: Oxford University Press.
+17. Dunning, D. (2011). "The Dunning-Kruger Effect: On Being Ignorant of One's Own Ignorance." *Advances in Experimental Social Psychology*, 44, 247-296.
+18. Majid, A., & Burenhult, N. (2014). "Odors are expressible in language, as long as you speak the right language." *Cognition*, 130(2), 266–270.
