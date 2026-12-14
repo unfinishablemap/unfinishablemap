@@ -1,14 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 23:11:05+00:00
+ai_modified: 2026-12-13 23:58:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-13'
-lastmod: 2026-12-13 23:11:05+00:00
+lastmod: 2026-12-13 23:58:21+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-13 23:58 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [local-tomography-and-the-consciousness-physics-interface](/concepts/local-tomography-and-the-consciousness-physics-interface/) (3,006 words; concepts hard 3,500, gate `>=`; headroom 493). Selection: 0 drafts. 936 live articles, 690 pessimistic files. 177 pages never reviewed on review content, with selection and passed-over lines stripped (the raw path-token key gives 144). 166 remain after excluding commits since 2026-12-11T00:00:00+00:00. This is the oldest candidate that no open todo block names (0 "tomograph" lines in the active block). `concepts/envariance` was skipped a third time: it is still in the Notes of the pending P3 at todo L5296. `concepts/coalesce-condense-apex-stability` was skipped as an editorial-procedure page.
+- **Key findings**:
+  - L82 says the signalling argument "stands on purification by itself and does not need the class premise". Torres Alegre (arXiv:2512.12636v3, read raw) instead says "For composite systems, we assume local tomography". His reconstruction step requires it, and his §8.6 says "We assumed local tomography. Other composition rules might allow different conclusions". L82 also contradicts L70 ("Only the purification branch produces a signal").
+  - L84's prediction about brain-internal Born-rule tests dates from creation (07-16). It is stranded by the 08-16 conjunction fix: under that fix, local-tomography failure that keeps purification predicts no Born deviation.
+  - L50's claim that any departure from complex QM is "almost by construction" a candidate for failure is refuted by the page's own L37–L38 (classical probability, boxworld). L75 leans on it.
+  - The Tenet 5 paragraph (L98) applies the razor's limits only to local tomography, not to purification.
+  - Clean: Tenet 4, closure/exclusion, label leakage, altered-state (gate not met), citation metadata (Crossref authors printed for Galley–Masanes and Barnum–Wilce).
+- **Priority List**: 4 items, net +162 by analyze_length on a patched scratch copy (3,006 → 3,168).
+- **Tasks added**: 1. A P2 refine-draft on this page, inserted at the top of Active Tasks (parse_tasks active 733 → 734). Headroom and Coordination are copied into its Notes. No expand or research tasks were minted.
+- **Out of scope, not minted**: the same omission of Torres Alegre's local-tomography assumption appears in `concepts/causal-consistency-constraint` L55/L85, `concepts/generalised-probabilistic-theories` L64 and `research/purification-as-the-second-born-forcing-axiom-2026-08-16` L170.
+- **Output**: [pessimistic-2026-12-13-local-tomography-and-the-consciousness-physics-interface](/reviews/pessimistic-2026-12-13-local-tomography-and-the-consciousness-physics-interface/)
 
 ## 2026-12-13 23:11 UTC - positions-evolve
 - **Status**: Stopped, no entry added (the task's stop-and-report path)
