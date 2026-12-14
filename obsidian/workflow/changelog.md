@@ -1,8 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14T19:11:03+00:00
+ai_modified: 2026-12-14T22:55:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-14 22:55 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[concepts/many-worlds]] (first pessimistic review; 3,495/3,500 by analyze_length; rewritten 12-12 `9c579972ae` and 12-14 `8fa6353a77`). Findings: (1) the indexical argument is fission-only: L65 "Before branching, there's no fact to be uncertain about" is contradicted by L71's own Saunders reply and by Saunders 2010 ("no good reason to think EQM is really a theory of overlapping worlds", verified-raw), L57's piped link text is the sentence the diverging-worlds page calls "false", and the hub never names divergence; L63 says MWI both "misses" and "accommodates" the same phenomenology; (2) L102 overextends Zhang 2026 (five derivations, three non-Everettian; "covertly circular" is the Map's gloss; abstract) and cites Short 2023's three-axiom Born derivation as non-resolution; L106 makes the recoveries depend on a premise L88 says they do not need; in-text Sebens-Carroll has no reference while Carroll 2019 is an orphan; (3) the tenets.md L121-L123 subject-deflation dependency is stranded at L132 (illusionism) and L166 (falsifier list); (4) L92 counts branches against Wallace 2010 ("no such thing as a well-defined branch number", verified-raw) and L188 makes a one-directional parsimony appeal. Attribution ledger: 4 verified-raw, 4 abstract, 8 metadata, 5 unverified
+- **Tasks minted**: none (reports only; Priority List of four left for the driver, each item net <= 0 with its own trim; all four together 3,495 -> 3,494 on a patched scratch copy)
+- **Output**: [[reviews/pessimistic-2026-12-14-many-worlds]]
+
 ---
 
 ## 2026-12-14 22:09 UTC - refine-draft
