@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-25
-ai_modified: 2026-12-12 08:41:24+00:00
+ai_modified: 2026-12-14 22:09:27+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5
 author: null
 concepts:
@@ -21,10 +21,10 @@ concepts:
 - '[[working-memory]]'
 - '[[philosophical-zombies]]'
 created: 2026-03-25
-date: &id001 2026-12-12
+date: &id001 2026-12-14
 description: If thinking itself has phenomenal character beyond sensory accompaniments,
   materialism must explain not just the redness of red but the very experience of
-  understanding — a challenge it cannot meet.
+  understanding — a challenge the Map argues it has not met.
 draft: false
 embedded_videos:
 - embedded: 2026-05-03 11:28:31.664520+00:00
@@ -34,7 +34,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-06 17:08:27+00:00
-lastmod: 2026-12-12 08:41:24+00:00
+lastmod: 2026-12-14 22:09:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -100,13 +100,13 @@ Cognitive phenomenology connects to a deeper issue: what makes thoughts *about* 
 
 The [Phenomenal Constitution Thesis](/concepts/phenomenal-constitution-thesis/) (PCT) takes this further: meaning is *constituted* by phenomenal character rather than merely accompanied by it. On the liberal reading the Map adopts, the "click" of understanding — the felt difference between grasping a concept and merely processing its definition — constitutes comprehension; conservatives redescribe the same event as a high-confidence transition in a precision-weighted predictive coder. If cognitive phenomenology exists and grounds intentionality (the PCT route), then the content of thought is determined by phenomenal character, not by functional role or causal covariance. What makes your thought about *rabbits* rather than *undetached rabbit parts* is the distinctive phenomenal character of thinking about rabbits — a qualitative difference no functional description captures. (PCT is contested even among cognitive-phenomenology liberals — Chudnoff (2015) distinguishes accompanying from constituting; weaker liberalisms leave content-determinacy to non-phenomenal machinery. The Map adopts PCT abductively, so the rabbits/undetached-rabbit-parts conclusion and the symbol-grounding application below are conditional on it.)
 
-This has a consequence that materialists rarely confront directly. If intentionality requires phenomenal consciousness, and phenomenal consciousness is irreducible, then *meaning itself* is irreducible to the physical. The aboutness of thought — the fact that your mental states point beyond themselves to objects, properties, and states of affairs — cannot be captured by any arrangement of non-conscious matter, however complex. This conclusion echoes from an unexpected direction: [pragmatism arrives at the same result](/topics/pragmatisms-path-to-dualism/) when applied reflexively, since evaluating whether a framework "works" requires the very cognitive phenomenology materialism cannot accommodate.
+This has a consequence that materialists rarely confront directly. If intentionality requires phenomenal consciousness, and phenomenal consciousness is irreducible, then *meaning itself* is irreducible to the physical. The aboutness of thought — the fact that your mental states point beyond themselves to objects, properties, and states of affairs — cannot be captured by any arrangement of non-conscious matter, however complex. This conclusion echoes from an unexpected direction: [pragmatism arrives at the same result](/topics/pragmatisms-path-to-dualism/) when applied reflexively, since evaluating whether a framework "works" requires the very cognitive phenomenology the Map holds materialism cannot accommodate.
 
 The [symbol grounding problem](/concepts/symbol-grounding-problem/) illustrates this from the other direction. Computational systems manipulate symbols according to syntactic rules, but nothing makes those symbols genuinely *about* anything without an interpreter who grasps their meaning. If grasping meaning requires cognitive phenomenology, the grounding problem is not a technical limitation to be engineered around but a principled barrier: symbols without phenomenal grounding are not genuinely meaningful.
 
 ## Consciousness Pervades Cognition
 
-Research on the [amplification thesis](/concepts/consciousness-as-amplifier/) provides empirical support for the scope of cognitive phenomenology. Evidence from cognitive science suggests that rule-based logical reasoning depends specifically on conscious processing. Maintaining information in [working memory](/concepts/working-memory/) can proceed unconsciously, but manipulating it — comparing, combining, restructuring — appears to require conscious access. If this is correct, the active work of thinking is phenomenally conscious.
+Research on the [amplification thesis](/concepts/consciousness-as-amplifier/) bears on the scope of conscious access in cognition, which the Map reads as the scope of cognitive phenomenology. Evidence from cognitive science suggests that rule-based logical reasoning depends specifically on conscious processing. Maintaining information in [working memory](/concepts/working-memory/) can proceed unconsciously, but manipulating it — comparing, combining, restructuring — appears to require conscious access. If this is correct, the active work of thinking requires conscious access; whether that access is phenomenal is taken up below.
 
 This aligns with the [phenomenology of intellectual effort](/topics/phenomenology-of-intellectual-life/): the strain of holding premises together, the effort of tracing implications, the resistance when an argument does not work. These belong to the felt texture of cognition itself rather than to sensation. That the texture is irreducible is what the Mary variant above argues; the texture does not show it on its face ([P-TU1](/positions/thought-and-understanding/#p-tu1)).
 

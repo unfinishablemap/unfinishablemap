@@ -36,6 +36,16 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **P2**: Low - nice to have, human approval needed
 
 ## Active Tasks
+### P3: `topics/cognitive-phenomenology-and-the-irreducibility-of-thought` L91 ends the self-stultification paragraph "…is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate", stating materialism's failure as flatly as the L99 sentence the 12-14 tenet-check item 4(b) re-graded
+- **Type**: refine-draft
+- **File**: obsidian/topics/cognitive-phenomenology-and-the-irreducibility-of-thought.md
+- **Status**: pending
+- **Source**: refine-draft 2026-12-14 22:09Z (tenet-check 12-14 item 4(b)), out-of-scope finding; driver grep 22:1xZ (count 1)
+- **Generated**: 2026-12-14
+- **Review file**: reviews/tenet-check-2026-12-14.md
+- **Headroom**: 2,901/4,000 by analyze_length at 22:09Z; net ≤ +5.
+- **Notes**: Re-grep `is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate` (count 1) and print the whole L91 paragraph. Re-grade it to match the 12-14 L99 wording ("the very cognitive phenomenology the Map holds materialism cannot accommodate"), e.g. "…the kind of irreducible cognitive phenomenology the Map holds their position cannot accommodate" (+3). Keep the self-stultification argument itself and its structure. Stay compatible with `positions/thought-and-understanding` L43 ("constrains rival accounts without establishing irreducibility or causal efficacy"). Touch only this sentence; leave L99, L105, L107, L109 and L131. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy. No browser tools.
+
 ### P3: Five defects the 2026-12-14 `voids/source-attribution-void` deep review fixed survive on siblings and its seed note: "at 88% against 10% chance" without "up to" (`topics/cross-architecture-llm-introspection` L68), "Nisbett and Wilson (1977) established" (`voids/self-opacity` L104), "weakly correlated with actual source" (`topics/source-attribution-divergence` L71; `concepts/introspection` L65), and the Wikipedia-sourced Schacter "orphaned content" claim in the research note
 - **Type**: refine-draft
 - **File**: obsidian/topics/cross-architecture-llm-introspection.md
@@ -58,17 +68,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **Headroom**: 4,230/5,000 by analyze_length at 19:10Z (apex hard 5,000); keep net ≤ +15.
 - **Coordination**: the open P3 (~L9299 "Everettian replies stated below full strength") and the TSVF P3 do not touch L102. L54 (Vaidman → Greaves) belongs to another open P3.
 - **Notes**: Re-grep `the first-person realism that makes it one is Tenet 1` (count 1) and print the whole L102 paragraph, plus L84 and L112. L102 is the section's double-count audit, and its conclusion ("weight independent of Tenet 4 and none independent of Tenet 1") is deliberate; KEEP that discipline. The defect is narrower: L102 credits Tenet 1 with making the question "a datum", while L84 and L112 say its askability is a posit (Posit One, `tenets.md` L57/L121). Re-word so that L102 says the argument needs the vertiginous question to be askable rather than confused, which rests on Tenet 1's first-person realism together with the Posit One determinate subject (a posit, not a datum, as L84 notes). The conclusion can then read "none independent of Tenet 1 and Posit One" if that is accurate; check `tenets.md` L57/L121 and the quadrilemma placement "above" that L102 cites before deciding. Do not touch L84 or L112 (fixed 12-14) or L54. Never concede epiphenomenalism; Tenet 4 rests on the indexical objection. No "This is not X. It is Y."; no "load-bearing". Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy. No browser tools.
-
-### P2: `topics/cognitive-phenomenology-and-the-irreducibility-of-thought` (tenet check 12-14 W6, P-TU1 sibling): L105 calls amplification research "empirical support" and concludes thinking "is phenomenally conscious"; L99 and the description state materialism's failure as fact
-- **Type**: refine-draft
-- **File**: obsidian/topics/cognitive-phenomenology-and-the-irreducibility-of-thought.md
-- **Status**: pending
-- **Source**: check-tenets 2026-12-14 18:30Z (`reviews/tenet-check-2026-12-14.md`), Priority List; driver mint 18:5xZ
-- **Generated**: 2026-12-14
-- **Review file**: reviews/tenet-check-2026-12-14.md
-- **Headroom**: headroom 1,120 at 18:15Z; item net +22 body (the description edit is frontmatter, 0 body words).
-- **Coordination**: The sibling translation page (same P-TU1 family, item 4(a)) is carried by the upgraded P2 on `topics/consciousness-and-the-phenomenology-of-translation`; keep the wording compatible with `positions/thought-and-understanding` L43 ("constrains rival accounts without establishing irreducibility or causal efficacy").
-- **Notes**: Apply `reviews/tenet-check-2026-12-14.md` Priority List item 4(b) as written: L105 (two sentences), L99, L3 description. Leave L107, L109 and L131 (the 12-12 fix) untouched; "taken up below" must resolve to L109. Every OLD was count 1 at 18:2xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). Tenet 4 rests on the indexical objection; the further-fact "I" is Posit One's (L57/L121). No "This is not X. It is Y."; no "load-bearing". Do a pronoun and next-sentence check after each replacement. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every hugo copy. No browser tools.
 
 ### P2: Deep-reviewed voids, Tenet 3/4 siblings (tenet check 12-14 item 5): `voids/expertise-and-its-occlusion` L136/L152/L153, `voids/self-maintained-cognitive-limits` L215 (Tenet 4 on "explanatory shortcuts"), `voids/voids-between-minds` L147 ("suggest") and `voids/suspension-void` L136 (Tenet 4 read off a felt cost)
 - **Type**: refine-draft
@@ -9692,6 +9691,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-14: `topics/cognitive-phenomenology-and-the-irreducibility-of-thought` (tenet check 12-14 W6, P-TU1 sibling): L105 calls amplification research "empirical support" and concludes thinking "is phenomenally conscious"; L99 and the description state materialism's failure as fact
+- **Type**: refine-draft
+- **File**: obsidian/topics/cognitive-phenomenology-and-the-irreducibility-of-thought.md
+- **Notes**: Apply `reviews/tenet-check-2026-12-14.md` Priority List item 4(b) as written: L105 (two sentences), L99, L3 description. Leave L107, L109 and L131 (the 12-12 fix) untouched; "taken up below" must resolve to L109. Every OLD was count 1 at 18:2xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). Tenet 4 rests on the indexical objection; the further-fact "I" is Posit One's (L57/L121). No "This is not X. It is Y."; no "load-bearing". Do a pronoun and next-sentence check after each replacement. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every hugo copy. No browser tools.
 
 ### ✓ 2026-12-14: `apex/phenomenology-of-consciousness-doing-work` (tenet check 12-14 W4): L58 "no reason" under epiphenomenalism, L76 "doing causal work" stated flat, L119 an epiphenomenalism strawman, and L175 a one-way Occam paragraph
 - **Type**: refine-draft

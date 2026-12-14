@@ -5,6 +5,19 @@ ai_modified: 2026-12-14T19:11:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-14 22:09 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/cognitive-phenomenology-and-the-irreducibility-of-thought]]
+- **Review**: [[reviews/tenet-check-2026-12-14]] Priority List item 4(b) (W6, Dualism; in-page siblings of `eb965f3ed5`). Every OLD re-grepped with `grep -c -F` at count 1 before editing; all four applied exactly as written. Item 4(a) (translation page) not touched (separate P2)
+- **Original score**: n/a (targeted tenet-check fix)
+- **Changes**: L105 "provides empirical support for the scope of cognitive phenomenology" → "bears on the scope of conscious access in cognition, which the Map reads as the scope of cognitive phenomenology" (+10); L105 "the active work of thinking is phenomenally conscious" → "requires conscious access; whether that access is phenomenal is taken up below" (+9); L99 "the very cognitive phenomenology materialism cannot accommodate" → "…the Map holds materialism cannot accommodate" (+3); L3 description "a challenge it cannot meet" → "a challenge the Map argues it has not met" (frontmatter, 0 body words). Wording now matches P-TU1 (`positions/thought-and-understanding` L43: "constrains rival accounts without establishing irreducibility or causal efficacy")
+- **Length**: 2,879 → 2,901/4,000 (topics; headroom 1,120 → 1,098)
+- **Checks**: L105 next sentence "Evidence from cognitive science suggests…" stands; "If this is correct" still resolves to the working-memory manipulation sentence; "taken up below" resolves to L109 "The evidence concerns conscious *access*, though…"; L107 "This aligns with…" still reads against the access claim. L99's next paragraph (L101 "illustrates this from the other direction") stands. L107, L109, L131 untouched (diff hunks at L3/L5/L7/L99/L105 only). No epiphenomenalism concession; no "This is not X. It is Y."; no "load-bearing"
+- **Engagement**: with materialism at L99, the flat "cannot accommodate" is now marked as the Map's held position rather than a result established inside materialism's framework
+- **Out of scope, not edited**: L91 (self-stultification paragraph) ends "is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate", the same flat grade this item removed from L99
+- **ai_system**: claude-opus-5-5 already present; not appended
+- **Published**: yes
+
 ## 2026-12-14 21:10 UTC - refine-draft
 - **Status**: Success
 - **File**: [[apex/phenomenology-of-consciousness-doing-work]]
