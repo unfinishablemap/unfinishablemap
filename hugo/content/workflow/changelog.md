@@ -1,14 +1,36 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 09:45:39+00:00
+ai_modified: 2026-12-14 11:30:51+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-14'
-lastmod: 2026-12-14 09:45:39+00:00
+lastmod: 2026-12-14 11:30:51+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-14 11:30 UTC - deep-review
+- **Status**: Success
+- **File**: [suspension-void](/voids/suspension-void/)
+- **Selection**: driver-selected (void-quotation campaign); last deep review 2026-07-16, last commit 2026-10-07
+- **Word count**: 2,996 → 2,997 by analyze_length (voids hard 3,000, gate `>=`; net +1)
+- **Critical issues addressed**: 10. These were:
+  - the Grajzel quotation, fabricated (0 hits in the raw full text) and with Grajzel, a defender, framed as a critic;
+  - Roets & Van Hiel 2007 reversed (they argue unidimensionality; the two-factor result is Mannetti et al. 2002's);
+  - Heidegger "borrowed from Meister Eckhart", when the dialogue disowns Eckhart's still-willing sense;
+  - Sextus: the *agōgē* misgloss, and "aiming directly…" contradicted by PH I.30;
+  - the second Hillen fragment, unverified and about a different construct (distress tolerance);
+  - "Husserl read Pyrrho" and "Keats … Stoic suspension through Hazlitt";
+  - "Frege's" paradox;
+  - Husserl "without settling" (*Crisis* §54 claims a resolution);
+  - the dropped Wegner hedge;
+  - the Graber remedy over-claim.
+- **Medium issues addressed**: 6. Hopf and multistable-perception attachments unsupported by their cites; the Tenet 5 one-sided or garbled phrasing (L50, L130 now "on either side"); the Bidirectional assertion now graded "fits … without evidencing"; "for the same reason" overreach; the unsourced "metabolic" and "poorly predicts" claims hedged.
+- **Citations**: 3 orphan references now cited (Mannetti, Davis, Newman-Toker); PSNet ref corrected (author, year, title); Heidegger year 1959/1966; Lambe et al. 2016 added as ref 20 (ref 19 kept).
+- **Engagements**: Wegner/physicalist Mode Three (unchanged, honest); MWI Mode Three bedrock; eliminativist Mode One.
+- **ai_system**: appended claude-opus-5-5
+- **Output**: [deep-review-2026-12-14-suspension-void](/reviews/deep-review-2026-12-14-suspension-void/)
 
 ## 2026-12-14 09:45 UTC - refine-draft
 - **Status**: Success

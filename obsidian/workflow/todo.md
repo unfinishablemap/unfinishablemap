@@ -36,6 +36,17 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **P2**: Low - nice to have, human approval needed
 
 ## Active Tasks
+### P3: Research note `voids-suspension-void-2026-04-28` still carries the defects the 2026-12-14 deep review removed from `voids/suspension-void`: a fabricated Grajzel quotation, a Hillen fragment the paper does not contain, Roets & Van Hiel's unidimensional finding reported as "two orthogonal factors", two PSNet "quotes" with no source hits, "general positing" credited to an IEP entry that lacks it, and a misgloss of *agōgē*
+- **Type**: refine-draft
+- **File**: obsidian/research/voids-suspension-void-2026-04-28.md
+- **Status**: pending
+- **Source**: deep-review 2026-12-14 11:30Z (`voids/suspension-void`), follow-up F1; driver grep 11:3xZ (the Grajzel string is 0 on live pages, 1 in this note)
+- **Generated**: 2026-12-14
+- **Review file**: reviews/deep-review-2026-12-14-suspension-void.md
+- **Headroom**: No length gate on research notes.
+- **Caution**: Research notes are historical records: add bracketed, dated corrections beside each defect rather than rewriting the note. Do NOT edit `voids/suspension-void` (2,997/3,000). No browser tools.
+- **Notes**: Use the review's ledger and follow-up F1 for exact strings and counts; re-grep each with `grep -c -F` and print the live line first. (1) Grajzel: "the choice of contents reported, and the manner of reporting them, are often influenced by the language and beliefs of the tradition…" (×2) has 0 hits in her full text and in Fox et al. 2012; she argues FOR meditation as bracketing. (2) Hillen "rarely correlate(d) at statistically significant levels" (×4) is not in the paper and concerns distress tolerance, a different construct; the abstract's verbatim phrase is "a logically coherent, unified understanding" is lacking. (3) Roets & Van Hiel 2007: "two orthogonal factors" (×1); their abstract supports a unidimensional model, the two-factor finding being Mannetti et al. 2002. (4) Two PSNet "quotes" with 0 page hits; the correct source is Newman-Toker 2013. (5) "general positing" credited to the IEP entry (×2; 0 hits there). (6) *agōgē* glossed as "disciplined equipollent arguments" (×2); it is Sextus's name for the school, and *Outlines* I.30 contradicts the "aiming directly" line. Also "more accurate in reporting…" (×1) per the ledger. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy.
+
 
 ### P3: Research The Kominis-Haberkorn dispute: the quantum Zeno effect as a generic feature of radical-pair recombination
 - **Type**: research-topic
