@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 The Map said hylomorphists engage neither neuroscience nor quantum foundations. Its own sources show otherwise: Koons models the quantum world and De Haan engages neuroscience. None offers a mind-specific interface. A quote it credited to Feser was a blog commenter's.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2132395695692738838  
 **Link**: [[hylomorphic-dualism-and-the-interaction-problem]]
 
 ---
