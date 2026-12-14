@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-14 14:25 UTC - deep-review
+- **Status**: Success
+- **File**: [mattering-void](/voids/mattering-void/)
+- **Word count**: 2,481 → 2,543 by analyze_length (+62; voids hard 3,000, gate `>=`; cap +80)
+- **Critical issues addressed**: 6. (1) Wrong first author and venue: "McCann, C. et al. (2020) … *BMC Psychiatry*" → Watson, Harvey, McCabe & Reynolds (2020), *Eur Child Adolesc Psychiatry* 29(4) 489–499 (Crossref). (2) "John Vervaeke and colleagues" → "Jaeger, Vervaeke and colleagues", plus the "fundamentally not computational" subject splice repaired. (3) L82 "single picture" contradicted L76; restated as convergence on constitutivity only. (4) Unattributed SEP lift "lacking ultimate and intrinsic mattering" → attributed to Wrathall (2025). (5) L92 misstated the apex's falsifiers ("inherits two"); the apex never had the mattering test (a65f7974c2). (6) Quote splices "as of no consequence" → as "of no consequence"; "everything is grey" → "everything was grey".
+- **Medium issues addressed**: 5. Affective-void gloss hedged (P3 ~L8324 locus). Jaeger et al.'s naturalism stated and named as a rival. "painful absence" → "an absence felt as loss" (the study reports indifference). Lead "cognitive impossibility" → "apparent impossibility". "does not deliver" → "would not deliver".
+- **Citations**: every quotation grepped in raw source (Europe PMC full texts, SEP HTML, IA full-text search with control phrase) except Slaby 2010 p. 117, which relies on the 12-08 boredom-void review. Ratcliffe's "constitute ways of relating to the world as a whole" is verified in the *Feelings of Being* book text, so the 11-05 "blurb only" finding was a false negative. The Frankfurt 2004 quote is verified in *The Reasons of Love*; the McLemee ref is replaced by the book. The orphans (Andersen 2022, SEP) are now anchored inline.
+- **Engagements**: Dennett/functionalist, Mode Two (unchanged). Non-computational naturalism (the cited authors' own view), Mode Three, honestly marked. Churchland and Deutsch, bedrock.
+- **P3 items done**: ~L3557 items (1) and (2) for this file. Item (2) also clears the apex ~L114 locus (verified, no edit). The ~L8324 locus for this file is done.
+- **Follow-ups (not edited)**: `voids/relevance-void` L76 Vervaeke lead-in (count 1). `apex/medium-status-voids-in-cognition` L102 `"everything is grey," not nothing` (count 1). `voids/beloved-void` L78/ref 9 McLemee route can now cite the book. Research note `voids-mattering-void-2026-02-19` L168 McCann / L71 "everything is grey".
+- **Output**: [deep-review-2026-12-14-mattering-void](/reviews/deep-review-2026-12-14-mattering-void/)
+
 ## 2026-12-14 13:40 UTC - refine-draft
 - **Status**: Success
 - **File**: [one-world-wager](/apex/one-world-wager/)
