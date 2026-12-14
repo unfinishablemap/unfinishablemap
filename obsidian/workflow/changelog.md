@@ -1,9 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 06:51:05+00:00
+ai_modified: 2026-12-14 07:19:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 07:19 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/wakefulness-void]]
+- **Task**: P1 "`voids/wakefulness-void` misses Schneider et al. (2025) …" (Claude leg, COMBINE clusters C1–C6, C11, divergence D1; Gemini-leg addenda (a)–(e) applied)
+- **Review files**: reviews/outer-review-2026-12-14-claude-fable-5-2.md, reviews/outer-review-2026-12-14-gemini-4-neon.md, reviews/outer-review-synthesis-2026-12-14.md
+- **Length**: 2,109 → 2,438 by analyze_length (net +329; cap +350, aim ~+250; leaves 362 to the Gemini leg's 2,800 ceiling)
+- **Changes**:
+  - Lead (item 4, addendum c): added that the 2023 review leans toward mismeasurement, as does a high-density study from a second laboratory (Schneider 2025), while Joo 2025 quotes hyperarousal and weak sensory gating as what "may largely account for" misperception. "Not settled" kept; lean attributed to named sources, not the field. Description now says two laboratories' high-density studies lean toward the sleeper; `voids/voids` gloss updated to match (−1 word).
+  - L47 (item 1a): Schneider's list of earlier control rates for NREM awakenings, 12.3% to 70%; next sentence re-anchored "In Weigand's sample" (antecedent fix).
+  - L49 (optional item 7, addendum e): design named as one unconfirmed candidate (single first-night awakening vs repeated serial awakenings); "Nothing read … resolves the difference" kept. Weigand's 41.7%/17.4% split not used.
+  - L51 (item 1b, addendum b): a later, larger study of patients not selected for misperception found no significant patient-control difference in how often NREM awakenings drew "awake"; scoped to NREM and to rate, not discriminability. Not presented as a Mercer non-replication.
+  - L57 (items 1c, 2): Stephan 2021 and Stephan & Siclari 2023 marked as one laboratory; Schneider's high-frequency predictor of the "awake" report in both groups added as independent. Rosenberg & Van Hout 2013: N1 agreement lowest at 63.0%, difficulty at the last W epoch before onset; caveat that this is agreement among scorers, not with the truth about the sleeper's state.
+  - L63 (item 3): Harvey & Tang's three best-supported resolutions quoted in full, with the brief-awakenings findings rated mixed; gloss "too short for standard scoring to record" kept. Feedback sentence untouched (Gemini leg).
+  - L77 (item 6): recast length-neutrally (−1): no tenet gains support; the doubt would bear on Occam only if the picture had been held for its simplicity, which no source says. Simplicity used on neither side.
+  - L83 (item 5, addendum d): "partly taken the report's side" kept and glossed as finding activity the report may track without showing that "I was awake" was true; retrospective global-state reports placed outside the present-tense layers of phenomenal authority ("right now", "when you are looking at it"). No "vindicated", no "Layer 3".
+  - References: Rosenberg & Van Hout (2013) and Schneider et al. (2025) inserted alphabetically; list renumbered 1–15.
+  - Secondary: `topics/phenomenal-authority-and-first-person-evidence` L152 pipes "retrospective reconstruction" to [[wakefulness-void]] (+0; 4,509 → 4,509). L104/L118 untouched.
+- **Not done (budget or brief)**: Feige 2018 and Walton 2025 (references alone would exceed +350); Weigand's cognitive-style quotation. Operator items O1 (void status) and O2 ("I was awake" asymmetry) untouched. Gemini-leg loci (L57 Herzog/Nobili, L63 feedback, L79) untouched.
+- **Sources re-verified 2026-12-14**: Schneider (PMC12141479 full text + PubMed 40473645), Rosenberg & Van Hout (PubMed 23319910), Harvey & Tang Table 4 (PMC3277880 via NCBI efetch), Joo (PubMed 40327948), Feige (PubMed 29432570, not used). Crossref authors match for every new reference.
+- **Reasoning mode**: no named opponent engaged; no label leakage.
+- **Published**: yes
 
 ## 2026-12-14 06:51 UTC - combine-outer-reviews
 - **Status**: Success

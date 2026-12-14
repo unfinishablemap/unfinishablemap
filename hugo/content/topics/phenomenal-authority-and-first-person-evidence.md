@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-11-11 13:49:06+00:00
+ai_modified: 2026-12-14 07:17:39+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -44,7 +44,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 02:17:48+00:00
-lastmod: 2026-11-11 13:49:06+00:00
+lastmod: 2026-12-14 07:17:39+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -152,7 +152,7 @@ The Map's position: introspection is **sui generis** — irreducible to percepti
 
 ## The Reliability Challenge and Calibration
 
-Schwitzgebel's empirical case documents real problems: contradictory reports about basic phenomenal features (Schwitzgebel 2008, 2011), overconfidence exposed by choice blindness experiments (Johansson et al. 2005), systematic biases from retrospective reconstruction, and the historical collapse of Wundt and Titchener's introspectionist programme. The historical failure is instructive: those observers were asked to decompose experience into sensory atoms, and phenomenological methods that dropped this demand produced more consistent results.
+Schwitzgebel's empirical case documents real problems: contradictory reports about basic phenomenal features (Schwitzgebel 2008, 2011), overconfidence exposed by choice blindness experiments (Johansson et al. 2005), systematic biases from [retrospective reconstruction](/voids/wakefulness-void/), and the historical collapse of Wundt and Titchener's introspectionist programme. The historical failure is instructive: those observers were asked to decompose experience into sensory atoms, and phenomenological methods that dropped this demand produced more consistent results.
 
 Crucially, these critiques are unevenly distributed across the three layers. At layer 1, Schwitzgebel's evidence has almost no purchase. At layer 2, the evidence is mixed and meditation experience predicts greater accuracy. At layer 3, his case is strongest.
 

@@ -4,7 +4,7 @@ description: "First-person reports carry layered epistemic authority — apodict
 created: 2026-02-09
 modified: 2026-10-25
 human_modified:
-ai_modified: 2026-11-11T13:49:06+00:00
+ai_modified: 2026-12-14T07:17:39+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -149,7 +149,7 @@ The Map's position: introspection is **sui generis** — irreducible to percepti
 
 ## The Reliability Challenge and Calibration
 
-Schwitzgebel's empirical case documents real problems: contradictory reports about basic phenomenal features (Schwitzgebel 2008, 2011), overconfidence exposed by choice blindness experiments (Johansson et al. 2005), systematic biases from retrospective reconstruction, and the historical collapse of Wundt and Titchener's introspectionist programme. The historical failure is instructive: those observers were asked to decompose experience into sensory atoms, and phenomenological methods that dropped this demand produced more consistent results.
+Schwitzgebel's empirical case documents real problems: contradictory reports about basic phenomenal features (Schwitzgebel 2008, 2011), overconfidence exposed by choice blindness experiments (Johansson et al. 2005), systematic biases from [[wakefulness-void|retrospective reconstruction]], and the historical collapse of Wundt and Titchener's introspectionist programme. The historical failure is instructive: those observers were asked to decompose experience into sensory atoms, and phenomenological methods that dropped this demand produced more consistent results.
 
 Crucially, these critiques are unevenly distributed across the three layers. At layer 1, Schwitzgebel's evidence has almost no purchase. At layer 2, the evidence is mixed and meditation experience predicts greater accuracy. At layer 3, his case is strongest.
 
