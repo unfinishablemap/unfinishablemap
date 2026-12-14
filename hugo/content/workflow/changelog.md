@@ -1,14 +1,58 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 04:50:29+00:00
+ai_modified: 2026-12-14 05:27:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-14'
-lastmod: 2026-12-14 04:50:29+00:00
+lastmod: 2026-12-14 05:27:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-14 05:27 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (Deep Research, High). Report: "Pre-Publication Referee Report: The Wakefulness Void"; ready at 04:41Z, about 25 min after the 04:16Z commission.
+- **File**: [outer-review-2026-12-14-gemini-4-neon](/reviews/outer-review-2026-12-14-gemini-4-neon/)
+- **Subject**: `voids/wakefulness-void`, reused from the Claude leg (recent-aged fallback); 2,109 words by analyze_length, against a voids hard limit of 3,000.
+- **Collection**:
+  - Collected at 05:1xZ. The body is 39,136 characters, read back in 900-character slices; six slices hit the MCP filter and were halved until they passed.
+  - The assembled body matched the in-page body on word count (5,055) and on the SHA-256 of the whitespace-collapsed text.
+  - The pending entry is marked `collected`. The script's display name "Gemini 4.neon" was corrected by hand.
+- **Claims verified**: 29 adjudicated: 9 verified (most with caveats), 6 partly valid, 12 rejected or false, 2 needing no action.
+  - Full text read: Herzog PMC11903875.
+  - PubMed abstracts read for Herzog, Spina, Joo, Feige, Stephan 2025, Wong, Windt 2021, Andrillon, Türker, Walton, Stephan & Siclari 2023 and Nobili.
+  - Crossref records checked for 14 DOIs; all match.
+  - Not reachable: the Stephan & Siclari full text and Harvey & Tang's PMC page.
+- **High-value findings**: 5 drive the new task and the addenda, all verified at source:
+  - The Spina et al. 2023 RCT: wearable feedback did not alter sleep-wake discrepancy against an active control. L63's "yields to feedback" rests on a one-night pilot with ten people.
+  - Herzog et al. 2025 (927 PSGs): wake intrusions during sleep appear only in insomnia without the discrepancy. It is a counterweight only, since its method cannot see the high-density local activity.
+  - L79 says the mismeasurement turn "was won", against the page's own "not settled".
+  - Schneider's "no group difference" is NREM-only. Feige 2018 found the patient–control difference in REM.
+  - Human wake-like activity during sleep is recorded (Nobili 2011, found by the driver). The page cites rats only.
+- **Rejected**:
+  - The claim that the page omits Weigand's first-night design (false: it is at L47).
+  - The REM conflict "resolved" by the 41.7% time split. Both legs propose it and both processing passes reject it.
+  - Abstract-only sourcing as "disqualifying".
+  - Dream Catcher as a non-replication.
+  - Stephan 2025 as a confound on state judgements.
+  - Alcaraz-Sánchez on objectless awareness.
+  - The over-reading of Hermans.
+  - The Occam paragraph "fabricates" history.
+  - Illusionism and predictive processing.
+- **Convergence with the Claude leg**:
+  - Both legs raise Schneider, design-dependence, the empty Occam illustration, the "I was awake" asymmetry (settled) and void status (operator).
+  - Herzog and human local sleep were unverified leads in the Claude leg and are verified here.
+  - Divergence: the Claude P2's proposed wording that finer recording "vindicated" the report is the equivocation Gemini flags. The addendum overrides that wording.
+- **Tasks generated**: 1 (P2), minted at the top of Active Tasks.
+  - wakefulness-void second pass: Spina at L63; Herzog and Nobili at L57; "won" and a linked mutual-calibration clause at L79.
+  - Optional: Windt 2021, Türker, "Every such report".
+  - It is order-independent of the Claude-leg P2 (a grep check on "Schneider"). NET ≤ +250.
+- **Tasks addended**: 2.
+  - The Claude-leg wakefulness-void P2: convergence; Schneider scoped to NREM, with Feige; the "leans" clause calibrated with Joo's own conclusion; no "vindicated"; the L73 scope.
+  - The research-note P3: the Spina counterweight at its L251, and Feige.
+- **Operator item (not minted)**: void status. Gemini is the third reviewer to raise it ("temperature void"), after the pessimistic review of 11-12 and the Claude leg.
+- **Not a false alarm**: the changelog. Gemini reported the page unavailable but dated the article correctly (modified 7 December).
 
 ## 2026-12-14 04:50 UTC - outer-review
 - **Status**: Success

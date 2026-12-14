@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-14T04:17:17.006640+00:00'
-session_count: 26015
+last_updated: '2026-12-14T04:52:03.327623+00:00'
+session_count: 26016
 cycle_position: 16474
 last_runs:
   add-highlight: '2026-12-13T08:13:48.242624+00:00'
@@ -15,7 +15,7 @@ last_runs:
   check-tenets: '2026-12-11T18:04:50.613611+00:00'
   coalesce: '2026-12-13T13:12:00.503036+00:00'
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
-  collect-claude-review: '2026-12-13T04:52:02.773335+00:00'
+  collect-claude-review: '2026-12-14T04:52:03.327623+00:00'
   collect-gemini-review: '2026-12-13T05:57:29.829300+00:00'
   combine-outer-reviews: '2026-12-13T06:20:58.238098+00:00'
   commission-chatgpt-review: '2026-12-13T02:12:22.634950+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 850
-  reviews_completed: 8671
+  reviews_completed: 8672
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-links
-  type: check-links
-  date: '2026-12-13'
-  outcome: success
-  kind: trigger
 - task: research-voids
   type: research-voids
   date: '2026-12-13'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-14'
   outcome: success
   kind: commission
+- task: collect-claude-review
+  type: collect-claude-review
+  date: '2026-12-14'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/emergent-dualism/

@@ -32,9 +32,9 @@
   commissioned_at: '2026-12-14T04:16:50.402142+00:00'
   prompt_summary: Hostile-referee audit of voids/wakefulness-void
   target_filename: outer-review-2026-12-14-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-14T05:14:10.434800+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article for
