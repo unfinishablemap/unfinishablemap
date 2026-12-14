@@ -1,14 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-28
-ai_modified: 2026-12-13 15:22:04+00:00
+ai_modified: 2026-12-14 18:40:15+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
 - '[[qualia]]'
 - '[[mysterianism]]'
 created: 2026-02-28
-date: &id001 2026-12-13
+date: &id001 2026-12-14
 description: Conscious behaviour runs at about ten bits per second while the senses
   deliver eleven million — a six-order bottleneck, beside a perceptual grain consciousness
   cannot resolve from inside.
@@ -21,7 +21,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-13 15:22:04+00:00
-lastmod: 2026-12-13 15:22:04+00:00
+lastmod: 2026-12-14 18:40:15+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -63,7 +63,7 @@ His conclusion still bears on this void, by a shorter path than an opacity thesi
 
 The information-theoretic dimension of the resolution void is starkly quantifiable. Zheng & Meister (2025) put human behavioural throughput at about ten bits per second across the tasks they survey — typing, speech, reading, games — compiling the existing estimates in a *Neuron* review rather than reporting a fresh measurement of their own. The inbound side of the comparison admits two accountings, and they differ by two orders of magnitude. Sensory transduction tallied by modality delivers roughly eleven million bits per second (Zimmermann 1986; Nørretranders 1998), setting the ratio at about a million to one. Zheng & Meister instead take the periphery's raw capacity — the six million cones of one eye have a capacity of some 1.6 gigabits per second — and define a dimensionless "sifting number", sensory information rate over behavioural throughput, at 10⁸. It is that larger ratio, not the transduction one, of which they write that it "may be the largest unexplained number in brain science." This article uses the more conservative transduction accounting throughout; the choice moves the exponent, not the philosophical consequence.
 
-The ratio is easily misread as the share of the sensory stream that consciousness throws away. A behavioural output rate is not the information content of experience, and receptor capacity is not a pool of candidate conscious contents, so the comparison cannot say what experience leaves out. The ten-bit figure measures what conscious agents *do*, not the brain's processing rate, which Sauerbrei and Pruszynski (2025) argue runs far higher in unconscious motor control. The six orders of magnitude measure a bottleneck between sensory input and serial behavioural output, and the void's informational dimension is defined on that measure. Which information reaches the serial channel remains largely opaque to consciousness itself; the [relevance void](/voids/relevance-void/) names that opacity at its source, the live narrowing from everything-possible to *these things, now*. We do not experience ourselves filtering; we experience the filtered result as the whole of reality. The [neural bandwidth constraints](/topics/bandwidth-of-consciousness/) characterising this bottleneck suggest that consciousness does not process individual sensory data points at all but operates at a policy level — selecting among high-level action patterns through [attentional mechanisms](/concepts/attention-as-interface/) while the brain handles fine-grained execution autonomously.
+The ratio is easily misread as the share of the sensory stream that consciousness throws away. A behavioural output rate is not the information content of experience, and receptor capacity is not a pool of candidate conscious contents, so the comparison cannot say what experience leaves out. The ten-bit figure measures what conscious agents *do*, not the brain's processing rate, which Sauerbrei and Pruszynski (2025) argue runs far higher in unconscious motor control. The six orders of magnitude measure a bottleneck between sensory input and serial behavioural output, and the void's informational dimension is defined on that measure. Which information reaches the serial channel remains largely opaque to consciousness itself; the [relevance void](/voids/relevance-void/) names that opacity at its source, the live narrowing from everything-possible to *these things, now*. We do not experience ourselves filtering; we experience the filtered result as the whole of reality. On the Map's reading, the [neural bandwidth constraints](/topics/bandwidth-of-consciousness/) characterising this bottleneck fit a consciousness that operates at a policy level — selecting among high-level action patterns through [attentional mechanisms](/concepts/attention-as-interface/) while the brain handles fine-grained execution — though serial-workspace accounts predict the same coarse channel.
 
 Cognitive control capacity is even lower than the ten-bit figure suggests. Wu et al. (2016) put the capacity of the processes that select what reaches the "capacity-limited conscious mind" at approximately three to four bits per second. Humans appear to think one thought at a time, while the parallel sensory apparatus floods the brain with data that consciousness will never access. The three-to-four-bit figure echoes the [cardinality floor](/voids/the-quantitative-comprehension-void/#the-cardinality-floor) of roughly four items in cardinal perception. The units differ, so the echo only hints that the four-item cap belongs to a wider architectural limit rather than to number perception alone.
 

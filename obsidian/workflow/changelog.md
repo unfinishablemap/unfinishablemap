@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14T18:30:02+00:00
+ai_modified: 2026-12-14T18:40:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 18:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/consciousness-bandwidth-architecture]] (primary); secondaries [[concepts/delegatory-causation]], [[voids/resolution-void]], [[topics/hard-problem-of-consciousness]], [[topics/bandwidth-of-consciousness]]
+- **Review**: [[reviews/tenet-check-2026-12-14]] Priority List item 1 (W1, bandwidth re-grade siblings), applied as written; every OLD re-grepped at count 1 before editing
+- **Changes**: (a) consciousness-bandwidth-architecture L159 "Both directions are causally real" replaced by the tenet-supplies-the-causal-reading sentence modelled on bandwidth-of-consciousness L231 (−3); L55 outbound lede now "On the Map's reading" and Zheng and Meister "measured behavioural throughput" (+5); "universal ceiling" → "common ceiling" (0). (b) delegatory-causation L154 "consciousness operates at roughly 10 bits per second" → "behavioural throughput runs at…", next sentence made conditional ("If selection shares that bottleneck") (+6). (c) resolution-void L62 policy-level sentence now "On the Map's reading … fit a consciousness that operates at a policy level … though serial-workspace accounts predict the same coarse channel" (+3); L60/L61 untouched. (d) hard-problem-of-consciousness L270 Further Reading gloss "as evidence for interface dualism" → "a constraint every account must accommodate" (+1). (e) bandwidth-of-consciousness L67 lede "arguably accommodate with less strain" → "accommodate no better" (−2); L229 untouched (NEEDS-HUMAN)
+- **Length**: 3,491→3,493/3,500; 3,491→3,497/3,500; 2,969→2,972/3,000; 3,760→3,761/4,000; 4,155→4,153/4,000 (already over; net −2)
+- **Checks**: next sentences and pronouns read through on all five; the removed strings have 0 hits in topics/concepts/voids/apex/positions/tenets. No named-opponent reply touched (no mode classification needed)
+- **ai_system**: claude-opus-5-5 appended on consciousness-bandwidth-architecture and hard-problem-of-consciousness; already present on the other three
+- **Published**: yes
 
 ## 2026-12-14 18:30 UTC - check-tenets
 - **Status**: Warnings

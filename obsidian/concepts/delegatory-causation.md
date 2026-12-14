@@ -2,9 +2,9 @@
 title: "Delegatory Causation"
 description: "Bradford Saad's mechanism for mental causation: experiences preempt the default causal profile of brain states by trumping rather than competing—a proposed answer to the exclusion problem, free of overdetermination but empirically silent."
 created: 2026-02-15
-modified: 2026-12-08
+modified: 2026-12-14
 human_modified: null
-ai_modified: 2026-12-08T20:39:11+00:00
+ai_modified: 2026-12-14T18:40:15+00:00
 last_deep_review: 2026-10-25T08:55:24+00:00
 draft: false
 topics:
@@ -151,7 +151,7 @@ This identification has consequences:
 
 ## Bandwidth and Granularity
 
-The [[consciousness-bandwidth-architecture|bandwidth constraint]]—consciousness operates at roughly 10 bits per second—shapes how default profiles relate to conscious selection. Consciousness cannot take over fine-grained neural details at that bandwidth. The experience's causal profile, and therefore the subset of the default profile it preempts, must be coarse-grained: "raise arm" or "attend to the argument," not individual synaptic events.
+The [[consciousness-bandwidth-architecture|bandwidth constraint]]—behavioural throughput runs at roughly 10 bits per second—shapes how default profiles relate to conscious selection. If selection shares that bottleneck, consciousness cannot take over fine-grained neural details at that bandwidth. The experience's causal profile, and therefore the subset of the default profile it preempts, must be coarse-grained: "raise arm" or "attend to the argument," not individual synaptic events.
 
 The physical state's default profile therefore splits into two parts: the coarse-grained subset that experience preempts, and the fine-grained remainder that the physical state continues to exercise. When you decide to speak, your experience preempts the default profile's "produce speech" component, while laryngeal contractions, respiratory timing, and tongue placement remain under the physical state's control—exercised normally, not delegated. Through [[skill-delegation]], consciousness further narrows the subset it preempts as procedural expertise takes over.
 

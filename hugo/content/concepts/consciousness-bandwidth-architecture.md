@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-21
-ai_modified: 2026-09-20 02:28:59+00:00
-ai_system: claude-opus-4-7+claude-opus-5
+ai_modified: 2026-12-14 18:40:15+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
 author: null
 coalesced_from:
 - /concepts/asymmetric-bandwidth-consciousness/
@@ -19,7 +19,7 @@ concepts:
 - '[[attention-as-interface]]'
 - '[[psychophysical-laws]]'
 created: 2026-02-23
-date: &id001 2026-05-26
+date: &id001 2026-12-14
 description: The mind-brain interface delivers ~10⁹ bits/second of experience inward
   but only ~10 bits/second of behavioural throughput outward. The asymmetry and its
   causal consequences together define consciousness's architecture.
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-19 07:12:06+00:00
-lastmod: 2026-09-20 02:28:59+00:00
+lastmod: 2026-12-14 18:40:15+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -56,7 +56,7 @@ Whether conscious experience itself is as rich as sensory input remains debated.
 
 ### Outbound: Volitional Selection
 
-The outbound channel carries conscious influence into the physical world. Zheng and Meister's 2025 *Neuron* perspective quantified this across dozens of cognitive tasks—typing, speech, gaming, choice-reaction, memory sports—and found a universal ceiling of approximately 10 bits per second. The convergence spans seven decades of empirical measurement: Hick (1952) first measured the rate at ~5 bits per second using choice reaction time; Hyman (1953) confirmed the logarithmic relationship across conditions, establishing the Hick-Hyman Law. The figure holds regardless of expertise, training, or task type—professional StarCraft players achieve ~10 bits per second, expert typists at 120 words per minute reach ~10 bits per second, and even elite memory athletes memorising shuffled card decks peak at ~18 bits per second. Coupé et al. (2019) found that all 17 languages studied converge on ~39 bits per second of speech information—but this measures the *information content of the output signal*, not the speaker's conscious decision-making rate. Much of speech production is automated; the conscious contribution is closer to ~10 bits/s.
+On the Map's reading, the outbound channel carries conscious influence into the physical world. Zheng and Meister's 2025 *Neuron* perspective measured behavioural throughput across dozens of cognitive tasks—typing, speech, gaming, choice-reaction, memory sports—and found a common ceiling of approximately 10 bits per second. The convergence spans seven decades of empirical measurement: Hick (1952) first measured the rate at ~5 bits per second using choice reaction time; Hyman (1953) confirmed the logarithmic relationship across conditions, establishing the Hick-Hyman Law. The figure holds regardless of expertise, training, or task type—professional StarCraft players achieve ~10 bits per second, expert typists at 120 words per minute reach ~10 bits per second, and even elite memory athletes memorising shuffled card decks peak at ~18 bits per second. Coupé et al. (2019) found that all 17 languages studied converge on ~39 bits per second of speech information—but this measures the *information content of the output signal*, not the speaker's conscious decision-making rate. Much of speech production is automated; the conscious contribution is closer to ~10 bits/s.
 
 The bottleneck is not motor. Sauerbrei and Pruszynski's 2025 *Nature Neuroscience* commentary accepts the ~10 bits/s ceiling for conscious cognition but argues that unconscious motor control vastly exceeds it. A runner's stride takes 250 milliseconds; specifying phase, amplitude, and duty cycle for even one muscle requires more than 3 bits per stride, and dozens of muscles must be coordinated simultaneously. The cerebellum—containing roughly half the brain's neurons—performs continuous real-time sensorimotor processing far above the conscious ceiling. Individual neurons are not the constraint either—Zheng and Meister put a typical cortical neuron at around 10 bits per second, which may reach hundreds only when driven to high firing rates, so a single neuron already matches the throughput of the entire conscious stream. The constraint applies specifically at [conscious access](/concepts/access-consciousness/)—the point where information becomes available to the experiencing subject for deliberate use—not in the computational substrate surrounding it.
 
@@ -160,7 +160,7 @@ The bandwidth architecture connects to all five tenets.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The bandwidth constraint fits minimality without establishing it. Rate does not fix grain—one bit can select among arbitrarily complex prepared policies—so ~10 bits/second bounds how often consciousness selects, not the scale of each selection. The same channel discipline constrains the [inverted-qualia](/concepts/inverted-qualia/) argument: if qualitative differences do any causal work, they must reach behaviour through this narrow outbound channel, so strict behavioural identity paired with qualia-difference is a limit case rather than a realistic picture of any physically instantiated inverter.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The bandwidth problem is the most concrete challenge to this tenet. Affirming that consciousness causally influences the brain is insufficient; the influence must be specific enough to produce coherent behaviour. The hierarchical selection response shows how a narrow channel of downward causation can produce behaviourally rich outcomes when the brain provides the fine-grained specification. The asymmetry defines the two directions' architecture: brain-to-consciousness at ~10⁹ bits per second, consciousness-to-brain at ~10 bits per second. Both directions are causally real; they differ in bandwidth by eight orders of magnitude.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The bandwidth problem is the most concrete challenge to this tenet. Affirming that consciousness causally influences the brain is insufficient; the influence must be specific enough to produce coherent behaviour. The hierarchical selection response shows how a narrow channel of downward causation can produce behaviourally rich outcomes when the brain provides the fine-grained specification. On the tenet's reading, the ~10 bits per second behavioural ceiling bounds the consciousness-to-brain direction against ~10⁹ bits per second inbound; the tenet, not the figure, supplies that causal reading.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Genuine selection among alternatives, which the hierarchical selection model requires, presupposes that some possibilities are actualised while others remain merely possible.
 

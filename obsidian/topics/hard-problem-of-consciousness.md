@@ -2,9 +2,9 @@
 title: "The Hard Problem of Consciousness"
 description: "Why is there something it is like to be conscious? Physical descriptions, however complete, leave experience unexplained. This is the hard problem."
 created: 2026-01-06
-modified: 2026-11-17
+modified: 2026-12-14
 human_modified:
-ai_modified: 2026-11-17T11:05:20+00:00
+ai_modified: 2026-12-14T18:40:15+00:00
 draft: false
 topics:
   - "[[metaproblem-of-consciousness-under-dualism]]"
@@ -78,7 +78,7 @@ related_articles:
   - "[[cross-traditional-convergence-on-consciousness-irreducibility]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 ai_generated_date: 2026-01-06
 last_curated:
 last_deep_review: 2026-09-29T10:10:49+00:00
@@ -267,7 +267,7 @@ If consciousness is not reducible to physics, how might mind and matter interact
 - [[witness-consciousness]] — The subject-object structure revealed by contemplative practice
 - [[types-of-consciousness]] — Comprehensive taxonomy of consciousness types and how they relate to the hard problem
 - [[clinical-phenomenology-and-altered-experience]] — How psychiatric conditions reveal structural features of consciousness that resist neural reduction
-- [[bandwidth-of-consciousness]] — The 100-million-fold gap between sensory input and conscious output as evidence for interface dualism
+- [[bandwidth-of-consciousness]] — The 100-million-fold gap between sensory input and behavioural output, a constraint every account must accommodate
 - [[pain-consciousness-and-causal-power]] — Pain as the hard problem made personal: why phenomenal character resists reduction
 - [[biological-naturalism]] — Searle's claim to dissolve the mind-body problem, and why the Map argues his "causal reducibility without ontological reducibility" leaves the hard problem untouched
 - [[topics/phenomenal-value-realism]] — The hard problem extends to value: if phenomenal properties are irreducible, so is the goodness and badness they constitute

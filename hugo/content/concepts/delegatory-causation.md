@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-18
-ai_modified: 2026-12-08 20:39:11+00:00
+ai_modified: 2026-12-14 18:40:15+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -20,7 +20,7 @@ concepts:
 - '[[consciousness-bandwidth-architecture]]'
 - '[[trumping-preemption]]'
 created: 2026-02-15
-date: &id001 2026-12-08
+date: &id001 2026-12-14
 description: 'Bradford Saad''s mechanism for mental causation: experiences preempt
   the default causal profile of brain states by trumping rather than competing—a proposed
   answer to the exclusion problem, free of overdetermination but empirically silent.'
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-25 08:55:24+00:00
-lastmod: 2026-12-08 20:39:11+00:00
+lastmod: 2026-12-14 18:40:15+00:00
 modified: *id001
 related_articles:
 - '[[delegatory-dualism]]'
@@ -155,7 +155,7 @@ This identification has consequences:
 
 ## Bandwidth and Granularity
 
-The [bandwidth constraint](/concepts/consciousness-bandwidth-architecture/)—consciousness operates at roughly 10 bits per second—shapes how default profiles relate to conscious selection. Consciousness cannot take over fine-grained neural details at that bandwidth. The experience's causal profile, and therefore the subset of the default profile it preempts, must be coarse-grained: "raise arm" or "attend to the argument," not individual synaptic events.
+The [bandwidth constraint](/concepts/consciousness-bandwidth-architecture/)—behavioural throughput runs at roughly 10 bits per second—shapes how default profiles relate to conscious selection. If selection shares that bottleneck, consciousness cannot take over fine-grained neural details at that bandwidth. The experience's causal profile, and therefore the subset of the default profile it preempts, must be coarse-grained: "raise arm" or "attend to the argument," not individual synaptic events.
 
 The physical state's default profile therefore splits into two parts: the coarse-grained subset that experience preempts, and the fine-grained remainder that the physical state continues to exercise. When you decide to speak, your experience preempts the default profile's "produce speech" component, while laryngeal contractions, respiratory timing, and tongue placement remain under the physical state's control—exercised normally, not delegated. Through [skill-delegation](/concepts/skill-delegation/), consciousness further narrows the subset it preempts as procedural expertise takes over.
 

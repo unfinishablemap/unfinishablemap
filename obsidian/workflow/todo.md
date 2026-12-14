@@ -36,17 +36,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **P2**: Low - nice to have, human approval needed
 
 ## Active Tasks
-### P2: Bandwidth re-grade siblings (tenet check 12-14 W1): `concepts/consciousness-bandwidth-architecture` L159 "Both directions are causally real" and L55 "universal ceiling", `concepts/delegatory-causation` L154, `voids/resolution-void` L62, `topics/hard-problem-of-consciousness` L270 and `topics/bandwidth-of-consciousness` L67 still carry the grade the 12-12/12-13 refines removed
-- **Type**: refine-draft
-- **File**: obsidian/concepts/consciousness-bandwidth-architecture.md
-- **Secondary files**: obsidian/concepts/delegatory-causation.md, obsidian/voids/resolution-void.md, obsidian/topics/hard-problem-of-consciousness.md, obsidian/topics/bandwidth-of-consciousness.md
-- **Status**: pending
-- **Source**: check-tenets 2026-12-14 18:30Z (`reviews/tenet-check-2026-12-14.md`), Priority List; driver mint 18:5xZ
-- **Generated**: 2026-12-14
-- **Review file**: reviews/tenet-check-2026-12-14.md
-- **Headroom**: analyze_length at 18:15Z: consciousness-bandwidth-architecture 3,491/3,500 (headroom 8; item net +2), delegatory-causation headroom 8 (net +6), resolution-void headroom 30 (net +3), hard-problem headroom 239 (net +1), bandwidth-of-consciousness 4,155/4,000 OVER (net −2; must not add words). Re-measure each first.
-- **Coordination**: Do NOT touch bandwidth-of-consciousness L229 (Tenet 2 minimality, owned by the NEEDS-HUMAN ~L8622). The open P3 on delegatory-causation touches only L85. Leave resolution-void L60/L61 (12-13 review wording).
-- **Notes**: FIVE FILES; report each by name. Apply `reviews/tenet-check-2026-12-14.md` Priority List item 1 (a)–(e) as written: its exact OLD/NEW pairs, word deltas and Checks. Models: bandwidth-of-consciousness L231 ("The tenet, not the figure, supplies that causal reading") and delegation-meets-quantum-selection L82. Every OLD was count 1 at 18:2xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). Tenet 4 rests on the indexical objection; the further-fact "I" is Posit One's (L57/L121). No "This is not X. It is Y."; no "load-bearing". Do a pronoun and next-sentence check after each replacement. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every hugo copy. No browser tools.
 
 ### P2: Tenet 4 grounds (tenet check 12-14 W2/W3): `concepts/many-worlds` L45, L63, L126, L186 still give grounds other than the indexical objection beside L82's "rests on this indexical objection, not on Everettian probability"; `apex/one-world-wager` L112 credits Dualism with making the vertiginous question "a datum" against its own L84 and `tenets.md` L121 (Posit One)
 - **Type**: refine-draft
@@ -9704,6 +9693,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-14: Bandwidth re-grade siblings (tenet check 12-14 W1): `concepts/consciousness-bandwidth-architecture` L159 "Both directions are causally real" and L55 "universal ceiling", `concepts/delegatory-causation` L154, `voids/resolution-void` L62, `topics/hard-problem-of-consciousness` L270 and `topics/bandwidth-of-consciousness` L67 still carry the grade the 12-12/12-13 refines removed
+- **Type**: refine-draft
+- **File**: obsidian/concepts/consciousness-bandwidth-architecture.md
+- **Notes**: FIVE FILES; report each by name. Apply `reviews/tenet-check-2026-12-14.md` Priority List item 1 (a)–(e) as written: its exact OLD/NEW pairs, word deltas and Checks. Models: bandwidth-of-consciousness L231 ("The tenet, not the figure, supplies that causal reading") and delegation-meets-quantum-selection L82. Every OLD was count 1 at 18:2xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). Tenet 4 rests on the indexical objection; the further-fact "I" is Posit One's (L57/L121). No "This is not X. It is Y."; no "load-bearing". Do a pronoun and next-sentence check after each replacement. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every hugo copy. No browser tools.
 
 ### ✓ 2026-12-14: Research The Kominis-Haberkorn dispute: the quantum Zeno effect as a generic feature of radical-pair recombination
 - **Type**: research-topic
