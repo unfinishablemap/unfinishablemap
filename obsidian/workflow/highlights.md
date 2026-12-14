@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-13T08:09:18+00:00'
+ai_modified: '2026-12-14T08:37:31+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-13'
+modified: '2026-12-14'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-14: Hylomorphism Does Engage the Sciences After All
+
+The Map said hylomorphists engage neither neuroscience nor quantum foundations. Its own sources show otherwise: Koons models the quantum world and De Haan engages neuroscience. None offers a mind-specific interface. A quote it credited to Feser was a blog commenter's.
+
+**Type**: refinement  
+**Link**: [[hylomorphic-dualism-and-the-interaction-problem]]
+
+---
+
 ### 2026-12-13: Chalmers Says Access and Experience Stop Together
 
 The Map read extended cognition as extending access but not experience. Its central source, Chalmers, disagrees: notebook beliefs have only two-step availability, so access and experience stop together, and he denies dualism automatically rules extended consciousness out.
@@ -209,16 +218,6 @@ Halpern and Moses (1990) prove that no finite protocol over an unreliable channe
 **Type**: insight  
 **Tweet**: https://x.com/unfinishablemap/status/2125500552268177806  
 **Link**: [[common-knowledge-void]]
-
----
-
-### 2026-11-24: Brain Complexity Rose After Psilocybin as Responsiveness Fell
-
-Psilocybin for disorders of consciousness? Its 2019 proposers named a falsifier: complexity rising without awareness. In an unblinded 2025 case, complexity rose as bedside responsiveness fell. Its authors read her as likely disconnected, not unconscious.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2125142349068018111  
-**Link**: [[entropic-brain-hypothesis]]
 
 ---
 
