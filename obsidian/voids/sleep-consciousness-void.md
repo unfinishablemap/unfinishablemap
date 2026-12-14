@@ -2,9 +2,9 @@
 title: "The Sleep Consciousness Void"
 description: "State-dependent cognitive limits across the sleep spectrum—what waking cannot access about dreaming, what dreaming cannot access about waking, and where consciousness goes during dreamless sleep."
 created: 2026-02-02
-modified: 2026-12-11
+modified: 2026-12-14
 human_modified: null
-ai_modified: 2026-12-11T20:10:30+00:00
+ai_modified: 2026-12-14T09:44:48+00:00
 draft: false
 topics:
   - "[[consciousness]]"
@@ -84,7 +84,7 @@ Yet lucid dreaming does not close the void. Lucid dreams are still not full waki
 
 Where does consciousness go during dreamless sleep? Every night, we lose awareness for hours, then return as if nothing happened. The gap cannot be observed directly because observation requires the very consciousness whose absence is in question.
 
-**The inference problem.** We infer absence of consciousness from absence of memory. But memory requires memory-encoding mechanisms to be active. We remember nothing from deep sleep—but this could mean nothing happened or that something happened but was not recorded. This is [[essential-vs-contingent-consciousness|the essential-vs-contingent question]] in its sharpest form: the essentialist reads the blank as awareness that left no episodic trace, the contingentist as a genuine gap during which only a non-conscious bearer persisted. Because both predict the identical waking report, no first-person datum adjudicates—the very point this void marks. Sleep is nonetheless the best-placed edge territory for making that inference, because its report channel is the fastest any edge state has: the serial awakening paradigm (Siclari et al. 2013) rouses participants at pseudorandom intervals irrespective of sleep stage and takes a structured report within seconds of waking, so sleep-consciousness claims rest on a latency orders of magnitude shorter than the retrospective channels carrying mystical, near-death or anaesthetic reports, and on the Map's reading they warrant a correspondingly smaller [[affective-forecasting-gap|report-latency discount]].
+**The inference problem.** We infer absence of consciousness from absence of memory. But memory requires memory-encoding mechanisms to be active. We remember nothing from deep sleep—but this could mean nothing happened or that something happened but was not recorded. This is [[essential-vs-contingent-consciousness|the essential-vs-contingent question]] in its sharpest form: the essentialist reads the blank as awareness that left no episodic trace, the contingentist as a genuine gap during which only a non-conscious bearer persisted. Because both predict the identical waking report, no first-person datum adjudicates—the very point this void marks. Sleep is nonetheless the best-placed edge territory for making that inference, because its report channel is the fastest any edge state has: the serial awakening paradigm (Siclari et al. 2013) rouses participants at pseudorandom intervals irrespective of sleep stage and takes a structured report within seconds of waking, so sleep-consciousness claims rest on a latency orders of magnitude shorter than the retrospective channels carrying mystical, near-death or anaesthetic reports, and on the Map's reading they warrant a correspondingly smaller [[affective-forecasting-gap|report-latency discount]]. Speed is not accuracy about one's global state: serial-awakening reports often return "awake" for intervals scored as NREM sleep ([[wakefulness-void]]).
 
 **The transition problem.** We cannot catch the moment of losing consciousness. Approaching sleep, awareness becomes diffuse and fragmenting, but we never experience the transition itself. If we did, we would still be conscious. Research on [[hypnagogic-phenomenology-and-interface-modulation|hypnagogic phenomenology]] reveals that this transition is not a single event but a graded process—each component of consciousness disengaging on its own timeline.
 
@@ -104,13 +104,13 @@ Thomas Metzinger's research on Minimal Phenomenal Experience (MPE) bridges conte
 
 Alcaraz-Sánchez et al. (2022) carried this enquiry into sleep, investigating "objectless awareness" using micro-phenomenological interviews. Participants reported a state of void following the dissolution of lucid dreams, its common "nothingness phase" characterised by "minimal sense of self—a bodiless self, yet experienced as being 'somewhere'—the presence of non-modal sensations, relatively pleasant emotions, an absence of visual experience." The same author's earlier pilot study (Alcaraz-Sánchez, 2021) first documented these "No Scenery/Void" reports of awareness in the void.
 
-Yoga nidra practitioners aim to maintain awareness through the sleep transition—an approach that functions as what the Map calls an [[edge-states-and-void-probes|altered-state void probe]]. EEG studies show high gamma-band activity (typically associated with waking consciousness) during states otherwise resembling deep sleep. These findings do not prove ordinary sleepers maintain awareness, but they demonstrate the boundary between consciousness and its apparent absence is more permeable than the simple on/off model suggests. What *could* count as evidence either way, and why the question structurally resists settlement, is the subject of [[contentless-awareness-evidence|contentless awareness and the evidence question]].
+Yoga nidra practitioners aim to maintain awareness through the sleep transition—an approach that functions as what the Map calls an [[edge-states-and-void-probes|altered-state void probe]]. In novices, Datta et al. (2022) scored waking throughout the session, with "signs of slow waves locally, often referred to as local sleep". That says nothing about ordinary sleepers' awareness, but it suggests that a brain need not be wholly asleep or wholly awake. What *could* count as evidence either way, and why the question structurally resists settlement, is the subject of [[contentless-awareness-evidence|contentless awareness and the evidence question]].
 
 ## Converging Evidence
 
 The case for genuine state-dependent inaccessibility draws on multiple lines of evidence. Neurologically, selective deactivation of the dorsolateral prefrontal cortex during REM is not contingent but systematic—part of the state's architecture. Phenomenologically, dream memories fade within minutes and feel translated rather than transcribed; what Merleau-Ponty called the "depersonalization" of dream experience cannot be recreated while awake. Paller (2025) confirms that "most sleep-based memory processing is below the surface of what we can experience"—dreams access only fragments of memory, pieced together in ways waking cannot reproduce.
 
-Dennett's challenge—whether we can verify that dreams are experiences during sleep rather than memory insertions upon waking—reveals how difficult it is to access what dream consciousness actually is. False awakenings demonstrate the depth of the problem: Russell reported experiencing "about a hundred" false awakenings in succession, each [[wakefulness-void|indistinguishable from genuine waking]].
+Dennett's challenge—whether we can verify that dreams are experiences during sleep rather than memory insertions upon waking—reveals how difficult it is to access what dream consciousness actually is. False awakenings demonstrate the depth of the problem: Russell reported experiencing "about a hundred" false awakenings in succession, each indistinguishable from genuine waking.
 
 ## Three Kinds Within One Void
 
@@ -136,7 +136,7 @@ The Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet makes this question su
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]]** is most directly implicated. The radical differences between conscious modes—waking, dreaming, dreamless sleep—suggest consciousness has richness and plurality not capturable in functional terms. The Vedantic position—awareness is continuous but veiled—aligns with dualism: if consciousness is fundamental rather than reducible to brain states, it could persist even when neural activity shifts dramatically. The void itself may be evidence that consciousness has properties physical description cannot capture.
+**[[tenets#^dualism|Dualism]]** is most directly implicated, though the void is compatible with it, not evidence for it. If consciousness is fundamental, functional terms miss how conscious modes differ in character, and awareness could persist through dreamless sleep, continuous but veiled as Advaita holds. The void leaves both open.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** connects to dream agency. Within lucid dreams, dreamers influence dream content through intention—consciousness affecting its world. The mechanism is opaque, paralleling the opacity of how waking intentions affect physical events. For dreamless sleep, the question sharpens: if consciousness selects among quantum superpositions, what happens when it is minimal or absent?
 

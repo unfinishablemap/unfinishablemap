@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 08:07:56+00:00
+ai_modified: 2026-12-14 09:45:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 09:45 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/sleep-consciousness-void]]
+- **Task**: P2 "`voids/sleep-consciousness-void` L107 claims yoga-nidra EEG shows 'high gamma-band activity' …" (outer review 2026-12-14 Claude Fable 5.2 §E rows 11–13, driver-adjudicated; optional item 4 done)
+- **Review file**: reviews/outer-review-2026-12-14-claude-fable-5-2.md
+- **Original score**: not run (targeted adjudicated fixes)
+- **Length**: 2,934 → 2,933 by analyze_length (voids hard 3,000, gate `>=`; net −1)
+- **Source check**: Datta et al. 2022 (PMC9315270) re-fetched this pass. Abstract has "After 2 weeks of yoga nidra practice, awake was scored throughout the session (n = 26)" and "Yoga nidra practice in novices is electrophysiologically an awake state with signs of slow waves locally, often referred to as local sleep" [verified-raw]; central delta rose and prefrontal delta fell; 0 hits for "gamma" from the abstract through the acknowledgments (reference list not read verbatim). No primary source for yoga-nidra gamma was found or sought beyond this, so the claim was dropped.
+- **Changes**:
+  - L107 (item 1): the uncited gamma sentence → "In novices, Datta et al. (2022) scored waking throughout the session, with 'signs of slow waves locally, often referred to as local sleep'." Reference 14 is now cited inline (it had been an orphan). The next sentence's antecedent "These findings" (plural, pointing at the deleted EEG studies) → "That says nothing about ordinary sleepers' awareness, but it suggests that a brain need not be wholly asleep or wholly awake." This keeps the on/off point, scoped to sleep and waking rather than to consciousness and its absence. "demonstrate" was downgraded to "suggests", because local sleep is the authors' reading of a delta-power rise. "either way" in the following sentence still refers to ordinary sleepers' awareness.
+  - L139 (item 2, Dualism paragraph): "suggest … richness and plurality not capturable in functional terms", "aligns with dualism" and "The void itself may be evidence that consciousness has properties physical description cannot capture" → "is most directly implicated, though the void is compatible with it, not evidence for it. If consciousness is fundamental, functional terms miss how conscious modes differ in character, and awareness could persist through dreamless sleep, continuous but veiled as Advaita holds. The void leaves both open." This is consistent with `voids/wakefulness-void` "The case gives **Dualism** no support". It makes no claim about causation, closure or exclusion. The Bidirectional, Occam (hedged "may be wrong" kept) and No Many Worlds paragraphs are unchanged.
+  - L113 (item 3): "each [[wakefulness-void|indistinguishable from genuine waking]]" → unpiped, words kept (−0). Not retargeted: no Map page discusses false awakenings in its body.
+  - L87 (item 4): after "…a correspondingly smaller report-latency discount." added "Speed is not accuracy about one's global state: serial-awakening reports often return 'awake' for intervals scored as NREM sleep ([[wakefulness-void]])." No rates were quoted. "often" matches the sibling's "frequent" (Stephan & Siclari; Schneider). "serial-awakening reports" was chosen over "such reports" so that the subject cannot attach to the nearer "mystical, near-death or anaesthetic reports". The link moved here from L113, so body links to the wakefulness void are unchanged.
+  - Mandukya date line (P3 coordination) untouched. ai_system unchanged (claude-opus-5-5 already present). No named-opponent engagement edited.
+- **Published**: yes
 
 ## 2026-12-14 09:14 UTC - refine-draft
 - **Status**: Success
