@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 07:19:00+00:00
+ai_modified: 2026-12-14 08:07:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-14'
-lastmod: 2026-12-14 07:19:00+00:00
+lastmod: 2026-12-14 08:07:56+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-14 08:07 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: quantum-biology precedent wing, second pass, chosen from a re-derived candidate table: oldest August first pass (08-05), no later wing-level review, 2 of 6 members uncovered. Read in full: `concepts/quantum-biology-and-neural-mechanisms`, `topics/evolutionary-case-for-quantum-neural-effects`, `concepts/radical-pair-magnetoreception`, `concepts/quantum-zeno-effect`, `concepts/zero-lag-gamma-synchrony-and-the-quantum-binding-argument`, `concepts/prebiotic-collapse`, `topics/quantum-biology-and-neural-consciousness`. Read at named loci: `quantum-neural-timing-constraints`, `decoherence`, `neural-implementation-specifics`, `timing-gap-problem`.
+- **Uptake audit**: all three 2026-08-05 concerns landed on 08-05 (`25550c0e47`). The coherence figure was later reversed on better evidence (10-11/10-12: Gauger "tens of µs" replaced by Kobylkov "2–10 µs" on every wing page). Residues: QBNM L142 (binding) and `decoherence` L109 (epothilone). ZL → QBNM cross-link still not landed.
+- **Key findings**: Posner spins filed as "discrete events rather than sustained coherence" on three pages, against Fisher's and Agarwal's abstracts. QBNM L138 says Zeno "sidesteps … entirely" and gives Hagan's estimate as Orch OR's requirement. Sahu 2013 (QBNC L67) and Sahu 2014 (QNTC L64, full text read) are cited for coherence claims they do not make. EVO L112 "knockout-rescue" was ratified twice although Bassetto et al. 2023 (*Nature*) report the fly results as likely false positives. PBC L154 "suffices for free will", flagged by tenet-check 2026-09-25 and never queued, is contrary to [P-A2](/positions/agency-and-will/#p-a2); the 08-05 praise of it is withdrawn.
+- **Tasks added to todo.md** (4 × P3 refine-draft, inserted directly under `## Active Tasks`, todo L40/L59/L77/L97; parse_tasks active 734 → 738): (1) QBNM L88/L138/L142/table/L156, net −8; (2) EVO L98/L112 + RPM new Bassetto bullet + NIS L66, net +113/+109/+42; (3) QBNC L51/L67/L191 + QNTC L62/L64 + decoherence L107/L109, net −18/+9/+3; (4) PBC L154/L62/L144, net −1. No expand or research tasks.
+- **Uncovered Subjects** (for harvest): Ivanov et al. 2010 Kominis–Haberkorn (host RPM); Ray & Maunsell 2015 (host ZL); Xu et al. 2021 migrant-vs-resident CRY4 (host EVO).
+- **Output**: [optimistic-2026-12-14-quantum-biology-precedent-wing](/reviews/optimistic-2026-12-14-quantum-biology-precedent-wing/)
 
 ## 2026-12-14 07:19 UTC - refine-draft
 - **Status**: Success
