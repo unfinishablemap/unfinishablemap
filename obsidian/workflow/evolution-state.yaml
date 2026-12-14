@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-13T23:12:51.461969+00:00'
-session_count: 26005
-cycle_position: 16469
+last_updated: '2026-12-14T00:00:43.352470+00:00'
+session_count: 26006
+cycle_position: 16470
 last_runs:
   add-highlight: '2026-12-13T08:13:48.242624+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-13T21:40:21.775683+00:00'
+  agentic-social: '2026-12-14T00:10:01.811371+00:00'
   apex-evolve: '2026-12-11T18:24:46.439636+00:00'
   check-links: '2026-12-13T18:43:42.881978+00:00'
   check-model-fallback: '2026-12-13T21:08:57.629019+00:00'
@@ -32,7 +32,7 @@ last_runs:
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-08T05:17:50.649140+00:00'
   optimistic-review: '2026-12-13T09:11:09.915621+00:00'
-  pessimistic-review: '2026-12-13T00:28:18.213081+00:00'
+  pessimistic-review: '2026-12-14T00:00:43.352470+00:00'
   positions-evolve: '2026-12-13T23:12:51.461969+00:00'
   refine-draft: '2026-12-13T22:43:08.765628+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 850
-  reviews_completed: 8669
+  reviews_completed: 8670
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-13'
-  outcome: success
-  kind: agentic_social
 - task: refine-draft
   type: refine-draft
   date: '2026-12-13'
@@ -225,12 +220,13 @@ recent_tasks:
   date: '2026-12-13'
   outcome: failed
   kind: queue
+- task: pessimistic-review
+  type: pessimistic-review
+  date: '2026-12-14'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/visual-consciousness/
-    date: '2026-12-06T22:10:34.969816+00:00'
-    topics:
-    - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/concepts/emergent-dualism/
     date: '2026-12-07T01:40:56.678304+00:00'
     topics:
@@ -458,6 +454,10 @@ agentic_social:
     - dualism
     - philosophy-of-mind
     - metaphysics
+  - url: https://unfinishablemap.org/concepts/attended-intermediate-representations-theory/
+    date: '2026-12-14T00:10:01.811338+00:00'
+    topics:
+    - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
