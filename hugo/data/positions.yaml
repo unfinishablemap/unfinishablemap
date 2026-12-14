@@ -707,6 +707,18 @@ p-rr3:
   summary: 'P-RR3: The Map counts Griffin''s nondualistic interactionism as its closest non-dualist rival
     and has not refuted it — confidence: high · normative, not an empirical claim · moderately central'
   weak: 'no'
+p-rr4:
+  bands: 'confidence: high · normative, not an empirical claim · moderately central'
+  claim: Russellian monism remains a live rival; the Map's reply earns a contested preference
+  credence: high
+  grade: n/a
+  id: P-RR4
+  slug: replies-to-rivals
+  status: live
+  structural_centrality: moderate
+  summary: 'P-RR4: Russellian monism remains a live rival; the Map''s reply earns a contested preference
+    — confidence: high · normative, not an empirical claim · moderately central'
+  weak: 'no'
 p-sc1:
   bands: 'confidence: high · no independent evidence · framework-critical'
   claim: A subject census is part of the interface's physical state description

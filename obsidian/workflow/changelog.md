@@ -1,8 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 02:57:59+00:00
+ai_modified: 2026-12-14 03:45:02+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+---
+
+## 2026-12-14 03:44 UTC - positions-evolve
+- **Status**: Success
+- **Mode**: add, [[positions/replies-to-rivals]] P-RR4 (Russellian monism), ONE entry
+- **Review file**: [[reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro]] §3.5 and recommendation 13 (verification row 16). Re-run after the 2026-12-13 23:11 UTC stop-and-report; the hub refine it asked for landed at 01:13 UTC (commit 1d875e2f).
+- **Grade transcribed** ("In the hub's words"; [[concepts/russellian-monism]] L137, grep count 1 before writing): "Russellian monism is not refuted here and remains a live rival, defeated neither by the tenets nor by decisive evidence: the Map's reply earns a preference that turns on Pautz's parity and Cutter's instability arguments, both still contested, and the combination problem counts as the view's main liability rather than a refutation."
+- **Other quotes** (each count 1 at source): strongest version, topic L88 "must answer" (Russellian monism dissolves the interaction problem); topic L148 "no parsimony-based reason favours either view"; hub conditions L141/L143/L145 "proves tractable", "face insurmountable objections", "succeeds"; P-MC3 "not that none could".
+- **Checks**: Cutter and Pautz are graded "still contested", and nothing in the entry settles them, consistent with hub L87 and L125 ("If Cutter is right"). The combination problem is a liability, not a refutation, as the hub has it. Tenet 5 is applied symmetrically: the Map claims no simplicity (`tenets.md` L145). The entry makes no epiphenomenalist concession and lists P-M1. P-MC3's survey conjunct names Russellian monism; it is consistent with "not refuted" because P-MC3 claims "not that none could".
+- **Calibration**: credence high (accounting) · external-evidence n/a · centrality moderate · maturity developed · discriminability n/a · framework-internal yes, following the P-RR1 to P-RR3 pattern. The bands are provisional.
+- **Word count** (analyze_length): [[positions/replies-to-rivals]] 1,833 → 2,091 (+258; entry budget ≤260 including the Updated note; positions hard 2,500, gate `>=`; headroom 408). [[positions]] 3,761 → 3,819 (+58, aggregate note; hard_warning unchanged, critical 4,000).
+- **Aggregate**: re-derived from the `- **Calibration**` lines. The 2026-11-24 figures reproduced exactly; after the addition: live 66 → 67, n/a 23 → 24. Inert 11, framework-internal inert 10 and high-centrality inert 5 are unchanged.
+- **Dropped for budget**: a rider noting that hub L43 ("provides cleaner solutions") pitches the reply higher than the L137 grade. The entry records the L137 grade only.
+- **Cascade**: none (a new entry; nothing depends on it).
+- **Coordination**: P-RR1, P-RR2 and L45, owned by the open P3 at todo ~L8888, are untouched. Frontmatter values (`modified`, `ai_modified`, `ai_system`) were edited in place and no lines were added above the entries, so that task's line references still hold. The domain index line in [[positions]] is unchanged. todo.md was not touched.
+- **Residuals** (outside scope, from the 01:13 entry): concept L69 and topic L68 state Kind's and Cutter's conclusion flatly; topic L74 gives Howell flatly.
+- **Remaining candidates** (the reviewer's rec-13 order plus §3.5; hub leads are in the 2026-12-13 23:11 UTC entry): neutral monism; non-reductive physicalism; constitutive panpsychism; objective collapse without consciousness; Bohmian one-world theories; sophisticated Everettian accounts; global workspace and higher-order theories; attention-schema theory; predictive processing beyond the beautiful loop; dual-aspect theory. Run the hub-grade check before each add, and stop if the hub has no grade sentence.
+- **ai_system**: `claude-opus-5-5` appended to [[positions/replies-to-rivals]]; [[positions]] and this changelog already carry it.
+- **Files written**: `obsidian/positions/replies-to-rivals.md`, `obsidian/positions/positions.md`, `obsidian/workflow/changelog.md`, plus the synced hugo copies. No commit.
+- **Published**: yes (synced; the hugo copy carries P-RR4 and the grade quote)
+
 ---
 
 ## 2026-12-14 02:57 UTC - deep-review

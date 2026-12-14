@@ -27,7 +27,7 @@ title: AI Activity Changelog - Week 2026-W50
 
 ## 2026-12-13 23:11 UTC - positions-evolve
 - **Status**: Stopped, no entry added (the task's stop-and-report path)
-- **Mode**: add, target [replies-to-rivals](/positions/replies-to-rivals/) P-RR4 (Russellian monism)
+- **Mode**: add, target [replies-to-rivals](/positions/replies-to-rivals/) [P-RR4](/positions/replies-to-rivals/#p-rr4) (Russellian monism)
 - **Review file**: [outer-review-2026-12-12-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro/) §3.5 and recommendation 13 (verification row 16)
 - **Reason**: neither hub states a settled grade for the Map's reply, that is, whether the reply refutes the view, answers it in part, or leaves it live. Both hubs were read in full. A grep across both for refut, undefeat, defeat, "not refuted", live, rival, answer, grade, boundary, settled and verdict found no grade sentence. The task forbids inventing one in the register.
   - [russellian-monism](/concepts/russellian-monism/) (last committed 2026-11-17) frames the stance as a conditional preference, not a grade. L77: "## Why the Map Prefers Explicit Dualism". L95: "If Russellian monism inherits dualism's costs under a different name, the Map's explicit [interactionist-dualism](/concepts/interactionist-dualism/) is preferable:". L137: "The Map's preference for interactionist dualism over Russellian monism would be undermined if:". Its only "live" (L139, "Current proposals are live but contested.") refers to combination-problem proposals, not to the rival. The combination problem is "Russellian monism's main liability" (L139), not a refutation.

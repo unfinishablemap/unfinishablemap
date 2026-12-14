@@ -2,9 +2,9 @@
 title: "Replies to Rivals Positions"
 description: "Register of the grade of the Map's reply to each named rival view, beginning with illusionism: the grounds stated, the rival put at full strength, and what the reply does not claim."
 created: 2026-11-18
-modified: 2026-11-24
+modified: 2026-12-14
 human_modified: null
-ai_modified: 2026-11-24T13:33:50+00:00
+ai_modified: 2026-12-14T03:44:20+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -25,7 +25,7 @@ related_articles:
 
 ai_contribution: 100
 author: Andy Southgate
-ai_system: claude-fable-5-2
+ai_system: claude-fable-5-2+claude-opus-5-5
 ai_generated_date: 2026-11-18
 last_curated: null
 ---
@@ -73,3 +73,15 @@ One entry per rival. Calibration follows the [[methodology-and-calibration#^cali
 - **Would shift if**: Griffin's side supplied the composition principle Kim asks for, or the Map's account of the subject answered the same question while his did not. The page names no experiment separating the views, and this entry adds none. As an accounting claim the entry also shifts whenever the page's wording does, and must then be re-transcribed.
 - **Updated 2026-11-24**: entry created ([[reviews/outer-review-2026-11-24-chatgpt-5-6-sol-pro|outer review 2026-11-24]], §2.6). The page has carried the verdict since 2026-10-14. Bands follow P-RR1's pattern and are provisional pending the operator's review.
 - **Last reviewed**: 2026-11-24
+
+## P-RR4: Russellian monism remains a live rival; the Map's reply earns a contested preference
+
+- **Status**: live ^p-rr4
+- **Calibration** ([[methodology-and-calibration#^calibration-schema|multi-axis]]): credence high (the accounting claim, not the view's falsity) · external-evidence grade n/a · structural centrality moderate · model maturity developed · empirical discriminability n/a · framework-internal only: yes
+- **Asserts**: The Map holds its reply at this grade and no higher. In the hub's words: "Russellian monism is not refuted here and remains a live rival, defeated neither by the tenets nor by decisive evidence: the Map's reply earns a preference that turns on Pautz's parity and Cutter's instability arguments, both still contested, and the combination problem counts as the view's main liability rather than a refutation." At full strength the view dissolves an interaction problem the Map "must answer". The Map's side supplies no evidence against the view (P-M1).
+- **Does not claim**: that the combination problem, Howell, Cutter or Pautz settles the matter; that the Map is simpler ("no parsimony-based reason favours either view") or escapes every unity question. It concedes nothing to epiphenomenalism.
+- **Depends on**: Tenets 1 ([[tenets#^dualism|Dualism]]) and 3 ([[tenets#^bidirectional-interaction|Bidirectional Interaction]]), chosen starting points; [[positions/methodology-and-calibration#^p-m1|P-M1]]; [[positions/arguments-for-mental-causation#^p-mc3|P-MC3]] (its survey names the view, claiming "not that none could").
+- **Argued in**: [[concepts/russellian-monism]] (transcribed), [[topics/russellian-monism-versus-bi-aspectual-dualism]]
+- **Would shift if**: the combination problem "proves tractable", quantum interaction mechanisms "face insurmountable objections", or Russellian physicalism "succeeds" (the hub's conditions), or the hubs' wording changes.
+- **Updated 2026-12-14**: entry created ([[reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro|outer review 2026-12-12]], §3.5) from the hub's new grade sentence; bands provisional.
+- **Last reviewed**: 2026-12-14
