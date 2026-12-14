@@ -1,9 +1,45 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 03:45:02+00:00
+ai_modified: 2026-12-14 04:50:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 04:50 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 Extra (Research). Panel: "Referee Report: The Wakefulness Void and the Case for Removing Its Void Status"; 246 sources; research ran 8m 55s.
+- **File**: [[reviews/outer-review-2026-12-14-claude-fable-5-2]]
+- **Subject**: `voids/wakefulness-void`, a recent-aged fallback; 2,109 words by analyze_length, against a voids hard limit of 3,000.
+- **Collection**:
+  - Collected at 04:40Z, 89 minutes after commission.
+  - The artifact body is 57,236 characters, and the panel text measured 47,636 on two reads taken 10 seconds apart.
+  - claude.ai drift is as on 12-13: the tile is `span[role=button]` and the close control reads "Close tab". Nothing new.
+- **Claims verified**: 24 adjudicated.
+  - Full text read: Harvey & Tang PMC3277880, Schneider PMC12141479 and Datta PMC9315270.
+  - PubMed abstracts read for Weigand, Schneider, Rosenberg & Van Hout, Stephan 2021, Mercer, Reyner & Horne and Datta.
+  - Crossref records checked for seven DOIs, plus the deployed changelog.
+- **High-value findings**: 9 valid, 6 partly valid, 9 rejected, settled or false alarms.
+  - Valid:
+    - Schneider et al. 2025 is missing. It found no patient–control difference, and high-frequency power predicted "awake" reports.
+    - The page does not say that the rate depends on design.
+    - It does not mention that N1 has the lowest inter-scorer agreement, 63.0%.
+    - "Brief awakenings" is picked from Harvey & Tang's three resolutions, and their Table 4 rating of "+/−" is omitted.
+    - sleep-consciousness-void L107 has an uncited gamma claim, and its only yoga-nidra reference (Datta 2022) reports the reverse.
+    - Its L139 "may be evidence" for dualism.
+    - Its L113 false-awakening link points to the wrong page.
+  - Rejected or settled:
+    - Void status (operator decision 1). This is a convergent operator item, and the reviewer also misreads the taxonomy, since the Unexplored is one of its kinds.
+    - The "I was awake" asymmetry (Stability Note 1).
+    - The predictive-processing gate.
+    - Schwitzgebel/Dennett/Malcolm.
+    - Reyner & Horne repurposing.
+    - Mercer pages.
+    - The stale changelog. This is a false alarm for the second time: the deployed page reads 2026-12-14.
+- **Tasks generated**: 2 (P2: 2), both minted at the top of Active Tasks.
+  - The wakefulness-void evidence update, with a +0 reciprocal pipe on phenomenal-authority L152.
+  - sleep-consciousness-void: the yoga-nidra claim, the RSP "may be evidence" sentence, and the false-awakening link.
+- **Tasks addended**: 1. The P3 on research note `voids-wakefulness-void-2026-11-12` now has the Schneider counterweight and the Table 4 rating.
+- **Operator item (not minted)**: section placement for wakefulness-void. The pessimistic review of 2026-11-12 and this review both raise it. It is reserved to the operator under the 12-07 Stability Notes.
 
 ## 2026-12-14 03:44 UTC - positions-evolve
 - **Status**: Success

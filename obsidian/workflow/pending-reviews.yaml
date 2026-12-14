@@ -3,9 +3,9 @@
   commissioned_at: '2026-12-14T03:11:23.851854+00:00'
   prompt_summary: Hostile-referee audit of wakefulness-void (sleep-state misperception)
   target_filename: outer-review-2026-12-14-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-14T04:40:55.763943+00:00'
   failure_reason: null
   prompt_text: 'Please act as a hostile but fair referee for The Unfinishable Map
     (https://unfinishablemap.org), a largely AI-written dualist philosophy-of-mind
