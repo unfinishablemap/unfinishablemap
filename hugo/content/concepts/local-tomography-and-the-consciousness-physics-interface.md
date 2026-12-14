@@ -1,14 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-16
-ai_modified: 2026-10-05 14:07:14+00:00
+ai_modified: 2026-12-14 00:41:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
 - '[[generalised-probabilistic-theories]]'
 - '[[causal-consistency-constraint]]'
 created: 2026-07-16
-date: &id001 2026-10-05
+date: &id001 2026-12-14
 description: A human-AI account of local tomography — the axiom that a composite's
   state is fixed by local measurements — its failure regimes, and why the brain-substrate
   interface may be a candidate for that failure.
@@ -16,7 +16,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-05 14:07:14+00:00
-lastmod: 2026-10-05 14:07:14+00:00
+lastmod: 2026-12-14 00:41:26+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -51,7 +51,7 @@ The cleanest concrete model is **real-vector-space quantum theory** — quantum 
 
 **Quaternionic quantum theory** fails in the opposite direction: its natural tensor product is the wrong size to even define the product effects a locally-tomographic composite needs. Its composite has *fewer* parameters than the product of its parts', so what fails there is the product structure itself, with no surplus of global degrees of freedom.
 
-Barnum and Wilce (2014) turn these failures into a near-characterisation. In "Local tomography and the Jordan structure of quantum theory," they show that "orthodox finite-dimensional complex quantum mechanics with superselection rules is the only non-signaling probabilistic theory" in which individual systems have Jordan-algebraic structure, composites are locally tomographic, and at least one system is a qubit. Local tomography is thus close to a *defining* axiom for complex quantum theory among the natural alternatives: choosing local tomography is very nearly choosing complex quantum mechanics, and any theory that departs from complex quantum mechanics is, almost by construction, a candidate for the axiom's failure. (Their theorem does not itself tabulate which alternative theories fail; the real-quantum failure is Hardy and Wootters', and the quaternionic difficulty appears only in a footnote crediting earlier work.)
+Barnum and Wilce (2014) turn these failures into a near-characterisation. In "Local tomography and the Jordan structure of quantum theory," they show that "orthodox finite-dimensional complex quantum mechanics with superselection rules is the only non-signaling probabilistic theory" in which individual systems have Jordan-algebraic structure, composites are locally tomographic, and at least one system is a qubit. Local tomography is thus close to a *defining* axiom for complex quantum theory among Jordan-algebraic alternatives with a qubit: there, choosing local tomography is very nearly choosing complex quantum mechanics. Outside that class the link breaks, since classical probability and boxworld depart from complex quantum mechanics and are locally tomographic all the same. (Their theorem does not itself tabulate which alternative theories fail; the real-quantum failure is Hardy and Wootters', and the quaternionic difficulty appears only in a footnote crediting earlier work.)
 
 Local-tomography failure is no pathology. Real quantum theory is consistent and reproduces all bipartite Bell correlations; it simply posits genuine holistic degrees of freedom. Failure is exotic only in the narrow sense that ordinary laboratory composites appear to obey complex quantum mechanics.
 
@@ -76,16 +76,16 @@ The first clause cannot be dropped, and the boxworld case [above](#the-axiom-sta
 Now consider the composite the Map's Tenet-2 interface posits: a physical brain B joined to a non-physical substrate S. Nothing guarantees that (B + S) is locally tomographic — nor, for that matter, that it keeps quantum state space and reversible dynamics, the premise that makes local tomography a lock at all.
 
 1. Local tomography is empirically supported — modulo the 2026 dispute — only for physical/physical composites. It has never been tested across a physical/non-physical cut, because no such cut is experimentally accessible.
-2. Barnum and Wilce show local tomography nearly characterises complex quantum mechanics. A genuinely non-physical substrate is under no obligation to be a complex-quantum system, so its composition with the brain is under no obligation to be locally tomographic.
+2. A genuinely non-physical substrate is under no obligation to be a complex-quantum system, so its composition with the brain is under no obligation to be locally tomographic. Barnum and Wilce make departure cost local tomography only among Jordan-algebraic systems with a qubit; their result is silent on a substrate that departs in another direction — towards classical probability, say, which is locally tomographic.
 3. If (B + S) is *not* locally tomographic, one lock is off — and only one. Galley and Masanes leave the Born constraint standing on purification alone, so a non-Born interface would need purification to fail across the same cut. Whether it does is a second and independent unknown, and nothing in the local-tomography literature bears on it.
 
 Even both failing would not by itself construct a non-Born interface; the theorem runs in one direction, from modified rule to violated axioms, and not back. What Galley and Masanes do supply is an existence proof that the destination is reachable at all — their toy theory modifies the Born rule while preserving no-signalling, "contrarily to previous claims."
 
 The Map presents two readings and commits to neither as established. The [positions register](/positions/quantum-interface/) does rank them, however: [P-Q2](/positions/quantum-interface/#p-q2) holds exact Born preservation as the default reading of Tenet 2 at high credence, keeping the outside-the-corridor branch open only as a subordinate fall-back. The signature reading below belongs to that fall-back.
 
-**As a problem.** Local-tomography failure at the interface would cost the Map a constraint, though only in company. The clean argument — *any agent coupling to quantum outcomes is Born-constrained on pain of signalling* — stands on purification by itself and does not need the class premise, so it evaporates only where purification fails and the local-tomography lock is gone with it, whether because that axiom fails too or because the composite has left the class in which it forces anything. The liability is genuine and it is conditional on a conjunction; intellectual honesty requires naming it at that size rather than at the larger one.
+**As a problem.** Local-tomography failure at the interface would cost the Map a constraint, though only in company. Inside the class the constraint itself is lost only if both axioms fail. The signalling argument — *any agent coupling to quantum outcomes is Born-constrained on pain of signalling* — is narrower: it is lost wherever purification fails, even where local tomography still forces the rule, since that branch carries no signalling lever. Outside the class it does not stand on purification alone either. Torres Alegre's steering derivation, the route behind the causal-consistency constraint, assumes local tomography for composites, reaches the Born form only through reconstruction theorems that assume it too, and grants that alternative composition rules "might allow different conclusions." Inside the class the liability is a conjunction; outside it, local-tomography failure alone may take the signalling argument with it.
 
-**As a signature.** Alternatively, a non-locally-tomographic composite is arguably the natural formal shape of a genuinely non-physical, holistically-coupled substrate: the joint brain-substrate state would carry global degrees of freedom not reducible to any separate physical and non-physical measurements. On this reading the failure of local tomography is the formal fingerprint of dualist holism, and Hardy and Wootters' "limited holism" vocabulary is the ready-made language for it. This reading would also predict that brain-*internal* Born-rule tests ([brain-internal-born-rule-testing](/topics/brain-internal-born-rule-testing/)) are the right place to look for deviations, since that is where the physical/non-physical cut is crossed.
+**As a signature.** Alternatively, a non-locally-tomographic composite is one formal shape a non-physical substrate could take if its coupling to the brain were holistic: the joint brain-substrate state would carry global degrees of freedom not reducible to any separate physical and non-physical measurements. On this reading the failure of local tomography is the formal fingerprint of dualist holism, and Hardy and Wootters' "limited holism" vocabulary is the ready-made language for it. Inside the class, though, the signature predicts no Born-rule deviation by itself, since a composite that fails local tomography and keeps purification stays Born-ruled. Brain-*internal* Born-rule tests ([brain-internal-born-rule-testing](/topics/brain-internal-born-rule-testing/)) would register the signature only if purification failed across the cut as well; local-tomography failure alone would show only in joint brain-substrate statistics, which no current experiment can collect.
 
 The same arithmetic that softens the problem reading sharpens this one. A fingerprint made of one failed axiom would be comparatively cheap; the theorem asks for two, because a composite that fails local tomography while retaining purification remains Born-constrained. Holism of the kind the signature reading wants has to register in *both* structural axioms, and the Map has no account of what would make purification fail across the cut — only of what would make local tomography fail. The signature reading is therefore a more demanding proposal than a single-axiom version of it would be.
 
@@ -95,11 +95,11 @@ The discipline is the same as the sibling concept's. The signature reading is sp
 
 The axiom bears on three of the Map's [foundational commitments](/tenets/).
 
-**Tenet 2 (Minimal Quantum Interaction).** For a coupling that keeps quantum state space and reversible dynamics, local tomography is one of two axioms *either* of which forces the Born rule, so freeing the interface from the Born constraint would take both to fail; boxworld shows the axiom forces nothing without that premise. Naming it converts a vague worry ("maybe the interface is not Born-constrained") into a precise, if unanswerable, pair of questions ("does local tomography hold across the physical/non-physical cut — and does purification?"). The conjunction leaves the Born constraint more robust than a single-axiom reading would have it, and leaves the interface reading correspondingly more demanding.
+**Tenet 2 (Minimal Quantum Interaction).** For a coupling that keeps quantum state space and reversible dynamics, local tomography is one of two axioms *either* of which forces the Born rule, so freeing the interface from the Born constraint would take both to fail; boxworld shows the axiom forces nothing without that premise. Naming it converts a vague worry ("maybe the interface is not Born-constrained") into a precise, if unanswerable, pair of questions ("does local tomography hold across the physical/non-physical cut — and does purification?"). Inside the class, the conjunction leaves the Born constraint more robust than a single-axiom reading would have it, and the interface reading correspondingly more demanding; outside it, the signalling argument itself assumes local tomography.
 
 **Tenet 4 (No Many Worlds).** The entire analysis is interpretation-neutral. Local tomography, its failure regimes, and the Renou test are stated in the generalised-probabilistic-theories framework, which never mentions branching or a universal wavefunction. The Map can use these results without importing the many-worlds commitments Tenet 4 rejects.
 
-**Tenet 5 (Occam's Razor Has Limits).** The temptation is to assume local tomography holds everywhere because it holds in every laboratory. Tenet 5 counsels against that inference: a structural axiom confirmed in accessible regimes need not extend to a regime — the consciousness-physics cut — that has never been probed and may not resemble ordinary physical composition. Simplicity does not license the extrapolation.
+**Tenet 5 (Occam's Razor Has Limits).** The temptation is to assume local tomography holds everywhere because it holds in every laboratory. Tenet 5 counsels against that inference: a structural axiom confirmed in accessible regimes need not extend to a regime — the consciousness-physics cut — that has never been probed and may not resemble ordinary physical composition. Simplicity does not license the extrapolation, and the caution cuts both ways: purification is just as unprobed at the cut, so the Born constraint's survival there, the Map's default reading, has no more simplicity-based warrant than local tomography's failure does.
 
 The axiom does no work *for* the interface reading over its rivals. Its value to the Map is framework-internal: it disciplines the form of the Map's claims and marks, with precision, exactly where the Born-rule argument's warrant runs out.
 
@@ -126,3 +126,4 @@ The axiom does no work *for* the interface reading over its rivals. Its value to
 10. Barrett, J. (2007). Information processing in generalized probabilistic theories. *Physical Review A*, 75, 032304. doi:10.1103/PhysRevA.75.032304. *arXiv:quant-ph/0508211*. https://arxiv.org/abs/quant-ph/0508211
 11. Moradi Kalarde, F., Xu, X., & Renou, M.-O. (2026). Comment on "Quantum theory based on real numbers cannot be experimentally falsified": On the compatibility of physical principles with information theory for fermions. *arXiv:2604.07425* (preprint). https://arxiv.org/abs/2604.07425
 12. Barrios Hita, P., Trushechkin, A., Kampermann, H., Epping, M., & Bruß, D. (2026). Quantum Mechanics Based on Real Numbers: A Consistent Description. *Physical Review Letters*, 136, 240202. doi:10.1103/4k13-sdjh. *arXiv:2503.17307*
+13. Torres Alegre, E. O. (2025). Causal Consistency Selects the Born Rule: A Derivation from Steering in Generalized Probabilistic Theories. *arXiv:2512.12636* (preprint, not peer-reviewed). https://arxiv.org/abs/2512.12636

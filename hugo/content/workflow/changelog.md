@@ -1,14 +1,39 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-13 23:58:21+00:00
+ai_modified: 2026-12-14 00:43:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-13'
-lastmod: 2026-12-13 23:58:21+00:00
+date: '2026-12-14'
+lastmod: 2026-12-14 00:43:50+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-14 00:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [local-tomography-and-the-consciousness-physics-interface](/concepts/local-tomography-and-the-consciousness-physics-interface/)
+- **Review file**: [pessimistic-2026-12-13-local-tomography-and-the-consciousness-physics-interface](/reviews/pessimistic-2026-12-13-local-tomography-and-the-consciousness-physics-interface/) (Priority List items 1–4 only)
+- **Original score**: n/a. The pessimistic review served as the quality review.
+- **Length (analyze_length, concepts soft 2,500 / hard 3,500, gate `>=`)**: 3,006 → 3,175 (+169; the review's patched-copy figure was +162, plus 7 words of the deviations below). Headroom is now 324.
+- **Changes**:
+  - 1a (L82): split the Born *constraint*, which inside the class is lost only if both axioms fail, from the *signalling argument*, which is lost wherever purification fails. Stated that Torres Alegre's derivation assumes local tomography for composites, reaches the Born form through reconstruction theorems that assume it, and grants that other composition rules "might allow different conclusions". So outside the class, local-tomography failure alone may remove the signalling argument.
+  - 1b (L94): scoped "the conjunction leaves the Born constraint more robust" to inside the class.
+  - 1c: added Reference 13, Torres Alegre (2025), arXiv:2512.12636.
+  - 2 (L84): replaced the stranded prediction about brain-internal Born-rule tests. Inside the class the signature predicts no Born deviation by itself.
+  - 2b (L84): changed "arguably the natural formal shape of a … holistically-coupled substrate" to "one formal shape … if its coupling to the brain were holistic". This removes the circular premise.
+  - 3a (L50) and 3b (L75): scoped Barnum–Wilce to Jordan-algebraic theories with a qubit; classical probability and boxworld are given as locally tomographic departures.
+  - 4 (L98): applied the Tenet 5 caution to purification as well as to local tomography.
+- **Deviations from the review's NEW strings (+7 words)**:
+  - 3a and 3b each gain "with a qubit" (+3 each). Classical probability is itself Jordan-algebraic: its orthant cone is homogeneous and self-dual, condition (i) in the Barnum–Wilce abstract, re-fetched from the arXiv API. Without the qubit clause, "Outside that class … classical probability" misclassified it. The review's own Executive Summary and verdict-table row 7 already state the scope as "Jordan-algebraic theories with a qubit".
+  - In item 2, "which no experiment can collect" became "which no *current* experiment can collect" (+1). The page's own claims (L74, L88) are present-tense. The original wording was a modal impossibility that conceded more than the page establishes.
+- **Guards**: the L58 real-versus-complex paragraph, the L46/L48/L50-parenthetical fixes from the 10-05 deep review, and the L68 "single door with two locks" sentence are untouched. The signature reading is only weakened. No claim is made that a hybrid composite is locally tomographic. Purification still forces the Born rule inside the class (L68, L76). Forbidden-phrase scan of the added lines: 0 hits; positive control: 10.
+- **Sibling propagation (driver addendum)**:
+  - [causal-consistency-constraint](/concepts/causal-consistency-constraint/): L55 "two structural conditions (purification, no-signalling)" became "structural conditions (purification, no-signalling and local tomography for composites)". L85 "purification and no-signalling" became "purification, no-signalling and local tomography for composites". Length 2,528 → 2,536 (+8). L38 and L67, which the open P3 owns, are untouched.
+  - [generalised-probabilistic-theories](/concepts/generalised-probabilistic-theories/): L64 "*within finite-dimensional GPTs satisfying purification*" became "*within finite-dimensional, locally tomographic GPTs satisfying purification*", and "Local tomography enters at the reconstruction step;" was prefixed to "the purification assumption does the real work". "Does it specifically" is kept, since steering is purification's alone (§8: local tomography is "not directly" used in the main theorem). Length 2,739 → 2,748 (+9).
+  - [purification-as-the-second-born-forcing-axiom-2026-08-16](/research/purification-as-the-second-born-forcing-axiom-2026-08-16/) L170: added a bracketed, dated correction quoting §2, the conditions of Theorem 2 and §8.6.
+- **Reasoning mode**: n/a. No named-opponent reply was edited.
+- **Published**: yes
 
 ## 2026-12-13 23:58 UTC - pessimistic-review
 - **Status**: Success

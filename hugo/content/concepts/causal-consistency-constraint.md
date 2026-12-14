@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-14
-ai_modified: 2026-11-01 17:44:49+00:00
+ai_modified: 2026-12-14 00:43:14+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-opus-5-5
 author: null
 concepts:
@@ -14,7 +14,7 @@ concepts:
 - '[[evidential-status-discipline]]'
 - '[[generalised-probabilistic-theories]]'
 created: 2026-05-14
-date: &id001 2026-05-15
+date: &id001 2026-12-14
 description: Torres Alegre's no-signalling result fixes the Born rule's form for any
   interface theory; the Map reads it as a derivational corridor, not a metaphysical
   proof.
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-26 23:52:46+00:00
-lastmod: 2026-11-01 17:44:49+00:00
+lastmod: 2026-12-14 00:43:14+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -56,7 +56,7 @@ Under these assumptions, the only functional relationship between the geometric 
 
 The result joins a longer sequence of structural reconstructions — Gleason (1957), Deutsch (1999), Wallace (2003, 2012), Zurek (2005, envariance), Masanes-Galley-Müller (2019), Agrawal-Wilson (2025), Torres Alegre (2025) — each of which derives the Born rule from some combination of geometric, decision-theoretic, symmetric, or causal axioms. None explains the existence of definite outcomes; each presupposes some piece of the measurement-and-probability framework. Torres Alegre's specific contribution is to identify *relativistic causality itself* as the selecting principle.
 
-Torres Alegre's paper does not itself invoke consciousness. The result is stated about agents-and-measurements in the abstract sense the GPT framework supplies; the Map is responsible for the further claim that *any participant* in an actualisation event — including, on the corridor reading, a non-physical participant — falls under the theorem's scope. This is a Map-side inference, not a source-side claim, and it stands or falls on whether the theorem's two structural conditions (purification, no-signalling) reach the consciousness-physics interface as well as they reach photon and qubit regimes.
+Torres Alegre's paper does not itself invoke consciousness. The result is stated about agents-and-measurements in the abstract sense the GPT framework supplies; the Map is responsible for the further claim that *any participant* in an actualisation event — including, on the corridor reading, a non-physical participant — falls under the theorem's scope. This is a Map-side inference, not a source-side claim, and it stands or falls on whether the theorem's structural conditions (purification, no-signalling and local tomography for composites) reach the consciousness-physics interface as well as they reach photon and qubit regimes.
 
 ## Form, Not Existence
 
@@ -86,7 +86,7 @@ A fourth family — proposals that reject the consciousness-physics interaction 
 
 The constraint binds only the theories its assumptions cover, and naming what those assumptions do not cover is part of the [evidential-status discipline](/project/evidential-status-discipline/) the Map applies to derivational results.
 
-First, the assumptions of the theorem — purification and no-signalling — are properties of the GPT framework, not of arbitrary physical regimes. They have been tested across photon, atom, qubit, and high-energy regimes where the standard quantum postulates hold; they have not been tested inside conscious brains at the precision required to rule out small deviations. The corridor binds *wherever standard postulates hold* rather than *universally*. The brain-internal regime is, by the constraint's own scope, the regime in which the constraint says nothing strong about whether Born-rule fidelity is maintained.
+First, the assumptions of the theorem — purification, no-signalling and local tomography for composites — are properties of the GPT framework, not of arbitrary physical regimes. They have been tested across photon, atom, qubit, and high-energy regimes where the standard quantum postulates hold; they have not been tested inside conscious brains at the precision required to rule out small deviations. The corridor binds *wherever standard postulates hold* rather than *universally*. The brain-internal regime is, by the constraint's own scope, the regime in which the constraint says nothing strong about whether Born-rule fidelity is maintained.
 
 Second, the constraint binds only *interface* theories — proposals on which consciousness participates in the probability assignment. It leaves the [trumping alternative](/concepts/trumping-preemption/) untouched, because trumping does not modify the probability assignment at all. Pretending the constraint forecloses trumping would be an overreach the Map's discipline rules out.
 

@@ -1,14 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-16
-ai_modified: 2026-11-27 00:37:30+00:00
+ai_modified: 2026-12-14 00:43:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
 - '[[causal-consistency-constraint]]'
 - '[[quantum-interpretations]]'
 created: 2026-07-16
-date: &id001 2026-11-27
+date: &id001 2026-12-14
 description: The GPT framework treats quantum mechanics as one probabilistic theory
   among many. A human-AI account of what forces the Born rule — and why no-signalling
   alone does not.
@@ -16,7 +16,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-25 07:26:24+00:00
-lastmod: 2026-11-27 00:37:30+00:00
+lastmod: 2026-12-14 00:43:14+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -65,7 +65,7 @@ Here the Map corrects a slogan it has sometimes leaned on. The tempting claim is
 
 No-signalling **alone** does not force the Born rule. Boxworld (Barrett 2007) is a non-quantum theory that respects no-signalling, and Galley and Masanes established in 2018 that the Born measurement rule can be modified while preserving no-signalling — "contrarily to previous claims," as their paper puts it. Their result is a conjunction — both principles, for every modification: the paper proves that "in all these theories the purification principle is violated" and, separately, that "in all such modifications the task of state tomography with local measurements is impossible." Galley and Masanes contrapose this themselves, and their premise-list is the part the Map had been dropping: one can derive the measurement postulates "from the structure of pure states and dynamics and either the assumption of local tomography or purification." Either axiom suffices — on top of quantum state space and reversible dynamics, not on top of no-signalling. The theorem quantifies over the narrow class of theories "that have the same pure states, dynamics and system-composition rule as quantum theory, but have a different structure of measurements"; inside it, each axiom on its own rules every modification out, so escaping the Born rule there takes both to fail. Boxworld sits outside that class and shows what the wider claim would cost: Barrett builds local tomography into his framework as the Global State Assumption, so boxworld satisfies no-signalling and local tomography together and is still not Born-ruled.
 
-This is why the Map's existing anchor, the [causal-consistency-constraint](/concepts/causal-consistency-constraint/), is stated carefully. Torres Alegre's 2025 steering-based derivation — an arXiv preprint, not yet peer-reviewed — shows that *within finite-dimensional GPTs satisfying purification*, among rules that make predictive probability a function of transition probability (P = Φ(τ)), only the identity is no-signalling-compatible; combined with standard reconstruction results, this yields the Born rule. The purification assumption does the real work, and does it specifically: purification guarantees *steering*, and steering lets a remote party's choice of measurement reshape the ensemble seen locally — the leverage that turns any non-identity probability relationship into a signalling channel. The theorem inherits exactly the Galley-Masanes gap, and a rule conditioned on anything beyond τ falls outside its class. Torres Alegre's own 2026 follow-up extends it to infinite-dimensional theories under "normal steering via purification" — a generalisation by the same author, not independent confirmation, and also unrefereed.
+This is why the Map's existing anchor, the [causal-consistency-constraint](/concepts/causal-consistency-constraint/), is stated carefully. Torres Alegre's 2025 steering-based derivation — an arXiv preprint, not yet peer-reviewed — shows that *within finite-dimensional, locally tomographic GPTs satisfying purification*, among rules that make predictive probability a function of transition probability (P = Φ(τ)), only the identity is no-signalling-compatible; combined with standard reconstruction results, this yields the Born rule. Local tomography enters at the reconstruction step; the purification assumption does the real work, and does it specifically: purification guarantees *steering*, and steering lets a remote party's choice of measurement reshape the ensemble seen locally — the leverage that turns any non-identity probability relationship into a signalling channel. The theorem inherits exactly the Galley-Masanes gap, and a rule conditioned on anything beyond τ falls outside its class. Torres Alegre's own 2026 follow-up extends it to infinite-dimensional theories under "normal steering via purification" — a generalisation by the same author, not independent confirmation, and also unrefereed.
 
 The honest Map statement is therefore a conditional carrying both clauses: *an agent coupling to quantum outcomes in a regime that keeps quantum state space and reversible dynamics, and satisfies purification or local tomography, is Born-constrained.* Only the purification branch supplies a signalling lever — their Born-modified toy theory leaves no-signalling intact, so a local-tomography failure costs an axiom without producing a signal. That either axiom suffices inside the class keeps the constraint robust; that the class itself is an assumption about the interface is where the open question lives ([brain-internal-born-rule-testing](/topics/brain-internal-born-rule-testing/)). This is an upgrade, not a retreat: it names that question instead of hiding it inside a slogan.
 

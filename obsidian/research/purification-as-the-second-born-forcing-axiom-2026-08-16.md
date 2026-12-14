@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Purification as the Second Born-Forcing Axiom"
 created: 2026-08-16
-modified: 2026-08-16
+modified: 2026-12-14
 human_modified:
-ai_modified: 2026-09-08T19:04:28+00:00
+ai_modified: 2026-12-14T00:43:14+00:00
 draft: false
 consumed_by: "[[generalised-probabilistic-theories]]"
 consumed_note: >-
@@ -44,7 +44,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5
+ai_system: claude-opus-5+claude-opus-5-5
 ai_generated_date: 2026-08-16
 last_curated:
 last_deep_review:
@@ -167,7 +167,7 @@ The process form is equivalent and more useful at the interface: every physical 
 Three independent reasons converge, and they are stronger than "it is the one we have not covered."
 
 1. **It is the derivation base.** Galley and Masanes derive the measurement postulates from pure-state structure, reversible dynamics, and purification. Local tomography never appears as a premise anywhere in that derivation; it appears as an additional casualty of modification. Adding purification to the fixed structure gets you the Born rule outright.
-2. **It is what the steering argument runs on.** Torres Alegre needs purification to obtain steering, and steering is the engine of the no-signalling argument. The Map's causal-consistency anchor inherits its dependency on purification, not on local tomography.
+2. **It is what the steering argument runs on.** Torres Alegre needs purification to obtain steering, and steering is the engine of the no-signalling argument. The Map's causal-consistency anchor inherits its dependency on purification, not on local tomography. [Correction, 2026-12-14: that last sentence rested on an abstract-only reading. The body of arXiv:2512.12636v3 says "For composite systems, we assume local tomography" (§2), lists "No-signaling and local tomography" as the first condition of its reconstruction theorem, and concedes "We assumed local tomography. Other composition rules might allow different conclusions" (§8.6). Purification still supplies the steering, but the anchor also depends on local tomography.]
 3. **It is the harder axiom to lose innocently.** Local-tomography failure is comparatively mild — real quantum theory fails it and remains a consistent theory reproducing all bipartite Bell correlations, with "limited holism" as the whole cost. Purification failure costs the no-cloning theorem, no-information-without-disturbance, teleportation, and the transformation-state isomorphism. A composite that fails purification is a substantially stranger object than one that merely fails local tomography.
 
 ## The Interface Question
