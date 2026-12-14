@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14T22:55:38+00:00
+ai_modified: 2026-12-14T23:43:09+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 23:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/many-worlds]]
+- **Review**: [[reviews/pessimistic-2026-12-14-many-worlds]] Priority List items 1 (1a–1e), 2 (2a–2g), 3 (3a–3b), 4 (4a–4b). All 16 OLD strings re-grepped with `grep -c -F` = 1 before editing; every item applied exactly as written; trims applied before additions within each item.
+- **Original score**: n/a (targeted pessimistic-review fix)
+- **Changes**: (1) L57 piped DW link "Before measurement, there is one you" → "On the fission picture, before measurement there is one you."; L63 "this misses the phenomenology" → "this leaves something out"; L65 "Before branching, there's no fact…" → "On fission, there's no fact before branching…"; L82 adds the diverging reading (successors → counterparts; objection narrows to this world vs a duplicate's) with the page's single [[diverging-worlds-everettianism|DW]] link moved here; editor-facing L86 paragraph deleted (heading and H3 anchor kept). (2) L102 Baker circularity now "critics charge"; Zhang (2026) restated to abstract strength (five derivations, "none derives the Born rule from non-probabilistic premises alone"; "covertly circular" and "irreducibly" gone); Short (2023) now a three-axiom derivation "without agreement that any succeeds"; L106 recoveries "rest on contested principles (the Map rejects branching indifference) and leave open the further fact examined above", matching L88; orphan Carroll (2019) replaced by Sebens & Carroll (2018) BJPS 69(1) 25-74 (Crossref-verified); duplicate Further Reading lines `tenets` and `measurement-problem` removed. Optional Price trim TAKEN: Price (2010) body (arXiv:0802.1390v1 preprint, read in full) never makes the decoherence-norm circularity point (0 "circular", 0 "Baker"; its 3 "decoheren" hits concern naive counting and ill-defined branch number), so ", Price 2010" and the Price reference were dropped. (3) Illusionism paragraph now says the indexical problem survives illusionism about experience but not an illusionism that also deflates the self, which the Map declines via [[tenets/background-commitments|Posit One]]; falsifier 2 replaced by "A deflated subject" (the `tenets.md` L123 hinge). (4) L92 branch count → "For Wallace (2010), branching is continuous, with no well-defined branch count" (verified verbatim at arXiv:0906.2718v1); L188 "this is superficial … premature" → "simplicity cuts both ways … simplicity settles nothing here either way" (Tenet 5 symmetric, `tenets.md` L145).
+- **Length**: 3,495 → 3,470/3,500 (concepts; trace 1e 3,464 · 1a 3,468 · 1b 3,468 · 1c 3,470 · 1d 3,495 · 2f 3,487 · 2g 3,479 · Price ref 3,457 · 2a 3,457 · 2b 3,460 · 2c 3,455 · 2d 3,449 · 2e 3,470 · 3b 3,464 · 3a 3,470 · 4a 3,470 · 4b 3,470; never reached 3,500)
+- **Checks**: inbound `many-worlds#MWI's Branch-Relative Indexicality Reply` links intact (24 content pages + 1 research note; the 25th pre-edit hit was the deleted L86 self-reference); pronoun checks pass (1d "the objection" → L82 opener; 1c next sentence "sharpens this further" stands; 2c paragraph end, next paragraph's "this same measure problem" still resolves; 3a "therefore" follows the representation's indexical character; 4b "here" = MWI vs collapse); all new body wikilinks piped; "load-bearing", "This is not", forbidden labels all 0
+- **Engagement**: with the diverging Everettian (L82): mixed; concedes in-framework that divergence removes the successor-care target, then marks the haecceitistic residue at the framework boundary. With the self-deflating illusionist (L130): framework-boundary marking; the Map's Posit One is named as the commitment the conclusion rests on rather than presented as an in-framework refutation
+- **Out of scope, not edited**: S1–S14 (incl. S2 post-branching self-locating version, S7 Whitehead); L73–L80 and L88. DW L52 still paraphrases the hub's opening as "before measurement there is one of you" and calls it false on divergence; now that the hub qualifies it as fission-framed, that sentence reads slightly stale
+- **ai_system**: claude-opus-5-5 already present; not appended
+- **Published**: yes
 
 ## 2026-12-14 22:55 UTC - pessimistic-review
 - **Status**: Success
