@@ -5,6 +5,17 @@ ai_modified: 2026-12-14 12:40:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-14 14:41 UTC - refine-draft
+- **Status**: Success
+- **File**: [[positions/positions]] (secondary: [[positions/quantum-interface]], L43 only)
+- **Review file**: [[reviews/outer-review-2026-12-12-claude-fable-5-2]]
+- **Original score**: n/a (meta-prose count repair; `scripts/curate.py` absent)
+- **Word count**: positions.md 3,819 → 3,820 (+1; positions hard 2,500, critical 4,000, gate `>=`; cap +10); quantum-interface.md 5,997 → 5,997 (word-neutral, held whole by operator decision)
+- **Re-derivation**: from every live `- **Calibration**` line (67 headings, 67 calibration lines, all `live`): direct 4 · indirect 27 · in-principle 1 · none 8 · none-by-construction 3 · n/a 24 = 67; inert 11, framework-internal inert 10, high-centrality inert 5. Reproduces the latest dated note (Updated 2026-12-14, live 67, n/a 24) exactly and the whole chain from the 2026-09-06 baseline, so no new dated bullet. Per-domain `^## P-` counts: 1,1,1,1,2,2,3,3,3,4,4,4,4,5,5,6,7,11.
+- **Changes**: (1) L82 "Each domain file holds 8–15 positions." → "Each domain file holds 1–11 positions." (0). (2) L55 headline "As of 2026-09-06, the 56 live positions score direct 3 · indirect 23 · … none 7 (…) · … n/a 19" → "As of 2026-12-14, the 67 live positions score direct 4 · indirect 27 · … none 8 (P-A2, P-A6, …) · … n/a 24" (+1, bare P-A6 per the existing P-I3/P-I4 pattern). L59 dependents brought into line with it: "seven because rival readings" → "eight"; "Ten of the fifty-six are empirically inert — a little under a fifth —" → "Eleven of the sixty-seven … — a little under a sixth —"; "nine of the ten the framework-internal flag" → "ten of the eleven"; "a fifth of the register untestable" → "a sixth" (an over-stated inert fraction, the direction the 2026-08-24 paragraph says wants watching). (3) quantum-interface L43 "the ten positions form one densely-interlocked dependency graph" → "the eleven positions …" (P-Q11's Depends-on runs support to P-Q2/P-Q7, so it sits inside the graph).
+- **Not changed**: no entry text, band, *Would shift if* or Updated note in either file; the "earlier readings of a quarter, a little over a fifth, and just under one" list stays accurate.
+- **Published**: yes
+
 ## 2026-12-14 14:25 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/mattering-void]]
