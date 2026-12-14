@@ -1,9 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14T00:43:50+00:00
+ai_modified: 2026-12-14T01:13:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 01:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/russellian-monism]] (edited); [[topics/russellian-monism-versus-bi-aspectual-dualism]] (read, not edited: already at the conditional grade, L40 and L140)
+- **Review file**: [[reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro]] §3.5 and recommendation 13 (verification row 16), via the 2026-12-13 23:11 UTC positions-evolve stop-and-report, which asked for a hub grade sentence for the queued P-RR4 add
+- **Original score**: n/a (`scripts/curate.py` is absent; the review, the 23:11Z entry and the task Notes supplied the findings)
+- **Word count** (analyze_length): concepts/russellian-monism 3,119 -> 3,171 (net +52; budget NET <= +60; concepts hard 3,500, gate `>=`; status soft_warning unchanged; headroom now 328). topics/russellian-monism-versus-bi-aspectual-dualism 3,463 -> 3,463 (unchanged).
+- **Changes** (concept hub only; three body edits plus `modified`/`ai_modified`):
+  - Grade sentence, new paragraph opening §What Would Challenge This View? (L137), before "The Map's preference for interactionist dualism over Russellian monism would be undermined if:" (+52): "Russellian monism is not refuted here and remains a live rival, defeated neither by the tenets nor by decisive evidence: the Map's reply earns a preference that turns on Pautz's parity and Cutter's instability arguments, both still contested, and the combination problem counts as the view's main liability rather than a refutation." Graded at what the hub argues: L95's conditional ("If Russellian monism inherits dualism's costs under a different name"), the open conditions at L137-L145 ("Current proposals are live but contested"), and the topic hub's L40 (instability "a contested question") and L78 (parity verdict resisted). Wording follows P-RR2 ("defeated neither by the tenets nor by decisive evidence") and P-RR3 ("The view is not refuted here"). Written to stand alone for the P-RR4 transcription: it names Russellian monism, both arguments' authors, and "the view's" has a single antecedent within the sentence.
+  - L87: "The Map embraces the stable endpoint." -> "The Map marches on." (-2). Mirrors topic L70 ("The Map has marched on."); no longer asserts that dualism is the stable endpoint.
+  - L125: "Cutter's instability argument makes this explicit: anyone who accepts the anti-physicalist arguments that motivate Russellian monism should accept dualism outright. The Map's [[bi-aspectual-ontology|bi-aspectual dualism]]... is the stable endpoint." -> "Cutter's instability argument goes further: anyone who accepts the anti-physicalist arguments motivating Russellian monism should accept dualism outright. If Cutter is right, the Map's [[bi-aspectual-ontology|bi-aspectual dualism]]... is the stable endpoint." (+2). Mirrors topic L140 ("If Cutter is right..."). Cutter loci net 0.
+  - Pronoun and next-sentence checks: L87's new sentence has no pronoun, and a heading follows. At L125, "goes further" reaches past the previous sentence's "closer to property dualism in practice", whose "its"/"it" still refer to Russellian monism. The new "If Cutter is right" has no pronoun, and the paragraph ends there; the next paragraph opens with an explicit subject ("the Map proposes"). In the grade sentence, "the view's" refers to Russellian monism, the only view the sentence names. The following sentence opens "The Map's preference...", with no anaphora.
+  - Tenets: no parsimony claim added (Tenet 5 untouched in both directions); no epiphenomenalist concession; the tenets are named as not defeating the view, consistent with P-M1.
+  - Engagement with Cutter: Mode Three at the grade (contested instability argument, marked as a conditional rather than a result); engagement with Russellian monism overall: Mode Three (framework-boundary preference, not a refutation).
+- **Residuals not touched (outside this task's loci)**: concept L69 "Russellian monism does not break free of the physicalism/dualism divide." and topic L68 "The programme does not break free of the divide it claims to transcend." state Kind/Cutter's conclusion flatly. Topic L74 "Epiphenomenalism returns wearing monist vocabulary" (with "identifies the flaw") is flatter than concept L91 ("If either is right... Replies deny..."). The grade sentence does not name Howell, so it does not conflict with L74.
+- **Coordination**: `positions/replies-to-rivals` and todo.md untouched. The P2 P-RR4 add can now transcribe the grade sentence verbatim.
+- **ai_system**: unchanged (claude-opus-5-5 already present)
+- **Published**: yes (synced; the hugo copy carries the grade sentence at L141 and the new wording at L91 and L129; "embraces" is gone; the topic hugo copy is unchanged. The sync also refreshed a stale `hugo/content/workflow/todo.md`, which is not from this task.)
 
 ## 2026-12-14 00:43 UTC - refine-draft
 - **Status**: Success

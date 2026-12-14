@@ -2,9 +2,9 @@
 title: "Russellian Monism"
 description: "Russellian monism claims quiddities ground consciousness, but faces the combination problem, instability between physicalism and dualism, and fragmentation into incompatible variants."
 created: 2026-01-15
-modified: 2026-11-17
+modified: 2026-12-14
 human_modified: null
-ai_modified: 2026-11-17T12:21:57+00:00
+ai_modified: 2026-12-14T01:12:07+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -84,7 +84,7 @@ Adam Pautz (2015, 2017) argues that Russellian monism requires the same "swarm o
 
 ### The Instability Argument
 
-Brian Cutter (2019) presses further: Russellian monism is not merely equivalent to dualism but *unstable* between physicalism and dualism. The same epistemic arguments that motivate rejecting physicalism—the conceivability of [[philosophical-zombies|zombies]], the knowledge argument—apply equally to Russellian monism. If structural-functional duplicates could lack consciousness (against physicalism), then quiddity-structural duplicates could also lack consciousness (against Russellian monism). "Russellian monism does not offer a comfortable resting place. One must turn back or else march on to dualism." The Map embraces the stable endpoint.
+Brian Cutter (2019) presses further: Russellian monism is not merely equivalent to dualism but *unstable* between physicalism and dualism. The same epistemic arguments that motivate rejecting physicalism—the conceivability of [[philosophical-zombies|zombies]], the knowledge argument—apply equally to Russellian monism. If structural-functional duplicates could lack consciousness (against physicalism), then quiddity-structural duplicates could also lack consciousness (against Russellian monism). "Russellian monism does not offer a comfortable resting place. One must turn back or else march on to dualism." The Map marches on.
 
 ### The Epiphenomenalism Return
 
@@ -122,7 +122,7 @@ Despite these criticisms, Russellian monism captures important insights the Map 
 
 ## Relation to the Map's Perspective
 
-**Dualism**: Russellian monism is [[type-a-type-b-and-type-c-physicalism|officially a form of monism]]—one kind of stuff with different aspects. But its commitment to phenomenal properties irreducible to structure makes it closer to property dualism in practice. Cutter's instability argument makes this explicit: anyone who accepts the anti-physicalist arguments that motivate Russellian monism should accept dualism outright. The Map's [[bi-aspectual-ontology|bi-aspectual dualism]]—structure and actuality as irreducible aspects that interact causally—is the stable endpoint.
+**Dualism**: Russellian monism is [[type-a-type-b-and-type-c-physicalism|officially a form of monism]]—one kind of stuff with different aspects. But its commitment to phenomenal properties irreducible to structure makes it closer to property dualism in practice. Cutter's instability argument goes further: anyone who accepts the anti-physicalist arguments motivating Russellian monism should accept dualism outright. If Cutter is right, the Map's [[bi-aspectual-ontology|bi-aspectual dualism]]—structure and actuality as irreducible aspects that interact causally—is the stable endpoint.
 
 **Minimal Quantum Interaction**: the Map proposes consciousness influences quantum outcomes. Russellian monism doesn't specify a mechanism—quiddities are simply "part of" physical reality. The quantum proposal gives concrete content to the mind-matter interface.
 
@@ -133,6 +133,8 @@ Despite these criticisms, Russellian monism captures important insights the Map 
 **Occam's Razor Has Limits**: Both agree apparent simplicity is unreliable. The Map applies this more consistently: if physicalism's simplicity is illusory, so may be monism's. The combination problem demonstrates that parsimony in ontology (one kind of stuff) can generate complexity in explanation (how quiddities constitute unified consciousness). The [[tenets#^occams-limits|tenet]] warns against this trade-off.
 
 ## What Would Challenge This View?
+
+Russellian monism is not refuted here and remains a live rival, defeated neither by the tenets nor by decisive evidence: the Map's reply earns a preference that turns on Pautz's parity and Cutter's instability arguments, both still contested, and the combination problem counts as the view's main liability rather than a refutation.
 
 The Map's preference for interactionist dualism over Russellian monism would be undermined if:
 
