@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-03-05 23:40:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-14 16:10:28+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 concepts:
 - '[[simulation]]'
@@ -10,11 +10,11 @@ concepts:
 - '[[dualism]]'
 - '[[phenomenology]]'
 created: 2026-02-19
-date: &id001 2026-02-19
+date: &id001 2026-12-14
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-03-05 23:40:00+00:00
+lastmod: 2026-12-14 16:10:28+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -70,7 +70,7 @@ Consciousness is constitutively caring. Things show up as mattering — relevant
 - **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC7103575/
 - Four phenomenological dimensions in adolescent depression: loss of joy and emotional flattening; loss of motivation; loss of connection and belonging; questioning sense of self and purpose.
 - Anhedonia dissociates "wanting" (motivational salience) from "liking" (hedonic impact), revealing that mattering has multiple components.
-- Crucially, consciousness continues while significance drains away — the experience is "everything is grey," not nothing. This demonstrates mattering is a distinct dimension of consciousness, near-constitutive but not identical with it.
+- Crucially, consciousness continues while significance drains away — the experience is "everything is grey," not nothing. This demonstrates mattering is a distinct dimension of consciousness, near-constitutive but not identical with it. [Correction 2026-12-14: the quotation is not verbatim. The participant (Carl, community sample) says "It was just like everything was grey", so quote it as "everything was grey". He also says "I didn't really feel anything", so read it as a flattened world rather than an absent one, not as "not nothing". Source is Watson et al. (2020); see citation 9.]
 
 ### John Vervaeke — Relevance Realization
 - **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC11231436/
@@ -167,7 +167,7 @@ The mattering void is primarily **occluded** with significant **unexplorable** d
 6. Kierkegaard, S. (1844). *The Concept of Anxiety*.
 7. Elpidorou, A. (2015). "Affectivity in Heidegger I: Moods and Emotions in Being and Time." *Philosophy Compass*. https://philarchive.org/archive/ELPAIH
 8. Schaubroeck, K. "Harry Frankfurt's concept of care." University of Antwerp. https://repository.uantwerpen.be/docman/irua/fd3a9b/135866.pdf
-9. McCann, C. et al. (2020). "Understanding anhedonia: a qualitative study exploring loss of interest and pleasure in adolescent depression." *BMC Psychiatry*. https://pmc.ncbi.nlm.nih.gov/articles/PMC7103575/
+9. McCann, C. et al. (2020). "Understanding anhedonia: a qualitative study exploring loss of interest and pleasure in adolescent depression." *BMC Psychiatry*. https://pmc.ncbi.nlm.nih.gov/articles/PMC7103575/ [Correction 2026-12-14: wrong authors and venue. The paper is Watson, R., Harvey, K., McCabe, C., & Reynolds, S. (2020), *European Child & Adolescent Psychiatry*, 29(4), 489–499, doi:10.1007/s00787-019-01364-y. No author is named McCann. The PMC URL is correct.]
 10. Andersen, B. P., Miller, M., & Vervaeke, J. (2022). "Predictive processing and relevance realization: exploring convergent solutions to the frame problem." *Phenomenology and the Cognitive Sciences*. https://link.springer.com/article/10.1007/s11097-022-09850-6
 11. "Martin Heidegger." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/heidegger/
 12. "Zombies." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/zombies/

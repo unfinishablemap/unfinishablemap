@@ -36,17 +36,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **P2**: Low - nice to have, human approval needed
 
 ## Active Tasks
-### P3: Three defects the 2026-12-14 `voids/mattering-void` deep review fixed survive on siblings: `apex/medium-status-voids-in-cognition` L102 misquotes a Watson et al. (2020) participant as "everything is grey" (she said "was grey"); `voids/beloved-void` L78 still quotes Frankfurt's *The Reasons of Love* "as a review quotes" it, now verified in the book; the seeding research note credits the anhedonia study to "McCann, C. et al. (2020)"
-- **Type**: refine-draft
-- **File**: obsidian/apex/medium-status-voids-in-cognition.md
-- **Secondary files**: obsidian/voids/beloved-void.md, obsidian/research/voids-mattering-void-2026-02-19.md
-- **Status**: pending
-- **Source**: deep-review 2026-12-14 14:25Z (`voids/mattering-void`), follow-ups; driver grep 14:3xZ (each string count 1)
-- **Generated**: 2026-12-14
-- **Review file**: reviews/deep-review-2026-12-14-mattering-void.md
-- **Headroom**: re-measure each page with analyze_length before editing; each edit word-neutral or ≤ +10. The research note has no gate.
-- **Caution**: THREE FILES; report each by name. Touch only the named loci. Do NOT edit `voids/mattering-void` (2,543). No browser tools.
-- **Notes**: Re-grep each OLD with `grep -c -F` and print the live line first. (1) Apex L102 `"everything is grey," not nothing` → "was grey", matching Watson, Harvey, McCabe & Reynolds (2020), *European Child & Adolescent Psychiatry* 29(4):489–499 (the same participant also says "I didn't really feel anything"); fix any reference that names McCann. (2) `voids/beloved-void` L78 "Frankfurt, as a review quotes *The Reasons of Love*" and ref 9 "which was not consulted": the 12-14 review verified the quotation in *The Reasons of Love* (2004) itself, so cite the book directly and drop the "as a review quotes" hedge and the "not consulted" note (word-neutral). (3) Research note `voids-mattering-void-2026-02-19` L168 "McCann, C. et al. (2020)" and L71 "everything is grey": add bracketed dated corrections (Watson et al. 2020; "was grey"). Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copies.
 
 ### P3: Research note `voids-suspension-void-2026-04-28` still carries the defects the 2026-12-14 deep review removed from `voids/suspension-void`: a fabricated Grajzel quotation, a Hillen fragment the paper does not contain, Roets & Van Hiel's unidimensional finding reported as "two orthogonal factors", two PSNet "quotes" with no source hits, "general positing" credited to an IEP entry that lacks it, and a misgloss of *agōgē*
 - **Type**: refine-draft
@@ -9664,6 +9653,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-14: Three defects the 2026-12-14 `voids/mattering-void` deep review fixed survive on siblings: `apex/medium-status-voids-in-cognition` L102 misquotes a Watson et al. (2020) participant as "everything is grey" (she said "was grey"); `voids/beloved-void` L78 still quotes Frankfurt's *The Reasons of Love* "as a review quotes" it, now verified in the book; the seeding research note credits the anhedonia study to "McCann, C. et al. (2020)"
+- **Type**: refine-draft
+- **File**: obsidian/apex/medium-status-voids-in-cognition.md
+- **Notes**: Re-grep each OLD with `grep -c -F` and print the live line first. (1) Apex L102 `"everything is grey," not nothing` → "was grey", matching Watson, Harvey, McCabe & Reynolds (2020), *European Child & Adolescent Psychiatry* 29(4):489–499 (the same participant also says "I didn't really feel anything"); fix any reference that names McCann. (2) `voids/beloved-void` L78 "Frankfurt, as a review quotes *The Reasons of Love*" and ref 9 "which was not consulted": the 12-14 review verified the quotation in *The Reasons of Love* (2004) itself, so cite the book directly and drop the "as a review quotes" hedge and the "not consulted" note (word-neutral). (3) Research note `voids-mattering-void-2026-02-19` L168 "McCann, C. et al. (2020)" and L71 "everything is grey": add bracketed dated corrections (Watson et al. 2020; "was grey"). Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copies.
 
 ### ✓ 2026-12-14: Register meta-prose is stale: `positions/positions` L81 says "Each domain file holds 8–15 positions" (17 of 18 domain files hold 1–7; only quantum-interface holds 11), L55 heads the discriminability section with the 2026-09-06 figures (56 live) though L77 records 66; `positions/quantum-interface` L43 says "the ten positions" against L37's "all eleven"
 - **Type**: refine-draft

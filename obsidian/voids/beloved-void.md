@@ -2,9 +2,9 @@
 title: "The Beloved Void"
 description: "Human+AI exploration of why this one: measures taken before meeting fail to forecast the pair-specific part of initial desire, and a lover cannot tell found perfections from projected ones."
 created: 2026-11-14
-modified: 2026-12-05
+modified: 2026-12-14
 human_modified: null
-ai_modified: 2026-12-05T16:49:43+00:00
+ai_modified: 2026-12-14T16:10:28+00:00
 draft: false
 topics:
   - "[[capgras-delusion-and-the-affective-recognition-channel]]"
@@ -75,7 +75,7 @@ Stendhal defined crystallisation in *De l'amour* (1822) as "the operation of the
 
 Murray, Holmes and Griffin (1996), whose paper opens on an epigraph from *De l'amour*, found that individuals' impressions of their partners "were more a mirror of their self-images and ideals than a reflection of their partners' self-reported attributes", and that "these idealized constructions predicted greater satisfaction". The baseline is the partner's self-report, which may itself be modest or biased, so the finding shows divergence from the partner's self-view rather than lovers being wrong. The history of a love may be rebuilt as well. Zsok and colleagues (2017) found love at first sight (LAFS) "marked neither by high passion, nor by intimacy, nor by commitment", and suggest it is "a strong initial attraction that some label as LAFS, either in the moment of first sight or retrospectively".
 
-Whether the perfections are there is a question of fact, which a partner's self-report only partly checks. Whether the beloved's value was found or conferred has no external standard, and philosophy has not settled it. Helm states the dispute: "appraisal is a response to value that is antecedently there, whereas bestowal is the creation of value that was not antecedently there". For Singer, as Helm quotes him, "love…confers importance no matter what the object is worth"; Frankfurt, as a review quotes *The Reasons of Love*, holds that "what we love necessarily acquires value for us because we love it" (McLemee 2006). [[preference-void|The preference void]] asks the same found-or-built question of an ordering and its elicitation; here it is asked of the beloved's value. Whether the felt discovery discloses anything is the question of [[emotional-epistemology-void|the emotional epistemology void]]. The face is *occluded*.
+Whether the perfections are there is a question of fact, which a partner's self-report only partly checks. Whether the beloved's value was found or conferred has no external standard, and philosophy has not settled it. Helm states the dispute: "appraisal is a response to value that is antecedently there, whereas bestowal is the creation of value that was not antecedently there". For Singer, as Helm quotes him, "love…confers importance no matter what the object is worth"; Frankfurt, in *The Reasons of Love* (2004), holds that "what we love necessarily acquires value for us because we love it". [[preference-void|The preference void]] asks the same found-or-built question of an ordering and its elicitation; here it is asked of the beloved's value. Whether the felt discovery discloses anything is the question of [[emotional-epistemology-void|the emotional epistemology void]]. The face is *occluded*.
 
 ## Approaches to the Edge
 
@@ -113,10 +113,10 @@ On **[[tenets#^dualism|Dualism]]** the void is framework-independent. The foreca
 3. Eastwick, P. W., & Finkel, E. J. (2008). Sex differences in mate preferences revisited. *Journal of Personality and Social Psychology*, 94(2), 245–264. https://doi.org/10.1037/0022-3514.94.2.245
 4. Eastwick, P. W., et al. (2014). The predictive validity of ideal partner preferences: A review and meta-analysis. *Psychological Bulletin*, 140(3), 623–665. https://doi.org/10.1037/a0032432
 5. Eastwick, P. W., et al. (2023). Predicting romantic interest during early relationship development. *European Journal of Personality*, 37(3), 276–312. https://doi.org/10.1177/08902070221085877
-6. Han, Y. (2021). Do we love for reasons? *Philosophy and Phenomenological Research*, 102(1), 106–126. https://doi.org/10.1111/phpr.12638
-7. Helm, B. (2005; rev. 2021). Love. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/love/
-8. Joel, S., Eastwick, P. W., & Finkel, E. J. (2017). Is romantic desire predictable? *Psychological Science*, 28(10), 1478–1489. https://doi.org/10.1177/0956797617714580 (manuscript figures from the in-press version, https://doi.org/10.31219/osf.io/gu8z7)
-9. McLemee, S. (2006, February 14). The heart has its reasons. *Inside Higher Ed*. Quotes Frankfurt, H. G. (2004), *The Reasons of Love*, Princeton University Press, which was not consulted.
+6. Frankfurt, H. G. (2004). *The Reasons of Love*. Princeton University Press.
+7. Han, Y. (2021). Do we love for reasons? *Philosophy and Phenomenological Research*, 102(1), 106–126. https://doi.org/10.1111/phpr.12638
+8. Helm, B. (2005; rev. 2021). Love. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/love/
+9. Joel, S., Eastwick, P. W., & Finkel, E. J. (2017). Is romantic desire predictable? *Psychological Science*, 28(10), 1478–1489. https://doi.org/10.1177/0956797617714580 (manuscript figures from the in-press version, https://doi.org/10.31219/osf.io/gu8z7)
 10. Montaigne, M. de (1580/1595). Of friendship. *Essays*, I.28, trans. C. Cotton. Project Gutenberg #3600.
 11. Murray, S. L., Holmes, J. G., & Griffin, D. W. (1996). The benefits of positive illusions. *Journal of Personality and Social Psychology*, 70(1), 79–98. https://doi.org/10.1037/0022-3514.70.1.79
 12. Stendhal (1822). *De l'amour*. Project Gutenberg #60882; English trans. P. S. and C. N. S. Woolf, #53720.

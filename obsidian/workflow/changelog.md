@@ -5,6 +5,16 @@ ai_modified: 2026-12-14 12:40:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-14 16:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/medium-status-voids-in-cognition]] (secondary: [[voids/beloved-void]] L78 + refs; [[research/voids-mattering-void-2026-02-19]] L71 + L168, bracketed corrections only)
+- **Review file**: [[reviews/deep-review-2026-12-14-mattering-void]] (Remaining Items 2, 4, 5)
+- **Original score**: n/a (cross-file citation follow-up from the mattering-void deep review)
+- **Word count** (`analyze_length`, gate `>=`): apex 4,909 → 4,909 (word-neutral; apex hard 5,000); beloved-void 2,854 → 2,832 (−22; voids hard 3,000); research note 2,193 → 2,290 (no gate)
+- **Changes**: (1) Apex L102 `the diminished-but-present significance of anhedonia — "everything is grey," not nothing` → `anhedonia's diminished-but-present significance — "everything was grey," flattened rather than absent`. This matches Watson, Harvey, McCabe & Reynolds (2020), *Eur Child Adolesc Psychiatry* 29(4):489–499, where the participant says "It was just like everything was grey" and also "I didn't really feel anything". The apex References never named McCann (or Watson), so nothing there needed fixing. (2) beloved-void L78 `Frankfurt, as a review quotes *The Reasons of Love*, holds that "…" (McLemee 2006)` → `Frankfurt, in *The Reasons of Love* (2004), holds that "…"`. The quotation was verified in the book text (IA `reasonsoflove00harr`, around pp. 38–39) by the 12-14 review. Ref 9 (McLemee 2006, "which was not consulted") was removed. `Frankfurt, H. G. (2004). *The Reasons of Love*. Princeton University Press.` was added in alphabetical position as ref 6, so Han, Helm and Joel move to 7–9; refs 10–17 are unchanged. (3) Research note L71 and L168: added dated `[Correction 2026-12-14: …]` brackets ("everything was grey" plus the "didn't really feel anything" context; Watson et al. 2020, *European Child & Adolescent Psychiatry*, doi:10.1007/s00787-019-01364-y, no McCann). The original note text was left intact. ai_system was appended on the research note only, since the other two already carry claude-opus-5-5.
+- **Not changed**: `voids/mattering-void`, per the operator's instruction. Research note L69 still says "loss of motivation", although the review gives theme 2 as "struggling with motivation"; this is outside the named loci.
+- **Published**: yes
+
 ## 2026-12-14 14:41 UTC - refine-draft
 - **Status**: Success
 - **File**: [[positions/positions]] (secondary: [[positions/quantum-interface]], L43 only)
