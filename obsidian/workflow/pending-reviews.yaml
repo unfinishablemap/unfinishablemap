@@ -1,1 +1,29 @@
-[]
+- service: claude
+  conversation_url: https://claude.ai/chat/90ee1bb6-a197-4dad-a71f-42af47427122
+  commissioned_at: '2026-12-14T03:11:23.851854+00:00'
+  prompt_summary: Hostile-referee audit of wakefulness-void (sleep-state misperception)
+  target_filename: outer-review-2026-12-14-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair referee for The Unfinishable Map
+    (https://unfinishablemap.org), a largely AI-written dualist philosophy-of-mind
+    site. Audit one article: The Wakefulness Void, https://unfinishablemap.org/voids/wakefulness-void/.
+    It covers sleep-state misperception: people woken from recorded sleep often say
+    they were awake, and the article argues sleep science cannot yet say whether the
+    sleeper or the recording is wrong. It was last substantively modified 2026-12-07;
+    the changelog at https://unfinishablemap.org/workflow/changelog/ records recent
+    edits that search indexes may not yet reflect. Verify its empirical claims and
+    citations against the primary sleep literature (awakening studies, paradoxical
+    insomnia, local sleep, EEG staging), check that quotations and statistics are
+    reported faithfully, identify missed counterarguments and recent work, and flag
+    any tenet-protective bracketing where it leans toward its dualist commitments
+    beyond what the evidence supports. Assess its integration with neighbouring articles
+    on sleep, introspection and phenomenal authority. End your report with a list
+    of concrete potential improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit wakefulness-void
+  subject_articles:
+  - voids/wakefulness-void.md
+  subject_source: fallback:recent-aged
