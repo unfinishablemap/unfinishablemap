@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-11-18 12:32:49+00:00
+ai_modified: 2026-12-14 17:38:55.036747+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -23,10 +23,15 @@ date: &id001 2026-11-18
 description: How the consciousness-brain interface transforms across the lifespan
   — a developmental record the interface model accommodates rather than uniquely predicts.
 draft: false
+embedded_videos:
+- embedded: 2026-12-14 17:38:55.036747+00:00
+  id: kB3K2odTxqs
+  source: notebooklm/0239-01-consciousness-interface-development
+  url: https://www.youtube-nocookie.com/embed/kB3K2odTxqs
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-02 01:42:55+00:00
-lastmod: 2026-11-18 12:32:49+00:00
+lastmod: 2026-12-14 17:38:55.036747+00:00
 modified: *id001
 related_articles:
 - '[[biological-cognitive-closure]]'
@@ -46,6 +51,12 @@ topics:
 The Unfinishable Map's [interface model](/concepts/mind-matter-interface/) treats the brain as a structured surface through which consciousness engages the physical world. This interface is not delivered whole at birth, nor does it remain static through life. It develops through a sequence of qualitative restructurings — each with characteristic gains and losses — from the infant's wide-aperture, low-control configuration through the focused efficiency of adulthood and into the loosening and eventual dissolution of old age.
 
 A clarification of evidential ambition belongs up front. The developmental record below is *accommodated* by the interface model, not predicted uniquely by it. Every datum cited — synaptic pruning, critical-period closure, maturing executive control, neurodegeneration — is equally accommodated by the leading physicalist account of the same machinery, [predictive processing](/topics/predictive-processing-and-dualism/) and active inference, which read the trajectory as the brain tuning a hierarchical generative model. The article does not claim the data favour the interface reading over that rival. Its claim is narrower: the model offers a coherent way to *organise* the developmental facts, and the felt continuity of the experiencing subject across radically different configurations is what the rival, on the Map's view, leaves unexplained. Where the prose says the trajectory "reveals" or "demands explanation," read it as a claim about organising power, not about the facts discriminating in the model's favour.
+
+<details class="yt-embed" data-video-id="kB3K2odTxqs">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/kB3K2odTxqs">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Five Phases of Interface Change
 
