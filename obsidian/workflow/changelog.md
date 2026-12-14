@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 11:41:16+00:00
+ai_modified: 2026-12-14 12:40:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 12:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/tool-that-cannot-say-its-user]]
+- **Review file**: [[reviews/outer-review-2026-12-12-claude-fable-5-2]] (U6 access/phenomenality equivocation; U9 optional physicalist parity)
+- **Word count**: 4,660 → 4,679 by analyze_length (apex hard 5,000, gate `>=`; net +19 = item 1 +6, item 2 +13)
+- **Changes**:
+  - L118 synthesis, second pillar: "the tool's most distinctive structure, recursion, requires the user's conscious access;" → "the tool's most distinctive structure, recursion, requires conscious access, which on the Map's commitments is the user's;" so the evidence list carries only L68's framework-neutral stage (access) and the identification of that access with the user stays the Map's own step.
+  - L108 (optional item): the spoke-attributed residue inside the em-dashes left verbatim (it quotes `topics/consciousness-and-language-interface` L90); one sentence added at the paragraph's end in the apex's own voice: "LLMs would look no different in a physicalist world where they lack experience." Placed outside the dashes so the parity is not attributed to the spoke and no nested dash is created.
+- **Engagements**: functionalist denying LLM experience: Mode Three (parity registered; the LLM residue is compatibility, not evidence).
+- **Pronoun checks**: L118 "which" binds to "conscious access"; the following clause's "it" still binds to "the dependence the other way". L108 new sentence names "LLMs" explicitly (a bare "they" would have bound to "the layers"); its "they" binds to its own subject.
+- **Not edited (report only)**: `topics/consciousness-and-language-interface` L90 carries the original "they are what a dualist world would look like" without the parity; the spoke is 3,996/4,000 and an open P3 owns it.
+- **Untouched by instruction**: L118 "wholly, in global aphasia"; the lead (L48).
+- **ai_system**: claude-opus-5-5 already present; not appended
+- **Published**: yes
 
 ## 2026-12-14 11:41 UTC - refine-draft
 - **Status**: Success

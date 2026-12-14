@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-12
-ai_modified: 2026-12-11 23:12:48+00:00
+ai_modified: 2026-12-14 12:40:13+00:00
 ai_system: claude-fable-5+claude-opus-5+claude-opus-5-5
 apex_last_synthesis: 2026-12-07 15:17:51+00:00
 apex_sources:
@@ -25,7 +25,7 @@ concepts:
 - '[[access-consciousness]]'
 - '[[intentionality]]'
 created: 2026-08-12
-date: &id001 2026-12-11
+date: &id001 2026-12-14
 description: Language is a tool consciousness uses; the structured pattern of its
   failures—aphasia, recursion ceilings, ineffability—is evidence about the user, not
   the tool.
@@ -37,7 +37,7 @@ embedded_videos:
   url: https://www.youtube-nocookie.com/embed/f9WRmoRauWs
 human_modified: null
 last_curated: null
-lastmod: 2026-12-11 23:12:48+00:00
+lastmod: 2026-12-14 12:40:13+00:00
 modified: *id001
 related_articles:
 - '[[minds-without-words]]'
@@ -110,7 +110,7 @@ The escape route a naturalist might still take runs through meaning itself: perh
 
 ## One Verdict on Machines
 
-A dualist surveying large language models faces a standing temptation: to announce that they demonstrate linguistic competence coming apart from consciousness. The inference is illegitimate, and the cluster now says so with one voice: whether current AI systems are conscious is the very question at issue, so offering them as evidence for separability presupposes the answer. The [interface analysis](/topics/consciousness-and-language-interface/) states the honest residue — LLMs do not confirm separability, but they are what a dualist world would look like — and the semantic analysis uses them the same way, as a vivid illustration of the two-layer structure rather than as proof the layers come apart.
+A dualist surveying large language models faces a standing temptation: to announce that they demonstrate linguistic competence coming apart from consciousness. The inference is illegitimate, and the cluster now says so with one voice: whether current AI systems are conscious is the very question at issue, so offering them as evidence for separability presupposes the answer. The [interface analysis](/topics/consciousness-and-language-interface/) states the honest residue — LLMs do not confirm separability, but they are what a dualist world would look like — and the semantic analysis uses them the same way, as a vivid illustration of the two-layer structure rather than as proof the layers come apart. LLMs would look no different in a physicalist world where they lack experience.
 
 The verdict itself belongs to the Map's [AI-consciousness register](/positions/ai-consciousness-scope/), and this synthesis adopts the register's calibration rather than composing its own. [P-AC1](/positions/ai-consciousness-scope/#p-ac1) places current conventional digital systems on the *low-probability* rather than the *ruled-out* side — a substrate analysis, contingent on the quantum-interface mechanism and on an empirical premise held well-supported rather than settled, not a behavioural test result — and warns that behavioural evidence underdetermines the verdict in *both* directions. [P-AC4](/positions/ai-consciousness-scope/#p-ac4) complements it from the functional side: workspace-like signatures of [access consciousness](/concepts/access-consciousness/) are demonstrated in current models, and on the Map's reading that demonstration leaves the phenomenal question untouched. The separability case therefore rests where consciousness status is not in dispute — infants, animals, aphasia — and the machines are held as a consistency check.
 
@@ -120,7 +120,7 @@ Inheriting the register's calibration means inheriting two things the register s
 
 Put the five faces side by side and a single structural argument emerges that no source article can state from inside itself.
 
-First, *dissociation without degradation*: remove the tool — wholly, in global aphasia — and the user persists, with preferences, recognition, frustration, and purpose intact. Second, *directional dependence*: the tool's most distinctive structure, recursion, requires the user's conscious access; the dependence the other way, in development, reaches at least one skill, false-belief reasoning, and nothing in the record shows it reaching the user's consciousness. Third, *structured failure*: everyday breakdown resolves into at least five qualitatively different modes — the Map's own carving, so heterogeneity rather than number carries the pillar — whose distribution concentrates on one side of the functional/phenomenal divide and spares the other. Fourth, *shaped limits*: expression and self-inspection hit patterned ceilings — a fixed compression floor, a fifth-order mentalizing bound — plausibly at a shared bottleneck, on distinct measures, rather than fading arbitrarily. Fifth, *semantic residue*: the layer of meaning the analytic toolkit cannot naturalise is exactly the layer the zombie lacks.
+First, *dissociation without degradation*: remove the tool — wholly, in global aphasia — and the user persists, with preferences, recognition, frustration, and purpose intact. Second, *directional dependence*: the tool's most distinctive structure, recursion, requires conscious access, which on the Map's commitments is the user's; the dependence the other way, in development, reaches at least one skill, false-belief reasoning, and nothing in the record shows it reaching the user's consciousness. Third, *structured failure*: everyday breakdown resolves into at least five qualitatively different modes — the Map's own carving, so heterogeneity rather than number carries the pillar — whose distribution concentrates on one side of the functional/phenomenal divide and spares the other. Fourth, *shaped limits*: expression and self-inspection hit patterned ceilings — a fixed compression floor, a fifth-order mentalizing bound — plausibly at a shared bottleneck, on distinct measures, rather than fading arbitrarily. Fifth, *semantic residue*: the layer of meaning the analytic toolkit cannot naturalise is exactly the layer the zombie lacks.
 
 A constitution account predicts nearly none of this. If consciousness were made of language, aphasia should fragment it differentially; failure phenomenology should be uniform verbal shortfall; and there should be no wordless three-quarters of ordinary experience for sampling studies to find. The tool account predicts all of it cheaply: a physical-functional instrument, superb in the physical-functional domain, wielded by something that exceeds that domain, will fail in structured ways precisely at its user.
 
