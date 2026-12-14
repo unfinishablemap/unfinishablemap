@@ -5,6 +5,14 @@ ai_modified: 2026-12-14 12:40:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-14 13:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/one-world-wager]]
+- **Review file**: [[reviews/outer-review-2026-12-12-claude-fable-5-2]] (U8 Tenet 1 imported to block branching indifference)
+- **Word count**: 4,206 → 4,218 by analyze_length (apex hard 5,000, gate `>=`; net +12, cap +15)
+- **Changes**: L56 rescoped. OLD "…errs only if first-person existence is exhausted by third-person branch structure, which [[tenets#^dualism|Tenet 1]] denies." NEW "…which [[tenets#^dualism|Tenet 1]] denies, though for successor identity the denial also needs [[tenets/background-commitments|Posit One]]'s determinate subject." Tenet 1 now supplies irreducibility only; Posit One supplies the determinate successor-subject (per `tenets.md` L57/L121), compatible with `topics/qm-interpretations-beyond-many-worlds` L162 and the second-home section of `concepts/where-the-substance-commitment-enters`. "Branching indifference" bold and the following sentence unchanged. Posit One link uses the `tenets.md` L57 piped form. List (2023) paraphrase at L66 left unquoted (matches `topics/vertiginous-question` L163; Wiley 403). L54 (P3 Everett-attribution task) untouched.
+- **Published**: yes
+
 ## 2026-12-14 12:40 UTC - refine-draft
 - **Status**: Success
 - **File**: [[apex/tool-that-cannot-say-its-user]]
