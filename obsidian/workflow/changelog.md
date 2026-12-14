@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 11:30:51+00:00
+ai_modified: 2026-12-14 11:41:16+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-14 11:41 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/testing-the-map-from-inside]]
+- **Review file**: [[reviews/outer-review-2026-12-12-claude-fable-5-2]] (U5, T-6, lead-predictions finding)
+- **Word count**: 4,495 → 4,540 by analyze_length (apex hard 5,000, gate `>=`; net +45 = item 1 +5, item 2 +25, item 3 +15)
+- **Changes**:
+  - L46 lead: "the Map generates predictions about experience" → "the Map's reading, like its physicalist rivals', makes predictions about experience", so the lead no longer implies the predictions discriminate (L48 and L62 already concede they do not). Conditionals and L48 untouched.
+  - L193 convergence: "detected, not fabricated" and "making coordinated fabrication implausible" kept; one sentence added naming shared human neural architecture as a common cause that predicts the same convergence, with P-M2 linked (`[[positions/methodology-and-calibration#^p-m2|discounts it]]`) and the distinguishing test stated (common cause vs common phenomenal feature).
+  - L100 (optional item, T-6): clause added that the agency claims probed below rest on a separate posit of a persisting subject, linked to [[where-the-substance-commitment-enters]]; the next-sentence-but-one "What matters for the Map's claims" became "What matters for the Map's dualism" (0 words) so it no longer contradicts the new clause.
+- **Engagements**: shared-architecture rival to contemplative convergence: Mode Three (common-cause null registered via P-M2, not refuted); anattā: Mode Three (unchanged, now scoped to Tenet 1's neutral reading).
+- **Not edited (report only)**: `topics/contemplative-practice-as-philosophical-evidence` L181 names only transmission ("common source") as a weakener of convergence; it does not name shared neural architecture.
+- **Untouched by coordination**: L134, L182, L205, L220; title unchanged.
+- **ai_system**: claude-opus-5-5 already present; not appended
+- **Published**: yes
 
 ## 2026-12-14 11:30 UTC - deep-review
 - **Status**: Success

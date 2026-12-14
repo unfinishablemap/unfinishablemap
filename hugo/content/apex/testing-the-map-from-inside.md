@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-12-12 14:46:21+00:00
+ai_modified: 2026-12-14 11:41:16+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-05-26 00:00:00+00:00
 apex_sources:
@@ -27,7 +27,7 @@ concepts:
 - '[[mental-effort]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-31
-date: &id001 2026-12-12
+date: &id001 2026-12-14
 description: Your own experience is a laboratory for consciousness. Careful attention
   characterises the phenomenology of choice, effort, and witness awareness as first-person
   data.
@@ -35,7 +35,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 15:04:27+00:00
-lastmod: 2026-12-12 14:46:21+00:00
+lastmod: 2026-12-14 11:41:16+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -51,7 +51,7 @@ topics:
 
 Philosophy typically asks you to consider arguments and weigh evidence. The Unfinishable Map offers something different: experiments you can run right now, using your own experience as data. You don't need neuroimaging equipment or controlled conditions. You need attention, honesty, and willingness to observe what actually happens when you try specific phenomenological tests. This approach treats [contemplative practice as philosophical methodology](/topics/contemplative-practice-as-philosophical-evidence/)—a disciplined first-person method generating evidence about consciousness unavailable through thought experiments or conceptual analysis alone. [Microphenomenology](/concepts/neurophenomenology-and-contemplative-neuroscience/)—Claire Petitmengin's technique of attending to present-tense experience rather than abstracting from memory—offers practical guidance: ask yourself *how* something unfolds, not *why*. Re-enact rather than analyse. The tests below use this principle.
 
-This matters because the Map generates predictions about experience. If consciousness genuinely selects among neural possibilities, choosing should feel different from observing. If witness awareness is real, you should be able to access it. If mental effort tracks genuine causal engagement, sustained attention should feel like work. These are predictions about the first-person perspective, and first-person observation is where the relevant data are gathered.
+This matters because the Map's reading, like its physicalist rivals', makes predictions about experience. If consciousness genuinely selects among neural possibilities, choosing should feel different from observing. If witness awareness is real, you should be able to access it. If mental effort tracks genuine causal engagement, sustained attention should feel like work. These are predictions about the first-person perspective, and first-person observation is where the relevant data are gathered.
 
 One limit has to be set before the first exercise rather than discovered after it. No subject can certify its own causal efficacy by introspection, because the check is performed by the very faculty whose causal status is in question — the Map registers this as position [P-A4](/positions/agency-and-will/#p-a4) and marks the territory it describes as the [agency void](/voids/agency-void/). The exercises below cannot step outside that circle. What they can do is characterise the phenomenology precisely: they establish distinctions in how experience presents itself — choosing against observing, effort against ease, witnessing against engagement — that any adequate theory must accommodate. What they cannot do is adjudicate between the Map's reading of those distinctions and an identity, functional, or higher-order physical reading that predicts the same felt contrasts. Feeling the difference between directing your breath and watching it does not, by itself, show that a nonphysical selector directed it. So read what follows as a way of collecting first-person data and sharpening what a theory must explain, not as a way of confirming the Map from the inside. The limit is symmetric, which is why it is worth stating plainly rather than working around: epiphenomenalism cannot verify itself from the first person either, since on that view the belief that consciousness is inert was not caused by consciousness.
 
@@ -105,7 +105,7 @@ Buddhist traditions report something more radical: sustained practice can dissol
 
 This creates genuine philosophical tension. If the witness-witnessed structure dissolves, does this undermine the Map's dualism or reveal something deeper? Buddhist philosophy takes the dissolution as evidence that the witness itself lacks inherent existence (*svabhava*)—a challenge to any framework treating consciousness as a substantial observer.
 
-The Map's response is careful. Property dualism doesn't require a permanent substantial witness. Consciousness can be irreducible at each moment while impermanent across moments. What matters for the Map's claims is that phenomenal properties resist reduction to physical description—not that they belong to an enduring Cartesian substance. The Buddhist insight that even the witness is "empty" may reveal the limits of conceptual thinking about consciousness rather than establish that consciousness reduces to physical processes.
+The Map's response is careful. Property dualism doesn't require a permanent substantial witness, though the agency claims probed below rest on a [separate posit](/concepts/where-the-substance-commitment-enters/) of a persisting subject. Consciousness can be irreducible at each moment while impermanent across moments. What matters for the Map's dualism is that phenomenal properties resist reduction to physical description—not that they belong to an enduring Cartesian substance. The Buddhist insight that even the witness is "empty" may reveal the limits of conceptual thinking about consciousness rather than establish that consciousness reduces to physical processes.
 
 The crucial test: does the dissolution experience support illusionism (consciousness was illusion all along) or reveal something beyond ordinary subject-object structure while preserving irreducibility? Contemplative reports consistently favour the latter. What dissolves is the *duality*—the sense of a separate observer watching separate contents—but awareness itself persists, perhaps more vividly. Meditators don't report that experience ceases; they report that the subject-object framework drops away while something—call it awareness, knowing, presence—continues. This is compatible with property dualism: phenomenal properties remain irreducible even when the conceptual structure we ordinarily use to think about them proves inadequate.
 
@@ -198,7 +198,7 @@ Contemplative traditions report consistent findings across cultures:
 - **Awareness underlies content**: Whatever thoughts arise, something is aware of them. That something remains when specific contents depart.
 - **Effort is real and trackable**: The phenomenology of trying is distinct from the phenomenology of receiving.
 
-If these reports converge across independent traditions—Buddhist, Hindu, Christian contemplative, [Sufi](/concepts/islamic-sufi-philosophy-of-consciousness/), and secular meditation—something is being detected, not fabricated. The [convergence argument](/topics/contemplative-practice-as-philosophical-evidence/) gains force precisely because these traditions developed independently with different training protocols and different expected outcomes, making coordinated fabrication implausible. The [comparative phenomenology of meditative traditions](/topics/comparative-phenomenology-of-meditative-traditions/) identifies three convergence zones across these independent lineages: self-dissolution, contentless awareness, and subject-object collapse.
+If these reports converge across independent traditions—Buddhist, Hindu, Christian contemplative, [Sufi](/concepts/islamic-sufi-philosophy-of-consciousness/), and secular meditation—something is being detected, not fabricated. The [convergence argument](/topics/contemplative-practice-as-philosophical-evidence/) gains force precisely because these traditions developed independently with different training protocols and different expected outcomes, making coordinated fabrication implausible. Shared human neural architecture predicts the same convergence, so the Map [discounts it](/positions/methodology-and-calibration/#p-m2) until a test separates that common cause from a common phenomenal feature. The [comparative phenomenology of meditative traditions](/topics/comparative-phenomenology-of-meditative-traditions/) identifies three convergence zones across these independent lineages: self-dissolution, contentless awareness, and subject-object collapse.
 
 The most radical finding: a trained practitioner can [voluntarily enter cessation states](/concepts/neurophenomenology-and-contemplative-neuroscience/#advanced-practice)—complete absence of experience while brain activity continues in reorganised form. That excludes identity with neural activity as such, not with a specific subset; the dualist reading—consciousness accompanies certain configurations without being identical to them—stays one of two. The evidence is "preliminary data from two labs" (Laukkonen et al., 2023): suggestive, not decisive.
 
