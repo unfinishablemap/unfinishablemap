@@ -1,14 +1,42 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 05:27:00+00:00
+ai_modified: 2026-12-14 06:51:05+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-14'
-lastmod: 2026-12-14 05:27:00+00:00
+lastmod: 2026-12-14 06:51:05+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-14 06:51 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-14
+- **Coverage**: 2/2 reviewers processed (sources: claude-fable-5-2, gemini-4-neon). ChatGPT was not commissioned: Pro is locked by a usage limit until 2026-12-20 (`commission-chatgpt-review-blocked-until`), there is no pending entry, and its absence is not counted as an abandonment. Subject: `voids/wakefulness-void` (`fallback:recent-aged`; Gemini reused Claude's subject), 2,109 words by analyze_length, unchanged since 2026-12-07.
+- **Adjudication**: both legs were re-read in full, and every cluster was checked against the live page and both Verification Notes before counting. Departures from the Gemini leg's convergence table:
+  - it adds C3 (the sleeper-versus-recording binary, Claude §B.1 = Gemini's L79 dichotomy), C6 (Stephan 2021 and Stephan & Siclari 2023 are one lab), C9 (converse case) and C10 (Windt cited only for an absence);
+  - it splits C11 (the REM design difference, a residue) from X1 (Weigand's 41.7% late-REM split, a correlated error of both reviewers, rejected by both passes);
+  - it counts Herzog and human local sleep as convergent;
+  - it records "won" at L79 as divergence D1.
+- **Clusters**: 11 convergent (2 clean, 2 valid once overreach is trimmed, 7 partly valid), 8 raised by both but disputed and not counted (X1–X8), 15 valid or partly valid singletons (Claude 8, Gemini 7), 4 divergences.
+  - **D1**: the two reviewers read Schneider (2025) in opposite directions. Claude says it strengthens mismeasurement; Gemini says its NREM null group difference undercuts the vindication story. Both readings hold, at the per-awakening and per-group grains.
+  - **D2**: "vindicated" at L83. Gemini prevails, via addendum (d).
+  - **D3**: what Herzog shows.
+  - **D4**: what Cini shows; the paper is unread.
+- **Tasks upgraded**: 2 (P3→P2: 0, P2→P1: 2).
+  - "`voids/wakefulness-void` misses Schneider et al. (2025) …" (Claude leg; C1–C6, C11) was **moved above** the Gemini-leg task and is now L39.
+  - "`voids/wakefulness-void` second pass from the Gemini leg …" (C3, C7–C10) is now L52.
+  - The queue sorts by (priority, line), and the existing P1s are all blocked, so the next two picks are these tasks, Claude leg first; `select_queue_task` confirms L39.
+  - On both tasks, `Review file` became `Review files` (both reviews), a `Synthesis` field was added above `Notes`, and a convergence header was prepended to `Notes`. The header covers the clusters owned, quotes, D1, the order, the reference-cost budget and the operator items. The original Notes and all addenda follow unchanged. No Type, Status, File, Secondary, Headroom or Coordination line was altered.
+  - todo.md grew by 2 lines, so tasks below L63 shifted by +2. parse_tasks active count is 735 before and after.
+- **Tasks deduplicated**: 0. The Gemini-leg task owns different loci (the L63 feedback sentence, L79, its L57 additions, and optional L65, L67 and L69), and the Gemini pass had already put its convergent points onto the Claude-leg task as addenda.
+- **Left unchanged**: the `voids/sleep-consciousness-void` P2 (Claude-only singleton, now L64) and the research-note P3 (L9002; Source deep-review 2026-12-07, outside step-5 scope).
+- **Length flag**: worst case 2,109 + 350 + 250 = 2,709, against the Gemini task's 2,800 ceiling and 2,999 (hard 3,000, gate `>=`). analyze_length counts the 13-reference list (364 words), and the required new references cost about 190 of the 600, so the Gemini task's optional items will probably not fit.
+- **Operator items (nothing minted)**:
+  - **O1**: void status and title of the page. This is the third independent raise (pessimistic 11-12 decisions 1–2, Claude, Gemini). `topics/` is at 370/370.
+  - **O2**: the "I was awake" asymmetry. Both legs frame it as a consistency demand on the Map's own proxy-inference reading at L59, which 12-07 Stability Note 1 (physicalist bedrock) does not quite answer.
+- **Output**: [outer-review-synthesis-2026-12-14](/reviews/outer-review-synthesis-2026-12-14/)
 
 ## 2026-12-14 05:27 UTC - outer-review
 - **Status**: Success
