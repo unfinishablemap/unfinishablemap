@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 17:24:06+00:00
+ai_modified: 2026-12-14 18:30:02+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-14'
-lastmod: 2026-12-14 17:24:06+00:00
+lastmod: 2026-12-14 18:30:02+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-14 18:30 UTC - check-tenets
+- **Status**: Warnings
+- **Files checked**: 88 (every topics/concepts/voids/apex/arguments/positions page changed between the 12-11 report's commit `31470dbd25` and `573275d303`, sidecars dropped: apex 8, concepts 18, positions 3, topics 26, voids 33). 7 read by the check itself, 20 by four scanning subagents (one reader per page), 61 by word diff plus tenet sections; every reported finding re-read at source; every quoted string script-checked at count 1
+- **Errors**: 0
+- **Warnings**: 17 (16 are siblings left at the old grade beside a re-grade made in the window; 19 window pages, plus 4 off-window cross-page siblings)
+- **Notes**: 18
+- **12-11 follow-through**: all five Priority items landed 12-11 20:13Z to 12-12 01:12Z (`9c91a23e1f`, `a782f8be32`, `71dbc1e059`, `89f72aad23`, `e33d65ec69`); every OLD string at 0. 12-11 W8 also landed (`212289ee10`); the P1 fix was carried to eight more pages (`060bf1f14b`) and the `many-worlds` hub (`9c579972ae`). Strandings: `many-worlds` L45/L63/L126/L186 still give Tenet 4 other grounds; `one-world-wager` L112 still makes the vertiginous question "a datum" under Tenet 1
+- **Priority List**: (1) bandwidth re-grade siblings: `consciousness-bandwidth-architecture` L159/L55, `delegatory-causation` L154, `resolution-void` L62, `hard-problem-of-consciousness` L270, `bandwidth-of-consciousness` L67 (net +10 across five files); (2) Tenet 4 grounds: `many-worlds` L45/L63/L126/L186 (net +13, headroom 17) and `one-world-wager` L112 (Posit One, +12); (3) `apex/phenomenology-of-consciousness-doing-work` L58/L76/L119/L175 (net +6); (4) [P-TU1](/positions/thought-and-understanding/#p-tu1) siblings: `consciousness-and-the-phenomenology-of-translation` L157/L109/L149/L161 (+28) and `cognitive-phenomenology-and-the-irreducibility-of-thought` L105/L99/description (+22); (5) deep-reviewed voids: `expertise-and-its-occlusion` L136/L153/L152 (+8), `self-maintained-cognitive-limits` L215 (+4), `voids-between-minds` L147 (+3), `suspension-void` L136 (−3)
+- **Already queued (carried, not re-counted)**: trilemma L54 + testing-the-map L218 (P3 ~L281); deliberation L139 (P3 ~L2485); acquaintance-void L157 (P3 ~L7991); phenomenology apex L119 aphantasia (P3 ~L266)
+- **Tenet 2 minimality**: the P1 NEEDS-HUMAN (todo ~L8622) is not resolved; `bandwidth-of-consciousness` L229 is filed under it (Note 1)
+- **Output**: [tenet-check-2026-12-14](/reviews/tenet-check-2026-12-14/)
 
 ## 2026-12-14 17:24 UTC - research-topic
 - **Status**: Success
