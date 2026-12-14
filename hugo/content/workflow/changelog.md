@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-14 20:50 UTC - deep-review
+- **Status**: Success
+- **File**: [source-attribution-void](/voids/source-attribution-void/) (driver-selected void, campaign case 70; sixth deep review, the first since 07-15; eight commits had touched it since then)
+- **Word count**: 3,032 → 2,989 (−43; voids hard limit 3,000, gate `>=`; now soft_warning)
+- **Critical issues addressed**: 9. (1) Johnson, Hashtroudi & Lindsay 1993: "typically" was dropped and their claim moved from retrieval to storage. Their p. 3 says people "do not typically directly retrieve an abstract tag or label"; the page said memories "do not contain native labels". Restored, and the storage reading is now labelled as the Map's (L75). (2) Schacter, Harbluk & McLachlan 1984: the amnesic-patient population was dropped. The page's claim that "for most of what we know…" came from Wikipedia via the seed note; it now gives patients, nearly 40% of trials, and the matched-normal contrast. (3) Choice-blindness pupillometry ran in the wrong direction ("sharpening the structural finding"); it now gives the Pärnamets 2023 vs Grassi 2025 dispute, with both added to References. (4) "indistinguishable from within" removed, because Johansson et al. rated third-person features of the reports. (5) Brown & Murphy: "routinely" and "confident of originality" were unsupported, and the fluency mechanism is now "One proposed mechanism". (6) Hahami v2 88% figure: "up to" and the early-layer condition restored. (7) Reber 2012 had been credited with object-scene bindings; removed. (8) Nisbett & Wilson "established" → "proposed". (9) P3 item (3): L113 "A listener hears the /b/–/p/ joint" → "reports" (net 0). **DONE.**
+- **Medium issues addressed**: 6. "weakly correlated" ×2 → "imperfectly"; the process-side sentence labelled as the Map's reading; Henke evidence scoped "For some content"; L117 felt response anchored to the Johansson SOM ("considerable surprise, even disbelief"); §Occam's now "illustrates … without evidencing it"; description "revealed" → "probed"
+- **Ledger**: 15 cites. 4 [verified-raw] (Johnson pp. 3–4 page images, Johansson PDF + SOM, Schacter abstract PDF, Lindsey page) plus Singh and Hahami v2 HTML for specific claims. The rest at [abstract]; Wegner 2002 [unverified]. All DOI metadata real-correct at Crossref.
+- **Trims**: 11 listed in the review: L61 gloss, L75, L81 sentence, L83, L93, L97 duplicate pair, L101, L107, L109, L115 merge, Further Reading glosses. No hedge, qualifier or refutation guard cut.
+- **Engagement**: Wegner (I-Spy) is Mode Mixed, unchanged. Lindsey and Singh et al. are evidence, not opponents.
+- **Follow-ups (not edited)**: cross-architecture-llm-introspection L68 `at 88% against 10% chance` (1); self-opacity L104 and archive/voids/introspective-opacity L62 `Nisbett and Wilson (1977) established` (1 each); source-attribution-divergence L71 `weakly correlated with actual source` (1); concepts/introspection L65 `correlate weakly with actual` (1). Seed note research/voids-source-attribution-void-2026-04-21 also needs correcting: L60 `native labels specifying source`, L108 `routinely "originate"`, L109 `confident of originality`, L122 `orphaned content`, L156 `weakly correlated with actual`, 1 each.
+- **ai_system**: claude-opus-5-5 appended (absent before)
+- **Output**: [deep-review-2026-12-14-source-attribution-void](/reviews/deep-review-2026-12-14-source-attribution-void/)
+
 ## 2026-12-14 19:10 UTC - refine-draft
 - **Status**: Success
 - **File**: [many-worlds](/concepts/many-worlds/) (primary); secondary [one-world-wager](/apex/one-world-wager/)
