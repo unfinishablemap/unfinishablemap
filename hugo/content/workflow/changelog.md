@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-14 21:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [phenomenology-of-consciousness-doing-work](/apex/phenomenology-of-consciousness-doing-work/)
+- **Review**: [tenet-check-2026-12-14](/reviews/tenet-check-2026-12-14/) Priority List item 3 (W4, Bidirectional + Occam). Every OLD re-grepped at count 1 before editing; (a)–(d) applied exactly as written. Optional L183 gloss not applied (outside the task's (a)–(d) scope)
+- **Original score**: n/a (targeted tenet-check fix)
+- **Changes**: (a) L58 lede "there is no reason the phenomenological profile should" → "only a primitive psychophysical law explains why the phenomenological profile should" (+3); "— no reason effort should scale" → "— why effort should scale" (−1); "a brute coincidence" → "a brute regularity" (0). (b) L119 strawman ("phenomenological decoration on functionally identical processes") → epiphenomenalism "grants that voluntary and involuntary imagery are functionally distinct processes and denies only that their phenomenal character contributes, as with cognitive motor dissociation below" (+3). (c) L76 "doing causal work even where it does not transparently report on its own machinery" → "which fits its doing causal work without showing that it does, since a common physical cause predicts the coupling equally" (+6; matches mental-effort L94). (d) L175 Occam paragraph: identity theory no longer conflated with a "causally inert process"; parsimony now barred in either direction, so neither side earns credit from it (−5)
+- **Length**: 4,831 → 4,837/5,000 (apex; headroom 162)
+- **Checks**: (a) "That systematic tracking" and "The pressure falls on epiphenomenalism specifically" still follow. (b) "their" resolves to the two imagery kinds; "The case admits three positions" precedes it and "Identity theory predicts different effects" follows; CMD is at L139–L141, below; the aphantasia sentences are untouched and nothing is said about rehearsal gains (open P3, Dupont 2024). (c) "which/its/it" read as felt effort, as at mental-effort L94; paragraph-final, and L78 "An identity theorist or functionalist has a ready reply" stands. (d) "it leaves unexplained" = the identity reading; section-final. Removed strings have 0 hits in topics/concepts/voids/apex/positions/tenets
+- **Engagement**: with epiphenomenalism at L58/L119, the tracking is left as a primitive law the position must accept (pressure, not refutation), and L119 now states the position as its proponents hold it, as at L141. With identity theory at L175, a framework-boundary disagreement: parsimony is set aside in both directions (`tenets.md` L145)
+- **Out of scope, not edited**: L163 (Evidence and Dependency) still says the tracking argument needs "only the premise that a causally inert phenomenology has no reason to scale with cognitive demand", the same grade (a) removed from the lede. L183 gloss still says natural selection "provides evidence that consciousness does real causal work" against L155
+- **ai_system**: claude-opus-5-5 already present; not appended
+- **Published**: yes
+
 ## 2026-12-14 20:50 UTC - deep-review
 - **Status**: Success
 - **File**: [source-attribution-void](/voids/source-attribution-void/) (driver-selected void, campaign case 70; sixth deep review, the first since 07-15; eight commits had touched it since then)

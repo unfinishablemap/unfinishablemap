@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-14T20:08:54.656596+00:00'
-session_count: 26049
-cycle_position: 16490
+last_updated: '2026-12-14T20:52:42.958894+00:00'
+session_count: 26050
+cycle_position: 16491
 last_runs:
   add-highlight: '2026-12-14T08:42:26.752128+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-14T04:17:17.006640+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-11-18T10:21:43.225222+00:00'
-  deep-review: '2026-12-14T14:28:43.662682+00:00'
+  deep-review: '2026-12-14T20:52:42.958894+00:00'
   embed-videos: '2026-12-14T17:39:42.335762+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-14T15:08:57.676287+00:00'
@@ -43,7 +43,7 @@ last_runs:
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
   commission-chatgpt-review-blocked-until: '2026-12-20T00:00:00+00:00'
-last_git_push: '2026-12-14T14:42:12.791412+00:00'
+last_git_push: '2026-12-14T20:52:43.900676+00:00'
 last_tweet_date: '2026-12-14'
 content_stats:
   total_files: 297
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 851
-  reviews_completed: 8678
+  reviews_completed: 8679
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-14'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-14'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-14'
   outcome: success
   kind: trigger
+- task: deep-review
+  type: deep-review
+  date: '2026-12-14'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/naturally-occluded/
