@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-28
-ai_modified: 2026-10-26 10:38:55+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1
+ai_modified: 2026-12-14 16:42:36+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
 - '[[simulation]]'
@@ -13,7 +13,7 @@ date: &id001 2026-04-28
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-10-26 10:38:55+00:00
+lastmod: 2026-12-14 16:42:36+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -47,7 +47,7 @@ topics:
 
 ## Executive Summary
 
-The Suspension Void concerns the structural opacity surrounding consciousness's capacity to *withhold judgment*—to bracket, hold open, or refrain from closing on a verdict. Four major traditions (Pyrrhonian skepticism, Husserlian phenomenology, Heideggerian *Gelassenheit*, Keatsian negative capability) each name a distinct mode of suspension while leaving its inner phenomenology under-described. Empirical work on need-for-cognitive-closure (Webster & Kruglanski 1994) and premature-closure errors in clinical reasoning shows that suspension fails systematically and in patterned ways—but the same body of research finds that behavioural tasks and self-report measures of ambiguity-tolerance rarely correlate, suggesting we cannot reliably operationalise what we are trying to measure. The void has three structural faces: (1) verification — from inside, consciousness cannot distinguish genuine suspension from postponement, indecision, or covert preference; (2) capacity — the holding-open is bounded, fatigable, and individually variable in ways consciousness cannot directly perceive; (3) action — suspension as a positive act seems to require the very faculties (judging, weighing) it putatively brackets, generating a regress structurally similar to the [inference-void](/voids/inference-void/). The Map's own commitment to investigating cognitive limits ([Occam's Razor Has Limits](/voids/epistemological-limits-occams-razor/)) presupposes a suspension capacity whose adequacy it cannot itself verify.
+The Suspension Void concerns the structural opacity surrounding consciousness's capacity to *withhold judgment*—to bracket, hold open, or refrain from closing on a verdict. Four major traditions (Pyrrhonian skepticism, Husserlian phenomenology, Heideggerian *Gelassenheit*, Keatsian negative capability) each name a distinct mode of suspension while leaving its inner phenomenology under-described. Empirical work on need-for-cognitive-closure (Webster & Kruglanski 1994) and premature-closure errors in clinical reasoning shows that suspension fails systematically and in patterned ways—but the same body of research finds that behavioural tasks and self-report measures of ambiguity-tolerance rarely correlate, suggesting we cannot reliably operationalise what we are trying to measure. [Correction 2026-12-14: the non-correlation claim is not found in Hillen et al. 2017 and concerns *distress* tolerance, a different construct from ambiguity or uncertainty tolerance; see the Corrections on the Hillen card. The verifiable point is Hillen's abstract: definitions "vary substantially", and "a logically coherent, unified understanding" is lacking.] The void has three structural faces: (1) verification — from inside, consciousness cannot distinguish genuine suspension from postponement, indecision, or covert preference; (2) capacity — the holding-open is bounded, fatigable, and individually variable in ways consciousness cannot directly perceive; (3) action — suspension as a positive act seems to require the very faculties (judging, weighing) it putatively brackets, generating a regress structurally similar to the [inference-void](/voids/inference-void/). The Map's own commitment to investigating cognitive limits ([Occam's Razor Has Limits](/voids/epistemological-limits-occams-razor/)) presupposes a suspension capacity whose adequacy it cannot itself verify.
 
 ## Key Sources
 
@@ -55,19 +55,19 @@ The Suspension Void concerns the structural opacity surrounding consciousness's 
 - **URL**: https://iep.utm.edu/phen-red/
 - **Type**: Encyclopedia
 - **Key points**:
-  - Husserl's epochē suspends "the general positing which belongs to the essence of the natural attitude"
+  - Husserl's epochē suspends "the general positing which belongs to the essence of the natural attitude" [Correction 2026-12-14: the IEP `phen-red` entry this card names has 0 hits for "general positing", so the phrase is not from the IEP. It is Husserl, *Ideas* I §32 (Kersten trans.), not raw-checked: Kersten's text was not reachable, though search snippets corroborate "put it out of action" (§31). Per the 2026-12-14 deep review, Kersten's sentence begins "We put out of action", so the gerund "Putting" in the Quote line below alters his verb.]
   - What remains is "experience itself: the pure phenomenal field"
   - Crucially "neither affirmation nor denial of the world" — distinguished from skepticism
   - Universal vs. local epochē: total bracketing of existence-positing vs. domain-specific bracketing
 - **Tenet alignment**: Demonstrates a method-internal void: the bracketing presupposes a "transcendental ego" that performs the act, but this performer is structurally outside what is bracketed. Bears on Dualism (the bracketing-agent's nature) and on the [interested-party-void](/voids/interested-party-void/) (whether one can suspend interest in one's own existence).
-- **Quote**: "Putting out of action the general positing which belongs to the essence of the natural attitude."
+- **Quote**: "Putting out of action the general positing which belongs to the essence of the natural attitude." [Correction 2026-12-14: not from the IEP entry (0 hits for "general positing"). It is Husserl, *Ideas* I §32, unchecked against Kersten's text, and "Putting" alters Kersten's "We put". See the Correction on the first key point above.]
 
 ### Stanford Encyclopedia of Philosophy: Sextus Empiricus / Pyrrhonism
 - **URL**: https://plato.stanford.edu/entries/sextus-empiricus/
 - **Type**: Encyclopedia
 - **Key points**:
   - Pyrrhonian epochē emerges from the equipoising (*isostheneia*) of arguments — suspension is the *result*, not the *act*
-  - Articulated as a method (*agōgē*) of opposing appearances and arguments until they balance
+  - Articulated as a method (*agōgē*) of opposing appearances and arguments until they balance [Correction 2026-12-14: *agōgē* is Sextus's name for the school, not for a method. Patrick's 1899 translation (Gutenberg #17556) records that Sextus "calls Scepticism an *agoge*, or a movement, rather than a *hairesis*". The capacity this bullet describes is the *dynamis* of *Outlines* I.8: "The *dynamis* of the Sceptical School is to place the phenomenal in opposition to the intellectual … through the equilibrium of the reasons … to reach, first the state of suspension of judgment … and afterwards … *ataraxia*".]
   - Generates *ataraxia* (tranquillity); contrasted with both Dogmatists (claim knowledge) and Academics (claim knowledge impossible)
   - Pyrrhonists "assent to neither proposition, suspending judgment on both"
 - **Tenet alignment**: The Pyrrhonian model treats suspension as a *consequence* of the proper exercise of skill, not as a willed act — interesting structural counterpart to Heidegger's "non-willing." This reframes suspension as something that *happens to* a properly disciplined mind, not something it does.
@@ -101,7 +101,7 @@ The Suspension Void concerns the structural opacity surrounding consciousness's 
 - **Key points**:
   - Constructed the Need for Cognitive Closure (NFC) scale — 41-item full version, 15-item short form
   - NFC manifests as: desire for predictability, preference for order and structure, discomfort with ambiguity, decisiveness, close-mindedness
-  - Subsequent factor analyses found the scale contains two orthogonal factors: decisiveness and need for structure
+  - Subsequent factor analyses found the scale contains two orthogonal factors: decisiveness and need for structure [Correction 2026-12-14: "orthogonal" is unsupported, and the factor structure is contested. The two-factor result is Mannetti et al. 2002 (*BJSP* 41(1) 139–156): "the best fitting model was one with two latent second-order factors" (abstract). Roets & Van Hiel 2007 (*PSPB* 33(2) 266–280) report a unidimensional model instead: the Decisiveness scale "primarily taps ability content instead of the hypothesized motivational need", and a reassembled NFCS "showed superior fit as a unidimensional model" (abstract). The labels "decisiveness and need for structure" are unverified for either paper. Do not cite Roets & Van Hiel for two factors.]
   - Individual variation is substantial; situational inductions (time pressure, fatigue, noise) reliably *raise* NFC
 - **Tenet alignment**: Empirically anchors the *capacity* face of the void. Individual variation plus situational malleability shows that suspension is bounded in ways consciousness cannot perceive from inside — when fatigue raises one's NFC, one does not feel oneself becoming less tolerant of ambiguity; one simply finds the obvious answer obvious sooner.
 - **Quote**: "The need for cognitive closure is treated as a latent variable manifested through several different aspects, namely, desire for predictability, preference for order and structure, discomfort with ambiguity, decisiveness, and close-mindedness."
@@ -112,32 +112,32 @@ The Suspension Void concerns the structural opacity surrounding consciousness's 
 - **Key points**:
   - "Both explicit and implicit conceptual definitions of uncertainty and tolerance vary substantially and are often poorly and inconsistently specified"
   - "A logically coherent, unified understanding or theoretical model is lacking"
-  - Behavioral tasks and self-report measures of distress tolerance rarely correlate at statistically significant levels
+  - Behavioral tasks and self-report measures of distress tolerance rarely correlate at statistically significant levels [Correction 2026-12-14: not found in Hillen et al. 2017. It is absent from the abstract (PubMed 28324792), an exact-phrase web search finds 0 hits, and the full text is gated, so it is unverified and must not be attributed to Hillen. It also concerns *distress tolerance*, a different construct from the tolerance of uncertainty Hillen analyses; the 2026-12-14 deep review names McHugh et al. 2011 on distress tolerance as the non-correlation literature (a lead, not checked here). Hillen's abstract-verbatim point is the bullet above: "a logically coherent, unified understanding" is lacking.]
   - "Researchers suspicious that these different measurement strategies are actually assessing different constructs"
 - **Tenet alignment**: This is a *meta-void* finding: the field that studies suspension cannot agree on what suspension is. The construct's own resistance to operationalisation is evidence that it is structurally hard for the measuring system to grasp the measured. Bears on [observation-and-measurement-void](/voids/observation-and-measurement-void/) applied reflexively.
-- **Quote**: "Behavioral tasks and self-report measures of distress tolerance are rarely correlated at statistically significant levels."
+- **Quote**: "Behavioral tasks and self-report measures of distress tolerance are rarely correlated at statistically significant levels." [Correction 2026-12-14: unverified in Hillen et al. 2017 and about a different construct; see the Correction on the key-points bullet above. Do not quote as Hillen.]
 
 ### PSNet / AHRQ: Premature Closure in Clinical Reasoning
-- **URL**: https://psnet.ahrq.gov/web-mm/possible-probable-sure-wrong-premature-closure-and-anchoring-complicated-case
+- **URL**: https://psnet.ahrq.gov/web-mm/possible-probable-sure-wrong-premature-closure-and-anchoring-complicated-case [Correction 2026-12-14: this page is the PSNet Web M&M commentary by D. E. Newman-Toker (2013), titled "From Possible to Probable to Sure to Wrong—…"; this card and the citation below lack the author and year and garble the title. Neither quotation on this card occurs on the page (0 hits in the Wayback 2026-06-11 copy). The page's verified line on the subject is "Escaping premature closure after it occurs is challenging."]
 - **Type**: Clinical case review
 - **Key points**:
-  - "An analysis of 100 internal medicine errors found that the most frequent problem was 'premature closure'"
+  - "An analysis of 100 internal medicine errors found that the most frequent problem was 'premature closure'" [Correction 2026-12-14: not on the PSNet page (0 hits, Wayback 2026-06-11 copy). The matching study is Graber, Franklin & Gordon 2005 (*Arch Intern Med* 165(13) 1493–1499), whose abstract reads "One hundred cases of diagnostic error involving internists" and "Premature closure, ie, the failure to continue considering reasonable alternatives after an initial diagnosis was reached, was the single most common cause".]
   - Defined: physician fails to consider reasonable alternatives after an initial diagnosis is made
   - Linked structurally to anchoring bias
   - Mitigations are *all external scaffolds*: checklists, "diagnostic time-outs," cognitive forcing strategies, second opinions, decision support
 - **Tenet alignment**: Strongest empirical case that suspension fails *invisibly* even in trained, motivated, high-stakes contexts. That mitigations are external is structurally telling: if internal suspension were reliably willable, time-outs and checklists would be redundant.
-- **Quote**: "Premature closure may be the consequence of several biases and plays a central role by preventing physicians... [from remaining] open-minded."
+- **Quote**: "Premature closure may be the consequence of several biases and plays a central role by preventing physicians... [from remaining] open-minded." [Correction 2026-12-14: not on the PSNet page (0 hits, Wayback 2026-06-11 copy); do not quote it. The page (Newman-Toker 2013) does say "Escaping premature closure after it occurs is challenging."]
 
 ### Grajzel (2025): Meditation in Qualitative Research for Bracketing and Beyond
 - **URL**: https://journals.sagepub.com/doi/10.1177/16094069241312826
 - **Type**: Qualitative methods paper
 - **Key points**:
   - Argues meditation training improves the practitioner's epochē
-  - "Experienced meditation practitioners may be more accurate in reporting their experiences than average subjects"
-  - But also: "the choice of contents reported, and the manner of reporting them, are often influenced by the language and beliefs of the tradition subjects belong to"
-  - Many practitioners argue suspension is "not only impossible but also undesirable"
-- **Tenet alignment**: The internal critique — that even trained suspension picks up tradition-specific contours — closes the loop on the verification face. Even the most cultivated suspension cannot verify its own purity.
-- **Quote**: "The choice of contents reported, and the manner of reporting them, are often influenced by the language and beliefs of the tradition subjects belong to."
+  - "Experienced meditation practitioners may be more accurate in reporting their experiences than average subjects" [Correction 2026-12-14: 0 hits in Grajzel's full text (author copy, IJQM 24:1–10, 7,550 words). It is not her sentence and must not be quoted as hers.]
+  - But also: "the choice of contents reported, and the manner of reporting them, are often influenced by the language and beliefs of the tradition subjects belong to" [Correction 2026-12-14: fabricated quotation. Grajzel's full text (author copy via DU Digital Commons, Wayback 2026-12-02) has 0 hits for "choice of contents", "language and beliefs", "manner of reporting" and "contents"; an exact-phrase web search finds nothing, and Fox et al. 2012 (PMC3458044) has 0 hits too. Do not quote it as anyone's.]
+  - Many practitioners argue suspension is "not only impossible but also undesirable" [Correction 2026-12-14: Grajzel reports this as what "many argue", citing Earle 2010, Heidegger 1962 and LeVasseur 2003; the attribution to "many practitioners" is wrong.]
+- **Tenet alignment**: The internal critique — that even trained suspension picks up tradition-specific contours — closes the loop on the verification face. Even the most cultivated suspension cannot verify its own purity. [Correction 2026-12-14: this reading rests on the fabricated quotation above. Grajzel defends meditation as a bracketing tool rather than criticising it ("I examined a new bracketing tool, meditation"), and her evidence is her own experience and interview journal ("The below insert is from my journal recording my experiences after the interview").]
+- **Quote**: "The choice of contents reported, and the manner of reporting them, are often influenced by the language and beliefs of the tradition subjects belong to." [Correction 2026-12-14: fabricated; see the Correction on the key-points bullet above.]
 
 ## The Void
 
@@ -168,7 +168,7 @@ This generates a regress structurally similar to the [inference-void](/voids/inf
 
 **Convergent failure across domains**: premature closure is the *modal* failure mode in clinical reasoning, jury deliberation, scientific theory adoption, and forecasting. The same structural error recurs because suspension is intrinsically hard, not because particular fields are deficient.
 
-**Construct-validity collapse**: the field that studies tolerance of ambiguity cannot agree on what it is measuring. Behavioural tasks and self-reports rarely correlate. This is itself evidence — measuring suspension is hard *in the way that introspecting it is hard*, and for the same reason.
+**Construct-validity collapse**: the field that studies tolerance of ambiguity cannot agree on what it is measuring. Behavioural tasks and self-reports rarely correlate. [Correction 2026-12-14: unsourced as stated. The non-correlation claim concerns distress tolerance and is not found in Hillen et al. 2017 (see the Hillen card). The disagreement point can rest on Hillen's abstract alone ("vary substantially"; "a logically coherent, unified understanding" is lacking).] This is itself evidence — measuring suspension is hard *in the way that introspecting it is hard*, and for the same reason.
 
 **External scaffolding ubiquity**: every domain that has tried to improve suspension has converged on external aids — checklists, time-outs, devil's-advocate roles, pre-mortems, registered protocols, Bayesian rituals. The reliance on outside-the-mind props testifies to inside-the-mind unreliability.
 
@@ -188,9 +188,9 @@ What approaching the edge of suspension feels like:
 
 ### Direct Methods (limited)
 
-- **Contemplative training**: śamatha, choiceless awareness, *zazen*, *vipassanā*, beginner's mind, *lectio divina*. Each cultivates a specific shape of suspension. Evidence (e.g., Fox et al. work on meditator introspective accuracy) suggests training improves the *appearance* of suspension while leaving the verification face intact — even highly trained practitioners report through the contours of their training tradition.
+- **Contemplative training**: śamatha, choiceless awareness, *zazen*, *vipassanā*, beginner's mind, *lectio divina*. Each cultivates a specific shape of suspension. Evidence (e.g., Fox et al. work on meditator introspective accuracy) suggests training improves the *appearance* of suspension while leaving the verification face intact — even highly trained practitioners report through the contours of their training tradition. [Correction 2026-12-14: the "contours of their training tradition" clause restates the content of the fabricated Grajzel quotation (see the Grajzel card), which has 0 hits in Fox et al. 2012's full text (PMC3458044). The same applies to "tradition-specific structure" in the next bullet and to "tradition-specific contours" in Implication 4.]
 - **Husserlian phenomenological training**: explicit instruction in the epochē. Faces the same problem: trainee reports show tradition-specific structure.
-- **Pyrrhonian *agōgē***: the disciplined production of equipollent arguments. Aims at letting suspension *emerge* rather than willing it. Rarely practised today as an active method.
+- **Pyrrhonian *agōgē***: the disciplined production of equipollent arguments. Aims at letting suspension *emerge* rather than willing it. Rarely practised today as an active method. [Correction 2026-12-14: *agōgē* names the Sceptical school, a "movement", not this practice (see the Correction on the SEP card above); the practice of opposing arguments until they balance is the *dynamis* of *Outlines* I.8. "Aims at letting suspension *emerge* rather than willing it" is a reconstruction, not Sextus's doctrine: at I.30 he reports that "Some notable Sceptics have added also suspension of judgment in investigation" to the Sceptic's aim.]
 
 ### Indirect Methods
 
@@ -261,7 +261,7 @@ Based on this research, a voids article could:
 - Heidegger, M. *Discourse on Thinking* (*Gelassenheit*, 1959). Trans. J.M. Anderson and E.H. Freund. Harper.
 - Webster, D. M., & Kruglanski, A. W. (1994). Individual differences in need for cognitive closure. *Journal of Personality and Social Psychology*, 67(6), 1049–1062. https://pubmed.ncbi.nlm.nih.gov/7815301/
 - Hillen, M. A., et al. (2017). Tolerance of uncertainty: Conceptual analysis, integrative model, and implications for healthcare. *Social Science & Medicine*. https://www.sciencedirect.com/science/article/pii/S0277953617301703
-- AHRQ PSNet. Premature Closure and Anchoring case review. https://psnet.ahrq.gov/web-mm/possible-probable-sure-wrong-premature-closure-and-anchoring-complicated-case
+- AHRQ PSNet. Premature Closure and Anchoring case review. https://psnet.ahrq.gov/web-mm/possible-probable-sure-wrong-premature-closure-and-anchoring-complicated-case [Correction 2026-12-14: the author, year and title were missing or wrong. Correct entry: Newman-Toker, D. E. (2013). "From Possible to Probable to Sure to Wrong—…". AHRQ PSNet, Web M&M.]
 - Grajzel, K. (2025). Meditation in Qualitative Research for Bracketing and Beyond. *International Journal of Qualitative Methods*. https://journals.sagepub.com/doi/10.1177/16094069241312826
 - Fox, K. C. R., et al. (2012). Meditation experience predicts introspective accuracy. *PLoS ONE*. https://pmc.ncbi.nlm.nih.gov/articles/PMC3458044/
 - Davis, B. W. (2007). *Heidegger and the Will: On the Way to Gelassenheit*. Northwestern UP.

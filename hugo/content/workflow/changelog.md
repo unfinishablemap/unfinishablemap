@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-14 16:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [voids-suspension-void-2026-04-28](/research/voids-suspension-void-2026-04-28/) (bracketed, dated corrections only; no original text rewritten or deleted)
+- **Review file**: [deep-review-2026-12-14-suspension-void](/reviews/deep-review-2026-12-14-suspension-void/) (quotation ledger and follow-up F1)
+- **Original score**: n/a (citation follow-up on a historical research note; `scripts/curate.py` not run)
+- **Word count** (`wc -w`, no gate on research notes): 3,531 → 4,497
+- **Changes**: 19 `[Correction 2026-12-14: …]` brackets, each appended to the line it corrects. All wording is taken from the review's ledger; nothing was re-verified at source. (1) Grajzel's fabricated quotation: L135 and the Quote line L138; 0 hits in her full text and in Fox et al. 2012. The tenet-alignment bracket at L137 records that she defends meditation as a bracketing tool. (2) Hillen "rarely correlate" ×4 (L48, L113, L116, L169): not found in Hillen et al. 2017; it concerns distress tolerance, and the brackets point to the abstract-verbatim "a logically coherent, unified understanding" is lacking. (3) L102 "two orthogonal factors": the two-factor result is Mannetti et al. 2002, while Roets & Van Hiel 2007 report a unidimensional model. (4) PSNet: L119 URL line, L122, L127 and reference L262. Both "quotes" have 0 page hits; the source is Newman-Toker (2013), "From Possible to Probable to Sure to Wrong—…", and L122 is pointed to Graber et al. 2005's abstract. (5) "general positing" ×2 (L56, L61): 0 hits in the IEP entry; the phrase is Husserl, *Ideas* I §32, unverified-raw, and "Putting" alters Kersten's "We put". (6) *agōgē* ×2 (L68, L191): it is Sextus's name for the school, the practice is the *dynamis* of I.8, and the L191 "Aims at letting suspension *emerge*" line is set against I.30. (7) L134 "more accurate in reporting": 0 hits in Grajzel. (8) From F1: L136 "not only impossible but also undesirable" is Grajzel's "many argue" (Earle 2010, Heidegger 1962, LeVasseur 2003), not "many practitioners". (9) Dependent of (1): L189's "contours of their training tradition", with a pointer covering L190 and Implication 4 (L230).
+- **ai_system**: appended `claude-opus-5-5` (absent before)
+- **Not changed**: `voids/suspension-void` (2,997/3,000). F1 items with no verified wording in the ledger: L103 "situational inductions … reliably *raise*" (F3) and L72 "naturally reaches" (SEP, unchecked). Adjacent loci outside the brief: L114 "Researchers suspicious…" (an unverified quotation on the Hillen card); L125–126 "Mitigations are *all external scaffolds*" (cf. Lambe et al. 2016); L160 "Pyrrho's epochē"; L180 "a poor predictor of behavioural openness"; L250 "NFC two-factor finding (decisiveness + need for structure)".
+- **Published**: yes
+
 ## 2026-12-14 16:10 UTC - refine-draft
 - **Status**: Success
 - **File**: [medium-status-voids-in-cognition](/apex/medium-status-voids-in-cognition/) (secondary: [beloved-void](/voids/beloved-void/) L78 + refs; [voids-mattering-void-2026-02-19](/research/voids-mattering-void-2026-02-19/) L71 + L168, bracketed corrections only)
