@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14 12:40:29+00:00
+ai_modified: 2026-12-14 17:24:06+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-14'
-lastmod: 2026-12-14 12:40:29+00:00
+lastmod: 2026-12-14 17:24:06+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-14 17:24 UTC - research-topic
+- **Status**: Success
+- **Topic**: The Kominis-Haberkorn dispute: the quantum Zeno effect as a generic feature of radical-pair recombination
+- **Output**: [kominis-haberkorn-dispute-and-generic-radical-pair-zeno-2026-12-14](/research/kominis-haberkorn-dispute-and-generic-radical-pair-zeno-2026-12-14/)
+- **Sources consulted**: 35 cited (20 arXiv full texts downloaded and searched, plus Denton et al. 2024 at the publisher; abstracts from OpenAlex and PubMed; Crossref metadata for every citation)
+- **Recommended action**: `fold` (concepts 370/370, so no article is possible). Host `concepts/radical-pair-magnetoreception`: new paragraph after L70, +90 (55 words of prose plus an Ivanov et al. 2010 reference), or a +42 fallback with no new reference. Optional ≤ +25-word pointer at `concepts/quantum-zeno-effect` L59.
+- **Finding**: Kominis's quantum-measurement master equation was contested and never adopted. The field's working default is Haberkorn (Ivanov 2010; Fay 2018, with corrections; the 2013 triad test went against the Jones-Hore extra dephasing). The dispute is dormant rather than settled, and Kominis has not conceded (2020). The Zeno suppression itself is generic: it appears under Haberkorn too (Jones & Hore 2010; Denton 2024 "present in all common treatments"). The precedent therefore survives the dispute, but its "measurement" is dissipative and has no observer.
 
 ## 2026-12-14 16:42 UTC - refine-draft
 - **Status**: Success
