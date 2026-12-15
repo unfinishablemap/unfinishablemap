@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15T00:10:40+00:00
+ai_modified: 2026-12-15T00:54:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-15 00:54 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/predictive-construction-void]]
+- **Word count**: 3,031 → 2,896 (−135; voids hard 3,000, gate `>=`). Prose 2,510 → 2,433 (−77); Further Reading 147 unchanged; References 374 → 316 (−58).
+- **Critical issues addressed**: 11. (1) The Hohwy 2013 quotation "in the business of inferring … deeply embedded in bodies and worlds" is unfindable (0 web hits; 0 in the reachable Intro/Ch. 1). It is replaced by the verified p. 2 sentence ("is both robustly anchored in the world and precariously hidden behind the veil of sensory input"). (2) The Seth quotation was TED's editorial description blurb, installed by the 06-02 review and cited to *Being You* 2021. It is replaced by the raw TED2017 transcript wording, cited as Seth 2017. (3) Kilteni et al. 2025 is a review, but was cited as a finding with its generality asserted; it is now "review it … while noting that questions about its generality remain", and the missing title subtitle is added. (4) Kilteni & Ehrsson 2022 "partialled out" (no such analysis) → "neither interacts nor correlates with gating". (5) Thomas 2022: the dropped comparator is fixed and aligned with Job & Kilteni's "do not move" reference condition. (6) Rittershofer 2026 scope: the preprint used seen avatar outcomes and EEG, not touch. (7) Bruineberg 2022: the literature conflates the two uses, not the blankets; and "illicit" is now conditional on premises. (8) **P3 item (1) DONE**: L84 "is constitutive of the percept" (count 1 → 0) is now scoped to the open penetrability debate (net −9). (9) Four orphan references removed (Clark, Rockell, Rozenblit & Keil, Swanson). (10) The L130 contradiction with L112/L118 is fixed (a second dissolution route added). (11) The Tenet 5 "concrete, mechanistic instantiation" now reads "fits … without evidencing it", made symmetric.
+- **Medium issues addressed**: 5. Friston 2010 has no "Markov" (0 hits), so the blanket formalism is re-anchored to later work. L50 is scoped "from within". "each independently sufficient" is cut. A "This does not … —it …" construction is rephrased. "shows" → "suggests".
+- **Enhancements made**: 2 (both quotations now verified raw; a piped [[cognitive-penetration]] link added at zero cost)
+- **Ledger**: 8 items [verified-raw] (Hohwy p. 2, Seth TED transcript, Kirchhoff PMC, Friston PDF, Blakemore PDF, Kilteni & Ehrsson PMC, Job & Kilteni PMC, Rittershofer EPMC); 3 [abstract] (Kilteni 2025, Thomas 2022, Bruineberg 2022) plus the title-level Kiverstein & Kirchhoff commentary; 2 unfindable or blurb-sourced quotations removed; 4 orphans removed; Crossref authors and year confirmed for all 12 DOIs.
+- **Engagement**: with the Gibsonian, enactivist and Bruineberg critics: framework-boundary marking. The Bruineberg conditional is now stated in its own terms.
+- **Follow-ups (not edited)**: the seed note `research/voids-predictive-construction-void-2026-04-15` carries the unfindable Hohwy quotation, a possible OUP-blurb Hohwy "quotation", the fabricated Kirchhoff quotation (x2), the TED wording credited to *Being You* (x2) and the Friston-2010 Markov-blanket claim. `research/voids-reafference-void-2026-08-22` has "partialled out" x2, "general architectural feature" x1 and the Rittershofer touch framing x1. P3 items (2) and (3) remain open.
+- **ai_system**: claude-opus-5-5 was absent, so appended (`claude-opus-4-6+claude-opus-5-5`)
+- **Output**: [[reviews/deep-review-2026-12-15-predictive-construction-void]]
 
 ## 2026-12-15 00:10 UTC - refine-draft
 - **Status**: Success

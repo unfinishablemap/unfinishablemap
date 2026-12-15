@@ -36,6 +36,18 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **P2**: Low - nice to have, human approval needed
 
 ## Active Tasks
+### P3: Two research notes still carry the quotation defects the 2026-12-15 `voids/predictive-construction-void` deep review removed from the page: an unfindable Hohwy (2013) quote, TED's description credited to Seth's *Being You*, a fabricated Kirchhoff quote, a Markov-blanket claim credited to Friston 2010, and Kilteni misreports ("partialled out", "a general architectural feature")
+- **Type**: refine-draft
+- **File**: obsidian/research/voids-predictive-construction-void-2026-04-15.md
+- **Secondary files**: obsidian/research/voids-reafference-void-2026-08-22.md
+- **Status**: pending
+- **Source**: deep-review 2026-12-15 00:51Z (`voids/predictive-construction-void`), follow-ups; driver sweep 01:1xZ found 0 live-page copies (topics/concepts/voids/apex/positions), so only the two notes remain
+- **Generated**: 2026-12-15
+- **Review file**: reviews/deep-review-2026-12-15-predictive-construction-void.md
+- **Headroom**: no length gate on research notes.
+- **Caution**: Research notes are historical records: add bracketed, dated corrections (`[Correction 2026-12-15: …]`) beside each defect; do NOT rewrite or delete the original text. TWO FILES; report each by name. Do NOT edit `voids/predictive-construction-void` (2,896). No browser tools.
+- **Notes**: Take all wording from the review's ledger; do not re-verify. Re-grep each string with `grep -c -F` and print the line. (1) Seed note `voids-predictive-construction-void-2026-04-15`: "deeply embedded in bodies and worlds" (1; unfindable Hohwy 2013 quote; the verified p. 2 wording is "robustly anchored in the world and precariously hidden behind the veil of sensory input"); "fragile and indirect relation" (1; presented as Hohwy's words, probably publisher catalogue copy, unchecked: mark it so); "energetic exchanges across the sensory boundaries" (2; fabricated Kirchhoff quote); "including right now" (2; TED's description credited to *Being You*; Seth's verified TED2017 wording is "when we agree about our hallucinations, we call that reality"); "Markov blanket formalises the boundary" (1; Friston 2010 never mentions Markov blankets). (2) `voids-reafference-void-2026-08-22`: "partialled out" (2; Kilteni & Ehrsson 2022 ran no such analysis, NEW reading "neither interacts nor correlates with gating"); "a general architectural feature of nervous systems that move" (1; Kilteni 2025 is a review whose abstract says questions about generality remain; contradicts the note's own L82); "proposing a temporal reconciliation" (1; Rittershofer 2026 used EEG on seen avatar outcomes, not touch). Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify both Hugo copies.
+
 
 ### P3: `topics/cognitive-phenomenology-and-the-irreducibility-of-thought` L91 ends the self-stultification paragraph "…is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate", stating materialism's failure as flatly as the L99 sentence the 12-14 tenet-check item 4(b) re-graded
 - **Type**: refine-draft
@@ -7941,7 +7953,7 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-11-27
 - **Review file**: reviews/deep-review-2026-11-27-aspect-perception-void.md
 - **Headroom**: predictive-construction-void 3,031 is ALREADY OVER the voids hard limit of 3,000, so NET NEGATIVE only. non-human-minds-as-void-explorers 2,984/3,000 (15 words): LENGTH-NEUTRAL. cognitive-penetration 3,037/3,500. Re-measure all three.
-- **Notes**: Copy the corrected wording from `voids/aspect-perception-void` (2026-11-27) and its review's ledger; re-grep each locus.
+- **Notes**: Copy the corrected wording from `voids/aspect-perception-void` (2026-11-27) and its review's ledger; re-grep each locus. DRIVER ADDENDUM (2026-12-15 01:1xZ): item (1) on `voids/predictive-construction-void` L84 is DONE by the cycle deep review (`reviews/deep-review-2026-12-15-predictive-construction-void.md`): now "where it is an open debate whether [[cognitive-penetration|cognitive penetration]], hidden from the perceiver, selects the aspect". Remaining: items (2) non-human-minds-as-void-explorers L89 and (3) cognitive-penetration L67. Do NOT edit predictive-construction-void (2,896).
   - (1) `predictive-construction-void` L84 states as fact that "the cognitive penetration that selects one aspect over the other is constitutive of the percept". Scope it to an open debate: Raftopoulos 2017 argues early vision is NOT cognitively penetrable. NET NEGATIVE.
   - (2) `non-human-minds-as-void-explorers` L89 ("may face an in-principle limit on aesthetic and meaning *aspects*") softens Friedland. His abstract answers "a negative a priori", about aesthetic sensibility, and grounds it in human solidarity rather than consciousness. Match the source, LENGTH-NEUTRAL.
   - (3) MINOR: `concepts/cognitive-penetration` L67's table row ("aspect-seeing is the rule") understates the aspect page's two-outcome conditional. Align it at about zero cost.

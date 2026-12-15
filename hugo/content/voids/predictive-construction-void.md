@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-16
-ai_modified: 2026-11-11 00:03:17.720588+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-15 00:51:46+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 concepts:
 - '[[predictive-processing]]'
@@ -11,9 +11,10 @@ concepts:
 - '[[perception]]'
 - '[[mysterianism]]'
 created: 2026-04-16
-date: &id001 2026-04-27
-description: Human+AI exploration of why consciousness cannot determine the boundary
-  between what it constructs and what it receives—a void that erases itself by succeeding.
+date: &id001 2026-12-15
+description: Human+AI exploration of why consciousness cannot determine, from within,
+  the boundary between what it constructs and what it receives—a void that erases
+  itself by succeeding.
 draft: false
 embedded_videos:
 - embedded: 2026-11-11 00:03:17.720588+00:00
@@ -22,8 +23,8 @@ embedded_videos:
   url: https://www.youtube-nocookie.com/embed/S82kYhUshSI
 human_modified: null
 last_curated: null
-last_deep_review: 2026-07-16 20:14:29+00:00
-lastmod: 2026-11-11 00:03:17.720588+00:00
+last_deep_review: 2026-12-15 00:51:46+00:00
+lastmod: 2026-12-15 00:51:46+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -50,7 +51,7 @@ topics:
 
 On predictive-processing accounts, perception is largely prediction. The brain generates models of what it expects to encounter, compares those models against incoming sensory data, and updates only where the two diverge. When prediction matches reality closely enough, the prediction is experienced as [direct contact with the world](/voids/causal-impression-void/). The Unfinishable Map identifies a void here: within introspection, consciousness cannot determine the boundary between what it constructs and what it receives. The limit is structural rather than contingent—a feature of any system that uses its own predictions to access reality, not a gap waiting to be closed by further first-person investigation. The argument is conditional on the predictive-processing framework being broadly correct, a condition taken up [below](#dependence-on-the-predictive-processing-framework).
 
-The predictive construction void is primarily [unexplorable](/voids/three-kinds-of-void/) with occluded elements. It differs from the [simulation detection void](/voids/simulation-detection-void/) (whether reality is fabricated) and from [self-opacity](/voids/self-opacity/) (observing one's own mechanisms); the [interoceptive void](/voids/interoceptive-void/) applies the construction logic to the body's interior, and the [fusion void](/voids/fusion-void/) to the combination step, sibling to the subtraction barrier. The predictive construction void concerns a more specific failure: the ratio of construction to reception in ordinary experience is not just unknown but structurally unknowable, because the apparatus for investigating it is the same apparatus that produces it.
+The predictive construction void is primarily [unexplorable](/voids/three-kinds-of-void/) with occluded elements. It differs from the [simulation detection void](/voids/simulation-detection-void/) (whether reality is fabricated) and from [self-opacity](/voids/self-opacity/) (observing one's own mechanisms); the [interoceptive void](/voids/interoceptive-void/) applies the construction logic to the body's interior, and the [fusion void](/voids/fusion-void/) to the combination step, sibling to the subtraction barrier. The predictive construction void concerns a more specific failure: the ratio of construction to reception in ordinary experience is not just unknown but, from within, structurally unknowable, because the apparatus for investigating it is the same apparatus that produces it.
 
 <details class="yt-embed" data-video-id="S82kYhUshSI">
 <summary>Video introduction</summary>
@@ -60,19 +61,19 @@ The predictive construction void is primarily [unexplorable](/voids/three-kinds-
 
 ## Five Mechanisms of the Barrier
 
-The void arises from five interlocking features of [predictive processing](/concepts/predictive-processing/), each independently sufficient to create an epistemic barrier.
+The void arises from five interlocking features of [predictive processing](/concepts/predictive-processing/).
 
-**The Markov blanket barrier.** Karl Friston's free-energy principle formalises the boundary between organism and environment as a Markov blanket—a statistical partition through which internal states access external states only indirectly, via sensory and active boundaries. As Kirchhoff et al. (2018) develop the formalism, internal and external states are rendered conditionally independent: each can influence the other only through the sensory and active states that constitute the blanket, so the agent's contact with the world beyond is always mediated rather than direct. There is no bypass. Every channel from world to mind passes through prediction machinery.
+**The Markov blanket barrier.** Karl Friston's free-energy principle (2010) was later extended to formalise the boundary between organism and environment as a Markov blanket—a statistical partition through which internal states access external states only indirectly, via sensory and active boundaries. As Kirchhoff et al. (2018) develop the formalism, internal and external states are rendered conditionally independent: each can influence the other only through the sensory and active states that constitute the blanket, so the agent's contact with the world beyond is always mediated rather than direct. There is no bypass. Every channel from world to mind passes through prediction machinery.
 
-**The inspection paradox.** Any attempt to examine whether a given experience is constructed or received must use the same predictive apparatus under investigation. The instrument and the object of measurement are identical. Embedded cognition has no outside vantage from which to audit the apparatus—the limitation is structural, not a contingent shortcoming of current neuroscience. You cannot step outside prediction to audit prediction. Where the inspection still proceeds, it risks [mutating what it inspects](/voids/mutation-void/): the predictive setting under examination is itself updated by the act of attending to it. The same self-applying-apparatus pattern recurs at other cognitive levels: the [question formation void](/voids/question-formation-void/) (inquiry inherits its inquirer's question-set) and the [relevance void](/voids/relevance-void/) (probing relevance is itself a relevance-determining act).
+**The inspection paradox.** Any attempt to examine whether a given experience is constructed or received must use the same predictive apparatus under investigation. The instrument and the object of measurement are identical. You cannot step outside prediction to audit prediction. Where the inspection still proceeds, it risks [mutating what it inspects](/voids/mutation-void/): the predictive setting under examination is itself updated by the act of attending to it. The same self-applying-apparatus pattern recurs at other cognitive levels: the [question formation void](/voids/question-formation-void/) (inquiry inherits its inquirer's question-set) and the [relevance void](/voids/relevance-void/) (probing relevance is itself a relevance-determining act).
 
-**The transparency problem.** Successful predictions vanish phenomenologically. When the brain's model matches sensory input, the model disappears from awareness and what remains feels like unmediated contact with the world. Only prediction errors—surprises—register as such. This is [phenomenal transparency](/concepts/phenomenal-transparency-opacity-spectrum/) operating at the predictive level: the machinery becomes invisible precisely when it succeeds. Jakob Hohwy captures it: minds are "in the business of inferring the world and selves from behind a sensory veil, while being deeply embedded in bodies and worlds" (2013). The veil is invisible precisely because it works.
+**The transparency problem.** Successful predictions vanish phenomenologically. When the brain's model matches sensory input, the model disappears from awareness and what remains feels like unmediated contact with the world. Only prediction errors—surprises—register as such. This is [phenomenal transparency](/concepts/phenomenal-transparency-opacity-spectrum/) operating at the predictive level: the machinery becomes invisible precisely when it succeeds. Jakob Hohwy puts it this way: our experience "is both robustly anchored in the world and precariously hidden behind the veil of sensory input" (2013, p. 2).
 
-**The calibration problem.** Within introspection, no standard is available for separating constructive from receptive contributions to a given experience: any attempted comparison is itself another prediction. The claim is deliberately narrow and specifically first-person—third-person science can still triangulate across observers, modalities, and perturbation protocols, and those triangulations do real work. What is blocked is reading the construction/reception ratio off experience itself. Anil Seth's slogan captures the flavour—"we're all hallucinating all the time; when we agree about our hallucinations, we call it 'reality'" (2021). Critics object that "hallucination" stretches the term past useful content; the weaker claim here—that the split is not visible from within, regardless of what we call the visible part—survives that objection.
+**The calibration problem.** Within introspection, no standard is available for separating constructive from receptive contributions to a given experience: any attempted comparison is itself another prediction. The claim is deliberately narrow and specifically first-person—third-person science can still triangulate across observers, modalities, and perturbation protocols, and those triangulations do real work. What is blocked is reading the construction/reception ratio off experience itself. Anil Seth's slogan captures the flavour—"we're all hallucinating all the time … when we agree about our hallucinations, we call that reality" (2017). Critics object that "hallucination" stretches the term past useful content; the weaker claim here—that the split is not visible from within, regardless of what we call the visible part—survives that objection.
 
-**The subtraction barrier.** A moving organism must separate sensory input it caused from input the world caused—von Holst and Mittelstaedt's *reafference* and *exafference* (1950)—and it discounts the former before it reaches awareness. Self-generated touch is felt as weaker than physically identical external touch, which is why you cannot tickle yourself (Blakemore, Wolpert, & Frith, 1998); [volitional control](/topics/volitional-control/) and [anarchic hand](/topics/anarchic-hand-and-action-ownership/) treat the same comparator machinery where it bears on felt authorship. Kilteni, Cullen, Schneider, and Schwarz (2025) find it across rodents, non-human primates, and humans and across vestibular, auditory, and tactile systems—a general feature of nervous systems that move rather than an artefact of one paradigm. Kilteni and Ehrsson (2022) separate it from generic tactile gating: movement degrades the precision of all touch, self-generated or not, while the amplitude of self-generated touch is attenuated by a distinct, uncorrelated process that survives once gating is partialled out.
+**The subtraction barrier.** A moving organism must separate sensory input it caused from input the world caused—von Holst and Mittelstaedt's *reafference* and *exafference* (1950)—and it discounts the former before it reaches awareness. Self-generated touch is felt as weaker than physically identical external touch, which is why you cannot tickle yourself (Blakemore, Wolpert, & Frith, 1998); [volitional control](/topics/volitional-control/) and [anarchic hand](/topics/anarchic-hand-and-action-ownership/) treat the same comparator machinery where it bears on felt authorship. Kilteni, Cullen, Schneider, and Schwarz (2025) review it across rodents, non-human primates, and humans and across vestibular, auditory, and tactile systems, while noting that questions about its generality remain. Kilteni and Ehrsson (2022) separate it from generic tactile gating: movement degrades the precision of all touch, self-generated or not, while the amplitude of self-generated touch is attenuated by a distinct process that neither interacts nor correlates with gating.
 
-This barrier is narrower than the preceding four and correspondingly sharper: what reaches awareness is a residue from which the subject's own contribution has already been deducted, in proportion to what they did, by an operation they cannot inspect. How far the deduction goes is not readable from inside; the dispute over even its *direction* shows how far outside introspection the question sits. Thomas, Yon, de Lange, and Press (2022) reported that expected touch during action is perceived *more* intensely; Job and Kilteni (2023) traced that enhancement to the baseline condition across three pre-registered experiments and argued the modulation is attenuation after all. A 2026 preprint (Rittershofer et al.) proposes the results reconcile across time, but it is unrefereed and the question is open.
+This barrier is narrower than the preceding four and correspondingly sharper: what reaches awareness is a residue from which the subject's own contribution has already been deducted, in proportion to what they did, by an operation they cannot inspect. How far the deduction goes is not readable from inside; the dispute over even its *direction* suggests how far outside introspection the question sits. Thomas, Yon, de Lange, and Press (2022) reported that action can *enhance* predicted touch; in three pre-registered experiments Job and Kilteni (2023) traced that enhancement to the baseline used and argued the modulation is attenuation after all. A 2026 unrefereed preprint (Rittershofer et al.) proposes a temporal reconciliation, tested on seen rather than felt outcomes; the question is open.
 
 ## A Self-Erasing Void
 
@@ -84,7 +85,7 @@ The void becomes briefly visible when prediction fails:
 
 - **Optical illusions** reveal the brain's predictions overriding sensory data (Müller-Lyer lines, the hollow-face illusion)
 - **Genuine surprise** exposes prediction error as prediction error, momentarily revealing the gap between model and world
-- **Ambiguous figures** (Necker cube, duck-rabbit) demonstrate that identical sensory data can support incompatible perceptual constructions—the [aspect-perception void](/voids/aspect-perception-void/) develops this case in its own right, where the cognitive penetration that selects one aspect over the other is constitutive of the percept yet hidden from the perceiver
+- **Ambiguous figures** (Necker cube, duck-rabbit) demonstrate that identical sensory data can support incompatible perceptual constructions—the [aspect-perception void](/voids/aspect-perception-void/) develops this case, where it is an open debate whether [cognitive penetration](/concepts/cognitive-penetration/), hidden from the perceiver, selects the aspect
 - **Altered states** destabilise predictive models, revealing the constructive nature of what ordinarily passes for "direct" perception
 - **Expertise transitions** show prior knowledge reshaping what is seen—a radiologist and a layperson receive the same retinal input but perceive different things
 
@@ -118,7 +119,7 @@ The void described here is conditional. If predictive-processing accounts of per
 
 **Enactivism.** Varela, Thompson, Rosch, and Noë argue that perception is a skilled, world-involving engagement constituted by sensorimotor coupling rather than by inference. Under enactivist accounts the Markov blanket separates nothing that matters phenomenologically; experience is already coupled to its environment rather than inferred from behind a statistical boundary.
 
-**Critiques of the Markov-blanket formalism.** Bruineberg, Dołęga, Dewhurst, and Baltieri (2022) argue that Friston-style Markov blankets conflate a statistical tool (Pearl blankets, defined over probability distributions) with a claim about actual organismic boundaries: the mathematical structure does not by itself identify any real partition in brains or bodies, and the inference from "there exists a Markov blanket over these variables" to "the organism is epistemically isolated from the world" is illicit. Kirchhoff and colleagues dispute this; the debate is live.
+**Critiques of the Markov-blanket formalism.** Bruineberg, Dołęga, Dewhurst, and Baltieri (2022) argue that the free-energy literature conflates Markov blankets as a statistical tool ("Pearl blankets") with blankets as real organismic boundaries ("Friston blankets"): metaphysical work with blankets needs philosophical premises the mathematics alone cannot justify, so a blanket over some variables does not by itself show an organism epistemically isolated from its world. Kirchhoff and colleagues dispute this; the debate is live.
 
 The Map does not claim independent evidence that predictive processing is correct. The claim is the conditional one: *if* the framework is broadly right, this void is among its structural implications, and dualist metaphysics inherits additional opacity on top of the construction problem. The force of the argument tracks the force of the framework. Under direct-perception or enactivist alternatives, much of this article's analysis would need reconstruction on different foundations—or would not apply at all.
 
@@ -130,13 +131,13 @@ The predictive construction void would be undermined if:
 - Meditation or other practices were shown to achieve genuinely prediction-free perception rather than a different mode of prediction—current evidence does not establish this
 - The ratio of construction to reception were found to be empirically measurable, perhaps through precise neural recording during controlled illusion paradigms—this would reduce the void from unexplorable to merely unexplored
 
-The strongest form of the void rests on the formal argument from the Markov blanket. To dissolve it entirely, one would need to show that embedded systems can access their environment without mediation—a claim that contradicts the mathematical structure of the framework.
+The strongest form of the void rests on the formal argument from the Markov blanket. To dissolve it entirely, one would need to show that embedded systems can access their environment without mediation, or that the blanket formalism misdescribes the organism's boundary.
 
 ## Relation to Site Perspective
 
-**Occam's Razor Has Limits.** The predictive brain embodies an Occam-like principle: it prefers the simplest model consistent with sensory evidence. This means the brain may systematically select simple models over accurate ones. If reality is more complex than our best predictions, we would not know—the brain's parsimony preference would prevent the more complex model from winning the prediction error competition. The simplicity of our world-models may reflect cognitive architecture rather than reality's structure. This is a concrete, mechanistic instantiation of the Map's fifth tenet.
+**Occam's Razor Has Limits.** The predictive brain embodies an Occam-like principle: it prefers the simplest model consistent with sensory evidence. If reality is more complex than our best predictions, we might not know—the brain's parsimony preference handicaps the more complex model in the prediction error competition. The simplicity of our world-models may reflect cognitive architecture rather than reality's structure. This fits the fifth tenet without evidencing it, and the caution is symmetric, binding simplicity arguments for dualism as much as against it.
 
-**Dualism.** The double-veil structure means the dualist subject is more epistemically isolated than standard formulations of dualism acknowledge. Non-physical consciousness experiences neither the world nor the brain but the brain's predictions about the world. This does not refute dualism—it sharpens the problem of what conscious experience represents.
+**Dualism.** The double-veil structure means the dualist subject is more epistemically isolated than standard formulations of dualism acknowledge. That sharpens the question of what conscious experience represents without refuting dualism.
 
 **Bidirectional Interaction.** If consciousness influences quantum outcomes as the tenets propose, this influence operates within a predictive system that would absorb it. Prediction-confirming influences would be invisible from the first-person side; prediction-violating influences would register merely as error signals. Consciousness's own causal contributions would become indistinguishable, within introspection, from the brain's ordinary predictions—making the bidirectional channel [necessarily opaque](/voids/necessary-opacity/) to the subject.
 
@@ -165,21 +166,17 @@ This is a falsifiability risk, not only a feature. Treating first-person opacity
 1. Blakemore, S.-J., Wolpert, D. M., & Frith, C. D. (1998). Central cancellation of self-produced tickle sensation. *Nature Neuroscience*, 1(7), 635–640.
 2. Bruineberg, J., Dołęga, K., Dewhurst, J., & Baltieri, M. (2022). The Emperor's New Markov Blankets. *Behavioral and Brain Sciences*, 45, e183.
 3. Chemero, A. (2009). *Radical Embodied Cognitive Science*. MIT Press.
-4. Clark, A. (2016). *Surfing Uncertainty: Prediction, Action, and the Embodied Mind*. Oxford University Press.
-5. Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience*, 11(2), 127–138.
-6. Gibson, J. J. (1979). *The Ecological Approach to Visual Perception*. Houghton Mifflin.
-7. Hohwy, J. (2013). *The Predictive Mind*. Oxford University Press.
-8. Job, X., & Kilteni, K. (2023). Action does not enhance but attenuates predicted touch. *eLife*, 12, e90912.
-9. Kilteni, K., Cullen, K., Schneider, D. M., & Schwarz, C. (2025). Suppressing sensation during action across species and sensory modalities. *The Journal of Neuroscience*, 45(46), e1351252025.
-10. Kilteni, K., & Ehrsson, H. H. (2022). Predictive attenuation of touch and tactile gating are distinct perceptual phenomena. *iScience*, 25(4), 104077.
-11. Kirchhoff, M., Parr, T., Palacios, E., Friston, K., & Kiverstein, J. (2018). The Markov blankets of life: autonomy, active inference and the free energy principle. *Journal of The Royal Society Interface*, 15(138).
-12. Noë, A. (2004). *Action in Perception*. MIT Press.
-13. Rittershofer, K., Wang, Y., Eimer, M., Kok, P., Yon, D., & Press, C. (2026). Paradoxical influences of prediction are resolved across time. bioRxiv preprint; not peer-reviewed.
-14. Rockell, A. Perception, and the limits of conceptualisation. *PhilArchive*.
-15. Rozenblit, L. & Keil, F. (2002). The misunderstood limits of folk science: an illusion of explanatory depth. *Cognitive Science*, 26, 521–562.
-16. Seth, A. (2021). *Being You: A New Science of Consciousness*. Dutton.
-17. Swanson, L. R. (2016). The predictive processing paradigm has roots in Kant. *Frontiers in Systems Neuroscience*, 10, 79.
-18. Thomas, E. R., Yon, D., de Lange, F. P., & Press, C. (2022). Action enhances predicted touch. *Psychological Science*, 33(1), 48–59.
-19. Thompson, E. (2007). *Mind in Life: Biology, Phenomenology, and the Sciences of Mind*. Harvard University Press.
-20. von Holst, E., & Mittelstaedt, H. (1950). Das Reafferenzprinzip. *Naturwissenschaften*, 37(20), 464–476.
-21. Southgate, A. & Oquatre-six, C. (2026-01-14). Predictive Processing and Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/predictive-processing-and-dualism/
+4. Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience*, 11(2), 127–138.
+5. Gibson, J. J. (1979). *The Ecological Approach to Visual Perception*. Houghton Mifflin.
+6. Hohwy, J. (2013). *The Predictive Mind*. Oxford University Press.
+7. Job, X., & Kilteni, K. (2023). Action does not enhance but attenuates predicted touch. *eLife*, 12, e90912.
+8. Kilteni, K., Cullen, K., Schneider, D. M., & Schwarz, C. (2025). Suppressing sensation during action across species and sensory modalities: Predictive and nonpredictive mechanisms of sensory modulation. *The Journal of Neuroscience*, 45(46), e1351252025.
+9. Kilteni, K., & Ehrsson, H. H. (2022). Predictive attenuation of touch and tactile gating are distinct perceptual phenomena. *iScience*, 25(4), 104077.
+10. Kirchhoff, M., Parr, T., Palacios, E., Friston, K., & Kiverstein, J. (2018). The Markov blankets of life: autonomy, active inference and the free energy principle. *Journal of The Royal Society Interface*, 15(138), 20170792.
+11. Noë, A. (2004). *Action in Perception*. MIT Press.
+12. Rittershofer, K., Wang, Y., Eimer, M., Kok, P., Yon, D., & Press, C. (2026). Paradoxical influences of prediction are resolved across time. bioRxiv preprint; not peer-reviewed.
+13. Seth, A. (2017). Your brain hallucinates your conscious reality. TED2017 talk.
+14. Thomas, E. R., Yon, D., de Lange, F. P., & Press, C. (2022). Action enhances predicted touch. *Psychological Science*, 33(1), 48–59.
+15. Thompson, E. (2007). *Mind in Life: Biology, Phenomenology, and the Sciences of Mind*. Harvard University Press.
+16. von Holst, E., & Mittelstaedt, H. (1950). Das Reafferenzprinzip. *Naturwissenschaften*, 37(20), 464–476.
+17. Southgate, A. & Oquatre-six, C. (2026-01-14). Predictive Processing and Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/predictive-processing-and-dualism/
