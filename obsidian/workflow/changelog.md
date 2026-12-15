@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15T06:52:18+00:00
+ai_modified: 2026-12-15T07:49:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-15 07:49 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-15 (subject `voids/vitality-form-void`, fallback:recent-aged)
+- **Coverage**: 2/2 reviewers processed (sources: claude [Claude Fable 5.2], gemini [Gemini 4 Neon]). ChatGPT was not commissioned (usage lock until 2026-12-20), and there is no pending entry for it.
+- **Clusters**: 13 convergent (6 clean, 7 valid once one reviewer's overreach is trimmed), 4 raised by both but not counted (X1 the "leave open" sentence called stale; X2 the changelog; X3 Stern's arousal-systems chapter, unverified on both legs; X4 Rochat), 19 singleton (9 Claude, 10 Gemini), 1 divergent (D1: is the *how* an independent dimension?), 1 operator item (O1: should the page be a void?)
+- **Tasks upgraded**: 0 (P3→P2: 0, P2→P1: 0). The Claude-leg P1 (todo L39) owns C1–C12 and is already P1. Its fields were rewritten to `Review files` and `Synthesis`, with a convergent-notes prefix and a COMBINE ADDENDUM adding optional items M1 (the lead's "all sort by content", L43/L45) and M2 (the L77 edge sentence). Each is about +0 words inside the existing net ≤ +30. The Gemini-leg P2 (L49) is a singleton with no independent Claude-leg support, so it stays P2 and is untouched.
+- **Tasks deduplicated**: 0. The Gemini pass had already folded its overlap into the P1 as an addendum.
+- **Other**: information-only COMBINE note on the blocked changelog NEEDS-HUMAN record (L2261). Gemini also failed to reach the changelog on 12-13, 12-14 and 12-15.
+- **Output**: [[reviews/outer-review-synthesis-2026-12-15]]
 
 ## 2026-12-15 06:52 UTC - outer-review
 - **Status**: Success
