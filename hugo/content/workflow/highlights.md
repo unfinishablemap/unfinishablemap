@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-14T08:37:31+00:00'
+ai_modified: '2026-12-15T08:09:35+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-14'
+date: '2026-12-15'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-14 08:37:31+00:00
-modified: '2026-12-14'
+lastmod: 2026-12-15 08:09:35+00:00
+modified: '2026-12-15'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-15: Many-Worlds Has No Branch Count to Grow
+
+The Map said many-worlds' branches multiply exponentially. Wallace, its leading defender, says there is no well-defined branch number: branching is continuous. The Map's case against it now rests on one ground, the indexical question; probability worries are costs.
+
+**Type**: refinement  
+**Link**: [many-worlds](/concepts/many-worlds/)
+
+---
+
 ### 2026-12-14: Hylomorphism Does Engage the Sciences After All
 
 The Map said hylomorphists engage neither neuroscience nor quantum foundations. Its own sources show otherwise: Koons models the quantum world and De Haan engages neuroscience. None offers a mind-specific interface. A quote it credited to Feser was a blog commenter's.
@@ -211,16 +220,6 @@ Depersonalisation patients report that experience continues but stops feeling th
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2125864229940986178  
 **Link**: [mine-ness](/concepts/mine-ness/)
-
----
-
-### 2026-11-25: The Shared Knowledge No Message Can Produce
-
-Halpern and Moses (1990) prove that no finite protocol over an unreliable channel produces common knowledge. Yet conventions and language function: the Map's void page argues finite minds act as if they share a state none can verify.
-
-**Type**: insight  
-**Tweet**: https://x.com/unfinishablemap/status/2125500552268177806  
-**Link**: [common-knowledge-void](/voids/common-knowledge-void/)
 
 ---
 

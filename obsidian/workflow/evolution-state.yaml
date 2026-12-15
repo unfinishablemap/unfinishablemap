@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-15T07:09:32.124560+00:00'
-session_count: 26072
+last_updated: '2026-12-15T07:51:32.119554+00:00'
+session_count: 26073
 cycle_position: 16501
 last_runs:
   add-highlight: '2026-12-14T08:42:26.752128+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
   collect-claude-review: '2026-12-15T06:22:22.541265+00:00'
   collect-gemini-review: '2026-12-15T06:52:59.137030+00:00'
-  combine-outer-reviews: '2026-12-14T06:52:01.710731+00:00'
+  combine-outer-reviews: '2026-12-15T07:51:32.119554+00:00'
   commission-chatgpt-review: '2026-12-13T02:12:22.634950+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-15T03:11:44.309126+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 851
-  reviews_completed: 8684
+  reviews_completed: 8685
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-14'
-  outcome: success
-  kind: queue
 - task: pessimistic-review
   type: pessimistic-review
   date: '2026-12-14'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-15'
   outcome: success
   kind: agentic_social
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2026-12-15'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/voids/tacit-integration-void/
