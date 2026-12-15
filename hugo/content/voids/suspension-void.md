@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-28
-ai_modified: 2026-12-14 11:27:39+00:00
+ai_modified: 2026-12-15 00:10:17+00:00
 ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -10,7 +10,7 @@ concepts:
 - '[[parsimony-epistemology]]'
 - '[[apophatic-approaches]]'
 created: 2026-04-28
-date: &id001 2026-05-11
+date: &id001 2026-12-15
 description: Consciousness cannot verify, sustain, or coherently perform the withholding
   of judgment—three structural faces of a single void at the heart of every apophatic
   method.
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-14 11:27:39+00:00
-lastmod: 2026-12-14 11:27:39+00:00
+lastmod: 2026-12-15 00:10:17+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -137,7 +137,7 @@ AI minds inherit the asymmetry. Autoregressive generation samples one token at a
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)** finds in suspension a candidate for active mental causation: consciousness inhibiting its own otherwise-automatic operations. The clinical literature's reliance on external scaffolds fits limited internal interface bandwidth without evidencing it, since purely physical limits predict the same reliance.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** is engaged indexically with care. Saunders/Wallace branch-relative indexicality already accommodates the bare singularity claim, so the Map's reading is narrower: the *felt cost* of suspension—the effort of holding-open, borne *here* and not duplicated by counterparts elsewhere—is consistent with the Map's preferred indexical reading and not transparently consistent with branch-relative MWI ascription.
+**[No Many Worlds](/tenets/#no-many-worlds)** is engaged indexically with care. Saunders/Wallace branch-relative indexicality already accommodates the bare singularity claim, and each branch's subject would feel the effort of holding-open as borne *here*, so the *felt cost* of suspension fits the Map's indexical reading without evidencing it; the tenet rests on the indexical objection.
 
 The void is also [tenet-generated](/voids/tenet-generated-voids/): the Map's epistemic discipline requires the very capacity whose adequacy the void marks unverifiable. The claim "consciousness cannot verify its own suspension" is itself an act of suspension, partially inheriting the limit it states ([self-maintained-cognitive-limits](/voids/self-maintained-cognitive-limits/); [meta-epistemology-of-limits](/voids/meta-epistemology-of-limits/)). Carrying that signature openly is what the apophatic method requires.
 

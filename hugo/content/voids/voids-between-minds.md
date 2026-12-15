@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-18
-ai_modified: 2026-12-12 12:21:03+00:00
+ai_modified: 2026-12-15 00:10:17+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -16,7 +16,7 @@ concepts:
 - '[[intersubjectivity]]'
 - '[[apophatic-approaches]]'
 created: 2026-01-27
-date: &id001 2026-12-12
+date: &id001 2026-12-15
 description: Three structural limits on access between consciousnesses—existence,
   encounter, and sharing—and how social epistemic mechanisms compound the divisions
   they cannot close.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-12 12:21:03+00:00
-lastmod: 2026-12-12 12:21:03+00:00
+lastmod: 2026-12-15 00:10:17+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -148,7 +148,7 @@ The voids between minds connect to all five of the Map's [foundational commitmen
 
 **[Dualism](/tenets/#dualism)** supplies the reading most directly. If consciousness is irreducible to physical description, each consciousness has an intrinsic first-person character that cannot be captured in third-person terms—and what cannot be externalised cannot be literally shared. Buber's *Zwischen* has no physical location; it exists only as a relation between irreducible subjects. The social epistemic dimension fits the reading: social epistemic mechanisms are biased toward physicalist accounts whether or not physicalism is true, because physical facts are socially validatable in ways phenomenal facts are not. Dualism does not require complete isolation: two irreducible consciousnesses might still interact in ways that enable partial sharing.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** creates interesting implications. The emergent dynamics of genuine encounter, where both participants are transformed, suggest mutual causal influence between consciousnesses. The encounter void may mark where consciousness-to-consciousness causation occurs but cannot be introspected—a causal interface operating beneath each participant's awareness.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** creates interesting implications. The emergent dynamics of genuine encounter, where both participants are transformed, fit mutual causal influence between consciousnesses without evidencing it. The encounter void may mark where consciousness-to-consciousness causation occurs but cannot be introspected—a causal interface operating beneath each participant's awareness.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** offers a speculative account of existence specifically. If consciousness interfaces with physics through quantum processes local to each brain, the isolation of consciousnesses may reflect this locality. The [boundary-and-projection](/voids/boundary-and-projection/) void addresses a prior question: what determines the extent of each sealed consciousness? Quantum locality would explain why neural connection (as with the Hogan twins) might enable sharing otherwise impossible.
 

@@ -2,9 +2,9 @@
 title: "Self-Maintained Cognitive Limits"
 description: "Human+AI exploration of whether consciousness helps maintain its own cognitive limits—through defence mechanisms, motivated avoidance and possible complicity—and how far converging traditions support the claim."
 created: 2026-01-25
-modified: 2026-12-12
+modified: 2026-12-15
 human_modified: null
-ai_modified: 2026-12-12T15:50:49+00:00
+ai_modified: 2026-12-15T00:10:17+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -212,7 +212,7 @@ The hypothesis remains speculative; most slippage has mundane explanations. What
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** raises a speculative possibility: if consciousness interfaces with the brain through quantum selection, certain thought-configurations may require quantum states that are unstable or inaccessible.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** connects through the rejection of explanatory shortcuts. Many-worlds would dissolve defended territory by realising every quantum-possible cognitive state in some branch; the tenet insists actuality matters—the specific avoidance constraining *this* mind is not interchangeable with alternatives.
+**[[tenets#^no-many-worlds|No Many Worlds]]** bears on the void only lightly. Many-worlds would realise every quantum-possible cognitive state in some branch, yet each branch's subject would still meet its own defended territory, so the void does not discriminate; the tenet rests on the [[many-worlds-argument|indexical objection]].
 
 ## Further Reading
 

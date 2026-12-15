@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-14T23:43:09+00:00
+ai_modified: 2026-12-15T00:10:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-15 00:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/expertise-and-its-occlusion]] (primary); secondaries [[voids/self-maintained-cognitive-limits]], [[voids/voids-between-minds]], [[voids/suspension-void]]
+- **Review**: [[reviews/tenet-check-2026-12-14]] Priority List item 5 (a)–(d) (W7–W10). All six OLD strings re-grepped with `grep -c -F` = 1 at 00:09Z before editing; each applied exactly as written.
+- **Original score**: n/a (targeted tenet-check fix)
+- **Changes**: (a) expertise L136 Bidirectional Interaction: "Consciousness causally shapes skills…" → "On the Map's reading, consciousness causally shapes skills…"; "intense causal engagement during acquisition, structural exclusion during performance—is what the Map's interface picture expects," → "engagement during acquisition, exclusion during performance—fits the Map's interface picture, though workspace accounts expect it too,"; Further Reading L152 "How the stages of skill acquisition challenge epiphenomenalism" → "Whether the stages of skill acquisition bear on epiphenomenalism"; L153 "Choking as evidence for mental causation and the lock in action" → "Choking, which the Map reads as mental causation, and the lock in action". (b) self-maintained-cognitive-limits L215 No Many Worlds: "connects through the rejection of explanatory shortcuts… not interchangeable with alternatives." → "bears on the void only lightly… so the void does not discriminate; the tenet rests on the [[many-worlds-argument|indexical objection]]." Optional L64/L142/L151 hedges NOT applied (driver headroom table budgeted +4 only; 12-12 stability note requires additions to be paid for). (c) voids-between-minds L147: "suggest mutual causal influence between consciousnesses." → "fit mutual causal influence between consciousnesses without evidencing it." (d) suspension-void L136: "so the Map's reading is narrower: the *felt cost*… not transparently consistent with branch-relative MWI ascription." → "and each branch's subject would feel the effort of holding-open as borne *here*, so the *felt cost* of suspension fits the Map's indexical reading without evidencing it; the tenet rests on the indexical objection."
+- **Length** (analyze_length, voids hard 3,000, gate `>=`): expertise 2,972 → 2,980; self-maintained 2,980 → 2,984; voids-between-minds 2,995 → 2,998 (re-measured immediately before and after); suspension-void 2,997 → 2,994.
+- **Checks**: expertise L136 "it too" → "this temporal pattern"; the continuation "…and the choking evidence fits, without showing, a persisting interface" stands; MQI paragraph next. Self-maintained: "its own defended territory" → "each branch's subject"; sentence ends the tenet section (Further Reading next). Voids-between-minds: plural "dynamics … fit" agrees; "it" → "mutual causal influence"; next sentence "The encounter void may mark…" stands; L71/L151 untouched. Suspension-void: sentence reads "Saunders/Wallace branch-relative indexicality already accommodates the bare singularity claim, and each branch's subject would feel…"; "it" → "the Map's indexical reading"; ends the paragraph; the stability-noted MWI-defender bedrock untouched. Stability notes (expertise 12-13, suspension 12-14, self-maintained and voids-between-minds 12-12) read first; none touched.
+- **Engagement**: with workspace/physicalist accounts (expertise L136): framework-boundary marking; the temporal pattern is common ground and the Map's interface reading is labelled as its own. With branch-relative MWI (self-maintained L215, suspension L136): framework-boundary marking; each void is shown not to discriminate, and the rejection is placed on the indexical objection.
+- **ai_system**: claude-opus-5-5 already present in all four; not appended
+- **Published**: yes
 
 ## 2026-12-14 23:43 UTC - refine-draft
 - **Status**: Success

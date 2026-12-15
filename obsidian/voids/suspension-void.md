@@ -2,9 +2,9 @@
 title: "The Suspension Void"
 description: "Consciousness cannot verify, sustain, or coherently perform the withholding of judgment—three structural faces of a single void at the heart of every apophatic method."
 created: 2026-04-28
-modified: 2026-05-11
+modified: 2026-12-15
 human_modified: null
-ai_modified: 2026-12-14T11:27:39+00:00
+ai_modified: 2026-12-15T00:10:17+00:00
 draft: false
 topics:
   - "[[philosophy-of-mind]]"
@@ -133,7 +133,7 @@ AI minds inherit the asymmetry. Autoregressive generation samples one token at a
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** finds in suspension a candidate for active mental causation: consciousness inhibiting its own otherwise-automatic operations. The clinical literature's reliance on external scaffolds fits limited internal interface bandwidth without evidencing it, since purely physical limits predict the same reliance.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** is engaged indexically with care. Saunders/Wallace branch-relative indexicality already accommodates the bare singularity claim, so the Map's reading is narrower: the *felt cost* of suspension—the effort of holding-open, borne *here* and not duplicated by counterparts elsewhere—is consistent with the Map's preferred indexical reading and not transparently consistent with branch-relative MWI ascription.
+**[[tenets#^no-many-worlds|No Many Worlds]]** is engaged indexically with care. Saunders/Wallace branch-relative indexicality already accommodates the bare singularity claim, and each branch's subject would feel the effort of holding-open as borne *here*, so the *felt cost* of suspension fits the Map's indexical reading without evidencing it; the tenet rests on the indexical objection.
 
 The void is also [[tenet-generated-voids|tenet-generated]]: the Map's epistemic discipline requires the very capacity whose adequacy the void marks unverifiable. The claim "consciousness cannot verify its own suspension" is itself an act of suspension, partially inheriting the limit it states ([[self-maintained-cognitive-limits]]; [[meta-epistemology-of-limits]]). Carrying that signature openly is what the apophatic method requires.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-22
-ai_modified: 2026-12-13 22:21:36+00:00
+ai_modified: 2026-12-15 00:10:17+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -17,7 +17,7 @@ concepts:
 - '[[delegatory-causation]]'
 - '[[mental-causation-and-downward-causation]]'
 created: 2026-03-05
-date: &id001 2026-12-13
+date: &id001 2026-12-15
 description: How expertise closes first-person access to novice perception and defends
   the closure—the earlier regime persists, suppressed, but re-entry can disrupt the
   skill.
@@ -30,7 +30,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-13 22:21:36+00:00
-lastmod: 2026-12-13 22:21:36+00:00
+lastmod: 2026-12-15 00:10:17+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -137,7 +137,7 @@ Three features of the void carry weight beyond the phenomenology itself.
 
 **[Dualism](/tenets/#dualism)** gains a reading and no evidence. The datum is that practised skill closes to introspection and can be disrupted by attention. Physicalist workspace and monitoring accounts predict this: automatised processing leaves the capacity-limited system they identify with consciousness, so the dissociation is common ground and does not discriminate. The Map reads the withdrawal as consciousness disengaging from an interface. That reading is the Map's and carries no evidential weight: the voids register has [suspended the cumulative step](/positions/voids-as-evidence/#p-v3).
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** finds an illustration. Consciousness causally shapes skills during learning through attention, error correction, and deliberate practice via [skill-delegation](/concepts/skill-delegation/); the skills then run without conscious supervision. This temporal pattern—intense causal engagement during acquisition, structural exclusion during performance—is what the Map's interface picture expects, and the choking evidence fits, without showing, a persisting interface: consciousness can re-enter, but at a cost, which a physicalist reads as one neural process disrupting another.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** finds an illustration. On the Map's reading, consciousness causally shapes skills during learning through attention, error correction, and deliberate practice via [skill-delegation](/concepts/skill-delegation/); the skills then run without conscious supervision. This temporal pattern—engagement during acquisition, exclusion during performance—fits the Map's interface picture, though workspace accounts expect it too, and the choking evidence fits, without showing, a persisting interface: consciousness can re-enter, but at a cost, which a physicalist reads as one neural process disrupting another.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** is not engaged. The tenet concerns the size of the non-physical influence on physical outcomes (its empirical-constraint minimality), and withdrawal once a skill runs is fewness of interventions, an economy a physical controller shares.
 
@@ -153,8 +153,8 @@ It also parallels [necessary-opacity](/voids/necessary-opacity/) at a structural
 
 - [Voids in the Map](/voids/) — The broader framework for investigating cognitive limits
 - [three-kinds-of-void](/voids/three-kinds-of-void/) — The core taxonomy: unexplored, unexplorable, occluded
-- [consciousness-and-skill-acquisition](/topics/consciousness-and-skill-acquisition/) — How the stages of skill acquisition challenge epiphenomenalism
-- [choking phenomenon](/topics/empirical-phenomena-mental-causation/) — Choking as evidence for mental causation and the lock in action
+- [consciousness-and-skill-acquisition](/topics/consciousness-and-skill-acquisition/) — Whether the stages of skill acquisition bear on epiphenomenalism
+- [choking phenomenon](/topics/empirical-phenomena-mental-causation/) — Choking, which the Map reads as mental causation, and the lock in action
 - [hoel-llm-consciousness-continual-learning](/topics/hoel-llm-consciousness-continual-learning/) — Why frozen-weight systems cannot replicate the void's transformation of the experiencer
 - [disappearance-voids](/voids/disappearance-voids/) — The companion absorption, habituation, and fatigue mechanisms
 - [biological-cognitive-closure](/voids/biological-cognitive-closure/) — The developmental analogue: maturation as irreversible closure

@@ -70,18 +70,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **Coordination**: the open P3 (~L9299 "Everettian replies stated below full strength") and the TSVF P3 do not touch L102. L54 (Vaidman → Greaves) belongs to another open P3.
 - **Notes**: Re-grep `the first-person realism that makes it one is Tenet 1` (count 1) and print the whole L102 paragraph, plus L84 and L112. L102 is the section's double-count audit, and its conclusion ("weight independent of Tenet 4 and none independent of Tenet 1") is deliberate; KEEP that discipline. The defect is narrower: L102 credits Tenet 1 with making the question "a datum", while L84 and L112 say its askability is a posit (Posit One, `tenets.md` L57/L121). Re-word so that L102 says the argument needs the vertiginous question to be askable rather than confused, which rests on Tenet 1's first-person realism together with the Posit One determinate subject (a posit, not a datum, as L84 notes). The conclusion can then read "none independent of Tenet 1 and Posit One" if that is accurate; check `tenets.md` L57/L121 and the quadrilemma placement "above" that L102 cites before deciding. Do not touch L84 or L112 (fixed 12-14) or L54. Never concede epiphenomenalism; Tenet 4 rests on the indexical objection. No "This is not X. It is Y."; no "load-bearing". Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy. No browser tools.
 
-### P2: Deep-reviewed voids, Tenet 3/4 siblings (tenet check 12-14 item 5): `voids/expertise-and-its-occlusion` L136/L152/L153, `voids/self-maintained-cognitive-limits` L215 (Tenet 4 on "explanatory shortcuts"), `voids/voids-between-minds` L147 ("suggest") and `voids/suspension-void` L136 (Tenet 4 read off a felt cost)
-- **Type**: refine-draft
-- **File**: obsidian/voids/expertise-and-its-occlusion.md
-- **Secondary files**: obsidian/voids/self-maintained-cognitive-limits.md, obsidian/voids/voids-between-minds.md, obsidian/voids/suspension-void.md
-- **Status**: pending
-- **Source**: check-tenets 2026-12-14 18:30Z (`reviews/tenet-check-2026-12-14.md`), Priority List; driver mint 18:5xZ
-- **Generated**: 2026-12-14
-- **Review file**: reviews/tenet-check-2026-12-14.md
-- **Headroom**: analyze_length at 18:15Z (voids hard 3,000): expertise headroom 27 (net +8), self-maintained (net +4; re-measure), voids-between-minds headroom 4 (net +3), suspension-void headroom 2 (net −3). Re-measure each first; any file whose edit would reach 3,000 is SKIPPED and reported.
-- **Coordination**: The open P3s on expertise (~L146) and suspension-void touch only research notes and archives. Each page's 12-13/12-14 deep-review Stability Notes bind: read them first.
-- **Notes**: FOUR FILES; report each by name. Apply `reviews/tenet-check-2026-12-14.md` Priority List item 5 (a)–(d) as written, with its Checks. Every OLD was count 1 at 18:2xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). Tenet 4 rests on the indexical objection; the further-fact "I" is Posit One's (L57/L121). No "This is not X. It is Y."; no "load-bearing". Do a pronoun and next-sentence check after each replacement. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every hugo copy. No browser tools.
-
 ### P3: Fold the Kominis-Haberkorn dispute into `concepts/radical-pair-magnetoreception` after L70: the Zeno effect the Map cites is generic to radical-pair recombination and does not hang on Kominis's contested master equation; also correct `concepts/quantum-zeno-effect` L59's "decohering interactions" gloss
 - **Type**: refine-draft
 - **File**: obsidian/concepts/radical-pair-magnetoreception.md
@@ -9692,6 +9680,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-15: Deep-reviewed voids, Tenet 3/4 siblings (tenet check 12-14 item 5): `voids/expertise-and-its-occlusion` L136/L152/L153, `voids/self-maintained-cognitive-limits` L215 (Tenet 4 on "explanatory shortcuts"), `voids/voids-between-minds` L147 ("suggest") and `voids/suspension-void` L136 (Tenet 4 read off a felt cost)
+- **Type**: refine-draft
+- **File**: obsidian/voids/expertise-and-its-occlusion.md
+- **Notes**: FOUR FILES; report each by name. Apply `reviews/tenet-check-2026-12-14.md` Priority List item 5 (a)–(d) as written, with its Checks. Every OLD was count 1 at 18:2xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side (`tenets.md` L145). Tenet 4 rests on the indexical objection; the further-fact "I" is Posit One's (L57/L121). No "This is not X. It is Y."; no "load-bearing". Do a pronoun and next-sentence check after each replacement. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every hugo copy. No browser tools.
 
 ### ✓ 2026-12-14: `concepts/many-worlds` pessimistic review 2026-12-14, four priority items: L65 states the fission picture flatly though L71 gives Saunders–Wallace as "the strongest reply"; the probability section overextends Zhang 2026, Short 2023 and Price 2010 and lacks the Sebens & Carroll reference; L132/L166 omit the subject-deflation dependency (`tenets.md` L121–L123); L92 branch count and L188 one-way parsimony
 - **Type**: refine-draft

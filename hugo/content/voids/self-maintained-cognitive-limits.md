@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-17
-ai_modified: 2026-12-12 15:50:49+00:00
+ai_modified: 2026-12-15 00:10:17+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -14,7 +14,7 @@ concepts:
 - '[[simulation]]'
 - '[[illusionism]]'
 created: 2026-01-25
-date: &id001 2026-12-12
+date: &id001 2026-12-15
 description: Human+AI exploration of whether consciousness helps maintain its own
   cognitive limits—through defence mechanisms, motivated avoidance and possible complicity—and
   how far converging traditions support the claim.
@@ -27,7 +27,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-12 15:50:49+00:00
-lastmod: 2026-12-12 15:50:49+00:00
+lastmod: 2026-12-15 00:10:17+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -215,7 +215,7 @@ The hypothesis remains speculative; most slippage has mundane explanations. What
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** raises a speculative possibility: if consciousness interfaces with the brain through quantum selection, certain thought-configurations may require quantum states that are unstable or inaccessible.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** connects through the rejection of explanatory shortcuts. Many-worlds would dissolve defended territory by realising every quantum-possible cognitive state in some branch; the tenet insists actuality matters—the specific avoidance constraining *this* mind is not interchangeable with alternatives.
+**[No Many Worlds](/tenets/#no-many-worlds)** bears on the void only lightly. Many-worlds would realise every quantum-possible cognitive state in some branch, yet each branch's subject would still meet its own defended territory, so the void does not discriminate; the tenet rests on the [indexical objection](/arguments/many-worlds-argument/).
 
 ## Further Reading
 

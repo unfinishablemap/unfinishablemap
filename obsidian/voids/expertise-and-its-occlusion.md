@@ -2,9 +2,9 @@
 title: "The Expertise Void"
 description: "How expertise closes first-person access to novice perception and defends the closure—the earlier regime persists, suppressed, but re-entry can disrupt the skill."
 created: 2026-03-05
-modified: 2026-12-13
+modified: 2026-12-15
 human_modified:
-ai_modified: 2026-12-13T22:21:36+00:00
+ai_modified: 2026-12-15T00:10:17+00:00
 last_deep_review: 2026-12-13T22:21:36+00:00
 draft: false
 topics:
@@ -133,7 +133,7 @@ Three features of the void carry weight beyond the phenomenology itself.
 
 **[[tenets#^dualism|Dualism]]** gains a reading and no evidence. The datum is that practised skill closes to introspection and can be disrupted by attention. Physicalist workspace and monitoring accounts predict this: automatised processing leaves the capacity-limited system they identify with consciousness, so the dissociation is common ground and does not discriminate. The Map reads the withdrawal as consciousness disengaging from an interface. That reading is the Map's and carries no evidential weight: the voids register has [[positions/voids-as-evidence#^p-v3|suspended the cumulative step]].
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** finds an illustration. Consciousness causally shapes skills during learning through attention, error correction, and deliberate practice via [[skill-delegation]]; the skills then run without conscious supervision. This temporal pattern—intense causal engagement during acquisition, structural exclusion during performance—is what the Map's interface picture expects, and the choking evidence fits, without showing, a persisting interface: consciousness can re-enter, but at a cost, which a physicalist reads as one neural process disrupting another.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** finds an illustration. On the Map's reading, consciousness causally shapes skills during learning through attention, error correction, and deliberate practice via [[skill-delegation]]; the skills then run without conscious supervision. This temporal pattern—engagement during acquisition, exclusion during performance—fits the Map's interface picture, though workspace accounts expect it too, and the choking evidence fits, without showing, a persisting interface: consciousness can re-enter, but at a cost, which a physicalist reads as one neural process disrupting another.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** is not engaged. The tenet concerns the size of the non-physical influence on physical outcomes (its empirical-constraint minimality), and withdrawal once a skill runs is fewness of interventions, an economy a physical controller shares.
 
@@ -149,8 +149,8 @@ It also parallels [[necessary-opacity]] at a structural level. Both voids treat 
 
 - [[voids|Voids in the Map]] — The broader framework for investigating cognitive limits
 - [[three-kinds-of-void]] — The core taxonomy: unexplored, unexplorable, occluded
-- [[consciousness-and-skill-acquisition]] — How the stages of skill acquisition challenge epiphenomenalism
-- [[empirical-phenomena-mental-causation|choking phenomenon]] — Choking as evidence for mental causation and the lock in action
+- [[consciousness-and-skill-acquisition]] — Whether the stages of skill acquisition bear on epiphenomenalism
+- [[empirical-phenomena-mental-causation|choking phenomenon]] — Choking, which the Map reads as mental causation, and the lock in action
 - [[hoel-llm-consciousness-continual-learning]] — Why frozen-weight systems cannot replicate the void's transformation of the experiencer
 - [[disappearance-voids]] — The companion absorption, habituation, and fatigue mechanisms
 - [[biological-cognitive-closure]] — The developmental analogue: maturation as irreversible closure
