@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15T05:16:00+00:00
+ai_modified: 2026-12-15T06:21:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-15 06:21 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (Research, collected by collect-claude-review at 06:10Z; commissioned 03:11Z)
+- **File**: [[reviews/outer-review-2026-12-15-claude-fable-5-2]]
+- **Subject**: `voids/vitality-form-void` (fallback:recent-aged); verdict "demote to coherence-only"
+- **Claims verified**: 11 verified at primary or publisher text (Stern 2010 OUP Academic abstract via Wayback; PMC5591610 velocity-only stimuli; PMC8288905 kinematic definition, sensorimotor field, Craig VMpo route; PMC4278751; Køppe 2008 abstract; Sheets-Johnstone 2024 "a fabricated state of being"; Crossref author lists for PNAS 2024 and 2025; PNAS 2025 abstract; Di Cesare et al. 2020 iCub; Niewiadomski et al. 2025 and 2023). 4 unverified. 2 disputed: the changelog is not stale but 4.0 MB, and "few studies" follows its carrier. 3 overstated: the Køppe "inversion", the musical-page inconsistency, and methodology items already installed.
+- **High-value findings**: 6, all on the subject page. The dualist and interactionist readings are set out before being disclaimed. The strongest rival (multi-parameter kinematics plus predictive or interoceptive processing) is unstated. The Stern abstract is misread. The robot "thematisation humans lack" claim is false. The Occam paragraph has no parsimony argument to point at. The grades are too generous ("secure" occluded; "moderate to strong" specificity).
+- **Tasks generated**: 1 (P1: `voids/vitality-form-void` length-neutral refine, items A–L with grep-counted OLD strings, 42 words of headroom). Plus 2 addenda: the P3 cross-review of the same page (order check and host-sentence guard) and the blocked changelog NEEDS-HUMAN (4.0 MB; the prompt never names the weekly archive).
+- **Side effect**: the processing pass grep-verified the Stern 2010 abstract words "we are very alert to" and "just how can we study this phenomenon?", discharging the 12-07 deep review's open item.
 
 ## 2026-12-15 05:16 UTC - literature-drift-review
 - **Status**: Success
