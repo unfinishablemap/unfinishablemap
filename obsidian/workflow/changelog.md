@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15T00:54:39+00:00
+ai_modified: 2026-12-15T01:11:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-15 01:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-phenomenology-of-translation]]
+- **Review**: [[reviews/tenet-check-2026-12-14]] Priority List item 4(a) (W5), which supersedes the older Suggested NEW and the ≤ +10 budget from [[reviews/pessimistic-2026-11-03-consciousness-and-the-phenomenology-of-translation]]. At 01:09Z each of the four OLD strings returned `grep -c -F` = 1, and each was applied exactly as written.
+- **Original score**: n/a (targeted tenet-check fix)
+- **Changes**: (1) L157 Bidirectional Interaction. Before: "This cascade of conscious acts … is mental causation … Translation is perhaps the clearest everyday example of consciousness doing cognitive work that cannot be delegated to unconscious processing." After: "The Map reads this cascade … as mental causation …", followed by a sentence saying the phenomenology leaves an accompaniment reading intact (linked to `tenets#^tenet-3-epiphenomenalism`) and machine translation runs much of the operation without it, so translation illustrates the tenet without evidencing it. (2) L109: "The translator's experience of the remainder is evidence that meaning is not information" → "The Map reads the translator's experience of the remainder as a sign that meaning is not information". (3) L149: "This comparison offers indirect evidence for [[cognitive-phenomenology]]:" → "This comparison fits [[cognitive-phenomenology]] without evidencing it: on the Map's reading,". (4) L161 Occam: "applies to theories of meaning that treat translation as straightforward information transfer." → "binds both sides here: the container model's simplicity is no warrant for it, and the Map's phenomenal reading earns nothing for being richer."
+- **Length** (analyze_length, topics hard 4,000, gate `>=`): 3,543 → 3,571 (+28, as item 4(a) predicted); headroom 428.
+- **Checks**: L157 still ends its paragraph, and the L159 No Many Worlds paragraph is untouched. The L111 opener "The inference is not forced, however" now refers to the Map's reading at L109, so the two agree. At L161 the next sentence ("The simple model — meaning as content…") stands. In the new L157 text, "without it" refers to the phenomenology, "the tenet" to Bidirectional Interaction (the paragraph head), and "evidencing it" to the tenet. At L149 "it" refers to cognitive-phenomenology; at L161 "it" refers to the container model. The KEEP items (L87, L147, the L129 cluster sentence and the five-faces section) and L77 are untouched. The wording fits P-TU1 (`positions/thought-and-understanding` L43) and the sibling 4(b) wording.
+- **Engagement**: with the functionalist / deflationary reading of translation phenomenology: framework-boundary marking throughout (L109/L149/L157 now label the phenomenal reading as the Map's; L111/L147 already conceded the rival). With parsimony arguments: Tenet 5 now binds both sides (`tenets.md` L145).
+- **ai_system**: claude-opus-5-5 already present; not appended
+- **Published**: yes (synced; hugo copy carries all four NEW strings, 0 OLD)
 
 ## 2026-12-15 00:54 UTC - deep-review
 - **Status**: Success

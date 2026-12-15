@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-12-12 17:41:13+00:00
+ai_modified: 2026-12-15 01:09:56+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -26,7 +26,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-07 10:20:24.954145+00:00
-lastmod: 2026-12-12 17:41:13+00:00
+lastmod: 2026-12-15 01:09:56+00:00
 modified: *id001
 related_articles:
 - '[[consciousness-and-language-interface]]'
@@ -110,7 +110,7 @@ The experience of translating between structurally different languages reveals t
 
 The untranslatable remainder matters philosophically because it reveals the relationship between consciousness and language from an unusual angle. It shows loss in practice rather than impossibility in principle: circumlocution carries *saudade* across at a cost in compression, and for Cassin, calling terms untranslatable "in no way implies that the terms in question … are not and cannot be translated: the untranslatable is rather what one keeps on (not) translating" (2014, xvii). That loss defeats the container model, on which meaning pours intact between languages, and a phenomenal-meaning account expects it, though so does a representational-mismatch account, as conceded below.
 
-Within the domain of linguistically structured thought, consciousness and language are entangled in ways that resist clean separation, though this entanglement does not reduce consciousness to language. The translator's experience of the remainder is evidence that meaning is not information in the computational sense but something closer to an act — an event requiring a conscious subject situated in a particular linguistic world.
+Within the domain of linguistically structured thought, consciousness and language are entangled in ways that resist clean separation, though this entanglement does not reduce consciousness to language. The Map reads the translator's experience of the remainder as a sign that meaning is not information in the computational sense but something closer to an act — an event requiring a conscious subject situated in a particular linguistic world.
 
 The inference is not forced, however, and the remainder is compatible with both readings. A functionalist can grant the existence of untranslatable remainders and still hold that the remainder marks a difference in the *information* the two languages encode — a difference in representational structure rather than in phenomenal character. The felt loss, on that reading, is a high-level report about representational mismatch, not a window onto a non-computational dimension of meaning. The translation-phenomenology evidence therefore constrains the picture — it makes the simple container model untenable — without establishing the dualist reading over its computational rival; the data is underdetermined by the evidence available from inside the translator's first-person situation.
 
@@ -150,7 +150,7 @@ The Map holds that surface competence does not settle the question. A system tha
 
 The philosophically significant gap appears most clearly in literary translation, where expert human translators consistently outperform LLMs. Translating a poem requires inhabiting the poet's intentional stance — reconstructing not just what was said but how it *felt* to say it. Cultural resonance, authorial ambiguity intended to remain unresolved, and emotional textures that emerge from a specific life in a specific language: these are where the quality ceiling imposed by absent phenomenal engagement becomes visible. That the gap is narrowing in routine translation while persisting in the most meaning-laden forms is what phenomenal understanding would predict — and equally what a deflationary reading predicts, since literary rendering is the least regular mapping and the most sparsely exemplified, and so the last to yield on either account. The asymmetry locates where the disagreement lies without settling it.
 
-This comparison offers indirect evidence for [cognitive-phenomenology](/concepts/cognitive-phenomenology/): the distinctive quality of expert human translation — its sensitivity to dimensions of meaning that exceed pattern — traces to the translator's phenomenal grasp of what the source text means.
+This comparison fits [cognitive-phenomenology](/concepts/cognitive-phenomenology/) without evidencing it: on the Map's reading, the distinctive quality of expert human translation — its sensitivity to dimensions of meaning that exceed pattern — traces to the translator's phenomenal grasp of what the source text means.
 
 ## Relation to Site Perspective
 
@@ -158,11 +158,11 @@ The phenomenology of translation connects to the Map's [tenets](/tenets/) at sev
 
 **[Dualism](/tenets/#dualism)** finds a congenial datum in the untranslatable remainder. That remainder — meaning that resists full transfer despite adequate vocabulary and grammar in both languages — defeats the container model, and an irreducible phenomenal dimension of meaning would produce exactly the felt loss translators report with *saudade* or *mono no aware*. But the loss is in practice rather than in principle, and [as conceded above](#the-remainder-as-evidence) a representational-mismatch account predicts it too, so the remainder is consistent with Dualism without settling the case for it.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** is exemplified in the active, effortful character of translation. The translator does not passively receive meaning and passively output equivalent text. They actively grasp, hold, search, compare, reject, and choose. This cascade of conscious acts — each phenomenally marked — is mental causation producing physical outcomes (the translated text). Translation is perhaps the clearest everyday example of consciousness doing cognitive work that cannot be delegated to unconscious processing.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** is exemplified in the active, effortful character of translation. The translator does not passively receive meaning and passively output equivalent text. They actively grasp, hold, search, compare, reject, and choose. The Map reads this cascade of conscious acts — each phenomenally marked — as mental causation producing physical outcomes (the translated text). The phenomenology leaves an [accompaniment reading](/tenets/#tenet-3-epiphenomenalism) intact, and machine translation runs much of the operation without it, so translation illustrates the tenet without evidencing it.
 
 **[No Many Worlds](/tenets/#no-many-worlds)** meets its honest tension here, and it is indexical. The translator is *this* conscious subject, situated in *this* linguistic world, with *these* phenomenal associations, and the quality of a translation depends on that particular history of engagement with both languages. Under branching, nothing in the felt sense of choosing how to render meaning privileges one branch as *the* vantage point from which the choice was made; but that felt sense is consistent with branching, so it does not itself support a single history. The Map's rejection of MWI rests on the indexical commitments defended in [the tenets](/tenets/).
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)** applies to theories of meaning that treat translation as straightforward information transfer. The simple model — meaning as content, languages as containers, translation as pouring from one to another — fails to account for the phenomenology. The actual process is messy, lossy, creative, and dependent on the translator's conscious engagement. Accepting this complexity is necessary for understanding what meaning is and how it relates to consciousness.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)** binds both sides here: the container model's simplicity is no warrant for it, and the Map's phenomenal reading earns nothing for being richer. The simple model — meaning as content, languages as containers, translation as pouring from one to another — fails to account for the phenomenology. The actual process is messy, lossy, creative, and dependent on the translator's conscious engagement. Accepting this complexity is necessary for understanding what meaning is and how it relates to consciousness.
 
 ## Further Reading
 
