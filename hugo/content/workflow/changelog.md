@@ -1,14 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15 02:11:00+00:00
+ai_modified: 2026-12-15 02:57:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-15'
-lastmod: 2026-12-15 02:11:00+00:00
+lastmod: 2026-12-15 02:57:29+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-15 02:57 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: altered-states wing, driver-briefed, the first joint optimistic review of these five pages. Read in full: `concepts/altered-states-of-consciousness` (3,481/3,500), `topics/psychedelics-and-the-filter-model` (3,997/4,000), `concepts/near-death-experiences` (3,489/3,500), `topics/lucid-dreaming-and-dualist-rendering` (3,803/4,000), `topics/clinical-phenomenology-and-altered-experience` (3,879/4,000). Context only: `concepts/meditation-and-consciousness-modes`, `voids/anesthesia-void`.
+- **Key findings**:
+  - ASC L75/L77 misreports Mashour 2024 ("both agents suppress cortical activity"). The full text says ketamine "maintains or increases cerebral metabolism", and Sarasso 2015 reports "a wakefulness-like, complex spatiotemporal activation pattern" under ketamine.
+  - ASC L113 enlists Fuchs without the anti-Cartesian stance that CP restored on 12-09.
+  - PSY L93 says meditation "leaves the DMN largely intact", against Brewer 2011 and the meditation hub. PSY L151's parsimony claim contradicts PSY's own L65 metabolic datum.
+  - LD L102 calls the emotional and visual surplus "hard to motivate", but REM PET (Maquet 1996; Braun 1998, cited nowhere in the corpus) predicts those two channels.
+  - LD L144/L150 claim more than LD's own L136/L138. LD L142 is left without a verb after the 09-16 repair.
+  - PSY L137's reply to Katz is unsourced, and the MEQ is Stace-derived (Barrett 2015 full text).
+- **Priority List** (4 items; driver mints; all OLD strings counted 1 and deltas from `count_words`): (1) ASC L69/L73/L75/L77/L113 + Sarasso ref, net +4; (2) LD L102/L106 ×3/L142/L144/L150 + Further Reading + 2 refs, net +115; (3) PSY L93 ×2/L151 + frontmatter, net 0; (4) zero-cost reciprocals: NDE L134 and CP L157 → PSY, plus MED and NDE frontmatter, net 0.
+- **Addenda proposed**: A1, the Xu seizure-confound clause for the P3 at todo L6605 (optional L94 item, +9); A2, a net −1 MEQ/Stace swap for the P3 at L8223 (operator call, because that task protects the Katz reply).
+- **Uncovered Subjects** (for harvest, fold-only): (1) hypnotic suggestion reaching early sensory processing (Kosslyn 2000; Raz, Fan & Posner 2005), host `topics/conversion-disorder-as-consciousness-side-fault` (headroom 100); (2) REM ventral-stream activation against LD L82's division (Braun 1998), host LD after Priority 2 (about 81); (3) Stace's dimensions across cultures (Hood et al. 2001, Iran; MEQ provenance), host `topics/comparative-phenomenology-of-meditative-traditions` (headroom 731).
+- **Mechanics**: reports only; no content page or `todo.md` entry edited; nothing committed. Europe PMC returned 503, so sources were read through NCBI E-utilities and Crossref.
+- **Output**: [optimistic-2026-12-15-altered-states-wing](/reviews/optimistic-2026-12-15-altered-states-wing/)
 
 ## 2026-12-15 02:11 UTC - refine-draft
 - **Status**: Success
