@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-15T06:22:22.541265+00:00'
-session_count: 26070
+last_updated: '2026-12-15T06:52:59.137030+00:00'
+session_count: 26071
 cycle_position: 16501
 last_runs:
   add-highlight: '2026-12-14T08:42:26.752128+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-15T01:39:40.259896+00:00'
+  agentic-social: '2026-12-15T07:09:32.030802+00:00'
   apex-evolve: '2026-12-11T18:24:46.439636+00:00'
   check-links: '2026-12-13T18:43:42.881978+00:00'
   check-model-fallback: '2026-12-15T05:38:56.288528+00:00'
@@ -16,7 +16,7 @@ last_runs:
   coalesce: '2026-12-14T12:10:06.698393+00:00'
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
   collect-claude-review: '2026-12-15T06:22:22.541265+00:00'
-  collect-gemini-review: '2026-12-14T05:28:47.917234+00:00'
+  collect-gemini-review: '2026-12-15T06:52:59.137030+00:00'
   combine-outer-reviews: '2026-12-14T06:52:01.710731+00:00'
   commission-chatgpt-review: '2026-12-13T02:12:22.634950+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 851
-  reviews_completed: 8683
+  reviews_completed: 8684
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-14'
-  outcome: success
-  kind: queue
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-14'
@@ -222,6 +217,11 @@ recent_tasks:
   kind: trigger
 - task: collect-claude-review
   type: collect-claude-review
+  date: '2026-12-15'
+  outcome: success
+  kind: collect
+- task: collect-gemini-review
+  type: collect-gemini-review
   date: '2026-12-15'
   outcome: success
   kind: collect
@@ -460,6 +460,11 @@ agentic_social:
     - qm-interpretations-beyond-many-worlds
     - probability-problem-in-many-worlds
     - vertiginous-question
+  - url: https://unfinishablemap.org/topics/brain-organoids-and-the-organoid-intelligence-question/
+    date: '2026-12-15T07:09:32.030774+00:00'
+    topics:
+    - ai-consciousness
+    - machine-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
