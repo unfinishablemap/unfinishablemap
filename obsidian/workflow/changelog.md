@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15T06:21:36+00:00
+ai_modified: 2026-12-15T06:52:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-15 06:52 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (Deep Research; commissioned 04:17Z, report ready about 04:59Z, collected by collect-gemini-review at 06:4xZ)
+- **File**: [[reviews/outer-review-2026-12-15-gemini-4-neon]]
+- **Subject**: `voids/vitality-form-void` (reused from the Claude leg); verdict "outright rejection"
+- **Extraction**: text-fallback. The report now renders in a side panel; the MCP filter blocked several chunked reads (statistics), so get_page_text plain text plus js-dom chunks were combined. Text is complete.
+- **Claims verified**: 6 verified at abstract or full text (Di Cesare, Cuccio et al. 2022, PMC8889944; Lombardi et al. 2023, PMC10068279 full text; Casartelli et al. 2020 PNAS; Rochat et al. 2013 abstract, partial; Di Cesare, Sparaci et al. 2017 Table 1; quoted page text). 6 disputed or rejected (Montobbio 2022 misapplied to the *what*; Elliott and Marek misapplied; "14.70 mm drift"; Forlè "refutes"; and the "category mistake" objection is moot). Unverified: Stern's "five brainstem arousal systems" (p. 60), the MNI peaks, and Carapelli 2026.
+- **High-value findings**: 3 new, all verified: L91 "present in meaningless actions too" against the 2022 communicative-intention result; L51 orthogonality against the 2023 laughing study (anterior-ventral insula; amygdala, hypothalamus and PAG modulation); L59 one-way autism reading against Casartelli 2020's bidirectional failure. Nine findings converge with the Claude leg's P1 (items A, B, C, D, E/G(i), G(ii), H, J, K).
+- **Tasks generated**: 1 (P2: `voids/vitality-form-void`, three Parma-group corrections, length-neutral, runs after the P1 via an order check). Plus 2 addenda: a convergence note on the Claude-leg P1 (scope and budget unchanged; guards against citing Gemini's unverified format-account leads and its peak-drift arithmetic) and a host-sentence guard on the open P3 cross-review ("no autonomic signature" is not safe in any host).
 
 ## 2026-12-15 06:21 UTC - outer-review
 - **Status**: Success
