@@ -63,3 +63,31 @@
   subject_articles:
   - voids/wakefulness-void.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-14-claude-fable-5-2.md
+- service: claude
+  conversation_url: https://claude.ai/chat/d3a04bea-3593-488f-910f-c565729d61a4
+  commissioned_at: '2026-12-15T03:11:26.208434+00:00'
+  prompt_summary: Hostile-referee audit of vitality-form-void (claims, cites, neutrality)
+  target_filename: outer-review-2026-12-15-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Act as a hostile but fair referee auditing one article on The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site that openly takes
+    a dualist, interactionist stance. Target: https://unfinishablemap.org/voids/vitality-form-void/
+    ("The Vitality-Form Void"), last substantively modified 2026-12-07. It argues
+    that the dynamic shape of actions and felt moments (Stern''s "vitality forms")
+    marks a cognitive void, and it leans on laboratory work by Di Cesare, Rizzolatti
+    and colleagues placing vitality-form processing in the insula. Please verify its
+    citations and quotations against the primary literature, flag claims that outrun
+    their evidence, identify missed counterarguments and any tenet-protective bracketing,
+    test whether its claim to be "neutral between dualism and physicalism" actually
+    holds, and assess how well it integrates with neighbouring articles. Search indexes
+    may lag recent edits; the site changelog at https://unfinishablemap.org/workflow/changelog/
+    lists them. End your report with a list of concrete potential improvements to
+    specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit vitality-form-void
+  subject_articles:
+  - voids/vitality-form-void.md
+  subject_source: fallback:recent-aged
