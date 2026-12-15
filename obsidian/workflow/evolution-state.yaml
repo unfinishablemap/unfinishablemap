@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-15T04:18:03.805317+00:00'
-session_count: 26066
+last_updated: '2026-12-15T04:39:18.364161+00:00'
+session_count: 26067
 cycle_position: 16501
 last_runs:
   add-highlight: '2026-12-14T08:42:26.752128+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-15T00:56:24.809807+00:00'
   embed-videos: '2026-12-14T17:39:42.335762+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-14T21:38:59.038480+00:00'
+  harvest-research-subjects: '2026-12-15T04:39:18.364161+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-08T05:17:50.649140+00:00'
   optimistic-review: '2026-12-15T02:59:33.624846+00:00'
@@ -78,13 +78,12 @@ audit_triple:
     - organoid
     - predictive-processing
     - anaesthesia
-    clean_audits: 7
+    clean_audits: 8
     flagged_audits: 15
-    last_audit_date: '2026-12-08'
+    last_audit_date: '2026-12-15'
     median_year_lag_threshold: 5
     missing_citation_threshold: 2
     recently_audited:
-    - animal-consciousness
     - psychedelics-and-the-filter-model
     - quantum-biology-and-neural-consciousness
     - consciousness-and-integrated-information
@@ -99,7 +98,8 @@ audit_triple:
     - fish-sentience-and-the-teleost-pain-debate
     - neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition
     - bacterial-chemotaxis-and-minimal-biogenic-cognition
-    total_audits: 22
+    - animal-consciousness
+    total_audits: 23
   topic_concept_anchoring:
     run_every_n_cycles: 1
 convergence_targets:
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-14'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-14'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-15'
   outcome: success
   kind: commission
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-15'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/voids/tacit-integration-void/

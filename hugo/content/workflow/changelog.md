@@ -1,14 +1,54 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15 03:41:38+00:00
+ai_modified: 2026-12-15 05:16:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-15'
-lastmod: 2026-12-15 03:41:38+00:00
+lastmod: 2026-12-15 05:16:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-15 05:16 UTC - literature-drift-review
+- **Status**: Success
+- **Article**: [animal-consciousness](/topics/animal-consciousness/)
+- **Research area**: animal-consciousness
+- **Selection**:
+  - The skill's selector returned NO_CANDIDATE because all 14 matching `topics/` pages are on `recently_audited`. As on 12-01 and 12-08, the 30-day rule was applied from the audit commits. Pages audited within 30 days were excluded: ethics-invertebrate (11-17), fish-sentience (11-24), neuron-less (12-01) and bacterial (12-08). The driver also excluded plant-cognition (11-10), basal-bioelectric (10-27) and predictive-processing (10-13).
+  - Every remaining page is a re-audit, so candidates were ranked by last-audit date (the 12-01 rule). This page has the oldest audit, 2026-05-19, which is 210 days ago. The 12-01 and 12-08 runs both skipped it for length. Under that filter only four pages in the pool can ever be picked, so this page would never be re-audited. The driver brief allows a word-neutral remedy, so the length filter was not applied.
+  - `analyze_length` is 3,998 against a hard limit of 4,000 (gate `>=`), leaving 1 word of headroom. The split is 3,195 words of prose, 235 of Further Reading, 523 of References and 40 of video-embed boilerplate. `find_superlative_claims` returns 0.
+  - The literal oldest-`ai_modified` pick, cetacean-and-corvid (11-04), was audited 10-20, has 0 headroom and has an open citation P3. Its next neighbours have 10 words of headroom or are over the limit.
+- **Carry-over (05-19 audit)**: That audit's one missing paper, the *Science* "Evaluating animal consciousness" piece, is now installed as Andrews, Birch & Sebo 2025 (ref 13).
+- **Search**: One WebSearch, `animal consciousness sentience evidence review 2025 2026`. It returned:
+  - PMC11496166, which is Gutfreund 2024 (Europe PMC; already cited as ref 4);
+  - the SEP entry "Animal Consciousness" and its evidence supplement, in eight URL variants including the spr2026 and sum2026 archives.
+  No new peer-reviewed paper was returned.
+- **Median citation year**: 2022 (24 references; the canonical pre-2000 works Nagel 1974, James 1890 and Panksepp 1998 and the undated SEP entry are excluded). That is 4 years behind `ai_modified` 2026-11-26, against a threshold of 5, so check 1 does not fire. Counting all 27 dated references, the raw median is 2019, a lag of 7. The 05-19 run reported that raw figure.
+- **Recent papers found**: 0 peer-reviewed papers inside the 24-month window (2024-12-15 to 2026-12-15). The one in-window item is the SEP entry itself, substantively revised Tue 13 Jan 2026 by Michael Trestman, Jonathan Birch and Colin Allen (read from the live page header and copyright block). The page cites it as ref 8, though without authors or date.
+- **Missing topically-appropriate**: 0 counted, against a threshold of 2, so check 2 does not fire.
+- **Empirical-record currency**: Clean. The helper returns 0. By hand: L114's "the strongest skeptical counterpoint" is an evaluative claim, not a record, but see lead 1. L78's "605 as of August 2026" is a dated figure and is already owned by the open P3 at todo.md L6820.
+- **Leads (not counted; status in brackets)**:
+  1. **[verified-raw] Lau, H. (2024). "Premature declarations on animal consciousness hinder progress." *The Transmitter*, 18 November 2024.**
+     - doi:10.53053/bcou1212. Crossref gives author Hakwan Lau, year 2024, container *The Transmitter*, publisher Simons Foundation. The full text was read at thetransmitter.org via doi.org.
+     - It is not counted for two reasons: it is an opinion essay, not peer-reviewed, and it falls 27 days before the window opens. The 2026 SEP revision cites it as arguing that the New York Declaration "exaggerates the level of support for attributing phenomenal consciousness to mammals and birds".
+     - The corpus has 0 hits for `Premature declarations`, `The Transmitter` and `Lau (2024)`.
+     - Lau argues that the declaration's evidence concerns flexible behaviour, which blindsight shows can dissociate from phenomenal consciousness. In his words, "none of the evidence cited in support of the declaration unequivocally points to phenomenal consciousness rather than the general capacity to behave flexibly". On birds he writes that "it's not at all clear that 'strong scientific support' actually exists".
+     - He also says he would "like to believe that these animals are probably phenomenally conscious". His target is calibration, not denial.
+     - The essay bears on three places: L68 ("strongly supported for mammals and birds"), L114 (Gutfreund as "the strongest" skeptic) and L126 (the markers "were calibrated on the human case where the two travel together"). The blindsight dissociation is a human-case argument the page does not carry.
+     - It cuts toward the deflationary rival. Integrating it must not be read as a point for the Map, and must not be answered by treating the dissociation as decisive either way.
+  2. **[verified-raw] SEP 2026 revision, reference metadata.** Ref 8 should carry authors, edition and date: Trestman, Birch & Allen, substantive revision 2026-01-13. The page was created 2026-01-14, so it is unknown which edition it was drafted from. No DOI exists, so there is no Crossref record.
+  3. **[verified-raw] Panksepp calibration.** L152 says "Panksepp identified seven primary emotional systems". The SEP 2026 evidence supplement says he "made a sustained case for the existence of seven basic emotions in mammals". "Identified" is factive; "argued for" would be word-neutral or +1. The page's L154 already marks the inference to felt experience as contested.
+  4. **[verified-raw] Data for the open P3 at todo.md L6820 (New York Declaration signatory figures).** These were not acted on here.
+     - Lau, 18 Nov 2024: "more than 280 researchers (that number has since climbed to 480)".
+     - SEP 2026: "Over 500 scientists and philosophers signed the New York Declaration in the weeks following its launch."
+     - The two disagree with each other and with the P3's baseline of "39 names two days after launch".
+     - SEP, co-authored by Birch, one of the declaration's writers according to Lau, describes the signatories as "scientists and philosophers". The P3 tells its executor to replace that description.
+  5. **[verified-raw] Gutfreund 2024 at L114.** doi:10.3389/fpsyg.2024.1456403; Crossref gives Yoram Gutfreund, issued 2024-10-09, *Frontiers in Psychology* 15. The quote matches the Europe PMC full text, except that the in-quote "(David et al., 2011)" and the closing "and cannot be disregarded" are dropped without marking. The 07-11 deep review ruled it verbatim-faithful, and `concepts/standing-agnostic-challenge` carries the full form. This is noted as a nit, not re-opened.
+- **Outcome**: no-drift. None of the three checks fires. Leads 1–3 are completeness and calibration items, not literature-currency drift. Any remedy on this page must be word-neutral or name its trim, since headroom is 1.
+- **Task generated**: none. Leads 1–4 are passed to the driver.
+- **Counters**: Total 23, flagged 15, clean 8. The flag rate is 65.2%, inside the 20–80% window.
+- **Cost**: 1 WebSearch call. The Crossref and Europe PMC metadata calls and the SEP, Europe PMC and Transmitter primary-text reads fall outside the cost gate.
 
 ## 2026-12-15 03:41 UTC - refine-draft
 - **Status**: Success
