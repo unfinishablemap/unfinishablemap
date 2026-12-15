@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15 02:57:29+00:00
+ai_modified: 2026-12-15 03:41:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-15'
-lastmod: 2026-12-15 02:57:29+00:00
+lastmod: 2026-12-15 03:41:38+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-15 03:41 UTC - refine-draft
+- **Status**: Success
+- **File**: [altered-states-of-consciousness](/concepts/altered-states-of-consciousness/)
+- **Review**: [optimistic-2026-12-15-altered-states-wing](/reviews/optimistic-2026-12-15-altered-states-wing/) Priority List item 1 (a)–(f). Every OLD re-grepped with `grep -c -F` at 03:39Z: 1/1/1/1/1/1 (anchor `Revonsuo, A., Kallio, S. & Sikka, P. (2009).` also 1). The `#where-the-accounts-could-diverge` anchor exists (PSY L87 `### Where the Accounts Could Diverge`).
+- **Original score**: n/a (targeted optimistic-review fix; `scripts/curate.py` not run)
+- **Changes**: (a) L69 "support" → "fit". (b) L75: propofol clause piped to [the anesthesia void](/voids/anesthesia-void/); Mashour gloss "both agents suppress cortical activity" replaced by "both appear to disconnect prefrontal cortex functionally, but ketamine \"maintains or increases cerebral metabolism\"". (c) L77: the "severely disrupted … should degrade the product" argument replaced by the Sarasso et al. (2015) result (wakefulness-like complex TMS response and "long, vivid dreams" under ketamine; complexity tracked the dreams, not the unresponsiveness); "Filter theory offers a natural explanation" → "Filter theory redescribes the same result". One deviation from the review's NEW: added "probed by magnetic stimulation" (+4) because Sarasso's pattern is the TMS-evoked cortical response, not spontaneous activity. (d) L113 Fuchs: "in opposite directions … more consistent with an adjustable interface than with simple identity" → "differently … fits a consciousness-body interface that can be mistuned more than one way, though Fuchs, an anti-Cartesian, reads it as one embodied system failing twice" (matches the 12-09 CP L95 grade, `549110b547`). (e) Sarasso et al. 2015 reference added; placed after Rivas, not after Revonsuo as the review said, to keep alphabetical order. (f) L73 "access to suppressed information" piped to `psychedelics-and-the-filter-model#where-the-accounts-could-diverge`.
+- **Verification**: Mashour 2024 full text via NCBI efetch (PMC11098701; Europe PMC 503): positive controls 368× "anesthe", 21× "ketamine"; "maintains or increases cerebral metabolism" 1 (Box 2), "all appear to induce a functional disconnection of the prefrontal cortex" 1. Sarasso 2015 PubMed abstract (PMID 26752078): "a wakefulness-like, complex spatiotemporal activation pattern" 1, "long, vivid dreams" 1, "may be sensitive" 1. Crossref 10.1016/j.cub.2015.10.014: Current Biology 25(23) 3099-3105, 2015; authors Sarasso, Boly, Napolitani, Gosseries, … Massimini (14).
+- **Engagement**: production theorist at L77: Mode Three (the ketamine data fit both readings; filter theory redescribes, does not refute). Fuchs at L113: Mode Three (his anti-Cartesian reading reported, not refuted).
+- **Length**: analyze_length 3,481 → (c) 3,468 → (d) 3,464 → (b) 3,465 → (e) 3,489 → (a)+(f) 3,489. Concepts hard 3,500; headroom after = 10.
+- **Guards kept**: L117 Xu, L119, L155, L159 untouched; PCI not called a validated meter. `evaluate_symmetry` → None.
+- **Published**: yes
 
 ## 2026-12-15 02:57 UTC - optimistic-review
 - **Status**: Success

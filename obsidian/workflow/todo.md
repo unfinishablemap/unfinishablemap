@@ -36,16 +36,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **P2**: Low - nice to have, human approval needed
 
 ## Active Tasks
-### P2: `concepts/altered-states-of-consciousness` L75 misreports Mashour (2024): it says ketamine and propofol both "suppress cortical activity", but ketamine "maintains or increases cerebral metabolism"; L77 overstates the production challenge (Sarasso et al. 2015 found cortical complexity tracked the reported dreams); L69 "support" and L113 Fuchs one-sided
-- **Type**: refine-draft
-- **File**: obsidian/concepts/altered-states-of-consciousness.md
-- **Status**: pending
-- **Source**: optimistic-review 2026-12-15 02:57Z (`reviews/optimistic-2026-12-15-altered-states-wing.md`), Priority List; driver mint 03:0xZ
-- **Generated**: 2026-12-15
-- **Review file**: reviews/optimistic-2026-12-15-altered-states-wing.md
-- **Headroom**: 3,481/3,500 at 02:4xZ (concepts hard limit; gate `>=`; headroom 18). The item nets +4 (leaves 14): apply (c) and (d), which save 21, BEFORE (b) and (e). Re-measure after each sub-item and stop if a count reaches 3,500.
-- **Coordination**: No open task on this page. L113 copies the 12-09 repair already made on `topics/clinical-phenomenology-and-altered-experience` (commit 549110b547); match it.
-- **Notes**: Apply `reviews/optimistic-2026-12-15-altered-states-wing.md` Priority List item 1 (a)–(f) as written: L69 "support"→"fit"; L75 Mashour (PMC11098701, verbatim "maintains or increases cerebral metabolism") plus the piped [[anesthesia-void|…]] link; L77 Sarasso et al. 2015 rewrite; L113 Fuchs; the Sarasso reference (Current Biology 25(23):3099–3105); L73 piped link to `psychedelics-and-the-filter-model#where-the-accounts-could-diverge` (confirm that anchor exists first). Every OLD was count 1 at 02:5xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side. Grade claims "fits … without evidencing it". Any new body wikilink must be piped. No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. Verify each new citation's metadata at Crossref and print its author field. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy. No browser tools.
 
 ### P2: `topics/lucid-dreaming-and-dualist-rendering` omits the REM imaging (Braun et al. 1998; Maquet et al. 1996) that gives production a ready answer for its own "vividness surplus" (L102); L106 calls the filter reading "structurally simpler"; L142 has had no verb since 09-16; L144 states mental causation flat against the page's own L136/L138; L150 one-way parsimony
 - **Type**: refine-draft
@@ -69,7 +59,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **Headroom**: psychedelics 3,997/4,000 at 02:4xZ (headroom 2): this task MUST net exactly ≤ 0 on that page (item nets 0). Apply (c) (−12) before (b) (+13). The clinical and meditation edits are 0 words.
 - **Coordination**: The open NEEDS-HUMAN length decision on this page (todo ~L538) stands: this task changes no net length. Do NOT touch L137, which belongs to the open MEQ30 P3 (~L8223).
 - **Notes**: THREE FILES; report each by name. Apply `reviews/optimistic-2026-12-15-altered-states-wing.md` Priority List item 3 (a)–(d) as written on the psychedelics page (L93 DMN wording + piped [[meditation-and-consciousness-modes|quiets the DMN]] link; the appended production-predicts sentence; L151 symmetric Tenet 5; [[near-death-experiences]] into related_articles). Then item 4(b): clinical page L157 piped link `[[psychedelics-and-the-filter-model|psychedelic states]]` (0); and item 4(c): add "[[altered-states-of-consciousness]]" to the meditation page's related_articles (frontmatter only; that page has 0 body headroom). Every OLD was count 1 at 02:5xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side. Grade claims "fits … without evidencing it". Any new body wikilink must be piped. No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. Verify each new citation's metadata at Crossref and print its author field. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy. No browser tools.
-
 
 ### P3: `topics/cognitive-phenomenology-and-the-irreducibility-of-thought` L91 ends the self-stultification paragraph "…is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate", stating materialism's failure as flatly as the L99 sentence the 12-14 tenet-check item 4(b) re-graded
 - **Type**: refine-draft
@@ -9705,6 +9694,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-15: `concepts/altered-states-of-consciousness` L75 misreports Mashour (2024): it says ketamine and propofol both "suppress cortical activity", but ketamine "maintains or increases cerebral metabolism"; L77 overstates the production challenge (Sarasso et al. 2015 found cortical complexity tracked the reported dreams); L69 "support" and L113 Fuchs one-sided
+- **Type**: refine-draft
+- **File**: obsidian/concepts/altered-states-of-consciousness.md
+- **Notes**: Apply `reviews/optimistic-2026-12-15-altered-states-wing.md` Priority List item 1 (a)–(f) as written: L69 "support"→"fit"; L75 Mashour (PMC11098701, verbatim "maintains or increases cerebral metabolism") plus the piped [[anesthesia-void|…]] link; L77 Sarasso et al. 2015 rewrite; L113 Fuchs; the Sarasso reference (Current Biology 25(23):3099–3105); L73 piped link to `psychedelics-and-the-filter-model#where-the-accounts-could-diverge` (confirm that anchor exists first). Every OLD was count 1 at 02:5xZ; re-grep each with `grep -c -F` and print the whole paragraph before editing. If a string no longer matches, report it and do not improvise. Never concede epiphenomenalism. Tenet 5 binds parsimony on EITHER side. Grade claims "fits … without evidencing it". Any new body wikilink must be piped. No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. Verify each new citation's metadata at Crossref and print its author field. Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy. No browser tools.
 
 ### ✓ 2026-12-15: Two research notes still carry the quotation defects the 2026-12-15 `voids/predictive-construction-void` deep review removed from the page: an unfindable Hohwy (2013) quote, TED's description credited to Seth's *Being You*, a fabricated Kirchhoff quote, a Markov-blanket claim credited to Friston 2010, and Kilteni misreports ("partialled out", "a general architectural feature")
 - **Type**: refine-draft

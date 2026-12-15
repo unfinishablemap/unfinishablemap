@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-11-13 22:21:52+00:00
+ai_modified: 2026-12-15 03:41:13+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-27 18:40:00+00:00
-lastmod: 2026-11-13 22:21:52+00:00
+lastmod: 2026-12-15 03:41:13+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -69,15 +69,15 @@ The materialist interprets brain-consciousness correlations during ASCs as evide
 
 Filter vocabulary runs through this article and names only half of the interface. On the [filter-vs-interface distinction](/concepts/filter-vs-interface-distinction/), a filter is the *inbound* leg of a two-way coupling—the brain constraining what consciousness manifests—and the *outbound* leg is consciousness acting back on the brain; the two are supported separately, and a case is sorted by whether experience or expression changed. Sorted that way, nearly every state below is inbound: psychedelics, anaesthetic narrowing, psychiatric disruption, and near-death reports alter what is experienced while expression survives or is later restored. Ketamine's spared experience with severed access is the family's one clean outbound failure, and only the voluntary states—meditation, hypnosis, flow—put an outbound claim in play, on evidence that is still a report of what manifested. [The psychedelics article](/topics/psychedelics-and-the-filter-model/) sorts its own evidence body by body; here each state carries its leg.
 
-Several findings support the filter interpretation:
+Several findings fit the filter interpretation:
 
 **Expansion rather than distortion.** Psychedelics don't merely scramble perception—they often *expand* it. Users report insights, enhanced pattern recognition, and access to normally unconscious material. Aldous Huxley's "reducing valve" metaphor captures this: the brain normally constrains consciousness to action-relevant information; psychedelics loosen this constraint.
 
-A materialist objection holds that these "insights" are illusory—confabulations that merely *feel* profound without genuine epistemic value. A deeper version notes that psychedelics disrupt the very neural processes required for accurate introspection—how can we trust reports from compromised metacognitive systems? The response is partial. Psilocybin-assisted therapy shows lasting improvements in depression and anxiety that correlate with reported mystical-type experiences—a therapeutic outcome rather than verification that the insights are true—and the expansion hypothesis predicts their *selectivity*: not random confabulation but access to suppressed information (childhood memories, repressed patterns).
+A materialist objection holds that these "insights" are illusory—confabulations that merely *feel* profound without genuine epistemic value. A deeper version notes that psychedelics disrupt the very neural processes required for accurate introspection—how can we trust reports from compromised metacognitive systems? The response is partial. Psilocybin-assisted therapy shows lasting improvements in depression and anxiety that correlate with reported mystical-type experiences—a therapeutic outcome rather than verification that the insights are true—and the expansion hypothesis predicts their *selectivity*: not random confabulation but [access to suppressed information](/topics/psychedelics-and-the-filter-model/#where-the-accounts-could-diverge) (childhood memories, repressed patterns).
 
-**Identical outputs, divergent experiences.** Different anaesthetics (propofol vs. ketamine) can produce identical behavioural outputs—unresponsiveness, amnesia—while producing radically different conscious experiences. Ketamine preserves vivid experience despite behavioural unresponsiveness; propofol seems to eliminate experience entirely. Mashour (2024) reviews this asymmetry: both agents suppress cortical activity, but through different pathways with different phenomenal consequences.
+**Identical outputs, divergent experiences.** Different anaesthetics (propofol vs. ketamine) can produce identical behavioural outputs—unresponsiveness, amnesia—while producing radically different conscious experiences. Ketamine preserves vivid experience despite behavioural unresponsiveness; propofol [seems to eliminate experience entirely](/voids/anesthesia-void/). Mashour (2024) reviews this asymmetry: both appear to disconnect prefrontal cortex functionally, but ketamine "maintains or increases cerebral metabolism".
 
-A sophisticated production theorist would note that propofol and ketamine act on different receptor systems (GABA-A vs. NMDA) and disrupt different neural circuits—so production theory *does* predict different phenomenal outcomes from different mechanisms, even when gross behavioural output converges. The challenge for production accounts is not the bare fact of divergence but its *character*: ketamine produces organised, coherent experience (vivid imagery, out-of-body phenomena, narrative structure) precisely when the neural systems supposedly generating consciousness are severely disrupted. If consciousness is what certain neural circuits produce, profoundly disrupting those circuits should degrade the product—not redirect it into novel coherent forms. Filter theory offers a natural explanation: ketamine reconfigures the interface, blocking some channels while opening others, rather than damaging the generator—experience intact, access cut, the inbound leg still running.
+A sophisticated production theorist would note that propofol and ketamine act on different receptor systems (GABA-A vs. NMDA) and disrupt different neural circuits—so production theory *does* predict different phenomenal outcomes from different mechanisms, even when gross behavioural output converges. Nor does the divergence's *character* restore a challenge to production: under ketamine the cortex, probed by magnetic stimulation, shows "a wakefulness-like, complex spatiotemporal activation pattern" and subjects later report "long, vivid dreams" (Sarasso et al., 2015), so cortical complexity tracked the reported dreams, not the unresponsiveness. Filter theory redescribes the same result: ketamine reconfigures the interface, blocking some channels while opening others, rather than damaging the generator—experience intact, access cut, the inbound leg still running.
 
 **Information received but not perceived.** Mashour's 2024 *Neuron* review, quoting Anthony Hudetz, says sensory information is "received but not perceived" during anesthesia. The signal arrives; something prevents its manifestation in consciousness. Filter theory predicts an inbound narrowing, but Mashour reads it as network-level communication breakdown, which production accounts predict too.
 
@@ -113,7 +113,7 @@ Cessation events fit filter theory without favouring it. Unlike anesthesia (wher
 
 [Clinical phenomenology](/topics/clinical-phenomenology-and-altered-experience/) reveals that conditions like schizophrenia, depression, and depersonalization are not merely illnesses but altered states that disrupt the *form* of experience rather than just its content. A depressed person doesn't simply feel sad about things—the temporal horizon of the future closes, making hope structurally impossible. A person with schizophrenia doesn't just hold unusual beliefs—the pre-reflective sense that experiences belong to a self (*ipseity*) fractures at its foundation.
 
-This form/content distinction gives the filter interpretation extra reach without giving it extra evidence. Where psychedelics and meditation alter *what* passes through the filter, psychiatric conditions alter *how the filtering itself works*—both changes on the inbound leg. Thomas Fuchs's observation that schizophrenia and depression disrupt embodiment in opposite directions—disembodied detachment versus oppressive corporealization—suggests the consciousness-body interface can be mistuned in multiple ways, a pattern more consistent with an adjustable interface than with simple identity between mind and brain. [Depersonalization](/concepts/depersonalisation/) is particularly revealing: experiences lose their sense of belonging to anyone while perception continues unchanged, which shows ownership, reality, and temporal presence to be separable—a separability a modular production account accommodates as readily as an adjustable interface does.
+This form/content distinction gives the filter interpretation extra reach without giving it extra evidence. Where psychedelics and meditation alter *what* passes through the filter, psychiatric conditions alter *how the filtering itself works*—both changes on the inbound leg. Thomas Fuchs's observation that schizophrenia and depression disrupt embodiment differently—disembodied detachment versus oppressive corporealization—fits a consciousness-body interface that can be mistuned more than one way, though Fuchs, an anti-Cartesian, reads it as one embodied system failing twice. [Depersonalization](/concepts/depersonalisation/) is particularly revealing: experiences lose their sense of belonging to anyone while perception continues unchanged, which shows ownership, reality, and temporal presence to be separable—a separability a modular production account accommodates as readily as an adjustable interface does.
 
 ### Near-Death Experiences
 
@@ -211,6 +211,8 @@ Mashour, G. A. (2024). Anesthesia and the neurobiology of consciousness. *Neuron
 Revonsuo, A., Kallio, S. & Sikka, P. (2009). What is an altered state of consciousness? *Philosophical Psychology*, 22(2), 187-204.
 
 Rivas, T., Dirven, A. & Smit, R. (2023). *The Self Does Not Die: Verified Paranormal Phenomena from Near-Death Experiences*. IANDS Publications.
+
+Sarasso, S., Boly, M., Napolitani, M., et al. (2015). Consciousness and complexity during unresponsiveness induced by propofol, xenon, and ketamine. *Current Biology*, 25(23), 3099-3105.
 
 Tart, C. T. (Ed.). (1969). *Altered States of Consciousness*. Wiley.
 
