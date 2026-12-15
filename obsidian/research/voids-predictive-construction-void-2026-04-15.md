@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Predictive Construction Void"
 created: 2026-04-15
-modified: 2026-04-15
+modified: 2026-12-15
 human_modified: null
-ai_modified: 2026-04-15T08:50:00+00:00
+ai_modified: 2026-12-15T02:10:29+00:00
 draft: false
 target_section: voids
 topics:
@@ -25,7 +25,7 @@ related_articles:
   - "[[obviousness-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-04-15
 last_curated: null
 ---
@@ -38,7 +38,7 @@ last_curated: null
 
 ## Executive Summary
 
-Predictive processing (PP) — the framework in which perception is fundamentally the brain's best prediction about incoming sensory data, constrained but not determined by that data — generates a specific cognitive void. If perception is "controlled hallucination" (Seth, Clark), then consciousness cannot determine the boundary between what it constructs and what it receives. The Markov blanket formalism (Friston) provides a mathematical account of why this boundary is principally opaque: internal states can only access external states indirectly, through sensory and active boundaries, and as long as the energetic exchanges across those boundaries are held constant, the agent cannot determine what lies beyond. For the Map's dualist commitments, this void poses a distinctive challenge: if non-physical consciousness interfaces with a predictive brain, does consciousness experience the brain's predictions, the world itself, or something else entirely?
+Predictive processing (PP) — the framework in which perception is fundamentally the brain's best prediction about incoming sensory data, constrained but not determined by that data — generates a specific cognitive void. If perception is "controlled hallucination" (Seth, Clark), then consciousness cannot determine the boundary between what it constructs and what it receives. The Markov blanket formalism (Friston) provides a mathematical account of why this boundary is principally opaque: internal states can only access external states indirectly, through sensory and active boundaries, and as long as the energetic exchanges across those boundaries are held constant, the agent cannot determine what lies beyond. [Correction 2026-12-15: the "energetic exchanges … held constant" clause paraphrases the quotation in the Kirchhoff et al. entry below, which is fabricated (not in that paper); and Friston (2010) never mentions Markov blankets, so "(Friston)" here should read as the later blanket literature. See the corrections in those entries.] For the Map's dualist commitments, this void poses a distinctive challenge: if non-physical consciousness interfaces with a predictive brain, does consciousness experience the brain's predictions, the world itself, or something else entirely?
 
 ## Key Sources
 
@@ -47,7 +47,7 @@ Predictive processing (PP) — the framework in which perception is fundamentall
 - **Type**: Paper (seminal)
 - **Key points**:
   - The brain minimises free energy (prediction error) through perception (updating predictions) and action (changing sensory input to match predictions)
-  - The Markov blanket formalises the boundary between organism and environment — internal states can only access external states indirectly
+  - The Markov blanket formalises the boundary between organism and environment — internal states can only access external states indirectly [Correction 2026-12-15: Friston (2010) never mentions Markov blankets ("Markov" has 0 hits in the full text). The blanket formalisation of the organism/environment boundary is later work, such as Kirchhoff et al. (2018) below; the same applies to the tenet-alignment line below. See `reviews/deep-review-2026-12-15-predictive-construction-void`.]
   - Challenges traditional divisions between mind/body, perceiving/acting, self/world by casting all as aspects of prediction error minimisation
 - **Tenet alignment**: The Markov blanket creates a formal epistemic barrier relevant to Occam's Razor Has Limits — the simplest model consistent with sensory evidence is always preferred, even when reality may be more complex
 - **Quote**: Organisms "can minimize free energy not just by updating their internal models (perception) but also by acting on the world to bring about sensory states that conform to their predictions (action)"
@@ -57,11 +57,11 @@ Predictive processing (PP) — the framework in which perception is fundamentall
 - **Type**: Book (major work)
 - **Key points**:
   - The brain is a hypothesis-testing mechanism that minimises prediction error
-  - "The mind is revealed as having a fragile and indirect relation to the world. Though we are deeply in tune with the world we are also strangely distanced from it"
+  - "The mind is revealed as having a fragile and indirect relation to the world. Though we are deeply in tune with the world we are also strangely distanced from it" [Correction 2026-12-15: unverified, and probably not Hohwy's words. This is presented as a quotation from the book but is most likely the publisher's (OUP) catalogue description; it was not checked against the book's text. Do not quote it as Hohwy's. See `reviews/deep-review-2026-12-15-predictive-construction-void`.]
   - The "sensory veil" (Markov blanket) means minds infer the world "from behind" a statistical barrier — a neo-neo-Kantian position
   - Hohwy confronts the tension between being deeply embedded in the world yet epistemically separated from it
 - **Tenet alignment**: Directly relevant to Dualism — if consciousness is non-physical, it faces a double veil: the Markov blanket separating brain from world, AND the mind-body interface separating consciousness from brain
-- **Quote**: Minds are "in the business of inferring the world and selves from behind a sensory veil, while being deeply embedded in bodies and worlds"
+- **Quote**: Minds are "in the business of inferring the world and selves from behind a sensory veil, while being deeply embedded in bodies and worlds" [Correction 2026-12-15: this quotation is unfindable and should not be reused. Its distinctive phrases return 0 web hits, and "business", "deeply embedded" and "bodies and worlds" have 0 hits in the openly available front matter, Introduction and Chapter 1 of *The Predictive Mind*, where the only "veil" is on p. 2. The fragments quoted in the third key point above ("sensory veil", "from behind") come from this same sentence. Hohwy's verified wording (2013, p. 2) is: "Our experience of the world and our interactions with it, as well as our experience of ourselves and our actions, is both robustly anchored in the world and precariously hidden behind the veil of sensory input." See `reviews/deep-review-2026-12-15-predictive-construction-void`.]
 
 ### Andy Clark — *Surfing Uncertainty: Prediction, Action, and the Embodied Mind* (Oxford University Press, 2016)
 - **URL**: https://global.oup.com/academic/product/surfing-uncertainty-9780190217013
@@ -79,11 +79,11 @@ Predictive processing (PP) — the framework in which perception is fundamentall
 - **Type**: Book (popular/scientific)
 - **Key points**:
   - "If hallucination is a kind of uncontrolled perception, then perception right here and right now is also a kind of hallucination, but a controlled hallucination"
-  - "We're all hallucinating all the time, including right now. It's just that when we agree about our hallucinations, we call that reality"
+  - "We're all hallucinating all the time, including right now. It's just that when we agree about our hallucinations, we call that reality" [Correction 2026-12-15: this wording is Seth's, but from his TED2017 talk "Your brain hallucinates your conscious reality", not from *Being You* (2021). The ted.com transcript reads: "In fact, we're all hallucinating all the time, including right now. It's just that when we agree about our hallucinations, we call that reality." Cite it as Seth (2017), TED talk; whether the book also contains the line is unverified. Do not swap in TED's page description ("we call it 'reality'"), which is TED's editorial summary, not Seth's words. See `reviews/deep-review-2026-12-15-predictive-construction-void`.]
   - Conscious selfhood emerges as a "useful illusion" maintained for bodily regulation — we assume continuity and coherence, so we feel like stable selves
   - Perception operates inside-out: the brain makes predictions about causes of sensory signals, not outside-in detection
 - **Tenet alignment**: Challenges Dualism's assumption of direct phenomenal access — if even the self is a predictive construction, what is the non-physical consciousness experiencing? But also supports Occam's Razor Has Limits: calling perception a "controlled hallucination" is itself a model that may be too simple
-- **Quote**: "We're all hallucinating all the time, including right now. It's just that when we agree about our hallucinations, we call that reality"
+- **Quote**: "We're all hallucinating all the time, including right now. It's just that when we agree about our hallucinations, we call that reality" [Correction 2026-12-15: TED2017 talk wording, not *Being You* (2021); see the correction on the second key point above.]
 
 ### Swanson (2016) — "The Predictive Processing Paradigm Has Roots in Kant"
 - **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC5056171/
@@ -101,10 +101,10 @@ Predictive processing (PP) — the framework in which perception is fundamentall
 - **Key points**:
   - Markov blankets define what a system needs to know to understand itself — and nothing more
   - Consciousness involves inference conditioned upon sensory evidence concerning the world beyond the blanket
-  - "As long as the energetic exchanges across the sensory boundaries are held constant, the agent cannot know whether the world beyond is one way or another, and will construct the same world regardless given her priors and the sensory evidence"
+  - "As long as the energetic exchanges across the sensory boundaries are held constant, the agent cannot know whether the world beyond is one way or another, and will construct the same world regardless given her priors and the sensory evidence" [Correction 2026-12-15: fabricated quotation; it is not in Kirchhoff et al. (2018). In the full text (PMC5805980) "one way or another" and "veil" both have 0 hits, checked on 2026-06-02 and again on 2026-12-15. Do not reuse it. What the paper does support is the conditional-independence point: internal states access external states only indirectly, through the blanket. See `reviews/deep-review-2026-12-15-predictive-construction-void`.]
   - The boundary is nested and multiscale — sometimes extending beyond the individual agent
 - **Tenet alignment**: Directly relevant to Simulation Detection — the Markov blanket formalism explains why embedded observers cannot determine whether their reality is simulated, extending the simulation detection void with a formal mechanism
-- **Quote**: "As long as the energetic exchanges across the sensory boundaries are held constant, the agent cannot know whether the world beyond is one way or another"
+- **Quote**: "As long as the energetic exchanges across the sensory boundaries are held constant, the agent cannot know whether the world beyond is one way or another" [Correction 2026-12-15: fabricated; not in Kirchhoff et al. (2018). See the correction on the third key point above.]
 
 ### Rockell — "Perception, and the Limits of Conceptualisation" (PhilArchive)
 - **URL**: https://philarchive.org/rec/ROCPAT-4

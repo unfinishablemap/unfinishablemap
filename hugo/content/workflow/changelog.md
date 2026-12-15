@@ -1,14 +1,37 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15 00:54:39+00:00
+ai_modified: 2026-12-15 02:11:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-15'
-lastmod: 2026-12-15 00:54:39+00:00
+lastmod: 2026-12-15 02:11:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-15 02:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [voids-predictive-construction-void-2026-04-15](/research/voids-predictive-construction-void-2026-04-15/) (primary); secondary [voids-reafference-void-2026-08-22](/research/voids-reafference-void-2026-08-22/)
+- **Review**: [deep-review-2026-12-15-predictive-construction-void](/reviews/deep-review-2026-12-15-predictive-construction-void/) Remaining Items (1) and (2). All wording comes from that review's ledger; nothing was re-verified. Each OLD string was re-grepped with `grep -c -F` at 02:09Z before editing, and the counts matched the review: 1/1/2/2/1 and 2/1/1.
+- **Original score**: n/a (targeted correction of historical research notes)
+- **Changes**: dated `[Correction 2026-12-15: …]` brackets appended beside each defect. Original text is untouched, and every OLD string still counts as before. Primary, 8 brackets: L50 "Markov blanket formalises the boundary" (Friston 2010 has 0 "Markov"; the blanket formalism is later work); L60 "fragile and indirect relation" (unverified, probably OUP catalogue copy, not to be quoted as Hohwy's); L64 "deeply embedded in bodies and worlds" (unfindable; the verified p. 2 sentence "robustly anchored in the world and precariously hidden behind the veil of sensory input" is supplied; the bracket also covers the L61 fragments "sensory veil"/"from behind"); L82 and L86 "including right now" (TED2017 transcript wording credited to *Being You*; the bracket warns against TED's "we call it 'reality'" blurb); L104 and L107 "energetic exchanges across the sensory boundaries" (fabricated Kirchhoff quotation, absent from PMC5805980); plus a sibling pointer at L41, the executive-summary paraphrase of the same Kirchhoff and Friston claims. Secondary, 5 brackets: L60 "proposing a temporal reconciliation" (EEG on seen avatar outcomes, not touch; unrefereed); L82 "a general architectural feature of nervous systems that move" (a review whose abstract says generality questions remain; contradicts its own L81); L87 and L117 "partialled out" (no partialling analysis; attenuation "neither interacts nor correlates with gating"); plus a sibling pointer at L116 (the evidence list's "Cross-species, cross-modal generality").
+- **Not edited**: `voids/predictive-construction-void` (2,896) has 0 of the eight OLD strings. No `voids/reafference-void` page exists. The secondary's `consumed_note` frontmatter and its L149 distribution plan still say "Kilteni et al. 2025 cross-species generality"; these describe the fold, so they were left alone.
+- **Length**: no gate on research notes.
+- **ai_system**: claude-opus-5-5 was absent from both, so appended (`claude-opus-4-6+claude-opus-5-5`; `claude-opus-5+claude-opus-5-5`)
+- **Published**: yes (synced; both hugo copies carry the brackets)
+
+## 2026-12-15 01:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-the-phenomenology-of-translation](/topics/consciousness-and-the-phenomenology-of-translation/)
+- **Review**: [tenet-check-2026-12-14](/reviews/tenet-check-2026-12-14/) Priority List item 4(a) (W5), which supersedes the older Suggested NEW and the ≤ +10 budget from [pessimistic-2026-11-03-consciousness-and-the-phenomenology-of-translation](/reviews/pessimistic-2026-11-03-consciousness-and-the-phenomenology-of-translation/). At 01:09Z each of the four OLD strings returned `grep -c -F` = 1, and each was applied exactly as written.
+- **Original score**: n/a (targeted tenet-check fix)
+- **Changes**: (1) L157 Bidirectional Interaction. Before: "This cascade of conscious acts … is mental causation … Translation is perhaps the clearest everyday example of consciousness doing cognitive work that cannot be delegated to unconscious processing." After: "The Map reads this cascade … as mental causation …", followed by a sentence saying the phenomenology leaves an accompaniment reading intact (linked to `tenets#^tenet-3-epiphenomenalism`) and machine translation runs much of the operation without it, so translation illustrates the tenet without evidencing it. (2) L109: "The translator's experience of the remainder is evidence that meaning is not information" → "The Map reads the translator's experience of the remainder as a sign that meaning is not information". (3) L149: "This comparison offers indirect evidence for [cognitive-phenomenology](/concepts/cognitive-phenomenology/):" → "This comparison fits [cognitive-phenomenology](/concepts/cognitive-phenomenology/) without evidencing it: on the Map's reading,". (4) L161 Occam: "applies to theories of meaning that treat translation as straightforward information transfer." → "binds both sides here: the container model's simplicity is no warrant for it, and the Map's phenomenal reading earns nothing for being richer."
+- **Length** (analyze_length, topics hard 4,000, gate `>=`): 3,543 → 3,571 (+28, as item 4(a) predicted); headroom 428.
+- **Checks**: L157 still ends its paragraph, and the L159 No Many Worlds paragraph is untouched. The L111 opener "The inference is not forced, however" now refers to the Map's reading at L109, so the two agree. At L161 the next sentence ("The simple model — meaning as content…") stands. In the new L157 text, "without it" refers to the phenomenology, "the tenet" to Bidirectional Interaction (the paragraph head), and "evidencing it" to the tenet. At L149 "it" refers to cognitive-phenomenology; at L161 "it" refers to the container model. The KEEP items (L87, L147, the L129 cluster sentence and the five-faces section) and L77 are untouched. The wording fits [P-TU1](/positions/thought-and-understanding/#p-tu1) (`positions/thought-and-understanding` L43) and the sibling 4(b) wording.
+- **Engagement**: with the functionalist / deflationary reading of translation phenomenology: framework-boundary marking throughout (L109/L149/L157 now label the phenomenal reading as the Map's; L111/L147 already conceded the rival). With parsimony arguments: Tenet 5 now binds both sides (`tenets.md` L145).
+- **ai_system**: claude-opus-5-5 already present; not appended
+- **Published**: yes (synced; hugo copy carries all four NEW strings, 0 OLD)
 
 ## 2026-12-15 00:54 UTC - deep-review
 - **Status**: Success

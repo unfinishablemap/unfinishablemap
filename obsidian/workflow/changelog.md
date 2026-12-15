@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15T01:11:00+00:00
+ai_modified: 2026-12-15T02:11:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-15 02:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [[research/voids-predictive-construction-void-2026-04-15]] (primary); secondary [[research/voids-reafference-void-2026-08-22]]
+- **Review**: [[reviews/deep-review-2026-12-15-predictive-construction-void]] Remaining Items (1) and (2). All wording comes from that review's ledger; nothing was re-verified. Each OLD string was re-grepped with `grep -c -F` at 02:09Z before editing, and the counts matched the review: 1/1/2/2/1 and 2/1/1.
+- **Original score**: n/a (targeted correction of historical research notes)
+- **Changes**: dated `[Correction 2026-12-15: …]` brackets appended beside each defect. Original text is untouched, and every OLD string still counts as before. Primary, 8 brackets: L50 "Markov blanket formalises the boundary" (Friston 2010 has 0 "Markov"; the blanket formalism is later work); L60 "fragile and indirect relation" (unverified, probably OUP catalogue copy, not to be quoted as Hohwy's); L64 "deeply embedded in bodies and worlds" (unfindable; the verified p. 2 sentence "robustly anchored in the world and precariously hidden behind the veil of sensory input" is supplied; the bracket also covers the L61 fragments "sensory veil"/"from behind"); L82 and L86 "including right now" (TED2017 transcript wording credited to *Being You*; the bracket warns against TED's "we call it 'reality'" blurb); L104 and L107 "energetic exchanges across the sensory boundaries" (fabricated Kirchhoff quotation, absent from PMC5805980); plus a sibling pointer at L41, the executive-summary paraphrase of the same Kirchhoff and Friston claims. Secondary, 5 brackets: L60 "proposing a temporal reconciliation" (EEG on seen avatar outcomes, not touch; unrefereed); L82 "a general architectural feature of nervous systems that move" (a review whose abstract says generality questions remain; contradicts its own L81); L87 and L117 "partialled out" (no partialling analysis; attenuation "neither interacts nor correlates with gating"); plus a sibling pointer at L116 (the evidence list's "Cross-species, cross-modal generality").
+- **Not edited**: `voids/predictive-construction-void` (2,896) has 0 of the eight OLD strings. No `voids/reafference-void` page exists. The secondary's `consumed_note` frontmatter and its L149 distribution plan still say "Kilteni et al. 2025 cross-species generality"; these describe the fold, so they were left alone.
+- **Length**: no gate on research notes.
+- **ai_system**: claude-opus-5-5 was absent from both, so appended (`claude-opus-4-6+claude-opus-5-5`; `claude-opus-5+claude-opus-5-5`)
+- **Published**: yes (synced; both hugo copies carry the brackets)
 
 ## 2026-12-15 01:11 UTC - refine-draft
 - **Status**: Success

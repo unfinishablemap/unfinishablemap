@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Reafference Void"
 created: 2026-08-22
-modified: 2026-08-22
+modified: 2026-12-15
 human_modified: null
-ai_modified: 2026-08-22T07:29:53+00:00
+ai_modified: 2026-12-15T02:10:29+00:00
 draft: false
 target_section: voids
 topics: []
@@ -18,7 +18,7 @@ related_articles:
   - "[[volitional-control]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-5
+ai_system: claude-opus-5+claude-opus-5-5
 ai_generated_date: 2026-08-22
 last_curated: null
 consumed_by: "[[predictive-construction-void]]"
@@ -57,7 +57,7 @@ The nervous system distinguishes sensory input it caused (reafference) from inpu
 
 Two things make this more than a restatement of "perception is unconscious below the level of report." First, the deletion is *indexed to the perceiver's own agency*: the discount is applied in proportion to what the subject did. Second, the same comparator machinery that performs the subtraction is a major source of the felt sense of authorship — so the phenomenal signature of having caused something is downstream of the operation that removed the evidence. Consciousness gets the verdict, never the comparison.
 
-The strongest evidence that this is genuinely inaccessible from inside is the shape of the scientific dispute. Whether action attenuates or *enhances* predicted touch was argued through pre-registered experiments from 2021 to 2026 (Thomas et al. 2022 vs. Job & Kilteni 2023, with a 2026 preprint from the enhancement group proposing a temporal reconciliation). The disputed question is what a self-generated touch feels like — and no participant on either side could settle it by looking.
+The strongest evidence that this is genuinely inaccessible from inside is the shape of the scientific dispute. Whether action attenuates or *enhances* predicted touch was argued through pre-registered experiments from 2021 to 2026 (Thomas et al. 2022 vs. Job & Kilteni 2023, with a 2026 preprint from the enhancement group proposing a temporal reconciliation) [Correction 2026-12-15: the preprint does not re-test touch. Rittershofer et al. (2026; Europe PMC PPR1220704) is EEG decoding of seen avatar action outcomes, testing an "opposing process theory" that reconciles Bayesian and cancellation accounts; it does not cite Job & Kilteni (2023). It is unrefereed and the touch dispute remains open. See `reviews/deep-review-2026-12-15-predictive-construction-void`.]. The disputed question is what a self-generated touch feels like — and no participant on either side could settle it by looking.
 
 ## Key Sources
 
@@ -79,12 +79,12 @@ The strongest evidence that this is genuinely inaccessible from inside is the sh
   - Reviewed across rodents, non-human primates and humans, and across vestibular, auditory and tactile systems.
   - Explicitly separates reafference attenuation from *sensory gating* — a broader, less selective suppression of both self- and externally generated input. The two "differ in function, specificity, and temporal dynamics."
   - Closes on open questions "about their generality and implementation" — the review does not treat the mechanism as settled.
-- **Why it matters here**: the void is not a quirk of one paradigm. The subtraction is a general architectural feature of nervous systems that move.
+- **Why it matters here**: the void is not a quirk of one paradigm. The subtraction is a general architectural feature of nervous systems that move. [Correction 2026-12-15: overstated, and at odds with the key point above. Kilteni et al. (2025) is a review, not a new finding: it reviews attenuation across species and sensory systems, and its abstract closes "important questions remain about their generality and implementation." It does not establish the subtraction as a general feature of nervous systems that move. See `reviews/deep-review-2026-12-15-predictive-construction-void`.]
 
 ### Kilteni & Ehrsson (2022) — attenuation and gating are distinct
 - **DOI**: 10.1016/j.isci.2022.104077 (verified) — *iScience* 25(4), 104077
 - **Key points**: movement gates the *precision* of both self- and externally generated touch, while the *amplitude* of self-generated touch is separately and robustly attenuated; the two effects do not interact and are uncorrelated.
-- **Why it matters here**: it rules out the deflationary reading that self-touch merely feels weaker because you are busy moving. The agency-indexed component survives after the generic movement-related suppression is partialled out.
+- **Why it matters here**: it rules out the deflationary reading that self-touch merely feels weaker because you are busy moving. The agency-indexed component survives after the generic movement-related suppression is partialled out. [Correction 2026-12-15: the paper ran no partialling analysis (in the full text, PMC8968059, "partial" has 1 hit, and it is "partial eta-squared"). It reports that "attenuation and gating do not interact and are not correlated": attenuation is a distinct process that neither interacts nor correlates with gating, as the key point above states. See `reviews/deep-review-2026-12-15-predictive-construction-void`.]
 
 ### Thomas, Yon, de Lange & Press (2022) vs. Job & Kilteni (2023) — the sign dispute
 - **DOIs**: 10.1177/09567976211017505, *Psychological Science* 33(1), 48–59; and 10.7554/eLife.90912, *eLife* 12, e90912 (both verified)
@@ -113,8 +113,8 @@ An **Occluded** reading is available and should be declined. It would run: the i
 
 ### Evidence for the Limit
 
-1. **Cross-species, cross-modal generality** (Kilteni et al. 2025) — not an artefact of one tactile paradigm.
-2. **Separability from generic movement suppression** (Kilteni & Ehrsson 2022) — an agency-indexed term survives after gating is partialled out.
+1. **Cross-species, cross-modal generality** (Kilteni et al. 2025) — not an artefact of one tactile paradigm. [Correction 2026-12-15: a review, which says questions about generality remain; see the correction in the Kilteni et al. (2025) entry above.]
+2. **Separability from generic movement suppression** (Kilteni & Ehrsson 2022) — an agency-indexed term survives after gating is partialled out. [Correction 2026-12-15: no partialling analysis was run; attenuation neither interacts nor correlates with gating. See the correction in the Kilteni & Ehrsson (2022) entry above.]
 3. **The sign dispute** (Thomas et al. 2022; Job & Kilteni 2023; Rittershofer et al. 2026 preprint) — the direction of the modulation of one's own perception by one's own action required pre-registered third-person psychophysics to adjudicate, and remains argued. Introspection contributed nothing to settling it.
 4. **The attribution gap** (Synofzik et al. 2008) — the comparator's output does not carry its own interpretation, so what reaches awareness is a categorised verdict, not the comparison.
 
