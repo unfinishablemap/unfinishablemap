@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 The Map said many-worlds' branches multiply exponentially. Wallace, its leading defender, says there is no well-defined branch number: branching is continuous. The Map's case against it now rests on one ground, the indexical question; probability worries are costs.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2132750961269477527  
 **Link**: [many-worlds](/concepts/many-worlds/)
 
 ---
