@@ -5,6 +5,16 @@ ai_modified: 2026-12-15T07:49:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-16 12:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/lucid-dreaming-and-dualist-rendering]]
+- **Source**: optimistic review 2026-12-15 (altered-states wing), Priority 2 (a)-(i), with driver overrides
+- **Changes**: (a) vividness surplus: "hard to motivate" replaced by the production answer from REM imaging (Braun et al. 1998; Maquet et al. 1996); the next paragraph now opens "Production models explain that activation through disinhibition". (b, c) Filter account called "a rival description" instead of "structurally simpler", and its surplus claim marked as a reading. (d) "reduced default mode network activity" replaced by "cortex-wide desynchronization", scoped to psilocybin. (e) Dualism paragraph's verbless sentence repaired. (f) Bidirectional Interaction: "mental causation made visible" regraded to where the Map reads mental causation; evidence stated as narrower; support credited to self-stultification, with the agency void as the record of why introspection cannot confirm the tenet. (g) Parsimony made symmetric. (h) Link to altered-states-of-consciousness in Further Reading and related_articles. (i) Two references added.
+- **Engagement**: production theorist on the vividness surplus: Mode Three; the imaging is shared ground and the residue is the hard-problem question.
+- **Untouched**: title, description, Minimal Quantum Interaction and No Many Worlds paragraphs (open operator decision on the title)
+- **Length** (`analyze_length`): 3,803 → 3,920 (hard 4,000)
+- **Published**: yes
+
 ## 2026-12-16 11:15 UTC - coalesce
 - **Status**: Success (abandoned: no merge made; driver screen, no fork)
 - **Sections** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125; no article added, removed or renamed since 2026-11-24

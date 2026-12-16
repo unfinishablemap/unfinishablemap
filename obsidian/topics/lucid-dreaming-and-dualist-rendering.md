@@ -2,9 +2,9 @@
 title: "Lucid Dreaming and the Evidence for Dualist Rendering"
 description: "Lucid dreaming poses a rendering dilemma: capability signatures, vividness surplus, degradation asymmetry. Mind-side generation is the Map's preferred reading, held against a live production-model rival."
 created: 2026-03-09
-modified: 2026-03-18
+modified: 2026-12-16
 human_modified:
-ai_modified: 2026-10-14T11:34:29+00:00
+ai_modified: 2026-12-16T12:14:40+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -27,9 +27,10 @@ related_articles:
   - "[[consciousness-and-memory]]"
   - "[[psychedelics-and-the-filter-model]]"
   - "[[three-dimensional-world-representation-problem]]"
+  - "[[altered-states-of-consciousness]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-03-18
 last_curated:
 last_deep_review: 2026-07-26T18:15:07+00:00
@@ -99,11 +100,11 @@ Notably, lucid dream control is imperfect. Many lucid dreamers achieve awareness
 
 ### The Vividness Surplus
 
-Dream imagery is often more emotionally vivid and perceptually immersive than voluntary waking imagery, under a differently configured rather than a less active brain (Baird, Tononi, & LaBerge, 2022). Bilzer & Monzel (2025) found a selective surplus rather than a blanket one: emotional and visual imagery were significantly more vivid in dreams than in voluntary waking imagination, while auditory, olfactory, gustatory, and tactile imagery were more vivid in waking. The puzzle concerns the modalities where dreams win. If both are brain-generated, the emotional-and-visual gap is hard to motivate — the same system, differently configured during sleep, produces richer output in precisely the channels most central to phenomenal world-building.
+Dream imagery is often more emotionally vivid and perceptually immersive than voluntary waking imagery, under a differently configured rather than a less active brain (Baird, Tononi, & LaBerge, 2022). Bilzer & Monzel (2025) found a selective surplus rather than a blanket one: emotional and visual imagery were significantly more vivid in dreams than in voluntary waking imagination, while auditory, olfactory, gustatory, and tactile imagery were more vivid in waking. The puzzle concerns the modalities where dreams win. Production has a ready answer for those two channels: REM sleep shows "selective activation of extrastriate visual cortices" with "concomitant activation of limbic and paralimbic regions" (Braun et al., 1998), blood flow tracking REM in "both amygdaloid complexes" (Maquet et al., 1996), so the surplus falls where REM is selectively active.
 
-Production models explain the surplus through disinhibition: with prefrontal executive control offline, sensory cortices activate without top-down suppression. This is neurologically plausible but phenomenologically unsatisfying. Disinhibition explains why neural activity *increases* in sensory cortices during REM, not why a sleeping brain produces experience *qualitatively richer* than the fully engaged waking brain achieves through deliberate imagination.
+Production models explain that activation through disinhibition: with prefrontal executive control offline, sensory cortices activate without top-down suppression. This is neurologically plausible but phenomenologically unsatisfying. Disinhibition explains why neural activity *increases* in sensory cortices during REM, not why a sleeping brain produces experience *qualitatively richer* than the fully engaged waking brain achieves through deliberate imagination.
 
-The filter model's explanation is structurally simpler. Waking imagination passes through a narrow channel — the filter restricts consciousness to match sensory reality, and voluntary imagery must compete with this dominant stream. During dreaming, the sensory channel is strongly attenuated and selectively gated (speech is amplified during REM yet suppressed during eye movements: Koroma et al., 2020), the filter loosens, and consciousness renders through the brain's architecture without competing against a dominant incoming stream. The surplus reflects what consciousness can do when less constrained, not what the brain does when disinhibited. This parallels [[psychedelics-and-the-filter-model|psychedelic states]], where reduced default mode network activity coincides with expanded phenomenal experience.
+The filter model offers a rival description. Waking imagination passes through a narrow channel — the filter restricts consciousness to match sensory reality, and voluntary imagery must compete with this dominant stream. During dreaming, the sensory channel is strongly attenuated and selectively gated (speech is amplified during REM yet suppressed during eye movements: Koroma et al., 2020), the filter loosens, and consciousness renders through the brain's architecture without competing against a dominant incoming stream. On this reading, the surplus reflects what consciousness can do when less constrained. This parallels [[psychedelics-and-the-filter-model|psilocybin states]], where cortex-wide desynchronization coincides with expanded phenomenal experience.
 
 ### Phenomenal Completeness
 
@@ -139,19 +140,20 @@ That is also the section's limit: both studies discriminate against epiphenomena
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]]**: The physicalist dream researchers' own observations — that consciousness generates virtual realities, that dreaming and waking differ only by sensory constraint, that the system is a "world simulator" — are compatible with what dualism predicts — and equally with a neural generative model, which is how Hobson, Hong and Friston deploy them; the Map's reading turns on the hard problem, not on these observations. An irreducible consciousness with its own rendering capacity, operating through brain architecture, constrained during waking by the sensory filter, freed during sleep to render more autonomously.
+**[[tenets#^dualism|Dualism]]**: The physicalist dream researchers' own observations — that consciousness generates virtual realities, that dreaming and waking differ only by sensory constraint, that the system is a "world simulator" — are compatible with what dualism predicts — and equally with a neural generative model, which is how Hobson, Hong and Friston deploy them; the Map's reading turns on the hard problem, not on these observations. On that reading, an irreducible consciousness with its own rendering capacity operates through brain architecture, constrained during waking by the sensory filter and freed during sleep to render more autonomously.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Intention-responsiveness in lucid dreams is mental causation made visible. The dreamer's conscious decision reshapes the experienced world. During waking, this influence operates through the narrow channel of sensory-constrained perception. During lucid dreaming, the constraint lifts, and consciousness's directive capacity becomes overt. The two-way communication studies evidence temporally extended conscious processing during REM — compatible with this reading, not forced to it.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Intention-responsiveness is where the Map reads mental causation: the dreamer's decision reshapes the experienced world, and with sensory constraint lifted the Map takes consciousness's directive capacity to act more freely. The evidence above is narrower: it indicates temporally extended conscious processing during REM and counts against epiphenomenalism of dream content, not for conscious control, and workspace physicalism grants the same causal work. The reading is preferred by fit, not forced; Tenet 3 is supported mainly by [[self-stultification|self-stultification]], and the [[agency-void|agency void]] records why introspection cannot confirm it.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The Map speculates that dream control's incomplete reliability reflects the limits of consciousness's influence at quantum indeterminacy. If consciousness biases quantum-indeterminate outcomes within the margin physics allows, partial and variable control is expected rather than troubling. With sensory input gated and executive oversight reduced, the selection window may widen, allowing consciousness to bias neural outcomes across a broader landscape.
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: Under MWI, every possible dream trajectory is actualised in some branch, and the lucid dreamer's experience of *choosing* to fly would be one branch among countless alternatives — the felt directedness an illusion of indexical position. The Map's rejection of MWI preserves the reality of intention-responsiveness: when the dreamer decides to fly and the dream world complies, a single outcome is selected from genuine possibilities, not merely occupied from a branching tree.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The apparently simpler explanation — the brain generates dream imagery as a byproduct of neural activation — does not dissolve the rendering dilemma. It relocates the hard problem: why does neural computation produce phenomenally vivid experience at all, and why richer experience in some channels under a differently configured brain? Adding one postulate — consciousness renders through but is not identical to neural activity — resolves puzzles the parsimonious account merely defers.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The apparently simpler explanation — the brain generates dream imagery as a byproduct of neural activation — does not dissolve the rendering dilemma. It relocates the hard problem: why does neural computation produce phenomenally vivid experience at all, and why richer experience in some channels under a differently configured brain? Adding one postulate — consciousness renders through but is not identical to neural activity — moves those puzzles onto how rendering couples to the brain; the tenet cuts both ways, so simplicity favours neither reading.
 
 ## Further Reading
 
 - [[dream-consciousness]] — Comprehensive treatment of dreams as evidence for the filter model
+- [[altered-states-of-consciousness]] — Wider family of altered states
 - [[capability-division-problem]] — The void at the heart of interactionist dualism
 - [[capability-division-in-vision]] — How waking vision evidence constrains the same division lucid dreaming illuminates
 - [[filter-theory]] — The filter/transmission model of consciousness
@@ -180,3 +182,5 @@ That is also the section's limit: both studies discriminate against epiphenomena
 1. Simor, P., Bogdány, T., & Peigneux, P. (2022). Predictive coding, multisensory integration, and attentional control: A multicomponent framework for lucid dreaming. *Proceedings of the National Academy of Sciences*, 119(44), e2123418119.
 1. Laukkonen, R., Friston, K., & Chandaria, S. (2025). A beautiful loop: An active inference theory of consciousness. *Neuroscience & Biobehavioral Reviews*, 176, 106296.
 1. Metzinger, T. (2016). All about the Ego Tunnel. Interview by R. Marshall, *3:16*, 25 February 2016. https://www.3-16am.co.uk/articles/all-about-the-ego-tunnel
+1. Braun, A. R., Balkin, T. J., Wesensten, N. J., et al. (1998). Dissociated pattern of activity in visual cortices and their projections during human rapid eye movement sleep. *Science*, 279(5347), 91-95.
+1. Maquet, P., Péters, J., Aerts, J., et al. (1996). Functional neuroanatomy of human rapid-eye-movement sleep and dreaming. *Nature*, 383(6596), 163-166.
