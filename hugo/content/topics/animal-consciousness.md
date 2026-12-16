@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-26 20:07:02+00:00
+ai_modified: 2026-12-16 14:43:39+00:00
 ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -29,7 +29,7 @@ concepts:
 - '[[metacognition]]'
 - '[[working-memory]]'
 created: 2026-01-14
-date: &id001 2026-11-26
+date: &id001 2026-12-16
 description: Do animals have conscious experience? Evidence supports mammals and birds;
   invertebrate verdicts stay contested. Dualism sets no anthropocentric barrier.
 draft: false
@@ -41,7 +41,7 @@ embedded_videos:
 human_modified: null
 last_curated: 2026-05-25 11:43:34+00:00
 last_deep_review: 2026-07-11 04:03:00+00:00
-lastmod: 2026-11-26 20:07:02+00:00
+lastmod: 2026-12-16 14:43:39+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -68,7 +68,7 @@ topics:
 
 Animal consciousness presents the [problem-of-other-minds](/concepts/problem-of-other-minds/) in its most acute form. We cannot directly access the experience of a bat, octopus, or crow, yet convergent behavioural and neurological evidence grounds the inference that many animals have phenomenal consciousness—there is *something it is like* to be them. Dualism's advantage: if consciousness is irreducible to physical processes, the [hard problem](/topics/hard-problem-of-consciousness/) applies universally, and no anthropocentric barrier excludes non-human minds. Consciousness may vary in kind and [degree](/concepts/degrees-of-consciousness/) across species, but the *capacity* for experience is not reserved for humans.
 
-Removing the metaphysical defeater supplies no positive evidence for any particular species. The case is strongly supported for mammals and birds; a realistic possibility but contested for cephalopods, decapods, and insects; weaker still for boundary organisms—nematodes, Hydra, slime molds—treated in [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/). The [standing agnostic challenge](#the-standing-agnostic-challenge) from Gutfreund (2024) applies across every section.
+Removing the metaphysical defeater supplies no positive evidence for any particular species. The case is strongest for mammals and birds, though Lau (2024) disputes calling it strong; a realistic possibility but contested for cephalopods, decapods, and insects; weaker still for boundary organisms—nematodes, Hydra, slime molds—treated in [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/). The [standing agnostic challenge](#the-standing-agnostic-challenge) from Gutfreund (2024) applies across every section.
 
 <details class="yt-embed" data-video-id="DnI0-3Z9EQE">
 <summary>Video introduction</summary>
@@ -114,7 +114,7 @@ Godfrey-Smith (2024) holds that consciousness appears to have evolved independen
 
 ## The Standing Agnostic Challenge
 
-Gutfreund (2024) provides the strongest skeptical counterpoint. Neuroscience remains fundamentally agnostic about animal phenomenal consciousness: "A perceptual decision without a felt subjective experience is a possibility that is equally consistent with the data." When an octopus solves a puzzle, we infer consciousness because such behaviour in humans correlates with conscious experience—but the inference cannot be scientifically validated. The critique applies across every species-claim here. Tenet 1 removes a metaphysical defeater but does not absorb Gutfreund's challenge. The Map develops this constraint, its symmetry, and its relation to the hard problem and the problem of other minds in the canonical [standing-agnostic-challenge](/concepts/standing-agnostic-challenge/) concept.
+Gutfreund (2024) provides a strong skeptical counterpoint. Neuroscience remains fundamentally agnostic about animal phenomenal consciousness: "A perceptual decision without a felt subjective experience is a possibility that is equally consistent with the data." When an octopus solves a puzzle, we infer consciousness because such behaviour in humans correlates with conscious experience—but the inference cannot be scientifically validated. The critique applies across every species-claim here. In an opinion essay, Lau (2024) adds, without denying animal experience, that none of the New York Declaration's evidence "unequivocally points to phenomenal consciousness rather than the general capacity to behave flexibly", citing human blindsight as flexible behaviour without experience (a reading [itself contested](/concepts/blindsight/)). Tenet 1 removes a metaphysical defeater but does not absorb either challenge. The Map develops the agnostic constraint, its symmetry, and its relation to the hard problem and the problem of other minds in the canonical [standing-agnostic-challenge](/concepts/standing-agnostic-challenge/) concept.
 
 Wandrey & Halina (2025, *Philosophy Compass*) map the same circularity onto the evolutionary debate. The early-evolution camp (Cambrian origin, ~540 mya) and the latecomer camp (mammals or humans only) disagree not primarily about the fossil and behavioural record but about *which markers count as evidence of consciousness*. Identification-methodology underdetermination blocks reductive verdicts—exactly the pattern [Occam's Razor Has Limits](/tenets/#occams-limits) predicts when third-person methods are asked to identify a first-person phenomenon.
 
@@ -152,7 +152,7 @@ Descartes viewed animals as "bête-machines"—a verdict contingent on his speci
 
 ## Emotional Consciousness and Animal Sentience
 
-Do animals experience the *badness* of pain, or merely detect tissue damage? Panksepp identified seven primary emotional systems in ancient subcortical structures, citing decorticate rats that still play and show distress, and anencephalic infants displaying comparable facial-expression responses despite lacking cortex—which he read as an "evolutionary birthright" of the mammalian brain.
+Do animals experience the *badness* of pain, or merely detect tissue damage? Panksepp argued for seven primary emotional systems in ancient subcortical structures, citing decorticate rats that still play and show distress, and anencephalic infants displaying comparable facial-expression responses despite lacking cortex—which he read as an "evolutionary birthright" of the mammalian brain.
 
 The inference from behaviour to felt experience is contested. Birch (2024) distinguishes "behavioural markers of pain-like states" from "evidence of valenced experience." LeDoux argues the responses are reflexive: neither rat nor anencephalic infant has the cortical higher-order representation he holds conscious feelings require. The anencephalic evidence raises the prior against pure reflex—responses are flexible and context-sensitive in ways simple reflex arcs do not predict—but does not refute LeDoux. Pain asymbolia is the wrong anchor: asymbolia patients retain cortical higher-order representations, so the dissociation is sensory/affective *within* cortex.
 
@@ -197,29 +197,20 @@ Whitehead's process philosophy proposes experience is fundamental—*actual occa
 ## Further Reading
 
 ### Core Concepts
-- [degrees-of-consciousness](/concepts/degrees-of-consciousness/) — How consciousness varies across species
-- [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/) — The minimal-consciousness cases
 - [evolution-of-consciousness](/concepts/evolution-of-consciousness/) — When consciousness emerged and phylogenetic distribution
 - [emotion-and-dualism](/topics/emotion-and-dualism/) — Valence and the Panksepp-LeDoux debate
-- [problem-of-other-minds](/concepts/problem-of-other-minds/) — The epistemological framework underlying consciousness attribution
 - [comparative-consciousness-and-interface-differences](/topics/comparative-consciousness-and-interface-differences/) — Does the interface vary across species and states?
 
 ### Consciousness and Intelligence
 - [consciousness-as-amplifier](/concepts/consciousness-as-amplifier/) — How consciousness transforms baseline cognition into human-level intelligence
 - [interface-efficacy-and-the-cognitive-gap](/topics/interface-efficacy-and-the-cognitive-gap/) — Interactionist alternative: consciousness at full grade, with coupling efficacy scaling across species
-- [baseline-cognition](/concepts/baseline-cognition/) — What neural systems achieve without consciousness
 - [consciousness-and-social-understanding](/topics/consciousness-and-social-understanding/) — Theory of mind levels and shared intentionality
 - [cetacean-and-corvid-consciousness](/topics/cetacean-and-corvid-consciousness/) — Convergent test cases for consciousness-amplification
 
 ### Related Topics
 - [pain-consciousness-and-causal-power](/topics/pain-consciousness-and-causal-power/) — Why pain's phenomenal character is inseparable from its causal role
-- [evolutionary-case-for-mental-causation](/topics/evolutionary-case-for-mental-causation/) — Why consciousness must have causal effects if it evolved
 - [evolution-under-dualism](/topics/evolution-under-dualism/#three-models-what-evolves) — Canonical source of the three-model taxonomy framing the qualitative-vs-quantitative species-difference question; the Map commits to none of the three
-- [hard-problem-of-consciousness](/topics/hard-problem-of-consciousness/) — Why the explanatory gap applies universally
 - [ai-consciousness](/topics/ai-consciousness/) — Parallel questions about non-biological minds
-- [higher-order-theories](/concepts/higher-order-theories/) — Why higher-order theories may not reach felt quality
-- [evidential-status-discipline](/project/evidential-status-discipline/) — Why convergent markers raise coherence, not evidential tier
-- [common-cause-null](/project/common-cause-null/) — Why one functional kind underlying several markers blocks independent-confirmation counting
 
 ### Apex Synthesis
 - [minds-without-words](/apex/minds-without-words/) — Non-linguistic consciousness across species
@@ -231,10 +222,11 @@ Whitehead's process philosophy proposes experience is fundamental—*actual occa
 1. Low, P. et al. (2012). Cambridge Declaration on Consciousness.
 1. New York Declaration on Animal Consciousness. (2024). NYU Conference.
 1. Gutfreund, Y. (2024). "Neuroscience of animal consciousness: still agnostic after all." *Frontiers in Psychology*.
+1. Lau, H. (2024). "Premature declarations on animal consciousness hinder progress." *The Transmitter* (opinion essay). DOI 10.53053/bcou1212.
 1. Birch, J. (2024). *The Edge of Sentience*. Oxford University Press.
 1. Rosenthal, D. M. (2005). *Consciousness and Mind*. Oxford University Press.
 1. Carruthers, P. (2019). *Human and Animal Minds: The Consciousness Questions Laid to Rest*. Oxford University Press.
-1. Stanford Encyclopedia of Philosophy. Animal Consciousness.
+1. Trestman, M., Birch, J., & Allen, C. (2026). "Animal Consciousness." *Stanford Encyclopedia of Philosophy* (substantive revision 13 January 2026). https://plato.stanford.edu/entries/consciousness-animal/
 1. Ginsburg, S. & Jablonka, E. (2019). *The Evolution of the Sensitive Soul: Learning and the Origins of Consciousness*. MIT Press.
 1. Godfrey-Smith, P. (2024). "Inferring Consciousness in Phylogenetically Distant Organisms." *Journal of Cognitive Neuroscience*, 36(8), 1660-1666.
 1. Chittka, L. (2022). *The Mind of a Bee*. Princeton University Press.

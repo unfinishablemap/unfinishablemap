@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-16 14:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [animal-consciousness](/topics/animal-consciousness/)
+- **Word count** (`analyze_length`): 3,998 → 3,992 (hard 4,000)
+- **Changes**: (1) Added Lau (2024), labelled an opinion essay, in the Standing Agnostic Challenge section with a reference entry; lead grade for mammals and birds changed from "strongly supported" to "strongest ... though Lau (2024) disputes calling it strong"; Gutfreund "the strongest" → "a strong" counterpoint; "Gutfreund's challenge" → "either challenge". (2) Panksepp "identified" → "argued for". (3) SEP reference completed (Trestman, Birch & Allen; substantive revision 13 January 2026); it is not cited in the body.
+- **Cuts**: nine Further Reading entries already linked in the body: problem-of-other-minds, hard-problem-of-consciousness, consciousness-in-simple-organisms, degrees-of-consciousness, evidential-status-discipline, common-cause-null, higher-order-theories, evolutionary-case-for-mental-causation, baseline-cognition
+- **Left alone**: signatory counts, the Gutfreund quotation, the sophisticated-rival section
+- **Engagement**: Lau and Gutfreund: Mode Three; both stand as unabsorbed challenges that strengthen the deflationary rival
+- **Published**: yes
+
 ## 2026-12-16 13:49 UTC - deep-review
 - **Status**: Success
 - **File**: [sleep-consciousness-void](/voids/sleep-consciousness-void/)
