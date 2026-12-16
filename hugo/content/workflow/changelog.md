@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-16 20:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [lucid-dreaming-and-dualist-rendering](/topics/lucid-dreaming-and-dualist-rendering/)
+- **Word count** (`analyze_length`): 3,920 → 3,983 (gate 4,000)
+- **Changes**: withdrew the brain-supplies-space, consciousness-supplies-content division in §Architecture Versus Content; added correlates for both sides (Braun et al. 1998; Siclari et al. 2017, new reference, small contrasts); stated the weaker reading and its cost (dream anatomy gives no independent support for a mind-side rendering capacity); left open what consciousness does in non-lucid dreams; matched the opening paragraph, the rendering engine analogy, the Four Capability Signatures lead, the perceptual-organisation paragraph and the Dualism paragraph
+- **Trims**: four Further Reading entries still linked in the body; repeated wording in the Physicalist Concession, Architecture, Vividness, Completeness, Metacognitive and Degradation sections
+- **Engagement**: production reading of dream content: Mode Three; the correlates are granted and the residual question is why the activity is experienced
+- **Research**: [rem-ventral-stream-activation-and-the-dorsal-ventral-division-2026-12-15](/research/rem-ventral-stream-activation-and-the-dorsal-ventral-division-2026-12-15/)
+- **Published**: yes
+
 ## 2026-12-16 18:46 UTC - apex-evolve
 - **Status**: Complete
 - **Article**: [embodied-interface](/apex/embodied-interface/)
