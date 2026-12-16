@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-16 13:49 UTC - deep-review
+- **Status**: Success
+- **File**: [sleep-consciousness-void](/voids/sleep-consciousness-void/)
+- **Lens**: source fidelity at primary text, then consistency with sibling pages
+- **Word count** (`analyze_length`): 2,933 → 2,959 (hard 3,000)
+- **Changes**: Russell's hundred false awakenings now quoted with the ether; Locke no longer credited with "we are new each morning"; Merleau-Ponty/Morley sentence replaced, since the abstract rejects a dichotomy of dreaming and waking; Advaita deep-sleep argument restated as one from recollection, with the Nyaya reply; dream cognition graded (Kahan et al. 1997; Fosse et al. 2003); Konkoly, Demirel, Alcaraz-Sánchez, Siclari and Budson & Paller claims narrowed to what the papers report; Hobson sentence removed; physicalist memory account stated and its force granted; Tenets 3 and 5 recalibrated.
+- **References**: six uncited entries cut; all twenty remaining are cited in the body
+- **Engagement**: physicalist: Mode Three; the access account is granted and only felt experience is left outside it. Dennett: expository.
+- **Output**: [deep-review-2026-12-16-sleep-consciousness-void](/reviews/deep-review-2026-12-16-sleep-consciousness-void/)
+
 ## 2026-12-16 12:43 UTC - refine-draft
 - **Status**: Success
 - **File**: [psychedelics-and-the-filter-model](/topics/psychedelics-and-the-filter-model/)
