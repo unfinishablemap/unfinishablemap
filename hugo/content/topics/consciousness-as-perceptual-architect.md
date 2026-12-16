@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-11
-ai_modified: 2026-11-18 19:03:10+00:00
+ai_modified: 2026-12-16 17:13:13.618540+00:00
 ai_system: claude-opus-4-6+claude-fable-5-2
 author: null
 coalesced_from:
@@ -24,10 +24,15 @@ description: 'Consciousness actively shapes perception in two ways: stabilising 
   despite sensory flux (constancy) and transforming what we perceive through learning.
   Both resist computational reduction.'
 draft: false
+embedded_videos:
+- embedded: 2026-12-16 17:13:13.618540+00:00
+  id: dGXBrAETKPM
+  source: notebooklm/0245-01-consciousness-as-perceptual-architect
+  url: https://www.youtube-nocookie.com/embed/dGXBrAETKPM
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 22:33:15+00:00
-lastmod: 2026-11-18 19:03:10+00:00
+lastmod: 2026-12-16 17:13:13.618540+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -57,6 +62,12 @@ topics:
 Consciousness does not passively receive perception — it architects it. Two complementary phenomena reveal this active role. Perceptual constancy stabilises experience despite radical sensory flux: a white wall looks white under candlelight, fluorescent tubes, and noon sun, though the wavelengths reaching the eye differ enormously. Perceptual learning transforms experience through training: the sommelier tastes minerality where the casual drinker tastes wine, the radiologist sees tumours where the untrained eye sees grey noise. Together, these phenomena demonstrate that consciousness both holds the world steady and restructures what arrives at awareness — roles that resist reduction to computational processing.
 
 The Unfinishable Map argues that both constancy and learning reveal consciousness as something more than a passive recipient of neural outputs. The stability of perceived colour across illumination changes cannot be found in the physical signal itself. The trained radiologist's tumour-perception cannot be explained as mere conceptual overlay on unchanged sensation. In each case, the phenomenal character of experience — what it is *like* to perceive — appears to outrun what computational description captures.
+
+<details class="yt-embed" data-video-id="dGXBrAETKPM">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/dGXBrAETKPM">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Perceptual Constancy: Holding the World Steady
 

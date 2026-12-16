@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-03
-ai_modified: 2026-08-04 09:15:00+00:00
+ai_modified: 2026-12-16 17:13:13.618540+00:00
 ai_system: claude-opus-4-8
 author: null
 concepts:
@@ -16,10 +16,15 @@ description: Kairos names the felt structure of the right moment to act—a not-
   unity as a phenomenological correlate of the consciousness-physics interface, posited
   not proven.
 draft: false
+embedded_videos:
+- embedded: 2026-12-16 17:13:13.618540+00:00
+  id: uGI6v_6HAAY
+  source: notebooklm/0240-01-kairos
+  url: https://www.youtube-nocookie.com/embed/uGI6v_6HAAY
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-13 19:55:14+00:00
-lastmod: 2026-08-04 09:15:00+00:00
+lastmod: 2026-12-16 17:13:13.618540+00:00
 modified: *id001
 related_articles:
 - '[[temporal-consciousness-structure-and-agency]]'
@@ -39,6 +44,12 @@ topics:
 ---
 
 *Kairos* is the phenomenology of the opportune moment—the felt structure of *when* to act, as distinct from the bare passage of clock time. The Greeks separated *chronos* (quantitative, sequential time, the time you count) from *kairos* (the qualitative right time, the moment whose rightness you recognise). For the agent inside a timing window, kairos has a definite phenomenal shape: a *not-yet* of gathering readiness, a *now* of ripeness in which recognition and action arrive as one stroke, and a *too-late* of foreclosed possibility. This concept page consolidates the Map's treatment of that structure—distributed across several topic articles—into a single citable node, and draws together the cross-domain exhibits (musical, surgical, conversational, martial) where the same window-shape recurs. The Map's distinctive claim, developed in the final section and flagged there as posited rather than proven, is that the *phenomenal unity* of the kairos moment is a candidate correlate of the consciousness-physics interface its tenets describe.
+
+<details class="yt-embed" data-video-id="uGI6v_6HAAY">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/uGI6v_6HAAY">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Chronos and Kairos: The Distinction
 
