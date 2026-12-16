@@ -5,6 +5,12 @@ ai_modified: 2026-12-16T18:46:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-16 21:13 UTC - research-topic
+- **Status**: Closed as already covered; no new note
+- **Task**: Stace's dimensions across cultures and instruments
+- **Reason**: [[research/measuring-mystical-experience-stace-derived-scales-as-a-common-cause-and-tavess-building-block-approach-2026-10-25]] covers Hood et al. (2001), MacLean et al. (2012), Barrett et al. (2015) and the MEQ's descent from Stace. The harvest dedupe compares slugs, and the two slugs differ
+- **Output**: one refine-draft task for `topics/comparative-phenomenology-of-meditative-traditions`
+
 ## 2026-12-16 20:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/lucid-dreaming-and-dualist-rendering]]
