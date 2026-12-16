@@ -39,16 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: `topics/cognitive-phenomenology-and-the-irreducibility-of-thought` L91 ends the self-stultification paragraph "…is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate", stating materialism's failure as flatly as the L99 sentence the 12-14 tenet-check item 4(b) re-graded
-- **Type**: refine-draft
-- **File**: obsidian/topics/cognitive-phenomenology-and-the-irreducibility-of-thought.md
-- **Status**: pending
-- **Source**: refine-draft 2026-12-14 22:09Z (tenet-check 12-14 item 4(b)), out-of-scope finding; driver grep 22:1xZ (count 1)
-- **Generated**: 2026-12-14
-- **Review file**: reviews/tenet-check-2026-12-14.md
-- **Headroom**: 2,901/4,000 by analyze_length at 22:09Z; net ≤ +5.
-- **Notes**: Re-grep `is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate` (count 1) and print the whole L91 paragraph. Re-grade it to match the 12-14 L99 wording ("the very cognitive phenomenology the Map holds materialism cannot accommodate"), e.g. "…the kind of irreducible cognitive phenomenology the Map holds their position cannot accommodate" (+3). Keep the self-stultification argument itself and its structure. Stay compatible with `positions/thought-and-understanding` L43 ("constrains rival accounts without establishing irreducibility or causal efficacy"). Touch only this sentence; leave L99, L105, L107, L109 and L131. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy. No browser tools.
-
 ### P3: Five defects the 2026-12-14 `voids/source-attribution-void` deep review fixed survive on siblings and its seed note: "at 88% against 10% chance" without "up to" (`topics/cross-architecture-llm-introspection` L68), "Nisbett and Wilson (1977) established" (`voids/self-opacity` L104), "weakly correlated with actual source" (`topics/source-attribution-divergence` L71; `concepts/introspection` L65), and the Wikipedia-sourced Schacter "orphaned content" claim in the research note
 - **Type**: refine-draft
 - **File**: obsidian/topics/cross-architecture-llm-introspection.md
@@ -9755,8 +9745,33 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: 2,908/4,000 by analyze_length; net ≤ +90.
 - **Notes**: Re-read the section's three paragraphs and locate by text. (1) "So genuine reasoning requires something beyond the physical": attribute it as the argument's conclusion, since the sentence stands outside "holds that". (2) "features that physical causation cannot instantiate" and "a normative distinction (valid versus invalid) that physical description cannot capture": grade as the argument's claims. "The phenomenal character of valid inference differs from the phenomenal character of invalid inference accepted through bias" is also stated as fact: a confident reasoner who is wrong can feel just as compelled, so a felt difference does not track validity reliably. Check `topics/phenomenology-of-intellectual-life` and `voids/inference-void` for what the Map already says, and match it. (3) "materialism, if true, undermines the rational credentials of the very reasoning that leads to its acceptance": add the functionalist reply in one sentence (physical systems can implement norms, as a theorem prover does) and the linked page's answer (implementing versus grasping, [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/)), with its own limit. Keep the argument as one the Map holds; do not withdraw it. The epiphenomenalism case is stronger than the physicalism case, and that page says so: do not merge them. Never concede epiphenomenalism. Keep the 12-16 closing sentence ("the Map holds to be irreducible, and which it argues their position cannot accommodate"). Stay compatible with [P-TU1](/positions/thought-and-understanding/#p-tu1). No "This is not X. It is Y."; no "load-bearing". MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify the Hugo copy. No commit.
 
+### P3: `topics/phenomenology-of-trust` enlists Baier, Jones and Holton together ("All three accounts point toward what the Map emphasises") although Baier and Holton differ on whether trust can be willed, and its gloss of Baier drops what makes her account one of trust
+- **Type**: refine-draft
+- **File**: obsidian/topics/phenomenology-of-trust.md
+- **Status**: pending
+- **Source**: driver, read while sharing the page 2026-12-16 22:4xZ; checked against the SEP "Trust" entry (raw HTML), the primary papers were not read
+- **Generated**: 2026-12-16
+- **Headroom**: 2661/4,000 by analyze_length 2026-12-16; net ≤ +60.
+- **Notes**: (1) "Annette Baier's influential analysis (1986) identified trust as accepted vulnerability to another's possible ill will — a characterisation that foregrounds the felt dimension." On SEP, Baier's trust is reliance on someone's GOODWILL, with betrayal the fitting response to its failure (1986: 234-5). Read Baier 1986 (*Ethics* 96(2):231-260) around p. 235 for the exact vulnerability sentence; a driver recollection, NOT verified, is that it has a qualifier such as "possible but not expected". Quote it exactly or paraphrase with the qualifier. "Foregrounds the felt dimension" is the Map's reading, so label it. (2) The page uses Holton (1994) for "you can decide to trust someone", then says all three accounts agree with the Map. SEP quotes Baier: "Trust me!" is "for most of us an invitation which we cannot accept at will" (1986: 244), and reports Holton as reading her as his opponent. State the disagreement in a clause. (3) §Trust as Conscious Risk: "You cannot genuinely trust someone without experiencing the choice to do so" conflicts with Baier and with trust nobody chose (an infant's, or the default openness to testimony the page itself credits to Reid). Scope it to deliberate trust. (4) "The devastation of betrayed trust exceeds what any rational model of revised expectations would predict": uncited universal; grade it. Keep the page's honest stipulation paragraph (habitual trust) as it stands. No "This is not X. It is Y."; no "load-bearing". MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify the Hugo copy. No browser tools. No commit.
+
+### P3: Three pages still say mental content is STORED without source tags, a storage claim the cited authors do not make (Johnson, Hashtroudi & Lindsay 1993: people "do not typically directly retrieve" such a tag): `apex/phenomenal-variation-within-a-species` L114, `concepts/naturally-occluded` L85, `voids/voids` L180
+- **Type**: refine-draft
+- **File**: obsidian/apex/phenomenal-variation-within-a-species.md
+- **Secondary files**: obsidian/concepts/naturally-occluded.md, obsidian/voids/voids.md
+- **Status**: pending
+- **Source**: driver sweep 2026-12-16 23:13Z, after the same fix on `source-attribution-divergence` and `introspection`
+- **Generated**: 2026-12-16
+- **Review file**: reviews/deep-review-2026-12-14-source-attribution-void.md
+- **Headroom**: measure each with analyze_length first; every edit net ≤ +2 words.
+- **Notes**: Re-grep: "is not stored with native source tags"; "the absence of native origin tags on mental content"; "Why mental content lacks native origin tags". Restate each as a claim about retrieval with the qualifier, e.g. "origin is typically inferred, not directly retrieved". On `voids/voids` this is a gloss of `voids/source-attribution-void`: match that page's current opening. Report, do not edit: that page itself says at about L109 "the source tag the introspector reaches for was never written, not merely lost", which may go further than its corrected source paragraph. Touch nothing else. No "This is not X. It is Y."; no "load-bearing". MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo copies. No commit.
+
 ## Completed Tasks
 
+
+### ✓ 2026-12-16: `topics/cognitive-phenomenology-and-the-irreducibility-of-thought` L91 ends the self-stultification paragraph "…is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate", stating materialism's failure as flatly as the L99 sentence the 12-14 tenet-check item 4(b) re-graded
+- **Type**: refine-draft
+- **File**: obsidian/topics/cognitive-phenomenology-and-the-irreducibility-of-thought.md
+- **Notes**: Re-grep `is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate` (count 1) and print the whole L91 paragraph. Re-grade it to match the 12-14 L99 wording ("the very cognitive phenomenology the Map holds materialism cannot accommodate"), e.g. "…the kind of irreducible cognitive phenomenology the Map holds their position cannot accommodate" (+3). Keep the self-stultification argument itself and its structure. Stay compatible with `positions/thought-and-understanding` L43 ("constrains rival accounts without establishing irreducibility or causal efficacy"). Touch only this sentence; leave L99, L105, L107, L109 and L131. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy. No browser tools.
 
 ### ✓ 2026-12-16: Research Stace's dimensions across cultures and instruments: the Mysticism Scale in Iran and the MEQ's provenance
 - **Type**: research-topic

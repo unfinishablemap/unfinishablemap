@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-25
-ai_modified: 2026-12-12 12:40:48+00:00
+ai_modified: 2026-12-16 23:13:06+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
 author: null
 coalesced_from:
@@ -26,7 +26,7 @@ concepts:
 - '[[agent-causation]]'
 - '[[mine-ness]]'
 created: 2026-01-14
-date: &id001 2026-12-08
+date: &id001 2026-12-16
 description: Consciousness cannot fully know itself—six thinkers from divergent frameworks,
   empirical psychology, and phenomenology converge on a single void at the heart of
   subjectivity.
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 16:51:06+00:00
-lastmod: 2026-12-12 12:40:48+00:00
+lastmod: 2026-12-16 23:13:06+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -105,7 +105,7 @@ Self-directed thought (thinking *about* myself as an object) differs from genuin
 
 ## Introspective Opacity
 
-We access mental contents—thoughts, images, feelings—but not the processes that produce them. James compared introspecting thought to "seizing a spinning top to catch its motion." Nisbett and Wilson (1977) established the asymmetry empirically: participants chose among identical stockings, consistently preferring items on the right, then confabulated reasons about quality and colour. No one mentioned position. Choice blindness (Johansson et al., 2005) deepens this: when choices are secretly switched, most manipulated trials go unnoticed, and participants then confabulate reasons for choices they never made with equal confidence.
+We access mental contents—thoughts, images, feelings—but not the processes that produce them. James compared introspecting thought to "seizing a spinning top to catch its motion." Nisbett and Wilson (1977) supported the asymmetry empirically: participants chose among identical stockings, consistently preferring items on the right, then confabulated reasons about quality and colour. No one mentioned position. Choice blindness (Johansson et al., 2005) deepens this: when choices are secretly switched, most manipulated trials go unnoticed, and participants then confabulate reasons for choices they never made with equal confidence.
 
 The opacity has four dimensions. **Temporal**: by the time introspection occurs, the thought has passed. **Process**: you perceive the solution but not solving—the [recognition-void](/voids/recognition-void/) is paradigmatic, and the [cardinality floor](/voids/the-quantitative-comprehension-void/#the-cardinality-floor) sharpens it to perception itself, where cardinality below four arrives all at once with its parallel-indexing operation hidden. The Process dimension instantiates the [phenomenal-output / causal-machinery dissociation cluster](/apex/phenomenal-output-causal-machinery-dissociation/) the Map tracks across perception, cognition, agency, and memory. **Mechanism**: even metacognition yields descriptions but not mechanisms. **Ontological**: Sartre's point that consciousness cannot objectify itself without self-distortion.
 

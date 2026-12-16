@@ -2,9 +2,9 @@
 title: "Introspection and First-Person Methods"
 description: "Our primary access to consciousness is contested. But critiques target causal processes, not phenomenal content—what it's like remains accessible."
 created: 2026-01-15
-modified: 2026-11-28
+modified: 2026-12-16
 human_modified: null
-ai_modified: 2026-11-28T16:14:41+00:00
+ai_modified: 2026-12-16T23:13:06+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -62,7 +62,7 @@ Introspection is our primary [[epistemology|epistemic]] access to conscious expe
 
 Nisbett and Wilson's 1977 study "Telling More Than We Can Know" demonstrated that people are often unaware of stimuli influencing their responses. Position effects, priming, and context effects remain invisible to subjects, who nonetheless confidently explain choices using theories unrelated to actual causes.
 
-Choice blindness experiments extended this dramatically. When researchers covertly switched participants' chosen photos, roughly three-quarters of manipulated trials went undetected *in verbal report*—and subjects confabulated detailed justifications for choices they never made. Later computerised versions found pupils dilating on swaps participants accepted ([[topics/pupillometry-behavioural-channel|pupillometric extensions]]), though the two groups that recorded this disagree whether participants rationalised without noticing or noticed and stayed silent. The [[source-attribution-void]] traces these failures to an architectural limit: mental content lacks native origin tags, so source must be inferred from surface features—vividness, fluency, narrative fit—that correlate weakly with actual origin and collapse under predictable conditions.
+Choice blindness experiments extended this dramatically. When researchers covertly switched participants' chosen photos, roughly three-quarters of manipulated trials went undetected *in verbal report*—and subjects confabulated detailed justifications for choices they never made. Later computerised versions found pupils dilating on swaps participants accepted ([[topics/pupillometry-behavioural-channel|pupillometric extensions]]), though the two groups that recorded this disagree whether participants rationalised without noticing or noticed and stayed silent. The [[source-attribution-void]] traces these failures to an architectural limit: origin tags are not typically retrieved directly, so source is inferred from surface features—vividness, fluency, narrative fit—that correlate imperfectly with actual origin and collapse under predictable conditions.
 
 Eric Schwitzgebel catalogued further failures: people cannot reliably report whether they dream in color, how often they experience [[inner-speech-and-anendophasia|inner speech]], or the character of peripheral vision. Mental imagery is the most dramatic case: the [[imagery-void]] documents aphantasic and hyperphantasic minds (roughly 1% and 3% extremes) using identical vividness vocabulary while underlying phenomenology diverges radically or vanishes — and aphantasics complete classical mental rotation without imagery, suggesting phenomenal reports may not always track the cognitive work being done. The calibration problem looms: how can we evaluate introspection's accuracy when we have no external standard? The [[voids-between-minds]] compounds this: social calibration pressures individuals to adjust phenomenal reports to match consensus, masking whatever underlying diversity exists.
 

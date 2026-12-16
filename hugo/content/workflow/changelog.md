@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-16 23:13 UTC - refine-draft
+- **Status**: Success
+- **Task**: Carry the 2026-12-14 source-attribution-void corrections to four pages and the seed note
+- **Files**: [cross-architecture-llm-introspection](/topics/cross-architecture-llm-introspection/) ("up to 88%", early-layer injections only); [self-opacity](/voids/self-opacity/) (Nisbett and Wilson "supported", not "established"); [source-attribution-divergence](/topics/source-attribution-divergence/) and [introspection](/concepts/introspection/) (features correlate "imperfectly" with source; origin tags are not typically retrieved, instead of absent); research/voids-source-attribution-void-2026-04-21 (six dated corrections)
+- **Note**: made by the loop driver without a fork, wording taken from reviews/deep-review-2026-12-14-source-attribution-void
+
 ## 2026-12-16 22:12 UTC - refine-draft
 - **Status**: Success
 - **Task**: Re-grade the self-stultification paragraph's closing sentence

@@ -2,9 +2,9 @@
 title: "Source-Attribution Divergence"
 description: "Human+AI exploration of source-attribution divergence—the within-species spread of accuracy in tracing the origin of one's own thoughts—as the third leg of the within-species phenomenal-divergence cluster."
 created: 2026-05-09
-modified: 2026-05-09
+modified: 2026-12-16
 human_modified:
-ai_modified: 2026-11-11T23:48:59+00:00
+ai_modified: 2026-12-16T23:13:06+00:00
 last_deep_review: 2026-10-06T12:13:41+00:00
 draft: false
 topics:
@@ -31,7 +31,7 @@ related_articles:
   - "[[phenomenal-variation-within-a-species]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 ai_generated_date: 2026-05-09
 last_curated:
 ---
@@ -68,7 +68,7 @@ How strongly performance on one form predicts performance on the others has not 
 
 **Loftus and the misinformation literature (from 1974).** Loftus and Palmer (1974) and the long programme that followed established that post-event suggestion can durably alter source memory, with the altered memory held with the same confidence as veridical memory. Misinformation is *integrated* into the trace rather than added as a flagged annotation. Population studies of misinformation susceptibility yield distributions, not single rates.
 
-**Source-monitoring framework (Johnson, Hashtroudi and Lindsay 1993).** Source amnesia in amnesic patients (Schacter, Harbluk and McLachlan 1984) had isolated origin-loss from content-loss a decade earlier. The canonical theoretical synthesis treats source attribution as inferential: memories lack native source tags; origin is inferred from contextual, sensory, semantic, emotional, and cognitive-operation features. The features used for inference are weakly correlated with actual source, so accuracy depends on cognitive variables (encoding depth, attention, working memory) that vary across people—the population spread is predicted by the framework, not a separate finding.
+**Source-monitoring framework (Johnson, Hashtroudi and Lindsay 1993).** Source amnesia in amnesic patients (Schacter, Harbluk and McLachlan 1984) had isolated origin-loss from content-loss a decade earlier. The canonical theoretical synthesis treats source attribution as inferential: origin is typically inferred, not directly retrieved, from contextual, sensory, semantic, emotional, and cognitive-operation features. The features used for inference are imperfectly correlated with actual source, so accuracy depends on cognitive variables (encoding depth, attention, working memory) that vary across people—the population spread is predicted by the framework, not a separate finding.
 
 **Reality-monitoring update (Mitchell and Johnson 2009).** The update distinguishes reality-monitoring (internal vs. external origin) sharply from external source monitoring, and surveys the converging behavioural, neuroimaging, and clinical literature. Schnider's (2003) confabulation work supplies the pathological-extreme clinical anchor: orbitofrontal lesions produce persistent confabulation in which past memories contaminate present reality—exaggerated population variation, not a different mechanism.
 

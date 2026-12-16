@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Source-Attribution Void"
 created: 2026-04-21
-modified: 2026-04-21
+modified: 2026-12-16
 human_modified: null
-ai_modified: 2026-04-21T12:45:00+00:00
+ai_modified: 2026-12-16T23:13:06+00:00
 draft: false
 target_section: voids
 topics:
@@ -26,7 +26,7 @@ related_articles:
   - "[[agency-verification-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-opus-5-5
 ai_generated_date: 2026-04-21
 last_curated: null
 ---
@@ -57,8 +57,8 @@ Consciousness encounters its own contents *already detached from their origin*. 
 - **URL**: https://memlab.yale.edu/sites/default/files/files/1993_Johnson_Hashtroudi_Lindsay_PsychBull.pdf
 - **Type**: Foundational psychological framework
 - **Key points**:
-  - Memories do not contain native labels specifying source. The mind *infers* origin from characteristic features of the memory trace.
-  - Inferred features include: contextual attributes (spatial/temporal detail), sensory attributes (colour, pitch), semantic and emotional qualities, and traces of internal cognitive operations (reasoning effort).
+  - Memories do not contain native labels specifying source. The mind *infers* origin from characteristic features of the memory trace. [Correction 2026-12-16: Johnson, Hashtroudi & Lindsay (1993, p. 3) make a claim about retrieval, with a qualifier: people "do not typically directly retrieve an abstract tag or label that specifies a memory's source". They do not say memories contain no labels.]
+  - Inferred features include: contextual attributes (spatial/temporal detail), sensory attributes (colour, pitch), semantic and emotional qualities, and traces of internal cognitive operations (reasoning effort). [Correction 2026-12-16: "reasoning effort" is not their example; p. 4 lists "organizing, elaborating, retrieving, and identifying".]
   - "Reality monitoring" is the special case of distinguishing memories of internal events (imagined, dreamed, thought) from memories of external events (perceived, witnessed). The two are confused in characteristic conditions.
   - Source attribution is therefore probabilistic and inferential — not direct readout.
 - **Tenet alignment**: Strong support for the claim that introspection delivers reconstructed inferences, not raw access to mind-side facts. Compatible with self-opacity and predictive-construction-void.
@@ -105,8 +105,8 @@ Consciousness encounters its own contents *already detached from their origin*. 
 - **URL**: https://en.wikipedia.org/wiki/Cryptomnesia
 - **Type**: Wikipedia/review entry pointing to Brown & Murphy 1989 et al.
 - **Key points**:
-  - Subjects routinely "originate" ideas they had encountered before but forgotten encountering.
-  - 3–9% of generated items in category-fluency tasks turn out to be plagiarized from a previous round, with the subject confident of originality.
+  - Subjects routinely "originate" ideas they had encountered before but forgotten encountering. [Correction 2026-12-16: "routinely" is unsupported. The Brown & Murphy (1989) abstract says plagiarism "occurred in all three tasks … in each experiment, despite instructions to avoid such intrusions".]
+  - 3–9% of generated items in category-fluency tasks turn out to be plagiarized from a previous round, with the subject confident of originality. [Correction 2026-12-16: the review found no confidence measure in the paper, and the 3–9% rate comes from a secondary source (APA Monitor).]
   - Higher cognitive load at encoding increases the rate.
   - **Fluency is misattributed to self-generation**: the ease with which a thought arrives is taken as evidence it is "mine."
 - **Tenet alignment**: Concrete instantiation of the void; suggests a specific *failure mode* (high-fluency content gets flagged as self-originated).
@@ -119,7 +119,7 @@ Consciousness encounters its own contents *already detached from their origin*. 
 - **Key points**:
   - Disconnect between semantic memory (the fact) and episodic memory (the context of acquiring the fact) is the default condition for most knowledge — most things you know, you cannot trace.
   - Source amnesia is "near-daily" and pervasive, not pathological.
-  - Most beliefs operate as *orphaned content* — known to be true, with no recoverable provenance.
+  - Most beliefs operate as *orphaned content* — known to be true, with no recoverable provenance. [Correction 2026-12-16: this section came from Wikipedia's "Source amnesia" entry. Schacter, Harbluk & McLachlan (1984) tested patients with severe memory disorders, who failed to recollect either source on nearly 40% of the trials where they retrieved an item; normal subjects at matched recall "rarely failed" to do so. The paper does not support a claim about most beliefs.]
 - **Tenet alignment**: Suggests source-orphaning is the architectural baseline, not a failure mode. The void is constitutive.
 - **Quote**: "Everybody experiences source amnesia on a near daily basis, as for much of our knowledge it is important to remember the knowledge itself, rather than its source."
 
@@ -153,7 +153,7 @@ This is primarily an **occluded** void with constitutive unexplorable structure.
 The void has three layers:
 
 1. **Constitutive layer (architectural)** — Mental content is not stored with native source tags. Source must be inferred at retrieval.
-2. **Inferential layer (procedural)** — The features used for inference (vividness, fluency, narrative coherence with self-image) are weakly correlated with actual source.
+2. **Inferential layer (procedural)** — The features used for inference (vividness, fluency, narrative coherence with self-image) are weakly correlated with actual source. [Correction 2026-12-16: "weakly" is unsupported; Johnson et al. say source decisions "capitalize on average differences" and are subject to error. Read "imperfectly".]
 3. **Confabulatory layer (defensive)** — When source cannot be reconstructed, the mind silently *generates* a plausible source, with no phenomenal flag distinguishing reconstruction from confabulation.
 
 ### Evidence for the Limit
