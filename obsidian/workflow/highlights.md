@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-16T08:13:25.950904'
+ai_modified: 2026-12-16T08:13:53+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Twenty of 68 good sleepers, woken from stage 2 or REM sleep, said they had just been awake. Were they wrong, or is sleep scoring too coarse? Later EEG work favours the sleepers without settling it. No validated inner mark tells you when your “I was awake” is true.
 
 **Type**: insight  
+**Tweet**: https://x.com/unfinishablemap/status/2133113347906089144  
 **Link**: [[wakefulness-void]]
 
 ---
