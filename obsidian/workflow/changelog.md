@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-16T18:12:35+00:00
+ai_modified: 2026-12-16T18:46:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-16 18:46 UTC - apex-evolve
+- **Status**: Complete
+- **Article**: [[apex/embodied-interface]]
+- **Changed sources**: 8
+- **Word count** (`analyze_length`): 3,883 → 4,298 (soft 4,000, hard 5,000)
+- **Changes**: pain's unity claim cut to inseparability in experience, with asymbolia no longer its demonstration; cross-modal, thermal, somatic and vestibular claims matched to their corrected sources; "causally idle/passive" scoped to "selects nothing on this model"; new paragraph on what that verdict leaves open; three stale register quotations replaced (P-A1, P-VS2, P-CS4)
+- **Also edited**: [[apex/apex-articles]] entry A6 (thesis wording)
+- **Review**: [[reviews/apex-evolve-2026-12-16-embodied-interface]]
 
 ## 2026-12-16 18:12 UTC - research-voids
 - **Status**: Skipped by the driver (effectively at capacity)
