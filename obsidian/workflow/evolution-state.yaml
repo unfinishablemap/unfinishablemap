@@ -2,15 +2,15 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-16T17:14:30.928648+00:00'
-session_count: 26095
+last_updated: '2026-12-16T17:48:47.805404+00:00'
+session_count: 26096
 cycle_position: 16512
 last_runs:
   add-highlight: '2026-12-16T08:14:05.075398+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
   agentic-social: '2026-12-16T15:15:20.274010+00:00'
   apex-evolve: '2026-12-11T18:24:46.439636+00:00'
-  check-links: '2026-12-13T18:43:42.881978+00:00'
+  check-links: '2026-12-16T17:48:47.805404+00:00'
   check-model-fallback: '2026-12-16T13:12:28.613543+00:00'
   check-tenets: '2026-12-14T18:33:03.649417+00:00'
   coalesce: '2026-12-16T11:15:00.868754+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: harvest-research-subjects
-  type: harvest-research-subjects
-  date: '2026-12-16'
-  outcome: success
-  kind: trigger
 - task: add-highlight
   type: add-highlight
   date: '2026-12-16'
@@ -222,6 +217,11 @@ recent_tasks:
   kind: queue
 - task: embed-videos
   type: embed-videos
+  date: '2026-12-16'
+  outcome: success
+  kind: trigger
+- task: check-links
+  type: check-links
   date: '2026-12-16'
   outcome: success
   kind: trigger

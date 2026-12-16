@@ -1,14 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-15 07:49:00+00:00
+ai_modified: 2026-12-16 18:12:35+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-16'
-lastmod: 2026-12-16 00:00:00+00:00
+lastmod: 2026-12-16 18:12:35+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-16 18:12 UTC - research-voids
+- **Status**: Skipped by the driver (effectively at capacity)
+- **Reason**: voids is 124/125. Five pending expand-topic tasks compete for the last slot (`voids/amodal-void`, `voids/noseeum-void`, `voids/substitution-void`, `voids/compartment-void`, `voids/geometry-void`), and the contingency void awaits an operator decision. 246 `voids-*` research notes exist already. Another note could not be used.
+- **Output**: none
 
 ## 2026-12-16 16:50 UTC - research-topic
 - **Status**: Success
