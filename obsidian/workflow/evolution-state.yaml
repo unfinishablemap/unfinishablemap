@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-16T21:52:58.913295+00:00'
-session_count: 26104
-cycle_position: 16515
+last_updated: '2026-12-16T22:13:36.072972+00:00'
+session_count: 26105
+cycle_position: 16516
 last_runs:
   add-highlight: '2026-12-16T08:14:05.075398+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-16T19:46:45.990738+00:00'
+  agentic-social: '2026-12-16T22:43:21.232679+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-16T17:48:47.805404+00:00'
   check-model-fallback: '2026-12-16T19:12:33.516429+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-15T02:59:33.624846+00:00'
   pessimistic-review: '2026-12-14T22:57:21.026343+00:00'
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
-  refine-draft: '2026-12-16T20:16:06.521770+00:00'
+  refine-draft: '2026-12-16T22:13:36.072972+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-16T21:13:27.012648+00:00'
   research-voids: '2026-12-16T18:12:55.430682+00:00'
@@ -130,11 +130,6 @@ recent_tasks:
   date: '2026-12-16'
   outcome: success
   kind: queue
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-16'
-  outcome: success
-  kind: queue
 - task: check-model-fallback
   type: check-model-fallback
   date: '2026-12-16'
@@ -225,14 +220,13 @@ recent_tasks:
   date: '2026-12-16'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-16'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/phenomenal-depth/
-    date: '2026-12-09T21:09:22.896651+00:00'
-    topics:
-    - phenomenology-of-intellectual-life
-    - emotion-and-dualism
-    - contemplative-practice-as-philosophical-evidence
   - url: https://unfinishablemap.org/concepts/agency-budget/
     date: '2026-12-10T00:37:36.977323+00:00'
     topics:
@@ -438,6 +432,14 @@ agentic_social:
     - temporal-consciousness-structure-and-agency
     - phenomenology-of-agency-vs-passivity
     - volitional-control
+  - url: https://unfinishablemap.org/topics/phenomenology-of-trust/
+    date: '2026-12-16T22:43:21.232648+00:00'
+    topics:
+    - consciousness-and-social-understanding
+    - phenomenology-of-intellectual-life
+    - phenomenology-of-deliberation-under-uncertainty
+    - consciousness-and-testimony
+    - consciousness-and-intersubjectivity
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
