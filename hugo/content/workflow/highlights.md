@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-15T08:09:35+00:00'
+ai_modified: '2026-12-16T08:13:25.950904'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-15'
+date: '2026-12-16'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-15 08:09:35+00:00
-modified: '2026-12-15'
+lastmod: 2026-12-16 08:13:25.950904+00:00
+modified: '2026-12-16'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-16: Asleep by the Recording, Awake by Your Own Account
+
+Twenty of 68 good sleepers, woken from stage 2 or REM sleep, said they had just been awake. Were they wrong, or is sleep scoring too coarse? Later EEG work favours the sleepers without settling it. No validated inner mark tells you when your “I was awake” is true.
+
+**Type**: insight  
+**Link**: [wakefulness-void](/voids/wakefulness-void/)
+
+---
+
 ### 2026-12-15: Many-Worlds Has No Branch Count to Grow
 
 The Map said many-worlds' branches multiply exponentially. Wallace, its leading defender, says there is no well-defined branch number: branching is continuous. The Map's case against it now rests on one ground, the indexical question; probability worries are costs.
@@ -211,16 +220,6 @@ We once said consciousness cannot neutrally investigate its own nature. Now we s
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2126226699247333478  
 **Link**: [interested-party-void](/voids/interested-party-void/)
-
----
-
-### 2026-11-26: When Experience Stops Feeling Like Your Own
-
-Depersonalisation patients report that experience continues but stops feeling theirs. They do not report seeing how ownership was constructed: it shows itself as absence, never as machinery. The Map grants dualism explains this no better than self-model accounts.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2125864229940986178  
-**Link**: [mine-ness](/concepts/mine-ness/)
 
 ---
 
