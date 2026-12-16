@@ -1,21 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-19
-ai_modified: 2026-11-02 10:42:24+00:00
+ai_modified: 2026-12-16 21:50:05+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5
 author: null
 concepts:
 - '[[phenomenology]]'
 - '[[introspection]]'
 created: 2026-04-19
-date: &id001 2026-04-27
-description: Human+AI exploration of why consciousness cannot witness the affective
-  atmosphere within which all its witnessing takes place.
+date: &id001 2026-12-16
+description: Human+AI exploration of how far consciousness can witness the mood within
+  which its witnessing takes place, with each layer of opacity graded against its
+  evidence.
 draft: false
 human_modified: null
 last_curated: null
-last_deep_review: 2026-07-17 10:01:32+00:00
-lastmod: 2026-11-02 10:42:24+00:00
+last_deep_review: 2026-12-16 21:50:05+00:00
+lastmod: 2026-12-16 21:50:05+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -29,55 +30,60 @@ related_articles:
 - '[[three-kinds-of-void]]'
 - '[[causal-interface]]'
 - '[[cross-state-void]]'
+- '[[alexithymia]]'
 title: The Mood Void
 topics:
 - '[[philosophy-of-mind]]'
 - '[[consciousness]]'
 ---
 
-Consciousness is always in some mood. A pervasive affective background colours perception, memory, judgment, and salience before any specific emotion or thought arises. Yet moods resist introspection in ways ordinary emotions do not: they lack determinate objects, their origins are shielded by unconscious processes, and their effects on cognition operate below the threshold of noticing. The Mood Void is the structural limit on consciousness's ability to witness the affective atmosphere within which all its witnessing takes place.
+Some mood seems always to be with us, colouring perception, memory and judgment before any specific emotion or thought arises. Yet moods resist introspection in ways ordinary emotions do not: they commonly lack a particular object, their causes are often hidden, and their effects on cognition can go unnoticed. The Mood Void is the proposed limit on consciousness's ability to witness the affective atmosphere within which its witnessing takes place. The evidence for it is uneven: strongest for hidden causes, partial for uncertain identity, and thinnest for the deepest layer.
 
-The Mood Void has a three-layer structure (explained below): **origin opacity** (we cannot access what caused the current mood), **identity opacity** (we often cannot cleanly name which mood we are in), and **constitutive opacity** (we cannot observe how the mood is shaping the cognition that attempts to observe it). It is distinct from the [Valence Void](/voids/valence-void/) — which asks why experience has good/bad character at all — and the [Affective Void](/voids/affective-void/) — which concerns emotions beyond human reach. The Mood Void concerns the opacity of the one affective state we are always inside of. Its diachronic counterpart is the [Cross-State Void](/voids/cross-state-void/): the current mood is a lens invisible from inside, while familiar states one is not now in, such as hunger or rage, reach the present one only as an attenuated trace, without their full pull.
+The Mood Void has a three-layer structure (explained below): **origin opacity** (we have no direct access to what caused the current mood), **identity opacity** (we often cannot cleanly name which mood we are in), and **constitutive opacity** (we may be unable to observe how the mood is shaping the cognition that attempts to observe it). It is distinct from the [Valence Void](/voids/valence-void/) — which asks why experience has good/bad character at all — and the [Affective Void](/voids/affective-void/) — which concerns emotions beyond human reach. The Mood Void concerns the opacity of the affective state we are already inside of. Its diachronic counterpart is the [Cross-State Void](/voids/cross-state-void/): the current mood is a lens hard to see from inside, while familiar states one is not now in, such as hunger or rage, reach the present one only as an attenuated trace, without their full pull.
 
 ## Mood as Background, Not Object
 
-Philosophers often separate moods from emotions by intentional structure. Robert Solomon's standard formulation, rehearsed across contemporary emotion theory, holds that emotions are typically about particular objects whereas moods are "about nothing in particular, or sometimes they are about our world as a whole." Uriah Kriegel (2019), surveying this literature, notes that euphoria, melancholy, and depression cast "happy glows or somber shadows on every object and incident of our experience." Whether moods are genuinely non-intentional or merely diffusely world-directed remains disputed; what is less disputed is that moods do not pick out the way emotions do.
+Philosophers often separate moods from emotions by what they are about. Robert Solomon (1976, as quoted in Kriegel 2019) wrote that emotions are about particulars, whereas "moods are about nothing in particular, or sometimes they are about our world as a whole." Euphoria, melancholy, and depression, he continued, are about "the whole of our world, casting happy glows or somber shadows on every object and incident of our experience." So moods can have an object of a kind, the world. Uriah Kriegel places Solomon at the root of the "globalist strategy", which takes moods to be directed at the world or at everything indiscriminately, and argues against it. Whether moods are directed at anything remains disputed; that they single out no particular object is common ground here.
 
-Martin Heidegger's analysis in *Being and Time*, as reconstructed by Matthew Ratcliffe, treats mood (*Stimmung*) as more than a passing state. Being attuned in some way — *Befindlichkeit*, finding-oneself — is, on Ratcliffe's reading, an existentiale of Dasein: never absent, constitutive of having a world at all. Ratcliffe cites Heidegger: "The mood has already disclosed, in every case, Being-in-the-world as a whole, and makes it possible first of all to direct oneself towards something." Mood, on this reading, precedes and conditions intentional directedness rather than sitting alongside it.
+Martin Heidegger's analysis in *Being and Time*, as reconstructed by Matthew Ratcliffe, treats mood (*Stimmung*) as more than a passing state. Being in some mood or other is an existentiale of Dasein, essential to having a world at all, and *Befindlichkeit* names the characteristic of finding oneself in a world through a mood. Ratcliffe cites Heidegger: "The mood has already disclosed, in every case, Being-in-the-world as a whole, and makes it possible first of all to direct oneself towards something." Mood, on this reading, is a condition of possibility for intentional states.
 
-James Russell's *core affect* theory approaches the same territory empirically. Russell (2003) proposes a continuous bipolar state — valence crossed with arousal — that underlies all emotionally charged experience. "Core affect can be experienced as free-floating (mood) or can be attributed to some cause" (becoming emotion). Critically, Russell adds that "people have no direct access to [the] causal connections" that produce core affect. The background is continuous, influences reflexes and perception and cognition, and is opaque at the point of origin.
+James Russell approaches the territory empirically. Russell (2003) places *core affect*, a feeling that blends pleasure–displeasure with activation, at the heart of "emotion, mood, and any other emotionally charged event." It "can therefore be experienced as free-floating (mood) or can be attributed to some cause (and thereby begin an emotional episode)"; mood proper is prolonged core affect without an Object, or with only a quasi-Object. Russell adds that "people have no direct access to these causal connections", meaning those that produce core affect. The feeling itself he defines as consciously accessible, though when neutral and stable it may drop out of consciousness altogether.
 
-Two vocabularies, one phenomenon: a pervasive affective layer that frames experience rather than appearing within it.
+Both accounts describe a pervasive affective background. They disagree about its nature: Russell's is a state of a person, while Ratcliffe's Heidegger denies that moods are experienced as states of mind possessed by a subject. The Map borrows the phenomenology and leaves that dispute open.
 
 ## The Three Layers of Opacity
 
 ### Origin Opacity
 
-We rarely know why we are in our current mood. Weather, hormones, interoceptive drift, unprocessed micro-events, and the adaptive unconscious all contribute. When asked, we generate explanations.
+We often do not know why we are in our current mood. Sleep, hormones, bodily signals, small unprocessed events, and what Timothy Wilson (2002) calls the adaptive unconscious are all candidates. When asked, we generate explanations.
 
-Richard Nisbett and Timothy Wilson's classic work on introspection argues, as Wilson later put the conclusion, that "there may be little or no direct introspective access to higher-order cognitive processes." Subjects frequently do not register that a stimulus influenced a response, and — more tellingly — are unaware of their own unawareness. Asked why we feel as we do, we produce a priori implicit causal theories that may or may not track the actual determinants. The feeling of insight accompanies confabulation as readily as it accompanies reporting.
+Richard Nisbett and Timothy Wilson's 1977 review suggested that "there may be little or no direct introspective access to higher order cognitive processes." Subjects are sometimes unaware that a stimulus influenced a response, and their explanations rest on "a priori, implicit causal theories". Such reports can still be accurate, the authors add, when the influential stimulus is salient and a plausible cause. Their subject was judgment and behaviour; Russell's claim extends the point to affect, allowing that sometimes "the cause is obvious."
 
-Origin opacity is therefore a structural feature of how the affect-producing machinery interfaces with the introspective surface — more attention does not soften it, because attention is among the cognitive operations the affect already shapes.
+Origin opacity is therefore best read as a lack of *direct* access. We reach a mood's causes by inference, which succeeds when the cause is conspicuous and otherwise produces confident stories that may or may not track it.
 
 ### Identity Opacity
 
-Even when the mood is present, its identity can be elusive. Alexithymia research (the clinical literature cited in the [PMC review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8456171/)) describes individuals — up to roughly ten percent of the population at clinical levels — who have graded difficulty forming a "consciously accessible representation" of which affect they are currently experiencing. They know they are having *an* affect; they cannot identify which one.
+Even when a mood is present, its identity can be elusive. [Alexithymia](/concepts/alexithymia/) is a graded trait marked by difficulty identifying and describing feelings. Katharina Goerlich (2018), setting out Bird and Viding's model, describes "an inability to form a consciously accessible representation of one's own affective state", consistent with the diagnostic picture of people aware of having an emotion yet unsure which. Prevalence estimates vary: Hogeveen and Grafman's review (2021) gives 10 to 12% in non-brain-injured comparison groups, but also puts the rate in autism, about 50%, at "roughly 10 times the rate in the general population", which implies nearer 5%.
 
-Ordinary experience is closer to the alexithymic end of this spectrum than we typically admit. We often notice our mood only through its downstream effects — snapping at someone, finding everything flat, laughing too loudly — rather than through direct acquaintance. The phenomenal presence of mood and the introspective representation of mood operate as separable capacities, each able to vary while the other holds steady.
+Milder versions seem familiar. We sometimes notice our mood only through its downstream effects, such as snapping at someone, finding everything flat, or laughing too loudly. One reading is that the felt mood is present while its representation fails; another is that the affect is itself attenuated. The evidence on alexithymia does not settle which.
 
 ### Constitutive Opacity
 
-The deepest layer is the hardest to see. Even if we could reconstruct a mood's origin and name it correctly, we could not watch the mood shape the cognition that is doing the watching. Mood is part of the medium through which consciousness works — more like the optics of the lens than the scene on the film.
+The deepest layer is the hardest to establish. Even if we could reconstruct a mood's origin and name it correctly, we might be unable to watch it shape the cognition that is doing the watching. Mood would then be part of the medium through which consciousness works, more like the optics of the lens than the scene on the film.
 
-This lines up with what [self-opacity](/voids/self-opacity/) predicts as a general pattern. An observing system that uses a background condition to organise its observations cannot make that condition a clean target of observation without the observation itself being organised by the very thing under examination.
+The argument is a reflexive one, which [self-opacity](/voids/self-opacity/) develops generally: an observation organised by a background condition cannot present that condition from a neutral standpoint. It establishes that the observing is not mood-free, but leaves open whether the mood's influence must go undetected, since a biased observer can still learn of a bias and correct for it.
 
 ## Evidence from Mood Congruence
 
-One of the clearest empirical windows onto constitutive opacity comes from the mood-congruence literature. A recent meta-analysis (["Mood-Congruent Memory Revisited," PMC 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076454/)) summarises decades of findings: mood biases memory retrieval, attention, perceptual interpretation, and judgment toward mood-consistent content. In depressed individuals, "unconscious bias toward retrieval of depressing memories" helps sustain the mood in a self-reinforcing loop.
+Mood-congruence research shows that moods bias cognition. Whether the biasing is hidden from the person is a further question, and the research addresses it only in part.
 
-The striking feature is invisibility. Mood-congruent selection effects operate without awareness; subjects do not notice that their current mood has filtered what the mind has delivered. Consciousness is presented with the outputs of a process it cannot see — the affective colouring arrives already applied to the scene. A closed loop invisible to its occupant is the kind of pattern the constitutive-opacity layer would predict.
+Leonard Faul and Kevin LaBar (2023) systematically reviewed studies that induced moods in healthy participants and tested memory. Where new material was learned in the laboratory, 41 of 66 experiments reported mood-congruent memory for at least one mood. The review also covers the reverse, mood-incongruent recall, which can help repair a negative mood.
 
-Pharmacology reinforces the point from another angle. SSRIs, anxiolytics, caffeine, and alcohol alter mood through mechanisms the subject cannot detect phenomenologically, even when the mood change itself is noticeable. The pharmacodynamic chain from receptor binding to altered affect unfolds entirely below the phenomenal surface; the subject registers an outcome whose production is invisible. Whatever produces the colouring operates outside the coloured scene it produces.
+The nearest approach to hidden bias is work on implicit memory. A meta-analysis of 20 studies found that depressed groups preferentially recalled negative information on implicit tests (Gaddy & Ingram 2014). Such tests tap memory without asking for deliberate recollection; they do not ask whether people notice their mood doing the filtering. Faul and LaBar add that more research is needed to confirm the implicit effect for induced moods in healthy people.
+
+Other work suggests the influence can be caught. Schwarz and Clore (1983), as Faul and LaBar report, found greater life satisfaction on sunny days than rainy ones, but when participants were first asked about the weather the satisfaction difference vanished while the mood difference remained. Attending to a mood's source apparently removed its effect on the judgment. The finding is fragile: most of nine larger replications found no significant mood effect on such judgments (Yap et al. 2017), which weakens the case for the bias as well as for its correction.
+
+That no one could observe the influence while it operates goes beyond these studies. The Map holds constitutive opacity as a live hypothesis resting on the reflexive argument, with mood congruence as its setting rather than its proof.
 
 ## Phenomenology of the Edge
 
@@ -87,7 +93,7 @@ Approaching the Mood Void feels like trying to see one's glasses while wearing t
 - **Object formation.** Attending to a mood risks converting it into an emotion (giving it an object), which alters what was under investigation. This links to [inspection-induced mutation](/voids/mutation-void/): some states cannot be examined without being transformed by the examination. Boredom offers a sharper case: on the attentional definition, absorbed study of a bout supplies the engagement whose absence defines it (see the [boredom void](/voids/boredom-void/)).
 - **Diffuse texture.** A quality — ease, unease, heaviness, brightness — that resists further articulation. Articulation bottoms out before the mood does.
 
-Meditative traditions cultivate a skill of resting in mood without reifying it, and many practitioners report finer discrimination over time. Even these traditions, however, warn that "observing the observer" eventually runs into [self-opacity](/voids/self-opacity/). Practice can shift where the limit sits; it does not obviously dissolve the limit.
+Contemplative practice aims to rest in a mood without reifying it, and may shift where the limit sits. Reports of finer discrimination need independent checks, however. Khalsa et al. (2008) found no evidence that experienced meditators outperformed nonmeditators at detecting their own heartbeats, though the meditators rated their performance as superior. Confidence and access can come apart.
 
 ## Approaches to the Edge
 
@@ -105,29 +111,29 @@ None of these methods closes the void. They probe its shape from outside.
 
 ## What Would Falsify This
 
-Calling the Mood Void "structural" rather than "current-neuroscience-contingent" commits the Map to a testable pattern: interventions that narrow one opacity layer should hit diminishing returns before reaching the floor. The following findings would compel withdrawal or substantial revision of the structural claim:
+Calling the Mood Void "structural" rather than a limit of present methods commits the Map to a testable pattern. The following findings would compel withdrawal or substantial revision:
 
-- **Origin opacity collapses.** A training regimen (sustained meditation, biofeedback, long-form therapy) or a technological aid (neurofeedback, implanted neural monitoring) yields reliable, cross-validated introspective reports of mood causation — tracked against covert experimental manipulations of sleep, hormones, or micro-events — with accuracy approaching that of interoceptive reports of heart rate in skilled meditators.
-- **Identity opacity collapses.** Alexithymic confusion over one's current affective state yields fully to intervention (pharmacological, behavioural, technological), such that clinical scores converge on ceiling and the general population's ordinary mood-naming struggles disappear under training.
-- **Constitutive opacity collapses.** A subject, with instrumentation or training, produces moment-by-moment reports of how their current mood is shaping their cognition — which memories it biases toward, which perceptions it shades — verified against independent measurement of the biasing, without the reporting itself disrupting the biasing.
+- **Origin opacity collapses.** Training (meditation, biofeedback, long-form therapy) or a technological aid yields reliable introspective reports of mood causation, tracked against covert manipulations of sleep, hormones, or small events, with accuracy well above that of observers who guess from the same circumstances.
+- **Identity opacity collapses.** Alexithymic confusion yields fully to intervention, and the general population's ordinary struggles to name a mood disappear under training.
+- **Constitutive opacity collapses.** A subject produces moment-by-moment reports of how their current mood is shaping their cognition (which memories it favours, which perceptions it shades), verified against independent measurement, without the reporting itself disrupting the biasing.
 
-What the Map predicts, and what the void treats as its empirical content, is that these programmes will encounter floors rather than completion. The claim is graded: layers should narrow under serious intervention but stop short of dissolution, with similar residual gaps showing up across very different methods (training, pharmacology, neural interfaces). Convergence of independent programmes on a non-zero floor counts as confirmation; convergence on zero counts against. Brain–computer interfaces may one day read mood from outside the subject without collapsing the subject's own opacity to it.
+The Map expects these programmes to narrow each layer and stop short of dissolving it. Incomplete success alone would confirm nothing, since any immature method leaves a residue. Three marks would separate a structural floor from a present limitation: gains level off while instruments, training time, and sample sizes keep improving; unrelated methods stall at the same point; and the residue is specific, so that people become accurate about how a past mood biased them, or how another person's does, while remaining inaccurate about the mood now at work in their reporting. The third is the most telling, because general noise would not predict it. If the residue keeps shrinking, or falls equally on past and present moods, the structural reading loses.
 
 ## Relation to Site Perspective
 
-The Map interprets the Mood Void as structural evidence — not proof — that the opacity of mood aligns with what the Map's tenets predict about consciousness and its interface with the physical.
+The Mood Void is no evidence for the Map's tenets. A physicalist can accept all three layers, and no tenet predicts that mood should be opaque. What follows says how the void would fit if the tenets are true.
 
-The most directly relevant tenet is **Bidirectional Interaction**: consciousness causally influences the physical world. If that is correct, "through what channel?" becomes pressing. Mood joins attention, intention, salience, and interoceptive tone as tenet-compatible candidates — each continuous, pervasive, and introspectively opaque. What distinguishes mood among these is its Heideggerian disclosive function: mood conditions the field within which cognition operates, a structural role the other candidates play in narrower domains (attention spotlights within a field, intention selects within a field, salience ranks within a field). A tension remains in timescale: mood dynamics unfold over minutes to days, whereas the quantum selections implied by [minimal quantum interaction](/tenets/#minimal-quantum-interaction) operate orders of magnitude faster and decohere in warm tissue on sub-picosecond scales. Any mood-as-interface claim must bridge that gap — plausibly by reading slow mood variables as biased settings on faster underlying selections, rather than as the selections themselves. The region where the Map expects phenomenology and physics to be most densely braided is the region where introspection fails most completely; the Map reads that as alignment rather than proof, and mood as one candidate among several rather than uniquely privileged.
+The most directly relevant is **Bidirectional Interaction**: consciousness causally influences the physical world. If that is correct, "through what channel?" becomes pressing, and mood joins attention, intention, salience, and interoceptive tone as a candidate. What recommends mood is its reach: on the Heideggerian account it conditions the field within which attention, intention, and salience operate. What counts against it is timescale. Moods last minutes to days, whereas the selections implied by [minimal quantum interaction](/tenets/#minimal-quantum-interaction) would act far faster. A mood-as-interface claim must bridge that gap, perhaps by reading slow mood variables as biased settings on faster underlying selections. Opacity does not strengthen the candidacy, since much plainly physical processing is equally hidden from introspection. The proposal is speculative, and mood is one candidate among several.
 
-**Dualism** is compatible with — rather than proved by — the alexithymia data. The dissociation between having an affective state and knowing which one can be produced by purely functional architectures with separable modules for affect-generation and affect-representation (interoceptive-inference models in the predictive-processing literature make this move; see the [Predictive Construction Void](/voids/predictive-construction-void/) for a fuller treatment of how that machinery itself eludes introspection). What the Map adds is a reading on which the phenomenal residue after all such functional description — the felt disclosive quality of being-in-a-mood — is what dualism captures. The inferential relation here is compatibility, which falls short of confirmation.
+**Dualism** is compatible with the alexithymia data and gains no support from them. Functional architectures with separate modules for generating and representing affect can produce the same failures of identification (see the [Predictive Construction Void](/voids/predictive-construction-void/) on how such machinery eludes introspection). What the Map adds is a reading on which the felt quality of being in a mood remains after the functional description is complete. Its grounds for that lie in the general case for dualism, outside this void.
 
-**Occam's Razor Has Limits** applies to the strongest reductionist reply, which is the architectural one rather than the "moods are neurochemistry; introspection is noisy" caricature. A serious reductionist maps the three opacity layers onto known neural divisions: origin opacity onto prefrontal confabulation of causal attribution (Nisbett-Wilson's point that we are unaware of our own unawareness, read as a PFC limit); identity opacity onto insular-cortex interoceptive signalling (alexithymia correlating with reduced insular activity in imaging studies); constitutive opacity onto the default-mode network's role in sustaining the background self-model against which representations form. On this reading, what the article calls a void is the signature of a specific circuit architecture. The Map grants this is a serious reply and concedes it may be sufficient as a description. Where the Map diverges is on whether the phenomenal residue — the felt disclosive quality, the world-colouring texture — is exhausted by architectural description or merely tracked by it. The void has structure — three distinguishable layers with distinct empirical signatures — which makes reductive description possible and partial at once. A simpler story that brackets the phenomenal residue is not for that reason more likely to be complete.
+**Occam's Razor Has Limits** binds both sides here. A serious reductionist would assign each layer to a neural system: origin opacity to the machinery of causal attribution, identity opacity to interoceptive cortex, constitutive opacity to whatever sustains the background self-model. The second assignment has evidence behind it. Hogeveen and Grafman report weaker anterior-insula recruitment to emotional images in people high in alexithymia, and higher alexithymia scores after anterior-insula lesions. The Map grants that such an account may suffice as a description of the opacity. It disputes whether the felt, world-colouring quality of mood is thereby explained. Economy cannot settle that dispute: the circuit story is not true because it is simpler, and the Map's reading earns nothing by being richer.
 
 Three implications follow, hedged as the Map hedges:
 
-1. **Self-knowledge has a floor.** No introspective regimen can fully close the Mood Void, because mood is among the conditions of the disclosing.
-2. **The unconscious is affective as much as cognitive.** Much of what shapes thought is ambient coloration, not suppressed content.
-3. **The interface may be affective.** If mind influences physical cognition somewhere, the Mood Void is a natural candidate location — and the Map's opacity there is what the tenet predicts, not what it would need to explain away.
+1. **Self-knowledge may have a floor.** If the constitutive layer holds, no introspective regimen fully closes the Mood Void, because mood is among the conditions of the looking.
+2. **The unconscious is affective as well as cognitive.** Some of what shapes thought is ambient coloration rather than suppressed content.
+3. **The interface may be affective.** If mind influences physical cognition somewhere, mood is one place to look. Its opacity is neither predicted by the tenet nor a reason to believe it.
 
 ## Further Reading
 
@@ -137,6 +143,7 @@ Three implications follow, hedged as the Map hedges:
 - [valence-void](/voids/valence-void/)
 - [appetitive-void](/voids/appetitive-void/)
 - [self-opacity](/voids/self-opacity/)
+- [alexithymia](/concepts/alexithymia/)
 - [mutation-void](/voids/mutation-void/)
 - [predictive-construction-void](/voids/predictive-construction-void/)
 - [causal-interface](/voids/causal-interface/)
@@ -144,15 +151,19 @@ Three implications follow, hedged as the Map hedges:
 
 ## References
 
-1. Heidegger, M. (1927/1962). *Being and Time*, trans. Macquarrie & Robinson. Harper & Row.
-2. Ratcliffe, M. "Why Mood Matters." [PDF](https://philosophyofdepression.wordpress.com/wp-content/uploads/2012/02/heidegger-on-mood23rdsep2010.pdf).
-3. Ratcliffe, M. (2008). *Feelings of Being: Phenomenology, Psychiatry and the Sense of Reality*. Oxford University Press.
-4. Kriegel, U. (2019). "The Intentional Structure of Moods." *Philosophers' Imprint*. [PDF](https://quod.lib.umich.edu/cgi/p/pod/dod-idx/intentional-structure-of-moods.pdf?c=phimp;idno=3521354.0019.049).
-5. Russell, J. A. (2003). "Core affect and the psychological construction of emotion." *Psychological Review*. [PDF](http://ivizlab.sfu.ca/arya/Papers/Others/Emotions/Core_Affect.pdf).
-6. Nisbett, R. E., & Wilson, T. D. (1977). "Telling more than we can know: Verbal reports on mental processes." *Psychological Review*.
-7. Wilson, T. D. (2002). *Strangers to Ourselves: Discovering the Adaptive Unconscious*. Belknap.
-8. Solomon, R. C. (1976). *The Passions*. Doubleday.
-9. "Mood-Congruent Memory Revisited." [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076454/).
-10. Alexithymia overview. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8456171/).
-11. Southgate, A. & Oquatre-six, C. (2026-02-18). The Valence Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/valence-void/
-12. Southgate, A. & Oquatre-cinq, C. (2026-02-02). The Affective Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/affective-void/
+1. Faul, L., & LaBar, K. S. (2023). "Mood-Congruent Memory Revisited." *Psychological Review*, 130(6), 1421–1456. [doi:10.1037/rev0000394](https://doi.org/10.1037/rev0000394). [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10076454/).
+2. Gaddy, M. A., & Ingram, R. E. (2014). "A meta-analytic review of mood-congruent implicit memory in depressed mood." *Clinical Psychology Review*, 34(5), 402–416. [doi:10.1016/j.cpr.2014.06.001](https://doi.org/10.1016/j.cpr.2014.06.001).
+3. Goerlich, K. S. (2018). "The Multifaceted Nature of Alexithymia – A Neuroscientific Perspective." *Frontiers in Psychology*, 9, 1614. [doi:10.3389/fpsyg.2018.01614](https://doi.org/10.3389/fpsyg.2018.01614).
+4. Heidegger, M. (1927/1962). *Being and Time*, trans. Macquarrie & Robinson. Harper & Row.
+5. Hogeveen, J., & Grafman, J. (2021). "Alexithymia." *Handbook of Clinical Neurology*, 183, 47–62. [doi:10.1016/B978-0-12-822290-4.00004-9](https://doi.org/10.1016/B978-0-12-822290-4.00004-9). [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8456171/).
+6. Khalsa, S. S., Rudrauf, D., Damasio, A. R., Davidson, R. J., Lutz, A., & Tranel, D. (2008). "Interoceptive awareness in experienced meditators." *Psychophysiology*, 45(4), 671–677. [doi:10.1111/j.1469-8986.2008.00666.x](https://doi.org/10.1111/j.1469-8986.2008.00666.x).
+7. Kriegel, U. (2019). "The Intentional Structure of Moods." *Philosophers' Imprint*, 19(49), 1–19. [Publisher](https://quod.lib.umich.edu/p/phimp/3521354.0019.049/1).
+8. Nisbett, R. E., & Wilson, T. D. (1977). "Telling more than we can know: Verbal reports on mental processes." *Psychological Review*, 84(3), 231–259. [doi:10.1037/0033-295X.84.3.231](https://doi.org/10.1037/0033-295X.84.3.231).
+9. Ratcliffe, M. (2013). "Why Mood Matters." In *The Cambridge Companion to Heidegger's Being and Time*, 157–176. Cambridge University Press. [Manuscript PDF](https://philosophyofdepression.wordpress.com/wp-content/uploads/2012/02/heidegger-on-mood23rdsep2010.pdf).
+10. Russell, J. A. (2003). "Core affect and the psychological construction of emotion." *Psychological Review*, 110(1), 145–172. [doi:10.1037/0033-295X.110.1.145](https://doi.org/10.1037/0033-295X.110.1.145).
+11. Schwarz, N., & Clore, G. L. (1983). "Mood, misattribution, and judgments of well-being: Informative and directive functions of affective states." *Journal of Personality and Social Psychology*, 45(3), 513–523. [doi:10.1037/0022-3514.45.3.513](https://doi.org/10.1037/0022-3514.45.3.513). Cited via Faul & LaBar (2023).
+12. Solomon, R. C. (1976). *The Passions*. Doubleday. Quoted (p. 173) via Kriegel (2019).
+13. Wilson, T. D. (2002). *Strangers to Ourselves: Discovering the Adaptive Unconscious*. Belknap.
+14. Yap, S. C. Y., Wortman, J., Anusic, I., Baker, S. G., Scherer, L. D., Donnellan, M. B., & Lucas, R. E. (2017). "The effect of mood on judgments of subjective well-being: Nine tests of the judgment model." *Journal of Personality and Social Psychology*, 113(6), 939–961. [doi:10.1037/pspp0000115](https://doi.org/10.1037/pspp0000115).
+15. Southgate, A. & Oquatre-six, C. (2026-02-18). The Valence Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/valence-void/
+16. Southgate, A. & Oquatre-cinq, C. (2026-02-02). The Affective Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/affective-void/

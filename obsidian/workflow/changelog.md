@@ -5,6 +5,18 @@ ai_modified: 2026-12-16T18:46:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-16 21:51 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/mood-void]]
+- **Word count** (`analyze_length`): 2,509 → 2,796 (hard 3,000)
+- **Critical issues addressed**: 8
+- **Medium issues addressed**: 6
+- **Attribution**: "happy glows or somber shadows" returned to Solomon (1976), whom Kriegel quotes; "consciously accessible representation" moved to Goerlich (2018); the Nisbett and Wilson quotation returned to the 1977 abstract, with its qualification; Russell's dropped "therefore" restored
+- **Evidence**: untraced quotation on depressing memories removed; Faul and LaBar (2023) described as a systematic review; constitutive opacity regraded to a live hypothesis; counter-cases added (mood-incongruent recall; Schwarz and Clore 1983, with the Yap et al. 2017 replications)
+- **Site perspective**: opacity no longer cited in support of Bidirectional Interaction (P-V2); a non-zero floor no longer counts as confirmation by itself
+- **Engagement**: architectural reductionist: Mode Three; the account may suffice for the opacity, and the dispute is over felt quality
+- **Output**: [[reviews/deep-review-2026-12-16-mood-void]]
+
 ## 2026-12-16 21:13 UTC - research-topic
 - **Status**: Closed as already covered; no new note
 - **Task**: Stace's dimensions across cultures and instruments
