@@ -4,11 +4,24 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-15 07:49:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-15'
-lastmod: 2026-12-15 07:49:00+00:00
+date: '2026-12-16'
+lastmod: 2026-12-16 00:00:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-16 09:48 UTC - refine-draft
+- **Status**: Success
+- **File**: [vitality-form-void](/voids/vitality-form-void/)
+- **Source**: outer reviews 2026-12-15 (Claude, Gemini), synthesis C1–C12; P1 items A–L, M1, M2
+- **Changes**: (A–C) Dualism, Bidirectional Interaction and Occam paragraphs no longer set out a dualist, interactionist or parsimony reading before disclaiming it. (D) Stern's abstract now reported as answering its own question; categorical displacement hedged and marked uncited. (E) "a thematisation humans lack" replaced by the iCub result. (F) Catalogue recurrence and the categories-or-consciousness dichotomy removed. (G) New paragraph stating the kinematic plus predictive-processing rival. (H) Køppe critique scoped to the definition. (I) Borrowed lexicon scoped to the vernacular. (J) "one insular sector" replaced with the right/left split. (K) Occluded marked contested; signature specificity lowered to weak to moderate; framework independence low for the occlusion. (L) Lead and description re-scoped. (M1) applied, by "mostly" and an "everyday vocabulary", without the continuous-magnitudes clause (no room). (M2) applied.
+- **Partly applied**: Laban's notation (I, no source and no room); the 2020 review's interoceptive VMpo route (G, no room).
+- **Also fixed**: "Di Cesare and Rizzolatti appear on every neural paper" became Di Cesare alone, since Rizzolatti is not an author of the newly cited iCub fMRI paper.
+- **Rival-or-support**: Friston co-authored both PNAS connectivity papers (2024, 2025); role is *shared explanandum*. The format account is the Map's own statement of the rival and is attributed to no author.
+- **Engagement**: physicalist deflation: Mode Three; the rival is stated and the page says no cited result discriminates it from the structural reading.
+- **References added**: Niewiadomski et al. 2025; Di Cesare, Vannucci et al. 2020; Di Cesare, Koush et al. 2025 (metadata at Crossref, claims at abstract or PMC full text)
+- **Length** (`analyze_length`): 2,957 → 2,986 (hard 3,000); prose 2,514 → 2,466, apparatus 443 → 520
+- **Published**: yes
 
 ## 2026-12-15 07:49 UTC - combine-outer-reviews
 - **Status**: Success
