@@ -5,6 +5,18 @@ ai_modified: 2026-12-15T07:49:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-16 10:45 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/vitality-form-void]]
+- **Source**: outer review 2026-12-15 (Gemini 4 Neon), P2 edits A, B, C; runs after the 09:48 P1
+- **Changes**: (A) "present in meaningless actions too" removed; the measurement section now reports that gently or rudely spoken nouns did not activate the dorso-central insula where interjections did, and modality-generality counts only spoken forms that carry a communicative intention. (B) The "devoid of the autonomic modifications" contrast scoped to actions without emotional content; orthogonality marked as the Map's reading, not a settled result, here and in the taxonomy paragraph. (C) Autism record now runs both ways (neurotypical observers misread autistic children's forms); placed at the paragraph's end so the dissociation sentence stays next to its own evidence.
+- **Not applied**: the optional Rochat sample note; Lombardi's finding that laughing engaged an insular sector adjacent to the dorso-central one (no room).
+- **Cuts**: reference entries for The Modality Void and The Conceptual Scheme Void (both still wikilinked in the body); tempo-void sentence; Further Reading bullets for voids, three-kinds-of-void and conceptual-scheme-void; "On this record the form is processed unasked and reported on request"; "The absence claim is the sources' own..."; "The measurers state the neglect themselves"; "Approaching the limit feels like this"; "A physicalist who reads the insular stream..."; tail clauses in modality-generality, the cognitive-phenomenology sentence and the conceptual-scheme sentence; Minimal Quantum Interaction and No Many Worlds sentences merged.
+- **References added**: Casartelli et al. 2020; Di Cesare, Cuccio et al. 2022; Lombardi et al. 2023 (metadata at Crossref; 2022 and 2023 at PMC full text, 2020 at abstract)
+- **Length** (`analyze_length`): 2,986 → 2,986 (hard 3,000); prose 2,519 → 2,471, reference list 465 → 513
+- **Published**: yes
+- **Driver follow-up**: restored, in shorter form, the Dualism paragraph's concession "A physicalist who reads the insular stream … loses nothing here", which this pass had cut although the P1 task listed it to keep; three filler words trimmed. Length after: 2995.
+
 ## 2026-12-16 10:25 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/synesthetic-void]]
