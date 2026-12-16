@@ -5,6 +5,15 @@ ai_modified: 2026-12-15T07:49:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-16 16:50 UTC - research-topic
+- **Status**: Success
+- **Topic**: REM sleep's ventral-stream activation and the dorsal/ventral division in lucid dreaming
+- **Output**: [[research/rem-ventral-stream-activation-and-the-dorsal-ventral-division-2026-12-15]]
+- **Verdict**: fold into [[topics/lucid-dreaming-and-dualist-rendering]] (Architecture Versus Content, L81, L83, L87); no article
+- **Finding**: the division fails as drawn; dream content and dream setting both have local neural correlates (Braun et al. 1998; Siclari et al. 2017). Parietal evidence in REM is mixed: inferior quiet, superior near waking level
+- **Also**: [[voids/capability-division-problem]] L94 repeats the mapping and needs the same repair
+- **Sources consulted**: 17 cited; Siclari 2017, Dresler 2012 and Dang-Vu 2005 read in the relevant full-text passages, most others abstract only
+
 ## 2026-12-16 16:16 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/altered-states-of-consciousness]]
