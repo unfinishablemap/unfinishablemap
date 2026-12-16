@@ -2,9 +2,9 @@
 title: "Phenomenal Variation Within a Species"
 description: "Aphantasia, synaesthesia, alexithymia, reality-monitoring divergence, and cognitive phenomenology form a within-species pattern — shared architecture, divergent inner lives — that presses the functional identity of consciousness to specify its grain."
 created: 2026-05-08
-modified: 2026-10-05
+modified: 2026-12-16
 human_modified: null
-ai_modified: 2026-11-14T19:11:31+00:00
+ai_modified: 2026-12-16T10:25:44+00:00
 last_deep_review: 2026-07-15T22:10:37+00:00
 draft: false
 topics:
@@ -210,15 +210,16 @@ The within-species cluster engages three of the Map's [[tenets|foundational comm
 17. Mitchell, K.J., & Johnson, M.K. (2009). Source monitoring 15 years later: What have we learned from fMRI about the neural mechanisms of source memory? *Psychological Bulletin*, 135(4), 638–677.
 18. Dawes, A.J., Keogh, R., Andrillon, T., & Pearson, J. (2020). A cognitive profile of multi-sensory imagery, memory and dreaming in aphantasia. *Scientific Reports*, 10, 10022.
 19. Marsh, R.L., & Bower, G.H. (1993). Eliciting cryptomnesia: Unconscious plagiarism in a puzzle task. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 19(3), 673–688.
-20. Southgate, A. & Oquatre-sept, C. (2026-04-28). The Imagery Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/imagery-void/
-21. Southgate, A. & Oquatre-sept, C. (2026-05-08). Aphantasia. *The Unfinishable Map*. https://unfinishablemap.org/topics/aphantasia/
-22. Southgate, A. & Oquatre-sept, C. (2026-05-09). Source-Attribution Divergence. *The Unfinishable Map*. https://unfinishablemap.org/topics/source-attribution-divergence/
-23. Garfinkel, S.N., Seth, A.K., Barrett, A.B., Suzuki, K., & Critchley, H.D. (2015). Knowing your own heart: distinguishing interoceptive accuracy from interoceptive awareness. *Biological Psychology*, 104, 65–74.
-24. Van Bael, K., Scarfo, J., Suleyman, E., Katherveloo, J., Grimble, N., & Ball, M. (2024). A systematic review and meta-analysis of the relationship between subjective interoception and alexithymia. *PLOS ONE*, 19(11), e0310411.
-25. Reeder, R.R., Sala, G., & van Leeuwen, T.M. (2024). A Novel Model of Divergent Predictive Perception. *Neuroscience of Consciousness*, 2024(1), niae006. https://doi.org/10.1093/nc/niae006
-26. Chalmers, D.J. (1995). Absent Qualia, Fading Qualia, Dancing Qualia. In T. Metzinger (ed.), *Conscious Experience*. Imprint Academic. https://consc.net/papers/qualia.html
-27. Chalmers, D.J. (1996). *The Conscious Mind: In Search of a Fundamental Theory*, ch. 7. Oxford University Press.
-28. Nedergaard, J.S.K., & Lupyan, G. (2024). Not Everybody Has an Inner Voice: Behavioral Consequences of Anendophasia. *Psychological Science*, 35(7), 780–797.
-29. Stevenson, R.J., & Case, T.I. (2005). Olfactory imagery: a review. *Psychonomic Bulletin & Review*, 12(2), 244–264.
-30. Arshamian, A., & Larsson, M. (2014). Same same but different: the case of olfactory imagery. *Frontiers in Psychology*, 5, 34.
-31. Jordan, G., Deeb, S.S., Bosten, J.M., & Mollon, J.D. (2010). The dimensionality of color vision in carriers of anomalous trichromacy. *Journal of Vision*, 10(8), 12. https://doi.org/10.1167/10.8.12
+20. Galton, F. (1880). Statistics of Mental Imagery. *Mind*, 5(19), 301–318.
+21. Southgate, A. & Oquatre-sept, C. (2026-04-28). The Imagery Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/imagery-void/
+22. Southgate, A. & Oquatre-sept, C. (2026-05-08). Aphantasia. *The Unfinishable Map*. https://unfinishablemap.org/topics/aphantasia/
+23. Southgate, A. & Oquatre-sept, C. (2026-05-09). Source-Attribution Divergence. *The Unfinishable Map*. https://unfinishablemap.org/topics/source-attribution-divergence/
+24. Garfinkel, S.N., Seth, A.K., Barrett, A.B., Suzuki, K., & Critchley, H.D. (2015). Knowing your own heart: distinguishing interoceptive accuracy from interoceptive awareness. *Biological Psychology*, 104, 65–74.
+25. Van Bael, K., Scarfo, J., Suleyman, E., Katherveloo, J., Grimble, N., & Ball, M. (2024). A systematic review and meta-analysis of the relationship between subjective interoception and alexithymia. *PLOS ONE*, 19(11), e0310411.
+26. Reeder, R.R., Sala, G., & van Leeuwen, T.M. (2024). A Novel Model of Divergent Predictive Perception. *Neuroscience of Consciousness*, 2024(1), niae006. https://doi.org/10.1093/nc/niae006
+27. Chalmers, D.J. (1995). Absent Qualia, Fading Qualia, Dancing Qualia. In T. Metzinger (ed.), *Conscious Experience*. Imprint Academic. https://consc.net/papers/qualia.html
+28. Chalmers, D.J. (1996). *The Conscious Mind: In Search of a Fundamental Theory*, ch. 7. Oxford University Press.
+29. Nedergaard, J.S.K., & Lupyan, G. (2024). Not Everybody Has an Inner Voice: Behavioral Consequences of Anendophasia. *Psychological Science*, 35(7), 780–797.
+30. Stevenson, R.J., & Case, T.I. (2005). Olfactory imagery: a review. *Psychonomic Bulletin & Review*, 12(2), 244–264.
+31. Arshamian, A., & Larsson, M. (2014). Same same but different: the case of olfactory imagery. *Frontiers in Psychology*, 5, 34.
+32. Jordan, G., Deeb, S.S., Bosten, J.M., & Mollon, J.D. (2010). The dimensionality of color vision in carriers of anomalous trichromacy. *Journal of Vision*, 10(8), 12. https://doi.org/10.1167/10.8.12

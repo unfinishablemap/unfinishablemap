@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-16 10:25 UTC - deep-review
+- **Status**: Success
+- **File**: [synesthetic-void](/voids/synesthetic-void/)
+- **Word count**: 3,626 → 3,621 (-5); prose about 3,201 → 3,125, apparatus about 425 → 496
+- **Critical issues addressed**: 10 (source fidelity: Ramachandran & Hubbard 2001, Ramachandran & Hirstein 1997, Bor 2014, Merabet 2004, neonatal hypothesis, one untraceable quotation; grade: Dualism, Bidirectional Interaction, commensurability; stale apex quotations)
+- **Medium issues addressed**: 5 (Macpherson's hedges, Wager's imagined cases, Lacalli's construct, LSD citation, V4 imaging grade)
+- **Enhancements made**: 0
+- **Engagement**: four physicalist counter-readings unchanged in mode (functionalist and representationalist Mode One; heterophenomenologist Mode Three; illusionist Mode Two then Three)
+- **References added**: Ramachandran & Hubbard 2001; Cytowic 1995; Terhune et al. 2016; Deroy & Spence 2013
+- **Also edited**: [imagery-void](/voids/imagery-void/) (Galton sentence, 2,975 → 2,975); [phenomenal-variation-within-a-species](/apex/phenomenal-variation-within-a-species/) (Galton 1880 reference, 4,968 → 4,979)
+- **Output**: [deep-review-2026-12-16-synesthetic-void](/reviews/deep-review-2026-12-16-synesthetic-void/)
+
 ## 2026-12-16 09:48 UTC - refine-draft
 - **Status**: Success
 - **File**: [vitality-form-void](/voids/vitality-form-void/)

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-28
-ai_modified: 2026-11-20 06:10:58+00:00
+ai_modified: 2026-12-16 10:25:44+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5
 author: null
 concepts:
@@ -9,7 +9,7 @@ concepts:
 - '[[mysterianism]]'
 - '[[simulation]]'
 created: 2026-04-28
-date: &id001 2026-11-20
+date: &id001 2026-12-16
 description: Human+AI exploration of why no conscious mind can verify the fidelity,
   vividness, or even presence of its own mental images—a void with three structural
   faces.
@@ -22,7 +22,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 19:46:22+00:00
-lastmod: 2026-11-20 06:10:58+00:00
+lastmod: 2026-12-16 10:25:44+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -72,7 +72,7 @@ A mental image purports to represent something—a face, a scene, a rotated cube
 
 ### The Inter-Subjective Face
 
-Two minds reporting "vivid red apple" use a shared word but cannot share the phenomenology behind it. Galton's 1880 survey of mental imagery first made this vivid: he polled Royal Society fellows and found many reporting little or no imagery, while general-society respondents declared their imagery "perfectly distinct" and "full of colour." A century and a half later, the gap Galton opened has not closed. The aphantasia/hyperphantasia research makes the divergence empirically inescapable: roughly 1% of the population is extreme-aphantasic, 3% extreme-hyperphantasic, with the spectrum in between (Zeman 2024). People who use identical linguistic descriptions of imagery turn out to have radically different underlying phenomenology, as detected by skin-conductance differences when listening to scary stories and by varying frontoparietal-to-visual network connectivity. Zeman writes that "alterations in connectivity between the frontoparietal and visual networks may provide the neural substrate for visual imagery extremes" (Zeman 2024). The inter-subjective face intersects [commensurability-void](/voids/commensurability-void/), but here the incommensurability lies *within* a species rather than across species or possible minds.
+Two minds reporting "vivid red apple" use a shared word but cannot share the phenomenology behind it. Galton's 1880 survey of mental imagery first made this vivid: most scientific men he first asked protested it was unknown to them, while many in general society declared theirs "perfectly distinct" and "full of colour." A century and a half later, the gap Galton opened has not closed. The aphantasia/hyperphantasia research makes the divergence empirically inescapable: roughly 1% of the population is extreme-aphantasic, 3% extreme-hyperphantasic, with the spectrum in between (Zeman 2024). People who use identical linguistic descriptions of imagery turn out to have radically different underlying phenomenology, as detected by skin-conductance differences when listening to scary stories and by varying frontoparietal-to-visual network connectivity. Zeman writes that "alterations in connectivity between the frontoparietal and visual networks may provide the neural substrate for visual imagery extremes" (Zeman 2024). The inter-subjective face intersects [commensurability-void](/voids/commensurability-void/), but here the incommensurability lies *within* a species rather than across species or possible minds.
 
 ### The Function-Phenomenology Face
 
