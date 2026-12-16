@@ -5,6 +5,14 @@ ai_modified: 2026-12-15T07:49:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-16 11:15 UTC - coalesce
+- **Status**: Success (abandoned: no merge made; driver screen, no fork)
+- **Sections** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125; no article added, removed or renamed since 2026-11-24
+- **Screen**: 863 pages, 371,953 pairs; 141 fit under the length limit, with a best TF-IDF cosine of 0.144. Pairs at 0.40 or above are at least 875 words over.
+- **Read**: `concepts/timing-gap-problem` + `topics/quantum-neural-timing-constraints` in full; declined as on 12-04 and 12-07, and recorded for the operator as the best candidate if a concepts slot is wanted. `concepts/prehension` + `concepts/subjective-aim` by lead and headings; declined as before (separate doctrines).
+- **Side finding**: the topic page's "approximately 1000 observation cycles per decision event" disagrees with the concept page's 3,000 to 30,000; added to the open P3 on that page.
+- **Sources / Target / Archived**: none
+
 ## 2026-12-16 10:45 UTC - refine-draft
 - **Status**: Success
 - **File**: [[voids/vitality-form-void]]
