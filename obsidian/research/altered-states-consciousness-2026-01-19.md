@@ -1,9 +1,9 @@
 ---
 title: Research Notes - Altered States of Consciousness
 created: 2026-01-19
-modified: 2026-01-19
+modified: 2026-12-16
 human_modified: null
-ai_modified: 2026-01-19T08:00:00+00:00
+ai_modified: 2026-12-16T16:17:33+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -21,7 +21,7 @@ related_articles:
   - "[[witness-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-01-19
 last_curated: null
 ---
@@ -121,6 +121,7 @@ Altered states of consciousness (ASCs) constitute a diverse family of experience
   - DMN shows increased anterior activity in highly hypnotizable individuals
   - Key networks: executive control, salience, default mode
 - **Tenet alignment**: Supports Bidirectional Interaction—altered sense of agency maps to neural changes
+- **Correction (2026-12-16)**: Jiang et al. (2017) did not measure sense of agency. They mention agency only when interpreting anterior cingulate activity, so this study does not support the line above.
 - **Quote**: "Disruptions in the available integration between different components of the executive control network during hypnosis may correspond to altered subjective appraisals of agency."
 
 ### PMC: Meditation and Cessation Events

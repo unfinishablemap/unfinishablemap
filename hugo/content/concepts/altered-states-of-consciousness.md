@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-15 03:41:13+00:00
+ai_modified: 2026-12-16 16:16:32+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -18,14 +18,14 @@ concepts:
 - '[[witness-consciousness]]'
 - '[[global-workspace-theory]]'
 created: 2026-01-18
-date: &id001 2026-01-19
+date: &id001 2026-12-16
 description: Altered states reveal consciousness's range through meditation, psychedelics,
   sleep—constraining mind-brain mapping without by itself establishing dualism.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-27 18:40:00+00:00
-lastmod: 2026-12-15 03:41:13+00:00
+lastmod: 2026-12-16 16:16:32+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -67,7 +67,7 @@ Key dimensions of alteration include:
 
 The materialist interprets brain-consciousness correlations during ASCs as evidence of production: different brain states *generate* different conscious states. The filter theory offers an alternative: different brain states *configure* the interface differently, allowing different aspects of consciousness to manifest.
 
-Filter vocabulary runs through this article and names only half of the interface. On the [filter-vs-interface distinction](/concepts/filter-vs-interface-distinction/), a filter is the *inbound* leg of a two-way coupling—the brain constraining what consciousness manifests—and the *outbound* leg is consciousness acting back on the brain; the two are supported separately, and a case is sorted by whether experience or expression changed. Sorted that way, nearly every state below is inbound: psychedelics, anaesthetic narrowing, psychiatric disruption, and near-death reports alter what is experienced while expression survives or is later restored. Ketamine's spared experience with severed access is the family's one clean outbound failure, and only the voluntary states—meditation, hypnosis, flow—put an outbound claim in play, on evidence that is still a report of what manifested. [The psychedelics article](/topics/psychedelics-and-the-filter-model/) sorts its own evidence body by body; here each state carries its leg.
+Filter vocabulary runs through this article and names only half of the interface. On the [filter-vs-interface distinction](/concepts/filter-vs-interface-distinction/), a filter is the *inbound* leg of a two-way coupling—the brain constraining what consciousness manifests—and the *outbound* leg is consciousness acting back on the brain; the two are supported separately, and a case is sorted by whether experience or expression changed. Sorted that way, nearly every state below is inbound: psychedelics, anaesthetic narrowing, psychiatric disruption, and near-death reports alter what is experienced while expression survives or is later restored. Ketamine's spared experience with severed access is the family's one clean outbound failure, and only the voluntary states—meditation, hypnosis, flow—put an outbound claim in play, on evidence that is still a report of what manifested or its neural correlate. [The psychedelics article](/topics/psychedelics-and-the-filter-model/) sorts its own evidence body by body; here each state carries its leg.
 
 Several findings fit the filter interpretation:
 
@@ -99,7 +99,7 @@ Filter theory organises the paradox rather than resolving it. Flow involves cons
 
 ### Hypnosis
 
-Neuroimaging confirms that hypnosis alters executive control network integration, corresponding to altered subjective sense of agency. Highly hypnotisable individuals show greater functional connectivity between executive control and salience networks (Jiang et al., 2017). The key insight: altered sense of agency maps directly to altered neural patterns, but the direction of causation remains open. From the Map's perspective, hypnotic suggestion may work by consciousness voluntarily reconfiguring its interface—an outbound reading—rather than brain states simply overriding consciousness.
+During hypnosis, highly hypnotisable people showed stronger coupling between executive-control and salience regions than at rest (Jiang et al., 2017). Suggestion also alters visual-cortex activity. Asked to see a greyscale pattern in colour, eight such subjects showed raised blood flow in fusiform/lingual colour areas, on the right even without hypnosis (Kosslyn et al., 2000). How early suggestion acts is disputed. Raz et al. (2005), suggesting words were meaningless, reported altered visual responses from about 120 ms in eight subjects; Schmidt et al. (2017), suggesting a visual blockade to sixty, found N1 and P2 unchanged but the later P3b reduced. The direction of causation remains open: consciousness may be voluntarily reconfiguring its interface—an outbound reading—but top-down cortical control predicts the same data, so the fit favours neither.
 
 ### Meditation
 
@@ -164,25 +164,16 @@ Read by leg, the unified framework is narrower than the filter vocabulary sugges
 ## Further Reading
 
 - [degrees-of-consciousness](/concepts/degrees-of-consciousness/) — How consciousness varies in intensity, richness, and complexity across altered states
-- [minimal-consciousness](/concepts/minimal-consciousness/) — The lower boundary of conscious experience
-- [filter-theory](/concepts/filter-theory/) — The theoretical framework for interpreting ASCs
-- [filter-vs-interface-distinction](/concepts/filter-vs-interface-distinction/) — Which causal leg a filter claim bears on; the sorting this page applies to the whole family
 - [meditation-and-consciousness-modes](/concepts/meditation-and-consciousness-modes/) — Voluntary access to altered states
 - [dream-consciousness](/topics/dream-consciousness/) — Consciousness operating without sensory input
 - [lucid-dreaming-and-dualist-rendering](/topics/lucid-dreaming-and-dualist-rendering/) — Lucid dreaming as evidence for mind-side rendering through neural architecture
 - [consciousness-disruption-and-the-mind-brain-interface](/topics/consciousness-disruption-and-the-mind-brain-interface/) — Anesthesia and the filter interpretation
-- [witness-consciousness](/concepts/witness-consciousness/) — The observer that persists across state changes
 - [quantum-consciousness](/concepts/quantum-consciousness/) — Potential mechanisms for mind-brain interface
-- [near-death-experiences](/concepts/near-death-experiences/) — Enhanced consciousness during brain compromise
-- [hypnagogic-phenomenology-and-interface-modulation](/topics/hypnagogic-phenomenology-and-interface-modulation/) — The sleep-onset transition as interface modulation in action
 - [The Dream Consciousness Void](/voids/sleep-consciousness-void/) — The bidirectional inaccessibility between waking and dreaming states
 - [comparative-consciousness-and-interface-differences](/topics/comparative-consciousness-and-interface-differences/) — Does the interface vary across states and species?
 - [anaesthesia-and-the-consciousness-interface](/topics/anaesthesia-and-the-consciousness-interface/) — How anaesthetic agents reconfigure the consciousness interface
 - [psychedelics-and-the-filter-model](/topics/psychedelics-and-the-filter-model/) — Dedicated treatment of psychedelic neuroimaging, REBUS, Letheby's predictive-self-binding rival, and the anaesthesia-symmetry caveat
-- [predictive-self-binding-and-the-naturalist-challenge](/topics/predictive-self-binding-and-the-naturalist-challenge/) — Letheby's self-fictionalism in full and the Map's three-pronged reply
-- [entropic-brain-hypothesis](/concepts/entropic-brain-hypothesis/) — Neural entropy and brain criticality as a quantitative signature of conscious richness, read as filter bandwidth
 - [contemplative-practice-as-philosophical-evidence](/topics/contemplative-practice-as-philosophical-evidence/) — Contemplative practices as evidence for irreducible consciousness
-- [clinical-phenomenology-and-altered-experience](/topics/clinical-phenomenology-and-altered-experience/) — How psychiatric conditions reveal the hidden architecture of consciousness
 - [death-and-consciousness](/topics/death-and-consciousness/) — Death-related altered states: deathbed visions, terminal lucidity, and nearing death awareness
 - [Altered States as Systematic Interface Evidence](/apex/altered-states-as-interface-evidence/) — Apex synthesis: systematic comparison of six altered states mapping the multi-channel interface architecture
 
@@ -202,17 +193,23 @@ Jiang, H., White, M. P., Greicius, M. D., Waelde, L. C. & Spiegel, D. (2017). Br
 
 Kerskens, C. M. & López Pérez, D. (2022). Experimental indications of non-classical brain functions. *Journal of Physics Communications*, 6(10), 105001.
 
+Kosslyn, S. M., Thompson, W. L. et al. (2000). Hypnotic visual illusion alters color processing in the brain. *American Journal of Psychiatry*, 157(8), 1279-1284.
+
 Kral, T. R. A., Davis, K., Korponay, C. et al. (2022). Absence of structural brain changes from mindfulness-based stress reduction: Two combined randomized controlled trials. *Science Advances*, 8(20), eabk3316.
 
 Lu, F. et al. (2025). Differential engagement of thalamic nuclei orchestrates consciousness states across anesthesia, sleep, and disorders of consciousness. *Communications Biology*, 8, 1784.
 
 Mashour, G. A. (2024). Anesthesia and the neurobiology of consciousness. *Neuron*, 112(10), 1553-1567.
 
+Raz, A., Fan, J. & Posner, M. I. (2005). Hypnotic suggestion reduces conflict in the human brain. *PNAS*, 102(28), 9978-9983.
+
 Revonsuo, A., Kallio, S. & Sikka, P. (2009). What is an altered state of consciousness? *Philosophical Psychology*, 22(2), 187-204.
 
 Rivas, T., Dirven, A. & Smit, R. (2023). *The Self Does Not Die: Verified Paranormal Phenomena from Near-Death Experiences*. IANDS Publications.
 
 Sarasso, S., Boly, M., Napolitani, M., et al. (2015). Consciousness and complexity during unresponsiveness induced by propofol, xenon, and ketamine. *Current Biology*, 25(23), 3099-3105.
+
+Schmidt, B., Hecht, H. et al. (2017). The power of mind: Blocking visual perception by hypnosis. *Scientific Reports*, 7, 4889.
 
 Tart, C. T. (Ed.). (1969). *Altered States of Consciousness*. Wiley.
 

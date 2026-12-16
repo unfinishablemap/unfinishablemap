@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-19
-ai_modified: 2026-01-19 08:00:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-16 16:17:33+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
 - '[[neural-correlates-of-consciousness]]'
@@ -13,11 +13,11 @@ concepts:
 - '[[filter-theory]]'
 - '[[global-workspace-theory]]'
 created: 2026-01-19
-date: &id001 2026-01-19
+date: &id001 2026-12-16
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-01-19 08:00:00+00:00
+lastmod: 2026-12-16 16:17:33+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -123,6 +123,7 @@ Altered states of consciousness (ASCs) constitute a diverse family of experience
   - DMN shows increased anterior activity in highly hypnotizable individuals
   - Key networks: executive control, salience, default mode
 - **Tenet alignment**: Supports Bidirectional Interaction—altered sense of agency maps to neural changes
+- **Correction (2026-12-16)**: Jiang et al. (2017) did not measure sense of agency. They mention agency only when interpreting anterior cingulate activity, so this study does not support the line above.
 - **Quote**: "Disruptions in the available integration between different components of the executive control network during hypnosis may correspond to altered subjective appraisals of agency."
 
 ### PMC: Meditation and Cessation Events

@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-16 16:16 UTC - refine-draft
+- **Status**: Success
+- **File**: [altered-states-of-consciousness](/concepts/altered-states-of-consciousness/)
+- **Word count** (`analyze_length`): 3,489 → 3,498 (hard 3,500)
+- **Changes**: (1) Hypnosis paragraph rewritten. Jiang et al. (2017), now read in full text on PMC, measured no sense of agency; the claim that agency "maps directly" to neural patterns is removed, and the coupling rise is stated as hypnosis versus rest in highly hypnotisable subjects. (2) Kosslyn et al. (2000), Raz et al. (2005) and Schmidt et al. (2017) added, with references. (3) Open causal direction kept; top-down cortical control stated to predict the same data. (4) Filter section: outbound evidence for the voluntary states is now "a report of what manifested or its neural correlate".
+- **Cuts**: nine Further Reading entries already linked in the body: minimal-consciousness, filter-theory, filter-vs-interface-distinction, witness-consciousness, near-death-experiences, hypnagogic-phenomenology-and-interface-modulation, predictive-self-binding-and-the-naturalist-challenge, entropic-brain-hypothesis, clinical-phenomenology-and-altered-experience
+- **Left alone**: the psychedelics-and-the-filter-model entry, whose anaesthesia-symmetry caveat appears nowhere in the body; the Bidirectional Interaction paragraph
+- **Engagement**: top-down cortical account of suggestion: Mode Three; the data do not discriminate
+- **Published**: yes
+
 ## 2026-12-16 15:52 UTC - research-topic
 - **Status**: Success
 - **Topic**: Hypnotic suggestion and early sensory processing (Kosslyn 2000; Raz, Fan & Posner 2005)
