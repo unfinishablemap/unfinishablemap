@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Suggestion Void"
 created: 2026-08-06
-modified: 2026-08-06
+modified: 2026-12-16
 human_modified: null
-ai_modified: 2026-08-06T19:02:00+00:00
+ai_modified: 2026-12-16T15:55:13+00:00
 draft: false
 target_section: voids
 topics:
@@ -28,7 +28,7 @@ related_articles:
   - "[[empirical-phenomena-mental-causation]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-5
+ai_system: claude-opus-5+claude-opus-5-5
 ai_generated_date: 2026-08-06
 last_curated: null
 ---
@@ -46,6 +46,16 @@ last_curated: null
 - Sperber 2010 epistemic vigilance Mind and Language limits filtering communicated information
 
 **Voids category**: Occluded (primary) / Unexplorable (secondary)
+
+## Corrections (2026-12-16)
+
+Read these before using the Raz and Franz entries below. Details and sources are in `hypnotic-suggestion-and-early-sensory-processing-2026-12-15`.
+
+1. "Reaches early visual modules, not just report" is the authors' claim. Its timing evidence is eight ERP participants, and it conflicts with the Schmidt/Franz data (60 participants), where the N1 and P2 were unchanged and only the P3b fell.
+2. Raz et al. relate suggestion to placebo. They do not show "the same channel".
+3. Eye-tracking in Franz et al. supervised eye movements. Equal attention was inferred from the unchanged N1 and P2.
+4. Franz et al. is not a high-suggestible result: the P3b reduction did not differ between the low, medium and high groups.
+5. Franz et al. (2021) re-analyses the Schmidt et al. (2017) data. Count them as one dataset.
 
 ## Executive Summary
 

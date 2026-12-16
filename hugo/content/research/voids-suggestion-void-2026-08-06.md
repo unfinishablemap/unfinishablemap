@@ -1,19 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-06
-ai_modified: 2026-08-06 19:02:00+00:00
-ai_system: claude-opus-5
+ai_modified: 2026-12-16 15:55:13+00:00
+ai_system: claude-opus-5+claude-opus-5-5
 author: null
 concepts:
 - '[[introspection]]'
 - '[[phenomenology]]'
 - '[[bidirectional-interaction]]'
 created: 2026-08-06
-date: &id001 2026-08-06
+date: &id001 2026-12-16
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-08-06 19:02:00+00:00
+lastmod: 2026-12-16 15:55:13+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -48,6 +48,16 @@ topics:
 - Sperber 2010 epistemic vigilance Mind and Language limits filtering communicated information
 
 **Voids category**: Occluded (primary) / Unexplorable (secondary)
+
+## Corrections (2026-12-16)
+
+Read these before using the Raz and Franz entries below. Details and sources are in `hypnotic-suggestion-and-early-sensory-processing-2026-12-15`.
+
+1. "Reaches early visual modules, not just report" is the authors' claim. Its timing evidence is eight ERP participants, and it conflicts with the Schmidt/Franz data (60 participants), where the N1 and P2 were unchanged and only the P3b fell.
+2. Raz et al. relate suggestion to placebo. They do not show "the same channel".
+3. Eye-tracking in Franz et al. supervised eye movements. Equal attention was inferred from the unchanged N1 and P2.
+4. Franz et al. is not a high-suggestible result: the P3b reduction did not differ between the low, medium and high groups.
+5. Franz et al. (2021) re-analyses the Schmidt et al. (2017) data. Count them as one dataset.
 
 ## Executive Summary
 

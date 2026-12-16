@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-16 15:52 UTC - research-topic
+- **Status**: Success
+- **Topic**: Hypnotic suggestion and early sensory processing (Kosslyn 2000; Raz, Fan & Posner 2005)
+- **Output**: [hypnotic-suggestion-and-early-sensory-processing-2026-12-15](/research/hypnotic-suggestion-and-early-sensory-processing-2026-12-15/)
+- **Verdict**: fold into [altered-states-of-consciousness](/concepts/altered-states-of-consciousness/) (Hypnosis); separate short fold drafted for [conversion-disorder-as-consciousness-side-fault](/topics/conversion-disorder-as-consciousness-side-fault/) (Cojan et al. 2009 on paralysis)
+- **Finding**: suggestion changes activity in visual cortex; that it reaches early processing is not established
+- **Also**: six misreadings listed in the 2026-08-06 suggestion-void note; the altered-states Hypnosis paragraph overstates Jiang et al. (2017)
+- **Sources consulted**: 35 (Kosslyn, Raz 2005, Schmidt, Franz 2021 and Koivisto at main text; most others abstract only)
+
 ## 2026-12-16 14:44 UTC - refine-draft
 - **Status**: Success
 - **File**: [animal-consciousness](/topics/animal-consciousness/)
