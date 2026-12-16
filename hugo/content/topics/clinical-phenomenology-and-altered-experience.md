@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-04
-ai_modified: 2026-12-09 14:43:59+00:00
+ai_modified: 2026-12-16 12:43:44+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 coalesced_from:
@@ -21,7 +21,7 @@ concepts:
 - '[[temporal-consciousness]]'
 - '[[dualism]]'
 created: 2026-03-03
-date: &id001 2026-12-09
+date: &id001 2026-12-16
 description: 'Psychiatric disruption as a natural experiment on experience: its selective
   pattern bears on some theories of consciousness and fits the Map''s interface model
   without settling interface versus production.'
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-02 20:31:40+00:00
-lastmod: 2026-12-09 14:43:59+00:00
+lastmod: 2026-12-16 12:43:44+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -158,7 +158,7 @@ Clinical phenomenology as philosophical evidence faces legitimate concerns:
 
 **Reliability of patient reports.** Psychiatric patients may struggle to articulate experiential disruptions. Trained phenomenological interviewers use instruments like the EASE that systematically probe specific experiential domains. Cross-validation between patients, and between reports and objective measures, provides constraint. Reports of a past state are weaker still: recalled dissociation during a trauma drifts with current symptoms, so claims about how an episode felt at the time rest on shifting reports ([peritraumatic-dissociation](/topics/peritraumatic-dissociation/)).
 
-**Interpretation underdetermination.** The same data can be interpreted through different lenses, and the Map should not claim an advantage here. Neural modularity straightforwardly entails dissociable experiential disruption, so the materialist is not merely accommodating post hoc—a modular brain predicts modular breakdown. Nor does parsimony favour either side: the interface model fits the selective-channel pattern only with its channel-to-module mapping and coupling, just as the materialist fits it only with a realisation or identity claim about the brain's functional modules and the felt components of experience. Pressed to its limit, the metaphysics is underdetermined by the evidence: the altered-experience findings of psychosis, dissociation, depersonalization, and psychedelic states are consistent with the physicalist reading on which these are alterations in the neural *substrate* of consciousness and with the Map's reading on which they are alterations at the mind-brain *interface*. The clinical evidence does not adjudicate between the two, and parsimony does not break the tie.
+**Interpretation underdetermination.** The same data can be interpreted through different lenses, and the Map should not claim an advantage here. Neural modularity straightforwardly entails dissociable experiential disruption, so the materialist is not merely accommodating post hoc—a modular brain predicts modular breakdown. Nor does parsimony favour either side: the interface model fits the selective-channel pattern only with its channel-to-module mapping and coupling, just as the materialist fits it only with a realisation or identity claim about the brain's functional modules and the felt components of experience. Pressed to its limit, the metaphysics is underdetermined by the evidence: the altered-experience findings of psychosis, dissociation, depersonalization, and [psychedelic states](/topics/psychedelics-and-the-filter-model/) are consistent with the physicalist reading on which these are alterations in the neural *substrate* of consciousness and with the Map's reading on which they are alterations at the mind-brain *interface*. The clinical evidence does not adjudicate between the two, and parsimony does not break the tie.
 
 **Selection bias.** The remedy is comprehensiveness: consider all major disruption patterns, including those awkward for one's own framework. Induced disruption by anaesthetics, the production reading's strongest case, is taken up in [the anaesthesia article](/topics/anaesthesia-and-the-consciousness-interface/).
 

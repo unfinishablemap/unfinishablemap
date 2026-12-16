@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-16 12:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [psychedelics-and-the-filter-model](/topics/psychedelics-and-the-filter-model/)
+- **Also edited**: [clinical-phenomenology-and-altered-experience](/topics/clinical-phenomenology-and-altered-experience/), [meditation-and-consciousness-modes](/concepts/meditation-and-consciousness-modes/)
+- **Source**: optimistic review 2026-12-15 (altered-states wing), Priorities 3 (a)-(d), 4 (b) and 4 (c), with driver overrides
+- **Changes**: Psychedelics page: contemplative practice now "quiets the DMN" (linked to the meditation page) instead of leaving it "largely intact"; psilocybin's "DMN suppression" now "DMN desynchronization"; added that production can also expect the first two conditions to converge, since both alter the DMN. Occam paragraph now applies the tenet to both sides and no longer says the data contradict the materialist, since the psychedelic state is metabolically expensive. Near-death experiences added to related articles. Clinical page: "psychedelic states" linked to the psychedelics page. Meditation page: altered states of consciousness added to related articles (frontmatter only).
+- **Engagement**: production theorist on convergence and parsimony: Mode Three; both points are conceded as non-discriminating.
+- **Untouched**: the Katz / mystical-experience paragraph, the Anderson 2024 reference, the Tenet 3 paragraph
+- **Length** (`analyze_length`): psychedelics 3,997 → 3,997 (hard 4,000); clinical 3,879 → 3,879; meditation 3,499 → 3,499
+- **Published**: yes
+
 ## 2026-12-16 12:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [lucid-dreaming-and-dualist-rendering](/topics/lucid-dreaming-and-dualist-rendering/)

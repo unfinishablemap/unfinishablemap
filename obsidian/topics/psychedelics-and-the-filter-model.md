@@ -2,9 +2,9 @@
 title: "Psychedelics and the Filter Model"
 description: "Psilocybin's cortex-wide desynchronization suits filter theory and the Map's dualism, but on altered-state evidence the burden is asymmetric, not shared."
 created: 2026-03-08
-modified: 2026-03-08
+modified: 2026-12-16
 human_modified:
-ai_modified: 2026-12-10T22:12:38+00:00
+ai_modified: 2026-12-16T12:43:44+00:00
 draft: false
 anchoring_audit_exempt: true
 topics:
@@ -29,6 +29,7 @@ related_articles:
   - "[[meta-epistemology-of-limits]]"
   - "[[project/calibration-audit-triple]]"
   - "[[out-of-body-experiences]]"
+  - "[[near-death-experiences]]"
 ai_contribution: 100
 author:
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
@@ -90,7 +91,7 @@ Two candidate divergences mark out empirical territory where filter theory makes
 
 First, *selective access to specifically inaccessible content*—but the phrase needs sharpening. Three importantly different things get bundled under "access": *phenomenological access* (the subject feels they have reached something hidden), *psychological usefulness* (the content helps reframe life), and *veridical access* (the content is independently confirmable and could not plausibly arise from memory, inference, suggestion, or confabulation). Only the third would meaningfully support filter theory over a disinhibition account. The published literature provides ample evidence for the first two; veridical cases—prospective, independently verified, controlled against suggestion, false memory, and inference from the subject's background knowledge—remain conspicuously thin. Filter theory's empirical bet is that veridical-grade reports will accumulate as study designs sharpen against the confounds. This is the honest empirical edge—and the place most vulnerable to confirmation bias.
 
-Second, *convergent phenomenology under divergent neural conditions*. The same mystical-type cluster appears under DMN suppression by psilocybin, under contemplative practice (which leaves the DMN largely intact), under [[terminal-lucidity-and-filter-transmission-theory|terminal lucidity]] (with severe structural brain damage), and under sensory deprivation. Filter theory predicts this convergence: structurally different ways of attenuating the filter should yield the same kind of unfiltered manifestation.
+Second, *convergent phenomenology under divergent neural conditions*. The same mystical-type cluster appears under DMN desynchronization by psilocybin, under contemplative practice (which [[meditation-and-consciousness-modes|quiets the DMN]]), under [[terminal-lucidity-and-filter-transmission-theory|terminal lucidity]] (with severe structural brain damage), and under sensory deprivation. Filter theory predicts this convergence: structurally different ways of attenuating the filter should yield the same kind of unfiltered manifestation. The first two alter the DMN, so production can expect their convergence too.
 
 The Map withdraws a candidate earlier framings listed: *therapeutic durability without ongoing reinforcement*. REBUS, plasticity-window evidence, memory reconsolidation, expectancy, and integration practices each independently predict durable single-dose change. The persistence of single-dose insights over months or years (Griffiths et al., 2016) is therefore not a filter-specific signature.
 
@@ -148,7 +149,7 @@ Psychedelics illuminate several of the Map's [[tenets]]:
 
 **Bidirectional Interaction.** The psychedelic evidence gives this tenet nothing, and the reason is worth stating. Set and setting do profoundly influence outcomes—the same molecule produces radically different experiences depending on intention and preparation—but that variance is inbound-leg data. Intention, expectation, and setting are among the priors that shape what a loosened filter admits, and REBUS predicts the sensitivity directly: relax high-level priors and outcomes become *more* dependent on context, not less. Reading the variance as consciousness acting on the brain would infer an outbound claim from inbound evidence, the error the [[filter-vs-interface-distinction|filter-vs-interface distinction]] exists to catch. Tenet 3's support comes from elsewhere—[[agency-void|the agency void]], [[self-stultification]], and the tenets page's own record that downward causation is shown [[tenets#^tenet-3-standing|available rather than actual]]—and from nothing on this page.
 
-**Occam's Razor Has Limits.** The materialist assumption that reduced brain activity must reduce consciousness seems parsimonious—until the data contradicts it. Psychedelics put that "simpler" explanation under pressure, though, as the symmetry section concedes, the data does not by itself force the filter reading.
+**Occam's Razor Has Limits.** The tenet binds both sides: the "less activity, less experience" inference fails only if activity falls, and the psychedelic state is metabolically expensive, so parsimony decides nothing here.
 
 ## Speculative Appendix: The Quantum Dimension
 

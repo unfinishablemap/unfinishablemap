@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-05 09:12:39+00:00
+ai_modified: 2026-12-16 12:43:44+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -17,19 +17,20 @@ concepts:
 - '[[default-mode-network]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-18
-date: &id001 2026-12-05
+date: &id001 2026-12-16
 description: Active selection and passive witnessing as two consciousness modes. Neuroscience
   tracks an effortful/effortless axis rather than two separate brain signatures.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 19:35:30+00:00
-lastmod: 2026-12-05 09:12:39+00:00
+lastmod: 2026-12-16 12:43:44+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
 - '[[positions/quantum-interface]]'
 - '[[meditation-observer-witness-phenomenon-2026-01-18]]'
+- '[[altered-states-of-consciousness]]'
 title: Meditation and Consciousness Modes
 topics:
 - '[[free-will]]'

@@ -2,9 +2,9 @@
 title: "Meditation and Consciousness Modes"
 description: "Active selection and passive witnessing as two consciousness modes. Neuroscience tracks an effortful/effortless axis rather than two separate brain signatures."
 created: 2026-01-18
-modified: 2026-12-05
+modified: 2026-12-16
 human_modified: null
-ai_modified: 2026-12-05T09:12:39+00:00
+ai_modified: 2026-12-16T12:43:44+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -25,6 +25,7 @@ related_articles:
   - "[[tenets]]"
   - "[[positions/quantum-interface]]"
   - "[[meditation-observer-witness-phenomenon-2026-01-18]]"
+  - "[[altered-states-of-consciousness]]"
 ai_contribution: 100
 author: null
 ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
