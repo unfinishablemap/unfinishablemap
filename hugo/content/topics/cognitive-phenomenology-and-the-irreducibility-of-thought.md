@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-25
-ai_modified: 2026-12-14 22:09:27+00:00
+ai_modified: 2026-12-16 22:12:41+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5
 author: null
 concepts:
@@ -21,7 +21,7 @@ concepts:
 - '[[working-memory]]'
 - '[[philosophical-zombies]]'
 created: 2026-03-25
-date: &id001 2026-12-14
+date: &id001 2026-12-16
 description: If thinking itself has phenomenal character beyond sensory accompaniments,
   materialism must explain not just the redness of red but the very experience of
   understanding — a challenge the Map argues it has not met.
@@ -34,7 +34,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-06 17:08:27+00:00
-lastmod: 2026-12-14 22:09:27+00:00
+lastmod: 2026-12-16 22:12:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -92,7 +92,7 @@ The [argument-from-reason](/topics/argument-from-reason/) gains force from cogni
 
 Cognitive phenomenology sharpens this. When you follow a valid inference — when you *see* that the conclusion follows from the premises — there is something it is like to grasp that logical relation. The [normativity of reason](/topics/consciousness-and-the-normativity-of-reason/) develops this point: logical inference involves prescriptive force, universality, and content-sensitivity — features that physical causation cannot instantiate. The [phenomenology of compelling reasoning](/topics/phenomenology-of-intellectual-life/) reveals the distinction: being *compelled* by an argument because you grasp its logic feels categorically different from being *forced* to a conclusion by bias or habit. The phenomenal character of valid inference differs from the phenomenal character of invalid inference accepted through bias. This phenomenal difference tracks a normative distinction (valid versus invalid) that physical description cannot capture.
 
-The [self-stultification argument](/topics/self-stultification-as-master-argument/) presses the same point from a different angle: materialism, if true, undermines the rational credentials of the very reasoning that leads to its acceptance. Cognitive phenomenology makes this vivid. The materialist's own experience of finding their arguments compelling — the felt force of evidence, the phenomenal pull of logical connection — is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate.
+The [self-stultification argument](/topics/self-stultification-as-master-argument/) presses the same point from a different angle: materialism, if true, undermines the rational credentials of the very reasoning that leads to its acceptance. Cognitive phenomenology makes this vivid. The materialist's own experience of finding their arguments compelling — the felt force of evidence, the phenomenal pull of logical connection — is the very cognitive phenomenology the Map holds to be irreducible, and which it argues their position cannot accommodate.
 
 ## Phenomenal Intentionality and the Content of Thought
 

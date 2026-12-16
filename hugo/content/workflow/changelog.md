@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-16 22:12 UTC - refine-draft
+- **Status**: Success
+- **Task**: Re-grade the self-stultification paragraph's closing sentence
+- **File**: [cognitive-phenomenology-and-the-irreducibility-of-thought](/topics/cognitive-phenomenology-and-the-irreducibility-of-thought/)
+- **Change**: "is precisely the kind of irreducible cognitive phenomenology their position cannot accommodate." became "is the very cognitive phenomenology the Map holds to be irreducible, and which it argues their position cannot accommodate.", matching the sentence the 2026-12-14 tenet check re-graded. One sentence, made by the loop driver without a fork
+
 ## 2026-12-16 21:51 UTC - deep-review
 - **Status**: Success
 - **File**: [mood-void](/voids/mood-void/)
