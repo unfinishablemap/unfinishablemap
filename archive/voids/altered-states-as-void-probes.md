@@ -4,7 +4,7 @@ description: "Human+AI exploration of whether altered states of consciousness re
 created: 2026-02-03
 modified: 2026-02-03
 human_modified: null
-ai_modified: 2026-08-26T15:25:35+00:00
+ai_modified: 2026-12-17T22:13:06+00:00
 draft: false
 last_deep_review: 2026-03-15T14:49:00+00:00
 topics:
@@ -28,7 +28,7 @@ related_articles:
   - "[[sleep-consciousness-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-02-03
 last_curated: null
 archived: true
@@ -60,7 +60,7 @@ Henri Bergson argued that the brain's primary function is elimination rather tha
 
 Contemporary neuroscience provides partial support. BOLD-fMRI studies have found *decreased* BOLD signal in the default mode network during psychedelic states, correlating with *increased* subjective intensity. (BOLD signal is an indirect proxy for neural activity, measuring blood oxygenation changes rather than neural firing directly, so "decreased activity" is an interpretive step.) The pattern is most robust for the DMN specifically; other brain regions show mixed results, including increased activity in sensory cortices. Still, the DMN finding is notable: a straightforward hallucination model would predict increased activity generating unusual content, while the filter model predicts less filtering yielding more experience.
 
-The REBUS (Relaxed Beliefs Under Psychedelics) hypothesis developed by Robin Carhart-Harris and Karl Friston offers a complementary framework. REBUS is formulated within physicalist predictive processing theory—it explains psychedelic effects entirely in terms of neural computation without invoking non-physical consciousness. The brain normally constrains experience through predictive models and high-level priors; psychedelics relax these priors, allowing sensory input greater influence. Mystical experiences occur when high-level conceptual priors are suspended entirely—when the categorizing machinery stops dividing.
+The REBUS (Relaxed Beliefs Under Psychedelics) hypothesis developed by Robin Carhart-Harris and Karl Friston offers a complementary framework. REBUS is formulated within physicalist predictive processing theory—it explains psychedelic effects entirely in terms of neural computation without invoking non-physical consciousness. The brain normally constrains experience through predictive models and high-level priors; psychedelics relax these priors, allowing sensory input greater influence. On REBUS, ego dissolution and the unitive peak go with disruption at the highest levels of the hierarchy.
 
 The Map draws on REBUS's structural insight—that ordinary consciousness is constrained rather than baseline—while interpreting this through a dualist lens. Where REBUS explains constraint relaxation as purely neural, the Map suggests the constraints may operate on consciousness that is not itself neural. This reinterpretation goes beyond what REBUS claims, and readers should note the distinction.
 
@@ -82,7 +82,7 @@ ASCs produce characteristic phenomenological signatures:
 
 ## Cross-Method Convergence
 
-Walter Stace documented a "common core" of mystical experience across traditions: ego dissolution, unity, ineffability, noetic quality, transcendence of space-time. This convergence across cultures, historical periods, and methods (psychedelics, meditation, spontaneous experiences, near-death) is epistemically significant.
+Walter Stace documented a "common core" of mystical experience across traditions: unity, ineffability, noetic quality, transcendence of space-time. This convergence across cultures, historical periods, and methods (psychedelics, meditation, spontaneous experiences, near-death) is epistemically significant.
 
 If ASC phenomenology were mere artifact—neural noise or cultural construction—we would expect phenomenological chaos or culture-specific patterns. Instead, we find consistent structure across independent traditions. Meditators, psychedelic users, and spontaneous mystics across cultures report remarkably similar experiences at what they describe as the edge.
 
@@ -122,7 +122,7 @@ Currently, the evidence is mixed. ASC reports show phenomenological convergence 
 
 Near-death experiences (NDEs) raise additional complications. They occur during minimal brain function—sometimes during clinical death with flat EEG. If consciousness requires the brain, NDEs during absent brain function should be impossible. Yet they occur, and their phenomenology converges with other ASCs.
 
-Facco et al. (2015) propose reclassifying ASCs as "non-ordinary mental expressions" (NOMEs) rather than "altered states"—the term "altered" implies deviation from a baseline, while NOMEs may represent "higher expressions." For the Map's [[tenets#^dualism|dualist]] framework, NDEs are significant. If consciousness operates during states when the brain is functionally absent, the brain may be an interface for consciousness rather than its generator—supporting the filter model. NDEs may probe not only cognitive limits but the consciousness-brain relationship itself.
+Facco et al. (2015) propose reclassifying ASCs as "non-ordinary mental expressions" (NOMEs) rather than "altered states", calling the concept of an altered state ill-founded. For the Map's [[tenets#^dualism|dualist]] framework, NDEs are significant. If consciousness operates during states when the brain is functionally absent, the brain may be an interface for consciousness rather than its generator—supporting the filter model. NDEs may probe not only cognitive limits but the consciousness-brain relationship itself.
 
 However, caution is warranted. Precise timing of NDE experiences relative to brain function remains difficult to establish. NDE phenomenology, while convergent, may reflect what brains do during physiological crisis rather than what consciousness does independently. NDEs support but do not prove the transcendence reading.
 

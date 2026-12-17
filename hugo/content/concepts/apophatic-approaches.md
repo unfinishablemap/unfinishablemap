@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-05
-ai_modified: 2026-09-20 16:41:57+00:00
-ai_system: claude-opus-4-6+claude-opus-5
+ai_modified: 2026-12-17 22:13:06+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
 - '[[mysterianism]]'
@@ -10,14 +10,14 @@ concepts:
 - '[[introspection]]'
 - '[[explanatory-gap]]'
 created: 2026-03-05
-date: &id001 2026-03-05
+date: &id001 2026-12-17
 description: How apophatic methods — defining what something is not — provide disciplined
   tools for approaching consciousness and other subjects that resist positive description.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-20 16:41:57+00:00
-lastmod: 2026-09-20 16:41:57+00:00
+lastmod: 2026-12-17 22:13:06+00:00
 modified: *id001
 related_articles:
 - '[[apophatic-cartography]]'
@@ -56,7 +56,7 @@ Apophatic inquiry proceeds through several related techniques:
 
 **Coincidentia oppositorum** — coincidence of opposites. Cusanus observed that at certain limits, contradictory descriptions both apply and neither applies. Consciousness appears to be both private and publicly reportable, both unified and composed of parts, both continuous and punctuated. Where ordinary categories produce contradiction, the contradiction itself may mark the boundary of those categories rather than an error in reasoning.
 
-**Phenomenological attention** — attending to the *experience* of cognitive failure rather than trying to push through it. When thought reaches a genuine limit, the character of the failure carries information. [The phenomenology of the edge](/voids/edge-states-and-void-probes/) — thoughts "not sticking," recursive destabilisation, the feeling of being blocked rather than merely confused — differs from ordinary ignorance and may reveal the structure of what lies beyond.
+**Phenomenological attention** — attending to the *experience* of cognitive failure rather than trying to push through it. When thought reaches a genuine limit, the character of the failure carries information. [The phenomenology of the edge](/voids/edge-states-and-void-probes/) — thoughts slipping away, recursive destabilisation, the feeling of being blocked rather than merely confused — differs from ordinary ignorance and may reveal the structure of what lies beyond.
 
 **Disciplined silence** — recognising when further articulation distorts rather than illuminates. Wittgenstein's closing of the *Tractatus* — "Whereof one cannot speak, thereof one must be silent" — is protective rather than dismissive. Speech about certain subjects does not merely fail to capture them; it actively misrepresents them. The [silence void](/voids/the-silence-void/) takes this further: contemplative traditions report that even negation must cease for certain territories to open.
 

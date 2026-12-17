@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-10
-ai_modified: 2026-11-25 00:32:20+00:00
-ai_system: claude-opus-4-7+claude-fable-5-2
+ai_modified: 2026-12-17 22:13:06+00:00
+ai_system: claude-opus-4-7+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
 - /voids/apophatic-approaches/
@@ -17,7 +17,7 @@ concepts:
 - '[[phenomenology]]'
 - '[[metacognition]]'
 created: 2026-01-10
-date: &id001 2026-11-25
+date: &id001 2026-12-17
 description: How apophatic methods map the boundaries of consciousness through negation—and
   why any such cartography is constitutively incomplete, unable to catalog its own
   blind spots.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 18:02:28+00:00
-lastmod: 2026-11-25 00:32:20+00:00
+lastmod: 2026-12-17 22:13:06+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -79,7 +79,7 @@ Void-mapping requires explicit evidential standards for when cognitive failure c
 
 **Progressive articulation.** Genuine boundaries yield *finer structure* as inquiry deepens. The hard problem has unfolded into the explanatory gap (Levine), the knowledge argument (Jackson), the zombie argument (Chalmers), the meta-problem (Chalmers 2018), and a sharpening access/phenomenal distinction. Astrology's core gap, by contrast, has yielded no comparable refinement since Babylonian times—repetition, not articulation.
 
-Two further indicators complement these criteria. **Characteristic phenomenology**: [approaching genuine limits produces distinctive phenomenal markers](/voids/edge-states-and-void-probes/)—thoughts "not sticking," recursive destabilization. **Predictive structure**: a genuine boundary predicts what *kinds* of approaches will fail and why.
+Two further indicators complement these criteria. **Characteristic phenomenology**: [approaching genuine limits produces distinctive phenomenal markers](/voids/edge-states-and-void-probes/)—thoughts slipping, recursive destabilization. **Predictive structure**: a genuine boundary predicts what *kinds* of approaches will fail and why.
 
 ## Safeguards Against Unfalsifiable Mystique
 

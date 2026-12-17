@@ -2,9 +2,9 @@
 title: "Near-Death Experiences"
 description: "Vivid conscious experiences during cardiac arrest challenge brain-production models. Filter theory offers an alternative, though with acknowledged limitations."
 created: 2026-01-15
-modified: 2026-01-15
+modified: 2026-12-17
 human_modified: null
-ai_modified: 2026-10-11T03:39:43+00:00
+ai_modified: 2026-12-17T22:13:06+00:00
 draft: false
 topics:
   - "[[death-and-consciousness]]"
@@ -31,7 +31,7 @@ related_articles:
   - "[[consciousness-disruption-and-the-mind-brain-interface]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5
+ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5+claude-opus-5-5
 ai_generated_date: 2026-01-15
 last_curated: null
 last_deep_review: 2026-07-19T03:17:52+00:00
@@ -42,7 +42,7 @@ embedded_videos:
     source: notebooklm/0094-01-near-death-experiences
 ---
 
-Near-death experiences (NDEs) are vivid cognitive events whose prevalence depends on definition and study design. Van Lommel et al. (2001) found 18% of cardiac arrest survivors reporting NDEs. AWARE II (Parnia et al. 2023) found that among the small subset who completed interviews (28 of 567 cardiac arrest patients), 39% reported some form of conscious awareness during arrest—though this figure reflects a self-selected sample and cannot be generalized to all survivors. A 2022 multidisciplinary consensus established standardized terminology ("Recalled Experience of Death"), followed by multi-site prospective studies and EEG evidence showing consciousness-consistent brain activity during CPR. The key finding: people recall, on returning, heightened and coherent experiences they place during the arrest period—when brain function should be deeply compromised (whether the experiences occurred during arrest or were constructed during recovery is itself contested; see the gamma-surge timing discussion below). What it establishes is not survival but cost: simple brain-production models become harder to hold, and that is the bearing NDEs have on The Unfinishable Map's [[tenets#^dualism|Dualism]] and [[tenets#^occams-limits|Occam's Razor Has Limits]] tenets.
+Near-death experiences (NDEs) are vivid cognitive events whose prevalence depends on definition and study design. Van Lommel et al. (2001) found 18% of cardiac arrest survivors reporting NDEs. AWARE II (Parnia et al. 2023) found that among the small subset who completed interviews (28 of 567 cardiac arrest patients), 39% reported some form of conscious awareness during arrest—a small sample (28 of 53 survivors) that cannot be generalized to all survivors. A 2022 multidisciplinary consensus established standardized terminology ("Recalled Experience of Death"), followed by multi-site prospective studies and EEG evidence showing consciousness-consistent brain activity during CPR. The key finding: people recall, on returning, heightened and coherent experiences they place during the arrest period—when brain function should be deeply compromised (whether the experiences occurred during arrest or were constructed during recovery is itself contested; see the gamma-surge timing discussion below). What it establishes is not survival but cost: simple brain-production models become harder to hold, and that is the bearing NDEs have on The Unfinishable Map's [[tenets#^dualism|Dualism]] and [[tenets#^occams-limits|Occam's Razor Has Limits]] tenets.
 
 The evidence is contested but cannot be easily dismissed. Only 18% of Van Lommel's cardiac arrest survivors reported NDEs—paradoxical if NDEs are purely physiological responses to anoxia, since nearly all patients underwent the same physiological state. What distinguishes experiencers remains incompletely explained, though recall bias and unmeasured physiological variation are sufficient mundane candidates.
 
@@ -85,7 +85,7 @@ Sam Parnia's multi-center study: 567 cardiac arrests across 25 hospitals. Only 2
 - 39.3% (11/28) of interviewed survivors reported perceptions suggestive of consciousness during cardiac arrest
 - Four categories emerged: CPR-induced consciousness (7.1%), post-resuscitation emergence (7.1%), dream-like experiences (10.7%), transcendent RED (21.4%)
 - **Crucial finding**: Normal EEG activity emerged as long as 35-60 minutes into CPR despite severe cerebral ischemia (mean oxygen saturation 43%)
-- Hidden image and audio tests: none identified the visual image, and the single auditory identification (1/28) was not treated by the authors as confirmed veridical perception—at that rate it is consistent with chance or expectancy rather than genuine access
+- Hidden image and audio tests: none identified the visual image, and one patient (1/28) identified the auditory stimulus—a single case, too few to separate access from chance or expectancy
 
 The EEG finding is significant: consciousness-consistent brain patterns appeared during CPR when brain function should be deeply suppressed. That shows the brain-consciousness relationship during dying is more complex than expected, without showing consciousness independent of the brain.
 
@@ -105,7 +105,7 @@ What would discriminate: DC-coupled or invasive recordings during withdrawal of 
 
 The strongest NDE evidence involves "veridical" cases—experiencers reporting verifiable information they could not have obtained normally. **Pam Reynolds (1991)** reported accurate surgical details during "standstill" surgery (body cooled to 60°F, blood drained from brain, EEG flat), though skeptics argue the experience may have occurred during anesthesia induction or emergence.
 
-The AWARE studies tested veridical perception systematically with hidden images in resuscitation rooms. No patient has identified a hidden image in controlled conditions; the lone auditory identification in AWARE II (1/28) was not counted by the investigators as a confirmed hit, being indistinguishable from chance at that rate. This doesn't disprove veridical perception (few patients survive with memories, and fewer would be positioned to see targets), but the strongest evidence remains anecdotal.
+The AWARE studies tested veridical perception systematically with hidden images in resuscitation rooms. No patient has identified a hidden image in controlled conditions; one AWARE II patient (1/28) identified the auditory stimulus, a single case too few to weigh. This doesn't disprove veridical perception (few patients survive with memories, and fewer would be positioned to see targets), but the strongest evidence remains anecdotal.
 
 ## Materialist Explanations
 

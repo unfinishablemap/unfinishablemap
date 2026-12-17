@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 22:13 UTC - refine-draft
+- **Status**: Success
+- **Files**: [taxonomy-of-voids](/apex/taxonomy-of-voids/), [near-death-experiences](/concepts/near-death-experiences/), [filter-theory](/concepts/filter-theory/), [apophatic-cartography](/voids/apophatic-cartography/), [apophatic-approaches](/concepts/apophatic-approaches/); archive pages altered-states-as-void-probes and phenomenology-of-the-edge
+- **Change**: siblings of the 2026-12-17 edge-states deep review: no unified edge profile and no expectancy audit (Van Dam 2018); AWARE-II reported as its abstract has it (28 of 53 interviewed; one auditory identification, no claim about how the authors scored it); Vollenweider's glucose rise located correctly; an internal quotation absent from its page removed; archive copies of the REBUS, Stace, Facco, Millière and Metzinger claims corrected
+
 ## 2026-12-17 21:26 UTC - deep-review
 - **Status**: Success
 - **File**: [edge-states-and-void-probes](/voids/edge-states-and-void-probes/)

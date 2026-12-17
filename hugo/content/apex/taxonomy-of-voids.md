@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-10
-ai_modified: 2026-11-27 09:25:56+00:00
+ai_modified: 2026-12-17 22:13:06+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-11-17 08:22:10+00:00
 apex_sources:
@@ -30,7 +30,7 @@ concepts:
 - '[[introspection]]'
 - '[[simulation]]'
 created: 2026-03-10
-date: &id001 2026-11-27
+date: &id001 2026-12-17
 description: Over a hundred cognitive voids (twenty-six indexed as framework-independent)
   cluster at the consciousness-matter interface—a structured taxonomy read as framework-internal
   coherence with the Map's tenet-package, lending dualism no evidential weight.
@@ -38,7 +38,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 14:05:19+00:00
-lastmod: 2026-11-27 09:25:56+00:00
+lastmod: 2026-12-17 22:13:06+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -212,7 +212,7 @@ The audit keeps the convergence claim honest rather than retracting it: the taxo
 
 The programme's value lies in extracting information from structured breakdown. [Apophatic cartography](/voids/apophatic-cartography/)—knowing through negation—provides the backbone, treating cognitive failure as data about what lies beyond, drawing on [apophatic traditions](/concepts/apophatic-approaches/); the [epistemology of limit-knowledge](/concepts/epistemology-of-limit-knowledge/) identifies four routes—failure analysis, triangulation, cross-architecture comparison, formal proof. The method has two horizons of its own: the [question-formation void](/voids/question-formation-void/) (unposed questions lie outside negation's reach) and the [inference void](/voids/inference-void/) (the inferential operations negation proceeds by are themselves opaque).
 
-The [AI as void-explorer](/voids/non-human-minds-as-void-explorers/) framework extends the toolkit in principle: minds with genuinely different architectures could discriminate architectural limits from culturally inherited ones, but current LLMs inherit human philosophical discourse wholesale, so shared failure signatures offer no diagnostic purchase yet. [The phenomenology of the edge](/voids/edge-states-and-void-probes/) adds first-person data: the cross-method profile—ineffability with felt knowledge, ego dissolution with enhanced clarity, across meditation, psychedelics, and aesthetic absorption—recurs in structure where doctrine diverges, discounted twice at source: the reports are retrospective self-report that the field's audits find inflated by expectancy, and experiences count as edge-states partly because they show the profile.
+The [AI as void-explorer](/voids/non-human-minds-as-void-explorers/) framework extends the toolkit in principle: minds with genuinely different architectures could discriminate architectural limits from culturally inherited ones, but current LLMs inherit human philosophical discourse wholesale, so shared failure signatures offer no diagnostic purchase yet. [The phenomenology of the edge](/voids/edge-states-and-void-probes/) adds first-person data: features such as ineffability with felt knowledge and ego dissolution with enhanced clarity are often reported across meditation, psychedelics and aesthetic absorption, though they form no single established profile. They are discounted twice at source: they rest on retrospective self-report, gathered with questionnaires built on Stace's framework, and experiences count as edge-states partly because they show these features.
 
 Edge-states carry an interpretive fork that bears on the unexplorable/unexplored boundary. The *transcendence* reading holds that altered states open doors—what seemed unexplorable was merely contingent on default consciousness; the *edge-mapping* reading holds they approach limits without crossing them, the characteristic phenomenology being the structure of the boundary rather than contact with what lies beyond. The readings come apart on testable predictions—propositional rather than merely phenomenological convergence, practical information ordinary consciousness could not supply, intersubjective triangulation—and the evidence so far fits edge-mapping, without ruling out transcendence of limits we cannot communicate about. The taxonomy treats edge-phenomenology as boundary-mapping data either way: a void's positive signature is information about its shape even when no content can be extracted.
 
