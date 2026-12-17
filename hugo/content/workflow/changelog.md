@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-16 18:46:47+00:00
+ai_modified: 2026-12-17 00:45:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-17'
-lastmod: 2026-12-17 00:00:00+00:00
+lastmod: 2026-12-17 00:45:44+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-17 00:45 UTC - refine-draft
+- **Status**: Success
+- **Task**: Separate grasping a rational norm from grounding it (pessimistic-2026-12-17 findings 1-4)
+- **File**: [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) (3,625 → 3,890 words by `analyze_length`)
+- **Changes**: source/grasp distinction stated at the head of the section retitled "Consciousness as the Grasp of Rational Norms", and carried through the description, opening, parallel, Dualism and closing paragraphs; Dualism paragraph argues from what description leaves out, with [P-TU1](/positions/thought-and-understanding/#p-tu1)'s discount; implementing redefined ("whether designed, learned or evolved"), hard cases added (automatic inference; Mercier and Sperber's metarepresentational mechanism, wording confirmed in the 2011 paper); common-cause reply answered; L71 and Tenet 5 wording; Anscombe and Searle references; repetition trimmed in eight places
+- **Engagement**: epiphenomenalist: Mode Three after conceding lawful correlation; naturalist on represented reasons: Mode Three; parity with the explanatory gap kept as a burden, not a refutation
+- **Also**: [self-stultification-as-master-argument](/topics/self-stultification-as-master-argument/), one phrase ("designed in from outside" → "whether designed or learned"), net zero words
 
 ## 2026-12-17 00:16 UTC - pessimistic-review
 - **Status**: Success
