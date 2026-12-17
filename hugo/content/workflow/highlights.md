@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-16 08:13:53+00:00
+ai_modified: '2026-12-17T08:16:30.787574'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-16'
+date: '2026-12-17'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-16 08:13:53+00:00
-modified: '2026-12-16'
+lastmod: 2026-12-17 08:16:30.787574+00:00
+modified: '2026-12-17'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,16 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-17: The “Aha!” Feeling Can Vouch for a Falsehood
+
+Solve an anagram that comes with a claim and the claim tends to feel truer, even when it is false, and more so if you felt an “Aha!” (Laukkonen et al. 2020). So the click of understanding can’t certify that you have understood. The Map’s page on meaning now says so.
+
+**Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2133476435679482020  
+**Link**: [meaning-void](/voids/meaning-void/)
+
+---
+
 ### 2026-12-16: Asleep by the Recording, Awake by Your Own Account
 
 Twenty of 68 good sleepers, woken from stage 2 or REM sleep, said they had just been awake. Were they wrong, or is sleep scoring too coarse? Later EEG work favours the sleepers without settling it. No validated inner mark tells you when your “I was awake” is true.
@@ -211,16 +221,6 @@ On Mercier and Sperber's argumentative theory, groups solve logic problems most 
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2126590699961307511  
 **Link**: [argument-from-reason](/topics/argument-from-reason/)
-
----
-
-### 2026-11-27: Judging Our Own Case on Consciousness
-
-We once said consciousness cannot neutrally investigate its own nature. Now we see a heightened risk of motivated reasoning on survival, free will and fundamentality, count this void as no evidence for dualism, and discount our introspective arguments.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2126226699247333478  
-**Link**: [interested-party-void](/voids/interested-party-void/)
 
 ---
 
