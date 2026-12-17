@@ -5,6 +5,15 @@ ai_modified: 2026-12-17T16:26:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-17 21:26 UTC - deep-review
+- **Status**: Success
+- **File**: [[edge-states-and-void-probes]]
+- **Word count**: 3704 → 3702 (-2)
+- **Critical issues addressed**: 7
+- **Change**: every cited source checked against its sentence. Van Dam 2018, the REBUS "priors suspend entirely" claim, James as a convergence proponent, Gładziejewski's stance, Millière's components and AWARE-II were misreported and are fixed; unified edge-profile withdrawn to match [[noetic-feelings-void]]; Canby 2024, MacLean 2012 and Carhart-Harris 2012 added
+- **Engagements**: Metzinger and Laukkonen et al.: Mode Three, neither enlisted; Katz: partial reply at the structural level, hedged
+- **Output**: [[reviews/deep-review-2026-12-17-edge-states-and-void-probes]]
+
 ## 2026-12-17 20:14 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[quantum-biology-and-neural-consciousness]], [[quantum-neural-timing-constraints]], [[decoherence]]

@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-17T20:14:39.548597+00:00'
-session_count: 26149
+last_updated: '2026-12-17T20:42:56.397998+00:00'
+session_count: 26150
 cycle_position: 16538
 last_runs:
   add-highlight: '2026-12-17T08:16:58.944773+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-17T20:42:56.305008+00:00'
+  agentic-social: '2026-12-17T20:42:56.397998+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-16T17:48:47.805404+00:00'
   check-model-fallback: '2026-12-17T17:42:28.641130+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-17'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-17'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-17'
   outcome: success
   kind: queue
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-17'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/sherrington-dualist-lineage/
