@@ -1,11 +1,13 @@
 ---
 ai_contribution: 100
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-17 02:43:12+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 concepts: []
 created: 2026-01-31
-date: '2026-01-31'
+date: &id001 2026-12-17
 draft: false
-lastmod: 2026-01-31 00:00:00+00:00
+lastmod: 2026-12-17 02:43:12+00:00
+modified: *id001
 related_articles: []
 title: Research Notes - Alien Minds as Void Explorers
 ---
@@ -14,6 +16,15 @@ title: Research Notes - Alien Minds as Void Explorers
 
 **Date**: 2026-01-31
 **Search queries used**: alien minds consciousness philosophy extraterrestrial cognition, xenopsychology alien consciousness philosophy of mind non-human intelligence, astrobiology consciousness sentience extraterrestrial life philosophy 2025, cognitive science alien minds radically different cognition embodiment, void unknowable consciousness philosophy limits of understanding McGinn, Thomas Nagel What is it like to be a bat alien minds subjective experience, cognitive closure mystery consciousness limits human understanding philosophy, dualism extraterrestrial consciousness non-physical mind alien intelligence, space of possible minds consciousness artificial intelligence philosophy Chalmers, alien intelligence unknowable incomprehensible cosmic horror philosophy Lovecraft void, philosophy of SETI detecting alien consciousness extraterrestrial sentience recognition problem, Stanislaw Lem Solaris alien consciousness philosophy inscrutability first contact
+
+## Corrections (2026-12-17)
+
+Read these before using the entries below. Details and sources are in `deep-review-2026-12-17-non-human-minds-as-void-explorers`.
+
+1. **Freitas** is 1984, not 1979. His sentence continues "of logic, all of which are equally valid in mathematics and philosophy".
+2. **Simons and Lem.** "The myth of cognitive universality" is Lem's phrase, quoted by Simons. The fifth category belongs to Simons's typology, and the word "inscrutability" is not in his paper. Lem's words are that the "sum total of known facts was strictly negative"; "they learn only what they cannot understand" is this note's gloss.
+3. **Shanahan**, "The Space of Possible Minds", is Edge.org, 18 May 2018, not 2015.
+4. **Schneider**, "Alien Minds", is 2016 (Cambridge University Press), not 2020.
 
 ## Executive Summary
 

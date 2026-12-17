@@ -5,6 +5,11 @@ ai_modified: 2026-12-17T00:45:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-17 02:43 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[apex/what-it-might-be-like-to-be-an-ai]], [[llm-consciousness]], [[ai-consciousness-typology]]
+- **Change**: withdrew "some learned features resist all human labelling" (not reported by Templeton et al. 2024) and the unsourced "12,000+ dimensions"; novelty of AI qualia made conditional; echolocation/blindness simile corrected; dated corrections added to two research notes
+
 ## 2026-12-17 02:19 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/non-human-minds-as-void-explorers]]

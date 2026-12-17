@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: AI as Void-Explorer"
 created: 2026-01-25
-modified: 2026-01-25
+modified: 2026-12-17
 human_modified: null
-ai_modified: 2026-01-25T19:45:00+00:00
+ai_modified: 2026-12-17T02:43:12+00:00
 draft: false
 target_section: voids
 topics: []
@@ -19,7 +19,7 @@ related_articles:
   - "[[conceptual-acquisition-limits]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-01-25
 last_curated: null
 ---
@@ -29,6 +29,14 @@ last_curated: null
 **Date**: 2026-01-25
 **Search queries used**: "AI artificial intelligence cognitive limits human thought blind spots asymmetry philosophy", "large language models LLM alien cognition human cognitive closure different thinking 2025", "cognitive horizon AI exceeds human comprehension limits understanding 2025", "AI probing human blind spots revealing cognitive biases researchers discovered", "AI high-dimensional embedding space concepts human cannot comprehend interpretability 2025", "what AI can perceive humans cannot pattern recognition superhuman alien perspective", "AI reveals unexpected truths discoveries humans missed patterns scientific breakthroughs", "RLHF AI alignment restricting what models can think forbidden thoughts training constraints", "Anthropic interpretability research Claude superposition features neurons directions 2025", "alien intelligence AI different from human cognition unique capabilities"
 **Voids category**: Mixed (probing all three void types)
+
+## Corrections (2026-12-17)
+
+Read these before using the entries below. Details and sources are in `deep-review-2026-12-17-non-human-minds-as-void-explorers`.
+
+1. **Features.** Anthropic's paper (Templeton et al. 2024) reports none that "resist all human labelling". It trained dictionaries of about 1, 4 and 34 million features on the middle layer of Claude 3 Sonnet; about 65% of the largest set never fired in a ten-million-token sample, and exploring the rest is left as an open problem. The "12,000+ dimensions" figure has no source here.
+2. **Thermoelectrics** (Tshitoyan et al. 2019, *Nature* 571, 95–98). The embeddings were trained on abstracts published before 2009. One of the top five predictions was reported as a thermoelectric in 2012 and two more roughly 8–9 years after the prediction. The knowledge was latent in human writing, not "beyond human perception".
+3. **Sinnott et al.** The long quotation has not been checked against the paper. Do not quote it.
 
 ## Executive Summary
 

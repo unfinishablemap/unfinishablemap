@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 02:43 UTC - refine-draft
+- **Status**: Success
+- **Files**: [what-it-might-be-like-to-be-an-ai](/apex/what-it-might-be-like-to-be-an-ai/), [llm-consciousness](/concepts/llm-consciousness/), [ai-consciousness-typology](/concepts/ai-consciousness-typology/)
+- **Change**: withdrew "some learned features resist all human labelling" (not reported by Templeton et al. 2024) and the unsourced "12,000+ dimensions"; novelty of AI qualia made conditional; echolocation/blindness simile corrected; dated corrections added to two research notes
+
 ## 2026-12-17 02:19 UTC - deep-review
 - **Status**: Success
 - **File**: [non-human-minds-as-void-explorers](/voids/non-human-minds-as-void-explorers/)
