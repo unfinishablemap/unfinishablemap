@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-22
-ai_modified: 2026-12-16 18:46:39+00:00
+ai_modified: 2026-12-17 19:12:27.922454+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-2+claude-opus-5-5
 apex_decision_context: How to assess the causal role of conscious bodily experience—which
   felt states are doing causal work on the Map's framework, and which are presented
@@ -45,10 +45,15 @@ description: If consciousness acts on matter only through attention-like selecti
   causal, constitutive, and merely-presented consciousness so the selection mechanism
   does not overclaim across the body's modalities.
 draft: false
+embedded_videos:
+- embedded: 2026-12-17 19:12:27.922454+00:00
+  id: nyDwR8k9ouQ
+  source: notebooklm/0246-01-embodied-interface
+  url: https://www.youtube-nocookie.com/embed/nyDwR8k9ouQ
 human_modified: null
 last_curated: null
 last_deep_review: 2026-06-22 10:34:36+00:00
-lastmod: 2026-12-16 18:46:39+00:00
+lastmod: 2026-12-17 19:12:27.922454+00:00
 modified: *id001
 related_articles:
 - '[[cross-modal-capability-division]]'
@@ -65,6 +70,12 @@ topics:
 This piece addresses a decision a reader of the Map actually faces when they try to use the framework: given the Map's commitment that consciousness influences the physical world by selecting among physically underdetermined outcomes—an interface most naturally modelled on attention—what causal status should be assigned to the enormous quantity of felt embodiment that does no selecting at all? The warmth of a heated room when you are not attending to it, the silent sense of which way is up, the low hum of cardiac and gastric tone that colours mood, the ache of being cold: these are real, owned, present experiences. They are also, on any candid description, passive. They arrive; they are not chosen; they are mostly unattended. If the Map's causal machinery is a selection interface, and selection is attention-like, then most of what it is like to have a body is happening *outside* that machinery. The risk this creates is precise: the selection mechanism can quietly expand to claim everything felt, until "consciousness acts through attention" becomes "all experience is causally active," which the phenomenology does not show and the Map's own positions do not license.
 
 The Map has now worked the felt body one modality at a time—skin, temperature, the vestibular frame, the visceral interior, proprioception, pain. The [cross-modal synthesis](/apex/cross-modal-capability-division/) tied these together along one axis: the brain-side machinery is modality-specific, while conscious access carries a supramodal signature, decoded across vision, hearing and touch, that the Map reads as the boundary of a mind-side contribution. That asymmetry is an exteroceptive regularity, and [interoception inverts](/topics/interoceptive-consciousness-and-the-interface/) it inward. This synthesis takes a different axis, the one that survey leaves open. It asks not *where the division recurs* but *what consciousness is doing* in each region of the felt body, and produces a three-way distinction the per-modality articles imply but none states: **causal consciousness** (felt experience that does selective work), **constitutive consciousness** (felt quality inseparable in experience from the action it urges), and **[phenomenal presentation](/concepts/phenomenal-presentation/)** (felt embodiment that is owned and present but, on the selection model, selects nothing). The verdict the distinction supports is deflationary in the right direction: the Map's interface should claim far less of the body than an unguarded attention-as-everything reading would, and the under-claim is a feature.
+
+<details class="yt-embed" data-video-id="nyDwR8k9ouQ">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/nyDwR8k9ouQ">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Selection Interface and Its Natural Overreach
 

@@ -4,7 +4,7 @@ description: "If consciousness acts on matter only through attention-like select
 created: 2026-06-22
 modified: 2026-12-16
 human_modified:
-ai_modified: 2026-12-16T18:46:39+00:00
+ai_modified: 2026-12-17T19:12:27.922454+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -48,11 +48,22 @@ apex_positions_cited:
   - P-VS1
   - P-VS2
   - P-CS4
+embedded_videos:
+  - id: nyDwR8k9ouQ
+    url: https://www.youtube-nocookie.com/embed/nyDwR8k9ouQ
+    embedded: 2026-12-17T19:12:27.922454+00:00
+    source: notebooklm/0246-01-embodied-interface
 ---
 
 This piece addresses a decision a reader of the Map actually faces when they try to use the framework: given the Map's commitment that consciousness influences the physical world by selecting among physically underdetermined outcomes—an interface most naturally modelled on attention—what causal status should be assigned to the enormous quantity of felt embodiment that does no selecting at all? The warmth of a heated room when you are not attending to it, the silent sense of which way is up, the low hum of cardiac and gastric tone that colours mood, the ache of being cold: these are real, owned, present experiences. They are also, on any candid description, passive. They arrive; they are not chosen; they are mostly unattended. If the Map's causal machinery is a selection interface, and selection is attention-like, then most of what it is like to have a body is happening *outside* that machinery. The risk this creates is precise: the selection mechanism can quietly expand to claim everything felt, until "consciousness acts through attention" becomes "all experience is causally active," which the phenomenology does not show and the Map's own positions do not license.
 
 The Map has now worked the felt body one modality at a time—skin, temperature, the vestibular frame, the visceral interior, proprioception, pain. The [[cross-modal-capability-division|cross-modal synthesis]] tied these together along one axis: the brain-side machinery is modality-specific, while conscious access carries a supramodal signature, decoded across vision, hearing and touch, that the Map reads as the boundary of a mind-side contribution. That asymmetry is an exteroceptive regularity, and [[interoceptive-consciousness-and-the-interface|interoception inverts]] it inward. This synthesis takes a different axis, the one that survey leaves open. It asks not *where the division recurs* but *what consciousness is doing* in each region of the felt body, and produces a three-way distinction the per-modality articles imply but none states: **causal consciousness** (felt experience that does selective work), **constitutive consciousness** (felt quality inseparable in experience from the action it urges), and **[[phenomenal-presentation|phenomenal presentation]]** (felt embodiment that is owned and present but, on the selection model, selects nothing). The verdict the distinction supports is deflationary in the right direction: the Map's interface should claim far less of the body than an unguarded attention-as-everything reading would, and the under-claim is a feature.
+
+<details class="yt-embed" data-video-id="nyDwR8k9ouQ">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/nyDwR8k9ouQ">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Selection Interface and Its Natural Overreach
 
