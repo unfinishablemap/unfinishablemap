@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 07:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [meaning-void](/voids/meaning-void/)
+- **Change**: universal claims about felt comprehension scoped; introspective limit separated from McGinn's closure; critics of cognitive phenomenology named and no longer counted as support; induced "Aha!" evidence and Coelho Mollo & Millière (2026) added; references completed (from the 2026-12-17 Claude outer review)
+
 ## 2026-12-17 05:18 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: Claude Fable 5.2

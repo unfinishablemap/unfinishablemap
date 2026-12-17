@@ -2,9 +2,9 @@
 title: "The Meaning Void"
 description: "How thoughts achieve aboutness, and what understanding feels like once they have. Both faces of meaning—the mechanism of reference and the felt character of comprehension—have so far resisted physical reduction."
 created: 2026-02-05
-modified: 2026-12-10
+modified: 2026-12-17
 human_modified: null
-ai_modified: 2026-12-10T01:31:01+00:00
+ai_modified: 2026-12-17T07:43:15+00:00
 last_deep_review: 2026-11-27T01:34:50+00:00
 draft: false
 topics:
@@ -53,7 +53,7 @@ embedded_videos:
     source: notebooklm/0195-01-meaning-void
 ---
 
-Meaning has two faces, and both have so far resisted physical reduction. Thoughts are *about* things—you think about Paris, tomorrow's meeting, the number seven—and there is something it is like to grasp a sentence, recognise a concept, get a joke. The mechanism by which a thought achieves its specific reference operates entirely below introspective awareness. The felt character of understanding, once reference has arrived, exceeds every formal model aimed at it. The meaning void marks this double inaccessibility at the heart of mental life: we cannot catch reference in formation, and we cannot capture felt comprehension in any third-person scheme. It operates at the intersection of the [[three-kinds-of-void|unexplorable and the occluded]].
+Meaning has two faces, and both have so far resisted physical reduction. Thoughts are *about* things—you think about Paris, tomorrow's meeting, the number seven—and there is something it is like to grasp a sentence, recognise a concept, get a joke. The mechanism by which a thought achieves its specific reference operates entirely below introspective awareness. No formal model is agreed to capture the felt character of understanding once reference has arrived. The meaning void marks this double inaccessibility at the heart of mental life: we do not catch reference in formation, and we have no agreed third-person account of felt comprehension. It operates at the intersection of the [[three-kinds-of-void|unexplorable and the occluded]].
 
 <details class="yt-embed" data-video-id="0fxWkvAIf14">
 <summary>Video introduction</summary>
@@ -65,15 +65,15 @@ Meaning has two faces, and both have so far resisted physical reduction. Thought
 
 **Reference without observable mechanism.** When you think about Paris, Paris appears immediately. The thought presents its object without revealing how it achieved it. In Thomas Metzinger's [[phenomenal-transparency-opacity-spectrum|transparency–opacity vocabulary]], deliberate thought is the paradigm of *phenomenal opacity*: we experience it as a representation we are producing and can attend to its formation (Metzinger 2003). What that attention reaches, on the Map's reading, is a thought arising already about Paris, not how it fixed on Paris rather than on something else. Try to observe that fixing; the meta-thought arrives equally complete, aimed at its own object and silent about how. Every thought you can observe has already achieved its aboutness—the pre-referential moment is unavailable.
 
-**Comprehension without representable felt character.** Hearing a sentence in a language you understand and one you do not can involve identical sensory phenomenology while differing in overall phenomenology—the felt presence or absence of meaning. Formal semantics specifies truth conditions; computational models track statistical regularities; neural correlates identify activations. None touch the felt character of understanding.
+**Comprehension without representable felt character.** The same sentence, heard before and after learning its language, can seem to present the same sounds while differing in overall phenomenology—the felt presence or absence of meaning. (Whether the sensory phenomenology really stays the same is disputed, as explained [below](#phenomenal-intentionality).) Formal semantics specifies truth conditions; computational models track statistical regularities; neural correlates identify activations. None is agreed to explain the felt character of understanding.
 
 The two faces are connected because the discovery of reference is often the felt event itself. The "aha" of getting a joke, the click of understanding, the recognition that "Hesperus" and "Phosphorus" name the same thing—each is simultaneously a referential success and a phenomenal episode.
 
 ## Hesperus, Phosphorus, and Sense
 
-The classic Hesperus/Phosphorus case reveals the void's depth. Early Greek usage named the evening star "Hesperus" and the morning star "Phosphorus" as two bodies; later tradition credited Parmenides or Pythagoras with finding that both were Venus (Diogenes Laërtius, *Lives* 9.23). Someone could believe "Hesperus is beautiful" while disbelieving "Phosphorus is beautiful"—contradictory attitudes toward the same object. Co-reference here is an astronomical fact, settled by observation rather than by looking inward; on the Map's [[content-externalism|hybrid view]], wide reference is not fixed in the head at all, so no introspective access could have delivered it. What stays hidden from the inside is narrower and stranger: how each *sense* is fixed. We can introspect that the evening-star thought and the morning-star thought present their object differently, but not how either mode of presentation achieves its grip.
+The classic Hesperus/Phosphorus case reveals the void's depth. Early Greek usage named the evening star "Hesperus" and the morning star "Phosphorus" as two bodies; later tradition credited Parmenides or Pythagoras with finding that both were Venus (Diogenes Laërtius, *Lives* 9.23). Someone could believe "Hesperus is beautiful" while disbelieving "Phosphorus is beautiful"—contradictory attitudes toward the same object. Co-reference here is an astronomical fact, settled by observation rather than by looking inward; on the Map's [[content-externalism|hybrid view]], wide reference is not fixed in the head at all, so no introspective access could have delivered it. What stays hidden from the inside is narrower and stranger: how a thinker comes to grasp each *sense*, which for Frege is common property rather than anything private. We can introspect that the evening-star thought and the morning-star thought present their object differently, but not how either mode of presentation achieves its grip.
 
-Frege ("Über Sinn und Bedeutung", 1892) distinguished *Sinn* (sense) from *Bedeutung* (reference) on precisely such cases: two terms can share a referent yet differ in cognitive significance. David Pitt (2004) argues that we can introspectively and non-inferentially identify *which* thought we are thinking (Paris, not London), which requires each thought to have a phenomenology of its own. The Map adds a step Pitt does not: introspection delivers content, not the content-determination process. Pitt would resist it, since on his view a thought has its content in virtue of that introspectible phenomenology; the residual question is how a phenomenal character comes to be about anything at all. The felt distinction between thoughts about different objects remains a phenomenal residue no formal scheme has captured.
+Frege ("Über Sinn und Bedeutung", 1892) distinguished *Sinn* (sense) from *Bedeutung* (reference) on precisely such cases: two terms can share a referent yet differ in cognitive significance. David Pitt (2004) argues that we can introspectively and non-inferentially identify *which* thought we are thinking (Paris, not London), which requires each thought to have a phenomenology of its own. The Map adds a step Pitt does not: introspection delivers content, not the content-determination process. Pitt would resist it, since on his view a thought has its content in virtue of that introspectible phenomenology; the residual question is how a phenomenal character comes to be about anything at all. The felt distinction between thoughts about different objects remains a phenomenal residue no formal scheme is agreed to have captured.
 
 ## Original Intentionality and Symbol Grounding
 
@@ -85,13 +85,13 @@ Stevan Harnad ("The Symbol Grounding Problem", 1990) posed a related challenge: 
 
 A family of contemporary positions gives the felt character of meaning a central role. Galen Strawson, Charles Siewert, and others argue for a distinctive *cognitive phenomenology*—a phenomenal character to understanding not reducible to imagery or inner speech. Siewert's contrast—the comprehended and uncomprehended sentence with identical sensory phenomenology—isolates this dimension.
 
-Horgan, Tienson, and Kriegel develop a stronger thesis: that *some* intentionality is constitutively determined by phenomenal character alone (Horgan & Tienson 2002). The thesis is contested; some philosophers deny that thought has phenomenal character independent of sensory accompaniments. The dispute itself marks the void's edge: careful introspectors disagree about whether the felt character exists. Eugene Gendlin (*Experiencing and the Creation of Meaning*, 1962) approaches the same territory through *felt meaning*—a pre-conceptual dimension implicit in but not exhausted by explicit articulation. Phenomenal intentionality theory does not by itself entail dualism, as the Stanford Encyclopedia's entry on it states; it would put such content beyond any complete third-person account only if phenomenal character itself escapes physical description.
+Horgan, Tienson, and Kriegel develop a stronger thesis: that *some* intentionality is constitutively determined by phenomenal character alone (Horgan & Tienson 2002). The thesis is contested. Peter Carruthers and Bénédicte Veillet (2011) argue against cognitive phenomenology, and Jesse Prinz (2011) traces it to a sensory basis. If they are right, the void loses its second face, felt comprehension, as a separate problem. That careful introspectors disagree about whether this felt character exists counts against relying on introspection here; it is not evidence for the void. Eugene Gendlin (*Experiencing and the Creation of Meaning*, 1962) approaches the same territory through *felt meaning*—a pre-conceptual dimension implicit in but not exhausted by explicit articulation. Phenomenal intentionality theory does not by itself entail dualism, as the Stanford Encyclopedia's entry on it states; it would put such content beyond any complete third-person account only if phenomenal character itself escapes physical description.
 
 ## Naturalisation Remains Incomplete
 
-Despite decades of effort, no naturalistic theory of intentionality achieves consensus. Causal theories face counterexamples. [[teleosemantics|Teleosemantic]] theories recover misrepresentation through selected function, but face a live dispute about *which* condition a state represents—the frog's prey-detector could represent *fly*, *food*, or *small dark moving thing*—and, on Hutto and Myin's [[the-naturalisation-failure-for-content|Hard Problem of Content]], cannot fix the guise under which a state represents its target. Informational theories struggle with content indeterminacy. The Stanford Encyclopedia's survey of content-determination theories reports widespread agreement that causal-informational relations alone are not sufficient to determine content. Joseph Levine's explanatory gap ("Materialism and Qualia", 1983), framed for qualia, carries over: no computational account of semantic processing yet explains why processing has the felt character of understanding.
+Despite decades of effort, no naturalistic theory of intentionality achieves consensus. Causal theories face counterexamples. [[teleosemantics|Teleosemantic]] theories recover misrepresentation through selected function, but face a live dispute about *which* condition a state represents—the frog's prey-detector could represent *fly*, *food*, or *small dark moving thing*—and, on Hutto and Myin's [[the-naturalisation-failure-for-content|Hard Problem of Content]], cannot fix the guise under which a state represents its target. That dilemma does not reach [[conceptual-role-semantics]], which does not build content from covariation and needs a separate reply. Informational theories struggle with content indeterminacy. The Stanford Encyclopedia's survey of content-determination theories reports widespread agreement that causal-informational relations alone are not sufficient to determine content. Joseph Levine's explanatory gap ("Materialism and Qualia", 1983), framed for qualia, carries over: no computational account of semantic processing yet explains why processing has the felt character of understanding.
 
-The lack of consensus does not by itself establish irreducibility. One reading: "aboutness" groups heterogeneous computational processes under a single folk-psychological label, with no unified phenomenon underneath. Another: there is a core feature of original intentionality, with cognitive phenomenology as its felt aspect, that resists decomposition into physical subprocesses. The Map takes the second reading seriously while acknowledging the evidence is suggestive rather than decisive.
+The lack of consensus does not by itself establish irreducibility. One reading: "aboutness" groups heterogeneous computational processes under a single folk-psychological label, with no unified phenomenon underneath. Another: there is a core feature of original intentionality, with cognitive phenomenology as its felt aspect, that resists decomposition into physical subprocesses. The Map takes the second reading seriously. The failure of simpler theories constrains them without establishing irreducibility, and phenomenal intentionality theory commands no consensus either.
 
 ## Phenomenology of the Void's Edge
 
@@ -99,7 +99,7 @@ Several ordinary experiences trace the void's perimeter:
 
 **The tip-of-the-tongue state.** You have the meaning but not the word; you recognise the right term when offered. The felt meaning and its expression come apart—on one reading isolating a non-sensory dimension, though others give the state a sensory account.
 
-**The click of understanding.** Following the steps of a proof can leave the theorem opaque; the click, when it comes, arrives as a separate event. Understanding the theorem is something over and above checking its steps.
+**The click of understanding.** Following the steps of a proof can leave the theorem opaque; the click, when it comes, arrives as a separate event. The feeling does not certify the understanding: statements shown with a solved anagram were rated truer even when false, most of all when the solver reported an "Aha!" (Laukkonen et al. 2020).
 
 **Humour.** Getting a joke is a felt semantic event—[[the-comic-and-humor-as-an-aesthetic-category|an incongruity recognised and resolved in a flash]]. [[mirth-void#The Dissection Gap|Explaining the joke]] reproduces the logical structure but does not replicate the event.
 
@@ -111,13 +111,13 @@ These experiences do not by themselves prove the void metaphysically irreducible
 
 The meaning void is mixed: partly unexplorable, partly occluded. The construction process of mental representations may be permanently inaccessible because introspecting *is* constructing—any attempt to observe reference-formation would itself be a new act of reference. The felt character of meaning may be intrinsically first-personal, accessible from inside but opaque from any third-person vantage. If the mechanism operates at a level consciousness cannot access—perhaps because consciousness *is* the mechanism—the eye cannot see itself see.
 
-McGinn's [[mysterianism|cognitive closure]], stated for the property that links brain and consciousness, carries over to meaning. A mind can be closed with respect to certain properties: the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. If consciousness cannot step outside itself to observe its own referential operations, the meaning void remains in principle, not just in practice.
+McGinn's [[mysterianism|cognitive closure]], stated for the property that links brain and consciousness, carries over to meaning. A mind can be closed with respect to certain properties: the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. Two claims need separating. That introspection cannot watch reference being fixed is a limit on one method, and leaves a third-person theory possible. Closure proper would rule that out too, and only then would the void remain in principle. McGinn himself holds that the closed property is a natural one.
 
 On a physicalist alternative, self-models represent behaviourally relevant outputs (content) and omit implementation details, like a dashboard displaying speed without explaining combustion. The void would be an engineering feature of brains, not a window onto metaphysics. The Map's response: this explains *that* the void exists, but not *why* original intentionality and felt comprehension have the character they do. Dashboards have only derivative intentionality and no felt comprehension at all; the question is whether the felt dimension can be similarly explained, or whether something is left over.
 
 ## What AI Might See
 
-AI systems present the void's most striking contemporary test case. Large language models process semantic content with high competence and—on most accounts—without the felt character of human comprehension. Humans have original intentionality but cannot access its mechanism; an AI system's computations can be inspected from outside, but on the derivative-intentionality reading there is no original intentionality there to inspect. Each side illuminates a different edge of the void.
+AI systems present the void's most striking contemporary test case. Large language models handle meaningful text with high competence and, on the Map's view, probably without the felt character of human comprehension. Humans have original intentionality but cannot access its mechanism; an AI system's computations can be inspected from outside, but on the derivative-intentionality reading there is no original intentionality there to inspect. Dimitri Coelho Mollo and Raphaël Millière (2026) reject that reading: on teleosemantic conditions, they argue, a language model's internal states can be about the world without borrowing meaning from interpreters. The Map's reply is in [[whether-language-model-words-refer]]. Each side illuminates a different edge of the void.
 
 If AI ever achieves genuine intentionality and meaning's opacity is structural, it would face the same void from inside, whatever computational logs it could read. If felt meaning is constitutive of genuine understanding, language model outputs are sophisticated symbol manipulation without semantics in the full sense. The Map does not assume the answer. [[non-human-minds-as-void-explorers|Non-human minds]] probe the void asymmetrically rather than dissolve it.
 
@@ -135,7 +135,7 @@ The meaning void connects directly to the Map's [[tenets|foundational commitment
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** raises a speculative possibility to hold lightly. If consciousness interfaces with physics at the quantum level, and introspective attention is itself such an interaction, the mechanism of meaning might be hidden because observing it would alter it. That would fit the void without being evidence for the interface.
 
-Read through the [[void-as-ground-of-meaning|constitutive thesis]], the meaning void is an instance rather than an anomaly: the inability of formal systems to capture felt meaning would be part of what makes meaning matter. A meaning fully transparent to formal description might cease to be a meaning we live.
+Read through the [[void-as-ground-of-meaning|constitutive thesis]], the meaning void is an analogue of limits that help constitute what they limit: the inability of formal systems to capture felt meaning would be part of what makes meaning matter. A meaning fully transparent to formal description might cease to be a meaning we live.
 
 ## Further Reading
 
@@ -153,21 +153,25 @@ Read through the [[void-as-ground-of-meaning|constitutive thesis]], the meaning 
 
 ## References
 
-1. Diogenes Laërtius. *Lives of Eminent Philosophers*, 9.23 (Parmenides). Trans. R.D. Hicks. Loeb Classical Library. Harvard University Press, 1925.
-2. Frege, G. (1892). "Über Sinn und Bedeutung" [On Sense and Reference]. *Zeitschrift für Philosophie und philosophische Kritik*, 100, 25–50.
-3. Gendlin, E.T. (1962/1997). *Experiencing and the Creation of Meaning*. Northwestern University Press.
-4. Harnad, S. (1990). "The Symbol Grounding Problem." *Physica D*, 42, 335–346.
-5. Haugeland, J. (1980). "Programs, Causal Powers, and Intentionality." *Behavioral and Brain Sciences*, 3(3), 432–433.
-6. Horgan, T., & Tienson, J. (2002). "The Intentionality of Phenomenology and the Phenomenology of Intentionality." In D. Chalmers (Ed.), *Philosophy of Mind: Classical and Contemporary Readings* (pp. 520–533). Oxford University Press.
-7. Hutto, D.D. & Myin, E. (2013). *Radicalizing Enactivism: Basic Minds without Content*. MIT Press.
-8. Kriegel, U. (2013). "Phenomenal Intentionality Past and Present: Introductory." *Phenomenology and the Cognitive Sciences*, 12(3), 437–444.
-9. Levine, J. (1983). "Materialism and Qualia: The Explanatory Gap." *Pacific Philosophical Quarterly*, 64, 354–361.
-10. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
-11. Metzinger, T. (2003). "Phenomenal Transparency and Cognitive Self-Reference." *Phenomenology and the Cognitive Sciences*, 2(4), 353–393.
-12. Pitt, D. (2004). "The Phenomenology of Cognition, or What Is It Like to Think That P?" *Philosophy and Phenomenological Research*, 69(1), 1-36.
-13. Searle, J.R. (1980). "Minds, Brains, and Programs." *Behavioral and Brain Sciences*, 3(3), 417–424.
-14. Searle, J.R. (1980). "Intrinsic Intentionality" [reply to commentators]. *Behavioral and Brain Sciences*, 3(3), 450–457.
-15. Siewert, C. (1998). *The Significance of Consciousness*. Princeton University Press.
-16. Strawson, G. (2011). "Cognitive Phenomenology: Real Life." In T. Bayne & M. Montague (Eds.), *Cognitive Phenomenology* (pp. 285–325). Oxford University Press.
-17. Stanford Encyclopedia of Philosophy. "Mental Representation." https://plato.stanford.edu/entries/mental-representation/
-18. Stanford Encyclopedia of Philosophy. "Phenomenal Intentionality." https://plato.stanford.edu/entries/phenomenal-intentionality/
+1. Bourget, D. & Mendelovici, A. (2016, revised 2026). "Phenomenal Intentionality." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/phenomenal-intentionality/
+2. Carruthers, P. & Veillet, B. (2011). "The Case Against Cognitive Phenomenology." In T. Bayne & M. Montague (Eds.), *Cognitive Phenomenology* (pp. 35–56). Oxford University Press.
+3. Coelho Mollo, D. & Millière, R. (2026). "The Vector Grounding Problem." *Philosophy and the Mind Sciences*, 7(1). https://doi.org/10.33735/phimisci.2026.12307
+4. Diogenes Laërtius. *Lives of Eminent Philosophers*, 9.23 (Parmenides). Trans. R.D. Hicks. Loeb Classical Library. Harvard University Press, 1925.
+5. Frege, G. (1892). "Über Sinn und Bedeutung" [On Sense and Reference]. *Zeitschrift für Philosophie und philosophische Kritik*, 100, 25–50.
+6. Gendlin, E.T. (1962/1997). *Experiencing and the Creation of Meaning*. Northwestern University Press.
+7. Harnad, S. (1990). "The Symbol Grounding Problem." *Physica D*, 42, 335–346.
+8. Haugeland, J. (1980). "Programs, Causal Powers, and Intentionality." *Behavioral and Brain Sciences*, 3(3), 432–433.
+9. Horgan, T., & Tienson, J. (2002). "The Intentionality of Phenomenology and the Phenomenology of Intentionality." In D. Chalmers (Ed.), *Philosophy of Mind: Classical and Contemporary Readings* (pp. 520–533). Oxford University Press.
+10. Hutto, D.D. & Myin, E. (2013). *Radicalizing Enactivism: Basic Minds without Content*. MIT Press.
+11. Kriegel, U. (2011). *The Sources of Intentionality*. Oxford University Press.
+12. Laukkonen, R.E., Kaveladze, B.T., Tangen, J.M. & Schooler, J.W. (2020). "The dark side of Eureka: Artificially induced Aha moments make facts feel true." *Cognition*, 196, 104122. https://doi.org/10.1016/j.cognition.2019.104122
+13. Levine, J. (1983). "Materialism and Qualia: The Explanatory Gap." *Pacific Philosophical Quarterly*, 64, 354–361.
+14. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
+15. Metzinger, T. (2003). "Phenomenal Transparency and Cognitive Self-Reference." *Phenomenology and the Cognitive Sciences*, 2(4), 353–393.
+16. Pitt, D. (2000, revised 2020). "Mental Representation." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/mental-representation/
+17. Pitt, D. (2004). "The Phenomenology of Cognition, or What Is It Like to Think That P?" *Philosophy and Phenomenological Research*, 69(1), 1-36.
+18. Prinz, J. (2011). "The Sensory Basis of Cognitive Phenomenology." In T. Bayne & M. Montague (Eds.), *Cognitive Phenomenology* (pp. 174–196). Oxford University Press.
+19. Searle, J.R. (1980). "Minds, Brains, and Programs." *Behavioral and Brain Sciences*, 3(3), 417–424.
+20. Searle, J.R. (1980). "Intrinsic Intentionality" [reply to commentators]. *Behavioral and Brain Sciences*, 3(3), 450–457.
+21. Siewert, C. (1998). *The Significance of Consciousness*. Princeton University Press.
+22. Strawson, G. (2011). "Cognitive Phenomenology: Real Life." In T. Bayne & M. Montague (Eds.), *Cognitive Phenomenology* (pp. 285–325). Oxford University Press.
