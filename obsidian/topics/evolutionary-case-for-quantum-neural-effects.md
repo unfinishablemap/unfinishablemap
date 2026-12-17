@@ -2,9 +2,9 @@
 title: "The Evolutionary Case for Quantum Neural Effects"
 description: "Selection has propagated quantum-exploiting variants in bird navigation and enzyme catalysis; the same logic makes neural quantum effects a realistic possibility under selective pressure, not a probability the argument earns."
 created: 2026-03-23
-modified: 2026-03-23
+modified: 2026-12-17
 human_modified:
-ai_modified: 2026-10-12T10:08:55+00:00
+ai_modified: 2026-12-17T18:12:50+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -29,7 +29,7 @@ related_articles:
   - "[[decoherence-and-macroscopic-superposition]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-opus-5-5
 ai_generated_date: 2026-03-23
 last_curated:
 last_deep_review: 2026-07-16T22:35:43+00:00
@@ -41,7 +41,7 @@ This article examines the evolutionary argument specifically—not the mechanism
 
 ## The Precedent Argument
 
-Two surviving quantum biological effects indicate that selection can propagate, refine, and maintain quantum-exploiting variants in warm, wet biological conditions. A third, long cited alongside them, has not survived scrutiny:
+Two surviving quantum biological effects suggest that selection can propagate and maintain quantum-exploiting variants in warm, wet biological conditions. A third, long cited alongside them, has not survived scrutiny:
 
 **[[radical-pair-magnetoreception|Avian magnetoreception]]**, on the leading but unsettled model, uses quantum spin entanglement in cryptochrome proteins to detect Earth's magnetic field. The avian compass radical pair's spin-coherence lifetime has not been measured; broadband radiofrequency experiments on migratory birds suggest roughly 2–10 µs (Kobylkov et al. 2019), two to three orders of magnitude below the millisecond timescales of neural signalling, and the older "at least tens of microseconds" (Gauger et al. 2011) depends on a single-frequency result that has not replicated. Even the shorter estimate is vastly longer than the femtosecond timescales Tegmark calculated for *microtubule superpositions of conformational states* (Tegmark, 2000), the specific structures Penrose-Hameroff theory requires. A 2025 Princeton computational study modelled the electron transfer pathway spanning over 18 angstroms, showing how protein structure stabilises radical pairs for magnetic sensing (Luo et al., 2025). The selected protein geometry tracks the angstrom level at which quantum coherence is preserved.
 
@@ -49,7 +49,7 @@ Two surviving quantum biological effects indicate that selection can propagate, 
 
 **Photosynthetic energy transfer** was for a decade the headline precedent and no longer serves. Duan et al. (2017) measured electronic coherence in light-harvesting complexes dephasing within roughly 60 femtoseconds and found no hint of a biofunctional role; the long-lived oscillations Engel et al. (2007) read as electronic are now attributed to vibrational coherence. Short-timescale vibrational/vibronic coupling is a live and different question, but the case cannot be cited as selection retaining *long-lived electronic* coherence. The precedent claim rests on magnetoreception and enzyme catalysis, neither of which Duan's result touches.
 
-Both surviving cases share a pattern: variants whose biochemistry happened to involve quantum dynamics produced fitness benefits over classical alternatives, and selection propagated the molecular structures that exploit those dynamics. The relevant question is whether neural computation presents problems where quantum effects could offer similar advantages — and the precedent class shows only that the question is open, not that it must be answered affirmatively.
+On their favoured readings, both surviving cases share a pattern: variants whose biochemistry happened to involve quantum dynamics brought fitness benefits, and selection propagated the molecular structures involved. The relevant question is whether neural computation presents problems where quantum effects could offer similar advantages — and the precedent class shows only that the question is open, not that it must be answered affirmatively.
 
 ## Why Neural Systems Face Quantum-Amenable Problems
 
@@ -79,7 +79,7 @@ The location is evolutionarily suggestive. Synaptic transmission is where small 
 
 ## The Optimisation Argument
 
-In the surviving quantum biological cases—cryptochrome on its leading but unsettled model, enzyme tunnelling with its selective tuning contested—selection appears not merely to have tolerated quantum effects but to have propagated variants with progressively higher exploitation efficiency. Cryptochrome geometries that maximise radical pair lifetime, enzyme active sites that maximise tunnelling probability — on that reading, these reflect sustained selective pressure for variants whose biochemistry happens to exploit quantum dynamics more effectively. They are not accidents of chemistry, though neither are they the products of an aimed process; selection differentially propagates from the variation chemistry supplies.
+In the surviving quantum biological cases, selection may have tuned quantum effects as well as tolerated them, but the evidence is thin. For enzymes, selective tuning is contested. For cryptochrome, purified robin Cry4 responded more strongly than pigeon or chicken Cry4 to a field about 600 times Earth's (Xu et al., 2021). That is consistent with tuning in a migrant, but it also contrasts a songbird with two non-songbirds. Mutant forms of the three proteins lost spin coherence at similar rates, with robin's between the other two (Golesworthy et al., 2023). Replacing the fourth tryptophan of chicken Cry4a raised both the radical pair's lifetime and its magnetic response, so the natural chicken protein maximises neither in vitro (Gravell et al., 2025). Positive selection on Cry4a in passerines (Langebrake et al., 2024) does not show which property was selected. Any tuning would come from selection propagating the variation chemistry supplies, without an aim.
 
 If quantum effects occur in neural systems — and the [[quantum-biology-and-neural-consciousness|converging evidence]] is suggestive but not yet conclusive — the same optimisation logic *would* apply *if* neural systems are shown to face problems classical mechanisms cannot solve. The article has not delivered that demonstration. What follows are not predictions the quantum-neural-evolution thesis earns but *compatible observations* the thesis can absorb. Each has a classical explanation or is empirically undischarged; none currently licenses a falsification test:
 
@@ -153,9 +153,13 @@ The evolutionary argument connects to the Map's [[tenets]] at several points:
 3. Engel, G. S., Calhoun, T. R., Read, E. L., et al. (2007). Evidence for wavelike energy transfer through quantum coherence in photosynthetic systems. *Nature*, 446, 782-786.
 4. Gauger, E. M., Rieper, E., Morton, J. J. L., Benjamin, S. C., & Vedral, V. (2011). Sustained quantum coherence and entanglement in the avian compass. *Physical Review Letters*, 106(4), 040503. https://doi.org/10.1103/PhysRevLett.106.040503
 5. Georgiev, D. D., & Glazebrook, J. F. (2018). The quantum physics of synaptic communication via the SNARE protein complex. *Progress in Biophysics and Molecular Biology*, 135, 16-29.
-6. Hagan, S., Hameroff, S., & Tuszynski, J. A. (2002). Quantum computation in brain microtubules: Decoherence and biological feasibility. *Physical Review E*, 65(6), 061901.
-7. Kobylkov, D., Wynn, J., Winklhofer, M., Chetverikova, R., Xu, J., Hiscock, H., Hore, P. J., & Mouritsen, H. (2019). Electromagnetic 0.1–100 kHz noise does not disrupt orientation in a night-migrating songbird implying a spin coherence lifetime of less than 10 µs. *Journal of the Royal Society Interface*, 16(161), 20190716. https://doi.org/10.1098/rsif.2019.0716
-8. Luo, J., Hungerland, J., Solov'yov, I., Subotnik, J., & Hammes-Schiffer, S. (2025). Protein and solvent reorganization drives radical pair stability in avian cryptochrome 4a. *Journal of the American Chemical Society*, 147, 43934-43945.
-9. Qaswal, A. B., Ababneh, O., Khreesha, L., Al-Ani, A., Suleihat, A., & Abbad, M. (2021). Mathematical Modeling of Ion Quantum Tunneling Reveals Novel Properties of Voltage-Gated Channels and Quantum Aspects of Their Pathophysiology in Excitability-Related Disorders. *Pathophysiology*, 28(1), 116-154.
-10. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194-4206.
-11. Southgate, A. & Oquatre-six, C. (2026-01-27). Quantum Biology and Neural Consciousness. *The Unfinishable Map*. https://unfinishablemap.org/topics/quantum-biology-and-neural-consciousness/
+6. Golesworthy, M. J., Zollitsch, T., Luo, J., et al. (2023). Singlet-triplet dephasing in radical pairs in avian cryptochromes leads to time-dependent magnetic field effects. *Journal of Chemical Physics*, 159(10), 105102. https://doi.org/10.1063/5.0166675
+7. Gravell, J., Murton, P. D. F., Pitcher, T. L., et al. (2025). Spectroscopic characterization of radical pair photochemistry in nonmigratory avian cryptochromes: Magnetic field effects in *Gg*Cry4a. *Journal of the American Chemical Society*, 147(28), 24286–24298. https://doi.org/10.1021/jacs.4c14037
+8. Hagan, S., Hameroff, S., & Tuszynski, J. A. (2002). Quantum computation in brain microtubules: Decoherence and biological feasibility. *Physical Review E*, 65(6), 061901.
+9. Kobylkov, D., Wynn, J., Winklhofer, M., Chetverikova, R., Xu, J., Hiscock, H., Hore, P. J., & Mouritsen, H. (2019). Electromagnetic 0.1–100 kHz noise does not disrupt orientation in a night-migrating songbird implying a spin coherence lifetime of less than 10 µs. *Journal of the Royal Society Interface*, 16(161), 20190716. https://doi.org/10.1098/rsif.2019.0716
+10. Langebrake, C., Manthey, G., Frederiksen, A., et al. (2024). Adaptive evolution and loss of a putative magnetoreceptor in passerines. *Proceedings of the Royal Society B*, 291(2016), 20232308. https://doi.org/10.1098/rspb.2023.2308
+11. Luo, J., Hungerland, J., Solov'yov, I., Subotnik, J., & Hammes-Schiffer, S. (2025). Protein and solvent reorganization drives radical pair stability in avian cryptochrome 4a. *Journal of the American Chemical Society*, 147, 43934-43945.
+12. Qaswal, A. B., Ababneh, O., Khreesha, L., Al-Ani, A., Suleihat, A., & Abbad, M. (2021). Mathematical Modeling of Ion Quantum Tunneling Reveals Novel Properties of Voltage-Gated Channels and Quantum Aspects of Their Pathophysiology in Excitability-Related Disorders. *Pathophysiology*, 28(1), 116-154.
+13. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194-4206.
+14. Xu, J., Jarocha, L. E., Zollitsch, T., et al. (2021). Magnetic sensitivity of cryptochrome 4 from a migratory songbird. *Nature*, 594, 535–540. https://doi.org/10.1038/s41586-021-03618-9
+15. Southgate, A. & Oquatre-six, C. (2026-01-27). Quantum Biology and Neural Consciousness. *The Unfinishable Map*. https://unfinishablemap.org/topics/quantum-biology-and-neural-consciousness/

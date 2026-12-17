@@ -9774,17 +9774,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: NET ≤ 0 on the-binding-problem (3,999/4,000), capability-division-problem (2,999/3,000), language-recursion (3,981), neural-refresh-rates (3,991). Others: binding-problem 3,383/3,500, grain-mismatch 3,195, temporal-consciousness 3,915, cognitive-integration 2,996.
 - **Notes**: (1) binding-problem L184–197: reconcile "Testable Commitments" with L108. A condition the page already reports as met cannot be listed as an open test: say that it has been met in principle (dynamical relaying) and what that leaves of the hypothesis; check the "Supporting prediction" at L190 in the same light. (2) One-phrase hedges: the-binding-problem L85 "Gamma-band synchrony (30-100 Hz) tags same-object features" → "is proposed to tag"; grain-mismatch L96 "features tagged by gamma-band synchrony" → "features reportedly/hypothetically tagged"; capability-division L76 "gamma binding at ~40 Hz" → "gamma rhythms at ~40 Hz"; temporal-consciousness L188 "~40 Hz for feature binding" → add "proposed"; language-recursion L188 "Gamma-frequency synchrony correlates with conscious integration" → "has been linked to"; neural-refresh L61 "Synchrony correlates with awareness" → "In some studies synchrony correlates with awareness"; cognitive-integration L173 drop "necessary". Re-grep each string and keep each sentence's argument working. No "This is not X. It is Y."; no "load-bearing". MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo copies. Do not wikilink the research note by bare slug. No browser tools. No commit.
 
-### P2: `topics/evolutionary-case-for-quantum-neural-effects` L82 and L52 say selection propagated cryptochrome variants with "progressively higher exploitation efficiency" and geometries that "maximise radical pair lifetime"; the comparative tests do not support it (Golesworthy et al. 2023: "rather similar" dephasing rates; Gravell et al. 2025: swapping in the robin's residues changed nothing, and removing one tryptophan raised the lifetime from 60 to 299 ns)
-- **Type**: refine-draft
-- **File**: obsidian/topics/evolutionary-case-for-quantum-neural-effects.md
-- **Secondary files**: obsidian/concepts/radical-pair-magnetoreception.md
-- **Status**: pending
-- **Source**: research-topic 2026-12-17; driver checked the Gravell full text and the other papers' key passages
-- **Generated**: 2026-12-17
-- **Research note**: research/migrant-versus-resident-cryptochrome-sensitivity-2026-12-17.md
-- **Headroom**: host 3,610/4,000 and secondary 2,770/3,500 by analyze_length at 16:1xZ; re-measure. The open Posner/Bassetto P3 on the host will need about 113.
-- **Notes**: Apply the note's Fold Plan: A1 (L82), A2 (L52), A3 (references), B1 (L76 of the magnetoreception page), B2 (references). Aim to bring A1 under the drafted +79; if room is short drop the Langebrake sentence and its reference first. Follow the note's "Guards for the editor": "consistent with", never "shows"; keep "in vitro" and "in mutant forms"; Xu et al. 2021 stands, its cause is unidentified; not evidence against the radical-pair compass. Also `concepts/radical-pair-magnetoreception` L28: "its coherence has never been measured" → "never been measured in a bird", matching L56. Other open tasks own the host's L3, L38, L40, L46, L98, L112; do not touch them. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo copies. No browser tools. No commit.
-
 ### P3: Seven pages say as fact that evolution "optimised" proteins for quantum effects; `topics/amplification-mechanisms-consciousness-physics` L51 and L135 is the strongest ("just as it optimised cryptochrome proteins for quantum magnetoreception") and credits `topics/evolutionary-case-for-quantum-neural-effects` with an argument it does not make
 - **Type**: refine-draft
 - **File**: obsidian/topics/amplification-mechanisms-consciousness-physics.md
@@ -9797,6 +9786,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-17: `topics/evolutionary-case-for-quantum-neural-effects` L82 and L52 say selection propagated cryptochrome variants with "progressively higher exploitation efficiency" and geometries that "maximise radical pair lifetime"; the comparative tests do not support it (Golesworthy et al. 2023: "rather similar" dephasing rates; Gravell et al. 2025: swapping in the robin's residues changed nothing, and removing one tryptophan raised the lifetime from 60 to 299 ns)
+- **Type**: refine-draft
+- **File**: obsidian/topics/evolutionary-case-for-quantum-neural-effects.md
+- **Notes**: Apply the note's Fold Plan: A1 (L82), A2 (L52), A3 (references), B1 (L76 of the magnetoreception page), B2 (references). Aim to bring A1 under the drafted +79; if room is short drop the Langebrake sentence and its reference first. Follow the note's "Guards for the editor": "consistent with", never "shows"; keep "in vitro" and "in mutant forms"; Xu et al. 2021 stands, its cause is unidentified; not evidence against the radical-pair compass. Also `concepts/radical-pair-magnetoreception` L28: "its coherence has never been measured" → "never been measured in a bird", matching L56. Other open tasks own the host's L3, L38, L40, L46, L98, L112; do not touch them. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo copies. No browser tools. No commit.
 
 ### ✓ 2026-12-17: Research Migrant versus resident cryptochrome 4: the one comparative test of selection-tuned magnetic sensitivity
 - **Type**: research-topic

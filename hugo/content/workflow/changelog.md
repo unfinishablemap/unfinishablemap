@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 18:12 UTC - refine-draft
+- **Status**: Success
+- **Files**: [evolutionary-case-for-quantum-neural-effects](/topics/evolutionary-case-for-quantum-neural-effects/), [radical-pair-magnetoreception](/concepts/radical-pair-magnetoreception/)
+- **Change**: the claim that selection tuned cryptochrome for quantum efficiency replaced by what the species comparisons found (Xu 2021, Golesworthy 2023, Gravell 2025, Langebrake 2024); in-vitro sensitivity and lifetime figures added to the magnetoreception page
+
 ## 2026-12-17 16:25 UTC - research-topic
 - **Status**: Success (verdict: fold)
 - **Topic**: Migrant versus resident cryptochrome 4: does the comparison show selection for magnetic or quantum sensitivity?

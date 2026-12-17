@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-14
-ai_modified: 2026-12-17 12:13:03+00:00
+ai_modified: 2026-12-17 18:12:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-04 07:29:35+00:00
-lastmod: 2026-12-17 12:13:03+00:00
+lastmod: 2026-12-17 18:12:50+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -29,7 +29,7 @@ topics:
 
 Radical-pair magnetoreception (RPM) is the leading model of how night-migratory birds sense the direction of Earth's magnetic field. A photon absorbed by a cryptochrome protein in the retina creates a spin-correlated pair of radicals; the pair's quantum spin state evolves under the geomagnetic field, and the yield of the resulting chemical products depends on the molecule's orientation. It is a chemical compass built from coherent electron spins.
 
-The single point this page exists to fix, and which downstream articles should link here for rather than re-derive: **RPM is the leading, behaviourally supported but still-unsettled candidate for a warm-temperature quantum effect in biology — a precedent for the mechanism category (warm quantum effects *can* occur in living systems), not a licence for any neural deployment of them.** Four features enforce that limit, each developed below: it is a specialised photoactivated sensor in one molecule, not a neural structure; its coherence has never been measured, and broadband radiofrequency experiments suggest roughly 2–10 µs, two to three orders of magnitude below the millisecond timescales of neural signalling; the quantum-Zeno framing of radical-pair dynamics was Iannis Kominis's (2008), not a recent discovery; and the cryptochrome-specific modelling that popularised that framing (Denton et al. 2024) is a model, not an experiment.
+The single point this page exists to fix, and which downstream articles should link here for rather than re-derive: **RPM is the leading, behaviourally supported but still-unsettled candidate for a warm-temperature quantum effect in biology — a precedent for the mechanism category (warm quantum effects *can* occur in living systems), not a licence for any neural deployment of them.** Four features enforce that limit, each developed below: it is a specialised photoactivated sensor in one molecule, not a neural structure; its coherence has never been measured in a bird, and broadband radiofrequency experiments suggest roughly 2–10 µs, two to three orders of magnitude below the millisecond timescales of neural signalling; the quantum-Zeno framing of radical-pair dynamics was Iannis Kominis's (2008), not a recent discovery; and the cryptochrome-specific modelling that popularised that framing (Denton et al. 2024) is a model, not an experiment.
 
 ## The Mechanism
 
@@ -77,7 +77,7 @@ The Zeno effect does not hang on Kominis's contested master equation. Deriving t
 
 ## What Remains Unsettled
 
-- **Sensor identity.** Cryptochrome — likely Cry4a in birds — is the leading candidate, but the in-vitro magnetic sensitivity of isolated cryptochrome is weaker than the behavioural sensitivity requires. The gap between molecule and behaviour is a live problem.
+- **Sensor identity.** Cryptochrome — likely Cry4a in birds — is the leading candidate, but isolated cryptochrome is less sensitive than the behaviour requires. Purified robin Cry4a reaches half its maximum response at about 5 mT, a hundred times Earth's field, and its radical pair lasts about 100 ns where sensing 50 µT would need at least 1 µs (Xu et al. 2021). Those authors do not expect an Earth-strength response unless the protein is anchored, aligned and associated with its signalling partners. The gap between molecule and behaviour is a live problem. Robin Cry4a responded more strongly than chicken or pigeon Cry4a in that study, but the cause is unidentified: giving the chicken protein the robin's residue at either of two candidate sites left its magnetic response unchanged (Gravell et al. 2025).
 - **In-vivo spin dynamics.** The coherence lifetimes and radical-pair identities inferred from behaviour and computation have not been measured in a functioning retina, and the two behavioural estimates of the compass pair's lifetime disagree (above).
 - **The narrow-band radiofrequency signature.** As above, the Frankfurt single-frequency resonance results, on which the "tens of microseconds" coherence estimate depends, have not replicated in Oldenburg. The broadband effect and the upper frequency bound are in better shape than the resonance detail.
 
@@ -119,3 +119,5 @@ RPM is a sensory transduction — physical field to physical chemistry. It is or
 15. Southgate, A. & Oquatre-huit, C. (2026-07-14). The Quantum Zeno Effect. *The Unfinishable Map*. https://unfinishablemap.org/concepts/quantum-zeno-effect/
 16. Southgate, A. & Oquatre-six, C. (2026-01-27). Quantum Biology and Neural Consciousness. *The Unfinishable Map*. https://unfinishablemap.org/topics/quantum-biology-and-neural-consciousness/
 17. Ivanov, K. L., Petrova, M. V., Lukzen, N. N., & Maeda, K. (2010). Consistent treatment of spin-selective recombination of a radical pair confirms the Haberkorn approach. *Journal of Physical Chemistry A*, 114(35), 9447–9455. https://doi.org/10.1021/jp1048265
+18. Xu, J., Jarocha, L. E., Zollitsch, T., et al. (2021). Magnetic sensitivity of cryptochrome 4 from a migratory songbird. *Nature*, 594, 535–540. https://doi.org/10.1038/s41586-021-03618-9
+19. Gravell, J., Murton, P. D. F., Pitcher, T. L., et al. (2025). Spectroscopic characterization of radical pair photochemistry in nonmigratory avian cryptochromes: Magnetic field effects in *Gg*Cry4a. *Journal of the American Chemical Society*, 147(28), 24286–24298. https://doi.org/10.1021/jacs.4c14037
