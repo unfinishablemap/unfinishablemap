@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-20
-ai_modified: 2026-12-14 19:10:36+00:00
+ai_modified: 2026-12-17 01:12:42+00:00
 ai_system: claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 apex_last_synthesis: 2026-08-20 10:41:00+00:00
 apex_sources:
@@ -25,13 +25,13 @@ concepts:
 - '[[measurement-problem]]'
 - '[[quantum-interpretations]]'
 created: 2026-08-20
-date: &id001 2026-09-14
+date: &id001 2026-12-17
 description: 'The Map''s rejection of many-worlds stated whole: three arguments honestly
   counted, the List double-edge, what one-world actuality demands, and its costs.'
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-14 19:10:36+00:00
+lastmod: 2026-12-17 01:12:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -108,7 +108,7 @@ The tenet that emerges is thinner than its slogan: the strongest argument covers
 
 ## Evidence and Dependency
 
-The lines of support have different standings. The in-framework disputes over Everettian probability cited above are externally evidenced: live controversies in the technical literature that hold independently of the Map's framework, though what they establish is that the derivations are contested, not that they fail. The indexical argument is argued without presupposing Tenet 4 — it is not the tenet restated in question form — but it is not tenet-independent. It needs the vertiginous question to be a datum rather than a confusion, and the first-person realism that makes it one is Tenet 1, as the quadrilemma placement above says outright; it further presupposes the metaphysical reading of indexical facts and the non-deflationary subject whose dependency the section above books at [P-I2](/positions/individuation-and-subjecthood/#p-i2), where the register records the inversion — Tenet 4's principal argument supplied by the register rather than descending from the tenet. So it carries weight independent of Tenet 4 and none independent of Tenet 1, which is the double-count this section exists to prevent.
+The lines of support have different standings. The in-framework disputes over Everettian probability cited above are externally evidenced: live controversies in the technical literature that hold independently of the Map's framework, though what they establish is that the derivations are contested, not that they fail. The indexical argument is argued without presupposing Tenet 4 — it is not the tenet restated in question form — but it is not tenet-independent. It needs the vertiginous question to be askable rather than confused. That rests on first-person realism, which is Tenet 1, as the quadrilemma placement above says outright; on the metaphysical reading of indexical facts; and on the non-deflationary subject of [Posit One](/tenets/background-commitments/), a posit rather than a datum, whose dependency the section above books at [P-I2](/positions/individuation-and-subjecthood/#p-i2), where the register records the inversion — Tenet 4's principal argument supplied by the register rather than descending from the tenet. So it carries weight independent of Tenet 4 and none independent of Tenet 1 and Posit One, which is the double-count this section exists to prevent.
 
 The consciousness argument grades split, and the count above turns on the split. Its first clause — branching leaves untouched why there is experience at all, and adds the question why experience is unified within a branch — is independently argued: an explanatory-gap complaint an Everettian can feel while holding none of the Map's tenets. Its second, that consciousness, causally idle, reliably reports on physics, is Tenet 3's complaint, and against an Everettian content with a causally idle consciousness it marks a framework boundary rather than pressing from inside. Only the first counts toward the three; the second is mutually coherent with the framework and adds nothing.
 

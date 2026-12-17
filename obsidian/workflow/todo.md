@@ -37,17 +37,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: `apex/one-world-wager` L102 says the indexical argument needs "the vertiginous question to be a datum rather than a confusion, and the first-person realism that makes it one is Tenet 1", against the page's own L84 ("a posited premise, not a neutral datum") and the 12-14 L112 fix (the determinate subject "comes from Posit One … is a posit rather than a datum")
-- **Type**: refine-draft
-- **File**: obsidian/apex/one-world-wager.md
-- **Status**: pending
-- **Source**: refine-draft 2026-12-14 19:10Z (tenet-check 12-14 item 2 on this page), out-of-scope finding; driver grep 19:2xZ (count 1)
-- **Generated**: 2026-12-14
-- **Review file**: reviews/tenet-check-2026-12-14.md
-- **Headroom**: 4,230/5,000 by analyze_length at 19:10Z (apex hard 5,000); keep net ≤ +15.
-- **Coordination**: the open P3 (~L9299 "Everettian replies stated below full strength") and the TSVF P3 do not touch L102. L54 (Vaidman → Greaves) belongs to another open P3.
-- **Notes**: Re-grep `the first-person realism that makes it one is Tenet 1` (count 1) and print the whole L102 paragraph, plus L84 and L112. L102 is the section's double-count audit, and its conclusion ("weight independent of Tenet 4 and none independent of Tenet 1") is deliberate; KEEP that discipline. The defect is narrower: L102 credits Tenet 1 with making the question "a datum", while L84 and L112 say its askability is a posit (Posit One, `tenets.md` L57/L121). Re-word so that L102 says the argument needs the vertiginous question to be askable rather than confused, which rests on Tenet 1's first-person realism together with the Posit One determinate subject (a posit, not a datum, as L84 notes). The conclusion can then read "none independent of Tenet 1 and Posit One" if that is accurate; check `tenets.md` L57/L121 and the quadrilemma placement "above" that L102 cites before deciding. Do not touch L84 or L112 (fixed 12-14) or L54. Never concede epiphenomenalism; Tenet 4 rests on the indexical objection. No "This is not X. It is Y."; no "load-bearing". Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy. No browser tools.
-
 ### P3: Fold the Kominis-Haberkorn dispute into `concepts/radical-pair-magnetoreception` after L70: the Zeno effect the Map cites is generic to radical-pair recombination and does not hang on Kominis's contested master equation; also correct `concepts/quantum-zeno-effect` L59's "decohering interactions" gloss
 - **Type**: refine-draft
 - **File**: obsidian/concepts/radical-pair-magnetoreception.md
@@ -9765,6 +9754,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-17: `apex/one-world-wager` L102 says the indexical argument needs "the vertiginous question to be a datum rather than a confusion, and the first-person realism that makes it one is Tenet 1", against the page's own L84 ("a posited premise, not a neutral datum") and the 12-14 L112 fix (the determinate subject "comes from Posit One … is a posit rather than a datum")
+- **Type**: refine-draft
+- **File**: obsidian/apex/one-world-wager.md
+- **Notes**: Re-grep `the first-person realism that makes it one is Tenet 1` (count 1) and print the whole L102 paragraph, plus L84 and L112. L102 is the section's double-count audit, and its conclusion ("weight independent of Tenet 4 and none independent of Tenet 1") is deliberate; KEEP that discipline. The defect is narrower: L102 credits Tenet 1 with making the question "a datum", while L84 and L112 say its askability is a posit (Posit One, `tenets.md` L57/L121). Re-word so that L102 says the argument needs the vertiginous question to be askable rather than confused, which rests on Tenet 1's first-person realism together with the Posit One determinate subject (a posit, not a datum, as L84 notes). The conclusion can then read "none independent of Tenet 1 and Posit One" if that is accurate; check `tenets.md` L57/L121 and the quadrilemma placement "above" that L102 cites before deciding. Do not touch L84 or L112 (fixed 12-14) or L54. Never concede epiphenomenalism; Tenet 4 rests on the indexical objection. No "This is not X. It is Y."; no "load-bearing". Set ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copy. No browser tools.
 
 ### ✓ 2026-12-17: `topics/consciousness-and-the-normativity-of-reason` slides from consciousness GRASPING a rational norm to GROUNDING it (heading at L113, L87, L127, against L75's "regardless of who performs it"), and its Dualism paragraph takes irreducibility as a premise and then calls the result "an independent argument for dualism"
 - **Type**: refine-draft

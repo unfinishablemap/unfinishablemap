@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 01:12 UTC - refine-draft
+- **Status**: Success
+- **Task**: One-World Wager: the dependency audit credited Tenet 1 with making the vertiginous question "a datum"
+- **File**: [one-world-wager](/apex/one-world-wager/)
+- **Change**: the question is now "askable rather than confused", resting on Tenet 1's first-person realism, the metaphysical reading of indexical facts, and Posit One's subject (a posit, not a datum). The audit's conclusion now reads "none independent of Tenet 1 and Posit One". Made by the loop driver without a fork
+
 ## 2026-12-17 00:45 UTC - refine-draft
 - **Status**: Success
 - **Task**: Separate grasping a rational norm from grounding it (pessimistic-2026-12-17 findings 1-4)
