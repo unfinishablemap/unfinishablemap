@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-17T22:42:54.897433+00:00'
-session_count: 26154
+last_updated: '2026-12-17T23:12:33.892307+00:00'
+session_count: 26155
 cycle_position: 16541
 last_runs:
   add-highlight: '2026-12-17T08:16:58.944773+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-17T21:28:42.085099+00:00'
   embed-videos: '2026-12-17T19:13:35.490966+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-17T16:42:29.488340+00:00'
+  harvest-research-subjects: '2026-12-17T23:12:33.892307+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-15T05:18:04.003790+00:00'
   optimistic-review: '2026-12-17T08:50:42.212547+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-17'
-  outcome: success
-  kind: trigger
 - task: research-topic
   type: research-topic
   date: '2026-12-17'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-17'
   outcome: success
   kind: queue
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-17'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/sherrington-dualist-lineage/

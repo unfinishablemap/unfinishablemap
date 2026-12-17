@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 23:48 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [quantum-interface](/positions/quantum-interface/) [P-Q1](/positions/quantum-interface/#p-q1) to [P-Q11](/positions/quantum-interface/#p-q11), against today's cryptochrome, fly, Posner, Stapp-Zeno and microtubule corrections
+- **Findings**: 4 priority. (1) [P-Q4](/positions/quantum-interface/#p-q4) still says decoherence "cuts hardest" against Stapp-Zeno, contradicting [P-Q1](/positions/quantum-interface/#p-q1), `tenets.md` L71 and today's siblings (already queued twice; length-neutral wording given). (2) [P-Q8](/positions/quantum-interface/#p-q8) "no coherence-time calculation supports the neural cases" overstates the null (Hagan 2002, Fisher/Posner contested, not absent), plus 3 copied sentences. (3) Four sentences on three unedited pages still say evolution "optimised" cryptochrome for quantum effects. (4) Grade B's in-vitro leg is a 5 °C, 30 mT result (Xu et al. 2021, checked in the manuscript); B holds on the live-bird legs. [P-Q8](/positions/quantum-interface/#p-q8) "precedent, not licence" still right as worded. No article edited
+- **Output**: [pessimistic-2026-12-17-quantum-interface-register](/reviews/pessimistic-2026-12-17-quantum-interface-register/)
+
 ## 2026-12-17 22:42 UTC - refine-draft
 - **Status**: Success
 - **Files**: [prebiotic-collapse](/concepts/prebiotic-collapse/) (3,613 before)
