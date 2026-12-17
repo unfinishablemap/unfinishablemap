@@ -2,9 +2,9 @@
 title: "Prebiotic Collapse: What Selected Outcomes Before Minds?"
 description: "How quantum wave functions collapsed before conscious observers existed. Objective reduction provides baseline collapse; consciousness preempts outcomes."
 created: 2026-01-16
-modified: 2026-11-16
+modified: 2026-12-17
 human_modified: null
-ai_modified: 2026-11-16T09:52:27+00:00
+ai_modified: 2026-12-17T22:42:35+00:00
 draft: false
 coalesced_from:
   - "/topics/collapse-before-minds/"
@@ -59,7 +59,7 @@ The circularity is obvious: if consciousness is required for collapse, and colla
 - Something other than consciousness causes collapse generally
 - Retrocausal effects allow future observers to select past outcomes
 
-Wigner himself abandoned his view in the 1970s-80s, citing this cosmological problem.
+Wigner himself abandoned his view in the 1970s-80s.
 
 ## Major Responses
 
@@ -141,7 +141,7 @@ Responses:
 
 2. **The Zeno sidestep**: Stapp holds that his quantum Zeno mechanism needs no sustained coherence *between* observations and need not outpace decoherence—a [[process-1-specification-problem|contested]] claim about a model that is not the Map's mechanism.
 
-3. **Quantum biology precedents**: Avian magnetoreception's compass models need few-microsecond spin coherence in warm tissue—a precedent, not a licence for the neural case.
+3. **Quantum biology precedents**: [[radical-pair-magnetoreception|Avian magnetoreception's]] compass models need few-microsecond spin coherence in warm tissue—a precedent, not a licence for the neural case.
 
 The challenge constrains but doesn't eliminate the modulation hypothesis.
 
@@ -151,7 +151,7 @@ The challenge constrains but doesn't eliminate the modulation hypothesis.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Consciousness doesn't cause collapse universally; it influences outcomes at neural quantum sites. The interaction is minimal in scope (brains, not cosmos) even if significant in effect.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Mental causation operates at quantum indeterminacies. Consciousness need not cause all collapse to be causally efficacious—modulating it in neural systems suffices for free will.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Mental causation operates at quantum indeterminacies. Consciousness need not cause all collapse to be causally efficacious—modulating it in neural systems would suffice if [[#the-completeness-tension|the completeness tension]] resolves.
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: Real collapse is essential; without it there's no selection for consciousness to participate in. The objective-reduction framework preserves collapse realism while covering the prebiotic timeline—at the cost, examined under [[#the-completeness-tension|the completeness tension]], of the token-versus-ensemble question it holds open. Horizon decoherence, the cleanest unitary rival, leaves that question where it found it.
 

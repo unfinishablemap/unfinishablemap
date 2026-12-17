@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 22:42 UTC - refine-draft
+- **Status**: Success
+- **Files**: [prebiotic-collapse](/concepts/prebiotic-collapse/) (3,613 before)
+- **Change**: "suffices for free will" made conditional on the completeness tension ([P-A2](/positions/agency-and-will/#p-a2)); unsourced reason for Wigner's abandonment removed; link to radical-pair-magnetoreception added
+
 ## 2026-12-17 22:13 UTC - refine-draft
 - **Status**: Success
 - **Files**: [taxonomy-of-voids](/apex/taxonomy-of-voids/), [near-death-experiences](/concepts/near-death-experiences/), [filter-theory](/concepts/filter-theory/), [apophatic-cartography](/voids/apophatic-cartography/), [apophatic-approaches](/concepts/apophatic-approaches/); archive pages altered-states-as-void-probes and phenomenology-of-the-edge

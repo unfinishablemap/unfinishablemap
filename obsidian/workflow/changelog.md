@@ -5,6 +5,11 @@ ai_modified: 2026-12-17T16:26:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-17 22:42 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[prebiotic-collapse]] (3,613 before)
+- **Change**: "suffices for free will" made conditional on the completeness tension (P-A2); unsourced reason for Wigner's abandonment removed; link to radical-pair-magnetoreception added
+
 ## 2026-12-17 22:13 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[taxonomy-of-voids]], [[near-death-experiences]], [[filter-theory]], [[apophatic-cartography]], [[apophatic-approaches]]; archive pages altered-states-as-void-probes and phenomenology-of-the-edge

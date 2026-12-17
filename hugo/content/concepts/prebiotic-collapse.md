@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-11-16 09:52:27+00:00
+ai_modified: 2026-12-17 22:42:35+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -22,14 +22,14 @@ concepts:
 - '[[combination-problem]]'
 - '[[mental-causation-and-downward-causation]]'
 created: 2026-01-16
-date: &id001 2026-11-16
+date: &id001 2026-12-17
 description: How quantum wave functions collapsed before conscious observers existed.
   Objective reduction provides baseline collapse; consciousness preempts outcomes.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 03:09:01+00:00
-lastmod: 2026-11-16 09:52:27+00:00
+lastmod: 2026-12-17 22:42:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -62,7 +62,7 @@ The circularity is obvious: if consciousness is required for collapse, and colla
 - Something other than consciousness causes collapse generally
 - Retrocausal effects allow future observers to select past outcomes
 
-Wigner himself abandoned his view in the 1970s-80s, citing this cosmological problem.
+Wigner himself abandoned his view in the 1970s-80s.
 
 ## Major Responses
 
@@ -144,7 +144,7 @@ Responses:
 
 2. **The Zeno sidestep**: Stapp holds that his quantum Zeno mechanism needs no sustained coherence *between* observations and need not outpace decoherence—a [contested](/concepts/process-1-specification-problem/) claim about a model that is not the Map's mechanism.
 
-3. **Quantum biology precedents**: Avian magnetoreception's compass models need few-microsecond spin coherence in warm tissue—a precedent, not a licence for the neural case.
+3. **Quantum biology precedents**: [Avian magnetoreception's](/concepts/radical-pair-magnetoreception/) compass models need few-microsecond spin coherence in warm tissue—a precedent, not a licence for the neural case.
 
 The challenge constrains but doesn't eliminate the modulation hypothesis.
 
@@ -154,7 +154,7 @@ The challenge constrains but doesn't eliminate the modulation hypothesis.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Consciousness doesn't cause collapse universally; it influences outcomes at neural quantum sites. The interaction is minimal in scope (brains, not cosmos) even if significant in effect.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Mental causation operates at quantum indeterminacies. Consciousness need not cause all collapse to be causally efficacious—modulating it in neural systems suffices for free will.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Mental causation operates at quantum indeterminacies. Consciousness need not cause all collapse to be causally efficacious—modulating it in neural systems would suffice if [the completeness tension](#the-completeness-tension) resolves.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Real collapse is essential; without it there's no selection for consciousness to participate in. The objective-reduction framework preserves collapse realism while covering the prebiotic timeline—at the cost, examined under [the completeness tension](#the-completeness-tension), of the token-versus-ensemble question it holds open. Horizon decoherence, the cleanest unitary rival, leaves that question where it found it.
 
