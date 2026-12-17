@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-17T00:45:44+00:00
+ai_modified: 2026-12-17T15:24:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-17 15:24 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/noetic-feelings-void]]
+- **Word count**: 3715 → 3679 (-36)
+- **Critical issues addressed**: 5 (four sources misreported: Thompson 2013 perceptual fluency reversed, Greely 2021 cited as proponent of what he rejects, Rozenblit & Keil "rebound" false, Laukkonen 2020 "unrelated propositions" false; the "on all counts" claim rewritten)
+- **Medium issues addressed**: Canby premise given as finding; Arango-Muñoz, Smithies, de Regt, Heidegger and Urai wording; universals scoped; Bidirectional paragraph made symmetrical
+- **Engagement**: Greely: reported as live dissent; functionalist: Mode Three, unchanged
+- **Output**: [[reviews/deep-review-2026-12-17-noetic-feelings-void]]
 
 ## 2026-12-17 14:42 UTC - refine-draft
 - **Status**: Success
