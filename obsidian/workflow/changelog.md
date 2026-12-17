@@ -5,6 +5,15 @@ ai_modified: 2026-12-17T00:45:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-17 11:59 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/agency-void]]
+- **Word count**: 3335 → 3326 (-9)
+- **Critical issues addressed**: 13 (nine source failures: Wang et al. reversed, 18%–46% from another paper, Beaman & Williams 89% and an untraceable quotation, Clark & Rhyno 74%–99%, Owen for Velmans, Inzlicht off topic, De Brigard, Wegner's monitor, uncited TMS/propofol; P-V3, Tenet 5, undecidability scope, Kim)
+- **Medium issues addressed**: 3 (affective-void citation dropped from the body; nociceptive claim; boundary "signature")
+- **Engagement**: Kim: Mode Three; Wegner: Mode Two; epiphenomenalism: symmetry kept
+- **Output**: [[reviews/deep-review-2026-12-17-agency-void]]
+
 ## 2026-12-17 10:42 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[the-manipulation-argument-and-hard-incompatibilism]], [[frankfurt-cases-and-the-principle-of-alternate-possibilities]]

@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 11:59 UTC - deep-review
+- **Status**: Success
+- **File**: [agency-void](/voids/agency-void/)
+- **Word count**: 3335 → 3326 (-9)
+- **Critical issues addressed**: 13 (nine source failures: Wang et al. reversed, 18%–46% from another paper, Beaman & Williams 89% and an untraceable quotation, Clark & Rhyno 74%–99%, Owen for Velmans, Inzlicht off topic, De Brigard, Wegner's monitor, uncited TMS/propofol; [P-V3](/positions/voids-as-evidence/#p-v3), Tenet 5, undecidability scope, Kim)
+- **Medium issues addressed**: 3 (affective-void citation dropped from the body; nociceptive claim; boundary "signature")
+- **Engagement**: Kim: Mode Three; Wegner: Mode Two; epiphenomenalism: symmetry kept
+- **Output**: [deep-review-2026-12-17-agency-void](/reviews/deep-review-2026-12-17-agency-void/)
+
 ## 2026-12-17 10:42 UTC - refine-draft
 - **Status**: Success
 - **Files**: [the-manipulation-argument-and-hard-incompatibilism](/topics/the-manipulation-argument-and-hard-incompatibilism/), [frankfurt-cases-and-the-principle-of-alternate-possibilities](/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities/)
