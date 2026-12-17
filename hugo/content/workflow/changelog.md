@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 12:42 UTC - coalesce
+- **Status**: Success (abandoned: no merge made; driver screen, no fork)
+- **Sections** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125; no article added, removed or renamed since the 2026-12-16 11:15 screen
+- **Screen**: 863 pages; 140 pairs fit under the length limit, best TF-IDF cosine 0.139 (`phenomenal-depth` + `phenomenal-presentation`). The closest pairs (0.40, 0.32, 0.31) are 875, 414 and 623 words over.
+- **Declined**: `timing-gap-problem` + `quantum-neural-timing-constraints` and `subjective-aim` + `prehension` (read 12-16, unchanged verdict); `time-symmetric-physics` + `transactional-interpretation-of-quantum-mechanics` (genus and species, as judged before)
+- **Sources / Target / Archived**: none
+
 ## 2026-12-17 12:13 UTC - refine-draft
 - **Status**: Success
 - **Files**: [radical-pair-magnetoreception](/concepts/radical-pair-magnetoreception/), [quantum-zeno-effect](/concepts/quantum-zeno-effect/)
