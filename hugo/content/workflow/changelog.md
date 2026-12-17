@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 10:42 UTC - refine-draft
+- **Status**: Success
+- **Files**: [the-manipulation-argument-and-hard-incompatibilism](/topics/the-manipulation-argument-and-hard-incompatibilism/), [frankfurt-cases-and-the-principle-of-alternate-possibilities](/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities/)
+- **Change**: Pereboom's objection to agent causation restated as empirical, with the luck objection credited to van Inwagen and Mele; the retreat to sourcehood now records the costs raised by Steward (2021) and Strawson's Basic Argument
+
 ## 2026-12-17 09:42 UTC - refine-draft
 - **Status**: Success
 - **Files**: [intentionality](/concepts/intentionality/), [the-naturalisation-failure-for-content](/topics/the-naturalisation-failure-for-content/), [eliminative-materialism](/topics/eliminative-materialism/)

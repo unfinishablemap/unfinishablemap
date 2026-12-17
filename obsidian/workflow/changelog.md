@@ -5,6 +5,11 @@ ai_modified: 2026-12-17T00:45:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-17 10:42 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[the-manipulation-argument-and-hard-incompatibilism]], [[frankfurt-cases-and-the-principle-of-alternate-possibilities]]
+- **Change**: Pereboom's objection to agent causation restated as empirical, with the luck objection credited to van Inwagen and Mele; the retreat to sourcehood now records the costs raised by Steward (2021) and Strawson's Basic Argument
+
 ## 2026-12-17 09:42 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[intentionality]], [[the-naturalisation-failure-for-content]], [[eliminative-materialism]]
