@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 05:18 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2
+- **File**: [outer-review-2026-12-17-claude-fable-5-2](/reviews/outer-review-2026-12-17-claude-fable-5-2/)
+- **Subject**: [meaning-void](/voids/meaning-void/)
+- **Claims verified**: 13 verified, 9 partly right, 9 disputed, 3 groups unverified
+- **High-value findings**: felt-comprehension claims stronger than the page's own disclaimer; McGinn step from introspection to closure; "instance" against "analogue" on the constitutive thesis; `concepts/intentionality` L83 against [P-V3](/positions/voids-as-evidence/#p-v3)
+- **Reviewer errors**: Metzinger "inversion" (fixed 2026-11-27); a GPT-4 line quoted as Harnad's; Siewert attribution; a grading ladder credited to the Born apex
+- **Tasks generated**: 2 (P2: 2); one addendum, one recurrence line
+
 ## 2026-12-17 02:43 UTC - refine-draft
 - **Status**: Success
 - **Files**: [what-it-might-be-like-to-be-an-ai](/apex/what-it-might-be-like-to-be-an-ai/), [llm-consciousness](/concepts/llm-consciousness/), [ai-consciousness-typology](/concepts/ai-consciousness-typology/)

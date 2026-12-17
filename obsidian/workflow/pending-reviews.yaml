@@ -131,9 +131,9 @@
   commissioned_at: '2026-12-17T03:15:08.676059+00:00'
   prompt_summary: Hostile-referee audit of meaning-void (claims, cites, evidence limits)
   target_filename: outer-review-2026-12-17-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-17T05:14:18.977499+00:00'
   failure_reason: null
   prompt_text: 'Act as a hostile but fair referee auditing one article on The Unfinishable
     Map (https://unfinishablemap.org), a philosophy-of-mind site that openly takes
