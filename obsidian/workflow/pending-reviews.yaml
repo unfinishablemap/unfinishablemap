@@ -160,10 +160,10 @@
   commissioned_at: '2026-12-17T04:16:07.546561+00:00'
   prompt_summary: Hostile-referee audit of meaning-void (claims, cites, evidence limits)
   target_filename: outer-review-2026-12-17-gemini-4-neon.md
-  status: pending
+  status: abandoned
   collect_attempts: 2
-  last_attempt_at: '2026-12-17T06:17:10.073441+00:00'
-  failure_reason: null
+  last_attempt_at: '2026-12-17T06:43:17.955358+00:00'
+  failure_reason: 'Report never finished: Writing your report... with Stop live at 88, 121 and 147 min; 453 websites, no change'
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article for
     submission. Your remit is to identify weaknesses that would justify rejection
