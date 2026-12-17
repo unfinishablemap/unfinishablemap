@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 02:19 UTC - deep-review
+- **Status**: Success
+- **File**: [non-human-minds-as-void-explorers](/voids/non-human-minds-as-void-explorers/)
+- **Word count**: 2984 → 2986 (+2)
+- **Critical issues addressed**: 10 (features said to "resist all human labelling"; Simons/Lem misreported; Shanahan misdated; thermoelectrics result garbled and uncited; Sinnott quotation unread; Friedland softened; Freitas and Schneider credited with the Map's extrapolations; Articulation Test; tenet paragraphs)
+- **Medium issues addressed**: 5
+- **Engagement**: Friedland, Simons, McGinn reported; many-worlds: Mode Three
+- **Stability notes overturned**: "need not re-web-verify" (2026-06-02, 2026-07-17)
+- **Output**: [deep-review-2026-12-17-non-human-minds-as-void-explorers](/reviews/deep-review-2026-12-17-non-human-minds-as-void-explorers/)
+
 ## 2026-12-17 01:12 UTC - refine-draft
 - **Status**: Success
 - **Task**: One-World Wager: the dependency audit credited Tenet 1 with making the vertiginous question "a datum"
