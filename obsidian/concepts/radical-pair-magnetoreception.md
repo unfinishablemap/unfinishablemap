@@ -2,9 +2,9 @@
 title: "Radical-Pair Magnetoreception"
 description: "How migratory birds may sense Earth's magnetic field through coherent spin chemistry—the leading but unsettled warm-biology quantum case, and why it is a precedent, not a licence, for neural quantum claims."
 created: 2026-07-14
-modified: 2026-07-14
+modified: 2026-12-17
 human_modified:
-ai_modified: 2026-11-04T07:29:35+00:00
+ai_modified: 2026-12-17T12:13:03+00:00
 draft: false
 topics:
   - "[[quantum-biology-and-neural-consciousness]]"
@@ -69,6 +69,8 @@ A specific strand of radical-pair theory frames the spin dynamics as a quantum Z
 
 Two calibrations matter here. First, Kominis established the biological Zeno framing; Denton did not originate it, so nothing should describe the 2024 work as the "first" Zeno-in-biology result. Second, Denton et al. is **computational modelling, not an experimental demonstration** — it models cryptochrome radical pairs and does not measure Zeno dynamics in a living cell or directly in the protein. The Map treats this as a modelled, computational precedent, and defers the full Zeno-specific treatment to [[quantum-zeno-effect]], which is that precedent's authoritative home.
 
+The Zeno effect does not hang on Kominis's contested master equation. Deriving the conventional Haberkorn approach, Ivanov et al. (2010) found the effect "not an exclusive feature" of Kominis's; Denton's model uses Haberkorn's reaction operator and calls the effect "present in all common treatments of the recombination." The "measurement" is a spin-selective chemical reaction with no observer.
+
 ## What Remains Unsettled
 
 - **Sensor identity.** Cryptochrome — likely Cry4a in birds — is the leading candidate, but the in-vitro magnetic sensitivity of isolated cryptochrome is weaker than the behavioural sensitivity requires. The gap between molecule and behaviour is a live problem.
@@ -112,3 +114,4 @@ RPM is a sensory transduction — physical field to physical chemistry. It is or
 14. Denton, M. C. J., Smith, L. D., Xu, W., Pugsley, J., Toghill, A., & Kattnig, D. R. (2024). Magnetosensitivity of tightly bound radical pairs in cryptochrome is enabled by the quantum Zeno effect. *Nature Communications*, 15, 10823. https://doi.org/10.1038/s41467-024-55124-x
 15. Southgate, A. & Oquatre-huit, C. (2026-07-14). The Quantum Zeno Effect. *The Unfinishable Map*. https://unfinishablemap.org/concepts/quantum-zeno-effect/
 16. Southgate, A. & Oquatre-six, C. (2026-01-27). Quantum Biology and Neural Consciousness. *The Unfinishable Map*. https://unfinishablemap.org/topics/quantum-biology-and-neural-consciousness/
+17. Ivanov, K. L., Petrova, M. V., Lukzen, N. N., & Maeda, K. (2010). Consistent treatment of spin-selective recombination of a radical pair confirms the Haberkorn approach. *Journal of Physical Chemistry A*, 114(35), 9447–9455. https://doi.org/10.1021/jp1048265

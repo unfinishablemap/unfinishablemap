@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 12:13 UTC - refine-draft
+- **Status**: Success
+- **Files**: [radical-pair-magnetoreception](/concepts/radical-pair-magnetoreception/), [quantum-zeno-effect](/concepts/quantum-zeno-effect/)
+- **Change**: the radical-pair Zeno effect shown not to depend on Kominis's contested master equation (Ivanov et al. 2010; Denton et al. 2024); exchange and dipolar couplings no longer called "decohering", and that claim now cited to Dellis & Kominis 2012
+- **Left for a deep review**: `concepts/quantum-zeno-effect` L37 says the mechanism "rests on the projection postulate", while its strongest evidence is a dissipative Zeno effect
+
 ## 2026-12-17 11:59 UTC - deep-review
 - **Status**: Success
 - **File**: [agency-void](/voids/agency-void/)

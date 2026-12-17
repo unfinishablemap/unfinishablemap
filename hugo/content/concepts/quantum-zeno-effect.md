@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-14
-ai_modified: 2026-11-01 11:47:45+00:00
+ai_modified: 2026-12-17 12:13:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -11,14 +11,14 @@ concepts:
 - '[[decoherence]]'
 - '[[von-neumann-wigner-interpretation]]'
 created: 2026-07-14
-date: &id001 2026-11-01
+date: &id001 2026-12-17
 description: The quantum Zeno effect—frequent measurement freezing quantum evolution—its
   physics, the anti-Zeno mirror, and its contested role as a consciousness mechanism.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-01 11:47:45+00:00
-lastmod: 2026-11-01 11:47:45+00:00
+lastmod: 2026-12-17 12:13:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -59,7 +59,7 @@ The anti-Zeno effect is the honest caveat that consciousness-based accounts tend
 
 ## Biological Precedents
 
-The strongest evidence that warm, wet biology can host Zeno-like dynamics comes from [radical-pair magnetoreception](/concepts/radical-pair-magnetoreception/)—the leading model of how migratory birds sense the Earth's magnetic field. Iannis Kominis first framed radical-pair reaction dynamics as a quantum Zeno phenomenon in the late 2000s (arXiv:0806.0739, 2008; later in *Physical Review E*, 2009), arguing that the effect stabilises the radical-pair spin state and protects the magnetic compass against certain decohering interactions. This is the biological precedent that genuinely predates later cryptochrome work by roughly fifteen years.
+The strongest evidence that warm, wet biology can host Zeno-like dynamics comes from [radical-pair magnetoreception](/concepts/radical-pair-magnetoreception/)—the leading model of how migratory birds sense the Earth's magnetic field. Iannis Kominis first framed radical-pair reaction dynamics as a quantum Zeno phenomenon in the late 2000s (arXiv:0806.0739, 2008; later in *Physical Review E*, 2009), arguing that the effect stabilises the radical-pair spin state; with Dellis he later argued that it protects the magnetic compass against disruptive exchange and dipolar couplings (Dellis & Kominis 2012). This is the biological precedent that genuinely predates later cryptochrome work by roughly fifteen years. His contested master equation is not needed: Denton's model below uses the conventional Haberkorn reaction term and needs no strict quantum-measurement reading.
 
 Denton and colleagues (2024) extended the picture with a computational study of tightly bound radical pairs in cryptochrome, concluding that the quantum Zeno effect enables their magnetosensitivity. Four qualifications keep this precedent calibrated, and this page is meant to be its authoritative home:
 
@@ -115,6 +115,7 @@ This page is expository: the quantum Zeno effect is real, demonstrated physics, 
 1. Fischer, M.C., Gutiérrez-Medina, B., & Raizen, M.G. (2001). Observation of the quantum Zeno and anti-Zeno effects in an unstable system. *Physical Review Letters*, 87(4), 040402. https://doi.org/10.1103/PhysRevLett.87.040402
 1. Naskar, K., & Joarder, P. (2023). *Quantum decoherence in Microtubules*. arXiv:2304.06518. https://arxiv.org/abs/2304.06518
 1. Kominis, I.K. (2009). Quantum Zeno effect explains magnetic-sensitive radical-ion-pair reactions. *Physical Review E*, 80(5), 056115. https://doi.org/10.1103/PhysRevE.80.056115. arXiv:0806.0739.
+1. Dellis, A.T., & Kominis, I.K. (2012). The quantum Zeno effect immunizes the avian compass against the deleterious effects of exchange and dipolar interactions. *BioSystems*, 107(3), 153–157. https://doi.org/10.1016/j.biosystems.2011.11.007
 1. Gauger, E.M., Rieper, E., Morton, J.J.L., Benjamin, S.C., & Vedral, V. (2011). Sustained quantum coherence and entanglement in the avian compass. *Physical Review Letters*, 106(4), 040503. https://doi.org/10.1103/PhysRevLett.106.040503
 1. Kobylkov, D., Wynn, J., Winklhofer, M., Chetverikova, R., Xu, J., Hiscock, H., Hore, P.J., & Mouritsen, H. (2019). Electromagnetic 0.1–100 kHz noise does not disrupt orientation in a night-migrating songbird implying a spin coherence lifetime of less than 10 µs. *Journal of the Royal Society Interface*, 16(161), 20190716. https://doi.org/10.1098/rsif.2019.0716
 1. Denton, M.C.J., Smith, L.D., Xu, W., Pugsley, J., Toghill, A., & Kattnig, D.R. (2024). Magnetosensitivity of tightly bound radical pairs in cryptochrome is enabled by the quantum Zeno effect. *Nature Communications*, 15, 10823. https://doi.org/10.1038/s41467-024-55124-x
