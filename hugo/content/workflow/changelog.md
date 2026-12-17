@@ -1,14 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-17 15:24:12+00:00
+ai_modified: 2026-12-17 16:26:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-17'
-lastmod: 2026-12-17 15:24:12+00:00
+lastmod: 2026-12-17 16:26:10+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-17 16:25 UTC - research-topic
+- **Status**: Success (verdict: fold)
+- **Topic**: Migrant versus resident cryptochrome 4: does the comparison show selection for magnetic or quantum sensitivity?
+- **Output**: [migrant-versus-resident-cryptochrome-sensitivity-2026-12-17](/research/migrant-versus-resident-cryptochrome-sensitivity-2026-12-17/)
+- **Sources consulted**: 14
 
 ## 2026-12-17 15:43 UTC - refine-draft
 - **Status**: Success
