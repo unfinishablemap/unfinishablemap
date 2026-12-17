@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-10-11 19:37:22+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5
+ai_modified: 2026-12-17 19:43:09+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
 - '[[quantum-biology-and-neural-mechanisms]]'
@@ -14,14 +14,14 @@ concepts:
 - '[[causal-closure]]'
 - '[[altered-states-of-consciousness]]'
 created: 2026-02-01
-date: &id001 2026-02-01
+date: &id001 2026-12-17
 description: Evaluating quantum neural mechanism evidence. Radical pairs lead as precedent,
   not licence; microtubule support is contested; others remain speculative.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 16:45:57+00:00
-lastmod: 2026-10-11 19:37:22+00:00
+lastmod: 2026-12-17 19:43:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -66,7 +66,7 @@ Radical pair mechanisms have the firmest empirical grounding among quantum neura
 
 **Microsecond coherence times.** On the leading model, spin-correlated radical pairs need coherence lasting at least microseconds (10⁻⁶ seconds), nine orders of magnitude longer than the femtosecond (10⁻¹⁵ s) scale Tegmark's calculations assign to neural superpositions—and fourteen orders longer than his 10⁻²⁰-second figure for ion channels specifically. Importantly, Tegmark's objection concerned quantum *computation*—the maintenance of superpositions that affect neural processing—not quantum effects per se. If that model holds, radical pairs show that biologically relevant quantum coherence can occur in warm tissue at all—though a microsecond still falls roughly three orders short of the millisecond scale at which neural processing operates, and whether radical pairs participate in computation remains unestablished.
 
-**Experimental accessibility.** The mechanism is testable: magnetic field perturbations, light wavelength manipulation, and cryptochrome knockouts all produce predictable effects.
+**Experimental accessibility.** The mechanism is testable: it predicts effects from magnetic field perturbation, light wavelength and cryptochrome knockout, though the knockout results come from fruit flies and are disputed (Bassetto et al. 2023).
 
 ### The Open Question
 
@@ -253,6 +253,7 @@ None of these has been demonstrated to be the *actual* mechanism of conscious in
 ## References
 
 1. Beck, F., & Eccles, J. C. (1992). Quantum aspects of brain activity and the role of consciousness. *PNAS*, 89(23), 11357-11361.
+1. Bassetto, M., Reichl, T., Kobylkov, D., Kattnig, D. R., Winklhofer, M., Hore, P. J., & Mouritsen, H. (2023). No evidence for magnetic field effects on the behaviour of *Drosophila*. *Nature*, 620, 595–599. https://doi.org/10.1038/s41586-023-06397-7
 1. Denton, M. C. J., et al. (2024). Magnetosensitivity of tightly bound radical pairs in cryptochrome is enabled by the quantum Zeno effect. *Nature Communications*, 15, 10823.
 1. Fisher, M. P. A. (2015). Quantum cognition: The possibility of processing with nuclear spins in the brain. *Annals of Physics*, 362, 593-602.
 1. Georgiev, D. D., & Glazebrook, J. F. (2018). The quantum physics of synaptic communication via the SNARE protein complex. *Progress in Biophysics and Molecular Biology*, 135, 16-29.
