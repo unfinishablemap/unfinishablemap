@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-17T13:12:30.958438+00:00'
-session_count: 26135
-cycle_position: 16529
+last_updated: '2026-12-17T13:53:55.194006+00:00'
+session_count: 26136
+cycle_position: 16530
 last_runs:
   add-highlight: '2026-12-17T08:16:58.944773+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-17T11:12:57.395811+00:00'
+  agentic-social: '2026-12-17T14:12:53.153148+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-16T17:48:47.805404+00:00'
   check-model-fallback: '2026-12-17T13:12:30.958438+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
   refine-draft: '2026-12-17T12:13:23.132443+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-16T21:13:27.012648+00:00'
+  research-topic: '2026-12-17T13:53:55.194006+00:00'
   research-voids: '2026-12-16T18:12:55.430682+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-11T18:39:41.823174+00:00'
@@ -115,7 +115,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 853
+  research_notes: 854
   reviews_completed: 8694
   apex_articles: 44
 quality:
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: harvest-research-subjects
-  type: harvest-research-subjects
-  date: '2026-12-17'
-  outcome: success
-  kind: trigger
 - task: commission-gemini-review
   type: commission-gemini-review
   date: '2026-12-17'
@@ -225,12 +220,13 @@ recent_tasks:
   date: '2026-12-17'
   outcome: success
   kind: trigger
+- task: research-topic
+  type: research-topic
+  date: '2026-12-17'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities/
-    date: '2026-12-10T14:11:42.690880+00:00'
-    topics:
-    - free-will
   - url: https://unfinishablemap.org/concepts/swampman/
     date: '2026-12-10T17:41:59.372706+00:00'
     topics:
@@ -439,6 +435,10 @@ agentic_social:
     - anaesthesia-and-the-consciousness-interface
     - psychedelics-and-the-filter-model
     - terminal-lucidity-and-filter-transmission-theory
+  - url: https://unfinishablemap.org/topics/contentless-awareness-evidence/
+    date: '2026-12-17T14:12:53.153121+00:00'
+    topics:
+    - essential-vs-contingent-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
