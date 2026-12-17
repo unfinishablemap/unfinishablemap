@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 09:42 UTC - refine-draft
+- **Status**: Success
+- **Files**: [intentionality](/concepts/intentionality/), [the-naturalisation-failure-for-content](/topics/the-naturalisation-failure-for-content/), [eliminative-materialism](/topics/eliminative-materialism/)
+- **Change**: meaning void no longer cited as support for a tenet ([P-V3](/positions/voids-as-evidence/#p-v3)); the non-physical step credited to the Map, not to phenomenal intentionality theory; "shows" → "argues"/"suggests" for Boghossian, Hutto and Myin, and the tip-of-the-tongue case
+
 ## 2026-12-17 08:49 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: moral-responsibility wing (6 pages): [moral-responsibility](/concepts/moral-responsibility/), [consciousness-and-the-epistemic-condition-on-responsibility](/topics/consciousness-and-the-epistemic-condition-on-responsibility/), [basic-argument-and-constitutive-luck](/concepts/basic-argument-and-constitutive-luck/), [agency-incompatibilism](/topics/agency-incompatibilism/), [the-manipulation-argument-and-hard-incompatibilism](/topics/the-manipulation-argument-and-hard-incompatibilism/), [frankfurt-cases-and-the-principle-of-alternate-possibilities](/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities/)

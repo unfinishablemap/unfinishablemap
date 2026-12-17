@@ -5,6 +5,11 @@ ai_modified: 2026-12-17T00:45:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-17 09:42 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[intentionality]], [[the-naturalisation-failure-for-content]], [[eliminative-materialism]]
+- **Change**: meaning void no longer cited as support for a tenet (P-V3); the non-physical step credited to the Map, not to phenomenal intentionality theory; "shows" → "argues"/"suggests" for Boghossian, Hutto and Myin, and the tip-of-the-tongue case
+
 ## 2026-12-17 08:49 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: moral-responsibility wing (6 pages): [[moral-responsibility]], [[consciousness-and-the-epistemic-condition-on-responsibility]], [[basic-argument-and-constitutive-luck]], [[agency-incompatibilism]], [[the-manipulation-argument-and-hard-incompatibilism]], [[frankfurt-cases-and-the-principle-of-alternate-possibilities]]

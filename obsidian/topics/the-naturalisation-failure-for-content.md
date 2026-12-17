@@ -2,9 +2,9 @@
 title: "The Naturalisation Failure for Content"
 description: "Hutto and Myin's Hard Problem of Content argues no naturalistic theory delivers semantic aboutness. The Map borrows the diagnosis and declines the enactivist cure."
 created: 2026-04-27
-modified: 2026-11-04
+modified: 2026-12-17
 human_modified:
-ai_modified: 2026-11-04T22:39:10+00:00
+ai_modified: 2026-12-17T09:42:36+00:00
 draft: false
 topics:
   - "[[consciousness-and-the-normativity-of-reason]]"
@@ -120,7 +120,7 @@ The positive half — that basic minds are contentless and content is a sociocul
 
 The Map's alternative is that content is constitutively conscious-mediated. Naturalising content keeps failing because the resources naturalism allows are restricted to physical-causal facts, and content is a feature of the conscious subject's relation to the world that is not exhausted by such facts. This is the same move the Map makes for the normativity of reason: the *ought* is real, and it is grounded in what conscious grasping is, rather than in what brains do.
 
-The HPC also joins Boghossian's [[status-of-content|status-of-content]] argument as a structural challenge physicalist semantics has not answered. Together they form a pincer: Boghossian shows that content irrealism cannot be coherently asserted; Hutto and Myin show that content realism cannot be naturalised. The dualist response accepts both halves — content is real, content has non-physical grounding for conscious creatures, and the failure of naturalisation is a feature of the metaphysical landscape rather than a temporary explanatory shortfall. From the other side, [[content-externalism|content externalism]] supplies a complementary result: intrinsic physical state underdetermines content, pressing the same gap from the reference direction rather than the intensionality direction. The two halves combine: conscious mediation grounds the intensional, guise-bearing aspect and answerability to evidence, while the environment fixes wide reference — a division the Map's [[teleosemantics]] treatment already grants in allowing that what *fixes* correctness is world-involving on any theory.
+The HPC also joins Boghossian's [[status-of-content|status-of-content]] argument as a structural challenge physicalist semantics has not answered. Together they form a pincer: Boghossian argues that content irrealism cannot be coherently asserted; Hutto and Myin argue that content realism cannot be naturalised. The dualist response accepts both halves — content is real, content has non-physical grounding for conscious creatures, and the failure of naturalisation is a feature of the metaphysical landscape rather than a temporary explanatory shortfall. From the other side, [[content-externalism|content externalism]] supplies a complementary result: intrinsic physical state underdetermines content, pressing the same gap from the reference direction rather than the intensionality direction. The two halves combine: conscious mediation grounds the intensional, guise-bearing aspect and answerability to evidence, while the environment fixes wide reference — a division the Map's [[teleosemantics]] treatment already grants in allowing that what *fixes* correctness is world-involving on any theory.
 
 ## Honest Limitations
 

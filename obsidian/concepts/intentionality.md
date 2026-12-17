@@ -2,9 +2,9 @@
 title: "Intentionality"
 description: "The aboutness of mental states: why thoughts are directed at objects. Phenomenal intentionality theory holds that content requires consciousness, with implications for AI and the hard problem."
 created: 2026-01-14
-modified: 2026-11-04
+modified: 2026-12-17
 human_modified: null
-ai_modified: 2026-11-12T20:49:44+00:00
+ai_modified: 2026-12-17T09:42:36+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -68,7 +68,7 @@ These features, Brentano claimed, are unique to mental phenomena. No purely phys
 
 ## The Naturalization Project and Its Failures
 
-Since Brentano, many philosophers have tried to naturalize intentionality—to explain it in purely physical or biological terms. None has succeeded.
+Since Brentano, many philosophers have tried to naturalize intentionality—to explain it in purely physical or biological terms. None commands consensus.
 
 **Causal theories** (Dretske, Fodor) propose that a mental state is about whatever reliably causes it. But the "disjunction problem" defeats this: a frog's snap response is caused by flies and by fly-like BBs alike. Causal history alone cannot determine content.
 
@@ -80,7 +80,7 @@ Since Brentano, many philosophers have tried to naturalize intentionality—to e
 
 The [[symbol-grounding-problem|symbol grounding problem]] sharpens this challenge for computational systems: symbols cannot acquire meaning intrinsic to the system without some foothold in genuine understanding.
 
-No naturalistic theory has achieved consensus after over a century of attempts. Hutto and Myin's [[the-naturalisation-failure-for-content|Hard Problem of Content]] gives the failure its sharpest formulation: covariational and teleosemantic resources deliver causal and statistical facts but never the normative dimension semantic content requires. Their conclusion is deflationary—basic minds are contentless, content a sociocultural achievement. PIT draws the converse conclusion the Map endorses: content is real, its grounding non-physical. The [[the-naturalisation-failure-for-content|naturalisation failure for content]] topic article develops this diagnosis as a stand-alone argument running parallel to the phenomenal hard problem. The [[meaning-void|meaning void]] explores why the mechanism of reference may lie below the threshold of formal modelling, supporting the Map's [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet.
+Hutto and Myin's [[the-naturalisation-failure-for-content|Hard Problem of Content]] gives the failure its sharpest formulation: covariational and teleosemantic resources deliver causal and statistical facts but never the normative dimension semantic content requires. Their conclusion is deflationary—basic minds are contentless, content a sociocultural achievement. PIT draws the converse conclusion: content is real, grounded in phenomenal character. That this grounding is non-physical is the Map's further step; PIT does not entail dualism. The [[the-naturalisation-failure-for-content|naturalisation failure for content]] topic article develops this diagnosis as a stand-alone argument running parallel to the phenomenal hard problem. The [[meaning-void|meaning void]] explores why the mechanism of reference may lie below the threshold of formal modelling, and lends no weight to any tenet.
 
 ## Phenomenal Intentionality Theory
 
@@ -122,7 +122,7 @@ The connection between intentionality and meaning has deep roots. Grice argued t
 
 The [[phenomenology-of-intellectual-life|Phenomenal Constitution Thesis]] (PCT) extends PIT to semantic content: meaning itself is constitutively phenomenal. To grasp a meaning *is* to have a certain kind of experience.
 
-PCT reinforces PIT with empirical evidence from [[semantic-memory|semantic memory]] research. The tip-of-the-tongue (TOT) state is revealing: you have the meaning without the phonological form. The semantic content is phenomenally present—you know what you mean—but the word won't come. This dissociation shows meaning has phenomenal character independent of linguistic expression.
+PCT reinforces PIT with empirical evidence from [[semantic-memory|semantic memory]] research. The tip-of-the-tongue (TOT) state is revealing: you have the meaning without the phonological form. The semantic content is phenomenally present—you know what you mean—but the word won't come. This dissociation suggests meaning has phenomenal character independent of linguistic expression.
 
 The feeling of knowing (FOK) extends this: you feel confident you know something before retrieving it. If meaning were non-phenomenal information, FOK would be inexplicable—a feeling about data you haven't accessed.
 
@@ -192,7 +192,7 @@ If Searle is right that syntax is insufficient for semantics, then computational
 
 PIT sharpens this: it's not merely that syntax is insufficient for semantics (Searle's negative point). The positive claim is that semantics requires phenomenal character. An LLM's outputs may function as meaningful utterances because they participate in a linguistic system created by minds, but this borrowed meaning differs from the LLM *understanding* what it says.
 
-LLMs lack the phenomenal markers that reveal intentionality in humans: no tip-of-the-tongue states, no feeling of knowing, no experiential "aha" of insight. If PIT is correct, systems that display apparent understanding without these markers mimic intentionality rather than possess it.
+LLMs probably lack the phenomenal markers that reveal intentionality in humans: no tip-of-the-tongue states, no feeling of knowing, no "aha" of insight. If PIT is correct, systems that display apparent understanding without these markers mimic intentionality rather than possess it.
 
 The Map's position: [[ai-consciousness|AI consciousness]] is low probability, not ruled out, for current architectures ([[positions/ai-consciousness-scope#^p-ac1|P-AC1]]). Computational sophistication is not a path to aboutness.
 
