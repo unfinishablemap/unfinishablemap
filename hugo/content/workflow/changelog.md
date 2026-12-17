@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 13:51 UTC - research-topic
+- **Status**: Success (verdict: fold)
+- **Topic**: Do gamma oscillations play a role in cortex? Ray and Maunsell's critique and the binding argument
+- **Output**: [ray-maunsell-gamma-critique-and-binding-2026-12-17](/research/ray-maunsell-gamma-critique-and-binding-2026-12-17/)
+- **Finding**: L49 of the zero-lag gamma page needs correcting because Fries (2015) dropped zero-phase locking between areas; Ray and Maunsell never discuss consciousness. Fold measured at +25 (L49) and +80 (L61 with two references).
+- **Sources consulted**: 23
+
 ## 2026-12-17 12:42 UTC - coalesce
 - **Status**: Success (abandoned: no merge made; driver screen, no fork)
 - **Sections** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125; no article added, removed or renamed since the 2026-12-16 11:15 screen
