@@ -161,8 +161,8 @@
   prompt_summary: Hostile-referee audit of meaning-void (claims, cites, evidence limits)
   target_filename: outer-review-2026-12-17-gemini-4-neon.md
   status: pending
-  collect_attempts: 1
-  last_attempt_at: '2026-12-17T05:44:15.484856+00:00'
+  collect_attempts: 2
+  last_attempt_at: '2026-12-17T06:17:10.073441+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article for
