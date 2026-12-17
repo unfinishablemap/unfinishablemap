@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-09 20:51:11+00:00
+ai_modified: 2026-12-17 20:14:13+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-1
 author: null
 coalesced_from:
@@ -28,7 +28,7 @@ concepts:
 - '[[explanatory-gap]]'
 - '[[quantum-completeness]]'
 created: 2026-01-14
-date: &id001 2026-11-05
+date: &id001 2026-12-17
 description: The decoherence objection bundles three independent claims. Five responses
   target different premises, collectively shifting the burden from quantum consciousness
   defenders to objectors.
@@ -36,7 +36,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 20:28:50+00:00
-lastmod: 2026-11-09 20:51:11+00:00
+lastmod: 2026-12-17 20:14:13+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -108,9 +108,9 @@ In 2000, Tegmark calculated that quantum coherence in brain microtubules would d
 
 Hameroff and colleagues challenged this analysis (Hagan et al., 2002): Tegmark addressed a hybrid model rather than actual Orch OR, assumed incorrect superposition separations, and made questionable assumptions about charge interactions. After corrections, decoherence times increased to **10⁻⁵ to 10⁻⁴ seconds**—**eight or more orders of magnitude longer**. Reimers et al. (2009) then argued that the coherent Fröhlich condensation Orch OR needs is inaccessible in biological environments, and McKemmish et al. (2009) that tubulins lack the rapid conformational switching it requires. The dispute is live rather than settled; citing Hagan as a closed rebuttal of Tegmark would be selective citation, and the Map's microtubule-scale interest is tenet-driven rather than empirically forced. The [four proposed protection mechanisms](/concepts/quantum-biology-and-neural-mechanisms/) may extend coherence further but do not, on their own, resolve the parameter dispute.
 
-The original Orch OR model required 25 milliseconds of coherence—still far longer than even Hagan's revised estimates. But Sahu et al. (2013) found microtubule oscillations spanning kilohertz to terahertz frequencies. If Orch OR events occur at 10 MHz rather than 40 Hz, coherence need persist only **10⁻⁷ seconds** (100 nanoseconds), bringing theory into contact with experimentally observed timescales.
+The original Orch OR model required 25 milliseconds of coherence—still far longer than even Hagan's revised estimates. But Sahu et al. (2013) found microtubule oscillations spanning kilohertz to terahertz frequencies. If Orch OR events occur at 10 MHz rather than 40 Hz, coherence need persist only **10⁻⁷ seconds** (100 nanoseconds), though a resonance frequency is not a measured coherence time.
 
-Recent work is suggestive: epothilone B delayed anaesthetic-induced unconsciousness in rats (Khan et al., 2024), confirming an Orch OR prediction; Craddock et al. (2017) computationally predict — via molecular-dynamics and quantum-chemistry simulations — that anaesthetics specifically disrupt a (613 ± 8) THz collective tubulin oscillation peak while non-anaesthetic structural analogues do not, with disruption magnitude tracking clinical potency (Wiest 2025 reviews this prediction without supplying new data). The 613 THz claim is therefore a computational prediction awaiting experimental verification, not an experimental finding awaiting independent replication. Fisher (2015) proposed phosphorus nuclear spins in Posner molecules could maintain coherence for ~10⁵ seconds—not yet experimentally confirmed. No experiment has directly measured quantum coherence times in living neural tissue, but the story is more complex than Tegmark's early calculation indicated.
+Recent work is suggestive: epothilone B delayed anaesthetic-induced unconsciousness in rats (Khan et al., 2024), consistent with an Orch OR prediction; Craddock et al. (2017) computationally predict — via molecular-dynamics and quantum-chemistry simulations — that anaesthetics specifically disrupt a (613 ± 8) THz collective tubulin oscillation peak while non-anaesthetic structural analogues do not, with disruption magnitude tracking clinical potency (Wiest 2025 reviews this prediction without supplying new data). The 613 THz claim is therefore a computational prediction awaiting experimental verification, not an experimental finding awaiting independent replication. Fisher (2015) proposed phosphorus nuclear spins in Posner molecules could maintain coherence for ~10⁵ seconds—not yet experimentally confirmed. No experiment has directly measured quantum coherence times in living neural tissue, but the story is more complex than Tegmark's early calculation indicated.
 
 ## Neural Decision Windows
 

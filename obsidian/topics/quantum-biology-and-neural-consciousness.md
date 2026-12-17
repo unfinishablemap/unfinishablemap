@@ -2,9 +2,9 @@
 title: "Quantum Biology and Neural Consciousness"
 description: "Evidence-grade-tiered survey of quantum biology and consciousness: warm-biology precedent is real; neural quantum relevance remains an open, contested question."
 created: 2026-01-27
-modified: 2026-11-06
+modified: 2026-12-17
 human_modified:
-ai_modified: 2026-11-06T02:08:58+00:00
+ai_modified: 2026-12-17T20:14:13+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -48,7 +48,7 @@ The evidence surveyed below is not a uniform support pillar for the Map's [[tene
 
 ## The Warm-Biology Objection
 
-Max Tegmark's 2000 calculation estimated that [[decoherence]] would destroy the neural superpositions orchestrated-objective-reduction (Orch OR) requires—microtubule states (modelled as kinks) in femtoseconds (10⁻¹³ seconds), ten or more orders of magnitude faster than millisecond neural processing, and ion superpositions in open neural membranes in 10⁻²⁰ seconds. The [[timing-gap-problem|timing gap]] appeared unbridgeable. As the [[#the-decoherence-debate-today|decoherence section below]] clarifies, it does not address discrete-event mechanisms (ion-channel tunnelling, synaptic SNARE tunnelling, Posner-molecule nuclear spins, Stapp-style quantum Zeno events), which face different objections.
+Max Tegmark's 2000 calculation estimated that [[decoherence]] would destroy the neural superpositions orchestrated-objective-reduction (Orch OR) requires—microtubule states (modelled as kinks) in femtoseconds (10⁻¹³ seconds), ten or more orders of magnitude faster than millisecond neural processing, and ion superpositions in open neural membranes in 10⁻²⁰ seconds. The [[timing-gap-problem|timing gap]] appeared unbridgeable. As the [[#the-decoherence-debate-today|decoherence section below]] clarifies, it does not address discrete-event mechanisms (ion-channel tunnelling, synaptic SNARE tunnelling, Stapp-style quantum Zeno events) or weakly coupled Posner-molecule nuclear spins, which face different objections.
 
 Warm biology has since offered candidate counterexamples, fewer than once claimed:
 
@@ -64,7 +64,7 @@ Five distinct [[quantum-biology-and-neural-mechanisms|quantum mechanisms]] have 
 
 1. **Radical pair effects** in cryptochrome may function in neural tissue. Compass models require microsecond spin coherence.
 2. **Ion channel tunnelling** would carry ions through closed voltage-gated channels, affecting action potential dynamics.
-3. **Microtubule coherence** (Orch OR and QBIT theories) proposes that tubulin proteins sustain quantum states, with consciousness emerging from collapse. Room-temperature quantum effects have been reported—memory-switching in single microtubules (Sahu et al., 2013) and superradiance-consistent tryptophan fluorescence (Babcock et al., 2024, detailed below).
+3. **Microtubule coherence** (Orch OR and QBIT theories) proposes that tubulin proteins sustain quantum states, with consciousness emerging from collapse. A room-temperature quantum optical effect has been reported: superradiance-consistent tryptophan fluorescence (Babcock et al., 2024, detailed below).
 4. **Synaptic tunnelling** (Beck-Eccles-Georgiev) posits quantum effects in transmitter release.
 5. **Posner molecule entanglement** (Fisher) proposes phosphorus nuclear spins as qubits with potentially hour-long coherence.
 
@@ -188,7 +188,7 @@ The convergence of quantum biology evidence connects to all five of the Map's [[
 
 The strongest competent dissent comes from Włodzisław Duch (2005, 2019), who argues that classical-computational self-reflective dynamical access ("mind as a shadow of neurodynamics") suffices without a quantum role; his sharper claims, that brain dynamics require *differentiation* rather than the global synchronisation coherence proposals need and that decoherence makes sustained quantum effects implausible at biological temperatures, come from his popular and online writing. On this view, the evidence above shows only that *some* biological systems exploit quantum effects for *specific molecular tasks*—not that neural tissue does so for consciousness, nor that consciousness requires a quantum interface.
 
-Two structural responses follow. *First*, the Map and Duch *converge* against Penrose-Hameroff-scale macroscopic-coherence proposals while *diverging* on whether the *minimal* interface (post-decoherence selection within Born statistics) is required. The evidence here is consistent with both readings—discrete-event mechanisms (Stapp's Zeno; Fisher's Posner; ion channel tunnelling) survive Duch's anti-coherence arguments, while sustained-coherence Orch-OR-style proposals do not. *Second*, by the [[framework-stage-calibration]] discipline, the evidence delivers *Tycho-analogue measurements* without yet a *Kepler-analogue specification law*; Duch's confidence that no such law is forthcoming is itself a stage-calibrated bet, running the other way. The detailed engagement is in [[research/wlodzislaw-duch-consciousness-2026-05-02|the Duch research dossier]].
+Two structural responses follow. *First*, the Map and Duch *converge* against Penrose-Hameroff-scale macroscopic-coherence proposals while *diverging* on whether the *minimal* interface (post-decoherence selection within Born statistics) is required. The evidence here is consistent with both readings—discrete-event tunnelling mechanisms survive Duch's anti-coherence arguments and sustained-coherence Orch-OR-style proposals do not, while Stapp's Zeno and Fisher's Posner spins are disputed cases. *Second*, by the [[framework-stage-calibration]] discipline, the evidence delivers *Tycho-analogue measurements* without yet a *Kepler-analogue specification law*; Duch's confidence that no such law is forthcoming is itself a stage-calibrated bet, running the other way. The detailed engagement is in [[research/wlodzislaw-duch-consciousness-2026-05-02|the Duch research dossier]].
 
 ## Further Reading
 
@@ -224,16 +224,15 @@ Two structural responses follow. *First*, the Map and Duch *converge* against Pe
 11. Escolà-Gascón, Á. (2025). Evidence of quantum-entangled higher states of consciousness. *Computational and Structural Biotechnology Journal*, 30.
 12. Khan, S., et al. (2024). Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats. *eNeuro*, 11(8).
 13. Mavromatos, N. E., Mershin, A., & Nanopoulos, D. V. (2025). On the potential of microtubules for scalable quantum computation. *The European Physical Journal Plus*, 140, 1116.
-14. Sahu, S., et al. (2013). Multi-level memory-switching properties of a single brain microtubule. *Applied Physics Letters*, 102(12), 123701.
-15. Schlosshauer, M. (2019). Quantum decoherence. *Physics Reports*, 831, 1-57.
-16. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194-4206.
-17. Warren, W. S. (2023). Comment on: "Experimental indications of non-classical brain function." *Journal of Physics Communications*, 7(3), 038001.
-18. Wiest, M. C. (2025). A quantum microtubule substrate of consciousness is experimentally supported and solves the binding and epiphenomenalism problems. *Neuroscience of Consciousness*, 2025(1), niaf011.
-19. Wiest, M. C., & Puniani, A. S. (2025). Conscious active inference II: Quantum orchestrated objective reduction among intraneuronal microtubules naturally accounts for discrete perceptual cycles. *Computational and Structural Biotechnology Journal*, 30, 94-107. https://doi.org/10.1016/j.csbj.2025.09.016 (Corrigendum, correcting the path-integral equations on p. 102: https://doi.org/10.1016/j.csbj.2025.10.016)
-20. Luo, J., Hungerland, J., Solov'yov, I., Subotnik, J., & Hammes-Schiffer, S. (2025). Protein and solvent reorganization drives radical pair stability in avian cryptochrome 4a. *Journal of the American Chemical Society*, 147, 43934-43945.
-21. Duch, W. (2005). Brain-inspired conscious computing architecture. *Journal of Mind and Behavior*, 26(1–2). https://philarchive.org/rec/DUCBCC-3
-22. Duch, W. (2019). Mind as a shadow of neurodynamics. *Physics of Life Reviews*, 31, 28–31. https://doi.org/10.1016/j.plrev.2019.01.023
-23. Bukhteeva, I., Rahman, F. A., Kendall, B., Duncan, R. E., Quadrilatero, J., Pavlov, E. V., Gingras, M. J. P., & Leonenko, Z. (2024). Effects of lithium isotopes on sodium/lithium co-transport and calcium efflux through the sodium/calcium/lithium exchanger in mitochondria. *Frontiers in Physiology*, 15, 1354091. https://doi.org/10.3389/fphys.2024.1354091
-24. Duan, H.-G., Prokhorenko, V. I., Cogdell, R. J., Ashraf, K., Stevens, A. L., Thorwart, M., & Miller, R. J. D. (2017). Nature does not rely on long-lived electronic quantum coherence for photosynthetic energy transfer. *Proceedings of the National Academy of Sciences USA*, 114(32), 8493-8498. https://doi.org/10.1073/pnas.1702261114
-25. Huang, Y., et al. (2026). Brain-penetrant microtubule-stabilizer epothilone B delays isoflurane-induced unconsciousness in mice. *Neuropharmacology*, 287, 110834. https://doi.org/10.1016/j.neuropharm.2026.110834
-26. Li, N., et al. (2025). Microtubule-modulating drugs alter sensitivity to isoflurane in mice. *BMC Anesthesiology*, 25, 109. https://doi.org/10.1186/s12871-025-02956-9
+14. Schlosshauer, M. (2019). Quantum decoherence. *Physics Reports*, 831, 1-57.
+15. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194-4206.
+16. Warren, W. S. (2023). Comment on: "Experimental indications of non-classical brain function." *Journal of Physics Communications*, 7(3), 038001.
+17. Wiest, M. C. (2025). A quantum microtubule substrate of consciousness is experimentally supported and solves the binding and epiphenomenalism problems. *Neuroscience of Consciousness*, 2025(1), niaf011.
+18. Wiest, M. C., & Puniani, A. S. (2025). Conscious active inference II: Quantum orchestrated objective reduction among intraneuronal microtubules naturally accounts for discrete perceptual cycles. *Computational and Structural Biotechnology Journal*, 30, 94-107. https://doi.org/10.1016/j.csbj.2025.09.016 (Corrigendum, correcting the path-integral equations on p. 102: https://doi.org/10.1016/j.csbj.2025.10.016)
+19. Luo, J., Hungerland, J., Solov'yov, I., Subotnik, J., & Hammes-Schiffer, S. (2025). Protein and solvent reorganization drives radical pair stability in avian cryptochrome 4a. *Journal of the American Chemical Society*, 147, 43934-43945.
+20. Duch, W. (2005). Brain-inspired conscious computing architecture. *Journal of Mind and Behavior*, 26(1–2). https://philarchive.org/rec/DUCBCC-3
+21. Duch, W. (2019). Mind as a shadow of neurodynamics. *Physics of Life Reviews*, 31, 28–31. https://doi.org/10.1016/j.plrev.2019.01.023
+22. Bukhteeva, I., Rahman, F. A., Kendall, B., Duncan, R. E., Quadrilatero, J., Pavlov, E. V., Gingras, M. J. P., & Leonenko, Z. (2024). Effects of lithium isotopes on sodium/lithium co-transport and calcium efflux through the sodium/calcium/lithium exchanger in mitochondria. *Frontiers in Physiology*, 15, 1354091. https://doi.org/10.3389/fphys.2024.1354091
+23. Duan, H.-G., Prokhorenko, V. I., Cogdell, R. J., Ashraf, K., Stevens, A. L., Thorwart, M., & Miller, R. J. D. (2017). Nature does not rely on long-lived electronic quantum coherence for photosynthetic energy transfer. *Proceedings of the National Academy of Sciences USA*, 114(32), 8493-8498. https://doi.org/10.1073/pnas.1702261114
+24. Huang, Y., et al. (2026). Brain-penetrant microtubule-stabilizer epothilone B delays isoflurane-induced unconsciousness in mice. *Neuropharmacology*, 287, 110834. https://doi.org/10.1016/j.neuropharm.2026.110834
+25. Li, N., et al. (2025). Microtubule-modulating drugs alter sensitivity to isoflurane in mice. *BMC Anesthesiology*, 25, 109. https://doi.org/10.1186/s12871-025-02956-9

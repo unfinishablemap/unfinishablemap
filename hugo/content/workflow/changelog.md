@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 20:14 UTC - refine-draft
+- **Status**: Success
+- **Files**: [quantum-biology-and-neural-consciousness](/topics/quantum-biology-and-neural-consciousness/), [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/), [decoherence](/concepts/decoherence/)
+- **Change**: Sahu et al. 2013 no longer cited for a quantum effect; Posner spins and Stapp's Zeno marked disputed under decoherence; Sahu et al. 2014 no longer cited for a 100-microsecond coherence time; Hagan's objection to Tegmark restated; epothilone result "consistent with" rather than "confirming" Orch OR
+
 ## 2026-12-17 19:43 UTC - refine-draft
 - **Status**: Success
 - **Files**: [evolutionary-case-for-quantum-neural-effects](/topics/evolutionary-case-for-quantum-neural-effects/), [radical-pair-magnetoreception](/concepts/radical-pair-magnetoreception/), [neural-implementation-specifics](/topics/neural-implementation-specifics/)

@@ -5,6 +5,11 @@ ai_modified: 2026-12-17T16:26:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-17 20:14 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[quantum-biology-and-neural-consciousness]], [[quantum-neural-timing-constraints]], [[decoherence]]
+- **Change**: Sahu et al. 2013 no longer cited for a quantum effect; Posner spins and Stapp's Zeno marked disputed under decoherence; Sahu et al. 2014 no longer cited for a 100-microsecond coherence time; Hagan's objection to Tegmark restated; epothilone result "consistent with" rather than "confirming" Orch OR
+
 ## 2026-12-17 19:43 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[evolutionary-case-for-quantum-neural-effects]], [[radical-pair-magnetoreception]], [[neural-implementation-specifics]]

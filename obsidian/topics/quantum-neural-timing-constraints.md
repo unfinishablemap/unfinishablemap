@@ -2,9 +2,9 @@
 title: "Quantum Neural Timing Constraints"
 description: "Quantum decoherence at femtoseconds, neural decisions at hundreds of milliseconds—a twelve-order magnitude gap. Which quantum mechanisms remain viable?"
 created: 2026-01-24
-modified: 2026-01-27
+modified: 2026-12-17
 human_modified: null
-ai_modified: 2026-11-01T13:14:58+00:00
+ai_modified: 2026-12-17T20:14:13+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -59,11 +59,11 @@ The calculation assumed standard ion channel superpositions in a thermal environ
 
 ### Microtubule Interior
 
-Hameroff's group challenged Tegmark's parameters (Hagan et al. 2002). They argued that Tegmark analysed ion channels rather than the Orch OR model's microtubule sites, assumed superposition separations of 24 nanometers when the theory specifies smaller distances, and used inappropriate models for charge interactions.
+Hameroff's group challenged Tegmark's parameters (Hagan et al. 2002). They argued that Tegmark analysed a soliton hybrid rather than the Orch OR model's superposed tubulin conformations, assumed superposition separations of 24 nanometers when the theory specifies smaller distances, and used inappropriate models for charge interactions.
 
-Corrected calculations yielded decoherence times of 10⁻⁵ to 10⁻⁴ seconds—eight to nine orders of magnitude longer. Laboratory measurements by Bandyopadhyay (2014) found collective oscillations in isolated single microtubules at warm temperatures consistent with coherence lasting approximately 100 microseconds. These were in vitro measurements; whether such coherence persists in the noisy environment of living neural tissue remains undemonstrated.
+Corrected calculations yielded decoherence times of 10⁻⁵ to 10⁻⁴ seconds—eight to nine orders of magnitude longer. A coherence time of about 100 microseconds in isolated warm microtubules is often credited to Bandyopadhyay's laboratory, but the laboratory's paper in the references below (Sahu et al. 2014) reports electromagnetically pumped self-assembly and states no coherence time. No coherence of any duration has been measured in living neural tissue.
 
-This narrows the gap from twelve orders of magnitude to roughly three. Yet even 100 microseconds is far shorter than the 200–500ms range spanning the point of no return, motor commitment, and willed attention signatures.
+If right, the corrected figures narrow the gap from twelve orders of magnitude to roughly three. Yet even 100 microseconds is far shorter than the 200–500ms range spanning the point of no return, motor commitment, and willed attention signatures.
 
 ### Mesoscopic Network Effects
 
