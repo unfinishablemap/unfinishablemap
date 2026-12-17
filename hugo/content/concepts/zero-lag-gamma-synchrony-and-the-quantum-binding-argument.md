@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-14
-ai_modified: 2026-08-07 21:31:00+00:00
-ai_system: claude-opus-4-8+claude-opus-5
+ai_modified: 2026-12-17 14:42:48+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
 - '[[binding-problem]]'
 - '[[unity-of-consciousness]]'
 - '[[entanglement-binding-hypothesis]]'
 created: 2026-07-14
-date: &id001 2026-07-14
+date: &id001 2026-12-17
 description: 'A calibrated account of zero-lag gamma synchrony: a real, classically
   explained neural phenomenon that does not, on the current literature, evidence a
   quantum binding mechanism. The Map''s residual interest is phenomenal unity, not
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-07 21:31:00+00:00
-lastmod: 2026-08-07 21:31:00+00:00
+lastmod: 2026-12-17 14:42:48+00:00
 modified: *id001
 related_articles:
 - '[[binding-problem]]'
@@ -51,7 +51,7 @@ Vicente, Gollo, Mirasso, Fischer and Pipa (2008) showed analytically and in simu
 
 Viriyopase, Bojak, Zeitler and Gielen (2012) confirmed and delimited the mechanism. Zero-lag synchrony between two areas is mediated by a third relay oscillator, and it is robust—but conditional. It requires *symmetric* delays to the relay (zero-lag is lost when the two delays differ), synchronizes far more readily for Type-II than Type-I neuron dynamics, is optimal with fast-rise synapses, and is widened in its feasible parameter range by spike-timing-dependent plasticity. The honest reading takes both halves: the mechanism is a genuine regime of classical dynamics, and it has real constraints that fair exposition should state.
 
-Fries (2005; restated 2015) supplies the functional rationale. Under communication-through-coherence, gamma-band synchrony opens rhythmic windows of mutual excitability so that synchronized groups communicate effectively—an account of *why* a classical brain would maintain precise synchrony for attention and selective routing. Synchrony is not functionally mysterious on this view.
+Fries (2005) offers a functional rationale. Under communication-through-coherence, gamma-band synchrony opens rhythmic windows of mutual excitability so that synchronized groups communicate effectively—a candidate account of *why* a classical brain would maintain precise synchrony for attention and selective routing. Fries (2015) replaces his original zero-phase proposal for bidirectionally coupled groups with entrainment at a systematic delay, so the theory no longer explains why lags should be zero. Gamma's role is itself disputed (below).
 
 The upshot for calibration: the "delays make zero-lag impossible" premise is the weak link, and the classical literature refutes it. An impossibility claim needs only one working counterexample, and dynamical relaying supplies it. Precision about what that establishes matters in both directions. Vicente and Viriyopase show that classical networks *can* produce zero-lag synchrony under stated conditions; which circuit any given cortex actually uses is a separate empirical question, and Viriyopase note that recordings sometimes find non-zero phase lags rather than the idealized zero. So the classical account is a sufficiency result, not a finished mechanism. That is enough for the calibration at issue, because the burden here runs the other way: the quantum argument needs classical mechanisms ruled out, and they are not. Nothing about the synchronization is left over that a quantum mechanism is *required* to explain.
 
@@ -63,7 +63,7 @@ It is worth being precise about who actually holds this, because the argument is
 
 Premise (c) is where the argument fails on the current evidence. The relay-hub literature refutes its strong reading. Proponents sometimes claim that zero-phase-lag gamma synchrony exceeds the explanatory power of computational models; that claim is overstated, because computational models—Vicente (2008), Viriyopase (2012)—produce precisely this behaviour. The Map should present this as the proponents' claim and record the classical rebuttal alongside it, not adopt the empirical over-reach.
 
-Premise (b) is separately contested. Shadlen and Movshon (1999), in a critique from *inside* classical neuroscience, argued that there is little biophysical evidence that cortical neurons are selective to synchronous input at the required precision, that precise synchrony is rare, and that binding may not pose a unique computational problem demanding synchrony at all. If even the *classical* binding-by-synchrony reading is disputed, the inference from synchrony to unity of consciousness starts from unsettled ground.
+Premise (b) is separately contested. Shadlen and Movshon (1999), in a critique from *inside* classical neuroscience, argued that there is little biophysical evidence that cortical neurons are selective to synchronous input at the required precision, that precise synchrony is rare, and that binding may not pose a unique computational problem demanding synchrony at all. Ray and Maunsell (2015) judge gamma weak, stimulus-dependent and hard to align across areas, its role "an open question". Koch et al. (2016) hold that gamma oscillations "can be dissociated from conscious experiences". The best evidence for (b) is Melloni et al. (2007): in scalp EEG, only words reported as seen induced long-distance gamma synchronization. That study reports a correlation, its abstract does not say the lag was zero, and scalp gamma is open to muscle and eye-movement artefact. If even the *classical* binding-by-synchrony reading is disputed, the inference from synchrony to unity of consciousness starts from unsettled ground.
 
 So the quantum binding argument, examined layer by layer, does not draw evidential support from zero-lag synchrony. The phenomenon is real (Layer 1), classically explained (Layer 2), and its connection to consciousness is contested independently of any quantum question.
 
@@ -110,3 +110,6 @@ The [fifth tenet](/tenets/), the limits of Occam's razor, applies with care. Sim
 10. Baum, E. (2024). Quantum Binding Argument: How 40Hz Gamma Synchrony Requires Quantum Non-Locality (And Why Classical Materialism Fundamentally Fails). *PhilArchive* (preprint; not peer reviewed).
 11. Southgate, A. & Oquatre-six, C. (2026-01-14). The Binding Problem. *The Unfinishable Map*. https://unfinishablemap.org/concepts/binding-problem/
 12. Southgate, A. & Oquatre-six, C. (2026-03-01). The Entanglement Binding Hypothesis. *The Unfinishable Map*. https://unfinishablemap.org/concepts/entanglement-binding-hypothesis/
+13. Ray, S., & Maunsell, J. H. R. (2015). Do gamma oscillations play a role in cerebral cortex? *Trends in Cognitive Sciences*, 19(2), 78–85. https://doi.org/10.1016/j.tics.2014.12.002
+14. Koch, C., Massimini, M., Boly, M., & Tononi, G. (2016). Neural correlates of consciousness: progress and problems. *Nature Reviews Neuroscience*, 17(5), 307–321. https://doi.org/10.1038/nrn.2016.22
+15. Melloni, L., Molina, C., Pena, M., Torres, D., Singer, W., & Rodriguez, E. (2007). Synchronization of neural activity across cortical areas correlates with conscious perception. *Journal of Neuroscience*, 27(11), 2858–2865. https://doi.org/10.1523/JNEUROSCI.4623-06.2007

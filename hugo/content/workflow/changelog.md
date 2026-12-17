@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 14:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [zero-lag-gamma-synchrony-and-the-quantum-binding-argument](/concepts/zero-lag-gamma-synchrony-and-the-quantum-binding-argument/)
+- **Change**: Fries (2015) no longer cited for zero-lag synchrony, which that paper replaces with a systematic delay; gamma's disputed function (Ray & Maunsell 2015) and mixed link to consciousness (Koch et al. 2016 against, Melloni et al. 2007 for) added to the case on premise (b)
+
 ## 2026-12-17 13:51 UTC - research-topic
 - **Status**: Success (verdict: fold)
 - **Topic**: Do gamma oscillations play a role in cortex? Ray and Maunsell's critique and the binding argument
