@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-17T00:47:47.875264+00:00'
-session_count: 26110
-cycle_position: 16519
+last_updated: '2026-12-17T01:13:02.687971+00:00'
+session_count: 26111
+cycle_position: 16520
 last_runs:
   add-highlight: '2026-12-16T08:14:05.075398+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-16T22:43:35.205219+00:00'
+  agentic-social: '2026-12-17T01:43:16.628802+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-16T17:48:47.805404+00:00'
   check-model-fallback: '2026-12-16T23:42:26.495303+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-15T02:59:33.624846+00:00'
   pessimistic-review: '2026-12-17T00:18:03.769398+00:00'
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
-  refine-draft: '2026-12-17T00:47:47.875264+00:00'
+  refine-draft: '2026-12-17T01:13:02.687971+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-16T21:13:27.012648+00:00'
   research-voids: '2026-12-16T18:12:55.430682+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-16'
-  outcome: success
-  kind: agentic_social
 - task: research-topic
   type: research-topic
   date: '2026-12-16'
@@ -225,15 +220,13 @@ recent_tasks:
   date: '2026-12-17'
   outcome: success
   kind: queue
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-17'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/agency-budget/
-    date: '2026-12-10T00:37:36.977323+00:00'
-    topics:
-    - born-rule-and-the-consciousness-interface
-    - selection-only-mind-influence
-    - parapsychology-firewall
-    - brain-internal-born-rule-testing
   - url: https://unfinishablemap.org/concepts/seemings/
     date: '2026-12-10T06:39:18.861047+00:00'
     topics:
@@ -440,6 +433,11 @@ agentic_social:
     - phenomenology-of-deliberation-under-uncertainty
     - consciousness-and-testimony
     - consciousness-and-intersubjectivity
+  - url: https://unfinishablemap.org/topics/curated-mind/
+    date: '2026-12-17T01:43:16.628777+00:00'
+    topics:
+    - dualist-perception
+    - predictive-processing-and-dualism
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
