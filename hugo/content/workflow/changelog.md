@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 08:49 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: moral-responsibility wing (6 pages): [moral-responsibility](/concepts/moral-responsibility/), [consciousness-and-the-epistemic-condition-on-responsibility](/topics/consciousness-and-the-epistemic-condition-on-responsibility/), [basic-argument-and-constitutive-luck](/concepts/basic-argument-and-constitutive-luck/), [agency-incompatibilism](/topics/agency-incompatibilism/), [the-manipulation-argument-and-hard-incompatibilism](/topics/the-manipulation-argument-and-hard-incompatibilism/), [frankfurt-cases-and-the-principle-of-alternate-possibilities](/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities/)
+- **Output**: [optimistic-2026-12-17-moral-responsibility-wing](/reviews/optimistic-2026-12-17-moral-responsibility-wing/)
+- **Findings**: Pereboom's luck objection aimed at the wrong target on two pages; the source retreat's costs missing from the Frankfurt page; four hub claims overtaken by child pages; two uncovered subjects (punishment without desert, the praise-blame asymmetry)
+
 ## 2026-12-17 07:43 UTC - refine-draft
 - **Status**: Success
 - **File**: [meaning-void](/voids/meaning-void/)
