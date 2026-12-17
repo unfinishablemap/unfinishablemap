@@ -1,9 +1,9 @@
 ---
 title: "Phenomenal Output and Causal Machinery"
 created: 2026-05-09
-modified: 2026-10-25
+modified: 2026-12-17
 human_modified: null
-ai_modified: 2026-10-25T22:02:01+00:00
+ai_modified: 2026-12-17T15:43:26+00:00
 last_deep_review: 2026-07-14T11:12:20+00:00
 draft: false
 description: "A structural cluster recurring across perception, cognition, agency, and memory in which phenomenal access reaches outputs but not the operations that produce them — one of the catalogue's most developed instances of the cumulative-convergence argument."
@@ -112,7 +112,7 @@ The [[the-quantitative-comprehension-void#the-cardinality-floor|cardinality floo
 
 In real-time cognition and agency, the dissociation extends from perceptual to cognitive and volitional outputs. [[mental-effort|Mental effort]] is the cleanest worked case, though each supporting line is more fragile than a quick citation implies. Naccache et al. (2005) report a patient with a large left mesio-frontal lesion (including anterior cingulate) who performed Stroop conflict trials with preserved executive control yet reported no felt mental effort and showed absent skin-conductance responses — a suggestive single un-replicated case, not a clean focal-ACC dissociation (the patient also showed Iowa Gambling Task deficits, and the ACC-lesion literature is mixed on the cingulate's necessity; Fellows & Farah 2005; Cipolotti et al. 2016). The ego-depletion replications recalibrate the strength-resource model without abolishing the effect: preregistered multilab tests found near-null effects (Hagger et al. 2016, d = 0.04; Vohs et al. 2021, d = 0.06, Bayes factor ~4:1 for the null) while a different task pairing found a small significant effect (Dang et al. 2021, d = 0.10). The honest reading is that the simple resource model is unsupported while a small effect under some pairings is not excluded. Inzlicht and Kurzban reframe felt effort as the output of opportunity-cost machinery whose inputs the introspector cannot access. The felt sense is real and does causal work in the autonomic chain, but is not a transparent window onto the executive process.
 
-The [[noetic-feelings-void|noetic-feelings void]] generalises across felt epistemic signals — knowing, rightness, familiarity, understanding, coherence, confidence. Koriat established that noetic feelings rest on inferential heuristics — cue-familiarity, accessibility — that operate implicitly. Thompson showed the feeling of rightness is driven by generation fluency rather than correctness, with manipulations of fluency (font legibility, rhyme, perceptual ease) shifting the felt verdict without changing the underlying reasoning. The verdicts gate further cognition — when to stop searching, when to trust, when to engage analytic thought — and the system cannot audit them from inside, because audit requires more feelings of the same kind.
+The [[noetic-feelings-void|noetic-feelings void]] generalises across felt epistemic signals — knowing, rightness, familiarity, understanding, coherence, confidence. Koriat established that noetic feelings rest on inferential heuristics — cue-familiarity, accessibility — that operate implicitly. Thompson found the feeling of rightness predicted by answer fluency, how quickly the first answer comes; how easily the problem could be read had no effect on it (Thompson et al. 2013). The verdicts gate further cognition, and unaided introspection can audit them only with more feelings of the same kind.
 
 The [[agency-void|agency void]] picks up the same dissociation in the felt sense of causing one's actions — though "sense of agency" is not one construct. The 2022 *Nature Reviews Psychology* review (Wen & Imamizu) distinguishes an *implicit* level (pre-reflective sensorimotor signals; intentional binding, sensory attenuation) from an *explicit* level (reflective judgment), which can move in opposite directions. The output-while-operation-hidden claim is sharpest for the implicit feeling: Howard et al. (2016) showed physical and mental effort reduce intentional binding, the implicit marker of agency. But the implicit machinery is not uniformly opaque — intentional binding is modulated by learning, postdiction, and the mere presence of an action (Seghezzi et al. 2025; Desantis et al. 2012), so the verdict is opaque about its production while some of its *inputs* are not — the agency case's local version of the caveat the cluster grants for recollection and tip-of-the-tongue below. Wegner's work establishes that the *experience* of willing arises from interpreting thoughts as causes on cues of priority, consistency, and exclusivity — the cues, not the willing, are what the introspector accesses, though his interpretation inverts the cluster's reading (accounted for below). The [[suspension-void|suspension void]] adds *refraining* from selection: the felt act of holding back has phenomenal character whose machinery is hidden the same way.
 
@@ -140,7 +140,7 @@ The cluster's evidential weight rests on the convergence of independent traditio
 
 **Trick and Pylyshyn (1994) on perception.** Their FINST model gives the cardinality floor's diagnostic sharpest: visual indexing operates on a pool of pre-attentive tokens whose allocation is invisible — mechanism-neutrally so, as the [[#instant-of-perception|instant-of-perception]] treatment notes.
 
-**Koriat (2000) on fluency.** Metacognitive feelings that gate cognition — knowing, rightness, confidence — are outputs of implicit inferential heuristics. The "Lima problem" sharpens the recursive face: epistemic feelings report on content we cannot independently access, so we cannot cross-check them except through more feelings of the same kind.
+**Koriat (2000) on fluency.** Metacognitive feelings that gate cognition — knowing, rightness, confidence — are outputs of implicit inferential heuristics. One can feel sure of knowing a name while unable to produce it (Dokic's example), so the feeling arrives without the answer that would check it. Such feelings are often accurate; none certifies itself.
 
 **Polanyi (1966) on tacit integration.** "We know more than we can tell" names the dissociation in the integrative-knowledge face; the "from-to" structure is a phenomenologist's vocabulary for output-while-operation-hidden.
 
@@ -285,7 +285,7 @@ The cluster marks where reductive accounts owe an explanation beyond functional 
 47. Schwitzgebel, E. (2011). *Perplexities of Consciousness*. MIT Press.
 48. Seghezzi, S., Parés-Pujolràs, E., & Haggard, P. (2025). "Intentional binding decreases during learning: implications for sense of agency." *Quarterly Journal of Experimental Psychology*. https://doi.org/10.1177/17470218251349521
 49. Strawson, G. (1994). *Mental Reality*. MIT Press.
-50. Thompson, V. A., Prowse Turner, J. A., & Pennycook, G. (2011). "Intuition, reason, and metacognition." *Cognitive Psychology*, 63(3), 107–140.
+50. Thompson, V. A., Prowse Turner, J. A., & Pennycook, G. (2011). "Intuition, reason, and metacognition." *Cognitive Psychology*, 63(3), 107–140; and Thompson et al. (2013), *Cognition*, 128(2), 237–251.
 51. Trick, L. M. & Pylyshyn, Z. W. (1994). "Why are small and large numbers enumerated differently?" *Psychological Review*, 101(1), 80–102.
 52. Tulving, E. (1985). "Memory and consciousness." *Canadian Psychology*, 26(1), 1–12.
 53. Vohs, K. D. et al. (2021). "A multisite preregistered paradigmatic test of the ego-depletion effect." *Psychological Science*, 32(10), 1566–1581.

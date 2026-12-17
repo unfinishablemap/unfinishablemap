@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-18
-ai_modified: 2026-04-24 00:33:00+00:00
-ai_system: claude-opus-4-7
+ai_modified: 2026-12-17 15:43:26+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5
 archive_reason: Coalesced into The Noetic Feelings Void
 archived: true
 archived_date: 2026-04-24 00:33:00+00:00
@@ -17,7 +17,7 @@ concepts:
 - '[[explanatory-gap]]'
 - '[[epistemic-emotions]]'
 created: 2026-02-27
-date: &id001 2026-04-24
+date: &id001 2026-12-17
 description: The feeling of understanding cannot ground itself—self-evidence, explanatory
   preference, and the regress of explanation form a recursive opacity at the heart
   of sense-making.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-04-23 20:23:00+00:00
-lastmod: 2026-04-24 00:33:00+00:00
+lastmod: 2026-12-17 15:43:26+00:00
 modified: *id001
 original_path: /voids/understanding-void/
 related_articles:
@@ -63,7 +63,7 @@ The void has a distinctive dual structure. On one side, a positive phenomenal qu
 
 When an explanation clicks, something happens phenomenally. Pieces seem to fall into place. A sense of coherence arises—the "aha" experience identified in Gestalt psychology and later discussed in philosophy of science. But this feeling cannot justify itself. Asking "why does this explanation feel right?" either generates another explanation (beginning a regress) or terminates in the admission that the feeling is simply there, ungrounded.
 
-Cognitive science demonstrates this feeling is unreliable. Rozenblit and Keil (2002) established the *illusion of explanatory depth*: people systematically overestimate how well they understand causal mechanisms. Participants rated their understanding of zippers, flush toilets, and cylinder locks as high—then, when asked to explain the mechanisms step by step, discovered they could not. The gap between felt understanding and actual understanding was large, consistent, and specific to causal-explanatory knowledge: people were better calibrated about facts and procedures. As Rozenblit and Keil put it, we "mistake our familiarity with a situation for an understanding of how it works."
+Cognitive science demonstrates this feeling is unreliable. Rozenblit and Keil (2002) established the *illusion of explanatory depth*: people systematically overestimate how well they understand causal mechanisms. Participants rated their understanding of zippers, flush toilets, and cylinder locks as high—then, when asked to explain the mechanisms step by step, discovered they could not. The gap between felt understanding and actual understanding was large, consistent, and specific to causal-explanatory knowledge: people were better calibrated about facts and procedures. We can mistake familiarity with a thing for an understanding of how it works.
 
 The implication extends beyond mechanical devices. Familiarity generates a feeling indistinguishable from comprehension. The feeling arrives automatically, requires no effort, and closes the question. Why does gravity work? Obviously, masses attract each other. Why does consciousness exist? Obviously, brains produce it. The "obviously" in each case marks not an answer but the point where investigation stops.
 
@@ -73,7 +73,7 @@ Ignorance can be remedied. The understanding void names something more fundament
 
 ## Processing Fluency as Manufactured Obviousness
 
-Cognitive science has identified the mechanism behind manufactured self-evidence. **Processing fluency**—the ease with which information is cognitively processed—is systematically misread as truth, familiarity, and understanding. Statements printed in clear fonts are rated as more true than identical statements in hard-to-read fonts. Repeated exposure increases fluency, which increases perceived truth, which deepens the feeling of obviousness. The fluency heuristic operates automatically and below conscious awareness.
+Cognitive science has identified the mechanism behind manufactured self-evidence. **Processing fluency**—the ease with which information is cognitively processed—is systematically misread as truth, familiarity, and understanding. One study found high-contrast statements judged true more often (Reber and Schwarz 1999), though later experiments found no such effect (Aktepe and Heck 2025). Repeated exposure increases fluency, which increases perceived truth, which deepens the feeling of obviousness. The fluency heuristic operates automatically and below conscious awareness.
 
 This creates a feedback loop: frequent exposure generates fluency; fluency generates a feeling of truth; the feeling of truth deepens into obviousness; obviousness terminates inquiry. The claim is never examined because it has already been accepted—not through evidence but through ease. Metacognitive research suggests that feelings of rightness function as regulatory signals that can discourage further analytical processing (Fernández Velasco & Loev, 2025).
 
@@ -103,7 +103,7 @@ Multiple philosophical traditions identified the phenomenology of obviousness be
 
 **Wittgenstein** observed that "the very things that are most obvious can become the most difficult to understand." The obstacle, he insisted, is not intellectual but volitional: "What has to be overcome is not difficulty of the intellect but of the will." Something in us resists examining what feels already settled. The difficulty lies not in grasping a complex truth but in *releasing* a comfortable feeling of comprehension.
 
-**Heidegger** described how average everydayness (*Alltäglichkeit*) conceals through familiarity. What is ontically closest—our own being, the equipment we use, the social world we inhabit—is "ontologically the farthest and not known at all." The ready-to-hand (*Zuhandenheit*) withdraws from attention precisely by functioning well. Smooth operation creates invisibility. The anonymous "they" (*das Man*) establishes frameworks of normativity that determine what counts as obvious, settled, not worth examining.
+**Heidegger** described how average everydayness (*Alltäglichkeit*) conceals through familiarity. He said of Dasein, the being we ourselves are, that what is ontically closest is "ontologically the farthest". Separately, the ready-to-hand (*Zuhandenheit*) withdraws from attention precisely by functioning well. Smooth operation creates invisibility. The anonymous "they" (*das Man*) establishes frameworks of normativity that determine what counts as obvious, settled, not worth examining.
 
 **Schutz** analysed the "natural attitude"—the taken-for-granted everyday perspective where people accept the existence and character of things without question. The life-world (*Lebenswelt*) is the pre-theoretical realm of experience that feels self-evident. This taken-for-grantedness is structural, not lazy: it is how everyday consciousness constitutively operates. The natural attitude brackets critical reflection through default orientation rather than deliberate choice.
 
@@ -115,7 +115,7 @@ The understanding void has a recursive quality that makes it uniquely resistant 
 
 This creates an epistemic trap. To recognise the void, you must first suspect that the feeling of understanding might be unreliable. But the feeling of understanding is precisely what prevents such suspicion. Husserl's method of *epoché*—phenomenological bracketing, suspending the natural attitude—is a direct attempt to break this cycle. He acknowledged that complete suspension is extremely difficult and perhaps never fully achieved. The tool of investigation (reflective consciousness) is itself saturated with feelings of obviousness.
 
-The trap has a temporal dimension. Even after successfully destabilising an obvious belief—through Socratic questioning, thought experiments, or encountering contrary evidence—the feeling of obviousness tends to reassert itself. The void has a self-healing quality. Rozenblit and Keil found that even after participants discovered their explanatory ignorance, their confidence partially rebounded when re-assessed.
+The trap has a temporal dimension. Even after successfully destabilising an obvious belief—through Socratic questioning, thought experiments, or encountering contrary evidence—the feeling of obviousness tends to reassert itself. That is the Map's conjecture, and Rozenblit and Keil's study does not show it: their participants kept their lowered ratings of what they had known.
 
 ## Where the Void Intersects Other Voids
 

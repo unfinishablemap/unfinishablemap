@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-29
-ai_modified: 2026-12-14 16:10:28+00:00
+ai_modified: 2026-12-17 15:43:26+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
 apex_last_synthesis: 2026-11-05 00:36:08+00:00
 apex_sources:
@@ -24,14 +24,14 @@ concepts:
 - '[[phenomenology]]'
 - '[[metacognition]]'
 created: 2026-04-29
-date: &id001 2026-12-14
+date: &id001 2026-12-17
 description: Four cognitive voids name operations that structure other contents —
   significance, filtering, gating, framing — while remaining invisible from inside.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 15:22:59+00:00
-lastmod: 2026-12-14 16:10:28+00:00
+lastmod: 2026-12-17 15:43:26+00:00
 modified: *id001
 related_articles:
 - '[[apex]]'
@@ -104,7 +104,7 @@ For mattering: any investigation is itself motivated; nothing-mattering would no
 
 The circularity is the structural face of medium-status, not a defect better methods could overcome. A field's medium becomes inspectable only by being temporarily replaced or suspended — anaesthesia, anxiety, anhedonia, contemplative bracketing, psychiatric disruption. These edge cases give *outputs-by-deformation*, not *inspection-while-operating*: each glimpse is real evidence, and none dissolves the circularity. Nor do the glimpses accumulate. They are accommodations of one pattern and carry the weight of one pattern, not five. Anaesthesia shows why: nothing there is selectively suspended for inspection; everything stops, which a capacity-status reading predicts equally well, and the same accommodation is available to it for every case in the list, as [the altered-states treatment](/concepts/altered-states-of-consciousness/) and [the anaesthesia article](/topics/anaesthesia-and-the-consciousness-interface/) develop. The list cannot be cited as multiple independent confirmations.
 
-The four voids share this logical shape but surface through different phenomenologies. The mattering face appears in anhedonia's diminished-but-present significance — "everything was grey," flattened rather than absent. The relevance face appears in the misweighted salience of schizophrenic delusions of reference, ADHD, and dopaminergic distortion: the wrong things become relevant without the filtering becoming inspectable. The noetic-feelings face appears in fluency-driven false self-evidence — Rozenblit and Keil's illusion of explanatory depth, Thompson's fluency manipulations. The conceptual-scheme face appears as *false clarity* rather than vertigo: confident pseudo-understanding of an alien framework one has only translated. Sass and Parnas's studies of schizophrenic ipseity disturbance fit the pattern at the level of selfhood: first-personal givenness can be attenuated or destabilised, and [every reported case is reported from somewhere](/concepts/cotard-delusion/), though only a reporting position follows from that. The cluster-wide pattern is *attenuation without elimination*: the medium can be deformed or partially collapsed, but consciousness does not continue with it fully removed. The constitutive reading predicts that asymmetry, but no available test shows a capacity-status reading predicting otherwise, since every route to removing the medium entirely is a global shutdown on which both readings expect the same result. Selective medium-removal therefore appears below as an unmet falsification candidate, not as confirmation in hand.
+The four voids share this logical shape but surface through different phenomenologies. The mattering face appears in anhedonia's diminished-but-present significance — "everything was grey," flattened rather than absent. The relevance face appears in the misweighted salience of schizophrenic delusions of reference, ADHD, and dopaminergic distortion: the wrong things become relevant without the filtering becoming inspectable. The noetic-feelings face appears in fluency-driven false self-evidence — Rozenblit and Keil's illusion of explanatory depth, Thompson's answer fluency. The conceptual-scheme face appears as *false clarity* rather than vertigo: confident pseudo-understanding of an alien framework one has only translated. Sass and Parnas's studies of schizophrenic ipseity disturbance fit the pattern at the level of selfhood: first-personal givenness can be attenuated or destabilised, and [every reported case is reported from somewhere](/concepts/cotard-delusion/), though only a reporting position follows from that. The cluster-wide pattern is *attenuation without elimination*: the medium can be deformed or partially collapsed, but consciousness does not continue with it fully removed. The constitutive reading predicts that asymmetry, but no available test shows a capacity-status reading predicting otherwise, since every route to removing the medium entirely is a global shutdown on which both readings expect the same result. Selective medium-removal therefore appears below as an unmet falsification candidate, not as confirmation in hand.
 
 The contemplative literature presses the generalisation hardest, and its two poles press differently. The Theravāda attainment of cessation (*nirodha samāpatti*) is reported as a total absence of consciousness — medium gone, consciousness gone — and so conforms to the prediction. The pressure comes from contentless-awareness reports — Vedantic *turiya*, Metzinger's minimal phenomenal experience — which describe the medium removed and awareness retained. On the cluster's own *outputs-by-deformation* terms such a report is a reconstruction delivered once the reporting apparatus is back online: it certifies how the episode seems on return, not that awareness continued with the medium gone, as [the contentless-awareness analysis](/topics/contentless-awareness-evidence/) and [the cessation-versus-plenitude treatment](/concepts/cessation-versus-plenitude/) develop. Nor can the reports' felt authority settle the case. As [the noetic-feelings void](/voids/noetic-feelings-void/#noetic-quality-in-altered-states) sets out, mystical and contemplative noesis is felt knowing at maximum intensity, produced by machinery known to fire without content, so the conviction cannot serve as its own evidence — a discount that applies equally to contemplative testimony seeming to confirm the cluster. The generalisation holds as a constitutive *prediction* the reports leave unrefuted, not as an exceptionless empirical claim.
 

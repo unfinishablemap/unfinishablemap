@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 15:43 UTC - refine-draft
+- **Status**: Success
+- **Files**: [phenomenal-output-causal-machinery-dissociation](/apex/phenomenal-output-causal-machinery-dissociation/), [introspection-architecture-void-cluster](/apex/introspection-architecture-void-cluster/), [medium-status-voids-in-cognition](/apex/medium-status-voids-in-cognition/), [voids](/voids/), [consciousness-defeats-explanation](/topics/consciousness-defeats-explanation/); archive pages understanding-void and obviousness-void
+- **Change**: font and reading-ease effects on the feeling of rightness removed (Thompson et al. 2013 found none); Greely's paper no longer enlisted for the view it opposes; Laukkonen et al. 2020, de Regt 2017, Heidegger and Rozenblit & Keil reported as their sources have them
+
 ## 2026-12-17 15:24 UTC - deep-review
 - **Status**: Success
 - **File**: [noetic-feelings-void](/voids/noetic-feelings-void/)

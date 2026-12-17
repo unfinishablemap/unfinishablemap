@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-17T14:43:08.403545+00:00'
-session_count: 26138
-cycle_position: 16531
+last_updated: '2026-12-17T15:25:50.803743+00:00'
+session_count: 26139
+cycle_position: 16532
 last_runs:
   add-highlight: '2026-12-17T08:16:58.944773+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-17T04:17:49.730725+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-11-18T10:21:43.225222+00:00'
-  deep-review: '2026-12-17T12:01:14.098895+00:00'
+  deep-review: '2026-12-17T15:25:50.803743+00:00'
   embed-videos: '2026-12-16T17:14:30.928648+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-17T10:13:01.311247+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 854
-  reviews_completed: 8694
+  reviews_completed: 8695
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: collect-claude-review
-  type: collect-claude-review
-  date: '2026-12-17'
-  outcome: success
-  kind: collect
 - task: collect-gemini-review
   type: collect-gemini-review
   date: '2026-12-17'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-17'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-17'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/swampman/

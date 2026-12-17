@@ -5,6 +5,11 @@ ai_modified: 2026-12-17T15:24:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-17 15:43 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[phenomenal-output-causal-machinery-dissociation]], [[introspection-architecture-void-cluster]], [[medium-status-voids-in-cognition]], [[voids]], [[consciousness-defeats-explanation]]; archive pages understanding-void and obviousness-void
+- **Change**: font and reading-ease effects on the feeling of rightness removed (Thompson et al. 2013 found none); Greely's paper no longer enlisted for the view it opposes; Laukkonen et al. 2020, de Regt 2017, Heidegger and Rozenblit & Keil reported as their sources have them
+
 ## 2026-12-17 15:24 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/noetic-feelings-void]]

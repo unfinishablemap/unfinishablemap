@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-26
-ai_modified: 2026-11-19 10:20:55+00:00
+ai_modified: 2026-12-17 15:43:26+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -21,14 +21,14 @@ concepts:
 - '[[dualism]]'
 - '[[interactionist-dualism]]'
 created: 2026-02-18
-date: &id001 2026-11-19
+date: &id001 2026-12-17
 description: Six major models of explanation all fail for consciousness—not as a local
   difficulty but because consciousness is the condition that makes explanation possible.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-29 00:25:55+00:00
-lastmod: 2026-11-19 10:20:55+00:00
+lastmod: 2026-12-17 15:43:26+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -124,7 +124,7 @@ Thomas Kuhn (1977) listed accuracy, consistency, scope, simplicity, and fruitful
 
 Peter Lipton (2004) argued that scientists take "loveliness" — the capacity to produce understanding — as a guide to truth. But the criteria for loveliness resist full articulation. Why do some explanations feel illuminating while others, equally supported by evidence, leave us cold?
 
-Henk de Regt (2017) documented that intelligibility criteria shift across scientific eras. What counted as understanding in Cartesian mechanics — visible mechanisms — differs from what counts in quantum theory, where intelligibility requires mathematical formalism that defies visualisation. If "understanding" is not a fixed target but a moving standard, the prospect of a universal account of explanation dims further.
+Henk de Regt (2017) argues that intelligibility is context-sensitive: no single cluster of theoretical virtues has served throughout the history of physics, and what scientists find intelligible depends on their skills. If "understanding" is not a fixed target but a moving standard, the prospect of a universal account of explanation dims further.
 
 J.D. Trout (2007) argued that the phenomenological "sense of understanding" may be unreliable — a constructed [epistemic emotion](/concepts/epistemic-emotions/) rather than a detection of genuine explanatory structure. Rozenblit and Keil (2002) demonstrated the *illusion of explanatory depth*: people systematically overestimate how well they understand mechanisms. But if the phenomenal sense of comprehension is separated from explanatory success, what *is* explanatory success? A purely structural account brings us back to the models of explanation that already fail for consciousness.
 
