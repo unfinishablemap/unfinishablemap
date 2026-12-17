@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-26
-ai_modified: 2026-11-25 00:20:00+00:00
+ai_modified: 2026-12-17 18:42:42+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -33,14 +33,14 @@ concepts:
 - '[[haecceity]]'
 - '[[witness-consciousness]]'
 created: 2026-01-16
-date: &id001 2026-11-25
+date: &id001 2026-12-17
 description: Quantum effects in living systems—magnetoreception and enzyme tunnelling
   survive, photosynthesis no longer does—and five proposed neural quantum mechanisms.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-09 17:37:06+00:00
-lastmod: 2026-11-25 00:20:00+00:00
+lastmod: 2026-12-17 18:42:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -88,7 +88,7 @@ Turin proposed that smell detection involves inelastic electron tunneling spectr
 
 ## The Decoherence Challenge
 
-[Tegmark (2000)](/concepts/decoherence/) estimated that superposed kink-like excitations in microtubules—his stand-in for the conformational superpositions Penrose-Hameroff orchestrated-objective-reduction requires—would decay in ~10⁻¹³ seconds; ten billion times shorter than millisecond neural processes. Tegmark's calculation was specifically aimed at this proposal class and does not directly address discrete-event mechanisms (ion-channel tunnelling, SNARE tunnelling, Posner-molecule nuclear spins). Hagan, Hameroff & Tuszynski (2002) presented a counter-calculation: they argued Tegmark had modelled a soliton hybrid rather than Orch OR's conformational superposition, assumed thermal equilibrium (dead tissue), oversized superposition separations, and charge-charge rather than dipole interactions, yielding estimates around 10⁻⁵ to 10⁻⁴ seconds (~10-100 microseconds). Hagan et al. are Hameroff collaborators with vested interest in defending Orch OR; their counter-calculation has not been independently replicated, and the underlying assumptions remain contested by decoherence theorists. The dispute is unresolved, not a settled correction.
+[Tegmark (2000)](/concepts/decoherence/) estimated that superposed kink-like excitations in microtubules—his stand-in for the conformational superpositions Penrose-Hameroff orchestrated-objective-reduction requires—would decay in ~10⁻¹³ seconds; ten billion times shorter than millisecond neural processes. Tegmark's calculation was specifically aimed at this proposal class and does not directly address discrete-event mechanisms (ion-channel and SNARE tunnelling) or Posner nuclear spins. Hagan, Hameroff & Tuszynski (2002) presented a counter-calculation: they argued Tegmark had modelled a soliton hybrid rather than Orch OR's conformational superposition, assumed thermal equilibrium (dead tissue), oversized superposition separations, and charge-charge rather than dipole interactions, yielding estimates around 10⁻⁵ to 10⁻⁴ seconds (~10-100 microseconds). Hagan et al. are Hameroff collaborators with vested interest in defending Orch OR; their counter-calculation has not been independently replicated, and the underlying assumptions remain contested by decoherence theorists. The dispute is unresolved, not a settled correction.
 
 | Source | Coherence Time | Status |
 |--------|---------------|--------|
@@ -132,17 +132,17 @@ Combined, the five could extend coherence beyond any single mechanism.
 
 | Mechanism | Theory Status | Experimental Evidence | Neural Relevance |
 |-----------|---------------|----------------------|------------------|
-| Radical pairs | Well-developed | Strong (avian behavioural); the 2024 Zeno result is modelling | Moderate |
-| Ion tunneling | Mathematical | Indirect (pathology match) | High |
-| Microtubules (Orch OR/QBIT) | Comprehensive | Growing (2024-2025) | High |
+| Radical pairs | Well-developed | Behavioural, mechanism unsettled; the 2024 Zeno result is modelling | Moderate |
+| Ion tunneling | Mathematical | Modelling only | High |
+| Microtubules (Orch OR/QBIT) | Comprehensive | Contested (2024-2025) | High |
 | SNARE tunneling | Specific | Theoretical | High |
 | Posner molecules | Detailed | Minimal (behavioral) | Uncertain |
 
-A critical distinction: some mechanisms require sustained superposition (Orch OR needs ~10-100 microseconds minimum), while others operate through discrete events—synaptic tunneling, ion channel tunneling, and Stapp's quantum Zeno effect each involve instantaneous quantum events. Discrete mechanisms sidestep the decoherence timing objection entirely.
+Orch OR and Posner spins require sustained superposition, while synaptic and ion-channel tunnelling are discrete events that face different objections; whether Stapp's Zeno effect escapes the timing objection is [disputed](/concepts/zeno-dynamics-on-a-decohered-mixture/).
 
 ## Why Binding May Require Quantum Holism
 
-The [binding problem](/concepts/binding-problem/) asks how distributed brain processes combine into unified consciousness. Classical mechanisms—gamma synchrony, thalamocortical loops, integrated information—explain correlation without explaining unity. Neurons firing together remain separate neurons. Quantum entanglement provides ontological holism: the whole is prior to parts.
+The [binding problem](/concepts/binding-problem/) asks how distributed brain processes combine into unified consciousness. Critics hold that classical mechanisms—gamma synchrony, thalamocortical loops—explain correlation without explaining unity. Entanglement is non-separable, but whether that yields *phenomenal* unity is [contested](/topics/evolutionary-case-for-quantum-neural-effects/), and integrated information theory claims a classical holism.
 
 Baum (2024), in a non-peer-reviewed preprint, argues that [zero-lag gamma synchrony](/concepts/zero-lag-gamma-synchrony-and-the-quantum-binding-argument/) (40-100 Hz, which he characterises as precise to under a millisecond) cannot arise classically without violating relativistic causality. The peer-reviewed literature refutes that premise rather than merely doubting it: two distant populations reciprocally coupled to a shared relay hub lock into zero-lag synchrony despite conduction delays of tens of milliseconds, with cortico-thalamo-cortical loops a candidate substrate (Vicente et al. 2008). The synchrony therefore does not evidence quantum binding; what stays open is the narrower question of phenomenal unity.
 
@@ -156,7 +156,7 @@ None of this proves quantum consciousness, and the discipline of "predictions he
 
 ## The Measurement Problem Connection
 
-Every quantum biological effect—excitation transfer in photosynthesis, spin state measurement in magnetoreception, tunneling in enzyme catalysis—involves the [measurement-problem](/concepts/measurement-problem/). Standard physics provides probabilities but doesn't determine which outcome occurs. Quantum biology demonstrates that outcome selection happens constantly in biological systems. Whether consciousness plays any role in neural outcome selection remains the Map's central hypothesis.
+Every quantum biological effect—excitation transfer in photosynthesis, spin state measurement in magnetoreception, tunneling in enzyme catalysis—involves the [measurement-problem](/concepts/measurement-problem/). Standard physics provides probabilities but doesn't determine which outcome occurs. On single-outcome readings, outcome selection happens constantly in biological systems. Whether consciousness plays any role in neural outcome selection remains the Map's central hypothesis.
 
 ## What Would Challenge This View?
 

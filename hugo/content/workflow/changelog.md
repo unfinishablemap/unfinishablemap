@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-17 18:42 UTC - refine-draft
+- **Status**: Success
+- **Files**: [quantum-biology-and-neural-mechanisms](/concepts/quantum-biology-and-neural-mechanisms/) (3,499 before)
+- **Change**: "sidestep the decoherence timing objection entirely" and the Orch OR microsecond requirement removed, Stapp's Zeno effect marked disputed; Posner spins no longer filed as discrete events; binding argument attributed to critics and IIT's claim to unity noted; three evidence grades and the outcome-selection sentence lowered to what the page supports
+
 ## 2026-12-17 18:12 UTC - refine-draft
 - **Status**: Success
 - **Files**: [evolutionary-case-for-quantum-neural-effects](/topics/evolutionary-case-for-quantum-neural-effects/), [radical-pair-magnetoreception](/concepts/radical-pair-magnetoreception/)
