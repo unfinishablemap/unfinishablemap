@@ -126,3 +126,32 @@
   subject_articles:
   - voids/vitality-form-void.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-15-claude-fable-5-2.md
+- service: claude
+  conversation_url: https://claude.ai/chat/a5cfec91-3128-3aa5-af45-b6d06ad45012
+  commissioned_at: '2026-12-17T03:15:08.676059+00:00'
+  prompt_summary: Hostile-referee audit of meaning-void (claims, cites, evidence limits)
+  target_filename: outer-review-2026-12-17-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Act as a hostile but fair referee auditing one article on The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site that openly takes
+    a dualist, interactionist stance. Target: https://unfinishablemap.org/voids/meaning-void/
+    ("The Meaning Void"), last substantively modified 2026-12-10. It argues that both
+    how thoughts come to be about things and the felt character of understanding have
+    so far resisted physical reduction, drawing on Frege, Searle, Haugeland, Harnad,
+    Pitt, Metzinger, McGinn, phenomenal intentionality and the Hard Problem of Content.
+    Please verify its citations and attributions against the primary literature, flag
+    claims that outrun their evidence, identify missed counterarguments, recent work
+    and any tenet-protective bracketing, test whether its claim that the void gives
+    dualism "no independent evidence" is honoured throughout, and assess how well
+    it integrates with neighbouring articles. Search indexes may lag recent edits;
+    the site changelog at https://unfinishablemap.org/workflow/changelog/ lists them.
+    End your report with a list of concrete potential improvements to specific articles
+    and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit meaning-void
+  subject_articles:
+  - voids/meaning-void.md
+  subject_source: fallback:recent-aged
