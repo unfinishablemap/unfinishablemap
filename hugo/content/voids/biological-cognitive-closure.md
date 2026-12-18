@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-23
-ai_modified: 2026-12-18 09:44:14+00:00
+ai_modified: 2026-12-18 13:14:24+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-10 22:55:20+00:00
-lastmod: 2026-12-18 09:44:14+00:00
+lastmod: 2026-12-18 13:14:24+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -58,19 +58,19 @@ topics:
 
 Many human cognitive limits have biological origins, in three interlocking sources: natural selection maintains ignorance where it confers fitness advantage, innate architecture bounds which conceptual primitives a mind can possess, and developmental pruning progressively narrows what remains. Cross-cultural research provides evidence — humans across vastly different cultures converge on the same cognitive failures and, more tentatively, the same explanatory gap. This convergence suggests species-level constraints, though the cultures sampled were never fully isolated. The evidence below shows psychological closure (reversible defaults, narrowed discrimination, reduced plasticity), which does not entail McGinn's representational closure, an inability to form the relevant concepts (Vlerick & Boudry 2017; see [closure-types-void](/voids/closure-types-void/)). Agreement on ineffable experience is weaker evidence, because the scales measuring it were built on Stace's typology. The [voids](/voids/) framework gains both a causal account of *why* limits exist and a methodological tool for identifying which limits are candidates for the genuinely Unexplorable.
 
-The three sources compound across the lifespan. We start bounded by evolutionary design and innate architecture, then become more bounded through development. The shape of what we cannot think reveals the shape of what we are.
+The shape of what we cannot think reveals the shape of what we are.
 
 ## Identifying Limits Through Convergence
 
-The voids framework distinguishes three categories: the Unexplored (merely uncharted), the Unexplorable (structurally inaccessible), and the Occluded (actively defended). How do we know a limit reflects species-level architecture rather than contingent ignorance?
+The voids framework distinguishes three categories: the Unexplored (merely uncharted), the Unexplorable (structurally inaccessible), and the Occluded (actively defended).
 
-Convergence across cultures provides evidence. If people raised in very different traditions nonetheless fail to grasp the same things, the limits may be built into cognitive architecture. This mirrors convergent evolution — wings arising independently in birds, bats, and insects reveal aerodynamic constraints — except that human cultures are never fully independent, so contact can mimic convergence (see Caveats below).
+If people raised in very different traditions nonetheless fail to grasp the same things, the limits may be built into cognitive architecture. This mirrors convergent evolution — wings arising independently in birds, bats, and insects reveal aerodynamic constraints — except that human cultures are never fully independent, so contact can mimic convergence (see Caveats below).
 
 Chomsky (2014) states the principle for any organism: "The endowment that yields scope also establishes limits." He adds that the "new mysterianism" "is misnamed. It should be called 'truism'". He distinguishes "problems" (solvable given human cognition) from "mysteries" (outside human cognitive reach; Chomsky 1975). If such limits stem from shared biology, they should appear in every culture.
 
 ## Evidence for Convergent Limits
 
-The **bias blind spot** — seeing bias in others but not oneself — begins in childhood and appears across cultures (Pronin & Hazel 2023). Higher cognitive ability does not shrink it; if anything, the blind spot is larger in people of higher ability (West et al. 2012). Instruction can dent it: participants taught how non-conscious processes guide judgment stopped denying their relative susceptibility to bias (Pronin & Kugler 2007), so it marks a default of self-perception rather than a sealed limit. The phenomenology is distinctive: persistent clarity about *others'* distortions while discounting one's own.
+The **bias blind spot** — seeing bias in others but not oneself — begins in childhood and appears across cultures (Pronin & Hazel 2023). Higher cognitive ability does not shrink it; if anything, the blind spot is larger in people of higher ability (West et al. 2012). The effect is robust, but a conversational account of the ratings drew the most support, questioning how far it is metacognitive (Mandel et al. 2022). Instruction can dent it: participants taught how non-conscious processes guide judgment stopped denying their relative susceptibility to bias (Pronin & Kugler 2007), so it marks a default of self-perception rather than a sealed limit.
 
 **Mystical ineffability** shows partly consistent cross-cultural structure. Hood's Mysticism Scale kept its three-factor pattern in American samples and an Iranian Muslim sample, where ineffability proved at least as much introvertive as interpretive (Hood et al. 2001), but Christian, Muslim and Hindu samples in India and Tibetan and Chinese Buddhist samples fitted alternative structures better (as reviewed by MacLean et al. 2012). The scale was built on Stace's typology (MacLean et al. 2012), so agreement on it is partly supplied by the instrument: it shows how respondents answer Stace's questions and cannot show a shared core beyond them. Ineffability connects to the [phenomenology of the edge](/voids/edge-states-and-void-probes/).
 
@@ -78,15 +78,15 @@ The [hard problem](/topics/hard-problem-of-consciousness/) has analogues outside
 
 ## Architectural Limits: Bounded Concept Spaces
 
-Some limits are architectural — fixed by cognitive design, present from birth, constraining which conceptual primitives are available.
+Some limits are fixed by cognitive design and present from birth.
 
 Jerry Fodor (1975, 1981) argued that virtually all lexical concepts are innate: learning a concept requires hypothesis-testing using that very concept, creating vicious circularity. Experience triggers such concepts without teaching them. Complex concepts can be assembled from primitives, but the primitives themselves cannot be learned. If even partially correct, our concept space is bounded at birth; Fodor (2008) later held that unlearned concepts need not be innate.
 
-The space of *possible* concepts almost certainly exceeds the space of *human-accessible* concepts, just as possible colours exceed what human eyes detect. The [imagination void](/voids/creative-aesthetic-void/) illustrates this: asking someone to imagine a new primary colour yields recombination of known colours, suggesting a fixed alphabet of phenomenal primitives. Chomsky's illustration (not a reported experiment) makes it vivid: rats cannot run prime-number mazes "no matter how much training they receive" (Chomsky 2014). The limitation is not insufficient intelligence within mathematics but absence of the conceptual domain entirely.
+The space of *possible* concepts almost certainly exceeds the space of *human-accessible* concepts, just as possible colours exceed what human eyes detect. The [imagination void](/voids/creative-aesthetic-void/) illustrates this: asking someone to imagine a new primary colour yields recombination of known colours, suggesting a fixed alphabet of phenomenal primitives. Chomsky's illustration (not a reported experiment) makes it vivid: rats cannot run prime-number mazes "no matter how much training they receive" (Chomsky 2014).
 
 ## Why Limits Are Adaptive
 
-Convergent limits could be *architectural* (inherent to any mind structured as ours) or *adaptive* (maintained by selection because ignorance conferred fitness advantage — see [adaptive cognitive limits](/concepts/naturally-occluded/)). Either kind would recur across cultures, since both rest on shared biology, so recurrence alone cannot tell them apart.
+Convergent limits could be *architectural* (inherent to any mind structured as ours) or *adaptive* (maintained by selection because ignorance conferred fitness advantage — see [adaptive cognitive limits](/concepts/naturally-occluded/)). Both rest on shared biology, so recurrence across cultures cannot tell them apart.
 
 ### The Fitness-Beats-Truth Theorem
 
@@ -94,13 +94,13 @@ The [Fitness-Beats-Truth theorem](/concepts/fitness-beats-truth/), proved by Che
 
 ### Adaptive Limitation Beyond Perception
 
-The FBT theorem addresses perception, but adaptive limits extend further. Gigerenzer's ecological rationality (Todd & Gigerenzer 2012) identifies "less-is-more" effects where ignoring available information can lead to better decisions. Von Hippel and Trivers (2011) argue self-deception evolved to facilitate interpersonal deception — some truths are actively hidden from consciousness. The [complicity void](/voids/self-maintained-cognitive-limits/) examines whether this active concealment implicates consciousness itself as participant rather than mere victim. Field and Bonsall (2018) prove formally that when collecting information has a cost, its reproductive value can become negative: remaining ignorant sometimes yields higher fitness.
+Gigerenzer's ecological rationality (Todd & Gigerenzer 2012) identifies "less-is-more" effects where ignoring available information can lead to better decisions. Von Hippel and Trivers (2011) argue self-deception evolved to facilitate interpersonal deception — some truths are actively hidden from consciousness. The [complicity void](/voids/self-maintained-cognitive-limits/) examines whether this active concealment implicates consciousness itself as participant rather than mere victim. Field and Bonsall (2018) prove formally that when collecting information has a cost, its reproductive value can become negative: remaining ignorant sometimes yields higher fitness.
 
 ## Developmental Limits: What Growing Up Closes
 
-Cognitive maturation involves systematic tradeoffs — the [developmental trajectory of the consciousness-interface](/topics/consciousness-interface-development/) maps both what is gained and what is foreclosed.
+The [developmental trajectory of the consciousness-interface](/topics/consciousness-interface-development/) maps what maturation gains and forecloses.
 
-**Phoneme discrimination**: Young infants discriminate many speech contrasts their language does not use; by 10-12 months this narrows toward native-language contrasts. Japanese infants' discrimination of English /r/ and /l/ declines between 6-8 and 10-12 months (Kuhl et al. 2006), and Japanese adults improve on it only moderately with training (Lively et al. 1993). **Cross-race face recognition**: At three months, Caucasian infants recognised faces from all four racial groups tested; by nine months, only own-race faces (Kelly et al. 2007). **Synesthetic perception**: Infant brains show higher cross-sensory connectivity than adult brains. On the contested neonatal-synesthesia hypothesis, adult synesthetes may retain access to perceptual territory most people lose through pruning, and synesthetes outperform controls on non-native discriminations (Maurer et al. 2020).
+**Phoneme discrimination**: Young infants discriminate many speech contrasts their language does not use. Japanese infants' discrimination of English /r/ and /l/ declines between 6-8 and 10-12 months (Kuhl et al. 2006), though adults improve substantially and durably with high-variability training (Lively et al. 1993; Uchihara et al. 2025). **Cross-race face recognition**: At three months, Caucasian infants recognised faces from all four racial groups tested; by nine months, only own-race faces (Kelly et al. 2007). **Synesthetic perception**: Infant brains show higher cross-sensory connectivity than adult brains. On the contested neonatal-synesthesia hypothesis, adult synesthetes may retain access to perceptual territory most people lose through pruning, and synesthetes outperform controls on non-native discriminations (Maurer et al. 2020).
 
 The narrowing has a physical substrate, though it is reduced plasticity, sometimes reopenable (see Caveats), not sealed closure. Perineuronal nets encapsulate neurons, stabilising mature circuits and restricting plasticity (Pizzorusso et al. 2002). In prefrontal cortex, childhood dendritic-spine density runs two to three times adult levels, and spine elimination continues through the third decade of life, which Petanjek et al. (2011) call "an extraordinarily long phase of developmental reorganization". Gopnik (2020) characterises childhood as a solution to explore-exploit tensions: children search broadly while adults optimise within narrowed domains.
 
@@ -108,7 +108,7 @@ The narrowing has a physical substrate, though it is reduced plasticity, sometim
 
 The infant begins with innate conceptual primitives (architectural constraint) operating through a fitness-shaped perceptual interface (adaptive constraint). Development then narrows the perceptual channels through which new concept-triggering experiences arrive (developmental closure). The result is triply bounded.
 
-Beyond these, the [expertise void](/voids/expertise-and-its-occlusion/) shows how specialisation creates further closures throughout adult life. Each stage trades accessible territory for efficiency within what remains.
+The [expertise void](/voids/expertise-and-its-occlusion/) adds closures from adult specialisation. Each stage trades accessible territory for efficiency within what remains.
 
 ## Naturally Occluded Voids
 
@@ -122,7 +122,7 @@ Even if LLMs form representations outside human concept space, communication may
 
 ## The Phenomenology of Biological Closure
 
-Different biological sources produce different phenomenological signatures, mapped systematically in the [phenomenology of cognitive limit types](/topics/phenomenology-of-cognitive-limit-types/).
+Each source has its own phenomenological signature, mapped in the [phenomenology of cognitive limit types](/topics/phenomenology-of-cognitive-limit-types/).
 
 On a conjectural typology, **architectural limits generate frustration** where a problem can be posed but not solved — trying and failing to think something, documented in the [topology of cognitive failure](/voids/compound-failure-signatures/); where a domain is wholly absent, as for Chomsky's rat, there may be no felt failure at all. **Adaptive limits generate satisfaction** — the limit feels like completion, producing a [noetic-feelings void](/voids/noetic-feelings-void/) at the species level: self-evidence as stop-sign. Extending Hoffman's interface model, the Map reads the deepest form as an interface whose [phenomenal transparency](/concepts/phenomenal-transparency-opacity-spectrum/) hides its voids seamlessly. **Developmental narrowing may leave no felt trace** — adults cannot recall perceiving faces without race categories — though the narrowing itself can be reversed (Sangrigoli et al. 2005). The word for this is [inventory-blindness](/concepts/inventory-blindness/).
 
@@ -130,7 +130,7 @@ Buddhist, Hindu, and Western contemplative traditions report that self-investiga
 
 ## Caveats and Challenges
 
-Most cognitive science research comes from WEIRD (Western, Educated, Industrialised, Rich, Democratic) populations (Henrich et al. 2010). The cross-cultural studies cited include non-Western populations but not truly isolated ones. Claims of "universal" limits carry this qualifier.
+Most cognitive science research comes from WEIRD (Western, Educated, Industrialised, Rich, Democratic) populations (Henrich et al. 2010). The cross-cultural studies cited include non-Western populations but not truly isolated ones, and narrowing research, its own reviewers note, draws on few learners, languages and locations (Singh et al. 2022). Claims of "universal" limits carry this qualifier.
 
 The framework would be weakened if: (1) further testing reveals apparent universals are WEIRD artifacts; (2) cognitive enhancement enables transcendence of supposed universal limits; (3) neural interventions successfully reopen critical periods in adult humans; or (4) AI-human concept transfer succeeds for concepts outside existing primitives.
 
@@ -187,3 +187,6 @@ The bootstrapping problem remains: if philosophical intuitions are fitness-shape
 28. Chomsky, N. (1975). *Reflections on Language*. Pantheon.
 29. Achille, A., Rovere, M., & Soatto, S. (2017). Critical Learning Periods in Deep Neural Networks. arXiv:1711.08856.
 30. Maurer, D., et al. (2020). Reduced perceptual narrowing in synesthesia. *PNAS*, 117(18), 10089-10096.
+31. Mandel, D. R., et al. (2022). Hypothesized drivers of the bias blind spot—cognitive sophistication, introspection bias, and conversational processes. *Judgment and Decision Making*, 17(6), 1392-1421.
+32. Uchihara, T., et al. (2025). High variability phonetic training (HVPT): A meta-analysis of L2 perceptual training studies. *Studies in Second Language Acquisition*, 47(3), 794-827.
+33. Singh, L., et al. (2022). Diversity and representation in studies of infant perceptual narrowing. *Child Development Perspectives*, 16(4), 191-199.

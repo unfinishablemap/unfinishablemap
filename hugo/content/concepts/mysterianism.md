@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-18 11:12:54+00:00
+ai_modified: 2026-12-18 13:14:24+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-06 12:15:12+00:00
-lastmod: 2026-12-18 11:12:54+00:00
+lastmod: 2026-12-18 13:14:24+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -84,7 +84,7 @@ Crucially, cognitive closure is self-concealing. [Inventory blindness](/concepts
 
 ## Developmental Cognitive Closure
 
-McGinn treats cognitive closure as a fixed feature of species-level architecture. But research on [developmental closure](/voids/biological-cognitive-closure/) shows individuals acquiring new closures during maturation. Infants discriminate phonemes from all languages; by ten to twelve months this narrows to the native inventory, and Japanese adults discriminate /r/ from /l/ poorly, improving only moderately with training. Critical-period closure and synaptic pruning reduce the plasticity behind broader access.
+McGinn treats cognitive closure as a fixed feature of species-level architecture. But research on [developmental closure](/voids/biological-cognitive-closure/) shows individuals acquiring new closures during maturation. Infants discriminate phonemes from all languages; by ten to twelve months this narrows to the native inventory, and Japanese adults discriminate /r/ from /l/ poorly, improving substantially with high-variability training. Critical-period closure and synaptic pruning reduce the plasticity behind broader access.
 
 This enriches the concept: cognitive closure is not only species-wide and fixed but also individually acquired and developmentally dynamic. Some territory becomes inaccessible through the normal process of growing up—durably, though enzyme injection has reopened visual critical periods in rats and the adult-human case remains open.
 

@@ -4,7 +4,7 @@ description: "McGinn's cognitive closure thesis: human minds may be constitution
 created: 2026-01-15
 modified: 2026-12-18
 human_modified: null
-ai_modified: 2026-12-18T11:12:54+00:00
+ai_modified: 2026-12-18T13:14:24+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -81,7 +81,7 @@ Crucially, cognitive closure is self-concealing. [[inventory-blindness|Inventory
 
 ## Developmental Cognitive Closure
 
-McGinn treats cognitive closure as a fixed feature of species-level architecture. But research on [[biological-cognitive-closure|developmental closure]] shows individuals acquiring new closures during maturation. Infants discriminate phonemes from all languages; by ten to twelve months this narrows to the native inventory, and Japanese adults discriminate /r/ from /l/ poorly, improving only moderately with training. Critical-period closure and synaptic pruning reduce the plasticity behind broader access.
+McGinn treats cognitive closure as a fixed feature of species-level architecture. But research on [[biological-cognitive-closure|developmental closure]] shows individuals acquiring new closures during maturation. Infants discriminate phonemes from all languages; by ten to twelve months this narrows to the native inventory, and Japanese adults discriminate /r/ from /l/ poorly, improving substantially with high-variability training. Critical-period closure and synaptic pruning reduce the plasticity behind broader access.
 
 This enriches the concept: cognitive closure is not only species-wide and fixed but also individually acquired and developmentally dynamic. Some territory becomes inaccessible through the normal process of growing up—durably, though enzyme injection has reopened visual critical periods in rats and the adult-human case remains open.
 

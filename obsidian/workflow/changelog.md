@@ -4,6 +4,21 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T07:49:33+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 13:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/biological-cognitive-closure]] (secondary: [[concepts/mysterianism]])
+- **Task**: Gemini-leg empirical calibration (review `reviews/outer-review-2026-12-18-gemini-4-neon.md`); items done in order A, C, B
+- **Length (analyze_length)**: biological-cognitive-closure 2,989 → 2,988 / 3,000; mysterianism 3,483 → 3,483 / 3,500
+- **Changes**:
+  - (A) Bias blind spot: added "The effect is robust, but conversational processes in the rating task explain it better than introspection bias does (Mandel et al. 2022)." West 2012 and Pronin & Kugler 2007 kept. No Gemini statistics, no replication-failure claim, no sample claims. Cruz & Mata 2025 not added (no room).
+  - (C) Phoneme training: "and Japanese adults improve on it only moderately with training (Lively et al. 1993)" → "though adults improve substantially and durably with high-variability training (Lively et al. 1993; Uchihara et al. 2025)". Mirrored on mysterianism L84, net 0: "improving only moderately with training" → "improving substantially with high-variability training" (no citation added there).
+  - (B) Caveats WEIRD sentence extended: "and narrowing research, its own reviewers note, draws on few learners, languages and locations (Singh et al. 2022)". No Gemini sampling percentages or tone/click claims.
+  - References 31–33 added (Mandel 2022, Uchihara 2025, Singh 2022); metadata checked at Crossref.
+  - Cuts to fund them: two restating sentences of the "three sources compound" paragraph after the lead; "Convergence across cultures provides evidence."; the rhetorical question in Identifying Limits; "The phenomenology is distinctive..." (restated the BBS definition); "by 10-12 months this narrows toward native-language contrasts" (duplicated the Kuhl dates); the Architectural Limits opener tightened; "The limitation is not insufficient intelligence..." (restated the rat example); "Either kind would recur..." tightened; "The FBT theorem addresses perception, but adaptive limits extend further." (restated the heading); the Developmental Limits opener, the expertise-void sentence and the phenomenology opener tightened; et al. used for the new multi-author references.
+- **Skipped**: Gervain et al. 2013 (optional; no room after A–C). Cruz & Mata 2025 (optional; no room).
+- **Coordination**: Claude-leg loci untouched (lead and scope sentence, physical substrate paragraph, "may leave no felt trace", "limits selection maintains", tenet section, MacLean/Fodor/Chomsky sentences, synesthesia, LLM section, the Hoffman quotation).
+- **Published**: yes
+
 ## 2026-12-18 12:42 UTC - coalesce
 - **Status**: Abandoned (no viable candidate)
 - **Screen**: 863 pages. Fitting pairs (merged length under the hard limit) top out at cosine 0.14 (phenomenal-depth / phenomenal-presentation), too weak to be duplicates. Genuine overlaps all exceed the limit: timing-gap-problem / quantum-neural-timing-constraints 0.39 (+890; merge awaiting operator decision), subjective-aim / prehension 0.32 (+414), time-symmetric-physics / transactional-interpretation 0.31 (+623).
