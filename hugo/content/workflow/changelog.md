@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 02:45 UTC - research-topic
+- **Status**: Success
+- **Topic**: Perceived exertion: Borg's scales and the corollary-discharge account of felt effort
+- **Output**: [perceived-exertion-and-the-corollary-discharge-account-2026-12-18](/research/perceived-exertion-and-the-corollary-discharge-account-2026-12-18/)
+- **Sources consulted**: 9 (4 full text, 1 abstract, 4 title/metadata only)
+- **Recommended action**: fold (+108 words incl. 2 references) into topics/consciousness-and-the-problem-of-measurement-standards, The Proxy Problem; zero-cost pipe from topics/the-psychophysical-control-law (Neurophenomenology paragraph)
+- **Source cautions**: Marcora 2009 Viewpoint and Borg 1982 NOT read (paywall/bot wall); dissociation sourced to Marcora, Staiano & Manning 2009 [abstract]; "corollary discharges" verified as Marcora's own term (Marcora 2010 [full text]); Amann & Secher 2010 concerns performance, not RPE genesis
+
 ## 2026-12-18 01:52 UTC - deep-review
 - **Status**: Success
 - **File**: [vagueness-void](/voids/vagueness-void/)
