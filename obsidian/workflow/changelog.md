@@ -4,6 +4,16 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T07:49:33+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 09:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/biological-cognitive-closure]]
+- **Task**: P1 closure equivocation (outer reviews 2026-12-18 claude-fable-5-2 + gemini-4-neon; synthesis convergent 2/2)
+- **Length**: 2,792 -> 2,905 (analyze_length; voids soft 2,000 / hard 3,000)
+- **Changes**: (1) lead "Human cognitive limits are biological" -> "Many human cognitive limits have biological origins"; convergence sentence now carries the not-isolated qualifier; new scope sentence: the evidence shows psychological closure, which does not entail McGinn's representational closure (Vlerick & Boudry 2017, ref 25 added; title checked at Crossref doi 10.1111/1746-8361.12176), first link to [[closure-types-void]]. (2) "The closure is physical" -> reduced plasticity, sometimes reopenable, not sealed closure; Petanjek 2011 glossed with its own "extraordinarily long phase of developmental reorganization" (Gemini extra a). (3) "leaves no trace" -> "may leave no felt trace", with Sangrigoli 2005 reversal; frustration/satisfaction typology marked conjectural and frustration scoped to problems that can be posed but not solved, with no felt failure for a wholly absent domain (Gemini extra b). (4) "actively shaped to avoid them" -> hypothesis framing (possible on the evidence, not shown). (5) hard-problem sentence "may indicate" -> "is compatible with", plus McGinn 1989 p. 354 "suggestive, but scarcely conclusive". Chomsky "truism" clause added beside the 2014 quote. Tenet section: Bidirectional + Minimal Quantum paragraphs merged into one sentence stating they have no bearing here; Occam gains the symmetric clause (the debunker also discounts the intuitions behind Dualism; body-recap sentence cut to fund it); Dualism gains "closure relative to a kind of mind is ... neutral between physicalism and dualism" and "argues separately" -> "argues elsewhere"; No Many Worlds answers the branch-successor objection in one clause (losses are as real to each successor; the tenet changes only whether a foreclosed path is realised anywhere) instead of deleting the paragraph.
+- **Engagement classification**: McGinn/mysterianism inference from historical difficulty: Mode One (McGinn's own hedge); Everett objection: Mode Three (conceded per-successor, residue indexical); evolutionary debunking of Occam: symmetric concession, no refutation claimed.
+- **Not done**: illusionism link (cut for budget); Sanchez 2024 / Sakata 2025 PNN reviews (unread); sibling citation loci (MacLean, Fodor, Chomsky 1975, Gervain, Maurer, LLM) untouched; Hoffman L87 quotation untouched.
+- **Published**: yes
+
 ## 2026-12-18 07:49 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: imagination and creativity wing (7 pages): concepts/creative-consciousness, topics/phenomenology-of-imagination, concepts/counterfactual-reasoning, topics/consciousness-and-counterfactual-reasoning, voids/counterfactual-void, voids/creative-aesthetic-void, topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination

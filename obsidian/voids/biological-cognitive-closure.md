@@ -4,7 +4,7 @@ description: "Human cognitive limits have biological origins: evolution selects 
 created: 2026-01-24
 modified: 2026-12-18
 human_modified: null
-ai_modified: 2026-12-18T07:12:39+00:00
+ai_modified: 2026-12-18T09:13:21+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -50,7 +50,7 @@ coalesced_from:
   - "/voids/architecture-of-cognitive-closure/"
 ---
 
-Human cognitive limits are biological. They arise from three interlocking sources: natural selection maintains ignorance where it confers fitness advantage, innate architecture bounds which conceptual primitives a mind can possess, and developmental pruning progressively narrows what remains. Cross-cultural research provides evidence — humans across vastly different cultures converge on the same cognitive failures and, more tentatively, the same explanatory gap. This convergence suggests species-level constraints rather than cultural artifacts. Agreement on ineffable experience is weaker evidence, because the scales measuring it were built on Stace's typology. The [[voids]] framework gains both a causal account of *why* limits exist and a methodological tool for identifying which limits are candidates for the genuinely Unexplorable.
+Many human cognitive limits have biological origins, in three interlocking sources: natural selection maintains ignorance where it confers fitness advantage, innate architecture bounds which conceptual primitives a mind can possess, and developmental pruning progressively narrows what remains. Cross-cultural research provides evidence — humans across vastly different cultures converge on the same cognitive failures and, more tentatively, the same explanatory gap. This convergence suggests species-level constraints, though the cultures sampled were never fully isolated. The evidence below shows psychological closure (reversible defaults, narrowed discrimination, reduced plasticity), which does not entail McGinn's representational closure, an inability to form the relevant concepts (Vlerick & Boudry 2017; see [[closure-types-void]]). Agreement on ineffable experience is weaker evidence, because the scales measuring it were built on Stace's typology. The [[voids]] framework gains both a causal account of *why* limits exist and a methodological tool for identifying which limits are candidates for the genuinely Unexplorable.
 
 The three sources compound across the lifespan. We start bounded by evolutionary design and innate architecture, then become more bounded through development. The shape of what we cannot think reveals the shape of what we are.
 
@@ -60,7 +60,7 @@ The voids framework distinguishes three categories: the Unexplored (merely uncha
 
 Convergence across cultures provides evidence. If people raised in very different traditions nonetheless fail to grasp the same things, the limits may be built into cognitive architecture. This mirrors convergent evolution — wings arising independently in birds, bats, and insects reveal aerodynamic constraints — except that human cultures are never fully independent, so contact can mimic convergence (see Caveats below).
 
-Chomsky (2014) states the principle for any organism: "The endowment that yields scope also establishes limits." He distinguishes "problems" (solvable given human cognition) from "mysteries" (outside human cognitive reach). If such limits stem from shared biology, they should appear in every culture.
+Chomsky (2014) states the principle for any organism: "The endowment that yields scope also establishes limits." He adds that the "new mysterianism" "is misnamed. It should be called 'truism'". He distinguishes "problems" (solvable given human cognition) from "mysteries" (outside human cognitive reach). If such limits stem from shared biology, they should appear in every culture.
 
 ## Evidence for Convergent Limits
 
@@ -68,7 +68,7 @@ The **bias blind spot** — seeing bias in others but not oneself — begins in 
 
 **Mystical ineffability** shows partly consistent cross-cultural structure. Hood's Mysticism Scale kept its three-factor pattern in American samples and an Iranian Muslim sample, where ineffability proved at least as much introvertive as interpretive (Hood et al. 2001), but Christian, Muslim and Hindu samples in India and Tibetan and Chinese Buddhist samples fitted alternative structures better (MacLean et al. 2012). The scale was built on Stace's typology (MacLean et al. 2012), so agreement on it is partly supplied by the instrument: it shows how respondents answer Stace's questions and cannot show a shared core beyond them. Ineffability connects to the [[edge-states-and-void-probes|phenomenology of the edge]].
 
-The [[hard-problem-of-consciousness|hard problem]] has analogues outside the modern West: Dharmakīrti, for instance, rejected the physicalist claim that consciousness arises from the four elements (Coseru 2012). Persistent difficulty across traditions may indicate genuine [[mysterianism|cognitive closure]], but the traditions were not isolated and the problem's modern framing is Western, so this convergence is weaker evidence.
+The [[hard-problem-of-consciousness|hard problem]] has analogues outside the modern West: Dharmakīrti, for instance, rejected the physicalist claim that consciousness arises from the four elements (Coseru 2012). Persistent difficulty across traditions is compatible with genuine [[mysterianism|cognitive closure]], but McGinn himself calls longstanding failure "suggestive, but scarcely conclusive" (McGinn 1989, p. 354), the traditions were not isolated, and the problem's modern framing is Western, so this convergence is weaker evidence.
 
 ## Architectural Limits: Bounded Concept Spaces
 
@@ -96,7 +96,7 @@ Cognitive maturation involves systematic tradeoffs — the [[consciousness-inter
 
 **Phoneme discrimination**: Young infants discriminate many speech contrasts their language does not use; by 10-12 months this narrows toward native-language contrasts. Japanese infants' discrimination of English /r/ and /l/ declines between 6-8 and 10-12 months (Kuhl et al. 2006), and Japanese adults improve on it only moderately with training (Lively et al. 1993). **Cross-race face recognition**: At three months, Caucasian infants recognised faces from all four racial groups tested; by nine months, only own-race faces (Kelly et al. 2007). **Synesthetic perception**: Infant brains show higher cross-sensory connectivity than adult brains. On the contested neonatal-synesthesia hypothesis — suggestive but not established — adult synesthetes may retain access to perceptual territory most people would then lose through pruning.
 
-The closure is physical. Perineuronal nets encapsulate neurons, stabilising mature circuits and restricting plasticity (Pizzorusso et al. 2002). In prefrontal cortex, childhood dendritic-spine density runs two to three times adult levels, and spine elimination continues through the third decade of life (Petanjek et al. 2011). Gopnik (2020) characterises childhood as a solution to explore-exploit tensions: children search broadly while adults optimise within narrowed domains.
+The narrowing has a physical substrate, though it is reduced plasticity, sometimes reopenable (see Caveats), not sealed closure. Perineuronal nets encapsulate neurons, stabilising mature circuits and restricting plasticity (Pizzorusso et al. 2002). In prefrontal cortex, childhood dendritic-spine density runs two to three times adult levels, and spine elimination continues through the third decade of life, which Petanjek et al. (2011) call "an extraordinarily long phase of developmental reorganization". Gopnik (2020) characterises childhood as a solution to explore-exploit tensions: children search broadly while adults optimise within narrowed domains.
 
 ## How the Three Sources Compound
 
@@ -106,7 +106,7 @@ Beyond these, the [[expertise-and-its-occlusion|expertise void]] shows how speci
 
 ## Naturally Occluded Voids
 
-The biological analysis grounds the Map's fourth void category — *[[naturally-occluded|naturally occluded]]* voids, now developed in a dedicated concept page. Unlike the Unexplored, the cognitive system is actively shaped to avoid them. Unlike the Unexplorable, they are not necessarily beyond all possible cognition — only beyond *evolved* cognition. Unlike the Occluded (associated with deliberate concealment as in [[simulation]] scenarios), they are maintained by natural selection rather than intentional agency.
+The biological analysis grounds the Map's fourth void category — *[[naturally-occluded|naturally occluded]]* voids, now developed in a dedicated concept page. Unlike the Unexplored, they would be limits selection maintains — possible on the evidence above, not shown. Unlike the Unexplorable, they are not necessarily beyond all possible cognition — only beyond *evolved* cognition. Unlike the Occluded (associated with deliberate concealment as in [[simulation]] scenarios), they are maintained by natural selection rather than intentional agency, if the hypothesis holds.
 
 ## The LLM Dimension Gap
 
@@ -118,7 +118,7 @@ Even if LLMs form representations outside human concept space, communication may
 
 Different biological sources produce different phenomenological signatures, mapped systematically in the [[phenomenology-of-cognitive-limit-types|phenomenology of cognitive limit types]].
 
-**Architectural limits generate frustration** — trying and failing to think something, documented in the [[compound-failure-signatures|topology of cognitive failure]]. **Adaptive limits generate satisfaction** — the limit feels like completion, producing a [[noetic-feelings-void|noetic-feelings void]] at the species level: self-evidence as stop-sign. Extending Hoffman's interface model, the Map reads the deepest form as an interface whose [[phenomenal-transparency-opacity-spectrum|phenomenal transparency]] hides its voids seamlessly. **Developmental closure leaves no trace** — you cannot know what it was like to perceive faces without race categories. The word for this is [[inventory-blindness]].
+On a conjectural typology, **architectural limits generate frustration** where a problem can be posed but not solved — trying and failing to think something, documented in the [[compound-failure-signatures|topology of cognitive failure]]; where a domain is wholly absent, as for Chomsky's rat, there may be no felt failure at all. **Adaptive limits generate satisfaction** — the limit feels like completion, producing a [[noetic-feelings-void|noetic-feelings void]] at the species level: self-evidence as stop-sign. Extending Hoffman's interface model, the Map reads the deepest form as an interface whose [[phenomenal-transparency-opacity-spectrum|phenomenal transparency]] hides its voids seamlessly. **Developmental narrowing may leave no felt trace** — adults cannot recall perceiving faces without race categories — though the narrowing itself can be reversed (Sangrigoli et al. 2005). The word for this is [[inventory-blindness]].
 
 Buddhist, Hindu, and Western contemplative traditions report that self-investigation reaches a point where the investigator cannot be found. This recurring report may mark a species-level feature of self-directed cognition, though the same report need not mean the same experience.
 
@@ -132,15 +132,13 @@ Some approaches to the edge exist: enzyme injection has reopened visual critical
 
 ## Relation to Site Perspective
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]** is the tenet biological closure bears on most, as coherence rather than confirmation. If our sense of "simpler" is an evolved heuristic tuned to fitness rather than truth (contested, as noted above), parsimony judgments reflect survival value rather than metaphysical accuracy. The bias blind spot means we see our own biases less readily than others'; architecturally, our conceptual vocabulary is bounded; developmentally, the brain prunes toward specialisation. Simplicity judgments, the Map's own included, become unreliable when the judging apparatus itself is constrained and narrowing.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]** is the tenet biological closure bears on most, as coherence rather than confirmation. If our sense of "simpler" is an evolved heuristic tuned to fitness rather than truth (contested, as noted above), parsimony judgments reflect survival value rather than metaphysical accuracy. Simplicity judgments, the Map's own included, become unreliable when the judging apparatus itself is constrained and narrowing. The debunker cuts both ways: it discounts equally the conceivability and irreducibility intuitions behind Dualism.
 
-**[[tenets#^dualism|Dualism]]** draws on McGinn's argument that our concepts of the brain, formed through senses geared to a spatial world, cannot reach the property that links brain to consciousness (McGinn 1989). McGinn's own conclusion is naturalist, not dualist: he holds the link is a natural property of the brain, closed to our concept formation. The Map borrows the epistemic claim about closure, then argues separately—on its own grounds, not McGinn's—that mystical ineffability may reflect encounter with aspects of reality that physical description cannot capture. Ineffability reports fit that reading without evidencing it, since their cross-cultural agreement is partly supplied by Stace-derived scales. The metaphysical step is the Map's; McGinn would resist it.
+**[[tenets#^dualism|Dualism]]** draws on McGinn's argument that our concepts of the brain, formed through senses geared to a spatial world, cannot reach the property that links brain to consciousness (McGinn 1989). McGinn's own conclusion is naturalist, not dualist: he holds the link is a natural property of the brain, closed to our concept formation. Closure relative to a kind of mind is an epistemic fact about us, neutral between physicalism and dualism. The Map borrows that epistemic claim, then argues elsewhere—on its own grounds, not McGinn's—that mystical ineffability may reflect encounter with aspects of reality that physical description cannot capture. Ineffability reports fit that reading without evidencing it, since their cross-cultural agreement is partly supplied by Stace-derived scales. The metaphysical step is the Map's; McGinn would resist it.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** raises the possibility that the mechanism of consciousness's causal influence is a candidate for adaptive concealment. Von Hippel and Trivers (2011) argue that self-deception evolved to facilitate deceiving others, achieved by dissociating conscious from unconscious processes; extending that logic from social motives to the mind–body interface is the Map's speculation, and their interpersonal rationale does not obviously carry over.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** and **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** have no bearing here: the evidence above concerns what minds can represent, not whether or where consciousness acts on matter.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: if consciousness interacts at quantum boundaries, perhaps conceptual architecture constrains not just what we can think but what physical outcomes we can select among.
-
-**[[tenets#^no-many-worlds|No Many Worlds]]**: under many-worlds, all developmental trajectories are realised and no territory is truly lost. If collapse is real, developmental closure is singular: what one life loses survives on no other branch.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: under many-worlds, every developmental trajectory is realised on some branch, though each successor's losses are as real to that successor; the tenet changes only whether a foreclosed path is realised anywhere. If collapse is real, developmental closure is singular: what one life loses survives on no other branch.
 
 The bootstrapping problem remains: if philosophical intuitions are fitness-shaped, how can we trust reasoning that identifies them as such? Recognising cognitive limits does not require transcending them — it requires mapping them from outside, using tools that operate under different constraints. This is precisely what the [[voids]] framework attempts.
 
@@ -177,3 +175,4 @@ The bootstrapping problem remains: if philosophical intuitions are fitness-shape
 22. Anzures, G., et al. (2012). Brief daily exposures to Asian females reverses perceptual narrowing for Asian faces in Caucasian infants. *Journal of Experimental Child Psychology*, 112(4), 484-495.
 23. Sangrigoli, S., Pallier, C., Argenti, A.-M., Ventureyra, V. A. G., & de Schonen, S. (2005). Reversibility of the other-race effect in face recognition during childhood. *Psychological Science*, 16(6), 440-444.
 24. Coseru, C. (2012). Mind in Indian Buddhist Philosophy. In E. N. Zalta (Ed.), *Stanford Encyclopedia of Philosophy*.
+25. Vlerick, M., & Boudry, M. (2017). Psychological Closure Does Not Entail Cognitive Closure. *Dialectica*, 71(1), 101-115.
