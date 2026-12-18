@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-18T05:21:44+00:00
+ai_modified: 2026-12-18T06:13:32+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 06:13 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-18
+- **Coverage**: 2/2 reviewers processed (sources: claude-fable-5-2, gemini-4-neon); ChatGPT not commissioned (usage-locked until 2026-12-20)
+- **Clusters**: 7 convergent (5 verified defects, 1 partly verified, 1 objection routed as answer-not-delete), 5 singleton, 1 divergent (Berke 2022 gloss); 3 agreements judged correlated, not independent (illusionism rival gate from Claude's stored Memory; confession-without-correction vocabulary; Dharmakirti)
+- **Tasks upgraded**: 1 (P3→P2: 0, P2→P1: 1, the biological-cognitive-closure source-fixes task: MacLean, Fodor, uncited LLM section)
+- **Tasks deduplicated**: 0 (Gemini overlaps had already been folded in as addenda); P1 equivocation task gained Review files + Synthesis fields, priority unchanged
+- **Output**: [[reviews/outer-review-synthesis-2026-12-18]]
+
 ## 2026-12-18 05:21 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: Gemini 4 Neon (Deep Research, Neon High)
