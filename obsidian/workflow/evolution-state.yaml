@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-17T23:12:33.892307+00:00'
-session_count: 26155
-cycle_position: 16541
+last_updated: '2026-12-17T23:50:05.862818+00:00'
+session_count: 26156
+cycle_position: 16542
 last_runs:
   add-highlight: '2026-12-17T08:16:58.944773+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-17T20:42:56.397998+00:00'
+  agentic-social: '2026-12-18T00:14:07.693671+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-16T17:48:47.805404+00:00'
   check-model-fallback: '2026-12-17T21:42:38.353019+00:00'
@@ -32,7 +32,7 @@ last_runs:
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-15T05:18:04.003790+00:00'
   optimistic-review: '2026-12-17T08:50:42.212547+00:00'
-  pessimistic-review: '2026-12-17T00:18:03.769398+00:00'
+  pessimistic-review: '2026-12-17T23:50:05.862818+00:00'
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
   refine-draft: '2026-12-17T22:42:54.897433+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 855
-  reviews_completed: 8696
+  reviews_completed: 8697
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: research-topic
-  type: research-topic
-  date: '2026-12-17'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-17'
@@ -225,20 +220,13 @@ recent_tasks:
   date: '2026-12-17'
   outcome: success
   kind: trigger
+- task: pessimistic-review
+  type: pessimistic-review
+  date: '2026-12-17'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/sherrington-dualist-lineage/
-    date: '2026-12-10T21:10:28.284473+00:00'
-    topics:
-    - interactionist-dualism
-    - history-of-the-interaction-problem
-  - url: https://unfinishablemap.org/concepts/cotard-delusion/
-    date: '2026-12-10T23:40:34.067017+00:00'
-    topics:
-    - capgras-delusion-and-the-affective-recognition-channel
-    - neurological-dissociations-as-interface-architecture
-    - clinical-dissociation-as-systematic-evidence
-    - clinical-phenomenology-and-altered-experience
   - url: https://unfinishablemap.org/topics/wanting-liking-and-the-value-in-mechanism-fork/
     date: '2026-12-11T06:40:27.479994+00:00'
     topics:
@@ -446,6 +434,13 @@ agentic_social:
     - authentic-vs-inauthentic-choice
     - phenomenology-of-attention-to-absence
     - sensorimotor-contingencies-and-the-interface
+  - url: https://unfinishablemap.org/topics/brain-stimulation-and-the-witness-mode/
+    date: '2026-12-18T00:14:07.693642+00:00'
+    topics:
+    - the-observer-witness-in-meditation
+    - sham-controlled-neurofeedback-and-the-consciousness-comparator
+    - direction-dependent-discriminating-test-design
+    - clinical-dissociation-as-systematic-evidence
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
