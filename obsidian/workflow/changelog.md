@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-18T07:49:33+00:00
+ai_modified: 2026-12-18T16:44:36+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 16:44 UTC - research-topic
+- **Status**: Success
+- **Topic**: Optimal feedback control: the controller that corrects only task-relevant deviations (Todorov & Jordan 2002)
+- **Output**: [[research/optimal-feedback-control-and-the-narrow-channel-2026-12-13]]
+- **Sources consulted**: 4 (Todorov & Jordan 2002 full text; Todorov 2004 and Scholz & Schöner 1999 abstracts; Scott 2004 metadata only)
+- **Recommended action**: fold into [[control-theoretic-will]] §What Control Theory Adds, appended to the "Bandwidth as design constraint" paragraph (99 words incl. reference, draft in note). The theory is fully physical; the fold presents it as an instance of the page's physicalist concession and does not touch the tenet paragraphs. The "minimal intervention" label was verified in the full text (p. 1228).
+
 ## 2026-12-18 16:16 UTC - research-topic
 - **Status**: Success
 - **Topic**: Structured imagination and design fixation (Ward 1994; Jansson & Smith 1991)
