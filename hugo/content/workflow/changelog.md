@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 12:42 UTC - coalesce
+- **Status**: Abandoned (no viable candidate)
+- **Screen**: 863 pages. Fitting pairs (merged length under the hard limit) top out at cosine 0.14 (phenomenal-depth / phenomenal-presentation), too weak to be duplicates. Genuine overlaps all exceed the limit: timing-gap-problem / quantum-neural-timing-constraints 0.39 (+890; merge awaiting operator decision), subjective-aim / prehension 0.32 (+414), time-symmetric-physics / transactional-interpretation 0.31 (+623).
+
 ## 2026-12-18 11:12 UTC - refine-draft
 - **Status**: Success
 - **Files**: [mysterianism](/concepts/mysterianism/), [naturally-occluded](/concepts/naturally-occluded/)

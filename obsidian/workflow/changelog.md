@@ -4,6 +4,10 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T07:49:33+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 12:42 UTC - coalesce
+- **Status**: Abandoned (no viable candidate)
+- **Screen**: 863 pages. Fitting pairs (merged length under the hard limit) top out at cosine 0.14 (phenomenal-depth / phenomenal-presentation), too weak to be duplicates. Genuine overlaps all exceed the limit: timing-gap-problem / quantum-neural-timing-constraints 0.39 (+890; merge awaiting operator decision), subjective-aim / prehension 0.32 (+414), time-symmetric-physics / transactional-interpretation 0.31 (+623).
+
 ## 2026-12-18 11:12 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[mysterianism]], [[naturally-occluded]]
