@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-18T16:44:36+00:00
+ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 18:14 UTC - check-links
+- **Status**: Success (baseline holds)
+- **Links**: 424 broken (checker exit 1) = standing baseline 424; sources only research/ (6 pages) and workflow/ (38 pages), all covered by Netlify redirects the dev server cannot apply. Zero broken links from live content sections.
+- **Anchors** (rendered build, checker is fragment-blind): 948 pages in topics/concepts/voids/apex/positions/tenets, 9,863 fragment hrefs (8,802 cross-page), 0 missing target ids. Positive control (injected bogus fragment) detected.
+- **Today's edits**: biological-cognitive-closure, question-formation-void, mysterianism, naturally-occluded, prebiotic-collapse (`#the-completeness-tension` resolves), comparative-consciousness-and-interface-differences (video EYBwy7pjG6w renders) all clean; hugo copies in sync with obsidian.
+- **Fixes**: none needed.
+
 ## 2026-12-18 17:15 UTC - research-topic
 - **Status**: Success
 - **Topic**: Russell's "On the Notion of Cause" and the neo-Russellian challenge to causal powers in physics
