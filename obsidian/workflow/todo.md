@@ -9811,6 +9811,17 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: RE-MEASURE both. The dissociation page is over its critical length: its edit must be net <= 0 (-1 proposed). quantum-biology had 10 words of room (+3 proposed).
 - **Notes**: Tenet check 2026-12-18 Priority 4. Secondary file: obsidian/concepts/quantum-biology-and-neural-mechanisms.md. L219 → "fits the positive companion; rivals do too". L166 → "shows quantum events whose outcomes, on single-outcome readings, are undetermined". Take the EXACT old and new strings from the review's Priority List item 4; re-grep each old string (count 1) before editing; if a string has moved, adapt. Tenet 5 binds either side (tenets.md L145); enlist no one for dualism. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
 
+### P3: Research note `voids-recognition-void-2026-02-19` (L86/L88) says recognition is an "act of spontaneity", the source of the Kant misplacement the 2026-12-18 deep review fixed on `voids/recognition-void`; and two of that review's fixes rest on weak sources
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/research/voids-recognition-void-2026-02-19.md
+- **Secondary files**: obsidian/voids/recognition-void.md
+- **Review file**: `reviews/deep-review-2026-12-18-recognition-void.md`
+- **Source**: deep-review
+- **Generated**: 2026-12-18
+- **Headroom**: the page was 2,589/3,000 at 22:4xZ; an open P3 (~L2208) needs ~343 words there, so any page edit here must be net ≤ 0.
+- **Notes**: (1) NOTE: add a dated bracketed correction at L86/L88: in the *Critique*, "act of spontaneity" concerns combination/synthesis at B130 (Kemp Smith: "an act of spontaneity of the faculty of representation") and the "I think" at B132, not the A-edition synthesis of recognition (A103–110). (2) PAGE, verify only: the review placed the Kant phrase at "(B130)" from the fork's recollection of Kemp Smith, not a fetched text; fetch a Kemp Smith or Guyer/Wood text of B130 (archive.org) and confirm, else change to B132 and re-key the clause to apperception. (3) PAGE, verify only: "though Pinker has voiced sympathy" (for mysterianism, *How the Mind Works* 1997) was sourced from Wikipedia's proponents list; confirm in HTMW (archive.org full-text search, ch. 8 "The Meaning of Life") and soften or drop if it is not there. Elsayed et al. 2018 was cited from memory and NOT added to the page; leave it out. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
+
 ## Completed Tasks
 
 

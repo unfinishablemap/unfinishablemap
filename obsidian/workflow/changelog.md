@@ -4,6 +4,15 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 22:46 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/recognition-void]]
+- **Word count**: 2572 → 2589 (+17; analyze_length, voids hard 3000; ≤2600 kept for the pending misidentification fold)
+- **Critical issues addressed**: 4 (Pinker listed as a mysterianism opponent though he is a sympathiser; Kant's "act of spontaneity" cited to A103-110 instead of B130/B132; Brown & McNeill credited with retrieval prediction; Stanford initials K. → P. K.)
+- **Medium issues addressed**: 4 (Tranel & Damasio n=2 scope; Ellis & Young framed as an account; Stanford "new induction" instead of Laudan's "pessimistic induction"; adversarial-example overclaim softened)
+- **Enhancements made**: 0
+- **Output**: [[reviews/deep-review-2026-12-18-recognition-void]]
+
 ## 2026-12-18 22:12 UTC - refine-draft
 - **Status**: Success
 - **File**: [[psychophysical-laws-bridging-mind-and-matter]]

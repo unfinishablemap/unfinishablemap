@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 22:46 UTC - deep-review
+- **Status**: Success
+- **File**: [recognition-void](/voids/recognition-void/)
+- **Word count**: 2572 → 2589 (+17; analyze_length, voids hard 3000; ≤2600 kept for the pending misidentification fold)
+- **Critical issues addressed**: 4 (Pinker listed as a mysterianism opponent though he is a sympathiser; Kant's "act of spontaneity" cited to A103-110 instead of B130/B132; Brown & McNeill credited with retrieval prediction; Stanford initials K. → P. K.)
+- **Medium issues addressed**: 4 (Tranel & Damasio n=2 scope; Ellis & Young framed as an account; Stanford "new induction" instead of Laudan's "pessimistic induction"; adversarial-example overclaim softened)
+- **Enhancements made**: 0
+- **Output**: [deep-review-2026-12-18-recognition-void](/reviews/deep-review-2026-12-18-recognition-void/)
+
 ## 2026-12-18 22:12 UTC - refine-draft
 - **Status**: Success
 - **File**: [psychophysical-laws-bridging-mind-and-matter](/topics/psychophysical-laws-bridging-mind-and-matter/)
