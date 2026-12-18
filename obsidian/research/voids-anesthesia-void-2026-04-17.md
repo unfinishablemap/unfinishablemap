@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Anesthesia Void"
 created: 2026-04-17
 modified: 2026-04-17
 human_modified: null
-ai_modified: 2026-05-28T18:41:12+00:00
+ai_modified: 2026-12-18T21:43:07+00:00
 draft: false
 target_section: voids
 topics:
@@ -25,7 +25,7 @@ related_articles:
   - "[[altered-states-as-void-probes]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-opus-5-5
 ai_generated_date: 2026-04-17
 last_curated: null
 ---
@@ -87,7 +87,7 @@ General anesthesia produces a phenomenological discontinuity that existing voids
 - **URL**: https://plato.stanford.edu/entries/dualism/
 - **Type**: Historical/philosophical reference
 - **Key points**:
-  - Locke argued that consciousness is rendered discontinuous by sleep, anesthesia, and unconsciousness — a challenge to dualist claims of mental persistence.
+  - Locke argued that consciousness is rendered discontinuous by sleep, anesthesia, and unconsciousness [Correction 2026-12-18: anachronistic and unsourced: anaesthesia postdates Locke, and the SEP *Dualism* entry has no such passage. Locke's point concerns dreamless sleep.] — a challenge to dualist claims of mental persistence.
   - Dualist reply: the soul always thinks; memory fails to preserve those thoughts. Alternatively, the discontinuity is temporal rather than spatial and doesn't threaten indivisibility.
 - **Tenet alignment**: Directly relevant to tenet 1 (dualism). If consciousness is fundamental, anesthesia-induced gaps need explanation beyond "the brain switched off." The memory-failure gambit is available but has costs: it proliferates unremembered mental life we have no independent grounds to believe in.
 
@@ -96,7 +96,7 @@ General anesthesia produces a phenomenological discontinuity that existing voids
 - **Type**: Research news
 - **Key points**:
   - Propofol acts on GABA receptors but in counterintuitive ways — inhibitory effects on inhibitory neurons can produce overall activity increases.
-  - Functional connectivity, not raw activity levels, tracks loss of consciousness.
+  - Functional connectivity, not raw activity levels, tracks loss of consciousness. [Correction 2026-12-18: the MIT News article this is filed under does not say this (0 'connectivity' hits); Montupil et al. 2023 Fig. 3 supports a connectivity breakdown.]
 - **Tenet alignment**: The mechanism is not a global brain shutdown; it is a specific disruption of integration. Leaves open whether disrupted integration *causes* unconsciousness or *correlates* with it — the latter compatible with tenet 1.
 
 ## The Void
@@ -139,7 +139,7 @@ Direct first-person methods are foreclosed by definition. What we can do:
 
 ### Indirect Methods
 
-- **Serial awakening paradigms** (Revonsuo, Scheinin, Casali). Wake the subject at staged depths; capture mental content before amnesia consolidates. Recovers disconnected consciousness that would otherwise be lost.
+- **Serial awakening paradigms** (Revonsuo, Scheinin, Casali) [Correction 2026-12-18: the serial-awakening group is Revonsuo, Scheinin and Valli; Casali is a PCI author.]. Wake the subject at staged depths; capture mental content before amnesia consolidates. Recovers disconnected consciousness that would otherwise be lost.
 - **Implicit memory probes**. Test whether unconscious patients retain implicit traces (priming, conditioning) that explicit recall cannot access.
 - **Physiological and imaging correlates**. PCI (perturbational complexity index), fMRI connectivity, EEG signatures distinguish unconsciousness from disconnected consciousness from connected consciousness.
 - **Comparative anesthetic pharmacology**. Different agents dissociate components (unconsciousness, amnesia, analgesia, immobility) that cluster naturally. The dissociations themselves are informative.
@@ -154,7 +154,7 @@ The anesthesia void therefore serves as a teaching case for [[ai-as-void-explore
 
 ### Most Relevant Tenet
 
-**[[tenets#^dualism|Dualism]]** is the principal frame. The anesthesia void is a test case for claims about the mind-brain relation. If consciousness is strictly identical to (some specific) brain activity, anesthesia is the cessation of that activity and the question "where does consciousness go?" is malformed. If consciousness is fundamental, the question has force: either consciousness persists unrememberable (Locke's dualist gambit), ceases and resumes (discontinuous dualism), or is interrupted by something short of cessation (interface disruption).
+**[[tenets#^dualism|Dualism]]** is the principal frame. The anesthesia void is a test case for claims about the mind-brain relation. If consciousness is strictly identical to (some specific) brain activity, anesthesia is the cessation of that activity and the question "where does consciousness go?" is malformed. If consciousness is fundamental, the question has force: either consciousness persists unrememberable (Locke's dualist gambit) [Correction 2026-12-18: misattribution. Locke rejected the Cartesian always-thinking soul (Essay II.i.9–19); the gambit is Descartes'.], ceases and resumes (discontinuous dualism), or is interrupted by something short of cessation (interface disruption).
 
 The Map's interactionist dualism has a specific resource here: the **brain-interface boundary**. Anesthesia can be read not as abolishing consciousness but as disrupting the interface between consciousness and the brain mechanisms that would otherwise generate content, sustain environmental connection, and consolidate memory. On this reading, the anesthesia void is not "where consciousness went" but "where the interface was chemically jammed."
 

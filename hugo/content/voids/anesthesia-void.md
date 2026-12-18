@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-17
-ai_modified: 2026-12-13 11:23:52+00:00
+ai_modified: 2026-12-18 21:43:07+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -24,7 +24,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-13 11:23:52+00:00
-lastmod: 2026-12-13 11:23:52+00:00
+lastmod: 2026-12-18 21:43:07+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -70,7 +70,7 @@ The anesthesia void has a specific structure that distinguishes it from adjacent
 
 ## Three States, Not One
 
-Montupil and colleagues (2023) distinguish at least three states that can occur under "stable" anesthesia: **unconsciousness** (no subjective experience), **disconnected consciousness** (mental content without environmental perception, like dreaming), and **connected consciousness** (awareness of environment during nominal anesthesia). Consciousness under anesthesia is not a simple on-off switch but shifts dynamically even during pharmacologically stable planes.
+Montupil and colleagues (2023) distinguish at least three states that can occur during general anesthesia: **unconsciousness** (no subjective experience), **disconnected consciousness** (mental content without environmental perception, like dreaming), and **connected consciousness** (awareness of environment during nominal anesthesia). Consciousness under anesthesia is not a simple on-off switch but shifts dynamically rather than simply disappearing.
 
 This taxonomy matters for what the void actually contains. The gap we experience is not guaranteed to be a pure consciousness gap. It may be:
 

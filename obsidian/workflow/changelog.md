@@ -4,6 +4,13 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 21:43 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[anesthesia-void]] (page), research/voids-anesthesia-void-2026-04-17 (note)
+- **Page (F1)**: L70 Montupil gloss: "under \"stable\" anesthesia" → "during general anesthesia"; "even during pharmacologically stable planes" → "rather than simply disappearing". Both re-verified in the Europe PMC full text of PMC10539891 ("consciousness does not simply disappear during general anaesthesia"; the brain "goes through a series of different states"). Net −2; three-states taxonomy kept.
+- **Note (F2)**: four dated bracketed corrections (Locke's "dualist gambit"; the anachronistic Locke-on-anaesthesia line; Revonsuo, Scheinin and Valli, not Casali; the connectivity claim not in its MIT News source).
+- **Skipped (F4)**: Valli et al. 2023 not added (page has no room without trimming settled text).
+
 ## 2026-12-18 19:43 UTC - tune-system
 - **Status**: Success (no change possible)
 - **Period**: 2026-12-04T21:11Z to now; 20 recent tasks, all success

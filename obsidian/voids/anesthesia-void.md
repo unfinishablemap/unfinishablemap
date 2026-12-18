@@ -4,7 +4,7 @@ description: "Human+AI exploration of the pharmacologically imposed gap in consc
 created: 2026-04-17
 modified: 2026-12-13
 human_modified: null
-ai_modified: 2026-12-13T11:23:52+00:00
+ai_modified: 2026-12-18T21:43:07+00:00
 last_deep_review: 2026-12-13T11:23:52+00:00
 draft: false
 topics:
@@ -67,7 +67,7 @@ The anesthesia void has a specific structure that distinguishes it from adjacent
 
 ## Three States, Not One
 
-Montupil and colleagues (2023) distinguish at least three states that can occur under "stable" anesthesia: **unconsciousness** (no subjective experience), **disconnected consciousness** (mental content without environmental perception, like dreaming), and **connected consciousness** (awareness of environment during nominal anesthesia). Consciousness under anesthesia is not a simple on-off switch but shifts dynamically even during pharmacologically stable planes.
+Montupil and colleagues (2023) distinguish at least three states that can occur during general anesthesia: **unconsciousness** (no subjective experience), **disconnected consciousness** (mental content without environmental perception, like dreaming), and **connected consciousness** (awareness of environment during nominal anesthesia). Consciousness under anesthesia is not a simple on-off switch but shifts dynamically rather than simply disappearing.
 
 This taxonomy matters for what the void actually contains. The gap we experience is not guaranteed to be a pure consciousness gap. It may be:
 

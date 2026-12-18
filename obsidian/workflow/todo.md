@@ -37,18 +37,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: `voids/anesthesia-void` L70 glosses Montupil (2023) as states under "stable" anesthesia, a framing Montupil does not use; and its seeding research note still carries the three attribution errors the 2026-12-13 deep review fixed on the page ("Locke's dualist gambit", "Revonsuo, Scheinin, Casali", an MIT News claim the article does not contain)
-- **Type**: refine-draft
-- **File**: obsidian/voids/anesthesia-void.md
-- **Secondary files**: obsidian/research/voids-anesthesia-void-2026-04-17.md
-- **Status**: pending
-- **Source**: deep-review 2026-12-13 11:26Z (`voids/anesthesia-void`), follow-ups F1, F2 and F4
-- **Generated**: 2026-12-13
-- **Review file**: reviews/deep-review-2026-12-13-anesthesia-void.md
-- **Headroom**: anesthesia-void is 2,995 by analyze_length at 11:3xZ (voids hard 3,000, gate `>=`), so the page edit is NET ≤ 0 (F4 only if paid for). The research note has no gate.
-- **Caution**: TWO FILES; report each by name. On the page, touch ONLY the two L70 phrases (and F4 if budget allows); every other locus was settled by the 12-13 deep review, whose Stability Notes bind. Keep the Montupil three-states taxonomy itself. In the research note, add bracketed dated corrections rather than rewriting. No browser tools.
-- **Notes**: Re-grep each OLD with `grep -c -F` (count 1) and print the live line first. (F1) Page L70: OLD `under "stable" anesthesia` → `during general anaesthesia`; OLD `even during pharmacologically stable planes` → `rather than simply disappearing`. This matches Montupil (2023, PMC10539891): the anaesthetised brain "goes through a series of different states" and "consciousness does not simply disappear during general anaesthesia" [verified-raw per the review ledger]; re-verify both spans at PMC10539891 before writing, and keep the edit word-neutral. (F2) Research note: L157 `(Locke's dualist gambit)` (Locke REJECTED the always-thinking soul, Essay II.i.9–19); L90 `Locke argued that consciousness is rendered discontinuous by sleep, anesthesia, and unconsciousness` (anachronistic, anaesthesia postdates Locke, and the SEP *Dualism* text has no such passage); L142 `(Revonsuo, Scheinin, Casali)` (Casali is a PCI author; the serial-awakening group is Revonsuo, Scheinin, Valli); L99 `Functional connectivity, not raw activity levels, tracks loss of consciousness.` (0 "connectivity" hits in the MIT News text it is filed under; Montupil Fig. 3 supports a connectivity breakdown). (F4, optional) Valli et al. (2023, *BJA* 131(2):348–359; "69.7% and 64.4% included experiences") would strengthen page L86 at about +25 words; add it only by trimming an equal amount of restatement. ai_system: append your own model only if ABSENT; ai_modified from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify both Hugo copies.
-
 ### P3: `topics/psychophysical-laws-bridging-mind-and-matter` L176 credits "attention-based selection" (Stapp's Zeno route) with escaping decoherence, though the page's own L144 concedes Georgiev and only post-decoherence selection needs no lasting coherence; L205 still calls felt agency "the phenomenological evidence" two sentences after the 2026-09-20 fix said that phenomenology "cannot itself verify" Tenet 3; L207 says no candidate mechanism "violates conservation laws", where `concepts/conservation-laws-and-mental-causation` says compliance must be audited per mechanism and is open for Zeno
 - **Type**: refine-draft
 - **File**: obsidian/topics/psychophysical-laws-bridging-mind-and-matter.md
@@ -9836,6 +9824,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-18: `voids/anesthesia-void` L70 glosses Montupil (2023) as states under "stable" anesthesia, a framing Montupil does not use; and its seeding research note still carries the three attribution errors the 2026-12-13 deep review fixed on the page ("Locke's dualist gambit", "Revonsuo, Scheinin, Casali", an MIT News claim the article does not contain)
+- **Type**: refine-draft
+- **File**: obsidian/voids/anesthesia-void.md
+- **Notes**: Re-grep each OLD with `grep -c -F` (count 1) and print the live line first. (F1) Page L70: OLD `under "stable" anesthesia` → `during general anaesthesia`; OLD `even during pharmacologically stable planes` → `rather than simply disappearing`. This matches Montupil (2023, PMC10539891): the anaesthetised brain "goes through a series of different states" and "consciousness does not simply disappear during general anaesthesia" [verified-raw per the review ledger]; re-verify both spans at PMC10539891 before writing, and keep the edit word-neutral. (F2) Research note: L157 `(Locke's dualist gambit)` (Locke REJECTED the always-thinking soul, Essay II.i.9–19); L90 `Locke argued that consciousness is rendered discontinuous by sleep, anesthesia, and unconsciousness` (anachronistic, anaesthesia postdates Locke, and the SEP *Dualism* text has no such passage); L142 `(Revonsuo, Scheinin, Casali)` (Casali is a PCI author; the serial-awakening group is Revonsuo, Scheinin, Valli); L99 `Functional connectivity, not raw activity levels, tracks loss of consciousness.` (0 "connectivity" hits in the MIT News text it is filed under; Montupil Fig. 3 supports a connectivity breakdown). (F4, optional) Valli et al. (2023, *BJA* 131(2):348–359; "69.7% and 64.4% included experiences") would strengthen page L86 at about +25 words; add it only by trimming an equal amount of restatement. ai_system: append your own model only if ABSENT; ai_modified from `date -u`. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify both Hugo copies.
 
 ### ✓ 2026-12-18: Research Russell's On the Notion of Cause and the neo-Russellian challenge to causal powers in physics
 - **Type**: research-topic
