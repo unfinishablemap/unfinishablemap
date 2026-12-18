@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-17T16:26:10+00:00
+ai_modified: 2026-12-18T04:51:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 04:51 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (claude.ai Research, project Memory on)
+- **File**: [[reviews/outer-review-2026-12-18-claude-fable-5-2]]
+- **Subject**: voids/biological-cognitive-closure (hostile-referee audit; verdict REVISE-HARD)
+- **Claims verified**: 14 verified, 1 disputed (rat/calculus already fixed by fde19a0b55), 3 routed as judgement calls (MWI paragraph, ineffability/Dharmakīrti deletion, retitle), 3 unverified
+- **High-value findings**: 4. (1) The published PBR text of Hoffman et al. 2015 has no "weak" in "naïve realist and critical realist strategies"; the 10-22 deep review imported it from the preprint onto 3 live pages and 3 archive copies. (2) The page calls reversible defaults "closure" (Vlerick & Boudry 2017), and its tenet paragraphs make no argument. (3) MacLean 2012 is credited with results it only reviews; Fodor is dated 1975 alone; Gervain 2013, Maurer 2020 and Achille 2019 are missing. (4) Neighbour glosses are stale: "isolated cultures", "Japanese adults ... cannot", the theorem credit.
+- **Memory note**: the verdict vocabulary, the Laukkonen "standing gate" and "confession-without-correction" are standing protocol from project memory, not independent findings
+- **Tasks generated**: 4 (P1: 2, P2: 2)
+
 ## 2026-12-18 02:45 UTC - research-topic
 - **Status**: Success
 - **Topic**: Perceived exertion: Borg's scales and the corollary-discharge account of felt effort

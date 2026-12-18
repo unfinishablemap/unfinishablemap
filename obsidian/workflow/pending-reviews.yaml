@@ -198,9 +198,9 @@
   commissioned_at: '2026-12-18T03:14:22.313958+00:00'
   prompt_summary: Hostile-referee audit of voids/biological-cognitive-closure
   target_filename: outer-review-2026-12-18-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-18T04:44:04.792558+00:00'
   failure_reason: null
   prompt_text: 'Act as a hostile but fair referee. Please audit the article https://unfinishablemap.org/voids/biological-cognitive-closure/
     on The Unfinishable Map (site root https://unfinishablemap.org), last substantively
