@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 10:16 UTC - deep-review
+- **Status**: Success
+- **File**: [mapping-mind-space](/voids/mapping-mind-space/)
+- **Word count**: 2,994 -> 2,988 (-6; analyze_length, voids hard 3,000)
+- **Critical issues addressed**: 7 (Schwitzgebel credence inverted: 5% dualism per final-MS footnote, not "even odds"; Abbott: the grandson formulates 3^3, so the question is askable, now quoted; Shanahan 2010 credited with 2018 Edge range and "extraterrestrial" moved to Sloman, reverted to the sources' own scopes; Lacalli "requiring" -> modelling assumption; Arsiwalla et al. six authors, pp. 79-102; Fleming & Shea hedge restored and the functionalist inference separated from them; three-kinds-of-void gloss reframed as the materialist reply)
+- **Medium issues addressed**: 4 (McGinn "two give a bearing" marked as the Map's; Carr duplicate tail cut; "almost certainly incomplete" -> "incomplete by construction"; filler tenet-intro line cut)
+- **Engagements**: functionalist/representationalist quality-space: Mode Three; profiling programme: Mode Three
+- **Output**: [deep-review-2026-12-18-mapping-mind-space](/reviews/deep-review-2026-12-18-mapping-mind-space/)
 ## 2026-12-18 09:44 UTC - refine-draft
 - **Status**: Success
 - **File**: [biological-cognitive-closure](/voids/biological-cognitive-closure/)

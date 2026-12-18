@@ -9760,6 +9760,18 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Coordination**: the open P3 on `concepts/counterfactual-reasoning` (threshold misattribution + five pipes) also edits this void; if it has already added the modal-epistemology link, skip that part here.
 - **Notes**: Williamson 2016 is [abstract] only: paraphrase the abstract, quote nothing else, and give the full reference (Kind & Kung eds., *Knowledge Through Imagination*, OUP). The sentence noting that the counterfactual route constrains the zombie argument must cut both ways (Tenet 5) and must not make the void support a tenet (P-V3). Use the review's text and anchor (`grep -c -F` = 1). MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify the Hugo copy. No browser tools. No commit.
 
+### P3: The source defects fixed on `voids/mapping-mind-space` on 2026-12-18 survive in its archived predecessor and three research notes: Shanahan's 2018 Edge wording credited to his 2010 book, Arsiwalla et al. 2023 given as two authors with page "9" (and once as *Minds and Machines* 2024), Lacalli tagged as supporting dualism despite "there is no implied dualism", and a Shanahan year error
+- **Type**: refine-draft
+- **File**: archive/voids/mind-space-void.md
+- **Secondary files**: obsidian/research/voids-mind-space-void-2026-02-23.md, obsidian/research/voids-dimensionality-void-2026-03-23.md, obsidian/research/alien-minds-void-explorers-2026-01-31.md
+- **Status**: pending
+- **Source**: deep-review 2026-12-18 10:2xZ (`voids/mapping-mind-space`), follow-ups; driver confirmed the Schwitzgebel credence footnote in the 2022-06-22 manuscript ("5% dualism")
+- **Generated**: 2026-12-18
+- **Review file**: reviews/deep-review-2026-12-18-mapping-mind-space.md
+- **Headroom**: no length gate on archive pages or research notes.
+- **Caution**: FOUR FILES; report each by name. Archive page: minimal factual replacements, keep the archive notice. Research notes: bracketed dated corrections `[Correction 2026-12-18: ...]` beside the original text. Do NOT edit `voids/mapping-mind-space` (2,988/3,000). No browser tools.
+- **Notes**: Use the review's follow-up strings (re-grep each, `grep -c -F` = 1, print the live line first): archive L45 Shanahan "extraterrestrial … possible but have never existed" (that wording is Shanahan's 2018 Edge essay; the 2010 book's scope is "the whole space of possible minds in which humans and other animals are included"); archive L63 "Arsiwalla and Verschure (2023)" → "Arsiwalla and colleagues (2023)"; archive L118 and research note L221 reference → *NeuroSci* 4(2), 79–102, 2023, six authors (Crossref); research note L76 "(2017/2024)"; research note L43–52 Edge quote attributed to the 2010 book; dimensionality note L73–80 Lacalli "Supports Dualism" (his abstract: "there is no implied dualism") and L67–69 the Jolly & Chang gloss; alien-minds note L273 "Shanahan, M. (2015)" → 2018. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo copies. No commit.
+
 ## Completed Tasks
 
 
