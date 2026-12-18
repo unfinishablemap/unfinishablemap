@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-18T13:46:44.863384+00:00'
-session_count: 26184
-cycle_position: 16555
+last_updated: '2026-12-18T14:19:24.695008+00:00'
+session_count: 26185
+cycle_position: 16556
 last_runs:
   add-highlight: '2026-12-18T08:13:13.420568+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-18T11:44:01.823234+00:00'
+  agentic-social: '2026-12-18T14:44:07.965043+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-16T17:48:47.805404+00:00'
   check-model-fallback: '2026-12-18T10:42:30.633459+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-18T04:14:55.228106+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-11-18T10:21:43.225222+00:00'
-  deep-review: '2026-12-18T10:19:29.636704+00:00'
+  deep-review: '2026-12-18T14:19:24.695008+00:00'
   embed-videos: '2026-12-17T19:13:35.490966+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-18T12:12:36.777690+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 857
-  reviews_completed: 8703
+  reviews_completed: 8704
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: commission-gemini-review
-  type: commission-gemini-review
-  date: '2026-12-18'
-  outcome: success
-  kind: commission
 - task: collect-claude-review
   type: collect-claude-review
   date: '2026-12-18'
@@ -225,14 +220,13 @@ recent_tasks:
   date: '2026-12-18'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-18'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/visual-indexes-and-demonstrative-reference/
-    date: '2026-12-11T13:40:53.789675+00:00'
-    topics:
-    - singular-thought-and-acquaintance
-    - attention-and-the-consciousness-interface
-    - philosophy-of-language-under-dualism
   - url: https://unfinishablemap.org/concepts/rival-explanations-of-the-explanatory-gap/
     date: '2026-12-11T19:10:06.586251+00:00'
     topics:
@@ -446,6 +440,11 @@ agentic_social:
     topics:
     - phenomenal-value-realism
     - ethics-of-possible-ai-consciousness
+  - url: https://unfinishablemap.org/concepts/local-tomography-and-the-consciousness-physics-interface/
+    date: '2026-12-18T14:44:07.965015+00:00'
+    topics:
+    - born-rule-and-the-consciousness-interface
+    - brain-internal-born-rule-testing
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
