@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 09:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [biological-cognitive-closure](/voids/biological-cognitive-closure/)
+- **Task**: P1 source fixes (outer reviews 2026-12-18 claude-fable-5-2 + gemini-4-neon; synthesis 2026-12-18)
+- **Length**: 2,905 -> 2,989 (analyze_length; voids hard 3,000, gate >=)
+- **Changes**: (1) MacLean: India/Tibetan/Chinese M-scale results now "as reviewed by MacLean et al. 2012" (second Stace use kept). (2) Fodor: "In *The Language of Thought*, Jerry Fodor (1975) argued that all lexical concepts, not just a few like RED, are innate" -> "Jerry Fodor (1975, 1981) argued that virtually all lexical concepts are innate"; conditional kept, plus clause "Fodor (2008) later held that unlearned concepts need not be innate"; refs 26 (Fodor 1981, RePresentations) and 27 (LOT 2, 2008) added. (3) Chomsky: problems/mysteries distinction now cites Chomsky 1975 (ref 28, Reflections on Language, Pantheon); rat prime-maze marked "Chomsky's illustration (not a reported experiment)". (5) Synesthesia: added "synesthetes outperform controls on non-native discriminations (Maurer et al. 2020)", ref 30; dropped the duplicate hedge "suggestive but not established" (sentence keeps "contested" and "may"). (6) LLM: "they do not undergo critical-period pruning" -> "they undergo no biological pruning, though training shows critical periods (Achille et al. 2017)", ref 29 (arXiv:1711.08856). Funded by trimming the LLM opening ("forming statistical clusters that organise processing") and "would then".
+- **Skipped**: (4) Gervain et al. 2013 valproate falsifier: about 30 words with reference, no headroom left after (1)-(3), (5), (6). Optional Margolis & Laurence 2011 rebuttal cite and Gemini's LLM-section clause also skipped for room.
+- **Metadata checks**: Crossref confirmed Gervain 2013, Maurer 2020, LOT 2 (OUP 2008); arXiv API confirmed Achille/Rovere/Soatto 1711.08856; Open Library confirmed Reflections on Language 1975 Pantheon and RePresentations MIT Press (books not in Crossref).
+- **Published**: yes
 ## 2026-12-18 09:13 UTC - refine-draft
 - **Status**: Success
 - **File**: [biological-cognitive-closure](/voids/biological-cognitive-closure/)

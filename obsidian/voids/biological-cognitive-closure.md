@@ -4,7 +4,7 @@ description: "Human cognitive limits have biological origins: evolution selects 
 created: 2026-01-24
 modified: 2026-12-18
 human_modified: null
-ai_modified: 2026-12-18T09:13:21+00:00
+ai_modified: 2026-12-18T09:44:14+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -60,13 +60,13 @@ The voids framework distinguishes three categories: the Unexplored (merely uncha
 
 Convergence across cultures provides evidence. If people raised in very different traditions nonetheless fail to grasp the same things, the limits may be built into cognitive architecture. This mirrors convergent evolution — wings arising independently in birds, bats, and insects reveal aerodynamic constraints — except that human cultures are never fully independent, so contact can mimic convergence (see Caveats below).
 
-Chomsky (2014) states the principle for any organism: "The endowment that yields scope also establishes limits." He adds that the "new mysterianism" "is misnamed. It should be called 'truism'". He distinguishes "problems" (solvable given human cognition) from "mysteries" (outside human cognitive reach). If such limits stem from shared biology, they should appear in every culture.
+Chomsky (2014) states the principle for any organism: "The endowment that yields scope also establishes limits." He adds that the "new mysterianism" "is misnamed. It should be called 'truism'". He distinguishes "problems" (solvable given human cognition) from "mysteries" (outside human cognitive reach; Chomsky 1975). If such limits stem from shared biology, they should appear in every culture.
 
 ## Evidence for Convergent Limits
 
 The **bias blind spot** — seeing bias in others but not oneself — begins in childhood and appears across cultures (Pronin & Hazel 2023). Higher cognitive ability does not shrink it; if anything, the blind spot is larger in people of higher ability (West et al. 2012). Instruction can dent it: participants taught how non-conscious processes guide judgment stopped denying their relative susceptibility to bias (Pronin & Kugler 2007), so it marks a default of self-perception rather than a sealed limit. The phenomenology is distinctive: persistent clarity about *others'* distortions while discounting one's own.
 
-**Mystical ineffability** shows partly consistent cross-cultural structure. Hood's Mysticism Scale kept its three-factor pattern in American samples and an Iranian Muslim sample, where ineffability proved at least as much introvertive as interpretive (Hood et al. 2001), but Christian, Muslim and Hindu samples in India and Tibetan and Chinese Buddhist samples fitted alternative structures better (MacLean et al. 2012). The scale was built on Stace's typology (MacLean et al. 2012), so agreement on it is partly supplied by the instrument: it shows how respondents answer Stace's questions and cannot show a shared core beyond them. Ineffability connects to the [[edge-states-and-void-probes|phenomenology of the edge]].
+**Mystical ineffability** shows partly consistent cross-cultural structure. Hood's Mysticism Scale kept its three-factor pattern in American samples and an Iranian Muslim sample, where ineffability proved at least as much introvertive as interpretive (Hood et al. 2001), but Christian, Muslim and Hindu samples in India and Tibetan and Chinese Buddhist samples fitted alternative structures better (as reviewed by MacLean et al. 2012). The scale was built on Stace's typology (MacLean et al. 2012), so agreement on it is partly supplied by the instrument: it shows how respondents answer Stace's questions and cannot show a shared core beyond them. Ineffability connects to the [[edge-states-and-void-probes|phenomenology of the edge]].
 
 The [[hard-problem-of-consciousness|hard problem]] has analogues outside the modern West: Dharmakīrti, for instance, rejected the physicalist claim that consciousness arises from the four elements (Coseru 2012). Persistent difficulty across traditions is compatible with genuine [[mysterianism|cognitive closure]], but McGinn himself calls longstanding failure "suggestive, but scarcely conclusive" (McGinn 1989, p. 354), the traditions were not isolated, and the problem's modern framing is Western, so this convergence is weaker evidence.
 
@@ -74,9 +74,9 @@ The [[hard-problem-of-consciousness|hard problem]] has analogues outside the mod
 
 Some limits are architectural — fixed by cognitive design, present from birth, constraining which conceptual primitives are available.
 
-In *The Language of Thought*, Jerry Fodor (1975) argued that all lexical concepts, not just a few like RED, are innate: learning a concept requires hypothesis-testing using that very concept, creating vicious circularity. Experience triggers such concepts without teaching them. Complex concepts can be assembled from primitives, but the primitives themselves cannot be learned. If even partially correct, our concept space is bounded at birth.
+Jerry Fodor (1975, 1981) argued that virtually all lexical concepts are innate: learning a concept requires hypothesis-testing using that very concept, creating vicious circularity. Experience triggers such concepts without teaching them. Complex concepts can be assembled from primitives, but the primitives themselves cannot be learned. If even partially correct, our concept space is bounded at birth; Fodor (2008) later held that unlearned concepts need not be innate.
 
-The space of *possible* concepts almost certainly exceeds the space of *human-accessible* concepts, just as possible colours exceed what human eyes detect. The [[creative-aesthetic-void|imagination void]] illustrates this: asking someone to imagine a new primary colour yields recombination of known colours, suggesting a fixed alphabet of phenomenal primitives. Chomsky's cross-species example makes it vivid: rats cannot run prime-number mazes "no matter how much training they receive" (Chomsky 2014). The limitation is not insufficient intelligence within mathematics but absence of the conceptual domain entirely.
+The space of *possible* concepts almost certainly exceeds the space of *human-accessible* concepts, just as possible colours exceed what human eyes detect. The [[creative-aesthetic-void|imagination void]] illustrates this: asking someone to imagine a new primary colour yields recombination of known colours, suggesting a fixed alphabet of phenomenal primitives. Chomsky's illustration (not a reported experiment) makes it vivid: rats cannot run prime-number mazes "no matter how much training they receive" (Chomsky 2014). The limitation is not insufficient intelligence within mathematics but absence of the conceptual domain entirely.
 
 ## Why Limits Are Adaptive
 
@@ -94,7 +94,7 @@ The FBT theorem addresses perception, but adaptive limits extend further. Gigere
 
 Cognitive maturation involves systematic tradeoffs — the [[consciousness-interface-development|developmental trajectory of the consciousness-interface]] maps both what is gained and what is foreclosed.
 
-**Phoneme discrimination**: Young infants discriminate many speech contrasts their language does not use; by 10-12 months this narrows toward native-language contrasts. Japanese infants' discrimination of English /r/ and /l/ declines between 6-8 and 10-12 months (Kuhl et al. 2006), and Japanese adults improve on it only moderately with training (Lively et al. 1993). **Cross-race face recognition**: At three months, Caucasian infants recognised faces from all four racial groups tested; by nine months, only own-race faces (Kelly et al. 2007). **Synesthetic perception**: Infant brains show higher cross-sensory connectivity than adult brains. On the contested neonatal-synesthesia hypothesis — suggestive but not established — adult synesthetes may retain access to perceptual territory most people would then lose through pruning.
+**Phoneme discrimination**: Young infants discriminate many speech contrasts their language does not use; by 10-12 months this narrows toward native-language contrasts. Japanese infants' discrimination of English /r/ and /l/ declines between 6-8 and 10-12 months (Kuhl et al. 2006), and Japanese adults improve on it only moderately with training (Lively et al. 1993). **Cross-race face recognition**: At three months, Caucasian infants recognised faces from all four racial groups tested; by nine months, only own-race faces (Kelly et al. 2007). **Synesthetic perception**: Infant brains show higher cross-sensory connectivity than adult brains. On the contested neonatal-synesthesia hypothesis, adult synesthetes may retain access to perceptual territory most people lose through pruning, and synesthetes outperform controls on non-native discriminations (Maurer et al. 2020).
 
 The narrowing has a physical substrate, though it is reduced plasticity, sometimes reopenable (see Caveats), not sealed closure. Perineuronal nets encapsulate neurons, stabilising mature circuits and restricting plasticity (Pizzorusso et al. 2002). In prefrontal cortex, childhood dendritic-spine density runs two to three times adult levels, and spine elimination continues through the third decade of life, which Petanjek et al. (2011) call "an extraordinarily long phase of developmental reorganization". Gopnik (2020) characterises childhood as a solution to explore-exploit tensions: children search broadly while adults optimise within narrowed domains.
 
@@ -110,7 +110,7 @@ The biological analysis grounds the Map's fourth void category — *[[naturally-
 
 ## The LLM Dimension Gap
 
-LLMs operate in embedding spaces of thousands of mathematical dimensions, forming statistical clusters that organise processing. Some correspond to human concepts; others may have no human-graspable analog. Their representations are shaped by statistical regularities in text, not survival needs, and they do not undergo critical-period pruning.
+LLMs organise processing in embedding spaces of thousands of dimensions. Some correspond to human concepts; others may have no human-graspable analog. Their representations are shaped by statistical regularities in text, not survival needs, and they undergo no biological pruning, though training shows critical periods (Achille et al. 2017).
 
 Even if LLMs form representations outside human concept space, communication may be impossible — describing a genuinely novel concept requires concepts the listener possesses. The [[non-human-minds-as-void-explorers|non-human-minds-as-void-explorers]] framework extends here, with the caution that page records: AI has no evolutionary history of its own, but training on human text passes many human blind spots on. A blind spot AI shares may therefore be inherited rather than architectural; where AI sees what all human cultures miss, the limits may be adaptively maintained.
 
@@ -176,3 +176,8 @@ The bootstrapping problem remains: if philosophical intuitions are fitness-shape
 23. Sangrigoli, S., Pallier, C., Argenti, A.-M., Ventureyra, V. A. G., & de Schonen, S. (2005). Reversibility of the other-race effect in face recognition during childhood. *Psychological Science*, 16(6), 440-444.
 24. Coseru, C. (2012). Mind in Indian Buddhist Philosophy. In E. N. Zalta (Ed.), *Stanford Encyclopedia of Philosophy*.
 25. Vlerick, M., & Boudry, M. (2017). Psychological Closure Does Not Entail Cognitive Closure. *Dialectica*, 71(1), 101-115.
+26. Fodor, J. A. (1981). The present status of the innateness controversy. *RePresentations*. MIT Press.
+27. Fodor, J. A. (2008). *LOT 2: The Language of Thought Revisited*. Oxford University Press.
+28. Chomsky, N. (1975). *Reflections on Language*. Pantheon.
+29. Achille, A., Rovere, M., & Soatto, S. (2017). Critical Learning Periods in Deep Neural Networks. arXiv:1711.08856.
+30. Maurer, D., et al. (2020). Reduced perceptual narrowing in synesthesia. *PNAS*, 117(18), 10089-10096.
