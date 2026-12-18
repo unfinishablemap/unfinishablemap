@@ -2,9 +2,9 @@
 title: "Psychophysical Laws: Bridging Mind and Matter"
 description: "If consciousness is distinct, laws must bridge mind and matter. Chalmers frames the upward leg; downward-selection candidates are not yet fully specified."
 created: 2026-01-26
-modified: 2026-11-11
+modified: 2026-12-18
 human_modified:
-ai_modified: 2026-11-11T20:04:15+00:00
+ai_modified: 2026-12-18T22:12:42+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -173,7 +173,7 @@ Any quantum approach faces the objection that warm biological systems destroy qu
 
 **Decoherence doesn't solve the measurement problem.** Even after preferred bases are selected through environmental interaction, something must determine *which* outcome occurs. Physics provides probability distributions without explaining why *this* particular result actualizes. That gap remains.
 
-The decoherence objection assumes psychophysical laws require sustained macroscopic superposition. Attention-based selection requires only that consciousness affect which questions get asked and how often—not that it maintain long-lived coherence.
+The decoherence objection assumes psychophysical laws require sustained macroscopic superposition. [[post-decoherence-selection|Post-decoherence selection]], the Map's leading candidate, requires only that consciousness settle which outcome becomes actual from the mixture decoherence leaves—not that it maintain long-lived coherence. Stapp's reply that his Zeno model also works on the already-decohered state leaves open whether it changes the brain's statistics ([[process-1-specification-problem]]).
 
 ## The Specification Problem
 
@@ -202,9 +202,9 @@ The psychophysical laws framework is where the Map's [[tenets]] become theoretic
 
 **[[tenets#^dualism|Dualism]]** requires psychophysical laws by definition. If consciousness is ontologically distinct from physics, something must specify how they relate. Where Chalmers provides philosophical foundation, the Map develops operational specification—particularly the downward direction Chalmers leaves open.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** requires downward selection laws, not merely upward supervenience. The tenet is a philosophical commitment supported by self-stultification and indirect evidence, and consonant with the phenomenology of agency—the experienced reality that intention affects action, that effort affects outcome—though that phenomenology cannot itself verify it. The candidate mechanisms surveyed here represent early attempts to locate where in physics this influence operates. None yet meets the full specification threshold. Stapp's model is the most detailed but faces the decoherence objection; the others remain less developed. The Map holds that the absence of a vindicated mechanism does not refute the phenomenological evidence any more than the absence of a mechanism for gravity refuted falling objects before Newton. But honesty requires acknowledging that the tenet's empirical credibility depends on whether future work can achieve mechanistic specificity.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** requires downward selection laws, not merely upward supervenience. The tenet is a philosophical commitment supported by self-stultification and indirect evidence, and consonant with the phenomenology of agency—the experienced reality that intention affects action, that effort affects outcome—though that phenomenology cannot itself verify it. The candidate mechanisms surveyed here represent early attempts to locate where in physics this influence operates. None yet meets the full specification threshold. Stapp's model is the most detailed but faces the decoherence objection; the others remain less developed. The Map holds that the absence of a vindicated mechanism does not by itself refute the tenet, any more than the lack of a mechanism for gravity refuted Newton's law. But honesty requires acknowledging that the tenet's empirical credibility depends on whether future work can achieve mechanistic specificity.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** is reflected in the candidate mechanisms. Each proposes *biasing* quantum outcomes rather than overriding physical law. Stapp modulates observation frequency; Eccles modulates tunneling probability; none injects energy or violates [[conservation-laws-and-mental-causation|conservation laws]].
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** is reflected in the candidate mechanisms. Each proposes *biasing* quantum outcomes rather than overriding physical law. Stapp modulates observation frequency; Eccles modulates tunneling probability. Neither is designed to inject energy, but [[conservation-laws-and-mental-causation|conservation compliance]] must be audited mechanism by mechanism, and for Stapp's Zeno model, whose repeated measurement acts on a thermally coupled brain, that audit is open.
 
 **[[tenets#^no-many-worlds|No Many Worlds]]** makes selection mechanisms meaningful. If all quantum outcomes actualize in parallel branches, coupling mechanisms have nothing to couple *to*. The mechanisms assume genuine collapse: consciousness selects one outcome while alternatives are precluded. Chalmers and McQueen's super-resistance principle also assumes collapse is real—consciousness resisting superposition makes sense only if superpositions genuinely collapse rather than branching. However, Chalmers and McQueen retain sympathy for Many-Worlds; the Map commits to genuine collapse.
 

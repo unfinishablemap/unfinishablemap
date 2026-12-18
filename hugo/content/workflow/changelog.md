@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 22:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [psychophysical-laws-bridging-mind-and-matter](/topics/psychophysical-laws-bridging-mind-and-matter/)
+- **Changes** (optimistic 2026-12-13 Priority 1; strings applied as specified):
+  - 1a, Decoherence Challenge: "attention-based selection" no longer credited with escaping decoherence; post-decoherence selection named as the Map's leading candidate; Stapp's decohered-state reply left OPEN, linked to [process-1-specification-problem](/concepts/process-1-specification-problem/).
+  - 1b, Bidirectional Interaction: "the phenomenological evidence" → "the tenet" (the paragraph already says phenomenology cannot verify Tenet 3).
+  - 1c, Minimal Quantum Interaction: "none injects energy or violates conservation laws" → conservation compliance audited mechanism by mechanism, open for Stapp's Zeno model (matches [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/)).
+- **Guarded lines untouched**: L88, L142, L146, L172, L191, L211, L219.
+
 ## 2026-12-18 21:43 UTC - refine-draft
 - **Status**: Success
 - **Files**: [anesthesia-void](/voids/anesthesia-void/) (page), research/voids-anesthesia-void-2026-04-17 (note)
