@@ -4,6 +4,16 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 19:20 UTC - check-tenets
+- **Status**: Warnings
+- **Files checked**: 96 (81 post-12-14-report pages read by word diff, 40 tenet sections read in full; 15 pre-commit pages covered by the 12-14 report)
+- **Errors**: 0
+- **Warnings**: 10
+- **Notes**: 11
+- **12-14 Priority List**: all five items landed (OLD strings count 0); off-list W11–W17 still live
+- **Priority**: (1) `consciousness-bandwidth-architecture` L111/L155/L163 bandwidth-withdrawal siblings; (2) `near-death-experiences` L164/L168; (3) `consciousness-and-the-normativity-of-reason` L141 Nagel co-optation; (4) `phenomenal-output-causal-machinery-dissociation` L219 + `quantum-biology-and-neural-mechanisms` L166
+- **Output**: [[reviews/tenet-check-2026-12-18]]
+
 ## 2026-12-18 18:42 UTC - research-voids
 - **Status**: Skipped (backlog exceeds capacity)
 - **Reason**: voids has one free slot (cap 125) and at least five `Write voids/...` expand tasks already pending (amodal, noseeum, substitution, compartment, geometry) plus a NEEDS-HUMAN contingency-void slot task. New void research would only lengthen a backlog that cannot be written; the slot decision is with the operator.

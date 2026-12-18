@@ -9796,6 +9796,46 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Coordination**: a blocked NEEDS-HUMAN task owns L41/L59/L75/L79 on this page: touch none of them. Do not edit L83/L87 either (the fold only points to them).
 - **Notes**: Fold the drafted paragraph and references from `research/neo-russellian-challenge-to-causal-powers-2026-12-13` as a new paragraph after the L71 paragraph, before `## Relation to Site Perspective`. Driver re-checked 17:2xZ: Norton's "derivative reality" and "no causes and effects in science" are verbatim in the author's *Philosophers' Imprint* PDF; Russell's p. 1 quotation was read by the fork in the archive.org scan. Cite Norton 2003 (*Philosophers' Imprint* 3(4)), the version read. Do NOT quote Hitchcock 2007 (only its abstract's first line was read). Keep both directions: the challenge weakens the exclusion argument's sufficient-physical-cause premise AND the page's own continuity claim; "weakens", never "defeats". The Map denies physical causal sufficiency; never write that it rejects the exclusion principle. Do not use Russell p. 25 ("sets of volitions") as support for dualism. Enlist no one for dualism; Tenet 5 binds either side. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
 
+### P3: `concepts/consciousness-bandwidth-architecture` still claims the bandwidth asymmetry as an interactionist prediction (L111, L155) and gives Occam a one-way reading (L163), after `bandwidth-of-consciousness` L165 withdrew the argument as favouring evidence
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/concepts/consciousness-bandwidth-architecture.md
+- **Review file**: `reviews/tenet-check-2026-12-18.md`
+- **Source**: check-tenets
+- **Generated**: 2026-12-18
+- **Headroom**: RE-MEASURE: about 6 words of room at 19:2xZ; the three edits net -6, so stay net <= 0.
+- **Notes**: Tenet check 2026-12-18 Priority 1. L111 "functions as a prediction" → accommodation, not a discriminating prediction; L155 "predicts more naturally" → fits without showing identity theories cannot absorb it; L163 replace the one-way Occam sentence (it contradicts L155) with one saying simplicity cuts both ways. Take the EXACT old and new strings from the review's Priority List item 1; re-grep each old string (count 1) before editing; if a string has moved, adapt. Tenet 5 binds either side (tenets.md L145); enlist no one for dualism. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
+
+### P3: `concepts/near-death-experiences` L164 still lists "veridical perception cases" as resisting dismissal after the page concedes controlled tests found no confirmed hits; L168 reads Tenet 4 off "haecceitistic certainty" every branch's experiencer would share
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/concepts/near-death-experiences.md
+- **Review file**: `reviews/tenet-check-2026-12-18.md`
+- **Source**: check-tenets
+- **Generated**: 2026-12-18
+- **Headroom**: RE-MEASURE; edits net -1.
+- **Notes**: Tenet check 2026-12-18 Priority 2. Coordination: a P3 (~L6417) owns the Whitehead and veridical-perception LINES elsewhere on this page; CHECK whether it has landed and touch only L164/L168 here. L168 → the experience fits the tenet without evidencing it; the tenet rests on the indexical objection. Take the EXACT old and new strings from the review's Priority List item 2; re-grep each old string (count 1) before editing; if a string has moved, adapt. Tenet 5 binds either side (tenets.md L145); enlist no one for dualism. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
+
+### P3: `topics/consciousness-and-the-normativity-of-reason` L141 cites Nagel's *The Last Word* in the closing tenet paragraph without noting that Nagel draws no dualist conclusion
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/consciousness-and-the-normativity-of-reason.md
+- **Review file**: `reviews/tenet-check-2026-12-18.md`
+- **Source**: check-tenets
+- **Generated**: 2026-12-18
+- **Headroom**: RE-MEASURE; +5.
+- **Notes**: Tenet check 2026-12-18 Priority 3. Insert "without drawing a dualist conclusion" (or equivalent) after the Nagel citation. The reviewer took Nagel's stance from the writing-style roster: CHECK *The Last Word* (1997) itself (publisher description, reviews, PhilPapers) before writing the clause, and match it to what Nagel actually says. Take the EXACT old and new strings from the review's Priority List item 3; re-grep each old string (count 1) before editing; if a string has moved, adapt. Tenet 5 binds either side (tenets.md L145); enlist no one for dualism. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
+
+### P3: Two one-sentence tenet overclaims: `concepts/phenomenal-output-causal-machinery-dissociation` L219 (Bidirectional Interaction "anchors empirically" in placebo and choking) and `concepts/quantum-biology-and-neural-mechanisms` L166 (quantum biology "demonstrates" outcomes are undetermined)
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/concepts/phenomenal-output-causal-machinery-dissociation.md
+- **Review file**: `reviews/tenet-check-2026-12-18.md`
+- **Source**: check-tenets
+- **Generated**: 2026-12-18
+- **Headroom**: RE-MEASURE both. The dissociation page is over its critical length: its edit must be net <= 0 (-1 proposed). quantum-biology had 10 words of room (+3 proposed).
+- **Notes**: Tenet check 2026-12-18 Priority 4. Secondary file: obsidian/concepts/quantum-biology-and-neural-mechanisms.md. L219 → "fits the positive companion; rivals do too". L166 → "shows quantum events whose outcomes, on single-outcome readings, are undetermined". Take the EXACT old and new strings from the review's Priority List item 4; re-grep each old string (count 1) before editing; if a string has moved, adapt. Tenet 5 binds either side (tenets.md L145); enlist no one for dualism. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
+
 ## Completed Tasks
 
 
