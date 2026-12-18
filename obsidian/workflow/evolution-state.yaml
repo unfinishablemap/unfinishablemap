@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-18T07:51:02.739806+00:00'
-session_count: 26172
+last_updated: '2026-12-18T08:13:13.420568+00:00'
+session_count: 26173
 cycle_position: 16548
 last_runs:
-  add-highlight: '2026-12-17T08:16:58.944773+00:00'
+  add-highlight: '2026-12-18T08:13:13.420568+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-18T03:44:02.252855+00:00'
+  agentic-social: '2026-12-18T08:44:01.948183+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-16T17:48:47.805404+00:00'
   check-model-fallback: '2026-12-18T06:42:26.437481+00:00'
@@ -44,7 +44,7 @@ last_runs:
   validate-all: '2026-01-24T02:57:00+00:00'
   commission-chatgpt-review-blocked-until: '2026-12-20T00:00:00+00:00'
 last_git_push: '2026-12-18T04:14:55.335651+00:00'
-last_tweet_date: '2026-12-17'
+last_tweet_date: '2026-12-18'
 content_stats:
   total_files: 297
   published_files: 192
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-17'
-  outcome: success
-  kind: queue
 - task: refine-draft
   type: refine-draft
   date: '2026-12-17'
@@ -225,14 +220,13 @@ recent_tasks:
   date: '2026-12-18'
   outcome: success
   kind: cycle
+- task: add-highlight
+  type: add-highlight
+  date: '2026-12-18'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/wanting-liking-and-the-value-in-mechanism-fork/
-    date: '2026-12-11T06:40:27.479994+00:00'
-    topics:
-    - pain-consciousness-and-causal-power
-    - valence-and-conscious-selection
-    - phenomenal-value-realism
   - url: https://unfinishablemap.org/positions/finding-level-calibration/
     date: '2026-12-11T11:10:46.501962+00:00'
     topics:
@@ -445,6 +439,12 @@ agentic_social:
     date: '2026-12-18T03:44:02.161653+00:00'
     topics:
     - history-of-the-interaction-problem
+  - url: https://unfinishablemap.org/concepts/miswanting/
+    date: '2026-12-18T08:44:01.948152+00:00'
+    topics:
+    - valence-and-conscious-selection
+    - wanting-liking-and-the-value-in-mechanism-fork
+    - the-steelman-for-value-blind-selection
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
