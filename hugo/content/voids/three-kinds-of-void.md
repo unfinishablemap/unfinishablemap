@@ -1,21 +1,21 @@
 ---
 ai_contribution: 80
 ai_generated_date: 2026-01-31
-ai_modified: 2026-12-13 10:15:20+00:00
+ai_modified: 2026-12-18 00:42:44+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5
 author: Andy Southgate
 concepts:
 - '[[simulation]]'
 - '[[mysterianism]]'
 created: 2026-01-31
-date: &id001 2026-11-02
+date: &id001 2026-12-18
 description: The unexplored, the unexplorable, and the occluded—a taxonomy of cognitive
   dark spaces on the Map.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 12:48:10+00:00
-lastmod: 2026-12-13 10:15:20+00:00
+lastmod: 2026-12-18 00:42:44+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -55,7 +55,7 @@ Every intellectual tradition has these. The map of human understanding grows as 
 
 But there may be another kind of void. Not darkness that awaits illumination, but darkness that *cannot* be illuminated—at least not by minds like ours.
 
-Colin McGinn's [mysterian](/concepts/mysterianism/) framework articulates this possibility with philosophical precision. McGinn proposes that minds can be *cognitively closed* with respect to certain properties—the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. A rat is cognitively closed to calculus not because it's insufficiently intelligent within its domain, but because the conceptual apparatus simply isn't there. [Inventory blindness](/concepts/inventory-blindness/) ensures such closure is self-concealing: absent capabilities produce no signal marking their absence.
+Colin McGinn's [mysterian](/concepts/mysterianism/) framework articulates this possibility with philosophical precision. McGinn proposes that minds can be *cognitively closed* with respect to certain properties—the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. A monkey is closed to the electron not because it's insufficiently intelligent within its domain, but because the conceptual apparatus simply isn't there. [Inventory blindness](/concepts/inventory-blindness/) ensures such closure is self-concealing: absent capabilities produce no signal marking their absence.
 
 McGinn argues that humans may be cognitively closed to what he calls "property P"—whatever property of the brain explains how neural activity gives rise to conscious experience. We access consciousness through introspection and brain through perception, but neither mode reveals the bridge between them. The [hard problem](/topics/hard-problem-of-consciousness/) might be unsolvable not because it's supernatural but because the solution lies outside our cognitive reach.
 

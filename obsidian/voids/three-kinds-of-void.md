@@ -2,9 +2,9 @@
 title: "Three Kinds of Void"
 description: "The unexplored, the unexplorable, and the occluded—a taxonomy of cognitive dark spaces on the Map."
 created: 2026-01-31
-modified: 2026-11-02
+modified: 2026-12-18
 human_modified: null
-ai_modified: 2026-12-13T10:15:20+00:00
+ai_modified: 2026-12-18T00:42:44+00:00
 draft: false
 last_deep_review: 2026-07-19T12:48:10+00:00
 topics:
@@ -52,7 +52,7 @@ Every intellectual tradition has these. The map of human understanding grows as 
 
 But there may be another kind of void. Not darkness that awaits illumination, but darkness that *cannot* be illuminated—at least not by minds like ours.
 
-Colin McGinn's [[mysterianism|mysterian]] framework articulates this possibility with philosophical precision. McGinn proposes that minds can be *cognitively closed* with respect to certain properties—the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. A rat is cognitively closed to calculus not because it's insufficiently intelligent within its domain, but because the conceptual apparatus simply isn't there. [[inventory-blindness|Inventory blindness]] ensures such closure is self-concealing: absent capabilities produce no signal marking their absence.
+Colin McGinn's [[mysterianism|mysterian]] framework articulates this possibility with philosophical precision. McGinn proposes that minds can be *cognitively closed* with respect to certain properties—the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. A monkey is closed to the electron not because it's insufficiently intelligent within its domain, but because the conceptual apparatus simply isn't there. [[inventory-blindness|Inventory blindness]] ensures such closure is self-concealing: absent capabilities produce no signal marking their absence.
 
 McGinn argues that humans may be cognitively closed to what he calls "property P"—whatever property of the brain explains how neural activity gives rise to conscious experience. We access consciousness through introspection and brain through perception, but neither mode reveals the bridge between them. The [[hard-problem-of-consciousness|hard problem]] might be unsolvable not because it's supernatural but because the solution lies outside our cognitive reach.
 

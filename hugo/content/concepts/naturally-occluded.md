@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-19
-ai_modified: 2026-11-11 15:48:35+00:00
-ai_system: claude-opus-4-7+claude-fable-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-18 00:42:44+00:00
+ai_system: claude-opus-4-7+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
 - /concepts/adaptive-cognitive-limits/
@@ -12,7 +12,7 @@ concepts:
 - '[[possibility-probability-slippage]]'
 - '[[phenomenology]]'
 created: 2026-03-23
-date: &id001 2026-09-28
+date: &id001 2026-12-18
 description: Human-AI inquiry into cognitive opacity that natural selection actively
   maintained—the fourth void category and the broader concept of evolution-shaped
   epistemic limits, calibrated as live hypothesis anchored by formal results at the
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-20 23:27:00+00:00
-lastmod: 2026-11-11 15:48:35+00:00
+lastmod: 2026-12-18 00:42:44+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -55,7 +55,7 @@ The four categories carry different commitments about why a cognitive failure pe
 
 **Unexplored** commits to: we have not yet investigated this; the cognitive equipment is in principle adequate; the failure is contingent and dissolves with effort. Investigation is the appropriate response.
 
-**Unexplorable** commits to: the cognitive equipment is structurally inadequate; concept-formation procedures cannot extend to the target; the failure persists no matter how much effort is applied. Colin McGinn's [cognitive closure](/concepts/mysterianism/) is the canonical articulation — a rat is closed to calculus not from insufficient effort within mathematics but from absent conceptual apparatus. Apophatic mapping replaces frontal attack.
+**Unexplorable** commits to: the cognitive equipment is structurally inadequate; concept-formation procedures cannot extend to the target; the failure persists no matter how much effort is applied. Colin McGinn's [cognitive closure](/concepts/mysterianism/) is the canonical articulation — a monkey is closed to the electron not from insufficient effort but from absent conceptual apparatus. Apophatic mapping replaces frontal attack.
 
 **Occluded** commits to: the failure is currently hidden by some mechanism, with the mechanism left unspecified at the category level. The [simulation hypothesis](/concepts/simulation/) supplies one candidate mechanism (designer concealment); the Map's own tenets supply another (the [bidirectional interaction](/tenets/#bidirectional-interaction) interface may be systematically hidden from introspection). The commitment is to the failure being defended rather than incidental.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-12-11 21:12:04+00:00
+ai_modified: 2026-12-18 00:42:44+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -14,7 +14,7 @@ concepts:
 - '[[panpsychism]]'
 - '[[higher-order-theories]]'
 created: 2026-01-27
-date: &id001 2026-12-11
+date: &id001 2026-12-18
 description: Physics describes what matter does but not what it is. Consciousness
   cannot specify what it is made of. These are the same void viewed from two directions—and
   Russellian monism shows why.
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-29 12:38:55+00:00
-lastmod: 2026-12-11 21:12:04+00:00
+lastmod: 2026-12-18 00:42:44+00:00
 modified: *id001
 related_articles:
 - '[[correlationism-and-the-ancestrality-argument]]'
@@ -100,7 +100,7 @@ The void operates from both directions simultaneously.
 
 **Introspective opacity.** Consciousness cannot observe its own substrate. When you introspect, you find experiences but never the medium of experiencing. This parallels the [self-reference paradox](/voids/self-opacity/): consciousness cannot fully map itself because it is the mapper.
 
-**The category-error possibility.** If consciousness is ontologically fundamental, asking what it is "made of" may be malformed—fundamental entities are where composition explanations stop. McGinn's [cognitive closure](/concepts/mysterianism/) thesis pushes further: our minds may be constitutively unable to form the concepts needed, just as a rat is closed to calculus not from insufficient effort but from lacking the requisite conceptual apparatus. The [conceptual scheme void](/voids/conceptual-scheme-void/) sharpens this axis: the gap here may be not a missing concept but a missing *shape* any such concept would have to take—no slot in our apparatus to fill, rather than an empty slot awaiting content. Yet calling consciousness "fundamental" does not explain why it has the specific character it does—why there is redness rather than some other qualitative palette, or why experience exhibits [phenomenal unity](/voids/binding-void/).
+**The category-error possibility.** If consciousness is ontologically fundamental, asking what it is "made of" may be malformed—fundamental entities are where composition explanations stop. McGinn's [cognitive closure](/concepts/mysterianism/) thesis pushes further: our minds may be constitutively unable to form the concepts needed, just as a monkey is closed to the electron not from insufficient effort but from lacking the requisite conceptual apparatus. The [conceptual scheme void](/voids/conceptual-scheme-void/) sharpens this axis: the gap here may be not a missing concept but a missing *shape* any such concept would have to take—no slot in our apparatus to fill, rather than an empty slot awaiting content. Yet calling consciousness "fundamental" does not explain why it has the specific character it does—why there is redness rather than some other qualitative palette, or why experience exhibits [phenomenal unity](/voids/binding-void/).
 
 ## Two Directions, One Void
 

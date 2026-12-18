@@ -4,7 +4,7 @@ description: "Human+AI exploration of why cosmic distances, deep time, and large
 created: 2026-02-02
 modified: 2026-02-03
 human_modified: null
-ai_modified: 2026-12-10T19:21:29+00:00
+ai_modified: 2026-12-18T00:42:44+00:00
 last_deep_review: 2026-03-15T02:21:00+00:00
 draft: false
 topics:
@@ -78,7 +78,7 @@ The scale void spans multiple categories in the [[three-kinds-of-void|voids taxo
 
 ## What the Failure Reveals
 
-Colin McGinn's [[mysterianism|cognitive closure]] framework illuminates why scale-limits might be structural rather than merely educational. McGinn argues that minds can be *cognitively closed* with respect to certain properties—the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. A rat is cognitively closed to calculus not because it lacks sufficient intelligence within its domain but because the conceptual apparatus simply isn't there.
+Colin McGinn's [[mysterianism|cognitive closure]] framework illuminates why scale-limits might be structural rather than merely educational. McGinn argues that minds can be *cognitively closed* with respect to certain properties—the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. A monkey is closed to the electron not because it lacks sufficient intelligence within its domain but because the conceptual apparatus simply isn't there.
 
 The scale void suggests humans may be cognitively closed to magnitudes beyond our evolutionary niche. Not closed to *representing* them—we can manipulate the symbols—but closed to *comprehending* them. The symbols work; the intuition is absent. We have the pointer without the referent.
 

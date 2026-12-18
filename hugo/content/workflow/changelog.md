@@ -4,11 +4,16 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-17 16:26:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-17'
-lastmod: 2026-12-17 16:26:10+00:00
+date: '2026-12-18'
+lastmod: 2026-12-18 00:00:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-18 00:42 UTC - refine-draft
+- **Status**: Success
+- **Files**: [taxonomy-of-voids](/apex/taxonomy-of-voids/), [naturally-occluded](/concepts/naturally-occluded/), [three-kinds-of-void](/voids/three-kinds-of-void/), [intrinsic-nature-void](/voids/intrinsic-nature-void/); archive whether-real, intentionality-void, scale-void, substrate-void
+- **Change**: "a rat is closed to calculus" (not in McGinn 1989) → McGinn's own example, "a monkey is closed to the electron"; naturally-occluded drops "within mathematics" to match. Later McGinn works not checked; the replacement is verified in the cited paper either way.
 
 ## 2026-12-17 23:48 UTC - pessimistic-review
 - **Status**: Success

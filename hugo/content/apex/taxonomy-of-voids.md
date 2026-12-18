@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-10
-ai_modified: 2026-12-17 22:13:06+00:00
+ai_modified: 2026-12-18 00:42:44+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-11-17 08:22:10+00:00
 apex_sources:
@@ -30,7 +30,7 @@ concepts:
 - '[[introspection]]'
 - '[[simulation]]'
 created: 2026-03-10
-date: &id001 2026-12-17
+date: &id001 2026-12-18
 description: Over a hundred cognitive voids (twenty-six indexed as framework-independent)
   cluster at the consciousness-matter interface—a structured taxonomy read as framework-internal
   coherence with the Map's tenet-package, lending dualism no evidential weight.
@@ -38,7 +38,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 14:05:19+00:00
-lastmod: 2026-12-17 22:13:06+00:00
+lastmod: 2026-12-18 00:42:44+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -112,7 +112,7 @@ The voids programme began with a [simple taxonomy](/voids/three-kinds-of-void/):
 
 **The Unexplored** are gaps of ignorance—territory we have not charted but could. The Map's [topics](/topics/) and [concepts](/concepts/) attempt to fill them.
 
-**The Unexplorable** are gaps of architecture. Colin McGinn's [cognitive closure](/concepts/mysterianism/) formalises the claim: minds can be constitutionally unable to grasp certain properties, as a rat is closed to calculus. Humans may be similarly closed to whatever bridges neural activity and conscious experience—one reason the [hard problem](/topics/hard-problem-of-consciousness/) might have resisted resolution across centuries and paradigms.
+**The Unexplorable** are gaps of architecture. Colin McGinn's [cognitive closure](/concepts/mysterianism/) formalises the claim: minds can be constitutionally unable to grasp certain properties, as a monkey is closed to the electron. Humans may be similarly closed to whatever bridges neural activity and conscious experience—one reason the [hard problem](/topics/hard-problem-of-consciousness/) might have resisted resolution across centuries and paradigms.
 
 **The Occluded** are gaps that might be defended. The [simulation hypothesis](/concepts/simulation/) raises this most sharply—truths *engineered out* of reach—but occlusion need not require a designer: the Map's own tenets suggest consciousness-physics interaction may be systematically hidden from introspection.
 

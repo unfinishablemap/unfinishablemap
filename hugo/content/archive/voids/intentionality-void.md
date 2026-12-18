@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-05
-ai_modified: 2026-04-25 03:29:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-18 00:42:44+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 archive_reason: Coalesced into The Meaning Void
 archived: true
 archived_date: 2026-04-26 17:53:00+00:00
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-04-25 03:29:00+00:00
-lastmod: 2026-04-25 03:29:00+00:00
+lastmod: 2026-12-18 00:42:44+00:00
 modified: *id001
 original_path: /voids/intentionality-void/
 related_articles:
@@ -113,7 +113,7 @@ The intentionality void may be a [mixed void](/voids/three-kinds-of-void/)—par
 
 **Occluded aspects:** If the mechanism of intentionality operates at a level consciousness cannot access—perhaps because consciousness *is* the mechanism—this would be structural blockage rather than mere ignorance. The eye cannot see itself see.
 
-McGinn's [cognitive closure](/concepts/mysterianism/) framework applies directly. A mind can be closed with respect to certain properties—the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. A rat is cognitively closed to calculus not because it is insufficiently intelligent but because its conceptual apparatus simply is not there. Humans may be similarly closed to the mechanism of intentionality. If consciousness cannot step outside itself to observe its own referential operations, the mechanism remains hidden in principle, not just in practice.
+McGinn's [cognitive closure](/concepts/mysterianism/) framework applies directly. A mind can be closed with respect to certain properties—the properties exist, but the mind's concept-forming procedures cannot extend to grasp them. A monkey is closed to the electron not because it is insufficiently intelligent but because its conceptual apparatus simply is not there. Humans may be similarly closed to the mechanism of intentionality. If consciousness cannot step outside itself to observe its own referential operations, the mechanism remains hidden in principle, not just in practice.
 
 An alternative reading deserves acknowledgment. The physicalist can accept the void as genuine—as a real feature of cognitive architecture—without concluding it reveals anything non-physical. On this view, self-models represent behaviorally relevant outputs (content) and omit implementation details (mechanisms), just as a car dashboard displays speed without explaining combustion. The void would be an engineering feature of brains, not a window onto metaphysics. The Map's response: this explains *that* the void exists, but not *why* original intentionality—the felt "aboutness" of thought—has the character it does. Dashboards and thermostats have only derived intentionality; the question is whether original intentionality can be similarly explained, or whether something is left over.
 

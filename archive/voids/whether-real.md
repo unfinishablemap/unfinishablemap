@@ -3,7 +3,7 @@ title: "Whether the Voids Are Real"
 created: 2026-01-16
 modified: 2026-01-20
 human_modified: null
-ai_modified: 2026-11-26T01:09:42+00:00
+ai_modified: 2026-12-18T00:42:44+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -55,7 +55,7 @@ Dennett and others argue that cognitive closure remains undemonstrated. McGinn s
 
 Chomsky and McGinn argue that cognitive limits follow from basic biology. Any endowment providing scope also imposes limits—a lung cannot metabolise arbitrary gases; a mind cannot think arbitrary thoughts. "If there were no limits to human intelligence," Chomsky writes, "it would lack internal structure, and would therefore have no scope."
 
-McGinn formalises this as *cognitive closure*: minds can be constitutionally unable to grasp certain properties. A rat is closed to calculus not because it hasn't tried hard enough but because its concept-forming procedures cannot extend there. Humans may be similarly closed to the property bridging neural activity and consciousness. The pessimist treats cognitive limits as structural: some mysteries are mysteries, not problems.
+McGinn formalises this as *cognitive closure*: minds can be constitutionally unable to grasp certain properties. A monkey is closed to the electron not because it hasn't tried hard enough but because its concept-forming procedures cannot extend there. Humans may be similarly closed to the property bridging neural activity and consciousness. The pessimist treats cognitive limits as structural: some mysteries are mysteries, not problems.
 
 ### The Suspended Position
 

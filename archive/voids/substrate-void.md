@@ -4,7 +4,7 @@ description: "Human+AI exploration of why consciousness cannot specify what it i
 created: 2026-02-24
 modified: 2026-03-12
 human_modified:
-ai_modified: 2026-04-05T20:55:00+00:00
+ai_modified: 2026-12-18T00:42:44+00:00
 draft: false
 last_deep_review: 2026-03-12T00:33:00+00:00
 archived: true
@@ -32,7 +32,7 @@ related_articles:
   - "[[consciousness-only-territories]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-02-24
 last_curated:
 ---
@@ -63,7 +63,7 @@ The substrate void operates at multiple levels simultaneously.
 
 **Scientific inaccessibility.** Third-person methods describe neural correlates—the physical side of whatever bridge connects mind and matter. They cannot reach the other bank. Neuroscience answers "what brain activity accompanies experience?" without approaching "what is the experiential side made of?" The method is constitutively limited to the physical domain.
 
-**The category-error possibility.** If consciousness is ontologically fundamental—not composed of anything more basic—then asking what it is "made of" may be malformed. Fundamental entities are where composition explanations stop. We do not ask what electric charge is made of; charge is basic. Consciousness might be similarly basic. Colin McGinn's [[mysterianism|cognitive closure]] thesis pushes further: our minds may be constitutively unable to form the concepts needed to characterise the substrate, just as a rat is closed to calculus not from insufficient effort but from lacking the requisite conceptual apparatus. Yet calling consciousness "fundamental" does not explain why it has the specific character it does—why there is redness and painfulness rather than some other qualitative palette, or why experience exhibits the [[binding-void|phenomenal unity]] it does. The category-error diagnosis may rename the void rather than resolve it.
+**The category-error possibility.** If consciousness is ontologically fundamental—not composed of anything more basic—then asking what it is "made of" may be malformed. Fundamental entities are where composition explanations stop. We do not ask what electric charge is made of; charge is basic. Consciousness might be similarly basic. Colin McGinn's [[mysterianism|cognitive closure]] thesis pushes further: our minds may be constitutively unable to form the concepts needed to characterise the substrate, just as a monkey is closed to the electron not from insufficient effort but from lacking the requisite conceptual apparatus. Yet calling consciousness "fundamental" does not explain why it has the specific character it does—why there is redness and painfulness rather than some other qualitative palette, or why experience exhibits the [[binding-void|phenomenal unity]] it does. The category-error diagnosis may rename the void rather than resolve it.
 
 ## The Apophatic Parallel
 
