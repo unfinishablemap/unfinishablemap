@@ -4,7 +4,7 @@ description: "Human-AI inquiry into cognitive opacity that natural selection act
 created: 2026-03-23
 modified: 2026-12-18
 human_modified: null
-ai_modified: 2026-12-18T07:12:39+00:00
+ai_modified: 2026-12-18T11:12:54+00:00
 last_deep_review: 2026-08-20T23:27:00+00:00
 draft: false
 topics:
@@ -42,7 +42,7 @@ coalesced_from:
 
 The Naturally Occluded names cognitive opacity that natural selection actively maintained because making the territory visible would have carried metabolic, computational, or behavioural costs without compensating fitness benefit. The category is the fourth member of the Map's [[three-kinds-of-void|void taxonomy]] — extending the original three (Unexplored, Unexplorable, Occluded) by adding a load-bearing causal claim about *why* the failure persists: not contingent ignorance, not architectural overhead, not deliberate concealment by an external agent, but selection pressures that favoured ignorance as a phenotype. It is also the broader concept of *adaptive cognitive limits* — boundaries the mind *could* in principle reach but evolution shaped it not to, because not-knowing improved survival. The category is named at [[apex/taxonomy-of-voids|the taxonomy of voids apex]] and deployed there as the methodological slot in which evolutionary considerations enter the void framework.
 
-The category is calibrated under the Map's [[evidential-status-discipline|evidential-status discipline]] as a *live hypothesis* with one *strongly supported* anchor, not an established mechanism. The strong anchor is the [[fitness-beats-truth|Fitness-Beats-Truth theorem]] of Hoffman, Singh, and Prakash (2015; Prakash et al. 2021) — a probabilistic result: taken over all fitness functions and prior measures, a fitness-tuned perceptual strategy strictly dominates a truth-tracking one with probability at least (|X| − 3)/(|X| − 1) for a perceptual space of size |X|, so veridical perception is generically, though not universally, driven to extinction. Beyond perception, the adaptive-occlusion claim is the strongest [[possibility-probability-slippage|possibility/probability slippage]] risk in the void framework — one can always construct an evolutionary narrative — and the category therefore carries explicit calibration discipline.
+The category is calibrated under the Map's [[evidential-status-discipline|evidential-status discipline]] as a *live hypothesis* with one *strongly supported* anchor, not an established mechanism. The strong anchor is the [[fitness-beats-truth|Fitness-Beats-Truth theorem]] of Prakash et al. (2021), building on Hoffman, Singh, and Prakash (2015) — a probabilistic result: taken over all fitness functions and prior measures, a fitness-tuned perceptual strategy strictly dominates a truth-tracking one with probability at least (|X| − 3)/(|X| − 1) for a perceptual space of size |X|, so veridical perception is generically, though not universally, driven to extinction. Beyond perception, the adaptive-occlusion claim is the strongest [[possibility-probability-slippage|possibility/probability slippage]] risk in the void framework — one can always construct an evolutionary narrative — and the category therefore carries explicit calibration discipline.
 
 ## What Distinguishes the Fourth Kind
 
@@ -76,7 +76,7 @@ The FBT theorem addresses perception, but the adaptive-limit pattern extends acr
 
 **Epistemic virtue of limitation.** Benjamin Rancourt (2025) argues that cognitive limitations are prerequisites for epistemic agency, not obstacles to it. Without them, deliberation could never close — our limitations prevent us from "considering all possible doubt, leaving a tractable space of possibilities."
 
-**Architectural closure as adaptive product.** Colin McGinn's [[mysterianism]] holds that the brain is an evolved organ with structural boundaries no effort can transcend. Our concept-forming apparatus was shaped by spatial-motor functions and lacks the non-spatial concepts needed to bridge the consciousness explanatory gap. McGinn's case sits at the boundary between adaptive and architectural limits: the structural closure itself was produced by adaptive evolutionary shaping, suggesting the two categories overlap at the deepest level — a hard ceiling that arose because reaching higher conferred no fitness advantage.
+**Architectural closure as adaptive product.** Colin McGinn's [[mysterianism]] holds that the brain is an evolved organ with structural boundaries no effort can transcend. Our concept-forming apparatus was shaped by spatial-motor functions and lacks the non-spatial concepts needed to bridge the consciousness explanatory gap. McGinn's case sits at the boundary between adaptive and architectural limits: if, as the Map conjectures beyond McGinn's own claim, the structural closure was itself produced by adaptive evolutionary shaping, the two categories overlap at the deepest level — a hard ceiling that arose because reaching higher conferred no fitness advantage.
 
 ## Catalogue Exemplars on the Adaptive Reading
 
@@ -126,7 +126,7 @@ Identifying adaptive limits requires indirect approaches, since the cognitive sy
 
 **Mathematical analysis.** Hoffman's and Field-Bonsall's work demonstrates that formal methods can identify the *existence* of adaptive limits without requiring us to see through them.
 
-**Cross-cultural convergence.** If a cognitive limit appears universally across isolated cultures, this is evidence for deep evolutionary origin rather than contingent ignorance. The Map's [[biological-cognitive-closure]] article develops this approach through the convergence methodology.
+**Cross-cultural convergence.** If a cognitive limit appears across cultures with limited contact (none fully isolated), this is evidence for deep evolutionary origin rather than contingent ignorance. The Map's [[biological-cognitive-closure]] article develops this approach through the convergence methodology.
 
 **AI probes.** AI systems were not shaped by biological evolution and lack the specific blind spots natural selection maintained. They may reveal aspects of reality that the human interface hides — while humans can identify AI-specific limits emerging from training dynamics.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-11-26 01:09:42+00:00
+ai_modified: 2026-12-18 11:12:54+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -27,14 +27,14 @@ concepts:
 - '[[inventory-blindness]]'
 - '[[epistemology-of-limit-knowledge]]'
 created: 2026-01-15
-date: &id001 2026-11-26
+date: &id001 2026-12-18
 description: 'McGinn''s cognitive closure thesis: human minds may be constitutionally
   unable to solve the mind-body problem, as the electron lies beyond a monkey''s grasp.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-06 12:15:12+00:00
-lastmod: 2026-11-26 01:09:42+00:00
+lastmod: 2026-12-18 11:12:54+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -84,7 +84,7 @@ Crucially, cognitive closure is self-concealing. [Inventory blindness](/concepts
 
 ## Developmental Cognitive Closure
 
-McGinn treats cognitive closure as a fixed feature of species-level architecture. But research on [developmental closure](/voids/biological-cognitive-closure/) reveals that individual humans acquire new closures during maturation. Infants discriminate phonemes from all languages; by ten to twelve months this narrows to the native inventory, and Japanese adults, for instance, cannot discriminate /r/ from /l/. Critical period closure and synaptic pruning physically dismantle the neural architecture that supported broader access.
+McGinn treats cognitive closure as a fixed feature of species-level architecture. But research on [developmental closure](/voids/biological-cognitive-closure/) shows individuals acquiring new closures during maturation. Infants discriminate phonemes from all languages; by ten to twelve months this narrows to the native inventory, and Japanese adults discriminate /r/ from /l/ poorly, improving only moderately with training. Critical-period closure and synaptic pruning reduce the plasticity behind broader access.
 
 This enriches the concept: cognitive closure is not only species-wide and fixed but also individually acquired and developmentally dynamic. Some territory becomes inaccessible through the normal process of growing up—durably, though enzyme injection has reopened visual critical periods in rats and the adult-human case remains open.
 
@@ -102,7 +102,7 @@ Schwitzgebel's claim that we are "not simply fallible at the margins but broadly
 
 ## Problems Versus Mysteries
 
-Noam Chomsky distinguished "problems" (within our cognitive capacities) from "mysteries" (beyond cognitive reach). Consciousness might be such a mystery—the [explanatory-gap](/concepts/explanatory-gap/) persists despite centuries of effort, which the mysterian reads as evidence that trying harder won't help and the optimist as evidence that the right concepts have not yet emerged. The [origin question](/voids/origin-of-consciousness/)—why consciousness exists at all—is a prior mystery that cognitive closure may explain. Research on [biological-cognitive-closure](/voids/biological-cognitive-closure/) provides evidence that certain limits appear across isolated cultures—apparent universals likely built into cognitive architecture rather than contingent ignorance—with [paradigm blindness](/voids/collective-cognitive-limits/) extending the pattern to scientific communities.
+Noam Chomsky distinguished "problems" (within our cognitive capacities) from "mysteries" (beyond cognitive reach). Consciousness might be such a mystery—the [explanatory-gap](/concepts/explanatory-gap/) persists despite centuries of effort, which the mysterian reads as evidence that trying harder won't help and the optimist as evidence that the right concepts have not yet emerged. The [origin question](/voids/origin-of-consciousness/)—why consciousness exists at all—is a prior mystery that cognitive closure may explain. Research on [biological-cognitive-closure](/voids/biological-cognitive-closure/) provides evidence that certain limits appear across cultures in limited contact—apparent universals likely built into cognitive architecture rather than contingent ignorance—with [paradigm blindness](/voids/collective-cognitive-limits/) extending the pattern to scientific communities.
 
 ## Concept Nativism and Cognitive Closure
 
@@ -212,7 +212,7 @@ The Map goes further than mysterianism in making specific commitments—but pres
 ## References
 
 1. Chalmers, D. J. (1995). "Facing Up to the Problem of Consciousness." *Journal of Consciousness Studies*, 2(3), 200-219.
-1. Chomsky, N. (1976). *Reflections on Language*. Pantheon Books.
+1. Chomsky, N. (1975). *Reflections on Language*. Pantheon Books.
 1. Demircioglu, E. (2017). "Human Cognitive Closure and Mysterianism: Reply to Kriegel." *Acta Analytica*, 32(1), 125-132.
 1. Dennett, D. C. (1991). *Consciousness Explained*. Little, Brown and Company.
 1. Frankish, K. (2016). "Illusionism as a Theory of Consciousness." *Journal of Consciousness Studies*, 23(11-12), 11-39.

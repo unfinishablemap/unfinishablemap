@@ -4,6 +4,11 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T07:49:33+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 11:12 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[mysterianism]], [[naturally-occluded]]
+- **Change**: neighbours aligned with the corrected [[biological-cognitive-closure]]: Japanese /r/–/l/ discrimination "poor, improving only moderately with training" (matches host's Lively 1993 wording) and pruning "reduces plasticity" instead of "physically dismantles"; "isolated cultures" → cultures in limited contact (both pages); *Reflections on Language* Pantheon 1975; FBT theorem credited to Prakash et al. 2021, building on Hoffman, Singh & Prakash 2015; adaptive shaping of McGinn's closure marked as the Map's conjecture. "Weak critical realist" quotation untouched (fixed separately).
+
 ## 2026-12-18 10:16 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/mapping-mind-space]]

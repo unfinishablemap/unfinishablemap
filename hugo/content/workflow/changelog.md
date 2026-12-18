@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 11:12 UTC - refine-draft
+- **Status**: Success
+- **Files**: [mysterianism](/concepts/mysterianism/), [naturally-occluded](/concepts/naturally-occluded/)
+- **Change**: neighbours aligned with the corrected [biological-cognitive-closure](/voids/biological-cognitive-closure/): Japanese /r/–/l/ discrimination "poor, improving only moderately with training" (matches host's Lively 1993 wording) and pruning "reduces plasticity" instead of "physically dismantles"; "isolated cultures" → cultures in limited contact (both pages); *Reflections on Language* Pantheon 1975; FBT theorem credited to Prakash et al. 2021, building on Hoffman, Singh & Prakash 2015; adaptive shaping of McGinn's closure marked as the Map's conjecture. "Weak critical realist" quotation untouched (fixed separately).
+
 ## 2026-12-18 10:16 UTC - deep-review
 - **Status**: Success
 - **File**: [mapping-mind-space](/voids/mapping-mind-space/)
