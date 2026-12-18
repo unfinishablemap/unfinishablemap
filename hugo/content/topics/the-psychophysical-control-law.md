@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-12-13 22:41:38+00:00
+ai_modified: 2026-12-18 23:12:52+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
 author: null
 concepts:
@@ -21,7 +21,7 @@ concepts:
 - '[[indexical-knowledge-and-identity]]'
 - '[[epiphenomenalism]]'
 created: 2026-02-19
-date: &id001 2026-10-16
+date: &id001 2026-12-18
 description: What formal mapping connects conscious states to physical selection?
   Exploring the specification gap between dualist commitment and testable mechanism,
   with candidate control laws.
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-11 11:26:35+00:00
-lastmod: 2026-12-13 22:41:38+00:00
+lastmod: 2026-12-18 23:12:52+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -72,7 +72,7 @@ Physics took two millennia from Aristotle to Newton before arriving at F=ma—an
 
 ### Conceptual Asymmetry
 
-We lack a measurement theory for phenomenal states comparable to what physics provides for physical quantities. Physical variables have defined units, standardised instruments, and intersubjective verification. Phenomenal variables—how much attention, how intense the effort—have none of these. A control law connecting unmeasured inputs to specifiable outputs cannot be fully formalised until both sides admit quantification.
+We lack a measurement theory for phenomenal states comparable to what physics provides for physical quantities. Physical variables have defined units, standardised instruments, and intersubjective verification. Phenomenal variables—how much attention, how intense the effort—have none of these across subjects; within one subject, ordinal and, in restricted cases, interval structure has passed tests, though with stimuli rather than experiences as the things compared ([scale-types-for-phenomenal-quantities](/concepts/scale-types-for-phenomenal-quantities/)). A control law's possible forms depend on which scale type its phenomenal input supports, and it cannot be fully formalised until both sides admit quantification.
 
 The difficulty runs deeper than practice: the [hard problem](/topics/hard-problem-of-consciousness/) concerns precisely this asymmetry: phenomenal properties resist the third-person characterisation that science requires. A psychophysical control law must bridge first-person phenomenology and third-person physics—the same bridge that the hard problem claims cannot be built from the physical side alone.
 
@@ -132,13 +132,13 @@ Whatever the psychophysical control law turns out to be, the Map's commitments a
 
 **Bandwidth compatibility.** Insofar as the Zheng–Meister figure constrains the control channel, the law's information throughput must not exceed ~10 bits/second. The qualification matters: the figure is a behavioural throughput, recruited here as a plausible working bound on the psychophysical channel rather than an established identity with it. Taken as that bound, it rules out laws where consciousness specifies neural activity at the level of individual neurons or synapses. Selection must be coarse-grained—at the level of action policies, attentional focus, or pattern stabilisation.
 
-**Conservation compliance.** The law must not imply energy injection into the physical system. Probability reweighting, basis selection, and observation-rate modulation all satisfy this by operating within quantum indeterminacy rather than against physical law. A control law that required consciousness to *add* energy to neural systems would violate the [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet and face empirical refutation.
+**Conservation compliance.** The law must not imply energy injection into the physical system. Probability reweighting, basis selection, and observation-rate modulation are designed to satisfy this by operating within quantum indeterminacy rather than against physical law, though [compliance](/concepts/conservation-laws-and-mental-causation/) must be audited mechanism by mechanism and remains open for observation-rate modulation in a thermally coupled brain. A control law that required consciousness to *add* energy to neural systems would violate the [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet and face empirical refutation.
 
 **Scope locality.** The law must explain why consciousness influences its own brain but not external systems. In control-theoretic terms, only the system within the controller's feedback loop is controllable. The control law operates through the [attention interface](/concepts/attention-as-interface/)—neural systems that provide phenomenal feedback and accept attentional selection—and not through systems lacking that loop.
 
 **Evolutionary visibility.** If the law is to support the [evolutionary case for mental causation](/topics/evolutionary-case-for-mental-causation/), its output must change how often physical outcomes occur in some fitness-relevant situation, because fitness is a statistic over physical outcomes in physical situations. Exact Born preservation in every publicly conditionable context forbids this, so a law meeting that reading leaves the selector invisible to evolution however efficacious it is trial by trial. [The inheritance problem](/topics/inheritance-problem-for-the-psychophysical-law/) develops the resulting trilemma and argues that the law can stay fixed and thin while evolution acts on the receiver.
 
-**Phenomenological consistency.** The law must match what conscious effort feels like. If the law says doubling effort doubles physical effect, then harder tasks should feel twice as effortful as slightly hard ones. If the law implies a threshold, there should be a phenomenological correlate of crossing it. First-person experience provides an independent check on the law's form.
+**Phenomenological consistency.** The law must match what conscious effort feels like. A law on which doubling effort doubles the physical effect presupposes that felt effort has ratio structure, which direct tests of magnitude estimation have not vindicated, so the law must declare the scale type it needs ([the meaningfulness discipline](/concepts/scale-types-for-phenomenal-quantities/#the-meaningfulness-discipline)). If the law implies a threshold, there should be a phenomenological correlate of crossing it. First-person experience provides a within-subject check on the law's form.
 
 **Falsifiability.** The law must predict something that could, in principle, turn out to be false. Stapp's proportionality claim predicts that sustained high-effort attention should show specific neural signatures distinguishable from low-effort processing. If these signatures cannot be found—or if they fully reduce to conventional neuroplasticity—the law loses empirical traction. This is in-principle falsifiability, not current discriminating power: as the Stapp and Schwartz discussions above concede, no presently available test separates the law's predictions from physicalist neuroplasticity, because we cannot yet independently measure the phenomenal inputs the law takes as its sensor channel. The framework's empirical content is therefore a conditional promissory note, live only once the measurement framework the Conceptual Asymmetry section calls for exists.
 
@@ -180,7 +180,7 @@ The psychophysical control law is the specification gap at the centre of the Map
 
 **[No Many Worlds](/tenets/#no-many-worlds)** secures the kind of law this article asks for, though the dependence needs stating at its true width. Under branching, every output the law would select is realised on some branch, which removes not every role for consciousness but the specific control-law form the Map prefers: exclusive single-outcome selection, which needs an outcome to be excluded. Many-worlds defenders note that self-locating uncertainty preserves rational agency—the agent discovers which branch they occupy, and decision-theoretic arguments (Wallace 2012) ground rational action within MWI—and the concession owed runs deeper than that. An Everettian dualist retains branch-local persistence, ownership of the action, and reasons-responsive deliberation, and could even grant that phenomenal states make a genuine causal difference, routing the influence through something other than outcome-selection. Nothing in the control-theoretic evidence refutes that alternative on its own terms. What separates the Map from it is the further requirement that unchosen alternatives be *globally* nonactual—unrealised anywhere, not merely absent from the agent's branch—a [posit the Map adopts](/tenets/background-commitments/) rather than derives. The Map's reading of [indexical identity](/concepts/indexical-knowledge-and-identity/) expresses the same commitment: that *I* experience *this* outcome is treated as an [irreducible metaphysical fact](/concepts/indexical-knowledge-and-identity/#from-epistemic-to-metaphysical) that genuine collapse honours—a starting point the Everettian alternative runs counter to, honestly noted as such, with the disagreement sitting at the framework boundary rather than being settled by the agency evidence.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)** addresses the complexity objection. A psychophysical control law adds to the fundamental furniture of nature. Physicalists who identify consciousness with brain processes avoid needing such a law—but face the [explanatory gap](/concepts/explanatory-gap/) in the other direction. [Epiphenomenalists](/concepts/epiphenomenalism/) who accept consciousness as non-physical but deny it causal power face a different cost: if consciousness does no causal work, our reports about consciousness are accidentally correct, effort makes no difference, and the conversation about consciousness is causally disconnected from consciousness itself. A psychophysical control law is ontologically expensive, but the alternatives each carry their own costs that Occam's razor alone cannot adjudicate.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)** addresses the complexity objection. A psychophysical control law adds to the fundamental furniture of nature. Physicalists who identify consciousness with brain processes avoid needing such a law—but face the [explanatory gap](/concepts/explanatory-gap/) in the other direction. [Epiphenomenalists](/concepts/epiphenomenalism/) who accept consciousness as non-physical but deny it causal power face a different cost: if consciousness does no causal work, our reports about consciousness are correct only through a [parallel](/tenets/#tenet-3-epiphenomenalism) with neural states, not because experience causes them, effort makes no difference, and the conversation about consciousness is causally disconnected from consciousness itself. A psychophysical control law is ontologically expensive, but the alternatives each carry their own costs that Occam's razor alone cannot adjudicate.
 
 ## Further Reading
 

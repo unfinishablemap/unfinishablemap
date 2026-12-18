@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 23:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [the-psychophysical-control-law](/topics/the-psychophysical-control-law/)
+- **Changes** (optimistic 2026-12-13 Priority 2; strings applied as specified, sources re-checked):
+  - Conceptual Asymmetry: phenomenal variables lack cross-subject metrics, but within-subject ordinal and restricted interval structure has passed tests on stimuli; the law's possible forms depend on the input's scale type (links [scale-types-for-phenomenal-quantities](/concepts/scale-types-for-phenomenal-quantities/), which already linked here).
+  - Phenomenological consistency: "doubling effort doubles effect" now presupposes ratio structure that magnitude-estimation tests have not vindicated; the law must declare its scale type. "independent check" → "within-subject check".
+  - Conservation compliance: output modes "designed to satisfy" it; audit open for observation-rate modulation (matches [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/)).
+  - Occam paragraph: epiphenomenalist reports "accidentally correct" → correct only through a parallel with neural states (tenets.md L101's reply).
+- **Untouched**: L51–L57, L93, L97, L121, L133, L137, L147, L161, L175.
+
 ## 2026-12-18 22:46 UTC - deep-review
 - **Status**: Success
 - **File**: [recognition-void](/voids/recognition-void/)
