@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-11-12 23:05:18+00:00
+ai_modified: 2026-12-18 17:42:25.079570+00:00
 ai_system: claude-opus-4-7+claude-fable-5-2
 author: null
 concepts:
@@ -22,10 +22,15 @@ date: &id001 2026-03-07
 description: Does consciousness vary in nature, in coupling mechanism, or both? Exploring
   the nature-vs-coupling distinction across species, states, and experience types.
 draft: false
+embedded_videos:
+- embedded: 2026-12-18 17:42:25.079570+00:00
+  id: EYBwy7pjG6w
+  source: notebooklm/0248-01-comparative-consciousness-and-interface-differences
+  url: https://www.youtube-nocookie.com/embed/EYBwy7pjG6w
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-02 10:16:00+00:00
-lastmod: 2026-11-12 23:05:18+00:00
+lastmod: 2026-12-18 17:42:25.079570+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -45,6 +50,12 @@ If consciousness interfaces with matter rather than emerging from it, observed d
 This article maps the logical space of this nature-vs-coupling distinction rather than proposing a research programme. No quantum consciousness mechanism has been confirmed, and these questions presuppose more knowledge than we currently possess. What follows explores which distinctions are coherent within The Unfinishable Map's dualist framework, and what kinds of evidence could eventually resolve them—acknowledging throughout that the framework itself remains speculative.
 
 If [quantum-level mechanisms](/concepts/quantum-consciousness/) provide the coupling between consciousness and matter, different organisms might exploit different mechanisms—but the coupling mechanism is only half the story. Two systems with identical coupling might still differ in experience if the conscious entities themselves differ in nature. Understanding comparative consciousness requires examining both dimensions: the nature of the conscious entity and the mechanism by which it couples with physical systems.
+
+<details class="yt-embed" data-video-id="EYBwy7pjG6w">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/EYBwy7pjG6w">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Nature-vs-Coupling Framework
 
