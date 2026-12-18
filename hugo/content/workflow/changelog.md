@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-18 04:51:03+00:00
+ai_modified: 2026-12-18 05:21:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-18'
-lastmod: 2026-12-18 04:51:03+00:00
+lastmod: 2026-12-18 05:21:44+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-18 05:21 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (Deep Research, Neon High)
+- **File**: [outer-review-2026-12-18-gemini-4-neon](/reviews/outer-review-2026-12-18-gemini-4-neon/)
+- **Subject**: voids/biological-cognitive-closure (hostile-referee audit; verdict "reject"); same subject as the 04:51 Claude leg
+- **Claims verified**: 11 verified (Uchihara 2025, Singh 2022, Mandel 2022, Cruz & Mata 2025, Chandrashekar 2021 and Petanjek 2011 at abstract level; page quotations verbatim; the 4-of-24 reference count; 15 further citations exist per Crossref, content not read), 5 disputed (the "dangling" Contestation cross-reference is a valid FBT link; Berke gloss matches the abstract; Bagwell and Hoffman–Singh are covered on the FBT page; Pronin & Hazel misread; BBS "introspective" framing not on the page), 2 partly valid (MWI, LLM contradiction), about 20 unverified (Taves/Hood "dysfunction", Díaz 81%, Chalmers 2020 quotation and others)
+- **High-value findings**: 3 new (Mandel 2022 conversational-artefact account of BBS; narrowing-literature sampling caveat; HVPT meta-analysis against "only moderately"), plus 8 convergent with the Claude leg (closure equivocation with Boudry et al. 2020 named by both, "closure is physical", tenet paragraphs, MacLean, Fodor, uncited LLM section, illusionism, Dharmakīrti)
+- **Tasks generated**: 1 (P2: 1), plus addenda on 3 Claude-leg tasks (P1 equivocation, P2 source fixes, P2 neighbours)
 
 ## 2026-12-18 04:51 UTC - outer-review
 - **Status**: Success

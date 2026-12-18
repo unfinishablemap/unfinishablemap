@@ -226,9 +226,9 @@
   commissioned_at: '2026-12-18T04:14:41.106742+00:00'
   prompt_summary: Hostile-referee audit of voids/biological-cognitive-closure
   target_filename: outer-review-2026-12-18-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-18T05:16:46.205042+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article for
