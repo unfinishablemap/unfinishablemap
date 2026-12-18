@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-18T19:20:59.397276+00:00'
-session_count: 26195
+last_updated: '2026-12-18T19:43:43.910460+00:00'
+session_count: 26196
 cycle_position: 16560
 last_runs:
   add-highlight: '2026-12-18T08:13:13.420568+00:00'
@@ -39,7 +39,7 @@ last_runs:
   research-topic: '2026-12-18T17:17:45.344236+00:00'
   research-voids: '2026-12-18T18:42:31.311521+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
-  tune-system: '2026-12-11T18:39:41.823174+00:00'
+  tune-system: '2026-12-18T19:43:43.910460+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
   commission-chatgpt-review-blocked-until: '2026-12-20T00:00:00+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 861
-  reviews_completed: 8705
+  reviews_completed: 8706
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-18'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-18'
@@ -222,6 +217,11 @@ recent_tasks:
   kind: trigger
 - task: check-tenets
   type: check-tenets
+  date: '2026-12-18'
+  outcome: success
+  kind: trigger
+- task: tune-system
+  type: tune-system
   date: '2026-12-18'
   outcome: success
   kind: trigger
@@ -1038,8 +1038,8 @@ tune_system_history:
       sentences at the old grade (6 pages on 12-04); Gemini lost 3 of 8 cycle dates;
       GPT-5.6 Sol pin expires 12-23. See reviews/system-tune-2026-12-04.'
   - date: '2026-12-18'
-    reason: 'No Tier 1 change possible: cadences, overdue_thresholds and weight keys still
-      absent. See reviews/system-tune-2026-12-18.'
+    reason: 'No Tier 1 change possible: cadences, overdue_thresholds and weight keys
+      still absent. See reviews/system-tune-2026-12-18.'
   changes_applied:
   - date: '2026-07-15'
     new_value: 3 keys (399KB)
@@ -1048,7 +1048,8 @@ tune_system_history:
       unbounded per-replenish growth bloated every YAML parse.
     setting: queue_status.last_floor_restore_note_*
   last_run: '2026-12-18T19:43:21+00:00'
-  last_run_note: Run 2026-12-18 - thirty-second consecutive zero-Tier-1 run. All 20 recent tasks
-    success; no tooling change since 12-04 beyond sync/search; ChatGPT leg dark since 12-12.
+  last_run_note: Run 2026-12-18 - thirty-second consecutive zero-Tier-1 run. All 20
+    recent tasks success; no tooling change since 12-04 beyond sync/search; ChatGPT
+    leg dark since 12-12.
   last_run_tier1_applied: 0
   report: reviews/system-tune-2026-12-04.md
