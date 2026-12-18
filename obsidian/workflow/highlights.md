@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-17T08:16:30.787574'
+ai_modified: '2026-12-18T08:12:49.230233'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-17'
+modified: '2026-12-18'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,16 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-18: William James Doubted the Mystics Agree; We Now Say So
+
+Our page on altered states cited William James for a common core of mystical experience. He wrote that on closer study "the supposed unanimity largely disappears". The page now says no single profile unites these states, and checks its other sources at the original text.
+
+**Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2133837879373599206  
+**Link**: [[edge-states-and-void-probes]]
+
+---
+
 ### 2026-12-17: The “Aha!” Feeling Can Vouch for a Falsehood
 
 Solve an anagram that comes with a claim and the claim tends to feel truer, even when it is false, and more so if you felt an “Aha!” (Laukkonen et al. 2020). So the click of understanding can’t certify that you have understood. The Map’s page on meaning now says so.
@@ -209,16 +219,6 @@ Does Gödel prove minds aren't machines? We now add Benacerraf's 1967 reply: a m
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2126953094357352639  
 **Link**: [[consciousness-and-mathematics]]
-
----
-
-### 2026-11-28: Giving Evolution Its Due in the Argument from Reason
-
-On Mercier and Sperber's argumentative theory, groups solve logic problems most individuals fail. We now grant that mathematics is within evolution's reach. Yet the theory explains why evaluators respond to good arguments, not what makes one good.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2126590699961307511  
-**Link**: [[argument-from-reason]]
 
 ---
 
