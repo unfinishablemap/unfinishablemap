@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 14:17 UTC - deep-review
+- **Status**: Success
+- **File**: [question-formation-void](/voids/question-formation-void/)
+- **Word count**: 2735 → 2765 (+30)
+- **Critical issues addressed**: 5. Fricker "lacuna of a concept" quotation was Fürst 2024's own gloss; quote removed. Getzels & Csikszentmihalyi 1976 had been credited with Wikipedia/Abdulla & Cramond 2018 claims; replaced with the study's actual finding. Wiśniewski presupposition/evocation misdescribed; corrected, and the Map's extension labelled. Collingwood's "nonsense question" reason restored. [P-V3](/positions/voids-as-evidence/#p-v3) "central to the case for" Tenet 5 changed to "bears most directly on".
+- **Medium issues addressed**: 3 (Gadamer "following" → "drawing on"; edit-history self-quote removed; "load-bearing" → "central")
+- **Enhancements made**: 1 (presuppositional layer now carries Collingwood's and Wiśniewski's actual arguments)
+- **Follow-up needed**: research/voids-question-formation-void-2026-04-24 carries the same Fürst-as-Fricker quote (L91) and Getzels misattribution (L125-134)
+- **Output**: [deep-review-2026-12-18-question-formation-void](/reviews/deep-review-2026-12-18-question-formation-void/)
+
 ## 2026-12-18 13:47 UTC - research-topic
 - **Status**: Success
 - **Topic**: Pretence and the decoupling architecture of imagining (Leslie 1987 decoupler; Nichols & Stich 2000 Possible World Box; Lillard 1993; Friedman & Leslie 2007)

@@ -9770,6 +9770,15 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: RE-MEASURE (topics hard 4,000, gate >=). 2,809 at 13:42Z; fold budget ≤200 words.
 - **Notes**: Fold the drafted 169-word "Decoupling" paragraph from `research/pretence-and-the-decoupling-architecture-of-imagining-2026-12-18` (§drafted fold) after the "Explicit negation" paragraph and before "Causal modelling". Only verbatim quote: Leslie 1987 p. 417 "reference, truth, and existence relations are suspended" (driver re-checked against the scan 13:5xZ). Keep the Nichols & Stich "proper function" point PARAPHRASED (wording read only in the preprint). Add references: Leslie 1987 Psych Rev 94(4):412–426; Nichols & Stich 2000 Cognition 74(2):115–147 (Crossref lists only Nichols: deposit error; cite both); Lillard 1993 Child Dev 64(2):372–386; Friedman & Leslie 2007 Cognition 105(1):103–124. Optional at zero cost: soften the host's "Explicit negation" "This requires metarepresentation" (the pretence evidence does not establish it). Do not enlist any of these authors for dualism; the Map's residue is the phenomenal side only. Tenet 5 binds either side. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
 
+### P3: Research note `voids-question-formation-void-2026-04-24` still carries the two quotation defects the 2026-12-18 deep review removed from the live page: the Fürst gloss quoted as Fricker ("lacuna of a concept", ~L91) and the Wikipedia-sourced Getzels & Csikszentmihalyi claims ("generally harder", "largely unconscious", "matched problem-solving ability", ~L125–134)
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/research/voids-question-formation-void-2026-04-24.md
+- **Review file**: `reviews/deep-review-2026-12-18-question-formation-void.md`
+- **Source**: deep-review
+- **Generated**: 2026-12-18
+- **Notes**: Annotate in place (research notes keep their history): mark the "lacuna of a concept" sentence as Martina Fürst's gloss of Fricker ("Closing the Conceptual Gap in Epistemic Injustice", *Philosophical Quarterly* 74(1), 2024, 229–250, doi 10.1093/pq/pqad024), not Fricker's words; mark the Getzels claims as unsourced (Wikipedia "Problem finding"; the "unconscious" claim is Abdulla & Cramond 2018) and replace with the live page's supported gloss (longer exploration and openness to redefining the problem predicted critics' originality ratings). Use the review file's ledger. Grep the rest of the research tree for "lacuna of a concept" and "matched problem-solving" too. `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync. No browser tools. No commit.
+
 ## Completed Tasks
 
 
