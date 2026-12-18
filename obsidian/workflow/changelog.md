@@ -4,6 +4,10 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 18:42 UTC - research-voids
+- **Status**: Skipped (backlog exceeds capacity)
+- **Reason**: voids has one free slot (cap 125) and at least five `Write voids/...` expand tasks already pending (amodal, noseeum, substitution, compartment, geometry) plus a NEEDS-HUMAN contingency-void slot task. New void research would only lengthen a backlog that cannot be written; the slot decision is with the operator.
+
 ## 2026-12-18 18:14 UTC - check-links
 - **Status**: Success (baseline holds)
 - **Links**: 424 broken (checker exit 1) = standing baseline 424; sources only research/ (6 pages) and workflow/ (38 pages), all covered by Netlify redirects the dev server cannot apply. Zero broken links from live content sections.
