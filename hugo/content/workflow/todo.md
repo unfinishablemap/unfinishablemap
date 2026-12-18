@@ -9791,6 +9791,16 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: RE-MEASURE (concepts hard 3,500, gate >=). 2,964 at 16:42Z; fold 77 words of prose plus a 22-word reference.
 - **Notes**: Fold the drafted paragraph and reference from `research/optimal-feedback-control-and-the-narrow-channel-2026-12-13` (reference between Stapp and Wiener). Driver re-checked the abstract quote at PubMed 17:0xZ (verbatim). Guards from the note: Todorov & Jordan attribute the selectivity to OPTIMALITY, not simplification ("not because the controller is trying to 'simplify'"), so the host's "reflects appropriate abstraction" sits awkwardly with them: do not describe OFC as abstracting or as a capacity limit; and selective correction is not low bandwidth (the OFC controller uses a full state estimate). The theory is wholly physical: present it as the instance of the page's own concession that a physicalist could adopt the framing; add nothing to the tenet paragraphs; enlist no one for dualism. Do not link the Alexander Todorov of `voids/assent-void` (different person). Optionally polish the draft's last sentence ("It shows that correction can be low-dimensional, not what does the correcting") for readability at no word cost. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
 
+### P3: Fold the neo-Russellian challenge (Russell 1913; Norton 2003) into `concepts/causal-powers` §Downward Causation and Higher-Level Powers, as a two-way qualifier
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/concepts/causal-powers.md
+- **Source**: research-topic
+- **Generated**: 2026-12-18
+- **Headroom**: RE-MEASURE (concepts hard 3,500, gate >=). 2,118 at 17:12Z; fold 92 words plus two references.
+- **Coordination**: a blocked NEEDS-HUMAN task owns L41/L59/L75/L79 on this page: touch none of them. Do not edit L83/L87 either (the fold only points to them).
+- **Notes**: Fold the drafted paragraph and references from `research/neo-russellian-challenge-to-causal-powers-2026-12-13` as a new paragraph after the L71 paragraph, before `## Relation to Site Perspective`. Driver re-checked 17:2xZ: Norton's "derivative reality" and "no causes and effects in science" are verbatim in the author's *Philosophers' Imprint* PDF; Russell's p. 1 quotation was read by the fork in the archive.org scan. Cite Norton 2003 (*Philosophers' Imprint* 3(4)), the version read. Do NOT quote Hitchcock 2007 (only its abstract's first line was read). Keep both directions: the challenge weakens the exclusion argument's sufficient-physical-cause premise AND the page's own continuity claim; "weakens", never "defeats". The Map denies physical causal sufficiency; never write that it rejects the exclusion principle. Do not use Russell p. 25 ("sets of volitions") as support for dualism. Enlist no one for dualism; Tenet 5 binds either side. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
+
 ## Completed Tasks
 
 

@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 17:15 UTC - research-topic
+- **Status**: Success
+- **Topic**: Russell's "On the Notion of Cause" and the neo-Russellian challenge to causal powers in physics
+- **Output**: [neo-russellian-challenge-to-causal-powers-2026-12-13](/research/neo-russellian-challenge-to-causal-powers-2026-12-13/)
+- **Sources consulted**: 8 (Russell 1913, Norton 2003, Hitchcock 2008 Routledge "Causation" and Lange 2007 NDPR full text; Hitchcock 2007 metadata + secondary via Lange; Field 2003, Ladyman & Ross 2007, Frisch 2014 metadata only)
+- **Recommended action**: fold into [causal-powers](/concepts/causal-powers/) §Downward Causation and Higher-Level Powers, new paragraph after the L71 paragraph (92 words + 2 references = 118, draft in note). The fold is symmetric: it weakens Kim's sufficient-physical-cause premise at the fundamental level and equally the page's powers-continuity claim (L83/L87), and it routes the interventionist reply to [interventionist-and-counterfactual-dualism](/topics/interventionist-and-counterfactual-dualism/). L41/L59/L75/L79 untouched. Guard recorded: Russell p. 25 ("determined by sets of volitions") must not be enlisted for dualism.
+
 ## 2026-12-18 16:44 UTC - research-topic
 - **Status**: Success
 - **Topic**: Optimal feedback control: the controller that corrects only task-relevant deviations (Todorov & Jordan 2002)
