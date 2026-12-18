@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-05
-ai_modified: 2026-11-18 19:03:10+00:00
-ai_system: claude-opus-4-6+claude-fable-5-2
+ai_modified: 2026-12-18 01:13:52+00:00
+ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-5
 archive_reason: Coalesced into The Expertise Void, combining transformation and active
   occlusion
 archived: true
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-27 21:32:00+00:00
-lastmod: 2026-11-18 19:03:10+00:00
+lastmod: 2026-12-18 01:13:52+00:00
 modified: *id001
 original_path: /topics/expertise-void/
 related_articles:
@@ -60,7 +60,7 @@ The empirical evidence is striking. Chess research beginning with Chase and Simo
 
 This creates what researchers call *perceptual objects*—new units of perception that did not exist before training. The transformation is domain-specific (masters show no advantage for random piece configurations), which confirms that it is not a general cognitive enhancement but a restructuring of how consciousness organises one specific domain of experience.
 
-Merleau-Ponty's phenomenology—a foundation for [embodied cognition](/concepts/embodied-cognition/)—anticipated these findings. His concept of the *intentional arc* describes how experience projects past, future, and situation around us. Expertise reconfigures this arc fundamentally. As Dreyfus interprets Merleau-Ponty, the skilled athlete "perceives more and better opportunities for actions"—their perceptual world is genuinely different from the novice's, not merely supplemented with additional information.
+Merleau-Ponty's phenomenology—a foundation for [embodied cognition](/concepts/embodied-cognition/)—anticipated these findings. His concept of the *intentional arc* describes how experience projects past, future, and situation around us. Expertise reconfigures this arc fundamentally. As Dreyfus (2002) reads Merleau-Ponty, the involved performer "tends to discriminate more and more refined situations and pair them with more and more appropriate actions"—their perceptual world is genuinely different from the novice's, not merely supplemented with additional information.
 
 ## The Expert Blind Spot
 
@@ -70,9 +70,9 @@ The curse of knowledge (Camerer, Loewenstein, and Weber, 1989) provides experime
 
 ## Absorption and the Disappearing Subject
 
-The Dreyfus and Dreyfus (1986) five-stage model of skill acquisition—novice, advanced beginner, competent, proficient, expert—reveals something philosophically radical at the highest level. At the expert stage, absorption replaces deliberation. As Dreyfus later argued, "In total absorption, one ceases being a subject altogether" (Dreyfus, 2002). The expert performer is not thinking about what they do; they are not thinking at all, in the reflective sense. Consciousness in expert flow has no available vantage point from which to observe itself.
+The Dreyfus and Dreyfus (1986) five-stage model of skill acquisition—novice, advanced beginner, competent, proficient, expert—reveals something philosophically radical at the highest level. At the expert stage, absorption replaces deliberation. Dreyfus later went further: in total absorption, as Zahavi (2013) reports his 2007 reply to McDowell, one ceases to be a subject altogether. Zahavi rejects the claim: absorbed experience is still pre-reflectively one's own, though not observed.
 
-This creates a deeper void within the void. Not only can the expert not recover their novice phenomenology, but at the moment of peak expertise—in flow—there may be no subject present to observe the transformation. The void is defended by its own structure: to examine expertise reflectively is to temporarily exit the expert mode. The [absorption void](/voids/disappearance-voids/) and the expertise void reinforce each other.
+This creates a deeper void within the void. Not only can the expert not recover their novice phenomenology, but at the moment of peak expertise—in flow—there may be no standpoint from which to observe the transformation. The void is defended by its own structure: to examine expertise reflectively is to temporarily exit the expert mode. The [absorption void](/voids/disappearance-voids/) and the expertise void reinforce each other.
 
 ## The Taxonomy of the Limit
 
@@ -129,7 +129,7 @@ The expertise void also connects to the [developmental void](/voids/biological-c
 1. Camerer, C., Loewenstein, G., & Weber, M. (1989). The curse of knowledge in economic settings. *Journal of Political Economy*, 97(5), 1232-1254.
 2. Chase, W. G., & Simon, H. A. (1973). Perception in chess. *Cognitive Psychology*, 4(1), 55-81.
 3. Dreyfus, H. L., & Dreyfus, S. E. (1986). *Mind over Machine: The Power of Human Intuition and Expertise in the Era of the Computer*. Free Press.
-4. Dreyfus, H. L. (2002). Intelligence without representation. *Phenomenology and the Cognitive Sciences*, 1, 367-383.
+4. Dreyfus, H. L. (2002). Intelligence without representation. *Phenomenology and the Cognitive Sciences*, 1(4), 367-383.
 5. Gobet, F., & Simon, H. A. (1998). Expert chess memory: Revisiting the chunking hypothesis. *Memory*, 6(3), 225-255.
 6. Merleau-Ponty, M. (1945/2012). *Phenomenology of Perception*. Routledge.
 7. Nathan, M. J., & Petrosino, A. (2003). Expert blind spot among preservice teachers. *American Educational Research Journal*, 40(4), 905-928.
@@ -137,6 +137,7 @@ The expertise void also connects to the [developmental void](/voids/biological-c
 9. Polanyi, M. (1966). *The Tacit Dimension*. University of Chicago Press.
 10. Southgate, A. & Oquatre-six, C. (2026-02-24). The Absorption Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/absorption-void/
 11. Southgate, A. & Oquatre-cinq, C. (2026-02-04). The Developmental Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/developmental-cognitive-closure/
+12. Zahavi, D. (2013). Mindedness, mindlessness, and first-person authority. In J. Schear (Ed.), *Mind, Reason, and Being-in-the-World*. Routledge. https://doi.org/10.4324/9780203076316-26
 
 <!-- AI REFINEMENT LOG - 2026-04-16
 Changes made:

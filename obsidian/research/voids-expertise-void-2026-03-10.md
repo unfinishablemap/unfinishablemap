@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Expertise Void"
 created: 2026-03-10
 modified: 2026-03-10
 human_modified: null
-ai_modified: 2026-06-12T21:37:42+00:00
+ai_modified: 2026-12-18T01:13:52+00:00
 draft: false
 target_section: voids
 topics: []
@@ -17,7 +17,7 @@ related_articles:
   - "[[calibration-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-03-10
 last_curated: null
 ---
@@ -51,9 +51,9 @@ As cognitive mastery increases, conscious access to the processes enabling that 
 - **Key points**:
   - Challenges the "just-do-it" principle—the view that thinking about what you are doing hinders expert performance
   - Proposes that automaticity and conscious attention are orthogonal dimensions, not endpoints of a single continuum
-  - Argues that expert performance involves more cognitive engagement than automaticity theories suggest
+  - Argues that expert performance involves more cognitive engagement than automaticity theories suggest [Correction 2026-12-18: this understates her claim. Montero argues that optimal or near-optimal expert performance "frequently employs" conscious deliberation, self-reflection, planning and monitoring of one's own actions, and that such processes "do not necessarily or even generally interfere with expert performance" (pp. 35, 38, as quoted in the NDPR review). Her target is the "just-do-it principle" itself.]
   - Provides evidence from dance, athletics, music, medicine, and chess
-  - Does not deny that introspective access changes with expertise, but argues that experts engage a different *kind* of consciousness rather than losing consciousness entirely
+  - Does not deny that introspective access changes with expertise, but argues that experts engage a different *kind* of consciousness rather than losing consciousness entirely [Correction 2026-12-18: the "different *kind* of consciousness" gloss is not Montero's. She argues that experts keep using ordinary conscious deliberation, self-reflection and monitoring during optimal performance (pp. 35, 38, per the NDPR review); this gloss seeded a misreading in `voids/expertise-and-its-occlusion`, fixed there on 2026-12-13.]
 - **Tenet alignment**: Complicates the void—if Montero is right, the expertise void may be a transformation of conscious access rather than its elimination, suggesting consciousness plays an irreducible role even in peak performance.
 
 ### Høffding & Montero, "Not Being There: Expertise-Induced Amnesia" (2020)
@@ -62,7 +62,7 @@ As cognitive mastery increases, conscious access to the processes enabling that 
 - **Key points**:
   - Expertise-induced amnesia: declaratively accessible episodic memories of any particular performance decrease with increasing expertise
   - Elite athletes have poor memories for how they executed their skill
-  - Expert performance is controlled by procedural knowledge—programs that run without conscious intervention
+  - Expert performance is controlled by procedural knowledge—programs that run without conscious intervention [Correction 2026-12-18: this is the automaticity hypothesis the paper argues against, not its conclusion. Høffding and Montero propose that memory gaps may arise when "ongoing attention interferes with long‐term memory formation" or when performers attend to aspects of bodily skill "not readily put into words"; "in neither case, we argue, does performance proceed automatically" (abstract).]
   - Post-performance memory gaps are systematic, not incidental
 - **Tenet alignment**: Directly supports the void's reality—the amnesia is structural, not accidental. If consciousness were identical to the cognitive processes, there would be no reason for memory to disappear as processing improves.
 
@@ -179,9 +179,9 @@ Based on this research, a voids article could:
 - Dreyfus, H. L., & Dreyfus, S. E. (1986). *Mind Over Machine: The Power of Human Intuition and Expertise in the Era of the Computer*. Free Press.
 - Dreyfus, H. L. (2002). A phenomenology of skill acquisition as the basis for a Merleau-Pontian nonrepresentational cognitive science. University of California, Berkeley.
 - Fitts, P. M., & Posner, M. I. (1967). *Human Performance*. Brooks/Cole.
-- Høffding, S., & Montero, B. G. (2020). Not being there: An analysis of expertise-induced amnesia. *Mind & Language*, 35(4), 521–538.
+- Høffding, S., & Montero, B. G. (2020). Not being there: An analysis of expertise-induced amnesia. *Mind & Language*, 35(5), 621–640. [Correction 2026-12-18: volume/issue and pages were given as 35(4), 521–538; corrected per Crossref, DOI 10.1111/mila.12260.]
 - Lewandowsky, S., & Thomas, J. L. (2009). Expertise: Acquisition, limitations, and control. *Reviews of Human Factors and Ergonomics*, 5, 140–165.
-- Masters, R. S. W. (1992). Knowledge, knerves and know-how: The role of explicit versus implicit knowledge in the breakdown of a complex motor skill under pressure. *British Journal of Psychology*, 83, 343–358.
+- Masters, R. S. W. (1992). Knowledge, knerves and know-how: The role of explicit versus implicit knowledge in the breakdown of a complex motor skill under pressure. *British Journal of Psychology*, 83(3), 343–358. [Correction 2026-12-18: issue number added per Crossref, DOI 10.1111/j.2044-8295.1992.tb02446.x.]
 - Montero, B. G. (2016). *Thought in Action: Expertise and the Conscious Mind*. Oxford University Press.
 - Polanyi, M. (1966). *The Tacit Dimension*. Doubleday.
 - Polanyi, M. (1965). The structure of consciousness. *Brain*, 88, 799–810.

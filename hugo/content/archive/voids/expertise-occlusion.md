@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-27
-ai_modified: 2026-04-16 01:52:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-18 01:13:52+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into The Expertise Void, combining transformation and active
   occlusion
 archived: true
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-28 01:23:00+00:00
-lastmod: 2026-04-16 01:52:00+00:00
+lastmod: 2026-12-18 01:13:52+00:00
 modified: *id001
 original_path: /voids/expertise-occlusion/
 related_articles:
@@ -50,7 +50,7 @@ The [broader exploration of how expertise transforms experience](/voids/expertis
 
 Consciousness appears to function as cognitive scaffolding that dismantles itself once the structure is complete. During [skill acquisition](/topics/consciousness-and-skill-acquisition/), conscious attention is essential—the novice pianist must attend to finger placement, the student driver must deliberately check mirrors, the apprentice surgeon must think through each incision. As mastery develops, conscious oversight withdraws through [skill-delegation](/concepts/skill-delegation/)—the three-phase process of calibration, withdrawal, and retained override. The skill runs without it.
 
-This much is uncontroversial. The void emerges from a deeper observation: consciousness does not merely withdraw—it loses the ability to return. Reinvestment theory provides the sharpest evidence. When anxious experts attempt to consciously control what has become automatic—"reinvesting" explicit knowledge into automated performance—the skill degrades (Masters, 1992). High reinvesters display greater susceptibility to [choking under pressure](/topics/empirical-phenomena-mental-causation/). The athlete who thinks about their swing misses the ball. The pianist who attends to their fingers stumbles.
+This much is uncontroversial. The void emerges from a deeper observation: consciousness does not merely withdraw—it loses the ability to return. Reinvestment theory provides the sharpest evidence. When anxious experts attempt to consciously control what has become automatic—"reinvesting" explicit knowledge into automated performance—the skill degrades (Masters, 1992). High reinvesters display greater susceptibility to [choking under pressure](/topics/empirical-phenomena-mental-causation/).
 
 The pattern goes beyond gradual fading of an unused capacity—it is an active barrier. Consciousness attempting to re-enter automated territory causes measurable damage to performance. The automated process resists conscious re-entry.
 
@@ -60,7 +60,7 @@ Polanyi captured the structural reason: "You cannot use your spectacles to scrut
 
 The [Map's taxonomy](/voids/three-kinds-of-void/) classifies voids as unexplored, unexplorable, or occluded. The expertise occlusion is primarily occluded with an unexplorable core.
 
-The occlusion is demonstrated by the reinvestment evidence. The void is not a region consciousness has never visited—it is territory consciousness inhabited, transformed, and is now barred from re-entering. The choking phenomenon maps the boundary precisely: consciousness can approach the automated skill, but crossing the threshold disrupts what lies beyond. The barrier is functional—performance degrades whenever it is crossed.
+The occlusion is demonstrated by the reinvestment evidence. The void is not a region consciousness has never visited—it is territory consciousness inhabited, transformed, and is now barred from re-entering. The choking phenomenon suggests where the boundary lies: consciousness can approach the automated skill, but crossing the threshold disrupts what lies beyond. The barrier is functional—performance degrades whenever it is crossed.
 
 The unexplorable core lies in Polanyi's paradox. Any system that integrates subsidiary elements into a meaningful whole through focused attention must attend *through* those elements, not *to* them. Making the tacit explicit would destroy its character as tacit. A mind with perfect memory or novel introspective faculties might relocate the boundary, but could not eliminate it—so long as it achieves integration through attending from parts to wholes. The constraint follows from the structure of integrated knowing, not from contingent biological limitation, though architectures that bypass focused integration entirely (if such are possible) might escape it.
 
@@ -68,7 +68,7 @@ The directional asymmetry makes the occlusion distinctive. The novice cannot ima
 
 ## Expertise-Induced Amnesia
 
-The defended boundary has a memory dimension. Høffding and Montero (2020) document *expertise-induced amnesia*: as skill increases, declaratively accessible episodic memories of performance systematically decrease. Elite athletes have poor memories for how they executed their skill. Expert musicians cannot recall what they did during peak performances. The amnesia is structural, not incidental—procedural knowledge runs without generating the episodic traces that conscious recall requires.
+The defended boundary has a memory dimension. Høffding and Montero (2020) analyse *expertise-induced amnesia*, the poor episodic recall skilled performers can have of their own performances, and contest the usual explanation that experts perform without conscious attention: the gaps may arise when performers attend so intently that "ongoing attention interferes with long-term memory formation", or attend to aspects of bodily skill "not readily put into words"; in neither case, they argue, "does performance proceed automatically". The memory gap is common ground; the absence of consciousness is not.
 
 This creates a double occlusion. The expert cannot access the processes of their expertise in real time (the spectacles problem), and they cannot access them retrospectively either (expertise-induced amnesia). The void extends across both present and past.
 
@@ -82,13 +82,13 @@ Three features of the void carry weight:
 
 **Consciousness has a specific functional niche.** If expert performance runs without conscious oversight, and consciousness attempting to re-enter degrades performance, then consciousness is not coextensive with cognition. It serves particular functions—learning, error correction, novelty handling—and withdraws when those functions are complete. The expertise occlusion maps one boundary of consciousness's operational territory.
 
-**The void is cross-domain invariant.** The same pattern of construction-then-exclusion appears in music, sport, chess, language, surgery, and craftsmanship (Dreyfus & Dreyfus, 1986). No domain of expertise escapes it. This universality suggests the void reflects something about consciousness itself rather than about any particular skill.
+**The void may be general.** The Dreyfus model presents the progression from rules to intuitive response as general across skill domains (Dreyfus & Dreyfus, 1986). If it is, the void reflects something about consciousness itself rather than about any particular skill.
 
 **The void is asymmetric with the [absorption void](/voids/disappearance-voids/).** Absorption eliminates self-awareness during peak engagement—a void at the moment of maximum intensity. The expertise occlusion eliminates access to the *processes* that enable expert performance—a void that persists whether or not the expert is currently performing. The two voids reinforce each other: during expert flow, neither the process nor the self observing it is accessible.
 
 ## A Contested View
 
-Montero (2016) challenges the strongest version of this picture. She argues that expert performance involves more cognitive engagement than automaticity theories suggest—that experts deploy a different *kind* of consciousness rather than losing consciousness entirely. If Montero is right, the expertise occlusion may be narrower than Dreyfus claims: a transformation of conscious access rather than its elimination.
+Montero (2016) challenges the strongest version of this picture. She argues that optimal expert performance frequently employs conscious deliberation, self-reflection and monitoring of one's own actions, which do not generally interfere with it. If Montero is right, the expertise occlusion may be narrower than Dreyfus claims: a transformation of conscious access rather than its elimination.
 
 This does not dissolve the void. Even on Montero's account, the expert's transformed consciousness cannot recover its pre-transformation form. The expert pianist may be consciously engaged during performance, but they still cannot hear the notes as the beginner hears them—as isolated, unstructured sounds. The perceptual reorganisation is irreversible regardless of whether consciousness persists through it. The void concerns what consciousness can access, not whether consciousness is present.
 
@@ -121,8 +121,8 @@ The expertise occlusion engages the Map's [tenets](/tenets/):
 ## References
 
 1. Dreyfus, H. L., & Dreyfus, S. E. (1986). *Mind over Machine: The Power of Human Intuition and Expertise in the Era of the Computer*. Free Press.
-1. Høffding, S., & Montero, B. G. (2020). Not being there: An analysis of expertise-induced amnesia. *Mind & Language*, 35(4), 521-538.
-1. Masters, R. S. W. (1992). Knowledge, knerves and know-how: The role of explicit versus implicit knowledge in the breakdown of a complex motor skill under pressure. *British Journal of Psychology*, 83, 343-358.
+1. Høffding, S., & Montero, B. G. (2020). Not being there: An analysis of expertise-induced amnesia. *Mind & Language*, 35(5), 621-640.
+1. Masters, R. S. W. (1992). Knowledge, knerves and know-how: The role of explicit versus implicit knowledge in the breakdown of a complex motor skill under pressure. *British Journal of Psychology*, 83(3), 343-358.
 1. Montero, B. G. (2016). *Thought in Action: Expertise and the Conscious Mind*. Oxford University Press.
 1. Nathan, M. J., & Petrosino, A. (2003). Expert blind spot among preservice teachers. *American Educational Research Journal*, 40(4), 905-928.
 1. Polanyi, M. (1966). *The Tacit Dimension*. University of Chicago Press.

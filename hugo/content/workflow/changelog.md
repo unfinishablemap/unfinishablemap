@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 01:14 UTC - refine-draft
+- **Status**: Success
+- **Files**: [voids-expertise-void-2026-03-10](/research/voids-expertise-void-2026-03-10/); archive voids/expertise-occlusion, topics/expertise-void
+- **Source**: reviews/deep-review-2026-12-13-expertise-and-its-occlusion follow-ups 1, 3, 4
+- **Changes**: Research note: 5 dated [Correction 2026-12-18] brackets (Montero "more cognitive engagement" understatement and "different *kind* of consciousness" gloss, per NDPR quoting pp. 35, 38; Høffding & Montero "procedural knowledge" line is the hypothesis the paper rejects, per abstract; H&M 35(4) 521–538 → 35(5) 621–640 and Masters 83 → 83(3), per Crossref). Archive expertise-occlusion: six-domain Dreyfus list + "cross-domain invariant"/"No domain escapes it" → live E17 generality wording; Montero gloss → her stated thesis; H&M "document … procedural knowledge runs" → their actual attention-interference hypothesis (live L88 wording); "maps the boundary precisely" → "suggests where the boundary lies"; "misses the ball / stumbles" sentences cut; H&M and Masters refs corrected. Archive expertise-void: "ceases being a subject" misquote (cited to Dreyfus 2002) → reported via Zahavi 2013 with Zahavi's rejection (live E9); "no subject present" → "no standpoint" (E10); "more and better opportunities" misquote → verified Dreyfus 2002 string; Dreyfus 2002 1 → 1(4); Zahavi 2013 added to references. Archive notices kept.
+- **Engagement**: Montero, Zahavi/Dreyfus: reported between authors (Mode Three); no Map-voice adoption.
+- **Published**: yes (archive)
+
 ## 2026-12-18 00:42 UTC - refine-draft
 - **Status**: Success
 - **Files**: [taxonomy-of-voids](/apex/taxonomy-of-voids/), [naturally-occluded](/concepts/naturally-occluded/), [three-kinds-of-void](/voids/three-kinds-of-void/), [intrinsic-nature-void](/voids/intrinsic-nature-void/); archive whether-real, intentionality-void, scale-void, substrate-void

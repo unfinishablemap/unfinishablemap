@@ -39,18 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: Four live pages credit McGinn with a "closed to calculus" example (rat/calculus) that McGinn 1989 does not contain; his own example there is the monkey and the electron (the rat-and-prime-maze example is usually Chomsky's)
-- **Type**: refine-draft
-- **File**: obsidian/apex/taxonomy-of-voids.md
-- **Secondary files**: obsidian/voids/intrinsic-nature-void.md, obsidian/concepts/naturally-occluded.md, obsidian/voids/three-kinds-of-void.md
-- **Status**: pending
-- **Source**: deep-review 2026-12-14 02:57Z (`voids/meta-epistemology-of-limits`), follow-up; McGinn 1989 full text searched: "calculus" 0 hits, monkey/electron present; driver grep 03:0xZ (4 live files carry "closed to calculus")
-- **Generated**: 2026-12-14
-- **Review file**: reviews/deep-review-2026-12-14-meta-epistemology-of-limits.md
-- **Headroom**: re-measure each file with analyze_length before editing (three-kinds-of-void was 2,893/3,000 on 12-13: NET ≤ 0 there); each edit word-neutral.
-- **Caution**: FOUR FILES; report each by name. VERIFY FIRST: check McGinn's later works (The Problem of Consciousness 1991; Problems in Philosophy 1993; The Mysterious Flame 1999) and Chomsky (Reflections on Language 1975; the rat in a prime-number maze) before editing. If McGinn does use a rat/calculus example in a later work you can quote, re-cite it there instead of changing the example. Otherwise use McGinn 1989's own monkey/electron example or attribute the rat example correctly. Cognitive closure is a naturalist thesis; enlist no one for dualism. No browser tools.
-- **Notes**: Re-grep `closed to calculus` (and nearby "rat") on each file, print the live line, fix word-neutrally, keep each page's surrounding claims. The archive copies (4 hits) need only a factual correction if the live fix lands. ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copies.
-
 ### P3: The defects fixed on `voids/expertise-and-its-occlusion` on 2026-12-13 survive in its seeding research note and two archived predecessors: Montero glossed as "a different *kind* of consciousness", Zahavi's rejected claim restated as the page's ("has no available vantage point"), an unsourced six-domain universality claim credited to Dreyfus & Dreyfus 1986 ("No domain of expertise escapes it"), and a wrong Masters pagination
 - **Type**: refine-draft
 - **File**: obsidian/research/voids-expertise-void-2026-03-10.md
@@ -9727,6 +9715,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-18: Four live pages credit McGinn with a "closed to calculus" example (rat/calculus) that McGinn 1989 does not contain; his own example there is the monkey and the electron (the rat-and-prime-maze example is usually Chomsky's)
+- **Type**: refine-draft
+- **File**: obsidian/apex/taxonomy-of-voids.md
+- **Notes**: Re-grep `closed to calculus` (and nearby "rat") on each file, print the live line, fix word-neutrally, keep each page's surrounding claims. The archive copies (4 hits) need only a factual correction if the live fix lands. ai_modified from `date -u`; append your own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify the Hugo copies.
 
 ### ✓ 2026-12-17: `concepts/prebiotic-collapse` L154 says modulating collapse in neural systems "suffices for free will" — flagged against L132 by tenet check 2026-09-25 and never queued, and contrary to [P-A2](/positions/agency-and-will/#p-a2) (authorship needs agent causation, not event-causal indeterminism); L62 gives an unsourced reason for Wigner's change of mind that two sibling pages contradict; L144 names avian magnetoreception without linking its canonical home
 - **Type**: refine-draft
