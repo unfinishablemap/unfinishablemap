@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 16:16 UTC - research-topic
+- **Status**: Success
+- **Topic**: Structured imagination and design fixation (Ward 1994; Jansson & Smith 1991)
+- **Output**: [structured-imagination-and-design-fixation-2026-12-18](/research/structured-imagination-and-design-fixation-2026-12-18/)
+- **Sources consulted**: 9 (1 full text review, 5 abstracts, 3 metadata only)
+- **Recommended action**: fold into [creative-aesthetic-void](/voids/creative-aesthetic-void/) §The Imagination Bound (116-word draft in note). Ward 1994 and Jansson & Smith 1991 are metadata only (abstracts elided, ScienceDirect 403) and must not be cited for content; the fold cites the abstract-read Smith, Ward & Schumacher 1993 and Ward et al. 2000/2002 instead.
+
 ## 2026-12-18 15:52 UTC - research-topic
 - **Status**: Success
 - **Topic**: Imagination as a source of knowledge: constrained imagining (Kind & Kung 2016; Kind, Williamson, Egeland)
