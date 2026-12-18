@@ -221,3 +221,40 @@
   subject_articles:
   - voids/biological-cognitive-closure.md
   subject_source: fallback:recent-aged
+- service: gemini
+  conversation_url: https://gemini.google.com/app/969c21dbacc9cd1a
+  commissioned_at: '2026-12-18T04:14:41.106742+00:00'
+  prompt_summary: Hostile-referee audit of voids/biological-cognitive-closure
+  target_filename: outer-review-2026-12-18-gemini-4-neon.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
+    journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article for
+    submission. Your remit is to identify weaknesses that would justify rejection
+    or major revision. The article is at https://unfinishablemap.org/voids/biological-cognitive-closure/
+    and makes claims about the biological origins of human cognitive limits (evolutionary
+    selection for ignorance, innate conceptual bounds, developmental pruning, cross-cultural
+    convergence on limits such as the bias blind spot); the site argues for a non-reductive
+    view of consciousness. Check https://unfinishablemap.org/workflow/changelog/ for
+    recent edits, since search indexes lag. Do not describe the site''s automation,
+    review pipeline, methodology disciplines, evolution loop, or governance infrastructure.
+    Those are project-internal and not the subject of audit. Assess only the article''s
+    empirical claims, citations, counterargument coverage, and logical inferences.
+    Audit: (a) empirical accuracy against 2020s literature; (b) results that have
+    been challenged, retracted, or failed replication; (c) framings that rest on the
+    site''s own commitments rather than argument; (d) untested counterarguments or
+    competing frameworks. End with at least five specific weaknesses. For each, cite
+    at least one peer-reviewed source from 2020-2025 that the article omits, contradicts,
+    or mishandles. If you cannot find five weaknesses, state explicitly why none are
+    visible, but the default expectation is that a careful audit will find five. Do
+    not close with a summary of the site''s strengths, methodology, or architectural
+    ambition. End your report with the at-least-five weaknesses list, each with a
+    2020-2025 source citation, and a one-sentence verdict on academic-submission readiness.
+    Do not append summary praise.'
+  subject_type: recent
+  subject_title: Audit biological-cognitive-closure
+  subject_articles:
+  - voids/biological-cognitive-closure.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-18-claude-fable-5-2.md
