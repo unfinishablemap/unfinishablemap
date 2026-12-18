@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-18T05:42:34.642289+00:00'
-session_count: 26168
+last_updated: '2026-12-18T06:15:14.815943+00:00'
+session_count: 26169
 cycle_position: 16546
 last_runs:
   add-highlight: '2026-12-17T08:16:58.944773+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
   collect-claude-review: '2026-12-18T04:52:06.950599+00:00'
   collect-gemini-review: '2026-12-18T05:22:50.278318+00:00'
-  combine-outer-reviews: '2026-12-15T07:51:32.119554+00:00'
+  combine-outer-reviews: '2026-12-18T06:15:14.815943+00:00'
   commission-chatgpt-review: '2026-12-13T02:12:22.634950+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-18T03:14:38.579804+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 856
-  reviews_completed: 8700
+  reviews_completed: 8701
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-17'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-17'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-18'
   outcome: success
   kind: trigger
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2026-12-18'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/wanting-liking-and-the-value-in-mechanism-fork/
