@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 19:43 UTC - tune-system
+- **Status**: Success (no change possible)
+- **Period**: 2026-12-04T21:11Z to now; 20 recent tasks, all success
+- **Findings**: 0 cadence (no keys), 0 failure, 1 queue (fold hand-mints), 2 review (sibling-sentence residue; void quotation fidelity), 0 convergence (no writer)
+- **Tier 1 changes**: 0 applied (no cadence, threshold or weight keys exist)
+- **Tier 2 recommendations**: 0 new (12-04 set carried)
+- **Tier 3**: ChatGPT model before 12-23 (time-bound); Gemini 6/13 dates; fold auto-mint; research-voids capacity skip; coalesce pool exhausted
+- **Output**: [system-tune-2026-12-18](/reviews/system-tune-2026-12-18/)
+
 ## 2026-12-18 19:20 UTC - check-tenets
 - **Status**: Warnings
 - **Files checked**: 96 (81 post-12-14-report pages read by word diff, 40 tenet sections read in full; 15 pre-commit pages covered by the 12-14 report)
