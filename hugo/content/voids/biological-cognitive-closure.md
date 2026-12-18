@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-23
-ai_modified: 2026-12-10 22:55:20+00:00
+ai_modified: 2026-12-18 07:12:39+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 author: null
 coalesced_from:
@@ -14,7 +14,7 @@ concepts:
 - '[[llm-consciousness]]'
 - '[[cognitive-phenomenology]]'
 created: 2026-01-24
-date: &id001 2026-12-10
+date: &id001 2026-12-18
 description: 'Human cognitive limits have biological origins: evolution selects for
   ignorance where it confers fitness advantage, innate architecture bounds which concepts
   can form, and developmental pruning progressively narrows what remains. Cross-cultural
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-10 22:55:20+00:00
-lastmod: 2026-12-10 22:55:20+00:00
+lastmod: 2026-12-18 07:12:39+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -90,7 +90,7 @@ Convergent limits could be *architectural* (inherent to any mind structured as o
 
 ### The Fitness-Beats-Truth Theorem
 
-The [Fitness-Beats-Truth theorem](/concepts/fitness-beats-truth/), proved by Chetan Prakash and co-authors including Donald Hoffman and Manish Singh, shows that, taken over all fitness functions and prior measures, a perceptual strategy tuned to fitness payoffs strictly dominates one tuned to objective truth with probability at least (|X| − 3)/(|X| − 1) for a perceptual space of size |X| — a generic dominance that approaches certainty as the space grows, rather than a universal one (Prakash et al. 2021). Earlier evolutionary-game simulations agree: "strict interface strategies that are tuned to fitness routinely drive naïve realist and weak critical realist strategies to extinction" (Hoffman et al. 2015). The same paper marks the boundary — veridical perception survives where fitness varies monotonically with truth — and Berke et al. (2022) find it returning when perception serves many independent goals, so the transfer from the model to real perceivers is contested (see [Contestation and Limits](/concepts/fitness-beats-truth/#contestation-and-limits)). On Hoffman's interface theory, perception is a species-specific interface optimised for useful interaction rather than veridical representation.
+The [Fitness-Beats-Truth theorem](/concepts/fitness-beats-truth/), proved by Chetan Prakash and co-authors including Donald Hoffman and Manish Singh, shows that, taken over all fitness functions and prior measures, a perceptual strategy tuned to fitness payoffs strictly dominates one tuned to objective truth with probability at least (|X| − 3)/(|X| − 1) for a perceptual space of size |X| — a generic dominance that approaches certainty as the space grows, rather than a universal one (Prakash et al. 2021). Earlier evolutionary-game simulations agree: "strict interface strategies that are tuned to fitness routinely drive naïve realist and critical realist strategies to extinction" (Hoffman et al. 2015). The same paper marks the boundary — veridical perception survives where fitness varies monotonically with truth — and Berke et al. (2022) find it returning when perception serves many independent goals, so the transfer from the model to real perceivers is contested (see [Contestation and Limits](/concepts/fitness-beats-truth/#contestation-and-limits)). On Hoffman's interface theory, perception is a species-specific interface optimised for useful interaction rather than veridical representation.
 
 ### Adaptive Limitation Beyond Perception
 

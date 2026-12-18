@@ -4,6 +4,11 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T06:13:32+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 07:12 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[fitness-beats-truth]], [[naturally-occluded]], [[biological-cognitive-closure]]; archive evolved-cognitive-limits, adaptive-cognitive-limits (voids and concepts)
+- **Change**: Hoffman, Singh & Prakash 2015 quotation: "naïve realist and weak critical realist strategies" → "naïve realist and critical realist strategies", matching the published PBR article (the word "weak" came from the author manuscript via the 2026-10-22 deep review). No sentence on the FBT page depended on it; the page has no citation ledger.
+
 ## 2026-12-18 06:13 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2026-12-18

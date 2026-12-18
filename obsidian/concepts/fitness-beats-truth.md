@@ -2,9 +2,9 @@
 title: "Fitness-Beats-Truth Theorem"
 description: "Prakash, Hoffman and colleagues' theorem that selection generically favours fitness-tuned over veridical perception, how far that result reaches, and what it implies for parsimony arguments against dualism."
 created: 2026-03-15
-modified: 2026-05-19
+modified: 2026-12-18
 human_modified:
-ai_modified: 2026-10-22T19:49:08+00:00
+ai_modified: 2026-12-18T07:12:39+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -28,7 +28,7 @@ last_deep_review: 2026-10-22T19:49:08+00:00
 
 The Fitness-Beats-Truth (FBT) theorem, proved by Chetan Prakash and co-authors including Donald Hoffman and Manish Singh (Prakash et al. 2021), holds that natural selection favours perceptual strategies tuned to fitness payoffs over strategies tuned to objective truth. It is a formal result rather than an empirical observation, and its claim is probabilistic: over all possible fitness functions and prior measures, the probability that a fitness-only strategy strictly dominates a truth-seeking strategy is at least (|X| − 3)/(|X| − 1), where |X| is the size of the perceptual space—so as that space grows, fitness-only perception *generically* drives truth-seeking perception to extinction.
 
-Earlier evolutionary-game simulations point the same way: "strict interface strategies that are tuned to fitness routinely drive naïve realist and weak critical realist strategies to extinction" (Hoffman et al. 2015). The theorem bears on philosophical arguments that invoke parsimony or intuitive plausibility, because it argues that our sense of what reality looks like reflects survival value rather than metaphysical accuracy. The strength of that bearing is contested: critics hold that the skeptical conclusion Hoffman draws from the formal result is self-defeating (Bagwell 2023, *Synthese* 201:25), and simulations with multiple independent goals find veridical perception returning (Berke et al. 2022), so the Map treats the downstream metaphysical payload as argued-but-contested even while granting the game-theoretic result at its bounded site (see [[#contestation-and-limits|Contestation and Limits]]).
+Earlier evolutionary-game simulations point the same way: "strict interface strategies that are tuned to fitness routinely drive naïve realist and critical realist strategies to extinction" (Hoffman et al. 2015). The theorem bears on philosophical arguments that invoke parsimony or intuitive plausibility, because it argues that our sense of what reality looks like reflects survival value rather than metaphysical accuracy. The strength of that bearing is contested: critics hold that the skeptical conclusion Hoffman draws from the formal result is self-defeating (Bagwell 2023, *Synthese* 201:25), and simulations with multiple independent goals find veridical perception returning (Berke et al. 2022), so the Map treats the downstream metaphysical payload as argued-but-contested even while granting the game-theoretic result at its bounded site (see [[#contestation-and-limits|Contestation and Limits]]).
 
 ## The Formal Result
 

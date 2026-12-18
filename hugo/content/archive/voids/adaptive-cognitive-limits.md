@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-24
-ai_modified: 2026-12-10 23:18:43+00:00
+ai_modified: 2026-12-18 07:12:39+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into Evolved Cognitive Limits
 archived: true
@@ -19,7 +19,7 @@ description: Human-AI inquiry into whether cognitive blind spots are evolutionar
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-10 23:18:43+00:00
+lastmod: 2026-12-18 07:12:39+00:00
 modified: *id001
 original_path: /voids/adaptive-cognitive-limits/
 related_articles:
@@ -43,7 +43,7 @@ Some cognitive limits are not defects but features. The Unfinishable Map's [void
 
 The most striking evidence that cognitive limits can be adaptive comes from Donald Hoffman, Manish Singh, and Chetan Prakash. Their Fitness-Beats-Truth (FBT) theorem proves mathematically that perceptual strategies tuned to fitness payoffs generically dominate strategies tuned to objective truth — with probability approaching 1, taken over all fitness functions and prior measures, as the perceptual space grows.
 
-This is not an empirical generalisation but a formal result (Prakash et al. 2021). Earlier evolutionary-game simulations point the same way: "strict interface strategies that are tuned to fitness routinely drive naïve realist and weak critical realist strategies to extinction" (Hoffman et al. 2015). Organisms that saw reality more accurately were outcompeted by organisms that saw reality in fitness-relevant ways.
+This is not an empirical generalisation but a formal result (Prakash et al. 2021). Earlier evolutionary-game simulations point the same way: "strict interface strategies that are tuned to fitness routinely drive naïve realist and critical realist strategies to extinction" (Hoffman et al. 2015). Organisms that saw reality more accurately were outcompeted by organisms that saw reality in fitness-relevant ways.
 
 Hoffman's implication is that perception operates as a species-specific interface — like a desktop GUI — optimised for useful interaction rather than veridical representation. The interface hides the underlying reality not because it cannot access it but because accessing it would compromise function.
 
