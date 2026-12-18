@@ -9699,6 +9699,17 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: the register is at 5,997 words and the calibration-history file at 3,995/4,000; both edits cost words, so trim as the review suggests (drop P-Q8's repeated *PNAS* reference) and keep net change minimal.
 - **Notes**: Apply items 2 and 4 of the review with its OLD/NEW strings and its merged `Updated 2026-12-18` note, placed by the P-Q8 calibration-history line (the "Last reviewed" anchor occurs twice). No band moves. Propagate the P-Q8 wording to the three pages that copy it (`topics/evolution-under-dualism` L131 belongs to another open P3; leave it). Add the 5 °C / 30 mT scoping on the magnetoreception page L64. `tenets.md` L79 "establishes a biological *precedent*" → "suggests", length-neutral. Tenet 5 binds both sides: do not swing to overstating the neural case. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - positions-evolve`; sync and verify Hugo copies. No browser tools. No commit.
 
+### P3: The defects fixed on `voids/vagueness-void` on 2026-12-18 survive in its seeding research note: Hampton credited with cross-cultural typicality data, a philosophy-of-psychiatry chapter called an "Empirical paper" with an unread second quotation, Papineau's dispute mis-framed, and Schwitzgebel's naturalist argument called "consonant" with Tenet 5
+- **Type**: refine-draft
+- **File**: obsidian/research/voids-vagueness-void-2026-04-30.md
+- **Status**: pending
+- **Source**: deep-review 2026-12-18 01:5xZ (`voids/vagueness-void`), follow-ups; driver checked the Schwitzgebel 2023 abstract at Crossref ("Assuming mainstream naturalism about consciousness")
+- **Generated**: 2026-12-18
+- **Review file**: reviews/deep-review-2026-12-18-vagueness-void.md
+- **Headroom**: No length gate on research notes.
+- **Caution**: Research note only: add bracketed dated corrections `[Correction 2026-12-18: ...]` beside the original text; do not rewrite it. Do NOT edit `voids/vagueness-void` (2,991/3,000). The review grepped live and archive pages and found no other copies.
+- **Notes**: Strings (re-grep each with `grep -c -F`, count 1, print the live line first): L106 "Cognitive vagueness is robust, cross-cultural, and not eliminable by definition."; L170 "Hampton's typicality data, multiple-definitions models, and graded category membership are robust across cultures and tasks." (Hampton 2007 is a theoretical paper; multiple-definitions is Gruenenfelder 2019, one hypothesis); L116 "Schwitzgebel's argument is consonant with Occam's-razor-has-limits." (his argument assumes mainstream naturalism, which the Map denies); L140 "Papineau argues phenomenal concepts are vague." (over which property they pick out, per Schwitzgebel §8 quoting Papineau 2003 p. 215); L146 "- **Type**: Empirical paper" (Keil, Keuck & Hauswald 2016 is a philosophy overview chapter); L150 the "by its very nature cannot be eliminated through scientific discoveries" quotation (context not read); L151 "Empirical confirmation that for mental kinds"; L185 "These experiences are well-attested" (philosophical description and introspection, not controlled studies). MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere in the string; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify the Hugo copy. No browser tools. No commit.
+
 ## Completed Tasks
 
 

@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 01:52 UTC - deep-review
+- **Status**: Success
+- **File**: [vagueness-void](/voids/vagueness-void/)
+- **Word count**: 3038 → 2991 (-47)
+- **Critical issues addressed**: 6 (Schwitzgebel naturalist premise adopted against the Map's own phenomenal-sorites-problem stance, now reported with stance and the introspective face decoupled from presence-sharpness; "Empirical psychiatry confirms" → Keil/Keuck/Hauswald 2016 overview, verified quote only; Hampton "across cultures" removed; Papineau kind-indeterminacy qualifier; "subjects report" phenomenology reframed as illustration; orphan refs Taylor removed / Cobreros & Tranchini cited, metadata completed)
+- **Medium issues addressed**: 5
+- **Enhancements made**: 2
+- **Engagement**: Simon: Mode Three + scope restriction; Schwitzgebel: reported, naturalist premise named; epistemicism: Mode One (unchanged)
+- **Output**: [deep-review-2026-12-18-vagueness-void](/reviews/deep-review-2026-12-18-vagueness-void/)
+
 ## 2026-12-18 01:14 UTC - refine-draft
 - **Status**: Success
 - **Files**: [voids-expertise-void-2026-03-10](/research/voids-expertise-void-2026-03-10/); archive voids/expertise-occlusion, topics/expertise-void

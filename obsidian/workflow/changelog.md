@@ -4,6 +4,16 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-17T16:26:10+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-18 01:52 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/vagueness-void]]
+- **Word count**: 3038 → 2991 (-47)
+- **Critical issues addressed**: 6 (Schwitzgebel naturalist premise adopted against the Map's own phenomenal-sorites-problem stance, now reported with stance and the introspective face decoupled from presence-sharpness; "Empirical psychiatry confirms" → Keil/Keuck/Hauswald 2016 overview, verified quote only; Hampton "across cultures" removed; Papineau kind-indeterminacy qualifier; "subjects report" phenomenology reframed as illustration; orphan refs Taylor removed / Cobreros & Tranchini cited, metadata completed)
+- **Medium issues addressed**: 5
+- **Enhancements made**: 2
+- **Engagement**: Simon: Mode Three + scope restriction; Schwitzgebel: reported, naturalist premise named; epistemicism: Mode One (unchanged)
+- **Output**: [[reviews/deep-review-2026-12-18-vagueness-void]]
+
 ## 2026-12-18 01:14 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[voids-expertise-void-2026-03-10]]; archive voids/expertise-occlusion, topics/expertise-void
