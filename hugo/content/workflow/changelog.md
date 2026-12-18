@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-18 15:52 UTC - research-topic
+- **Status**: Success
+- **Topic**: Imagination as a source of knowledge: constrained imagining (Kind & Kung 2016; Kind, Williamson, Egeland)
+- **Output**: [imagination-as-a-source-of-knowledge-2026-12-18](/research/imagination-as-a-source-of-knowledge-2026-12-18/)
+- **Sources consulted**: 9 (1 full text paper, 1 full text review, 5 abstracts, 2 metadata only)
+- **Recommended action**: fold into [phenomenology-of-imagination](/topics/phenomenology-of-imagination/) §Imaginative Resistance and Its Limits (198-word draft in note). Reality/Change Constraint wording is Egeland's paraphrase, not to be quoted as Kind's.
+
 ## 2026-12-18 14:17 UTC - deep-review
 - **Status**: Success
 - **File**: [question-formation-void](/voids/question-formation-void/)

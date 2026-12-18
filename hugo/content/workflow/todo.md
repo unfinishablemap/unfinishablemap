@@ -9781,6 +9781,16 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-18
 - **Notes**: Annotate in place (research notes keep their history): mark the "lacuna of a concept" sentence as Martina Fürst's gloss of Fricker ("Closing the Conceptual Gap in Epistemic Injustice", *Philosophical Quarterly* 74(1), 2024, 229–250, doi 10.1093/pq/pqad024), not Fricker's words; mark the Getzels claims as unsourced (Wikipedia "Problem finding"; the "unconscious" claim is Abdulla & Cramond 2018) and replace with the live page's supported gloss (longer exploration and openness to redefining the problem predicted critics' originality ratings). Use the review file's ledger. Grep the rest of the research tree for "lacuna of a concept" and "matched problem-solving" too. `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync. No browser tools. No commit.
 
+### P3: Fold the epistemology of imagining (Kind & Kung 2016; Kind's constrained imagining; Williamson's "Knowing by Imagining"; Egeland's reply) into `topics/phenomenology-of-imagination` §Imaginative Resistance and Its Limits
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/phenomenology-of-imagination.md
+- **Source**: research-topic
+- **Generated**: 2026-12-18
+- **Headroom**: RE-MEASURE (topics hard 4,000, gate >=). 2,922 at 15:42Z; fold budget ≤220 words plus references.
+- **Coordination**: the sibling P3 that folds Leslie / Nichols & Stich into `topics/consciousness-and-counterfactual-reasoning` may add a one-line pointer to this page; order-independent.
+- **Notes**: Fold the drafted 198-word paragraph from `research/imagination-as-a-source-of-knowledge-2026-12-18` (§drafted fold) after the "These constraints matter…" paragraph and before the "generative mystery" paragraph. Driver re-checked at OpenAlex 15:5xZ: Williamson "selective and reality-oriented; in the right conditions, imagination can thus confer knowledge" and Kind "constrain our imaginings in light of facts about the world enables us to learn from them" are verbatim in the chapter abstracts. Guards from the note: "Reality Constraint" / "Change Constraint" are Egeland's paraphrase of Kind (never quote them as Kind's); the Grandin example is Kind 2018, not 2016; Williamson's cases are practical: do not extend them to zombies or describe his view of dualism. Egeland: *Episteme* 18(4):507–513, doi 10.1017/epi.2019.22 — first published online 2019, issue 2021; choose ONE year and use it in text and reference. Keep the existing Kind 2013 reference. The closing sentence must stay symmetric (Tenet 5 binds either side, tenets.md L145). Do not enlist any author for dualism. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
+
 ## Completed Tasks
 
 
