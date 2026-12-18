@@ -163,7 +163,8 @@
   status: abandoned
   collect_attempts: 2
   last_attempt_at: '2026-12-17T06:43:17.955358+00:00'
-  failure_reason: 'Report never finished: Writing your report... with Stop live at 88, 121 and 147 min; 453 websites, no change'
+  failure_reason: 'Report never finished: Writing your report... with Stop live at
+    88, 121 and 147 min; 453 websites, no change'
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article for
     submission. Your remit is to identify weaknesses that would justify rejection
@@ -192,3 +193,31 @@
   subject_articles:
   - voids/meaning-void.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-17-claude-fable-5-2.md
+- service: claude
+  conversation_url: https://claude.ai/chat/e076251f-e19f-3a6d-afb7-003b1c8e2e32
+  commissioned_at: '2026-12-18T03:14:22.313958+00:00'
+  prompt_summary: Hostile-referee audit of voids/biological-cognitive-closure
+  target_filename: outer-review-2026-12-18-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Act as a hostile but fair referee. Please audit the article https://unfinishablemap.org/voids/biological-cognitive-closure/
+    on The Unfinishable Map (site root https://unfinishablemap.org), last substantively
+    modified 2026-12-10. Check every citation and quotation against its primary source:
+    right author, year, work, and wording, and whether the article''s paraphrase preserves
+    the source''s hedges and conditions (especially McGinn''s cognitive-closure argument
+    and any Chomsky or evolutionary-epistemology attributions). Identify missed counterarguments,
+    overclaims, places where the Map''s dualist tenets are protected by bracketing
+    rather than argued for, and stale references that 2020s literature has superseded.
+    Assess how well the article integrates with neighbouring voids and concept pages
+    it links to. Your web search may lag 24-48 hours behind recent edits, so consult
+    the site changelog at https://unfinishablemap.org/workflow/changelog/ and read
+    the live page directly before asserting anything about its current text. End your
+    report with a list of concrete potential improvements to specific articles and
+    to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit biological-cognitive-closure
+  subject_articles:
+  - voids/biological-cognitive-closure.md
+  subject_source: fallback:recent-aged
