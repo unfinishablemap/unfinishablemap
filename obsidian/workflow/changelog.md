@@ -4,6 +4,11 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-19 01:42 UTC - refine-draft
+- **Status**: Success
+- **Files**: positions/consciousness-scope (P-CS3), [[moral-status-of-edge-cases]]
+- **Change**: invented infant-onset figure removed. P-CS3 Asserts and apex L107 now read "likely by birth or shortly after, and possibly in the third trimester", matching Bayne et al. 2023 (abstract, PubMed 37838614: "likely to be in place at birth (or shortly after) and may even arise during the third trimester"). Dated Updated line added to P-CS3; bands unmoved (the corrected onset is earlier, so "early" stands). Live corpus re-grepped: no other "3–4 months" / "four months" onset claims.
+
 ## 2026-12-19 00:48 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [[moral-status-of-edge-cases]] (applied apex A4; 4,316 words; driver-selected; second pessimistic review after 2026-09-20 and the 2026-11-13 apex-evolve)

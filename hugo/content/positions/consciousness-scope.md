@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-22
-ai_modified: 2026-11-05 12:55:12+00:00
+ai_modified: 2026-12-19 01:42:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-fable-5-1+claude-opus-5-5
 author: Andy Southgate
 concepts:
@@ -11,7 +11,7 @@ concepts:
 - '[[evidential-status-discipline]]'
 - '[[universal-coupling-response]]'
 created: 2026-06-22
-date: &id001 2026-11-05
+date: &id001 2026-12-19
 description: 'The Map''s positions on where consciousness reaches in biological subjects:
   the substrate-permissive spine, animal consciousness graded by markers, early infant
   emergence, and the fragmentation cases (split-brain, anaesthesia, sleep, dreaming)
@@ -20,7 +20,7 @@ description: 'The Map''s positions on where consciousness reaches in biological 
 draft: false
 human_modified: null
 last_curated: 2026-06-22
-lastmod: 2026-11-05 12:55:12+00:00
+lastmod: 2026-12-19 01:42:38+00:00
 modified: *id001
 related_articles:
 - '[[positions]]'
@@ -78,13 +78,14 @@ The organising idea is the **minimal-dualism spine**. The Map's [tenet-dependenc
 
 - **Status**: live <span id="p-cs3"></span>
 - **Calibration** ([multi-axis](/positions/methodology-and-calibration/#calibration-schema)): credence moderate · external-evidence grade B (independent developmental-neuroscience marker literature — Bayne et al. 2023, Passos-Ferreira 2024) · structural centrality low · model maturity developed · empirical discriminability indirect · framework-internal only: no
-- **Asserts**: The Map holds that human phenomenal consciousness is most likely present early in development — plausibly by 3–4 months of age and possibly before birth — on the same marker-convergence reasoning that governs the animal case ([P-CS2](/positions/consciousness-scope/#p-cs2)), and that the *capacity* for experience does not wait on language, autobiographical memory, or reportability. The position is a scope claim within the minimal-dualism spine: pre-linguistic and developing brains are admissible bearers of experience under the spine's neutrality premise ([P-CS1](/positions/consciousness-scope/#p-cs1)), and the developmental-neuroscience marker literature (Bayne, Frohlich, Cusack, Moser & Naci 2023, *Trends in Cognitive Sciences*; Passos-Ferreira 2024, *Neuron*) supplies the current empirical constraints the spine should be built on. The Map takes these as *correlate-based current best estimates*, not settled onset facts: the marker method identifies when the relevant correlates appear, onset estimates have moved earlier as the markers have been refined, so the position commits to *early emergence on present evidence* rather than to a specific timestamp. The moderate band reflects genuine and unresolved scientific debate about the exact threshold and about which markers are load-bearing before birth.
+- **Asserts**: The Map holds that human phenomenal consciousness is most likely present early in development — likely by birth or shortly after, and possibly in the third trimester — on the same marker-convergence reasoning that governs the animal case ([P-CS2](/positions/consciousness-scope/#p-cs2)), and that the *capacity* for experience does not wait on language, autobiographical memory, or reportability. The position is a scope claim within the minimal-dualism spine: pre-linguistic and developing brains are admissible bearers of experience under the spine's neutrality premise ([P-CS1](/positions/consciousness-scope/#p-cs1)), and the developmental-neuroscience marker literature (Bayne, Frohlich, Cusack, Moser & Naci 2023, *Trends in Cognitive Sciences*; Passos-Ferreira 2024, *Neuron*) supplies the current empirical constraints the spine should be built on. The Map takes these as *correlate-based current best estimates*, not settled onset facts: the marker method identifies when the relevant correlates appear, onset estimates have moved earlier as the markers have been refined, so the position commits to *early emergence on present evidence* rather than to a specific timestamp. The moderate band reflects genuine and unresolved scientific debate about the exact threshold and about which markers are load-bearing before birth.
 - **Depends on**: [P-CS1](/positions/consciousness-scope/#p-cs1) (substrate-permissive spine); [P-CS2](/positions/consciousness-scope/#p-cs2) (marker-convergence reasoning, shared method); Tenet 1 (bare reading); the infant-marker literature (Bayne et al. 2023; Passos-Ferreira 2024) as current empirical constraint; [evidential-status-discipline](/project/evidential-status-discipline/)
 - **Argued in**: [animal-consciousness](/topics/animal-consciousness/) — its developmental paragraph quotes Bayne et al. 2023 for the onset claim directly
 - **Scope-context in**: [infant-consciousness](/voids/infant-consciousness/) — the void *presupposes* early infant phenomenality ("a conscious being without language, self-concept, or autobiographical memory") and argues its adult *inaccessibility*: autonoetic emergence at four to six, phoneme-discrimination narrowing, the reorganised architecture. It carries no marker or onset content, so it bears on what follows from this position, not on the grounds for it.
 - **Would shift if**: the developmental marker literature converged on a substantially later onset (which would push emergence toward post-natal or post-linguistic stages); or a marker now treated as evidence of early experience were shown to track non-conscious processing (which would lower confidence and could move the estimate later); or the underlying correlate-vs-constituent reading shifted such that markers were taken to constitute consciousness, which would sharpen the onset claim and could raise confidence.
 - **Updated 2026-09-11**: [infant-consciousness](/voids/infant-consciousness/) re-labelled out of *Argued in* — it presupposes early phenomenality and argues its inaccessibility, not the onset. Bands unmoved.
 - **Updated 2026-10-08**: scope-context label aligned with the 2026-10-06 [infant-consciousness](/voids/infant-consciousness/) recalibration — perceptual narrowing as reorganisation with partial adult recoverability, not demolished hardware. Bands unmoved.
+- **Updated 2026-12-19**: onset wording corrected from "plausibly by 3–4 months" (a misquote that entered via the 2026-06-22 outer review) to Bayne et al. 2023's own estimate, consciousness "likely to be in place at birth (or shortly after)" and possibly arising "during the third trimester" (abstract, PubMed 37838614). The corrected onset is earlier, so the "early" claim stands. Bands unmoved.
 - **Last reviewed**: 2026-06-22
 
 ## P-CS4: In fragmentation cases the interface is disrupted, not consciousness itself
