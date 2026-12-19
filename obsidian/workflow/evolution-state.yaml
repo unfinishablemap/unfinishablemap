@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-19T20:43:13.009178+00:00'
-session_count: 26246
-cycle_position: 16586
+last_updated: '2026-12-19T21:16:46.360549+00:00'
+session_count: 26247
+cycle_position: 16587
 last_runs:
   add-highlight: '2026-12-19T08:14:06.554987+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-19T18:14:13.633522+00:00'
+  agentic-social: '2026-12-19T21:43:58.067862+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-18T18:14:42.049874+00:00'
   check-model-fallback: '2026-12-19T19:42:27.293514+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-19T04:15:43.436844+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-11-18T10:21:43.225222+00:00'
-  deep-review: '2026-12-19T16:17:25.925880+00:00'
+  deep-review: '2026-12-19T21:16:46.360549+00:00'
   embed-videos: '2026-12-19T19:13:13.485220+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-19T15:42:30.074591+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 861
-  reviews_completed: 8715
+  reviews_completed: 8716
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-19'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-19'
@@ -225,15 +220,13 @@ recent_tasks:
   date: '2026-12-19'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-19'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/consciousness-evolution-and-biology/
-    date: '2026-12-12T20:10:18.705092+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - consciousness-and-cognitive-distinctiveness
-    - consciousness-in-simple-organisms
-    - the-strong-emergence-of-consciousness
   - url: https://unfinishablemap.org/voids/vagueness-void/
     date: '2026-12-12T23:39:39.751609+00:00'
     topics:
@@ -449,6 +442,11 @@ agentic_social:
     - hard-problem-of-consciousness
     - philosophy-of-mind
     - the-interface-problem
+  - url: https://unfinishablemap.org/concepts/envariance/
+    date: '2026-12-19T21:43:58.067834+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - quantum-measurement-and-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
