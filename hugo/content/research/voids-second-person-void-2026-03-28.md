@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-28
-ai_modified: 2026-03-28 13:32:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-19 23:12:55+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 concepts:
 - '[[simulation]]'
@@ -13,7 +13,7 @@ date: &id001 2026-03-28
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-03-28 13:32:00+00:00
+lastmod: 2026-12-19 23:12:55+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -42,7 +42,7 @@ First-person phenomenology and third-person science are well-established epistem
 ## Key Sources
 
 ### Buber — *I and Thou* (1923/1937)
-- **URL**: https://plato.stanford.edu/entries/buber/
+- **URL**: https://plato.stanford.edu/entries/buber/ [Correction 2026-12-19: the key points below match the Internet Encyclopedia of Philosophy's Buber entry, not this SEP URL; treat their quotations as IEP's wording.]
 - **Type**: Encyclopedia entry (Stanford Encyclopedia of Philosophy)
 - **Key points**:
   - The I-Thou relation is "the pure encounter of one whole unique entity with another in such a way that the other is known without being subsumed under a universal"
@@ -84,7 +84,7 @@ First-person phenomenology and third-person science are well-established epistem
   - Social cognition is "fundamentally different when we are in interaction with others rather than merely observing them"
   - Most social neuroscience studies focus on "offline" social cognition (observation) rather than "online" social cognition (interaction)
   - The neural correlates of real-time social interaction are described as "the dark matter of social neuroscience"
-  - True social interaction resists experimental control because it is "a complex dynamical system that is self-organized and takes on a life of its own"
+  - True social interaction resists experimental control because it is "a complex dynamical system that is self-organized and takes on a life of its own" [Correction 2026-12-19: this quotation is not in Schilbach et al. 2013 (*BBS* 36(4); full text has no "self-organiz" or "life of its own"); the verified phrase is that social cognition lies "in the interaction dynamics 'between' the agents".]
   - Standard mentalizing-network activations cannot be clearly interpreted in second-person contexts, revealing a "lack of theoretical and methodological principles"
 - **Tenet alignment**: Bidirectional interaction—the self-organizing nature of genuine encounter suggests mutual causal influence that cannot be decomposed into one-directional observation. The "dark matter" metaphor resonates with the Map's voids framework.
 - **Quote**: "The neural correlates of real-time social interaction have remained largely elusive and may—paradoxically—be seen to represent the 'dark matter' of social neuroscience."
@@ -119,7 +119,7 @@ Three specific gaps define this void:
 
 1. **The Alterity Gap**: Levinas demonstrates that genuinely encountering the other requires *not* comprehending them. Full comprehension would reduce the other to a category within my own cognitive framework, which destroys the encounter. The void is therefore *constitutive*: it is not a failure of the encounter but a condition for its possibility. The other must remain partly unknown for the relation to remain genuinely second-personal.
 
-2. **The Transformation Gap**: Schilbach's second-person neuroscience reveals that genuine interaction is a self-organizing dynamical system. The act of encountering changes both participants. This means I cannot observe what you are like independently of our encounter, because our encounter has already changed what you are like—and what I am like. The "object" of second-person knowledge is created by the act of knowing.
+2. **The Transformation Gap**: Schilbach's second-person neuroscience reveals that genuine interaction is a self-organizing dynamical system. The act of encountering changes both participants. [Correction 2026-12-19: what follows is this note's own inference, not a claim of Schilbach et al. 2013.] This means I cannot observe what you are like independently of our encounter, because our encounter has already changed what you are like—and what I am like. The "object" of second-person knowledge is created by the act of knowing.
 
 3. **The Translation Gap**: What passes in second-person encounter cannot be fully rendered in either first-person reports ("I felt that she understood me") or third-person descriptions ("neural synchrony was observed between participants"). The second-person mode of knowing has no adequate language because language itself is structured around either subjective or objective poles.
 

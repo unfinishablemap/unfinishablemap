@@ -4,7 +4,7 @@ description: "Each consciousness is sealed within itself, able to infer but neve
 created: 2026-01-27
 modified: 2026-04-18
 human_modified: null
-ai_modified: 2026-04-18T13:54:00+00:00
+ai_modified: 2026-12-19T23:12:55+00:00
 draft: false
 last_deep_review: 2026-03-28T21:26:00+00:00
 archived: true
@@ -40,7 +40,7 @@ related_articles:
   - "[[consciousness-and-collective-phenomena]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-01-27
 last_curated: null
 ---
@@ -99,7 +99,7 @@ None has bridged the void so far. They explain how we navigate the asymmetry, no
 
 ## Husserl's Paradox
 
-Edmund Husserl's phenomenological analysis cuts to the heart of the matter. He recognised that "the Other is accessible precisely insofar as they are constituted as ultimately inaccessible." The other person appears in experience as *another subject*—someone with their own inner life that I cannot enter. The very constitution of the other as another subject requires recognising what I cannot access.
+Edmund Husserl's phenomenological analysis cuts to the heart of the matter. He recognised that "the Other is accessible precisely insofar as they are constituted as ultimately inaccessible." [Correction 2026-12-19: the quoted Husserl sentence is not found in any Husserl text or SEP entry (deep review 2026-12-12 of `voids/voids-between-minds`); the verified wording is *Cartesian Meditations* §52 (Cairns tr., p. 114), "verifiable accessibility of what is not originally accessible".] The other person appears in experience as *another subject*—someone with their own inner life that I cannot enter. The very constitution of the other as another subject requires recognising what I cannot access.
 
 This is not failure but success. If I could directly access your experience, you would not be another subject—you would be an extension of me. The void is constitutive of intersubjectivity itself. Recognition of the void *is* recognition of the other as other.
 

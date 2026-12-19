@@ -5,6 +5,11 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-19 23:13 UTC - refine-draft
+- **Status**: Success (driver, direct)
+- **Task**: residues of the 2026-12-12 deep review of `voids/voids-between-minds` (case 60)
+- **Files** (10 bracketed `[Correction 2026-12-19: …]` notes, originals kept): research `voids-other-minds-void-2026-01-27` (2, Husserl), `voids-intersubjective-void-2026-02-01` (1, Husserl), `voids-second-person-void-2026-03-28` (3: Schilbach quote not in the paper; the note's own inference marked as such; Buber points are IEP's wording, not the SEP URL's); archive `voids/other-minds-void`, `voids/intersubjective-void`, `concepts/epistemology-of-other-minds-under-dualism` (Husserl → *Cartesian Meditations* §52, Cairns p. 114), `voids/second-person-void` (Schilbach). Live pages untouched.
+
 ## 2026-12-19 22:42 UTC - refine-draft
 - **Status**: Success (driver, direct)
 - **Files**: [[trilemma-of-selection]] 3,593 → 3,601; [[testing-the-map-from-inside]] 4,540 → 4,546 (analyze_length)

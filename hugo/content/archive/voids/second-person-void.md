@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-28
-ai_modified: 2026-04-18 13:54:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-19 23:12:55+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into The Voids Between Minds
 archived: true
 archived_date: 2026-04-18 13:54:00+00:00
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-04-09 11:56:00+00:00
-lastmod: 2026-04-18 13:54:00+00:00
+lastmod: 2026-12-19 23:12:55+00:00
 modified: *id001
 original_path: /voids/second-person-void/
 related_articles:
@@ -69,7 +69,7 @@ The alterity gap is therefore constitutive. The other *must* remain partly unkno
 
 ### The Transformation Gap
 
-The emerging field of second-person neuroscience reveals a second structural limit. Schilbach et al. (2013) demonstrate that social cognition is "fundamentally different when we are in interaction with others rather than merely observing them." Real-time social interaction is a self-organising dynamical system that resists experimental control because it "takes on a life of its own." The neural correlates of this process remain what Schilbach calls "the dark matter of social neuroscience."
+The emerging field of second-person neuroscience reveals a second structural limit. Schilbach et al. (2013) demonstrate that social cognition is "fundamentally different when we are in interaction with others rather than merely observing them." Real-time social interaction is a self-organising dynamical system that resists experimental control because it "takes on a life of its own." [Correction 2026-12-19: this quotation is not in Schilbach et al. 2013 (*BBS* 36(4); full text has no "self-organiz" or "life of its own"); the verified phrase is that social cognition lies "in the interaction dynamics 'between' the agents".] The neural correlates of this process remain what Schilbach calls "the dark matter of social neuroscience."
 
 The implication for the void: genuine encounter transforms both participants. I cannot observe what you are like independently of our meeting, because the meeting has already changed what you are like—and what I am like. The "object" of second-person knowledge is created by the act of knowing it. Every attempt to hold still what the encounter reveals distorts the revelation.
 

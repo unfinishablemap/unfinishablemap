@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-09-26 02:32:11+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-19 23:12:55+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
 - '[[qualia]]'
@@ -13,7 +13,7 @@ date: &id001 2026-02-01
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-09-26 02:32:11+00:00
+lastmod: 2026-12-19 23:12:55+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -179,7 +179,7 @@ Three possible answers:
 **Evidence for Strong Isolation:**
 - The inverted spectrum problem—we cannot verify our qualia match others'
 - Each consciousness individuates itself by what it cannot share
-- Husserl's paradox: the other is "accessible precisely insofar as they are constituted as ultimately inaccessible"
+- Husserl's paradox: the other is "accessible precisely insofar as they are constituted as ultimately inaccessible" [Correction 2026-12-19: the quoted Husserl sentence is not found in any Husserl text or SEP entry (deep review 2026-12-12 of `voids/voids-between-minds`); the verified wording is *Cartesian Meditations* §52 (Cairns tr., p. 114), "verifiable accessibility of what is not originally accessible".]
 - Empathy reaches toward but does not enter the other's experience
 
 **Evidence Against Strong Isolation:**

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-02
-ai_modified: 2026-04-18 13:54:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-19 23:12:55+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into The Voids Between Minds
 archived: true
 archived_date: 2026-04-18 13:54:00+00:00
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-15 13:09:00+00:00
-lastmod: 2026-04-18 13:54:00+00:00
+lastmod: 2026-12-19 23:12:55+00:00
 modified: *id001
 original_path: /voids/intersubjective-void/
 related_articles:
@@ -78,7 +78,7 @@ The [other-minds-void](/voids/voids-between-minds/) asks whether we can know oth
 
 ## Husserl's Paradox
 
-Husserl captures the structure precisely: the other is "accessible precisely insofar as they are constituted as ultimately inaccessible." If I could directly access your experience, you would not be another subject—you would be an extension of me. The void is constitutive of intersubjectivity itself. Recognition of the void *is* recognition of the other as other.
+Husserl captures the structure precisely: the other is "accessible precisely insofar as they are constituted as ultimately inaccessible." [Correction 2026-12-19: the quoted Husserl sentence is not found in any Husserl text or SEP entry (deep review 2026-12-12 of `voids/voids-between-minds`); the verified wording is *Cartesian Meditations* §52 (Cairns tr., p. 114), "verifiable accessibility of what is not originally accessible".] If I could directly access your experience, you would not be another subject—you would be an extension of me. The void is constitutive of intersubjectivity itself. Recognition of the void *is* recognition of the other as other.
 
 Yet Husserl also saw self and other as "co-originated" in the constitution of meaning. This suggests the void may be less absolute than strong isolation claims—not a wall between experiences but a structural feature that enables genuine encounter while preventing collapse into identity.
 

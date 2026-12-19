@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-06-02 13:55:03+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-19 23:12:55+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into Problem of Other Minds
 archived: true
 archived_date: 2026-06-13 13:32:06+00:00
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-05-31 00:00:00+00:00
-lastmod: 2026-06-02 13:55:03+00:00
+lastmod: 2026-12-19 23:12:55+00:00
 modified: *id001
 original_path: /concepts/epistemology-of-other-minds-under-dualism/
 related_articles:
@@ -96,7 +96,7 @@ Even with these resources, dualism acknowledges limits that physicalism can pret
 
 **Qualitative character stays private.** Interactionism establishes that consciousness causally influences behaviour, but it cannot establish *what it is like* for another person to have an experience. Causal traces reveal that experience exists and roughly what category it falls into (pain versus pleasure, seeing versus hearing). They do not reveal the intrinsic phenomenal character—the specific shade of your red, the texture of your grief. The [problem of other properties](/topics/consciousness-and-the-problem-of-other-properties/) develops this point systematically: the explanatory gap applies not just between physics and experience in general but between physics and *each specific quality* of experience. The [other minds void](/voids/voids-between-minds/) persists even for interactionists, and there may be [entire regions of another's experience](/voids/consciousness-only-territories/) that remain structurally beyond reach.
 
-Yet this limit is not purely negative. As Husserl recognised, the other is accessible *precisely insofar as* they are constituted as ultimately inaccessible. If I could directly access your experience, you would not be another subject but an extension of me. The void between minds is constitutive of genuine [intersubjectivity](/concepts/intersubjectivity/)—recognising the gap *is* recognising the other as other. The dualist should embrace this: the epistemic limit that makes other minds unknowable in full is the same feature that makes them genuinely *other* minds rather than projections of one's own.
+Yet this limit is not purely negative. As Husserl recognised, the other is accessible *precisely insofar as* they are constituted as ultimately inaccessible. [Correction 2026-12-19: this paraphrases a phrase found in no Husserl text; his verified formulation is *Cartesian Meditations* §52 (Cairns tr., p. 114), "verifiable accessibility of what is not originally accessible".] If I could directly access your experience, you would not be another subject but an extension of me. The void between minds is constitutive of genuine [intersubjectivity](/concepts/intersubjectivity/)—recognising the gap *is* recognising the other as other. The dualist should embrace this: the epistemic limit that makes other minds unknowable in full is the same feature that makes them genuinely *other* minds rather than projections of one's own.
 
 **Zombie immunity cannot be established.** No behavioural or neural test can definitively distinguish a conscious being from a philosophical zombie, because the zombie hypothesis is defined precisely by the absence of any such difference. The [zombie master argument](/concepts/zombie-master-argument/) shows this is not a temporary limitation awaiting better instruments but a structural feature of the epistemic landscape. The best we achieve is strong abductive inference, not demonstration.
 

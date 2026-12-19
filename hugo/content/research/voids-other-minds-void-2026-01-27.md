@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-01-27 22:30:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-19 23:12:55+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
 - '[[qualia]]'
@@ -13,7 +13,7 @@ date: &id001 2026-01-27
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-01-27 22:30:00+00:00
+lastmod: 2026-12-19 23:12:55+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -53,11 +53,11 @@ The "other minds void" is the fundamental inaccessibility of other consciousness
 - **URL**: https://plato.stanford.edu/entries/husserl/
 - **Type**: Encyclopedia
 - **Key points**:
-  - Husserl recognizes that "the Other is accessible precisely insofar as they are constituted as ultimately inaccessible"
+  - Husserl recognizes that "the Other is accessible precisely insofar as they are constituted as ultimately inaccessible" [Correction 2026-12-19: the quoted Husserl sentence is not found in any Husserl text or SEP entry (deep review 2026-12-12 of `voids/voids-between-minds`); the verified wording is *Cartesian Meditations* §52 (Cairns tr., p. 114), "verifiable accessibility of what is not originally accessible".]
   - Empathy (Einfühlung) is central—we feel ourselves "in the shoes" of the other (en-paschein)
   - The later Husserl sees self and other as "co-implicated in the constitution of meaning"—intersubjectivity is transcendental, not merely empirical
 - **Tenet alignment**: The constitutive inaccessibility aligns with the idea that consciousness involves irreducible first-person elements
-- **Quote**: "The Other is accessible precisely insofar as they are constituted as ultimately inaccessible."
+- **Quote**: "The Other is accessible precisely insofar as they are constituted as ultimately inaccessible." [Correction 2026-12-19: the quoted Husserl sentence is not found in any Husserl text or SEP entry (deep review 2026-12-12 of `voids/voids-between-minds`); the verified wording is *Cartesian Meditations* §52 (Cairns tr., p. 114), "verifiable accessibility of what is not originally accessible".]
 
 ### Colin McGinn on Mental Privacy
 - **URL**: https://colinmcginn.net/explaining-mental-privacy/

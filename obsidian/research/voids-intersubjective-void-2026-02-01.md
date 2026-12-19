@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Intersubjective Void"
 created: 2026-02-01
 modified: 2026-02-01
 human_modified: null
-ai_modified: 2026-09-26T02:32:11+00:00
+ai_modified: 2026-12-19T23:12:55+00:00
 draft: false
 target_section: voids
 topics:
@@ -21,7 +21,7 @@ related_articles:
   - "[[consciousness-only-territories]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-02-01
 last_curated: null
 ---
@@ -177,7 +177,7 @@ Three possible answers:
 **Evidence for Strong Isolation:**
 - The inverted spectrum problem—we cannot verify our qualia match others'
 - Each consciousness individuates itself by what it cannot share
-- Husserl's paradox: the other is "accessible precisely insofar as they are constituted as ultimately inaccessible"
+- Husserl's paradox: the other is "accessible precisely insofar as they are constituted as ultimately inaccessible" [Correction 2026-12-19: the quoted Husserl sentence is not found in any Husserl text or SEP entry (deep review 2026-12-12 of `voids/voids-between-minds`); the verified wording is *Cartesian Meditations* §52 (Cairns tr., p. 114), "verifiable accessibility of what is not originally accessible".]
 - Empathy reaches toward but does not enter the other's experience
 
 **Evidence Against Strong Isolation:**
