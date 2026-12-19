@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-09-30 11:26:23+00:00
+ai_modified: 2026-12-19 19:12:26.524624+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1
 author: null
 coalesced_from:
@@ -24,10 +24,15 @@ description: Groups are not conscious, but collective intentionality requires in
   and philosophically significant—yet implemented in individual minds, not a group
   substrate.
 draft: false
+embedded_videos:
+- embedded: 2026-12-19 19:12:26.524624+00:00
+  id: zPl4ZvbMgEM
+  source: notebooklm/0250-01-consciousness-and-collective-phenomena
+  url: https://www.youtube-nocookie.com/embed/zPl4ZvbMgEM
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-20 20:42:38+00:00
-lastmod: 2026-09-30 11:26:23+00:00
+lastmod: 2026-12-19 19:12:26.524624+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -55,6 +60,12 @@ topics:
 The Unfinishable Map defends two claims about consciousness and collective phenomena that initially seem to pull in opposite directions. First: groups are not conscious — no jury, market, or scientific community possesses phenomenal experience above the level of its individual members. Second: the most important collective phenomena — shared goals, institutional reality, normative commitment — depend constitutively on the phenomenal consciousness of individual participants. Groups do not think; but what groups achieve requires thinkers.
 
 This combination follows directly from the Map's dualist framework: consciousness interfaces with the physical world through quantum-sensitive neural substrates that individual brains possess and groups do not. Groups lack the architecture for collective experience, yet the distinctive capacities that consciousness confers on individuals — genuine understanding, normative sensitivity, recursive mindreading — are precisely what makes human collective achievement possible. Between these two claims lies a phenomenologically rich territory: the felt shift from I-mode to we-mode experience, where individual consciousness takes on genuinely collective intentional content while remaining individually implemented.
+
+<details class="yt-embed" data-video-id="zPl4ZvbMgEM">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/zPl4ZvbMgEM">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Spectrum of Collective Intelligence
 

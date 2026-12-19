@@ -39,13 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: `topics/quantum-darwinism-and-consciousness` L48 cites the distance-dependence point as "(Zurek 2003, p. 724)", but the passage is §V Eq. 5.37 of the arXiv version (p. 25), which suggests a later page in *Rev. Mod. Phys.* 75: verify the journal page
-- **Type**: refine-draft
-- **File**: obsidian/topics/quantum-darwinism-and-consciousness.md
-- **Source**: refine-draft 2026-12-12 20:42Z, unverified side finding; driver grep 20:4xZ ("(Zurek 2003, p. 724)" count 1)
-- **Generated**: 2026-12-12
-- **Notes**: Zurek, W. H. (2003), "Decoherence, einselection, and the quantum origins of the classical", *Rev. Mod. Phys.* 75(3): 715–775 (Crossref-verify; print the author field). The 20:42Z refine matched "This form of H_SE is motivated by physics (Zurek, 1982; 1991): Interactions depend on the distance." in arXiv quant-ph/0105127v3 §V (Eq. 5.37, arXiv p. 25). Find the journal page for that passage (publisher PDF, or a page-mapped copy) and correct the pinpoint if p. 724 is wrong; if the journal pagination cannot be checked, cite the section instead ("§V"). Word-neutral. Do not touch the 20:42Z wording at L48/L88/L90/L104. `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy.
-
 ### P3: `apex/phenomenology-of-consciousness-doing-work` L119 presents the aphantasia test as wholly open ("Whether aphantasics gain less from rehearsal has not been established"), while `concepts/mental-imagery` L129 cites Dupont et al. 2024 and says current evidence "favours the identity-theory branch"; reconcile after verifying Dupont at source
 - **Type**: refine-draft
 - **File**: obsidian/apex/phenomenology-of-consciousness-doing-work.md
@@ -9799,6 +9792,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-19: `topics/quantum-darwinism-and-consciousness` L48 cites the distance-dependence point as "(Zurek 2003, p. 724)", but the passage is §V Eq. 5.37 of the arXiv version (p. 25), which suggests a later page in *Rev. Mod. Phys.* 75: verify the journal page
+- **Type**: refine-draft
+- **File**: obsidian/topics/quantum-darwinism-and-consciousness.md
+- **Notes**: Zurek, W. H. (2003), "Decoherence, einselection, and the quantum origins of the classical", *Rev. Mod. Phys.* 75(3): 715–775 (Crossref-verify; print the author field). The 20:42Z refine matched "This form of H_SE is motivated by physics (Zurek, 1982; 1991): Interactions depend on the distance." in arXiv quant-ph/0105127v3 §V (Eq. 5.37, arXiv p. 25). Find the journal page for that passage (publisher PDF, or a page-mapped copy) and correct the pinpoint if p. 724 is wrong; if the journal pagination cannot be checked, cite the section instead ("§V"). Word-neutral. Do not touch the 20:42Z wording at L48/L88/L90/L104. `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy.
 
 ### ✓ 2026-12-19: After the 2026-12-12 deep review of `voids/epistemological-limits-occams-razor`: a research note seeded its Zanotti misreading, another elides Crick's concession, and five inbound links point at the void page while describing the full parsimony argument at `arguments/epistemological-limits-of-occams-razor`
 - **Type**: refine-draft
