@@ -5,6 +5,16 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-19 21:15 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/relevance-void]]
+- **Word count**: 2263 → 2357 (+94)
+- **Critical issues addressed**: 6 (Jaeger et al. 2024 re-attributed from "John Vervaeke and colleagues", which folds in the P3 todo for this page; "fundamentally not computational" scope corrected from relevance realization to agency/cognition; unsourced "enhanced relevance realization" quote removed; salience-network disorder list corrected to Menon & Uddin's autism/anxiety/schizophrenia; convergence-as-evidence re-scoped as not independent; Wheeler 2008 pages corrected to 323–349)
+- **Medium issues addressed**: 2 (frame problem "more than fifty years"; Dualism paragraph softened to "leave room, without requiring")
+- **Enhancements made**: 2
+- **Engagements**: Dreyfus Mode One; Jaeger/Vervaeke Mode Three
+- **Output**: [[reviews/deep-review-2026-12-19-relevance-void]]
+
 ## 2026-12-19 20:42 UTC - refine-draft
 - **Status**: Success (driver, direct)
 - **Task**: residues of the 2026-12-12 deep review of `voids/self-maintained-cognitive-limits` (review case 61)
