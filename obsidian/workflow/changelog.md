@@ -5,6 +5,17 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-19 07:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/aesthetics-and-consciousness]]
+- **Task**: P1 Failed Reductions V4/1999 neuroaesthetics target + unsourced "sweet spot" clause (outer-review-2026-12-19-claude-fable-5-2 + gemini-4-neon, synthesis 2026-12-19)
+- **Length (analyze_length)**: 3,676 -> 3,735 (net +59; budget +60)
+- **Changes**: (a) Failed Reductions neuroaesthetics sentence now traces the field from perceptual principles to valuation regions, back-referencing the orbitofrontal response (Ishizu & Zeki 2011, disputed by Chuan-Peng et al. 2020) already cited in Substrate Independence; V4 kept as antecedent for the Kirk et al. paragraph's "V4 story". (b) Substrate Independence "sweet spot" clause now names predictive processing as the strongest rival (Van de Cruys & Wagemans 2011: difficult and unsettling art as the reward of resolving prediction error) and replies that the structure-experience gap returns (why error reduction is felt as beauty). (c) Vessel, Starr & Rubin 2012 at the integrative-architecture reply SKIPPED for budget; Zeki et al. 2014 (mathematical beauty) dropped for budget.
+- **Sources added**: Van de Cruys & Wagemans (2011), i-Perception 2(9) 1035-1062, doi 10.1068/i0466aap (driver Crossref-verified).
+- **Engagement**: predictive processing: framework-boundary marking; the rival is stated as explaining the cases, and the Map's reply relocates the gap rather than claiming in-framework refutation. Not enlisted for dualism.
+- **Untouched by brief**: L110, L114, L118, L154, L158; Kirk et al. paragraph; "consciousness is doing irreducible work" sentence.
+- **Published**: yes
+
 ## 2026-12-19 07:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/aesthetics-and-consciousness]]
