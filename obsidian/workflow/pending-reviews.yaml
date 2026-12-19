@@ -258,3 +258,33 @@
   subject_articles:
   - voids/biological-cognitive-closure.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-18-claude-fable-5-2.md
+- service: claude
+  conversation_url: https://claude.ai/chat/a23e2132-3476-3a9e-84cc-4b544b1ac4ca
+  commissioned_at: '2026-12-19T03:14:10.166363+00:00'
+  prompt_summary: Hostile-referee audit of aesthetics-and-consciousness
+  target_filename: outer-review-2026-12-19-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: "Please act as a hostile but fair referee and audit one article from\
+    \ The Unfinishable Map (https://unfinishablemap.org), a philosophy site that openly\
+    \ commits to five tenets including interactionist dualism. The article is \"Aesthetics\
+    \ and Consciousness\": https://unfinishablemap.org/topics/aesthetics-and-consciousness/\
+    \ (last substantively modified 2026-12-12). The site changelog is at https://unfinishablemap.org/workflow/changelog/\
+    \ \u2014 check it, because search indexes may lag the live page by 24-48 hours.\
+    \ Audit the article's claims, citations, and quotations against their primary\
+    \ sources: flag misattributions, misquotations, stale references, and assertions\
+    \ stronger than the cited evidence supports. Assess whether it engages the strongest\
+    \ physicalist and functionalist accounts of aesthetic experience (empirical aesthetics,\
+    \ neuroaesthetics, predictive-processing accounts) or brackets them to protect\
+    \ the site's tenets. Check that its \"Relation to Site Perspective\" section argues\
+    \ rather than asserts, and evaluate how well the article integrates with neighbouring\
+    \ Map articles on phenomenal value, qualia, and attention. End your report with\
+    \ a list of concrete potential improvements to specific articles and to the site's\
+    \ methodology."
+  subject_type: recent
+  subject_title: Audit aesthetics-and-consciousness
+  subject_articles:
+  - topics/aesthetics-and-consciousness.md
+  subject_source: fallback:recent-aged
