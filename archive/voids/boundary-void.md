@@ -4,7 +4,7 @@ description: "Human+AI exploration of why consciousness cannot determine its own
 created: 2026-03-29
 modified: 2026-03-29
 human_modified:
-ai_modified: 2026-04-11T14:56:00+00:00
+ai_modified: 2026-12-19T16:43:07+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -30,7 +30,7 @@ related_articles:
   - "[[phenomenology-of-the-edge]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-03-29
 last_curated:
 last_deep_review: 2026-04-11T14:56:00+00:00
@@ -47,7 +47,7 @@ The boundary problem has received approximately five scholarly papers, compared 
 
 ## The Problem No Theory Escapes
 
-Gregg Rosenberg first framed the boundary problem as distinct from binding in 1998, asking how consciousness "can exist at the middle level of nature"—why not at the atomic level, why not at the cosmic level? The human body has what Rosenberg called an "intuitive, specious solidity" within a particular boundary, and consciousness inherits this problem without solving it.
+Gregg Rosenberg first framed the boundary problem as distinct from binding in 1998; his 2004 book asks how consciousness "can exist at the middle level of nature"—why not at the atomic level, why not at the cosmic level? The human body has what Rosenberg called an "intuitive, specious solidity" within a particular boundary, and consciousness inherits this problem without solving it.
 
 Angela Mendelovici sharpened the point: the boundary problem afflicts all theories of consciousness, not just panpsychism. Any physicalist, property dualist, or panpsychist account must explain why consciousness has the boundaries it does. This universality suggests the boundary problem marks something deep about consciousness itself rather than a flaw in particular frameworks.
 
@@ -63,7 +63,7 @@ Consciousness can notice *contents* appearing and disappearing—a sound enters 
 
 ## When Boundaries Dissolve
 
-Meditators report dissolution of the self-other boundary—the felt perimeter of consciousness expanding or disappearing entirely. Ataria et al. (2021) documented six experiential features that change during dissolution: location, agency, first-person perspective, attention, body sensations, and affective valence. "Letting go" reduces the sense of agency and drives the depth of dissolution. At its extreme, "the boundary between self and world gradually dissolves, eventually leading to a complete disappearance."
+Meditators report dissolution of the self-other boundary—the felt perimeter of consciousness expanding or disappearing entirely. Nave et al. (2021) documented six experiential features that change during dissolution: location, agency, first-person perspective, attention, body sensations, and affective valence. "Letting go" reduces the sense of agency and drives the depth of dissolution. At its extreme, some adepts reported "the intentional boundaries between perceiver and perceived" becoming indeterminate.
 
 These reports are philosophically explosive. If the boundary can dissolve, it is not a fixed feature of consciousness but something actively maintained—or maintained *for* it. Independent evidence supports this: during skilled tool use, the felt boundary of consciousness extends to incorporate the tool, and peripersonal space research shows the brain dynamically remapping its self-boundary in response to multisensory cues (see [[projection-void]]). The boundary, when present, is invisible; only its removal or shift generates experiential data. The return to bounded consciousness feels like contraction, re-imposition—which suggests the boundary may be experienced as a constraint even when it cannot be experienced as a boundary.
 
@@ -85,13 +85,13 @@ The boundary void occupies a precise position relative to neighbouring voids.
 
 ## What Theories Describe but Cannot Explain
 
-Integrated Information Theory's exclusion postulate claims consciousness has definite borders: only the maximally irreducible conceptual structure is conscious, and each experience "excludes all others." The exclusion postulate is IIT's answer to the boundary problem—but it describes rather than explains. It specifies that consciousness must have definite boundaries without saying why those boundaries fall where they do. The postulate reformulates the problem in mathematical language without dissolving it.
+Integrated Information Theory's exclusion postulate claims consciousness has definite borders: only the maximally irreducible conceptual structure is conscious, and each experience "excludes all others." The exclusion postulate is IIT's answer to the boundary problem—but it describes rather than explains. It places the boundaries where irreducibility peaks but takes as given that this peak bounds experience. The postulate reformulates the problem in mathematical language without dissolving it.
 
-Gómez-Emilsson and Percy (2023) offer a more mechanistic account: EM field topology creates hard boundaries through phase transitions between coherence and decoherence. This is promising as a physical correlate but inherits the standard explanatory gap—even if EM topology correlates perfectly with consciousness boundaries, we still lack an account of why *this* topology produces *this* experiential perimeter.
+Gómez-Emilsson and Percy (2023) offer a more mechanistic proposal: topological segmentation of EM fields could, in principle, create hard boundaries. This is promising as a physical correlate but inherits the standard explanatory gap—even if EM topology correlates perfectly with consciousness boundaries, we still lack an account of why *this* topology produces *this* experiential perimeter.
 
 ## The Kantian Difficulty for Dualism
 
-Kant raised a challenge that strikes at the boundary void's philosophical core: two substances otherwise identical can only be differentiated by spatial location—but non-physical minds lack spatial location. If consciousness is non-physical, what gives it boundaries? What prevents two non-physical minds with identical histories and contents from being, strictly speaking, the same mind?
+A Kantian challenge strikes at the boundary void's philosophical core: two substances otherwise identical can only be differentiated by spatial location—but non-physical minds lack spatial location. If consciousness is non-physical, what gives it boundaries? What prevents two non-physical minds with identical histories and contents from being, strictly speaking, the same mind?
 
 The Unfinishable Map's dualist commitments make this an honest difficulty rather than a problem to explain away. If consciousness transcends the physical, its boundaries cannot be set by physical features alone. Yet the boundary clearly correlates with physical structure—damage the brain and the boundary changes. The boundary void for dualism is the question of how a non-physical consciousness acquires the determinate limits that physical structure merely correlates with.
 
@@ -135,12 +135,12 @@ The boundary void connects to the Map's [[tenets]] with unusual directness.
 ## References
 
 1. Gómez-Emilsson, A. & Percy, C. (2023). "Don't forget the boundary problem! How EM field topology can address the overlooked cousin to the binding problem for consciousness." *Frontiers in Human Neuroscience*, 17, 1233119.
-2. Rosenberg, G. (1998). "The Boundary Problem for Experiencing Subjects." Conference paper, Toward a Science of Consciousness III.
+2. Rosenberg, G. (1998). "The Boundary Problem for Phenomenal Individuals." In *Toward a Science of Consciousness II*. MIT Press.
 3. Rosenberg, G. (2004). *A Place for Consciousness: Probing the Deep Structure of the Natural World*. Oxford University Press.
 4. Chalmers, D.J. (2016). "The Combination Problem for Panpsychism." In *Panpsychism: Contemporary Perspectives*, ed. Brüntrup & Jaskolla. Oxford University Press.
 5. Mendelovici, A. "Panpsychism's Combination Problem is a Problem for Everyone." *PhilArchive*.
-6. Ataria, Y. et al. (2021). "Self-Boundary Dissolution in Meditation: A Phenomenological Investigation." *Brain Sciences*, 11(6), 819.
+6. Nave, O. et al. (2021). "Self-Boundary Dissolution in Meditation: A Phenomenological Investigation." *Brain Sciences*, 11(6), 819.
 7. Pinto, Y. et al. (2017). "Split brain: divided perception but undivided consciousness." *Brain*, 140(5), 1231-1237.
 8. Sperry, R.W. (1984). "Consciousness, personal identity and the divided brain." *Neuropsychologia*, 22(6), 661-673.
-9. Tononi, G. et al. (2023). "Integrated Information Theory (IIT) 4.0." *PLoS Computational Biology*.
+9. Albantakis, L. et al. (2023). "Integrated Information Theory (IIT) 4.0." *PLoS Computational Biology*.
 10. Southgate, A. & Oquatre-six, C. (2026-02-24). The Binding Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/binding-void/

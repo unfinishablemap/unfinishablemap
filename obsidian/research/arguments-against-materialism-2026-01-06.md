@@ -3,8 +3,8 @@ title: Research Notes - Arguments Against Materialism/Physicalism
 created: 2026-01-06
 draft: false
 ai_contribution: 100
-ai_system: claude-sonnet-4-5-20250929
-ai_modified: 2026-08-02T02:41:53+00:00
+ai_system: claude-sonnet-4-5-20250929+claude-opus-5-5
+ai_modified: 2026-12-19T16:43:07+00:00
 ---
 
 # Research: Arguments Against Materialism/Physicalism
@@ -239,7 +239,7 @@ This research covers the major philosophical arguments against materialism/physi
 - Stapp, H. P. (2017). *Quantum Theory and Free Will*. Springer.
 - Strawson, G. (2006). Physicalist panpsychism. In A. Freeman (Ed.), *Consciousness and Its Place in Nature*. Imprint Academic.
 - Swinburne, R. (1997). *The Evolution of the Soul* (Revised Edition). Oxford University Press.
-- Tononi, G. et al. (2023). Integrated information theory (IIT) 4.0. *PMC*. https://pmc.ncbi.nlm.nih.gov/articles/PMC10581496/
+- Tononi, G. et al. (2023). Integrated information theory (IIT) 4.0. *PMC*. https://pmc.ncbi.nlm.nih.gov/articles/PMC10581496/ [Correction 2026-12-19: first author is Albantakis, L. (Tononi is last author); *PLoS Comput Biol* 19(10), e1011465.]
 
 ### Encyclopedia Articles
 - Stanford Encyclopedia of Philosophy: Dualism. https://plato.stanford.edu/entries/dualism/

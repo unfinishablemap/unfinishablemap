@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-29
-ai_modified: 2026-03-29 17:19:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-19 16:43:07+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 concepts:
 - '[[mysterianism]]'
@@ -12,7 +12,7 @@ date: &id001 2026-03-29
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-03-29 17:19:00+00:00
+lastmod: 2026-12-19 16:43:07+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -46,17 +46,18 @@ Consciousness has boundaries — hard edges that separate what is inside experie
 - **Key points**:
   - The boundary problem has received only ~5 scholarly papers, compared to 92 on the binding problem and 47 on the combination problem
   - Asks: "Why do we experience hard boundaries around unified first-person perspectives, and why do the boundaries operate at their apparent spatiotemporal scale?"
-  - Proposes EM field topology as a potential mechanism for hard boundaries via phase transitions between coherence and decoherence
+  - Proposes EM field topology as a potential mechanism for hard boundaries via phase transitions between coherence and decoherence [Correction 2026-12-19: misattributed. The paper's own proposal is that "Topological segmentation can, in principle, create exactly the hard boundaries desired". A coherence/decoherence phase transition is a possibility it raises for Bond's (and, via superradiance, Keppler's) theories, not its own mechanism. See reviews/deep-review-2026-12-13-boundary-and-projection.]
   - Argues the boundary problem applies to all theories of consciousness, not just panpsychism
 - **Tenet alignment**: Supports Dualism — if boundaries cannot be explained physically (phase transitions remain speculative), the boundary's origin may lie outside physics. Supports Occam's Razor Has Limits — the "simple" assumption that boundaries follow brain boundaries may obscure a deeper truth
 - **Quote**: "The boundary problem has received very little scholarly attention since first framed in detail by Rosenberg in 1998"
 
 ### Rosenberg (1998/2004) — The Boundary Problem for Experiencing Subjects
+[Correction 2026-12-19: the 1998 paper is "The Boundary Problem for Phenomenal Individuals", in *Toward a Science of Consciousness II* (MIT Press). "The boundary problem for experiencing subjects" is the chapter title in the 2004 book.]
 - **URL**: https://philpapers.org/rec/ROSTBP-8
 - **Type**: Philosophical paper
 - **Key points**:
   - First systematic framing of the boundary problem as distinct from the binding problem
-  - Asks "how consciousness can exist at the middle level of nature" — why not at the atomic level or the cosmic level?
+  - Asks "how consciousness can exist at the middle level of nature" — why not at the atomic level or the cosmic level? [Correction 2026-12-19: Gómez-Emilsson & Percy (2023) quote this phrase from Rosenberg 2004 (*A Place for Consciousness*, §4.1), not from the 1998 paper. The book was not checked.]
   - The human body has only "specious solidity" within a particular boundary; consciousness inherits this problem
   - The boundary problem is part of the combination problem family but rarely addressed independently
 - **Tenet alignment**: Strong alignment with Dualism — if consciousness is non-physical, what physical feature determines its boundaries? Also with Minimal Quantum Interaction — boundaries might be determined at the quantum level
@@ -89,32 +90,34 @@ Consciousness has boundaries — hard edges that separate what is inside experie
   - IIT's exclusion postulate claims consciousness has definite borders — only the maximally irreducible conceptual structure (MICS) is conscious
   - Each experience "excludes all others" — no superposition of partial experiences
   - Consciousness has "a particular spatial and temporal grain" with specific resolution
-  - The exclusion postulate is IIT's answer to the boundary problem, but it describes rather than explains: it says consciousness must have definite boundaries but doesn't say why those boundaries fall where they do
+  - The exclusion postulate is IIT's answer to the boundary problem, but it describes rather than explains: it says consciousness must have definite boundaries but doesn't say why those boundaries fall where they do [Correction 2026-12-19: overstated. IIT 4.0 claims "a principled account of … why the borders of the main complex in the brain should be where they are" (the maximum of φs). The fair criticism is that it takes as given that this peak bounds experience.]
 - **Tenet alignment**: The exclusion postulate is consistent with No Many Worlds (one consciousness, one state, definite boundaries). However, IIT's physicalism conflicts with Dualism — the Map's framework would ask: what if the boundary is determined non-physically?
 
 ### Dainton (2021) / Schechter — Split-Brain Consciousness
 - **URL**: https://wp.nyu.edu/consciousness/split-brains/
 - **Type**: Philosophical and neuroscientific analysis
 - **Key points**:
-  - Split-brain patients show "split perception but unified consciousness" (Pinto et al.) — or possibly two experiencing subjects within one person (Schechter)
+  - Split-brain patients show "split perception but unified consciousness" (Pinto et al.) [Correction 2026-12-19: the Pinto et al. 2017 *Brain* title is "Split brain: divided perception but undivided consciousness". The abstract says the findings (two patients) "suggest" the surgery does not create two independent conscious perceivers.] — or possibly two experiencing subjects within one person (Schechter)
   - The corpus callosum's role in maintaining boundary unity shows boundaries can be physically disrupted
-  - Sperry: "Two separate spheres of conscious awareness... each with its own sensations, cognitive processes, learning processes, memories"
+  - Sperry: "Two separate spheres of conscious awareness... each with its own sensations, cognitive processes, learning processes, memories" [Correction 2026-12-19: spliced. Sperry (1968), *The Harvey Lectures* 62, 293–323, p. 318 reads: "two separate spheres of conscious awareness, i.e., two separate conscious entities or minds running in parallel in the same cranium, each with its own sensations, perceptions, cognitive processes, learning experiences, memories and so on". The visible text of Sperry 1984 (ref 10) does not contain it.]
   - Gazzaniga: The brain may contain hundreds of modular-processing systems, not just two hemispheres
   - The disagreement itself is evidence: we cannot determine from outside (let alone inside) how many consciousnesses occupy a split brain
 - **Tenet alignment**: Supports Dualism — if consciousness were simply "what brains do," split brains should straightforwardly produce two consciousnesses. The ambiguity suggests something non-physical is involved in boundary-setting
 
 ### Ataria et al. (2021) — Self-Boundary Dissolution in Meditation
+[Correction 2026-12-19: the first author is Nave, O. (Nave, Trautwein, Ataria, Dor-Ziderman, Schweitzer, Fulder, Berkovich-Ohana; Crossref 10.3390/brainsci11060819). Ataria is third author.]
 - **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC8235013/
 - **Type**: Peer-reviewed phenomenological study
 - **Key points**:
   - Meditators report dissolution of self-other boundary — the felt boundary of consciousness expands or disappears
   - Six experiential features change: location, agency, first-person perspective, attention, body sensations, affective valence
   - "Letting go" reduces sense of agency and drives dissolution depth
-  - The boundary between self and world "gradually dissolves, eventually leading to a complete disappearance"
+  - The boundary between self and world "gradually dissolves, eventually leading to a complete disappearance" [Correction 2026-12-19: this quotation is NOT in the paper. The PMC8235013 full text has 0 hits for "gradually", "dissolves" and "disappearance". A verbatim span from the Discussion: adept participants reported "the intentional boundaries between perceiver and perceived" becoming indeterminate.]
   - If boundaries can dissolve, they are not fixed features of consciousness but something consciousness actively maintains (or that is maintained for it)
 - **Tenet alignment**: Strong alignment with Bidirectional Interaction — if consciousness can modulate its own boundaries through meditative practice, this is consciousness causally influencing its relationship to the physical. Also Occluded territory — normal boundaries may be actively maintained, and their dissolution reveals what was hidden
 
 ### Kant / SEP — Individuation of Non-Physical Minds
+[Correction 2026-12-19: the SEP "Dualism" entry does not support this section. Its live (rev. 2025-10-17), Spring 2025 and Fall 2023 editions contain 0 hits for "Kant", and the quoted "one spirit and two spirits" sentence below was not found in the entry or on the web. The first point is Kant's Amphiboly argument (qualitatively identical appearances are numerically distinct by place, A263–64/B319–20). Its application to non-physical minds is a reconstruction, not Kant's or the SEP's claim.]
 - **URL**: https://plato.stanford.edu/entries/dualism/
 - **Type**: Encyclopaedia entry
 - **Key points**:
@@ -197,12 +200,12 @@ Based on this research, a voids article could:
 ## Citations
 
 1. Gómez-Emilsson, A. & Percy, C. (2023). "Don't forget the boundary problem! How EM field topology can address the overlooked cousin to the binding problem for consciousness." *Frontiers in Human Neuroscience*, 17, 1233119.
-2. Rosenberg, G. (1998). "The Boundary Problem for Experiencing Subjects." Conference paper, Toward a Science of Consciousness III.
+2. Rosenberg, G. (1998). "The Boundary Problem for Experiencing Subjects." Conference paper, Toward a Science of Consciousness III. [Correction 2026-12-19: title and venue are "The Boundary Problem for Phenomenal Individuals", in *Toward a Science of Consciousness II*, MIT Press.]
 3. Rosenberg, G. (2004). *A Place for Consciousness: Probing the Deep Structure of the Natural World*. Oxford University Press.
 4. Chalmers, D.J. (2017). "The Combination Problem for Panpsychism." In *Panpsychism: Contemporary Perspectives*, ed. Brüntrup & Jaskolla. Oxford University Press.
 5. Mendelovici, A. "Panpsychism's Combination Problem is a Problem for Everyone." PhilArchive.
-6. Tononi, G. et al. (2023). "Integrated Information Theory (IIT) 4.0." *PLoS Computational Biology*.
-7. Ataria, Y. et al. (2021). "Self-Boundary Dissolution in Meditation: A Phenomenological Investigation." *Brain Sciences*, 11(6), 819.
+6. Tononi, G. et al. (2023). "Integrated Information Theory (IIT) 4.0." *PLoS Computational Biology*. [Correction 2026-12-19: first author is Albantakis, L. (Tononi is last author); *PLoS Comput Biol* 19(10), e1011465.]
+7. Ataria, Y. et al. (2021). "Self-Boundary Dissolution in Meditation: A Phenomenological Investigation." *Brain Sciences*, 11(6), 819. [Correction 2026-12-19: first author is Nave, O.]
 8. Pinto, Y. et al. (2017). "Split brain: divided perception but undivided consciousness." *Brain*, 140(5), 1231-1237.
 9. Schechter, E. (2018). *Self-Consciousness and 'Split' Brains: The Minds' I*. Oxford University Press.
-10. Sperry, R.W. (1984). "Consciousness, personal identity and the divided brain." *Neuropsychologia*, 22(6), 661-673.
+10. Sperry, R.W. (1984). "Consciousness, personal identity and the divided brain." *Neuropsychologia*, 22(6), 661-673. [Correction 2026-12-19: the "two separate spheres" quotation is from Sperry, R.W. (1968), "Mental unity following surgical disconnection of the cerebral hemispheres", *The Harvey Lectures* 62, 293–323, p. 318.]

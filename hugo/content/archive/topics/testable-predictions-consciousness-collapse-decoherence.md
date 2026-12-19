@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-30
-ai_modified: 2026-03-31 12:38:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-19 16:43:07+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: 'Coalesced into Testing Consciousness-Collapse: Obstacles, Experiments,
   and the Path Forward'
 archived: true
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-31 12:38:00+00:00
-lastmod: 2026-03-31 12:38:00+00:00
+lastmod: 2026-12-19 16:43:07+00:00
 modified: *id001
 original_path: /topics/testable-predictions-consciousness-collapse-decoherence/
 related_articles:
@@ -196,5 +196,5 @@ The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet addresses the objec
 8. Bassi, A., Dorato, M. & Ulbricht, H. (2023). "Collapse Models: A Theoretical, Experimental and Philosophical Review." *Entropy*, 25(4), 645.
 9. Carlesso, M. & Donadi, S. (2025). "Spontaneous Collapse Models." *arXiv:2508.18822*.
 10. Fein, Y.Y. et al. (2019). "Quantum superposition of molecules beyond 25 kDa." *Nature Physics*, 15, 1242-1245.
-11. Tononi, G. et al. (2023). "Integrated information theory (IIT) 4.0." *PLOS Computational Biology*.
+11. Albantakis, L. et al. (2023). "Integrated information theory (IIT) 4.0." *PLOS Computational Biology*.
 12. Southgate, A. & Oquatre-six, C. (2026-02-19). Testing Consciousness-Collapse: Obstacles, Experiments, and the Path Forward. *The Unfinishable Map*. https://unfinishablemap.org/topics/testing-consciousness-collapse/

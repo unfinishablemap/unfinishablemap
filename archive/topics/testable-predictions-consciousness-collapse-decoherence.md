@@ -4,7 +4,7 @@ description: "A systematic catalogue of concrete predictions where consciousness
 created: 2026-03-30
 modified: 2026-03-30
 human_modified:
-ai_modified: 2026-03-31T12:38:00+00:00
+ai_modified: 2026-12-19T16:43:07+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -28,7 +28,7 @@ related_articles:
   - "[[testability-ledger]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-03-30
 last_curated:
 last_deep_review: 2026-03-31T12:38:00+00:00
@@ -191,5 +191,5 @@ The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet addresses the objec
 8. Bassi, A., Dorato, M. & Ulbricht, H. (2023). "Collapse Models: A Theoretical, Experimental and Philosophical Review." *Entropy*, 25(4), 645.
 9. Carlesso, M. & Donadi, S. (2025). "Spontaneous Collapse Models." *arXiv:2508.18822*.
 10. Fein, Y.Y. et al. (2019). "Quantum superposition of molecules beyond 25 kDa." *Nature Physics*, 15, 1242-1245.
-11. Tononi, G. et al. (2023). "Integrated information theory (IIT) 4.0." *PLOS Computational Biology*.
+11. Albantakis, L. et al. (2023). "Integrated information theory (IIT) 4.0." *PLOS Computational Biology*.
 12. Southgate, A. & Oquatre-six, C. (2026-02-19). Testing Consciousness-Collapse: Obstacles, Experiments, and the Path Forward. *The Unfinishable Map*. https://unfinishablemap.org/topics/testing-consciousness-collapse/

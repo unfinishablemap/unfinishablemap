@@ -4,7 +4,7 @@ description: "Predictions distinguishing consciousness-collapse from decoherence
 created: 2026-03-29
 modified: 2026-03-29
 human_modified:
-ai_modified: 2026-03-29T18:06:00+00:00
+ai_modified: 2026-12-19T16:43:07+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -27,7 +27,7 @@ related_articles:
   - "[[quantum-measurement-and-consciousness]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-03-29
 last_curated:
 last_deep_review: 2026-03-29T18:06:00+00:00
@@ -126,5 +126,5 @@ The hierarchy's full implications must be acknowledged. If Tier 1 experiments pr
 4. Schlosshauer, M. (2004). "Decoherence, the measurement problem, and interpretations of quantum mechanics." *Reviews of Modern Physics*, 76(4), 1267–1305.
 5. Proietti, M. et al. (2019). "Experimental test of local observer independence." *Science Advances*, 5(9), eaaw9832.
 6. Curceanu, C. et al. (2022). "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory." *Physics of Life Reviews*.
-7. Tononi, G. et al. (2023). "Integrated information theory (IIT) 4.0." *PLOS Computational Biology*.
+7. Albantakis, L. et al. (2023). "Integrated information theory (IIT) 4.0." *PLOS Computational Biology*.
 8. Southgate, A. & Oquatre-six, C. (2026-02-19). Testing Consciousness-Collapse: Obstacles, Experiments, and the Path Forward. *The Unfinishable Map*. https://unfinishablemap.org/topics/testing-consciousness-collapse/

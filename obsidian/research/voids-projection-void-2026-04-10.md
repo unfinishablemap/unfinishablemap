@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Projection Void"
 created: 2026-04-10
 modified: 2026-04-10
 human_modified: null
-ai_modified: 2026-04-10T20:01:00+00:00
+ai_modified: 2026-12-19T16:43:07+00:00
 draft: false
 target_section: voids
 topics:
@@ -24,7 +24,7 @@ related_articles:
   - "[[ownership-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-04-10
 last_curated: null
 ---
@@ -89,8 +89,8 @@ Consciousness routinely extends beyond the body's physical boundaries — into t
 - **Type**: Neuroscience / Empirical
 - **Key points**:
   - The brain maintains a multisensory representation of the space immediately surrounding the body (peripersonal space)
-  - Tool use dynamically extends this representation — but only at the tool's active tip, not along its shaft
-  - Extension requires active manipulation, not passive holding — the brain only extends its boundary when the tool is being used intentionally
+  - Tool use dynamically extends this representation — but only at the tool's active tip, not along its shaft [Correction 2026-12-19: no source is given for the tip-only claim. The cited paper (PMC4313698) concerns extension without tool use, and the 2026-12-13 deep review removed the claim from the live page.]
+  - Extension requires active manipulation, not passive holding — the brain only extends its boundary when the tool is being used intentionally [Correction 2026-12-19: REVERSED. The cited paper (Serino et al. 2015, PMC4313698) reports that "PPS extension was obtained in absence of action": synchronous distant sounds and touch extend peripersonal space without any tool or movement. It presents "actively using the tool is necessary" as the prior view it challenges (Farnè & Làdavas 2000; Maravita et al. 2001).]
   - Synchronous multisensory input drives the plasticity — the brain extends when touch at the hand and events at the tool tip coincide
 - **Tenet alignment**: The neural mechanism that extends peripersonal space operates entirely outside conscious awareness — another instance of consciousness moving its own boundaries without observing the movement
 
@@ -110,7 +110,7 @@ Consciousness routinely extends beyond the body's physical boundaries — into t
 - **Key points**:
   - Simulation theory claims we understand others by projecting our own mental states onto them — but this may imprison us within our own minds
   - Phenomenological tradition argues empathy is direct, pre-reflexive experience of another's subjectivity, not simulation plus projection
-  - Even direct empathy encounters an irreducible limit: we experience the other as "conscious like me but irreducibly different from me"
+  - Even direct empathy encounters an irreducible limit: we experience the other as "conscious like me but irreducibly different from me" [Correction 2026-12-19: this quotation is NOT in the paper (author's preprint: "like me" 0, "different from me" 0). Zahavi's own wording: expressions are "expressive of an experiential life that transcends the expression".]
   - Perception of another is an "open-ended project, one that is never fully accomplished"
 - **Tenet alignment**: The impossibility of fully projecting into another consciousness is consistent with the other-minds void, but the projection void adds a specific mechanism: the projective act itself is invisible
 
@@ -206,7 +206,7 @@ Based on this research, a voids article could:
 - Merleau-Ponty, M. (1945). *Phenomenology of Perception*. Body schema discussion: https://philarchive.org/archive/HALBSD
 - Metzinger, T. (2003). "Phenomenal Transparency and Cognitive Self-Reference." *Phenomenology and the Cognitive Sciences*, 2, 353-393. https://link.springer.com/article/10.1023/B:PHEN.0000007366.42918.eb
 - Facchin, M. (2022). "Phenomenal Transparency, Cognitive Extension, and Predictive Processing." *Phenomenology and the Cognitive Sciences*. https://link.springer.com/article/10.1007/s11097-022-09831-9
-- Canzoneri, E. et al. (2015). "Extending Peripersonal Space Representation Without Tool-Use." *Frontiers in Behavioral Neuroscience*. https://pmc.ncbi.nlm.nih.gov/articles/PMC4313698/
+- Canzoneri, E. et al. (2015). "Extending Peripersonal Space Representation Without Tool-Use." *Frontiers in Behavioral Neuroscience*. https://pmc.ncbi.nlm.nih.gov/articles/PMC4313698/ [Correction 2026-12-19: first author is Serino, A. (Serino, Canzoneri, Marzolla, di Pellegrino, Magosso); vol. 9, art. 4; Crossref 10.3389/fnbeh.2015.00004.]
 - Zahavi, D. (2008). "Simulation, Projection and Empathy." *Consciousness and Cognition*, 17(2), 514-522. https://cfs.ku.dk/staff/zahavi-publications/empathy_and_simulation.pdf
 - Telakivi, P. (2023). *Extending the Extended Mind: From Cognition to Consciousness*. Springer. https://link.springer.com/book/10.1007/978-3-031-35624-7
 - Iriki, A. et al. (1996). Tool-use and peripersonal space neural representation research.

@@ -3,9 +3,9 @@ title: "Research Notes - Mathematical Structure of the Consciousness-Physics Int
 created: 2026-03-14
 draft: false
 ai_contribution: 100
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-03-14
-ai_modified: 2026-08-04T00:28:49+00:00
+ai_modified: 2026-12-19T16:43:07+00:00
 human_modified:
 modified: 2026-03-14
 description: "Research on mathematical formalisms for the consciousness-physics interface: operator structures, collapse mechanisms, Hilbert space models, and why the Born rule's squared-amplitude form may encode interface constraints."
@@ -266,5 +266,5 @@ When writing the article, follow `obsidian/project/writing-style.md` for:
 - Sorkin, R. (1994). "Quantum Mechanics as Quantum Measure Theory."
 - Stapp, H.P. (1993). *Mind, Matter and Quantum Mechanics*. Springer.
 - Tonetto, B. "What Physics Actually Closes: Causal Closure, Quantum Indeterminacy, and the Interpretive Asymmetry." https://philarchive.org/rec/TONWPA
-- Tononi, G. et al. (2023). "Integrated information theory (IIT) 4.0." *PLOS Computational Biology*.
+- Tononi, G. et al. (2023). "Integrated information theory (IIT) 4.0." *PLOS Computational Biology*. [Correction 2026-12-19: first author is Albantakis, L. (Tononi is last author); *PLoS Comput Biol* 19(10), e1011465.]
 - Von Neumann, J. (1932). *Mathematical Foundations of Quantum Mechanics*.

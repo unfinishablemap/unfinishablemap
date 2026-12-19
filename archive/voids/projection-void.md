@@ -4,7 +4,7 @@ description: "Human+AI exploration of why consciousness cannot observe its own e
 created: 2026-04-11
 modified: 2026-04-11
 human_modified:
-ai_modified: 2026-04-15T16:51:00+00:00
+ai_modified: 2026-12-19T16:43:07+00:00
 draft: false
 topics:
   - "[[philosophy-of-mind]]"
@@ -26,7 +26,7 @@ related_articles:
   - "[[phenomenal-transparency-opacity-spectrum]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-04-11
 last_curated:
 last_deep_review: 2026-04-11T18:58:00+00:00
@@ -53,13 +53,13 @@ The critical asymmetry: breakdown reveals what skilled use conceals. When a tool
 
 ### Spatial Projection
 
-The brain maintains a multisensory representation of near-body space—peripersonal space—that dynamically extends during tool use. Neuroscience has documented this with precision: extension occurs only at the tool's active tip, not along its shaft, and only during active manipulation, not passive holding. The brain extends its boundary when touch at the hand and events at the tool tip coincide.
+The brain maintains a multisensory representation of near-body space—peripersonal space—that dynamically extends during tool use. Neuroscience has documented that the extension needs neither a tool nor any action: it also occurs when distant sounds coincide with touch. The brain extends its boundary when touch at the hand and events at the tool tip coincide.
 
 The rubber hand illusion demonstrates the same plasticity more dramatically. Synchronous visual-tactile stimulation causes ownership of an artificial hand—the felt boundary of the self shifts to include something that is clearly not part of the body. Critically, knowing the illusion is an illusion does not prevent the boundary shift. Conscious knowledge cannot override the projection mechanism, confirming it operates at a level inaccessible to conscious control.
 
 ### Interpersonal Projection
 
-Empathy involves extension toward another consciousness. Whether understood as simulation—projecting one's own mental states onto another—or as what Zahavi calls direct phenomenological encounter, the projective mechanism is hidden. As Zahavi argues, even the most direct form of empathy encounters an irreducible limit: we experience the other as "conscious like me but irreducibly different from me." The perception of another is, in his phrase, "an open-ended project, one that is never fully accomplished."
+Empathy involves extension toward another consciousness. Whether understood as simulation—projecting one's own mental states onto another—or as what Zahavi calls direct phenomenological encounter, the projective mechanism is hidden. As Zahavi argues, even the most direct form of empathy encounters an irreducible limit: the other's expressions are "expressive of an experiential life that transcends the expression." The perception of another is, in his phrase, "an open-ended project, one that is never fully accomplished."
 
 The projection void adds a layer beyond this familiar other-minds problem. The difficulty is not merely that we cannot fully access another's experience. The difficulty is that we cannot observe the process by which partial access is achieved. You find yourself understanding another person; the mechanism of that understanding is hidden.
 
@@ -77,7 +77,7 @@ Several converging lines suggest the projection void marks a structural limit ra
 
 **Breakdown asymmetry.** The collapse of projection can be observed—the tool breaks, the rubber hand illusion fades, empathic connection snaps. But the establishment of projection cannot. This asymmetry is not an accident of experimental design; it follows from the requirement that projection succeed only when invisible.
 
-**Resistance to override.** The rubber hand illusion persists despite the subject's full knowledge that it is an illusion. Tsakiris et al. (2011) found that individuals with weaker interoceptive awareness—less accurate heartbeat tracking—show greater susceptibility, suggesting that a weaker internal self-model is more malleable. The implication is not that conscious control is insufficient but that conscious control is structurally excluded from the process.
+**Resistance to override.** The rubber hand illusion persists despite the subject's full knowledge that it is an illusion. Tsakiris et al. (2011) found that individuals with weaker interoceptive awareness—less accurate heartbeat tracking—show greater susceptibility, suggesting that a weaker internal self-model is more malleable.
 
 **Mastery deepens the void.** Novices report awareness of tools that experts cannot access. The progression from beginner to expert is a progressive deepening of the projection void—the better the skill, the more complete the transparency, the less available the mechanism becomes to introspection. This connects directly to [[expertise-occlusion]], where mastery actively defends its own opacity.
 
@@ -124,6 +124,6 @@ Finally, the Map's tenet that [[tenets#^occams-limits|Occam's Razor has limits]]
 3. Merleau-Ponty, M. (1945). *Phenomenology of Perception*. Trans. Smith.
 4. Metzinger, T. (2003). Phenomenal Transparency and Cognitive Self-Reference. *Phenomenology and the Cognitive Sciences*, 2, 353-393.
 5. Zahavi, D. (2008). Simulation, Projection and Empathy. *Consciousness and Cognition*, 17(2), 514-522.
-6. Canzoneri, E. et al. (2015). Extending Peripersonal Space Representation Without Tool-Use. *Frontiers in Behavioral Neuroscience*.
+6. Serino, A. et al. (2015). Extending Peripersonal Space Representation Without Tool-Use. *Frontiers in Behavioral Neuroscience*, 9, 4.
 7. Botvinick, M. & Cohen, J. (1998). Rubber hands 'feel' touch that eyes see. *Nature*, 391, 756.
 8. Tsakiris, M. et al. (2011). Just a heartbeat away from one's body: interoceptive sensitivity predicts malleability of body-representations. *Proceedings of the Royal Society B*, 278(1717), 2470-2476.

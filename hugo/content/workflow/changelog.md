@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 16:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [voids-boundary-void-2026-03-29](/research/voids-boundary-void-2026-03-29/) (+7 secondary files)
+- **Task**: P3 fabrications surviving from `voids/boundary-and-projection` (review: reviews/deep-review-2026-12-13-boundary-and-projection.md, Remaining Items 1–8). Wordings taken from that review's verified ledger; no new sources fetched.
+- **Changes** (research notes = bracketed `[Correction 2026-12-19: …]`, original text kept; archive pages = minimal in-place replacements, archive frontmatter intact):
+  - `research/voids-boundary-void-2026-03-29`: (1) Nave fabricated quote flagged, verbatim span given; Ataria → Nave first author (heading + ref 7); (4) ref 6 Tononi → Albantakis; (5) Rosenberg 1998 title/venue (heading + ref 2), "middle level of nature" sourced to 2004 per G-E&P; (6) G-E&P mechanism (topological segmentation, not coherence/decoherence); (7) Kant/SEP section: 0 SEP hits, quote unfound, Amphiboly reconstruction; also IIT "doesn't say why" stance corrected, Pinto title and Sperry splice/1968 source flagged (review item 9; the Sperry/Pinto P3 does not cover this note).
+  - `archive/voids/boundary-void`: Ataria → Nave (L66 + ref 6); fabricated quote → "the intentional boundaries between perceiver and perceived"; Rosenberg ref 2 title/venue and L50 "middle level" → 2004 book; G-E&P mechanism; IIT stance sentence; "Kant raised a challenge" → "A Kantian challenge"; ref 9 → Albantakis. L70 Sperry/Pinto LEFT for the open Sperry/Pinto P3 (Status pending).
+  - `research/voids-projection-void-2026-04-10`: (2) Zahavi fabricated quote flagged, own wording given; (3) Serino tip-only and active-manipulation claims flagged (the latter reversed by the cited paper); Canzoneri → Serino first author.
+  - `archive/voids/projection-void`: L56 tip-only/active-manipulation sentence → extension needs neither tool nor action; L62 Zahavi quote → "expressive of an experiential life that transcends the expression"; (8) "structurally excluded" sentence deleted; ref 6 → Serino, A. et al., 9, 4.
+  - `research/mathematical-structure-consciousness-physics-interface-2026-03-14`, `research/arguments-against-materialism-2026-01-06`: (4) Tononi → Albantakis correction on the IIT 4.0 ref.
+  - `archive/topics/consciousness-collapse-prediction-landscape`, `archive/topics/testable-predictions-consciousness-collapse-decoherence`: (4) ref Tononi → Albantakis.
+- **Published**: yes (research notes and archive pages; no live article touched)
+
 ## 2026-12-19 16:15 UTC - deep-review
 - **Status**: Success
 - **File**: [what-voids-reveal](/voids/what-voids-reveal/)
