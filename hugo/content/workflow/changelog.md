@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 23:58 UTC - pessimistic-review
+- **Status**: Success (reports only; no article, todo or commit changes)
+- **Content reviewed**: [epistemological-limits-of-occams-razor](/arguments/epistemological-limits-of-occams-razor/) (first pessimistic review; 7 prior deep reviews)
+- **Priority list (4)**: (1) HIGH, L86: Smart-section close "without its most authoritative sponsors" contradicts L62 (Sober 2015 sides with Smart), and it truncates Churchland's "does have some force" (p. 18); (2) HIGH, L30/L40/L92: lead and RSP not recalibrated after the 12-04 model-selection refine, and the parity claim outruns its evidence (Churchland p. 17 "rough standoff"); (3) MEDIUM, L94: Tenet 4 "convergence" omits that Tenet 5 disarms the Map's own MWI-extravagance objection (tenets L145); (4) MEDIUM, L82: vitalism track-record reply absent, link [vitalism](/concepts/vitalism/)
+- **Verified at source this session**: Zanotti 2021 abstract (IUSS OAI), Sober 2015 pp. 258/260 (archive.org), Churchland 1988 pp. 17-18 (two PDF copies)
+- **Spillover (no task minted)**: `topics/arguments-against-materialism` L101 (Smart "never successfully defended", Churchland paraphrase), `concepts/mysterianism` L178 ("unmet", "none ... extend")
+- **Output**: [pessimistic-2026-12-19-epistemological-limits-of-occams-razor](/reviews/pessimistic-2026-12-19-epistemological-limits-of-occams-razor/)
+
 ## 2026-12-19 23:13 UTC - refine-draft
 - **Status**: Success (driver, direct)
 - **Task**: residues of the 2026-12-12 deep review of `voids/voids-between-minds` (case 60)

@@ -9769,6 +9769,27 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: research note has no length gate. The apex: measure with analyze_length first (apex hard 5,000, gate `>=`); the reference fix adds about 6 words.
 - **Notes**: Use the review's citation record. (1) Research note: bracketed dated corrections `[Correction YYYY-MM-DD: …]` keeping the original text: first author Johannes Jaeger (Jaeger, Riedl, Djedovic, Vervaeke, Walsh 2024, *Front. Psychol.* 15:1362658, doi:10.3389/fpsyg.2024.1362658, PMC11231436); "enhanced relevance realization" is not in the paper; "fundamentally not computational" describes agency and cognition, not relevance realization; Wheeler 2008 pages 323–349. (2) Apex reference 11: add article number 1362658 and the DOI (Crossref-verify); do not change the apex body except to check its ~L120 Jaeger sentence's scope (report, edit only if it says relevance realization is "not computational"). ai_modified from `date -u`; append your own actual model to ai_system only if ABSENT anywhere in the string. Changelog; sync; grep the hugo copies.
 
+### P2: `arguments/epistemological-limits-of-occams-razor` overclaims against its own body: L86 says the parsimony objection lost "its most authoritative sponsors" though L62 has Sober (2015) siding with Smart; the lead and L40/L92 say the parity precondition "is unmet" though L34/L66 call it a live dispute; L94 calls the quantum stalemate a "convergence" with Tenet 4; the vitalism track-record reply is missing
+- **Type**: refine-draft
+- **File**: obsidian/arguments/epistemological-limits-of-occams-razor.md
+- **Status**: pending
+- **Source**: pessimistic-review 2026-12-19 23:58Z, priority list items 1–4 (never pessimistic-reviewed before; six inbound links were retargeted here on 2026-12-19)
+- **Generated**: 2026-12-19
+- **Review file**: reviews/pessimistic-2026-12-19-epistemological-limits-of-occams-razor.md
+- **Headroom**: 2,483 words by analyze_length at 23:5xZ. Do items 1–3 (about +60 together, exact strings and rewrites in the review); item 4 (vitalism, +52) only with the review's offset cuts so the TOTAL stays ≤ +70.
+- **Notes**: Use the review's exact OLD strings (grep -c -F each = 1; print the paragraph first) and its proposed rewrites; quotations it verified at source: Sober 2015 pp. 258, 260 ("side[s] with Smart"), Churchland 1988 pp. 17–18 ("a rough standoff"; "But the objection does have some force"). (1) L86: restore Churchland's following sentence and drop "its most authoritative sponsors" / fix "Neither concession" (three people). (2) Lead L30, L40, L92: route the defence through the page's existing point that brute facts cannot be ranked by simplicity; say the parity precondition is CONTESTED, not unmet. (3) L94: under symmetric Tenet 5 (tenets.md L145) the stalemate means the Map cannot reject Many-Worlds for "ontological extravagance" (check L56 too); the rejection rests on the indexical objection — drop "mirrors … exactly". (4) L82 vitalism: state the physicalist track-record reply at full strength and link `[[vitalism]]`, which holds the Map's reply. Do not re-raise items the 2026-11-03 deep review's stability notes settled. Never concede epiphenomenalism; do not enlist Smart, Lycan, Churchland or Sober as dualist allies. No "This is not X. It is Y."; no "load-bearing". ai_modified from `date -u`; append your own actual model id to ai_system only if ABSENT anywhere in the string. Changelog; sync; grep the hugo copy.
+
+### P3: Two pages linking to `arguments/epistemological-limits-of-occams-razor` as "the full case" carry claims it does not support: `topics/arguments-against-materialism` L101 "Smart never successfully defended" (a variant of a phrase on the 2026-11-03 deep review's do-not-restore list) plus a Churchland paraphrase p. 18 does not support; `concepts/mysterianism` L178 repeats "unmet" / "none … extend" and drops Huemer's "naturally"
+- **Type**: refine-draft
+- **File**: obsidian/topics/arguments-against-materialism.md
+- **Secondary files**: obsidian/concepts/mysterianism.md
+- **Status**: pending
+- **Source**: pessimistic-review 2026-12-19 23:58Z, out-of-scope findings; driver grep 2026-12-20 00:1xZ ("Smart never successfully defended" count 1)
+- **Generated**: 2026-12-19
+- **Review file**: reviews/pessimistic-2026-12-19-epistemological-limits-of-occams-razor.md
+- **Headroom**: measured 00:1xZ: arguments-against-materialism 3,432/4,000; mysterianism 3,483/3,500 (gate `>=`) → NET ≤ 0 on mysterianism; net ≤ +10 on arguments-against-materialism.
+- **Notes**: RUN AFTER the P2 on the arguments page if it is still open, and align both pages with whatever wording it settled (re-read the arguments page first; this order is a preference, not a block). (1) arguments-against-materialism L101: replace "Smart never successfully defended" with what Smart actually conceded/claimed (see the 11-03 deep review's do-not-restore list in reviews/deep-review-2026-11-03-epistemological-limits-of-occams-razor.md) and bring the Churchland paraphrase into line with Churchland 1988 pp. 17–18 ("a rough standoff"; "But the objection does have some force"). (2) mysterianism L178: "unmet" → contested; "none … extend" → the arguments page's settled wording; restore Huemer's "naturally" in the paraphrase or quote. Never enlist naturalists for dualism. No "This is not X. It is Y."; no "load-bearing". ai_modified from `date -u`; append your own actual model id to ai_system only if ABSENT. Changelog; sync; grep both hugo copies.
+
 ## Completed Tasks
 
 
