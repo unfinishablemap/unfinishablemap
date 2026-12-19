@@ -9794,15 +9794,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Coordination**: the P2 on the infant-onset figure owns L107; the open positions-evolve P3 ([P-SC3](/positions/subject-census/#p-sc3) vs [P-CS7](/positions/consciousness-scope/#p-cs7), ~L4971) owns its own loci. Touch neither.
 - **Notes**: Take the EXACT OLD and NEW strings from the review's Priority List items 2, 3 and 4 (each grep -c -F = 1 at 00:4xZ); re-grep before editing. Item 2: Gutfreund 2024 holds the evidence "equally consistent" with presence and absence (review checked at PMC11496166), so a marker-scaled rule has no built-in bias; the NEW wording presents a low score as low credence, never settled absence. Item 3: `concepts/covert-consciousness` says CMD "leaves the physicalist reading standing" and the prevalence data are "evidentially neutral"; re-read it before writing. Item 4: records the reading the Map holds ([P-AC1](/positions/ai-consciousness-scope/#p-ac1); tenets.md L170), it does NOT concede epiphenomenalism. Off-list items in the review (valence gap, floor silence, CMD "decisive") are for a later pass. Tenet 5 binds either side; enlist no one for dualism. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
 
-### P2: `concepts/evaluative-phenomenal-character` L194 asserts "consciousness biases outcomes toward what is experienced as good, right, or fitting" flat, while the position it depends on (`positions/value-in-selection` [P-VS1](/positions/value-in-selection/#p-vs1)) is held at credence low
-- **Type**: refine-draft
-- **File**: obsidian/concepts/evaluative-phenomenal-character.md
-- **Review file**: `reviews/outer-review-2026-12-19-claude-fable-5-2.md`
-- **Source**: outer-review (Claude Fable 5.2, 2026-12-19), §2.7 and §4 (evaluative-phenomenal-character)
-- **Generated**: 2026-12-19
-- **Headroom**: 3,490/3,500 by analyze_length at 04:5xZ (concepts hard 3,500, gate `>=`): NINE words. NET ≤ 0 REQUIRED — trim within the same paragraph.
-- **Notes**: L194 (grep -c -F "consciousness biases outcomes toward what is experienced as good, right, or fitting." = 1 at 04:5xZ). The paragraph opens conditionally ("If consciousness can bias quantum outcomes...") but the next sentence asserts the selection role. Mark it as the Map's low-credence hypothesis and link [P-VS1](/positions/value-in-selection/#p-vs1). Read the whole paragraph first; keep its conditional structure. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy.
-
 ### P2: `topics/quantum-immortality-and-the-quantum-suicide-survival-argument` overstates Donadi et al. 2021 (L74, Ref. 20: "ruled out the Diósi–Penrose model"; the paper rules out only "the natural parameter-free version") and states death as no continuation of any kind (lead "Death is death."; L72 "no conscious continuation … no successor to be"), though `topics/death-and-consciousness` L49 leaves non-physical survival open
 - **Type**: refine-draft
 - **File**: obsidian/topics/quantum-immortality-and-the-quantum-suicide-survival-argument.md
@@ -9835,6 +9826,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-19: `concepts/evaluative-phenomenal-character` L194 asserts "consciousness biases outcomes toward what is experienced as good, right, or fitting" flat, while the position it depends on (`positions/value-in-selection` [P-VS1](/positions/value-in-selection/#p-vs1)) is held at credence low
+- **Type**: refine-draft
+- **File**: obsidian/concepts/evaluative-phenomenal-character.md
+- **Notes**: L194 (grep -c -F "consciousness biases outcomes toward what is experienced as good, right, or fitting." = 1 at 04:5xZ). The paragraph opens conditionally ("If consciousness can bias quantum outcomes...") but the next sentence asserts the selection role. Mark it as the Map's low-credence hypothesis and link [P-VS1](/positions/value-in-selection/#p-vs1). Read the whole paragraph first; keep its conditional structure. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy.
 
 ### ✓ 2026-12-19: `topics/aesthetics-and-consciousness` L132, L142 and L154 still state the creation argument at full strength after the 12-12 re-grade of L156 ("fits the tenet most directly without evidencing it"); L132 now contradicts L156; L108 bills creation as surviving the audit
 - **Type**: refine-draft

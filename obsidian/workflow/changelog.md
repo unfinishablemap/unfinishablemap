@@ -5,6 +5,12 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-19 14:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [[quantum-immortality-and-the-quantum-suicide-survival-argument]] (P2 from optimistic-review 2026-12-19, items 1 and 4)
+- **Changes**: (1) Donadi et al. 2021 scoped to what it rules out, "the natural parameter-free version of the Diósi-Penrose model" (arXiv 2111.13490 abstract, verbatim), in the body and Ref. 20. (2) The death verdict is now scoped to embodied/branch continuation: L72 "no conscious continuation … no successor" → "no embodied continuation … no branch successor", plus a note that non-physical survival is the separate question [[death-and-consciousness]] leaves open and would not revive the immortality expectation (it holds on every outcome alike). Lead's "Death is death." deleted. L68 left as is (read in context it concerns branch continuation). (3) L34 piped to [[death-void]] (0 words). Tenet 4 framing (L66/L78) untouched.
+- **Length**: analyze_length 3928 → 3973
+
 ## 2026-12-19 13:42 UTC - refine-draft
 - **Status**: Success
 - **File**: [[evaluative-phenomenal-character]] (P2 from the 2026-12-19 Claude outer review)
