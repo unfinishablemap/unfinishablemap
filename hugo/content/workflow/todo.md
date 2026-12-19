@@ -8177,7 +8177,7 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Review file**: reviews/deep-review-2026-11-28-formal-cognitive-limits.md
 - **Headroom**: inference-void is 2,956/3,000 (voids hard limit, gate `>=`), so LENGTH-NEUTRAL or net negative only. The archive pages have no gate; keep each archive notice intact.
 - **Notes**: Copy the corrected wording from `voids/formal-cognitive-limits` as it stands after 17:31Z, and from the review's verification ledger. Re-grep each locus.
-  - (1) inference-void L62: Engel holds only that separating rules from premises relabels the puzzle. The stronger primitive-taking reading is the Map's own; label it so, as `concepts/carrolls-regress` did on 10-03. NET ≤ 0.
+  - (1) DONE 2026-12-19 by deep-review (reviews/deep-review-2026-12-19-inference-void.md): L62 now gives Engel only the relabelling claim and labels primitive taking "the Map's own stronger answer, which Engel does not endorse"; page 2,902. Items (2)–(4) remain.
   - (2) archive incompleteness-void L67: Feferman's 1995 review does not say "trial and error". He is "personally convinced of the extreme implausibility of a computational model of the mind" and agrees with Penrose that machines cannot share mathematicians' understanding. His objections are that Penrose's case "raises more questions than it answers", and the shift between two notions of soundness. L95: requote Hoel in context, keeping "another explanation, one rarely explored", with venue *IAI News*, 9 January 2025.
   - (3) archive computational-cognitive-limits:
     - L48: give the halting problem's accurate corollary.

@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 07:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [aesthetics-and-consciousness](/topics/aesthetics-and-consciousness/)
+- **Task**: P1 Relation-to-Site Dualism "shows" overclaim / substrate independence / entanglement / Stapp (outer-review-2026-12-19-claude-fable-5-2 + gemini-4-neon, synthesis 2026-12-19)
+- **Length (analyze_length)**: 3,696 -> 3,676 (net -20; brief required <= -20)
+- **Changes**: (1) Dualism paragraph: four "shows" replaced by the body's own grades (convergence/binding undecided vs integrative architecture; substrate independence/formal precision relocate the gap; creation fits Tenet 3 without evidencing it); "fully mapped" echo removed; concentration-not-tally sentence kept. (2) Substrate independence: now refutes only physicalism about the beautiful object; physicalist response-locus named with Ishizu & Zeki 2011 hedged by Chuan-Peng et al. 2020 (both added to References); argument falls back on the structure-experience gap. (3) Formal precision: "the relevant structure is fully mapped" narrowed to "sensory consonance is well mapped". (4) Entanglement: links [consciousness-value-connection](/concepts/consciousness-value-connection/) in body; PVR noted as available to physicalists, so the split presses only some physicalists. (5) Description: "provides the strongest single test case" softened to "concentrates in one phenomenon the case". (6) MQI paragraph: beauty's pull is effortless attention (link to apex testing-the-map-from-inside), Stapp-style models rest on effortful intention, fit poor, still speculative; shorter.
+- **Reasoning mode**: engagement with the integrative-architecture physicalist: Mode Three at L154 (framework boundary marked: phenomenology does not decide); substrate-independence reply Mode One concession (object-physicalism refuted, response-physicalism not) falling back to the gap.
+- **Untouched by coordination**: L106, L132, L142, L156, L160, L162.
+- **Published**: yes
+
 ## 2026-12-19 06:44 UTC - deep-review
 - **Status**: Success
 - **File**: [inference-void](/voids/inference-void/)
