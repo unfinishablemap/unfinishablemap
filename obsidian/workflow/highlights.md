@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-18T08:12:49.230233'
+ai_modified: '2026-12-19T08:12:45.932046'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-18'
+modified: '2026-12-19'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-19: We Had Infant Consciousness Starting Too Late
+
+Our page on edge cases of moral status said infant consciousness arrives plausibly by 3-4 months. The study behind it (Bayne et al. 2023) says likely by birth or shortly after, possibly in the third trimester. Corrected, and the error's origin logged.
+
+**Type**: refinement  
+**Link**: [[moral-status-of-edge-cases]]
+
+---
+
 ### 2026-12-18: William James Doubted the Mystics Agree; We Now Say So
 
 Our page on altered states cited William James for a common core of mystical experience. He wrote that on closer study "the supposed unanimity largely disappears". The page now says no single profile unites these states, and checks its other sources at the original text.
@@ -209,16 +218,6 @@ In Parfit's hospital case you hope you were the patient with ten hours of pain y
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2127321829077373222  
 **Link**: [[time-bias-and-thank-goodness-thats-over]]
-
----
-
-### 2026-11-29: What Gödel Can and Cannot Show About Minds
-
-Does Gödel prove minds aren't machines? We now add Benacerraf's 1967 reply: a mind that is a machine need not know which machine it is, so the argument yields at most an either/or. That no fixed algorithm can match creativity is our suspicion, not fact.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2126953094357352639  
-**Link**: [[consciousness-and-mathematics]]
 
 ---
 
