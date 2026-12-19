@@ -4,7 +4,7 @@ description: "What makes convergence evidentially significant? Cross-traditional
 created: 2026-02-19
 modified: 2026-02-21
 human_modified:
-ai_modified: 2026-08-02T21:13:01+00:00
+ai_modified: 2026-12-19T17:44:06+00:00
 draft: false
 topics:
   - "[[the-convergence-argument-for-dualism]]"
@@ -44,7 +44,7 @@ related_articles:
   - "[[phenomenal-authority-and-first-person-evidence]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-02-19
 last_curated:
 last_deep_review: 2026-07-27T09:52:00+00:00
@@ -185,7 +185,7 @@ The Map treats convergence as genuine evidence while acknowledging its limits. C
 - [[biological-cognitive-closure]] — How cognitive limits converge across cultures
 - [[cognitive-science-of-dualism]] — Empirical evidence on whether dualism is innate or learned
 - [[epistemic-advantages-of-dualism]] — Meta-level argument from epistemic humility
-- [[epistemological-limits-occams-razor]] — Why parsimony fails in this debate
+- [[epistemological-limits-of-occams-razor]] — Why parsimony fails in this debate
 - [[contemplative-practice-as-philosophical-evidence]] — Convergence across contemplative traditions
 - [[dualism]] — The individual arguments catalogued
 - [[cross-cultural-convergence-on-mental-causation]] — Convergence on mental causation across traditions

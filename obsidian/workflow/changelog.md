@@ -5,6 +5,17 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-19 17:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [[research/limits-of-parsimony-consciousness-2026-03-20]] (+5 secondary files)
+- **Task**: P3 follow-up to the 2026-12-12 deep review of `voids/epistemological-limits-occams-razor` (Zanotti misreading in a research note, Crick elision, five inbound links aimed at the void page).
+- **Review**: reviews/deep-review-2026-12-12-epistemological-limits-occams-razor
+- **Changes**:
+  - `research/limits-of-parsimony-consciousness-2026-03-20` L218: original Zanotti 2021 gloss ("eliminativism, epiphenomenalism, panpsychism as escape routes") kept visible, with a bracketed [Correction 2026-12-19] giving the abstract's thesis (modesty does not ultimately favour physicalism over dualism). Paraphrased without quotation marks: PhilPapers returned 403, Springer redirected to login, and the IUSS repository was unreachable on 2026-12-19.
+  - `research/epistemological-limits-occams-razor-consciousness-2026-02-06` L60: bracketed [Correction 2026-12-19] restores Crick's concession, quoting the full sentence ("While Occam's razor is a useful tool in the physical sciences...", *What Mad Pursuit* pp. 138–139). Wording verified against the Wikiquote raw text, not the printed book.
+  - Five links retargeted from the void page to the bare slug `epistemological-limits-of-occams-razor`, which is unique in the vault: `concepts/mysterianism` L178 (display text "epistemological limits of parsimony" kept); `topics/arguments-against-materialism` L101 ("for the full case") and L155 (Further Reading); `topics/consciousness-defeats-explanation` L177 (Further Reading); `topics/epistemology-of-convergence-arguments` L188 (Further Reading). All five describe the parsimony argument (precondition, non-transfer to metaphysics, materialists' own concessions), not the cognitive-bias void. Zero word cost. The `voids/` page is unedited. Frontmatter `concepts:` entries are unchanged.
+- **Published**: yes
+
 ## 2026-12-19 17:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/brain-interface-boundary]] (+10 secondary files)

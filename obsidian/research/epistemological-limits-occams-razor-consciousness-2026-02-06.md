@@ -3,7 +3,7 @@ title: "Research Notes - Epistemological Limits of Occam's Razor for Consciousne
 created: 2026-02-06
 modified: 2026-02-06
 human_modified: null
-ai_modified: 2026-02-06T11:13:00+00:00
+ai_modified: 2026-12-19T17:44:01+00:00
 draft: false
 topics:
   - "[[materialism]]"
@@ -13,7 +13,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author: Andy Southgate
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-02-06
 last_curated: null
 ---
@@ -58,6 +58,7 @@ The philosophical literature reveals deep problems with using Occam's Razor to a
 - **Key points**:
   - Simplicity is not a unified concept—scientists employ "a cluster of different, sometimes related, but also sometimes conflicting notions"
   - Francis Crick warned that "Occam's razor... can be a very dangerous implement in biology"
+  - [Correction 2026-12-19: the ellipsis drops Crick's concession. The full sentence reads "While Occam's razor is a useful tool in the physical sciences, it can be a very dangerous implement in biology" (*What Mad Pursuit*, 1988, pp. 138–139; wording verified via the Wikiquote raw text, not the printed book). Crick, a reductive materialist, grants the razor's use in physics and warns only about biology.]
   - "Judgments about the relative simplicity of particular theories appear irredeemably subjective"
   - The thesis that nature is simple is "difficult to formulate... so that it is not either obviously false, or too vague to be of any use"
   - Historical success of simple theories may reflect sampling bias: "maybe we have only looked at the problems most amenable to simple solutions"

@@ -3,7 +3,7 @@ title: "Research Notes - Limits of Parsimony Arguments in Consciousness Science"
 created: 2026-03-20
 modified: 2026-03-20
 human_modified:
-ai_modified: 2026-08-08T11:10:00+00:00
+ai_modified: 2026-12-19T17:44:01+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -18,7 +18,7 @@ related_articles:
   - "[[meta-epistemology-of-limits]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-03-20
 last_curated:
 ---
@@ -215,7 +215,7 @@ Parsimony arguments are the most commonly invoked reason to prefer physicalism o
 | 2002 | Anderson critiques Churchland's Raze Dualism | Shows the parsimony argument for physicalism rests on three contestable premises |
 | 2009 | Huemer, "When Is Parsimony a Virtue?" | Definitive argument that parsimony lacks evidential value in philosophy |
 | 2009 | Lycan, "Giving Dualism its Due" | Committed materialist admits "there is no evidence against dualism; it only offends parsimony" |
-| 2021 | Zanotti, "Physicalism and the Burden of Parsimony" | Parsimony *costs* physicalism: eliminativism, epiphenomenalism, panpsychism as escape routes |
+| 2021 | Zanotti, "Physicalism and the Burden of Parsimony" | Parsimony *costs* physicalism: eliminativism, epiphenomenalism, panpsychism as escape routes [Correction 2026-12-19: this gloss misreads the paper. Per its abstract, Zanotti argues that the physicalist takes parsimony's epistemic value in metaphysics for granted, that its most promising grounding is modesty, and that modesty does not ultimately favour physicalism over dualism. The abstract names no explanatory costs or escape routes; that list is the Map's own claim, not Zanotti's. Paraphrased because the abstract (PhilPapers ZANPAT-2; IUSS repository) could not be re-fetched on 2026-12-19; see reviews/deep-review-2026-12-12-epistemological-limits-occams-razor, which quotes it.] |
 | 2023+ | Masi, "When Occam's Razor Cuts Too Deep" | Historical cases showing parsimony obstructed scientific progress |
 
 ## Potential Article Angles

@@ -4,7 +4,7 @@ description: "Six major models of explanation all fail for consciousness—not a
 created: 2026-02-18
 modified: 2026-12-17
 human_modified: null
-ai_modified: 2026-12-17T15:43:26+00:00
+ai_modified: 2026-12-19T17:45:04+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -109,7 +109,7 @@ Thomas Kuhn (1977) listed accuracy, consistency, scope, simplicity, and fruitful
 
 **Explanatory power is circular.** Explanatory power is assessed by whether a theory produces understanding — and understanding is a phenomenal state. Physicalism offers no explanatory connection between neural processes and phenomenal character. Dualism takes consciousness as fundamental — a standard theoretical move but one that scores no better on conventional explanatory power. Neither position can appeal to this virtue for adjudication.
 
-**Simplicity lacks a metric.** Even setting aside the [[epistemological-limits-occams-razor|parsimony arguments]], simplicity requires a shared metric. Physicalism is ontologically simpler (one substance). Dualism may be explanatorily simpler (fewer brute identities). Panpsychism is structurally simpler (no emergence from the non-experiential). Each scores as "simplest" on its own preferred dimension. Without a domain-appropriate simplicity metric, the virtue is underdetermined.
+**Simplicity lacks a metric.** Even setting aside the [[epistemological-limits-of-occams-razor|parsimony arguments]], simplicity requires a shared metric. Physicalism is ontologically simpler (one substance). Dualism may be explanatorily simpler (fewer brute identities). Panpsychism is structurally simpler (no emergence from the non-experiential). Each scores as "simplest" on its own preferred dimension. Without a domain-appropriate simplicity metric, the virtue is underdetermined.
 
 **Scope conflates verbal coverage with genuine reach.** Physicalism claims maximal scope: everything is physical, consciousness included. But saying "consciousness is physical, though we cannot say how" achieves verbal scope, not substantive scope. The claim amounts to naming the territory without mapping it.
 
@@ -174,7 +174,7 @@ The Map holds that this failure may ultimately be more revealing than the hard p
 - [[meta-problem-of-consciousness]] — Chalmers' formulation: why do we think consciousness is hard?
 - [[galilean-exclusion]] — The founding move that created science's blind spot
 - [[consciousness-and-scientific-explanation]] — How science still works under dualism
-- [[epistemological-limits-occams-razor]] — The parsimony argument examined in detail
+- [[epistemological-limits-of-occams-razor]] — The parsimony argument examined in detail
 - [[consciousness-and-the-structure-of-scientific-revolutions]] — Kuhnian analysis of the consciousness debate
 - [[the-convergence-argument-for-dualism]] — Arguments converging on irreducibility from different starting points, not all of them independent
 - [[phenomenology-of-conceptual-frameworks]] — How holding a theory reshapes conscious experience

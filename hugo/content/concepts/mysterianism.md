@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-18 13:14:24+00:00
+ai_modified: 2026-12-19 17:44:06+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-06 12:15:12+00:00
-lastmod: 2026-12-18 13:14:24+00:00
+lastmod: 2026-12-19 17:44:06+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -178,7 +178,7 @@ Why think consciousness is specially closed when we successfully understand many
 
 Mysterianism connects to all five tenets:
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: Strongest alignment. [Parsimony epistemology](/concepts/parsimony-epistemology/) reveals that "simplicity" is not one property but several competing dimensions, and the [epistemological limits of parsimony](/voids/epistemological-limits-occams-razor/) show that parsimony's precondition—equal explanatory power—is unmet for consciousness, and that none of the standard justifications for preferring simpler scientific theories extend to this metaphysical domain (Huemer 2009). Mysterianism explains *why* at a deeper level: if cognitive closure applies, our very sense of which explanations are "simple" is constrained by the same architecture that cannot grasp the mind-brain connection. We don't merely lack a good reason to prefer the "simpler" theory; we lack the capacity to know which theory is simpler where consciousness is concerned.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: Strongest alignment. [Parsimony epistemology](/concepts/parsimony-epistemology/) reveals that "simplicity" is not one property but several competing dimensions, and the [epistemological limits of parsimony](/arguments/epistemological-limits-of-occams-razor/) show that parsimony's precondition—equal explanatory power—is unmet for consciousness, and that none of the standard justifications for preferring simpler scientific theories extend to this metaphysical domain (Huemer 2009). Mysterianism explains *why* at a deeper level: if cognitive closure applies, our very sense of which explanations are "simple" is constrained by the same architecture that cannot grasp the mind-brain connection. We don't merely lack a good reason to prefer the "simpler" theory; we lack the capacity to know which theory is simpler where consciousness is concerned.
 
 **[Dualism](/tenets/#dualism)**: Officially neutral but compatible. Mysterians accept consciousness is real and requires explanation. The Map goes further, treating irreducibility as commitment rather than remaining agnostic.
 

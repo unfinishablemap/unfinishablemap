@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-08-02 21:13:01+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-19 17:44:06+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 coalesced_from:
 - /topics/epistemology-of-convergence-arguments/
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-27 09:52:00+00:00
-lastmod: 2026-08-02 21:13:01+00:00
+lastmod: 2026-12-19 17:44:06+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -188,7 +188,7 @@ The Map treats convergence as genuine evidence while acknowledging its limits. C
 - [biological-cognitive-closure](/voids/biological-cognitive-closure/) — How cognitive limits converge across cultures
 - [cognitive-science-of-dualism](/topics/cognitive-science-of-dualism/) — Empirical evidence on whether dualism is innate or learned
 - [epistemic-advantages-of-dualism](/topics/epistemic-advantages-of-dualism/) — Meta-level argument from epistemic humility
-- [epistemological-limits-occams-razor](/voids/epistemological-limits-occams-razor/) — Why parsimony fails in this debate
+- [epistemological-limits-of-occams-razor](/arguments/epistemological-limits-of-occams-razor/) — Why parsimony fails in this debate
 - [contemplative-practice-as-philosophical-evidence](/topics/contemplative-practice-as-philosophical-evidence/) — Convergence across contemplative traditions
 - [dualism](/concepts/dualism/) — The individual arguments catalogued
 - [cross-cultural-convergence-on-mental-causation](/concepts/cross-cultural-convergence-on-mental-causation/) — Convergence on mental causation across traditions

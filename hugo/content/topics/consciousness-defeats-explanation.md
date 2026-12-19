@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-26
-ai_modified: 2026-12-17 15:43:26+00:00
+ai_modified: 2026-12-19 17:45:04+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-29 00:25:55+00:00
-lastmod: 2026-12-17 15:43:26+00:00
+lastmod: 2026-12-19 17:45:04+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -112,7 +112,7 @@ Thomas Kuhn (1977) listed accuracy, consistency, scope, simplicity, and fruitful
 
 **Explanatory power is circular.** Explanatory power is assessed by whether a theory produces understanding — and understanding is a phenomenal state. Physicalism offers no explanatory connection between neural processes and phenomenal character. Dualism takes consciousness as fundamental — a standard theoretical move but one that scores no better on conventional explanatory power. Neither position can appeal to this virtue for adjudication.
 
-**Simplicity lacks a metric.** Even setting aside the [parsimony arguments](/voids/epistemological-limits-occams-razor/), simplicity requires a shared metric. Physicalism is ontologically simpler (one substance). Dualism may be explanatorily simpler (fewer brute identities). Panpsychism is structurally simpler (no emergence from the non-experiential). Each scores as "simplest" on its own preferred dimension. Without a domain-appropriate simplicity metric, the virtue is underdetermined.
+**Simplicity lacks a metric.** Even setting aside the [parsimony arguments](/arguments/epistemological-limits-of-occams-razor/), simplicity requires a shared metric. Physicalism is ontologically simpler (one substance). Dualism may be explanatorily simpler (fewer brute identities). Panpsychism is structurally simpler (no emergence from the non-experiential). Each scores as "simplest" on its own preferred dimension. Without a domain-appropriate simplicity metric, the virtue is underdetermined.
 
 **Scope conflates verbal coverage with genuine reach.** Physicalism claims maximal scope: everything is physical, consciousness included. But saying "consciousness is physical, though we cannot say how" achieves verbal scope, not substantive scope. The claim amounts to naming the territory without mapping it.
 
@@ -177,7 +177,7 @@ The Map holds that this failure may ultimately be more revealing than the hard p
 - [meta-problem-of-consciousness](/concepts/meta-problem-of-consciousness/) — Chalmers' formulation: why do we think consciousness is hard?
 - [galilean-exclusion](/concepts/galilean-exclusion/) — The founding move that created science's blind spot
 - [consciousness-and-scientific-explanation](/concepts/consciousness-and-scientific-explanation/) — How science still works under dualism
-- [epistemological-limits-occams-razor](/voids/epistemological-limits-occams-razor/) — The parsimony argument examined in detail
+- [epistemological-limits-of-occams-razor](/arguments/epistemological-limits-of-occams-razor/) — The parsimony argument examined in detail
 - [consciousness-and-the-structure-of-scientific-revolutions](/topics/consciousness-and-the-structure-of-scientific-revolutions/) — Kuhnian analysis of the consciousness debate
 - [the-convergence-argument-for-dualism](/topics/the-convergence-argument-for-dualism/) — Arguments converging on irreducibility from different starting points, not all of them independent
 - [phenomenology-of-conceptual-frameworks](/topics/phenomenology-of-conceptual-frameworks/) — How holding a theory reshapes conscious experience
