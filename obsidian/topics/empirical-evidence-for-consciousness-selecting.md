@@ -4,7 +4,7 @@ description: "Evolutionary, cognitive, neurological and quantum-biological evide
 created: 2026-02-21
 modified: 2026-11-05
 human_modified:
-ai_modified: 2026-11-05T11:38:56+00:00
+ai_modified: 2026-12-19T17:13:49+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -166,7 +166,7 @@ The empirical convergence bears on all five of the Map's [[tenets]], at the leve
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: The evolutionary and neurological lines provide the strongest evidence for the downward direction of interaction—at the mental-causation grade, which the non-reductive physicalist claims equally.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: The framework requires collapse to be real: if all outcomes occur, there is nothing to select, and the hypothesis has no content left to defend.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: The framework requires collapse to be real: if all outcomes occur, the selection mechanism has nothing to select, and the hypothesis has no content left to defend.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The categorical dismissal of quantum effects in warm biology seemed parsimonious; nature showed otherwise in specific evolved systems. Assuming consciousness must be epiphenomenal because epiphenomenalism is simpler makes the same error: apparent simplicity may reflect ignorance.
 

@@ -4,7 +4,7 @@ description: "Consciousness selects which quantum possibilities become actual ne
 created: 2026-01-16
 modified: 2026-11-12
 human_modified: null
-ai_modified: 2026-11-24T17:01:13+00:00
+ai_modified: 2026-12-19T17:13:49+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -149,7 +149,7 @@ Consciousness-selecting neural patterns implements three of the Map's five tenet
 
 The remaining tenets are compatible:
 
-**No Many Worlds**: Selection requires collapse to be real. If all outcomes occur (MWI), selection is illusory—consciousness merely finds itself in one branch—and the [[haecceity|indexical question]] "why this outcome?" loses its answer.
+**No Many Worlds**: Selection requires collapse to be real. If all outcomes occur (MWI), this selection mechanism has nothing to select—consciousness merely finds itself in one branch—and the [[haecceity|indexical question]] "why this outcome?" loses its answer.
 
 **Occam's Razor Has Limits**: The selection mechanism is admittedly complex, but if consciousness is real and causally efficacious, some such mechanism is required—simplicity shouldn't veto genuine features of reality. The assumption that warm biological systems must be classical has been repeatedly challenged by quantum biology; simplicity was wrong there too.
 

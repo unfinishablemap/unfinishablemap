@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-11-25 00:20:00+00:00
+ai_modified: 2026-12-19 17:13:49+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -31,7 +31,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 20:49:10+00:00
-lastmod: 2026-11-25 00:20:00+00:00
+lastmod: 2026-12-19 17:13:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -210,7 +210,7 @@ The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet finds 
 
 ### No Many Worlds
 
-Both candidate mechanisms—Zeno probing and post-decoherence outcome selection—require one alternative to become genuinely actual. If all branches actualize (many-worlds interpretation), there's nothing for consciousness to select—motor programs would execute in all branches, and consciousness would merely find itself in one. The [No Many Worlds](/tenets/#no-many-worlds) tenet preserves motor selection as genuine choice, not branch-discovery.
+Both candidate mechanisms—Zeno probing and post-decoherence outcome selection—require one alternative to become genuinely actual. If all branches actualize (many-worlds interpretation), these mechanisms have nothing to select—motor programs would execute in all branches, and consciousness would merely find itself in one. The [No Many Worlds](/tenets/#no-many-worlds) tenet preserves motor selection as genuine choice, not branch-discovery.
 
 ### Occam's Razor Has Limits
 

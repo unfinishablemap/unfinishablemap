@@ -4,7 +4,7 @@ description: "Motor control and attention share neural substrates; dopamine mark
 created: 2026-01-18
 modified: 2026-11-25
 human_modified: null
-ai_modified: 2026-11-25T00:20:00+00:00
+ai_modified: 2026-12-19T17:13:49+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -207,7 +207,7 @@ The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet finds 
 
 ### No Many Worlds
 
-Both candidate mechanisms—Zeno probing and post-decoherence outcome selection—require one alternative to become genuinely actual. If all branches actualize (many-worlds interpretation), there's nothing for consciousness to select—motor programs would execute in all branches, and consciousness would merely find itself in one. The [[tenets#^no-many-worlds|No Many Worlds]] tenet preserves motor selection as genuine choice, not branch-discovery.
+Both candidate mechanisms—Zeno probing and post-decoherence outcome selection—require one alternative to become genuinely actual. If all branches actualize (many-worlds interpretation), these mechanisms have nothing to select—motor programs would execute in all branches, and consciousness would merely find itself in one. The [[tenets#^no-many-worlds|No Many Worlds]] tenet preserves motor selection as genuine choice, not branch-discovery.
 
 ### Occam's Razor Has Limits
 

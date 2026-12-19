@@ -4,7 +4,7 @@ description: "Where does consciousness meet the brain, and how does conscious st
 created: 2026-02-09
 modified: 2026-10-16
 human_modified: null
-ai_modified: 2026-11-01T13:14:58+00:00
+ai_modified: 2026-12-19T17:13:49+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -158,7 +158,7 @@ The interface problem sits at the intersection of the Map's philosophical commit
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** gains qualified support from dopamine research. The dissociation Cai et al. report — mice whose fast dopamine transients are knocked out still move spontaneously but pursue reward with less vigour, while depletion or receptor blockade does disrupt movement initiation — is a cognitive-functional finding consistent with the framework's distinction between neural computation and conscious selection, without itself establishing that distinction. The broader empirical case for the tenet — placebo's content-specific physiological direction and choking's mode-specific skill disruption — is developed at [[empirical-phenomena-mental-causation]], establishing the explanandum the location/specification programme attempts to mechanise. [[tenets#^tenet-3-standing|The tenet]] also forecloses retreat to epiphenomenalism when specification turns out to be hard: it demands consciousness make a physical difference, which demands the difference be specifiable.
 
-**[[tenets#^dualism|Dualism]]** creates the specification problem: two ontologically distinct domains must be lawfully related. The cost of taking dualism seriously is accepting a mapping burden physicalism avoids. **[[tenets#^no-many-worlds|No Many Worlds]]** is essential because specification only makes sense if there is genuine selection — under MWI all outcomes occur and there is nothing to specify. **[[tenets#^occams-limits|Occam's Razor Has Limits]]** counsels patience: if consciousness genuinely influences matter, the difficulty reflects the problem's depth, not the theory's failure.
+**[[tenets#^dualism|Dualism]]** creates the specification problem: two ontologically distinct domains must be lawfully related. The cost of taking dualism seriously is accepting a mapping burden physicalism avoids. **[[tenets#^no-many-worlds|No Many Worlds]]** is essential because the specification sought here is of a selection law — under MWI all outcomes occur and such a law has nothing to specify. **[[tenets#^occams-limits|Occam's Razor Has Limits]]** counsels patience: if consciousness genuinely influences matter, the difficulty reflects the problem's depth, not the theory's failure.
 
 The interface problem is the Map's most significant open challenge. Partial answers exist on both halves, and the alternative is worse — but "worse alternative" is not a solution. The Map's long-term credibility depends on progress here.
 

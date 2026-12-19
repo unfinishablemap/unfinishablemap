@@ -5,6 +5,25 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-19 17:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/brain-interface-boundary]] (+10 secondary files)
+- **Task**: P3 still-live No Many Worlds items from `reviews/tenet-check-2026-09-28` (strong-form "nothing to select" and Tenet-4-off-phenomenology wording). Re-graded to the mechanism-scoped form (model: `topics/dopamine-and-the-unified-interface`); Tenet 4 left resting on the indexical objection, MWI not claimed refuted on its own terms.
+- **Changes** (analyze_length before → after):
+  - `concepts/brain-interface-boundary` L170 only (P2 owns L78/L88/L178): "there's nothing to select" → "the Map's outcome-selection mechanism has nothing to select" (3394 → 3398)
+  - `concepts/neuroplasticity` L152: "there is nothing for consciousness to select" → "Stapp's mechanism has nothing to select" (2943 → 2942)
+  - `concepts/consciousness-selecting-neural-patterns` L152: "selection is illusory" → "this selection mechanism has nothing to select" (3492 → 3496)
+  - `concepts/motor-selection` L210: "there's nothing for consciousness to select" → "these mechanisms have nothing to select" (3498 → 3498, net 0; 2 below hard gate)
+  - `concepts/attentional-economics` L196: "there would be nothing for attention to allocate—no scarcity, no opportunity costs, no investment returns" → "the Map's selection mechanism would have nothing to select—scarcity and opportunity costs would hold only branch-locally" (3055 → 3056)
+  - `topics/the-interface-problem` L161: "specification only makes sense if there is genuine selection — … there is nothing to specify" → "the specification sought here is of a selection law — … such a law has nothing to specify" (3591 → 3593)
+  - `topics/authentic-vs-inauthentic-choice` L200: "Many-worlds would make every alternative equally real…" → "On the Map's reading, which Everettians contest, many-worlds makes every alternative equally real…" (3095 → 3100)
+  - `topics/many-minds-interpretation` L88: "as evidence for a haecceitistic fact" → "as evidence consistent with a haecceitistic fact" (calibrated form as QI L78) (2497 → 2498)
+  - `topics/quantum-measurement-and-consciousness` L128: phenomenology claim attributed to the collapse realist ("reads the experience of a single outcome as actualisation, not credence"); "mental causation is eliminated" → "outcome-selecting mental causation is idle"; "equally realised" → "realised" (Everettian branch weights differ) (3627 → 3627)
+  - `topics/quantum-neural-timing-constraints` L175: "\"Selection\" becomes meaningless" → "The Map's outcome selection becomes idle" (3082 → 3085)
+  - `topics/empirical-evidence-for-consciousness-selecting` L169 (borderline, asserted strong form): "there is nothing to select" → "the selection mechanism has nothing to select" (3964 → 3966)
+  - Not edited: `topics/phenomenology-of-returning-attention` L148 (owned by the open 12-12 P3 for L146/L148/L63); `topics/quantum-measurement-and-consciousness` L178 (already scoped: "consciousness's selective role").
+- **Published**: yes
+
 ## 2026-12-19 16:44 UTC - refine-draft
 - **Status**: Success
 - **File**: [[research/voids-boundary-void-2026-03-29]] (+7 secondary files)

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-29
-ai_modified: 2026-11-12 19:53:57+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-19 17:13:49+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 author: null
 concepts:
 - '[[mental-effort]]'
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-12 19:53:57+00:00
-lastmod: 2026-11-12 19:53:57+00:00
+lastmod: 2026-12-19 17:13:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -153,7 +153,7 @@ Neuroplasticity bears on each of The Unfinishable Map's tenets, as evidence comp
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Stapp's interpretation of Schwartz's data invokes the quantum Zeno effect as the mechanism. Conscious attention repeatedly "observes" desired neural states, preventing their decay and allowing consolidation. As a property *of the model*, this mode of influence would inject no energy and violate no conservation laws—shaping which possibilities actualise rather than adding force. That is a feature of the theoretical proposal, not an established fact about brains, and it inherits the same speculation hedges the mechanism carries above. The Map doesn't commit to this specific mechanism, but it exemplifies how consciousness could interface with physics at quantum indeterminacies.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: Stapp's quantum Zeno mechanism requires that *one* outcome become actual: in his model consciousness chooses which question is put to nature and how often, and nature returns a single answer. Under the [Many-Worlds Interpretation](/concepts/many-worlds/), all outcomes occur in parallel branches and there is nothing for consciousness to select. The Map rejects MWI on indexical grounds—why am I *this* branch?—and that rejection also keeps open the space in which conscious attention can play a causal role in neural plasticity.
+**[No Many Worlds](/tenets/#no-many-worlds)**: Stapp's quantum Zeno mechanism requires that *one* outcome become actual: in his model consciousness chooses which question is put to nature and how often, and nature returns a single answer. Under the [Many-Worlds Interpretation](/concepts/many-worlds/), all outcomes occur in parallel branches and Stapp's mechanism has nothing to select. The Map rejects MWI on indexical grounds—why am I *this* branch?—and that rejection also keeps open the space in which conscious attention can play a causal role in neural plasticity.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: The materialist can always say neuroplasticity is "just neurons causing neurons." This explanation is simpler in one sense—it requires no non-physical causation. But it purchases simplicity by ignoring the phenomenology: the felt effort of directing attention, the match between intention and outcome, the difference between willed and merely instructed attention. Sometimes the simpler story omits the most important datum.
 

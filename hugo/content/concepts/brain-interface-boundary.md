@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: '2026-12-13T20:13:43+00:00'
+ai_modified: 2026-12-19 17:13:49+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-31 01:37:09+00:00
-lastmod: 2026-12-13 20:13:43+00:00
+lastmod: 2026-12-19 17:13:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -171,7 +171,7 @@ None of these has been demonstrated. The evidence for functionally relevant neur
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Bidirectional but local: consciousness receives from and sends to its brain, not the world at large. The feedback integration criterion explains how bidirectionality is implemented.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: If all quantum outcomes occur (MWI), there's nothing to select. The framework requires genuine collapse, which the criteria presuppose.
+**[No Many Worlds](/tenets/#no-many-worlds)**: If all quantum outcomes occur (MWI), the Map's outcome-selection mechanism has nothing to select. The framework requires genuine collapse, which the criteria presuppose.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: The five criteria are complex, but necessary. A simpler account would need to explain the same specificity—why brains and not rocks—without recourse to multiple factors.
 

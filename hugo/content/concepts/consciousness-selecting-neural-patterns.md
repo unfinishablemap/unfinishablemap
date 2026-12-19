@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-11-24 17:01:13+00:00
+ai_modified: 2026-12-19 17:13:49+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -33,7 +33,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-15 09:13:22+00:00
-lastmod: 2026-11-24 17:01:13+00:00
+lastmod: 2026-12-19 17:13:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -154,7 +154,7 @@ Consciousness-selecting neural patterns implements three of the Map's five tenet
 
 The remaining tenets are compatible:
 
-**No Many Worlds**: Selection requires collapse to be real. If all outcomes occur (MWI), selection is illusory—consciousness merely finds itself in one branch—and the [indexical question](/concepts/haecceity/) "why this outcome?" loses its answer.
+**No Many Worlds**: Selection requires collapse to be real. If all outcomes occur (MWI), this selection mechanism has nothing to select—consciousness merely finds itself in one branch—and the [indexical question](/concepts/haecceity/) "why this outcome?" loses its answer.
 
 **Occam's Razor Has Limits**: The selection mechanism is admittedly complex, but if consciousness is real and causally efficacious, some such mechanism is required—simplicity shouldn't veto genuine features of reality. The assumption that warm biological systems must be classical has been repeatedly challenged by quantum biology; simplicity was wrong there too.
 

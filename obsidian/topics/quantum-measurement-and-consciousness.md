@@ -4,7 +4,7 @@ description: "Under single-world collapse realism, the measurement problem and t
 created: 2026-02-01
 modified: 2026-12-04
 human_modified:
-ai_modified: 2026-12-04T15:12:04+00:00
+ai_modified: 2026-12-19T17:13:49+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -125,7 +125,7 @@ This immediately raises a puzzle: what selected outcomes during the 13.8 billion
 
 The [[concepts/many-worlds|Many-Worlds Interpretation]] denies that one outcome becomes actual—all outcomes occur in branching universes. The strongest version of this response develops *self-locating uncertainty* (Saunders 2010; Wallace 2012; Sebens and Carroll 2018): after branching but before observing the outcome, a branch-inhabitant does not know which branch they occupy, and the Born rule emerges as rational credence under that uncertainty. On this account, "why am I experiencing *this* branch?" receives the same treatment as "why this moment in time?"—indexical but not metaphysically puzzling. The question does not ask for a fact beyond the specification of which space-time region the subject occupies.
 
-The Map [[tenets#^no-many-worlds|rejects Many-Worlds]] while acknowledging that self-locating uncertainty is more developed than the bare indexical objection can defeat. Two concerns remain. First, the move converts an ontological question (which outcome is real?) into an epistemic one (which branch am I in?), and the phenomenology of experiencing a single outcome is not credence but actualisation—the collapse realist treats this dissolution as changing the subject rather than answering it. Second, [[mental-causation-and-downward-causation|mental causation]] is eliminated independently of whether probability is rescued: if every choice branches into all alternatives, preferring one cannot differentially bring it about, since each alternative is equally realised. See [[indexical-identity-quantum-measurement]] and [[qm-interpretations-beyond-many-worlds]] for extended engagement.
+The Map [[tenets#^no-many-worlds|rejects Many-Worlds]] while acknowledging that self-locating uncertainty is more developed than the bare indexical objection can defeat. Two concerns remain. First, the move converts an ontological question (which outcome is real?) into an epistemic one (which branch am I in?); the collapse realist reads the experience of a single outcome as actualisation, not credence, and treats this dissolution as changing the subject rather than answering it. Second, outcome-selecting [[mental-causation-and-downward-causation|mental causation]] is idle independently of whether probability is rescued: if every choice branches into all alternatives, preferring one cannot differentially bring it about, since each alternative is realised. See [[indexical-identity-quantum-measurement]] and [[qm-interpretations-beyond-many-worlds]] for extended engagement.
 
 ### Accept the Gap: Objective Collapse
 

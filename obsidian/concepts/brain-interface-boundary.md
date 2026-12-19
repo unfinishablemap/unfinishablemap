@@ -4,7 +4,7 @@ description: "Brains meet five criteria for consciousness interfaces while exter
 created: 2026-01-16
 modified: 2026-12-13
 human_modified: null
-ai_modified: '2026-12-13T20:13:43+00:00'
+ai_modified: 2026-12-19T17:13:49+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -167,7 +167,7 @@ None of these has been demonstrated. The evidence for functionally relevant neur
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Bidirectional but local: consciousness receives from and sends to its brain, not the world at large. The feedback integration criterion explains how bidirectionality is implemented.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: If all quantum outcomes occur (MWI), there's nothing to select. The framework requires genuine collapse, which the criteria presuppose.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: If all quantum outcomes occur (MWI), the Map's outcome-selection mechanism has nothing to select. The framework requires genuine collapse, which the criteria presuppose.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The five criteria are complex, but necessary. A simpler account would need to explain the same specificity—why brains and not rocks—without recourse to multiple factors.
 

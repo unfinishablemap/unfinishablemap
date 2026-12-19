@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-11-13 06:04:32+00:00
+ai_modified: 2026-12-19 17:13:49+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 18:08:59+00:00
-lastmod: 2026-11-13 06:04:32+00:00
+lastmod: 2026-12-19 17:13:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -196,7 +196,7 @@ The bandwidth limit constrains *what* consciousness can influence, not *whether*
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The ~10 bits/second figure is a bandwidth fact, not this tenet's minimality, which the empirical record fixes (no energy injection, no conservation or Born-statistics violation); a wider channel with the same exactness would be as minimal. Consciousness doesn't override brain processing; it biases which results become actual.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: Attentional economics requires genuine selection. If all patterns actualised in parallel branches, there would be nothing for attention to allocate—no scarcity, no opportunity costs, no investment returns.
+**[No Many Worlds](/tenets/#no-many-worlds)**: Attentional economics requires genuine selection. If all patterns actualised in parallel branches, the Map's selection mechanism would have nothing to select—scarcity and opportunity costs would hold only branch-locally.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: The framework adds complexity (a quantum-level interface, a non-physical subject) to explain data that simpler accounts also explain: an opportunity-cost model treats felt effort as a computed cost signal (Kurzban et al. 2013), and neural learning predicts training-induced plasticity. Where the dispute is whether felt effort is a further fact beyond that signal, simplicity cannot settle it in either direction.
 

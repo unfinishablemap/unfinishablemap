@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-12-17 20:14:13+00:00
+ai_modified: 2026-12-19 17:13:49+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 18:02:31+00:00
-lastmod: 2026-12-17 20:14:13+00:00
+lastmod: 2026-12-19 17:13:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -175,7 +175,7 @@ Motor commitment at ~280ms and willed attention theta at ~500ms are neural signa
 
 ### No Many Worlds
 
-Under the Everett interpretation, all outcomes occur in branching worlds. "Selection" becomes meaningless—every possibility is actual somewhere. The timing debate presupposes that some outcomes become actual while others don't. The Map's rejection of many-worlds makes timing compatibility a substantive question rather than a category error.
+Under the Everett interpretation, all outcomes occur in branching worlds. The Map's outcome selection becomes idle—every possibility is actual somewhere. The timing debate presupposes that some outcomes become actual while others don't. The Map's rejection of many-worlds makes timing compatibility a substantive question rather than a category error.
 
 ## Falsification Conditions
 

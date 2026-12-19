@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-21
-ai_modified: 2026-11-05 11:38:56+00:00
+ai_modified: 2026-12-19 17:13:49+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-05 11:38:56+00:00
-lastmod: 2026-11-05 11:38:56+00:00
+lastmod: 2026-12-19 17:13:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -169,7 +169,7 @@ The empirical convergence bears on all five of the Map's [tenets](/tenets/), at 
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The evolutionary and neurological lines provide the strongest evidence for the downward direction of interaction—at the mental-causation grade, which the non-reductive physicalist claims equally.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: The framework requires collapse to be real: if all outcomes occur, there is nothing to select, and the hypothesis has no content left to defend.
+**[No Many Worlds](/tenets/#no-many-worlds)**: The framework requires collapse to be real: if all outcomes occur, the selection mechanism has nothing to select, and the hypothesis has no content left to defend.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: The categorical dismissal of quantum effects in warm biology seemed parsimonious; nature showed otherwise in specific evolved systems. Assuming consciousness must be epiphenomenal because epiphenomenalism is simpler makes the same error: apparent simplicity may reflect ignorance.
 

@@ -4,7 +4,7 @@ description: "Agency is the allocation of attention over time. Within the Map's 
 created: 2026-01-31
 modified: 2026-11-01
 human_modified:
-ai_modified: 2026-11-13T06:04:32+00:00
+ai_modified: 2026-12-19T17:13:49+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -193,7 +193,7 @@ The bandwidth limit constrains *what* consciousness can influence, not *whether*
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The ~10 bits/second figure is a bandwidth fact, not this tenet's minimality, which the empirical record fixes (no energy injection, no conservation or Born-statistics violation); a wider channel with the same exactness would be as minimal. Consciousness doesn't override brain processing; it biases which results become actual.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: Attentional economics requires genuine selection. If all patterns actualised in parallel branches, there would be nothing for attention to allocate—no scarcity, no opportunity costs, no investment returns.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: Attentional economics requires genuine selection. If all patterns actualised in parallel branches, the Map's selection mechanism would have nothing to select—scarcity and opportunity costs would hold only branch-locally.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The framework adds complexity (a quantum-level interface, a non-physical subject) to explain data that simpler accounts also explain: an opportunity-cost model treats felt effort as a computed cost signal (Kurzban et al. 2013), and neural learning predicts training-induced plasticity. Where the dispute is whether felt effort is a further fact beyond that signal, simplicity cannot settle it in either direction.
 
