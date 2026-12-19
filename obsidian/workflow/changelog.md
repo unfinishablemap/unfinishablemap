@@ -5,6 +5,11 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-19 22:42 UTC - refine-draft
+- **Status**: Success (driver, direct)
+- **Files**: [[trilemma-of-selection]] 3,593 → 3,601; [[testing-the-map-from-inside]] 4,540 → 4,546 (analyze_length)
+- **Changes**: (1) trilemma L54: the false two-way dilemma ("epiphenomenal decoration … coincidental" / "determinism cannot be the whole story") → three-way: the epiphenomenalist's parallel explains the coherence, a cost-signal reading predicts it, and on the Map's reading it reflects causal engagement, which the coherence fits without discriminating (matches L115's grade). (2) testing apex L218 bullet "Training refines rather than dissolves phenomenological access" → "Experienced practitioners still distinguish these states; the Map expects training to refine access" (only cross-sectional evidence; matches L205).
+
 ## 2026-12-19 21:15 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/relevance-void]]

@@ -4,7 +4,7 @@ description: "At a decision point of genuine indeterminacy the trilemma foregrou
 created: 2026-03-10
 modified: 2026-12-12
 human_modified:
-ai_modified: 2026-12-12T14:46:21+00:00
+ai_modified: 2026-12-19T22:42:46+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -51,7 +51,7 @@ This horn is internally consistent. Hard determinists accept it: choices are con
 
 Compatibilists contest this framing. They argue that acting from endorsed desires without coercion is freedom enough—"could have done otherwise" need not mean metaphysical openness but only that one *would have* done otherwise given different desires. Frankfurt cases (where an agent can't do otherwise but would have chosen the same regardless) aim to show that alternative possibilities are unnecessary for moral responsibility.
 
-The Map's response: compatibilism redescribes rather than explains. If the outcome was fixed by prior physics, the feeling of deliberation—the effortful weighing, the sense that the matter is genuinely open—may track epistemic openness but cannot be evidence of open outcomes. Compatibilists accept this cost, treating felt openness as epistemic. But [[mental-effort|the phenomenology of effort]] is systematic: hard choices feel harder than easy ones, sustained attention grows costlier, and the difficulty tracks task complexity across domains. If effort is epiphenomenal decoration, this cross-domain coherence is coincidental. If effort reflects genuine causal engagement, determinism cannot be the whole story.
+The Map's response: compatibilism redescribes rather than explains. If the outcome was fixed by prior physics, the feeling of deliberation—the effortful weighing, the sense that the matter is genuinely open—may track epistemic openness but cannot be evidence of open outcomes. Compatibilists accept this cost, treating felt openness as epistemic. But [[mental-effort|the phenomenology of effort]] is systematic: hard choices feel harder than easy ones, sustained attention grows costlier, and the difficulty tracks task complexity across domains. The epiphenomenalist can explain this coherence as a parallel, and a cost-signal reading predicts it outright; on the Map's reading it reflects causal engagement, which the coherence fits without discriminating.
 
 ### Horn 2: Randomness
 

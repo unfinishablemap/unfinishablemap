@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-12-14 11:41:16+00:00
+ai_modified: 2026-12-19 22:42:46+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-05-26 00:00:00+00:00
 apex_sources:
@@ -35,7 +35,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 15:04:27+00:00
-lastmod: 2026-12-14 11:41:16+00:00
+lastmod: 2026-12-19 22:42:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -223,7 +223,7 @@ But the tests establish data that *any* adequate theory must accommodate:
 - Mental effort has phenomenology that tracks cognitive load—hard tasks feel hard, easy tasks feel easy—while *not* transparently reporting the machinery that produces it
 - Three levels of agency are introspectively distinguishable—not just choosing, but refraining and meta-choosing
 - Active inhibition feels different from inaction—veto has its own phenomenology of oppositional effort
-- Training refines rather than dissolves phenomenological access
+- Experienced practitioners still distinguish these states; the Map expects training to refine access
 
 The effort datum needs a further qualification. The felt-effort tests establish that effort is real, and they fit its doing causal work without showing that it does. Nor do they establish that it transparently reports its own operation; the calibration, depletion, and modulation dissociations show it does not. This is why the Map rests its case on *convergence* across these tests rather than on any single one: the cumulative pattern above is harder to explain away than any datum taken alone. The Map's framework accommodates these features. For effort, so does the [cost-signal process model](/concepts/mental-effort/#modulation), which must still explain why the signal is felt at all and what drives the autonomic coupling; whether it can do so is for philosophical argument to assess.
 
