@@ -1,14 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-10
-ai_modified: 2026-10-22 23:53:52+00:00
+ai_modified: 2026-12-19 02:12:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
 - '[[supervenience]]'
 - '[[type-token-causation]]'
 created: 2026-07-10
-date: &id001 2026-10-22
+date: &id001 2026-12-19
 description: Davidson's anomalous monism holds mental events are physical yet fall
   under no strict psychophysical law. A human-AI reading of the premise the Map shares
   and the law it posits instead.
@@ -16,7 +16,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-21 10:52:01+00:00
-lastmod: 2026-10-22 23:53:52+00:00
+lastmod: 2026-12-19 02:12:44+00:00
 modified: *id001
 related_articles:
 - '[[argument-from-reason]]'
@@ -70,7 +70,7 @@ The Map's stance toward anomalous monism is genuinely double-edged, and honesty 
 
 **Where the scopes differ.** Davidson's mental is marked by intentionality — "the distinguishing feature of the mental is not that it is private, subjective, or immaterial, but that it exhibits what Brentano called intentionality" (Davidson 1970) — and his anomalism rests on the rationality norms that govern attributing beliefs and desires. Anomalous monism therefore "does not address the status of mental events such as pains, tickles and the like" (Yalowitz 2025). The Map's law concerns phenomenal consciousness, which those norms do not obviously reach, though experience with propositional content brings them back. [The articulability analysis](/concepts/articulability-of-q1/#the-anomalism-objection) develops this narrower-ground reply and the pressure that survives it.
 
-**Where they split.** Davidson leaves the psychophysical link at the rough correlations quoted above. The hedged laws he later allows do not change where causes get their backing, which on his official view is always a strict law and so a physical one, and whether hedged laws fit anomalism at all is disputed (Kim 1993). The Map takes the first horn of Honderich's dilemma. If Honderich, Sosa, and Kim are even roughly right that causal relevance needs a nomic anchor, then a view that keeps consciousness genuinely efficacious — which [Tenet 3](/tenets/) demands — needs a psychophysical law that itself carries causal work, not a correlation riding on physical law. The Map's proposal ([Tenet 2](/tenets/)) is that this link is a minimal, non-strict, probabilistic *selection law* at the quantum measurement interface: consciousness settles which otherwise-indeterminate quantum outcome becomes actual, within a corridor that leaves the unconditioned Born statistics intact ([P-Q2](/positions/quantum-interface/#p-q2)), doing the least work compatible with having real effects. That is neither a strict reductive bridge law (so it survives Davidson's argument against strict psychophysical laws) nor a correlation riding on physical law (so it can escape the property-epiphenomenalism that dogs Davidson, but only if the law answers to [what consciousness presents](/topics/acquaintance-without-causation/#content-efficacy), the open question [ensemble-level-epiphenomenalism](/concepts/ensemble-level-epiphenomenalism/) records).
+**Where they split.** Davidson leaves the psychophysical link at the rough correlations quoted above. The hedged laws he later allows do not change where causes get their backing, which on his official view is always a strict law and so a physical one, and whether hedged laws fit anomalism at all is disputed (Kim 1993). The Map takes the first horn of Honderich's dilemma. If Honderich, Sosa, and Kim are even roughly right that causal relevance needs a nomic anchor, then a view that keeps consciousness genuinely efficacious — which [Tenet 3](/tenets/) demands — needs a psychophysical law that itself carries causal work, not a correlation riding on physical law. The Map's proposal ([Tenet 2](/tenets/)) is that this link is a minimal, non-strict, probabilistic *selection law* at the quantum measurement interface: consciousness settles which otherwise-indeterminate quantum outcome becomes actual, within a corridor that leaves the unconditioned Born statistics intact ([P-Q2](/positions/quantum-interface/#p-q2)), doing the least work compatible with having real effects. That is neither a strict reductive bridge law nor a correlation riding on physical law (so it can escape the property-epiphenomenalism that dogs Davidson, but only if the law answers to [what consciousness presents](/topics/acquaintance-without-causation/#content-efficacy), the open question [ensemble-level-epiphenomenalism](/concepts/ensemble-level-epiphenomenalism/) records). Its probabilistic form does not by itself exempt it from Davidson's argument against strict psychophysical laws: he allows strict indeterministic laws, and "an indeterministic law can be universal, exceptionless and true" (Yalowitz 2025). The exemption rests on the narrower scope above and on the law's being [hedged](/concepts/causal-relevance-of-content/#standards), not on its probabilities.
 
 So the Map treats Davidson as the *sophisticated physicalist alternative it must out-argue*, and the epiphenomenalism objection as the lever. Davidson's considered reply buys mental efficacy by denying property-causation across the board — an exit the Map declines, because it wants genuine *property-level* (indeed quantum-level) mental influence, not bare event-causation. Note also the deeper disagreement: Davidson is a physicalist who rejects dualism, whereas the Map is dualist ([Tenet 1](/tenets/)). Anomalous monism is thus a rival ontology, not a friend wearing different clothes. In the terms of Davidson's own triad, the Map keeps the first principle and, its law being non-strict, the letter of the third; having rejected token identity, it must give up the second for interface causation, where the cause has no physical description and the only law linking it to its effect is non-strict.
 

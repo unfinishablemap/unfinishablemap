@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 02:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [anomalous-monism-and-the-denial-of-strict-psychophysical-laws](/concepts/anomalous-monism-and-the-denial-of-strict-psychophysical-laws/)
+- **Change** (optimistic 2026-12-13 Priority 4): the selection law no longer "survives Davidson's argument" because it is probabilistic. Added that Davidson allows strict indeterministic laws ("an indeterministic law can be universal, exceptionless and true", Yalowitz 2025, SEP; re-fetched and confirmed 02:1xZ) and that the exemption rests on the narrower scope and the law's being hedged. Stability-note guards (strict-only denial, [P-Q2](/positions/quantum-interface/#p-q2) corridor wording, Honderich, token identity vs interface law) and L25/L67/L71 untouched.
+
 ## 2026-12-19 01:42 UTC - refine-draft
 - **Status**: Success
 - **Files**: positions/consciousness-scope ([P-CS3](/positions/consciousness-scope/#p-cs3)), [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
