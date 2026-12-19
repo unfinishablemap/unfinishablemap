@@ -4,6 +4,13 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-19 00:48 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[moral-status-of-edge-cases]] (applied apex A4; 4,316 words; driver-selected; second pessimistic review after 2026-09-20 and the 2026-11-13 apex-evolve)
+- **Findings**: High 2, Medium 3, Low 3. (1) The infant-onset figure "three to four months" is a fabrication from the 2026-06-22 outer review. It was corrected in animal-consciousness on 2026-07-11 but is still live in the apex L107 and P-CS3 (Bayne et al. 2023 say "at birth (or shortly after)"). (2) Rec 4's "systematically under-protect marker-poor organisms" (installed on the 2026-09-20 review's advice) gives the symmetric agnostic challenge a direction. (3) L89 credits the Map with blocking "withdrawal decisions" a rival would license; no source supports it. (4) L115's AI status verdict omits P-AC1's Tenet 3 universal-actual-efficacy dependency (tenets.md L170). 13/13 band attributions and 9 register quotes cleared. The open P3 P-SC3/P-CS7 audit was not re-reported.
+- **Output**: [[pessimistic-2026-12-19-moral-status-of-edge-cases]]
+- **Reports only**: no content, todo.md or commit changes.
+
 ## 2026-12-19 00:12 UTC - refine-draft
 - **Status**: Success
 - **File**: [[consciousness-and-causal-powers]]

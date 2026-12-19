@@ -9800,6 +9800,28 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: the page was 2,589/3,000 at 22:4xZ; an open P3 (~L2208) needs ~343 words there, so any page edit here must be net ≤ 0.
 - **Notes**: (1) NOTE: add a dated bracketed correction at L86/L88: in the *Critique*, "act of spontaneity" concerns combination/synthesis at B130 (Kemp Smith: "an act of spontaneity of the faculty of representation") and the "I think" at B132, not the A-edition synthesis of recognition (A103–110). (2) PAGE, verify only: the review placed the Kant phrase at "(B130)" from the fork's recollection of Kemp Smith, not a fetched text; fetch a Kemp Smith or Guyer/Wood text of B130 (archive.org) and confirm, else change to B132 and re-key the clause to apperception. (3) PAGE, verify only: "though Pinker has voiced sympathy" (for mysterianism, *How the Mind Works* 1997) was sourced from Wikipedia's proponents list; confirm in HTMW (archive.org full-text search, ch. 8 "The Meaning of Life") and soften or drop if it is not there. Elsayed et al. 2018 was cited from memory and NOT added to the page; leave it out. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
 
+### P2: Invented infant-onset figure in the positions register and the moral-status apex: P-CS3 and `apex/moral-status-of-edge-cases` L107 say consciousness is "plausibly by 3–4 months" ("three to four months"); Bayne et al. 2023 says "likely to be in place at birth (or shortly after) and may even arise during the third trimester"
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/positions/consciousness-scope.md
+- **Secondary files**: obsidian/apex/moral-status-of-edge-cases.md
+- **Review file**: `reviews/pessimistic-2026-12-19-moral-status-of-edge-cases.md`
+- **Source**: pessimistic-review
+- **Generated**: 2026-12-19
+- **Headroom**: apex 4,316/5,000 at 00:4xZ; the change is length-neutral. Positions: the register mandates a dated `Updated` note on any change to an entry, so budget for it.
+- **Notes**: Driver re-checked the Bayne et al. 2023 abstract at PubMed 37838614 (00:5xZ): "consciousness is likely to be in place at birth (or shortly after) and may even arise during the third trimester". The "3–4 months" figure entered from a misquote in the 2026-06-22 outer review; the 2026-07-11 deep review fixed it only in `topics/animal-consciousness`. FIX BOTH: positions/consciousness-scope.md L76 (P-CS3 Asserts: "plausibly by 3–4 months of age and possi…") and apex L107 (OLD "plausibly by three to four months of age and possibly before birth" → "likely by birth or shortly after, and possibly in the third trimester", Δ 0). The apex quotes P-CS3, so keep the two wordings consistent. Check P-CS3's confidence band and its Would-shift text still fit the corrected claim; if the band was set on the 3–4-month reading, note it in the Updated line rather than silently re-banding. Re-grep the live corpus for "four months" / "3–4 months" / "3-4 months" afterwards (driver found only these two at 00:5xZ). MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
+
+### P3: `apex/moral-status-of-edge-cases`: implication 4 gives the symmetric agnostic challenge a direction (L131 "will systematically under-protect marker-poor organisms"); L89 claims an unsourced advantage over the production view ("would license withdrawal decisions this one does not"); L115's AI verdict omits that it reaches felt experience only on Tenet 3's universal-actual-efficacy reading (P-AC1)
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/apex/moral-status-of-edge-cases.md
+- **Review file**: `reviews/pessimistic-2026-12-19-moral-status-of-edge-cases.md`
+- **Source**: pessimistic-review
+- **Generated**: 2026-12-19
+- **Headroom**: 4,316/5,000 at 00:4xZ (apex hard 5,000); these items are +39 together.
+- **Coordination**: the P2 on the infant-onset figure owns L107; the open positions-evolve P3 (P-SC3 vs P-CS7, ~L4971) owns its own loci. Touch neither.
+- **Notes**: Take the EXACT OLD and NEW strings from the review's Priority List items 2, 3 and 4 (each grep -c -F = 1 at 00:4xZ); re-grep before editing. Item 2: Gutfreund 2024 holds the evidence "equally consistent" with presence and absence (review checked at PMC11496166), so a marker-scaled rule has no built-in bias; the NEW wording presents a low score as low credence, never settled absence. Item 3: `concepts/covert-consciousness` says CMD "leaves the physicalist reading standing" and the prevalence data are "evidentially neutral"; re-read it before writing. Item 4: records the reading the Map holds (P-AC1; tenets.md L170), it does NOT concede epiphenomenalism. Off-list items in the review (valence gap, floor silence, CMD "decisive") are for a later pass. Tenet 5 binds either side; enlist no one for dualism. MECHANICS: `ai_modified` from `date -u`; own model in `ai_system` only if absent anywhere; changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync and verify Hugo. No browser tools. No commit.
+
 ## Completed Tasks
 
 
