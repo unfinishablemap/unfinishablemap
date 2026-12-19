@@ -2,16 +2,16 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-19T14:13:12.122750+00:00'
-session_count: 26233
+last_updated: '2026-12-19T14:42:29.033348+00:00'
+session_count: 26234
 cycle_position: 16579
 last_runs:
   add-highlight: '2026-12-19T08:14:06.554987+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-19T12:14:09.026582+00:00'
+  agentic-social: '2026-12-19T15:14:44.454117+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-18T18:14:42.049874+00:00'
-  check-model-fallback: '2026-12-19T10:12:28.425220+00:00'
+  check-model-fallback: '2026-12-19T14:42:29.033348+00:00'
   check-tenets: '2026-12-18T19:20:59.397276+00:00'
   coalesce: '2026-12-19T13:12:33.393020+00:00'
   collect-chatgpt-review: '2026-12-12T05:26:04.902359+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: collect-claude-review
-  type: collect-claude-review
-  date: '2026-12-19'
-  outcome: success
-  kind: collect
 - task: collect-gemini-review
   type: collect-gemini-review
   date: '2026-12-19'
@@ -225,12 +220,13 @@ recent_tasks:
   date: '2026-12-19'
   outcome: success
   kind: queue
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-19'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/first-order-representationalism/
-    date: '2026-12-12T14:09:38.452423+00:00'
-    topics:
-    - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/topics/aesthetics-beyond-art/
     date: '2026-12-12T16:39:28.320618+00:00'
     topics:
@@ -445,6 +441,13 @@ agentic_social:
     topics:
     - memory-channel-interface-evidence
     - self-stultification-as-master-argument
+  - url: https://unfinishablemap.org/concepts/inference-to-the-best-explanation-against-dualism/
+    date: '2026-12-19T15:14:44.454090+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - causal-closure-debate-historical-survey
+    - parsimony-case-for-interactionist-dualism
+    - the-epiphenomenalist-threat
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
