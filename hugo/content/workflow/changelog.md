@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 13:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [evaluative-phenomenal-character](/concepts/evaluative-phenomenal-character/) (P2 from the 2026-12-19 Claude outer review)
+- **Change**: Relation section, Minimal Quantum Interaction paragraph: the flat "consciousness biases outcomes toward what is experienced as good, right, or fitting" is now conditional ("would ground selection"); analyze_length 3,490 → 3,489 and tagged [P-VS1](/positions/value-in-selection/#p-vs1), held at low credence, matching `positions/value-in-selection` (credence low, grade D). The paragraph's "If…" structure is kept. Net ≤ 0 (page at 3,490/3,500).
+
+## 2026-12-19 13:12 UTC - coalesce
+- **Status**: Abandoned (no fitting pair)
+- **Screen**: pairs that fit the merged-length budget top out at similarity 0.104 (phenomenal-depth / perception), too unrelated to merge. Related pairs (timing-gap-problem / quantum-neural-timing-constraints 0.39, subjective-aim / prehension 0.32, time-symmetric-physics / transactional-interpretation 0.31) all exceed the budget by 414–890 words. The timing-gap merge remains an operator decision.
+
 ## 2026-12-19 12:42 UTC - refine-draft
 - **Status**: Success
 - **File**: [aesthetics-and-consciousness](/topics/aesthetics-and-consciousness/) (P2: creation argument stated above L156's grade)

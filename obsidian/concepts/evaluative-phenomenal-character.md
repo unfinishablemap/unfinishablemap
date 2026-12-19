@@ -2,9 +2,9 @@
 title: "Evaluative Phenomenal Character"
 description: "The Map holds that conscious experience carries intrinsic evaluative character—felt goodness, badness, beauty, wrongness—and that this extends the hard problem into value."
 created: 2026-01-16
-modified: 2026-10-25
+modified: 2026-12-19
 human_modified:
-ai_modified: 2026-10-25T10:48:33+00:00
+ai_modified: 2026-12-19T13:42:42+00:00
 draft: false
 topics:
   - "[[meaning-of-life]]"
@@ -191,7 +191,7 @@ Meditative traditions cultivate equanimity toward pain. **Response**: equanimity
 
 **[[tenets#^dualism|Dualism]]**: If evaluative properties are irreducible features of phenomenal experience, the hard problem extends beyond sensation into value. Physical description cannot capture why suffering *is* bad, not merely why organisms avoid tissue damage. Normative experience has phenomenal character that resists functional or neural description—the [[explanatory-gap]] runs through the full range of consciousness, including its evaluative dimension.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: If consciousness can bias quantum outcomes and carries normative force, value-laden choices influence physical outcomes. Evaluative qualia provide the phenomenal basis for selection: consciousness biases outcomes toward what is experienced as good, right, or fitting.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: If consciousness can bias quantum outcomes and carries normative force, value-laden choices influence physical outcomes. Evaluative qualia would ground selection, biasing outcomes toward what feels good, right, or fitting (P-VS1, held at low credence).
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: If consciousness were causally inert, we couldn't trust normative judgments to guide behaviour. The cross-traditional recurrence sharpens this: Buddhist, Confucian, Indian, and Islamic traditions all built sustained practical frameworks around evaluative phenomenal character. Discounted for shared lineage as [above](#cross-traditional-convergence), those four cases amount to near-independent recurrence rather than four separate confirmations, and the anti-epiphenomenalist point turns on the frameworks being *sustained* rather than on the tally. Buddhism agrees least and shows it most: a path built around interrupting feeling tone before it becomes craving treats that tone as causally potent. Traditions that organised centuries of moral and contemplative practice around evaluative character would, on the epiphenomenalist's account, have been orienting themselves by a feature that does nothing. Moral experience motivates action—people sacrifice comfort and safety because of how moral situations feel.
 

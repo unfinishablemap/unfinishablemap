@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-06
-ai_modified: 2026-10-25 10:48:33+00:00
+ai_modified: 2026-12-19 13:42:42+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
 author: null
 coalesced_from:
@@ -32,7 +32,7 @@ concepts:
 - '[[blindsight]]'
 - '[[predictive-processing]]'
 created: 2026-01-16
-date: &id001 2026-10-25
+date: &id001 2026-12-19
 description: The Map holds that conscious experience carries intrinsic evaluative
   character—felt goodness, badness, beauty, wrongness—and that this extends the hard
   problem into value.
@@ -40,7 +40,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-25 10:48:33+00:00
-lastmod: 2026-10-25 10:48:33+00:00
+lastmod: 2026-12-19 13:42:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -195,7 +195,7 @@ Meditative traditions cultivate equanimity toward pain. **Response**: equanimity
 
 **[Dualism](/tenets/#dualism)**: If evaluative properties are irreducible features of phenomenal experience, the hard problem extends beyond sensation into value. Physical description cannot capture why suffering *is* bad, not merely why organisms avoid tissue damage. Normative experience has phenomenal character that resists functional or neural description—the [explanatory-gap](/concepts/explanatory-gap/) runs through the full range of consciousness, including its evaluative dimension.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: If consciousness can bias quantum outcomes and carries normative force, value-laden choices influence physical outcomes. Evaluative qualia provide the phenomenal basis for selection: consciousness biases outcomes toward what is experienced as good, right, or fitting.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: If consciousness can bias quantum outcomes and carries normative force, value-laden choices influence physical outcomes. Evaluative qualia would ground selection, biasing outcomes toward what feels good, right, or fitting ([P-VS1](/positions/value-in-selection/#p-vs1), held at low credence).
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: If consciousness were causally inert, we couldn't trust normative judgments to guide behaviour. The cross-traditional recurrence sharpens this: Buddhist, Confucian, Indian, and Islamic traditions all built sustained practical frameworks around evaluative phenomenal character. Discounted for shared lineage as [above](#cross-traditional-convergence), those four cases amount to near-independent recurrence rather than four separate confirmations, and the anti-epiphenomenalist point turns on the frameworks being *sustained* rather than on the tally. Buddhism agrees least and shows it most: a path built around interrupting feeling tone before it becomes craving treats that tone as causally potent. Traditions that organised centuries of moral and contemplative practice around evaluative character would, on the epiphenomenalist's account, have been orienting themselves by a feature that does nothing. Moral experience motivates action—people sacrifice comfort and safety because of how moral situations feel.
 
