@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 16:15 UTC - deep-review
+- **Status**: Success
+- **File**: [what-voids-reveal](/voids/what-voids-reveal/)
+- **Word count**: 3022 → 2988 (-34)
+- **Critical issues addressed**: 6 (tenet-generated-voids summary stale; edge-phenomenology glosses mis-targeted; Tractatus dropped qualifier; illusionism bare regress stale vs hub; self-opacity mislabel; Chalmers 1995 orphan)
+- **Medium issues addressed**: 2 (Chalmers 2007 gloss tightened to dilemma; cross-domain non-discrimination caveat)
+- **Enhancements made**: 2 cross-links (self-reference-paradox, mapping-mind-space)
+- **Engagement modes**: phenomenal concept strategy Mode Two; illusionism Mode Three (regress now boundary-marked); Levine concessive
+- **Output**: [deep-review-2026-12-19-what-voids-reveal](/reviews/deep-review-2026-12-19-what-voids-reveal/)
+
 ## 2026-12-19 14:12 UTC - refine-draft
 - **Status**: Success
 - **File**: [quantum-immortality-and-the-quantum-suicide-survival-argument](/topics/quantum-immortality-and-the-quantum-suicide-survival-argument/) (P2 from optimistic-review 2026-12-19, items 1 and 4)
