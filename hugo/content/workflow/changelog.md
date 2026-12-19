@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 20:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [phenomenology-of-consciousness-doing-work](/apex/phenomenology-of-consciousness-doing-work/)
+- **Original score**: not run (targeted reconciliation task)
+- **Verification**: Dupont, Papaxanthis, Madden-Lombardi & Lebon (2024), *Brain Communications* 6(2) fcae072, doi:10.1093/braincomms/fcae072 (Crossref authors and title match; Europe PMC abstract, PMC10957132). TMS motor-evoked potentials: phantasics' corticospinal excitability rose during kinaesthetic motor imagery and action observation; aphantasics' rose in no condition, which the authors read as a real deficit in activating the motor system. No rehearsal or performance outcome was measured. `concepts/mental-imagery` L129's reading is supported: impaired simulation circuits are the condition under which identity theory expects reduced benefit, and L129 already says the test with intact circuits and performance outcomes has not been run. Branch: apex sentence added; mental-imagery left unchanged.
+- **Changes**: (1) L119: "has not been established; controlled within-subject studies of both activation and performance do not yet exist." became "is not settled, but current evidence leans toward identity theory, since aphantasics' motor-simulation circuits are themselves impaired (Dupont et al. 2024)." Dropped "potential" and "where neural circuits are preserved" from the test sentence to pay for it. L117's grade ("fits the Map without evidencing it", [P-A4](/positions/agency-and-will/#p-a4)) and L119's first sentence are unchanged. (2) L163: "has no reason to scale with cognitive demand" became "tracks cognitive demand only by primitive psychophysical law", matching the L58 lede. Word-neutral. (3) L183 Further Reading gloss: "provides evidence that consciousness does real causal work" became "favours causal consciousness without separating interaction from identity", in line with L155 and the target's own description. Word-neutral. (4) Added Dupont 2024 to References.
+- **Length**: 4,837 → 4,862 (analyze_length; apex hard limit 5,000), net +25
+- **Published**: yes
+
 ## 2026-12-19 18:42 UTC - refine-draft
 - **Status**: Success (driver, direct)
 - **File**: [quantum-darwinism-and-consciousness](/topics/quantum-darwinism-and-consciousness/)
