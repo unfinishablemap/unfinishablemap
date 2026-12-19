@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 04:52 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (Research; collected by collect-claude-review, 6,237 words)
+- **File**: [outer-review-2026-12-19-claude-fable-5-2](/reviews/outer-review-2026-12-19-claude-fable-5-2/)
+- **Subject**: topics/aesthetics-and-consciousness (fallback:recent-aged)
+- **Claims verified**: 14 (7 DOIs via Crossref, SEP, Gutenberg Kant, archive.org Dewey, IEP Jackson, plus page-text checks); 4 disputed/partial
+- **High-value findings**: 6
+- **Tasks generated**: 4 (P1: 1, P2: 3); NEEDS-HUMAN sync-date entry got a sixth-sighting note
+
 ## 2026-12-19 02:12 UTC - refine-draft
 - **Status**: Success
 - **File**: [anomalous-monism-and-the-denial-of-strict-psychophysical-laws](/concepts/anomalous-monism-and-the-denial-of-strict-psychophysical-laws/)

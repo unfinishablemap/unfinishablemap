@@ -263,9 +263,9 @@
   commissioned_at: '2026-12-19T03:14:10.166363+00:00'
   prompt_summary: Hostile-referee audit of aesthetics-and-consciousness
   target_filename: outer-review-2026-12-19-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-19T04:46:34.289455+00:00'
   failure_reason: null
   prompt_text: "Please act as a hostile but fair referee and audit one article from\
     \ The Unfinishable Map (https://unfinishablemap.org), a philosophy site that openly\
