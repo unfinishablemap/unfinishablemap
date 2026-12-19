@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 11:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [aesthetics-and-consciousness](/topics/aesthetics-and-consciousness/)
+- **Source**: todo P1 (outer-review Gemini 4 Neon 2026-12-19, convergent with Claude for item 1)
+- **Length**: analyze_length 3,741 → 3,741 (net 0; topics hard 4,000)
+- **Changes**: (1) What-Would-Challenge: replaced the two defeaters a posteriori physicalists cannot meet ("no conceivable way to preserve function while inverting experience"; "genuine transparency rather than promissory notes") with meetable ones: a mechanistic model predicting fine aesthetic discriminations ahead of report, and the integrative-architecture reply supplying the holistic reduction owed (link to #the-convergence-argument); the Map's conceivable-inversion view now stated as a marked framework commitment outside the test list; other four conditions kept, tightened. (2) Kirk et al. (2009) paragraph, last sentence only: "cited here without a replication check" → Bellaiche et al. (2023) replicated the label effect behaviourally (sharpening the point against the Map); the orbitofrontal result stays one small-sample fMRI study (no fMRI replication claimed). (3) Cross-modal paragraph: unsourced "consistency within individuals and partial consistency across populations" softened to a conditional ("consistent matches, which no study cited here shows, would suggest..."); "compatible with both" grade kept. No Clemente citation (budget).
+- **References added**: Bellaiche, L. et al. (2023), *Cognitive Research: Principles and Implications* 8, 42.
+- **Engagement**: a posteriori physicalist in What-Would-Challenge: boundary-marking for the conceivability residue, with the empirical defeaters now set inside the rival's own standards.
+- **Published**: yes
+
 ## 2026-12-19 10:43 UTC - refine-draft
 - **Status**: Success
 - **File**: [aesthetics-and-consciousness](/topics/aesthetics-and-consciousness/) (P1 from the 2026-12-19 outer reviews: illusionism, Jackson, Kant, Dewey)
