@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-02
-ai_modified: 2026-03-26 14:03:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-19 20:42:49+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into Defended Territory
 archived: true
 archived_date: 2026-03-27 18:47:00+00:00
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-02-25 03:39:00+00:00
-lastmod: 2026-03-26 14:03:00+00:00
+lastmod: 2026-12-19 20:42:49+00:00
 modified: *id001
 original_path: /voids/cognitive-aversion/
 related_articles:
@@ -135,7 +135,7 @@ The Stoic *memento mori*, Montaigne's assertion that "to philosophize is to lear
 
 ### Psychedelic Experience
 
-Some psychedelic experiences involve confrontation with death or ego dissolution. Research suggests these can produce lasting reductions in death anxiety among terminal patients. But the mechanism remains unclear. Does the experience provide genuine contact with death, or does it reframe death in ways that reduce its threat without increasing actual confrontation?
+Some psychedelic experiences involve confrontation with death or ego dissolution. Research suggests these can produce lasting reductions in death anxiety among cancer patients with life-threatening diagnoses (Griffiths et al. 2016, n=51). But the mechanism remains unclear. Does the experience provide genuine contact with death, or does it reframe death in ways that reduce its threat without increasing actual confrontation?
 
 ### Limit Situations
 

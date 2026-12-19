@@ -5,6 +5,11 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-19 20:42 UTC - refine-draft
+- **Status**: Success (driver, direct)
+- **Task**: residues of the 2026-12-12 deep review of `voids/self-maintained-cognitive-limits` (review case 61)
+- **Files**: `archive/voids/complicity-void` (Sartre "never fully escaped" bracketed correction citing his authenticity footnote; Nietzsche quote: "the" moved outside the quotation marks), `research/voids-complicity-void-2026-03-25` (bracketed correction: Kaufmann reads "This ridiculous overestimation"), `archive/voids/defended-territory` ("terminal patients" → cancer patients with life-threatening diagnoses, Griffiths et al. 2016, n=51; many-worlds gloss re-scoped to quantum-possible states with a bracketed note on the indexical objection; unsourced survivor claim softened to conjecture with a bracketed note), `archive/voids/cognitive-aversion` (same Griffiths correction). Live page untouched; archive notices intact.
+
 ## 2026-12-19 20:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [[apex/phenomenology-of-consciousness-doing-work]]

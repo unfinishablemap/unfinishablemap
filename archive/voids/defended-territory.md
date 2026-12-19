@@ -4,7 +4,7 @@ description: "Thoughts prevented not by architectural limitation but by active r
 created: 2026-01-25
 modified: 2026-03-27
 human_modified: null
-ai_modified: 2026-03-28T05:57:00+00:00
+ai_modified: 2026-12-19T20:42:49+00:00
 draft: false
 last_deep_review: 2026-03-28T05:57:00+00:00
 topics: []
@@ -36,7 +36,7 @@ related_articles:
   - "[[obviousness-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-01-25
 last_curated: null
 coalesced_from:
@@ -116,7 +116,7 @@ These markers help distinguish defended territory from deeper limits. The [[phen
 
 ### Contemplative and Experiential Approaches
 
-Meditation traditions directly confront impermanence—the Buddhist *maranasati* (mindfulness of death) aims to reduce avoidance through repeated exposure. Psychedelic research suggests lasting reductions in death anxiety among terminal patients. Jaspers's "limit situations" (death, suffering, guilt) potentially cut through avoidance by making the averted undeniable. But survivors of limit situations often report renewed avoidance once the immediate threat passes—raising the question of whether any approach overcomes the defence or merely manages it.
+Meditation traditions directly confront impermanence—the Buddhist *maranasati* (mindfulness of death) aims to reduce avoidance through repeated exposure. Psychedelic research suggests lasting reductions in death anxiety among cancer patients with life-threatening diagnoses (Griffiths et al. 2016, n=51). Jaspers's "limit situations" (death, suffering, guilt) potentially cut through avoidance by making the averted undeniable. Survivors of limit situations may return to avoidance once the immediate threat passes [Correction 2026-12-19: no source was found for the earlier claim that survivors "often report" this; it is the page's conjecture]—raising the question of whether any approach overcomes the defence or merely manages it.
 
 ### Systematic Probing
 
@@ -146,7 +146,7 @@ The critical probe: if AI can sustain thoughts that humans systematically avert,
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** raises a speculative possibility: if consciousness interfaces with the brain through quantum selection, perhaps certain thought-configurations require quantum states that are particularly unstable or inaccessible.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** connects through the rejection of explanatory shortcuts. Many-worlds dissolves defended territory by asserting all cognitive states are realised somewhere. The No Many Worlds tenet insists that actuality matters—the specific avoidance constraining *this* mind is not interchangeable with hypothetical alternatives.
+**[[tenets#^no-many-worlds|No Many Worlds]]** connects through the rejection of explanatory shortcuts. Many-worlds dissolves defended territory by realising every quantum-possible state in some branch. [Correction 2026-12-19: the earlier "all cognitive states are realised somewhere" overstated MWI; the Map's rejection rests on the indexical objection.] The No Many Worlds tenet insists that actuality matters—the specific avoidance constraining *this* mind is not interchangeable with hypothetical alternatives.
 
 ## What Would Challenge This View
 

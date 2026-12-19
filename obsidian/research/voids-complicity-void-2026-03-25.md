@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Complicity Void"
 created: 2026-03-25
 modified: 2026-03-25
 human_modified: null
-ai_modified: 2026-03-25T03:06:00+00:00
+ai_modified: 2026-12-19T20:42:49+00:00
 draft: false
 target_section: voids
 topics:
@@ -23,7 +23,7 @@ related_articles:
   - "[[framework-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-5
 ai_generated_date: 2026-03-25
 last_curated: null
 ---
@@ -89,7 +89,7 @@ Multiple independent intellectual traditions converge on the claim that consciou
 - **Type**: Primary Philosophy
 - **Key points**:
   - Nietzsche values "not-knowing" as a condition for effective governance of the organism: "the relative ignorance in which the regent is kept... is among the conditions under which rule can be exercised"
-  - Consciousness is a surface phenomenon; Nietzsche critiques "the ridiculous overestimation and misunderstanding of consciousness"
+  - Consciousness is a surface phenomenon; Nietzsche critiques "the ridiculous overestimation and misunderstanding of consciousness" [Correction 2026-12-19: Kaufmann's translation of *The Gay Science* §11 reads "This ridiculous overestimation…"; "the" is not part of the quotation.]
   - We are "often ignorant of the true nature of our decisions and judgments" — the conscious mind receives edited reports
   - Simplification and falsification are not bugs but features: the will to ignorance serves the will to power
 - **Tenet alignment**: Bidirectional Interaction — Nietzsche's "regent" metaphor implies that consciousness (the regent) is deliberately kept ignorant by sub-personal processes, suggesting that the mind's architecture includes designed epistemic limits. If consciousness influences the physical (tenet 3), it may also influence which of its own operations remain opaque

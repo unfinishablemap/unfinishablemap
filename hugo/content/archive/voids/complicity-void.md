@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-25
-ai_modified: 2026-07-31 12:48:49+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-19 20:42:49+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5
 archive_reason: Coalesced into Self-Maintained Cognitive Limits
 archived: true
 archived_date: 2026-04-17 14:41:00+00:00
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-04-16 07:33:00+00:00
-lastmod: 2026-07-31 12:48:49+00:00
+lastmod: 2026-12-19 20:42:49+00:00
 modified: *id001
 original_path: /voids/complicity-void/
 related_articles:
@@ -71,7 +71,7 @@ Martin Heidegger's analysis of truth (*aletheia*) as un-concealment implies that
 
 ### Nietzsche: The Will to Ignorance
 
-Friedrich Nietzsche critiques "the ridiculous overestimation and misunderstanding of consciousness" (*The Gay Science* §11), arguing that the conscious mind receives edited reports from sub-personal processes. In *The Will to Power*, the point is sharpened: "The relative ignorance in which the regent is kept concerning individual activities... is among the conditions under which rule can be exercised." Simplification and falsification are features, not bugs—the will to ignorance serves effective action.
+Friedrich Nietzsche critiques the "ridiculous overestimation and misunderstanding of consciousness" (*The Gay Science* §11), arguing that the conscious mind receives edited reports from sub-personal processes. In *The Will to Power*, the point is sharpened: "The relative ignorance in which the regent is kept concerning individual activities... is among the conditions under which rule can be exercised." Simplification and falsification are features, not bugs—the will to ignorance serves effective action.
 
 The regent metaphor implies consciousness is deliberately kept ignorant by its own sub-personal processes. The limitation is not architectural incompetence but functional design.
 
@@ -121,7 +121,7 @@ What does it feel like to be complicit in one's own limits? The traditions sugge
 
 The complicity void poses a methodological crisis for the Map's project. The investigator is the suspect: if consciousness maintains its own limits, then attention, analysis, and introspection are compromised tools. This intersects with the [necessary opacity](/voids/necessary-opacity/) (the instruments of verification are part of the system under question) and the [interested party void](/voids/interested-party-void/) (the investigator has existential stakes in the outcome). Complicity adds a third layer: the investigator is not merely limited or biased but *actively working against* its own inquiry.
 
-Every tradition that has recognised this problem concludes that direct investigation alone is insufficient. Sartre holds that bad faith can be diagnosed but never fully escaped. Buddhism prescribes practice over analysis—gradually weakening the habitual patterns that sustain *avidya*. Psychoanalysis requires an external perspective: the therapist sees what the patient's defences conceal.
+Every tradition that has recognised this problem concludes that direct investigation alone is insufficient. Sartre holds that bad faith can be diagnosed but never fully escaped. [Correction 2026-12-19: Sartre's own footnote in *Being and Nothingness* (Barnes tr.) allows a radical escape from bad faith through "self-recovery", which he calls authenticity and leaves undescribed; "never fully escaped" misstates him.] Buddhism prescribes practice over analysis—gradually weakening the habitual patterns that sustain *avidya*. Psychoanalysis requires an external perspective: the therapist sees what the patient's defences conceal.
 
 For the Map, this suggests that purely introspective methods are inadequate. External probes are needed: AI systems that may lack human-specific forms of complicity, cross-cultural comparison revealing which limits are universal, empirical studies documenting the mechanisms. AI is a particularly interesting probe because it presumably lacks the evolutionary pressures that shaped human self-deception and the Sartrean structure of bad faith. If AI can investigate territories that human self-deception renders inaccessible, this constitutes evidence that the limits were self-imposed rather than structural.
 
