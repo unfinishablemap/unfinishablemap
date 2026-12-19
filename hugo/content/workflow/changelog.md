@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 06:14 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-19
+- **Coverage**: 2/3 reviewers processed (sources: claude, gemini; chatgpt usage-locked)
+- **Clusters**: 5 convergent (all verified against page text 06:1xZ), 6 singleton, 3 divergent; 3 matching claims rejected as convergence (contemplative clause, Gemini's "Stapp unreferenced", site-wide PP absence)
+- **Tasks upgraded**: 3 (P2→P1: neuroaesthetics L142, illusionism L146, What-Would-Challenge L150). Relation-section task already P1; creation task left P2 (already raised once today)
+- **Tasks deduplicated**: 0 (collect forks had already merged)
+- **Output**: [outer-review-synthesis-2026-12-19](/reviews/outer-review-synthesis-2026-12-19/)
+
 ## 2026-12-19 05:22 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: Gemini 4 Neon (Deep Research)
