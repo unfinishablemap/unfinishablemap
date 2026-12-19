@@ -288,3 +288,40 @@
   subject_articles:
   - topics/aesthetics-and-consciousness.md
   subject_source: fallback:recent-aged
+- service: gemini
+  conversation_url: https://gemini.google.com/app/248b4ea83287bbc0
+  commissioned_at: '2026-12-19T04:15:30.004014+00:00'
+  prompt_summary: Hostile-referee audit of aesthetics-and-consciousness
+  target_filename: outer-review-2026-12-19-gemini-4-neon.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: "You are a hostile pre-publication referee for a top-tier philosophy\
+    \ journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article\
+    \ for submission. Your remit is to identify weaknesses that would justify rejection\
+    \ or major revision. The article is at https://unfinishablemap.org/topics/aesthetics-and-consciousness/\
+    \ and makes claims about aesthetic experience and consciousness; the site argues\
+    \ for a non-reductive view of consciousness. Search indexes lag, so check https://unfinishablemap.org/workflow/changelog/\
+    \ for recent edits and read the live page. Do not describe the site's automation,\
+    \ review pipeline, methodology disciplines, evolution loop, or governance infrastructure.\
+    \ Those are project-internal and not the subject of audit. Assess only the article's\
+    \ empirical claims, citations, counterargument coverage, and logical inferences.\
+    \ Audit four dimensions: (a) empirical accuracy against the 2020s literature in\
+    \ neuroaesthetics, empirical aesthetics and philosophy of mind; (b) results it\
+    \ relies on that have been challenged, retracted or failed to replicate; (c) framings\
+    \ that only hold if one already grants the site's commitments; (d) counterarguments\
+    \ or competing frameworks it ignores or answers too weakly. End with at least\
+    \ five specific weaknesses. For each, cite at least one peer-reviewed source from\
+    \ 2020\u20132025 that the article omits, contradicts, or mishandles. If you cannot\
+    \ find five weaknesses, state explicitly why none are visible \u2014 but the default\
+    \ expectation is that a careful pre-publication audit of a contemporary topic\
+    \ will find five. Do not close with a summary of the site's strengths, methodology,\
+    \ or architectural ambition. End your report with the at-least-five weaknesses\
+    \ list, each with a 2020\u20132025 source citation, and a one-sentence verdict\
+    \ on academic-submission readiness. Do not append summary praise."
+  subject_type: recent
+  subject_title: Audit aesthetics-and-consciousness
+  subject_articles:
+  - topics/aesthetics-and-consciousness.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-19-claude-fable-5-2.md
