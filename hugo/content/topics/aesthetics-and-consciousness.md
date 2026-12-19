@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-12-19 07:43:39+00:00
+ai_modified: 2026-12-19 10:43:03+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -38,7 +38,7 @@ concepts:
 - '[[phenomenal-depth]]'
 - '[[mysterianism]]'
 created: 2026-01-22
-date: &id001 2026-12-12
+date: &id001 2026-12-19
 description: 'Aesthetic experience—simultaneously qualitative, evaluative, holistic,
   temporal, and meaning-laden—concentrates in one phenomenon the case for the irreducibility
   of consciousness. Its five arguments rest on three premises, not five independent
@@ -52,7 +52,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-14 07:50:09+00:00
-lastmod: 2026-12-19 07:43:39+00:00
+lastmod: 2026-12-19 10:43:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -102,7 +102,7 @@ This pervasiveness matters because it means aesthetic quality is not a special-p
 
 The question is not whether beauty is "in" the object or "in" the mind but what kind of relation beauty requires. A wavelength of 620 nanometres exists without observers. The redness it produces exists only in experience. Beauty introduces a further layer: it is an *evaluative* quale—carrying character *and* valence *and* attraction. Something beautiful demands response: attention, return, care. It is experienced *as mattering* (Scarry, 1999).
 
-This mattering-for structure requires not just a sensory system that registers properties but a subject for whom properties *signify*. For beauty to be beautiful *for* a subject, several conditions must hold simultaneously: receptive openness that lets the object show itself (Schopenhauer's "will-less perception," 1818/1969), evaluative integration binding perceptual features into a whole that carries aesthetic weight—what Kant (1790) called "disinterested pleasure" involving the free play of imagination and understanding—temporal depth allowing beauty to unfold, a first-personal perspective from which it is experienced, and vulnerability—the capacity to be affected and changed by the encounter. No mechanism that merely registers properties without this full architecture of subjectivity encounters beauty.
+This mattering-for structure requires not just a sensory system that registers properties but a subject for whom properties *signify*. For beauty to be beautiful *for* a subject, several conditions must hold simultaneously: receptive openness that lets the object show itself (Schopenhauer's "will-less perception," 1818/1969), evaluative integration binding perceptual features into a whole that carries aesthetic weight—what Kant (1790) called disinterested pleasure involving the free play of imagination and understanding—temporal depth allowing beauty to unfold, a first-personal perspective from which it is experienced, and vulnerability—the capacity to be affected and changed by the encounter. No mechanism that merely registers properties without this full architecture of subjectivity encounters beauty.
 
 ## The Convergence Argument
 
@@ -112,7 +112,7 @@ The features are mutually constitutive. Remove the evaluative dimension and the 
 
 That reply also shows why the five arguments are fewer than they look. Feature convergence and [aesthetic binding](#aesthetic-binding) run one constitutive-holism premise at two grains—the five phenomenal features, and the six processing domains a Beethoven quartet recruits—so the integrative-architecture reply meets both together. [Substrate independence and formal precision](#substrate-independence-and-formal-precision) share a second: the structure-experience gap, which substrate independence falls back on the moment a structural property *S* is offered. That is the [explanatory gap](/concepts/explanatory-gap/) in aesthetic dress, not a new line of evidence. Only [aesthetic creation](#aesthetic-creation-and-bidirectional-interaction) is separable—a causal argument that survives both a closed gap and a successful holistic reduction, though its zombie-artist sharpening borrows the conceivability intuition back. Three premises, then, one of them the standard gap relocated. Aesthetics earns its billing by forcing all three into a single phenomenon, not by supplying five.
 
-The *aesthetic knowledge argument* sharpens Jackson's original: someone who has studied every measurable property of Bach's *Goldberg Variations* learns upon hearing them an integrated aesthetic fact irreducible not only to physical facts but to simpler phenomenal facts. The *normative-qualitative entanglement* presses some physicalists: in beauty, qualitative character and normative force coincide, so identity theory for qualia and debunking for normativity pull in opposite directions. [Phenomenal value realism](/topics/phenomenal-value-realism/) removes the split, making normativity intrinsic to phenomenal character, and is [available to physicalists too](/concepts/consciousness-value-connection/).
+The *aesthetic knowledge argument* sharpens Jackson's original, which Jackson later abandoned for representationalism (Jackson, 2003): someone who has studied every measurable property of Bach's *Goldberg Variations* learns upon hearing them an integrated aesthetic fact irreducible not only to physical facts but to simpler phenomenal facts. The *normative-qualitative entanglement* presses some physicalists: in beauty, qualitative character and normative force coincide, so identity theory for qualia and debunking for normativity pull in opposite directions. [Phenomenal value realism](/topics/phenomenal-value-realism/) removes the split, making normativity intrinsic to phenomenal character, and is [available to physicalists too](/concepts/consciousness-value-connection/).
 
 ## Substrate Independence and Formal Precision
 
@@ -148,7 +148,7 @@ Evolutionary aesthetics explains *why* certain things are found beautiful (fitne
 
 A later result from Zeki's group complicates the correlational picture in a way that cuts both ways. Kirk, Skov, Hulme, Christensen and Zeki (2009) showed the same artworks under randomly assigned labels—sourced from a gallery, or computer generated—and found aesthetic ratings significantly higher under the gallery label, the shift tracking activity in medial orbitofrontal and prefrontal cortex; the cortices recruited by aesthetic judgement, they conclude, "are significantly biased by subjects' prior expectations about the likely hedonic value of stimuli". Against the V4 story this means the neural signature of aesthetic value tracks the subject's expectations about the stimulus and not the stimulus alone, though an expectation-modulated orbitofrontal signal is no more transparently *experienced as* beautiful than a V4 one, so the gap is relocated rather than narrowed. Against the Map it is equally awkward: a bare provenance label moving what is experienced as beautiful makes first-hand acquaintance a less clean channel than [resistance to aesthetic deference](/topics/aesthetic-testimony-and-the-acquaintance-principle/) assumes, and points toward the reward-anticipation account named among the [challenges below](#what-would-challenge-this-view). It is a single fMRI study from the field's small-sample era, cited here without a replication check; it constrains the reduction debate rather than settling it.
 
-[Illusionism](/concepts/illusionism/) holds that nothing is *really* beautiful—only neural states that misrepresent themselves. The regress objection opens the reply: for aesthetic experience to be illusory, something must *seem* beautiful, and that seeming either has phenomenal character (relocating rather than eliminating phenomenal properties) or has none. Illusionists take the second option: Frankish's (2016) *quasi-phenomenal properties* are non-phenomenal physical properties "that introspection typically misrepresents as phenomenal", so the regress alone assumes what they deny. The Map objects instead that no metarepresentational mechanism yet explains why introspection should misrepresent these states as differing in aesthetic quality as finely as they seem to. Beauty is also functionally creative—it inspires art, guides scientific intuition, motivates philosophical inquiry—an asymmetry with other systematic representational errors that demands explanation. [Contemplative traditions](/apex/contemplative-path/) report that beauty intensifies rather than dissolves under sustained investigation, which tells against cruder illusionisms only; current versions allow sharpening too.
+[Illusionism](/concepts/illusionism/) denies that aesthetic experiences have phenomenal properties at all, beauty's felt character included. The regress objection opens the reply: for aesthetic experience to be illusory, something must *seem* beautiful, and that seeming either has phenomenal character (relocating rather than eliminating phenomenal properties) or has none. Illusionists take the second option: Frankish's (2016) *quasi-phenomenal properties* are non-phenomenal physical properties "that introspection typically misrepresents as phenomenal", so the regress alone assumes what they deny. The Map objects instead that no metarepresentational mechanism yet explains why introspection should misrepresent these states as differing in aesthetic quality as finely as they seem to. [Contemplative traditions](/apex/contemplative-path/) report that beauty intensifies rather than dissolves under sustained investigation, which tells against cruder illusionisms only; current versions allow sharpening too.
 
 ## What Would Challenge This View?
 
@@ -196,11 +196,12 @@ The aesthetic case for dualism would weaken if: aesthetic qualia proved reducibl
 1. Byrne, A. & Hilbert, D. (2003). "Color Realism and Color Science." *Behavioral and Brain Sciences*, 26(1), 3–21.
 1. Chalmers, D. (1996). *The Conscious Mind*. Oxford University Press.
 1. Chuan-Peng, H. et al. (2020). "Seeking the 'Beauty Center' in the Brain." *Cognitive, Affective, & Behavioral Neuroscience*, 20(6), 1200–1215. DOI: 10.3758/s13415-020-00827-z
-1. Dewey, J. (1934). *Art as Experience*. Perigee Books.
+1. Dewey, J. (1934). *Art as Experience*. New York: Minton, Balch & Company.
 1. Frankish, K. (2016). Illusionism as a Theory of Consciousness. *Journal of Consciousness Studies*, 23(11-12), 11-39.
 1. Helmholtz, H. von (1863/1954). *On the Sensations of Tone*. Dover.
 1. Ishizu, T. & Zeki, S. (2011). "Toward A Brain-Based Theory of Beauty." *PLoS ONE*, 6(7), e21852. DOI: 10.1371/journal.pone.0021852
 1. Jackson, F. (1982). "Epiphenomenal Qualia." *Philosophical Quarterly*, 32(127), 127–136.
+1. Jackson, F. (2003). "Mind and Illusion." *Royal Institute of Philosophy Supplement*, 53, 251–271.
 1. Kant, I. (1790). *Critique of Judgment*. Trans. J.H. Bernard.
 1. Kirk, U., Skov, M., Hulme, O., Christensen, M.S. & Zeki, S. (2009). "Modulation of Aesthetic Value by Semantic Context: An fMRI Study." *NeuroImage*, 44(3), 1125–1132. DOI: 10.1016/j.neuroimage.2008.10.009
 1. McPherson, M. J., Dolan, S. E., Durango, A., Ossandon, T., Valdés, J., Undurraga, E. A., Jacoby, N., Godoy, R. A., & McDermott, J. H. (2020). Perceptual fusion of musical notes by native Amazonians suggests universal representations of musical intervals. *Nature Communications*, 11, 2786. https://doi.org/10.1038/s41467-020-16448-6

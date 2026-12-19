@@ -5,6 +5,12 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-19 10:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [[aesthetics-and-consciousness]] (P1 from the 2026-12-19 outer reviews: illusionism, Jackson, Kant, Dewey)
+- **Changes**: (1) L146 illusionism restated as denying aesthetic experiences phenomenal properties (no longer "nothing is really beautiful"); the "functionally creative ... asymmetry" sentence deleted, since on Frankish (2016) the quasi-phenomenal properties are physical and do the causal work (convergent, Claude + Gemini). The Map's metarepresentational-fineness objection kept. (2) L110 notes Jackson abandoned the knowledge argument for representationalism; Jackson (2003) "Mind and Illusion", RIP Supplement 53, 251–271, added (Crossref 10.1017/s1358246100008365). (3) L100 quotation marks dropped from disinterested pleasure: Bernard's translation (Gutenberg #48433) uses the phrase once, in the sublime section; §5 has "a disinterested and free satisfaction". (4) Dewey 1934 publisher corrected to Minton, Balch & Company.
+- **Length**: analyze_length 3,735 → 3,741 (+6; cap +10).
+
 ## 2026-12-19 09:52 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: death-and-survival wing (DC, NDE, TL, QI, DV); QI and DV in full. Tenet 4 on QI passes (stated as commitment, bedrock not refutation).
