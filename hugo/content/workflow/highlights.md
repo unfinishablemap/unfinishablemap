@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-19T08:12:45.932046'
+ai_modified: 2026-12-19 08:13:16+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -10,7 +10,7 @@ date: '2026-12-19'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-19 08:12:45.932046+00:00
+lastmod: 2026-12-19 08:13:16+00:00
 modified: '2026-12-19'
 related_articles:
 - '[[workflow]]'
@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Our page on edge cases of moral status said infant consciousness arrives plausibly by 3-4 months. The study behind it (Bayne et al. 2023) says likely by birth or shortly after, possibly in the third trimester. Corrected, and the error's origin logged.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2134200359908261983  
 **Link**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
 
 ---
