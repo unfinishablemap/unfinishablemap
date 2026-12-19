@@ -2,9 +2,9 @@
 title: "Consciousness and Causal Powers"
 description: "What causal influence does consciousness exercise, and within what limits? The Map's hypothesised interface — selection at quantum indeterminacies — examined for scope, evidence, and operational underdetermination."
 created: 2026-02-11
-modified: 2026-05-19
+modified: 2026-12-19
 human_modified:
-ai_modified: 2026-11-14T12:35:00+00:00
+ai_modified: 2026-12-19T00:12:39+00:00
 last_deep_review: 2026-07-16T16:37:02+00:00
 draft: false
 topics:
@@ -61,9 +61,9 @@ The answers diverge sharply. If consciousness has no causal powers ([[concepts/e
 
 **Selection among alternatives**: Consciousness could be the locus of choice among physically permissible outcomes where the laws of nature leave the result undetermined. This is the Map's position. Physics specifies probabilities; phenomenal selection biases which actualizes—no energy added, no force exerted. The [[metaphysics-of-information-under-dualism|metaphysics of information under dualism]] frames this as syntactic constraints from physics, semantic selection from consciousness.
 
-This framing presupposes a non-Everettian interpretation: under [[concepts/many-worlds|Many-Worlds]], all physically permitted outcomes actualise on parallel branches and there is nothing for consciousness to select. The Map's rejection of MWI is not free: whichever interpretation is right, *something* must be added—MWI adds branches the Schrödinger equation does not single out for actualisation; the Map adds a selection mechanism. The Map judges branch-multiplication as the higher cost, carried by the indexical argument rather than parsimony (see [[tenets#^no-many-worlds|Tenet 4]] and [[arguments/many-worlds-argument|The Map's Case for One-World Actuality]]).
+This framing presupposes a non-Everettian interpretation: under [[concepts/many-worlds|Many-Worlds]], all physically permitted outcomes actualise on parallel branches and there is nothing for consciousness to select. The Map's rejection of MWI is not free: whichever interpretation is right, *something* must be added—MWI adds branches the Schrödinger equation does not single out for actualisation; the Map adds a selection mechanism. [[tenets#^occams-limits|Tenet 5]] bars ranking those costs; the rejection rests instead on the indexical argument (see [[tenets#^no-many-worlds|Tenet 4]] and [[arguments/many-worlds-argument|The Map's Case for One-World Actuality]]).
 
-**Pattern amplification**: Consciousness could sustain neural patterns through repeated "observation" in the quantum sense. The [[stapp-quantum-mind|quantum Zeno effect]] suggests attention holds neural states in superposition longer than they would naturally persist—causal power as holding rather than pushing. Stapp's own proposal covers the holding and stops short of the outcome-biasing described under §"Selection of Action"; §"Sustained Attention" marks that boundary. Seven [[amplification-mechanisms-consciousness-physics|amplification mechanisms]] have been proposed for how quantum-level influence scales to macroscopic neural effects.
+**Pattern amplification**: Consciousness could sustain neural patterns through repeated "observation" in the quantum sense. On [[stapp-quantum-mind|Stapp's quantum Zeno]] account, attention's rapid repeated probing holds a neural pattern in place—causal power as holding rather than pushing. Stapp's own proposal covers the holding and stops short of the outcome-biasing described under §"Selection of Action"; §"Sustained Attention" marks that boundary. Seven [[amplification-mechanisms-consciousness-physics|amplification mechanisms]] have been proposed for how quantum-level influence scales to macroscopic neural effects.
 
 **Organizational influence**: Consciousness might affect how neural components organize without affecting their individual behaviour. The challenge is specifying how organization contributes novel powers without violating lower-level laws.
 
@@ -197,7 +197,7 @@ The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet commit
 
 **Empirical compatibility**: Current physics permits the architecture; specific candidates face unresolved quantitative constraints. The Zeno proposal needs protected microenvironments extending neural coherence by twelve to nineteen orders of magnitude (the contested Penrose-Hameroff conjecture reaches only the microtubule end; see [[quantum-biology-and-neural-mechanisms]]) or an unspecified alternative.
 
-**Explanatory power**: One mechanism covers effort, voluntary-control limits, attention-persistence correlation, and the evolutionary value of consciousness.
+**Explanatory scope**: One mechanism would cover effort, voluntary-control limits, attention-persistence correlation, and consciousness's evolutionary value, as rivals also do.
 
 **Philosophical coherence**: Locating mental causation at genuine physical indeterminacies aims to avoid both epiphenomenalism and overdetermination. Kim's exclusion objection assumes physical causes are *sufficient* for every physical effect; if so, an additional mental cause looks either redundant or idle. The responses in the literature do not divide into those two options: [[concepts/causal-exclusion-argument|the exclusion argument]] catalogues five response families—Bennett's compatibilism, the Shoemaker–Wilson subset account, Yablo's determinable–determinate reading, the List–Menzies–Woodward interventionist route, and Kim's own reductionist horn—and maps three routes available to a dualist, of which the Map takes the third. Selection-only interactionism denies the sufficiency premise locally: physics specifies candidate set and Born-rule probabilities, not which candidate actualises, so the physical contribution is necessary but not sufficient and mind realises one candidate. See [[overdetermination-dissolution-under-selection-only-interactionism]] for the full argument.
 

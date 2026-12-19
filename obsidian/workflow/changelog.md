@@ -4,6 +4,15 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-19 00:12 UTC - refine-draft
+- **Status**: Success
+- **File**: [[consciousness-and-causal-powers]]
+- **Changes** (optimistic 2026-12-13 Priority 3; strings applied as specified):
+  - L64: "The Map judges branch-multiplication as the higher cost" → Tenet 5 bars ranking those costs; the MWI rejection rests on the indexical argument.
+  - L66: Zeno effect no longer said to hold neural states "in superposition longer"; now Stapp's rapid repeated probing holding a neural pattern in place (matches [[conservation-laws-and-mental-causation]]).
+  - L200: "Explanatory power … covers" → "Explanatory scope … would cover …, as rivals also do" (the page grades every evidence class non-discriminating).
+- **Length**: 3,979 → 3,978 (net −1). Owned loci L104, L108, L130, L180, L182 untouched.
+
 ## 2026-12-18 23:12 UTC - refine-draft
 - **Status**: Success
 - **File**: [[the-psychophysical-control-law]]
