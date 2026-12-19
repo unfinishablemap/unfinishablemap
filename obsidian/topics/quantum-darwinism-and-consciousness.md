@@ -4,7 +4,7 @@ description: "Zurek's quantum Darwinism explains classical reality's emergence t
 created: 2026-03-29
 modified: 2026-03-29
 human_modified:
-ai_modified: 2026-12-12T20:41:37+00:00
+ai_modified: 2026-12-19T18:42:49+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -45,7 +45,7 @@ Classical physics assumes that objects have definite properties independent of o
 
 Zurek's framework centres on *einselection* (environment-induced superselection). When a quantum system interacts with its environment, most quantum states are destroyed almost instantly. Only states robust under environmental monitoring survive—the *pointer states*. The terminology is deliberately Darwinian: pointer states are "selected" by the environment in a process analogous to natural selection. States that cannot withstand environmental interaction are eliminated; those that can, persist and proliferate.
 
-The analogy has substance. In biological evolution, fitness is relative to an environment. In quantum Darwinism, stability is relative to the system-environment interaction Hamiltonian. Different environments select different pointer states. Position states survive for macroscopic objects because their environmental interactions, such as photon and air-molecule scattering, depend on distance; energy eigenstates survive for systems weakly coupled to thermal baths. The environment determines what counts as "classical" (Zurek 2003, p. 724).
+The analogy has substance. In biological evolution, fitness is relative to an environment. In quantum Darwinism, stability is relative to the system-environment interaction Hamiltonian. Different environments select different pointer states. Position states survive for macroscopic objects because their environmental interactions, such as photon and air-molecule scattering, depend on distance; energy eigenstates survive for systems weakly coupled to thermal baths. The environment determines what counts as "classical" (Zurek 2003, §V).
 
 ## Redundant Encoding and the Emergence of Objectivity
 

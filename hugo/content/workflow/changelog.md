@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 18:42 UTC - refine-draft
+- **Status**: Success (driver, direct)
+- **File**: [quantum-darwinism-and-consciousness](/topics/quantum-darwinism-and-consciousness/)
+- **Change**: L48 pinpoint "(Zurek 2003, p. 724)" → "(Zurek 2003, §V)". The passage (distance-dependent H_SE, Eq. 5.37) is §V of arXiv quant-ph/0105127v3, whose comment states the text is identical with the *Rev. Mod. Phys.* 75: 715–775 version (Crossref-verified: Zurek, 715–775); the journal page could not be checked without the publisher PDF, so the section replaces the unverified page. Word-neutral.
+
 ## 2026-12-19 17:44 UTC - refine-draft
 - **Status**: Success
 - **File**: [limits-of-parsimony-consciousness-2026-03-20](/research/limits-of-parsimony-consciousness-2026-03-20/) (+5 secondary files)

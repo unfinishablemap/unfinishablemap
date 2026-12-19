@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-29
-ai_modified: 2026-12-12 20:41:37+00:00
+ai_modified: 2026-12-19 18:42:49+00:00
 ai_system: claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-04 09:59:23+00:00
-lastmod: 2026-12-12 20:41:37+00:00
+lastmod: 2026-12-19 18:42:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -48,7 +48,7 @@ Classical physics assumes that objects have definite properties independent of o
 
 Zurek's framework centres on *einselection* (environment-induced superselection). When a quantum system interacts with its environment, most quantum states are destroyed almost instantly. Only states robust under environmental monitoring survive—the *pointer states*. The terminology is deliberately Darwinian: pointer states are "selected" by the environment in a process analogous to natural selection. States that cannot withstand environmental interaction are eliminated; those that can, persist and proliferate.
 
-The analogy has substance. In biological evolution, fitness is relative to an environment. In quantum Darwinism, stability is relative to the system-environment interaction Hamiltonian. Different environments select different pointer states. Position states survive for macroscopic objects because their environmental interactions, such as photon and air-molecule scattering, depend on distance; energy eigenstates survive for systems weakly coupled to thermal baths. The environment determines what counts as "classical" (Zurek 2003, p. 724).
+The analogy has substance. In biological evolution, fitness is relative to an environment. In quantum Darwinism, stability is relative to the system-environment interaction Hamiltonian. Different environments select different pointer states. Position states survive for macroscopic objects because their environmental interactions, such as photon and air-molecule scattering, depend on distance; energy eigenstates survive for systems weakly coupled to thermal baths. The environment determines what counts as "classical" (Zurek 2003, §V).
 
 ## Redundant Encoding and the Emergence of Objectivity
 
