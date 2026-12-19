@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 11:50 UTC - deep-review
+- **Status**: Success
+- **File**: [decision-void](/voids/decision-void/)
+- **Word count**: 3,037 → 2,986 (−51; voids hard 3,000)
+- **Critical issues addressed**: 10. Fixes: Kriegel quote misattributed to Pacherie (absent from Pacherie's full text); Petitmengin 2013 counter-finding (80% detection with guided interview) was missing and contradicted, so the reconstruction face is now limited to unaided report; Roitman & Shadlen / Murakami claim actually came from a 2024 preprint; unsupported Soon locus sentence; unsupported Wegner cross-cultural sentence; Wegner chapters 4–5 → 3, 9; Jung-Beeman "insight-specificity untested" (the paper says "insight-specific"; the alpha effect was unpredicted); "new ground truth" overclaim, now cited to Johansson et al. 2014; "predicts" → consistency in Tenet Payoff and Relation to Site Perspective; unverifiable Ricoeur quote removed
+- **Medium issues addressed**: 5 (Libet co-authors; Johansson et al.; Schurger gloss; "data permit either"; orphan self-citations removed)
+- **Enhancements made**: 2
+- **Engagement**: Wegner Mode One; physicalist/Dennett and MWI Mode Three; Petitmengin 2013 conceded and scope narrowed
+- **Output**: [deep-review-2026-12-19-decision-void](/reviews/deep-review-2026-12-19-decision-void/)
+
 ## 2026-12-19 11:13 UTC - refine-draft
 - **Status**: Success
 - **File**: [aesthetics-and-consciousness](/topics/aesthetics-and-consciousness/)
