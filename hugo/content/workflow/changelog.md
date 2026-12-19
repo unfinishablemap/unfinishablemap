@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-19 06:44 UTC - deep-review
+- **Status**: Success
+- **File**: [inference-void](/voids/inference-void/)
+- **Word count**: 2956 → 2902 (-54)
+- **Critical issues addressed**: 5 (Engel/Map conflation; Mitchell misframing + wrong year, removed; orphan Chan & Nes ref removed; [P-V3](/positions/voids-as-evidence/#p-v3) tenet-as-evidence framing; Gödel-lineage "extralogical" overclaim)
+- **Medium issues addressed**: 2 (medium-status hedge restored; "load-bearing" x2)
+- **Enhancements made**: 1 (Engel metadata → *The Carrollian* 28, 2016)
+- **Engagements**: proof-theoretic deflation: Mode Two+Three; Brandom: Mode Three with Mode Two pressure
+- **Unreachable**: HAL Engel PDF (Anubis block) — stance carried from 2026-10-03 grep-verified ledger
+- **Output**: [deep-review-2026-12-19-inference-void](/reviews/deep-review-2026-12-19-inference-void/)
+
 ## 2026-12-19 06:14 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2026-12-19
