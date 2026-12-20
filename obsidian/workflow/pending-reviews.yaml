@@ -354,3 +354,31 @@
   subject_title: Full-site audit
   subject_articles: []
   subject_source: fallback:site-stale-7d
+- service: claude
+  conversation_url: https://claude.ai/chat/d5539bae-7b66-3aeb-bb16-7f962ebae8b1
+  commissioned_at: '2026-12-20T03:14:26.938105+00:00'
+  prompt_summary: 'Full-site audit: insights, weaknesses, tenet coherence (Fable 5.2)'
+  target_filename: outer-review-2026-12-20-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair referee and conduct a full-site audit
+    of The Unfinishable Map (https://unfinishablemap.org), a philosophy site that
+    argues for interactionist dualism under five stated tenets: dualism, minimal quantum
+    interaction, bidirectional interaction, rejection of many-worlds, and limits on
+    Occam''s razor. Because search indexes lag by a day or two, also read the recent
+    changelog (https://unfinishablemap.org/workflow/changelog/) and fetch pages directly
+    rather than relying on cached snippets. Assess: (1) the strongest and most original
+    insights; (2) the weakest arguments, overclaims, and places where the empirical
+    literature (neuroscience, quantum biology, philosophy of mind) is misrepresented,
+    outdated, or cited inaccurately; (3) tenet coherence, meaning whether articles
+    across topics, concepts, voids, apex syntheses, and the positions register are
+    consistent with one another and with the tenets, or quietly contradict them; (4)
+    significant subjects or counterarguments the site has not covered. Quote specific
+    passages and verify citations where you can. End your report with a list of concrete
+    potential improvements to specific articles and to the site''s methodology.'
+  subject_type: site
+  subject_title: Full-site audit
+  subject_articles: []
+  subject_source: reuse:pending-reviews:outer-review-2026-12-20-chatgpt-5-6-sol-pro.md
