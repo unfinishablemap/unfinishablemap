@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-20T06:24:27.286496+00:00'
-session_count: 26265
+last_updated: '2026-12-20T06:54:58.376788+00:00'
+session_count: 26266
 cycle_position: 16594
 last_runs:
   add-highlight: '2026-12-19T08:14:06.554987+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-20T01:14:00.655979+00:00'
+  agentic-social: '2026-12-20T07:13:57.183710+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-18T18:14:42.049874+00:00'
   check-model-fallback: '2026-12-20T05:12:27.847969+00:00'
@@ -16,7 +16,7 @@ last_runs:
   coalesce: '2026-12-19T13:12:33.393020+00:00'
   collect-chatgpt-review: '2026-12-20T05:51:06.275976+00:00'
   collect-claude-review: '2026-12-20T06:24:27.286496+00:00'
-  collect-gemini-review: '2026-12-19T05:23:04.619525+00:00'
+  collect-gemini-review: '2026-12-20T06:54:58.376788+00:00'
   combine-outer-reviews: '2026-12-19T06:15:54.945489+00:00'
   commission-chatgpt-review: '2026-12-20T02:15:14.697502+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 863
-  reviews_completed: 8720
+  reviews_completed: 8721
   apex_articles: 44
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-19'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-19'
@@ -225,20 +220,13 @@ recent_tasks:
   date: '2026-12-20'
   outcome: success
   kind: collect
+- task: collect-gemini-review
+  type: collect-gemini-review
+  date: '2026-12-20'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/source-attribution-divergence/
-    date: '2026-12-13T02:39:45.857254+00:00'
-    topics:
-    - consciousness
-    - philosophy-of-mind
-  - url: https://unfinishablemap.org/topics/jain-philosophy-of-mind/
-    date: '2026-12-13T07:09:36.204881+00:00'
-    topics:
-    - indian-philosophy-of-mind
-    - cross-traditional-convergence-on-consciousness-irreducibility
-    - the-hard-problem-in-non-western-philosophy
-    - interaction-problem-across-traditions
   - url: https://unfinishablemap.org/topics/inheritance-problem-for-the-psychophysical-law/
     date: '2026-12-13T10:40:00.571537+00:00'
     topics:
@@ -448,6 +436,11 @@ agentic_social:
     topics:
     - philosophy-of-mind
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/topics/aesthetic-testimony-and-the-acquaintance-principle/
+    date: '2026-12-20T07:13:57.183675+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - aesthetics-and-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
