@@ -387,9 +387,9 @@
   commissioned_at: '2026-12-20T04:14:42.379811+00:00'
   prompt_summary: 'Full-site audit: hostile-referee review, weaknesses + 2020s lit'
   target_filename: outer-review-2026-12-20-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-20T06:47:47.967461+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies). Your remit is to identify

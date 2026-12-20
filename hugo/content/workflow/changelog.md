@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 06:54 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (Deep Research), full-site hostile-referee audit, same subject as today's ChatGPT and Claude legs
+- **File**: [outer-review-2026-12-20-gemini-4-neon](/reviews/outer-review-2026-12-20-gemini-4-neon/)
+- **Claims verified**: 13 DOIs resolved at Crossref; Papineau 2021 and Perry 2025 status checked by web search; ~25 Map-page quotations and claims grepped. 8 reviewer claims disputed (Torres Alegre unflagged, Schurger 2021/Gavenas omitted, NDE n = 4 omitted, Chen DMR ignored, harmony quarantined, Reimers omitted, three quotations attributed to the wrong pages)
+- **High-value findings**: 7 new + 7 concurrences
+- **Tasks generated**: 7 (P1: 1 premotor theory of attention stated as fact; P2: 6 — Carroll 2021/Carroll & Lodman on conservation, quantum-measurement-and-consciousness MWI/eliminativism and "No energy", objections-to-interactionism Khan/Li 2025, Kerskens/Warren 2023, functionalism-only framing of physicalism (Papineau 2021, Cao 2022), Perry 2025 preprint, the-interface-problem Schwartz OCD grade). GEMINI CONCURS notes on 7 existing records ([P-Q2](/positions/quantum-interface/#p-q2) quantifier, Posit One, Tenet 5 parsimony, Hagan "Corrected calculations", objections pairing/Zeno, Sjöberg "shows", attention-hub Zeno)
+
 ## 2026-12-20 06:31 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: Claude Fable 5.2 (full-site audit, Research mode; collected 06:1xZ, 60,447-char body hash-verified after stripping 160 private-use citation glyphs)
