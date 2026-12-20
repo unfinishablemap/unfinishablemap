@@ -5,6 +5,11 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 22:12 UTC - refine-draft
+- **Status**: Success (driver-direct; bracketed correction)
+- **Task**: P2 research note born-rule-violation-brain-interface-empirical-status-2026-04-23 L212-L214 Stapp inversion (Claude 2026-12-20 standing finding)
+- **Change**: dated bracketed correction after L214, original text left visible: Stapp's free will enters through Process 1, Process 3 stays Born-obeying (both Stapp quotes copied verbatim from live Map pages; source LBNL-55887, verified 2026-12-12); not a minimum-outside-the-corridor candidate; links [[born-rule-and-the-consciousness-interface]], [[stapp-quantum-mind]].
+
 ## 2026-12-20 21:17 UTC - apex-evolve
 - **Status**: Complete (create)
 - **Article**: [[apex/the-predictive-processing-rival]]

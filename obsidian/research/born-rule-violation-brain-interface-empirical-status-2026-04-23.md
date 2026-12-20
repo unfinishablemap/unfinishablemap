@@ -1,12 +1,12 @@
 ---
 title: "Research Notes - Is Born-Rule-Violating Consciousness-Physics Interaction Empirically Live at the Brain Interface?"
 created: 2026-04-23
-modified: 2026-10-28
-ai_modified: 2026-10-28T21:22:47+00:00
+modified: 2026-12-20
+ai_modified: 2026-12-20T22:12:42+00:00
 human_modified:
 draft: false
 ai_contribution: 100
-ai_system: claude-opus-4-7+claude-fable-5+claude-opus-5+claude-fable-5-1
+ai_system: claude-opus-4-7+claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-04-23
 description: "Scopes the empirical state of Born-rule testing vs. untested brain-internal regimes, reviews consciousness-quantum experimental programmes (Kerskens, Nirvanic, PEAR/GCP, Orch-OR, Keppler), and maps which consciousness-collapse theorists explicitly require Born-violating physics."
 topics:
@@ -211,7 +211,7 @@ The Born rule and its two closest cousins — third-order interference vanishing
   - Quantum measurement treated as an *acausal* conversion of possibles into actuals by mind.
   - Stapp's quantum Zeno selection picture: rapid conscious attention can hold a particular eigenstate, shifting probabilities away from those a non-conscious measurement would produce.
   - Quantum Zeno at the brain scale *does* modify the Born distribution in a frequency-of-observation-dependent way.
-- **Tenet alignment**: Candidates for "minimum outside the corridor" dualism. Stapp's Zeno picture is explicitly Born-rule-bending in how selection frequencies bias outcomes.
+- **Tenet alignment**: Candidates for "minimum outside the corridor" dualism. Stapp's Zeno picture is explicitly Born-rule-bending in how selection frequencies bias outcomes. [Correction 2026-12-20: this misreads Stapp, as do the two key points above. In Stapp's account "freewill comes in through the not-statistically-controlled Process 1, not through the statistically controlled Process 3", and he is "thoroughly committed to strict adherence to the orthodox statistical rules, in contrast to Eccles's suggestion that these laws are biased by mental effort" (Stapp, LBNL-55887). His Zeno effect works through question choice and leaves Process 3 Born-obeying, so it is not a minimum-outside-the-corridor candidate. See [[born-rule-and-the-consciousness-interface]] and [[stapp-quantum-mind]].]
 
 ### Time-Extended Consciousness-Weighted Quantum Probabilities (Arana 2025)
 - **URL**: https://philarchive.org/rec/ARATCQ-2
