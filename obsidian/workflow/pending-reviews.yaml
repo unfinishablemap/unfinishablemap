@@ -359,9 +359,9 @@
   commissioned_at: '2026-12-20T03:14:26.938105+00:00'
   prompt_summary: 'Full-site audit: insights, weaknesses, tenet coherence (Fable 5.2)'
   target_filename: outer-review-2026-12-20-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-20T06:18:03.860068+00:00'
   failure_reason: null
   prompt_text: 'Please act as a hostile but fair referee and conduct a full-site audit
     of The Unfinishable Map (https://unfinishablemap.org), a philosophy site that

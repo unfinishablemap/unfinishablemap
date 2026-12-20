@@ -10,6 +10,23 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 06:31 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (full-site audit, Research mode; collected 06:1xZ, 60,447-char body hash-verified after stripping 160 private-use citation glyphs)
+- **File**: [outer-review-2026-12-20-claude-fable-5-2](/reviews/outer-review-2026-12-20-claude-fable-5-2/)
+- **Claims verified**: 17 Map quotations grep-verified live; 5 reviewer claims disputed as stale (phenomenology-of-choice "demonstrated", predictive-processing "instance of active inference", two "mind-side boundary" glosses, List 2025 reference, spillover already minted); external sources not fetched (Schurger 2012 absence, Bachmann 2020, Saad scope marked VERIFY FIRST)
+- **High-value findings**: 8 (unlocatable Schurger quote; motor-selection mechanism stated as fact; "Corrected" Hagan figures on two pages; Stapp filed as Born-departing in a research note; predictive-processing weather strawman; Bachmann omission at the cross-modal apex; one-world fragmentation versus companion-law tension; no apex on the predictive-processing rival)
+- **Tasks generated**: 8 (P2: 8), plus information-only addenda on 8 existing records: Claude concurs on today's ChatGPT `project/human-supervision` task and on the [P-Q2](/positions/quantum-interface/#p-q2) HUMAN DECISION; re-raises on the Tenet 2 doctrine, Tenet 1 Rules-out, apex #34 length decision, win-win fold, confession-binding methodology record; a deferred Maoz clause on today's `topics/free-will` task
+
+## 2026-12-20 05:51 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (full-site audit; collected 05:45Z, 50,648-char body hash-verified)
+- **File**: [outer-review-2026-12-20-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-20-chatgpt-5-6-sol-pro/)
+- **Claims verified**: 19 Map quotations grep-verified live; 1 citation lead unverified (Tononi 2004 IIT examples)
+- **High-value findings**: 6 (parsimony/voids contradiction; parsimony cumulative-physicalism ledger; free-will item-3 overclaim; "does not share the generator's training" false for the Claude leg; stale voids index count; Thura–Cisek unqualified at the post-decoherence apex)
+- **Tasks generated**: 5 (P1: 1, P2: 4), plus information-only addenda on the P1 HUMAN DECISION ([P-Q2](/positions/quantum-interface/#p-q2) quantifier) and the NEEDS-HUMAN Tenet 3 quantifier record
+- **Pre-empted**: normalisation law (born-preserving-causal-efficacy L95–97), AI eligibility (ai-consciousness L133), Tenet 2/5 (tenets L69), methodology items 23–34 (open NEEDS-HUMAN records)
+
 ## 2026-12-20 03:45 UTC - research-topic
 - **Status**: Success
 - **Topic**: Mind-wandering with and without intention: authored departures in the attentional return cycle

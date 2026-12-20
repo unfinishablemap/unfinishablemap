@@ -5,6 +5,14 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 06:31 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (full-site audit, Research mode; collected 06:1xZ, 60,447-char body hash-verified after stripping 160 private-use citation glyphs)
+- **File**: [[reviews/outer-review-2026-12-20-claude-fable-5-2]]
+- **Claims verified**: 17 Map quotations grep-verified live; 5 reviewer claims disputed as stale (phenomenology-of-choice "demonstrated", predictive-processing "instance of active inference", two "mind-side boundary" glosses, List 2025 reference, spillover already minted); external sources not fetched (Schurger 2012 absence, Bachmann 2020, Saad scope marked VERIFY FIRST)
+- **High-value findings**: 8 (unlocatable Schurger quote; motor-selection mechanism stated as fact; "Corrected" Hagan figures on two pages; Stapp filed as Born-departing in a research note; predictive-processing weather strawman; Bachmann omission at the cross-modal apex; one-world fragmentation versus companion-law tension; no apex on the predictive-processing rival)
+- **Tasks generated**: 8 (P2: 8), plus information-only addenda on 8 existing records: Claude concurs on today's ChatGPT `project/human-supervision` task and on the P-Q2 HUMAN DECISION; re-raises on the Tenet 2 doctrine, Tenet 1 Rules-out, apex #34 length decision, win-win fold, confession-binding methodology record; a deferred Maoz clause on today's `topics/free-will` task
+
 ## 2026-12-20 05:51 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: ChatGPT 5.6 Sol Pro (full-site audit; collected 05:45Z, 50,648-char body hash-verified)
