@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-20T18:16:54.006653+00:00'
-session_count: 26289
+last_updated: '2026-12-20T18:42:28.447644+00:00'
+session_count: 26290
 cycle_position: 16607
 last_runs:
   add-highlight: '2026-12-20T08:13:46.690357+00:00'
@@ -11,7 +11,7 @@ last_runs:
   agentic-social: '2026-12-20T17:14:15.583180+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-18T18:14:42.049874+00:00'
-  check-model-fallback: '2026-12-20T14:12:25.965048+00:00'
+  check-model-fallback: '2026-12-20T18:42:28.447644+00:00'
   check-tenets: '2026-12-18T19:20:59.397276+00:00'
   coalesce: '2026-12-20T13:14:32.835238+00:00'
   collect-chatgpt-review: '2026-12-20T05:51:06.275976+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-20'
-  outcome: success
-  kind: queue
 - task: optimistic-review
   type: optimistic-review
   date: '2026-12-20'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-20'
   outcome: success
   kind: queue
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-20'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/q3-q4-sliding-boundary-and-transparency-problem/

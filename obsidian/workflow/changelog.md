@@ -5,6 +5,11 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 19:12 UTC - refine-draft
+- **Status**: Success (driver-direct; calibration)
+- **Task**: P2 [[motor-control-quantum-zeno]] L97 agent 'biasing' stated as fact (Claude 2026-12-20 §2.4)
+- **Change**: "With Schurger's reinterpretation, stochastic neural fluctuations provide the raw material—noise accumulating toward threshold—and the agent's contribution is biasing which fluctuations reach threshold and when." -> "Schurger's reinterpretation, which its authors say does not prove the point, makes the readiness potential stochastic noise accumulating toward threshold, not an unconscious decision; on the Map's proposal, the agent's contribution would be biasing which fluctuations reach threshold and when." Schurger supports the levelling only (Schurger, Sitt & Dehaene 2012 Discussion: "does not prove that this possibility is in fact the case", verified PMC3479453 18:1xZ); the biasing role is marked as the Map's conditional reading, matching L95 "would select". Slug unchanged; open P3s on L83/L115 untouched.
+
 ## 2026-12-20 18:15 UTC - refine-draft
 - **Status**: Success
 - **File**: [[research/libet-experiments-free-will-2026-01-07]]

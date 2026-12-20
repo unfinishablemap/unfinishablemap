@@ -2,9 +2,9 @@
 title: "Consciousness and Motor Selection"
 description: "How consciousness moves the body: converging neuroscience levels the Libet playing field and reveals where a non-physical mind could influence motor selection."
 created: 2026-02-22
-modified: 2026-10-12
+modified: 2026-12-20
 human_modified:
-ai_modified: 2026-11-03T09:02:54+00:00
+ai_modified: 2026-12-20T19:12:36+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -94,7 +94,7 @@ Motor control matters philosophically because it is where [[agent-causation]] be
 
 The neuroscience reviewed here identifies the causal juncture where an agent would have to act. Neural computation generates options. Dopamine marks salience. The agent—consciousness—would select among the salient options. This offers a specific causal role distinct from both libertarian free will (uncaused causes) and compatibilist redescription of determination as "freedom": resolving genuine physical indeterminacy in a direction that reflects what the agent intends. The Zeno mechanism below does not supply this outcome selection, which the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet adopts (see [[motor-selection]]).
 
-The levelling of the Libet inference is crucial here. If the readiness potential were an unconscious decision, the agent would arrive too late. With Schurger's reinterpretation, stochastic neural fluctuations provide the raw material—noise accumulating toward threshold—and the agent's contribution is biasing which fluctuations reach threshold and when. Reported awareness, which Libet's clock method places about 200ms before movement, need not trail a completed unconscious decision, and the agent works within the noisy system, not in a fixed final slot. See [[volitional-control|Phenomenology of Volitional Control]] for the broader phenomenological structure of agency and veto that underlies this.
+The levelling of the Libet inference is crucial here. If the readiness potential were an unconscious decision, the agent would arrive too late. Schurger's reinterpretation, which its authors say does not prove the point, makes the readiness potential stochastic noise accumulating toward threshold, not an unconscious decision; on the Map's proposal, the agent's contribution would be biasing which fluctuations reach threshold and when. Reported awareness, which Libet's clock method places about 200ms before movement, need not trail a completed unconscious decision, and the agent works within the noisy system, not in a fixed final slot. See [[volitional-control|Phenomenology of Volitional Control]] for the broader phenomenological structure of agency and veto that underlies this.
 
 One clarification keeps this from proving too much. Schurger's accumulator—like Cisek's affordance competition and the drift-diffusion models above—is a *classical* system: its noise is thermal and synaptic fluctuation, epistemically unpredictable but not metaphysically open. A classical accumulator is causally closed; the threshold-crossing is fixed by the prior microstate plus the noise realisation, leaving no free degree of freedom for a selector. So the neuroscience of stochastic fluctuation does not by itself hand the agent genuine indeterminacy to resolve—it shows only that outcomes are *unpredictable*, not that they are metaphysically *open*. Converting unpredictability into agent-resolvable openness requires reaching below the classical description, to the quantum layer discussed next. The "more level playing field" is therefore a conditional result: the Libet levelling removes the strongest evidence *against* a conscious role, but the positive claim that consciousness *resolves* indeterminacy holds only if the physical substrate genuinely supplies some—which classical accumulator models do not. The quantum-Zeno proposal (or a successor mechanism that supplies real indeterminacy) is thus not optional decoration on an otherwise-complete classical story; it is where the agency argument's metaphysical opening actually comes from.
 
