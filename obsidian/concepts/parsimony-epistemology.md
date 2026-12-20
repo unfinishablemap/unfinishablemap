@@ -2,9 +2,9 @@
 title: "Parsimony Epistemology"
 description: "Why Occam's Razor lacks epistemic warrant in the consciousness debate—human+AI analysis of when simplicity guides truth, its formal failure conditions, hostile witnesses from the materialist camp, and why all three preconditions collapse in the mind-body problem."
 created: 2026-03-18
-modified: 2026-12-05
+modified: 2026-12-20
 human_modified:
-ai_modified: 2026-12-05T14:15:44+00:00
+ai_modified: 2026-12-20T08:45:34+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -43,7 +43,7 @@ coalesced_from:
   - "/topics/limits-of-parsimony-in-consciousness-science/"
 ---
 
-Parsimony epistemology examines whether and when simplicity is a reliable guide to truth. As a branch of [[epistemology]], it asks what justifies preferring simpler explanations. The Unfinishable Map treats this as a foundational concept because a standard objection to [[dualism]] — that [[concepts/materialism|physicalism]] is simpler — depends entirely on parsimony having epistemic warrant in the consciousness domain. Multiple independent analyses converge on the conclusion that it has no such warrant there: all three preconditions for its application fail simultaneously, and parsimony's own defenders have acknowledged its limitations. For the full case, see [[epistemological-limits-of-occams-razor]]; for the cognitive dimension, see [[epistemological-limits-occams-razor|The Parsimony Void]].
+Parsimony epistemology examines whether and when simplicity is a reliable guide to truth. As a branch of [[epistemology]], it asks what justifies preferring simpler explanations. The Unfinishable Map treats this as a foundational concept because a standard objection to [[dualism]] — that [[concepts/materialism|physicalism]] is simpler — depends entirely on parsimony having epistemic warrant in the consciousness domain. Parsimony's statistical forms reach the debate only where rivals are specified as probability models; the standard ontological argument fails all three of its preconditions, as some materialists concede. For the full case, see [[epistemological-limits-of-occams-razor]]; for the cognitive dimension, see [[epistemological-limits-occams-razor|The Parsimony Void]].
 
 ## What Parsimony Epistemology Studies
 
@@ -55,9 +55,9 @@ Parsimony epistemology asks the question prior to any invocation of Occam's Razo
 
 **Ontological parsimony** counts entity types. Physicalism posits one substance; dualism posits two. By this measure, physicalism is simpler.
 
-**Syntactic simplicity** counts theoretical principles and mechanisms. Physicalism has generated [[functionalism]], higher-order thought theory, global workspace theory, [[illusionism]], [[eliminative-materialism|eliminativism]], and multiple versions of identity theory — each adding machinery to accommodate consciousness within a single-substance framework. Dualism's core claim — that consciousness exists because something non-physical exists — is structurally more direct.
+**Syntactic simplicity** counts theoretical principles and mechanisms. Its comparisons must be matched: [[functionalism]], higher-order thought theory, global workspace theory, [[illusionism]], [[eliminative-materialism|eliminativism]] and identity theory are rival physicalisms, and a physicalist pays for one, not their sum. Against a specified interactionist dualism, its [[psychophysical-laws|psychophysical laws]] still unstated, neither ledger is clearly shorter; the rivals' disagreement marks a contested programme, not a summed cost.
 
-**Explanatory simplicity** counts unexplained brute facts. Physicalism treats [[qualia|phenomenal experience]] as brute — it happens when matter is configured correctly, with no explanation of why. Dualism provides a reason: there is genuinely something beyond the physical. Zanotti (2021) argues that physicalism's need to accommodate consciousness in a framework with no natural place for it is a parsimony cost typically overlooked.
+**Explanatory simplicity** counts unexplained brute facts. Physicalism treats [[qualia|phenomenal experience]] as brute — it happens when matter is configured correctly, with no explanation of why. Dualism names where an explanation would sit, without yet explaining why this neural state pairs with this experience. Zanotti (2021) argues that physicalism's need to accommodate consciousness in a framework with no natural place for it is a parsimony cost typically overlooked.
 
 
 The verdicts therefore conflict — reducing ontological commitments typically inflates theoretical complexity — and an argument turning on the bare term is underdetermined until a sense is fixed. Hubbard (1995) raises exactly that criticism for the mind-body case; he answers it by stipulating three senses of parsimony, but still concludes the principle cannot settle the debate either way.
@@ -99,7 +99,7 @@ Two physicalist replies grant the gap. The Type-C reply holds that future progre
 
 ### Precondition 2: A Single Dimension of Simplicity
 
-When the three dimensions of simplicity [[#Three Dimensions of Simplicity|described above]] yield contradictory verdicts, "the simpler theory" is undefined. The standard argument silently selects ontological parsimony and ignores the dimensions where physicalism fares worse — a choice that determines the conclusion, not rigorous reasoning.
+When the three dimensions of simplicity [[#Three Dimensions of Simplicity|described above]] yield contradictory verdicts, "the simpler theory" is undefined. The standard argument silently selects ontological parsimony and ignores the dimensions where its advantage is contested — a choice that determines the conclusion, not rigorous reasoning.
 
 ### Precondition 3: Domain-Appropriate Application
 
@@ -129,7 +129,7 @@ Anderson (2001) reinforces these concessions, subjecting Churchland's "Raze Dual
 
 ### The Idealism Parity and the Trilemma
 
-Even if ontological parsimony could adjudicate the mind-body problem, it would not uniquely favour physicalism. Idealism posits a single substance type too; if the razor cuts against dualism for positing two substances, it cuts equally against physicalism in favour of idealism. That physicalists rarely draw this conclusion suggests entity-counting is not the work being done — naturalistic bias or institutional momentum is.
+Even if ontological parsimony could adjudicate the mind-body problem, it would not uniquely favour physicalism. Idealism posits a single substance type too; if the razor cuts against dualism for positing two substances, it cuts equally against physicalism in favour of idealism.
 
 Physicalism and idealism both beat interactionist dualism ontologically, so the Map cannot deploy parsimony against physicalism without embarrassing its own position — which is the point: ontological parsimony cannot settle the physicalism-vs-idealism-vs-dualism trilemma in any direction.
 
@@ -139,11 +139,11 @@ The [[von-neumann-wigner-interpretation|von Neumann-Wigner interpretation]] shar
 
 ## The IIT Parsimony Paradox
 
-[[integrated-information-theory|Integrated Information Theory]] (Tononi 2004) shows how parsimony arguments self-destruct in consciousness science. IIT appears methodologically parsimonious — it identifies consciousness with a single mathematical quantity (Phi) from a small set of axioms — yet those axioms lead to [[panpsychism]], with consciousness in thermostats and logic gates: parsimony at one level generates anti-parsimony at another. The selective deployment is revealing: physicalists invoke ontological parsimony against dualism while accepting panpsychist implications when the axioms are clean, so the principle functions rhetorically rather than epistemically.
+[[integrated-information-theory|Integrated Information Theory]] (Tononi 2004) shows how parsimony arguments self-destruct in consciousness science. IIT appears methodologically parsimonious — it identifies consciousness with a single mathematical quantity (Phi) from a small set of axioms — yet those axioms lead to [[panpsychism]], with a two-unit photodiode counted "minimally conscious" (Oizumi, Albantakis & Tononi 2014): parsimony at one level generates anti-parsimony at another.
 
 ## Swinburne's Reversal
 
-Richard Swinburne offers a provocative inversion: in certain respects, dualism is *simpler* than physicalism. Physicalism's need to explain how consciousness arises from physical processes has generated the proliferation of incompatible theories [[#Three Dimensions of Simplicity|catalogued above]] to bridge the [[explanatory-gap]], the proliferation itself evidence of explanatory strain. Dualism takes consciousness at face value, requiring [[psychophysical-laws|psychophysical laws]] but not needing to explain consciousness away.
+Richard Swinburne offers a provocative inversion: in certain respects, dualism is *simpler* than physicalism. Physicalism must explain how consciousness arises from physical processes, and the rival theories [[#Three Dimensions of Simplicity|catalogued above]] are competing attempts to bridge the [[explanatory-gap]]. Dualism takes consciousness at face value, requiring [[psychophysical-laws|psychophysical laws]] but not needing to explain consciousness away.
 
 Ontological parsimony still favours physicalism; Swinburne's reversal claims that on explanatory adequacy — the dimension he takes to be most relevant to consciousness — dualism has the advantage, a contention the [[parsimony-case-for-interactionist-dualism|positive parsimony case]] develops systematically rather than a verdict this page reaches. A deeper self-referential problem haunts the question, explored by the [[epistemological-limits-occams-razor|parsimony void]]: judging whether parsimony is reliable requires parsimony-independent access to the truth — the very thing under dispute.
 
@@ -181,7 +181,7 @@ When the preconditions for applying a principle are unmet, invoking it is a cate
 - [[meta-epistemology-of-limits]] — The epistemology of epistemic limits themselves
 - [[von-neumann-wigner-interpretation]] — The measurement problem as a case where adding consciousness simplifies explanation
 - [[ineffable-encounter-void]] — Where parsimony may systematically exclude evidence from the domain where it matters most
-- [[what-voids-reveal]] — Convergent void structure as positive abductive evidence parsimony cannot dismiss
+- [[what-voids-reveal]] — Limits illuminate architecture; void convergence is framework-internal coherence, not evidence
 - [[tenets#^occams-limits|Tenet: Occam's Razor Has Limits]]
 
 ## References
@@ -201,5 +201,6 @@ When the preconditions for applying a principle are unmet, invoking it is a cate
 13. Sober, E. (2001). What Is the Problem of Simplicity? In A. Zellner, H. Keuzenkamp, & M. McAleer (Eds.), *Simplicity, Inference and Modelling*. Cambridge University Press.
 14. Sober, E. (2015). *Ockham's Razors: A User's Manual*. Cambridge University Press. doi:10.1017/CBO9781107705937
 15. Swinburne, R. (1986). *The Evolution of the Soul*. Clarendon Press.
-16. Tononi, G. (2004). An Information Integration Theory of Consciousness. *BMC Neuroscience*, 5(42).
-17. Zanotti, G. (2021). Physicalism and the Burden of Parsimony. *Synthese*, 199, 11109-11132.
+16. Oizumi, M., Albantakis, L., & Tononi, G. (2014). From the Phenomenology to the Mechanisms of Consciousness: Integrated Information Theory 3.0. *PLoS Computational Biology*, 10(5), e1003588.
+17. Tononi, G. (2004). An Information Integration Theory of Consciousness. *BMC Neuroscience*, 5(42).
+18. Zanotti, G. (2021). Physicalism and the Burden of Parsimony. *Synthese*, 199, 11109-11132.

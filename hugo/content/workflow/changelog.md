@@ -10,6 +10,21 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 08:46 UTC - refine-draft
+- **Status**: Success
+- **File**: [parsimony-epistemology](/concepts/parsimony-epistemology/)
+- **Task**: P1 "parsimony-epistemology still presses void convergence as 'positive abductive evidence'" (outer-review 2026-12-20 ChatGPT 5.6 Sol Pro §2.8–2.10, §4)
+- **Length**: analyze_length 3,096 → 3,086 (net −10; concepts hard 3,500)
+- **Changes**:
+  - (1) Further Reading gloss on [what-voids-reveal](/voids/what-voids-reveal/): "Convergent void structure as positive abductive evidence parsimony cannot dismiss" → "Limits illuminate architecture; void convergence is framework-internal coherence, not evidence" (matches what-voids-reveal L58 and [P-V1](/positions/voids-as-evidence/#p-v1)).
+  - (2) Syntactic simplicity: rival physicalisms no longer summed as one theory's machinery; restated as matched comparison (a physicalist pays for one, not their sum; against a specified interactionist dualism with psychophysical laws unstated neither ledger is clearly shorter; contested programme, not summed cost). Dropped "Dualism's core claim ... structurally more direct". Swinburne paragraph's "proliferation itself evidence of explanatory strain" re-worded to "competing attempts to bridge the explanatory gap" for consistency; Precondition 2 "dimensions where physicalism fares worse" → "where its advantage is contested".
+  - (3) Explanatory simplicity: "Dualism provides a reason: there is genuinely something beyond the physical." → "Dualism names where an explanation would sit, without yet explaining why this neural state pairs with this experience."
+  - (4) IIT: verified at source (Europe PMC full text). Tononi 2004 has neither thermostats nor logic gates (only the photodiode, "presumably it does not consciously 'see'"). Oizumi, Albantakis & Tononi 2014 (PLoS Comput Biol 10(5):e1003588) has logic-gate networks and the two-element "minimally conscious" photodiode; no thermostat (only a "binary thermistor"). Replaced "consciousness in thermostats and logic gates" with 'a two-unit photodiode counted "minimally conscious" (Oizumi, Albantakis & Tononi 2014)'; reference added. Cut the "selective deployment ... rhetorically rather than epistemically" sentence, which lumped parsimony-invoking physicalists with IIT proponents (the review's §4 cumulative-physicalism defect).
+  - Absorbed item (1) of the 2026-12-05 P3 (L46 lead): "Multiple independent analyses converge..." → conditional answer (statistical forms reach the debate where rivals are probability models; the standard ontological argument fails its three preconditions, as some materialists concede). That P3's L78 and L158 items remain open. Huemer L67–L72 untouched.
+  - Cut L132 motive attribution ("naturalistic bias or institutional momentum"); same unargued sentence survives in [parsimony-case-for-interactionist-dualism](/topics/parsimony-case-for-interactionist-dualism/) L128 (not edited).
+- **Reply modes**: (2) physicalist rivals: Mode Three, an honest concession that no summed ledger exists and the matched comparison is open; (3) explanatory dimension: Mode Three, re-graded to where the boundary sits rather than a claimed explanation; IIT: Mode One (internal tension between axiomatic economy and its panpsychist consequences, now sourced).
+- **Published**: yes
+
 ## 2026-12-20 07:45 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2026-12-20 (full-site audit, same subject on all three legs)
