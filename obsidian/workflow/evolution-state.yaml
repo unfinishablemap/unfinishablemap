@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-20T12:48:22.697004+00:00'
-session_count: 26278
-cycle_position: 16600
+last_updated: '2026-12-20T13:14:32.835238+00:00'
+session_count: 26279
+cycle_position: 16601
 last_runs:
   add-highlight: '2026-12-20T08:13:46.690357+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -13,7 +13,7 @@ last_runs:
   check-links: '2026-12-18T18:14:42.049874+00:00'
   check-model-fallback: '2026-12-20T09:42:27.475198+00:00'
   check-tenets: '2026-12-18T19:20:59.397276+00:00'
-  coalesce: '2026-12-19T13:12:33.393020+00:00'
+  coalesce: '2026-12-20T13:14:32.835238+00:00'
   collect-chatgpt-review: '2026-12-20T05:51:06.275976+00:00'
   collect-claude-review: '2026-12-20T06:24:27.286496+00:00'
   collect-gemini-review: '2026-12-20T06:54:58.376788+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: commission-claude-review
-  type: commission-claude-review
-  date: '2026-12-20'
-  outcome: success
-  kind: commission
 - task: research-topic
   type: research-topic
   date: '2026-12-20'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-20'
   outcome: success
   kind: queue
+- task: coalesce
+  type: coalesce
+  date: '2026-12-20'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/phenomenology-vs-function-axis/

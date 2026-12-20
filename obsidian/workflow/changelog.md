@@ -5,6 +5,16 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 13:48 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/conservation-laws-and-mental-causation]]
+- **Original score**: not run (targeted citation-currency fix from the 2026-12-20 outer-review convergence)
+- **Length**: 3,806 → 3,801 by analyze_length (concepts hard 3,500; net-negative as required, still over the hard limit)
+- **Changes**: Replaced the 2011 *Scientific American* blog as the Carroll target with Carroll (2021) *JCS* 28(9-10):16-31, read at source (PhilArchive draft CARCAT-33 via Wayback; draft, so no page locators claimed): the effective-field-theory statement (Core Theory tested to 10¹¹ eV energy transfers vs <10² eV brain chemistry; "no third alternative") and his own treatment of a mind-modified Born rule p(a) = f(ψₐ, Mₐ) as "a wild modification ... not merely a loophole". Retired the "Standard Model covers closed systems" reply (answered a version Carroll 2021 no longer holds) for a section "The Core Theory and the Collapse Dynamics". Cited Carroll & Lodman (2021) *Found. Phys.* 51:83 at the per-trial energy concession (verified at arXiv 2101.11052: energy goes from |α|²E₁+|β|²E₂ to E₁ or E₂, no compensation by apparatus or environment). Fixed a self-contradiction this exposed: the Relation section's "no modification to quantum mechanical laws" now reads "no change to the unitary dynamics or the unconditioned Born statistics", matching the "new psychophysical law" wording in interactionist-dualism and objections-to-interactionism. Relation para 2 no longer says selection "requires no energy transfer" (contradicted the per-trial concession); now "met at the ensemble level". Funded by compressing redundant prose (MWI response's parsimony/indexical aside, duplicated Relation-section clauses, LLM-known superposition background) and dropping five Further Reading entries already linked in the body. Reference 1 (Carroll 2011) replaced by Carroll 2021 + Carroll & Lodman 2021 (nomic-void ref format).
+- **Reply mode**: engagement with Carroll 2021: mixed. Foundational move answered in-framework (his EFT energy-cutoff evidence constrains new energy-exchanging fields, and his case against a modified Born rule rests on the general standard owed new laws, not on that evidence); his specification demand conceded as fair and unpaid (mechanism debt); residue marked as framework-boundary (his "no hidden structure" premise about the Born rule vs the selection framework's contested reading of the measurement problem).
+- **Deferred**: Pitts 2019 "Conservation is local" = Pitts (2020) *Philosophia* 48(2), online 2019, already cited; Cucu & Pitts 2019 *Mind and Matter* 17(1) already cited. No new lead added.
+- **Published**: yes
+
 ## 2026-12-20 13:13 UTC - coalesce
 - **Status**: Abandoned (no fitting redundant pair)
 - **Pool**: 863 live pages (topics 369/370, concepts 370/370, voids 124/125, sidecars excluded); 643 eligible after the 7-day age floor (119 recent) and open P0-P2 task slugs (121, word-boundary match against the 40 open P0-P2 blocks only).
