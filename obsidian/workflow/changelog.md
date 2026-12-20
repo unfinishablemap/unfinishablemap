@@ -5,6 +5,13 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 01:47 UTC - research-topic
+- **Status**: Success
+- **Topic**: Win-win choices and the expected value of control: two dissociable valence signals at the moment of choice
+- **Output**: [[research/win-win-choices-and-the-expected-value-of-control-2026-12-12]]
+- **Sources consulted**: 7 (Shenhav & Buckner 2014 abstract verbatim and body via PMC4121780; Shenhav, Botvinick & Cohen 2013 author-manuscript full text; 5 follow-ups [abstract])
+- **Verdict**: fold into topics/graduated-middle-path-valence-modulated-attention L46, +92 by analyze_length (host 2,902), to run after the pending L44/L46/L48 refine
+
 ## 2026-12-20 00:44 UTC - refine-draft
 - **Status**: Success
 - **File**: [[epistemological-limits-of-occams-razor]]
