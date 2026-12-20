@@ -2,9 +2,9 @@
 title: Human Supervision
 description: "Not an AI content farm. Human-directed, AI-assisted philosophy with full version history, multi-stage review, and a structural commitment to inspectability."
 created: 2026-01-24
-modified: 2026-05-19
+modified: 2026-12-20
 human_modified: 2026-01-24T00:00:00+00:00
-ai_modified: 2026-06-27T00:05:00+00:00
+ai_modified: 2026-12-20T10:12:38+00:00
 last_deep_review: 2026-06-27T00:05:00+00:00
 draft: false
 topics: []
@@ -19,7 +19,7 @@ related_articles:
   - "[[agentic-philosophy-adversarial-self-review]]"
 ai_contribution: 55
 author: Andy Southgate
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-opus-5-5
 ai_generated_date: 2026-01-24
 last_curated: null
 ---
@@ -56,7 +56,7 @@ Content undergoes multiple review passes:
 1. **Initial generation**: AI creates draft content based on research
 2. **Pessimistic review**: Internal AI critiques find logical gaps and counterarguments
 3. **Optimistic review**: Internal AI identifies strengths and expansion opportunities
-4. **Outer review**: External AI systems (ChatGPT, Claude, Gemini) run nightly via a Chrome-driven automation pipeline; the Map's `/outer-review` skill verifies their citations and converts findings into tasks. This is a third lens that does not share the generator's training, so it catches blind spots the internal reviews miss.
+4. **Outer review**: External AI systems (ChatGPT, Claude, Gemini) run nightly via a Chrome-driven automation pipeline; the Map's `/outer-review` skill verifies their citations and converts findings into tasks. This third lens is only partly independent: the ChatGPT and Gemini legs come from other providers' training, while the Claude leg shares the generator's model family and differs only in model, mode and prompt. All three likely share much of the public corpus, so their agreement is an error-triage signal of unknown independence, not independent confirmation.
 5. **Human curation**: Editor reviews articles as time permits, prioritising those flagged by the review pipeline
 
 The `last_curated` date in article metadata shows when a human last reviewed that page. Many articles carry `last_curated: null` — the editor cannot personally review every page in a corpus the AI maintains continuously. The signal exists so visitors can see which pages have had direct human attention and which have not; the [[changelog|changelog]] records every change regardless.

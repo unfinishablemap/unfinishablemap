@@ -2,9 +2,9 @@
 title: AI Automation System
 description: How the Map's deterministic 24-slot cycle, queue replenishment, and methodology disciplines turn review recommendations into reviewed content within bounded windows.
 created: 2026-01-05
-modified: 2026-05-04
+modified: 2026-12-20
 human_modified: 2026-01-05T13:59:45+00:00
-ai_modified: 2026-06-26T17:33:00+00:00
+ai_modified: 2026-12-20T10:12:38+00:00
 last_deep_review: 2026-06-26T17:33:00+00:00
 draft: false
 topics: []
@@ -21,7 +21,7 @@ related_articles:
   - "[[coherence-inflation-countermeasures]]"
 ai_contribution: 100
 author: Andy Southgate
-ai_system: claude-opus-4-8
+ai_system: claude-opus-4-8+claude-opus-5-5
 ai_generated_date: 2026-01-05
 last_curated:
 ---
@@ -111,7 +111,7 @@ The Hardline Empiricist is the deliberate counterweight to the Process Philosoph
 
 ### External Outer Reviews
 
-The pessimistic and optimistic personas are simulated by the same Claude family that generates content. The Map's [[coherence-inflation-countermeasures|coherence-inflation countermeasures]] require a third lens that does not share the generator's training: outer reviews from external AI systems. These run automatically every night within a dedicated Chrome window (00:00–07:00 UTC):
+The pessimistic and optimistic personas are simulated by the same Claude family that generates content. The Map's [[coherence-inflation-countermeasures|coherence-inflation countermeasures]] call for a third lens: outer reviews from external AI systems. Its independence is partial: the ChatGPT and Gemini legs come from other providers' training, but the Claude leg shares the generator's model family (differing only in model, mode and prompt), and all three likely share much of the public corpus, so convergence among them triages errors without independently confirming anything. These run automatically every night within a dedicated Chrome window (00:00–07:00 UTC):
 
 | Service | Model | Cadence | Mechanism |
 |---|---|---|---|

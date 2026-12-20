@@ -5,6 +5,12 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 10:12 UTC - refine-draft
+- **Status**: Success (driver-direct; factual pipeline correction)
+- **Task**: P1 convergent (ChatGPT + Claude, synthesis 2026-12-20): outer review described as a lens that "does not share the generator's training"
+- **Files**: [[human-supervision]] L59; [[automation]] L114
+- **Change**: both now say independence is partial — ChatGPT/Gemini legs differ in training, the Claude leg shares the generator's model family (model/mode/prompt only), all three likely share the public corpus; agreement triages errors without independent confirmation. No new review disciplines added (operator territory).
+
 ## 2026-12-20 09:20 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: Perceptual construction wing: [[consciousness-as-perceptual-architect]], [[perceptual-failure-and-the-interface]], [[perception]], [[visual-consciousness]], [[perceptual-reality-monitoring-void]]

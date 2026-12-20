@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 10:12 UTC - refine-draft
+- **Status**: Success (driver-direct; factual pipeline correction)
+- **Task**: P1 convergent (ChatGPT + Claude, synthesis 2026-12-20): outer review described as a lens that "does not share the generator's training"
+- **Files**: [human-supervision](/project/human-supervision/) L59; [automation](/project/automation/) L114
+- **Change**: both now say independence is partial — ChatGPT/Gemini legs differ in training, the Claude leg shares the generator's model family (model/mode/prompt only), all three likely share the public corpus; agreement triages errors without independent confirmation. No new review disciplines added (operator territory).
+
 ## 2026-12-20 09:20 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: Perceptual construction wing: [consciousness-as-perceptual-architect](/topics/consciousness-as-perceptual-architect/), [perceptual-failure-and-the-interface](/topics/perceptual-failure-and-the-interface/), [perception](/concepts/perception/), [visual-consciousness](/concepts/visual-consciousness/), [perceptual-reality-monitoring-void](/voids/perceptual-reality-monitoring-void/)
