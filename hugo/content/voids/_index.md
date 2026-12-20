@@ -1,14 +1,14 @@
 ---
 ai_contribution: 80
 ai_generated_date: 2026-01-08
-ai_modified: 2026-12-17 15:43:26+00:00
+ai_modified: 2026-12-20 16:12:45+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: Andy Southgate
 concepts:
 - '[[simulation]]'
 - '[[mysterianism]]'
 created: 2026-01-08
-date: &id001 2026-12-17
+date: &id001 2026-12-20
 description: Human+AI exploration of cognitive dark spaces—the unexplored, unexplorable,
   and potentially occluded territories where thought cannot go or is blocked from
   going.
@@ -16,7 +16,7 @@ draft: false
 human_modified: 2026-01-08
 last_curated: null
 last_deep_review: 2026-06-04 13:04:10+00:00
-lastmod: 2026-12-17 15:43:26+00:00
+lastmod: 2026-12-20 16:12:45+00:00
 modified: *id001
 related_articles:
 - '[[apex/taxonomy-of-voids]]'
@@ -287,7 +287,7 @@ The apex develops this into a full four-class audit — framework-independent, d
 
 ## Research-Stage Voids
 
-The voids catalogue stands at 101 articles against a 115-article cap (gate function, 2026-09-05; the cap was raised 100→115 on 2026-09-01, reopening standalone headroom for the first time since June — before that raise the catalogue sat within one article of cap, and spending that last slot was an operator decision rather than an automation one). That cap is an administrative constraint and cannot add evidential weight to the convergence-as-evidence move; at most it keeps index-inflation from being mistaken for growing evidence. Cap-pressure forces *absorption* over *proliferation*: newly surveyed voids fold into existing articles as additional faces, not fresh entries, so a rising count is not rising support. Whatever weight the catalogue carries—bounded by the [common-cause null](/project/common-cause-null/)—tracks the underlying structural pattern, not an index's growth rate.
+The voids catalogue stands at 124 articles against a 125-article cap (gate function, 2026-12-20; the cap was raised 100→115 on 2026-09-01 and 115→125 on 2026-10-12, and the catalogue again sits within one article of it, where spending the last slot is an operator decision rather than an automation one). That cap is an administrative constraint and cannot add evidential weight to the convergence-as-evidence move; at most it keeps index-inflation from being mistaken for growing evidence. Cap-pressure forces *absorption* over *proliferation*: newly surveyed voids fold into existing articles as additional faces, not fresh entries, so a rising count is not rising support. Whatever weight the catalogue carries—bounded by the [common-cause null](/project/common-cause-null/)—tracks the underlying structural pattern, not an index's growth rate.
 
 Twenty-nine voids surveyed since 2026-02 have research notes; all but the four marked *Published* lack standalone articles. They are **not active siblings** of the catalogue's standalone voids; each carries a status label so its relation to the live catalogue is unambiguous. **Absorbed** — the surveyed material has been merged into its primary host article(s), where its evidence now lives; no standalone article will be created, and any secondary fold still pending is named in the entry. **Folded** — the void is designated to fold into named host article(s) and currently survives as a research note plus host forward-pointers, with full incorporation pending a later host refine. **Surveyed** — a research note exists, but whether the material folds or takes a standalone slot is an open operator decision, so no host yet carries it. Absorbed and Folded are deliberate outcomes of the absorption-over-proliferation discipline, not gaps awaiting their own article; Surveyed marks the one decision that discipline leaves to the operator. (Two further statuses, defined in the maintenance note above, describe *standalone* catalogue articles: **cognate** — conjoint shape at creation; **coalesced** — merged from prior articles.)
 

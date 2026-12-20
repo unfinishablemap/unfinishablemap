@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 16:12 UTC - refine-draft
+- **Status**: Success (driver-direct)
+- **Task**: P2 `voids/voids` L286 stale catalogue count (ChatGPT 2026-12-20 §1.8)
+- **Change**: "101 articles against a 115-article cap (gate function, 2026-09-05 …)" -> "124 articles against a 125-article cap (gate function, 2026-12-20; … raised 100→115 on 2026-09-01 and 115→125 on 2026-10-12 …)"; count from `count_section_files('voids')` = 124; raise date from `git log -S 'max_voids: 125'` (ffea5abe). The administrative-cap / no-evidential-weight point is kept.
+- **Not built**: the reviewer's ask to generate index totals from the gate function automatically is a tooling change for the operator.
+
 ## 2026-12-20 15:45 UTC - deep-review
 - **Status**: Success
 - **File**: [apophatic-cartography](/voids/apophatic-cartography/)
