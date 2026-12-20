@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-11-24 08:40:13+00:00
+ai_modified: 2026-12-20 12:46:48+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -24,7 +24,7 @@ concepts:
 - '[[quantum-completeness]]'
 - '[[von-neumann-wigner-interpretation]]'
 created: 2026-01-22
-date: &id001 2026-11-16
+date: &id001 2026-12-20
 description: Henry Stapp proposes that mental effort acts through the quantum Zeno
   effect, with rapid attention holding neural patterns against decay—a route for mind-matter
   interaction.
@@ -32,7 +32,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 22:55:04+00:00
-lastmod: 2026-11-24 08:40:13+00:00
+lastmod: 2026-12-20 12:46:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -91,7 +91,7 @@ The clinical data is compatible with both the quantum interpretation and classic
 
 The [attention as interface hypothesis](/concepts/attention-as-interface/) extends Stapp's framework. The core claim: attention functions as the *interface layer* between consciousness and neural systems.
 
-**Unified attention-motor substrate**: Rizzolatti's premotor theory of attention (PMTA) demonstrates that attention and motor planning share neural substrates—there is no independent attention system. Preparing an eye movement to location X improves visual processing at X; attention *is* motor preparation. This unification matters: if Stapp's Zeno mechanism works for attention, it should work identically for motor selection. The [attention-as-interface](/concepts/attention-as-interface/) develops this convergence in detail, though willed attention's frontal-theta and coherence signatures remain untested for willed action, and no latency match holds either.
+**Attention-motor substrate**: Rizzolatti's premotor theory of attention (PMTA) holds that attention and motor planning share neural substrates. It is contested: 2020–2021 studies dissociate covert, especially endogenous, attention from saccade planning (Casteau & Smith 2020), and willed attention is the mode at issue. If PMTA holds, Stapp's mechanism should work identically for motor selection. The [attention-as-interface](/concepts/attention-as-interface/) develops this convergence in detail, though willed attention's frontal-theta and coherence signatures remain untested for willed action, and no latency match holds either.
 
 **Bandwidth limitation**: Conscious behavioural throughput measures roughly 10 bits/second (Zheng & Meister, 2025)—a 100-million-fold reduction from the brain's sensory processing rate. This figure captures what conscious agents *do*, not what phenomenal attention processes internally; the actual bandwidth of phenomenal attention remains unknown. The vast gap fits consciousness operating at policy level (goals, strategies) rather than micromanaging neurons—though low bandwidth is by itself neutral between a coarse-grained quantum selector and a coarse-grained epiphenomenal monitor. This policy-level operation aligns with [adaptive computational depth](/concepts/adaptive-computational-depth/): consciousness allocates detail where it attends, operating as a coarse-grained selector rather than a quantum-by-quantum controller.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-19 17:13:49+00:00
+ai_modified: 2026-12-20 12:46:48+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -24,14 +24,14 @@ concepts:
 - '[[illusionism]]'
 - '[[mental-causation-and-downward-causation]]'
 created: 2026-01-18
-date: &id001 2026-11-25
+date: &id001 2026-12-20
 description: Motor control and attention share neural substrates; dopamine marks salience
   and sets thresholds. Where conscious selection could enter, and how, stays open.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 20:49:10+00:00
-lastmod: 2026-12-19 17:13:49+00:00
+lastmod: 2026-12-20 12:46:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -58,9 +58,9 @@ The unification has empirical support: willed attention carries more frontal the
 
 Giacomo Rizzolatti's premotor theory of attention (PMTA) challenges the assumption that attention and motor control are separate systems. The core claim: "Selective attention and movement planning use the same neural substrates and there is no independent attention system."
 
-Evidence: the same fronto-parietal networks activate during spatial attention shifts and motor preparation. Preparing an eye movement to location X improves visual processing at X—attention *is* the motor preparation. Microstimulation of motor regions enhances visual processing at the target location, and attempts to identify attention regions independent of motor planning consistently fail.
+Evidence: the same fronto-parietal networks activate during attention shifts and motor preparation; preparing an eye movement to X, or microstimulating motor regions, improves processing at X. The theory is contested: 2020–2021 studies dissociate covert, especially endogenous, attention from saccade planning (Casteau & Smith 2020; Li, Hanning & Carrasco 2021), and the Map locates the conscious contribution in willed attention. The convergence below depends on PMTA.
 
-PMTA's proponents (Rizzolatti and colleagues) do not endorse dualist interpretations—the Map's extension is an application of their empirical findings, not a consequence they would accept.
+Rizzolatti and colleagues would not accept the Map's dualist extension.
 
 ### The Attention-Motor Parallel
 
@@ -198,7 +198,7 @@ The zombie reformulation sharpens the challenge: a zombie would show the same wi
 
 ### Dualism
 
-The attention-motor unification supports the [Dualism](/tenets/#dualism) tenet. The dissociation between intention (parietal) and execution (premotor) suggests something contributes to intention that is not identical to motor execution machinery. Both willed attention and willed action feel like *you* doing something, suggesting a common agent behind both.
+A surviving attention-motor unification would support the [Dualism](/tenets/#dualism) tenet. The dissociation between intention (parietal) and execution (premotor) suggests something contributes to intention that is not identical to motor execution machinery. Both willed attention and willed action feel like *you* doing something, suggesting a common agent behind both.
 
 ### Minimal Quantum Interaction
 

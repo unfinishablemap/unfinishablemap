@@ -5,6 +5,16 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 12:47 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/motor-selection]] (secondary: [[concepts/stapp-quantum-mind]], [[concepts/attention-as-interface]], [[apex/attention-as-causal-bridge]], [[apex/phenomenology-mechanism-bridge]])
+- **Original score**: n/a (targeted calibration task from reviews/outer-review-2026-12-20-gemini-4-neon.md)
+- **Changes**: Premotor theory of attention recast from settled fact to contested hypothesis across the five files, each with a one-clause 2020–2021 dissociation note (covert, especially endogenous, attention vs saccade planning; Casteau & Smith 2020, plus Li, Hanning & Carrasco 2021 on motor-selection) and the attention-motor convergence made explicitly conditional on PMTA. motor-selection: deleted "consistently fail", dropped "attention *is* the motor preparation", L198 "unification supports" → "a surviving unification would support". stapp-quantum-mind: "demonstrates … no independent attention system … attention *is* motor preparation" → "holds"; label "Unified attention-motor substrate" → "Attention-motor substrate". attention-as-interface: "provides striking support" → "holds"; effort-identity sentence conditioned on PMTA. attention-as-causal-bridge: "stands regardless" → "is conditional … If the theory survives". phenomenology-mechanism-bridge: "shows" → "posits"; "The mapping extends" → "may extend". Casteau & Smith (2020) reference entries added on the two apex pages only.
+- **Length (analyze_length)**: motor-selection 3498→3498; stapp-quantum-mind 3988→3985; attention-as-interface 3475→3475; attention-as-causal-bridge 4955→4981 (prose neutral, +26 reference entry); phenomenology-mechanism-bridge 4946→4971 (prose −1, +26 reference entry)
+- **Sources verified**: all three abstracts read at Europe PMC; Li, Hanning & Carrasco (2021) quotations "covert spatial attention is not the consequence of oculomotor planning" and "different neuronal populations within each area subserve each type of attention" confirmed verbatim in the article Highlights (PMC8552810), not quoted on the pages; the same Highlights say the brain areas are "partially overlapping".
+- **Engagement**: Rizzolatti/PMTA: Mode Three-style recalibration (the Map's use of PMTA is now marked as dependent on a contested empirical hypothesis; no refutation claimed).
+- **Published**: yes
+
 ## 2026-12-20 12:15 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/self-opacity]]

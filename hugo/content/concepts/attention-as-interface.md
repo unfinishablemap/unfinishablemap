@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-12 00:38:04+00:00
+ai_modified: 2026-12-20 12:46:48+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -46,7 +46,7 @@ concepts:
 - '[[content-specificity-of-mental-causation]]'
 - '[[interface-friction]]'
 created: 2026-01-14
-date: &id001 2026-12-12
+date: &id001 2026-12-20
 description: 'The hypothesis that consciousness acts on the brain through phenomenal
   attention: the phenomenal/computational distinction, evidence, and what would falsify
   it.'
@@ -54,7 +54,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 22:56:09+00:00
-lastmod: 2026-12-12 00:38:04+00:00
+lastmod: 2026-12-20 12:46:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -160,13 +160,13 @@ The [phenomenology of effort](/concepts/mental-effort/) becomes clearer with the
 
 ## Motor Selection Convergence
 
-Rizzolatti's premotor theory of attention (PMTA) provides striking support: selective attention and movement planning use the same neural substrates. Preparing an eye movement to a location improves visual processing there—attention *is* motor preparation.
+Rizzolatti's premotor theory of attention (PMTA) holds that attention and movement planning share neural substrates. 2020–2021 studies contest it, dissociating covert attention, especially endogenous, from saccade planning (Casteau & Smith 2020), and the Map's willed mode is endogenous.
 
 Cisek's affordance competition hypothesis describes the architecture: sensory input specifies multiple potential actions competing within neural populations; decision occurs when one reaches threshold. Thura and Cisek (2014) found that ~280ms before movement onset, the selected target peaks while alternatives are suppressed. A ~300ms attentional latency is often set beside it, but that figure comes from cued orienting, counts forward from a cue in humans rather than back from movement in monkeys, and willed deployment lags cued deployment by hundreds of milliseconds, so there is no shared timeline.
 
-The [dopamine system](/topics/dopamine-and-the-unified-interface/) illuminates further. A 2024 *Nature* study showed mice with impaired phasic dopamine release still move spontaneously but lose reward-oriented vigour—dopamine dynamics modulate the *decision threshold*, not raw motor capacity. This suggests a layered architecture: neural computation generates competing options, dopamine sets threshold sensitivity, and—on the Map's reading—willed attention participates in threshold selection. The rival reading needs no such addition: classical models of top-down attentional control plus dopaminergic threshold-setting already determine which option crosses the line, with the felt effort of willing a phenomenal accompaniment rather than a causal contributor. What the data establish is the layered threshold architecture; that phenomenal attention is doing selective work within it is the interface hypothesis's interpretation, not a result the study isolates.
+A 2024 *Nature* [dopamine](/topics/dopamine-and-the-unified-interface/) study showed mice with impaired phasic dopamine release still move spontaneously but lose reward-oriented vigour—dopamine dynamics modulate the *decision threshold*, not raw motor capacity. This suggests a layered architecture: neural computation generates competing options, dopamine sets threshold sensitivity, and—on the Map's reading—willed attention participates in threshold selection. The rival reading needs no such addition: classical models of top-down attentional control plus dopaminergic threshold-setting already determine which option crosses the line, with the felt effort of willing a phenomenal accompaniment rather than a causal contributor. What the data establish is the layered threshold architecture; that phenomenal attention is doing selective work within it is the interface hypothesis's interpretation, not a result the study isolates.
 
-Willed attention and willed action feel like the same effort because they may *be* the same effort—consciousness operating through a single selection mechanism. See [motor-selection](/concepts/motor-selection/) for the full treatment.
+Willed attention and willed action feel like the same effort because they may *be* the same effort—one selection mechanism, if PMTA survives. See [motor-selection](/concepts/motor-selection/) for the full treatment.
 
 ## Candidate Selection Sites
 

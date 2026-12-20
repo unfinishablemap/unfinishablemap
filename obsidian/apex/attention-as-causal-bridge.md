@@ -2,9 +2,9 @@
 title: "Attention as the Causal Bridge"
 description: "How might consciousness act on matter? The Map's proposal: through attention, a bandwidth-limited selection interface where mind biases quantum indeterminacy in neural systems."
 created: 2026-02-14
-modified: 2026-10-25
+modified: 2026-12-20
 human_modified: null
-ai_modified: 2026-10-25T14:15:23+00:00
+ai_modified: 2026-12-20T12:46:48+00:00
 last_deep_review: 2026-07-19T11:21:21+00:00
 draft: false
 topics:
@@ -76,7 +76,7 @@ The Map's interpretation: consciousness and attention are ontologically distinct
 
 That frontal localisation is contested. Whether prefrontal activity tracks consciousness or only the machinery of reporting it remains open in the [[neural-correlates-of-consciousness|neural-correlates literature]], and these markers read equally as executive registration of a self-initiated selection rather than as a non-physical contributor entering.
 
-The willed mode is where the Map locates the candidate conscious contribution. Its timing has been read as shared with motor selection, but the numbers are not commensurable: Thura and Cisek's (2014) ~280ms commitment point counts back from movement onset in monkeys choosing reaches; the ~300ms often paired with it is the cued-orienting optimum in studies Müller and Rabbitt (1989) summarise; and willed deployment lags cued deployment by hundreds of milliseconds, behind a theta marker that begins ~500ms post-cue (Rajan et al. 2019). A common zero-point in one species would make the comparison testable. The architectural case stands regardless: [[attention-and-the-consciousness-interface|Rizzolatti's premotor theory]] gives attending and preparing to act shared substrates, and Fine and Hayden (2022) call all prefrontal cortex premotor. One interface may serve thought and action alike, on the anatomy rather than the clock.
+The Map locates the candidate conscious contribution in the willed mode, whose timing was read as shared with motor selection, but the numbers are incommensurable: Thura and Cisek's (2014) ~280ms commitment counts back from movement onset in monkeys; the ~300ms paired with it is a cued-orienting optimum Müller and Rabbitt (1989) summarise; and willed deployment lags cued by hundreds of milliseconds, behind a theta marker beginning ~500ms post-cue (Rajan et al. 2019). A common zero-point in one species would make it testable. The architectural case is conditional: [[attention-and-the-consciousness-interface|Rizzolatti's premotor theory]] posits shared substrates for attention and motor preparation, but 2020–2021 studies dissociate covert, especially endogenous, attention from saccade planning (Casteau & Smith 2020). If the theory survives, with Fine and Hayden (2022) deeming all prefrontal cortex premotor, one interface may serve thought and action alike.
 
 ## Why Effort Matters
 
@@ -193,6 +193,7 @@ The empirical strands (the dissociations, willed-mode markers, dopamine and stim
 ## References
 
 1. Cai, X., Liu, C., et al. (2024). Dopamine dynamics are dispensable for movement but promote reward responses. *Nature*, 635, 406-414. https://doi.org/10.1038/s41586-024-08038-z
+1. Casteau, S. & Smith, D.T. (2020). Covert attention beyond the range of eye-movements: Evidence for a dissociation between exogenous and endogenous orienting. *Cortex*, 122, 170-186.
 1. Dang, J., et al. (2025). Revisiting ego depletion: Evidence from multi-lab collaborations. *Journal of Pacific Rim Psychology*, 19. https://doi.org/10.1177/18344909251386084
 1. Desmurget, M., et al. (2009). Movement intention after parietal cortex stimulation in humans. *Science*, 324(5928), 811-813.
 1. Fazekas, P. & Nanay, B. (2021). Attention is amplification, not selection. *The British Journal for the Philosophy of Science*, 72(1), 299-324. https://doi.org/10.1093/bjps/axy065

@@ -2,9 +2,9 @@
 title: "The Phenomenology-Mechanism Bridge"
 description: "A four-level argument from phenomenology through neural architecture and quantum selection to metaphysical agency — three levels each described in its own discipline, one a candidate mechanism."
 created: 2026-03-20
-modified: 2026-12-05
+modified: 2026-12-20
 human_modified: null
-ai_modified: 2026-12-05T10:10:41+00:00
+ai_modified: 2026-12-20T12:46:48+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -99,7 +99,7 @@ Paul Cisek's [[motor-selection|affordance competition]] hypothesis describes the
 
 This architecture maps directly onto the phenomenology. The felt openness of deliberation corresponds to parallel encoding of competing action plans; the effort of choosing, to biasing the competition; the settling when one alternative becomes actual, to threshold-crossing. Motor neuroscience and philosophy reached this structure independently.
 
-The mapping extends to attention. Rizzolatti's premotor theory shows attention and motor planning share neural substrates: preparing an eye movement to a location improves visual processing there. Willed attention and willed motor action share phenomenology (both feel effortful when chosen) but no common timeline—~280ms motor commitment counts back from movement, and willed attention deploys hundreds of milliseconds later than cued; the frontal-theta and coherence signatures are measured for attention only — suggesting, not establishing, one selection system for perceiving and acting.
+The mapping may extend to attention: Rizzolatti's premotor theory posits shared attention-motor substrates, but 2020–2021 studies dissociate covert, especially endogenous, attention from saccade planning (Casteau & Smith 2020). Willed attention and willed motor action share phenomenology (both feel effortful when chosen) but no common timeline—~280ms motor commitment counts back from movement, and willed attention deploys hundreds of milliseconds later than cued; the frontal-theta and coherence signatures are measured for attention only—suggesting, not establishing, one selection system for perceiving and acting.
 
 A crucial finding: mice whose fast, spike-evoked dopamine transients were abolished by a dopamine-neuron-specific RIM knockout — baseline dopamine persisting — still moved spontaneously, but initiated fewer trials and pursued reward with less vigour (Cai et al. 2024). The paper's own controls fix the limit of the result: depletion or receptor blockade *did* disrupt movement initiation, so baseline dopamine is not dispensable for moving. What the fast dynamics contribute is reward-oriented drive and threshold modulation, not the selection of which option is taken. A three-layer structure emerges: neural computation generates options, dopamine marks salience and sets thresholds, and something selects — on the Map's reading, consciousness, at exactly the point where the phenomenology says selection occurs. The architecture fits that reading without forcing it: basal-ganglia competition is itself a classical selector, and a classical accumulator leaves no open outcome for consciousness to settle unless a sub-classical source supplies one.
 
@@ -222,3 +222,4 @@ This synthesis traces a chain through:
 29. Southgate, A. & Oquatre-six, C. (2026-03-20). Volitional Control. *The Unfinishable Map*. https://unfinishablemap.org/topics/volitional-control/
 30. Stapp, H.P. (2000). The importance of quantum decoherence in brain processes. arXiv:quant-ph/0010029. https://arxiv.org/abs/quant-ph/0010029
 31. Georgiev, D.D. (2015). Monte Carlo simulation of quantum Zeno effect in the brain. *International Journal of Modern Physics B*, 29(7), 1550039. https://doi.org/10.1142/S0217979215500393
+32. Casteau, S. & Smith, D.T. (2020). Covert attention beyond the range of eye-movements: Evidence for a dissociation between exogenous and endogenous orienting. *Cortex*, 122, 170-186.
