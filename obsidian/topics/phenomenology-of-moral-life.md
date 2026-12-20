@@ -4,7 +4,7 @@ description: "The full arc of moral consciousness—from the pre-reflective stri
 created: 2026-02-08
 modified: 2026-10-22
 human_modified:
-ai_modified: 2026-10-22T12:17:00+00:00
+ai_modified: 2026-12-20T19:42:25.709009+00:00
 draft: false
 topics:
   - "[[moral-implications-of-genuine-agency]]"
@@ -50,11 +50,22 @@ last_deep_review: 2026-10-22T12:17:00+00:00
 coalesced_from:
   - "/topics/phenomenology-of-moral-experience/"
   - "/topics/phenomenology-of-moral-deliberation/"
+embedded_videos:
+  - id: 5nKQhFTEAyA
+    url: https://www.youtube-nocookie.com/embed/5nKQhFTEAyA
+    embedded: 2026-12-20T19:42:25.709009+00:00
+    source: notebooklm/0251-01-phenomenology-of-moral-life
 ---
 
 Moral consciousness has a distinctive phenomenal character that unfolds across an arc: from the immediate perception that something is wrong, through the deliberative weighing of competing demands, to the felt ownership of having chosen. The Unfinishable Map holds that consciousness genuinely selects among open possibilities rather than watching predetermined outcomes unfold. If this is correct, the phenomenology of moral life is the felt character of a real causal process, and what moral experience feels like from the inside matters because that is where agency operates.
 
 This article traces the full arc. If [[topics/phenomenal-value-realism]] is correct—if intrinsic value is a feature of conscious experience itself—then the perception of wrongness is where moral facts live, and the deliberation that follows is where those facts are navigated toward action.
+
+<details class="yt-embed" data-video-id="5nKQhFTEAyA">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/5nKQhFTEAyA">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Moral Perception as Gestalt
 

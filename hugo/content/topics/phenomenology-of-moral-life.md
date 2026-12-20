@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-08
-ai_modified: 2026-10-22 12:17:00+00:00
+ai_modified: 2026-12-20 19:42:25.709009+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5
 author: null
 coalesced_from:
@@ -30,10 +30,15 @@ description: The full arc of moral consciousness—from the pre-reflective strik
   ownership of having chosen—and why this phenomenology matters for dualist accounts
   of agency.
 draft: false
+embedded_videos:
+- embedded: 2026-12-20 19:42:25.709009+00:00
+  id: 5nKQhFTEAyA
+  source: notebooklm/0251-01-phenomenology-of-moral-life
+  url: https://www.youtube-nocookie.com/embed/5nKQhFTEAyA
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-22 12:17:00+00:00
-lastmod: 2026-10-22 12:17:00+00:00
+lastmod: 2026-12-20 19:42:25.709009+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -60,6 +65,12 @@ topics:
 Moral consciousness has a distinctive phenomenal character that unfolds across an arc: from the immediate perception that something is wrong, through the deliberative weighing of competing demands, to the felt ownership of having chosen. The Unfinishable Map holds that consciousness genuinely selects among open possibilities rather than watching predetermined outcomes unfold. If this is correct, the phenomenology of moral life is the felt character of a real causal process, and what moral experience feels like from the inside matters because that is where agency operates.
 
 This article traces the full arc. If [phenomenal-value-realism](/topics/phenomenal-value-realism/) is correct—if intrinsic value is a feature of conscious experience itself—then the perception of wrongness is where moral facts live, and the deliberation that follows is where those facts are navigated toward action.
+
+<details class="yt-embed" data-video-id="5nKQhFTEAyA">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/5nKQhFTEAyA">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Moral Perception as Gestalt
 
