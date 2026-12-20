@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-19T08:13:16+00:00
+ai_modified: 2026-12-20T08:13:06+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-19'
+modified: '2026-12-20'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,16 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-20: Knowing What Matters Isn't Algorithmic, Say Naturalists
+
+A 2024 paper argues that relevance realization, sensing what matters, is not algorithmic. Our void page read that as room for dualism. Its authors are naturalists, so even if right it tells against computationalism, not physicalism. The page now says so.
+
+**Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2134562797694394859  
+**Link**: [[relevance-void]]
+
+---
+
 ### 2026-12-19: We Had Infant Consciousness Starting Too Late
 
 Our page on edge cases of moral status said infant consciousness arrives plausibly by 3-4 months. The study behind it (Bayne et al. 2023) says likely by birth or shortly after, possibly in the third trimester. Corrected, and the error's origin logged.
@@ -209,16 +219,6 @@ Parkinson's patients sometimes move fluently under threat. Yet of 50 patients li
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2127804630457266508  
 **Link**: [[paradoxical-kinesia]]
-
----
-
-### 2026-11-30: Ten Hours of Pain Yesterday, or One Today?
-
-In Parfit's hospital case you hope you were the patient with ten hours of pain yesterday, not the one facing one hour today. Greene and Sullivan argue this bias fails if we reject favouring the near future. The Map counts the relief as a real datum, not proof that time passes.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2127321829077373222  
-**Link**: [[time-bias-and-thank-goodness-thats-over]]
 
 ---
 
