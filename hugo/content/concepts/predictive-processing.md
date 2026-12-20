@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-20 21:15:09+00:00
+ai_modified: 2026-12-20 22:42:43+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -23,14 +23,14 @@ concepts:
 - '[[the-naturalisation-failure-for-content]]'
 - '[[concepts/intentionality]]'
 created: 2026-01-14
-date: &id001 2026-01-20
+date: &id001 2026-12-20
 description: 'The brain as prediction engine: hierarchical Bayesian inference, perception
   as controlled hallucination, and why this framework doesn''t solve the hard problem.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 14:19:48+00:00
-lastmod: 2026-12-20 21:15:09+00:00
+lastmod: 2026-12-20 22:42:43+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -64,7 +64,7 @@ The framework emerged from Karl Friston's Free Energy Principle—living systems
 
 Anil Seth's influential formulation: perception is a "controlled hallucination." What we experience is not the world directly but the brain's best hypothesis about the world, constrained by sensory feedback.
 
-This explains visual illusions, filled-in blind spots, and the constructive nature of perception generally—though the [reconstruction paradox](/concepts/selective-correction-and-reconstruction-paradox/) reveals that the brain does not always construct: it sometimes transmits raw, uncorrected signals to consciousness, an asymmetry that precision weighting alone does not fully explain. But that the construction is conscious goes unexplained: a weather-prediction system constructs models without experiencing anything.
+This explains visual illusions, filled-in blind spots, and the constructive nature of perception generally—though the [reconstruction paradox](/concepts/selective-correction-and-reconstruction-paradox/) reveals that the brain does not always construct: it sometimes transmits raw, uncorrected signals to consciousness, an asymmetry that precision weighting alone does not fully explain. But that the construction is conscious goes unexplained.
 
 ## Two Streams: Hohwy and Clark
 
@@ -116,7 +116,7 @@ This does not refute PP. It locates the framework precisely. PP describes neural
 
 ### Access, Not Phenomenal Consciousness
 
-Like [Global Workspace Theory](/concepts/global-workspace-theory/), PP at best explains access consciousness—how information becomes globally available for reasoning and action—while leaving phenomenal consciousness untouched.
+On the Map's reading, like [Global Workspace Theory](/concepts/global-workspace-theory/), PP at best explains access consciousness—how information becomes globally available for reasoning and action—while leaving phenomenal consciousness untouched.
 
 ## The Illusionist Challenge
 

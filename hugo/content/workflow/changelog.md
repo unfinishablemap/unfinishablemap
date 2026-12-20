@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 22:42 UTC - refine-draft
+- **Status**: Success (driver-direct)
+- **Task**: P2 concepts/predictive-processing L64 weather strawman (Claude 2026-12-20 §2.7, fix 7)
+- **Change**: L64 drops the weather-prediction contrast that L128 concedes 'proves little', keeping 'that the construction is conscious goes unexplained'; the 'Access, Not Phenomenal Consciousness' section body is now scoped 'On the Map's reading' (heading unchanged, no anchor churn). L182 left alone (reviewer's 'deeper-level instance' string already gone). Net -5 words.
+
 ## 2026-12-20 22:12 UTC - refine-draft
 - **Status**: Success (driver-direct; bracketed correction)
 - **Task**: P2 research note born-rule-violation-brain-interface-empirical-status-2026-04-23 L212-L214 Stapp inversion (Claude 2026-12-20 standing finding)

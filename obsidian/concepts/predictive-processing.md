@@ -2,9 +2,9 @@
 title: "Predictive Processing"
 description: "The brain as prediction engine: hierarchical Bayesian inference, perception as controlled hallucination, and why this framework doesn't solve the hard problem."
 created: 2026-01-14
-modified: 2026-01-20
+modified: 2026-12-20
 human_modified: null
-ai_modified: 2026-12-20T21:15:09+00:00
+ai_modified: 2026-12-20T22:42:43+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -61,7 +61,7 @@ The framework emerged from Karl Friston's Free Energy Principle—living systems
 
 Anil Seth's influential formulation: perception is a "controlled hallucination." What we experience is not the world directly but the brain's best hypothesis about the world, constrained by sensory feedback.
 
-This explains visual illusions, filled-in blind spots, and the constructive nature of perception generally—though the [[selective-correction-and-reconstruction-paradox|reconstruction paradox]] reveals that the brain does not always construct: it sometimes transmits raw, uncorrected signals to consciousness, an asymmetry that precision weighting alone does not fully explain. But that the construction is conscious goes unexplained: a weather-prediction system constructs models without experiencing anything.
+This explains visual illusions, filled-in blind spots, and the constructive nature of perception generally—though the [[selective-correction-and-reconstruction-paradox|reconstruction paradox]] reveals that the brain does not always construct: it sometimes transmits raw, uncorrected signals to consciousness, an asymmetry that precision weighting alone does not fully explain. But that the construction is conscious goes unexplained.
 
 ## Two Streams: Hohwy and Clark
 
@@ -113,7 +113,7 @@ This does not refute PP. It locates the framework precisely. PP describes neural
 
 ### Access, Not Phenomenal Consciousness
 
-Like [[global-workspace-theory|Global Workspace Theory]], PP at best explains access consciousness—how information becomes globally available for reasoning and action—while leaving phenomenal consciousness untouched.
+On the Map's reading, like [[global-workspace-theory|Global Workspace Theory]], PP at best explains access consciousness—how information becomes globally available for reasoning and action—while leaving phenomenal consciousness untouched.
 
 ## The Illusionist Challenge
 
