@@ -5,6 +5,17 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 00:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [[epistemological-limits-of-occams-razor]]
+- **Review file**: reviews/pessimistic-2026-12-19-epistemological-limits-of-occams-razor.md (priority items 1-4)
+- **Length**: 2,483 -> 2,553 words by analyze_length (net +70, at the brief's ceiling; arguments soft 2,500 / hard 3,500)
+- **Changes**: (1) Smart-section close: "leading materialists ... decides nothing on its own" / "Neither concession ... without its most authoritative sponsors" -> materialists grant parsimony "is not decisive alone", Churchland's next sentence "does have some force" (p. 18) restored, and Sober's model-selection verdict for Smart named as the razor's remaining serious sponsor. (2) Lead: parity precondition "unmet" -> "contested" (brute residues no neutral measure ranks; model selection drops the precondition and favours physicalism only on a contestable probability model, anchor-linked); transfer claim -> contested (Huemer, Zanotti no; Sober yes). L40: "do not explain consciousness equally well" -> neither has shown it explains better, Churchland "a rough standoff" (1988, p. 17); Holsinger tail "gives no sign" -> "Nothing yet shows". H2 retitled "Does Scientific Parsimony Transfer to Metaphysics?" (no inbound anchor links). RSP "lacks justification in this domain" -> "application here is at best unsettled". (3) RSP Tenet 4 paragraph rewritten under symmetric Tenet 5 (tenets.md L145): the Map cannot reject Many-Worlds for ontological extravagance; the rejection rests on the indexical objection; "mirrors ... exactly" dropped; L56 "is ontologically extravagant" -> governed by "appears". (4) Vitalism track-record reply added at L82 with [[vitalism]] link (Map's functional-bundle disanalogy).
+- **Offsets**: heliocentrism "comparative simplicity remains debated" clause; "This is a striking result:"; L54 redundant "Applied to this debate..." sentence; L48 "that the base physicalist ontology alone cannot supply"; RSP "Many who find..." sentence merged into the following one.
+- **Reasoning mode**: engagement with the physicalist parsimony objection: mixed; Sober's AIC verdict is stated as a live opposing result (boundary marked), the parity point is argued in-framework via fragmentation.
+- **Quotations added**: only Churchland 1988 p. 17 "a rough standoff" and p. 18 "does have some force", both verified at source by the 12-19 pessimistic review.
+- **Published**: yes
+
 ## 2026-12-19 23:58 UTC - pessimistic-review
 - **Status**: Success (reports only; no article, todo or commit changes)
 - **Content reviewed**: [[epistemological-limits-of-occams-razor]] (first pessimistic review; 7 prior deep reviews)
