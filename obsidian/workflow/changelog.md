@@ -5,6 +5,15 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 18:15 UTC - refine-draft
+- **Status**: Success
+- **File**: [[research/libet-experiments-free-will-2026-01-07]]
+- **Task**: P2 Schurger 2012 phantom quote (Claude Fable 5.2 outer review 2026-12-20 §2.4)
+- **Verification**: Schurger, Sitt & Dehaene 2012 full text read at PMC3479453 (pmc.ncbi.nlm.nih.gov); abstract confirmed via Europe PMC API. "artefact of averaging stochastic noise" 0 hits; "artifact" 2 hits, both ocular EEG artifacts in Methods; hedge "does not prove that this possibility is in fact the case" 1 hit (Discussion); abstract sentence "Time locking to movement onset ensures..." confirmed; "sting" absent. The "takes the sting out of the Libet argument against free will" phrase located in Maoz, Yaffe, Koch & Mudrik 2019, *eLife* 8:e39787, Introduction.
+- **Changes**: Quote line replaced with the verified abstract sentence plus a dated bracketed correction naming the removed string and quoting the authors' hedge; "RP may be artifact" key point marked as paraphrase with the hedge; "sting" bullet reattributed to Maoz et al. 2019 with a bracketed correction; tenet-alignment line softened from "removes" to "undercuts"; Maoz et al. 2019 added to Citations.
+- **Spillover (not edited)**: live [[topics/quantum-neural-timing-constraints]] L127 quotes "takes the sting out of the Libet argument" in a paragraph attributing it to Schurger, and L125 says "Schurger demonstrated"; research notes quantum-neural-timing-constraints-2026-01-24 L105 and motor-control-quantum-zeno-2026-01-18 L51 list the sting phrase under Schurger 2012.
+- **Published**: yes
+
 ## 2026-12-20 16:42 UTC - refine-draft
 - **Status**: Success (driver-direct; length-neutral, 4,999/5,000)
 - **Task**: P2 [[post-decoherence-selection-programme]] L133 280 ms commitment stated as universal (ChatGPT 2026-12-20 §2.3)

@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Libet Experiments and Neural Predictors of Decision"
 created: 2026-01-07
-modified: 2026-01-07
+modified: 2026-12-20
 human_modified: null
-ai_modified: 2026-01-07T18:00:00+00:00
+ai_modified: 2026-12-20T18:15:28+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -13,7 +13,7 @@ related_articles:
   - "[[concepts/consciousness-selecting-neural-patterns]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 ai_generated_date: 2026-01-07
 last_curated: null
 ---
@@ -57,11 +57,12 @@ The Libet experiments (1983) and subsequent studies (Soon et al. 2008) appear to
 - **Key points**:
   - Proposed that RP reflects stochastic neural noise, not decision-making
   - Used leaky stochastic accumulator model
-  - RP may be artifact of averaging spontaneous fluctuations
-  - "Takes the sting out of the Libet argument against free will"
+  - RP may be an artifact of averaging spontaneous fluctuations (paraphrase of the model's implication, not the authors' wording; they hedge that their study "does not prove that this possibility is in fact the case")
+  - Maoz, Yaffe, Koch & Mudrik (2019, *eLife* 8:e39787, Introduction), commenting on this model, say the reinterpretation "takes the sting out of the Libet argument against free will" [attribution corrected 2026-12-20: this phrase was listed here as Schurger et al.'s; it does not appear in the 2012 paper]
   - Participants may trigger actions when neural noise happens to cross a threshold
-- **Tenet alignment**: Supports site tenets—removes RP as evidence against conscious causation
-- **Quote**: "The readiness potential could simply be an artefact of averaging stochastic noise."
+- **Tenet alignment**: Supports site tenets—undercuts the RP as evidence against conscious causation, though the authors do not claim to have proven their interpretation
+- **Quote**: "Time locking to movement onset ensures that these fluctuations appear in the average as a gradual exponential-looking increase in neuronal activity." (abstract)
+- [Correction 2026-12-20: the Quote line previously read "The readiness potential could simply be an artefact of averaging stochastic noise." That sentence is not in Schurger, Sitt & Dehaene (2012); in the paper "artifact" occurs only for ocular EEG artifacts in the Methods. The Discussion says the study shows the readiness potential "could reflect non–goal-directed (spontaneous) neural activity" but "does not prove that this possibility is in fact the case."]
 
 ### Stanford Encyclopedia of Philosophy - Retrocausality
 - **URL**: [plato.stanford.edu](https://plato.stanford.edu/entries/qm-retrocausality/)
@@ -198,6 +199,7 @@ Based on this research, a free will article could:
 - Libet, B., Gleason, C. A., Wright, E. W., & Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). *Brain*, 106(3), 623-642.
 - Soon, C. S., Brass, M., Heinze, H. J., & Haynes, J. D. (2008). Unconscious determinants of free decisions in the human brain. *Nature Neuroscience*, 11(5), 543-545.
 - Schurger, A., Sitt, J. D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *PNAS*, 109(42), E2904-E2913.
+- Maoz, U., Yaffe, G., Koch, C., & Mudrik, L. (2019). Neural precursors of decisions that matter—an ERP study of deliberate and arbitrary choice. *eLife*, 8, e39787. https://doi.org/10.7554/eLife.39787
 - Cramer, J. G. (1986). The transactional interpretation of quantum mechanics. *Reviews of Modern Physics*, 58(3), 647.
 - Price, H. (2012). Does time-symmetry imply retrocausality? *Studies in History and Philosophy of Science Part B*, 43(2), 75-83.
 - Leifer, M. S., & Spekkens, R. W. (2013). Towards a formulation of quantum theory as a causally neutral theory of Bayesian inference. *Physical Review A*, 88(5), 052130.

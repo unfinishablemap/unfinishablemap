@@ -9813,16 +9813,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: host 3,134/4,000 by analyze_length at 03:5xZ (gate `>=`). The note's fold is +285 (171 prose + 114 references); the pending 2026-12-12 P3 refine on L63/L146/L148 books +97 more. Aim lower: drop the ADHD clause (~−40) and keep references to the papers actually cited, target ≤ +220.
 - **Notes**: Use the research note's Fold plan, exact insertion text and writer guards. Anchor (count 1 at 03:5xZ): "you are conscious, but not conscious *of* being conscious in the relevant monitoring sense." — insert the new §Phase One paragraph after it ("Not every departure is unwilled." … closing on [P-A4](/positions/agency-and-will/#p-a4)). The anchors do not overlap the pending 12-12 refine; either order is fine, but re-grep every anchor first. Quote "dissociable" from the PUBLISHED abstract (the PMC manuscript words it differently); keep the body's hedge "sometimes (although not always)"; Seli et al. 2017: intention and meta-awareness are separate dimensions, deliberate episodes can also lose meta-awareness (do NOT repeat the harvest's claim that noticing belongs to unintentional wandering only); Kane et al. 2021 suspect intentionality probes are bias-prone. Do not use the motivation mediator (did not replicate, Anderson et al. 2020); do not describe Christoff et al. 2018's argument (unverified); no meditation claims. The findings concern REPORTED intention and its correlates and show nothing about whether felt authorship does causal work ([P-A4](/positions/agency-and-will/#p-a4)). Do not enlist the authors for dualism; never concede epiphenomenalism; Tenet 5 binds either side. No "This is not X. It is Y."; no "load-bearing". ai_modified from `date -u`; append your own actual model id to ai_system only if ABSENT anywhere in the string. Changelog; sync; grep the hugo copy.
 
-### P2: `apex/post-decoherence-selection-programme` L133 states "The commitment point occurs roughly 280 milliseconds before movement onset" without saying it is a task-specific monkey result; `apex/attention-as-causal-bridge` L79 already carries that qualification
-- **Type**: refine-draft
-- **File**: obsidian/apex/post-decoherence-selection-programme.md
-- **Status**: pending
-- **Source**: outer-review 2026-12-20 (ChatGPT 5.6 Sol Pro full-site audit §2.3, improvement 6); OLD grep-verified 05:4xZ
-- **Generated**: 2026-12-20
-- **Review file**: `reviews/outer-review-2026-12-20-chatgpt-5-6-sol-pro.md`
-- **Headroom**: 4,999/5,000 by analyze_length at 05:4xZ (apex hard 5,000, gate `>=`): headroom 0. STRICTLY length-neutral or negative.
-- **Notes**: OLD (count 1): "The commitment point occurs roughly 280 milliseconds before movement onset". Thura & Cisek (2014, *Neuron* 81(6)) recorded premotor and motor cortex in monkeys performing a dynamic two-choice reaching (tokens) task; the ~280 ms is that task's estimate, interpreted by the authors as commitment to a reach, not a universal commitment point. Copy the qualification `apex/attention-as-causal-bridge` L79 already uses ("counts back from movement onset in mon..."; read it in full first) and fund the words from the same paragraph. The sentence's existing caveat that the urgency-gating model is fully physicalist stays.
-
 ### P2: `research/libet-experiments-free-will-2026-01-07` L64 presents "The readiness potential could simply be an artefact of averaging stochastic noise." as a direct Schurger et al. (2012) quote; the Claude 12-20 reviewer reports it is not in the paper
 - **Type**: refine-draft
 - **File**: obsidian/research/libet-experiments-free-will-2026-01-07.md
@@ -10028,6 +10018,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-20: `apex/post-decoherence-selection-programme` L133 states "The commitment point occurs roughly 280 milliseconds before movement onset" without saying it is a task-specific monkey result; `apex/attention-as-causal-bridge` L79 already carries that qualification
+- **Type**: refine-draft
+- **File**: obsidian/apex/post-decoherence-selection-programme.md
+- **Notes**: OLD (count 1): "The commitment point occurs roughly 280 milliseconds before movement onset". Thura & Cisek (2014, *Neuron* 81(6)) recorded premotor and motor cortex in monkeys performing a dynamic two-choice reaching (tokens) task; the ~280 ms is that task's estimate, interpreted by the authors as commitment to a reach, not a universal commitment point. Copy the qualification `apex/attention-as-causal-bridge` L79 already uses ("counts back from movement onset in mon..."; read it in full first) and fund the words from the same paragraph. The sentence's existing caveat that the urgency-gating model is fully physicalist stays.
 
 ### ✓ 2026-12-20: `voids/voids` L286 still says "The voids catalogue stands at 101 articles against a 115-article cap"; the live count is 124 against a cap of 125
 - **Type**: refine-draft
