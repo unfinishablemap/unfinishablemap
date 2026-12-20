@@ -4,8 +4,8 @@ description: "Human+AI exploration of moral truths beyond our reach—where evol
 created: 2026-02-02
 modified: 2026-02-02
 human_modified: null
-ai_modified: 2026-11-12T17:08:39+00:00
-last_deep_review: 2026-07-18T19:17:24+00:00
+ai_modified: 2026-12-20T23:46:29+00:00
+last_deep_review: 2026-12-20T23:46:29+00:00
 draft: false
 topics:
   - "[[meaning-of-life]]"
@@ -57,17 +57,19 @@ The argument targets evolved intuitions about conduct. For value given in experi
 
 Beyond evolutionary distortion lies a more immediate phenomenon: ethical blindness. Research in business ethics and moral psychology reveals that people routinely fail to perceive the ethical dimensions of situations they're engaged in—not from lack of information but from features of cognitive architecture.
 
-Palazzo and colleagues define ethical blindness as the "temporary inability to see the ethical dimension of a decision at stake." It results from a "complex interplay between individual sensemaking activities and context factors." The triggers are illuminating: euphemistic language ("collateral damage" for civilian deaths), computational limits of the human mind (inability to track all stakeholders), reliance on heuristics (deferring to authority or precedent), and self-serving bias (viewing oneself as more ethical than one's actions warrant).
+Palazzo and colleagues (2012) define ethical blindness as the decision maker's "temporary inability to see the ethical dimension of a decision at stake," resulting from "a complex interplay between individual sensemaking activities and context factors." Surveying earlier accounts, they note triggers of what Tenbrunsel and Messick call "ethical fading": euphemistic language (the Map's example: "collateral damage" for civilian deaths) and, following Chugh and colleagues, the "computational limits of the human mind," which push decision makers onto simple heuristics.
 
 The philosophical import is significant. Ethical blindness is not ignorance (lacking relevant information) or akrasia (knowing the right but doing wrong). It is a failure of *[[evaluative-phenomenal-character|moral perception]]*—the ethical dimension simply doesn't register in phenomenal experience. The person behaves unethically without awareness that ethics is relevant.
 
-The debate over moral perception sharpens the point. Perceptualists hold that some individuals literally perceive moral properties while others are "perceptually lacking such that they cannot pick up on moral properties." Preston Werner's contrast between Norma (who sees cruelty as *bad* when witnessing it) and Pathos (who perceives only physical facts) is meant to show that moral perception can be present or absent, like colour vision. Pekka Väyrynen (2018) argues instead that such cases are better explained by habitual implicit inference from non-moral features. On that account Pathos fails to draw inferences Norma is trained to make, and the colour-vision analogy lapses.
+The debate over moral perception sharpens the point. Perceptualists hold that some individuals literally perceive moral properties while others are "perceptually lacking such that they cannot pick up on moral properties." Preston Werner's contrast between an ordinary observer and Pathos, who understands other minds but lacks affective empathy, both watching a cat being burned, is meant to show that moral perception can be present or absent, like colour vision. Pekka Väyrynen (2018) argues instead that such cases are better explained by habitual implicit inference from non-moral features. On that account Pathos fails to draw inferences the ordinary observer is trained to make, and the colour-vision analogy lapses.
 
-If ethical perception varies within humanity, it may be that entire categories of moral property are imperceptible to all humans. We might be collectively blind to ethical dimensions that more sophisticated moral perceivers would recognise immediately.
+Palazzo's blindness is temporary and measured against the agent's own values; extending it further is the Map's step. If ethical perception varies within humanity, it may be that entire categories of moral property are imperceptible to all humans. We might be collectively blind to ethical dimensions that more sophisticated moral perceivers would recognise immediately.
+
+A historical argument points the same way, though less far. Evan G. Williams (2015), writing explicitly for moral realists, argues inductively that "most other societies, in history and in the world today, have been unknowingly guilty of serious wrongdoing, so ours probably is too." Many past perpetrators, he suggests, acted from "horrific moral blind spots" rather than ill intent. The argument cuts both ways for the void. Those blind spots are known only because later generations saw past them, and Williams's practical conclusion is that intellectual progress should find and correct our mistakes. It supports present occlusion more than permanent closure.
 
 ## Tragic Dilemmas and Moral Residue
 
-Bernard Williams's analysis of tragic dilemmas reveals a different kind of normative limit: situations where no choice is right. Agamemnon at Aulis must sacrifice his daughter Iphigeneia or doom his army. Both options are morally catastrophic. Williams writes that "there is no need of irrational gods, to give rise to tragic situations."
+Bernard Williams's analysis of tragic dilemmas reveals a different kind of normative limit: situations where no choice is right. Agamemnon at Aulis must sacrifice his daughter Iphigeneia or doom his army. Both options are morally catastrophic.
 
 What makes these dilemmas philosophically significant is "moral residue" or "[[phenomenology-of-moral-life|moral remainder]]"—the appropriateness of guilt regardless of what one chooses. In ordinary dilemmas, choosing the right option discharges moral obligation. In tragic dilemmas, guilt persists after any choice. The agent remains torn, guilty, and tainted whatever path they take.
 
@@ -99,7 +101,7 @@ This approach accepts the normative void rather than denying it. If we cannot di
 
 What does it feel like to approach the normative void?
 
-**Moral uncertainty vs. moral blindness.** Ordinary moral uncertainty feels like lacking information—we sense there's an answer we don't have. Approaching the normative void feels different: a sense that no answer exists, or that the question itself is malformed. Williams describes the phenomenology of tragic choice: the agent remains torn, guilty, and tainted regardless of decision. This isn't uncertainty but recognised undecidability.
+**Moral uncertainty vs. moral blindness.** Ordinary moral uncertainty feels like lacking information—we sense there's an answer we don't have. Approaching the normative void feels different: a sense that no answer exists, or that the question itself is malformed. Bernard Williams describes the phenomenology of tragic choice: the agent remains torn, guilty, and tainted regardless of decision. This isn't uncertainty but recognised undecidability.
 
 **Encountering alien frameworks.** When we encounter radically different moral systems—across cultures, across history—we experience something between disagreement and incomprehension. Genuine normative voids would feel like the latter: not "they're wrong" but "I can't parse what they're claiming."
 
@@ -135,7 +137,7 @@ The normative void suggests profound humility about moral knowledge. Our ethical
 
 The normative void hypothesis would face pressure if:
 
-1. **Moral progress proved unlimited**: If history showed unbounded expansion of moral knowledge without approaching any apparent limits—if every ethical disagreement eventually resolved through rational inquiry—the case for cognitive closure would weaken.
+1. **Moral progress proved unlimited**: If history showed unbounded expansion of moral knowledge without approaching any apparent limits—if every ethical disagreement eventually resolved through rational inquiry—the case for cognitive closure would weaken. Evan Williams's induction shows why this test is hard to run: each past blind spot was eventually corrected, which counts for progress, yet the steady run of corrections suggests more remain.
 
 2. **Evolutionary debunking arguments failed**: If selection for moral truth-tracking proved more plausible than currently assumed, the gap between evolved intuitions and moral facts would narrow.
 
@@ -163,8 +165,9 @@ The normative void hypothesis would face pressure if:
 1. Street, Sharon. (2006). "A Darwinian Dilemma for Realist Theories of Value." *Philosophical Studies*, 127(1), 109-166.
 2. McGinn, Colin. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 3. McGinn, Colin. "Mysterianism Revisited." https://colinmcginn.net/mysterianism-revisited/
-4. Williams, Bernard. (1965). "Ethical Consistency." *Aristotelian Society Supplementary Volume*, 39, 103-138. Reprinted in *Problems of the Self* (Cambridge University Press, 1973), 166-186.
+4. Williams, Bernard. (1965). "Ethical Consistency." *Aristotelian Society Supplementary Volume*, 39, 103-124 (symposium with R. F. Atkinson, 103-138). Reprinted in *Problems of the Self* (Cambridge University Press, 1973), 166-186.
 5. Palazzo, Guido et al. (2012). "Ethical Blindness." *Journal of Business Ethics*, 109(3), 323-338.
-6. Werner, Preston J. (2020). "Moral Perception." *Philosophy Compass*, 15(1), e12640. The Norma/Pathos contrast case is Werner's, from "Moral Perception and the Contents of Experience," *Journal of Moral Philosophy*, 13(3), 294-317 (2016). The "perceptually lacking such that they cannot pick up on moral properties" formulation is the *Internet Encyclopedia of Philosophy* entry's statement of the perceptualist view (iep.utm.edu/moral-perception/).
+6. Werner, Preston J. (2020). "Moral Perception." *Philosophy Compass*, 15(1), e12640 (a survey; it does not use the Pathos case). The Pathos contrast case is Werner's, from "Moral Perception and the Contents of Experience," *Journal of Moral Philosophy*, 13(3), 294-317 (2016). The "perceptually lacking such that they cannot pick up on moral properties" formulation is the *Internet Encyclopedia of Philosophy* entry's statement of the perceptualist view (iep.utm.edu/moral-perception/).
 7. Caputo, John D. & Scanlon, Michael J. (2007). *Transcendence and Beyond*. Indiana University Press.
 8. Väyrynen, Pekka. (2018). "Doubts about Moral Perception." In A. Bergqvist & R. Cowan (eds.), *Evaluative Perception*, 109-128. Oxford University Press.
+9. Williams, Evan G. (2015). "The Possibility of an Ongoing Moral Catastrophe." *Ethical Theory and Moral Practice*, 18(5), 971-982.
