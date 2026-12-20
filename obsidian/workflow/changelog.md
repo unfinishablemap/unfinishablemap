@@ -5,6 +5,16 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 07:45 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-20 (full-site audit, same subject on all three legs)
+- **Coverage**: 3/3 reviewers processed (sources: chatgpt, claude, gemini)
+- **Clusters**: 5 convergent (P-Q2 quantifier 3/3; outer-review independence, Hagan "Corrected", Tenet 2 minimality as parsimony, zero-energy/conservation reply 2/3), 18 singleton tasks, 2 divergent; 9 thematic overlaps declined (different loci or defects)
+- **Tasks upgraded**: 3 (P3→P2: 0, P2→P1: 3): project/human-supervision independence, Hagan "Corrected calculations", conservation-laws Carroll/energy
+- **Tasks deduplicated**: 0
+- **Operator records**: P-Q2 HUMAN DECISION and Tenet 2 NEEDS-HUMAN recorded only (one information line added to the Tenet 2 record); no status changes
+- **Output**: [[reviews/outer-review-synthesis-2026-12-20]]
+
 ## 2026-12-20 06:54 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: Gemini 4 Neon (Deep Research), full-site hostile-referee audit, same subject as today's ChatGPT and Claude legs
