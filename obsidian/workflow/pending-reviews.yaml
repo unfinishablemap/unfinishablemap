@@ -325,3 +325,32 @@
   subject_articles:
   - topics/aesthetics-and-consciousness.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-19-claude-fable-5-2.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b273a0e-6638-83ed-9381-94cf9f90081a
+  commissioned_at: '2026-12-20T02:14:56.845347+00:00'
+  prompt_summary: 'Full-site audit: insights, weaknesses, tenet coherence (pill: 5.6
+    Pro)'
+  target_filename: outer-review-2026-12-20-chatgpt-5-6-sol-pro.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please conduct an independent, critical audit of The Unfinishable
+    Map (https://unfinishablemap.org) as a whole. The site is a philosophy-of-mind
+    project built on five tenets: dualism, minimal quantum interaction, bidirectional
+    interaction, rejection of many-worlds, and limits on Occam''s razor. Before you
+    begin, consult the changelog at https://unfinishablemap.org/workflow/changelog/
+    so you see recent edits that search indices have not yet picked up. Then: (1)
+    identify novel insights or inferences the site''s own commitments imply but it
+    has not yet stated; (2) find structural weaknesses, such as arguments that rest
+    on contested empirical claims, citations that do not say what they are cited for,
+    or overclaims relative to the evidence; (3) flag tenet-coherence problems and
+    contradictions between article clusters (for example between the quantum, free-will,
+    and voids material); (4) assess whether the site engages its strongest opponents
+    fairly. Quote the specific passages you criticise and give URLs. End your report
+    with a list of concrete potential improvements to specific articles and to the
+    site''s methodology.'
+  subject_type: site
+  subject_title: Full-site audit
+  subject_articles: []
+  subject_source: fallback:site-stale-7d
