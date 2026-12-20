@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 15:13 UTC - refine-draft
+- **Status**: Success (driver-direct; calibration)
+- **Task**: P2 `topics/free-will` "The Map's Position" item 3 (ChatGPT 2026-12-20 §2.6)
+- **Change**: item 3 "This selection reflects genuine choice grounded in the agent's reasons and values" -> "This selection is meant to express the agent's reasons and values" (states the proposal, not a result; matches L118's hedge). Item 1 "multiple possible action patterns" -> "candidate action patterns".
+- **Length**: 3,997 -> 3,995 (topics hard 4,000).
+- **Deferred**: the Claude-leg Maoz et al. (2019) clause (their "strikingly absent" RP result read as a neural-mechanism difference, not non-physical causation) — 4 words of headroom is not enough; needs a funded edit.
+
 ## 2026-12-20 13:48 UTC - refine-draft
 - **Status**: Success
 - **File**: [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/)

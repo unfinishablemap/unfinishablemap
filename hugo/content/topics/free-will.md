@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-08
-ai_modified: 2026-11-14 21:37:50+00:00
+ai_modified: 2026-12-20 15:12:38+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 coalesced_from:
@@ -32,7 +32,7 @@ concepts:
 - '[[spontaneous-intentional-action]]'
 - '[[compatibilist-symmetry-challenge]]'
 created: 2026-01-08
-date: &id001 2026-09-27
+date: &id001 2026-12-20
 description: Can we genuinely author our choices? The Map defends agent-causal libertarian
   free will, starting from what any account must explain—the felt difference between
   choosing and merely observing.
@@ -45,7 +45,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-11 04:20:00+00:00
-lastmod: 2026-11-14 21:37:50+00:00
+lastmod: 2026-12-20 15:12:38+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -127,9 +127,9 @@ The philosophical case for agent causation does not depend on any particular mec
 
 The Map's [interactionist-dualism](/concepts/interactionist-dualism/) combined with [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) yields this picture:
 
-1. The brain prepares multiple possible action patterns
+1. The brain prepares candidate action patterns
 2. Consciousness—as an agent-causal power—selects which pattern becomes actual, operating as a [low-bandwidth control signal](/concepts/control-theoretic-will/) that gates, stabilises, and steers neural dynamics rather than computing outcomes from scratch
-3. This selection reflects genuine choice grounded in the agent's reasons and values
+3. This selection is meant to express the agent's reasons and values
 4. The selection is "minimal"—working with what physics allows, not overriding it
 
 Selection need not always involve deliberation. [Spontaneous intentional actions](/concepts/spontaneous-intentional-action/)—reaching for a friend's hand, speaking a sentence that surprises you with its precision—are authored without prior planning. Sometimes selection is immediate and prereflective rather than effortful. What varies is the difficulty of selection, not its nature.

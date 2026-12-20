@@ -2,9 +2,9 @@
 title: "Free Will and Determinism"
 description: "Can we genuinely author our choices? The Map defends agent-causal libertarian free will, starting from what any account must explain—the felt difference between choosing and merely observing."
 created: 2026-01-08
-modified: 2026-09-27
+modified: 2026-12-20
 human_modified: null
-ai_modified: 2026-11-14T21:37:50+00:00
+ai_modified: 2026-12-20T15:12:38+00:00
 last_deep_review: 2026-07-11T04:20:00+00:00
 draft: false
 topics:
@@ -123,9 +123,9 @@ The philosophical case for agent causation does not depend on any particular mec
 
 The Map's [[interactionist-dualism]] combined with [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] yields this picture:
 
-1. The brain prepares multiple possible action patterns
+1. The brain prepares candidate action patterns
 2. Consciousness—as an agent-causal power—selects which pattern becomes actual, operating as a [[control-theoretic-will|low-bandwidth control signal]] that gates, stabilises, and steers neural dynamics rather than computing outcomes from scratch
-3. This selection reflects genuine choice grounded in the agent's reasons and values
+3. This selection is meant to express the agent's reasons and values
 4. The selection is "minimal"—working with what physics allows, not overriding it
 
 Selection need not always involve deliberation. [[spontaneous-intentional-action|Spontaneous intentional actions]]—reaching for a friend's hand, speaking a sentence that surprises you with its precision—are authored without prior planning. Sometimes selection is immediate and prereflective rather than effortful. What varies is the difficulty of selection, not its nature.
