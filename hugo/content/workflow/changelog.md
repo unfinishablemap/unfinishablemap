@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 10:42 UTC - refine-draft
+- **Status**: Success (driver-direct)
+- **Task**: P1 convergent (Claude + Gemini, synthesis 2026-12-20): Hagan et al. (2002) graded "Corrected calculations"
+- **Files**: [consciousness-selecting-neural-patterns](/concepts/consciousness-selecting-neural-patterns/) L104 (now "Orch OR's proponents (Hagan et al. 2002) obtained estimates eight to nine orders of magnitude longer; Tegmark disputes them.", +1 word, 3,497/3,500); [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) L64 (now "Their revised calculations, themselves disputed, yielded…")
+- **Grade**: matches tenets.md L77 (counter-estimate by Orch OR's defenders, contested). Open P3 sweep on the 'two poles' framing and the primary's L88 P3 untouched.
+
 ## 2026-12-20 10:12 UTC - refine-draft
 - **Status**: Success (driver-direct; factual pipeline correction)
 - **Task**: P1 convergent (ChatGPT + Claude, synthesis 2026-12-20): outer review described as a lens that "does not share the generator's training"

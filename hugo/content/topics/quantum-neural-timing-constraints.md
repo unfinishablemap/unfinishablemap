@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-12-19 17:13:49+00:00
+ai_modified: 2026-12-20 10:42:45+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -12,14 +12,14 @@ concepts:
 - '[[attention-as-interface]]'
 - '[[measurement-problem]]'
 created: 2026-01-24
-date: &id001 2026-12-17
+date: &id001 2026-12-20
 description: Quantum decoherence at femtoseconds, neural decisions at hundreds of
   milliseconds—a twelve-order magnitude gap. Which quantum mechanisms remain viable?
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 18:02:31+00:00
-lastmod: 2026-12-19 17:13:49+00:00
+lastmod: 2026-12-20 10:42:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -64,7 +64,7 @@ The calculation assumed standard ion channel superpositions in a thermal environ
 
 Hameroff's group challenged Tegmark's parameters (Hagan et al. 2002). They argued that Tegmark analysed a soliton hybrid rather than the Orch OR model's superposed tubulin conformations, assumed superposition separations of 24 nanometers when the theory specifies smaller distances, and used inappropriate models for charge interactions.
 
-Corrected calculations yielded decoherence times of 10⁻⁵ to 10⁻⁴ seconds—eight to nine orders of magnitude longer. A coherence time of about 100 microseconds in isolated warm microtubules is often credited to Bandyopadhyay's laboratory, but the laboratory's paper in the references below (Sahu et al. 2014) reports electromagnetically pumped self-assembly and states no coherence time. No coherence of any duration has been measured in living neural tissue.
+Their revised calculations, themselves disputed, yielded decoherence times of 10⁻⁵ to 10⁻⁴ seconds—eight to nine orders of magnitude longer. A coherence time of about 100 microseconds in isolated warm microtubules is often credited to Bandyopadhyay's laboratory, but the laboratory's paper in the references below (Sahu et al. 2014) reports electromagnetically pumped self-assembly and states no coherence time. No coherence of any duration has been measured in living neural tissue.
 
 If right, the corrected figures narrow the gap from twelve orders of magnitude to roughly three. Yet even 100 microseconds is far shorter than the 200–500ms range spanning the point of no return, motor commitment, and willed attention signatures.
 
