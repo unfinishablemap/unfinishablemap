@@ -10010,6 +10010,36 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: 3,593/4,000 by analyze_length at 06:5xZ (topics hard 4,000, gate `>=`): 406. Aim ≤ +30.
 - **Notes**: L117 OLD (count 1): "Schwartz's OCD research provides indirect support — reframing intrusive thoughts produces measurable caudate changes". Sibling grade (empirical-evidence L123): "Willed and automatic processing recruit distinct but wholly classical circuits; the OCD/PET reframing is Hebbian plasticity. No quantum step is implied." Bring L117 to that grade: the finding fits mental-causation readings but does not discriminate the Zeno model from ordinary learning. The reviewer also calls the finding "unreplicated"; empirical-evidence L78 says its caudate finding "has been replicated". Do NOT adopt either claim here without checking; the grade fix needs neither. Second, smaller locus: reference 16 (Khan et al. 2024) is listed at L208 but `grep -c Khan` in the body = 0; either cite it where the body discusses anaesthesia, with Li et al. (2025) beside it, or drop the orphan reference (net-negative).
 
+### P2: `voids/perceptual-reality-monitoring-void` L125 calls a signal-strength threshold "provably insufficient" via the Perky effect, which is what a threshold model PREDICTS (Dijkstra & Fleming 2023 propose exactly that model, uncited); L69 drops Mazor from the 2024 JoV authors
+- **Type**: refine-draft
+- **File**: obsidian/voids/perceptual-reality-monitoring-void.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-20 priority 1 (perceptual construction wing)
+- **Generated**: 2026-12-20
+- **Review file**: `reviews/optimistic-2026-12-20-perceptual-construction-wing.md`
+- **Headroom**: 335 by analyze_length at 09:2xZ (voids hard 3,000, gate `>=`); target <= +60.
+- **Notes**: Driver-grepped 09:2xZ: "provably insufficient" and "Dijkstra and Fleming" each count 1 in the obsidian file. (1) L125: re-scope to "the threshold is introspectively invisible", not "thresholds fail"; a weak real signal judged imagined is the threshold model's prediction. Cite Dijkstra, N. & Fleming, S.M. (2023), Nature Communications 14:1627 (PMC10036541; reviewer-verified) — verify at PMC before citing. (2) L69: "Dijkstra and Fleming" -> "Dijkstra, Mazor and Fleming" (2024 JoV, PMC11146086; matches the page's own reference list). (3) One clause in the falsifiability section that participants showed some global, task-level metacognitive insight (same 2024 paper). (4) L123 "expects on dualism" -> "compatible with". (5) Link `[[perceptual-failure-and-the-interface]]`. Voids support no tenet (P-V3).
+
+### P3: `concepts/perception` L76, L98 and the L112 further-reading gloss state perceptual-failure evidence at a strength `topics/perceptual-failure-and-the-interface` has since withdrawn ("fit, do not establish")
+- **Type**: refine-draft
+- **File**: obsidian/concepts/perception.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-20 priority 2
+- **Generated**: 2026-12-20
+- **Review file**: `reviews/optimistic-2026-12-20-perceptual-construction-wing.md`
+- **Headroom**: 1,828 (concepts hard 3,500).
+- **Notes**: Re-grade the three loci to the failure page's calibration (read its §on one mechanism observed four ways and the blur case "compatible with the tenet, not evidence for it"). Optional: sharpen the L66 differential prediction (voluntary contribution not fully recoverable from the prior). Add `[[perceptual-reality-monitoring-void]]` to Further Reading. Grep each OLD string `grep -c -F` = 1 before editing.
+
+### P3: `concepts/visual-consciousness` L116 (Bidirectional) and L120 (Minimal Quantum) lack the concession its own Spatial Character section makes; links neither the perceptual-architect nor the perceptual-failure page
+- **Type**: refine-draft
+- **File**: obsidian/concepts/visual-consciousness.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-20 priority 3
+- **Generated**: 2026-12-20
+- **Review file**: `reviews/optimistic-2026-12-20-perceptual-construction-wing.md`
+- **Headroom**: 1,327 (concepts hard 3,500).
+- **Notes**: Bring the two tenet paragraphs to the Spatial Character section's level of concession. Piped links on existing words: colour constancy -> `[[consciousness-as-perceptual-architect|...]]`, blur -> `[[perceptual-failure-and-the-interface|...]]`. Fold-in for any future refine of `topics/perceptual-failure-and-the-interface` (Headroom 95, links only): link its "Compensatory phenomena" passage to the void.
+
 ## Completed Tasks
 
 

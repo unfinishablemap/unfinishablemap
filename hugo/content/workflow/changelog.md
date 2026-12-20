@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 09:20 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: Perceptual construction wing: [consciousness-as-perceptual-architect](/topics/consciousness-as-perceptual-architect/), [perceptual-failure-and-the-interface](/topics/perceptual-failure-and-the-interface/), [perception](/concepts/perception/), [visual-consciousness](/concepts/visual-consciousness/), [perceptual-reality-monitoring-void](/voids/perceptual-reality-monitoring-void/)
+- **Key findings**: perceptual-failure (11-12) is the wing's calibration model; concepts/perception and visual-consciousness lag it (L76/L112/L98; L116/L120). Void L125 calls a signal-strength threshold "provably insufficient" against Dijkstra & Fleming 2023 (Nat Commun 14:1627, verified), which proposes one; void L69 author list drops Mazor (JoV 2024, verified).
+- **Output**: [optimistic-2026-12-20-perceptual-construction-wing](/reviews/optimistic-2026-12-20-perceptual-construction-wing/)
+- **Tasks**: none written (reports-only brief); ranked list of 4 in the report
+
 ## 2026-12-20 08:46 UTC - refine-draft
 - **Status**: Success
 - **File**: [parsimony-epistemology](/concepts/parsimony-epistemology/)
