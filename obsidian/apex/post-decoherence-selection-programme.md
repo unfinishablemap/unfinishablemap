@@ -1,9 +1,9 @@
 ---
 title: "The Post-Decoherence Selection Programme"
 created: 2026-03-29
-modified: 2026-09-30
+modified: 2026-12-20
 human_modified: null
-ai_modified: 2026-11-24T15:32:17+00:00
+ai_modified: 2026-12-20T16:42:37+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -130,7 +130,7 @@ Even granting that consciousness selects among post-decoherence outcomes, a scal
 
 *Self-organised criticality* provides the second stage. Neural tissue is widely proposed to operate near a critical point where perturbations of all sizes can occur, following power-law distributions, though such statistics also arise without criticality (Touboul & Destexhe 2017). At criticality, a signal at one scale has a non-negligible probability of propagating to much larger scales. The molecular signal from stochastic resonance can trigger avalanches spanning cortical columns or whole networks—bridging from molecular to network scale.
 
-*Threshold-crossing dynamics* complete the chain. In drift-diffusion models, a small bias in the accumulation rate—even one originating from a quantum-level influence—changes which option wins the race to threshold. The commitment point occurs roughly 280 milliseconds before movement onset (Thura & Cisek 2014), marking where a quantum-level bias would register—though their urgency-gated model is fully physicalist and derives that timing with no quantum input; so does [[predictive-processing-and-dualism|active inference]].
+*Threshold-crossing dynamics* complete the chain. In drift-diffusion models, a small bias in the accumulation rate—even one originating from a quantum-level influence—changes which option wins the race to threshold. In Thura and Cisek's (2014) monkey reaching task, commitment came ~280 ms before movement onset, where a quantum bias would register—though their urgency-gated model is fully physicalist and derives that timing with no quantum input; so does [[predictive-processing-and-dualism|active inference]].
 
 No single stage bridges the full twelve orders of magnitude. Each contributes a factor, and together they provide a plausible causal pathway from minimal quantum bias to macroscopic behaviour. Each stage exploits noise rather than fighting it—an architecture consistent with [[evolutionary-case-for-quantum-neural-effects|evolutionary optimisation]] of quantum neural effects.
 

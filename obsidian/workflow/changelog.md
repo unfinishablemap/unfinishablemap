@@ -5,6 +5,11 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 16:42 UTC - refine-draft
+- **Status**: Success (driver-direct; length-neutral, 4,999/5,000)
+- **Task**: P2 [[post-decoherence-selection-programme]] L133 280 ms commitment stated as universal (ChatGPT 2026-12-20 §2.3)
+- **Change**: "The commitment point occurs roughly 280 milliseconds before movement onset (Thura & Cisek 2014), marking where a quantum-level bias would register" -> "In Thura and Cisek's (2014) monkey reaching task, commitment came ~280 ms before movement onset, where a quantum bias would register"; matches [[attention-as-causal-bridge]] L79. The physicalist urgency-gating caveat is kept.
+
 ## 2026-12-20 16:12 UTC - refine-draft
 - **Status**: Success (driver-direct)
 - **Task**: P2 `voids/voids` L286 stale catalogue count (ChatGPT 2026-12-20 §1.8)

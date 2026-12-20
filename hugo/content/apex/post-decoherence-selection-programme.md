@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-29
-ai_modified: 2026-11-24 15:32:17+00:00
+ai_modified: 2026-12-20 16:42:37+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 apex_last_synthesis: 2026-07-18 21:02:00+00:00
 apex_sources:
@@ -29,7 +29,7 @@ concepts:
 - '[[contextual-selection-in-quantum-foundations]]'
 - '[[causal-consistency-constraint]]'
 created: 2026-03-29
-date: &id001 2026-09-30
+date: &id001 2026-12-20
 description: Five components of one speculative architecture—post-decoherence selection,
   quantum Darwinism, contextuality, weak measurement, stochastic amplification—constitute
   a physics research programme for consciousness acting after decoherence.
@@ -42,7 +42,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 21:02:00+00:00
-lastmod: 2026-11-24 15:32:17+00:00
+lastmod: 2026-12-20 16:42:37+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -140,7 +140,7 @@ Even granting that consciousness selects among post-decoherence outcomes, a scal
 
 *Self-organised criticality* provides the second stage. Neural tissue is widely proposed to operate near a critical point where perturbations of all sizes can occur, following power-law distributions, though such statistics also arise without criticality (Touboul & Destexhe 2017). At criticality, a signal at one scale has a non-negligible probability of propagating to much larger scales. The molecular signal from stochastic resonance can trigger avalanches spanning cortical columns or whole networks—bridging from molecular to network scale.
 
-*Threshold-crossing dynamics* complete the chain. In drift-diffusion models, a small bias in the accumulation rate—even one originating from a quantum-level influence—changes which option wins the race to threshold. The commitment point occurs roughly 280 milliseconds before movement onset (Thura & Cisek 2014), marking where a quantum-level bias would register—though their urgency-gated model is fully physicalist and derives that timing with no quantum input; so does [active inference](/topics/predictive-processing-and-dualism/).
+*Threshold-crossing dynamics* complete the chain. In drift-diffusion models, a small bias in the accumulation rate—even one originating from a quantum-level influence—changes which option wins the race to threshold. In Thura and Cisek's (2014) monkey reaching task, commitment came ~280 ms before movement onset, where a quantum bias would register—though their urgency-gated model is fully physicalist and derives that timing with no quantum input; so does [active inference](/topics/predictive-processing-and-dualism/).
 
 No single stage bridges the full twelve orders of magnitude. Each contributes a factor, and together they provide a plausible causal pathway from minimal quantum bias to macroscopic behaviour. Each stage exploits noise rather than fighting it—an architecture consistent with [evolutionary optimisation](/topics/evolutionary-case-for-quantum-neural-effects/) of quantum neural effects.
 
