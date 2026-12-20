@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 21:17 UTC - apex-evolve
+- **Status**: Complete (create)
+- **Article**: [the-predictive-processing-rival](/apex/the-predictive-processing-rival/)
+- **Task**: P2 new apex on the predictive-processing / active-inference rival (Claude Fable 5.2 outer review 2026-12-20, fix 19)
+- **Sources**: [predictive-processing](/concepts/predictive-processing/), [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/), [phenomenology-of-anticipation](/topics/phenomenology-of-anticipation/); stance modelled on [cross-modal-capability-division](/apex/cross-modal-capability-division/)
+- **Word count**: 0 → 3797 (analyze_length; apex hard 5000)
+- **Verification**: Laukkonen, Friston & Chandaria 2025 metadata + abstract read at Europe PMC API (version of record; no PMCID, not OA); ScienceDirect 403. Preprint full text (PsyArXiv daf5n v3, OSF primary file) read: "seem necessary", substrate footnote, "testable and falsifiable" verified there and marked "preprint" in the article. All quotes grep-checked against abstract/preprint or source Map pages.
+- **Stance**: epistemic field adopted; Bayesian binding contested only at equipoise (residue provenance); epistemic depth contested only as constitutive of experience. Status dated 2026-12-20 with four reasons, not inherited from the deep-review "do not re-flag" note. Active inference kept distinct from quantum selection.
+- **Reciprocal links**: [predictive-processing](/concepts/predictive-processing/) piped link on existing text (3493/3500, +0); [phenomenology-of-anticipation](/topics/phenomenology-of-anticipation/) Further Reading line (3429→3445/4000). SKIPPED [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/): 4616 ≥ 4000 hard limit.
+
 ## 2026-12-20 19:12 UTC - refine-draft
 - **Status**: Success (driver-direct; calibration)
 - **Task**: P2 [motor-control-quantum-zeno](/topics/motor-control-quantum-zeno/) L97 agent 'biasing' stated as fact (Claude 2026-12-20 §2.4)

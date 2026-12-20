@@ -4,7 +4,7 @@ description: "Protention—the forward-directed structure of present experience�
 created: 2026-02-09
 modified: 2026-12-12
 human_modified:
-ai_modified: 2026-12-12T21:44:04+00:00
+ai_modified: 2026-12-20T21:15:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -179,6 +179,7 @@ Protention supports and illuminates several of the Map's foundational commitment
 - [[non-temporal-consciousness]] — Whether the deepest level of consciousness can shed protentional structure while remaining alert
 - [[phenomenology-of-returning-attention]] — Where ordinary attentional return re-engages protentional structure after wandering
 - [[predictive-processing-and-dualism]] — The full engagement with active inference and the beautiful-loop theory of consciousness
+- [[the-predictive-processing-rival]] — The beautiful-loop rival weighed: conditions contested, shared data, what would move the Map
 
 ## References
 

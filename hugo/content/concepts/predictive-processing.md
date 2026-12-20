@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-24 08:51:38+00:00
+ai_modified: 2026-12-20 21:15:09+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 14:19:48+00:00
-lastmod: 2026-11-24 08:51:38+00:00
+lastmod: 2026-12-20 21:15:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -156,7 +156,7 @@ Alfred North Whitehead's process philosophy frames PP's relationship to consciou
 
 ## Contemplative Evidence
 
-Beyond the [contemplative challenge](#the-illusionist-challenge) above, two further observations from trained [introspection](/concepts/introspection/) bear on PP. [Focused attention practices](/concepts/meditation-and-consciousness-modes/) seem to involve voluntarily adjusting precision weighting, yet PP cannot explain why adjusting precision *feels* different. *Nirodha samāpatti* (cessation of perception and feeling) discriminates less than it seems. Reports of a kind of awareness even of the absence fit the beautiful-loop account of minimal phenomenal experience as maximal epistemic depth over a maximally simplified reality model; full cessation fits its account of binding failing to reach global coherence. Buddhist traditions themselves debate which description is right, so the evidence locates the disagreement rather than settling it.
+Beyond the [contemplative challenge](#the-illusionist-challenge) above, two further observations from trained [introspection](/concepts/introspection/) bear on PP. [Focused attention practices](/concepts/meditation-and-consciousness-modes/) seem to involve voluntarily adjusting precision weighting, yet PP cannot explain why adjusting precision *feels* different. *Nirodha samāpatti* (cessation of perception and feeling) discriminates less than it seems. Reports of a kind of awareness even of the absence fit the [beautiful-loop account](/apex/the-predictive-processing-rival/) of minimal phenomenal experience as maximal epistemic depth over a maximally simplified reality model; full cessation fits its account of binding failing to reach global coherence. Buddhist traditions themselves debate which description is right, so the evidence locates the disagreement rather than settling it.
 
 ## What Would Challenge This View?
 

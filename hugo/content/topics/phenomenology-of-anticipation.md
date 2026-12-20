@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-12-12 21:44:04+00:00
+ai_modified: 2026-12-20 21:15:09+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
 author: null
 concepts:
@@ -30,7 +30,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-24 16:30:00+00:00
-lastmod: 2026-12-12 21:44:04+00:00
+lastmod: 2026-12-20 21:15:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -183,6 +183,7 @@ Protention supports and illuminates several of the Map's foundational commitment
 - [non-temporal-consciousness](/topics/non-temporal-consciousness/) — Whether the deepest level of consciousness can shed protentional structure while remaining alert
 - [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/) — Where ordinary attentional return re-engages protentional structure after wandering
 - [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/) — The full engagement with active inference and the beautiful-loop theory of consciousness
+- [the-predictive-processing-rival](/apex/the-predictive-processing-rival/) — The beautiful-loop rival weighed: conditions contested, shared data, what would move the Map
 
 ## References
 

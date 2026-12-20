@@ -4,7 +4,7 @@ description: "The brain as prediction engine: hierarchical Bayesian inference, p
 created: 2026-01-14
 modified: 2026-01-20
 human_modified: null
-ai_modified: 2026-11-24T08:51:38+00:00
+ai_modified: 2026-12-20T21:15:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -153,7 +153,7 @@ Alfred North Whitehead's process philosophy frames PP's relationship to consciou
 
 ## Contemplative Evidence
 
-Beyond the [contemplative challenge](#the-illusionist-challenge) above, two further observations from trained [[introspection]] bear on PP. [[meditation-and-consciousness-modes|Focused attention practices]] seem to involve voluntarily adjusting precision weighting, yet PP cannot explain why adjusting precision *feels* different. *Nirodha samāpatti* (cessation of perception and feeling) discriminates less than it seems. Reports of a kind of awareness even of the absence fit the beautiful-loop account of minimal phenomenal experience as maximal epistemic depth over a maximally simplified reality model; full cessation fits its account of binding failing to reach global coherence. Buddhist traditions themselves debate which description is right, so the evidence locates the disagreement rather than settling it.
+Beyond the [contemplative challenge](#the-illusionist-challenge) above, two further observations from trained [[introspection]] bear on PP. [[meditation-and-consciousness-modes|Focused attention practices]] seem to involve voluntarily adjusting precision weighting, yet PP cannot explain why adjusting precision *feels* different. *Nirodha samāpatti* (cessation of perception and feeling) discriminates less than it seems. Reports of a kind of awareness even of the absence fit the [[the-predictive-processing-rival|beautiful-loop account]] of minimal phenomenal experience as maximal epistemic depth over a maximally simplified reality model; full cessation fits its account of binding failing to reach global coherence. Buddhist traditions themselves debate which description is right, so the evidence locates the disagreement rather than settling it.
 
 ## What Would Challenge This View?
 
