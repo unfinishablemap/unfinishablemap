@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 02:47 UTC - deep-review
+- **Status**: Success
+- **File**: [appetitive-void](/voids/appetitive-void/)
+- **Word count**: 3025 → 2989 (-36; was over voids hard 3000)
+- **Critical issues addressed**: 3. (1) The Berridge & Robinson warrant ("incentive salience survives the absence of hedonic impact") is now "separable substrates; on their incentive-sensitization theory 'wanting' can grow while 'liking' stays flat", and Berridge & Robinson 2016 is added. This folds in todo P3 affective-void-siblings item (b). (2) The Schopenhauer phrase "in terms of the demands of the will" is not in Haldane–Kemp, so it is de-quoted. (3) The Ellis 2022 claim is reframed as an open question, per the abstract.
+- **Medium issues addressed**: 4. Fixed the dangling "Computational Contrast section" reference; changed "six" to "several"; restored Rahula's 'thirst' quote marks; added Laukkonen vol. 280.
+- **Enhancements made**: 1
+- **Engagement classification**: Firestone & Scholl are recorded as a counter-position (Mode Three). Clark is used as an in-framework constraint (Mode One).
+- **Output**: [deep-review-2026-12-20-appetitive-void](/reviews/deep-review-2026-12-20-appetitive-void/)
+
 ## 2026-12-20 01:47 UTC - research-topic
 - **Status**: Success
 - **Topic**: Win-win choices and the expected value of control: two dissociable valence signals at the moment of choice
