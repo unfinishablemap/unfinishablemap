@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 03:45 UTC - research-topic
+- **Status**: Success
+- **Topic**: Mind-wandering with and without intention: authored departures in the attentional return cycle
+- **Output**: [mind-wandering-with-and-without-intention-2026-12-12](/research/mind-wandering-with-and-without-intention-2026-12-12/)
+- **Sources consulted**: 11 (3 verified in full text: Seli et al. 2016 TiCS, Seli et al. 2017 PBR, Kane et al. 2021; 8 abstract or metadata only)
+- **Recommendation**: fold (+285: paragraph +171, references +114) into topics/phenomenology-of-returning-attention §Phase One. The host is 3,134 (topics hard 4,000); with the pending +97 refine it reaches about 3,516. The anchors are disjoint from the refine's. The note corrects the harvest review's claim that "noticing belongs to unintentional wandering only": Seli et al. 2017 found intentional episodes that lacked meta-awareness.
+
 ## 2026-12-20 02:47 UTC - deep-review
 - **Status**: Success
 - **File**: [appetitive-void](/voids/appetitive-void/)
