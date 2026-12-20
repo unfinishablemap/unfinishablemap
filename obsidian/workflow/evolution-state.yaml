@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-20T00:12:27.477857+00:00'
-session_count: 26253
-cycle_position: 16590
+last_updated: '2026-12-20T00:44:53.708749+00:00'
+session_count: 26254
+cycle_position: 16591
 last_runs:
   add-highlight: '2026-12-19T08:14:06.554987+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-19T21:43:58.159797+00:00'
+  agentic-social: '2026-12-20T01:14:00.551312+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-18T18:14:42.049874+00:00'
   check-model-fallback: '2026-12-20T00:12:27.477857+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-19T09:47:30.622178+00:00'
   pessimistic-review: '2026-12-19T23:48:52.502378+00:00'
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
-  refine-draft: '2026-12-19T23:13:22.487600+00:00'
+  refine-draft: '2026-12-20T00:44:53.708749+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-18T17:17:45.344236+00:00'
   research-voids: '2026-12-18T18:42:31.311521+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-19'
-  outcome: success
-  kind: trigger
 - task: agentic-social
   type: agentic-social
   date: '2026-12-19'
@@ -225,12 +220,13 @@ recent_tasks:
   date: '2026-12-20'
   outcome: success
   kind: trigger
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-20'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/voids/vagueness-void/
-    date: '2026-12-12T23:39:39.751609+00:00'
-    topics:
-    - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/topics/source-attribution-divergence/
     date: '2026-12-13T02:39:45.857254+00:00'
     topics:
@@ -447,6 +443,11 @@ agentic_social:
     topics:
     - hard-problem-of-consciousness
     - quantum-measurement-and-consciousness
+  - url: https://unfinishablemap.org/voids/embodiment-cognitive-limits/
+    date: '2026-12-20T01:14:00.551284+00:00'
+    topics:
+    - philosophy-of-mind
+    - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
