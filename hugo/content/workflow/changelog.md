@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-20 13:13 UTC - coalesce
+- **Status**: Abandoned (no fitting redundant pair)
+- **Pool**: 863 live pages (topics 369/370, concepts 370/370, voids 124/125, sidecars excluded); 643 eligible after the 7-day age floor (119 recent) and open P0-P2 task slugs (121, word-boundary match against the 40 open P0-P2 blocks only).
+- **Screen**: outbound-wikilink Jaccard + slug-token overlap. Every pair at 0.50 or above sums to 5,000+ words against the 4,000 hard limit (e.g. `consciousness-and-counterfactual-reasoning` + `counterfactual-reasoning` 5,317; `consciousness-and-intersubjectivity` + `intersubjectivity` 5,632; `the-binding-problem` + `binding-problem` 7,382).
+- **Read and declined (fitting within ~25%)**: `concepts/phenomenal-depth` + `concepts/phenomenal-presentation` 3,047 (recorded `Versus [[phenomenal-depth]]` decline); `content-externalism` + `status-of-content`, `perception` + `visual-consciousness`, `the-cognitive-immune-system...` + `the-enteric-nervous-system...` (prior declines, pages unchanged); `topics/modal-structure-of-phenomenal-properties` (2,545) + `concepts/kripke-a-posteriori-necessity-argument` (2,391) = 4,936 (+23%): genus and species, the topic surveys the convergence of four modal arguments and Kripke is one row; merging would leave Kripke the only one of the four without its own entry (17 inbound files). The two pages do not link each other, an integration gap for a later refine. `concepts/contextual-selection-in-quantum-foundations` + `concepts/timing-gap-problem` 3,750 (different subjects: Kochen-Specker vs decoherence timing); `topics/consciousness-and-the-physics-of-information` + `concepts/physics-as-disclosure` 4,607 (different theses); `topics/phenomenology-of-cognitive-limit-types` + `concepts/epistemology-of-limit-knowledge` 4,895 (felt-quality diagnostic grid vs four warrant methods; one method overlaps).
+
 ## 2026-12-20 12:47 UTC - refine-draft
 - **Status**: Success
 - **File**: [motor-selection](/concepts/motor-selection/) (secondary: [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [attention-as-interface](/concepts/attention-as-interface/), [attention-as-causal-bridge](/apex/attention-as-causal-bridge/), [phenomenology-mechanism-bridge](/apex/phenomenology-mechanism-bridge/))
