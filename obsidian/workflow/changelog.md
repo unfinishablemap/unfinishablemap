@@ -5,6 +5,15 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 05:51 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (full-site audit; collected 05:45Z, 50,648-char body hash-verified)
+- **File**: [[reviews/outer-review-2026-12-20-chatgpt-5-6-sol-pro]]
+- **Claims verified**: 19 Map quotations grep-verified live; 1 citation lead unverified (Tononi 2004 IIT examples)
+- **High-value findings**: 6 (parsimony/voids contradiction; parsimony cumulative-physicalism ledger; free-will item-3 overclaim; "does not share the generator's training" false for the Claude leg; stale voids index count; Thura–Cisek unqualified at the post-decoherence apex)
+- **Tasks generated**: 5 (P1: 1, P2: 4), plus information-only addenda on the P1 HUMAN DECISION (P-Q2 quantifier) and the NEEDS-HUMAN Tenet 3 quantifier record
+- **Pre-empted**: normalisation law (born-preserving-causal-efficacy L95–97), AI eligibility (ai-consciousness L133), Tenet 2/5 (tenets L69), methodology items 23–34 (open NEEDS-HUMAN records)
+
 ## 2026-12-20 03:45 UTC - research-topic
 - **Status**: Success
 - **Topic**: Mind-wandering with and without intention: authored departures in the attentional return cycle

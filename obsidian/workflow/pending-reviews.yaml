@@ -331,9 +331,9 @@
   prompt_summary: 'Full-site audit: insights, weaknesses, tenet coherence (pill: 5.6
     Pro)'
   target_filename: outer-review-2026-12-20-chatgpt-5-6-sol-pro.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-20T05:47:03.218884+00:00'
   failure_reason: null
   prompt_text: 'Please conduct an independent, critical audit of The Unfinishable
     Map (https://unfinishablemap.org) as a whole. The site is a philosophy-of-mind
