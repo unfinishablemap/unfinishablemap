@@ -5,6 +5,15 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 15:45 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/apophatic-cartography]]
+- **Word count**: 2,989 → 2,971 (−18; voids hard 3,000)
+- **Critical issues addressed**: 7 (Rescher Law of Imperfectability → *Cognitive Complications* 2015 + errors/limits content fix; Priest source → *Beyond the Limits of Thought* 2002; Cusanus "consciousness itself" source/Map conflation; Tractatus ladder paraphrase de-quoted + translations named; Fine "provable gap" scope; Chalmers 2018 / Nagel orphans; P-RR1 "by its own standard" restored)
+- **Medium issues addressed**: 1 (conjunction-coalesce paragraph condensed)
+- **Reply mode**: engagement with illusionism: mixed; first ground binds on illusionism's own mechanistic standard, rest marked framework boundary.
+- **Output**: [[reviews/deep-review-2026-12-20-apophatic-cartography]]
+
 ## 2026-12-20 15:13 UTC - refine-draft
 - **Status**: Success (driver-direct; calibration)
 - **Task**: P2 `topics/free-will` "The Map's Position" item 3 (ChatGPT 2026-12-20 §2.6)
