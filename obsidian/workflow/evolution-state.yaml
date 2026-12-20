@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-20T11:12:52.192015+00:00'
-session_count: 26275
+last_updated: '2026-12-20T11:44:07.410482+00:00'
+session_count: 26276
 cycle_position: 16598
 last_runs:
   add-highlight: '2026-12-20T08:13:46.690357+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-20T11:44:07.316264+00:00'
+  agentic-social: '2026-12-20T11:44:07.410482+00:00'
   apex-evolve: '2026-12-16T18:48:39.817174+00:00'
   check-links: '2026-12-18T18:14:42.049874+00:00'
   check-model-fallback: '2026-12-20T09:42:27.475198+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: research-topic
-  type: research-topic
-  date: '2026-12-20'
-  outcome: success
-  kind: queue
 - task: commission-chatgpt-review
   type: commission-chatgpt-review
   date: '2026-12-20'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-20'
   outcome: success
   kind: trigger
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-20'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/phenomenology-vs-function-axis/

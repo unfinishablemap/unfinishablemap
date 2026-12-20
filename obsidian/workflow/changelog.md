@@ -5,6 +5,16 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-20 12:15 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/self-opacity]]
+- **Word count**: 3049 → 2978 (-71)
+- **Critical issues addressed**: 8 (Hume Appendix ×2 [P3 absorbed], Kant modal, Nisbett & Wilson framing, Panickssery direction inverted, Pronin mechanism mis-cited, Dunning-Kruger "guarantees", Gödel "consistent", Zahavi orphan)
+- **Medium issues addressed**: 3 ("load-bearing" sentence cut; 6 body-duplicate Further Reading lines cut; mine-ness gloss)
+- **Enhancements made**: 1
+- **Engagement modes**: eliminativist reply: mixed (unsupported-move identification, then boundary marking); unchanged
+- **Output**: [[reviews/deep-review-2026-12-20-self-opacity]]
+
 ## 2026-12-20 10:42 UTC - refine-draft
 - **Status**: Success (driver-direct)
 - **Task**: P1 convergent (Claude + Gemini, synthesis 2026-12-20): Hagan et al. (2002) graded "Corrected calculations"
