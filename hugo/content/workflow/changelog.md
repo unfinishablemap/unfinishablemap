@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 15:42 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate; driver delta check, no fork)
+- **Delta since last coalesce** (`0612b73e18`, 2026-12-20T13:14Z): `git diff --diff-filter=ADR` over topics, concepts, voids, apex and `archive/` shows one addition only, `apex/the-predictive-processing-rival` (apex: no cap pressure, not a merge source). 15 topics/concepts/voids pages edited; largest body-only shrink by analyze_length is 43 words (`voids/capability-division-problem`), against the 1,271-word smallest overshoot among the 11-24 overlap pairs. No pair can have come under its hard limit.
+- **Pressure**: topics 370/370, concepts 370/370, voids 124/125 (file counts excluding section indexes). Unchanged.
+- **Finding**: overlap and length-fit remain disjoint; relief has to come from /archive, /condense or a cap raise.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+
 ## 2026-12-21 15:12 UTC - refine-draft
 - **Status**: Success (driver-direct)
 - **Task**: P2 topics/quantum-measurement-and-consciousness, two loci (Gemini 4 Neon outer review 2026-12-20)
