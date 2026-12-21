@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-21T19:13:50.193112+00:00'
-session_count: 26339
+last_updated: '2026-12-21T19:42:30.898344+00:00'
+session_count: 26340
 cycle_position: 16630
 last_runs:
   add-highlight: '2026-12-21T08:14:08.871073+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-21T16:44:10.027317+00:00'
+  agentic-social: '2026-12-21T20:15:20.973722+00:00'
   apex-evolve: '2026-12-20T21:19:39.569831+00:00'
   check-links: '2026-12-20T20:13:57.926448+00:00'
   check-model-fallback: '2026-12-21T17:42:29.395336+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-21T18:19:26.438967+00:00'
   embed-videos: '2026-12-20T19:43:11.661987+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-21T13:12:36.568848+00:00'
+  harvest-research-subjects: '2026-12-21T19:42:30.898344+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-15T05:18:04.003790+00:00'
   optimistic-review: '2026-12-21T11:49:24.354460+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-21'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-21'
@@ -225,13 +220,13 @@ recent_tasks:
   date: '2026-12-21'
   outcome: success
   kind: queue
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-21'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/psychophysical-indexing-law/
-    date: '2026-12-14T19:42:23.868654+00:00'
-    topics:
-    - multi-agent-born-preservation-problem
-    - consciousness-and-the-metaphysics-of-individuation
   - url: https://unfinishablemap.org/topics/the-manipulation-argument-and-hard-incompatibilism/
     date: '2026-12-14T23:09:33.125671+00:00'
     topics:
@@ -444,6 +439,12 @@ agentic_social:
     topics:
     - hard-problem-of-consciousness
     - pragmatisms-path-to-dualism
+  - url: https://unfinishablemap.org/voids/conceptual-impossibility/
+    date: '2026-12-21T20:15:20.973697+00:00'
+    topics:
+    - phenomenology-of-cognitive-limit-types
+    - mysterianism
+    - apophatic-cartography-four-criteria
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
