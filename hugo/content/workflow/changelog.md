@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 21:15 UTC - refine-draft
+- **Status**: Success
+- **File**: [perceptual-reality-monitoring-void](/voids/perceptual-reality-monitoring-void/)
+- **Original score**: not scored (targeted fixes from `reviews/optimistic-2026-12-20-perceptual-construction-wing`; both sources read at full text: JoV 2024 via Europe PMC XML for PMC11146086, Nat Commun 2023 via nature.com)
+- **Changes**: (1) Occam paragraph rewritten: "provably insufficient" removed; Dijkstra & Fleming (2023, Nat Commun 14:1627) cited as proposing a strength-threshold ("reality threshold") rule over intermixed signals; claim relocated to the threshold and its input being introspectively invisible. The paper treats Perky as a rival hypothesis (H1) its data did not support and reconciles her result via a context-dependent threshold, so the page says a strength rule "can accommodate" Perky, not that the paper predicts it. (2) Confidence-decoupling face: author list corrected to Dijkstra, Mazor and Fleming (two loci, plus the "Dijkstra–Fleming" label in Relation to Site Perspective); "tested the discrimination case" corrected to reality monitoring in a detection task (the paradigm is grating detection); the high-confidence false-alarm increase scoped to the second experiment, as the paper reports it. (3) Falsifiability section: one clause on the paper's "global, task-level insight" (post-experiment query; uncorrelated with trial-level confidence). (4) "the Map expects on dualism" regraded to "compatible with dualism without favouring it" (physicalist sub-personal architecture predicts the same). (5) Piped link to [perceptual-failure-and-the-interface](/topics/perceptual-failure-and-the-interface/) on "Pathological windows". (6) Unrequested, forced by the new citation: Perky face "robustly replicable" replaced with "reports of it have declined (Dijkstra & Fleming 2023)", since the 2023 paper reports a steady decline of the effect. Reference added and list renumbered. Length 2,664 -> 2,768 (+104, of which ~20 is the reference entry; over the +60 target, 231 under the 3,000 gate). ai_system appended claude-fable-5-2.
+- **Residual**: the JoV frequentist confidence analyses were "inconclusive" by the authors' own statement (the no-insight conclusion rests on the Bayesian model and the qualitative pattern); the page's flat "Confidence does not distinguish imagination from reality" echoes the paper's title and was left. Sample is online Prolific participants (102 and 111 analysed); page does not state population.
+- **Published**: yes
 ## 2026-12-21 20:43 UTC - refine-draft
 - **Status**: Success
 - **File**: [the-interface-problem](/topics/the-interface-problem/)
