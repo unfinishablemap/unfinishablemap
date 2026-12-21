@@ -4,7 +4,7 @@ description: "The body shapes how consciousness engages matter without producing
 created: 2026-02-09
 modified: 2026-04-16
 human_modified:
-ai_modified: 2026-10-12T07:13:43+00:00
+ai_modified: 2026-12-21T23:14:10+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -47,7 +47,7 @@ related_articles:
   - "[[the-subject-object-distinction-as-philosophical-discovery]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-fable-5-2
 ai_generated_date: 2026-04-16
 last_curated:
 last_deep_review: 2026-07-26T18:54:52+00:00
@@ -66,7 +66,7 @@ The evidence is substantial:
 
 - **Conceptual metaphors** are grounded in bodily experience. Understanding is grasping; time moves forward; importance has weight. These are not decorative—they structure thought itself.
 - **Sensorimotor knowledge** shapes perception. As Alva Noë argues, perceiving is not passive reception but skillful bodily engagement.
-- **Motor planning and attention share neural substrates.** Rizzolatti's premotor theory of attention suggests that directing attention to a location is preparing to act toward it.
+- **Motor planning and attention may share neural substrates.** Rizzolatti's premotor theory of attention suggests that directing attention to a location is preparing to act toward it, though the theory is contested: 2020–2021 studies dissociate covert, especially endogenous, attention from saccade planning (Casteau & Smith 2020; Li, Hanning & Carrasco 2021).
 
 These findings appear to rule out a ghost-in-the-machine dualism. But they seem to leave [[tenets#^dualism|property dualism]]—the view that phenomenal experience is irreducible even though mind depends on body—largely untouched.
 
@@ -238,3 +238,5 @@ The interface reading would face serious difficulty if:
 1. Varela, F., Thompson, E., & Rosch, E. (1991). *The Embodied Mind: Cognitive Science and Human Experience*. MIT Press.
 1. Fine, J. M., & Hayden, B. Y. (2022). The whole prefrontal cortex is premotor cortex. *Philosophical Transactions of the Royal Society B*, 377(1844), 20200524.
 1. Zahavi, D. (2005). *Subjectivity and Selfhood: Investigating the First-Person Perspective*. MIT Press.
+1. Casteau, S. & Smith, D.T. (2020). Covert attention beyond the range of eye-movements: Evidence for a dissociation between exogenous and endogenous orienting. *Cortex*, 122, 170-186.
+1. Li, H.-H., Hanning, N.M., & Carrasco, M. (2021). To look or not to look: Dissociating presaccadic and covert spatial attention. *Trends in Neurosciences*, 44(8), 669-686. https://doi.org/10.1016/j.tins.2021.05.002

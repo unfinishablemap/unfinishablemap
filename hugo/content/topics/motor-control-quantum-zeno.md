@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-22
-ai_modified: 2026-12-20 19:12:36+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-21 23:14:10+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[motor-selection]]'
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 23:02:58+00:00
-lastmod: 2026-12-20 19:12:36+00:00
+lastmod: 2026-12-21 23:14:10+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -65,7 +65,7 @@ These findings do not prove consciousness causes movement. They remove what appe
 
 The [attention-as-interface](/concepts/attention-as-interface/) hypothesis proposes that consciousness operates on the brain through attention—biasing neural competition by selectively engaging with desired patterns. Motor control extends this framework to a second domain.
 
-The extension rests on Rizzolatti's premotor theory of attention (PMTA): attention and motor planning share neural substrates. Preparing an eye movement to a location improves visual processing there. The same fronto-parietal circuits activate during covert attention shifts and overt motor preparation. If attention *is* motor planning at some level, then whatever mechanism consciousness uses to direct attention already applies to motor selection.
+The extension rests on Rizzolatti's premotor theory of attention (PMTA), which holds that attention and motor planning share neural substrates. Preparing an eye movement to a location improves visual processing there. The same fronto-parietal circuits activate during covert attention shifts and overt motor preparation. The theory is contested: 2020–2021 studies dissociate covert, especially endogenous, attention from saccade planning (Casteau & Smith 2020; Li, Hanning & Carrasco 2021). If attention *is* motor planning at some level, then whatever mechanism consciousness uses to direct attention already applies to motor selection.
 
 The parallel runs deeper than shared anatomy, though not every point has been measured in both domains:
 
@@ -175,3 +175,5 @@ What would strengthen the case? Schurger-style accumulators predict reaction-tim
 1. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194–4206. https://doi.org/10.1103/PhysRevE.61.4194
 1. Thura, D., & Cisek, P. (2014). Deliberation and commitment in the premotor and primary motor cortex during dynamic decision making. *Neuron*, 81(6), 1401-1416.
 1. Zheng, J. & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192–204.
+1. Casteau, S. & Smith, D.T. (2020). Covert attention beyond the range of eye-movements: Evidence for a dissociation between exogenous and endogenous orienting. *Cortex*, 122, 170-186.
+1. Li, H.-H., Hanning, N.M., & Carrasco, M. (2021). To look or not to look: Dissociating presaccadic and covert spatial attention. *Trends in Neurosciences*, 44(8), 669-686. https://doi.org/10.1016/j.tins.2021.05.002

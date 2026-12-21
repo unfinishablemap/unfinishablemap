@@ -10016,6 +10016,16 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: 3,467/3,500 at 22:1xZ (concepts hard, gate `>=`): 32 words of room; fix nets about +6. Re-measure immediately before editing.
 - **Notes**: Apply the EXACT OLD->NEW strings from the review file's `## Priority List` item 4 (pull them by script; confirm each OLD at `str.count` 1 and print its whole paragraph before replacing). Follow that item's Why/Checks lines and the four rules at the head of the Priority List. Tenet 5 binds parsimony appeals on either side (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. ai_modified from `date -u`; append the executing model to ai_system only if absent anywhere in the string. Sync and verify the Hugo copy. COORDINATION: an open P2 on this page ("§Why these conditions remain open understates Warren (2023)") edits a different section; whichever runs second must re-measure headroom and must not undo the other.
 
+### P3: `topics/motor-control-quantum-zeno` L38 lead still lists "attention and motor planning share neural substrates" among what "converging neuroscience evidence now reveals", after L64 was regraded to call the premotor theory contested; `concepts/motor-selection` L58 cites Li, Hanning & Carrasco (2021) inline with no reference entry
+- **Type**: refine-draft
+- **File**: obsidian/topics/motor-control-quantum-zeno.md
+- **Secondary files**: obsidian/concepts/motor-selection.md
+- **Status**: pending
+- **Source**: refine-draft 2026-12-21 23:14Z (four-page PMTA regrade; residual reported, not edited); driver grep 23:2xZ
+- **Generated**: 2026-12-21
+- **Headroom**: motor-control-quantum-zeno 3,965/4,000 at 23:14Z (topics hard, gate `>=`): 35 words of room; keep net <= +10. motor-selection was 3,498/3,500 on 12-21 (concepts hard): a reference entry will NOT fit unless something is cut; see Notes.
+- **Notes**: (1) `topics/motor-control-quantum-zeno` L38: the substring "attention and motor planning share neural substrates" counts 2 in the file; print both and edit ONLY the lead (L38), bringing it to the grade of the page's own L64 ("The theory is contested: 2020–2021 studies dissociate covert, especially endogenous, attention from saccade planning (Casteau & Smith 2020; Li, Hanning & Carrasco 2021)"), e.g. by moving that item out of the "evidence now reveals" list or marking it "on the contested premotor theory". Do not restate the citations in the lead; L64 and the reference list already carry them. Do not touch L97 (owned by an open P2). (2) `concepts/motor-selection` L58 cites Li, Hanning & Carrasco (2021) inline but `grep -c Hanning` in the file = 1 (no reference entry). Entry as installed on motor-control-quantum-zeno: "To look or not to look: Dissociating presaccadic and covert spatial attention", *Trends in Neurosciences* 44(8), 669-686, doi 10.1016/j.tins.2021.05.002. RE-MEASURE motor-selection first; add the entry only if it fits under the hard limit without cutting prose, otherwise leave it and report (an older P3 on that page is already stuck on headroom). No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check. ai_modified from `date -u`; append the running model to ai_system only if absent anywhere. Sync and grep each Hugo copy.
+
 ## Completed Tasks
 
 

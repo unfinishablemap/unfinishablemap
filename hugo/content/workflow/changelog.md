@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 23:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [quantum-consciousness](/concepts/quantum-consciousness/) (+ [motor-control-quantum-zeno](/topics/motor-control-quantum-zeno/), [embodied-consciousness](/topics/embodied-consciousness/), [attention-and-the-consciousness-interface](/topics/attention-and-the-consciousness-interface/))
+- **Review**: outer-review-2026-12-20-gemini-4-neon (premotor theory of attention stated as settled)
+- **Changes**: Regraded four residual assertions of the premotor theory to match the recalibrated wording on `concepts/motor-selection` L58. quantum-consciousness L92 "unifies ... under this framework" → "The contested ... would unify ... here" (3,693 → 3,693; no cite, no reference entry — page is over its hard limit; the link target `concepts/attention-as-interface` carries Casteau & Smith 2020). motor-control-quantum-zeno L64 colon-assertion → "which holds that", plus "The theory is contested: 2020–2021 studies dissociate covert, especially endogenous, attention from saccade planning (Casteau & Smith 2020; Li, Hanning & Carrasco 2021)" and two reference entries (3,887 → 3,965 of 4,000). embodied-consciousness L69 bold bullet "share" → "may share", same contested clause and two reference entries (3,794 → 3,871 of 4,000). attention-and-the-consciousness-interface L63 "the shared substrate" → "any shared substrate" (4,518 → 4,518; no cite — over its hard limit). No named-opponent reply edited, so no reasoning-mode classification applies.
+- **Not changed**: motor-control-quantum-zeno L38 lead still lists "attention and motor planning share neural substrates" among what "converging neuroscience evidence now reveals" (out of scope by task instruction); L97 left to its own task.
+- **Published**: yes
+
 ## 2026-12-21 22:17 UTC - check-tenets
 - **Status**: Warnings
 - **Files checked**: 69 live pages edited since 2026-12-18T19:20:59Z (topics 23, concepts 20, positions 1, voids 14, apex 11), plus 12 archive diffs

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-11-13 22:21:52+00:00
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-21 23:14:10+00:00
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
 - /topics/attention-as-selection-interface/
@@ -41,7 +41,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-09 15:37:21+00:00
-lastmod: 2026-11-13 22:21:52+00:00
+lastmod: 2026-12-21 23:14:10+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -65,7 +65,7 @@ Attention and motor planning share neural substrates—directing attention *is* 
 
 Rizzolatti's premotor theory of attention (PMTA) holds that selective attention and movement planning use the same neural substrates. Preparing an eye movement to a location improves visual processing there; microstimulation of motor regions enhances processing at the target. Fine and Hayden (2022) extended PMTA, arguing "the entirety of the prefrontal cortex can be seen as fundamentally premotor"—executive function is motor preparation at varying levels of abstraction.
 
-In visuospatial cueing, self-chosen attention shows greater frontal theta (from ~500ms post-cue) and stronger reciprocal frontal–parietal theta coherence than instructed attention (Rajan et al. 2019); that study made no motor comparison. Commitment timings are incommensurable: Thura and Cisek's (2014) ~280ms commitment counts back from movement onset in monkeys; the ~300ms paired with it is the cued-orienting optimum in studies Müller and Rabbitt (1989) summarise. Were attention and motor selection independent, the shared substrate would seem coincidental — though independent systems could converge by feeding the same downstream selection machinery.
+In visuospatial cueing, self-chosen attention shows greater frontal theta (from ~500ms post-cue) and stronger reciprocal frontal–parietal theta coherence than instructed attention (Rajan et al. 2019); that study made no motor comparison. Commitment timings are incommensurable: Thura and Cisek's (2014) ~280ms commitment counts back from movement onset in monkeys; the ~300ms paired with it is the cued-orienting optimum in studies Müller and Rabbitt (1989) summarise. Were attention and motor selection independent, any shared substrate would seem coincidental — though independent systems could converge by feeding the same downstream selection machinery.
 
 Traditional philosophy of mind treats perception and action as separate puzzles. If the Rizzolatti–Fine–Hayden line is right, selecting what to perceive may already be selecting what to do — one interface rather than two. The convergence motivates that identification rather than settling it; the data remain compatible with weaker readings on which attention and motor selection are tightly coupled rather than identical.
 
