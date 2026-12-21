@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 09:15 UTC - refine-draft
+- **Status**: Success
+- **File**: [russellian-monism](/concepts/russellian-monism/)
+- **Original score**: n/a (targeted calibration pass from the 3/3-convergent 2026-12-21 outer reviews)
+- **Changes**: Re-graded the body's flat verdicts to match the closing grade ("not refuted here and remains a live rival"). Lead: "allegedly" → "are proposed to"; combination problem scoped ("pressing hardest on constitutive micropsychism"); "cleaner solutions" made a stated preference ("by the Map's lights"); "fragmented into incompatible variants…" → "divides into rival completions". §Core Insight: "something must *realize*" attributed to Russellian monists with the structuralist alternative; physical-completeness gloss marked as going beyond Russell's descriptive point. §Combination: phenomenal bonding's defect argued (defined only by its combining role) and the same test applied to the Map's pairing; "merely" dropped and Miller's (2018) relative-unity reply added (verified at Crossref abstract, doi 10.1111/rati.12166). §Family: Kind's four positions corrected to phenomenal/protophenomenal/neutral/physical; "does not break free" made conditional plus the defenders' framework reply; "fragmentation has accelerated" removed and Brown (2025) recast as a recent defence of the established physicalist version; "no distinctive predictions" qualified as underdetermination; disconfirmation sourced to the decoherence and coupling conditions, not Born-rule deviations. §Why the Map Prefers: "recent" → "influential"; "The Map marches on" conditioned on accepting the anti-physicalist arguments; "is preferable" → parity yields a tie, preference rests on three further grounds; "The conceivability argument works" relabelled and Type-B dissent noted. §Relation: Cutter yields "some form of dualism"; the Map's further tenets select its interactionism over non-interactionist property dualism; No Many Worlds "reveals a deeper issue" sentence dropped. Engagement with Kind/Cutter/Pautz: mixed, framework-boundary marking for Cutter's dilemma (Map accepts the anti-physicalist premises; physicalists may decline), unsupported-move charge for phenomenal bonding with symmetric burden. Not done (left to their own tasks): Epiphenomenalism Return retitle and in-line Saad (2025) "delegatory" attribution (Howell P1 owns that section). analyze_length 3,171 → 3,253 (+82, over the +60 target).
+- **Published**: yes
+
 ## 2026-12-21 08:13 UTC - add-highlight
 - **Status**: Success (highlight added; tweet deferred to driver via `highlights.py tweet-latest`)
 - **Highlight**: "Could Our Whole Society Be Morally Blind?" (type insight) -> [normative-void](/voids/normative-void/)
