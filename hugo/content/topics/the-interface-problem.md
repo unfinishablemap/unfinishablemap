@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-01
-ai_modified: 2026-12-19 17:13:49+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-21 20:43:03+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
 - /topics/the-interface-location-problem/
@@ -26,7 +26,7 @@ concepts:
 - '[[pairing-problem]]'
 - '[[valence]]'
 created: 2026-02-09
-date: &id001 2026-10-16
+date: &id001 2026-12-21
 description: Where does consciousness meet the brain, and how does conscious state
   map to physical selection? The two faces of the central open challenge for The Unfinishable
   Map's interactionist framework.
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-08 15:26:20+00:00
-lastmod: 2026-12-19 17:13:49+00:00
+lastmod: 2026-12-21 20:43:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -80,7 +80,7 @@ Candidate sites differ in experimental predictions, [decoherence](/concepts/deco
 
 ### Microtubules (Orch OR)
 
-Penrose and Hameroff propose consciousness interfaces through quantum computations in microtubules — cylindrical protein structures within neurons. On Orchestrated Objective Reduction, tubulin proteins exist in superposition, with consciousness selecting which pattern collapses at ~40 events/second, in concert with gamma-band synchrony. A 2024 epothilone B study found microtubule-stabilising drugs delayed anaesthetic-induced unconsciousness in rats — consistent with Orch OR though also explicable through non-quantum microtubule function. Hagan et al. (2002) proposed revised decoherence estimates of 10⁻⁵–10⁻⁴ seconds, though Reimers et al. (2009) contest the parameters behind them. Even the revised figure falls short of the millisecond timescales of neural processes; the paper's further actin-gelation extension to 10⁻²–10⁻¹ s would reach them, but is offered there as a conjecture. Penrose's reliance on gravitational self-collapse introduces physics beyond the standard model.
+Penrose and Hameroff propose consciousness interfaces through quantum computations in microtubules — cylindrical protein structures within neurons. On Orchestrated Objective Reduction, tubulin proteins exist in superposition, with consciousness selecting which pattern collapses at ~40 events/second, in concert with gamma-band synchrony. Khan et al. (2024) found the microtubule stabiliser epothilone B delayed anaesthetic-induced unconsciousness in rats — consistent with Orch OR though also explicable through non-quantum microtubule function — but chronic epothilone D made mice *more* sensitive to isoflurane (Li et al. 2025). Hagan et al. (2002) proposed revised decoherence estimates of 10⁻⁵–10⁻⁴ seconds, though Reimers et al. (2009) contest the parameters behind them. Even the revised figure falls short of the millisecond timescales of neural processes; the paper's further actin-gelation extension to 10⁻²–10⁻¹ s would reach them, but is offered there as a conjecture. Penrose's reliance on gravitational self-collapse introduces physics beyond the standard model.
 
 ### Ion Channels (Stapp/Schwartz)
 
@@ -118,7 +118,7 @@ A fully specified interface would answer four questions. **Which mental variable
 
 ### Stapp's Attention-Observation Coupling
 
-Stapp's quantum Zeno model is the most detailed specification. Sustained voluntary attention (the mental variable) increases observation frequency on neural quantum states (the physical parameter), holding desired patterns stable against dissipation through the Zeno effect. Schwartz's OCD research provides indirect support — reframing intrusive thoughts produces measurable caudate changes — and Rajan et al.'s 2019 theta-band signatures distinguish willed from instructed spatial attention. The Georgiev Monte Carlo objections that challenge the location half apply, and Georgiev's basis dilemma challenges the specification half too: who fixes the projector, and in what basis ([process-1-specification-problem](/concepts/process-1-specification-problem/)).
+Stapp's quantum Zeno model is the most detailed specification. Sustained voluntary attention (the mental variable) increases observation frequency on neural quantum states (the physical parameter), holding desired patterns stable against dissipation through the Zeno effect. Schwartz's OCD research — reframing intrusive thoughts produces measurable caudate changes — fits mental-causation readings without discriminating the Zeno model from ordinary Hebbian learning, and Rajan et al.'s 2019 theta-band signatures distinguish willed from instructed spatial attention. The Georgiev Monte Carlo objections that challenge the location half apply, and Georgiev's basis dilemma challenges the specification half too: who fixes the projector, and in what basis ([process-1-specification-problem](/concepts/process-1-specification-problem/)).
 
 ### Eccles' Intention-Probability Coupling
 
@@ -212,3 +212,4 @@ The interface problem is the Map's most significant open challenge. Partial answ
 16. Khan, S., ... Wiest, M. C. et al. (2024). Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats. *eNeuro*, 11(8), ENEURO.0291-24.2024.
 17. Zheng, J. & Meister, M. (2025). The Unbearable Slowness of Being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192–204.
 18. Robinson, W.S. (2004). *Understanding Phenomenal Consciousness*. Cambridge University Press.
+19. Li, N., et al. (2025). Microtubule-modulating drugs alter sensitivity to isoflurane in mice. *BMC Anesthesiology*, 25, 109. https://doi.org/10.1186/s12871-025-02956-9

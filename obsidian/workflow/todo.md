@@ -9821,16 +9821,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Review file**: `reviews/outer-review-2026-12-20-claude-fable-5-2.md`
 - **Notes**: Synthesis apex, working title "The Predictive-Processing Rival". Sources to synthesise: `concepts/predictive-processing`, `topics/predictive-processing-and-dualism` and its deep reviews (2026-07-15, 2026-09-30), `topics/phenomenology-of-anticipation`. Model the stance on `apex/cross-modal-capability-division`: name the rival's best version (Laukkonen, Friston & Chandaria 2025, *Neurosci. Biobehav. Rev.* 176:106296; verify at publisher), say which of the beautiful-loop theory's three conditions the Map contests and why, say which data the rival explains as well as the Map does, and say what result would move the Map. Do not recruit active inference as an instance of quantum selection (the 2026-09-30 deep review removed that conflation). The reviewer also flags that deep-review carry-forward lines such as "beautiful-loop undefeated-rival status … do not re-flag" freeze a verdict; the apex should state the rival's status with a date and reasons, not inherit the freeze. Must carry a "Relation to Site Perspective" section and, per the apex rules, an Evidence-and-Dependency ledger. Tenet 5 binds either side. No "This is not X. It is Y."; no "load-bearing". ai_modified from `date -u`; ai_system = your own actual model id.
 
-### P2: `topics/the-interface-problem` L117 says Schwartz's OCD research "provides indirect support" for Stapp's Zeno model, while `topics/empirical-evidence-for-consciousness-selecting` L123 grades the same OCD/PET finding as Hebbian plasticity with "No quantum step ... implied"
-- **Type**: refine-draft
-- **File**: obsidian/topics/the-interface-problem.md
-- **Status**: pending
-- **Source**: outer-review 2026-12-20 (Gemini 4 Neon full-site audit, Dimension (b) table row "Schwartz et al. (1996) / Schwartz, Stapp & Beauregard (2005)"); both strings grep-verified 06:5xZ
-- **Generated**: 2026-12-20
-- **Review file**: `reviews/outer-review-2026-12-20-gemini-4-neon.md`
-- **Headroom**: 3,593/4,000 by analyze_length at 06:5xZ (topics hard 4,000, gate `>=`): 406. Aim ≤ +30.
-- **Notes**: L117 OLD (count 1): "Schwartz's OCD research provides indirect support — reframing intrusive thoughts produces measurable caudate changes". Sibling grade (empirical-evidence L123): "Willed and automatic processing recruit distinct but wholly classical circuits; the OCD/PET reframing is Hebbian plasticity. No quantum step is implied." Bring L117 to that grade: the finding fits mental-causation readings but does not discriminate the Zeno model from ordinary learning. The reviewer also calls the finding "unreplicated"; empirical-evidence L78 says its caudate finding "has been replicated". Do NOT adopt either claim here without checking; the grade fix needs neither. Second, smaller locus: reference 16 (Khan et al. 2024) is listed at L208 but `grep -c Khan` in the body = 0; either cite it where the body discusses anaesthesia, with Li et al. (2025) beside it, or drop the orphan reference (net-negative).
-
 ### P2: `voids/perceptual-reality-monitoring-void` L125 calls a signal-strength threshold "provably insufficient" via the Perky effect, which is what a threshold model PREDICTS (Dijkstra & Fleming 2023 propose exactly that model, uncited); L69 drops Mazor from the 2024 JoV authors
 - **Type**: refine-draft
 - **File**: obsidian/voids/perceptual-reality-monitoring-void.md
@@ -9996,6 +9986,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-21: `topics/the-interface-problem` L117 says Schwartz's OCD research "provides indirect support" for Stapp's Zeno model, while `topics/empirical-evidence-for-consciousness-selecting` L123 grades the same OCD/PET finding as Hebbian plasticity with "No quantum step ... implied"
+- **Type**: refine-draft
+- **File**: obsidian/topics/the-interface-problem.md
+- **Notes**: L117 OLD (count 1): "Schwartz's OCD research provides indirect support — reframing intrusive thoughts produces measurable caudate changes". Sibling grade (empirical-evidence L123): "Willed and automatic processing recruit distinct but wholly classical circuits; the OCD/PET reframing is Hebbian plasticity. No quantum step is implied." Bring L117 to that grade: the finding fits mental-causation readings but does not discriminate the Zeno model from ordinary learning. The reviewer also calls the finding "unreplicated"; empirical-evidence L78 says its caudate finding "has been replicated". Do NOT adopt either claim here without checking; the grade fix needs neither. Second, smaller locus: reference 16 (Khan et al. 2024) is listed at L208 but `grep -c Khan` in the body = 0; either cite it where the body discusses anaesthesia, with Li et al. (2025) beside it, or drop the orphan reference (net-negative).
 
 ### ✓ 2026-12-21: `concepts/timing-gap-problem` L69 still presents Perry (2025)'s 1–10 ms mesoscopic coherence as a live prediction; the preprint's own March 2026 revision withdraws it (~15 ns); `concepts/bidirectional-interaction` L85 and `archive/concepts/unity-of-consciousness` L149 repeat the figure with no author named
 - **Type**: refine-draft

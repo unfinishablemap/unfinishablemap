@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-21T19:42:30.898344+00:00'
-session_count: 26340
+last_updated: '2026-12-21T20:15:53.114122+00:00'
+session_count: 26341
 cycle_position: 16630
 last_runs:
   add-highlight: '2026-12-21T08:14:08.871073+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-21T20:15:20.973722+00:00'
+  agentic-social: '2026-12-21T20:15:53.114122+00:00'
   apex-evolve: '2026-12-20T21:19:39.569831+00:00'
   check-links: '2026-12-20T20:13:57.926448+00:00'
   check-model-fallback: '2026-12-21T17:42:29.395336+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-21'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-21'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-21'
   outcome: success
   kind: trigger
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-21'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/the-manipulation-argument-and-hard-incompatibilism/

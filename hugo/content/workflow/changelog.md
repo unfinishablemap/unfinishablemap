@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 20:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [the-interface-problem](/topics/the-interface-problem/)
+- **Original score**: not scored (targeted two-locus correction from `reviews/outer-review-2026-12-20-gemini-4-neon`)
+- **Changes**: (1) Stapp partial-answer paragraph: "Schwartz's OCD research provides indirect support" regraded to the sibling `topics/empirical-evidence-for-consciousness-selecting` grade; the caudate finding now "fits mental-causation readings without discriminating the Zeno model from ordinary Hebbian learning". Neither the reviewer's "unreplicated" nor the sibling's "has been replicated" was adopted; neither was checked. Following sentence (Georgiev) has no pronoun dependent on the edited clause. (2) Reference 16 (Khan et al. 2024) was an orphan by name: the Orch OR paragraph described "a 2024 epothilone B study" without citing it. The sentence now names Khan et al. (2024) and adds the Li et al. (2025) counter-result (chronic epothilone D made mice more sensitive to isoflurane), wording matched to `concepts/objections-to-interactionism`; Li et al. added as reference 19 with metadata copied from sibling pages, no renumbering. Length 3,593 → 3,637 by analyze_length (hard 4,000). No named-opponent reply edited; no mode classification applicable.
+- **Published**: yes
 ## 2026-12-21 19:13 UTC - refine-draft
 - **Status**: Success
 - **File**: [timing-gap-problem](/concepts/timing-gap-problem/)
