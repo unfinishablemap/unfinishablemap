@@ -2,9 +2,9 @@
 title: "The Cross-Modal Capability Division"
 description: "Across the distance senses the brain-side machinery is modality-specific while the conscious/unconscious boundary carries a common supramodal signature—an asymmetry that interoception inverts inward, marking it an exteroceptive regularity rather than a universal law."
 created: 2026-06-20
-modified: 2026-06-20
+modified: 2026-12-21
 human_modified:
-ai_modified: 2026-11-24T16:02:30+00:00
+ai_modified: 2026-12-21T00:43:00+00:00
 draft: false
 topics:
   - "[[dualist-perception]]"
@@ -26,7 +26,7 @@ related_articles:
   - "[[embodied-interface]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 ai_generated_date: 2026-06-20
 last_curated:
 last_deep_review: 2026-07-19T04:31:48+00:00
@@ -101,11 +101,11 @@ The case is held, like every other, as consonant-not-probative, and the common-c
 
 ## The Rival That Predicts the Same Datum
 
-A supramodal signature of conscious access is precisely what the strongest physicalist theory of consciousness already predicts—and naming that rival honestly is required by the Map's [[evidential-status-discipline|evidential-status discipline]], which forbids treating a shared explanandum as proof of the interface. The Global Neuronal Workspace hypothesis holds that conscious access is a single, modality-general mechanism: a sudden, late, non-linear "ignition" with frontoparietal involvement that amplifies a representation and broadcasts it to many cognitive modules—report, memory, reasoning (Mashour, Roelfsema, Changeux & Dehaene, 2020; see [[global-workspace-theory|global workspace theory]]). On this account the modality-specific cortex does the feature extraction and the modality-general workspace does the making-available. The Sanchez supramodal signature reads, on the workspace view, as the broadcast itself: the late, cross-modally decodable, other-modality-recruiting pattern is what global ignition looks like in MEG.
+A supramodal signature of conscious access is what the strongest physicalist theory already predicts—and naming that rival is required by the Map's [[evidential-status-discipline|evidential-status discipline]], which forbids treating a shared explanandum as proof of the interface. The Global Neuronal Workspace hypothesis holds that conscious access is a single, modality-general mechanism: a sudden, late, non-linear "ignition" with frontoparietal involvement that amplifies a representation and broadcasts it to many cognitive modules (Mashour, Roelfsema, Changeux & Dehaene, 2020; see [[global-workspace-theory|global workspace theory]]). On the workspace view the Sanchez signature is the broadcast itself, what global ignition looks like in MEG. Bachmann (2020) disputes even that: the signature may be "a nonspecific, temporally delayed modulation" with "no broadcast of the contents".
 
-The labour split is the same one the Map draws: the workspace assigns extraction to modality-specific cortex and flexible availability to a modality-general mechanism, with the second term read as a neural broadcast rather than a mind-side contribution. The supramodal signature is therefore a *shared explanandum* that does not discriminate between the theories, not a confirmation of the interface. The Map must out-accommodate the workspace, not enlist Sanchez against it—the restraint the per-modality articles already model with enactivism and predictive processing.
+The Map draws the same labour split: the workspace assigns extraction to modality-specific cortex and flexible availability to a modality-general mechanism, with the second term read as a neural broadcast rather than a mind-side contribution. The supramodal signature is therefore a *shared explanandum* that does not discriminate between the theories, not a confirmation of the interface. The Map must out-accommodate the workspace, not enlist Sanchez against it.
 
-Where the Map claims the workspace under-describes the phenomena is the *[[consciousness-and-the-ownership-problem|ownership]]* term. The vision article distinguishes information available *to the system* from information available *to someone*; global broadcast explains availability-to-the-system—why content becomes reportable, memorable, reasoned-over—but not why there is a subject the content is available to. That gap is the Map's value-add, and it is also, candidly, where direct cross-modal evidence is thinnest: there are supramodal-access experiments but no direct cross-modal *ownership* experiments. The ownership claim is a place the workspace looks incomplete, not a place the Map has independent evidence the workspace lacks.
+Where the Map claims the workspace under-describes the phenomena is the *[[consciousness-and-the-ownership-problem|ownership]]* term. The vision article distinguishes information available *to the system* from information available *to someone*; global broadcast explains availability-to-the-system—why content becomes reportable, memorable, reasoned-over—but not why there is a subject the content is available to. That gap is the Map's value-add, and also, candidly, where direct cross-modal evidence is thinnest: there are supramodal-access experiments but no direct cross-modal *ownership* experiments. The ownership claim is a place the workspace looks incomplete, not a place the Map has independent evidence the workspace lacks.
 
 ## Where the Division Does Not Cleanly Recur
 
@@ -177,3 +177,4 @@ This synthesis draws together:
 21. Hirschhorn, R., Kahane, O., Gur-Arie, I., Faivre, N. & Mudrik, L. (2021). Windows of Integration Hypothesis Revisited. *Frontiers in Human Neuroscience*, 14, 617187. https://doi.org/10.3389/fnhum.2020.617187
 22. Van Opstal, F. & Rooyakkers, M. (2022). Unconscious information integration: A replication and the role of spatial window in masking experiments. *Cognition*, 225, 105113. https://doi.org/10.1016/j.cognition.2022.105113
 23. Zhang, J., Chen, D., Deming, P., Srirangarajan, T., Theriault, J. E., Kragel, P. A., et al. (2025). Cortical and subcortical mapping of the human allostatic-interoceptive system using 7 Tesla fMRI. *Nature Neuroscience*, 28(11), 2380–2391. https://doi.org/10.1038/s41593-025-02087-x
+24. Bachmann, T. (2020). Commentary: Decoding across sensory modalities reveals common supramodal signatures of conscious perception. *Frontiers in Human Neuroscience*, 14, 195. https://pmc.ncbi.nlm.nih.gov/articles/PMC7300254/

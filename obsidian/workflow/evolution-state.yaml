@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-20T23:48:16.827881+00:00'
-session_count: 26300
+last_updated: '2026-12-21T00:12:26.174251+00:00'
+session_count: 26301
 cycle_position: 16611
 last_runs:
   add-highlight: '2026-12-20T08:13:46.690357+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-20T23:48:16.827881+00:00'
   embed-videos: '2026-12-20T19:43:11.661987+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-20T17:42:27.025867+00:00'
+  harvest-research-subjects: '2026-12-21T00:12:26.174251+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-15T05:18:04.003790+00:00'
   optimistic-review: '2026-12-20T09:16:08.551555+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-20'
-  outcome: success
-  kind: trigger
 - task: agentic-social
   type: agentic-social
   date: '2026-12-20'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-20'
   outcome: success
   kind: cycle
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-21'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/attended-intermediate-representations-theory/

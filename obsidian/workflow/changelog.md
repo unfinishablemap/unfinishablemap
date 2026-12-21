@@ -5,6 +5,12 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-21 00:43 UTC - refine-draft
+- **Status**: Success (driver-direct)
+- **Task**: P2 apex/cross-modal-capability-division: Sanchez signature read as 'the broadcast itself' without Bachmann's (2020) commentary (Claude 2026-12-20 fix 13)
+- **Verification**: PMC7300254 fetched: Bachmann, T., Front. Hum. Neurosci. 14:195; both strings verbatim ('a nonspecific, temporally delayed modulation'; 'no broadcast of the contents'), offered as an alternative possibility.
+- **Change**: one sentence after the workspace reading: Bachmann disputes even that reading; reference 24 added. Funded in-section: dropped the L104 sentence duplicating L106's labour split, the 'report, memory, reasoning' gloss and the per-modality restraint tail, plus small trims. 5,004 -> 4,998 (apex hard 5,000). Calibrated 'shared explanandum' line untouched.
+
 ## 2026-12-20 23:47 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/normative-void]]
