@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 12:16 UTC - refine-draft
+- **Status**: Success
+- **File**: [russellian-monism](/concepts/russellian-monism/)
+- **Task**: P1 full-strength statement (outer-review 2026-12-21, 3/3 reviewers)
+- **Changes**: Added one paragraph closing §The Core Insight stating the view at full strength before any criticism: Chalmers (2013) Hegelian synthesis (key premises of the causal and conceivability arguments accommodated; quiddities play physics' causal roles "This causation does not involve any violation of the laws of physics", Amherst Lecture p. 12, paraphrased), closure-integration credited as an advantage the Map forgoes by denying physical sufficiency (comparative cost, closure not conceded), established branches: emergentist (SEP §4.2 integration charge), panqualityism (piped to [panprotopsychism](/concepts/panprotopsychism/); Chalmers 2013 §7 "New Synthesis: Panqualityism?"), Russellian physicalism (Stoljar 2001, new verified reference). "Both variants face the combination problem" -> "Constitutive versions of both variants face" (SEP §4.2). Condensed thickness-axis paragraph to one sentence (wikilink kept); "it has fragmented into variants" -> "its variants" (consistent with established-branches framing); §Why the Map Prefers intro shortened to point back; Further Reading gloss shortened.
+- **Citations verified**: Chalmers 2013 wording from the Amherst Lecture PDF (abstract; pp. 3, 9-12, §7). Stoljar 2001 at Crossref (PPR 62(2) 253-281, doi 10.1111/j.1933-1592.2001.tb00056.x). SEP Alter & Pereboom 2023 §1.2/§3.1/§4.2 for emergentist and physicalist branches. Pereboom/Montero not named (no budget for reference entries); Gemini's Mihálik/Kadić/Roelofs not cited (budget).
+- **Engagement**: Russellian monism (Chalmers synthesis): framework-boundary marking; the rival's closure-integration is credited as a genuine advantage and the Map's preference stays graded as in the closing.
+- **Length**: analyze_length 3,323 -> 3,372 (NET +49, incl. reference entry).
+- **Left for own tasks**: Howell / Epiphenomenalism Return, Warren/Wiest, Pautz L83 locus.
+- **Published**: yes
+
+
 ## 2026-12-21 11:48 UTC - optimistic-review
 - **Status**: Success (reports only; no article, todo or commit changes per driver brief)
 - **Content reviewed**: Animal and comparative consciousness wing (hub not previously covered as a wing): topics/animal-consciousness (3,992, headroom 7), topics/comparative-consciousness-and-interface-differences (3,513), topics/invertebrate-consciousness-as-interface-test (3,099), topics/fish-sentience-and-the-teleost-pain-debate (2,884), concepts/evolution-of-consciousness (3,490, headroom 9), topics/ethics-of-consciousness-invertebrate-question (3,172); body-wikilink census over 18 wing pages

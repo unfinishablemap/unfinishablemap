@@ -4,7 +4,7 @@ description: "Russellian monism claims quiddities ground consciousness, but face
 created: 2026-01-15
 modified: 2026-12-21
 human_modified: null
-ai_modified: 2026-12-21T10:14:05+00:00
+ai_modified: 2026-12-21T12:15:21+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -48,6 +48,8 @@ Bertrand Russell (1927) and Arthur Eddington (1928) observed that physics descri
 
 This creates space for consciousness. If physics captures only structure, Russellian monists argue, something must *realize* it—unless, as structuralists hold, it is structure all the way down. Russellian monists propose quiddities—the intrinsic natures of fundamental entities—as that realizer. Since consciousness is the one intrinsic nature we know directly (through [[introspection]]), perhaps consciousness *is* quiddity, or is grounded in it.
 
+At full strength the case is considerable. Chalmers (2013) presents constitutive Russellian panpsychism as a Hegelian synthesis accommodating the key premises of the causal argument for materialism and the conceivability argument for dualism: quiddities play physics' basic causal roles without violating its laws, so consciousness is integrated into causally closed physics. The Map forgoes that advantage by denying physical sufficiency at quantum indeterminacies. Established branches include emergentist versions, which risk forfeiting that integration (Alter and Pereboom 2023), [[panprotopsychism|panqualityism]], and Russellian physicalism (Stoljar 2001).
+
 ## Two Main Variants
 
 ### Panpsychist Russellian Monism
@@ -60,23 +62,23 @@ David Chalmers (2013) distinguishes [[panprotopsychism|*panprotopsychism*]]: qui
 
 ## The Combination Problem
 
-Both variants face the [[combination-problem|combination problem]]: how do micro-experiences or proto-experiences combine into unified macro-consciousness? The problem spans subject combination (how many micro-subjects become one macro-subject), quality combination (how simple micro-phenomenal properties yield rich qualitative experience), and structure combination (how phenomenal structure tracks neural structure).
+Constitutive versions of both variants face the [[combination-problem|combination problem]]: how do micro-experiences or proto-experiences combine into unified macro-consciousness? The problem spans subject combination (how many micro-subjects become one macro-subject), quality combination (how simple micro-phenomenal properties yield rich qualitative experience), and structure combination (how phenomenal structure tracks neural structure).
 
 Proposed solutions remain contested. Goff's "phenomenal bonding"—a primitive relation defined only by its combining role—names the problem rather than solving it; the Map's primitive pairing, below, faces the same test. His later move to *cosmopsychism* (the universe as a whole is conscious, individuals as aspects) reverses the difficulty: Miller (2018) argues the "decombination problem" is structurally equivalent to the combination problem, though he proposes a reply open to both: relative rather than absolute phenomenal unity. The Map avoids the *constitutive* form of both: individual conscious subjects are fundamental, neither composed of micro-subjects nor differentiated from a cosmic subject. What it does not thereby escape—how an already-unified subject couples to a distributed physical interface—is a pairing-and-unity burden the [[combination-problem|combination problem]] article treats as parallel to, not dissolved by, this move.
 
 ## A Family of Incompatible Proposals
 
-Russellian monism is often presented as a unified research programme, but it has fragmented into variants that disagree on fundamental questions. Kind (2015) develops a "collapse thesis": the four positions (phenomenal, protophenomenal, neutral and physical Russellian monism) reduce to two. She is inclined to see the view as "dividing into a version of dualism and a version of physicalism, both of which would be nontraditional in important respects." If so, Russellian monism does not break free of the physicalism/dualism divide; defenders reply that it frames that dispute rather than settling it.
+Russellian monism is often presented as a unified research programme, but its variants disagree on fundamental questions. Kind (2015) develops a "collapse thesis": the four positions (phenomenal, protophenomenal, neutral and physical Russellian monism) reduce to two. She is inclined to see the view as "dividing into a version of dualism and a version of physicalism, both of which would be nontraditional in important respects." If so, Russellian monism does not break free of the physicalism/dualism divide; defenders reply that it frames that dispute rather than settling it.
 
 Brown (2025) offers a recent defence of the long-established *physicalist* version, where categorical properties that ground dispositions are genuinely physical, not protomental—"Russellian physicalism." Hashemi (2024) argues that Russellian panpsychism is best understood as *dual-aspect monism*, with mental and physical as "two authentic facets of a singular entity or property." And Goff pairs cosmopsychism with cosmic purpose—a universe directed toward goals (Goff 2023)—far from Strawson's original panpsychism. These variants share the "three core theses" Alter and Pereboom (2023) identify: structuralism about physics, realism about quiddities, and quidditism about consciousness. They disagree about how quiddities bear on consciousness—constituting it, alone or with structure, or giving rise to it—so they are rival completions of one programme.
 
 The proliferation matters epistemically. A framework compatible with physicalism, dualism, panpsychism, cosmopsychism, and many-worlds interpretation makes no distinctive predictions until a completion is chosen—underdetermination rather than defect. The Map's bi-aspectual interactionism is more constrained: it commits to ontological dualism, causal interaction at quantum indeterminacies, and rejection of many-worlds. By taking definite positions where Russellian monism stays neutral, it exposes itself to disconfirmation that an interpretation-neutral framework avoids—via the decoherence and coupling conditions below, not Born-rule deviations. This is a methodological contrast, not evidence that the Map is true—a more falsifiable theory is more testable, not thereby more likely.
 
-The [[four-quadrant-dualism-taxonomy|thickness-axis taxonomy]] sharpens the split on a second dimension: deflationary readings inhabit the min-mind/min-physical quadrant, while Russellian panpsychism with full scientific realism inhabits max-mind/max-physical. Variants disagree not only about which quiddities obtain but about how much ontological weight each side of the mind–matter relation should carry.
+The variants even span opposite quadrants of the Map's [[four-quadrant-dualism-taxonomy|thickness-axis taxonomy]].
 
 ## Why the Map Prefers Explicit Dualism
 
-Russellian monism claims to avoid dualism's costs—particularly the interaction problem—by making quiddities part of physical reality's fundamental structure, integrating consciousness into physical causation. Three influential lines of criticism challenge this advantage.
+Russellian monism claims to avoid dualism's costs, particularly the interaction problem, through causal integration. Three influential lines of criticism challenge this advantage.
 
 ### The Parity Problem
 
@@ -154,7 +156,7 @@ The Map's preference for interactionist dualism over Russellian monism would be 
 - [[ontic-structural-realism]] — A structuralist reading on which there are no quiddities
 - [[interactionist-dualism]] — the Map's preferred alternative
 - [[russellian-monism-versus-bi-aspectual-dualism]] — Direct comparison with the Map's view
-- [[four-quadrant-dualism-taxonomy]] — Why Russellian monism's variants span opposing quadrants on the thickness axis
+- [[four-quadrant-dualism-taxonomy]] — Where the variants sit on the thickness axis
 - [[combination-problem]] — The central challenge for Russellian panpsychism
 - [[illusionism]] — The rival view denying phenomenal properties
 - [[mysterianism]] — Whether cognitive closure explains the combination problem
@@ -182,5 +184,6 @@ The Map's preference for interactionist dualism over Russellian monism would be 
 1. Pautz, A. (2015). A dilemma for Russellian monists about consciousness. Unpublished manuscript (PhilPapers).
 1. Robinson, W.S. (2018). Russellian monism and epiphenomenalism. *Pacific Philosophical Quarterly*, 99(1), 100-117. https://doi.org/10.1111/papq.12138
 1. Russell, B. (1927). *The Analysis of Matter*. Kegan Paul.
+1. Stoljar, D. (2001). Two conceptions of the physical. *Philosophy and Phenomenological Research*, 62(2), 253-281. https://doi.org/10.1111/j.1933-1592.2001.tb00056.x
 1. Warren, W.S. (2023). Comment on: "Experimental indications of non-classical brain function." *Journal of Physics Communications*, 7(3), 038001.
 1. Khan, S., ... Wiest, M. C. et al. (2024). Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats. *eNeuro*, 11(8), ENEURO.0291-24.2024.
