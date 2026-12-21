@@ -4,6 +4,12 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-21 19:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/timing-gap-problem]]
+- **Original score**: not scored (targeted correction carried from the 18:47 `topics/quantum-neural-timing-constraints` refine; source facts verified there against the Perry v9 PDF)
+- **Changes**: Perry's 1–10 ms mesoscopic-coherence prediction corrected at its three remaining live loci. (1) `concepts/timing-gap-problem` Orch OR paragraph: sentence now states the preprint is unreviewed and single-author and that its 2026 revision calculates ~15 ns, about six orders short of the 25 ms gamma cycle; SSRN reference marked not peer-reviewed; Zenodo v9 reference (DOI 10.5281/zenodo.19145944) added beside it. (2) `concepts/bidirectional-interaction` timescale paragraph: the "theoretical predictions of 1-10 milliseconds for mesoscopic network effects" clause removed; Hagan figure and Reimers/McKemmish caveat untouched. (3) `archive/concepts/unity-of-consciousness`: the "mesoscopic network effects extending to 1-10 milliseconds" clause removed. (4) `research/quantum-neural-timing-constraints-2026-01-24`: one dated correction line added under the Perry entry; original record left as written. Body prose shorter or neutral on all three pages (timing-gap grows only by the added reference). No named-opponent reply edited; no mode classification applicable.
+
 ## 2026-12-21 18:47 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/quantum-neural-timing-constraints]]

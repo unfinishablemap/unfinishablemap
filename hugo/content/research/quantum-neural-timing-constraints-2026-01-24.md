@@ -1,12 +1,12 @@
 ---
 ai_contribution: 100
-ai_modified: 2026-10-09 15:07:26+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-21 19:13:10+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 concepts: []
 created: 2026-01-24
-date: '2026-10-09'
+date: '2026-12-21'
 draft: false
-lastmod: 2026-10-09 15:07:26+00:00
+lastmod: 2026-12-21 19:13:10+00:00
 related_articles: []
 title: Research Notes - Quantum Neural Timing Constraints
 ---
@@ -54,6 +54,7 @@ This research investigates whether the ~280-300ms timing windows identified in m
   - Mechanism: network-level effects that individual microtubules cannot achieve
 - **Tenet alignment**: Supports Minimal Quantum Interaction; predicts millisecond-scale effects
 - **Quote**: "Collective quantum effects across microtubule networks create mesoscopic coherent domains with coherence times of 1–10 milliseconds"
+- **Correction (2026-12-21)**: Unreviewed single-author preprint. Its revision (Zenodo v9, 21 March 2026, https://doi.org/10.5281/zenodo.19145944, stamped "Preprint Not Peer-Reviewed") says the earlier version claimed 1–10 ms without showing the arithmetic and now calculates an effective collective coherence time of about 15 ns, roughly six orders of magnitude short of the 25 ms gamma cycle (a proposed non-Markovian extension reaches about 500 ns). The 1–10 ms figures elsewhere in this note record the original claim and are superseded.
 
 ### Thura & Cisek (2014) - Motor Commitment Timing
 - **URL**: https://www.cell.com/neuron/fulltext/S0896-6273(14)00062-2

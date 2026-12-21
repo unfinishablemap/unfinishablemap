@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-10
-ai_modified: 2026-11-03 07:42:33+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-21 19:13:10+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[quantum-consciousness]]'
@@ -23,7 +23,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 09:52:35+00:00
-lastmod: 2026-11-03 07:42:33+00:00
+lastmod: 2026-12-21 19:13:10+00:00
 modified: *id001
 related_articles:
 - '[[quantum-neural-timing-constraints]]'
@@ -69,7 +69,7 @@ This narrows the gap from twelve orders of magnitude to roughly three. Yet 100 m
 
 Different quantum consciousness proposals face the timing gap differently (see [comparing-quantum-consciousness-mechanisms](/topics/comparing-quantum-consciousness-mechanisms/) for detailed comparison):
 
-**Orch OR** requires sustained quantum coherence in microtubules until gravitational self-collapse occurs. This makes Orch OR highly vulnerable to the timing gap because the mechanism depends on coherence persisting long enough for objective reduction. Perry (2025) has proposed mesoscopic coherent domains with predicted coherence times of 1-10 milliseconds, which would bring quantum timescales into contact with neural oscillations, but this prediction awaits experimental verification.
+**Orch OR** requires sustained quantum coherence in microtubules until gravitational self-collapse occurs. This makes Orch OR highly vulnerable to the timing gap because the mechanism depends on coherence persisting long enough for objective reduction. Perry (2025), an unreviewed single-author preprint, proposed mesoscopic coherent domains lasting 1-10 milliseconds; its 2026 revision instead calculates about 15 nanoseconds, roughly six orders of magnitude short of the 25 ms gamma cycle.
 
 **[Stapp's quantum Zeno approach](/concepts/stapp-quantum-mind/)** avoids sustained coherence requirements. The quantum Zeno effect operates through discrete, repeated observation events rather than through maintaining a coherent state over time. Each observation is instantaneous; the effect accumulates through rapid repetition. At Hagan et al.'s revised 10⁻⁵ to 10⁻⁴ second scale, outpacing decoherence requires 3,000 to 30,000 observations per 300-millisecond decision window. The model Stapp describes runs two orders below even the lower figure: 10 milliseconds between probing actions, about 100 per second (Stapp 2007, p. 127), or some thirty per window; no concrete model supplies events at either rate. Whether the hold must outpace decoherence at all is disputed (see [zeno-dynamics-on-a-decohered-mixture](/concepts/zeno-dynamics-on-a-decohered-mixture/)). Denton et al. (2024) modelled Zeno-mediated coherence protection in cryptochrome proteins—a computational study rather than an experimental demonstration—providing a biological precedent for this mechanism (see the [quantum-zeno-effect](/concepts/quantum-zeno-effect/) for the calibrated framing and the earlier Kominis precedent). The Zeno approach also predicts that sustained attention should feel effortful—a phenomenological signature consistent with the repetitive observation the mechanism requires (see [mental-effort](/concepts/mental-effort/)).
 
@@ -118,7 +118,8 @@ The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet is relevant here: t
 1. Hameroff, S., & Penrose, R. (2014). "Consciousness in the universe: A review of the 'Orch OR' theory." *Physics of Life Reviews*, 11(1), 39-78.
 1. Libet, B. (1983). "Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential)." *Brain*, 106(3), 623-642.
 1. Müller, H.J., & Rabbitt, P.M.A. (1989). "Reflexive and voluntary orienting of visual attention: Time course of activation and resistance to interruption." *Journal of Experimental Psychology: Human Perception and Performance*, 15(2), 315-330.
-1. Perry, A.L. (2025). "Quantum coherence in neural microtubules: A refined & testable framework for understanding gamma oscillation generation." *SSRN* (preprint).
+1. Perry, A.L. (2025). "Quantum coherence in neural microtubules: A refined & testable framework for understanding gamma oscillation generation." *SSRN* (preprint, not peer-reviewed).
+1. Perry, A.L. (2026). "Quantum coherence in neural microtubules: A unified, empirically grounded, and testable framework for gamma oscillation precision." *Zenodo* preprint, version 9, 21 March 2026 (not peer-reviewed). https://doi.org/10.5281/zenodo.19145944
 1. Rajan, A., Siegel, S.N., Liu, Y., Bengson, J., Mangun, G.R., & Ding, M. (2019). "Theta oscillations index frontal decision-making and mediate reciprocal frontal–parietal interactions in willed attention." *Cerebral Cortex*, 29(7), 2832-2843.
 1. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 1. Swift, M. W., Van de Walle, C. G., & Fisher, M.P.A. (2018). "Posner molecules: From atomic structure to nuclear spins." *Physical Chemistry Chemical Physics*, 20(18), 12373-12380.

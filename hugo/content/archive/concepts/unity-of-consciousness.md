@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-23
-ai_modified: 2026-02-05 07:01:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-21 19:13:10+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2
 archive_reason: Coalesced into The Unity of Consciousness (unified article)
 archived: true
 archived_date: 2026-02-25 13:10:00+00:00
@@ -35,7 +35,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-01-28 17:46:00+00:00
-lastmod: 2026-02-05 07:01:00+00:00
+lastmod: 2026-12-21 19:13:10+00:00
 modified: *id001
 original_path: /concepts/unity-of-consciousness/
 related_articles:
@@ -149,7 +149,7 @@ This explains access unity—why information becomes globally available. It's le
 
 The Map proposes that quantum entanglement may provide the physical basis for phenomenal unity. When systems become entangled, they form a genuine whole—not merely correlated parts but a single system with irreducible holistic properties. If neural microtubules sustain entangled quantum states, and each collapse constitutes a moment of experience, the unity of experience would reflect the unity of the underlying quantum state.
 
-The standard objection is decoherence: quantum coherence in warm, wet biological systems collapses in femtoseconds, far too fast for neural processes. However, revised estimates suggest microtubule interiors may sustain coherence for 10-100 microseconds, with mesoscopic network effects extending to 1-10 milliseconds. Moreover, [Stapp's quantum Zeno mechanism](/concepts/stapp-quantum-mind/) doesn't require continuous coherence—it operates through discrete observation events at neural timescales (~300ms). For detailed treatment of these timing constraints, see [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/).
+The standard objection is decoherence: quantum coherence in warm, wet biological systems collapses in femtoseconds, far too fast for neural processes. However, revised estimates suggest microtubule interiors may sustain coherence for 10-100 microseconds. Moreover, [Stapp's quantum Zeno mechanism](/concepts/stapp-quantum-mind/) doesn't require continuous coherence—it operates through discrete observation events at neural timescales (~300ms). For detailed treatment of these timing constraints, see [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/).
 
 This differs structurally from classical coordination. Classical mechanisms combine, correlate, or integrate things that remain metaphysically distinct. Quantum entanglement creates systems that were never fully separate. If phenomenal unity requires genuine holism—not just functional coordination—quantum mechanics is the only physics that provides it. For detailed comparison of classical binding mechanisms (gamma synchrony, thalamocortical loops) with quantum alternatives, see [neural-binding-mechanisms](/concepts/phenomenal-binding-and-holism/).
 
