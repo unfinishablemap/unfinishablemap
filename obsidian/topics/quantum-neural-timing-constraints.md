@@ -2,9 +2,9 @@
 title: "Quantum Neural Timing Constraints"
 description: "Quantum decoherence at femtoseconds, neural decisions at hundreds of milliseconds—a twelve-order magnitude gap. Which quantum mechanisms remain viable?"
 created: 2026-01-24
-modified: 2026-12-20
+modified: 2026-12-21
 human_modified: null
-ai_modified: 2026-12-20T10:42:45+00:00
+ai_modified: 2026-12-21T18:46:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -23,7 +23,7 @@ related_articles:
   - "[[testing-consciousness-collapse]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-01-24
 last_curated: null
 last_deep_review: 2026-07-25T18:02:31+00:00
@@ -39,8 +39,8 @@ Understanding the debate requires distinguishing timescales that differ by many 
 |-------|-----------|---------|--------|
 | Tegmark decoherence (neuron firing) | 10⁻²⁰ s | Ion-position superposition collapse | Tegmark 2000 |
 | Tegmark decoherence (microtubule) | 10⁻¹³ s (100 fs) | Microtubule kink superposition collapse | Tegmark 2000 |
+| Collective microtubule mode | ~10⁻⁸ s (~15 ns) | Shielded collective coherence (simulated) | Perry 2026, unreviewed preprint |
 | Revised microtubule | 10⁻⁵–10⁻⁴ s (10–100 μs) | Coherence in microtubule interior | Hameroff 2014 |
-| Mesoscopic coherent domains | 10⁻³–10⁻² s (1–10 ms) | Network effects (predicted) | Perry 2025 |
 | Gamma cycle | ~25 ms (40 Hz) | Neural binding oscillation | Crick & Koch 1990 |
 | Point of no return | ~200 ms | Movement onset can no longer be withheld | Schultze-Kraft 2016 |
 | Motor commitment | ~280 ms | Neural decision signature in PMd | Thura & Cisek 2014 |
@@ -67,9 +67,9 @@ If right, the corrected figures narrow the gap from twelve orders of magnitude t
 
 ### Mesoscopic Network Effects
 
-Perry (2025) proposed that individual microtubule coherence times underestimate what the brain achieves. Collective quantum effects across microtubule networks create "mesoscopic coherent domains" with predicted coherence times of 1–10 milliseconds—sufficient to influence neural timing precision. This remains a theoretical prediction awaiting experimental verification.
+Perry (2025), an unreviewed single-author preprint, proposed that collective quantum effects across microtubule networks sustain mesoscopic coherence for 1–10 milliseconds, long enough to influence neural timing precision. The preprint's March 2026 revision corrects this: it says the earlier 1–10 ms figure was claimed without showing the arithmetic, and its simulation gives an effective collective coherence time of about 15 nanoseconds, roughly six orders of magnitude short of the 25 ms gamma cycle. A proposed non-Markovian extension to about 500 ns still leaves three to four orders by the preprint's own account.
 
-If confirmed, mesoscopic coherence would bring quantum timescales into contact with gamma oscillations (~25ms cycles) and potentially influence the faster end of neural decision-making. Recent demonstrations that the quantum-classical boundary keeps receding—including [[decoherence-and-macroscopic-superposition|hot cat states at 1.8K and nanoparticle interference exceeding 7,000 atoms]]—suggest that categorical dismissal of such network effects may be premature.
+Millisecond network coherence therefore has no current calculation behind it. Recent demonstrations that the quantum-classical boundary keeps receding—including [[decoherence-and-macroscopic-superposition|hot cat states at 1.8K and nanoparticle interference exceeding 7,000 atoms]]—suggest that categorical dismissal of collective effects may be premature, though they do not supply the missing orders of magnitude.
 
 ## Neural Decision Timing
 
@@ -134,7 +134,7 @@ Different timing requirements apply to different proposals. The first three are 
 
 **Requirement**: Quantum coherence in microtubules long enough for gravitational self-collapse.
 
-**Status**: Originally required 25ms (gamma cycle). Revised to potentially 0.1ms (10 MHz oscillations). Still exceeds confirmed coherence times but within theoretical mesoscopic predictions.
+**Status**: Originally required 25ms (gamma cycle). Revised to potentially 0.1ms (10 MHz oscillations). Still exceeds every confirmed coherence time, and the one unreviewed preprint that predicted millisecond network coherence now calculates nanoseconds.
 
 ### Quantum Zeno (Stapp)
 
@@ -180,7 +180,7 @@ The timing compatibility question generates testable predictions. An important c
 
 **For physical mechanism hypotheses:**
 
-1. **Mesoscopic coherence**: Perry's 1–10ms network coherence is theoretical. If experiments reliably fail to detect coherence beyond ~100μs in neural tissue, mechanisms requiring millisecond coherence (including Orch OR) are ruled out.
+1. **Mesoscopic coherence**: No current calculation yields millisecond network coherence; Perry's revised estimate is about 15 ns. If experiments reliably fail to detect coherence beyond ~100μs in neural tissue, mechanisms requiring millisecond coherence (including Orch OR) are ruled out.
 
 2. **Observation rate signatures**: If the Zeno mechanism requires ~1 kHz observation cycles, or the ~100 Hz probing of the model Stapp describes, neural signatures at that frequency should correlate with willed attention and motor decisions. The 40 Hz gamma band is too slow for either; look for higher frequencies. This tests Stapp's quantum Zeno model specifically.
 
@@ -211,7 +211,8 @@ What would challenge the Map's metaphysical position is not timing evidence but 
 1. Hagan, S., Hameroff, S., & Tuszynski, J. (2002). Quantum computation in brain microtubules: Decoherence and biological feasibility. *Physical Review E*, 65, 061901.
 1. Hameroff, S. & Penrose, R. (2014). Consciousness in the universe: A review of the 'Orch OR' theory. *Physics of Life Reviews*, 11(1), 39–78.
 1. Libet, B. et al. (1983). Time of conscious intention to act in relation to onset of cerebral activity. *Brain*, 106(3), 623–642.
-1. Perry, A.L. (2025). Quantum coherence in neural microtubules: A refined & testable framework for understanding gamma oscillation generation. *SSRN*.
+1. Perry, A.L. (2025). Quantum coherence in neural microtubules: A refined & testable framework for understanding gamma oscillation generation. *SSRN* preprint 5379052 (not peer-reviewed).
+1. Perry, A.L. (2026). Quantum coherence in neural microtubules: A unified, empirically grounded, and testable framework for gamma oscillation precision. *Zenodo* preprint, version 9, 21 March 2026 (not peer-reviewed). https://doi.org/10.5281/zenodo.19145944
 1. Sahu, S., Ghosh, S., Fujita, D., & Bandyopadhyay, A. (2014). Live visualizations of single isolated tubulin protein self-assembly via tunneling current: effect of electromagnetic pumping during spontaneous growth of microtubule. *Scientific Reports*, 4, 7303.
 1. Schultze-Kraft, M. et al. (2016). The point of no return in vetoing self-initiated movements. *PNAS*, 113(4), 1080–1085.
 1. Schurger, A., Sitt, J.D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *PNAS*, 109(42), E2904–E2913.

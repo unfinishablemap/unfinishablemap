@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 18:47 UTC - refine-draft
+- **Status**: Success
+- **File**: [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/)
+- **Original score**: not scored (targeted outer-review fix; `reviews/outer-review-2026-12-20-gemini-4-neon.md`)
+- **Changes**: Perry preprint status marked in body, table and references (unreviewed, single-author). Checked the Zenodo line at source: record 17728887 is v4 (Nov 2025); latest is v9, record 19145944 (21 Mar 2026), PDF read via pdftotext. v9 is stamped "Preprint Not Peer-Reviewed", reports a simulated effective collective coherence time of ~15 ns (~6 orders short of the 25 ms gamma cycle; non-Markovian extension to ~500 ns leaves 3-4 orders), and its Appendix D "Critical Corrections" says the earlier version "Claimed τeff ∼ 1–10 ms without showing arithmetic". On that basis the 1–10 ms table row was replaced by a ~15 ns row (moved above the Hagan/Hameroff row to keep timescale order); "Mesoscopic Network Effects" rewritten to report the correction; Orch OR status line no longer grades the mechanism against the preprint; falsifiability item 1 updated; 2026 Zenodo reference added. Dropped the quotation marks around "mesoscopic coherent domains" (phrase not verifiable in the version read). Hagan et al. locus (Microtubule Interior) untouched. Length 3,088 → ~3,180 (about 40 of it references). No named-opponent reply edited; no mode classification applicable.
+- **Residual**: `concepts/timing-gap-problem` still presents Perry's 1–10 ms prediction uncorrected (around L69, ref L118).
+- **Published**: yes
+
 ## 2026-12-21 18:18 UTC - deep-review
 - **Status**: Success
 - **File**: [zero-lag-gamma-synchrony-and-the-quantum-binding-argument](/concepts/zero-lag-gamma-synchrony-and-the-quantum-binding-argument/)
