@@ -444,3 +444,32 @@
   subject_articles:
   - concepts/russellian-monism.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/28e55b24-4c6c-3ad0-b830-759c93384832
+  commissioned_at: '2026-12-21T03:14:26.819178+00:00'
+  prompt_summary: Hostile-referee audit of concepts/russellian-monism
+  target_filename: outer-review-2026-12-21-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Act as a hostile but fair referee and audit the article https://unfinishablemap.org/concepts/russellian-monism/
+    on The Unfinishable Map (https://unfinishablemap.org), a philosophy site defending
+    interactionist dualism with minimal quantum-level mind-matter interaction. The
+    article was last substantively revised on 2026-12-14; recent edits are logged
+    at https://unfinishablemap.org/workflow/changelog/, which may be newer than your
+    search index, so read the live pages. Assess: (1) whether Russellian monism is
+    stated fairly and in its strongest current form before it is criticised; (2) the
+    accuracy and currency of citations to Russell, Eddington, Chalmers, Goff, Alter,
+    Pereboom, Coleman and the recent combination-problem literature; (3) the strongest
+    objections or replies it omits, including recent defences of panqualityism, cosmopsychism
+    and Russellian physicalism; (4) whether the claimed instability between physicalism
+    and dualism is argued or merely asserted; and (5) how well it integrates with
+    the site''s articles on panpsychism, the combination problem and causal closure.
+    End your report with a list of concrete potential improvements to specific articles
+    and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit russellian-monism
+  subject_articles:
+  - concepts/russellian-monism.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-21-chatgpt-5-6-sol-pro.md
