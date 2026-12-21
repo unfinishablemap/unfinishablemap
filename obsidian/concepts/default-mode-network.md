@@ -4,7 +4,7 @@ description: "The brain's self-referential system, active at rest. May constrain
 created: 2026-01-29
 modified: 2026-01-29
 human_modified: null
-ai_modified: 2026-11-01T22:52:33+00:00
+ai_modified: 2026-12-21T21:42:28.115274+00:00
 last_deep_review: 2026-11-01T22:52:33+00:00
 draft: false
 topics:
@@ -29,11 +29,22 @@ author: null
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
 ai_generated_date: 2026-01-29
 last_curated: null
+embedded_videos:
+  - id: -EXgKtdOZmc
+    url: https://www.youtube-nocookie.com/embed/-EXgKtdOZmc
+    embedded: 2026-12-21T21:42:28.115274+00:00
+    source: notebooklm/0257-01-default-mode-network
 ---
 
 The default mode network (DMN) is a set of brain regions active when the mind is not engaged in external tasks—during mind-wandering, autobiographical memory, self-referential thinking, and social cognition. Named by Marcus Raichle and colleagues in 2001, after 1990s PET studies had shown its regions deactivating during tasks (Raichle et al., 2001; Raichle, 2015), the DMN has become central to understanding consciousness, particularly the relationship between brain activity and subjective experience.
 
 Standard neuroscience interprets DMN activity as *generating* self-referential experience through neural processing. The Unfinishable Map proposes an alternative reading: the DMN may function as part of the brain's [[filter-theory|filtering mechanism]]—constraining consciousness to self-referential narrative and loosening during states that expand phenomenal access. Both interpretations account for the same empirical data; they differ in what they claim about the relationship between neural activity and consciousness itself.
+
+<details class="yt-embed" data-video-id="-EXgKtdOZmc">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/-EXgKtdOZmc">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Anatomy and Function
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-29
-ai_modified: 2026-11-01 22:52:33+00:00
+ai_modified: 2026-12-21 21:42:28.115274+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -20,10 +20,15 @@ date: &id001 2026-01-29
 description: The brain's self-referential system, active at rest. May constrain consciousness
   to personal narrative, though newer imaging spreads that constraint wider.
 draft: false
+embedded_videos:
+- embedded: 2026-12-21 21:42:28.115274+00:00
+  id: -EXgKtdOZmc
+  source: notebooklm/0257-01-default-mode-network
+  url: https://www.youtube-nocookie.com/embed/-EXgKtdOZmc
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-01 22:52:33+00:00
-lastmod: 2026-11-01 22:52:33+00:00
+lastmod: 2026-12-21 21:42:28.115274+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -37,6 +42,12 @@ topics:
 The default mode network (DMN) is a set of brain regions active when the mind is not engaged in external tasks—during mind-wandering, autobiographical memory, self-referential thinking, and social cognition. Named by Marcus Raichle and colleagues in 2001, after 1990s PET studies had shown its regions deactivating during tasks (Raichle et al., 2001; Raichle, 2015), the DMN has become central to understanding consciousness, particularly the relationship between brain activity and subjective experience.
 
 Standard neuroscience interprets DMN activity as *generating* self-referential experience through neural processing. The Unfinishable Map proposes an alternative reading: the DMN may function as part of the brain's [filtering mechanism](/concepts/filter-theory/)—constraining consciousness to self-referential narrative and loosening during states that expand phenomenal access. Both interpretations account for the same empirical data; they differ in what they claim about the relationship between neural activity and consciousness itself.
+
+<details class="yt-embed" data-video-id="-EXgKtdOZmc">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/-EXgKtdOZmc">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Anatomy and Function
 

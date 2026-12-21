@@ -9823,16 +9823,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Review file**: `reviews/outer-review-2026-12-20-claude-fable-5-2.md`
 - **Notes**: Synthesis apex, working title "The Predictive-Processing Rival". Sources to synthesise: `concepts/predictive-processing`, `topics/predictive-processing-and-dualism` and its deep reviews (2026-07-15, 2026-09-30), `topics/phenomenology-of-anticipation`. Model the stance on `apex/cross-modal-capability-division`: name the rival's best version (Laukkonen, Friston & Chandaria 2025, *Neurosci. Biobehav. Rev.* 176:106296; verify at publisher), say which of the beautiful-loop theory's three conditions the Map contests and why, say which data the rival explains as well as the Map does, and say what result would move the Map. Do not recruit active inference as an instance of quantum selection (the 2026-09-30 deep review removed that conflation). The reviewer also flags that deep-review carry-forward lines such as "beautiful-loop undefeated-rival status … do not re-flag" freeze a verdict; the apex should state the rival's status with a date and reasons, not inherit the freeze. Must carry a "Relation to Site Perspective" section and, per the apex rules, an Evidence-and-Dependency ledger. Tenet 5 binds either side. No "This is not X. It is Y."; no "load-bearing". ai_modified from `date -u`; ai_system = your own actual model id.
 
-### P2: `voids/perceptual-reality-monitoring-void` L125 calls a signal-strength threshold "provably insufficient" via the Perky effect, which is what a threshold model PREDICTS (Dijkstra & Fleming 2023 propose exactly that model, uncited); L69 drops Mazor from the 2024 JoV authors
-- **Type**: refine-draft
-- **File**: obsidian/voids/perceptual-reality-monitoring-void.md
-- **Status**: pending
-- **Source**: optimistic-review 2026-12-20 priority 1 (perceptual construction wing)
-- **Generated**: 2026-12-20
-- **Review file**: `reviews/optimistic-2026-12-20-perceptual-construction-wing.md`
-- **Headroom**: 335 by analyze_length at 09:2xZ (voids hard 3,000, gate `>=`); target <= +60.
-- **Notes**: Driver-grepped 09:2xZ: "provably insufficient" and "Dijkstra and Fleming" each count 1 in the obsidian file. (1) L125: re-scope to "the threshold is introspectively invisible", not "thresholds fail"; a weak real signal judged imagined is the threshold model's prediction. Cite Dijkstra, N. & Fleming, S.M. (2023), Nature Communications 14:1627 (PMC10036541; reviewer-verified) — verify at PMC before citing. (2) L69: "Dijkstra and Fleming" -> "Dijkstra, Mazor and Fleming" (2024 JoV, PMC11146086; matches the page's own reference list). (3) One clause in the falsifiability section that participants showed some global, task-level metacognitive insight (same 2024 paper). (4) L123 "expects on dualism" -> "compatible with". (5) Link `[[perceptual-failure-and-the-interface]]`. Voids support no tenet ([P-V3](/positions/voids-as-evidence/#p-v3)).
-
 ### P3: `concepts/perception` L76, L98 and the L112 further-reading gloss state perceptual-failure evidence at a strength `topics/perceptual-failure-and-the-interface` has since withdrawn ("fit, do not establish")
 - **Type**: refine-draft
 - **File**: obsidian/concepts/perception.md
@@ -9988,6 +9978,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-21: `voids/perceptual-reality-monitoring-void` L125 calls a signal-strength threshold "provably insufficient" via the Perky effect, which is what a threshold model PREDICTS (Dijkstra & Fleming 2023 propose exactly that model, uncited); L69 drops Mazor from the 2024 JoV authors
+- **Type**: refine-draft
+- **File**: obsidian/voids/perceptual-reality-monitoring-void.md
+- **Notes**: Driver-grepped 09:2xZ: "provably insufficient" and "Dijkstra and Fleming" each count 1 in the obsidian file. (1) L125: re-scope to "the threshold is introspectively invisible", not "thresholds fail"; a weak real signal judged imagined is the threshold model's prediction. Cite Dijkstra, N. & Fleming, S.M. (2023), Nature Communications 14:1627 (PMC10036541; reviewer-verified) — verify at PMC before citing. (2) L69: "Dijkstra and Fleming" -> "Dijkstra, Mazor and Fleming" (2024 JoV, PMC11146086; matches the page's own reference list). (3) One clause in the falsifiability section that participants showed some global, task-level metacognitive insight (same 2024 paper). (4) L123 "expects on dualism" -> "compatible with". (5) Link `[[perceptual-failure-and-the-interface]]`. Voids support no tenet ([P-V3](/positions/voids-as-evidence/#p-v3)).
 
 ### ✓ 2026-12-21: `topics/the-interface-problem` L117 says Schwartz's OCD research "provides indirect support" for Stapp's Zeno model, while `topics/empirical-evidence-for-consciousness-selecting` L123 grades the same OCD/PET finding as Hebbian plasticity with "No quantum step ... implied"
 - **Type**: refine-draft
