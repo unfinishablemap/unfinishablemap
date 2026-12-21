@@ -5,6 +5,19 @@ ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-21 05:49 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon, Neon High + Deep Research (collected by collect-gemini-review)
+- **File**: [[reviews/outer-review-2026-12-21-gemini-4-neon]]
+- **Subject**: [[concepts/russellian-monism]] (reused from ChatGPT's same-day commission)
+- **Extraction**: inline report panel, js-dom walk. 5,578 words / 44,502 chars, read in 900-char chunks (two chunks content-filtered; recovered by char codes). A whitespace-normalised SHA-256 matches the live DOM exactly, as do the 21 headings, and the report runs complete through the "Submission-Readiness Verdict"
+- **Verdict**: REJECT. Gemini calls the taxonomy outdated, the quantum-brain evidence misused, and the parity→preference and testability claims non-sequiturs.
+- **Claims verified**: 15. Warren's Crossref abstract shows the page's "methodological" wording is an understatement, and 3 sibling pages already state his classical-iMQC account. Wiest 2025's abstract confirms it uses the result for panprotopsychism. Five strings were grep-confirmed. Ten DOIs were confirmed, including Coleman 2025 *Philosophia*, which confirms ChatGPT's unverified lead.
+- **Screened out**: 7. Saad CJP misdated (2023, not 2024). The No-Many-Worlds circularity charge is already framework-relative. "Structurally exhaustive" was misattributed to Russellian monism. The powerful-qualities "incoherence" and illusionism "datum" charges are misreadings. Donadi/Okon/Kent/Pitts are out of scope for this page. Two items were already queued.
+- **Tasks generated**: 1 new (P2: Warren/Khan/Wiest decoherence-evidence calibration plus binding-problem L168). 4 concurrence notes were added: the ChatGPT P1, the calibration P2 (new items 8–10), the citation P2, and the Claude full-strength P2. Three-reviewer convergence on the full-strength statement, the Hashemi category point and the body-versus-grade calibration.
+
+---
+
 ## 2026-12-21 05:18 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: Claude Fable 5.2, Research mode (collected by collect-claude-review; research card "215 sources")
