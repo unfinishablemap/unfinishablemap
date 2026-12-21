@@ -5,6 +5,22 @@ ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-21 10:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/russellian-monism]]
+- **Task**: P1 citation currency (Goff 2023, Hashemi year, Baysan, 2024–2026 sweep), from 3/3 outer reviews 2026-12-21
+- **Word count**: 3,253 → 3,323 (+70, analyze_length, reference entries included)
+- **Changes**:
+  - Goff: replaced the unsourced quoted phrase "value-responding universe" (not found as Goff's wording; nearest secondary-source phrasing is "value-responsive designer"/"Value-Selection Hypothesis" in reviews) with an unquoted gloss of cosmic purpose sourced to Goff (2023) *Why? The Purpose of the Universe*, OUP (Crossref: Oxford Academic chapters 10.1093/oso/9780198883760.003.000x, 2023-11-09, incl. "A Conscious Universe"; OUP catalogue: universe "directed towards certain goals")
+  - Hashemi: kept (2024) in text (Crossref issued/online 2024-10-15); reference now reads "90(8), 3747-3766 (online 2024; issue 2025)" (issue 2025-12). In-text on `topics/russellian-monism-versus-bi-aspectual-dualism` already reads 2024 and agrees; not edited
+  - Baysan (2024) added to §The Epiphenomenalism Return, paraphrasing the Crossref/OpenAlex abstract (explanation either misses the phenomenon or is matched by analogous explanations open to rivals); Erkenntnis 90(6) 2437-2453, online 2024-05-05, doi 10.1007/s10670-024-00816-5. Not enlisted for the Map
+  - Brown (2025) reference: added DOI 10.1007/s11406-025-00880-3 (Crossref-confirmed)
+  - James (1890) reference added for the body's existing "James identified in 1890"
+  - Pre-existing (surname, year) orphans repaired: Goff 2017 (now "in his 2017 work") and Chalmers 2013 ("Chalmers (2013)")
+- **Verified but NOT used (could not read text)**: Coleman 2025 *Philosophia* 54(4-5) 1891-1905 doi 10.1007/s11406-025-00927-5 (closed, no abstract); Asian J. Phil. 5 (2026) Liu 00412-0, Wishon 00437-5, Wu 00447-3, Coleman 00450-8 (metadata confirmed at Crossref, no abstracts); Mendelow 2023 AJP 102. Gemini's lead that Brown 2025 answers Mendelow unverified, so the L147 sentence is unchanged. Unverified, not used: Alter & Pereboom 2026, Goff & Roelofs 2025. Strawson reference not added (which work the illusionism paragraph relies on not settled)
+- **Engagement with Baysan**: Mode One (internal: the comparative claim fails on the panpsychist's own explanatory standard)
+- **Published**: yes
+
 ## 2026-12-21 09:45 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/capability-division-problem]]

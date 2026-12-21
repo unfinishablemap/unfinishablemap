@@ -4,7 +4,7 @@ description: "Russellian monism claims quiddities ground consciousness, but face
 created: 2026-01-15
 modified: 2026-12-21
 human_modified: null
-ai_modified: 2026-12-21T09:15:26+00:00
+ai_modified: 2026-12-21T10:14:05+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -52,11 +52,11 @@ This creates space for consciousness. If physics captures only structure, Russel
 
 ### Panpsychist Russellian Monism
 
-Galen Strawson, Philip Goff (in earlier work, resting on the strong [[revelation-thesis|Revelation]] thesis), and others argue that quiddities are phenomenal properties—experience is fundamental and ubiquitous. Every electron has some micro-experience; human consciousness is what micro-experiences look like "from inside" when organized into complex systems. The attraction: this avoids [[emergence]]. Experience doesn't arise from non-conscious matter; it combines.
+Galen Strawson, Philip Goff (in his 2017 work, resting on the strong [[revelation-thesis|Revelation]] thesis), and others argue that quiddities are phenomenal properties—experience is fundamental and ubiquitous. Every electron has some micro-experience; human consciousness is what micro-experiences look like "from inside" when organized into complex systems. The attraction: this avoids [[emergence]]. Experience doesn't arise from non-conscious matter; it combines.
 
 ### Panprotopsychist Russellian Monism
 
-David Chalmers distinguishes [[panprotopsychism|*panprotopsychism*]]: quiddities might be non-phenomenal "protophenomenal" properties that jointly constitute phenomenal properties when appropriately organized. This avoids attributing experience to thermostats and rocks. But Chalmers poses a combination problem for it in turn: if protophenomenal quiddities aren't phenomenal, "protophenomenal zombies" seem conceivable. The conceivability argument that threatens standard physicalism threatens panprotopsychism too.
+David Chalmers (2013) distinguishes [[panprotopsychism|*panprotopsychism*]]: quiddities might be non-phenomenal "protophenomenal" properties that jointly constitute phenomenal properties when appropriately organized. This avoids attributing experience to thermostats and rocks. But Chalmers poses a combination problem for it in turn: if protophenomenal quiddities aren't phenomenal, "protophenomenal zombies" seem conceivable. The conceivability argument that threatens standard physicalism threatens panprotopsychism too.
 
 ## The Combination Problem
 
@@ -68,7 +68,7 @@ Proposed solutions remain contested. Goff's "phenomenal bonding"—a primitive r
 
 Russellian monism is often presented as a unified research programme, but it has fragmented into variants that disagree on fundamental questions. Kind (2015) develops a "collapse thesis": the four positions (phenomenal, protophenomenal, neutral and physical Russellian monism) reduce to two. She is inclined to see the view as "dividing into a version of dualism and a version of physicalism, both of which would be nontraditional in important respects." If so, Russellian monism does not break free of the physicalism/dualism divide; defenders reply that it frames that dispute rather than settling it.
 
-Brown (2025) offers a recent defence of the long-established *physicalist* version, where categorical properties that ground dispositions are genuinely physical, not protomental—"Russellian physicalism." Hashemi (2024) argues that Russellian panpsychism is best understood as *dual-aspect monism*, with mental and physical as "two authentic facets of a singular entity or property." And Goff's cosmopsychism has evolved into a "value-responding universe" thesis that bears little resemblance to Strawson's original panpsychism. These variants share the "three core theses" Alter and Pereboom (2023) identify: structuralism about physics, realism about quiddities, and quidditism about consciousness. They disagree about how quiddities bear on consciousness—constituting it, alone or with structure, or giving rise to it—so they are rival completions of one programme.
+Brown (2025) offers a recent defence of the long-established *physicalist* version, where categorical properties that ground dispositions are genuinely physical, not protomental—"Russellian physicalism." Hashemi (2024) argues that Russellian panpsychism is best understood as *dual-aspect monism*, with mental and physical as "two authentic facets of a singular entity or property." And Goff pairs cosmopsychism with cosmic purpose—a universe directed toward goals (Goff 2023)—far from Strawson's original panpsychism. These variants share the "three core theses" Alter and Pereboom (2023) identify: structuralism about physics, realism about quiddities, and quidditism about consciousness. They disagree about how quiddities bear on consciousness—constituting it, alone or with structure, or giving rise to it—so they are rival completions of one programme.
 
 The proliferation matters epistemically. A framework compatible with physicalism, dualism, panpsychism, cosmopsychism, and many-worlds interpretation makes no distinctive predictions until a completion is chosen—underdetermination rather than defect. The Map's bi-aspectual interactionism is more constrained: it commits to ontological dualism, causal interaction at quantum indeterminacies, and rejection of many-worlds. By taking definite positions where Russellian monism stays neutral, it exposes itself to disconfirmation that an interpretation-neutral framework avoids—via the decoherence and coupling conditions below, not Born-rule deviations. This is a methodological contrast, not evidence that the Map is true—a more falsifiable theory is more testable, not thereby more likely.
 
@@ -88,7 +88,7 @@ Brian Cutter (2019) presses further: Russellian monism is not merely equivalent 
 
 ### The Epiphenomenalism Return
 
-Russellian monism was motivated partly by avoiding [[concepts/epiphenomenalism|epiphenomenalism]]—if quiddities ground physical dispositions, consciousness is causally relevant. Howell (2015) presses the sharpest objection, built on what Alter and Coleman (2021) call the *contingency thesis*. If quiddity Q1 grounds negative charge in the actual world but a distinct quiddity Q2 could ground the same disposition in another possible world, quiddities make no distinctive causal contribution *in virtue of their phenomenal character*. As Howell puts it, "The best [Russellian monism] can hope for is that phenomenal properties are causally relevant, but not in virtue of their phenomenality." Robinson (2018) reaches a kindred verdict by another route. If either is right, epiphenomenalism returns under monist vocabulary—a specific instance of [[the-epiphenomenalist-threat|the broader epiphenomenalist threat]] that the Map addresses through its quantum interaction mechanism. Replies deny either that contingent grounding means causal irrelevance or that the grounding is contingent (Alter and Pereboom 2023), and Alter and Coleman (2021) argue that neither Howell's version nor a generic one succeeds. The [[quiddity-epiphenomenalism-and-the-contingency-thesis|contingency-thesis analysis]] unpacks why the swappable grounding relation, not merely its existence, would make the felt character causally idle, what each reply costs, and why the objection targets grounding strategies rather than the Map's delegatory route.
+Russellian monism was motivated partly by avoiding [[concepts/epiphenomenalism|epiphenomenalism]]—if quiddities ground physical dispositions, consciousness is causally relevant. Howell (2015) presses the sharpest objection, built on what Alter and Coleman (2021) call the *contingency thesis*. If quiddity Q1 grounds negative charge in the actual world but a distinct quiddity Q2 could ground the same disposition in another possible world, quiddities make no distinctive causal contribution *in virtue of their phenomenal character*. As Howell puts it, "The best [Russellian monism] can hope for is that phenomenal properties are causally relevant, but not in virtue of their phenomenality." Robinson (2018) reaches a kindred verdict by another route. If either is right, epiphenomenalism returns under monist vocabulary—a specific instance of [[the-epiphenomenalist-threat|the broader epiphenomenalist threat]] that the Map addresses through its quantum interaction mechanism. Replies deny either that contingent grounding means causal irrelevance or that the grounding is contingent (Alter and Pereboom 2023), and Alter and Coleman (2021) argue that neither Howell's version nor a generic one succeeds. Baysan (2024) argues the Russellian explanation of mental causation either misses the phenomenon at issue or is matched by analogous explanations open to rival non-physicalist views. The [[quiddity-epiphenomenalism-and-the-contingency-thesis|contingency-thesis analysis]] unpacks why the swappable grounding relation, not merely its existence, would make the felt character causally idle, what each reply costs, and why the objection targets grounding strategies rather than the Map's delegatory route.
 
 ### The Map's Advantages
 
@@ -165,13 +165,16 @@ The Map's preference for interactionist dualism over Russellian monism would be 
 
 1. Alter, T. & Coleman, S. (2021). Russellian monism and mental causation. *Noûs*, 55(2), 409-425. https://doi.org/10.1111/nous.12318
 1. Alter, T. & Pereboom, D. (2023). Russellian monism. *The Stanford Encyclopedia of Philosophy* (substantive revision 4 July 2023). https://plato.stanford.edu/entries/russellian-monism/
-1. Brown, C.D. (2025). How Russellian physicalism helps solve the mind-body problem. *Philosophia*, 53(3), 995-1007.
+1. Baysan, U. (2024). Does panpsychism explain mental causation? *Erkenntnis*, 90(6), 2437-2453 (online 2024; issue 2025). https://doi.org/10.1007/s10670-024-00816-5
+1. Brown, C.D. (2025). How Russellian physicalism helps solve the mind-body problem. *Philosophia*, 53(3), 995-1007. https://doi.org/10.1007/s11406-025-00880-3
 1. Chalmers, D.J. (2013). Panpsychism and panprotopsychism. *The Amherst Lecture in Philosophy*, 8, 1-35. Reprinted in T. Alter & Y. Nagasawa (Eds.), *Consciousness in the Physical World: Perspectives on Russellian Monism* (2015), Oxford University Press.
 1. Cutter, B. (2019). Against the middle ground: Why Russellian monism is unstable. *Analytic Philosophy*, 60(2), 109-129.
 1. Eddington, A. (1928). *The Nature of the Physical World*. Cambridge University Press.
 1. Goff, P. (2017). *Consciousness and Fundamental Reality*. Oxford University Press.
-1. Hashemi, A. (2024). How to understand Russellian panpsychism. *Erkenntnis*, 90(8), 3747-3766. https://doi.org/10.1007/s10670-024-00877-6
+1. Goff, P. (2023). *Why? The Purpose of the Universe*. Oxford University Press.
+1. Hashemi, A. (2024). How to understand Russellian panpsychism. *Erkenntnis*, 90(8), 3747-3766 (online 2024; issue 2025). https://doi.org/10.1007/s10670-024-00877-6
 1. Howell, R.J. (2015). The Russellian monist's problems with mental causation. *The Philosophical Quarterly*, 65(258), 22-39.
+1. James, W. (1890). *The Principles of Psychology*. Henry Holt.
 1. Kerskens, C.M. & López Pérez, D. (2022). Experimental indications of non-classical brain functions. *Journal of Physics Communications*, 6, 105001.
 1. Kind, A. (2015). Pessimism about Russellian monism. In T. Alter & Y. Nagasawa (Eds.), *Consciousness in the Physical World* (pp. 401-421). Oxford University Press.
 1. Miller, G. (2018). Can subjects be proper parts of subjects? The de-combination problem. *Ratio*, 31(2), 137-154.
