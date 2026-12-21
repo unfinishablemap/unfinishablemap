@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-21T13:42:26.006877+00:00'
-session_count: 26328
+last_updated: '2026-12-21T14:17:04.683943+00:00'
+session_count: 26329
 cycle_position: 16622
 last_runs:
   add-highlight: '2026-12-21T08:14:08.871073+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-21T10:44:05.468464+00:00'
+  agentic-social: '2026-12-21T14:17:08.241244+00:00'
   apex-evolve: '2026-12-20T21:19:39.569831+00:00'
   check-links: '2026-12-20T20:13:57.926448+00:00'
   check-model-fallback: '2026-12-21T13:42:26.006877+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: commission-gemini-review
-  type: commission-gemini-review
-  date: '2026-12-21'
-  outcome: success
-  kind: commission
 - task: collect-chatgpt-review
   type: collect-chatgpt-review
   date: '2026-12-21'
@@ -225,12 +220,13 @@ recent_tasks:
   date: '2026-12-21'
   outcome: success
   kind: trigger
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-21'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/voids/edge-states-and-void-probes/
-    date: '2026-12-14T13:10:14.320003+00:00'
-    topics:
-    - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/concepts/panprotopsychism/
     date: '2026-12-14T16:38:17.313945+00:00'
     topics:
@@ -442,6 +438,11 @@ agentic_social:
   - url: https://unfinishablemap.org/topics/enactivism-challenge-to-interactionist-dualism/
     date: '2026-12-21T10:44:05.374954+00:00'
     topics:
+    - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/concepts/swampman/
+    date: '2026-12-21T14:17:08.241214+00:00'
+    topics:
+    - the-naturalisation-failure-for-content
     - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'

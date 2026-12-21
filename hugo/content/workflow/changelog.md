@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 14:47 UTC - deep-review
+- **Status**: Success
+- **File**: [valence-void](/voids/valence-void/)
+- **Word count**: 2,360 → 2,389 (+29, analyze_length; soft 2,000 / hard 3,000)
+- **Critical issues addressed**: 6 (L99 banned construct + unanswerability overclaim; L43 "every direction"; Panksepp without rival, LeDoux & Brown 2017 added and L63 subject fixed; affective-void and mood-void glosses graded; L83 mood comparison made conditional with mood-void's correctability caveat; internal grade drift at L79/L101/L107/Tenet 5)
+- **Medium issues addressed**: 2 (hedonic-contamination duplication compressed; family-paragraph restatement cut)
+- **Citations verified**: LeDoux & Brown 2017 (Europe PMC abstract, "nonconscious inputs"); Veit 2022 p. 277, Meertens 2024 pp. 3-4, Noordhof 2021 p. 178 re-read in full text; Berridge & Robinson 2016 at Crossref. All real-correct.
+- **Engagement**: LeDoux & Brown: Mode Three (rival reported, question left open); Noordhof: Mode Three (reversed order conceded).
+- **Output**: [deep-review-2026-12-21-valence-void](/reviews/deep-review-2026-12-21-valence-void/)
+
 ## 2026-12-21 12:46 UTC - refine-draft
 - **Status**: Success
 - **File**: [russellian-monism](/concepts/russellian-monism/)
