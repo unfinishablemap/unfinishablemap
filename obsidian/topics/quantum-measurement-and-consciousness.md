@@ -2,9 +2,9 @@
 title: "Quantum Measurement and Consciousness"
 description: "Under single-world collapse realism, the measurement problem and the hard problem are structurally parallel: both concern where first-person facts resist absorption into third-person descriptions. The Map reads them as two faces of the consciousness-physics interface."
 created: 2026-02-01
-modified: 2026-12-04
+modified: 2026-12-21
 human_modified:
-ai_modified: 2026-12-19T17:13:49+00:00
+ai_modified: 2026-12-21T15:12:34+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -111,7 +111,7 @@ If measurement requires an observer, and the observer's presence changes outcome
 
 The [[causal-closure|causal closure]] principle—every physical event has a sufficient physical cause—is often deployed against consciousness playing any physical role. But at quantum measurement, physics fixes the *distribution* of outcomes but not *which* outcome becomes actual. This creates what the Map calls the **causal closure loophole**:
 
-**No energy required.** Selecting among outcomes need not inject energy. In certain scenarios, possible outcomes are equi-energetic, and biasing toward one doesn't violate conservation laws. (See [[conservation-laws-and-mental-causation]] for the detailed argument.)
+**No energy required.** Selecting among outcomes need not inject energy. In the equi-energetic case biasing toward one outcome is trivially conservative; in general outcomes differ in energy, and what the selection framework preserves, on the Map's reading, is energy in expectation across the ensemble rather than on each trial. (See [[conservation-laws-and-mental-causation]] for the detailed argument.)
 
 **Statistical compatibility.** On the Map's corridor-dualist working hypothesis, selection preserves Born statistics over ensembles while determining first-person outcomes. Whether Born-bending variants are required instead is a [[born-rule-and-the-consciousness-interface|live empirical question]].
 
@@ -141,7 +141,7 @@ The strength: consciousness is causally efficacious—[[tenets#^bidirectional-in
 
 Every interpretation either smuggles the observer in through a back door, eliminates them at too high a cost, or presupposes them without analysis. If the measurement problem is an instance of the hard problem, this persistent disagreement is expected: trying to solve it with more physics is like trying to solve the hard problem with more neuroscience. That expectation is weak evidence, though, since empirical equivalence predicts the same stalemate without granting consciousness any role—the pattern fits the Map's reading rather than selecting it.
 
-The structural parallel reveals that interpretations of quantum mechanics are implicitly positions on consciousness. Many-worlds denies that first-person selection is genuine—parallel to eliminativism about qualia. Hidden variables deny the gap itself—parallel to reductive physicalism. Objective collapse accepts a physical gap but declines to fill it with consciousness—parallel to [[mysterianism]]. QBism embraces the observer but presupposes the consciousness it cannot explain—a feature the [[pragmatist-quantum-foundations-and-the-agent|wider pragmatist family]] (QBism, Healey, Brukner-Zeilinger, Stapp) shares, and which dualism supplies.
+The structural parallel reveals that interpretations of quantum mechanics are implicitly positions on consciousness. Branch-egalitarian many-worlds denies that first-person selection is genuine—parallel to eliminativism about qualia; centred-world versions such as List's accept first-personal facts, so the parallel holds only for the egalitarian reading (see [[many-worlds-argument]]). Hidden variables deny the gap itself—parallel to reductive physicalism. Objective collapse accepts a physical gap but declines to fill it with consciousness—parallel to [[mysterianism]]. QBism embraces the observer but presupposes the consciousness it cannot explain—a feature the [[pragmatist-quantum-foundations-and-the-agent|wider pragmatist family]] (QBism, Healey, Brukner-Zeilinger, Stapp) shares, and which dualism supplies.
 
 These mappings follow from the structural identity between the two problems and contribute to the [[the-convergence-argument-for-dualism|broader convergence argument for dualism]], at that argument's own grade: the lines share premises, so their agreement is coherence within the Map's framework until an independence test is passed ([[positions/methodology-and-calibration#^p-m2|P-M2]]).
 

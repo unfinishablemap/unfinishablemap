@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 15:12 UTC - refine-draft
+- **Status**: Success (driver-direct)
+- **Task**: P2 topics/quantum-measurement-and-consciousness, two loci (Gemini 4 Neon outer review 2026-12-20)
+- **Change**: (1) L144 many-worlds parallel now names the branch-egalitarian reading and notes centred-world versions (List) accept first-personal facts, linking many-worlds-argument, consistent with L82 'interpretation-relative'. (2) L114 'No energy required' now says the equi-energetic case is trivial and that in general the selection framework preserves energy in expectation across the ensemble, not per trial, on the Map's reading (matches concepts/conservation-laws-and-mental-causation L97). Coordinated P3 loci (L128, L156, L174) untouched. 3,627 -> 3,671.
+
 ## 2026-12-21 14:47 UTC - deep-review
 - **Status**: Success
 - **File**: [valence-void](/voids/valence-void/)

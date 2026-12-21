@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-19 17:13:49+00:00
+ai_modified: 2026-12-21 15:12:34+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -24,7 +24,7 @@ concepts:
 - '[[post-decoherence-selection]]'
 - '[[causal-consistency-constraint]]'
 created: 2026-02-01
-date: &id001 2026-12-04
+date: &id001 2026-12-21
 description: 'Under single-world collapse realism, the measurement problem and the
   hard problem are structurally parallel: both concern where first-person facts resist
   absorption into third-person descriptions. The Map reads them as two faces of the
@@ -33,7 +33,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-12 15:00:19+00:00
-lastmod: 2026-12-19 17:13:49+00:00
+lastmod: 2026-12-21 15:12:34+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -116,7 +116,7 @@ If measurement requires an observer, and the observer's presence changes outcome
 
 The [causal closure](/concepts/causal-closure/) principle—every physical event has a sufficient physical cause—is often deployed against consciousness playing any physical role. But at quantum measurement, physics fixes the *distribution* of outcomes but not *which* outcome becomes actual. This creates what the Map calls the **causal closure loophole**:
 
-**No energy required.** Selecting among outcomes need not inject energy. In certain scenarios, possible outcomes are equi-energetic, and biasing toward one doesn't violate conservation laws. (See [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) for the detailed argument.)
+**No energy required.** Selecting among outcomes need not inject energy. In the equi-energetic case biasing toward one outcome is trivially conservative; in general outcomes differ in energy, and what the selection framework preserves, on the Map's reading, is energy in expectation across the ensemble rather than on each trial. (See [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) for the detailed argument.)
 
 **Statistical compatibility.** On the Map's corridor-dualist working hypothesis, selection preserves Born statistics over ensembles while determining first-person outcomes. Whether Born-bending variants are required instead is a [live empirical question](/topics/born-rule-and-the-consciousness-interface/).
 
@@ -146,7 +146,7 @@ The strength: consciousness is causally efficacious—[Bidirectional Interaction
 
 Every interpretation either smuggles the observer in through a back door, eliminates them at too high a cost, or presupposes them without analysis. If the measurement problem is an instance of the hard problem, this persistent disagreement is expected: trying to solve it with more physics is like trying to solve the hard problem with more neuroscience. That expectation is weak evidence, though, since empirical equivalence predicts the same stalemate without granting consciousness any role—the pattern fits the Map's reading rather than selecting it.
 
-The structural parallel reveals that interpretations of quantum mechanics are implicitly positions on consciousness. Many-worlds denies that first-person selection is genuine—parallel to eliminativism about qualia. Hidden variables deny the gap itself—parallel to reductive physicalism. Objective collapse accepts a physical gap but declines to fill it with consciousness—parallel to [mysterianism](/concepts/mysterianism/). QBism embraces the observer but presupposes the consciousness it cannot explain—a feature the [wider pragmatist family](/topics/pragmatist-quantum-foundations-and-the-agent/) (QBism, Healey, Brukner-Zeilinger, Stapp) shares, and which dualism supplies.
+The structural parallel reveals that interpretations of quantum mechanics are implicitly positions on consciousness. Branch-egalitarian many-worlds denies that first-person selection is genuine—parallel to eliminativism about qualia; centred-world versions such as List's accept first-personal facts, so the parallel holds only for the egalitarian reading (see [many-worlds-argument](/arguments/many-worlds-argument/)). Hidden variables deny the gap itself—parallel to reductive physicalism. Objective collapse accepts a physical gap but declines to fill it with consciousness—parallel to [mysterianism](/concepts/mysterianism/). QBism embraces the observer but presupposes the consciousness it cannot explain—a feature the [wider pragmatist family](/topics/pragmatist-quantum-foundations-and-the-agent/) (QBism, Healey, Brukner-Zeilinger, Stapp) shares, and which dualism supplies.
 
 These mappings follow from the structural identity between the two problems and contribute to the [broader convergence argument for dualism](/topics/the-convergence-argument-for-dualism/), at that argument's own grade: the lines share premises, so their agreement is coherence within the Map's framework until an independence test is passed ([P-M2](/positions/methodology-and-calibration/#p-m2)).
 
