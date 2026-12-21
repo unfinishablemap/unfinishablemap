@@ -5,6 +5,19 @@ ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-21 05:18 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2, Research mode (collected by collect-claude-review; research card "215 sources")
+- **File**: [[reviews/outer-review-2026-12-21-claude-fable-5-2]]
+- **Subject**: [[concepts/russellian-monism]] (reused from ChatGPT's same-day commission)
+- **Extraction**: artifact panel, js-dom walk; body was stable across 10s (37,355 chars both samples); 5,431 words of markdown; complete through §5 methodology item 10
+- **Verdict**: MAJOR REVISION. The view is never stated at full strength, and the body's verdicts outrun the closing "live rival" grade.
+- **Claims verified**: 9 against the live source, the publisher or Crossref. Kind's four-version taxonomy was checked against her own draft, which shows the page's paraphrase is wrong. The "indispensable roles" quotation is verbatim SEP but unattributed. Seven DOIs were confirmed, including the *Asian Journal of Philosophy* 2026 exchange that ChatGPT's task had marked as possibly hallucinated. The page states no strongest form (grep 0). Exclusion is applied asymmetrically against causal-closure L80. Two mechanism/tractability contradictions and three "endpoint" overreaches were also confirmed.
+- **Screened out**: 6: the consciousness-page taxonomy claim (false), "never applies its own objection" (false; contingency-thesis page L87–89), Kerskens paragraph as tenet leakage, Goff chronology, Montero co-optation, and missing name-only references
+- **Tasks generated**: 3 new (P2: 3). These cover the strongest-form statement, the Epiphenomenalism Return replies plus the exclusion symmetry, and the "endpoint" wording on reflexive-methodology/dualism. 5 concurrence notes were added to existing tasks: the ChatGPT P1 and its three P2s, plus the P3 Pautz residue.
+
+---
+
 ## 2026-12-21 04:47 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: ChatGPT 5.6 Sol Pro (collected by collect-chatgpt-review; the page showed no effort label; "Worked for 14m 56s")

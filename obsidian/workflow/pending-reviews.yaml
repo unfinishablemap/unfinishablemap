@@ -31,9 +31,9 @@
   commissioned_at: '2026-12-21T03:14:26.819178+00:00'
   prompt_summary: Hostile-referee audit of concepts/russellian-monism
   target_filename: outer-review-2026-12-21-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-21T05:13:59.398052+00:00'
   failure_reason: null
   prompt_text: 'Act as a hostile but fair referee and audit the article https://unfinishablemap.org/concepts/russellian-monism/
     on The Unfinishable Map (https://unfinishablemap.org), a philosophy site defending
