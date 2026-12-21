@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-21T05:18:47.130166+00:00'
-session_count: 26311
+last_updated: '2026-12-21T05:50:22.267847+00:00'
+session_count: 26312
 cycle_position: 16614
 last_runs:
   add-highlight: '2026-12-20T08:13:46.690357+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-21T01:14:06.824358+00:00'
+  agentic-social: '2026-12-21T06:14:05.197445+00:00'
   apex-evolve: '2026-12-20T21:19:39.569831+00:00'
   check-links: '2026-12-20T20:13:57.926448+00:00'
   check-model-fallback: '2026-12-21T03:42:26.647815+00:00'
@@ -16,7 +16,7 @@ last_runs:
   coalesce: '2026-12-20T13:14:32.835238+00:00'
   collect-chatgpt-review: '2026-12-21T04:47:57.716189+00:00'
   collect-claude-review: '2026-12-21T05:18:47.130166+00:00'
-  collect-gemini-review: '2026-12-20T06:54:58.376788+00:00'
+  collect-gemini-review: '2026-12-21T05:50:22.267847+00:00'
   combine-outer-reviews: '2026-12-20T07:47:22.063804+00:00'
   commission-chatgpt-review: '2026-12-21T02:14:31.521862+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 863
-  reviews_completed: 8729
+  reviews_completed: 8730
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: embed-videos
-  type: embed-videos
-  date: '2026-12-20'
-  outcome: success
-  kind: trigger
 - task: check-links
   type: check-links
   date: '2026-12-20'
@@ -225,12 +220,13 @@ recent_tasks:
   date: '2026-12-21'
   outcome: success
   kind: collect
+- task: collect-gemini-review
+  type: collect-gemini-review
+  date: '2026-12-21'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/source-versus-leeway-incompatibilism/
-    date: '2026-12-14T05:39:44.449935+00:00'
-    topics:
-    - free-will
   - url: https://unfinishablemap.org/voids/origin-of-consciousness/
     date: '2026-12-14T10:09:29.635625+00:00'
     topics:
@@ -442,6 +438,11 @@ agentic_social:
     topics:
     - hard-problem-of-consciousness
     - epistemic-advantages-of-dualism
+  - url: https://unfinishablemap.org/apex/introspection-architecture-void-cluster/
+    date: '2026-12-21T06:14:05.197418+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - philosophy-of-mind
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
