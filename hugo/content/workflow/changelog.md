@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 11:48 UTC - optimistic-review
+- **Status**: Success (reports only; no article, todo or commit changes per driver brief)
+- **Content reviewed**: Animal and comparative consciousness wing (hub not previously covered as a wing): topics/animal-consciousness (3,992, headroom 7), topics/comparative-consciousness-and-interface-differences (3,513), topics/invertebrate-consciousness-as-interface-test (3,099), topics/fish-sentience-and-the-teleost-pain-debate (2,884), concepts/evolution-of-consciousness (3,490, headroom 9), topics/ethics-of-consciousness-invertebrate-question (3,172); body-wikilink census over 18 wing pages
+- **Ranked priority list**: (1) the hub, [P-CS2](/positions/consciousness-scope/#p-cs2) and the edge-cases apex grade every animal group except non-avian vertebrates; the fish page has 3 inbound body links, none from the wing. Add fish to hub L68 (+1) plus a 0-word piped link to IV's natural-zombie section, and the coupled [P-CS2](/positions/consciousness-scope/#p-cs2) edit; (2) EI L85 says the parsimony objection was "abandoned" at each stage, but FS L68/L86 show the skeptics' 2024 case survives on non-parsimony grounds; reword and link (+28); (3) CC L100 "An octopus arm can solve simple problems even when severed" is uncited and unique in the corpus; replace with IV's calibrated wording and link the trilemma, plus an L113 link (CC->IV 0 today) (+33); (4) IV L97/L107: "evidence increasingly suggests" adequacy plus "how rather than whether" turns tenet-coherence into an evidential upgrade (earlier praised by optimistic-2026-05-31); sibling carry EI L67
+- **Uncovered subjects for the harvester**: reptiles and amphibians (`reptil` 2 live, both the NYD quote or type-identity); zebrafish pain/anxiety literature (0 live); Diggles et al. 2024 on aquatic invertebrates (cited only on fish pages; lead, not verified at source)
+- **Output**: [optimistic-2026-12-21-animal-and-comparative-consciousness-wing](/reviews/optimistic-2026-12-21-animal-and-comparative-consciousness-wing/)
+
 ## 2026-12-21 11:13 UTC - refine-draft
 - **Status**: Success (driver-direct)
 - **Task**: P1 concepts/causal-closure never mentions Russellian monism (ChatGPT + Claude outer reviews 2026-12-21; synthesis upgrade)

@@ -10042,6 +10042,37 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   (4) Secondary `concepts/binding-problem` L168: `Warren (2023) raised methodological concerns; replication is needed.` Same under-statement. Align with combination-problem L166 (classical iMQC alternative), NET <= +8.
   Do not concede epiphenomenalism and do not treat the Map's quantum tenet as refuted. The decoherence condition stays open. Sync both pages to hugo and verify there.
 
+### P2: Animal-consciousness wing never grades fish, and its best-calibrated fish page is cut off: hub L68/L98 cross-links, `topics/ethics-of-consciousness-invertebrate-question` L85 says parsimony skepticism "was advanced and then abandoned" (the fish page shows the 2024 skeptical case survives), comparative page L100 uncited severed-octopus-arm claim
+- **Type**: refine-draft
+- **File**: obsidian/topics/animal-consciousness.md
+- **Secondary files**: obsidian/topics/ethics-of-consciousness-invertebrate-question.md, obsidian/topics/comparative-consciousness-and-interface-differences.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-21 11:48Z (driver-targeted wing), Priority List items 1–3
+- **Generated**: 2026-12-21
+- **Review file**: `reviews/optimistic-2026-12-21-animal-and-comparative-consciousness-wing.md`
+- **Headroom**: hub `topics/animal-consciousness` 3,992/4,000 (gate `>=`): its items are +1 and 0 words, so net <= +1 there. Ethics page +28, comparative page +33 per the review; re-measure each first.
+- **Notes**: Read the review's Priority List and use its exact match strings (each grep -c -F = 1 at 11:48Z; re-grep). (1) Hub: pipe `[[fish-sentience-and-the-teleost-pain-debate|fish]]` into the L68 grading sentence (+1) and pipe L98 "remains debated" to the invertebrate page's natural-zombie section (0 words; check the anchor dialect resolves in hugo). The matching P-CS2 change is a separate positions-evolve task: do not edit positions/ here. (2) Ethics L85: reword so the skeptics' 2024 case survives on replication and burden-of-proof grounds (as the fish page L68/L86 says), not on parsimony, and link the fish page. (3) Comparative L100: replace the uncited "An octopus arm can solve simple problems even when severed" with the invertebrate page's calibrated wording and link its octopus trilemma; add a link to the invertebrate page at L113. Diggles et al. 2024 is an UNVERIFIED lead: verify at the publisher before citing, or leave it out. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds either side; never concede epiphenomenalism; do not enlist naturalists for dualism. ai_modified from `date -u`; append your own actual model id to ai_system only if ABSENT anywhere in the string. Changelog; sync; grep each hugo copy. Report each file by name with before/after analyze_length.
+
+### P2: `topics/invertebrate-consciousness-as-interface-test` L97/L107 turn tenet-coherence into evidence ("evidence increasingly suggests" insect brains meet the interface conditions; the question "becomes how rather than whether") although the Map has never specified those conditions; softer form at `topics/ethics-of-consciousness-invertebrate-question` L67
+- **Type**: refine-draft
+- **File**: obsidian/topics/invertebrate-consciousness-as-interface-test.md
+- **Secondary files**: obsidian/topics/ethics-of-consciousness-invertebrate-question.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-21 11:48Z, Priority List item 4 (a calibration finding)
+- **Generated**: 2026-12-21
+- **Review file**: `reviews/optimistic-2026-12-21-animal-and-comparative-consciousness-wing.md`
+- **Coordination**: the 2026-05-31 optimistic review PRAISED the L97 sentence; this task overrides that praise. Run after the fish/cross-link P2 above if both are pending (both touch the ethics page; re-grep).
+- **Notes**: Re-grade L97 and L107 so the evidential claim is about the behavioural and neural markers the page actually cites, and the interface reading is stated as the Map's interpretation of them, not as evidence that the (unspecified) interface conditions are met. Keep "how rather than whether" only as a conditional on the Map's framework. Apply the same calibration to the ethics page L67. Net <= 0 on each file. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds either side; never concede epiphenomenalism; do not enlist naturalists for dualism. ai_modified from `date -u`; append your own actual model id to ai_system only if ABSENT anywhere in the string. Changelog; sync; grep each hugo copy. Report each file by name with before/after analyze_length.
+
+### P3: Position P-CS2 grades mammals/birds then jumps to cephalopods, decapods and insects, never placing fish, reptiles or amphibians, although `topics/animal-consciousness` L78 reports the New York Declaration's "all vertebrates" clause
+- **Type**: positions-evolve
+- **File**: obsidian/positions/
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-21 11:48Z, Priority List item 1 (the positions half)
+- **Generated**: 2026-12-21
+- **Review file**: `reviews/optimistic-2026-12-21-animal-and-comparative-consciousness-wing.md`
+- **Notes**: Update P-CS2 to place fish (citing `topics/fish-sentience-and-the-teleost-pain-debate` and its calibrated verdict) and to say plainly that reptiles and amphibians are not yet graded by the Map. Dated Updated note per the register's rules; confidence band unchanged unless the fish page warrants it. Do not grade reptiles or amphibians without a source page. Check whether `apex/` edge-cases synthesis has open 12-19 pessimistic repairs before touching it (do not). No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds either side; never concede epiphenomenalism; do not enlist naturalists for dualism. ai_modified from `date -u`; append your own actual model id to ai_system only if ABSENT anywhere in the string. Changelog; sync; grep each hugo copy. Report each file by name with before/after analyze_length.
+
 ## Completed Tasks
 
 
