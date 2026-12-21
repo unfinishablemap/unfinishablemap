@@ -4,7 +4,7 @@ description: "Does mental causation violate energy conservation? Not on the clas
 created: 2026-01-23
 modified: 2026-03-12
 human_modified:
-ai_modified: 2026-12-20T13:47:45+00:00
+ai_modified: 2026-12-21T23:44:57+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -62,15 +62,15 @@ Sean Carroll gives the contemporary physics version (Carroll 2021). The Core The
 
 ### Conservation Is Conditional on Symmetries
 
-Conservation laws are derived, not axiomatic. Emmy Noether's theorem (1918) establishes that each conservation law corresponds to a continuous symmetry of the system's Lagrangian. Energy conservation follows from time-translation symmetry. Break the symmetry, and the corresponding conservation law fails.
+Conservation laws are derived, not axiomatic. By Emmy Noether's theorem (1918), energy conservation follows from the time-translation symmetry of a system's Lagrangian. Break the symmetry, and the law fails.
 
-This has a direct consequence for the mind-body problem. If an immaterial mind acts on a physical system, it constitutes an *external influence* not represented in the system's Lagrangian. External influences break the time-translation symmetry from which energy conservation is derived (Cucu and Pitts 2019). As Pitts (2020) puts it: "expecting conservation to hold in the brain (without looking) simply assumes the falsehood of Cartesianism. Hence Leibniz's objection begs the question."
+If an immaterial mind acts on a physical system, it constitutes an *external influence* not represented in the system's Lagrangian. External influences break the time-translation symmetry from which energy conservation is derived (Cucu and Pitts 2019). As Pitts (2020) puts it: "expecting conservation to hold in the brain (without looking) simply assumes the falsehood of Cartesianism. Hence Leibniz's objection begs the question."
 
-The dialectical situation is symmetric. The conservation objection assumes from the start that no external influences exist — precisely what it is supposed to prove. But equally, the dualist who invokes "external influence" assumes that consciousness *is* non-physical and causally efficacious — precisely what the physicalist disputes. Neither side can settle the matter by appeal to conservation alone. The correct conclusion is not that the physicalist is wrong, but that conservation arguments cannot resolve the debate: they presuppose an answer to the question they purport to address.
+The dialectical situation is symmetric. The conservation objection assumes from the start that no external influences exist — precisely what it is supposed to prove. But equally, the dualist who invokes "external influence" assumes that consciousness *is* non-physical and causally efficacious — precisely what the physicalist disputes. The correct conclusion is not that the physicalist is wrong, but that conservation arguments cannot resolve the debate: they presuppose an answer to the question they purport to address.
 
 ### Conservation Is Local, Not Cosmic
 
-Conservation is also *local*, not global. As Pitts (2020) argues, energy is conserved at each spatial point through local continuity equations, not as a universal sum. Conservation holds "not primarily for the whole universe, but in every place separately." If consciousness breaks symmetry at neural sites, conservation fails *there* while holding in every system where no mental influence operates — stars, refrigerators, particle accelerators. Local failure at the mind-brain interface is consistent with global empirical success.
+Conservation is also *local*. As Pitts (2020) argues, energy is conserved at each spatial point through local continuity equations. Conservation holds "not primarily for the whole universe, but in every place separately." If consciousness breaks symmetry at neural sites, conservation fails *there* while holding in every system where no mental influence operates — stars, refrigerators, particle accelerators. Local failure at the mind-brain interface is consistent with global empirical success.
 
 ### The Core Theory and the Collapse Dynamics
 
@@ -90,13 +90,11 @@ The [[measurement-problem]] remains unsolved. Whether this constitutes a "causal
 
 ### Consciousness as Selector
 
-The "selection not injection" framework proposes: consciousness selects among quantum-permitted outcomes without adding energy. All possible outcomes are already present in the wavefunction with their associated energies. When consciousness biases which outcome actualises, it doesn't inject anything new — it determines which of the pre-existing possibilities becomes real.
+The "selection not injection" framework proposes: consciousness selects among quantum-permitted outcomes without adding energy. All possible outcomes are already present in the wavefunction with their associated energies; biasing which one actualises injects nothing new.
 
 Consider three superposed neural states A, B, and C, each with probability 1/3 and identical energy. If consciousness biases the outcome toward A, total energy is unchanged — only the identity of the actual outcome differs from what pure chance would produce. No new term in the Dirac equation is required because no new energy or force is introduced. This is why mental causation satisfies [[observational-closure]]: the influence is real but produces no empirically detectable deviation from quantum predictions *in the unconditioned aggregate*. The [[consciousness-physics-interface-formalism]] lists conservation-law compatibility among the five constraints any coupling map must respect. The [[causal-consistency-constraint|causal consistency constraint]] (Torres Alegre 2025, a preprint) argues for the structural reason the Born-statistical bound binds: under purification, no-signalling forces the Born form, which the Map extends to any participant in measurement outcomes, so selection-only coupling preserves both Born statistics and ensemble-level energy conservation by the same move. The [[selection-only-channel]] formalises this restriction information-theoretically: a pure selector among brain-prepared alternatives carries at most log₂(N) bits per event, and Born-rule preservation holds of the unconditioned long-run marginal, leaving the mind-conditioned distributions unconstrained ([[born-preserving-causal-efficacy]]). The information-theoretic constraint and the energy constraint are distinct, not one requirement wearing two faces: what balances the energy ledger is the absence of injection, not any limit on the channel's throughput.
 
 The identical-energy case is the simplest illustration, not the general one. In realistic neural systems the superposed states need not share an energy eigenvalue: outcomes A, B, and C may carry *different* energies, and on a single realised trial the actual outcome may differ in energy from the counterfactual chance outcome. Carroll and Lodman (2021) show the same holds for quantum measurement generally: a state with energy |α|²E₁ + |β|²E₂ ends with E₁ or E₂, and no compensating change in apparatus or environment restores the balance. What the selection framework preserves is the *ensemble* energy expectation Σ pᵢEᵢ: consciousness redistributes which individual trials yield which outcome without shifting any outcome's long-run frequency from its Born weight (the Torres Alegre no-signalling move above), so the per-trial energy differences cancel across the ensemble rather than accumulating into a net gain. Conservation is local (Pitts 2020); that it is statistical, tested at the ensemble level rather than the single trial, is the Map's own reading, on which a non-degenerate single-trial difference leaves conservation intact. What preservation of the ensemble mean does *not* by itself establish is thermodynamic innocence — the stronger conditions an innocent selector must meet are stated in [the extractable-work condition](#extractable-work) below.
-
-This framework presupposes that only one quantum outcome becomes actual — a position the Map defends through its [[tenets#^no-many-worlds|rejection of Many-Worlds]] (Tenet 4). Under the Many-Worlds interpretation, every outcome occurs in a parallel branch and there is nothing to select.
 
 This selection operates only within neural systems integrated into the subject's control loop — consciousness biases outcomes in its own brain, not in arbitrary physical systems. The mechanism requires neural representation of alternatives, attentional observation, and developmental integration. See [[brain-specialness-boundary]] for why this locality follows from the mechanism itself rather than being an ad hoc restriction.
 
@@ -118,15 +116,15 @@ A second limitation is thermodynamic. The no-energy-cost accounting holds for id
 
 ### Beck-Eccles Exocytosis Model
 
-Friedrich Beck and John Eccles (1992) proposed a different site: synaptic vesicle release (exocytosis). The probability of vesicular emission at a synapse is well below 1. Quantum tunnelling governs whether a vesicle releases neurotransmitter. Consciousness could bias this tunnelling probability — increasing or decreasing the likelihood of release at specific synapses — without injecting energy, since the tunnelling barrier height and the particle's energy remain fixed.
+Friedrich Beck and John Eccles (1992) proposed a different site: synaptic vesicle release (exocytosis), whose probability at a synapse is well below 1 and which their model treats as governed by quantum tunnelling. Consciousness could bias this tunnelling probability at specific synapses without injecting energy, since the barrier height and the particle's energy remain fixed.
 
-Their model's specific prediction of temperature-independent exocytosis was later disconfirmed, but the conceptual framework — consciousness biasing a quantum probability that is already less than 1 — remains coherent. Danko Georgiev updated the model to locate the tunnelling mechanism in SNARE protein complexes rather than vesicle membranes.
+Their model's specific prediction of temperature-independent exocytosis was later disconfirmed, but the conceptual framework — consciousness biasing a quantum probability that is already less than 1 — remains coherent. Georgiev and Glazebrook (2014) relocated the tunnelling mechanism to SNARE protein complexes.
 
 ### The Decoherence Objection
 
 Doesn't [[decoherence]] destroy quantum superpositions too quickly in warm neural tissue for consciousness to interact with them?
 
-This objection involves two separable questions. Decoherence is extremely rapid in neural tissue. Tegmark (2000) calculated decoherence times: 10^-20 seconds for neuron firing, 10^-13 for microtubules — far shorter than the millisecond timescales of neural processing. If consciousness requires maintaining quantum coherence across neurons, decoherence appears to rule this out.
+Tegmark (2000) calculated decoherence times of 10^-20 seconds for neuron firing and 10^-13 for microtubules — far shorter than the millisecond timescales of neural processing. If consciousness requires maintaining quantum coherence across neurons, decoherence appears to rule this out.
 
 This tension within the selection framework should be stated honestly. Stapp's quantum Zeno mechanism *does* require repeated observation of coherent states. If Tegmark's decoherence timescales are correct, the Zeno mechanism faces a serious difficulty: coherence may dissipate too quickly for attentional observation to stabilise it. Hagan et al. (2002) disputed Tegmark's microtubule parameters, yielding estimates eight to nine orders of magnitude longer, but only for microtubules; Tegmark's neuron-firing figure, which Stapp's ion-channel site faces, stands, and the revision is itself contested.
 
@@ -140,7 +138,7 @@ The claim that causation requires energy transfer is not self-evident. Physics a
 
 **Boundary conditions.** The shape of a container determines where gas molecules go without adding energy to them. Initial conditions and constraints influence outcomes without contributing energy. Selection among quantum outcomes resembles a constraint on which possibility actualises rather than a force that moves matter.
 
-However, there is an important disanalogy. Boundary conditions and initial conditions are themselves physical — spatial and temporal constraints imposed by the physical arrangement of a system. Consciousness, on the dualist view, is non-physical. The analogy shows that "causation without energy transfer" is not conceptually incoherent — physical examples exist. But it does not show that a *non-physical* cause could operate in the same energy-free manner. Consciousness-as-selector is a distinct proposal requiring its own justification, not merely an extension of boundary-condition causation.
+There is an important disanalogy. Boundary and initial conditions are themselves physical, constraints imposed by a system's physical arrangement, while consciousness on the dualist view is non-physical. The analogy shows that "causation without energy transfer" is not conceptually incoherent. It does not show that a *non-physical* cause could operate in the same energy-free manner; consciousness-as-selector is a distinct proposal requiring its own justification.
 
 **Chaotic amplification.** In sensitive neural systems, quantum-level fluctuations at synapses can determine whether a neuron fires — infinitesimal differences in initial conditions produce vastly different outcomes with negligible energy contribution.
 
@@ -155,7 +153,7 @@ The conservation objection conflates two distinct claims:
 
 Conservation laws support (1) for systems meeting the symmetry conditions Noether's theorem requires. They are silent on (2).
 
-This matters because the debate over mental causation isn't really about conservation. The deep question is whether physics is *causally closed* — whether physical causes are not just sufficient but exclusive. As [[causal-closure]] explains, this is a philosophical thesis that cannot be established by physics alone. Pitts (2020) concurs: the a priori argument begs the question; "empirical neuroscience is another matter. So is Einstein's General Relativity", which "makes mental causation harder"; Pitts (2022) argues it forces the simplest classical model of mental influence to vanish, though "the difficulty may diminish for more complicated models". Whether a selection-only channel adding no stress-energy evades that argument is open.
+The deep question is therefore whether physics is *causally closed* — whether physical causes are not just sufficient but exclusive. As [[causal-closure]] explains, this is a philosophical thesis that cannot be established by physics alone. Pitts (2020) concurs: the a priori argument begs the question; "empirical neuroscience is another matter. So is Einstein's General Relativity", which "makes mental causation harder"; Pitts (2022) argues it forces the simplest classical model of mental influence to vanish, though "the difficulty may diminish for more complicated models". Whether a selection-only channel adding no stress-energy evades that argument is open.
 
 ## Objections and Responses
 
@@ -171,7 +169,7 @@ A theory that predicts undetectable effects risks being unfalsifiable. The appro
 
 Critics might see "consciousness selects at quantum indeterminacies" as inserting consciousness wherever physics is incomplete.
 
-*Response*: The proposal isn't that consciousness explains quantum mechanics. Rather, quantum indeterminacy provides a *location* where consciousness could act without contradicting physics. The positive case for consciousness acting there comes from the philosophical arguments for dualism and against [[concepts/epiphenomenalism]], especially the [[bidirectional-interaction|self-stultification argument]].
+*Response*: Consciousness is not offered as an explanation of quantum mechanics. Quantum indeterminacy provides a *location* where consciousness could act without contradicting physics; the positive case that it acts there is the philosophical one just given, especially the [[bidirectional-interaction|self-stultification argument]].
 
 ### "Many-Worlds Eliminates the Problem"
 
@@ -187,9 +185,9 @@ The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet requir
 
 The [[tenets#^no-many-worlds|No Many Worlds]] tenet is essential: the selection framework requires that quantum measurement yields a single actual outcome.
 
-The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet applies to the conservation objection itself. The apparently simpler position — physical causation is all there is, conservation rules out alternatives — purchases parsimony by assuming what it needs to prove. The conservation objection does not deliver the knock-down argument against interactionism that it is often taken to provide.
+The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet applies to the conservation objection itself. Each side presupposes its conclusion here (above), so parsimony settles nothing in either direction.
 
-The Map does not claim certainty about *which* mechanism operates. Whether consciousness acts through the quantum Zeno effect, synaptic tunnelling, or some undiscovered interface remains an open empirical question, and conservation compliance must be audited per mechanism rather than inherited from the framework: the Zeno mechanism's measurement back-action problem shows that a selectional design can still face a live thermodynamic challenge in a thermally coupled brain, and [the extractable-work condition](#extractable-work) is the framework-level entry in that ledger, open at the register's framework-internal grade. The concept established here is narrower: conservation laws do not constitute an a priori physics-based barrier to mental causation.
+The Map does not claim certainty about *which* mechanism operates. Whether consciousness acts through the quantum Zeno effect, synaptic tunnelling, or some undiscovered interface remains an open empirical question, and conservation compliance must be audited per mechanism rather than inherited from the framework: the Zeno mechanism's back-action audit is open (above), and [the extractable-work condition](#extractable-work) is the framework-level entry in that ledger, open at the register's framework-internal grade. The concept established here is narrower: conservation laws do not constitute an a priori physics-based barrier to mental causation.
 
 ## Further Reading
 
@@ -218,3 +216,4 @@ The Map does not claim certainty about *which* mechanism operates. Whether consc
 1. Pitts, J.B. (2022). "General Relativity, Mental Causation, and Energy Conservation." *Erkenntnis*, 87(4), 1931–1973. doi:10.1007/s10670-020-00284-7
 1. Stapp, H. P. (2005). "Quantum Interactive Dualism: An Alternative to Materialism." Lawrence Berkeley National Laboratory (LBNL). (Peer-reviewed version published in *Zygon*, 41(3), 2006.)
 1. Tegmark, M. (2000). "Importance of quantum decoherence in brain processes." *Physical Review E*, 61(4), 4194-4206.
+1. Torres Alegre, E. O. (2025). Causal Consistency Selects the Born Rule. *arXiv:2512.12636*. https://arxiv.org/abs/2512.12636 (arXiv preprint, not yet peer-reviewed).

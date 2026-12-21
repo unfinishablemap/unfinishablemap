@@ -4,6 +4,18 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-21 23:45 UTC - condense
+- **Status**: Partial — redundancy removed; total still over the hard gate because the overage is reference apparatus
+- **File**: [[concepts/conservation-laws-and-mental-causation]]
+- **Before**: 3,801 total = 3,363 body prose + 70 Further Reading + 369 reference list (17 entries, all cited). Prose alone was already 137 under the 3,500 gate; the whole 301-word overage was apparatus.
+- **After**: 3,623 total = 3,167 prose + 70 Further Reading + 386 reference list (18 entries)
+- **Reduction**: 5% total (178 words); prose 6% (196 words)
+- **Technique**: Cut restatement and background only. Noether background compressed; "direct consequence for the mind-body problem" lead-in and the duplicate "Neither side can settle the matter" sentence dropped (the "correct conclusion" sentence that says the same is kept); "not global / not as a universal sum" doublets; third restatement in the selector paragraph; the Many-Worlds presupposition paragraph under "Consciousness as Selector" (same admission stays in the "Many-Worlds Eliminates the Problem" response and the tenet paragraph); Beck-Eccles paragraph tightened, and its flat "Quantum tunnelling governs" regraded to "their model treats as governed by"; two filler sentences opening the decoherence reply; boundary-condition disanalogy tightened with its concession intact; God-of-the-gaps response now points back at the positive case stated one response earlier; Relation-section repeat of the Zeno back-action finding shortened to a back-reference.
+- **Folded-in repair**: tenet-check-2026-12-21 W8 applied as worded: the one-way Occam sentence ("purchases parsimony by assuming what it needs to prove") replaced with "Each side presupposes its conclusion here (above), so parsimony settles nothing in either direction."; the following "knock-down argument" sentence cut as a duplicate of the section's closing sentence (net −27).
+- **Citations**: checked by (surname, year) both ways. No uncited reference entry. One body citation had no entry: Torres Alegre (2025), added from `concepts/causal-consistency-constraint` (+17). Georgiev & Glazebrook (2014) was cited by surname only; year added in the body.
+- **Declined**: nothing further cut to reach 3,450. Getting there needs ~175 more words from prose that is concession, guard or review-installed material (the 2026-12-20 Carroll install, the extractable-work section, the per-trial energy concession, the Zeno thermodynamic audit, the 10-10 entanglement and 12-20 precedents guards). No headings renamed or removed.
+- **Published**: yes
+
 ## 2026-12-21 23:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/quantum-consciousness]] (+ [[topics/motor-control-quantum-zeno]], [[topics/embodied-consciousness]], [[topics/attention-and-the-consciousness-interface]])
