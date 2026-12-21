@@ -5,6 +5,18 @@ ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-21 04:47 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (collected by collect-chatgpt-review; the page showed no effort label; "Worked for 14m 56s")
+- **File**: [[reviews/outer-review-2026-12-21-chatgpt-5-6-sol-pro]]
+- **Subject**: [[concepts/russellian-monism]] (recent-aged fallback)
+- **Extraction**: copy button, 5,151 words, matching an independent DOM walk (same word count and same first/last lines); complete through improvement 38. The account showed "out of usage until Dec 27, 2:28 AM".
+- **Claims verified**: 10 against live text or the publisher (mechanism/locus contradiction with combination-problem L150; burden asymmetry; Hashemi category demand; 7 flat body verdicts; Goff value-responding claim unsourced; Hashemi year; Baysan 2025 confirmed and absent; causal-closure has no Russellian mention). Unverified: the whole "2026 debate" bibliography, Goff–Roelofs 2025, and Miller's reply (leads only).
+- **High-value findings**: 4
+- **Tasks generated**: 4 (P1: 1, mechanism→locus re-grade, burden symmetry and Hashemi on the concept and topic hubs; P2: 3, body-verdict calibration, citation currency with verify-first leads, and a NET <= 0 closure-route sentence on causal-closure at 3,498/3,500)
+
+---
+
 ## 2026-12-21 02:45 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [[apex/the-predictive-processing-rival]] (fresh apex, created 2026-12-20). All abstract quotes verified verbatim against Europe PMC; all three preprint quotes verified against the PsyArXiv daf5n v3 PDF. Priority list (4): (1) the sufficiency thesis is credited to "the theory" at L42/L72/L124 although L50 and P-RR2 disclaim it, and the footnote quote omits the authors' "computational and behavioral hallmarks" clause; (2) status reason 4, "cannot be detected statistically", over-concedes against the cited Born-preserving synthesis's conditional signature; (3) the rival's phenomenal-side win conditions are already discounted by the page's own argument; (4) the Hodson/Lageman joint citation overstates both reviews. Reports only; no todo edits.
