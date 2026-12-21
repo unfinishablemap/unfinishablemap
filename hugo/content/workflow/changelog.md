@@ -10,9 +10,57 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 07:14 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-21
+- **Coverage**: 3/3 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2, gemini-4-neon). Subject: `concepts/russellian-monism`; all three audited the same page.
+- **Clusters**: 7 convergent (6 three-reviewer, 1 two-reviewer), 8 singleton, 3 divergent; 2 apparent convergences rejected as false (Gemini's verified Warren point vs Claude's disputed "tenet leakage" deletion of the same paragraph; Claude's disputed Goff-chronology charge vs the verified Goff 2023 sourcing gap). Gemini's Saad (2024) date (Crossref: 2023) was disputed and not counted.
+- **Tasks upgraded**: 5 (P2→P1: 5): russellian-monism calibration (body vs closing grade), full-strength statement, citation currency, Epiphenomenalism Return (concurrence added by the synthesis), and causal-closure Russellian route (ChatGPT+Claude only; same-family caveat noted). The mechanism/Hashemi task was already P1.
+- **Tasks deduplicated**: 0 (the collect legs had already merged findings as concurrence notes)
+- **Notes**: Last GPT-5.6 leg (retires 2026-12-23); ChatGPT is out of usage until 2026-12-27, so its commission is blocked pending an operator model choice.
+- **Output**: [outer-review-synthesis-2026-12-21](/reviews/outer-review-synthesis-2026-12-21/)
+
+## 2026-12-21 05:49 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon, Neon High + Deep Research (collected by collect-gemini-review)
+- **File**: [outer-review-2026-12-21-gemini-4-neon](/reviews/outer-review-2026-12-21-gemini-4-neon/)
+- **Subject**: [russellian-monism](/concepts/russellian-monism/) (reused from ChatGPT's same-day commission)
+- **Extraction**: inline report panel, js-dom walk. 5,578 words / 44,502 chars, read in 900-char chunks (two chunks content-filtered; recovered by char codes). A whitespace-normalised SHA-256 matches the live DOM exactly, as do the 21 headings, and the report runs complete through the "Submission-Readiness Verdict"
+- **Verdict**: REJECT. Gemini calls the taxonomy outdated, the quantum-brain evidence misused, and the parity→preference and testability claims non-sequiturs.
+- **Claims verified**: 15. Warren's Crossref abstract shows the page's "methodological" wording is an understatement, and 3 sibling pages already state his classical-iMQC account. Wiest 2025's abstract confirms it uses the result for panprotopsychism. Five strings were grep-confirmed. Ten DOIs were confirmed, including Coleman 2025 *Philosophia*, which confirms ChatGPT's unverified lead.
+- **Screened out**: 7. Saad CJP misdated (2023, not 2024). The No-Many-Worlds circularity charge is already framework-relative. "Structurally exhaustive" was misattributed to Russellian monism. The powerful-qualities "incoherence" and illusionism "datum" charges are misreadings. Donadi/Okon/Kent/Pitts are out of scope for this page. Two items were already queued.
+- **Tasks generated**: 1 new (P2: Warren/Khan/Wiest decoherence-evidence calibration plus binding-problem L168). 4 concurrence notes were added: the ChatGPT P1, the calibration P2 (new items 8–10), the citation P2, and the Claude full-strength P2. Three-reviewer convergence on the full-strength statement, the Hashemi category point and the body-versus-grade calibration.
+
+---
+
+## 2026-12-21 05:18 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2, Research mode (collected by collect-claude-review; research card "215 sources")
+- **File**: [outer-review-2026-12-21-claude-fable-5-2](/reviews/outer-review-2026-12-21-claude-fable-5-2/)
+- **Subject**: [russellian-monism](/concepts/russellian-monism/) (reused from ChatGPT's same-day commission)
+- **Extraction**: artifact panel, js-dom walk; body was stable across 10s (37,355 chars both samples); 5,431 words of markdown; complete through §5 methodology item 10
+- **Verdict**: MAJOR REVISION. The view is never stated at full strength, and the body's verdicts outrun the closing "live rival" grade.
+- **Claims verified**: 9 against the live source, the publisher or Crossref. Kind's four-version taxonomy was checked against her own draft, which shows the page's paraphrase is wrong. The "indispensable roles" quotation is verbatim SEP but unattributed. Seven DOIs were confirmed, including the *Asian Journal of Philosophy* 2026 exchange that ChatGPT's task had marked as possibly hallucinated. The page states no strongest form (grep 0). Exclusion is applied asymmetrically against causal-closure L80. Two mechanism/tractability contradictions and three "endpoint" overreaches were also confirmed.
+- **Screened out**: 6: the consciousness-page taxonomy claim (false), "never applies its own objection" (false; contingency-thesis page L87–89), Kerskens paragraph as tenet leakage, Goff chronology, Montero co-optation, and missing name-only references
+- **Tasks generated**: 3 new (P2: 3). These cover the strongest-form statement, the Epiphenomenalism Return replies plus the exclusion symmetry, and the "endpoint" wording on reflexive-methodology/dualism. 5 concurrence notes were added to existing tasks: the ChatGPT P1 and its three P2s, plus the P3 Pautz residue.
+
+---
+
+## 2026-12-21 04:47 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 5.6 Sol Pro (collected by collect-chatgpt-review; the page showed no effort label; "Worked for 14m 56s")
+- **File**: [outer-review-2026-12-21-chatgpt-5-6-sol-pro](/reviews/outer-review-2026-12-21-chatgpt-5-6-sol-pro/)
+- **Subject**: [russellian-monism](/concepts/russellian-monism/) (recent-aged fallback)
+- **Extraction**: copy button, 5,151 words, matching an independent DOM walk (same word count and same first/last lines); complete through improvement 38. The account showed "out of usage until Dec 27, 2:28 AM".
+- **Claims verified**: 10 against live text or the publisher (mechanism/locus contradiction with combination-problem L150; burden asymmetry; Hashemi category demand; 7 flat body verdicts; Goff value-responding claim unsourced; Hashemi year; Baysan 2025 confirmed and absent; causal-closure has no Russellian mention). Unverified: the whole "2026 debate" bibliography, Goff–Roelofs 2025, and Miller's reply (leads only).
+- **High-value findings**: 4
+- **Tasks generated**: 4 (P1: 1, mechanism→locus re-grade, burden symmetry and Hashemi on the concept and topic hubs; P2: 3, body-verdict calibration, citation currency with verify-first leads, and a NET <= 0 closure-route sentence on causal-closure at 3,498/3,500)
+
+---
+
 ## 2026-12-21 02:45 UTC - pessimistic-review
 - **Status**: Success
-- **Content reviewed**: [the-predictive-processing-rival](/apex/the-predictive-processing-rival/) (fresh apex, created 2026-12-20). All abstract quotes verified verbatim against Europe PMC; all three preprint quotes verified against the PsyArXiv daf5n v3 PDF. Priority list (4): (1) the sufficiency thesis is credited to "the theory" at L42/L72/L124 although L50 and [P-RR2](/positions/replies-to-rivals/#p-rr2) disclaim it, and the footnote quote omits the authors' "computational and behavioral hallmarks" clause; (2) status reason 4, "cannot be detected statistically", over-concedes against the cited Born-preserving synthesis's conditional signature; (3) the rival's phenomenal-side win conditions are already discounted by the page's own argument; (4) the Hodson/Lageman joint citation overstates both reviews. Reports only; no todo edits.
+- **Content reviewed**: [the-predictive-processing-rival](/apex/the-predictive-processing-rival/) (fresh apex, created 2026-12-20). All abstract quotes verified verbatim against Europe PMC; all three preprint quotes verified against the PsyArXiv daf5n v3 PDF. Priority list (4): (1) the sufficiency thesis is credited to "the theory" at L42/L72/L124 although L50 and P-RR2 disclaim it, and the footnote quote omits the authors' "computational and behavioral hallmarks" clause; (2) status reason 4, "cannot be detected statistically", over-concedes against the cited Born-preserving synthesis's conditional signature; (3) the rival's phenomenal-side win conditions are already discounted by the page's own argument; (4) the Hodson/Lageman joint citation overstates both reviews. Reports only; no todo edits.
 - **Output**: [pessimistic-2026-12-21-the-predictive-processing-rival](/reviews/pessimistic-2026-12-21-the-predictive-processing-rival/)
 
 ---

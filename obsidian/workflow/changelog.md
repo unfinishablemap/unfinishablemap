@@ -5,6 +5,16 @@ ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-21 07:14 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-21
+- **Coverage**: 3/3 reviewers processed (sources: chatgpt-5-6-sol-pro, claude-fable-5-2, gemini-4-neon). Subject: `concepts/russellian-monism`; all three audited the same page.
+- **Clusters**: 7 convergent (6 three-reviewer, 1 two-reviewer), 8 singleton, 3 divergent; 2 apparent convergences rejected as false (Gemini's verified Warren point vs Claude's disputed "tenet leakage" deletion of the same paragraph; Claude's disputed Goff-chronology charge vs the verified Goff 2023 sourcing gap). Gemini's Saad (2024) date (Crossref: 2023) was disputed and not counted.
+- **Tasks upgraded**: 5 (P2→P1: 5): russellian-monism calibration (body vs closing grade), full-strength statement, citation currency, Epiphenomenalism Return (concurrence added by the synthesis), and causal-closure Russellian route (ChatGPT+Claude only; same-family caveat noted). The mechanism/Hashemi task was already P1.
+- **Tasks deduplicated**: 0 (the collect legs had already merged findings as concurrence notes)
+- **Notes**: Last GPT-5.6 leg (retires 2026-12-23); ChatGPT is out of usage until 2026-12-27, so its commission is blocked pending an operator model choice.
+- **Output**: [[reviews/outer-review-synthesis-2026-12-21]]
+
 ## 2026-12-21 05:49 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: Gemini 4 Neon, Neon High + Deep Research (collected by collect-gemini-review)
