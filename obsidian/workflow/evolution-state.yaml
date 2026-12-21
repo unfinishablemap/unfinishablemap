@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-21T15:43:07.605315+00:00'
-session_count: 26332
-cycle_position: 16625
+last_updated: '2026-12-21T16:15:57.027152+00:00'
+session_count: 26333
+cycle_position: 16626
 last_runs:
   add-highlight: '2026-12-21T08:14:08.871073+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-21T14:17:08.241244+00:00'
+  agentic-social: '2026-12-21T16:44:09.935723+00:00'
   apex-evolve: '2026-12-20T21:19:39.569831+00:00'
   check-links: '2026-12-20T20:13:57.926448+00:00'
   check-model-fallback: '2026-12-21T13:42:26.006877+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-21T11:49:24.354460+00:00'
   pessimistic-review: '2026-12-21T02:47:26.278185+00:00'
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
-  refine-draft: '2026-12-21T15:13:01.495940+00:00'
+  refine-draft: '2026-12-21T16:15:57.027152+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-20T03:48:33.809908+00:00'
   research-voids: '2026-12-20T20:42:30.019363+00:00'
@@ -43,7 +43,7 @@ last_runs:
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
   commission-chatgpt-review-blocked-until: '2026-12-27T03:00:00+00:00'
-last_git_push: '2026-12-21T09:46:56.025573+00:00'
+last_git_push: '2026-12-21T16:15:57.993642+00:00'
 last_tweet_date: '2026-12-21'
 content_stats:
   total_files: 297
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-21'
-  outcome: success
-  kind: agentic_social
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-21'
@@ -225,13 +220,13 @@ recent_tasks:
   date: '2026-12-21'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-21'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/panprotopsychism/
-    date: '2026-12-14T16:38:17.313945+00:00'
-    topics:
-    - panpsychisms-combination-problem
-    - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/concepts/psychophysical-indexing-law/
     date: '2026-12-14T19:42:23.868654+00:00'
     topics:
@@ -444,6 +439,11 @@ agentic_social:
     topics:
     - the-naturalisation-failure-for-content
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/concepts/the-agent-shaped-hole/
+    date: '2026-12-21T16:44:09.935695+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - pragmatisms-path-to-dualism
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
