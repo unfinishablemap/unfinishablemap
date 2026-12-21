@@ -5,6 +5,17 @@ ai_modified: 2026-12-18T18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-21 01:46 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/one-world-wager]]
+- **Task**: P2 from Claude outer review 2026-12-20 (§3.4, §4 item 3, fix 15) plus item (2) only of the coordinating P3 (Vaidman/Greaves)
+- **Original score**: n/a (targeted fix)
+- **Changes**: (1) Fragmentation vs companion law: new paragraph after the quadrilemma paragraph, plus "every fact" → "every first-personal fact" at L48. Route: the companion law needs only third-person facts about which subject is in which conscious state (List 2025: such facts are "entirely compossible"; only first-personal facts fail compossibility); third-personal is not physical, so dualism intact. Costs stated: the indexical fact does no work in Tenet 3's mechanism; route conditional on a reason's causally relevant features being captured by its third-person description, carried as an open debt. Cross-link to born-preserving-causal-efficacy (not edited). (2) New paragraph in "What the Tenet Actually Demands": QBism keeps world-uniqueness and gives up global outcome-uniqueness (fragments outcomes); RQM's perspectives are not first-personal and cross-perspective links restore a shared record; indexical argument bites on neither; Map's ground is outcome-uniqueness from Tenet 3. (3) "Vaidman's caring measure" → "Tappenden's and Vaidman's self-locating beliefs, Greaves's caring measure" (+2 words; Vaidman refs stay live). Length-funding trims: Synthesis drops the restated preferred-basis/extravagance reasons; Hardest Target's centred-variants summary compressed. References added: Adlam & Rovelli 2023, Fuchs, Mermin & Schack 2014, Greaves 2004, Rovelli 1996.
+- **Verification**: List 2025 read at OUP full text (non-fragmentation definition; "entirely compossible" third-person facts). Fuchs/Mermin/Schack arXiv:1311.5253v1 PDF text: "a measurement outcome is personal to the experiencing agent", "reality differs from one agent to another", "the objective world"; Crossref AJP 82(8):749–754. Rovelli quant-ph/9609002v2 PDF text: "different observers may give different accounts of the same sequence of events", "can be any physical object"; Crossref IJTP 35(8):1637–1678. Adlam & Rovelli arXiv:2203.13342 abstract: "reach intersubjective agreement about quantum events"; Crossref Philosophy of Physics 1(1), doi 10.31389/pop.8. Greaves quant-ph/0312136v2 PDF text uses "‘caring measure’"; Crossref SHPMP 35(3):423–456. Vaidman's SEP entry uses "measure of existence" and credits Greaves (2004) for the Behavior Principle.
+- **Engagement**: fragmentation tension: Mode One applied to the Map itself (in-framework consistency shown, conditional on a stated premise left as open debt). QBism: Mode Three (framework boundary on global outcome-uniqueness, sourced in Tenet 3), with the note that QBism grants the experiencing agent. RQM: Mode Three; not a rival on first-person privilege at all.
+- **Length**: 4,237 → 4,612 (analyze_length; apex hard 5,000); +375, ~25 over the +350 aim.
+- **Published**: yes
+
 ## 2026-12-21 00:43 UTC - refine-draft
 - **Status**: Success (driver-direct)
 - **Task**: P2 apex/cross-modal-capability-division: Sanchez signature read as 'the broadcast itself' without Bachmann's (2020) commentary (Claude 2026-12-20 fix 13)
