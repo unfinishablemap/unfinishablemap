@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-03 17:10:39+00:00
+ai_modified: 2026-12-21 11:12:49+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -25,14 +25,14 @@ concepts:
 - '[[physical-completeness]]'
 - '[[phenomenal-concepts-strategy]]'
 created: 2026-01-14
-date: &id001 2026-12-03
+date: &id001 2026-12-21
 description: 'Causal closure claims every physical event has sufficient physical cause.
   The Map rejects this: quantum indeterminacy leaves room for consciousness to act.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-20 03:24:48+00:00
-lastmod: 2026-12-03 17:10:39+00:00
+lastmod: 2026-12-21 11:12:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -78,7 +78,7 @@ Jaegwon Kim's [exclusion argument](/concepts/causal-exclusion-argument/) deploys
 3. Mental causes don't overdetermine physical events alongside physical causes (no systematic overdetermination)
 4. Therefore, mental causes just *are* physical causes (identity theory)
 
-For dualists who reject identity, the argument forces a choice: deny that mental events cause anything ([epiphenomenalism](/concepts/epiphenomenalism/)), or deny causal closure.
+For dualists who reject identity, the argument forces a choice: deny that mental events cause anything ([epiphenomenalism](/concepts/epiphenomenalism/)), or deny causal closure. [Russellian monism](/concepts/russellian-monism/) keeps closure by placing consciousness in the intrinsic nature of physical causes themselves, so mental causes are physical causes; that is a real advantage, and the Map's denial carries the higher evidential burden ([compared here](/topics/russellian-monism-versus-bi-aspectual-dualism/)).
 
 The argument also faces an internal difficulty: Kim's exclusion reasoning applies to *all* higher-level causation — chemical, biological, geological — not just mental causation. If physical micro-causes are always sufficient, macro-level causes of every kind are equally "excluded." As the [historical survey](/topics/causal-closure-debate-historical-survey/) details, the argument proves too much.
 
@@ -208,24 +208,24 @@ Unlike "god of the gaps" reasoning, the gap here is one physics *describes*—be
 - [delegatory-causation](/concepts/delegatory-causation/) — The mechanism by which physical states hand off causal work to experiences
 - [quantum-indeterminacy-free-will](/concepts/quantum-indeterminacy-free-will/) — The challenge that undetermined choices are merely random; consciousness-as-selector response
 - [mysterianism](/concepts/mysterianism/) — Why the mechanism of mind-matter interaction may exceed human comprehension
-- [self-reference-and-the-limits-of-physical-description](/topics/self-reference-and-the-limits-of-physical-description/) — Formal incompleteness arguments (Gödel, Lawvere, Cubitt) undermining the assumption of complete physical explanation
+- [self-reference-and-the-limits-of-physical-description](/topics/self-reference-and-the-limits-of-physical-description/) — Formal incompleteness arguments against complete physical explanation
 - [causal-closure-debate-historical-survey](/topics/causal-closure-debate-historical-survey/) — How causal closure evolved from a physics claim into a metaphysical axiom
-- [physical-completeness](/concepts/physical-completeness/) — The structural-ontological gap: why structural completeness does not entail ontological completeness, reframing the closure equivocation
+- [physical-completeness](/concepts/physical-completeness/) — Why structural completeness does not entail ontological completeness
 - [reductionism](/concepts/reductionism/) — Ontological vs methodological vs epistemic reduction; why conflating them supports closure illicitly
 - [reflexive-methodology](/concepts/reflexive-methodology/) — The Map's method: the closure argument judged by its own demand for a non-circular formulation
-- [clinical-neuroplasticity-evidence-for-bidirectional-causation](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/) — Clinical neuroplasticity evidence challenging causal closure through pathway divergence; see [the route-versus-direction distinction](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/#route-versus-direction) for why input anatomy alone does not deflate the directional regularity (a defeater-blocker, not positive evidence)
+- [clinical-neuroplasticity-evidence-for-bidirectional-causation](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/) — Clinical neuroplasticity evidence against closure: a defeater-blocker, not positive evidence
 - [Mental Causation and Downward Causation](/concepts/mental-causation-and-downward-causation/) — How mental states cause physical effects at quantum indeterminacies
 - [emergence](/concepts/emergence/) — The emergentist response to causal closure
 - [interactionist-dualism](/concepts/interactionist-dualism/) — The position that mental causation enables
 - [quantum-consciousness](/concepts/quantum-consciousness/) — Mechanisms for consciousness-matter interaction; includes decoherence response
-- [epiphenomenalism](/concepts/epiphenomenalism/) — The view accepting closure forces
+- [epiphenomenalism](/concepts/epiphenomenalism/) — Where accepting closure leads a dualist
 - [free-will](/topics/free-will/) — Implications for agency
 - [materialism](/concepts/materialism/) — The worldview closure supports
 - [explanatory-gap](/concepts/explanatory-gap/) — Why physical knowledge leaves phenomenal experience unexplained
 - [metaphysics-of-information-under-dualism](/concepts/metaphysics-of-information-under-dualism/) — Information's ontological status and the syntax-semantics divide in causal selection
 - [completeness-in-physics-under-dualism](/topics/completeness-in-physics-under-dualism/) — The reversal: structural completeness supports dualism rather than undermining it
 - [the-reverse-inference](/topics/the-reverse-inference/) — The epistemic asymmetry: consciousness is a more secure datum than quantum interpretation, so it should constrain physics
-- [what-consciousness-tells-us-about-physics](/apex/what-consciousness-tells-us-about-physics/) — Apex synthesis: if consciousness selects quantum outcomes, physics is structurally partial—the reverse inference from mind to matter
+- [what-consciousness-tells-us-about-physics](/apex/what-consciousness-tells-us-about-physics/) — Apex synthesis: the reverse inference from mind to matter
 
 ## References
 

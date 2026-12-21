@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 11:13 UTC - refine-draft
+- **Status**: Success (driver-direct)
+- **Task**: P1 concepts/causal-closure never mentions Russellian monism (ChatGPT + Claude outer reviews 2026-12-21; synthesis upgrade)
+- **Change**: one sentence after the exclusion argument's dilemma: Russellian monism keeps closure by placing consciousness in the intrinsic nature of physical causes; a real advantage, and the Map's denial carries the higher evidential burden (links russellian-monism and the comparison page, matching its L96 concession). Closure not conceded. Further Reading: the epiphenomenalism gloss 'The view accepting closure forces' corrected to 'Where accepting closure leads a dualist' (Russellian monism accepts closure without it); four descriptions shortened to fund the addition. 3,498 -> 3,494.
+
 ## 2026-12-21 10:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [russellian-monism](/concepts/russellian-monism/)

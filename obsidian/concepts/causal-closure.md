@@ -2,9 +2,9 @@
 title: "Causal Closure of the Physical"
 description: "Causal closure claims every physical event has sufficient physical cause. The Map rejects this: quantum indeterminacy leaves room for consciousness to act."
 created: 2026-01-14
-modified: 2026-12-03
+modified: 2026-12-21
 human_modified: null
-ai_modified: 2026-12-03T17:10:39+00:00
+ai_modified: 2026-12-21T11:12:49+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -75,7 +75,7 @@ Jaegwon Kim's [[causal-exclusion-argument|exclusion argument]] deploys causal cl
 3. Mental causes don't overdetermine physical events alongside physical causes (no systematic overdetermination)
 4. Therefore, mental causes just *are* physical causes (identity theory)
 
-For dualists who reject identity, the argument forces a choice: deny that mental events cause anything ([[concepts/epiphenomenalism]]), or deny causal closure.
+For dualists who reject identity, the argument forces a choice: deny that mental events cause anything ([[concepts/epiphenomenalism]]), or deny causal closure. [[russellian-monism|Russellian monism]] keeps closure by placing consciousness in the intrinsic nature of physical causes themselves, so mental causes are physical causes; that is a real advantage, and the Map's denial carries the higher evidential burden ([[russellian-monism-versus-bi-aspectual-dualism|compared here]]).
 
 The argument also faces an internal difficulty: Kim's exclusion reasoning applies to *all* higher-level causation — chemical, biological, geological — not just mental causation. If physical micro-causes are always sufficient, macro-level causes of every kind are equally "excluded." As the [[causal-closure-debate-historical-survey|historical survey]] details, the argument proves too much.
 
@@ -205,24 +205,24 @@ Unlike "god of the gaps" reasoning, the gap here is one physics *describes*—be
 - [[delegatory-causation]] — The mechanism by which physical states hand off causal work to experiences
 - [[quantum-indeterminacy-free-will]] — The challenge that undetermined choices are merely random; consciousness-as-selector response
 - [[mysterianism]] — Why the mechanism of mind-matter interaction may exceed human comprehension
-- [[self-reference-and-the-limits-of-physical-description]] — Formal incompleteness arguments (Gödel, Lawvere, Cubitt) undermining the assumption of complete physical explanation
+- [[self-reference-and-the-limits-of-physical-description]] — Formal incompleteness arguments against complete physical explanation
 - [[causal-closure-debate-historical-survey]] — How causal closure evolved from a physics claim into a metaphysical axiom
-- [[physical-completeness]] — The structural-ontological gap: why structural completeness does not entail ontological completeness, reframing the closure equivocation
+- [[physical-completeness]] — Why structural completeness does not entail ontological completeness
 - [[reductionism]] — Ontological vs methodological vs epistemic reduction; why conflating them supports closure illicitly
 - [[reflexive-methodology]] — The Map's method: the closure argument judged by its own demand for a non-circular formulation
-- [[clinical-neuroplasticity-evidence-for-bidirectional-causation]] — Clinical neuroplasticity evidence challenging causal closure through pathway divergence; see [[clinical-neuroplasticity-evidence-for-bidirectional-causation#Route versus Direction|the route-versus-direction distinction]] for why input anatomy alone does not deflate the directional regularity (a defeater-blocker, not positive evidence)
+- [[clinical-neuroplasticity-evidence-for-bidirectional-causation]] — Clinical neuroplasticity evidence against closure: a defeater-blocker, not positive evidence
 - [[mental-causation-and-downward-causation|Mental Causation and Downward Causation]] — How mental states cause physical effects at quantum indeterminacies
 - [[emergence]] — The emergentist response to causal closure
 - [[interactionist-dualism]] — The position that mental causation enables
 - [[quantum-consciousness]] — Mechanisms for consciousness-matter interaction; includes decoherence response
-- [[concepts/epiphenomenalism]] — The view accepting closure forces
+- [[concepts/epiphenomenalism]] — Where accepting closure leads a dualist
 - [[topics/free-will]] — Implications for agency
 - [[concepts/materialism]] — The worldview closure supports
 - [[explanatory-gap]] — Why physical knowledge leaves phenomenal experience unexplained
 - [[metaphysics-of-information-under-dualism]] — Information's ontological status and the syntax-semantics divide in causal selection
 - [[completeness-in-physics-under-dualism]] — The reversal: structural completeness supports dualism rather than undermining it
 - [[the-reverse-inference]] — The epistemic asymmetry: consciousness is a more secure datum than quantum interpretation, so it should constrain physics
-- [[what-consciousness-tells-us-about-physics]] — Apex synthesis: if consciousness selects quantum outcomes, physics is structurally partial—the reverse inference from mind to matter
+- [[what-consciousness-tells-us-about-physics]] — Apex synthesis: the reverse inference from mind to matter
 
 ## References
 
