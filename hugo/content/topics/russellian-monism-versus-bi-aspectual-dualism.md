@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-22
-ai_modified: 2026-10-23 06:59:47+00:00
+ai_modified: 2026-12-21 07:45:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5-5
 author: null
 concepts:
@@ -16,7 +16,7 @@ concepts:
 - '[[measurement-problem]]'
 - '[[substance-property-dualism]]'
 created: 2026-03-22
-date: &id001 2026-10-21
+date: &id001 2026-12-21
 description: Russellian monism and the dual-aspect tradition approach the Map's position
   but stop short. Bi-aspectual dualism is the interactionist endpoint the tradition
   declines to take.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-16 10:55:44+00:00
-lastmod: 2026-10-23 06:59:47+00:00
+lastmod: 2026-12-21 07:45:26+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -55,7 +55,7 @@ Russellian monism fills the structural gap by *identifying* consciousness with i
 
 The Map fills the gap differently. Its [bi-aspectual-ontology](/concepts/bi-aspectual-ontology/) posits two irreducible aspects — structure and actuality — that interact causally at quantum indeterminacies. Consciousness does not *constitute* physical reality; it *selects* among physically permitted outcomes. The Born rule specifies the interface: quantum mechanics provides the probabilities, consciousness influences which outcome becomes actual.
 
-The difference runs deeper than vocabulary. Identity dissolves the mind-body problem by eliminating the gap between mind and body. Interaction preserves the gap and bridges it with a mechanism. Each choice carries consequences the rest of this article traces; how decisive they are is what the monist and the interactionist dispute.
+The difference runs deeper than vocabulary. Identity dissolves the mind-body problem by eliminating the gap between mind and body. Interaction preserves the gap and bridges it at a proposed locus. Each choice carries consequences the rest of this article traces; how decisive they are is what the monist and the interactionist dispute.
 
 ## Where Russellian Monism Struggles
 
@@ -89,7 +89,7 @@ The Russellian research programme has splintered into incompatible variants: Str
 
 ### The Interaction Problem
 
-If consciousness is ontologically distinct from physics, how does it influence physical outcomes? Russellian monism dissolves this by making mind and body aspects of one stuff. The Map must answer it. The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) proposal identifies a specific locus — quantum indeterminacy — where physical law leaves outcomes undetermined, creating space for non-physical influence without energy injection. This is a mechanism sketch, not a complete theory. The combination problem may be worse than the interaction problem, but the interaction problem is real — not only in the bare form of how an ontologically distinct aspect touches physics at all, but in the sharper thermal form pressed by decoherence skeptics, who argue that environmental decoherence leaves no exploitable macroscopic indeterminacy at warm, wet neural scales. The Map's answers to that form are developed in the [interactionist dualism](/concepts/interactionist-dualism/) and [measurement](/concepts/measurement-problem/) treatments rather than here.
+If consciousness is ontologically distinct from physics, how does it influence physical outcomes? Russellian monism dissolves this by making mind and body aspects of one stuff. The Map must answer it. The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) proposal identifies a specific locus — quantum indeterminacy — where physical law leaves outcomes undetermined, creating space for non-physical influence without energy injection. This is a locus, not yet a mechanism. The combination problem may be worse than the interaction problem, but the interaction problem is real — not only in the bare form of how an ontologically distinct aspect touches physics at all, but in the sharper thermal form pressed by decoherence skeptics, who argue that environmental decoherence leaves no exploitable macroscopic indeterminacy at warm, wet neural scales. The Map's answers to that form are developed in the [interactionist dualism](/concepts/interactionist-dualism/) and [measurement](/concepts/measurement-problem/) treatments rather than here.
 
 ### Evolutionary Continuity
 
@@ -129,9 +129,9 @@ The Map's response: if the interaction is genuine, honest labelling makes this d
 
 ### Hashemi's Challenge from Within
 
-Hashemi (2024) argues that Russellian panpsychism itself is best understood as dual-aspect monism — mental and physical as "two authentic facets of a singular entity." If Russellian panpsychism is *already* bi-aspectual, what distinguishes the Map?
+Hashemi (2024) argues that Russellian panpsychism itself is best understood as dual-aspect monism — mental and physical as "two authentic facets of a singular entity or property." If Russellian panpsychism is *already* bi-aspectual, what distinguishes the Map?
 
-Causal interaction. The Map's bi-aspectual *dualism* holds that structure and actuality are irreducible aspects that *do things to each other*: consciousness selects among quantum outcomes, and physical structure constrains what consciousness can select. Hashemi's bi-aspectual *monism* treats the aspects as facets of one substance without providing a mechanism for causal influence between them. The word "bi-aspectual" is shared; the metaphysics diverge at the point of interaction.
+Causal interaction. The Map's bi-aspectual *dualism* holds that structure and actuality are irreducible aspects that *do things to each other*: consciousness selects among quantum outcomes, and physical structure constrains what consciousness can select. Hashemi's bi-aspectual *monism* makes the aspects facets of one entity or property, so it owes no causal bridge between them; its open questions are whether "aspect" explains the psychophysical relation or merely redescribes it, and how macro-experience escapes exclusion. The word "bi-aspectual" is shared; the metaphysics diverge at the point of interaction.
 
 ### The Pattern
 
@@ -143,7 +143,7 @@ This comparison engages all five of the Map's [tenets](/tenets/):
 
 **Dualism**: Both frameworks agree consciousness is irreducible to structural physics. Russellian monism tries to honour this insight without dualism's label. Cutter argues it cannot: its anti-physicalist premises lead on to dualism unless abandoned for physicalism. Kind's pessimism concerns not Russellian monism's truth but whether it can "break free of the dualism/physicalism divide." If Cutter is right, the Map's explicit dualism is the honest expression of what Russellian monism's anti-physicalist commitments entail.
 
-**Minimal Quantum Interaction**: The Map identifies a specific interface — quantum indeterminacy — where consciousness acts. Russellian monism provides no comparable mechanism. The claim that quiddities "play indispensable roles in physical causation" (Alter & Pereboom 2023) remains schematic.
+**Minimal Quantum Interaction**: The Map names a locus — quantum indeterminacy — where consciousness acts, though not the selection dynamics. Russellian monism's claim that quiddities "play indispensable roles in physical causation" (Alter & Pereboom 2023) names no comparable locus; both linking accounts remain schematic, differently.
 
 **Bidirectional Interaction**: The Map gives consciousness genuine work: selecting among undetermined outcomes. Russellian monism's identity thesis leaves nothing for consciousness to *do* beyond constituting intrinsic nature. The contingency thesis shows this constitution may be epiphenomenal (Howell 2015).
 
@@ -153,16 +153,16 @@ This comparison engages all five of the Map's [tenets](/tenets/):
 
 ## Further Reading
 
-- [russellian-monism](/concepts/russellian-monism/) — The concept article covering variants, objections, and what Russellian monism gets right
-- [bi-aspectual-ontology](/concepts/bi-aspectual-ontology/) — The Map's foundational ontology and how it differs from every dual-aspect tradition
+- [russellian-monism](/concepts/russellian-monism/) — The concept article
+- [bi-aspectual-ontology](/concepts/bi-aspectual-ontology/) — The Map's foundational ontology
 - [four-quadrant-dualism-taxonomy](/topics/four-quadrant-dualism-taxonomy/) — Two-axis classification placing Russellian variants in opposing quadrants
 - [combination-problem](/concepts/combination-problem/) — The central challenge for Russellian panpsychism
-- [interactionist-dualism](/concepts/interactionist-dualism/) — The Map's preferred framework, with quantum interaction mechanism
-- [consciousness-and-the-metaphysics-of-laws-and-dispositions](/topics/consciousness-and-the-metaphysics-of-laws-and-dispositions/) — How the powerful qualities framework offers an alternative to quiddities
+- [interactionist-dualism](/concepts/interactionist-dualism/) — The Map's preferred framework
+- [consciousness-and-the-metaphysics-of-laws-and-dispositions](/topics/consciousness-and-the-metaphysics-of-laws-and-dispositions/) — Powerful qualities as an alternative to quiddities
 - [intrinsic-nature-void](/voids/intrinsic-nature-void/) — Why physics cannot capture intrinsic nature
 - [wheelers-participatory-universe-and-it-from-bit](/topics/wheelers-participatory-universe-and-it-from-bit/) — Wheeler's own rejection of many-worlds on ontological grounds, parallel to the Map's single-outcome posit
 - [experimental-consciousness-science-2025-2026](/topics/experimental-consciousness-science-2025-2026/) — Keppler's 2025 zero-point-field model is a live empirical instance of this fork, ambiguous between a panpsychist field with phenomenal character and consciousness interfacing via the field
-- [hylomorphic-dualism-and-the-interaction-problem](/topics/hylomorphic-dualism-and-the-interaction-problem/) — A different non-Cartesian rival: where the dual-aspect tradition dissolves interaction by identity of aspects, neo-Aristotelian hylomorphism dissolves it by making mind and body co-principles of one substance — again declining the interaction the Map takes on
+- [hylomorphic-dualism-and-the-interaction-problem](/topics/hylomorphic-dualism-and-the-interaction-problem/) — A non-Cartesian rival that dissolves interaction by making mind and body co-principles of one substance
 
 ## References
 

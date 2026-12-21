@@ -5,6 +5,15 @@ ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-21 07:45 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/russellian-monism]] (secondary: [[topics/russellian-monism-versus-bi-aspectual-dualism]])
+- **Original score**: n/a (targeted outer-review fix; ChatGPT §13/§9, Claude Fable 5.2 §2.5, Gemini 4 Neon concurrence)
+- **Changes**: (A) mechanism→locus re-grades aligned to `concepts/combination-problem` L150: concept hub lede "MQI mechanism"→"proposal", "**Interaction mechanism**"→"**Interaction locus**" with "Neither view yet specifies the physical *how*", §Relation MQI and Bidirectional now name a locus/role whose dynamics remain unspecified; topic hub L142 "no comparable mechanism"→both linking accounts schematic, differently, plus L54/L88/Further Reading "mechanism" wording. The Map's claim that consciousness selects among undetermined outcomes kept. (B) condition 2 now "The quantum locus fails": decoherence conclusive OR sustained work cannot specify the coupling (target degrees of freedom, Born-compatible statistics, feasible test), condition 1's standard applied to the Map; "empirical advantage" removed. (C) Hashemi's aspects are facets of one entity or property and need no causal bridge; criticism restated as whether "aspect" explains or redescribes, and how macro-experience escapes exclusion (both hubs). (6) "potentially empirically tractable"→"locatable, not yet testable". (7) "(Alter & Pereboom 2023)" added. (8) Acta Analytica companion not cited (budget). Quotation restored to "two authentic facets of a singular entity or property" (PhilSci-Archive abstract) in both hubs. Further Reading glosses trimmed for length neutrality.
+- **Engagement classification**: Hashemi: Mode Three (framework boundary: interaction vs single-property aspects, a difference not a defect) with a Mode One residue (explanatory vs redescriptive "aspect"; exclusion). Russellian grounding laws: Mode Two kept symmetric (both linking accounts schematic).
+- **Length**: concept hub 3,171→3,171; topic hub 3,463→3,446.
+- **Published**: yes
+
 ## 2026-12-21 07:14 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2026-12-21
