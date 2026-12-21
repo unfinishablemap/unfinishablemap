@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 02:45 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [the-predictive-processing-rival](/apex/the-predictive-processing-rival/) (fresh apex, created 2026-12-20). All abstract quotes verified verbatim against Europe PMC; all three preprint quotes verified against the PsyArXiv daf5n v3 PDF. Priority list (4): (1) the sufficiency thesis is credited to "the theory" at L42/L72/L124 although L50 and [P-RR2](/positions/replies-to-rivals/#p-rr2) disclaim it, and the footnote quote omits the authors' "computational and behavioral hallmarks" clause; (2) status reason 4, "cannot be detected statistically", over-concedes against the cited Born-preserving synthesis's conditional signature; (3) the rival's phenomenal-side win conditions are already discounted by the page's own argument; (4) the Hodson/Lageman joint citation overstates both reviews. Reports only; no todo edits.
+- **Output**: [pessimistic-2026-12-21-the-predictive-processing-rival](/reviews/pessimistic-2026-12-21-the-predictive-processing-rival/)
+
 ## 2026-12-21 01:46 UTC - refine-draft
 - **Status**: Success
 - **File**: [one-world-wager](/apex/one-world-wager/)
