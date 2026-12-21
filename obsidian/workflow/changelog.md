@@ -4,6 +4,18 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-21 18:18 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/zero-lag-gamma-synchrony-and-the-quantum-binding-argument]]
+- **Word count**: 2183 → 2288 (+105)
+- **Critical issues addressed**: 5 (false "field is silent" universal; Gray 1989 "first" priority claim; "lagging the hub" not in Vicente 2008; (a)–(d) chain presented as Baum's own premises, now marked a reconstruction with his abstract quoted; two residual sufficiency→actuality over-concessions at L63/L77)
+- **Medium issues addressed**: 4 (unity datum marked contested; "empirical core" scoped to the two founding observations; "best evidence" superlative removed; register words)
+- **Enhancements made**: 3 (Baum abstract quotation and Bell step; no-signalling difficulty for the conclusion; IIT and split-brain cross-links)
+- **Citations verified**: Ray & Maunsell 2015, Fries 2015 (PMC full text, quotes verbatim); Koch et al. 2016 (publisher Key Points, quote verbatim); Melloni et al. 2007 (Crossref + abstract only); Baum premise wording (PsyArXiv abstract, posted 2025-06-12; PhilArchive 2024 date unconfirmed)
+- **Reasoning modes**: engagement with Baum premise (c): Mode One, classical models falsify the impossibility claim; step (c)→(d): Mode One, no-signalling is internal to quantum theory; premise (b): Mode One, contested inside classical neuroscience; phenomenal-unity residue: Mode Three
+- **Queue**: closed the open P3 refine-draft from the 2026-11-09 pessimistic review (all four repairs applied here)
+- **Output**: [[reviews/deep-review-2026-12-21-zero-lag-gamma-synchrony-and-the-quantum-binding-argument]]
+
 ## 2026-12-21 17:16 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/experimental-consciousness-science-2025-2026]] (secondary: [[arguments/materialism-argument]])
