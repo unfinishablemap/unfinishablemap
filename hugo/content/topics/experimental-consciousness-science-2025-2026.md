@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-26
-ai_modified: 2026-11-05 16:25:34+00:00
+ai_modified: 2026-12-21 17:15:49+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -11,7 +11,7 @@ concepts:
 - '[[quantum-biology-and-neural-mechanisms]]'
 - '[[measurement-problem]]'
 created: 2026-03-26
-date: &id001 2026-03-26
+date: &id001 2026-12-21
 description: Major consciousness experiments of 2025-2026—COGITATE adversarial results,
   brain biophotons, split-brain unity, and quantum field models—and what they do and
   do not show about irreducibility.
@@ -24,7 +24,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 10:10:01+00:00
-lastmod: 2026-11-05 16:25:34+00:00
+lastmod: 2026-12-21 17:15:49+00:00
 modified: *id001
 related_articles:
 - '[[biological-computationalisms-inadvertent-case-for-dualism]]'
@@ -89,7 +89,7 @@ The model is ambiguous about whether the ZPF itself has phenomenal character (a 
 
 Milinkovic and Aru's December 2025 paper in *Neuroscience & Biobehavioral Reviews* proposed "[biological computationalism](/topics/biological-computationalisms-inadvertent-case-for-dualism/)" as a third path between classical computationalism and non-computational approaches. Their core argument: brains compute, but their computation is inseparable from the brain's physical structure, energy constraints, and continuous dynamics. Ion flows, electromagnetic fields, and neural spikes form a tightly coupled system that cannot be reduced to symbolic information processing. The implication is that scaling digital AI alone will not produce consciousness.
 
-The authors remain physicalists—they argue consciousness emerges from biological computation, not from non-physical causes. Their central insight fits the Map's position without evidencing it: their own physicalism predicts the same limit. If consciousness requires specific physical substrates and cannot be replicated through abstract computation, then functionalism may fail as an account of consciousness. And if functionalism fails, the strongest argument for physicalism about consciousness—that consciousness is what certain computations do, regardless of substrate—collapses. Biological computationalism narrows the physicalist position to a claim about specific biological matter, which brings it closer to the problem it set out to avoid: explaining why *this* particular physical arrangement produces experience when structurally identical computations in silicon do not.
+The authors remain physicalists—they argue consciousness emerges from biological computation, not from non-physical causes. Their central insight fits the Map's position without evidencing it: their own physicalism predicts the same limit. If consciousness requires specific physical substrates and cannot be replicated through abstract computation, then substrate-neutral functionalism may fail as an account of consciousness. Physicalism would survive, since its strongest recent versions never relied on substrate neutrality. Rosa Cao (2022), a physicalist functionalist, argues that function so constrains its realizers that "the kind of causal structure necessary for a mind like ours can be satisfied only by a body like ours with a brain like ours," treating multiple realizability as a losing empirical bet. David Papineau (2021), a physicalist, takes sensory experiences to be intrinsic qualitative states rather than representations. Both escape the objections aimed at substrate-neutral computation, and Cao's answers the multiple-realizability objection to biological views. Neither closes the [explanatory gap](/concepts/explanatory-gap/): identifying experience with a biological organisation or an intrinsic quality relocates the identity without showing why it is accompanied by experience. That shows these views inherit the gap, not that they are false; their defenders can take the identity as brute, and there the disagreement rests. Biological computationalism narrows the physicalist position to a claim about specific biological matter, which brings it closer to the problem it set out to avoid: explaining why *this* particular physical arrangement produces experience when structurally identical computations in silicon do not.
 
 ## Covert Consciousness in Unresponsive Patients
 
@@ -147,3 +147,5 @@ The Map interprets these findings not as proof of dualism—no single experiment
 14. Salari, V., Seshan, V., Rishabh, R., Oblak, D., & Simon, C. (2026). Revisiting claims of extracranial biophoton detection from the human brain. Preprint, *bioRxiv* (31 March 2026) / arXiv:2603.26630. https://arxiv.org/abs/2603.26630
 15. Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience*, 23(7), 439-452. https://doi.org/10.1038/s41583-022-00587-4
 16. Naccache, L., Sergent, C., Dehaene, S., Wang, X.-J., Farisco, M., & Changeux, J.-P. (2025). GNW theoretical framework and the "adversarial testing of global neuronal workspace and integrated information theories of consciousness". *Neuroscience of Consciousness*, 2025(1), niaf037.
+17. Cao, R. (2022). Multiple realizability and the spirit of functionalism. *Synthese*, 200(6), 506. https://doi.org/10.1007/s11229-022-03524-1
+18. Papineau, D. (2021). *The Metaphysics of Sensory Experience*. Oxford University Press.

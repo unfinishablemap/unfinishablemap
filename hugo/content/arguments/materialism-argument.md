@@ -1,7 +1,7 @@
 ---
 ai_contribution: 90
 ai_generated_date: null
-ai_modified: 2026-11-17 12:21:57+00:00
+ai_modified: 2026-12-21 17:15:49+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: Andy Southgate
 concepts:
@@ -17,7 +17,7 @@ concepts:
 - '[[knowledge-argument]]'
 - '[[heterophenomenology]]'
 created: 2026-01-06
-date: &id001 2026-11-17
+date: &id001 2026-12-21
 description: The Map's case that materialism cannot in principle explain consciousness
   (hard problem, zombies, Mary), where epiphenomenalism and quantum closure enter,
   and why none of it proves dualism.
@@ -25,7 +25,7 @@ draft: false
 human_modified: 2026-01-06
 last_curated: null
 last_deep_review: 2026-10-26 07:02:25+00:00
-lastmod: 2026-11-17 12:21:57+00:00
+lastmod: 2026-12-21 17:15:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -44,7 +44,7 @@ Materialism—the view that everything real is ultimately physical—has dominat
 
 ## The Varieties of Materialism
 
-Materialism takes several forms. **Eliminative materialism** holds that our concepts of subjective experience are pre-scientific categories that mature science will replace; Frankish-Dennett [illusionism](/concepts/illusionism/) is its sharpest contemporary form, locating the hard problem in introspective misrepresentation rather than in any non-physical feature of reality. **Reductive materialism** identifies mental states with brain states: pain just is C-fiber firing. **Non-reductive physicalism** (including functionalism) grants that mental properties are not type-identical to physical properties but insists they supervene on them. A fourth current—the **phenomenal-concept strategy**—does not deny that consciousness exists or that it seems puzzling, but holds that the seeming-puzzlement is an artefact of how *phenomenal concepts* present brain states. The zombie-argument engagement below addresses each in turn.
+Materialism takes several forms. **Eliminative materialism** holds that our concepts of subjective experience are pre-scientific categories that mature science will replace; Frankish-Dennett [illusionism](/concepts/illusionism/) is its sharpest contemporary form, locating the hard problem in introspective misrepresentation rather than in any non-physical feature of reality. **Reductive materialism** identifies mental states with brain states: pain just is C-fiber firing; Papineau's (2021) qualitative variant makes sensory experiences intrinsic qualitative states, not representations. **Non-reductive physicalism** (including functionalism) grants that mental properties are not type-identical to physical properties but insists they supervene on them. A fourth current—the **phenomenal-concept strategy**—does not deny that consciousness exists or that it seems puzzling, but holds that the seeming-puzzlement is an artefact of how *phenomenal concepts* present brain states. The zombie-argument engagement below addresses each in turn.
 
 All of these share a core commitment: the physical facts fix all the facts. The arguments that follow challenge this shared foundation.
 
@@ -176,6 +176,7 @@ None of this proves dualism. But materialism—in all its forms—does not work,
 - Loar, B. (1990). "Phenomenal States." *Philosophical Perspectives*, 4, 81-108.
 - Lowe, E. J. (2000). "Causal Closure Principles and Emergentism." *Philosophy*, 75(4), 571-585.
 - Papineau, D. (2002). *Thinking About Consciousness*. Oxford University Press.
+- Papineau, D. (2021). *The Metaphysics of Sensory Experience*. Oxford University Press.
 - Tegmark, M. (2000). "Importance of Quantum Decoherence in Brain Processes." *Physical Review E*, 61(4), 4194-4206.
 - von Neumann, J. (1932/1955). *Mathematical Foundations of Quantum Mechanics*. Princeton University Press.
 - Wigner, E. (1961). "Remarks on the Mind-Body Question." In I.J. Good (Ed.), *The Scientist Speculates*. Heinemann.

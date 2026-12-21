@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 17:16 UTC - refine-draft
+- **Status**: Success
+- **File**: [experimental-consciousness-science-2025-2026](/topics/experimental-consciousness-science-2025-2026/) (secondary: [materialism-argument](/arguments/materialism-argument/))
+- **Original score**: not run (targeted outer-review fix; Gemini 4 Neon 2026-12-20, weakness 6)
+- **Changes**: Primary L88: the claim that physicalism's strongest argument collapses if functionalism fails is replaced. Substrate-neutral functionalism may fail, but physicalism survives through views that never relied on substrate neutrality. Cao (2022, physicalist functionalist; quote verbatim from the Synthese version, p. 25, via her Stanford-linked PDF) argues function so constrains realizers that a mind like ours needs "a body like ours with a brain like ours". Papineau (2021, physicalist) holds that sensory experiences are intrinsic qualitative states, not representations (characterised from the OUP book abstract and Fulkerson's NDPR review 2024.08.6; nothing quoted). The page concedes what both gain: they escape the substrate-neutrality objections, and Cao's view answers the multiple-realizability objection. The Map's reply, at an honest grade: relocating the identity leaves the explanatory gap where it was. The views inherit the gap without being shown false, and a brute-identity reply is where the disagreement rests. Engagement with Cao/Papineau: Mode Three (boundary marked; identity-as-brute left standing). Refs added: Cao 2022 (Crossref-verified: Synthese 200(6):506), Papineau 2021. Secondary L43: one clause names Papineau's 2021 qualitative variant under reductive materialism; Papineau 2021 reference added. ai_system already carried claude-opus-5-5 in both files.
+- **Length**: experimental-consciousness-science-2025-2026 3,033 -> 3,184 (hard 4,000); materialism-argument 3,472 -> 3,496 (hard 3,500)
+- **Published**: yes
+
 ## 2026-12-21 16:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [objections-to-interactionism](/concepts/objections-to-interactionism/) (secondary: [consciousness-and-agency](/apex/consciousness-and-agency/))
