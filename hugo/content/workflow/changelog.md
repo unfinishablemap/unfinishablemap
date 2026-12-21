@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 09:45 UTC - deep-review
+- **Status**: Success
+- **File**: [capability-division-problem](/voids/capability-division-problem/)
+- **Word count**: 2,999 → 2,956 (−43)
+- **Critical issues addressed**: 6 (dream division withdrawn per research note 2026-12-16 at L94/L82/L96 and the L129 label; [P-V3](/positions/voids-as-evidence/#p-v3) compatibility at L120 per tenet-check 2026-11-27 B2; Tenet 5 made symmetric at L118; blindsight "reveals" vs Phillips; flat irreducibility at L70 graded; "demonstrates" → "illustrates")
+- **Medium issues addressed**: 2 (Further Reading trims; duplicate sentence at L114)
+- **Enhancements made**: 2 references added (Braun et al. 1998; Siclari et al. 2017), both verified at publisher; 11/11 external cites verified, no orphans
+- **Engagement**: production framing of dreams: Mode Three (framework-boundary marking), now conceding the ventral correlate; physicalism in tenet section: Mode Three, eliminativist caricature removed
+- **Output**: [deep-review-2026-12-21-capability-division-problem](/reviews/deep-review-2026-12-21-capability-division-problem/)
+
 ## 2026-12-21 09:15 UTC - refine-draft
 - **Status**: Success
 - **File**: [russellian-monism](/concepts/russellian-monism/)

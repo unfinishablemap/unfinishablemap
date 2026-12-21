@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-09
-ai_modified: 2026-11-25 00:52:22+00:00
+ai_modified: 2026-12-21 09:45:15+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -11,15 +11,15 @@ concepts:
 - '[[baseline-cognition]]'
 - '[[epiphenomenalism]]'
 created: 2026-03-09
-date: &id001 2026-11-18
+date: &id001 2026-12-21
 description: Interactionist dualism must specify which capabilities belong to the
   brain and which to the mind. This boundary may resist precise drawing—a void at
   the heart of dualism.
 draft: false
 human_modified: null
 last_curated: null
-last_deep_review: 2026-07-19 00:18:39+00:00
-lastmod: 2026-11-25 00:52:22+00:00
+last_deep_review: 2026-12-21 09:45:15+00:00
+lastmod: 2026-12-21 09:45:15+00:00
 modified: *id001
 related_articles:
 - '[[dualist-perception]]'
@@ -47,7 +47,7 @@ If dualism is true — if the mind is genuinely distinct from the brain — then
 
 Neuroscience has mapped extensive visual processing that proceeds without conscious awareness: subliminal stimuli activate feature extraction, categorisation, and even emotional evaluation before any phenomenal experience arises.
 
-[Blindsight](/concepts/blindsight/) (Weiskrantz, 1986) sharpens the picture. Patients with damage to primary visual cortex discriminate stimuli they report not seeing — guessing orientation, colour, and motion direction far above chance, and reaching accurately toward objects they deny perceiving. Yet their performance is systematically limited: they fail detection tasks, cannot spontaneously report visual content, and lack ownership of their visual capacity (Derrien et al., 2022). Blindsight reveals what vision looks like when the brain operates alone.
+[Blindsight](/concepts/blindsight/) (Weiskrantz, 1986) sharpens the picture. Patients with damage to primary visual cortex discriminate stimuli they report not seeing — guessing orientation, colour, and motion direction far above chance, and reaching accurately toward objects they deny perceiving. Yet their performance is systematically limited: they fail detection tasks, cannot spontaneously report visual content, and lack ownership of their visual capacity (Derrien et al., 2022). Blindsight comes close to showing vision with the brain operating alone.
 
 The two-streams hypothesis (Goodale & Milner, 1992) provides neuroanatomical grounding. The dorsal stream guides real-time action — hand orientation, obstacle avoidance — with minimal dependence on awareness; the ventral stream handles object recognition and conscious perception. Patient DF, whose visual-form agnosia followed ventral-stream damage, could orient her hand to a slot whose orientation she could not perceive — dorsal intact, ventral impaired (Goodale, Milner, Jakobson & Carey, 1991). [Capability division in vision](/concepts/capability-division-in-vision/) examines the full evidence constraining where this boundary falls. The dissociation suggests visual capabilities fall into two classes: those that require consciousness and those that do not.
 
@@ -71,7 +71,7 @@ This is the epiphenomenalist trap: the more we learn about neural processing, th
 
 The Map's response draws on the [baseline cognition](/concepts/baseline-cognition/) framework: unconscious processing is capable but bounded. Great apes demonstrate sophisticated visual cognition — tool use, social reading, procedural skill — yet cannot engage in the flexible, reasoned, novel deployment of visual information that characterises human consciousness. Blindsight patients discriminate stimuli but cannot spontaneously report, deliberate about, or creatively use what they "see." Brain-side processing handles the procedural and automatic; consciousness enables the flexible and deliberative.
 
-The domain consciousness enables is not shrinking. Logical reasoning about perceptual content, counterfactual thinking, novel application across contexts, perceptual self-awareness — these are not incrementally reducible to neural computation. They represent a qualitatively different mode of engaging with visual information.
+The domain consciousness enables is not shrinking. Logical reasoning about perceptual content, counterfactual thinking, novel application across contexts, perceptual self-awareness — on the Map's reading these are not incrementally reducible to neural computation. They represent a qualitatively different mode of engaging with visual information.
 
 ## Beyond Vision: The Division Problem Recurs
 
@@ -83,21 +83,21 @@ The capability division problem is not confined to visual perception. Wherever t
 
 **Proprioception and spatial imagination.** [Proprioception divides](/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination/) into the body schema (physical, non-conscious sensorimotor model) and the body image (phenomenal felt embodiment); spatial imagination divides into neural reuse of perceptual machinery and the phenomenal three-dimensional workspace. The aphantasia spectrum and phantom limb phenomena fit that architecture without favouring it.
 
-**Dreams.** During REM sleep, consciousness generates immersive worlds while sensory input is suppressed. [Lucid dreaming](/topics/lucid-dreaming-and-dualist-rendering/) sharpens the division into architecture and content: the brain's visual and spatial systems provide representational structure while consciousness renders the phenomenal content that fills it, unconstrained by sensory input. The [rendering dilemma](/topics/dream-consciousness/) — examined in detail below — suggests the rendering is consciousness-side, operating *through* neural architecture rather than *from* it.
+**Dreams.** During REM sleep, immersive worlds are experienced while sensory input is suppressed. [Lucid dreaming](/topics/lucid-dreaming-and-dualist-rendering/) invites a reading of the division as architecture versus content, though the sleep data give the brain correlates of both. The [rendering dilemma](/topics/dream-consciousness/), examined below, is the Map's case for reading the rendering as consciousness-side, operating *through* neural architecture rather than *from* it.
 
 **Sensorimotor engagement.** [Sensorimotor contingency theory](/topics/sensorimotor-contingencies-and-the-interface/) maps the interface's operational grammar — the lawful patterns linking movement to sensation. Brain-side processing masters these contingencies; mind-side contribution supplies the phenomenal character that accompanies mastery.
 
-**Audition.** [Hearing](/topics/auditory-consciousness-and-the-interface/) applies the same split to a modality stripped of vision's spatial scaffolding: frequency analysis, onset detection, and harmonic grouping deliver organised candidate streams (the brain-side capabilities of auditory scene analysis), while the experienced unity of hearing one sound appears as the mind-side contribution. The auditory case matters to the recurrence argument because the grouping cannot be read off a spatial layout — so the division is not an artefact of vision's spatial co-location, which would be the obvious deflationary explanation if vision were the only worked case. This is the closest the survey comes to a *non-trivial* recurrence rather than a template reapplied.
+**Audition.** [Hearing](/topics/auditory-consciousness-and-the-interface/) applies the same split to a modality stripped of vision's spatial scaffolding: frequency analysis, onset detection, and harmonic grouping deliver organised candidate streams, while the experienced unity of hearing one sound appears as the mind-side contribution. The auditory case matters because grouping cannot be read off a spatial layout, so the division is no artefact of vision's spatial co-location, the obvious deflationary explanation if vision stood alone. This is the closest the survey comes to a *non-trivial* recurrence rather than a template reapplied.
 
-In each domain, the same pattern emerges: the brain handles the computational, procedural, and automatic, while consciousness contributes phenomenal engagement, flexible deployment, and selectional guidance. The [cross-modal synthesis](/apex/cross-modal-capability-division/) presses this recurrence further, arguing that what generalising across the exteroceptive senses establishes is not the bare recurrence of a division but an *asymmetry* — modality-specific brain-side machinery beneath a supramodal conscious/unconscious boundary — a regularity interoception then inverts inward rather than a universal law. The division is real but resists clean functional specification. The Map's proposed explanation — developed in the worked exhibit and §"The Void" below — is that the mind-side contribution transforms rather than supplements what the brain provides; this is a hypothesis the pattern motivates rather than a finding the pattern establishes.
+In each domain, the same pattern emerges: the brain handles the computational, procedural, and automatic, while consciousness contributes phenomenal engagement, flexible deployment, and selectional guidance. The [cross-modal synthesis](/apex/cross-modal-capability-division/) argues that generalising across the exteroceptive senses establishes an *asymmetry* rather than bare recurrence: modality-specific brain-side machinery beneath a supramodal conscious boundary, which interoception inverts. The division is real but resists clean functional specification. The Map's proposed explanation — developed in the worked exhibit and §"The Void" below — is that the mind-side contribution transforms rather than supplements what the brain provides; this is a hypothesis the pattern motivates rather than a finding the pattern establishes.
 
 ## Worked Exhibit: The Rendering Dilemma
 
-The dreams case demonstrates at high resolution the claim the cross-domain survey only asserts: that the mind-side contribution transforms rather than supplements.
+The dreams case illustrates at high resolution the claim the cross-domain survey only asserts: that the mind-side contribution transforms rather than supplements.
 
-During REM sleep the brain's representational architecture stays active — pontine activation drives visual and motor cortices, the dorsal stream supplies its spatial framework, navigational cells and parietal cross-modal machinery continue their work — while sensory input is gated at the thalamus and executive oversight goes largely offline. The brain's *channel* to the world has closed; its representational *machinery* has not. What occurs inside this configuration is phenomenally complete: the lucid dreamer navigates three-dimensional space, recognises objects, exercises deliberate agency, and experiences vivid multisensory content. Bilzer & Monzel (2025) report dream imagery as significantly more vivid than voluntary waking imagination in emotional and visual content. Architectural constraints transfer faithfully — congenitally colour-blind dreamers see in their restricted palette, perspective geometry holds — while content constraints dissolve: physical law evaporates and lucid dreamers can decide to fly and find the dream complying. Architecture is brain-side and persistent; content is mind-side and responsive to consciousness once the sensory filter loosens.
+During REM sleep the brain's representational architecture stays active — pontine activation drives visual and motor cortices, with extrastriate activation "particularly within the ventral processing stream" (Braun et al., 1998) — while sensory input is gated at the thalamus and executive oversight goes largely offline. The brain's *channel* to the world has closed; its representational *machinery* has not. What occurs inside this configuration is phenomenally complete: the lucid dreamer navigates three-dimensional space, recognises objects, exercises deliberate agency, and experiences vivid multisensory content. Bilzer & Monzel (2025) report dream imagery as significantly more vivid than voluntary waking imagination in emotional and visual content. Architectural constraints transfer faithfully — congenitally colour-blind dreamers see in their restricted palette, perspective geometry holds — while content constraints dissolve: physical law evaporates and lucid dreamers can decide to fly and find the dream complying. Setting and content both have neural correlates, though (Siclari et al., 2017, in six or seven sleepers), so the sleep data do not hand space to the brain and content to the mind. The reading that survives is weaker: the brain supplies both, while consciousness experiences them and, in lucid dreams, partly directs them.
 
-A dilemma follows. If the brain renders dream imagery autonomously, it possesses a rendering capability powerful enough to construct immersive worlds from internal resources alone — yet that capability is withheld during waking sensory degradation. Charles Bonnet syndrome shows the brain *can* generate [stereotyped, non-corrective imagery](/concepts/charles-bonnet-syndrome/) in vision loss (Ffytche et al., 1998), but only sporadically and involuntarily; macular degeneration, tinnitus, and progressive hearing loss transmit the degraded input rather than compensating. Filter theory predicts this asymmetry: during waking, consciousness accesses sensory reality *through* the filter, so a damaged channel transmits a damaged signal; during dreaming the filter shifts mode, sensory constraint lifts, and consciousness renders through the architecture using its own resources. Production framing can accommodate the same observations through disinhibition and adaptive-cost moves that are structurally legitimate inside its own commitments — so this is coherence with the filter framing, not refutation of production framing. See [lucid-dreaming-and-dualist-rendering](/topics/lucid-dreaming-and-dualist-rendering/) for the full evidence base and [evidential-status-discipline](/project/evidential-status-discipline/) for the *live hypothesis* tier the claim sits on.
+A dilemma follows. If the brain renders dream imagery autonomously, it possesses a rendering capability powerful enough to construct immersive worlds from internal resources alone — yet that capability is withheld during waking sensory degradation. Charles Bonnet syndrome shows the brain *can* generate [stereotyped, non-corrective imagery](/concepts/charles-bonnet-syndrome/) in vision loss (Ffytche et al., 1998), but only sporadically and involuntarily; macular degeneration, tinnitus, and progressive hearing loss transmit the degraded input rather than compensating. Filter theory predicts this asymmetry: during waking, consciousness accesses sensory reality *through* the filter, so a damaged channel transmits a damaged signal; during dreaming the filter shifts mode, sensory constraint lifts, and consciousness renders through the architecture using its own resources. Production framing, which finds a candidate generator in that ventral activation, can accommodate the same observations through disinhibition and adaptive-cost moves that are structurally legitimate inside its own commitments — so this is coherence with the filter framing, not refutation of production framing. See [lucid-dreaming-and-dualist-rendering](/topics/lucid-dreaming-and-dualist-rendering/) for the full evidence base and [evidential-status-discipline](/project/evidential-status-discipline/) for the *live hypothesis* tier the claim sits on.
 
 The exhibit's structural payoff: if the mind-side contribution were a discrete capability — *rendering*, listed alongside *binding* and *ownership* — the dilemma would dissolve into bookkeeping about which function the brain handles in dreams. But the rendering claim is not *another piece of representational architecture, this time non-physical*; it is the rendering of phenomenal content *through* the architecture the brain provides. Saying *the brain detects motion and the mind binds features* divides the work into two compositional jobs; saying *the brain processes representations and consciousness renders experience through them* divides it into two different *kinds* — one computational, the other what makes the computation experiential. If the rendering claim is correct, the second division is not enumerable in the first's vocabulary. This is the consideration behind §"The Void"'s suggestion that asking "what exactly does consciousness add?" may presuppose a contribution of the same kind as what it is compared to — a reading the analogy below motivates but does not, on its own, secure.
 
@@ -115,13 +115,13 @@ This does not make the capability division problem meaningless. It makes it a bo
 
 **In-principle (inaccessible by the framework's own commitments).** (4) Directly observing the interface to verify which side performs which operation — Tenet 2's [minimal quantum interaction](/tenets/#minimal-quantum-interaction) places it at quantum indeterminacy, below the resolution of both introspection and neuroscience by design. (5) Establishing that consciousness contributes *nothing* functionally distinguishable would require the joint phenomenal-physical instrumentation the [interface-formalization-void](/voids/interface-formalization-void/) catalogues as missing. (6) Proving the closing speculation false — that consciousness contributes the meta-level capacity to make computations *matter to someone* rather than a parallel set of functions — would require an account of mattering-to-someone in purely functional terms; the [hard-problem-of-consciousness](/topics/hard-problem-of-consciousness/) holds this gap irreducible.
 
-Honest framing: (4)–(6) are inaccessible by the framework's own commitments, not by an instrumentation gap future technology will close. The framework's net falsifiability is genuinely modest — the in-practice challenges constrain where the boundary falls; the in-principle challenges mark the void itself, per [evidential-status-discipline](/project/evidential-status-discipline/).
+The framework's net falsifiability is genuinely modest — the in-practice challenges constrain where the boundary falls; the in-principle challenges mark the void itself, per [evidential-status-discipline](/project/evidential-status-discipline/).
 
 ## Relation to Site Perspective
 
-The Map's tenets frame the capability division problem as productive rather than devastating. Tenet 1 ([Dualism](/tenets/#dualism)) holds that consciousness is irreducible to physical processes — so, for the Map, the boundary between brain-side and mind-side capabilities is real, not merely epistemic. Tenet 3 ([Bidirectional Interaction](/tenets/#bidirectional-interaction)) insists that consciousness causally contributes — it is not merely along for the ride, so the mind-side of the division is not empty. Tenet 2 ([Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)) locates the interface at quantum indeterminacy, explaining why the boundary resists direct observation. Tenet 5 ([Occam's Razor Has Limits](/tenets/#occams-limits)) warns against the physicalist impulse to dissolve the boundary by reducing everything to neural computation — the simpler explanation is not necessarily correct when one domain of reality (phenomenal experience) remains fundamentally unlike the other.
+The Map's tenets frame the capability division problem as productive rather than devastating. Tenet 1 ([Dualism](/tenets/#dualism)) holds that consciousness is irreducible to physical processes — so, for the Map, the boundary between brain-side and mind-side capabilities is real, not merely epistemic. Tenet 3 ([Bidirectional Interaction](/tenets/#bidirectional-interaction)) insists that consciousness causally contributes, so the mind-side of the division is not empty. Tenet 2 ([Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)) locates the interface at quantum indeterminacy, explaining why the boundary resists direct observation. Tenet 5 ([Occam's Razor Has Limits](/tenets/#occams-limits)) denies that simplicity settles the boundary either way: the leaner neural inventory does not dissolve it, and parsimony's limits earn the dualist's second domain no credit.
 
-The Map interprets the capability division problem as evidence that dualism requires a different kind of explanatory framework than physicalism provides. Physicalism explains vision entirely in neural terms and treats consciousness as something to be explained away. Dualism accepts two domains and faces the more tractable question of how they collaborate. The empirical evidence — blindsight, the two-streams dissociation, the perceptual organisation threshold — provides genuine constraints on the answer, even if the full specification remains a void.
+The Map reads the problem as calling for an explanatory framework physicalism lacks; the void lends that reading no evidential weight ([P-V3](/positions/voids-as-evidence/#p-v3)), and physicalism, which explains vision in neural terms, need not explain consciousness away. Dualism accepts two domains and faces the more tractable question of how they collaborate. The empirical evidence — blindsight, the two-streams dissociation, the perceptual organisation threshold — provides genuine constraints on the answer, even if the full specification remains a void.
 
 The Map speculates that the capability division may ultimately prove asymmetric: consciousness contributes not a parallel set of functions but a meta-level capacity — the capacity to have the neural computations *matter to someone*. This would explain why the division resists clean functional specification while maintaining that consciousness is indispensable.
 
@@ -130,33 +130,29 @@ The Map speculates that the capability division may ultimately prove asymmetric:
 - [neural-refresh-rates-and-the-smoothness-problem](/topics/neural-refresh-rates-and-the-smoothness-problem/) — The temporal instance of capability division
 - [episodic-memory](/concepts/episodic-memory/) — Memory as requiring both brain-side and mind-side contributions
 - [dream-consciousness](/topics/dream-consciousness/) — How the division shifts across waking and dreaming
-- [lucid-dreaming-and-dualist-rendering](/topics/lucid-dreaming-and-dualist-rendering/) — Lucid dreaming as clean evidence for capability division: architecture vs content
+- [lucid-dreaming-and-dualist-rendering](/topics/lucid-dreaming-and-dualist-rendering/) — The dream evidence, and the weaker reading it leaves
 - [sensorimotor-contingencies-and-the-interface](/topics/sensorimotor-contingencies-and-the-interface/) — The interface's operational grammar
 - [dualist-perception](/topics/dualist-perception/) — Vision as the paradigm case
-- [blindsight](/concepts/blindsight/)
 - [visual-consciousness](/concepts/visual-consciousness/)
-- [baseline-cognition](/concepts/baseline-cognition/)
-- [interactionist-dualism](/concepts/interactionist-dualism/)
-- [epiphenomenalism](/concepts/epiphenomenalism/)
 - [capability-division-in-vision](/concepts/capability-division-in-vision/) — The vision-specific case study applying this framework
-- [auditory-consciousness-and-the-interface](/topics/auditory-consciousness-and-the-interface/) — The division applied to hearing, where binding cannot rely on spatial layout
-- [dual-domain-capabilities-in-proprioception-and-spatial-imagination](/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination/) — Proprioception and spatial imagination as further dual-domain case studies
-- [cross-modal-capability-division](/apex/cross-modal-capability-division/) — The apex synthesis: what generalising the division across the senses actually establishes (a supramodal conscious boundary over modality-specific brain machinery)
-- [binding-void](/voids/binding-void/) — The perceptual binding problem as a void
-- [causal-interface](/voids/causal-interface/) — The mind-brain interface itself
+- [auditory-consciousness-and-the-interface](/topics/auditory-consciousness-and-the-interface/) — The division in hearing
+- [dual-domain-capabilities-in-proprioception-and-spatial-imagination](/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination/) — Two further dual-domain cases
+- [cross-modal-capability-division](/apex/cross-modal-capability-division/) — The apex synthesis across the senses
 - [interface-formalization-void](/voids/interface-formalization-void/) — Why formalising the interface may be impossible
 - [voids](/voids/)
 
 ## References
 
 1. Bilzer, M. & Monzel, M. (2025). "The Phenomenology of Offline Perception: Multisensory Profiles of Voluntary Mental Imagery and Dream Imagery." *Vision*, 9(2), 37.
-2. Derrien, D., Garric, C., Sergent, C. & Chokron, S. (2022). "The nature of blindsight: implications for current theories of consciousness." *Neuroscience of Consciousness*, 2022(1), niab043.
-3. Fahrenfort, J. J. et al. (2017). "Perceptual integration without conscious access." *Proceedings of the National Academy of Sciences*, 114(14), 3744-3749.
-4. Ffytche, D. H., Howard, R. J., Brammer, M. J., David, A., Woodruff, P. & Williams, S. (1998). "The anatomy of conscious vision: an fMRI study of visual hallucinations." *Nature Neuroscience*, 1(8), 738-742.
-5. Goodale, M. A., Milner, A. D., Jakobson, L. S. & Carey, D. P. (1991). "A neurological dissociation between perceiving objects and grasping them." *Nature*, 349, 154-156.
+2. Braun, A. R., Balkin, T. J., Wesensten, N. J., et al. (1998). "Dissociated pattern of activity in visual cortices and their projections during human rapid eye movement sleep." *Science*, 279(5347), 91-95.
+3. Derrien, D., Garric, C., Sergent, C. & Chokron, S. (2022). "The nature of blindsight: implications for current theories of consciousness." *Neuroscience of Consciousness*, 2022(1), niab043.
+4. Fahrenfort, J. J. et al. (2017). "Perceptual integration without conscious access." *Proceedings of the National Academy of Sciences*, 114(14), 3744-3749.
+5. Ffytche, D. H., Howard, R. J., Brammer, M. J., David, A., Woodruff, P. & Williams, S. (1998). "The anatomy of conscious vision: an fMRI study of visual hallucinations." *Nature Neuroscience*, 1(8), 738-742.
 6. Goodale, M. A. & Milner, A. D. (1992). "Separate visual pathways for perception and action." *Trends in Neurosciences*, 15(1), 20-25.
-7. Lamme, V. A. F. (2020). "Visual functions generating conscious seeing." *Frontiers in Psychology*, 11, 83.
-8. Phillips, I. (2021). "Blindsight Is Qualitatively Degraded Conscious Vision." *Psychological Review*, 128(3), 558-584.
-9. Weiskrantz, L. (1986). *Blindsight: A Case Study and Implications*. Oxford University Press.
-10. Southgate, A. & Oquatre-cinq, C. (2026-01-22). Baseline Cognition. *The Unfinishable Map*. https://unfinishablemap.org/concepts/baseline-cognition/
-11. Southgate, A. & Sonquatre-cinq, C. (2026-01-23). Blindsight. *The Unfinishable Map*. https://unfinishablemap.org/concepts/blindsight/
+7. Goodale, M. A., Milner, A. D., Jakobson, L. S. & Carey, D. P. (1991). "A neurological dissociation between perceiving objects and grasping them." *Nature*, 349, 154-156.
+8. Lamme, V. A. F. (2020). "Visual functions generating conscious seeing." *Frontiers in Psychology*, 11, 83.
+9. Phillips, I. (2021). "Blindsight Is Qualitatively Degraded Conscious Vision." *Psychological Review*, 128(3), 558-584.
+10. Siclari, F., Baird, B., Perogamvros, L., et al. (2017). "The neural correlates of dreaming." *Nature Neuroscience*, 20(6), 872-878.
+11. Weiskrantz, L. (1986). *Blindsight: A Case Study and Implications*. Oxford University Press.
+12. Southgate, A. & Oquatre-cinq, C. (2026-01-22). Baseline Cognition. *The Unfinishable Map*. https://unfinishablemap.org/concepts/baseline-cognition/
+13. Southgate, A. & Sonquatre-cinq, C. (2026-01-23). Blindsight. *The Unfinishable Map*. https://unfinishablemap.org/concepts/blindsight/
