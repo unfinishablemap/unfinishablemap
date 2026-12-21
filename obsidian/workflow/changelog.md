@@ -5,6 +5,12 @@ ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-21 08:13 UTC - add-highlight
+- **Status**: Success (highlight added; tweet deferred to driver via `highlights.py tweet-latest`)
+- **Highlight**: "Could Our Whole Society Be Morally Blind?" (type insight) -> [[voids/normative-void]]
+- **Why**: deep-reviewed 2026-12-20 23:46Z (E. G. Williams 2015 moral-catastrophe argument folded in, quotes verified); never previously highlighted (`git log -S normative-void -- obsidian/workflow/highlights.md` empty). Passed over apex/the-predictive-processing-rival and concepts/russellian-monism (open fidelity tasks) and apex/one-world-wager (open P3 Greaves/Vaidman attribution at L54).
+- **Output**: obsidian/workflow/highlights.md
+
 ## 2026-12-21 07:45 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/russellian-monism]] (secondary: [[topics/russellian-monism-versus-bi-aspectual-dualism]])

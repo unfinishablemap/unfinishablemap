@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-20T08:13:06+00:00
+ai_modified: '2026-12-21T08:12:59.743587+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-20'
+modified: '2026-12-21'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,16 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-21: Could Our Whole Society Be Morally Blind?
+
+Are some moral truths beyond human reach? The Normative Void weighs evolutionary debunking, ethical blindness, tragic dilemmas and Evan Williams's case that our society probably commits wrongs it cannot yet see: evidence of present blind spots more than permanent closure.
+
+**Type**: insight  
+**Tweet**: https://x.com/unfinishablemap/status/2134925276182143400  
+**Link**: [[normative-void]]
+
+---
+
 ### 2026-12-20: Knowing What Matters Isn't Algorithmic, Say Naturalists
 
 A 2024 paper argues that relevance realization, sensing what matters, is not algorithmic. Our void page read that as room for dualism. Its authors are naturalists, so even if right it tells against computationalism, not physicalism. The page now says so.
@@ -209,16 +219,6 @@ Smell from food is transduced in the nose yet typically experienced as taste, in
 **Type**: insight  
 **Tweet**: https://x.com/unfinishablemap/status/2128046327728619919  
 **Link**: [[modality-void]]
-
----
-
-### 2026-12-01: Does Danger Really Unlock Movement in Parkinson's?
-
-Parkinson's patients sometimes move fluently under threat. Yet of 50 patients living under missile attack, only one had such an episode during the war, and the air-raid siren triggered none. The Map grades its own reading as compatible with the data, not supported.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2127804630457266508  
-**Link**: [[paradoxical-kinesia]]
 
 ---
 

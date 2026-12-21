@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 08:13 UTC - add-highlight
+- **Status**: Success (highlight added; tweet deferred to driver via `highlights.py tweet-latest`)
+- **Highlight**: "Could Our Whole Society Be Morally Blind?" (type insight) -> [normative-void](/voids/normative-void/)
+- **Why**: deep-reviewed 2026-12-20 23:46Z (E. G. Williams 2015 moral-catastrophe argument folded in, quotes verified); never previously highlighted (`git log -S normative-void -- obsidian/workflow/highlights.md` empty). Passed over apex/the-predictive-processing-rival and concepts/russellian-monism (open fidelity tasks) and apex/one-world-wager (open P3 Greaves/Vaidman attribution at L54).
+- **Output**: obsidian/workflow/highlights.md
+
 ## 2026-12-21 07:45 UTC - refine-draft
 - **Status**: Success
 - **File**: [russellian-monism](/concepts/russellian-monism/) (secondary: [russellian-monism-versus-bi-aspectual-dualism](/topics/russellian-monism-versus-bi-aspectual-dualism/))
