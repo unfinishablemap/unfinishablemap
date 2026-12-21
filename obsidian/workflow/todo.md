@@ -9974,6 +9974,46 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Review file**: `reviews/optimistic-2026-12-21-animal-and-comparative-consciousness-wing.md`
 - **Notes**: Update P-CS2 to place fish (citing `topics/fish-sentience-and-the-teleost-pain-debate` and its calibrated verdict) and to say plainly that reptiles and amphibians are not yet graded by the Map. Dated Updated note per the register's rules; confidence band unchanged unless the fish page warrants it. Do not grade reptiles or amphibians without a source page. Check whether `apex/` edge-cases synthesis has open 12-19 pessimistic repairs before touching it (do not). No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds either side; never concede epiphenomenalism; do not enlist naturalists for dualism. ai_modified from `date -u`; append your own actual model id to ai_system only if ABSENT anywhere in the string. Changelog; sync; grep each hugo copy. Report each file by name with before/after analyze_length.
 
+### P3: `concepts/predictive-processing` L186 runs Tenet 5 against the rival only ("Behaviorism was parsimonious; it was also wrong about what matters") while the apex built from it says the tenet cuts both ways; L182 asserts "genuine agency" in the Map's voice
+- **Type**: refine-draft
+- **File**: obsidian/concepts/predictive-processing.md
+- **Status**: pending
+- **Source**: check-tenets 2026-12-21 Priority List item 1 (`reviews/tenet-check-2026-12-21.md`); every OLD string counted 1 at 22:2xZ (driver re-grep)
+- **Generated**: 2026-12-21
+- **Review file**: `reviews/tenet-check-2026-12-21.md`
+- **Headroom**: 3,489/3,500 at 22:1xZ (concepts hard, gate `>=`): 10 words of room; the fix nets about -6. Re-measure; must stay net <= 0.
+- **Notes**: Apply the EXACT OLD->NEW strings from the review file's `## Priority List` item 1 (pull them by script; confirm each OLD at `str.count` 1 and print its whole paragraph before replacing). Follow that item's Why/Checks lines and the four rules at the head of the Priority List. Tenet 5 binds parsimony appeals on either side (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. ai_modified from `date -u`; append the executing model to ai_system only if absent anywhere in the string. Sync and verify the Hugo copy.
+
+### P3: `topics/many-minds-interpretation` L84 calls MMI "striking evidence for the *plausibility*" of Tenet 1 and "a point in the Map's favour", while its own L58/L62/L74 book that dualism as a cost Lockwood rebuilt the view to avoid
+- **Type**: refine-draft
+- **File**: obsidian/topics/many-minds-interpretation.md
+- **Status**: pending
+- **Source**: check-tenets 2026-12-21 Priority List item 2 (`reviews/tenet-check-2026-12-21.md`); every OLD string counted 1 at 22:2xZ (driver re-grep)
+- **Generated**: 2026-12-21
+- **Review file**: `reviews/tenet-check-2026-12-21.md`
+- **Headroom**: 2,498/4,000 at 22:1xZ; fix nets about +12.
+- **Notes**: Apply the EXACT OLD->NEW strings from the review file's `## Priority List` item 2 (pull them by script; confirm each OLD at `str.count` 1 and print its whole paragraph before replacing). Follow that item's Why/Checks lines and the four rules at the head of the Priority List. Tenet 5 binds parsimony appeals on either side (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. ai_modified from `date -u`; append the executing model to ai_system only if absent anywhere in the string. Sync and verify the Hugo copy. VERIFY FIRST, at Albert and Loewer (1988) or the SEP/IEP entry: the same paragraph's "analytic philosophers with no dualist agenda" was not checked at source; if they present the view as dualist by design, reword that clause and report it.
+
+### P3: One-sentence Occam paragraphs on `topics/trilemma-of-selection` L137 and `concepts/neuroplasticity` L154 use simplicity against the rival only, each contradicting its own page's regraded line (L54 "a cost-signal reading predicts it outright"; L148 "predicts it equally")
+- **Type**: refine-draft
+- **File**: obsidian/topics/trilemma-of-selection.md
+- **Status**: pending
+- **Source**: check-tenets 2026-12-21 Priority List item 3 (`reviews/tenet-check-2026-12-21.md`); every OLD string counted 1 at 22:2xZ (driver re-grep)
+- **Generated**: 2026-12-21
+- **Review file**: `reviews/tenet-check-2026-12-21.md`
+- **Headroom**: trilemma headroom 398 (fix about +11); neuroplasticity headroom 557 (fix about -9), both at 22:1xZ.
+- **Notes**: Apply the EXACT OLD->NEW strings from the review file's `## Priority List` item 3 (pull them by script; confirm each OLD at `str.count` 1 and print its whole paragraph before replacing). Follow that item's Why/Checks lines and the four rules at the head of the Priority List. Tenet 5 binds parsimony appeals on either side (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. ai_modified from `date -u`; append the executing model to ai_system only if absent anywhere in the string. Sync and verify the Hugo copy. Second file: obsidian/concepts/neuroplasticity.md (item 3b); edit, timestamp and sync both.
+
+### P3: `concepts/russellian-monism` L135 says "The Map applies this more consistently" and uses the combination problem against monism's parsimony unscoped, while its sibling comparison page L148 and its own L97/L65 state the underdetermination as symmetric and confine the problem to constitutive variants
+- **Type**: refine-draft
+- **File**: obsidian/concepts/russellian-monism.md
+- **Status**: pending
+- **Source**: check-tenets 2026-12-21 Priority List item 4 (`reviews/tenet-check-2026-12-21.md`); every OLD string counted 1 at 22:2xZ (driver re-grep)
+- **Generated**: 2026-12-21
+- **Review file**: `reviews/tenet-check-2026-12-21.md`
+- **Headroom**: 3,467/3,500 at 22:1xZ (concepts hard, gate `>=`): 32 words of room; fix nets about +6. Re-measure immediately before editing.
+- **Notes**: Apply the EXACT OLD->NEW strings from the review file's `## Priority List` item 4 (pull them by script; confirm each OLD at `str.count` 1 and print its whole paragraph before replacing). Follow that item's Why/Checks lines and the four rules at the head of the Priority List. Tenet 5 binds parsimony appeals on either side (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. ai_modified from `date -u`; append the executing model to ai_system only if absent anywhere in the string. Sync and verify the Hugo copy. COORDINATION: an open P2 on this page ("§Why these conditions remain open understates Warren (2023)") edits a different section; whichever runs second must re-measure headroom and must not undo the other.
+
 ## Completed Tasks
 
 

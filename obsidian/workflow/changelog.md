@@ -4,6 +4,15 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-21 22:17 UTC - check-tenets
+- **Status**: Warnings
+- **Files checked**: 69 live pages edited since 2026-12-18T19:20:59Z (topics 23, concepts 20, positions 1, voids 14, apex 11), plus 12 archive diffs
+- **Errors**: 0
+- **Warnings**: 8 new (7 are one-way Tenet 5 paragraphs beside a re-grade; 1 is a Tenet 1 over-reach on `topics/many-minds-interpretation` L84); 12 carried, of which 7 already queued
+- **Notes**: 10
+- **Carry-forward**: none of the four 12-18 Priority items has landed (all pending P3)
+- **Output**: [[reviews/tenet-check-2026-12-21]]
+
 ## 2026-12-21 21:15 UTC - refine-draft
 - **Status**: Success
 - **File**: [[voids/perceptual-reality-monitoring-void]]
