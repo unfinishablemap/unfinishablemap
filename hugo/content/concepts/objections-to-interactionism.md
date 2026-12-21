@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-04 16:44:47+00:00
+ai_modified: 2026-12-21 16:13:32+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -19,14 +19,14 @@ concepts:
 - '[[observational-closure]]'
 - '[[delegatory-causation]]'
 created: 2026-01-18
-date: &id001 2026-12-04
+date: &id001 2026-12-21
 description: Six challenges to dualism—pairing, conservation, parsimony, decoherence,
   evolution, exclusion—with responses honestly rated as in-framework or framework-boundary.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 13:32:31+00:00
-lastmod: 2026-12-04 16:44:47+00:00
+lastmod: 2026-12-21 16:13:32+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -67,7 +67,7 @@ The Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) fr
 
 Since Leibniz, critics argue that mind-body interaction violates conservation of energy and momentum, an objection that [lost ground to physical influx in eighteenth-century Germany](/topics/eighteenth-century-influx-debate/) before its modern revival. If mind causally affects body, energy must enter the physical system from outside. Papineau (2001) develops this into an argument for causal closure; Carroll (2016) demands to know what particles a soul is made of.
 
-For comprehensive treatment, see [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/). The key responses:
+For comprehensive treatment, including Carroll's later case that mental influence must modify known physics, see [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/). The key responses:
 
 ### Response 1: Conservation Is Local and Conditional
 
@@ -111,7 +111,7 @@ The [decoherence objection](/concepts/decoherence/) targets quantum-based intera
 
 ### Response 1: Quantum Biology Evidence
 
-Recent experiments complicate the "warm means no quantum" picture, though their bearing on neural timescales must be stated carefully. Quantum coherence in photosynthetic light-harvesting complexes survives longer than naive thermal estimates predicted—but it persists on femtosecond-to-picosecond scales in a purpose-built antenna complex, far from the milliseconds neural processing requires, so it loosens the general assumption that "warm and wet" forbids coherence without itself bridging to the brain. Khan et al. (2024) found the microtubule-stabilizing drug epothilone B delays anesthetic-induced unconsciousness in rats, suggesting microtubule dynamics matter for consciousness. Kerskens and López Pérez (2022) detected possible entanglement signatures in human brain MRI correlating with short-term memory; this result remains contested and unreplicated, so it functions as suggestive context rather than as a load-bearing response. None of this proves quantum consciousness; collectively it shows only that quantum effects in biological systems are somewhat more robust than the strongest version of the objection assumed.
+Recent experiments complicate the "warm means no quantum" picture only modestly, and their bearing on neural timescales must be stated carefully. Photosynthetic electronic coherence dephases within about 60 femtoseconds with no functional role found (Duan et al. 2017); what survives is short-timescale vibrational coupling, a precedent that warmth does not forbid quantum effects rather than a bridge to neural milliseconds. Khan et al. (2024) found the microtubule-stabilizing drug epothilone B delays anesthetic-induced unconsciousness in rats, suggesting microtubules matter for consciousness, but rodent evidence cuts both ways: chronic epothilone D made mice *more* sensitive to isoflurane (Li et al. 2025). Kerskens and López Pérez (2022) detected possible entanglement signatures in human brain MRI correlating with short-term memory; it is unreplicated, and Warren (2023) replies that the data show only that living tissue is complex and imprecisely characterized by MRI, so it is suggestive context at most. None of this proves quantum consciousness; collectively it shows only that quantum effects in biological systems are somewhat more robust than the strongest version of the objection assumed.
 
 ### Response 2: The Measurement Question
 
@@ -222,6 +222,7 @@ The exclusion argument receives two complementary responses: quantum insufficien
 1. Carroll, S. (2016). *The Big Picture: On the Origins of Life, Meaning, and the Universe Itself*. Dutton.
 1. Collins, R. (2011). "The Energy of the Soul." In M. Baker & S. Goetz (eds.), *The Soul Hypothesis*.
 1. Cucu, A. C., & Pitts, J. B. (2019). "How Dualists Should (Not) Respond to the Objection from Energy Conservation." *Mind and Matter*, 17(1): 95-121. *arXiv:1909.13643*.
+1. Duan, H.-G., et al. (2017). "Nature does not rely on long-lived electronic quantum coherence for photosynthetic energy transfer." *PNAS*, 114(32), 8493-8498.
 1. Hagan, S., Hameroff, S. R., & Tuszyński, J. A. (2002). "Quantum computation in brain microtubules: Decoherence and biological feasibility." *Physical Review E*, 65: 061901.
 1. Jackson, F. (1982). "Epiphenomenal Qualia." *Philosophical Quarterly*, 32: 127-136.
 1. James, W. (1890). *The Principles of Psychology*.
@@ -229,9 +230,11 @@ The exclusion argument receives two complementary responses: quantum insufficien
 1. Khan, S., Huang, Y., Timuçin, D., Bailey, S., Lee, S., Lopes, J., Gaunce, E., Mosberger, J., Zhan, M., Abdelrahman, B., Zeng, X., & Wiest, M. C. (2024). "Microtubule-Stabilizer Epothilone B Delays Anesthetic-Induced Unconsciousness in Rats." *eNeuro*, 11(8), ENEURO.0291-24.2024.
 1. Kim, J. (1998). *Mind in a Physical World*. MIT Press.
 1. Kim, J. (2005). *Physicalism, or Something Near Enough*. Princeton University Press.
+1. Li, N., et al. (2025). "Microtubule-modulating drugs alter sensitivity to isoflurane in mice." *BMC Anesthesiology*, 25, 109.
 1. Papineau, D. (2001). "The Rise of Physicalism." In C. Gillett & B. Loewer (eds.), *Physicalism and Its Discontents*. Cambridge University Press.
 1. Pitts, J. B. (2020). "Conservation Laws and the Philosophy of Mind: Opening the Black Box, Finding a Mirror." *Philosophia*, 48(2), 673-707.
 1. Saad, B. (2025). "A dualist theory of experience." *Philosophical Studies*, 182(3-4), 939-967.
 1. Tegmark, M. (2000). "The importance of quantum decoherence in brain processes." *Physical Review E*, 61: 4194-4206.
+1. Warren, W. S. (2023). "Comment on: 'Experimental indications of non-classical brain function'." *Journal of Physics Communications*, 7(3), 038001.
 1. Woodward, J. (2003). *Making Things Happen: A Theory of Causal Explanation*. Oxford University Press.
 1. Yablo, S. (1992). "Mental Causation." *Philosophical Review*, 101: 245-280.

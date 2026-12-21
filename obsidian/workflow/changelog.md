@@ -4,6 +4,15 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-21 16:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/objections-to-interactionism]] (secondary: [[apex/consciousness-and-agency]])
+- **Original score**: not run (targeted outer-review fix; Gemini 4 Neon 2026-12-20)
+- **Changes**: objections L111 decoherence Response 1: photosynthesis clause aligned with P-Q8 / quantum-biology hub (Duan et al. 2017: electronic coherence dephases ~60 fs, no functional role; vibrational coupling as precedent only); Khan 2024 now paired with contrary Li et al. 2025 (chronic epothilone D made mice more isoflurane-sensitive); Kerskens 2022 paired with Warren 2023 comment (paraphrased from its abstract: data show only that tissue is complex and imprecisely characterized by MRI); "load-bearing" removed. L67 conservation: pointer to Carroll's later case (JCS 2021) via [[conservation-laws-and-mental-causation]], which already engages and cites it; no new reference added, L65 and L77 untouched (open P3s at todo L2251/L8440 not pre-empted). Refs added: Duan 2017, Li 2025, Warren 2023. Apex L91: Babcock clause now carries sub-picosecond brightest-state timescale (verified against the JPCB abstract: brightest states hundreds of femtoseconds) and Khan clause notes conflicting mouse results via piped link to the hub; no new reference.
+- **Length**: objections 3,129 -> 3,221 (hard 3,500); consciousness-and-agency 4,996 -> 4,995 (hard 5,000)
+- **Citations verified**: Warren 2023 (Crossref abstract), Li 2025 (OpenAlex abstract), Babcock 2024 (OpenAlex abstract), Carroll 2021 JCS 28(9-10):16-31 (Crossref)
+- **Published**: yes
+
 ## 2026-12-21 15:42 UTC - coalesce
 - **Status**: Success (abandoned: no merge candidate; driver delta check, no fork)
 - **Delta since last coalesce** (`0612b73e18`, 2026-12-20T13:14Z): `git diff --diff-filter=ADR` over topics, concepts, voids, apex and `archive/` shows one addition only, `apex/the-predictive-processing-rival` (apex: no cap pressure, not a merge source). 15 topics/concepts/voids pages edited; largest body-only shrink by analyze_length is 43 words (`voids/capability-division-problem`), against the 1,271-word smallest overshoot among the 11-24 overlap pairs. No pair can have come under its hard limit.

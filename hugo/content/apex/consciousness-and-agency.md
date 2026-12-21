@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-11-14 03:27:59+00:00
+ai_modified: 2026-12-21 16:13:32+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
 apex_last_synthesis: 2026-10-16 10:28:34+00:00
 apex_sources:
@@ -32,7 +32,7 @@ concepts:
 - '[[quantum-consciousness]]'
 - '[[type-token-causation]]'
 created: 2026-01-24
-date: &id001 2026-10-30
+date: &id001 2026-12-21
 description: How might consciousness author action in a physical world? By agent-causal
   selection among possibilities physics leaves open—a framework-internal coherence
   result grounding free will and responsibility.
@@ -45,7 +45,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 18:17:36+00:00
-lastmod: 2026-11-14 03:27:59+00:00
+lastmod: 2026-12-21 16:13:32+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -91,7 +91,7 @@ The Map's libertarianism has a specific mechanism: consciousness selects among q
 
 Consciousness, on the Map's framework, is primarily a *selector*. The brain does the computational work—representing possibilities, simulating consequences, preparing motor programs—and consciousness arbitrates among the alternatives rather than constructing them, on the [control-theoretic reading](/concepts/control-theoretic-will/) by biasing which trajectory the neural machinery settles into. Two tenets converge here. [Minimal quantum interaction](/tenets/#minimal-quantum-interaction) bounds consciousness's influence to what the empirical record permits; [bidirectional interaction](/tenets/#bidirectional-interaction) requires that it genuinely affect outcomes. Selection among options physics has already prepared satisfies both.
 
-A genuine difficulty follows. Selecting among neural firing patterns means influencing *macroscopic* brain states, not single quantum events. The proposed answer is amplification—small quantum biases cascading through sensitive neural dynamics into large-scale pattern selection ([mental causation](/concepts/mental-causation-and-downward-causation/) discusses coupling)—and whether it is physically realistic remains open. The objection that warm neural tissue decoheres microtubule superpositions in ~10⁻¹³ seconds and ion superpositions in ~10⁻²⁰ seconds (Tegmark 2000) is contested but unresolved: Babcock et al. (2024) report ultraviolet superradiance across tryptophan mega-networks, and Khan et al. (2024) find the microtubule-stabiliser epothilone B delays anaesthetic-induced unconsciousness in rats, but these are laboratory and behavioural results, not demonstrations of sustained coherence in an intact functioning brain.
+A genuine difficulty follows. Selecting among neural firing patterns means influencing *macroscopic* brain states, not single quantum events. The proposed answer is amplification—small quantum biases cascading through sensitive neural dynamics into large-scale pattern selection ([mental causation](/concepts/mental-causation-and-downward-causation/) discusses coupling)—and whether it is physically realistic remains open. The objection that warm neural tissue decoheres microtubule superpositions in ~10⁻¹³ seconds and ion superpositions in ~10⁻²⁰ seconds (Tegmark 2000) is contested but unresolved: Babcock et al. (2024) report ultraviolet superradiance in tryptophan networks, with sub-picosecond brightest states, and Khan et al. (2024) find the microtubule-stabiliser epothilone B delays anaesthetic-induced unconsciousness in rats, though [mouse results conflict](/topics/quantum-biology-and-neural-consciousness/); neither demonstrates sustained coherence in an intact brain.
 
 Most cognition is therefore *nonconscious scaffolding*, and the channel through which consciousness acts has limited bandwidth. [Attentional economics](/concepts/attentional-economics/) reads agency as the allocation of a finite attentional resource, so that freedom scales with attentional skill; [skill delegation](/concepts/skill-delegation/) shows the selector engaging during learning, withdrawing from routine execution, and re-engaging for novel decisions—a pattern "choking under pressure" illustrates, though the [friction reading](/concepts/interface-friction/) concedes that standard motor-control models predict the degradation.
 
