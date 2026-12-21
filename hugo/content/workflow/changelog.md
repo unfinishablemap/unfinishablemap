@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-21 12:46 UTC - refine-draft
+- **Status**: Success
+- **File**: [russellian-monism](/concepts/russellian-monism/)
+- **Task**: P1 Howell "sharpest objection" without the strongest replies (convergent outer reviews 2026-12-21, 3/3)
+- **Changes**: Retitled "### The Epiphenomenalism Return" to "### Does Causal Relevance Survive?" (no inbound anchors). Dropped "sharpest objection" for "a pointed objection". Added Howell's own concession ("might in fact dodge the exclusion argument", "unmotivated", copied verbatim from the contingency-thesis page L69); the powers-based reply in one clause (powerful qualities / phenomenal powers: quality and power identical, nothing to swap); Brown (2023) difference-maker reply (title-level only, the paper text was unreachable); the SEP generality reply, which the SEP aims at Robinson's inheritance version: it is now stated as the general micro-to-macro exclusion problem that `concepts/causal-closure` itself rejects as proving too much, and Howell's modal version is said to escape that reply but not the necessitarian one (consistency with causal-closure L80, fixed from this side only). Carry 07:45Z: "through its quantum interaction mechanism" changed to "at its quantum interaction locus". Carry 09:15Z: "the Map's delegatory route" replaced by "Saad's (2025) "delegatory dualism" or the Map's quantum selection" (Saad's own term, verified in the PMC text: "I call the resulting theory delegatory dualism"; "delegatory route" is not his phrase, and `concepts/delegatory-causation` logs delegation as an alternative to the Map's adopted quantum-selection route). §Clearer ontology: powerful qualities flagged as "equally open to the Russellian". Kept the 10:14Z Baysan sentence. References +Brown 2023, +Saad 2025 (Crossref: online 2025-02-18, 182(3-4) 939-967).
+- **Engagement**: Howell/Robinson: Mode Three with Mode One elements; the objection is reported as contested on the defenders' own terms (Howell's necessitarian concession), with no concession of epiphenomenalism for the Map.
+- **Length**: 3,372 -> 3,467 (analyze_length; NET +95)
+- **Published**: yes
+
 ## 2026-12-21 12:16 UTC - refine-draft
 - **Status**: Success
 - **File**: [russellian-monism](/concepts/russellian-monism/)
