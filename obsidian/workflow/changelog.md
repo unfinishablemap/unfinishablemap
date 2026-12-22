@@ -4,6 +4,17 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 01:44 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/the-predictive-processing-rival]]
+- **Review file**: [[reviews/pessimistic-2026-12-21-the-predictive-processing-rival]]
+- **Original score**: not scored (`scripts/curate.py` does not exist; targeted fixes from the review's four-item priority list)
+- **Word count**: 3801 → 4201 by `analyze_length` (apex soft 4,000, hard gate 5,000). The review estimated +150; items 2 and 3 ran longer because each had to name what counts against the Map.
+- **Changes**: (1) Sufficiency thesis re-marked as the functionalist reading in the lead, the boundary paragraph and the Synthesis; "residue is noise" in the Synthesis attributed to active inference generally; the preprint footnote's positive clause restored ("would exhibit computational and behavioral hallmarks of consciousness"). (2) Status reason 4 narrowed from "cannot be detected statistically" to "is invisible in ensemble statistics", scoped to the unconditioned Born marginal, with the conditional (intention-indexed) signature named as the Map's unmeasured exposure; "Toward the Map" gains the Born-preserving synthesis's test (manipulate intention, look for conditional deviation) and says that well-powered nulls there count against the Map. Epiphenomenalism stays refused. (3) New paragraph in "What Would Move the Map": two of the rival's three listed conditions and the outright win are already closed by the page's own argument, so the rival has no reachable win condition on the phenomenal question; stated as a limit on what the Map's argument shows, with Tenet 5 binding the Map's side. (4) Hodson et al. (2024) and Lageman et al. (2026) split and reworded to their own abstract wording (both abstracts re-fetched from Europe PMC; quoted phrases verbatim). (5) Evidence and Dependency paragraph updated for (2) and (3).
+- **Not changed**: headings, anchors, the "Tenet 5 cuts both ways" wording, the Relation to Site Perspective section. The review's optional L120 sentence ("Their stated tests are behavioural and computational") was not added: the quoted preprint sentence names computational modelling and neural implementation, not behavioural tests.
+- **Reasoning modes**: engagement with Laukkonen, Friston & Chandaria: Mixed. Mode Two on the constitutive step and on the "only noise" completeness claim (adopted, not derived); Mode Three on the phenomenal remainder, now stated with the admission that the rival has no reachable win there.
+- **Published**: yes
+
 ## 2026-12-22 01:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/quantum-neural-timing-constraints]]
