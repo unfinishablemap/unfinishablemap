@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 12:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [russellian-monism](/concepts/russellian-monism/) (secondary: [binding-problem](/concepts/binding-problem/))
+- **Source**: outer review 2026-12-21 (Gemini 4 Neon), weakness 3
+- **Original score**: not scored (targeted outer-review fix; curate review not run)
+- **Changes**: (1) russellian-monism §Why these conditions remain open: "challenged on methodological grounds (Warren 2023) and not independently confirmed" re-graded to Warren's substantive account (the intermolecular multiple-quantum coherences imaged are essentially classical and no witness to entanglement; finding unreplicated). (2) "These results soften the objection without settling it" replaced by "bear only indirectly on decoherence"; the "do not establish that the decoherence condition is met or unmet" clause kept. (3) No edit: the old condition-2 string is gone and the current wording ("loses the locus its preference rests on") does not imply decoherence survival favours interactionism; the Wiest (2025) panprotopsychism clause was skipped for the length cap. (4) binding-problem L168: "raised methodological concerns; replication is needed" re-graded the same way.
+- **Verification**: Warren's Comment opened in full (IOP open-access PDF, doi 10.1088/2399-6528/acc4a8): abstract wording confirmed at Crossref; body states iMQCs "are, however, essentially classical in nature" and "absolutely not a witness to entanglement". The Kerskens & López Pérez Reply exists at Crossref (doi 10.1088/2399-6528/acc636) but was not cited (cap).
+- **Length**: russellian-monism 3,467 → 3,473; binding-problem 3,383 → 3,391 (hard 3,500).
+- **Engagement classification**: none (no named-opponent reply edited; empirical re-grading only).
+- **Remaining**: same under-statement live in topics/clinical-evidence-quality-standards-consciousness-research L148 and in archived pages (reported to driver, not fixed here).
+- **Published**: yes
+
 ## 2026-12-22 12:25 UTC - coalesce
 - **Status**: Abandoned (no pair passed the screens; nothing merged, archived or edited)
 - **Pool**: 863 articles; 618 named by an open task, 51 deep-reviewed in the last 14 days, 19 edited today; 235 eligible (27,495 pairs), ranked by TF-IDF cosine over bodies and judged on paragraph matches.
