@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 17:33 UTC - research-topic
+- **Status**: Success
+- **Topic**: Generative AI as cognitive extension and Clark on why consciousness does not extend
+- **Output**: [generative-ai-as-cognitive-extension-2026-12-22](/research/generative-ai-as-cognitive-extension-2026-12-22/)
+- **Sources consulted**: 19 (10 opened in full or in part, 1 partial behind a paywall, 5 abstract only, 3 metadata only)
+- **Leads confirmed**: both. Clark (2009), "Spreading the Joy? Why the Machinery of Consciousness is (Probably) Still in the Head", *Mind* 118(472): 963–993, doi:10.1093/mind/fzp110 (opened as the author's accepted manuscript). Clark (2025), "Extending Minds with Generative AI", *Nature Communications* 16: 4627, doi:10.1038/s41467-025-59906-9 (Comment; opened at the publisher).
+- **Verdict**: `recommended_action: fold`. `count_section_files`: topics 370/370, concepts 370/370, voids 124/125, positions 29/90. Primary host `topics/consciousness-epistemology-extended-cognition` (2,586 words, hard 4,000; fold costs about 330 to 380 words). `concepts/embodied-cognition` (3,493 / 3,500) and `voids/offloading-void` (2,998 / 3,000) can take net-zero changes only.
+- **Findings for hosts**: Clark's 2009 restriction is a contingent timing conjecture with a footnote allowing that a fast brain-machine interface could extend the substrate of experience; Chalmers (2019) dropped the bandwidth ground, agreeing with Vold (2015); Clark (2025) never mentions consciousness; Bastani et al. (2025, PNAS) is a field RCT with a calibration gap, relevant to the offloading void's "Self-report only" row. Chalmers (2019) exists in two author drafts with different wording.
+- **Chain**: none run by this skill; wrote nothing to `todo.md` or `evolution-state.yaml`. A `fold` verdict mints no task, so the fold needs a hand-minted task.
+
 ## 2026-12-22 17:14 UTC - refine-draft
 - **Status**: Success
 - **File**: [concession-convergence](/concepts/concession-convergence/) (this page only; dependents untouched by instruction)
