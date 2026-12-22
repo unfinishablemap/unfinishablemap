@@ -4,6 +4,18 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 19:02 UTC - deep-review
+- **Status**: Success (no commit; todo untouched; nothing minted)
+- **File**: [[voids/the-silence-void]]
+- **Word count**: 2,411 → 2,563 (+152; voids hard 3,000, gate `>=`; about 55 words of it reference metadata)
+- **Critical issues addressed**: 5. (1) A Luibheid sentence from the *Mystical Theology* was presented as the *Cloud of Unknowing* "Quoting Pseudo-Dionysius"; the *Cloud*'s own citation of "Saint Denis" (ch. 70, Underhill ed.) is now quoted and the Luibheid sentence is attributed to its work and translator. (2) "Perennialists like Forman counter that the convergence is too specific and too consistent …" was not found in any opened source and asserted the independence the next paragraph withdraws; replaced with the OUP abstract's statement of the 1990 volume's thesis. (3) Sans Pinillos (2023) is about perceptual and social silence as a cognitive tool; the inference to a limit of cognition is now marked as the Map's. (4) Metzinger's "Bayesian representation of tonic alertness" restored to a hypothesis, dated, quoted and given a References entry (was an orphan). (5) Two unnamed Tractatus translations now named; "This is not dismissal." and "truths that manifest" removed.
+- **Medium issues addressed**: 5 ("years of training" → the source's "most advanced"; Pāli-source grade restored on the Laukkonen quotation; "Current evidence shows structural similarity" softened; "genuinely" dropped; Forman 1990 marked as an edited volume)
+- **Enhancements made**: 4 reference lines completed (Underhill edition, Luibheid translation, Tractatus translators, *Foundations of Science* issue)
+- **Verification**: per-item ledger in the review file. Re-verified verbatim at opened text: all Laukkonen wording (VU portal PDF), the three Heidegger lines and p. 61 (archive.org), Davis (Cambridge Core), both Wittgenstein lines, the *Cloud* phrases (CCEL). Unresolved: the head of the Luibheid sentence circulates in two wordings under the same page reference and the printed page was not seen. Not opened at source: Katz 1978, Forman 1990 (abstract only), Sans Pinillos full text (abstract only).
+- **Engagement classification**: Katz, Mode Three with partial concession; Dennett-style heterophenomenology, mixed; Metzinger, Mode Three.
+- **Coordination**: the open P3 on this page (Generated 2026-11-04) is untouched and its four OLD anchors each still match once; its headroom figure is stale (page now 2,563, task +162 gives about 2,725).
+- **Sibling defects reported, not fixed**: `research/voids-silence-void-2026-02-17` L80, L84, L127–128, L55, L158 (details in the review file).
+- **Output**: [[reviews/deep-review-2026-12-22-the-silence-void]]
 ## 2026-12-22 18:41 UTC - refine-draft
 - **Status**: Success (no commit; todo untouched; nothing minted)
 - **File**: [[topics/indigenous-australian-philosophy-of-consciousness]]
