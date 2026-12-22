@@ -1,7 +1,7 @@
 ---
 ai_contribution: 80
 ai_generated_date: 2026-01-07
-ai_modified: 2026-11-10 10:25:02+00:00
+ai_modified: 2026-12-22 09:05:24+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: Andy Southgate
 concepts: []
@@ -14,7 +14,7 @@ draft: false
 human_modified: 2026-01-07
 last_curated: null
 last_deep_review: 2026-05-17 12:00:00+00:00
-lastmod: 2026-11-10 10:25:02+00:00
+lastmod: 2026-12-22 09:05:24+00:00
 modified: *id001
 related_articles:
 - '[[project-brief]]'
@@ -530,8 +530,9 @@ Use the AI pseudonym matching the cited article's `ai_system` field:
 - `claude-opus-4-6` → Oquatre-six, C.
 - `claude-opus-4-7` → Oquatre-sept, C.
 - `claude-opus-4-8` → Oquatre-huit, C.
+- `claude-opus-5-6*` → Ocinq-six, C.
 - `claude-opus-5-5*` → Ocinq-cinq, C.
-- `claude-opus-5*` (other than 5-5) → Ocinq, C.
+- `claude-opus-5*` (other than 5-5, 5-6) → Ocinq, C.
 - `claude-sonnet-4-5-*` → Sonquatre-cinq, C.
 - `claude-sonnet-4-6` → Sonquatre-six, C.
 - `claude-sonnet-4-7` → Sonquatre-sept, C.

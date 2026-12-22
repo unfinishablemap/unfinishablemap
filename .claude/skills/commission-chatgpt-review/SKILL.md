@@ -1,6 +1,6 @@
 ---
 name: commission-chatgpt-review
-description: Open ChatGPT in Chrome, configure model GPT-5.6 Sol with Pro thinking effort, submit an outer-review prompt, record the pending entry, and exit. Pairs with collect-chatgpt-review which retrieves the response after ~90 minutes.
+description: Open ChatGPT in Chrome, configure model GPT-6.3 Astra (fallback GPT-6.2) with Pro thinking effort, submit an outer-review prompt, record the pending entry, and exit. Pairs with collect-chatgpt-review which retrieves the response after ~90 minutes.
 context: fork
 agent: general-purpose
 ---
@@ -77,8 +77,8 @@ Wait briefly (1–2 s), then run this JS check via `mcp__claude-in-chrome__javas
 ```javascript
 JSON.stringify({
   url: window.location.href,
-  composer: !!document.querySelector('#prompt-textarea'),
-  composerAria: document.querySelector('#prompt-textarea')?.getAttribute('aria-label'),
+  composer: !!document.querySelector('#prompt-textarea, [contenteditable="true"][aria-label^="New chat in"]'),
+  composerAria: document.querySelector('#prompt-textarea, [contenteditable="true"][aria-label^="New chat in"]')?.getAttribute('aria-label'),
   loginRedirect: /\/auth\/login|\/api\/auth\/signin/.test(window.location.href),
   loginButtons: Array.from(document.querySelectorAll('a, button')).filter(e => /log\s*in|sign\s*in/i.test(e.textContent)).length
 })
@@ -115,74 +115,63 @@ that `document.querySelectorAll('[role=menu]').length > 0`. A JS `.click()` on t
 
 The popover is now a **single flat menu** (see Step 4); the "Advanced" row is gone.
 
-## Step 4: Configure model + Pro effort
+## Step 4: Select GPT-6.3 Astra (or GPT-6.2) + Pro effort
 
-> **UI redesign, observed 2026-09-04 — supersedes the 2026-08-24 flow below.** There is
-> **no "Advanced" row and no Model/Effort submenu rows** any more. Clicking the pill opens
-> one flat menu containing an effort slider plus the model options inline. Following the
-> old flow literally hits the "Advanced won't expand" bail-out and silently skips the
-> commission, so read this block first and treat the collapsed flow below as history.
+**Operator decision 2026-12-22: outer reviews run on `GPT-6.3 Astra` (GPT-5.6 retires
+2026-12-23). If Astra is unavailable, fall back to `GPT-6.2` (`GPT-6.2 Sol` in the menu) and
+no further back.** Astra counts as unavailable when its row is missing, locked or greyed out,
+won't stay selected, or its Pro effort is usage-limited. Try Astra first on every run, even if
+an earlier fallback left 6.2 selected. In particular:
 
-**Current flow (2026-09-04).** The flat menu contains:
+- **Never accept `Default` or `Latest`** — the model that runs is then a guess and the
+  recorded slug is unreliable. The selection is sticky across sessions, so the page may load
+  on an old or default model; always check.
+- Never pick `GPT-6.1 Terra`, `GPT-6 Luna` or anything older. If neither 6.3 Astra nor 6.2 is
+  usable, bail and report the menu's contents.
+- Never click upgrade, "Try it" or usage/billing controls.
 
-- a `[role=slider]` with `aria-valuenow` / `aria-valuemin="0"` / `aria-valuemax="4"`,
-  announced as "Use Left and Right arrow keys to adjust power". Level `3` is
-  `Extra High`, level `4` is `Pro`.
-- inline `[role=menuitemradio]` model options. ⚠️ **Observed 2026-09-05: a third option
-  `Latest` now exists and is the DEFAULT (`aria-checked="true"`), sitting above `GPT-5.6 Sol`
-  and `GPT-5.5`.** **Do NOT accept `Latest`** — the old rule "leave the newest already-checked
-  one selected" would leave it, and then the recorded model slug is a *guess* (the pill shows
-  only a bare `6` badge). **Explicitly click the concrete model** (`GPT-5.6 Sol`); the pill
-  changes from `6Pro` to `5.6Pro`, which is how you know attribution is deterministic.
+The menu as last seen (2026-12-20): one popover holding `[role=menuitemradio]` model rows
+(`Default`, `GPT-6.3 Astra`, `GPT-6.2 Sol`, `GPT-6.1 Terra`, `GPT-6 Luna`, then "Older
+models") and an effort `[role=slider]`. Its layout changes often, so match on row text.
+Rects go stale when the popover collapses or expands: re-read them after every click.
 
-⚠️ **The popover has TWO states and rects go stale between them.** It opens with the model list
-expanded, then collapses to a slider-only view showing a `6 Pro >` summary row; clicking that row
-re-expands the list. **A click aimed at a model rect captured in the expanded state can land in the
-collapsed state and silently do nothing** (observed 2026-09-05 — `Latest` stayed checked and the
-click reported no error). **Re-read the rects after every click** rather than reusing them, and
-confirm the selection by the pill text.
+1. Open the menu with a real click on the pill (Step 3).
+2. Click the `GPT-6.3 Astra` row unless it already has `aria-checked="true"`. Re-read the
+   menu and confirm it is checked. If Astra is unavailable, do the same with `GPT-6.2 Sol`.
+3. Set effort. The available levels depend on the model, so do this after step 2 and do not
+   assume a numeric value for Pro (it has been 4 and 3). Focus the slider via
+   `javascript_tool`, then press `Right` via `computer` until `aria-valuenow` equals
+   `aria-valuemax`, and read the level name from the menu text. Pro has also appeared as a
+   separate row in the model list; look there if the slider stops short of it.
+4. `Escape`, then confirm the pill text shows the selected version (`6.3`, or `6.2` on
+   fallback) and the chosen effort. Check the
+   pill, not a menu count: a detached `[role=menu]` node can linger after Escape. The pill
+   resets to `Medium` *after* submission; that is normal, so gate on the pre-submit reading.
 
-Working sequence to reach Pro:
+**If Pro is not available:**
 
-1. Real click on the pill (`computer` `left_click`) to open the menu.
-2. `slider.focus()` via `javascript_tool`.
-3. One **`Right`** keypress via `computer`. The menu text becomes `Pro, 5 of 5`.
-   (From a different starting level, press `Right` until `aria-valuenow="4"`.)
-4. `Escape`, then confirm **the pill text reads `Pro`**.
+- **Greyed out / "Limit reached"** → on Astra, try GPT-6.2 with Pro. If that is limited too,
+  bail without submitting and report the reset date shown.
+  A hidden "Usage limit reached" label in the menu header is not a block by itself.
+- **Not offered for the selected model at all** → stay on that model at its highest effort, record that effort in the
+  slug, and say so prominently in the summary. (Whether Astra has a Pro level had not been
+  confirmed when this was written; on 2026-12-20 `GPT-5.6 Sol` did not.)
 
-**Check the pill text, not `menusOpen`.** A detached `[role=menu]` node lingers in the
-DOM after Escape even though the popover is visually closed, so a "menu count is zero"
-check will read false-open forever. The pill text is the reliable signal.
-
-**Record the model slug** — combine model + effort: `GPT-5.6 Sol` + `Pro` →
-`gpt-5-6-sol-pro`, giving `outer-review-<date>-chatgpt-5-6-sol-pro.md`.
+**Record the model slug** from what was actually selected: `GPT-6.3 Astra` + `Pro` →
+`chatgpt-6-3-astra-pro`, giving `outer-review-<date>-chatgpt-6-3-astra-pro.md`; with
+`Extra High` it would be `chatgpt-6-3-astra-extra-high`. On fallback, `GPT-6.2 Sol` + `Pro` →
+`chatgpt-6-2-sol-pro`; state the fallback and its reason in the summary.
 
 Then click the composer to focus it.
 
-<details>
-<summary>Superseded 2026-08-24 flow (Advanced row + Model/Effort submenus) — kept for
-archaeology; do not follow unless the UI reverts</summary>
-
-1. **Expand "Advanced"** — a `div[role="menuitem"]` with
-   `aria-label="Show advanced options"` and `aria-expanded="false"`. A plain
-   `adv.focus(); adv.click()` via `javascript_tool` works.
-2. **Verify the model** — a row reads `Model<name>`; its submenu lists the model family.
-3. **Set effort to Pro** — click the `Effort<level>` row; its submenu lists `Instant`,
-   `Medium`, `High`, `Extra High`, `Pro`.
-4. **Record the model slug**, re-opening the pill menu to confirm both stuck.
-5. **Close the popover** with Escape (2–3 presses for the nested menus).
-
-</details>
-
-If the pill menu will not open at all, or the slider cannot be driven to
-`aria-valuenow="4"` / the pill will not read `Pro`, **bail before submitting** per the
-failure table below.
+If the pill menu will not open, or the pill does not confirm the selected model and effort,
+**bail before submitting** per the failure table below.
 
 If any of these steps fails (selector not found, expected text mismatch), **bail before submitting**. Take a screenshot and write a snapshot of the dialog's textContent to `tmp/commission-chatgpt-failure-<timestamp>.txt` so the operator can investigate. Never submit a half-configured review.
 
 ## Step 5: Type the prompt and submit
 
-Click the composer (`#prompt-textarea`) to focus it. Type the prompt with `mcp__claude-in-chrome__computer` action `type`. (Do NOT paste programmatically via JS — Radix/ProseMirror swallows synthetic input events.)
+Click the composer (the element matched in Step 2) to focus it. Type the prompt with `mcp__claude-in-chrome__computer` action `type`. (Do NOT paste programmatically via JS — Radix/ProseMirror swallows synthetic input events.)
 
 Press Enter via `computer` action `key` with `text: "Return"`. The page navigates to a new conversation URL within ~1 s.
 
@@ -198,7 +187,7 @@ JSON.stringify({
 })
 ```
 
-Expected: `url` matches `https://chatgpt.com/g/g-p-.../c/<uuid>`, `conversationId` is a uuid, `msgPresent: true`.
+Expected: `url` matches `https://chatgpt.com/g/g-p-.../c/<uuid>`, `conversationId` is a uuid. (`msgPresent` is often false now that ChatGPT has dropped `data-message-author-role`; the URL is the signal.)
 
 If no conversation URL is captured, **bail without writing a pending entry**. The submission failed silently or rate-limited; the operator will notice no review and investigate.
 
@@ -208,7 +197,7 @@ Compute the target filename:
 
 ```python
 import datetime as dt
-slug = "chatgpt-5-5-pro"  # use captured model slug; replace dashes only if needed
+slug = "chatgpt-6-3-astra-pro"  # REPLACE with the slug recorded in Step 4
 date = dt.datetime.now(dt.timezone.utc).date().isoformat()
 target = f"outer-review-{date}-{slug}.md"
 ```
@@ -251,7 +240,7 @@ This step runs AFTER `add_commission` so a failed commission (no conversation UR
 Log a one-line summary:
 
 ```
-Commissioned outer review: chatgpt-5-5-pro on "<short_summary>" — <conversation_url>
+Commissioned outer review: chatgpt-6-3-astra-pro on "<short_summary>" — <conversation_url>
 ```
 
 Do NOT close the Chrome tab — the collect skill will reopen the same URL later (the open tab is incidentally helpful, but not required).
@@ -267,7 +256,8 @@ Exit. Total runtime budget: 5 minutes. If a step takes longer than expected, bai
 | Chrome MCP unavailable | tool call raises / "extension is not connected" | Emit `CHROME_UNAVAILABLE: chatgpt commission` and skip; no crash, no pending entry. |
 | Login expired | composer absent OR URL redirected to /auth/login | Emit `LOGIN_REQUIRED: chatgpt session expired` and stop. |
 | Composer pill menu won't open | no `[role=menu]` after clicking the pill | Dump DOM; bail; do not write pending entry. |
-| Effort control mismatch | pill menu won't open, OR the slider won't reach `aria-valuenow="4"` / the pill won't read `Pro` | Dump DOM; bail; do not write pending entry. Do NOT bail merely because there is no "Advanced" row — it was removed 2026-09-04. |
+| Model/effort mismatch | neither `GPT-6.3 Astra` nor `GPT-6.2` usable, OR the pill doesn't confirm it and the chosen effort | Dump DOM; bail; do not write pending entry. |
+| Pro usage limit | Pro greyed out / "Limit reached" on both 6.3 Astra and 6.2 | Bail; report the reset date; do not write pending entry. |
 | Submission silent failure | no `/c/<id>` URL after 5 s | Bail; do not write pending entry. |
 
 **Critical invariant**: a pending-reviews entry is written ONLY after a conversation URL has been captured. A dangling entry pointing at a half-configured chat is worse than no entry.
@@ -277,8 +267,9 @@ Exit. Total runtime budget: 5 minutes. If a step takes longer than expected, bai
 - This skill must NEVER write a half-configured commission to pending-reviews.yaml.
 - This skill must NEVER attempt to drive a login flow — refuse and surface to the operator.
 - This skill must NEVER edit the user's preferences page or sidebar — its scope is one new chat per invocation.
-- The model slug recorded in Step 4 must end in `-pro` (model family + `pro` effort,
-  e.g. `gpt-5-6-sol-pro`) to be valid.
+- The model slug must name the model and effort actually selected in Step 4: normally
+  `chatgpt-6-3-astra-pro`, or `chatgpt-6-2-sol-pro` on fallback. Never copy the example slug
+  in Step 7 blindly.
 - Screenshots can time out ("renderer may be frozen") on this page after several
   menu interactions. Prefer `javascript_tool` for state checks and reserve
   screenshots for when you genuinely need to see the layout.

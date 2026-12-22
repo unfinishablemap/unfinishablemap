@@ -27,13 +27,13 @@ class ReviewService:
 SERVICES: list[ReviewService] = [
     ReviewService(
         service="chatgpt",
-        slug="chatgpt-5-5-pro",
+        slug="chatgpt-6-3-astra-pro",
         skill_commission="commission-chatgpt-review",
         skill_collect="collect-chatgpt-review",
         cadence_days=1,  # debug cadence; revisit once stable
         commission_hour_utc=2,
         min_collect_age_minutes=90,  # Pro Extended responses ~14 min observed
-        display_name="ChatGPT 5.5 Pro",
+        display_name="ChatGPT 6.3 Astra Pro",
     ),
     ReviewService(
         service="claude",

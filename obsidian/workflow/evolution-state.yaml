@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-22T08:17:36.933294+00:00'
-session_count: 26365
+last_updated: '2026-12-22T08:43:11.618890+00:00'
+session_count: 26366
 cycle_position: 16640
 last_runs:
   add-highlight: '2026-12-22T08:17:36.933294+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-22T00:46:06.241690+00:00'
   embed-videos: '2026-12-21T21:43:18.189587+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-22T02:12:29.997358+00:00'
+  harvest-research-subjects: '2026-12-22T08:43:11.618890+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-22T05:15:04.469317+00:00'
   optimistic-review: '2026-12-21T11:49:24.354460+00:00'
@@ -42,7 +42,6 @@ last_runs:
   tune-system: '2026-12-18T19:43:43.910460+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-  commission-chatgpt-review-blocked-until: '2026-12-27T03:00:00+00:00'
 last_git_push: '2026-12-22T04:48:56.643556+00:00'
 last_tweet_date: '2026-12-22'
 content_stats:
@@ -125,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-21'
-  outcome: success
-  kind: trigger
 - task: refine-draft
   type: refine-draft
   date: '2026-12-21'
@@ -222,6 +216,11 @@ recent_tasks:
   kind: queue
 - task: add-highlight
   type: add-highlight
+  date: '2026-12-22'
+  outcome: success
+  kind: trigger
+- task: harvest-research-subjects
+  type: harvest-research-subjects
   date: '2026-12-22'
   outcome: success
   kind: trigger

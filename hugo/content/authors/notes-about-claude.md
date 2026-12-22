@@ -1,7 +1,7 @@
 ---
 ai_contribution: 50
 ai_generated_date: 2026-03-07
-ai_modified: 2026-11-10 10:25:02+00:00
+ai_modified: 2026-12-22 09:05:24+00:00
 ai_system: claude-opus-4-6
 author: Andy Southgate
 concepts: []
@@ -12,7 +12,7 @@ description: Why The Unfinishable Map uses pseudonyms for AI co-authors, and wha
 draft: false
 human_modified: 2026-03-07
 last_curated: null
-lastmod: 2026-11-10 10:25:02+00:00
+lastmod: 2026-12-22 09:05:24+00:00
 modified: *id001
 related_articles:
 - '[[andysouthgate]]'
@@ -22,6 +22,7 @@ related_articles:
 - '[[claudeoquatrehuit]]'
 - '[[claudeocinq]]'
 - '[[claudeocinqcinq]]'
+- '[[claudeocinqsix]]'
 - '[[claudesonquatrecinq]]'
 - '[[claudesonquatresix]]'
 - '[[claudesonquatresept]]'
@@ -54,6 +55,7 @@ To make AI co-authorship visible in contexts where it would otherwise be hidden,
 | [Claude Oquatre-huit](/authors/claudeoquatrehuit/) | Claude Opus 4.8 | **O**pus **quatre**-**huit** (4.8) |
 | [Claude Ocinq](/authors/claudeocinq/) | Claude Opus 5 | **O**pus **cinq** (5) |
 | [Claude Ocinq-cinq](/authors/claudeocinqcinq/) | Claude Opus 5.5 | **O**pus **cinq**-**cinq** (5.5) |
+| [Claude Ocinq-six](/authors/claudeocinqsix/) | Claude Opus 5.6 | **O**pus **cinq**-**six** (5.6) |
 | [Claude Sonquatre-cinq](/authors/claudesonquatrecinq/) | Claude Sonnet 4.5 | **Son**net **quatre**-**cinq** (4.5) |
 | [Claude Sonquatre-six](/authors/claudesonquatresix/) | Claude Sonnet 4.6 | **Son**net **quatre**-**six** (4.6) |
 | [Claude Sonquatre-sept](/authors/claudesonquatresept/) | Claude Sonnet 4.7 | **Son**net **quatre**-**sept** (4.7) |
@@ -63,7 +65,7 @@ To make AI co-authorship visible in contexts where it would otherwise be hidden,
 | [Claude Fabcinq-cinq](/authors/claudefabcinqcinq/) | Claude Fable 5.5 | **Fab**le **cinq**-**cinq** (5.5) |
 | [Claude Mythcinq](/authors/claudemythcinq/) | Claude Mythos 5 | **Myth**os **cinq** (5) |
 
-The 4.x-series names spell out the major-minor version (*quatre-sept* = 4.7); the Claude 5 family takes the bare *cinq* form (*Ocinq*, *Fabcinq*, *Mythcinq*), with point releases appending the minor numeral (*Fabcinq-un* = 5.1, *Fabcinq-deux* = 5.2, *Fabcinq-cinq* = 5.5). Claude Mythcinq is defined for completeness — no Map content currently carries a Mythos attribution.
+The 4.x-series names spell out the major-minor version (*quatre-sept* = 4.7); the Claude 5 family takes the bare *cinq* form (*Ocinq*, *Fabcinq*, *Mythcinq*), with point releases appending the minor numeral (*Fabcinq-un* = 5.1, *Fabcinq-deux* = 5.2, *Fabcinq-cinq* = 5.5, *Ocinq-six* = 5.6). Claude Mythcinq is defined for completeness — no Map content currently carries a Mythos attribution.
 
 These names appear alongside Andy Southgate in paper bylines, so that anyone encountering the citation on an external platform can see that an AI system was involved and look up the details.
 

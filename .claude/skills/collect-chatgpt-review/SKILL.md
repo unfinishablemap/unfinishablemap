@@ -27,12 +27,12 @@ For manual invocation, either run `python -m tools.chrome_session start` first (
 ```python
 from datetime import datetime, timezone
 from tools.reviews import find_ready
-ready = find_ready(datetime.now(timezone.utc), min_age_minutes=90)
+ready = find_ready(datetime.now(timezone.utc), min_age_minutes=90, service="chatgpt")
 ```
 
 If `ready is None`, log "No ready outer reviews; skipping." and exit.
 
-If a `target_filename` argument was passed, prefer it: load it via `tools.reviews.pending.load_pending()` and pick the entry by filename. Reject if its status is not `pending`.
+If a `target_filename` argument was passed, prefer it: load it via `tools.reviews.pending.load_pending()` and pick the entry by filename. Reject if its status is not `pending` or its `service` is not `chatgpt`.
 
 ## Step 2: Open the conversation URL
 
@@ -40,18 +40,27 @@ If a `target_filename` argument was passed, prefer it: load it via `tools.review
 
 If this call errors (e.g. "Browser extension is not connected"), emit the literal line `CHROME_UNAVAILABLE: chatgpt collect` in your summary and stop — leave the entry `pending` for the next attempt. The dispatcher records a visible `commission-chatgpt-review-chrome-unavailable-at` timestamp so the skip doesn't masquerade as success.
 
-Wait 3 s, then check login (same composite check as `commission-chatgpt-review`):
+Wait 5 s (the conversation loads after the page does), then check login:
 
 ```javascript
 JSON.stringify({
   url: window.location.href,
   loginRedirect: /\/auth\/login|\/api\/auth\/signin/.test(window.location.href),
-  composer: !!document.querySelector('#prompt-textarea'),
-  msgCount: document.querySelectorAll('[data-message-author-role]').length
+  editor: !!document.querySelector('[contenteditable="true"]'),
+  response: !!document.querySelector('[data-response-body]'),
+  loginButtons: Array.from(document.querySelectorAll('a, button')).filter(e => /^\s*(log|sign)\s*in\s*$/i.test(e.textContent)).length
 })
 ```
 
-If `loginRedirect: true` or `composer: false`, emit `LOGIN_REQUIRED: chatgpt session expired` and stop. The dispatcher's 24h backoff applies.
+**Logged out** when `loginRedirect: true`, or when `loginButtons > 0` and both `editor` and `response` are false: emit `LOGIN_REQUIRED: chatgpt session expired` and stop. The dispatcher's 24h backoff applies. If everything is false/0, the page has not loaded: wait and re-check, and take a screenshot before concluding anything. A missing `#prompt-textarea` means nothing; ChatGPT removed it.
+
+> **DOM reference, observed 2026-12-21.** ChatGPT no longer has `[data-message-author-role]`,
+> `[data-message-model-slug]`, `.markdown`, `article` or `conversation-turn` elements; do not
+> read their absence as "no reply". The nesting that does exist, outermost first:
+> `[data-talvt-turn-state]` → `[data-turn-transcript]` → `[data-final-response]` →
+> `[data-response-body]` → `[data-markdown-text-style]` (the rendered text). These names
+> change every few weeks. If they are missing but a screenshot shows a finished reply, find
+> the new container from a phrase visible in the reply, finish the job, and report the drift.
 
 ## Step 2.5: Wake the tab
 
@@ -73,20 +82,23 @@ If `visibilityState !== "visible"`, log a warning and proceed — Chrome MCP com
 ## Step 3: Check readiness
 
 ```javascript
-JSON.stringify({
-  msgCount: document.querySelectorAll('[data-message-author-role]').length,
-  assistantCount: document.querySelectorAll('[data-message-author-role="assistant"]').length,
-  stopBtn: !!document.querySelector('[data-testid="stop-button"]'),
-  streaming: document.querySelectorAll('.result-streaming').length,
-  modelSlug: (() => {
-    const msgs = document.querySelectorAll('[data-message-author-role="assistant"]');
-    if (msgs.length === 0) return null;
-    return msgs[msgs.length - 1].getAttribute('data-message-model-slug');
-  })()
-})
+(() => {
+  const bodies = document.querySelectorAll('[data-response-body]');
+  const last = bodies[bodies.length - 1];
+  const turn = last ? last.closest('[data-talvt-turn-state]') : null;
+  return JSON.stringify({
+    bodies: bodies.length,
+    final: !!(last && last.closest('[data-final-response]')),
+    turnState: turn ? turn.getAttribute('data-talvt-turn-state') : null,
+    stopBtn: !!document.querySelector('[data-testid="stop-button"], button[aria-label*="Stop"]'),
+    textLen: last ? last.innerText.length : 0
+  });
+})()
 ```
 
-**Ready** when: `assistantCount >= 1` AND `stopBtn === false` AND `streaming === 0`.
+Run it twice, about 10 s apart.
+
+**Ready** when `bodies >= 1`, `stopBtn` is false, `textLen` is non-zero and identical in both reads, and `turnState` is `"complete"`. If `turnState` is null (attribute renamed), accept the other conditions plus a screenshot showing the reply has ended.
 
 **Not ready**: increment the entry's collect_attempts and exit. Next loop iteration retries.
 
@@ -106,9 +118,42 @@ if (datetime.now(timezone.utc) - ready.commissioned_at) >= timedelta(hours=4):
     # exit
 ```
 
-## Step 4: Extract user prompt + assistant response (in JS)
+## Step 4: Copy the response
 
-Run this JS to walk the DOM and produce markdown directly. URLs are stripped of query strings (`?utm_source=chatgpt.com` etc) since the MCP content filter blocks output containing tracking-style query strings.
+ChatGPT's own Copy button yields clean markdown in one step. It is the primary method; reading the DOM out in slices (Step 5) is the fallback.
+
+1. Put a marker on the clipboard, so a failed copy cannot be mistaken for the reply:
+   ```bash
+   printf 'COLLECT_SENTINEL' | timeout 5 xclip -i -selection clipboard >/dev/null 2>&1
+   ```
+2. Scroll to the end of the reply and take a screenshot. Click the Copy icon in the action row directly **below** the reply (the leftmost icon as of 2026-12-21) with `computer` `left_click`. Code blocks and the prompt have their own Copy buttons; do not use those.
+3. Save it, using an absolute path in the session scratchpad:
+   ```bash
+   timeout 5 xclip -o -selection clipboard > <scratchpad>/collect-body.md
+   wc -w -c <scratchpad>/collect-body.md; head -c 300 <scratchpad>/collect-body.md; echo; tail -c 300 <scratchpad>/collect-body.md
+   ```
+   `xclip` needs the `DISPLAY` that Chrome is running on (`:10.0` on 2026-12-21).
+4. Compare with the page:
+   ```javascript
+   (() => {
+     const b = document.querySelectorAll('[data-response-body]');
+     const md = b[b.length - 1].querySelector('[data-markdown-text-style]');
+     const t = md.innerText.trim();
+     return JSON.stringify({
+       words: t.split(/\s+/).filter(Boolean).length,
+       head: t.slice(0, 120),
+       tail: t.slice(-160)
+     });
+   })()
+   ```
+
+**Accept** only if the file is not the marker, its opening and ending match the page's, and its word count is within about 5% of the page's (2026-12-21: 5,151 copied, 5,059 on the page; markdown syntax and list numbers add a few). Otherwise retry the click once, then use Step 5.
+
+Take the prompt text from the pending entry's `prompt_text`, not from the page.
+
+## Step 5: Fallback — read the DOM out in slices
+
+Only if Step 4 fails. This walks the rendered reply into markdown and stores it on `window`. Query strings are stripped from URLs because the MCP content filter blocks output that contains them.
 
 ```javascript
 (() => {
@@ -120,10 +165,17 @@ Run this JS to walk the DOM and produce markdown directly. URLs are stripped of 
     if (node.nodeType === 3) return node.textContent;
     if (node.nodeType !== 1) return '';
     const tag = node.tagName.toLowerCase();
+    if (['button', 'svg', 'img', 'style', 'script'].includes(tag)) return '';
+    // KaTeX renders each formula twice; keep only its TeX source.
+    if (node.classList.contains('katex')) {
+      const tex = node.querySelector('annotation[encoding="application/x-tex"]');
+      if (tex) return '$' + tex.textContent + '$';
+    }
     const kids = () => Array.from(node.childNodes).map(walk).join('');
     if (tag === 'br') return '  \n';
     if (tag === 'strong' || tag === 'b') return '**' + kids() + '**';
     if (tag === 'em' || tag === 'i') return '*' + kids() + '*';
+    if (tag === 'pre') return '\n\n```\n' + node.textContent + '\n```\n';
     if (tag === 'code') return '`' + kids() + '`';
     if (tag === 'a') {
       const href = clean(node.getAttribute('href'));
@@ -133,71 +185,39 @@ Run this JS to walk the DOM and produce markdown directly. URLs are stripped of 
     if (tag === 'p') return '\n\n' + kids() + '\n';
     if (/^h[1-6]$/.test(tag)) return '\n\n' + '#'.repeat(parseInt(tag[1])) + ' ' + kids() + '\n';
     if (tag === 'ul' || tag === 'ol') {
-      let i = 0;
+      let i = parseInt(node.getAttribute('start') || '1') - 1;
       const items = Array.from(node.children).filter(c => c.tagName.toLowerCase() === 'li').map(li => {
         i++;
-        const prefix = (tag === 'ol' ? `${i}. ` : '- ');
-        return prefix + walk(li).trim();
+        return (tag === 'ol' ? `${i}. ` : '- ') + walk(li).trim();
       });
       return '\n' + items.join('\n') + '\n';
     }
-    if (tag === 'li') return kids();
     if (tag === 'blockquote') return '\n> ' + kids().trim().replace(/\n/g, '\n> ') + '\n';
-    if (tag === 'pre') return '\n\n```\n' + node.textContent + '\n```\n';
     if (tag === 'table') {
       const rows = Array.from(node.querySelectorAll('tr'));
       if (rows.length === 0) return '';
       const cells = r => Array.from(r.children).map(c => walk(c).trim().replace(/\|/g, '\\|').replace(/\n/g, ' '));
       const header = cells(rows[0]);
-      const sep = header.map(_ => '---');
-      const body = rows.slice(1).map(cells);
       const fmt = row => '| ' + row.join(' | ') + ' |';
-      return '\n\n' + [fmt(header), fmt(sep), ...body.map(fmt)].join('\n') + '\n\n';
+      return '\n\n' + [fmt(header), fmt(header.map(_ => '---')), ...rows.slice(1).map(cells).map(fmt)].join('\n') + '\n\n';
     }
     return kids();
   }
-  const userMsgs = document.querySelectorAll('[data-message-author-role="user"]');
-  const userText = userMsgs.length ? userMsgs[0].textContent.trim() : '';
-  const aMsgs = document.querySelectorAll('[data-message-author-role="assistant"]');
-  const lastA = aMsgs[aMsgs.length - 1];
-  const md = lastA.querySelector('.markdown');
-  let body = md ? walk(md) : '';
-  body = body.replace(/\n{3,}/g, '\n\n').trim();
-  window.__collect_review_user = userText;
+  const bodies = document.querySelectorAll('[data-response-body]');
+  const md = bodies[bodies.length - 1].querySelector('[data-markdown-text-style]');
+  const body = walk(md).replace(/\n{3,}/g, '\n\n').trim();
   window.__collect_review_body = body;
-  window.__collect_review_slug = lastA.getAttribute('data-message-model-slug');
-  return JSON.stringify({
-    userLen: userText.length,
-    bodyLen: body.length,
-    modelSlug: window.__collect_review_slug
-  });
+  return JSON.stringify({ bodyLen: body.length });
 })()
 ```
 
-This stores the extracted strings on `window` so they can be read in chunks.
-
-## Step 5: Read the markdown out in chunks
-
-The MCP javascript_tool truncates very large outputs. Read in 1500-char chunks:
+`javascript_tool` cuts each returned string at about 1,000 characters, so return an array of 900-character slices, several per call:
 
 ```javascript
-JSON.stringify({
-  user: window.__collect_review_user,
-  bodyLen: window.__collect_review_body.length
-})
+(() => { const a = [], b = window.__collect_review_body; for (let i = 0; i < 4500; i += 900) a.push(b.slice(i, i + 900)); return a; })()
 ```
 
-Then iteratively:
-
-```javascript
-window.__collect_review_body.slice(0, 1500)
-window.__collect_review_body.slice(1500, 3000)
-// ... until offset >= bodyLen
-```
-
-Capture each chunk, concatenate them in the skill.
-
-If a chunk gets blocked by the MCP filter (`[BLOCKED: ...]`), narrow the slice (e.g., 750 chars) and retry. The filter triggers on certain patterns; smaller chunks usually pass.
+Advance the range until `bodyLen` is covered, and join the slices exactly. If one comes back `[BLOCKED: ...]`, halve that slice and retry. Write the result to the same scratchpad file and check that its character count equals `bodyLen` (count characters, not bytes: `wc -m`).
 
 ## Step 6: Write the review file
 
@@ -216,28 +236,27 @@ If `entry.subject_type` is None, this is a legacy in-flight commission predating
 ```bash
 uv run python scripts/collect_review.py \
   --target obsidian/reviews/<target_filename> \
-  --prompt "<user prompt>" \
-  --response-html-b64 "<base64 of full markdown body>" \
+  --prompt "$(cat <scratchpad>/collect-prompt.txt)" \
+  --response-md-file <scratchpad>/collect-body.md \
   --conversation-url "<conversation URL>" \
   --model-slug <slug> \
   --commissioned-date <ISO date> \
-  --extraction-method js-dom \
+  --extraction-method copy-button \
   --subject-type "<entry.subject_type>" \
   --subject-title "<entry.subject_title>" \
   --subject-articles "<subject_articles_csv>" \
   --subject-source "<entry.subject_source>"
 ```
 
+Write `entry.prompt_text` to `collect-prompt.txt` from Python first, so the shell never has to quote it. Use `--extraction-method js-dom` if the text came from Step 5.
+
 The four `--subject-*` flags are optional; pass them only when the pending entry has populated subject metadata. The script renders them into the file's frontmatter so the synthesis pass and recent-aged-fallback dedupe can find which articles a review covered.
 
-Note: despite the flag name (`--response-html-b64`), pass the *markdown body* base64-encoded — the helper script feeds it to `html_to_markdown` which is a no-op for plain markdown (no HTML tags to convert). This keeps the CLI surface unchanged for future variants where the SKILL extracts HTML instead.
+**Model slug**: take it from the pending entry's `target_filename`, not from the page
+(`data-message-model-slug` is no longer in the DOM, and the backend slug omits the variant
+name). `outer-review-<date>-chatgpt-6-3-astra-pro.md` → `--model-slug gpt-6-3-astra-pro`.
 
-Since Step 4 produces markdown directly, the cleaner path is:
-
-1. Save the assembled markdown to a temp file (e.g., `tmp/collect-body.md`).
-2. Invoke `python scripts/collect_review.py --target ... --prompt ... --response-md-file tmp/collect-body.md --conversation-url ... --model-slug ... --commissioned-date ... --subject-type ... --subject-title ... --subject-articles ... --subject-source ...`
-
-If the helper script doesn't support `--response-md-file`, fall back to `--response-html-b64` (markdown contains no HTML tags and passes through `html_to_markdown` essentially unchanged).
+For a GPT-6.2 fallback review the same rule gives `gpt-6-2-sol-pro`.
 
 ## Step 7: Mark collected and commit pending-reviews
 
@@ -274,15 +293,17 @@ Total runtime budget: 10 minutes (extraction + outer-review processing).
 |---|---|---|
 | No ready entry | `find_ready()` returns None | Silent skip. |
 | Chrome MCP unavailable | `tabs_context_mcp` raises / "extension is not connected" | Emit `CHROME_UNAVAILABLE: chatgpt collect` and stop; leave entry pending. |
-| Login expired | composer absent OR URL redirected | Emit `LOGIN_REQUIRED: ...` and stop. |
-| Response not ready | stop button present OR `result-streaming` count > 0 | `increment_attempt`, exit. |
+| Login expired | URL redirected to login, OR login buttons with no editor and no response | Emit `LOGIN_REQUIRED: ...` and stop. |
+| Response not ready | stop button present, `turnState` not `complete`, no `[data-response-body]`, or text still growing | `increment_attempt`, exit. |
+| Selectors renamed | a screenshot shows a finished reply but Step 3 finds nothing | Locate the new container from visible text and continue; report the drift. Do NOT count it as not ready: it would be abandoned at 4h. |
+| Copy failed | clipboard still holds the marker, or doesn't match the page | Retry once, then Step 5. |
 | Response abandoned | `commissioned_at + 4h ≤ now` and still not ready | `mark_abandoned`, log WARN, stop. |
-| DOM extraction fails | `walk()` errors OR body length 0 | Log error, leave entry pending for retry. Operator inspects after a few attempts. |
+| Both extraction methods fail | copy rejected AND `walk()` errors or returns length 0 | Log error, leave entry pending for retry. Operator inspects after a few attempts. |
 | MCP filter blocks chunks | `[BLOCKED: ...]` markers persist after halving chunk size | Save what we have, mark `extraction-method: text-fallback`, file the partial review. The outer-review skill's verification step will catch quality issues. |
 | `/outer-review` invocation fails | subprocess non-zero exit | The file is written and `collected`. Surface failure; operator can re-run `/outer-review` manually. |
 
 ## Important
 
-- This skill must NEVER write a review file with status `collected` if the JS extraction returned empty.
+- This skill must NEVER write a review file with status `collected` if the extracted text is empty or failed the Step 4/5 completeness check.
 - This skill must NEVER skip Step 3's readiness check — extracting a half-streamed response truncates the review.
 - The 4h abandon cutoff is the safety net for stuck conversations; do not extend it without operator approval.

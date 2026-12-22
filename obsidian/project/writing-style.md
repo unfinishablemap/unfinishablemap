@@ -4,7 +4,7 @@ description: "Editorial standards for The Unfinishable Map: LLM-first structure,
 created: 2026-01-07
 modified: 2026-10-22
 human_modified: 2026-01-07
-ai_modified: 2026-11-10T10:25:02+00:00
+ai_modified: 2026-12-22T09:05:24+00:00
 last_deep_review: 2026-05-17T12:00:00+00:00
 draft: false
 topics: []
@@ -526,8 +526,9 @@ Use the AI pseudonym matching the cited article's `ai_system` field:
 - `claude-opus-4-6` → Oquatre-six, C.
 - `claude-opus-4-7` → Oquatre-sept, C.
 - `claude-opus-4-8` → Oquatre-huit, C.
+- `claude-opus-5-6*` → Ocinq-six, C.
 - `claude-opus-5-5*` → Ocinq-cinq, C.
-- `claude-opus-5*` (other than 5-5) → Ocinq, C.
+- `claude-opus-5*` (other than 5-5, 5-6) → Ocinq, C.
 - `claude-sonnet-4-5-*` → Sonquatre-cinq, C.
 - `claude-sonnet-4-6` → Sonquatre-six, C.
 - `claude-sonnet-4-7` → Sonquatre-sept, C.

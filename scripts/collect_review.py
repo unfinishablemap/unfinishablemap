@@ -118,18 +118,17 @@ def _slug_to_display_name(slug: str) -> str:
 
     Examples:
         gpt-5-5-pro       → ChatGPT 5.5 Pro
+        gpt-6-3-astra-pro → ChatGPT 6.3 Astra Pro
         claude-opus-4-8   → Claude Opus 4.8
         claude-fable-5    → Claude Fable 5
         gemini-2-5-pro    → Gemini 2.5 Pro
     """
     if slug.startswith("gpt-"):
-        rest = slug[len("gpt-"):]
-        for suffix in ("-pro", "-thinking", "-instant"):
-            if rest.endswith(suffix):
-                version = rest[: -len(suffix)]
-                cls = suffix[1:].capitalize()
-                return f"ChatGPT {version.replace('-', '.')} {cls}"
-        return f"ChatGPT {rest.replace('-', '.')}"
+        # Numeric parts form the dotted version; the rest name the variant + effort.
+        parts = slug[len("gpt-"):].split("-")
+        version = ".".join(p for p in parts if p.isdigit())
+        words = [p.capitalize() for p in parts if not p.isdigit()]
+        return " ".join(["ChatGPT", version, *words])
 
     if slug.startswith("claude-"):
         # claude-opus-4-8 → Opus 4.8
@@ -229,7 +228,7 @@ def main() -> int:
     ap.add_argument("--commissioned-date", required=True,
                     help="ISO date the prompt was commissioned, e.g., 2026-05-04")
     ap.add_argument("--extraction-method", default="js-dom",
-                    choices=["js-dom", "text-fallback"])
+                    choices=["copy-button", "js-dom", "text-fallback"])
     ap.add_argument("--subject-type", default=None,
                     help="Subject metadata copied from the pending entry "
                          "(queue/site/recent).")
