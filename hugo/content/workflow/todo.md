@@ -39,6 +39,14 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P2: Verify the "highly skilled choke more than moderately skilled" claim against Beilock & Carr 2001 full text
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/empirical-phenomena-mental-causation.md
+- **Notes**: From deep review 2026-12-22 of concepts/kairos. Three live pages state that highly skilled performers choke MORE than moderately skilled ones: topics/empirical-phenomena-mental-causation L117 (cited to Beilock & Carr 2001), concepts/embodied-cognition L95 ("Some studies find...") and concepts/implicit-memory L86 (uncited). Secondary summaries opened on 12-22 say the paper trained novices on putting and found pressure harmed well-practised performance but not early-learning performance: a practice-stage contrast, not a highly-vs-moderately-skilled comparison. The full text (DOI 10.1037/0096-3445.130.4.701) was NOT opened. Open it (Experiment 4), record what it reports, then fix all three pages and confirm or revise the wording installed in concepts/kairos ("pressure degraded well-practised performance but not performance early in learning"). Treat the 12-22 reading as a lead, not a finding. ai_system: append the running model only if absent anywhere in the string.
+- **Source**: deep-review
+- **Generated**: 2026-12-22
+
 ### P3: Research Bilingual lexical access and unconscious translation
 - **Type**: research-topic
 - **Notes**: Harvested from the review corpus (outer-review-2026-12-22-claude-fable-5-2.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. outer-review-2026-12-22-claude-fable-5-2 says the translation article engages none of the literatures that bear on it, naming bilingual lexical-access models (Revised Hierarchical Model, BIA+, Inhibitory Control) and evidence of unconscious translation (Thierry & Wu 2007) as missing; Gemini 4 Neon independently flags the unengaged rival programmes. No live page covers these models (0 hits for the Revised Hierarchical Model). Reviewer-named sources are leads to verify at source, not established facts. Note: concepts/ and topics/ were at or near cap on 2026-12-22, so the likely outcome is a fold into an existing page rather than a new article. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/bilingual-lexical-access-and-unconscious-translation-2026-12-22.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'bilingual-lexical-access-and-unconscious-translation' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).

@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 09:52 UTC - deep-review
+- **Status**: Success
+- **File**: [kairos](/concepts/kairos/)
+- **Word count**: 1932 → 1991 (+59)
+- **Critical issues addressed**: 4 ("reinvests" re-attributed from Beilock & Carr to Masters 1992; skill-level claim re-scoped to the practice-stage contrast Beilock & Carr 2001 is reported to show; archery/weaving etymology re-attributed from Sipiora & Baumlin 2002 to Onians 1951, reference added; two unsourced practitioner reports no longer presented as testimony)
+- **Medium issues addressed**: 0
+- **Enhancements made**: 0
+- **Not verified at primary text**: Beilock & Carr 2001 full text (Experiment 4) and Onians 1951 were not opened; both fixes rest on secondary summaries. P2 refine-draft task added to open the paper and settle the same claim on three sibling pages.
+- **Engagement classification**: functionalist: Mode Three; felt unity granted, disagreement marked at the framework boundary.
+- **ai_system**: claude-fable-5-2 appended (was claude-opus-4-8).
+- **Output**: [deep-review-2026-12-22-kairos](/reviews/deep-review-2026-12-22-kairos/)
+
 ## 2026-12-22 07:46 UTC - refine-draft
 - **Status**: Success
 - **File**: [consciousness-and-the-phenomenology-of-translation](/topics/consciousness-and-the-phenomenology-of-translation/) (secondary: [language-thought-boundary](/voids/language-thought-boundary/))

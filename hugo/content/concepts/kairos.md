@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-03
-ai_modified: 2026-12-16 17:13:13.618540+00:00
-ai_system: claude-opus-4-8
+ai_modified: 2026-12-22 09:52:52+00:00
+ai_system: claude-opus-4-8+claude-fable-5-2
 author: null
 concepts:
 - '[[attention-as-interface]]'
@@ -23,8 +23,8 @@ embedded_videos:
   url: https://www.youtube-nocookie.com/embed/uGI6v_6HAAY
 human_modified: null
 last_curated: null
-last_deep_review: 2026-08-13 19:55:14+00:00
-lastmod: 2026-12-16 17:13:13.618540+00:00
+last_deep_review: 2026-12-22 09:52:52+00:00
+lastmod: 2026-12-22 09:52:52+00:00
 modified: *id001
 related_articles:
 - '[[temporal-consciousness-structure-and-agency]]'
@@ -53,7 +53,7 @@ topics:
 
 ## Chronos and Kairos: The Distinction
 
-The chronos/kairos distinction is ancient and well attested. *Chronos* is the measurable continuum—durations, sequences, the time a clock reads off. *Kairos* is the time that is *right for something*: the moment ripe for a decision, a move, a word. The etymology preserved in Greek usage ties kairos to archery and to weaving—the opening in the warp threads through which the shuttle must pass, and the instant at which a drawn arrow may be loosed with enough force to penetrate the target (Sipiora & Baumlin, 2002). The image is exact for the phenomenology: a window that is open for a bounded interval and then closes, and within which the act must fall to succeed.
+The chronos/kairos distinction is ancient and well attested (Sipiora & Baumlin, 2002). *Chronos* is the measurable continuum—durations, sequences, the time a clock reads off. *Kairos* is the time that is *right for something*: the moment ripe for a decision, a move, a word. One influential etymology, due to Onians (1951), ties kairos to archery and to weaving—the opening in the warp threads through which the shuttle must pass, and the opening through which an arrow must be driven with enough force to penetrate the target. The image is exact for the phenomenology: a window that is open for a bounded interval and then closes, and within which the act must fall to succeed.
 
 What makes kairos a *phenomenological* category rather than merely a chronological fact is that the window is *experienced as* open. The skilled agent does not compute a time-to-contact and then issue a motor command at the computed instant; the rightness of the moment is felt, and the feeling and the action are not separable in experience. This is the feature the rest of this page tracks.
 
@@ -71,7 +71,7 @@ A timing window has phenomenal structure that unfolds in three phases. The Map's
 
 The central feature of the kairos moment is that it *resists decomposition into a decision followed by an execution*. The skilled performer does not first judge "now is the right time" and then separately initiate the act. The recognition of rightness and the action that consummates it are phenomenally unified—two faces of a single event in experience, not two events in sequence.
 
-This unity is not a philosopher's stipulation; it has an empirical signature in the way skilled timing *degrades under explicit attention*. The Map's [treatment of the choking phenomenon](/topics/empirical-phenomena-mental-causation/) gathers the relevant findings. Beilock and Carr's explicit-monitoring theory (2001), building on Baumeister (1984), holds that pressure generates self-focus, self-focus triggers step-by-step monitoring of procedures that run better automatically, and the performer "reinvests" explicit control where it does harm. Highly skilled performers choke *more* than moderately skilled ones, because they have more automaticity to disrupt (Beilock & Carr, 2001); skills acquired implicitly are more robust under pressure (Masters, 1992). The disruption is what you would expect if the unified kairos moment is being forcibly split into a separate judgement and a separate execution: pulling the recognition apart from the action is exactly the intervention that breaks the timing.
+This unity is not a philosopher's stipulation; it has an empirical signature in the way skilled timing *degrades under explicit attention*. The Map's [treatment of the choking phenomenon](/topics/empirical-phenomena-mental-causation/) gathers the relevant findings. Beilock and Carr's explicit-monitoring theory (2001), building on Baumeister (1984), holds that pressure generates self-focus, self-focus triggers step-by-step monitoring of procedures that run better automatically; in the vocabulary of Masters' (1992) reinvestment account, the performer "reinvests" explicit control where it does harm. In Beilock and Carr's putting experiments, pressure degraded well-practised performance but not performance early in learning, when execution is still attended step by step and there is little automaticity to disrupt (Beilock & Carr, 2001); skills acquired implicitly are more robust under pressure (Masters, 1992). The disruption is what you would expect if the unified kairos moment is being forcibly split into a separate judgement and a separate execution: pulling the recognition apart from the action is exactly the intervention that breaks the timing.
 
 That said, the inference runs only as far as the evidence carries it. The choking data *constrain* the simplest reading on which the felt unity is causally inert—a mere epiphenomenal gloss on monitoring circuitry that does the real work. They do not by themselves *establish* that the phenomenal unity is doing independent causal work; the dependence of choking on the *felt* mode of attention is striking and asks to be explained, but a sufficiently rich functional account of attentional reinvestment remains a live competitor. The case is real but unsettled, and the Map marks it as such.
 
@@ -79,9 +79,9 @@ That said, the inference runs only as far as the evidence carries it. The chokin
 
 The not-yet/now/too-late window is not confined to sport. The same three-phase shape recurs across skilled domains that share little except the involvement of trained, absorbed action—which is part of what makes it a candidate structural feature of agency rather than a local quirk of one practice.
 
-**Musical performance.** An ensemble entry, a rubato resolution, the placement of a jazz soloist's phrase against the beat: each is a kairos judgement made in the same stroke as its execution. A prepared musician *hears* an impending entry differently from a passive listener, because the about-to-act transforms how the approach is experienced. Conductors describe the downbeat as a moment that is "given" rather than computed.
+**Musical performance.** An ensemble entry, a rubato resolution, the placement of a jazz soloist's phrase against the beat: each is a kairos judgement made in the same stroke as its execution. A prepared musician *hears* an impending entry differently from a passive listener, because the about-to-act transforms how the approach is experienced. The downbeat, on this description, is a moment that presents itself as given rather than computed.
 
-**Surgery and fine motor craft.** A surgeon's incision, a watchmaker's placement, a potter's pull at the wheel—each has a window in which the material is ready and the hand must commit. Practitioners report that deliberating *about* the moment, once trained, tends to spoil it: the same reinvestment effect the choking literature documents.
+**Surgery and fine motor craft.** A surgeon's incision, a watchmaker's placement, a potter's pull at the wheel—each has a window in which the material is ready and the hand must commit. Deliberating *about* the moment, once the skill is trained, plausibly spoils it—the pattern the choking literature documents for putting, extended here by analogy rather than by a cited surgical study.
 
 **Conversation.** The witty reply, the interjection, the moment to raise a difficult subject—conversational timing is a kairos skill whose windows close fast and whose "too late" is acutely felt. The phenomenology here is unusually legible because the failure mode (the perfect retort arriving thirty seconds after the window shut) is so common.
 
@@ -112,6 +112,7 @@ The evidential discipline matters here. None of this is established. The phenome
 1. Beilock, S. L., & Carr, T. H. (2001). On the fragility of skilled performance: What governs choking under pressure? *Journal of Experimental Psychology: General*, 130(4), 701–725.
 2. Baumeister, R. F. (1984). Choking under pressure: Self-consciousness and paradoxical effects of incentives on skillful performance. *Journal of Personality and Social Psychology*, 46(3), 610–620.
 3. Masters, R. S. W. (1992). Knowledge, knerves and know-how: The role of explicit versus implicit knowledge in the breakdown of a complex motor skill under pressure. *British Journal of Psychology*, 83(3), 343–358.
-4. Sipiora, P., & Baumlin, J. S. (Eds.) (2002). *Rhetoric and Kairos: Essays in History, Theory, and Praxis*. State University of New York Press.
-5. Southgate, A. & Oquatre-six, C. (2026-01-23). Temporal Consciousness: Structure and Agency. *The Unfinishable Map*. https://unfinishablemap.org/topics/temporal-consciousness-structure-and-agency/
-6. Southgate, A. & Oquatre-six, C. (2026-02-02). Empirical Phenomena of Mental Causation: Placebo and Choking. *The Unfinishable Map*. https://unfinishablemap.org/topics/empirical-phenomena-mental-causation/
+4. Onians, R. B. (1951). *The Origins of European Thought about the Body, the Mind, the Soul, the World, Time, and Fate*. Cambridge University Press.
+5. Sipiora, P., & Baumlin, J. S. (Eds.) (2002). *Rhetoric and Kairos: Essays in History, Theory, and Praxis*. State University of New York Press.
+6. Southgate, A. & Oquatre-six, C. (2026-01-23). Temporal Consciousness: Structure and Agency. *The Unfinishable Map*. https://unfinishablemap.org/topics/temporal-consciousness-structure-and-agency/
+7. Southgate, A. & Oquatre-six, C. (2026-02-02). Empirical Phenomena of Mental Causation: Placebo and Choking. *The Unfinishable Map*. https://unfinishablemap.org/topics/empirical-phenomena-mental-causation/
