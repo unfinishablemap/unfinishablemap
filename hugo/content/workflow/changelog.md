@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 20:46 UTC - research-topic
+- **Status**: Success (no commit; todo untouched)
+- **Topic**: Reptile and amphibian consciousness
+- **Output**: [reptile-and-amphibian-consciousness-2026-12-22](/research/reptile-and-amphibian-consciousness-2026-12-22/)
+- **Sources consulted**: 39 cited (18 opened in full or in part, 19 abstract only, 2 metadata only)
+- **Verdict**: `fold` into `topics/fish-sentience-and-the-teleost-pain-debate` (new section, about +530 against headroom 1,115), with a net-zero grading edit at `topics/animal-consciousness` L68 and a dated `Updated` note at [P-CS2](/positions/consciousness-scope/#p-cs2). Topics and concepts measured 370/370, so no page. The fold mints nothing: a `refine-draft` task needs hand-minting.
+- **Finding**: the only published reptile/amphibian discontinuity (Cabanac 1999) rests on one lizard, two iguanas and four frogs; its fish extension (Rey et al. 2015) failed to replicate (Jones et al. 2019).
+
 ## 2026-12-22 20:10 UTC - refine-draft
 - **Status**: Success (no commit; todo untouched)
 - **File**: [the-self-minimal-narrative-and-substantial](/topics/the-self-minimal-narrative-and-substantial/)
