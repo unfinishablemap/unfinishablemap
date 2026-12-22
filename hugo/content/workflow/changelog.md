@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 23:49 UTC - deep-review
+- **Status**: Success (no commit; todo untouched)
+- **File**: [interoceptive-void](/voids/interoceptive-void/)
+- **Word count**: 2723 → 2890 (+167)
+- **Critical issues addressed**: 13 (source fidelity: altered Singer & Damasio quotation; "near chance" heartbeat accuracy reversed against Garfinkel 2015; meditator accuracy claim reversed against Azzalini 2019 and Schoeller 2025; anxiety claim misattributed to Garfinkel; Schoeller thesis conflated with Map extension, twice; Damasio & Damasio said to cite evidence they do not cite; "high-precision portion" not at source; blind-study reference carried another paper's title; "no afferent channel" against the page's own sources)
+- **Medium issues addressed**: 4 (three orphan references removed; Occam paragraph regraded to illustration and made symmetric; "evidential weight" wording; unsupported pathology glosses)
+- **Enhancements made**: 3 (heartbeat-counting validity caveat from Schoeller 2025; Seth & Friston's own evidence hedge; Damasio Table 1 timescale)
+- **Reasoning modes**: materialist account, Damasio & Damasio, active-inference objection: all Mode Three, boundary marked honestly
+- **Prior rulings withdrawn**: 2026-06-03 "verbatim PASS" on the PTRSB quotation and "confirmed" on the Cerebral Cortex reference
+- **Siblings reported, not fixed**: research/voids-interoceptive-void-2026-04-27; concepts/somatic-interface L59, L63; "high-precision portion (Seth 2013)" in three live pages (lead only)
+- **Output**: [deep-review-2026-12-22-interoceptive-void](/reviews/deep-review-2026-12-22-interoceptive-void/)
+
 ## 2026-12-22 23:28 UTC - refine-draft
 - **Status**: Success (no commit; todo untouched)
 - **File**: [narrative-coherence](/concepts/narrative-coherence/)
