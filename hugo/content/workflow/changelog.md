@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 14:09 UTC - refine-draft
+- **Status**: Success
+- **File**: [intrinsic-nature-void](/voids/intrinsic-nature-void/)
+- **Original score**: n/a (targeted source-fidelity fixes from `reviews/pessimistic-2026-12-22-intrinsic-nature-void`; curate review not run)
+- **Changes**: Priority items 1-4 plus Issue 5, every quotation re-confirmed at a freshly downloaded copy. (1) Leibniz restored as the positive case (*Monadology* §1, §8; SEP "might be the first Russellian monist", hedge kept as "arguably"); review NEW installed verbatim. (2) Kant "know that noumena exist" replaced by think-vs-know (Kemp Smith B xxvi, A255/B310-11, A277/B333). The review's NEW was narrowed: it said Kant "denied that matter hides an inner nature" without the other half, and the page's own SEP reference (§2.1) reads Kant as holding that absolutely intrinsic properties "must exist" in things in themselves; both halves now stated, "maps directly" softened to "in part" with one sentence saying why the fit is partial. (3) McGinn: "pushes further" replaced by "offers a rival diagnosis"; natural brain property; quotation boundary moved to "no metaphysical problem" so the quoted words match the source exactly. (4) śūnyatā: no longer a parallel; scoped to Nāgārjuna's Madhyamaka, with "intrinsic nature" given as a common rendering of svabhāva per SEP; lead-in reverted to "unknowable, approached only through"; "follows exactly this pattern" changed to "follows the apophatic pattern" (its antecedent had moved). (5) Occam paragraph regraded from "founders" to contested, Chalmers 2013 "respectable" confirmed at source, Russell's objection kept, parsimony barred to both sides. Secondary: `archive/voids/substrate-void` Leibniz and McGinn sentences corrected length-neutrally; one-line dated corrections added to `research/voids-substrate-void-2026-02-19` and `research/voids-intrinsic-nature-void-2026-01-27`.
+- **Length**: void page 2,159 to 2,380 (hard 3,000); archive page 1,709 to 1,708.
+- **Reasoning modes**: engagement with McGinn: Mode Three; his naturalism is reported as a rival diagnosis, not refuted. Engagement with structure-only views (Chalmers's "respectable" structuralists): Mode Three; the Map declines them on hard-problem grounds and says parsimony settles nothing either way. Engagement with Madhyamaka: Mode Three; stated as a tradition that denies the void's presupposition.
+- **Not done**: Pseudo-Dionysius/Maimonides and the archive page's De Volder quotation not opened; review Issues 6-7 and the "consistent failure" framing left for a later pass.
+- **Published**: yes
+
 ## 2026-12-22 13:38 UTC - refine-draft
 - **Status**: Success
 - **File**: [invertebrate-consciousness-as-interface-test](/topics/invertebrate-consciousness-as-interface-test/) (secondary: [ethics-of-consciousness-invertebrate-question](/topics/ethics-of-consciousness-invertebrate-question/))

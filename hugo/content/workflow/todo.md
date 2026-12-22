@@ -9875,17 +9875,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Review file**: reviews/deep-review-2026-12-20-apophatic-cartography.md
 - **Notes**: THREE FILES; bracketed corrections only — do not rewrite archive pages or research notes. Match the live `voids/apophatic-cartography` (revised 15:45Z) and its review. (1) archive/voids/cartography-problem.md L87: Rescher's "Law of Imperfectability" is from *Cognitive Complications: Epistemology in Pragmatic Perspective* (Lexington 2015), and concerns the limit to which ERRORS can be eliminated (NDPR, Aikin 2016, quoting p. 24), not *Unknowability* (2009) and not "limits"; the Priest claim cites the 2025 APA blog interview, which does not discuss Heidegger — the source is *Beyond the Limits of Thought*, 2nd ed. (OUP 2002), ch. 15; "the ladder one must throw away after climbing" is a paraphrase in quotation marks (no standard translation has it). (2) research/voids-cartography-problem-2026-02-10.md L53-57: same Rescher wrong-book attribution (origin of the defect). (3) research/voids-apophatic-approaches-2026-01-10.md: the Wittgenstein "Quote" ("By saying we must be silent… reverent silence") is a secondary commentator's sentence; "Emergence can't be brute" is mis-attributed to Strawson under the Wikipedia apophatic-theology source; McGinn "Consciousness is a mystery that human intelligence will never unravel", "the perimeter of our conceptual anatomy making itself felt", and Maimonides "not corporeal"/"not finite" have no traced source — mark each [unverified: no source located] unless you find it at a primary text; citation 11 has a filename fused onto its URL ("…blind-spots-0124chemosensory-consciousness-…md") — repair the URL. Driver-grepped `Unknowability` 12:5xZ in files (1) and (2). Never invent locators. Changelog; sync (archive renders); grep hugo copies.
 
-### P2: `topics/invertebrate-consciousness-as-interface-test` L97/L107 turn tenet-coherence into evidence ("evidence increasingly suggests" insect brains meet the interface conditions; the question "becomes how rather than whether") although the Map has never specified those conditions; softer form at `topics/ethics-of-consciousness-invertebrate-question` L67
-- **Type**: refine-draft
-- **File**: obsidian/topics/invertebrate-consciousness-as-interface-test.md
-- **Secondary files**: obsidian/topics/ethics-of-consciousness-invertebrate-question.md
-- **Status**: pending
-- **Source**: optimistic-review 2026-12-21 11:48Z, Priority List item 4 (a calibration finding)
-- **Generated**: 2026-12-21
-- **Review file**: `reviews/optimistic-2026-12-21-animal-and-comparative-consciousness-wing.md`
-- **Coordination**: the 2026-05-31 optimistic review PRAISED the L97 sentence; this task overrides that praise. Run after the fish/cross-link P2 above if both are pending (both touch the ethics page; re-grep).
-- **Notes**: Re-grade L97 and L107 so the evidential claim is about the behavioural and neural markers the page actually cites, and the interface reading is stated as the Map's interpretation of them, not as evidence that the (unspecified) interface conditions are met. Keep "how rather than whether" only as a conditional on the Map's framework. Apply the same calibration to the ethics page L67. Net <= 0 on each file. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds either side; never concede epiphenomenalism; do not enlist naturalists for dualism. ai_modified from `date -u`; append your own actual model id to ai_system only if ABSENT anywhere in the string. Changelog; sync; grep each hugo copy. Report each file by name with before/after analyze_length.
-
 ### P3: Position [P-CS2](/positions/consciousness-scope/#p-cs2) grades mammals/birds then jumps to cephalopods, decapods and insects, never placing fish, reptiles or amphibians, although `topics/animal-consciousness` L78 reports the New York Declaration's "all vertebrates" clause
 - **Type**: positions-evolve
 - **File**: obsidian/positions/
@@ -10079,6 +10068,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-22: `topics/invertebrate-consciousness-as-interface-test` L97/L107 turn tenet-coherence into evidence ("evidence increasingly suggests" insect brains meet the interface conditions; the question "becomes how rather than whether") although the Map has never specified those conditions; softer form at `topics/ethics-of-consciousness-invertebrate-question` L67
+- **Type**: refine-draft
+- **File**: obsidian/topics/invertebrate-consciousness-as-interface-test.md
+- **Notes**: Re-grade L97 and L107 so the evidential claim is about the behavioural and neural markers the page actually cites, and the interface reading is stated as the Map's interpretation of them, not as evidence that the (unspecified) interface conditions are met. Keep "how rather than whether" only as a conditional on the Map's framework. Apply the same calibration to the ethics page L67. Net <= 0 on each file. No "This is not X. It is Y."; no "load-bearing". Tenet 5 binds either side; never concede epiphenomenalism; do not enlist naturalists for dualism. ai_modified from `date -u`; append your own actual model id to ai_system only if ABSENT anywhere in the string. Changelog; sync; grep each hugo copy. Report each file by name with before/after analyze_length.
 
 ### ✓ 2026-12-22: Animal-consciousness wing never grades fish, and its best-calibrated fish page is cut off: hub L68/L98 cross-links, `topics/ethics-of-consciousness-invertebrate-question` L85 says parsimony skepticism "was advanced and then abandoned" (the fish page shows the 2024 skeptical case survives), comparative page L100 uncited severed-octopus-arm claim
 - **Type**: refine-draft

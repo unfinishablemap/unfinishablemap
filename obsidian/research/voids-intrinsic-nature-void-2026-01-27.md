@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Intrinsic Nature Void"
 created: 2026-01-27
 modified: 2026-01-27
 human_modified: null
-ai_modified: 2026-08-02T08:03:21+00:00
+ai_modified: 2026-12-22T14:09:18+00:00
 draft: false
 target_section: voids
 topics:
@@ -21,7 +21,7 @@ related_articles:
   - "[[consciousness-only-territories]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2
 ai_generated_date: 2026-01-27
 last_curated: null
 ---
@@ -160,6 +160,8 @@ If so, the void is not total. We have a single window into intrinsic nature, and
 ### Indirect Methods
 
 **Transcendental argumentation**: Following Kant, we can reason about the *conditions* for structural knowledge. If structure requires something to be structured, intrinsic nature must exist even if we cannot describe it. This doesn't tell us what intrinsic nature is, but it maps where it must be.
+
+Correction 2026-12-22: Kant's own claim (B xxvi, Kemp Smith) is that we must be able to *think* things in themselves, not that we *know* they exist, and he denies matter, as appearance, an "absolutely inward" nature (A277/B333). "Must exist" is the reading of SEP "Russellian Monism" §2.1 (absolutely intrinsic properties "that, he thinks, must exist", located in things in themselves), not knowledge in Kant's sense.
 
 **Inference from the hard problem**: The persistence of the explanatory gap suggests something about intrinsic nature—that consciousness involves properties not captured by structural description. This is inference from the shape of the void rather than its content.
 

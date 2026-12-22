@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-24
-ai_modified: 2026-12-18 00:42:44+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_modified: 2026-12-22 14:09:18+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 archive_reason: Coalesced into The Intrinsic Nature Void
 archived: true
 archived_date: 2026-04-09 12:56:00+00:00
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-12 00:33:00+00:00
-lastmod: 2026-12-18 00:42:44+00:00
+lastmod: 2026-12-22 14:09:18+00:00
 modified: *id001
 original_path: /voids/substrate-void/
 related_articles:
@@ -49,7 +49,7 @@ The substrate void may be the price of dualism. Accepting that consciousness is 
 
 Descartes defined mental substance—*res cogitans*—as a "thinking thing." Its essence was thought itself. Beyond this single positive attribute, every characterisation was negative: non-extended, non-spatial, indivisible, not subject to the laws of mechanics. The intellect, Descartes wrote, is "purely spiritual, and is ... distinct from the whole body." What the spiritual consists of, he never said.
 
-Leibniz attempted a different route. His monads were "simple substances"—mind-like entities without parts, the only truly real things. "There is nothing in the world except simple substances, and, in them, perception and appetite." Yet "simple" and "without parts" are again negative characterisations. A monad is what a composite thing is not. Leibniz specified what monads *do* (perceive, strive) without specifying what they *are*.
+Leibniz attempted a different route. His monads were "simple substances"—mind-like entities without parts, the only truly real things. "There is nothing in the world except simple substances, and, in them, perception and appetite." That is a positive answer: monads "need to have some qualities", here perception and appetition. But it describes the substrate in the vocabulary of the experience it underlies.
 
 The pattern repeats in contemporary philosophy. David Chalmers proposes protophenomenal properties: "properties that are not themselves forms of consciousness but which in combination give rise to forms of consciousness." These are defined entirely by their relationship to phenomenal properties—properties we already cannot characterise independently. The supposed building blocks are specified only by reference to the building they compose.
 
@@ -67,7 +67,7 @@ The substrate void operates at multiple levels simultaneously.
 
 **Scientific inaccessibility.** Third-person methods describe neural correlates—the physical side of whatever bridge connects mind and matter. They cannot reach the other bank. Neuroscience answers "what brain activity accompanies experience?" without approaching "what is the experiential side made of?" The method is constitutively limited to the physical domain.
 
-**The category-error possibility.** If consciousness is ontologically fundamental—not composed of anything more basic—then asking what it is "made of" may be malformed. Fundamental entities are where composition explanations stop. We do not ask what electric charge is made of; charge is basic. Consciousness might be similarly basic. Colin McGinn's [cognitive closure](/concepts/mysterianism/) thesis pushes further: our minds may be constitutively unable to form the concepts needed to characterise the substrate, just as a monkey is closed to the electron not from insufficient effort but from lacking the requisite conceptual apparatus. Yet calling consciousness "fundamental" does not explain why it has the specific character it does—why there is redness and painfulness rather than some other qualitative palette, or why experience exhibits the [phenomenal unity](/voids/binding-void/) it does. The category-error diagnosis may rename the void rather than resolve it.
+**The category-error possibility.** If consciousness is ontologically fundamental—not composed of anything more basic—then asking what it is "made of" may be malformed. Fundamental entities are where composition explanations stop. We do not ask what electric charge is made of; charge is basic. Consciousness might be similarly basic. Colin McGinn's [cognitive closure](/concepts/mysterianism/) thesis offers a rival diagnosis: our minds may be constitutively unable to form the needed concepts, as monkey minds presumably are for the electron—though for McGinn the hidden property is a natural brain property, so closure comes without fundamentality. Yet calling consciousness "fundamental" does not explain why it has the specific character it does—why there is redness and painfulness rather than some other qualitative palette, or why experience exhibits the [phenomenal unity](/voids/binding-void/) it does. The category-error diagnosis may rename the void rather than resolve it.
 
 ## The Apophatic Parallel
 

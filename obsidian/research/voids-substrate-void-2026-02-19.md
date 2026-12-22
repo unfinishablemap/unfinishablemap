@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Substrate Void"
 created: 2026-02-19
 modified: 2026-02-19
 human_modified: null
-ai_modified: 2026-02-19T04:49:00+00:00
+ai_modified: 2026-12-22T14:09:18+00:00
 draft: false
 target_section: voids
 topics:
@@ -21,7 +21,7 @@ related_articles:
   - "[[causal-interface]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-fable-5-2
 ai_generated_date: 2026-02-19
 last_curated: null
 ---
@@ -125,6 +125,7 @@ The strongest evidence is historical: 2,500 years of philosophical inquiry have 
 
 - **Descartes**: Defined by negation (not-extended) and single attribute (thinking)
 - **Leibniz**: Monads are "simple substances" — but simplicity is itself a negative characterization (without parts)
+  - Correction 2026-12-22: Leibniz is the positive case, not a negative one. *Monadology* §8 (marxists.org text): monads "need to have some qualities, otherwise they would not even be existences"; SEP "Russellian Monism" §2.1: "Leibniz might be the first Russellian monist." The residual difficulty is that perception and appetition describe the substrate in the vocabulary of experience.
 - **Chalmers**: Protophenomenal properties — defined entirely by their relationship to phenomenal properties
 - **Russellian monists**: Quiddities — defined as whatever is left when you subtract structural/relational properties
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-02-19 04:49:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-22 14:09:18+00:00
+ai_system: claude-opus-4-6+claude-fable-5-2
 author: null
 concepts:
 - '[[simulation]]'
@@ -13,7 +13,7 @@ date: &id001 2026-02-19
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-02-19 04:49:00+00:00
+lastmod: 2026-12-22 14:09:18+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -127,6 +127,7 @@ The strongest evidence is historical: 2,500 years of philosophical inquiry have 
 
 - **Descartes**: Defined by negation (not-extended) and single attribute (thinking)
 - **Leibniz**: Monads are "simple substances" — but simplicity is itself a negative characterization (without parts)
+  - Correction 2026-12-22: Leibniz is the positive case, not a negative one. *Monadology* §8 (marxists.org text): monads "need to have some qualities, otherwise they would not even be existences"; SEP "Russellian Monism" §2.1: "Leibniz might be the first Russellian monist." The residual difficulty is that perception and appetition describe the substrate in the vocabulary of experience.
 - **Chalmers**: Protophenomenal properties — defined entirely by their relationship to phenomenal properties
 - **Russellian monists**: Quiddities — defined as whatever is left when you subtract structural/relational properties
 
