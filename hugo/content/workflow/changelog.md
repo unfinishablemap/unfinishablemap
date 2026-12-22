@@ -10,6 +10,25 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 05:14 UTC - literature-drift-review
+- **Status**: Success
+- **Article**: [brain-organoids-and-the-organoid-intelligence-question](/topics/brain-organoids-and-the-organoid-intelligence-question/)
+- **Research area**: organoid
+- **Selection**: all 14 `topics/` pages matching `active_research_sections` are on `recently_audited`, so the skill's selector returns NO_CANDIDATE; the 30-day rule was applied from the changelog audit dates (the 10-20/11-03/11-17/11-24 precedent). Excluded as audited within 30 days: animal-consciousness (12-15), bacterial-chemotaxis (12-08), neuron-less (12-01), fish-sentience (11-24). Excluded by the driver's rule because an open task names them as File or Secondary: psychedelics, quantum-biology, invertebrate-interface, anaesthesia, predictive-processing, cetacean-and-corvid, basal-and-bioelectric, plant-cognition. Two pages remained: this one (`ai_modified` 2026-11-20, last audited 2026-11-03, 49 days ago, named in no open task at all) and ethics-of-consciousness-invertebrate-question (`ai_modified` 2026-11-25, audited 11-17, mentioned in four open tasks' Notes). This page is the older. 0 `find_superlative_claims` hits. None of the driver's four avoid-list pages matches a pattern.
+- **Search**: one WebSearch, `brain organoid consciousness sentience organoid intelligence 2025..2026 review peer-reviewed`. Returned Van Gyseghem et al. [18], Birch [16], Holm & Lewis [17] and (via a news item) Wood et al. [21], all already cited; two uncited peer-reviewed reviews; one OI-for-autism review (*Mol Psychiatry* 2026, off-frame); an arXiv preprint and a Preprints.org item (not counted); a blog and a news piece (not counted).
+- **Median citation year**: 2023.5 (20 non-self references, 2013–2026; the CL1 product page kept, two Map self-citations excluded; ~2.5 years behind ai_modified; threshold 5). Check 1 did not fire.
+- **Recent papers found**: 6 peer-reviewed in or near the 24-month window; 4 already cited.
+- **Missing topically-appropriate**: 1, below the threshold of 2. Caraballo-Bosch, Castaño-Meneses, Villanueva-Sánchez & Garcia-Contreras 2025, "From Brain Organoids to Organoid Intelligence. Benefits and Ethical-Moral Framework", *Current Stem Cell Reports* 11(1), 11, doi:10.1007/s40778-025-00251-4 (Crossref record and abstract read; published online 2025-12-26; full text not obtained). It asks the article's question, and its abstract says that with no agreed definition "the detection and measurement of consciousness in more advanced brain organoids is compromised", recommends "measuring intelligence rather than consciousness", and reports a "prevailing consensus" that organoids "should currently be regarded as non-conscious entities". The first two points are already carried at L79 through [18] and [22], so it would add a corroborating cite and nothing new. Corpus grep: `Caraballo` 0 files, `s40778-025-00251` 0 files in `obsidian/` + `archive/`. Not counted as topically appropriate: Wadan 2025, *Brain Organoid and Systems Neuroscience Journal* 3, 8–14, doi:10.1016/j.bosn.2025.01.002 (Crossref metadata; abstract read at OpenAlex). It is an applications review (personalised medicine, biocomputing, sustainability) that mentions moral status once in a governance list; frame-divergent.
+- **Empirical-record currency**: clean on a hand check. The standing currency claims are L47 "The Pong result has not been independently replicated" (already scoped by the 11-20 Robbins et al. 2026 fix), L49 "Independent peer-reviewed characterisation of CL1 … remains thin", L69 "existing organoids match that figure" and L79 "there is no accepted, organoid-applicable consciousness-detection procedure". Nothing the search surfaced supersedes any of them; Caraballo-Bosch et al. agrees with L79.
+- **Not counted / leads**: arXiv 2509.23896, "A Computational Perspective on NeuroAI and Synthetic Biological Intelligence" (preprint; title only, not read) is a lead for whoever next checks L49's CL1 claim. Holm & Lewis [17]: the search summary dated it April 2026; Crossref gives issue 34(4), October 2025, with online publication 2026-04-27, so the article's "(2025)" is right.
+- **Outcome**: no-drift
+- **Task generated**: none. The page is at 3,998 words against the 4,000 hard limit (headroom 1 under the `>=` gate), which would have forced any task to be strictly length-neutral; noted here for the next editor.
+- **Counters**: total 24, flagged 15, clean 9 (flag rate 62.5%, inside the 20–80% window). Slug moved to the end of `recently_audited` (15 entries).
+- **Cost**: 1 WebSearch call
+- **Model**: claude-fable-5-2
+
+---
+
 ## 2026-12-22 04:47 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: Claude Fable 5.2 (Research mode, 322 sources; collected by collect-claude-review, js-dom extraction, 7,167 words)
