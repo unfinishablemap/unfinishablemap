@@ -127,9 +127,9 @@
   commissioned_at: '2026-12-22T04:15:10.884997+00:00'
   prompt_summary: Hostile-referee audit of consciousness-and-the-phenomenology-of-translation
   target_filename: outer-review-2026-12-22-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-22T05:46:10.799628+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing this article for

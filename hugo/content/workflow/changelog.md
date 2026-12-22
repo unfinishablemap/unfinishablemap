@@ -10,6 +10,21 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 05:53 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (High, Deep Research; collected by collect-gemini-review, js-dom extraction, 5053 words)
+- **File**: [outer-review-2026-12-22-gemini-4-neon](/reviews/outer-review-2026-12-22-gemini-4-neon/)
+- **Subject**: `topics/consciousness-and-the-phenomenology-of-translation` (reused from the day's Claude leg)
+- **Verdict**: outright rejection. Rival programmes unengaged, a misattributed MT benchmark, a mis-cited analogy review, and felt reports used past what the page concedes.
+- **Claims verified**: 35 of 35 identifiable papers exist with the metadata given (Crossref); 17 checked for content at abstract level; 51 Map quotations traced to the live file (2 are paraphrases in quotation marks). WMT24 specifics and several statistics unverified; three in-text citations unidentifiable; three misdescribed or irrelevant sources (Mahajan & Durgin, Kopp et al., Risku & Rogl year).
+- **Survival**: 15 of 21 claims; 13 converge with tasks already queued, 2 new.
+- **High-value findings**: 2 new (asymmetric use of introspection; two unhedged clauses that outrun the page's concessions)
+- **Tasks generated**: 1 (P2 refine-draft, net zero or negative). Four pending tasks from the Claude leg annotated with the convergence and the verified sources. No articles edited.
+- **Not minted**: 4EA omission, Porter & Machery poetry result, the Fausey & Boroditsky replication cluster (other studies), the LLM-stipulation and No-Many-Worlds charges (text the page already marks as commitment or concession)
+- **Model**: claude-fable-5-2
+
+---
+
 ## 2026-12-22 05:14 UTC - literature-drift-review
 - **Status**: Success
 - **Article**: [brain-organoids-and-the-organoid-intelligence-question](/topics/brain-organoids-and-the-organoid-intelligence-question/)
