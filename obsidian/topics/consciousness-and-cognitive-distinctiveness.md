@@ -4,7 +4,7 @@ description: "The ape–human cognitive gap admits three rival readings. The Map
 created: 2026-01-29
 modified: 2026-11-27
 human_modified:
-ai_modified: 2026-11-27T01:48:54+00:00
+ai_modified: 2026-12-22T14:38:41+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -60,7 +60,7 @@ related_articles:
   - "[[teaching-as-metarepresentation]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-04-12
 last_curated:
 last_deep_review: 2026-09-10T17:08:54+00:00
@@ -101,7 +101,7 @@ Research on [[conscious-vs-unconscious-processing|conscious versus unconscious p
 
 **Spontaneous intentional action.** Creative generation and deliberate reasoning both require initiating action from internal states alone—imagining goals not triggered by current circumstances.
 
-Beyond these functional requirements, several features depend on phenomenal consciousness specifically. **Meaning-sensitive selection** operates when a novelist chooses one word over another guided by what it *means to them*—its felt resonance, emotional texture, associative depth. [[consciousness-and-the-phenomenology-of-translation|Literary translation]] is the vivid case, the translator selecting among renderings by felt adequacy to a source in another linguistic world. The [[topics/phenomenal-value-realism#beyond-hedonism|evaluative-phenomenal-character framework]] in phenomenal value realism is the metaethical home for *what* meaning-sensitive selection is sensitive to—six phenomenal dimensions, from aesthetic quality to the click of understanding, that are simultaneously descriptive and normative. **Temporal stakes** arise because human cognition occurs within [[temporal-consciousness|durée]]—Bergson's lived time, where each moment integrates the entire past and faces an open future. The artist working on what they suspect will be their final painting creates under existential pressure that shapes what they attempt. **Aesthetic experience as guide** operates as an evaluative mechanism: mathematicians report that correct proofs *feel* elegant before verification; composers hear when a passage works. On the Map's reading these features arise from a different kind of process rather than sitting further along the same continuum as baseline or artificial cognition.
+On the Map's reading, further features depend on phenomenal consciousness specifically. **Meaning-sensitive selection** operates when a novelist chooses one word over another guided by what it *means to them*—its felt resonance, emotional texture, associative depth. [[consciousness-and-the-phenomenology-of-translation|Literary translation]] is the vivid case, the translator selecting among renderings by felt adequacy, though the evidence there allows that the feeling only accompanies the choice. The [[topics/phenomenal-value-realism#beyond-hedonism|evaluative-phenomenal-character framework]] in phenomenal value realism is the metaethical home for *what* meaning-sensitive selection is sensitive to—six phenomenal dimensions, from aesthetic quality to the click of understanding, that are simultaneously descriptive and normative. **Temporal stakes** arise because human cognition occurs within [[temporal-consciousness|durée]]—Bergson's lived time, where each moment integrates the entire past and faces an open future. The artist working on what they suspect will be their final painting creates under existential pressure that shapes what they attempt. **Aesthetic experience as guide** operates as an evaluative mechanism: mathematicians report that correct proofs *feel* elegant before verification; composers hear when a passage works. So read, these features arise from a different kind of process rather than extending the continuum of baseline or artificial cognition.
 
 ## The Intelligence Threshold
 

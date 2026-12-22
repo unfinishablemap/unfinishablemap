@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 14:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-cognitive-distinctiveness](/topics/consciousness-and-cognitive-distinctiveness/) (primary), [consciousness-and-the-phenomenology-of-translation](/topics/consciousness-and-the-phenomenology-of-translation/) (secondary)
+- **Source**: outer review 2026-12-22 (Claude Fable 5.2), cross-page consistency task; synthesis 2026-12-22 left it at P2, not convergent
+- **Original score**: n/a (targeted fix; `curate.py review` not run)
+- **Changes**:
+  - Item (1), primary L104. The translation article still reads (count 1, L87) "the comparative evidence leaves an accompaniment reading intact, and the Map takes the felt guidance to be doing the work on tenet-level grounds", so that is the grade matched. Opening regraded from "Beyond these functional requirements, several features depend on phenomenal consciousness specifically" to "On the Map's reading, further features depend on phenomenal consciousness specifically". The literary-translation sentence now ends "by felt adequacy, though the evidence there allows that the feeling only accompanies the choice" (replacing "to a source in another linguistic world"). To avoid repeating the marker and to fund the clause, the paragraph's close now reads "So read, these features arise from a different kind of process rather than extending the continuum of baseline or artificial cognition". Nothing else on the page changed. Length 3,984 → 3,984.
+  - Item (3), translation L127: clause ADDED. The register bears the reviewer's reading. [P-CS7](/positions/consciousness-scope/#p-cs7): "consciousness couples with every physical system whose architecture is adequate for an interface. Adequacy suffices ... provenance included"; its Depends-on refuses "'organised, therefore adequate' and 'artificial, therefore inadequate' alike" and says "what adequacy physically supplies is [P-AC1](/positions/ai-consciousness-scope/#p-ac1)'s eligibility question". [P-AC1](/positions/ai-consciousness-scope/#p-ac1): the verdict on LLMs is "low probability," not "ruled out", conditional on an "interface-eligibility law" that is "*not yet possessed by the Map*", and it "withdraws toward agnosticism" without one. A flat "has no phenomenal access" therefore overstated the register even with the "On the Map's commitments" marker. Now: "On the Map's commitments the LLM probably has no phenomenal access to the analogical core it operates over, a verdict turning on architectural adequacy, unsettled for built systems ([P-CS7](/positions/consciousness-scope/#p-cs7), [P-AC1](/positions/ai-consciousness-scope/#p-ac1)), and that asymmetry makes the contrast informative." Part-funded in the same paragraph ("in the abstract" dropped; "the asymmetry is what makes" → "that asymmetry makes"). Grindrod 2024 not cited.
+  - Item (3b), translation L149: the sentence sits two sentences after "The Map holds that surface competence does not settle the question" in the same paragraph, so it is governed; but "the phenomenal difference remains" presupposed the difference the new L127 grades as probable. Changed "the" to "any" (zero words).
+  - Length: translation 3,948 → 3,956 (+8, cap +20; topics hard 4,000). Not touched: The Rival Accounts, the Semantic Grasp paragraph, citation strings, "Carving invisible from inside".
+  - Engagement classification: none applicable (no named-opponent reply edited); both edits are calibration of the Map's own claims to its register.
+- **Published**: yes
+
 ## 2026-12-22 14:09 UTC - refine-draft
 - **Status**: Success
 - **File**: [intrinsic-nature-void](/voids/intrinsic-nature-void/)
