@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 04:47 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (Research mode, 322 sources; collected by collect-claude-review, js-dom extraction, 7,167 words)
+- **File**: [outer-review-2026-12-22-claude-fable-5-2](/reviews/outer-review-2026-12-22-claude-fable-5-2/)
+- **Subject**: `topics/consciousness-and-the-phenomenology-of-translation` (recent-aged fallback)
+- **Verdict**: reject in current form, major revision. Hedges honest, evidence base thin: unsourced "translators report" claims, an uncited reader-side corroboration, a misattributed MT benchmark, no named rival research programme.
+- **Claims verified**: 7 confirmed (Parsons & Davies issue and authorship, WMT24 authorship, Yan et al. 2024 abstract, Lomas 2016 metadata at Crossref/arXiv; the reviewer's quotations of the target; two sibling-page strings); 5 groups left as reviewer's claims for the executing tasks; 3 disputed (the `workflow/highlights` entry it cites is not in the live file; the "stale changelog" is a retrieval failure on a 3 MB page; concessions undercounted)
+- **High-value findings**: 4
+- **Tasks generated**: 4 (P1: 2, P2: 2), all refine-draft. No articles edited.
+- **Not minted**: site-wide methodology proposals (operator decisions); P2-verdict conditional and orphaned references (already queued, pessimistic-2026-11-03 P3)
+
 ## 2026-12-22 02:49 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: `voids/intrinsic-nature-void` (driver-briefed source-fidelity audit; reports only, no content edited, no tasks minted)

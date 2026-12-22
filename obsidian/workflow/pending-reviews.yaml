@@ -98,9 +98,9 @@
   commissioned_at: '2026-12-22T03:14:17.005517+00:00'
   prompt_summary: Hostile-referee audit of consciousness-and-the-phenomenology-of-translation
   target_filename: outer-review-2026-12-22-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-22T04:44:25.004481+00:00'
   failure_reason: null
   prompt_text: 'Please act as a hostile but fair academic referee and audit one article
     on The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
