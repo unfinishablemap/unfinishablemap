@@ -3,7 +3,7 @@ title: "The Language-Thought Boundary"
 created: 2026-01-26
 modified: 2026-11-16
 human_modified: null
-ai_modified: 2026-11-25T14:32:53.484244+00:00
+ai_modified: 2026-12-22T07:46:03+00:00
 draft: false
 description: "Where thought exceeds language: visual cognition, qualia, and the limits of articulation. What ineffability reveals about consciousness."
 topics:
@@ -61,7 +61,7 @@ Some thoughts expressible in one language resist translation to another. Greek s
 
 The weak Sapir-Whorf hypothesis—that language influences habitual thought—has empirical support of a bounded kind: fluent German–English bilinguals sorted motion events according to the language they were tested in, an effect the authors call "context-bound and transient" (Athanasopoulos et al. 2015). The language in use changes which thoughts come readily without determining what can be thought.
 
-These cases generalise into a documented pattern. Tim Lomas's positive cross-cultural lexicography began with 216 "untranslatable" well-being terms culled across the world's languages (Lomas 2016) and has since grown past 1,400—Tagalog *gigil*, Portuguese *saudade*, Japanese *mono no aware*, German *Sehnsucht*, each carving a phenomenal distinction English leaves uncut. The revealing feature is not that the words exist but that the carving is *invisible from the source-language stance*: to a native speaker the term feels like a transparent picking-out of a self-evident phenomenon, not a parochial cut. The gap only appears when a translator-position is occupied. This is one face of what the [[research/voids-translation-void-2026-05-09|Translation Void]] calls cross-format-mapping opacity: the operation that renders one language's carvings into another's cannot be inspected from inside the source language, since exiting requires another language with its own carvings. The opacity is in the *operation*, not the endpoints.
+These cases generalise into a documented pattern. Tim Lomas's positive cross-cultural lexicography began with 216 "untranslatable" well-being terms culled across the world's languages (Lomas 2016) and has grown since—Tagalog *gigil*, Portuguese *saudade*, Japanese *mono no aware*, German *Sehnsucht*, each carving a phenomenal distinction English leaves uncut. The revealing feature is not that the words exist but that the carving is *invisible from the source-language stance*: to a native speaker the term feels like a transparent picking-out of a self-evident phenomenon, not a parochial cut. The gap only appears when a translator-position is occupied. This is one face of what the [[research/voids-translation-void-2026-05-09|Translation Void]] calls cross-format-mapping opacity: the operation that renders one language's carvings into another's cannot be inspected from inside the source language, since exiting requires another language with its own carvings. The opacity is in the *operation*, not the endpoints.
 
 The boundary intersects the [[vagueness-void|vagueness void]] at the point of translation. *Ble* and *ghalazio* carve a borderline region English treats as a single shade with vague edges; rendering the Greek into English forces closure on a Sorites series the source language left open. Every cross-linguistic transit bakes in this vagueness-shaped commitment—a determinate verdict where the source treated the cut-off as indeterminate.
 
