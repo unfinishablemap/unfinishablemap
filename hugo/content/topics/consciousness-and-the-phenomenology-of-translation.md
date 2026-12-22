@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-12-22 07:46:03+00:00
+ai_modified: 2026-12-22 10:07:38+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -26,7 +26,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-07 10:20:24.954145+00:00
-lastmod: 2026-12-22 07:46:03+00:00
+lastmod: 2026-12-22 10:07:38+00:00
 modified: *id001
 related_articles:
 - '[[consciousness-and-language-interface]]'
@@ -54,7 +54,7 @@ topics:
 
 Translating between natural languages is a phenomenal event — a distinctive kind of conscious experience in which a meaning grasped in one linguistic world must be re-enacted in another. The Unfinishable Map holds that this experience reveals something important about consciousness itself: meaning is an act performed by a conscious subject, closer to re-understanding than to information transfer between linguistic containers. The translator grasps meaning in their own consciousness and brings it forth in a new linguistic shape; the translator *re-understands*.
 
-This matters because translation's phenomenology exposes the structure of the [consciousness-language interface](/topics/consciousness-and-language-interface/) under stress. Ordinary speech involves a single lossy channel between experience and expression. Translation doubles the problem: experience must pass through two linguistic systems, each with its own losses, its own formatting, its own demands. What survives this double passage — and what doesn't — illuminates what language contributes to meaning and what consciousness contributes independently.
+This matters because translation's phenomenology exposes the structure of the [consciousness-language interface](/topics/consciousness-and-language-interface/) under stress. Ordinary speech involves a single lossy channel between experience and expression. Translation doubles the problem: experience must pass through two linguistic systems, each with its own losses, its own formatting, its own demands. What survives this double passage — and what doesn't — bears on what language contributes to meaning and whether consciousness adds more.
 
 <details class="yt-embed" data-video-id="-duG86u_1Cg">
 <summary>Video introduction</summary>
@@ -118,7 +118,7 @@ The remainder lacks the [double grounding](/topics/clinical-phenomenology-and-al
 
 ## What Translation Cannot Read About Its Own Operation
 
-The phenomenology surveyed so far — the bifurcated field, the moment of grasp, the felt search, the untranslatable remainder — names what consciousness *receives* during translation. A different question runs underneath: what does consciousness know about the operation by which one linguistic format gets converted into another? The translator experiences having translated; the translator does not experience the translating. The mechanism that produced the rendering is invisible from inside the rendering, and the invisibility appears in several structurally distinct faces.
+The phenomenology so far — the bifurcated field, the grasp, the felt search, the untranslatable remainder — names what consciousness *receives* during translation. These [reports](/concepts/introspection/) show that the episodes are felt, and how, not what produces them or whether felt determinacy tracks a fact. What does consciousness know about the operation converting one linguistic format into another? The translator experiences having translated, not the translating. The mechanism is invisible from inside the rendering, in several distinct faces.
 
 **The analogical core, hidden.** Hofstadter and Sander's *Surfaces and Essences* (2013) treats analogy as the substrate of all cognition — categorisation, recognition, conceptual application, and translation as special cases of a ceaseless, unconscious search for analogical links to past experience. If the claim is right, analogy is the engine of translation: rendering *saudade* as "longing tinged with sweetness" is an analogical mapping between phenomenal-conceptual regions. The analogical operation itself is not phenomenally accessible. The translator knows that the analogy has landed only when it lands; the selection of source domain, the ranking of candidate mappings, and the rejection of disanalogies happen below introspective access. What reaches consciousness is the felt-fit of the chosen rendering — the output — not the operation that produced it.
 
@@ -162,7 +162,7 @@ The phenomenology of translation connects to the Map's [tenets](/tenets/) at sev
 
 **[No Many Worlds](/tenets/#no-many-worlds)** meets its honest tension here, and it is indexical. The translator is *this* conscious subject, situated in *this* linguistic world, with *these* phenomenal associations, and the quality of a translation depends on that particular history of engagement with both languages. Under branching, nothing in the felt sense of choosing how to render meaning privileges one branch as *the* vantage point from which the choice was made; but that felt sense is consistent with branching, so it does not itself support a single history. The Map's rejection of MWI rests on the indexical commitments defended in [the tenets](/tenets/).
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)** binds both sides here: the container model's simplicity is no warrant for it, and the Map's phenomenal reading earns nothing for being richer. The simple model — meaning as content, languages as containers, translation as pouring from one to another — fails to account for the phenomenology. The actual process is messy, lossy, creative, and dependent on the translator's conscious engagement. Accepting this complexity is necessary for understanding what meaning is and how it relates to consciousness.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)** binds both sides here: the container model's simplicity is no warrant for it, and the Map's phenomenal reading earns nothing for being richer. The simple model — meaning as content, languages as containers, translation as pouring from one to another — fails to account for the phenomenology. As lived, the process is messy, lossy, creative and consciously engaged; whether it depends on that engagement is open. Accepting this complexity is necessary for understanding how meaning relates to consciousness.
 
 ## Further Reading
 

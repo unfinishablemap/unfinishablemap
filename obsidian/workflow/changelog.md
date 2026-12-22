@@ -4,6 +4,20 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 10:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-phenomenology-of-translation]]
+- **Task**: unhedged-clauses task from the 2026-12-22 outer reviews (gemini-4-neon + claude-fable-5-2; synthesis outer-review-synthesis-2026-12-22)
+- **Word count**: 3630 → 3629 (analyze_length, body-only; topics hard 4,000)
+- **Order-independent check at start**: "under controlled conditions" 0 (calibration ran); "46(7): e13116" 0 (citations ran); "what consciousness contributes independently" 1 (this task, unrun); "If meaning were identical to its linguistic expression" 1 (pessimistic-2026-11-03 unrun); `predictive` 0 (rival accounts unrun); cross-page marker 1 (unrun). Ceiling for this pass 3,999 − 350 = 3,649.
+- **Changes**:
+  - (1) Occam paragraph: "The actual process is messy, lossy, creative, and dependent on the translator's conscious engagement." → "As lived, the process is messy, lossy, creative and consciously engaged; whether it depends on that engagement is open." Funded by trimming the following sentence to "…understanding how meaning relates to consciousness." Container-model wording untouched.
+  - (2) Opening section: "illuminates what language contributes to meaning and what consciousness contributes independently" → "bears on what language contributes to meaning and whether consciousness adds more" (same word count).
+  - (3) Opacity section opener: added one scope sentence with a piped `[[introspection|reports]]` link (the page had no introspection or illusionism link): the reports show that the episodes are felt, and how, not what produces them or whether felt determinacy tracks a fact. Funded inside the same paragraph. The existing "underdetermined" (remainder section), "accompaniment" (tenet section) and "cannot adjudicate" (Quine paragraph) concessions each cover one datum; none stated the scope of the reports generally, so the clause was added. Kammerer 2022 not opened, not cited. No illusionism section added.
+- **Not touched**: the calibration task had already rewritten "captures not just a judgment but a phenomenal reality" (count 0); all sibling-owned strings left as found.
+- **Engagement classification**: illusionist/self-certification objection (both reviewers): Mode Three; the page concedes the scope limit on introspective report without claiming to refute the illusionist reading. Items (1) and (2) are internal calibration fixes, not replies to an opponent.
+- **Published**: yes
+
 ## 2026-12-22 09:52 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/kairos]]
