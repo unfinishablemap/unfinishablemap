@@ -4,6 +4,15 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 13:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/invertebrate-consciousness-as-interface-test]] (secondary: [[topics/ethics-of-consciousness-invertebrate-question]])
+- **Review**: optimistic-2026-12-21-animal-and-comparative-consciousness-wing, Priority 4 (overrides the 2026-05-31 optimistic review's praise of the "increasingly suggests" sentence)
+- **Word count**: invertebrate page 3099 → 3098 (-1); ethics page 3200 → 3197 (-3); topics hard gate 4,000
+- **Changes**: Natural Zombie section no longer says the behavioural and neural evidence "increasingly suggests" insect brains meet the interface model's conditions; it now says the Map has not specified those conditions, so trace conditioning and anaesthetic collapse fit adequacy without establishing it. The "how rather than whether" sentence now carries both antecedents (interface model correct AND insect architecture adequate), states that the second is empirical and that universal coupling supplies no evidence for it, and links possibility-probability-slippage. Delegation sentence made conditional ("if a bee's brain state delegates"). Chittka paragraph: "a million neurons suffice" hedged to "may suffice". Ethics page §Insects: "these findings suggest that insect brains provide adequate coupling architecture" regraded to "are consistent with ... ; what adequacy requires remains unspecified". Offsetting trims inside the same paragraphs to hold net <= 0. Universal-coupling preference, headings, the parsimony sentence and the severed-arm sentence untouched.
+- **Engagement classification**: natural-zombie objector: Mode Three (the Map's preference for universal coupling is a framework-internal coherence judgement; the page no longer presents it as evidence against the objector)
+- **Published**: yes
+
 ## 2026-12-22 13:24 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/process-1-specification-problem]]

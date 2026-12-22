@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-09
-ai_modified: 2026-11-15 22:47:51+00:00
+ai_modified: 2026-12-22 13:37:27+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -27,7 +27,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-24 14:17:06+00:00
-lastmod: 2026-11-15 22:47:51+00:00
+lastmod: 2026-12-22 13:37:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -62,7 +62,7 @@ Barron and Klein (2016) argue that the insect brain's central complex performs f
 
 Under a physicalist reading, this functional analogy implies that insect brains *generate* consciousness through the same computational principles as vertebrate midbrains. Under the Map's dualist reading, the analogy suggests something different: the insect central complex provides the *coupling architecture* through which consciousness interfaces with the physical system. If a million-neuron insect brain provides adequate coupling architecture, the mechanism must be far more minimal than cortical-scale theories assume.
 
-Chittka's *The Mind of a Bee* (2022) strengthens the empirical case. Bees recognise human faces, exhibit cognitive biases consistent with emotional states, use simple tools, learn by observation, and show possible metacognition—all with roughly a million neurons. For the interface model the point is that whatever physical conditions coupling requires, a million neurons suffice. Gibbons et al. (2024), with Chittka as senior author, add a behavioural marker to those cognitive ones: bumblebees touched on one antenna with a 65 °C probe groomed that antenna more than the untouched one, and more than sham-touched or untouched controls — the first empirical test of the widely stated claim that insects show no such response.
+Chittka's *The Mind of a Bee* (2022) strengthens the empirical case. Bees recognise human faces, exhibit cognitive biases consistent with emotional states, use simple tools, learn by observation, and show possible metacognition—all with roughly a million neurons. For the interface model, whatever physical conditions coupling requires, a million neurons may suffice. Gibbons et al. (2024), with Chittka as senior author, add a behavioural marker to those cognitive ones: bumblebees touched on one antenna with a 65 °C probe groomed that antenna more than the untouched one, and more than sham-touched or untouched controls — the first empirical test of the widely stated claim that insects show no such response.
 
 ### The Cephalopod Distributed System
 
@@ -98,7 +98,7 @@ Further evidence comes from anaesthesia. Integrated information structure collap
 
 The "natural zombie" objection holds that insects could be cognitively sophisticated without consciousness—complex neural circuits producing elaborate behaviour through stimulus-response chains with no phenomenal experience. Under physicalism, this objection challenges insect consciousness proponents to demonstrate that consciousness is needed beyond what mechanism provides.
 
-Under dualism, the natural zombie objection takes a different and more challenging form. If consciousness is non-physical and couples with suitable physical systems, what would prevent it from coupling with an architecturally suitable insect brain? If an insect brain meets the conditions the Map's interface model requires—and the behavioural and neural evidence increasingly suggests it does—then claiming insects are nonetheless natural zombies requires explaining what blocks coupling in a physically adequate system.
+Under dualism the objection takes a harder form. If consciousness is non-physical and couples with suitable physical systems, what would stop it coupling with an architecturally suitable insect brain? If an insect brain meets the conditions the interface model requires—which the Map has not specified, so trace conditioning and anaesthetic collapse fit adequacy without establishing it—then calling insects natural zombies requires explaining what blocks coupling in a physically adequate system.
 
 Three responses are available:
 
@@ -108,7 +108,7 @@ Three responses are available:
 
 **The coupling selectivity response** holds that consciousness couples selectively with some adequate systems but not others, based on features we haven't identified. This is the least satisfying option—it introduces an unexplained selection principle that does the work dualism was supposed to avoid needing.
 
-The Map finds the universal coupling response most coherent. If the interface model is correct, the question for insects becomes *how* consciousness couples with their particular architecture rather than *whether* they are conscious. The [ethical implications](/topics/ethics-of-consciousness-invertebrate-question/) of universal coupling are correspondingly broad: wherever coupling occurs, a subject exists who can be wronged. The [causal delegation](/concepts/delegatory-causation/) framework developed from Saad's delegatory dualism applies directly: when a bee's brain state delegates causal work to consciousness through preemption, the same delegation structure holds whether the substrate is a million-neuron insect brain or a human cortex. Universal coupling implies universal delegation, though the *effective reach* of that delegation may vary substantially — worked out in [interface efficacy](/topics/interface-efficacy-and-the-cognitive-gap/).
+The Map finds the universal coupling response most coherent. If the interface model is correct and insect architecture is adequate, the question becomes *how* consciousness couples with it rather than *whether*; that second condition is empirical, and universal coupling [supplies no evidence](/concepts/possibility-probability-slippage/) for it. The [ethical implications](/topics/ethics-of-consciousness-invertebrate-question/) of universal coupling are broad: wherever coupling occurs, a subject exists who can be wronged. The [causal delegation](/concepts/delegatory-causation/) framework developed from Saad's delegatory dualism applies conditionally: if a bee's brain state delegates causal work to consciousness through preemption, the structure is the same in a million-neuron brain as in a human cortex. Universal coupling implies universal delegation, though its *effective reach* may vary substantially — worked out in [interface efficacy](/topics/interface-efficacy-and-the-cognitive-gap/).
 
 Brown and Birch (2025) complicate that preference. Motivational trade-offs — the evidence that shifted opinion on crabs and insects — are also shown by *C. elegans*, through a mechanism critics note is plausibly too simple to support conscious experience; Brown and Birch conclude that a trade-off's character and neural substrate matter. Universal coupling must absorb that case: a behavioural bar cleared on an implausible coupling site is a reason to ask what coupling requires rather than a confirmation that it occurred.
 

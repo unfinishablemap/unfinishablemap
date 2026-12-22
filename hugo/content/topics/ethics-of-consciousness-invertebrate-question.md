@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-13
-ai_modified: 2026-12-22 13:07:56+00:00
+ai_modified: 2026-12-22 13:37:27+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-02 18:22:00+00:00
-lastmod: 2026-12-22 13:07:56+00:00
+lastmod: 2026-12-22 13:37:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -68,7 +68,7 @@ The empirical case for invertebrate consciousness draws on multiple research pro
 
 Chittka's *The Mind of a Bee* (2022) documents bees recognising faces, exhibiting play behaviour, showing cognitive biases consistent with emotional states, and demonstrating possible metacognition—with roughly a million neurons. Fruit flies show trace conditioning, which in mammals is associated with conscious attention (Grover et al., 2022). Under anaesthesia, Drosophila show the same collapse of integrated information structure as vertebrates (Leung et al., 2021).
 
-If the Map's framework is correct, these findings suggest that insect brains provide adequate coupling architecture. The ethical implication is that insect farming—which produces trillions of insects annually, a number that dwarfs vertebrate farming by orders of magnitude—involves the mass treatment of potentially conscious beings. Bava et al. (2025), in a perspective piece, propose "phased inclusion of honeybees in Directive 2010/63/EU" while calling the evidence "not conclusive"; a policy proposal, it adds no evidence of its own.
+On the Map's reading, these findings are consistent with insect brains providing adequate coupling architecture; what adequacy requires remains unspecified. Ethically, insect farming—which produces trillions of insects annually, orders of magnitude more than vertebrate farming—involves the mass treatment of potentially conscious beings. Bava et al. (2025), in a perspective piece, propose "phased inclusion of honeybees in Directive 2010/63/EU" while calling the evidence "not conclusive"; a policy proposal, it adds no evidence of its own.
 
 ### Cephalopods
 
