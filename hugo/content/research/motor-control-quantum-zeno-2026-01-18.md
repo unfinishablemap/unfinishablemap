@@ -1,12 +1,12 @@
 ---
 ai_contribution: 100
-ai_modified: 2026-08-07 07:55:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-22 01:14:08+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2
 concepts: []
 created: 2026-01-18
-date: '2026-08-07'
+date: '2026-12-22'
 draft: false
-lastmod: 2026-08-07 07:55:00+00:00
+lastmod: 2026-12-22 01:14:08+00:00
 related_articles: []
 target_section: concepts/motor-selection
 title: Research Notes - Motor Control and the Quantum Zeno Framework
@@ -52,7 +52,7 @@ Motor control provides a second domain—beyond attention—where consciousness 
   - RP may be artifact of averaging stochastic neural noise
   - Leaky stochastic accumulator model explains RP shape and wait-time distribution
   - Movement occurs when random fluctuations cross threshold
-  - "Takes the sting out of the Libet argument"
+  - Maoz, Yaffe, Koch & Mudrik (2019, *eLife* 8:e39787, Introduction), commenting on this model, say the reinterpretation "takes the sting out of the Libet argument against free will" [attribution corrected 2026-12-22: this phrase was listed here as Schurger et al.'s; it does not appear in the 2012 paper]
 - **Tenet alignment**: Strongly aligns—removes apparent evidence against conscious causation
 - **Quote**: "The RP may reflect ongoing stochastic fluctuations in neural activity that favor the spontaneous emission of a movement at certain times more so than at others"
 

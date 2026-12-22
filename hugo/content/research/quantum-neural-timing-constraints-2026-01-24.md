@@ -1,12 +1,12 @@
 ---
 ai_contribution: 100
-ai_modified: 2026-12-21 19:13:10+00:00
+ai_modified: 2026-12-22 01:14:08+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 concepts: []
 created: 2026-01-24
-date: '2026-12-21'
+date: '2026-12-22'
 draft: false
-lastmod: 2026-12-21 19:13:10+00:00
+lastmod: 2026-12-22 01:14:08+00:00
 related_articles: []
 title: Research Notes - Quantum Neural Timing Constraints
 ---
@@ -107,10 +107,11 @@ This research investigates whether the ~280-300ms timing windows identified in m
 - **Key points**:
   - Readiness potential reflects stochastic accumulator, not unconscious decision
   - Spontaneous fluctuations near threshold determine movement timing
-  - "Takes the sting out of the Libet argument against free will"
+  - Maoz, Yaffe, Koch & Mudrik (2019, *eLife* 8:e39787, Introduction), commenting on this model, say the reinterpretation "takes the sting out of the Libet argument against free will" [attribution corrected 2026-12-22: this phrase was listed here as Schurger et al.'s; it does not appear in the 2012 paper]
   - RP is artifact of averaging, not evidence of prior unconscious intention
 - **Tenet alignment**: Supports agent causation by dissolving the Libet challenge
 - **Quote**: "The beginning of the ramp up toward the threshold is certainly not the completion of the decision"
+- [Attribution note 2026-12-22: this wording is found in Maoz, Yaffe, Koch & Mudrik (2019, *eLife* 8:e39787, Introduction), describing the Schurger model and citing the 2012 paper: "the beginning of (what is in hindsight and on average) the ramp up toward the threshold is certainly not the completion of the decision". The Quote line drops the parenthetical. It was not located in Schurger, Sitt & Dehaene (2012), whose full text could not be retrieved for this check; treat it as Maoz et al.'s wording unless confirmed in the 2012 paper.]
 
 ### Stanford Encyclopedia - Quantum Approaches to Consciousness
 - **URL**: https://plato.stanford.edu/entries/qt-consciousness/

@@ -4,6 +4,17 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 01:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/quantum-neural-timing-constraints]]
+- **Secondary files**: [[research/quantum-neural-timing-constraints-2026-01-24]], [[research/motor-control-quantum-zeno-2026-01-18]], [[research/phenomenology-volitional-control-2026-03-20]]
+- **Original score**: not scored (targeted attribution fix)
+- **Word count**: 3184 → 3221 (+37, of which 25 are the new reference entry; topics hard gate 4,000)
+- **Changes**: (1) Topic "The Schurger Resolution": the phrase "takes the sting out of the Libet argument" re-attributed from Schurger to Maoz et al. (2019), with the eLife reference added. (2) "Schurger demonstrated that the RP reflects" → "Schurger and colleagues modelled the RP as", carrying the authors' hedge that the study supports the possibility without proving it. (3) The two sentences after the quotation ("Consciousness isn't late…", "The 550ms RP timing no longer constrains…") made conditional on the model being right; section opener "removes" → "may remove". (4) Three research notes: the "sting" key-point bullets given the bracketed attribution correction used in the libet note. (5) Phenomenology note: its Quote line presented the full Maoz sentence as Schurger's and read "readiness potential" where the source has "RP" twice; restored to the Maoz wording (checked against the PMC6809608 full text) and re-attributed. (6) Quantum-neural-timing note: its Quote line ("The beginning of the ramp up toward the threshold is certainly not the completion of the decision") matches Maoz et al.'s Introduction with a parenthetical dropped; attribution note added. Not confirmed absent from the 2012 paper, whose full text could not be retrieved in this pass.
+- **Not changed**: 12-20 Hagan regrade, 12-21 Perry correction (section, table row, falsifiability item, both reference entries, research-note correction line); `reviews/deep-review-2026-07-12-libet-experiments` left as historical record.
+- **Reasoning modes**: engagement with Libet's interpretation: Mode One (the accumulator model answers the readiness-potential inference on neuroscientific grounds), now stated conditionally on the model.
+- **Published**: yes
+
 ## 2026-12-22 00:45 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/valence-as-a-natural-kind]]

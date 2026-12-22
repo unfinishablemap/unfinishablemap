@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-12-21 18:46:09+00:00
+ai_modified: 2026-12-22 01:14:08+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 18:02:31+00:00
-lastmod: 2026-12-21 18:46:09+00:00
+lastmod: 2026-12-22 01:14:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -123,11 +123,11 @@ This is analogous to taking many snapshots rather than filming continuously. The
 
 ## The Schurger Resolution
 
-Aaron Schurger's 2012 reinterpretation of [Libet's experiments](/concepts/libet-experiments/) removes a separate timing concern. Libet found the readiness potential (RP) begins ~550ms before movement, while conscious awareness of intention ("W" time) occurs only ~200ms before. This seemed to show the brain "deciding" before consciousness knows.
+Aaron Schurger's 2012 reinterpretation of [Libet's experiments](/concepts/libet-experiments/) may remove a separate timing concern. Libet found the readiness potential (RP) begins ~550ms before movement, while conscious awareness of intention ("W" time) occurs only ~200ms before. This seemed to show the brain "deciding" before consciousness knows.
 
-Schurger demonstrated that the RP reflects stochastic neural noise accumulating toward a threshold, not unconscious decision. The RP appears in averaged data because noise that happens to cross threshold gets included in the average. Individual trials show noise, not deliberate preparation.
+Schurger and colleagues modelled the RP as stochastic neural noise accumulating toward a threshold, not an unconscious decision. It appears in averaged data because noise that happens to cross threshold gets included in the average—a possibility the authors say their study supports without proving.
 
-This "takes the sting out of the Libet argument." Consciousness isn't late to a decision already made—it contributes to *when* threshold-crossing becomes action. The 550ms RP timing no longer constrains quantum consciousness theories because the RP doesn't represent decision timing.
+This reading, in Maoz et al.'s (2019) phrase, "takes the sting out of the Libet argument." If the model is right, consciousness isn't late to a decision already made—it can contribute to *when* threshold-crossing becomes action—and the 550ms RP timing no longer constrains quantum consciousness theories.
 
 ## Which Mechanisms Survive?
 
@@ -214,6 +214,7 @@ What would challenge the Map's metaphysical position is not timing evidence but 
 1. Hagan, S., Hameroff, S., & Tuszynski, J. (2002). Quantum computation in brain microtubules: Decoherence and biological feasibility. *Physical Review E*, 65, 061901.
 1. Hameroff, S. & Penrose, R. (2014). Consciousness in the universe: A review of the 'Orch OR' theory. *Physics of Life Reviews*, 11(1), 39–78.
 1. Libet, B. et al. (1983). Time of conscious intention to act in relation to onset of cerebral activity. *Brain*, 106(3), 623–642.
+1. Maoz, U., Yaffe, G., Koch, C., & Mudrik, L. (2019). Neural precursors of decisions that matter—an ERP study of deliberate and arbitrary choice. *eLife*, 8, e39787.
 1. Perry, A.L. (2025). Quantum coherence in neural microtubules: A refined & testable framework for understanding gamma oscillation generation. *SSRN* preprint 5379052 (not peer-reviewed).
 1. Perry, A.L. (2026). Quantum coherence in neural microtubules: A unified, empirically grounded, and testable framework for gamma oscillation precision. *Zenodo* preprint, version 9, 21 March 2026 (not peer-reviewed). https://doi.org/10.5281/zenodo.19145944
 1. Sahu, S., Ghosh, S., Fujita, D., & Bandyopadhyay, A. (2014). Live visualizations of single isolated tubulin protein self-assembly via tunneling current: effect of electromagnetic pumping during spontaneous growth of microtubule. *Scientific Reports*, 4, 7303.

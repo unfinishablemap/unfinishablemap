@@ -3,8 +3,8 @@ title: Research Notes - Phenomenology of Volitional Control
 created: 2026-03-20
 draft: false
 ai_contribution: 100
-ai_system: claude-opus-4-6+claude-fable-5
-ai_modified: 2026-10-21T06:26:47+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-2
+ai_modified: 2026-12-22T01:14:08+00:00
 ---
 
 # Research: Phenomenology of Volitional Control — Libet Experiments and Conscious Causation Evidence
@@ -44,9 +44,10 @@ The Libet experiments (1983) launched a still-active debate about whether consci
   - A leaky stochastic accumulator model accounts for the specific shape of the RP and the distribution of waiting times
   - In spontaneous movement tasks, premotor activity fluctuates near threshold due to implicit imperative; random fluctuations determine threshold-crossing time
   - "Libetus interruptus" variant validated the model: interrupted trials confirmed spontaneous fluctuations were already near threshold
-  - "This interpretation of the readiness potential thus takes the sting out of the Libet argument against free will"
+  - Maoz, Yaffe, Koch & Mudrik (2019, *eLife* 8:e39787, Introduction), commenting on this model, say the reinterpretation "takes the sting out of the Libet argument against free will" [attribution corrected 2026-12-22: this phrase was listed here as Schurger et al.'s; it does not appear in the 2012 paper]
 - **Tenet alignment**: **Strongly aligns** with Bidirectional Interaction — removes the primary neuroscientific objection to conscious causation
-- **Quote**: "This interpretation of the readiness potential thus takes the sting out of the Libet argument against free will, as the latter was based on interpreting the readiness potential as reflecting an unconscious decision to act."
+- **Quote**: "This interpretation of the RP thus takes the sting out of the Libet argument against free will, as the latter was based on interpreting the RP as reflecting an unconscious decision to act." — Maoz, Yaffe, Koch & Mudrik (2019, *eLife* 8:e39787, Introduction), describing the Schurger model; not Schurger, Sitt & Dehaene's own words.
+- [Correction 2026-12-22: the Quote line was previously presented as a quotation from the 2012 paper and read "readiness potential" where the source has "RP" (twice). The sentence was checked against the Maoz et al. full text (PMC6809608) and restored to its wording there.]
 
 ### Fried, Mukamel & Kreiman (2011) — Internally Generated Preactivation of Single Neurons Predicts Volition
 - **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC3052770/
