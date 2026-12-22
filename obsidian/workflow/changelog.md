@@ -4,6 +4,17 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 21:34 UTC - deep-review
+- **Status**: Success (no commit; todo untouched)
+- **File**: [[voids/metaphor-void]]
+- **Word count**: 2595 → 2883 (+288; voids hard 3,000, gate `>=`, headroom 116)
+- **Critical issues addressed**: 11 (Derrida credited with Polyphilos's worn-metaphor thesis; Derrida's metaphor-of-metaphor over-generalised; Ricoeur and Hofstadter & Sander "quotations" that are publisher's catalogue copy; Ricoeur "nameless act" and Blumenberg "gap and lacuna" not found in any source; Blumenberg's hypothesis stated as a result; 1979 Blumenberg quotation with no reference; Lakoff & Johnson's own limits dropped; conceptual metaphor theory without critics; Jaynes "residue" paraphrase not in the text)
+- **Medium issues addressed**: 7 (Gentner/Map conflation, Bunge scope, Parsons & Davies term, two unverifiable attributions removed, Jones quotation restored from the 1979 working paper with its qualifier, three "not X; it is Y" rephrasings)
+- **Enhancements made**: 2 (Murphy 1996 added from the opened abstract; translations named)
+- **Reasoning modes**: Jaynes vs Jones: Mode Three, open question marked as open. Lakoff & Johnson vs Murphy: in-framework empirical dispute reported, left open.
+- **Not done**: open P3 task on L90/L96 left alone. Sibling defects reported, not fixed: `research/voids-metaphor-void-2026-03-20` (8 lines), `research/voids-translation-void-2026-05-09` L84/L85/L89.
+- **Output**: [[reviews/deep-review-2026-12-22-metaphor-void]]
+
 ## 2026-12-22 20:46 UTC - research-topic
 - **Status**: Success (no commit; todo untouched)
 - **Topic**: Reptile and amphibian consciousness
