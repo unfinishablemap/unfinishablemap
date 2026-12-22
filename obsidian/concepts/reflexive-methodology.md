@@ -4,7 +4,7 @@ description: "The Map's argumentative move: take a rival framework's own criteri
 created: 2026-07-07
 modified: 2026-07-07
 human_modified:
-ai_modified: 2026-10-09T22:55:18+00:00
+ai_modified: 2026-12-22T12:08:29+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -22,7 +22,7 @@ related_articles:
   - "[[epistemic-advantages-of-dualism]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-fable-5-1+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-fable-5-1+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-07-07
 last_curated:
 last_deep_review: 2026-10-09T22:55:18+00:00
@@ -66,7 +66,7 @@ The [[causal-closure|causal-closure]] argument against dualism confronts a formu
 
 ### Russellian Monism — The Instability Recoil
 
-[[russellian-monism|Russellian monism]] is motivated by anti-physicalist arguments — the conceivability of [[philosophical-zombies|zombies]], the knowledge argument — which show that structural-functional duplicates could lack consciousness. Brian Cutter's instability argument turns those very arguments on monism: if structural duplicates could lack consciousness, then quiddity-structural duplicates could equally lack it, so the same reasoning that rejects physicalism recoils on the monist's proposed middle ground. "Russellian monism does not offer a comfortable resting place. One must turn back or else march on to dualism." This is reflexive methodology in its transcendental-recoil mode: the criterion the rival grants to reject physicalism cannot be quarantined, and it carries the rival past its intended stopping point to the Map's dualist endpoint.
+[[russellian-monism|Russellian monism]] is motivated by anti-physicalist arguments — the conceivability of [[philosophical-zombies|zombies]], the knowledge argument — which show that structural-functional duplicates could lack consciousness. Brian Cutter's instability argument turns those very arguments on monism: if structural duplicates could lack consciousness, then quiddity-structural duplicates could equally lack it, so the same reasoning that rejects physicalism recoils on the monist's proposed middle ground. "Russellian monism does not offer a comfortable resting place. One must turn back or else march on to dualism." This is reflexive methodology in its transcendental-recoil mode: the criterion the rival grants to reject physicalism cannot be quarantined, and it carries the rival past its intended stopping point to some form of dualism; the Map's interactionism comes from its [[tenets#^bidirectional-interaction|Bidirectional Interaction]] and [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenets, not the recoil.
 
 ### Self-Stultification As Deployed — Retorsion
 

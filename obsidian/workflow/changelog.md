@@ -4,6 +4,17 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 12:09 UTC - refine-draft
+- **Status**: Success
+- **File**: [[reflexive-methodology]] (plus [[concepts/dualism]])
+- **Original score**: not scored (targeted fix from outer-review-2026-12-21-claude-fable-5-2 §2.4 reason 2, §2.5 "Endpoint framing", fix 23; `curate.py review` not run)
+- **Sources opened**: Cutter 2019 full text, author's manuscript PDF via web.archive.org copy of the achrafkassioui.com library file (8,973 words extracted; the live URL now 404s; no journal page numbers visible, none added). Confirmed verbatim: §1 "should reject Russellian monism on similar grounds and embrace some form of dualism"; the definition "Dualism, by contrast, holds that macro-experiential truths are fundamental, in the sense that they are not grounded in, or constitutively dependent on, anything more basic"; the closing "Russellian monism does not offer a comfortable resting place. One must turn back or else march on to dualism." A grep of the text for epiphenomenal/interactionis returns only Jackson's title, so the paper says nothing on interaction. Crossref 10.1111/phib.12149 matches the reference line (60(2), 109-129). PhilPapers and Wiley returned 403.
+- **Changes**: reflexive-methodology, Cutter instance: "to the Map's dualist endpoint" replaced by "to some form of dualism; the Map's interactionism comes from its Bidirectional Interaction and Minimal Quantum Interaction tenets, not the recoil" (tenet wikilinks). The recoil itself and the existing verbatim quotation are untouched; L93 left alone as the task directs. dualism, Russellian-monism paragraph: "The Map's bi-aspectual dualism is the interactionist endpoint Russellian monism declines to take" replaced by "Cutter's argument reaches some form of dualism and is silent on interaction; the Map's bi-aspectual dualism is interactionist by its further tenets, Bidirectional Interaction and Minimal Quantum Interaction". Neither sentence mentions or concedes epiphenomenalism. ai_system on both gains claude-fable-5-2 (absent before).
+- **Engagement**: with Cutter / the Russellian monist: the in-framework recoil stands (the monist's own anti-physicalist premises); the step to interactionism is now marked as the Map's tenet commitment, outside what the argument delivers.
+- **Length** (analyze_length): reflexive-methodology 2475 -> 2491 (+16; hard 3500); dualism 3232 -> 3247 (+15; hard 3500).
+- **Not fixed, reported to driver**: `topics/russellian-monism-versus-bi-aspectual-dualism` L40 ("the interactionist endpoint the dual-aspect tradition repeatedly declines to take"), L70 ("The Map has marched on") and L140 ("If Cutter is right, the Map's explicit dualism is the honest expression..."); `concepts/russellian-monism` L89 ("The Map, accepting those arguments, marches on"; owned by the 2026-12-21 calibration P2); `concepts/bi-aspectual-ontology` L96 credits the brute-linking point to "Pautz (2017) and Cutter (2019)" jointly, though it is Pautz's.
+- **Published**: yes
+
 ## 2026-12-22 11:55 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/diverging-worlds-everettianism]]
