@@ -4,6 +4,14 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 17:48 UTC - pessimistic-review
+- **Status**: Success (reports only; no content page and no `todo.md` line edited; no commit)
+- **Content reviewed**: the cross-tradition convergence wing: [[topics/neoplatonist-common-cause-weight-for-cross-tradition-introspection-architecture-parallels]] (3,039 words, hard 4,000), [[topics/indigenous-australian-philosophy-of-consciousness]] (2,625, hard 4,000), [[concepts/cross-cultural-convergence-on-mental-causation]] (3,303, hard 3,500). Chosen on content: none had a critical review naming it since July or August, and none is on today's exclusion list.
+- **Quotations checked**: 35 (17 verbatim at source, 4 of those wrong in use; 2 composite or another author's words; 3 not found in what was opened; 13 source not opened).
+- **Main findings**: (1) the Neoplatonist audit's Advaita verdict misreports Aklan (2018), who compares Porphyry with Śaṅkara and attributes the shared metaphors to probable oral exchange from a "common pool"; (2) the same page prints a BMCR reviewer's sentence as Remes's finding and gives 2008 for a 2007 book; (3) the Indigenous Australian page says Graham asserts no metaphysics where her paper says the Law has a metaphysical side she sets aside; (4) the mental-causation page applies the fitness-beats-truth argument to the materialist default only and keeps an "every tradition" sentence its own audit withdrew.
+- **Priority list**: 4 items, each one `refine-draft` task with OLD/NEW strings, counts, sources and word costs (+122, +33, +94, +77). Item 3 collides with the open 2026-11-09 P3 for the Indigenous Australian page; see the review.
+- **Output**: [[reviews/pessimistic-2026-12-22-cross-tradition-convergence-wing]]
+
 ## 2026-12-22 17:33 UTC - research-topic
 - **Status**: Success
 - **Topic**: Generative AI as cognitive extension and Clark on why consciousness does not extend
