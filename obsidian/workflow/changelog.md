@@ -4,6 +4,15 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 22:52 UTC - research-topic
+- **Status**: Success
+- **Topic**: Empirical narrative-identity psychology and the life-story model
+- **Output**: [[research/empirical-narrative-identity-psychology-2026-12-22]]
+- **Sources consulted**: 28 (13 full text or author manuscript, 1 partial, 11 abstract only, 3 not opened); metadata confirmed at Crossref
+- **Verdict**: `recommended_action: fold` (topics 370/370, concepts 370/370 by `count_section_files`). Host `concepts/narrative-coherence` (2,422 of 3,500): one new section, about +480 with references; small regrades of the "Severe amnesia" sentences there, on `topics/diachronic-agency-and-personal-narrative` (about +45) and on `topics/the-self-minimal-narrative-and-substantial` (about +25)
+- **Finding**: narrative identity is a rater-coded personality construct that McAdams separates from "self"; the well-being link runs through themes, is weakest for coherence, and is disputed (Gehrt et al. 2023); people with amnesia and Alzheimer's still narrate lives and report being the same person, which contradicts three unsourced Map sentences; no empirical test of Strawson's Episodic/Diachronic typology was found
+- **Not done**: no article or todo edit; no commit
+
 ## 2026-12-22 22:07 UTC - coalesce
 - **Status**: Abandoned (no pair passed the screens; nothing merged, archived or edited)
 - **Delta since the 12:25 UTC run**: no page added, removed or renamed in topics, concepts, voids or `archive/` (`git log --diff-filter=ADR` empty). The screen was re-run from scratch anyway.
