@@ -2,10 +2,10 @@
 title: "Valence as a Natural Kind"
 description: "A human-AI study of whether constructed emotion leaves valence a natural kind, and why fragmentation costs the Map its scalar currency, not its value identity."
 created: 2026-09-06
-modified: 2026-11-25
+modified: 2026-12-22
 human_modified:
-ai_modified: 2026-11-25T18:24:41+00:00
-last_deep_review: 2026-09-07T05:30:00+00:00
+ai_modified: 2026-12-22T00:44:38+00:00
+last_deep_review: 2026-12-22T00:44:38+00:00
 draft: false
 topics:
   - "[[phenomenal-value-realism]]"
@@ -29,7 +29,7 @@ last_curated:
 
 The objection that Lisa Feldman Barrett's theory of constructed emotion dissolves valence into a construct turns on two questions the emotion literature keeps apart. Whether *discrete emotion categories* — fear, anger, grief — are natural kinds is the question constructionism answers no. Whether *valence*, the pleasant-unpleasant dimension itself, is among the things it constructs is a separate question, and the canonical statements from 1999 to 2017 answer no: Barrett's 2009 chapter with Eliza Bliss-Moreau is titled "Affect as a psychological primitive," and her second 2006 paper is titled "Valence is a basic building block of emotional life." What those statements supply is a *felt primitive* rather than a natural kind — which is all the Map's [[positions/value-in-selection#^p-vs3|value-in-experience premise]] needs as a relatum, so constructionism in that form hands the premise its relatum instead of removing it.
 
-That reply is available and insufficient, for three reasons. Andrea Scarantino put the natural-kind question to core affect itself and answered no — met [[#cluster-machinery|below]] with the cluster machinery the Map already runs on "conscious being." The theory's 2025 restatement has drifted from a felt primitive toward "relational features," which on one reading is the predictive-construction rival the Map already registers, arriving in constructionist vocabulary. And there is an [[#the-asymmetry|asymmetry in what fragmentation costs]]. Where valence turns out plural, the identity claim survives distributively and the premise that fails is the *scalar currency* of [[positions/value-in-selection#^p-vs1|P-VS1]] — macro-valence becoming an integration performed for choice rather than a felt quantity consulted at choice. The sharpest form of the objection already aimed at that currency, and the register bears the aim out.
+That reply is available and insufficient, for three reasons. Andrea Scarantino put the natural-kind question to core affect itself and answered no — met [[#cluster-machinery|below]] with the cluster machinery the Map already runs on "conscious being." The theory's 2025 restatement has drifted from a felt primitive toward "relational features," which on one reading is the predictive-construction rival the Map already registers, arriving in constructionist vocabulary. And there is an [[#the-asymmetry|asymmetry in what fragmentation costs]]. Where valence turns out plural, the identity claim survives distributively and the premise that fails is the *scalar currency* of [[positions/value-in-selection#^p-vs1|P-VS1]] — macro-valence becoming an integration performed for choice rather than a felt quantity consulted at choice. The sharpest form of the objection already aimed at that currency, and the register bears the aim out. The pleasure literature's attitudinal theories, taken [[#attitudinal|last]], threaten the identity instead, and only where the attitude need not be felt.
 
 ## The Two Questions
 
@@ -81,7 +81,7 @@ Grant that picture and P-VS1's currency changes character. The position denomina
 
 Two further results bear on the options without discriminating them. Assaf Kron and colleagues found that whether valence separates from arousal depends on whether a bipolar or two unipolar scales are used, concluding that the distinction may reflect measurement as much as the structure of experience; Lindquist's meta-analysis found neither a bipolar nor a bivalent organisation at the level fMRI resolves. A single felt scalar therefore draws no support from either record, and reading one measurement scale as one felt quantity over-extends parsimony exactly as reading one missing module as no kind does.
 
-The condition under which the currency premise would have to be withdrawn is therefore statable, and narrower than the objection in its original form: a demonstration that felt valence at choice is micro-valenced, with the commensurating scalar formed after the fact, would retire the currency without touching the identity. The [[topics/valence-and-conscious-selection|selection fork]] does not list that result among its tests. It does answer the neighbouring rival that choice needs no cardinal currency at all: policies and heuristics are themselves value-selected, so the currency reappears at the learning phase. That answer transfers only partly, because Scherer's integration is performed at the moment of choice rather than learned — the wrong side of the fork's crux that felt currency must be a variable distinct from the computed one.
+The condition under which the currency premise would have to be withdrawn is therefore statable, and narrower than the objection in its original form: a demonstration that felt valence at choice is micro-valenced, with the commensurating scalar formed after the fact, would retire the currency without touching the identity. The [[topics/valence-and-conscious-selection|selection fork]] does not list that result among its tests, though [[positions/value-in-selection#^p-vs1|P-VS1]] now records it as a condition that would shift it. The fork does answer the neighbouring rival that choice needs no cardinal currency at all: policies and heuristics are themselves value-selected, so the currency reappears at the learning phase. That answer transfers only partly, because Scherer's integration is performed at the moment of choice rather than learned — the wrong side of the fork's crux that felt currency must be a variable distinct from the computed one.
 
 ## The Attitudinal Alternative {#attitudinal}
 
@@ -95,13 +95,13 @@ The identity claim pays only if the attitude need not be felt, since then nothin
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]].** Whether valence is one axis or several, modular or distributed, primitive or relationally summarised — no result surveyed here addresses why any of it is *felt*. That residue is the [[concepts/valence|valence version of the explanatory gap]], and it survives every fragmentation and degeneracy finding. The Map takes the phenomenal horn on that undelivered step, and concedes that [[concepts/illusionism|illusionism]] denies there is a step to deliver.
+**[[tenets#^dualism|Dualism]].** Whether valence is one axis or several, modular or distributed, primitive or relationally summarised — no result surveyed here addresses why any of it is *felt*. That residue is the [[concepts/valence|valence version of the explanatory gap]], and it survives every fragmentation and degeneracy finding. The Map takes the phenomenal horn on that undelivered step, and concedes that [[concepts/illusionism|illusionism]] denies there is a step to deliver, and that relational constitution claims to have delivered it.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]].** The tenet does symmetric work here, and every direction must be honoured. It blocks converting "no neural module" into "no kind," "one measurement scale" into "one felt quantity," and an absent neural bipolarity into an absent felt scalar. It equally blocks reading a supramodal orbitofrontal code as demonstrating that felt valence is one kind: Chikazoe's result is projectability evidence, compatible with the Map's reading rather than confirming it, and the workspace and modes findings stand alongside it unrefuted.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]].** The tenet does symmetric work here. It blocks converting "no neural module" into "no kind," "one measurement scale" into "one felt quantity," and an absent neural bipolarity into an absent felt scalar. It equally blocks reading a supramodal orbitofrontal code as demonstrating that felt valence is one kind: Chikazoe's result is projectability evidence, compatible with the Map's reading rather than confirming it, and the workspace and modes findings stand alongside it unrefuted.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]].** The tenet's commitment about *how* consciousness selects is where the objection lands once sorted. The Map holds value-sensitive selection at low credence and framework-internal only, conceding that mechanism-sufficiency is the rival to beat; appraisal-theoretic micro-valence adds a second route to the same deflation, granting that the felt layer is real and denying that the scalar is. That concession is recorded here and only partly answered.
 
-The framework boundary is stated by the rival itself: the 2025 restatement says the framework "explicitly avoids the dualism inherent in reductionist approaches to emotion." The Map claims no agreement from Barrett — only that her canonical placement of affect leaves the explanandum where the Map needs it, and that the recent drift is a proposal about implementation being read as a verdict on phenomenology.
+The framework boundary is stated by the rival itself: the 2025 restatement says the framework "explicitly avoids the dualism inherent in reductionist approaches to emotion." The Map claims no agreement from Barrett — only that her canonical placement of affect leaves the explanandum where the Map needs it, and that the recent drift removes it only on a reading the 2025 text does not state.
 
 ## Further Reading
 

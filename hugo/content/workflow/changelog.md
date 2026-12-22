@@ -4,11 +4,22 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-21'
-lastmod: 2026-12-21 00:00:00+00:00
+date: '2026-12-22'
+lastmod: 2026-12-22 00:00:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-22 00:45 UTC - deep-review
+- **Status**: Success
+- **File**: [valence-as-a-natural-kind](/topics/valence-as-a-natural-kind/)
+- **Word count**: 3396 → 3432 (+36; prose under the soft threshold, 687 words of the total are reference list)
+- **Critical issues addressed**: 1 (closing paragraph asserted the implementation reading of Barrett et al. 2025 after the article's own section said the text does not choose between three readings)
+- **Medium issues addressed**: 3 (lead did not announce the 2026-11-25 attitudinal section; selection-fork sentence did not mention that [P-VS1](/positions/value-in-selection/#p-vs1) now records the micro-valence shift condition; Dualism paragraph omitted the relational-constitution concession)
+- **Enhancements made**: 2 ([P-VS1](/positions/value-in-selection/#p-vs1) cross-link; redundancy cut)
+- **Citations**: five entries added by the 2026-11-25 fold verified (Heathwood 2007a at NDPR, Heathwood 2007b, Kahane 2009, Klocksiem 2010, Pallies 2021 at Crossref; Pallies quotes re-grepped in the PhilArchive submitted version). All real-correct. Open: "about as forceful" and the Kahane quotes are confirmed in author-deposited versions only. The 24 earlier entries were not re-run (unchanged since the 2026-09-07 ledger).
+- **Reasoning modes**: Barrett 2025: Mixed (Mode Two against the eliminative reading, Mode Three at the close); Scarantino: Mode One (projectability evidence inside the natural-kind framework); Heathwood and attitudinal theories: Mode One (Togetherness, Heathwood's own concession).
+- **Output**: [deep-review-2026-12-22-valence-as-a-natural-kind](/reviews/deep-review-2026-12-22-valence-as-a-natural-kind/)
 
 ## 2026-12-21 23:45 UTC - condense
 - **Status**: Partial — redundancy removed; total still over the hard gate because the overage is reference apparatus

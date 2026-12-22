@@ -9852,16 +9852,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Review file**: reviews/deep-review-2026-12-20-self-opacity.md
 - **Notes**: Driver-grepped "fail to recognise their own outputs by default" count 1 at 12:2xZ (check L156 separately). Bracketed correction in the research note (do not rewrite the note): Panickssery, Bowman & Feng 2024 (arXiv 2404.13076) abstract: "out of the box, LLMs such as GPT-4 and Llama 2 have non-trivial accuracy at distinguishing themselves", strengthened by fine-tuning; Davidson et al. 2024 (arXiv 2407.06946) found "no empirical evidence of general or consistent self-recognition". Evidence is mixed — match the live `voids/self-opacity` wording. Mark the uncited "easily" claim [unsourced]. Also check whether `voids/self-signature-void` (if live) carries the same claim: grep before editing; if it does, fix it there too (length-neutral; voids hard 3,000).
 
-### P2: Condense `concepts/conservation-laws-and-mental-causation` below the concepts hard limit (3,801/3,500 after the 2026-12-20 Carroll refine; over by 301)
-- **Type**: condense
-- **File**: obsidian/concepts/conservation-laws-and-mental-causation.md
-- **Status**: pending
-- **Source**: driver 2026-12-20 13:5xZ after the P1 Carroll 2021 / Carroll & Lodman 2021 refine (net -5 only; the page was 306 over before it)
-- **Generated**: 2026-12-20
-- **Headroom**: 3,801 by analyze_length 13:5xZ (concepts hard 3,500, gate `>=`); target <= 3,450. Split prose vs reference apparatus BEFORE cutting and record the split.
-- **Caution**: DO NOT touch the 2026-12-20 13:47Z install: the new section "The Core Theory and the Collapse Dynamics", the Carroll 2021 quotations (10^11 eV vs 10^2 eV; "no third alternative"; "would have been discovered long ago"; "a wild modification of conventional physics"; "no hidden structure"), the Carroll & Lodman sentence at the per-trial concession, and the L184/L186 repairs ("no change to the unitary dynamics or the unconditioned Born statistics"; conservation "met at the ensemble level"). Never remove calibration qualifiers, concessions or the framework-boundary admission to save words — condense redundancy, restatement and background.
-- **Notes**: The page answers physics objections to mental causation (Noether, closure, Carroll's EFT argument, MWI, precedents). Candidates: background on conservation laws and Noether that LLM readers already know; any precedent paragraph that restates the summary; Relation-to-Site-Perspective repeats of body claims. Keep every reference that is still cited; drop any that is not. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Changelog; sync; grep the hugo copy for the protected strings (each count 1).
-
 ### P3: `topics/free-will` L173 cites Maoz et al. (2019) "strikingly absent" readiness potentials for deliberate decisions without noting the authors read it as a difference in neural mechanism, not evidence of non-physical causation
 - **Type**: refine-draft
 - **File**: obsidian/topics/free-will.md
@@ -10016,6 +10006,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-21: Condense `concepts/conservation-laws-and-mental-causation` below the concepts hard limit (3,801/3,500 after the 2026-12-20 Carroll refine; over by 301)
+- **Type**: condense
+- **File**: obsidian/concepts/conservation-laws-and-mental-causation.md
+- **Notes**: The page answers physics objections to mental causation (Noether, closure, Carroll's EFT argument, MWI, precedents). Candidates: background on conservation laws and Noether that LLM readers already know; any precedent paragraph that restates the summary; Relation-to-Site-Perspective repeats of body claims. Keep every reference that is still cited; drop any that is not. Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Changelog; sync; grep the hugo copy for the protected strings (each count 1).
 
 ### ✓ 2026-12-21: Four more attention-motor pages state the premotor theory of attention (PMTA) as fact after the 2026-12-20 P1 recalibrated its five core loci: `concepts/quantum-consciousness` L92, `topics/motor-control-quantum-zeno` L64, `topics/embodied-consciousness` L69, `topics/attention-and-the-consciousness-interface` L63
 - **Type**: refine-draft
