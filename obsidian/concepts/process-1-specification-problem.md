@@ -4,8 +4,8 @@ description: "Who fixes the projector in Stapp's Process 1? Donald, Georgiev and
 created: 2026-09-28
 modified: 2026-09-28
 human_modified:
-ai_modified: 2026-10-14T23:27:00+00:00
-last_deep_review: 2026-09-28T17:26:20+00:00
+ai_modified: 2026-12-22T13:23:41+00:00
+last_deep_review: 2026-12-22T13:23:41+00:00
 draft: false
 topics:
   - "[[born-rule-and-the-consciousness-interface]]"
@@ -23,7 +23,7 @@ related_articles:
   - "[[apex/post-decoherence-selection-programme]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5-1
+ai_system: claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-09-28
 last_curated:
 ---
@@ -56,7 +56,7 @@ Donald's own framework is a many-minds theory he describes as "epiphenomenalisti
 
 Georgiev's 2015 *IJMPB* paper is a timing result: Monte Carlo simulation of a triple-well electron in an ion-channel voltage sensor shows that with decoherence in a different (energy) pointer basis the state behaves like a random telegraph, and "the quantum Zeno effect breaks down for timescales greater than the brain decoherence time". The deeper result is Theorem 4: local projective measurements "cannot decrease the von Neumann entropy of the unconditional density matrix".
 
-Two consequences matter here. First, collapse does not help. "Both collapse and no collapse approaches are restrained by the quantum informational theorem 4 because, if the probabilities for all collapse outcomes are consistent with the Born rule, one could statistically average over all possible outcomes … to get the very same unconditional density matrix." His analogy is a lottery: winning the jackpot does not make the scheme efficacious. Second, the dilemma. "If the decoherence pointer basis happens to be the one in which the mind action is intended, then the decoherence alone can achieve the quantum Zeno effect and the mind action will be irrelevant or redundant." On the other horn, "there could be no free will if the mind cannot choose the basis in which the projective measurement is performed", and if the mind's basis is mutually unbiased with the pointer basis, the probability of the intended state falls to 1/n after the first projection.
+Two consequences matter here. First, collapse does not help. "Both collapse and no collapse approaches are restrained by the quantum informational theorem 4 because, if the probabilities for all collapse outcomes are consistent with the Born rule, one could statistically average over all possible outcomes … to get the very same unconditional density matrix." His analogy is a lottery: winning the jackpot does not make the scheme efficacious. Second, the dilemma. "If the decoherence pointer basis happens to be the one in which the mind action is intended, then the decoherence alone can achieve the quantum Zeno effect and the mind action will be irrelevant or redundant." He charges that same-basis case a second time: "there could be no free will if the mind cannot choose the basis in which the projective measurement is performed". On the other horn, if the mind's basis is mutually unbiased with the pointer basis, the probability of the intended state falls to 1/n after the first projection.
 
 Georgiev leaves one door open, a decoherence-free subspace in which unitaries "hide" the initial state and later restore it, which he calls "admittedly speculative"; the question then becomes why a subspace of the brain escapes decoherence.
 
@@ -86,9 +86,9 @@ The Map's [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet 
 
 First, Georgiev's theorem targets that row exactly. Its premise is that collapses are consistent with the Born rule, so the Born-intact reading is the model the no-go was built against, not a way around it. The row's claim that it "faces no Born dilemma" is true; it faces the basis dilemma in its place.
 
-Second, Born-intact does not mean statistically inert, and the row should keep two readings apart. On Stapp's favourable reading, choosing which question is asked and when changes the distribution of brain-state histories while every individual answer obeys the Born rule, so question-choice does bear on what happens. On Georgiev's reading, that lever vanishes under decoherence once statistics are judged unconditionally. The row's "fixes what is asked rather than what happens" is too strong on the first reading and exactly right on the second. That is why "Stapp's quantum Zeno" appears both in the Born-intact row and among the Born-bending mechanisms on the same page: whether conditional-history work counts as shifting probabilities depends on the register in which it is judged.
+Second, Born-intact does not mean statistically inert, and the row should keep two readings apart. On Stapp's favourable reading, choosing which question is asked and when changes the distribution of brain-state histories while every individual answer obeys the Born rule, so question-choice does bear on what happens. On Georgiev's reading, that lever vanishes under decoherence once statistics are judged unconditionally. The row's "fixes what is asked rather than what happens" is too strong on the first reading and exactly right on the second. That is also why the same page can list "Stapp's quantum Zeno, read as modifying selection probabilities" among the Born-bending mechanisms as a reading Stapp himself rejects: whether conditional-history work counts as shifting probabilities depends on the register in which it is judged.
 
-Third, "which question" has meant consent and timing over a brain-supplied question since 2000, before any of the critiques. Stapp's 2012 concession, his 2000 consent wording, and the Laskey fix all make the same move. The most accurate gloss of the row is *when and whether a physically supplied question is put*, with basis choice an open debt. The [[coupling-modes]] verdict that basis control is the most minimal mode therefore needs a qualifier: its minimality is bought by leaving the basis unspecified, and once the basis is handed to decoherence the mode is timing control under another name.
+Third, in Stapp's 2000 paper "which question" already meant consent and timing over a question "determined largely by the brain", before any of the critiques. Stapp's 2012 concession, his 2000 consent wording, and the Laskey fix all make the same move. The most accurate gloss of the row is *when and whether a physically supplied question is put*, with basis choice an open debt. The [[coupling-modes]] verdict that basis control is the most minimal mode now carries the qualifier this implies: its minimality is bought by leaving the basis unspecified, and once the basis is handed to decoherence the mode is timing control under another name.
 
 Fourth, [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] cuts both ways. Post-decoherence selection escapes the basis dilemma because it makes no basis choice, a genuine reason to prefer it over a Zeno-holding mechanism; the unconditional-statistics horn it meets on the corridor's own terms. But the Map's answer to Donald's boundary question, that the mind can only select among alternatives the brain represents in its control loop, is Donald's representation gap run in reverse: he says Stapp gives no map from neural representations to projectors, and the Map's boundary criterion is only as good as that map. The specification problem is a debt on every Process 1 reading, including the one the Map has registered without adopting, and the honest statement is that the dispute is open inside Stapp's framework rather than closed by it.
 

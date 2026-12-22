@@ -4,6 +4,16 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 13:24 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/process-1-specification-problem]]
+- **Word count**: 3086 → 3107 (+21; hard gate 3,500)
+- **Critical issues addressed**: 4 (Georgiev's "there could be no free will" sentence attached to the wrong horn: at source it is a second charge on the same-basis case; stale claim that "Stapp's quantum Zeno" sits in both Born rows of the Born-rule article; stale "needs a qualifier" about coupling-modes, which already carries it; "has meant ... since 2000" scoped to Stapp's 2000 paper and its "determined largely by the brain")
+- **Medium issues addressed**: 0 (Stapp 2015 abstract-only wording left to its open P3 task)
+- **Enhancements made**: 1
+- **Source check**: full texts of Stapp 2000, Georgiev 2015 *IJMPB* (arXiv), de Barros 2014, Donald 2003 and the Stapp 2012 draft grepped for every quoted phrase; all verbatim. Engagement modes unchanged: Donald Mixed, Georgiev Mode One, de Barros Mode One.
+- **Output**: [[reviews/deep-review-2026-12-22-process-1-specification-problem]]
+
 ## 2026-12-22 13:08 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/animal-consciousness]] (secondary: [[topics/ethics-of-consciousness-invertebrate-question]], [[topics/comparative-consciousness-and-interface-differences]])
