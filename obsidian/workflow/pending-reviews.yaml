@@ -93,3 +93,32 @@
   subject_articles:
   - concepts/russellian-monism.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-21-chatgpt-5-6-sol-pro.md
+- service: claude
+  conversation_url: https://claude.ai/chat/b6505e53-e3e8-3a47-9416-42f58fc30c4a
+  commissioned_at: '2026-12-22T03:14:17.005517+00:00'
+  prompt_summary: Hostile-referee audit of consciousness-and-the-phenomenology-of-translation
+  target_filename: outer-review-2026-12-22-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair academic referee and audit one article
+    on The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
+    with explicit dualist commitments: https://unfinishablemap.org/topics/consciousness-and-the-phenomenology-of-translation/
+    . It was last substantively modified on 2026-12-15. Because search indexes lag
+    by 24-48 hours, fetch the article directly, and consult the site changelog at
+    https://unfinishablemap.org/workflow/changelog/ for recent edits rather than relying
+    on cached copies. Audit its claims, citations, counterargument coverage, and integration
+    with surrounding articles. Verify each citation and quotation against the primary
+    source where you can: does the cited work exist, say what is attributed to it,
+    and support the weight placed on it? Look for insufficient evidence, missed counterarguments
+    (especially from translation studies, psycholinguistics, and physicalist accounts
+    of bilingual processing), tenet-protective bracketing where the site''s commitments
+    shield a claim from scrutiny, overclaims about phenomenology, and stale references.
+    End your report with a list of concrete potential improvements to specific articles
+    and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit consciousness-and-the-phenomenology-of-translation
+  subject_articles:
+  - topics/consciousness-and-the-phenomenology-of-translation.md
+  subject_source: fallback:recent-aged
