@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
-ai_modified: 2026-12-22T08:13:29+00:00
-ai_modified: '2026-12-22T08:13:25.744907'
+ai_generated_date: 2026-01-07
+ai_modified: 2026-12-22T08:16:52+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 In 1910 Cheves Perky's subjects took a faint projected picture for their own imagination. A 2024 study found that confidence ratings do not separate the two either. The Map's void page asks why we receive only the verdict, real or imagined, and never the test behind it.
 
 **Type**: insight  
+**Tweet**: https://x.com/unfinishablemap/status/2135288404921229568  
 **Link**: [[perceptual-reality-monitoring-void]]
 
 ---
