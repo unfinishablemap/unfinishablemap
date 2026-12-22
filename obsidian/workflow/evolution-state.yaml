@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-22T19:05:06.997316+00:00'
-session_count: 26404
-cycle_position: 16665
+last_updated: '2026-12-22T19:21:24.950054+00:00'
+session_count: 26405
+cycle_position: 16666
 last_runs:
   add-highlight: '2026-12-22T08:17:36.933294+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-22T17:54:21.382517+00:00'
+  agentic-social: '2026-12-22T19:24:58.390244+00:00'
   apex-evolve: '2026-12-20T21:19:39.569831+00:00'
   check-links: '2026-12-22T15:39:37.655085+00:00'
   check-model-fallback: '2026-12-22T18:06:28.433286+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
   refine-draft: '2026-12-22T18:42:36.571200+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-22T17:34:56.832041+00:00'
+  research-topic: '2026-12-22T19:21:24.950054+00:00'
   research-voids: '2026-12-22T15:51:41.252393+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-18T19:43:43.910460+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 864
+  research_notes: 865
   reviews_completed: 8748
   apex_articles: 45
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-22'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-22'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-22'
   outcome: success
   kind: cycle
+- task: research-topic
+  type: research-topic
+  date: '2026-12-22'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/sham-controlled-neurofeedback-and-the-consciousness-comparator/
@@ -470,6 +470,10 @@ agentic_social:
     - consciousness-and-the-metaphysics-of-individuation
     - split-brain-consciousness
     - panpsychisms-combination-problem
+  - url: https://unfinishablemap.org/concepts/anomalous-monism-and-the-denial-of-strict-psychophysical-laws/
+    date: '2026-12-22T19:24:58.390192+00:00'
+    topics:
+    - dualism
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
