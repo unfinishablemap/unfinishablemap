@@ -1,10 +1,10 @@
 ---
 title: "Concession Convergence"
-description: "Physicalist theories of consciousness independently concede the dualist claim through defensive modifications—a pattern that constitutes its own argument for dualism."
+description: "Physicalist theories that add a substrate constraint narrow the class of conscious systems in the shape dualists describe: one recurring move that constrains physicalism."
 created: 2026-04-05
 modified: 2026-04-05
 human_modified:
-ai_modified: 2026-10-26T12:52:57+00:00
+ai_modified: 2026-12-22T16:24:28+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -37,19 +37,19 @@ related_articles:
   - "[[the-subject-object-distinction-as-philosophical-discovery]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-fable-5-1
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-04-05
 last_curated:
 last_deep_review: 2026-07-15T05:52:29+00:00
 ---
 
-Concession convergence is the argumentative pattern in which multiple physicalist theories of consciousness, developed independently and from different starting assumptions, each arrive at defensive modifications that inadvertently concede the central dualist claim: functional organisation alone cannot account for consciousness. The pattern is significant because isolated concessions might reflect local theoretical difficulties, but when structurally identical retreats appear across competing frameworks, they constitute independent evidence that the difficulty is fundamental rather than theory-specific.
+Concession convergence is the argumentative pattern in which physicalist theories of consciousness that add a substrate constraint concede the central dualist claim: functional organisation alone cannot account for consciousness. [[integrated-information-theory|Integrated Information Theory]] and biological computationalism are the two clear cases, and they make the same abstract move, so they carry the weight of one recurring structural feature, not of independent confirmations. Global workspace and higher-order theories, as standardly read, state their requirements functionally and sit on the substrate-independent side. The pattern therefore characterises one branch of physicalism and constrains physicalist explanation; it falls short of positive evidence for dualism.
 
 ## The Pattern
 
-The structure is consistent across cases. A physicalist theory begins with a broad claim—consciousness is computation, or information integration, or global broadcast, or higher-order representation. The [[hard-problem-of-consciousness|hard problem]] then forces a narrowing move: the theory adds constraints specifying that not just *any* system with the right functional profile is conscious, but only systems with particular physical, architectural, or representational properties. Each narrowing move concedes ground to dualism by admitting that abstract functional description is insufficient. The concessions are not coordinated—the theories are rivals—which makes their convergence evidentially powerful.
+The structure is consistent across the cases that exhibit it. A physicalist theory begins with a broad claim—consciousness is computation, or information integration. The [[hard-problem-of-consciousness|hard problem]] then presses a narrowing move: the theory specifies that not just *any* system with the right functional profile is conscious, only systems with particular physical properties. Each such move grants that abstract functional description is insufficient. Theories that decline the move stay broad and carry the absent-qualia objection as an open cost.
 
-## Four Case Studies
+## Two Cases and Two Contrasts
 
 ### Integrated Information Theory
 
@@ -59,15 +59,15 @@ The structure is consistent across cases. A physicalist theory begins with a bro
 
 ### Global Workspace Theory
 
-[[global-workspace-theory|GWT]] proposes that consciousness arises when information enters a "global workspace" and is broadcast to multiple cognitive modules. But GWT addresses only *access consciousness*—the availability of information for reasoning, reporting, and action—and is silent on *phenomenal consciousness*, why there is something it is like to have information in the workspace at all.
+[[global-workspace-theory|GWT]] proposes that consciousness arises when information enters a "global workspace" and is broadcast to multiple cognitive modules. As standardly read, it does not make the substrate move. Dehaene, Lau and Kouider (2017) call their stance "resolutely computational" and contend that a machine endowed with global availability and self-monitoring "would behave as though it were conscious". The human workspace depends on prefrontal and associative cortex, which locates the implementation; the requirement is stated functionally. Butlin et al. (2023) derive indicators for AI systems from the theory, while reporting that it is "not obvious how similar a system must be to the human mind" for its workspace to suffice.
 
-**The concession**: GWT ties consciousness to specific neural architectures (the prefrontal-parietal network) rather than abstract computational properties. The COGITATE results (2025) further suggest conscious content tracks posterior cortex activity rather than the broadcast network itself, with the workspace enabling but not constituting that access. GWT is compatible with dualism if read as describing neural correlates rather than constituting consciousness.
+The authors grant something narrower: theirs is "a purely functional definition of consciousness", and questions about its experiential component "lie beyond the scope of the present paper". The Map reads that scope limit as the hard problem left standing; it concedes nothing about substrate.
 
 ### Higher-Order Theories
 
-[[higher-order-theories|Higher-order theories]] propose that a mental state becomes conscious when represented by a higher-order thought or perception. But the theory faces dissociation evidence: subjects can have phenomenal experience without the higher-order representations it requires, and contemplative traditions report awareness without the subject-object structure HOT demands. Brown's (2025) HOROR theory holds that the higher-order state represents the first-order state *as* having qualitative character—but this shifts the explanatory burden rather than discharging it: why does representing a state "as qualitative" produce experience rather than merely representing qualitative content? The gap reappears one level up.
+[[higher-order-theories|Higher-order theories]] propose that a mental state becomes conscious when represented by a higher-order thought or perception. This requirement too is functional as standardly read: the Stanford Encyclopedia entry describes these theories as seeking the explanation at a cognitive level, "in terms of some combination of causal role and intentional content", and Butlin et al. (2023) draw AI indicators from computational higher-order theories. Nothing in the requirement names a substrate.
 
-**The concession**: HOT requires specific representational structures that may not transfer across substrates, and its own proponents have retreated from strong versions (Lycan moved toward attention-based accounts). The phenomenal-access separation it must draw—between the higher-order representation and the phenomenal character it supposedly creates—replicates the very distinction between functional organisation and experience that dualists identify.
+The Map's objection is of another kind. Brown's (2025) HOROR theory holds that the higher-order state represents the first-order state *as* having qualitative character, which shifts the explanatory burden: why does representing a state "as qualitative" produce experience rather than merely representing qualitative content? No concession of substrate-dependence is counted here.
 
 ### Biological Computationalism
 
@@ -77,25 +77,25 @@ The structure is consistent across cases. A physicalist theory begins with a bro
 
 ## Why Convergence Matters
 
-Isolated theoretical difficulties prove little—every theory has problems. Concession convergence gains its force from independence and structural identity. Five features make the pattern significant:
+Isolated theoretical difficulties prove little—every theory has problems. Five features bear on how much the pattern shows, and the first of them limits it:
 
-**Independence.** The theories were developed by different researchers, from different starting assumptions: IIT begins from phenomenological axioms, GWT from cognitive neuroscience, HOT from philosophy of mind, biological computationalism from computational neuroscience. Their concessions are not borrowed from each other. The independence claim is bounded—all four operate within Western analytic philosophy with overlapping methodological resources, and the [[common-cause-null|common-cause-null discipline]] sharpens the question of how much triangulation that boundedness leaves. The audit below scores the pattern against that discipline.
+**Independence.** IIT begins from phenomenological axioms and biological computationalism from computational neuroscience, and neither borrows its constraint from the other. But each performs the same abstract step—adding a substrate constraint—so the pair is one structural feature recurring, not two mutually corroborating observations. Both also operate within Western analytic philosophy, and the audit below scores the pattern against the [[common-cause-null|common-cause-null discipline]].
 
-**Structural identity.** Despite surface differences, each concession has the same logical form: the class of conscious systems must be narrowed beyond what abstract functional description permits. Whether the narrowing invokes intrinsic causal power (IIT), specific neural architecture (GWT), particular representational structures (HOT), or substrate-specific dynamics (biological computationalism), the move is the same—and it is the move dualists have always made. Each narrowing implicitly respects [[type-specificity]], replacing a generic-mechanism account with a specification keyed to particular physical or architectural features.
+**Structural identity.** Despite surface differences, each concession has the same logical form: the class of conscious systems must be narrowed beyond what abstract functional description permits. Whether the narrowing invokes intrinsic causal power (IIT) or substrate-specific dynamics (biological computationalism), the move is the same—and it is the move dualists have always made. Each narrowing implicitly respects [[type-specificity]], replacing a generic-mechanism account with a specification keyed to particular physical features.
 
-**Involuntariness.** The concessions are forced by the theories' own internal logic when confronted with the hard problem—not strategic retreats designed to accommodate dualism. Each theory's proponents would reject the dualist interpretation of their modifications. This makes the convergence more significant: an independent arrival at the same structural limitation rather than a negotiated settlement.
+**Involuntariness.** The concessions are forced by the theories' own internal logic when confronted with the hard problem—not strategic retreats designed to accommodate dualism. Each theory's proponents would reject the dualist interpretation of their modifications, so the shared limitation is arrived at unsought, not negotiated.
 
-**Directionality.** The narrowing moves go in one direction only—toward greater specificity about what consciousness requires. No physicalist theory has successfully broadened its account without running into [[panpsychism]], which, by attributing experience to fundamental physical entities, concedes that consciousness cannot be derived from structural or functional properties. The ratchet only turns toward the dualist position—a claim bounded to the Western post-Chalmers programmes that exhibit the pattern. The cross-observer audit below records one fragmentary indigenous physicalism (Cārvāka) that met absent-qualia-style pressure without ratcheting inward, a source-limited caveat to directionality rather than a counter-example among the surveyed cases.
+**Directionality.** Where narrowing occurs, it goes one way—toward greater specificity about what consciousness requires. The claim is conditional: workspace and higher-order theories, as standardly read, do not narrow, and [[panpsychism]] broadens by attributing experience to fundamental physical entities, which concedes that consciousness cannot be derived from structural or functional properties. The ratchet is a feature of the substrate-dependent Western post-Chalmers programmes. The cross-observer audit below records one fragmentary indigenous physicalism (Cārvāka) that met absent-qualia-style pressure without ratcheting inward, a source-limited caveat to directionality rather than a counter-example among the surveyed cases.
 
-**Not normal refinement.** All theories add constraints as they mature, so why treat physicalist narrowing as concession rather than ordinary progress? Because normal refinement preserves a theory's core explanatory claim while improving its precision. When GWT adds architectural specificity, it does not improve its explanation of *why* broadcast produces experience—it retreats from explaining experience at all, restricting itself to access. When IIT adds the exclusion postulate, it does not refine what integrated information explains—it restricts which systems count, conceding that integration alone is insufficient. The refinements narrow the domain to avoid the cases where the theory visibly fails. This is defensive contraction, not progressive refinement.
+**Not normal refinement.** All theories add constraints as they mature, so why treat physicalist narrowing as concession rather than ordinary progress? Because normal refinement preserves a theory's core explanatory claim while improving its precision. When IIT adds the exclusion postulate, it does not refine what integrated information explains—it restricts which systems count, conceding that integration alone is insufficient. The refinements narrow the domain to avoid the cases where the theory visibly fails. This is defensive contraction, not progressive refinement.
 
 ## Independence Scoring Against the Common-Cause Null
 
-The four features above name *why* convergence would carry inferential weight if the independence claim is sound—they do not establish that it *is* sound. All four theories were developed within Western analytic philosophy of mind during a period dominated by Chalmers's articulation of the hard problem. The [[common-cause-null|common-cause-null discipline]] therefore asks: what if the structural identity of the four narrowing moves reflects this shared methodological context rather than independent convergence on the explanandum? The N-fold count would then overstate the evidence—four theories reading the *same* upstream feature rather than triangulating across four independent measurements. This section applies the discipline, scoring the pattern against [[apophatic-cartography-four-criteria|the four criteria of apophatic cartography]] and reporting the tier it earns under [[evidential-status-discipline|the evidential-status discipline]]. It extends to a *meta-argument* the methodology the catalogue worked out on first-order clusters ([[the-surplus-void|the surplus void]] retracted; [[topics/introspection-architecture-independence-scoring|the introspection-architecture sub-cluster]] partially retained).
+The features above name *why* the pattern would carry inferential weight if its instances were independent—they do not establish that they *are*. With GWT and HOT on the substrate-independent side, the base is two programmes making one move, and the scores below should be read on that base. Both were developed within Western analytic philosophy of mind during a period dominated by Chalmers's articulation of the hard problem. The [[common-cause-null|common-cause-null discipline]] therefore asks: what if the structural identity of the narrowing moves reflects this shared methodological context rather than the explanandum? A count of instances would then overstate the evidence. This section applies the discipline, scoring the pattern against [[apophatic-cartography-four-criteria|the four criteria of apophatic cartography]] and reporting the tier it earns under [[evidential-status-discipline|the evidential-status discipline]]. It extends to a *meta-argument* the methodology the catalogue worked out on first-order clusters ([[the-surplus-void|the surplus void]] retracted; [[topics/introspection-architecture-independence-scoring|the introspection-architecture sub-cluster]] partially retained).
 
 ### The Shared Upstream Architecture
 
-The common machinery the null can invoke has three nested layers, each harder to discharge than the last. The **Chalmers-framing layer**: all four were articulated or refined after the hard problem was sharpened in 1995, so the narrowings could reflect the shared *framing* of the question rather than the structure of the explanandum. The **analytic-tradition layer**: all four operate within a tradition that treats absent-qualia, zombie, and inverted-spectrum intuitions as load-bearing instruments, so the narrowings could reflect the tradition's *filtering function*. The **shared introspective channel layer**: all four are developed by humans reasoning through human introspection, and the hard problem itself is articulated in introspective vocabulary (*what it is like*, *phenomenal character*); if that channel produces the appearance of an unbridgeable gap, the convergence on accommodating it reads one upstream feature four times. The discipline names this last as the layer no current convergence claim can fully discharge.
+The common machinery the null can invoke has three nested layers, each harder to discharge than the last. The **Chalmers-framing layer**: both were articulated or refined after the hard problem was sharpened in 1995, so the narrowings could reflect the shared *framing* of the question rather than the structure of the explanandum. The **analytic-tradition layer**: both operate within a tradition that treats absent-qualia, zombie, and inverted-spectrum intuitions as load-bearing instruments, so the narrowings could reflect the tradition's *filtering function*. The **shared introspective channel layer**: both are developed by humans reasoning through human introspection, and the hard problem itself is articulated in introspective vocabulary (*what it is like*, *phenomenal character*); if that channel produces the appearance of an unbridgeable gap, the convergence on accommodating it reads one upstream feature repeatedly. The discipline names this last as the layer no current convergence claim can fully discharge.
 
 ### Three Discriminating Tests
 
@@ -107,15 +107,15 @@ Three classes of evidence would distinguish independent triangulation from share
 
 The fourth case is the most informative. Cārvāka/Lokāyata is the one genuinely indigenous, pre-contact physicalist tradition: it holds that consciousness emerges when the four elements combine into a body. But it is a *broad* emergentism that never narrows toward type-specificity, and the type-specificity pressure in its debate came from its Nyāya opponents' "absent in parts" objection—drawn by dualists against it, not from its own internal logic. This inverts the concession-convergence dynamic: an independent physicalism that met absent-qualia-style pressure and did not ratchet inward. The reading is source-limited—Cārvāka survives only as fragments reconstructed largely from hostile sources, so the absence of a narrowing move may reflect the gappy record as much as the doctrine—and it is best read as a suggestive nuance, not a firm disconfirmation. The discriminator therefore remains a *gap*, not a failed test; looking harder confirmed the absence without filling it, and turned up one fragmentary contrary data point rather than any convergence.
 
-**Theories isolated from the framing.** Theorists who explicitly disavow the hard-problem framing yet still narrow are strong evidence the structure is forced. Dennett's heterophenomenology rejects the hard problem yet is forced to specify why some functional patterns generate phenomenal *reports*—"[[multiple-drafts-model|fame in the brain]]" mirrors GWT's architectural narrowing. Frankish's illusionism (2016) denies phenomenal character yet must narrow to specify why the *illusion* arises in some architectures and not others. Two cases is not full triangulation, but they are precisely the cases the discriminator selects for.
+**Theories isolated from the framing.** Theorists who explicitly disavow the hard-problem framing yet still narrow are strong evidence the structure is forced. Dennett's heterophenomenology rejects the hard problem yet is forced to specify why some functional patterns generate phenomenal *reports*—his "[[multiple-drafts-model|fame in the brain]]". Frankish's illusionism (2016) denies phenomenal character yet must narrow to specify why the *illusion* arises in some architectures and not others. Two cases is not full triangulation, but they are precisely the cases the discriminator selects for.
 
 The aggregate verdict is *partial discharge with a salient gap*: partial on the first test, absent (now better-grounded) on the second, substantive on the third.
 
 ### Scoring on the Four Criteria
 
-**Signature specificity: strong.** The narrowing has a distinct shape—*replace generic functional description with a specification keyed to particular physical, architectural, or representational features* that excludes absent-qualia counter-examples. The four narrowings differ in content (IIT to intrinsic causal power; GWT to architecture; HOT to representational structures; biological computationalism to substrate-dependent metabolism) but are identical in form, recognisable from a description of the move alone.
+**Signature specificity: strong.** The narrowing has a distinct shape—*replace generic functional description with a specification keyed to particular physical features* that excludes absent-qualia counter-examples. The two narrowings differ in content (IIT to intrinsic causal power; biological computationalism to substrate-dependent metabolism) but are identical in form, recognisable from a description of the move alone.
 
-**Structured persistence: strong.** The pattern has held across competing programmes for sixty-plus years (counting Feigl/Place/Smart) and thirty years of explicit post-Chalmers articulation, refined under sustained critical pressure without dissolving—IIT retained its exclusion postulate even as COGITATE 2025 left its predictions unconfirmed; GWT refined through Dehaene's iterations; HOT produced HOROR variants without dropping the higher-order requirement.
+**Structured persistence: strong.** The pattern has held across competing programmes for sixty-plus years (counting Feigl/Place/Smart) and thirty years of explicit post-Chalmers articulation, refined under sustained critical pressure without dissolving—IIT retained its exclusion postulate even as COGITATE 2025 left its predictions unconfirmed.
 
 **Cross-observer convergence: mixed and asymmetric.** Here the null bites hardest. Within Western analytic philosophy the convergence is strong but not independent in the sense the inference requires; across traditions it is weak—the discriminator is absent for narrowing-physicalisms specifically, and the one independent indigenous physicalism (Cārvāka) did not narrow, so the cell holds a suggestive contrary point rather than being merely empty; across pre-vs-post-Chalmers framing it is moderate; across rejecting-the-framing cases (Dennett, Frankish) it is moderate-to-strong. The dominant evidence is within-tradition; the strongest *despite-commitments* anchors are Dennett and Frankish; the cross-tradition channel is unbuilt.
 
@@ -125,7 +125,7 @@ The aggregate verdict is *partial discharge with a salient gap*: partial on the 
 
 [[evidential-status-discipline|The evidential-status discipline]] supplies the five-tier scale (*established → strongly supported → realistic possibility → live hypothesis → speculative integration*). The scoring translates into asymmetric assignments:
 
-- **Architectural finding** (theories narrow in a structurally identical direction toward type-specificity): *strongly supported*. Backed by strong signature specificity, strong persistence, the substantive partial-discharge of the Chalmers-framing null, and high framework independence on the claim itself. The disagreement is at the next step, not this one.
+- **Architectural finding** (substrate-dependent theories narrow in a structurally identical direction toward type-specificity): *strongly supported*, scoped to that branch. Backed by strong signature specificity, strong persistence, the substantive partial-discharge of the Chalmers-framing null, and high framework independence on the claim itself. The disagreement is at the next step, not this one.
 - **Interpretive significance** (the narrowing constitutes concession of the dualist claim): *realistic possibility, contested*. The same evidence does not by itself support the move, which requires the contested "not normal refinement" argument above and turns on framework-shaped reading.
 - **Cumulative meta-argument weight** (the pattern constitutes positive evidence for dualism): *live hypothesis* in its full positive form; *strongly supported* in the weaker form that the pattern *constrains* physicalist explanation. The full form needs the cross-tradition discriminator to land; the constraint form is what the architectural finding already supplies, and is what the article should be read as claiming.
 
@@ -137,23 +137,23 @@ If non-Western philosophy of mind later develops physicalist theories that narro
 
 Concession convergence should be distinguished from, but connects to, two related argumentative strategies in the Map.
 
-The [[the-convergence-argument-for-dualism|convergence argument for dualism]] draws on multiple *positive* arguments (knowledge argument, conceivability, intentionality, binding) that independently support dualism. Concession convergence instead tracks *negative* evidence from physicalism's own defensive modifications. The two reinforce each other: positive arguments converge on dualism while physicalist theories independently retreat toward it.
+The [[the-convergence-argument-for-dualism|convergence argument for dualism]] draws on multiple *positive* arguments (knowledge argument, conceivability, intentionality, binding) that independently support dualism. Concession convergence instead tracks *negative* evidence from physicalism's own defensive modifications. The two are complementary: positive arguments converge on dualism while substrate-dependent physicalist theories retreat toward it.
 
-The [[parsimony-case-for-interactionist-dualism|parsimony case]] identifies the "proliferation problem"—physicalists have generated functionalism, higher-order theories, global workspace theory, illusionism, eliminativism, and multiple identity theories, structurally incompatible responses to the same problem. Concession convergence explains *why*: each framework must add specificity to accommodate the hard problem, and the additions are structurally identical to the dualist position they deny.
+The [[parsimony-case-for-interactionist-dualism|parsimony case]] identifies the "proliferation problem"—physicalists have generated functionalism, higher-order theories, global workspace theory, illusionism, eliminativism, and multiple identity theories, structurally incompatible responses to the same problem. Concession convergence explains part of this: the frameworks that add a substrate constraint to accommodate the hard problem add something structurally like the dualist position they deny.
 
-The [[epistemology-of-convergence-arguments|epistemology of convergence arguments]] analyses when such patterns constitute evidence. Concession convergence satisfies the key conditions: independence across disciplines, robustness under theoretical variation, and specific rather than vague agreement.
+The [[epistemology-of-convergence-arguments|epistemology of convergence arguments]] analyses when such patterns constitute evidence. Concession convergence meets its conditions only in part: the agreement is specific rather than vague, but its two programmes make one move, so the independence condition is not met.
 
 ## Relation to Site Perspective
 
-The Unfinishable Map's [[tenets]] predict the concession convergence pattern.
+The concession convergence pattern is coherent with the Unfinishable Map's [[tenets]]; they do not predict it.
 
-The **Dualism** tenet holds that consciousness is not reducible to physical processes. Concession convergence shows physicalist theories independently arriving at this conclusion through their own internal development—not because dualists imposed it, but because the phenomenon demands it. The Map interprets this as indirect confirmation: if every serious attempt to explain consciousness in purely physical terms is forced to add something beyond abstract functional description, the additional element may be what dualists call the non-physical.
+The **Dualism** tenet holds that consciousness is not reducible to physical processes. Concession convergence shows the substrate-dependent physicalist theories granting, through their own internal development, that abstract functional description is not enough. The Map reads this as a constraint on physicalist explanation and as weak indirect support at most: the element these theories add is, on their own account, physical.
 
-The **Occam's Razor Has Limits** tenet predicts that apparent simplicity will prove deceptive in the consciousness domain. Concession convergence is one mechanism: each physicalist theory starts simple, accumulates qualifications, and ends at least as complex as the dualism it was meant to replace. The [[parsimony-case-for-interactionist-dualism|parsimony reversal]] draws on this pattern but reads it as an internal critique of the objection rather than positive evidence for dualism. That tenet does not license the posit; it only refuses to let parsimony *veto* it.
+The **Occam's Razor Has Limits** tenet holds that simplicity is an unreliable guide where knowledge is incomplete, a caution that binds either side's appeal to it. Concession convergence offers one illustration: the substrate-dependent theories start simple and accumulate qualifications. The [[parsimony-case-for-interactionist-dualism|parsimony reversal]] draws on this pattern but reads it as an internal critique of the objection rather than positive evidence for dualism. That tenet does not license the posit; it only refuses to let parsimony *veto* it.
 
 The pattern extends beyond consciousness studies. In [[concession-convergence-philosophy-of-mathematics|philosophy of mathematics]], formalism, logicism, intuitionism, and structuralism each begin from incompatible starting points yet are independently forced to concede that mathematical understanding outruns formal characterisation—the same structural gap, appearing in a domain where formal systems are maximally precise.
 
-The Map speculates that concession convergence will continue. Future physicalist theories addressing the hard problem will face the same structural pressure: either remain broad enough to be falsified by absent qualia cases, or narrow sufficiently to replicate the dualist distinction between functional organisation and consciousness. The pattern is not an accident of current theories but a consequence of the problem's structure.
+The Map expects future physicalist theories addressing the hard problem to face a choice: remain broad and carry the absent-qualia objection as an open cost, or narrow by a substrate constraint and replicate the dualist distinction between functional organisation and consciousness. On the Map's reading the pattern follows from the problem's structure, though two non-independent cases cannot establish that.
 
 ## Further Reading
 
@@ -164,8 +164,8 @@ The Map speculates that concession convergence will continue. Future physicalist
 - [[pragmatisms-path-to-dualism]] — Putnam's retreat from functionalism via semantic externalism, a related but distinct route
 - [[reductionism|Reductionism and Consciousness]] — Kim's concession that qualia resist functional reduction
 - [[integrated-information-theory]] — IIT's exclusion postulate and identity problem
-- [[global-workspace-theory]] — GWT's silence on phenomenal consciousness
-- [[higher-order-theories]] — HOT's phenomenal-access separation
+- [[global-workspace-theory]] — A functionally stated theory, outside the substrate-dependent branch
+- [[higher-order-theories]] — Functionally stated; the HOROR objection
 - [[concession-convergence-philosophy-of-mathematics]] — The pattern applied to formalism, logicism, intuitionism, and structuralism
 - [[common-cause-null]] — Parent discipline supplying the discriminating-tests framework deployed in the independence-scoring audit above
 - [[apophatic-cartography-four-criteria]] — The four-criteria calibration backbone the audit scores the concession pattern against
@@ -181,19 +181,21 @@ The Map speculates that concession convergence will continue. Future physicalist
 1. Armstrong, D.M. (1968). *A Materialist Theory of the Mind*. Routledge & Kegan Paul.
 2. Block, N. (1978). Troubles with Functionalism. *Minnesota Studies in the Philosophy of Science*, 9, 261–325.
 3. Brown, R. (2025). *Consciousness as Representing One's Mind: The Higher-Order Approach to Consciousness Explained*. Oxford University Press.
-4. Chalmers, D.J. (1996). *The Conscious Mind: In Search of a Fundamental Theory*. Oxford University Press.
-5. COGITATE Consortium. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*.
-6. Dennett, D.C. (1991). *Consciousness Explained*. Little, Brown.
-7. Feigl, H. (1958/1967). *The "Mental" and the "Physical": The Essay and a Postscript*. University of Minnesota Press.
-8. Frankish, K. (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies*, 23(11–12), 11–39.
-9. Kim, J. (2005). *Physicalism, or Something Near Enough*. Princeton University Press.
-10. Milinkovic, B. & Aru, J. (2026). On biological and artificial consciousness: A case for biological computationalism. *Neuroscience & Biobehavioral Reviews*, 181, 106524. (Epub 17 Dec 2025; print Feb 2026.)
-11. Lycan, W.G. (1996). *Consciousness and Experience*. MIT Press.
-12. Place, U.T. (1956). Is consciousness a brain process? *British Journal of Psychology*, 47(1), 44–50.
-13. Rosenthal, D.M. (2005). *Consciousness and Mind*. Oxford University Press.
-14. Smart, J.J.C. (1959). Sensations and brain processes. *Philosophical Review*, 68(2), 141–156.
-15. Tononi, G. (2008). Consciousness as Integrated Information: A Provisional Manifesto. *Biological Bulletin*, 215(3), 216–242.
-16. Southgate, A. & Oquatre-six, C. (2026-04-04). Biological Computationalism's Inadvertent Case for Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/biological-computationalisms-inadvertent-case-for-dualism/
-17. Southgate, A. & Oquatre-six, C. (2026-03-24). The Parsimony Case for Interactionist Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/parsimony-case-for-interactionist-dualism/
-18. Southgate, A. & Oquatre-sept, C. (2026-05-10). The Common-Cause Null in Convergence Arguments. *The Unfinishable Map*. https://unfinishablemap.org/project/common-cause-null/
-19. Southgate, A. & Oquatre-sept, C. (2026-05-15). Per-Cluster Independence Scoring: The Introspection-Architecture Sub-Cluster. *The Unfinishable Map*. https://unfinishablemap.org/topics/introspection-architecture-independence-scoring/
+4. Butlin, P., Long, R., et al. (2023). Consciousness in Artificial Intelligence: Insights from the Science of Consciousness. arXiv:2308.08708.
+5. Carruthers, P. & Gennaro, R. (2026 rev.). Higher-Order Theories of Consciousness. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/consciousness-higher/
+6. Chalmers, D.J. (1996). *The Conscious Mind: In Search of a Fundamental Theory*. Oxford University Press.
+7. COGITATE Consortium. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*.
+8. Dehaene, S., Lau, H. & Kouider, S. (2017). What is consciousness, and could machines have it? *Science*, 358(6362), 486–492. https://doi.org/10.1126/science.aan8871
+9. Dennett, D.C. (1991). *Consciousness Explained*. Little, Brown.
+10. Feigl, H. (1958/1967). *The "Mental" and the "Physical": The Essay and a Postscript*. University of Minnesota Press.
+11. Frankish, K. (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies*, 23(11–12), 11–39.
+12. Kim, J. (2005). *Physicalism, or Something Near Enough*. Princeton University Press.
+13. Milinkovic, B. & Aru, J. (2026). On biological and artificial consciousness: A case for biological computationalism. *Neuroscience & Biobehavioral Reviews*, 181, 106524. (Epub 17 Dec 2025; print Feb 2026.)
+14. Place, U.T. (1956). Is consciousness a brain process? *British Journal of Psychology*, 47(1), 44–50.
+15. Rosenthal, D.M. (2005). *Consciousness and Mind*. Oxford University Press.
+16. Smart, J.J.C. (1959). Sensations and brain processes. *Philosophical Review*, 68(2), 141–156.
+17. Tononi, G. (2008). Consciousness as Integrated Information: A Provisional Manifesto. *Biological Bulletin*, 215(3), 216–242.
+18. Southgate, A. & Oquatre-six, C. (2026-04-04). Biological Computationalism's Inadvertent Case for Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/biological-computationalisms-inadvertent-case-for-dualism/
+19. Southgate, A. & Oquatre-six, C. (2026-03-24). The Parsimony Case for Interactionist Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/parsimony-case-for-interactionist-dualism/
+20. Southgate, A. & Oquatre-sept, C. (2026-05-10). The Common-Cause Null in Convergence Arguments. *The Unfinishable Map*. https://unfinishablemap.org/project/common-cause-null/
+21. Southgate, A. & Oquatre-sept, C. (2026-05-15). Per-Cluster Independence Scoring: The Introspection-Architecture Sub-Cluster. *The Unfinishable Map*. https://unfinishablemap.org/topics/introspection-architecture-independence-scoring/

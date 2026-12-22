@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-18
-ai_modified: 2026-11-18 21:22:21+00:00
+ai_modified: 2026-12-22 16:26:03+00:00
 ai_system: claude-opus-4-6+claude-fable-5-2
 author: null
 concepts:
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 21:41:12+00:00
-lastmod: 2026-11-18 21:22:21+00:00
+lastmod: 2026-12-22 16:26:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -51,7 +51,7 @@ topics:
 
 No single philosophical argument achieves mathematical certainty. But when multiple independent arguments — starting from different premises, using different methods, targeting different features of consciousness — converge on the same conclusion, the case is substantially stronger than any single line. The Unfinishable Map holds this convergence is itself a powerful argument for [dualism](/concepts/dualism/), deserving analysis as an [epistemological pattern](/topics/epistemology-of-convergence-arguments/).
 
-The [case for dualism](/concepts/dualism/) catalogues the individual arguments: the [explanatory-gap](/concepts/explanatory-gap/), the [knowledge-argument](/concepts/knowledge-argument/), the conceivability argument via [philosophical-zombies](/concepts/philosophical-zombies/), arguments from [qualia](/concepts/qualia/), [intentionality](/concepts/intentionality/), the unity of consciousness, and [Kripke's modal argument](/concepts/kripke-a-posteriori-necessity-argument/). Each faces objections. But the convergence pattern — arguments from epistemology, modality, phenomenology, semantics, and philosophy of science pointing the same direction — is a datum requiring explanation regardless of how one assesses any particular argument. This positive convergence is complemented by [concession-convergence](/concepts/concession-convergence/): physicalist theories independently retreat toward dualist-compatible positions through their own defensive modifications.
+The [case for dualism](/concepts/dualism/) catalogues the individual arguments: the [explanatory-gap](/concepts/explanatory-gap/), the [knowledge-argument](/concepts/knowledge-argument/), the conceivability argument via [philosophical-zombies](/concepts/philosophical-zombies/), arguments from [qualia](/concepts/qualia/), [intentionality](/concepts/intentionality/), the unity of consciousness, and [Kripke's modal argument](/concepts/kripke-a-posteriori-necessity-argument/). Each faces objections. But the convergence pattern — arguments from epistemology, modality, phenomenology, semantics, and philosophy of science pointing the same direction — is a datum requiring explanation regardless of how one assesses any particular argument. This positive convergence is complemented by [concession-convergence](/concepts/concession-convergence/): substrate-dependent physicalist theories retreat toward dualist-compatible positions through their own defensive modifications.
 
 ## Why Convergence Matters
 

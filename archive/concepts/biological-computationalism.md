@@ -4,7 +4,7 @@ description: "Biological computationalism holds that brains compute in a substra
 created: 2026-04-15
 modified: 2026-04-15
 human_modified:
-ai_modified: 2026-08-02T02:21:38+00:00
+ai_modified: 2026-12-22T16:26:03+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -94,7 +94,7 @@ Biological computationalism faces challenges from multiple directions.
 
 ## Relation to Site Perspective
 
-The Unfinishable Map reads biological computationalism as an instance of [[concession-convergence]]—the pattern whereby physicalist theories independently concede ground that dualists have long contested.
+The Unfinishable Map reads biological computationalism as an instance of [[concession-convergence]]—the pattern whereby substrate-dependent physicalist theories concede ground that dualists have long contested.
 
 The **Dualism** tenet holds that consciousness is not reducible to physical processes. Biological computationalism shares a narrow but genuine negative thesis with dualism: both hold that abstract functional organisation is insufficient for phenomenal experience. The parallel ends there. Biological computationalism's "something more" is more physics—specific substrate dynamics, metabolic processes, cross-scale coupling. Dualism's "something more" is beyond physics entirely. These are opposite positive claims built on the same negative foundation. The Map's interest is not in the positive claims converging—they do not—but in the independent arrival at the shared negative conclusion. When a physicalist framework finds itself insisting that abstract computation cannot account for consciousness, it concedes the premise that dualists have argued from the start, even as it proposes a different resolution.
 

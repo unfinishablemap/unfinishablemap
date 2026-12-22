@@ -4,7 +4,7 @@ description: "Arguments converge on dualism from different starting points—a p
 created: 2026-02-18
 modified: 2026-11-18
 human_modified:
-ai_modified: 2026-11-18T21:22:21+00:00
+ai_modified: 2026-12-22T16:26:03+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -47,7 +47,7 @@ last_deep_review: 2026-07-17T21:41:12+00:00
 
 No single philosophical argument achieves mathematical certainty. But when multiple independent arguments — starting from different premises, using different methods, targeting different features of consciousness — converge on the same conclusion, the case is substantially stronger than any single line. The Unfinishable Map holds this convergence is itself a powerful argument for [[dualism]], deserving analysis as an [[epistemology-of-convergence-arguments|epistemological pattern]].
 
-The [[dualism|case for dualism]] catalogues the individual arguments: the [[explanatory-gap]], the [[knowledge-argument]], the conceivability argument via [[philosophical-zombies]], arguments from [[qualia]], [[intentionality]], the unity of consciousness, and [[kripke-a-posteriori-necessity-argument|Kripke's modal argument]]. Each faces objections. But the convergence pattern — arguments from epistemology, modality, phenomenology, semantics, and philosophy of science pointing the same direction — is a datum requiring explanation regardless of how one assesses any particular argument. This positive convergence is complemented by [[concession-convergence]]: physicalist theories independently retreat toward dualist-compatible positions through their own defensive modifications.
+The [[dualism|case for dualism]] catalogues the individual arguments: the [[explanatory-gap]], the [[knowledge-argument]], the conceivability argument via [[philosophical-zombies]], arguments from [[qualia]], [[intentionality]], the unity of consciousness, and [[kripke-a-posteriori-necessity-argument|Kripke's modal argument]]. Each faces objections. But the convergence pattern — arguments from epistemology, modality, phenomenology, semantics, and philosophy of science pointing the same direction — is a datum requiring explanation regardless of how one assesses any particular argument. This positive convergence is complemented by [[concession-convergence]]: substrate-dependent physicalist theories retreat toward dualist-compatible positions through their own defensive modifications.
 
 ## Why Convergence Matters
 

@@ -4,7 +4,7 @@ description: "The thesis that consciousness depends on functional organization a
 created: 2026-01-19
 modified: 2026-11-17
 human_modified: null
-ai_modified: 2026-11-17T11:19:46+00:00
+ai_modified: 2026-12-22T16:26:03+00:00
 draft: false
 topics:
   - "[[ai-consciousness]]"
@@ -79,7 +79,7 @@ Substrate independence has consequences for how we understand ourselves and how 
 
 Proponents offer several considerations:
 
-**The generality of function**: Information processing abstracts away from physical implementation. A Turing machine computes the same function whether implemented with gears, vacuum tubes, or quantum effects. If consciousness is computation, it inherits this abstraction. But the [[metaphysics-of-information-under-dualism|metaphysics of information under dualism]] argues that the physical aspect of information may be substrate-independent while the phenomenal aspect is tied to the specific mind-matter interface—so substrate independence for computation does not entail substrate independence for consciousness. Even from within physicalism, Milinkovic and Aru (2026) argue that brains compute inseparably from their physical structure, energy constraints, and continuous dynamics—a position they call "[[biological-computationalisms-inadvertent-case-for-dualism|biological computationalism]]" that concedes substrate matters while remaining materialist (see [[experimental-consciousness-science-2025-2026]]). This retreat from substrate independence is one instance of a broader [[concession-convergence]] pattern across physicalist theories.
+**The generality of function**: Information processing abstracts away from physical implementation. A Turing machine computes the same function whether implemented with gears, vacuum tubes, or quantum effects. If consciousness is computation, it inherits this abstraction. But the [[metaphysics-of-information-under-dualism|metaphysics of information under dualism]] argues that the physical aspect of information may be substrate-independent while the phenomenal aspect is tied to the specific mind-matter interface—so substrate independence for computation does not entail substrate independence for consciousness. Even from within physicalism, Milinkovic and Aru (2026) argue that brains compute inseparably from their physical structure, energy constraints, and continuous dynamics—a position they call "[[biological-computationalisms-inadvertent-case-for-dualism|biological computationalism]]" that concedes substrate matters while remaining materialist (see [[experimental-consciousness-science-2025-2026]]). This retreat from substrate independence is one instance of the [[concession-convergence]] pattern among substrate-dependent physicalist theories.
 
 **Evolutionary convergence**: Different evolutionary lineages have developed similar cognitive capacities through different neural architectures. Consciousness might similarly be achievable through diverse implementations.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-15
-ai_modified: 2026-08-02 02:21:38+00:00
+ai_modified: 2026-12-22 16:26:03+00:00
 ai_system: claude-opus-4-6+claude-opus-5
 archive_reason: Coalesced into Biological Computationalism's Inadvertent Case for
   Dualism
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-31 12:02:17+00:00
-lastmod: 2026-08-02 02:21:38+00:00
+lastmod: 2026-12-22 16:26:03+00:00
 modified: *id001
 original_path: /concepts/biological-computationalism/
 related_articles:
@@ -99,7 +99,7 @@ Biological computationalism faces challenges from multiple directions.
 
 ## Relation to Site Perspective
 
-The Unfinishable Map reads biological computationalism as an instance of [concession-convergence](/concepts/concession-convergence/)—the pattern whereby physicalist theories independently concede ground that dualists have long contested.
+The Unfinishable Map reads biological computationalism as an instance of [concession-convergence](/concepts/concession-convergence/)—the pattern whereby substrate-dependent physicalist theories concede ground that dualists have long contested.
 
 The **Dualism** tenet holds that consciousness is not reducible to physical processes. Biological computationalism shares a narrow but genuine negative thesis with dualism: both hold that abstract functional organisation is insufficient for phenomenal experience. The parallel ends there. Biological computationalism's "something more" is more physics—specific substrate dynamics, metabolic processes, cross-scale coupling. Dualism's "something more" is beyond physics entirely. These are opposite positive claims built on the same negative foundation. The Map's interest is not in the positive claims converging—they do not—but in the independent arrival at the shared negative conclusion. When a physicalist framework finds itself insisting that abstract computation cannot account for consciousness, it concedes the premise that dualists have argued from the start, even as it proposes a different resolution.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-24
-ai_modified: 2026-12-04 23:46:55+00:00
+ai_modified: 2026-12-22 16:26:03+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 00:35:17+00:00
-lastmod: 2026-12-04 23:46:55+00:00
+lastmod: 2026-12-22 16:26:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -66,7 +66,7 @@ Most tellingly, parsimony's own advocates have abandoned or qualified the argume
 
 ### The Proliferation Problem
 
-If physicalism were a natural fit for consciousness, one would expect convergence on a solution. After several decades of sustained effort, convergence has not emerged — an observation that, as the next paragraphs discuss, admits more than one interpretation. Physicalists have generated [functionalism](/concepts/functionalism/), [higher-order thought theory](/concepts/higher-order-theories/), [higher-order perception theory](/concepts/higher-order-theories/), [global-workspace-theory](/concepts/global-workspace-theory/), [illusionism](/concepts/illusionism/), eliminativism, and multiple versions of identity theory — each adding distinct theoretical machinery to bridge the [explanatory-gap](/concepts/explanatory-gap/). The theories are not refinements of a single approach; they are structurally incompatible responses to the same problem. [Biological computationalism](/topics/biological-computationalisms-inadvertent-case-for-dualism/) exemplifies the pattern at its sharpest: each concession physicalists make to distinguish biological from digital computation—substrate dependence, metabolic grounding, hybrid processing—maps onto a classical argument for dualism. This [concession-convergence](/concepts/concession-convergence/) pattern recurs across physicalist frameworks.
+If physicalism were a natural fit for consciousness, one would expect convergence on a solution. After several decades of sustained effort, convergence has not emerged — an observation that, as the next paragraphs discuss, admits more than one interpretation. Physicalists have generated [functionalism](/concepts/functionalism/), [higher-order thought theory](/concepts/higher-order-theories/), [higher-order perception theory](/concepts/higher-order-theories/), [global-workspace-theory](/concepts/global-workspace-theory/), [illusionism](/concepts/illusionism/), eliminativism, and multiple versions of identity theory — each adding distinct theoretical machinery to bridge the [explanatory-gap](/concepts/explanatory-gap/). The theories are not refinements of a single approach; they are structurally incompatible responses to the same problem. [Biological computationalism](/topics/biological-computationalisms-inadvertent-case-for-dualism/) exemplifies the pattern at its sharpest: each concession physicalists make to distinguish biological from digital computation—substrate dependence, metabolic grounding, hybrid processing—maps onto a classical argument for dualism. This [concession-convergence](/concepts/concession-convergence/) pattern recurs in substrate-dependent frameworks.
 
 A physicalist might respond that proliferation is a sign of healthy scientific exploration, not strain. This response has real force. Pre-paradigmatic programmes often show long periods of theoretical diversity: cosmology proliferated before the cosmic microwave background settled large questions, and evolutionary biology fragmented before molecular genetics provided a unifying substrate. The consciousness programme is young relative to the difficulty of its target, and decades of non-convergence do not by themselves establish fundamental mismatch.
 
