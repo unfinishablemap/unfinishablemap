@@ -4,6 +4,13 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 10:55 UTC - optimistic-review
+- **Status**: Success (reports only; no article, todo or commit changes per driver brief)
+- **Content reviewed**: Embodied, enactive and extended wing (4E rivals not previously covered as a wing): topics/enactivism-challenge-to-interactionist-dualism (2,916, headroom 1,083), topics/consciousness-epistemology-extended-cognition (2,586), concepts/embodied-cognition (3,494, headroom 5), topics/biological-computationalisms-inadvertent-case-for-dualism (3,698, headroom 301); body-wikilink census over 10 pages; no external sources fetched
+- **Ranked priority list**: (1) BC L83/L87 count Global Workspace Theory and higher-order theories among programmes whose constraints "tend to exclude digital computation", against concepts/global-workspace-theory L156 ("physicalist/functionalist"); move both to the substrate-independent side, fix the "four" count at L87, and change L101 "tenets predict" (dependency: the pending 11-02 P3 on consciousness-and-the-structure-of-scientific-revolutions re-greps BC L87); (2) choking is graded three ways: embodied-cognition L100 "consistent with … without being evidence for it", but its L202 label says "choking as bidirectional evidence", implicit-memory L77 is headed "Evidence for Bidirectional Interaction" and global-workspace-theory L144 (the heading's only inbound anchor) says "causally disrupts"; align labels, coordinate with the open 12-22 Beilock & Carr P2; (3) embodied-cognition L126 and the enactivism page's own L125 Further Reading label say enactivism "claims to dissolve"/"cannot dissolve" the hard problem, where the page's L78–80 say Thompson never claimed closure and the judgement is not forced; (4) extended-cognition page has an orphan Adams & Aizawa (2001) reference and no stated objection to extended cognition itself; attach it at L40 with an anchored link (+45); stale `modified` field
+- **Uncovered subjects for the harvester** (leads, unverified): Clark's own argument against extended consciousness ("Spreading the Joy": live 0, research 0, archive 0); generative AI as cognitive extension ("Extending Minds with Generative AI": 0/0/0); participatory sense-making (live 1, research 3)
+- **Output**: [[optimistic-2026-12-22-embodied-enactive-extended-wing]]
+
 ## 2026-12-22 10:41 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/consciousness-and-the-phenomenology-of-translation]]
