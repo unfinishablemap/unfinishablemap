@@ -4,6 +4,16 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 11:27 UTC - refine-draft
+- **Status**: Success
+- **File**: [[consciousness-and-the-phenomenology-of-translation]]
+- **Original score**: not scored (targeted fix from pessimistic-2026-11-03 plus the 2026-12-22 outer-review synthesis; `curate.py review` not run)
+- **Sources opened**: Macizo & Bajo 2006, PubMed 16443446 abstract (efetch), not full text; the quoted sentence and the cognate/lexical-ambiguity, translation-vs-repetition contrast are in the abstract. Jorba & Vicente 2020, abstract at Crossref and OpenAlex (doi:10.1111/mila.12248; 35(3): 350-367; print June 2020), full text NOT opened (PhilPapers archive PDF returned an HTML block page); quoted phrase "a generic achievement-like phenomenology" is in the abstract. Strawson 1994 *Mental Reality*, MIT Press: metadata confirmed at Crossref (10.7551/mitpress/4551.001.0001) and SEP "Consciousness and Intentionality" lists it among the contrast arguments; book not opened, so no page or quotation attached, and the page says "adapted" because Strawson's case has two monolingual hearers.
+- **Changes**: "The Moment of Semantic Grasp": replaced the conditional "If meaning were identical to its linguistic expression..." and "suggests that cognitive-phenomenology is real" with the phenomenal-contrast argument, the conservative reply (imagery, inner speech, metacognitive feeling; Jorba & Vicente), the concession that felt order need not be processing order (Macizo & Bajo, horizontal theories), and a verdict at the P-TU1 grade (constrains rival accounts without establishing irreducibility). "Carving invisible from inside": "languages crystallise different phenomenal regions" regraded to "languages lexicalise experience differently, one naming what another must spell out". References: dropped never-cited Benjamin 1923, Steiner 1975, Eco 2003; added Jorba & Vicente 2020 and Macizo & Bajo 2006; Strawson 1994 is now cited in the body. "is evidence that meaning is not information in the computational sense" was already gone (a sibling rewrote it to "The Map reads ... as a sign that", followed by "compatible with both readings"); left as is.
+- **Engagement**: with the computational/conservative rivals: boundary-marking with a conceded in-framework point (the contrast removes the simplest identity claim only); no refutation claimed.
+- **Length** (analyze_length): 3879 -> 3948 (+69; cap 3949).
+- **Published**: yes
+
 ## 2026-12-22 11:10 UTC - refine-draft
 - **Status**: Success
 - **File**: [[empirical-phenomena-mental-causation]] (plus [[embodied-cognition]], [[implicit-memory]], [[kairos]], and archived `archive/topics/choking-phenomenon-mental-causation`)

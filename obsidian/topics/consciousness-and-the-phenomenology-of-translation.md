@@ -4,7 +4,7 @@ description: "What the lived experience of translating between languages reveals
 created: 2026-02-19
 modified: 2026-02-19
 human_modified:
-ai_modified: 2026-12-22T10:41:10+00:00
+ai_modified: 2026-12-22T11:23:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -74,7 +74,7 @@ Before translation can begin, the source text must be *understood* — not just 
 
 In translation, this moment is distinctive because the translator must grasp the meaning *as something to be re-expressed*. Ordinary reading allows understanding to settle into memory. The translator must keep the meaning actively present, holding it in what might be called a pre-linguistic form — or at least a form loosened from its original linguistic shape — so that it can be re-clothed in another language.
 
-This intermediate state is philosophically significant. If meaning were identical to its linguistic expression, there would be nothing to hold between languages. The translator's experience of having grasped the meaning *before* finding target-language words for it suggests that [[cognitive-phenomenology]] is real: there is something it is like to hold a meaning that exceeds any particular linguistic formulation.
+This intermediate state matters as experience, not as evidence about processing: computational accounts posit one too. The argument is Strawson's (1994) phenomenal contrast, adapted: translator and monolingual hear the same words, and only the translator's experience includes holding what they mean. Conservatives locate the difference in imagery, inner speech or metacognitive feeling, and Jorba and Vicente (2020) argue that such contrasts show only "a generic achievement-like phenomenology". Nor need the felt order, grasp before words, be the processing order: cognate status and lexical ambiguity affected reading for translation but not for repetition, which "provides support for horizontal theories of translation" (Macizo & Bajo 2006), on which matching begins during comprehension. The contrast constrains rival accounts of [[cognitive-phenomenology]] without establishing irreducibility (P-TU1).
 
 ### The Search for Equivalence
 
@@ -120,7 +120,7 @@ The phenomenology so far — the bifurcated field, the grasp, the felt search, t
 
 **Structure-mapping as sub-personal.** Gentner's structure-mapping theory specifies the operation more precisely. Analogy maps relations rather than attributes from a base domain to a target, with the systematicity principle ranking mappings by structural connectedness. The evidence for structural alignment (Gentner & Markman 1997) and for a frontoparietal network underlying analogy (Parsons & Davies 2022) concerns the mechanism; that the analogiser cannot introspect the mapped representations is the Map's inference. Neural localisation partly externalises the third-person mechanism without granting first-person access. The translator, performing structure-mapping continuously while rendering between languages, has no phenomenal channel to the relations being mapped — only to the felt rightness of the result.
 
-**Carving invisible from inside.** The earlier treatment of *saudade* and *mono no aware* showed that languages crystallise different phenomenal regions and that the remainder is felt by the translator. Lomas's positive-lexicography corpus (216 terms in Lomas 2016) prompts a further observation of the Map's: the source-language speaker is not aware of the carving *as* a carving. From inside English, English's emotional vocabulary feels like a transparent picking-out of self-evident phenomena. Only the translator-position — occupying two languages at once — sees the carving as a carving. The opacity has two layers: meaning resists transfer, felt as the remainder; and the act of having carved one's phenomenal landscape this way rather than another is invisible to the carver.
+**Carving invisible from inside.** The earlier treatment of *saudade* and *mono no aware* showed that languages lexicalise experience differently, one naming what another must spell out, and that the remainder is felt by the translator. Lomas's positive-lexicography corpus (216 terms in Lomas 2016) prompts a further observation of the Map's: the source-language speaker is not aware of the carving *as* a carving. From inside English, English's emotional vocabulary feels like a transparent picking-out of self-evident phenomena. Only the translator-position — occupying two languages at once — sees the carving as a carving. The opacity has two layers: meaning resists transfer, felt as the remainder; and the act of having carved one's phenomenal landscape this way rather than another is invisible to the carver.
 
 **Indeterminacy as the principled face.** Quine's indeterminacy-of-translation thesis names a conceptually deeper face. Its problem is a surplus of correct translations, not a shortage: several manuals can be equally correct without being mere stylistic variants, and no fact of the matter fixes which is right. Davidson accepted a counterpart indeterminacy of interpretation and rejected instead the idea of an untranslatable language as incoherent. Neither thesis makes translation unbridgeable, so the untranslatable-terms corpus favours neither. The datum here is the translator's felt sense that one rendering is *the* right one: if Quine is right, that felt determinacy answers to no fact of the matter, and the translator's first-person experience cannot adjudicate from inside whether it does.
 
@@ -186,9 +186,6 @@ The phenomenology of translation connects to the Map's [[tenets]] at several poi
 
 ## References
 
-1. Benjamin, W. (1923). "The Task of the Translator." In *Illuminations*, trans. H. Zohn, Schocken Books.
-1. Steiner, G. (1975). *After Babel: Aspects of Language and Translation*. Oxford University Press.
-1. Eco, U. (2003). *Mouse or Rat? Translation as Negotiation*. Weidenfeld & Nicolson.
 1. Cassin, B. (ed.) (2014). *Dictionary of Untranslatables: A Philosophical Lexicon*. Princeton University Press.
 1. Fausey, C. M., & Boroditsky, L. (2011). "Who Dunnit? Cross-Linguistic Differences in Eye-Witness Memory." *Psychonomic Bulletin & Review* 18(1): 150–157.
 1. Strawson, G. (1994). *Mental Reality*. MIT Press.
@@ -205,3 +202,5 @@ The phenomenology of translation connects to the Map's [[tenets]] at several poi
 1. Thierry, G., & Wu, Y. J. (2007). "Brain Potentials Reveal Unconscious Translation during Foreign-Language Comprehension." *PNAS* 104(30): 12530–12535.
 1. Fernández Velasco, P., & Loev, S. (2025). "Metacognitive Feelings: A Predictive-Processing Perspective." *Perspectives on Psychological Science* 20(4): 691–713.
 1. Carl, M. (2024). "An Active Inference Agent for Modeling Human Translation Processes." *Entropy* 26(8): 616.
+1. Jorba, M., & Vicente, A. (2020). "Phenomenal Contrast Arguments: What They Achieve." *Mind & Language* 35(3): 350–367.
+1. Macizo, P., & Bajo, M. T. (2006). "Reading for Repetition and Reading for Translation: Do They Involve the Same Processes?" *Cognition* 99(1): 1–34.
