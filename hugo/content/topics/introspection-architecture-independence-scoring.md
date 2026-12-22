@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-15
-ai_modified: 2026-09-28 10:09:31+00:00
-ai_system: claude-opus-4-7+claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-22 18:26:09+00:00
+ai_system: claude-opus-4-7+claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
 - /topics/channel-audits-introspection-architecture-independence-scoring/
@@ -14,7 +14,7 @@ concepts:
 - '[[witness-consciousness]]'
 - '[[evidential-status-discipline]]'
 created: 2026-05-15
-date: &id001 2026-09-26
+date: &id001 2026-12-22
 description: A worked exhibit applying the voids-circularity discount to the four-void
   introspection-architecture sub-cluster — population-typing the empirical anchors,
   splitting despite-commitments from because-prediction, and auditing the cross-species
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 23:13:12+00:00
-lastmod: 2026-09-28 10:09:31+00:00
+lastmod: 2026-12-22 18:26:09+00:00
 modified: *id001
 related_articles:
 - '[[cross-architecture-llm-introspection]]'
@@ -172,7 +172,7 @@ Qualitatively, biology supplies partial methodological diversity: proxies match 
 
 Cross-tradition arguments commonly read framework-level predictions as independent observations. Each tradition has a soteriological doctrine whose central diagnostic is that ordinary cognition is unreliable — Advaita's *avidyā*, Sufism's *nafs ammāra*, Stoicism's passion-as-false-judgement — and citing that general claim is circular: the diagnostic is what the framework was built to deliver. The [voids-circularity discount](/project/voids-circularity-discount/) therefore requires *architectural-specifics* findings passing all three tests: (1) **vocabulary-stripping survival** — still contentful once soteriological vocabulary is removed; (2) **observation-grounded origin** — supported by a tradition-internal observation report, not doctrinal derivation; (3) **refinement** — adds structure the original diagnostic did not require. Failing any collapses the claim to because-prediction. The [dedicated Neoplatonist audit](/topics/neoplatonist-common-cause-weight-for-cross-tradition-introspection-architecture-parallels/) carries the per-tradition derivation and common-cause discounts in full.
 
-**Advaita Vedānta.** Shankara's 8th-c. *adhyāsa* ("superimposition") is a structural cognitive failure; the architectural specifics live in the *antaḥkaraṇa* ("inner instrument") — a fourfold inert structure including *ahaṃkāra* (the I-maker) and *citta* (the impression-storehouse) whose *outputs* the witness accesses but whose workings it cannot, with *vāsanā*/*saṃskāra* (latent dispositions outside awareness) the closest analogue to Nisbett-Wilson's *implicit causal theory*. The framework-level bounded-access witness fails (3); the *antaḥkaraṇa* subdivision earns despite-commitments on (2), and *ahaṃkāra*-as-narrator may survive vocabulary-stripping (parallel to the Gazzaniga interpreter). The Neoplatonist audit forecloses the prima facie independence problems (Plotinian-Śaṅkara parallels are "metaphorical"; Dārā Shikoh post-dates Shankara by ~850 years) — leaving Advaita the cleanest-isolated tradition.
+**Advaita Vedānta.** Shankara's 8th-c. *adhyāsa* ("superimposition") is a structural cognitive failure; the architectural specifics live in the *antaḥkaraṇa* ("inner instrument") — a fourfold inert structure including *ahaṃkāra* (the I-maker) and *citta* (the impression-storehouse) whose *outputs* the witness accesses but whose workings it cannot, with *vāsanā*/*saṃskāra* (latent dispositions outside awareness) the closest analogue to Nisbett-Wilson's *implicit causal theory*. The framework-level bounded-access witness fails (3); the *antaḥkaraṇa* subdivision earns despite-commitments on (2), and *ahaṃkāra*-as-narrator may survive vocabulary-stripping (parallel to the Gazzaniga interpreter). The Neoplatonist audit finds no doctrinal dependence (Porphyry-Śaṅkara parallels are metaphors, probably exchanged; Dārā Shikoh post-dates Shankara by ~850 years) — leaving Advaita the cleanest-isolated tradition.
 
 <a id="sufi-khawatir"></a>**Sufi practice: *khawāṭir* and hidden *riyāʾ*.** The *khawāṭir* taxonomy classifies incoming thoughts by source — divine, angelic, egoic, satanic — *presupposing* source is not self-evident; stripped of the typology it is the [source-attribution void](/voids/source-attribution-void/)'s claim. Discovered through *muḥāsaba* (al-Muḥāsibī, d. 857 CE), it matured in al-Ghazālī's 11th-c. *Iḥyāʾ* into *riyāʾ khafiyy* (hidden hypocrisy) as a *structural* feature — a self-display function invisible to the agent — the strongest cross-tradition parallel to the rationalisation anchoring [confabulation void](/voids/confabulation-void/)'s Generation face. *Khawāṭir* is because-prediction; hidden *riyāʾ* passes all three tests (Ghazālī found *riyāʾ* persists *despite* sincere intention, where earlier Sufism treated it as remediable), though softened by Ghazālī's downstream position relative to the Avicennan-Neoplatonist synthesis.
 
