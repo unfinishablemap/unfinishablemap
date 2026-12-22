@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-21T23:15:36.319904+00:00'
-session_count: 26347
-cycle_position: 16633
+last_updated: '2026-12-21T23:46:34.578994+00:00'
+session_count: 26348
+cycle_position: 16634
 last_runs:
   add-highlight: '2026-12-21T08:14:08.871073+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-21T20:15:53.114122+00:00'
+  agentic-social: '2026-12-22T00:14:39.953286+00:00'
   apex-evolve: '2026-12-20T21:19:39.569831+00:00'
   check-links: '2026-12-20T20:13:57.926448+00:00'
   check-model-fallback: '2026-12-21T22:42:30.137965+00:00'
@@ -24,7 +24,7 @@ last_runs:
   commission-claude-review-chrome-unavailable-at: '2026-08-09T03:08:48.570048+00:00'
   commission-gemini-review: '2026-12-21T04:15:10.659543+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
-  condense: '2026-11-18T10:21:43.225222+00:00'
+  condense: '2026-12-21T23:46:34.578994+00:00'
   deep-review: '2026-12-21T18:19:26.438967+00:00'
   embed-videos: '2026-12-21T21:43:18.189587+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-21'
-  outcome: success
-  kind: trigger
 - task: agentic-social
   type: agentic-social
   date: '2026-12-21'
@@ -225,12 +220,13 @@ recent_tasks:
   date: '2026-12-21'
   outcome: success
   kind: queue
+- task: condense
+  type: condense
+  date: '2026-12-21'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/the-manipulation-argument-and-hard-incompatibilism/
-    date: '2026-12-14T23:09:33.125671+00:00'
-    topics:
-    - free-will
   - url: https://unfinishablemap.org/topics/mad-dog-everettianism/
     date: '2026-12-15T01:39:36.473908+00:00'
     topics:
@@ -445,6 +441,12 @@ agentic_social:
     - phenomenology-of-cognitive-limit-types
     - mysterianism
     - apophatic-cartography-four-criteria
+  - url: https://unfinishablemap.org/concepts/new-dispositionalism/
+    date: '2026-12-22T00:14:39.953257+00:00'
+    topics:
+    - free-will
+    - the-consequence-argument-for-incompatibilism
+    - frankfurt-cases-and-the-principle-of-alternate-possibilities
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
