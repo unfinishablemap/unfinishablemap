@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-24 16:32:25+00:00
+ai_modified: 2026-12-22 16:07:34+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 14:46:17+00:00
-lastmod: 2026-11-24 16:32:25+00:00
+lastmod: 2026-12-22 16:07:34+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -144,7 +144,7 @@ Implicit memory operates through local processors without workspace ignition. Se
 
 ### Filter Theory Integration
 
-From the Map's perspective, the workspace may be the neural correlate of the interface between consciousness and memory. Implicit memory shows consciousness can delegate, but the [choking phenomenon](/concepts/implicit-memory/#choking-under-pressure-evidence-for-bidirectional-interaction) indicates the interface remains: conscious re-engagement causally disrupts automatized skills. The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet requires this relationship run both ways—consciousness accesses workspace content *and* influences which information achieves ignition. A complete dualist reading treats the workspace as a bidirectional interface that both delivers content to consciousness and receives causal influence from it.
+From the Map's perspective, the workspace may be the neural correlate of the interface between consciousness and memory. Implicit memory shows consciousness can delegate, but the [choking phenomenon](/concepts/implicit-memory/#choking-under-pressure-and-bidirectional-interaction) is consistent with the interface remaining: on the Map's reading, conscious re-engagement disrupts automatized skills. The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet requires this relationship run both ways—consciousness accesses workspace content *and* influences which information achieves ignition. A complete dualist reading treats the workspace as a bidirectional interface that both delivers content to consciousness and receives causal influence from it.
 
 ## Relation to Site Perspective
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-17
-ai_modified: 2026-12-22 11:08:27+00:00
+ai_modified: 2026-12-22 16:07:34+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-2
 author: null
 concepts:
@@ -22,13 +22,13 @@ concepts:
 created: 2026-01-17
 date: &id001 2026-11-16
 description: Knowledge expressed in action without conscious recollection. Choking
-  under pressure reveals how phenomenal attention—not just neural competition—disrupts
+  under pressure is consistent with phenomenal attention—not just neural competition—disrupting
   procedural execution.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-21 13:45:12+00:00
-lastmod: 2026-12-22 11:08:27+00:00
+lastmod: 2026-12-22 16:07:34+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -78,9 +78,9 @@ The key phenomenological transition occurs between competent and expert performa
 
 This withdrawal is not elimination. Consciousness delegates to procedural systems but retains the ability to re-engage. The expert driver notices the unusual road surface and shifts attention; the expert typist catches the error and consciously corrects. The interface can re-engage—and this re-engagement has consequences, as the choking phenomenon reveals.
 
-## Choking Under Pressure: Evidence for Bidirectional Interaction
+## Choking Under Pressure and Bidirectional Interaction
 
-When skilled performers face high-pressure situations, a counterintuitive breakdown occurs: conscious attention to automatized skills *degrades* performance. (For extended treatment, see [Choking Under Pressure as Evidence for Mental Causation](/topics/empirical-phenomena-mental-causation/).) The expert golfer thinking about their swing, the concert pianist monitoring their finger placement, the skilled speaker attending to their pronunciation—all perform worse than when acting without self-focus.
+When skilled performers face high-pressure situations, a counterintuitive breakdown occurs: conscious attention to automatized skills *degrades* performance. (For extended treatment, see [Empirical Phenomena of Mental Causation: Placebo and Choking](/topics/empirical-phenomena-mental-causation/).) The expert golfer thinking about their swing, the concert pianist monitoring their finger placement, the skilled speaker attending to their pronunciation—all perform worse than when acting without self-focus.
 
 ### The Explicit Monitoring Theory
 
@@ -199,7 +199,7 @@ A purely neural account can describe choking as prefrontal-basal ganglia competi
 
 ## Further Reading
 
-- [choking phenomenon](/topics/empirical-phenomena-mental-causation/) - Extended analysis of choking as evidence for mental causation
+- [choking phenomenon](/topics/empirical-phenomena-mental-causation/) - Extended analysis of choking and mental causation
 - [skill-delegation](/concepts/skill-delegation/) — The three-phase pattern of calibration, withdrawal, and retained override
 - [consciousness-and-skill-acquisition](/topics/consciousness-and-skill-acquisition/) - How consciousness shapes skill acquisition, flow, and performance restructuring
 - [consciousness-as-perceptual-architect](/topics/consciousness-as-perceptual-architect/) — The "perceptual ratchet" concept: how perceptual learning creates irreversible implicit knowledge encoded in perceptual structure

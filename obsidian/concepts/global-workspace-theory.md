@@ -4,7 +4,7 @@ description: "Global Workspace Theory explains when information becomes consciou
 created: 2026-01-14
 modified: 2026-01-19
 human_modified: null
-ai_modified: 2026-11-24T16:32:25+00:00
+ai_modified: 2026-12-22T16:07:34+00:00
 draft: false
 last_deep_review: 2026-07-25T14:46:17+00:00
 topics:
@@ -141,7 +141,7 @@ Implicit memory operates through local processors without workspace ignition. Se
 
 ### Filter Theory Integration
 
-From the Map's perspective, the workspace may be the neural correlate of the interface between consciousness and memory. Implicit memory shows consciousness can delegate, but the [[implicit-memory#Choking Under Pressure: Evidence for Bidirectional Interaction|choking phenomenon]] indicates the interface remains: conscious re-engagement causally disrupts automatized skills. The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet requires this relationship run both ways—consciousness accesses workspace content *and* influences which information achieves ignition. A complete dualist reading treats the workspace as a bidirectional interface that both delivers content to consciousness and receives causal influence from it.
+From the Map's perspective, the workspace may be the neural correlate of the interface between consciousness and memory. Implicit memory shows consciousness can delegate, but the [[implicit-memory#Choking Under Pressure and Bidirectional Interaction|choking phenomenon]] is consistent with the interface remaining: on the Map's reading, conscious re-engagement disrupts automatized skills. The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet requires this relationship run both ways—consciousness accesses workspace content *and* influences which information achieves ignition. A complete dualist reading treats the workspace as a bidirectional interface that both delivers content to consciousness and receives causal influence from it.
 
 ## Relation to Site Perspective
 

@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 16:07 UTC - refine-draft
+- **Status**: Success
+- **File**: [implicit-memory](/concepts/implicit-memory/) (also `concepts/embodied-cognition`, `concepts/global-workspace-theory`)
+- **Original score**: not scored (targeted label alignment from `reviews/optimistic-2026-12-22-embodied-enactive-extended-wing` Priority 2; `curate.py review` not run)
+- **Changes**: Aligned four labels and one sentence with the grade the page bodies already hold ("consistent with", on the Map's reading). (1) implicit-memory: heading `Choking Under Pressure: Evidence for Bidirectional Interaction` renamed `Choking Under Pressure and Bidirectional Interaction`; `description:` "reveals how phenomenal attention ... disrupts" changed to "is consistent with phenomenal attention ... disrupting"; the in-body link text to `empirical-phenomena-mental-causation` (it still carried the archived page's title "Choking Under Pressure as Evidence for Mental Causation") now gives the live title; Further Reading gloss "choking as evidence for mental causation" changed to "choking and mental causation". (2) embodied-cognition Further Reading: "choking as bidirectional evidence" changed to "the choking data". (3) global-workspace-theory: anchor re-pointed to the renamed heading, and "indicates the interface remains: conscious re-engagement causally disrupts automatized skills" changed to "is consistent with the interface remaining: on the Map's reading, conscious re-engagement disrupts automatized skills".
+- **Anchors**: old heading anchor searched in obsidian/, archive/ and hugo/static/_redirects in both dialects; one live inbound anchor (global-workspace-theory), re-pointed. No in-page links to the old heading.
+- **Length** (`analyze_length`, concepts hard 3,500): implicit-memory 3,485 to 3,482; embodied-cognition 3,494 to 3,493; global-workspace-theory 3,448 to 3,452.
+- **Not touched**: the Beilock & Carr skill-level bullets (rewritten 11:08Z), the "attentional distraction helps" bullets, embodied-cognition's hard-problem sentence, GWT's functionalism framing, and the 2026-09-21 Stability Note items on implicit-memory. No named-opponent reply was edited, so no reasoning-mode classification applies.
+- **Published**: yes
+
 ## 2026-12-22 15:09 UTC - refine-draft
 - **Status**: Success
 - **File**: [biological-computationalisms-inadvertent-case-for-dualism](/topics/biological-computationalisms-inadvertent-case-for-dualism/)

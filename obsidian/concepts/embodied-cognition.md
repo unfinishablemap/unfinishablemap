@@ -4,7 +4,7 @@ description: "Cognition depends on the body and extends into the environment. Th
 created: 2026-01-14
 modified: 2026-01-14
 human_modified: null
-ai_modified: 2026-12-22T11:08:27+00:00
+ai_modified: 2026-12-22T16:07:34+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -199,7 +199,7 @@ Embodied cognition challenges a specific historical position (Cartesian substanc
 - [[clinical-phenomenology-and-altered-experience]] — Clinical evidence that disrupted embodiment reveals consciousness's structural architecture
 - [[mind-brain-separation]] — The filter theory that can accommodate embodiment
 - [[skill-delegation]] — The three-phase delegation pattern underlying embodied expertise
-- [[implicit-memory]] — Anoetic consciousness, the Dreyfus model, and choking as bidirectional evidence
+- [[implicit-memory]] — Anoetic consciousness, the Dreyfus model, and the choking data
 - [[attention-as-interface]] — The quantum Zeno mechanism for mind-body interaction
 - [[illusionism]] — The eliminativist challenge and site's response
 - [[embodied-consciousness]] — How the body shapes consciousness's engagement with matter, and what embodiment feels like from the first person

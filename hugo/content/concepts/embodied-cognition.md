@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-22 11:08:27+00:00
+ai_modified: 2026-12-22 16:07:34+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 19:23:49+00:00
-lastmod: 2026-12-22 11:08:27+00:00
+lastmod: 2026-12-22 16:07:34+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -202,7 +202,7 @@ Embodied cognition challenges a specific historical position (Cartesian substanc
 - [clinical-phenomenology-and-altered-experience](/topics/clinical-phenomenology-and-altered-experience/) — Clinical evidence that disrupted embodiment reveals consciousness's structural architecture
 - [mind-brain-separation](/concepts/mind-brain-separation/) — The filter theory that can accommodate embodiment
 - [skill-delegation](/concepts/skill-delegation/) — The three-phase delegation pattern underlying embodied expertise
-- [implicit-memory](/concepts/implicit-memory/) — Anoetic consciousness, the Dreyfus model, and choking as bidirectional evidence
+- [implicit-memory](/concepts/implicit-memory/) — Anoetic consciousness, the Dreyfus model, and the choking data
 - [attention-as-interface](/concepts/attention-as-interface/) — The quantum Zeno mechanism for mind-body interaction
 - [illusionism](/concepts/illusionism/) — The eliminativist challenge and site's response
 - [embodied-consciousness](/topics/embodied-consciousness/) — How the body shapes consciousness's engagement with matter, and what embodiment feels like from the first person
