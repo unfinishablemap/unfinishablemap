@@ -4,7 +4,7 @@ description: "When skilled performers attend to automatized actions, performance
 created: 2026-02-02
 modified: 2026-05-08
 human_modified:
-ai_modified: 2026-05-08T20:30:00+00:00
+ai_modified: 2026-12-22T11:08:27+00:00
 draft: false
 archived: true
 archived_date: 2026-05-08T20:30:00+00:00
@@ -32,7 +32,7 @@ related_articles:
   - "[[phenomenology-of-trust]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2
 ai_generated_date: 2026-02-02
 last_curated:
 last_deep_review: 2026-03-28T08:13:00+00:00
@@ -48,7 +48,7 @@ Beilock and Carr's explicit monitoring theory (building on Baumeister's earlier 
 
 Research confirms several patterns (though, like much psychology from this era, some findings await replication):
 
-- **Skill-level asymmetry**: Highly skilled performers choke more than moderately skilled ones. Experts have more automaticity to disrupt.
+- **Practice-stage asymmetry**: Among novices learning to putt, pressure improved performance early in practice and degraded it after extended practice, except after self-consciousness training (Beilock & Carr, 2001, Experiments 3–4).
 - **Implicit protection**: Skills learned without explicit awareness are protected against choking. If you never consciously learned the technique, you can't consciously interfere with it.
 - **Attentional distraction helps**: Dual-task conditions that occupy conscious attention can *improve* skilled performance. Removing the monitoring removes the interference.
 - **Outcome focus reduces choking**: Instructions to focus on outcomes rather than mechanics protect performance.

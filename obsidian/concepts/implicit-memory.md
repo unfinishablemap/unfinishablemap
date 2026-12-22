@@ -4,7 +4,7 @@ description: "Knowledge expressed in action without conscious recollection. Chok
 created: 2026-01-17
 modified: 2026-11-16
 human_modified: null
-ai_modified: 2026-11-16T16:33:51+00:00
+ai_modified: 2026-12-22T11:08:27+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -82,8 +82,8 @@ When skilled performers face high-pressure situations, a counterintuitive breakd
 
 The explicit monitoring theory (developed by Beilock & Carr, building on Baumeister's earlier work on self-consciousness and choking) explains the mechanism: pressure generates anxiety, anxiety triggers self-focus, and self-focus leads to step-by-step monitoring of what should be automatic execution. The performer "reinvests" explicit control in procedures that work better without it—the term comes from Masters' (1992) reinvestment theory, a parallel account. On the Map's reading, this reinvestment involves [[attention-as-interface|willed attention]]—not mere stimulus-driven capture, but internally directed focus on one's own movements. The performer *decides* to attend to their execution, and this decision has causal consequences.
 
-Converging findings across the broader choking literature support this pattern:
-- Highly skilled performers choke more than moderately skilled ones (they have more to disrupt)
+Converging findings across the choking literature support this pattern:
+- Pressure hurt novices' putting only after extended practice; earlier it helped (Beilock & Carr, 2001)
 - Skills learned with little explicit knowledge were less likely to fail under pressure in Masters' (1992) golf-putting experiment
 - Dual-task conditions that occupy conscious attention can *improve* skilled performance by diverting it from execution monitoring (a result from the wider attentional-load literature rather than Beilock and Carr's own dual-task studies, which found training under dual-task load left subsequent choking unchanged)
 - Instructions to focus on outcomes rather than mechanics reduce choking

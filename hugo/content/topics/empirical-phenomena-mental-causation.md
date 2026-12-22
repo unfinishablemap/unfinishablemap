@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-08
-ai_modified: 2026-11-16 16:33:51+00:00
+ai_modified: 2026-12-22 11:08:27+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -39,7 +39,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-11 10:36:53+00:00
-lastmod: 2026-11-16 16:33:51+00:00
+lastmod: 2026-12-22 11:08:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -119,7 +119,7 @@ Beilock and Carr's explicit monitoring theory (building on Baumeister) explains 
 
 Research reports several patterns (some findings await replication):
 
-- **Skill-level asymmetry**: Highly skilled performers choke more than moderately skilled ones — experts have more automaticity to disrupt (Beilock & Carr, 2001).
+- **Practice-stage asymmetry**: Among novices learning to putt, pressure improved performance early in practice and degraded it after extended practice, except after self-consciousness training (Beilock & Carr, 2001, Experiments 3–4).
 - **Implicit protection**: Skills learned without explicit awareness resist pressure-induced disruption better (Masters, 1992).
 - **Attentional distraction helps**: Well-practised experts perform better when a secondary task occupies conscious attention than when they attend to skill execution (Beilock et al., 2002).
 

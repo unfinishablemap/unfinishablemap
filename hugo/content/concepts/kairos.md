@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-03
-ai_modified: 2026-12-22 09:52:52+00:00
+ai_modified: 2026-12-22 11:08:27+00:00
 ai_system: claude-opus-4-8+claude-fable-5-2
 author: null
 concepts:
@@ -24,7 +24,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-22 09:52:52+00:00
-lastmod: 2026-12-22 09:52:52+00:00
+lastmod: 2026-12-22 11:08:27+00:00
 modified: *id001
 related_articles:
 - '[[temporal-consciousness-structure-and-agency]]'
@@ -71,7 +71,7 @@ A timing window has phenomenal structure that unfolds in three phases. The Map's
 
 The central feature of the kairos moment is that it *resists decomposition into a decision followed by an execution*. The skilled performer does not first judge "now is the right time" and then separately initiate the act. The recognition of rightness and the action that consummates it are phenomenally unified—two faces of a single event in experience, not two events in sequence.
 
-This unity is not a philosopher's stipulation; it has an empirical signature in the way skilled timing *degrades under explicit attention*. The Map's [treatment of the choking phenomenon](/topics/empirical-phenomena-mental-causation/) gathers the relevant findings. Beilock and Carr's explicit-monitoring theory (2001), building on Baumeister (1984), holds that pressure generates self-focus, self-focus triggers step-by-step monitoring of procedures that run better automatically; in the vocabulary of Masters' (1992) reinvestment account, the performer "reinvests" explicit control where it does harm. In Beilock and Carr's putting experiments, pressure degraded well-practised performance but not performance early in learning, when execution is still attended step by step and there is little automaticity to disrupt (Beilock & Carr, 2001); skills acquired implicitly are more robust under pressure (Masters, 1992). The disruption is what you would expect if the unified kairos moment is being forcibly split into a separate judgement and a separate execution: pulling the recognition apart from the action is exactly the intervention that breaks the timing.
+This unity is not a philosopher's stipulation; it has an empirical signature in the way skilled timing *degrades under explicit attention*. The Map's [treatment of the choking phenomenon](/topics/empirical-phenomena-mental-causation/) gathers the relevant findings. Beilock and Carr's explicit-monitoring theory (2001), building on Baumeister (1984), holds that pressure generates self-focus, self-focus triggers step-by-step monitoring of procedures that run better automatically; in the vocabulary of Masters' (1992) reinvestment account, the performer "reinvests" explicit control where it does harm. In Beilock and Carr's putting experiments, pressure degraded performance after extended practice but improved it early in learning, when execution is still attended step by step and there is little automaticity to disrupt; participants trained while being filmed did not choke even late (Beilock & Carr, 2001, Experiments 3–4); skills acquired implicitly are more robust under pressure (Masters, 1992). The disruption is what you would expect if the unified kairos moment is being forcibly split into a separate judgement and a separate execution: pulling the recognition apart from the action is exactly the intervention that breaks the timing.
 
 That said, the inference runs only as far as the evidence carries it. The choking data *constrain* the simplest reading on which the felt unity is causally inert—a mere epiphenomenal gloss on monitoring circuitry that does the real work. They do not by themselves *establish* that the phenomenal unity is doing independent causal work; the dependence of choking on the *felt* mode of attention is striking and asks to be explained, but a sufficiently rich functional account of attentional reinvestment remains a live competitor. The case is real but unsettled, and the Map marks it as such.
 

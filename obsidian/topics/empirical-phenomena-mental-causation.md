@@ -4,7 +4,7 @@ description: "Placebo effects and the choking phenomenon form a two-sided empiri
 created: 2026-02-02
 modified: 2026-11-16
 human_modified:
-ai_modified: 2026-11-16T16:33:51+00:00
+ai_modified: 2026-12-22T11:08:27+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -114,7 +114,7 @@ Beilock and Carr's explicit monitoring theory (building on Baumeister) explains 
 
 Research reports several patterns (some findings await replication):
 
-- **Skill-level asymmetry**: Highly skilled performers choke more than moderately skilled ones — experts have more automaticity to disrupt (Beilock & Carr, 2001).
+- **Practice-stage asymmetry**: Among novices learning to putt, pressure improved performance early in practice and degraded it after extended practice, except after self-consciousness training (Beilock & Carr, 2001, Experiments 3–4).
 - **Implicit protection**: Skills learned without explicit awareness resist pressure-induced disruption better (Masters, 1992).
 - **Attentional distraction helps**: Well-practised experts perform better when a secondary task occupies conscious attention than when they attend to skill execution (Beilock et al., 2002).
 

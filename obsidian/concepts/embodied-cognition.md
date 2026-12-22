@@ -4,7 +4,7 @@ description: "Cognition depends on the body and extends into the environment. Th
 created: 2026-01-14
 modified: 2026-01-14
 human_modified: null
-ai_modified: 2026-12-13T00:41:59+00:00
+ai_modified: 2026-12-22T11:08:27+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -42,7 +42,7 @@ related_articles:
   - "[[feminist-phenomenology-and-embodied-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-26T19:23:49+00:00
@@ -92,7 +92,7 @@ When skilled performers face high-pressure situations, conscious attention to au
 
 The *explicit monitoring theory* (Beilock and Carr, 2001; building on Baumeister's 1984 self-focus model) explains the mechanism: pressure generates anxiety, anxiety triggers self-focus, and self-focus leads to step-by-step monitoring of what should be automatic execution. The performer "reinvests" explicit control in procedures that work better without it (Masters, 1992). Research has found:
 
-- Some studies find highly skilled performers choke more than moderately skilled ones (they have more to disrupt)
+- Pressure harmed novices' putting only after extended practice; early in learning it helped (Beilock and Carr, 2001)
 - Skills learned without explicit awareness appear protected against choking—the implicit-learning prediction of Masters' (1992) reinvestment account
 - Some studies find that dual-task conditions occupying conscious attention can *improve* skilled performance
 - Instructions to focus on outcomes rather than mechanics reduce choking

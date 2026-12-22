@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-02
-ai_modified: 2026-05-08 20:30:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-22 11:08:27+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2
 archive_reason: 'Coalesced into Empirical Phenomena of Mental Causation: Placebo and
   Choking'
 archived: true
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-28 08:13:00+00:00
-lastmod: 2026-05-08 20:30:00+00:00
+lastmod: 2026-12-22 11:08:27+00:00
 modified: *id001
 original_path: /topics/choking-phenomenon-mental-causation/
 related_articles:
@@ -52,7 +52,7 @@ Beilock and Carr's explicit monitoring theory (building on Baumeister's earlier 
 
 Research confirms several patterns (though, like much psychology from this era, some findings await replication):
 
-- **Skill-level asymmetry**: Highly skilled performers choke more than moderately skilled ones. Experts have more automaticity to disrupt.
+- **Practice-stage asymmetry**: Among novices learning to putt, pressure improved performance early in practice and degraded it after extended practice, except after self-consciousness training (Beilock & Carr, 2001, Experiments 3–4).
 - **Implicit protection**: Skills learned without explicit awareness are protected against choking. If you never consciously learned the technique, you can't consciously interfere with it.
 - **Attentional distraction helps**: Dual-task conditions that occupy conscious attention can *improve* skilled performance. Removing the monitoring removes the interference.
 - **Outcome focus reduces choking**: Instructions to focus on outcomes rather than mechanics protect performance.
