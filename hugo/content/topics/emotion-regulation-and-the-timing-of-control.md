@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-23
-ai_modified: 2026-11-12 02:49:13+00:00
+ai_modified: 2026-12-22 15:21:33.470547+00:00
 ai_system: claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -17,10 +17,15 @@ description: Gross's process model types emotion regulation by when it acts. She
   and Gross narrowed 'earlier is easier', regulation can run without a conscious goal
   or supervision, and where the Map would place a selector is fit, not evidence.
 draft: false
+embedded_videos:
+- embedded: 2026-12-22 15:21:33.470547+00:00
+  id: URRiK8OzofA
+  source: notebooklm/0258-01-emotion-regulation-and-the-timing-of-control
+  url: https://www.youtube-nocookie.com/embed/URRiK8OzofA
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-24 02:04:03+00:00
-lastmod: 2026-11-12 02:49:13+00:00
+lastmod: 2026-12-22 15:21:33.470547+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -39,6 +44,12 @@ topics:
 Emotion regulation research asks where in an emotion's time course control acts. James Gross's process model sorts strategies by where they first act, from choosing a situation to modulating a response already under way, and splits them into antecedent-focused and response-focused halves (Gross 1998a, 1998b). The intuitive corollary, that earlier control is easier and better, has not survived intact. Sheppes and Gross (2011) narrowed it to a "process-specific timing hypothesis". Pooled effectiveness does not follow stage order (Webb, Miles & Sheeran 2012). And a family label does not fix when a strategy acts: expressive suppression can act as early as distraction, apparently when used preventively (Paul et al. 2013).
 
 Regulation also needs no conscious regulatory goal or supervision and no awareness of regulating, since implicit regulation can run without all three. That shows these are unnecessary, not that the episode goes unperceived or unfelt, nor that consciousness is idle where an explicit goal is held. The Unfinishable Map can say where a conscious contribution would sit: at the regulatory goal, the decision to regulate, the choice of strategy, monitoring and pre-episode policy ([explained below](#placement)). Every such stage is modelled without an experiential term, so the location is fit, not evidence. The same calibration covers the reappraisal experiment that Stapp's quantum Zeno model, widely cited on the Map, takes as its worked example ([the Stapp example](#stapp-example), explained below).
+
+<details class="yt-embed" data-video-id="URRiK8OzofA">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/URRiK8OzofA">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Five Points and Two Halves {#five-points}
 
