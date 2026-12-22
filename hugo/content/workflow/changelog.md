@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 12:25 UTC - coalesce
+- **Status**: Abandoned (no pair passed the screens; nothing merged, archived or edited)
+- **Pool**: 863 articles; 618 named by an open task, 51 deep-reviewed in the last 14 days, 19 edited today; 235 eligible (27,495 pairs), ranked by TF-IDF cosine over bodies and judged on paragraph matches.
+- **Closest pairs**: `topics/completeness-in-physics-under-dualism` + `concepts/physical-completeness` (about 800 duplicated words of 6,640; an honest merge is about 5,800 against a 4,000 hard threshold); `topics/metaproblem-of-consciousness-under-dualism` + `concepts/meta-problem-of-consciousness` (7,345 combined; about 5,700 after removing matched paragraphs). Six further pairs were distinct in role or over length.
+- **Finding**: the pool is length-bound as well as role-bound; the best pair would need about 1,800 words of unique content cut, which is a condense, not a coalesce.
+- **Section counts** (`count_section_files`): topics 370/370, concepts 370/370, voids 124/125, positions 29/90.
+- **Follow-up**: P3 refine-draft minted for the near-verbatim tenet paragraphs shared by the completeness pair.
+
 ## 2026-12-22 12:09 UTC - refine-draft
 - **Status**: Success
 - **File**: [reflexive-methodology](/concepts/reflexive-methodology/) (plus [dualism](/concepts/dualism/))
