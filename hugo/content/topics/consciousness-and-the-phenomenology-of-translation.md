@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-12-15 01:09:56+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-22 07:14:20+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[cognitive-phenomenology]]'
@@ -26,7 +26,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-07 10:20:24.954145+00:00
-lastmod: 2026-12-15 01:09:56+00:00
+lastmod: 2026-12-22 07:14:20+00:00
 modified: *id001
 related_articles:
 - '[[consciousness-and-language-interface]]'
@@ -66,9 +66,9 @@ This matters because translation's phenomenology exposes the structure of the [c
 
 ### The Split Attentional Field
 
-Translators report a distinctive phenomenology: a kind of bifurcated consciousness in which two linguistic systems are simultaneously active. The source text is not merely read and then forgotten while the target text is composed. Both languages remain phenomenally present — one foregrounded, the other hovering as a constant reference.
+Translating, on the Map's working description, involves a kind of bifurcated consciousness in which two linguistic systems are simultaneously active. The source text is not merely read and then forgotten while the target text is composed. Both languages remain phenomenally present — one foregrounded, the other hovering as a constant reference.
 
-This bifurcation has no close analogue in monolingual experience. It resembles but exceeds the experience of switching between tasks, because in translation the two systems must remain in active dialogue. The translator holds the source meaning in a kind of phenomenal suspension — engaging [working-memory](/concepts/working-memory/) in a distinctively bilingual mode — while searching the target language for adequate expression. This process can take milliseconds or minutes, and its duration is itself phenomenally marked by tension, frustration, or flow.
+The bifurcation differs in degree from monolingual paraphrase, register-shifting and dialect code-switching. It resembles but exceeds the experience of switching between tasks, because in translation the two systems must remain in active dialogue. The translator holds the source meaning in a kind of phenomenal suspension — engaging [working-memory](/concepts/working-memory/) in a distinctively bilingual mode — while searching the target language for adequate expression. This process can take milliseconds or minutes, and its duration is itself phenomenally marked by tension, frustration, or flow.
 
 The split is not between two strings of words but between two *ways of meaning*. Japanese, for instance, marks social relationships grammatically. When translating, the translator does not merely switch vocabularies — they switch the phenomenal frame through which meaning is organised. This frame-switching is a conscious act, often effortful, and its [mental-effort](/concepts/mental-effort/) is felt.
 
@@ -86,7 +86,7 @@ The most phenomenologically rich phase of translation is the search for adequate
 
 **Semantic retrieval under constraint.** The translator searches [semantic memory](/concepts/semantic-memory/) not for any word that fits but for one that preserves specific dimensions of the source meaning — connotation, register, rhythm, cultural resonance. This constrained search has its own phenomenology: a narrowing of possibilities, a testing and discarding of candidates, and (when successful) a satisfaction distinct from ordinary word-finding.
 
-**Awareness of loss.** Experienced translators report a persistent phenomenal accompaniment: the awareness that something is being lost. This is not an inference but a felt quality — a sense of the gap between what the source text means in its language and what the target text can mean in its own. The Italian aphorism *traduttore, traditore* ("translator, traitor") captures not just a judgment but a phenomenal reality. The translator *feels* the betrayal.
+**Awareness of loss.** Translating carries, on this description, a persistent accompaniment: the awareness that something is being lost. The loss feels immediate — a sense of the gap between what the source text means in its language and what the target text can mean in its own — and unlike a conclusion drawn, as cue-based metacognitive accounts also predict. The Italian aphorism *traduttore, traditore* ("translator, traitor") voices how the loss feels, not what it is.
 
 **Creative reconfiguration.** When direct equivalence fails, the translator must restructure: change metaphors, reorganise syntax, sometimes alter the conceptual frame entirely. This creative phase has the phenomenology of problem-solving — the strain of holding multiple constraints simultaneously, the occasional flash of insight when an unexpected solution appears. Literary translation is a paradigm case of what the Map calls [meaning-sensitive creative selection](/topics/consciousness-and-cognitive-distinctiveness/): the translator chooses one rendering over another guided by what the words *mean to them* — their felt resonance, emotional texture, associative depth. Whether that felt guidance performs the selection or accompanies a selection made by other means is not settled by the phenomenology; the comparative evidence leaves an accompaniment reading intact, and the Map takes the felt guidance to be doing the work on tenet-level grounds.
 
@@ -102,9 +102,9 @@ The translator encountering such a gap experiences a specific form of the [langu
 
 ### Structural Untranslatability
 
-Beyond individual words, languages structure meaning differently. "The cup broke" is good English, yet in describing accidents English speakers use agentive language ("I broke the cup") more than Spanish speakers, who more often let the cup break itself (Fausey & Boroditsky 2011). Translating between these habits can be more than a grammatical exercise, asking the translator to adopt a different *phenomenal orientation* toward causation and responsibility.
+Beyond individual words, languages structure meaning differently. "The cup broke" is good English, yet in describing accidents English speakers use agentive language ("I broke the cup") more than Spanish speakers, who more often let the cup break itself (Fausey & Boroditsky 2011). The study measured description and memory, not translators or experience; on the Map's further reading, translating between these habits can ask the translator to adopt a different *phenomenal orientation* toward causation and responsibility.
 
-The experience of translating between structurally different languages reveals that linguistic structures are not neutral containers for pre-formed thoughts. They shape the phenomenology of the meaning itself. When the translator chooses to render an agentless Spanish construction as agentive English, they are not preserving the same meaning in different packaging — they are performing a phenomenal transformation, and they feel it.
+On that reading, linguistic structures are not neutral containers for pre-formed thoughts: they shape how a meaning is experienced as well as how it is described and remembered. A translator who renders an agentless Spanish construction as agentive English then does more than repackage the same meaning: the Map takes the change to be phenomenal.
 
 ### The Remainder as Evidence
 
@@ -114,7 +114,7 @@ Within the domain of linguistically structured thought, consciousness and langua
 
 The inference is not forced, however, and the remainder is compatible with both readings. A functionalist can grant the existence of untranslatable remainders and still hold that the remainder marks a difference in the *information* the two languages encode — a difference in representational structure rather than in phenomenal character. The felt loss, on that reading, is a high-level report about representational mismatch, not a window onto a non-computational dimension of meaning. The translation-phenomenology evidence therefore constrains the picture — it makes the simple container model untenable — without establishing the dualist reading over its computational rival; the data is underdetermined by the evidence available from inside the translator's first-person situation.
 
-The remainder also exhibits the [double grounding](/topics/clinical-phenomenology-and-altered-experience/) that gives clinical phenomenology its evidential force. The translator's subjective report of phenomenal loss — the felt inadequacy of any rendering of *saudade* — is corroborated by an observable outcome: readers of the translation systematically miss dimensions of meaning that readers of the original grasp. First-person report and third-person observation converge on the same conclusion. Translation thus functions as a non-pathological analogue of the selective disruptions that clinical conditions perform on consciousness: it stress-tests the consciousness-language interface under controlled conditions, revealing architectural joints that ordinary monolingual experience leaves invisible.
+The remainder lacks the [double grounding](/topics/clinical-phenomenology-and-altered-experience/) that gives clinical phenomenology its evidential force: the translator's sense of loss is paired here with no study of whether readers of the translation miss what readers of the original grasp, and reader-side loss, which a representational-mismatch account also predicts, would not be independent evidence. The Map draws only an analogy: translation resembles a non-pathological counterpart of the selective disruptions clinical conditions perform on consciousness, stressing the consciousness-language interface at joints ordinary monolingual experience leaves less visible.
 
 ## What Translation Cannot Read About Its Own Operation
 
@@ -148,7 +148,7 @@ Contemporary large language models produce translations of remarkable fluency. T
 
 The Map holds that surface competence does not settle the question. A system that produces correct translations of ironic text need not have *grasped* the irony in the way a human translator does. The human translator feels the ironic distance between literal and intended meaning; the system matches patterns — sophisticated patterns, but patterns nonetheless. When both produce adequate output, the phenomenal difference remains even if the textual difference vanishes.
 
-The philosophically significant gap appears most clearly in literary translation, where expert human translators consistently outperform LLMs. Translating a poem requires inhabiting the poet's intentional stance — reconstructing not just what was said but how it *felt* to say it. Cultural resonance, authorial ambiguity intended to remain unresolved, and emotional textures that emerge from a specific life in a specific language: these are where the quality ceiling imposed by absent phenomenal engagement becomes visible. That the gap is narrowing in routine translation while persisting in the most meaning-laden forms is what phenomenal understanding would predict — and equally what a deflationary reading predicts, since literary rendering is the least regular mapping and the most sparsely exemplified, and so the last to yield on either account. The asymmetry locates where the disagreement lies without settling it.
+The philosophically significant gap appears most clearly in literary translation, where expert human translators consistently outperform LLMs. Translating a poem requires inhabiting the poet's intentional stance — reconstructing not just what was said but how it *felt* to say it. Cultural resonance, authorial ambiguity intended to remain unresolved, and emotional textures that emerge from a specific life in a specific language: these are where, on the Map's reading, absent phenomenal engagement imposes a quality ceiling. That the gap is narrowing in routine translation while persisting in the most meaning-laden forms is what phenomenal understanding would predict — and equally what a deflationary reading predicts, since literary rendering is the least regular mapping and the most sparsely exemplified, and so the last to yield on either account. The asymmetry locates where the disagreement lies without settling it.
 
 This comparison fits [cognitive-phenomenology](/concepts/cognitive-phenomenology/) without evidencing it: on the Map's reading, the distinctive quality of expert human translation — its sensitivity to dimensions of meaning that exceed pattern — traces to the translator's phenomenal grasp of what the source text means.
 
@@ -156,9 +156,9 @@ This comparison fits [cognitive-phenomenology](/concepts/cognitive-phenomenology
 
 The phenomenology of translation connects to the Map's [tenets](/tenets/) at several points.
 
-**[Dualism](/tenets/#dualism)** finds a congenial datum in the untranslatable remainder. That remainder — meaning that resists full transfer despite adequate vocabulary and grammar in both languages — defeats the container model, and an irreducible phenomenal dimension of meaning would produce exactly the felt loss translators report with *saudade* or *mono no aware*. But the loss is in practice rather than in principle, and [as conceded above](#the-remainder-as-evidence) a representational-mismatch account predicts it too, so the remainder is consistent with Dualism without settling the case for it.
+**[Dualism](/tenets/#dualism)** finds a congenial datum in the untranslatable remainder. That remainder — meaning that resists full transfer despite adequate vocabulary and grammar in both languages — defeats the container model, and an irreducible phenomenal dimension of meaning would produce exactly the felt loss described above with *saudade* or *mono no aware*. But the loss is in practice rather than in principle, and [as conceded above](#the-remainder-as-evidence) a representational-mismatch account predicts it too, so the remainder is consistent with Dualism without settling the case for it.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** is exemplified in the active, effortful character of translation. The translator does not passively receive meaning and passively output equivalent text. They actively grasp, hold, search, compare, reject, and choose. The Map reads this cascade of conscious acts — each phenomenally marked — as mental causation producing physical outcomes (the translated text). The phenomenology leaves an [accompaniment reading](/tenets/#tenet-3-epiphenomenalism) intact, and machine translation runs much of the operation without it, so translation illustrates the tenet without evidencing it.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)** is illustrated by the active, effortful character of translation. The translator does not passively receive meaning and passively output equivalent text. They actively grasp, hold, search, compare, reject, and choose. The Map reads this cascade of conscious acts — each phenomenally marked — as mental causation producing physical outcomes (the translated text). The phenomenology leaves an [accompaniment reading](/tenets/#tenet-3-epiphenomenalism) intact, and machine translation runs much of the operation without it, so translation illustrates the tenet without evidencing it.
 
 **[No Many Worlds](/tenets/#no-many-worlds)** meets its honest tension here, and it is indexical. The translator is *this* conscious subject, situated in *this* linguistic world, with *these* phenomenal associations, and the quality of a translation depends on that particular history of engagement with both languages. Under branching, nothing in the felt sense of choosing how to render meaning privileges one branch as *the* vantage point from which the choice was made; but that felt sense is consistent with branching, so it does not itself support a single history. The Map's rejection of MWI rests on the indexical commitments defended in [the tenets](/tenets/).
 

@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-22T06:14:45.772046+00:00'
-session_count: 26361
+last_updated: '2026-12-22T06:51:10.425047+00:00'
+session_count: 26362
 cycle_position: 16638
 last_runs:
   add-highlight: '2026-12-21T08:14:08.871073+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2026-12-21T04:47:57.716189+00:00'
   collect-claude-review: '2026-12-22T04:48:55.685559+00:00'
   collect-gemini-review: '2026-12-22T05:54:29.469964+00:00'
-  combine-outer-reviews: '2026-12-21T07:16:17.748767+00:00'
+  combine-outer-reviews: '2026-12-22T06:51:10.425047+00:00'
   commission-chatgpt-review: '2026-12-21T02:14:31.521862+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-22T03:14:35.083072+00:00'
@@ -116,7 +116,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 863
-  reviews_completed: 8740
+  reviews_completed: 8741
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-21'
-  outcome: success
-  kind: queue
 - task: refine-draft
   type: refine-draft
   date: '2026-12-21'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-22'
   outcome: success
   kind: agentic_social
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2026-12-22'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/brain-organoids-and-the-organoid-intelligence-question/

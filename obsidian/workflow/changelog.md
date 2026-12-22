@@ -4,6 +4,17 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 07:14 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-phenomenology-of-translation]]
+- **Task**: P1 calibration pass from the 2026-12-22 outer reviews (claude-fable-5-2, gemini-4-neon); first of six pending tasks on this article. Order-independent check run first: all five sibling markers present before and after (siblings unrun, their OLD strings left standing).
+- **Original score**: not scored (targeted review-driven pass; `curate.py review` not run)
+- **Length**: 3,571 before, 3,570 after by `analyze_length` (net -1; budget net 0 or less).
+- **Changes**: (1) removed the unsourced reader-side "corroborated by an observable outcome" claim and the "First-person report and third-person observation converge" sentence; the paragraph now says the remainder lacks double grounding, that no reader study is paired with the translator's sense of loss here, and that reader-side loss would not be independent evidence because a representational-mismatch account predicts it too. Guerberof-Arenas & Toral 2024 not added (default taken). (2) dropped "under controlled conditions"; the clinical parallel is now an analogy the Map draws ("leaves invisible" -> "leaves less visible"). (3)+(9) Fausey & Boroditsky paragraph: added that the study measured description and memory, not translators or experience; "phenomenal orientation" and the reworded "shape the phenomenology of the meaning itself" are marked as the Map's reading; "and they feel it" removed. (4) "quality ceiling" clause re-marked "on the Map's reading"; closing concession untouched. (5) "is exemplified in" -> "is illustrated by". (6)+(10) the banned-construct sentence "This is not an inference but a felt quality" rephrased to describe how the loss feels, with a clause noting cue-based metacognitive accounts predict the same feel; the aphorism now "voices how the loss feels, not what it is"; the trailing "The translator *feels* the betrayal" cut as restating the unhedged claim. (7) both "translators report" sentences rephrased to the Map's own description (no source verified, none invented); a third uncited "felt loss translators report" in the Dualism paragraph changed to "described above". (8) "no close analogue in monolingual experience" -> differs in degree from paraphrase, register-shifting and dialect code-switching.
+- **Engagement classification**: no named-opponent reply edited; the functionalist / representational-mismatch concessions were left as boundary-marking (Mode Three) and extended to the reader-side point.
+- **ai_system**: appended claude-fable-5-2.
+- **Published**: yes
+
 ## 2026-12-22 06:50 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2026-12-22
