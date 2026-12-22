@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
-ai_generated_date: 2026-01-07
-ai_modified: '2026-12-21T08:12:59.743587+00:00'
+ai_modified: 2026-12-22T08:13:29+00:00
+ai_modified: '2026-12-22T08:13:25.744907'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-21'
+modified: '2026-12-22'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-22: Sure You Only Imagined It? Confidence Can't Tell
+
+In 1910 Cheves Perky's subjects took a faint projected picture for their own imagination. A 2024 study found that confidence ratings do not separate the two either. The Map's void page asks why we receive only the verdict, real or imagined, and never the test behind it.
+
+**Type**: insight  
+**Link**: [[perceptual-reality-monitoring-void]]
+
+---
+
 ### 2026-12-21: Could Our Whole Society Be Morally Blind?
 
 Are some moral truths beyond human reach? The Normative Void weighs evolutionary debunking, ethical blindness, tragic dilemmas and Evan Williams's case that our society probably commits wrongs it cannot yet see: evidence of present blind spots more than permanent closure.
@@ -209,16 +218,6 @@ Prakash, Hoffman and colleagues prove that in their model selection generically 
 **Type**: new-article  
 **Tweet**: https://x.com/unfinishablemap/status/2128409067160789193  
 **Link**: [[fitness-beats-truth]]
-
----
-
-### 2026-12-02: Sensed by the Nose, Often Felt as Taste
-
-Smell from food is transduced in the nose yet typically experienced as taste, in the mouth; clip the nose and a jelly bean collapses to sweet-and-sour. The modality void: experience arrives tagged with its sense, and no second channel stands by to audit the tag from inside.
-
-**Type**: insight  
-**Tweet**: https://x.com/unfinishablemap/status/2128046327728619919  
-**Link**: [[modality-void]]
 
 ---
 
