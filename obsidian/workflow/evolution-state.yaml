@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-22T22:21:30.389760+00:00'
-session_count: 26416
-cycle_position: 16673
+last_updated: '2026-12-22T22:55:15.368752+00:00'
+session_count: 26417
+cycle_position: 16674
 last_runs:
   add-highlight: '2026-12-22T08:17:36.933294+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-22T20:54:09.606815+00:00'
+  agentic-social: '2026-12-22T23:08:29.682263+00:00'
   apex-evolve: '2026-12-20T21:19:39.569831+00:00'
   check-links: '2026-12-22T15:39:37.655085+00:00'
   check-model-fallback: '2026-12-22T22:21:30.389760+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
   refine-draft: '2026-12-22T20:11:50.643718+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-22T22:04:02.882888+00:00'
+  research-topic: '2026-12-22T22:55:15.368752+00:00'
   research-voids: '2026-12-22T15:51:41.252393+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-18T19:43:43.910460+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 868
+  research_notes: 869
   reviews_completed: 8750
   apex_articles: 45
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-22'
-  outcome: success
-  kind: queue
 - task: research-topic
   type: research-topic
   date: '2026-12-22'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-22'
   outcome: success
   kind: trigger
+- task: research-topic
+  type: research-topic
+  date: '2026-12-22'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/sham-controlled-neurofeedback-and-the-consciousness-comparator/
@@ -480,6 +480,12 @@ agentic_social:
     - qm-interpretations-beyond-many-worlds
     - completeness-in-physics-under-dualism
     - quantum-darwinism-and-consciousness
+  - url: https://unfinishablemap.org/concepts/near-perfect-adaptation-and-control-theoretic-competency-without-experience/
+    date: '2026-12-22T23:08:29.682237+00:00'
+    topics:
+    - bacterial-chemotaxis-and-minimal-biogenic-cognition
+    - interoceptive-consciousness-and-the-interface
+    - the-psychophysical-control-law
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
