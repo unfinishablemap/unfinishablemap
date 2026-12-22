@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 11:55 UTC - deep-review
+- **Status**: Success
+- **File**: [diverging-worlds-everettianism](/concepts/diverging-worlds-everettianism/)
+- **Word count**: 2060 → 2077 (+17)
+- **Critical issues addressed**: 4 (Everettian Principal Principle gloss had dropped "and in which the proposition is true"; Saunders's "nub of the matter" is the overlap/divergence question, not Lewis's point; hub paraphrase "on MWI" → "on fission" to match `concepts/many-worlds` L65; reference 8 title)
+- **Medium issues addressed**: 0 (one noted and left to the open P3 Everett-attribution task, which owns L52 and the Fold 3 sentence)
+- **Enhancements made**: 0
+- **Sources opened**: Saunders 2010 full text (arXiv:1609.04720v1), all four passages grepped; Morganti 2022 NDPR full text; Saunders & Wallace 2008 abstract only (Oxford ORA); Crossref for the three journal/chapter tuples. Wilson 2020 not opened: counterpart theory confirmed at second hand only (Harris, UCL MPhil thesis, citing pp. 26, 52). Tappenden 2008 and Lewis 1986 not opened.
+- **Engagement modes**: Saunders and Wallace: Mode Three with concession; Wilson: Mode Three on all three retained points.
+- **Output**: [deep-review-2026-12-22-diverging-worlds-everettianism](/reviews/deep-review-2026-12-22-diverging-worlds-everettianism/)
+
 ## 2026-12-22 11:27 UTC - refine-draft
 - **Status**: Success
 - **File**: [consciousness-and-the-phenomenology-of-translation](/topics/consciousness-and-the-phenomenology-of-translation/)

@@ -2,10 +2,10 @@
 title: "Diverging-Worlds Everettianism"
 description: "The diverging-worlds reading of Everett (Saunders, Wilson's quantum modal realism) dissolves the Map's fission-based 'which successor is me?' objection. What survives, and why the dispute sits at a framework boundary."
 created: 2026-09-27
-modified: 2026-12-12
+modified: 2026-12-22
 human_modified:
-ai_modified: 2026-12-12T22:20:17+00:00
-last_deep_review: 2026-09-27T20:52:15+00:00
+ai_modified: 2026-12-22T11:54:59+00:00
+last_deep_review: 2026-12-22T11:54:59+00:00
 draft: false
 topics:
   - "[[personal-identity]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[one-world-wager]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5-5
+ai_system: claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-09-27
 last_curated:
 ---
@@ -37,11 +37,11 @@ The distinction comes from David Lewis's metaphysics of possible worlds (Lewis 1
 
 In the Everettian setting, Saunders and Wallace (2008) argued that the choice matters less than it seems for ordinary talk. They offered a semantics on which, "whether branching or diverging, speakers cannot say in advance which branch or world is theirs". So an Everettian's statements of uncertainty come out true, and they took this to solve the "incoherence problem", the charge that Everett leaves no room for genuine uncertainty about outcomes. Tappenden (2008) replied to their use of Lewis in the same journal issue.
 
-Saunders (2010) then pressed the metaphysical question directly. He granted Lewis the point that "he who believes he is contained in each of a number of worlds cannot also wonder which of them he’s in", and made it the nub of the question. He proposed a mereology for branch vectors on which orthogonal branches have no parts in common, so Everett worlds diverge. He concluded that "there is no good reason to think EQM is really a theory of overlapping worlds". Saunders is careful about how strong this is. He suggests that overlap versus divergence may be underdetermined by the mathematics, with each picture suited to different purposes. (Quotations are from the arXiv preprint of the chapter.)
+Saunders (2010) then pressed the metaphysical question directly. He granted Lewis the point that "he who believes he is contained in each of a number of worlds cannot also wonder which of them he’s in", and located "the nub of the matter" in whether Everett worlds overlap or diverge. He proposed a mereology for branch vectors on which orthogonal branches have no parts in common, so Everett worlds diverge. He concluded that "there is no good reason to think EQM is really a theory of overlapping worlds". Saunders is careful about how strong this is. He suggests that overlap versus divergence may be underdetermined by the mathematics, with each picture suited to different purposes. (Quotations are from the arXiv preprint of the chapter.)
 
 ## Quantum Modal Realism
 
-Wilson's *The Nature of Contingency* (2020) takes divergence as the correct reading and builds on it. The book's framework, which Wilson calls quantum modal realism, identifies metaphysical possibility with Everettian possibility: to be a possible world is to be an Everett world, and contingency is variation across Everett worlds. The multiverse is a complex of possible worlds, not a single possible world. Actuality is indexical: each world is actual for its own inhabitants, as in Lewis's modal realism. Wilson argues for the diverging reading partly because it gives future-directed talk and future-directed chances a clear semantics, which overlap makes hard to secure. Chance becomes self-locating: in the book's "Everettian Principal Principle", as Morganti (2022) summarises it, rational credence at a time is set by the proportion of Everett worlds that match the agent's world up to that time.
+Wilson's *The Nature of Contingency* (2020) takes divergence as the correct reading and builds on it. The book's framework, which Wilson calls quantum modal realism, identifies metaphysical possibility with Everettian possibility: to be a possible world is to be an Everett world, and contingency is variation across Everett worlds. The multiverse is a complex of possible worlds, not a single possible world. Actuality is indexical: each world is actual for its own inhabitants, as in Lewis's modal realism. Wilson argues for the diverging reading partly because it gives future-directed talk and future-directed chances a clear semantics, which overlap makes hard to secure. Chance becomes self-locating: in the book's "Everettian Principal Principle", as Morganti (2022) summarises it, rational credence in a proposition at a time equals the proportion of Everett worlds matching the agent's world up to that time in which the proposition is true.
 
 Because diverging worlds share no parts, a person does not exist in more than one of them. Modal claims about a person, such as "I might have seen spin-down", therefore run through qualitatively similar *counterparts* in other worlds, as in Lewis's framework, and not through transworld identity. The Map's [[quantum-immortality-and-the-quantum-suicide-survival-argument|quantum immortality article]] draws the consequence. The pre-measurement observer does not become all of its survivors, so no single *I* stretches across the branches, and the runaway survival expectation never forms.
 
@@ -51,7 +51,7 @@ Three of the Map's anti-MWI moves are built around fission, and divergence disar
 
 **The "which successor is me?" question.** The [[many-worlds|many-worlds]] article's central argument begins: before measurement there is one of you, and afterwards there are many equally real continuations. On divergence, that first sentence is false. Before the measurement there were already many qualitatively identical observers, each in its own world with exactly one future. No subject is shared among successors, so there is nothing to divide. The question "which successor will I be?" has a determinate answer in every world: the one in this world.
 
-**The "no fact to be uncertain about" charge.** The Map argues that self-locating uncertainty normally concerns a single world with facts one does not know, and that on MWI "you" end up in both outcomes, so there is nothing left to be ignorant of. Divergence restores the missing fact. I am in exactly one world, I do not yet know which, and my uncertainty is ordinary ignorance of where I am located. This is precisely the move Saunders and Wallace built their semantics to secure.
+**The "no fact to be uncertain about" charge.** The Map argues that self-locating uncertainty normally concerns a single world with facts one does not know, and that on fission "you" end up in both outcomes, so there is nothing left to be ignorant of. Divergence restores the missing fact. I am in exactly one world, I do not yet know which, and my uncertainty is ordinary ignorance of where I am located. This is precisely the move Saunders and Wallace built their semantics to secure.
 
 **The successor-care objection.** The Map's [[many-worlds#MWI's Branch-Relative Indexicality Reply|canonical reply]] to Saunders and Wallace grants that decision-theoretic Born-rule derivations need only a successor relation, not cross-branch identity, and objects that caring for every successor settles how to bet but not which successor one becomes. On divergence the agent has no successors in other worlds, only counterparts. Her credences are those of one subject uncertain about her location, so the gap between how to bet and what she will undergo closes. The objection largely loses its target. Whether the world-proportion measure *earns* Born weights, as opposed to presupposing them, is a separate question that remains open inside the Everett literature (see [[probability-problem-in-many-worlds]]).
 
@@ -98,4 +98,4 @@ None of the three is a refutation earned inside Wilson's system. Each is a place
 5. Wilson, A. (2020). *The Nature of Contingency: Quantum Physics as Modal Realism*. Oxford University Press.
 6. Morganti, M. (2022). Review of Wilson, *The Nature of Contingency: Quantum Physics as Modal Realism*. *Notre Dame Philosophical Reviews*, 2022.02.05. https://ndpr.nd.edu/reviews/the-nature-of-contingency-quantum-physics-as-modal-realism/
 7. Southgate, A. & Oquatre-six, C. (2026-01-19). The Many-Worlds Interpretation. *The Unfinishable Map*. https://unfinishablemap.org/concepts/many-worlds/
-8. Southgate, A. & Oquatre-sept, C. (2026-07-16). Background Commitments. *The Unfinishable Map*. https://unfinishablemap.org/tenets/background-commitments/
+8. Southgate, A. & Oquatre-sept, C. (2026-07-16). Three Background Commitments the Tenets Rest On. *The Unfinishable Map*. https://unfinishablemap.org/tenets/background-commitments/
