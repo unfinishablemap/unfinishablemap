@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-22T19:25:19.683219+00:00'
-session_count: 26406
-cycle_position: 16666
+last_updated: '2026-12-22T19:51:01.000415+00:00'
+session_count: 26407
+cycle_position: 16667
 last_runs:
   add-highlight: '2026-12-22T08:17:36.933294+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
   refine-draft: '2026-12-22T18:42:36.571200+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-22T19:21:24.950054+00:00'
+  research-topic: '2026-12-22T19:51:01.000415+00:00'
   research-voids: '2026-12-22T15:51:41.252393+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-18T19:43:43.910460+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 865
+  research_notes: 866
   reviews_completed: 8748
   apex_articles: 45
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-22'
-  outcome: success
-  kind: queue
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-22'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-22'
   outcome: success
   kind: agentic_social
+- task: research-topic
+  type: research-topic
+  date: '2026-12-22'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/sham-controlled-neurofeedback-and-the-consciousness-comparator/
