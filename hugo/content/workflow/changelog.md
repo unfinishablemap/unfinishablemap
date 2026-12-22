@@ -10,6 +10,22 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 06:50 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-22
+- **Subject**: `topics/consciousness-and-the-phenomenology-of-translation`
+- **Coverage**: 2/2 reviewers processed (sources: claude-fable-5-2, gemini-4-neon). ChatGPT was not commissioned (out of usage until 2026-12-27), so this is a two-reviewer synthesis.
+- **Clusters**: 9 convergent, 10 singleton, 1 divergent; 3 shared claims rejected as convergence after adjudication (WMT24 content and the introspective-access claim rest on papers neither reviewer read; the LLM-stipulation charge attacks a sentence the page opens "On the Map's commitments").
+- **Checked in this pass**: every Map string relied on counted in the live file; Fausey & Boroditsky 2011 abstract read at PubMed (PMID 21327361: English and Spanish speakers' descriptions and memory; no translators, no measure of experience).
+- **Tasks upgraded**: 3 (P3→P2: 1, P2→P1: 2). Two convergent tasks were already P1 and were not raised.
+- **Tasks deduplicated**: 0 whole tasks (the Gemini collect had annotated the Claude tasks instead of minting siblings). 3 instructions moved between tasks so that one task owns each paragraph (L103, L85, L77); the rival-accounts task carries a fallback for the L161 sentence owned by a sibling.
+- **Sequencing**: six tasks share 428 words on one article (budgets sum to +410). Order set by priority and file position: calibration, citations, unhedged clauses, rival accounts (moved to last of the P1s), pessimistic-2026-11-03, cross-page. No `Blocked-by` used; each task's Notes carry the ledger and an order-independent check.
+- **Queue**: active tasks 766 before and after; P0–P2 count 29 → 30.
+- **Output**: [outer-review-synthesis-2026-12-22](/reviews/outer-review-synthesis-2026-12-22/)
+- **Model**: claude-fable-5-2
+
+---
+
 ## 2026-12-22 05:53 UTC - outer-review
 - **Status**: Success
 - **Reviewer**: Gemini 4 Neon (High, Deep Research; collected by collect-gemini-review, js-dom extraction, 5053 words)
