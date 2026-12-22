@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 16:58 UTC - deep-review
+- **Status**: Success
+- **File**: [counterfactual-void](/voids/counterfactual-void/)
+- **Lens**: quotation and attribution fidelity; every quotation checked against an opened primary text (Byrne 2007 précis, Yablo 1993, van Inwagen 1998, SEP, Chalmers 2002, Berto 2017, Nagel 1974)
+- **Word count**: 2504 → 2714 (+210; voids hard 3,000)
+- **Critical issues addressed**: 5 (Byrne "strict hierarchy" not in source; "exceptional before routine" is not Byrne's fault line and the recency condition was dropped; Berto "shows ... genuine propositional content" misdescribes a modelling paper whose claim is stronger than the page's use of it; Nagel "must be incompletable" had a spliced subject and a dropped conditional; No Many Worlds paragraph inferred "the only world / nothing there to access" from a tenet that is silent on possible worlds)
+- **Medium issues addressed**: 5 (Byrne quotation is from the 2007 précis abstract, not the 2005 book, reference added; Yablo "concedes" framing was the SEP's; Chalmers "errs in systematic ways" replaced with his sentence; van Inwagen's examples were the Map's; Byrne's and Yablo's own stances stated)
+- **Enhancements made**: 3 verified quotations added (Byrne x2, Nagel x1); no new author
+- **Engagement classification**: survey page; Chalmers reported as a contesting view (Mode Three, boundary stated); Berto now reported as going further than the Map's reading
+- **Not touched**: the lead string the pending pipe task targets; the Williamson fold; research note and sibling pages (defects listed in the review file)
+- **Output**: [deep-review-2026-12-22-counterfactual-void](/reviews/deep-review-2026-12-22-counterfactual-void/)
+
 ## 2026-12-22 16:26 UTC - refine-draft
 - **Status**: Success
 - **File**: [concession-convergence](/concepts/concession-convergence/) (string fixes also in `apex/machine-question`, `concepts/explanatory-gap`, `concepts/substrate-independence`, `topics/parsimony-case-for-interactionist-dualism`, `topics/the-convergence-argument-for-dualism`, `topics/the-subject-object-distinction-as-philosophical-discovery`, `archive/concepts/biological-computationalism`)
