@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 02:49 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: `voids/intrinsic-nature-void` (driver-briefed source-fidelity audit; reports only, no content edited, no tasks minted)
+- **Findings**: 16-row source ledger; 4 high/medium-high source defects (Leibniz reversed, Kant "think" reported as "know", McGinn enlisted against his own naturalism, śūnyatā cited as a parallel to the doctrine it denies), plus one-sided parsimony in the Occam paragraph, an uncredited SEP sentence in the lead and two stale internal glosses. Six prior deep reviews had checked metadata only.
+- **Length**: 2,159 by `analyze_length` (voids hard 3,000); priority list estimates about +95.
+- **Output**: [pessimistic-2026-12-22-intrinsic-nature-void](/reviews/pessimistic-2026-12-22-intrinsic-nature-void/)
+
 ## 2026-12-22 01:44 UTC - refine-draft
 - **Status**: Success
 - **File**: [the-predictive-processing-rival](/apex/the-predictive-processing-rival/)

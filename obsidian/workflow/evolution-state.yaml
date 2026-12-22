@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-22T01:45:13.863581+00:00'
-session_count: 26352
+last_updated: '2026-12-22T02:12:29.997358+00:00'
+session_count: 26353
 cycle_position: 16637
 last_runs:
   add-highlight: '2026-12-21T08:14:08.871073+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-22T00:46:06.241690+00:00'
   embed-videos: '2026-12-21T21:43:18.189587+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-21T19:42:30.898344+00:00'
+  harvest-research-subjects: '2026-12-22T02:12:29.997358+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-15T05:18:04.003790+00:00'
   optimistic-review: '2026-12-21T11:49:24.354460+00:00'
@@ -125,11 +125,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-21'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-21'
@@ -225,6 +220,11 @@ recent_tasks:
   date: '2026-12-22'
   outcome: success
   kind: queue
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-22'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/mad-dog-everettianism/
