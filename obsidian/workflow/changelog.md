@@ -4,6 +4,13 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 19:20 UTC - research-topic
+- **Status**: Success (research note only; no article, no todo edit, no commit)
+- **Topic**: Bilingual lexical access and unconscious translation
+- **Output**: [[research/bilingual-lexical-access-and-unconscious-translation-2026-12-22]]
+- **Sources consulted**: 17 (9 opened in full or in manuscript, 1 opened in part, 4 at abstract only, 3 not opened and labelled so); all metadata confirmed at Crossref
+- **Verdict**: `refine` (topics 370/370 and concepts 370/370 by `count_section_files`; no article possible). Host `topics/consciousness-and-the-phenomenology-of-translation`, net-zero plan simulated with `analyze_length` (3,956 → about 3,956).
+- **Findings**: Thierry & Wu 2007 read in full: a comprehension task, 15 late Chinese–English bilinguals per modality, N400 effect with no behavioural effect, "unconscious" meaning unreported at debriefing. Costa et al. 2017 verified as an alternative reading its authors do not present as a refutation; Oppenheim, Wu & Thierry 2018 reply that it is "untenable". Wen & van Heuven 2018 failed to replicate the masked-prime behavioural version (Zhang et al. 2011) and say this does not contradict the ERP findings. This closes the evidence gap recorded in the open P3 on the translation page.
 ## 2026-12-22 19:02 UTC - deep-review
 - **Status**: Success (no commit; todo untouched; nothing minted)
 - **File**: [[voids/the-silence-void]]
