@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-13
-ai_modified: 2026-11-25 01:05:13+00:00
+ai_modified: 2026-12-22 13:07:56+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-02 18:22:00+00:00
-lastmod: 2026-11-25 01:05:13+00:00
+lastmod: 2026-12-22 13:07:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -86,7 +86,7 @@ Jonathan Birch's precautionary framework for animal sentience, developed for the
 
 The Map's dualist framework provides an independent argument for this same conclusion. If consciousness is non-physical, then the absence of neural evidence for consciousness in an organism does not establish the absence of consciousness—it establishes only that we cannot detect it through physical observation. This is the [standing agnostic challenge](/concepts/standing-agnostic-challenge/) cutting against absence-claims as sharply as against presence-claims: no third-person evidence can confirm felt experience or rule it out. Requiring certainty about invertebrate consciousness before extending moral consideration is epistemically unjustified precisely because the kind of certainty demanded—direct observation of another being's experience—is impossible in principle, not just in practice.
 
-The Map's [fifth tenet](/tenets/#occams-limits) reinforces this point. Dismissing invertebrate consciousness because "simpler organisms probably are not conscious" appeals to parsimony in a domain where parsimony has no established warrant. The history of consciousness science is a history of expanding the recognised circle: from humans only, to great apes, to mammals broadly, to birds, and now to invertebrates. At each stage, the parsimony-based objection was advanced and then abandoned.
+The Map's [fifth tenet](/tenets/#occams-limits) reinforces this point. Dismissing invertebrate consciousness because "simpler organisms probably are not conscious" appeals to parsimony in a domain where parsimony has no established warrant. The history of consciousness science is a history of expanding the recognised circle: from humans only, to great apes, to mammals broadly, to birds, to fish, and now to invertebrates. At most stages the parsimony-based objection was advanced and then abandoned. At the [fish stage](/topics/fish-sentience-and-the-teleost-pain-debate/) skepticism survives: the skeptics' 2024 statement rests on replication, falsifiability and burden of proof, which a caution about parsimony cannot answer alone.
 
 ## Moral Status Without Moral Agency
 

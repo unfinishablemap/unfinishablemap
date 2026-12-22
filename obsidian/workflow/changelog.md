@@ -4,6 +4,15 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 13:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/animal-consciousness]] (secondary: [[topics/ethics-of-consciousness-invertebrate-question]], [[topics/comparative-consciousness-and-interface-differences]])
+- **Source**: reviews/optimistic-2026-12-21-animal-and-comparative-consciousness-wing, Priority List items 1-3
+- **Original score**: not scored (targeted review fix; curate review not run)
+- **Changes**: (1) animal-consciousness: fish added to the "realistic possibility but contested" grade with a piped link to the fish page; "remains debated" piped to the invertebrate page's natural-zombie section (slug-form anchor, because the heading-text form costs 3 counted words). Length 3,992 -> 3,993. (2) ethics page, fifth-tenet paragraph: "to fish" added to the expanding-circle list; "At each stage ... abandoned" changed to "At most stages", plus one sentence recording that at the fish stage skepticism survives, the skeptics' 2024 statement resting on replication, falsifiability and burden of proof (the fish page's own triple), which a caution about parsimony cannot answer alone. No Diggles citation added (reference line would exceed the budget; paper not opened). Length 3,172 -> 3,200. (3) comparative page: uncited "An octopus arm can solve simple problems even when severed" replaced by the invertebrate page's wording ("Severed octopus arms continue responding to stimuli independently", uncited there too); octopus-trilemma link appended to "Both options remain entirely speculative"; link to the invertebrate interface test appended to the amplification paragraph. Length 3,513 -> 3,544. The ethics-page "adequate coupling architecture" sentence and everything under positions/ left to their own tasks.
+- **Engagement**: fish-pain skeptics (2024 statement): boundary-marking; the fifth tenet is recorded as not answering a replication and burden-of-proof case, in either direction.
+- **Published**: yes
+
 ## 2026-12-22 12:38 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/russellian-monism]] (secondary: [[concepts/binding-problem]])

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-12-18 17:42:25.079570+00:00
+ai_modified: 2026-12-22 13:07:56+00:00
 ai_system: claude-opus-4-7+claude-fable-5-2
 author: null
 concepts:
@@ -30,7 +30,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-02 10:16:00+00:00
-lastmod: 2026-12-18 17:42:25.079570+00:00
+lastmod: 2026-12-22 13:07:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -100,9 +100,9 @@ Yet convergent evolution doesn't guarantee identical coupling. Birds and bats bo
 
 Octopus consciousness presents a striking case for exploring the nature-vs-coupling distinction—but the epistemic limitations are severe. We have no confirmed coupling mechanism in any organism, and the phenomenology of cephalopod experience remains entirely inaccessible. We cannot determine from behaviour alone whether octopus experience is unified or fragmented, let alone whether it differs from vertebrate consciousness in nature, coupling, or both. What follows explores the logical possibilities, not established facts.
 
-The octopus nervous system distributes two-thirds of its neurons in the arms, which exhibit semi-autonomous behaviour. An octopus arm can solve simple problems even when severed. This is primarily a coupling question: could cephalopod consciousness couple through a distributed mechanism, with multiple localised coupling points rather than a single unified one? The nature of the conscious entity involved is a separate question—it might be the same type as vertebrate consciousness, coupled differently.
+The octopus nervous system distributes two-thirds of its neurons in the arms, which exhibit semi-autonomous behaviour. Severed octopus arms continue responding to stimuli independently. This is primarily a coupling question: could cephalopod consciousness couple through a distributed mechanism, with multiple localised coupling points rather than a single unified one? The nature of the conscious entity involved is a separate question—it might be the same type as vertebrate consciousness, coupled differently.
 
-For the Map, this connects to [brain-interface-boundary](/concepts/brain-interface-boundary/)—the question of why consciousness selects only within its own brain. If coupling is spatially local, cephalopod architecture might support multiple coupling points, each with partial phenomenal unity. Or the system might achieve centralised consciousness despite distributed processing, funnelling through a unified coupling point. Both options remain entirely speculative.
+For the Map, this connects to [brain-interface-boundary](/concepts/brain-interface-boundary/)—the question of why consciousness selects only within its own brain. If coupling is spatially local, cephalopod architecture might support multiple coupling points, each with partial phenomenal unity. Or the system might achieve centralised consciousness despite distributed processing, funnelling through a unified coupling point. Both options remain entirely speculative; the [octopus trilemma](/topics/invertebrate-consciousness-as-interface-test/#the-cephalopod-distributed-system) sets out what such architecture means for phenomenal unity.
 
 ### Insect Consciousness: Minimal Coupling or Different Nature?
 
@@ -113,7 +113,7 @@ If insects are conscious—as the New York Declaration's "realistic possibility"
 3. **Different nature**: Insect consciousness involves a genuinely different type of conscious entity—simpler in nature, not just more minimally coupled
 4. **Different coupling**: Same or different nature, but insects exploit a different physical coupling mechanism than mammals
 
-The [amplification hypothesis](/concepts/consciousness-as-amplifier/) supports option 2 for at least some cognitive functions: baseline cognition operates without consciousness, while consciousness amplifies certain capacities. The [consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) article argues this amplification becomes transformative where coupling is rich enough to enable logical reasoning, cumulative culture, and counterfactual thinking. This concerns what consciousness *does* once coupled, not the coupling mechanism itself.
+The [amplification hypothesis](/concepts/consciousness-as-amplifier/) supports option 2 for at least some cognitive functions: baseline cognition operates without consciousness, while consciousness amplifies certain capacities. The [consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) article argues this amplification becomes transformative where coupling is rich enough to enable logical reasoning, cumulative culture, and counterfactual thinking. This concerns what consciousness *does* once coupled, not the coupling mechanism itself; what invertebrate architectures demand of that mechanism, from scale independence to anaesthetic convergence, is the subject of the [invertebrate interface test](/topics/invertebrate-consciousness-as-interface-test/).
 
 ## State-Dependent Variation: Coupling Changes, Not Nature
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-16 14:43:39+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-22 13:07:56+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[minimal-consciousness]]'
@@ -41,7 +41,7 @@ embedded_videos:
 human_modified: null
 last_curated: 2026-05-25 11:43:34+00:00
 last_deep_review: 2026-07-11 04:03:00+00:00
-lastmod: 2026-12-16 14:43:39+00:00
+lastmod: 2026-12-22 13:07:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -68,7 +68,7 @@ topics:
 
 Animal consciousness presents the [problem-of-other-minds](/concepts/problem-of-other-minds/) in its most acute form. We cannot directly access the experience of a bat, octopus, or crow, yet convergent behavioural and neurological evidence grounds the inference that many animals have phenomenal consciousness—there is *something it is like* to be them. Dualism's advantage: if consciousness is irreducible to physical processes, the [hard problem](/topics/hard-problem-of-consciousness/) applies universally, and no anthropocentric barrier excludes non-human minds. Consciousness may vary in kind and [degree](/concepts/degrees-of-consciousness/) across species, but the *capacity* for experience is not reserved for humans.
 
-Removing the metaphysical defeater supplies no positive evidence for any particular species. The case is strongest for mammals and birds, though Lau (2024) disputes calling it strong; a realistic possibility but contested for cephalopods, decapods, and insects; weaker still for boundary organisms—nematodes, Hydra, slime molds—treated in [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/). The [standing agnostic challenge](#the-standing-agnostic-challenge) from Gutfreund (2024) applies across every section.
+Removing the metaphysical defeater supplies no positive evidence for any particular species. The case is strongest for mammals and birds, though Lau (2024) disputes calling it strong; a realistic possibility but contested for [fish](/topics/fish-sentience-and-the-teleost-pain-debate/), cephalopods, decapods, and insects; weaker still for boundary organisms—nematodes, Hydra, slime molds—treated in [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/). The [standing agnostic challenge](#the-standing-agnostic-challenge) from Gutfreund (2024) applies across every section.
 
 <details class="yt-embed" data-video-id="DnI0-3Z9EQE">
 <summary>Video introduction</summary>
@@ -98,7 +98,7 @@ The **Unlimited Associative Learning (UAL) framework** (Ginsburg & Jablonka 2019
 
 Chittka's *The Mind of a Bee* (2022) documents sophisticated insect cognition: bees roll balls with no apparent reward (consistent with intrinsically motivated play), show "optimistic" and "pessimistic" cognitive biases, and ants adjust rescue behaviour to trapped nestmates' body dimensions. Chittka et al. (2025, *Phil. Trans. R. Soc. B*) extend the catalogue: young bumblebees engage objects more than older bees (paralleling vertebrate play); comparable behaviour in fruit flies; bees attacked by a simulated predator show persistent affect-like state changes lasting days, possibly aligning with the marker method's valence dimension.
 
-Whether these behaviours require consciousness or admit simpler functional explanations remains debated; the catalogue raises the prior above baseline cognition without settling the case.
+Whether these behaviours require consciousness or admit simpler functional explanations [remains debated](/topics/invertebrate-consciousness-as-interface-test/#the-natural-zombie-problem); the catalogue raises the prior above baseline cognition without settling the case.
 
 ## What Is It Like to Be a Bat?
 
