@@ -4,6 +4,17 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 20:10 UTC - refine-draft
+- **Status**: Success (no commit; todo untouched)
+- **File**: [[topics/the-self-minimal-narrative-and-substantial]]
+- **Review file**: [[reviews/optimistic-2026-12-22-narrative-self-wing]] (priorities 1 and 3)
+- **Original score**: n/a (`scripts/curate.py` does not exist)
+- **Length**: 3,585 → 3,742 (`analyze_length`; topics hard 4,000; headroom 257). Of the +157, about 60 is prose and the rest is four new References entries and inline cites.
+- **Changes**: (1) the "thin subject" sentence no longer identifies the Map's substantial self with Strawson's: it now says the two agree in being a subject of experience distinct from the whole human being and differ in that Strawson's selves are physical and short-lived, anchored to `self-and-self-consciousness#Distinguishing Zahavi from Strawson and Hume`. Grounding opened: Strawson (1999), "The Self and the SESMET", JCS 6(4) ("many short-lived selves and that they are physical objects"), and Shoemaker's NDPR review of *Selves*; *Selves* itself not opened. (2) Three zero-word pipes to `narrative-coherence`, `social-construction-of-self-vs-phenomenal-self`, `diachronic-agency-and-personal-narrative`; a fourth on "disappearance of the witness itself" to `cessation-versus-plenitude`. (3) "The merger scenario remains incoherent" replaced by a sentence at the grade of `subject-fusion` (describable; no human case; complete union read as two endings and a beginning; no evidence discriminates; condition (2) tests less than it appears to). (4) "undermines eliminativism" ×2 → "presses on eliminativism", matching the page's own "not, on its own, decisive"; "provides clinical confirmation" → "offers clinical support short of confirmation". (5) Dennett (1992) opened (archived CogPrints copy), phrase confirmed as its title, reference and inline cite added; inline cite for Chalmers (1996); four siblings added to `related_articles`.
+- **Reasoning mode (editor record)**: engagement with Dennett: unchanged, mixed (boundary-marking on the causal reply, in-framework pressure from the regress); engagement with Strawson: boundary-marking only, the sentence states the difference and claims no refutation.
+- **Left open**: Parfit (1984) and Siderits et al. (2011) remain in References with no inline use.
+- **Published**: yes
+
 ## 2026-12-22 19:57 UTC - optimistic-review
 - **Status**: Success (reports only; no article edit, no todo edit, no commit)
 - **Content reviewed**: narrative-self wing, 4 pages: `topics/the-self-minimal-narrative-and-substantial`, `concepts/narrative-coherence`, `topics/diachronic-agency-and-personal-narrative`, `topics/social-construction-of-self-vs-phenomenal-self` (0 December optimistic or pessimistic reviews mention any of the four; none edited today)
