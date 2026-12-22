@@ -4,7 +4,7 @@ description: "Narrative is one important route to agency extended across time—
 created: 2026-02-09
 modified: 2026-10-24
 human_modified:
-ai_modified: 2026-11-12T15:51:15+00:00
+ai_modified: 2026-12-22T23:27:15+00:00
 last_deep_review: 2026-11-12T15:51:15+00:00
 draft: false
 topics:
@@ -104,7 +104,7 @@ This connects—speculatively—to the [[time-collapse-and-agency|consciousness-
 
 Pathological cases reveal the structure by exhibiting its failures.
 
-**Severe amnesia** disrupts the memory component. A patient who cannot form new long-term memories can make synchronic choices—deciding what to eat, whether to smile at a visitor—but cannot sustain projects across days. Each morning begins without narrative connection to the previous evening. Diachronic agency collapses to a series of disconnected synchronic episodes. Yet the minimal self persists: [[witness-consciousness|experience still belongs to someone]]. What is lost is not selfhood but the temporal organisation that enables extended agency.
+**Severe amnesia** disrupts the memory component. A patient who cannot form new long-term memories can make synchronic choices—deciding what to eat, whether to smile at a visitor—but projects begun after onset are hard to sustain. The life story stops being extended: in one study of medial-temporal-lobe amnesia, two adults injured in their twenties narrated lives that "abruptly stopped in a pre-amnesia chapter", while the story formed before onset largely survived (Grilli, Wank & Verfaellie, 2018). The picture of such patients as living in disconnected moments overstates the loss: the patient K.C., a severe case, is reported to orient himself to his personal past and future and to make future-regarding decisions (Craver et al., 2014). Diachronic agency is curtailed for what follows onset while the earlier narrative is thinned but present, which makes amnesia a weaker illustration of a subject without narrative than it is often taken to be. On the Map's reading the minimal self persists: [[witness-consciousness|experience still belongs to someone]]. The reports alone do not decide that, since a self-model account predicts the same retained self-knowledge ([[narrative-coherence#What Life-Story Psychology Measures|narrative coherence]] sets out the evidence). What is lost is the capacity to extend the temporal organisation that enables extended agency; selfhood is not.
 
 **Depression** often manifests as narrative collapse. The future appears closed rather than open; past choices seem meaningless rather than purposeful; the present feels disconnected from any larger project. Clinicians recognise this as anhedonia and avolition, but the phenomenological structure is narrative: the agent can no longer emplot their experience into a meaningful temporal arc. Synchronic choices remain possible—you can get out of bed—but they float free of any organising narrative.
 
@@ -165,3 +165,5 @@ Diachronic agency connects the Map's commitments in a distinctive way, linking t
 1. Tulving, E. (2002). "Episodic Memory: From Mind to Brain." *Annual Review of Psychology*, 53, 1-25.
 1. Taylor, C. (1989). *Sources of the Self*. Harvard University Press.
 1. Parfit, D. (1984). *Reasons and Persons*. Oxford University Press.
+1. Grilli, M. D., Wank, A. A., & Verfaellie, M. (2018). "The life stories of adults with amnesia: Insights into the contribution of the medial temporal lobes to the organization of autobiographical memory." *Neuropsychologia*, 110, 84–91. https://doi.org/10.1016/j.neuropsychologia.2017.03.013
+1. Craver, C. F., Kwan, D., Steindam, C., & Rosenbaum, R. S. (2014). "Individuals with episodic amnesia are not stuck in time." *Neuropsychologia*, 57, 191–195. https://doi.org/10.1016/j.neuropsychologia.2014.03.004

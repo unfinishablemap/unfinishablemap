@@ -4,6 +4,22 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 23:28 UTC - refine-draft
+- **Status**: Success (no commit; todo untouched)
+- **File**: [[concepts/narrative-coherence]]
+- **Secondary**: [[topics/diachronic-agency-and-personal-narrative]]; [[topics/the-self-minimal-narrative-and-substantial]]
+- **Original score**: not obtained (`scripts/curate.py` does not exist in this checkout)
+- **Task**: P2 "Three narrative-self pages say amnesic patients cannot build a life story"; research note `research/empirical-narrative-identity-psychology-2026-12-22`
+- **Sources opened this run**: Grilli, Wank & Verfaellie 2018 in FULL (PMC5592132 author manuscript, via NCBI efetch; the research run had the abstract only); Tippett, Prebble & Addis 2018 full (PMC5826309); Lely et al. 2019 full (PMC6450467; new, for narrative exposure therapy); McAdams 2001 p. 102 read from the page image (both quotations confirmed); McLean et al. 2020, Adler 2012, Habermas & de Silveira 2008 re-read in the saved texts; Klein & Nichols 2012 re-read and not used (R.B. is not a dense-amnesia case). ABSTRACT ONLY: Craver et al. 2014 (closed at OpenAlex, Semantic Scholar, Europe PMC; PhilPapers bot-blocked; Wayback offline), Gehrt et al. 2023 and 2024, Habermas & Bluck 2000 (all four abstracts re-fetched from Europe PMC). Metadata for all eleven added references checked at Crossref.
+- **Correction to the research note's lead**: Grilli et al. do not report "temporally disordered" chapters. Their temporal measure is whether chapters overlap in time; amnesic participants produced fewer overlapping chapters, so the pre-onset story "was told in a more serial fashion". The pages now say that. The paper also supports the half of the old sentences that was right: two of the three early-onset participants produced no post-onset chapter, and "the ability to update this timeline is largely severed".
+- **Regrades**: (a) narrative-coherence "Severe amnesia" paragraph rewritten (the story stops being extended; the pre-onset story largely survives; K.C. at abstract grade; amnesia called a weaker illustration; a self-model account predicts the same reports); the summary sentence after it now reads "coherence is thinned or lost". (b) diachronic-agency: "Each morning begins without narrative connection…" and "collapses to a series of disconnected synchronic episodes" replaced at the same grade; "Yet the minimal self persists" now marked as the Map's reading. (c) the-self "Non-narrative" bullet: "cannot construct autobiographical narratives" → "whose life stories are thinned and no longer updated", with the weakened-illustration caveat.
+- **Softened**: "Depression often manifests as coherence collapse" → the Map's phenomenological reading, marked as having no measurement behind it; the narrative-exposure-therapy sentence now describes the procedure and reports the developers' hypothesis as Lely et al. give it, and says the review does not test whether restored coherence produces the benefit.
+- **Fold**: new section "What Life-Story Psychology Measures" on narrative-coherence (four paragraphs): what is measured and when the life story forms, with McAdams separating identity from self; the well-being link running through themes, not coherence, and disputed; coded versus lived coherence; no empirical test of Strawson's typology found; the literature bears on neither Dualism nor Bidirectional Interaction and the parsimony limit binds either side.
+- **Engagement classification**: self-model reading of the retained self-reports: Mode Three (framework boundary; the data fit either account and the page says so). No in-framework refutation claimed.
+- **Length** (`analyze_length`, before → after; hard, gate `>=`): narrative-coherence 2,422 → 3,381 of 3,500 (over the planned +510: eleven reference lines cost about 330 and the amnesia paragraph grew by about 130; 118 left, 96 after the two open P3s); diachronic-agency 3,447 → 3,636 of 4,000; the-self 3,742 → 3,811 of 4,000.
+- **Left alone**: the lead clause and description (open P3), the Tversky–Kahneman sentences (open P3), the diachronic-agency author and parsimony sentences (open P3).
+- **Published**: yes
+
 ## 2026-12-22 22:52 UTC - research-topic
 - **Status**: Success
 - **Topic**: Empirical narrative-identity psychology and the life-story model

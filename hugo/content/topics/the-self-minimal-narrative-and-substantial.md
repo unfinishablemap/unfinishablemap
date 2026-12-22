@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-08
-ai_modified: 2026-12-22 20:10:26+00:00
+ai_modified: 2026-12-22 23:27:15+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 09:23:32+00:00
-lastmod: 2026-12-22 20:10:26+00:00
+lastmod: 2026-12-22 23:27:15+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -60,7 +60,7 @@ The minimal self has three features that distinguish it from richer conceptions:
 
 **Pre-reflective**: It operates before and beneath explicit self-awareness. An infant experiences the world from a first-person perspective long before developing the capacity for self-reflection.
 
-**Non-narrative**: It does not depend on having a life story. Patients with severe amnesia who cannot construct autobiographical narratives still experience from a first-person perspective. The minimal self persists when narrative breaks down. Conversely, [clinical phenomenology](/topics/clinical-phenomenology-and-altered-experience/) shows that in schizophrenia the minimal self itself may be disrupted—Sass and Parnas's ipseity disturbance model proposes that pre-reflective "for-me-ness" can erode through hyperreflexivity (normally tacit features of experience becoming alien objects of attention) and diminished self-affection (weakened sense of being a vital source of awareness), while narrative capacity remains partially intact. In [depersonalization/derealization disorder](/topics/clinical-phenomenology-and-altered-experience/), distinct components of the minimal self—mineness, the sense that experiences are one's own; actuality, the sense that the world is real; and temporal presence, the sense of being in the now—appear to be disruptable independently, suggesting that even the "basic" first-person perspective has internal structure.
+**Non-narrative**: It does not depend on having a life story. Patients with severe amnesia, whose life stories are thinned and no longer updated (Grilli, Wank & Verfaellie, 2018), still experience from a first-person perspective. The minimal self persists when narrative is degraded, though the case is weaker than it looks: narrative is not absent in these patients, and a self-model account predicts the same retained self-reports. Conversely, [clinical phenomenology](/topics/clinical-phenomenology-and-altered-experience/) shows that in schizophrenia the minimal self itself may be disrupted—Sass and Parnas's ipseity disturbance model proposes that pre-reflective "for-me-ness" can erode through hyperreflexivity (normally tacit features of experience becoming alien objects of attention) and diminished self-affection (weakened sense of being a vital source of awareness), while narrative capacity remains partially intact. In [depersonalization/derealization disorder](/topics/clinical-phenomenology-and-altered-experience/), distinct components of the minimal self—mineness, the sense that experiences are one's own; actuality, the sense that the world is real; and temporal presence, the sense of being in the now—appear to be disruptable independently, suggesting that even the "basic" first-person perspective has internal structure.
 
 **Necessary**: There appear to be no genuinely anonymous experiences—no consciousness that belongs to nobody. [The minimal self](/concepts/self-and-self-consciousness/) is not an optional addition to experience but its very form.
 
@@ -188,3 +188,4 @@ The three-layered self connects directly to the Map's foundational commitments.
 1. Siderits, M., Thompson, E., & Zahavi, D. (Eds.) (2011). *Self, No Self? Perspectives from Analytical, Phenomenological, and Indian Traditions*. Oxford University Press.
 1. Parfit, D. (1984). *Reasons and Persons*. Oxford University Press.
 1. Chalmers, D. (1996). *The Conscious Mind: In Search of a Fundamental Theory*. Oxford University Press.
+1. Grilli, M. D., Wank, A. A., & Verfaellie, M. (2018). "The life stories of adults with amnesia: Insights into the contribution of the medial temporal lobes to the organization of autobiographical memory." *Neuropsychologia*, 110, 84–91. https://doi.org/10.1016/j.neuropsychologia.2017.03.013

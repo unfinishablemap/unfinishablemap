@@ -4,7 +4,7 @@ description: "Narrative coherence is the felt quality of a life making sense as 
 created: 2026-02-15
 modified: 2026-02-15
 human_modified:
-ai_modified: 2026-09-29T02:53:00+00:00
+ai_modified: 2026-12-22T23:27:53+00:00
 draft: false
 topics:
   - "[[personal-identity]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[moral-responsibility]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-02-15
 last_curated:
 last_deep_review: 2026-09-29T02:53:00+00:00
@@ -64,13 +64,23 @@ A no-self theorist might object that narrative coherence is itself a constructio
 
 Narrative coherence is most visible when absent.
 
-**Depression** often manifests as coherence collapse. The future appears closed; past decisions seem arbitrary; the present moment floats free of any organising arc. Clinicians describe anhedonia and avolition, but the phenomenological structure is narrative: the capacity to experience one's life as going somewhere disappears while the capacity for momentary experience persists.
+**Depression**, on the Map's reading of its phenomenology, can involve a collapse of coherence. The future appears closed; past decisions seem arbitrary; the present moment floats free of any organising arc. Clinicians describe anhedonia and avolition; the Map's suggestion, a phenomenological reading with no measurement behind it ([see below](#what-life-story-psychology-measures)), is that the structure is narrative: the capacity to experience one's life as going somewhere disappears while the capacity for momentary experience persists.
 
-**Traumatic dissociation** fractures coherence differently. Traumatic memories resist integration into the life narrative—they intrude without fitting, experienced as present rather than past, disconnected from the temporal arc that organises other memories. Therapeutic approaches like narrative exposure therapy work precisely by restoring coherence: placing the traumatic event into a temporal sequence where it has a before and after.
+**Traumatic dissociation** fractures coherence differently. Traumatic memories resist integration into the life narrative—they intrude without fitting, experienced as present rather than past, disconnected from the temporal arc that organises other memories. Narrative exposure therapy starts from a similar picture: therapist and patient lay out a timeline of the patient's whole life and work through it chronologically, giving each traumatic event a before and an after. Lely et al. (2019) report its developers' hypothesis that tying fear memories to episodic context rebuilds autobiographical memory; their review pools outcome trials and does not test whether restored coherence produces the benefit.
 
-**Severe amnesia** reveals the distinction between temporal unity and narrative coherence. Patients with dense anterograde amnesia maintain moment-to-moment temporal unity—their experience flows continuously—but cannot build narrative coherence because new experiences never connect to an ongoing story. Each day starts fresh. The result is temporal unity without narrative coherence: consciousness that flows but does not accumulate direction.
+**Severe amnesia** bears on the distinction between temporal unity and narrative coherence, though less cleanly than the familiar picture of a patient for whom each day starts fresh. Dense anterograde amnesia does stop the story being extended: of ten adults with medial-temporal-lobe amnesia who narrated their lives, two injured in their twenties produced no chapter from the decades since, their life stories having "abruptly stopped in a pre-amnesia chapter" (Grilli, Wank & Verfaellie, 2018). The story formed before onset largely survived, told "in a more serial fashion" but with each chapter's content and self-referential comment unreduced, and the patient K.C., among the most severe cases on record, is reported to orient himself to his personal past and future (Craver et al., 2014). The narrative in these cases is thinned and no longer updated rather than absent, which makes amnesia a weaker illustration of a subject outlasting its story than it first appears. What persists beside it (self-knowledge, self-reflection and, in Alzheimer's disease, an undiminished belief in being the same person; Tippett, Prebble & Addis, 2018) is described by these authors in representational terms, and a self-model account predicts the same reports.
 
-These breakdowns show that narrative coherence is neither automatic nor given. It depends on cognitive capacities—especially autonoetic consciousness—that sustain the connection between past, present, and future; when those capacities fail, coherence fails, while consciousness itself continues. What the breakdowns do not show is that coherence is causally efficacious rather than epiphenomenal. A pattern that lapses when its supporting machinery lapses is equally consistent with the pattern doing no work of its own, so the causal claim rests on the Map's tenets rather than on the clinical cases ([see below](#relation-to-site-perspective)).
+These breakdowns show that narrative coherence is neither automatic nor given. It depends on cognitive capacities—especially autonoetic consciousness—that sustain the connection between past, present, and future; when those capacities fail, coherence is thinned or lost, while consciousness itself continues. What the breakdowns do not show is that coherence is causally efficacious rather than epiphenomenal. A pattern that lapses when its supporting machinery lapses is equally consistent with the pattern doing no work of its own, so the causal claim rests on the Map's tenets rather than on the clinical cases ([see below](#relation-to-site-perspective)).
+
+## What Life-Story Psychology Measures
+
+Personality psychology measures narrative identity as features that trained raters code in life stories people tell or write on request, and its findings limit what this page may claim. The life story is dated to adolescence: Habermas and Bluck (2000) review evidence that the cognitive tools and social demands for constructing one develop then, and in a cross-sectional study of 102 participants aged 8 to 20 in one German city, coded coherence rose with age (Habermas & de Silveira, 2008). McAdams, whose model this is, separates the identity that arrives then from the self: "this is not to say that there is no 'self'", and it "would be absurd to suggest that children have no sense of self" (2001, p. 102). The finding dates the narrative layer and is silent about the subject. No source read for this page infers that a late-arriving narrative shows a subject was there earlier, and the page does not either.
+
+The link to well-being is modest and runs through what a story says more than how well it hangs together. In the largest structural study (McLean et al., 2020: 855 participants, three US samples, not preregistered), themes such as agency and redemption were associated with well-being; in the main sample the two factors holding the coherence scales were not. Among 47 adults in psychotherapy, with no control group, "the theme of agency, but not coherence, increased", and Adler adds that lagged models "cannot determine the causal pathways" (2012). The association is disputed: Gehrt et al. (2023, N = 235) report that it "disappears when controlling for the emotional valence of the stories told" and for general experience of autobiographical memory.
+
+Coded coherence may also differ from coherence as lived. Rater-coded temporal, causal and thematic coherence "did not correlate significantly" with a self-report questionnaire's subscales for the same three (Gehrt et al., 2024). This page's subject is the lived kind, so the literature neither confirms nor refutes its phenomenological claims. Strawson's Episodic/Diachronic typology appears never to have been operationalised: two searches found no empirical test, which is weak evidence of absence.
+
+Everything measured here is functional and representational: stories, codes, beliefs, reports. It bears on neither the Dualism tenet nor Bidirectional Interaction, and the limit on parsimony binds either side: a physicalist may not treat the sufficiency of a self-model story as settling whether the story is told to anyone, and the Map may not treat a retained report of being the same person as revealing a subject when a self-model predicts that report. The Map's claim that the subject selects rests on its tenet and is left where it was.
 
 ## Absence Without Pathology
 
@@ -116,3 +126,14 @@ Narrative coherence connects to the Map's foundational commitments through its d
 1. Velleman, J. D. (2005). "The Self as Narrator." In J. Christman & J. Anderson (Eds.), *Autonomy and the Challenges to Liberalism: New Essays*. Cambridge University Press. Reprinted in *Self to Self: Selected Essays* (Cambridge University Press, 2006).
 1. Strawson, G. (2004). "Against Narrativity." *Ratio*, 17(4), 428–452.
 1. Strawson, G. (2009). *Selves: An Essay in Revisionary Metaphysics*. Oxford University Press.
+1. Grilli, M. D., Wank, A. A., & Verfaellie, M. (2018). "The life stories of adults with amnesia: Insights into the contribution of the medial temporal lobes to the organization of autobiographical memory." *Neuropsychologia*, 110, 84–91. https://doi.org/10.1016/j.neuropsychologia.2017.03.013
+1. Craver, C. F., Kwan, D., Steindam, C., & Rosenbaum, R. S. (2014). "Individuals with episodic amnesia are not stuck in time." *Neuropsychologia*, 57, 191–195. https://doi.org/10.1016/j.neuropsychologia.2014.03.004
+1. Tippett, L. J., Prebble, S. C., & Addis, D. R. (2018). "The persistence of the self over time in mild cognitive impairment and Alzheimer's disease." *Frontiers in Psychology*, 9, 94. https://doi.org/10.3389/fpsyg.2018.00094
+1. Lely, J. C. G., Smid, G. E., Jongedijk, R. A., Knipscheer, J. W., & Kleber, R. J. (2019). "The effectiveness of narrative exposure therapy: A review, meta-analysis and meta-regression analysis." *European Journal of Psychotraumatology*, 10(1), 1550344. https://doi.org/10.1080/20008198.2018.1550344
+1. McAdams, D. P. (2001). "The psychology of life stories." *Review of General Psychology*, 5(2), 100–122. https://doi.org/10.1037/1089-2680.5.2.100
+1. Habermas, T., & Bluck, S. (2000). "Getting a life: The emergence of the life story in adolescence." *Psychological Bulletin*, 126(5), 748–769. https://doi.org/10.1037/0033-2909.126.5.748
+1. Habermas, T., & de Silveira, C. (2008). "The development of global coherence in life narratives across adolescence: Temporal, causal, and thematic aspects." *Developmental Psychology*, 44(3), 707–721. https://doi.org/10.1037/0012-1649.44.3.707
+1. McLean, K. C., Syed, M., Pasupathi, M., et al. (2020). "The empirical structure of narrative identity: The initial Big Three." *Journal of Personality and Social Psychology*, 119(4), 920–944. https://doi.org/10.1037/pspp0000247
+1. Adler, J. M. (2012). "Living into the story: Agency and coherence in a longitudinal study of narrative identity development and mental health over the course of psychotherapy." *Journal of Personality and Social Psychology*, 102(2), 367–389. https://doi.org/10.1037/a0025289
+1. Gehrt, T. B., Nielsen, N. P., Hoyle, R. H., Rubin, D. C., & Berntsen, D. (2023). "Narrative identity does not predict well-being when controlling for emotional valence." *Memory*, 31(8), 1051–1061. https://doi.org/10.1080/09658211.2023.2218632
+1. Gehrt, T. B., Nielsen, N. P., Hoyle, R. H., Rubin, D. C., & Berntsen, D. (2024). "Measuring narrative identity: Rater coding versus questionnaire-based approaches." *Memory*, 32(7), 863–873. https://doi.org/10.1080/09658211.2024.2359503
