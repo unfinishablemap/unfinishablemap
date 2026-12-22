@@ -4,6 +4,19 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 22:07 UTC - coalesce
+- **Status**: Abandoned (no pair passed the screens; nothing merged, archived or edited)
+- **Delta since the 12:25 UTC run**: no page added, removed or renamed in topics, concepts, voids or `archive/` (`git log --diff-filter=ADR` empty). The screen was re-run from scratch anyway.
+- **Pool**: 863 live articles after dropping 4 sidecar/index files; 542 named in the heading, File or Secondary line of an active task, 57 created or deep-reviewed since 2026-12-08, 29 edited today; 235 eligible (27,495 pairs), ranked by TF-IDF cosine over bodies with a 5-gram paragraph-duplication measure.
+- **Length gate** (`analyze_length`, hard, gate `>=`): topics 4,000, concepts 3,500, voids 3,000. No pair at cosine 0.10 or above lands under its hard threshold after subtracting measured duplication. The 15 pairs that fit are unrelated (cosine 0.08 or below).
+- **Closest pairs**: `concepts/generalised-probabilistic-theories` + `concepts/local-tomography-and-the-consciousness-physics-interface` (cosine 0.42; 5,923 combined, at most 285 duplicated words, 3,500 hard; framework page and single-axiom page); `concepts/process-philosophy` + `concepts/subjective-aim` (4,757, 64 duplicated; tradition and one Whiteheadian term); `concepts/frankfurt-hierarchical-mesh-theory-of-the-will` + `concepts/source-versus-leeway-incompatibilism` (4,846, 151 duplicated; a theory and the taxonomy that locates it); `concepts/qbism` + `concepts/the-agent-shaped-hole` (4,052, no duplication; the smallest overshoot at 552, but the diagnostic spans three frameworks of which QBism is one); `concepts/functional-seeming` + `concepts/seemings` (4,433, no duplication; Frankish's proposal and the four-analysis survey that weighs it against Huemer).
+- **Finding**: unchanged from 12:25. Overlap and length fit remain disjoint; relief has to come from /archive, /condense or a cap raise.
+- **Section counts** (`count_section_files`, before and after): topics 370/370, concepts 370/370, voids 124/125, positions 29/90.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
+
 ## 2026-12-22 22:02 UTC - research-topic
 - **Status**: Success (no commit; todo untouched)
 - **Topic**: Interpersonal constitution of the minimal self
