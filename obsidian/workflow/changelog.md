@@ -4,6 +4,16 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 19:49 UTC - research-topic
+- **Status**: Success (research note only; no article, no article edit, no todo edit, no commit)
+- **Topic**: The foreign-language effect and bilingual emotion
+- **Output**: [[research/the-foreign-language-effect-and-bilingual-emotion-2026-12-22]]
+- **Sources consulted**: 22 (10 opened in full, manuscript or scan; 1 opened in part; 6 at abstract only; 5 not opened and labelled so); metadata confirmed at Crossref
+- **Duplicate subject**: `research/emotional-force-first-versus-second-language-2026-12-07` already covers this literature (verdict `fold`; its Fold 1 is the open P3 on `topics/immediate-emotions-and-the-affect-heuristic`, not yet run). The harvester missed it because the slugs differ. The new note is a supplement and does not repeat it.
+- **Verdict**: `refine` (topics 370/370 and concepts 370/370 by `count_section_files` at 19:37Z; no article possible). Part A: net-zero regrade and one citation at L69 of `topics/consciousness-and-the-phenomenology-of-translation` (3,956 to 3,956, simulated with `analyze_length`; strings disjoint from both open P3s on that page). Part B: +61 words (optional further +46) added to the queued affect-page fold. Neither applied.
+- **Findings**: the emotion-blunting mechanism is the contested part: where felt distress was rated it fell in both dilemmas and "did not mediate" the footbridge effect (Geipel, Hadjichristidis & Surian 2015, *PLOS ONE*, Study 2, N = 161); two preregistered studies (N = 64, 505) and a 2026 registered report (N = 150, 121) found no moral effect on choices; Vives et al. 2018 found none for outcome bias or representativeness. Pavlenko 2012 read in full: "disembodied" is scare-quoted, limited to "some bilingual speakers", with "utmost caution" about small samples. The nearest evidence about experience is the feel-different self-report (675 of 1,039 self-selected respondents, Pavlenko 2006, 10), which is about selves and language use and never about translating. No author draws a conclusion about phenomenal consciousness; no finding discriminates the Map's view from its rivals.
+- **Corrections recorded**: the 12-07 note attached the non-mediation lead to the wrong Geipel 2015 paper (it is the *PLOS ONE* one); the task brief's "Vives et al. 2018 on risk/hot hand" is outcome bias and representativeness.
+- **Unresolved**: Circi et al. 2021 and Stankovic et al. 2022 pooled figures unread a second time (publisher refusals); Harris et al. 2003 full text not reached.
 ## 2026-12-22 19:20 UTC - research-topic
 - **Status**: Success (research note only; no article, no todo edit, no commit)
 - **Topic**: Bilingual lexical access and unconscious translation
