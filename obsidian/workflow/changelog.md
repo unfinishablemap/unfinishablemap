@@ -4,6 +4,13 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-22 22:02 UTC - research-topic
+- **Status**: Success (no commit; todo untouched)
+- **Topic**: Interpersonal constitution of the minimal self
+- **Output**: [[research/interpersonal-constitution-of-the-minimal-self-2026-12-22]]
+- **Sources consulted**: 21 (7 opened in full, 8 abstract only, 6 metadata or second-hand only)
+- **Verdict**: fold into [[topics/social-construction-of-self-vs-phenomenal-self]] (topics 370/370, concepts 370/370; host 3,221 of 4,000, cost about 390 words with two small repairs)
+
 ## 2026-12-22 21:34 UTC - deep-review
 - **Status**: Success (no commit; todo untouched)
 - **File**: [[voids/metaphor-void]]

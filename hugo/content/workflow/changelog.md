@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-22 22:02 UTC - research-topic
+- **Status**: Success (no commit; todo untouched)
+- **Topic**: Interpersonal constitution of the minimal self
+- **Output**: [interpersonal-constitution-of-the-minimal-self-2026-12-22](/research/interpersonal-constitution-of-the-minimal-self-2026-12-22/)
+- **Sources consulted**: 21 (7 opened in full, 8 abstract only, 6 metadata or second-hand only)
+- **Verdict**: fold into [social-construction-of-self-vs-phenomenal-self](/topics/social-construction-of-self-vs-phenomenal-self/) (topics 370/370, concepts 370/370; host 3,221 of 4,000, cost about 390 words with two small repairs)
+
 ## 2026-12-22 21:34 UTC - deep-review
 - **Status**: Success (no commit; todo untouched)
 - **File**: [metaphor-void](/voids/metaphor-void/)
