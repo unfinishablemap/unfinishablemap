@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 03:10 UTC - deep-review
+- **Status**: Success (no commit; todo untouched)
+- **File**: [recursion-void](/voids/recursion-void/)
+- **Word count**: 2219 → 2759 (+540; voids hard 3,000, driver ceiling 2,800)
+- **Critical issues addressed**: 10 (uncited Lewis et al. 2017 paraphrase plus unsourced "collapses"; mentalizing data presented as first-person metacognitive depth; "sixth or seventh order" unsourced; Stiller & Dunbar 2007 cited for a working-memory/executive-function correlation it does not report; unsourced "early adolescence" trajectory; depth-limit thesis credited to Sartre; instability thesis credited to Hofstadter; unsourced "depth three or four ... same bottleneck"; Occam tenet "demonstrated" by the void; four orphan references removed and five missing ones added)
+- **Medium issues addressed**: 7
+- **Enhancements made**: 2 (ceiling shown as contested in both directions with Wilson et al. 2023 and Jones et al. 2024; counting-convention caveat)
+- **Sources opened**: Lewis 2017, Valle 2015, Redshaw 2024, Jones 2024 (full text); Wilson 2023, Stiller & Dunbar 2007, Kinderman 1998, Karlsson 2007 (abstract); SEP phenomenological self-consciousness (live). NOT opened: O'Grady 2015, Sartre 1943, Hofstadter 2007
+- **Engagements**: resource/deflationary reading: Mode One conceded (measurements fit it); MWI Saunders/Wallace: Mode Three, unchanged
+- **Open-task relation**: `[[self-opacity|…]]` labels untouched (P3 relabel task still owed here); partly answers the P3 fifth-order-robustness research task
+- **Output**: [deep-review-2026-12-23-recursion-void](/reviews/deep-review-2026-12-23-recursion-void/)
 ## 2026-12-23 01:53 UTC - refine-draft
 - **Status**: Success (no commit; todo untouched)
 - **File**: [belief-update-across-fission-2026-12-08](/research/belief-update-across-fission-2026-12-08/); second file `voids/voids.md` (section index)
