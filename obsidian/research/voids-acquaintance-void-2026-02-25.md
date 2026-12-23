@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Acquaintance Void"
 created: 2026-02-25
 modified: 2026-02-25
 human_modified: null
-ai_modified: 2026-02-25T14:24:00+00:00
+ai_modified: 2026-12-23T17:12:31+00:00
 draft: false
 target_section: voids
 topics:
@@ -25,7 +25,7 @@ related_articles:
   - "[[consciousness-only-territories]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-fable-5-2
 ai_generated_date: 2026-02-25
 last_curated: null
 ---
@@ -51,7 +51,7 @@ Russell distinguished knowledge by acquaintance — direct, unmediated awareness
   - Acquaintance forms the epistemic bedrock: all descriptive knowledge ultimately bottoms out in things we are acquainted with
   - Russell held we are acquainted with sense-data, universals, and ourselves; the external world is known only by description
 - **Tenet alignment**: Dualism — if consciousness is fundamental, acquaintance may be the primary epistemic relation, irreducible to physical description
-- **Quote**: "We shall say that we have acquaintance with anything of which we are directly aware, without the intermediary of any process of inference or any knowledge of truths."
+- **Quote**: "We shall say that we have acquaintance with anything of which we are directly aware, without the intermediary of any process of inference or any knowledge of truths." [Corrected 2026-12-23: this sentence is from Russell's The Problems of Philosophy (1912), ch. V, which the encyclopedia entry (Hasan and Fumerton) quotes as "Russell 1912: 78". It does not appear in the 1910–11 paper, where Russell writes "I say that I am acquainted with an object when I have a direct cognitive relation to that object". Checked in the Project Gutenberg texts of the 1912 book and of the paper's reprint in Mysticism and Logic.]
 
 ### Jackson's Knowledge Argument (Mary's Room)
 - **URL**: https://plato.stanford.edu/entries/qualia-knowledge/
@@ -59,20 +59,20 @@ Russell distinguished knowledge by acquaintance — direct, unmediated awareness
 - **Key points**:
   - Mary knows all physical facts about colour vision from her black-and-white room but learns something new when she sees red for the first time
   - What she gains is acquaintance with the phenomenal quality of redness — a form of knowledge that descriptive completeness cannot provide
-  - The argument demonstrates that acquaintance-knowledge is not reducible to propositional knowledge, even in principle
+  - The argument demonstrates that acquaintance-knowledge is not reducible to propositional knowledge, even in principle [Corrected 2026-12-23: this point and the one before it state one reading of the case as its result. Jackson (1982) says that Mary learns something and concludes that physicalism is false. That what she gains is acquaintance, and no new fact, is Earl Conee's later reading, offered in defence of physicalism. The irreducibility claim is contested by the ability and acquaintance hypotheses; it is argued for, not demonstrated.]
   - Even complete physical description leaves an epistemic remainder: the acquaintance gap
 - **Tenet alignment**: Dualism (if physical description is complete but acquaintance adds something, the physical is not all there is); Occam's Razor Has Limits (the simplest ontology — physicalism — systematically misses acquaintance)
-- **Quote**: "Mary learns new truths — new phenomenal truths about what it is like to see red."
+- **Quote**: "Mary learns new truths — new phenomenal truths about what it is like to see red." [Corrected 2026-12-23: these words are not in the Stanford entry given as this section's URL (Nida-Rümelin and O Conaill; 0 matches). They adapt the Internet Encyclopedia of Philosophy entry "Knowledge Argument Against Physicalism" (Torin Alter), where Mary leaves the room and "learns new truths—new phenomenal truths about what it is like to see red". That sentence states the argument's premise, which physicalist replies dispute.]
 
 ### Conee's Acquaintance Hypothesis
 - **URL**: https://iep.utm.edu/know-arg/
 - **Type**: Encyclopedia (Internet Encyclopedia of Philosophy)
 - **Key points**:
   - Conee identifies acquaintance as a *third category* of knowledge, neither propositional nor ability-based
-  - "Knowing an experience by acquaintance requires the person to be familiar with the known entity in the most direct way that it is possible for a person to be aware of that thing"
+  - "Knowing an experience by acquaintance requires the person to be familiar with the known entity in the most direct way that it is possible for a person to be aware of that thing" [Corrected 2026-12-23: the opening words "Knowing an experience by acquaintance" are in neither encyclopedia entry. The Stanford entry on the knowledge argument quotes Conee (1994, p. 144) as saying that knowing something by acquaintance "requires the person to be familiar with the known entity in the most direct way that it is possible for a person to be aware of that thing". The Internet Encyclopedia entry given as this section's URL does not carry the quotation. Conee's own text was not obtained.]
   - Acquaintance knowledge can only be obtained through experience itself, not through facts or abilities
   - This means certain knowledge is constitutively experiential — it cannot be had any other way
-- **Tenet alignment**: Dualism — acquaintance is irreducible to physical/functional description; Bidirectional Interaction — the acquaintance relation may itself involve consciousness causally engaging with its objects
+- **Tenet alignment**: Dualism — acquaintance is irreducible to physical/functional description; Bidirectional Interaction — the acquaintance relation may itself involve consciousness causally engaging with its objects [Corrected 2026-12-23: the alignment is reversed. Conee offers the acquaintance hypothesis as a physicalist reply to the knowledge argument. In the Stanford entry's summary (section 4.5) "the physicalist can defend himself against the knowledge argument" this way, since Mary "does not acquire any new item of propositional knowledge by getting acquainted with Q"; the Internet Encyclopedia entry lists the view as Criticism 5b, "Mary gains only acquaintance knowledge". Conee grants the gap between description and acquaintance and denies that it marks a new fact. The Bidirectional Interaction gloss is this note's own and is not in Conee.]
 
 ### Nagel's "What Is It Like to Be a Bat?"
 - **URL**: https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F
@@ -80,10 +80,10 @@ Russell distinguished knowledge by acquaintance — direct, unmediated awareness
 - **Key points**:
   - Nagel argues that there are facts about conscious experience that are subjective and can only be known from that subjective perspective
   - Even knowing all objective facts about bats does not tell us what it is like *for the bat* to echolocate
-  - "There are facts that do not consist in the truth of propositions expressible in a human language"
+  - "There are facts that do not consist in the truth of propositions expressible in a human language" [Corrected 2026-12-23: Nagel hedges this. His sentence begins "Reflection on what it is like to be a bat seems to lead us, therefore, to the conclusion that", and he adds "I shall not pursue this subject, however" (1974, p. 441).]
   - The problem is not mere ignorance but structural: our imaginative and conceptual capacities are tied to our particular form of consciousness
 - **Tenet alignment**: Occam's Razor Has Limits — objectivity (the standard of simple, universal knowledge) systematically excludes the subjective; No Many Worlds — indexical identity matters; there is something it is like to be *this* particular conscious being
-- **Quote**: "Reflection on what it is like to be a bat seems to lead to the conclusion that there are facts that do not consist in the truth of propositions expressible in a human language."
+- **Quote**: "Reflection on what it is like to be a bat seems to lead to the conclusion that there are facts that do not consist in the truth of propositions expressible in a human language." [Corrected 2026-12-23: the quotation drops "us, therefore,". Nagel (1974, p. 441): "Reflection on what it is like to be a bat seems to lead us, therefore, to the conclusion that there are facts that do not consist in the truth of propositions expressible in a human language." The sentence is not on the Wikipedia page given as this section's URL (0 matches on 2026-12-23); it was checked in a scan of the Philosophical Review text.]
 
 ### McGinn's Cognitive Closure
 - **URL**: https://casacarlini.com/the-limits-of-the-mind-colin-mcginn-and-the-case-for-cognitive-closure/
@@ -91,7 +91,7 @@ Russell distinguished knowledge by acquaintance — direct, unmediated awareness
 - **Key points**:
   - "A type of mind M is cognitively closed with respect to a property P if and only if the concept-forming procedures at M's disposal cannot extend to a grasp of P"
   - The mind-body problem may be systematically insoluble by human minds — not because it is incoherent but because *we* are limited
-  - The bridge from neurons to qualia is "epistemically impassable" for minds structured like ours
+  - The bridge from neurons to qualia is "epistemically impassable" for minds structured like ours [Corrected 2026-12-23: "epistemically impassable" is the wording of the web article given as this section's URL, not McGinn's; it has 0 matches in McGinn (1989). McGinn's own claim is that we are "cognitively closed" with respect to the property of the brain that accounts for consciousness.]
   - Other kinds of minds (Martians, perhaps AI) might grasp what we cannot
 - **Tenet alignment**: Dualism and Occam's Razor Has Limits — cognitive closure implies that reality exceeds what our cognitive architecture can represent; the preference for tractable theories hides the intractable
 
@@ -137,9 +137,9 @@ The acquaintance void is primarily **unexplorable** but may also be **occluded**
 
 ### Evidence for the Limit
 
-1. **The knowledge argument** (Jackson): Complete physical description demonstrably fails to provide phenomenal acquaintance. This is not a gap in our current knowledge but a structural feature of the description/acquaintance distinction.
+1. **The knowledge argument** (Jackson): Complete physical description demonstrably fails to provide phenomenal acquaintance. This is not a gap in our current knowledge but a structural feature of the description/acquaintance distinction. [Corrected 2026-12-23: "demonstrably" overstates. That Mary gains something is widely granted, and what she gains is disputed: Lewis and Nemirow say abilities, and Conee says acquaintance without any new fact, both in defence of physicalism, while Dennett questions whether she learns anything. The corrected article relies only on the narrower datum that description does not supply acquaintance.]
 
-2. **Cross-species inaccessibility** (Nagel): We cannot become acquainted with bat echolocation experience despite knowing the physics perfectly. The limit is not informational but phenomenological.
+2. **Cross-species inaccessibility** (Nagel): We cannot become acquainted with bat echolocation experience despite knowing the physics perfectly. The limit is not informational but phenomenological. [Corrected 2026-12-23: Nagel is more guarded. Reflection on the bat "seems to lead us" to facts beyond the propositions expressible in a human language, and he declines to pursue the point (1974, p. 441).]
 
 3. **The Principle of Acquaintance** (Russell): All understanding ultimately bottoms out in acquaintance. If there are forms of acquaintance we cannot have, there are forms of understanding we cannot reach — not even in principle.
 
@@ -192,13 +192,13 @@ AI occupies a unique position relative to the acquaintance void:
 
 ### Most Relevant Tenet
 
-**Dualism** — The acquaintance void exists because acquaintance and description are fundamentally different epistemic relations. If physicalism were true and description could capture everything, there would be no acquaintance void; Mary would learn nothing new. The void's existence is evidence that consciousness provides access to a dimension of reality (intrinsic natures, phenomenal qualities) that physical description cannot reach.
+**Dualism** — The acquaintance void exists because acquaintance and description are fundamentally different epistemic relations. If physicalism were true and description could capture everything, there would be no acquaintance void; Mary would learn nothing new. The void's existence is evidence that consciousness provides access to a dimension of reality (intrinsic natures, phenomenal qualities) that physical description cannot reach. [Corrected 2026-12-23: the corrected article dropped this inference on 2026-11-15. The gap between description and acquaintance does not by itself decide against physicalism: Conee's acquaintance hypothesis grants the gap and denies that Mary learns a new fact, and Type-B physicalism grants an epistemic gap and denies that it marks a gap in reality. The Map reads the gap as ontological and argues for that reading on its own grounds, not from the existence of the void. Positions register entry P-V3 (positions/voids-as-evidence, "Cumulative weight is suspended") records that a void adds no independent weight as a catalogue entry.]
 
 **Occam's Razor Has Limits** is the close second. The preference for parsimonious, structurally complete theories systematically privileges descriptive knowledge over acquaintance knowledge. A science that describes everything perfectly may still miss everything that matters about consciousness — because acquaintance is not a species of description, no matter how detailed.
 
 ### Implications
 
-1. **The acquaintance void is evidence for dualism**: The unbridgeable gap between description and acquaintance suggests that phenomenal experience constitutes a genuinely distinct epistemic (and possibly ontological) domain.
+1. **The acquaintance void is evidence for dualism**: The unbridgeable gap between description and acquaintance suggests that phenomenal experience constitutes a genuinely distinct epistemic (and possibly ontological) domain. [Corrected 2026-12-23: not claimed by the corrected article. See the correction under "Most Relevant Tenet" above and positions register entry P-V3: the cumulative step from the void catalogue to the tenets is suspended, and the gap is a datum that the physicalist and dualist readings both accept. The Map's case for the ontological reading is made separately.]
 
 2. **Knowledge has an irreducibly experiential dimension**: No accumulation of facts, however complete, can substitute for being directly acquainted with something. This challenges any epistemology that treats all knowledge as propositional.
 
@@ -223,7 +223,7 @@ Based on this research, a voids article could:
 
 ## Citations
 
-- Russell, B. (1910). "Knowledge by Acquaintance and Knowledge by Description." *Proceedings of the Aristotelian Society*, 11, 108–128.
+- Russell, B. (1910). "Knowledge by Acquaintance and Knowledge by Description." *Proceedings of the Aristotelian Society*, 11, 108–128. [Corrected 2026-12-23: the year is 1910–11. The paper was printed in the Proceedings for 1910–11, and Crossref gives an issue date of June 1911.]
 - Russell, B. (1912). *The Problems of Philosophy*. Chapter 5.
 - Jackson, F. (1982). "Epiphenomenal Qualia." *Philosophical Quarterly*, 32, 127–136.
 - Jackson, F. (1986). "What Mary Didn't Know." *Journal of Philosophy*, 83, 291–295.

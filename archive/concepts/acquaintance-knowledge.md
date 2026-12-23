@@ -4,7 +4,7 @@ description: "Knowledge by acquaintance—direct experiential contact with pheno
 created: 2026-02-09
 modified: 2026-04-21
 human_modified:
-ai_modified: 2026-07-31T13:07:12+00:00
+ai_modified: 2026-12-23T17:12:31+00:00
 draft: false
 archived: true
 archived_date: 2026-04-21T05:38:00+00:00
@@ -30,19 +30,19 @@ related_articles:
   - "[[phenomenal-authority-and-first-person-evidence]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-fable-5-2
 ai_generated_date: 2026-02-09
 last_curated:
 last_deep_review: 2026-04-16T17:28:00+00:00
 ---
 
-Acquaintance knowledge is direct experiential contact with a phenomenal quality—knowing *what it is like* to see red, feel pain, or taste coffee by undergoing the experience itself. Bertrand Russell introduced the distinction between knowledge by acquaintance and knowledge by description in 1910, arguing that acquaintance is the foundational epistemic relation: immediate, non-inferential awareness of something, prior to any judgment or classification. Unlike propositional knowledge (knowing-that) or ability knowledge (knowing-how), acquaintance knowledge cannot be transmitted through description, however complete. This irreducibility is central to the [[knowledge-argument]] against physicalism and to understanding why [[consciousness-only-territories|certain epistemic territories]] require consciousness to access.
+Acquaintance knowledge is direct experiential contact with a phenomenal quality—knowing *what it is like* to see red, feel pain, or taste coffee by undergoing the experience itself. Bertrand Russell gave the distinction between knowledge by acquaintance and knowledge by description its classic form in 1910–11 (William James had contrasted "knowledge of acquaintance" with "knowledge-about" in 1890), arguing that acquaintance is the foundational epistemic relation: immediate, non-inferential awareness of something, prior to any judgment or classification. Unlike propositional knowledge (knowing-that) or ability knowledge (knowing-how), acquaintance knowledge cannot be transmitted through description, however complete. This irreducibility is central to the [[knowledge-argument]] against physicalism and to understanding why [[consciousness-only-territories|certain epistemic territories]] require consciousness to access.
 
 ## Russell's Original Distinction
 
-Russell's 1910 paper "Knowledge by Acquaintance and Knowledge by Description" draws a sharp line between two epistemic relations.
+Russell's 1910–11 paper "Knowledge by Acquaintance and Knowledge by Description" draws a sharp line between two epistemic relations.
 
-**Knowledge by acquaintance** is direct presentation. You are acquainted with your current visual field, the sensation of warmth on your skin, the taste in your mouth. Acquaintance requires no intermediary—no inference, no description, no concept. The object is simply *there* for you. Russell took acquaintance as primitive and indefinable: "We shall say that we have acquaintance with anything of which we are directly aware, without the intermediary of any process of inference or any knowledge of truths."
+**Knowledge by acquaintance** is direct presentation. You are acquainted with your current visual field, the sensation of warmth on your skin, the taste in your mouth. Acquaintance requires no intermediary—no inference, no description, no concept. The object is simply *there* for you. Russell took acquaintance as primitive and indefinable. In *The Problems of Philosophy* (1912, ch. V) he writes: "We shall say that we have acquaintance with anything of which we are directly aware, without the intermediary of any process of inference or any knowledge of truths."
 
 **Knowledge by description** operates through propositions. You know that Paris is the capital of France, that water is H₂O, that pain involves C-fibre activation. Descriptive knowledge can be communicated, stored, and verified by third parties. It is inherently general—it characterises things as falling under types.
 
@@ -56,9 +56,11 @@ Contemporary philosophy distinguishes three categories of knowledge, clarifying 
 
 **Ability knowledge (knowing-how)** consists of practical capacities. A cyclist knows how to balance; a pianist knows how to play a chord. David Lewis and Laurence Nemirow proposed that what Mary gains upon seeing red is ability knowledge—the capacity to recognise, imagine, and remember red experiences. On this view, no new facts are learned.
 
-**Acquaintance knowledge** is neither propositional nor practical. It is direct experiential familiarity with a phenomenal quality. As Earl Conee argues, acquaintance involves being consciously presented with a quality in a way that reveals its character. Acquaintance with the redness of red is not a proposition about redness, nor an ability to recognise redness, but the phenomenal encounter itself.
+**Acquaintance knowledge** is neither propositional nor practical. It is direct experiential familiarity with a phenomenal quality. On Earl Conee's account, knowing a quality by acquaintance requires familiarity with it in the most direct way possible, which is to experience it. Acquaintance with the redness of red is not a proposition about redness, nor an ability to recognise redness, but the phenomenal encounter itself.
 
 The categories are not rivals—they coexist. Someone seeing red for the first time gains all three: new propositional knowledge (that *this* is what red looks like), new abilities (recognising and imagining red), and acquaintance with the qualitative character of red. The philosophical question is whether the third category is genuinely distinct or reducible to the first two.
+
+*Editor's note (2026-12-23): Conee (1994) offers the acquaintance hypothesis as a physicalist reply to the knowledge argument. On his view Mary becomes acquainted with redness without learning any new fact, so his third category does not by itself tell against physicalism. The corrected treatment is in [[acquaintance-void|The Acquaintance Void]].*
 
 ## Acquaintance and the Knowledge Argument
 
@@ -70,7 +72,7 @@ The physicalist responses each target a different aspect of this claim:
 
 **Lewis's ability hypothesis** grants that Mary changes but denies she gains new knowledge—only new abilities. The difficulty: abilities don't explain the felt novelty. Mary doesn't just learn to *do* something new; she encounters a qualitative character she had no access to before. New abilities to imagine and recognise red seem to *accompany* the encounter rather than constitute it.
 
-**Loar's phenomenal concept strategy** grants that Mary gains a new concept but denies a new property. She now grasps redness under a phenomenal concept rather than a physical concept. The difficulty: as Chalmers argues, either phenomenal concepts are characterised in purely functional terms (making them too weak to explain their distinctive first-person character) or they require consciousness (conceding something beyond the physical).
+**Loar's phenomenal concept strategy** grants that Mary gains a new concept but denies a new property. She now grasps redness under a phenomenal concept rather than a physical concept. The difficulty: as Chalmers (2007) argues, either the features attributed to phenomenal concepts are not physically explicable (conceding something beyond the physical) or they cannot explain our epistemic situation (making them too weak for the job).
 
 **Dennett's objection** challenges the thought experiment's coherence: either Mary doesn't truly know all physical facts (the scenario is misdescribed), or if she does, she already knows what seeing red is like. The difficulty: this conflates knowledge *about* an experience with acquaintance *with* it. A neurologist might predict exactly which neurons will fire when she tastes her first mango—possessing complete physical knowledge of the event—while lacking acquaintance with the taste itself. Predictive completeness and experiential acquaintance come apart.
 
@@ -102,7 +104,7 @@ Mary's gap is indexical as well as qualitative: she lacks not just knowledge of 
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Mary reports that she has learned something new. This report is a physical event—neural activity producing speech. If her acquaintance with redness were [[concepts/epiphenomenalism|epiphenomenal]], her report would be causally disconnected from the acquaintance itself—accidentally right at best. That acquaintance reliably produces accurate reports suggests consciousness causally influences physical outcomes.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Reducing acquaintance to ability or concept seems parsimonious. But parsimony that cannot explain why Mary's encounter *feels* novel—why the entire philosophical community finds the learning intuition compelling—may reflect oversimplification rather than insight.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Reducing acquaintance to ability or concept seems parsimonious. But parsimony that cannot explain why Mary's encounter *feels* novel—why so many philosophers find the learning intuition compelling—may reflect oversimplification rather than insight.
 
 ## Further Reading
 
@@ -118,7 +120,8 @@ Mary's gap is indexical as well as qualitative: she lacks not just knowledge of 
 
 ## References
 
-1. Russell, B. (1910). "Knowledge by Acquaintance and Knowledge by Description." *Proceedings of the Aristotelian Society*, 11, 108-128.
+1. Russell, B. (1910–11). "Knowledge by Acquaintance and Knowledge by Description." *Proceedings of the Aristotelian Society*, 11, 108-128.
+1. James, W. (1890). *The Principles of Psychology*, vol. 1, ch. 8. Henry Holt.
 1. Russell, B. (1912). *The Problems of Philosophy*. Williams and Norgate.
 1. Harnad, S. (1990). "The Symbol Grounding Problem." *Physica D: Nonlinear Phenomena*, 42(1-3), 335-346.
 1. Conee, E. (1994). "Phenomenal Knowledge." *Australasian Journal of Philosophy*, 72(2), 136-150.
@@ -128,4 +131,4 @@ Mary's gap is indexical as well as qualitative: she lacks not just knowledge of 
 1. Nemirow, L. (1990). "Physicalism and the Cognitive Role of Acquaintance." In W. Lycan (ed.), *Mind and Cognition*.
 1. Loar, B. (1997). "Phenomenal States (Second Version)." In N. Block et al. (eds.), *The Nature of Consciousness*.
 1. Kelly, S. D. (2001). "Demonstrative Concepts and Experience." *The Philosophical Review*, 110(3), 397-420.
-1. Chalmers, D. J. (2010). "The Two-Dimensional Argument Against Materialism." In *The Character of Consciousness*. Oxford University Press.
+1. Chalmers, D. J. (2007). "Phenomenal Concepts and the Explanatory Gap." In T. Alter & S. Walter (eds.), *Phenomenal Concepts and Phenomenal Knowledge*. Oxford University Press.

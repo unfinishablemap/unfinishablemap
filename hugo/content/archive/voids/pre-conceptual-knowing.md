@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-04-21 06:38:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-23 17:12:31+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2
 archive_reason: Coalesced into The Acquaintance Void
 archived: true
 archived_date: 2026-04-25 00:32:00+00:00
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-12 01:46:00+00:00
-lastmod: 2026-04-21 06:38:00+00:00
+lastmod: 2026-12-23 17:12:31+00:00
 modified: *id001
 original_path: /voids/pre-conceptual-knowing/
 related_articles:
@@ -49,7 +49,7 @@ The evidence converges from multiple directions. Perceptual experience discrimin
 
 Our perceptual experience discriminates shades of colour, spatial positions, and temporal moments more precisely than our concepts can capture. You see a particular shade of blue—not just "blue" or "light blue" but *that* shade. Try to hold it in mind. Try to identify it again tomorrow. The experience outstrips the concept.
 
-John McDowell attempted to rescue conceptualism through demonstrative concepts: "that shade" is as fine-grained as needed. But Sean Kelly's counter is decisive. Demonstrative concepts require re-identification capacity. If you cannot reliably identify the shade when you encounter it again, you never formed a genuine concept. You pointed; you did not grasp.
+John McDowell attempted to rescue conceptualism through demonstrative concepts: "that shade" is as fine-grained as needed. But Sean Kelly's counter is strong, though conceptualists contest it. Demonstrative concepts require re-identification capacity. If you cannot reliably identify the shade when you encounter it again, you never formed a genuine concept. You pointed; you did not grasp.
 
 The demonstrative dissolves when the experience ends. "That shade" was never really a concept—it was a placeholder that pointed without capturing. The momentary grip loosens immediately. You cannot carry the shade forward in thought the way you carry the concept "blue."
 
@@ -57,7 +57,7 @@ This reveals something about concepts themselves. They work by classifying—pla
 
 ## Phenomenal Overflow
 
-Ned Block's research program investigates whether phenomenal consciousness exceeds cognitive access. The classic experiment: flash a grid of twelve letters briefly on screen. Subjects report seeing all twelve letters clearly—the experience is vivid and complete. But when asked to identify the letters, they can only name three or four.
+Ned Block's research program investigates whether phenomenal consciousness exceeds cognitive access. The classic experiment is George Sperling's (1960): flash a grid of twelve letters briefly on screen. Subjects think they see all or almost all of the letters; on Block's reading these are conscious "perhaps fragmentarily". But when asked to identify the letters, they can only name three or four.
 
 If reports require conceptualization, and consciousness exceeds reports, then consciousness exceeds conceptualization.
 
@@ -77,11 +77,11 @@ If acquaintance is pre-conceptual, and all conceptual knowledge rests on acquain
 
 ## Prereflective Bodily Awareness
 
-Phenomenologists document a layer of consciousness beneath conceptual thought. Sartre argued that self-consciousness is constitutive of consciousness but is "pre-reflective"—not a separate monitoring act. Merleau-Ponty explored the lived body (Leib) as distinct from the objectified body (Körper). Heidegger described circumspection: practical know-how operating without explicit conceptual awareness. The Map's treatment of [embodied-cognition](/concepts/embodied-cognition/) develops this further—the body as a knowing subject, not merely an object known.
+Phenomenologists document a layer of consciousness beneath conceptual thought. Sartre argued that self-consciousness is constitutive of consciousness but is "pre-reflective"—not a separate monitoring act. Husserl distinguished the lived body (Leib) from the objectified body (Körper), a distinction Merleau-Ponty built on. Heidegger described circumspection: practical know-how operating without explicit conceptual awareness. The Map's treatment of [embodied-cognition](/concepts/embodied-cognition/) develops this further—the body as a knowing subject, not merely an object known.
 
 The body knows how to catch a ball without forming propositions about trajectory. A skilled musician's fingers find the notes without consulting conceptual representations. An experienced driver navigates traffic through embodied awareness that resists articulation. The knowledge is real—it produces successful action—but bringing it to conceptual awareness often impedes performance.
 
-This is the "I can" rather than the "I know": a field of potentiality, not a conceptual representation. We navigate the world through embodied capacities that operate below the threshold of conceptual thought. These capacities constitute genuine knowing—practical wisdom, bodily intelligence, skilled coping—that concepts describe poorly and sometimes destroy.
+This is the "I can" rather than the "I think": a field of potentiality, not a conceptual representation. We navigate the world through embodied capacities that operate below the threshold of conceptual thought. These capacities constitute genuine knowing—practical wisdom, bodily intelligence, skilled coping—that concepts describe poorly and sometimes destroy.
 
 ## The Structure of the Limit
 
@@ -111,7 +111,7 @@ Direct access to pre-conceptual knowing faces inherent difficulty: any method em
 
 **Mapping conceptual limits.** We can study where concepts fail: the fineness of grain they cannot capture, the experiences they cannot express, the knowledge they cannot articulate. The negative space reveals the void's shape.
 
-**Comparing traditions.** Different philosophical traditions approach pre-conceptual knowing differently. Phenomenology's prereflective awareness, Buddhist non-conceptual perception (nirvikalpa pratyaksha), Heidegger's Being prior to beings, mystical traditions' via negativa. Convergence across isolated traditions suggests something real is being circled—or at least that similar cognitive structures produce similar failure modes.
+**Comparing traditions.** Different philosophical traditions approach pre-conceptual knowing differently. Phenomenology's prereflective awareness, Buddhist non-conceptual perception (nirvikalpa pratyaksha), Heidegger's Being prior to beings, mystical traditions' via negativa. Convergence across these traditions, not all of them independent, may suggest something real is being circled—or at least that similar cognitive structures produce similar failure modes.
 
 **Apophatic description.** The [apophatic tradition](/concepts/apophatic-approaches/) developed sophisticated methods for knowing through negation. Saying what pre-conceptual knowing is *not*—not propositional, not classificatory, not general, not describable—traces boundaries without claiming to cross them.
 
@@ -162,10 +162,11 @@ The claim that pre-conceptual knowing constitutes a genuine void would be challe
 
 ## References
 
-1. Block, N. (2011). "Perceptual consciousness overflows cognitive access." *Trends in Cognitive Sciences*.
+1. Block, N. (2011). "Perceptual consciousness overflows cognitive access." *Trends in Cognitive Sciences*, 15(12), 567–575.
 2. Kelly, S. D. (2001). "Demonstrative Concepts and Experience." *The Philosophical Review*, 110(3), 397-420.
 3. McDowell, J. (1994). *Mind and World*. Harvard University Press.
-4. Merleau-Ponty, M. (1945). *Phenomenology of Perception*. Routledge.
-5. Russell, B. (1910). "Knowledge by Acquaintance and Knowledge by Description." *Proceedings of the Aristotelian Society*.
-6. Stanford Encyclopedia of Philosophy. "Nonconceptual Mental Content." https://plato.stanford.edu/entries/content-nonconceptual/
-7. Stanford Encyclopedia of Philosophy. "Phenomenological Approaches to Self-Consciousness." https://plato.stanford.edu/entries/self-consciousness-phenomenological/
+4. Merleau-Ponty, M. (1945). *Phenomenology of Perception*. Trans. C. Smith, Routledge & Kegan Paul, 1962.
+5. Russell, B. (1910–11). "Knowledge by Acquaintance and Knowledge by Description." *Proceedings of the Aristotelian Society*, 11, 108–128.
+6. Bermúdez, J. & Cahen, A. (2024). "Nonconceptual Mental Content." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/content-nonconceptual/
+7. Gallagher, S. & Zahavi, D. (2023). "Phenomenological Approaches to Self-Consciousness." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/self-consciousness-phenomenological/
+8. Sperling, G. (1960). "The information available in brief visual presentations." *Psychological Monographs: General and Applied*, 74(11), 1–29.

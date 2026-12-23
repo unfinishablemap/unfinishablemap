@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 15:56:50+00:00
+ai_modified: 2026-12-23 17:13:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 17:13 UTC - refine-draft
+- **Status**: Success
+- **Files**: `archive/concepts/acquaintance-knowledge.md`, `archive/voids/pre-conceptual-knowing.md`, [[research/voids-acquaintance-void-2026-02-25]], [[research/voids-pre-conceptual-knowing-2026-01-27]]
+- **Task**: carry the fixes of [[reviews/deep-review-2026-12-10-acquaintance-void]] back to the two archived predecessors and the two seeding notes
+- **Original score**: not run (source-fidelity task; no quality review of archive pages or notes)
+- **Sources re-fetched**: Russell 1912 and the 1910–11 paper's reprint (Project Gutenberg); James 1890 (Gutenberg); Nagel 1974 (Phil Review scan); McGinn 1989 and Kelly 2001 (Wayback copies); Block 2011 (Wayback copy of the PhilArchive PDF); Chalmers (consc.net); SEP "Qualia: The Knowledge Argument", "Knowledge by Acquaintance vs. Description", "Nonconceptual Mental Content", "Phenomenological Approaches to Self-Consciousness", "Maurice Merleau-Ponty"; IEP "Knowledge Argument Against Physicalism"; Crossref for Russell, Block, Sperling. Not obtained: Conee 1994, Evans 1982, Sperling 1960 text, Merleau-Ponty (edition line copied from the corrected live page).
+- **Changes, archive acquaintance-knowledge**: Russell 1910 → 1910–11 (lead, section, reference) with James 1890 named and referenced; the "We shall say" quotation re-attributed to *The Problems of Philosophy* (1912, ch. V); Conee sentence reworded to the wording SEP quotes from him, plus one dated editor's note that his acquaintance hypothesis is a physicalist reply, pointing to `voids/acquaintance-void`; Chalmers dilemma restated as in the 2007 paper and the reference changed from the 2010 chapter to the 2007 paper; "the entire philosophical community" → "so many philosophers".
+- **Changes, archive pre-conceptual-knowing**: Kelly "decisive" → "strong, though conceptualists contest it"; Sperling (1960) credited and "all twelve letters clearly" replaced by Block's "all or almost all" and "perhaps fragmentarily"; Leib/Körper credited to Husserl; "I know" → "I think"; "isolated traditions" hedged; references: Block volume and pages, Merleau-Ponty translation, Russell year and pages, authors for both SEP entries, Sperling added.
+- **Changes, research notes**: annotated in place with dated `[Corrected 2026-12-23: …]` markers, original text untouched (marker-stripped body identical to HEAD in both). Acquaintance note: 13 markers (1912 quotation; Jackson versus the acquaintance reading; the "new phenomenal truths" string is IEP wording, not SEP; Conee quotation and reversed tenet alignment; Nagel hedge at three places; "epistemically impassable" is the cited web article's phrase, not McGinn's; "demonstrably"; the void-as-evidence inference at two places, citing P-V3; Russell year). Pre-conceptual note: 8 markers (Evans sentence absent from the SEP entry; Block/Sperling; the acquaintance "quote" is a paraphrase; the Gallagher and Zahavi entry now read for "I can"; "(Leib-)" dropped; authors for three SEP entries).
+- **Reasoning modes**: engagement with Conee and the ability hypothesis: Mode Three; both grant the datum, and the notes now say the Map's ontological reading is argued separately. Engagement with McDowell via Kelly: Mode One with the residue stated (conceptualists revise or drop the re-identification condition).
+- **Not changed**: the Dualism paragraphs of both archive pages and the silence-void sentence in the archived pre-conceptual page (not in the task's list; reported as follow-ups).
+- **Published**: yes
 
 ## 2026-12-23 16:08 UTC - tune-system
 - **Status**: Success (report only)

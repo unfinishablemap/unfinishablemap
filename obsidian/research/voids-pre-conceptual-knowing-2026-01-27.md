@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Void of Pre-Conceptual Knowing"
 created: 2026-01-27
 modified: 2026-11-18
 human_modified: null
-ai_modified: 2026-11-18T22:05:20+00:00
+ai_modified: 2026-12-23T17:12:31+00:00
 draft: false
 target_section: voids
 topics:
@@ -49,7 +49,7 @@ Does conceptual thought—the capacity to form and apply concepts—grant access
   - Evans characterized an "informational system" as the substratum of cognitive lives, connecting us to world, past, and others
   - The debate: is nonconceptual content merely sub-personal processing, or conscious experience prior to conceptualization?
 - **Tenet alignment**: Supports the existence of cognitive territories that concepts cannot fully capture
-- **Quote**: "It is preferable to take the notion of being in an informational state with such-and-such content as a primitive notion for philosophy, rather than to attempt to characterize it in terms of belief."
+- **Quote**: "It is preferable to take the notion of being in an informational state with such-and-such content as a primitive notion for philosophy, rather than to attempt to characterize it in terms of belief." [Corrected 2026-12-23: this sentence is not in the Stanford entry given as this section's URL (Bermúdez and Cahen, revised 17 July 2024; 0 matches). It may be from Evans's The Varieties of Reference (1982), which was not obtained, so the wording is unverified. What the entry does quote from Evans is the fineness-of-grain question: "Do we really understand the proposal that we have as many color concepts as there are shades of color that we can sensibly discriminate?" (1982, p. 229).]
 
 ### The Fineness of Grain Argument
 - **URL**: https://philarchive.org/rec/CONDPO (Connolly, "Does Perception Outstrip Our Concepts in Fineness of Grain?")
@@ -67,7 +67,7 @@ Does conceptual thought—the capacity to form and apply concepts—grant access
 - **Type**: Academic paper (Trends in Cognitive Sciences, 2011)
 - **Key points**:
   - The overflow argument: perceptual consciousness is richer than cognitive access—we're conscious of more than we can report or think about
-  - Sperling paradigm evidence: all 12 letters in a grid are phenomenally conscious, but only 3-4 can be cognitively accessed
+  - Sperling paradigm evidence: all 12 letters in a grid are phenomenally conscious, but only 3-4 can be cognitively accessed [Corrected 2026-12-23: hardened. Block (2011, p. 567) says subjects "thought they could see all or almost all of the letters", and that on the overflow argument "all or almost all of the 12 items are consciously represented, perhaps fragmentarily". The experiment is George Sperling's (1960).]
   - Phenomenology overflows accessibility—conscious experience exceeds what concepts and attention can capture
   - Contested by some who argue the "rich" experience is illusory or constructed
 - **Tenet alignment**: Supports bidirectional interaction—consciousness contains more than cognitive access (the reportable, conceptual level) can reach
@@ -82,7 +82,7 @@ Does conceptual thought—the capacity to form and apply concepts—grant access
   - Acquaintance with sense-data is the foundation of all knowledge—we can never be acquainted with physical objects themselves
   - Acquaintance is taken as primitive, indefinable—the "conceptual atom" on which epistemology is built
 - **Tenet alignment**: Directly supports the void—there is a mode of knowing (acquaintance) that is pre-conceptual and cannot be reduced to conceptual description
-- **Quote**: "Acquaintance can be understood to be a relation of direct awareness in which something is presented to the subject. As a form of awareness, it is both non-judgmental and non-conceptual."
+- **Quote**: "Acquaintance can be understood to be a relation of direct awareness in which something is presented to the subject. As a form of awareness, it is both non-judgmental and non-conceptual." [Corrected 2026-12-23: not a quotation. The Stanford entry (Hasan and Fumerton, revised 2019) has no such sentence. Its nearest wording is that Russell characterises acquaintance "as a relation of direct awareness" and that acquaintance is "a nonjudgmental and nonconceptual form of awareness"; the sentence above joins and rewords the two.]
 
 ### Phenomenology of Prereflective Awareness
 - **URL**: https://plato.stanford.edu/entries/self-consciousness-phenomenological/
@@ -90,10 +90,10 @@ Does conceptual thought—the capacity to form and apply concepts—grant access
 - **Key points**:
   - Sartre: self-consciousness is constitutive of consciousness but is "pre-reflective"—not a separate monitoring
   - Husserl distinguished lived body (Leib) from objectified body (Körper)—prereflective bodily awareness versus thematic attention
-  - The body is experienced as "I can" not "I know"—a field of potentiality, not a conceptual representation [Correction 2026-11-18: the Stanford Encyclopedia entry on Merleau-Ponty (Toadvine, rev. 2023) has the body's relation to space intentional as an "I can" rather than an "I think", characterised "after Husserl"; "I know" is not in it, and the wording is Toadvine's summary. Whether the entry cited for this section has the phrase: not obtained.]
+  - The body is experienced as "I can" not "I know"—a field of potentiality, not a conceptual representation [Correction 2026-11-18: the Stanford Encyclopedia entry on Merleau-Ponty (Toadvine, rev. 2023) has the body's relation to space intentional as an "I can" rather than an "I think", characterised "after Husserl"; "I know" is not in it, and the wording is Toadvine's summary. Whether the entry cited for this section has the phrase: not obtained.] [Corrected 2026-12-23: the entry cited for this section (Gallagher and Zahavi, revised 2023) has now been read. It says that tacit awareness of one's body always registers as an "I can", and that the body is experienced "not as an object, but as a field of activity". It credits the Leib and Körper distinction to Husserl and draws no contrast with "I know".]
   - Heidegger's "circumspection": practical know-how that operates without explicit conceptual awareness
 - **Tenet alignment**: Shows consciousness operating in modes prior to conceptualization—supports irreducibility of experience to conceptual content
-- **Quote**: "Pre-reflective body-awareness is not a type of object-perception, but it is an essential element of every such perception."
+- **Quote**: "Pre-reflective body-awareness is not a type of object-perception, but it is an essential element of every such perception." [Corrected 2026-12-23: the entry reads "Prereflective body- (Leib-) awareness is not a type of object-perception, but it is an essential element of every such perception". The quotation above drops "(Leib-)" and respells the first word.]
 
 ### Wittgenstein on Saying and Showing
 - **URL**: https://www.tandfonline.com/doi/full/10.1080/00131857.2022.2053109
@@ -245,11 +245,11 @@ Based on this research, a voids article could:
 
 ## Citations
 
-1. Stanford Encyclopedia of Philosophy. "Nonconceptual Mental Content." https://plato.stanford.edu/entries/content-nonconceptual/
+1. Stanford Encyclopedia of Philosophy. "Nonconceptual Mental Content." https://plato.stanford.edu/entries/content-nonconceptual/ [Corrected 2026-12-23: authors José Bermúdez and Arnon Cahen.]
 
-2. Stanford Encyclopedia of Philosophy. "Knowledge by Acquaintance vs. Description." https://plato.stanford.edu/entries/knowledge-acquaindescrip/
+2. Stanford Encyclopedia of Philosophy. "Knowledge by Acquaintance vs. Description." https://plato.stanford.edu/entries/knowledge-acquaindescrip/ [Corrected 2026-12-23: authors Ali Hasan and Richard Fumerton.]
 
-3. Stanford Encyclopedia of Philosophy. "Phenomenological Approaches to Self-Consciousness." https://plato.stanford.edu/entries/self-consciousness-phenomenological/
+3. Stanford Encyclopedia of Philosophy. "Phenomenological Approaches to Self-Consciousness." https://plato.stanford.edu/entries/self-consciousness-phenomenological/ [Corrected 2026-12-23: authors Shaun Gallagher and Dan Zahavi.]
 
 4. Block, Ned. "Perceptual consciousness overflows cognitive access." *Trends in Cognitive Sciences*, 2011. https://pubmed.ncbi.nlm.nih.gov/22078929/
 
