@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 00:52 UTC - refine-draft
+- **Status**: Success (no commit; todo untouched)
+- **File**: [graduated-middle-path-valence-modulated-attention](/topics/graduated-middle-path-valence-modulated-attention/)
+- **Review**: [optimistic-2026-12-12-attention-wing](/reviews/optimistic-2026-12-12-attention-wing/) Priority List item 3 (all three OLD strings matched at count 1)
+- **Original score**: not run (`scripts/curate.py` does not exist; targeted refine against review-specified strings)
+- **Changes**: Coupling specification made mechanism-neutral per [P-Q4](/positions/quantum-interface/#p-q4). "The Coupling, Specified" para 1: attention "biases which of the brain's prepared outcomes becomes actual"; post-decoherence selection ranked first, Stapp's Zeno as a variant below it; both liabilities named (decoherence timescale for Zeno, bias-without-deviation / [P-Q3](/positions/quantum-interface/#p-q3) for post-decoherence selection); "that one channel" → "the one attentional channel" (antecedent now three sentences back). Para 2: targeting and gain defined on the attentional bias, no observation-rate vocabulary; the physical work stated per candidate (post-decoherence selection tilts which outcome becomes actual; the Zeno variant raises observation frequency). Para 3: "a candidate physical implementation … the decoherence liability" → "candidate physical implementations … the liabilities". Audit section: "which neural pattern gets stabilised" → "becomes actual" (same presupposition, outside the review's list). The parsimony sentence, the Minimal Quantum Interaction tenet paragraph and the clamp battery untouched. Zeno occurrences 3 → 3 (on 2 lines both times), all now variant-labelled. Length 2,902 → 2,922 (review planned +14; +6 over from stating each candidate's contribution separately and the two extra fixes). ai_system + claude-fable-5-2.
+- **Reasoning modes**: no named-opponent reply edited.
+- **Published**: yes
+
 ## 2026-12-23 00:23 UTC - refine-draft
 - **Status**: Success (no commit; todo untouched)
 - **File**: [attention-and-the-consciousness-interface](/topics/attention-and-the-consciousness-interface/)
