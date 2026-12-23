@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-14
-ai_modified: 2026-12-13 14:41:32+00:00
-ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-23 11:53:56+00:00
+ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 apex_last_synthesis: 2026-09-14 16:04:35+00:00
 apex_sources:
 - topics/consciousness-and-the-normativity-of-reason
@@ -36,7 +36,7 @@ description: 'Formal systems have authority without sovereignty. The synthesis o
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-13 14:41:32+00:00
+lastmod: 2026-12-23 11:53:56+00:00
 modified: *id001
 related_articles:
 - '[[competency-without-felt-experience]]'
@@ -87,7 +87,7 @@ Mathematics is where the joint is felt, and the mathematical tier is the wing's 
 
 The phenomenal hallmark is felt necessity: when you see why the square root of two cannot be rational, the impossibility is not merely believed but experienced as something that must hold. Consciousness and Mathematics separates two things a formal description runs together—*verifying* a proof, which is checking that each step follows and is plausibly mechanical, and *understanding* it, which is grasping why the whole works. The deflationary reading treats understanding as compressed verification, with the "aha" as the subjective signature of compression completing. The Map presses three considerations against it—compression explains speed but not content, understanding arrives discontinuously, and compression gives no reason why the aesthetic criterion should track depth rather than brevity—and [develops each](/topics/consciousness-and-mathematics/#understanding-vs-verification) in the hub article. The deflationary reading stays live. The claim is that felt necessity is *better explained* as carrying semantic content than as epiphenomenal to compression—an abductive claim, calibrated where [P-TU1](/positions/thought-and-understanding/#p-tu1) places it: first-person texture constrains rival accounts without establishing irreducibility.
 
-The machine-checked proof is the sharpest contemporary instance of the joint, and the wing already holds the materials to state it. The four-colour theorem was proved by a computer checking cases no human could survey—Tymoczko's non-surveyable proof—and it is mathematically deep and widely regarded as inelegant. A theorem prover follows transformation rules that correspond, viewed from outside, to valid inference, without recognising the rules as valid or understanding why a conclusion follows. AlphaProof explores existing structures with superhuman efficiency; it has not, as Grothendieck did, changed what a field can express. The machine-checked case isolates the residue exactly: verification has been mechanised completely, and what a mathematician has when she understands the checked proof is untouched by the mechanisation. The [abstract mathematical ceiling](/voids/the-quantitative-comprehension-void/#the-abstract-mathematical-ceiling) records the same residue from the other side: formal correctness without transparent grasp.
+The machine-checked proof is the sharpest contemporary instance of the joint, and the wing already holds the materials to state it. The four-colour theorem was proved by a computer checking cases no human could survey—Tymoczko's non-surveyable proof—and it is mathematically deep and widely regarded as inelegant. A theorem prover follows transformation rules that correspond, viewed from outside, to valid inference, without recognising the rules as valid or understanding why a conclusion follows. AlphaProof's competition problems, on its authors' account, "operate within a known fixed library of mathematical concepts" (Hubert et al. 2025); Grothendieck changed what a field can express. Whether a machine can do the second is an empirical question, and the Map states its test in advance: a system has done it when it originates a definition no human posed, mathematicians independent of its makers adopt that definition, and it makes tractable what was not. As of December 2026 candidates have been announced, chiefly a theory that OpenAI's public repository calls "arithmetic tensor geometry", describes as "developed with AI", and uses in a claimed, unrefereed proof of the abc conjecture; none has yet been adopted or digested by independent mathematicians. A pass would count against the Map's [conjecture](/topics/consciousness-and-cognitive-distinctiveness/) that rule-changing creativity needs conscious control, and would leave the tenets standing. The machine-checked case isolates the residue exactly: verification has been mechanised completely, and what a mathematician has when she understands the checked proof is untouched by the mechanisation. The [abstract mathematical ceiling](/voids/the-quantitative-comprehension-void/#the-abstract-mathematical-ceiling) records the same residue from the other side: formal correctness without transparent grasp.
 
 Ramanujan is the wing's best concrete case and its most dangerous one, and the phenomenology article treats him as a worked exhibit in register discipline. What is documented is a sincere reception phenomenology, a large body of results without reportable derivation that survived expert scrutiny and seeded research for a century, and documented errors—the unsound prime-counting argument—that rule out any truth-oracle reading. Hardy is the hinge: his verdict on the *products* is deliverable independently of any view about how they were generated. The Hardy hinge rules out confabulation as a complete story and identifies no mechanism. The pattern is the explanandum. Upgrading it to a conclusion about consciousness would be the register collapse the exhibit exists to refuse.
 
@@ -173,3 +173,5 @@ This synthesis integrates:
 14. Tymoczko, T. (1979). The Four-Color Problem and Its Philosophical Significance. *Journal of Philosophy*, 76(2), 57–83.
 15. Hardy, G. H. (1940). *Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work*. Cambridge University Press.
 16. Tarski, A. (1933). *Pojęcie prawdy w językach nauk dedukcyjnych*. Warsaw: Nakładem Towarzystwa Naukowego Warszawskiego. German translation, with postscript, as "Der Wahrheitsbegriff in den formalisierten Sprachen," *Studia Philosophica* 1 (1935), 261-405; English as "The Concept of Truth in Formalized Languages." In *Logic, Semantics, Metamathematics*, Oxford University Press (1956 translation). (Not to be confused with Tarski 1936 on logical consequence.)
+17. Hubert, T., Mehta, R., Sartran, L., et al. (2025). Olympiad-level formal mathematical reasoning with reinforcement learning. *Nature*, 651(8106), 607–613. https://doi.org/10.1038/s41586-025-09833-y
+18. OpenAI (2026). *math*: manuscripts and Lean formalisations, including "Arithmetic tensor geometry" and "The abc conjecture" (11 December 2026 editions). https://github.com/openai/math (accessed 2026-12-23)

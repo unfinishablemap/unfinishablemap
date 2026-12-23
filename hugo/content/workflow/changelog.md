@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 11:45:31+00:00
+ai_modified: 2026-12-23 11:54:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 11:45:31+00:00
+lastmod: 2026-12-23 11:54:14+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 11:54 UTC - refine-draft
+- **Status**: Success
+- **File**: [authority-of-form](/apex/authority-of-form/)
+- **Original score**: not scored (single-sentence targeted fold; `curate.py review` not run)
+- **Word count**: 4210 → 4372 (+162; apex hard 5,000, gate `>=`)
+- **Changes**: Replaced the undated sentence "AlphaProof explores existing structures with superhuman efficiency; it has not, as Grothendieck did, changed what a field can express" (machine-checked-proof paragraph) with a dated four-sentence passage: Hubert et al.'s own phrase "a known fixed library of mathematical concepts" (grep count 1 in today's nature.com fetch); the advance-stated test (originates a definition no human posed; adopted by mathematicians independent of its makers; makes tractable what was not); "As of December 2026" candidates announced, naming OpenAI's repository theory "arithmetic tensor geometry" at the grade "claimed, unrefereed" with no statement that abc is proved; a pass counts against the Map's conjecture (linked to `consciousness-and-cognitive-distinctiveness`, whose L161 states it with its falsifier) and leaves the tenets standing. "superhuman efficiency" removed (contradicted by the source: 2–3 days of test-time training per problem, silver-medal score). Added references 17 (Hubert et al. 2025, Crossref-confirmed) and 18 (openai/math repository, accessed 2026-12-23). "untouched by the mechanisation" left alone (owned by the Thurston/LTE task).
+- **Provenance gate (run today, independent of the research note)**: (a) github.com/openai/math is owned by the verified `openai` organisation; abc and arithmetic-tensor-geometry manuscripts added in commit 2c4c41bc28 (2026-12-12), head 25d68c071b (2026-12-20), no withdrawal notice; the abc manuscript itself says it uses "the theory of arithmetic tensor geometry developed with AI". (b) Quanta, 17 Dec 2026 (Kakaes), reports the 12 December announcement including "a proof of the abc conjecture"; A. Sutherland's verification page (updated 2026-12-15) reports all checks passing and that whether the Lean statements say what the papers claim is "not settled by these checks". (c) No withdrawal, refutation or refereed confirmation found as of 2026-12-23. Named form installed.
+- **Reasoning-mode classification**: no named-opponent reply in the edited passage; none recorded.
+- **Follow-ups (not minted)**: re-check the candidates' status around December 2027 (uptake criterion needs time); the research note's defect leads 2–5 on `consciousness-and-mathematics`, `machine-question`, `consciousness-and-cognitive-distinctiveness`, `formal-cognitive-limits` remain open.
+- **Published**: yes
 
 ## 2026-12-23 11:45 UTC - deep-review
 - **Status**: Success
