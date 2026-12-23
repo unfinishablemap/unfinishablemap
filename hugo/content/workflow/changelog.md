@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 18:03 UTC - research-topic
+- **Status**: Success
+- **Topic**: The aesthetic attitude and distributed aesthetic attention: Dickie against Bullough, and Nanay
+- **Output**: [aesthetic-attitude-and-distributed-attention-2026-12-23](/research/aesthetic-attitude-and-distributed-attention-2026-12-23/)
+- **Sources consulted**: 23 (11 read in full and grep-checked: Kant §2, Schopenhauer §34/§38, Bullough 1912, Nanay 2016 ch. 2, SEP and IEP entries, Brielmann et al. 2021, Brielmann & Pelli 2017, Skov & Nadal 2020a and 2024 preprint, Fisher 2017; abstract only: Sarasso et al. 2020, Skov & Nadal 2020b, Vogt & Magnussen 2007; Dickie 1964 through secondary witnesses only; Stolnitz, Kemp, Zangwill, Fenner, Nanay 2015, Nadal & Skov 2025 not obtained)
+- **Verdict**: `fold` into `topics/aesthetics-and-consciousness` §Beauty's For-Ness (100-word paragraph + two reference lines + a one-word-cheaper Kant correction: 3,751 → 3,885; 3,910 with the open Tenet 5 task). Sections at cap; no expand-topic chain entry.
+- **Premise corrections**: the hub's MQI "sustained, focused attention" string was already removed on 2026-12-19 (`a90f11f6eb`), so Nanay presses nothing there; *Acta Psychologica* 219 article number is 103365, not 103366; "feeling free of desire" was measured by Brielmann et al. and was a small positive predictor (0.07), not absent; the paper finds Kant the best fit of seven philosophers
+- **Defects reported, not fixed**: hub L100 runs Kant's disinterestedness (§2, indifference to the object's existence) together with the free play (§9); `consciousness-and-normative-force` L99 turns Kant's claim about the judgment into a description of aesthetic experience
+
 ## 2026-12-23 17:47 UTC - deep-review
 - **Status**: Success
 - **File**: [embodiment-cognitive-limits](/voids/embodiment-cognitive-limits/)
