@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 20:00 UTC - deep-review
+- **Status**: Success
+- **File**: [outcome-devaluation-and-dual-task-costs-in-parkinsons](/topics/outcome-devaluation-and-dual-task-costs-in-parkinsons/)
+- **Word count**: 3996 → 3993 (-3)
+- **Critical issues addressed**: 8 (six source-framing repairs: Vandenbossche 2012 "can also be characterized" plus both-systems clause; Wunderlich 2012 males only; de Wit 2011 disease not motor severity and "may concur"; Wu & Hallett 2008 "probably"; Rochester 2005 auditory cues, motor secondary task; Spildooren 2010 seven of fourteen freezers froze; two calibration repairs: unscoped "behavioural prediction does not", verbs "showing/answers/reverse/impairs" softened)
+- **Medium issues addressed**: 2 (Sharp 2016 full text read: N = 22/21, counterbalanced, P = 0.04, abstract markers and Stated Limits recount; funded cuts)
+- **Enhancements made**: 1
+- **Reasoning modes**: engagement with Redgrave et al.: Mode One (own prediction tested, scoped to brief training); physicalist rival in Relation: Mode Three
+- **Output**: [deep-review-2026-12-23-outcome-devaluation-and-dual-task-costs-in-parkinsons](/reviews/deep-review-2026-12-23-outcome-devaluation-and-dual-task-costs-in-parkinsons/)
+
 ## 2026-12-23 19:31 UTC - research-topic
 - **Status**: Success
 - **Topic**: Advanced mathematical thought without language networks: Amalric and Dehaene (2016)
