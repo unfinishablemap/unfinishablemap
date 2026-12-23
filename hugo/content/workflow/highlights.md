@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-22 08:16:52+00:00
+ai_modified: '2026-12-23T08:08:01.563557'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-22'
+date: '2026-12-23'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-22 08:16:52+00:00
-modified: '2026-12-22'
+lastmod: 2026-12-23 08:08:01.563557+00:00
+modified: '2026-12-23'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-23: Five Levels of “I Think You Think”? Studies Disagree
+
+On classic tasks, tracking “I believe that you suppose that I…” stalls near five levels. Later studies dispute that both ways: at least seven on redesigned tasks; 17% and 15% correct at level five on revised ones. All concern other minds; the step to self-reflection is our inf...
+
+**Type**: refinement  
+**Link**: [recursion-void](/voids/recursion-void/)
+
+---
+
 ### 2026-12-22: Sure You Only Imagined It? Confidence Can't Tell
 
 In 1910 Cheves Perky's subjects took a faint projected picture for their own imagination. A 2024 study found that confidence ratings do not separate the two either. The Map's void page asks why we receive only the verdict, real or imagined, and never the test behind it.
@@ -211,16 +220,6 @@ William James counted it an "advantage" that a medium's knowledge could "exist r
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2128764315301822941  
 **Link**: [parapsychology-firewall](/topics/parapsychology-firewall/)
-
----
-
-### 2026-12-03: Fitness Beats Truth: Is What We See a Desktop?
-
-Prakash, Hoffman and colleagues prove that in their model selection generically favours fitness-tuned over truth-tuned perception. Hoffman goes further, likening what we see to desktop icons hiding the machinery. Contested: with many goals, simulations find accuracy returning.
-
-**Type**: new-article  
-**Tweet**: https://x.com/unfinishablemap/status/2128409067160789193  
-**Link**: [fitness-beats-truth](/concepts/fitness-beats-truth/)
 
 ---
 
