@@ -5,6 +5,13 @@ ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-23 07:44 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: fork-installed prose of 2026-12-22/23 on five pages, not read by any review since: `concepts/narrative-coherence` (new section "What Life-Story Psychology Measures", amnesia regrade), `topics/concession-convergence-philosophy-of-mathematics` (new subsection "What the Convergence Does Not Show"), `voids/recursion-void` (rewrite), `topics/phenomenology-of-returning-attention` (P-A4 / Zeno / theta regrade), `topics/the-self-minimal-narrative-and-substantial` (Strawson, merger, Non-narrative)
+- **Findings**: quotations re-opened all verbatim (Grilli full text, Hart full text; Craver, Adler, Braboszcz, Brandmeyer abstracts). Defects are seams: (1) the mathematics page still counts structuralism's access problem among four convergent concessions after discounting it, and Hart 1991 p. 100 extends the discount to the modal branch; (2) returning-attention's "requiring less conscious intervention over time" infers intervention from felt ease right after the P-A4 sentence bars it; (3) recursion-void's "fit it without remainder" over-concedes against its own control-question data, and falsifier 4 says "evaporating rather than fading" where the section says "fades"; (4) narrative-coherence names autonoetic consciousness as the machinery of coherence beside K.C.'s retained orientation. Nine further items in "Also noted". No "This is not X. It is Y." or "load-bearing" introduced in the window.
+- **Scope**: reports only. No article edited, no task minted (driver mints from the priority list), no sync, no commit.
+- **Output**: [[pessimistic-2026-12-23-fork-installed-prose]]
+
 ## 2026-12-23 07:24 UTC - refine-draft
 - **Status**: Success
 - **File**: [[voids-emotional-epistemology-void-2026-03-02]] (primary); secondary `research/voids-explanatory-void-2026-02-15`, `research/voids-noetic-feelings-void-2026-04-23`, `archive/voids/understanding-void`, `archive/voids/explanatory-void`
