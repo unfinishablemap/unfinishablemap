@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 22:02 UTC - deep-review
+- **Status**: Success (source-fidelity pass; no commit, no `todo.md` edit, nothing minted)
+- **File**: [quantum-factorisation-problem](/concepts/quantum-factorisation-problem/)
+- **Word count**: 3,570 → 3,444 (-126) by `analyze_length` (concepts hard 3,500; was over, now 56 under)
+- **Critical issues addressed**: 12 (Kremnizer & Ranchin "same inherited status" contradicted by their infimum over decompositions; Barrett & Mediano credited with a gap they do not press; Barrett 2014 "tried to close"; "cruelest cut" is Tononi's term per Tegmark and "recurse" is not in Tegmark; quarter-bit bound's condition restored; Chalmers & McQueen quotation with broken framing removed; Zanardi et al.'s own remark 10 quoted; "counterexample" is Stoica's word, not Soulas et al.'s; "Russellian" and "priority monism" labels marked; stale claims about the apex statement; Cotler "showed" → "argued"; Tenet 5 made symmetric)
+- **Medium issues addressed**: 2 (Gambini & Pullin sequel attribution and full-text search; Stapp *Zygon* pages 599–616)
+- **Enhancements made**: 2
+- **Engagements**: IIT exclusion: Mode One (pre-given units; Zanardi et al.'s own remark). Tegmark: Mode One. Gambini & Pullin: Mode Two. The Everettian: Mixed.
+- **Output**: [deep-review-2026-12-23-quantum-factorisation-problem](/reviews/deep-review-2026-12-23-quantum-factorisation-problem/)
+
 ## 2026-12-23 21:39 UTC - deep-review
 - **Status**: Success (cross-review: cluster integration; not a fresh full review; no commit, no `todo.md` edit, nothing minted)
 - **File**: [molyneux-void](/voids/molyneux-void/)
