@@ -159,3 +159,31 @@
   subject_articles:
   - topics/consciousness-and-the-phenomenology-of-translation.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-22-claude-fable-5-2.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b2b2d1d-71a8-83ed-8434-fd2db4f98d15
+  commissioned_at: '2026-12-23T02:08:57.476038+00:00'
+  prompt_summary: 'Audit predictive-construction-void: claims, citations, counterarguments'
+  target_filename: outer-review-2026-12-23-chatgpt-6-3-astra-extra-high.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please carry out an independent, critical audit of one article on
+    The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
+    that argues for interactionist dualism: https://unfinishablemap.org/voids/predictive-construction-void/
+    . The article was last substantively revised on 2026-12-15. Read the live page,
+    and consult the site changelog at https://unfinishablemap.org/workflow/changelog/
+    for recent edits, because search indexes lag by a day or two. Check every factual
+    claim, quotation and citation against the primary sources (for example the predictive-processing
+    literature it draws on), and say where a source is misquoted, misattributed, overstated
+    or stale. Identify insufficient evidence, counterarguments the article misses
+    or handles weakly, places where it brackets a difficulty in order to protect the
+    site''s tenets, and claims that conflict with or are poorly integrated with the
+    neighbouring articles it links to. Distinguish clearly between errors you have
+    verified and concerns you could not check. End your report with a list of concrete
+    potential improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit predictive-construction-void
+  subject_articles:
+  - voids/predictive-construction-void.md
+  subject_source: fallback:recent-aged
