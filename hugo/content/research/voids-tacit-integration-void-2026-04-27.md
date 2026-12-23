@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-27
-ai_modified: 2026-06-12 21:37:42+00:00
-ai_system: claude-opus-4-7
+ai_modified: 2026-12-23 09:27:34+00:00
+ai_system: claude-opus-4-7+claude-fable-5-2
 author: null
 concepts:
 - '[[simulation]]'
@@ -13,7 +13,7 @@ date: &id001 2026-04-27
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-06-12 21:37:42+00:00
+lastmod: 2026-12-23 09:27:34+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -57,24 +57,24 @@ When consciousness integrates subsidiary cues into a focal meaning — feeling t
 - **Type**: Primary philosophical source / scholarly summary
 - **Key points**:
   - The from-to structure: focal awareness rests on subsidiary awareness of particulars that bear on the focal whole.
-  - Subsidiary and focal awareness are *mutually exclusive*: "our attention can hold only one focus at a time."
-  - "The performance is paralysed if we focus our attention on [the subsidiary] details" — Polanyi's "destructive analysis."
+  - Subsidiary and focal awareness are *mutually exclusive*: "our attention can hold only one focus at a time." [Corrected 2026-12-23: the quoted sentence is from *Personal Knowledge* (1958), not *The Tacit Dimension*. Wording re-checked 2026-12-23 by archive.org full-text search: verbatim in four scans of *Personal Knowledge*, the 1958 printing among them ("by saying that our attention can hold only one focus at a time"), and no hit in any scan titled *The Tacit Dimension*. The page (p. 57) and the location of "mutually exclusive" (p. 56) are per deep-review 2026-12-11.]
+  - "The performance is paralysed if we focus our attention on [the subsidiary] details" — Polanyi's "destructive analysis." [Corrected 2026-12-23: two works are joined here. The quoted clause is from *Personal Knowledge* (1958), which reads "the performance is paralysed if we focus our attention on these details"; the bracketed words replace "these". "Destructive analysis" is a term of *The Tacit Dimension* (1966), where Polanyi also limits it: "The destructive analysis of a comprehensive entity can be counteracted in many cases by explicitly stating the relation between its particulars". Both wordings and their works re-checked 2026-12-23 by archive.org full-text search (the clause in four *Personal Knowledge* scans and in no *Tacit Dimension* scan; the term in three *Tacit Dimension* scans); the second half of the last quotation, after "counteracted", is per deep-review 2026-12-11.]
   - The hammer example: "I have a subsidiary awareness of the feeling in the palm of my hand which is merged into my focal awareness of my driving in the nail."
-  - "We know more than we can tell" — the tacit dimension is constitutive of meaning, not a residue awaiting articulation.
-- **Tenet alignment**: Strongly supports Dualism (consciousness has structural features — integration that cannot be specified — irreducible to part-by-part description) and Occam's Razor Has Limits (analytical decomposition destroys the integrated whole, so simplification fails).
-- **Quote**: "The particulars of a skill appear to be unspecifiable because the performance is paralysed if we focus our attention on these details."
+  - "We know more than we can tell" [Corrected 2026-12-23: Polanyi wrote "we can know more than we can tell"; the note drops the first "can". Re-checked 2026-12-23 by archive.org full-text search: three scans of *The Tacit Dimension* read "starting from the fact that we can know more than we can tell". The page (p. 4) is per deep-review 2026-12-11.] — the tacit dimension is constitutive of meaning, not a residue awaiting articulation.
+- **Tenet alignment**: Strongly supports Dualism (consciousness has structural features — integration that cannot be specified — irreducible to part-by-part description) and Occam's Razor Has Limits (analytical decomposition destroys the integrated whole, so simplification fails). [Corrected 2026-12-23: this line overclaims. Polanyi is no witness for dualism: in "The Structure of Consciousness" (1965) he holds that mind and body "interact according to the logic of tacit knowing", and that "it is this logic that disposes of the Cartesian dilemma" (re-checked 2026-12-23 at the Polanyi Society text, the first URL above). He was an anti-reductionist about living things, which is a different position. That an integration resists focal inspection is a limit on first-person attention; it is coherent with the Dualism tenet and is not evidence for it. The Occam's Razor Has Limits tenet is symmetric: parsimony cannot decide for or against a framework while the relevant knowledge is incomplete, so the tenet lends this reading no positive support.]
+- **Quote**: "The particulars of a skill appear to be unspecifiable because the performance is paralysed if we focus our attention on these details." [Corrected 2026-12-23: not a verbatim sentence. It joins the opening and the close of a passage in *Personal Knowledge* (1958) that runs over more than one sentence, and "because" is not Polanyi's connective. His text: "Here again the particulars of a skill appear to be unspecifiable, but this time not in the sense of our being ignorant of them. For in this case we can ascertain" (text not seen today) "consists in the fact that the performance is paralysed if we focus our attention on these details." Re-checked 2026-12-23 by archive.org full-text search, snippets from four scans.]
 
 ### Eugene Gendlin — Focusing and *A Process Model*
 - **URL**: https://focusing.org/articles/gendlins-contribution-explorations-implicit ; https://en.wikipedia.org/wiki/Eugene_Gendlin
-- **Type**: Primary philosophical/psychotherapeutic source
+- **Type**: Primary philosophical/psychotherapeutic source [Corrected 2026-12-23: neither URL is a primary source. The first is a secondary essay by Lynn Preston hosted by the International Focusing Institute; the second is an encyclopedia article. Per deep-review 2026-12-11. The essay was requested again on 2026-12-23 and was not obtained (the site returned a bot challenge), so its contents remain unchecked.]
 - **Key points**:
   - The "felt sense" is bodily, holistic, pre-articulate sensing of a whole situation.
   - Articulation is *bodily implying*, not static representation: words "carry forward" the felt sense in steps of deeper feel and new formulation.
   - The "felt shift" is a physical change confirming that articulation has fit — but the felt sense itself is not directly inspectable.
   - The body "knows" differently than the mind, and cognition requires the precision of both.
   - The implicit is not a stockpile of unconscious content; it is a *responsive* order that produces explication only under attention.
-- **Tenet alignment**: Supports Bidirectional Interaction (the felt sense functions causally — guiding articulation, action, and decision — without being decomposable into representations) and Dualism (the implicit is structurally distinct from explicit information processing).
-- **Quote**: "When the felt sense is allowed to function in relation to concepts, each carries the other forward through steps of deeper feel and new formulation."
+- **Tenet alignment**: Supports Bidirectional Interaction (the felt sense functions causally — guiding articulation, action, and decision — without being decomposable into representations) and Dualism (the implicit is structurally distinct from explicit information processing). [Corrected 2026-12-23: this line overclaims. Gendlin calls the felt sense "not a mental experience but a physical one" (*Focusing*; verbatim in three scans, page not resolved, per deep-review 2026-12-11), so he is no witness for Dualism. A felt sense that guides articulation, action and decision while staying non-focal is a case that fits the Bidirectional Interaction tenet without testing it, and it is neutral between bodily and non-physical readings of what does the guiding.]
+- **Quote**: "When the felt sense is allowed to function in relation to concepts, each carries the other forward through steps of deeper feel and new formulation." [Corrected 2026-12-23: these are Lynn Preston's words from the secondary essay at the first URL, not Gendlin's, and the wording has not been checked against that essay (per deep-review 2026-12-11; not obtained on 2026-12-23 either). "Carrying forward" is a term of *A Process Model* (1997), where Gendlin writes "A concept does not represent; it speaks from or carries forward"; the term does not occur in *Focusing* (both per deep-review 2026-12-11).]
 
 ### Aron Gurwitsch — *The Field of Consciousness*
 - **URL**: https://en.wikipedia.org/wiki/Aron_Gurwitsch ; https://link.springer.com/book/10.1007/978-90-481-3346-8
@@ -103,10 +103,10 @@ When consciousness integrates subsidiary cues into a focal meaning — feeling t
 - **Type**: Primary philosophical source
 - **Key points**:
   - The clearing is the prior intelligibility-space within which entities can show themselves; it is not itself an entity.
-  - "An understanding of being is most effective when it is invisible; the contexture of standards holds itself back from us so that we can deal directly with the entities that are intelligible to us."
+  - "An understanding of being is most effective when it is invisible; the contexture of standards holds itself back from us so that we can deal directly with the entities that are intelligible to us." [Corrected 2026-12-23: not a sentence of *Being and Time*, the only Heidegger work this note cites; it reads as a commentator's paraphrase and its source is untraced (per deep-review 2026-12-11). Re-checked 2026-12-23: the wording is absent from the wikitext of the Wikipedia article at the first URL and from the text returned by the second URL. What *Being and Time* (trans. Macquarrie and Robinson) does say, per deep-review 2026-12-11: Dasein is "in such a way that it is itself the clearing" (§28), and for equipment to be encountered in use "the world must not announce itself" (§16).]
   - World-disclosure is structurally non-thematic: making it thematic would require another clearing.
 - **Tenet alignment**: Supports Dualism (the clearing is constitutive of intelligibility but not itself an object available to intelligibility) and shows the void operates at the level of meaningful disclosure, not just perception.
-- **Quote**: "The clearing is not, itself, an entity that can be known directly."
+- **Quote**: "The clearing is not, itself, an entity that can be known directly." [Corrected 2026-12-23: not a quotation from Heidegger. It is a sentence written by the editors of the Wikipedia article at the first URL, whose wikitext reads "The clearing is not, itself, an entity that can be known directly, in the sense in which we know about the entities of the world." Re-checked 2026-12-23 at that article.]
 
 ### Inattentional Blindness Research (Mack & Rock, Simons & Chabris)
 - **URL**: https://en.wikipedia.org/wiki/Inattentional_blindness ; https://elifesciences.org/articles/100337
@@ -116,15 +116,15 @@ When consciousness integrates subsidiary cues into a focal meaning — feeling t
   - Implicit awareness exists during inattentional blindness: undetected stimuli still influence later performance, suggesting subsidiary processing without focal awareness.
   - Recent work (2025) treats perception/awareness as *graded*: residual sensitivity persists in inattention, consistent with subsidiary processing of cues that never surface focally.
 - **Tenet alignment**: Empirically corroborates Polanyi's claim that subsidiaries function without becoming focal — the gradient of awareness, not a binary.
-- **Quote**: "Significant residual sensitivity remains in inattentional blindness, consistent with an alternative picture where inattention degrades awareness rather than abolishing it."
+- **Quote**: "Significant residual sensitivity remains in inattentional blindness, consistent with an alternative picture where inattention degrades awareness rather than abolishing it." [Corrected 2026-12-23: not a verbatim quotation. The paper (Nartker, Firestone, Egeth and Phillips 2025) says "the present results indicate that significant residual sensitivity remains in IB, and are even consistent with an alternative picture on which inattention instead degrades awareness." The note drops "even" and adds "rather than abolishing it". The authors also "acknowledge the possibility that our data reflect unconscious processing" and call their conscious-vision reading "tentative and secondary to our primary finding", so the paper does not establish graded awareness as its finding. Re-checked 2026-12-23 at the Europe PMC full text (PMC12088676).]
 
 ### William James — *Principles of Psychology*, Chapter on the Stream of Thought
 - **URL**: https://web-archive.southampton.ac.uk/cogprints.org/1000/1/James&Fringes.html
 - **Type**: Primary psychological source
 - **Key points**:
-  - Every conscious state has a centre and a fringe; the fringe "shades insensibly into a subconscious more."
+  - Every conscious state has a centre and a fringe; the fringe "shades insensibly into a subconscious more." [Corrected 2026-12-23: this clause is not in *The Principles of Psychology*, the work named in the heading above. It is from *A Pluralistic Universe* (1909), Lecture VII, p. 288: "My present field of consciousness is a centre surrounded by a fringe that shades insensibly into a subconscious more." James says it of his own present field of consciousness. Re-checked 2026-12-23 at the archive.org text of the 1909 Longmans, Green printing (the sentence sits on the page footed 288) and at Project Gutenberg no. 11984. Its absence from both volumes of *Principles* is per deep-review 2026-12-11.]
   - Fringe-content provides the sense that the present thought *belongs* somewhere — relations, transitions, anticipations.
-  - Attempts to focus on the fringe convert it into a centre and produce new fringes; the structure is reproductive, not exhaustible.
+  - Attempts to focus on the fringe convert it into a centre and produce new fringes; the structure is reproductive, not exhaustible. [Corrected 2026-12-23: this reverses the reading it rests on. Mangan (2007, p. 680) reports James as noting that fringe experiences "cannot be turned into nuclei by an act of attention. If we do try to focus on the fringe, we almost instantly find ourselves inspecting a new, sensory-dominated nucleus instead". On that reading the attempt yields a different nucleus and the fringe is not converted into a centre. James's own nearest statement describes a spontaneous shift, not one produced by attending: "the margins work in another, and presently overpower the centre and are central themselves" (*A Pluralistic Universe*, pp. 288–289). That the new nucleus has fringes of its own is an inference of the Map's, not a claim of James or Mangan. Re-checked 2026-12-23 at the Wayback copy of Mangan's chapter (philpapers.org/archive/mancfc.pdf, page number from the running head) and at the archive.org text of the 1909 James printing.]
 - **Tenet alignment**: James's fringe overlaps Polanyi's subsidiary but is more about *connective relational sensing* than integrative bearing. Both contribute to the void.
 - **Quote**: "Focalization, concentration, of consciousness are of its essence."
 
@@ -144,7 +144,7 @@ The Tacit Integration Void is *structural and unexplorable*, not merely unexplor
 
 Multiple independent sources converge:
 
-- **Phenomenological**: Polanyi (epistemology), Gendlin (psychotherapy/process philosophy), Husserl (transcendental phenomenology), Merleau-Ponty (perception), Heidegger (ontology), James (psychology). The convergence is across methods that do not share assumptions — a stronger evidence pattern than agreement within a single school.
+- **Phenomenological**: Polanyi (epistemology), Gendlin (psychotherapy/process philosophy), Husserl (transcendental phenomenology), Merleau-Ponty (perception), Heidegger (ontology), James (psychology). The convergence is across methods that do not share assumptions — a stronger evidence pattern than agreement within a single school. [Corrected 2026-12-23: the convergence is weaker than this says. Every author listed grants first-person phenomenology epistemic priority, and Gendlin's tradition is phenomenological, so this is agreement within a family of first-person methods that share that assumption. The same caution applies to the Gurwitsch entry under Key Sources and to Gestalt psychology: Gurwitsch's field theory reworks Gestalt theory, so the two are not independent witnesses. Per deep-review 2026-12-11.]
 - **Empirical**: Inattentional blindness research demonstrates that subsidiary processing influences behaviour without entering focal awareness; recent 2025 work confirms graded subsidiary sensitivity persists even when focal awareness is suppressed.
 - **Practical**: The "centipede effect" (Polanyi's choking phenomenon): athletes, musicians, and surgeons whose performance breaks down when they direct focal attention at the subsidiary motor and perceptual cues that constitute the skill.
 - **Linguistic**: Native speakers grasp meaning *through* phonemes and syntax. Asking a fluent speaker to attend focally to phonemes (as in unfamiliar second-language listening) collapses comprehension.
@@ -187,7 +187,7 @@ Several interesting asymmetries:
 
 **Occam's Razor Has Limits** is most directly engaged. The Tacit Integration Void is precisely the case where simplification by analytical decomposition *destroys* the phenomenon being analysed. Any account that treats meaning as the sum of decomposable subsidiaries misses what the integration accomplishes. The void is a counterexample to the assumption that simplicity-via-decomposition is always epistemically conservative.
 
-**Dualism** is also strongly engaged. If consciousness is reducible to neural information processing, the from-to relation should be specifiable as a particular pattern of neural activation. But Polanyi's argument cuts the other way: the integration is not specified by the subsidiaries plus a relation; the relation itself is constitutive and resists specification. This does not prove dualism, but it preserves the pressure that motivates it: structural features of consciousness that resist analytic capture.
+**Dualism** is also strongly engaged. If consciousness is reducible to neural information processing, the from-to relation should be specifiable as a particular pattern of neural activation. But Polanyi's argument cuts the other way: the integration is not specified by the subsidiaries plus a relation; the relation itself is constitutive and resists specification. This does not prove dualism, but it preserves the pressure that motivates it: structural features of consciousness that resist analytic capture. [Corrected 2026-12-23: the inference in this paragraph does not hold as stated. Resistance to focal thematisation is a limit on what a subject can attend to in the first person; it is compatible with the from-to relation being fully specifiable in third-person terms, so a cognitive limit of this kind is not evidence for Dualism. The void bears on the tenet only conditionally: if what phenomenology picks out outruns third-person specification, it marks where a reductive account must show its work. "Polanyi's argument cuts the other way" also misplaces him, since he took the from-to logic to dispose of "the Cartesian dilemma" (1965; re-checked 2026-12-23 at the Polanyi Society text). The void is coherent with the tenets and is not evidence for them.]
 
 ### Implications
 
@@ -210,7 +210,7 @@ Recommendation: angle (1), the from-to-centric framing, gives the cleanest disti
 - **Neuroscience of from-to integration.** I did not find dedicated neural-correlate work on Polanyi's structure as such. Predictive processing and global workspace literature touch the territory but with different framings; a deeper review may yield contact points.
 - **AI interpretability angle.** Whether transformer attention realises a Polanyian from-to is an interesting empirical-philosophical question; current interpretability work (circuits, features) might give partial answers but I did not survey it here.
 - **Cross-cultural articulations.** Buddhist accounts of skilled action (e.g., Zen's *mushin* — "no-mind") and Daoist *wu wei* describe similar phenomenology but with different metaphysics. A serious comparative section would need direct primary sources, not just summaries.
-- **The "integration relation" itself.** Polanyi's destructive-analysis claim is contested; some commentators argue the integration is in principle specifiable, just very complex. The void's strength depends on whether the structural argument holds against serious objection. Worth pessimistic-review treatment.
+- **The "integration relation" itself.** Polanyi's destructive-analysis claim is contested; some commentators argue the integration is in principle specifiable, just very complex. [Corrected 2026-12-23: the commentator is Harry Collins (*Tacit and Explicit Knowledge*, University of Chicago Press, 2010), who argues that the tacit knowledge set by bodily limits "can be written out (at least in principle)" while keeping collective tacit knowledge strongly tacit. Polanyi limits the claim himself: destructive analysis "can be counteracted in many cases by explicitly stating the relation between its particulars" (*The Tacit Dimension*). Per deep-review 2026-12-11.] The void's strength depends on whether the structural argument holds against serious objection. Worth pessimistic-review treatment.
 
 ## Citations
 
@@ -224,9 +224,9 @@ Recommendation: angle (1), the from-to-centric framing, gives the cleanest disti
 - Husserl, E. (1913). *Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy*.
 - Merleau-Ponty, M. (1945). *Phenomenology of Perception*.
 - Heidegger, M. (1927). *Being and Time*.
-- James, W. (1890). *The Principles of Psychology*.
+- James, W. (1890). *The Principles of Psychology*. [Corrected 2026-12-23: *Principles* (Henry Holt) is the source for the fringe concept only. The "subconscious more" clause is from James, W. (1909). *A Pluralistic Universe*. Longmans, Green, and Co., p. 288 (re-checked 2026-12-23 at archive.org). The reading corrected under Key Sources is from Mangan, B. (2007). Cognition, fringe consciousness, and the legacy of William James. In M. Velmans and S. Schneider (Eds.), *The Blackwell Companion to Consciousness*, pp. 671–685. Blackwell (bibliographic details per deep-review 2026-12-11).]
 - Mack, A., & Rock, I. (1998). *Inattentional Blindness*. MIT Press.
 - Simons, D. J., & Chabris, C. F. (1999). "Gorillas in our midst: Sustained inattentional blindness for dynamic events." *Perception*, 28(9).
-- "Sensitivity to visual features in inattentional blindness" (2025). *eLife*. https://elifesciences.org/articles/100337
+- "Sensitivity to visual features in inattentional blindness" (2025). *eLife*. https://elifesciences.org/articles/100337 [Corrected 2026-12-23: full reference: Nartker, M., Firestone, C., Egeth, H., and Phillips, I. (2025). Sensitivity to visual features in inattentional blindness. *eLife*, 13, RP100337. Authors, volume and article number re-checked 2026-12-23 at Crossref (DOI 10.7554/eLife.100337).]
 - "Husserl: Horizonality - Bibliography." PhilPapers. https://philpapers.org/browse/husserl-horizonality
 - "Heideggerian terminology." Wikipedia. https://en.wikipedia.org/wiki/Heideggerian_terminology

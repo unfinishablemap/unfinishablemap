@@ -3,7 +3,7 @@ title: "Research: Gurwitsch's Thematic Field and the Margin of Consciousness"
 created: 2026-10-26
 modified: 2026-10-26
 human_modified: null
-ai_modified: 2026-10-26T13:56:00+00:00
+ai_modified: 2026-12-23T09:27:34+00:00
 draft: false
 description: "Research notes on Aron Gurwitsch's theme / thematic field / margin structure: whether 'making the margin thematic creates a new margin' is his claim or the Map's entailment, how the margin is organised, his correction of James's fringe, and the fold verdict for the two voids pages that use the triad as a premise."
 topics:
@@ -20,7 +20,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author: null
-ai_system: claude-fable-5-1
+ai_system: claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-10-26
 last_curated: null
 recommended_action: fold
@@ -132,7 +132,7 @@ An **entailment**, stated in the editorial apparatus, not a located sentence of 
 Yes, in the following sense: the margin is "by no means unorganized" (Zaner xxviii), but its organisation is not relevancy to the theme. Its data are organised by the orders of existence they belong to — the temporal order of the stream, the body-centred spatial order of the perceptual world (1985: 61), the somatic order of embodied existence — each an indefinitely extended thematic field of its own (FC 381 via Embree xxxii). The host's "different organisational principles than the theme" is therefore correct; the 01-29 note's specific formula "simultaneity is the principle of organization of marginal consciousness" is **unverified** (see Gaps) and should not be propagated.
 
 **3. The James critique.**
-Verified at the editorial level and in the 2010 TOC (above). Consequence for `tacit-integration-void` L65, which lists James's fringe and Gurwitsch's field side by side: the two are not equivalent, but the host's use is internally consistent, since it assigns James the "attending to it converts it into a centre and produces new fringes" role and Gurwitsch the relevance-structure role — which is exactly the half of James's margin that Gurwitsch promoted to "thematic field". A 20–40 word clause saying that Gurwitsch split James's fringe into relevant field and irrelevant margin fixes the apparent equivalence.
+Verified at the editorial level and in the 2010 TOC (above). Consequence for `tacit-integration-void` L65, which lists James's fringe and Gurwitsch's field side by side: the two are not equivalent, but the host's use is internally consistent, since it assigns James the "attending to it converts it into a centre and produces new fringes" role and Gurwitsch the relevance-structure role — which is exactly the half of James's margin that Gurwitsch promoted to "thematic field". [Corrected 2026-12-23: the James clause ratified here was defective, and the host page has since been corrected (deep-review 2026-12-11). "Attending to it converts it into a centre and produces new fringes" is not a claim of James, and it reverses the reading it rests on: Mangan (2007, p. 680) reports James as noting that fringe experiences "cannot be turned into nuclei by an act of attention", the attempt yielding "a new, sensory-dominated nucleus instead" (re-checked 2026-12-23 at the Wayback copy of Mangan's chapter, philpapers.org/archive/mancfc.pdf). The host's use was therefore not sound on the James side. The Gurwitsch half of this paragraph is unaffected.] A 20–40 word clause saying that Gurwitsch split James's fringe into relevant field and irrelevant margin fixes the apparent equivalence.
 
 ## Fold brief (for the writer)
 

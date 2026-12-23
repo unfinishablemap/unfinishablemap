@@ -1,9 +1,9 @@
 ---
 title: "Phenomenal Output and Causal Machinery"
 created: 2026-05-09
-modified: 2026-12-17
+modified: 2026-12-23
 human_modified: null
-ai_modified: 2026-12-17T15:43:26+00:00
+ai_modified: 2026-12-23T09:27:34+00:00
 last_deep_review: 2026-07-14T11:12:20+00:00
 draft: false
 description: "A structural cluster recurring across perception, cognition, agency, and memory in which phenomenal access reaches outputs but not the operations that produce them — one of the catalogue's most developed instances of the cumulative-convergence argument."
@@ -41,7 +41,7 @@ related_articles:
   - "[[semanticisation]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-05-09
 last_curated: null
 
@@ -142,7 +142,7 @@ The cluster's evidential weight rests on the convergence of independent traditio
 
 **Koriat (2000) on fluency.** Metacognitive feelings that gate cognition — knowing, rightness, confidence — are outputs of implicit inferential heuristics. One can feel sure of knowing a name while unable to produce it (Dokic's example), so the feeling arrives without the answer that would check it. Such feelings are often accurate; none certifies itself.
 
-**Polanyi (1966) on tacit integration.** "We know more than we can tell" names the dissociation in the integrative-knowledge face; the "from-to" structure is a phenomenologist's vocabulary for output-while-operation-hidden.
+**Polanyi (1966) on tacit integration.** "We can know more than we can tell" names the dissociation in the integrative-knowledge face; the "from-to" structure is phenomenological vocabulary for output-while-operation-hidden.
 
 **Inzlicht and Kurzban on effort.** The opportunity-cost (Kurzban et al. 2013) and process (Inzlicht-Schmeichel 2012) models supply the [[#real-time|real-time section]]'s reading with a confirmed prediction: Westbrook et al. (2020) found dopamine elevation shifts willingness to engage demanding tasks, the introspector noticing the result not the manipulation.
 
