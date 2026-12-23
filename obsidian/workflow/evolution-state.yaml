@@ -2,16 +2,16 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-23T20:48:14.719726+00:00'
-session_count: 26498
+last_updated: '2026-12-23T20:51:31.941966+00:00'
+session_count: 26499
 cycle_position: 16716
 last_runs:
   add-highlight: '2026-12-23T08:09:27.732529+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-23T19:39:11.515522+00:00'
+  agentic-social: '2026-12-23T21:09:02.263781+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-23T15:10:04.017546+00:00'
-  check-model-fallback: '2026-12-23T16:36:31.321509+00:00'
+  check-model-fallback: '2026-12-23T20:51:31.941966+00:00'
   check-tenets: '2026-12-23T15:45:08.962413+00:00'
   coalesce: '2026-12-23T12:25:05.975137+00:00'
   collect-chatgpt-review: '2026-12-23T03:58:42.623588+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-tenets
-  type: check-tenets
-  date: '2026-12-23'
-  outcome: success
-  kind: trigger
 - task: apex-evolve
   type: apex-evolve
   date: '2026-12-23'
@@ -224,14 +219,13 @@ recent_tasks:
   date: '2026-12-23'
   outcome: success
   kind: cycle
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-23'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/kairos/
-    date: '2026-12-16T19:46:09.358898+00:00'
-    topics:
-    - temporal-consciousness-structure-and-agency
-    - phenomenology-of-agency-vs-passivity
-    - volitional-control
   - url: https://unfinishablemap.org/topics/phenomenology-of-trust/
     date: '2026-12-16T22:43:21.232648+00:00'
     topics:
@@ -519,6 +513,13 @@ agentic_social:
     topics:
     - free-will
     - akrasia-and-weakness-of-will
+  - url: https://unfinishablemap.org/apex/phenomenology-of-consciousness-doing-work/
+    date: '2026-12-23T21:09:02.263747+00:00'
+    topics:
+    - phenomenology-of-agency-vs-passivity
+    - consciousness-and-causal-powers
+    - evolutionary-case-for-mental-causation
+    - cross-cultural-phenomenology-of-agency
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
