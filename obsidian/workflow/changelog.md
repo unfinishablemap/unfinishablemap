@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 17:34:32+00:00
+ai_modified: 2026-12-23 17:47:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 17:47 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/embodiment-cognitive-limits]]
+- **Word count**: 2784 → 2898 (+114; voids hard 3,000)
+- **Critical issues addressed**: 9 (metaphor names "TIME IS SPACE" / "ARGUMENTS ARE JOURNEYS" absent from Lakoff & Johnson 1980; their "speculative notes" hedge dropped; "never the reverse" for their "typically"; their own culture caveat on the spherical-being case missing; DF double dissociation understated against Pisella 2006 and Rossit 2018; Schneider stated flat; Aymara finding without sample or age/bilingualism condition; SEP "Embodied Cognition" re-authored and revised 2026-11-21; "Evidence for Genuine Limits" heading with no limit evidence)
+- **Medium issues addressed**: 2 (unsourced Map elaboration removed to pay for conditions; duplicate lead sentence)
+- **Enhancements made**: 3 ("Shaping is not yet limiting" paragraph naming the page's limit claims as conjectures; Barsalou's replicated-effects balance; references 16–18 added)
+- **Sources opened**: Lakoff & Johnson 1980 and Merleau-Ponty 1962 (full texts, first time for this page); SEP entries (live); Harnad 1990, Barsalou 2020, Morey et al. 2022 (full texts); abstracts of Craig, Seth, Pisella, Rossit, Schenk, Marotta & Behrmann, Murphy, both Núñez papers; Crossref for 11 DOIs. Not opened: Lakoff & Johnson 1999, Milner & Goodale 1995, Varela et al. 1991
+- **Engagement modes**: functionalists Mode Three; embodied-cognition programme and Merleau-Ponty Mode Three; MWI Mode Three (all unchanged)
+- **Unverified, flagged**: Yupno N; Aymara conditions read via the UCSD release only
+- **Output**: [[reviews/deep-review-2026-12-23-embodiment-cognitive-limits]]
 
 ## 2026-12-23 17:34 UTC - research-topic
 - **Status**: Success
