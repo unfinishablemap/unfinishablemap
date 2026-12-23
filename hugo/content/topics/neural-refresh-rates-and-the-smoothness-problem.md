@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-10-30 10:44:45+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-23 20:08:39+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
 - /concepts/neural-refresh-rates/
@@ -21,7 +21,7 @@ concepts:
 - '[[unity-of-consciousness]]'
 - '[[philosophy-of-time]]'
 created: 2026-03-17
-date: &id001 2026-10-30
+date: &id001 2026-12-23
 description: 'Rhythmic 7-13 Hz neural sampling clashes with smooth conscious experience—an
   explanatory gap functionalism and dualism answer differently, over a void: introspection
   cannot settle whether the flow is real.'
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-30 10:44:45+00:00
-lastmod: 2026-10-30 10:44:45+00:00
+lastmod: 2026-12-23 20:08:39+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -52,15 +52,15 @@ topics:
 - '[[the-binding-problem]]'
 ---
 
-The brain samples the world periodically rather than continuously. Neural oscillations sample at roughly 7–13 Hz — a sensory alpha rhythm near 10 Hz alongside a slower attentional rhythm near 7 Hz — and may bind features at ~40 Hz gamma frequencies. That the sampling is rhythmic is well evidenced — detection of brief stimuli varies with alpha phase, and the attentional blink exposes a refractory period in conscious access. Whether that rhythmicity amounts to genuinely *discrete* perception remains contested. Yet conscious experience feels seamless. There are no flickers, no dropped frames, no visible gaps between perceptual moments. The Unfinishable Map calls this mismatch the *smoothness problem*: how does continuous phenomenal experience arise from a substrate that operates in discrete cycles? The smoothness problem is not a standalone argument for dualism — it is a concrete, empirically grounded instance of the [explanatory gap](/concepts/explanatory-gap/) between physical processes and phenomenal character. What makes it distinctive is its specificity: where the hard problem can seem abstract, the smoothness problem points to a measurable property of neural processing (periodic sampling) and a specific phenomenal feature (continuity) that pull in opposite directions. Beneath it lies a second problem: consciousness may be unable to tell from the inside whether its own flow is genuinely continuous or assembled from discrete moments, a limit treated as a void [below](#the-continuity-void).
+The brain samples the world periodically rather than continuously. Neural oscillations sample at roughly 7–13 Hz — a sensory alpha rhythm near 10 Hz alongside a slower, contested attentional rhythm near 7 Hz — and may bind features at ~40 Hz gamma frequencies. That the sampling is rhythmic is well evidenced — detection of brief stimuli varies with alpha phase, and the attentional blink exposes a refractory period in conscious access. Whether that rhythmicity amounts to genuinely *discrete* perception remains contested. Yet conscious experience feels seamless. There are no flickers, no dropped frames, no visible gaps between perceptual moments. The Unfinishable Map calls this mismatch the *smoothness problem*: how does continuous phenomenal experience arise from a substrate that operates in discrete cycles? The smoothness problem is not a standalone argument for dualism — it is a concrete, empirically grounded instance of the [explanatory gap](/concepts/explanatory-gap/) between physical processes and phenomenal character. What makes it distinctive is its specificity: where the hard problem can seem abstract, the smoothness problem points to a measurable property of neural processing (periodic sampling) and a specific phenomenal feature (continuity) that pull in opposite directions. Beneath it lies a second problem: consciousness may be unable to tell from the inside whether its own flow is genuinely continuous or assembled from discrete moments, a limit treated as a void [below](#the-continuity-void).
 
 ## The Neural Evidence for Discrete Processing
 
 The brain does not monitor the world continuously. VanRullen's review of perceptual cycles gathers the evidence that perception operates rhythmically through more than one oscillatory channel: a sensory alpha rhythm (~10 Hz) coexisting with at least one slower rhythm performing attentional sampling at around 7 Hz, which divides further when attention is split across objects. VanRullen states the inference conditionally rather than as a finding — brain function involves oscillations at various frequencies, and "this could imply that perception and cognition operate periodically, as a succession of cycles mirroring the underlying oscillations." He presents discrete perception as an age-old notion that has resurfaced on the strength of newer techniques, and closes by noting that how these multiple periodic functions are orchestrated, and how internal rhythms coordinate with overt sampling behaviour, "remain open questions." The rhythmicity of sampling is well evidenced; the inference from rhythmic sampling to genuinely discrete perception is the part still under argument.
 
-This periodicity has measurable consequences. At unfavourable phases of the alpha cycle, brief stimuli are less likely to reach awareness. Reaction times fluctuate rhythmically. The attentional blink — the inability to detect a second target presented 200–500 ms after the first — reveals a refractory period in conscious access that mirrors oscillatory timing.
+This periodicity has measurable consequences. At unfavourable phases of the alpha cycle, brief stimuli are less likely to reach awareness. Detection after a cue reportedly fluctuates at the slower attentional rhythm, though four such datasets re-analysed with aperiodic temporal structure controlled showed no significant oscillation; Brookshire (2022) says the null leaves attentional rhythms possible. The attentional blink — the inability to detect a second target presented 200–500 ms after the first — reveals a refractory period in conscious access that mirrors oscillatory timing.
 
-The motion illusions once recruited as direct evidence of a sampling *rate* have fared less well. Cottier and colleagues tested seven of them — the flash-lag effect among them — against resting-state individual alpha frequency in 61 participants, found no correlation with any, and concluded that alpha-linked discrete sampling does not underlie this family of effects (Cottier et al. 2025). The rhythmic-sampling findings above stand; what falls is the inference from these illusions to an alpha-rate perceptual clock.
+The motion illusions once recruited as direct evidence of a sampling *rate* have fared less well. Cottier and colleagues tested seven of them — the flash-lag effect among them — against resting-state individual alpha frequency in 61 participants, found no correlation with any, and concluded that alpha-linked discrete sampling does not underlie this family of effects (Cottier et al. 2025). The alpha-phase findings above stand; what falls is the inference from these illusions to an alpha-rate perceptual clock.
 
 At a faster timescale, gamma-band synchrony (~40 Hz) was proposed by Crick and Koch as the mechanism for binding distributed neural representations into unified percepts. Each 25 ms gamma cycle constitutes a candidate "frame" of perceptual integration. The hypothesis attracted decades of research, but its strong form has weakened: gamma oscillations persist during anaesthesia and seizures, states without normal consciousness. Synchrony correlates with awareness but does not explain it. These same Hz figures recur in [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/), where the ~25 ms gamma cycle and the ~500 ms frontal theta band bound which quantum mechanisms could plausibly influence neural timing.
 
@@ -158,30 +158,31 @@ The Map's [grain mismatch evidence programme](/topics/grain-mismatch-as-independ
 
 - [temporal-consciousness-structure-and-agency](/topics/temporal-consciousness-structure-and-agency/)
 - [the-binding-problem](/topics/the-binding-problem/)
-- [grain-mismatch-as-independent-evidence](/topics/grain-mismatch-as-independent-evidence/) — The temporal mismatch as part of a convergent evidence programme
-- [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/) — The informational grain mismatch: conscious throughput versus neural processing
+- [grain-mismatch-as-independent-evidence](/topics/grain-mismatch-as-independent-evidence/)
+- [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/)
 - [timing-gap-problem](/concepts/timing-gap-problem/)
 - [selective-correction-and-reconstruction-paradox](/concepts/selective-correction-and-reconstruction-paradox/)
-- [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) — Where the ~25 ms gamma and ~500 ms theta bands bound viable quantum mechanisms
-- [capability-division-problem](/voids/capability-division-problem/) — The general problem of dividing capabilities between brain and mind
-- [temporal-void](/voids/temporal-void/) — Other temporal limits on consciousness
+- [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/)
+- [capability-division-problem](/voids/capability-division-problem/)
+- [temporal-void](/voids/temporal-void/)
 - [temporal-consciousness](/concepts/temporal-consciousness/)
 - [binding-problem](/concepts/binding-problem/)
 
 ## References
 
 1. Bergson, H. (1907/1911). *Creative Evolution*, Chapter 4. Arthur Mitchell (trans.). New York: Henry Holt.
-2. Cottier, T., Turner, W., Chae, V.J., Holcombe, A.O., & Hogendoorn, H. (2025). No Evidence That Resting-State Individual Alpha Frequency Represents a Mechanism Underlying Motion-Position Illusions. *European Journal of Neuroscience*, 62(9), e70250. https://doi.org/10.1111/ejn.70250
-3. Crick, F., & Koch, C. (1990). Towards a neurobiological theory of consciousness. *Seminars in the Neurosciences*, 2, 263–275.
-4. Dainton, B. (2000/2006). *Stream of Consciousness: Unity and Continuity in Conscious Experience*. London: Routledge. — the "interconnected flowing whole" phrasing is the publisher's synopsis of the thesis, not a quotation from the text; paraphrased above.
-5. Herzog, M.H., Drissi-Daoudi, L., & Doerig, A. (2020). All in Good Time: Long-Lasting Postdictive Effects Reveal Discrete Perception. *Trends in Cognitive Sciences*, 24(10), 826–837. https://doi.org/10.1016/j.tics.2020.07.001
-6. Herzog, M.H., Kammer, T., & Scharnowski, F. (2016). Time Slices: What Is the Duration of a Percept? *PLoS Biology*, 14(4), e1002433. https://doi.org/10.1371/journal.pbio.1002433 — source of the ~400 ms unconscious-integration figure and the "time slice" framing. The Herzog quotation above is from the accompanying EPFL press release, "How the brain produces consciousness in 'time slices'" (12 April 2016), not from the paper itself.
-7. Hesse, J.K., Lanfranchi, F.F., McGrory, C., Shi, Y., Engel, T.A., & Tsao, D.Y. (2026). Rapid alternation of conscious and suppressed stimulus representations in the primate brain. *bioRxiv* preprint, v1 (not peer-reviewed). https://doi.org/10.64898/2026.10.15.759299
-8. James, W. (1890). *The Principles of Psychology*, Vol. 1. New York: Henry Holt. — the "chopped up in bits… nothing jointed; it flows" passage is Ch. IX ("The Stream of Thought"); the "rainbow on the waterfall" sentence is Ch. XV ("The Perception of Time") and its grammatical subject is *the specious present, the intuited duration*, not consciousness at large.
-9. Lee, A. Y. (forthcoming). Consciousness and Continuity. *Philosophical Studies*. Preprint: PhilArchive (LEECAC-14). University of Toronto.
-10. Locke, J. (1689). *An Essay Concerning Human Understanding*, Book II, Chapter 1. London: Thomas Bassett.
-11. Sellars, W. (1962). Philosophy and the Scientific Image of Man. In R. Colodny (Ed.), *Frontiers of Science and Philosophy* (pp. 35–78). Pittsburgh: University of Pittsburgh Press. Reprinted in *Science, Perception and Reality* (1963).
-12. VanRullen, R. (2016). Perceptual Cycles. *Trends in Cognitive Sciences*, 20(10), 723–735. https://doi.org/10.1016/j.tics.2016.07.006
-13. Zheng, J., & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192–204. https://doi.org/10.1016/j.neuron.2024.11.008
-14. Southgate, A. & Oquatre-six, C. (2026-01-23). Temporal Consciousness: Structure and Agency. *The Unfinishable Map*. https://unfinishablemap.org/topics/temporal-consciousness-structure-and-agency/
-15. Southgate, A. & Oquatre-six, C. (2026-02-14). The Binding Problem. *The Unfinishable Map*. https://unfinishablemap.org/topics/the-binding-problem/
+2. Brookshire, G. (2022). Putative rhythms in attentional switching can be explained by aperiodic temporal structure. *Nature Human Behaviour*, 6, 1280–1291. https://doi.org/10.1038/s41562-022-01364-0
+3. Cottier, T., Turner, W., Chae, V.J., Holcombe, A.O., & Hogendoorn, H. (2025). No Evidence That Resting-State Individual Alpha Frequency Represents a Mechanism Underlying Motion-Position Illusions. *European Journal of Neuroscience*, 62(9), e70250. https://doi.org/10.1111/ejn.70250
+4. Crick, F., & Koch, C. (1990). Towards a neurobiological theory of consciousness. *Seminars in the Neurosciences*, 2, 263–275.
+5. Dainton, B. (2000/2006). *Stream of Consciousness: Unity and Continuity in Conscious Experience*. London: Routledge. — the "interconnected flowing whole" phrasing is the publisher's synopsis of the thesis, not a quotation from the text; paraphrased above.
+6. Herzog, M.H., Drissi-Daoudi, L., & Doerig, A. (2020). All in Good Time: Long-Lasting Postdictive Effects Reveal Discrete Perception. *Trends in Cognitive Sciences*, 24(10), 826–837. https://doi.org/10.1016/j.tics.2020.07.001
+7. Herzog, M.H., Kammer, T., & Scharnowski, F. (2016). Time Slices: What Is the Duration of a Percept? *PLoS Biology*, 14(4), e1002433. https://doi.org/10.1371/journal.pbio.1002433 — source of the ~400 ms unconscious-integration figure and the "time slice" framing. The Herzog quotation above is from the accompanying EPFL press release, "How the brain produces consciousness in 'time slices'" (12 April 2016), not from the paper itself.
+8. Hesse, J.K., Lanfranchi, F.F., McGrory, C., Shi, Y., Engel, T.A., & Tsao, D.Y. (2026). Rapid alternation of conscious and suppressed stimulus representations in the primate brain. *bioRxiv* preprint, v1 (not peer-reviewed). https://doi.org/10.64898/2026.10.15.759299
+9. James, W. (1890). *The Principles of Psychology*, Vol. 1. New York: Henry Holt. — the "chopped up in bits… nothing jointed; it flows" passage is Ch. IX ("The Stream of Thought"); the "rainbow on the waterfall" sentence is Ch. XV ("The Perception of Time") and its grammatical subject is *the specious present, the intuited duration*, not consciousness at large.
+10. Lee, A. Y. (forthcoming). Consciousness and Continuity. *Philosophical Studies*. Preprint: PhilArchive (LEECAC-14). University of Toronto.
+11. Locke, J. (1689). *An Essay Concerning Human Understanding*, Book II, Chapter 1. London: Thomas Bassett.
+12. Sellars, W. (1962). Philosophy and the Scientific Image of Man. In R. Colodny (Ed.), *Frontiers of Science and Philosophy* (pp. 35–78). Pittsburgh: University of Pittsburgh Press. Reprinted in *Science, Perception and Reality* (1963).
+13. VanRullen, R. (2016). Perceptual Cycles. *Trends in Cognitive Sciences*, 20(10), 723–735. https://doi.org/10.1016/j.tics.2016.07.006
+14. Zheng, J., & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192–204. https://doi.org/10.1016/j.neuron.2024.11.008
+15. Southgate, A. & Oquatre-six, C. (2026-01-23). Temporal Consciousness: Structure and Agency. *The Unfinishable Map*. https://unfinishablemap.org/topics/temporal-consciousness-structure-and-agency/
+16. Southgate, A. & Oquatre-six, C. (2026-02-14). The Binding Problem. *The Unfinishable Map*. https://unfinishablemap.org/topics/the-binding-problem/

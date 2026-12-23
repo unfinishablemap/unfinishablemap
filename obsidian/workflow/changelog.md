@@ -5,6 +5,17 @@ ai_modified: 2026-12-23 19:31:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-23 20:09 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/neural-refresh-rates-and-the-smoothness-problem]]
+- **Original score**: not scored (targeted calibration task from deep-review 2026-10-30; `curate.py review` not run)
+- **Word count**: 3991 → 3990 (-1), topics hard 4,000
+- **Source**: Brookshire (2022), *Nature Human Behaviour* 6, 1280–1291, read in FULL TEXT (Europe PMC, PMC9489532, CC BY) and grep-checked. Re-analysed four public datasets (Ho et al. 2017; Davidson et al. 2018; Senoussi et al. 2019; Michel et al. 2021): 11 of 23 time courses significant in the originals, none under either alternative method. Landau & Fries 2012 was NOT re-analysed (data pre-smoothed) and Fiebelkorn et al. 2013 data were not provided. His caveats: "These findings do not rule out the possibility of there being rhythms in attention"; the perceptual-sensitivity (alpha-phase) literature is "not subject to the same statistical issues".
+- **Changes**: lead "a slower attentional rhythm near 7 Hz" → "a slower, contested attentional rhythm near 7 Hz"; the evidence paragraph's "Reaction times fluctuate rhythmically." replaced by a sentence reporting cue-locked detection rhythms, the four-dataset null and Brookshire's own caveat; "The rhythmic-sampling findings above stand" → "The alpha-phase findings above stand" (Cottier paragraph, so "stand" no longer covers the contested attentional finding); Brookshire 2022 added as reference 2, references renumbered. Funded by removing five Further Reading blurbs (links kept). The report of VanRullen's review is unchanged.
+- **Not cited (abstract only, leads)**: replies and later work dispute the null: Fiebelkorn 2022 (*J Cogn Neurosci* 35(1), 128–134); Re, Tosato, Fries & Landau 2022 (bioRxiv 10.1101/2022.09.26.509017); Harris & Beale 2024 (bioRxiv); Xu, Badaya, Senoussi & Verguts 2026 (*Commun Psychol* 4, 155). Ruzzoli et al. 2019 and Keitel et al. 2022 not read, not cited.
+- **Sibling (not edited)**: `topics/grain-mismatch-as-independent-evidence` "VanRullen's review of perceptual cycles finds ... an attentional sampling rhythm near 7 Hz".
+- **Published**: yes
+
 ## 2026-12-23 20:00 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/outcome-devaluation-and-dual-task-costs-in-parkinsons]]
