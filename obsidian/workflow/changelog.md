@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 11:34:29+00:00
+ai_modified: 2026-12-23 11:45:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 11:45 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/aspect-perception-void]]
+- **Word count**: 2621 → 2845 (+224; voids hard 3,000)
+- **Critical issues addressed**: 6 (SEP's gloss credited to Kuhn with his own p. 85 disclaimer omitted; unsourced "retinal image is unchanged" ×2; missing gaze/attended-input deflation that PI p. 212 itself states; "one cannot return to not-seeing" contradicted by Kuhn p. 114; aspect-blindness thought experiment in the indicative; Wittgenstein's hedged negatives asserted flat)
+- **Medium issues addressed**: 7
+- **Enhancements made**: 2 (deflationary reading at strength from Wittgenstein, Kornmeier & Bach 2012, Hsu & Chen 2025; Kuhn used with his own hedge)
+- **Quotations**: 27 ledger rows, all installed wording verbatim or faithful at the source opened; sources not opened are listed in the review file
+- **Engagement classification**: gaze/attended-input deflation: Mode Three, stated at strength and left open; thin-content reading (Price): contested, unchanged; physicalist locus of the switch: Mode Three, unchanged
+- **Follow-ups recommended (not minted)**: research note L112/L150/L172/L184/L196; `voids/predictive-construction-void` L84/L86; `archive/topics/phenomenology-of-perceptual-learning` L96; gestalt-shift "total, irreversible" in `topics/phenomenology-of-conceptual-frameworks`
+- **Output**: [[reviews/deep-review-2026-12-23-aspect-perception-void]]
 
 ## 2026-12-23 11:34 UTC - research-topic
 - **Status**: Success
