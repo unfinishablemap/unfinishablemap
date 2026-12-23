@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 17:47:38+00:00
+ai_modified: 2026-12-23 18:37:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 17:47:38+00:00
+lastmod: 2026-12-23 18:37:19+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 18:37 UTC - research-topic
+- **Status**: Success
+- **Topic**: Laughter before humour: tickle and play vocalisations in rats and great apes
+- **Output**: [laughter-before-humour-tickle-and-play-vocalisations-2026-12-23](/research/laughter-before-humour-tickle-and-play-vocalisations-2026-12-23/)
+- **Sources consulted**: 25 (9 read in full and grep-checked: Davila Ross, Owren & Zimmermann 2009; Harris & Christenfeld 1999; Gloveli et al. 2023; LaFollette et al. 2017; Laplagne & Elías Costa 2016; Wild et al. 2003; Darwin 1872; Panksepp & Burgdorf 1999 in its 2010 reprint; Burgdorf & Moskal 2010; plus Winkler & Bryant 2021 in the author's dissertation reprint. Abstract only: Panksepp & Burgdorf 2000 and 2003, Burgdorf et al. 2008 and 2011, Ishiyama & Brecht 2016, Davila-Ross et al. 2011, Gervais & Wilson 2005, Provine 1993 and 2004, Blumberg 1992, Blumberg & Sokoloff 2001. Not obtained: Provine 1996 and 2000, van Hooff 1972, Harris & Christenfeld 1997, *Inside Jokes* on tickling)
+- **Verdict**: `fold` into `topics/the-comic-and-humor-as-an-aesthetic-category`, as a new last paragraph of the theory survey (109-word passage + three reference lines, 72 words: 2,822 → 3,003; about 3,110 with the open Bidirectional Interaction P3). Sections at cap (topics 370/370, concepts 370/370); no expand-topic chain entry.
+- **Findings**: the reviewer's phrase "homologous in great apes and humans" is verbatim, but the source sentence is "strong evidence that … is homologous" (21 great apes of four species, 3 human infants, 829 calls, 11 acoustic variables, acoustic tree matching the genetic tree). Rat 50-kHz calls: the proponents grade their own claim a "working hypothesis" and name the alternative ("it may simply be a social-engagment signal that is unique to rodents" [sic]); Winkler & Bryant read rat play calls as "a good case for convergent evolution". Provine's "under 20%" figure was not verified at any primary source (a journalist's "10 to 15 percent" only). The Blumberg & Sokoloff lead concerns infant isolation calls; the by-product hypothesis for adult calls is Blumberg 1992.
+- **For the Map**: laughter, mirth and humour come apart; the host's survey heading and lead say "laughter" where its theories are of the comic. The evidence is acoustic and behavioural, leaves felt mirth in animals at live hypothesis or below, and bears on neither dualism nor mental causation. No factual defect found in a live article.
 
 ## 2026-12-23 18:03 UTC - research-topic
 - **Status**: Success
