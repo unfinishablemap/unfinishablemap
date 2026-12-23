@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 19:31:56+00:00
+ai_modified: 2026-12-23 20:45:28+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 20:45 UTC - optimistic-review
+- **Status**: Success (reports only; no article, no `todo.md` edit, nothing minted, no commit)
+- **Content reviewed**: social cognition and intersubjectivity wing, eleven pages read in full: `concepts/empathy`, `concepts/intersubjectivity`, `concepts/theory-of-mind`, `concepts/problem-of-other-minds`, `topics/consciousness-and-collective-phenomena`, `topics/consciousness-and-intersubjectivity`, `topics/consciousness-and-social-understanding`, `topics/consciousness-and-testimony`, `topics/phenomenology-of-trust`, `voids/collective-cognitive-limits`, `voids/voids-between-minds`. The three pages of the 2026-11-26 other-minds wing review were excluded.
+- **Uncovered subjects (each worded as a fold; topics and concepts at cap)**: Betrayal aversion and the trust game (host `topics/phenomenology-of-trust`, headroom 1,338); Autism, mindblindness and the double empathy problem (host `concepts/intersubjectivity`, 866); Joint attention: relational and reductive accounts, and Shared emotion: one feeling or two (host `topics/consciousness-and-intersubjectivity`, 1,000 shared); Mirror neurons and the embodied-simulation dispute (host `concepts/empathy`, 549). Source metadata verified at Crossref; findings from memory.
+- **Pessimistic-lane list (not minted)**: ten items, led by two hub pages glossing empathy with the projection model `concepts/empathy` rejects, and `topics/consciousness-and-intersubjectivity` L81 "within hours of birth" credited to Meltzoff and Moore 1977 (abstract: 12 to 21 days).
+- **Output**: [[reviews/optimistic-2026-12-23-social-cognition-and-intersubjectivity-wing]]
 
 ## 2026-12-23 20:24 UTC - refine-draft
 - **Status**: Success
