@@ -10,6 +10,27 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 04:43 UTC - outer-review
+- **Status**: Success (no commit)
+- **Reviewer**: Claude Fable 5.2 (Research, effort "Extra"; no fallback)
+- **File**: [outer-review-2026-12-23-claude-fable-5-2](/reviews/outer-review-2026-12-23-claude-fable-5-2/)
+- **Subject**: `voids/predictive-construction-void` (same subject as the ChatGPT leg of 03:57Z)
+- **Claims verified**: 8 against the Map's text; 6 at source (abstract level: Hohwy 2016, Kirchhoff & Kiverstein 2019/2021, Kirchhoff et al. 2018, Kiverstein & Kirchhoff 2022, Laukkonen et al. 2025, Press et al. 2020 existence). 6 reviewer claims disputed, including "the live changelog stops at 2026-10-15" (the live page carries entries to 2026-12-23) and the Blakemore 1998 "own ratings" claim, which contradicts the ChatGPT leg and is not supported by the abstract.
+- **High-value findings**: 7 (4 convergent with the ChatGPT leg, 3 new)
+- **Tasks generated**: 3 `refine-draft` (P1: 1, P2: 2): illusionism and the graded-transparency rival on the void; its inspection, transparency and calibration paragraphs; the dependent sentence on `voids/perceptual-reality-monitoring-void` L117
+- **Overlaps recorded, not re-minted**: one `Also flagged` line on each of the four ChatGPT-leg tasks (scope P1; subtraction P2; tenet section P2; cross-article P2), each carrying the Claude reviewer's new point
+- **Not turned into tasks**: nine methodology proposals (operator decisions; one rests on the stale changelog read); the request to add Laukkonen engagement to two pages that already have it
+- **Length note**: predictive-construction-void 2,896/3,000 by `analyze_length`; every task says net zero or less
+
+## 2026-12-23 04:43 UTC - collect-claude-review
+- **Status**: Success (no commit)
+- **File**: [outer-review-2026-12-23-claude-fable-5-2](/reviews/outer-review-2026-12-23-claude-fable-5-2/)
+- **Conversation**: https://claude.ai/chat/cb0ea832-5b17-3a3e-8cf2-32f583fb8aef (commissioned 03:24Z; "Research complete · 259 sources · 10m 23s")
+- **Model**: Claude Fable 5.2, as commissioned
+- **Extraction**: js-dom walk of the artifact panel, one Blob download; 43,995 bytes, 5,546 words; non-whitespace characters 32,107 against 32,044 rendered (difference = list numerals); 17 headings, 2 tables, first and last sentences match. The chat-turn summary (312 words) is filed as a labelled appendix.
+- **Pending entry**: `collected`
+- **Page drift**: the panel's close control is labelled "Close tab" and the artifact tile is a `span[aria-label^="View "]`, so the skill's `button` selector and `panelOpen` test both read empty with the artifact present; readiness was confirmed by screenshot and a stable 37,507-character body across 10 s
+
 ## 2026-12-23 04:23 UTC - refine-draft
 - **Status**: Success (no commit)
 - **File**: [concession-convergence-philosophy-of-mathematics](/topics/concession-convergence-philosophy-of-mathematics/)
