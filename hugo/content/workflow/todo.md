@@ -39,14 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: `topics/graduated-middle-path-valence-modulated-attention` L44/L46 make the whole coupling specification depend on Stapp's Zeno mechanism; re-specify it mechanism-neutrally (post-decoherence selection first, per [P-Q4](/positions/quantum-interface/#p-q4)) after today's re-ranking on `concepts/attention-as-interface`
-- **Type**: refine-draft
-- **File**: obsidian/topics/graduated-middle-path-valence-modulated-attention.md
-- **Review**: obsidian/reviews/optimistic-2026-12-12-attention-wing.md
-- **Source**: optimistic-review 2026-12-12 10:1xZ, Priority List item 3 (driver-minted)
-- **Generated**: 2026-12-12
-- **Notes**: Print `reviews/optimistic-2026-12-12-attention-wing.md` §Priority List item 3 IN FULL first; it gives every OLD/NEW (each grep -c -F = 1 at 09:4xZ), word costs, checks and coordination (its todo line numbers are as of 10:1xZ and shift; find the tasks by title). Model wording: `concepts/attention-as-interface` after 89f72aad23 (2026-12-12 00:39Z) ranks post-decoherence selection first and Stapp's Zeno as a variant, per [P-Q4](/positions/quantum-interface/#p-q4); Tenet 3 at [P-A4](/positions/agency-and-will/#p-a4) grain (felt effort a datum, not evidence; `tenets.md` L93/L101). Never concede epiphenomenalism (the effort–difficulty correlation is NOT 'unexplained' on epiphenomenalism: its parallel predicts it). Tenet 5 binds parsimony appeals on EITHER side (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. analyze_length before and after (gate `>=`). `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy. LENGTH: 2,902 by analyze_length (topics hard 4,000); package NET +14. Another open task owns L48's sentence "On the Map's own parsimony standard, that is the more-minimal route…" and L93: touch only the one L48 clause the review gives as (c). L68 is read-only for another task; the clamp battery (L68–L77) is mechanism-neutral and needs no change.
-
 ### P3: `topics/phenomenology-of-returning-attention` L146 says the phenomenology "establishes" that returning is "consciousness doing work" and still offers Stapp-Zeno as the mechanism, L148 rests Tenet 4 on the return's "felt openness", and L63's frontal-theta claim has no source; stranded siblings of today's `concepts/attention-as-interface` re-scope (89f72aad23); L146 was flagged by tenet-check 2026-12-04 (item 9) and never queued
 - **Type**: refine-draft
 - **File**: obsidian/topics/phenomenology-of-returning-attention.md
@@ -10224,6 +10216,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-23: `topics/graduated-middle-path-valence-modulated-attention` L44/L46 make the whole coupling specification depend on Stapp's Zeno mechanism; re-specify it mechanism-neutrally (post-decoherence selection first, per [P-Q4](/positions/quantum-interface/#p-q4)) after today's re-ranking on `concepts/attention-as-interface`
+- **Type**: refine-draft
+- **File**: obsidian/topics/graduated-middle-path-valence-modulated-attention.md
+- **Notes**: Print `reviews/optimistic-2026-12-12-attention-wing.md` §Priority List item 3 IN FULL first; it gives every OLD/NEW (each grep -c -F = 1 at 09:4xZ), word costs, checks and coordination (its todo line numbers are as of 10:1xZ and shift; find the tasks by title). Model wording: `concepts/attention-as-interface` after 89f72aad23 (2026-12-12 00:39Z) ranks post-decoherence selection first and Stapp's Zeno as a variant, per [P-Q4](/positions/quantum-interface/#p-q4); Tenet 3 at [P-A4](/positions/agency-and-will/#p-a4) grain (felt effort a datum, not evidence; `tenets.md` L93/L101). Never concede epiphenomenalism (the effort–difficulty correlation is NOT 'unexplained' on epiphenomenalism: its parallel predicts it). Tenet 5 binds parsimony appeals on EITHER side (`tenets.md` L145). No "This is not X. It is Y."; no "load-bearing". Pronoun and next-sentence check after each replacement. analyze_length before and after (gate `>=`). `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy. LENGTH: 2,902 by analyze_length (topics hard 4,000); package NET +14. Another open task owns L48's sentence "On the Map's own parsimony standard, that is the more-minimal route…" and L93: touch only the one L48 clause the review gives as (c). L68 is read-only for another task; the clamp battery (L68–L77) is mechanism-neutral and needs no change.
 
 ### ✓ 2026-12-23: `topics/attention-and-the-consciousness-interface` (attention hub) still makes Stapp's Zeno the mechanism (L153, L165, L181) after today's re-ranking on `concepts/attention-as-interface`, says epiphenomenalism leaves the effort–difficulty correlation "unexplained" (L149), and reads Tenets 1 and 3 off felt authorship (L169, L173)
 - **Type**: refine-draft

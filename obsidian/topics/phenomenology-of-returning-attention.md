@@ -2,11 +2,11 @@
 title: "Phenomenology of Returning Attention"
 description: "The moment attention returns from wandering reveals a micro-structure of consciousness that materialism explains only by omitting its phenomenal character and illusionism must explain away."
 created: 2026-02-10
-modified: 2026-11-28
+modified: 2026-12-23
 human_modified:
-ai_modified: 2026-11-28T17:48:53+00:00
+ai_modified: 2026-12-23T01:08:05+00:00
 draft: false
-anchoring_audit_exempt: true  # 2026-09-24 audit flag verified false-high: 4 strong-assertion hits all calibrated (empirical, negated, or conceded); calibration is structural (illusionist boundary, identity-theory concession, Zeno 'speculative')
+anchoring_audit_exempt: true  # 2026-09-24 audit flag verified false-high: 4 strong-assertion hits all calibrated (empirical, negated, or conceded); calibration is structural (illusionist boundary, identity-theory concession, Zeno ranked below post-decoherence selection, 'Neither is established'; comment refreshed 2026-12-23)
 topics:
   - "[[hard-problem-of-consciousness]]"
   - "[[free-will]]"
@@ -30,7 +30,7 @@ related_articles:
   - "[[phenomenology-of-anticipation]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-02-10
 last_curated:
 last_deep_review: 2026-09-24T18:18:07+00:00
@@ -60,7 +60,7 @@ The phenomenology here is paradoxical. If consciousness was absorbed in wanderin
 
 After noticing, you deliberately bring attention back to the intended object. This phase feels effortful. It has the character of [[phenomenology-of-agency-vs-passivity|agency]] — you are doing something, not merely undergoing it. The contrast with Phase Two is stark: noticing happened *to* you; returning is something *you do*.
 
-Neurally, Hasenkamp et al. found this shifting phase engaged elements of the executive network, including dorsolateral prefrontal cortex. The [[attention-as-interface|frontal theta signature]] of willed attention appears.
+Neurally, Hasenkamp et al. found this shifting phase engaged elements of the executive network, including dorsolateral prefrontal cortex. Whether the [[attention-as-interface|frontal theta signature]] of willed attention marks the return is not shown: theta rose during self-reported mind-wandering in a 12-subject breath-counting study (Braboszcz & Delorme 2011), while expert meditators showed more frontal midline theta in meditation than in mind-wandering (Brandmeyer & Delorme 2018), both correlational contrasts between states.
 
 ## Why the Gap Matters
 
@@ -143,9 +143,9 @@ What the return cycle does supply is the training gradient documented above. Dis
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: On the Map's reading, the three-phase structure exemplifies bidirectional causation within a single attentional event. The brain generates the mismatch signal (physical to mental). Consciousness recognises and acts on it (mental to physical). Neither direction alone produces the return.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The effortful quality of Phase Three — returning attention to its object — is consistent with consciousness biasing otherwise indeterminate neural outcomes. One proposed mechanism is the [[mental-effort|quantum Zeno effect]], in which rapid observation holds a quantum state stable, though this remains speculative and faces challenges from decoherence timescales. What the phenomenology establishes is that returning feels like genuine intervention — consciousness doing work, not merely registering results. The progression from effortful to effortless returning with practice suggests that the neural substrate becomes better trained to maintain intended patterns, requiring less conscious intervention over time.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The effortful quality of Phase Three — returning attention to its object — is consistent with consciousness biasing otherwise indeterminate neural outcomes. The Map's leading candidate for that bias is [[apex/post-decoherence-selection-programme|post-decoherence selection]]; the [[mental-effort|quantum Zeno effect]] is ranked below it ([[positions/quantum-interface#^p-q4|P-Q4]]) and faces challenges from decoherence timescales. Neither is established. The phenomenology shows that returning feels like intervention; it cannot certify that consciousness does the work, or that it idles, since the faculty in question would run the check ([[positions/agency-and-will#^p-a4|P-A4]]). The progression from effortful to effortless returning with practice suggests that the neural substrate becomes better trained to maintain intended patterns, requiring less conscious intervention over time.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: Each return involves a genuine selection: consciousness directs attention *here* rather than *there*. Many-worlds defenders argue that selection remains real within each branch — the version of you who returned genuinely chose to return. But under MWI the branching structure is deterministic: the Schrödinger equation fixes all outcomes, and no branch is privileged. The phenomenology of returning — with its felt openness, its quality of *this* rather than *that* — coheres better, on the Map's reading, with a framework where selection is ontologically singular, where the return that actually happens is the only one.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: The Map reads each return as a genuine selection: consciousness directs attention *here* rather than *there*. Many-worlds defenders argue that selection remains real within each branch — the version of you who returned genuinely chose to return. Felt openness cannot decide between the two pictures, since a branch-relative agent would feel the same. The Map's rejection rests on the indexical objection: under MWI every return happens in some branch, and nothing in the formalism makes *this* return the one I made rather than a counterpart's.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: A purely neural account of the return cycle is possible in principle — mismatch detection triggers executive control resets, no consciousness required. But this account leaves unexplained why the noticing *feels like* surprise, why the returning *feels like* effort, and why the noticing represents the interval just past as absence. The phenomenal character of these moments is precisely what physical description omits, and the economy of dismissing it as explanatorily irrelevant decides nothing.
 
@@ -166,6 +166,8 @@ What the return cycle does supply is the training gradient documented above. Dis
 
 ## References
 
+1. Braboszcz, C. & Delorme, A. (2011). Lost in thoughts: Neural markers of low alertness during mind wandering. *NeuroImage*, 54(4), 3040-3047.
+1. Brandmeyer, T. & Delorme, A. (2018). Reduced mind wandering in experienced meditators and associated EEG correlates. *Experimental Brain Research*, 236(9), 2519-2528.
 1. Brefczynski-Lewis, J.A., Lutz, A., Schaefer, H.S., Levinson, D.B. & Davidson, R.J. (2007). Neural correlates of attentional expertise in long-term meditation practitioners. *PNAS*, 104(27), 11483-11488.
 1. Frankish, K. (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies*, 23(11-12), 11-39.
 1. Gorbachev, M. & Frankish, K. (2025). Illusionism and the distortion thesis. *Synthese*, 205(6), 247.

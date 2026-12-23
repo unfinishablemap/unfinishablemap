@@ -4,6 +4,17 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-23 01:08 UTC - refine-draft
+- **Status**: Success (no commit; todo untouched)
+- **File**: [[topics/phenomenology-of-returning-attention]]
+- **Review**: [[reviews/optimistic-2026-12-12-attention-wing]] Priority List item 2 (all five OLD strings matched at count 1)
+- **Original score**: not run (`scripts/curate.py` does not exist; targeted refine against review-specified strings)
+- **Changes**: (a) Minimal Quantum Interaction paragraph: mechanism re-ranked per P-Q4 (post-decoherence selection named as leading candidate, Zeno ranked below it, "Neither is established"); "What the phenomenology establishes… consciousness doing work" regraded to a datum that cannot certify efficacy or idleness (P-A4). The Zeno gloss ("rapid observation holds a quantum state stable") was dropped for length. (b)/(c) No Many Worlds paragraph: "The Map reads each return as…"; the felt-openness basis replaced by the tenet's own ground, the indexical objection, with the note that a branch-relative agent would feel the same openness; no victory over MWI claimed. (d) Phase Three: the unsourced "frontal theta signature… appears" replaced by "is not shown", with two EEG findings that point in different directions (Braboszcz & Delorme 2011, n = 12, breath counting, theta higher in self-reported mind-wandering; Brandmeyer & Delorme 2018, expert meditators, frontal midline theta higher in meditation than mind-wandering), both graded as correlational state contrasts. Both read at abstract level (Europe PMC), metadata confirmed at Crossref; Brandmeyer sample size not in the abstract and not stated. (e) Two reference entries added.
+- **Length**: analyze_length 3,134 → 3,222 (net +88: prose +45, references +43; topics hard 4,000). Above the driver's +60 aim, below the task's booked +97.
+- **Reasoning mode**: engagement with many-worlds defenders: Mode Three; the paragraph now states the Map's ground (indexical objection) and concedes that the felt datum does not discriminate. No named-opponent reply otherwise touched.
+- **Not touched**: §Phase One (reserved for the pending Seli fold), L79/L83/L97/L111/L128/L138, the `anchoring_audit_exempt` line (its comment still cites "Zeno 'speculative'", a word no longer in the body).
+- **Published**: yes
+
 ## 2026-12-23 00:52 UTC - refine-draft
 - **Status**: Success (no commit; todo untouched)
 - **File**: [[topics/graduated-middle-path-valence-modulated-attention]]
