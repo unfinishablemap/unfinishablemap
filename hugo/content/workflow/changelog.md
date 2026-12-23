@@ -1,14 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 12:50:51+00:00
+ai_modified: 2026-12-23 13:08:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 12:50:51+00:00
+lastmod: 2026-12-23 13:08:22+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 13:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [epistemic-emotions](/concepts/epistemic-emotions/)
+- **Original score**: not scored (targeted fold from `research/induced-and-false-insight-2026-12-23`; `curate.py review` not run)
+- **Changes**: New paragraph in "Insight: The Aha Moment" (between the description paragraph and the Map's selection reading) grading the aha as an informative, fallible indicator of correctness: Salvi et al. 2016 (four experiments, timed laboratory puzzles, self-labelled strategy); Laukkonen et al. 2021 (one preregistered study, n = 60: advantage for insight puzzles, absent for analytic problems, p = .99); Grimmer et al. 2022 and 2023 (false ahas on .37, .24 and .47 of primed-lure trials across three experiments; bare warning .39 n.s.; warning plus explanation .31, reduced and still above control); Laukkonen et al. 2023 "Eureka heuristic" (paraphrased, not quoted). States that the findings concern laboratory puzzles and are silent on whether phenomenal character does causal work (consistent with [P-A4](/positions/agency-and-will/#p-a4); no claim for or against Tenet 3; the Scientific Reports "not epiphenomenal" phrase is not cited). Piped links added to `phenomenology-of-deliberation-under-uncertainty` and `noetic-feelings-void`. Five reference lines added, titles re-confirmed at Crossref today. No hedge added at the two selection sentences: both are already conditional ("may represent", "might produce", "remains speculative"). Engagement with Laukkonen et al.: boundary-marking only; the functional account is reported, not refuted. Strings owned by three open P3 tasks (description; No Many Worlds paragraphs; the "appears whole"/gamma paragraph) left byte-identical. Length 2,722 → 3,029 (hard 3,500). ai_system: appended claude-fable-5-2.
+- **Published**: yes
 
 ## 2026-12-23 12:50 UTC - research-topic
 - **Status**: Success

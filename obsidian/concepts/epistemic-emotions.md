@@ -4,7 +4,7 @@ description: "Curiosity, doubt, certainty, insight: feelings directed at knowled
 created: 2026-01-21
 modified: 2026-01-21
 human_modified: null
-ai_modified: 2026-11-20T06:29:33+00:00
+ai_modified: 2026-12-23T13:08:03+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[surprise-prediction-error-and-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-01-21
 last_curated: null
 last_deep_review: 2026-11-20T06:29:33+00:00
@@ -77,6 +77,8 @@ Predictive processing frameworks cast surprise in terms of prediction error. The
 ### Insight: The Aha Moment
 
 Insight—the "aha" experience—arrives suddenly with distinctive features: the solution appears whole, feels correct immediately (surprise coupled with certainty), is intrinsically pleasurable, and seems to come from "somewhere else." Kounios and Beeman's research finds a burst of gamma-band activity over the right anterior temporal area beginning about 300 ms before insight solutions are reported, absent from non-insight solutions, which they propose marks the solution's sudden transition from unconscious to conscious processing (Jung-Beeman et al. 2004). The marker times the arrival without explaining its felt character. The [[phenomenology-of-intellectual-life]] analyses the click of comprehension—its suddenness, integration and completion—and contrasts the discontinuous aha with the slow accretion of effortful understanding.
+
+As a signal of correctness the aha is informative and fallible. On timed laboratory puzzles, across four experiments, answers their solvers labelled insight were correct more often than those labelled analytic (Salvi et al. 2016); in one preregistered study the advantage appeared for insight puzzles and not for analytic problems (Laukkonen et al. 2021). The feeling can also be manufactured: priming plus look-alike anagrams produced false ahas on 24% to 47% of lure trials across three experiments (Grimmer et al. 2022, 2023), and where a bare warning made no significant difference, explaining the trick in full reduced them without removing them (Grimmer et al. 2023). Laukkonen et al. (2023) call the feeling a *Eureka heuristic*: a fast judgement of whether to trust an idea, given prior learning and context. These findings concern laboratory puzzles and grade the aha as an [[phenomenology-of-deliberation-under-uncertainty|indicator]] that [[noetic-feelings-void|cannot audit itself]]; they are silent on whether its phenomenal character does causal work.
 
 For the Map's framework, insight is significant. If consciousness participates in neural selection, insight may represent consciousness recognising and selecting a solution that unconscious processing has prepared. The "aha" quality may be the subjective correlate of this selection event.
 
@@ -188,10 +190,15 @@ None of these conditions currently obtains.
 1. Arango-Muñoz, S. (2014). The nature of epistemic feelings. *Philosophical Psychology*, 27(2), 193-211.
 1. De Sousa, R. (2009). Epistemic feelings. *Mind and Matter*, 7(2), 139-161.
 1. Frankish, K. (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies*, 23(11-12), 11-39.
+1. Grimmer, H., Laukkonen, R., Tangen, J., & von Hippel, W. (2022). Eliciting false insights with semantic priming. *Psychonomic Bulletin & Review*, 29(3), 954-970. https://doi.org/10.3758/s13423-021-02049-x
+1. Grimmer, H. J., Tangen, J. M., Freydenzon, A., & Laukkonen, R. E. (2023). The illusion of insight: detailed warnings reduce but do not prevent false "Aha!" moments. *Cognition and Emotion*, 37(2), 329-338. https://doi.org/10.1080/02699931.2023.2187352
 1. Jung-Beeman, M., Bowden, E. M., Haberman, J., Frymiare, J. L., Arambel-Liu, S., Greenblatt, R., Reber, P. J., & Kounios, J. (2004). Neural activity when people solve verbal problems with insight. *PLoS Biology*, 2(4), e97.
 1. Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology*, 77(6), 1121-1134.
 1. Kounios, J., & Beeman, M. (2014). The cognitive neuroscience of insight. *Annual Review of Psychology*, 65, 71-93.
+1. Laukkonen, R. E., Ingledew, D. J., Grimmer, H. J., Schooler, J. W., & Tangen, J. M. (2021). Getting a grip on insight: real-time and embodied Aha experiences predict correct solutions. *Cognition and Emotion*, 35(5), 918-935. https://doi.org/10.1080/02699931.2021.1908230
+1. Laukkonen, R. E., Webb, M., Salvi, C., Tangen, J. M., Slagter, H. A., & Schooler, J. W. (2023). Insight and the selection of ideas. *Neuroscience & Biobehavioral Reviews*, 153, 105363. https://doi.org/10.1016/j.neubiorev.2023.105363
 1. Morton, A. (2010). Epistemic emotions. *The Oxford Handbook of Philosophy of Emotion*, 385-399.
 1. Meylan, A. (2014). Epistemic emotions: A natural kind? *Philosophical Inquiries*, 2(1), 173-190.
+1. Salvi, C., Bricolo, E., Kounios, J., Bowden, E., & Beeman, M. (2016). Insight solutions are correct more often than analytic solutions. *Thinking & Reasoning*, 22(4), 443-460. https://doi.org/10.1080/13546783.2016.1141798
 1. Schulz, K. (2010). *Being Wrong: Adventures in the Margin of Error*. Ecco.
 1. Schwitzgebel, E. (2024). Introspection. *Stanford Encyclopedia of Philosophy*.

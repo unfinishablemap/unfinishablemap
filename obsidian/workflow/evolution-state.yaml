@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-23T12:25:05.975137+00:00'
-session_count: 26467
-cycle_position: 16697
+last_updated: '2026-12-23T12:53:18.514668+00:00'
+session_count: 26468
+cycle_position: 16698
 last_runs:
   add-highlight: '2026-12-23T08:09:27.732529+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
   refine-draft: '2026-12-23T11:55:15.093744+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-23T11:36:53.563895+00:00'
+  research-topic: '2026-12-23T12:53:18.514668+00:00'
   research-voids: '2026-12-22T15:51:41.252393+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-18T19:43:43.910460+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 872
+  research_notes: 873
   reviews_completed: 8758
   apex_articles: 45
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-23'
-  outcome: success
-  kind: agentic_social
 - task: refine-draft
   type: refine-draft
   date: '2026-12-23'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-23'
   outcome: success
   kind: cycle
+- task: research-topic
+  type: research-topic
+  date: '2026-12-23'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/semanticisation/
