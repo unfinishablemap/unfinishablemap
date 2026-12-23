@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 13:08:22+00:00
+ai_modified: 2026-12-23 14:04:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 13:08:22+00:00
+lastmod: 2026-12-23 14:04:08+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 14:04 UTC - research-topic
+- **Status**: Success
+- **Topic**: Authentic dissent versus devil's advocacy: Nemeth's minority-influence research
+- **Output**: [authentic-dissent-versus-devils-advocacy-2026-12-23](/research/authentic-dissent-versus-devils-advocacy-2026-12-23/)
+- **Sources consulted**: 25 (6 in full text, 12 abstract-only, 7 metadata-only or not obtained; the two 2001 Nemeth studies, Schulz-Hardt 2006 and Wood 1994 are abstract-only, Schwenk 1990 is second-hand)
+- **Verdict**: `fold`, one 89-word paragraph after the accuracy falsifier (L154) of `topics/phenomenology-of-intellectual-courage` (host 2,997 → about 3,172 with three reference lines; hard gate 4,000). Sections at cap; no expand chain entry.
+- **Finding**: dissent's value to a group and the dissenter's accuracy come apart (Schulz-Hardt 2006: higher solution rates "even if none of these individual prediscussion preferences were correct"), so the falsifier tests one channel only, and the group benefit cannot stand in as evidence of reasons-responsiveness. The authentic/role-played contrast runs through what hearers are told about the role; it is silent on what felt conviction causes ([P-A4](/positions/agency-and-will/#p-a4)).
+- **Reviewer's quoted sentence**: verified in the EJSP abstract with inner quotation marks and a comma the reviewer dropped.
+- **Replication search**: no preregistered replication or reported failure found for 2015–2026 (web search only).
 
 ## 2026-12-23 13:35 UTC - deep-review
 - **Status**: Success
