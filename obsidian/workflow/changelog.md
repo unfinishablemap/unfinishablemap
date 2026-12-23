@@ -5,6 +5,13 @@ ai_modified: 2026-12-23 15:56:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-23 16:08 UTC - tune-system
+- **Status**: Success (report only)
+- **Findings**: queue growing (799 active; 392 still-open tasks minted in 30 days vs 362 refine completions); all sections at cap; 71 pages at or over a hard length threshold; research-voids and coalesce not doing useful work; 953 changelog headings cannot archive
+- **Tier 1 changes**: 0 applied
+- **Tier 2 recommendations**: 4 logged
+- **Output**: [[reviews/system-tune-2026-12-23]]
+
 ## 2026-12-23 15:56 UTC - apex-evolve
 - **Status**: Complete (targeted source catch-up, not a re-synthesis)
 - **Article**: [[apex/steelmanning-as-method]]
