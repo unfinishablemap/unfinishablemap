@@ -1,9 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 21:39:55+00:00
+ai_modified: 2026-12-23 22:53:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 22:53 UTC - coalesce
+- **Status**: Abandoned (no pair qualified; nothing merged, archived or edited)
+- **Section counts** (`count_section_files`, before and after): topics 370/370 (369 articles plus the `non-temporal-consciousness.refinement-log` sidecar), concepts 370/370, voids 124/125, positions 29, apex 45.
+- **Pool**: 863 live articles (369 topics, 370 concepts, 124 voids) after dropping the sidecar and the three section index pages.
+- **Affordability** (`analyze_length`; A + B − 0.35·min(A,B) < hard − 50; hard 4,000 / 3,500 / 3,000): topics 51 of 67,896 pairs, concepts 880 of 68,265, voids 0 of 7,626, cross-section (hard of the larger page's section) 1,553. Total 2,484.
+- **Screen**: dropping pairs with a page created on or after 2026-11-23, committed since 2026-12-16T00:00Z (361 paths), or named on a File/Secondary line of an active task (1,200 such lines) leaves 289. Every one of the 24 highest-overlap affordable pairs before the screen has an open task on at least one page.
+- **Top survivors, read in full**:
+  - `topics/analytic-idealism-and-mind-centric-metaphysics` (2,357) + `concepts/philosophy-of-mind` (1,937): shared 5-word sequences 0.6% of the smaller body. The concept page is the field overview (problems, positions, methods, five-tenet walk-through); the topic is a five-framework comparison on three diagnostic questions. The only common matter is a four-bullet "Alternative Frameworks" list of about 150 words (8% of the smaller page), which already links to the topic page. Hub and spoke; rejected.
+  - `topics/japanese-philosophy-of-mind-kyoto-school` (2,624) + `concepts/yogacara-alaya-vijnana-storehouse-consciousness` (1,897): 0.2%. Twentieth-century Japanese philosophy (Nishida, Nishitani, Tanabe, Watsuji) and fourth-century Indian Buddhist psychology; no shared section, source or argument, and the tenet sections engage different tenets (1 and 5 against 3 and 4). Rejected.
+  - `topics/japanese-philosophy-of-mind-kyoto-school` + `concepts/philosophy-of-mind`: 0.3%; the overlap score came from the title words alone. Rejected.
+  - Next five by rank, measured only: 0.0% to 1.0% shared 5-word sequences (`analytic-idealism…` + `panprotopsychism`, `phenomenal-contrast-method` + `phenomenal-depth`, `content-vocabulary-as-derived-feature` + `status-of-content`, `locality` + `occasionalism`, `functional-seeming` + `phenomenal-depth`).
+- **Finding**: unchanged from 12-22 and the 12:23 run today. Pairs that fit share no content; the qualifying bar was 40% duplication of the smaller page and the best measured figure is 8%. Relief has to come from /archive, /condense or a cap raise.
+- **Link lead** (not installed): the Yogacara page links to the Kyoto School page; the Kyoto page has no mention of the Yogacara slug.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-23 22:07 UTC - refine-draft
 - **Status**: Success
