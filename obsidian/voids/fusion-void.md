@@ -4,7 +4,7 @@ description: "Perception combines its estimates by hidden weights and a hidden c
 created: 2026-09-04
 modified: 2026-11-27
 human_modified:
-ai_modified: 2026-11-27T19:54:12+00:00
+ai_modified: 2026-12-23T21:38:52+00:00
 last_deep_review: 2026-11-27T19:54:12+00:00
 draft: false
 topics:
@@ -70,7 +70,7 @@ The components are not merely unreported. Within a sense they are lost to percep
 
 Deroy and colleagues (2016) state the seam from inside the empirical literature: "one may have privileged access to the integrated product while losing access to its component parts." They restate the cross-modal exception fourteen years on, noting that participants "do not integrate signals from vision and haptics into perceptual metamers."
 
-This draws the void's edge, and answers the obvious deflation — that nothing is lost, because the pre-fusion components were never mental contents to begin with. The Hillis result absorbs that objection and sharpens the void: between senses the components *are* partially available, so the architecture demonstrably can retain component access, and within a sense it demonstrably does not. Hillis and colleagues suggest why the senses differ here: haptic and visual signals "do not always come from the same object," so mandatory fusion between them would mislead. The edge is not the modality line as such: visual and vestibular cues to one's own rotation also fuse into metamers, which Prsa, Gale and Blanke (2012) call "an exceptional case of mandatory fusion of cues stemming from two different sensory modalities." The limit is a fact about where the architecture spends retention, and no percept carries a marker saying which side of the edge it came from.
+This draws the void's edge, and answers the obvious deflation — that nothing is lost, because the pre-fusion components were never mental contents to begin with. The Hillis result absorbs that objection and sharpens the void: between senses the components *are* partially available, so the architecture demonstrably can retain component access, and within a sense it demonstrably does not. Hillis and colleagues suggest why the senses differ here: [[molyneux-void|haptic and visual signals]] "do not always come from the same object," so mandatory fusion between them would mislead. The edge is not the modality line as such: visual and vestibular cues to one's own rotation also fuse into metamers, which Prsa, Gale and Blanke (2012) call "an exceptional case of mandatory fusion of cues stemming from two different sensory modalities." The limit is a fact about where the architecture spends retention, and no percept carries a marker saying which side of the edge it came from.
 
 On the Map's [[three-kinds-of-void|three-kinds taxonomy]] the core is *unexplorable* — no introspective act can recover what perceptual judgment no longer has — with an *unexplored* margin in cross-modal component access and in the variability described next. That the boundary between core and margin has been charted from outside is what makes this void unusual.
 

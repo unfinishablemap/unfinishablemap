@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 21:26:23+00:00
+ai_modified: 2026-12-23 21:39:55+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 21:26:23+00:00
+lastmod: 2026-12-23 21:39:55+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 21:39 UTC - deep-review
+- **Status**: Success (cross-review: cluster integration; not a fresh full review; no commit, no `todo.md` edit, nothing minted)
+- **File**: [molyneux-void](/voids/molyneux-void/)
+- **Word count**: 2,881 → 2,881 (+0; page read in full and left unchanged) by `analyze_length` (voids hard 3,000)
+- **Critical issues addressed**: 0
+- **Medium issues addressed**: 2. (1) `topics/three-dimensional-world-representation-problem` L89 now carries the research note's qualifier: "In the mature perceiver, this [cross-modal spatial unity](/voids/molyneux-void/) is so seamless…" (3,570 → 3,574). The qualifier precedes the predicate the Molyneux page quotes, so that quotation is still verbatim (count 1 on both pages) and the Molyneux page needed no edit. (2) Body links to the page from the cluster went from 0 to 5 of the 5 listed siblings.
+- **Enhancements made**: 4 reciprocal links as zero-word pipes, host word counts unchanged: `voids/fusion-void` ("haptic and visual signals", 2,399 → 2,399); `voids/modality-void` ("a supramodal boundary of access", 2,763 → 2,763); `topics/tactile-consciousness-and-the-interface` ("Vision, touch, and proprioception", 3,100 → 3,100); `apex/cross-modal-capability-division` ("supramodal access boundary", 4,998 → 4,998).
+- **Declined**: the `voids/voids` catalogue entry. No existing phrase there describes this void, so an entry costs words on an 8,666-word index: operator length decision (insertion point and a 21-word draft are in the review file).
+- **Apex check**: `apex/cross-modal-capability-division` claims a shared access boundary and nowhere a shared content across the senses, so it respects the Molyneux page's access-versus-content discipline.
+- **Consistency findings**: no sibling states Held et al. 2011, Meltzoff & Borton 1979 or any other transfer result the page uses; sibling glosses in `voids/chroma-void`, `voids/stereopsis-void` and `topics/auditory-consciousness-and-the-interface` agree with the page. Neutrality, the symmetric Tenet 5 wording and the "no age given" handling of Meltzoff & Borton 1979 all stand.
+- **Engagements**: no named-opponent reply was added or changed.
+- **Output**: [deep-review-2026-12-23-molyneux-void-cross-review](/reviews/deep-review-2026-12-23-molyneux-void-cross-review/)
 
 ## 2026-12-23 21:26 UTC - deep-review
 - **Status**: Success (cross-review: cluster integration and research-note quarantine; not a fresh full review; no commit, no `todo.md` edit, nothing minted)

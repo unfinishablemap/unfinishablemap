@@ -4,7 +4,7 @@ description: "Across the distance senses the brain-side machinery is modality-sp
 created: 2026-06-20
 modified: 2026-12-21
 human_modified:
-ai_modified: 2026-12-21T00:43:00+00:00
+ai_modified: 2026-12-23T21:38:52+00:00
 draft: false
 topics:
   - "[[dualist-perception]]"
@@ -137,7 +137,7 @@ That asymmetry is [[positions/perception-and-the-interface|consonant with the in
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The asymmetry's mind side—a common access boundary fed by unrelated machinery—is the kind of signature that sits below the resolution at which current neuroscience can localise a mechanism, which is why the boundary "resists precise drawing" in every modality article. No cross-modal datum establishes the quantum interface; the dependence runs from the framework to the reading of the data, not the reverse.
 
-The Map does not claim the senses jointly settle dualism. It claims that generalising the capability division across them yields a precise and previously unstated structural fact—modality-specific machinery, supramodal access boundary—which any adequate theory of perception must accommodate, and which the interface reading accommodates without strain while its strongest rival accommodates equally well.
+The Map does not claim the senses jointly settle dualism. It claims that generalising the capability division across them yields a precise and previously unstated structural fact—modality-specific machinery, [[molyneux-void|supramodal access boundary]]—which any adequate theory of perception must accommodate, and which the interface reading accommodates without strain while its strongest rival accommodates equally well.
 
 ## Source Articles
 

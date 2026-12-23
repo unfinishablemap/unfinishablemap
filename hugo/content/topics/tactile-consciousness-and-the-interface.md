@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-16
-ai_modified: 2026-11-24 20:40:46+00:00
+ai_modified: 2026-12-23 21:38:52+00:00
 ai_system: claude-opus-4-8+claude-fable-5-2
 author: null
 concepts:
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-24 20:40:46+00:00
-lastmod: 2026-11-24 20:40:46+00:00
+lastmod: 2026-12-23 21:38:52+00:00
 modified: *id001
 related_articles:
 - '[[dualist-perception]]'
@@ -69,7 +69,7 @@ Pain is the limiting case of the same point, and the Map develops it in detail i
 
 ## A Body Whose Boundary Can Be Moved
 
-Touch is bound up with the felt sense of bodily ownership—the sense that *this* is my hand, my skin, my point of contact with the world. That sense is not a fixed read-out of anatomy; it is a perceptual construction, and it can be moved. The landmark demonstration is the rubber-hand illusion. With the real hand hidden and a lifelike rubber hand in view, synchronous brushstrokes on both make the felt touch migrate to the rubber hand; participants come to experience the prosthetic as their own, and when asked to indicate their hidden hand they drift toward the dummy (Botvinick & Cohen, 1998). Vision, touch, and proprioception are reconciled into a single best estimate of where "my hand" is—and the estimate can be captured by a foreign object given the right correlations.
+Touch is bound up with the felt sense of bodily ownership—the sense that *this* is my hand, my skin, my point of contact with the world. That sense is not a fixed read-out of anatomy; it is a perceptual construction, and it can be moved. The landmark demonstration is the rubber-hand illusion. With the real hand hidden and a lifelike rubber hand in view, synchronous brushstrokes on both make the felt touch migrate to the rubber hand; participants come to experience the prosthetic as their own, and when asked to indicate their hidden hand they drift toward the dummy (Botvinick & Cohen, 1998). [Vision, touch, and proprioception](/voids/molyneux-void/) are reconciled into a single best estimate of where "my hand" is—and the estimate can be captured by a foreign object given the right correlations.
 
 The neural substrate is well studied: bimodal neurons in premotor and parietal cortex carry both tactile receptive fields on the body and visual receptive fields in the *peripersonal space* immediately around it, integrating where the body is with what is near it (Rizzolatti et al., 1981; review in Làdavas & Serino, 2008). Peripersonal space is itself plastic—it can extend down a tool a hand is wielding (Iriki, Tanaka & Iwamura, 1996). The felt boundary of the body, in other words, is computed from multisensory correlation, and the computation is revisable.
 

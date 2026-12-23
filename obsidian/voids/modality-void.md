@@ -4,7 +4,7 @@ description: "Consciousness cannot read its own modality structure: not how many
 created: 2026-09-06
 modified: 2026-11-27
 human_modified:
-ai_modified: 2026-12-04T19:08:55.561211+00:00
+ai_modified: 2026-12-23T21:38:52+00:00
 draft: false
 topics:
   - "[[dualist-perception]]"
@@ -36,7 +36,7 @@ related_articles:
   - "[[common-cause-null]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-09-06
 last_curated:
 last_deep_review: 2026-11-27T14:54:06+00:00
@@ -103,7 +103,7 @@ The [[fusion-void|fusion void]] hides a percept's components and their weights; 
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]]**, by way of the capability division. The Map's sensory-modality wing and [[apex/cross-modal-capability-division|its cross-modal apex]] work that division "across five senses one modality at a time", finding the brain-side machinery irreducibly modality-specific while the conscious/unconscious boundary carries a "common supramodal signature" — an asymmetry the apex marks as exteroceptive rather than universal, since interoception inverts it. This void is compatible with that *result* and predicts nothing about it. Experience carries modality tags — seeing is given as seeing — so the void cannot be read as a mind side free of them; what it adds is that the tags arrive unaudited, which sits beside a supramodal boundary of access without strain. The apex's carving is drawn from the brain side, in the psychophysics this void concedes, so nothing here reaches it. Consonant, not probative — a physicalist reads the same signature as late convergence in a brain that holds the tags and discards them, and nothing here separates the readings.
+**[[tenets#^dualism|Dualism]]**, by way of the capability division. The Map's sensory-modality wing and [[apex/cross-modal-capability-division|its cross-modal apex]] work that division "across five senses one modality at a time", finding the brain-side machinery irreducibly modality-specific while the conscious/unconscious boundary carries a "common supramodal signature" — an asymmetry the apex marks as exteroceptive rather than universal, since interoception inverts it. This void is compatible with that *result* and predicts nothing about it. Experience carries modality tags — seeing is given as seeing — so the void cannot be read as a mind side free of them; what it adds is that the tags arrive unaudited, which sits beside [[molyneux-void|a supramodal boundary of access]] without strain. The apex's carving is drawn from the brain side, in the psychophysics this void concedes, so nothing here reaches it. Consonant, not probative — a physicalist reads the same signature as late convergence in a brain that holds the tags and discards them, and nothing here separates the readings.
 
 The Map's [[common-cause-null|common-cause null]] then falls due on this article's own convergence, as a standing obligation rather than an option ([[positions/methodology-and-calibration|P-M2]], credence *high*). The attribution demonstrations share one upstream — central or multisensory integration assigning a channel label that mismatches the transducer, read through a single introspective channel — so oral referral and the McGurk capture carry the weight of one pattern, not two independent confirmations. No structurally distinguishing test is on the table: a patient population in which one mis-tag dissociates from the other would be one, and none is cited. The partial defence runs at the level of the *faces* rather than the demonstrations, where a taxonomic count, a token mis-attribution and a routing fact sit at different levels of description — a thinner independence than cross-substrate recurrence, claimed as no more. The void locates an explanatory residue and evidences no account of one.
 

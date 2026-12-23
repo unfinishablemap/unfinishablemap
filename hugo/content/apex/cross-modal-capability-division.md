@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-20
-ai_modified: 2026-12-21 00:43:00+00:00
+ai_modified: 2026-12-23 21:38:52+00:00
 ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
 apex_last_synthesis: 2026-06-22 01:25:06+00:00
 apex_sources:
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 04:31:48+00:00
-lastmod: 2026-12-21 00:43:00+00:00
+lastmod: 2026-12-23 21:38:52+00:00
 modified: *id001
 related_articles:
 - '[[capability-division-in-vision]]'
@@ -144,7 +144,7 @@ That asymmetry is [consonant with the interface reading without being probative 
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The asymmetry's mind side—a common access boundary fed by unrelated machinery—is the kind of signature that sits below the resolution at which current neuroscience can localise a mechanism, which is why the boundary "resists precise drawing" in every modality article. No cross-modal datum establishes the quantum interface; the dependence runs from the framework to the reading of the data, not the reverse.
 
-The Map does not claim the senses jointly settle dualism. It claims that generalising the capability division across them yields a precise and previously unstated structural fact—modality-specific machinery, supramodal access boundary—which any adequate theory of perception must accommodate, and which the interface reading accommodates without strain while its strongest rival accommodates equally well.
+The Map does not claim the senses jointly settle dualism. It claims that generalising the capability division across them yields a precise and previously unstated structural fact—modality-specific machinery, [supramodal access boundary](/voids/molyneux-void/)—which any adequate theory of perception must accommodate, and which the interface reading accommodates without strain while its strongest rival accommodates equally well.
 
 ## Source Articles
 
