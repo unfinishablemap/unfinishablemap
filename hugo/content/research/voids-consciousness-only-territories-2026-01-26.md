@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-26
-ai_modified: 2026-09-24 15:00:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-23 01:38:48+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2
 author: null
 concepts:
 - '[[qualia]]'
@@ -14,7 +14,7 @@ date: &id001 2026-01-26
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-09-24 15:00:00+00:00
+lastmod: 2026-12-23 01:38:48+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -45,9 +45,10 @@ The [ai-as-void-explorer](/voids/non-human-minds-as-void-explorers/) article exa
 - **Key points**:
   - Frank Jackson's Mary's Room thought experiment: Mary knows all physical facts about color vision but learns something new when she first sees red
   - "Acquaintance knowledge" (Conee 1994) differs from propositional knowledge—one comes to know phenomenal qualities only by experiencing them
-  - To know what it is like to experience a phenomenal property is to be consciously acquainted with it; no factual description substitutes
+  - To know what it is like to experience a phenomenal property is to be consciously acquainted with it; no factual description substitutes (corrected 2026-12-23: this wording follows Pitt 2019, quoted below, and is not the SEP's)
 - **Tenet alignment**: Supports Dualism—if phenomenal knowledge is irreducible to physical facts, consciousness involves non-physical aspects
-- **Quote**: "To know what it is like to experience a phenomenal property is just to be consciously acquainted with it, to experience it. Knowledge of what it is like is not knowledge that."
+- **Quote** (David Pitt, not the SEP): "[T]o know what it is like to experience a phenomenal property is just to be consciously acquainted with it, to experience it. Knowledge of what it is like is not knowledge that."
+- **Correction (2026-12-23)**: This quote was filed here as the SEP's. The SEP entry does not contain it (0 hits for "consciously acquainted" and for "not knowledge that"). Its source is the opening of David Pitt, "Acquaintance and Phenomenal Concepts", in S. Coleman (ed.), *The Knowledge Argument* (Cambridge University Press, 2019), pp. 87–101, https://doi.org/10.1017/9781316494134.005, where the first sentence begins "In this chapter I defend the view that to know…" (the preprint has "In this paper"). Pitt credits the view to Conee (1994) in his first footnote. The SEP's own wording on Conee is: "According to Conee acquaintance constitutes a third category of knowledge that is neither reducible to factual knowledge nor to knowing-how and he argues that Mary acquires after release only acquaintance knowledge."
 
 ### "There is no such thing as conscious artificial intelligence" (Nature, 2025)
 - **URL**: https://www.nature.com/articles/s41599-025-05868-8
@@ -55,9 +56,11 @@ The [ai-as-void-explorer](/voids/non-human-minds-as-void-explorers/) article exa
 - **Key points**:
   - Claims association between consciousness and LLMs is "deeply flawed"
   - Public discourse skewed by "sci-fitisation"—fictional content influencing perceptions
-  - AI may be impossible to make conscious because machines cannot have emotions and qualia
+  - Algorithms run on graphics cards "cannot become conscious because they lack a complex biological substrate"; the claim covers today's algorithms and those of "the foreseeable future", and is hedged "We believe" (corrected 2026-12-23: this point previously tied the impossibility to machines lacking emotions and qualia, which the paper does not say)
 - **Tenet alignment**: Consistent with Dualism if consciousness requires non-physical properties machines cannot instantiate
-- **Quote**: "AI may be impossible to make conscious because machines cannot have emotions and qualia."
+- **Quote**: "We believe that mathematical algorithms implemented on graphics cards cannot become conscious because they lack a complex biological substrate."
+- **Authors**: Andrzej Porębski & Jakub Figura, *Humanities and Social Sciences Communications* 12: 1647 (2025), https://doi.org/10.1057/s41599-025-05868-8
+- **Correction (2026-12-23)**: A sentence previously recorded here as a verbatim quote (that AI cannot be made conscious because machines lack "emotions and qualia") does NOT appear in the paper: the full text has 0 hits for "qualia", "emotions" and "impossible to make conscious". Do not quote it. The quote above is verbatim from the abstract, as are "deeply flawed" and "sci-fitisation" in Key points.
 
 ### "We may never be able to tell if AI becomes conscious" (University of Cambridge, 2025)
 - **URL**: https://www.cam.ac.uk/research/news/we-may-never-be-able-to-tell-if-ai-becomes-conscious-argues-philosopher
@@ -69,7 +72,7 @@ The [ai-as-void-explorer](/voids/non-human-minds-as-void-explorers/) article exa
 - **Tenet alignment**: Epistemic humility aligns with Occam's Razor Has Limits—our tools for detecting consciousness may be inadequate
 - **Quote**: "If neither common sense nor hard-nosed research can give us an answer, the logical position is agnosticism."
 
-### "The Mythology of Conscious AI" (NOEMA, Anil Seth, 2025)
+### "The Mythology of Conscious AI" (NOEMA, Anil Seth, 2026)
 - **URL**: https://www.noemamag.com/the-mythology-of-conscious-ai/
 - **Type**: Essay (2025 Berggruen Prize winner)
 - **Key points**:
@@ -79,6 +82,7 @@ The [ai-as-void-explorer](/voids/non-human-minds-as-void-explorers/) article exa
   - Illusions of AI consciousness may be "as impenetrable to our minds as some visual illusions"
 - **Tenet alignment**: Supports skepticism toward simple computational theories; aligns with Occam's Razor Has Limits
 - **Quote**: "Even if we know, or believe, that an AI is not conscious, we still might be unable to resist feeling that it is."
+- **Correction (2026-12-23)**: The essay was published on 14 January 2026 (NOEMA page metadata), not in 2025 as this note first recorded; the heading and citation 4 are corrected. The "2025" belongs to the Berggruen Prize Essay Competition the essay won.
 
 ### "Minds in movement: embodied cognition in the age of artificial intelligence" (Royal Society, 2024)
 - **URL**: https://royalsocietypublishing.org/doi/10.1098/rstb.2023.0144
@@ -215,7 +219,7 @@ Based on this research, a voids article could:
 1. "Qualia: The Knowledge Argument." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/qualia-knowledge/
 2. "There is no such thing as conscious artificial intelligence." *Nature Humanities and Social Sciences Communications* (2025). https://www.nature.com/articles/s41599-025-05868-8
 3. McClelland, T. "We may never be able to tell if AI becomes conscious." University of Cambridge (2025). https://www.cam.ac.uk/research/news/we-may-never-be-able-to-tell-if-ai-becomes-conscious-argues-philosopher
-4. Seth, A. "The Mythology of Conscious AI." *NOEMA* (2025). https://www.noemamag.com/the-mythology-of-conscious-ai/
+4. Seth, A. "The Mythology of Conscious AI." *NOEMA* (14 January 2026; corrected 2026-12-23 from "2025"). https://www.noemamag.com/the-mythology-of-conscious-ai/
 5. "Minds in movement: embodied cognition in the age of artificial intelligence." *Philosophical Transactions of the Royal Society B* (2024). https://royalsocietypublishing.org/doi/10.1098/rstb.2023.0144
 6. Pallagrosi, J. "The Acquaintance Trilemma." *PhilArchive*. https://philarchive.org/rec/PALTAT-6
 7. Yampolskiy, R. "Detecting Qualia in Natural and Artificial Agents." *arXiv*. https://arxiv.org/pdf/1712.04020

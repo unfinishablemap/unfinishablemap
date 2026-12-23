@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 01:39 UTC - refine-draft
+- **Status**: Success (no commit; todo untouched)
+- **File**: [voids-consciousness-only-territories-2026-01-26](/research/voids-consciousness-only-territories-2026-01-26/)
+- **Review**: [deep-review-2026-12-12-consciousness-only-territories](/reviews/deep-review-2026-12-12-consciousness-only-territories/) Remaining Items (cross-file report). Driver counts confirmed before editing: Porębski & Figura string x2 (key point + Quote), SEP-filed quote x1, "2025" for Seth x2 (heading + citation 4).
+- **Original score**: not run (`scripts/curate.py` does not exist; three source-fidelity corrections, each with a dated marker, argument untouched)
+- **Changes**: (1) Porębski & Figura: the unsourced "emotions and qualia" sentence removed from the Quote line and the key point (Nature HSSC full text refetched: 0 hits for "qualia", "emotions", "impossible to make conscious"); replaced with the abstract sentence "We believe that mathematical algorithms implemented on graphics cards cannot become conscious because they lack a complex biological substrate." (1 hit, also in Crossref abstract); Authors line added from Crossref (Andrzej Porębski; Jakub Figura; HSSC 12: 1647). (2) The quote filed under the SEP entry is David Pitt's: opening sentences of "Acquaintance and Phenomenal Concepts", in S. Coleman (ed.), *The Knowledge Argument* (CUP 2019), pp. 87–101, doi 10.1017/9781316494134.005 (verbatim in the Cambridge Core summary and in two preprint PDFs; SEP and IEP 0 hits). Re-filed with "[T]o" marking the mid-sentence start; key point 3, which uses the same wording, flagged; the SEP's own sentence on Conee recorded verbatim. (3) Seth: heading and citation 4 corrected 2025 → 2026 (NOEMA JSON-LD datePublished 2026-01-14T17:23:54; byline "January 14, 2026").
+- **Spot-check**: Seth Quote line and the two quoted key-point phrases verbatim (Quote line capitalises a mid-sentence "even"); Porębski & Figura "deeply flawed" and "sci-fitisation" verbatim. Not opened today: McClelland, Pallagrosi, Yampolskiy quote lines (verified by the 12-12 deep review).
+- **Residual grep** (`obsidian/` + `archive/`): the removed Porębski sentence and its "cannot have emotions and qualia" tail survive only in `workflow/` and `reviews/`; "NOEMA, Anil Seth, 2025" and "*NOEMA* (2025)" 0 hits; no live page carries any removed string.
+- **Not fixed (reported)**: Type line "Essay (2025 Berggruen Prize winner)" (the essay won the 2025 Berggruen Prize Essay Competition, a different award from the Berggruen Prize); section heading "(Nature, 2025)" and citation 2 "*Nature Humanities and Social Sciences Communications*" with no authors.
+- **ai_system**: `+claude-fable-5-2` appended (absent before).
+- **Published**: yes
+
 ## 2026-12-23 01:08 UTC - refine-draft
 - **Status**: Success (no commit; todo untouched)
 - **File**: [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)
