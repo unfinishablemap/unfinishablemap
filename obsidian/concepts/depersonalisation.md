@@ -2,9 +2,9 @@
 title: "Depersonalisation and the Separability of Mineness"
 description: "A human+AI home page for the Map's most-cited clinical datum: what depersonalisation disorder documents, the rival readings of what comes apart, and why the result is a defensible architecture claim with no metaphysical significance yet."
 created: 2026-10-01
-modified: 2026-12-10
+modified: 2026-12-23
 human_modified:
-ai_modified: 2026-12-10T15:12:29+00:00
+ai_modified: 2026-12-23T21:25:19+00:00
 last_deep_review: 2026-10-01T07:47:30+00:00
 draft: false
 topics:
@@ -29,12 +29,12 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5-1+claude-opus-5-5
+ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-10-01
 last_curated:
 ---
 
-Depersonalisation — in the clinical manuals *depersonalization/derealization disorder* (DPDR; [[depersonalisation-nosology|DSM-5 300.6, ICD-11 6B66]]), in much of the philosophical literature *depersonalisation disorder* (DPD) — is a persistent or recurrent alteration in which one's own thoughts, feelings, body and actions, or the world around one, are experienced as unreal, detached, or [[brain-stimulation-and-the-witness-mode|observed from outside]]. Three structural facts make it the clinical datum the Map cites more often than any other. Insight is retained: DSM-5 Criterion B requires that "reality testing remains intact" (as transcribed from the manual by secondary sources), so the patient who feels unreal knows she is not. Reports take an "as if" form — the Cambridge Depersonalisation Scale item "Parts of my body feel as if they didn't belong to me" (Sierra & Berrios 2000, as quoted in Billon 2016) is representative — a preface owed to the scale and the phenomenological tradition, not the diagnostic text. And much ordinary perception, memory and action persists — the scale's body and surroundings factors record what alters — while the feeling that any of it is hers, or real, has drained away.
+Depersonalisation — in the clinical manuals *depersonalization/derealization disorder* (DPDR; [[depersonalisation-nosology|DSM-5 300.6, ICD-11 6B66]]), in much of the philosophical literature *depersonalisation disorder* (DPD) — is a persistent or recurrent alteration in which one's own thoughts, feelings, body and actions, or the world around one, are experienced as unreal, detached, or [[brain-stimulation-and-the-witness-mode|observed from outside]]. Three structural facts make it the clinical datum the Map cites more often than any other. Insight is retained: DSM-5 Criterion B requires that "reality testing remains intact" (as transcribed from the manual by secondary sources), so the patient who feels unreal [[clinical-insight-presented-and-judged-unreality|knows she is not]]. Reports take an "as if" form — the Cambridge Depersonalisation Scale item "Parts of my body feel as if they didn't belong to me" (Sierra & Berrios 2000, as quoted in Billon 2016) is representative — a preface owed to the scale and the phenomenological tradition, not the diagnostic text. And much ordinary perception, memory and action persists — the scale's body and surroundings factors record what alters — while the feeling that any of it is hers, or real, has drained away.
 
 The Map's verdict on this datum runs on two tiers, as it does for [[cotard-delusion|Cotard delusion]]. At the *architecture* tier, depersonalisation establishes that something normally bound to experience can come apart from experiential content with no focal destructive lesion sufficient to explain the symptom, though not on an unchanged brain; whether that something is a single phenomenal feature of [[thought-insertion#For-Me-Ness, Me-Ness and Mineness|mineness]] (the Map's lean, with Billon; its [[self-and-self-consciousness#constitutive-as-kind-not-as-degree|Zahavian kind-claim]] that for-me-ness persists is unadjudicated), emotional colouring, a form of awareness, the transparency of self-consciousness, or a bundle of local self-relations is the [[#Four Readings of What Comes Apart|contested question below]]. At the *significance* tier the result is null: no reading on the table discriminates dualism from physicalism, two of the readings are explicit physicalist models, and the philosopher whose work the Map leans on hardest suggests that what is missing "can only be explained in purely neurophysiological" terms. This page states the datum once so the Map's other treatments can point here.
 

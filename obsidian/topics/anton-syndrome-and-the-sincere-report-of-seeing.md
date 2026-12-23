@@ -2,9 +2,9 @@
 title: "Anton Syndrome and the Sincere Report of Seeing"
 description: "Blind patients who sincerely say they see leave the Map's claim that experience exists untouched, but show that a sincere report does not certify a seeming behind it: authority belongs to seemings, not reports."
 created: 2026-10-03
-modified: 2026-11-28
+modified: 2026-12-23
 human_modified:
-ai_modified: 2026-12-07T13:39:03.347838+00:00
+ai_modified: 2026-12-23T21:25:19+00:00
 draft: false
 anchoring_audit_exempt: true
 # 2026-10-03 hedge_density/underdetermination lexical false high vs higher-order-theories + blindsight: calibration is structural (A vs B left open, "cannot settle", "consistent with either A or B", abstract-strength centrepiece, named missing studies, tenet tiers). The two strong-verb hits were reading-A-dependent over-claims and were rescoped in the body.
@@ -36,7 +36,7 @@ related_articles:
   - "[[anton-syndrome-and-the-sincere-report-of-absent-experience-2026-10-02]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5-5
+ai_system: claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-10-03
 last_curated:
 last_deep_review: 2026-10-04T00:46:37+00:00
@@ -81,7 +81,7 @@ Three clinical readings and one philosophical description are live. They differ 
 
 The most informative single case is Swartz and Brust's (1984), known here at the strength of its published abstract. During alcohol withdrawal, "a man totally blind following ocular trauma experienced formed visual hallucinations ('alcoholic hallucinosis'), the unreality of which he recognized. During these same periods, however, he believed that his vision had been restored, and confabulated descriptions of his surroundings". The authors add: "He was otherwise mentally normal."
 
-Three things come apart in this one patient. Visual phenomenology is present, by his own report. He classifies it correctly, as hallucination. And a false belief that he can see arises anyway, in those same periods. The belief accompanies visual phenomenology without being a misreading of the hallucinations he recognised, so at abstract strength the case fits neither pure A nor pure B. The abstract does not say how his descriptions of his surroundings related to what he was hallucinating, which is what would show whether a seeming stood behind each report of sight. The case also separates two insights, into the unreality of a hallucination and into one's own blindness: he kept the first while losing the second. Patients with [[charles-bonnet-syndrome|Charles Bonnet syndrome]] keep both.
+Three things come apart in this one patient. Visual phenomenology is present, by his own report. He classifies it correctly, as hallucination. And a false belief that he can see arises anyway, in those same periods. The belief accompanies visual phenomenology without being a misreading of the hallucinations he recognised, so at abstract strength the case fits neither pure A nor pure B. The abstract does not say how his descriptions of his surroundings related to what he was hallucinating, which is what would show whether a seeming stood behind each report of sight. The case also [[clinical-insight-presented-and-judged-unreality|separates two insights]], into the unreality of a hallucination and into one's own blindness: he kept the first while losing the second. Patients with [[charles-bonnet-syndrome|Charles Bonnet syndrome]] keep both.
 
 Other cases pull different ways. Goldenberg's patient supports B. Against any general version of B, a prospective study of hemianopia found that "Patients with phosphenes, photopsias, or visual hallucinations were usually aware of their visual field loss" (Celesia et al. 1997): [[charles-bonnet-syndrome|positive visual phenomena]] went with awareness of loss, not denial. Hemianopia is partial blindness, so the transfer to Anton is by analogy. Supporting A's emphasis on judgement, McDaniel and McDaniel (1991) describe denial of *monocular* blindness after optic-nerve injury with bifrontal contusions, "even in the absence of a delirium or significant dementia", and suggest the frontal damage "may have been a critical factor". A 2024 report of visual anosognosia and hallucinations after bilateral enucleation and bifrontal injury is a neighbour rather than an instance: its authors list "the conviction that vision will resume" among the "clear clinical differences with Anton syndrome" (Rodríguez et al. 2024), so it is not counted here as a report of seeing.
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-30
-ai_modified: 2026-11-10 17:19:24+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-23 21:25:19+00:00
+ai_system: claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[charles-bonnet-syndrome]]'
@@ -11,15 +11,15 @@ concepts:
 - '[[cotard-delusion]]'
 - '[[metacognition]]'
 created: 2026-10-30
-date: &id001 2026-11-10
+date: &id001 2026-12-23
 description: Clinical insight is a judgement about an experience whose felt reality
   is presented. CBS, phantom limbs and lucid dreams feel real and are judged unreal;
   depersonalisation runs the other way.
 draft: false
 human_modified: null
 last_curated: null
-last_deep_review: 2026-10-30 17:17:17+00:00
-lastmod: 2026-11-10 17:19:24+00:00
+last_deep_review: 2026-12-23 21:25:19+00:00
+lastmod: 2026-12-23 21:25:19+00:00
 modified: *id001
 related_articles:
 - '[[perceptual-reality-monitoring-void]]'
@@ -152,7 +152,7 @@ The two-register reading is the best fit to this record. The record does not for
 ## References
 
 1. Berrios, G. E., & Dening, T. R. (1996). Pseudohallucinations: a conceptual history. *Psychological Medicine*, 26(4), 753–763. https://doi.org/10.1017/s0033291700037776
-2. Billon, A. (2023). What is it like to lack mineness? Depersonalization as a probe for the scope, nature, and role of mineness. In M. García-Carpintero & M. Guillot (Eds.), *Self-Experience: Essays on Inner Awareness* (pp. 314–342, n. 5). Oxford University Press. https://doi.org/10.1093/oso/9780198805397.003.0014
+2. Billon, A. (2023). What is it like to lack mineness? Depersonalization as a probe for the scope, nature, and role of mineness. In M. García-Carpintero & M. Guillot (Eds.), *Self-Experience: Essays on Inner Awareness* (pp. 314–342, n. 5). Oxford University Press. https://doi.org/10.1093/oso/9780198805397.003.0014 (Quoted from the PhilArchive preprint, where the note is n. 5.)
 3. David, A. S. (1990). Insight and psychosis. *British Journal of Psychiatry*, 156(6), 798–808. https://doi.org/10.1192/bjp.156.6.798
 4. Dening, T. R., & Berrios, G. E. (1996). The enigma of pseudohallucinations: current meanings and usage. *Psychopathology*, 29(1), 27–34. https://doi.org/10.1159/000284968
 5. Engmann, B., & Steinberg, H. (2017). Viktor Chrisanfovič Kandinskij (1849–1889). *Der Nervenarzt*, 90(1), 58–61 (print 2019). https://doi.org/10.1007/s00115-017-0424-x

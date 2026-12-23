@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 20:45:28+00:00
+ai_modified: 2026-12-23 21:26:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 21:26 UTC - deep-review
+- **Status**: Success (cross-review: cluster integration and research-note quarantine; not a fresh full review; no commit, no `todo.md` edit, nothing minted)
+- **File**: [[topics/clinical-insight-presented-and-judged-unreality]]
+- **Word count**: 3,347 → 3,358 (+11) by `analyze_length` (topics hard 4,000)
+- **Critical issues addressed**: 0
+- **Medium issues addressed**: 2. (1) Reference 2 (Billon 2023) now says "(Quoted from the PhilArchive preprint, where the note is n. 5.)"; the other carrier-only sources were already labelled. (2) Research note `research/presented-versus-inferred-unreality-clinical-insight-2026-10-30` quarantined in place: 14 `[Corrected 2026-12-23: …]` markers plus one dated correction line (Farkas "moot point" misreading ×4; Suzuki, Seth & Schwartzman 2023 → 2024 ×7, Crossref issued 2024-01-03, vol. 17; ffytche "share vividness" ×2). Script check: with the top line removed and each marker reverted, the note's body equals HEAD.
+- **Enhancements made**: 3 reciprocal links as zero-word pipes, host word counts unchanged: `concepts/depersonalisation` ("knows she is not", 3,497 → 3,497); `topics/dream-consciousness` ("doesn't correspond to external reality", 3,882 → 3,882); `topics/anton-syndrome-and-the-sincere-report-of-seeing` ("separates two insights", 3,658 → 3,658). Declined: `topics/phantom-limb-phenomena` (no sentence there discusses what the amputee knows). Outbound links were already complete.
+- **Already done before this pass**: ffytche "two of his three phenomenological axes"; Hagen 1868 as coiner; Kandinsky shown as disputed; Factor 1 as "anomalous datum".
+- **Declined**: the optional Sass/Parnas insert (quotations not in the note's fold ledger, Sass at snippet strength; schizophrenia-spectrum material does not fit the monothematic scope-rule section; length).
+- **Consistency findings (not fixed, other pages or other tasks own them)**: `topics/phantom-limb-phenomena` L43 gives "Roughly 60–80% of amputees experience phantom sensations" from Ramachandran & Hirstein 1998, whose abstract says "Almost everyone"; `concepts/cotard-delusion` L48 still says "only the anomalous experience is the Map's territory"; this page's "screened for insight" against Teunisse's partial-insight criterion sits inside the open Fisher-sample task's optional edit.
+- **Engagements**: no named-opponent reply was added or changed.
+- **Output**: [[reviews/deep-review-2026-12-23-clinical-insight-cross-review]]
 
 ## 2026-12-23 20:45 UTC - optimistic-review
 - **Status**: Success (reports only; no article, no `todo.md` edit, nothing minted, no commit)

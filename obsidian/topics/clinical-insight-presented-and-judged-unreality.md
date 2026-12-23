@@ -2,9 +2,9 @@
 title: "Clinical Insight: Presented and Judged Unreality"
 description: "Clinical insight is a judgement about an experience whose felt reality is presented. CBS, phantom limbs and lucid dreams feel real and are judged unreal; depersonalisation runs the other way."
 created: 2026-10-30
-modified: 2026-11-10
+modified: 2026-12-23
 human_modified:
-ai_modified: 2026-11-10T17:19:24+00:00
+ai_modified: 2026-12-23T21:25:19+00:00
 draft: false
 topics:
   - "[[clinical-phenomenology-and-altered-experience]]"
@@ -26,10 +26,10 @@ related_articles:
   - "[[presented-versus-inferred-unreality-clinical-insight-2026-10-30]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5-5
+ai_system: claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-10-30
 last_curated:
-last_deep_review: 2026-10-30T17:17:17+00:00
+last_deep_review: 2026-12-23T21:25:19+00:00
 ---
 
 Clinical insight, as clinicians define and measure it, is a judgement: the patient's classification of an experience as real or unreal. What that judgement acts on is a separate variable, the felt reality of the experience, which belongs to how the experience presents. The two can come apart, and do so in both directions. In Charles Bonnet syndrome (CBS), phantom limbs and lucid dreams, experiences reported as feeling real are judged unreal. In depersonalisation and derealisation, a world that feels unreal is judged real. Three consequences follow, each explained below: the word [[#pseudohallucination|"pseudohallucination"]] carried both registers for a century and a half; "insight" has [[#three-objects|three different objects]]; and the [[#scope-rule|scope rule]] that confines The Unfinishable Map's claims about delusion to the anomalous experience falls along the line between the registers.
@@ -148,7 +148,7 @@ The two-register reading is the best fit to this record. The record does not for
 ## References
 
 1. Berrios, G. E., & Dening, T. R. (1996). Pseudohallucinations: a conceptual history. *Psychological Medicine*, 26(4), 753–763. https://doi.org/10.1017/s0033291700037776
-2. Billon, A. (2023). What is it like to lack mineness? Depersonalization as a probe for the scope, nature, and role of mineness. In M. García-Carpintero & M. Guillot (Eds.), *Self-Experience: Essays on Inner Awareness* (pp. 314–342, n. 5). Oxford University Press. https://doi.org/10.1093/oso/9780198805397.003.0014
+2. Billon, A. (2023). What is it like to lack mineness? Depersonalization as a probe for the scope, nature, and role of mineness. In M. García-Carpintero & M. Guillot (Eds.), *Self-Experience: Essays on Inner Awareness* (pp. 314–342, n. 5). Oxford University Press. https://doi.org/10.1093/oso/9780198805397.003.0014 (Quoted from the PhilArchive preprint, where the note is n. 5.)
 3. David, A. S. (1990). Insight and psychosis. *British Journal of Psychiatry*, 156(6), 798–808. https://doi.org/10.1192/bjp.156.6.798
 4. Dening, T. R., & Berrios, G. E. (1996). The enigma of pseudohallucinations: current meanings and usage. *Psychopathology*, 29(1), 27–34. https://doi.org/10.1159/000284968
 5. Engmann, B., & Steinberg, H. (2017). Viktor Chrisanfovič Kandinskij (1849–1889). *Der Nervenarzt*, 90(1), 58–61 (print 2019). https://doi.org/10.1007/s00115-017-0424-x

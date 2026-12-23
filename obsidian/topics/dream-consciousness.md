@@ -2,9 +2,9 @@
 title: "Dream Consciousness"
 description: "Dreams provide the most accessible everyday evidence for the filter model: consciousness freed from sensory constraint operates productively, generating immersive worlds and solving problems waking cognition cannot."
 created: 2026-01-21
-modified: 2026-02-23
+modified: 2026-12-23
 human_modified: null
-ai_modified: 2026-09-25T03:15:53+00:00
+ai_modified: 2026-12-23T21:25:19+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -53,7 +53,7 @@ related_articles:
   - "[[consciousness-and-memory]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-02-23
 last_curated: null
 last_deep_review: 2026-07-14T04:39:14+00:00
@@ -172,7 +172,7 @@ The [[consciousness-and-cognitive-distinctiveness|consciousness and intelligence
 
 ### The Illusionist Challenge
 
-[[illusionism|Illusionists]] might argue that lucid dreaming supports their position: lucid dreamers recognise their experience is "not real." This mistakes the target. The lucid dreamer discovers that dream *content* doesn't correspond to external reality, not that dream *experience* is illusory.
+[[illusionism|Illusionists]] might argue that lucid dreaming supports their position: lucid dreamers recognise their experience is "not real." This mistakes the target. The lucid dreamer discovers that dream *content* [[clinical-insight-presented-and-judged-unreality|doesn't correspond to external reality]], not that dream *experience* is illusory.
 
 Keith Frankish's quasi-phenomenal properties face two difficulties here. First, the distinctive phenomenology of "becoming lucid" relocates the puzzle rather than dissolving it. Second, for there to be an illusion of experience, something must undergo the illusion—and that something has experience.
 

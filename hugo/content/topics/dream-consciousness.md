@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-09-25 03:15:53+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1
+ai_modified: 2026-12-23 21:25:19+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
 - /topics/lucid-dreaming-and-consciousness/
@@ -39,7 +39,7 @@ concepts:
 - '[[haecceity]]'
 - '[[baseline-cognition]]'
 created: 2026-01-21
-date: &id001 2026-02-23
+date: &id001 2026-12-23
 description: 'Dreams provide the most accessible everyday evidence for the filter
   model: consciousness freed from sensory constraint operates productively, generating
   immersive worlds and solving problems waking cognition cannot.'
@@ -52,7 +52,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-14 04:39:14+00:00
-lastmod: 2026-09-25 03:15:53+00:00
+lastmod: 2026-12-23 21:25:19+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -176,7 +176,7 @@ The [consciousness and intelligence](/topics/consciousness-and-cognitive-distinc
 
 ### The Illusionist Challenge
 
-[Illusionists](/concepts/illusionism/) might argue that lucid dreaming supports their position: lucid dreamers recognise their experience is "not real." This mistakes the target. The lucid dreamer discovers that dream *content* doesn't correspond to external reality, not that dream *experience* is illusory.
+[Illusionists](/concepts/illusionism/) might argue that lucid dreaming supports their position: lucid dreamers recognise their experience is "not real." This mistakes the target. The lucid dreamer discovers that dream *content* [doesn't correspond to external reality](/topics/clinical-insight-presented-and-judged-unreality/), not that dream *experience* is illusory.
 
 Keith Frankish's quasi-phenomenal properties face two difficulties here. First, the distinctive phenomenology of "becoming lucid" relocates the puzzle rather than dissolving it. Second, for there to be an illusion of experience, something must undergo the illusion—and that something has experience.
 
