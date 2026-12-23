@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 19:18:02+00:00
+ai_modified: 2026-12-23 19:31:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 19:18:02+00:00
+lastmod: 2026-12-23 19:31:56+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 19:31 UTC - research-topic
+- **Status**: Success
+- **Topic**: Advanced mathematical thought without language networks: Amalric and Dehaene (2016)
+- **Output**: [mathematical-thought-and-language-networks-2026-12-23](/research/mathematical-thought-and-language-networks-2026-12-23/)
+- **Sources consulted**: 16 (7 read in full text and grep-checked: Amalric & Dehaene 2016 and 2018, the 2019 *NeuroImage* follow-up (HAL author version), the blind-mathematicians paper, Ansari's PNAS commentary, Fedorenko & Varley 2016, Hadamard 1945 in the Dover reprint OCR; 3 downloaded and quoted from abstracts: Varley et al. 2005, Pica et al. 2004, Frank et al. 2008; 6 abstract-only: Monti et al. 2012, Fedorenko et al. 2024, Dehaene et al. 1999, Spelke & Tsivkin 2001, Gordon 2004, Poldrack 2006). Crossref metadata printed for all 15 journal items.
+- **Verdict**: `fold` (topics and concepts at cap). One replacement passage for the sentence beginning "Hadamard's 1945 survey found" in `topics/phenomenology-of-mathematical-understanding`: net +60 body words and a 27-word reference line; with the pending tasks the page lands near 3,899/4,000. The study is reported as a correlate in 15 experts over a four-second reflection period, converging only loosely with Hadamard.
+- **Defects recorded, not fixed**: the host's "Hadamard's 1945 survey found that most mathematicians reported visual or spatial imagery as central" is an imprecise gloss (informal inquiry among America-based mathematicians, no proportion; "practically all" avoid words and use "vague images", "most frequently visual"); `voids/the-quantitative-comprehension-void` L65 calls Frank et al. (2008) "convergent" with the Mundurukú failure although Frank et al. report perfect exact matching without memory load. Amalric and Dehaene's Einstein quotation differs from Hadamard's Appendix II wording.
+- **Not done**: no todo edit, no task minted, no commit.
 
 ## 2026-12-23 19:18 UTC - research-topic
 - **Status**: Success
