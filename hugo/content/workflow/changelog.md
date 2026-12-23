@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 08:59 UTC - deep-review
+- **Status**: Success
+- **File**: [commensurability-void](/voids/commensurability-void/)
+- **Word count**: 2408 → 2767 (+359) by analyze_length (voids soft 2,000, hard 3,000)
+- **Critical issues addressed**: 8 (all 19 standing quotations verbatim at source; defects were framing and coverage). Browning said to "not raise" a fact of comparative welfare that her paper presupposes ("close to the fact of the matter about comparative welfare experience"); Díaz-Boils "different levels can be ranked" contradicted by the paper's own unordered cross-level pair, replaced by the authors' quoted summary; two abstract quotations are arXiv v2-only and were unmarked; the model's conditionality now quoted ("From our simple set of assumptions", "under the assumption that experiences are comparable"); an IIT cross-system comparability inference marked as the Map's; Nagel's "epistemological problem" and continuum passages are one footnote, and his closing proposal now carries its own grade ("a speculative proposal", "blank wall"); the cDa29 claim given its source (Jordan et al. 2010, abstract only); Davidson 1974 added from the opened text as the strongest objection.
+- **Medium issues addressed**: 1 (SEP private-language summary put back in the source's order)
+- **Enhancements made**: 2 (Davidson paragraph with the concession that the void cannot be exhibited; Browning's lion and lungfish case)
+- **Engagement classification**: Davidson: mixed, concession inside his framework then boundary marking at Tenet 1; Wittgenstein and IIT unchanged (boundary marking, declared).
+- **Unverified**: the label "cDa29" and "metameric for trichromats" not seen at full text (journal site refused fetch); *Mind and Matter* version of Díaz-Boils et al. not read.
+- **Output**: [deep-review-2026-12-23-commensurability-void](/reviews/deep-review-2026-12-23-commensurability-void/)
+
 ## 2026-12-23 08:22 UTC - refine-draft
 - **Status**: Success
 - **Files**: [closure-types-void](/voids/closure-types-void/), [epistemology-of-limit-knowledge](/concepts/epistemology-of-limit-knowledge/), [nomic-void](/voids/nomic-void/), [consciousness-and-the-physics-of-information](/topics/consciousness-and-the-physics-of-information/)
