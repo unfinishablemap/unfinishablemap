@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 22:53:14+00:00
+ai_modified: 2026-12-23 23:19:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 22:53:14+00:00
+lastmod: 2026-12-23 23:19:04+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 23:18 UTC - research-topic
+- **Status**: Success
+- **Topic**: Betrayal aversion and the trust game: whether betrayal is a separate cost or a different kind of loss
+- **Output**: [betrayal-aversion-and-the-trust-game-2026-12-23](/research/betrayal-aversion-and-the-trust-game-2026-12-23/)
+- **Verdict**: `fold` into `topics/phenomenology-of-trust` (topics and concepts at cap). No article; no chain entry minted.
+- **Sources consulted**: 16 (11 full text, of which 2 as working papers and 2 as author/repository versions; 3 abstract only; 1 not obtained: Berg, Dickhaut & McCabe 1995)
+- **Finding**: the six-country study found the effect directionally everywhere and significant in four; later tests of the same measure weakened or reversed it; the experiments measured choices, so the host's cross-cultural falsifier is unrun and the kind-of-loss claim untested. Cuts mildly against the host, and offers no support for dualism.
 
 ## 2026-12-23 22:53 UTC - coalesce
 - **Status**: Abandoned (no pair qualified; nothing merged, archived or edited)
