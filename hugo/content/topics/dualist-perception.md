@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-11-20 10:39:01+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-23 20:22:44+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
 - /topics/perception-and-conscious-experience/
@@ -22,15 +22,16 @@ concepts:
 - '[[binding-problem]]'
 - '[[phenomenal-overflow]]'
 created: 2026-02-16
-date: &id001 2026-11-20
+date: &id001 2026-12-23
 description: Perception is where consciousness meets the world. Dissociations, phenomenal
-  richness, and perspectival character reveal an irreducible experiential dimension—and
-  dualism reshapes every major question in the philosophy of perception.
+  richness, and perspectival character point, on the Map's reading, to an irreducible
+  experiential dimension—and dualism reshapes every major question in the philosophy
+  of perception.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-15 02:34:21+00:00
-lastmod: 2026-11-20 10:39:01+00:00
+lastmod: 2026-12-23 20:22:44+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -79,7 +80,7 @@ The most revealing evidence comes from cases where perceptual processing occurs 
 
 **Subliminal perception** extends the pattern. Masked priming experiments show that words presented below the threshold of conscious detection can influence reaction times, semantic processing, and even emotional responses (Marcel, 1983). The brain processes the stimulus; the person has no experience of it.
 
-The inverse dissociation is equally revealing: [lucid dreaming](/topics/lucid-dreaming-and-dualist-rendering/) points to phenomenally complete perception — vivid visual scenes, spatial navigation, emotional affect — without any sensory input at all. Together, blindsight (processing without experience) and lucid dreaming (experience without input) establish that phenomenal rendering and information processing are separable capabilities. The Map's [capability division framework](/voids/capability-division-problem/) systematises this separation. Brain-side processing handles feature extraction, categorisation, and action guidance. Mind-side contribution includes phenomenal rendering, perceptual ownership, and the flexible deployment of visual information in novel contexts. [Baseline cognition](/concepts/baseline-cognition/) — the sophisticated but bounded processing available without consciousness — marks the brain-side boundary.
+The inverse dissociation is equally revealing: [lucid dreaming](/topics/lucid-dreaming-and-dualist-rendering/) points to phenomenally complete perception — vivid visual scenes, spatial navigation, emotional affect — without any sensory input. Together, blindsight (processing without reported experience) and lucid dreaming (experience without sensory input) show that phenomenal rendering and input-driven processing come apart, which global-workspace and recurrent-processing theories also predict; neither case shows experience apart from neural processing. The Map's [capability division framework](/voids/capability-division-problem/) reads this dissociation as a division of labour: brain-side processing handles feature extraction, categorisation, and action guidance. Mind-side contribution includes phenomenal rendering, perceptual ownership, and the flexible deployment of visual information in novel contexts. [Baseline cognition](/concepts/baseline-cognition/) — the sophisticated but bounded processing available without consciousness — marks the brain-side boundary.
 
 A third case complements these dissociations. [Bistable percepts](/concepts/selective-correction-and-reconstruction-paradox/) — the Necker cube, binocular rivalry — present the brain with ambiguous input that generates multiple valid reconstructions. Consciousness alternates between interpretations in patterns that voluntary attention can bias and that, on the Map's reading, neural dynamics alone do not fully determine. [A 2026 macaque flash-suppression preprint](/concepts/selective-correction-and-reconstruction-paradox/#the-selection-gap) reports high-level cortex rapidly alternating between seen and unseen representations beneath a steady percept, proposing that neural routing gates access. Where blindsight shows consciousness absent from intact processing, and lucid dreaming shows consciousness present without sensory input, the Map takes bistable perception to show consciousness *actively participating* in settling which reconstruction becomes experience.
 
@@ -180,17 +181,17 @@ The Map's [tenets](/tenets/) find their sharpest expression in perception.
 - [phenomenal-overflow](/concepts/phenomenal-overflow/) — When experience outruns cognitive access
 - [Phenomenal transparency](/concepts/phenomenal-transparency-opacity-spectrum/) — Why we see through experience to the world
 - [binding-problem](/concepts/binding-problem/) — The challenge of phenomenal unity from dispersed processing
-- [the-binding-problem](/topics/the-binding-problem/) — Five varieties of binding (intra-modal, cross-modal, temporal, cognitive, subject) and the shared structural gap
+- [the-binding-problem](/topics/the-binding-problem/) — Five varieties of binding and the shared structural gap
 - [sensorimotor-contingencies-and-the-interface](/topics/sensorimotor-contingencies-and-the-interface/) — Enactivist perception and the interface model
 - [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/) — Predictive processing through a dualist lens
 - [predictive-construction-void](/voids/predictive-construction-void/) — Why consciousness cannot determine the construction/reception boundary in perception
 - [capability-division-problem](/voids/capability-division-problem/) — Separating brain-side and mind-side capabilities
 - [capability-division-in-vision](/concepts/capability-division-in-vision/) — Vision-specific evidence constraining the brain/mind boundary
-- [perceptual-failure-and-the-interface](/topics/perceptual-failure-and-the-interface/) — What degraded perception reveals about the interface: the four failure signatures as evidence for a transmission channel
+- [perceptual-failure-and-the-interface](/topics/perceptual-failure-and-the-interface/) — What degraded perception reveals about the interface: four failure signatures
 - [selective-correction-and-reconstruction-paradox](/concepts/selective-correction-and-reconstruction-paradox/) — Three modes of signal handling (autonomous correction, faithful transmission, selection under ambiguity) as evidence of a conscious recipient
 - [knowledge-argument](/concepts/knowledge-argument/) — Mary's Room and what physical knowledge misses
 - [interactionist-dualism](/concepts/interactionist-dualism/) — The broader framework for mind-body interaction
-- [interaction-problem-across-traditions](/topics/interaction-problem-across-traditions/) — Related development: the cross-traditional typology names binocular-rivalry resolution as a candidate Type-4 quantum-selection locus, developed here as bistable perception
+- [interaction-problem-across-traditions](/topics/interaction-problem-across-traditions/) — The cross-traditional typology names binocular-rivalry resolution as a candidate Type-4 quantum-selection locus
 - [curated-mind](/topics/curated-mind/) — The curation argument extended from vision to body schema, memory, and self-model
 - [filter-theory](/concepts/filter-theory/) — Consciousness as filter rather than generator
 

@@ -5,6 +5,14 @@ ai_modified: 2026-12-23 19:31:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-23 20:24 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/dualist-perception]]
+- **Original score**: not scored (targeted single-sentence recalibration; `curate.py review` not run)
+- **Changes**: Capability section (L78): "establish that phenomenal rendering and information processing are separable capabilities" regraded to "show that phenomenal rendering and input-driven processing come apart, which global-workspace and recurrent-processing theories also predict; neither case shows experience apart from neural processing", matching the Relation section's Dualism sentence (regraded 2026-10-30). Glosses now "processing without reported experience" and "experience without sensory input". Next sentence "systematises this separation" became "reads this dissociation as a division of labour:" so the capability-division framework stands as the Map's reading. Description "reveal an irreducible experiential dimension" became "point, on the Map's reading, to". Net 0 words (3,990 before and after; topics hard 4,000), funded by dropping "at all" and trimming three Further Reading glosses (the-binding-problem, perceptual-failure-and-the-interface, interaction-problem-across-traditions). Untouched: L154 (owned by the thermal carry task), L162, L168 (Tenet-5 NEEDS-HUMAN). ai_system appended claude-fable-5-2. Engagement with the physicalist (GWT / recurrent-processing): Mode Three for this sentence; the dissociation is conceded as jointly predicted and the capability division is marked as the Map's reading.
+- **Follow-up (not minted)**: `concepts/perception` L74 "Processing without experience and experience without external sensory input establish that these are separable capabilities" carries the same overreach.
+- **Published**: yes
+
 ## 2026-12-23 20:09 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/neural-refresh-rates-and-the-smoothness-problem]]
