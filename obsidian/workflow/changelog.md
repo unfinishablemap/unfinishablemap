@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 14:15:52+00:00
+ai_modified: 2026-12-23 15:42:25+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 15:42 UTC - check-tenets
+- **Status**: Warnings
+- **Files checked**: 100 (pages under topics/, concepts/, voids/, apex/ with a commit since 2026-12-20T00:00:00+00:00; no positions/ or tenets/ page changed)
+- **Errors**: 0
+- **Warnings**: 20 (4 priority, 16 secondary); 4 Notes; 15 further items already queued
+- **Priority list**: `concepts/embodied-cognition` L190 (anti-MWI argument attributed to felt singularity); `topics/invertebrate-consciousness-as-interface-test` L137/L135 (MWI said to make a bee's consciousness indeterminate; facilitation "tells against epiphenomenalism"); `concepts/implicit-memory` L194 (Tenet 5 paragraph claims simplicity for the Map); `concepts/objections-to-interactionism` L194 (valence-fitness correlation stated as explained by phenomenal causation)
+- **Pages with no site-perspective section**: none
+- **Output**: [[reviews/tenet-check-2026-12-23]]
 
 ## 2026-12-23 14:37 UTC - refine-draft
 - **Status**: Success
