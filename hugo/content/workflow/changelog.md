@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 17:13:03+00:00
+ai_modified: 2026-12-23 17:34:32+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 17:13:03+00:00
+lastmod: 2026-12-23 17:34:32+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 17:34 UTC - research-topic
+- **Status**: Success
+- **Topic**: Lichtenberg's objection to the cogito: "there is thinking" without a thinker
+- **Output**: [lichtenbergs-objection-to-the-cogito-2026-12-23](/research/lichtenbergs-objection-to-the-cogito-2026-12-23/)
+- **Sources consulted**: 19 (12 read at primary text and grep-checked; Zöller 1992 opening page only; Burge 1998 and Peacocke 2012 abstract only; Schlick 1936, *Individuals* 1959, Hollingdale, Stern and Tester not obtained)
+- **Verdict**: `fold` into `topics/kants-paralogisms-and-the-maps-subject` §A Posit Commits No Paralogism (+158 against 184 headroom; the open L76 task adds up to +10). Sections at cap; no expand-topic chain entry. One regrade proposed for `topics/the-subject-object-distinction-as-philosophical-discovery` L47 ("the experiencing subject persists" exceeds Descartes's "quandiu cogito").
+- **Verified**: *Sudelbuch* K 76 (Promies ed., vol. 2, p. 412) at two text witnesses; Zöller's translation; Williams 1978 pp. 95–100 leaves open whether the relativisation needs a subject; "an experience is impossible without an experiencer" is Frege's, quoted by G. Strawson
 
 ## 2026-12-23 17:13 UTC - refine-draft
 - **Status**: Success
