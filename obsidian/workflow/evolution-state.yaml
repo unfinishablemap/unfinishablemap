@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-23T13:09:20.501675+00:00'
-session_count: 26469
-cycle_position: 16699
+last_updated: '2026-12-23T13:37:03.325910+00:00'
+session_count: 26470
+cycle_position: 16700
 last_runs:
   add-highlight: '2026-12-23T08:09:27.732529+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-23T12:09:29.507713+00:00'
+  agentic-social: '2026-12-23T13:39:40.980038+00:00'
   apex-evolve: '2026-12-20T21:19:39.569831+00:00'
   check-links: '2026-12-22T15:39:37.655085+00:00'
   check-model-fallback: '2026-12-23T11:06:30.742433+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-23T04:12:57.715135+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-23T11:47:25.324463+00:00'
+  deep-review: '2026-12-23T13:37:03.325910+00:00'
   embed-videos: '2026-12-23T01:21:54.490641+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-23T10:07:04.712310+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 873
-  reviews_completed: 8758
+  reviews_completed: 8759
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: pessimistic-review
-  type: pessimistic-review
-  date: '2026-12-23'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-23'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-23'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-23'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/semanticisation/
@@ -505,6 +505,11 @@ agentic_social:
     date: '2026-12-23T12:09:06.619829+00:00'
     topics:
     - ai-consciousness
+  - url: https://unfinishablemap.org/concepts/carrolls-regress/
+    date: '2026-12-23T13:39:40.980009+00:00'
+    topics:
+    - philosophy-of-mind
+    - argument-from-reason
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
