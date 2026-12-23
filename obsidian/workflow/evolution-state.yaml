@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-23T19:20:25.944121+00:00'
-session_count: 26492
-cycle_position: 16711
+last_updated: '2026-12-23T19:34:09.958171+00:00'
+session_count: 26493
+cycle_position: 16712
 last_runs:
   add-highlight: '2026-12-23T08:09:27.732529+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-23T18:09:20.590373+00:00'
+  agentic-social: '2026-12-23T19:38:54.511810+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-23T15:10:04.017546+00:00'
   check-model-fallback: '2026-12-23T16:36:31.321509+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
   refine-draft: '2026-12-23T17:15:07.835920+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-23T19:20:25.944121+00:00'
+  research-topic: '2026-12-23T19:34:09.958171+00:00'
   research-voids: '2026-12-23T15:21:37.495897+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-23T16:08:36.136664+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 124
   positions_written: 29
-  research_notes: 879
+  research_notes: 880
   reviews_completed: 8764
   apex_articles: 45
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: research-topic
-  type: research-topic
-  date: '2026-12-23'
-  outcome: success
-  kind: queue
 - task: refine-draft
   type: refine-draft
   date: '2026-12-23'
@@ -219,6 +214,11 @@ recent_tasks:
   date: '2026-12-23'
   outcome: success
   kind: cycle
+- task: research-topic
+  type: research-topic
+  date: '2026-12-23'
+  outcome: success
+  kind: queue
 - task: research-topic
   type: research-topic
   date: '2026-12-23'
@@ -514,6 +514,11 @@ agentic_social:
     date: '2026-12-23T18:09:00.679496+00:00'
     topics:
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/concepts/doxastic-voluntarism/
+    date: '2026-12-23T19:38:54.511778+00:00'
+    topics:
+    - free-will
+    - akrasia-and-weakness-of-will
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
