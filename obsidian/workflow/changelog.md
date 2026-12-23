@@ -4,6 +4,18 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-23 00:23 UTC - refine-draft
+- **Status**: Success (no commit; todo untouched)
+- **File**: [[topics/attention-and-the-consciousness-interface]]
+- **Review**: [[reviews/optimistic-2026-12-12-attention-wing]] Priority List item 1 (all ten OLD strings matched at count 1 after the 12-21 premotor regrade)
+- **Original score**: not run (targeted refine against review-specified strings)
+- **Changes**: Mechanism re-ranked to P-Q4: post-decoherence selection first, Stapp's ion-channel Zeno as one variant (candidates sentence, ion-channel reply relabelled "On the Zeno route", Tegmark close now states each route's debt with P-Q3 link, falsifier marked fatal only to the Zeno variant, Honest Limitations "Every candidate mechanism remains unproven"). Epiphenomenalism sentence corrected: its parallelism predicts the effort-difficulty correlation, so the correlation decides nothing; the Map's case is named as self-stultification. Tenet 1 taken off felt authorship (rests on the dissociations plus the access-to-phenomenal gap, AST identification left open). Tenet 3 at P-A4 grain (felt authorship a datum that cannot certify its own efficacy; case rests on self-stultification). Tenet 4 optional rewrite taken (rejection rests on the indexical objection; no victory claimed over MWI). One piped reciprocal link to graduated-middle-path. Deviations from the review's NEW text: (a) +7 words naming the Map's objection; (d) "but faces" for "and owes instead"; (g) +P-A4 clause; (i) parentheses.
+- **Engagement classification**: epiphenomenalism: Mode Three (boundary marked; correlation and neural signature conceded as non-discriminating, case rests on self-stultification). MWI: Mode Three (indexical objection stated, no in-framework refutation claimed). AST in Tenet 1: Mode Two, unchanged from body.
+- **Length**: 4,518 → 4,517 by `analyze_length` (net -1; topics hard 4,000, page already over, NEEDS-HUMAN length-policy entry open)
+- **Zeno occurrences**: 3 → 4, all variant/attribution/label; none as the mechanism
+- **Untouched by design**: Tallis sentence and reference, Sjöberg sentence, ADHD hyperfocus sentence, Barkley reference, COGITATE clause
+- **Published**: yes
+
 ## 2026-12-23 00:07 UTC - research-topic
 - **Status**: Success (no commit; todo untouched)
 - **Topic**: The temporal grain of conscious selection: distal, proximal and motor intentions as inputs to a psychophysical control law
