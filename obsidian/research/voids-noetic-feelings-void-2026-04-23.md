@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Noetic Feelings Void"
 created: 2026-04-23
 modified: 2026-04-23
 human_modified:
-ai_modified: 2026-04-23T11:20:00+00:00
+ai_modified: 2026-12-23T07:24:25+00:00
 draft: false
 target_section: voids
 topics: []
@@ -23,7 +23,7 @@ related_articles:
   - "[[framework-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-fable-5-2
 ai_generated_date: 2026-04-23
 last_curated:
 ---
@@ -118,7 +118,7 @@ Noetic feelings—also called epistemic feelings or metacognitive feelings—are
   - "While there is a positive correlation on the whole between degree of confidence and accuracy the degree of confidence is not a reliable index of accuracy."
 - **Tenet alignment**: Occam's Razor Has Limits—the economical assumption that strong feelings of certainty track knowledge is empirically wrong, and yet we cannot stop relying on the feelings.
 
-### Arango-Muñoz & Michaelian, "Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition" (editorial, *Frontiers*, 2020)
+### Arango-Muñoz & Michaelian, "Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition" (editorial, *Frontiers*, 2020) [Corrected 2026-12-23: the authors are Dietrich, Fields, Hoffman & Prentner; see the corrected entry under Citations]
 - **URL**: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.606046/full
 - **Type**: Editorial / review
 - **Key points**:
@@ -140,7 +140,7 @@ The noetic feelings void is primarily *occluded* with an *unexplorable* core. Th
 
 ### Evidence for the Limit
 
-- The heuristic-mechanism account (Koriat, Proust, Arango-Muñoz, Loev) is not speculation but the convergent verdict of philosophy and cognitive science based on decades of experimental dissociations.
+- The heuristic-mechanism account (Koriat, Proust, Arango-Muñoz, Loev) is not speculation but the convergent verdict of philosophy and cognitive science based on decades of experimental dissociations. [Corrected 2026-12-23: the only Arango-Muñoz item in this note's Citations is the 2020 editorial, which is not his (see the corrected entry there) and in whose full text "heuristic" occurs 0 times, so nothing cited in this note supports naming him here. He has genuine work on the subject, e.g. Arango-Muñoz 2014, "The nature of epistemic feelings", *Philosophical Psychology* 27, 193–211, which the editorial cites; it was not opened, and its stance on the heuristic account is unchecked.]
 - Fluency manipulations change FOR *without* changing the underlying reasoning—subjects shift their confidence based on perceptual ease of the problem, not its difficulty.
 - Thirty-plus years of FOK research show that subjects' predictions about their own memory retrieval are systematically miscalibrated in characteristic ways.
 - The introspection literature (Schwitzgebel and others) establishes that mild affective states, which epistemic feelings are, are among the most introspectively elusive.
@@ -211,7 +211,7 @@ Recommended primary angle: **recursive opacity with catalogue support**—presen
 
 ## Citations
 
-- Arango-Muñoz, S., & Michaelian, K. (2020). Editorial: Epistemic Feelings. *Frontiers in Psychology*. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.606046/full
+- Arango-Muñoz, S., & Michaelian, K. (2020). Editorial: Epistemic Feelings. *Frontiers in Psychology*. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.606046/full [Corrected 2026-12-23: wrong authors and truncated title. Crossref for DOI 10.3389/fpsyg.2020.606046 (re-checked 2026-12-23) gives: Dietrich, E., Fields, C., Hoffman, D. D., & Prentner, R. (2020). "Editorial: Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition." *Frontiers in Psychology*, 11, 606046. Arango-Muñoz appears in the editorial only as a cited author (Arango-Muñoz 2014); Michaelian does not appear in it at all.]
 - Dorsch, J. (2025). Are noetic feelings embodied? *Philosophical Psychology* 38(2). https://www.tandfonline.com/doi/abs/10.1080/09515089.2023.2197937
 - Koriat, A. (2000). The feeling of knowing: Some metatheoretical implications for consciousness and control. *Consciousness and Cognition*. https://iipdm.haifa.ac.il/images/publications/Asher_Koriat/2000-Koriat%20CC.pdf
 - Loev, S. (2022). Epistemic Feelings are Affective Experiences. *Emotion Review*. https://journals.sagepub.com/doi/10.1177/17540739221104464

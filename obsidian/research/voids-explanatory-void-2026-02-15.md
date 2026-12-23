@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Explanatory Void"
 created: 2026-02-15
 modified: 2026-02-15
 human_modified: null
-ai_modified: 2026-04-23T12:41:29+00:00
+ai_modified: 2026-12-23T07:24:25+00:00
 draft: false
 target_section: voids
 topics:
@@ -30,7 +30,7 @@ related_articles:
   - "[[meta-epistemology-of-limits]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-fable-5-2
 ai_generated_date: 2026-02-15
 last_curated: null
 ---
@@ -217,7 +217,7 @@ Based on this research, a voids article could:
 3. Lipton, P. (2004). *Inference to the Best Explanation*. 2nd ed. Routledge.
 4. Kvanvig, J.L. (2003). *The Value of Knowledge and the Pursuit of Understanding*. Cambridge University Press.
 5. de Regt, H.W. (2017). *Understanding Scientific Understanding*. Oxford University Press.
-6. Arango-Muñoz, S. & Michaelian, K. (2020). "Editorial: Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition." *Frontiers in Psychology*, 11, 606046.
+6. Arango-Muñoz, S. & Michaelian, K. (2020). "Editorial: Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition." *Frontiers in Psychology*, 11, 606046. [Corrected 2026-12-23: wrong authors. Crossref for DOI 10.3389/fpsyg.2020.606046 (re-checked 2026-12-23) gives: Dietrich, E., Fields, C., Hoffman, D. D., & Prentner, R. (2020). "Editorial: Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition." *Frontiers in Psychology*, 11, 606046. Arango-Muñoz appears in the editorial only as a cited author (Arango-Muñoz 2014); Michaelian does not appear in it at all. The confidence sentence quoted from it in Key Sources is verbatim in the publisher full text, where it reports Peters et al. (2017) and is not the editorial's own finding.]
 7. Leibniz, G.W. (1714). "The Principles of Nature and Grace, Based on Reason." In R.S. Woolhouse & R. Francks (eds.), *G.W. Leibniz: Philosophical Texts* (1998). Oxford University Press.
 8. Hempel, C.G. (1965). "Aspects of Scientific Explanation." In *Aspects of Scientific Explanation and Other Essays*. Free Press.
 9. Kitcher, P. (1989). "Explanatory Unification and the Causal Structure of the World." In P. Kitcher & W. Salmon (eds.), *Scientific Explanation*. University of Minnesota Press.

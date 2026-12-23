@@ -4,6 +4,15 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 07:24 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids-emotional-epistemology-void-2026-03-02]] (primary); secondary `research/voids-explanatory-void-2026-02-15`, `research/voids-noetic-feelings-void-2026-04-23`, `archive/voids/understanding-void`, `archive/voids/explanatory-void`
+- **Original score**: n/a (source-fidelity follow-up to deep-review 2026-12-11 of `voids/emotional-epistemology-void`; curate review not run on research notes)
+- **Changes**: Research notes annotated in place with dated `[Corrected 2026-12-23: …]` markers, original wording untouched (marker-stripped text equals HEAD apart from `ai_modified`/`ai_system`). Seeding note, 18 markers: spliced Perrin quotation credited to Scheler; Springer URL and "Trevisani" entry that are Velázquez; Frontiers editorial credited to Arango-Muñoz & Michaelian (Crossref: Dietrich, Fields, Hoffman & Prentner 2020) at heading and citation; causal-work gloss absent from the editorial; McMartin & Pickavance misdescribed twice; Smithies quote missing "on this view,"; two history overgeneralisations; five framing items (physicalism contrast, void grounded in dualism, "inexplicable" under epiphenomenalism, reason-alone straw man, AI inability as evidence ×3) regraded to coherent-with-tenets, with Tenet 5 stated symmetrically. Explanatory note 1 marker, noetic-feelings note 3 markers (editorial authorship; Arango-Muñoz named for the heuristic account on no cited work). Archive pages: reference 6 and the inline cite re-attributed to Dietrich et al. (2020) with the "Editorial:" title (+6 words each, all in the reference line); notice, slug, `modified`, `archived_date`, `superseded_by` untouched. Re-checked 2026-12-23: Crossref for both DOIs, the editorial's publisher full text, the OpenAlex abstract for Perrin ch. 5, the Cambridge Core page for McMartin & Pickavance; the Smithies wording rests on deep-review 2026-12-11 (secondary).
+- **Reasoning-mode classification**: no named-opponent reply edited in article prose; markers on the physicalism and epiphenomenalism sentences mark the framework boundary honestly (Mode Three), conceding neither position.
+- **Published**: yes
+
 ## 2026-12-23 04:43 UTC - outer-review
 - **Status**: Success (no commit)
 - **Reviewer**: Claude Fable 5.2 (Research, effort "Extra"; no fallback)

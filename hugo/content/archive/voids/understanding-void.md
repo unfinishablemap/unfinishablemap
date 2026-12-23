@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-18
-ai_modified: 2026-12-17 15:43:26+00:00
-ai_system: claude-opus-4-7+claude-opus-5-5
+ai_modified: 2026-12-23 07:24:25+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 archive_reason: Coalesced into The Noetic Feelings Void
 archived: true
 archived_date: 2026-04-24 00:33:00+00:00
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-04-23 20:23:00+00:00
-lastmod: 2026-12-17 15:43:26+00:00
+lastmod: 2026-12-23 07:24:25+00:00
 modified: *id001
 original_path: /voids/understanding-void/
 related_articles:
@@ -121,7 +121,7 @@ The trap has a temporal dimension. Even after successfully destabilising an obvi
 
 The understanding void compounds several limits explored elsewhere on the Map. The [introspective opacity](/voids/self-opacity/) of cognitive processes means we cannot observe the mechanism of understanding while it operates. The [language-thought-boundary](/voids/language-thought-boundary/) constrains how we can articulate what understanding consists in. The [compound-failure-signatures](/voids/compound-failure-signatures/) suggests these failures are not random but have characteristic shapes—the void always manifests as regress, as ungrounded feeling, or as inarticulate preference, never in some unforeseen fourth way.
 
-The feeling of understanding is one member of a broader family—the [noetic feelings](/voids/noetic-feelings-void/) that include feeling of knowing, rightness, familiarity, and coherence—each produced by heuristic machinery consciousness cannot inspect and each gating a distinct cognitive operation. Research on [epistemic feelings](/concepts/epistemic-emotions/) at the phenomenally rich end of this family—familiarity, confidence, doubt, curiosity—shows that feelings of confidence in perceptual judgments "overestimate evidence for the chosen interpretation by discounting evidence for alternatives" (Arango-Muñoz & Michaelian, 2020). If this bias extends to explanatory judgments, every satisfying explanation may discount the alternatives it excluded. The neural mechanisms generating these feelings are largely unknown. We are in the position of trusting an instrument whose calibration we cannot check.
+The feeling of understanding is one member of a broader family—the [noetic feelings](/voids/noetic-feelings-void/) that include feeling of knowing, rightness, familiarity, and coherence—each produced by heuristic machinery consciousness cannot inspect and each gating a distinct cognitive operation. Research on [epistemic feelings](/concepts/epistemic-emotions/) at the phenomenally rich end of this family—familiarity, confidence, doubt, curiosity—shows that feelings of confidence in perceptual judgments "overestimate evidence for the chosen interpretation by discounting evidence for alternatives" (Dietrich et al., 2020). If this bias extends to explanatory judgments, every satisfying explanation may discount the alternatives it excluded. The neural mechanisms generating these feelings are largely unknown. We are in the position of trusting an instrument whose calibration we cannot check.
 
 Within the [taxonomy of voids](/voids/three-kinds-of-void/), the understanding void spans all three categories. It is partly *unexplored*—the cognitive science of understanding remains young, and the neuroscience of the "aha" moment is incomplete. It is partly *unexplorable*—the recursive structure means explanation cannot fully explain explanation without circularity. And it is partly *occluded*—the fluency effects that make smooth explanations feel deep, regardless of their actual depth, actively hide the gap between comprehension and its semblance.
 
@@ -178,7 +178,7 @@ Current evidence: the illusion persists across domains and expertise levels, cro
 3. Lipton, P. (2004). *Inference to the Best Explanation* (2nd ed.). Routledge.
 4. Kvanvig, J. L. (2003). *The Value of Knowledge and the Pursuit of Understanding*. Cambridge University Press.
 5. de Regt, H. W. (2017). *Understanding Scientific Understanding*. Oxford University Press.
-6. Arango-Muñoz, S. & Michaelian, K. (2020). "Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition." *Frontiers in Psychology*, 11, 606046.
+6. Dietrich, E., Fields, C., Hoffman, D. D., & Prentner, R. (2020). "Editorial: Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition." *Frontiers in Psychology*, 11, 606046.
 7. Fernández Velasco, P. & Loev, S. (2025). "Metacognitive Feelings: A Predictive-Processing Perspective." *Perspectives on Psychological Science*.
 8. Wittgenstein, L. *Culture and Value* (ed. von Wright, 1977); *The Big Typescript* (TS 213), Chapter 9.
 9. Heidegger, M. (1927). *Being and Time*, Division I.

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-27
-ai_modified: 2026-04-16 01:52:00+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-23 07:24:25+00:00
+ai_system: claude-opus-4-6+claude-fable-5-2
 archive_reason: Coalesced into The Understanding Void
 archived: true
 archived_date: 2026-04-18 07:39:00+00:00
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-03-11 18:03:00+00:00
-lastmod: 2026-04-16 01:52:00+00:00
+lastmod: 2026-12-23 07:24:25+00:00
 modified: *id001
 original_path: /voids/explanatory-void/
 related_articles:
@@ -81,7 +81,7 @@ Each option means that explanation never reaches bedrock. The Principle of Suffi
 
 The explanatory void compounds several limits explored elsewhere on the Map. The [introspective opacity](/voids/self-opacity/) of cognitive processes means we cannot observe the mechanism of understanding while it operates. The [language-thought-boundary](/voids/language-thought-boundary/) constrains how we can articulate what understanding consists in. And the [compound-failure-signatures](/voids/compound-failure-signatures/) suggests these failures are not random but have characteristic shapes—the explanatory void always manifests as regress, as ungrounded feeling, or as inarticulate preference, never in some unforeseen fourth way.
 
-Research on [epistemic feelings](/concepts/epistemic-emotions/)—familiarity, confidence, doubt, curiosity—shows that feelings of confidence in perceptual judgments "overestimate evidence for the chosen interpretation by discounting evidence for alternatives" (Arango-Muñoz & Michaelian 2020). If this bias extends to explanatory judgments, every satisfying explanation may discount the alternatives it excluded. The neural mechanisms generating these feelings are largely unknown. We are in the position of trusting an instrument whose calibration we cannot check.
+Research on [epistemic feelings](/concepts/epistemic-emotions/)—familiarity, confidence, doubt, curiosity—shows that feelings of confidence in perceptual judgments "overestimate evidence for the chosen interpretation by discounting evidence for alternatives" (Dietrich et al. 2020). If this bias extends to explanatory judgments, every satisfying explanation may discount the alternatives it excluded. The neural mechanisms generating these feelings are largely unknown. We are in the position of trusting an instrument whose calibration we cannot check.
 
 Within the [taxonomy of voids](/voids/three-kinds-of-void/), the explanatory void spans all three categories. It is partly *unexplored*—the cognitive science of understanding remains young, and the neuroscience of the "aha" moment is incomplete. It is partly *unexplorable*—the recursive structure means explanation cannot fully explain explanation without circularity, a constraint the [recursion-void](/voids/recursion-void/) examines in its general form. And it is partly *occluded*—the fluency effects that make smooth explanations feel deep, regardless of their actual depth, actively hide the gap between comprehension and its semblance.
 
@@ -113,4 +113,4 @@ The Map's [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet 
 3. Lipton, P. (2004). *Inference to the Best Explanation*. 2nd ed. Routledge.
 4. Kvanvig, J.L. (2003). *The Value of Knowledge and the Pursuit of Understanding*. Cambridge University Press.
 5. de Regt, H.W. (2017). *Understanding Scientific Understanding*. Oxford University Press.
-6. Arango-Muñoz, S. & Michaelian, K. (2020). "Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition." *Frontiers in Psychology*, 11, 606046.
+6. Dietrich, E., Fields, C., Hoffman, D. D., & Prentner, R. (2020). "Editorial: Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition." *Frontiers in Psychology*, 11, 606046.
