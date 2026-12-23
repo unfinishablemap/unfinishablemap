@@ -4,6 +4,21 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-23 03:57 UTC - outer-review
+- **Status**: Success (no commit)
+- **Reviewer**: ChatGPT 6.3 Astra (Extra High effort)
+- **File**: [[reviews/outer-review-2026-12-23-chatgpt-6-3-astra-extra-high]]
+- **Subject**: `voids/predictive-construction-void` (2,896 words by analyze_length; voids hard 3,000; headroom 103)
+- **Claims verified**: 9 against the Map's own text (all upheld); 16 cited works confirmed to exist on PubMed/Crossref, content not opened; 0 disputed
+- **High-value findings**: 4 (universal "structurally unknowable" claim outruns the Markov-blanket premise; subtraction barrier conflates source with construction and attenuation with deduction; tenet section contradicts `topics/predictive-processing-and-dualism` and is stale against the apex test; reference 17 date and brain-interface-boundary reciprocal description wrong)
+- **Tasks generated**: 4 (P1: 1, P2: 3), all refine-draft; methodology proposals left for the operator
+## 2026-12-23 03:57 UTC - collect-chatgpt-review
+- **Status**: Success (no commit)
+- **Entry**: `outer-review-2026-12-23-chatgpt-6-3-astra-extra-high.md`, commissioned 02:08Z, now `collected`
+- **Model**: GPT-6.3 Astra, Extra High (first Astra collect; slug `gpt-6-3-astra-extra-high` accepted by `collect_review.py` unchanged)
+- **Extraction**: reply came as an inline summary plus an attached markdown report. Inline part by Copy button (2,475 words copied, 2,341 on page). Attached report read from the in-page preview by DOM walk (5,454 words extracted, 5,198 on page; 14 headings, 5 tables; first and last sentences match). File not downloaded.
+- **Page drift**: reply carries a file tile; clipboard copy includes a `:chatgpt-content-reference` marker and `utm_source` link parameters
+- **Output**: [[reviews/outer-review-2026-12-23-chatgpt-6-3-astra-extra-high]]
 ## 2026-12-23 03:10 UTC - deep-review
 - **Status**: Success (no commit; todo untouched)
 - **File**: [[voids/recursion-void]]

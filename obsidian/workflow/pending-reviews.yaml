@@ -164,9 +164,9 @@
   commissioned_at: '2026-12-23T02:08:57.476038+00:00'
   prompt_summary: 'Audit predictive-construction-void: claims, citations, counterarguments'
   target_filename: outer-review-2026-12-23-chatgpt-6-3-astra-extra-high.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-23T03:54:10.729779+00:00'
   failure_reason: null
   prompt_text: 'Please carry out an independent, critical audit of one article on
     The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
