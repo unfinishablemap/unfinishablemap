@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-18 18:14:31+00:00
+ai_modified: 2026-12-23 11:34:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 00:00:00+00:00
+lastmod: 2026-12-23 11:34:29+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 11:34 UTC - research-topic
+- **Status**: Success
+- **Topic**: AI-originated mathematics 2025–26 and an advance-stated test for framework creation
+- **Output**: [ai-originated-mathematics-and-framework-creation-2026-12-23](/research/ai-originated-mathematics-and-framework-creation-2026-12-23/)
+- **Sources consulted**: 22 opened (incl. Liu arXiv:2611.29811, Alon et al. arXiv:2605.20695, Hubert et al. 2025, OpenAI `openai/math` repository, Sutherland's abc verification page, Thurston 1994, Avigad 2022, Venkatesh 2025); about 15 more at abstract or metadata level; 59 quotations grep-verified against downloaded files
+- **Verdict**: `recommended_action: fold` into `apex/authority-of-form` L82 (sections at cap; no expand-topic chain). The note states a four-criterion test in advance (origination of a definition, independent uptake, tractability gain, traceable origin) and applies it: not met as of 23 December 2026, with one partial candidate (OpenAI's "arithmetic tensor geometry", 11 December 2026) meeting neither uptake nor attribution yet
+- **Reviewer lead corrected**: "Liu 2026 arXiv:2611.29811 (unit-distance disproof; IMO 2025)" is a single-author survey that reports those results; the unit-distance primary source is Alon et al. arXiv:2605.20695
+- **Refine leads recorded in the note** (not applied): `apex/authority-of-form` L82 "superhuman efficiency" contradicts Hubert et al.; `topics/consciousness-and-mathematics` L174, L178, L212; `apex/machine-question` L163; `topics/consciousness-and-cognitive-distinctiveness` L161; `voids/formal-cognitive-limits` L124
 
 ## 2026-12-23 10:54 UTC - refine-draft
 - **Status**: Success
