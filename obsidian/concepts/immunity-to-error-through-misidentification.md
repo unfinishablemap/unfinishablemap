@@ -4,7 +4,7 @@ description: "Why 'I feel pain' cannot mistake whose pain it is, why thought ins
 created: 2026-10-04
 modified: 2026-10-21
 human_modified:
-ai_modified: 2026-11-14T15:53:12+00:00
+ai_modified: 2026-12-23T14:36:53+00:00
 draft: false
 topics:
   - "[[kants-paralogisms-and-the-maps-subject]]"
@@ -25,7 +25,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5-5
+ai_system: claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-10-04
 last_curated:
 last_deep_review: 2026-10-04T12:01:23+00:00
@@ -114,7 +114,7 @@ The Kant article's verdict stands: the Map *posits* its subject rather than infe
 - [[kants-paralogisms-and-the-maps-subject]] — the three exposures
 - [[thought-insertion]] — the clinical case read five ways
 - [[consciousness-and-the-ownership-problem]] — the argument from the missing "whose"
-- [[mine-ness]] — felt for-me character and the ownership void
+- [[mine-ness]] — felt ownership of experience and its void
 - [[self-and-self-consciousness]] — the minimal self
 - [[self-opacity]] — the self not met as an object
 - [[vertiginous-question]] — the question Anscombe's reading would deflate

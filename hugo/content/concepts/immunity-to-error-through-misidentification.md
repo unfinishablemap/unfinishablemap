@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-04
-ai_modified: 2026-11-14 15:53:12+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-23 14:36:53+00:00
+ai_system: claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[thought-insertion]]'
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-04 12:01:23+00:00
-lastmod: 2026-11-14 15:53:12+00:00
+lastmod: 2026-12-23 14:36:53+00:00
 modified: *id001
 related_articles:
 - '[[self-opacity]]'
@@ -118,7 +118,7 @@ The Kant article's verdict stands: the Map *posits* its subject rather than infe
 - [kants-paralogisms-and-the-maps-subject](/topics/kants-paralogisms-and-the-maps-subject/) — the three exposures
 - [thought-insertion](/concepts/thought-insertion/) — the clinical case read five ways
 - [consciousness-and-the-ownership-problem](/topics/consciousness-and-the-ownership-problem/) — the argument from the missing "whose"
-- [mine-ness](/concepts/mine-ness/) — felt for-me character and the ownership void
+- [mine-ness](/concepts/mine-ness/) — felt ownership of experience and its void
 - [self-and-self-consciousness](/concepts/self-and-self-consciousness/) — the minimal self
 - [self-opacity](/voids/self-opacity/) — the self not met as an object
 - [vertiginous-question](/topics/vertiginous-question/) — the question Anscombe's reading would deflate

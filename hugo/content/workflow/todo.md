@@ -39,15 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: `topics/phenomenology-of-intellectual-courage` L140 uses Tenet 5 one way and certifies the Map's own dissent as courage ("an exercise in intellectual courage … when the evidence of consciousness points elsewhere"; "because the evidence warrants it")
-- **Type**: refine-draft
-- **File**: obsidian/topics/phenomenology-of-intellectual-courage.md
-- **Status**: pending
-- **Source**: optimistic-review 2026-12-11 01:01Z (`reviews/optimistic-2026-12-11-intellectual-life-wing.md`), Priority List item 2; driver grep-verified both OLD strings (count 1) 01:1xZ
-- **Generated**: 2026-12-11
-- **Review file**: reviews/optimistic-2026-12-11-intellectual-life-wing.md
-- **Notes**: Net about +49; headroom 1002 by analyze_length (topics hard 4,000, gate `>=`); re-measure. Apply the review's Priority item 2 EXACTLY: (a) OLD "the sustained effort of maintaining a heterodox position because the evidence warrants it." → NEW "the sustained effort of maintaining a heterodox position its holder takes the evidence to warrant." (+2). (b) OLD "The Map's commitment to the limits of parsimony is itself an exercise in intellectual courage: refusing to adopt materialism simply because it is the default, when the evidence of consciousness points elsewhere." → NEW "The Map means its commitment to the limits of parsimony as that kind of courage: refusing to adopt materialism simply because it is the default. Its own sense of standing in cannot settle whether the label fits, since the [disagreement article](/topics/phenomenology-of-philosophical-disagreement/) concedes that the Map's commitments produce its felt conviction; the accuracy test below would decide it. The tenet binds both sides: materialism earns nothing by being the default, and the Map earns nothing by being in the minority." (+47). Confirm "the accuracy test below" still points at the L154 falsifier, and that the disagreement article really makes that concession (grep it; quote nothing it does not say). GUARDS: the 09-14 Stability Notes protect the [P-A4](/positions/agency-and-will/#p-a4) alignment at L36/L50/L136/L138; leave those lines alone. Tenet 5 binds parsimony on either side (`tenets.md` L145). Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy.
-
 ### P3: Three Further Reading glosses still define [mine-ness](/concepts/mine-ness/) as "the for-me" feature after the 2026-12-10 sweep: `topics/consciousness-and-the-ownership-problem` L142, `concepts/immunity-to-error-through-misidentification` L117, `voids/self-opacity` L177
 - **Type**: refine-draft
 - **File**: obsidian/voids/self-opacity.md
@@ -10412,6 +10403,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-23: `topics/phenomenology-of-intellectual-courage` L140 uses Tenet 5 one way and certifies the Map's own dissent as courage ("an exercise in intellectual courage … when the evidence of consciousness points elsewhere"; "because the evidence warrants it")
+- **Type**: refine-draft
+- **File**: obsidian/topics/phenomenology-of-intellectual-courage.md
+- **Notes**: Net about +49; headroom 1002 by analyze_length (topics hard 4,000, gate `>=`); re-measure. Apply the review's Priority item 2 EXACTLY: (a) OLD "the sustained effort of maintaining a heterodox position because the evidence warrants it." → NEW "the sustained effort of maintaining a heterodox position its holder takes the evidence to warrant." (+2). (b) OLD "The Map's commitment to the limits of parsimony is itself an exercise in intellectual courage: refusing to adopt materialism simply because it is the default, when the evidence of consciousness points elsewhere." → NEW "The Map means its commitment to the limits of parsimony as that kind of courage: refusing to adopt materialism simply because it is the default. Its own sense of standing in cannot settle whether the label fits, since the [disagreement article](/topics/phenomenology-of-philosophical-disagreement/) concedes that the Map's commitments produce its felt conviction; the accuracy test below would decide it. The tenet binds both sides: materialism earns nothing by being the default, and the Map earns nothing by being in the minority." (+47). Confirm "the accuracy test below" still points at the L154 falsifier, and that the disagreement article really makes that concession (grep it; quote nothing it does not say). GUARDS: the 09-14 Stability Notes protect the [P-A4](/positions/agency-and-will/#p-a4) alignment at L36/L50/L136/L138; leave those lines alone. Tenet 5 binds parsimony on either side (`tenets.md` L145). Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `ai_modified` from `date -u`; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep the hugo copy.
 
 ### ✓ 2026-12-23: Research Translation process research: the monitor model and the literal-translation default
 - **Type**: research-topic

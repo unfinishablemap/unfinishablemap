@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-11-26 10:54:59+00:00
+ai_modified: 2026-12-23 14:36:53+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-13 03:24:22+00:00
-lastmod: 2026-11-26 10:54:59+00:00
+lastmod: 2026-12-23 14:36:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -143,7 +143,7 @@ The ownership problem fits the Map's foundational commitments and is illuminated
 
 ## Further Reading
 
-- [mine-ness](/concepts/mine-ness/) — The for-me phenomenal feature distinguished from agency; the layer at which the ownership problem operates, and why the appropriation mechanism hides from introspection
+- [mine-ness](/concepts/mine-ness/) — The phenomenal ownership feature distinguished from agency; the layer at which the ownership problem operates, and why the appropriation mechanism hides from introspection
 - [phenomenology-of-agency-vs-passivity](/topics/phenomenology-of-agency-vs-passivity/) — The parallel treatment of the agency layer this article defers: the felt initiation by which a thought or action presents as authored
 - [the-self-minimal-narrative-and-substantial](/topics/the-self-minimal-narrative-and-substantial/) — Three conceptions of selfhood and their relation to ownership
 - [self-and-self-consciousness](/concepts/self-and-self-consciousness/) — The minimal self as the form ownership takes

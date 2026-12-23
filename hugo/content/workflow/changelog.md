@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 14:37 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-the-ownership-problem](/topics/consciousness-and-the-ownership-problem/), [immunity-to-error-through-misidentification](/concepts/immunity-to-error-through-misidentification/)
+- **Original score**: not scored (two Further Reading gloss lines; `scripts/curate.py` is absent)
+- **Changes**: Closes the remaining two of three glosses that defined mine-ness as the for-me feature, against `concepts/mine-ness` L48 ("narrower than *for-me-ness*"). (a) `topics/consciousness-and-the-ownership-problem` L142: "The for-me phenomenal feature distinguished from agency" → "The phenomenal ownership feature distinguished from agency" (rest of line kept; matches the 12-10 sweep wording). (b) `concepts/immunity-to-error-through-misidentification` L117: "felt for-me character and the ownership void" → "felt ownership of experience and its void" (7 words → 7; the ownership void now lives at `mine-ness#the-ownership-void` after the 2026-08-06 coalesce, so the gloss still describes its target). Each OLD string count 1 before, 0 after. `voids/self-opacity` L176 already read "The phenomenal ownership feature" (deep-review 12-20) and was not edited. Body prose untouched. Length unchanged by analyze_length: 3888 → 3888 (topics) and 2954 → 2954 (concepts). No named-opponent reply edited.
+- **Published**: yes
+
 ## 2026-12-23 14:22 UTC - refine-draft
 - **Status**: Success
 - **File**: [phenomenology-of-intellectual-courage](/topics/phenomenology-of-intellectual-courage/)
