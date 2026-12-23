@@ -225,8 +225,8 @@
   prompt_summary: Hostile-referee audit of predictive-construction-void
   target_filename: outer-review-2026-12-23-gemini-4-neon.md
   status: pending
-  collect_attempts: 0
-  last_attempt_at: null
+  collect_attempts: 1
+  last_attempt_at: '2026-12-23T04:52:38.187048+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing an article for
