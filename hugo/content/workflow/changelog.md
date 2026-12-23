@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 15:42:25+00:00
+ai_modified: 2026-12-23 15:56:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 15:42:25+00:00
+lastmod: 2026-12-23 15:56:50+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 15:56 UTC - apex-evolve
+- **Status**: Complete (targeted source catch-up, not a re-synthesis)
+- **Article**: [steelmanning-as-method](/apex/steelmanning-as-method/)
+- **Selection**: driver-constrained; 34 of 44 apex pages skipped for open File/Secondary tasks (both pages edited today among them); of the remaining ten this page had all 9 topic/concept/void link targets changed since its ai_modified 2026-09-28 (37 commits), ahead of pharmacological-dissociation-as-evidence (15 of 18, 26 commits, but 4,988 words) and ai-as-introspection-control (12 of 18, 4,986 words)
+- **Changed sources**: 17 of 22 linked pages (9 topic/concept/void, 4 apex, 3 project, tenets)
+- **Word count**: 4420 → 4630 (analyze_length; apex hard 5000, gate `>=`)
+- **Changes**: taxonomy-of-voids count fifteen → twenty-six with the suspended cumulative step; process-monism residue narrowed to kind versus degree; bridge regraded to its own "adds no weight beyond its parts"; six Map-internal quotations that returned zero matches in their quoted pages corrected (moral architecture x2, Bergson thesis, "Access to outputs", mental effort "functionalist", many-minds capitalisation); agency-void summary replaced with the void's symmetric result; many-minds "defeats" → "presses"; the dissociation exhibit's two in-framework bills and second claimed novelty restored; Tenet 5 no longer credited with a claim about coherence
+- **Review**: [apex-evolve-2026-12-23-steelmanning-as-method](/reviews/apex-evolve-2026-12-23-steelmanning-as-method/)
 
 ## 2026-12-23 15:42 UTC - check-tenets
 - **Status**: Warnings
