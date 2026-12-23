@@ -1,9 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 11:54:14+00:00
+ai_modified: 2026-12-23 12:24:06+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 12:23 UTC - coalesce
+- **Status**: Abandoned (no pair passed the screens; nothing merged, archived or edited)
+- **Section counts** (`count_section_files`): topics 370/370 (369 articles plus the `non-temporal-consciousness.refinement-log` sidecar), concepts 370/370, voids 124/125, positions 29/90.
+- **Pool**: 863 live articles after dropping the sidecar and the 3 section index pages. Edited since 2026-12-09T00:00Z: 245 dropped (618 left). Named on a File or Secondary line of an active task: 402 more dropped. Eligible: 216 (97 topics, 99 concepts, 20 voids).
+- **Length first** (`analyze_length`, hard threshold of the larger home section, gate `>=`): 29 of 23,220 eligible pairs fit. Same-section floors: topics 2,357 + 2,467 = 4,824 against 4,000 and voids 1,914 + 2,220 = 4,134 against 3,000, so neither section has a fitting pair; concepts 1,475 + 1,497 = 2,972 against 3,500 (20 fitting pairs, plus 9 cross-section). All 29 pair one of five short pages (`phenomenal-depth` 1,475, `status-of-content` 1,497, `the-agent-shaped-hole` 1,609, `transactional-interpretation-of-quantum-mechanics` 1,759, `bohm-implicate-order-and-active-information` 1,860) with an unrelated page. None of the 29 has a body link in either direction, and only one shares a cited work (`phenomenal-depth` + `topics/phenomenology-of-linguistic-failure`, Levine 1983, 3,995 against 4,000).
+- **Finding**: unchanged from 12-22. The pairs that fit share no argument, sources or role; the pairs that overlap (12-22: closest overshoot 552 words) cannot fit. Relief has to come from /archive, /condense or a cap raise.
+- **Link leads** (not installed; shared reference-list entries, zero mentions of the other slug on either page):
+  - `concepts/causal-exclusion-argument` and `concepts/trumping-preemption` share 7 cited works (Bennett 2003, Kim 1998, Kroedel 2015, Lowe 2003, Mills 1996, Saad 2025, Vaassen 2024). Carriers: exclusion L79 "only one cause operates over the preempted causal subset"; trumping L65 "The exclusion problem in its canonical Kimian form". Both pages have open tasks.
+  - `topics/psychedelics-and-the-filter-model` and `voids/edge-states-and-void-probes` share 10 (including Carhart-Harris 2012 and 2019, Huxley 1954, Katz 1978, Letheby 2021, Siegel 2024). Carriers: psychedelics L46 "expanded perception, heightened emotional depth, ego dissolution"; edge-states L86 "Psychedelics produce reported ego dissolution". The topics page has open tasks.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-23 11:54 UTC - refine-draft
 - **Status**: Success
