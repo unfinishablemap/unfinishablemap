@@ -5,6 +5,18 @@ ai_modified: 2026-12-23 13:08:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-23 13:35 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/learning-void]]
+- **Word count**: 2636 → 2873 (+237; voids hard threshold 3,000)
+- **Selection**: driver-selected (voids/ is outside the automatic pool); lens was number, condition and attribution fidelity. Eight sources previously read as abstracts were opened in full text (Brunmair & Richter as accepted manuscript, Roediger & Karpicke, Kornell et al. 2011, Kornell & Son, Kirk-Johnson et al., Koriat & Bjork 2005, Soderstrom & Bjork, Weissgerber et al.); six re-opened. Still abstract-only: Rhodes & Tauber 2011, Wang et al. 2020, Navarro-Báez et al. 2026. Unread: Xie et al. 2018.
+- **Critical issues addressed**: 3. (1) Conditions restored to four results: Roediger & Karpicke's confidence finding is one between-groups 7-point rating in Experiment 2 (4.8 against 4.0); Kornell et al. 2011 is online with immediate recall; Yan et al. Experiment 6 now carries its remainders (37% and 16% still favouring blocking), the 13% baseline, task conditions and the untested durability; Brunmair & Richter's word result carries k = 13, I² = 77% and the authors' caution. (2) "for word materials the learner who prefers blocking is on average correct" reworded to what the meta-analysis supports. (3) The lead no longer calls the entry an occluded limit: only the timing is a limit in a strict sense, the misjudgement is an ordinary, partly correctable bias, and the entry is kept as a case the catalogue can show to be ordinary.
+- **Medium issues addressed**: 3 (evidence-base reading list rewritten; unverifiable "neither literature cites the other" removed; Bidirectional sentence now states that the findings concern feelings as indicators and are silent on causal work, per P-A4).
+- **Enhancements made**: 2 (Do & Thomas 2023, independent non-student samples, judgement blind to the benefit without favouring blocking; Navarro-Báez et al. 2026, feedback failing to mend item-level illusions, abstract only). No quotation was found altered. Nineteen references checked at Crossref; orphan check clean both ways.
+- **Engagement modes**: no named opponent replied to.
+- **Sibling defects reported, not edited**: `research/voids-learning-void-2026-11-17` L191 ("the learner who prefers blocking is correct"), L226 ("Delayed judgements are accurate"), L158-162 and L281. No todo task minted; follow-ups listed in the review file.
+- **Output**: [[reviews/deep-review-2026-12-23-learning-void]]
+
 ## 2026-12-23 13:08 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/epistemic-emotions]]
