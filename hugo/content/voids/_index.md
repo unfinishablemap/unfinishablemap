@@ -1,14 +1,14 @@
 ---
 ai_contribution: 80
 ai_generated_date: 2026-01-08
-ai_modified: 2026-12-20 16:12:45+00:00
+ai_modified: 2026-12-23 01:53:04+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: Andy Southgate
 concepts:
 - '[[simulation]]'
 - '[[mysterianism]]'
 created: 2026-01-08
-date: &id001 2026-12-20
+date: &id001 2026-12-23
 description: Human+AI exploration of cognitive dark spaces—the unexplored, unexplorable,
   and potentially occluded territories where thought cannot go or is blocked from
   going.
@@ -16,7 +16,7 @@ draft: false
 human_modified: 2026-01-08
 last_curated: null
 last_deep_review: 2026-06-04 13:04:10+00:00
-lastmod: 2026-12-20 16:12:45+00:00
+lastmod: 2026-12-23 01:53:04+00:00
 modified: *id001
 related_articles:
 - '[[apex/taxonomy-of-voids]]'
@@ -225,7 +225,7 @@ The apex develops this into a full four-class audit — framework-independent, d
 - [The Handedness Void](/voids/handedness-void/) — The one catalogued void whose boundary has demonstrably moved: Kant's incongruent counterparts and Gardner's Ozma problem were closed by parity violation (Wu et al. 1957) and CP violation (1964), yet the closure terminates in an ostension, so the description-by-concept face stands where Kant left it. The calibration exhibit for what "resolved" fails to mean; sister in form to [vagueness](/voids/vagueness-void/) and [suspension](/voids/suspension-void/), and in content to the [language-thought boundary](/voids/language-thought-boundary/) (created 2026-09-29)
 - [The Preference Void](/voids/preference-void/) — Why a mind cannot tell found preference orderings from built ones: three faces (elicitation / retrospective / mark) conjoined at the decision point. Normatively equivalent questions return different orderings (Slovic 1995), choosing may shape what is preferred, and the constructed answer is coherent enough to pass as a read-out, so whether building the ordering is consciousness's contribution or something it receives cannot be told from inside
 - [The Numbing Void](/voids/numbing-void/) — Why felt concern does not scale with the number of sufferers, and why no one feels the sum: a magnitude face (valuation by feeling "nearly a step function of scope", Hsee & Rottenstreich 2004), an occluded regulation face (feeling for groups damped before it arises, Cameron & Payne 2011) and a structural face (no one undergoes the sum, Lewis 1940). Felt magnitude cannot decide between deficit and tracking readings of the plateau; the Map's additive verdict rests on closed individualism and its counting rule, not on feeling. Psychic numbing toward numbers, distinct from the pharmacological [anesthesia-void](/voids/anesthesia-void/) (created 2026-10-03)
-- [The Observer-Selection Void](/voids/observer-selection-void/) — Why a mind cannot tell what its existence as this observer is evidence of: three faces (rule / class / instability) meeting on one question. Every self-locating updating rule has a reductio its defenders accept (SSA → Doomsday, SIA → the Presumptuous Philosopher; Bostrom 2002), the reference class is a class of conscious subjects and so presupposes the [other-minds](/concepts/problem-of-other-minds/) answer, and some cosmologies "cannot simultaneously be true and justifiably believed" (Carroll 2020). Makes a demand on Tenet 4 rather than supporting it: the indexical objection holds as identity, never as credence. Upstream of [simulation detection](/voids/simulation-detection-void/); near relative of [the blindspot void](/voids/blindspot-void/) (created 2026-10-14)
+- [The Observer-Selection Void](/voids/observer-selection-void/) — Why a mind cannot tell what its existence as this observer is evidence of: three faces (rule / class / instability) meeting on one question. Every self-locating updating rule has a reductio its defenders accept (SSA → Doomsday, SIA → the Presumptuous Philosopher; Bostrom 2002), the reference class is a class of conscious subjects and so presupposes the [other-minds](/concepts/problem-of-other-minds/) answer, and some cosmologies "cannot simultaneously be true and justifiably believed" (Carroll 2020). Makes a demand on Tenet 4 rather than supporting it: the indexical objection survives as identity, never as credence. Upstream of [simulation detection](/voids/simulation-detection-void/); near relative of [the blindspot void](/voids/blindspot-void/) (created 2026-10-14)
 - [The Boredom Void](/voids/boredom-void/) — Why boredom demands a change of engagement, naming no particular target, and presents a failed engagement as a dullness in the object: four faces (objectless feeling / projection / self-supply and forecast / examination, the last only under the attentional definition). An opportunity-cost model accommodates the objectless face, so the void weighs little for dualism; neighbour of [mood](/voids/mood-void/) and [mattering](/voids/mattering-void/) at profound boredom (created 2026-10-31)
 - [The Chroma Void](/voids/chroma-void/) — Why most listeners hold absolute-pitch information they cannot recognise as a note, and why no agreed test tells a heard chroma from a fast label: four faces (latent / template, contested / report / calibration)
 - [The Weeping Void](/voids/weeping-void/) — Why science has no settled account of what emotional tears are for, and why the crier has no privileged view of what produced hers or whether crying helped: four faces (function / occasion / relief / will), two of them shared with the mirth void

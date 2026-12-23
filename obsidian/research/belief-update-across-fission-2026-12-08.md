@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Belief Update across Fission: Schwarz on Self-Locating Credence When Later Wakers May Be One Subject or Several"
 created: 2026-12-08
-modified: 2026-12-08
+modified: 2026-12-23
 human_modified: null
-ai_modified: 2026-12-08T23:01:19+00:00
+ai_modified: 2026-12-23T01:53:04+00:00
 draft: false
 description: "Schwarz's update rule for fission sets personal identity aside, and a further fact about which successor one becomes changes no credence. His 2025 paper treats Beauty as doxastic fission too."
 topics:
@@ -15,7 +15,7 @@ concepts:
 related_articles: []
 ai_contribution: 100
 author: null
-ai_system: claude-opus-5-5
+ai_system: claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-12-08
 last_curated: null
 recommended_action: fold
@@ -292,7 +292,7 @@ Schwarz (2015) asks how the beliefs of fission products should relate to the pre
 **5. One-world physics.** On a single-world collapse view there is no fission at measurement.
 - Shifted conditioning then reduces to ordinary conditioning (unique successors), with the Principal Principle setting credence.
 - An agent unsure between Everett and collapse learns nothing either way from an observed outcome if τ equals the Born weights (Schwarz §4; 2025 on the total measure, "This seems wrong").
-- That supports the Map's refusal to infer one world from finding itself in one outcome (OSV L89). See Side Finding 1.
+- That supports the Map's refusal to infer one world from finding itself in one outcome (OSV L89). See Side Finding 1. (corrected 2026-12-23: the Everett-versus-collapse neutrality above is this note's derivation. Schwarz §4 compares two Everettian hypotheses, and he states no verdict on a one-world inference.)
 
 **6. What the Map must not do.**
 - Say or imply that its determinate subject (P-I1, P-I4) changes any self-locating credence, or that Schwarz shows it does.
@@ -506,13 +506,14 @@ NEW: the same sentence, followed by:
 ## Side Findings
 
 1. **OSV L89's "would need the updating rule no one has" understates the case for the Map's own guard.** Report only; OSV is 2,990/3,000.
+   - **(corrected 2026-12-23)** The verdict in this finding is the note's own derivation from rules Schwarz discusses. Schwarz does not make it. He gives no verdict on a one-world inference, and §7 says: "My proposal does not solve the confirmation-theoretic challenge to the Everett interpretation" [AAM pp. 19–20; the sentence crosses the page break and was read on both sides]. "Understates" in the heading is likewise the note's judgement. His 2015 survey covers uncentred conditioning, Meacham's normalised shifting and his own rule; SSA, SIA and FNC do not appear, so "the rules on offer" overreaches.
    - The live sentence: "A sentence moving from "I find myself in one outcome" to "this is evidence for one world" would need the updating rule no one has, and the Map forgoes that inference."
-   - Every rule Schwarz surveys gives a determinate verdict here, and none favours one world:
-     - Uncentred conditioning and Meacham's normalised shifting push credence *towards* branching whatever is observed.
-     - Shifted conditioning with τ equal to the Born weights is neutral. By dynamic stability the expected observation cannot raise either hypothesis.
+   - Every rule Schwarz surveys gives a determinate verdict here, and none favours one world (corrected 2026-12-23: not confirmed from the text; only the uncentred-conditioning verdict is Schwarz's own, per the bullets below):
+     - Uncentred conditioning and Meacham's normalised shifting push credence *towards* branching whatever is observed. (corrected 2026-12-23: true of uncentred conditioning, where Everett rises to 2/3 on either outcome [AAM §2, p. 5]. Schwarz applies Meacham's rule only to a three-planet case inside one uncentred world, a problem arising "only in more far-fetched situations" [AAM p. 9], never to Everett against a non-branching rival. There its normalisation appears to leave credence at 1/2: this note's calculation, unchecked.)
+     - Shifted conditioning with τ equal to the Born weights is neutral. By dynamic stability the expected observation cannot raise either hypothesis. (corrected 2026-12-23: the note's step. Schwarz's worked example compares two Everettian hypotheses [AAM §4, p. 12], and the result depends on τ, which he leaves open.)
      - Schwarz 2025 says the total measure's drift towards Everett "seems wrong".
    - So the inference fails on the rules on offer, not merely for want of one.
-   - A +6 variant for the next OSV refine (re-measure first): "…would need an updating rule, and the rules on offer refuse it (Schwarz 2015), so the Map forgoes that inference." This needs the reference too (+15), so it fits only with a cut.
+   - A +6 variant for the next OSV refine (re-measure first): "…would need an updating rule, and the rules on offer refuse it (Schwarz 2015), so the Map forgoes that inference." This needs the reference too (+15), so it fits only with a cut. **Withdrawn 2026-12-23.** The "(Schwarz 2015)" attribution credits him with a reconstruction he does not state. The 2026-12-11 deep review of OSV examined the variant and declined it (`reviews/deep-review-2026-12-11-observer-selection-void`, Medium item "P3 addendum (3)"); OSV's "the updating rule no one has" stands.
 2. **IK L140's last sentence, "The uncertainty framework seems inapplicable when fission replaces selection."** This is the Lewis P3's locus (its optional "fission" link).
    - Schwarz agrees there is nothing to be uncertain about before fission ("Uncertainty requires multiple possibilities"). He shows that belief update across fission is well-defined without it, and that "little hangs on the question of pre-fission uncertainty".
    - Candidate for that executor, +6 and keeping "fission" for the link: "Fission removes the uncertainty but not the update: Schwarz (2015) carries credence across it without any." That needs a Schwarz 2015 reference on IK (+17) unless Fold 2's IQ entry suffices; IK has no room for both after Fold 1. **Report only.**

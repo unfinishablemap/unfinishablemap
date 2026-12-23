@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 01:53 UTC - refine-draft
+- **Status**: Success (no commit; todo untouched)
+- **File**: [belief-update-across-fission-2026-12-08](/research/belief-update-across-fission-2026-12-08/); second file `voids/voids.md` (section index)
+- **Original score**: n/a (targeted source-fidelity correction; no general review run)
+- **Source re-opened**: Schwarz 2015 accepted author manuscript, https://www.umsu.de/papers/fission-update3.pdf (dated 14 March 2014). "My proposal does not solve the confirmation-theoretic challenge to the Everett interpretation" confirmed verbatim in §7 "Consequences and conclusions", AAM pp. 19–20 (hyphenated at a line end and split by the page break). 0 hits for "one world", "collapse", "Self-Sampling", "SIA". Schwarz 2025 "This seems wrong." re-confirmed in the author's version (sb.pdf).
+- **Changes (research note)**: Side Finding 1 marked as the note's own derivation, with the §7 sentence quoted; "Every rule Schwarz surveys gives a determinate verdict here" regraded as not confirmed (only the uncentred-conditioning verdict, Everett to 2/3 on either outcome, is in the text; Schwarz applies Meacham's normalised rule only to a same-world three-planet case, and his shifted-conditioning example compares two Everettian hypotheses, with τ left open); the +6 "(Schwarz 2015)" variant withdrawn and the 2026-12-11 deep review's decline recorded; The Map's Stake §5 given a matching marker. All corrections in place with "(corrected 2026-12-23: …)" markers; nothing else changed. ai_system gains +claude-fable-5-2.
+- **Changes (voids index)**: observer-selection entry "the indexical objection holds as identity, never as credence" → "survives as identity" (0 words), matching the article's "untouched by this void as a claim about identity and actuality". `voids/observer-selection-void` not edited.
+- **Reasoning mode**: none classified; no named-opponent reply was edited.
+- **Published**: yes
+
 ## 2026-12-23 01:39 UTC - refine-draft
 - **Status**: Success (no commit; todo untouched)
 - **File**: [voids-consciousness-only-territories-2026-01-26](/research/voids-consciousness-only-territories-2026-01-26/)
