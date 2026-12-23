@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 09:50 UTC - research-topic
+- **Status**: Success
+- **Topic**: The logicians' case against Lucas–Penrose: Koellner's Reinhardt–Carlson results and Wrigley on autonomous progressions
+- **Output**: [logicians-case-against-lucas-penrose-2026-12-23](/research/logicians-case-against-lucas-penrose-2026-12-23/)
+- **Verdict**: `recommended_action: fold` (no article; topics and concepts at cap). Host `topics/self-reference-and-the-limits-of-physical-description` §"The Lucas-Penrose Route: A Cautionary Case": a 120-word paragraph plus four reference lines (host 3,575 of a 3,999 ceiling), optional 46-word Wrigley sentence.
+- **Sources consulted**: 22 (8 opened in full, 2 abstract-only, 12 metadata-only; Koellner 2018b, Koellner 2016 and the Wrigley 2022 article were not obtained in full)
+- **Refine leads recorded in the note**: `comparing-quantum-consciousness-mechanisms` L72 counts Penrose's Gödelian argument as support for Dualism; the host's L116 Chalmers gloss (consistency where Chalmers says knowledge of soundness); three minor wording leads.
+
 ## 2026-12-23 09:28 UTC - refine-draft
 - **Status**: Success
 - **File**: [voids-tacit-integration-void-2026-04-27](/research/voids-tacit-integration-void-2026-04-27/) (plus [gurwitsch-thematic-field-2026-10-26](/research/gurwitsch-thematic-field-2026-10-26/) and [phenomenal-output-causal-machinery-dissociation](/apex/phenomenal-output-causal-machinery-dissociation/))
