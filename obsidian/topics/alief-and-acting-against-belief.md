@@ -4,7 +4,7 @@ description: "Human+AI study of Gendler's alief and its rivals: acting on belief
 created: 2026-10-21
 modified: 2026-10-31
 human_modified:
-ai_modified: 2026-11-10T03:20:56+00:00
+ai_modified: 2026-12-23T14:51:30.801149+00:00
 draft: false
 topics:
   - "[[akrasia-and-weakness-of-will]]"
@@ -28,6 +28,11 @@ ai_system: claude-opus-5-5+claude-fable-5-1
 ai_generated_date: 2026-10-21
 last_curated:
 last_deep_review: 2026-10-21T00:52:46+00:00
+embedded_videos:
+  - id: xaG7oqdms-I
+    url: https://www.youtube-nocookie.com/embed/xaG7oqdms-I
+    embedded: 2026-12-23T14:51:30.801149+00:00
+    source: notebooklm/0223-01-alief-and-acting-against-belief
 ---
 
 Tamar Szabó Gendler (2008) coined **alief** for an associative, automatic and arational state that can steer behaviour against what a person believes. Her opening case is a visitor who believes the Grand Canyon Skywalk will hold yet feels vertigo on its glass floor; Hume's man in an iron cage likewise "cannot forbear trembling" though "he knows himself to be perfectly secure from falling". The Unfinishable Map's [[doxastic-voluntarism]] article speculates that if control over belief is ever felt as effort, the effort sits at the *back end*, in holding a belief's guidance in check. This article asks whether acting on belief against alief is that case.
@@ -35,6 +40,12 @@ Tamar Szabó Gendler (2008) coined **alief** for an associative, automatic and a
 The answer depends on how the states are classified, as [[#three-readings|the three readings]] (set out below) show. On Gendler's taxonomy the visitor who walks forward holds an *alief's* guidance in check, not a belief's. That is control over an affect-laden state, the kind Laura Soter's back-end voluntarism starts from, not an instance of back-end control over belief. Override counts as back-end control over belief only on the belief reading, where implicit attitudes are themselves beliefs (Mandelbaum 2016; Bendaña 2021). On Eric Schwitzgebel's reading, broad splits such as an implicit racist's are "in-between" believing, so they are neither. The skywalk is the one case every party agrees on: the belief that the floor will hold is there.
 
 What the article does not establish is that consciousness does the overriding. Dual-process psychology (Evans & Stanovich 2013) explains the vertigo, the override and when effort is felt with no experiential term, and Gendler herself inclines towards physicalism. The Map's speculation comes out coherent with this literature, not supported by it. The [[#noticing-condition|noticing condition]] (explained below) narrows it further: felt effort appears only where the conflict is noticed, and Gendler calls much associative interference "phenomenologically invisible".
+
+<details class="yt-embed" data-video-id="xaG7oqdms-I">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/xaG7oqdms-I">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Precipice Case {#the-precipice-case}
 

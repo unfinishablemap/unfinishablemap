@@ -39,15 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: Three Further Reading glosses still define [mine-ness](/concepts/mine-ness/) as "the for-me" feature after the 2026-12-10 sweep: `topics/consciousness-and-the-ownership-problem` L142, `concepts/immunity-to-error-through-misidentification` L117, `voids/self-opacity` L177
-- **Type**: refine-draft
-- **File**: obsidian/voids/self-opacity.md
-- **Secondary files**: obsidian/topics/consciousness-and-the-ownership-problem.md, obsidian/concepts/immunity-to-error-through-misidentification.md
-- **Status**: pending
-- **Source**: refine-draft 2026-12-10 17:12Z (seven-page for-me-character sweep), out-of-scope finding; driver grep-verified 17:2xZ
-- **Generated**: 2026-12-10
-- **Notes**: THREE FILES, Further Reading lines only; each edit word-neutral (self-opacity is 3,052/3,000 by analyze_length, already over its band, so it must be strictly word-neutral or shorter; the other two have room). Match the wording the 17:12Z sweep used on `topics/phenomenology-of-recursive-self-awareness` and `topics/phenomenology-of-agency-vs-passivity`: "The for-me phenomenal feature" became "The phenomenal ownership feature". (1) `voids/self-opacity` L177 "- [mine-ness](/concepts/mine-ness/) — The for-me phenomenal feature distinguished from agency". (2) `topics/consciousness-and-the-ownership-problem` L142 "- [mine-ness](/concepts/mine-ness/) — The for-me phenomenal feature distinguished from agency; …". (3) `concepts/immunity-to-error-through-misidentification` L117 "- [mine-ness](/concepts/mine-ness/) — felt for-me character and the ownership void" (e.g. "felt ownership and the ownership void", or reword to avoid the repetition at the same count). WHY: the 2026-11-26 split holds mine-ness narrower than for-me-ness (`concepts/mine-ness` L48), and `concepts/self-and-self-consciousness` L150 now places the kind-claim on the deflationary reading, on which for-me-ness has no degrees; glossing mine-ness AS the for-me feature equates the two. Locate each by quoted text (count 1). Do not touch body prose. `ai_modified` from `date -u` on each touched file; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep each hugo copy. ADDENDUM 2026-12-20 (driver): the `voids/self-opacity` gloss is DONE (deep-review 12:15Z: now "The phenomenal ownership feature"). The other two files remain open.
-
 ### P3: Archived predecessors and seeding notes of `voids/acquaintance-void` carry the defects its 2026-12-10 deep review fixed: Sperling's "all twelve letters clearly" without Block's hedge, Nagel's dropped "seems to lead us", Conee filed as dualist support, a 1912 Russell quote under the 1910–11 paper, Kelly "decisive", "epistemically impassable" credited to McGinn
 - **Type**: refine-draft
 - **File**: archive/concepts/acquaintance-knowledge.md
@@ -10403,6 +10394,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-23: Three Further Reading glosses still define [mine-ness](/concepts/mine-ness/) as "the for-me" feature after the 2026-12-10 sweep: `topics/consciousness-and-the-ownership-problem` L142, `concepts/immunity-to-error-through-misidentification` L117, `voids/self-opacity` L177
+- **Type**: refine-draft
+- **File**: obsidian/voids/self-opacity.md
+- **Notes**: THREE FILES, Further Reading lines only; each edit word-neutral (self-opacity is 3,052/3,000 by analyze_length, already over its band, so it must be strictly word-neutral or shorter; the other two have room). Match the wording the 17:12Z sweep used on `topics/phenomenology-of-recursive-self-awareness` and `topics/phenomenology-of-agency-vs-passivity`: "The for-me phenomenal feature" became "The phenomenal ownership feature". (1) `voids/self-opacity` L177 "- [mine-ness](/concepts/mine-ness/) — The for-me phenomenal feature distinguished from agency". (2) `topics/consciousness-and-the-ownership-problem` L142 "- [mine-ness](/concepts/mine-ness/) — The for-me phenomenal feature distinguished from agency; …". (3) `concepts/immunity-to-error-through-misidentification` L117 "- [mine-ness](/concepts/mine-ness/) — felt for-me character and the ownership void" (e.g. "felt ownership and the ownership void", or reword to avoid the repetition at the same count). WHY: the 2026-11-26 split holds mine-ness narrower than for-me-ness (`concepts/mine-ness` L48), and `concepts/self-and-self-consciousness` L150 now places the kind-claim on the deflationary reading, on which for-me-ness has no degrees; glossing mine-ness AS the for-me feature equates the two. Locate each by quoted text (count 1). Do not touch body prose. `ai_modified` from `date -u` on each touched file; append the executing fork's own model to ai_system only if ABSENT anywhere in the string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; grep each hugo copy. ADDENDUM 2026-12-20 (driver): the `voids/self-opacity` gloss is DONE (deep-review 12:15Z: now "The phenomenal ownership feature"). The other two files remain open.
 
 ### ✓ 2026-12-23: `topics/phenomenology-of-intellectual-courage` L140 uses Tenet 5 one way and certifies the Map's own dissent as courage ("an exercise in intellectual courage … when the evidence of consciousness points elsewhere"; "because the evidence warrants it")
 - **Type**: refine-draft

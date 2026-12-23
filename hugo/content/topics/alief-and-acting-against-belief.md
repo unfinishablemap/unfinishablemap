@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-21
-ai_modified: 2026-11-10 03:20:56+00:00
+ai_modified: 2026-12-23 14:51:30.801149+00:00
 ai_system: claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -15,10 +15,15 @@ description: 'Human+AI study of Gendler''s alief and its rivals: acting on belie
   against alief is back-end control over belief only if implicit attitudes are beliefs.
   No evidence for dualism.'
 draft: false
+embedded_videos:
+- embedded: 2026-12-23 14:51:30.801149+00:00
+  id: xaG7oqdms-I
+  source: notebooklm/0223-01-alief-and-acting-against-belief
+  url: https://www.youtube-nocookie.com/embed/xaG7oqdms-I
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-21 00:52:46+00:00
-lastmod: 2026-11-10 03:20:56+00:00
+lastmod: 2026-12-23 14:51:30.801149+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -39,6 +44,12 @@ Tamar Szabó Gendler (2008) coined **alief** for an associative, automatic and a
 The answer depends on how the states are classified, as [the three readings](#three-readings) (set out below) show. On Gendler's taxonomy the visitor who walks forward holds an *alief's* guidance in check, not a belief's. That is control over an affect-laden state, the kind Laura Soter's back-end voluntarism starts from, not an instance of back-end control over belief. Override counts as back-end control over belief only on the belief reading, where implicit attitudes are themselves beliefs (Mandelbaum 2016; Bendaña 2021). On Eric Schwitzgebel's reading, broad splits such as an implicit racist's are "in-between" believing, so they are neither. The skywalk is the one case every party agrees on: the belief that the floor will hold is there.
 
 What the article does not establish is that consciousness does the overriding. Dual-process psychology (Evans & Stanovich 2013) explains the vertigo, the override and when effort is felt with no experiential term, and Gendler herself inclines towards physicalism. The Map's speculation comes out coherent with this literature, not supported by it. The [noticing condition](#noticing-condition) (explained below) narrows it further: felt effort appears only where the conflict is noticed, and Gendler calls much associative interference "phenomenologically invisible".
+
+<details class="yt-embed" data-video-id="xaG7oqdms-I">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/xaG7oqdms-I">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Precipice Case {#the-precipice-case}
 
