@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-23T08:08:01.563557'
+ai_modified: '2026-12-23T08:08:39+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -24,9 +24,10 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 <!-- HIGHLIGHTS_START -->
 ### 2026-12-23: Five Levels of “I Think You Think”? Studies Disagree
 
-On classic tasks, tracking “I believe that you suppose that I…” stalls near five levels. Later studies dispute that both ways: at least seven on redesigned tasks; 17% and 15% correct at level five on revised ones. All concern other minds; the step to self-reflection is our inf...
+On classic tasks, “I believe that you suppose that I…” stalls near five levels. Later studies dispute it both ways: at least seven on redesigned tasks; 17% and 15% correct at level five on revised ones. All concern other minds; the step to self-reflection is our inference.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2135648715046043693  
 **Link**: [[recursion-void]]
 
 ---

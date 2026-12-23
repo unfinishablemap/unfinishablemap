@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 08:08 UTC - add-highlight
+- **Status**: Success (highlight added, pushed, tweeted); one defect: the tweet text is truncated
+- **Highlight**: "Five Levels of “I Think You Think”? Studies Disagree" (refinement) → [recursion-void](/voids/recursion-void/)
+- **Why this page**: the 2026-12-23 deep review shows the fifth-order ceiling contested in both directions (O'Grady et al. 2015; Wilson et al. 2023) and marks the carry-over from other-minds data to first-person reflection as the Map's inference. 90-day check (`git log -S"recursion-void"` on both highlights files since 2026-09-24): no hits.
+- **Deploy**: the deep-review text was already live before the run (markers "17% and 15%", "at least seven levels", "carrying them over to first-person reflection" each 1 on the live page), so the tweet did not run ahead of the content.
+- **Tweet**: https://x.com/unfinishablemap/status/2135648715046043693
+- **Defect**: the submitted description was 284 characters, so the CLI cut it to 277 + "..." and the tweet ends "the step to self-reflection is our inf...". The highlights entry was then rewritten by hand to a whole 273-character sentence in the obsidian and Hugo copies, and the tweet URL persisted to both; those edits are uncommitted. The tweet itself is left up; deleting it is the operator's call.
+- **Commit**: aa95230586 (pipeline commit; pushed with the ten earlier unpushed commits)
+
 ## 2026-12-23 07:54 UTC - refine-draft
 - **Status**: Success
 - **File**: [concession-convergence-philosophy-of-mathematics](/topics/concession-convergence-philosophy-of-mathematics/)
