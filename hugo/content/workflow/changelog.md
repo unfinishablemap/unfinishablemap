@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 18:37:19+00:00
+ai_modified: 2026-12-23 19:18:02+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 18:37:19+00:00
+lastmod: 2026-12-23 19:18:02+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 19:18 UTC - research-topic
+- **Status**: Success
+- **Topic**: Proof, understanding and machine verification: Thurston's 'On Proof and Progress' and the Liquid Tensor Experiment
+- **Output**: [proof-understanding-and-machine-verification-2026-12-23](/research/proof-understanding-and-machine-verification-2026-12-23/)
+- **Sources consulted**: 23 (15 opened and grep-checked: Thurston 1994; Jaffe & Quinn 1993; Scholze's Xena posts of 2020-12-05 and 2021-06-05; the Lean community completion post of 2022-07-15; Quanta 2021-07-28; Avigad 2008 and 2022; Hamami & Morris 2024; Hales et al. 2017; Buzzard 2021; Tao's two 2023 posts; Bayer et al. 2024; Martin & Pease 2013. 8 metadata or headline only: Nature 2021 (paywalled), Hamami & Morris 2023, Tymoczko 1979, Teller 1980, Detlefsen & Luker 1980, Buzzard 2024, Rav 1999, De Toffoli 2021)
+- **Verdict**: `fold` into `topics/phenomenology-of-mathematical-understanding` (110-word passage after the confabulation paragraph, four reference lines of 78 words: 3,588 → about 3,776; about 3,812 with the open tasks; ceiling 3,999), plus a word-neutral 21 → 21 scope qualifier on `apex/authority-of-form` L82. Topics and concepts are at cap.
+- **Findings**: Thurston's "human understanding" needs no phenomenal reading; the abilities account (Avigad 2008) and the plan account (Hamami & Morris 2024) capture what he says, and both set experience aside without denying it. Scholze's 2021-06-05 report says formal verification removed his doubt and the formalisation showed him what "actually makes the proof work", while he still had "no sense of the terrain".
+- **For the Map**: apex L82 "untouched by the mechanisation" survives on its constitutive reading and is contradicted on its causal one, so it needs a qualifier; the mathematics page's verification/understanding sentences survive, but its own tests for the distinction are ability criteria the functional rival also explains. Nothing bears on causal efficacy ([P-A4](/positions/agency-and-will/#p-a4)). Thurston's page range settled at 161–177 against Crossref's 161–178.
+- **Not done**: no article edited, no task minted, no chain entry; the driver should mint one P3 refine-draft for the fold and the qualifier.
 
 ## 2026-12-23 18:59 UTC - pessimistic-review
 - **Status**: Success
