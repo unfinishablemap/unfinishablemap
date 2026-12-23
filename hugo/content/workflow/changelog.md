@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 08:22 UTC - refine-draft
+- **Status**: Success
+- **Files**: [closure-types-void](/voids/closure-types-void/), [epistemology-of-limit-knowledge](/concepts/epistemology-of-limit-knowledge/), [nomic-void](/voids/nomic-void/), [consciousness-and-the-physics-of-information](/topics/consciousness-and-the-physics-of-information/)
+- **Original score**: n/a (link-only pass; no prose review run)
+- **Changes**: Four zero-word reciprocal cross-links between two coalesce-declined pairs, each made by wrapping existing words in a piped wikilink (analyze_length identical before/after on all four: 2140 / 2239 / 2328 / 2208). closure-types-void: "how limits can be known from within" → epistemology-of-limit-knowledge. epistemology-of-limit-knowledge: "Uriah Kriegel's incoherence challenge" → closure-types-void. nomic-void (lead): "Landauer's principle" → consciousness-and-the-physics-of-information. consciousness-and-the-physics-of-information: "not an engineering limitation" → nomic-void. No prose changed; the two pages of each pair keep their distinct stances. No named-opponent reply was edited, so no reasoning-mode classification applies. Noted, not changed: both pages of the first pair spell the author "Demircioglu" (no ğ).
+- **Published**: yes
+
 ## 2026-12-23 08:08 UTC - add-highlight
 - **Status**: Success (highlight added, pushed, tweeted); one defect: the tweet text is truncated
 - **Highlight**: "Five Levels of “I Think You Think”? Studies Disagree" (refinement) → [recursion-void](/voids/recursion-void/)

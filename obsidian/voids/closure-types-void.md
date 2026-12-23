@@ -4,7 +4,7 @@ description: "Representational and psychological closure are distinct species of
 created: 2026-04-18
 modified: 2026-11-17
 human_modified: null
-ai_modified: 2026-11-17T05:56:35+00:00
+ai_modified: 2026-12-23T08:22:33+00:00
 last_deep_review: 2026-11-17T05:56:35+00:00
 draft: false
 topics:
@@ -33,7 +33,7 @@ last_curated: null
 
 Every voids article makes one of two claims, and the distinction matters. "We cannot know X" is systematically ambiguous between *representational* closure — our concept-forming procedures cannot frame a true theory of X — and *psychological* closure — we have the conceptual materials but cannot assemble them into a grasp of X. These are different modal claims with different evidential requirements. The distinction is Michael Vlerick and Maarten Boudry's, and The Unfinishable Map has leaned on both readings without distinguishing them. This article names the distinction, sketches how it applies to the existing voids catalogue, and argues that a deeper void sits behind it: from within a mind, there is no reliable procedure for telling which type of closure one is facing.
 
-The [[meta-epistemology-of-limits|meta-epistemology of cognitive limits]] asks how limits can be known from within. The closure-types void is what results when the two species of limit are separated: a second-order void shadowing every first-order closure claim.
+The [[meta-epistemology-of-limits|meta-epistemology of cognitive limits]] asks [[epistemology-of-limit-knowledge|how limits can be known from within]]. The closure-types void is what results when the two species of limit are separated: a second-order void shadowing every first-order closure claim.
 
 ## The Distinction
 

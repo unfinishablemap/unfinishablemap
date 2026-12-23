@@ -4,7 +4,7 @@ description: "If information is physically fundamental, consciousness may sit at
 created: 2026-02-15
 modified: 2026-03-17
 human_modified:
-ai_modified: 2026-10-12T13:40:45+00:00
+ai_modified: 2026-12-23T08:22:33+00:00
 last_deep_review: 2026-08-02T09:13:38+00:00
 draft: false
 topics:
@@ -30,7 +30,7 @@ related_articles:
   - "[[metaphysics-of-information-under-dualism]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-02-15
 last_curated:
 ---
@@ -41,7 +41,7 @@ Physics has undergone a quiet revolution: from Landauer's demonstration that era
 
 Three developments—of varying epistemic status—transformed information from a practical tool into a candidate for physical bedrock.
 
-**Landauer's principle** (1961) established that information is physical. Rolf Landauer showed that erasing one bit of information necessarily dissipates at least *kT* ln 2 of energy as heat, where *k* is Boltzmann's constant and *T* is temperature. This is not an engineering limitation—it is a thermodynamic law. Information processing has irreducible physical costs. If information were merely abstract—a pattern we impose on matter—there would be no reason for its erasure to generate entropy. Landauer's principle means that the universe keeps accounts in bits.
+**Landauer's principle** (1961) established that information is physical. Rolf Landauer showed that erasing one bit of information necessarily dissipates at least *kT* ln 2 of energy as heat, where *k* is Boltzmann's constant and *T* is temperature. This is [[nomic-void|not an engineering limitation]]—it is a thermodynamic law. Information processing has irreducible physical costs. If information were merely abstract—a pattern we impose on matter—there would be no reason for its erasure to generate entropy. Landauer's principle means that the universe keeps accounts in bits.
 
 **Wheeler's [[wheelers-participatory-universe-and-it-from-bit|"it from bit"]]** (1990) went further. John Archibald Wheeler proposed that "every it—every particle, every field of force, even the spacetime continuum itself—derives its function, its meaning, its very existence entirely—even if in some contexts indirectly—from the apparatus-elicited answers to yes or no questions, binary choices, bits." Wheeler's proposal was speculative—a working hypothesis, not established physics—but it was grounded in concrete results. The delayed-choice experiment shows that what kind of phenomenon occurs depends on what measurement the experimenter chooses to perform: the physical fact is shaped by the informational act. As Wheeler had put it in "Law Without Law" (1983): "No elementary phenomenon is a phenomenon until it is a registered (observed) phenomenon." Here "observation" means physical interaction that produces a record, not necessarily conscious observation—though the question of what ultimately constitutes an observation remains open (see [[quantum-measurement-and-consciousness|the measurement problem]]).
 

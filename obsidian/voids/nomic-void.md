@@ -4,7 +4,7 @@ description: "Human+AI exploration of the limits physical law sets on any physic
 created: 2026-02-06
 modified: 2026-11-18
 human_modified:
-ai_modified: 2026-11-18T17:26:13+00:00
+ai_modified: 2026-12-23T08:22:33+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -31,7 +31,7 @@ last_curated:
 last_deep_review: 2026-11-18T17:26:13+00:00
 ---
 
-The [[formal-cognitive-limits|computational void]] constrains what any algorithm can determine. The [[embodiment-cognitive-limits|embodiment void]] constrains what bodied minds can think. But beneath both lies a deeper stratum: the laws of physics themselves limit what kinds of physical substrates can exist and what physical processes those substrates can perform. Bremermann's limit puts the capacity of any closed information-processing system at no more than *mc*²/*h* bits per second, about 1.36 × 10⁵⁰ per kilogram (Bremermann 1967). Landauer's principle sets a thermodynamic floor on the cost of erasing information at a given temperature. The Bekenstein bound limits the entropy, and so the information, that a bounded system of given energy can hold (Bekenstein 1981). These are nomological constraints—consequences of physical law rather than engineering hurdles awaiting better technology. The bounds themselves say how much and how fast a physical system can process; they name no thought as out of reach. The nomic void is the Map's extrapolation from them: the conjectured territory of thoughts that no physical mind operating under our physics can reach. Whether consciousness itself, if non-physical, faces the same limits is a separate and speculative question the Map's [[tenets#^dualism|dualism]] must confront.
+The [[formal-cognitive-limits|computational void]] constrains what any algorithm can determine. The [[embodiment-cognitive-limits|embodiment void]] constrains what bodied minds can think. But beneath both lies a deeper stratum: the laws of physics themselves limit what kinds of physical substrates can exist and what physical processes those substrates can perform. Bremermann's limit puts the capacity of any closed information-processing system at no more than *mc*²/*h* bits per second, about 1.36 × 10⁵⁰ per kilogram (Bremermann 1967). [[consciousness-and-the-physics-of-information|Landauer's principle]] sets a thermodynamic floor on the cost of erasing information at a given temperature. The Bekenstein bound limits the entropy, and so the information, that a bounded system of given energy can hold (Bekenstein 1981). These are nomological constraints—consequences of physical law rather than engineering hurdles awaiting better technology. The bounds themselves say how much and how fast a physical system can process; they name no thought as out of reach. The nomic void is the Map's extrapolation from them: the conjectured territory of thoughts that no physical mind operating under our physics can reach. Whether consciousness itself, if non-physical, faces the same limits is a separate and speculative question the Map's [[tenets#^dualism|dualism]] must confront.
 
 ## Layers of Nomic Constraint
 
