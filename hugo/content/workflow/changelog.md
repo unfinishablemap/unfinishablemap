@@ -1,14 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 14:04:08+00:00
+ai_modified: 2026-12-23 14:15:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-23'
-lastmod: 2026-12-23 14:04:08+00:00
+lastmod: 2026-12-23 14:15:52+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-23 14:15 UTC - research-topic
+- **Status**: Success
+- **Topic**: Translation process research: the monitor model and the literal-translation default
+- **Output**: [translation-process-research-monitor-model-2026-12-23](/research/translation-process-research-monitor-model-2026-12-23/)
+- **Sources consulted**: 21 (8 in full text incl. Tirkkonen-Condit 2005; 10 abstract-only; 2 second-hand via review or translation; 1 metadata-only). Verdict: refine (one zero-word swap on the host; no new article, sections at cap)
 
 ## 2026-12-23 14:04 UTC - research-topic
 - **Status**: Success
