@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 04:23 UTC - refine-draft
+- **Status**: Success (no commit)
+- **File**: [concession-convergence-philosophy-of-mathematics](/topics/concession-convergence-philosophy-of-mathematics/)
+- **Task**: P3 "Fold the Field reliability-challenge finding" (research note `research/fields-reliability-challenge-and-the-dualist-knower-2026-11-29`, fold plan for the second host)
+- **Changes**: (1) New `### What the Convergence Does Not Show` (255 words) at the end of "Why This Convergence Matters": Field's reliability challenge binds a dualist knower as much as a physical one, so structuralism's access concession is a debt every realist shares and whatever weight the convergence carries rests on the understanding gap. Six quoted strings (Field 1989 pp. 25, 26, 231, 28 x2; Hart 1991 p. 101 x2), all [verified-raw] in the note's ledger and re-grepped today in the archive.org Field text and the *Crítica* PDF (count 1 each). Departures from the note's draft: "writing as a sympathiser of dualism" replaced by Hart's own verified words "dualism seems the natural metaphysics"; "in the other direction" (no referent on this page) replaced by a description of Hart's antinomy, hedged as a suggestion (his text says "may underlie"); "as the platonist conceives them" restored before the p. 231 quote; "the replies that do meet him" lowered to "the replies on offer … remain contested"; "evidential weight" hedged to "whatever evidential weight" to stay consistent with `concepts/concession-convergence` as narrowed 2026-12-22. (2) Summary of `topics/consciousness-and-mathematics` corrected: "is how the epistemic access works, not a" → "constitutes the understanding itself and is not a" (word-neutral; follows that page's lead "is not decorative but constitutes the understanding"). (3) References: Field (1989) and Hart (1991, *Crítica* 23(68), 87–103, DOI confirmed at Crossref) added as entries 10–11; Map self-citations renumbered 12–13.
+- **Engagement classification**: no named-opponent reply; Field's challenge is conceded as binding on the Map (boundary honestly marked, no refutation claimed).
+- **Not touched**: the Lucas–Penrose critics list and the "physicalist theories—IIT, GWT, HOT" sentence (each owned by an open task).
+- **Length**: 2,715 → 2,997 by `analyze_length` (topics soft 3,000, hard 4,000).
+- **Published**: yes
+
 ## 2026-12-23 03:57 UTC - outer-review
 - **Status**: Success (no commit)
 - **Reviewer**: ChatGPT 6.3 Astra (Extra High effort)

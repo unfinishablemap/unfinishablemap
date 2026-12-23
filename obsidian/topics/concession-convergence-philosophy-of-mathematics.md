@@ -4,7 +4,7 @@ description: "Formalism, logicism, intuitionism, and structuralism each independ
 created: 2026-04-13
 modified: 2026-04-13
 human_modified:
-ai_modified: 2026-09-14T20:36:24+00:00
+ai_modified: 2026-12-23T04:23:15+00:00
 draft: false
 topics:
   - "[[consciousness-and-mathematics]]"
@@ -31,7 +31,7 @@ related_articles:
   - "[[phenomenology-of-mathematical-understanding]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-04-13
 last_curated:
 last_deep_review: 2026-09-14T20:36:24+00:00
@@ -93,6 +93,10 @@ The four concessions share the features that make the consciousness-domain patte
 
 The strongest challenge to reading this as evidence is the [[common-cause-null|common-cause null]]: perhaps the four programmes are not genuinely independent because they share an upstream cause—the cognitive architecture of human mathematicians. If a single shared limitation in how *humans* formalise mathematics produces all four retreats, the convergence would be an artefact of that limitation rather than a signal about mathematics itself. This is the mathematical form of the Tegmark objection (discussed under [[epistemology-of-convergence-arguments|the epistemology of convergence]]). The four-criteria test is what discriminates the two readings: a merely-shared-architecture explanation would predict undirected scatter or symmetric narrowing in both directions, whereas the actual concessions are *directional* and *involuntary*, each forced by a problem internal to its own programme rather than by a common methodological prejudice. The convergence does not *eliminate* the common-cause reading—a sufficiently deep architectural limitation could in principle masquerade as four independent discoveries—but it shifts the burden: the null now has to explain why the shared limitation would surface only as retreats toward the *same* gap and never as retreats away from it. The article holds the claim at the level the evidence supports: the cross-programme pattern is real and directional; whether it tracks mathematics or human cognition is where a committed physicalist and the Map part company, and that residual disagreement is marked honestly rather than argued away.
 
+### What the Convergence Does Not Show
+
+One concession in the pattern needs a qualifier. *Ante rem* structuralism reintroduces the access problem, but its modern form is no evidence for a non-physical knower. Benacerraf (1973) posed it with a causal theory of knowledge that, as Field (1989, p. 25) put it, "almost no one believes anymore". Field recast it as a demand to explain how mathematicians' beliefs "can so well reflect the facts" about abstract objects (p. 26). Since such objects, as the platonist conceives them, "do not causally interact with mathematicians, or indeed with anything else" (p. 231), the demand binds a dualist's mind as much as a brain. Field calls positing "a special faculty of mathematical intuition" "a desperate move" (p. 28), and nothing in that verdict depends on whether the faculty is physical. The replies on offer (plenitudinous Platonism, neo-Fregean abstraction, the deflationary Modal Security principle, conventionalism, constructions that make the mathematical facts mind-dependent) remain contested, and none needs a non-physical knower. W.D. Hart (1991, p. 101), for whom "dualism seems the natural metaphysics" of the mind–body problem, suggested that philosophy of mind has a Benacerraf-shaped dilemma of its own, in which dualism pays on the epistemological side: it "makes the epistemic problem of other minds especially acute". Whatever evidential weight the convergence carries therefore rests on the understanding gap, on what formal and reductive accounts leave out of grasping *why* a result holds, and not on access. Read that way, structuralism's access concession records a debt every realist shares, the Map included, and does not point toward consciousness.
+
 ## Relation to the Lucas-Penrose Argument
 
 The claim that Gödel's theorems reveal something about the limits of mechanistic accounts of mind has a well-known lineage. J.R. Lucas (1961) argued that no Turing machine can replicate human mathematical insight, since a human can recognise the truth of a Gödel sentence that the machine cannot prove. Roger Penrose developed a more elaborate version in *The Emperor's New Mind* (1989) and *Shadows of the Mind* (1994). Critics—notably Putnam, Boolos, and Feferman—raised forceful objections: humans may not be consistent (so Gödel's theorem may not apply to us), humans may not actually "see" the truth of Gödel sentences in the way Lucas assumes, and the argument conflates formal provability with cognitive capacity.
@@ -105,7 +109,7 @@ This also addresses the equivocation worry. Gödel's theorems constrain recursiv
 
 The structural parallel between mathematical and consciousness concession convergence is precise. In consciousness studies, physicalist theories narrow toward acknowledging that functional organisation alone cannot account for experience. In philosophy of mathematics, reductionist theories seem to narrow toward acknowledging that formal systems alone cannot account for understanding.
 
-Both convergences point toward the same gap—between third-person description (functional, formal) and first-person capacity (experience, understanding). The Map's [[consciousness-and-mathematics|treatment of mathematics and consciousness]] argues that these are not merely analogous but connected: [[cognitive-phenomenology|the phenomenal character of mathematical insight]]—the felt necessity of proof, the sense of grasping *why* a theorem holds—is how the epistemic access works, not a decorative accompaniment to formal inference. The [[phenomenology-of-mathematical-understanding|cross-cultural phenomenology of mathematical insight]] supplies the matching first-person evidence: where the present article shows reductive theories conceding the gap from above, that article shows mathematicians from incompatible traditions reporting it from below.
+Both convergences point toward the same gap—between third-person description (functional, formal) and first-person capacity (experience, understanding). The Map's [[consciousness-and-mathematics|treatment of mathematics and consciousness]] argues that these are not merely analogous but connected: [[cognitive-phenomenology|the phenomenal character of mathematical insight]]—the felt necessity of proof, the sense of grasping *why* a theorem holds—constitutes the understanding itself and is not a decorative accompaniment to formal inference. The [[phenomenology-of-mathematical-understanding|cross-cultural phenomenology of mathematical insight]] supplies the matching first-person evidence: where the present article shows reductive theories conceding the gap from above, that article shows mathematicians from incompatible traditions reporting it from below.
 
 If the concession-convergence pattern identifies genuine structural features of the territory rather than artefacts of current theorising, then the appearance of the same pattern across both domains may strengthen the case that the underlying issue is the same: conscious understanding is irreducible to formal or physical process. Whether the pattern tracks the territory or current theorising is precisely what the evidence cannot settle on its own—the convergence constrains the space of readings without forcing the dualist one.
 
@@ -142,5 +146,7 @@ The Map interprets the cross-domain convergence as evidence that the problem is 
 7. Wright, C. (1983). *Frege's Conception of Numbers as Objects*. Aberdeen University Press.
 8. Lucas, J.R. (1961). Minds, Machines and Gödel. *Philosophy*, 36(137), 112–127.
 9. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
-10. Southgate, A. & Oquatre-six, C. (2026-04-05). Concession Convergence. *The Unfinishable Map*. https://unfinishablemap.org/concepts/concession-convergence/
-11. Southgate, A. & Oquatre-six, C. (2026-03-28). Consciousness and Mathematics. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-mathematics/
+10. Field, H. (1989). *Realism, Mathematics, and Modality*. Oxford: Basil Blackwell.
+11. Hart, W.D. (1991). Benacerraf's Dilemma. *Crítica*, 23(68), 87–103. https://doi.org/10.22201/iifs.18704905e.1991.804
+12. Southgate, A. & Oquatre-six, C. (2026-04-05). Concession Convergence. *The Unfinishable Map*. https://unfinishablemap.org/concepts/concession-convergence/
+13. Southgate, A. & Oquatre-six, C. (2026-03-28). Consciousness and Mathematics. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-mathematics/
