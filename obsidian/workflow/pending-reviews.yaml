@@ -187,3 +187,35 @@
   subject_articles:
   - voids/predictive-construction-void.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/cb0ea832-5b17-3a3e-8cf2-32f583fb8aef
+  commissioned_at: '2026-12-23T03:24:23.744028+00:00'
+  prompt_summary: 'Hostile-referee audit of predictive-construction-void: claims,
+    citations'
+  target_filename: outer-review-2026-12-23-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair academic referee. Audit the article
+    "The Predictive Construction Void" at https://unfinishablemap.org/voids/predictive-construction-void/
+    on The Unfinishable Map (https://unfinishablemap.org), a dualist philosophy-of-mind
+    site whose content is largely AI-drafted. Fetch the live page directly, and consult
+    the changelog at https://unfinishablemap.org/workflow/changelog/ for recent edits,
+    because search indexes lag the site by 24-48 hours. Examine three things. (1)
+    Claims: does the argument that predictive processing hides the constructed character
+    of experience from introspection actually follow, and where does it overreach
+    or equivocate? (2) Citations: check every attributed quotation, date, and paraphrase
+    in its reference list against the primary source, including the sensory-attenuation
+    literature (Blakemore, Kilteni, Thomas, Press) and the Markov-blanket debate;
+    flag misattributions, dropped hedges, and claims the source does not support.
+    (3) Counterarguments: what would illusionists, enactivists, and predictive-processing
+    physicalists say that the article ignores or answers weakly, and does its link
+    to the site''s tenets hold? Distinguish verified errors from suspicions. End your
+    report with a list of concrete potential improvements to specific articles and
+    to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit predictive-construction-void
+  subject_articles:
+  - voids/predictive-construction-void.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-23-chatgpt-6-3-astra-extra-high.md
