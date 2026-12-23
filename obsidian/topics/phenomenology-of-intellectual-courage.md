@@ -4,7 +4,7 @@ description: "Holding unpopular positions feels like something specific—a tens
 created: 2026-02-17
 modified: 2026-02-21
 human_modified:
-ai_modified: 2026-09-14T11:06:00+00:00
+ai_modified: 2026-12-23T14:22:04+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -27,7 +27,7 @@ related_articles:
   - "[[reasons-responsiveness]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-02-17
 last_curated:
 last_deep_review: 2026-09-14T11:06:00+00:00
@@ -137,7 +137,7 @@ The Unfinishable Map's [[tenets]] connect to intellectual courage at multiple po
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]].** If intellectual courage is what it feels like — a thinker resisting social pressure in response to evidence — then consciousness is influencing physical events (speech acts, written arguments, maintained commitments) against the direction that conformity pressure alone would push. But the claim that the courageous thinker's neurons fire differently than they would have if social conditioning alone determined the outcome is what Tenet 3 *asserts*; it is not something the phenomenology can *verify*. [[positions/agency-and-will|P-A4]] states the limit: no agent can certify its own causal efficacy by introspection, because every such check is performed by the faculty whose causal status is in question — and the felt effort of standing in is exactly such a check, as the [[agency-void]] catalogues. The Map accordingly holds bidirectional interaction as a metaphysical commitment supported by self-stultification and indirect evidence, not as a directly introspectible datum. What the phenomenology of courage contributes is the indirect kind: a first-person report of effort against pressure that the conformity literature corroborates from the third person, together with the accuracy falsifier below — if dissent tracked truth no better than conformity, the reading of courage as reasons-responsiveness would lose its footing.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]].** Intellectual courage is directly relevant because the Map itself requires it. Defending dualism in a broadly materialist intellectual culture demands the very phenomenology this article describes — the weight of dissent, the temptation of capitulation, the sustained effort of maintaining a heterodox position because the evidence warrants it. The Map's commitment to the limits of parsimony is itself an exercise in intellectual courage: refusing to adopt materialism simply because it is the default, when the evidence of consciousness points elsewhere.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]].** Intellectual courage is directly relevant because the Map itself requires it. Defending dualism in a broadly materialist intellectual culture demands the very phenomenology this article describes — the weight of dissent, the temptation of capitulation, the sustained effort of maintaining a heterodox position its holder takes the evidence to warrant. The Map means its commitment to the limits of parsimony as that kind of courage: refusing to adopt materialism simply because it is the default. Its own sense of standing in cannot settle whether the label fits, since the [[phenomenology-of-philosophical-disagreement|disagreement article]] concedes that the Map's commitments produce its felt conviction; the accuracy test below would decide it. The tenet binds both sides: materialism earns nothing by being the default, and the Map earns nothing by being in the minority.
 
 **[[tenets#^no-many-worlds|No Many Worlds]].** The honest tension with MWI is indexical. Intellectual courage is an achievement of *this* thinker, and under many-worlds every branch contains a version who capitulated and a version who held firm; "I held firm" lacks a natural referent when "I" names an ever-branching bundle. Within each branch, however, the effort is felt as singular and sustained, so the phenomenology cannot by itself decide against branching. The Map's rejection of MWI rests on the indexical commitments defended in [[tenets|the tenets]]; what that rejection preserves is that the achievement attaches to a non-branching subject.
 

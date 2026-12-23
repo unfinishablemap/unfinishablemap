@@ -5,6 +5,13 @@ ai_modified: 2026-12-23 14:15:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-23 14:22 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/phenomenology-of-intellectual-courage]]
+- **Original score**: not scored (targeted two-sentence fix from `reviews/optimistic-2026-12-11-intellectual-life-wing.md` Priority 2)
+- **Changes**: Occam's Razor Has Limits paragraph (L140). (a) "a heterodox position because the evidence warrants it" → "a heterodox position its holder takes the evidence to warrant" — the paragraph no longer certifies the dissenter's evidence from inside. (b) The closing sentence no longer names the Map's own dissent as courage "when the evidence of consciousness points elsewhere"; it now says the Map *means* its commitment as that kind of courage, that its own sense of standing in cannot settle whether the label fits (linking the disagreement article's concession, L110 there: the Map's commitments "produce the felt conviction that dualism is correct"), that the accuracy test under "What Would Challenge This View?" would decide it, and that Tenet 5 binds both sides. Checks: both OLD strings count 1 before; falsifier paragraph present (L154, below the edit, untouched); concession grade in source is "produce", so "produce" kept. P-A4 lines L36/L50/L136/L138 untouched. Length 2997 → 3046 by analyze_length (topics hard 4000; soft 3000 now passed by 46). No named-opponent reply edited; no mode classification needed.
+- **Published**: yes
+
 ## 2026-12-23 14:15 UTC - research-topic
 - **Status**: Success
 - **Topic**: Translation process research: the monitor model and the literal-translation default
