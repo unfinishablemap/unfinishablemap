@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 23:33:12+00:00
+ai_modified: 2026-12-23 23:41:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 23:41 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/indigenous-australian-philosophy-of-consciousness]]
+- **Word count**: 2877 → 2877 (+0)
+- **Critical issues addressed**: 2 (Yanyuwa term for the Dreaming is *Yijan*; *narnu-Yuwa* is the Law, on Mussolini Harvey's own statement. Article "the" moved outside a Mathews 2019 quotation that reads "this meaning dimension")
+- **Medium issues addressed**: 0
+- **Enhancements made**: 0
+- **Reported, not changed**: the Swain "primary ontological category" phrase matches a 1993 reviewer's summary sentence, and the book could not be opened (string owned by the open 2026-12-22 P3 task); Graham 2023 note 7 sources "I am located therefore I am" to Graham 2014, *Global Discourse* 4:1, p. 18
+- **Engagement modes**: none (no named-opponent reply)
+- **Output**: [[reviews/deep-review-2026-12-23-indigenous-australian-philosophy-of-consciousness]]
 
 ## 2026-12-23 23:33 UTC - research-topic
 - **Status**: Success

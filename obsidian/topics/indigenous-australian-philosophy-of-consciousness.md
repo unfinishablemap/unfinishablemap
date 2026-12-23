@@ -4,7 +4,7 @@ description: "Aboriginal thought answers 'I think therefore I am' with 'I am loc
 created: 2026-07-06
 modified: 2026-07-06
 human_modified:
-ai_modified: 2026-12-22T18:40:14+00:00
+ai_modified: 2026-12-23T23:40:38+00:00
 draft: false
 topics:
   - "[[the-hard-problem-in-non-western-philosophy]]"
@@ -27,7 +27,7 @@ author:
 ai_system: claude-opus-4-8+claude-fable-5-2
 ai_generated_date: 2026-07-06
 last_curated:
-last_deep_review: 2026-07-18T09:29:33+00:00
+last_deep_review: 2026-12-23T23:40:38+00:00
 ---
 
 Where Descartes located the self in the act of thinking — *cogito ergo sum* — Aboriginal Australian thought locates it in Country. The Aboriginal philosopher Mary Graham puts the contrast exactly: "There is no Aboriginal equivalent to the Cartesian notion of 'I think therefore I am' but, if there were, it would be — 'I am located therefore I am.'" This is not a minor variation on the Western starting point. It relocates the ground of selfhood from an inner thinking substance to a web of relations with land, kin, and ancestors. Consciousness, on this account, is the achievement of a being who is placed, rather than the fortress of a private interior.
@@ -48,7 +48,7 @@ One structural feature deserves emphasis because it resists Western taxonomy. Gr
 
 ## The Dreaming as an Ordering of Reality {#the-dreaming}
 
-The Dreaming — rendered variously as *Tjukurrpa* in the Western Desert, *narnu-Yuwa* among the Yanyuwa, and by many other Country-specific names — is the tradition's central metaphysical category. The single most important point for a reader approaching it philosophically is that it is not a creation myth set in the past. The anthropologist W.E.H. Stanner, who introduced the term "everywhen," insisted that "One cannot 'fix' The Dreaming *in* time: it was, and is, everywhen."
+The Dreaming — rendered variously as *Tjukurrpa* in the Western Desert, *Yijan* among the Yanyuwa, and by many other Country-specific names — is the tradition's central metaphysical category. The single most important point for a reader approaching it philosophically is that it is not a creation myth set in the past. The anthropologist W.E.H. Stanner, who introduced the term "everywhen," insisted that "One cannot 'fix' The Dreaming *in* time: it was, and is, everywhen."
 
 Stanner characterised the Dreaming as at once "a kind of narrative of things that once happened; a kind of charter of things that still happen; and a kind of *logos* or principle of order transcending everything significant for Aboriginal man." It is simultaneously story, law, and ordering principle — an abiding structure immanent in the world rather than a chronicle of origins. The generative events of the Dreaming are not over; they underwrite the present.
 
@@ -62,7 +62,7 @@ One equation must be explicitly refused. Despite the English word "Dreaming," th
 
 The sharpest philosophical bridge — and the sharpest point of divergence for the Map — comes from the Australian environmental philosopher Freya Mathews, who reads Aboriginal thought as a form of [[panpsychism]]. In her "living cosmos panpsychism," Mathews writes that "in Australian Aboriginal thought, mind is, as it is in living-cosmos panpsychism, primordial; human consciousness is just a single mode of this universally distributed and diversely embodied mind." On this reading, mind is not paradigmatically human with other things ranked by resemblance; mind is everywhere, and the human case is one instance among many.
 
-Mathews glosses the Dreaming as "the meaning dimension that inheres in the manifest or empirical world," with the particular *Dreamings* being the stories that translate those meanings into human language. She quotes the Yanyuwa man Mussolini Harvey (via the anthropologist Deborah Bird Rose): "The Dreamings are our ancestors, no matter if they are fish, birds, men, women, animals, wind or rain... All things in our country have Law, they have ceremony and song." Rose, writing on the philosopher Val Plumwood's philosophical animism, reports Plumwood's understanding that Aboriginal Australians "always live within a world that is buzzing with multitudes of sentient beings, only a very few of whom are human" (Rose 2013). Mathews names the reciprocal engagement between self and a responsive world "ontopoetics" — a "poetic order" of meaning that, in her words, "will exceed the causal order but in no way contradict it."
+Mathews glosses the Dreaming as the "meaning dimension that inheres in the manifest or empirical world," with the particular *Dreamings* being the stories that translate those meanings into human language. She quotes the Yanyuwa man Mussolini Harvey (via the anthropologist Deborah Bird Rose): "The Dreamings are our ancestors, no matter if they are fish, birds, men, women, animals, wind or rain... All things in our country have Law, they have ceremony and song." Rose, writing on the philosopher Val Plumwood's philosophical animism, reports Plumwood's understanding that Aboriginal Australians "always live within a world that is buzzing with multitudes of sentient beings, only a very few of whom are human" (Rose 2013). Mathews names the reciprocal engagement between self and a responsive world "ontopoetics" — a "poetic order" of meaning that, in her words, "will exceed the causal order but in no way contradict it."
 
 This is the tradition's most direct contact with the Map's own anti-physicalism, and also its most instructive contrast. Mathews and Rose are describing a world in which innerness or sentience is intrinsic to matter and universally distributed. That is panpsychism (or its animist neighbour), not the Map's [[interactionist-dualism|interactionist dualism]]. The Map holds that consciousness is irreducible to matter *and* that it is not a ubiquitous intrinsic property of all matter — it faces the [[panpsychisms-combination-problem|combination problem]] as a decisive difficulty for the panpsychist route. Aboriginal thought as Mathews reads it is therefore a *foil* that sharpens what the Map's dualism does and does not claim, not a confirmation of it. The convergence is real at the level of "mind is not produced by dead matter"; the divergence is real at the level of "mind is everywhere versus mind is irreducible but not ubiquitous."
 
