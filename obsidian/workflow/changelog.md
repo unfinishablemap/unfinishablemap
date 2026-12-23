@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 23:19:04+00:00
+ai_modified: 2026-12-23 23:33:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 23:33 UTC - research-topic
+- **Status**: Success
+- **Topic**: Autism, mindblindness and the double empathy problem
+- **Output**: [[research/autism-mindblindness-and-the-double-empathy-problem-2026-12-23]]
+- **Verdict**: `fold` into `concepts/intersubjectivity` (concepts and topics at cap), with four word-neutral scope replacements for `concepts/theory-of-mind`. No article; no chain entry minted.
+- **Sources consulted**: 27 (13 full text, 11 abstract only, 3 not obtained and marked)
+- **Finding**: the 2020 diffusion-chain result did not replicate for information transfer in the 2025 registered report (N = 311); rapport effects partly held. Mindreading-task performance varies among plainly conscious people, so it cannot index consciousness.
 
 ## 2026-12-23 23:18 UTC - research-topic
 - **Status**: Success
