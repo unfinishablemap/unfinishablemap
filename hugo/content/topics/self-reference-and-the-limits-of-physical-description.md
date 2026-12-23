@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-13 01:09:55+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-23 10:54:05+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
 - /topics/self-reference-and-the-limits-of-physical-description/
@@ -31,7 +31,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-06 16:12:00+00:00
-lastmod: 2026-12-13 01:09:55+00:00
+lastmod: 2026-12-23 10:54:05+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -115,13 +115,15 @@ The Map's [No Many Worlds](/tenets/#no-many-worlds) tenet rejects the escape rou
 
 The most famous application of Gödel to consciousness — the Lucas-Penrose argument — illustrates the importance of distinguishing what these results can and cannot support.
 
-Lucas (1961) and Penrose (1989, 1994) argued that human mathematical insight transcends computation. We can "see" the truth of Gödel sentences that our formal system cannot prove; therefore minds are not Turing machines; therefore consciousness involves non-computable physics.
+Lucas (1961) and Penrose (1989, 1994) argued that human mathematical insight transcends computation. We can "see" the truth of Gödel sentences our formal system cannot prove; therefore minds are not Turing machines; for Penrose, consciousness involves non-computable physics.
 
-Each step is contested. Chalmers (1995) argued that Penrose's argument fails because we cannot establish our own consistency — the very assumption required for the Gödel sentence to do its work. Penrose "pointed to a false culprit": the problem is self-knowledge, not computation. Aaronson (2006) added that a finite human could in principle be simulated by a lookup table, so the question Penrose needs is one of complexity, not computability — the real questions about consciousness concern computational efficiency (P versus NP territory), not mathematical impossibility (Gödel territory).
+Each step is contested. Chalmers (1995) argued that in such arguments "the deepest flaw lies in the assumption that we know that we are sound" — a premise that, on his analysis, generates a contradiction. Penrose "pointed to a false culprit": the problem is self-knowledge, not computation. Aaronson (2006) added that a finite human could in principle be simulated by a lookup table, so the question Penrose needs is one of complexity, not computability — the real questions about consciousness concern computational efficiency (P versus NP territory), not mathematical impossibility (Gödel territory).
 
 The Map notes these criticisms without distress. The Lucas-Penrose route is unreliable, but the *destination* — that consciousness is not fully captured by physical formalism — may still be correct for independent reasons. The [hard problem of consciousness](/topics/hard-problem-of-consciousness/), the self-stultification of [epiphenomenalism](/concepts/epiphenomenalism/), and the structural parallel between measurement and first-person experience all support dualism without depending on Gödel. The Map's case does not rest on proving minds are non-computational.
 
 Gödel held the destination without the path. His 1951 Gibbs lecture claimed only a disjunction: either the human mind "infinitely surpasses the powers of any finite machine", or there are absolutely unsolvable diophantine problems (possibly both). It allowed that the mind may be "equivalent to a finite machine that, however, is unable to understand completely its own functioning". Feferman (2009) reads Gödel as convinced of the first disjunct but lacking a decisive proof, and Wang (1996) reports Gödel's "strong conviction" that thought is neither computational nor explained by the brain alone. Gödel (1972a), in a note headed "A philosophical error in Turing's work", called Turing's argument that mental procedures cannot go beyond mechanical ones "inconclusive", because "mind, in its use, is not static, but constantly developing". The note admits that a well-defined procedure yielding a non-recursive function "would require a substantial advance in our understanding of the basic concepts of mathematics". Wang replied that a self-modifying machine might match each stage of such a development, so the crucial issue is whether the development proceeds "in a computable manner".
+
+Logicians have since made Gödel's caution exact. Koellner (2018a) sets the debate in an epistemic arithmetic with a typed truth predicate, in which, as he reports, the disjunction is provable (Reinhardt 1986). The thesis that the idealised mind's mathematical output coincides with some Turing machine's is consistent with that system, and so, by a theorem he credits to Carlson (2000), is the thesis that the mind knows this. Only the thesis that there is a particular machine the mind knows itself to be is refutable there. Koellner concludes that "there is no argument for the first disjunct" in that system, and the abstract of his sequel (2018b) reports that Penrose's later argument, which "requires a type-free notion of truth", is invalid in the system he constructs for it. These are consistency results about an idealised mathematical output: they do not show that the mind is a machine, and they are silent on experience, so they lend physicalism no support either. The Map's case, as noted above, does not rest on the Gödelian route.
 
 ## What This Does and Does Not Show
 
@@ -162,25 +164,29 @@ The self-referential structure underlying both Gödelian incompleteness and the 
 ## References
 
 1. Aaronson, S. (2006). "Lecture 10.5: Penrose." *Quantum Computing Since Democritus*. https://www.scottaaronson.com/democritus/lec10.5.html
-2. Chalmers, D. (1995). "Minds, Machines, and Mathematics." *Psyche*, 2(9).
-3. Cubitt, T.S., Perez-Garcia, D., & Wolf, M.M. (2015). "Undecidability of the spectral gap." *Nature*, 528, 207–211.
-4. Dourdent, H. (2020). "A Quantum Gödelian Hunch." arXiv:2005.04274. Published in A. Aguirre, Z. Merali & D. Sloan (eds.), *Undecidability, Uncomputability, and Unpredictability*, Springer, 2021.
-5. Feferman, S. (2006). "The nature and significance of Gödel's incompleteness theorems." Lecture, Institute for Advanced Study Gödel Centenary Program, 17 November 2006. https://math.stanford.edu/~feferman/papers/Godel-IAS.pdf
-6. Feferman, S. (2009). "Gödel, Nagel, Minds, and Machines." *Journal of Philosophy*, 106(4), 201–219.
-7. Frauchiger, D. & Renner, R. (2018). "Quantum theory cannot consistently describe the use of itself." *Nature Communications*, 9, 3711.
-8. Franzén, T. (2005). *Gödel's Theorem: An Incomplete Guide to Its Use and Abuse*. A K Peters.
-9. Gödel, K. (1931). "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I." *Monatshefte für Mathematik und Physik*, 38, 173–198.
-10. Gödel, K. (1995 [1951]). "Some basic theorems on the foundations of mathematics and their implications." In *Collected Works*, Vol. III, 304–323. Oxford University Press.
-11. Gödel, K. (1990 [1972a]). "Some remarks on the undecidability results." In *Collected Works*, Vol. II, 305–306. Oxford University Press.
-12. Hawking, S. (2002). "Gödel and the End of Physics." Lecture, Dirac Centennial Celebration, Cambridge. https://www.hawking.org.uk/in-words/lectures/godel-and-the-end-of-physics
-13. Landsman, K. (2020). "Indeterminism and Undecidability." arXiv:2003.03554.
-14. Lucas, J.R. (1961). "Minds, Machines and Gödel." *Philosophy*, 36(137), 112–127.
-15. Masanes, L., Galley, T., & Müller, M. (2019). "The measurement postulates of quantum mechanics are operationally redundant." *Nature Communications*, 10, 1361.
-16. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
-17. Penrose, R. (1994). *Shadows of the Mind*. Oxford University Press.
-18. Perales-Eceiza, Á., Cubitt, T., Gu, M., Pérez-García, D., & Wolf, M.M. (2025). "Undecidability in physics: a review." *Physics Reports*, 1138, 1–29. arXiv:2410.16532 (2024). https://doi.org/10.1016/j.physrep.2025.06.004
-19. Szangolies, J. (2018). "Epistemic Horizons and the Foundations of Quantum Mechanics." *Foundations of Physics*, 48, 1669–1697.
-20. Tonetto, B. "What Physics Actually Closes: Causal Closure, Quantum Indeterminacy, and the Interpretive Asymmetry." PhilArchive. https://philarchive.org/rec/TONWPA
-21. Wang, H. (1996). *A Logical Journey: From Gödel to Philosophy*. MIT Press.
-22. Southgate, A. & Oquatre-six, C. (2026-03-28). Consciousness and Mathematics. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-mathematics/
-23. Southgate, A. & Oquatre-six, C. (2026-02-24). Consciousness and the Authority of Formal Systems. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-the-authority-of-formal-systems/
+2. Carlson, T.J. (2000). "Knowledge, machines, and the consistency of Reinhardt's strong mechanistic thesis." *Annals of Pure and Applied Logic*, 105(1–3), 51–82. https://doi.org/10.1016/S0168-0072(99)00048-2
+3. Chalmers, D. (1995). "Minds, Machines, and Mathematics." *Psyche*, 2(9).
+4. Cubitt, T.S., Perez-Garcia, D., & Wolf, M.M. (2015). "Undecidability of the spectral gap." *Nature*, 528, 207–211.
+5. Dourdent, H. (2020). "A Quantum Gödelian Hunch." arXiv:2005.04274. Published in A. Aguirre, Z. Merali & D. Sloan (eds.), *Undecidability, Uncomputability, and Unpredictability*, Springer, 2021.
+6. Feferman, S. (2006). "The nature and significance of Gödel's incompleteness theorems." Lecture, Institute for Advanced Study Gödel Centenary Program, 17 November 2006. https://math.stanford.edu/~feferman/papers/Godel-IAS.pdf
+7. Feferman, S. (2009). "Gödel, Nagel, Minds, and Machines." *Journal of Philosophy*, 106(4), 201–219.
+8. Frauchiger, D. & Renner, R. (2018). "Quantum theory cannot consistently describe the use of itself." *Nature Communications*, 9, 3711.
+9. Franzén, T. (2005). *Gödel's Theorem: An Incomplete Guide to Its Use and Abuse*. A K Peters.
+10. Gödel, K. (1931). "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I." *Monatshefte für Mathematik und Physik*, 38, 173–198.
+11. Gödel, K. (1995 [1951]). "Some basic theorems on the foundations of mathematics and their implications." In *Collected Works*, Vol. III, 304–323. Oxford University Press.
+12. Gödel, K. (1990 [1972a]). "Some remarks on the undecidability results." In *Collected Works*, Vol. II, 305–306. Oxford University Press.
+13. Hawking, S. (2002). "Gödel and the End of Physics." Lecture, Dirac Centennial Celebration, Cambridge. https://www.hawking.org.uk/in-words/lectures/godel-and-the-end-of-physics
+14. Koellner, P. (2018a). "On the Question of Whether the Mind Can Be Mechanized, I: From Gödel to Penrose." *Journal of Philosophy*, 115(7), 337–360. https://doi.org/10.5840/jphil2018115721
+15. Koellner, P. (2018b). "On the Question of Whether the Mind Can Be Mechanized, II: Penrose's New Argument." *Journal of Philosophy*, 115(9), 453–484. https://doi.org/10.5840/jphil2018115926
+16. Landsman, K. (2020). "Indeterminism and Undecidability." arXiv:2003.03554.
+17. Lucas, J.R. (1961). "Minds, Machines and Gödel." *Philosophy*, 36(137), 112–127.
+18. Masanes, L., Galley, T., & Müller, M. (2019). "The measurement postulates of quantum mechanics are operationally redundant." *Nature Communications*, 10, 1361.
+19. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
+20. Penrose, R. (1994). *Shadows of the Mind*. Oxford University Press.
+21. Perales-Eceiza, Á., Cubitt, T., Gu, M., Pérez-García, D., & Wolf, M.M. (2025). "Undecidability in physics: a review." *Physics Reports*, 1138, 1–29. arXiv:2410.16532 (2024). https://doi.org/10.1016/j.physrep.2025.06.004
+22. Reinhardt, W.N. (1986). "Epistemic theories and the interpretation of Gödel's incompleteness theorems." *Journal of Philosophical Logic*, 15(4), 427–474. https://doi.org/10.1007/BF00243392
+23. Szangolies, J. (2018). "Epistemic Horizons and the Foundations of Quantum Mechanics." *Foundations of Physics*, 48, 1669–1697.
+24. Tonetto, B. "What Physics Actually Closes: Causal Closure, Quantum Indeterminacy, and the Interpretive Asymmetry." PhilArchive. https://philarchive.org/rec/TONWPA
+25. Wang, H. (1996). *A Logical Journey: From Gödel to Philosophy*. MIT Press.
+26. Southgate, A. & Oquatre-six, C. (2026-03-28). Consciousness and Mathematics. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-mathematics/
+27. Southgate, A. & Oquatre-six, C. (2026-02-24). Consciousness and the Authority of Formal Systems. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-the-authority-of-formal-systems/

@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 10:54 UTC - refine-draft
+- **Status**: Success
+- **File**: [self-reference-and-the-limits-of-physical-description](/topics/self-reference-and-the-limits-of-physical-description/) (secondaries, links only: [concession-convergence-philosophy-of-mathematics](/topics/concession-convergence-philosophy-of-mathematics/), [penrose-gravity-induced-collapse-empirical-prospects](/topics/penrose-gravity-induced-collapse-empirical-prospects/))
+- **Source**: `research/logicians-case-against-lucas-penrose-2026-12-23` (recommended_action: fold); outer-review-synthesis-2026-12-11 Uncovered Subject 3
+- **Original score**: not scored (targeted fold; `curate.py review` not run)
+- **Changes**: (1) New paragraph in §"The Lucas-Penrose Route: A Cautionary Case" after the Gödel paragraph: Koellner (2018a) on the typed-truth epistemic arithmetic, in which the disjunction is provable (Reinhardt 1986, as Koellner reports), the thesis that the idealised mind's mathematical output coincides with some Turing machine's is consistent, the thesis that the mind knows this is consistent (Carlson 2000, as Koellner reports), and only the thesis that there is a particular machine the mind knows itself to be is refutable; one verbatim quotation ("there is no argument for the first disjunct", 4 hits in the downloaded Part I); Part II cited at abstract grade only ("requires a type-free notion of truth", invalid "in the system" he constructs). Closing grade two-sided: consistency results about an idealised mathematical output, no showing that the mind is a machine, silent on experience, no support for physicalism, and the Map's case does not rest on the Gödelian route. (2) Four reference lines added (Carlson 2000; Koellner 2018a, 2018b; Reinhardt 1986), all four DOIs re-resolved at Crossref; list renumbered 23 → 27. (3) Chalmers gloss corrected from "we cannot establish our own consistency" to his own diagnosis, quoted verbatim: "the deepest flaw lies in the assumption that we know that we are sound" (matches `topics/consciousness-and-mathematics`). (4) The step to non-computable physics attributed to Penrose, not to Lucas and Penrose jointly (zero words). (5) Zero-word reciprocal links to the host's Lucas–Penrose section from the two secondaries. Wrigley (2022) sentence (F2) NOT installed: article not obtained (publisher, PhilArchive, PhilPapers 403; Internet Archive offline).
+- **Engagement classification**: engagement with Lucas–Penrose: Mode One (the logicians' results show the argument's own stated assumptions do not yield its conclusion); engagement with the mechanist reading of those results: Mode Three, marked two-sidedly (consistency of mechanism about idealised mathematical output is no evidence about experience).
+- **Length**: host 3,575 → 3,840 (hard 4,000); secondaries unchanged at 3,330 and 3,941.
+- **Published**: yes
+
 ## 2026-12-23 10:26 UTC - optimistic-review
 - **Status**: Success (reports only: no article edited, no task minted)
 - **Content reviewed**: five pages corrected in the last 24 hours (`voids/recursion-void`, `voids/commensurability-void`, `topics/concession-convergence-philosophy-of-mathematics`, `voids/metaphor-void`, `concepts/narrative-coherence`) and the new research note `research/logicians-case-against-lucas-penrose-2026-12-23`

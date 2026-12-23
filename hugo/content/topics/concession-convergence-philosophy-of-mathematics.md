@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-13
-ai_modified: 2026-12-23 07:53:45+00:00
+ai_modified: 2026-12-23 10:54:05+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-14 20:36:24+00:00
-lastmod: 2026-12-23 07:53:45+00:00
+lastmod: 2026-12-23 10:54:05+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -107,7 +107,7 @@ Whatever evidential weight the convergence carries therefore rests on the unders
 
 ## Relation to the Lucas-Penrose Argument
 
-The claim that Gödel's theorems reveal something about the limits of mechanistic accounts of mind has a well-known lineage. J.R. Lucas (1961) argued that no Turing machine can replicate human mathematical insight, since a human can recognise the truth of a Gödel sentence that the machine cannot prove. Roger Penrose developed a more elaborate version in *The Emperor's New Mind* (1989) and *Shadows of the Mind* (1994). Critics—notably Putnam, Boolos, and Feferman—raised forceful objections: humans may not be consistent (so Gödel's theorem may not apply to us), humans may not actually "see" the truth of Gödel sentences in the way Lucas assumes, and the argument conflates formal provability with cognitive capacity.
+The claim that Gödel's theorems reveal something about the limits of mechanistic accounts of mind has a well-known lineage. J.R. Lucas (1961) argued that no Turing machine can replicate human mathematical insight, since a human can recognise the truth of a Gödel sentence that the machine cannot prove. Roger Penrose developed a more elaborate version in *The Emperor's New Mind* (1989) and *Shadows of the Mind* (1994). Critics—notably Putnam, Boolos, and Feferman—[raised forceful objections](/topics/self-reference-and-the-limits-of-physical-description/#the-lucas-penrose-route-a-cautionary-case): humans may not be consistent (so Gödel's theorem may not apply to us), humans may not actually "see" the truth of Gödel sentences in the way Lucas assumes, and the argument conflates formal provability with cognitive capacity.
 
 The concession-convergence approach differs from Lucas-Penrose in a structural way. Lucas and Penrose argue *from* Gödel's theorems *to* a conclusion about the non-mechanical nature of mind—a single-premise route that shares the dialectical vulnerability of the [argument-from-reason](/topics/argument-from-reason/), where one contested inference carries the whole weight. The concession-convergence pattern does not depend on any single theorem or any single philosophy of mathematics. It observes that several foundational programmes, developed separately and only one of which involves Gödel directly, are pressed by their own internal difficulties into the same kind of retreat. Intuitionism's creative subject and logicism's irreducible mathematical axioms have nothing to do with Gödel's incompleteness results. (Structuralism retreats as well, but to an access debt that [carries no weight here](#what-the-convergence-does-not-show).) Whatever force the pattern has comes from the recurrence of the move across programmes, not from any particular proof about formal limitations.
 

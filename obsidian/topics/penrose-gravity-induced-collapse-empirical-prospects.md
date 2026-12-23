@@ -4,7 +4,7 @@ description: "Penrose argues spacetime instability causes quantum collapse—a g
 created: 2026-03-15
 modified: 2026-03-15
 human_modified:
-ai_modified: 2026-10-15T19:50:01+00:00
+ai_modified: 2026-12-23T10:54:05+00:00
 last_deep_review: 2026-07-23T20:47:55+00:00
 draft: false
 topics:
@@ -22,7 +22,7 @@ related_articles:
   - "[[falsification-roadmap-for-the-interface-model]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-03-15
 last_curated:
 ---
@@ -83,7 +83,7 @@ Orch OR faces serious challenges. Tegmark calculated microtubule decoherence tim
 
 A more thoroughgoing classical-sufficiency critique comes from Włodzisław Duch, who argues that brain dynamics require *differentiation* across regions and timescales rather than the global synchronisation Orch OR posits, and that classical-computational self-reflective access ("mind as a shadow of neurodynamics") grounds consciousness without quantum mechanics at all. This [[comparing-quantum-consciousness-mechanisms#the-external-critic-duchs-classical-computational-alternative|classical-sufficiency argument]] differs in form from decoherence-based objections: it claims quantum effects are not *needed* in the brain, not merely that they cannot survive there. The Map reaches his anti-Orch-OR conclusion by opposite reasoning—the [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet already favours the minimal end of the spectrum—so his verdict sits closer to the Map than Penrose-Hameroff's full-coherence proposal does, though the agreement stops at whether *any* quantum interface is needed.
 
-The Map's interest in OR does not depend on the Penrose-Lucas chain. The motivation runs the other way: the [[prebiotic-collapse|prebiotic-collapse problem]] requires a collapse mechanism operating without observers, and the [[tenets#^no-many-worlds|fourth tenet]] requires it to deliver definite outcomes rather than branches. If Penrose-Lucas fails, Penrose's *Gödelian* motivation for OR is undermined and the Map's is untouched.
+The Map's interest in OR does not depend on [[self-reference-and-the-limits-of-physical-description#the-lucas-penrose-route-a-cautionary-case|the Penrose-Lucas chain]]. The motivation runs the other way: the [[prebiotic-collapse|prebiotic-collapse problem]] requires a collapse mechanism operating without observers, and the [[tenets#^no-many-worlds|fourth tenet]] requires it to deliver definite outcomes rather than branches. If Penrose-Lucas fails, Penrose's *Gödelian* motivation for OR is undermined and the Map's is untouched.
 
 Penrose himself is not a dualist: he seeks consciousness within physics, through new laws governing objective reduction. The Map can adopt the collapse mechanism while diverging from those ontological commitments, treating OR as the physical side of a mind-matter interface rather than the whole explanation. His suggestion that each OR event carries proto-conscious experience also implies a panpsychism the Map does not endorse; [[comparing-quantum-consciousness-mechanisms|the comparative evaluation of quantum consciousness mechanisms]] examines both tensions.
 
