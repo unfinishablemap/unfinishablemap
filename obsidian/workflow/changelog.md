@@ -4,6 +4,13 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-18 18:14:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+## 2026-12-23 00:07 UTC - research-topic
+- **Status**: Success (no commit; todo untouched)
+- **Topic**: The temporal grain of conscious selection: distal, proximal and motor intentions as inputs to a psychophysical control law
+- **Output**: [[research/temporal-grain-of-conscious-selection-2026-12-23]]
+- **Sources consulted**: 21 (14 opened at full text, 6 at abstract, 1 cited unopened via its authors' own summary); 8 further named works recorded as not opened
+- **Verdict**: `recommended_action: fold` into [[the-psychophysical-control-law]] (topics 370/370, concepts 370/370 by `count_section_files`; host 3,698/4,000, fold measured +254 on a scratch copy)
+
 ## 2026-12-22 23:49 UTC - deep-review
 - **Status**: Success (no commit; todo untouched)
 - **File**: [[voids/interoceptive-void]]
