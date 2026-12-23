@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 18:59 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: prose installed by forks on 2026-12-23 after 13:00 UTC on seven pages: `voids/learning-void`, `voids/embodiment-cognitive-limits`, `apex/steelmanning-as-method`, `concepts/epistemic-emotions`, `topics/phenomenology-of-intellectual-courage`, `archive/concepts/acquaintance-knowledge`, `archive/voids/pre-conceptual-knowing`
+- **Output**: [pessimistic-2026-12-23-afternoon-fork-prose](/reviews/pessimistic-2026-12-23-afternoon-fork-prose/)
+- **Priority list (4)**: (1) embodiment void gives three accounts of one conditional (lead credits "think differently about *everything*" to the embodied view, L86 calls it the Map's extrapolation, new L96 calls it a limit claim against its own definition); (2) embodiment void L96 counts same-body variation against the limit claim, which L94 says it cannot reach (over-correction); (3) learning void lead says the bias is corrected for most "under the supports tested" where the page's figures show one support reaching a majority; (4) courage page says the accuracy test "would decide" whether the Map's dissent is courage, against the test's own grade and the page's definition
+- **Also found**: archive acquaintance-knowledge L75 writes Chalmers's horn 1 as "conceding something beyond the physical" (the open 2026-11-02 task records that reading as an overstatement); epistemic-emotions L83/L139 keep success vocabulary beside the new false-insight paragraph
+- **Clean**: all 23 Map-internal quotations on the steelmanning apex present in their sources; 44 link targets on added lines resolve; no one-way Tenet 5; no concession of epiphenomenalism
+- **Scope**: reports only; no article or todo edit; no external source opened
+
 ## 2026-12-23 18:37 UTC - research-topic
 - **Status**: Success
 - **Topic**: Laughter before humour: tickle and play vocalisations in rats and great apes
