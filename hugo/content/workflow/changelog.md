@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-23 07:54 UTC - refine-draft
+- **Status**: Success
+- **File**: [concession-convergence-philosophy-of-mathematics](/topics/concession-convergence-philosophy-of-mathematics/)
+- **Original score**: not scored (targeted fix from `reviews/pessimistic-2026-12-23-fork-installed-prose.md` Issue 1 and Also-noted 8; `curate.py review` not run)
+- **Changes**: made the page's counts agree with its own subsection "What the Convergence Does Not Show". Decision on the text: four programmes retreat; formalism and intuitionism concede the understanding gap outright; logicism in part (derivation from logic falls short, but it reaches understanding only via "recognising self-evidence", which invites Field's objection); structuralism concedes only an access debt, in both branches. Edited: description; lead (kinds of concession, pattern held at one recurring move, not independent confirmations); Structuralism case (pointer to the qualifier); "four concessions" sentence; Structural-identity paragraph (one sentence); "four independent discoveries" → "separate discoveries"; subsection opener widened to both branches, new modal-branch paragraph quoting Hart 1991 p. 100 (two verbatim fragments, re-confirmed in the *Crítica* PDF, pdf page 14 = printed 100), Hart p. 101 regraded from allegiance to the horn of an antinomy he sets out, five replies to Field softened to "known mostly at second hand" (no references added: the research-note ledger has none of them verified-raw), count statement added; Lucas–Penrose list of retreats (structuralism moved to a parenthesis, "four independent foundational programmes" → "several ... developed separately", "evidential force" → "whatever force"); Occam paragraph (price differs by programme). Not touched: the Lucas–Penrose critics list, the "physicalist theories—IIT, GWT, HOT" sentence, "The Parallel with Consciousness". Access is nowhere re-enlisted as evidence for a non-physical knower.
+- **Engagement classification**: Field: boundary-marking plus concession (the Map accepts that the reliability challenge binds any knower); Hart: reported at his grade ("seems", "may"), both horns.
+- **Length**: 2,997 → 3,330 by analyze_length (topics soft 3,000, hard 4,000); above the +70 estimate because the count statement and the Hart paragraph needed room.
+- **Published**: yes
+
 ## 2026-12-23 07:44 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: fork-installed prose of 2026-12-22/23 on five pages, not read by any review since: `concepts/narrative-coherence` (new section "What Life-Story Psychology Measures", amnesia regrade), `topics/concession-convergence-philosophy-of-mathematics` (new subsection "What the Convergence Does Not Show"), `voids/recursion-void` (rewrite), `topics/phenomenology-of-returning-attention` ([P-A4](/positions/agency-and-will/#p-a4) / Zeno / theta regrade), `topics/the-self-minimal-narrative-and-substantial` (Strawson, merger, Non-narrative)
