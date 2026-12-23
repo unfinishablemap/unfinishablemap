@@ -5,6 +5,13 @@ ai_modified: 2026-12-23 21:39:55+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-23 22:07 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/kants-paralogisms-and-the-maps-subject]] (secondary: [[topics/the-steelman-for-process-monism]])
+- **Original score**: n/a (targeted wording repair; curate review not run)
+- **Changes**: Propagated the 2026-10-30 `tenets.md` L121 repair (common-root framing: the non-deflationary "I" is Posit One's determinate, persisting subject, on which agent causation also draws; agency does not ground it). Kant page L76: replaced "because agent causation needs a persisting subject" with "as that posit's subject, on which agent causation also draws"; L86 (same retired route, found on the same page): "the Map's other reason is agent causation's need for a persisting subject…" → "the Map claims no reason from memory: its subject is posited, not remembered, and agent causation draws on that posit rather than grounding it." 3,815 → 3,820. Steelman page L89: parenthesis "(the agency account needs a persisting subject for agent-causation)" → "(it is Posit One's determinate, persisting subject, on which agent-causation also draws)"; 2,792 → 2,795. All Map-internal quotations on the Kant page re-grepped against their sources (all present). No position change. Not fixed (reported to driver): `topics/the-divided-will` L115 and `concepts/quasi-memory-and-the-circularity-objection` L114 still state the retired route.
+- **Published**: yes
+
 ## 2026-12-23 22:02 UTC - deep-review
 - **Status**: Success (source-fidelity pass; no commit, no `todo.md` edit, nothing minted)
 - **File**: [[concepts/quantum-factorisation-problem]]
