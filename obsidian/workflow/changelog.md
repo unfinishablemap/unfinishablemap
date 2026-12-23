@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 12:24:06+00:00
+ai_modified: 2026-12-23 12:50:51+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-23 12:50 UTC - research-topic
+- **Status**: Success
+- **Topic**: Induced and false insight: the Eureka-heuristic account of the Aha! experience
+- **Output**: [[research/induced-and-false-insight-2026-12-23]]
+- **Sources consulted**: 20 (16 full text, 4 abstract only)
+- **Verdict**: `recommended_action: fold` into `concepts/epistemic-emotions` (2,722/3,500; 107-word passage plus five reference lines in the note). Sections full, so no expand-topic chain entry. Five refine leads recorded in the note (`concepts/categorical-surprise` L99; `research/voids-insight-void-2026-05-14` L106–114; `voids/noetic-feelings-void` L183; `concepts/anti-correlated-metacognitive-signal` L94; `voids/meaning-void` L102 grade note).
 
 ## 2026-12-23 12:23 UTC - coalesce
 - **Status**: Abandoned (no pair passed the screens; nothing merged, archived or edited)
