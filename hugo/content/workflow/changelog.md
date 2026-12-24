@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 08:29 UTC - optimistic-review
+- **Status**: Success (reports only; no content file and no task edited)
+- **Content reviewed**: four pages repaired in the last 48 hours (`topics/consciousness-and-the-normativity-of-reason` in full; `voids/predictive-construction-void`, `topics/eighteenth-century-influx-debate` and `concepts/swampman` at the repaired passages), and the neighbours that report them
+- **Section counts** (raw `ls`, sidecar excluded, index pages included): topics 370/370, concepts 371/370, voids 125/125, positions 30/90, apex 46
+- **Priority list (4, for the driver to mint)**: (1) `positions/thought-and-understanding` [P-TU1](/positions/thought-and-understanding/#p-tu1): list the normativity page in *Argued in* and add a dated note on what the zero-case falsifier means for a machine, now that the page grants functional grasp to capable machines and says the Map has no test; (2) `concepts/self-reference-paradox`: its example of unrecoverable pre-inspection structure is the predictive-construction void, which now says part of the weighting may be recoverable; (3) `concepts/teleosemantics`: the Swampman subsection still gives the water analogy as Millikan's and Neander's, against the corrected `concepts/swampman`; (4) `apex/authority-of-form`: the normative tier reports the physicalist's debt and not the matching debt the normativity page now states for the Map
+- **Secondary**: two additions to existing open tasks (two more voids with an unqualified report of the predictive-construction void; [P-RR2](/positions/replies-to-rivals/#p-rr2) *Argued in*); two dropped (an agency-wing link to the influx page, for want of room and an honest phrase; the `carrolls-regress` back-link, already owned)
+- **Sources**: none opened
+- **Output**: [optimistic-2026-12-24](/reviews/optimistic-2026-12-24/)
+
 ## 2026-12-24 08:12 UTC - add-highlight
 - **Status**: Success (highlight added, pushed, deploy confirmed, tweeted whole)
 - **Highlight**: "Leave Within 48 Hours or Hang: Philosophy in 1723" (insight) → [eighteenth-century-influx-debate](/topics/eighteenth-century-influx-debate/)
