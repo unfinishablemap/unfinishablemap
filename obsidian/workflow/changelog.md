@@ -5,6 +5,15 @@ ai_modified: 2026-12-24T15:09:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 15:53 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/naturalist-relationalism]]
+- **Secondary file**: `research/naturalist-relationalism-as-a-non-dualist-rival-in-perception-2026-06-16`
+- **Original score**: not scored (targeted attribution repair from `reviews/pessimistic-2026-12-24b-social-flagged-sources` priority 1)
+- **Changes**: The two-thesis separation was credited to "Logue, French"; it is now credited to Locatelli (2024), whose paper (PhilArchive copy, full text) sets out the Constitutive Claim and Relational Claim and contains neither name, body or reference list. The page's Relational Claim wording ("fundamentally consists… acquaintance") is kept and marked as the standard nature-of-experience formulation (Steenhagen 2019 abstract), with Locatelli's weaker wording quoted beside it. The sub-debate sentence now cites Steenhagen 2019 (quoted from the Crossref abstract) and reports Locatelli's corollary view in place of the unsourced "can in principle come apart". References added: Locatelli 2024 (*Topoi* 43(1):221–231), Steenhagen 2019 (*EJP* 27(4):1002–1015), both confirmed at Crossref; list renumbered. Editor order "Beck & Masrour" left: Crossref lists Masrour first, the publisher's copyright line reads "Ori Beck and Farid Masrour". Research note: two dated corrections (the "per Logue/French" line and the entry filing Locatelli's paper under Logue). Beck 2017 left uncited (not opened). Words 2,442 → 2,546 (`analyze_length`).
+- **Engagement classification**: no change to the page's engagement with relationalism (boundary-marking, already stated as such).
+- **Published**: yes
+
 ## 2026-12-24 15:48 UTC - pessimistic-review
 - **Status**: Success (reports only; no article, research note or todo edited; nothing minted)
 - **Content reviewed**: [[concepts/naturalist-relationalism]] and [[concepts/subjective-aim]], driver-selected after today's social runs flagged unchecked sources. Lens: source fidelity at the primary text.

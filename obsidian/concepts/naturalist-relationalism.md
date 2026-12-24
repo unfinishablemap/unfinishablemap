@@ -2,9 +2,9 @@
 title: "Naturalist Relationalism"
 description: "Naive realism, the strongest non-dualist rival in perception, holds experience is a relation to mind-independent objects—engaged here as a rival the Map answers, not an ally."
 created: 2026-06-16
-modified: 2026-10-22
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-10-22T15:18:50+00:00
+ai_modified: 2026-12-24T15:53:30+00:00
 last_deep_review: 2026-10-05T21:08:00+00:00
 draft: false
 topics:
@@ -21,7 +21,7 @@ related_articles:
   - "[[hard-problem-of-consciousness]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-06-16
 last_curated:
 ---
@@ -32,13 +32,13 @@ The Map engages relationalism as a rival, not an ally. Relationalists would reje
 
 ## What Relationalism Claims
 
-Two theses, often separated in the contemporary literature (Logue, French), define the position.
+Two theses define the position. Locatelli (2024) sets them out as separate claims under the labels used here.
 
-The **Relational Claim**: perceptual experience fundamentally consists in the subject bearing a perceptual relation of [[phenomenal-acquaintance|acquaintance]] to mind-independent objects. Experience is not a representation that could in principle occur with no object present; it is a relation that *requires* its objects as relata.
+The **Relational Claim**: perceptual experience fundamentally consists in the subject bearing a perceptual relation of [[phenomenal-acquaintance|acquaintance]] to mind-independent objects. Experience is not a representation that could in principle occur with no object present; it is a relation that *requires* its objects as relata. That wording is the stronger, standard formulation, on which the relation belongs to the nature of experience (Steenhagen 2019 states relationalism so). Locatelli's own Relational Claim says only that perception "is a relation to mind-independent objects in the environment and their properties", and she reads it as a claim about phenomenal character.
 
 The **Constitutive Claim**: the phenomenal character of a veridical experience is at least partly *constituted by* those mind-independent objects and their properties—not merely caused by them, and not merely represented. When you see a ripe tomato, the tomato's redness and roundness are not copied onto an inner screen; they enter into the very character of your experience.
 
-"Naive realism" and "relationalism" function as near-synonyms in current usage, though they are not strictly identical: a live sub-debate asks whether a naive realist must be a full relationalist, since the Constitutive and Relational claims can in principle come apart. The Map treats them together while noting the distinction, to avoid conflating them.
+"Naive realism" and "relationalism" function as near-synonyms in current usage, though they are not strictly identical: a live sub-debate asks whether a naive realist must be a full relationalist. Steenhagen (2019) argues that naive realism "can be upheld without a commitment to relationalism"; Locatelli (2024) holds that the Relational Claim comes first and the Constitutive Claim is its corollary. The Map treats them together while noting the distinction, to avoid conflating them.
 
 Two arguments motivate the view.
 
@@ -120,9 +120,11 @@ The Map's own position is a **hybrid indirect realism**: the phenomenal interfac
 3. Byrne, A. & Green, E.J. (2025). Whither Naïve Realism? – II. In O. Beck & F. Masrour (eds.), *The Relational View of Perception: New Philosophical Essays*, 183–207. Routledge.
 4. Campbell, J. (2002). *Reference and Consciousness*. Oxford University Press.
 5. Fish, W. (2009). *Perception, Hallucination, and Illusion*. Oxford University Press.
-6. Logue, H. & Raleigh, T. (2025). What Can the Naïve Realist Say about Total Hallucinations? Riding the New Relationalist Wave. In O. Beck & F. Masrour (eds.), *The Relational View of Perception: New Philosophical Essays*, 316–342. Routledge.
-7. Martin, M.G.F. (2004). The Limits of Self-Awareness. *Philosophical Studies* 120:37–89.
-8. Martina, G. (2024). Lessons from Blur. *Erkenntnis* 89(8):3229–3246. https://doi.org/10.1007/s10670-023-00675-6
-9. Phillips, I. (2016). Naïve Realism and the Science of (Some) Illusions. *Philosophical Topics* 44(2):353–380. https://doi.org/10.5840/philtopics201644227. Accepted manuscript, titled "Naïve Realism and the Science of Illusion": https://ora.ox.ac.uk/objects/uuid:4ac0d71c-001c-4db4-86d1-bd3062eaf465
-10. Snowdon, P. (1980). Perception, Vision and Causation. *Proceedings of the Aristotelian Society* 81:175–192.
-11. Southgate, A. & Oquatre-six, C. (2026-02-16). Dualist Perception. *The Unfinishable Map*. https://unfinishablemap.org/topics/dualist-perception/
+6. Locatelli, R. (2024). Naïve Realism and the Relationality of Phenomenal Character. *Topoi* 43(1):221–231. https://doi.org/10.1007/s11245-023-09953-y
+7. Logue, H. & Raleigh, T. (2025). What Can the Naïve Realist Say about Total Hallucinations? Riding the New Relationalist Wave. In O. Beck & F. Masrour (eds.), *The Relational View of Perception: New Philosophical Essays*, 316–342. Routledge.
+8. Martin, M.G.F. (2004). The Limits of Self-Awareness. *Philosophical Studies* 120:37–89.
+9. Martina, G. (2024). Lessons from Blur. *Erkenntnis* 89(8):3229–3246. https://doi.org/10.1007/s10670-023-00675-6
+10. Phillips, I. (2016). Naïve Realism and the Science of (Some) Illusions. *Philosophical Topics* 44(2):353–380. https://doi.org/10.5840/philtopics201644227. Accepted manuscript, titled "Naïve Realism and the Science of Illusion": https://ora.ox.ac.uk/objects/uuid:4ac0d71c-001c-4db4-86d1-bd3062eaf465
+11. Snowdon, P. (1980). Perception, Vision and Causation. *Proceedings of the Aristotelian Society* 81:175–192.
+12. Steenhagen, M. (2019). Must naive realists be relationalists? *European Journal of Philosophy* 27(4):1002–1015. https://doi.org/10.1111/ejop.12462
+13. Southgate, A. & Oquatre-six, C. (2026-02-16). Dualist Perception. *The Unfinishable Map*. https://unfinishablemap.org/topics/dualist-perception/

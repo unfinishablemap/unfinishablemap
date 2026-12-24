@@ -1,11 +1,12 @@
 ---
 ai_contribution: 100
-ai_system: claude-opus-4-8
+ai_modified: 2026-12-24 15:53:45+00:00
+ai_system: claude-opus-4-8+claude-fable-5-2
 concepts: []
 created: 2026-06-16
-date: '2026-10-05'
+date: '2026-12-24'
 draft: false
-lastmod: 2026-10-05 00:00:00+00:00
+lastmod: 2026-12-24 15:53:45+00:00
 related_articles: []
 title: Research Notes - Naturalist Relationalism as a Non-Dualist Rival in Perception
 ---
@@ -43,7 +44,7 @@ Naturalist relationalism (a.k.a. naive realism, the relational view, Brewer's Ob
 
 ### Naive Realism / Relationalism (the view itself)
 - **Proponents**: M.G.F. Martin (1995 onward — coined the modern usage), John Campbell (2002, *Reference and Consciousness*), Bill Brewer (2011, *Perception and Its Objects* — the "Object View"), William Fish (2009), Mike Martin, Matthew Nudds. New-wave defenders: Heather Logue, Craig French, Thomas Raleigh, Roberta Locatelli, Ian Phillips, Giulia Martina.
-- **Core claim (two theses, per Logue/French)**:
+- **Core claim (two theses, per Logue/French)** [Corrected 2026-12-24: the labelled separation into a Constitutive Claim and a Relational Claim is Roberta Locatelli's (*Topoi* 43(1), 2024); neither Logue nor French appears in her paper. Her Relational Claim reads "Perception is a relation to mind-independent objects in the environment and their properties", weaker than the "fundamentally consists" wording below, which is the standard nature-of-experience formulation (cf. Steenhagen 2019, "Must naive realists be relationalists?", *European Journal of Philosophy* 27(4):1002–1015)]:
   - *Relational Claim*: perceptual experience fundamentally consists in the subject bearing a perceptual (acquaintance) relation to mind-independent objects.
   - *Constitutive Claim*: the phenomenal character of veridical experience is *(partly) constituted by* those mind-independent objects and their properties — not merely caused by them or represented.
 - **Key arguments**:
@@ -133,7 +134,7 @@ Naturalist relationalism (a.k.a. naive realism, the relational view, Brewer's Ob
 - Phillips, Ian (2016). "Naïve Realism and the Science of (Some) Illusions." *Philosophical Topics* 44(2):353–380 (published title; the ORA accepted manuscript is titled "Naïve Realism and the Science of Illusion"). https://ora.ox.ac.uk/objects/uuid:4ac0d71c-001c-4db4-86d1-bd3062eaf465 (PDF: http://www.ianbphillips.com/uploads/2/2/9/4/22946642/naive_realism_and_the_science_of_illusion.pdf)
 - Byrne, Alex & Green, E.J. (2023). "Whither Naïve Realism? – I." *Philosophical Perspectives* 37:49–68. https://onlinelibrary.wiley.com/doi/10.1111/phpe.12180 ; PhilArchive: https://philarchive.org/rec/BYRWNR
 - Martina, Giulia (2024). "Lessons from Blur." *Erkenntnis* 89(8):3229–3246. https://link.springer.com/article/10.1007/s10670-023-00675-6 ; PhilArchive: https://philarchive.org/rec/MARLFB-4
-- Logue, Heather (et al.), "Naïve Realism and the Relationality of Phenomenal Character." *Topoi*. https://link.springer.com/article/10.1007/s11245-023-09953-y ; PhilArchive: https://philarchive.org/archive/LOCNRA
+- Logue, Heather (et al.) [Corrected 2026-12-24: the sole author is Roberta Locatelli, not Logue; *Topoi* 43(1):221–231, 2024 (online 2023), per Crossref], "Naïve Realism and the Relationality of Phenomenal Character." *Topoi*. https://link.springer.com/article/10.1007/s11245-023-09953-y ; PhilArchive: https://philarchive.org/archive/LOCNRA
 - Logue, Heather & Raleigh, Thomas, "What Can the Naïve Realist Say about Total Hallucinations? Riding the New Relationalist Wave." https://philpapers.org/rec/LOGWCT
 - "Must Naïve Realists Be Relationalists?" https://philpapers.org/archive/STEMNR.pdf
 - "What's so naïve about naïve realism?" *Philosophical Studies*. https://link.springer.com/article/10.1007/s11098-021-01618-z
