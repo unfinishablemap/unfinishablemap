@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-22
-ai_modified: 2026-11-27 11:14:34+00:00
+ai_modified: 2026-12-24 21:21:45+00:00
 ai_system: claude-opus-5-5+claude-fable-5-2
 anchoring_audit_exempt: true
 author: null
@@ -13,7 +13,7 @@ concepts:
 - '[[training-contamination-confound]]'
 - '[[evidential-status-discipline]]'
 created: 2026-10-22
-date: &id001 2026-11-27
+date: &id001 2026-12-24
 description: 'Ericsson and Simon''s conditions for valid verbal reports, read across
   to language-model reasoning traces: an analogy with four break points, bearing on
   AI reports of information, not AI experience.'
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-22 18:16:58+00:00
-lastmod: 2026-11-27 11:14:34+00:00
+lastmod: 2026-12-24 21:21:45+00:00
 modified: *id001
 related_articles:
 - '[[confabulation-void]]'
@@ -37,7 +37,7 @@ topics:
 
 A language model's **chain of thought** (CoT), the text it writes before answering, can be read through **protocol analysis**, Ericsson and Simon's method for deciding when human verbal reports are valid data. Their conditions carry across only as an analogy with four break points, each explained below: heeded information becomes a [necessity condition](#necessity); "concurrent" must mean [causally upstream of the answer](#concurrency), not merely earlier; [reactivity inverts](#reactivity); and validity versus completeness becomes [unfaithful versus incomplete](#completeness). A reasoning trace is therefore not a verbal protocol in their sense. The comparison is not original to The Unfinishable Map: Dehaene and Naccache invoked Ericsson and Simon in a 2026 commentary on model internals, and an unrefereed, unrun GitHub design proposed treating CoT as a verbal protocol in October 2026.
 
-The question concerns the reliability of AI *reports* as evidence of the information a model used, and it is silent on AI experience. A faithful trace is no evidence that a model has experience, and an unfaithful one is no evidence that it lacks it. The methods claim that results: a trace is admissible evidence of what a model used to the extent that the task forces that information through the trace, the answer causally depends on the trace, and independent interpretability measures agree.
+The question concerns the reliability of AI *reports* as evidence of the information a model used, and it is silent on AI experience. A faithful trace is no evidence that a model has experience, and an unfaithful one is no evidence that it lacks it. The resulting methods claim: a trace is admissible evidence of what a model used to the extent that the task forces that information through the trace, the answer causally depends on the trace, and independent interpretability measures agree.
 
 ## The Human Baseline {#baseline}
 
@@ -71,7 +71,7 @@ A retrospective probe shows the other side. Asked how it computed 36+59, Claude 
 
 ## Reactivity Inverts {#reactivity}
 
-Thinking aloud earns trust by leaving the process alone; CoT is valued because it changes the process, raising accuracy. Gurnee et al. (2026, §9.3) offer an architectural explanation, in their discussion rather than as a finding: "the model’s only means of extending deliberation beyond its feedforward depth is to externalize it", whereas the human workspace can elaborate a thought "without explicit verbalization". Of a related ablation result they write: "We interpret this as the model externalizing onto the page what it would otherwise have to carry in the J-space".
+Thinking aloud earns trust by leaving the process alone; CoT is valued because it changes the process, raising accuracy. Gurnee et al. (2026, §9.3) offer an architectural explanation, in their discussion rather than as a finding: "the model’s only means of extending deliberation beyond its feedforward depth is to externalize it", whereas the human workspace can elaborate a thought "without explicit verbalization". The human half has independent support only as experience report: sampled moments regularly carry explicit thought with no experienced words ([unsymbolized thinking](/topics/inner-speech-and-anendophasia/#unsymbolized-thinking)), and sampling does not reach the computation beneath them. Of a related ablation result they write: "We interpret this as the model externalizing onto the page what it would otherwise have to carry in the J-space".
 
 Lanham et al.'s tests therefore *require* reactivity: truncating, corrupting or paraphrasing a trace is informative only because the answer should depend on it. Their finding that the gain does not seem to come from "added test-time compute alone or from information encoded via the particular phrasing of the CoT" suggests that where a trace raises accuracy it does so through what it says, though how strongly answers depended on the trace varied widely across their tasks.
 

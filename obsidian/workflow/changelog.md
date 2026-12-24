@@ -1,9 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T21:06:43+00:00
+ai_modified: 2026-12-24T21:21:45+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 21:21 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/chain-of-thought-as-verbal-protocol]]
+- **Change**: after Gurnee et al.'s "without explicit verbalization" contrast, one sentence gives the human half its support as experience report only, with the page's first link to `inner-speech-and-anendophasia#unsymbolized-thinking` ("regularly", matching that page's own wording, where the review proposed "often"); "The methods claim that results:" became "The resulting methods claim:". Nothing after that paragraph touched. Done inline by the loop driver.
 
 ## 2026-12-24 21:06 UTC - refine-draft
 - **Status**: Success
