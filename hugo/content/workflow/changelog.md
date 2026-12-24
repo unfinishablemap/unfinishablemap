@@ -1,14 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 21:21:45+00:00
+ai_modified: 2026-12-24 21:51:57+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 21:21:45+00:00
+lastmod: 2026-12-24 21:51:57+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 21:51 UTC - refine-draft
+- **Status**: Success
+- **File**: [philosophy-of-language-under-dualism](/topics/philosophy-of-language-under-dualism/)
+- **Change**: four sentences brought to the page's "fits without evidencing" grade. "This is exactly what we find." became "The record fits that expectation, though a physicalist account of phenomenal concepts predicts the same failures."; "Under dualism, it is a structural prediction." became a structural expectation "the phenomenal-concept strategy shares" (tenet check 2026-10-31 Note 8); the Occam paragraph no longer says the phenomenal account "better explains the data" and now states the tenet symmetrically ("parsimony decides for neither account"); the McGinn sentence states its claim directly ("McGinn's claim is naturalistic"). Done inline by the loop driver.
 
 ## 2026-12-24 21:37 UTC - refine-draft
 - **Status**: Success

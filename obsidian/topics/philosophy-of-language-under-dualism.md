@@ -2,9 +2,9 @@
 title: "Philosophy of Language Under Dualism"
 description: "If consciousness is irreducible to physics, linguistic meaning cannot be exhausted by syntax or function. Dualism reframes semantics, reference, and the limits of expression."
 created: 2026-04-04
-modified: 2026-10-31
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-10-31T11:53:53+00:00
+ai_modified: 2026-12-24T21:51:57+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-04-04
 last_curated:
 last_deep_review: 2026-08-03T22:18:10+00:00
@@ -103,15 +103,15 @@ The Map argues that it does, for three reasons.
 
 ## The Ineffability Problem
 
-If consciousness is irreducible and language is a physical-functional system, we should expect systematic failures in linguistic expression of phenomenal states. This is exactly what we find.
+If consciousness is irreducible and language is a physical-functional system, we should expect systematic failures in linguistic expression of phenomenal states. The record fits that expectation, though a physicalist account of phenomenal concepts predicts the same failures.
 
-The ineffability of [[qualia]]—the persistent inability to convey *what it is like* to see red, taste wine, or feel pain—is often treated as an epistemic curiosity. Under dualism, it is a structural prediction. Language evolved as a physical-functional system for coordinating behaviour among physical organisms. It was never designed to capture non-physical properties. That it partially succeeds—through metaphor, poetry, and phenomenal demonstration—is remarkable. That it systematically fails at the qualitative core is expected. The [[language-thought-boundary]] analysis distinguishes three types of limit here: limits specific to particular languages, limits of language as such, and limits that are conceptual—where thought itself cannot articulate what consciousness contains. The ineffability of qualia falls in the third category: on the Map's reading, the qualitative core resists any linguistic expression our concepts allow, which better words would not change.
+The ineffability of [[qualia]]—the persistent inability to convey *what it is like* to see red, taste wine, or feel pain—is often treated as an epistemic curiosity. Under dualism it is a structural expectation, one the phenomenal-concept strategy shares. Language evolved as a physical-functional system for coordinating behaviour among physical organisms. It was never designed to capture non-physical properties. That it partially succeeds—through metaphor, poetry, and phenomenal demonstration—is remarkable. That it systematically fails at the qualitative core is expected. The [[language-thought-boundary]] analysis distinguishes three types of limit here: limits specific to particular languages, limits of language as such, and limits that are conceptual—where thought itself cannot articulate what consciousness contains. The ineffability of qualia falls in the third category: on the Map's reading, the qualitative core resists any linguistic expression our concepts allow, which better words would not change.
 
 The word-anchoring problem, as Musacchio frames it, asks how phenomenal terms get their reference—how "red" connects to the private qualitative experience of redness. Under physicalism, this should be solvable in principle: "red" refers to whatever physical state constitutes the experience. Under dualism, the anchoring crosses an ontological boundary. The word is physical; what it refers to is not. Musacchio himself gives the problem a physicalist answer: "red" is anchored by naming an experience that is a neural process, and "the presumed immateriality of the mind is an illusion" (Musacchio 2012, pp. 62–64). On the Map's reading, the persistent difficulty of the word-anchoring problem fits the ontological gap dualism asserts without evidencing it, since a neural account like his claims to explain the same difficulty.
 
 ### McGinn's Cognitive Closure
 
-Colin McGinn's [[mysterianism]] adds a further dimension. McGinn argues that humans may be cognitively closed to the nature of consciousness—our evolved conceptual apparatus cannot bridge the explanatory gap. This is not a supernatural claim but a naturalistic one: just as dogs cannot grasp calculus despite living in a mathematical universe, humans may be unable to articulate the consciousness-matter link despite living at that very juncture.
+Colin McGinn's [[mysterianism]] adds a further dimension. McGinn argues that humans may be cognitively closed to the nature of consciousness—our evolved conceptual apparatus cannot bridge the explanatory gap. McGinn's claim is naturalistic: just as dogs cannot grasp calculus despite living in a mathematical universe, humans may be unable to articulate the consciousness-matter link despite living at that very juncture.
 
 If McGinn is right, the ineffability of qualia is not merely a technical limitation of current language but a constitutional limit of human linguistic cognition. Other minds—alien or artificial—might have the conceptual resources to articulate what we cannot. The failure of our language to capture consciousness reveals the shape of our cognitive closure rather than the simplicity of the problem.
 
@@ -123,7 +123,7 @@ The philosophy of language under dualism connects to the Map's [[tenets]] at sev
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** appears in the relationship between meaning and consciousness. Consciousness contributes phenomenal content to linguistic meaning—the zombie lacks precisely this contribution. Language in turn shapes conscious experience through categorical perception, verbal overshadowing, and conceptual formatting. The bidirectional flow of meaning between the physical domain of language and the non-physical domain of consciousness is, on the Map's reading, a specific instance of mind-body interaction, one that fits the tenet without evidencing it, since a physicalist describes both directions neurally.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies to physicalist semantics. The apparently simpler view—that meaning is exhaustively functional—fails to account for phenomenal reference, the zombie dissociation, and the systematicity of qualitative judgement. The more complex account, which posits a phenomenal dimension of meaning alongside the functional, better explains the data. As with dualism generally, the simpler theory is not the better theory when the domain exceeds its conceptual resources.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]** bears on this dispute in both directions. The simpler view, that meaning is exhaustively functional, must still account for phenomenal reference, the zombie dissociation, and the systematicity of qualitative judgement; the account that posits a phenomenal dimension of meaning alongside the functional fits these more naturally on the Map's reading. Where a domain may exceed a theory's conceptual resources, parsimony decides for neither account.
 
 ## Further Reading
 
