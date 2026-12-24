@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-23
-ai_modified: 2026-12-24 07:54:25+00:00
+ai_modified: 2026-12-24 10:52:44+00:00
 ai_system: claude-sonnet-4-5-20250929+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -33,7 +33,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 00:06:51+00:00
-lastmod: 2026-12-24 07:54:25+00:00
+lastmod: 2026-12-24 10:52:44+00:00
 modified: *id001
 related_articles:
 - '[[topics/free-will]]'
@@ -103,11 +103,11 @@ These challenges don't refute reliabilism, but they show it defers rather than d
 
 The argument from reason focuses on rationality rather than phenomenology, but consciousness becomes essential when we ask: what could grasp normative relationships *as* normative? Physical systems can instantiate correlations—this neural pattern co-occurs with that environmental feature—but correlation isn't representation, and co-occurrence isn't aboutness. To genuinely *reason*, a system must recognize logical relationships as such: seeing that the conclusion follows *because* the premises entail it, not merely that it occurs when they do.
 
-This "seeing as" requires [phenomenal-consciousness](/concepts/phenomenal-consciousness/): the subjective awareness of reasons *qua* reasons. The [phenomenal intentionality thesis](/concepts/intentionality/#phenomenal-intentionality-theory) (PIT) sharpens this point: genuine [intentionality](/concepts/intentionality/)—the "aboutness" of mental states—derives from phenomenal consciousness. PIT is contested—representationalists like Dretske and Tye hold that intentionality can be fully analysed in causal or informational terms—so this move's strength depends on finding PIT more plausible than its rivals. Three considerations favour it here. First, grasping logical entailment involves recognising *that* and *why* a conclusion follows—awareness of content, not the bare covariation a causal theory offers. Second, the derivative intentionality we ascribe to thermostats, maps, and sentences plausibly borrows its aboutness from the minds that interpret it, suggesting original intentionality is phenomenal. Third, if non-phenomenal intentionality sufficed for reasoning, the normative gap identified above would not arise; its persistence is reason to think reasoning-relevant intentionality requires phenomenal character.
+This "seeing as" requires [phenomenal-consciousness](/concepts/phenomenal-consciousness/): the subjective awareness of reasons *qua* reasons. The [phenomenal intentionality thesis](/concepts/intentionality/#phenomenal-intentionality-theory) (PIT) sharpens this point: genuine [intentionality](/concepts/intentionality/)—the "aboutness" of mental states—derives from phenomenal consciousness. PIT is contested—representationalists like Dretske and Tye hold that intentionality can be fully analysed in causal or informational terms—so this move's strength depends on finding PIT more plausible than its rivals. Two considerations favour it here. First, grasping logical entailment involves recognising *that* and *why* a conclusion follows—awareness of content, not the bare covariation a causal theory offers. Second, the derivative intentionality we ascribe to thermostats, maps, and sentences plausibly borrows its aboutness from the minds that interpret it, suggesting original intentionality is phenomenal.
 
 Granting PIT, recognizing that premises *entail* a conclusion is itself a form of intentional directedness, so grasping logical relationships cannot be a purely physical achievement. An unconscious system might implement reliable truth-tracking (as a thermostat tracks temperature), but it couldn't engage in rational inference—appreciating *why* the conclusion follows, recognizing *good* reasons as good. [Cognitive phenomenology](/concepts/cognitive-phenomenology/) supplies the experiential evidence: [understanding has irreducible phenomenal character](/topics/phenomenology-of-intellectual-life/) beyond sensory accompaniments, and this character distinguishes genuine comprehension from mere pattern-matching.
 
-The reliance on PIT marks a structural junction in the Map's case. The naturalising resources that cannot ground normative *grasping*—covariation, proper function, predictive coding—also fail to ground the *aboutness* of content, the sister failure traced in [the naturalisation failure for content](/topics/the-naturalisation-failure-for-content/). With [self-stultification](/concepts/self-stultification/) and [the normativity of reason](/topics/consciousness-and-the-normativity-of-reason/), these complete a four-corner diagnosis of where naturalism hits the same joint repeatedly.
+The reliance on PIT marks a structural junction in the Map's case. The naturalising resources the Map argues cannot ground normative *grasping*—covariation and proper function—also fail, on the sister argument traced in [the naturalisation failure for content](/topics/the-naturalisation-failure-for-content/), to ground the *aboutness* of content. With [self-stultification](/concepts/self-stultification/) and [the normativity of reason](/topics/consciousness-and-the-normativity-of-reason/), these complete a four-corner diagnosis of where naturalism hits the same joint repeatedly.
 
 This connects to Thomas Nagel's analysis in [objectivity-and-consciousness](/concepts/objectivity-and-consciousness/): objective knowledge requires a subject capable of distinguishing appearance from reality, a distinction that presupposes phenomenal consciousness. The argument from reason shows this capacity has causal efficacy—our reasoning *about* the objective/subjective distinction influences what we believe. Were consciousness epiphenomenal, the alignment between what is logically warranted and what we believe would call for explanation, and irreducible mental causation is the best available account. A reliabilist rival exists—a truth-tracking process selected by evolution could in principle produce that alignment without phenomenal causation—so this is inference to the best explanation, not the only one; [the reliabilism section above](#reliabilism-does-truth-tracking-escape-the-problem) argues that rival only defers the normativity problem.
 
@@ -119,7 +119,7 @@ It also connects to [agent-causation](/concepts/agent-causation/): rational infe
 
 Alvin Plantinga's Evolutionary Argument Against Naturalism (EAAN) targets reliability from a different angle: evolution selects for adaptive behavior, not true beliefs. A creature with systematically false beliefs that nonetheless produces survival-enhancing behavior would be equally fit. Naturalism combined with evolution therefore gives us no reason to trust our cognitive faculties—providing a defeater for all beliefs produced by those faculties, including naturalism itself.
 
-The Map's framework addresses this: if consciousness involves selection guided by phenomenal awareness of logical relationships, rationality is not merely a product of blind evolution but a truth-tracking mechanism evolution alone cannot supply. The [quantum Zeno mechanism](/concepts/stapp-quantum-mind/) is one candidate—[attention](/concepts/attention-as-interface/) selecting among neural states sensitive to normative constraints—though the argument stands independently of any mechanism.
+The Map's framework addresses this: if consciousness involves selection guided by phenomenal awareness of logical relationships, rationality is not merely a product of blind evolution but a truth-tracking mechanism evolution alone cannot supply. The [quantum Zeno mechanism](/concepts/stapp-quantum-mind/) is one candidate—[attention](/concepts/attention-as-interface/) selecting among neural states sensitive to normative constraints—though the mechanism remains [an open debt](/positions/quantum-interface/#mechanism-debt) and the argument stands independently of it.
 
 ## Anscombe's Critique: Causes and Reasons Are Compatible
 

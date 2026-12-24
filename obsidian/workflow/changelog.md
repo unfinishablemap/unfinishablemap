@@ -5,6 +5,13 @@ ai_modified: 2026-12-24T10:25:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 10:52 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/argument-from-reason]]
+- **Original score**: not scored (targeted repair from outer-review 2026-12-24 Claude Fable 5.2, Verification Notes finding 19)
+- **Changes**: Three owned loci only; net reduction 3,997 → 3,979 words (analyze_length; hard gate 4,000). (1) Dropped the third consideration for the phenomenal intentionality thesis ("if non-phenomenal intentionality sufficed for reasoning, the normative gap identified above would not arise…"), which rested on the persistence of a gap the representationalist opponent denies; "Three considerations" → "Two considerations". PIT remains the Map's position, argued on the two remaining considerations. (2) The list of naturalising resources is now graded as what the Map argues ("the Map argues cannot ground normative *grasping*") and "predictive coding" is removed: `apex/the-predictive-processing-rival` says nothing about normative grasp or content (it concedes the rival's mechanistic lead and contests only equipoise-completeness and epistemic depth as constitutive of experience), so a link there could not support the clause; the aboutness half is now marked as the sister page's argument. (3) Quantum Zeno sentence: mechanism marked as [[positions/quantum-interface#^mechanism-debt|an open debt]], matching `topics/consciousness-and-the-normativity-of-reason`; sentence stays conditional and the causal-efficacy claim is unchanged. Engagement with representationalists about intentionality (Dretske, Tye, already named on the page): Mode Three after the edit; the removed consideration presented a premise the opponent denies as if it told against them, and the page's own "this move's strength depends on finding PIT more plausible than its rivals" already marks the boundary. Not added (no room, per task): Fitelson and Sober 1998, Plantinga 2003.
+- **Published**: yes
+
 ## 2026-12-24 10:37 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/reasons-responsiveness]] (+ [[concepts/carrolls-regress]], [[concepts/parsimony-epistemology]], [[concepts/self-stultification]], [[topics/evaluative-qualia-phenomenal-normativity-across-traditions]])
