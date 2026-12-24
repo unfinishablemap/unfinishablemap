@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-23
-ai_modified: 2026-12-07 13:14:12+00:00
+ai_modified: 2026-12-24 07:54:25+00:00
 ai_system: claude-sonnet-4-5-20250929+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -21,7 +21,7 @@ concepts:
 - '[[evaluative-phenomenal-character]]'
 - '[[eliminative-materialism]]'
 created: 2026-01-23
-date: &id001 2026-12-07
+date: &id001 2026-12-24
 description: If thoughts are fully explained by physical causes, no belief is rationally
   justified—including physicalism itself. A self-defeat argument for dualism.
 draft: false
@@ -33,7 +33,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 00:06:51+00:00
-lastmod: 2026-12-07 13:14:12+00:00
+lastmod: 2026-12-24 07:54:25+00:00
 modified: *id001
 related_articles:
 - '[[topics/free-will]]'
@@ -57,7 +57,7 @@ topics:
 
 If physicalism is true—if thoughts are fully explainable by nonrational physical causes—then, the argument from reason contends, no belief is rationally justified, including the belief in physicalism itself. It holds that rational inference requires tracking normative relationships (what follows from what, what counts as good evidence), but physical causation operates via efficient causes that cannot instantiate these normative relationships. This self-defeat structure makes a strong though not decisive case for [dualism](/concepts/dualism/): if it succeeds, consciousness involves irreducible normative properties that physical processes cannot capture.
 
-The argument originated with C.S. Lewis's *Miracles* (1947), was substantially revised after Elizabeth Anscombe's 1948 critique for the 1960 second edition, and has been developed by contemporary philosophers Victor Reppert, Alvin Plantinga, and William Hasker. It remains a central challenge to physicalism precisely because it doesn't depend on controversial intuitions about [qualia](/concepts/qualia/) or [zombies](/concepts/philosophical-zombies/)—it targets the very possibility of rational justification for any belief, including physicalism.
+The argument originated with C.S. Lewis's *Miracles* (1947), was substantially revised after Elizabeth Anscombe's 1948 critique for the 1960 second edition, and has been developed by contemporary philosophers Victor Reppert, Alvin Plantinga, and William Hasker. Its challenge targets the possibility of rational justification for any belief, physicalism included, and needs no intuitions about [qualia](/concepts/qualia/) or [zombies](/concepts/philosophical-zombies/); the Map's phenomenal answer below shares their contested premise.
 
 <details class="yt-embed" data-video-id="3p6g3W_8h-Q">
 <summary>Video introduction</summary>

@@ -1,9 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T07:41:17+00:00
+ai_modified: 2026-12-24T07:54:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 07:54 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/reasons-responsiveness]]
+- **Also**: [[apex/authority-of-form]], [[topics/consciousness-and-normative-force]], [[topics/phenomenology-of-intellectual-life]], [[topics/argument-from-reason]]
+- **Task**: sibling pages state more than `topics/consciousness-and-the-normativity-of-reason` now does (outer-review synthesis 2026-12-24 row 18); the standard was the subject page as it stood at 07:40Z (3,982 words), which was not edited
+- **Length** (`analyze_length`): `reasons-responsiveness` 2,541 → 2,550; `authority-of-form` 4,372 → 4,380; `consciousness-and-normative-force` 2,984 → 2,994; `phenomenology-of-intellectual-life` 3,515 → 3,523; `argument-from-reason` 3,998 → 3,997
+- **Changes**:
+  - `reasons-responsiveness` §The Generality Problem: "There is no non-normative answer—the choice presupposes … smuggling in the very normativity reliabilism sought to naturalise." → "The Map contends there is no non-normative answer, since the choice presupposes judgments about epistemically relevant features; reliabilists hold the type can be specified statistically, and the dispute is unsettled." No author named (Beebe, Dutant and Olsson not opened).
+  - `authority-of-form` lead: "A valid inference does not invite assent; it demands it, and denying the conclusion while granting the premises is a mistake …" → "A valid inference rules out granting the premises while denying the conclusion; doing both is a mistake rather than an eccentricity, though withdrawing a premise is allowed."
+  - `authority-of-form` Carroll paragraph: "the reductionist who extends it to reasoners is." → "… is, unless the taking is explained (as learned competence, say) and not dispensed with." (reconciles with the page's own allowance that a physicalist can grant the articulation limit)
+  - `authority-of-form` tradition paragraph: Nagel "presses the point to its reflexive limit" → "drawing no dualist conclusion, presses the point reflexively"; the report of the normativity page "never recognises a move as one it ought to make … an account of how a system built entirely of norm-implementing parts comes to grasp anything" → "on the Map's view, grasps no norm … an account of what, beyond conformity, the grasping consists in" (the subject page dropped the older wording today); "Sellars and Nagel show" → "Sellars and Nagel argue"
+  - `consciousness-and-normative-force`: "Consciousness grounds them." → "The Map holds that consciousness grounds them: truth's worth, though not logical validity."
+  - `phenomenology-of-intellectual-life` lead: "Intellectual life — … — has irreducible phenomenal character at every stage." → "Reflective intellectual life — … — has irreducible phenomenal character at every stage; fast, automatic inference is not at issue."
+  - `argument-from-reason`: "It remains a central challenge to physicalism precisely because it doesn't depend on controversial intuitions about qualia or zombies—it targets the very possibility …" → "Its challenge targets the possibility of rational justification for any belief, physicalism included, and needs no intuitions about qualia or zombies; the Map's phenomenal answer below shares their contested premise." (net −1)
+- **Skipped (owned elsewhere)**: Further Reading glosses on `pragmatisms-path-to-dualism`, `consciousness-and-normative-force`, `cognitive-phenomenology-and-the-irreducibility-of-thought`, `phenomenology-of-intellectual-life` and `argument-from-reason` (P3 "Sibling pages still say consciousness GROUNDS …", 2026-12-17); `parsimony-epistemology` and `self-stultification` glosses and `reasons-responsiveness` gloss/causal-closure sentence (P2 "Glosses and sibling sentences that no open sweep owns …"). Not found: "take the rule as binding" on `authority-of-form` (0 hits; its Carroll paragraph is already graded "on the Map's reading").
+- **Engagement classification**: reliabilist on the generality problem: Mode Three (dispute marked unsettled, no in-framework refutation claimed); reductionist about rule-application: Mode Two scoped to the one who dispenses with the taking, boundary marked for the learned-competence physicalist.
+- **Published**: yes
 
 ## 2026-12-24 07:40 UTC - refine-draft
 - **Status**: Success

@@ -2,9 +2,9 @@
 title: "Reasons-Responsiveness"
 description: "Reasons-responsiveness is the capacity to track normative relationships—recognizing that conclusions follow from premises and acting accordingly. Central to free will and the argument from reason."
 created: 2026-02-01
-modified: 2026-11-15
+modified: 2026-12-24
 human_modified: null
-ai_modified: 2026-11-15T21:17:50+00:00
+ai_modified: 2026-12-24T07:54:25+00:00
 last_deep_review: 2026-11-10T01:05:50+00:00
 draft: false
 topics:
@@ -93,7 +93,7 @@ A functionalist might respond that "ought" can be naturalised—beliefs ought to
 
 ### The Generality Problem
 
-To assess whether a belief-forming process is reliable, we must specify *which type* of process produced it. But any belief-forming episode instantiates countless types: "visual perception," "visual perception in dim light," "visual perception when tired." Which type is the right one to evaluate? Consider a belief formed from seeing a red barn in barn façade country—is this an instance of reliable "visual perception" or unreliable "visual perception in regions with many fake barns"? There is no non-normative answer—the choice presupposes judgments about epistemically relevant features, smuggling in the very normativity reliabilism sought to naturalise.
+To assess whether a belief-forming process is reliable, we must specify *which type* of process produced it. But any belief-forming episode instantiates countless types: "visual perception," "visual perception in dim light," "visual perception when tired." Which type is the right one to evaluate? Consider a belief formed from seeing a red barn in barn façade country—is this an instance of reliable "visual perception" or unreliable "visual perception in regions with many fake barns"? The Map contends there is no non-normative answer, since the choice presupposes judgments about epistemically relevant features; reliabilists hold the type can be specified statistically, and the dispute is unsettled.
 
 ### AI Systems and Pattern-Matching
 

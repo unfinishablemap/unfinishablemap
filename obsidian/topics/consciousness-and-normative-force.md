@@ -2,9 +2,9 @@
 title: "Consciousness and Normative Force"
 description: "Why normative claims grip us: the shared phenomenal architecture of moral, epistemic, aesthetic, and prudential demands as evidence for irreducible consciousness."
 created: 2026-02-13
-modified: 2026-03-04
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-09-09T21:06:30+00:00
+ai_modified: 2026-12-24T07:54:25+00:00
 draft: false
 topics:
   - "[[phenomenology-of-moral-life]]"
@@ -43,7 +43,7 @@ related_articles:
   - "[[valence-and-conscious-selection]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-fable-5-2
 ai_generated_date: 2026-02-13
 last_curated:
 last_deep_review: 2026-09-09T21:06:30+00:00
@@ -140,7 +140,7 @@ A weaker version of the same worry survives even where consciousness is causally
 
 The [[valence-and-conscious-selection|valence-selection fork]] sharpens this threat. If consciousness selects among physically underdetermined outcomes, the demand-character analysed here — the felt grip of normative experience — may be precisely the mechanism through which valence guides that selection. Normative force would then be not merely evidence for consciousness but part of its causal machinery.
 
-The Map takes the opposite view: the reality of consciousness is partly confirmed by the reality of normativity. We know that some things genuinely matter — suffering is genuinely bad, truth genuinely worth pursuing, beauty genuinely worth attending to. If these convictions are correct, whatever grounds them must be real. Consciousness grounds them.
+The Map takes the opposite view: the reality of consciousness is partly confirmed by the reality of normativity. We know that some things genuinely matter — suffering is genuinely bad, truth genuinely worth pursuing, beauty genuinely worth attending to. If these convictions are correct, whatever grounds them must be real. The Map holds that consciousness grounds them: truth's worth, though not logical validity.
 
 ## What Would Challenge This View?
 

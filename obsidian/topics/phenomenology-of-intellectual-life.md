@@ -2,9 +2,9 @@
 title: "The Phenomenology of Intellectual Life"
 description: "Intellectual life has irreducible phenomenal character: the work of inference, the click of comprehension, five modes of meaning, and the felt texture of knowing."
 created: 2026-01-22
-modified: 2026-10-08
+modified: 2026-12-24
 human_modified: null
-ai_modified: 2026-12-11T03:40:25+00:00
+ai_modified: 2026-12-24T07:54:25+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -75,7 +75,7 @@ related_articles:
   - "[[epistemology-of-limit-knowledge]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-04-03
 last_curated: null
 last_deep_review: 2026-10-08T13:12:14+00:00
@@ -91,7 +91,7 @@ coalesced_from:
   - "/topics/phenomenology-of-understanding-and-meaning/"
 ---
 
-Intellectual life — reasoning, understanding, evaluating evidence, revising beliefs, arriving at knowledge — has irreducible phenomenal character at every stage. Following a complex argument feels like work: the strain of holding premises together, the grip of logical necessity, the reach toward a conclusion not yet grasped. Understanding arrives with a distinctive "click." Evidence carries experiential weight, exerting felt pull toward conclusions. Belief revision passes through resistance, rupture, and reorganisation. And when inquiry resolves into knowledge, there is felt achievement: closure, grounding, transparency to reasons. The Unfinishable Map holds a Phenomenal Constitution Thesis (PCT): these descriptions report what conscious intellectual life actually is, treating the phenomenology as the work itself rather than metaphor for an underlying computation. Meaning is constitutively phenomenal — the experience of understanding constitutes rather than merely accompanies the cognitive achievement.
+Reflective intellectual life — reasoning, understanding, evaluating evidence, revising beliefs, arriving at knowledge — has irreducible phenomenal character at every stage; fast, automatic inference is not at issue. Following a complex argument feels like work: the strain of holding premises together, the grip of logical necessity, the reach toward a conclusion not yet grasped. Understanding arrives with a distinctive "click." Evidence carries experiential weight, exerting felt pull toward conclusions. Belief revision passes through resistance, rupture, and reorganisation. And when inquiry resolves into knowledge, there is felt achievement: closure, grounding, transparency to reasons. The Unfinishable Map holds a Phenomenal Constitution Thesis (PCT): these descriptions report what conscious intellectual life actually is, treating the phenomenology as the work itself rather than metaphor for an underlying computation. Meaning is constitutively phenomenal — the experience of understanding constitutes rather than merely accompanies the cognitive achievement.
 
 ## The Click of Comprehension
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-13
-ai_modified: 2026-09-09 21:06:30+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-24 07:54:25+00:00
+ai_system: claude-opus-4-6+claude-fable-5-2
 author: null
 coalesced_from:
 - /topics/phenomenology-of-normative-experience/
@@ -20,7 +20,7 @@ concepts:
 - '[[consciousness-value-connection]]'
 - '[[concepts/epiphenomenalism]]'
 created: 2026-02-13
-date: &id001 2026-03-04
+date: &id001 2026-12-24
 description: 'Why normative claims grip us: the shared phenomenal architecture of
   moral, epistemic, aesthetic, and prudential demands as evidence for irreducible
   consciousness.'
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-09 21:06:30+00:00
-lastmod: 2026-09-09 21:06:30+00:00
+lastmod: 2026-12-24 07:54:25+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -144,7 +144,7 @@ A weaker version of the same worry survives even where consciousness is causally
 
 The [valence-selection fork](/topics/valence-and-conscious-selection/) sharpens this threat. If consciousness selects among physically underdetermined outcomes, the demand-character analysed here — the felt grip of normative experience — may be precisely the mechanism through which valence guides that selection. Normative force would then be not merely evidence for consciousness but part of its causal machinery.
 
-The Map takes the opposite view: the reality of consciousness is partly confirmed by the reality of normativity. We know that some things genuinely matter — suffering is genuinely bad, truth genuinely worth pursuing, beauty genuinely worth attending to. If these convictions are correct, whatever grounds them must be real. Consciousness grounds them.
+The Map takes the opposite view: the reality of consciousness is partly confirmed by the reality of normativity. We know that some things genuinely matter — suffering is genuinely bad, truth genuinely worth pursuing, beauty genuinely worth attending to. If these convictions are correct, whatever grounds them must be real. The Map holds that consciousness grounds them: truth's worth, though not logical validity.
 
 ## What Would Challenge This View?
 
