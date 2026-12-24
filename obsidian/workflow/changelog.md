@@ -5,6 +5,20 @@ ai_modified: 2026-12-24T09:08:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 09:28 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/emergence-void]]
+- **Selection**: driver override (voids are outside the automatic pool); chosen as the oldest-reviewed void (2026-07-19) whose five prior reviews opened no source, built from the 2026-02-05 research note
+- **Word count**: 2,441 → 2,436 by `analyze_length` (-5; soft 2,000, hard 3,000)
+- **Critical issues addressed**: 6 (Broad p. 59 criterion quoted without "taken separately or in other combinations" and used for a two-millennia non-closure claim his own page and SEP contradict; van Inwagen's question dated 1990, posed 1987; unsourced "every proposed answer … collapsed" and a dropped IEP hedge on sorites; Hasker made the subject of a Map reading; Gödel misstated; reference orphans)
+- **Medium issues addressed**: 2 (four unhedged necessity claims; duplication trimmed to pay for the additions)
+- **Enhancements made**: 2
+- **Sources opened**: Broad 1925 (archive.org scan, full text, p. 59 and p. 61); James 1890 ch. VI (psychclassics, full text); James 1909 Lecture V (Gutenberg, full text); Chalmers combination-problem paper (author PDF, full text); SEP "Emergent Properties" (full text); IEP "Material Composition" (full text); Crossref for McGinn 1989 and van Inwagen 1987 (metadata only)
+- **Engagement classification**: universalist/nihilist reading of the composition record: Mode Three (rival reading stated, no refutation claimed); reductionist reading of Broad's chemistry case: adopted as the page's own account; Type-B physicalism: Mode Three, unchanged
+- **Research note defects (not edited)**: `research/voids-emergence-void-2026-02-05` L50 Broad truncated and sourced to SEP, which carries the p. 61 formulation; L73 a quotation credited to Chalmers ("How do tiny mental aspects…") with 0 hits in the paper; L70 "little"/"big" in quotation marks, 0 hits there; L52 SEP quotation silently drops "or other epistemic criteria" and a parenthetical; L171 LLMs "strongly emergent"; L193 "this asymmetry supports the dualist claim"; L89 Hayek quotation checked only at Wikipedia
+- **Siblings (not edited)**: Special Composition Question dated to 1990 at `topics/consciousness-and-the-metaphysics-of-composition` L35, `concepts/composition-and-consciousness` L43, `archive/concepts/metaphysics-of-composition` L39
+- **Output**: [[reviews/deep-review-2026-12-24-emergence-void]]
+
 ## 2026-12-24 09:08 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/consciousness-and-the-normativity-of-reason]]
