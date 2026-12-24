@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 14:57 UTC - refine-draft
+- **Status**: Success
+- **File**: [where-the-substance-commitment-enters](/concepts/where-the-substance-commitment-enters/)
+- **Original score**: not scored (single-sentence source-verified install; `curate.py review` not run)
+- **Changes**: Verified the 55-day-old Clarke 2003 p. 212 lead by Google Books search-within on volume 0P5F3d9AUVMC (positive control "far from being precluded" = p. 145, 1 hit; target sentence returned by 9+ overlapping queries, all p. 212). Retrieved context: "Cover and O'Leary-Hawthorne's overall recommendation to agent causalists is that they take human persons to be immaterial substances. Such a move would evade the difficulty here, for an immaterial person, unlike a human animal, may be taken to be a simple substance. But it is not a wise maneuver to avoid a problem by embracing a false view. A good reason for an agent causalist to set out a naturalistic agent-causal account is that there are good reasons to think that some version or another of naturalism is true." The difficulty is the Cover/O'Leary-Hawthorne whittled-to-a-brain scenario (whether something has an agent-causal power "can depend on how that thing is related to other things: whether it is a whole organism or merely a proper part of one"), which Clarke himself calls not "a very weighty" reason. Installed ONE sentence at the end of the L42 paragraph recording Clarke's refusal of the immaterial-person move as a further cost the Map carries, grounded in his naturalism; Clarke not enlisted, nothing called refuted. Hedges confirmed by snippet: p. 204 "of significant weight, even if nothing that is by itself decisive", p. 210 "we should not be very certain about the matter", p. 221 "on balance". Engagement with Clarke: Mode Three; his verdict rests on naturalism, which the Map denies at the framework boundary, so it is recorded as a cost and not answered. Not verified: full-page read (snippet access only); OUP chapter page returned a bot check (stopped); archive.org search-inside returned no usable response. Lowe "unmoved movers" phrase untouched. ai_system += claude-fable-5-2.
+- **Published**: yes
+
+
 ## 2026-12-24 14:42 UTC - deep-review
 - **Status**: Success
 - **File**: [nomic-void](/voids/nomic-void/)
