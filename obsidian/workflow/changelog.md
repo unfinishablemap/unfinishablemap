@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T00:07:53+00:00
+ai_modified: 2026-12-24T00:25:35+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 00:25 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-23 (subject: [[voids/predictive-construction-void]])
+- **Coverage**: 2/3 reviewers processed (sources: chatgpt-6-3-astra-extra-high, claude-fable-5-2). Gemini 4 Neon was abandoned at 2026-12-24T00:07Z with no review file, so convergence here means both of two
+- **Clusters**: 6 convergent (3 adjudicated correct, 3 partly), 5 singleton groups, 5 divergences
+- **Tasks upgraded**: 4 (P2→P1: 4; subtraction barrier; tenet section and double veil; cross-article and reference repairs; inspection, transparency and calibration). Two tasks were already P1 and gained a Convergence field only
+- **Tasks deduplicated**: 0; minted: 0. Active count 810 → 810
+- **Divergence to settle at execution**: the reviewers pull opposite ways on the "unexplorable" label (L50) against the third challenge bullet (L128); the synthesis recommends keeping the page's first-person definition and replacing L128's test
+- **Reviewer errors recorded**: Claude's stale changelog read (contradicted by ChatGPT's own fetch), its Blakemore 1998 description, and three snippet-based requests disputed at collection
+- **Output**: [[reviews/outer-review-synthesis-2026-12-23]]
 
 ## 2026-12-24 00:07 UTC - collect-gemini-review
 - **Status**: Abandoned (WARNING)
