@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Double Bookkeeping: Delusions Held but Not Acted On, and Whether a Delusion Is a Belief"
 created: 2026-10-31
-modified: 2026-10-31
+modified: 2026-12-24
 human_modified: null
-ai_modified: 2026-10-31T01:29:23+00:00
+ai_modified: 2026-12-24T20:25:52+00:00
 draft: false
 description: "Bleuler coined double bookkeeping in 1911 for orientation, not action. The inaction it now names counts against unrestricted doxasticism about delusion but establishes no rival. Fold into the alief article."
 topics:
@@ -213,6 +213,8 @@ target_slug: alief-and-acting-against-belief
 - **L127** ("None of the authors discussed here defends dualism") remains true with the new authors added; no edit.
 
 ## Recommended Fold {#fold}
+
+[Folded 2026-12-24 into topics/alief-and-acting-against-belief; adaptations: host re-measured at 3,447 (not 3,351), so the draft was cut to fit an end ceiling of 3,975 (installed 3,975). Dropped: the Egan "bimagination" clause and reference; the Anton clause; Bleuler's "apathy" quotation; the Further Reading line; and the whole Currie/second-factor inference (left in this note only). Added: an explicit statement that the alief–delusion comparison is the Map's own analogy; "on the Map's reading" on the table mapping; a clause that Bleuler's p. 129 also records patients who act; Wessely's "violent behaviour ... was uncommon"; a closing sentence that the dispute is no evidence for the tenets. Seven references added (Bayne & Pacherie 2005; Bleuler 1911/1950; Bortolotti & Broome 2012; Currie 2000; Porcher 2024; Schwitzgebel 2012; Wessely et al. 1993). The Capgras link moved to the Schwitzgebel sentence.]
 
 **Host**: `topics/alief-and-acting-against-belief`, 3,351 words by `analyze_length`. The topics hard threshold is 4,000 (gate `>=`), so headroom is 4,000 − 1 − 3,351 = 648. Re-measure before editing.
 **Placement**: a new `##` section **after** `## A Parity With Doxastic Involuntarism` (ending L121) and **immediately before** `## Relation to Site Perspective`. That keeps the effort → noticing → parity sequence intact, and "the table above" still resolves.

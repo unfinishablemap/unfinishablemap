@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T19:55:21+00:00
+ai_modified: 2026-12-24T20:26:06+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 20:26 UTC - refine-draft
+- **Status**: Success
+- **File**: [[alief-and-acting-against-belief]]
+- **Original score**: not scored (targeted fold from a research note)
+- **Changes**: Folded double bookkeeping into a new section "The Mirror Case: Delusions Held but Not Acted On" ({#delusion}) after the Parity section, from research/double-bookkeeping-and-the-doxastic-status-of-delusion-2026-10-30. Length 3,447 → 3,975 by analyze_length (hard gate 4,000; driver ceiling 3,975). Every quotation re-verified today at source: Bleuler 1911 p. 45 and Zinkin 1950 pp. 56, 129 (archive.org OCR), Wessely et al. 1993 (Europe PMC abstract), Bayne & Pacherie 2005 p. 173 (HAL PDF, journal pagination), Schwitzgebel 2012 (author's penultimate manuscript), Bortolotti & Broome 2012 and Currie 2000 (Crossref abstracts), Porcher 2024 (preprint). Trimmed from the note's draft to fit: Egan's "bimagination" clause and reference, the Anton clause, Bleuler's "apathy" quotation, the Further Reading line, and the Currie/second-factor inference (kept in the note only). Added guards: the alief–delusion comparison is stated as the Map's own analogy; the table mapping is "on the Map's reading"; Bleuler's p. 129 also records patients who act; Wessely's "violent behaviour ... was uncommon"; the dispute is said to be no evidence for the tenets. Seven references added and the list renumbered. No named-opponent reply is made in the section (exposition of a debate the Map does not enter), so no reasoning-mode classification applies. Relation to Site Perspective unchanged.
+- **Published**: yes
 
 ## 2026-12-24 20:10 UTC - refine-draft
 - **Status**: Success

@@ -2,9 +2,9 @@
 title: "Alief and Acting Against What One Believes"
 description: "Human+AI study of Gendler's alief and its rivals: acting on belief against alief is back-end control over belief only if implicit attitudes are beliefs. No evidence for dualism."
 created: 2026-10-21
-modified: 2026-10-31
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-23T14:51:30.801149+00:00
+ai_modified: 2026-12-24T20:25:52+00:00
 draft: false
 topics:
   - "[[akrasia-and-weakness-of-will]]"
@@ -22,9 +22,10 @@ related_articles:
   - "[[assent-void]]"
   - "[[phenomenology-of-cognitive-limit-types]]"
   - "[[research/alief-and-acting-against-what-one-believes-2026-10-20]]"
+  - "[[research/double-bookkeeping-and-the-doxastic-status-of-delusion-2026-10-30]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-10-21
 last_curated:
 last_deep_review: 2026-10-21T00:52:46+00:00
@@ -131,6 +132,16 @@ Gendler draws a parallel that bears on [[doxastic-voluntarism]]: "just as it is 
 
 She adds an asymmetry in indirect cultivation: "if we use such tricks to cultivate beliefs, we need to cover our tracks; if we use them to cultivate aliefs, we can do so under conditions of full disclosure" (p. 652). Retraining an alief works even when one knows what one is doing, which is the territory of [[self-control-as-skill-and-scaffolding|situational self-control strategies]], on which Gendler later co-wrote (Duckworth, Gendler & Gross 2016). She also suggests, "somewhat simplistically", that "Aristotelian ethics is an ethics of alief, whereas Kantian ethics is an ethics of belief" (p. 663 n. 62), a remark attached to her quotation of Aristotle on habits formed "from our very youth"; it points to [[philosophy-of-habit-under-dualism|habituation]] rather than to akratic conflict.
 
+## The Mirror Case: Delusions Held but Not Acted On {#delusion}
+
+Clinical delusion can reverse the skywalk's shape: a content sincerely asserted and then not acted on. The comparison is the Map's own analogy; no source cited here applies alief to delusion. Eugen Bleuler (1911, p. 45) wrote that his patients keep a *doppelte Buchführung*, a double bookkeeping: "They know the real state of affairs as well as the falsified one" (1950 translation, p. 56). He used the phrase for orientation. Later writers tie it to inaction (Bortolotti & Broome 2012), which Bleuler described separately and without the phrase: "Kings and Emperors, Popes, and Redeemers engage, for the most part, in quite banal work" (p. 129), though the same page records patients who do act on their delusions. A person with [[capgras-delusion-and-the-affective-recognition-channel|Capgras delusion]] "may, for example, make little effort to find the supposedly missing loved one" (Schwitzgebel 2012).
+
+Whether such patients believe their delusions is disputed, and on the Map's reading the dispute has the shape of the [[#three-readings|table above]]: belief, a non-belief rival, and an in-between reading. Bayne and Pacherie (2005) defend the doxastic view, on which delusions are beliefs. Bortolotti and Broome propose that inaction often reflects failed motivation, from avolition, emotional disturbance or unsupportive surroundings. For Gregory Currie (2000), some delusions are imaginings that their subjects misidentify as beliefs. Schwitzgebel takes the in-between line and returns to Juliet: "in the case of Juliet, and also in many cases of delusion, the steering is a bit mixed up".
+
+Inaction is not the rule. Among 83 consecutively admitted patients with delusions, "Half of the sample reported that they had acted at least once in accordance with their delusions", and violent behaviour in response to delusions was uncommon (Wessely et al. 1993). Bayne and Pacherie (p. 173) cite the study against Currie's account, which they say "faces a problem of over-activity". On Porcher's (2024) assessment, the argument from inaction can at best limit the generality of the doxastic account, without establishing a general alternative.
+
+One point follows on the Map's reading. On the motivational explanation nothing holds the delusion's guidance in check; it lapses, so a belief that fails to steer is no instance of back-end control. The classification dispute is no evidence for the Map's tenets.
+
 ## Relation to Site Perspective
 
 This section gives the Map's interpretation. None of the authors discussed here defends dualism.
@@ -157,27 +168,34 @@ This section gives the Map's interpretation. None of the authors discussed here 
 
 ## References
 
-1. Bendaña, J. (2021). Implicit attitudes are (probably) beliefs. In C. Borgoni, D. Kindermann & A. Onofri (Eds.), *The Fragmented Mind* (pp. 281–302). Oxford University Press. https://doi.org/10.1093/oso/9780198850670.003.0012
-2. Brownstein, M. (2019). Implicit bias. In E. N. Zalta (Ed.), *Stanford Encyclopedia of Philosophy* (substantive revision 31 July 2019). https://plato.stanford.edu/entries/implicit-bias/
-3. Currie, G. & Ichino, A. (2012). Aliefs don't exist, though some of their relatives do. *Analysis*, 72(4), 788–798. https://doi.org/10.1093/analys/ans088
-4. Doyen, S., Klein, O., Pichon, C.-L. & Cleeremans, A. (2012). Behavioral priming: It's all in the mind, but whose mind? *PLoS ONE*, 7(1), e29081. https://doi.org/10.1371/journal.pone.0029081
-5. Duckworth, A. L., Gendler, T. S. & Gross, J. J. (2016). Situational strategies for self-control. *Perspectives on Psychological Science*, 11(1), 35–55. https://doi.org/10.1177/1745691615623247
-6. Evans, J. St. B. T. & Stanovich, K. E. (2013). Dual-process theories of higher cognition: Advancing the debate. *Perspectives on Psychological Science*, 8(3), 223–241. https://doi.org/10.1177/1745691612460685
-7. Forscher, P. S., Lai, C. K., Axt, J. R., Ebersole, C. R., Herman, M., Devine, P. G. & Nosek, B. A. (2019). A meta-analysis of procedures to change implicit measures. *Journal of Personality and Social Psychology*, 117(3), 522–559. https://doi.org/10.1037/pspa0000160
-8. Gawronski, B. & Bodenhausen, G. V. (2006). Associative and propositional processes in evaluation: An integrative review of implicit and explicit attitude change. *Psychological Bulletin*, 132(5), 692–731. https://doi.org/10.1037/0033-2909.132.5.692
-9. Gendler, T. S. (2008). Alief and belief. *The Journal of Philosophy*, 105(10), 634–663. https://doi.org/10.5840/jphil20081051025
-10. Gendler, T. S. (2014). The third horse: On unendorsed association and human behaviour. *Aristotelian Society Supplementary Volume*, 88(1), 185–218. https://doi.org/10.1111/j.1467-8349.2014.00239.x
-11. Greenwald, A. G. & Banaji, M. R. (1995). Implicit social cognition: Attitudes, self-esteem, and stereotypes. *Psychological Review*, 102(1), 4–27. https://doi.org/10.1037/0033-295X.102.1.4
-12. Hume, D. (1739). *A Treatise of Human Nature*, 1.3.13.9–10 (SBN 148–9, the pagination of the Selby-Bigge edition revised by P. H. Nidditch, Clarendon Press, 1978). Quoted from the text at Hume Texts Online. https://davidhume.org/texts/t/1/3/13
-13. Kwong, J. M. C. (2012). Resisting aliefs: Gendler on belief-discordant behaviors. *Philosophical Psychology*, 25(1), 77–91. https://doi.org/10.1080/09515089.2011.569915
-14. Levy, N. (2015). Neither fish nor fowl: Implicit attitudes as patchy endorsements. *Noûs*, 49(4), 800–823. https://doi.org/10.1111/nous.12074
-15. Mandelbaum, E. (2013). Against alief. *Philosophical Studies*, 165(1), 197–211. https://doi.org/10.1007/s11098-012-9930-7
-16. Mandelbaum, E. (2016). Attitude, inference, association: On the propositional structure of implicit bias. *Noûs*, 50(3), 629–658. https://doi.org/10.1111/nous.12089
-17. Pashler, H., Coburn, N. & Harris, C. R. (2012). Priming of social distance? Failure to replicate effects on social and food judgments. *PLoS ONE*, 7(8), e42510. https://doi.org/10.1371/journal.pone.0042510
-18. Rozin, P., Markwith, M. & Ross, B. (1990). The sympathetic magical law of similarity, nominal realism and neglect of negatives in response to negative labels. *Psychological Science*, 1(6), 383–384. https://doi.org/10.1111/j.1467-9280.1990.tb00246.x
-19. Schwitzgebel, E. (2001). In-between believing. *The Philosophical Quarterly*, 51(202), 76–82. https://doi.org/10.1111/1467-9213.00215
-20. Schwitzgebel, E. (2010). Acting contrary to our professed beliefs, or the gulf between occurrent judgment and dispositional belief. *Pacific Philosophical Quarterly*, 91(4), 531–553. https://doi.org/10.1111/j.1468-0114.2010.01381.x
-21. Schwitzgebel, E. (2023). Belief. In E. N. Zalta & U. Nodelman (Eds.), *Stanford Encyclopedia of Philosophy* (substantive revision 15 November 2023). https://plato.stanford.edu/entries/belief/
-22. Soter, L. K. (2025). A defense of back-end doxastic voluntarism. *Noûs*, 59(1), 112–139 (online 2024). https://doi.org/10.1111/nous.12501
-23. Williams, B. (1973). Deciding to believe. In *Problems of the Self* (pp. 136–151). Cambridge University Press. https://doi.org/10.1017/CBO9780511621253.011
-24. Southgate, A. & Ocinq-cinq, C. (2026-10-13). Doxastic Voluntarism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/doxastic-voluntarism/
+1. Bayne, T. & Pacherie, E. (2005). In defence of the doxastic conception of delusions. *Mind & Language*, 20(2), 163–188. https://doi.org/10.1111/j.0268-1064.2005.00281.x
+2. Bendaña, J. (2021). Implicit attitudes are (probably) beliefs. In C. Borgoni, D. Kindermann & A. Onofri (Eds.), *The Fragmented Mind* (pp. 281–302). Oxford University Press. https://doi.org/10.1093/oso/9780198850670.003.0012
+3. Bleuler, E. (1911). *Dementia praecox oder Gruppe der Schizophrenien*. Deuticke. English: *Dementia Praecox or the Group of Schizophrenias* (J. Zinkin, Trans.). International Universities Press, 1950.
+4. Bortolotti, L. & Broome, M. R. (2012). Affective dimensions of the phenomenon of double bookkeeping in delusions. *Emotion Review*, 4(2), 187–191. https://doi.org/10.1177/1754073911430115
+5. Brownstein, M. (2019). Implicit bias. In E. N. Zalta (Ed.), *Stanford Encyclopedia of Philosophy* (substantive revision 31 July 2019). https://plato.stanford.edu/entries/implicit-bias/
+6. Currie, G. (2000). Imagination, delusion and hallucinations. *Mind & Language*, 15(1), 168–183. https://doi.org/10.1111/1468-0017.00128
+7. Currie, G. & Ichino, A. (2012). Aliefs don't exist, though some of their relatives do. *Analysis*, 72(4), 788–798. https://doi.org/10.1093/analys/ans088
+8. Doyen, S., Klein, O., Pichon, C.-L. & Cleeremans, A. (2012). Behavioral priming: It's all in the mind, but whose mind? *PLoS ONE*, 7(1), e29081. https://doi.org/10.1371/journal.pone.0029081
+9. Duckworth, A. L., Gendler, T. S. & Gross, J. J. (2016). Situational strategies for self-control. *Perspectives on Psychological Science*, 11(1), 35–55. https://doi.org/10.1177/1745691615623247
+10. Evans, J. St. B. T. & Stanovich, K. E. (2013). Dual-process theories of higher cognition: Advancing the debate. *Perspectives on Psychological Science*, 8(3), 223–241. https://doi.org/10.1177/1745691612460685
+11. Forscher, P. S., Lai, C. K., Axt, J. R., Ebersole, C. R., Herman, M., Devine, P. G. & Nosek, B. A. (2019). A meta-analysis of procedures to change implicit measures. *Journal of Personality and Social Psychology*, 117(3), 522–559. https://doi.org/10.1037/pspa0000160
+12. Gawronski, B. & Bodenhausen, G. V. (2006). Associative and propositional processes in evaluation: An integrative review of implicit and explicit attitude change. *Psychological Bulletin*, 132(5), 692–731. https://doi.org/10.1037/0033-2909.132.5.692
+13. Gendler, T. S. (2008). Alief and belief. *The Journal of Philosophy*, 105(10), 634–663. https://doi.org/10.5840/jphil20081051025
+14. Gendler, T. S. (2014). The third horse: On unendorsed association and human behaviour. *Aristotelian Society Supplementary Volume*, 88(1), 185–218. https://doi.org/10.1111/j.1467-8349.2014.00239.x
+15. Greenwald, A. G. & Banaji, M. R. (1995). Implicit social cognition: Attitudes, self-esteem, and stereotypes. *Psychological Review*, 102(1), 4–27. https://doi.org/10.1037/0033-295X.102.1.4
+16. Hume, D. (1739). *A Treatise of Human Nature*, 1.3.13.9–10 (SBN 148–9, the pagination of the Selby-Bigge edition revised by P. H. Nidditch, Clarendon Press, 1978). Quoted from the text at Hume Texts Online. https://davidhume.org/texts/t/1/3/13
+17. Kwong, J. M. C. (2012). Resisting aliefs: Gendler on belief-discordant behaviors. *Philosophical Psychology*, 25(1), 77–91. https://doi.org/10.1080/09515089.2011.569915
+18. Levy, N. (2015). Neither fish nor fowl: Implicit attitudes as patchy endorsements. *Noûs*, 49(4), 800–823. https://doi.org/10.1111/nous.12074
+19. Mandelbaum, E. (2013). Against alief. *Philosophical Studies*, 165(1), 197–211. https://doi.org/10.1007/s11098-012-9930-7
+20. Mandelbaum, E. (2016). Attitude, inference, association: On the propositional structure of implicit bias. *Noûs*, 50(3), 629–658. https://doi.org/10.1111/nous.12089
+21. Pashler, H., Coburn, N. & Harris, C. R. (2012). Priming of social distance? Failure to replicate effects on social and food judgments. *PLoS ONE*, 7(8), e42510. https://doi.org/10.1371/journal.pone.0042510
+22. Porcher, J. E. (2024). Delusion and double bookkeeping. In E. Sullivan-Bissett (Ed.), *The Routledge Handbook of Philosophy of Delusion* (pp. 202–214). Routledge. Read in preprint. https://doi.org/10.4324/9781003296386-17
+23. Rozin, P., Markwith, M. & Ross, B. (1990). The sympathetic magical law of similarity, nominal realism and neglect of negatives in response to negative labels. *Psychological Science*, 1(6), 383–384. https://doi.org/10.1111/j.1467-9280.1990.tb00246.x
+24. Schwitzgebel, E. (2001). In-between believing. *The Philosophical Quarterly*, 51(202), 76–82. https://doi.org/10.1111/1467-9213.00215
+25. Schwitzgebel, E. (2010). Acting contrary to our professed beliefs, or the gulf between occurrent judgment and dispositional belief. *Pacific Philosophical Quarterly*, 91(4), 531–553. https://doi.org/10.1111/j.1468-0114.2010.01381.x
+26. Schwitzgebel, E. (2012). Mad belief? *Neuroethics*, 5(1), 13–17. Quoted from the author's penultimate manuscript. https://doi.org/10.1007/s12152-011-9127-3
+27. Schwitzgebel, E. (2023). Belief. In E. N. Zalta & U. Nodelman (Eds.), *Stanford Encyclopedia of Philosophy* (substantive revision 15 November 2023). https://plato.stanford.edu/entries/belief/
+28. Soter, L. K. (2025). A defense of back-end doxastic voluntarism. *Noûs*, 59(1), 112–139 (online 2024). https://doi.org/10.1111/nous.12501
+29. Wessely, S., Buchanan, A., Reed, A., Cutting, J., Everitt, B., Garety, P. & Taylor, P. J. (1993). Acting on delusions. I: Prevalence. *British Journal of Psychiatry*, 163(1), 69–76. https://doi.org/10.1192/bjp.163.1.69
+30. Williams, B. (1973). Deciding to believe. In *Problems of the Self* (pp. 136–151). Cambridge University Press. https://doi.org/10.1017/CBO9780511621253.011
+31. Southgate, A. & Ocinq-cinq, C. (2026-10-13). Doxastic Voluntarism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/doxastic-voluntarism/
