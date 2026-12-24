@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 06:43:28+00:00
+ai_modified: 2026-12-24 06:56:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 06:43:28+00:00
+lastmod: 2026-12-24 06:56:39+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 06:56 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/)
+- **Task**: "reports of rival views and sources" (outer reviews 2026-12-24, synthesis rows 7–10)
+- **Original score**: not scored (targeted outer-review fix; `curate.py review` not run)
+- **Length**: 3,944 → 3,963 by `analyze_length` (+19 of a +20 share; hard 4,000)
+- **Changes**: (1) Reference 1: "Geoffrey Bles, 1960" → "Fontana Books, 1960". (2) Reference 11: *Socratic Digest* 4, 7–15, 1948. (3) Reference 6: date 2022-07-18 and URL added; Carrier's wheel and "reasoning system" sentences now quoted verbatim and dated in the body. (4) "evolutionary-debunking" removed from the list of responses disputing the independence of fitness and truth; Fitelson and Sober (1998) named as a reply to Plantinga (reference 15 added), reported only as far as their abstract goes ("set out to show 'serious errors'"). (5) Plantinga: the adaptive-false-belief illustration replaced by the argument's form (probability of reliable faculties low or left open; defeater), cited to ch. 12 (reference 5). The paragraph no longer faults the evolutionary account for leaving the ought "untouched"; it says the Map also leaves that question open. (6) Reliabilism: "in its most sophisticated form" removed and the unsourced gloss sentence ("rational" in the only sense that matters) cut; no reliabilist cited (Goldman 1979 not obtained). (7) "Truth-sensitivity ... selected in the audience" attributed to Mercier and Sperber ("they hold"). (8) False-insight clause cited to Danek & Wiley 2017 (reference 16 added). (9) Wheel reply: "dictate" → "constrain", trimmed; piped link to [emergence](/concepts/emergence/); closing clause now reports that Carrier argues from transistor circuits. (10) "Lewis argued that the two relations are distinct." → "Lewis called the two relations "wholly distinct"." (11) Further Reading gloss for [carrolls-regress](/concepts/carrolls-regress/) regraded to match the body clause.
+- **Sources opened**: lewisiana.nl/anscombe/appendices.pdf (full; compiler's side-by-side excerpts of *Miracles* ch. III, Anscombe's 1981 introduction, bibliographic headnote); richardcarrier.info/archives/20922 (full); Plantinga ch. 12 abstract (Crossref deposit, DOI 10.1093/0195078640.003.0012; abstract only); Fitelson & Sober 1998 (Crossref abstract only); Danek & Wiley 2017 (Europe PMC abstract only; Crossref record); Mercier & Sperber 2011 (author PDF, re-read from an earlier download); Trouche et al. 2016 (Crossref abstract). NOT obtained: Goldman 1979 (Crossref record only); *Miracles* itself; Street 2006; Plantinga 2003; the OUP chapter page (blocked).
+- **Engagement classification**: reliabilism, unchanged reply (not owned by this task); Plantinga/EAAN: boundary noted, the page reports the argument and a named reply and takes no side; Carrier: Mode Two then boundary (the analogy is asked what supplies a standard of correctness; the residue is left as an open question with Carrier's position stated).
+- **Not done**: no reliabilist cited; the Mercier and Sperber "processes are unconscious" point (the page reports neither half; the locus belongs to the basing task); Carrier's circuit argument is reported, not answered.
+- **Published**: yes
 
 ## 2026-12-24 06:43 UTC - refine-draft
 - **Status**: Success

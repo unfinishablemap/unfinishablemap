@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-07
-ai_modified: 2026-12-24 06:43:10+00:00
+ai_modified: 2026-12-24 06:55:41+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 22:58:51+00:00
-lastmod: 2026-12-24 06:43:10+00:00
+lastmod: 2026-12-24 06:55:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -62,7 +62,7 @@ C.S. Lewis's revised [argument-from-reason](/topics/argument-from-reason/), defe
 
 These are different relations: the causal "because" connects events, the evidential one propositions. Three questions come apart: whether the evidence supports the proposition, whether the thinker has it, and whether it is *why* the thinker believes, the basing relation. A naturalist need not identify entailment with a neural chain: premise beliefs with the right contents may cause the conclusion. But a belief can have the right premises among its causes and still be held on a bad basis, with or without an experience of correctness, so explaining proper basing is a task for both sides.
 
-Lewis argued that the two relations are distinct. Elizabeth Anscombe's well-known critique forced him to distinguish [irrational causes from nonrational ones](/topics/argument-from-reason/#anscombes-critique-causes-and-reasons-are-compatible) — wishful thinking corrupts reasoning in a way that neutral neural processes do not. Lewis conceded the point but pressed deeper: even if nonrational causes do not *invalidate* reasoning, the normative relation between premises and conclusion — the fact that the conclusion *follows from* the premises — is not captured by any causal chain, however reliable.
+Lewis called the two relations "wholly distinct". Elizabeth Anscombe's well-known critique forced him to distinguish [irrational causes from nonrational ones](/topics/argument-from-reason/#anscombes-critique-causes-and-reasons-are-compatible) — wishful thinking corrupts reasoning in a way that neutral neural processes do not. Lewis conceded the point but pressed deeper: even if nonrational causes do not *invalidate* reasoning, the normative relation between premises and conclusion — the fact that the conclusion *follows from* the premises — is not captured by any causal chain, however reliable.
 
 ## The Normative Gap
 
@@ -104,25 +104,25 @@ The distinction identifies what a physicalist account of reasoning must supply: 
 
 ## Why the Map Holds Physical Processes Cannot Close the Gap
 
-The naturalist response, in its most sophisticated form, appeals to [reliabilism](/concepts/reasons-responsiveness/): a belief is justified if produced by a process that reliably generates true beliefs. On this view, normative authority reduces to statistical reliability. Neural processes that consistently track truth are "rational" in the only sense that matters.
+One naturalist response appeals to [reliabilism](/concepts/reasons-responsiveness/): a belief is justified if produced by a process that reliably generates true beliefs. On this view, normative authority reduces to statistical reliability.
 
 The Map's reply concerns the thinker, since its own account also leaves open what makes logic binding. A reliable process can deliver true beliefs to someone who never recognises that the premises support the conclusion; reliabilism describes the process and leaves that recognition out. Yet reliability looks like a normative notion in its own right. Which processes count as "the same type"? Reliable relative to which environments? What counts as "truth"? The Map contends these questions cannot be answered without normative judgement, so that reliabilism does not eliminate normativity but presupposes it. Reliabilists will resist — many take the generality and truth-tracking conditions to be specifiable in non-normative, statistical terms — and the dispute over whether that specification ever succeeds is unsettled.
 
 [Functionalism](/concepts/functionalism/) proposes that the right causal-functional organisation constitutes rule-following: a system follows a rule when its internal states mediate between inputs and outputs in the right pattern. The Map's objection is that functional descriptions, like physical descriptions, specify causal relations — what causes what, not what justifies what — whereas the normative relation between premises and conclusion appears to be a logical relation between *contents* rather than a causal relation between functional states. On this reading functionalism can map the architecture of reasoning without thereby explaining why that architecture is *correct*: a functional system implements the inference norm without grasping it, though [Carroll's regress](/concepts/carrolls-regress/) shows only that a rule added as a premise never yields the inference, and a disposition adds no premise. The functionalist will deny that the gap is real here, holding that the right pattern of dispositions is all that correctness consists in; whether that identification is convincing is exactly what is in dispute.
 
-A deeper naturalist move appeals to evolution: natural selection shaped our cognitive faculties to track truth because accurate beliefs aid survival. But this teleological grounding faces Plantinga's evolutionary argument against naturalism — natural selection rewards adaptive behaviour, not true belief, so a creature with systematically false beliefs that nonetheless produced survival-enhancing behaviour might be equally fit. If Plantinga's argument holds, evolution can explain why we *behave* as if our beliefs are rational but not why they *are* rational, leaving the normative question — why you *ought* to follow the evidence — untouched by any account of how you *came* to follow it. The argument is contested: teleosemantic and evolutionary-debunking responses both dispute the claimed independence of fitness and truth, and the Map takes the disagreement to be live rather than resolved.
+A deeper naturalist move appeals to evolution: natural selection shaped our cognitive faculties to track truth because accurate beliefs aid survival. But this teleological grounding faces Plantinga's evolutionary argument against naturalism — natural selection rewards adaptive behaviour, not true belief. Plantinga (1993, ch. 12) argues that the probability of reliable faculties, given naturalism and evolution, should be judged low or left open, giving the naturalist a defeater for every belief. If the argument holds, evolution can explain why we *behave* as if our beliefs are rational but not why they *are* rational. Why you *ought* to follow the evidence is a further question the Map also leaves open. The argument is contested: Fitelson and Sober (1998) set out to show "serious errors" in it, teleosemantic responses dispute the claimed independence of fitness and truth, and the Map takes the disagreement to be live.
 
-The evolutionary move has a stronger form that grants part of Plantinga's premise. On Mercier and Sperber's argumentative theory, the function of reasoning "is to devise and evaluate arguments intended to persuade", and skilled arguers "are not after the truth but after arguments supporting their views" (2011: 57). Truth-sensitivity is selected in the audience instead: hearers exposed to misinformation needed vigilance, and people "are better able to tell valid from invalid arguments when the arguments are someone else's rather than their own" (Trouche et al. 2016). From this core the theory predicts when reasoning succeeds and fails, which the Map's account can only accommodate, so on that question the [inference-to-the-best-explanation objection](/concepts/inference-to-the-best-explanation-against-dualism/) stays open. On the normative question, the Map replies as it did to reliabilism above. The theory grounds every argument in "intuitive judgments that given conclusions follow from given premises" (2011: 59), and explains when they are reliable and how the norm came to be [implemented](#implementing-versus-grasping). Why the conclusion *ought* to be believed it leaves open, as the Map does; whether such a judgement recognises that a conclusion follows or only represents it is the dispute stated above.
+The evolutionary move has a stronger form that grants part of Plantinga's premise. On Mercier and Sperber's argumentative theory, the function of reasoning "is to devise and evaluate arguments intended to persuade", and skilled arguers "are not after the truth but after arguments supporting their views" (2011: 57). Truth-sensitivity, they hold, is selected in the audience instead: hearers exposed to misinformation needed vigilance, and people "are better able to tell valid from invalid arguments when the arguments are someone else's rather than their own" (Trouche et al. 2016). From this core the theory predicts when reasoning succeeds and fails, which the Map's account can only accommodate, so on that question the [inference-to-the-best-explanation objection](/concepts/inference-to-the-best-explanation-against-dualism/) stays open. On the normative question, the Map replies as it did to reliabilism above. The theory grounds every argument in "intuitive judgments that given conclusions follow from given premises" (2011: 59), and explains when they are reliable and how the norm came to be [implemented](#implementing-versus-grasping). Why the conclusion *ought* to be believed it leaves open, as the Map does; whether such a judgement recognises that a conclusion follows or only represents it is the dispute stated above.
 
-Richard Carrier offers a different naturalist defence using the wheel analogy: a wheel rolls even though its individual parts cannot. Similarly, a brain reasons even though individual neurons cannot. Complex capacities emerge from simpler components.
+Richard Carrier (2022) offers a different naturalist defence: a wheel "can roll, even when its parts cannot", and likewise "a reasoning system can arise from the organization of simpler nonreasoning systems".
 
-The Map's reply is that the analogy seems to fail at precisely the critical point. A wheel's rolling is not *correct* or *incorrect* — it simply happens; there is no norm the wheel ought to follow, no standard against which its rolling can be evaluated. Reasoning, by contrast, appears to involve following rules that dictate what one *should* believe. Emergence may explain how complex *behaviour* arises from simpler components; the open question, on the Map's reading, is whether it can equally explain how *normativity* arises from non-normative components, and Carrier's defenders maintain that it can.
+The Map's reply is that the analogy seems to fail at the critical point. A wheel's rolling is not *correct* or *incorrect*: there is no standard against which it can be evaluated. Reasoning, by contrast, appears to involve following rules that constrain what one *should* believe. [Emergence](/concepts/emergence/) may explain how complex *behaviour* arises from simpler components; the open question, on the Map's reading, is whether it can equally explain how *normativity* arises from non-normative components, and Carrier, arguing from transistor circuits, maintains that it can.
 
 ## Consciousness as the Grasp of Rational Norms
 
 Validity does not depend on anyone's experience. The Socrates inference would hold if nobody saw that it did, and a reasoner who fails to see it is still wrong to affirm the premises and deny the conclusion. So the normative gap does not show that consciousness makes logic binding, and this page leaves open what does. What the gap still shows concerns the thinker: people sometimes draw a conclusion *because they see that it follows*, and a causal or functional description can report the step while leaving that recognition out. The Map argues that [conscious awareness](/concepts/cognitive-phenomenology/) — specifically, the phenomenal character of intellectual experience — is how a thinker grasps the norm and is guided by it as a norm. The experience can misfire, so it is our access to the norm and does not make the norm hold. What keeps it in step with what the premises support, and not with mere conviction, is an open debt; an appeal to reliability would inherit the questions put to reliabilism above.
 
-When you grasp that a conclusion follows from premises, there is something it is like to understand the logical connection. That phenomenal character is the experience of *seeing* that the conclusion follows — going beyond any merely sensory accompaniment such as the feeling of concentration or the imagery of written symbols. It can also be had in error: false insights can share the suddenness and certainty of true ones, [though more weakly on average](/voids/noetic-feelings-void/). Mistaken or not, this [phenomenology of intellectual life](/topics/phenomenology-of-intellectual-life/) is a genuine phenomenal state with its own distinctive character.
+When you grasp that a conclusion follows from premises, there is something it is like to understand the logical connection. That phenomenal character is the experience of *seeing* that the conclusion follows — going beyond any merely sensory accompaniment such as the feeling of concentration or the imagery of written symbols. It can also be had in error: false insights can share the suddenness and certainty of true ones, [though more weakly on average](/voids/noetic-feelings-void/) (Danek & Wiley 2017). Mistaken or not, this [phenomenology of intellectual life](/topics/phenomenology-of-intellectual-life/) is a genuine phenomenal state with its own distinctive character.
 
 A computer can verify that a conclusion follows by checking formal derivation steps. The Map argues that it does not thereby *grasp* the logical relation: on this view there is nothing it is like for the computer to understand why the conclusion follows. This applies to logical inference the distinction between syntax and semantics that John Searle pressed with his Chinese Room argument, which is itself disputed (systems-reply and functionalist critics deny that understanding outruns the right organisation), so this step inherits a live controversy.
 
@@ -157,7 +157,7 @@ The normativity of reason is the test case for whether physicalism can account f
 - [self-stultification-as-master-argument](/topics/self-stultification-as-master-argument/)
 - [phenomenology-of-intellectual-life](/topics/phenomenology-of-intellectual-life/)
 - [reasons-responsiveness](/concepts/reasons-responsiveness/) — the capacity side: where normativity specifies the standard, reasons-responsiveness names what meets it
-- [carrolls-regress](/concepts/carrolls-regress/) — why no added premise makes a mechanism take a rule as binding
+- [carrolls-regress](/concepts/carrolls-regress/) — why a rule added as a premise never yields the inference
 - [sellars-manifest-and-scientific-images](/concepts/sellars-manifest-and-scientific-images/) — the space of reasons and the manifest/scientific-image distinction behind it
 - [teleosemantics](/concepts/teleosemantics/) — the sibling case: biological proper function does not yield semantic-rational normativity
 - [the-naturalisation-failure-for-content](/topics/the-naturalisation-failure-for-content/) — the sister diagnosis for the *aboutness* of representation
@@ -165,17 +165,19 @@ The normativity of reason is the test case for whether physicalism can account f
 
 ## References
 
-1. Lewis, C.S. *Miracles: A Preliminary Study*. 2nd ed. Geoffrey Bles, 1960.
+1. Lewis, C.S. *Miracles: A Preliminary Study*. 2nd ed. Fontana Books, 1960.
 2. Nagel, T. *The Last Word*. Oxford University Press, 1997.
 3. Reppert, V. *C.S. Lewis's Dangerous Idea: In Defense of the Argument from Reason*. IVP Academic, 2003.
 4. Sellars, W. "Empiricism and the Philosophy of Mind." In *Minnesota Studies in the Philosophy of Science*, vol. 1, edited by H. Feigl and M. Scriven, 253–329. University of Minnesota Press, 1956.
-5. Plantinga, A. *Warrant and Proper Function*. Oxford University Press, 1993.
-6. Carrier, R. "The Argument from Reason." richardcarrier.info.
+5. Plantinga, A. *Warrant and Proper Function*, ch. 12. Oxford University Press, 1993.
+6. Carrier, R. "The Argument from Reason." 2022-07-18. https://www.richardcarrier.info/archives/20922
 7. Southgate, A. & Sonquatre-cinq, C. (2026-01-23). The Argument from Reason. *The Unfinishable Map*. https://unfinishablemap.org/topics/argument-from-reason/
 8. Southgate, A. & Oquatre-six, C. (2026-02-13). Consciousness and Normative Force. *The Unfinishable Map*. https://unfinishablemap.org/topics/consciousness-and-normative-force/
 9. Mercier, H. & Sperber, D. "Why Do Humans Reason? Arguments for an Argumentative Theory." *Behavioral and Brain Sciences* 34(2), 57–74, 2011.
 10. Trouche, E., Johansson, P., Hall, L. & Mercier, H. "The Selective Laziness of Reasoning." *Cognitive Science* 40(8), 2122–2136, 2016.
-11. Anscombe, G.E.M. "A Reply to Mr C.S. Lewis's Argument that 'Naturalism' is Self-Refuting." *Socratic Digest*, vol. 4, 1948.
+11. Anscombe, G.E.M. "A Reply to Mr C.S. Lewis's Argument that 'Naturalism' is Self-Refuting." *Socratic Digest* 4, 7–15, 1948.
 12. Searle, J.R. "Minds, Brains, and Programs." *Behavioral and Brain Sciences* 3(3), 417–424, 1980. https://doi.org/10.1017/S0140525X00005756
 13. Boghossian, P. "What is Inference?" *Philosophical Studies* 169(1), 1–18, 2014.
 14. McHugh, C. & Way, J. "Against the Taking Condition." *Philosophical Issues* 26(1), 314–331, 2016.
+15. Fitelson, B. & Sober, E. "Plantinga's Probability Arguments Against Evolutionary Naturalism." *Pacific Philosophical Quarterly* 79(2), 115–129, 1998.
+16. Danek, A.H. & Wiley, J. "What About False Insights?" *Frontiers in Psychology* 7, 2077, 2017.
