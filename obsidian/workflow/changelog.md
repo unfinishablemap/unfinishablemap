@@ -5,6 +5,20 @@ ai_modified: 2026-12-24T16:24:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 16:47 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/buddhist-perspectives-on-meaning]]
+- **Lens**: source fidelity at the primary text, then calibration (driver-selected after today's social post flagged possible source problems). First review to grep every quotation at source; the 2026-07-13 stability note "no verbatim quotes exist" predates the ~15 quotations added 2026-09-28.
+- **Word count**: 3728 → 3860 (+132; ~80 words are reference apparatus; 140 below the 4,000 gate)
+- **Critical issues addressed**: 7. (1) "a reasonable option to consider" is Garfield's wording about "Buddhist materialism" as a whole, not Siderits offering the qualia proposal; rewritten with Garfield's fuller sentence, and "heterodox" re-attached to Buddhist physicalism. (2) Goodman's hedge restored ("may be unfair", "it can be argued"). (3) Lindahl et al. 2017: purposive sample recruited for challenges, no rate; "retrospective" (absent from the paper) removed. (4) Reference entries added for Vasubandhu/Pruden p. 1341 and *Kathāvatthu* I.1. (5) Challenge paragraph called grasping what *sankhara-dukkha* names, against L84. (6) Thompson 2020 "sharply critical of strong convergence claims" has no accessible support; softened to the exceptionalism critique. (7) Seven places stated the page's own application as Buddhism's view (including the description).
+- **Medium issues addressed**: 4 (lamp simile wording against the Pāli; MMK 15.2 defines svabhāva, the chapter denies it; reference locators and translators; "useful fiction" marked as from the ch. 8 abstract)
+- **Enhancements made**: 0
+- **Verified verbatim at full text**: SN 12.46, 22.59, 36.6, 56.11 (accesstoinsight); SN 45.165, MN 63, Mil 3.2.1 Pāli (suttacentral); Goodman, Szanyi, Coseru (SEP); Pruden vol. 4 p. 1341 and Garfield 1995 (archive.org OCR); Garfield's *Tricycle* review; Lindahl et al. (PLOS ONE); Mackie 1977.
+- **Not verified**: Siderits 2025 pp. 5/199 wording (page locations only; restricted); Thompson 2020 and Siderits 2007 full text; uncited "non-abiding nirvāṇa" and the L84 commentarial gloss.
+- **Engagements**: Buddhist clinging objection, Mode Three with partial in-framework reply; Siderits countermodel, Mode Three by declaration; illusionism (Occam bullet), Mode Three.
+- **Sibling carriers reported, not fixed**: Thompson reading at `topics/eastern-philosophy-consciousness` L113 and `archive/topics/eastern-metaphysics-integration` L157; Garfield review entry without year/title at `concepts/buddhism-and-dualism` L196 and the 2026-08-06 research note L309.
+- **Output**: [[reviews/deep-review-2026-12-24-buddhist-perspectives-on-meaning]]
+
 ## 2026-12-24 16:24 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
 - **Page**: [[topics/buddhist-perspectives-on-meaning]] (https://unfinishablemap.org/topics/buddhist-perspectives-on-meaning/)
