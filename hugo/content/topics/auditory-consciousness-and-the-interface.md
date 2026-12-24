@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-31
-ai_modified: 2026-11-24 16:02:30+00:00
+ai_modified: 2026-12-24 21:06:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -10,7 +10,7 @@ concepts:
 - '[[mind-matter-interface]]'
 - '[[temporal-consciousness]]'
 created: 2026-05-31
-date: &id001 2026-11-10
+date: &id001 2026-12-24
 description: 'Hearing supplies what vision lacks: melody unfolding in time, auditory
   scene analysis as a binding case, non-spatial pitch and timbre qualia, and the tinnitus,
   amusia and agnosia dissociations.'
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-19 02:58:19+00:00
-lastmod: 2026-11-24 16:02:30+00:00
+lastmod: 2026-12-24 21:06:43+00:00
 modified: *id001
 related_articles:
 - '[[dualist-perception]]'
@@ -84,7 +84,7 @@ The three cases together do the work the rest of the article does and no more. E
 
 The auditory distinctives above are framed throughout as phenomena the dualist/interface reading *accommodates*, not as evidence that settles the dispute. The physicalist has a credible account of each—temporal integration windows, computational scene analysis, periodicity-based pitch extraction, maladaptive central plasticity for tinnitus, disrupted auditory-frontal connectivity for amusia, stream-selective damage for the agnosias—and those accounts are taken seriously here and, where relevant, adopted. The Map's claim is the weaker, defensible one: a theory of consciousness modelled on the visual snapshot will systematically mis-describe hearing, and the interface framework, by contrast, extends to audition without strain.
 
-**[Dualism](/tenets/#dualism)**: Auditory qualities arguably add to the case that [qualia](/concepts/qualia/) are not identical with physical properties, though for pitch they add less than colour does, since periodicity is a strong physical candidate. What remains is that the relations among heard pitches do not match those among frequencies, timbre has no single physical magnitude to be identified with, and tinnitus is the limiting case, a determinate heard quality with no signal at all. This may make audition a further illustration of the [explanatory gap](/concepts/explanatory-gap/), while leaving the physicalist's computational reply standing—which in the tinnitus case is a strong one, since maladaptive central plasticity accounts for the phantom without remainder at the level of mechanism. The Map reads perceptual qualities as constituted at the [interface](/concepts/mind-matter-interface/) between physical processing and conscious experience; the auditory case suggests that reading is not merely a visual artefact.
+**[Dualism](/tenets/#dualism)**: Auditory qualities arguably add to the case that [qualia](/concepts/qualia/) are not identical with physical properties, though for pitch they add less than [colour](/topics/colour-ontology-and-the-secondary-quality-residue/#sound) does, since periodicity is a strong physical candidate. What remains is that the relations among heard pitches do not match those among frequencies, timbre has no single physical magnitude to be identified with, and tinnitus is the limiting case, a determinate heard quality with no signal at all. This may make audition a further illustration of the [explanatory gap](/concepts/explanatory-gap/), while leaving the physicalist's computational reply standing—which in the tinnitus case is a strong one, since maladaptive central plasticity accounts for the phantom without remainder at the level of mechanism. The Map reads perceptual qualities as constituted at the [interface](/concepts/mind-matter-interface/) between physical processing and conscious experience; the auditory case suggests that reading is not merely a visual artefact.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The active, directed character the [perception article](/topics/dualist-perception/) attributes to seeing applies equally to hearing—we *listen to* a sound, attend selectively to one stream, foreground a voice. The Map interprets this attentional selection in auditory scene analysis as consonant with bidirectional interaction: phenomenal attention participates in which stream is foregrounded. Tinnitus offers a variant of the same interpretive hook—Shore, Roberts and Langguth (2016) note that "emotional and attentional state could be involved in the development and maintenance of tinnitus via top-down mechanisms," and the hedging is theirs and is kept here. This is an interpretive alignment, not a finding; the epiphenomenalist can re-describe the same selection as wholly neural, and the Map's commitment rests on its broader [interaction framework](/topics/predictive-processing-and-dualism/) rather than on the auditory case alone.
 
