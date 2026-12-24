@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 16:24:38+00:00
+ai_modified: 2026-12-24 17:43:02+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 16:24:38+00:00
+lastmod: 2026-12-24 17:43:02+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 17:43 UTC - optimistic-review
+- **Status**: Success
+- **Mode**: reports only, scoped to the Buddhist / Eastern-philosophy wing (second optimistic review today)
+- **Content reviewed**: four core pages read in full (`topics/buddhist-perspectives-on-meaning`, `topics/eastern-philosophy-consciousness`, `concepts/buddhism-and-dualism`, `concepts/pudgalavada`); nine neighbours and [P-I1](/positions/individuation-and-subjecthood/#p-i1)/[P-I2](/positions/individuation-and-subjecthood/#p-i2) read at the lines bearing on self, schools, dualism compatibility and Sāṃkhya
+- **Priority list**: (1) "property dualism operating within Buddhist flux" on the hub L81 and `concepts/witness-consciousness` L56; (2) hub L115/L163/L195 against the siblings' bedrock verdict on the persisting subject and Tenet 4; (3) hub L167 states the meaning application as doctrine and lacks a link to the meaning page; (4) `topics/interaction-problem-across-traditions` L130 credits Sāṃkhya with selection and never notes that puruṣa is a non-doer
+- **Tasks minted**: none (driver mints)
+- **Output**: [optimistic-2026-12-24b-buddhist-eastern-wing](/reviews/optimistic-2026-12-24b-buddhist-eastern-wing/)
 
 ## 2026-12-24 17:07 UTC - refine-draft
 - **Status**: Success
