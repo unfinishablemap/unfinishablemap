@@ -6,6 +6,15 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 ---
 
 
+## 2026-12-24 03:37 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/perceptual-reality-monitoring-void]]
+- **Original score**: not scored (targeted outer-review fix; `curate.py review` not run)
+- **Word count**: 2768 → 2768 (+0; hard threshold 3000, by analyze_length)
+- **Changes**: "Relation to the Predictive-Construction Void" paragraph regraded to the narrowed thesis of `voids/predictive-construction-void` (lead and classification as of 02:56Z). (1) "any system that uses its own predictions to access reality cannot, from inside, separate construction from reception" → "under ordinary conditions a percept does not show how much of it was constructed, a limit of architecture, not logic". (2) "explains why the boundary is necessarily indistinct" → "ordinarily indistinct". (3) closing sentence trimmed ("the standing-architectural claim could not on its own provide" → "that claim alone could not provide") to pay for (1). No dependent inference found in the section: nothing there concludes that reality monitoring must fail or that training cannot sharpen the boundary. Secondary `voids/interoceptive-void` checked, no change: its two sentences on the predictive construction void ("applied to the body"; "applies the same logic to the body that has the world") carry no universal or "structural" wording. No named-opponent reply touched, so no engagement classification.
+- **Not changed, reported**: this page's own "necessarily opaque" (What Would Refute the Structural Claim) and "inescapable rather than merely difficult" (Three Faces) are claims about the reality-monitoring operation, not restatements of the predictive-construction void; they sit uneasily beside the page's own "not architecturally inevitable; it is architectural-by-our-architecture".
+- **Published**: yes
+
 ## 2026-12-24 03:29 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/swampman]]

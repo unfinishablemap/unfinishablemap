@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-18
-ai_modified: 2026-12-21 21:14:51+00:00
+ai_modified: 2026-12-24 03:37:26+00:00
 ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -9,7 +9,7 @@ concepts:
 - '[[mental-imagery]]'
 - '[[phenomenology]]'
 created: 2026-05-18
-date: &id001 2026-05-19
+date: &id001 2026-12-24
 description: Human+AI exploration of the structural opacity around the operation by
   which consciousness decides, in real time, whether a content is perceived or imagined.
 draft: false
@@ -21,7 +21,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 18:38:12+00:00
-lastmod: 2026-12-21 21:14:51+00:00
+lastmod: 2026-12-24 03:37:26+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -117,7 +117,7 @@ The void's claim is that the discrimination operation is necessarily opaque to t
 
 ## Relation to the Predictive-Construction Void
 
-The two voids share architecture but differ in timescale and resolution. The [predictive-construction void](/voids/predictive-construction-void/) is the standing-architectural claim: any system that uses its own predictions to access reality cannot, from inside, separate construction from reception. The perceptual reality-monitoring void is the *moment-by-moment operation* by which the brain partitions current activity into *received* and *constructed* and labels the outcome with a felt-real signal. Predictive-construction explains why the boundary is necessarily indistinct; reality-monitoring describes the discrete-time operation that nevertheless produces a binary verdict downstream cognition depends on. The Perky / confidence-decoupling / pathological-equivalence triad supplies empirical anchors the standing-architectural claim could not on its own provide.
+The two voids share architecture but differ in timescale and resolution. The [predictive-construction void](/voids/predictive-construction-void/) is the standing-architectural claim: under ordinary conditions a percept does not show how much of it was constructed, a limit of architecture, not logic. The perceptual reality-monitoring void is the *moment-by-moment operation* by which the brain partitions current activity into *received* and *constructed* and labels the outcome with a felt-real signal. Predictive-construction explains why the boundary is ordinarily indistinct; reality-monitoring describes the discrete-time operation that nevertheless produces a binary verdict downstream cognition depends on. The Perky / confidence-decoupling / pathological-equivalence triad supplies empirical anchors that claim alone could not provide.
 
 ## Relation to Site Perspective
 
