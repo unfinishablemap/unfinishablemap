@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 11:39:15+00:00
+ai_modified: 2026-12-24 13:10:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 11:39:15+00:00
+lastmod: 2026-12-24 13:10:40+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 13:10 UTC - check-links
+- **Status**: Success (reports only; no article edited)
+- **Crawl**: `check_links.py` against its own ephemeral Hugo server reported 425 distinct 404 targets, first seen on 45 source pages. The tool prints no page or link totals; a separate build of the same content has 11,311 HTML pages, 518,014 internal link instances and 11,763 distinct internal targets.
+- **404 split**: 376 REDIRECT-COVERED (the path is in `hugo/static/_redirects` and its destination exists in the build; the dev server cannot apply redirects); 49 with no redirect, every one linked only from `workflow/` pages (38 from changelog and completed-task archives, 10 from `workflow/todo`, 1 a literal `...` path). None of the 425 is linked from a live `topics/`, `concepts/`, `apex/`, `voids/` or `positions/` page; the non-workflow sources are `archive/` pages (377 source pages) and three research notes, all pointing at redirect-covered paths.
+- **Unredirected targets from `workflow/todo`**: seven are wrong-section paths for pages that exist elsewhere (`concepts/common-cause-null` is in `project/`; `concepts/mechanism-costs-dualism-thickness-quadrants` and `concepts/phenomenology-of-cognitive-limit-types` are in `topics/`; `topics/buddhism-and-dualism` and `topics/embodied-cognition` are in `concepts/`; `topics/identity-across-transformations` is in `apex/`) or pages that do not exist (`apex/mqi-mechanism-adjudication`, `concepts/embodiment`, `concepts/subjectivity`, `topics/split-brain-and-the-interface`).
+- **Anchor check by hand** (the tool strips fragments): 496 fragment-bearing wikilinks in `obsidian/` to the eleven pages edited today, 31 distinct fragments, 0 broken. Each was checked against the target's headings, explicit `{#id}` heading ids and `^block` ids, and against the ids in the built HTML. In the built site, 9,114 fragment hrefs to those pages (32 distinct) all resolve, as do their same-page fragment links.
+- **Spot confirmations**: `research/taking-condition-and-basing-relation-in-inference-2026-12-24` and `reviews/deep-review-2026-12-24-imagery-void` return HTTP 200; the video embed on `topics/anosognosia-and-the-reversible-self-monitoring-channel` renders (`<details class="yt-embed" data-video-id="jMsf-YwOLEY">` with its link and caption).
+- **Not checked**: fragments on links to pages other than those eleven; external links; whether production serves the redirects as the file states.
 
 ## 2026-12-24 12:38 UTC - refine-draft
 - **Status**: Success
