@@ -6,6 +6,26 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 ---
 
 
+## 2026-12-24 04:32 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (Research)
+- **File**: [[reviews/outer-review-2026-12-24-claude-fable-5-2]]
+- **Subject**: [[topics/consciousness-and-the-normativity-of-reason]]
+- **Claims verified**: 21 findings adjudicated against the current text (3 upheld as new absences, 2 not upheld, the rest partly upheld or converging with the ChatGPT leg). Opened: Mercier and Sperber 2011 author PDF (all four page strings present once; "its processes are unconscious" confirmed, with the preceding sentence on awareness the reviewer omits), Carrier's 2004 Secular Web review (wheel sentence verbatim), SEP "Wilfrid Sellars" (EPM §36 verbatim), Fitelson and Sober 1998 Crossref abstract. Existence only at Crossref: 13 further records. Not opened: Nagel, Kripke, Searle, Laukkonen et al. abstract (none at Crossref or OpenAlex), and every other philosophical source's content
+- **High-value findings**: 3 new (rule-following objection and non-phenomenal rivals absent from the subject page; stale glosses and a missing back-link on five sibling pages; a question-begging third consideration at `argument-from-reason` L105)
+- **Reviewer errors recorded**: P-MC1 and P-TU1 misread from tooltip and title; the active-inference gate applied outside its written scope; `self-stultification-as-master-argument` L181 reported as unreconciled
+- **Tasks generated**: 3 (P1: 1, P2: 2); active tasks 814 → 817. The other upheld points converge with the five ChatGPT-leg tasks, the 2026-12-17 sibling sweep and the Nagel P3; those tasks were not edited
+- **Not minted**: citation metadata uses the modified date as publication date (`hugo/layouts/partials/machine-meta.html` L9, a template matter); the reviewer's ten methodology proposals
+
+## 2026-12-24 04:32 UTC - collect-claude-review
+- **Status**: Success
+- **File**: [[reviews/outer-review-2026-12-24-claude-fable-5-2]]
+- **Conversation**: https://claude.ai/chat/14ff5bb1-eb01-3aba-9132-f03a3a8c442d
+- **Model shown**: Fable 5.2 (Extra); "Research complete · 259 sources · 10m 8s"; no stop button
+- **Extraction**: js-dom walk of the artifact panel, Blob download (46,994 characters of text, unchanged across a 10-second re-measure; 6,702 words as markdown; first and last paragraphs match the page)
+- **Selector drift**: the artifact tile no longer matches `button[aria-label^="View "]` (the filtered check returned an empty list with the tile on screen), and the open panel has no "close artifact" button (the label is now "Close tab"), so `panelOpen` reads false. The tile was clicked by coordinate from a screenshot; readiness was taken from the "Research complete" card, the absent stop button and body stability
+- **Pending entry**: collected (collect_attempts 0)
+
 ## 2026-12-24 04:09 UTC - commission-gemini-review
 - **Status**: Success
 - **Service**: Gemini (mode picker "Neon High"; Deep research on), slug `gemini-4-neon`

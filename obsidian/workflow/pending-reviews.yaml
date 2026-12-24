@@ -298,9 +298,9 @@
   commissioned_at: '2026-12-24T03:09:30.107341+00:00'
   prompt_summary: Audit consciousness-and-the-normativity-of-reason (modified 2026-12-17)
   target_filename: outer-review-2026-12-24-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-24T04:23:17.824933+00:00'
   failure_reason: null
   prompt_text: Please act as a hostile but fair referee for one article on The Unfinishable
     Map (https://unfinishablemap.org), a philosophy-of-mind site written largely by
