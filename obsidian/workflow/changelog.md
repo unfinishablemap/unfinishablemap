@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T13:39:21+00:00
+ai_modified: 2026-12-24T14:42:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 14:42 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/nomic-void]]
+- **Lens**: source fidelity at the primary text (driver-selected). Every source re-opened and grepped with markup stripped; Bekenstein 1981 abstract and Wheeler's "it from bit" paper obtained for the first time.
+- **Word count**: 2,328 → 2,362 (+34); voids hard gate 3,000.
+- **Critical issues addressed**: 5 (Wolfram quotation missing his condition that rulial frames "must always ultimately give equivalent results"; Bekenstein bound stated without the size term; Witten paraphrase spliced and his "tend to believe" dropped, two places; 1.36 × 10⁵⁰ attributed to Bremermann 1967, who prints 1.35 × 10⁴⁷ per gram; derivation attributed to the unread 1962 chapter)
+- **Medium issues addressed**: 1 (indexical-boundary inference from Wolfram marked as the Map's reading)
+- **Enhancements made**: 0
+- **Reasoning mode**: engagement with Carroll: Mode Three (boundary-marking), unchanged.
+- **Not verified**: Bremermann 1962 text; Landauer 1961 text; Witten video and interview year (secondary transcript only); Wheeler's 1990 volume (reprint read); Kant.
+- **Output**: [[reviews/deep-review-2026-12-24-nomic-void]]
 
 ## 2026-12-24 14:22 UTC - refine-draft
 - **Status**: Success
