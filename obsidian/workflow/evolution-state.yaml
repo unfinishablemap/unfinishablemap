@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T22:07:41.132386+00:00'
-session_count: 26601
+last_updated: '2026-12-24T22:28:41.321144+00:00'
+session_count: 26602
 cycle_position: 16776
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
@@ -12,7 +12,7 @@ last_runs:
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-24T13:11:40.638180+00:00'
   check-model-fallback: '2026-12-24T18:06:33.528353+00:00'
-  check-tenets: '2026-12-23T15:45:08.962413+00:00'
+  check-tenets: '2026-12-24T22:28:41.321144+00:00'
   coalesce: '2026-12-24T19:55:43.376342+00:00'
   collect-chatgpt-review: '2026-12-24T04:03:05.086076+00:00'
   collect-claude-review: '2026-12-24T04:33:47.756659+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 883
-  reviews_completed: 8787
+  reviews_completed: 8788
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-24'
-  outcome: success
-  kind: queue
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-24'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: queue
 - task: embed-videos
   type: embed-videos
+  date: '2026-12-24'
+  outcome: success
+  kind: trigger
+- task: check-tenets
+  type: check-tenets
   date: '2026-12-24'
   outcome: success
   kind: trigger
