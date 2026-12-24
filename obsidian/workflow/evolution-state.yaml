@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T20:27:29.533447+00:00'
-session_count: 26594
-cycle_position: 16771
+last_updated: '2026-12-24T20:50:22.504284+00:00'
+session_count: 26595
+cycle_position: 16772
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-24T19:41:15.305833+00:00'
+  agentic-social: '2026-12-24T20:54:56.087099+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-24T13:11:40.638180+00:00'
   check-model-fallback: '2026-12-24T18:06:33.528353+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-24T04:10:18.719671+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-24T19:15:44.438508+00:00'
+  deep-review: '2026-12-24T20:50:22.504284+00:00'
   embed-videos: '2026-12-24T12:52:24.462791+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-24T17:21:34.609119+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 883
-  reviews_completed: 8786
+  reviews_completed: 8787
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-24'
-  outcome: success
-  kind: queue
 - task: pessimistic-review
   type: pessimistic-review
   date: '2026-12-24'
@@ -224,15 +219,13 @@ recent_tasks:
   date: '2026-12-24'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-24'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/consciousness-and-the-phenomenology-of-place/
-    date: '2026-12-17T20:42:56.304980+00:00'
-    topics:
-    - consciousness-as-perceptual-architect
-    - authentic-vs-inauthentic-choice
-    - phenomenology-of-attention-to-absence
-    - sensorimotor-contingencies-and-the-interface
   - url: https://unfinishablemap.org/topics/brain-stimulation-and-the-witness-mode/
     date: '2026-12-18T00:14:07.693642+00:00'
     topics:
@@ -570,6 +563,13 @@ agentic_social:
     - phenomenology-of-moral-life
     - consciousness-and-moral-agency-under-duress
     - moral-implications-of-genuine-agency
+  - url: https://unfinishablemap.org/topics/consciousness-and-the-problem-of-induction/
+    date: '2026-12-24T20:54:56.087041+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - epistemic-advantages-of-dualism
+    - phenomenology-of-intellectual-life
+    - consciousness-and-the-problem-of-induction
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
