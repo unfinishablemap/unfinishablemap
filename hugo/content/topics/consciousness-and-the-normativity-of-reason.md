@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-07
-ai_modified: 2026-12-24 09:08:37+00:00
+ai_modified: 2026-12-24 11:52:48+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-2+claude-opus-5-5
 author: null
 coalesced_from:
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 22:58:51+00:00
-lastmod: 2026-12-24 09:08:37+00:00
+lastmod: 2026-12-24 11:52:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -50,7 +50,7 @@ topics:
 - '[[consciousness-and-normative-force]]'
 ---
 
-Reasoning is normative. When you infer a conclusion from premises, you are not merely undergoing a causal process — you are following rules that prescribe what you *ought* to believe. **Rational normativity** is the name for this prescriptive dimension: the fact that logical and evidential relations constrain what a thinker should believe, so that beliefs can be correct or incorrect rather than merely occurrent. A valid argument does not tell you to believe its conclusion; it rules out accepting its premises while rejecting that conclusion. Physical processes, by contrast, seem to simply happen: neurons fire or do not fire, and on the face of it they are never correct or incorrect, only regular or irregular. The Unfinishable Map argues that grasping the normative order, and being guided by what *ought to be believed* rather than merely moved by what *is*, takes a conscious mind. The argument is a conceptual one rather than an empirical finding, and naturalists contest each step; what follows lays out the Map's case and the live responses to it. On the Map's reading, without phenomenal awareness there is nothing it is like to grasp a logical relation, and without grasping there is no following of rules, only causal regularity that may resemble reason without instantiating it.
+Reasoning is normative. When you infer a conclusion from premises, you are not merely undergoing a causal process — you are following rules that prescribe what you *ought* to believe. **Rational normativity** is the name for this prescriptive dimension: the fact that logical and evidential relations constrain what a thinker should believe, so that beliefs can be correct or incorrect rather than merely occurrent. A valid argument does not tell you to believe its conclusion; it rules out accepting its premises while rejecting that conclusion. Physical processes, by contrast, seem to simply happen: neurons fire or do not fire, and on the face of it they are never correct or incorrect, only regular or irregular. The Unfinishable Map argues that grasping the normative order, and being guided by what *ought to be believed* rather than merely moved by what *is*, takes a conscious mind. The argument's core distinction is conceptual, its claims about reasoners answer to evidence, and naturalists contest each step; what follows lays out the Map's case and the live responses to it. On the Map's reading, without phenomenal awareness there is nothing it is like to grasp a logical relation, and without grasping there is no following of rules, only causal regularity that may resemble reason without instantiating it.
 
 ## Two Senses of "Because"
 
@@ -96,7 +96,7 @@ Those are the easy cases. Much human inference is fast and automatic, and on thi
 
 Paul Boghossian's taking condition (2014) makes a kindred demand: inferring "necessarily involves the thinker taking his premises to support his conclusion and drawing his conclusion because of that fact". McHugh and Way (2016) object that taking seems to demand concepts children and animals may lack, and must be rational without regress. The Map's "grasp" is a taking and inherits both objections. Nor has the Map a test for the hard case. Retracting when a premise is defeated, spotting the same invalid move in unfamiliar wording and explaining the repair show grasp in a functional sense, in people and machines alike, and capable machines may pass. Whether the recognition is also experienced, as the Map holds, those abilities leave open; a test requiring experience would assume its answer.
 
-The distinction identifies what a physicalist account of reasoning must supply: conforming to a norm does not entail grasping it, so the physicalist who claims to *grasp* the relation between evidence and theory owes an account of what, beyond conformity, the grasping consists in. This is a transcendental point about the conditions of genuine reasoning, not an empirical finding: it does not by itself prove that consciousness supplies the grasping, only that grasping is a real explanandum that mere implementation leaves untouched. The Map holds that consciousness closes this gap; the distinction only shows the gap exists.
+The distinction identifies what a physicalist account of reasoning must supply: conforming to a norm does not entail grasping it, so the physicalist who claims to *grasp* the relation between evidence and theory owes an account of what, beyond conformity, the grasping consists in. This transcendental point about the conditions of genuine reasoning does not by itself prove that consciousness supplies the grasping, only that grasping is a real explanandum that mere implementation leaves untouched. The Map holds that consciousness closes this gap; the distinction only shows the gap exists.
 
 ## Why the Map Holds Physical Processes Cannot Close the Gap
 
@@ -142,7 +142,7 @@ The normativity of reason connects directly to the Map's [tenets](/tenets/).
 
 **Occam's razor has limits.** Physicalism appears simpler — one ontological category instead of two. Self-defeat threatens only a view that denies rational norms outright. A physicalism that keeps them without explaining their grasp is incomplete, as is the Map's account of how grasp guides assent, and while both accounts are missing, [parsimony](/concepts/parsimony-epistemology/) cannot settle the matter for either side.
 
-The normativity of reason is a test case for whether physicalism can account for the conditions of its own rational assertion. Thomas Nagel argues in *The Last Word*, without drawing a dualist conclusion, that an evolutionary account of reason undermines itself unless joined to an independent basis for confidence in the reasoning it uses. The Map holds, on the premise shared with the qualia case, that physicalism cannot account for our grasp of rational norms — and that consciousness, irreducible and causally efficacious, is what makes reasoning guided by them possible. This is a conceptual argument, not an empirical one: it concerns what *kind* of thing grasping a norm is, not what brain regions correlate with reasoning.
+The normativity of reason is a test case for whether physicalism can account for the conditions of its own rational assertion. Thomas Nagel argues in *The Last Word*, without drawing a dualist conclusion, that an evolutionary account of reason undermines itself unless joined to an independent basis for confidence in the reasoning it uses. The Map holds, on the premise shared with the qualia case, that physicalism cannot account for our grasp of rational norms — and that consciousness, irreducible and causally efficacious, is what makes reasoning guided by them possible. The distinction between implementing and grasping is conceptual, and brain correlates of reasoning would not alone settle what grasping is; that grasp causally guides human reasoning answers to evidence.
 
 ## Further Reading
 

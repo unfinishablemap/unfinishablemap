@@ -5,6 +5,14 @@ ai_modified: 2026-12-24T11:39:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 11:52 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-normativity-of-reason]]
+- **Original score**: not scored (three-clause task from outer review 2026-12-24, Gemini Verification Notes finding 2; net-zero word budget)
+- **Changes**: Reworded the page's three self-descriptions so that they say what is conceptual and what answers to evidence. Lead: "The argument is a conceptual one rather than an empirical finding" → "The argument's core distinction is conceptual, its claims about reasoners answer to evidence". Implementing/grasping paragraph: dropped "not an empirical finding"; the transcendental point is now the subject of the sentence that limits it ("This transcendental point about the conditions of genuine reasoning does not by itself prove ..."). Closing paragraph: "This is a conceptual argument, not an empirical one ..." → "The distinction between implementing and grasping is conceptual, and brain correlates of reasoning would not alone settle what grasping is; that grasp causally guides human reasoning answers to evidence." Nothing else on the page changed. Words 3,987 → 3,985 by `analyze_length`. No named-opponent reply was edited, so no reasoning-mode classification applies.
+- **Gate question reopened**: the page no longer calls itself non-empirical, so the Claude leg's judgment (its Verification Notes finding 17) that the strongest-rival gate in `project/evidential-status-discipline` "does not plainly apply" no longer holds as written. Whether the gate applies to this page is open again; no predictive-processing passage was added here.
+- **Published**: yes
+
 ## 2026-12-24 11:39 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
 - **Page**: [[voids/nomic-void]] (https://unfinishablemap.org/voids/nomic-void/)
