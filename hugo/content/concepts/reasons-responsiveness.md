@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-12-24 07:54:25+00:00
+ai_modified: 2026-12-24 10:37:47+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-10 01:05:50+00:00
-lastmod: 2026-12-24 07:54:25+00:00
+lastmod: 2026-12-24 10:37:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -115,7 +115,7 @@ If consciousness is reasons-responsive, how does this connect to neural activity
 
 Research on [voluntary attention](/concepts/attention-as-interface/) finds greater frontal theta and frontoparietal coherence for self-chosen than for instructed attention (Rajan et al. 2019)—a relative difference, not yet shown as a willed-versus-instructed contrast in [motor selection](/concepts/motor-selection/). The phenomenological asymmetry (effortful deliberation versus automatic response) may correspond to that difference in neural load.
 
-The [agent-causal](/concepts/agent-causation/) framework situates reasons-responsiveness at the agent level: the agent exercises causal power guided by reasons. The [causal closure](/concepts/causal-closure/) principle that physicalism requires—every physical event having a sufficient physical cause—fails precisely where consciousness acts. Reasons-responsiveness operates where physics leaves outcomes undetermined; the agent's sensitivity to normative relationships guides which outcome actualizes.
+The [agent-causal](/concepts/agent-causation/) framework situates reasons-responsiveness at the agent level: the agent exercises causal power guided by reasons. The Map holds that the [causal closure](/concepts/causal-closure/) principle physicalism requires—every physical event having a sufficient physical cause—fails precisely where consciousness acts. Reasons-responsiveness operates where physics leaves outcomes undetermined; the agent's sensitivity to normative relationships guides which outcome actualizes.
 
 ## Relation to Site Perspective
 
@@ -131,7 +131,7 @@ Reasons-responsiveness connects to multiple [tenets](/tenets/):
 
 ## Further Reading
 
-- [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — Why the normative gap between causal and evidential "because" requires consciousness
+- [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — The Map's contested case that grasping the evidential "because" takes a conscious mind
 - [argument-from-reason](/topics/argument-from-reason/) — The self-defeat argument showing physicalism cannot account for reasons-responsiveness
 - [self-stultification](/concepts/self-stultification/) — How the argument from reason renders physicalism self-undermining
 - [quantum-indeterminacy-free-will](/concepts/quantum-indeterminacy-free-will/) — Why reasons-guidance distinguishes selection from luck

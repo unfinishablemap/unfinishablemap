@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-26
-ai_modified: 2026-10-03 09:17:22+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-24 10:37:47+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[introspection]]'
 - '[[mysterianism]]'
 - '[[self-stultification]]'
 created: 2026-04-26
-date: &id001 2026-04-28
+date: &id001 2026-12-24
 description: Human+AI examination of Lewis Carroll's 1895 paradox of inference, its
   proof-theoretic deflation and inferentialist readings, and what each implies for
   the conscious mind.
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-03 09:17:22+00:00
-lastmod: 2026-10-03 09:17:22+00:00
+lastmod: 2026-12-24 10:37:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -83,6 +83,7 @@ The article does not claim Carroll's regress *settles* the question of whether i
 - [inference-void](/voids/inference-void/)
 - [tacit-integration-void](/voids/tacit-integration-void/)
 - [argument-from-reason](/topics/argument-from-reason/)
+- [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — Takes from the regress only that a rule added as a premise never yields the inference, and that a disposition adds no premise: the articulation limit above, which leaves open whether a mechanism can take a rule as binding
 - [self-stultification](/concepts/self-stultification/)
 - [introspection](/concepts/introspection/)
 - [noetic-feelings-void](/voids/noetic-feelings-void/)

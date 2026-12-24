@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-02
-ai_modified: 2026-11-02 15:24:56+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-24 10:37:47+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
 - /concepts/self-stultification/
@@ -17,7 +17,7 @@ concepts:
 - '[[intentionality]]'
 - '[[cognitive-phenomenology]]'
 created: 2026-02-02
-date: &id001 2026-11-02
+date: &id001 2026-12-24
 description: A position is self-stultifying—epistemically self-defeating—when accepting
   it undermines the rational grounds for believing it. This structure presses epiphenomenalism
   hard and threatens physicalism.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-21 07:45:00+00:00
-lastmod: 2026-11-02 15:24:56+00:00
+lastmod: 2026-12-24 10:37:47+00:00
 modified: *id001
 related_articles:
 - '[[argument-from-reason]]'
@@ -215,7 +215,7 @@ Epistemic self-defeat also constrains what counts as an adequate theory of consc
 - [self-stultification-as-master-argument](/topics/self-stultification-as-master-argument/) — The unified pattern across four targets
 - [reflexive-methodology](/concepts/reflexive-methodology/) — The Map's argumentative method that deploys self-stultification as one of its tools (property vs. method)
 - [epiphenomenalism](/concepts/epiphenomenalism/) — The position most directly challenged by self-stultification
-- [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — The normative gap that makes physicalism self-stultifying for reason
+- [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — Grasping rational norms; self-stultification reaches only views denying them
 - [argument-from-reason](/topics/argument-from-reason/) — The broader self-defeat challenge to physicalism
 - [carrolls-regress](/concepts/carrolls-regress/) — The 1895 dialogue: explicit rule-citation cannot, by itself, license inference; the deflationary reading helps itself to the very cognitive operation the regress reveals as missing
 - [the-epiphenomenalist-threat](/topics/the-epiphenomenalist-threat/) — Why most theories drift toward the position self-stultification threatens

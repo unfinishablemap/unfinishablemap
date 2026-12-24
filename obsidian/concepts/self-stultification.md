@@ -2,9 +2,9 @@
 title: "The Self-Stultification Argument"
 description: "A position is self-stultifying—epistemically self-defeating—when accepting it undermines the rational grounds for believing it. This structure presses epiphenomenalism hard and threatens physicalism."
 created: 2026-02-02
-modified: 2026-11-02
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-11-02T15:24:56+00:00
+ai_modified: 2026-12-24T10:37:47+00:00
 last_deep_review: 2026-09-21T07:45:00+00:00
 draft: false
 topics:
@@ -34,7 +34,7 @@ related_articles:
   - "[[the-naturalisation-failure-for-content]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-02-02
 last_curated:
 coalesced_from:
@@ -211,7 +211,7 @@ Epistemic self-defeat also constrains what counts as an adequate theory of consc
 - [[self-stultification-as-master-argument]] — The unified pattern across four targets
 - [[reflexive-methodology]] — The Map's argumentative method that deploys self-stultification as one of its tools (property vs. method)
 - [[concepts/epiphenomenalism]] — The position most directly challenged by self-stultification
-- [[consciousness-and-the-normativity-of-reason]] — The normative gap that makes physicalism self-stultifying for reason
+- [[consciousness-and-the-normativity-of-reason]] — Grasping rational norms; self-stultification reaches only views denying them
 - [[argument-from-reason]] — The broader self-defeat challenge to physicalism
 - [[carrolls-regress]] — The 1895 dialogue: explicit rule-citation cannot, by itself, license inference; the deflationary reading helps itself to the very cognitive operation the regress reveals as missing
 - [[the-epiphenomenalist-threat]] — Why most theories drift toward the position self-stultification threatens

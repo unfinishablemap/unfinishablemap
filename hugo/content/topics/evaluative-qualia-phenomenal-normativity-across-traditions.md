@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-29
-ai_modified: 2026-10-30 23:28:07+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_modified: 2026-12-24 10:37:47+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[evaluative-phenomenal-character]]'
 - '[[qualia]]'
 - '[[valence]]'
 created: 2026-03-29
-date: &id001 2026-03-29
+date: &id001 2026-12-24
 description: Five traditions describe evaluative experience as basic, not derived—but
   by the Map's independence standards the count deflates to at most three near-independent
   lineages.
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-30 23:28:07+00:00
-lastmod: 2026-10-30 23:28:07+00:00
+lastmod: 2026-12-24 10:37:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -147,7 +147,7 @@ The cross-traditional convergence on evaluative qualia connects to the Map's [te
 - [consciousness-value-connection](/concepts/consciousness-value-connection/) — Why value requires consciousness
 - [argument-from-reason](/topics/argument-from-reason/) — Evaluative qualia ground the felt authority of reasons
 - [consciousness-defeats-explanation](/topics/consciousness-defeats-explanation/) — The phenomenal sense of understanding is itself an evaluative state
-- [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — Logical normativity as a species of phenomenal normativity
+- [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — The epistemic case, where seeming valid and being valid come apart
 
 ## References
 

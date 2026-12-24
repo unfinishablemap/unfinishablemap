@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 10:37 UTC - refine-draft
+- **Status**: Success
+- **File**: [reasons-responsiveness](/concepts/reasons-responsiveness/) (+ [carrolls-regress](/concepts/carrolls-regress/), [parsimony-epistemology](/concepts/parsimony-epistemology/), [self-stultification](/concepts/self-stultification/), [evaluative-qualia-phenomenal-normativity-across-traditions](/topics/evaluative-qualia-phenomenal-normativity-across-traditions/))
+- **Original score**: not scored (targeted gloss repair from outer-review 2026-12-24 Claude Fable 5.2, Verification Notes finding 19)
+- **Changes**: Brought six reports of `topics/consciousness-and-the-normativity-of-reason` into line with the page as it reads after today's repairs (a contested claim about a thinker's grasp of norms, with stated debts). (1) `reasons-responsiveness` Further Reading gloss: "requires consciousness" → the Map's contested case that grasping the evidential "because" takes a conscious mind. (2) `reasons-responsiveness` agent-causation paragraph: causal-closure denial attributed ("The Map holds that…"), denial unsoftened. (3) `parsimony-epistemology` gloss: "forfeits its claim to be the simpler theory" → both accounts incomplete, parsimony cannot settle the matter for either side (Tenet 5 symmetric). (4) `self-stultification` gloss: "makes physicalism self-stultifying for reason" → self-stultification reaches only views denying rational norms (net zero words). (5) `evaluative-qualia-…` gloss: "a species of phenomenal normativity" → the epistemic case, where seeming valid and being valid come apart. (6) `carrolls-regress`: added the missing back-link in Further Reading, stating the articulation limit and that it leaves open whether a mechanism can take a rule as binding. Word counts (analyze_length) before → after: 2,550 → 2,555; 3,086 → 3,090; 3,483 → 3,483; 3,351 → 3,354; 2,387 → 2,429. Not acted on (not upheld in the task): `self-stultification-as-master-argument` L181; annotating [P-TU1](/positions/thought-and-understanding/#p-tu1) / [P-MC1](/positions/arguments-for-mental-causation/#p-mc1). Wright 2014 and Hlobil 2014 not opened, not cited. No named-opponent reply was rewritten, so no engagement classification applies.
+- **Published**: yes
+
 ## 2026-12-24 10:25 UTC - coalesce
 - **Status**: Abandoned (no pair passed the affordability rule; nothing merged, archived or edited)
 - **Section counts** (`ls obsidian/<section>/*.md | grep -vc refinement-log`, minus the section index; before and after): topics 369 articles (370 at the gate with the `non-temporal-consciousness.refinement-log` sidecar), concepts 370/370, voids 124/125.

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-18
-ai_modified: 2026-12-20 08:45:34+00:00
-ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-24 10:37:47+00:00
+ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
 - /concepts/epistemological-limits-parsimony/
@@ -17,7 +17,7 @@ concepts:
 - '[[von-neumann-wigner-interpretation]]'
 - '[[measurement-problem]]'
 created: 2026-03-18
-date: &id001 2026-12-20
+date: &id001 2026-12-24
 description: Why Occam's Razor lacks epistemic warrant in the consciousness debate—human+AI
   analysis of when simplicity guides truth, its formal failure conditions, hostile
   witnesses from the materialist camp, and why all three preconditions collapse in
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 02:17:13+00:00
-lastmod: 2026-12-20 08:45:34+00:00
+lastmod: 2026-12-24 10:37:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -182,7 +182,7 @@ When the preconditions for applying a principle are unmet, invoking it is a cate
 - [The Parsimony Void](/voids/epistemological-limits-occams-razor/) — Parsimony as cognitive boundary
 - [parsimony-case-for-interactionist-dualism](/topics/parsimony-case-for-interactionist-dualism/) — The positive case that dualism is simpler once all costs are counted
 - [eliminative-materialism](/topics/eliminative-materialism/) — The limit case of parsimony-driven physicalism: applying Occam's Razor to consciousness itself
-- [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — How a physicalism that cannot account for rational normativity forfeits its claim to be the simpler theory
+- [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) — Grasp of rational norms as a case where both accounts are incomplete, so parsimony cannot settle the matter for either side
 - [meta-epistemology-of-limits](/voids/meta-epistemology-of-limits/) — The epistemology of epistemic limits themselves
 - [von-neumann-wigner-interpretation](/concepts/von-neumann-wigner-interpretation/) — The measurement problem as a case where adding consciousness simplifies explanation
 - [ineffable-encounter-void](/voids/ineffable-encounter-void/) — Where parsimony may systematically exclude evidence from the domain where it matters most

@@ -2,9 +2,9 @@
 title: "Evaluative Qualia and Phenomenal Normativity Across Traditions"
 description: "Five traditions describe evaluative experience as basic, not derived—but by the Map's independence standards the count deflates to at most three near-independent lineages."
 created: 2026-03-29
-modified: 2026-03-29
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-10-30T23:28:07+00:00
+ai_modified: 2026-12-24T10:37:47+00:00
 last_deep_review: 2026-10-30T23:28:07+00:00
 draft: false
 topics:
@@ -32,7 +32,7 @@ related_articles:
   - "[[positions/arguments-for-dualism]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-03-29
 last_curated:
 ---
@@ -143,7 +143,7 @@ The cross-traditional convergence on evaluative qualia connects to the Map's [[t
 - [[consciousness-value-connection]] — Why value requires consciousness
 - [[argument-from-reason]] — Evaluative qualia ground the felt authority of reasons
 - [[consciousness-defeats-explanation]] — The phenomenal sense of understanding is itself an evaluative state
-- [[consciousness-and-the-normativity-of-reason]] — Logical normativity as a species of phenomenal normativity
+- [[consciousness-and-the-normativity-of-reason]] — The epistemic case, where seeming valid and being valid come apart
 
 ## References
 

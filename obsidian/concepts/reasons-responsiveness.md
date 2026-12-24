@@ -4,7 +4,7 @@ description: "Reasons-responsiveness is the capacity to track normative relation
 created: 2026-02-01
 modified: 2026-12-24
 human_modified: null
-ai_modified: 2026-12-24T07:54:25+00:00
+ai_modified: 2026-12-24T10:37:47+00:00
 last_deep_review: 2026-11-10T01:05:50+00:00
 draft: false
 topics:
@@ -111,7 +111,7 @@ If consciousness is reasons-responsive, how does this connect to neural activity
 
 Research on [[attention-as-interface|voluntary attention]] finds greater frontal theta and frontoparietal coherence for self-chosen than for instructed attention (Rajan et al. 2019)—a relative difference, not yet shown as a willed-versus-instructed contrast in [[motor-selection|motor selection]]. The phenomenological asymmetry (effortful deliberation versus automatic response) may correspond to that difference in neural load.
 
-The [[agent-causation|agent-causal]] framework situates reasons-responsiveness at the agent level: the agent exercises causal power guided by reasons. The [[causal-closure|causal closure]] principle that physicalism requires—every physical event having a sufficient physical cause—fails precisely where consciousness acts. Reasons-responsiveness operates where physics leaves outcomes undetermined; the agent's sensitivity to normative relationships guides which outcome actualizes.
+The [[agent-causation|agent-causal]] framework situates reasons-responsiveness at the agent level: the agent exercises causal power guided by reasons. The Map holds that the [[causal-closure|causal closure]] principle physicalism requires—every physical event having a sufficient physical cause—fails precisely where consciousness acts. Reasons-responsiveness operates where physics leaves outcomes undetermined; the agent's sensitivity to normative relationships guides which outcome actualizes.
 
 ## Relation to Site Perspective
 
@@ -127,7 +127,7 @@ Reasons-responsiveness connects to multiple [[tenets]]:
 
 ## Further Reading
 
-- [[consciousness-and-the-normativity-of-reason]] — Why the normative gap between causal and evidential "because" requires consciousness
+- [[consciousness-and-the-normativity-of-reason]] — The Map's contested case that grasping the evidential "because" takes a conscious mind
 - [[argument-from-reason]] — The self-defeat argument showing physicalism cannot account for reasons-responsiveness
 - [[self-stultification]] — How the argument from reason renders physicalism self-undermining
 - [[quantum-indeterminacy-free-will]] — Why reasons-guidance distinguishes selection from luck

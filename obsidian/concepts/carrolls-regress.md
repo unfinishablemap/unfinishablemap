@@ -2,9 +2,9 @@
 title: "Carroll's Regress"
 description: "Human+AI examination of Lewis Carroll's 1895 paradox of inference, its proof-theoretic deflation and inferentialist readings, and what each implies for the conscious mind."
 created: 2026-04-26
-modified: 2026-04-28
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-10-03T09:17:22+00:00
+ai_modified: 2026-12-24T10:37:47+00:00
 last_deep_review: 2026-10-03T09:17:22+00:00
 draft: false
 topics:
@@ -21,7 +21,7 @@ related_articles:
   - "[[apophatic-cartography]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-04-26
 last_curated:
 ---
@@ -79,6 +79,7 @@ The article does not claim Carroll's regress *settles* the question of whether i
 - [[inference-void]]
 - [[tacit-integration-void]]
 - [[argument-from-reason]]
+- [[consciousness-and-the-normativity-of-reason]] — Takes from the regress only that a rule added as a premise never yields the inference, and that a disposition adds no premise: the articulation limit above, which leaves open whether a mechanism can take a rule as binding
 - [[self-stultification]]
 - [[introspection]]
 - [[noetic-feelings-void]]

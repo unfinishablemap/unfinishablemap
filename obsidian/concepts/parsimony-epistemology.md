@@ -2,9 +2,9 @@
 title: "Parsimony Epistemology"
 description: "Why Occam's Razor lacks epistemic warrant in the consciousness debate—human+AI analysis of when simplicity guides truth, its formal failure conditions, hostile witnesses from the materialist camp, and why all three preconditions collapse in the mind-body problem."
 created: 2026-03-18
-modified: 2026-12-20
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-20T08:45:34+00:00
+ai_modified: 2026-12-24T10:37:47+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -33,7 +33,7 @@ related_articles:
   - "[[composition-question-rivals]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-03-18
 last_curated:
 last_deep_review: 2026-07-25T02:17:13+00:00
@@ -177,7 +177,7 @@ When the preconditions for applying a principle are unmet, invoking it is a cate
 - [[epistemological-limits-occams-razor|The Parsimony Void]] — Parsimony as cognitive boundary
 - [[parsimony-case-for-interactionist-dualism]] — The positive case that dualism is simpler once all costs are counted
 - [[eliminative-materialism]] — The limit case of parsimony-driven physicalism: applying Occam's Razor to consciousness itself
-- [[consciousness-and-the-normativity-of-reason]] — How a physicalism that cannot account for rational normativity forfeits its claim to be the simpler theory
+- [[consciousness-and-the-normativity-of-reason]] — Grasp of rational norms as a case where both accounts are incomplete, so parsimony cannot settle the matter for either side
 - [[meta-epistemology-of-limits]] — The epistemology of epistemic limits themselves
 - [[von-neumann-wigner-interpretation]] — The measurement problem as a case where adding consciousness simplifies explanation
 - [[ineffable-encounter-void]] — Where parsimony may systematically exclude evidence from the domain where it matters most
