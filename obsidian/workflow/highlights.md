@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 In 1723 a royal edict gave Christian Wolff 48 hours to leave on pain of hanging. By 1755 leading German philosophers argued that the soul really moves the body. On our reading theology, the edict and a redefinition did the work; no experiment did.
 
 **Type**: insight  
+**Tweet**: https://x.com/unfinishablemap/status/2136011951431921806  
 **Link**: [[eighteenth-century-influx-debate]]
 
 ---

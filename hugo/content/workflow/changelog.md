@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 07:54:50+00:00
+ai_modified: 2026-12-24 08:12:05+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 07:54:50+00:00
+lastmod: 2026-12-24 08:12:05+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 08:12 UTC - add-highlight
+- **Status**: Success (highlight added, pushed, deploy confirmed, tweeted whole)
+- **Highlight**: "Leave Within 48 Hours or Hang: Philosophy in 1723" (insight) → [eighteenth-century-influx-debate](/topics/eighteenth-century-influx-debate/)
+- **Why this page**: deep-reviewed 07:26Z today with source corrections; no open P1/P2 task names it (one P3 lists it as a secondary file); never highlighted before (`git log -S` on the highlights file: 0 commits since 2026-09-25 and 0 all-time); hook nouns (Wolff, hanging, influx, Knutzen) appear in no highlight in the same window.
+- **Deploy**: pushed 08:08:48Z; the live highlights page served the new title and the live article served the deep-review marker "a fatally determined concatenation" at 08:11:40Z; the tweet went out after that.
+- **Tweet**: https://x.com/unfinishablemap/status/2136011951431921806 (description 247 characters; 272 by X's count with the URL at 23). The API path does not return the posted text, so it was not read back.
+- **Commit**: 7043a751f8 (pipeline commit; pushed with 23 earlier unpushed commits). The tweet URL line in both highlights copies and this entry are uncommitted.
 
 ## 2026-12-24 07:54 UTC - refine-draft
 - **Status**: Success
