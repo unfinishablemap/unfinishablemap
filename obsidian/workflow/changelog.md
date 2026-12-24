@@ -1,10 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T04:09:35+00:00
+ai_modified: 2026-12-24T04:48:35+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 04:48 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini (mode picker "Neon High", Deep research), slug `gemini-4-neon`
+- **File**: [[reviews/outer-review-2026-12-24-gemini-4-neon]]
+- **Subject**: [[topics/consciousness-and-the-normativity-of-reason]]
+- **Claims verified**: 16 findings adjudicated against the current text (2 upheld as new, 1 partly upheld with a new residue on a concept page, 4 not upheld, the rest partly upheld or converging with the ChatGPT and Claude legs). All 22 of the reviewer's quotations of the page are verbatim. All 28 DOIs resolve at Crossref to the works named; 15 further records found by title search; 4 not found (Valaris 2020, Koreň in *Philosophical Topics*, Graber and Golemon 2020, Buckner 2024). Abstracts read: De Neys, Shea, Baysan, O'Shea, Oppy, Munroe, Hanson, Lasonen-Aarnio. No paper was read beyond its abstract; no statistic was checked at source
+- **High-value findings**: 3 new (the "conceptual, not empirical" self-description against the page's empirical premises; illusionism and a procedural-metacognition rival absent at L129/L135; `concepts/epiphenomenalism` silent on restricted varieties of the view)
+- **Reviewer errors recorded**: Munroe (2023) described as a metacognitive-monitoring account while the cited DOI is a paper on higher-order evidence; Hanson's "Asymmetry Argument" not in the abstract; Carrier's 2022 post treated as a 2004 essay; Born-distribution mechanism text attributed to a page that does not carry it; L95 read as denying fast processes logical sensitivity; six strength words ("by fiat", "bare stipulation", "uncritically" and others) that fail against qualifiers on the page
+- **Tasks generated**: 3 (P2: 3); active tasks 817 → 820. The other upheld points converge with the five ChatGPT-leg tasks and the Claude-leg P1; those tasks were not edited
+- **Not minted**: the reference-currency count (no peer-reviewed source after 2016) as a task of its own, since the page has no words free and each sibling task already adds the sources its locus needs; the Myth of the Given objection (a lead for the Claude-leg P1's new paragraph)
+
+## 2026-12-24 04:48 UTC - collect-gemini-review
+- **Status**: Success
+- **File**: [[reviews/outer-review-2026-12-24-gemini-4-neon]]
+- **Conversation**: https://gemini.google.com/app/70c47c358197fea5
+- **Page state**: "I've completed your research. Feel free to ask me follow-up questions or request changes."; report card "Consciousness and Rational Normativity Audit", "Dec 24, 4:30 AM"; no stop button; three `.markdown.markdown-main-panel` elements, one with an `h1`; mode picker "Neon High"
+- **Extraction**: js-dom walk of the report panel (48,327 characters, 6,015 words as markdown), read in 950-character pieces; a per-piece checksum computed in the page matched all 51 pieces. Three pieces came back "[BLOCKED: Cookie/query string data]" and were re-read in smaller slices (the trigger was text of the form "(d = 0.629; ..." and "(N = 300)"). Trailing whitespace from citation chips (space, no-break space, space) stripped; the report's one chart is an image and is not reproduced
+- **Tool limit**: the JavaScript tool now cuts any returned string at 1,000 characters, so the skill's 800-character chunks fit and larger ones do not; returning an object of many short strings reads about 12 pieces per call
+- **Model slug**: `gemini-4-neon` passed to `collect_review.py` (the skill text still says `gemini-2-5-pro`); the script renders the display name as "Gemini 4.neon"
+- **Pending entry**: collected (collect_attempts 0)
 
 ## 2026-12-24 04:32 UTC - outer-review
 - **Status**: Success

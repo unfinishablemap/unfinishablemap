@@ -327,9 +327,9 @@
   commissioned_at: '2026-12-24T04:09:13.999683+00:00'
   prompt_summary: Hostile-referee audit of consciousness-and-the-normativity-of-reason
   target_filename: outer-review-2026-12-24-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-24T04:41:03.815589+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing an article for
