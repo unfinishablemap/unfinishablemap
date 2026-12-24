@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-04
-ai_modified: 2026-12-23 21:38:52+00:00
+ai_modified: 2026-12-24 00:56:49+00:00
 ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -9,7 +9,7 @@ concepts:
 - '[[introspection]]'
 - '[[metacognition]]'
 created: 2026-09-04
-date: &id001 2026-11-27
+date: &id001 2026-12-24
 description: Perception combines its estimates by hidden weights and a hidden common-cause
   verdict. A rare void whose own boundary has psychophysical coordinates.
 draft: false
@@ -21,7 +21,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-27 19:54:12+00:00
-lastmod: 2026-12-23 21:38:52+00:00
+lastmod: 2026-12-24 00:56:49+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -89,7 +89,7 @@ That adds a second-order opacity to the first. A subject who fuses on every tria
 
 The [binding void](/voids/binding-void/) asks whether phenomenal unity resists *explanation* in principle. The fusion void concerns the combination of several channels' estimates of one property, its hidden weights and its hidden causal-model gate — an operation rather than unity's explicability.
 
-The [predictive construction void](/voids/predictive-construction-void/)'s subtraction barrier concerns removal of self-caused sensory input before it reaches awareness. The two barriers are independent: a system could subtract reafference while retaining its cue components, or discard components while keeping no reafference model at all.
+The [predictive construction void](/voids/predictive-construction-void/)'s subtraction barrier concerns attenuation of self-caused sensory input, unmarked in the percept. The two barriers are independent: a system could attenuate reafference while retaining its cue components, or discard components while keeping no reafference model at all.
 
 The [plenitude void](/voids/plenitude-void/)'s ensemble-statistics position concerns the representational *format* of many-item scenes. And where [transit](/voids/transit-void/), [inference](/voids/inference-void/) and [decision](/voids/decision-void/) are operation-voids of cognition, fusion is one of perception's, beside [categorical perception](/voids/categorical-perception-void/).
 

@@ -4,7 +4,7 @@ description: "Human+AI exploration of why consciousness cannot ordinarily determ
 created: 2026-04-16
 modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-24T00:40:24+00:00
+ai_modified: 2026-12-24T00:56:49+00:00
 last_deep_review: 2026-12-15T00:51:46+00:00
 draft: false
 topics:
@@ -67,9 +67,9 @@ The void arises from five interlocking features of [[predictive-processing|predi
 
 **The calibration problem.** Within introspection, no standard is available for separating constructive from receptive contributions to a given experience: any attempted comparison is itself another prediction. The claim is deliberately narrow and specifically first-person—third-person science can still triangulate across observers, modalities, and perturbation protocols, and those triangulations do real work. What is blocked is reading the construction/reception ratio off experience itself. Anil Seth's slogan captures the flavour—"we're all hallucinating all the time … when we agree about our hallucinations, we call that reality" (2017). Critics object that "hallucination" stretches the term past useful content; the weaker claim here—that the split is not visible from within, regardless of what we call the visible part—survives that objection.
 
-**The subtraction barrier.** A moving organism must separate sensory input it caused from input the world caused—von Holst and Mittelstaedt's *reafference* and *exafference* (1950)—and it discounts the former before it reaches awareness. Self-generated touch is felt as weaker than physically identical external touch, which is why you cannot tickle yourself (Blakemore, Wolpert, & Frith, 1998); [[volitional-control|volitional control]] and [[anarchic-hand-and-action-ownership|anarchic hand]] treat the same comparator machinery where it bears on felt authorship. Kilteni, Cullen, Schneider, and Schwarz (2025) review it across rodents, non-human primates, and humans and across vestibular, auditory, and tactile systems, while noting that questions about its generality remain. Kilteni and Ehrsson (2022) separate it from generic tactile gating: movement degrades the precision of all touch, self-generated or not, while the amplitude of self-generated touch is attenuated by a distinct process that neither interacts nor correlates with gating.
+**The subtraction barrier.** A moving organism must separate input it caused from input the world caused—von Holst and Mittelstaedt's *reafference* and *exafference* (1950)—and down-weights the former. Self-produced touch is rated less intense and less tickly than identical external touch (Blakemore et al., 1999), the standard account of why you cannot tickle yourself; [[volitional-control|volitional control]] and [[anarchic-hand-and-action-ownership|anarchic hand]] treat the same comparator machinery where it bears on felt authorship. Kilteni et al. (2025) review it in rodents, non-human primates, and humans across vestibular, auditory, and tactile systems, noting open questions about its generality. Kilteni and Ehrsson (2022) separate it from tactile gating: movement degrades the precision of all touch, self-generated touch loses amplitude, and in 24 participants the two showed no significant interaction or correlation.
 
-This barrier is narrower than the preceding four and correspondingly sharper: what reaches awareness is a residue from which the subject's own contribution has already been deducted, in proportion to what they did, by an operation they cannot inspect. How far the deduction goes is not readable from inside; the dispute over even its *direction* suggests how far outside introspection the question sits. Thomas, Yon, de Lange, and Press (2022) reported that action can *enhance* predicted touch; in three pre-registered experiments Job and Kilteni (2023) traced that enhancement to the baseline used and argued the modulation is attenuation after all. A 2026 unrefereed preprint (Rittershofer et al.) proposes a temporal reconciliation, tested on seen rather than felt outcomes; the question is open.
+This barrier differs in kind: it sorts input by who caused it, cutting across construction and reception (self-generated touch is still received; external events can be fully predicted). The percept does not display its correction: intensity is lowered relative to a comparison condition, not removed, by an amount, and on one reading a sign, that took controlled first-person comparison to establish. Thomas et al. (2022) found touch stronger during contact-free action than after a cue to stay still, and, within action, expected touch stronger than unexpected; Job and Kilteni (2023) found no enhancement against external touch, traced the first result to the cue, and held that two active conditions cannot fix a direction. Rittershofer et al.'s unrefereed 2026 preprint proposes a temporal reconciliation, tested on seen, not felt, outcomes; the question is open.
 
 ## A Self-Erasing Void
 
@@ -158,7 +158,7 @@ This is a falsifiability risk, not only a feature. Treating first-person opacity
 
 ## References
 
-1. Blakemore, S.-J., Wolpert, D. M., & Frith, C. D. (1998). Central cancellation of self-produced tickle sensation. *Nature Neuroscience*, 1(7), 635–640.
+1. Blakemore, S.-J., Frith, C. D., & Wolpert, D. M. (1999). Spatio-temporal prediction modulates the perception of self-produced stimuli. *Journal of Cognitive Neuroscience*, 11(5), 551–559.
 2. Bruineberg, J., Dołęga, K., Dewhurst, J., & Baltieri, M. (2022). The Emperor's New Markov Blankets. *Behavioral and Brain Sciences*, 45, e183.
 3. Chemero, A. (2009). *Radical Embodied Cognitive Science*. MIT Press.
 4. Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience*, 11(2), 127–138.

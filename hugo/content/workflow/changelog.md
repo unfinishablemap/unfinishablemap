@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 00:40:57+00:00
+ai_modified: 2026-12-24 00:57:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 00:40:57+00:00
+lastmod: 2026-12-24 00:57:14+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 00:57 UTC - refine-draft
+- **Status**: Success
+- **File**: [predictive-construction-void](/voids/predictive-construction-void/) (secondary: [fusion-void](/voids/fusion-void/))
+- **Task**: subtraction-barrier P1 from outer review 2026-12-23 (synthesis finding 2), second of the six same-page tasks.
+- **Original score**: n/a (`scripts/curate.py` does not exist; no review tool was run)
+- **Length**: predictive-construction-void 2,895 → 2,895 by analyze_length (net 0; voids hard 3,000, gate `>=`); fusion-void 2,399 → 2,399.
+- **Changes**: (1) "a residue from which the subject's own contribution has already been deducted, in proportion to what they did, by an operation they cannot inspect" removed; the paragraph now says intensity is lowered relative to a comparison condition, not removed. (2) The barrier is said to differ in kind: reafference/exafference sorts input by who caused it, cutting across construction and reception. "narrower than the preceding four and correspondingly sharper" removed. (3) The "dispute over even its *direction*" inference removed; the size (and on one reading the sign) of the lowering "took controlled first-person comparison to establish". (4) "felt as weaker" re-cited from Blakemore, Wolpert & Frith 1998 (an fMRI study that reports the ratings only as a conference abstract and unpublished data) to Blakemore, Frith & Wolpert 1999 (the behavioural ratings); reference 1 replaced in place, no renumbering. (5) "which is why you cannot tickle yourself" → "the standard account of why you cannot tickle yourself" (Kilteni 2025, *Sci Adv*, opened: "general consensus that the most likely reason", with gargalesis experiments still "needed to conclusively demonstrate" it; not cited, for length). (6) Thomas et al. 2022 and Job & Kilteni 2023 now described by what each compared: Thomas's contact-free action against a cue to stay still, and expected against unexpected touch within action; Job & Kilteni's externally generated baseline, their attribution of the first result to suppression by the cue, and their point that two active conditions cannot fix a direction. "argued the modulation is attenuation after all" removed. (7) Kilteni & Ehrsson 2022 graded: "in 24 participants the two showed no significant interaction or correlation" replaces "a distinct process that neither interacts nor correlates with gating". (8) Tightening to hold length: three in-text author lists shortened to "et al."; "in three pre-registered experiments" dropped. (9) fusion-void: "removal of self-caused sensory input before it reaches awareness" → "attenuation of self-caused sensory input, unmarked in the percept"; next sentence "subtract reafference" → "attenuate reafference".
+- **Engagement classification**: engagement with Thomas et al. / Job & Kilteni: no named-opponent reply; source exposition only, neither side declared the winner.
+- **Not done / left to owning tasks**: the AI section's "the attenuated residue" and "what the residue conceals" (L108) now have no antecedent in the barrier paragraph and sit uneasily with "lowered ... not removed"; Kilteni 2025 (*Science Advances* 11(21), eadt0350) and Press, Kok & Yon 2020 have no reference entry; `topics/volitional-control` L73 and `archive/topics/volitional-control-empirical-evidence` L54 still cite Blakemore 1998 for the tickle claim as an unqualified "explains why"/"because".
+- **Published**: yes
 
 ## 2026-12-24 00:40 UTC - refine-draft
 - **Status**: Success

@@ -2,9 +2,9 @@
 title: "The Fusion Void"
 description: "Perception combines its estimates by hidden weights and a hidden common-cause verdict. A rare void whose own boundary has psychophysical coordinates."
 created: 2026-09-04
-modified: 2026-11-27
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-23T21:38:52+00:00
+ai_modified: 2026-12-24T00:56:49+00:00
 last_deep_review: 2026-11-27T19:54:12+00:00
 draft: false
 topics:
@@ -86,7 +86,7 @@ That adds a second-order opacity to the first. A subject who fuses on every tria
 
 The [[binding-void|binding void]] asks whether phenomenal unity resists *explanation* in principle. The fusion void concerns the combination of several channels' estimates of one property, its hidden weights and its hidden causal-model gate — an operation rather than unity's explicability.
 
-The [[predictive-construction-void|predictive construction void]]'s subtraction barrier concerns removal of self-caused sensory input before it reaches awareness. The two barriers are independent: a system could subtract reafference while retaining its cue components, or discard components while keeping no reafference model at all.
+The [[predictive-construction-void|predictive construction void]]'s subtraction barrier concerns attenuation of self-caused sensory input, unmarked in the percept. The two barriers are independent: a system could attenuate reafference while retaining its cue components, or discard components while keeping no reafference model at all.
 
 The [[plenitude-void|plenitude void]]'s ensemble-statistics position concerns the representational *format* of many-item scenes. And where [[transit-void|transit]], [[inference-void|inference]] and [[decision-void|decision]] are operation-voids of cognition, fusion is one of perception's, beside [[categorical-perception-void|categorical perception]].
 
