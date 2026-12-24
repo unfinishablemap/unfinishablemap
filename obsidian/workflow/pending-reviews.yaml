@@ -265,3 +265,31 @@
   subject_articles:
   - voids/predictive-construction-void.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-23-chatgpt-6-3-astra-extra-high.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b2c7e84-43f4-83eb-b142-679c34ec793e
+  commissioned_at: '2026-12-24T02:08:24.982475+00:00'
+  prompt_summary: Audit consciousness-and-the-normativity-of-reason (modified 2026-12-17)
+  target_filename: outer-review-2026-12-24-chatgpt-6-3-astra-extra-high.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as an independent, critical outer reviewer of one article
+    on The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
+    written largely by AI under five stated dualist tenets. The article is https://unfinishablemap.org/topics/consciousness-and-the-normativity-of-reason/
+    and it was last substantively modified on 2026-12-17. Recent activity is logged
+    at https://unfinishablemap.org/workflow/changelog/ - read it, because search indexes
+    lag the live site by a day or two. Read the live article in full, then audit it:
+    are its claims supported by the evidence and arguments given? Do the cited works
+    exist, and do they say what the article reports, including any quotations? Which
+    serious counterarguments from the literature on the normativity of reason, naturalised
+    epistemology and the argument from reason are missing or treated too lightly?
+    Where does the article protect the site''s tenets by bracketing objections instead
+    of answering them? Are any references stale, and is the article consistent with
+    the neighbouring articles it links to? End your report with a list of concrete
+    potential improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit consciousness-and-the-normativity-of-reason
+  subject_articles:
+  - topics/consciousness-and-the-normativity-of-reason.md
+  subject_source: fallback:recent-aged
