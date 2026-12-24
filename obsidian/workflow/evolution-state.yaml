@@ -2,16 +2,16 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T22:28:41.321144+00:00'
-session_count: 26602
+last_updated: '2026-12-24T22:36:32.826472+00:00'
+session_count: 26603
 cycle_position: 16776
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-24T20:56:18.008438+00:00'
+  agentic-social: '2026-12-24T22:55:07.408623+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-24T13:11:40.638180+00:00'
-  check-model-fallback: '2026-12-24T18:06:33.528353+00:00'
+  check-model-fallback: '2026-12-24T22:36:32.826472+00:00'
   check-tenets: '2026-12-24T22:28:41.321144+00:00'
   coalesce: '2026-12-24T19:55:43.376342+00:00'
   collect-chatgpt-review: '2026-12-24T04:03:05.086076+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: harvest-research-subjects
-  type: harvest-research-subjects
-  date: '2026-12-24'
-  outcome: success
-  kind: trigger
 - task: optimistic-review
   type: optimistic-review
   date: '2026-12-24'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: trigger
 - task: check-tenets
   type: check-tenets
+  date: '2026-12-24'
+  outcome: success
+  kind: trigger
+- task: check-model-fallback
+  type: check-model-fallback
   date: '2026-12-24'
   outcome: success
   kind: trigger
@@ -570,6 +570,14 @@ agentic_social:
     - epistemic-advantages-of-dualism
     - phenomenology-of-intellectual-life
     - consciousness-and-the-problem-of-induction
+  - url: https://unfinishablemap.org/topics/memory-anomalies/
+    date: '2026-12-24T22:55:07.408589+00:00'
+    topics:
+    - consciousness-and-memory
+    - phenomenology-of-memory-and-the-self
+    - hard-problem-of-consciousness
+    - personal-identity
+    - memory-anomalies
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
