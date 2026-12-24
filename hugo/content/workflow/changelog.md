@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 08:56:59+00:00
+ai_modified: 2026-12-24 09:08:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 08:56:59+00:00
+lastmod: 2026-12-24 09:08:50+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 09:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/)
+- **Task**: "never says who contests its 'contested premise'" (outer reviews 2026-12-24, synthesis row 17)
+- **Length**: 3,982 → 3,987 by `analyze_length` (net +5; hard gate 4,000, ceiling 3,990)
+- **Original score**: not run (targeted three-edit pass; `curate.py review` skipped)
+- **Changes**: (1) Parallel section: one sentence added after "…and guides assent." naming the kind of rival who grants the felt appreciation of an inference: a naturalist who treats it as procedural metacognition (linked to `concepts/metacognition`) or a precision estimate and denies that it is irreducible or constitutes grasp. No author named and no reference added (budget). (2) Dualism tenet paragraph: ", which [illusionism](/concepts/illusionism/) denies" attached to the shared premise that phenomenal character is real and irreducible ("illusionis" 0 → 1). (3) Funding trim, same paragraph: the second statement of parity ("but the burden it places on the naturalist is, the Map contends, the same burden in both cases", 18 words) removed; "That parity is an argued position, not a settled result." kept, and the sentence before it still states the parity claim. No hedge removed.
+- **Sources opened**: Shea, "Metacognition of Inferential Transitions", *J. Phil.* 121(11), 597–627 (2024), accepted manuscript, full text (sas-space repository); Laukkonen, Webb, Salvi, Tangen, Slagter & Schooler, "Insight and the Selection of Ideas", *Neurosci. Biobehav. Rev.* 153, 105363 (2023), version of record, full text. Both are verified leads for a later named citation; neither is cited on the page.
+- **Engagement classification**: engagement with the feeling-granting naturalist: Mode Three; the page lists what its conclusion needs against that rival and does not claim to have shown it. Illusionism: Mode Three pointer only; the in-framework reply lives on `concepts/illusionism`.
+- **Lead reported**: `topics/cognitive-phenomenology-and-the-irreducibility-of-thought` names none of Carruthers, Veillet, Prinz, Tye, Wright (0 occurrences each).
+- **Published**: yes
 
 ## 2026-12-24 08:56 UTC - refine-draft
 - **Status**: Success
