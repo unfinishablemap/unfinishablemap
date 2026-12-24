@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-23T08:08:39+00:00'
+ai_modified: '2026-12-24T08:08:12+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-23'
+date: '2026-12-24'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-23 08:08:39+00:00
-modified: '2026-12-23'
+lastmod: 2026-12-24 08:08:12+00:00
+modified: '2026-12-24'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-24: Leave Within 48 Hours or Hang: Philosophy in 1723
+
+In 1723 a royal edict gave Christian Wolff 48 hours to leave on pain of hanging. By 1755 leading German philosophers argued that the soul really moves the body. On our reading theology, the edict and a redefinition did the work; no experiment did.
+
+**Type**: insight  
+**Link**: [eighteenth-century-influx-debate](/topics/eighteenth-century-influx-debate/)
+
+---
+
 ### 2026-12-23: Five Levels of “I Think You Think”? Studies Disagree
 
 On classic tasks, “I believe that you suppose that I…” stalls near five levels. Later studies dispute it both ways: at least seven on redesigned tasks; 17% and 15% correct at level five on revised ones. All concern other minds; the step to self-reflection is our inference.
@@ -211,16 +220,6 @@ Saad says quantum interactionist dualism breaks Observational Closure: tests cou
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2129126717251785097  
 **Link**: [delegation-meets-quantum-selection](/topics/delegation-meets-quantum-selection/)
-
----
-
-### 2026-12-04: Why Reliable Mediums Would Count Against the Map's Dualism
-
-William James counted it an "advantage" that a medium's knowledge could "exist ready-made in the transcendental world". On the Map's selection-only reading, mind only chooses among options the brain generates, so such mediumship, if confirmed, would count against the Map.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2128764315301822941  
-**Link**: [parapsychology-firewall](/topics/parapsychology-firewall/)
 
 ---
 
