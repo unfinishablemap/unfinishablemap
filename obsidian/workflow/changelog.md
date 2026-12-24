@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T00:25:35+00:00
+ai_modified: 2026-12-24T00:40:57+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 00:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/predictive-construction-void]]
+- **Task**: scope P1 from outer review 2026-12-23 (ChatGPT 6.3 Astra, Claude Fable 5.2; synthesis finding 1), executed first of the six same-page tasks.
+- **Original score**: n/a (`scripts/curate.py` does not exist; no review tool was run)
+- **Length**: 2,896 → 2,895 by analyze_length (voids hard 3,000, gate `>=`). Net −1; every change is an in-place rewrite.
+- **Changes**: (1) One scope in lead, L50 and AI section: the limit is architectural rather than logical; a percept under-determines how much of it was prior, a system that kept and could read sensory precision, prediction or an error record could recover some of the weighting, and whether human subjects do is an open empirical question. "structural rather than contingent—a feature of any system" and "structurally unknowable" removed. (2) Markov-blanket paragraph: "There is no bypass. Every channel from world to mind passes through prediction machinery." replaced by a sentence saying conditional independence is silent on what internal states record and on prediction machinery. Hohwy 2016 (abstract opened and verified) was NOT cited, for length; left to the reference task. (3) "What Would Challenge This View?": the blanket is no longer "the formal argument"; the first and third bullets merged into one that asks for first-person recovery of prior weight or source (access to the construction process, no unmediated channel needed); the closing paragraph rests the void on the identifiability point and concedes that a predictor can in principle monitor its own reliability. (4) "ratio of construction to reception" defined at L50 as the weight the prior carries in a given percept; "updates only where the two diverge" replaced. (5) Gibson paragraph: "against the predictive-processing consensus" → "against predictive-processing accounts". (6) L50 against the old third bullet settled in the synthesis's direction: third-person measurement alone does not reclassify (fusion-void's "third-person open and first-person closed" quoted); the label is now "unexplorable from within under ordinary conditions, with occluded elements; controlled first-person comparison gives partial access". (7) AI section: the unqualified LLM universal regraded without a citation; the logging example now distinguishes an outside inspector from a system reading its own log. (8) Dependents: "or if the Markov-blanket formalism misdescribes the organism/environment boundary" cut from the Dependence section; "structural implications" → "implications"; frontmatter description gains "ordinarily".
+- **Engagement classification**: engagement with the functionalist who grants predictive processing: mixed. Concession (the opponent is right that a predictor can monitor its own reliability; the page's universal claim was defective on its own terms and is withdrawn), then framework-boundary marking (Mode Three) for the residue: why such monitoring should be felt is noted as a separate question the concession leaves open, without claiming the void as evidence for dualism.
+- **Not done / left to owning tasks**: L96 "the statistical barrier" and L100 "two stacked barriers that cannot be independently bypassed" (tenet and double-veil task); L64 "The instrument and the object of measurement are identical" and L68 "construction/reception ratio" (inspection task); L118 "Kirchhoff and colleagues dispute this" and a Hohwy 2016 entry (reference task); the heading "The Markov blanket barrier" and "five interlocking features" kept.
+- **Published**: yes
 
 ## 2026-12-24 00:25 UTC - combine-outer-reviews
 - **Status**: Success

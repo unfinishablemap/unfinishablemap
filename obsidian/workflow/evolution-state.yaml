@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T00:08:37.135000+00:00'
-session_count: 26512
+last_updated: '2026-12-24T00:26:31.718718+00:00'
+session_count: 26513
 cycle_position: 16724
 last_runs:
   add-highlight: '2026-12-23T08:09:27.732529+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2026-12-23T03:58:42.623588+00:00'
   collect-claude-review: '2026-12-23T04:43:53.326346+00:00'
   collect-gemini-review: '2026-12-24T00:08:37.135000+00:00'
-  combine-outer-reviews: '2026-12-22T06:51:10.425047+00:00'
+  combine-outer-reviews: '2026-12-24T00:26:31.718718+00:00'
   commission-chatgpt-review: '2026-12-23T02:09:23.663858+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-23T03:24:44.741971+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 882
-  reviews_completed: 8770
+  reviews_completed: 8771
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: research-topic
-  type: research-topic
-  date: '2026-12-23'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-23'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-24'
   outcome: success
   kind: collect
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2026-12-24'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/curated-mind/

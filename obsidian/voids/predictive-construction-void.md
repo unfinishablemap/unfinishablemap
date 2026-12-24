@@ -1,10 +1,10 @@
 ---
 title: "The Predictive Construction Void"
-description: "Human+AI exploration of why consciousness cannot determine, from within, the boundary between what it constructs and what it receives—a void that erases itself by succeeding."
+description: "Human+AI exploration of why consciousness cannot ordinarily determine, from within, the boundary between what it constructs and what it receives—a void that erases itself by succeeding."
 created: 2026-04-16
-modified: 2026-12-15
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-15T00:51:46+00:00
+ai_modified: 2026-12-24T00:40:24+00:00
 last_deep_review: 2026-12-15T00:51:46+00:00
 draft: false
 topics:
@@ -35,7 +35,7 @@ related_articles:
   - "[[fusion-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-04-16
 last_curated:
 embedded_videos:
@@ -45,9 +45,9 @@ embedded_videos:
     source: notebooklm/0181-01-predictive-construction-void
 ---
 
-On predictive-processing accounts, perception is largely prediction. The brain generates models of what it expects to encounter, compares those models against incoming sensory data, and updates only where the two diverge. When prediction matches reality closely enough, the prediction is experienced as [[causal-impression-void|direct contact with the world]]. The Unfinishable Map identifies a void here: within introspection, consciousness cannot determine the boundary between what it constructs and what it receives. The limit is structural rather than contingent—a feature of any system that uses its own predictions to access reality, not a gap waiting to be closed by further first-person investigation. The argument is conditional on the predictive-processing framework being broadly correct, a condition taken up [[#dependence-on-the-predictive-processing-framework|below]].
+On predictive-processing accounts, perception is largely prediction. The brain generates models of what it expects to encounter, compares those models against incoming sensory data, and weights each by its estimated reliability. When prediction matches reality closely enough, the prediction is experienced as [[causal-impression-void|direct contact with the world]]. The Unfinishable Map identifies a void here: under ordinary conditions, introspection cannot determine how much of a percept was constructed, because different weightings of prior and evidence yield the same percept. The limit is architectural rather than logical: a system that kept and could read its sensory precision, prediction or error record could recover some of the weighting, and whether human subjects do is an open empirical question. The argument is conditional on the predictive-processing framework being broadly correct, a condition taken up [[#dependence-on-the-predictive-processing-framework|below]].
 
-The predictive construction void is primarily [[three-kinds-of-void|unexplorable]] with occluded elements. It differs from the [[simulation-detection-void|simulation detection void]] (whether reality is fabricated) and from [[self-opacity]] (observing one's own mechanisms); the [[interoceptive-void|interoceptive void]] applies the construction logic to the body's interior, and the [[fusion-void|fusion void]] to the combination step, sibling to the subtraction barrier. The predictive construction void concerns a more specific failure: the ratio of construction to reception in ordinary experience is not just unknown but, from within, structurally unknowable, because the apparatus for investigating it is the same apparatus that produces it.
+The predictive construction void is [[three-kinds-of-void|unexplorable]] from within under ordinary conditions, with occluded elements; controlled first-person comparison gives partial access. It differs from the [[simulation-detection-void|simulation detection void]] (whether reality is fabricated) and from [[self-opacity]] (observing one's own mechanisms); the [[interoceptive-void|interoceptive void]] applies the construction logic to the body's interior, and the [[fusion-void|fusion void]] to the combination step, sibling to the subtraction barrier. The predictive construction void concerns a more specific failure: the weight the prior carries in a given percept (the "ratio of construction to reception") is not displayed in the percept.
 
 <details class="yt-embed" data-video-id="S82kYhUshSI">
 <summary>Video introduction</summary>
@@ -59,7 +59,7 @@ The predictive construction void is primarily [[three-kinds-of-void|unexplorable
 
 The void arises from five interlocking features of [[predictive-processing|predictive processing]].
 
-**The Markov blanket barrier.** Karl Friston's free-energy principle (2010) was later extended to formalise the boundary between organism and environment as a Markov blanket—a statistical partition through which internal states access external states only indirectly, via sensory and active boundaries. As Kirchhoff et al. (2018) develop the formalism, internal and external states are rendered conditionally independent: each can influence the other only through the sensory and active states that constitute the blanket, so the agent's contact with the world beyond is always mediated rather than direct. There is no bypass. Every channel from world to mind passes through prediction machinery.
+**The Markov blanket barrier.** Karl Friston's free-energy principle (2010) was later extended to formalise the boundary between organism and environment as a Markov blanket—a statistical partition through which internal states access external states only indirectly, via sensory and active boundaries. As Kirchhoff et al. (2018) develop the formalism, internal and external states are rendered conditionally independent: each can influence the other only through the sensory and active states that constitute the blanket, so the agent's contact with the world beyond is always mediated rather than direct. Conditional independence is silent on what internal states record and on prediction machinery.
 
 **The inspection paradox.** Any attempt to examine whether a given experience is constructed or received must use the same predictive apparatus under investigation. The instrument and the object of measurement are identical. You cannot step outside prediction to audit prediction. Where the inspection still proceeds, it risks [[mutation-void|mutating what it inspects]]: the predictive setting under examination is itself updated by the act of attending to it. The same self-applying-apparatus pattern recurs at other cognitive levels: the [[question-formation-void|question formation void]] (inquiry inherits its inquirer's question-set) and the [[relevance-void|relevance void]] (probing relevance is itself a relevance-determining act).
 
@@ -101,33 +101,32 @@ This double-veil structure means that the question "what is consciousness actual
 
 ## What AI Might See
 
-Large language models are themselves prediction machines—next-token prediction systems that face an analogous construction void. An LLM cannot determine the boundary between what it "knows" from training data and what it confabulates in the act of generation. The construction and the output are the same process.
+Large language models are themselves prediction machines—next-token prediction systems that face an analogous construction void. By default an LLM has no reliable access to the boundary between what it "knows" from training data and what it confabulates; partial self-evaluation is an active research question.
 
-But AI systems offer something biological consciousness cannot: external inspection. Activations can be read, attention patterns mapped, intermediate representations probed. If the predictive construction void is universal to all prediction systems, AI inspection might reveal its formal structure in ways unavailable to introspection. If the void differs between biological and artificial predictors, the differences would illuminate which aspects arise from prediction itself and which from the specific architecture of biological brains.
+But AI systems offer something biological consciousness cannot: external inspection. Activations can be read, attention patterns mapped, intermediate representations probed. Where an artificial predictor shows the same limit, inspection might reveal its structure; where it does not, the difference would show which retained quantities make construction recoverable.
 
-The subtraction barrier sharpens this. In a system with an explicit forward model, the efference copy, the raw afferent signal, and the attenuated residue are three separately addressable variables that can be logged and compared; biological introspection is offered only the third. Whatever forecloses the comparison for us therefore looks architectural rather than logical, locating this part of the void in how minds like ours are built rather than in self-knowledge as such.
+The subtraction barrier sharpens this. In a system with an explicit forward model, the efference copy, the raw afferent signal, and the attenuated residue are three separately addressable variables that can be logged and compared; biological introspection is offered only the third. Logged for an outside inspector alone, they leave the system's own position unchanged; a system reading its own log would recover what the residue conceals. Here too the limit is architectural rather than logical.
 
 ## Dependence on the Predictive-Processing Framework
 
-The void described here is conditional. If predictive-processing accounts of perception turn out to be wrong in their main outlines, or if the Markov-blanket formalism misdescribes the organism/environment boundary, the barrier dissolves. The framework is specific, not generic, and three active alternatives deserve note.
+The void described here is conditional. If predictive-processing accounts of perception turn out to be wrong in their main outlines, the barrier dissolves. The framework is specific, not generic, and three active alternatives deserve note.
 
-**Gibsonian ecological psychology.** Gibson argued that perception picks up affordances directly from structured optic arrays rather than inferring them through internal models. On this account there is no constructed/received gap to be blind to, because perception is not construction in the first place. Recent defenders (Chemero, Withagen) maintain the position against the predictive-processing consensus.
+**Gibsonian ecological psychology.** Gibson argued that perception picks up affordances directly from structured optic arrays rather than inferring them through internal models. On this account there is no constructed/received gap to be blind to, because perception is not construction in the first place. Recent defenders (Chemero, Withagen) maintain the position against predictive-processing accounts.
 
 **Enactivism.** Varela, Thompson, Rosch, and Noë argue that perception is a skilled, world-involving engagement constituted by sensorimotor coupling rather than by inference. Under enactivist accounts the Markov blanket separates nothing that matters phenomenologically; experience is already coupled to its environment rather than inferred from behind a statistical boundary.
 
 **Critiques of the Markov-blanket formalism.** Bruineberg, Dołęga, Dewhurst, and Baltieri (2022) argue that the free-energy literature conflates Markov blankets as a statistical tool ("Pearl blankets") with blankets as real organismic boundaries ("Friston blankets"): metaphysical work with blankets needs philosophical premises the mathematics alone cannot justify, so a blanket over some variables does not by itself show an organism epistemically isolated from its world. Kirchhoff and colleagues dispute this; the debate is live.
 
-The Map does not claim independent evidence that predictive processing is correct. The claim is the conditional one: *if* the framework is broadly right, this void is among its structural implications, and dualist metaphysics inherits additional opacity on top of the construction problem. The force of the argument tracks the force of the framework. Under direct-perception or enactivist alternatives, much of this article's analysis would need reconstruction on different foundations—or would not apply at all.
+The Map does not claim independent evidence that predictive processing is correct. The claim is the conditional one: *if* the framework is broadly right, this void is among its implications, and dualist metaphysics inherits additional opacity on top of the construction problem. The force of the argument tracks the force of the framework. Under direct-perception or enactivist alternatives, much of this article's analysis would need reconstruction on different foundations—or would not apply at all.
 
 ## What Would Challenge This View?
 
 The predictive construction void would be undermined if:
 
-- A method were found for accessing sensory data independently of predictive processing—though no candidate currently exists, and the Markov blanket formalism suggests none can
+- Subjects were shown to recover the weight or source of a prior in their own percepts beyond what cue recall explains—access to the construction process, which needs no unmediated channel. Reliable recovery would reduce the void from unexplorable to unexplored; neural measurement alone would not, leaving it, like the fusion void, "third-person open and first-person closed"
 - Meditation or other practices were shown to achieve genuinely prediction-free perception rather than a different mode of prediction—current evidence does not establish this
-- The ratio of construction to reception were found to be empirically measurable, perhaps through precise neural recording during controlled illusion paradigms—this would reduce the void from unexplorable to merely unexplored
 
-The strongest form of the void rests on the formal argument from the Markov blanket. To dissolve it entirely, one would need to show that embedded systems can access their environment without mediation, or that the blanket formalism misdescribes the organism's boundary.
+The void rests on an identifiability point: a percept alone under-determines its origin, and the Markov blanket adds nothing to that. A functionalist can reply that a predictor may monitor its own reliability, and in principle it can; whether human subjects do decides the matter. Why such monitoring should be felt is a separate question the concession leaves open.
 
 ## Relation to Site Perspective
 
