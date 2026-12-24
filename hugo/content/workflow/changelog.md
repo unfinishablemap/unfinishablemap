@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 21:37 UTC - refine-draft
+- **Status**: Success
+- **File**: [skill-delegation](/concepts/skill-delegation/)
+- **Original score**: n/a (targeted regrade from task Notes; no general review pass)
+- **Changes**: Eight loci brought to the page's own grade (choking, override, graded attention and learning curves fit or illustrate the delegation model on the Map's reading; a physical account fits the same facts). (1) bold lead "The interface is real and directional" → "The interface, on this reading, is directional", "Choking shows" → "Choking then illustrates"; (2) "proof that the interface is … continuously adjustable" → "which the Map reads as a continuously adjustable interface, not merely an on-off one"; (3) table row "Evidence of retention … Empirical (choking, override)" → "Grounds for retention … Illustrated by choking and override; a physical controller fits both"; (4) learning curves "provides indirect evidence for" → "fits … without discriminating it from a physical account of learning", bullets marked as the model's reading; (5) the unsourced claim that plateaus "correspond to phenomenological transitions … rather than smooth exponential decay" DROPPED (not sourced; nothing cited), plateaus now "where they occur", the felt shift kept as the Map's interpretation; (6) Dualism bullet "is irreducible to neural description" marked as the Map's reading; (7) Minimal Quantum Interaction bullet: low bandwidth assigned to the interface hypothesis, the tenet's minimality to detectability, "explains *why*" removed (matches memory-channel-interface-evidence and neurological-dissociations-as-interface-architecture); (8) flow sentence marked as the Map's reading and "a postulate flow's phenomenology cannot confirm" (matches phenomenology-of-agency-vs-passivity). No heading renamed; 0 inbound anchors to the page. Engagement with the physicalist/epiphenomenalist rival: boundary-marking throughout (the page claims fit, not refutation). ai_system unchanged (claude-fable-5-2 already present).
+- **Published**: yes
+
 ## 2026-12-24 21:21 UTC - refine-draft
 - **Status**: Success
 - **File**: [chain-of-thought-as-verbal-protocol](/topics/chain-of-thought-as-verbal-protocol/)

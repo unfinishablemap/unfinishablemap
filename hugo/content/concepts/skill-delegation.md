@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-20
-ai_modified: 2026-11-12 15:20:13+00:00
+ai_modified: 2026-12-24 21:38:24+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -16,7 +16,7 @@ concepts:
 - '[[phenomenology-of-choice-and-volition]]'
 - '[[emergence]]'
 created: 2026-03-20
-date: &id001 2026-11-12
+date: &id001 2026-12-24
 description: Skill delegation is how consciousness trains procedural systems, withdraws
   active control, and retains override capacity—a pattern the Map reads as the structure
   of mind-body interaction.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 12:45:43+00:00
-lastmod: 2026-11-12 15:20:13+00:00
+lastmod: 2026-12-24 21:38:24+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -75,7 +75,7 @@ Choking reveals three things about skill delegation:
 
 **Re-engagement is where the model locates conscious causal work.** On the delegation reading, what disrupts the skill is the *phenomenal character* of self-monitoring—the felt mode of attention, not merely the fact that a monitoring process is running. That reading is not compelled by the data. An [epiphenomenalist](/concepts/epiphenomenalism/) attributes the disruption to the neural correlate of monitoring and gives up nothing, and [interface friction](/concepts/interface-friction/) records the same concession in the same terms: the delegation reading redescribes an established motor-control result under a dualist ontology rather than predicting anything the standard explicit-monitoring and over-arousal models miss. What it offers is a candidate *why*—consciousness forcing low-bandwidth selection back into a channel the brain had learned to run without it—consistent with [bidirectional interaction](/concepts/mental-causation-and-downward-causation/) rather than evidence discriminating in its favour.
 
-**The interface is real and directional.** Choking shows that consciousness can *enter* the procedural system but at a cost. The interface works smoothly when consciousness calibrates and withdraws on its own schedule. Forced re-engagement—driven by anxiety rather than deliberate choice—disrupts the system precisely because it reintroduces conscious selection where procedural execution sufficed.
+**The interface, on this reading, is directional.** Choking then illustrates consciousness *entering* the procedural system, but at a cost. The interface works smoothly when consciousness calibrates and withdraws on its own schedule. Forced re-engagement—driven by anxiety rather than deliberate choice—disrupts the system because it reintroduces conscious selection where procedural execution sufficed.
 
 A physicalist can describe choking as prefrontal monitoring circuits disrupting basal ganglia motor programs—one neural subsystem interfering with another—and Smoulder et al. (2024) have since located a motor-cortical substrate for the effect. The interventions that reliably alter the disruption cannot be pressed against that account: distraction tasks and outcome-focused instructions were *designed from* the explicit-monitoring and distraction models, and Gröpel and Mesagno (2019) catalogue their effects across 47 studies as those models' own successes. What the physicalist account leaves open is narrower—why the performer *experiences* anxious self-monitoring at all, and why the felt mode of attention rather than monitoring as such tracks the failure. The delegation reading offers an answer to that question without out-predicting the standard models on the phenomenon itself. Conceding this much is what the Map's [evidential-status discipline](/project/evidential-status-discipline/) asks of a claim at this grade: the rival is named at its strongest and handed the intervention literature as its own success, rather than the reading being tested against a weaker opponent.
 
@@ -85,11 +85,11 @@ Skill delegation is not binary. Between full conscious control and full automati
 
 **Partially delegated skills** involve a split: strategic decisions remain conscious while execution details are automatic. A chess grandmaster consciously evaluates positions while piece-movement mechanics are delegated. A surgeon consciously plans the operative approach while suturing technique runs on trained procedure.
 
-**[Flow states](/topics/phenomenology-of-agency-vs-passivity/#flow-states)** represent a paradoxical point on the gradient. The agent is highly engaged and performing at peak capacity, yet the experience feels effortless. Causal contribution may remain high while phenomenal effort drops. Consciousness in flow still selects—it simply selects without resistance, like a well-oiled hinge that still connects two surfaces.
+**[Flow states](/topics/phenomenology-of-agency-vs-passivity/#flow-states)** represent a paradoxical point on the gradient. The agent is highly engaged and performing at peak capacity, yet the experience feels effortless. Causal contribution may remain high while phenomenal effort drops. On the Map's reading consciousness in flow still selects, only without resistance, like a well-oiled hinge that still connects two surfaces—a postulate flow's phenomenology cannot confirm.
 
 **Degraded delegation** occurs when procedural systems fail to maintain performance and consciousness must re-engage. Fatigue, injury, or novel conditions force the expert back toward conscious control. The re-engagement is effortful and often marks the transition from expert to merely competent performance.
 
-These gradients suggest that skill delegation is not a single mechanism but a family of related phenomena involving variable conscious engagement with procedural systems. The common thread is that consciousness can modulate its degree of involvement—proof that the interface is not merely on or off but continuously adjustable. This aligns with what [research on conscious vs unconscious processing](/concepts/conscious-vs-unconscious-processing/) reveals: consciousness enables novel combinations and spontaneous intentional action, while unconscious processing follows established patterns. Skill delegation is the process by which novel conscious engagement *creates* the established patterns that unconscious processing can then follow.
+These gradients suggest that skill delegation is not a single mechanism but a family of related phenomena involving variable conscious engagement with procedural systems. The common thread is that consciousness can modulate its degree of involvement—which the Map reads as a continuously adjustable interface, not merely an on-off one. This aligns with what [research on conscious vs unconscious processing](/concepts/conscious-vs-unconscious-processing/) reveals: consciousness enables novel combinations and spontaneous intentional action, while unconscious processing follows established patterns. Skill delegation is the process by which novel conscious engagement *creates* the established patterns that unconscious processing can then follow.
 
 ## Skill Delegation and Causal Delegation
 
@@ -105,21 +105,21 @@ The parallel is structural, not coincidental:
 | Delegate | Conscious experience | Procedural system |
 | What transfers | Causal responsibility | Executive control |
 | Retained capacity | Physical state could still cause | Agent can still control |
-| Evidence of retention | Theoretical (preemption structure) | Empirical (choking, override) |
+| Grounds for retention | Theoretical (preemption structure) | Illustrated by choking and override; a physical controller fits both |
 
 Both forms of delegation share the crucial feature of preemption: one causal source does the work while the other retains capacity without exercising it. In causal delegation, consciousness preempts the physical. In skill delegation, procedure preempts consciousness. The mind-body interface supports delegation in both directions.
 
 ## Learning Curves as Delegation Signatures
 
-The shape of skill acquisition curves provides indirect evidence for the delegation model. Across domains—motor skills, language learning, musical performance, cognitive tasks—learning curves share characteristic features:
+The shape of skill acquisition curves fits the delegation model without discriminating it from a physical account of learning. Across domains—motor skills, language learning, musical performance, cognitive tasks—learning curves share characteristic features, which the model reads as follows:
 
 **Initial steep improvement** corresponds to the phase where consciousness actively calibrates procedural systems. Each practice session involves conscious error detection and correction, producing rapid gains.
 
-**Plateaus** mark transitions in the delegation structure. The learner has delegated one layer of the skill but must consciously reorganise to delegate the next. The intermediate tennis player can rally without thinking about grip but must consciously decide shot selection. The plateau breaks when shot selection itself becomes delegatable.
+**Plateaus**, where they occur, would mark transitions in the delegation structure. The learner has delegated one layer of the skill but must consciously reorganise to delegate the next. The intermediate tennis player can rally without thinking about grip but must consciously decide shot selection. The plateau breaks when shot selection itself becomes delegatable.
 
 **Power-law refinement** in later stages reflects diminishing returns as consciousness has less to delegate. The expert is fine-tuning a system that already handles most contingencies. Improvement continues but requires increasingly targeted conscious intervention.
 
-These patterns are consistent with delegation as the mechanism underlying automaticity, though not uniquely predicted by it. The key distinction from purely neural accounts is that plateaus correspond to phenomenological transitions—the learner *feels* the shift from one mode of engagement to another—rather than smooth exponential decay. The curve tracks the progressive handoff of control from conscious selection to trained procedure, and the felt difficulty of each transition reflects real reorganisation of the [conscious-unconscious boundary](/concepts/conscious-vs-unconscious-processing/).
+These patterns are consistent with delegation as the mechanism underlying automaticity, though not uniquely predicted by it: a purely neural account fits the same curves. Where a learner *feels* a shift from one mode of engagement to another, the Map reads that felt difficulty as the progressive handoff of control from conscious selection to trained procedure, a reorganisation of the [conscious-unconscious boundary](/concepts/conscious-vs-unconscious-processing/).
 
 ## What Would Challenge This View?
 
@@ -133,11 +133,11 @@ These patterns are consistent with delegation as the mechanism underlying automa
 
 ## Relation to Site Perspective
 
-**[Dualism](/tenets/#dualism)**: Skill delegation presupposes that consciousness and procedural systems are distinct—otherwise "delegation" is merely one neural subsystem handing off to another, with no phenomenal dimension. The felt difference between consciously controlling an action and letting it run automatically—the shift from [agency to partial passivity](/topics/phenomenology-of-agency-vs-passivity/)—is irreducible to neural description. The delegation model requires that the delegator (consciousness) is genuinely different in kind from the delegate (procedural mechanism).
+**[Dualism](/tenets/#dualism)**: Skill delegation presupposes that consciousness and procedural systems are distinct—otherwise "delegation" is merely one neural subsystem handing off to another, with no phenomenal dimension. The felt difference between consciously controlling an action and letting it run automatically—the shift from [agency to partial passivity](/topics/phenomenology-of-agency-vs-passivity/)—is, on the Map's reading, irreducible to neural description. The delegation model requires that the delegator (consciousness) is genuinely different in kind from the delegate (procedural mechanism).
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: On the Map's reading, skill delegation is bidirectional interaction in action. Consciousness shapes procedural systems (downward), procedural systems execute trained patterns (upward feedback through sensory experience), and consciousness re-engages when needed (downward again). Choking under pressure illustrates the pattern without establishing it: as [interface friction](/concepts/interface-friction/) records for the same data, the standard explicit-monitoring and over-arousal models already predict the degradation, so the delegation account supplies a candidate *why* for a result it shares with its rivals rather than a datum that favours it.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The Map's low-bandwidth quantum interface explains *why* delegation is efficient. Consciousness cannot micromanage every neural event—the interface is too minimal for that. Delegation is the natural strategy: calibrate procedural systems during learning (when intensive selection is warranted), then withdraw to conserve the interface for genuinely novel decisions.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The tenet says only that the influence is minimal, bounding its detectability; low bandwidth belongs to the Map's interface hypothesis, on which consciousness cannot micromanage every neural event, so delegation would be efficient: calibrate procedural systems during learning (when intensive selection is warranted), then withdraw to conserve the interface for genuinely novel decisions.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: A purely neural account of skill delegation—prefrontal systems training basal ganglia routines, then reducing top-down control signals—captures the functional structure without invoking consciousness as a distinct factor. This account is simpler. But it leaves unexplained why the transition from conscious control to automaticity *feels* different, why choking involves phenomenal self-monitoring, and why flow states have their distinctive experiential character. The simpler account covers the neural facts but not the phenomenal ones.
 
