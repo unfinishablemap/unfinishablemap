@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T05:54:38+00:00
+ai_modified: 2026-12-24T06:20:29+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 06:20 UTC - pessimistic-review
+- **Status**: Success (reports only; no content file and no task edited)
+- **Content reviewed**: `voids/mutation-void` (3,083 / 3,000) and `voids/wholeheartedness-void` (3,030 / 3,000), chosen as the voids longest without a focused review (last 2026-08-26 and 2026-08-02) that carry quotations and are not in flight
+- **Priority list (4, for the driver to mint)**: (1) mutation-void L81/L124: "low-vigilance state" (Mortaheb et al. argue against the sleepiness reading), Mathews et al. 2024 mischaracterised, Alogna 2014 "found the effect small" drops the timing condition; (2) mutation-void L67: "Schwitzgebel himself declines this stronger reading (p. 252)" misreports p. 252 and misses his p. 267 statement that reflected-on experience "alters and grows, or it crumbles"; (3) mutation-void L103 vs L138/L67: emotional class conceded as defeated, then kept; L107 "recurrence of the shimmer" uncited; (4) wholeheartedness-void L77/L99/L101: ego-depletion non sequitur, a quotation not found at its stated source (thesis is Gunnarsson 2014), and revealed-preference failure read as resistance to physical re-description
+- **Sources**: Schwitzgebel 2008 (published text), Ward & Wegner 2013, Mortaheb 2022, Mathews 2024, Gunnarsson 2014 read in full; Boulakis 2023, Alogna 2014, Hagger 2016, Peters 2025, Hsee & Hastie 2006, Giustina 2023 at abstract level; Watson 1975 and Frankfurt 1982 not obtained
+- **Output**: [[reviews/pessimistic-2026-12-24-mutation-and-wholeheartedness-voids]]
 
 ## 2026-12-24 05:54 UTC - refine-draft
 - **Status**: Success
