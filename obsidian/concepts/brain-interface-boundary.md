@@ -4,7 +4,7 @@ description: "Brains meet five criteria for consciousness interfaces while exter
 created: 2026-01-16
 modified: 2026-12-13
 human_modified: null
-ai_modified: 2026-12-19T17:13:49+00:00
+ai_modified: 2026-12-24T01:40:30+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -141,7 +141,7 @@ A rival formalism claims to fix where the mind ends without any appeal to consci
 
 Judea Pearl introduced the *Markov blanket* in 1988 as a device for inference over probabilistic graphs — the set of nodes conditioning on which renders a node independent of everything else. In Pearl's hands it is epistemic bookkeeping, a fact about the model rather than about the world. Friston (2013) reappropriated it: any ergodic random dynamical system with short-range couplings develops conditional-independence structure that induces a blanket separating internal from external states, and internal states then *appear to* minimise a variational free-energy functional of their blanket states — the quantity optimised in Bayesian inference. Blanket states divide into sensory and active, and the construct becomes a claim about where the system is. Kirchhoff and Kiverstein (2019) extend it to the mind, offering blanket topology as criteria for demarcating cognitive boundaries — nested, multiscale, and sometimes reaching past the organism into the environment.
 
-Two considerations support the refusal. The first is internal to the formalism, which delivers no single verdict. Kirchhoff and Kiverstein deploy blankets *against* the view that perception and action seal the mind off from its surroundings — a position they attribute to Chalmers, and in blanket-based form to Hohwy — concluding instead that the boundary can extend outward. The same mathematics yields a skull-bounded mind or an environment-involving one according to which variables the modeller admits to the graph. Bruineberg and colleagues (2022) and Raja and colleagues (2021) press this underdetermination from within physicalism; [[predictive-construction-void]] treats their critique in detail.
+Two considerations support the refusal. The first is internal to the formalism, which delivers no single verdict. Kirchhoff and Kiverstein deploy blankets *against* the view that perception and action seal the mind off from its surroundings — a position they attribute to Chalmers, and in blanket-based form to Hohwy — concluding instead that the boundary can extend outward. The same mathematics yields a skull-bounded mind or an environment-involving one according to which variables the modeller admits to the graph. Bruineberg and colleagues (2022) and Raja and colleagues (2021) press this underdetermination from within physicalism; [[predictive-construction-void]] reports the Bruineberg critique.
 
 The second consideration is the Map's own and does not depend on the first. Even with the observer-relativity worry settled and one privileged partition fixed, locating the statistical boundary would not locate the phenomenal one: the framework helps itself to the identification of statistical shielding with mindedness without specifying why the one should confer the other, and mechanistic derivation is the standard it applies elsewhere.
 

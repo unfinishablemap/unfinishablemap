@@ -1,14 +1,35 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 01:24:43+00:00
+ai_modified: 2026-12-24 01:42:25+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 01:24:43+00:00
+lastmod: 2026-12-24 01:42:25+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 01:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [predictive-construction-void](/voids/predictive-construction-void/)
+- **Task**: P1 cross-article and reference repairs (outer-review-synthesis-2026-12-23 row 4)
+- **Secondary files**: [brain-interface-boundary](/concepts/brain-interface-boundary/), [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/)
+- **Original score**: not scored (targeted repair; curate review not run)
+- **Length** (analyze_length, gate `>=`): predictive-construction-void 2,886 → 2,924 / 3,000 (+38 of a +40 allowance; 76 left for the two open P1 tasks); brain-interface-boundary 3,398 → 3,397 / 3,500; predictive-processing-and-dualism 4,616 → 4,616 / 4,000 (net zero; still over the hard limit)
+- **Changes**:
+  - Reference to Predictive Processing and Dualism re-dated 2026-01-14 → 2026-02-15 (the page's `created`; the convention on sibling voids is the cited page's creation date) and renumbered 17 → 18.
+  - Lead wikilink "direct contact with the world" retargeted from `causal-impression-void` to `phenomenal-transparency-opacity-spectrum` (zero words).
+  - "Recent defenders (Chemero, Withagen) maintain the position against predictive-processing accounts" → "Chemero (2009) develops the approach as a non-representational cognitive science". Withagen & van der Kamp 2010 (PubMed abstract) says the evidence "casts doubt on the Gibsonian conception of information as specification" and proposes an alternative, so it revises the position; the name is dropped. A 2009 book cannot be maintaining a position against predictive-processing accounts; the MIT Press description supports the new wording.
+  - Enactivism sentence reworded to the two listed works, with Noë's account (perceiving as skilled bodily activity; MIT Press description) separated from Thompson's (a cognitive being's world "enacted or brought forth by that being's autonomous agency and mode of coupling with the environment", author's précis of *Mind in Life*). Varela and Rosch are no longer named.
+  - "Kirchhoff and colleagues dispute this; the debate is live" → a sentence stating what Kiverstein & Kirchhoff (2022) argue (Friston blankets can represent real boundaries without literal instantiation), glossed as a defence of blanket realism, not of isolation. Entry added as reference 11 (*BBS* 45, e200; Crossref and OpenAlex); references 11–16 renumbered 12–17. The body cites by author and year only, so no in-text number changed.
+  - "was later extended to formalise" → "Later work on Karl Friston's free-energy principle (2010) formalises", which the next sentence's Kirchhoff et al. (2018) supports. Friston 2013 ("Life as we know it", *J. R. Soc. Interface* 10(86), 20130475) was opened at PMC full text and does apply the blanket to biological self-organisation, but was NOT cited: its entry would have taken the page past this task's allowance.
+  - `concepts/brain-interface-boundary`: "[predictive-construction-void](/voids/predictive-construction-void/) treats their critique in detail" → "reports the Bruineberg critique". Its Bruineberg 2022 and Raja 2021 entries match Crossref.
+  - `topics/predictive-processing-and-dualism`: "sometimes transmits raw data faithfully (optical blur, tinnitus, the Muller-Lyer illusion)" → "sometimes transmits it uncorrected (optical blur, tinnitus, Müller-Lyer bias outlasting knowledge)". Both pages now say the same thing: the bias persists against knowledge; neither files it as faithful raw data.
+- **Reference check**: (surname, year) both directions clean, 18 entries; 12 journal or preprint entries match Crossref.
+- **Reasoning mode**: engagement with Bruineberg et al. / Kiverstein & Kirchhoff: reported as an exchange between third parties, no Map reply claimed. Gibsonian and enactivist alternatives: Mode Three (the page concedes the void would not apply if they are right).
+- **Not done**: Friston 2013 and Hohwy 2016 remain uncited; the reviewers' point that enactivism and predictive processing are not simple alternatives is not installed; no reciprocal link from `apex/born-preserving-causal-efficacy`.
+- **Published**: yes
 
 ## 2026-12-24 01:24 UTC - refine-draft
 - **Status**: Success

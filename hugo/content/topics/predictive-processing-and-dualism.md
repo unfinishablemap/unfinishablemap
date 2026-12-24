@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-12-05 09:12:39+00:00
+ai_modified: 2026-12-24 01:40:30+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 anchoring_audit_exempt: true
 author: null
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-30 09:17:13+00:00
-lastmod: 2026-12-05 09:12:39+00:00
+lastmod: 2026-12-24 01:40:30+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -126,7 +126,7 @@ This remains a "one possible mechanism" proposal, not a commitment; the Map's ar
 
 ## What PP Gets Right — and What It Misses
 
-**Perception is constructive.** The brain builds models rather than passively receiving data, which aligns with the Map's position that consciousness works *through* neural mechanisms. The [reconstruction paradox](/concepts/selective-correction-and-reconstruction-paradox/) sharpens the picture: the brain sometimes edits perception silently (filling in the blind spot, suppressing saccadic blur) and sometimes transmits raw data faithfully (optical blur, tinnitus, the Muller-Lyer illusion). This curation-versus-transmission operation implies a functionally distinct recipient whose experience the curation shapes.
+**Perception is constructive.** The brain builds models rather than passively receiving data, which aligns with the Map's position that consciousness works *through* neural mechanisms. The [reconstruction paradox](/concepts/selective-correction-and-reconstruction-paradox/) sharpens the picture: the brain sometimes edits perception silently (filling in the blind spot, suppressing saccadic blur) and sometimes transmits it uncorrected (optical blur, tinnitus, Müller-Lyer bias outlasting knowledge). This curation-versus-transmission operation implies a functionally distinct recipient whose experience the curation shapes.
 
 **Attention is central.** PP places precision weighting — functionally, [attention](/concepts/attention-as-interface/) — at the heart of cognition, and its multi-level hierarchy explains how one mechanism reaches from low sensory levels up to beliefs, plans, and decisions.
 

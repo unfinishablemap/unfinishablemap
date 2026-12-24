@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-16
-ai_modified: 2026-12-24 01:24:14+00:00
+ai_modified: 2026-12-24 01:40:30+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -24,7 +24,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-15 00:51:46+00:00
-lastmod: 2026-12-24 01:24:14+00:00
+lastmod: 2026-12-24 01:40:30+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -49,7 +49,7 @@ topics:
 - '[[philosophy-of-mind]]'
 ---
 
-On predictive-processing accounts, perception is largely prediction. The brain generates models of what it expects to encounter, compares those models against incoming sensory data, and weights each by its estimated reliability. When prediction matches reality closely enough, the prediction is experienced as [direct contact with the world](/voids/causal-impression-void/). The Unfinishable Map identifies a void here: under ordinary conditions, introspection cannot determine how much of a percept was constructed, because different weightings of prior and evidence yield the same percept. The limit is architectural rather than logical: a system that kept and could read its sensory precision, prediction or error record could recover some of the weighting, and whether human subjects do is an open empirical question. The argument is conditional on the predictive-processing framework being broadly correct, a condition taken up [below](#dependence-on-the-predictive-processing-framework).
+On predictive-processing accounts, perception is largely prediction. The brain generates models of what it expects to encounter, compares those models against incoming sensory data, and weights each by its estimated reliability. When prediction matches reality closely enough, the prediction is experienced as [direct contact with the world](/concepts/phenomenal-transparency-opacity-spectrum/). The Unfinishable Map identifies a void here: under ordinary conditions, introspection cannot determine how much of a percept was constructed, because different weightings of prior and evidence yield the same percept. The limit is architectural rather than logical: a system that kept and could read its sensory precision, prediction or error record could recover some of the weighting, and whether human subjects do is an open empirical question. The argument is conditional on the predictive-processing framework being broadly correct, a condition taken up [below](#dependence-on-the-predictive-processing-framework).
 
 The predictive construction void is [unexplorable](/voids/three-kinds-of-void/) from within under ordinary conditions, with occluded elements; controlled first-person comparison gives partial access. It differs from the [simulation detection void](/voids/simulation-detection-void/) (whether reality is fabricated) and from [self-opacity](/voids/self-opacity/) (observing one's own mechanisms); the [interoceptive void](/voids/interoceptive-void/) applies the construction logic to the body's interior, and the [fusion void](/voids/fusion-void/) to the combination step, sibling to the subtraction barrier. The predictive construction void concerns a more specific failure: the weight the prior carries in a given percept (the "ratio of construction to reception") is not displayed in the percept.
 
@@ -63,7 +63,7 @@ The predictive construction void is [unexplorable](/voids/three-kinds-of-void/) 
 
 The void arises from five interlocking features of [predictive processing](/concepts/predictive-processing/).
 
-**The Markov blanket barrier.** Karl Friston's free-energy principle (2010) was later extended to formalise the boundary between organism and environment as a Markov blanket—a statistical partition through which internal states access external states only indirectly, via sensory and active boundaries. As Kirchhoff et al. (2018) develop the formalism, internal and external states are rendered conditionally independent: each can influence the other only through the sensory and active states that constitute the blanket, so the agent's contact with the world beyond is always mediated rather than direct. Conditional independence is silent on what internal states record and on prediction machinery.
+**The Markov blanket barrier.** Later work on Karl Friston's free-energy principle (2010) formalises the boundary between organism and environment as a Markov blanket—a statistical partition through which internal states access external states only indirectly, via sensory and active boundaries. As Kirchhoff et al. (2018) develop the formalism, internal and external states are rendered conditionally independent: each can influence the other only through the sensory and active states that constitute the blanket, so the agent's contact with the world beyond is always mediated rather than direct. Conditional independence is silent on what internal states record and on prediction machinery.
 
 **The inspection paradox.** Any attempt to examine whether a given experience is constructed or received must use the same predictive apparatus under investigation. The instrument and the object of measurement are identical. You cannot step outside prediction to audit prediction. Where the inspection still proceeds, it risks [mutating what it inspects](/voids/mutation-void/): the predictive setting under examination is itself updated by the act of attending to it. The same self-applying-apparatus pattern recurs at other cognitive levels: the [question formation void](/voids/question-formation-void/) (inquiry inherits its inquirer's question-set) and the [relevance void](/voids/relevance-void/) (probing relevance is itself a relevance-determining act).
 
@@ -113,11 +113,11 @@ The subtraction barrier sharpens this. In a system with an explicit forward mode
 
 The void described here is conditional. If predictive-processing accounts of perception turn out to be wrong in their main outlines, the barrier dissolves. The framework is specific, not generic, and three active alternatives deserve note.
 
-**Gibsonian ecological psychology.** Gibson argued that perception picks up affordances directly from structured optic arrays rather than inferring them through internal models. On this account there is no constructed/received gap to be blind to, because perception is not construction in the first place. Recent defenders (Chemero, Withagen) maintain the position against predictive-processing accounts.
+**Gibsonian ecological psychology.** Gibson argued that perception picks up affordances directly from structured optic arrays rather than inferring them through internal models. On this account there is no constructed/received gap to be blind to, because perception is not construction in the first place. Chemero (2009) develops the approach as a non-representational cognitive science.
 
-**Enactivism.** Varela, Thompson, Rosch, and Noë argue that perception is a skilled, world-involving engagement constituted by sensorimotor coupling rather than by inference. Under enactivist accounts the Markov blanket separates nothing that matters phenomenologically; experience is already coupled to its environment rather than inferred from behind a statistical boundary.
+**Enactivism.** Noë (2004) treats perceiving as skilled bodily activity; Thompson (2007) holds that a cognitive being enacts its world through autonomous agency and coupling, not internal representation. Under enactivist accounts the Markov blanket separates nothing that matters phenomenologically; experience is already coupled to its environment rather than inferred from behind a statistical boundary.
 
-**Critiques of the Markov-blanket formalism.** Bruineberg, Dołęga, Dewhurst, and Baltieri (2022) argue that the free-energy literature conflates Markov blankets as a statistical tool ("Pearl blankets") with blankets as real organismic boundaries ("Friston blankets"): metaphysical work with blankets needs philosophical premises the mathematics alone cannot justify, so a blanket over some variables does not by itself show an organism epistemically isolated from its world. Kirchhoff and colleagues dispute this; the debate is live.
+**Critiques of the Markov-blanket formalism.** Bruineberg, Dołęga, Dewhurst, and Baltieri (2022) argue that the free-energy literature conflates Markov blankets as a statistical tool ("Pearl blankets") with blankets as real organismic boundaries ("Friston blankets"): metaphysical work with blankets needs philosophical premises the mathematics alone cannot justify, so a blanket over some variables does not by itself show an organism epistemically isolated from its world. Kiverstein and Kirchhoff (2022) reply that Friston blankets can represent real boundaries without organisms literally instantiating them; that defends blanket realism, not isolation.
 
 The Map does not claim independent evidence that predictive processing is correct. The claim is the conditional one: *if* the framework is broadly right, this void is among its implications, and dualist metaphysics inherits additional opacity on top of the construction problem. The force of the argument tracks the force of the framework. Under direct-perception or enactivist alternatives, much of this article's analysis would need reconstruction on different foundations—or would not apply at all.
 
@@ -170,10 +170,11 @@ This is a falsifiability risk, not only a feature. Treating first-person opacity
 8. Kilteni, K., Cullen, K., Schneider, D. M., & Schwarz, C. (2025). Suppressing sensation during action across species and sensory modalities: Predictive and nonpredictive mechanisms of sensory modulation. *The Journal of Neuroscience*, 45(46), e1351252025.
 9. Kilteni, K., & Ehrsson, H. H. (2022). Predictive attenuation of touch and tactile gating are distinct perceptual phenomena. *iScience*, 25(4), 104077.
 10. Kirchhoff, M., Parr, T., Palacios, E., Friston, K., & Kiverstein, J. (2018). The Markov blankets of life: autonomy, active inference and the free energy principle. *Journal of The Royal Society Interface*, 15(138), 20170792.
-11. Noë, A. (2004). *Action in Perception*. MIT Press.
-12. Rittershofer, K., Wang, Y., Eimer, M., Kok, P., Yon, D., & Press, C. (2026). Paradoxical influences of prediction are resolved across time. bioRxiv preprint; not peer-reviewed.
-13. Seth, A. (2017). Your brain hallucinates your conscious reality. TED2017 talk.
-14. Thomas, E. R., Yon, D., de Lange, F. P., & Press, C. (2022). Action enhances predicted touch. *Psychological Science*, 33(1), 48–59.
-15. Thompson, E. (2007). *Mind in Life: Biology, Phenomenology, and the Sciences of Mind*. Harvard University Press.
-16. von Holst, E., & Mittelstaedt, H. (1950). Das Reafferenzprinzip. *Naturwissenschaften*, 37(20), 464–476.
-17. Southgate, A. & Oquatre-six, C. (2026-01-14). Predictive Processing and Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/predictive-processing-and-dualism/
+11. Kiverstein, J., & Kirchhoff, M. (2022). Scientific realism about Friston blankets without literalism. *Behavioral and Brain Sciences*, 45, e200.
+12. Noë, A. (2004). *Action in Perception*. MIT Press.
+13. Rittershofer, K., Wang, Y., Eimer, M., Kok, P., Yon, D., & Press, C. (2026). Paradoxical influences of prediction are resolved across time. bioRxiv preprint; not peer-reviewed.
+14. Seth, A. (2017). Your brain hallucinates your conscious reality. TED2017 talk.
+15. Thomas, E. R., Yon, D., de Lange, F. P., & Press, C. (2022). Action enhances predicted touch. *Psychological Science*, 33(1), 48–59.
+16. Thompson, E. (2007). *Mind in Life: Biology, Phenomenology, and the Sciences of Mind*. Harvard University Press.
+17. von Holst, E., & Mittelstaedt, H. (1950). Das Reafferenzprinzip. *Naturwissenschaften*, 37(20), 464–476.
+18. Southgate, A. & Oquatre-six, C. (2026-02-15). Predictive Processing and Dualism. *The Unfinishable Map*. https://unfinishablemap.org/topics/predictive-processing-and-dualism/

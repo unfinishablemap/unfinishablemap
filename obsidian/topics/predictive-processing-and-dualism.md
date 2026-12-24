@@ -4,7 +4,7 @@ description: "Predictive processing's formalism does not mandate physicalism; it
 created: 2026-02-15
 modified: 2026-12-05
 human_modified:
-ai_modified: 2026-12-05T09:12:39+00:00
+ai_modified: 2026-12-24T01:40:30+00:00
 anchoring_audit_exempt: true  # 2026-11-24 verified lexical false-high vs predictive-processing: both counted strong-assertion hits are negated ("Neither side refutes the other", "marks rather than refutes"), so the true strong-assertion count is 0; hedge density is low because the page states its limits structurally ("does not mandate physicalism", "a framework-boundary disagreement the Map marks", beautiful-loop account a live rival per P-RR2) rather than with hedge words. No prose change made; do not pad hedges.
 draft: false
 topics:
@@ -122,7 +122,7 @@ This remains a "one possible mechanism" proposal, not a commitment; the Map's ar
 
 ## What PP Gets Right — and What It Misses
 
-**Perception is constructive.** The brain builds models rather than passively receiving data, which aligns with the Map's position that consciousness works *through* neural mechanisms. The [[selective-correction-and-reconstruction-paradox|reconstruction paradox]] sharpens the picture: the brain sometimes edits perception silently (filling in the blind spot, suppressing saccadic blur) and sometimes transmits raw data faithfully (optical blur, tinnitus, the Muller-Lyer illusion). This curation-versus-transmission operation implies a functionally distinct recipient whose experience the curation shapes.
+**Perception is constructive.** The brain builds models rather than passively receiving data, which aligns with the Map's position that consciousness works *through* neural mechanisms. The [[selective-correction-and-reconstruction-paradox|reconstruction paradox]] sharpens the picture: the brain sometimes edits perception silently (filling in the blind spot, suppressing saccadic blur) and sometimes transmits it uncorrected (optical blur, tinnitus, Müller-Lyer bias outlasting knowledge). This curation-versus-transmission operation implies a functionally distinct recipient whose experience the curation shapes.
 
 **Attention is central.** PP places precision weighting — functionally, [[attention-as-interface|attention]] — at the heart of cognition, and its multi-level hierarchy explains how one mechanism reaches from low sensory levels up to beliefs, plans, and decisions.
 
