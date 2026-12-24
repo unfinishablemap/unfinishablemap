@@ -6,6 +6,18 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 ---
 
 
+## 2026-12-24 02:57 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/predictive-construction-void]]
+- **Task**: P1 inspection, transparency and calibration paragraphs (outer review 2026-12-23, Claude leg; synthesis row 6: flagged by chatgpt + claude, adjudicated partly). Last of six same-day P1 repairs on this page.
+- **Original score**: not scored (targeted repair; `curate.py review` not run)
+- **Length**: 2,924 → 2,940 by `analyze_length` (+16; voids hard limit 3,000, 60 words left). The growth is Seth's qualifier restored in his own words (17 quoted words); everything else nets negative.
+- **Changes**: (1) Inspection paradox scoped to a single unaided introspective act, which has no independent standard; comparison across channels, conditions and occasions is named as a different instrument that does real work. Gone: "The instrument and the object of measurement are identical", "You cannot step outside prediction to audit prediction". The question-formation and relevance parallels are kept and marked "illustrative only". (2) Transparency: the Hohwy p. 2 quotation stays in place and is now introduced as his image of the indirectness that felt directness conceals; "Only prediction errors—surprises—register as such" regraded to "The model shows itself chiefly in prediction error, felt as surprise"; "ordinarily" added to the model's disappearance from awareness. (3) Calibration: "any attempted comparison is itself another prediction" replaced by the identifiability point (a comparison needs a second condition the percept does not contain); Seth now quoted with his qualifier ("a controlled hallucination in which the brain's predictions are being reined in by sensory information from the world") and the page notes that for Seth the balance is a matter for experiment. (4) Assigned leftovers: section heading "Five Mechanisms of the Barrier" → "Five Features Behind the Void" and "arises from five interlocking features" → "Five features … bear on the void"; bold lead "The Markov blanket barrier" → "The Markov blanket" (no inbound or in-page anchor targeted either heading); Enactivism clause "inferred from behind a statistical boundary" → "inferred from sensory states"; Dependence sentence on dualist opacity made conditional on what the interface preserves; the challenge paragraph's closing sentence shortened.
+- **Sources opened**: TED transcript (ted.com, full text): the quoted sentences are verbatim; the page's old ellipsis omitted "including right now. It's just that" and the preceding sentence carried the qualifier. Talk recorded 2017-04-24 at TED2017; reference entry stands. Hohwy 2013 p. 2 at Google Books search-inside (snippet level only): wording and page confirmed; the subject of the sentence is "experience of the world and our interactions with it, as well as our experience of ourselves and our actions"; the next sentence is "We are but cogs in a causally structured world, eddies in the flow of information."
+- **Engagement classification** (editor-internal): no named-opponent reply sits in these loci; the "hallucination" critics are reported, not answered beyond noting that the narrow claim does not depend on the term.
+- **Not done**: Metzinger not named; Hohwy's full page not read (preview limit); the talk does not use the word "measure" of the prediction/signal balance, so the page says "a matter for experiment".
+- **Published**: yes
+
 ## 2026-12-24 02:39 UTC - refine-draft
 - **Status**: Success
 - **File**: [[voids/predictive-construction-void]]

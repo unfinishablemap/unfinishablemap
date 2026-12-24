@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-16
-ai_modified: 2026-12-24 02:38:50+00:00
+ai_modified: 2026-12-24 02:56:06+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -24,7 +24,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-15 00:51:46+00:00
-lastmod: 2026-12-24 02:38:50+00:00
+lastmod: 2026-12-24 02:56:06+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -59,17 +59,17 @@ The predictive construction void is [unexplorable](/voids/three-kinds-of-void/) 
 <p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
 </details>
 
-## Five Mechanisms of the Barrier
+## Five Features Behind the Void
 
-The void arises from five interlocking features of [predictive processing](/concepts/predictive-processing/).
+Five features of [predictive processing](/concepts/predictive-processing/) bear on the void.
 
-**The Markov blanket barrier.** Later work on Karl Friston's free-energy principle (2010) formalises the boundary between organism and environment as a Markov blanket—a statistical partition through which internal states access external states only indirectly, via sensory and active boundaries. As Kirchhoff et al. (2018) develop the formalism, internal and external states are rendered conditionally independent: each can influence the other only through the sensory and active states that constitute the blanket, so the agent's contact with the world beyond is always mediated rather than direct. Conditional independence is silent on what internal states record and on prediction machinery.
+**The Markov blanket.** Later work on Karl Friston's free-energy principle (2010) formalises the boundary between organism and environment as a Markov blanket—a statistical partition through which internal states access external states only indirectly, via sensory and active boundaries. As Kirchhoff et al. (2018) develop the formalism, internal and external states are rendered conditionally independent: each can influence the other only through the sensory and active states that constitute the blanket, so the agent's contact with the world beyond is always mediated rather than direct. Conditional independence is silent on what internal states record and on prediction machinery.
 
-**The inspection paradox.** Any attempt to examine whether a given experience is constructed or received must use the same predictive apparatus under investigation. The instrument and the object of measurement are identical. You cannot step outside prediction to audit prediction. Where the inspection still proceeds, it risks [mutating what it inspects](/voids/mutation-void/): the predictive setting under examination is itself updated by the act of attending to it. The same self-applying-apparatus pattern recurs at other cognitive levels: the [question formation void](/voids/question-formation-void/) (inquiry inherits its inquirer's question-set) and the [relevance void](/voids/relevance-void/) (probing relevance is itself a relevance-determining act).
+**The inspection paradox.** A single unaided act of introspection examines a percept with the predictive apparatus that produced it, and so has no independent standard to check it against. Comparison across channels, conditions and occasions is a different instrument and does real work. Where inspection proceeds, it risks [mutating what it inspects](/voids/mutation-void/): attending can itself update the predictive setting under examination. The self-applying-apparatus pattern has parallels, illustrative only: the [question formation void](/voids/question-formation-void/) (inquiry inherits its inquirer's question-set) and the [relevance void](/voids/relevance-void/) (probing relevance is itself a relevance-determining act).
 
-**The transparency problem.** Successful predictions vanish phenomenologically. When the brain's model matches sensory input, the model disappears from awareness and what remains feels like unmediated contact with the world. Only prediction errors—surprises—register as such. This is [phenomenal transparency](/concepts/phenomenal-transparency-opacity-spectrum/) operating at the predictive level: the machinery becomes invisible precisely when it succeeds. Jakob Hohwy puts it this way: our experience "is both robustly anchored in the world and precariously hidden behind the veil of sensory input" (2013, p. 2).
+**The transparency problem.** Successful predictions vanish phenomenologically. When the brain's model matches sensory input, the model ordinarily disappears from awareness and what remains feels like unmediated contact with the world. The model shows itself chiefly in prediction error, felt as surprise. This is [phenomenal transparency](/concepts/phenomenal-transparency-opacity-spectrum/) operating at the predictive level: the machinery becomes invisible precisely when it succeeds. What the felt directness conceals is, in Jakob Hohwy's image, indirectness: our experience "is both robustly anchored in the world and precariously hidden behind the veil of sensory input" (2013, p. 2).
 
-**The calibration problem.** Within introspection, no standard is available for separating constructive from receptive contributions to a given experience: any attempted comparison is itself another prediction. The claim is deliberately narrow and specifically first-person—third-person science can still triangulate across observers, modalities, and perturbation protocols, and those triangulations do real work. What is blocked is reading the construction/reception ratio off experience itself. Anil Seth's slogan captures the flavour—"we're all hallucinating all the time … when we agree about our hallucinations, we call that reality" (2017). Critics object that "hallucination" stretches the term past useful content; the weaker claim here—that the split is not visible from within, regardless of what we call the visible part—survives that objection.
+**The calibration problem.** A single percept carries no standard for separating constructive from receptive contributions: a comparison needs a second condition, which the percept does not contain. The claim is narrow and first-person: third-person science can still triangulate across observers, modalities, and perturbation protocols, and that does real work. Anil Seth calls perception "a controlled hallucination in which the brain's predictions are being reined in by sensory information from the world", adding that "when we agree about our hallucinations, we call that reality" (2017). For Seth the balance of prediction and sensory signal is a matter for experiment; the narrow claim is only that the percept does not display the construction/reception ratio. Critics object that "hallucination" stretches the term past useful content; that claim survives the objection, whatever the visible part is called.
 
 **The subtraction barrier.** A moving organism must separate input it caused from input the world caused—von Holst and Mittelstaedt's *reafference* and *exafference* (1950)—and down-weights the former. Self-produced touch is rated less intense and less tickly than identical external touch (Blakemore et al., 1999), the standard account of why you cannot tickle yourself; [volitional control](/topics/volitional-control/) and [anarchic hand](/topics/anarchic-hand-and-action-ownership/) treat the same comparator machinery where it bears on felt authorship. Kilteni et al. (2025) review it in rodents, non-human primates, and humans across vestibular, auditory, and tactile systems, noting open questions about its generality. Kilteni and Ehrsson (2022) separate it from tactile gating: movement degrades the precision of all touch, self-generated touch loses amplitude, and in 24 participants the two showed no significant interaction or correlation.
 
@@ -117,11 +117,11 @@ The void described here is conditional. If predictive-processing accounts of per
 
 **Gibsonian ecological psychology.** Gibson argued that perception picks up affordances directly from structured optic arrays rather than inferring them through internal models. On this account there is no constructed/received gap to be blind to, because perception is not construction in the first place. Chemero (2009) develops the approach as a non-representational cognitive science.
 
-**Enactivism.** Noë (2004) treats perceiving as skilled bodily activity; Thompson (2007) holds that a cognitive being enacts its world through autonomous agency and coupling, not internal representation. Under enactivist accounts the Markov blanket separates nothing that matters phenomenologically; experience is already coupled to its environment rather than inferred from behind a statistical boundary.
+**Enactivism.** Noë (2004) treats perceiving as skilled bodily activity; Thompson (2007) holds that a cognitive being enacts its world through autonomous agency and coupling, not internal representation. Under enactivist accounts the Markov blanket separates nothing that matters phenomenologically; experience is already coupled to its environment rather than inferred from sensory states.
 
 **Critiques of the Markov-blanket formalism.** Bruineberg, Dołęga, Dewhurst, and Baltieri (2022) argue that the free-energy literature conflates Markov blankets as a statistical tool ("Pearl blankets") with blankets as real organismic boundaries ("Friston blankets"): metaphysical work with blankets needs philosophical premises the mathematics alone cannot justify, so a blanket over some variables does not by itself show an organism epistemically isolated from its world. Kiverstein and Kirchhoff (2022) reply that Friston blankets can represent real boundaries without organisms literally instantiating them; that defends blanket realism, not isolation.
 
-The Map does not claim independent evidence that predictive processing is correct. The claim is the conditional one: *if* the framework is broadly right, this void is among its implications, and dualist metaphysics inherits additional opacity on top of the construction problem. The force of the argument tracks the force of the framework. Under direct-perception or enactivist alternatives, much of this article's analysis would need reconstruction on different foundations—or would not apply at all.
+The Map does not claim independent evidence that predictive processing is correct. The claim is the conditional one: *if* the framework is broadly right, this void is among its implications, and dualist metaphysics may inherit further opacity, depending on what the interface preserves. The force of the argument tracks the force of the framework. Under direct-perception or enactivist alternatives, much of this article's analysis would need reconstruction on different foundations—or would not apply at all.
 
 ## What Would Challenge This View?
 
@@ -130,7 +130,7 @@ The predictive construction void would be undermined if:
 - Subjects were shown to recover the weight or source of a prior in their own percepts beyond what cue recall explains—access to the construction process, which needs no unmediated channel. Reliable recovery would reduce the void from unexplorable to unexplored; neural measurement alone would not, leaving it, like the fusion void, "third-person open and first-person closed"
 - Meditation or other training were shown to give graded access to construction: awareness of the model as a model, still predictive, as [the Map's strongest physicalist rival](/positions/replies-to-rivals/#p-rr2) allows. That would tell against a fixed limit without showing prediction-free perception or why access is felt
 
-The void rests on an identifiability point: a percept alone under-determines its origin, and the Markov blanket adds nothing to that. A functionalist can reply that a predictor may monitor its own reliability, and in principle it can; whether human subjects do decides the matter. Why such monitoring should be felt is a separate question the concession leaves open.
+The void rests on an identifiability point: a percept alone under-determines its origin, and the Markov blanket adds nothing to that. A functionalist can reply that a predictor may monitor its own reliability, and in principle it can; whether human subjects do decides the matter. Why such monitoring should be felt is a separate question.
 
 ## Relation to Site Perspective
 
