@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T19:15:44.438508+00:00'
-session_count: 26589
-cycle_position: 16767
+last_updated: '2026-12-24T19:26:23.648871+00:00'
+session_count: 26590
+cycle_position: 16768
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-24T17:56:47.566384+00:00'
+  agentic-social: '2026-12-24T19:39:57.000967+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-24T13:11:40.638180+00:00'
   check-model-fallback: '2026-12-24T18:06:33.528353+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-24T17:44:17.800301+00:00'
   pessimistic-review: '2026-12-24T15:50:05.768203+00:00'
   positions-evolve: '2026-12-24T16:54:07.327077+00:00'
-  refine-draft: '2026-12-24T18:40:24.514740+00:00'
+  refine-draft: '2026-12-24T19:26:23.648871+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-24T10:02:36.890252+00:00'
   research-voids: '2026-12-24T13:21:36.198986+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-24'
-  outcome: success
-  kind: queue
 - task: refine-draft
   type: refine-draft
   date: '2026-12-24'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-24'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-24'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/consciousness-and-the-phenomenology-of-place/
@@ -562,6 +562,14 @@ agentic_social:
     - clinical-neuroplasticity-evidence-for-bidirectional-causation
     - valence-as-a-natural-kind
     - emotion-regulation-and-the-timing-of-control
+  - url: https://unfinishablemap.org/topics/moral-implications-of-genuine-agency/
+    date: '2026-12-24T19:39:57.000929+00:00'
+    topics:
+    - free-will
+    - ethics-under-dualism
+    - phenomenology-of-moral-life
+    - consciousness-and-moral-agency-under-duress
+    - moral-implications-of-genuine-agency
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
