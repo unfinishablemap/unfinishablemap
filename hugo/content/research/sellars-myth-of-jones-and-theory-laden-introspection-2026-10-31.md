@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-31
-ai_modified: 2026-10-31 12:57:37+00:00
+ai_modified: 2026-12-24 23:26:11+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts:
@@ -18,7 +18,7 @@ draft: false
 fold_target: concepts/sellars-manifest-and-scientific-images
 human_modified: null
 last_curated: null
-lastmod: 2026-10-31 12:57:37+00:00
+lastmod: 2026-12-24 23:26:11+00:00
 modified: *id001
 recommended_action: fold
 related_articles:
@@ -152,6 +152,8 @@ The note makes four findings the corpus lacks. (1) **Sellars drew a realist mora
 - **Mark the bedrock at 6.** Jones shows that a *referring* model of introspection is coherent, modelled on molecules and positrons (§§59, 62). It does not show that introspection is *only* referring. The Map's constitutive claim for layer 1 has the shape of what Sellars rejects as the Given. Neither side can establish its model from premises the other accepts. That is the same bedrock as illusionism, and the existing pages already state it honestly. The fold should say so and not claim a win.
 
 ## Drafted Fold (host: `concepts/sellars-manifest-and-scientific-images`)
+
+[Folded 2026-12-24 into concepts/sellars-manifest-and-scientific-images; adaptations: "Our Rylean ancestors" (an all-capitals part title) replaced by "a Rylean language" (§48); Jones dated to §53; the 1985 clause calibrated to "do not block reduction"; the report/episode reply and the epiphenomenalism point marked as the Map's reading and inference; the close states the first-layer dispute as unresolved, as with illusionism; body trimmed so the host ends at 2,900 words. The optional secondary sentence was installed in concepts/constitutive-vs-referring-observation, reworded so the label "Myth of Jones" is the commentators'. Morton 1980 could not be re-verified at SEP on this date and is not used.]
 
 **Host measurements** (`tools.curate.length.analyze_length`, re-measured 12:50Z): 2,361 words; concepts soft 2,500, hard 3,500; headroom to the hard gate is 3,500 − 1 − 2,361 = 1,138. The passage body is 398 words, 403 with its heading. With two Further Reading lines and two References the fold adds about 479 words, for a projected total of about 2,840 (status soft_warning; the soft threshold carries no consequence). Last host commit: `b25c155875` (2026-10-31 10:46Z, deep review). The working tree for the host is clean.
 

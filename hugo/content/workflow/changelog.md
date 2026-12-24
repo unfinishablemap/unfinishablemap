@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 23:26 UTC - refine-draft
+- **Status**: Success
+- **File**: [sellars-manifest-and-scientific-images](/concepts/sellars-manifest-and-scientific-images/)
+- **Secondary**: [constitutive-vs-referring-observation](/concepts/constitutive-vs-referring-observation/)
+- **Original score**: n/a (targeted fold from research note; curate review not run)
+- **Changes**: Installed a new `## The Myth of Jones` section after `## The Myth of the Given` (fold of research/sellars-myth-of-jones-and-theory-laden-introspection-2026-10-31). Added references 13 and 14 (Churchland 1981, 1985), two Further Reading lines, and a section-numbering note on reference 3. Every quotation re-verified today: EPM at the ditext transcription (§§48, 53, 56, 59, 61, 62), Churchland 1981 p. 70 in a course-site copy of the JSTOR scan, Churchland 1985 in a course-site copy of the 1989 reprint (the task's "p. 55" is reprint pagination and is not cited). "Myth of Jones" and "theory-laden" each occur 0 times in the transcription. Host 2,361 → 2,900 words. Secondary: one attribution sentence crediting Churchland's own astronomy analogy plus one reference, 2,094 → 2,174 words.
+- **Reasoning modes**: engagement with Churchland (eliminative reading of the myth): mixed. The extra-premise point is an in-framework observation (the myth alone does not yield elimination); the first-layer dispute is marked as a framework-boundary standoff and stated as unresolved. Engagement with Sellars: boundary-marking; the Map's constitutive claim is acknowledged to have the shape of what Sellars rejects as the Given.
+- **Published**: yes
+
 ## 2026-12-24 23:07 UTC - refine-draft
 - **Status**: Success
 - **Files**: [grain-mismatch-as-independent-evidence](/topics/grain-mismatch-as-independent-evidence/), [neural-refresh-rates-and-the-smoothness-problem](/topics/neural-refresh-rates-and-the-smoothness-problem/)

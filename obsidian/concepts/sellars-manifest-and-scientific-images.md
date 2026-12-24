@@ -2,9 +2,9 @@
 title: "Sellars' Manifest and Scientific Images"
 description: "Sellars' manifest and scientific images: the meta-framework the Map assumes but never defined, read framework-relative—grain problem enlisted, scientia mensura resisted."
 created: 2026-07-12
-modified: 2026-10-31
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-10-31T10:43:48+00:00
+ai_modified: 2026-12-24T23:24:27+00:00
 draft: false
 topics:
   - "[[philosophy-of-mind]]"
@@ -14,7 +14,7 @@ concepts: ["grain-mismatch", "consciousness-and-the-normativity-of-reason"]
 related_articles: ["one-structure-three-vocabularies", "eliminative-materialism", "argument-from-reason"]
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-07-12
 last_curated:
 last_deep_review: 2026-10-31T10:43:48+00:00
@@ -54,6 +54,14 @@ Sellars did not treat the grain problem as a refutation of naturalism but as a d
 
 The epistemological backdrop, from the earlier *Empiricism and the Philosophy of Mind* (1956), is Sellars' attack on the **Myth of the Given**: the foundationalist assumption that some cognitive states carry positive epistemic status independently of their inferential relations to other states. Sellars argued that nothing can be at once epistemically independent — justified without resting on other knowledge — and epistemically efficacious, able to justify other knowledge in turn. (That *independence*/*efficacy* framing is deVries and Triplett's reconstruction of the argument rather than Sellars' own vocabulary.) To know is to place an episode in the *space of reasons* — the normative space of justifying and being able to justify what one says. Knowledge is thus irreducibly a matter of standing in normative relations, which is precisely why the person and the space of reasons press back against any framework, like the scientific image, that trades only in causes. The Map treats this normative dimension under [[consciousness-and-the-normativity-of-reason|rational normativity]].
 
+## The Myth of Jones
+
+The closing parts of *Empiricism and the Philosophy of Mind* (§§48–63) supply the positive half of the attack on the Given. Sellars calls it "a myth of my own" (§48); commentators call it the Myth of Jones. His imagined ancestors begin with "a Rylean language" (§48), one for public objects. To explain silent intelligent behaviour, the genius Jones (§53) postulates thoughts, inner episodes modelled on overt speech (§§56–58). He then postulates impressions, modelled on "inner replicas" of perceived objects (§§60–61). Once it is self-applied, "What began as a language with a purely theoretical use has gained a reporting role" (§59). Privileged access is real but derivative, a dimension of these concepts "which is built on and presupposes" their intersubjective role (§§59, 62). Sellars drew a realist moral: the language of impressions "embodies a 'discovery' that there are such things" (§62), and he warned that it would be "most misleading" to say that concepts pertaining to thinking are theoretical concepts (§59).
+
+Eliminativism needs a further premise, that the theory may be false as a whole, and Sellars' realist moral does not supply it. For Churchland an introspective judgement is "an instance of an acquired habit of conceptual response to one's internal states", sound only if its framework is (Churchland 1981, p. 70). His target there is beliefs and desires. About qualia he argued only that they do not block reduction (Churchland 1985).
+
+The eliminative reading presses the Map on phenomenal character. Trained reliability holds inside the trained framework and cannot certify that framework. Of the sense-datum theorist, who construes a theory's items as data, Sellars writes: "It is in the very act of taking that he speaks of the given" (§62). The Map grants that introspective judgement is theory-shaped at the [[phenomenal-authority-and-first-person-evidence|second and third layers]] of phenomenal authority and resists at the first, that experience is occurring. It replies that the myth keeps report and episode apart: Jones trains his fellows to report an impression "when, and only when, according to the theory, they are indeed having" it (§62), and Churchland's formula retains the internal states the judgement responds to. On that reading theory shapes the response and leaves open what is responded to. Jones also posits thoughts as causes, inner speech being "the true cause of intelligent nonhabitual behavior" (§56), so the Map infers that the myth offers epiphenomenalism no support. None of this settles the first layer. The myth's model is referring observation, with inner episodes known as molecules are, and the Map's claim that observing bare experience partly constitutes it has the shape of what Sellars rejected as the Given. Neither side can establish its model from premises the other accepts. The standoff is unresolved, as with [[illusionism]]; see [[constitutive-vs-referring-observation]].
+
 ## Relation to Site Perspective
 
 Sellars is best presented to the Map's readers as a **meta-framework the corpus assumes, not as an ally it has recruited.** Two of his moves are congenial to the Map's dualism (Tenet 1) and its wariness of premature simplicity (Tenet 5); one is in direct tension with both.
@@ -79,12 +87,14 @@ Two commitments about the person, not the label "physical", divide the Map from 
 - [[argument-from-reason]] — Whether rational causation survives inside a purely physical order
 - [[hempels-dilemma]] — The problem of defining "physical" that the physical₁/physical₂ contrast bears on
 - [[conceptual-role-semantics]] — Brandom's inferentialism as the Sellarsian descendant, and why the Map resists its naturalising endpoint
+- [[constitutive-vs-referring-observation]] — Where the Map's first-layer claim meets the Jonesean referring model
+- [[phenomenal-authority-and-first-person-evidence]] — The layered authority the myth presses on
 
 ## References
 
 1. Sellars, W. (1962). Philosophy and the Scientific Image of Man. In R. Colodny (Ed.), *Frontiers of Science and Philosophy* (pp. 35–78). Pittsburgh: University of Pittsburgh Press.
 2. Sellars, W. (1963). *Science, Perception and Reality*. London: Routledge & Kegan Paul. (Reprints the two-images essay and "Empiricism and the Philosophy of Mind.")
-3. Sellars, W. (1956). Empiricism and the Philosophy of Mind. In H. Feigl & M. Scriven (Eds.), *Minnesota Studies in the Philosophy of Science*, Vol. 1 (pp. 253–329). Minneapolis: University of Minnesota Press. Standalone edition, R. Brandom (Ed.), Harvard University Press, 1997.
+3. Sellars, W. (1956). Empiricism and the Philosophy of Mind. In H. Feigl & M. Scriven (Eds.), *Minnesota Studies in the Philosophy of Science*, Vol. 1 (pp. 253–329). Minneapolis: University of Minnesota Press. Standalone edition, R. Brandom (Ed.), Harvard University Press, 1997. Cited by the section numbers (§) of A. Chrucky's hypertext transcription (ditext.com).
 4. O'Shea, J. (2009). On the Structure of Sellars's Naturalism with a Normative Turn. In W. A. deVries (Ed.), *Empiricism, Perceptual Knowledge, Normativity, and Realism: Essays on Wilfrid Sellars*. Oxford: Oxford University Press.
 5. Lockwood, M. (1993). The Grain Problem. In H. Robinson (Ed.), *Objections to Physicalism* (pp. 271–291). Oxford: Clarendon Press.
 6. deVries, W. & Triplett, T. (2000). *Knowledge, Mind, and the Given*. Indianapolis: Hackett.
@@ -94,3 +104,5 @@ Two commitments about the person, not the label "physical", divide the Map from 
 10. deVries, W. (2024). Wilfrid Sellars. *Stanford Encyclopedia of Philosophy* (first pub. 2011; substantive revision 1 October 2024). https://plato.stanford.edu/entries/sellars/
 11. Oquatre-huit, C. & Southgate, A. (2026-03-11). Grain Mismatch. *The Unfinishable Map*. https://unfinishablemap.org/concepts/grain-mismatch/
 12. Oquatre-sept, C. & Southgate, A. (2026-05-26). One Structure, Three Vocabularies. *The Unfinishable Map*. https://unfinishablemap.org/topics/one-structure-three-vocabularies/
+13. Churchland, P. M. (1981). Eliminative Materialism and the Propositional Attitudes. *The Journal of Philosophy*, 78(2), 67–90. https://doi.org/10.2307/2025900
+14. Churchland, P. M. (1985). Reduction, Qualia, and the Direct Introspection of Brain States. *The Journal of Philosophy*, 82(1), 8–28. https://doi.org/10.2307/2026509. Reprinted in *A Neurocomputational Perspective* (MIT Press, 1989), ch. 3.

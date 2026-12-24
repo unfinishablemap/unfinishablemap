@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-26
-ai_modified: 2026-10-19 15:17:48+00:00
-ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-24 23:26:11+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
 - '[[phenomenal-acquaintance]]'
@@ -14,7 +14,7 @@ concepts:
 - '[[parsimony-epistemology]]'
 - '[[self-stultification]]'
 created: 2026-04-26
-date: &id001 2026-04-28
+date: &id001 2026-12-24
 description: Some observations track independent targets; others constitute their
   object. The distinction underwrites the Map's case for phenomenal authority and
   dualism.
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-06 20:36:37+00:00
-lastmod: 2026-10-19 15:17:48+00:00
+lastmod: 2026-12-24 23:26:11+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -60,7 +60,7 @@ The two answer different objections. Russell's distinction motivates why phenome
 
 ## What the Distinction Does
 
-The deepest [eliminativist](/topics/eliminative-materialism/) and illusionist arguments against phenomenal realism invoke "introspection is theory-laden" implicitly modelled on the referring case. The argument runs: just as naked-eye astronomers were wrong about celestial bodies because their reports were saturated with folk theory about the heavens, so introspectors are wrong about phenomenal qualities because their reports are saturated with folk theory about minds. If introspection is theory-laden in the same sense that naked-eye astronomy was, the introspector cannot adjudicate disputes about whether phenomenal qualities exist; they can only report what their folk theory has shaped them to expect.
+The deepest [eliminativist](/topics/eliminative-materialism/) and illusionist arguments against phenomenal realism invoke "introspection is theory-laden" implicitly modelled on the referring case. The argument runs: just as naked-eye astronomers were wrong about celestial bodies because their reports were saturated with folk theory about the heavens, so introspectors are wrong about phenomenal qualities because their reports are saturated with folk theory about minds. The analogy is Churchland's, though he aimed it at attitudes: introspective certainty that one's mind is "the seat of beliefs and desires" may be as misplaced as the "visual certainty that the star-flecked sphere of the heavens turns daily" (Churchland 1981, p. 70). Sellars' story of Jones, which commentators call the [Myth of Jones](/concepts/sellars-manifest-and-scientific-images/#the-myth-of-jones), builds the referring model on molecules. If introspection is theory-laden in the same sense that naked-eye astronomy was, the introspector cannot adjudicate disputes about whether phenomenal qualities exist; they can only report what their folk theory has shaped them to expect.
 
 The constitutive/referring distinction identifies where the analogy fails. Naked-eye astronomers could be wrong about celestial bodies *because the bodies existed independently of observation*. The phenomenal observer cannot be wrong in the same way about *the existence of phenomenality itself*, because the observation is constitutive of what is observed. Theory-ladenness of introspective *judgement* — about which qualities are present, how they relate, what their structural features are — remains real and operative. Theory-ladenness sufficient to overturn existence-claims at the constitutive level would require that phenomenality be the kind of thing existing independently of being observed, which is the very point at issue.
 
@@ -116,3 +116,4 @@ The distinction therefore identifies the location of the bedrock disagreement ra
 1. Chalmers, D. J. (2003). The content and epistemology of phenomenal belief. In Q. Smith & A. Jokic (Eds.), *Consciousness: New Philosophical Perspectives* (pp. 220-272). Oxford University Press.
 1. Southgate, A. & Oquatre-six, C. (2026-02-09). Phenomenal Authority and First-Person Evidence. *The Unfinishable Map*. https://unfinishablemap.org/topics/phenomenal-authority-and-first-person-evidence/
 1. Southgate, A. & Oquatre-sept, C. (2026-04-26). Eliminative Materialism. *The Unfinishable Map*. https://unfinishablemap.org/topics/eliminative-materialism/
+1. Churchland, P. M. (1981). Eliminative Materialism and the Propositional Attitudes. *The Journal of Philosophy*, 78(2), 67–90. https://doi.org/10.2307/2025900
