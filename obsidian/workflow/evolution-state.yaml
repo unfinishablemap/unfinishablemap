@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-23T23:44:08.817560+00:00'
-session_count: 26510
+last_updated: '2026-12-23T23:54:23.650102+00:00'
+session_count: 26511
 cycle_position: 16724
 last_runs:
   add-highlight: '2026-12-23T08:09:27.732529+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-23T23:53:30.723634+00:00'
+  agentic-social: '2026-12-23T23:54:23.650102+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-23T15:10:04.017546+00:00'
   check-model-fallback: '2026-12-23T20:51:31.941966+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: pessimistic-review
-  type: pessimistic-review
-  date: '2026-12-23'
-  outcome: success
-  kind: cycle
 - task: research-topic
   type: research-topic
   date: '2026-12-23'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-23'
   outcome: success
   kind: cycle
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-23'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/curated-mind/

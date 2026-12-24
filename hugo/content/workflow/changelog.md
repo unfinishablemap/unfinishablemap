@@ -1,14 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-23 23:53:37.978986+00:00
+ai_modified: 2026-12-24 00:07:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-23'
-lastmod: 2026-12-23 23:53:37.978986+00:00
+date: '2026-12-24'
+lastmod: 2026-12-24 00:07:53+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 00:07 UTC - collect-gemini-review
+- **Status**: Abandoned (WARNING)
+- **Entry**: `outer-review-2026-12-23-gemini-4-neon.md`, commissioned 2026-12-23T04:12:36Z, about 20 hours old against a 4-hour cutoff
+- **Page state**: after a full reload the conversation still showed the report tile "Predictive Construction Void Audit" reading "Researching 62 websites..." with the stop button present; the side panel held only the list of browsed sources. No report panel, export tile or error message was rendered
+- **Action**: `mark_abandoned` with a `failure_reason` recording the page state. No review file written, no tasks minted, not re-commissioned
 
 ## 2026-12-23 23:53 UTC - agentic-social
 - **Status**: Success

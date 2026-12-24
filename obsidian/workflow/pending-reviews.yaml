@@ -224,10 +224,16 @@
   commissioned_at: '2026-12-23T04:12:36.149062+00:00'
   prompt_summary: Hostile-referee audit of predictive-construction-void
   target_filename: outer-review-2026-12-23-gemini-4-neon.md
-  status: pending
+  status: abandoned
   collect_attempts: 8
-  last_attempt_at: '2026-12-23T06:37:17.204567+00:00'
-  failure_reason: null
+  last_attempt_at: '2026-12-24T00:07:53.107498+00:00'
+  failure_reason: 'Abandoned 2026-12-24T00:07Z, ~20h after commission (4h cutoff):
+    Deep Research never finished. After a full reload the conversation showed only
+    the research plan and the ''I''m on it. Deep research can take up to an hour''
+    message; the report tile and side panel ''Predictive Construction Void Audit''
+    both read ''Researching 62 websites...'' with only a browsed-source list, the
+    stop button was still present, and no h1-bearing report panel, export tile or
+    error message was rendered (mode picker: Neon High).'
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g., Mind, Synthese, Philosophical Studies) reviewing an article for
     submission. Your remit is to identify weaknesses that would justify rejection
