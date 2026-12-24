@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T05:09:36+00:00
+ai_modified: 2026-12-24T05:47:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 05:47 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-24
+- **Subject**: [[topics/consciousness-and-the-normativity-of-reason]] (3,890/4,000 words; not edited)
+- **Coverage**: 3/3 reviewers processed (sources: chatgpt-6-3-astra-extra-high, claude-fable-5-2, gemini-4-neon)
+- **Clusters**: 18 convergent findings in 7 tasks (11 flagged by all three reviewers or by two with the third in support, 7 by two), 4 single-reviewer tasks, 5 divergences. Adjudicated before clustering: 4 points on which two reviewers agreed were not counted because the page already answers them (L137 on epiphenomenalism, Searle, circularity, the phenomenal intentionality thesis)
+- **Tasks upgraded**: 5 (P3→P2: 0, P2→P1: 5): "has no basing relation and no taking-condition debate", "reports of rival views and sources", "tenet paragraphs", "Sibling pages state more than ...", "never says who contests its "contested premise"". Two were P1 already and gained a Convergence field
+- **Tasks deduplicated**: 0. No two tasks share both a locus and a defect. Minted: 0. Active tasks 821 → 821
+- **Task fields**: the seven convergent tasks now carry `Review files`, `Convergence` and `Synthesis` above Notes, and their Notes open with the instructions and source leads the other two legs contributed; the original Notes follow unchanged. Sibling cross-references relabelled "P2:" → "P1:" in 9 places inside the cycle's blocks
+- **Headroom**: one allocation replaces the earlier per-task budgets (which summed to +105 against 109 free, each with a rule that zeroed it once the page was within 100 words of the gate): +15, +40, +20, +15, +5 (Nagel P3), +5, 0, 0 = +100, ceiling 3,990
+- **Execution order suggested**: the P1 that regrades the opening and reply passages first; then the rule-following P1 (its trim frees the room); tenet paragraphs with the Nagel P3 and the "who contests" task; basing; reports; the "conceptual, not empirical" P2; neighbours last. No `Blocked-by` set; each task carries order-independent checks
+- **For the operator**: `hugo/layouts/partials/machine-meta.html` L9–L10 publish the modified date as `citation_publication_date` (template decision, not minted); reviewers' methodology proposals listed and not adopted; collector notes on ChatGPT, claude.ai and Gemini interface drift gathered in one place
+- **Not verified**: no source was opened in this pass; the research task minted at 04:55Z and the 2026-12-17 P3 sweep were not edited
+- **Output**: [[reviews/outer-review-synthesis-2026-12-24]]
 
 ## 2026-12-24 05:09 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
