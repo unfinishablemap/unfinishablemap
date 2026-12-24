@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T21:51:57+00:00
+ai_modified: 2026-12-24T22:27:37+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 22:27 UTC - check-tenets
+- **Status**: Warnings
+- **Files checked**: 64 (every live page under topics/, concepts/, voids/, apex/, positions/, tenets/ changed since the 2026-12-23T15:42Z check)
+- **Errors**: 0
+- **Warnings**: 16 (4 priority, 12 secondary)
+- **Notes**: 5
+- **Priority list (unowned)**: `topics/eastern-philosophy-consciousness` L187/L191/L197 (Relation section left behind by the day's edits; one-sided Tenet 5); `concepts/subjective-aim` L98 (Whitehead enlisted for No Many Worlds); `topics/consciousness-and-normative-force` L159 ("clearest cases of consciousness doing causal work"); `concepts/self-stultification` L207 (Tenet 5 paragraph states the refutation L205 disclaims)
+- **Already owned**: 12 loci on 10 pages, listed with their task headings
+- **Carried forward**: no 2026-12-23 item fixed; its four priority items now have tasks; its 16 secondary warnings remain unowned
+- **Output**: [[reviews/tenet-check-2026-12-24]]
 
 ## 2026-12-24 21:51 UTC - refine-draft
 - **Status**: Success
