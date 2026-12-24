@@ -2,9 +2,9 @@
 title: "The Primary/Secondary-Quality Boundary as the Universal-Gap Fault-Line"
 description: "A human+AI consolidation of why Locke's primary/secondary-quality line admits no clean criterion—and why that same instability recurs as the explanatory and universal hard-problem gap."
 created: 2026-06-18
-modified: 2026-11-01
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-11-01T01:56:02+00:00
+ai_modified: 2026-12-24T18:38:56+00:00
 draft: false
 topics:
   - "[[emergence-as-universal-hard-problem]]"
@@ -26,7 +26,7 @@ related_articles:
   - "[[methodology-of-consciousness-research]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-06-18
 last_curated:
 last_deep_review: 2026-09-07T12:53:11+00:00
@@ -50,9 +50,15 @@ The distinction looks tidy until one asks what does the dividing. Three centurie
 
 **The dispositional criterion collapses the asymmetry.** A common modern repair makes secondary qualities *dispositional* — powers to produce sensations — and primary qualities *categorical* — intrinsic features of the object. But primary qualities are, on inspection, equally relational. Shape is defined by spatial relations; solidity is a disposition to resist penetration; motion is relative to a frame. Physics describes objects as bundles of dispositions and relations all the way down, which is the lesson of the [[intrinsic-nature|intrinsic-nature problem]] and the [[intrinsic-nature-void|intrinsic-nature void]]: the categorical residue Locke reserved for primary qualities is precisely what physics never delivers. If "dispositional" demotes a quality to the secondary side, then every quality may be secondary.
 
+**The conceivability criterion proves too much.** Galileo could not conceive a corporeal substance without its being bounded, shaped, placed, and moving or at rest, but felt no such necessity to conceive it as white or red ([[galilean-exclusion]]; Galilei 1623/1957, p. 274). Berkeley ran the same test and could not frame the idea of a body extended and moving without giving it some colour or other sensible quality; he concluded that "extension, figure, and motion, abstracted from all other qualities, are inconceivable" (Berkeley 1710, *Principles* §10). Berkeley's own conclusion put all of them in the mind; short of that, conceivability applied evenly binds the primary qualities to the secondary ones.
+
+**The explanatory criterion cuts through colour rather than around it.** Boyle sorted by explanatory role: in Bolton's summary, he called size, shape, motion and texture "mechanical affections" because the operations of machines are commonly explained by them, and designated them primary as "simple, primitive, and sufficient to derive all qualities" (Bolton 2022, §4). Extended from Boyle's mechanics to whatever quantitative science takes up, the criterion claims part of colour too: colour's relational structure has been measured by psychophysics and colorimetry for a century, while the felt quality stays outside ([[colour-ontology-and-the-secondary-quality-residue#structure|structure is tractable; quality is not]]). The cut then divides each quality into aspects instead of sorting the qualities.
+
+**The epistemic criterion sorts our notions, not the qualities.** For Reid the senses give "a direct and a distinct" notion of the primary qualities but "only a relative and obscure" notion of the secondary ones, conceived as the unknown causes of sensations we know well (Reid 1785, as reported in Bolton 2022, §6). Reid allowed that natural philosophy may discover those causes, and the ones he names, vibrations and reflected light, are described in primary terms. What stays directly known on the secondary side is the sensation, so the line now runs between qualities and sensations, not between two kinds of quality.
+
 **The colour cases straddle the line.** Colour is the test case the distinction was built around, and it refuses to stay on either side. Colour-as-experienced has an undeniable phenomenal character; colour-as-physics is a surface's disposition to reflect certain wavelengths. Is colour phenomenal or dispositional? The honest answer is that the question seems to expose the fault rather than locate the quality. [[colour-ontology-and-the-secondary-quality-residue|Relationalist and response-dependent theories of colour]] (Cohen 2009; Maund 2024) hold a live intermediate position — colour real, constituted by relations to perceivers and viewing conditions, and open to objective study, though intermediate on the ontology of colour and silent on the quality — so the options are not exhausted by "intrinsic content physics excludes" and "abolished". Taste, smell, and warmth all straddle the same line. These are not edge cases brought in to embarrass the distinction — they are the central examples around which the very notion of "secondary quality" was assembled.
 
-The pattern is consistent: every proposed criterion for the boundary either presupposes what it sorts, or, applied evenly, dissolves the asymmetry it was meant to mark. The line is real as a *contrast* — there is plainly a difference between a tomato's wavelength-reflectance and the felt redness — but its principled location remains underdetermined: no proposal has made it coincide with a single, non-circular, evenly-applied cut.
+The pattern is consistent: each criterion tested here either presupposes what it sorts, or, applied evenly, dissolves the asymmetry it was meant to mark, or draws its line somewhere else: through each quality, or between qualities and sensations. The line is real as a *contrast* — there is plainly a difference between a tomato's wavelength-reflectance and the felt redness — but its principled location remains underdetermined: none of these proposals makes it coincide with a single, non-circular, evenly-applied cut.
 
 ## The Same Fault-Line as the Explanatory Gap
 

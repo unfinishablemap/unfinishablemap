@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 18:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [primary-secondary-quality-boundary](/topics/primary-secondary-quality-boundary/)
+- **Original score**: not scored (targeted task from optimistic-review 2026-10-30, Top-Priority item 3)
+- **Changes**: §Why the Boundary Admits No Clean Criterion tested two criteria and concluded about "every proposed criterion". Added three bold-lead arguments before the colour-cases paragraph: Galileo's conceivability test with Berkeley's *Principles* §10 reply (text checked at Project Gutenberg #4723; one verbatim quote); Boyle's explanatory criterion, named on Bolton 2022 SEP §4 and quoted as Bolton's summary, carried forward to colour's measured relational structure (wording held to the colour-ontology page's #structure section; unique-hue data not invoked, since that page uses it for inter-observer variation); Reid's epistemic criterion (direct/distinct vs relative/obscure notions, quoted via Bolton 2022 SEP §6). Conclusion rescoped from "every proposed criterion" to "each criterion tested here" (the SEP entry lists criteria the section does not test, e.g. Descartes' and Locke's own) and extended with the third pattern; "no proposal has made" → "none of these proposals makes". Engagements: Galileo/Berkeley Mode One (the test's own even application); Boyle Mode One with a flagged generalisation; Reid Mode One (his own allowance that the causes are discoverable). No new references (Berkeley, Bolton, Galilei already listed; Reid cited via Bolton). Newman/constructed-rival paragraphs and Loorits clause untouched; no "load-bearing" added.
+- **Published**: yes
+
 ## 2026-12-24 18:24 UTC - refine-draft
 - **Status**: Success
 - **File**: [eastern-philosophy-consciousness](/topics/eastern-philosophy-consciousness/); secondary [witness-consciousness](/concepts/witness-consciousness/)
