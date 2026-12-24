@@ -5,6 +5,17 @@ ai_modified: 2026-12-24T11:39:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 12:09 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/epiphenomenalism]]
+- **Original score**: not scored (curate review not run; targeted outer-review fix)
+- **Source read**: Baysan, "Rejecting epiphobia", *Synthese* 199, 2773–2791 (2021), version of record (CC BY), full text from the Oxford repository copy (ora.ox.ac.uk, file rc247ds59p; Springer returned 503, Southampton eprints 401). Read in full.
+- **Changes**: New paragraph at the end of §The Self-Stultification Problem (before "The AI Exception") saying that Baysan also counts as epiphenomenalist a "downward" view denying mental efficacy only "in the physical domain" (his type III, p. 2776); that he sets it aside for self-knowledge because self-knowledge needs at most same-level causation (p. 2783); that the page's belief limb therefore does not reach it, the report limb does (an utterance is physical), with the bare-correlation burden and the phenomenal-concept limit unchanged (P-MC1 scope); and that Bidirectional Interaction rejects the variety. Reference added. Baysan does not address physical reports for the downward variety, so no reply of his is reported.
+- **Funding (net zero, 3,486 → 3,486 by `analyze_length`)**: all trims inside the same section, none a hedge, concession or limit: (1) "The report is *about* the pain experience, but that experience has no causal connection to the report." (restates the sentence before it); (2) "The problem generalizes. If epiphenomenalism is true, your reasoning ... any mental evidence." (restates the two preceding paragraphs; next paragraph's "This makes" → "These consequences make"); (3) "Tracking the gap cleanly requires finer vocabulary." (signpost); (4) "—otherwise the concept of consciousness could never have entered the physical world" in the three-way distinction (same reason stays under "Some vs. All"); (5) "The chain is not mere replication of symbols but repeated" → "The chain repeats"; (6) "A natural challenge:"; (7) two instances of "genuinely". "bare-correlation" count 8 → 9; *some*/*all* markers unchanged.
+- **Engagement with Baysan**: mixed. In-framework for the report limb (his own statement of the objection, via Moore, is about the *report* being caused by the pain event, while his answer for the downward variety covers knowledge as a mental state only); framework-boundary for the tenet rejection, stated as such.
+- **Not done**: `topics/consciousness-and-the-normativity-of-reason` and `positions/arguments-for-mental-causation` untouched (read only). Further Reading gloss and the Goyal/top-down paragraph untouched (other owners).
+- **Published**: yes
+
 ## 2026-12-24 11:52 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/consciousness-and-the-normativity-of-reason]]

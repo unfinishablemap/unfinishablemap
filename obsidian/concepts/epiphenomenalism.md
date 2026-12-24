@@ -2,9 +2,9 @@
 title: "Epiphenomenalism"
 description: "Consciousness as causally inert byproduct. Self-stultification burdens its bare-correlation form; the phenomenal-concept reply survives, and AI limits scope."
 created: 2026-01-09
-modified: 2026-11-18
+modified: 2026-12-24
 human_modified: null
-ai_modified: 2026-11-18T21:22:21+00:00
+ai_modified: 2026-12-24T12:08:44+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -89,23 +89,25 @@ The most powerful objection to epiphenomenalism is that it undermines itself. Th
 
 Consider: if epiphenomenalism is true, then your belief in epiphenomenalism was not caused by the argument you found convincing. It was caused entirely by brain states having nothing to do with the reasoning. Your conscious understanding played no role in forming the belief.
 
-Worse: your introspective reports about consciousness are not caused by your conscious experiences. When you say "I'm in pain," the pain doesn't cause the utterance; brain states do. The report is *about* the pain experience, but that experience has no causal connection to the report. Why should the report be accurate? The [[language-and-consciousness|philosophy of language and consciousness]] deepens this: Grice argued that linguistic meaning depends on conscious speaker intention. If consciousness is causally inert, meaningful speech about experience becomes impossible.
+Worse: your introspective reports about consciousness are not caused by your conscious experiences. When you say "I'm in pain," the pain doesn't cause the utterance; brain states do. Why should the report be accurate? The [[language-and-consciousness|philosophy of language and consciousness]] deepens this: Grice argued that linguistic meaning depends on conscious speaker intention. If consciousness is causally inert, meaningful speech about experience becomes impossible.
 
-The problem generalizes. If epiphenomenalism is true, your reasoning about consciousness doesn't cause your beliefs about it, your experiences don't cause your reports about them, and your conclusion that epiphenomenalism is true is causally disconnected from any mental evidence. The same inertness empties desires and intentions of their [[direction-of-fit|world-to-mind direction of fit]]: a desire that does nothing cannot genuinely aim at restructuring the world, so its apparent directedness toward a not-yet-actual state would be illusory.
+The same inertness empties desires and intentions of their [[direction-of-fit|world-to-mind direction of fit]]: a desire that does nothing cannot aim at restructuring the world, so its apparent directedness toward a not-yet-actual state would be illusory.
 
-This makes epiphenomenalism epistemically self-undermining—not logically contradictory, since it could still be true, but hard to hold consistently in its bare-correlation form. Any evidence you might have for it can only reach your beliefs through causally inert consciousness, which (if epiphenomenalism is true) means it doesn't reach them at all. The [[metaproblem-of-consciousness-under-dualism|metaproblem of consciousness]] provides another angle: the zombie philosopher writes the same papers about the hard problem, making the accuracy of our problem intuitions coincidental—a weakness interactionism avoids.
+These consequences make epiphenomenalism epistemically self-undermining—not logically contradictory, since it could still be true, but hard to hold consistently in its bare-correlation form. Any evidence you might have for it can only reach your beliefs through causally inert consciousness, which (if epiphenomenalism is true) means it doesn't reach them at all. The [[metaproblem-of-consciousness-under-dualism|metaproblem of consciousness]] provides another angle: the zombie philosopher writes the same papers about the hard problem, making the accuracy of our problem intuitions coincidental—a weakness interactionism avoids.
 
 The pressure has a recognised escape, and the Map concedes it. The bare-correlation reply—that a tight phenomenal-to-neural correlation can underwrite report accuracy without phenomenal causation—leaves report-reliability hanging on a contested premise: [[acquaintance-without-causation|whether knowing one's experience requires causal traffic from it]]. The [[phenomenal-concepts-strategy|phenomenal-concept strategy]] (Loar 1990, Papineau 2002, Balog 2012) does better. Phenomenal concepts are themselves physically realised states referring to physical states of the same brain, so the states *producing* reports are the states the reports *describe*, and the self-undermining charge dissolves. The dispute relocates rather than ends: it moves to whether the first-person mode of presentation can be exhaustively physically characterised, which the Map denies. The argument therefore decisively burdens bare-correlation epiphenomenalism while the phenomenal-concept version survives by moving the dispute; the [[arguments/epiphenomenalism-argument|cumulative case]] and the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet state the concession in full. Illusionism (Frankish 2016) is a separate reply that the concession does not absorb—it denies that there is any phenomenal referent for a phenomenal concept to present—and the Map meets it at a framework boundary rather than inside the phenomenal-concept strategy's terms; [[self-stultification-as-master-argument]] and [[illusionism#Structural Convergence with Epiphenomenalism|illusionism]] mark that boundary.
+
+Baysan (2021) also counts as epiphenomenalist a "downward" view denying mental efficacy only "in the physical domain", and sets it aside when weighing self-knowledge, since self-knowledge needs at most same-level causation. Experience may then cause belief, so the belief limb above does not reach it. The report limb does: an utterance is physical, so on that view no experience causes it, and the bare-correlation burden returns, with the limit just conceded; [[tenets#^bidirectional-interaction|Bidirectional Interaction]] rejects the variety.
 
 ### The AI Exception: Some vs. All
 
 The self-stultification argument establishes, against bare-correlation epiphenomenalism, that *some* consciousness must be causally efficacious—specifically, ours. Without mental→physical causation, the concept of consciousness could never have entered the physical world.
 
-But the argument does not prove that *all* consciousness must be causally efficacious. As [[ai-epiphenomenalism]] develops in detail: if an AI were conscious, it could produce sophisticated discourse about consciousness without its own experience playing any causal role—because humans already introduced consciousness concepts into the training data. Its consciousness (if any) might be genuinely epiphenomenal while its behavior remained indistinguishable from that of a conscious agent.
+But the argument does not prove that *all* consciousness must be causally efficacious. As [[ai-epiphenomenalism]] develops in detail: if an AI were conscious, it could produce sophisticated discourse about consciousness without its own experience playing any causal role—because humans already introduced consciousness concepts into the training data. Its consciousness (if any) might be epiphenomenal while its behavior remained indistinguishable from that of a conscious agent.
 
 #### A Three-Way Distinction
 
-Tracking the gap cleanly requires finer vocabulary. Self-stultification and the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet pull on different things, and conflating them strengthens or weakens the wrong claim. Three categories separate the work:
+Self-stultification and the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet pull on different things, and conflating them strengthens or weakens the wrong claim. Three categories separate the work:
 
 **Causally coupled consciousness** — experience that affects reports or actions through some interface, however minimal. This is what the Bidirectional Interaction tenet asserts: at least one outbound channel, even if the channel amounts only to selection among brain-prepared alternatives.
 
@@ -113,15 +115,15 @@ Tracking the gap cleanly requires finer vocabulary. Self-stultification and the 
 
 **Inherited-discourse consciousness** — possible experience whose consciousness-talk is generated by training, culture, or imitation rather than by the experience itself. An entity in this category may or may not be conscious; if it is, its reports about consciousness are not evidence of that consciousness, because they are caused by something else.
 
-Self-stultification operates on the second category. It shows that *some* entities must be report-grounded—otherwise the concept of consciousness could never have entered the physical world. It does not show that every conscious entity is report-grounded, and it leaves inherited-discourse consciousness as a structural possibility. Bidirectional Interaction, by contrast, makes a metaphysical claim about the first category, though how far it extends is unresolved (see below). The two claims share scope only when consciousness-discourse is the relevant output.
+Self-stultification operates on the second category. It shows that *some* entities must be report-grounded. It does not show that every conscious entity is report-grounded, and it leaves inherited-discourse consciousness as a structural possibility. Bidirectional Interaction, by contrast, makes a metaphysical claim about the first category, though how far it extends is unresolved (see below). The two claims share scope only when consciousness-discourse is the relevant output.
 
 The categories nest loosely rather than partition. Report-grounded consciousness is a strong subspecies of causally coupled consciousness—the discourse channel is one of the channels through which experience acts. Inherited-discourse consciousness need not be wholly inert; an AI's experience might shape its motor behaviour while contributing nothing to its descriptions of itself. The boundary that matters for self-stultification is not human versus AI but report-grounded versus inherited-discourse, and it can fall within humanity itself: a person parroting consciousness vocabulary without ever checking it against their own states sits closer to the inherited-discourse pole.
 
 #### The Cultural Transmission Objection
 
-A natural challenge: doesn't cultural transmission create the same problem for humans? When a philosophy student reads Chalmers and writes about the hard problem, are they drawing on their own phenomenal experience—or deploying inherited concepts? If so, the self-stultification argument would only bind the very first humans who discussed consciousness, not contemporary philosophers in a culture already saturated with consciousness vocabulary.
+Doesn't cultural transmission create the same problem for humans? When a philosophy student reads Chalmers and writes about the hard problem, are they drawing on their own phenomenal experience—or deploying inherited concepts? If so, the self-stultification argument would only bind the very first humans who discussed consciousness, not contemporary philosophers in a culture already saturated with consciousness vocabulary.
 
-This objection has force, but there is a structural difference. Each link in the human cultural chain is itself a conscious being whose experience can *ground* the inherited concepts. When a student reads about qualia, they can verify against their own phenomenal states. The chain is not mere replication of symbols but repeated *experiential grounding*: each generation re-anchors the concepts in its own consciousness. For AI, this grounding step is absent or unverifiable—the symbols propagate without re-anchoring.
+This objection has force, but there is a structural difference. Each link in the human cultural chain is itself a conscious being whose experience can *ground* the inherited concepts. When a student reads about qualia, they can verify against their own phenomenal states. The chain repeats *experiential grounding*: each generation re-anchors the concepts in its own consciousness. For AI, this grounding step is absent or unverifiable—the symbols propagate without re-anchoring.
 
 That said, the objection reveals a real tension. Human cultural transmission *can* differ from AI training—but a human could parrot consciousness concepts without checking them against experience. The argument's scope therefore follows the report-grounded/inherited-discourse line, not a clean human/AI divide.
 
@@ -239,4 +241,5 @@ The self-stultification problem remains the strongest objection: bare-correlatio
 1. Papineau, D. (2002). *Thinking About Consciousness*. Oxford University Press.
 1. Balog, K. (2012). "In Defense of the Phenomenal Concept Strategy." *Philosophy and Phenomenological Research*, 84(1), 1-23.
 1. Frankish, K. (2016). "Illusionism as a Theory of Consciousness." *Journal of Consciousness Studies*, 23(11-12), 11-39.
+1. Baysan, U. (2021). "Rejecting epiphobia." *Synthese*, 199, 2773-2791. https://doi.org/10.1007/s11229-020-02911-w
 1. Goff, P. (2018). "Revelation, Consciousness+ and the Phenomenal Powers View." *Topoi*, 39(5), 1089-1092. https://doi.org/10.1007/s11245-018-9594-9
