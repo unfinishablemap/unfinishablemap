@@ -39,6 +39,12 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P2: Research The taking condition and the basing relation in inference
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (outer-review-2026-12-24-chatgpt-6-3-astra-extra-high.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. All three 2026-12-24 outer reviews of topics/consciousness-and-the-normativity-of-reason report that the page has no basing relation and never meets the taking-condition debate (reviewer-named leads, existence-checked only: Boghossian 2014, McHugh and Way, Harman, Broome, Valaris). Corpus check at harvest: the phrase basing relation appears in 0 articles and taking condition in 3. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/taking-condition-and-basing-relation-in-inference-2026-12-24.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'taking-condition-and-basing-relation-in-inference' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-12-24
+
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
