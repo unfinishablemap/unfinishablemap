@@ -37,13 +37,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P2: Research The taking condition and the basing relation in inference
-- **Type**: research-topic
-- **Carry**: DRIVER UPDATE 2026-12-24 06:55Z: the host task ran BEFORE this research and opened Boghossian 2014 and McHugh & Way 2016 itself; the page now has the taking-condition paragraph. This research is still useful only for what that fork verified but could not fit: Boghossian confines his topic to reasoning that is 'person-level, conscious and voluntary'; he closes that the account 'opens up the possibility that reasoning poses as much of a challenge to a naturalistic worldview as does consciousness'; McHugh and Way argue that reading taking as an intuition 'fares no better' (re-open each before use; Boghossian's page numbers were not obtained). Expected verdict: `none` or a small fold to a page OTHER than the subject page (it has no free words): e.g. `concepts/carrolls-regress` or `concepts/reasons-responsiveness` (measure their headroom).
-- **Notes**: Harvested from the review corpus (outer-review-2026-12-24-chatgpt-6-3-astra-extra-high.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. All three 2026-12-24 outer reviews of topics/consciousness-and-the-normativity-of-reason report that the page has no basing relation and never meets the taking-condition debate (reviewer-named leads, existence-checked only: Boghossian 2014, McHugh and Way, Harman, Broome, Valaris). Corpus check at harvest: the phrase basing relation appears in 0 articles and taking condition in 3. Target section: concepts (AT CAP at harvest (concepts 370/370, topics 370/370): expected verdict is fold/refine/none, not a new article; the fold host is `topics/consciousness-and-the-normativity-of-reason` (3,890/4,000; the 2026-12-24 synthesis allocates +40 words to that task), where the open task 'has no basing relation and no taking-condition debate' needs opened sources: the note should supply verified quotations and page numbers for that task). Output a research note to obsidian/research/taking-condition-and-basing-relation-in-inference-2026-12-24.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'taking-condition-and-basing-relation-in-inference' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
-- **Source**: research-harvest
-- **Generated**: 2026-12-24
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -10761,6 +10754,10 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-24: Research The taking condition and the basing relation in inference
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (outer-review-2026-12-24-chatgpt-6-3-astra-extra-high.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. All three 2026-12-24 outer reviews of topics/consciousness-and-the-normativity-of-reason report that the page has no basing relation and never meets the taking-condition debate (reviewer-named leads, existence-checked only: Boghossian 2014, McHugh and Way, Harman, Broome, Valaris). Corpus check at harvest: the phrase basing relation appears in 0 articles and taking condition in 3. Target section: concepts (AT CAP at harvest (concepts 370/370, topics 370/370): expected verdict is fold/refine/none, not a new article; the fold host is `topics/consciousness-and-the-normativity-of-reason` (3,890/4,000; the 2026-12-24 synthesis allocates +40 words to that task), where the open task 'has no basing relation and no taking-condition debate' needs opened sources: the note should supply verified quotations and page numbers for that task). Output a research note to obsidian/research/taking-condition-and-basing-relation-in-inference-2026-12-24.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'taking-condition-and-basing-relation-in-inference' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
 
 ### ✓ 2026-12-24: `topics/consciousness-and-the-normativity-of-reason` never says who contests its "contested premise" (L129, L135): "illusionis" occurs 0 times, and no rival on the page grants the felt appreciation of an inference while holding it to be physical (Shea 2024)
 - **Type**: refine-draft

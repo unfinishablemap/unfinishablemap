@@ -5,6 +5,14 @@ ai_modified: 2026-12-24T09:08:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 10:01 UTC - research-topic
+- **Status**: Success
+- **Topic**: The taking condition and the basing relation in inference
+- **Output**: [[research/taking-condition-and-basing-relation-in-inference-2026-12-24]]
+- **Sources consulted**: 10 opened (McHugh & Way 2016, Broome 2014, SEP basing relation in full; Siegel 2019, Hlobil 2014, Valaris 2014/2017, Quilty-Dunn & Mandelbaum 2018, Nes 2016 in manuscript or proof; Boghossian 2014 pp. 1–2 only), 2 metadata-only
+- **Verdict**: `fold` (topics and concepts at cap, 370/370; the subject page has 3 words of room). Ranked folds: Broome's "It is not a feeling or a phenomenal state" to `concepts/carrolls-regress`; the basing relation to `concepts/reasons-responsiveness`; a +1-word correction to the subject page (McHugh & Way grant the intuition reading an advantage on the regress objection, and their third objection is unreported)
+- **Not obtained**: Boghossian pp. 3–18 (taking condition, self-awareness condition and closing remark are secondhand); Wright 2014; Harman 1986; Broome 2013; Chudnoff 2014; Tucker 2012
+
 ## 2026-12-24 09:28 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/emergence-void]]
