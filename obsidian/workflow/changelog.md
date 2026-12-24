@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T08:41:43+00:00
+ai_modified: 2026-12-24T08:56:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 08:56 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-normativity-of-reason]]
+- **Task**: "never meets the rule-following objection" (outer reviews 2026-12-24, synthesis rows 14–16)
+- **Length**: 3,982 → 3,982 by `analyze_length` (net zero; hard gate 4,000)
+- **Original score**: not run (targeted outer-review fix under a net-zero budget)
+- **Changes**: (1) The three feature paragraphs (prescriptive force, universality, content-sensitivity) merged into one short paragraph; the rock illustration, the "English neurons, Mandarin neurons, or silicon registers" illustration, "Physical processes are particular; logical norms are universal" and "can be implemented on any physical substrate" removed; universality now says it alone does not resist physical description; "many substrates" replaces "any physical substrate"; the phenomenal-intentionality conditional and both wikilinks kept. A new sentence says the features belong to the standard and the Map's claim concerns grasp. (2) Sellars: "a naturalist who kept norms unreduced" added; EPM §36 quotation kept verbatim; the lead-in shortened. (3) The genus paragraph (moral / prudential / aesthetic) cut from 60 to 23 words. (4) New paragraph before "The Parallel with the Hard Problem": the rule-following objection (Kripke's Wittgenstein) stated against the page's own premise, the concession that the Map cannot say what makes an experience the grasp of this rule and not a deviant one, and one sentence naming rivals that grant the gap without phenomenal grasp (inferentialist, reflective-endorsement, primitive non-qualitative state), with the dispute marked open. (5) References 17 (Kripke 1982) and 18 (Miller & Sultanescu, SEP) added.
+- **Engagement classification**: rule-following objection: Mode Three with a concession (no in-framework refutation is available; the Map notes only that the argument rejects dispositions too, and records the debt). Non-phenomenal rivals: Mode Three (the question put to them is one the Map also owes; dispute marked open).
+- **Sources opened**: SEP "Rule-Following and Intentionality" (Miller & Sultanescu; encyclopedia entry, full text): relied on for Kripke's candidate list incl. "with its own special quale, known directly" (1982: 41), dispositions (1982: 22–32), the machine (32–35) and the primitive state "not to be assimilated to ... 'qualitative' states" (1982: 51). SEP "Wilfrid Sellars" (entry, earlier download): "Norms are not reduced away in Sellars's naturalism". Kripke 1982: book NOT obtained; metadata checked at Open Library (Harvard University Press, 1982). Hanson 2025 Crossref abstract read; not used on the page.
+- **Not done**: Lead A (Myth of the Given clause) drafted and cut for budget; Searle clause skipped (a sibling rewrote the sentence); the predictive-processing pointer (item 3c) left to the "never says who contests" task per the driver brief; no constitutivist is named (no source defining the view was opened).
+- **Published**: yes
 
 ## 2026-12-24 08:41 UTC - agentic-social
 - **Status**: Success (posted and verified first try; re-run of the 08:37 UTC fork, which posted nothing)

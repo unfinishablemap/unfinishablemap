@@ -4,7 +4,7 @@ description: "Reasoning is normative — it involves rules about what one ought 
 created: 2026-04-07
 modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-24T07:40:48+00:00
+ai_modified: 2026-12-24T08:56:45+00:00
 draft: false
 topics:
   - "[[argument-from-reason]]"
@@ -70,17 +70,13 @@ Consider a simple inference:
 
 The word "therefore" expresses a normative relation: you *ought* not to accept (1) and (2) while rejecting (3), a demand that withdrawing a premise also meets. This "ought" has several features that resist physical description:
 
-**Prescriptive force.** The logical relation does not merely describe what happens when someone reasons — it prescribes what should happen. Physical laws describe regularities; logical laws prescribe standards. A rock that falls at the wrong rate violates no law — it reveals that we had the law wrong. A reasoner who affirms the premises but denies the conclusion *violates* a genuine norm.
+**Prescriptive force**: physical laws describe regularities; a reasoner who affirms the premises but denies the conclusion *violates* a norm. **Universality**: the inference holds whoever performs it, though universality alone does not resist physical description. **Content-sensitivity**: it depends on what the premises *mean*, not on the vehicle, as [[consciousness-and-the-authority-of-formal-systems|formal systems]] run on many substrates. This is [[intentionality]], and if it requires phenomenal consciousness, as the phenomenal intentionality thesis holds, content-sensitivity already points beyond the physical.
 
-**Universality.** The inference holds regardless of who performs it, when, or where. Its validity is not relative to a particular neural architecture. A brain organised differently might fail to track the inference, but the inference itself remains valid. Physical processes are particular; logical norms are universal.
-
-**Content-sensitivity.** The inference depends on what the premises *mean*, not on their physical vehicle. "All humans are mortal" encoded in English neurons, Mandarin neurons, or silicon registers bears the same logical relations. Physical causation is sensitive to physical structure; logical validity is sensitive to semantic content. This is [[intentionality]] at work — the directedness of thought toward meanings rather than toward physical vehicles — and it is why [[consciousness-and-the-authority-of-formal-systems|formal systems]] can be implemented on any physical substrate: their authority derives from semantic relations, not from the hardware that executes them. If intentionality itself requires phenomenal consciousness, as the phenomenal intentionality thesis holds, then content-sensitivity already points beyond the physical.
-
-[[sellars-manifest-and-scientific-images|Wilfrid Sellars]] captured this distinction by separating the "space of reasons" from the space of causes. To characterise a mental state as knowledge, Sellars argued, is not to give an empirical description of it but to place it "in the logical space of reasons, of justifying and being able to justify what one says."
+These are features of the standard; the Map's claim concerns a thinker's grasp of it. [[sellars-manifest-and-scientific-images|Wilfrid Sellars]], a naturalist who kept norms unreduced, separated the "space of reasons" from the space of causes: to call a state knowledge is to place it "in the logical space of reasons, of justifying and being able to justify what one says."
 
 ## Rational Normativity Among the Normativities
 
-Rational normativity is one species of a broader genus. Other normative domains include **moral** normativity (what one ought to *do*), **prudential** normativity (what one ought to do for one's own good), and **aesthetic** normativity (standards of beauty, elegance, proportion). The Map's treatment of [[consciousness-and-normative-force|normative force]] addresses the genus; rational normativity is the species concerned specifically with belief and inference — what epistemologists call *epistemic* normativity.
+Rational normativity, which epistemologists call *epistemic*, is a species of a genus including **moral**, **prudential** and **aesthetic** normativity, treated under [[consciousness-and-normative-force|normative force]].
 
 What makes the epistemic species philosophically distinctive is its self-referential character. An argument that rational norms are illusory must claim to follow from premises to conclusion, invoking the very norms it seeks to eliminate. This [[self-stultification-as-master-argument|self-stultification]] structure reaches only views that deny the norms, which no account examined below does, and it gives the epistemic case a weight the other domains lack — a sceptic about aesthetic norms is not thereby refuted by their own scepticism.
 
@@ -123,6 +119,8 @@ When you grasp that a conclusion follows from premises, there is something it is
 A computer can verify that a conclusion follows by checking formal derivation steps. The Map argues that it does not thereby *grasp* the logical relation: on this view there is nothing it is like for the computer to understand why the conclusion follows. This applies to logical inference the distinction between syntax and semantics that John Searle pressed with his Chinese Room argument, which is itself disputed (systems-reply and functionalist critics deny that understanding outruns the right organisation), so this step inherits a live controversy.
 
 The hold that logical rules have on a thinker depends, the Map argues, on this conscious grasp. As the Map's treatment of [[consciousness-and-normative-force|normative force]] contends, the gap between accepting a norm and being *gripped* by it cannot be closed without phenomenal consciousness. The Map's conclusion is that only a conscious mind can *follow* a rule in the normatively loaded sense: recognise its authority and be guided by it. That conclusion is the contested terminus of the argument, not an independent datum: a naturalist who rejects the premises will reject it too.
+
+That felt seeing is how thinkers grasp norms faces [[carrolls-regress|the rule-following paradox]]. On Kripke's (1982) reading of Wittgenstein, no fact about a thinker settles which rule they follow, a distinctive experience "with its own special quale" included (p. 41, reported in Miller and Sultanescu 2022). A felt seeing-that-it-follows is one more occurrent state, compatible with more than one rule and guaranteeing no correct application. The objection bears hardest on the constitutive reading the Map adopts abductively ([[positions/thought-and-understanding|P-TU1]]). Dispositions fare no better there, but the Map cannot say what makes an experience the grasp of this rule and not a deviant one: it joins the open debt above. Other rivals grant the gap and deny that grasp is phenomenal: [[carrolls-regress|inferentialists]] place it in social practice, others in reflective endorsement or a primitive, non-qualitative state. What makes any of these a *taking* of the rule as binding the Map asks and also owes; the disputes are open.
 
 ## The Parallel with the Hard Problem
 
@@ -177,3 +175,5 @@ The normativity of reason is a test case for whether physicalism can account for
 14. McHugh, C. & Way, J. "Against the Taking Condition." *Philosophical Issues* 26(1), 314–331, 2016.
 15. Fitelson, B. & Sober, E. "Plantinga's Probability Arguments Against Evolutionary Naturalism." *Pacific Philosophical Quarterly* 79(2), 115–129, 1998.
 16. Danek, A.H. & Wiley, J. "What About False Insights?" *Frontiers in Psychology* 7, 2077, 2017.
+17. Kripke, S.A. *Wittgenstein on Rules and Private Language*. Harvard University Press, 1982.
+18. Miller, A. & Sultanescu, O. "Rule-Following and Intentionality." *Stanford Encyclopedia of Philosophy*, 2022. https://plato.stanford.edu/entries/rule-following/
