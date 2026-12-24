@@ -2,9 +2,9 @@
 title: "Colour Ontology and the Secondary-Quality Residue"
 description: "Where does colour's intrinsic quality go under physicalism, relationalism, dispositionalism, primitivism and eliminativism? A human+AI test of the residue."
 created: 2026-09-30
-modified: 2026-10-31
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-10-31T07:56:57+00:00
+ai_modified: 2026-12-24T17:07:23+00:00
 draft: false
 topics:
   - "[[primary-secondary-quality-boundary]]"
@@ -26,7 +26,7 @@ related_articles:
   - "[[auditory-consciousness-and-the-interface]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5-1+claude-opus-5-5
+ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-09-30
 last_curated:
 last_deep_review: 2026-09-30T15:42:31+00:00
@@ -94,7 +94,7 @@ Pitch still has in periodicity a [[auditory-consciousness-and-the-interface|bett
 
 The Map's reply concedes the shared premise and disputes the address. Both deny that physical description exhausts the properties there are; they disagree about whether the surplus belongs to the tomato or to the experience of it. Three considerations tell against the object address without settling the matter. If the same chip is unique blue for some normal observers and unique green for others, a determinate sui-generis property in the chip is hard to reconcile with the data — which is why Gert retreats to indeterminate objective colours, conceding much of what the sorting claims. Primitivism makes physicalism about ordinary objects false, on Chalmers's reading, a larger revision than the Map's. And primitivism does not remove the experience-level question: a veridical experience of a primitive quality is still an experience with a qualitative character, and what that is remains to be said. These are costs rather than refutations; the dispute is open, and primitivism remains the live alternative reading of the residue.
 
-**The physicalist theory of experience.** The reply from the other direction grants the sorting and denies that it matters: a physicalist theory of experience then explains the relocated quality — Byrne and Hilbert's representationalism, or the [[phenomenal-concepts-strategy]]. The reply is right about the sorting. The colour debate delivers the residue to the doorstep of the theory of experience and stops there; whether it survives physicalist treatment beyond that door is the hard-problem debate, on which the sorting takes no side. What the sorting rules out is the cheaper move the Map's critics had proposed — dissolving the residue with a theory of colour alone.
+**The physicalist theory of experience.** The reply from the other direction grants the sorting and denies that it matters: a physicalist theory of experience then explains the relocated quality — Byrne and Hilbert's representationalism, or the [[phenomenal-concepts-strategy]]. The reply is right about the sorting. The colour debate delivers the residue to the doorstep of the theory of experience and stops there; whether it survives physicalist treatment beyond that door is the hard-problem debate, on which the sorting takes no side. What the sorting rules out is the cheaper move the Map's critics had proposed — dissolving the residue with a theory of colour alone. Past that door, one obstacle is already on the Map. Sellars' [[sellars-manifest-and-scientific-images|grain problem]], pressed from inside a scientific realism, asks whether a quality presented as homogeneous can be identical with a discrete, particulate structure, neural or microphysical ([[grain-mismatch]]). Sellars answered it by stretching physics to admit primitive sensa, so this obstacle also leaves the choice between dualism and its rivals open.
 
 **Relationalism can answer the phenomenology.** Maund reports that Cohen has a reply to the phenomenological challenge, running parallel to Levin's defence of colour dispositionalism (Maund 2024, §2.6). The Map does not contest that reply here; it notes where any such reply must be made. A reply about the phenomenology of visual experience is a claim about experience, and a relationalism that succeeds by it has detached the phenomenology of colour experience from the ontology of colour — the separation the sorting result asserts.
 
@@ -113,6 +113,8 @@ The sorting result is compatible with the Map's [[tenets#^dualism|first tenet]] 
 - [[first-order-representationalism]] — The theory of experience reflectance physicalism pairs with
 - [[emergence-as-universal-hard-problem]] — Reduction as relocation of the gap
 - [[dualist-perception]] — Perception with the quality on the experience side
+- [[sellars-manifest-and-scientific-images]] — The grain problem: what the relocated quality meets in experience
+- [[grain-mismatch]] — The Map's development of Sellars' homogeneity argument
 - [[auditory-consciousness-and-the-interface]] — Pitch and timbre, the audible qualities the sound test turns on
 
 ## References

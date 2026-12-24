@@ -5,6 +5,13 @@ ai_modified: 2026-12-24T16:24:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 17:07 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/colour-ontology-and-the-secondary-quality-residue]]
+- **Original score**: not scored (targeted task from optimistic-2026-10-30-secondary-quality-residue-wing, Top-Priority item 1; `curate.py review` not run)
+- **Changes**: Appended three sentences to the end of the §Objections paragraph "The physicalist theory of experience" naming Sellars' grain problem as the obstacle the Map already documents past "the doorstep of the theory of experience", with piped link to `sellars-manifest-and-scientific-images` and a link to `grain-mismatch`. Wording follows the two concept pages as they stand (sensa as primitive constituents of an expanded physics; "Sellars himself drew no dualist moral"); no Sellars quotation or year citation added, so no reference entry. Tier kept compatible: the new text says the obstacle leaves the choice between dualism and its rivals open. Two Further Reading lines added after the `dualist-perception` line. Length 3,495 → 3,579 (topics hard gate 4,000). The queued colour-incompatibility fold had NOT run; it must re-measure. Engagement with the physicalist theory of experience: Mode Three, unchanged (the page takes no side on the hard-problem debate there).
+- **Published**: yes
+
 ## 2026-12-24 16:52 UTC - positions-evolve
 - **Status**: Success
 - **Mode**: update
