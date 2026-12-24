@@ -58,7 +58,7 @@ author: null
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-01-16
 last_curated: null
-ai_modified: 2026-12-12T08:41:24+00:00
+ai_modified: 2026-12-24T14:22:42+00:00
 last_deep_review: 2026-07-07T08:28:29+00:00
 coalesced_from:
   - "/concepts/semantic-phenomenology/"
@@ -165,7 +165,7 @@ The [[consciousness-as-amplifier|amplification hypothesis]] adds indirect suppor
 
 ## Evidence from Unusual Cases
 
-People with **aphantasia** still think, understand, and have insights—their cognitive phenomenology cannot reduce to visual imagery. The [[imagery-void]] catalogues function-phenomenology dissociations this exposes: aphantasics complete mental rotation analytically rather than via image-rotation (Kay, Keogh & Pearson 2024), which Lennon (2023) reads as falsifying the sensory constraint on conscious thought. The [[the-quantitative-comprehension-void#the-cardinality-floor|cardinality floor]] adds a parallel: cardinal perception ≤4 is phenomenally given without felt operation, displaying individuative phenomenology with the proprietary phenomenology of the producing act structurally absent. The [[phenomenology-vs-function-axis|function-phenomenology axis]] situates this within parallel dissociations in synaesthesia and agency. Expert meditators and subjects under the [[microphenomenological-interview-method|microphenomenological interview]] report pre-reflective cognitive content that casual introspection overlooks—whether they're tracking pre-existing facts or constructing method-specific categorisations is contested.
+People with **aphantasia** still think, understand, and have insights—their cognitive phenomenology cannot reduce to visual imagery. The [[imagery-void]] catalogues the function-phenomenology dissociations: aphantasics were slower but more accurate than controls at mental rotation, favouring analytic strategies (Kay, Keogh & Pearson 2024). Lennon (2023) separately argues that some aphantasic thoughts are phenomenally conscious yet have "no sensory reduction base"—a contested argument. The [[the-quantitative-comprehension-void#the-cardinality-floor|cardinality floor]] adds a parallel: cardinal perception ≤4 is phenomenally given without felt operation, displaying individuative phenomenology with the proprietary phenomenology of the producing act structurally absent. The [[phenomenology-vs-function-axis|function-phenomenology axis]] situates this within parallel dissociations in synaesthesia and agency. Expert meditators and subjects under the [[microphenomenological-interview-method|microphenomenological interview]] report pre-reflective cognitive content that casual introspection overlooks—whether they're tracking pre-existing facts or constructing method-specific categorisations is contested.
 
 ## The Illusionist Challenge
 
@@ -249,6 +249,7 @@ The Map adopts qualified liberalism: there probably is cognitive phenomenology�
 1. Fürst, M. (2017). On the Limits of the Method of Phenomenal Contrast. *Journal of the American Philosophical Association*, 3(2), 168-188.
 1. Fürst, M. (2019). On the Conceivability of a Cognitive Phenomenology Zombie. *Dialectica*, 73(1-2), 105-127.
 1. Lennon, P. (2023). Aphantasia and Conscious Thought. In U. Kriegel (ed.), *Oxford Studies in Philosophy of Mind*, Vol. 3. Oxford University Press.
+1. Kay, L., Keogh, R. & Pearson, J. (2024). Slower but more accurate mental rotation performance in aphantasia linked to differences in cognitive strategies. *Consciousness and Cognition*, 121, 103694. https://doi.org/10.1016/j.concog.2024.103694
 1. Thomas, N. The Imageless Thought Controversy. In *Stanford Encyclopedia of Philosophy* (Mental Imagery).
 1. Internet Encyclopedia of Philosophy. Cognitive Phenomenology. https://iep.utm.edu/cognitive-phenomenology/
 1. Kammerer, F. (2022). How can you be so sure? Illusionism and the obviousness of phenomenal consciousness. *Philosophical Studies*, 179(9), 2845–2867. https://doi.org/10.1007/s11098-022-01804-7

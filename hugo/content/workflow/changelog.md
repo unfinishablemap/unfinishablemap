@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 14:22 UTC - refine-draft
+- **Status**: Success
+- **File**: [cognitive-phenomenology](/concepts/cognitive-phenomenology/)
+- **Original score**: n/a (targeted source-fidelity fix from `reviews/deep-review-2026-12-24-imagery-void.md`; curate review not run)
+- **Sources re-opened**: Lennon 2023 accepted manuscript (full text): "rotation" 0, "Kay" 0, "falsif" 0; "no sensory reduction base" 2; "the existence of aphantasic thoughts shows that the sensory constraint on conscious thought is false" 1. Kay, Keogh & Pearson 2024 abstract only (full text not read).
+- **Changes**: "Evidence from Unusual Cases" paragraph: the sentence that had Lennon (2023) "read" the Kay et al. mental-rotation result "as falsifying the sensory constraint on conscious thought" is split in two. Kay et al. now carry only their finding (aphantasics slower but more accurate than controls, favouring analytic strategies; unquoted paraphrase, no sample or effect sizes). Lennon separately "argues that some aphantasic thoughts are phenomenally conscious yet have \"no sensory reduction base\"", marked as a contested argument. References: added the missing Kay, Keogh & Pearson (2024) entry (*Consciousness and Cognition* 121, 103694, DOI). Lennon entry venue already correct (OSPM vol. 3), left as is (lacks pp. 131–155 and DOI).
+- **Reasoning mode**: no named-opponent reply edited.
+- **Length**: 3,373 → 3,413 (+40: about +12 at the sentence, +28 the new reference entry); hard gate 3,500.
+- **Not edited, reported**: L85 ("aphantasic understanding without imagery ... all show phenomenal character") and L111 ("expose semantic content as phenomenally present") grade the aphantasia evidence more strongly than Lennon's "some"/contested argument supports; `positions/thought-and-understanding` L46 lists Kay and Lennon side by side as separate items (no misattribution).
+- **Published**: yes
+
 ## 2026-12-24 14:08 UTC - refine-draft
 - **Status**: Success
 - **File**: [phenomenal-variation-within-a-species](/apex/phenomenal-variation-within-a-species/) (secondary: [cognitive-phenomenology-and-the-irreducibility-of-thought](/topics/cognitive-phenomenology-and-the-irreducibility-of-thought/), [phenomenology-vs-function-axis](/concepts/phenomenology-vs-function-axis/))
