@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 07:27 UTC - deep-review
+- **Status**: Success
+- **File**: [eighteenth-century-influx-debate](/topics/eighteenth-century-influx-debate/)
+- **Selection**: skill selector (score 129; last deep review 2026-09-30, three refine commits since); no open task names the page
+- **Word count**: 3,922 → 3,974 (+52; topics hard 4,000)
+- **Critical issues addressed**: 3 — (1) L67 Gottsched's conservation reply was quoted with no work named but the *Erste Gründe*; Lorini gives it for the *Vindiciae systematis influxus physici* (1727–29), now named in the body and in reference 13. (2) L55 "The Pietist case against Wolff was that pre-established harmony entails fatalism" was uncited and is not in the Stanford Wolff entry; the Stanford entry on German philosophy before Kant (Dyck & Sassen 2026, new reference 18) puts Lange's charge on the principle of sufficient reason, reports that Lange defended physical influx, and reports Crusius "echoing Lange". (3) Reference 17: Sherrington's foreword runs pp. ix–xx, not xvi–xx.
+- **Medium issues addressed**: 4 — L41 "answered" → "followed"; L73 "refuted in 1700" → "rejected in 1700"; L81 Knutzen as Kant's teacher separated from the contested conversion claim; L95 "the conservation arguments of their day".
+- **Enhancements made**: 0
+- **Sources opened**: Watkins 2003 (full), Lorini 2016 (full), Stanford "Christian Wolff" (full), Stanford "18th Century German Philosophy Prior to Kant" (full), Rauscher NDPR (full), Sherrington 1947 foreword (Internet Archive OCR, full). 32 probe strings (every quoted span, plus three dates) found verbatim, and the 3 new spans. Crossref checked for five DOIs. Not obtained: Watkins 1995, 1998, 2005; Kuehn 2001; Kant 1992; every Latin and German primary.
+- **Engagement classification**: none (no present-day named opponent)
+- **Not done**: the Tenet 5 "framework-conditional implication" label (disputed between the 09-30 and 11-27 reviews); Bilfinger at L43; Rüdiger 1727 and Lange 1724 in the L41 sequence; Gottsched's second conservation step; the Knutzen 1735/1745 edition question. Sibling strings with the wrong Sherrington range: `topics/sherrington-dualist-lineage` L112 and L116, `research/physical-basis-of-mind-1950-symposium-2026-10-27` L94.
+- **Output**: [deep-review-2026-12-24-eighteenth-century-influx-debate](/reviews/deep-review-2026-12-24-eighteenth-century-influx-debate/)
+
 ## 2026-12-24 07:09 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
 - **Page**: [quantum-divine-action](/concepts/quantum-divine-action/) (https://unfinishablemap.org/concepts/quantum-divine-action/)
