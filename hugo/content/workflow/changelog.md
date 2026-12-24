@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 17:55:43+00:00
+ai_modified: 2026-12-24 18:24:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 17:55:43+00:00
+lastmod: 2026-12-24 18:24:26+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 18:24 UTC - refine-draft
+- **Status**: Success
+- **File**: [eastern-philosophy-consciousness](/topics/eastern-philosophy-consciousness/); secondary [witness-consciousness](/concepts/witness-consciousness/)
+- **Original score**: not scored (targeted consistency repair against sibling pages; review file [optimistic-2026-12-24b-buddhist-eastern-wing](/reviews/optimistic-2026-12-24b-buddhist-eastern-wing/), priorities 1–3)
+- **Changes**: (1) "property dualism operating within Buddhist flux" replaced on both pages with "an event dualism of mental and material dharmas" (`concepts/buddhism-and-dualism` L82); hub "the property-dualist reading selects" → "it selects"; witness page subject "The witness" → "Awareness" (the paragraph says the witness has no Abhidhamma counterpart). (2) Hub no-self sentences: the challenge now reaches the Map's persisting subject (new piped link to `where-the-substance-commitment-enters`) though not its Dualism tenet; "Denying *ātman* doesn't conflict with this; Madhyamaka's analysis does"; No Many Worlds bullet now says Buddhist urgency is soteriological and the sibling marks the tenet not compatible, process haecceitism showing only that the tenet needs no permanent soul. (3) Hub meaning paragraph rewritten as the Map's application (new piped link to `buddhist-perspectives-on-meaning`), ending on the sibling's verdict that the challenge is sharper than the support. (4) Also-noted: three narrow *anattā* glosses widened to "no self in any aggregate, permanent or not" / "any owner of awareness" / "a self owning consciousness"; the two-candle flame point marked as the Map's illustration; "and the Map's tenets operate" dropped from the Advaita conventional-level sentence; "the Map's dualism" → "the Map's Dualism tenet" in the compatibility sentence.
+- **Engagement classification**: Madhyamaka / *anattā* on the persisting subject and Tenet 4: Mode Three (framework-boundary disagreement stated as such; the Map holds its subject on its own grounds and no longer claims Buddhist agreement).
+- **Length**: hub 4,757 → 4,755 (`analyze_length`; still over the 4,000 gate, not this task's to fix); witness 3,495 → 3,495.
+- **Not changed (reported to driver)**: hub Thompson (2020) sentence and Demirel sentence (other open tasks); hub L147 "denies permanent selfhood", L153 "it denies an unchanging soul underneath", L179 falsifier 3; `concepts/pudgalavada` L98 "Buddhist flame-analogy contrast"; `concepts/buddhism-and-dualism` L116/L130 conventional-level phrasing (open P3).
+- **Published**: yes
 
 ## 2026-12-24 17:55 UTC - agentic-social
 - **Status**: Success (posted and verified first try)

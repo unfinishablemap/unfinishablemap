@@ -2,9 +2,9 @@
 title: "Witness Consciousness"
 description: "Awareness that observes mental contents without identifying with them. The witness cannot become an object, revealing the subject-object structure of experience."
 created: 2026-01-18
-modified: 2026-12-08
+modified: 2026-12-24
 human_modified: null
-ai_modified: 2026-12-10T22:12:38+00:00
+ai_modified: 2026-12-24T18:24:07+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -35,7 +35,7 @@ related_articles:
   - "[[witnessing-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-01-18
 last_curated: null
 last_deep_review: 2026-07-12T14:04:40+00:00
@@ -53,7 +53,7 @@ In Advaita Vedanta, the *sakshi* (witness-self) is pure awareness that observes 
 
 ### Buddhist Perspectives
 
-Buddhism's *anattā* (no-self) doctrine seems incompatible with an eternal witness, yet Buddhist meditation cultivates the capacity to observe mental contents without identification. The witness itself, though, is an Advaita category with no Abhidhamma counterpart: no observer stands apart from the momentary *cittas*, and *sati* (mindfulness) is a mental factor (*cetasika*) arising with them, not a watcher of them. Buddhist practice shares the sakshi's phenomenology of non-identification, not its metaphysics. The resolution the Map draws, scoped to Abhidharma realism rather than to Buddhism as such: [[buddhism-and-dualism#The Compatibility Thesis|irreducibility and impermanence are logically independent]]. The witness can be irreducible at each moment while impermanent across moments—property dualism operating within Buddhist flux. (For the deeper Madhyamaka challenge—whether the witness itself is empty of inherent existence—see [[buddhism-and-dualism#emptiness-challenge|the emptiness response]].)
+Buddhism's *anattā* (no-self) doctrine seems incompatible with an eternal witness, yet Buddhist meditation cultivates the capacity to observe mental contents without identification. The witness itself, though, is an Advaita category with no Abhidhamma counterpart: no observer stands apart from the momentary *cittas*, and *sati* (mindfulness) is a mental factor (*cetasika*) arising with them, not a watcher of them. Buddhist practice shares the sakshi's phenomenology of non-identification, not its metaphysics. The resolution the Map draws, scoped to Abhidharma realism rather than Buddhism as such: [[buddhism-and-dualism#The Compatibility Thesis|irreducibility and impermanence are logically independent]]. Awareness can be irreducible at each moment while impermanent across moments—an event dualism of mental and material dharmas. (For the deeper Madhyamaka challenge—whether the witness itself is empty of inherent existence—see [[buddhism-and-dualism#emptiness-challenge|the emptiness response]].)
 
 Buddhism doesn't claim "consciousness is an illusion" (that would be eliminativism); it denies a self that *owns* or controls consciousness—not only a permanent one. SN 22.59 finds no aggregate, consciousness included, that answers to "Let my consciousness be thus" or is fit to be regarded as "This is mine, this is I, this is my self" ([[buddhism-and-dualism#What Buddhism Actually Denies|what Buddhism actually denies]]). Whether what [[self-and-self-consciousness|Zahavi calls]] the minimal self's "for-me-ness" survives that wider critique is contested.
 
