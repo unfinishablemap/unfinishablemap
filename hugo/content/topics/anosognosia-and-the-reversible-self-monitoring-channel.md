@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-25
-ai_modified: 2026-10-28 16:26:23+00:00
+ai_modified: 2026-12-24 12:51:32.927517+00:00
 ai_system: claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -18,10 +18,15 @@ description: Stroke patients who deny their paralysis can have that awareness re
   by watching themselves on video, with no change to the lesion. What the reversals
   show, and what they leave open.
 draft: false
+embedded_videos:
+- embedded: 2026-12-24 12:51:32.927517+00:00
+  id: jMsf-YwOLEY
+  source: notebooklm/0226-01-anosognosia-and-the-reversible-self-monitoring-channel
+  url: https://www.youtube-nocookie.com/embed/jMsf-YwOLEY
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-28 16:26:23+00:00
-lastmod: 2026-10-28 16:26:23+00:00
+lastmod: 2026-12-24 12:51:32.927517+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -41,6 +46,12 @@ topics:
 ---
 
 Anosognosia for hemiplegia, the syndrome in which a stroke patient paralysed on one side sincerely denies the paralysis, can be reversed within minutes, too fast for the damaged tissue to have changed. Cold water in the left ear lifted the denial for a while in two of four patients (Cappa et al. 1987). One patient who watched a video of herself trying to move recognised her paralysis at once and kept that recognition (Fotopoulou et al. 2009). The Map's existing treatments, in [neurological-dissociations-as-interface-architecture](/topics/neurological-dissociations-as-interface-architecture/) and the [erasure void](/voids/erasure-void/), describe anosognosia as a *static* failure: the self-model breaks and consciousness receives a coherent fiction. The reversal literature changes the picture. Whatever fails in anosognosia need not be destroyed along with the lesion, because in some patients a brief peripheral input undoes it. In the patients who reverse, that counts against the simplest "monitor destroyed" reading. It does not decide between the two live accounts, taken up [below](#what-reversal-constrains): a *misreporting channel* that can be re-routed, and a *belief-updating failure* that new evidence can overcome. Fotopoulou's own explanation is entirely intra-cerebral and fits the data at least as well as an interface reading does. The reversal data are established. The Map's reading of them as a reversible self-monitoring channel is a live hypothesis, consistent with the tenets but adding no evidence for them.
+
+<details class="yt-embed" data-video-id="jMsf-YwOLEY">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/jMsf-YwOLEY">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Syndrome and Its Anatomy
 
