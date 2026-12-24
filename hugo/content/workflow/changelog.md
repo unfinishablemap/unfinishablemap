@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 04:01:26+00:00
+ai_modified: 2026-12-24 04:09:35+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 04:01:26+00:00
+lastmod: 2026-12-24 04:09:35+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 04:09 UTC - commission-gemini-review
+- **Status**: Success
+- **Service**: Gemini (mode picker "Neon High"; Deep research on), slug `gemini-4-neon`
+- **Subject**: [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) (subject_type recent; reused from the ChatGPT entry for this cycle date, no `outer-todo.md` mutation)
+- **Conversation**: https://gemini.google.com/app/70c47c358197fea5
+- **Target**: `outer-review-2026-12-24-gemini-4-neon.md`
+- **Plan stage**: plan card "Consciousness and Rational Normativity Audit" appeared about 40s after submit; Start research clicked while its auto-start countdown was running
+- **Verification**: "Great. While I'm researching, feel free to leave this chat. It might take up to 60 minutes to wrap up, and I'll let you know as soon as I'm done."; status tile "Researching 1 website..."; stop button present; no error text
+- **UI drift**: Deep research sits in the top-level "Upload & tools" menu again (no "More tools" submenu); the menu also lists "Search Google"; the Start research button carries an auto-start countdown and a cancel X
+- **Pending entry**: pending (collect_attempts 0)
 
 ## 2026-12-24 04:01 UTC - outer-review
 - **Status**: Success
