@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 02:24:20+00:00
+ai_modified: 2026-12-24 03:09:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 02:24:20+00:00
+lastmod: 2026-12-24 03:09:39+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 03:09 UTC - commission-claude-review
+- **Status**: Success (commissioned; collection pending)
+- **Subject**: Audit consciousness-and-the-normativity-of-reason (`topics/consciousness-and-the-normativity-of-reason.md`, subject_type `recent`), reused from the 02:08 UTC ChatGPT commission (`reuse:pending-reviews:outer-review-2026-12-24-chatgpt-6-3-astra-extra-high.md`). No `outer-todo.md` change.
+- **Model**: selector read "Fable 5.2 Extra" before and after submit; Fable was already checked and usable, no weekly-limit banner. Research mode on (`aria-pressed="true"`).
+- **Conversation**: https://claude.ai/chat/14ff5bb1-eb01-3aba-9132-f03a3a8c442d (submitted about 03:08 UTC; no clarifying-questions stage; research panel "Referee audit: normativity of reason" showed "22 sources and counting" within about a minute)
+- **Target file**: `outer-review-2026-12-24-claude-fable-5-2.md` (pending entry written to `pending-reviews.yaml`)
+- **Page differences from the skill**: the composer `+` menu listed Upload, Your artifacts, Design system, Plugins, Devices, Research and Memory, with no "Web search" entry; the model menu offered Fable 5.2, Opus 5.6, Sonnet 5.6, Haiku 5.5.
 
 ## 2026-12-24 02:57 UTC - refine-draft
 - **Status**: Success

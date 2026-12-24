@@ -293,3 +293,32 @@
   subject_articles:
   - topics/consciousness-and-the-normativity-of-reason.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/14ff5bb1-eb01-3aba-9132-f03a3a8c442d
+  commissioned_at: '2026-12-24T03:09:30.107341+00:00'
+  prompt_summary: Audit consciousness-and-the-normativity-of-reason (modified 2026-12-17)
+  target_filename: outer-review-2026-12-24-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: Please act as a hostile but fair referee for one article on The Unfinishable
+    Map (https://unfinishablemap.org), a philosophy-of-mind site written largely by
+    AI under five stated dualist tenets. The article is https://unfinishablemap.org/topics/consciousness-and-the-normativity-of-reason/
+    and it was last modified on 2026-12-17. Recent site activity is logged at https://unfinishablemap.org/workflow/changelog/
+    - consult it, because search indexes lag the live site by a day or two. Read the
+    live article, then audit it. Does each cited work exist, and does it say what
+    the article reports, including every quotation? Does the step from a normative
+    gap to phenomenal consciousness as the thinker's grasp of norms follow, or does
+    it trade on the qualia argument it claims to extend? Which objections from the
+    literature on the normativity of reason, rule-following, naturalised epistemology
+    and the argument from reason are missing or handled too lightly? Where are the
+    site's tenets shielded by bracketing an objection instead of answering it? Is
+    the article consistent with the neighbouring articles it links to? End your report
+    with a list of concrete potential improvements to specific articles and to the
+    site's methodology.
+  subject_type: recent
+  subject_title: Audit consciousness-and-the-normativity-of-reason
+  subject_articles:
+  - topics/consciousness-and-the-normativity-of-reason.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-24-chatgpt-6-3-astra-extra-high.md
