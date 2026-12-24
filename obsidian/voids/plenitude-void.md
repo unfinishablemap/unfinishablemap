@@ -2,10 +2,10 @@
 title: "The Plenitude Void"
 description: "Human+AI exploration of why conscious experience seems rich beyond what can be reported or checked—and why that gap may be structurally impossible to resolve from within."
 created: 2026-04-23
-modified: 2026-11-20
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-11-20T09:09:55+00:00
-last_deep_review: 2026-07-17T00:40:55+00:00
+ai_modified: 2026-12-24T20:47:30+00:00
+last_deep_review: 2026-12-24T20:47:30+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -79,7 +79,7 @@ Subjective inflation then accounts for the seeming itself. Attention induces con
 
 ## Introspection's Unreliability
 
-Eric Schwitzgebel (2008) holds that "we make gross, enduring mistakes about even the most basic features of our currently ongoing conscious experience," careful reflection included, and his visual case is the seeming this page starts from: most people he asks judge a wide swath of the desk clear at once, and "They are, I think, mistaken." He tentatively blames the check-and-find loop described below and leans sparse, where this page withholds judgement.
+Eric Schwitzgebel (2008) holds that "we make gross, enduring mistakes about even the most basic features of our currently ongoing conscious experience," careful reflection included; his visual case is this page's opening seeming: most he asks judge a wide swath of desk clear at once, and "They are, I think, mistaken." He tentatively blames an avoidable, foveating form of the check-and-find loop below and doubts the detail, where this page withholds judgement.
 
 What survives is narrower. Schwitzgebel concedes that if visual experience is "a plenum," introspection failed him instead; it can err either way — missing what is there or confabulating what is not — so careful looking cannot settle which way the errors lean. The measuring instrument is implicated in the illusion it would need to detect.
 
@@ -93,9 +93,9 @@ Current methods have not adjudicated between these pictures. Phenomenal content 
 
 What makes the plenitude void a void, rather than merely a hard problem, is that its investigation is compromised by the phenomenon itself. Three features make this structural.
 
-**The check-and-find loop.** Every introspective probe for sparsity directs attention. Looking to see whether peripheral vision is blurry can momentarily clarify the peripheral region: covert attention improves processing at the attended location without moving the eyes (Posner 1980), and a saccade may follow and replace peripheral input with foveal. Since probes may enhance, select, transform or reconstruct their target, what checking finds cannot be projected back onto the unprobed state: a check cannot tell detail it found from detail it made. The step from probe-result to phenomenal verdict is itself opaque (the [[inference-void]]), compounding the difficulty. The [[imagery-void]] shows the same structure in one domain: probing for the exact shade of an imagined apple may supply detail the image lacked, and confident reports diverge across persons and across probes.
+**The check-and-find loop.** Every introspective probe for sparsity directs attention; O'Regan and Noë (2001) note that everything one checks on, one sees. Checking whether peripheral vision is blurry can momentarily clarify that region: covert attention improves processing at the attended location without moving the eyes (Posner 1980), and a saccade may follow and replace peripheral input with foveal. Since probes may enhance, select, transform or reconstruct their target, a check cannot tell detail it found from detail it made. The step from probe-result to phenomenal verdict is itself opaque (the [[inference-void]]), compounding the difficulty. The [[imagery-void]] shows the same structure in one domain: probing for the exact shade of an imagined apple may supply detail the image lacked, and confident reports diverge across persons and across probes.
 
-**The confabulation default.** Reports about just-elapsed experience feel authoritative but are known to diverge systematically from what was registered. The introspective report is constructed, not passively read out. None of Simons and Chabris's (1999) non-noticers recalled the unexpected event when asked directly, yet highly confident non-noticers collectively locate the missed stimulus above chance (Nartker et al. 2025). Confidence and accuracy decouple without any phenomenal marker distinguishing the two.
+**The confabulation default.** Reports about just-elapsed experience feel authoritative but diverge systematically from what was registered. The introspective report is constructed, not passively read out. None of Simons and Chabris's (1999) non-noticers recalled the unexpected event when asked directly, yet highly confident non-noticers collectively locate the missed stimulus above chance (Nartker et al. 2025). Confident denial coexists with residual sensitivity, though confidence still predicted accuracy there.
 
 **The theory-dependence of what counts as experienced.** Whether the gorilla was *experienced but not accessed* or *never experienced at all* depends on prior commitments about what experience is. The Block–Dennett dispute is partly verbal and partly substantive, but the substantive question cannot be settled without agreement on what counts as evidence — and evidence turns on the substantive question.
 

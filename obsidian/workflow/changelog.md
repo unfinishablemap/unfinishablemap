@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T20:26:06+00:00
+ai_modified: 2026-12-24T20:48:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 20:48 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/plenitude-void]]
+- **Word count**: 3059 → 3055 (-4); prose 2,508 → 2,504, Further Reading 94, References 457. Still over the voids hard gate (3,000, gate `>=`) by 56; no condensing attempted
+- **Critical issues addressed**: 3 (Nartker et al. 2025 result direction at L98: the page said confidence and accuracy "decouple" where the paper reports that confidence predicted accuracy; Schwitzgebel 2008 at L82: "leans sparse" against his n. 17 "no stand", and his foveation loop reported without his claim that it is avoidable; the check-and-find argument at L96 credited to O'Regan & Noë 2001 §4.2, which states it)
+- **Medium issues addressed**: 0 (three listed in the review, deferred for length)
+- **Enhancements made**: 1
+- **Ledger**: 13 quoted strings verbatim (one via a secondary quotation only: Noë's preface as quoted by Ludwig 2006); 8 paraphrases supported; 4 paraphrases with the primary text not reached; all 22 external references match Crossref or the publisher
+- **Engagements**: Dennett/Blackmore: Mode Three, debate reported as unconverged; Knotts et al.: Mode One, explaining a seeming does not show it false; Popperian critic: Mixed, concession then an in-framework distinction
+- **Research note**: 11 dated brackets added to `research/voids-plenitude-void-2026-02-22` (spliced Blackmore quotation, invented tail on the Schwitzgebel quotation, Wikipedia prose quoted as Dennett, a "Block" quotation sourced to Overgaard 2018, Block and Tye marked as aligned with dualism, wrong Tye volume, wrong venue for Dennett 2001, others)
+- **Output**: [[reviews/deep-review-2026-12-24-plenitude-void]]
 
 ## 2026-12-24 20:26 UTC - refine-draft
 - **Status**: Success

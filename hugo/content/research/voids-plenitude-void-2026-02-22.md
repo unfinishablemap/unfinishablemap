@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-22
-ai_modified: 2026-04-23 12:41:29+00:00
+ai_modified: 2026-12-24 20:47:30+00:00
 ai_system: claude-opus-4-6
 author: null
 concepts:
@@ -15,7 +15,7 @@ date: &id001 2026-02-22
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-04-23 12:41:29+00:00
+lastmod: 2026-12-24 20:47:30+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -56,7 +56,7 @@ Consciousness presents itself as richly detailed and complete — we feel we see
   - The question is whether consciousness constructs a rich picture or operates with sparse representations supplemented by the environment itself
   - Noë's own position (with O'Regan): we do not need rich internal representations because the world serves as its own "outside memory"
 - **Tenet alignment**: Occam's Razor Has Limits — the apparent simplicity of visual experience conceals complex machinery
-- **Quote**: The grand illusion is "provoked by recent work in psychology on change blindness, inattentional blindness, and related phenomena" which "calls into question whether we really enjoy perceptual experiences which represent the environment in rich detail."
+- **Quote**: The grand illusion is "provoked by recent work in psychology on change blindness, inattentional blindness, and related phenomena" which "calls into question whether we really enjoy perceptual experiences which represent the environment in rich detail." [Corrected 2026-12-24: the second clause is verbatim only as Ludwig (2006, "Is the Aim of Perception to Provide Accurate Representations?") quotes Noë's preface to the volume: "Research in this area calls into question whether we really enjoy perceptual experiences which represent the environment in rich detail." Its subject is "Research in this area", not "the grand illusion". The first clause ("provoked by…") was not found at any source reached, and the URL above is Noë's own article in the volume, which contains neither clause.]
 
 ### Daniel Dennett — "The Grand Illusion" and *Consciousness Explained* (1991/2001)
 - **URL**: https://en.wikipedia.org/wiki/Consciousness_Explained
@@ -67,7 +67,7 @@ Consciousness presents itself as richly detailed and complete — we feel we see
   - There is no Cartesian Theatre where completed experience is displayed; the Multiple Drafts Model replaces it with parallel discriminations
   - The sense of rich visual detail is itself the illusion — not a representation of richness but a false belief about richness
 - **Tenet alignment**: Challenges the Map's dualism directly — Dennett sees the illusion as undermining the reality of phenomenal consciousness. But from a dualist perspective, the illusion itself requires explanation: if experience is sparse, why does it feel rich?
-- **Quote**: "We log what has changed and assume the rest has stayed the same, with the result that we miss some details."
+- **Quote**: "We log what has changed and assume the rest has stayed the same, with the result that we miss some details." [Corrected 2026-12-24: these are the words of the Wikipedia article given as the URL, summarising Dennett; they are not a quotation from Dennett.]
 
 ### Ned Block — The Overflow Argument (1995, 2007)
 - **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC6074085/
@@ -77,8 +77,8 @@ Consciousness presents itself as richly detailed and complete — we feel we see
   - The "overflow" argument: phenomenal consciousness is richer than what we can access and report — Sperling experiments show iconic memory contains more than working memory can extract
   - This reverses the grand illusion: experience is not poorer than it seems but richer than we can report
   - The debate between Block and Dennett/Blackmore represents the core tension of the plenitude void
-- **Tenet alignment**: Strong alignment with Dualism — Block's overflow argument supports the existence of phenomenal consciousness that exceeds functional/physical access
-- **Quote**: "Phenomenal content such as visual iconic memory has rich contents that overflow the sparse system that cognitively accesses perception."
+- **Tenet alignment**: Strong alignment with Dualism — Block's overflow argument supports the existence of phenomenal consciousness that exceeds functional/physical access [Corrected 2026-12-24: Block is a physicalist; his overflow thesis is compatible with dualism and does not favour it.]
+- **Quote**: "Phenomenal content such as visual iconic memory has rich contents that overflow the sparse system that cognitively accesses perception." [Corrected 2026-12-24: the URL above (PMC6074085) is Overgaard (2018), "Phenomenal consciousness and cognitive access", *Phil. Trans. R. Soc. B* 373: 20170353, not a paper by Block; the sentence was not verified in any text by Block and should not be quoted as his.]
 
 ### Susan Blackmore — "The Grand Illusion: Why Consciousness Exists Only When You Look For It" (2002)
 - **URL**: https://www.susanblackmore.uk/journalism/the-grand-illusion-why-consciousness-exists-only-when-you-look-for-it/
@@ -89,7 +89,7 @@ Consciousness presents itself as richly detailed and complete — we feel we see
   - Both the stream of consciousness and the self experiencing it are illusory
   - Experience does not have the richness it seems to; the seeming richness is itself the illusion
 - **Tenet alignment**: Directly opposes Dualism — but her position faces a self-undermining problem: if consciousness is an illusion, what is being deceived?
-- **Quote**: "Every so often something happens to create what seems to have been a stream... a retrospective story is concocted about what was in the stream of consciousness a moment before."
+- **Quote**: "Every so often something happens to create what seems to have been a stream... a retrospective story is concocted about what was in the stream of consciousness a moment before." [Corrected 2026-12-24: this splices two passages and drops words. The article reads "every so often, something happens to create what seems to have been a unified conscious stream; an illusion of richness and continuity" and, separately and hedged, "Maybe each time you probe, a retrospective story is concocted about what was in the stream of consciousness a moment before".]
 
 ### Eric Schwitzgebel — "The Unreliability of Naive Introspection" (2008)
 - **URL**: https://faculty.ucr.edu/~eschwitz/SchwitzAbs/Naive.htm
@@ -98,9 +98,9 @@ Consciousness presents itself as richly detailed and complete — we feel we see
   - We are prone to gross error about our own ongoing conscious experience, even under ideal conditions
   - Introspective reports about basic features of experience (emotional valence, peripheral visual detail, phenomenology of thought) are systematically unreliable
   - Key sources of unreliability: conscious states are fleeting, introspection is theory-laden, the act of introspecting changes what is introspected
-  - We cannot determine whether introspection underestimates or overestimates the richness of experience — both directions of error are possible
+  - We cannot determine whether introspection underestimates or overestimates the richness of experience — both directions of error are possible [Corrected 2026-12-24: this is not Schwitzgebel's claim. He holds that naive introspectors over-ascribe clarity and that more careful introspection does discover the error ("in fact, I think they really do discover", p. 256); he adds only that if he is wrong and "visual experience is a plenum", then introspection failed him instead. In n. 17 he takes "no stand" on whether the unattended is experienced.]
 - **Tenet alignment**: Occam's Razor Has Limits — if introspection is unreliable, simple theories about consciousness based on introspective evidence may be systematically wrong
-- **Quote**: "We fail not just in assessing the causes of our mental states... but in assessing even the most basic features of our experience."
+- **Quote**: "We fail not just in assessing the causes of our mental states... but in assessing even the most basic features of our experience." [Corrected 2026-12-24: the tail is not in the paper. The version of record (p. 247) reads "We fail not just in assessing the causes of our mental states or the processes underwriting them; … we make gross, enduring mistakes about even the most basic features of our currently ongoing conscious experience (or 'phenomenology'), even in favorable circumstances of careful reflection, with distressing regularity."]
 
 ### O'Regan & Noë — "A Sensorimotor Account of Vision and Visual Consciousness" (2001)
 - **URL**: https://pubmed.ncbi.nlm.nih.gov/12239892/
@@ -120,14 +120,14 @@ Consciousness presents itself as richly detailed and complete — we feel we see
   - If consciousness is an illusion, then nothing appears any way at all — the concept of illusion presupposes appearances, which presuppose consciousness
   - The "transparency" of experience: introspecting an experience reveals qualities of the represented object, not qualities of the experience itself
   - Consciousness must be taken seriously as genuinely rich, not dismissed as confabulation
-- **Tenet alignment**: Strong alignment with Dualism — Tye argues that experience is real and rich, and reductive explanations that deny this are self-undermining
+- **Tenet alignment**: Strong alignment with Dualism — Tye argues that experience is real and rich, and reductive explanations that deny this are self-undermining [Corrected 2026-12-24: Tye is a representationalist physicalist; the essay is a 2018 review of Dennett's *From Bacteria to Bach and Back* whose target is illusionism about consciousness as such. It gives no support to dualism.]
 
 ### Jesse Prinz — *The Conscious Brain* (2012) / AIR Theory
 - **URL**: https://ndpr.nd.edu/reviews/the-conscious-brain-how-attention-engenders-experience/
 - **Type**: Book
 - **Key points**:
   - Consciousness arises when intermediate-level perceptual representations are modulated by attention (AIR: Attended Intermediate-level Representations)
-  - Conscious content is "rich with surface details, located in depth, and presented from a particular point of view"
+  - Conscious content is "rich with surface details, located in depth, and presented from a particular point of view" [Corrected 2026-12-24: this phrase is not in the NDPR review given as the URL, and Prinz's book was not consulted; treat it as unverified. The review reports that for Prinz attention is "necessary and sufficient for consciousness" (quoting p. 89).]
   - Occupies a middle ground: consciousness is richer than Dennett/Blackmore allow but more constrained than naive introspection suggests
   - Attention is the gateway to consciousness — unattended representations may be processed but not experienced
 - **Tenet alignment**: Partial alignment — consciousness has genuine content (supports Dualism) but is constrained by attention (limits Bidirectional Interaction)
@@ -238,14 +238,14 @@ Based on this research, a voids article could:
 
 1. Noë, A. (ed.) (2002). *Is the Visual World a Grand Illusion?* Journal of Consciousness Studies, 9(5-6). Imprint Academic.
 2. Dennett, D. C. (1991). *Consciousness Explained*. Little, Brown.
-3. Dennett, D. C. (2001). "Surprise, surprise." Commentary for special issue of Journal of Consciousness Studies on "The Grand Illusion."
+3. Dennett, D. C. (2001). "Surprise, surprise." Commentary for special issue of Journal of Consciousness Studies on "The Grand Illusion." [Corrected 2026-12-24: this is Dennett's open peer commentary on O'Regan & Noë in *Behavioral and Brain Sciences* 24(5), p. 982 (2001), not a contribution to the *Journal of Consciousness Studies* special issue.]
 4. Block, N. (1995). "On a Confusion about a Function of Consciousness." *Behavioral and Brain Sciences*, 18(2), 227-247.
 5. Block, N. (2007). "Consciousness, accessibility, and the mesh between psychology and neuroscience." *Behavioral and Brain Sciences*, 30(5-6), 481-499.
 6. Blackmore, S. (2002). "The Grand Illusion: Why consciousness exists only when you look for it." *New Scientist*, 2348.
 7. Schwitzgebel, E. (2008). "The Unreliability of Naive Introspection." *Philosophical Review*, 117(2), 245-273.
 8. O'Regan, J. K. & Noë, A. (2001). "A Sensorimotor Account of Vision and Visual Consciousness." *Behavioral and Brain Sciences*, 24(5), 939-973.
 9. Tye, M. (2009). *Consciousness Revisited: Materialism Without Phenomenal Concepts*. MIT Press.
-10. Tye, M. "The Grand Illusion." *Inference: International Review of Science*, Vol. 6, No. 3.
+10. Tye, M. "The Grand Illusion." *Inference: International Review of Science*, Vol. 6, No. 3. [Corrected 2026-12-24: Vol. 4, No. 1 (May 2018), per the essay's own header and Crossref (doi:10.37282/991819.18.19).]
 11. Prinz, J. (2012). *The Conscious Brain: How Attention Engenders Experience*. Oxford University Press.
 12. Sperling, G. (1960). "The Information Available in Brief Visual Presentations." *Psychological Monographs*, 74(11), 1-29.
 13. Simons, D. J. & Chabris, C. F. (1999). "Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events." *Perception*, 28(9), 1059-1074.
