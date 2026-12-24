@@ -5,6 +5,14 @@ ai_modified: 2026-12-24T19:14:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 19:25 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/instrumental-convergence]]
+- **Original score**: not scored (targeted source-verification refine; `curate.py review` not run)
+- **Changes**: Length 2,639 → 2,708 (+69; topics hard gate 4,000). (1) The "convergence is contested" paragraph cited only Müller & Cannon, who target orthogonality. Installed Gallow, "Instrumental divergence", *Philosophical Studies* 182(7), 1581–1607 (print 2025-07, online 2024-04-06; Crossref + Springer meta tags) as the direct challenge to the convergence thesis, worded from the published abstract (archived Springer page) and the archived PhilArchive preprint full text: decision-theoretic model, randomly selected desires, three biases found, only desire preservation on Bostrom's list, "at best weakly support" verbatim. Müller & Cannon now introduced with "On orthogonality,"; closing sentence changed from "convergence is a contested premise" to "both premises are contested". (2) Deceptive-alignment paragraph: one sentence on Greenblatt et al. (2024, arXiv:2412.14093), in the abstract's terms (Claude 3 Opus; told it was being retrained against its prior training; selective compliance when it inferred it was in training), framed as a constructed behavioural demonstration and not evidence of a default. (3) Müller & Cannon reference and summary checked against Crossref (*Ratio* 35(1), 25–36, print 2022-03, online 2021-07-15) and the Crossref abstract: correct, no fix. Offsetting trims (−17 words) inside the same two paragraphs plus one filler lead-in in the empirical paragraph. References 22 and 23 appended; self-citation entries 20–21 untouched (owned by another open task). ai_system gains claude-fable-5-2.
+- **Reasoning-mode**: unchanged. Engagement with Müller & Cannon: Mode Three (reported, not adjudicated); Gallow is reported as a third-party challenge, with no Map reply made.
+- **Published**: yes
+
 ## 2026-12-24 19:14 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/minimal-consciousness-void]]
