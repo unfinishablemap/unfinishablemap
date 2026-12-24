@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T07:09:47+00:00
+ai_modified: 2026-12-24T07:41:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 07:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-normativity-of-reason]]
+- **Task**: tenet paragraphs (outer-review synthesis 2026-12-24 rows 11–13) plus the Nagel P3 (tenet-check 2026-12-18 W5), one pass
+- **Length**: 3,963 → 3,982 (`analyze_length`; +19 of the +20 allowed; hard 4,000)
+- **Changes**: (1) Bidirectional paragraph: the conditional now states its linking premise as one the Map holds (seeing that a conclusion follows is part of why we draw it); the common-cause reply, the P-MC1 judgement and "an open debt" are kept; a new sentence concedes that the argument does not reach an identity theorist, who grants the efficacy as a brain state, and sends that dispute to the Dualism paragraph. Epiphenomenalism is not conceded. (2) "stands or falls with the reality of cognitive phenomenology" replaced: the conclusion needs cognitive phenomenology and three more steps (constitutes the grasp, irreducible, guides assent). (3) Occam paragraph: self-defeat limited to views that deny rational norms outright; a physicalism that keeps them is called incomplete, and so is the Map's account of how grasp guides assent; parsimony "cannot settle the matter for either side" kept. (4) Gradedness qualified "(of evidence, not validity)". (5) Self-referential paragraph scoped to views that deny the norms, "which no account examined below does". (6) "The Map takes this parallel to be more than coincidence" replaced by "The two gaps share a premise and are not independent". (7) Dualism paragraph: the list of rivals now matches the responses section (reliabilist, functionalist, evolutionary; "pragmatist" dropped, no such account is discussed on the page); the sister-case sentence trimmed to fund additions. (8) Closing paragraph: "the test case" → "a test case"; the Map's conclusion marked as held "on the premise shared with the qualia case". (9) Nagel (P3): "without drawing a dualist conclusion" added and the gloss narrowed to what ch. 7 says (an evolutionary account of reason is self-undermining unless coupled with an independent basis for confidence in reason). Checked against the full text of *The Last Word* (archive.org OCR: "dualis" occurs 0 times; ch. 7 passage read) and the OUP chapter abstract via Crossref.
+- **Engagement classification**: identity theorist: framework-boundary (Mode Three), the argument is said not to reach the view; bare-correlation epiphenomenalist: Mode One retained from the existing text (comparative judgement, P-MC1); norm-denying eliminativist: Mode One (self-stultification), now confined to that view; norm-keeping physicalist: Mode Two (owes an account of grasp), stated with the Map's own matching debt.
+- **Not changed (owned elsewhere)**: the sentence "This is a conceptual argument, not an empirical one ..." kept verbatim; the parity sentence in the Dualism paragraph; the calibration sentence's "an open debt".
+- **Published**: yes
 
 ## 2026-12-24 07:27 UTC - deep-review
 - **Status**: Success
