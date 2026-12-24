@@ -1,9 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T05:47:44+00:00
+ai_modified: 2026-12-24T05:54:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 05:54 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-normativity-of-reason]]
+- **Task**: P1 "faults reliabilism (L103) and Mercier and Sperber (L109) ..." (outer-review synthesis 2026-12-24 rows 1–3; first in the Recommended Execution Order)
+- **Original score**: not scored (`curate.py review` not run; fixes taken from the three adjudicated 2026-12-24 outer reviews)
+- **Length**: 3,890 → 3,904 by `analyze_length` (+14 of a +15 allocation; ceiling 3,990)
+- **Changes**:
+  - Opening bridge (lead): "dictate" → "constrain"; the sentence deriving "what you *should* believe" from validity plus true premises replaced by the wide-scope form ("rules out accepting its premises while rejecting that conclusion"). The clause "The argument is a conceptual one rather than an empirical finding" left untouched for its own task.
+  - Socrates paragraph: the "ought" now says that withdrawing a premise also meets it.
+  - Reliabilism reply: "changes the subject" / "what *should* I believe?" removed. The reply now says the Map's own account also leaves open what makes logic binding, and faults reliabilism only for leaving out the thinker's recognition that the premises support the conclusion.
+  - Mercier and Sperber reply: "the judgements whose authority is in question here" removed; the open question of why the conclusion ought to be believed is now stated as open for the theory "as the Map does"; the difference is located at the recognising/representing dispute already stated in the implementing-versus-grasping section.
+  - Calibration: one sentence after "does not make the norm hold" states as an open debt what keeps the fallible experience in step with what the premises support, and grants that an appeal to reliability would inherit the questions the page puts to reliabilism. No mechanism added; `voids/noetic-feelings-void` and `topics/phenomenology-of-intellectual-life` carry no account to cite.
+  - Budget trims inside owned paragraphs (no hedge removed): the Searle paragraph compressed (controversy note kept), "the rational compulsion we experience" and "not merely behave in accordance with it" cut from the conclusion paragraph, "of understanding *why* the evidence supports the belief" cut from the phenomenology paragraph.
+- **Engagement classification** (editor-internal): reliabilism: mixed; the old reply presented a boundary disagreement about the source of the "ought" as a refutation, now downgraded to an honest statement that the question is open for both, with the remaining charge (recognition left out) marked as the Map's contention; the generality paragraph (Mode Two, not owned) is unchanged. Mercier and Sperber: Mode Three; the residue is the recognising/representing dispute the page already calls "where the dispute lies".
+- **Sources**: none opened; no citation, author, date or finding added.
+- **Left for sibling tasks**: "following rules that dictate what one *should* believe" in the Carrier reply and "why you *ought* to follow the evidence" in the Plantinga paragraph (reports task); "features that resist physical description" (rule-following task); "prescribe what you *ought* to believe" in the lead's second sentence (kept: the wide-scope form is still prescriptive).
+- **Published**: yes
 
 ## 2026-12-24 05:47 UTC - combine-outer-reviews
 - **Status**: Success
