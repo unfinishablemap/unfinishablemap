@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T15:09:38+00:00
+ai_modified: 2026-12-24T16:11:27+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 16:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/subjective-aim]]
+- **Secondary files**: `apex/process-and-consciousness`, `concepts/process-philosophy`
+- **Original score**: not scored (targeted source repair from `reviews/pessimistic-2026-12-24b-social-flagged-sources` priority 2)
+- **Sources re-opened**: Stapp 2007, *Mind & Matter* 5(1):83–109 (author PDF, full text; title confirmed at the journal's abstracts page): p. 86 "use only those assertions of Whitehead that mesh nicely with, and flesh out, the ontological construal of the quantum formalism", p. 104 "process-1 phase … a later ('process-3') phase … fix the outcome"; "subjective aim" and "concrescence" 0 hits. Stapp 1999, arXiv quant-ph/9905054 (full text; *JCS* 6(8–9) contents page confirms the paper, page range 143–164 not confirmed at the publisher): 'The Heisenberg Choice' / 'Dirac Choice' are his labels. *Process and Reality* (1929 Macmillan scan, p. 121, Part II ch. II §V): "The mysterious quanta of energy have made their appearance". *Mindful Universe* body not reached: nothing asserted about its use of the two labels.
+- **Changes**: (1) replaced the unsourced "is debated … convergence … supports the broader point" sentence: the two-phase placement is Stapp's (cited), the subjective-aim pairing is the Map's, the fit was built by selection and leaves the self-determination question open as the Map's own proposal; (2) "through independent reasoning" → a philosophical route with early quantum theory in view; (3) *Mindful Universe* dated (2007; 2nd ed. 2011), the unsourced "early work / later works" sentence replaced by what Stapp 2007 p. 86 says; (4) question/outcome tension resolved in line with the Bidirectional Interaction tenet's outcome-selection commitment (`tenets` "Outcome-selection, not context-selection"; `concepts/von-neumann-wigner-interpretation`): the page now says Stapp gives mind the question while the Map commits to the outcome; reference entries added for Stapp 1999 and Stapp 2007. Apex: parallel marked as the Map's reading, labels attributed to Stapp (1999), book date fixed. Process-philosophy: "whether Stapp intends so tight a mapping is unclear" → Stapp uses neither term and takes from Whitehead only what fits the formalism.
+- **Engagement classification**: none new (no named-opponent reply edited).
+- **Word counts**: subjective-aim 1,925 → 2,142; apex 4,245 → 4,249; process-philosophy 2,832 → 2,835.
+- **Published**: yes
 
 ## 2026-12-24 15:53 UTC - refine-draft
 - **Status**: Success

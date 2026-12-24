@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-11-05 09:11:12+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-24 16:10:27+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-04-21 12:51:00+00:00
 apex_sources:
 - concepts/process-philosophy
@@ -36,7 +36,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 16:18:53+00:00
-lastmod: 2026-11-05 09:11:12+00:00
+lastmod: 2026-12-24 16:10:27+00:00
 modified: *id001
 related_articles:
 - '[[prehension]]'
@@ -97,7 +97,7 @@ This rhythm of becoming-perishing-becoming parallels the transition from superpo
 
 The [Time, Consciousness, and the Growing Block](/apex/time-consciousness-growing-block/) synthesis develops this connection further. The mental pole's contribution to concrescence—introducing novelty through subjective aim—resembles consciousness's contribution to collapse. If consciousness participates in collapse, and collapse introduces time's arrow, then process philosophy provides vocabulary for what collapse-constituted time involves: prehension as inheritance from the settled past, concrescence as the moment of determination, creativity as the novel contribution consciousness makes.
 
-[Henry Stapp](/concepts/stapp-quantum-mind/) has developed this connection most explicitly, arguing in *Mindful Universe* (2011) and earlier work that quantum events are the modern physics counterpart to actual occasions. The "Heisenberg choice" (which observable to measure) and the "Dirac choice" (which outcome occurs) parallel Whitehead's subjective aim and satisfaction. This remains controversial—critics question whether Stapp's interpretation of quantum mechanics is standard—but it represents the most developed attempt to integrate process thought with quantum mechanics.
+[Henry Stapp](/concepts/stapp-quantum-mind/) has developed this connection most explicitly, arguing in *Mindful Universe* (2007; 2nd ed. 2011) and earlier work that quantum events are the modern physics counterpart to actual occasions. Stapp's (1999) "Heisenberg choice" (which observable) and "Dirac choice" (which outcome) parallel, on the Map's reading, Whitehead's subjective aim and satisfaction. This remains controversial—critics question whether Stapp's interpretation of quantum mechanics is standard—but it represents the most developed attempt to integrate process thought with quantum mechanics.
 
 The Map's commitment to *minimal* interaction finds resonance in Whitehead's account of how occasions inherit from their predecessors. Each occasion takes account of its causal past—it cannot ignore what came before—but it adds something new through its own synthesis. The creative contribution is real but works *with* rather than against the causal inheritance. This is the structure the Map envisions: consciousness selecting among possibilities that physics leaves open, contributing something irreducible without violating physical constraints.
 

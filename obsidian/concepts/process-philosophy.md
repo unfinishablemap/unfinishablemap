@@ -4,7 +4,7 @@ description: "A metaphysical tradition treating reality as fundamentally dynamic
 created: 2026-01-27
 modified: 2026-01-27
 human_modified: null
-ai_modified: 2026-11-14T11:42:06+00:00
+ai_modified: 2026-12-24T16:10:27+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -131,7 +131,7 @@ This matters practically. The Map's framework proposes an account of why rocks l
 
 The Map's [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet proposes consciousness influences quantum outcomes. Process philosophy, developed before quantum mechanics matured, offers no specific mechanism. Some process philosophers have incorporated quantum insights—noting that wave function collapse resembles Whiteheadian concrescence—but the connection remains underdeveloped.
 
-Henry Stapp explicitly builds on Whitehead's framework, proposing that quantum events are the modern physics counterpart to actual occasions. Stapp separates the "Heisenberg choice" (which observable to measure) from the "Dirac choice" (which outcome nature returns). Reading these as Whitehead's [[subjective-aim|subjective aim]] and satisfaction is a structural parallel, and whether Stapp intends so tight a mapping is unclear. His integration of process philosophy with quantum mechanics is among the most developed, though it remains controversial; Michael Epperson (2004) gives a book-length analysis of the same relationship.
+Henry Stapp explicitly builds on Whitehead's framework, proposing that quantum events are the modern physics counterpart to actual occasions. Stapp separates the "Heisenberg choice" (which observable to measure) from the "Dirac choice" (which outcome nature returns). Reading these as Whitehead's [[subjective-aim|subjective aim]] and satisfaction is the Map's parallel: Stapp uses neither term, and takes from Whitehead only what fits the formalism. His integration of process philosophy with quantum mechanics is among the most developed, though it remains controversial; Michael Epperson (2004) gives a book-length analysis of the same relationship.
 
 ### No Many Worlds
 

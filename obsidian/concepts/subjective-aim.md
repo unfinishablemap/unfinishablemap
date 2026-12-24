@@ -4,7 +4,7 @@ description: "Whitehead's subjective aim—each occasion's directedness toward i
 created: 2026-02-13
 modified: 2026-02-13
 human_modified:
-ai_modified: 2026-11-28T12:14:46+00:00
+ai_modified: 2026-12-24T16:10:27+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -27,7 +27,7 @@ related_articles:
   - "[[process-and-consciousness]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-02-13
 last_curated:
 last_deep_review: 2026-09-16T22:25:00+00:00
@@ -61,9 +61,9 @@ For Whitehead, each actual occasion involves "decision"—literally a cutting-of
 
 The parallel to [[concepts/consciousness-selecting-neural-patterns]] is structural. In the Map's framework, the brain presents superposed quantum possibilities; consciousness selects which becomes actual. In Whitehead's framework, each occasion inherits data and possibilities; subjective aim determines which achieve satisfaction. Both involve directed selection where prior conditions are necessary but not sufficient to determine the outcome.
 
-Henry Stapp developed the connection between Whitehead's event ontology and quantum mechanics over several decades. In early work, Stapp focused on the structural correspondence between actual occasions and quantum events, while later works—particularly *Mindful Universe* (2011)—argued for completing Heisenberg's ontology with Whitehead's core ideas.
+Henry Stapp has worked on the connection between Whitehead's event ontology and quantum mechanics in several papers and in *Mindful Universe* (2007; 2nd ed. 2011). His 2007 article "Whitehead, James, and the Ontology of Quantum Theory" presents an ontology that "stems primarily from the ontological ideas of Werner Heisenberg" and stands "in close agreement with many key ideas used by Whitehead" (Stapp 2007, p. 86).
 
-Stapp's framework distinguishes the "Heisenberg choice" (which observable to measure, associated with mental causation) from the "Dirac choice" (which outcome nature returns). The structural parallel to Whitehead's concrescence is suggestive: the initial phase of an occasion, guided by subjective aim, resembles the probing question of the Heisenberg choice, while the definite satisfaction achieved resembles the Dirac outcome. Whether Stapp himself intended this tight a mapping is debated, but the convergence between his quantum ontology and Whitehead's process ontology supports the broader point: reality may involve irreducible moments of self-determination that neither randomness nor determinism can capture.
+Stapp's framework distinguishes the "Heisenberg choice" (which question the observer puts to nature, a choice he assigns to experience) from the "Dirac choice" (which outcome nature returns, at random); the labels are his own (Stapp 1999). The structural parallel to Whitehead's concrescence is suggestive: the initial phase of an occasion, guided by subjective aim, resembles the probing question of the Heisenberg choice, while the definite satisfaction achieved resembles the Dirac outcome. Stapp himself places the two choices in successive phases of one actual entity, a "process-1 phase" and a later "process-3" phase that acts to "fix the outcome" (Stapp 2007, p. 104), though never in the vocabulary of subjective aim; that pairing is the Map's. He also says he uses "only those assertions of Whitehead that mesh nicely with, and flesh out, the ontological construal of the quantum formalism" (p. 86), so the fit between the two ontologies was built by selection. The fit shows that they can be joined, and leaves open whether reality involves irreducible moments of self-determination that neither randomness nor determinism can capture; that it does is the Map's own proposal, held on other grounds. Stapp's placement of mind is also narrower than the Map's: he gives mind the question and nature the answer, whereas the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet commits the Map to influence over which outcome becomes actual, the pairing with subjective aim drawn above.
 
 ## Subjective Aim and Agency
 
@@ -91,7 +91,7 @@ Subjective aim intersects with the Map's tenets in illuminating but also tension
 
 **[[tenets#^dualism|Dualism]]**: The Map holds that consciousness is distinct from physical processes. Whitehead denies this distinction—subjective aim is present in all actuality, not just in conscious beings. The Map can use subjective aim as a model for how directed selection works without [[the-steelman-for-process-monism|endorsing Whitehead's panpsychist conclusion]]. Human consciousness may be the only locus where subjective aim rises to genuine awareness and deliberate selection, while the metaphysical structure Whitehead identifies (self-directed becoming) illuminates what selection involves.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Subjective aim provides a process-philosophical *description* of what the Map proposes physically: consciousness guiding outcomes where physics leaves them undetermined. Concrescence is structurally analogous to quantum collapse; subjective aim is structurally analogous to the selective role of consciousness. The concepts operate at different levels of description—metaphysical and physical—and the analogy is suggestive rather than demonstrative. But it shows that the Map's proposal is not metaphysically arbitrary: process philosophy arrived at a similar structure through independent reasoning.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Subjective aim provides a process-philosophical *description* of what the Map proposes physically: consciousness guiding outcomes where physics leaves them undetermined. Concrescence is structurally analogous to quantum collapse; subjective aim is structurally analogous to the selective role of consciousness. The concepts operate at different levels of description—metaphysical and physical—and the analogy is suggestive rather than demonstrative. But it shows that the Map's proposal is not metaphysically arbitrary: Whitehead reached a similar structure by a philosophical route, though with early quantum theory in view: *Process and Reality* itself remarks on the "mysterious quanta of energy" (Part II, ch. II, §V).
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: This is where subjective aim most directly illuminates the Map's position. Every occasion's self-directed becoming means experience makes a causal difference—at the metaphysical level of description. The Map restricts causal efficacy to conscious beings interacting with quantum indeterminacies; Whitehead generalises it to all actuality. The support is conceptual rather than mechanistic: subjective aim shows that experience-as-cause is metaphysically coherent, even though the *mechanism* by which consciousness influences quantum outcomes remains an open question (as the [[#Criticisms|teleology without mechanism]] criticism acknowledges).
 
@@ -120,5 +120,7 @@ Subjective aim intersects with the Map's tenets in illuminating but also tension
 1. Whitehead, A. N. (1929/1978). *Process and Reality*. Free Press.
 1. Whitehead, A. N. (1933). *Adventures of Ideas*. Macmillan.
 1. Griffin, D. R. (1998). *Unsnarling the World-Knot: Consciousness, Freedom, and the Mind-Body Problem*. University of California Press.
-1. Stapp, H. P. (2011). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
+1. Stapp, H. P. (1999). Attention, Intention, and Will in Quantum Physics. *Journal of Consciousness Studies*, 6(8–9), 143–164. arXiv:quant-ph/9905054.
+1. Stapp, H. P. (2007). Whitehead, James, and the Ontology of Quantum Theory. *Mind & Matter*, 5(1), 83–109.
+1. Stapp, H. P. (2007; 2nd ed. 2011). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 1. Rescher, N. (1996). *Process Metaphysics: An Introduction to Process Philosophy*. SUNY Press.

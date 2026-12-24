@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-11-14 11:42:06+00:00
+ai_modified: 2026-12-24 16:10:27+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-14 11:42:06+00:00
-lastmod: 2026-11-14 11:42:06+00:00
+lastmod: 2026-12-24 16:10:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -135,7 +135,7 @@ This matters practically. The Map's framework proposes an account of why rocks l
 
 The Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet proposes consciousness influences quantum outcomes. Process philosophy, developed before quantum mechanics matured, offers no specific mechanism. Some process philosophers have incorporated quantum insights—noting that wave function collapse resembles Whiteheadian concrescence—but the connection remains underdeveloped.
 
-Henry Stapp explicitly builds on Whitehead's framework, proposing that quantum events are the modern physics counterpart to actual occasions. Stapp separates the "Heisenberg choice" (which observable to measure) from the "Dirac choice" (which outcome nature returns). Reading these as Whitehead's [subjective aim](/concepts/subjective-aim/) and satisfaction is a structural parallel, and whether Stapp intends so tight a mapping is unclear. His integration of process philosophy with quantum mechanics is among the most developed, though it remains controversial; Michael Epperson (2004) gives a book-length analysis of the same relationship.
+Henry Stapp explicitly builds on Whitehead's framework, proposing that quantum events are the modern physics counterpart to actual occasions. Stapp separates the "Heisenberg choice" (which observable to measure) from the "Dirac choice" (which outcome nature returns). Reading these as Whitehead's [subjective aim](/concepts/subjective-aim/) and satisfaction is the Map's parallel: Stapp uses neither term, and takes from Whitehead only what fits the formalism. His integration of process philosophy with quantum mechanics is among the most developed, though it remains controversial; Michael Epperson (2004) gives a book-length analysis of the same relationship.
 
 ### No Many Worlds
 
