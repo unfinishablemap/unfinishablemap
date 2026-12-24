@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 00:57:14+00:00
+ai_modified: 2026-12-24 01:24:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 00:57:14+00:00
+lastmod: 2026-12-24 01:24:43+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 01:24 UTC - refine-draft
+- **Status**: Success
+- **File**: [predictive-construction-void](/voids/predictive-construction-void/)
+- **Task**: P1 tenet section and double veil (outer-review-synthesis-2026-12-23 row 3)
+- **Original score**: not scored (targeted repair from adjudicated outer-review findings; `curate.py review` not run)
+- **Length**: 2,895 → 2,886 by analyze_length (hard 3,000)
+- **Changes**: (1) No Many Worlds paragraph rewritten as a statement of non-bearing: "single best model" removed (it contradicted `topics/predictive-processing-and-dualism` L53 "generates multiple competing hypotheses"); a classical distribution is distinguished from a superposition; the tenet is said to rest on the indexical objection. (2) Occam paragraph now states the accuracy-complexity trade with complexity relative to priors and marks the change of level from the brain's priors to parsimony in theory choice; the symmetric Tenet 5 sentence is kept (agrees with `tenets.md` L145). (3) Bidirectional Interaction: "none currently exist" replaced by the proposed intention-conditioned deviation test (linked to `apex/born-preserving-causal-efficacy`), stated as neither operationalised nor run and needing a specified physical baseline; "on probation" kept; a closing sentence separates absence of evidence from absence of efficacy. The unsourced list of candidate tests (decoherence signatures, generic statistical deviations, report dissociations) was dropped: the apex page says generic Born-frequency tests are not the ones that bear on the Map. (4) Confirm-or-error dichotomy gains the third route, influence on precision weighting; "necessarily opaque" regraded to "opaque". (5) Double Veil recast as a conditional hypothesis: second veil is perceptual mediation, no Markov-blanket seclusion claim (Hohwy 2016 not cited); "each veil is independently opaque", "may be unanswerable in principle", "cannot be independently bypassed" and the spectator sentence removed; the Dualism paragraph loses "more epistemically isolated than standard formulations of dualism acknowledge". (6) Bullets regraded: Müller-Lyer (persists against knowledge; prior-outweighing is one account), surprise, "same picture", "same image"; in the self-erasing paragraph the unsourced comparative "the more thoroughly ... the more" was cut.
+- **Reasoning modes**: no named opponent is replied to in the edited loci; the Popperian objection in the Bidirectional paragraph is conceded on its own terms (the Map accepts the standard and reports the test as unrun).
+- **Not done**: no external source opened; none cited; references untouched.
+- **Published**: yes
 
 ## 2026-12-24 00:57 UTC - refine-draft
 - **Status**: Success

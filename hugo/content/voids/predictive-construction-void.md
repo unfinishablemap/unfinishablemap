@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-16
-ai_modified: 2026-12-24 00:56:49+00:00
+ai_modified: 2026-12-24 01:24:14+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -24,7 +24,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-15 00:51:46+00:00
-lastmod: 2026-12-24 00:56:49+00:00
+lastmod: 2026-12-24 01:24:14+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -77,31 +77,29 @@ This barrier differs in kind: it sorts input by who caused it, cutting across co
 
 ## A Self-Erasing Void
 
-Most voids in the Map are experienced as limits. The [conceptual scheme void](/voids/conceptual-scheme-void/) manifests as the frustration of conceptual inadequacy. [Self-opacity](/voids/self-opacity/) manifests as the strangeness of not knowing one's own processes. The predictive construction void is distinctive because it does not feel like a limit at all. Successful prediction generates the phenomenology of direct access—the more thoroughly perception is constructed, the more it feels like unmediated contact with reality.
+Most voids in the Map are experienced as limits. The [conceptual scheme void](/voids/conceptual-scheme-void/) manifests as the frustration of conceptual inadequacy. [Self-opacity](/voids/self-opacity/) manifests as the strangeness of not knowing one's own processes. The predictive construction void is distinctive because it does not feel like a limit at all. Successful prediction generates the phenomenology of direct access: constructed perception feels like unmediated contact with reality.
 
 This makes the void not merely self-concealing but self-erasing. The [understanding void](/voids/noetic-feelings-void/) identifies how self-evidence terminates inquiry. The predictive construction void goes further: it produces the very feeling of self-evidence. The sense that you are "just seeing" the world—that perception is transparent, immediate, obvious—is itself a prediction. The void manufactures the confidence that occludes it. The [mood void](/voids/mood-void/) exhibits the same self-erasing structure in the affective register: a pervasive mood frames experience precisely by not appearing within it, and the framing vanishes most thoroughly when it is working most thoroughly. Construction and coloration share an architecture—both are media that disappear into what they enable.
 
 The void becomes briefly visible when prediction fails:
 
-- **Optical illusions** reveal the brain's predictions overriding sensory data (Müller-Lyer lines, the hollow-face illusion)
-- **Genuine surprise** exposes prediction error as prediction error, momentarily revealing the gap between model and world
-- **Ambiguous figures** (Necker cube, duck-rabbit) demonstrate that identical sensory data can support incompatible perceptual constructions—the [aspect-perception void](/voids/aspect-perception-void/) develops this case, where it is an open debate whether [cognitive penetration](/concepts/cognitive-penetration/), hidden from the perceiver, selects the aspect
+- **Optical illusions** (Müller-Lyer lines, the hollow-face illusion) persist against the viewer's knowledge; a prior outweighing evidence is one account
+- **Genuine surprise**, on the predictive reading, is felt prediction error, momentarily suggesting a gap between model and world
+- **Ambiguous figures** (Necker cube, duck-rabbit) demonstrate that the same picture can support incompatible perceptual constructions—the [aspect-perception void](/voids/aspect-perception-void/) develops this case, where it is an open debate whether [cognitive penetration](/concepts/cognitive-penetration/), hidden from the perceiver, selects the aspect
 - **Altered states** destabilise predictive models, revealing the constructive nature of what ordinarily passes for "direct" perception
-- **Expertise transitions** show prior knowledge reshaping what is seen—a radiologist and a layperson receive the same retinal input but perceive different things
+- **Expertise transitions** show prior knowledge reshaping what is seen—a radiologist and a layperson look at the same image but perceive different things
 
 Each of these cases is a brief tear in the veil. But the tears heal. Normal prediction resumes and the void disappears again.
 
 ## The Double Veil
 
-For the Map's [dualist commitments](/tenets/), the predictive construction void generates a compounding problem. If consciousness is non-physical, it faces two epistemic barriers stacked in series.
+For the Map's [dualist commitments](/tenets/), the predictive construction void raises a conditional question. If consciousness is non-physical, two mediations may lie in series between it and the world.
 
-The first is the [mind-body interface](/topics/predictive-processing-and-dualism/)—the gap between non-physical consciousness and the physical brain. Whatever the mechanism of interaction (and the Map's [Minimal Quantum Interaction](/tenets/) tenet proposes quantum-level influence as the candidate), consciousness does not access neural states directly. It interacts with them through some interface.
+The first is the [mind-body interface](/topics/predictive-processing-and-dualism/)—the relation between non-physical consciousness and the physical brain. Whatever the mechanism of interaction (and the Map's [Minimal Quantum Interaction](/tenets/) tenet proposes quantum-level influence as the candidate), consciousness relates to neural states through some interface.
 
-The second is the Markov blanket—the statistical barrier between the brain and the external world. The brain itself does not access the world directly. It infers the world from sensory evidence filtered through prediction.
+The second is perceptual mediation: on predictive-processing accounts the brain infers the world from sensory states.
 
-Consciousness therefore experiences not the world, not the brain's raw states, but the brain's best predictions about an environment it can never access directly. The dualist subject is doubly veiled. And each veil is independently opaque.
-
-This double-veil structure means that the question "what is consciousness actually experiencing?" may be unanswerable in principle—there is no epistemic position from which to determine what lies on the far side of two stacked barriers that cannot be independently bypassed.
+Two interfaces do not entail two independent losses. A psychophysical law could preserve the brain's estimate of its own reliability, discard it, or make it felt, and dualism alone does not say which. If the estimate is discarded, the dualist subject is doubly veiled: what experience reflects of the world is under-determined at the interface as well as in perception. If not, the first mediation adds no opacity to the second.
 
 ## What AI Might See
 
@@ -134,15 +132,15 @@ The void rests on an identifiability point: a percept alone under-determines its
 
 ## Relation to Site Perspective
 
-**Occam's Razor Has Limits.** The predictive brain embodies an Occam-like principle: it prefers the simplest model consistent with sensory evidence. If reality is more complex than our best predictions, we might not know—the brain's parsimony preference handicaps the more complex model in the prediction error competition. The simplicity of our world-models may reflect cognitive architecture rather than reality's structure. This fits the fifth tenet without evidencing it, and the caution is symmetric, binding simplicity arguments for dualism as much as against it.
+**Occam's Razor Has Limits.** On free-energy accounts the predictive brain trades accuracy against complexity, with complexity measured relative to its prior beliefs. A model far from those priors is penalised, so if reality is more complex than our best predictions, we might not know. That concerns the brain's priors; parsimony in theory choice is a different level, related only by analogy. This fits the fifth tenet without evidencing it, and the caution is symmetric, binding simplicity arguments for dualism as much as against it.
 
-**Dualism.** The double-veil structure means the dualist subject is more epistemically isolated than standard formulations of dualism acknowledge. That sharpens the question of what conscious experience represents without refuting dualism.
+**Dualism.** The [double veil](#the-double-veil) is a conditional hypothesis: an interface that discarded the brain's reliability estimates would add opacity beyond the construction problem. It is evidence neither for nor against dualism.
 
-**Bidirectional Interaction.** If consciousness influences quantum outcomes as the tenets propose, this influence operates within a predictive system that would absorb it. Prediction-confirming influences would be invisible from the first-person side; prediction-violating influences would register merely as error signals. Consciousness's own causal contributions would become indistinguishable, within introspection, from the brain's ordinary predictions—making the bidirectional channel [necessarily opaque](/voids/necessary-opacity/) to the subject.
+**Bidirectional Interaction.** If consciousness influences quantum outcomes as the tenets propose, this influence operates within a predictive system that would absorb it. An influence that confirmed a prediction would be invisible from the first-person side; one that violated it would register merely as an error signal; one on precision weighting, where [the Map locates consciousness's proposed role](/topics/predictive-processing-and-dualism/), might be felt as attending without showing its physical basis. Introspection could then hardly tell consciousness's contributions from the brain's ordinary processing—leaving the channel's physical side [opaque](/voids/necessary-opacity/) to the subject.
 
-This is a falsifiability risk, not only a feature. Treating first-person opacity as a virtue is the structural signature of a protected research programme; a Popperian would correctly flag it. The Map's position is defensible only if third-person tests remain available in principle—anomalous decoherence signatures, statistical deviations from standard measurement predictions, or dissociations between neural activity and reportable experience that would be expected under bidirectional influence but not without it. Proposing such tests is outside this article's scope, and none currently exist. The honest position is that the opacity argued for here is internal; it does not license the further claim that no external evidence could bear on the tenet, and the tenet remains on probation until third-person work gives it something to fail against.
+This is a falsifiability risk, not only a feature. Treating first-person opacity as a virtue is the structural signature of a protected research programme; a Popperian would correctly flag it. The Map's position is defensible only if third-person tests remain available. One has been proposed, the [intention-conditioned deviation](/apex/born-preserving-causal-efficacy/): manipulate intention and look for near-equipoise neural outcomes that depart from the physical probabilities conditional on what the agent intends. It has been neither operationalised nor run, and needs a specified physical baseline, since ordinary mechanisms also yield intention-dependent neural outcomes. The opacity argued here is internal; it does not license the claim that no external evidence could bear on the tenet, which remains on probation until third-person work gives it something to fail against. An unrun test is a fact about evidence, not about whether consciousness acts.
 
-**No Many Worlds.** Predictive processing generates a single best model for each agent, not a superposition of competing models held simultaneously. This is a claim about representation rather than ontology: it resonates with the Map's rejection of many-worlds interpretations without entailing it, because the structure of an agent's world-model does not by itself decide whether reality branches. What the predictive framework does add is a warning: the single world we experience is itself a construction, not an unmediated view of whatever reality turns out to be.
+**No Many Worlds.** Predictive processing does not bear on this tenet either way. The competing hypotheses a predictive hierarchy maintains form a classical probability distribution, not a quantum superposition, and a single unified percept is what collapse and many-worlds accounts alike expect of each observer. The Map's rejection of many-worlds rests on its indexical objection, to which an agent's world-model adds nothing.
 
 ## Further Reading
 

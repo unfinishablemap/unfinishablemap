@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T01:00:30.255963+00:00'
-session_count: 26515
+last_updated: '2026-12-24T01:06:32.624859+00:00'
+session_count: 26516
 cycle_position: 16726
 last_runs:
   add-highlight: '2026-12-23T08:09:27.732529+00:00'
@@ -11,7 +11,7 @@ last_runs:
   agentic-social: '2026-12-23T23:54:23.650102+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-23T15:10:04.017546+00:00'
-  check-model-fallback: '2026-12-23T20:51:31.941966+00:00'
+  check-model-fallback: '2026-12-24T01:06:32.624859+00:00'
   check-tenets: '2026-12-23T15:45:08.962413+00:00'
   coalesce: '2026-12-23T22:55:32.772625+00:00'
   collect-chatgpt-review: '2026-12-23T03:58:42.623588+00:00'
@@ -129,11 +129,6 @@ recent_tasks:
   date: '2026-12-23'
   outcome: success
   kind: queue
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-23'
-  outcome: success
-  kind: queue
 - task: optimistic-review
   type: optimistic-review
   date: '2026-12-23'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-24'
   outcome: success
   kind: queue
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-24'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/curated-mind/
