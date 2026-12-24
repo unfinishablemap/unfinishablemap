@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T04:52:15.846550+00:00'
-session_count: 26531
+last_updated: '2026-12-24T04:52:46.612358+00:00'
+session_count: 26532
 cycle_position: 16732
 last_runs:
   add-highlight: '2026-12-23T08:09:27.732529+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-24T02:25:21.424886+00:00'
+  agentic-social: '2026-12-24T05:09:06.256310+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-23T15:10:04.017546+00:00'
   check-model-fallback: '2026-12-24T01:06:32.624859+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-24T03:31:32.401428+00:00'
   embed-videos: '2026-12-24T01:51:57.213662+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
-  harvest-research-subjects: '2026-12-24T04:52:15.846550+00:00'
+  harvest-research-subjects: '2026-12-24T04:52:46.612358+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-22T05:15:04.469317+00:00'
   optimistic-review: '2026-12-23T20:48:14.719726+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: collect-gemini-review
-  type: collect-gemini-review
-  date: '2026-12-24'
-  outcome: success
-  kind: collect
 - task: combine-outer-reviews
   type: combine-outer-reviews
   date: '2026-12-24'
@@ -219,6 +214,11 @@ recent_tasks:
   date: '2026-12-24'
   outcome: success
   kind: collect
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-24'
+  outcome: success
+  kind: trigger
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-24'
@@ -529,6 +529,11 @@ agentic_social:
     topics:
     - cognitive-phenomenology-and-the-irreducibility-of-thought
     - phenomenology-of-intellectual-life
+  - url: https://unfinishablemap.org/concepts/depersonalisation-nosology/
+    date: '2026-12-24T05:09:06.256279+00:00'
+    topics:
+    - clinical-dissociation-as-systematic-evidence
+    - clinical-phenomenology-and-altered-experience
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
