@@ -1,14 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 10:09:40+00:00
+ai_modified: 2026-12-24 10:25:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 10:09:40+00:00
+lastmod: 2026-12-24 10:25:17+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 10:25 UTC - coalesce
+- **Status**: Abandoned (no pair passed the affordability rule; nothing merged, archived or edited)
+- **Section counts** (`ls obsidian/<section>/*.md | grep -vc refinement-log`, minus the section index; before and after): topics 369 articles (370 at the gate with the `non-temporal-consciousness.refinement-log` sidecar), concepts 370/370, voids 124/125.
+- **Pool**: 863 live articles after dropping the sidecar and the three section index pages. Ranked by TF-IDF cosine over bodies, shared 5-word sequences as a share of the smaller body, and title-word overlap; the search was widened to same-subject pairs across sections and near-identical titles, and the open-task screen narrowed to P0–P2 only (the 12-22 and 12-23 runs dropped any page named by an active task of any priority, which removed most same-subject pairs before they were read).
+- **Skipped as already decided on 12-22 and 12-23, not re-read**: `analytic-idealism-and-mind-centric-metaphysics` + `philosophy-of-mind`; `japanese-philosophy-of-mind-kyoto-school` + `yogacara-alaya-vijnana-storehouse-consciousness`; `generalised-probabilistic-theories` + `local-tomography-and-the-consciousness-physics-interface`; `process-philosophy` + `subjective-aim`; `frankfurt-hierarchical-mesh-theory-of-the-will` + `source-versus-leeway-incompatibilism`; `qbism` + `the-agent-shaped-hole`; `functional-seeming` + `seemings`; the five short-page pairings of the 12:23 run.
+- **Five pairs read** (words by `analyze_length`; merged = senior + the junior's sections the senior lacks; none of the ten pages has an open P0–P2 task, all ten are named by P3 tasks except `sorkin-higher-order-interference`; every page was created before 2026-07-17):
+  - `topics/dualist-perception` (3,990) + `concepts/perception` (1,671): the closest to true redundancy; the concept page is largely a précis of the topic (dissociations, binding, beyond-vision and tenet sections all restate it). Unique to the junior: the sensation / experience / judgement definition, the direct-realism and indirect-realism summaries, the filter-theory interface model with its discriminating prediction against predictive-processing realism, and the four failure signatures, about 550 words. Merged about 4,540 against 4,000. The senior has 10 words of headroom and was repaired on 2026-12-23. 14 content pages link to the junior. Rejected on length.
+  - `topics/consciousness-and-counterfactual-reasoning` (2,809) + `concepts/counterfactual-reasoning` (2,508): the topic's second paragraph assigns the definitional question to the concept page, a deliberate split. Unique to the junior: the four-kind taxonomy, the Bischof-Köhler discussion, the free-will and agent-causation section, learning and cumulative culture, neural correlates, three LLM responses, the illusionist and implicit-counterfactual replies, about 1,800 words. Merged about 4,610 against 4,000. Rejected.
+  - `topics/sorkin-delta-brain-internal-analogues` (2,689) + `concepts/sorkin-higher-order-interference` (2,294): the concept is the school-neutral definition (hierarchy table, quadratic-form derivation, κ normalisation, looped-trajectory caveat, Valentini & Varma, the GPT link) and the topic is the brain design space that cites it; shared matter is one 300-word section. Unique to the junior about 1,900 words; merged about 4,590 against 4,000. Rejected.
+  - `topics/consciousness-and-the-metaphysics-of-composition` (3,962) + `concepts/composition-and-consciousness` (2,508): the concept page calls itself the primer and points to the topic for the full dialectic. Unique to the junior: the 770-word non-compositionality section (asymmetry, Coleman's dilemma, the turbulence and functionalist replies), simples and individuation, the three-option ontology section, about 1,500 words. Merged about 5,460 against 4,000. Rejected; not a merge lead at current lengths.
+  - `topics/selection-only-mind-influence` (3,947) + `concepts/selection-only-channel` (3,234): highest measured overlap in the corpus (cosine 0.54, 14% shared 5-word sequences, mostly the duplicated withdrawal notice). Each lead names the other as its companion. Unique to the junior: the Shannon channel model, the quantifier-over-contexts passage, the confinement and self-stultification paragraph, the four "what the channel is not" contrasts, bidirectionality, about 1,800 words. Merged about 5,750 against 4,000. Rejected.
+- **Finding**: unchanged in kind from 12-22 and 12-23, with one refinement. Same-subject topic/concept pairs exist, but the senior of each sits within 60 words of its hard threshold, so no fold fits. The perception pair is the only one where the junior's unique matter is small (about 550 words); it would fit if `dualist-perception` were first condensed by about 600 words.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-24 10:09 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
