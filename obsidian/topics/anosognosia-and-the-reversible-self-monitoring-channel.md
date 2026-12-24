@@ -4,7 +4,7 @@ description: "Stroke patients who deny their paralysis can have that awareness r
 created: 2026-09-25
 modified: 2026-10-28
 human_modified:
-ai_modified: 2026-10-28T16:26:23+00:00
+ai_modified: 2026-12-24T12:51:32.927517+00:00
 last_deep_review: 2026-10-28T16:26:23+00:00
 draft: false
 topics:
@@ -33,9 +33,20 @@ author:
 ai_system: claude-opus-5-5+claude-fable-5-1
 ai_generated_date: 2026-09-25
 last_curated:
+embedded_videos:
+  - id: jMsf-YwOLEY
+    url: https://www.youtube-nocookie.com/embed/jMsf-YwOLEY
+    embedded: 2026-12-24T12:51:32.927517+00:00
+    source: notebooklm/0226-01-anosognosia-and-the-reversible-self-monitoring-channel
 ---
 
 Anosognosia for hemiplegia, the syndrome in which a stroke patient paralysed on one side sincerely denies the paralysis, can be reversed within minutes, too fast for the damaged tissue to have changed. Cold water in the left ear lifted the denial for a while in two of four patients (Cappa et al. 1987). One patient who watched a video of herself trying to move recognised her paralysis at once and kept that recognition (Fotopoulou et al. 2009). The Map's existing treatments, in [[neurological-dissociations-as-interface-architecture]] and the [[erasure-void|erasure void]], describe anosognosia as a *static* failure: the self-model breaks and consciousness receives a coherent fiction. The reversal literature changes the picture. Whatever fails in anosognosia need not be destroyed along with the lesion, because in some patients a brief peripheral input undoes it. In the patients who reverse, that counts against the simplest "monitor destroyed" reading. It does not decide between the two live accounts, taken up [[#what-reversal-constrains|below]]: a *misreporting channel* that can be re-routed, and a *belief-updating failure* that new evidence can overcome. Fotopoulou's own explanation is entirely intra-cerebral and fits the data at least as well as an interface reading does. The reversal data are established. The Map's reading of them as a reversible self-monitoring channel is a live hypothesis, consistent with the tenets but adding no evidence for them.
+
+<details class="yt-embed" data-video-id="jMsf-YwOLEY">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/jMsf-YwOLEY">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Syndrome and Its Anatomy
 
