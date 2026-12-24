@@ -5,6 +5,17 @@ ai_modified: 2026-12-24T13:39:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 14:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/phenomenal-variation-within-a-species]] (secondary: [[topics/cognitive-phenomenology-and-the-irreducibility-of-thought]], [[concepts/phenomenology-vs-function-axis]])
+- **Original score**: n/a (targeted source-fidelity fix from `reviews/deep-review-2026-12-24-imagery-void.md`; curate review not run)
+- **Sources re-opened**: Lennon 2023 accepted manuscript (archived PhilArchive copy, full text): "aphantasics have some thoughts, aphantasic thoughts, that have no sensory reduction base" (count 2), "the existence of aphantasic thoughts shows that the sensory constraint on conscious thought is false" (count 1), "falsif" count 0. Crossref: book chapter, *Oxford Studies in Philosophy of Mind Volume 3*, pp. 131-155, OUP, 2023-07-07, DOI 10.1093/oso/9780198879466.003.0005. Kay, Keogh & Pearson 2024 (Europe PMC abstract only): "those with aphantasia had slower, but more accurate responses than controls"; "Control participants generally favoured using object-based mental rotation strategies, whereas those with aphantasia favoured analytic strategies"; "These results suggest that visual imagery is not crucial…". Crossref: *Consciousness and Cognition* 121, 103694.
+- **Changes**: (apex) Kay quotation replaced with the abstract's words, "feature-based" (not in the abstract) dropped, "favoured"/"generally favoured" restored; Lennon sentence now "argues that some aphantasic thoughts…", with his own words in the quotation marks. (topics) same two fixes; the Kay clause now carries the authors' "suggest" and no longer states in the Map's voice that "phenomenology and cognitive function come apart". (concepts) "some" restored, attribution as his argument, "falsifies" removed; the Kay conclusion at the imagery-void paragraph now quoted from "suggest". No reference entry changed: all three already give *Oxford Studies in Philosophy of Mind* Vol. 3 (none says *Erkenntnis*).
+- **Word counts** (`analyze_length`): apex 4,979 → 4,982 (hard 5,000); topics 2,908 → 2,918 (hard 4,000); concepts 3,151 → 3,160 (hard 3,500).
+- **Reasoning mode**: engagement with the finer-grain functionalist (apex) unchanged; Lennon is reported as an argument for non-sensory cognitive phenomenology, not as established.
+- **Further carriers found, not edited**: `concepts/cognitive-phenomenology` L168 ("…(Kay, Keogh & Pearson 2024), which Lennon (2023) reads as falsifying the sensory constraint": Lennon's manuscript does not cite Kay 2024; "rotation" and "Kay" each count 0 in the manuscript); `research/voids-imagery-void-2026-04-28` L66, L89, L220 (*Erkenntnis*).
+- **Published**: yes
+
 ## 2026-12-24 13:39 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
 - **Page**: [[concepts/naturalist-relationalism]] (https://unfinishablemap.org/concepts/naturalist-relationalism/)

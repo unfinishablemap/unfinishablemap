@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-08
-ai_modified: 2026-12-16 10:25:44+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-24 14:07:58+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 apex_last_synthesis: 2026-10-05 10:53:29+00:00
 apex_sources:
 - voids/imagery-void
@@ -57,7 +57,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-15 22:10:37+00:00
-lastmod: 2026-12-16 10:25:44+00:00
+lastmod: 2026-12-24 14:07:58+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -110,9 +110,9 @@ Four of the five divergence classes catalogued below instantiate this form direc
 
 The first class is what the post-2010 [aphantasia](/topics/aphantasia/) literature has documented. Roughly 1% of the human population is extreme-aphantasic — voluntary phenomenal imagery is absent — and roughly 3% is extreme-hyperphantasic, with the remainder spread across a continuous spectrum of reported vividness ([Zeman 2024](https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613\(24\)00034-2)). The observation is older than the name: Galton's 1880 imagery survey already found the spectrum, and the Würzburg School's "imageless thought" controversy ran the same dispute before behaviourism took the question off the table. Such variation can also sit unnoticed: as the [imagery-void](/voids/imagery-void/) records, voluntary olfactory imagery is weak, effortful, or absent for most people (Stevenson & Case 2005; Arshamian & Larsson 2014), a near-aphantasia nobody remarks on because nobody compares smell imagery across minds.
 
-The wedge sits in the [function-phenomenology face](/voids/imagery-void/#the-function-phenomenology-face) of the data. Kay, Keogh, and Pearson (2024) found that aphantasic individuals complete classical mental rotation tasks "slower but more accurately" than visualising controls, with both groups exhibiting the standard linear relation between angular disparity and response time. Aphantasics use analytic, feature-based strategies; controls use object-based mental rotation.
+The wedge sits in the [function-phenomenology face](/voids/imagery-void/#the-function-phenomenology-face) of the data. Kay, Keogh, and Pearson (2024) found that on classical mental rotation tasks aphantasic individuals gave "slower, but more accurate responses than controls", with both groups exhibiting the standard linear relation between angular disparity and response time. Aphantasics favoured analytic strategies; controls generally favoured object-based mental rotation.
 
-The phenomenology of imagery is reported by one cohort and denied by another, and the cognitive work it is conventionally said to support gets done in both. Lennon (2023) develops the formal point: aphantasic individuals have phenomenally conscious thoughts with "no sensory reduction base", which "falsifies the sensory constraint on conscious thought." The finer-grain functionalist replies that the two cohorts perform subtly different functional operations on the same task — the strategy difference is a function difference at the level multi-realizability tracks. The reply is principled, and it concedes that the *task-level* function is shared while phenomenology diverges: the question moves to grain, not away from the dissociation.
+The phenomenology of imagery is reported by one cohort and denied by another, and the cognitive work it is conventionally said to support gets done in both. Lennon (2023) argues that some aphantasic thoughts are phenomenally conscious yet have "no sensory reduction base", and hence that "the sensory constraint on conscious thought is false." The finer-grain functionalist replies that the two cohorts perform subtly different functional operations on the same task — the strategy difference is a function difference at the level multi-realizability tracks. The reply is principled, and it concedes that the *task-level* function is shared while phenomenology diverges: the question moves to grain, not away from the dissociation.
 
 ### Synaesthetic Extra Qualia
 
