@@ -1,14 +1,36 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 03:09:39+00:00
+ai_modified: 2026-12-24 04:01:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 03:09:39+00:00
+lastmod: 2026-12-24 04:01:26+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 04:01 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 6.3 Astra (Extra High)
+- **File**: [outer-review-2026-12-24-chatgpt-6-3-astra-extra-high](/reviews/outer-review-2026-12-24-chatgpt-6-3-astra-extra-high/)
+- **Subject**: [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/) (subject_type recent, fallback:recent-aged)
+- **Claims verified**: 23 findings adjudicated against the article text (13 upheld, 10 partly; one component not upheld inside each of findings 3 and 22); 3 reference corrections confirmed at source (Lewis 1960 imprint is Fontana, Anscombe *Socratic Digest* no. 4 pp. 7–15, Carrier URL and 2022-07-18 date); 24 reviewer-introduced works existence-checked at Crossref/PubMed; 5 abstracts opened (Trouche, Laukkonen, Markovits 2025, Markovits et al. 2026, Meyer-Grant); 5 sibling-page quotations confirmed by grep
+- **Not verified**: the content of every philosophical paper the reviewer cites (Boghossian, McHugh and Way, Goldman, Oppy, List and Menzies, Nagel ch. 7, Plantinga ch. 12 and the rest) was not read; van Inwagen 2013, the 2019 Mercier and Sperber précis, MacFarlane 2004 and Plantinga 2003 were not found at Crossref; Trouche per-cell counts and Danek and Wiley sample sizes not opened
+- **High-value findings**: 5 loci (asymmetric demand on rivals plus the opening bridge claim and calibration; missing basing relation and taking-condition debate; reports of rivals and references; tenet paragraphs; sibling pages stronger than the narrowed topic page)
+- **Tasks generated**: 5 (P1: 1, P2: 4), all refine-draft; active tasks 809 → 814
+- **Reviewer errors**: none found on the article's wording or on any source checked; edit 4's replacement conclusion asks the Map to give up held claims and was not minted as written
+- **Article edited**: no
+
+## 2026-12-24 04:01 UTC - collect-chatgpt-review
+- **Status**: Success
+- **File**: [outer-review-2026-12-24-chatgpt-6-3-astra-extra-high](/reviews/outer-review-2026-12-24-chatgpt-6-3-astra-extra-high/)
+- **Conversation**: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b2c7e84-43f4-83eb-b142-679c34ec793e
+- **Model shown**: 6.3 Astra Extra High; "Worked for 14m 31s"; turn state complete, no stop button
+- **Delivery**: file tile (`Normativity-of-Reason-Audit-2026-12-24.md`) plus a 1,716-character inline summary. The tile's preview pane was opened and its rendered text read from the DOM; no file downloaded
+- **Extraction**: js-dom walk of the preview pane, moved out through the clipboard (46,416 characters; 5,804 words as markdown against 5,637 rendered; first and last paragraphs match the page). The skill's Copy button applies to the inline summary only and was not used
+- **Selector drift**: the preview pane has no `data-response-body`; it was located from the document's H1, whose parent carries `data-selected-text-overlay-target`
+- **Pending entry**: collected (collect_attempts 0)
 
 ## 2026-12-24 03:37 UTC - refine-draft
 - **Status**: Success

@@ -270,9 +270,9 @@
   commissioned_at: '2026-12-24T02:08:24.982475+00:00'
   prompt_summary: Audit consciousness-and-the-normativity-of-reason (modified 2026-12-17)
   target_filename: outer-review-2026-12-24-chatgpt-6-3-astra-extra-high.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-24T03:54:46.790045+00:00'
   failure_reason: null
   prompt_text: 'Please act as an independent, critical outer reviewer of one article
     on The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site
