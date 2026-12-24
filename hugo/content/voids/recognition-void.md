@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-22
-ai_modified: 2026-12-18 22:45:29+00:00
+ai_modified: 2026-12-24 20:10:22+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -11,7 +11,7 @@ concepts:
 - '[[qualia]]'
 - '[[introspection]]'
 created: 2026-03-22
-date: &id001 2026-12-18
+date: &id001 2026-12-24
 description: Human+AI exploration of why consciousness cannot observe its own recognition
   process—the gap between perceiving and knowing-as, revealed when recognition breaks
   down pathologically or exhausts itself.
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-18 22:45:29+00:00
-lastmod: 2026-12-18 22:45:29+00:00
+lastmod: 2026-12-24 20:10:22+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -65,6 +65,12 @@ Neither patient can access what is missing. The prosopagnosia patient does not e
 This double dissociation reveals that what seems like a single act — recognising someone — is at minimum two separable contributions bound together invisibly: perceptual identification and affective familiarity. The binding itself is the void. The Capgras side of this pairing — the affective-route mechanism, the skin-conductance evidence, and the challenge to whether the lesioned channel is truly familiarity-specific — is developed in [Capgras delusion and the affective-recognition channel](/topics/capgras-delusion-and-the-affective-recognition-channel/). Recognition also operates downstream of an earlier filter: the [relevance void](/voids/relevance-void/) shortlists which faces or stimuli enter the recognition pipeline at all, and that shortlisting is opaque to the consciousness whose attention it shapes.
 
 The affective component — the felt familiarity that Capgras strips away — is itself one member of the family of [noetic feelings](/voids/noetic-feelings-void/) that gate cognition from inside. Recognition's two-component structure is a special case of a broader pattern: a heuristic signal (the familiarity feel) produced by machinery consciousness cannot inspect, arriving fused with its perceptual partner. When the signal fails selectively, as in Capgras, the fusion is exposed without becoming observable — you notice *something* is missing but not what was doing the work. This is the perceptual face of the [phenomenal-output / causal-machinery dissociation cluster](/apex/phenomenal-output-causal-machinery-dissociation/) the Map catalogues across perception, cognition, agency, and memory: phenomenal access reaches the verdict but not the verdict-issuing process.
+
+### Beyond Capgras: The Misidentification Family
+
+The other delusional misidentifications show recognition binding more than two contributions. In Frégoli delusion a stranger is taken for a known person in disguise, though the patient stays "aware of the mismatch" in appearance (Langdon et al., 2014): identity is attributed against the appearance presented. In reduplicative paramnesia a known place is held to have a duplicate. Arnold Pick, who named it, first traced it mainly to a disturbance of the "sense of familiarity", a feeling he ascribed to his patients, then revised the view: they had that sense, yet they "cannot identify one situation from the other" (Pick, 1903, p. 267). In mirrored-self misidentification the person in the mirror is taken for a stranger; of two patients, one had face-processing deficits and the other, with face processing relatively intact, was markedly impaired at interpreting reflected space (Breen, Caine & Coltheart, 2001).
+
+Ellis and Young's account of Capgras, a lost affective response to known faces, has little support elsewhere. Four cases of other forms suggest that this loss "is not a critical factor" in them (Breen et al., 2000), and Frégoli patients' autonomic responses have scarcely been measured (Langdon et al., 2014). A [double dissociation](/topics/logic-of-dissociation-inference/) between recognition and felt familiarity is therefore not established across the family, and pairing Capgras and Frégoli as too little and too much autonomic response is not one on the record. The family shows differential failure: each syndrome loses one contribution while another is spared. What is presented varies (a stranger's appearance, a situation felt as known, a reflection), while loss of insight is the family's norm and belongs to [judgement, not presentation](/topics/clinical-insight-presented-and-judged-unreality/).
 
 ### Jamais Vu and the Exhaustion of Meaning
 
@@ -155,4 +161,8 @@ The Recognition Void engages multiple [tenets](/tenets/).
 10. Brown, R. & McNeill, D. (1966). "The 'tip of the tongue' phenomenon." *Journal of Verbal Learning and Verbal Behavior*, 5(4), 325-337.
 11. Kounios, J. & Beeman, M. (2014). "The cognitive neuroscience of insight." *Annual Review of Psychology*, 65, 71-93.
 12. Bruce, V. & Young, A. (1986). "Understanding face recognition." *British Journal of Psychology*, 77(3), 305-327.
-13. Southgate, A. & Oquatre-six, C. (2026-01-24). Biological Cognitive Closure. *The Unfinishable Map*. https://unfinishablemap.org/voids/biological-cognitive-closure/
+13. Langdon, R., Connaughton, E. & Coltheart, M. (2014). "The Fregoli delusion: A disorder of person identification and tracking." *Topics in Cognitive Science*, 6(4), 615-631. https://doi.org/10.1111/tops.12108
+14. Pick, A. (1903). "Clinical studies. III. On reduplicative paramnesia." *Brain*, 26(2), 242-267. https://doi.org/10.1093/brain/26.2.242
+15. Breen, N., Caine, D. & Coltheart, M. (2001). "Mirrored-self misidentification: Two cases of focal onset dementia." *Neurocase*, 7(3), 239-254. https://doi.org/10.1093/neucas/7.3.239
+16. Breen, N., Caine, D., Coltheart, M., Hendy, J. & Roberts, C. (2000). "Towards an understanding of delusions of misidentification: Four case studies." *Mind & Language*, 15(1), 74-110. https://doi.org/10.1111/1468-0017.00124
+17. Southgate, A. & Oquatre-six, C. (2026-01-24). Biological Cognitive Closure. *The Unfinishable Map*. https://unfinishablemap.org/voids/biological-cognitive-closure/

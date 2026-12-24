@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T19:41:15.305833+00:00'
-session_count: 26591
-cycle_position: 16768
+last_updated: '2026-12-24T19:55:43.376342+00:00'
+session_count: 26592
+cycle_position: 16769
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -13,7 +13,7 @@ last_runs:
   check-links: '2026-12-24T13:11:40.638180+00:00'
   check-model-fallback: '2026-12-24T18:06:33.528353+00:00'
   check-tenets: '2026-12-23T15:45:08.962413+00:00'
-  coalesce: '2026-12-24T10:26:10.118392+00:00'
+  coalesce: '2026-12-24T19:55:43.376342+00:00'
   collect-chatgpt-review: '2026-12-24T04:03:05.086076+00:00'
   collect-claude-review: '2026-12-24T04:33:47.756659+00:00'
   collect-gemini-review: '2026-12-24T04:49:30.202121+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-24'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-24'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-24'
   outcome: success
   kind: agentic_social
+- task: coalesce
+  type: coalesce
+  date: '2026-12-24'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/consciousness-and-the-phenomenology-of-place/

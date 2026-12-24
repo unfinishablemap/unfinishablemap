@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-31
-ai_modified: 2026-10-31 01:00:24+00:00
+ai_modified: 2026-12-24 20:10:22+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts:
@@ -16,7 +16,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: null
-lastmod: 2026-10-31 01:00:24+00:00
+lastmod: 2026-12-24 20:10:22+00:00
 modified: *id001
 recommended_action: fold
 related_articles:
@@ -163,6 +163,8 @@ The family confirms the clinical-insight article's scope rule. Insight loss, the
 - **Hyperfamiliarity for faces**: Vuilleumier et al. (2003), case report. Not an originator claim.
 
 ## Recommended Fold {#fold}
+
+[Folded 2026-12-24 into voids/recognition-void; adaptations: "components" became "contributions"; every "familiarity" tagged by sense (Pick's ascribed feeling; autonomic response for the Capgras/Frégoli pairing); a plain statement added that a double dissociation between recognition and felt familiarity is not established across the family (the dissociation-logic link moved onto it); connectives tightened and the first Langdon cite shortened to "et al." to end at 2,949 words; the closing "each patient's explanation" sentence replaced by the presented/judged sentence (insight loss is the family's norm and belongs to judgement); "mainly" restored to Pick's earlier view; references landed as 13-16 with the self-citation at 17, Pick without the section-page gloss.]
 
 **Host**: `voids/recognition-void`. **Insertion point**: a new `###` subsection after the paragraph ending "...phenomenal access reaches the verdict but not the verdict-issuing process." (currently L63), immediately before `### Jamais Vu and the Exhaustion of Meaning` (L65). **References**: insert as items 12–15 and renumber the Southgate self-citation from 12 to 16. On the scratch copy they were appended as 13–16 with Southgate at 17, measuring the same.
 **Measured** (scratch copy, `analyze_length`): 2,478 → 2,821 (+343), leaving 178 words of headroom under the `>=` 3,000 gate.

@@ -5,6 +5,13 @@ ai_modified: 2026-12-24T19:55:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 20:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [[recognition-void]]
+- **Original score**: not scored (targeted fold from a research note)
+- **Changes**: Folded the delusional-misidentification family (Frégoli, reduplicative paramnesia, mirrored-self) into a new subsection "Beyond Capgras: The Misidentification Family" after the Capgras-prosopagnosia subsection. States plainly that a recognition / felt-familiarity double dissociation is not established across the family; each "familiarity" tagged by sense; insight loss placed on the judged side. Four quotations re-verified today (Langdon 2014 full text via Wayback Wiley PDF; Pick 1903 p. 267 from archive.org page image; Breen et al. 2000 Crossref-deposited abstract; Breen, Caine & Coltheart 2001 PubMed abstract, paraphrased). Four references added (13-16). Length 2,589 to 2,949 (analyze_length; ceiling 2,950, voids hard gate 3,000). Follow-ups reported to the driver, none minted. No named-opponent engagement; Relation to Site Perspective untouched. Research note marked folded.
+- **Published**: yes
+
 ## 2026-12-24 19:55 UTC - coalesce
 - **Status**: Abandoned (no pair passed the affordability rule; nothing merged, archived or edited)
 - **Section counts** (`count_section_files`, before and after): topics 370/370 (369 articles plus the `non-temporal-consciousness.refinement-log` sidecar), concepts 370/370, voids 124/125, positions 29, apex 45.
