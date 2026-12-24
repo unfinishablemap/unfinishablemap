@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 15:48 UTC - pessimistic-review
+- **Status**: Success (reports only; no article, research note or todo edited; nothing minted)
+- **Content reviewed**: [naturalist-relationalism](/concepts/naturalist-relationalism/) and [subjective-aim](/concepts/subjective-aim/), driver-selected after today's social runs flagged unchecked sources. Lens: source fidelity at the primary text.
+- **Verified sound**: all three Phillips 2016 quotations (published *Philosophical Topics* PDF); "nothing, nothing, nothing, bare nothingness" (*Process and Reality*, 1929 p. 254 = corrected ed. p. 167) and "root sense of a 'cutting off'" (1929 p. 68 = p. 43); "initial subjective aim" and its "modification" are Whitehead's words; "Heisenberg choice"/"Dirac choice" are Stapp's coinage (1999); Logue & Raleigh 2025 exists as cited; Martina 2024 read in full, closing the 10-05 remaining item.
+- **Defects (priority list of four)**: (1) `naturalist-relationalism` L35 credits the two-thesis separation to "Logue, French"; it is Locatelli's (*Topoi* 43(1)), who names Beck and Steenhagen; the research note filed her paper under Logue. (2) `subjective-aim` L66 "is debated" has no source; Stapp states the phase mapping himself and says he selected from Whitehead what fits, so "convergence" is by construction. (3) `subjective-aim` L72 asserts Whitehead's reformed subjectivist principle in the Map's voice after disclaiming panpsychism at L38. (4) `naturalist-relationalism` L99 "locates nothing at all" on the subject's side is contradicted by Martina, the page's own source.
+- **Also flagged**: Tenet 5 used one-sidedly at `subjective-aim` L100; L94 "independent reasoning" overstated.
+- **Not verified**: 1978 pagination directly, Brewer 2011 directly, Stapp 1979, *Mindful Universe* body (Springer 503).
+- **Output**: [pessimistic-2026-12-24b-social-flagged-sources](/reviews/pessimistic-2026-12-24b-social-flagged-sources/)
+
 ## 2026-12-24 15:23 UTC - refine-draft
 - **Status**: Success
 - **File**: [cross-modal-capability-division](/apex/cross-modal-capability-division/) (secondary: [dualist-perception](/topics/dualist-perception/))
