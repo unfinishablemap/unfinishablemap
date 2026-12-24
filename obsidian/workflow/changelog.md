@@ -4,6 +4,13 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-24T15:09:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 15:23 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/cross-modal-capability-division]] (secondary: [[topics/dualist-perception]])
+- **Original score**: n/a (targeted carry of deep-review 2026-10-30 finding 1 from the thermal article; curate review not run)
+- **Changes**: Removed the single-route thermal claim from both pages. Apex L86: "carried by a single lamina I pathway to the insula" replaced by the rat-scoped parallel-route fact (thermoregulatory signal via the lateral parabrachial nucleus, parallel to the spinothalamocortical route mediating temperature perception), cited author-year through a link to the thermal article, which holds the reference entry (no entry added here: the page sits at 4,998 against the 5,000 gate). The gradient inference was regraded from "genuinely both at once" to "both at its receptors". Funded inside the paragraph; 4,998 before and after. Topics L154: "through a single pathway" became "from one receptor sheet" (3,990 before and after); the rat qualifier was not carried there because the page cites no source for it and has no budget. Source re-read: Nakamura & Morrison 2008 abstract (Europe PMC) and Crossref metadata.
+- **Published**: yes
 ## 2026-12-24 15:09 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
 - **Page**: [[concepts/subjective-aim]] (https://unfinishablemap.org/concepts/subjective-aim/)

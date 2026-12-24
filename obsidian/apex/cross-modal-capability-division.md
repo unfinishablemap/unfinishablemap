@@ -4,7 +4,7 @@ description: "Across the distance senses the brain-side machinery is modality-sp
 created: 2026-06-20
 modified: 2026-12-21
 human_modified:
-ai_modified: 2026-12-23T21:38:52+00:00
+ai_modified: 2026-12-24T15:22:55+00:00
 draft: false
 topics:
   - "[[dualist-perception]]"
@@ -83,7 +83,7 @@ The asymmetry has so far been read off five exteroceptive and proprioceptive sen
 
 The sharpened statement is: the asymmetry—modality-specific brain machinery, a supramodal access signature the Map reads as mind-side—holds for the distance and proprioceptive senses; interoception inverts it, the brain side converging and the mind side becoming affect-and-ownership. The recurrence claim was never universal, and saying so precisely is stronger than asserting it everywhere. Interoception is the revealing exception marking the regularity's edge, and the structural finding is the more honest for carrying its own scope condition.
 
-The outward/inward partition this scope condition rests on is itself not a clean line. [[thermal-consciousness-and-the-interface|Thermoception]] is the boundary case: skin thermoreceptors report at once the temperature of the world (exteroceptive) and the body's own thermoregulatory state (interoceptive), carried by a single lamina I pathway to the insula (Crucianelli & Ehrsson, 2023; Craig, 2002). A modality genuinely both at once straddles the middle of the outward/inward axis rather than falling on either end, so the asymmetry runs as a gradient—exteroceptive at one pole, interoception-inverted at the other, thermal on the line. Per the [[common-cause-null|common-cause null]] this straddling eighth source does not strengthen the asymmetry claim, only locate its edge.
+The outward/inward partition this scope condition rests on is not a clean line. [[thermal-consciousness-and-the-interface|Thermoception]] is the boundary case: skin thermoreceptors report both the world's temperature (exteroceptive) and the body's thermoregulatory state (interoceptive; Crucianelli & Ehrsson, 2023; Craig, 2002), though in the rat the thermoregulatory signal ascends via the lateral parabrachial nucleus, parallel to the spinothalamocortical route mediating temperature perception ([[thermal-consciousness-and-the-interface|Nakamura & Morrison, 2008]]). Being both at its receptors, the modality straddles the partition, so the asymmetry runs as a gradient—exteroceptive at one pole, interoception-inverted at the other, thermal on the line. Per the [[common-cause-null|common-cause null]] this eighth source does not strengthen the asymmetry claim, only locate its edge.
 
 This inward inversion is, by the Map's [[evidential-status-discipline|evidential-status discipline]], no more probative than the supramodal signature it parallels. A shared allostatic-interoceptive system is exactly what a physicalist expects if the body needs coordinated homeostatic control, and interoceptive inference predicts the affective, self-constituting character of visceral experience with no non-physical remainder. The convergent substrate and the predictive construction are what *both* pictures expect, and the mind-side reframing favours only *some* self-constituting account, of which the leading one is physicalist. And because interoception converges within one shared system, that system is a common cause of what its channels share: on the [[common-cause-null|common-cause null]] the interoceptive evidence is one datum about the inward limit, not a stack of independent confirmations of the interface.
 
