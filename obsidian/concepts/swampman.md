@@ -2,10 +2,10 @@
 title: "Swampman"
 description: "A human-AI study of Davidson's Swampman as the case where teleosemantics and phenomenal intentionality predict opposite things, and where the Map's hybrid gives a split verdict."
 created: 2026-09-28
-modified: 2026-10-11
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-10-11T12:46:52+00:00
-last_deep_review: 2026-09-28T15:32:23+00:00
+ai_modified: 2026-12-24T03:28:46+00:00
+last_deep_review: 2026-12-24T03:28:46+00:00
 draft: false
 topics:
   - "[[the-naturalisation-failure-for-content]]"
@@ -19,7 +19,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5-1
+ai_system: claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-09-28
 last_curated:
 ---
@@ -38,7 +38,7 @@ Ruth Millikan had published a near-identical case three years earlier, with an e
 
 On [[teleosemantics]], a state has content in virtue of the biological proper function of the mechanisms that produce or consume it, and proper function is fixed by selection history. Swampman's mechanisms have no selection history, so they have no proper functions, so his states have no content. The objection is that a creature indistinguishable from you in every physical and behavioural respect surely thinks. Teleosemanticists answer in two main ways.
 
-**Bite the bullet.** Millikan's "On Swampkinds" (1996) accepts the entailment and argues the intuition against it has no standing. Because nothing about Swampman's brain specifies "whether he uses his brain correctly or incorrectly," she suggests, "he thinks neither truly nor falsely, indeed, that he thinks not at all. An organ is not an eye if it focuses light for the purpose of warming the ova, or worse, for no purpose at all. Similarly, an activity is not thinking if it exists for no purpose at all." Her broader argument is that Swampman and Davidson do not belong to the same *real* kind: what makes humans members of one kind is historical and reproductive, not shared inner structure, so a head arranged like Davidson's does not put Swampman in the kind whose members think. Karen Neander's companion paper, "Swampman Meets Swampcow" (1996), runs parallel; Millikan reports her as objecting "that it is not in our province as philosophers to meddle with the biologist's definition of a species, a definition that clearly excludes Swampman from the species Homo sapiens." Both treat "intentionality" as chemistry treats "water": a kind whose real nature turned out to be historical, so the intuition that Swampman thinks is like the intuition that water needn't be H₂O. The analogy cannot carry the premise the kind argument needs, that "thinker" is individuated as species are, by lineage, rather than as chemical kinds are, by present structure: H₂O is structure, not history.
+**Bite the bullet.** Millikan's "On Swampkinds" (1996) accepts the entailment and argues the intuition against it has no standing. Because nothing about Swampman's brain specifies "whether he uses his brain correctly or incorrectly," she suggests, "he thinks neither truly nor falsely, indeed, that he thinks not at all. An organ is not an eye if it focuses light for the purpose of warming the ova, or worse, for no purpose at all. Similarly, an activity is not thinking if it exists for no purpose at all." Her broader argument is that Swampman falls outside the *real* kind *Homo sapiens*: what makes humans members of one kind is historical and reproductive, not shared inner structure, so a head arranged like Davidson's does not put Swampman in the kind whose members think. Karen Neander's companion paper, "Swampman Meets Swampcow" (1996), runs parallel; Millikan reports her as objecting "that it is not in our province as philosophers to meddle with the biologist's definition of a species, a definition that clearly excludes Swampman from the species Homo sapiens." Both treat "intentionality" as chemistry treats "water": a kind whose real nature turned out to be historical, so the intuition that Swampman thinks is like the intuition that water needn't be H₂O. The analogy cannot carry the premise the kind argument needs, that "thinker" is individuated as species are, by lineage, rather than as water is, which Millikan counts among kinds "whose unity does rest on inner constitution."
 
 **Actual-world reduction.** David Papineau's "The Status of Teleosemantics, or How to Stop Worrying about Swampman" (2001) gives the fullest concession-and-reframe. He reports being "originally roused from my slumbers" by a graduate student, Eilert Sundt-Ohlsen, who pressed the ethical consequence: if Swamppeople have no mentality, "it would be all right to kill Swamppeople and eat them as meat." Louise Antony's "Equal Rights for Swamp-persons" had already put the question in print, in the same 1996 *Mind & Language* forum. Papineau grants that "if we did come across a Swampman, it would clearly be wrong to kill it for meat," and that simply overriding the intuition, a line "repeated many times, including by me," is "insufficiently nuanced."
 

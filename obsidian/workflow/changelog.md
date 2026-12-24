@@ -6,6 +6,18 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 ---
 
 
+## 2026-12-24 03:29 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/swampman]]
+- **Word count**: 3493 → 3493 (+0; hard threshold 3500)
+- **Critical issues addressed**: 2 (Millikan misreported as denying that Swampman and Davidson share a real kind, where "On Swampkinds" says they do and excludes Swampman from *Homo sapiens*; the Map's "H₂O is structure, not history" reply restated a distinction Millikan herself draws, now quoted to her)
+- **Medium issues addressed**: 0 (four reported: Antony 1996 claim uncertified; water analogy certified at SEP level only; Papineau quotation order; P-AC2 "leans")
+- **Enhancements made**: 1
+- **Engagement modes**: Millikan/Neander Mixed; Papineau 2001 Mode Two; Dretske Mixed (unchanged)
+- **Not obtained**: Dretske 1996, Tye 1998, Antony 1996, Neander 1996, Davidson 1987 primary, Millikan 1984 book
+- **Output**: [[reviews/deep-review-2026-12-24-swampman]]
+
+
 ## 2026-12-24 03:09 UTC - commission-claude-review
 - **Status**: Success (commissioned; collection pending)
 - **Subject**: Audit consciousness-and-the-normativity-of-reason (`topics/consciousness-and-the-normativity-of-reason.md`, subject_type `recent`), reused from the 02:08 UTC ChatGPT commission (`reuse:pending-reviews:outer-review-2026-12-24-chatgpt-6-3-astra-extra-high.md`). No `outer-todo.md` change.
