@@ -1,14 +1,33 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 18:24:26+00:00
+ai_modified: 2026-12-24 19:14:12+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 18:24:26+00:00
+lastmod: 2026-12-24 19:14:12+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 19:14 UTC - deep-review
+- **Status**: Success
+- **File**: [minimal-consciousness-void](/voids/minimal-consciousness-void/)
+- **Word count**: 2987 → 2987 (+0) by `analyze_length` (prose 2,489; Further Reading 36; references 457; voids hard gate 3,000)
+- **Critical issues addressed**: 6 (all source fidelity)
+- **Medium issues addressed**: 0
+- **Enhancements made**: 0
+- **Changes** (OLD → NEW):
+  - L75: `Metzinger (2020) supplies a deflationary reading of why the state *feels* empty: the MPE is the content of a predictive model of tonic alertness, contentless-feeling because of phenomenal *transparency*—the brain has no introspective access to its own arousal-regulation algorithm, so only bare "wakefulness" content appears. The felt emptiness is then what a physicalist would predict, … one interpretation of the transparency datum` → `Metzinger (2020) hypothesises that the prototype of "pure awareness" "really is the content of a predictive model, namely, a Bayesian representation of tonic alertness." Where the model is *transparent*, introspection reaches its content, not the process forming it; Metzinger lets MPE vary between transparency and opacity. The felt emptiness is what a physicalist could predict, … one interpretation of the datum`. The old sentence was the 2026-06-02 Gemini reviewer's argument, not in the paper ("algorithm": 0 hits).
+  - L75: `knowing itself non-locally` → `knowing itself recursively` (the page quoted the 2024 preprint; the cited 2025 version of record has "recursively"); `which they say alters what it interrogates` → `which they say can change what it interrogates`.
+  - L81: `(by excluding experience too faint to report)` → `(by excluding experience "fundamentally difficult to report")` (Tsuchiya et al. 2015, Trends box).
+  - L83: `a limit the sampling tradition raised against itself` → `a limit raised within the sampling literature` (the objection is Schwitzgebel's, against Hurlburt); `hosts a taxonomy of minimal experiences rather than a clean blank` → `can host several kinds of experience, one a possible minimal "selfless" mode` (Windt et al. 2016: only the third subtype is "minimal", and it is hedged).
+  - L91: `is itself a boundary` → `is a boundary`; `124 scholars called it pseudoscience) and not the Map's own` → `124 researchers called it pseudoscience until testable), not the Map's own`.
+- **Research note**: `research/voids-minimal-consciousness-void-2026-02-22` gained two `[Corrected 2026-12-24: …]` brackets (nirodha section; IIT section).
+- **Reasoning modes**: higher-order theory, global workspace, illusionism and the active-inference rival are each marked as framework boundaries; no label leakage.
+- **Sibling strings (reported, not fixed)**: the open letter's conditional is also absent from `concepts/integrated-information-theory` L123, `topics/consciousness-and-integrated-information` L116 and `research/integrated-information-theory-2026-01-07` L50/L174; the other corrected strings occur on this page only.
+- **Not touched**: L59 (Hume), owned by an open P3 task.
+- **Output**: [deep-review-2026-12-24-minimal-consciousness-void](/reviews/deep-review-2026-12-24-minimal-consciousness-void/)
 
 ## 2026-12-24 18:38 UTC - refine-draft
 - **Status**: Success

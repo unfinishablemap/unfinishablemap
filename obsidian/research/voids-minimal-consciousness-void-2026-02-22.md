@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Minimal Consciousness Void"
 created: 2026-02-22
-modified: 2026-11-20
+modified: 2026-12-24
 human_modified: null
-ai_modified: 2026-11-20T13:10:01+00:00
+ai_modified: 2026-12-24T19:13:11+00:00
 draft: false
 target_section: voids
 topics:
@@ -22,7 +22,7 @@ related_articles:
   - "[[phenomenology-of-the-edge]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-02-22
 last_curated: null
 ---
@@ -82,6 +82,7 @@ Consciousness cannot investigate its own lower bound. The simplest possible cons
   - IIT sets no minimal threshold of Φ required for consciousness
   - Any system with non-zero maximum of irreducible integrated information has some degree of consciousness
   - Even a photodiode (sensor + memory element) has "a modicum of experience"
+  - [Corrected 2026-12-24: the quoted words are not from the IEP entry or from Tononi 2004, the only IIT paper in this note's Citations. They are from Tononi & Koch 2015 (*Phil. Trans. R. Soc. B* 370: 20140167): "even circuits as simple as a 'photodiode' made up of a sensor and a memory element can have a modicum of experience". Tononi 2004 says of a bare photodiode that "presumably it does not consciously 'see' light and dark".]
   - This implies consciousness exists on a continuum with no natural lower bound—the minimum is always lower than expected
   - IIT remains controversial; characterised as unfalsifiable by some scholars (2023, 2025)
 - **Tenet alignment**: Challenges Occam's Razor—the simplest mathematical framework for consciousness (phi > 0) leads to radical panpsychism, suggesting that simplicity assumptions generate problems rather than solving them
@@ -96,6 +97,7 @@ Consciousness cannot investigate its own lower bound. The simplest possible cons
   - Distinct from sleep: practitioners are completely impervious to external stimulation
   - Emergence produces profound clarity, openness, and insight
   - EEG research provides evidence for voluntary modulation of consciousness states
+  - [Corrected 2026-12-24: read against the publisher-layout copy of Laukkonen et al. 2023 (VU Research Portal), the paper's gloss is "cessation of feeling and perception", not "cessation of thought and feeling"; the "gap"/"cut" sentence is about brief nirodha events, which the paper separates from nirodha samāpatti; and the sleep contrast is hedged at source: extended cessation "is thought to be different from sleep because practitioners are said to be completely impervious to external stimulation". The EEG evidence the paper reports is preliminary, from two experiments then "in preparation for publication", each on one adept, which the authors say "cannot yet be used to draw strong conclusions".]
 - **Tenet alignment**: Relevant to Bidirectional Interaction—if consciousness can voluntarily approach its own cessation, this suggests consciousness has causal power over the physical processes that sustain it
 
 ### Thomas Nagel — Subjective Character of Experience

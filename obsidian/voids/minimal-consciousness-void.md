@@ -2,9 +2,9 @@
 title: "The Minimal Consciousness Void"
 description: "Human+AI exploration of why concurrent first-person introspection cannot reach the lower bound of consciousness by looking—on the Map's premise that each act of looking enriches the experience it examines."
 created: 2026-02-25
-modified: 2026-11-18
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-11-18T10:38:07+00:00
+ai_modified: 2026-12-24T19:13:11+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -34,7 +34,7 @@ author:
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-02-25
 last_curated:
-last_deep_review: 2026-07-19T07:04:23+00:00
+last_deep_review: 2026-12-24T19:13:11+00:00
 embedded_videos:
   - id: i44Qe10KTHk
     url: https://www.youtube-nocookie.com/embed/i44Qe10KTHk
@@ -72,15 +72,15 @@ What advanced meditators call "contentless" awareness they also describe, under 
 
 This does not mean the meditators are wrong. They may be reporting the lowest floor the observing mind can reach. But on the enrichment premise this floor lies above the actual minimum, the two separated by the cost of observation. The companion question—whether such contentless awareness persists into genuine unconsciousness or merely seems contentless to a reporting mind—is taken up in [[contentless-awareness-evidence|contentless awareness and the evidence question]].
 
-Two caveats apply. First, the convergence is partly non-independent: the survey's respondents were new, but its 92 items came from the literature and practitioner pilot studies, so the phenomenological "floor" and the questionnaire "profile" share one report-tradition's framing and are not independent lines. Second, Metzinger (2020) supplies a deflationary reading of why the state *feels* empty: the MPE is the content of a predictive model of tonic alertness, contentless-feeling because of phenomenal *transparency*—the brain has no introspective access to its own arousal-regulation algorithm, so only bare "wakefulness" content appears. The felt emptiness is then what a physicalist would predict, and the void's "occluded/irreducible" gloss is one interpretation of the transparency datum—consistent with it, not licensed by it. On Laukkonen, Friston and Chandaria's (2025) active-inference theory, reflexive self-knowing ("epistemic depth") is proposed as necessary for consciousness and minimal awareness is "a highly simplified (nearly contentless) world model knowing itself non-locally," so the meditators' floor would be the minimum, nothing conscious beneath it. That denies the void's [[#deflationary-alternatives|existence premise]], the enrichment premise only partly—the authors distinguish this reflexivity from introspection, which they say alters what it interrogates—and the Map does not refute it here: past its own premises lies a framework boundary.
+Two caveats apply. First, the convergence is partly non-independent: the survey's respondents were new, but its 92 items came from the literature and practitioner pilot studies, so the phenomenological "floor" and the questionnaire "profile" share one report-tradition's framing and are not independent lines. Second, Metzinger (2020) hypothesises that the prototype of "pure awareness" "really is the content of a predictive model, namely, a Bayesian representation of tonic alertness." Where the model is *transparent*, introspection reaches its content, not the process forming it; Metzinger lets MPE vary between transparency and opacity. The felt emptiness is what a physicalist could predict, and the void's "occluded/irreducible" gloss is one interpretation of the datum—consistent with it, not licensed by it. On Laukkonen, Friston and Chandaria's (2025) active-inference theory, reflexive self-knowing ("epistemic depth") is proposed as necessary for consciousness and minimal awareness is "a highly simplified (nearly contentless) world model knowing itself recursively," so the meditators' floor would be the minimum, nothing conscious beneath it. That denies the void's [[#deflationary-alternatives|existence premise]], the enrichment premise only partly—the authors distinguish this reflexivity from introspection, which they say can change what it interrogates—and the Map does not refute it here: past its own premises lies a framework boundary.
 
 ## Direct vs Indirect Access
 
 The enrichment problem blocks one route to the minimum, not all of them. It blocks *concurrent first-person introspection*: on the premise, a mind cannot attend to its own minimal state in real time without enriching it. But several indirect routes sidestep concurrent introspection, and taking them seriously is what downgrades the void from "unexplorable" to "partially probe-able / contested."
 
-No-report paradigms decouple the neural correlates of consciousness from the act of reporting. Tsuchiya, Wilke, Frässle and Lamme (2015) argue that requiring a behavioural report both overestimates those correlates (by including the machinery of report) and underestimates them (by excluding experience too faint to report). Inferring a conscious state from physiological markers rather than introspective access probes states below the report threshold—where the void's minimum would lie—without the observer enriching the target.
+No-report paradigms decouple the neural correlates of consciousness from the act of reporting. Tsuchiya, Wilke, Frässle and Lamme (2015) argue that requiring a behavioural report both overestimates those correlates (by including the machinery of report) and underestimates them (by excluding experience "fundamentally difficult to report"). Inferring a conscious state from physiological markers rather than introspective access probes states below the report threshold—where the void's minimum would lie—without the observer enriching the target.
 
-Retrospective and third-person routes add further oblique purchase. [[concepts/descriptive-experience-sampling|Descriptive Experience Sampling]] (Hurlburt and Akhter 2006) interrogates experience shortly *after* a sampling beep, trading concurrent contamination for memory's reconstructive cost—a different limit. Its reach into the faint end is bounded: the beep recruits report, and report plausibly reaches only attended experience, a limit the sampling tradition raised against itself. Windt, Nielsen and Thompson (2016) argue that "dreamless" [[sleep-consciousness-void|sleep]] hosts a taxonomy of minimal experiences rather than a clean blank, direct pressure on the assumption that the faint end is unreachable. Third-person cessation-EEG (discussed below) seeks neural signatures of the edge from outside the experiencing system entirely.
+Retrospective and third-person routes add further oblique purchase. [[concepts/descriptive-experience-sampling|Descriptive Experience Sampling]] (Hurlburt and Akhter 2006) interrogates experience shortly *after* a sampling beep, trading concurrent contamination for memory's reconstructive cost—a different limit. Its reach into the faint end is bounded: the beep recruits report, and report plausibly reaches only attended experience, a limit raised within the sampling literature. Windt, Nielsen and Thompson (2016) argue that "dreamless" [[sleep-consciousness-void|sleep]] can host several kinds of experience, one a possible minimal "selfless" mode, direct pressure on the assumption that the faint end is unreachable. Third-person cessation-EEG (discussed below) seeks neural signatures of the edge from outside the experiencing system entirely.
 
 Each route constrains the minimal state rather than establishing it. The void's conditional epistemic limit survives—the *direct concurrent* minimum stays out of reach. What does not survive is the claim that the minimum is wholly beyond inquiry.
 
@@ -88,7 +88,7 @@ Each route constrains the minimal state rather than establishing it. The void's 
 
 Integrated Information Theory (IIT) approaches the lower bound mathematically. On IIT, a system forming a maximum of integrated information (Φ) is conscious to that degree, however simple. In Tononi (2004) a bare photodiode discriminates but presumably does not see; Tononi and Koch (2015) hold that one "made up of a sensor and a memory element can have a modicum of experience."
 
-The criterion (Φ > 0) is itself a boundary—zero Φ, no experience—so IIT denies only that size or complexity sets the floor; above zero, experience grades continuously. IIT is one graded model, contested (a 2023 open letter from 124 scholars called it pseudoscience) and not the Map's own. The void does not depend on it: on any graded view, a determinate boundary can lie below degrees too faint to examine.
+The criterion (Φ > 0) is a boundary—zero Φ, no experience—so IIT denies only that size or complexity sets the floor; above zero, experience grades continuously. IIT is one graded model, contested (a 2023 open letter from 124 researchers called it pseudoscience until testable), not the Map's own. The void does not depend on it: on any graded view, a determinate boundary can lie below degrees too faint to examine.
 
 A further complication: "minimal" may not be one dimension. On the multidimensional reading of global states (Bayne et al. 2016; Birch et al. 2020)—a live, contested framing, not a settled result—the void does not dissolve but multiplies: not one lower edge but several, each resisting a clean threshold. [[minimal-consciousness]] develops the plural framing.
 
