@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T06:20:29+00:00
+ai_modified: 2026-12-24T06:43:28+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 06:43 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-the-normativity-of-reason]]
+- **Task**: "has no basing relation and no taking-condition debate" (outer reviews 2026-12-24, synthesis rows 4–6)
+- **Original score**: not scored (targeted outer-review fix; `curate.py review` not run)
+- **Length**: 3,904 → 3,944 by `analyze_length` (+40, the task's allocation; two reference entries included)
+- **Changes**: (1) "Two Senses of Because": the two examples marked as the Map's; the paragraph asking whether the causal and evidential relations "can be identified" replaced by the three questions (support, possession, basing), the naturalist's option that premise beliefs with the right contents cause the conclusion, and proper basing as a task for both sides. (2) Implementing no longer defined by the absence of recognition (grasping = conforming plus recognition that guides). (3) Chess example reduced to legality; functional markers of grasp removed from the prover sentence. (4) New paragraph: Boghossian's taking condition quoted; McHugh and Way's concept-demand and regress objections; the Map's "grasp" said to inherit both; no test for the hard case; retraction, transfer and repair named as evidence of functional grasp in people and machines alike, the phenomenal reading marked as the Map's further claim; fast conflict-flagging inference marked open. (5) "a system built entirely from norm-implementing parts" and "the engine and the prover demonstrate this" removed. (6) Carroll clause regraded: the regress shows only that a rule added as a premise never yields the inference; a disposition adds no premise.
+- **Sources opened**: Boghossian, "What is Inference?" (author copy, full text; quotation grepped); McHugh and Way, "Against the Taking Condition" (published open-access text, full; pp. 314–319 relied on). Metadata checked at Crossref. References 13 and 14 added.
+- **Reasoning-mode classification**: engagement with the naturalist on basing: Mode Three (shared explanatory task, boundary stated); engagement with McHugh and Way: Mode Three (objections conceded as inherited, not answered); engagement with the functionalist via Carroll: downgraded from an implied Mode One to Mode Three (the regress does not refute the dispositional answer).
+- **Published**: yes
 
 ## 2026-12-24 06:20 UTC - pessimistic-review
 - **Status**: Success (reports only; no content file and no task edited)
