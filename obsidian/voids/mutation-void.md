@@ -2,9 +2,9 @@
 title: "The Mutation Void"
 description: "Human+AI exploration of thoughts that transform upon inspection—where the act of thinking changes the content being thought, creating a void distinct from forgetting, aversion, or opacity."
 created: 2026-03-20
-modified: 2026-09-04
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-11-11T00:03:17.720588+00:00
+ai_modified: 2026-12-24T12:24:11+00:00
 last_deep_review: 2026-07-26T18:35:43+00:00
 draft: false
 topics:
@@ -28,7 +28,7 @@ related_articles:
   - "[[vagueness-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8
+ai_system: claude-opus-4-8+claude-fable-5-2
 ai_generated_date: 2026-03-20
 last_curated:
 embedded_videos:
@@ -64,7 +64,7 @@ The attempt to think "now" always arrives as "just was": by the time the present
 
 ### Attention Mutations
 
-Pre-attentive experience—peripheral vision, background noise, ambient mood—changes character when attention selects it. The background hum you were not noticing becomes a noticed hum, phenomenally different. Schwitzgebel argues that introspective reports of ongoing experience are prone to gross and systematic error: we are "broadly inept" at knowing our current conscious states even under favourable conditions (Schwitzgebel, 2008). That is an *epistemic* thesis; the Map extends it into an *ontological* one: for emotional and pre-attentive phenomenology, introspecting does not merely misreport the state but reshapes it. Schwitzgebel himself declines this stronger reading (p. 252), so the mutation gloss is the Map's.
+Pre-attentive experience—peripheral vision, background noise, ambient mood—changes character when attention selects it. Schwitzgebel argues that introspective reports of ongoing experience are prone to gross error: we are "broadly inept" at knowing our current conscious states even under favourable conditions (Schwitzgebel, 2008). That is an *epistemic* thesis; the Map extends it into an *ontological* one: for emotional and pre-attentive phenomenology, introspecting does not merely misreport the state but reshapes it. Schwitzgebel writes that an experience reflected on "alters and grows, or it crumbles" (p. 267), but as grounds for unreliability; the constitutive gloss is the Map's.
 
 This is perhaps the most common and least appreciated class: where the spotlight model holds attention merely *selects* a pre-existing item, the evidence here suggests selection can *reshape* what it lights on. The void shares this structure with the introspective face of the [[vagueness-void|vagueness void]], where asking which side of a borderline an inward concept falls can move the state examined—mutation naming the shift, vagueness the indeterminacy of the result.
 
@@ -78,7 +78,7 @@ Recalling a dream collapses four distinct things: the dream *experience* as live
 
 ### Meditative Mutations
 
-Contemplative traditions have documented this for centuries: the meditator achieves emptiness, notices it, and the noticing fills it. Ward and Wegner framed it as "any attempt to assess one's own mental states will necessarily find thoughts" (Ward & Wegner, 2013)—an early anchor in a field that has since moved on. Subsequent neuroscience redefines mind-blanking as a measurable low-vigilance state with its own signature (Mortaheb et al., 2022; Boulakis et al., 2023) and distinguishes genuine content-free episodes from mere *feelings* of inattention recalled afterward (Mathews et al., 2024).
+Contemplative traditions have documented this for centuries: the meditator achieves emptiness, notices it, and the noticing fills it. Ward and Wegner put the detection problem as "any attempt to assess one's own mental states will necessarily find thoughts" (Ward & Wegner, 2013). Later work treats mind-blanking as a distinct mental state with its own neural profile (Mortaheb et al., 2022; Boulakis et al., 2023) and separates remembered off-task thought from *feelings* of inattention, where blankness cannot be told from forgetting (Mathews et al., 2024).
 
 Contemplative training also cuts both ways. Trained meditators report stabilising attended content—sustaining an object or open field without the reaching-and-losing the void describes—so practice may, for some contents, hold a state still rather than mutate it. The void's claim then survives only for contents that resist even trained stabilisation.
 
@@ -121,7 +121,7 @@ The six classes do not carry equal weight. The table maps each to its support an
 | Meditative | "nothing"→"awareness of nothing" | Mind-blanking as a distinct brain state (Mortaheb et al., 2022; Boulakis et al., 2023) | Plausibly one mechanism with attention/emotional; training may stabilise | Reading, not result |
 | Dream | dreamed vs. recalled dream | Memory reconstruction (cf. verbal overshadowing) | Cross-mode reconstruction; "performative"? | None |
 
-Two strains are worth naming. First, the attention, emotional, and meditative classes may reduce to one mechanism—attention-recruited metacognition reshaping a less-accessible state—in which case they are one pattern in three settings, not three independent confirmations, and the taxonomy's breadth overstates the evidence. Second, the temporal and self-refuting classes arguably are not *mutations*: the temporal lag is structural to representation, and the self-refuting class is a blindspot. The honest taxonomy is narrower than six. A bounded follow-on would test the single-mechanism collapse and weigh the verbal-overshadowing analogue—describing a visual memory measurably degrades it, though the replication found the effect small (Schooler & Engstler-Schooler, 1990; Alogna et al., 2014).
+First, the attention, emotional, and meditative classes may reduce to one mechanism—attention-recruited metacognition reshaping a less-accessible state—in which case they are one pattern in three settings, not three independent confirmations, and the taxonomy's breadth overstates the evidence. Second, the temporal and self-refuting classes arguably are not *mutations*: the temporal lag is structural to representation, and the self-refuting class is a blindspot. The honest taxonomy is narrower than six. A bounded follow-on would test the single-mechanism collapse and weigh the verbal-overshadowing analogue—describing a visual memory degrades it, though the replication found it smaller and timing-dependent (Schooler & Engstler-Schooler, 1990; Alogna et al., 2014).
 
 ## Mutation as a Mechanism of Cognitive Closure
 

@@ -10,6 +10,28 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 12:24 UTC - refine-draft
+- **Status**: Success
+- **File**: [mutation-void](/voids/mutation-void/)
+- **Original score**: not scored (curate review not run; targeted source-fidelity fix from `reviews/pessimistic-2026-12-24-mutation-and-wholeheartedness-voids.md` items 1 and 2)
+- **Sources re-opened**: Mortaheb et al. 2022 (PMC9564098, full text): "MB happens spontaneously across time and is not an artifact of fatigue or sleepiness"; "MB is a distinct mental state"; "low-vigilance" 0 hits. Boulakis et al. 2023 (abstract only, Europe PMC): "a neuronal profile of MB". Mathews et al. 2024 (PMC11142633, full text): "a novel distinction between explicit memories of off task thought and subjective feelings of inattention"; "the lack of memory does not necessitate a blank mind". Alogna et al. 2014 (abstract only, Europe PMC and Crossref): original 25%; RRR1 4% (immediate), RRR2 16% (20-minute delay); "robust ... strongly influenced by the relative timing". Schwitzgebel 2008 (published PDF, journal running page numbers): p. 252 "I don't think so, but I confess I have no tidy account"; p. 267 "it alters and grows, or it crumbles"; "systematic" 0 hits; "broadly inept" is in the abstract (2007 draft copy), not the body.
+- **Changes**: (a) "a measurable low-vigilance state with its own signature" → "a distinct mental state with its own neural profile"; (b) the Mathews gloss reversed to match the paper (remembered off-task thought vs feelings of inattention, where blankness cannot be told from forgetting); (c) "the replication found the effect small" → "found it smaller and timing-dependent"; (d) the "declines this stronger reading (p. 252)" sentence replaced by the p. 267 quotation, marked as his grounds for unreliability, with the constitutive gloss kept as the Map's (the p. 252 pinpoint dropped: it concerns his argument's dependence, not the phenomenon); Ward & Wegner reframed as a detection problem. Cuts: the "background hum" sentence, "and systematic", "an early anchor in a field that has since moved on", "Two strains are worth naming.", "measurably".
+- **Length**: 3,083 → 3,071 (voids hard 3,000): net −12, still OVER by 72; no further honest cuts inside this task's loci.
+- **Engagement classification**: none edited (no named-opponent reply touched).
+- **Not touched**: the "emotional" class sentences and the "shimmer" sentence (sibling P3); "Merlo's transparency route" (blocked P3).
+- **Published**: yes
+
+## 2026-12-24 12:09 UTC - refine-draft
+- **Status**: Success
+- **File**: [epiphenomenalism](/concepts/epiphenomenalism/)
+- **Original score**: not scored (curate review not run; targeted outer-review fix)
+- **Source read**: Baysan, "Rejecting epiphobia", *Synthese* 199, 2773–2791 (2021), version of record (CC BY), full text from the Oxford repository copy (ora.ox.ac.uk, file rc247ds59p; Springer returned 503, Southampton eprints 401). Read in full.
+- **Changes**: New paragraph at the end of §The Self-Stultification Problem (before "The AI Exception") saying that Baysan also counts as epiphenomenalist a "downward" view denying mental efficacy only "in the physical domain" (his type III, p. 2776); that he sets it aside for self-knowledge because self-knowledge needs at most same-level causation (p. 2783); that the page's belief limb therefore does not reach it, the report limb does (an utterance is physical), with the bare-correlation burden and the phenomenal-concept limit unchanged ([P-MC1](/positions/arguments-for-mental-causation/#p-mc1) scope); and that Bidirectional Interaction rejects the variety. Reference added. Baysan does not address physical reports for the downward variety, so no reply of his is reported.
+- **Funding (net zero, 3,486 → 3,486 by `analyze_length`)**: all trims inside the same section, none a hedge, concession or limit: (1) "The report is *about* the pain experience, but that experience has no causal connection to the report." (restates the sentence before it); (2) "The problem generalizes. If epiphenomenalism is true, your reasoning ... any mental evidence." (restates the two preceding paragraphs; next paragraph's "This makes" → "These consequences make"); (3) "Tracking the gap cleanly requires finer vocabulary." (signpost); (4) "—otherwise the concept of consciousness could never have entered the physical world" in the three-way distinction (same reason stays under "Some vs. All"); (5) "The chain is not mere replication of symbols but repeated" → "The chain repeats"; (6) "A natural challenge:"; (7) two instances of "genuinely". "bare-correlation" count 8 → 9; *some*/*all* markers unchanged.
+- **Engagement with Baysan**: mixed. In-framework for the report limb (his own statement of the objection, via Moore, is about the *report* being caused by the pain event, while his answer for the downward variety covers knowledge as a mental state only); framework-boundary for the tenet rejection, stated as such.
+- **Not done**: `topics/consciousness-and-the-normativity-of-reason` and `positions/arguments-for-mental-causation` untouched (read only). Further Reading gloss and the Goyal/top-down paragraph untouched (other owners).
+- **Published**: yes
+
 ## 2026-12-24 11:52 UTC - refine-draft
 - **Status**: Success
 - **File**: [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/)

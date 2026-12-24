@@ -5,6 +5,17 @@ ai_modified: 2026-12-24T11:39:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-24 12:24 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/mutation-void]]
+- **Original score**: not scored (curate review not run; targeted source-fidelity fix from `reviews/pessimistic-2026-12-24-mutation-and-wholeheartedness-voids.md` items 1 and 2)
+- **Sources re-opened**: Mortaheb et al. 2022 (PMC9564098, full text): "MB happens spontaneously across time and is not an artifact of fatigue or sleepiness"; "MB is a distinct mental state"; "low-vigilance" 0 hits. Boulakis et al. 2023 (abstract only, Europe PMC): "a neuronal profile of MB". Mathews et al. 2024 (PMC11142633, full text): "a novel distinction between explicit memories of off task thought and subjective feelings of inattention"; "the lack of memory does not necessitate a blank mind". Alogna et al. 2014 (abstract only, Europe PMC and Crossref): original 25%; RRR1 4% (immediate), RRR2 16% (20-minute delay); "robust ... strongly influenced by the relative timing". Schwitzgebel 2008 (published PDF, journal running page numbers): p. 252 "I don't think so, but I confess I have no tidy account"; p. 267 "it alters and grows, or it crumbles"; "systematic" 0 hits; "broadly inept" is in the abstract (2007 draft copy), not the body.
+- **Changes**: (a) "a measurable low-vigilance state with its own signature" → "a distinct mental state with its own neural profile"; (b) the Mathews gloss reversed to match the paper (remembered off-task thought vs feelings of inattention, where blankness cannot be told from forgetting); (c) "the replication found the effect small" → "found it smaller and timing-dependent"; (d) the "declines this stronger reading (p. 252)" sentence replaced by the p. 267 quotation, marked as his grounds for unreliability, with the constitutive gloss kept as the Map's (the p. 252 pinpoint dropped: it concerns his argument's dependence, not the phenomenon); Ward & Wegner reframed as a detection problem. Cuts: the "background hum" sentence, "and systematic", "an early anchor in a field that has since moved on", "Two strains are worth naming.", "measurably".
+- **Length**: 3,083 → 3,071 (voids hard 3,000): net −12, still OVER by 72; no further honest cuts inside this task's loci.
+- **Engagement classification**: none edited (no named-opponent reply touched).
+- **Not touched**: the "emotional" class sentences and the "shimmer" sentence (sibling P3); "Merlo's transparency route" (blocked P3).
+- **Published**: yes
+
 ## 2026-12-24 12:09 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/epiphenomenalism]]
