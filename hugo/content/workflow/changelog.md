@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 16:52 UTC - positions-evolve
+- **Status**: Success
+- **Mode**: update
+- **Position**: [P-PI1](/positions/perception-and-the-interface/#p-pi1) in [perception-and-the-interface](/positions/perception-and-the-interface/)
+- **Change (a)**: the architecture tier's single-route claim (world and body reported through one lamina I pathway) replaced with the scoped fact: one receptor sheet serves both reports, though in the rat the thermoregulatory signal ascends by a route parallel to the spinothalamocortical one mediating temperature perception (Nakamura & Morrison 2008, *Nature Neuroscience* 11(1): 62–71; abstract confirmed at Europe PMC, physiology shown for skin cooling).
+- **Change (b), tier audit**: the gradient reading moved from the architecture tier to the significance tier. Evidence: `topics/thermal-consciousness-and-the-interface` calls it "the *Map's* inference, asserted by neither source" and twice "the Map reads"; `apex/cross-modal-capability-division` says the eighth source "does not strengthen the asymmetry claim, only locate its edge". The architecture tier keeps only the receptor fact with the rat qualifier.
+- **Calibration**: no band, grade or dependency changed. The move takes an inference out of the tier graded high/B and files it under the tier already graded low/D, so the stated calibration now describes the contents more accurately; nothing is raised.
+- **Word count**: 1438 → 1601 (soft 1500, hard 2500; status soft_warning). About 70 words are entry prose, 93 the dated `Updated` note.
+- **Cascade**: none; no downstream position depends on [P-PI1](/positions/perception-and-the-interface/#p-pi1).
+- **Not verified**: Nakamura & Morrison full text (abstract only); that neither Craig nor Crucianelli & Ehrsson asserts the gradient (taken from the thermal article).
+
 ## 2026-12-24 16:47 UTC - deep-review
 - **Status**: Success
 - **File**: [buddhist-perspectives-on-meaning](/topics/buddhist-perspectives-on-meaning/)
