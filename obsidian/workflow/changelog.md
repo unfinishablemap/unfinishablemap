@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24T10:25:17+00:00
+ai_modified: 2026-12-24T11:33:34+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-24 11:33 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/imagery-void]]
+- **Word count**: 2975 → 2966 (-9; voids hard 3,000, gate `>=`)
+- **Selection**: driver override of the selector (voids are outside its pool). Of the eight voids with the oldest `last_deep_review`, this page had the least verified at source (the 07-26 and 06-20 reviews were no-op passes carrying a 06-02 ledger that matched quotations against the research note) and the most named studies (15 references, 26 quoted spans).
+- **Critical issues addressed**: 12, all found by opening the sources. Stevenson & Case 2005 reported in the reverse direction (the review defends an olfactory imagery capacity); a Lennon 2023 quotation that is not in the paper ("falsifies the sensory constraint…") and his "some" dropped twice; reference 7 under the wrong first author (Thorudottir, Asgeirsson & Sigurdardottir); skin-conductance study described as listening (participants read) and as detecting phenomenology, with no citation (Wicken, Keogh & Pearson 2021 added); Kay et al. quotation not verbatim and two hedges dropped; Zeman's "Initial results suggest" cut from a quotation; Schwitzgebel 2008 said to take imagery as its paradigm domain (it sets imagery aside); Galton's aim misreported; Plailly et al. "fleeting" not in the paper and the professional/student contrast dropped; Würzburg paragraph regraded to the Thomas SEP entry ("counterfeit experiments", "states of consciousness", behaviourism's "multiple causes"); "two tenets" introducing three.
+- **Medium issues addressed**: 1 (the Würzburg–aphantasia recurrence stated as evidence of a single recurring phenomenon; now marked as the Map's reading)
+- **Enhancements made**: 2
+- **Engagements**: conservatives about cognitive phenomenology (Carruthers, Tye): Mode Three, boundary marked and the datum shown readable from either side. Finer-grained functionalist (Dualism paragraph): conceded in text.
+- **Not edited, reported**: `research/voids-imagery-void-2026-04-28` and `research/voids-olfactory-void-2026-08-13` carry the same misreadings; sibling pages repeat "falsifies the sensory constraint", "slower but more accurately" and "sham experiments". The Dualism paragraph's last sentence stays with the open P3 (tenet-check 2026-11-27 B3).
+- **Output**: [[reviews/deep-review-2026-12-24-imagery-void]]
 
 ## 2026-12-24 10:52 UTC - refine-draft
 - **Status**: Success
