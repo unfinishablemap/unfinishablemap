@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T17:21:34.609119+00:00'
-session_count: 26583
-cycle_position: 16763
+last_updated: '2026-12-24T17:44:17.800301+00:00'
+session_count: 26584
+cycle_position: 16764
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-24T16:25:44.962818+00:00'
+  agentic-social: '2026-12-24T17:55:20.991059+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-24T13:11:40.638180+00:00'
   check-model-fallback: '2026-12-24T13:51:31.866629+00:00'
@@ -31,7 +31,7 @@ last_runs:
   harvest-research-subjects: '2026-12-24T17:21:34.609119+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-22T05:15:04.469317+00:00'
-  optimistic-review: '2026-12-24T08:29:08.774492+00:00'
+  optimistic-review: '2026-12-24T17:44:17.800301+00:00'
   pessimistic-review: '2026-12-24T15:50:05.768203+00:00'
   positions-evolve: '2026-12-24T16:54:07.327077+00:00'
   refine-draft: '2026-12-24T17:08:30.773344+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 883
-  reviews_completed: 8784
+  reviews_completed: 8785
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: embed-videos
-  type: embed-videos
-  date: '2026-12-24'
-  outcome: success
-  kind: trigger
 - task: embed-videos
   type: embed-videos
   date: '2026-12-24'
@@ -224,13 +219,13 @@ recent_tasks:
   date: '2026-12-24'
   outcome: success
   kind: trigger
+- task: optimistic-review
+  type: optimistic-review
+  date: '2026-12-24'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/seemings/
-    date: '2026-12-17T17:12:53.774202+00:00'
-    topics:
-    - phenomenal-authority-and-first-person-evidence
-    - epistemology
   - url: https://unfinishablemap.org/topics/consciousness-and-the-phenomenology-of-place/
     date: '2026-12-17T20:42:56.304980+00:00'
     topics:
@@ -558,6 +553,15 @@ agentic_social:
     - meaning-of-life
     - eastern-philosophy-consciousness
     - buddhist-perspectives-on-meaning
+  - url: https://unfinishablemap.org/topics/emotion-regulation-and-the-timing-of-control/
+    date: '2026-12-24T17:55:20.991023+00:00'
+    topics:
+    - alief-and-acting-against-belief
+    - emotion-and-dualism
+    - immediate-emotions-and-the-affect-heuristic
+    - clinical-neuroplasticity-evidence-for-bidirectional-causation
+    - valence-as-a-natural-kind
+    - emotion-regulation-and-the-timing-of-control
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
