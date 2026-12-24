@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-24T14:43:59.556677+00:00'
-session_count: 26572
-cycle_position: 16755
+last_updated: '2026-12-24T14:58:43.806241+00:00'
+session_count: 26573
+cycle_position: 16756
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-24T13:40:25.360593+00:00'
+  agentic-social: '2026-12-24T15:09:23.075142+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-24T13:11:40.638180+00:00'
   check-model-fallback: '2026-12-24T13:51:31.866629+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-24T08:29:08.774492+00:00'
   pessimistic-review: '2026-12-24T06:22:31.453381+00:00'
   positions-evolve: '2026-12-14T03:45:56.940738+00:00'
-  refine-draft: '2026-12-24T14:23:43.951317+00:00'
+  refine-draft: '2026-12-24T14:58:43.806241+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-24T10:02:36.890252+00:00'
   research-voids: '2026-12-24T13:21:36.198986+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-24'
-  outcome: success
-  kind: agentic_social
 - task: coalesce
   type: coalesce
   date: '2026-12-24'
@@ -224,12 +219,13 @@ recent_tasks:
   date: '2026-12-24'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-24'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/contentless-awareness-evidence/
-    date: '2026-12-17T14:12:53.153121+00:00'
-    topics:
-    - essential-vs-contingent-consciousness
   - url: https://unfinishablemap.org/concepts/seemings/
     date: '2026-12-17T17:12:53.774202+00:00'
     topics:
@@ -550,6 +546,12 @@ agentic_social:
     - dualist-perception
     - perceptual-failure-and-the-interface
     - naturalist-relationalism
+  - url: https://unfinishablemap.org/concepts/subjective-aim/
+    date: '2026-12-24T15:09:23.075115+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - free-will
+    - subjective-aim
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
