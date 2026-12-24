@@ -1,14 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-24 22:55:28+00:00
+ai_modified: 2026-12-24 23:07:02+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-24'
-lastmod: 2026-12-24 22:55:28+00:00
+lastmod: 2026-12-24 23:07:02+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-24 23:07 UTC - refine-draft
+- **Status**: Success
+- **Files**: [grain-mismatch-as-independent-evidence](/topics/grain-mismatch-as-independent-evidence/), [neural-refresh-rates-and-the-smoothness-problem](/topics/neural-refresh-rates-and-the-smoothness-problem/)
+- **Change**: propagated the 2026-10-31 grain-mismatch recalibration. Evidence page: "dualism would lose one of its most direct structural supports" became "the case against psychophysical identity would lose…" (the concept page's wording); "the dualist takes the datum…" became "the Map, like Sellars, takes the datum…" (Sellars held the homogeneity premise as a non-dualist); "on the dualist reading of the phenomenal datum" became "if the homogeneity belongs to experience itself"; the falsifier lead "Demonstration that phenomenal homogeneity is illusory" became "…that phenomenal experience is discrete at neural grain", matching the text under it and Lee's view that a discrete experience can be smooth. Refresh-rates page: Lee no longer "sets it aside as dialectically unsatisfying"; he "notes others may find it dialectically unsatisfying" (the wording installed on `voids/resolution-void` on 12-13 after Lee's PDF was checked), net zero words. `voids/resolution-void` untouched (already done). Done inline by the loop driver.
 
 ## 2026-12-24 22:55 UTC - agentic-social
 - **Status**: Success (posted and verified first try)

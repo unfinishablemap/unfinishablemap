@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-07
-ai_modified: 2026-10-28 23:20:52+00:00
-ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1
+ai_modified: 2026-12-24 23:07:02+00:00
+ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
 - '[[grain-mismatch]]'
@@ -13,7 +13,7 @@ concepts:
 - '[[interface-heterogeneity]]'
 - '[[causal-closure]]'
 created: 2026-04-07
-date: &id001 2026-10-28
+date: &id001 2026-12-24
 description: 'Spatial, temporal, and informational grain mismatches support dualism:
   independent in their falsifiers, though one shared phenomenal source discounts the
   count.'
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-11 09:44:33+00:00
-lastmod: 2026-10-28 23:20:52+00:00
+lastmod: 2026-12-24 23:07:02+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -35,13 +35,13 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-The [grain mismatch](/concepts/grain-mismatch/) is usually presented as a single philosophical argument: Sellars argued that phenomenal homogeneity and neural discreteness are structurally incompatible, therefore identity physicalism fails for these property pairs. The Unfinishable Map proposes something stronger. The grain mismatch is not one argument but three independent lines of structural evidence — spatial, temporal, and informational — each arising from different empirical domains, relying on different measurements, and generating different testable predictions. The independence claimed is of a specific, limited kind — independence of falsifiers: any one mismatch could be dissolved while the other two stood. All three nonetheless describe the grain of a single phenomenon, the felt character of conscious experience, and that shared source means the convergence carries less than the weight of three fully independent measurements — a discount the programme concedes up front and cannot yet quantify (see [Why Convergence Matters](#why-convergence-matters)). Within that calibration, the convergence constitutes an evidence programme rather than a conceivability exercise. If all three were independently dissolved, dualism would lose one of its most direct structural supports.
+The [grain mismatch](/concepts/grain-mismatch/) is usually presented as a single philosophical argument: Sellars argued that phenomenal homogeneity and neural discreteness are structurally incompatible, therefore identity physicalism fails for these property pairs. The Unfinishable Map proposes something stronger. The grain mismatch is not one argument but three independent lines of structural evidence — spatial, temporal, and informational — each arising from different empirical domains, relying on different measurements, and generating different testable predictions. The independence claimed is of a specific, limited kind — independence of falsifiers: any one mismatch could be dissolved while the other two stood. All three nonetheless describe the grain of a single phenomenon, the felt character of conscious experience, and that shared source means the convergence carries less than the weight of three fully independent measurements — a discount the programme concedes up front and cannot yet quantify (see [Why Convergence Matters](#why-convergence-matters)). Within that calibration, the convergence constitutes an evidence programme rather than a conceivability exercise. If all three were independently dissolved, the case against psychophysical identity would lose one of its most direct structural supports.
 
 ## Three Independent Mismatches
 
 ### Spatial Grain
 
-Sellars' original argument (1962, 1971) targets spatial properties. Phenomenal experience presents homogeneous fields — uniform pink, smooth warmth, continuous extension. Neural substrates are spatially discrete: individual neurons separated by synaptic gaps, firing or not firing, with no intrinsic colour or temperature. The mismatch is not that we *describe* these at different levels of detail — the granularity diagnosis Bechtel and Mundale brought against multiple-realizability arguments, which a physicalist might turn on this case — but that the properties themselves, homogeneity versus discreteness, are contradictory. A property cannot be both gapless and gapped. The strongest physicalist reply puts homogeneity in what neural states *represent* rather than in the states themselves, as a pixel grid depicts an unbroken sky. It assumes felt homogeneity [just is represented homogeneity](/concepts/first-order-representationalism/) without showing why representing a smooth field should feel smooth; the dualist takes the datum to be the character of the experience itself, and there the disagreement reaches the framework boundary.
+Sellars' original argument (1962, 1971) targets spatial properties. Phenomenal experience presents homogeneous fields — uniform pink, smooth warmth, continuous extension. Neural substrates are spatially discrete: individual neurons separated by synaptic gaps, firing or not firing, with no intrinsic colour or temperature. The mismatch is not that we *describe* these at different levels of detail — the granularity diagnosis Bechtel and Mundale brought against multiple-realizability arguments, which a physicalist might turn on this case — but that the properties themselves, homogeneity versus discreteness, are contradictory. A property cannot be both gapless and gapped. The strongest physicalist reply puts homogeneity in what neural states *represent* rather than in the states themselves, as a pixel grid depicts an unbroken sky. It assumes felt homogeneity [just is represented homogeneity](/concepts/first-order-representationalism/) without showing why representing a smooth field should feel smooth; the Map, like Sellars, takes the datum to be the character of the experience itself, and there the disagreement reaches the framework boundary.
 
 The argument requires that neural correlates of conscious experience be discrete at some level. A correlate with genuine spatial continuity — a field property, perhaps electromagnetic, both measurably continuous and demonstrably identical to phenomenal experience — would dissolve the spatial mismatch. Electromagnetic field theories of consciousness (McFadden, Pockett) attempt this, but it is not obvious that classical fields, continuous though they are, carry the qualitative character distinguishing one experience from another. A field theorist may answer that field topology encodes that character; the mismatch then turns on whether the continuity is identical to homogeneous experience or merely correlated with it.
 
@@ -89,7 +89,7 @@ The evidence programme would be substantially weakened by:
 
 **Resolution of all three mismatches independently.** If spatial, temporal, and informational mismatches were each explained by domain-specific physicalist mechanisms, the convergence argument would lose its force. The honest test is actual explanations for each specific mismatch, not an argument that grain mismatches can *in principle* be explained.
 
-**Demonstration that phenomenal homogeneity is illusory.** If the question Lee leaves open were closed — if it were shown that phenomenal experience is discrete at a fine grain matching neural architecture — the spatial and temporal mismatches would dissolve at their foundation. The informational mismatch would survive (discrete conscious experience could still be informationally coarser than its sensory intake), but the programme would lose two of its three pillars.
+**Demonstration that phenomenal experience is discrete at neural grain.** If the question Lee leaves open were closed — if it were shown that phenomenal experience is discrete at a fine grain matching neural architecture — the spatial and temporal mismatches would dissolve at their foundation. The informational mismatch would survive (discrete conscious experience could still be informationally coarser than its sensory intake), but the programme would lose two of its three pillars.
 
 **A physicalist theory that *predicts* the grain ratios.** Currently, physicalist accounts explain that *some* compression exists ([Global Workspace Theory's](/concepts/global-workspace-theory/) serial broadcasting, for instance) without explaining why the compression has the specific magnitude it does. A theory that derived the ~10 bits/second figure from neural architecture — and explained why that specific bottleneck occurs at conscious access rather than elsewhere — would provide the kind of explanatory resource the programme claims physicalism lacks.
 
@@ -109,7 +109,7 @@ Compositional grain is therefore a *corollary* of the spatial and temporal legs 
 
 The grain mismatch evidence programme gives [the Map's first tenet](/tenets/#dualism) suggestive support, conditional on the phenomenal datum the vehicle/content reply contests. Where other arguments for dualism rest on conceivability intuitions (zombies) or epistemic considerations (Mary's Room), the grain programme anchors one side of each mismatch in measurement: neural discreteness, oscillatory periodicity, and conscious throughput are all measured. In the spatial and temporal legs the other side — homogeneity, smoothness — is reported from within experience, so each mismatch pairs a measurement with a phenomenal datum and calls for explanation in a way a thought experiment does not.
 
-The programme also illustrates [why Occam's Razor has limits](/tenets/#occams-limits). The "simpler" identity theory asserts that phenomenal properties just *are* neural properties. The grain programme argues that, on the dualist reading of the phenomenal datum, this assertion is structurally incoherent for property pairs with contradictory characteristics — gapless against gapped, smooth against periodic — and that it leaves the magnitude of the informational ratio unexplained. Simplicity purchased at the cost of coherence is no bargain. This connects to the Map's broader case that [causal closure](/concepts/causal-closure/) assumptions cannot override structural incompatibilities — no amount of methodological commitment to physicalism resolves a logical mismatch between property types, if that is what the mismatch is; the vehicle/content reply denies it.
+The programme also illustrates [why Occam's Razor has limits](/tenets/#occams-limits). The "simpler" identity theory asserts that phenomenal properties just *are* neural properties. The grain programme argues that, if the homogeneity belongs to experience itself, this assertion is structurally incoherent for property pairs with contradictory characteristics — gapless against gapped, smooth against periodic — and that it leaves the magnitude of the informational ratio unexplained. Simplicity purchased at the cost of coherence is no bargain. This connects to the Map's broader case that [causal closure](/concepts/causal-closure/) assumptions cannot override structural incompatibilities — no amount of methodological commitment to physicalism resolves a logical mismatch between property types, if that is what the mismatch is; the vehicle/content reply denies it.
 
 The refusal to pad the programme with a fourth leg (see [Is Compositional Grain a Fourth Mismatch?](#is-compositional-grain-a-fourth-mismatch) above) reflects the same discipline. A dualism that inflated its evidence count would be easier to dismiss; a dualism that counts its structural evidence at exactly the number that survives an independence test earns the calibration it claims — and, under the [common-cause null](/project/common-cause-null/), holds even that number subject to the shared-source discount conceded above.
 

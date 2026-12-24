@@ -2,9 +2,9 @@
 title: "Neural Refresh Rates and the Smoothness Problem"
 description: "Rhythmic 7-13 Hz neural sampling clashes with smooth conscious experience—an explanatory gap functionalism and dualism answer differently, over a void: introspection cannot settle whether the flow is real."
 created: 2026-03-17
-modified: 2026-12-23
+modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-23T20:08:39+00:00
+ai_modified: 2026-12-24T23:07:02+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -86,7 +86,7 @@ The phenomenological evidence creates a genuine puzzle. If experience is intrins
 
 Andrew Lee's analysis of smooth experience introduces a complication, though it reaches the smoothness problem obliquely rather than head-on. Lee's conclusion is that "introspection leaves open whether smooth experiences are continuous or discrete." Two features of how he arrives there matter for the use made of him here.
 
-First, he declines the obvious route. The natural move for a discrete theorist is to say that experience is discrete at a grain too fine for introspection to resolve; Lee reports some sympathy for it but sets it aside as dialectically unsatisfying, developing instead a structural rather than epistemic account of what separates smooth experience from gappy experience. He then presses further in a direction that cuts against the easy reading: those most optimistic about our introspective capacities, he argues, have reason to favour the discrete theory rather than the continuous one. The opacity of introspection is not what carries his argument.
+First, he declines the obvious route. The natural move for a discrete theorist is to say that experience is discrete at a grain too fine for introspection to resolve; Lee, with some sympathy for it, notes others may find it dialectically unsatisfying and develops a structural rather than epistemic account of what separates smooth experience from gappy experience. He then presses further in a direction that cuts against the easy reading: those most optimistic about our introspective capacities, he argues, have reason to favour the discrete theory rather than the continuous one. The opacity of introspection is not what carries his argument.
 
 Second, his target question is not identical to this one. Lee is explicit that the continuity ascribed to smooth experiences and the continuity ascribed to the stream of consciousness are structurally distinct — the first concerns continuous functions, the second continuous spaces — and that his arguments "won't directly adjudicate debates about the stream of consciousness," though he expects a similar analysis could be developed for it.
 
