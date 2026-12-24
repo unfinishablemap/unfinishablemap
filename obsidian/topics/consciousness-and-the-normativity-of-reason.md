@@ -4,7 +4,7 @@ description: "Reasoning is normative — it involves rules about what one ought 
 created: 2026-04-07
 modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-24T11:52:48+00:00
+ai_modified: 2026-12-24T12:37:57+00:00
 draft: false
 topics:
   - "[[argument-from-reason]]"
@@ -90,7 +90,7 @@ A chess engine never makes an illegal move, and a theorem prover's syntactic tra
 
 Those are the easy cases. Much human inference is fast and automatic, and on this account it too implements logic [[consciousness-and-the-authority-of-formal-systems|without encountering its authority]], until we stop to ask whether a step is valid; whether the fast process that prompts that stop already grasps is left open. The hardest case is a system that represents and scores its own reasons. Mercier and Sperber attribute one to humans: a "metarepresentational mechanism" for representing possible reasons to accept a conclusion and "for evaluating their strength" (2011: 58). [[argument-from-reason#objections-and-responses|Capable AI systems]] raise the same question. The Map holds that representing a reason, even scoring it accurately, is not yet recognising that it binds. A naturalist will answer that a rich enough version of the first just is the second, and this is where the dispute lies.
 
-Paul Boghossian's taking condition (2014) makes a kindred demand: inferring "necessarily involves the thinker taking his premises to support his conclusion and drawing his conclusion because of that fact". McHugh and Way (2016) object that taking seems to demand concepts children and animals may lack, and must be rational without regress. The Map's "grasp" is a taking and inherits both objections. Nor has the Map a test for the hard case. Retracting when a premise is defeated, spotting the same invalid move in unfamiliar wording and explaining the repair show grasp in a functional sense, in people and machines alike, and capable machines may pass. Whether the recognition is also experienced, as the Map holds, those abilities leave open; a test requiring experience would assume its answer.
+Paul Boghossian's taking condition (2014) makes a kindred demand: inferring "necessarily involves the thinker taking his premises to support his conclusion and drawing his conclusion because of that fact". McHugh and Way (2016) object that taking seems to demand concepts children and animals may lack, and that its role in inference is unclear. The Map's "grasp" is a taking and inherits both objections. Nor has the Map a test for the hard case. Retracting when a premise is defeated, spotting the same invalid move in unfamiliar wording and explaining the repair show grasp in a functional sense, in people and machines alike, and capable machines may pass. Whether the recognition is also experienced, as the Map holds, those abilities leave open; a test requiring experience would assume its answer.
 
 The distinction identifies what a physicalist account of reasoning must supply: conforming to a norm does not entail grasping it, so the physicalist who claims to *grasp* the relation between evidence and theory owes an account of what, beyond conformity, the grasping consists in. This transcendental point about the conditions of genuine reasoning does not by itself prove that consciousness supplies the grasping, only that grasping is a real explanandum that mere implementation leaves untouched. The Map holds that consciousness closes this gap; the distinction only shows the gap exists.
 

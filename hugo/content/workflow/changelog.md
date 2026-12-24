@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-24 12:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [consciousness-and-the-normativity-of-reason](/topics/consciousness-and-the-normativity-of-reason/)
+- **Original score**: not scored (curate review not run; targeted source-fidelity fix from `research/taking-condition-and-basing-relation-in-inference-2026-12-24.md` fold candidate 3)
+- **Source re-opened**: McHugh & Way 2016, *Philosophical Issues* 26(1), 314–331 (published open-access version, running-head pagination). On the reading of taking as an intuition: the overintellectualisation worry stands ("fares no better with this worry", p. 319, conditional on the intuition having conceptual content); the rationality worry is eased ("does have an advantage here, since intuitions can arguably rationalise without themselves requiring rationalisation in turn", pp. 319–320); the worry about what the taking does stands ("These problems remain: it's not clear how a taking intuition is supposed to get you to draw your conclusion, if not by providing an extra premise or being involved in some additional reasoning", p. 320).
+- **Changes**: In the taking-condition paragraph the second reported objection "and must be rational without regress" (the one its authors ease for the intuition reading nearest the Map's felt seeing) is replaced by the one they press against it: "and that its role in inference is unclear". 'The Map's "grasp" is a taking and inherits both objections.' is unchanged in wording and now true of both objections named. The objection is reported in the authors' voice; it agrees with the page's own booking of "the Map's account of how grasp guides assent" as incomplete, and nothing says the grasp is idle. No ally claim added.
+- **Reasoning mode**: engagement with McHugh and Way: Mode Three in effect (the page concedes their objections apply to its own account; no refutation claimed).
+- **Length**: 3,985 → 3,987 (hard threshold 4,000)
+- **Published**: yes
+
 ## 2026-12-24 12:24 UTC - refine-draft
 - **Status**: Success
 - **File**: [mutation-void](/voids/mutation-void/)
