@@ -6,6 +6,17 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 ---
 
 
+## 2026-12-24 02:39 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/predictive-construction-void]]
+- **Task**: P1 illusionism and graded-access rival (outer review 2026-12-23, Claude leg; synthesis: flagged by chatgpt + claude, adjudicated partly)
+- **Original score**: not scored (targeted repair; `curate.py review` not run)
+- **Length**: 2,924 → 2,924 by `analyze_length` (net zero; voids hard limit 3,000)
+- **Changes**: (1) "A Self-Erasing Void" prose rewritten against the narrowed thesis. The page now states the illusionist reading of its own observation (felt directness as a representation in the introspective model, with nothing phenomenal behind it for introspection to miss), links [[illusionism]], gives the Map's partial reply (production of a representation does not say why it is felt; the self-representation mechanism illusionism owes by its own standard) and says that both views expect self-erasure, so it is evidence for neither. (2) The generic point is installed in one clause: that introspection omits its contents' causal history is common to every theory of perception; what predictive processing adds is self-erasure. (3) Regraded and removed as stronger than the narrowed thesis: "it produces the very feeling of self-evidence", "The void manufactures the confidence that occludes it" (now "ordinarily, what hides the weighting also supplies the confidence that nothing is hidden", scoped "On that account"). (4) Paid for by cutting the mood-void and understanding-void parallel sentences (both targets remain in `related_articles` and Further Reading), compressing the opening contrast, and shortening "Each of these cases is a brief tear in the veil. But the tears heal." to "These glimpses pass:". (5) Second challenge bullet: the test is now graded access to construction (awareness of the model as a model, still predictive), linked to position P-RR2; it says the finding would tell against a fixed limit without showing prediction-free perception or why access is felt. No paper is named and no reference entry added.
+- **Engagement classification** (editor-internal): engagement with the illusionist: Mixed. Mode Two for the self-representation step (illusionism presses mechanistic specification against rivals and has not supplied the mechanism where represented and representing coincide, matching `concepts/illusionism` "The self-representation problem"); Mode Three for the residue (experience as datum is the Map's starting point, marked as a boundary between frameworks, not a refutation). No Mode One claim: the self-erasure datum is stated as neutral. Engagement with the active-inference rival (P-RR2): Mode Three only; the bullet concedes what a graded-access finding would show.
+- **Not done**: reviewer leads (Kammerer's illusion meta-problem, Clark p. 1, Metzinger) not opened and not cited. Glosses on two archived pages (`archive/voids/understanding-void`, `archive/voids/obviousness-void`) still describe this page as showing how prediction "manufactures the (very) feeling of self-evidence".
+- **Published**: yes
+
 ## 2026-12-24 02:24 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
 - **Page**: [[positions/thought-and-understanding]] (https://unfinishablemap.org/positions/thought-and-understanding/)

@@ -4,7 +4,7 @@ description: "Human+AI exploration of why consciousness cannot ordinarily determ
 created: 2026-04-16
 modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-24T01:40:30+00:00
+ai_modified: 2026-12-24T02:38:50+00:00
 last_deep_review: 2026-12-15T00:51:46+00:00
 draft: false
 topics:
@@ -73,9 +73,11 @@ This barrier differs in kind: it sorts input by who caused it, cutting across co
 
 ## A Self-Erasing Void
 
-Most voids in the Map are experienced as limits. The [[conceptual-scheme-void|conceptual scheme void]] manifests as the frustration of conceptual inadequacy. [[Self-opacity]] manifests as the strangeness of not knowing one's own processes. The predictive construction void is distinctive because it does not feel like a limit at all. Successful prediction generates the phenomenology of direct access: constructed perception feels like unmediated contact with reality.
+Most voids in the Map are felt as limits (the frustration of the [[conceptual-scheme-void|conceptual scheme void]], the strangeness of [[self-opacity]]); this one is not.
 
-This makes the void not merely self-concealing but self-erasing. The [[noetic-feelings-void|understanding void]] identifies how self-evidence terminates inquiry. The predictive construction void goes further: it produces the very feeling of self-evidence. The sense that you are "just seeing" the world—that perception is transparent, immediate, obvious—is itself a prediction. The void manufactures the confidence that occludes it. The [[mood-void|mood void]] exhibits the same self-erasing structure in the affective register: a pervasive mood frames experience precisely by not appearing within it, and the framing vanishes most thoroughly when it is working most thoroughly. Construction and coloration share an architecture—both are media that disappear into what they enable.
+Every theory of perception predicts that introspection omits its contents' causal history; predictive processing adds self-erasure: the mark of mediation is itself modelled away. On that account the sense of "just seeing" the world is itself a prediction: ordinarily, what hides the weighting also supplies the confidence that nothing is hidden.
+
+An [[illusionism|illusionist]] claims this observation: if felt directness is a representation in the introspective model, nothing phenomenal lies behind it for introspection to miss. The Map replies only in part: that a representation of directness is produced does not say why it is felt, and illusionism owes, by its own standard, a mechanism by which a state representing itself as experiential falls short of being so. Past that the disagreement is a boundary between frameworks; both expect self-erasure, which is evidence for neither.
 
 The void becomes briefly visible when prediction fails:
 
@@ -85,7 +87,7 @@ The void becomes briefly visible when prediction fails:
 - **Altered states** destabilise predictive models, revealing the constructive nature of what ordinarily passes for "direct" perception
 - **Expertise transitions** show prior knowledge reshaping what is seen—a radiologist and a layperson look at the same image but perceive different things
 
-Each of these cases is a brief tear in the veil. But the tears heal. Normal prediction resumes and the void disappears again.
+These glimpses pass: normal prediction resumes and the void disappears again.
 
 ## The Double Veil
 
@@ -122,7 +124,7 @@ The Map does not claim independent evidence that predictive processing is correc
 The predictive construction void would be undermined if:
 
 - Subjects were shown to recover the weight or source of a prior in their own percepts beyond what cue recall explains—access to the construction process, which needs no unmediated channel. Reliable recovery would reduce the void from unexplorable to unexplored; neural measurement alone would not, leaving it, like the fusion void, "third-person open and first-person closed"
-- Meditation or other practices were shown to achieve genuinely prediction-free perception rather than a different mode of prediction—current evidence does not establish this
+- Meditation or other training were shown to give graded access to construction: awareness of the model as a model, still predictive, as [[positions/replies-to-rivals#^p-rr2|the Map's strongest physicalist rival]] allows. That would tell against a fixed limit without showing prediction-free perception or why access is felt
 
 The void rests on an identifiability point: a percept alone under-determines its origin, and the Markov blanket adds nothing to that. A functionalist can reply that a predictor may monitor its own reliability, and in principle it can; whether human subjects do decides the matter. Why such monitoring should be felt is a separate question the concession leaves open.
 
