@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 15:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [introspection-architecture-void-cluster](/apex/introspection-architecture-void-cluster/) (primary); [anti-correlated-metacognitive-signal](/concepts/anti-correlated-metacognitive-signal/), [pupillometry-behavioural-channel](/topics/pupillometry-behavioural-channel/), [phenomenal-authority-and-first-person-evidence](/topics/phenomenal-authority-and-first-person-evidence/)
+- **Review file**: [deep-review-2026-12-25-confabulation-void](/reviews/deep-review-2026-12-25-confabulation-void/) (sibling sweep of the Rebouillat correction)
+- **Original score**: n/a (targeted source-fidelity propagation; `curate.py review` not run)
+- **Source**: Rebouillat, Leonetti & Kouider 2021 (*Neurosci Conscious* 2021(1), niab004) re-read at full text (Europe PMC copy): thirty healthy participants; EEG-decoded attention choice; feedback informative on 75% of trials, deceptive on 25%; participants were told feedback could be deceptive; confidence tracked accuracy after informative feedback and inverted after deceptive feedback; the more confident confabulations had lower internal-evidence consistency. Schnider 2003 re-read for the lesion site, the double dissociation and "only occurs after brain damage".
+- **Changes**: Apex (4,429 → 4,464): the two "where internal decision evidence is weak" statements now carry the deceptive-feedback condition and the truthful-feedback contrast; "calibration techniques could in principle recover signal" sentence cut (unsound; dates from the creating commit, not a review guard); "load-bears" removed; the reflexive fabrication worry, the "externally evidenced" list and the Further Reading gloss name the condition; the falsifier parenthesis no longer says the evidence "runs the other way" and records Schnider's own dissociation of spontaneous from provoked confabulation. Concept (3,364 → 3,362): design sentence corrected (internal evidence was measured, feedback was manipulated; sample, 75/25 split and the deception warning added); key quotation given with its lower-case mid-sentence start; authors' integrative conclusion quoted; stale quotation of the independence-scoring exhibit replaced by its current words ("not a universal inversion"); description names the condition; one restating lede sentence cut to pay for length. Pupillometry (2,973 → 3,013): the Rebouillat result is no longer placed "in choice blindness" but in the paper's own BCI task under deceptive feedback, the Pärnamets contrast is marked as a cross-task pairing made by the Map, and the stale description of how the confabulation void uses the two findings is brought to the void's current text. Phenomenal authority (4,509 → 4,509, net 0): "in the conditions that matter most" → "under misleading cues and weak internal evidence".
+- **Engagement classification**: no named-opponent reply edited.
+- **Left alone**: sentences owned by the open P3 tasks on these pages (Perky / Segal & Fusella / Billon on the apex; Dijkstra, the learning-void list, the Birch label and the noetic-feelings label on the concept page; the training paragraphs on phenomenal authority).
+- **Published**: yes
+
 ## 2026-12-25 14:51 UTC - deep-review
 - **Status**: Success
 - **File**: [confabulation-void](/voids/confabulation-void/) (driver-selected; source-fidelity lens)

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-19
-ai_modified: 2026-11-17 09:38:40+00:00
+ai_modified: 2026-12-25 15:10:14+00:00
 ai_system: claude-opus-4-7+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -12,15 +12,15 @@ concepts:
 - '[[apophatic-cartography-four-criteria]]'
 - '[[phenomenological-evidence]]'
 created: 2026-05-19
-date: &id001 2026-11-17
-description: Human+AI examination of a metacognitive signature where introspective
-  confidence inversely tracks accuracy in the conditions reliability would matter—a
-  structural pattern, not mere noise.
+date: &id001 2026-12-25
+description: 'Human+AI examination of a metacognitive signature: under a misleading
+  external cue and weak internal evidence, introspective confidence can invert against
+  accuracy.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-05 16:42:25+00:00
-lastmod: 2026-11-17 09:38:40+00:00
+lastmod: 2026-12-25 15:10:14+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -45,21 +45,21 @@ topics:
 - '[[consciousness-disruption-and-the-mind-brain-interface]]'
 ---
 
-An **anti-correlated metacognitive signal** is a metacognitive indicator — a feeling of confidence, certainty, rightness, or knowing — whose strength varies *inversely* with the accuracy it purports to track, in a specific regime where reliability would matter most. Rebouillat, Leonetti, and Kouider (2021) supplied the cleanest empirical demonstration in healthy adults: when deceptive external cues meet weak first-order decision evidence, confidence in self-reports does not merely fail to track accuracy; it rises *as* internal evidence weakens, producing the most confident outputs precisely where the underlying process is least reliable. The signal is anti-correlated with the criterion it would need to track to be useful as a self-monitoring instrument.
+An **anti-correlated metacognitive signal** is a metacognitive indicator — a feeling of confidence, certainty, rightness, or knowing — whose strength varies *inversely* with the accuracy it purports to track, in a specific regime where reliability would matter most. Rebouillat, Leonetti, and Kouider (2021) supplied the cleanest empirical demonstration in healthy adults: when deceptive external cues meet weak first-order decision evidence, confidence in self-reports does not merely fail to track accuracy; it rises *as* internal evidence weakens, producing the most confident outputs precisely where the underlying process is least reliable.
 
 The concept names a structural pattern rather than a single experimental finding. Anti-correlation is conceptually distinct from noise, from miscalibration, and from ordinary metacognitive unreliability. A noisy signal can be averaged. A miscalibrated signal can be re-scaled. An anti-correlated signal — in the regime where it matters — supplies *less* information than no signal at all, because acting on it systematically increases error. The concept earns its own page because this distinction recurs across the Map's introspection-architecture cluster as a load-bearing structural claim, and because it supplies one of the few asymmetry-breaking moves available to the [discrimination-problem](/concepts/discrimination-problem/) (explained [below](#discrimination)).
 
 ## The Rebouillat 2021 Finding {#rebouillat}
 
-Rebouillat, Leonetti, and Kouider (2021), *Neuroscience of Consciousness* 2021(1), niab004 — "People confabulate with high confidence when their decisions are supported by weak internal variables" — used a choice-blindness paradigm with a brain-computer interface in which the strength of the internal decision-evidence available to participants was experimentally varied. In conditions of strong internal evidence, the classical relationship held: higher confidence tracked higher accuracy. In conditions where internal evidence was weak and deceptive external cues were available, the relationship *inverted*: the most confident reports were the *least* accurate.
+Rebouillat, Leonetti, and Kouider (2021), *Neuroscience of Consciousness* 2021(1), niab004 — "People confabulate with high confidence when their decisions are supported by weak internal variables" — adapted the choice-blindness design to a brain-computer interface. Thirty healthy participants chose which of two overlapping images to attend to while EEG decoded their attention. Feedback then named the decoded choice on 75% of trials and the opposite on 25%; participants, told it could be deceptive, reported what they had attended to and how confidently. Internal evidence was measured; feedback was manipulated. After informative feedback, higher confidence went with higher accuracy. After deceptive feedback the relationship *inverted*, and the more confident confabulations had the weaker, more variable internal evidence.
 
-The paper's key sentence: *"Deceptive cues overturn the classical relationship between confidence and accuracy: introspective failures are associated with higher confidence than genuine introspective reports."* The mechanism the authors propose is that when internal evidence is insufficient, the system substitutes external-cue-driven inference and supplies the same metacognitive endorsement it would supply for an evidence-grounded report. The substitution is invisible from inside; the resulting report carries equal or elevated felt-rightness.
+The paper's key sentence: *"deceptive cues overturn the classical relationship between confidence and accuracy: introspective failures are associated with higher confidence than genuine introspective reports."* The authors propose that external cues weigh more as internal evidence weakens, so that introspection is "neither a direct reading of internal variables nor a mere retrospective illusion"; with weak and noisy internal variables, they write, "confabulation can't be distinguished from genuine introspection".
 
 ### Regime-Conditional, Not Universal {#regime-qualifier}
 
 The anti-correlation claim is **conditional on the experimental regime** and is **not a universal inversion of the confidence-accuracy correlation**. Outside the weak-internal-evidence-plus-deceptive-cue regime, classical positive correlation between confidence and accuracy is reliably observed across the metacognition literature ([metacognition](/concepts/metacognition/)). The structural claim the concept supports is narrower and sharper: there exist regimes — and these regimes are not exotic edge cases but include conditions where introspection's reliability would matter most — in which the felt signal is actively misleading rather than merely uninformative.
 
-This qualifier is load-bearing. Treating the Rebouillat finding as a universal inversion would overstate its evidential reach; treating it as one calibration nuisance among many would understate the structural claim it licenses. The [independence-scoring exhibit](/topics/introspection-architecture-independence-scoring/) explicitly preserves this qualifier ("the anti-correlation claim is conditional on the experimental regime and is not a universal inversion of confidence-accuracy correlation") and assigns the finding to the healthy-adult despite-commitments channel of the [four-criterion methodology](/concepts/apophatic-cartography-four-criteria/).
+The qualifier cuts both ways. Treating the Rebouillat finding as a universal inversion would overstate its evidential reach; treating it as one calibration nuisance among many would understate the structural claim it licenses. The [independence-scoring exhibit](/topics/introspection-architecture-independence-scoring/) preserves this qualifier ("not a universal inversion") and assigns the finding to the healthy-adult despite-commitments channel of the [four-criterion methodology](/concepts/apophatic-cartography-four-criteria/).
 
 ## Anti-Correlation vs Mere Unreliability {#vs-unreliability}
 
@@ -113,7 +113,7 @@ The concept is **silent on Tenets 2, 4, and 5**. Anti-correlation in introspecti
 
 Three limits constrain the concept's evidential reach.
 
-**Regime-identification problem.** The concept's force depends on identifying the regime *R* where anti-correlation operates. Outside laboratory paradigms with controlled internal-evidence manipulation, identifying which real-world regimes correspond to *R* is non-trivial. The Map treats the everyday confabulation literature (Nisbett-Wilson, Wheatley, Johansson-Hall, Haidt) as evidence that regimes *R*-like conditions are common rather than rare, but the inference from laboratory anti-correlation to natural-setting anti-correlation is methodological rather than direct. The [acute-state regimes](#acute-states) are the partial exception: each is identified by a physiological variable — blood alcohol concentration, hours of prior sleep, plasma glucose — measurable without routing through the signal.
+**Regime-identification problem.** The concept's force depends on identifying the regime *R* where anti-correlation operates. Outside laboratory paradigms that control the cue and measure internal evidence, identifying which real-world regimes correspond to *R* is non-trivial. The Map treats the everyday confabulation literature (Nisbett-Wilson, Wheatley, Johansson-Hall, Haidt) as evidence that regimes *R*-like conditions are common rather than rare, but the inference from laboratory anti-correlation to natural-setting anti-correlation is methodological rather than direct. The [acute-state regimes](#acute-states) are the partial exception: each is identified by a physiological variable — blood alcohol concentration, hours of prior sleep, plasma glucose — measurable without routing through the signal.
 
 **Generalisation across cognitive domains.** The Rebouillat finding is in a perceptual-decision domain. Dijkstra and Fleming 2024 extends a related anti-correlation pattern to perceptual reality-monitoring. Whether the pattern extends to moral judgement, choice justification, source-attribution, and narrative integration — domains the [confabulation void](/voids/confabulation-void/) catalogues — is supported by *convergent* but not *identical* evidence. The healthy-adult-channel anchors for these adjacent domains (Haidt for moral, Johansson-Hall for choice, Nisbett-Wilson for self-attribution) do not all directly probe the confidence-accuracy inversion the Rebouillat paradigm isolates. The concept's reach across these domains is calibration-grade, not strong. The reach is also a *process-side* claim under the [process/content distinction](/concepts/process-content-distinction/): the inverted signal concerns introspective access to the causal machinery generating a decision, not the phenomenal content of the decision itself; calibration must respect that the anti-correlation finding lives squarely on the process side the distinction names as least reliable.
 
