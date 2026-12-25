@@ -390,3 +390,33 @@
   subject_articles:
   - voids/vagueness-void.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/12143f9b-3b02-3aac-a4cd-6d9288e33b3a
+  commissioned_at: '2026-12-25T03:08:21.677733+00:00'
+  prompt_summary: Hostile-referee audit of voids/vagueness-void (claims, citations,
+    objections)
+  target_filename: outer-review-2026-12-25-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair academic referee and audit one article
+    from The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind
+    site written largely by AI under a dualist framework: https://unfinishablemap.org/voids/vagueness-void/
+    ("The Vagueness Void"). Fetch the live page directly rather than relying on search
+    indexes, which lag by a day or two; recent edits are listed at https://unfinishablemap.org/workflow/changelog/.
+    Check four things. (1) Claims: which are overstated, unsupported, or presented
+    with more confidence than the argument earns? (2) Citations: verify each cited
+    work exists, that author, year and venue are right, that quotations are verbatim,
+    and that the source actually supports the reading given to it. (3) Counterarguments:
+    what are the strongest objections from the vagueness literature (epistemicism,
+    supervaluationism, degree theories, higher-order vagueness) and from physicalist
+    philosophy of mind that the article ignores or handles weakly? (4) Integration:
+    does it fit, duplicate or contradict the site''s related articles and stated tenets?
+    End your report with a list of concrete potential improvements to specific articles
+    and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit vagueness-void
+  subject_articles:
+  - voids/vagueness-void.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-25-chatgpt-6-3-astra-extra-high.md
