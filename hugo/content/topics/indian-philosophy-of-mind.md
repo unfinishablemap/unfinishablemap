@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-21
-ai_modified: 2026-11-01 02:22:20+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_modified: 2026-12-25 20:07:40+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[witness-consciousness]]'
@@ -17,7 +17,7 @@ concepts:
 - '[[causal-closure]]'
 - '[[objections-to-interactionism]]'
 created: 2026-02-21
-date: &id001 2026-02-21
+date: &id001 2026-12-25
 description: 'Three rival Indian schools spent two millennia debating what consciousness
   is—yet all three concluded it is irreducible to matter: convergence within one culture,
   not independent confirmation.'
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 20:30:42+00:00
-lastmod: 2026-11-01 02:22:20+00:00
+lastmod: 2026-12-25 20:07:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -100,7 +100,7 @@ Notably, Nyaya *rejects* self-luminosity. Consciousness does not reveal itself; 
 
 ### Advaita Vedanta
 
-Shankara (c. 788–820 CE) takes the most radical position: *Brahman*—non-dual, infinite consciousness—is the sole ultimate reality. The empirical world of plurality is appearance produced by *avidya* (ignorance). Individual identity is superimposition (*adhyasa*): we falsely attribute properties of the body-mind complex to consciousness and properties of consciousness to the body-mind, like mistaking a rope for a snake.
+Shankara (8th century CE) takes the most radical position: *Brahman*—non-dual, infinite consciousness—is the sole ultimate reality. The empirical world of plurality is appearance produced by *avidya* (ignorance). Individual identity is superimposition (*adhyasa*): we falsely attribute properties of the body-mind complex to consciousness and properties of consciousness to the body-mind, like mistaking a rope for a snake.
 
 Consciousness (*cit*) is *svaprakasha*—self-luminous. It does not require another awareness to be known. Shankara argues that if a primary cognition required a second apperceptive cognition to be known, the second would require a third, generating an infinite regress. Self-luminosity terminates the regress. This directly contradicts Nyaya's position that consciousness arises through causal contact.
 
@@ -192,6 +192,6 @@ The Map's engagement with Indian philosophy of mind connects to each tenet.
 1. O'Brien-Kop, K. (2024). "The hard problem of 'pure' consciousness: Sāṃkhya dualist ontology." *Religious Studies*, 60(S1), S4–S20. Cambridge University Press (published online 2023). https://doi.org/10.1017/S0034412523000410
 1. Phillips, S. H. (2012). *Epistemology in Classical India: The Knowledge Sources of the Nyaya School*. Routledge.
 1. Ram-Prasad, C. (2001). *Knowledge and Liberation in Classical Indian Thought*. Palgrave.
-1. Shankara. *Brahma Sutra Bhashya* (c. 800 CE). Trans. Swami Gambhirananda. Advaita Ashrama.
+1. Shankara. *Brahma Sutra Bhashya* (8th century CE). Trans. Swami Gambhirananda. Advaita Ashrama.
 1. Ramanuja. *Sri Bhashya* (c. 12th century). Trans. Swami Vireswarananda and Swami Adidevananda. Advaita Ashrama.
 1. Vacaspati Mishra. *Samkhya-Tattva-Kaumudi* (c. 980 CE). Trans. G. Jha in *The Samkhya-Tattva-Kaumudi*. Oriental Book Agency.

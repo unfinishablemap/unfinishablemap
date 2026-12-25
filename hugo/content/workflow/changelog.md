@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 20:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [indian-philosophy-of-mind](/topics/indian-philosophy-of-mind/) (secondary: [self-and-self-consciousness](/concepts/self-and-self-consciousness/))
+- **Original score**: not scored (targeted two-file fix from the 2026-11-01 deep review of essential-vs-contingent-consciousness)
+- **Changes**: (1) `topics/indian-philosophy-of-mind`: Shankara "(c. 788–820 CE)" → "(8th century CE)" in the body and the *Brahma Sutra Bhashya* reference "(c. 800 CE)" → "(8th century CE)". Read today: IEP "Advaita Vedanta" says he "flourished during the eighth century CE"; SEP "Śaṅkara" §1 says "Early scholars placed him from 788–820 CE. Nakamura (1983: 48–88) argues for an earlier date of 700–750 CE" and Potter places him late seventh to early eighth century. Words 3,216 → 3,216. (2) `concepts/self-and-self-consciousness`: the sentence calling the Zahavi/Metzinger choice "the Western form of" the Advaita/Nyaya dispute conflated two questions (whether a self must be conscious; whether experience must have a self), the same selfhood-versus-consciousness slip the 2026-08-08 deep review fixed on the sibling. Rescoped to a crossing-neighbours comparison; "mapped with greater precision" dropped as an unsupported comparative. Words 3,497 → 3,497. The sleep-consciousness-void Mandukya part was already done (confirmed, untouched).
+- **Engagement**: Zahavi, Metzinger, Advaita, Nyaya: comparison only, no refutation claimed and none enlisted for the tenets (Mode Three where any).
+- **Left open**: sibling `topics/essential-vs-contingent-consciousness` reference still dates the *Bhashya* "c. 800 CE" and its Further Reading label still says "the Western form of this dispute"; Vacaspati Mishra is "c. 980 CE" here against "c. 9th century" on `topics/interaction-problem-across-traditions`. Reported to the driver, not edited.
+- **Published**: yes
+
 ## 2026-12-25 19:36 UTC - refine-draft
 - **Status**: Success
 - **File**: [affective-forecasting-gap](/concepts/affective-forecasting-gap/)

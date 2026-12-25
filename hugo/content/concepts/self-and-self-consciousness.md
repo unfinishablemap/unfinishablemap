@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-01
-ai_modified: 2026-12-13 16:11:19+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-25 20:07:40+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
 - /concepts/self-and-consciousness/
@@ -31,7 +31,7 @@ concepts:
 - '[[illusionism]]'
 - '[[mine-ness]]'
 created: 2026-01-14
-date: &id001 2026-12-13
+date: &id001 2026-12-25
 description: The minimal self is the structural for-me-ness of every conscious experience,
   not an addition to consciousness. Self-consciousness—the reflexive awareness of
   this structure—resists construction from non-reflexive parts; the Map's dualist
@@ -40,7 +40,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 09:10:00+00:00
-lastmod: 2026-12-13 16:11:19+00:00
+lastmod: 2026-12-25 20:07:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -144,7 +144,7 @@ The Zahavi/Metzinger question cannot be decided by ego-dissolution reports alone
 
 The contemporary predictive-processing form of the Metzingerian deflation is Chris Letheby's self-fictionalism, on which the felt self is a high-precision Bayesian prior with no referent. Reports leave the question above open: does *any* minimal self survive deep dissolution, or is residual "witnessing" a model component that relaxation can remove? [predictive-self-binding-and-the-naturalist-challenge](/topics/predictive-self-binding-and-the-naturalist-challenge/) develops the Map's wager that pre-reflective for-me-ness persists when the narrative self-model is in abeyance.
 
-This Zahavi/Metzinger choice is the Western form of a dispute the classical Indian schools mapped with greater precision: whether the non-physical aspect of mind is *essentially* conscious (Advaita) or only *contingently* so (Nyaya's adventitious-quality view). [Essential vs. contingent consciousness](/topics/essential-vs-contingent-consciousness/) develops the parallel and shows the same evidential caution applies: the lean is a metaphysical commitment, not an empirically forced result.
+This Zahavi/Metzinger choice has a classical Indian neighbour that crosses it. Advaita and Nyaya dispute whether a self must be conscious (Advaita: *essentially*; Nyaya: only adventitiously); Zahavi and Metzinger, whether experience must have a self. [Essential vs. contingent consciousness](/topics/essential-vs-contingent-consciousness/) develops the comparison and shows the same evidential caution applies: the lean is a metaphysical commitment, not an empirically forced result.
 
 ## Constitutive as Kind, Not as Degree
 
