@@ -4,7 +4,7 @@ description: "Agency is the allocation of attention over time. Within the Map's 
 created: 2026-01-31
 modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-25T20:53:12+00:00
+ai_modified: 2026-12-25T23:08:26+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -71,7 +71,7 @@ Consider the constraints:
 
 ## Attentional Skill as Agency Enhancement
 
-The framework yields a practical corollary: *improving attentional skills increases the range and depth of conscious agency*.
+The framework yields a practical corollary: *attentional skill improves how a narrow channel of conscious agency is spent*—across more contents, each held longer.
 
 [[meditation-and-consciousness-modes|Contemplative practices]] train different attentional capacities:
 
@@ -82,7 +82,7 @@ The framework yields a practical corollary: *improving attentional skills increa
 | Meta-awareness | Noticing where attention has gone | Ability to redirect attention deliberately |
 | Cognitive defusion | Separating attention from content | Ability to disengage from unhelpful patterns |
 
-These aren't merely subjective improvements. Within the Map's framework, they are *expansions of conscious causal power*. A meditator who can sustain focus for thirty minutes has more "attentional capital" to invest than someone whose attention scatters every thirty seconds. Training seems not to widen the channel: Zheng and Meister report well-practised motor subjects and memory-contest champions near 10 bits/s. What it changes, on the Map's reading, is allocation: how long a selection is held, at what felt cost, over how many available contents.
+These aren't merely subjective improvements. Within the Map's framework, they change how conscious causal power is spent. A meditator who can sustain focus for thirty minutes has more "attentional capital" to invest than someone whose attention scatters every thirty seconds. Training seems not to widen the channel: Zheng and Meister report well-practised motor subjects and memory-contest champions near 10 bits/s. Whether any skill carries beyond the practised task is unsettled: working-memory training gains have not reliably transferred (below), and expert speed is plausibly part automatisation, which on this page's account takes habituated contents out of attention. What training changes, on the Map's reading, is allocation: how long a selection is held, at what felt cost, over how many available contents.
 
 [[mental-effort|Mental effort]] phenomenology supports this interpretation. Sustaining attention *feels* effortful—there's a phenomenal cost. This felt effort corresponds to genuine work: whatever the mechanism, sustained attention holds neural patterns stable against competing alternatives. Training reduces the effort required for equivalent focus, which is to say it increases attentional efficiency—more stabilisation per unit of felt cost. Schwartz & Begley (2002) cite OCD patients who completed cognitive-behavioural therapy showing altered caudate metabolism on PET imaging—though the original study had only 18 participants and its metabolic finding has not been replicated with the same method outside the UCLA group; Nakatani et al. (2003) did find a right-caudate decrease after behaviour therapy in 22 patients, measured by blood flow (see [[clinical-neuroplasticity-evidence-for-bidirectional-causation|clinical neuroplasticity evidence]]). The finding is suggestive but the causal role of attentional effort specifically, versus behavioural change more broadly, remains an open question.
 
@@ -201,7 +201,7 @@ The bandwidth limit constrains *what* consciousness can influence, not *whether*
 
 Attentional economics reframes agency from discrete decisions to the ongoing allocation of a scarce conscious resource.
 
-The practical implication is significant: within the Map's framework, **attention training is metaphysically agency-enhancing**. Meditation, contemplative practice, and cognitive-behavioural techniques don't merely improve subjective well-being—they expand the scope and depth of conscious causal power. Freedom scales with attentional skill.
+The practical implication is significant: within the Map's framework, **attention training is metaphysically agency-enhancing**. Meditation, contemplative practice, and cognitive-behavioural techniques don't merely improve subjective well-being—they change how a narrow channel of conscious influence is spent. Freedom scales with attentional skill.
 
 This connects the abstract commitments of the tenets—dualism, bidirectional interaction, minimal quantum influence—to lived practice. The Map's framework isn't just a philosophical position to believe. It's a framework that suggests specific interventions (attention training) have specific metaphysical payoffs (expanded agency). The economics of attention bridges theory and practice.
 

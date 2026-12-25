@@ -6,6 +6,13 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 ---
 
 
+## 2026-12-25 23:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [[attentional-economics]]
+- **Original score**: not scored (targeted pass on priority 2 of [[reviews/pessimistic-2026-12-25-fork-installed-prose-2]]; `curate.py review` not run)
+- **Changes**: Regraded three older statements of expansion to the allocation reading installed at 20:53Z. (1) "Within the Map's framework, they are *expansions of conscious causal power*." → "Within the Map's framework, they change how conscious causal power is spent." (2) Summary: "they expand the scope and depth of conscious causal power" → "they change how a narrow channel of conscious influence is spent". (3) Corollary: "*improving attentional skills increases the range and depth of conscious agency*." → "*attentional skill improves how a narrow channel of conscious agency is spent*—across more contents, each held longer." "Range" kept in the sense of contents attention can be directed to, which the page's habituation section and the allocation sentence ("over how many available contents") support. (4) Added the open question between the Zheng and Meister sentence and the allocation sentence: "Whether any skill carries beyond the practised task is unsettled: working-memory training gains have not reliably transferred (below), and expert speed is plausibly part automatisation, which on this page's account takes habituated contents out of attention." Placed there, not at the paragraph end, so the next paragraph's "this interpretation" still points at the allocation reading; "What it changes" became "What training changes" to keep the subject. No new source cited; the allocation reading stays the Map's. Length 3,131 → 3,175 by analyze_length (concepts hard 3,500). Not edited (owned by open tasks): the Tenet 2 gloss, "Mental effort phenomenology supports this interpretation", the Bischof-Köhler sentence, the Responsibility Gradient paragraph. Left standing and reported to the driver: four further statements of expansion ("They expand the scope of what consciousness can influence"; "Training attention *expands conscious causal power*" with "grants the expansion too" and "whose power expands"; "training attention expands conscious causal power" in the first objection reply; "expanded agency" in the Summary), and "bandwidth" named as a dimension varying between agents.
+- **Published**: yes
+
 ## 2026-12-25 22:57 UTC - refine-draft
 - **Status**: Success
 - **File**: [[penfield-interactionist-dualism]]
