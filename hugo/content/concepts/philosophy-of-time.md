@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-11-16 02:20:52+00:00
+ai_modified: 2026-12-25 17:51:49+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -16,14 +16,14 @@ concepts:
 - '[[haecceity]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-16
-date: &id001 2026-11-16
+date: &id001 2026-12-25
 description: A-theory versus B-theory, presentism, eternalism, and the growing block
   view. How consciousness may participate in constituting experienced temporal structure.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-05 20:02:24+00:00
-lastmod: 2026-11-16 02:20:52+00:00
+lastmod: 2026-12-25 17:51:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -143,7 +143,7 @@ Any framework connecting consciousness to quantum collapse—and thereby to temp
 
 Three responses preserve the framework:
 
-**First, decoherence doesn't solve the measurement problem.** Decoherence explains why we don't observe macroscopic superpositions—interference effects wash out through environmental entanglement. But it doesn't explain why we see *definite* outcomes rather than superpositions of ourselves observing different results. As Tomaz, Mattos, and Barbatti (2025) note: "After the basis is chosen and quantum superpositions are suppressed, the system still remains in a mixture of possible outcomes. Decoherence does not tell how and why only one of these outcomes is measured." The selector problem remains—and consciousness remains a candidate selector, acting after decoherence has selected preferred bases.
+**First, decoherence doesn't solve the measurement problem.** Decoherence explains why we don't observe macroscopic superpositions—interference effects wash out through environmental entanglement. But it doesn't explain why we see *definite* outcomes rather than superpositions of ourselves observing different results. As Tomaz, Mattos, and Barbatti (2025) note: "After the basis is chosen and quantum superpositions are suppressed, the system remains in a mixture of possible outcomes. Decoherence does not tell how and why only one of these outcomes is measured." The selector problem remains—and consciousness remains a candidate selector, acting after decoherence has selected preferred bases.
 
 **Second, biological quantum effects indicate evolution's capacity.** On the leading but unsettled model, [avian magnetoreception](/concepts/radical-pair-magnetoreception/) needs radical-pair spin coherence lasting microseconds in warm living tissue. The avian compass radical pair's spin-coherence lifetime has not been measured; broadband radiofrequency experiments on migratory birds suggest roughly 2–10 µs (Kobylkov et al. 2019), two to three orders of magnitude below the millisecond timescales of neural signalling, and the older "at least tens of microseconds" (Gauger et al. 2011) depends on a single-frequency result that has not replicated. Enzyme catalysis exploits quantum tunnelling. If evolution can optimise quantum effects for navigation and chemistry, it might optimise them for consciousness. The categorical objection ("warm systems cannot exhibit quantum behaviour") has been empirically falsified.
 

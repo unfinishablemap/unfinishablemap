@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-12-17 22:42:35+00:00
+ai_modified: 2026-12-25 17:51:49+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -22,14 +22,14 @@ concepts:
 - '[[combination-problem]]'
 - '[[mental-causation-and-downward-causation]]'
 created: 2026-01-16
-date: &id001 2026-12-17
+date: &id001 2026-12-25
 description: How quantum wave functions collapsed before conscious observers existed.
   Objective reduction provides baseline collapse; consciousness preempts outcomes.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 03:09:01+00:00
-lastmod: 2026-12-17 22:42:35+00:00
+lastmod: 2026-12-25 17:51:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -96,7 +96,7 @@ Under this view, consciousness doesn't *trigger* collapse; it *emerges from* or 
 
 The mainstream physics response denies that collapse is a real process requiring explanation. [decoherence](/concepts/decoherence/)—the spreading of quantum coherence into environmental degrees of freedom—explains why macroscopic objects don't exhibit superposition. Collapse is apparent, not fundamental.
 
-But decoherence alone doesn't solve the [measurement problem](/concepts/measurement-problem/). As a 2025 comprehensive review notes: "After the basis is chosen and quantum superpositions are suppressed, the system still remains in a mixture of possible outcomes. Decoherence does not tell how and why only one of these outcomes is measured." Decoherence paired with Many Worlds claims no selection happens—all outcomes occur. But the Map's [No Many Worlds](/tenets/#no-many-worlds) tenet rejects this, leaving the question of what selects outcomes unanswered. The [structural parallel between the measurement problem and the hard problem](/topics/quantum-measurement-and-consciousness/) suggests both problems share the same underlying difficulty: where first-person facts enter third-person descriptions.
+But decoherence alone doesn't solve the [measurement problem](/concepts/measurement-problem/). As a 2025 comprehensive review notes: "After the basis is chosen and quantum superpositions are suppressed, the system remains in a mixture of possible outcomes. Decoherence does not tell how and why only one of these outcomes is measured." Decoherence paired with Many Worlds claims no selection happens—all outcomes occur. But the Map's [No Many Worlds](/tenets/#no-many-worlds) tenet rejects this, leaving the question of what selects outcomes unanswered. The [structural parallel between the measurement problem and the hard problem](/topics/quantum-measurement-and-consciousness/) suggests both problems share the same underlying difficulty: where first-person facts enter third-person descriptions.
 
 The rival's strongest form needs no environment at all. Danielson, Satishchandran and Wald show that any Killing horizon—a black hole's, an accelerated lab's Rindler horizon, de Sitter's cosmological horizon—harvests which-path information as a flux of soft gravitons and photons, decohering a stationary superposition in finite time on unmodified quantum field theory in curved spacetime, with no collapse postulate. The mechanism is horizon-specific rather than a general gravitational classicalising agent: the authors' own follow-up finds no such decoherence outside a static star, even though the vacuum there resembles the Boulware vacuum around a black hole. Its cosmological bite is slight: the authors put the de Sitter decoherence time "much larger than the Hubble time" for any ordinary charge. Horizon decoherence would in any case be limited "to negligibly small values" on some proposed area-quantisation scales, Fahn and Pesci (2025) argue, once quantum-geometric effects are taken into account. And it delivers a mixed density matrix, not a definite outcome—the mixedness obtained by tracing over degrees of freedom behind a causal horizon, so the global state stays pure and every branch survives. That residue is Everettian in structure—what the fourth tenet rejects—so the reply just given covers horizon decoherence unaltered.
 

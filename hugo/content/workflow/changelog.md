@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 17:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: [philosophy-of-time](/concepts/philosophy-of-time/), [prebiotic-collapse](/concepts/prebiotic-collapse/)
+- **Changes**: the Tomaz, Mattos & Barbatti (2025) quotation switched from the arXiv v2 wording ("still remains in a mixture") to the v3 wording ("remains in a mixture"), which the reference now resolves to; arXiv v3 re-fetched and the sentence found verbatim. One word shorter on each page. The published journal text was not opened. Applied inline by the driver.
+
 ## 2026-12-25 17:38 UTC - coalesce
 - **Status**: Abandoned (no pair cleared every test; nothing merged, archived or edited). Second coalesce run today; the 07:29 merge (`concepts/timing-gap-problem` into `topics/quantum-neural-timing-constraints`, commit 3b7cf95817) was not touched.
 - **Section counts** (`tools.evolution.state.count_section_files` / `ls` minus sidecars): topics 370 / 370 (the function counts the `.refinement-log` sidecar and drops the index page; 369 articles), concepts 369 / 370 (369 articles plus the index page), voids 124 / 125 (124 articles plus the index page).
