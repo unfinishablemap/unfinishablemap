@@ -4,7 +4,7 @@ description: "Human+AI exploration of why almost every concept consciousness use
 created: 2026-04-30
 modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-25T11:52:55+00:00
+ai_modified: 2026-12-25T12:21:45+00:00
 last_deep_review: 2026-12-18T01:47:21+00:00
 draft: false
 topics:
@@ -67,7 +67,7 @@ For almost any concept *C*, there is an incremental series along which *C* neith
 
 Williamson's epistemic theory ([[#references|Williamson 1994]]) preserves classical logic by accepting that vague terms have sharp boundaries fixed, unknowably, by patterns of usage. The position survives because of his **margin-for-error principle**: if a subject knows *p*, then in all situations similar enough to the subject's actual situation, *p* is still true. Any belief sharp enough to identify the cut-off of "tall" would fail this constraint—the cut-offs of vague predicates are unknowable in principle, not merely in practice. Williamson predicts this unknowability and treats it as a feature of the view, not a cost.
 
-Supervaluationism, fuzzy logic, contextualism, and intuitionism each reject sharp cut-offs but inherit revenge problems. Supervaluationism ([[#references|Cobreros & Tranchini 2019]]) preserves classical consequence by treating a sentence as true iff true under all admissible precisifications—but which precisifications count as "admissible" is itself vague. Bobzien's 2024 modal "generic solution" is compatible with several theories, showing the Sorites is *technically* dissolvable while leaving the underlying metaphysics underdetermined. No theory dissolves the void without paying somewhere.
+Supervaluationism, fuzzy logic, contextualism, and intuitionism each reject sharp cut-offs but inherit revenge problems. Supervaluationism ([[#references|Cobreros & Tranchini 2019]]) preserves classical consequence by treating a sentence as true iff true under all admissible precisifications—but which precisifications count as "admissible" is itself vague. Bobzien's 2024 modal "generic solution" claims revenge-proofness across several theories by staying agnostic about where the borderline zone starts and ends. No theory dissolves the void without paying somewhere.
 
 The Sorites face is primarily *Unexplorable* in the sense the [[three-kinds-of-void|three-kinds typology]] reserves for limits that resist mapping by their own architecture: any method deployed from inside must itself use *C*-judgements, and is subject to the same indeterminacy it tries to resolve. It carries an Occluded trace as well, because vague predicates leave third-person signatures—patterns of disagreement, hedging, and graded assent across competent users. What keeps the dominant classification Unexplorable is the direction of the residue: the Sorites face's traces point *outward*, at public usage a mind can study in others, and the architecture that defeats mapping is the logical one (no cut-off survives incremental pressure), not a perceptual blind spot. The introspective face below inverts this—its traces exist too, but the system cannot perceive its *own* borderlines from within, so occlusion rather than logical resistance does the work. The two faces share a logical structure and differ only in whether unmappability is owed chiefly to the logic or to the first-person blind spot—exactly the distinction the typology tracks.
 
@@ -85,7 +85,7 @@ This face also intersects [[mutation-void]]: for inward concepts, the asking can
 
 ### The Higher-Order Face (Unexplorable)
 
-The borderline of borderline cases is itself borderline. The vagueness of "tall" generates a vagueness of "borderline-tall", which generates a vagueness of "borderline-borderline-tall", with no fixed point accessible from inside and no determinate hierarchy of orders that the system whose concepts they govern can survey. Williamson's account preserves classical logic by *predicting* unknowable cut-offs at every order—a consequence the view embraces rather than a price it pays. Supervaluationism makes higher-order vagueness explicit but admits an indefinite hierarchy of "admissibility" predicates each itself vague. The hierarchy has no top from inside.
+The borderline of borderline cases is itself borderline. On the hierarchical picture the vagueness of "tall" generates a vagueness of "borderline-tall", then of "borderline-borderline-tall"; on Bobzien's columnar picture the same cases are borderline at every order. Either way, no boundary is accessible from inside. Williamson's account preserves classical logic by *predicting* unknowable cut-offs at every order—a consequence the view embraces rather than a price it pays. Supervaluationism makes higher-order vagueness explicit but admits an indefinite hierarchy of "admissibility" predicates each itself vague. Whether the orders ever run out is disputed.
 
 This face is meta: it concerns the metalanguage in which the other faces are stated. The Schwitzgebel/Simon/Antony exchanges illustrate the risk: the dispute over whether phenomenal concepts admit borderlines is conducted in a metalanguage of vague terms (*conceivable*, *competent*, *borderline*), so it may not be resolvable from inside. Like the Sorites face, this is *Unexplorable*—but its unexplorability operates one level up from the level of concept application.
 

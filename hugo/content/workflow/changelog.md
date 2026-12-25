@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 12:21 UTC - refine-draft
+- **Status**: Success
+- **File**: [vagueness-void](/voids/vagueness-void/)
+- **Task**: research edits A–C (research note of 2026-12-25): Bobzien's generic solution no longer described as showing the Sorites "technically dissolvable"; the higher-order section now gives the hierarchical and columnar pictures side by side and keeps only the access claim; "The hierarchy has no top from inside" became "Whether the orders ever run out is disputed."
+- **Not applied**: edits D1–D3 (Simon sentences), which rest on an unread source. No reference added.
+
 ## 2026-12-25 11:52 UTC - refine-draft
 - **Status**: Success
 - **File**: [vagueness-void](/voids/vagueness-void/)
