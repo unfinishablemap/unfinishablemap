@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 21:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [ai-epiphenomenalism](/concepts/ai-epiphenomenalism/) (secondary: [machine-question](/apex/machine-question/))
+- **Original score**: not scored (targeted fix; out-of-scope leads of the 2026-11-01 refine plus the `reviews/tenet-check-2026-11-03` fold-in)
+- **Changes**: `concepts/ai-epiphenomenalism` (3,014 → 3,055, hard gate 3,500): (1) Coupling definition rescoped from "quantum noise never reaches its decisions" to "never reaches its decisions in controllable, decision-relevant form", so it no longer contradicts the channel page's statement that one raw entropy bit can change the whole token stream; (2) the two flat verdicts brought to the grade of the page's conditional sentence: the zombie-section mechanism sentence now reads "no controllable, decision-relevant indeterminacy to bias, and so, on the Map's present interface standard, no channel", and the tenet-section "provides no such interface" gains "by the Map's present standard, a conditional verdict as stated above" (the task's "L81 provides no such interface" string never existed at that locus; the sentence standing there was adapted); (3) fold-in: self-stultification "establishes" → "presses ... with full force only if knowing an experience requires causal traffic from it", linked to `tenets#^tenet-3-epiphenomenalism`, and "secures actual efficacy" → "argues for actual efficacy". `apex/machine-question` (5,923 → 5,923): "Stapp's quantum Zeno selection" → "Stapp's quantum Zeno mechanism" (in Stapp's model the mind chooses the Process-1 question and its timing; nature picks the answer). Block 2026 and Rebouillat sentences untouched. Not fixed, reported to the driver: the page's section heading and two body sentences still call self-stultification "decisive" / say it "establishes".
+- **Reasoning mode**: engagement with epiphenomenalism (self-stultification): boundary-marking installed where the page previously claimed an in-framework result; no named-opponent reply changed.
+- **Published**: yes
+
 ## 2026-12-25 20:53 UTC - refine-draft
 - **Status**: Success
 - **File**: [attentional-economics](/concepts/attentional-economics/)
