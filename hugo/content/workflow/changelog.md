@@ -1,14 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 14:51:44+00:00
+ai_modified: 2026-12-25 17:38:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 14:51:44+00:00
+lastmod: 2026-12-25 17:38:46+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 17:38 UTC - coalesce
+- **Status**: Abandoned (no pair cleared every test; nothing merged, archived or edited). Second coalesce run today; the 07:29 merge (`concepts/timing-gap-problem` into `topics/quantum-neural-timing-constraints`, commit 3b7cf95817) was not touched.
+- **Section counts** (`tools.evolution.state.count_section_files` / `ls` minus sidecars): topics 370 / 370 (the function counts the `.refinement-log` sidecar and drops the index page; 369 articles), concepts 369 / 370 (369 articles plus the index page), voids 124 / 125 (124 articles plus the index page).
+- **Pool** (sidecar and section index pages removed first; no page under 300 words): topics 369, concepts 369, voids 124. Same-section pairs: 67,896 / 67,896 / 7,626. Pairs whose plain sum sits 150 or more below the hard gate (topics 4,000, concepts 3,500, voids 3,000; gate `>=`): topics 0 (two smallest 2,112 + 2,208 = 4,320 against 3,850), concepts 21, voids 0 (1,914 + 2,140 = 4,054 against 2,850).
+- **Method**: TF-IDF cosine over body prose for every same-section pair; for the 400 closest in each section, merged length estimated as the longer page plus the shorter page's paragraphs with no close counterpart in it. Lowest estimate: topics 5,030, concepts 3,800, voids 4,515. Of the 21 concepts pairs that fit by sum, 20 have cosine 0.09 or less (unrelated subjects).
+- **Best three rejected pairs** (words by `analyze_length`):
+  - `concepts/phenomenal-depth` (1,475; created 2026-02-13, ai_modified 2026-09-25) + `concepts/phenomenal-presentation` (1,572; created 2026-06-22, ai_modified 2026-07-27): sum 3,047, cosine 0.13, merged about 2,950; affordable and past the age floor. Fails test 2 (the presentation page carries a "Versus [phenomenal-depth](/concepts/phenomenal-depth/)" paragraph at L54: layered structure within a state against the passive givenness of the state, split by design) and test 4 (open P3 refine-draft on `phenomenal-presentation` L44/L56, Status pending, generated 2026-12-04). Test 6 also fails if depth were the archived page (46 inbound files; presentation has 19).
+  - `concepts/visual-consciousness` (2,172; 2026-02-01, 2026-10-02) + `concepts/perception` (1,671; 2026-03-23, 2026-07-06): sum 3,843, cosine 0.23, merged about 3,800 against the 3,350 ceiling. Fails test 1, test 2 (general concept and one modality), test 4 (pending P3 on `visual-consciousness` L116/L120; pending P3 naming `perception` L90 as a secondary file) and test 6 (42 and 44 inbound files).
+  - `concepts/subjective-aim` (2,142; 2026-02-13, 2026-12-24) + `concepts/prehension` (1,988; 2026-02-09, 2026-10-22): sum 4,130, cosine 0.31, merged about 4,020 against 3,350. Fails test 1, test 2 (two distinct Whiteheadian terms), test 3 (`subjective-aim` edited 2026-12-24) and test 6 (45 and 48 inbound files).
+- **Closest by similarity, all far over length**: `selection-only-channel` + `channel-class-taxonomy` (cosine 0.46, sum 6,219), `consciousness-as-amplifier` + `baseline-cognition` (0.45, 6,142), `phenomenal-sorites-problem` + `coupling-engagement-condition` (0.44, 5,926), `topics/indexical-identity-quantum-measurement` + `quantum-measurement-and-subjective-probability` (0.41, 6,267), `voids/mattering-void` + `relevance-void` (0.31, 4,900 against 2,850).
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-25 17:08 UTC - refine-draft
 - **Status**: Success
