@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 17:01 UTC - deep-review
+- **Status**: Success
+- **File**: [intrinsic-nature-void](/voids/intrinsic-nature-void/)
+- **Lens**: source fidelity (driver-selected; seventh deep review). Every quotation and attributed claim re-opened at a downloaded copy: Russell 1927, Eddington 1928, Kant (Kemp Smith), *Monadology*, *Meditations* II and VI, McGinn 1989, Chalmers 2013, Maimonides *Guide* I.58-59, SEP Russellian Monism, Nāgārjuna, Maimonides, Pseudo-Dionysius, Structural Realism. Not reached: Meillassoux, Pseudo-Dionysius primary, Worrall full text.
+- **Word count**: 2380 → 2500 (+120; voids hard 3000)
+- **Critical issues addressed**: 12. Chalmers "proposes ... defined entirely by" restored to his "for now they are characterized schematically"; Kant-via-SEP "much" restored; Descartes's modes of thought restored; "only" dropped from the apophatic sentence (Guide I.59); "are one void" and the description's "shows why" regraded to "may be", with one sentence stating that Russellian monism is a live rival and the gap is shared ground ([P-RR4](/positions/replies-to-rivals/#p-rr4), [P-V3](/positions/voids-as-evidence/#p-v3)); two stale Map-internal glosses rewritten to their siblings (physical-completeness, consciousness-and-mathematics); "Every physical description is relational" scoped to the Russell–Eddington reading; "We know it must support" regraded; the one-branch reading marked as a framework-boundary commitment; inverted-spectrum and higher-order cases marked as conceivability; Russell's own exception for percepts attributed.
+- **Medium issues addressed**: 2 (Kant reference year 1781/1787; reference entries for Westerhoff's SEP Nāgārjuna and Maimonides, both opened today)
+- **Enhancements made**: 1 (first body link to [russellian-monism](/concepts/russellian-monism/))
+- **Reasoning modes**: engagement with Russellian monism: Mode Three; reported as a live rival, nothing refuted. Engagement with structure-only views: Mode Three, unchanged. Engagement with functionalism and higher-order theories: in-framework explanatory-gap reply, its modal premise now marked as conceivability.
+- **Research note**: seven bracketed corrections in [voids-intrinsic-nature-void-2026-01-27](/research/voids-intrinsic-nature-void-2026-01-27/); nothing rewritten.
+- **Left for the open P3 task on this page**: the uncredited SEP sentence in the lead, "consistent failure", and the exception-versus-opacity seam ("Neither method can, in principle").
+- **Output**: [deep-review-2026-12-25-intrinsic-nature-void](/reviews/deep-review-2026-12-25-intrinsic-nature-void/)
+
 ## 2026-12-25 16:36 UTC - refine-draft
 - **Status**: Success
 - **Files**: [inheritance-problem-for-the-psychophysical-law](/topics/inheritance-problem-for-the-psychophysical-law/), [neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition](/topics/neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition/), [evolution-under-dualism](/topics/evolution-under-dualism/)

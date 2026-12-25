@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-12-22 14:09:18+00:00
+ai_modified: 2026-12-25 17:00:14+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-2
 author: null
 concepts:
@@ -14,7 +14,7 @@ date: &id001 2026-01-27
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-22 14:09:18+00:00
+lastmod: 2026-12-25 17:00:14+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -49,7 +49,7 @@ Physics describes what matter *does*—mass attracts, charge repels, particles s
   - Fundamental entities have "quiddities"—intrinsic natures—not specified in physical theory
   - Some of these quiddities may be crucial to consciousness
 - **Tenet alignment**: Directly supports dualism by showing physics cannot capture the intrinsic nature that consciousness reveals
-- **Quote**: "Physics tells us what mass and charge do, e.g., how they dispose objects to move toward or away from each other, but not what mass and charge are."
+- **Quote**: "Physics tells us what mass and charge do, e.g., how they dispose objects to move toward or away from each other, but not what mass and charge are." [Correction 2026-12-25: the opening is altered. SEP §1 reads "as it is sometimes put, physics describes what mass and charge do, e.g., how they dispose objects to move toward or away from each other, but not what mass and charge are": a reported slogan, in the entry's words, with "describes", not "tells us".]
 
 ### Internet Encyclopedia of Philosophy: Humility Regarding Intrinsic Properties
 - **URL**: https://iep.utm.edu/humili-p/
@@ -60,7 +60,7 @@ Physics describes what matter *does*—mass attracts, charge repels, particles s
   - Contemporary Russellian monists endorse this: we know little about quiddities beyond theoretical roles
   - This isn't pessimism—it's precision about the limits of structural knowledge
 - **Tenet alignment**: Supports Occam's Razor Has Limits—the simplest physical theory leaves crucial reality undescribed
-- **Quote**: "Kant denies that we know much about the nature of the absolutely intrinsic properties that he thinks must exist."
+- **Quote**: "Kant denies that we know much about the nature of the absolutely intrinsic properties that he thinks must exist." [Correction 2026-12-25: this sentence is not in the IEP entry (0 matches for "must exist" on 2026-12-25). It is SEP "Russellian Monism" §2.1, where the subject is "he": "he denies that we know much about the nature of the absolutely intrinsic properties that he thinks must exist". The same section says that for Kant matter itself has no absolutely intrinsic properties.]
 
 ### Aeon: Panpsychism is Crazy, But Most Probably True (Philip Goff)
 - **URL**: https://aeon.co/ideas/panpsychism-is-crazy-but-its-also-most-probably-true
@@ -71,13 +71,13 @@ Physics describes what matter *does*—mass attracts, charge repels, particles s
   - "All we get from physics is this big black-and-white abstract structure, which we must somehow colour in with intrinsic nature"
   - Panpsychism proposes colouring it all in with consciousness
 - **Tenet alignment**: Provides framework where consciousness is fundamental, supporting dualism
-- **Quote**: "Physics tells us absolutely nothing about what philosophers like to call the intrinsic nature of matter: what matter is in and of itself."
+- **Quote**: "Physics tells us absolutely nothing about what philosophers like to call the intrinsic nature of matter: what matter is in and of itself." [Correction 2026-12-25: not found in the cited Aeon piece as fetched 2026-12-25. Its nearest sentences are "physical science gives us rich information about the behaviour of matter but leaves us completely in the dark about its intrinsic nature" and "physics tells us nothing about the intrinsic nature of the entities it talks about". Treat the quoted wording as unsourced.]
 
 ### Wikipedia: Cognitive Closure (Philosophy)
 - **URL**: https://en.wikipedia.org/wiki/Cognitive_closure_(philosophy)
 - **Type**: Encyclopedia
 - **Key points**:
-  - McGinn: "A type of mind M is cognitively closed with respect to a property P if and only if the concept-forming procedures at M's disposal cannot extend to a grasp of P"
+  - McGinn: "A type of mind M is cognitively closed with respect to a property P if and only if the concept-forming procedures at M's disposal cannot extend to a grasp of P" [Correction 2026-12-25: these are McGinn's words (1989, p. 350), not Wikipedia's, and both quotations on this card drop his parentheticals without ellipsis: "with respect to a property P (or theory T)", "a grasp of P (or an understanding of T)", "properties (or theories) may be accessible". "A fixed constitutional barrier" is in neither McGinn 1989 nor the Wikipedia page as fetched today. McGinn is a naturalist: the closed-off property is "some natural property of the brain", and "there is no metaphysical problem".]
   - Human minds may be constitutively incapable of grasping intrinsic nature
   - Closure is not a temporary shortfall but "a fixed constitutional barrier"
   - Properties can be real without being reachable from a given kind of mind
@@ -115,7 +115,7 @@ Physics describes what matter *does*—mass attracts, charge repels, particles s
   - Consciousness may be our only access to intrinsic nature (from inside)
   - The argument: if consciousness reveals intrinsic nature, and intrinsic nature must exist, consciousness may be ubiquitous
 - **Tenet alignment**: Supports consciousness as fundamental and non-reducible
-- **Quote**: "Russell 'noted physics (or the physical sciences) only describes relational or structural properties—how physical things relate to other things, but not how they are in and of themselves.'"
+- **Quote**: "Russell 'noted physics (or the physical sciences) only describes relational or structural properties—how physical things relate to other things, but not how they are in and of themselves.'" [Correction 2026-12-25: not found in Seager's paper as fetched 2026-12-25 (0 matches for "relate to other things" and "how they are in"); Seager is the author, at the University of Toronto Scarborough. What the paper does quote is Russell 1927, p. 270: "the only legitimate attitude about the physical world seems to be one of complete agnosticism as regards all but its mathematical properties", which Seager says "might seem to cut against the move towards panpsychism".]
 
 ## The Void
 
@@ -135,7 +135,7 @@ Several lines of evidence suggest this is a genuine structural limit:
 
 3. **Kant's transcendental argument**: The very conditions for knowledge (space, time, causation) are contributed by the knowing mind, not extracted from things-in-themselves. This means our conceptual apparatus is constitutively unable to reach beyond appearances.
 
-4. **McGinn's closure argument**: Human concept-forming procedures may be unable to extend to intrinsic properties. This isn't a contingent failure but a structural limitation like a rat's inability to grasp calculus.
+4. **McGinn's closure argument**: Human concept-forming procedures may be unable to extend to intrinsic properties. This isn't a contingent failure but a structural limitation like a rat's inability to grasp calculus. [Correction 2026-12-25: McGinn 1989 has no calculus example (0 matches). His illustration is "Presumably monkey minds and the property of being an electron illustrate this possibility", and his closure concerns the property that explains the psychophysical link, not intrinsic properties in the Russell–Eddington sense.]
 
 ### Phenomenology
 
@@ -187,7 +187,7 @@ AI systems process structural relations without (plausibly) accessing intrinsic 
 
 ### Most Relevant Tenet
 
-**Dualism** is most directly supported. The intrinsic nature void provides independent grounds for thinking consciousness involves something beyond structural/relational description. If physics captures only structure, and consciousness involves intrinsic nature, then consciousness cannot be fully captured by physics. This is precisely the dualist claim.
+**Dualism** is most directly supported. [Correction 2026-12-25: neither source drew that conclusion. Russell closes *The Analysis of Matter* (1927) with "from the standpoint of philosophy the distinction between physical and mental is superficial and unreal", and Eddington (1928, ch. XIII) proposes that "the stuff of the world is mind-stuff"; both are monist readings of the same gap. The Map now holds that dualism offers a reading of this void and receives no support from it ([P-V2](/positions/voids-as-evidence/#p-v2), [P-V3](/positions/voids-as-evidence/#p-v3)).] The intrinsic nature void provides independent grounds for thinking consciousness involves something beyond structural/relational description. If physics captures only structure, and consciousness involves intrinsic nature, then consciousness cannot be fully captured by physics. This is precisely the dualist claim.
 
 The void also supports **Occam's Razor Has Limits**. The simplest hypothesis—that structural physics tells us everything about reality—founders on the intrinsic nature problem. Adding "intrinsic nature" to our ontology seems to violate parsimony, but the alternative (denying intrinsic nature exists) leads to structures without anything being structured—which may be incoherent.
 
