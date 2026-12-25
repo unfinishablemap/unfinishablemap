@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 07:40 UTC - refine-draft
+- **Status**: Success
+- **File**: [vagueness-void](/voids/vagueness-void/)
+- **Original score**: n/a (targeted calibration fix from outer reviews 2026-12-25, ChatGPT §6 / Claude §2.1 items 5, 6, 8 / Gemini; synthesis row 9; tenet-check 2026-12-18 warning 6; `curate.py review` not run)
+- **Changes**: "Relation to Site Perspective" only, two paragraphs. (a) Popperian paragraph: the concession of unfalsifiability is kept verbatim, but "The Map accepts this cost in light of the Occam's-Razor-Has-Limits tenet … parsimony cannot be the sole criterion … earns its keep" is gone; it now reads "No tenet offsets that cost" and rests the claim's standing on the cartographic work alone, "and that work takes no empirical risk". (b) Occam paragraph: "Parsimony, applied here, produces opacity" and "a paradigm case of the tenet" removed; the paragraph now says classical logic buys simplicity of logic at the price of inaccessible cut-offs and that the tenet forbids treating that simplicity as deciding the matter either way, the Map's own reading included (tenets.md L145, symmetric). (c) "competes with physicalism … which framework better maps the indeterminacy" replaced by: a physicalist can accept the same classification, so as a catalogue entry this void adds no weight to any tenet, linked to [P-V3](/positions/voids-as-evidence/#p-v3). Not touched: Dualism paragraph, lede, Seam paragraph, `voids/voids.md`.
+- **Engagement classification**: epistemicism (Williamson): framework-boundary marking; the page no longer presents the cost of sharp cut-offs as counting against the view.
+- **Length**: 2,958 → 2,954 (`analyze_length`; voids hard gate 3,000)
+- **Published**: yes
+
 ## 2026-12-25 07:29 UTC - coalesce
 - **Status**: Success — MERGED `concepts/timing-gap-problem` into the existing `topics/quantum-neural-timing-constraints` (merge-into-existing; no new slug)
 - **Sources**: [timing-gap-problem](/concepts/timing-gap-problem/) (1,841 words), [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) (3,221 words)

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-12-25 06:39:27+00:00
+ai_modified: 2026-12-25 07:37:32+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -21,7 +21,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-18 01:47:21+00:00
-lastmod: 2026-12-25 06:39:27+00:00
+lastmod: 2026-12-25 07:37:32+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -121,11 +121,11 @@ AI systems with explicit decision thresholds illustrate a disambiguation of vagu
 
 ## Relation to Site Perspective
 
-The vagueness void connects most directly to the Map's tenet that **Occam's Razor Has Limits**. The semantics that preserves classical logic for vague predicates—sharp boundaries—yields cognitively inaccessible cut-offs. Every alternative theory pays a comparable price elsewhere: supervaluationism's admissibility regress, fuzzy logic's higher-order order-relations, contextualism's context-individuation problem. Parsimony, applied here, produces opacity rather than transparency. On the Map's reading, this is a paradigm case of the tenet: simplicity reaches a wall where each "simple" fix generates revenge problems.
+The vagueness void bears on the Map's tenet that **Occam's Razor Has Limits** in one limited way. The semantics that preserves classical logic for vague predicates—sharp boundaries—buys simplicity of logic at the price of cognitively inaccessible cut-offs. Every alternative theory pays a comparable price elsewhere: supervaluationism's admissibility regress, fuzzy logic's higher-order order-relations, contextualism's context-individuation problem. The tenet forbids treating that simplicity as deciding the matter either way: it neither establishes sharp cut-offs nor counts against them, and the Map's three-faced reading does not win on simplicity either.
 
 Secondary tenet alignment runs through **Dualism**. If consciousness is not reducible to physical processes, the concepts it uses on its own states need not have sharper boundaries than physical kinds—the introspective face aligns with the Map's view that self-categorisation lacks classical introspectionism's assumed sharpness.
 
-A Popperian honesty is owed. The void claim, as the article uses "structural impossibility", is consistent with every observable distribution of borderline-case behaviour—any apparent counter-instance can be absorbed as a use of vague concepts attempting to fix vagueness from inside, and that reabsorption is invited by the architecture rather than by the data. The claim is therefore metaphysical-structural rather than empirically falsifiable. The Map accepts this cost in light of the Occam's-Razor-Has-Limits tenet: in domains of incomplete knowledge, parsimony cannot be the sole criterion, and an unfalsifiable structural claim earns its keep through its cartographic work—naming the joint pattern, organising the literature's revenge-problem regularities, anticipating what alternative remedies would have to look like—rather than through empirical risk. The void claim competes with physicalism not on empirical grounds but on which framework better maps the indeterminacy the evidence leaves open.
+A Popperian honesty is owed. The void claim, as the article uses "structural impossibility", is consistent with every observable distribution of borderline-case behaviour—any apparent counter-instance can be absorbed as a use of vague concepts attempting to fix vagueness from inside, and that reabsorption is invited by the architecture rather than by the data. The claim is therefore metaphysical-structural rather than empirically falsifiable. No tenet offsets that cost. Whatever standing the claim has rests on its cartographic work—naming the joint pattern, organising the literature's revenge-problem regularities, anticipating what alternative remedies would have to look like—and that work takes no empirical risk. A physicalist can accept the same classification of the three faces, so as a catalogue entry this void adds no weight to any tenet ([P-V3](/positions/voids-as-evidence/#p-v3)).
 
 A reflexive consequence follows: every void article uses vague concepts (*structural*, *in-principle*, *borderline*), and the void framework operates within vagueness it cannot dissolve. The boundary between [conceivable](/voids/conceptual-impossibility/) and inconceivable is itself vague; the boundary between phenomenally graspable and merely formal magnitudes ([the-quantitative-comprehension-void](/voids/the-quantitative-comprehension-void/)) is borderline; the framework boundaries in [conceptual-scheme-void](/voids/conceptual-scheme-void/) are vague at the seams. The catalogue boundary itself ("is this a void or merely difficult terrain?") is borderline. The Map treats this as the framework operating consistently on itself, in line with [apophatic-cartography](/voids/apophatic-cartography/)'s principled incompleteness.
 

@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-25T07:06:32.420812+00:00'
-session_count: 26635
-cycle_position: 16792
+last_updated: '2026-12-25T07:30:45.540546+00:00'
+session_count: 26636
+cycle_position: 16793
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -13,7 +13,7 @@ last_runs:
   check-links: '2026-12-24T13:11:40.638180+00:00'
   check-model-fallback: '2026-12-25T07:06:32.420812+00:00'
   check-tenets: '2026-12-24T22:28:41.321144+00:00'
-  coalesce: '2026-12-24T19:55:43.376342+00:00'
+  coalesce: '2026-12-25T07:30:45.540546+00:00'
   collect-chatgpt-review: '2026-12-25T03:58:22.033122+00:00'
   collect-claude-review: '2026-12-25T04:27:58.948791+00:00'
   collect-gemini-review: '2026-12-25T04:45:34.472197+00:00'
@@ -109,7 +109,7 @@ convergence_targets:
   max_medium_issues: 3
 progress:
   topics_written: 370
-  concepts_written: 370
+  concepts_written: 369
   arguments_written: 5
   questions_written: 0
   voids_written: 124
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: commission-chatgpt-review
-  type: commission-chatgpt-review
-  date: '2026-12-25'
-  outcome: success
-  kind: commission
 - task: deep-review
   type: deep-review
   date: '2026-12-25'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-25'
   outcome: success
   kind: trigger
+- task: coalesce
+  type: coalesce
+  date: '2026-12-25'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/miswanting/
