@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 11:53:03+00:00
+ai_modified: 2026-12-25 12:47:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 11:53:03+00:00
+lastmod: 2026-12-25 12:47:14+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 12:46 UTC - deep-review
+- **Status**: Success
+- **File**: [mutation-void](/voids/mutation-void/)
+- **Word count**: 3071 → 2971 (-100); now under the voids hard gate (3,000). Split after: prose 2,442, Further Reading 89, references 402, embed 40.
+- **Critical issues addressed**: 4 (James cited for non-recurrence where the claim was about the vanishing present: requoted from *Briefer Course* Ch. XVII with his own conclusion, table cell and reference entry aligned; Duman et al. 2022 cited for a rationale they argue against: stance added; stale gloss of `edge-states-and-void-probes` removed; Peters 2025 page range 49 → 49–57)
+- **Medium issues addressed**: 8 length cuts (signposts and restatements; no hedge, concession or citation removed)
+- **Enhancements made**: 0 (length-neutral territory)
+- **Engagement modes**: Rosenthal mixed; Dennett/no-report boundary-marking; Giustina in-framework; Merlo boundary; corrigibilists in-framework.
+- **Not reached at primary source**: Sorensen 1988, Rosenthal 2005, Dennett 1991, McGinn 1989; Merlo 2025 abstract only.
+- **Research note**: 7 bracketed corrections in `research/voids-mutation-void-2026-03-19`.
+- **Open tasks**: none discharged; the pending P3's four loci and the blocked P3's Merlo sentence were not edited.
+- **Output**: [deep-review-2026-12-25-mutation-void](/reviews/deep-review-2026-12-25-mutation-void/)
 
 ## 2026-12-25 12:21 UTC - refine-draft
 - **Status**: Success

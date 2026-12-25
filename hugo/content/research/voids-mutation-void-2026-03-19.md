@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-03-19 06:32:00+00:00
+ai_modified: 2026-12-25 12:44:32+00:00
 ai_system: claude-opus-4-6
 author: null
 concepts:
@@ -9,11 +9,11 @@ concepts:
 - '[[introspection]]'
 - '[[metacognition]]'
 created: 2026-03-19
-date: &id001 2026-03-19
+date: &id001 2026-12-25
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-03-19 06:32:00+00:00
+lastmod: 2026-12-25 12:44:32+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -47,11 +47,11 @@ Certain thoughts cannot be held stably because the act of thinking them transfor
 - **Type**: Paper (The Philosophical Review, 2008)
 - **Key points**:
   - Introspection is unreliable not just in unusual circumstances but in normal, favorable ones
-  - Introspective reports of ongoing emotional phenomenology are prone to gross and systematic error (an *epistemic* unreliability thesis, NOT a claim that introspection *changes* the emotion — Schwitzgebel explicitly rejects that mutation reading on p.252: "I don't think so"). The introspection-alters-the-emotion gloss is the Map's own ontological extension, not Schwitzgebel's.
+  - Introspective reports of ongoing emotional phenomenology are prone to gross and systematic error (an *epistemic* unreliability thesis, NOT a claim that introspection *changes* the emotion — Schwitzgebel explicitly rejects that mutation reading on p.252: "I don't think so"). The introspection-alters-the-emotion gloss is the Map's own ontological extension, not Schwitzgebel's. [Correction 2026-12-25: "systematic" occurs 0 times in the published paper (*Philosophical Review* 117(2)); its phrase is "prone to gross error" (§viii). P. 252 does not reject the reading: Schwitzgebel there denies only that his argument "relies illegitimately on introspection's undercutting the emotion introspected", adding "I confess I have no tidy account to eradicate such worries"; at p. 267 he writes in his own voice that an experience reflected on "alters and grows, or it crumbles". He offers that as a ground for unreliability, and the *constitutive* reading remains the Map's.]
   - Self-attribution of current states may be "reactive" (like a spontaneous utterance) or "self-fulfilling" rather than genuinely introspective
-  - Phenomenal facts have "no tendency" to elicit accurate introspective beliefs about them
+  - Phenomenal facts have "no tendency" to elicit accurate introspective beliefs about them [Correction 2026-12-25: the phrase "no tendency" occurs 0 times in the published paper and 0 times in the 2007 draft; treat this as an unsourced paraphrase.]
 - **Tenet alignment**: Supports Occam's Razor Has Limits — the assumption that we have privileged access to our own mental states is simpler but may be false
-- **Quote**: "Current conscious experience, the sort of thing that is typically thought to be most easily and directly known to us, is not so easily and directly known."
+- **Quote**: "Current conscious experience, the sort of thing that is typically thought to be most easily and directly known to us, is not so easily and directly known." [Correction 2026-12-25: this sentence was not found in the published paper, the 2007 draft, or the abstract ("directly known": 0 hits in each); do not quote it. The abstract's wording is "We are not simply fallible at the margins but broadly inept."]
 
 ### Husserl / Watt Debate on Introspective Modification
 - **URL**: https://link.springer.com/article/10.1023/B:PHEN.0000004927.79475.46
@@ -79,7 +79,7 @@ Certain thoughts cannot be held stably because the act of thinking them transfor
 - **Key points**:
   - "Because conscious thought is the currency of introspection, any attempt to assess one's own mental states will necessarily find thoughts"
   - The blank mind is "obscured from internal self-examination" — trying to observe it fills it
-  - Meditation practitioners report "empty mind" states that collapse upon examination
+  - Meditation practitioners report "empty mind" states that collapse upon examination [Correction 2026-12-25: not in Ward & Wegner (2013). The paper mentions meditation once, as a practice through which mind-blanking is "experienced (or at least pursued)"; it reports nothing about meditators' states collapsing on examination.]
   - This is a clear instance of mutation: the content "nothing" becomes "awareness of nothing" which is something
 - **Tenet alignment**: No Many Worlds — the indexical "I" that does the observing cannot be abstracted away; there is one observer, and observation is an act
 
@@ -89,7 +89,7 @@ Certain thoughts cannot be held stably because the act of thinking them transfor
 - **Key points**:
   - Consciousness is always "interested more in one part of its object than in another, and welcomes and rejects, or chooses, all the while it thinks"
   - Attention does not merely select — it shapes what it selects
-  - "What we call simple sensations are results of discriminative attention, pushed often to a very high degree"
+  - "What we call simple sensations are results of discriminative attention, pushed often to a very high degree" [Correction 2026-12-25: this sentence occurs 0 times in *Psychology: Briefer Course* (Project Gutenberg text), the work cited here; the nearest wording there is that 'simple sensations' "are all products of discrimination carried to a high pitch". The sentence as quoted may come from *The Principles of Psychology* (not opened).]
   - The stream metaphor itself suggests mutation: you cannot step into the same thought twice
 - **Tenet alignment**: Dualism — if consciousness is an active selector rather than a passive mirror, the transformation of thought-by-attention may be a feature of non-physical agency
 
@@ -135,9 +135,9 @@ Several distinct classes of thought-mutation can be identified:
 
 ### Evidence for the Limit
 
-- **Schwitzgebel's empirical work**: Systematic errors in introspective reports of concurrent emotional phenomenology suggest that observation genuinely transforms content, not just our reports of it
+- **Schwitzgebel's empirical work**: Systematic errors in introspective reports of concurrent emotional phenomenology suggest that observation genuinely transforms content, not just our reports of it [Correction 2026-12-25: Schwitzgebel's paper says "gross error", never "systematic", and argues for unreliability; the inference to transformation is the Map's, though p. 267 does describe reflected-on experience altering.]
 - **Watt's critique of Husserl**: The concern that reflected experience is "radically distinct" from unreflected experience has never been fully resolved
-- **Mind-blanking research**: Empirical evidence that attempting to assess mental blankness fills it — a direct measurement of thought-mutation
+- **Mind-blanking research**: Empirical evidence that attempting to assess mental blankness fills it — a direct measurement of thought-mutation [Correction 2026-12-25: Ward & Wegner state a *detection* limit: introspection "will necessarily find thoughts—and, as a result, fail to find a blank mind", raised as a concern about demand effects in self-report. They measure no transformation of a blank state.]
 - **Meditation traditions**: Centuries of contemplative practice documenting how attention transforms its objects, from Buddhist *vipassana* (where noting experience changes it) to Zen *koan* practice (where rational thought is deliberately destabilized)
 - **James's observation**: The stream of consciousness is inherently temporal and selective — the same thought cannot be thought twice because the context of thinking has already shifted
 

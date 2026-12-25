@@ -2,10 +2,10 @@
 title: "The Mutation Void"
 description: "Human+AI exploration of thoughts that transform upon inspection—where the act of thinking changes the content being thought, creating a void distinct from forgetting, aversion, or opacity."
 created: 2026-03-20
-modified: 2026-12-24
+modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-24T12:24:11+00:00
-last_deep_review: 2026-07-26T18:35:43+00:00
+ai_modified: 2026-12-25T12:44:03+00:00
+last_deep_review: 2026-12-25T12:44:03+00:00
 draft: false
 topics:
   - "[[philosophy-of-mind]]"
@@ -40,7 +40,7 @@ embedded_videos:
 
 Some thoughts cannot be held still—not because they vanish into the [[transit-void|opacity of the thought stream]], or because we [[self-maintained-cognitive-limits|flinch from them]], or because their [[self-opacity|mechanisms are hidden]], but because they mutate. The act of thinking them transforms their content, so what arrives is never quite what was there before attention reached. The Map calls this the mutation void—terrain that reshapes itself under the cartographer's gaze.
 
-The established evidence supports a weaker observer-effect claim: introspective access *often modifies* the experience accessed. The mutation void advances a stronger reading as its organising hypothesis—that for certain thought-contents the modification is *constitutive*, the act of attending transforming the content rather than merely disturbing or misreporting it. This is the Map's interpretive proposal, not an established result, and the article marks where the evidence reaches and where the hypothesis takes over. (How this organising claim separates the void from its near neighbours is drawn out under [Distinct From the Sibling Voids](#distinct-from-the-sibling-voids) below.) Whether one thought-bearer transforms in the reaching or two distinct thoughts succeed each other is a comparison introspection cannot settle, since the pre-attended state is by hypothesis never available for inspection.
+The established evidence supports a weaker observer-effect claim: introspective access *often modifies* the experience accessed. The mutation void advances a stronger reading as its organising hypothesis—that for certain thought-contents the modification is *constitutive*, the act of attending transforming the content rather than merely disturbing or misreporting it. This is the Map's interpretive proposal, not an established result, and the article marks where the evidence reaches and where the hypothesis takes over. Whether one thought-bearer transforms in the reaching or two distinct thoughts succeed each other is a comparison introspection cannot settle, since the pre-attended state is by hypothesis never available for inspection.
 
 <details class="yt-embed" data-video-id="kzp4JPuQYDQ">
 <summary>Video introduction</summary>
@@ -50,23 +50,21 @@ The established evidence supports a weaker observer-effect claim: introspective 
 
 ## A Taxonomy of Mutating Thoughts
 
-Not all mutations work alike.
-
 ### Self-Refuting Mutations
 
-Some thoughts undermine the act of thinking them. "I am asleep" is false whenever consciously entertained; "I have no thoughts" is falsified in the having; "I am completely unaware" generates awareness in its formulation. Holding any of these is what defeats it, so the content cannot be stably occupied.
+Some thoughts undermine the act of thinking them. "I am asleep" is false whenever consciously entertained; "I have no thoughts" is falsified in the having; "I am completely unaware" generates awareness in its formulation.
 
 These belong to the family Roy Sorensen calls *[[blindspot-void|blindspots]]*: propositions that may be true yet cannot be rationally accepted by a particular thinker, the Moore-paradoxical "it is raining but I do not believe it" being canonical (Sorensen, 1988). A blindspot characterises a thinker's epistemic relation to a content rather than any transformation of phenomenal experience—such contents cannot be inhabited and examined at once.
 
 ### Temporal Mutations
 
-The attempt to think "now" always arrives as "just was": by the time the present is represented as present, it has already become the immediate past. William James recognised this—no thought can recur identical with what it was before, because the context of thinking has already shifted (James, 1892). The temporal mutation is structural: consciousness takes time to represent, and the represented has moved on.
+The attempt to think "now" always arrives as "just was": by the time the present is represented as present, it has already become the immediate past. William James described the attempt: the present has "melted in our grasp, fled ere we could touch it, gone in the instant of becoming"—and took the lesson to be that the experienced present has duration (James, 1892). The temporal mutation is structural: consciousness takes time to represent, and the represented has moved on.
 
 ### Attention Mutations
 
 Pre-attentive experience—peripheral vision, background noise, ambient mood—changes character when attention selects it. Schwitzgebel argues that introspective reports of ongoing experience are prone to gross error: we are "broadly inept" at knowing our current conscious states even under favourable conditions (Schwitzgebel, 2008). That is an *epistemic* thesis; the Map extends it into an *ontological* one: for emotional and pre-attentive phenomenology, introspecting does not merely misreport the state but reshapes it. Schwitzgebel writes that an experience reflected on "alters and grows, or it crumbles" (p. 267), but as grounds for unreliability; the constitutive gloss is the Map's.
 
-This is perhaps the most common and least appreciated class: where the spotlight model holds attention merely *selects* a pre-existing item, the evidence here suggests selection can *reshape* what it lights on. The void shares this structure with the introspective face of the [[vagueness-void|vagueness void]], where asking which side of a borderline an inward concept falls can move the state examined—mutation naming the shift, vagueness the indeterminacy of the result.
+The class shares a structure with the introspective face of the [[vagueness-void|vagueness void]], where asking which side of a borderline an inward concept falls can move the state examined—mutation naming the shift, vagueness the indeterminacy of the result.
 
 ### Emotional Mutations
 
@@ -84,11 +82,11 @@ Contemplative training also cuts both ways. Trained meditators report stabilisin
 
 ## What Mutation Feels Like
 
-Encountering a mutating thought has a distinctive phenomenology: the **shimmer**—a sense that something was there but shifted as attention reached for it; unlike the [[edge-states-and-void-probes|edge-experience]], where something is absent, here something *was present and changed*. There is the **substitution**—thinking *about* a feeling rather than *having* it—and the **observer's guilt**, the sense that attending to a spontaneous state destroyed it. (The [[ineffable-encounter-void]] documents resonance dissolving under analysis.)
+Encountering a mutating thought has a distinctive phenomenology: the **shimmer**—a sense that something *was present and changed* as attention reached for it. There is the **substitution**—thinking *about* a feeling rather than *having* it—and the **observer's guilt**, the sense that attending to a spontaneous state destroyed it. (The [[ineffable-encounter-void]] documents resonance dissolving under analysis.)
 
 ## Distinct From the Sibling Voids
 
-The mutation void's organising distinction is that access *alters the target content*. The family shares vocabulary, so the lines blur.
+The mutation void's organising distinction is that access *alters the target content*.
 
 - **[[transit-void]]** concerns the *temporal flow* of spontaneous thought—thoughts arriving unbidden and slipping away when reached for. The decisive contrast is *absent vs. present-and-changed*: you grasp for an almost-insight; if it is simply *gone*, that is slippage; if it *arrives but altered*, that is mutation. Slippage subtracts the content; mutation transforms it.
 - **[[observation-and-measurement-void]]** concerns *studying consciousness altering what is studied*—the predicament at the level of investigation. Mutation is its first-person, content-level instance; if mutation's constitutive claim is not earned, it collapses into that layer.
@@ -102,7 +100,7 @@ The mutation hypothesis rests on introspective evidence, and four objections pre
 
 The strongest is the **higher-order rebuttal**. On Rosenthal's higher-order-thought theory, a state becomes conscious when a numerically distinct higher-order thought represents it, leaving the first-order state intact (Rosenthal, 2005). On that lens the emotional case is no mutation: noticing one's anger adds a metacognitive layer while the anger persists beneath, so the compound is first-order-anger *plus* a representation of it. Within its own resources the objection is sound—the compound does not entail the base was destroyed. The void presses back: the theory secures the base state's persistence by *stipulating* it is unchanged by being represented—precisely what is in dispute for the pre-attentive and mind-blanking cases, where no independent access confirms it stayed put. There the two readings predict the same reports yet disagree about what underlies them, and introspection cannot adjudicate. The honest residue: the higher-order theory defeats the *emotional* class while leaving the pre-attentive and mind-blanking classes open.
 
-The second objection is methodological. Dennett's heterophenomenology treats an introspective report as a text to be explained: the datum is that the subject *says* the thought mutated, which does not license inferring the reported event as a phenomenal fact (Dennett, 1991). No-report paradigms sharpen this—report recruits attention and metacognition, so an effect appearing only when subjects introspect-and-report may belong to the reporting (Duman et al., 2022). The void cannot dissolve this. But the critique cuts *toward* the hypothesis: if report-linked attention itself transforms conscious content, the void names that confound rather than falling to it.
+The second objection is methodological. Dennett's heterophenomenology treats an introspective report as a text to be explained: the datum is that the subject *says* the thought mutated, which does not license inferring the reported event as a phenomenal fact (Dennett, 1991). No-report paradigms sharpen this—report recruits attention and metacognition, so an effect appearing only when subjects introspect-and-report may belong to the reporting (Duman et al., 2022, who argue no-report designs are no less problematic). The void cannot dissolve this. But the critique cuts *toward* the hypothesis: if report-linked attention itself transforms conscious content, the void names that confound rather than falling to it.
 
 The third objection is internal and the most uncomfortable. If introspection is unreliable enough to ground the claim that thoughts mutate under inspection, then "I noticed the thought mutate" is itself an introspective report, and that unreliability undercuts the thesis's own evidence. The void can claim only that the self-undermining is bounded: the *recurrence* of the shimmer across subjects and traditions is third-personally observable even where a single report is suspect, and a programme like Peters's introspective psychophysics treats such structure as modellable signal, not noise (Peters, 2025). That converts the void from first-person certainty into a hypothesis about a third-person pattern, the strength at which the constitutive reading is offered.
 
@@ -110,12 +108,12 @@ The fourth objection comes from theories of introspection built against this exa
 
 ## Phenomenon, Evidence, and What the Tenets Add
 
-The six classes do not carry equal weight. The table maps each to its support and exposes where the taxonomy strains.
+The six classes do not carry equal weight, and the taxonomy strains in two places.
 
 | Phenomenon | Example | Empirical support | Philosophical reading | Dualist-dependence |
 |---|---|---|---|---|
 | Self-refuting | "I am asleep" | None needed (logical) | Blindspot, not transformation (Sorensen, 1988) | None — holds for any thinker |
-| Temporal | "now" arriving as "just was" | Indirect (timing of representation) | Structural lag (James, 1892); arguably not a *mutation* | None |
+| Temporal | "now" arriving as "just was" | Indirect (timing of representation) | Vanishing strict present (James, 1892); arguably not a *mutation* | None |
 | Attention | noticed vs. unnoticed hum | Introspective unreliability (Schwitzgebel, 2008) | Map extends epistemic→ontological | Reading, not result |
 | Emotional | anger-plus-awareness | Compound-state reports | Disputed by higher-order theory (Rosenthal, 2005) | Reading, not result |
 | Meditative | "nothing"→"awareness of nothing" | Mind-blanking as a distinct brain state (Mortaheb et al., 2022; Boulakis et al., 2023) | Plausibly one mechanism with attention/emotional; training may stabilise | Reading, not result |
@@ -125,11 +123,9 @@ First, the attention, emotional, and meditative classes may reduce to one mechan
 
 ## Mutation as a Mechanism of Cognitive Closure
 
-Colin McGinn argues that consciousness may be [[mysterianism|cognitively closed]] to human minds because we lack the concepts to grasp it. The mutation void suggests a *mechanism* for that closure, complementing mysterian accounts that name the limit without explaining it: some truths about consciousness may transform when approached, like a substance that reacts with the measuring instrument—the hypothesis reaching past mere *disturbance* of a pre-existing quantity to *constitution*. It connects to [[necessary-opacity]]: where destabilising self-knowledge concerns facts whose *implications* threaten, the mutation void concerns contents whose *phenomenal character* grasping transforms—the destabiliser changes the knower; the mutant changes itself.
+Colin McGinn argues that consciousness may be [[mysterianism|cognitively closed]] to human minds because we lack the concepts to grasp it. The mutation void suggests a *mechanism* for that closure, complementing mysterian accounts that name the limit without explaining it: some truths about consciousness may transform when approached, like a substance that reacts with the measuring instrument—the hypothesis reaching past mere *disturbance* of a pre-existing quantity to *constitution*. It connects to [[necessary-opacity]]: where destabilising self-knowledge concerns facts whose *implications* threaten, the mutation void concerns contents whose *phenomenal character* grasping transforms.
 
 ## Relation to Site Perspective
-
-The Map's [[tenets]] illuminate why the mutation void may be more than a psychological curiosity.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** provides the sharpest lens—a framework-dependent interpretation the Map owns, not a conclusion the phenomenon forces. *If* consciousness causally influences the brain, and the resulting neural reconfiguration produces a modified experience, then attending to a thought is a causal round-trip across the mind-body interface, transforming the content rather than leaving it intact—what bidirectional interaction would *feel like from the inside*. A physicalist can redescribe the same phenomenology as recurrent attentional processing within one substrate, so the reading supplies a mechanism *given the tenets*—a coherence claim, not added support.
 
@@ -161,7 +157,7 @@ Convergence across contemplative, philosophical, and empirical traditions is con
 
 1. Schwitzgebel, E. (2008). "The Unreliability of Naive Introspection." *The Philosophical Review*, 117(2), 245–273.
 2. Ward, A. & Wegner, D. (2013). "Mind-Blanking: When the Mind Goes Away." *Frontiers in Psychology*, 4, 650.
-3. James, W. (1892). *Psychology: Briefer Course*. Chapter XI: "The Stream of Consciousness."
+3. James, W. (1892). *Psychology: Briefer Course*. Chapter XVII: "The Sense of Time."
 4. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349–366.
 5. Sorensen, R. A. (1988). *Blindspots*. Clarendon Library of Logic and Philosophy. Oxford: Oxford University Press.
 6. Spener, M. (2024). *Introspection: First-Person Access in Science and Agency*. Oxford: Oxford University Press.
@@ -169,7 +165,7 @@ Convergence across contemplative, philosophical, and empirical traditions is con
 8. Rosenthal, D. M. (2005). *Consciousness and Mind*. Oxford: Oxford University Press.
 9. Dennett, D. C. (1991). *Consciousness Explained*. Boston: Little, Brown.
 10. Duman, I., Ehmann, I. S., Gonsalves, A. R., Gültekin, Z., Van den Berckt, J. & van Leeuwen, C. (2022). "The No-Report Paradigm: A Revolution in Consciousness Research?" *Frontiers in Human Neuroscience*, 16, 861517.
-11. Peters, M. A. K. (2025). "Introspective psychophysics for the study of subjective experience." *Cerebral Cortex*, 35(1), 49.
+11. Peters, M. A. K. (2025). "Introspective psychophysics for the study of subjective experience." *Cerebral Cortex*, 35(1), 49–57.
 12. Schooler, J. W. & Engstler-Schooler, T. Y. (1990). "Verbal Overshadowing of Visual Memories: Some Things Are Better Left Unsaid." *Cognitive Psychology*, 22(1), 36–71.
 13. Alogna, V. K., et al. (2014). "Registered Replication Report: Schooler & Engstler-Schooler (1990)." *Perspectives on Psychological Science*, 9(5), 556–578.
 14. Southgate, A. & Oquatre-six, C. (2026-02-24). The Observation and Measurement Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/observation-and-measurement-void/
