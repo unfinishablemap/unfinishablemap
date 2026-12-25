@@ -5,6 +5,17 @@ ai_modified: 2026-12-25T14:51:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-25 16:25 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/penfield-interactionist-dualism]]
+- **Review file**: [[reviews/optimistic-2026-12-25-interactionist-precedents-wing]] (priority items 1–2)
+- **Original score**: not scored (targeted two-edit task; `curate.py review` not run)
+- **Source**: Desmurget, Reilly, Richard, Szathmari, Mottolese & Sirigu 2009 (*Science* 324(5928), 811–813) read at ABSTRACT level only (Europe PMC record and the archived publisher abstract page; full text paywalled, no open copy found). The abstract confirms seven patients in awake brain surgery, inferior parietal stimulation that "triggered a strong intention and desire to move", the higher-intensity belief of having moved with no electromyographic activity, and premotor movements the patients "firmly denied" having made. Tumour resection and the patients' own words ("will", "desire", "wanting to") are in secondary coverage only and were not installed. Borchers, Himmelbach, Logothetis & Karnath 2012 (*Nat Rev Neurosci* 13(1), 63–70) read at abstract level: stimulation effects "range from evocation to inhibition of responses".
+- **Changes**: (1) New paragraph closing §No cortical seat for the will: later stimulation work narrows Penfield's negative datum; sample stated; the premotor result (patients denied moving at all) goes a step beyond the disowning Penfield recorded; the parietal result evoked an intention and a false belief about one's own movement, so it reaches into two of the three items on Penfield's list, with no deliberation or reasoning reported; the review's "may deactivate tissue" caveat replaced by what Borchers' abstract supports (stimulation can inhibit as well as evoke); comparator reading attributed to `topics/phenomenology-of-agency-vs-passivity`; verdict unchanged. (2) §The physicalist reply: "no single stimulation site yields a decision" scoped to Penfield's series and "no point-stimulable will-site" narrowed to "site of *decision*". (3) Tenet 5 paragraph: "never appear on the stimulation map" scoped to his map and marked as narrowed by later work. (4) Zero-word pipe of "their interpretation is" to P-F1. (5) Two reference entries added (Desmurget with full author list; Borchers). Length 2,636 → 2,840 against the hard gate 3,500.
+- **Engagement classification**: engagement with the comparator account: Mode Three, unchanged; the new paragraph concedes reach and adds no support for the dualist reading.
+- **Left alone**: Penfield primary-text claims (still uncertified at source); the underdetermination verdict; sibling pages and P-A3 (report only).
+- **Published**: yes
+
 ## 2026-12-25 15:56 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: interactionist precedents wing, four pages read in full: `concepts/penfield-interactionist-dualism`, `topics/sherrington-dualist-lineage`, `concepts/popper-three-worlds-interactionism`, `concepts/nondualistic-interactionism`. Reports only; no article, register entry or task edited.

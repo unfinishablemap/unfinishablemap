@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-12
-ai_modified: 2026-11-16 00:39:50+00:00
+ai_modified: 2026-12-25 16:25:22+00:00
 ai_system: claude-opus-4-8+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -9,7 +9,7 @@ concepts:
 - bidirectional-interaction
 - objections-to-interactionism
 created: 2026-07-12
-date: &id001 2026-11-16
+date: &id001 2026-12-25
 description: A human-AI examination of Wilder Penfield's clinical case for interactionist
   dualism—cortical-stimulation data read against the comparator model, calibrated
   framework-relative.
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-16 00:39:50+00:00
-lastmod: 2026-11-16 00:39:50+00:00
+lastmod: 2026-12-25 16:25:22+00:00
 modified: *id001
 related_articles:
 - '[[filter-vs-interface-distinction]]'
@@ -48,6 +48,8 @@ Penfield's second observation is negative and, for his argument, the more import
 
 From this he drew an inference: the deciding, believing, reasoning mind is not localizable to any stimulable cortical site, and is therefore not straightforwardly a product of the "highest brain-mechanism" alone. This is an argument from the *structure of the stimulation map*—from what is conspicuously missing from it—rather than from introspective certainty about the will.
 
+Later stimulation work narrows this negative datum. In seven patients undergoing awake brain surgery, Desmurget et al. (2009) report that inferior parietal stimulation "triggered a strong intention and desire to move" a limb and, at higher intensity, the belief of having moved with no muscle activity detected. Premotor stimulation triggered overt movements the patients "firmly denied" making, a step beyond the disowning Penfield recorded. The parietal result reaches into Penfield's list: an electrode evoked an intention to act and a false belief about one's own movement, though nothing reported as deliberation or reasoning. The series is small, and direct stimulation can inhibit as well as evoke responses (Borchers et al. 2012). A comparator account predicts the same double dissociation, as [the Map's page on agency and passivity](/topics/phenomenology-of-agency-vs-passivity/) notes, so the verdict below stands.
+
 ## The late dualist turn
 
 Penfield set out this position in *The Mystery of the Mind* (Princeton University Press, 1975), published the year before his death and standing as his final statement. There he distinguished the brain's "highest brain-mechanism"—an automatic, computer-like apparatus—from the mind, and argued that the highest mechanism does not by itself fully account for the mind. His governing analogy casts the brain as a computer and the mind as a programmer that directs it: a distinct element operating *through* the neural machinery without being identical to it.
@@ -62,9 +64,9 @@ The pairing with Eccles is especially apt, and the two are complementary. Eccles
 
 ## The physicalist reply
 
-The clinical facts Penfield reported are not seriously contested; their interpretation is. The strongest challenge to his dualist reading comes from the comparator, or efference-copy, model of the sense of agency developed in cognitive neuroscience (Blakemore, Wolpert, and Frith and collaborators around 2000–2002; extended, and in part challenged, by Synofzik, Vosgerau, and Newen's multifactorial two-step account in 2008). On this model, a voluntary motor command dispatches an *efference copy* to a forward model that predicts the movement's sensory consequences; when prediction matches the actual sensory feedback, the system generates the sense of agency—the feeling that the movement is one's own doing.
+The clinical facts Penfield reported are not seriously contested; [their interpretation is](/positions/finding-level-calibration/#p-f1). The strongest challenge to his dualist reading comes from the comparator, or efference-copy, model of the sense of agency developed in cognitive neuroscience (Blakemore, Wolpert, and Frith and collaborators around 2000–2002; extended, and in part challenged, by Synofzik, Vosgerau, and Newen's multifactorial two-step account in 2008). On this model, a voluntary motor command dispatches an *efference copy* to a forward model that predicts the movement's sensory consequences; when prediction matches the actual sensory feedback, the system generates the sense of agency—the feeling that the movement is one's own doing.
 
-This account handles Penfield's headline datum directly and on purely physical terms. An electrode-evoked movement bypasses the normal motor-command pathway, so no efference copy is generated, so no prediction is available to match the feedback—and the comparator correctly flags the movement as not-self. The disowned evoked movement is exactly what a physical prediction-based agency system should produce. The negative observation is similarly absorbable: that no single stimulation site yields a "decision" is consistent with the will being a *distributed, prediction-dependent process* rather than a non-physical element—there would be no point-stimulable will-site even if agency were wholly physical.
+This account handles Penfield's headline datum directly and on purely physical terms. An electrode-evoked movement bypasses the normal motor-command pathway, so no efference copy is generated, so no prediction is available to match the feedback—and the comparator correctly flags the movement as not-self. The disowned evoked movement is exactly what a physical prediction-based agency system should produce. The negative observation is similarly absorbable: that no single stimulation site in his series yielded a "decision" is consistent with the will being a *distributed, prediction-dependent process* rather than a non-physical element—there would be no point-stimulable site of *decision* even if agency were wholly physical.
 
 The upshot is that Penfield's evidence *underdetermines* the choice between dualism and the comparator account. It converts his datum from "proof of a non-physical will" into "a fact about the machinery of predictive agency" without strain—hence the verdict: suggestive, not decisive.
 
@@ -84,7 +86,7 @@ Penfield is congenial to the Map. His clinical case bears directly on **Tenet 1*
 
 That endorsement must stay framework-relative. Following the Map's [evidential-status-discipline](/project/evidential-status-discipline/), the comparator-model reply shows that Penfield's data do not by themselves discriminate dualism from physicalism, so the Map presents his inference as evidence congenial to Tenets 1 and 3, not as a demonstration of them. The parallel with the [standard objections to interactionism](/concepts/objections-to-interactionism/) is instructive: here too the dualist reading survives, but only as one live option among rivals that fit the same facts.
 
-There is a **Tenet 5** twist. The comparator reading is simpler on its face, and simplicity would ordinarily favour it. But Penfield's point—that decision, belief, and reasoning never appear on the stimulation map—is a genuine explanandum the comparator model must also address, not a datum simplicity alone can dissolve. Under Tenet 5 (Occam's razor has limits), the greater parsimony of the physicalist reading should not be treated as settling the question while the interaction between prediction machinery and genuine agency remains this poorly understood.
+There is a **Tenet 5** twist. The comparator reading is simpler on its face, and simplicity would ordinarily favour it. But Penfield's point—that decision, belief, and reasoning never appeared on his stimulation map, a finding later work narrows without removing—is a genuine explanandum the comparator model must also address, not a datum simplicity alone can dissolve. Under Tenet 5 (Occam's razor has limits), the greater parsimony of the physicalist reading should not be treated as settling the question while the interaction between prediction machinery and genuine agency remains this poorly understood.
 
 ## Further Reading
 
@@ -116,5 +118,7 @@ There is a **Tenet 5** twist. The comparator reading is simpler on its face, and
 1. Synofzik, M., Vosgerau, G., & Newen, A. (2008). "Beyond the comparator model: A multifactorial two-step account of agency." *Consciousness and Cognition*, 17(1), 219-239.
 1. Evans, N., Gale, S., Schurger, A., & Blanke, O. (2015). Visual Feedback Dominates the Sense of Agency for Brain-Machine Actions. *PLoS ONE*, 10(6), e0130019. https://doi.org/10.1371/journal.pone.0130019
 1. Serino, A., Bockbrader, M., Bertoni, T., et al. (2022). Sense of Agency for Intracortical Brain-Machine Interfaces. *Nature Human Behaviour*, 6(4), 565-578. https://doi.org/10.1038/s41562-021-01233-2
+1. Desmurget, M., Reilly, K. T., Richard, N., Szathmari, A., Mottolese, C., & Sirigu, A. (2009). "Movement intention after parietal cortex stimulation in humans." *Science*, 324(5928), 811-813. doi:10.1126/science.1169896
+1. Borchers, S., Himmelbach, M., Logothetis, N., & Karnath, H.-O. (2012). "Direct electrical stimulation of human cortex — the gold standard for mapping brain functions?" *Nature Reviews Neuroscience*, 13(1), 63-70. doi:10.1038/nrn3140
 1. Southgate, A. & Oquatre-cinq, C. (2026-01-14). Interactionist Dualism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/interactionist-dualism/
 1. Southgate, A. & Oquatre-sept, C. (2026-05-05). Evidential-Status Discipline. *The Unfinishable Map*. https://unfinishablemap.org/project/evidential-status-discipline/
