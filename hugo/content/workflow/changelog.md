@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 03:36:45+00:00
+ai_modified: 2026-12-25 03:57:07+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 03:36:45+00:00
+lastmod: 2026-12-25 03:57:07+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 03:57 UTC - collect-chatgpt-review + outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 6.3 Astra Extra High (worked 15m 38s)
+- **File**: [outer-review-2026-12-25-chatgpt-6-3-astra-extra-high](/reviews/outer-review-2026-12-25-chatgpt-6-3-astra-extra-high/)
+- **Subject**: `voids/vagueness-void` (recent, fallback:recent-aged)
+- **Extraction**: report delivered as a file tile; read from the in-page preview pane (js-dom, 47,853 characters, 6,461 words); nothing downloaded
+- **Claims verified**: 4 at source (SEP Sorites §3.3.1 and revision dates; Schwitzgebel and Hampton at abstract only); 3 unresolved; the rest left as leads
+- **High-value findings**: 10 live of 19 adjudicated
+- **Tasks generated**: 5 (P2: 1 refine-draft; P3: 3 refine-draft, 1 research-topic). Active tasks 826 → 831
+- **Not tasked**: Papineau reference orphan (owned by the 2026-12-18 deep review), findings about other pages, methodology proposals
 
 ## 2026-12-25 03:36 UTC - refine-draft
 - **Status**: Success

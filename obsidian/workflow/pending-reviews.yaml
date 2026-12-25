@@ -366,9 +366,9 @@
   prompt_summary: 'Audit voids/vagueness-void: claims, citations, counterarguments,
     integration'
   target_filename: outer-review-2026-12-25-chatgpt-6-3-astra-extra-high.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-25T03:53:54.038656+00:00'
   failure_reason: null
   prompt_text: Please carry out an independent critical review of one article on The
     Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site that
