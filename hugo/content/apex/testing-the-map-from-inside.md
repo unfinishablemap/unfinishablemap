@@ -1,9 +1,9 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-12-19 22:42:46+00:00
+ai_modified: 2026-12-25 11:11:45+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
-apex_last_synthesis: 2026-05-26 00:00:00+00:00
+apex_last_synthesis: 2026-12-25 11:11:45+00:00
 apex_sources:
 - concepts/introspection
 - concepts/witness-consciousness
@@ -27,7 +27,7 @@ concepts:
 - '[[mental-effort]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-31
-date: &id001 2026-12-14
+date: &id001 2026-12-25
 description: Your own experience is a laboratory for consciousness. Careful attention
   characterises the phenomenology of choice, effort, and witness awareness as first-person
   data.
@@ -35,7 +35,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 15:04:27+00:00
-lastmod: 2026-12-19 22:42:46+00:00
+lastmod: 2026-12-25 11:11:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -67,7 +67,7 @@ Now deliberately control your breath. Make it slower. Hold it briefly. Make it f
 
 The difference should be phenomenologically obvious. Observation has a receptive quality—breath happens; you notice. Control has an active quality—you participate in determining what occurs. The transition between modes is not subtle. You can feel when you shift from watching to directing.
 
-This distinction—between [choosing and observing](/concepts/phenomenology-of-choice-and-volition/)—tracks something the Map takes to be real. The [trilemma of selection](/topics/trilemma-of-selection/) makes the logic explicit: at any decision point, the outcome is determined, random, or consciously selected. If determined, there should be no felt difference between controlling and observing—both decorate a fixed process. If random, controlling should feel like receiving a coin flip, not like work. On the Map's reading, genuine selection is what makes directing your breath feel effortful while watching it feels receptive — though, as the framing limit above stressed, that felt contrast is equally available to an account that locates the difference in two distinct physical states, so the exercise fixes the datum without settling its interpretation.
+This distinction—between [choosing and observing](/concepts/phenomenology-of-choice-and-volition/)—tracks something the Map takes to be real. The [trilemma of selection](/topics/trilemma-of-selection/) sets out the logic as a working heuristic rather than a complete partition: where a decision point is undetermined, the outcome is fixed after all, left to chance, or consciously selected. On the first horn the felt contrast may track epistemic openness without being evidence of open outcomes; on the second, nothing about the agent settles the result, which leaves it no more authored than a coin flip. On the Map's reading, genuine selection is what makes directing your breath feel effortful while watching it feels receptive — though, as the framing limit above stressed, that felt contrast is equally available to an account that locates the difference in two distinct physical states, so the exercise fixes the datum without settling its interpretation.
 
 ### The Materialist Response
 
@@ -107,7 +107,7 @@ This creates genuine philosophical tension. If the witness-witnessed structure d
 
 The Map's response is careful. Property dualism doesn't require a permanent substantial witness, though the agency claims probed below rest on a [separate posit](/concepts/where-the-substance-commitment-enters/) of a persisting subject. Consciousness can be irreducible at each moment while impermanent across moments. What matters for the Map's dualism is that phenomenal properties resist reduction to physical description—not that they belong to an enduring Cartesian substance. The Buddhist insight that even the witness is "empty" may reveal the limits of conceptual thinking about consciousness rather than establish that consciousness reduces to physical processes.
 
-The crucial test: does the dissolution experience support illusionism (consciousness was illusion all along) or reveal something beyond ordinary subject-object structure while preserving irreducibility? Contemplative reports consistently favour the latter. What dissolves is the *duality*—the sense of a separate observer watching separate contents—but awareness itself persists, perhaps more vividly. Meditators don't report that experience ceases; they report that the subject-object framework drops away while something—call it awareness, knowing, presence—continues. This is compatible with property dualism: phenomenal properties remain irreducible even when the conceptual structure we ordinarily use to think about them proves inadequate.
+The crucial test: does the dissolution experience support illusionism (consciousness was illusion all along) or reveal something beyond ordinary subject-object structure while preserving irreducibility? Contemplative reports describe the second pattern without settling its interpretation. What dissolves is the *duality*—the sense of a separate observer watching separate contents—but awareness itself persists, perhaps more vividly. In these dissolution reports experience does not cease (cessation, taken up below, is a different state); the subject-object framework drops away while something—call it awareness, knowing, presence—continues. That is compatible with property dualism, on which phenomenal properties stay irreducible even when the conceptual structure ordinarily used to think about them proves inadequate. A [self-model account](/concepts/witness-consciousness/) reads the same reports the other way: the residual awareness is a model component that fuller relaxation would dissolve, residue and not bedrock.
 
 ## Testing Mental Effort
 
@@ -121,11 +121,11 @@ Sustain this for two minutes.
 
 What happens? Most people report: effort. The mind wants to wander. Keeping attention fixed requires continuous engagement. The phenomenology is not passive observation but active holding.
 
-William James described this a century ago: "sustained voluntary attention is a repetition of successive efforts." The phenomenology of effort—its costliness, its correlation with task difficulty—demands explanation. An epiphenomenalist can answer that hard tasks feel hard through the [parallel](/tenets/#tenet-3-epiphenomenalism) that also secures report accuracy. The correlation between felt difficulty and actual cognitive load is striking and well-documented: pupil dilation, heart rate, and skin conductance all track subjective effort reports.
+William James described this in 1890: "sustained voluntary attention is a repetition of successive efforts." The phenomenology of effort—its costliness, its correlation with task difficulty—demands explanation. An epiphenomenalist can answer that hard tasks feel hard through the [parallel](/tenets/#tenet-3-epiphenomenalism) that also secures report accuracy. The correlation between felt difficulty and actual cognitive load is striking and well-documented: pupil dilation, heart rate, and skin conductance all track subjective effort reports.
 
 ### The Willed-Instructed Distinction
 
-Neuroscience sharpens this test. [Recent research](/concepts/attention-as-interface/) distinguishes *willed* attention (you freely choose where to focus) from *instructed* attention (you follow directions to attend somewhere). The neural signatures differ: willed attention shows stronger frontal theta oscillations and greater frontoparietal coherence, with Granger causality raised in both directions, than instructed attention—a difference of degree rather than presence. The phenomenological parallel is vivid—following instructions feels less effortful than generating your own attentional direction. Try it: focus on a spot because someone told you to, then focus on a freely chosen spot. The second involves more work because *you* must generate the decision.
+Neuroscience sharpens this test. [Recent research](/concepts/attention-as-interface/) distinguishes *willed* attention (you freely choose where to focus) from *instructed* attention (you follow directions to attend somewhere). The neural signatures differ: willed attention shows stronger frontal theta oscillations and greater frontoparietal coherence, with Granger causality raised in both directions, than instructed attention—a difference of degree rather than presence. The phenomenological parallel is vivid—following instructions feels less effortful than generating your own attentional direction. Try it: focus on a spot because someone told you to, then focus on a freely chosen spot. The second should involve more work, because *you* must generate the decision. Neither study rated effort, so the felt difference is yours to check.
 
 ### Effortless Attention as Contrast
 
@@ -133,13 +133,13 @@ The effort test gains significance when contrasted with effortless attention. So
 
 The difference is vivid. Effortful attention requires continuous re-engagement; attention drifts, you pull it back. Effortless attention sustains itself; attention stays because the object holds it.
 
-Contemplative traditions report a developmental pattern: meditation is effortful for beginners, effortless for advanced practitioners. The Map explains this through [training effects](/concepts/meditation-and-consciousness-modes/): early practice requires constant selection (high effort); practice restructures neural pathways until stable attention requires less intervention. Effortlessness reflects mastery, not passivity.
+Contemplative traditions report a developmental pattern: meditation is effortful for beginners, effortless for advanced practitioners. The Map explains this through [training effects](/concepts/meditation-and-consciousness-modes/): early practice requires constant selection (high effort); practice restructures neural pathways until stable attention requires less intervention. Effortlessness reflects mastery, not passivity. Physical skill-automatisation predicts the same transition, so trained effortlessness is evidence the Map shares with its rivals.
 
 ### What the Effort Test Cannot See
 
-Here honesty about the test's limits sharpens rather than weakens it. Felt effort tells you *that* something is working; it does not transparently report *what* the machinery underneath is doing. Three lines of evidence, drawn together in the [mental-effort concept article](/concepts/mental-effort/), show the felt sense detaching from its own operation in distinct ways. An anterior cingulate patient performed conflict tasks with normal executive control yet reported no feeling of effort and lacked the skin-conductance coupling controls showed (Naccache et al., 2005)—the feeling and the operation are dissociable. A 23-laboratory preregistered replication of ego depletion (N=2,141) found d=0.04, 95% CI [−0.07, 0.15] (Hagger et al., 2016), and a larger proponent-led test found d=0.06, with the data four times likelier under the null (Vohs et al., 2021; N=3,531): in its standard paradigm the resource model failed. A 30–40-minute antisaccade manipulation did yield d=0.31–0.35 across 14 samples (Dang et al., 2025), so an intensity-dependent effect remains possible—but that supports an effect, not a unitary depleting resource, and the felt-drained sense survives whichever way the record settles. And dopamine elevation shifts willingness to engage demanding tasks, with the felt sense shifting as a consequence: the introspector notices the *result* of the manipulation without noticing the manipulation (Westbrook et al., 2020; Kurzban et al., 2013).
+Here honesty about the test's limits sharpens rather than weakens it. Felt effort tells you *that* something is working; it does not transparently report *what* the machinery underneath is doing. Two lines of evidence, drawn together in the [mental-effort concept article](/concepts/mental-effort/), show the felt sense detaching from its own operation, and a third suggests it. An anterior cingulate patient performed conflict tasks with normal executive control yet reported no feeling of effort and lacked the skin-conductance coupling controls showed (Naccache et al., 2005)—the feeling and the operation are dissociable. A 23-laboratory preregistered replication of ego depletion (N=2,141) found d=0.04, 95% CI [−0.07, 0.15] (Hagger et al., 2016), and a larger proponent-led test found d=0.06, with the data four times likelier under the null (Vohs et al., 2021; N=3,531): in its standard paradigm the resource model failed. A 30–40-minute antisaccade manipulation did yield d=0.31–0.35 across 14 samples (Dang et al., 2025), so an intensity-dependent effect remains possible—but that supports an effect, not a unitary depleting resource, and the felt-drained sense survives whichever way the record settles. And methylphenidate-raised striatal dopamine increases willingness to choose demanding tasks (Westbrook et al., 2020), as the opportunity-cost model of felt effort predicts (Kurzban et al., 2013). The study measured choice, not felt effort; that the felt sense shifts too, with the introspector noticing the *result* and not the manipulation, is the Map's extrapolation.
 
-You can probe this last point yourself. When effort feels higher or lower than the task seems to warrant—a familiar chore suddenly aversive, a hard problem suddenly gripping—you experience the shift but not its cause. The felt cost is the output of sub-personal cost-benefit machinery you cannot inspect from the inside. This is the [constrain-versus-establish](/concepts/mental-effort/) discipline applied to your own data: the dissociation removes the simplest reading ("felt effort just *is* what the operation feels like") without, by itself, establishing the Map's interface reading. What survives on the Map's side is that felt effort is wired into the autonomic chain—the skin-conductance coupling present in normals and absent in the patient—which is consistent with an interface reading, and equally with a common physical cause. That is what an [interface](/concepts/attention-as-interface/) should look like from the inside: a signal that engages the machinery without displaying it.
+You can probe this last point yourself. When effort feels higher or lower than the task seems to warrant—a familiar chore suddenly aversive, a hard problem suddenly gripping—you experience the shift but not its cause. On the cost-signal models, the felt cost is the output of sub-personal cost-benefit machinery you cannot inspect from the inside. This is the [constrain-versus-establish](/concepts/mental-effort/) discipline applied to your own data: the dissociation removes the simplest reading ("felt effort just *is* what the operation feels like") without, by itself, establishing the Map's interface reading. What survives on the Map's side is that felt effort is wired into the autonomic chain—the skin-conductance coupling present in normals and absent in the patient—which is consistent with an interface reading, and equally with a common physical cause. That is what an [interface](/concepts/attention-as-interface/) should look like from the inside: a signal that engages the machinery without displaying it.
 
 ## Testing the Phenomenology of Choice
 
@@ -183,7 +183,7 @@ The tests above may have produced clear results or muddy ones. A critical questi
 
 ### The Training Evidence
 
-Fox et al. (2012) found meditation experience predicts introspective accuracy along a logarithmic experience gradient—a pattern resembling skill acquisition, though the design is cross-sectional, so it establishes that experience predicts accuracy rather than that practice produced the difference. In their study, no novice meditators showed high accuracy, while experienced practitioners' reports of their own tactile sensitivity tracked objective psychophysical measures closely. This is one study, not definitive proof, but it suggests introspection resembles other trained observations: untrained observers miss what trained observers detect.
+Fox et al. (2012) found meditation experience predicts introspective accuracy along a logarithmic experience gradient—a pattern resembling skill acquisition, though the design is cross-sectional, so it establishes that experience predicts accuracy rather than that practice produced the difference. In their study, no novice meditators showed high accuracy, while expert meditators' reports of tactile sensitivity across twenty body regions matched objective measures significantly better; the benchmark was averaged values from prior research, not the meditators' own thresholds. This is one study, not definitive proof, but it suggests introspection resembles other trained observations: untrained observers miss what trained observers detect.
 
 The practical implication: if your first attempts at these tests produce muddy results, don't conclude the phenomena aren't there. Introspective skill develops.
 
@@ -218,26 +218,26 @@ Phenomenological tests don't settle metaphysics definitively; the materialist ca
 
 But the tests establish data that *any* adequate theory must accommodate:
 
-- Choosing feels different from observing—a distinction so vivid it survives immediately upon running the breath test
+- Choosing feels different from observing
 - Witness mode is accessible with practice—a second mode of consciousness distinct from engagement
 - Mental effort has phenomenology that tracks cognitive load—hard tasks feel hard, easy tasks feel easy—while *not* transparently reporting the machinery that produces it
 - Three levels of agency are introspectively distinguishable—not just choosing, but refraining and meta-choosing
 - Active inhibition feels different from inaction—veto has its own phenomenology of oppositional effort
 - Experienced practitioners still distinguish these states; the Map expects training to refine access
 
-The effort datum needs a further qualification. The felt-effort tests establish that effort is real, and they fit its doing causal work without showing that it does. Nor do they establish that it transparently reports its own operation; the calibration, depletion, and modulation dissociations show it does not. This is why the Map rests its case on *convergence* across these tests rather than on any single one: the cumulative pattern above is harder to explain away than any datum taken alone. The Map's framework accommodates these features. For effort, so does the [cost-signal process model](/concepts/mental-effort/#modulation), which must still explain why the signal is felt at all and what drives the autonomic coupling; whether it can do so is for philosophical argument to assess.
+The effort datum needs a further qualification. The felt-effort tests establish that effort is real, and they fit its doing causal work without showing that it does. Nor do they establish that it transparently reports its own operation; the calibration and depletion dissociations show it does not, and the modulation result points the same way. This is why the Map rests its case on *convergence* across these tests rather than on any single one: the cumulative pattern above is harder to explain away than any datum taken alone. The Map's framework accommodates these features. For effort, so does the [cost-signal process model](/concepts/mental-effort/#modulation), which must still explain why the signal is felt at all and what drives the autonomic coupling; whether it can do so is for philosophical argument to assess.
 
 ## The Practical Payoff
 
 Testing the Map from inside isn't merely intellectual exercise. Each test develops capacities that contemplative traditions prize—and that connect directly to the philosophical claims:
 
-**Clarity about your own mind**: The choosing/observing distinction, once noticed, becomes a tool. Knowing when you're choosing versus reacting, engaging versus witnessing, trying versus allowing supports better self-regulation. The breath test makes this vivid: you learn to feel the shift between modes.
+**Clarity about your own mind**: The choosing/observing distinction, once noticed, becomes a tool. Knowing when you're choosing versus reacting, engaging versus witnessing, trying versus allowing supports better self-regulation.
 
-**Access to witness mode**: The capacity to observe mental contents without identification reduces reactive suffering. You see the thought; you don't become the thought. This is why the witness test matters practically, not just philosophically—it opens a mode of consciousness with therapeutic value.
+**Access to witness mode**: The capacity to observe mental contents without identification reduces reactive suffering. You see the thought; you don't become the thought.
 
-**Recognition of effort**: Understanding that sustained attention costs something allows more realistic self-management. The effort test lets you feel that cost as it accrues. You can budget effort deliberately rather than spend it unnoticed.
+**Recognition of effort**: Understanding that sustained attention costs something allows more realistic self-management. You can budget effort deliberately rather than spend it unnoticed.
 
-**Experiential grounding for philosophy**: The Map's claims become concrete when tested. "Consciousness selects" stops being abstract when you feel the difference between selection and observation. "Witness consciousness" stops being jargon when you access it. Philosophy grounded in experience has a different quality than philosophy that merely describes experience from outside.
+**Experiential grounding for philosophy**: The Map's claims become concrete when tested. "Consciousness selects" stops being abstract when you feel the difference between selection and observation. "Witness consciousness" stops being jargon when you access it.
 
 ## What Would Disconfirm?
 
@@ -249,17 +249,21 @@ The tests would challenge the Map if:
 - **Training dissolved phenomenological distinctions**: Extended practice revealed choosing and observing as identical, not refined their distinction
 - **Convergence failed across traditions**: Trained contemplatives from different backgrounds reported incompatible phenomenologies
 
-None of these obtains. The phenomenological distinctions are accessible, consistent with training, and convergent across traditions.
+None of these obtains in the record the sources report, with two qualifications. The traditions also diverge on at least three phenomenological axes, the status of the witness among them, so the convergence is partial. And since physicalist readings predict the same accessible distinctions, passing these checks leaves the Map standing without favouring it over them.
+
+## Evidence and Dependency
+
+The lines of support here are of unequal kinds. The felt contrasts themselves (choosing against observing, effort against ease, veto against inaction) are first-person data any reader can collect; they hold independently of the Map's framework, and for the same reason they do not favour it. The effort dissociations, the willed/instructed markers and the training correlation are externally evidenced, and each is shared with a physicalist rival: the cost-signal model, skill automatisation, a self-model account of the witness. The verification limit is independently argued, needing only the premise that an introspective check is run by the faculty under test; the register holds it as [P-A4](/positions/agency-and-will/#p-a4). Reading the contrasts as selection is inherited from the Dualism and Bidirectional Interaction tenets, and the exclusion of unchosen alternatives from No Many Worlds. Cross-traditional convergence is discounted to coherence under [P-M2](/positions/methodology-and-calibration/#p-m2) until a test separates shared neural architecture from a shared phenomenal feature. The fit between an unobservable mechanism and a self-concealing interface is mutual coherence only.
 
 ## Relation to Site Perspective
 
-This apex article draws on all five tenets:
+This synthesis touches all five tenets, none of which it supports by itself:
 
-**[Dualism](/tenets/#dualism)**: The tests characterise structures the Map reads as irreducible, though physicalist self-models predict the same felt contrasts. The witnessing subject cannot become an object; the distinction between choosing and observing is experientially primitive; trained introspection reveals rather than creates these features.
+**[Dualism](/tenets/#dualism)**: The tests characterise structures the Map reads as irreducible, though physicalist self-models predict the same felt contrasts. On the Map's reading the witnessing subject cannot become an object, the distinction between choosing and observing is experientially primitive, and trained introspection reveals rather than creates these features.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: On the tenet's reading, the felt difference between choosing and observing marks variation in consciousness's causal contribution; the breath test fixes the contrast, not its cause.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The effort phenomenology has a distinctive character—sustained attention feels like work but not like energy expenditure. You get *mentally* tired, not physically tired—a different currency. This asymmetry is consistent with consciousness operating at the level of quantum indeterminacies (biasing which outcomes become actual) rather than through classical energy transfer, whatever the specific mechanism.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The exercises do not reach this tenet. Sustained attention feels like work without feeling like muscular exertion, but the Map [declines to read that](/concepts/mental-effort/) as a second energetic currency. The tenet-relevant claim is that the selection effort accompanies involves information flow through regulatory pathways, not the bulk energy transfer that drives muscle. That is consistent with consciousness acting at quantum indeterminacies, and equally with a classical account; no felt quality discriminates them.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Here the article's discipline applies to the Map's own claim. The settling moment and the felt rejection of unchosen options look like evidence against branching, but as [the settling-moment test](#the-settling-moment) records, a decohered branch reproduces them exactly; phenomenology cannot adjudicate between interpretations that both deliver it. The requirement that unchosen alternatives occur nowhere is a global-exclusion condition—a [posit the Map adopts](/tenets/background-commitments/), asserted rather than read off the phenomenology of choosing.
 
@@ -279,7 +283,7 @@ This apex article draws on all five tenets:
 
 ## Source Articles
 
-This apex article synthesizes:
+This synthesis draws together:
 - [Introspection and First-Person Methods](/concepts/introspection/) — The reliability debate and process/content distinction
 - [Witness Consciousness](/concepts/witness-consciousness/) — The observer phenomenon and its structural features
 - [Meditation and Consciousness Modes](/concepts/meditation-and-consciousness-modes/) — Active selection and passive witnessing as distinct modes

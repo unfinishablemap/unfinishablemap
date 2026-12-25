@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T10:41:50+00:00
+ai_modified: 2026-12-25T11:12:35+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 11:12 UTC - apex-evolve
+- **Status**: Complete
+- **Article**: [[apex/testing-the-map-from-inside]]
+- **Selection**: ninth by staleness score; the eight ahead were set aside for edits on 2026-12-24/25, pages over or within 20 words of the 5,000 gate, or open human decisions and deferred installs. This page had 454 words of headroom and one open task (left untouched).
+- **Changed sources**: 6 of 6 (baseline 2026-07-19)
+- **Changes**: trilemma restated as the heuristic its page calls it; Westbrook et al. (2020) regraded to "measured choice, not felt effort"; Fox et al. (2012) benchmark corrected against the abstract (averaged values from prior research, "significantly better", not "closely"); the Minimal Quantum Interaction paragraph dropped the "different currency" reading that `concepts/mental-effort` disowns; self-model rival added to the dissolution paragraph; "None of these obtains" qualified; Evidence and Dependency section installed (172 words); two uses of "apex article" removed from reader-facing text.
+- **Word count**: 4546 → 4845
+- **Review**: [[reviews/apex-evolve-2026-12-25-testing-the-map-from-inside]]
 
 ## 2026-12-25 10:41 UTC - check-links
 - **Status**: Success (0 real defects)
