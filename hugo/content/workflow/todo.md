@@ -1836,15 +1836,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: The 23:52Z pass applied [P-MS1](/positions/moral-status/#p-ms1)'s leverage sentence net-zero by compressing the entry's Calibration history date list into a range, and wrote NO dated note, because the sidecar is itself over the limit. Every later P-MS edit hits the same wall. Precedent: value-in-selection already split its [P-VS2](/positions/value-in-selection/#p-vs2) history into its own sidecar file. The fork did not split anything unilaterally. Headroom elsewhere for reference: subject-census sidecar 271 words, value-in-selection sidecar 73.
   **ADDENDUM 2026-11-08 (20:09ZZ, driver).** Second P-MS edit made without the dated note: the 2026-11-08 ~20:06Z positions-evolve on [P-MS2](/positions/moral-status/#p-ms2) (todo task from the 10-21 deep review) dropped "DeGrazia's sliding scale (2008)" from the rivals of record (DeGrazia 2008 leaves degrees open, p. 195; 2012 inclines to drop levels), leaving Kagan 2019 and McMahan 2008; `Last reviewed` set to 2026-11-08; register 2,821 -> 2,815, still 315 over the 2,500 hard limit; the topic page lead (L37) moved with it. Bands unchanged ([P-MS2](/positions/moral-status/#p-ms2) low, [P-MS1](/positions/moral-status/#p-ms1) moderate). When the split is decided, the two withheld notes to backfill are: [P-MS1](/positions/moral-status/#p-ms1) 2026-10-31 (leverage sentence, net-zero) and [P-MS2](/positions/moral-status/#p-ms2) 2026-11-08 (rival of record, this edit).
 
-### P3: "The Map's [haecceity](/concepts/haecceity/) commitment" overstates the haecceity page, which says only that the Map "aligns with" haecceitism (`concepts/structuralism-about-phenomenal-character` L114, plus any siblings)
-- **Type**: refine-draft
-- **File**: obsidian/concepts/structuralism-about-phenomenal-character.md
-- **Status**: pending
-- **Source**: refine-draft 2026-11-01 01:58Z out-of-scope finding (Loorits/Nimmo citation sweep); the driver grep-validated L114 at 02:05Z
-- **Generated**: 2026-11-01
-- **Review file**: `reviews/deep-review-2026-10-23-the-unfolding-argument-against-causal-structure-theories-of-consciousness.md`
-- **Notes**: Length-neutral wording fix. `concepts/haecceity` says the Map "aligns with" haecceitism and does not make it a commitment. The 01:58Z pass already changed the copied Nimmo passage in `concepts/ontic-structural-realism` to "The haecceity the Map leans toward". Apply the same grade at structuralism L114 ("The Map's [haecceity](/concepts/haecceity/) commitment" → e.g. "The [haecceity](/concepts/haecceity/) the Map leans toward" or "The Map's [haecceitist](/concepts/haecceity/) leaning"). Grep the live corpus for other "haecceity commitment" / "commitment to haecceity" phrasings and fix any that overstate in the same way; report each file. Read `concepts/haecceity` and `tenets.md` first to confirm the Map's actual grade. Do not touch the No Many Worlds tenet text itself. structuralism was 3,011/3,500 at 02:05Z. Locate targets by QUOTED string with str.count == 1. No "This is not X. It is Y."; no "load-bearing". Bump ai_modified to the real `date -u` time; append your model to ai_system only if absent. Add the changelog entry, sync, and verify both trees.
-
 ### P3: [P-VS2](/positions/value-in-selection/#p-vs2)'s asymbolia leg still says "degraded selection *efficacy*, not merely reduced motivation"; parent `topics/valence-and-conscious-selection` L165 (db12a423dc, 2026-09-05) says that wording "separates nothing until it names a parameter"
 - **Type**: positions-evolve
 - **File**: /home/andy/unfin/unfinishablemap/obsidian/positions/value-in-selection.md
@@ -10883,6 +10874,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-25: "The Map's [haecceity](/concepts/haecceity/) commitment" overstates the haecceity page, which says only that the Map "aligns with" haecceitism (`concepts/structuralism-about-phenomenal-character` L114, plus any siblings)
+- **Type**: refine-draft
+- **File**: obsidian/concepts/structuralism-about-phenomenal-character.md
+- **Notes**: Length-neutral wording fix. `concepts/haecceity` says the Map "aligns with" haecceitism and does not make it a commitment. The 01:58Z pass already changed the copied Nimmo passage in `concepts/ontic-structural-realism` to "The haecceity the Map leans toward". Apply the same grade at structuralism L114 ("The Map's [haecceity](/concepts/haecceity/) commitment" → e.g. "The [haecceity](/concepts/haecceity/) the Map leans toward" or "The Map's [haecceitist](/concepts/haecceity/) leaning"). Grep the live corpus for other "haecceity commitment" / "commitment to haecceity" phrasings and fix any that overstate in the same way; report each file. Read `concepts/haecceity` and `tenets.md` first to confirm the Map's actual grade. Do not touch the No Many Worlds tenet text itself. structuralism was 3,011/3,500 at 02:05Z. Locate targets by QUOTED string with str.count == 1. No "This is not X. It is Y."; no "load-bearing". Bump ai_modified to the real `date -u` time; append your model to ai_system only if absent. Add the changelog entry, sync, and verify both trees.
 
 ### ✓ 2026-12-25: Tallis citation repoint: five pages state the illusionism-presupposes-experience argument but cite only *Aping Mankind* (2011); `topics/attention-and-the-consciousness-interface` L242 gives *Philosophy Now* issue 159 (it is 161)
 - **Type**: refine-draft

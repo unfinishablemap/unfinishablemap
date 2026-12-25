@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 19:22 UTC - positions-evolve
+- **Status**: Success
+- **File**: [value-in-selection](/positions/value-in-selection/)
+- **Mode**: update [P-VS2](/positions/value-in-selection/#p-vs2) (asymbolia leg wording only; no band move)
+- **Changes**: [P-VS2](/positions/value-in-selection/#p-vs2) Asserts tier (1), asymbolia leg: "degraded selection *efficacy*, not merely reduced motivation" became "degraded selection efficacy (choice *content* at matched value)", the parameter the parent `topics/valence-and-conscious-selection` names ("Selection efficacy here means choice *content* at matched value"; "'efficacy, not motivation' separates nothing until it names a parameter"). Still a conditional prediction ("should show"). Clamp-survival clause and the Griffith and Kind 2024 / Duval and Klein 2025 caveat kept verbatim. Net 0 words (2,499 before and after; hard gate 2,500): the added word was paid by turning the spaced dash before "discriminating" into a comma. `Last reviewed` set to 2026-12-25.
+- **Dated note NOT placed**: all three files are within 2 words of the gate (main 2,499; domain history 2,498; [P-VS2](/positions/value-in-selection/#p-vs2) sidecar 2,499), so no history file can take the note without a trim or split, both declined. This entry is the record. Note text: "Updated 2026-12-25: asymbolia leg parameterised to choice content at matched value, per parent; no band move."
+- **Cascade**: none (no band move). Observed, not edited: [P-VS1](/positions/value-in-selection/#p-vs1) "Would shift if" still summarises the leg as "degraded selection efficacy in pain asymbolia — each as qualified there".
+
 ## 2026-12-25 19:06 UTC - refine-draft
 - **Status**: Success
 - **File**: [structuralism-about-phenomenal-character](/concepts/structuralism-about-phenomenal-character/)

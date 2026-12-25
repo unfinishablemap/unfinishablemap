@@ -1834,14 +1834,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: The 23:52Z pass applied P-MS1's leverage sentence net-zero by compressing the entry's Calibration history date list into a range, and wrote NO dated note, because the sidecar is itself over the limit. Every later P-MS edit hits the same wall. Precedent: value-in-selection already split its P-VS2 history into its own sidecar file. The fork did not split anything unilaterally. Headroom elsewhere for reference: subject-census sidecar 271 words, value-in-selection sidecar 73.
   **ADDENDUM 2026-11-08 (20:09ZZ, driver).** Second P-MS edit made without the dated note: the 2026-11-08 ~20:06Z positions-evolve on P-MS2 (todo task from the 10-21 deep review) dropped "DeGrazia's sliding scale (2008)" from the rivals of record (DeGrazia 2008 leaves degrees open, p. 195; 2012 inclines to drop levels), leaving Kagan 2019 and McMahan 2008; `Last reviewed` set to 2026-11-08; register 2,821 -> 2,815, still 315 over the 2,500 hard limit; the topic page lead (L37) moved with it. Bands unchanged (P-MS2 low, P-MS1 moderate). When the split is decided, the two withheld notes to backfill are: P-MS1 2026-10-31 (leverage sentence, net-zero) and P-MS2 2026-11-08 (rival of record, this edit).
 
-### P3: P-VS2's asymbolia leg still says "degraded selection *efficacy*, not merely reduced motivation"; parent `topics/valence-and-conscious-selection` L165 (db12a423dc, 2026-09-05) says that wording "separates nothing until it names a parameter"
-- **Type**: positions-evolve
-- **File**: /home/andy/unfin/unfinishablemap/obsidian/positions/value-in-selection.md
-- **Status**: pending
-- **Source**: positions-evolve 2026-11-01 03:00Z (P-VS2 first-leg rescope) follow-up; the brief froze the asymbolia text
-- **Generated**: 2026-11-01
-- **Notes**: LENGTH FIRST: `positions/value-in-selection` measures 2,498 words (positions hard 2,500, gate `>=`): the edit must be NET-ZERO in that file. The P-VS2 sidecar `value-in-selection-calibration-history-p-vs2.md` is FULL (2,499); the 2026-11-01 note went to `value-in-selection-calibration-history.md` §P-VS2 (2,482, ~17 words left), so a further dated note needs a net-zero trim or a REPORT; do not split. DEFECT: P-VS2 Asserts tier (1) asymbolia leg reads "pain-asymbolia patients should show degraded selection *efficacy*, not merely reduced motivation"; parent L165 now requires the leg to name its parameter (choice content at matched value). Read parent L164-165 and quote exactly; rescope the leg to the parameterised form, keeping the clamp-survival clause and the Griffith and Kind 2024 / Duval and Klein 2025 dissociation caveat. Mirror the 2026-11-01 first-leg wording ("at matched computed value ... choice tracking ..."). NO BAND MOVES; do not edit P-VS1. ATTRIBUTION: append only your own model to ai_system, only if absent. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees. No "This is not X. It is Y."; no "load-bearing".
-
 ### P3: `concepts/affective-forecasting-gap` L91 says the attentional clamp "separates the last two columns", but by its own table the clamp separates *present felt valence* (col 2) from the *valence→attention hybrid* (col 4)
 - **Type**: refine-draft
 - **File**: /home/andy/unfin/unfinishablemap/obsidian/concepts/affective-forecasting-gap.md
@@ -10872,6 +10864,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-25: P-VS2's asymbolia leg still says "degraded selection *efficacy*, not merely reduced motivation"; parent `topics/valence-and-conscious-selection` L165 (db12a423dc, 2026-09-05) says that wording "separates nothing until it names a parameter"
+- **Type**: positions-evolve
+- **File**: /home/andy/unfin/unfinishablemap/obsidian/positions/value-in-selection.md
+- **Notes**: LENGTH FIRST: `positions/value-in-selection` measures 2,498 words (positions hard 2,500, gate `>=`): the edit must be NET-ZERO in that file. The P-VS2 sidecar `value-in-selection-calibration-history-p-vs2.md` is FULL (2,499); the 2026-11-01 note went to `value-in-selection-calibration-history.md` §P-VS2 (2,482, ~17 words left), so a further dated note needs a net-zero trim or a REPORT; do not split. DEFECT: P-VS2 Asserts tier (1) asymbolia leg reads "pain-asymbolia patients should show degraded selection *efficacy*, not merely reduced motivation"; parent L165 now requires the leg to name its parameter (choice content at matched value). Read parent L164-165 and quote exactly; rescope the leg to the parameterised form, keeping the clamp-survival clause and the Griffith and Kind 2024 / Duval and Klein 2025 dissociation caveat. Mirror the 2026-11-01 first-leg wording ("at matched computed value ... choice tracking ..."). NO BAND MOVES; do not edit P-VS1. ATTRIBUTION: append only your own model to ai_system, only if absent. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees. No "This is not X. It is Y."; no "load-bearing".
 
 ### ✓ 2026-12-25: "The Map's [[haecceity]] commitment" overstates the haecceity page, which says only that the Map "aligns with" haecceitism (`concepts/structuralism-about-phenomenal-character` L114, plus any siblings)
 - **Type**: refine-draft
