@@ -2,9 +2,9 @@
 title: "Value in Selection — Calibration History"
 description: "Relocated calibration audit trail for the value-in-selection positions register: the dated notes recording why each band moved, or why it did not, starting with the 2026-08-27 re-walk of P-VS2's battery."
 created: 2026-08-27
-modified: 2026-11-01
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-11-01T02:59:37+00:00
+ai_modified: 2026-12-25T13:31:42+00:00
 draft: false
 # topics: intentionally empty — relocated calibration audit trail holding no positions, not an article; topics live on the parent register positions/value-in-selection
 topics: []
@@ -17,7 +17,7 @@ related_articles:
   - "[[positions/value-in-selection-calibration-history-p-vs2]]"
 ai_contribution: 100
 author: Andy Southgate
-ai_system: claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-08-27
 last_curated: null
 ---
@@ -44,6 +44,7 @@ The Map holds value-sensitive selection on prior commitments, conceding mechanis
 - **Updated 2026-09-10**: the `Asserts` said felt anticipation "forecasts poorly" — categorical, and [[concepts/affective-forecasting-gap]] withdrew that on 2026-09-05 (outer review 2026-09-04, ChatGPT §2.3), replacing it with divergence "by an amount that depends on component, forecaster and design" (Carlson et al. 2023: intensity forecast *more* accurately than frequency or duration; Moeck et al. 2026: relative accuracy, small absolute errors; Stavrova et al. 2026: no systematic error for the 2024 partisan winners). Aligned here to the concept's own conditional summary. Its anticipated (judgement) / anticipatory (felt-now) cut (Loewenstein et al. 2001) already matches this entry's *presently felt* wording, so nothing else moved. A fifth shift condition was added from [[topics/valence-as-a-natural-kind]]: felt valence at choice shown micro-valenced, the commensurating scalar integrated *for* the choice rather than consulted at it (Shuman, Sander and Scherer 2013, *Frontiers in Psychology* 4:261), would retire the currency premise while leaving P-VS3 untouched — the appraisal-theoretic route the entry did not name, and where the constructed-emotion objection actually lands. That article enters *Argued in*. **Wording only: credence low, external-evidence grade D, every axis unchanged.**
 - **Noted 2026-10-22** (no register field changed; the register stood at 2,498 of 2,500 words, so its *Calibration history* line does not yet list this date): [[concepts/miswanting#misattribution|miswanting]] states a disconfirmation condition for this entry, choice left unmoved by induced incidental affect with learned value and bodily state held fixed, and it is partly met. In the best-powered test the Map located, effectively induced emotions left financial risk-taking unmoved (Dong et al. 2026, *Journal of Economic Behavior & Organization* 246:107556, n = 7,000); bodily state was not held fixed. A replicated sadness induction raised choice prices (Garg, Williams & Lerner 2018, *PLOS ONE* 13(6):e0199433), and any discount for incidental rather than integral affect applies to both ([[topics/immediate-emotions-and-the-affect-heuristic#battery|the battery reading]]). Weakened at the margin, not refuted; feeling is not shown idle, and the retiring shift condition needs *uniformly* value-blind results. **No band moved: credence low, external-evidence grade D, every axis unchanged.**
 - **Noted 2026-10-31** (no register field changed; the register stood at 2,498 of 2,500 words): [[concepts/psychophysical-social-choice-problem]] (created 2026-10-13) bears on this entry twice. Its intensity-weighted composition rule needs each subject's input to be one quantity, which is this entry's currency premise, and needs that quantity to share a unit across subjects as a matter of phenomenal fact, which nothing in the Map supplies. And if the micro-valence shift condition fired, the integration of several evaluations *for* the choice would itself be an aggregation over criteria, which Okasha (2011, *Mind* 120(477): 83–115) argues is formally a social-choice problem, so the Arrovian difficulty would recur inside each subject before any interpersonal composition. Neither bears on whether felt valence does the selecting. Cascade, booked downstream: [[positions/subject-census|P-SC2]] now depends on this entry for the normative reading of its composition gap, so retiring this entry would leave that gap technical rather than close it. The bearing was not written into the register: it had one word of headroom, and the redundancy that could have paid for it includes "the rival to beat, not a position already beaten", which [[apex/embodied-interface]] quotes verbatim. **No band moved.**
+- **Updated 2026-12-25**: Stapp's model relabelled *named, unworked* (P-Q10, P-Q4; [[topics/valence-and-conscious-selection]] since 2026-09-05). No band moved.
 
 ## P-VS2
 

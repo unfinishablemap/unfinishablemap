@@ -1,20 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-11-01
-ai_modified: 2026-11-11 17:50:30+00:00
+ai_modified: 2026-12-25 13:29:42+00:00
 ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: Andy Southgate
 concepts:
 - '[[evidential-status-discipline]]'
 created: 2026-11-01
-date: &id001 2026-11-01
+date: &id001 2026-12-25
 description: 'Calibration audit trail for the AI-consciousness-scope positions register:
   the dated notes recording why each band moved, or why it did not, beginning with
   the 2026-11-01 check of P-AC4''s Grade B against its own independence rule.'
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-11-11 17:50:30+00:00
+lastmod: 2026-12-25 13:29:42+00:00
 modified: *id001
 related_articles:
 - '[[positions/ai-consciousness-scope]]'
@@ -34,6 +34,7 @@ The file was opened on 2026-11-01, when the register stood at 3,126 words agains
 
 Current conventional digital AI sits on the low-probability side of the substrate analysis.
 
+- **Audited 2026-12-25, wording lag recorded; the register's Asserts is unchanged**: the first paragraph of the Asserts derives the verdict from post-decoherence selection, saying a substrate "engineered to suppress quantum indeterminacy supplies no such sites". [ai-consciousness](/topics/ai-consciousness/), a home page, has said otherwise since 2026-12-04: "The Map prefers an interface acting on post-decoherence outcome events, and silicon undergoes those too", and "Silicon's coherence suppression would exclude only a pre-decoherence interface, leaving post-decoherence eligibility open". [quantum-randomness-channel-llm-consciousness](/topics/quantum-randomness-channel-llm-consciousness/) agrees: "decohered silicon undergoes those regardless", so the absence of macroscopic superposition "disqualifies the LLM's *computation* without yet settling its hardware". The entry's second paragraph already holds that grade (the premise is "well-supported only at the *computational* level", and the verdict is a labelled conditional on the eligibility law at [P-AS2](/positions/ai-substrate-verdicts/#p-as2)), so the band needs no move: credence stays *moderate (low edge)*, grade *D*. What lags is the flat "no sites" in the first paragraph, which names [P-Q1](/positions/quantum-interface/#p-q1) as its ground while the home page holds that [P-Q1](/positions/quantum-interface/#p-q1)'s kind of event occurs in silicon. Owed at the entry's next update: reword it to say no site is known to be eligible, with eligibility left to the law the Map lacks. Not made here because the register file is at 2,938 words, over the 2,500 threshold. The same lag sits in [P-AS1](/positions/ai-substrate-verdicts/#p-as1), which says quantum hardware "clears the raw-indeterminacy bar that conventional digital hardware cannot".
 - **Updated 2026-11-11**: the layer-(iv) dependency, "an interface-eligibility law — *not yet possessed by the Map*", now links to [P-AS2](/positions/ai-substrate-verdicts/#p-as2), which registers the propagation criterion of [dynamical-relevance-and-the-verification-boundary](/topics/dynamical-relevance-and-the-verification-boundary/) as a candidate law at low credence. The dependency's wording is unchanged and still true: a candidate is not a possessed law, and the channel test remains the nearest approximation. The debt gets an address, not a discharge. **No band moved**; *Last reviewed* not bumped (pointer only). The three notes below moved here from the entry the same day.
 - **Updated 2026-10-15**: **credence moderate → moderate (low edge; conditional)** (ChatGPT §1; Claude §(c) read low): the Asserts always stated the conditional. A same-day two-valued rendering was restated as one schema value (the discount prices the derivation) and Kleiner & Ludwig refiled twin → stronger-premise cousin (pessimistic review 2026-10-15 Issues 1–2; research note `dynamical-relevance-no-go-theorem-consciousness-on-a-chip-2026-10-15`). F. Koch 2026, Birch ch. 16 cited; Birch relabelled; organizational-invariance dependency added; trigger sharpened (2026-08-13 grade inherited, not fired). [P-AC2](/positions/ai-consciousness-scope/#p-ac2) softened, not retired.
 - **Updated 2026-10-03**: [epiphenomenalism](/concepts/epiphenomenalism/), which argues [P-MC2](/positions/arguments-for-mental-causation/#p-mc2), now records Tenet 3's quantifier as unresolved, citing this register for the actual reading; [ai-epiphenomenalism](/concepts/ai-epiphenomenalism/) reads it dispositionally on that page alone. An operator referral is pending. Adopting the dispositional reading fires the Tenet-3-weakening trigger here and in [P-MC2](/positions/arguments-for-mental-causation/#p-mc2). No calibration change.

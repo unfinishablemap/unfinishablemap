@@ -2,9 +2,9 @@
 title: "Memory and Autonoesis Positions"
 description: "Register of the Map's positions on memory phenomenology: the constitutive reading of autonoetic re-experiencing, held at moderate credence on a decisive test that exists in design and, as far as the Map's searches reach, has never been run."
 created: 2026-09-20
-modified: 2026-11-10
+modified: 2026-12-25
 human_modified:
-ai_modified: 2026-11-10T23:50:56+00:00
+ai_modified: 2026-12-25T13:29:25+00:00
 draft: false
 topics:
   - "[[phenomenology-of-memory-and-the-self]]"
@@ -23,7 +23,7 @@ related_articles:
 
 ai_contribution: 100
 author: Andy Southgate
-ai_system: claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-09-20
 last_curated:
 ---
@@ -34,7 +34,7 @@ These positions record what the Map holds about **memory phenomenology** — whe
 
 The domain is kept separate from [[positions/arguments-for-dualism|Arguments for dualism]] for the reason that moved P-TU1 out of it. That domain's entries are counting rules *about* the anti-physicalist catalogue, and its intro commits every one of them to being a restraint whose retirement would *strengthen* Tenet 1's case. P-MA1 is a first-order commitment whose retirement would weaken the wing resting on it, so placing it there would have falsified that intro.
 
-**The foundational-dependency test.** P-MA1 passes in the forward direction and is freely retireable. [[tenets#^dualism|Tenet 1]]'s stated rationale is the explanatory gap for subjective experience, the judgement that materialism has not closed it, and the positive argument catalogue; none of those rests on remembering having a phenomenal character that individuates memory kinds. Retiring P-MA1 narrows the gap's claimed domain back from the temporal case and leaves the tenet's rationale intact. What retirement would cost is downstream: the dual-domain reading of memory, the autonoetic half of the capability division, and [[concepts/anoetic-noetic-autonoetic-consciousness|the anoetic page's]] reading of contingentism as deflationary are conditional on it, and the articles that use them say so; that reading has yet to absorb [[topics/phenomenology-of-memory-and-the-self|the parent page's]] grant of contingentism's necessity limb.
+**The foundational-dependency test.** P-MA1 passes in the forward direction and is freely retireable. [[tenets#^dualism|Tenet 1]]'s stated rationale is the explanatory gap for subjective experience, the judgement that materialism has not closed it, and the positive argument catalogue; none of those rests on remembering having a phenomenal character that individuates memory kinds. Retiring P-MA1 narrows the gap's claimed domain back from the temporal case and leaves the tenet's rationale intact. What retirement would cost is downstream: the dual-domain reading of memory, the autonoetic half of the capability division, and [[concepts/anoetic-noetic-autonoetic-consciousness|the anoetic page's]] reading of contingentism as deflationary are conditional on it, and the articles that use them say so. *Updated 2026-12-25: a clause saying the anoetic page's reading had yet to absorb [[topics/phenomenology-of-memory-and-the-self|the parent page's]] grant of contingentism's necessity limb is removed. The page has granted that limb since 2026-11-09 and resists only the further step, that re-experiencing carries no character functional description leaves out. No band moved.*
 
 **What this domain does not yet register.** The *mineness* limb — felt ownership as a separable phenomenal feature, and the step from synchronic for-me-ness to a diachronic identity-ground — is deliberately not booked here. The parent article holds it *below* the pastness limb, on the stated ground that the self-model programme has already delivered a decomposition for bodily self-location and self-identification (Blanke & Metzinger 2009) where nothing comparable has yet been delivered for felt pastness (Cooper & Ritchey 2022 decompose vividness, stopping short of the residual test). Its identity-grounding payload is separately carried by the haecceity commitment registered at P-I1 and P-I2 in [[positions/individuation-and-subjecthood]], so a second band here risks two entries on one claim. It is recorded as a candidate P-MA2, for its own deliberation rather than folding into this one.
 

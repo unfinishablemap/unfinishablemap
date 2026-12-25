@@ -1,20 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-14
-ai_modified: 2026-11-11 18:49:28+00:00
+ai_modified: 2026-12-25 13:26:44+00:00
 ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: Andy Southgate
 concepts:
 - '[[evidential-status-discipline]]'
 created: 2026-10-14
-date: &id001 2026-10-14
+date: &id001 2026-12-25
 description: 'Calibration audit trail for the individuation-and-subjecthood positions
   register: the dated notes recording why each band moved, or why it did not, beginning
   with the 2026-10-14 scoping of P-I4''s fusion verdict to complete union.'
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-11-11 18:49:28+00:00
+lastmod: 2026-12-25 13:26:44+00:00
 modified: *id001
 related_articles:
 - '[[positions/individuation-and-subjecthood]]'
@@ -34,6 +34,7 @@ The file was opened on 2026-10-14, when the register stood at 3,997 words agains
 
 Tenet 4 is stated unconditionally but argued conditionally — its indexical objection depends on this register.
 
+- **Recorded 2026-12-25** (register audit; the register's Asserts is unchanged): a second condition on the indexical objection's strength is named here. [quantum-factorisation-problem](/concepts/quantum-factorisation-problem/) states a Tenet 4 parity: the objection needs a determinate "I" to ask its question, "Everettian branches are decoherence-defined and so equally factorisation-relative (Stoica 2022)", and the parity "weakens the indexical *argument* on both sides and leaves Tenet 4's standing where [tenets](/tenets/) locates it, in the subjecthood posit". The Asserts conditions the objection on [P-I1](/positions/individuation-and-subjecthood/#p-i1) alone. The parity adds that the branch asked about and the paired subject asking are both defined only relative to a factorisation the Map has not fixed: the debt [P-SC2](/positions/subject-census/#p-sc2) books, cited under [P-I5](/positions/individuation-and-subjecthood/#p-i5) below as reason (4). It belongs to this entry because [P-I2](/positions/individuation-and-subjecthood/#p-i2) is the register's account of what the objection presupposes; [P-SC2](/positions/subject-census/#p-sc2) records the debt and says nothing of its cost to Tenet 4's argument. The entry's conclusion is reinforced and not changed: the tenet stands as a chosen starting point, and the argument offered for it is weaker than the tenet's unconditional statement suggests. The clause is kept out of the Asserts because the register file stands at 3,988 words against the 4,000-word ceiling. Owed at the next restructure: one clause in the Asserts, and a *Would shift if* disjunct (a factorisation fixed for subject and branch alike would lift the condition; a uniqueness result at the fine-grained level alone would not, since the article holds that no such result says which split is the subject's). **No band moved on any axis**: the note records a concession the home article already makes.
 - **Updated 2026-11-11**: a second route to the conditional registered. The Asserts named only retirement of [P-I1](/positions/individuation-and-subjecthood/#p-i1) (a deflationary, fragmented or process-only subject) as what removes the objection's foothold. [Subjective Facts and the Metaphysical Problem of Other Minds](/topics/subjective-facts-and-the-metaphysical-problem-of-other-minds/#what-moves) (2026-10-14) prices a case that list does not cover: under Lipman's standpoint pluralism subjects stay numerically distinct with real boundaries, so [P-I1](/positions/individuation-and-subjecthood/#p-i1) stands, while the fact about which subject is this one obtains only relative to each standpoint. The dissolution that would then answer "why am I this subject?" serves the Everettian for "why am I this branch?" in the same words, so the objection would weaken without [P-I1](/positions/individuation-and-subjecthood/#p-i1) being retired. The Asserts now carries that as one clause linked to the article. It is a conditional: the Map has not taken the egalitarian exit, and the article offers no argument that the egalitarian is wrong, only that Tenet 4's argument needs the fact held. Nothing here supports the tenet, and neither Lipman nor List is enlisted for the Map. The clause was funded inside the entry by removing "Two consequences are booked rather than hidden." and four single words ("here", "already", "own" twice), for a net of zero words (3,988 → 3,988). Not done: [P-I1](/positions/individuation-and-subjecthood/#p-i1)'s own shift condition lists the same three subject-accounts and could name relativisation as a fourth route that leaves it standing; that is a separate edit. **No calibration change on any axis**: credence high, grade n/a, framework-internal; the entry discloses one more way its conditional can fail, not a change in how firmly the disclosure is held.
 
 ## [P-I4](/positions/individuation-and-subjecthood/#p-i4)

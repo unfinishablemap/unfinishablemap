@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-20
-ai_modified: 2026-11-10 23:50:56+00:00
-ai_system: claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-25 13:29:25+00:00
+ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: Andy Southgate
 concepts:
 - '[[evidential-status-discipline]]'
@@ -10,14 +10,14 @@ concepts:
 - '[[semanticisation]]'
 - '[[anoetic-noetic-autonoetic-consciousness]]'
 created: 2026-09-20
-date: &id001 2026-11-10
+date: &id001 2026-12-25
 description: 'Register of the Map''s positions on memory phenomenology: the constitutive
   reading of autonoetic re-experiencing, held at moderate credence on a decisive test
   that exists in design and, as far as the Map''s searches reach, has never been run.'
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-11-10 23:50:56+00:00
+lastmod: 2026-12-25 13:29:25+00:00
 modified: *id001
 related_articles:
 - '[[positions]]'
@@ -37,7 +37,7 @@ These positions record what the Map holds about **memory phenomenology** — whe
 
 The domain is kept separate from [Arguments for dualism](/positions/arguments-for-dualism/) for the reason that moved [P-TU1](/positions/thought-and-understanding/#p-tu1) out of it. That domain's entries are counting rules *about* the anti-physicalist catalogue, and its intro commits every one of them to being a restraint whose retirement would *strengthen* Tenet 1's case. [P-MA1](/positions/memory-and-autonoesis/#p-ma1) is a first-order commitment whose retirement would weaken the wing resting on it, so placing it there would have falsified that intro.
 
-**The foundational-dependency test.** [P-MA1](/positions/memory-and-autonoesis/#p-ma1) passes in the forward direction and is freely retireable. [Tenet 1](/tenets/#dualism)'s stated rationale is the explanatory gap for subjective experience, the judgement that materialism has not closed it, and the positive argument catalogue; none of those rests on remembering having a phenomenal character that individuates memory kinds. Retiring [P-MA1](/positions/memory-and-autonoesis/#p-ma1) narrows the gap's claimed domain back from the temporal case and leaves the tenet's rationale intact. What retirement would cost is downstream: the dual-domain reading of memory, the autonoetic half of the capability division, and [the anoetic page's](/concepts/anoetic-noetic-autonoetic-consciousness/) reading of contingentism as deflationary are conditional on it, and the articles that use them say so; that reading has yet to absorb [the parent page's](/topics/phenomenology-of-memory-and-the-self/) grant of contingentism's necessity limb.
+**The foundational-dependency test.** [P-MA1](/positions/memory-and-autonoesis/#p-ma1) passes in the forward direction and is freely retireable. [Tenet 1](/tenets/#dualism)'s stated rationale is the explanatory gap for subjective experience, the judgement that materialism has not closed it, and the positive argument catalogue; none of those rests on remembering having a phenomenal character that individuates memory kinds. Retiring [P-MA1](/positions/memory-and-autonoesis/#p-ma1) narrows the gap's claimed domain back from the temporal case and leaves the tenet's rationale intact. What retirement would cost is downstream: the dual-domain reading of memory, the autonoetic half of the capability division, and [the anoetic page's](/concepts/anoetic-noetic-autonoetic-consciousness/) reading of contingentism as deflationary are conditional on it, and the articles that use them say so. *Updated 2026-12-25: a clause saying the anoetic page's reading had yet to absorb [the parent page's](/topics/phenomenology-of-memory-and-the-self/) grant of contingentism's necessity limb is removed. The page has granted that limb since 2026-11-09 and resists only the further step, that re-experiencing carries no character functional description leaves out. No band moved.*
 
 **What this domain does not yet register.** The *mineness* limb — felt ownership as a separable phenomenal feature, and the step from synchronic for-me-ness to a diachronic identity-ground — is deliberately not booked here. The parent article holds it *below* the pastness limb, on the stated ground that the self-model programme has already delivered a decomposition for bodily self-location and self-identification (Blanke & Metzinger 2009) where nothing comparable has yet been delivered for felt pastness (Cooper & Ritchey 2022 decompose vividness, stopping short of the residual test). Its identity-grounding payload is separately carried by the haecceity commitment registered at [P-I1](/positions/individuation-and-subjecthood/#p-i1) and [P-I2](/positions/individuation-and-subjecthood/#p-i2) in [individuation-and-subjecthood](/positions/individuation-and-subjecthood/), so a second band here risks two entries on one claim. It is recorded as a candidate P-MA2, for its own deliberation rather than folding into this one.
 

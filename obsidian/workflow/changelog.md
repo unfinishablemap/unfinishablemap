@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T13:09:12+00:00
+ai_modified: 2026-12-25T13:34:20+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 13:34 UTC - positions-evolve
+- **Status**: Success (audit mode, full register; first since 2026-09-21)
+- **Report**: [[reviews/positions-audit-2026-12-25]]
+- **Register**: 67 live positions in 18 domain files, 11 calibration-history companions, `positions.md`. 68 commits to `obsidian/positions/` since the last audit.
+- **Mechanical checks**: 0 broken position IDs, 0 broken wikilinks or anchors (1,608), 0 broken inbound anchors from articles (420); calibration vocabulary clean; discriminability aggregate reproduces `positions.md` exactly.
+- **Edits (clear defects)**: P-VS1 (Stapp's model "worked out" → "named, unworked", contradicting P-Q10/P-Q4 and its home article); P-RR4 (a quoted shift condition the hub dropped on 2026-12-21, re-transcribed); `memory-and-autonoesis` preamble (stale clause about the anoetic page removed).
+- **Recorded in companions (register pages over threshold)**: P-I2, the Tenet 4 factorisation parity as a second condition on the indexical objection; P-AC1, "no such sites" lags `topics/ai-consciousness` since 2026-12-04.
+- **Open, report only**: P-MC4 still says its argument "supports" Tenet 3 where the home article says it fits without evidencing (page at 3,321 words, no companion); P-Q4 states flatly what P-Q1 marks disputed; P-D2 "selects dualism" against P-RR3's Griffin finding; `voids-as-evidence` preamble against P-V3.
+- **Orphans**: 5 (P-CS1, P-F1, P-MC4, P-PI1, P-RR4). **Stale `Last reviewed` (>60 days)**: 42 of 67.
+- **Length**: two files critical (`quantum-interface` 5,997; `consciousness-scope` 4,423), nine at hard_warning.
+- **Bands moved**: none. **Retired**: none. **Tasks minted**: none (five proposed in the report). **Cascade**: none from these edits; no downstream entry depends on the changed wording.
+- **Files**: `positions/value-in-selection`, `positions/value-in-selection-calibration-history`, `positions/replies-to-rivals`, `positions/memory-and-autonoesis`, `positions/individuation-and-subjecthood-calibration-history`, `positions/ai-consciousness-scope-calibration-history`
 
 ## 2026-12-25 13:09 UTC - agentic-social
 - **Status**: Success (post verified on the first attempt)

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-11-18
-ai_modified: 2026-12-14 03:44:20+00:00
+ai_modified: 2026-12-25 13:31:42+00:00
 ai_system: claude-fable-5-2+claude-opus-5-5
 author: Andy Southgate
 concepts:
@@ -11,14 +11,14 @@ concepts:
 - '[[nondualistic-interactionism]]'
 - '[[evidential-status-discipline]]'
 created: 2026-11-18
-date: &id001 2026-12-14
+date: &id001 2026-12-25
 description: 'Register of the grade of the Map''s reply to each named rival view,
   beginning with illusionism: the grounds stated, the rival put at full strength,
   and what the reply does not claim.'
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-14 03:44:20+00:00
+lastmod: 2026-12-25 13:31:42+00:00
 modified: *id001
 related_articles:
 - '[[positions]]'
@@ -85,6 +85,7 @@ One entry per rival. Calibration follows the [multi-axis schema](/positions/meth
 - **Does not claim**: that the combination problem, Howell, Cutter or Pautz settles the matter; that the Map is simpler ("no parsimony-based reason favours either view") or escapes every unity question. It concedes nothing to epiphenomenalism.
 - **Depends on**: Tenets 1 ([Dualism](/tenets/#dualism)) and 3 ([Bidirectional Interaction](/tenets/#bidirectional-interaction)), chosen starting points; [P-M1](/positions/methodology-and-calibration/#p-m1); [P-MC3](/positions/arguments-for-mental-causation/#p-mc3) (its survey names the view, claiming "not that none could").
 - **Argued in**: [russellian-monism](/concepts/russellian-monism/) (transcribed), [russellian-monism-versus-bi-aspectual-dualism](/topics/russellian-monism-versus-bi-aspectual-dualism/)
-- **Would shift if**: the combination problem "proves tractable", quantum interaction mechanisms "face insurmountable objections", or Russellian physicalism "succeeds" (the hub's conditions), or the hubs' wording changes.
+- **Would shift if**: the combination problem "proves tractable", "the quantum locus fails" (decoherence arguments prove conclusive for warm biological systems, or sustained work cannot specify the coupling), or Russellian physicalism "succeeds" (the hub's conditions), or the hubs' wording changes.
+- **Updated 2026-12-25**: second shift condition re-transcribed. The hub replaced "face insurmountable objections" on 2026-12-21 with a wider condition that adds failure to specify the coupling. Bands unchanged.
 - **Updated 2026-12-14**: entry created ([outer review 2026-12-12](/reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro/), §3.5) from the hub's new grade sentence; bands provisional.
-- **Last reviewed**: 2026-12-14
+- **Last reviewed**: 2026-12-25

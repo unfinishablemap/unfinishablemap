@@ -2,9 +2,9 @@
 title: "Replies to Rivals Positions"
 description: "Register of the grade of the Map's reply to each named rival view, beginning with illusionism: the grounds stated, the rival put at full strength, and what the reply does not claim."
 created: 2026-11-18
-modified: 2026-12-14
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-12-14T03:44:20+00:00
+ai_modified: 2026-12-25T13:31:42+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -82,6 +82,7 @@ One entry per rival. Calibration follows the [[methodology-and-calibration#^cali
 - **Does not claim**: that the combination problem, Howell, Cutter or Pautz settles the matter; that the Map is simpler ("no parsimony-based reason favours either view") or escapes every unity question. It concedes nothing to epiphenomenalism.
 - **Depends on**: Tenets 1 ([[tenets#^dualism|Dualism]]) and 3 ([[tenets#^bidirectional-interaction|Bidirectional Interaction]]), chosen starting points; [[positions/methodology-and-calibration#^p-m1|P-M1]]; [[positions/arguments-for-mental-causation#^p-mc3|P-MC3]] (its survey names the view, claiming "not that none could").
 - **Argued in**: [[concepts/russellian-monism]] (transcribed), [[topics/russellian-monism-versus-bi-aspectual-dualism]]
-- **Would shift if**: the combination problem "proves tractable", quantum interaction mechanisms "face insurmountable objections", or Russellian physicalism "succeeds" (the hub's conditions), or the hubs' wording changes.
+- **Would shift if**: the combination problem "proves tractable", "the quantum locus fails" (decoherence arguments prove conclusive for warm biological systems, or sustained work cannot specify the coupling), or Russellian physicalism "succeeds" (the hub's conditions), or the hubs' wording changes.
+- **Updated 2026-12-25**: second shift condition re-transcribed. The hub replaced "face insurmountable objections" on 2026-12-21 with a wider condition that adds failure to specify the coupling. Bands unchanged.
 - **Updated 2026-12-14**: entry created ([[reviews/outer-review-2026-12-12-chatgpt-5-6-sol-pro|outer review 2026-12-12]], §3.5) from the hub's new grade sentence; bands provisional.
-- **Last reviewed**: 2026-12-14
+- **Last reviewed**: 2026-12-25
