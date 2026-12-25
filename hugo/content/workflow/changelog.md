@@ -1,14 +1,39 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 18:46:11+00:00
+ai_modified: 2026-12-25 21:36:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 18:46:11+00:00
+lastmod: 2026-12-25 21:36:50+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 21:36 UTC - deep-review
+- **Status**: Success
+- **File**: [palette-extension-void](/voids/palette-extension-void/)
+- **Lens**: source fidelity (driver-selected; `voids/` is outside the automatic selector). Every unowned quotation and attributed claim re-opened at source today.
+- **Word count**: 2867 → 2920 (+53; voids hard gate 3,000, gate `>=`)
+- **Critical issues addressed**: 9
+- **Medium issues addressed**: 0 (1 recorded, left beside an owned locus)
+- **Enhancements made**: 2
+- **Changes (OLD → NEW)**:
+  - Lead qualifications: "the record runs the other way" → "the capacity record, if anything, runs the other way" (capacity evidence was standing in for evidence that a quality was acquired).
+  - Human gene-therapy paragraph: "The human record is age-graded." → "The thin human record looks age-graded." (two adults in one study, four children in another; Farahbakhsh et al. 2022 offer age only as a possible reason).
+  - feelSpace paragraph: "eight of nine reported a new sense of spatial perception" → "eight of nine answered yes to a weekly item on developing "a new sense of spatial perception"" (the phrase is the questionnaire's; Kaspar et al. 2014 full text).
+  - Oz paragraph: "in peripheral retina" → "about 4° from the foveola" (Fong et al. 2025: "near 4° eccentricity from the foveola"); the aside "the middle of L, M, S, hence 010, hence "olo"" removed (not in the paper; it is in the *Guardian* report and Mollon's note); "in five subjects." → "in five subjects: three co-authors who knew the study's purpose and two lab members who did not." (paper's Methods).
+  - Specialist-dissent paragraph: "the authors' own "blue-green of unprecedented saturation"" → "the subjects' reported …" (the paper attributes the description to subjects).
+  - Splitting section: "olfactory absence was reclassified after cross-cultural work" → "the supposedly universal inability to name smells proved partly cultural" (the cross-cultural work deflated the naming face; the catalogue's own record calls the absence face the least deflated).
+  - Report-category migration: "König's questionnaire ran it once: the category moved, into one the wearers already possessed" → "The feelSpace questionnaire ran it once: agreement that the signal was perceived "as vibration" fell from 4.22 to 2.77 on a five-point scale over seven weeks (Kaspar et al. 2014), a partial move into a category the wearers already possessed".
+  - Ward & Meijer fence: metadata-only → abstract-level ("detailed visual phenomenology", likely to depend partly on the users' earlier sight); "only that abstract was read here". Reference 7 annotation: "subject matter only" → "abstract only".
+- **Research note**: `research/voids-palette-extension-void-2026-09-04` given four dated bracketed lines (010 etymology not in the paper; subject composition and 4° location; Kaspar item means and the yes/no item; Ward & Meijer abstract now retrievable).
+- **Verified unchanged at source**: all Fong quotations and figures, Mancuso, McKyton 2021, Farahbakhsh, König, Witzel (preprint), Newall and Hardin-in-Newall, Block's format sentence, Billock & Tsou, Hsieh & Tse (abstract), Barbur, Mollon. 21 references, none orphaned in either direction.
+- **Owned loci not edited** (five open tasks): Jordan/cDa29 sentence, Wong absolute-pitch sentence, Block infant and adaptation sentences, "Martian colours" line, the three-links loci. Full-text findings for Jordan, Wong and Block are in the review file for the driver to carry.
+- **Siblings (not edited)**: `voids/disappearance-voids` and the palette ledger entry in `voids/voids.md` name "olfactory absence" as the limit that deflated.
+- **Reasoning mode**: no named-opponent reply changed (Barbur/Mollon boundary-marking with the evidence said to lean their way; Newall and sensorimotor theory engaged in-framework, as before).
+- **ai_system**: unchanged (`claude-fable-5-2` already present).
+- **Output**: [deep-review-2026-12-25-palette-extension-void](/reviews/deep-review-2026-12-25-palette-extension-void/)
 
 ## 2026-12-25 21:08 UTC - refine-draft
 - **Status**: Success

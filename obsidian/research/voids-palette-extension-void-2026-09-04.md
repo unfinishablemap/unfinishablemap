@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Palette Extension Void"
 created: 2026-09-04
 modified: 2026-09-04
 human_modified: null
-ai_modified: 2026-09-04T21:55:00+00:00
+ai_modified: 2026-12-25T21:34:59+00:00
 draft: false
 target_section: voids
 topics:
@@ -53,6 +53,8 @@ The catalogue already holds several articles asking whether a genuinely novel qu
 - **Key points**:
   - The "Oz" prototype images the retina in infrared to track eye motion at cellular scale and targets, in the paper's phrasing, "10^5 visible-wavelength laser microdoses per second to each cone cell," across a field of view that is "a 0.9° square centered at 4° adjacent to a gaze-fixation target."
   - Stimulating only the M cones (of L, M, S — hence the binary 010, hence "olo") produces a percept the authors report as out-of-gamut. Five subjects.
+  - [Correction 2026-12-25, deep review: the "010" etymology is not in the paper, which says only "We name this new color \"olo,\" with the ideal version of olo defined as pure M activation"; it comes from the *Guardian* report (2025-04-18) and Mollon's college note (ratios "0 : 1 : 0").]
+  - [Correction 2026-12-25, deep review: of the five subjects, three "are coauthors on the paper and were blinded to the test conditions but were aware of the purposes of the study"; the other two were lab members "naive to the purposes of the study". The stimulated region is "near 4° eccentricity from the foveola", not peripheral retina.]
   - The out-of-gamut proof is a *matching* argument: "all subjects found it necessary to desaturate olo with projector white in order to match the (near) monochromatic colors shown, which lie on the boundary of the natural human gamut." Those matching wavelengths run 501–512 nm. The authors call this "unequivocal proof that olo lies beyond the gamut."
   - Qualitative data: "Color names volunteered for olo include 'teal,' 'green,' 'blue-greenish,' and 'green, a little blue.' Subjects consistently rate olo's saturation as 4 of 4, compared to an average rating of 2.9 for the near-monochromatic colors of matching hue."
   - The paper flags its own limit on the phenomenal inference: because of the Abney effect, "the hue of the wavelength at best match may not exactly represent the hue of the undiluted olo color."
@@ -107,6 +109,7 @@ The catalogue already holds several articles asking whether a genuinely novel qu
 - **Key points**:
   - The feelSpace belt signals magnetic north by vibrotactile stimulation at the waist. Nine participants wore it during all waking hours; five served as controls.
   - Subjective reports evolved continuously with training duration: participants described changes in their perception of space, with the belt's vibration signal coming to be experienced as spatial information rather than as vibration.
+  - [Addition 2026-12-25, deep review: the item-level data are in Kaspar et al. 2014 (PMC4154453, full text): "I perceive the transmitted information as vibration" fell from 4.22 (week 1) to 2.77 (week 7) on a 1–5 scale, a partial shift; the "8 of 9" figure is a yes/no answer to the weekly item "Overall I am developing a new sense of spatial perception with the belt/with training".]
   - fMRI during a virtual homing task showed differential activation in posterior parietal cortex, supplementary motor area, and premotor cortex.
 - **Tenet alignment**: A live test of whether an added channel becomes *perceptual* or stays *inferential*, which is the same seam the verification face names.
 
@@ -126,6 +129,7 @@ The catalogue already holds several articles asking whether a genuinely novel qu
 - **Key points**:
   - Documents the phenomenology of two long-term blind users of the vOICe visual-to-auditory device.
   - **Not quoted here.** The abstract could not be retrieved directly, so this note records only what the citation metadata supports. Any article using this source must open the paper first.
+  - [Addition 2026-12-25, deep review: the abstract is retrievable at Europe PMC (PMID 19955003). The two users "both report detailed visual phenomenology", which is "likely to depend" also "on the users' previous (albeit distant) experience of veridical vision". Full text still unread.]
 
 ### Transformative Experience
 - **Citation**: Paul, L. A. (2014). *Transformative Experience*. Oxford University Press. See also the Stanford Encyclopedia entry: https://plato.stanford.edu/entries/transformative-experience/
