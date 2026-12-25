@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T06:32:48+00:00
+ai_modified: 2026-12-25T06:39:41+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 06:39 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/vagueness-void]]
+- **Word count**: 2958 → 2958 (+0; voids hard gate 3,000; two substitutions)
+- **Sources read**: Schwitzgebel 2023, published open-access (CC BY) full text via Wayback snapshot of the Springer page (2026-12-12); Hampton 2007, full text of the City Research Online repository copy ("In Press" author version). Springer and Wiley direct both refused (503/403).
+- **Changes**: (1) Introspective face, Schwitzgebel gloss: "graded physical bases forcing graded consciousness" → "…forcing borderline consciousness". His §4 is titled "consciousness is a categorical property with (probably) a graded basis"; he argues from a graded naturalistic basis to in-betweenness indeterminacy, and §6 (Luminous Penny) keeps degrees of consciousness apart from borderline presence. The naturalism qualification and "a premise the Map's dualism denies" stand: he states the dualist exit himself (§4 "Apart from rejecting naturalistic theories of consciousness of this sort…"; §11 "It is of course possible to tollens that ponens"), and the page already says the Map leans to the sharp horn. (2) Hampton sentence: "shows graded membership: robins are more typical birds than penguins, and typicality predicts response time, recall, and inference" replaced. Hampton §2.1 uses robin/penguin as typicality among full members (M = 1 for both); graded membership is the borderline region (tomato as fruit, §3; McCloskey & Glucksberg retest data, §2.2). His only statement on processing effects is one introductory sentence deferring to Murphy 2002, and he sets inductive inference aside, so the "predicts" clause was cut.
+- **Engagement modes**: Schwitzgebel, Mode Three (unchanged: reported with his naturalist premise named, not adopted).
+- **Not changed**: lede, "not eliminable by stipulation", the Seam, tenet paragraphs, and the three stranded sentences (owned by other tasks). No reference added. `ai_system` unchanged (claude-fable-5-2 already present).
+- **Published**: yes
 
 ## 2026-12-25 06:32 UTC - deep-review
 - **Status**: Success

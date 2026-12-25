@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-12-25 06:08:00+00:00
+ai_modified: 2026-12-25 06:39:27+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -21,7 +21,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-18 01:47:21+00:00
-lastmod: 2026-12-25 06:08:00+00:00
+lastmod: 2026-12-25 06:39:27+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -77,11 +77,11 @@ The Sorites face is primarily *Unexplorable* in the sense the [three-kinds typol
 
 ### The Introspective Face (Occluded)
 
-Vagueness extends inward to the concepts consciousness uses to categorise its own states. Asking "is this still anger or now resentment?" admits no determinate answer, and the asking does not reliably produce one. Typicality research (reviewed in [Hampton 2007](#references)) shows graded membership: robins are more typical birds than penguins, and typicality predicts response time, recall, and inference. Cognitive vagueness is robust and not eliminable by stipulation.
+Vagueness extends inward to the concepts consciousness uses to categorise its own states. Asking "is this still anger or now resentment?" admits no determinate answer, and the asking does not reliably produce one. Penguins are atypical but full birds; tomatoes are borderline fruit, and at borders people contradict each other and, retested, themselves (reported in [Hampton 2007](#references)). Cognitive vagueness is robust and not eliminable by stipulation.
 
 The face goes deeper than category extension. Phenomenal concepts themselves may be vague. Papineau argues they are, though over which property they pick out rather than where a continuum divides; Antony argues the argument fails; Simon argues "phenomenally conscious" admits no borderline cases; Schwitzgebel argues it does. Schwitzgebel's quadrilemma—nothing is conscious; everything is conscious; sharp boundary; consciousness is vague—defends the fourth horn, holding that a borderline conscious state is one for which it is neither determinately like-something nor determinately not to undergo it. Whether the void here is real or merely conceptual is itself within the void.
 
-Simon's case for sharp boundaries on "phenomenally conscious" rests on the conceivability of zombies, not on any intrinsic-character premise. He defends a Positive Characterization Thesis—every genuine borderline case admits a positive characterization that shows a competent speaker what makes it borderline—and argues that the conceivability of zombies (creatures physically identical to conscious ones but wholly lacking phenomenal consciousness) entails that no such characterization can exist for "phenomenally conscious." If so, the predicate has no borderline cases: for any creature at any time it is determinate whether phenomenal consciousness is present. Schwitzgebel contests exactly this, holding that borderline cases are conceivable once an inappropriately demanding standard of conceivability is relaxed, so a state can be indeterminately conscious without a sharp present-or-absent structure. The stances matter here. Schwitzgebel argues from mainstream naturalism—graded physical bases forcing graded consciousness—a premise the Map's dualism denies; Simon's premise, zombie conceivability, is one the Map accepts, and the Map's own treatment ([phenomenal-sorites-problem](/concepts/phenomenal-sorites-problem/)) leans toward a sharp or epistemically hidden fact about whether experience is present. The introspective face does not depend on that question: even if Simon is right, *anger*, *resentment* and *roughly pain* keep their borderlines, so his result would close one sub-question, not the face.
+Simon's case for sharp boundaries on "phenomenally conscious" rests on the conceivability of zombies, not on any intrinsic-character premise. He defends a Positive Characterization Thesis—every genuine borderline case admits a positive characterization that shows a competent speaker what makes it borderline—and argues that the conceivability of zombies (creatures physically identical to conscious ones but wholly lacking phenomenal consciousness) entails that no such characterization can exist for "phenomenally conscious." If so, the predicate has no borderline cases: for any creature at any time it is determinate whether phenomenal consciousness is present. Schwitzgebel contests exactly this, holding that borderline cases are conceivable once an inappropriately demanding standard of conceivability is relaxed, so a state can be indeterminately conscious without a sharp present-or-absent structure. The stances matter here. Schwitzgebel argues from mainstream naturalism—graded physical bases forcing borderline consciousness—a premise the Map's dualism denies; Simon's premise, zombie conceivability, is one the Map accepts, and the Map's own treatment ([phenomenal-sorites-problem](/concepts/phenomenal-sorites-problem/)) leans toward a sharp or epistemically hidden fact about whether experience is present. The introspective face does not depend on that question: even if Simon is right, *anger*, *resentment* and *roughly pain* keep their borderlines, so his result would close one sub-question, not the face.
 
 Philosophy of psychiatry starts from the same point: "In psychiatry there is no sharp boundary between the normal and the pathological" ([Keil, Keuck & Hauswald 2016](#references)). For the mental kinds the Map cares about, borderline cases are a standing feature of classification.
 
