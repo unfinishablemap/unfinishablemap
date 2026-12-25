@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-12-25 05:37:51+00:00
+ai_modified: 2026-12-25 06:08:00+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -21,7 +21,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-18 01:47:21+00:00
-lastmod: 2026-12-25 05:37:51+00:00
+lastmod: 2026-12-25 06:08:00+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -95,7 +95,7 @@ This face is meta: it concerns the metalanguage in which the other faces are sta
 
 ## The Seam
 
-None of the three faces alone establishes the void. The Sorites face alone admits dissolution by epistemicism's unknowable cut-offs, supervaluationism's admissible precisifications, or fuzzy logic's graded truth-values—a logician's bargain. The introspective face alone yields to sharper operationalisation, finer-grained typicality data, or stipulative refinement of psychiatric kinds—a psychologist's bargain. The higher-order face alone yields to fixing a finite hierarchy of orders and disallowing infinite ascent—a metalinguistic bargain. Together they close every escape. The introspective face removes the supervaluationist escape because admissibility-of-precisification is a third-person property—a precisification counts as admissible if competent users would extend the predicate that way—and for inward concepts no third-person admissibility data exist that are not themselves first-person reports drawn from the same machinery whose neutrality the face puts in question; the asking can shift the state under examination and stipulation cannot reliably help. The higher-order face removes the epistemicist escape because meta-vagueness regenerates whatever cut-off the first-order epistemicist names: any precisification of "knows the cut-off" itself admits borderline cases, and Williamson's margin-for-error principle applied at the meta-level predicts that the meta-cut-off too is unknowable, so first-order determinacy yields second-order indeterminacy at every order. The Sorites face removes the finite-hierarchy escape because the metalanguage in which any bounded hierarchy is fixed must itself use vague predicates ("admissible", "competent", "similar enough"), and the Sorites argument iterated on those predicates regenerates the indeterminacy the hierarchy was supposed to bound. The faces are logically severable—an architecture could in principle have any one without the others, and the AI illustration in §"Approaches to the Edge" is a partial case—and that severability is what makes the human case's conjunction informative rather than tautological. The reflexive seam argued in §"Three Faces, One Void" is what closes the escapes jointly: each face's bargain is paid in the same vague metalanguage the next shows to be unfixable.
+None of the three faces alone establishes the void. The Sorites face alone admits dissolution by epistemicism's unknowable cut-offs, supervaluationism's admissible precisifications, or fuzzy logic's graded truth-values—a logician's bargain. The introspective face alone yields to sharper operationalisation, finer-grained typicality data, or stipulative refinement of psychiatric kinds—a psychologist's bargain. The higher-order face alone concerns only the metalanguage in which the others are stated. Taken together, the faces constrain these bargains without refuting them: each standard theory must pay somewhere or re-describe the void in its own terms. Epistemicism re-describes it. The view, as set out above, predicts unknowable cut-offs at every order, so a bivalent epistemicist can accept the whole higher-order face and keep bivalence; the faces add at most that the cut-off usage fixes stays inaccessible from inside at every order, which is the void restated in the epistemicist's vocabulary. Supervaluationism pays in evidence. Whatever fixes admissibility, for inward concepts the evidence about which sharpenings are admissible runs through the very first-person reports in question, and where asking shifts the state, a further report describes a later state. That limits what can be known about the admissible range and leaves supertruth untouched. Both theories survive as accounts of the void. The faces are logically severable—an architecture could in principle have any one without the others, and the AI illustration in §"Approaches to the Edge" is a partial case—and that severability is what makes the human case's conjunction informative rather than tautological. What the reflexive seam argued in §"Three Faces, One Void" contributes is a common currency: each bargain is struck in the same vague metalanguage the higher-order face concerns.
 
 ## Phenomenology of the Edge
 

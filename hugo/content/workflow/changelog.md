@@ -1,14 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 05:38:30+00:00
+ai_modified: 2026-12-25 06:08:17+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 05:38:30+00:00
+lastmod: 2026-12-25 06:08:17+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 06:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [vagueness-void](/voids/vagueness-void/)
+- **Original score**: not scored (single-paragraph repair of §"The Seam" from outer reviews 2026-12-25, three-reviewer convergence; `curate.py review` not run, scope fixed by the task)
+- **Changes**: Rewrote the one Seam paragraph. (a) Epistemicism: removed "whatever cut-off the first-order epistemicist names" and "first-order determinacy yields second-order indeterminacy"; the paragraph now says a bivalent epistemicist can accept the whole higher-order face and keep bivalence, and that the faces add at most that the usage-fixed cut-off stays inaccessible from inside at every order (consistent with the page's own Williamson sentences and SEP "Sorites Paradox" §3.2). (b) Supervaluationism: removed the unargued "admissibility-of-precisification is a third-person property" definition; kept only the evidential point (for inward concepts the evidence about admissible sharpenings runs through the reports in question; a report after asking describes a later state), with supertruth left untouched. (c) Cut the "metalinguistic bargain" / finite-hierarchy escape and its rebuttal (a position attributed to no one); the higher-order face now gets one plain clause. (d) "Together they close every escape" replaced by "the faces constrain these bargains without refuting them", matching the page's "No theory dissolves the void without paying somewhere"; states once that both theories survive as accounts of the void. No source added. Length 2,990 → 2,958 (net −32). Engagement with epistemicism: Mode Three after a failed Mode One (the 2026-12-18 in-framework classification did not hold: the view predicts the higher-order ignorance the argument cited); engagement with supervaluationism: Mode Three with an evidential debt named, no refutation claimed. Not edited, reported to the driver: the L60 "demonstrated in §The Seam", L62 "dissolvable by a sufficiently sharp metalanguage" and L68 "engages epistemicism on its commitment to determinate cut-offs" sentences, which still promise more than the Seam now delivers.
+- **Published**: yes
 
 ## 2026-12-25 05:38 UTC - refine-draft
 - **Status**: Success
