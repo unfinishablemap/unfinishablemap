@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T08:27:06+00:00
+ai_modified: 2026-12-25T08:51:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 08:51 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/wholeheartedness-void]] (driver-selected; source-fidelity lens)
+- **Word count**: 3,030 → 2,994 (−36; voids hard gate 3,000)
+- **Critical issues addressed**: 9 (Watson 1975 presented as attacking wholeheartedness, which is 1987; Frankfurt sequence in reversed order, the caring essay being *Synthese* 1982; a "Frankfurt" quotation that is a book reviewer's sentence; a radical-ambivalence quotation not at its stated source, the thesis being Gunnarsson 2014; Velleman's disownability argument cited to the 2002 chapter instead of the 1992 paper, with "retrospectively" added; SEP "Self-Deception" cited for a bad-faith dispute it never mentions; Hagger et al. 2016 used for a point it does not bear on; Frankfurt enlisted as a "dualist signature"; four over-strong calibration phrases)
+- **Medium issues addressed**: 4 (editor vocabulary in the anātman paragraph; "load-bearing" twice; two stale Further Reading labels)
+- **Enhancements made**: 1 (Velleman 2002 now cited for what it argues, on the third face)
+- **Sources read in full today**: Frankfurt 1971; Watson 1975 (1982 reprint); Velleman 1992 and 2002 (open-access second editions); Gunnarsson 2014 (author's penultimate); SEP "Self-Deception". Not reached: Frankfurt 1982 and 1987 essay texts, Bratman 2007, Sartre, the Brogaard & Gatzia chapters, Hinshelwood 2013.
+- **References**: +Velleman 1992, +Gunnarsson 2014, Frankfurt 1988 → the 1982 essay; −Hagger 2016, −SEP
+- **Engagement modes**: rational-agent operationalism: Mixed (boundary stated); Frankfurt via Watson: Mode One; Madhyamaka: Mode Three
+- **Research note**: 15 bracketed corrections in [[research/voids-wholeheartedness-void-2026-05-11]]
+- **Open-task overlap**: completes items (A)–(E) of the 2026-11-13 P3 and (a)–(c) of the 2026-12-24 P3 on this page (todo not edited; the driver should close or re-scope both)
+- **ai_system**: claude-opus-4-7 → claude-opus-4-7+claude-fable-5-2
+- **Output**: [[reviews/deep-review-2026-12-25-wholeheartedness-void]]
 
 ## 2026-12-25 08:27 UTC - add-highlight
 - **Status**: Success (highlight added, deployed, tweeted)

@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Wholeheartedness Void"
 created: 2026-05-11
 modified: 2026-05-11
 human_modified: null
-ai_modified: 2026-05-11T14:04:00+00:00
+ai_modified: 2026-12-25T08:49:27+00:00
 draft: false
 target_section: voids
 topics: []
@@ -48,15 +48,15 @@ Frankfurt's hierarchical theory of agency turns on a phenomenally weighty distin
 ## Key Sources
 
 ### Harry Frankfurt — "Freedom of the Will and the Concept of a Person" (1971) and "Identification and Wholeheartedness" (1987)
-- **URL**: [SEP entry on Frankfurt](https://philarchive.org/archive/YAJFCO); [Holton lecture notes (MIT)](https://web.mit.edu/holton/www/courses/moralpsych/Lecture19.pdf)
+- **URL**: [SEP entry on Frankfurt](https://philarchive.org/archive/YAJFCO); [Correction 2026-12-25: this URL is a PhilArchive paper (listed below as Yajun), not an SEP entry.] [Holton lecture notes (MIT)](https://web.mit.edu/holton/www/courses/moralpsych/Lecture19.pdf)
 - **Type**: Foundational essays + secondary commentaries
 - **Key points**:
   - First-order desires: I want X. Second-order desires: I want to want X. Second-order *volitions*: I want my desire for X to be effective.
   - A person, on Frankfurt's view, is a being capable of forming second-order volitions; the absence of these defines a "wanton."
   - To halt the threatened regress (third-order desires about second-order desires, fourth-order about third…), Frankfurt introduces *decisive commitment* and later *wholeheartedness*: a state in which the agent endorses without reservation and has "made up his mind."
   - Identification with a first-order desire is constituted by a wholehearted higher-order endorsement of it.
-- **Tenet alignment**: Wholeheartedness names a phenomenal state — being content, unreserved, undivided — that Frankfurt could not flatten into purely structural conditions. His later turn to "volitional necessities" and "necessities of love" is the trace of a phenomenally loaded notion resisting reduction; this is the [[tenets#^dualism|dualist]] signature.
-- **Quote**: "Your will is utterly divided, and volitional unity is really out of the question."
+- **Tenet alignment**: Wholeheartedness names a phenomenal state — being content, unreserved, undivided — that Frankfurt could not flatten into purely structural conditions. His later turn to "volitional necessities" and "necessities of love" is the trace of a phenomenally loaded notion resisting reduction; this is the [[tenets#^dualism|dualist]] signature. [Correction 2026-12-25: volitional necessity is not a late turn: it enters with the caring essay of 1982, before "Identification and Wholeheartedness" (1987); and Frankfurt draws no dualist conclusion, so the "signature" is the Map's inference only.]
+- **Quote**: "Your will is utterly divided, and volitional unity is really out of the question." [Correction 2026-12-25: not found in Frankfurt 1971 (full text read) or in the Holton notes linked above; unverified, do not use.]
 
 ### Gary Watson — "Free Agency" (1975), *The Journal of Philosophy* 72(8): 205–220
 - **URL**: [PhilPapers entry](https://philpapers.org/rec/WATFA); [Holton lecture notes](https://web.mit.edu/holton/www/edin/introfw/introfw2.pdf)
@@ -66,17 +66,17 @@ Frankfurt's hierarchical theory of agency turns on a phenomenally weighty distin
   - Watson's proposed remedy: distinguish a *valuational* system from a *motivational* system; ownership flows from the valuational system, not from hierarchical desire alone.
   - The deeper point Watson presses: stopping the regress by stipulation ("a 'decisive commitment'… is arbitrary") leaves Frankfurt without a non-question-begging answer to why *this* level of the hierarchy is the authoritative one.
 - **Tenet alignment**: Watson's pressure on the regress is the cleanest articulation of why *from inside* there is no fact of the matter about which level of identification settles the question — a structural epistemic limit consistent with [[tenets#^occams-limits|Tenet 5]] (orthodox parsimony hides the seam).
-- **Quote**: "[O]ne makes a 'decisive commitment,' where this just means that an interminable ascent to higher orders is not going to be permitted. This is arbitrary."
+- **Quote**: "[O]ne makes a 'decisive commitment,' where this just means that an interminable ascent to higher orders is not going to be permitted. This is arbitrary." [Correction 2026-12-25: verbatim in Watson (read in the 1982 Oxford reprint, pp. 108–109; Peeters gives 1975 p. 218), but its target is the "decisive" identification of Frankfurt 1971; wholeheartedness (1987) is Frankfurt's later reply to Watson, not what Watson attacked.]
 
 ### J. David Velleman — Critique via the disownability of motives
 - **URL**: [Tandfonline: relations between agency, identification, and alienation](https://www.tandfonline.com/doi/full/10.1080/13869795.2013.815260); [CEU thesis on identification (Wagner)](https://www.etd.ceu.edu/2012/fphwaz01.pdf)
 - **Type**: Critical essays + commentary
 - **Key points**:
-  - Velleman's pressure point: "it seems always possible that an agent 'disowns' the mental attitudes that cause an action." If any motive can in principle be retrospectively disowned, then identification is never structurally guaranteed at the time of action — only inferred or claimed.
+  - Velleman's pressure point: "it seems always possible that an agent 'disowns' the mental attitudes that cause an action." If any motive can in principle be retrospectively disowned, then identification is never structurally guaranteed at the time of action — only inferred or claimed. [Correction 2026-12-25: the quoted words were not found in Velleman 1992 or 2002 (full texts read) and are presumably the linked commentator's (article not reached). Velleman 1992 says an agent "can in principle dissociate himself" from any mental state picked out without presupposing his participation: a conceptual point. "Retrospectively" is this note's addition. The argument is in "What Happens When Someone Acts?" (*Mind* 101, 1992), not in the 2002 chapter the article cited.]
   - This generates the *disownability face* of the void: consciousness cannot verify *during* the act that its present identification will survive reflection.
   - Velleman's positive proposal locates agency in a constitutive aim of self-understanding; the Map's reading is that this constitutive aim is itself a phenomenal posit, not a structural one.
 - **Tenet alignment**: The disownability face dovetails with [[interested-party-void|the interested-party void]] — consciousness has standing stakes in whether *this present commitment* is "really mine," so introspective verdicts cannot be neutral.
-- **Quote**: "[Disownability] shows that the standard theory captures, at best, actions that are defective, and fails to capture 'human action par excellence'."
+- **Quote**: "[Disownability] shows that the standard theory captures, at best, actions that are defective, and fails to capture 'human action par excellence'." [Correction 2026-12-25: a paraphrase, not Velleman's sentence. Velleman 1992: the standard story tells us "what happens when someone acts halfheartedly, or unwittingly, or in some equally defective way. What it describes is not a human action par excellence."]
 
 ### Michael Bratman — Planning theory and the identity-over-time response
 - **URL**: [Self-Unity, Identification and Self-Recognition (Springer)](https://link.springer.com/article/10.1007/s11406-018-0024-4); [Bratman: Planning and Its Function in Our Lives](https://onlinelibrary.wiley.com/doi/abs/10.1111/japp.12693)
@@ -92,10 +92,10 @@ Frankfurt's hierarchical theory of agency turns on a phenomenally weighty distin
 - **Type**: Edited volume
 - **Key points**:
   - The volume documents a substantial literature defending the *rationality* of ambivalence: under conditions of value pluralism, partial knowledge, or genuine conflict, being of two minds may be the calibrated response, not a defect.
-  - "Some philosophers defend radical ambivalence by arguing that, to be true to oneself, one sometimes needs to be radically ambivalent" — this directly inverts Frankfurt's wholeheartedness ideal.
+  - "Some philosophers defend radical ambivalence by arguing that, to be true to oneself, one sometimes needs to be radically ambivalent" — this directly inverts Frankfurt's wholeheartedness ideal. [Correction 2026-12-25: the quoted sentence was not found on the Routledge page or in the volume and introduction abstracts (chapter text not reached). The thesis is Logi Gunnarsson's, "In Defense of Ambivalence and Alienation", *Ethical Theory and Moral Practice* 17(1), 2014, 13–26; treat as paraphrase.]
   - Empirically, attitudinal ambivalence (simultaneously holding positive and negative evaluations of the same object) is well-attested in social psychology and resists collapse onto either pole even under introspective scrutiny.
 - **Tenet alignment**: Ambivalence-rationality literature reveals the *ambivalence-detection face* of the void — consciousness cannot reliably tell whether a felt unity is genuine integration or merely the suppression of one pole. This connects to [[necessary-opacity]] (consciousness cannot verify its own accuracy).
-- **Quote**: "Ambivalence relates to debates about virtues, rationality, and decision-making, agency or authenticity, emotions, and social or political metacognition."
+- **Quote**: "Ambivalence relates to debates about virtues, rationality, and decision-making, agency or authenticity, emotions, and social or political metacognition." [Correction 2026-12-25: the publisher's description reads "For example, it relates to debates about…"; the subject "Ambivalence" is supplied.]
 
 ### Stanford Encyclopedia of Philosophy — Self-Deception
 - **URL**: [SEP: Self-Deception](https://plato.stanford.edu/entries/self-deception/)
@@ -105,7 +105,7 @@ Frankfurt's hierarchical theory of agency turns on a phenomenally weighty distin
   - The *dynamic paradox*: how can the deceiver intend the deception without rendering the intention visible (and so ineffective)?
   - Western philosophical responses partition the self either temporally or psychologically — both moves concede that "the self as completely internally unified and fully self-aware" cannot be sustained.
 - **Tenet alignment**: Self-deception supplies the *occlusion* component of the wholeheartedness void. If consciousness can be wholehearted-because-self-deceived (the deception preserving the felt unity by suppressing the dissenting pole), then the phenomenology of wholeheartedness is not a reliable marker of genuine identification.
-- **Quote**: "Both [partitioning approaches] challenge the conception of the self as completely internally unified and fully self-aware."
+- **Quote**: "Both [partitioning approaches] challenge the conception of the self as completely internally unified and fully self-aware." [Correction 2026-12-25: not found in the live SEP entry (substantive revision 2023), which also contains no occurrence of "bad faith"; it cannot support a claim about readings of Sartre.]
 
 ### Jean-Paul Sartre — *Being and Nothingness* on bad faith
 - **URL**: [IEP: Sartre's Existentialism](https://iep.utm.edu/sartre-ex/); [Wikipedia: Bad faith](https://en.wikipedia.org/wiki/Bad_faith_(existentialism)); [Fordham paper: Bad Faith as Evidence for Three Orders of Identification](https://faculty.fordham.edu/davenport/texts/Sartre-BadFaith.pdf)
@@ -115,14 +115,14 @@ Frankfurt's hierarchical theory of agency turns on a phenomenally weighty distin
   - The paradox Sartre embraces: bad faith is a free act of denying one's freedom — the deceiver and the deceived are not different agents but the same consciousness in its self-relation.
   - Authenticity, for Sartre, is the proper coordination of *transcendence* and *facticity* — a state that bad faith refuses by adopting wholesale identification with one pole (the role, the fact, the project).
 - **Tenet alignment**: Sartre's analysis converges with the Map's reading: full unreserved identification can be the signature of bad faith rather than of authentic wholeheartedness. The introspective marker of "wholehearted" is therefore not self-validating.
-- **Quote**: "Self-deception seems to 'live' not somewhere in the deep 'cellars' of the unconscious but rather in the 'attic' of consciousness."
+- **Quote**: "Self-deception seems to 'live' not somewhere in the deep 'cellars' of the unconscious but rather in the 'attic' of consciousness." [Correction 2026-12-25: not found in the IEP entry or the Davenport paper as fetched; source unknown, and these are not shown to be Sartre's words.]
 
 ### Harry Frankfurt — *The Importance of What We Care About* (Cambridge, 1988)
 - **URL**: [Cambridge book page](https://www.cambridge.org/core/books/importance-of-what-we-care-about/9691C950461B737990D6CE2AE5967E0A); [Schaubroeck on Frankfurt's concept of care](https://repository.uantwerpen.be/docman/irua/fd3a9b/135866.pdf)
 - **Type**: Frankfurt's own later reconception
 - **Key points**:
-  - Frankfurt's later move from "wholehearted second-order volition" to *caring* and *volitional necessity*: cares are not chosen, are not whimsical like desires, and constitute the structure of personal identity.
-  - "Caring is not necessarily or even often voluntary" — but "to shape what one cares about is an important way to shape one's will." This produces a second-order opacity: consciousness cannot directly inspect what it cares about (cares are revealed by their stability across time and conflict), and cannot fully choose them.
+  - Frankfurt's later move from "wholehearted second-order volition" to *caring* and *volitional necessity*: cares are not chosen, are not whimsical like desires, and constitute the structure of personal identity. [Correction 2026-12-25: the order is reversed. The essay "The Importance of What We Care About" is *Synthese* 53(2), 1982, 257–272 (Crossref); 1988 is the collection named after it. Caring and volitional necessity precede "Identification and Wholeheartedness" (1987).]
+  - "Caring is not necessarily or even often voluntary" — but "to shape what one cares about is an important way to shape one's will." [Correction 2026-12-25: both quoted phrases are a book reviewer's summary (a LessWrong review of the collection), not Frankfurt's words; Frankfurt's essay text was not reached.] This produces a second-order opacity: consciousness cannot directly inspect what it cares about (cares are revealed by their stability across time and conflict), and cannot fully choose them.
   - The trajectory Frankfurt → caring → volitional necessities is the philosophical literature *naming* the wholeheartedness void without resolving it: each successive reformulation discovers the opacity at a deeper layer.
 - **Tenet alignment**: Caring-as-necessity (not chosen, not surveyable) is exactly the kind of structural feature [[tenets#^occams-limits|Tenet 5]] predicts: parsimonious decision-theoretic models lose the very thing that constitutes ownership.
 
@@ -142,8 +142,8 @@ Several converging lines support reading this as a genuine structural void rathe
 2. **The disownability argument (Velleman)**: any motive that causes action can in principle be retrospectively disowned. From inside, at the time of action, there is no marker that distinguishes "identification I will continue to endorse" from "identification I will later disown."
 3. **The self-deception paradoxes (SEP)**: the felt experience of wholehearted commitment is consistent with, and often produced by, partition-based self-deception. The phenomenology is not self-authenticating.
 4. **The ambivalence-rationality literature (Brogaard & Gatzia)**: not only is ambivalence common, but it is sometimes the calibrated response to one's situation. The Frankfurtian ideal of wholeheartedness is not always rationally appropriate, which means the felt absence of conflict is not a reliable marker of correct identification.
-5. **Frankfurt's own evolution**: the trajectory from "decisive commitment" → "wholeheartedness" → "caring" → "volitional necessities of love" is best read as a series of *displacements* of the opacity rather than resolutions of it. Each successor concept relocates the seam.
-6. **Empirical fragility of self-control models**: the ego-depletion programme of self-regulation research — which posited an inspectable, measurable resource constituting willful identification — has substantially failed to replicate (Hagger et al. 2016; Carter et al. 2015). Whatever wholeheartedness names, it is not a quantifiable resource that introspection or behavioural proxies have so far succeeded in capturing.
+5. **Frankfurt's own evolution**: the trajectory from "decisive commitment" → "wholeheartedness" → "caring" → "volitional necessities of love" is best read as a series of *displacements* of the opacity rather than resolutions of it. Each successor concept relocates the seam. [Correction 2026-12-25: the published order is decisive commitment (1971), caring and volitional necessity (1982), wholeheartedness (1987), later essays on love; "each successor" does not hold as stated.]
+6. **Empirical fragility of self-control models**: the ego-depletion programme of self-regulation research — which posited an inspectable, measurable resource constituting willful identification — has substantially failed to replicate (Hagger et al. 2016; Carter et al. 2015). Whatever wholeheartedness names, it is not a quantifiable resource that introspection or behavioural proxies have so far succeeded in capturing. [Correction 2026-12-25: Hagger et al. 2016 tested the resource-depletion model of self-control in a sequential-task paradigm (k = 23, N = 2,141, d = 0.04); nothing in it concerns identification or wholeheartedness, and the sentence was removed from the article.]
 
 ### Phenomenology
 
@@ -203,7 +203,7 @@ Based on this research, a voids article could:
 
 2. **The sister-state-and-transition pair**: wholeheartedness-void as the state-counterpart of [[decision-void|decision-void]]. Decision-void: the crossing is opaque. Wholeheartedness-void: the standing condition is opaque. Sister voids in the agency family, both adjacent to the bidirectional-interaction tenet's most theoretically motivated site.
 
-3. **Frankfurt's own trajectory as evidence**: the void's most interesting first-personal trace is in the work of the philosopher who came closest to naming it. Track Frankfurt's progression — decisive commitment → wholeheartedness → caring → volitional necessities of love — as a phenomenologically attested *displacement* of the opacity rather than a resolution of it.
+3. **Frankfurt's own trajectory as evidence**: the void's most interesting first-personal trace is in the work of the philosopher who came closest to naming it. Track Frankfurt's progression — decisive commitment → wholeheartedness → caring → volitional necessities of love — as a phenomenologically attested *displacement* of the opacity rather than a resolution of it. [Correction 2026-12-25: see the corrected order above (1971, 1982, 1987, later).]
 
 4. **The bad-faith inversion**: develop the Sartrean line that full unreserved identification *can be* the signature of bad faith rather than authenticity. This is a more provocative angle and may need careful framing to avoid the [[voids-safety-protocol|safety-protocol]] concern about destabilising self-knowledge.
 
