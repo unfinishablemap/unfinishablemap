@@ -1,10 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T21:36:50+00:00
+ai_modified: 2026-12-25T22:57:20+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+
+## 2026-12-25 22:57 UTC - refine-draft
+- **Status**: Success
+- **File**: [[penfield-interactionist-dualism]]
+- **Original score**: not scored (targeted pass on two findings of [[reviews/pessimistic-2026-12-25-fork-installed-prose-2]], priorities 1 and 4; `curate.py review` not run)
+- **Sources (opened today, saved outside the repository, quoted from the saved files)**: Desmurget et al. 2009 (PMID 19423830), PubMed abstract only; full text not reached (Europe PMC: not open access, not in PMC; Unpaywall and OpenAlex: closed; CiteSeerX copies 404; archive.org CDX offline). Abstract sentences relied on, count 1 each: "triggered a strong intention and desire to move", "the intention to move the lips and to talk", "firmly denied", "Conscious intention and motor awareness thus arise from increased parietal activity before movement execution". Borchers et al. 2012 (PMID 22127300), abstract: "range from evocation to inhibition of responses" (count 1), which supports the page's existing caveat. Comment at *Science* 327(5970):1200 (PMID 20203033; Karnath, Borchers, Himmelbach), abstract only: the interpretation "assumed that DES causes cortical activation, whereas it is possible that it actually evokes deactivation" (count 1). Not added to the page: no room inside the budget with a reference line, and the body and the authors' reply (Sirigu, Mottolese, Desmurget) were not reached.
+- **Changes** (2,840 → 2,900, net +60; concepts hard gate 3,500): (1) Desmurget paragraph: "A comparator account predicts the same double dissociation, as … notes, so the verdict below stands" replaced. The paragraph now quotes the authors' own conclusion, says the feedback comparator stated in the next section covers a movement noticed and disowned and needs awareness of moving fixed by the prediction to cover a movement the patient did not notice, and keeps the verdict that both results remain available to a physicalist. The link to [[phenomenology-of-agency-vs-passivity]] is kept as a plain pointer. "though nothing reported as deliberation or reasoning" scoped to "though the abstract mentions no decision, deliberation or reasoning". The left-parietal result (lips, talking) restored beside the right-parietal one. (2) Tenet 5 paragraph: "a genuine explanandum the comparator model must also address, not a datum simplicity alone can dissolve" removed, because the physicalist-reply section had already given the distributed-process answer and the page's verdict follows that answer. The paragraph now says the reply answers the negative finding, that an absence which shifted with stimulation site and intensity is weaker evidence for the absences that remain, that neither reading explains how prediction machinery yields a decision, and quotes the tenet ("parsimony cannot decide for or against a framework when the relevant knowledge is incomplete") so that simplicity settles nothing for the physicalist and the limit lends the dualist reading nothing.
+- **Engagement classification**: engagement with the comparator account: Mode Three; the page marks underdetermination and concedes only that the physical reading is available, not that it is correct.
+- **Left open (reported to the driver)**: the heading "No cortical seat for the will" and "the will's non-localizability" remain unscoped beside the Desmurget paragraph; the comment and reply at *Science* 327:1200 remain uncited; PubMed records DOI 10.1126/science.1183758 for the comment, which Crossref assigns to the authors' reply (Crossref gives 10.1126/science.1183735 for the comment).
+- **Published**: yes
 
 ## 2026-12-25 22:42 UTC - pessimistic-review
 - **Status**: Success (reports only; no content file, positions file or todo edit; nothing minted)

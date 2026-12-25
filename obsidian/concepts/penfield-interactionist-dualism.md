@@ -4,7 +4,7 @@ description: "A human-AI examination of Wilder Penfield's clinical case for inte
 created: 2026-07-12
 modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-25T16:25:22+00:00
+ai_modified: 2026-12-25T22:57:20+00:00
 last_deep_review: 2026-11-16T00:39:50+00:00
 draft: false
 topics:
@@ -41,7 +41,7 @@ Penfield's second observation is negative and, for his argument, the more import
 
 From this he drew an inference: the deciding, believing, reasoning mind is not localizable to any stimulable cortical site, and is therefore not straightforwardly a product of the "highest brain-mechanism" alone. This is an argument from the *structure of the stimulation map*—from what is conspicuously missing from it—rather than from introspective certainty about the will.
 
-Later stimulation work narrows this negative datum. In seven patients undergoing awake brain surgery, Desmurget et al. (2009) report that inferior parietal stimulation "triggered a strong intention and desire to move" a limb and, at higher intensity, the belief of having moved with no muscle activity detected. Premotor stimulation triggered overt movements the patients "firmly denied" making, a step beyond the disowning Penfield recorded. The parietal result reaches into Penfield's list: an electrode evoked an intention to act and a false belief about one's own movement, though nothing reported as deliberation or reasoning. The series is small, and direct stimulation can inhibit as well as evoke responses (Borchers et al. 2012). A comparator account predicts the same double dissociation, as [[phenomenology-of-agency-vs-passivity|the Map's page on agency and passivity]] notes, so the verdict below stands.
+Later stimulation work narrows this negative datum. In seven patients undergoing awake brain surgery, Desmurget et al. (2009) report that inferior parietal stimulation "triggered a strong intention and desire to move" a contralateral limb (right hemisphere) or "the intention to move the lips and to talk" (left) and, at higher intensity, the belief of having moved with no muscle activity detected. Premotor stimulation triggered overt movements the patients "firmly denied" making, a step beyond the disowning Penfield recorded. The parietal result reaches into Penfield's list: an electrode evoked an intention to act and a false belief about one's own movement, though the abstract mentions no decision, deliberation or reasoning. The series is small, and direct stimulation can inhibit as well as evoke responses (Borchers et al. 2012). The authors' reading is physical: "Conscious intention and motor awareness thus arise from increased parietal activity before movement execution". The feedback comparator below covers a movement noticed and disowned; an unnoticed one needs awareness of moving fixed by the prediction, not the feedback. So amended, both results remain available to a physicalist ([[phenomenology-of-agency-vs-passivity|agency and passivity]]), and the verdict below stands.
 
 ## The late dualist turn
 
@@ -79,7 +79,7 @@ Penfield is congenial to the Map. His clinical case bears directly on **Tenet 1*
 
 That endorsement must stay framework-relative. Following the Map's [[evidential-status-discipline]], the comparator-model reply shows that Penfield's data do not by themselves discriminate dualism from physicalism, so the Map presents his inference as evidence congenial to Tenets 1 and 3, not as a demonstration of them. The parallel with the [[objections-to-interactionism|standard objections to interactionism]] is instructive: here too the dualist reading survives, but only as one live option among rivals that fit the same facts.
 
-There is a **Tenet 5** twist. The comparator reading is simpler on its face, and simplicity would ordinarily favour it. But Penfield's point—that decision, belief, and reasoning never appeared on his stimulation map, a finding later work narrows without removing—is a genuine explanandum the comparator model must also address, not a datum simplicity alone can dissolve. Under Tenet 5 (Occam's razor has limits), the greater parsimony of the physicalist reading should not be treated as settling the question while the interaction between prediction machinery and genuine agency remains this poorly understood.
+There is a **Tenet 5** twist. The comparator reading is simpler on its face. Penfield's point—that decision, belief, and reasoning never appeared on his stimulation map—is one the distributed-process reply above answers, and an absence that shifted with stimulation site and intensity is weaker evidence for the absences that remain. How prediction machinery yields a decision, neither reading explains. Under Tenet 5 (Occam's razor has limits), "parsimony cannot decide for or against a framework when the relevant knowledge is incomplete": simplicity does not settle the question for the physicalist, and the limit lends the dualist reading nothing.
 
 ## Further Reading
 
