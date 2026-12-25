@@ -360,3 +360,33 @@
   subject_articles:
   - topics/consciousness-and-the-normativity-of-reason.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-24-chatgpt-6-3-astra-extra-high.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b2dd005-3408-83eb-a2b5-ad40afa6df45
+  commissioned_at: '2026-12-25T02:08:23.933728+00:00'
+  prompt_summary: 'Audit voids/vagueness-void: claims, citations, counterarguments,
+    integration'
+  target_filename: outer-review-2026-12-25-chatgpt-6-3-astra-extra-high.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: Please carry out an independent critical review of one article on The
+    Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind site that
+    argues for interactionist dualism. The article is https://unfinishablemap.org/voids/vagueness-void/,
+    last substantively modified on 2026-12-18. Read it in full, together with the
+    pages it links to and the site changelog at https://unfinishablemap.org/workflow/changelog/,
+    which records recent edits that search indexes may not yet show. Audit its claims,
+    its citations and quotations (check them against the primary sources on vagueness,
+    the sorites paradox, epistemicism, supervaluationism and higher-order vagueness),
+    its coverage of counterarguments, and its integration with surrounding articles.
+    Look for insufficient evidence, misattributed or misdescribed sources, missed
+    counterarguments, stale references, and tenet-protective bracketing, meaning places
+    where the site's five founding commitments are shielded from an objection rather
+    than tested by it. Say plainly where the article is right, where it overreaches,
+    and where it is merely unsupported. End your report with a list of concrete potential
+    improvements to specific articles and to the site's methodology.
+  subject_type: recent
+  subject_title: Audit vagueness-void
+  subject_articles:
+  - voids/vagueness-void.md
+  subject_source: fallback:recent-aged
