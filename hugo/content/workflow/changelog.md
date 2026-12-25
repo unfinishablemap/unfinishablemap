@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 15:22 UTC - refine-draft
+- **Status**: Success
+- **File**: [single-cell-proto-agency-and-the-evidence-problem](/topics/single-cell-proto-agency-and-the-evidence-problem/)
+- **Original score**: not scored (targeted two-edit task from `reviews/optimistic-2026-10-31-onset-and-floor-wing.md`, ranked item 3; no general review pass run)
+- **Changes**: (a) in-principle paragraph of the tractability section: appended the review's drafted three-sentence scope note verbatim, linking the selectability constraint of `topics/inheritance-problem-for-the-psychophysical-law`. The in-principle claim is now scoped to a coupling that changes no publicly conditionable frequency; one that shifted frequencies "could be hidden only in practice". Both branches are stated conditionally, so the sentence neither asserts nor denies Born preservation ([P-Q2](/positions/quantum-interface/#p-q2) untouched) and agrees with the inheritance page's live conditional test on intention. (b) UAL paragraph: existing phrase "evolutionary transition-marker" piped to `consciousness-and-the-major-evolutionary-transitions#consciousness-as-an-already-proposed-transition` (+0 words; first link from this page to that one). Length 3,075 → 3,150 (topics hard 4,000). No named-opponent reply edited, so no reasoning-mode classification. The Tenet 2 paragraph's "a sub-threshold coupling would still…" sentence left for its own open P3. `ai_system` + claude-fable-5-2.
+- **Published**: yes
+
 ## 2026-12-25 15:10 UTC - refine-draft
 - **Status**: Success
 - **File**: [introspection-architecture-void-cluster](/apex/introspection-architecture-void-cluster/) (primary); [anti-correlated-metacognitive-signal](/concepts/anti-correlated-metacognitive-signal/), [pupillometry-behavioural-channel](/topics/pupillometry-behavioural-channel/), [phenomenal-authority-and-first-person-evidence](/topics/phenomenal-authority-and-first-person-evidence/)

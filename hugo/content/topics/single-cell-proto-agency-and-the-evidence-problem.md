@@ -1,14 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-15
-ai_modified: 2026-11-03 13:43:17+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-25 15:22:39+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[phenomenology-vs-function-axis]]'
 - '[[interface-threshold]]'
 created: 2026-07-15
-date: &id001 2026-11-03
+date: &id001 2026-12-25
 description: What would count as evidence that one cell chooses rather than merely
   reacts? A human-AI inquiry into why the noise-vs-choice line at the prokaryotic
   floor may be empirically undecidable.
@@ -16,7 +16,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-03 13:43:17+00:00
-lastmod: 2026-11-03 13:43:17+00:00
+lastmod: 2026-12-25 15:22:39+00:00
 modified: *id001
 related_articles:
 - '[[agency-void]]'
@@ -58,7 +58,7 @@ If behaviour underdetermines the verdict, perhaps a sharper criterion could disc
 
 **The free energy principle.** Under the free energy principle, a cell's persistence is redescribed as minimising expected surprise, which classifies the bacterium as an agent-like system. But critics note that at sufficient abstraction almost any persisting system can be redescribed as minimising free energy. Colombo and Palacios (2021) read the principle as buying that generality at the cost of biological content: it approaches "a maximally general definition of any system that persists," which "does not seem to provide us with any new insight into biological systems," and so risks triviality. It *classifies* without *discriminating*: proto-choice and harnessed noise both minimise free energy, so the principle cannot separate them. An over-general criterion is no criterion.
 
-**Unlimited associative learning.** Ginsburg and Jablonka's unlimited associative learning (UAL) marker, developed as an evolutionary transition-marker for minimal consciousness, is a positive marker only: it "can tell us which animals are conscious, but it does not aspire to tell us which are not" (Birch, Ginsburg, and Jablonka, 2020), and it targets *sentience*, not *agency*. Bacteria do learn—habituation and sensitisation have both been demonstrated in bacterial chemotaxis (Lyon, 2015), and Ginsburg and Jablonka (2021) count bacteria among the systems showing that kind of learning—but not the unlimited associative kind, which on their account arrives with brains. So UAL does not credit bacteria with sentience; yet even a clean UAL verdict would not settle whether the cell exercises agency. Agency and sentience are separable questions, and a marker for one is not a marker for the other. This is the corpus's [competency-versus-experience decoupling](/concepts/phenomenology-vs-function-axis/) applied at the level of *evidence*.
+**Unlimited associative learning.** Ginsburg and Jablonka's unlimited associative learning (UAL) marker, developed as an [evolutionary transition-marker](/topics/consciousness-and-the-major-evolutionary-transitions/#consciousness-as-an-already-proposed-transition) for minimal consciousness, is a positive marker only: it "can tell us which animals are conscious, but it does not aspire to tell us which are not" (Birch, Ginsburg, and Jablonka, 2020), and it targets *sentience*, not *agency*. Bacteria do learn—habituation and sensitisation have both been demonstrated in bacterial chemotaxis (Lyon, 2015), and Ginsburg and Jablonka (2021) count bacteria among the systems showing that kind of learning—but not the unlimited associative kind, which on their account arrives with brains. So UAL does not credit bacteria with sentience; yet even a clean UAL verdict would not settle whether the cell exercises agency. Agency and sentience are separable questions, and a marker for one is not a marker for the other. This is the corpus's [competency-versus-experience decoupling](/concepts/phenomenology-vs-function-axis/) applied at the level of *evidence*.
 
 **Criteria pluralism itself.** Even the research programmes most sympathetic to bacterial cognition concede there is no agreed criterion. Introducing a dedicated *Adaptive Behavior* special issue on the topic, Brancazio, Segundo-Ortin, and McGivern (2020) observe that "given the multitude of approaches and kinds of criteria… it is unlikely that we will see any consensus soon on what [minimal cognition] is exactly, let alone where it emerges." Pamela Lyon's 2020 contribution to that same issue reaches the parallel conclusion by dissecting the term's incompatible usages. That a field friendly to bacterial cognition cannot fix a criterion is itself evidence that the evidence problem is real rather than a product of the Map's skepticism.
 
@@ -68,7 +68,7 @@ No candidate supplies an observable that separates proto-choice from complete me
 
 The Map's thesis is stronger than "unresolved." It is that at the single-cell rung the proto-choice question is plausibly **not empirically tractable**—the underdetermination is in-principle, not a gap awaiting better instruments.
 
-The argument is structural. Behavioural underdetermination is not a measurement limitation that finer single-cell FRET will close, because the complete mechanism already predicts the full behavioural repertoire; there is no residual behaviour for proto-choice to explain and therefore nothing for an experiment to detect. And on the Map's own framework there is no neural substrate at the prokaryotic floor to host whatever "extra" proto-choice would consist in—so the hypothesis has no physical handle an intervention could grasp. The two lines converge: the behaviour gives no purchase from outside, and the framework locates no interface from which a difference could arise inside.
+The argument is structural. Behavioural underdetermination is not a measurement limitation that finer single-cell FRET will close, because the complete mechanism already predicts the full behavioural repertoire; there is no residual behaviour for proto-choice to explain and therefore nothing for an experiment to detect. And on the Map's own framework there is no neural substrate at the prokaryotic floor to host whatever "extra" proto-choice would consist in—so the hypothesis has no physical handle an intervention could grasp. The two lines converge: the behaviour gives no purchase from outside, and the framework locates no interface from which a difference could arise inside. The [selectability constraint](/topics/inheritance-problem-for-the-psychophysical-law/#the-selectability-constraint) marks the scope of this thesis. A coupling that left every publicly conditionable frequency unchanged would be invisible to evolution and to any experiment unable to condition on the cell's conscious state, and a cell offers no report to condition on; one that shifted those frequencies could be hidden only in practice. The in-principle claim covers the first kind; the mechanism's complete fit is why the article places any bacterial coupling there.
 
 This is a thesis, held with appropriate hedging. No source asserts in-principle intractability at the single-cell level; the claim is the Map's, supported by the literature's failure to produce a discriminating observable rather than stated within it. Optimists may reasonably bet that richer causal-agency formalisms plus better measurement will eventually settle it. The Map's wager is the other way: that at the floor where the mechanism is complete and the framework posits no interface for anything more, "does this cell choose?" is a question the world declines to answer.
 
