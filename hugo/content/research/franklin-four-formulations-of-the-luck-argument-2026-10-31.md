@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-31
-ai_modified: 2026-10-31 14:05:17+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-25 01:24:03+00:00
+ai_system: claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[rollback-argument-against-agent-causation]]'
 - '[[agent-causation]]'
 - '[[quantum-indeterminacy-free-will]]'
 created: 2026-10-31
-date: &id001 2026-10-31
+date: &id001 2026-12-25
 description: 'Franklin 2011 read in full: the Hume–Hobart, ensurance, rollback and
   explanatory formulations and his verdicts. The Map''s owed-primitive reply is one
   he never considers. Fold into event-causal libertarianism.'
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: null
-lastmod: 2026-10-31 14:05:17+00:00
+lastmod: 2026-12-25 01:24:03+00:00
 modified: *id001
 recommended_action: fold
 related_articles:
@@ -110,6 +110,8 @@ Franklin names them himself: "four different formulations: the Hume–Hobart for
 - Kane concedes the underlying point. Franklin quotes Kane 1996: 144 (p. 210) to the effect that libertarian agents cannot guarantee outcomes in advance. Kane's strategy is "to concede that libertarian agents lack antecedent control, but deny that this entails that their actions are a matter of luck" (p. 210). That makes the Kane passage at ECL L78 a natural neighbour for the fold.
 
 ## Recommended Action: FOLD
+
+[Folded 2026-12-25 into topics/event-causal-libertarianism and concepts/rollback-argument-against-agent-causation; adaptations: the opening quotation naming the four formulations was cut for length (each is still named in its own sentence); the replay sentence says the chance is granted in van Inwagen's sense (p. 216 grants premise (1) on his definition); "beyond doubt" is attached to the availability of contrastive explanation, its actual subject; "my own account untouched" is attributed to van Inwagen's argument, its subject (n. 37), not to all four; Haji is cited as "e.g. 2001" because Franklin credits Haji 1999 and 2001; "of no help here" is marked as stated without argument, and "the replay favours neither wing" was dropped; a third limit states the Map-side gap (the rollback article never states the chance-to-inability step); the rollback pointer says the same in one clause. Source re-read at the same Wayback capture on 2026-12-25. The Secondary Recommendation was not installed.]
 
 **Host**: `topics/event-causal-libertarianism`, §The Luck and Disappearing-Agent Objection.
 **Measured length** (`tools.curate.length.analyze_length`, 14:00Z): 3,220 / 4,000 (topics hard gate `>=`). On a scratch copy with the passage below and two new reference entries, the page measures **3,508** (+288), leaving 491 words of headroom (4,000 − 1 − 3,508).

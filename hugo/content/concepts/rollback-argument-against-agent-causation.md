@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-25
-ai_modified: 2026-11-27 11:14:34+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-25 01:24:03+00:00
+ai_system: claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[agent-causation]]'
 - '[[quantum-indeterminacy-free-will]]'
 - '[[reasons-responsiveness]]'
 created: 2026-10-25
-date: &id001 2026-11-27
+date: &id001 2026-12-25
 description: Van Inwagen's replay says agent causation leaves an undetermined choice
   to chance. Every agent-causal reply the Map has found ends in a primitive, and the
   Map's own debt is an unwritten probability law.
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-14 03:27:59+00:00
-lastmod: 2026-11-27 11:14:34+00:00
+lastmod: 2026-12-25 01:24:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -54,7 +54,7 @@ The argument needs a probability as well as openness, and van Inwagen infers it 
 
 László Bernáth and János Tőzsér (2020) sort the replies into three families, and this article follows their taxonomy.
 
-**Accept the chance and call it harmless.** Event-causal libertarians such as Robert Kane, Mark Balaguer and Christopher Evan Franklin deny that the chance undermines control; Franklin (2011) considers "four formulations of the luck argument and find[s] them all wanting". The contrastive explanation these replies use, in which probability-raising reasons account for a choice, is an event-causal resource that cannot distinguish the agent-causal view, and the Map's own luck reply does not rest on it ([acting for reasons](/topics/agent-causation-and-acting-for-reasons/)).
+**Accept the chance and call it harmless.** Event-causal libertarians such as Robert Kane, Mark Balaguer and Christopher Evan Franklin deny that the chance undermines control; Franklin (2011) considers "four formulations of the luck argument and find[s] them all wanting"; against the replay itself he grants that the choice is chancy in van Inwagen's sense and denies that chance removes the ability to choose either way (pp. 216–218), a step in van Inwagen's argument this page does not set out. The contrastive explanation Franklin uses against Mele's explanatory form (pp. 222–224), in which probability-raising reasons account for a choice, is an event-causal resource that cannot distinguish the agent-causal view, and the Map's own luck reply does not rest on it ([acting for reasons](/topics/agent-causation-and-acting-for-reasons/)).
 
 **Deny that free choices have robust probabilities.** Carl Ginet, E. J. Lowe and Thomas Pink take this line. Buchak argues that the replay's premise about chances "is totally unjustified" (2013), and Leigh Vicens (2016) finds no reason to posit "particular objective probabilities of our free choices". With no fact about what proportion of replays would go each way, the replay has nothing to converge on.
 
@@ -68,7 +68,7 @@ At the **token** level, the question is why this exercise of the power went to A
 
 That answer cannot dissolve the objection, because a theory that supplies objective probabilities over the agent's exercises supplies the replay's own premise. The second family blocks the replay precisely by refusing it.
 
-Joel Archer's (2022) grounding reply was read at abstract and notes only, and the bodies of Clarke (2005) and Franklin (2011) were not reached, so "every reply" means every reply the Map has found.
+Joel Archer's (2022) grounding reply was read at abstract and notes only, and Clarke's (2005) body was not reached, so "every reply" means every reply the Map has found.
 
 ## The Probability Fork {#probability-fork}
 

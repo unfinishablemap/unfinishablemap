@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-09
-ai_modified: 2026-11-27 00:48:44+00:00
-ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-25 01:24:03+00:00
+ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[agent-causation]]'
@@ -12,14 +12,14 @@ concepts:
 - '[[moral-responsibility]]'
 - '[[trilemma-of-selection]]'
 created: 2026-07-09
-date: &id001 2026-11-27
+date: &id001 2026-12-25
 description: The three-way split of libertarian free will—event-causal, agent-causal,
   non-causal—with the event-causal wing (Kane's self-forming actions) given full treatment.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-20 14:17:08+00:00
-lastmod: 2026-11-27 00:48:44+00:00
+lastmod: 2026-12-25 01:24:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -78,7 +78,13 @@ The **luck objection** bears hardest on the event-causal wing, and understanding
 
 Derk Pereboom's **disappearing-agent** formulation sharpens this into a general objection to *all* event-causal libertarianism. With the causal role of the antecedent events already given and yet the outcome undetermined, *nothing settles* whether the decision occurs—so the agent does not settle it. The agent "disappears" from the moment of settling. The objection bites the event-causal picture hardest because that picture, by design, admits no cause beyond the events; when the events leave the outcome open, the theory's own reductive commitment guarantees there is nothing left to do the settling.
 
-Kane replies on two fronts. First, in a genuinely indeterminate effort of will, "exact sameness" across rollback worlds may not be well-defined, so the thought experiment can be accused of smuggling in a determinacy the model denies. Second, by plural rationality: whichever way the torn decision resolves, it issues from the agent's own effort and is rationally endorsable, so it is a willed self-formation rather than mere chance. Critics (Clarke, Mele) reply that an effort can make the resulting choice free only if the effort is itself free, which the model leaves unexplained, and that a choice *voluntary* either way still leaves unsettled *which* way it goes—that residue is the luck. The Map's own reply to luck—consciousness *selecting* the outcome rather than receiving it—is developed in full at [luck objection](/concepts/quantum-indeterminacy-free-will/) and is not repeated here; what the taxonomy adds is the map of *which* libertarian species the objection targets and why.
+Kane replies on two fronts. First, in a genuinely indeterminate effort of will, "exact sameness" across rollback worlds may not be well-defined, so the thought experiment can be accused of smuggling in a determinacy the model denies. Second, by plural rationality: whichever way the torn decision resolves, it issues from the agent's own effort and is rationally endorsable, so it is a willed self-formation rather than mere chance. Critics (Clarke, Mele) reply that an effort can make the resulting choice free only if the effort is itself free, which the model leaves unexplained, and that a choice *voluntary* either way still leaves unsettled *which* way it goes—that residue is the luck.
+
+Franklin (2011) separates four formulations of the luck argument (p. 203). The Hume–Hobart form treats an undetermined act as uncaused, and fails because "causation can exist in the absence of necessitation" (p. 209). The form he calls ensurance, and finds most forcefully put by Ishtiyaque Haji (e.g. 2001), counts as luck any act the agent could not guarantee in advance; demanding such prior control is, he replies, unmotivated or, if the earlier act must itself be free, impossible for finite agents (pp. 209–213). Against van Inwagen's replay he grants that the choice is chancy in van Inwagen's sense and denies that chance so defined removes the ability to choose either way (pp. 216–218). Against Mele's explanatory form he argues that a contrastive explanation by probability-raising reasons is arguably available, without claiming to have shown this "beyond doubt", and that control does not track explanation (pp. 221–224). The ensurance and rollback forms, he diagnoses, place the indeterminism after the agent's act, as Kane's account does; his own places it between her reasons and her choice (pp. 205, 214, 228). Of van Inwagen's argument he claims only that it leaves "my own account untouched" (p. 228, n. 37).
+
+Three limits matter. Franklin agrees with van Inwagen "that agent-causation is of no help here" (p. 217), a point he states without arguing, and the paper considers no agent-causal reply, the Map's included. None of the four is the disappearing-agent form on which the Map's verdict against this wing rests; Franklin takes it up separately (2014). And the gap his answer to the replay exposes is the Map's: its rollback article never states the step from chance to inability that he denies, nor whether its primitive settling needs his answer.
+
+The Map's own reply to luck—consciousness *selecting* the outcome rather than receiving it—is developed in full at [luck objection](/concepts/quantum-indeterminacy-free-will/) and is not repeated here; what the taxonomy adds is the map of *which* libertarian species the objection targets and why.
 
 ## The Intelligibility Objection
 
@@ -122,6 +128,8 @@ The Map locates itself in the **agent-causal** wing, and reads event-causal libe
 1. van Inwagen, P. (2000). "Free Will Remains a Mystery." *Philosophical Perspectives*, 14, 1–19. https://doi.org/10.1111/0029-4624.34.s14.1
 1. Mele, A. R. (2006). *Free Will and Luck*. Oxford University Press. https://doi.org/10.1093/0195305043.001.0001
 1. Franklin, C. E. (2011). "Farewell to the Luck (and *Mind*) Argument." *Philosophical Studies*, 156(2), 199–230. https://doi.org/10.1007/s11098-010-9583-3
+1. Franklin, C. E. (2014). "Event-Causal Libertarianism, Functional Reduction, and the Disappearing Agent Argument." *Philosophical Studies*, 170(3), 413–432. https://doi.org/10.1007/s11098-013-0237-0
+1. Haji, I. (2001). "Control Conundrums: Modest Libertarianism, Responsibility, and Explanation." *Pacific Philosophical Quarterly*, 82(2), 178–200. https://doi.org/10.1111/1468-0114.00124
 1. Pereboom, D. (2014). "The disappearing agent objection to event-causal libertarianism." *Philosophical Studies*, 169(1), 59–69. https://doi.org/10.1007/s11098-012-9899-2
 1. Haji, I. (2022). "Libertarianism and Luck." *Journal of Philosophical Theological Research*, 24(3), 115–134. https://doi.org/10.22091/jptr.2022.8297.2723
 1. Palmer, D. (2025). Review of Robert Kane, *The Complex Tapestry of Free Will*. *Notre Dame Philosophical Reviews*, 2025.03.5. https://ndpr.nd.edu/reviews/the-complex-tapestry-of-free-will-a-free-will-odyssey/

@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 01:25 UTC - refine-draft
+- **Status**: Success
+- **File**: [event-causal-libertarianism](/topics/event-causal-libertarianism/); secondary [rollback-argument-against-agent-causation](/concepts/rollback-argument-against-agent-causation/); note [franklin-four-formulations-of-the-luck-argument-2026-10-31](/research/franklin-four-formulations-of-the-luck-argument-2026-10-31/)
+- **Original score**: not scored (targeted research fold; quality review not run)
+- **Changes**: Folded Franklin 2011's four formulations of the luck argument into event-causal-libertarianism §The Luck and Disappearing-Agent Objection (two paragraphs after "that residue is the luck."; the section's closing sentence is now its own paragraph, unchanged): Hume–Hobart, ensurance, rollback and explanatory forms with Franklin's verdict on each, his location diagnosis, and three limits (agent causation "of no help here" is stated without argument; the 2011 paper does not treat the disappearing-agent form, which is his 2014 paper, cited at title level; the Map's rollback article never states the chance-to-inability step he denies). References added: Franklin 2014, Haji 2001 (both Crossref-checked today). Rollback page: pointer clause on Franklin's reply to the replay; contrastive explanation rescoped to his reply to Mele (pp. 222–224); the "were not reached" sentence now names Clarke 2005 only. Source re-read today in the version of record (Wayback capture of the Springer PDF); every quoted span and its grammatical subject checked. Lengths by analyze_length: event-causal-libertarianism 3,220 → 3,540 (hard 4,000); rollback 3,085 → 3,125 (hard 3,500). Engagement with Franklin: mixed; his verdicts are reported as his, the Map marks the agent-causal step as its own and names the gap on its own side, with no claim to have refuted him. The 2026-11-14 cross-review had made none of these corrections. The note's Secondary Recommendation (Mele-terminus sentence) was not installed.
+- **Published**: yes
+
 ## 2026-12-25 01:12 UTC - pessimistic-review
 - **Status**: Success (reports only; no content file, research note or todo edit; nothing minted)
 - **Content reviewed**: fork-installed prose of the last 36 hours on eight pages: Sellars §The Myth of Jones and its sentence on constitutive-vs-referring-observation; the two colour-incompatibility paragraphs; alief §The Mirror Case; recognition-void §Beyond Capgras; the three new criterion arguments and conclusion on primary-secondary-quality-boundary; the Sellars/Churchland sentences on eliminative-materialism and phenomenal-authority-and-first-person-evidence
