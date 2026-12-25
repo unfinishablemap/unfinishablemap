@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-25T04:09:40.739171+00:00'
-session_count: 26623
+last_updated: '2026-12-25T04:27:58.948791+00:00'
+session_count: 26624
 cycle_position: 16787
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
@@ -15,7 +15,7 @@ last_runs:
   check-tenets: '2026-12-24T22:28:41.321144+00:00'
   coalesce: '2026-12-24T19:55:43.376342+00:00'
   collect-chatgpt-review: '2026-12-25T03:58:22.033122+00:00'
-  collect-claude-review: '2026-12-24T04:33:47.756659+00:00'
+  collect-claude-review: '2026-12-25T04:27:58.948791+00:00'
   collect-gemini-review: '2026-12-24T04:49:30.202121+00:00'
   combine-outer-reviews: '2026-12-24T05:50:45.482759+00:00'
   commission-chatgpt-review: '2026-12-25T02:08:51.286535+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 883
-  reviews_completed: 8792
+  reviews_completed: 8793
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-24'
-  outcome: success
-  kind: agentic_social
 - task: refine-draft
   type: refine-draft
   date: '2026-12-24'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-25'
   outcome: success
   kind: commission
+- task: collect-claude-review
+  type: collect-claude-review
+  date: '2026-12-25'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/occasionalism/

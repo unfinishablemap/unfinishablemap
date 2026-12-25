@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 04:26:47+00:00
+ai_modified: 2026-12-25 04:44:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 04:26:47+00:00
+lastmod: 2026-12-25 04:44:19+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 04:44 UTC - collect-gemini-review + outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (Deep Research; composer showed "Neon High"; report finished 04:27 UTC)
+- **File**: [outer-review-2026-12-25-gemini-4-neon](/reviews/outer-review-2026-12-25-gemini-4-neon/)
+- **Subject**: `voids/vagueness-void` (recent; same subject as today's ChatGPT and Claude reviews)
+- **Extraction**: inline report panel read from the DOM (js-dom), 41,894 characters and 5,257 words, character count matched in page and on disk; nothing downloaded
+- **Claims verified**: 20 quotations of the page found live (each once); metadata for 17 cited works confirmed at Crossref; 2 details failed the check (Bobzien "unusual parsimony" and the logic's name); what the works argue remains unverified
+- **High-value findings**: 18 adjudicated: 14 converge with the eight existing tasks, 1 new, 2 declined, 1 not live
+- **Tasks generated**: 1 (P3 refine-draft, NET <= 0 words): L109 "Direct methods do not work by construction", L76 and the introspective bargain on L94
+- **Carry lines added**: 5, on the Seam, glosses, three-flat-claims, research and lede tasks; no existing task rewritten
+- **Other-page leads**: `concepts/phenomenal-sorites-problem` (sharp onset, Tye), subject-counting (Schwitzgebel & Nelson 2025); listed in the review file, not tasked
+- **Active tasks**: 834 before, 835 after
 
 ## 2026-12-25 04:26 UTC - collect-claude-review + outer-review
 - **Status**: Success
