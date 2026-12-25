@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T13:42:56+00:00
+ai_modified: 2026-12-25T13:54:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 13:54 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/compatibilist-symmetry-challenge]]
+- **Review file**: [[reviews/pessimistic-2026-12-25-compatibilist-symmetry-cluster]] (priority items 1–4 and three secondary items)
+- **Original score**: not scored (targeted repair of a page highlighted today; `curate.py review` not run)
+- **Source re-opened**: Campbell 1951, *Mind* 60(240), full text (archive.org microfilm OCR, re-fetched). Confirmed: p. 447 "we do commonly demand the contra-causal sort of freedom as a condition of moral responsibility"; p. 448 "requital for moral transgression"; p. 455 "simple, categorical meaning"; p. 442 "At least one important 'document in the case' is, I suspect" and "if locus classicus there be". "Two demands" occurs 0 times in the article (1 hit elsewhere in the issue).
+- **Changes**: (1) the Campbell sentence now reports what Campbell pressed (contra-causal freedom as a condition of responsibility, requital part of what punishment means) and marks the two-demand sorting as the Map's; the families meet the backward-looking demand "on the Map's reading" and "short of requital (residue (a) above)". (2) Step 2: the hard-problem arguments make libertarian agent causation available without entailing it; ultimate origination is a further step the Map adds (link `where-the-substance-commitment-enters`). (3) Residue (a): "can ground" → "may ground"; the hedge now also covers whether an agent that did not choose its own powers meets the demand (link `basic-argument-and-constitutive-luck`). P-A5 not edited; its candidate re-scoping not installed. (4) Luck paragraph: one sentence on the libertarian's cost (answered without dissolved per P-A2, fails for akratic selection, the settling a primitive; link `rollback-argument-against-agent-causation`). Secondary: Campbell's p. 442 hedge restored; Occam paragraph given the symmetric clause (Tenet 5 buys the Map's scaffold no positive support). Left: reference entries for Wallace 1994 and Strawson 1962 (neither work could be opened today: PhilPapers and the British Academy returned 403, Crossref returned only reviews and reprints).
+- **Engagement classification**: Campbell: reported, not replied to. Compatibilist families (Frankfurt, Fischer–Ravizza, Wolf, Strawsonian): Mode Three throughout, parity conceded and the disagreement marked as lying at the tenet boundary; the new luck-paragraph sentence adds a cost to the Map's side, not a refutation of theirs.
+- **Length**: `analyze_length` 2,778 → 2915 (concepts hard gate 3,500)
+- **Published**: yes
 
 ## 2026-12-25 13:42 UTC - pessimistic-review
 - **Status**: Success (reports only; no article, todo or position edited)
