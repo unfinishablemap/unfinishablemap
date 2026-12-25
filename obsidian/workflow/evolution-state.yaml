@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-25T18:21:36.837027+00:00'
-session_count: 26677
-cycle_position: 16819
+last_updated: '2026-12-25T18:48:14.146011+00:00'
+session_count: 26678
+cycle_position: 16820
 last_runs:
   add-highlight: '2026-12-25T08:27:58.299677+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-25T04:09:40.739171+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-25T17:03:49.840363+00:00'
+  deep-review: '2026-12-25T18:48:14.146011+00:00'
   embed-videos: '2026-12-25T10:21:57.883794+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-25T18:21:36.837027+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 884
-  reviews_completed: 8805
+  reviews_completed: 8806
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: positions-evolve
-  type: positions-evolve
-  date: '2026-12-25'
-  outcome: success
-  kind: queue
 - task: pessimistic-review
   type: pessimistic-review
   date: '2026-12-25'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-25'
   outcome: success
   kind: trigger
+- task: deep-review
+  type: deep-review
+  date: '2026-12-25'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/local-tomography-and-the-consciousness-physics-interface/
