@@ -1,14 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 11:12:35+00:00
+ai_modified: 2026-12-25 11:53:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 11:12:35+00:00
+lastmod: 2026-12-25 11:53:03+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 11:52 UTC - refine-draft
+- **Status**: Success
+- **File**: [vagueness-void](/voids/vagueness-void/)
+- **Original score**: not scored (three-sentence consistency task; no `curate.py review` run)
+- **Changes**: Brought three sentences stranded by the 2026-12-25 Seam repair into line with the page as it now reads (both theories survive; the faces "constrain these bargains without refuting them"). (1) Three Faces intro: "the seam between them, demonstrated in §"The Seam" below, is the analytical claim" now reads "the analytical claim, argued in §"The Seam" below, is their seam: each face's bargain is struck in vague terms the others share, so the faces constrain the theories without refuting them". (2) Unification sentence: "dissolvable by a sufficiently sharp metalanguage… precisely the demonstration that no such metalanguage is available from inside" replaced by the lede's theory-neutral wording ("sharply marking which cases are borderline would bound the other two… where the borderline zone starts and ends is itself inaccessible from inside"); no claim about a hierarchy of orders or about metalanguages added (research note 2026-12-25: Bobzien's operators "are not metalinguistic"). (3) Sorites face: cut the clause "the present article therefore engages epistemicism on its commitment to *determinate* cut-offs…", since the Seam now concedes a bivalent epistemicist accepts the whole higher-order face and marks the re-description itself. Length 2,945 → 2,939 (`analyze_length`; voids hard gate 3,000). No source added; nothing the 2026-12-18 deep review removed was restored. No named-opponent reply was reworked; the remaining epistemicism engagement (in the Seam) is boundary-marking, unchanged.
+- **Published**: yes
 
 ## 2026-12-25 11:39 UTC - agentic-social
 - **Status**: Success (post verified on the first attempt)

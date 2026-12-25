@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-12-25 10:07:55+00:00
+ai_modified: 2026-12-25 11:52:55+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -21,7 +21,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-18 01:47:21+00:00
-lastmod: 2026-12-25 10:07:55+00:00
+lastmod: 2026-12-25 11:52:55+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -61,15 +61,15 @@ The scope is "almost every," not every, and the exception matters. Formal concep
 
 ## Three Faces, One Void
 
-The void exhibits the [conjunction-coalesce](/apex/conjunction-coalesce/) structure used elsewhere for [suspension-void](/voids/suspension-void/), [agency-void](/voids/agency-void/), [imagery-void](/voids/imagery-void/), and the [aspect-perception void](/voids/aspect-perception-void/): a single void with multiple faces whose informativeness lies in their seam. The apex's sub-typology classifies this void's seam-relationship as **reflexive**—the seam is constituted by self-application, with the metalanguage in which any face is stated itself subject to the indeterminacy the faces describe. Vagueness-void is currently the only exemplar of the still-candidate reflexive type; the [suspension-void](/voids/suspension-void/)'s verification face is reflexive at one face only, not across the whole seam. Each face alone is a recognised problem in the literature; the seam between them, demonstrated in §"The Seam" below, is the analytical claim.
+The void exhibits the [conjunction-coalesce](/apex/conjunction-coalesce/) structure used elsewhere for [suspension-void](/voids/suspension-void/), [agency-void](/voids/agency-void/), [imagery-void](/voids/imagery-void/), and the [aspect-perception void](/voids/aspect-perception-void/): a single void with multiple faces whose informativeness lies in their seam. The apex's sub-typology classifies this void's seam-relationship as **reflexive**—the seam is constituted by self-application, with the metalanguage in which any face is stated itself subject to the indeterminacy the faces describe. Vagueness-void is currently the only exemplar of the still-candidate reflexive type; the [suspension-void](/voids/suspension-void/)'s verification face is reflexive at one face only, not across the whole seam. Each face alone is a recognised problem in the literature; the analytical claim, argued in §"The Seam" below, is their seam: each face's bargain is struck in vague terms the others share, so the faces constrain the theories without refuting them.
 
-What makes the three faces one void rather than three adjacent problems is that the higher-order face is the *same* vagueness applied reflexively. The third-personal Sorites face concerns *C*-judgements about the world; the first-personal introspective face concerns *C*-judgements consciousness makes about its own states; the higher-order face concerns the predicate "borderline" used to describe either. One vocabulary is deployed at three targets, and the metalanguage in which "borderline" is fixed is drawn from the very repertoire whose object-level applications are vague. So the third face shows that the resources a mind would use to bound the first two faces—to say which precisifications are "admissible," which traces are "borderline," which orders are "fixed"—are themselves first-order-vague terms. The unification is structural: removing the higher-order face would leave the other two dissolvable by a sufficiently sharp metalanguage, and that face is precisely the demonstration that no such metalanguage is available from inside.
+What makes the three faces one void rather than three adjacent problems is that the higher-order face is the *same* vagueness applied reflexively. The third-personal Sorites face concerns *C*-judgements about the world; the first-personal introspective face concerns *C*-judgements consciousness makes about its own states; the higher-order face concerns the predicate "borderline" used to describe either. One vocabulary is deployed at three targets, and the metalanguage in which "borderline" is fixed is drawn from the very repertoire whose object-level applications are vague. So the third face shows that the resources a mind would use to bound the first two faces—to say which precisifications are "admissible," which traces are "borderline," which orders are "fixed"—are themselves first-order-vague terms. The unification is structural: without the higher-order face, sharply marking which cases are borderline would bound the other two, and that face holds that where the borderline zone starts and ends is itself inaccessible from inside.
 
 ### The Sorites Face (Unexplorable, with Occluded traces)
 
 For almost any concept *C*, there is an incremental series along which *C* neither sharply applies nor sharply fails. One grain is not a heap; adding one grain to a non-heap does not yield a heap; therefore no number of grains makes a heap. The argument is formally valid in classical logic, so rejecting its conclusion requires rejecting a premise—conceding some cut-off without locating it—or modifying the logic. Either move is costly.
 
-Williamson's epistemic theory ([Williamson 1994](#references)) preserves classical logic by accepting that vague terms have sharp boundaries fixed, unknowably, by patterns of usage. The position survives because of his **margin-for-error principle**: if a subject knows *p*, then in all situations similar enough to the subject's actual situation, *p* is still true. Any belief sharp enough to identify the cut-off of "tall" would fail this constraint—the cut-offs of vague predicates are unknowable in principle, not merely in practice. Williamson predicts this unknowability and treats it as a feature of the view, not a cost; the present article therefore engages epistemicism on its commitment to *determinate* cut-offs (the higher-order face below) rather than on its acceptance that the cut-offs are inaccessible.
+Williamson's epistemic theory ([Williamson 1994](#references)) preserves classical logic by accepting that vague terms have sharp boundaries fixed, unknowably, by patterns of usage. The position survives because of his **margin-for-error principle**: if a subject knows *p*, then in all situations similar enough to the subject's actual situation, *p* is still true. Any belief sharp enough to identify the cut-off of "tall" would fail this constraint—the cut-offs of vague predicates are unknowable in principle, not merely in practice. Williamson predicts this unknowability and treats it as a feature of the view, not a cost.
 
 Supervaluationism, fuzzy logic, contextualism, and intuitionism each reject sharp cut-offs but inherit revenge problems. Supervaluationism ([Cobreros & Tranchini 2019](#references)) preserves classical consequence by treating a sentence as true iff true under all admissible precisifications—but which precisifications count as "admissible" is itself vague. Bobzien's 2024 modal "generic solution" is compatible with several theories, showing the Sorites is *technically* dissolvable while leaving the underlying metaphysics underdetermined. No theory dissolves the void without paying somewhere.
 
