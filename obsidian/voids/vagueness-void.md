@@ -4,7 +4,7 @@ description: "Human+AI exploration of why almost every concept consciousness use
 created: 2026-04-30
 modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-25T09:53:23+00:00
+ai_modified: 2026-12-25T10:07:55+00:00
 last_deep_review: 2026-12-18T01:47:21+00:00
 draft: false
 topics:
@@ -73,7 +73,7 @@ The Sorites face is primarily *Unexplorable* in the sense the [[three-kinds-of-v
 
 ### The Introspective Face (Occluded)
 
-Vagueness extends inward to the concepts consciousness uses to categorise its own states. Asking "is this still anger or now resentment?" admits no determinate answer, and the asking does not reliably produce one. Penguins are atypical but full birds; tomatoes are borderline fruit, and at borders people contradict each other and, retested, themselves (reported in [[#references|Hampton 2007]]). Cognitive vagueness is robust and not eliminable by stipulation.
+Vagueness extends inward to the concepts consciousness uses to categorise its own states. Asking "is this still anger or now resentment?" admits no determinate answer, and the asking does not reliably produce one. Penguins are atypical but full birds; tomatoes are borderline fruit, and at borders people contradict each other and, retested, themselves (reported in [[#references|Hampton 2007]]). Cognitive vagueness is robust in ordinary use.
 
 The face goes deeper than category extension. Phenomenal concepts themselves may be vague. Papineau argues they are, though over which property they pick out rather than where a continuum divides; Antony argues the argument fails; Simon argues "phenomenally conscious" admits no borderline cases; Schwitzgebel argues it does. Schwitzgebel's quadrilemma—nothing is conscious; everything is conscious; sharp boundary; consciousness is vague—defends the fourth horn, holding that a borderline conscious state is one for which it is neither determinately like-something nor determinately not to undergo it. Whether the void here is real or merely conceptual is itself within the void.
 
@@ -91,7 +91,7 @@ This face is meta: it concerns the metalanguage in which the other faces are sta
 
 ## The Seam
 
-None of the three faces alone establishes the void. The Sorites face alone admits dissolution by epistemicism's unknowable cut-offs, supervaluationism's admissible precisifications, or fuzzy logic's graded truth-values—a logician's bargain. The introspective face alone yields to sharper operationalisation, finer-grained typicality data, or stipulative refinement of psychiatric kinds—a psychologist's bargain. The higher-order face alone concerns only the metalanguage in which the others are stated. Taken together, the faces constrain these bargains without refuting them: each standard theory must pay somewhere or re-describe the void in its own terms. Epistemicism re-describes it. The view, as set out above, predicts unknowable cut-offs at every order, so a bivalent epistemicist can accept the whole higher-order face and keep bivalence; the faces add at most that the cut-off usage fixes stays inaccessible from inside at every order, which is the void restated in the epistemicist's vocabulary. Supervaluationism pays in evidence. Whatever fixes admissibility, for inward concepts the evidence about which sharpenings are admissible runs through the very first-person reports in question, and where asking shifts the state, a further report describes a later state. That limits what can be known about the admissible range and leaves supertruth untouched. Both theories survive as accounts of the void. The faces are logically severable—an architecture could in principle have any one without the others, and the AI illustration in §"Approaches to the Edge" is a partial case—and that severability is what makes the human case's conjunction informative rather than tautological. What the reflexive seam argued in §"Three Faces, One Void" contributes is a common currency: each bargain is struck in the same vague metalanguage the higher-order face concerns.
+None of the three faces alone establishes the void. The Sorites face alone admits dissolution by epistemicism's unknowable cut-offs, supervaluationism's admissible precisifications, or fuzzy logic's graded truth-values—a logician's bargain. The introspective face alone yields to sharper operationalisation, finer-grained typicality data, stipulative refinement of psychiatric kinds, or continuous scales instead, which still need thresholds for action—a psychologist's bargain. The higher-order face alone concerns only the metalanguage in which the others are stated. Taken together, the faces constrain these bargains without refuting them: each standard theory must pay somewhere or re-describe the void in its own terms. Epistemicism re-describes it. The view, as set out above, predicts unknowable cut-offs at every order, so a bivalent epistemicist can accept the whole higher-order face and keep bivalence; the faces add at most that the cut-off usage fixes stays inaccessible from inside at every order, which is the void restated in the epistemicist's vocabulary. Supervaluationism pays in evidence. Whatever fixes admissibility, for inward concepts the evidence about which sharpenings are admissible runs through the very first-person reports in question, and where asking shifts the state, a further report describes a later state. That limits what can be known about the admissible range and leaves supertruth untouched. Both theories survive as accounts of the void. The faces are logically severable—an architecture could in principle have any one without the others, and the AI illustration in §"Approaches to the Edge" is a partial case—and that severability is what makes the human case's conjunction informative rather than tautological. What the reflexive seam argued in §"Three Faces, One Void" contributes is a common currency: each bargain is struck in the same vague metalanguage the higher-order face concerns.
 
 ## Phenomenology of the Edge
 
@@ -106,7 +106,7 @@ These patterns cannot themselves be sharpened into a determinate mark of borderl
 
 ## Approaches to the Edge
 
-Direct methods do not work by construction. Stipulating a cut-off does not eliminate vagueness; it fixes one tier of the hierarchy and produces a new vagueness one level up. Indirect methods do better:
+Direct methods settle cases for a purpose: a stipulated cut-off decides them, leaving open whether it fits the original concept. Indirect methods do better:
 
 - **Apophatic mapping** ([[apophatic-cartography]]): catalogue the cases that are clearly in, clearly out, and the residue that resists classification, treating the residue as structural data rather than as a target to be eliminated.
 - **Margin-for-error reasoning**: if Williamson's principles hold (they are debated), epistemicism yields a negative result: a knowable cut-off would have to meet conditions no actual cut-off satisfies.

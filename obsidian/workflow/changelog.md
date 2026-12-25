@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T09:53:40+00:00
+ai_modified: 2026-12-25T10:08:07+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 10:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/vagueness-void]]
+- **Original score**: not scored (three-locus stipulation task from outer review Gemini 2026-12-25 "Empirical Inaccuracies and Untested Frameworks", with ChatGPT 2026-12-25 on the same sentence; synthesis row 15; `curate.py review` not run)
+- **Changes**: (1) Approaches section: "Direct methods do not work by construction. Stipulating a cut-off does not eliminate vagueness; it fixes one tier of the hierarchy and produces a new vagueness one level up." → "Direct methods settle cases for a purpose: a stipulated cut-off decides them, leaving open whether it fits the original concept." The regress-of-orders wording is gone (the hierarchical picture is disputed); the new sentence agrees with the neighbouring bullet's "each sharp, though admissibility may be vague" and with the lede's two-picture neutrality. Bobzien 2024 p. 2623 was not quoted (optional; not opened this run). (2) Introspective section: "Cognitive vagueness is robust and not eliminable by stipulation." → "Cognitive vagueness is robust in ordinary use.", which is what the reported retest and disagreement findings support; the sentence is the page's own and the Hampton attribution on the preceding sentence is untouched. (3) Seam paragraph, introspective bargain clause only: added "or continuous scales instead, which still need thresholds for action" after "stipulative refinement of psychiatric kinds"; no source added. Engagement classification: none (no named-opponent reply edited). Length by `analyze_length`: 2,947 → 2,945 (voids hard gate 3,000). No References change.
+- **Published**: yes
 
 ## 2026-12-25 09:53 UTC - refine-draft
 - **Status**: Success
