@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Colour Incompatibility and the A Priori Structure of Colour Space: Wittgenstein's Colour-Exclusion Problem and Hering's Absent Reddish Green"
 created: 2026-10-31
-modified: 2026-10-31
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-10-31T13:31:57+00:00
+ai_modified: 2026-12-25T00:56:39+00:00
 draft: false
 description: "Hering, who named the opponent colours, denied red-green exclusion a logical ground and predicted a reddish green; Wittgenstein never let physiology ground it. Fold into the colour page's structure section."
 topics:
@@ -208,6 +208,8 @@ The Map's split survives on every reading. What moves is where the line runs, th
 - **Siblings**: `voids/palette-extension-void` (olo; "dissent is definitional", L66), where RC I §§13–14 is the earliest statement of the definitional dissent the void describes; `concepts/structuralism-about-phenomenal-character` (Aldé 2026 argues from unique hues, L88); `concepts/inverted-qualia` (Hardin's colour-space asymmetries, L76–L82); `topics/modal-structure-of-phenomenal-properties` (necessity and phenomenal properties; no colour-exclusion content).
 
 ## Recommended Fold {#fold}
+
+[Folded 2026-12-25 into topics/colour-ontology-and-the-secondary-quality-residue; adaptations: the draft was cut to fit a 3,975 ceiling (host had grown to 3,579) and recast to lay out three grounds, with the quality ground labelled the Map's reconstruction and the split said to survive on each as the Map's assessment; Hering "coined" became "named" (no secondary source opened today says coined; p. 110 shows the naming); Billock's quotation became a paraphrase keeping the equiluminance condition; Crane & Piantanida stays as the claim Hsieh & Tse revisited; the 1929 paper was re-verified but left out for length; the Wright clause was not added.]
 
 **Host**: `topics/colour-ontology-and-the-secondary-quality-residue`, 3,495 words by `analyze_length` at 13:07Z (re-measured 13:26Z: 3,495). The topics hard threshold is 4,000 (gate `>=`), so real headroom is 3,999 − 3,495 = 504. The open P3 on the "**The physicalist theory of experience.**" paragraph needs ~85, leaving **~419**.
 **Placement**: two new paragraphs at the **end of §structure**, immediately after L79's last sentence ("…the split the [[primary-secondary-quality-boundary]] page calls structure described against quality undergone."), and before `## Sound: The Same Question at a Second Modality {#sound}`. Locate by that string; it occurs once.

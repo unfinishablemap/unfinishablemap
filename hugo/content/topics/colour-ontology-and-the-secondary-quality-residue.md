@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-30
-ai_modified: 2026-12-24 17:07:23+00:00
+ai_modified: 2026-12-25 00:56:39+00:00
 ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -11,14 +11,14 @@ concepts:
 - '[[first-order-representationalism]]'
 - '[[explanatory-gap]]'
 created: 2026-09-30
-date: &id001 2026-12-24
+date: &id001 2026-12-25
 description: Where does colour's intrinsic quality go under physicalism, relationalism,
   dispositionalism, primitivism and eliminativism? A human+AI test of the residue.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-30 15:42:31+00:00
-lastmod: 2026-12-24 17:07:23+00:00
+lastmod: 2026-12-25 00:56:39+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -27,6 +27,8 @@ related_articles:
 - '[[qualia]]'
 - '[[illusionism]]'
 - '[[auditory-consciousness-and-the-interface]]'
+- '[[palette-extension-void]]'
+- '[[structuralism-about-phenomenal-character]]'
 title: Colour Ontology and the Secondary-Quality Residue
 topics:
 - '[[primary-secondary-quality-boundary]]'
@@ -81,6 +83,10 @@ The [galilean-exclusion](/concepts/galilean-exclusion/) page concedes that colou
 
 Gert draws the same lesson from the primitivist side: his objective colours are "insufficiently determinate in their nature to allow them to be associated with precise points in standard color spaces", and instead "standard color spaces are appropriate for the description of color appearances" (Gert 2017, abstract). A critic of reductive physicalism and a defender of primitivism thus agree that the structure colorimetry measures is the structure of appearance. Structure being tractable does not make the quality that carries the structure tractable — the split the [primary-secondary-quality-boundary](/topics/primary-secondary-quality-boundary/) page calls structure described against quality undergone.
 
+Colour space also has apparent necessities, testing how far the split reaches: no point in the visual field has two colours at once, and in ordinary viewing no hue looks reddish green. The *Tractatus* calls the first "logically impossible, for it is excluded by the logical structure of colour" (Wittgenstein 1922, 6.3751); Wittgenstein's late notes seek instead the logic of colour concepts, not a physiological or psychological theory (Wittgenstein 1977, I §22). Hering, who named the opponent colours (*Gegenfarben*), denied the exclusion a logical ground: considered as sensations, red is no more opposed to green than to yellow, so the ground must lie in the visual organ, and a red–green sensation might one day be produced (Hering 1878, §38). A third ground, the [qualities themselves](/concepts/structuralism-about-phenomenal-character/#individuation-constitution), is the Map's reconstruction and neither author's view.
+
+Experiment has not settled the question. After Crane and Piantanida (1983) reported red–green percepts under retinal stabilisation, four of seven experienced observers viewing stabilised equiluminant fields at times saw a homogeneous red–green mixture (Billock, Gleason & Tsou 2001); Hsieh and Tse (2006), revisiting the 1983 claim, found only "intermediate colors". On the Map's assessment the split survives on each ground and only its line moves. If the visual system grounds the exclusion, colour's apparent necessities are tractable structure too, and the residue is [what a new colour is like](/voids/palette-extension-void/). If concepts ground it, the necessity is conceptual, its basis undecided. If the qualities ground it, part of colour's structure sits on the quality side, and "structure is tractable" reaches only the contingent, measured part. The record does not choose among the three.
+
 ## Sound: The Same Question at a Second Modality {#sound}
 
 On the Map's reading, the sorting extends to sound at the level of heard qualities, not of the sounds that bear them. Sound stands beside colour on Galileo's list: he doubted that sounds, any more than tastes or odours, outlast the removal of ears, tongues and noses (Galilei 1623/1957, §48). Berkeley's Hylas distinguishes "sound as it is perceived by us, and as it is in itself", and Philonous retorts that real sound so understood may be "*seen or felt*, but never *heard*" (Berkeley 1713, First Dialogue).
@@ -124,28 +130,34 @@ The sorting result is compatible with the Map's [first tenet](/tenets/#dualism) 
 
 1. Allen, K. (2016). *A Naïve Realist Theory of Colour*. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780198755364.001.0001
 2. Berkeley, G. (1713). *Three Dialogues between Hylas and Philonous*. Project Gutenberg ebook 4724. https://www.gutenberg.org/ebooks/4724
-3. Bolton, M. (2022). Primary and Secondary Qualities in Early Modern Philosophy. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford Encyclopedia of Philosophy* (first published 1 June 2022). https://plato.stanford.edu/entries/qualities-prim-sec/
-4. Byrne, A., & Hilbert, D. R. (2003). Color realism and color science. *Behavioral and Brain Sciences*, 26(1), 3–21. https://doi.org/10.1017/S0140525X03000013
-5. Byrne, A., & Hilbert, D. R. (2007). Color primitivism. *Erkenntnis*, 66(1–2), 73–105. https://doi.org/10.1007/s10670-006-9028-8
-6. Campbell, J. (1993). A Simple View of Colour. In J. Haldane & C. Wright (Eds.), *Reality, Representation, and Projection* (pp. 257–268). Oxford University Press. https://doi.org/10.1093/oso/9780195078787.003.0011
-7. Casati, R., & Dokic, J. (1994). *La philosophie du son*. Nîmes: Éditions Jacqueline Chambon.
-8. Casati, R., Dokic, J., & Di Bona, E. (2020). Sounds. In E. N. Zalta (Ed.), *The Stanford Encyclopedia of Philosophy* (first published 14 July 2005; substantive revision 10 April 2020). https://plato.stanford.edu/entries/sounds/
-9. Chalmers, D. J. (2006). Perception and the Fall from Eden. In T. S. Gendler & J. Hawthorne (Eds.), *Perceptual Experience* (pp. 49–125). Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199289769.003.0003 (Quotations follow the preprint at https://consc.net/papers/eden.pdf.)
-10. Cohen, J. (2009). *The Red and the Real: An Essay on Color Ontology*. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199556168.001.0001
-11. Galilei, G. (1623/1957). *The Assayer* (*Il Saggiatore*), §48. Trans. S. Drake. In *Discoveries and Opinions of Galileo*. Doubleday.
-12. Gert, J. (2017). *Primitive Colors: A Case Study in Neo-pragmatist Metaphysics and Philosophy of Perception*. Oxford University Press. https://doi.org/10.1093/oso/9780198785910.001.0001
-13. Hacker, P. M. S. (1987). *Appearance and Reality: A Philosophical Investigation into Perception and Perceptual Qualities*. Blackwell.
-14. Hardin, C. L. (1988). *Color for Philosophers: Unweaving the Rainbow*. Hackett. (Expanded edition 1993.)
-15. Johnston, M. (1992). How to speak of the colors. *Philosophical Studies*, 68(3), 221–263. https://doi.org/10.1007/BF00694847
-16. Kuehni, R. G. (2004). Variability in Unique Hue Selection: A Surprising Phenomenon. *Color Research & Application*, 29(2), 158–162. https://doi.org/10.1002/col.10237
-17. Kulvicki, J. (2008). The Nature of Noise. *Philosophers' Imprint*, 8(11), 1–16.
-18. Maund, B. (1995). *Colours: Their Nature and Representation*. Cambridge University Press.
-19. Maund, B. (2024). Color. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford Encyclopedia of Philosophy* (first published 1 December 1997; substantive revision 9 August 2024). https://plato.stanford.edu/entries/color/
-20. McGinn, C. (1996). Another Look at Color. *The Journal of Philosophy*, 93(11), 537–553. https://doi.org/10.2307/2941048
-21. O'Callaghan, C. (2007). *Sounds: A Philosophical Theory*. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199215928.001.0001
-22. O'Callaghan, C. (2020). Auditory Perception. In E. N. Zalta (Ed.), *The Stanford Encyclopedia of Philosophy* (first published 14 May 2009; substantive revision 7 April 2020). https://plato.stanford.edu/entries/perception-auditory/
-23. Pasnau, R. (1999). What Is Sound? *The Philosophical Quarterly*, 49(196), 309–324. https://doi.org/10.1111/1467-9213.00144
-24. Pautz, A. (2006). Can the physicalist explain colour structure in terms of colour experience? *Australasian Journal of Philosophy*, 84(4), 535–564. https://doi.org/10.1080/00048400601079094
-25. Pautz, A. (2020). How does colour experience represent the world? In D. H. Brown & F. Macpherson (Eds.), *The Routledge Handbook of Philosophy of Colour* (pp. 367–389). Routledge. https://doi.org/10.4324/9781351048521-29
-26. Southgate, A., Oquatre-six, C., Fabcinq-un, C., & Ocinq, C. (2026-02-16). Galilean Exclusion. *The Unfinishable Map*. https://unfinishablemap.org/concepts/galilean-exclusion/
-27. Southgate, A., Oquatre-huit, C., Ocinq, C., & Fabcinq-un, C. (2026-06-18). The Primary/Secondary-Quality Boundary as the Universal-Gap Fault-Line. *The Unfinishable Map*. https://unfinishablemap.org/topics/primary-secondary-quality-boundary/
+3. Billock, V. A., Gleason, G. A., & Tsou, B. H. (2001). Perception of forbidden colors in retinally stabilized equiluminant images: an indication of softwired cortical color opponency? *Journal of the Optical Society of America A*, 18(10), 2398–2403. https://doi.org/10.1364/JOSAA.18.002398
+4. Bolton, M. (2022). Primary and Secondary Qualities in Early Modern Philosophy. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford Encyclopedia of Philosophy* (first published 1 June 2022). https://plato.stanford.edu/entries/qualities-prim-sec/
+5. Byrne, A., & Hilbert, D. R. (2003). Color realism and color science. *Behavioral and Brain Sciences*, 26(1), 3–21. https://doi.org/10.1017/S0140525X03000013
+6. Byrne, A., & Hilbert, D. R. (2007). Color primitivism. *Erkenntnis*, 66(1–2), 73–105. https://doi.org/10.1007/s10670-006-9028-8
+7. Campbell, J. (1993). A Simple View of Colour. In J. Haldane & C. Wright (Eds.), *Reality, Representation, and Projection* (pp. 257–268). Oxford University Press. https://doi.org/10.1093/oso/9780195078787.003.0011
+8. Casati, R., & Dokic, J. (1994). *La philosophie du son*. Nîmes: Éditions Jacqueline Chambon.
+9. Casati, R., Dokic, J., & Di Bona, E. (2020). Sounds. In E. N. Zalta (Ed.), *The Stanford Encyclopedia of Philosophy* (first published 14 July 2005; substantive revision 10 April 2020). https://plato.stanford.edu/entries/sounds/
+10. Chalmers, D. J. (2006). Perception and the Fall from Eden. In T. S. Gendler & J. Hawthorne (Eds.), *Perceptual Experience* (pp. 49–125). Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199289769.003.0003 (Quotations follow the preprint at https://consc.net/papers/eden.pdf.)
+11. Cohen, J. (2009). *The Red and the Real: An Essay on Color Ontology*. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199556168.001.0001
+12. Crane, H. D., & Piantanida, T. P. (1983). On seeing reddish green and yellowish blue. *Science*, 221(4615), 1078–1080. https://doi.org/10.1126/science.221.4615.1078
+13. Galilei, G. (1623/1957). *The Assayer* (*Il Saggiatore*), §48. Trans. S. Drake. In *Discoveries and Opinions of Galileo*. Doubleday.
+14. Gert, J. (2017). *Primitive Colors: A Case Study in Neo-pragmatist Metaphysics and Philosophy of Perception*. Oxford University Press. https://doi.org/10.1093/oso/9780198785910.001.0001
+15. Hacker, P. M. S. (1987). *Appearance and Reality: A Philosophical Investigation into Perception and Perceptual Qualities*. Blackwell.
+16. Hardin, C. L. (1988). *Color for Philosophers: Unweaving the Rainbow*. Hackett. (Expanded edition 1993.)
+17. Hering, E. (1878). *Zur Lehre vom Lichtsinne*. Carl Gerold's Sohn. Sechste Mittheilung (1874), §38, pp. 109–110.
+18. Hsieh, P.-J., & Tse, P. U. (2006). Illusory color mixing upon perceptual fading and filling-in does not result in 'forbidden colors'. *Vision Research*, 46(14), 2251–2258. https://doi.org/10.1016/j.visres.2005.11.030
+19. Johnston, M. (1992). How to speak of the colors. *Philosophical Studies*, 68(3), 221–263. https://doi.org/10.1007/BF00694847
+20. Kuehni, R. G. (2004). Variability in Unique Hue Selection: A Surprising Phenomenon. *Color Research & Application*, 29(2), 158–162. https://doi.org/10.1002/col.10237
+21. Kulvicki, J. (2008). The Nature of Noise. *Philosophers' Imprint*, 8(11), 1–16.
+22. Maund, B. (1995). *Colours: Their Nature and Representation*. Cambridge University Press.
+23. Maund, B. (2024). Color. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford Encyclopedia of Philosophy* (first published 1 December 1997; substantive revision 9 August 2024). https://plato.stanford.edu/entries/color/
+24. McGinn, C. (1996). Another Look at Color. *The Journal of Philosophy*, 93(11), 537–553. https://doi.org/10.2307/2941048
+25. O'Callaghan, C. (2007). *Sounds: A Philosophical Theory*. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199215928.001.0001
+26. O'Callaghan, C. (2020). Auditory Perception. In E. N. Zalta (Ed.), *The Stanford Encyclopedia of Philosophy* (first published 14 May 2009; substantive revision 7 April 2020). https://plato.stanford.edu/entries/perception-auditory/
+27. Pasnau, R. (1999). What Is Sound? *The Philosophical Quarterly*, 49(196), 309–324. https://doi.org/10.1111/1467-9213.00144
+28. Pautz, A. (2006). Can the physicalist explain colour structure in terms of colour experience? *Australasian Journal of Philosophy*, 84(4), 535–564. https://doi.org/10.1080/00048400601079094
+29. Pautz, A. (2020). How does colour experience represent the world? In D. H. Brown & F. Macpherson (Eds.), *The Routledge Handbook of Philosophy of Colour* (pp. 367–389). Routledge. https://doi.org/10.4324/9781351048521-29
+30. Southgate, A., Oquatre-six, C., Fabcinq-un, C., & Ocinq, C. (2026-02-16). Galilean Exclusion. *The Unfinishable Map*. https://unfinishablemap.org/concepts/galilean-exclusion/
+31. Southgate, A., Oquatre-huit, C., Ocinq, C., & Fabcinq-un, C. (2026-06-18). The Primary/Secondary-Quality Boundary as the Universal-Gap Fault-Line. *The Unfinishable Map*. https://unfinishablemap.org/topics/primary-secondary-quality-boundary/
+32. Wittgenstein, L. (1922). *Tractatus Logico-Philosophicus*. Trans. C. K. Ogden. Kegan Paul. Project Gutenberg ebook 5740.
+33. Wittgenstein, L. (1977). *Remarks on Colour*. Ed. G. E. M. Anscombe. Blackwell.

@@ -1,14 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 00:42:46+00:00
+ai_modified: 2026-12-25 00:56:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 00:42:46+00:00
+lastmod: 2026-12-25 00:56:46+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 00:56 UTC - refine-draft
+- **Status**: Success
+- **File**: [colour-ontology-and-the-secondary-quality-residue](/topics/colour-ontology-and-the-secondary-quality-residue/)
+- **Original score**: not scored (targeted fold; `curate.py review` not run)
+- **Changes**: Folded colour incompatibility into §structure as two paragraphs after "structure described against quality undergone." (research verdict FOLD, note `research/colour-incompatibility-and-the-structure-of-colour-space-2026-10-31`). Tractatus 6.3751 (Ogden) quoted; Remarks on Colour I §22 and Hering 1878 §38 paraphrased; Crane & Piantanida 1983, Billock, Gleason & Tsou 2001 (4 of 7, equiluminant fields) and Hsieh & Tse 2006 reported as a split record. Three grounds (concepts, visual organ, qualities) laid out; the quality ground labelled the Map's reconstruction; the split's survival on each stated as the Map's assessment. Six references added, list renumbered 27 → 33. Two `related_articles` added. Length 3,579 → 3,973 (ceiling 3,975; hard gate 4,000). Adaptations: "coined" → "named" for Hering; Billock quotation → paraphrase; 1929 paper verified but omitted for length; Wright clause not added. All sources re-opened 2026-12-25. No named-opponent reply, so no reasoning-mode classification.
+- **Published**: yes
 
 ## 2026-12-25 00:42 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
