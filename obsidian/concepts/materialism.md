@@ -2,9 +2,9 @@
 title: "Materialism"
 description: "Why physicalism fails to explain consciousness. The explanatory gap, knowledge argument, and zombie conceivability reveal irreducible phenomenal properties."
 created: 2026-01-14
-modified: 2026-11-18
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-11-18T21:22:21+00:00
+ai_modified: 2026-12-25T18:09:35+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -229,5 +229,5 @@ None currently obtains, and each faces significant challenges. Materialism remai
 1. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 1. Nagel, T. (1974). "What Is It Like to Be a Bat?" *Philosophical Review*, 83, 435-450.
 1. Saunders, S., Barrett, J., Kent, A., & Wallace, D. (Eds.). (2010). *Many Worlds?: Everett, Quantum Theory, and Reality*. Oxford University Press.
-1. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis, and the Misrepresentation of Humanity*. Acumen.
+1. Tallis, R. (2024). "The Illusion of Illusionism." *Philosophy Now*, 161.
 1. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.

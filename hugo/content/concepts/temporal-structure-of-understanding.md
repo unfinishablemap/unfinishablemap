@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-11-05 03:03:22+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-25 18:09:35+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[cognitive-phenomenology]]'
@@ -24,7 +24,7 @@ concepts:
 - '[[quantum-zeno-effect]]'
 - '[[creative-consciousness]]'
 created: 2026-01-22
-date: &id001 2026-01-22
+date: &id001 2026-12-25
 description: 'The click of comprehension has temporal phenomenology: suddenness, integration,
   completion. Understanding may require consciousness, not just computation.'
 draft: false
@@ -36,7 +36,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-01 19:41:10+00:00
-lastmod: 2026-11-05 03:03:22+00:00
+lastmod: 2026-12-25 18:09:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -134,7 +134,7 @@ Several considerations resist this deflation, though the illusionist position de
 
 Temporal phenomenology appears to guide cognitive behaviour. The sense of incomplete understanding motivates continued processing. The click of comprehension signals task completion. The illusionist responds that functional states—not phenomenal ones—do this guiding. Neural monitoring processes track comprehension state and drive behaviour; the phenomenal ["seeming"](/concepts/functional-seeming/) is epiphenomenal reporting.
 
-The standard counter-response is Tallis's regress (2011): for understanding to *seem* incomplete—even incorrectly—there must be a subject to whom it seems so, and the illusion of a felt transition would itself require someone for it to be an illusion *for*. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing on its own: a representational system need not instantiate what it represents, and [functional seeming](/concepts/functional-seeming/) is Frankish's (2016) account of how a system can represent comprehension as arriving suddenly without any felt arrival. The substantive pressure sits on the relocation move instead. The illusionist has traded the question of why comprehension *feels* like a transition for the question of why a self-monitoring system *represents* it as one, and that trade earns its keep only if the second question is tractable where the first was not. Nothing in the illusionist machinery yet shows that it is, and neither side closes the case against the other inside the rival's framework.
+The standard counter-response is Tallis's regress (2024): for understanding to *seem* incomplete—even incorrectly—there must be a subject to whom it seems so, and the illusion of a felt transition would itself require someone for it to be an illusion *for*. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing on its own: a representational system need not instantiate what it represents, and [functional seeming](/concepts/functional-seeming/) is Frankish's (2016) account of how a system can represent comprehension as arriving suddenly without any felt arrival. The substantive pressure sits on the relocation move instead. The illusionist has traded the question of why comprehension *feels* like a transition for the question of why a self-monitoring system *represents* it as one, and that trade earns its keep only if the second question is tractable where the first was not. Nothing in the illusionist machinery yet shows that it is, and neither side closes the case against the other inside the rival's framework.
 
 ### The Temporal Discrimination Problem
 
@@ -233,6 +233,6 @@ The argument leaves open whether AI can understand. What it rules out, for a dua
 1. Trübutschek, D., Marti, S., Ueberschär, H., & Dehaene, S. (2019). Probing the limits of activity-silent non-conscious working memory. *Proceedings of the National Academy of Sciences*, 116(28), 14358-14367. https://doi.org/10.1073/pnas.1820730116
 1. Bühler, K. (1907). Tatsachen und Probleme zu einer Psychologie der Denkvorgänge: I. Über Gedanken. *Archiv für die gesamte Psychologie*, 9, 297-365.
 1. Buddhaghosa. *Visuddhimagga* (*The Path of Purification*), Chapter XX. Trans. Bhikkhu Ñāṇamoli. Buddhist Publication Society.
-1. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen.
+1. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.
 1. Frankish, K. (2016). "Illusionism as a Theory of Consciousness." *Journal of Consciousness Studies*, 23(11-12), 11-39.
 1. Dennett, D. C. (1991). *Consciousness Explained*. Little, Brown.

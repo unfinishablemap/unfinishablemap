@@ -1,9 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T17:38:46+00:00
+ai_modified: 2026-12-25T18:09:58+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 18:09 UTC - refine-draft
+- **Status**: Success (one page declined, listed below)
+- **Files**: [[attention-and-the-consciousness-interface]], [[consciousness-in-simple-organisms]], [[eastern-philosophy-consciousness]], [[purpose-and-alignment]], [[epistemic-advantages-of-dualism]], [[phenomenology-of-intellectual-life]], [[haecceity]], [[mind-matter-interface]], [[substrate-independence]], [[temporal-structure-of-understanding]], [[witness-consciousness]], [[phenomenology-of-choice-and-volition]], [[phenomenal-concepts-strategy]], [[materialism]]
+- **Original score**: not scored (bibliographic repoint only)
+- **Source**: Tallis, R. (2024), "The Illusion of Illusionism", *Philosophy Now* 161, re-fetched from the publisher page today (HTTP 200, about 2,190 words). Counts in the stripped text: "all illusions presuppose experience" 1; "Presentation is a relationship between an entity (an object, an event, or a process), and a subject conscious of that entity" 1; "Issue 161" 1; "Tallis in Wonderland" 1; "Aping Mankind" 0; "regress" 0. The page carries `datePublished` 2024-04-08 and the copyright line "Raymond Tallis 2024". It shows no page range and no "April/May 2024" string, so new entries carry neither.
+- **Changes** (attribution and reference only; no quotation marks added or altered; no argument reworded):
+  - `topics/attention-and-the-consciousness-interface`: reference 23 issue 159 → 161 (0 words; 4,517 before and after).
+  - Inline date 2011 → 2024, 0 words each: `topics/consciousness-in-simple-organisms` ("Tallis's objection (2024)"), `concepts/substrate-independence` and `concepts/witness-consciousness` ("Tallis's regress (2024)"). All three already listed the 2024 article; their *Aping Mankind* entries are now uncited in the body and were left in place.
+  - Inline date 2011 → 2024 plus the *Aping Mankind* entry replaced by the 2024 entry: `topics/eastern-philosophy-consciousness` (−3), `concepts/haecceity` (−3), `concepts/temporal-structure-of-understanding` (−3).
+  - `topics/purpose-and-alignment`: "The standard reply is Tallis's regress (2011)—" → "The standard reply is a regress, pressed by Tallis (2024)—" and reference 5 replaced (net 0 by `analyze_length`, 3,418; ceiling was +10). The 2026-08-03 regress rewrite is otherwise untouched.
+  - `concepts/mind-matter-interface`: "the standard reply, Tallis's regress (2011)—" → "the standard reply, a regress pressed by Tallis (2024)—" (+3; 2,681 of 3,500). 2024 entry already present.
+  - `topics/phenomenology-of-intellectual-life` and `concepts/phenomenology-of-choice-and-volition`: "(2024)" added after Tallis's name and the *Aping Mankind* entry replaced (−3, −2).
+  - Reference only, *Aping Mankind* → 2024 article: `topics/epistemic-advantages-of-dualism` (−3), `concepts/phenomenal-concepts-strategy` (−3; its Tallis sentence belongs to the open 2026-12-19 bare-regress P3 and was not touched), `concepts/materialism` (−3; the body states "all illusions presuppose experience" without naming Tallis).
+- **Declined**: `concepts/philosophical-zombies` still pairs the illusions-presuppose-experience sentence with "Raymond Tallis, *Aping Mankind* (2011)". The page is at 3,497 of 3,500 and the shortest entry in its reference style costs +2, above the net ≤ 0 limit for pages within 20 words of the gate.
+- **Left as they are**: `concepts/attention-schema-theory` (credits the presentation argument to *Aping Mankind* by name), `concepts/implicit-memory` (a different Tallis argument, on introspection), `concepts/parfit-reductionism` and `concepts/semantic-memory` (already cite both works). Six concept pages list *Aping Mankind* without naming Tallis in the body: episodic-memory, introspection, knowledge-argument, moral-responsibility, neurophenomenology-and-contemplative-neuroscience, prospective-memory.
+- **Engagement classification**: none changed; no reply to a named opponent was reworded.
+- **Published**: yes
 
 ## 2026-12-25 17:51 UTC - refine-draft
 - **Status**: Success

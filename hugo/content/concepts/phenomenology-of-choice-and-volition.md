@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-11-26 16:37:53+00:00
+ai_modified: 2026-12-25 18:09:35+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -30,7 +30,7 @@ concepts:
 - '[[phenomenology]]'
 - '[[trilemma-of-selection]]'
 created: 2026-01-22
-date: &id001 2026-11-26
+date: &id001 2026-12-25
 description: 'The experiential arc from deliberation through decision to volitional
   execution: felt weight of options, moment of resolution, initiation, sustained control,
   effort, and veto—each phase providing irreducible evidence for conscious causal
@@ -39,7 +39,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-21 16:05:00+00:00
-lastmod: 2026-11-26 16:37:53+00:00
+lastmod: 2026-12-25 18:09:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -147,7 +147,7 @@ Meditation practice refines phenomenological discrimination. Advanced meditators
 
 ### What the Illusion Thesis Still Owes
 
-If phenomenology is illusory, what is the *seeming* of effort? Tallis argues that illusions presuppose experience, but a system can represent itself as phenomenally conscious without instantiating what it represents, and the Map's [illusionism article](/concepts/illusionism/#the-infinite-regress-problem) grants that the bare regress proves nothing. What remains is the illusion problem: why a misrepresentation of effort would be so compelling and so hard to dislodge. Pressing that debt relies on how vividly effort presents itself, which a physicalist can grant, so the Map's disagreement with illusionism sits at its first tenet rather than in this phenomenology.
+If phenomenology is illusory, what is the *seeming* of effort? Tallis (2024) argues that illusions presuppose experience, but a system can represent itself as phenomenally conscious without instantiating what it represents, and the Map's [illusionism article](/concepts/illusionism/#the-infinite-regress-problem) grants that the bare regress proves nothing. What remains is the illusion problem: why a misrepresentation of effort would be so compelling and so hard to dislodge. Pressing that debt relies on how vividly effort presents itself, which a physicalist can grant, so the Map's disagreement with illusionism sits at its first tenet rather than in this phenomenology.
 
 Wegner's thesis is narrower. He grants the experience of willing and explains it: it "arises from interpreting one's thought as the cause of the act" (Wegner & Wheatley 1999), so what he denies is its authority about causes. His evidence comes from cases where that interpretation goes wrong — automatisms, hypnosis — which involve *initiation* phenomenology and say little about sustained control, effort gradients, or veto. An illusionist can cover those with one self-model reading the brain's own control signals rather than four independent illusions, and felt effort is not precisely calibrated to demand: it can vanish while executive control stays intact ([mental effort](/concepts/mental-effort/#calibration)).
 
@@ -209,7 +209,7 @@ The framework would face serious difficulty if: (1) trained introspectors report
 1. Schultze-Kraft, M., Birman, D., Rusconi, M., Allefeld, C., Görgen, K., Dähne, S., Blankertz, B., & Haynes, J.-D. (2016). The point of no return in vetoing self-initiated movements. *PNAS*, 113(4), 1080–1085.
 1. Schurger, A., Sitt, J. D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *Proceedings of the National Academy of Sciences*, 109(42), E2904–E2913.
 1. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
-1. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen.
+1. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.
 1. Thura, D., & Cisek, P. (2014). Deliberation and commitment in the premotor and primary motor cortex during dynamic decision making. *Neuron*, 81(6), 1401-1416.
 1. Wegner, D. M., & Wheatley, T. (1999). Apparent mental causation: Sources of the experience of will. *American Psychologist*, 54(7), 480–492.
 1. Wegner, D. M. (2002). *The Illusion of Conscious Will*. MIT Press.

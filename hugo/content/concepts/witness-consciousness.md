@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-24 18:24:07+00:00
+ai_modified: 2026-12-25 18:09:35+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -20,14 +20,14 @@ concepts:
 - '[[haecceity]]'
 - '[[mysterianism]]'
 created: 2026-01-18
-date: &id001 2026-12-24
+date: &id001 2026-12-25
 description: Awareness that observes mental contents without identifying with them.
   The witness cannot become an object, revealing the subject-object structure of experience.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-12 14:04:40+00:00
-lastmod: 2026-12-24 18:24:07+00:00
+lastmod: 2026-12-25 18:09:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -146,7 +146,7 @@ On the Map's reading, the witness points to what [Dualism](/tenets/#dualism) ass
 
 [Illusionists](/concepts/illusionism/) can accommodate the *reports* of witness consciousness—the brain could generate such reports through functional processes without "real" witnessing occurring. Attention schema theory explains why we *believe* we're witnessing.
 
-**The Map's response**: The standard reply is Tallis's regress (2011)—for something to *seem* a certain way, there must be a subject to whom it seems that way, so the illusion of consciousness requires consciousness to be an illusion *for*. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([functional seeming](/concepts/functional-seeming/) is Frankish's account of how).
+**The Map's response**: The standard reply is Tallis's regress (2024)—for something to *seem* a certain way, there must be a subject to whom it seems that way, so the illusion of consciousness requires consciousness to be an illusion *for*. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([functional seeming](/concepts/functional-seeming/) is Frankish's account of how).
 
 More directly: traditions report that practice deepens the witness's clarity while revealing its *contents* as transient, so on their testimony the illusion attaches to what is witnessed, not to the witnessing itself. An illusionist need not predict otherwise—a trained self-model can grow more stable—and the beautiful-loop account above predicts exactly this pattern, so the testimony is consonant with the Map's reading rather than evidence against its rivals.
 

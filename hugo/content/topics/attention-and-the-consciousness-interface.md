@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-23 00:22:54+00:00
+ai_modified: 2026-12-25 18:09:35+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -32,7 +32,7 @@ concepts:
 - '[[qualia]]'
 - '[[witness-consciousness]]'
 created: 2026-02-01
-date: &id001 2026-05-19
+date: &id001 2026-12-25
 description: 'A comprehensive treatment of attention as consciousness''s interface
   with the brain: the unified attention-motor selection mechanism, dissociation evidence,
   clinical cases across ADHD, neglect, Balint syndrome, extinction, and an honest
@@ -41,7 +41,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-09 15:37:21+00:00
-lastmod: 2026-12-23 00:22:54+00:00
+lastmod: 2026-12-25 18:09:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -244,7 +244,7 @@ The convergence argument identifies *where* consciousness might influence brain 
 
 22. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 
-23. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 159.
+23. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.
 
 24. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61, 4194-4206.
 

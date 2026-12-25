@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-11-15 09:20:53+00:00
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-25 18:09:35+00:00
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
 - /concepts/process-haecceitism/
@@ -22,14 +22,14 @@ concepts:
 - '[[process-philosophy]]'
 - '[[parfit-reductionism]]'
 created: 2026-01-16
-date: &id001 2026-10-23
+date: &id001 2026-12-25
 description: The quality of being this particular conscious subject. Pattern-based
   theories cannot capture what makes you you rather than a qualitative duplicate.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 06:04:17+00:00
-lastmod: 2026-11-15 09:20:53+00:00
+lastmod: 2026-12-25 18:09:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -163,7 +163,7 @@ Contemplative reports are at most consistent with this: meditators who deconstru
 
 [Illusionists](/concepts/illusionism/) argue that phenomenal consciousness *as traditionally conceived* is an illusion. If so, haecceity about conscious subjects is haecceity about a fiction.
 
-**Response**: The standard reply is Tallis's regress (2011)—for something to *seem* a certain way, there must be a subject to whom it seems that way, so the illusion of consciousness requires consciousness to be an illusion *for*. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([functional seeming](/concepts/functional-seeming/) is Frankish's account of how). The substantive pressure sits on the relocation move instead—the illusionist has traded the question of why there is a fact about being *this* subject for the question of why a self-model *seems* to deliver one, and that trade earns its keep only if the second question is tractable where the first was not. Nothing in the illusionist machinery yet shows that it is, and neither side closes the case against the other inside the rival's framework. What survives independently of the regress is narrower: the illusionist arguing against haecceity performatively assumes their own indexical identity—*this* illusionist makes *this* argument, expecting *you* to be convinced.
+**Response**: The standard reply is Tallis's regress (2024)—for something to *seem* a certain way, there must be a subject to whom it seems that way, so the illusion of consciousness requires consciousness to be an illusion *for*. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([functional seeming](/concepts/functional-seeming/) is Frankish's account of how). The substantive pressure sits on the relocation move instead—the illusionist has traded the question of why there is a fact about being *this* subject for the question of why a self-model *seems* to deliver one, and that trade earns its keep only if the second question is tractable where the first was not. Nothing in the illusionist machinery yet shows that it is, and neither side closes the case against the other inside the rival's framework. What survives independently of the regress is narrower: the illusionist arguing against haecceity performatively assumes their own indexical identity—*this* illusionist makes *this* argument, expecting *you* to be convinced.
 
 ### Objections Specific to Process Haecceitism
 
@@ -220,6 +220,6 @@ Process haecceitism refines part of what the Map presupposes: personal identity 
 1. Rhys Davids, T. W. (trans.) (1890). *The Questions of King Milinda*, Part I. Sacred Books of the East 35. Clarendon Press.
 1. Scotus, J. D. *Ordinatio* II, d.3. (c. 1300).
 1. Stepien, R. K. (2021). "Substantialism, Essentialism, Emptiness: Buddhist Critiques of Ontology." *Journal of Indian Philosophy*, 49, 871-893.
-1. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen.
+1. Tallis, R. (2024). "The Illusion of Illusionism." *Philosophy Now*, 161.
 1. Wallace, D. (2012). *The Emergent Multiverse: Quantum Theory according to the Everett Interpretation*. Oxford University Press.
 1. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.

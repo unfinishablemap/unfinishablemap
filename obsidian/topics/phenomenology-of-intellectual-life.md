@@ -2,9 +2,9 @@
 title: "The Phenomenology of Intellectual Life"
 description: "Intellectual life has irreducible phenomenal character: the work of inference, the click of comprehension, five modes of meaning, and the felt texture of knowing."
 created: 2026-01-22
-modified: 2026-12-24
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-12-24T07:54:25+00:00
+ai_modified: 2026-12-25T18:09:35+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -187,7 +187,7 @@ If intellectual phenomenology were epiphenomenal — causally inert decoration o
 
 The functionalist argues that "felt difference" just is the difference in functional architecture. David Pitt (2004) argues this does not exhaust the phenomenal character. His minimal pairs are centre-embedded and garden-path sentences — "The boy the man the girl saw chased fled" — read first without and then with understanding: the orthography is unchanged and the experience changes. Two further cases are the Map's extension rather than Pitt's: hearing "bank" as financial institution versus riverbank produces distinct phenomenal states from identical sensory input, and the click of comprehension survives in people who report no visual imagery. The difference is structural, not sensory. Deflationary replies (Prinz, and Carruthers and Veillet, both in Bayne & Montague 2011) reduce the alleged proprietary phenomenology to quasi-sensory vehicles plus functional role; the Map finds the proprietary reading more plausible because the ambiguity and recursion cases hold phonology fixed while comprehension varies, and the structural phenomenology of inferential necessity does not resemble any sensory or motor profile.
 
-[[illusionism|Illusionists]] argue that understanding's phenomenology is introspective illusion. This faces a regress: for understanding to quasi-*seem* a certain way, something must register the quasi-seeming. The chain terminates only when something genuinely seems some way to something. Raymond Tallis sharpens the point: illusions presuppose experience. And careful [[introspection]] intensifies rather than dissolves the phenomenology — illusions dissolve under scrutiny; understanding's phenomenology elaborates.
+[[illusionism|Illusionists]] argue that understanding's phenomenology is introspective illusion. This faces a regress: for understanding to quasi-*seem* a certain way, something must register the quasi-seeming. The chain terminates only when something genuinely seems some way to something. Raymond Tallis (2024) sharpens the point: illusions presuppose experience. And careful [[introspection]] intensifies rather than dissolves the phenomenology — illusions dissolve under scrutiny; understanding's phenomenology elaborates.
 
 Those who report genuine insight apply it to novel cases, detect errors, and explain the content. If cognitive phenomenology were confabulation, this coupling would be coincidence; but the coupling alone would show tracking, not constitution, and [[phenomenal-constitution-thesis|PCT]] makes the further claim that the phenomenology partly constitutes the understanding.
 
@@ -271,4 +271,4 @@ None of these findings currently obtains in the strong form required.
 1. Schwitzgebel, E. (2011). *Perplexities of Consciousness*. MIT Press.
 1. Sosa, E. (2007). *A Virtue Epistemology*. Oxford University Press.
 1. Strawson, G. (1994). *Mental Reality*. MIT Press.
-1. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen Publishing.
+1. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.

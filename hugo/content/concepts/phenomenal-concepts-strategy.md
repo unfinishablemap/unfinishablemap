@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-11-02 15:08:22+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-25 18:09:35+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
 - /topics/phenomenal-concepts-as-materialist-response/
@@ -19,7 +19,7 @@ concepts:
 - '[[haecceity]]'
 - '[[decoherence]]'
 created: 2026-01-15
-date: &id001 2026-10-15
+date: &id001 2026-12-25
 description: 'Physicalism''s best response to the explanatory gap: the puzzle is in
   our concepts, not reality. Chalmers''s master argument exposes a dilemma PCS has
   not stably escaped.'
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 23:11:05+00:00
-lastmod: 2026-11-02 15:08:22+00:00
+lastmod: 2026-12-25 18:09:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -228,5 +228,5 @@ Several findings would strengthen PCS and weaken the dualist interpretation:
 - Sasaki, K. (2025). "The Phenomenal Concept Strategy and the Master Argument." *Kagaku Tetsugaku (Philosophy of Science)*, 58(1).
 - Lewis, D. (1988). "What Experience Teaches." *Proceedings of the Russellian Society*.
 - Nemirow, L. (1990). "Physicalism and the Cognitive Role of Acquaintance."
-- Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen.
+- Tallis, R. (2024). "The Illusion of Illusionism." *Philosophy Now*, 161.
 - Whitehead, A. N. (1929). *Process and Reality*. Macmillan.

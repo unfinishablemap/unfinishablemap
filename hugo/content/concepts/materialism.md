@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-18 21:22:21+00:00
+ai_modified: 2026-12-25 18:09:35+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -22,14 +22,14 @@ concepts:
 - '[[phenomenology]]'
 - '[[eliminative-materialism]]'
 created: 2026-01-14
-date: &id001 2026-11-18
+date: &id001 2026-12-25
 description: Why physicalism fails to explain consciousness. The explanatory gap,
   knowledge argument, and zombie conceivability reveal irreducible phenomenal properties.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-10 19:37:59+00:00
-lastmod: 2026-11-18 21:22:21+00:00
+lastmod: 2026-12-25 18:09:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -232,5 +232,5 @@ None currently obtains, and each faces significant challenges. Materialism remai
 1. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 1. Nagel, T. (1974). "What Is It Like to Be a Bat?" *Philosophical Review*, 83, 435-450.
 1. Saunders, S., Barrett, J., Kent, A., & Wallace, D. (Eds.). (2010). *Many Worlds?: Everett, Quantum Theory, and Reality*. Oxford University Press.
-1. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis, and the Misrepresentation of Humanity*. Acumen.
+1. Tallis, R. (2024). "The Illusion of Illusionism." *Philosophy Now*, 161.
 1. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.

@@ -2,9 +2,9 @@
 title: "Attention and the Consciousness Interface"
 description: "A comprehensive treatment of attention as consciousness's interface with the brain: the unified attention-motor selection mechanism, dissociation evidence, clinical cases across ADHD, neglect, Balint syndrome, extinction, and an honest engagement with Attention Schema Theory."
 created: 2026-02-01
-modified: 2026-05-19
+modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-23T00:22:54+00:00
+ai_modified: 2026-12-25T18:09:35+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -239,7 +239,7 @@ The convergence argument identifies *where* consciousness might influence brain 
 
 22. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 
-23. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 159.
+23. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.
 
 24. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61, 4194-4206.
 

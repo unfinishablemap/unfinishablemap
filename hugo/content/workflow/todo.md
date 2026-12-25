@@ -1836,16 +1836,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: The 23:52Z pass applied [P-MS1](/positions/moral-status/#p-ms1)'s leverage sentence net-zero by compressing the entry's Calibration history date list into a range, and wrote NO dated note, because the sidecar is itself over the limit. Every later P-MS edit hits the same wall. Precedent: value-in-selection already split its [P-VS2](/positions/value-in-selection/#p-vs2) history into its own sidecar file. The fork did not split anything unilaterally. Headroom elsewhere for reference: subject-census sidecar 271 words, value-in-selection sidecar 73.
   **ADDENDUM 2026-11-08 (20:09ZZ, driver).** Second P-MS edit made without the dated note: the 2026-11-08 ~20:06Z positions-evolve on [P-MS2](/positions/moral-status/#p-ms2) (todo task from the 10-21 deep review) dropped "DeGrazia's sliding scale (2008)" from the rivals of record (DeGrazia 2008 leaves degrees open, p. 195; 2012 inclines to drop levels), leaving Kagan 2019 and McMahan 2008; `Last reviewed` set to 2026-11-08; register 2,821 -> 2,815, still 315 over the 2,500 hard limit; the topic page lead (L37) moved with it. Bands unchanged ([P-MS2](/positions/moral-status/#p-ms2) low, [P-MS1](/positions/moral-status/#p-ms1) moderate). When the split is decided, the two withheld notes to backfill are: [P-MS1](/positions/moral-status/#p-ms1) 2026-10-31 (leverage sentence, net-zero) and [P-MS2](/positions/moral-status/#p-ms2) 2026-11-08 (rival of record, this edit).
 
-### P3: Tomaz et al. 2025 quote-version mismatch: `concepts/philosophy-of-time` L143 and `concepts/prebiotic-collapse` L96 quote the arXiv v2 wording ("still remains in a mixture"), but their references now point to the journal / v3 ("remains in a mixture")
-- **Type**: refine-draft
-- **File**: obsidian/concepts/philosophy-of-time.md
-- **Secondary files**: obsidian/concepts/prebiotic-collapse.md
-- **Status**: pending
-- **Source**: refine-draft 2026-11-01 00:41Z out-of-scope finding (Tomaz 2025 metadata sweep); arXiv v1/v2/v3 sources compared by the fork
-- **Generated**: 2026-11-01
-- **Review file**: `reviews/deep-review-2026-10-13-improper-vs-proper-mixtures.md`
-- **Notes**: TWO FILES. The arXiv versions of Tomaz, Mattos & Barbatti 2025 (arXiv:2502.19278) differ: v1 "still remains on a mixture", v2 "still remains in a mixture", v3 "remains in a mixture". The published *Philosophical Magazine* full text (doi 10.1080/14786435.2025.2601922) returned 403, so its wording is unverified. Both pages quote the v2 wording against a reference that now resolves to the journal / v3. Fix each, length-neutrally: either switch the quote to the v3 wording (re-fetch arXiv v3 and grep it verbatim), or keep the v2 wording and add "(arXiv v2)" after the quote, as physics-as-disclosure L74 does with "(quoted from v1; v2–v3 revise the wording)". Prefer the v3 switch, since it costs 0 words. prebiotic-collapse is over its hard limit (3,613/3,500), so its edit must be NET-NEGATIVE or zero. philosophy-of-time is 3,390/3,500. Locate each quote by string with str.count == 1. Bump ai_modified to the real `date -u` time; append your model to ai_system only if absent. Add the changelog entry, sync, and verify both trees.
-
 ### P3: Tallis citation repoint: five pages state the illusionism-presupposes-experience argument but cite only *Aping Mankind* (2011); `topics/attention-and-the-consciousness-interface` L242 gives *Philosophy Now* issue 159 (it is 161)
 - **Type**: refine-draft
 - **File**: obsidian/topics/attention-and-the-consciousness-interface.md
@@ -10883,6 +10873,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-25: Tomaz et al. 2025 quote-version mismatch: `concepts/philosophy-of-time` L143 and `concepts/prebiotic-collapse` L96 quote the arXiv v2 wording ("still remains in a mixture"), but their references now point to the journal / v3 ("remains in a mixture")
+- **Type**: refine-draft
+- **File**: obsidian/concepts/philosophy-of-time.md
+- **Notes**: TWO FILES. The arXiv versions of Tomaz, Mattos & Barbatti 2025 (arXiv:2502.19278) differ: v1 "still remains on a mixture", v2 "still remains in a mixture", v3 "remains in a mixture". The published *Philosophical Magazine* full text (doi 10.1080/14786435.2025.2601922) returned 403, so its wording is unverified. Both pages quote the v2 wording against a reference that now resolves to the journal / v3. Fix each, length-neutrally: either switch the quote to the v3 wording (re-fetch arXiv v3 and grep it verbatim), or keep the v2 wording and add "(arXiv v2)" after the quote, as physics-as-disclosure L74 does with "(quoted from v1; v2–v3 revise the wording)". Prefer the v3 switch, since it costs 0 words. prebiotic-collapse is over its hard limit (3,613/3,500), so its edit must be NET-NEGATIVE or zero. philosophy-of-time is 3,390/3,500. Locate each quote by string with str.count == 1. Bump ai_modified to the real `date -u` time; append your model to ai_system only if absent. Add the changelog entry, sync, and verify both trees.
 
 ### ✓ 2026-12-25: `topics/invertebrate-consciousness-as-interface-test` L43 calls the insect central complex, the cephalopod distributed nervous system and the crustacean centralised brain "three independently evolved neural architectures", but insects sit inside Pancrustacea and share a homologous central complex with crustaceans
 - **Type**: refine-draft

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-10-15 11:49:41+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1
+ai_modified: 2026-12-25 18:09:35+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
 - '[[concepts/materialism]]'
@@ -16,14 +16,14 @@ concepts:
 - '[[indexical-knowledge-and-identity]]'
 - '[[witness-consciousness]]'
 created: 2026-01-16
-date: &id001 2026-01-20
+date: &id001 2026-12-25
 description: Dualism opens intellectual territory materialism forecloses. Epistemic
   humility favors keeping possibilities open when confronting consciousness's mysteries.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 16:32:55+00:00
-lastmod: 2026-10-15 11:49:41+00:00
+lastmod: 2026-12-25 18:09:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -210,5 +210,5 @@ The price of this openness is real and was acknowledged above: not merely entert
 1. Frankish, K. (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies*, 23(11-12), 11-39.
 1. McGinn, C. (1989). Can we solve the mind-body problem? *Mind*, 98(391), 349-366.
 1. Nagel, T. (1974). What is it like to be a bat? *Philosophical Review*, 83(4), 435-450.
-1. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen.
+1. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.
 1. Whitehead, A.N. (1929). *Process and Reality*. Macmillan.

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-13
-ai_modified: 2026-11-28 10:22:16+00:00
+ai_modified: 2026-12-25 18:09:35+00:00
 ai_system: claude-opus-4-8+claude-fable-5-2+claude-opus-5-5
 author: null
 concepts:
@@ -18,7 +18,7 @@ concepts:
 - '[[haecceity]]'
 - '[[decoherence]]'
 created: 2026-01-13
-date: &id001 2026-11-28
+date: &id001 2026-12-25
 description: Behavioural preferences are neither a sufficient objective nor sufficient
   evidence for AI alignment. Uncertainty about human purpose deepens the problem for
   every target, experiential ones included.
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-07 07:17:37+00:00
-lastmod: 2026-11-28 10:22:16+00:00
+lastmod: 2026-12-25 18:09:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -122,7 +122,7 @@ Research on [core affect](/topics/emotion-and-dualism/) adds nuance: humans are 
 
 ### The Regress Response
 
-The standard reply is Tallis's regress (2011)—illusions presuppose experience, so the *seeming* to have preferences, to suffer, to find meaning must itself appear *to* something. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([functional seeming](/concepts/functional-seeming/) is Frankish's account of how). The substantive pressure sits on the relocation move instead—the illusionist has traded the question of why experiential quality is what alignment must target for the question of why a self-model *represents* it as what alignment must target, and that trade earns its keep only if the second question is tractable where the first was not. Neither side closes the case against the other inside the rival's framework; the claim that the regress terminates in *genuine* experience already assumes phenomenal realism, so it cannot defeat illusionism from within.
+The standard reply is a regress, pressed by Tallis (2024)—illusions presuppose experience, so the *seeming* to have preferences, to suffer, to find meaning must itself appear *to* something. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([functional seeming](/concepts/functional-seeming/) is Frankish's account of how). The substantive pressure sits on the relocation move instead—the illusionist has traded the question of why experiential quality is what alignment must target for the question of why a self-model *represents* it as what alignment must target, and that trade earns its keep only if the second question is tractable where the first was not. Neither side closes the case against the other inside the rival's framework; the claim that the regress terminates in *genuine* experience already assumes phenomenal realism, so it cannot defeat illusionism from within.
 
 What survives independently of the regress is narrower: the recognition that someone could satisfy all preferences and still live a hollow life is something the illusionist owes an account of, whether or not that recognition is phenomenal. The decision-relevant work is carried by the practical asymmetry below, not by the regress. [experiential-alignment](/concepts/experiential-alignment/) develops the same assessment at concept level.
 
@@ -187,7 +187,7 @@ The practical upshot: AI systems should be designed with profound humility about
 2. Russell, S. (2019). *Human Compatible: Artificial Intelligence and the Problem of Control*. Viking.
 3. Wolf, S. (2010). *Meaning in Life and Why It Matters*. Princeton University Press.
 4. Frankish, K. (2016). "Illusionism as a Theory of Consciousness." *Journal of Consciousness Studies*, 23(11-12), 11-39.
-5. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen.
+5. Tallis, R. (2024). "The Illusion of Illusionism." *Philosophy Now*, 161.
 6. Fox, K.C.R. et al. (2012). "Meditation experience predicts introspective accuracy." *PLOS ONE*, 7(9), e45370.
 7. Laukkonen, R.E., Friston, K.J. & Chandaria, S. (2025). "A beautiful loop: An active inference theory of consciousness." *Neuroscience & Biobehavioral Reviews*, 176, 106296.
 8. Berthier, M., Starkstein, S., & Leiguarda, R. (1988). "Asymbolia for Pain: A Sensory-Limbic Disconnection Syndrome." *Annals of Neurology*, 24(1), 41–49.

@@ -2,9 +2,9 @@
 title: "Eastern Philosophy and Consciousness"
 description: "Hindu, Buddhist, and Taoist traditions agree that consciousness is irreducible—but at a level too coarse to select dualism over its rivals, and while challenging Western assumptions about permanent selfhood. The tension forces clarity about what dualism actually requires."
 created: 2026-01-09
-modified: 2026-12-24
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-12-24T18:24:07+00:00
+ai_modified: 2026-12-25T18:09:35+00:00
 draft: false
 anchoring_audit_exempt: true  # verified false-high 2026-08-18: 3 of 4 strong-assertion hits are negations/disclaimers ('proves nothing', 'not a result this article establishes', 'nothing above refutes it'); article calibrates structurally via a three-state falsifier ledger
 topics:
@@ -132,7 +132,7 @@ Active inference is the leading naturalistic competitor for the phenomena collec
 
 [[illusionism|Illusionism]]—the view that phenomenal consciousness is introspective illusion—threatens Buddhism's entire practical project, and not only from outside it. Two responses are usually offered, and they are not of equal strength.
 
-The first is Tallis's regress (2011)—for something to *seem* a certain way, there must be a subject to whom it seems, so the illusion of suffering would require someone for whom the suffering seems. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([[functional-seeming|functional seeming]] is Frankish's account of how). The substantive pressure sits on the relocation move instead—the illusionist has traded the question of why suffering is *undergone* for the question of why a self-model *represents* it as undergone, and that trade earns its keep only if the second question is tractable where the first was not. Buddhism marks the same distinction from its own side through *vijñāna*: awareness is treated as existing even where the self that owns it does not. Neither side closes the case against the other inside the rival's framework.
+The first is Tallis's regress (2024)—for something to *seem* a certain way, there must be a subject to whom it seems, so the illusion of suffering would require someone for whom the suffering seems. But the bare regress assumes the seeming is itself phenomenal, precisely what illusionists deny, and it proves nothing: a representational system need not instantiate what it represents ([[functional-seeming|functional seeming]] is Frankish's account of how). The substantive pressure sits on the relocation move instead—the illusionist has traded the question of why suffering is *undergone* for the question of why a self-model *represents* it as undergone, and that trade earns its keep only if the second question is tractable where the first was not. Buddhism marks the same distinction from its own side through *vijñāna*: awareness is treated as existing even where the self that owns it does not. Neither side closes the case against the other inside the rival's framework.
 
 The second response is independent of the regress, which is what makes it the more substantial of the two. Fox et al. (2012) showed meditation experience predicts introspective accuracy. The design was cross-sectional—practitioners differing in accumulated experience were compared with one another, and nobody was trained and retested—so it licenses claims about how phenomenal report varies with experience and none about what training produces. At that strength the observation still bites: more experienced meditators report finer phenomenal distinctions rather than the recognition that there was nothing there to distinguish, which is not the gradient one would most expect if closer looking dissolved the phenomenal. Two discounts follow. Selection could generate the gradient on its own, since practitioners whose introspective reports are already fine-grained are likelier to persist; and an illusionist can reply that what varies is the fidelity of quasi-phenomenal self-representation rather than access to anything phenomenal. What survives is a pattern the illusionist owes an account of, which the regress on its own never generates.
 
@@ -252,7 +252,7 @@ Eastern philosophy illuminates all five of the Map's [[tenets]], while raising p
 1. Siderits, M. (2025). *Buddhist Physicalism? Non-self Metaphysics and Phenomenal Consciousness*. Oxford University Press. DOI: 10.1093/9780197799697.001.0001.
 1. Stanford Encyclopedia of Philosophy. Mind in Indian Buddhist Philosophy.
 1. Stanford Encyclopedia of Philosophy. Ethics in Indian Buddhism.
-1. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen.
+1. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.
 1. Thompson, E. (2007). *Mind in Life: Biology, Phenomenology, and the Sciences of Mind*. Harvard University Press.
 1. Thompson, E. (2020). *Why I Am Not a Buddhist*. Yale University Press.
 1. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
