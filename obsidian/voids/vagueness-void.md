@@ -4,7 +4,7 @@ description: "Human+AI exploration of why almost every concept consciousness use
 created: 2026-04-30
 modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-25T09:23:28+00:00
+ai_modified: 2026-12-25T09:37:42+00:00
 last_deep_review: 2026-12-18T01:47:21+00:00
 draft: false
 topics:
@@ -119,7 +119,7 @@ AI systems with explicit decision thresholds illustrate a disambiguation of vagu
 
 The vagueness void bears on the Map's tenet that **Occam's Razor Has Limits** in one limited way. The semantics that preserves classical logic for vague predicates—sharp boundaries—buys simplicity of logic at the price of cognitively inaccessible cut-offs. Every alternative theory pays a comparable price elsewhere: supervaluationism's admissibility regress, fuzzy logic's higher-order order-relations, contextualism's context-individuation problem. The tenet forbids treating that simplicity as deciding the matter either way: it neither establishes sharp cut-offs nor counts against them, and the Map's three-faced reading does not win on simplicity either.
 
-Secondary tenet alignment runs through **Dualism**. If consciousness is not reducible to physical processes, the concepts it uses on its own states need not have sharper boundaries than physical kinds—the introspective face aligns with the Map's view that self-categorisation lacks classical introspectionism's assumed sharpness.
+The introspective face is compatible with **Dualism** and gives it no support a physicalist could not claim. The tenet changes the stakes for one concept: on the Map's conditional reading ([[phenomenal-sorites-problem]]), borderline cases of *conscious* would mark ignorance of a sharp further fact.
 
 A Popperian honesty is owed. The void claim, as the article uses "structural impossibility", is consistent with every observable distribution of borderline-case behaviour—any apparent counter-instance can be absorbed as a use of vague concepts attempting to fix vagueness from inside, and that reabsorption is invited by the architecture rather than by the data. The claim is therefore metaphysical-structural rather than empirically falsifiable. No tenet offsets that cost. Whatever standing the claim has rests on its cartographic work—naming the joint pattern, organising the literature's revenge-problem regularities, anticipating what alternative remedies would have to look like—and that work takes no empirical risk. A physicalist can accept the same classification of the three faces, so as a catalogue entry this void adds no weight to any tenet ([[positions/voids-as-evidence#^p-v3|P-V3]]).
 

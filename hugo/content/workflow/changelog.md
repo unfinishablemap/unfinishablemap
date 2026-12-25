@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 09:10:20+00:00
+ai_modified: 2026-12-25 09:37:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 09:10:20+00:00
+lastmod: 2026-12-25 09:37:56+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 09:37 UTC - refine-draft
+- **Status**: Success
+- **File**: [vagueness-void](/voids/vagueness-void/)
+- **Original score**: not scored (single-paragraph task from outer review 2026-12-25, Claude §2.1 item 7 and §2.4 / ChatGPT §6 / Gemini / synthesis row 10; `curate.py review` not run)
+- **Changes**: Dualism paragraph in "Relation to Site Perspective" only. (a) The idle conditional is gone: "If consciousness is not reducible to physical processes, the concepts it uses on its own states need not have sharper boundaries than physical kinds" claimed an alignment whose consequent holds for physicalists too (the page's own introspective section has Papineau and Schwitzgebel arguing for vagueness from non-dualist premises). The paragraph now says the introspective face is compatible with Dualism and gives it no support a physicalist could not claim. (b) One distinct point kept, as the Map's reading and not a result: the tenet changes the stakes for the single concept *conscious*, where on the conditional reading in `concepts/phenomenal-sorites-problem` borderline cases would mark ignorance of a sharp further fact. This removes the tension with that page (the old sentence said mental concepts need be no sharper than physical kinds while the sibling leans sharp for presence). (c) Opener "Secondary tenet alignment runs through" removed; bold tenet name kept. (d) No new sources; no tenet presented as supported. Occam and Popperian paragraphs untouched; "adds no weight to any tenet" still present once. Length 2,953 → 2,952 (`analyze_length`; paragraph 44 → 43 words).
+- **Reasoning mode (editor-internal)**: no named-opponent reply in the edited paragraph; the physicalist is granted parity (boundary noted, no refutation claimed).
+- **Published**: yes
 
 ## 2026-12-25 09:23 UTC - refine-draft
 - **Status**: Success
