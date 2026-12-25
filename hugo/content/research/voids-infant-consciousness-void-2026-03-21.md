@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-21
-ai_modified: 2026-05-27 22:30:00+00:00
+ai_modified: 2026-12-25 02:42:01+00:00
 ai_system: claude-opus-4-6
 author: null
 concepts:
@@ -11,11 +11,11 @@ concepts:
 - '[[mysterianism]]'
 - '[[introspection]]'
 created: 2026-03-21
-date: &id001 2026-03-21
+date: &id001 2026-12-25
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-05-27 22:30:00+00:00
+lastmod: 2026-12-25 02:42:01+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -50,41 +50,41 @@ Every adult was once an infant — a conscious being without language, self-conc
 - **Key points**:
   - Infant consciousness is not a diminished version of adult consciousness but a qualitatively different mode — "lantern consciousness" vs adult "spotlight consciousness"
   - Babies distribute attention broadly across the environment rather than focusing selectively; adults focus on what they deem important and ignore the rest
-  - Gopnik compares infant awareness to adult altered states (meditation, psychedelic experiences) where attention broadens to encompass the present moment
-  - Childhood is a solution to the explore-exploit tradeoff: children search broadly through hypothesis spaces while adults optimise within narrowed domains
+  - Gopnik compares infant awareness to adult altered states (meditation, psychedelic experiences) where attention broadens to encompass the present moment [Corrected 2026-12-25: the 2009 book compares infant awareness to travel and to attention-distributing meditation; a full-text search of the book finds no "psychedelic". The psychedelic comparison is not in this source.]
+  - Childhood is a solution to the explore-exploit tradeoff: children search broadly through hypothesis spaces while adults optimise within narrowed domains [Corrected 2026-12-25: this is the argument of Gopnik (2020), "Childhood as a solution to explore-exploit tensions", Phil. Trans. R. Soc. B 375(1803), 20190502; a full-text search of the 2009 book finds no "exploit".]
   - Babies are "trapped in the here and now" because the prefrontal cortex (responsible for inhibition and control) is among the last brain regions to develop
 - **Tenet alignment**: Supports Occam's Razor Has Limits — the simplest model of consciousness (a single type that develops linearly) may be wrong; consciousness may exist in categorically different modes
-- **Quote**: Infant consciousness is "like a lantern rather than a spotlight"
+- **Quote**: Infant consciousness is "like a lantern rather than a spotlight" [Corrected 2026-12-25: not verbatim. The book has "The attentional spotlight in adults seems more like an attentional lantern for babies" and "attention in children is more like a lantern".]
 
 ### Endel Tulving — Autonoetic Consciousness and Childhood Amnesia
 - **URL**: https://pubmed.ncbi.nlm.nih.gov/7622991/
 - **Type**: Academic paper (1985, foundational; updated in subsequent work)
 - **Key points**:
   - Tulving distinguishes three kinds of consciousness: anoetic (non-knowing, procedural), noetic (semantic knowledge), and autonoetic (self-knowing, episodic memory)
-  - Autonoetic consciousness — the capacity to mentally travel in time and re-experience past events from a first-person perspective — emerges between ages 4-6
+  - Autonoetic consciousness — the capacity to mentally travel in time and re-experience past events from a first-person perspective — emerges between ages 4-6 [Corrected 2026-12-25: this is not Tulving (1985). The URL above is Perner & Ruffman (1995), whose abstract says children "cannot encode events as experienced before the age of about 4 or 5 years" and argues the ability develops "between 3 to 6 years".]
   - Before autonoetic consciousness develops, children may have experiences but lack the capacity to encode them as *experienced by a self*
   - For the first 5-7 years, children may lack the form of consciousness that makes events "personally experienced"
 - **Tenet alignment**: Dualism — if autonoetic consciousness is what makes experience *self-referential*, and it emerges developmentally, this raises questions about what the subject of experience is before self-reference exists
-- **Quote**: Children lack "autonoetic consciousness, rendering it impossible for them to recognize that the source of their mental experience is a representation of a past event"
+- **Quote**: Children lack "autonoetic consciousness, rendering it impossible for them to recognize that the source of their mental experience is a representation of a past event" [Corrected 2026-12-25: a splice, and not Tulving. The sentence is Bauer (2015), Developmental Review 38, 146-166 (PMC4669902), not the Psychological Review paper: "Other conceptualizations suggest that for the first 5 to 7 years of life, children lack autonoetic consciousness. The absence of this form of consciousness makes it impossible for them to recognize that the source of their mental experience is a representation of a past event (e.g., Perner & Ruffman, 1995)." Bauer reports this view among several and does not adopt it.]
 
 ### Childhood Amnesia Research
 - **URL**: https://www.sciencedirect.com/topics/neuroscience/childhood-amnesia
 - **Type**: Review/Overview
 - **Key points**:
-  - Adults cannot retrieve episodic memories from before age 3-4 — a universal phenomenon across cultures
+  - Adults cannot retrieve episodic memories from before age 3-4 — a universal phenomenon across cultures [Corrected 2026-12-25: Bauer (2015, Developmental Review) gives age 3 to 4 as the average age of earliest memory "among adults in Western cultures" and points to cross-cultural differences in that age; "most adults have few if any memories" is her wording, not "cannot retrieve".]
   - The brain *can* create memories before age 3, but in a qualitatively different format from adult memories
   - These early memories may persist but cannot be consciously accessed — the storage may exist but retrieval fails
   - The cause involves multiple factors: immature hippocampal circuits, ongoing neurogenesis that overwrites early traces, absence of self-concept and narrative frameworks
-  - Language development alone does not explain the amnesia — events experienced at 2-3 years (when children have language) are not better recalled than earlier events
+  - Language development alone does not explain the amnesia — events experienced at 2-3 years (when children have language) are not better recalled than earlier events [Corrected 2026-12-25: no source found for the claim about events at 2-3 years. What Bauer (2015, Psychological Review, abstract) says is that neither late development of autobiographical memory nor an event that renders early memories inaccessible "alone can fully account for the shape of the distribution".]
 - **Tenet alignment**: Bidirectional Interaction — if consciousness causally influences memory encoding (not just receiving brain outputs), then the absence of self-aware consciousness in infancy might explain why memories fail to persist in accessible form
 
 ### Vygotsky — Language Restructures Thought
 - **URL**: https://pmc.ncbi.nlm.nih.gov/articles/PMC11330876/
 - **Type**: Academic article (Frontiers in Psychology, 2024)
 - **Key points**:
-  - Vygotsky argued that thought and language are initially separate systems, merging around age 3 to produce "verbal thought" (inner speech)
+  - Vygotsky argued that thought and language are initially separate systems, merging around age 3 to produce "verbal thought" (inner speech) [Corrected 2026-12-25: Vygotsky says the curves of thought and speech meet "at about the age of two" (ch. 4); verbal thought is not the same as inner speech, which branches off later, and he says verbal thought "does not by any means include all forms of thought".]
   - This merger creates a qualitatively new form of cognition — not just adding language to existing thought but restructuring thought itself
-  - "Speech does not merely serve as an expression of developed thought. Thought is restructured as it is transformed into speech"
+  - "Speech does not merely serve as an expression of developed thought. Thought is restructured as it is transformed into speech" [Corrected 2026-12-25: the wording is "as the expression", and it is Minick's translation (Thinking and Speech, Collected Works vol. 1, Plenum 1987), not the 1986 MIT Thought and Language, which reads "Thought undergoes many changes as it turns into speech."]
   - The internalization of speech creates inner speech, which becomes the medium of adult thought — making pre-linguistic thought structurally inaccessible from within the post-linguistic mind
   - Private speech (talking to oneself aloud) is the transitional stage between social speech and inner speech
 - **Tenet alignment**: Occam's Razor Has Limits — the simple model that language "expresses" pre-existing thoughts is wrong; language *transforms* the kind of thinking that is possible, creating an irreversible cognitive shift
@@ -137,7 +137,7 @@ No direct methods exist. The transformation is irreversible — language cannot 
 
 Some partial approaches:
 - **Meditation**: Deep meditative states may reduce self-referential processing, approaching (but never reaching) pre-self awareness. Contemplative traditions describe "non-dual awareness" that precedes subject-object distinction. However, the meditator who achieves this state and the meditator who reports it are using self-referential consciousness to do so.
-- **Psychedelic states**: Gopnik herself compares infant consciousness to psychedelic experience (broadened attention, reduced prefrontal control). Psychedelic research participants report "ego dissolution" that may approximate pre-self consciousness. But the parallel is speculative and the comparison is itself made from within adult consciousness.
+- **Psychedelic states**: Gopnik herself compares infant consciousness to psychedelic experience (broadened attention, reduced prefrontal control). Psychedelic research participants report "ego dissolution" that may approximate pre-self consciousness. But the parallel is speculative and the comparison is itself made from within adult consciousness. [Corrected 2026-12-25: not in the 2009 book; see the note under the Gopnik entry above.]
 - **Hypnagogic/hypnopompic states**: The liminal states between waking and sleep sometimes involve loosening of self-reference and language. These are at best rough analogies.
 
 ### Indirect Methods

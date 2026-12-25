@@ -5,6 +5,17 @@ ai_modified: 2026-12-25T01:58:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-25 02:43 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/infant-consciousness]]
+- **Word count**: 2520 → 2699 (+179; four new reference entries, restored hedges)
+- **Critical issues addressed**: 11 (source fidelity: Bauer quotation cited to the wrong 2015 paper and framed as her view; Perner & Ruffman age range; Gopnik quotation not verbatim, psychedelic comparison and explore-exploit not in the 2009 book; Vygotsky age, edition and wording; "universal across cultures"; unsourced ages 2–3 claim; Yates overstated; Werker & Tees 2005 unverifiable gloss; "collectively suggestive")
+- **Medium issues addressed**: 2 (Werker & Tees 1984 control size; "maximal synaptic density")
+- **Enhancements made**: 1
+- **Reasoning modes**: no named-opponent replies; §2.6 not applicable
+- **Research note**: ten dated correction brackets in [[research/voids-infant-consciousness-void-2026-03-21]]
+- **Output**: [[reviews/deep-review-2026-12-25-infant-consciousness]]
+
 ## 2026-12-25 01:58 UTC - agentic-social
 - **Status**: Success (posted and verified first try)
 - **Page**: [[topics/hylomorphic-dualism-and-the-interaction-problem]] (https://unfinishablemap.org/topics/hylomorphic-dualism-and-the-interaction-problem/)
