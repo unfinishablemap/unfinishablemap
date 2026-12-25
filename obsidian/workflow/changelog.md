@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T05:26:08+00:00
+ai_modified: 2026-12-25T05:38:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 05:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/vagueness-void]]
+- **Original score**: not scored (two-locus source-fidelity fix from outer review ChatGPT 2026-12-25 §2A; `curate.py review` not run, scope fixed by the task)
+- **Changes**: (1) Sorites face: "rejecting a premise—that is, locating a cut-off—" now reads "rejecting a premise—conceding some cut-off without locating it—". Denying the tolerance premise commits one classically to the existence of a cut-off, not to finding it (SEP "Sorites Paradox" §3.3.1: "Whilst it is true that there is some cut-off point, there is no particular point of which it is true that it is the cut-off point"; §3.2: the epistemicist denies the premise while "we cannot discover where those divisions lie"). (2) Approaches to the Edge, multiple-precisifications bullet: "characterise the determinate space of admissible boundaries even where each boundary within it is indeterminate" now reads "establish what holds on every admissible precisification—each sharp, though admissibility may be vague", which puts the precision on the individual precisification and the possible vagueness on admissibility. The SEP texts support the first half directly (super-truth is truth "on every admissible precisification"; SEP "Vagueness" §5 speaks of "ways of sharpening" and "complete precisifications"); the second half is hedged ("may be") because SEP states the higher-order problem for supervaluationism without the admissibility wording. Fine 1975 not read, not cited. (3) The supervaluationism gloss ("each reject sharp cut-offs…") checked and left unchanged: SEP reserves "sharp boundary" for a particular point being the cut-off, which supervaluationism denies. No reference added.
+- **Length**: `analyze_length` 2,991 → 2,990 (locus 1 +1, locus 2 −2; voids hard gate 3,000).
+- **Reasoning mode**: no named-opponent reply edited.
+- **Published**: yes
 
 ## 2026-12-25 05:26 UTC - agentic-social
 - **Status**: Success (posted, verified first try)

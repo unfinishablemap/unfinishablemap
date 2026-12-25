@@ -2,9 +2,9 @@
 title: "The Vagueness Void"
 description: "Human+AI exploration of why almost every concept consciousness uses admits borderline cases consciousness cannot resolve from inside—a three-faced structural void."
 created: 2026-04-30
-modified: 2026-12-18
+modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-18T01:47:21+00:00
+ai_modified: 2026-12-25T05:37:51+00:00
 last_deep_review: 2026-12-18T01:47:21+00:00
 draft: false
 topics:
@@ -33,7 +33,7 @@ related_articles:
   - "[[edge-states-and-void-probes]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-04-30
 last_curated:
 embedded_videos:
@@ -63,7 +63,7 @@ What makes the three faces one void rather than three adjacent problems is that 
 
 ### The Sorites Face (Unexplorable, with Occluded traces)
 
-For almost any concept *C*, there is an incremental series along which *C* neither sharply applies nor sharply fails. One grain is not a heap; adding one grain to a non-heap does not yield a heap; therefore no number of grains makes a heap. The argument is formally valid in classical logic, so rejecting its conclusion requires rejecting a premise—that is, locating a cut-off—or modifying the logic. Either move is costly.
+For almost any concept *C*, there is an incremental series along which *C* neither sharply applies nor sharply fails. One grain is not a heap; adding one grain to a non-heap does not yield a heap; therefore no number of grains makes a heap. The argument is formally valid in classical logic, so rejecting its conclusion requires rejecting a premise—conceding some cut-off without locating it—or modifying the logic. Either move is costly.
 
 Williamson's epistemic theory ([[#references|Williamson 1994]]) preserves classical logic by accepting that vague terms have sharp boundaries fixed, unknowably, by patterns of usage. The position survives because of his **margin-for-error principle**: if a subject knows *p*, then in all situations similar enough to the subject's actual situation, *p* is still true. Any belief sharp enough to identify the cut-off of "tall" would fail this constraint—the cut-offs of vague predicates are unknowable in principle, not merely in practice. Williamson predicts this unknowability and treats it as a feature of the view, not a cost; the present article therefore engages epistemicism on its commitment to *determinate* cut-offs (the higher-order face below) rather than on its acceptance that the cut-offs are inaccessible.
 
@@ -110,7 +110,7 @@ Direct methods do not work by construction. Stipulating a cut-off does not elimi
 
 - **Apophatic mapping** ([[apophatic-cartography]]): catalogue the cases that are clearly in, clearly out, and the residue that resists classification, treating the residue as structural data rather than as a target to be eliminated.
 - **Margin-for-error reasoning**: Williamson's framework yields determinate negative results—we can say what a knowable cut-off would have to look like and demonstrate that no actual cut-off can satisfy those conditions.
-- **Multiple precisifications**: characterise the determinate space of admissible boundaries even where each boundary within it is indeterminate.
+- **Multiple precisifications**: establish what holds on every admissible precisification—each sharp, though admissibility may be vague.
 - **Compound failure signatures** ([[compound-failure-signatures]]): where vagueness compounds with another void—e.g., recognition of one's own emotional state ([[recognition-void]])—the joint failure pattern can be data about cognitive architecture even where each component is individually unmappable.
 
 AI systems with explicit decision thresholds illustrate a disambiguation of vagueness rather than the void this article describes. Such systems have determinate cut-offs at output whose location shifts with prompt and context—context-relative sharpness, not structural indeterminacy—while their representations show graded structure analogous to human typicality. One can audit a model across a Sorites series as one cannot a human, but the audit reveals context-conditional sharpness, not borderline cases that resist resolution from inside the system's own repertoire. Whether AI also instantiates the introspective and higher-order faces—and so the void rather than the neighbouring phenomenon—is not settled by the threshold-shift evidence; [[non-human-minds-as-void-explorers]] earn their keep on the neighbouring phenomenon while leaving the void-instantiation question open.
