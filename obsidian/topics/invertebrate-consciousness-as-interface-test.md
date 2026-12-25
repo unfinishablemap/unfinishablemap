@@ -2,9 +2,9 @@
 title: "Invertebrate Consciousness as Interface Test Case"
 description: "Insects, cephalopods, and crustaceans provide the sharpest test for dualist interface models—their radically different neural architectures constrain what consciousness-matter coupling can be."
 created: 2026-04-09
-modified: 2026-11-15
+modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-22T13:37:27+00:00
+ai_modified: 2026-12-25T17:08:06+00:00
 draft: false
 topics:
   - "[[animal-consciousness]]"
@@ -40,7 +40,7 @@ embedded_videos:
     source: notebooklm/0045-01-invertebrate-consciousness-as-interface-test
 ---
 
-Invertebrate consciousness poses the sharpest empirical test for The Unfinishable Map's dualist interface model. If consciousness couples with physical systems rather than being produced by them, three independently evolved neural architectures—the insect central complex, the cephalopod distributed nervous system, and the crustacean centralised brain—each demand an account of how that coupling works. A bee navigates with a million neurons. An octopus coordinates half a billion neurons distributed across semi-autonomous arms. A mantis shrimp processes visual information through 16 types of photoreceptor (Marshall & Oberwinkler, 1999). These architectures diverged over 500 million years ago, yet all three lineages display behaviours that current research increasingly associates with conscious experience. The question for dualism is direct: does consciousness couple with all three through the same mechanism, or has evolution independently developed multiple coupling architectures?
+Invertebrate consciousness poses the sharpest empirical test for The Unfinishable Map's dualist interface model. If consciousness couples with physical systems rather than being produced by them, three neural architectures from two lineages—the insect central complex and the crustacean centralised brain, insects being nested within crustaceans (Schwentner et al., 2017), and the independently evolved cephalopod distributed nervous system—each demand an account of how that coupling works. A bee navigates with a million neurons. An octopus coordinates half a billion neurons distributed across semi-autonomous arms. A mantis shrimp processes visual information through 16 types of photoreceptor (Marshall & Oberwinkler, 1999). Arthropods and cephalopods diverged over 500 million years ago, yet all three groups display behaviours that current research increasingly associates with conscious experience. The question for dualism is direct: does consciousness couple with all three through the same mechanism, or has evolution independently developed multiple coupling architectures?
 
 The 2024 New York Declaration on Animal Consciousness, signed by hundreds of scientists and philosophers (over 600 by September 2026, up from roughly 40 at launch), extended "a realistic possibility" of consciousness to insects, crustaceans, and cephalopods. That makes invertebrates urgent test cases for any theory of consciousness, the Map's included.
 
@@ -171,3 +171,4 @@ The constraints also bear on how cross-architecture variation should be read. [[
 14. Brown, S. A. B. & Birch, J. (2025). When and why are motivational trade-offs evidence of sentience? *Philosophical Transactions of the Royal Society B*, 380(1939), 20240309.
 15. Elwood, R. W. (2025). A history of pain studies and changing attitudes to the welfare of crustaceans. *Animals*, 15(3), 445.
 16. Barton, R. A. & Barrett, L. (2025). Embodied cognitive evolution and the limits of convergence. *Philosophical Transactions of the Royal Society B*, 380(1929), 20240255.
+17. Schwentner, M., Combosch, D. J., Pakes Nelson, J. & Giribet, G. (2017). A phylogenomic solution to the origin of insects by resolving crustacean-hexapod relationships. *Current Biology*, 27(12), 1818-1824.e5.

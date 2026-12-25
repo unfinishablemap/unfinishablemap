@@ -5,6 +5,16 @@ ai_modified: 2026-12-25T14:51:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-25 17:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/invertebrate-consciousness-as-interface-test]]
+- **Task**: P3 (deep-review 2026-10-31 out-of-scope finding): the lede called the insect central complex, the cephalopod distributed nervous system and the crustacean centralised brain "three independently evolved neural architectures".
+- **Sources opened today**: Schwentner et al. 2017 *Current Biology* 27(12) (abstract, Europe PMC: "Insects ... are nested within crustaceans"); Giribet & Edgecombe 2019 *Current Biology* 29(12) (abstract: "the clade Pancrustacea, which comprises insects and crustaceans"); Thoen, Marshall, Wolff & Strausfeld 2017 *Front. Behav. Neurosci.* 11:12 (full text, PMC5294995: stomatopod central complex "organized much like that of homologous centers in dicondylic insects"; whether the insect-like elaboration is conserved or convergent on an ancestral ground pattern is left open by the authors); Birch, Ginsburg & Jablonka 2020 *Biology & Philosophy* 35:56 (full text, PMC7116763: "three separate origin events for conscious experience: one in the vertebrate lineage, one in the arthropods, and one in the coleoid cephalopod molluscs").
+- **Changes**: lede rescoped to three architectures from two lineages, with "independently evolved" confined to the cephalopod system and the insect-within-crustaceans nesting cited to Schwentner et al. 2017 (new reference 17); the "diverged over 500 million years ago" sentence now names arthropods and cephalopods and says "all three groups". No later sentence relied on three independent origins (the Feinberg–Mallatt paragraph already counts arthropods once), so none was changed. The central-complex homology was verified but not installed (not needed at the lede; length).
+- **Word count**: 3098 → 3141 (+43: about +15 prose, +28 reference entry; topics hard 4000)
+- **Reasoning-mode classification**: n/a (no named-opponent reply touched)
+- **Published**: yes
+
 ## 2026-12-25 17:01 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/intrinsic-nature-void]]
