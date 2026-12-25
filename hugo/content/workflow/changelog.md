@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 03:57:07+00:00
+ai_modified: 2026-12-25 04:26:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 03:57:07+00:00
+lastmod: 2026-12-25 04:26:47+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 04:26 UTC - collect-claude-review + outer-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (Research, 259 sources, 8m 32s)
+- **File**: [outer-review-2026-12-25-claude-fable-5-2](/reviews/outer-review-2026-12-25-claude-fable-5-2/)
+- **Subject**: `voids/vagueness-void` (recent; same subject as today's ChatGPT review)
+- **Extraction**: artifact side panel read from the DOM, 5,193 words as markdown, SHA-256 matched in page and on disk; nothing downloaded
+- **Claims verified**: 5 at source (Bobzien abstract, tenets L145, voids index L114, plus metadata for 5 works); the reviewer's readings of Williamson, Hampton, Tye and Goff remain unverified leads
+- **High-value findings**: 9 live on the page; 6 converge with the five tasks minted from the ChatGPT review, 1 diverges (the Schwitzgebel gloss on L80)
+- **Tasks generated**: 3 (P3: 3), all refine-draft on `voids/vagueness-void`, NET <= 0 words: lede locus (L46); Dualism paragraph (L122); three unhedged claims (L112, L116, L50)
+- **Carry lines added**: 4, on the existing Seam, glosses, L124 and research tasks; no existing task rewritten
+- **Other-page leads**: `concepts/phenomenal-sorites-problem` L61 (Tye), `concepts/coupling-engagement-condition`, `voids/voids.md` L114, `apex/conjunction-coalesce`; listed in the review file, not tasked
+- **Active tasks**: 831 before, 834 after
 
 ## 2026-12-25 03:57 UTC - collect-chatgpt-review + outer-review
 - **Status**: Success

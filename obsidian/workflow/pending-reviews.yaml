@@ -396,9 +396,9 @@
   prompt_summary: Hostile-referee audit of voids/vagueness-void (claims, citations,
     objections)
   target_filename: outer-review-2026-12-25-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-25T04:23:55.207234+00:00'
   failure_reason: null
   prompt_text: 'Please act as a hostile but fair academic referee and audit one article
     from The Unfinishable Map (https://unfinishablemap.org), a philosophy-of-mind
