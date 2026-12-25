@@ -1,9 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T00:56:46+00:00
+ai_modified: 2026-12-25T01:12:27+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 01:12 UTC - pessimistic-review
+- **Status**: Success (reports only; no content file, research note or todo edit; nothing minted)
+- **Content reviewed**: fork-installed prose of the last 36 hours on eight pages: Sellars §The Myth of Jones and its sentence on constitutive-vs-referring-observation; the two colour-incompatibility paragraphs; alief §The Mirror Case; recognition-void §Beyond Capgras; the three new criterion arguments and conclusion on primary-secondary-quality-boundary; the Sellars/Churchland sentences on eliminative-materialism and phenomenal-authority-and-first-person-evidence
+- **Findings**: priority list of 4 (Sellars L63 "known as molecules are" contradicts the page's own §59 summary; recognition-void L69 "each syndrome loses one contribution" against its own case descriptions; colour L83/L85 "the exclusion" collides with the Galilean exclusion and merges two necessities; PSQ L55 shifts Boyle's criterion from what explains to what is measured), 11 also-noted items, no dualism-support or tenet-wording defect found
+- **Output**: [[reviews/pessimistic-2026-12-25-fork-installed-prose]]
 
 ## 2026-12-25 00:56 UTC - refine-draft
 - **Status**: Success
