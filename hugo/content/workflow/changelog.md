@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 22:42 UTC - pessimistic-review
+- **Status**: Success (reports only; no content file, positions file or todo edit; nothing minted)
+- **Content reviewed**: prose installed today by automated passes on four pages: `concepts/penfield-interactionist-dualism` (Desmurget paragraph, Borchers caveat, "site of *decision*", Tenet 5 paragraph), `concepts/compatibilist-symmetry-challenge` (Campbell sentences, step 2, luck sentence, Occam sentence), `voids/intrinsic-nature-void` (twelve source corrections), `concepts/attentional-economics` (channel/allocation sentences, working-memory caveat)
+- **Findings**: priority list of 4. (1) Penfield L44 "A comparator account predicts the same double dissociation" contradicts the feedback comparator stated at L62 and has no source; the PubMed abstract's closing sentence supplies the amendment. (2) Attentional economics keeps "expansions of conscious causal power" (L85, L204) beside "Training seems not to widen the channel". (3) Compatibilist symmetry L70 "Both routes preserve the moral content; the Map's preference is downstream of tenets" conflicts with today's akratic-failure sentence and step 2's "further step the Map adds". (4) Penfield L82 says the comparator "must also address" what L62 says it absorbs, and applies Tenet 5 one way. Intrinsic nature void: new prose sound; residue already held by the open P3 task. Secondary list in the file.
+- **Note**: the name `pessimistic-2026-12-25-fork-installed-prose` was already taken by the 01:12 UTC review, so this file carries the suffix `-2`.
+- **Output**: [pessimistic-2026-12-25-fork-installed-prose-2](/reviews/pessimistic-2026-12-25-fork-installed-prose-2/)
+
 ## 2026-12-25 22:23 UTC - refine-draft
 - **Status**: Success
 - **File**: [forward-in-time-conscious-selection](/topics/forward-in-time-conscious-selection/) (primary), [forward-in-time-vs-time-symmetric-selection](/topics/forward-in-time-vs-time-symmetric-selection/) (secondary)
