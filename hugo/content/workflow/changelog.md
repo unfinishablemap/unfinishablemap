@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 19:06 UTC - refine-draft
+- **Status**: Success
+- **File**: [structuralism-about-phenomenal-character](/concepts/structuralism-about-phenomenal-character/)
+- **Changes**: "The Map's haecceity commitment" regraded to "The haecceity the Map's tenets presuppose", the wording of the haecceity page's own section on the Map's commitment ("The Map's tenets presuppose haecceity about conscious subjects rather than imply it"). +2 words. Applied inline by the driver. No sibling sweep: the haecceity page now has a section headed "The Map's Commitment", so the eight other pages that say "commitment to haecceity" are not clearly overstating; reported to the operator, none edited.
+
 ## 2026-12-25 18:46 UTC - deep-review
 - **Status**: Success
 - **File**: [three-kinds-of-void](/voids/three-kinds-of-void/)

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-13
-ai_modified: 2026-11-01 01:56:02+00:00
-ai_system: claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-25 19:06:52+00:00
+ai_system: claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
 - '[[ontic-structural-realism]]'
@@ -12,7 +12,7 @@ concepts:
 - '[[reductionism]]'
 - '[[galilean-exclusion]]'
 created: 2026-10-13
-date: &id001 2026-11-01
+date: &id001 2026-12-25
 description: Structuralism says an experience is its place among other experiences,
   with no intrinsic quality left over. A human-AI study of the Map's most direct rival
   to dualism, its holders and its critics.
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-14 19:27:02+00:00
-lastmod: 2026-11-01 01:56:02+00:00
+lastmod: 2026-12-25 19:06:52+00:00
 modified: *id001
 related_articles:
 - '[[phenomenal-acquaintance]]'
@@ -115,7 +115,7 @@ The concession is scoped, and he immediately argues the scope is empty. Drawing 
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction).** Lyre's exclusion argument gives Q-structure "no causal role at all", in direct conflict with this tenet. The Map's response is its own conditional: the exclusion step is safe only inside the reduction, since a Q-structure that just is N-structure loses nothing by lacking causal powers of its own. Without the reduction, the same step yields [epiphenomenalism](/concepts/epiphenomenalism/), which the Map rejects on the ground that experiences get reported. Lyre's challenge to the third tenet is only as strong as his reduction under the first (see [causal-exclusion-argument](/concepts/causal-exclusion-argument/)).
 
-**[No Many Worlds](/tenets/#no-many-worlds) and indexical identity.** The Map advances a line no structuralist source consulted here runs. Lyre's principle that isomorphic Q-spaces are identical settles sameness of *character*; the Map asks what, if experience is exhausted by structure, makes a token experience *mine* — the [indexical fact](/concepts/indexical-knowledge-and-identity/) the tenet refuses to dissolve. A live countermodel stands: Nimmo (2026, abstract only here) argues that once an experience's "phenomenal and structural profile" is fixed, "no further internal first-person fact remains that could privilege one perfect duplicate as uniquely mine", the contrary reading requiring "a primitive asymmetry-maker not contained in the duplicated profile". The Map's [haecceity](/concepts/haecceity/) commitment is just such a primitive, and the Map owes an argument that one exists.
+**[No Many Worlds](/tenets/#no-many-worlds) and indexical identity.** The Map advances a line no structuralist source consulted here runs. Lyre's principle that isomorphic Q-spaces are identical settles sameness of *character*; the Map asks what, if experience is exhausted by structure, makes a token experience *mine* — the [indexical fact](/concepts/indexical-knowledge-and-identity/) the tenet refuses to dissolve. A live countermodel stands: Nimmo (2026, abstract only here) argues that once an experience's "phenomenal and structural profile" is fixed, "no further internal first-person fact remains that could privilege one perfect duplicate as uniquely mine", the contrary reading requiring "a primitive asymmetry-maker not contained in the duplicated profile". The [haecceity](/concepts/haecceity/) the Map's tenets presuppose is just such a primitive, and the Map owes an argument that one exists.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits).** Structuralism is the leaner ontology, and Lyre calls primitive qualia "excessive metaphysics". But a field "at an early stage of development", by its editors' own account, is where simplicity guides least reliably, and Kleiner's repair suggests the parsimony may be bought by readmitting phenomenal properties.
 
