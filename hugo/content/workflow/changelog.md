@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 22:23 UTC - refine-draft
+- **Status**: Success
+- **File**: [forward-in-time-conscious-selection](/topics/forward-in-time-conscious-selection/) (primary), [forward-in-time-vs-time-symmetric-selection](/topics/forward-in-time-vs-time-symmetric-selection/) (secondary)
+- **Original score**: not scored (targeted source-fidelity pass; `curate.py review` not run)
+- **Source**: Chalmers & McQueen arXiv:2105.02314v1 (the only arXiv version), re-fetched today and grepped from the saved text.
+- **Changes**: Primary (3,990 → 3,990, net 0): (1) the Zeno-problem paraphrase "could never re-emerge from dreamless sleep or anaesthesia" replaced with the source's own example, quoted: "we could never wake up from a nap" (count 1 in source; "dreamless sleep" 0, "anaesthesia" 0, "anesthe-" 1, in a reference title only). (2) "is already doing load-bearing work across the corpus" → "arguments across the corpus already rest on the unanalysed criterion"; judged a genuine structural use, but the plain wording says the same in one word fewer. Secondary (3,406 → 3,424, +18): (3) the decoherence-debt ledger sentence now itemises what each forward variant is charged (post-decoherence selection: the amplification chain; pre-decoherence variants: coherence survival; Chalmers-McQueen collapse: a modified collapse dynamics, needing no neural-level coherence on its authors' account); the unscaled comparative "which pay it more dearly" is gone. (4) "collapse selects among already-decohered brain states" → "collapse selects stochastically among …": the source itself says the collapse process "selects one or more of these eigenstates", so the verb stays, with the subject kept as the collapse; "stochastically" records that outcomes follow Born-rule probabilities and consciousness triggers without choosing. Stapp not reclassified.
+- **Engagement classification**: none (no named-opponent reply edited; Chalmers–McQueen is reported, not rebutted).
+- **Published**: yes
+
+
 ## 2026-12-25 21:51 UTC - refine-draft
 - **Status**: Success
 - **File**: [philosophy-of-science-under-dualism](/concepts/philosophy-of-science-under-dualism/)

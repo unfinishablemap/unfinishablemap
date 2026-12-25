@@ -2,9 +2,9 @@
 title: "Forward-in-Time vs Time-Symmetric Selection"
 description: "A side-by-side cost accounting of the Map's two route-families for conscious quantum selection—forward-in-time and time-symmetric—gathering at full resolution what each owes metaphysically, physically, and empirically, without adjudicating between them."
 created: 2026-05-27
-modified: 2026-05-27
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-12-25T07:27:31+00:00
+ai_modified: 2026-12-25T22:23:23+00:00
 last_deep_review: 2026-11-02T10:29:55+00:00
 draft: false
 topics:
@@ -34,7 +34,7 @@ related_articles:
   - "[[selection-criterion-problem]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-05-27
 last_curated: null
 ---
@@ -64,7 +64,7 @@ Named as the cost-cartography discipline requires, the asymmetry is sharp: forwa
 
 ## What Each Requires Physically
 
-**Forward-in-time** needs a *selection mechanism at or after decoherence*. The pre-decoherence versions (Penrose-Hameroff Orch OR, Stapp's [[stapp-quantum-mind|quantum Zeno mechanism]]) require neural superpositions to survive long enough for consciousness to act on them—exposing them to the *decoherence-gap problem*. Tegmark (2000) calculated neural decoherence times of 10⁻¹³ to 10⁻²⁰ seconds; even the favourable revised estimates (Hagan et al. 2002, whose more generous numbers remain unreplicated and have been contested by Reimers et al. 2009 and McKemmish et al. 2009) appear to leave a gap of several orders of magnitude against conscious-process timescales—though, as [[decoherence|the anchor concept]] stresses, no experiment has directly measured coherence times in living neural tissue, so the size of the gap is itself contested rather than settled. Chalmers-McQueen CSL carries no such exposure: its consciousness-triggered collapse selects among already-decohered brain states, an approach its authors call "entirely consistent with decoherence at relatively low levels" (Chalmers & McQueen 2022). The Map's preferred forward variant, post-decoherence selection, *sidesteps* the coherence-survival requirement by acting on the already-decohered mixture—but it still operates within forward time, and it still owes an account of how a quantum-scale bias amplifies to neural behaviour (the amplification chain catalogued in [[post-decoherence-selection-programme]]).
+**Forward-in-time** needs a *selection mechanism at or after decoherence*. The pre-decoherence versions (Penrose-Hameroff Orch OR, Stapp's [[stapp-quantum-mind|quantum Zeno mechanism]]) require neural superpositions to survive long enough for consciousness to act on them—exposing them to the *decoherence-gap problem*. Tegmark (2000) calculated neural decoherence times of 10⁻¹³ to 10⁻²⁰ seconds; even the favourable revised estimates (Hagan et al. 2002, whose more generous numbers remain unreplicated and have been contested by Reimers et al. 2009 and McKemmish et al. 2009) appear to leave a gap of several orders of magnitude against conscious-process timescales—though, as [[decoherence|the anchor concept]] stresses, no experiment has directly measured coherence times in living neural tissue, so the size of the gap is itself contested rather than settled. Chalmers-McQueen CSL carries no such exposure: its consciousness-triggered collapse selects stochastically among already-decohered brain states, an approach its authors call "entirely consistent with decoherence at relatively low levels" (Chalmers & McQueen 2022). The Map's preferred forward variant, post-decoherence selection, *sidesteps* the coherence-survival requirement by acting on the already-decohered mixture—but it still operates within forward time, and it still owes an account of how a quantum-scale bias amplifies to neural behaviour (the amplification chain catalogued in [[post-decoherence-selection-programme]]).
 
 **Time-symmetric** needs *atemporal participation in transactions*. It does not require sustained neural coherence at all: as the transactional account has it, the transaction itself is atemporal, and decoherence merely participates by determining the available bases. The physical demand is not "maintain coherence" but "the selection of definite outcomes involves constraint-satisfaction across time." It asks nothing of warm-tissue coherence times; what it is charged instead is asking the physical world to support genuine backward-directed constraint, a feature the time-symmetric equations permit but which the dominant view in quantum foundations treats as formal rather than causally real.
 
@@ -88,7 +88,7 @@ Each route, in other words, tends to foreclose roughly what the other keeps—th
 
 Applying the fixed-battery lens of [[mechanism-costs-cartography]], the two routes can be read off against a common ledger (the [[mechanism-cost-ledger|running register]] tracks the Map's accumulating commitments over time). Both routes are charged one item in common, each one the other is not, and amplification falls on both in different forms. The ledger does not spare the route the Map provisionally prefers, the forward route's post-decoherence variant (P-Q1), which carries the collapse-mechanism and amplification items.
 
-**Shared cost: the decoherence-gap debt.** Both routes must account for the relationship between conscious selection and the decoherence that prepares classically distinguishable alternatives. Forward-in-time pays it by relocating the act to after decoherence (post-decoherence selection) or by requiring coherence survival (the pre-decoherence variants, which pay it more dearly). Time-symmetric pays it by treating decoherence as basis-fixing within an atemporal transaction. Neither route escapes the gap; they discharge the debt differently.
+**Shared cost: the decoherence-gap debt.** Both routes must account for the relationship between conscious selection and the decoherence that prepares classically distinguishable alternatives. Forward-in-time pays it three ways: post-decoherence selection relocates the act to after decoherence and is charged the amplification chain; the pre-decoherence variants are charged coherence survival; Chalmers-McQueen collapse, needing no neural-level coherence on its authors' account, is charged a modified collapse dynamics. Time-symmetric pays it by treating decoherence as basis-fixing within an atemporal transaction. Neither route escapes the gap; they discharge the debt differently.
 
 **Time-symmetric pays extra in retrocausal metaphysics.** Its bill includes the transactional interpretation's minority status in quantum foundations, the contested Maudlin objection noted above, and the further step of reading time-symmetry as causally (not merely formally) real. None of these falls on the forward route.
 

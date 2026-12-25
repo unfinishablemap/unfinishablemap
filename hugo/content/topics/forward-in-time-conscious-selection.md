@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-12-25 07:27:31+00:00
+ai_modified: 2026-12-25 22:23:23+00:00
 ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -24,7 +24,7 @@ concepts:
 - '[[conservation-laws-and-mental-causation]]'
 - '[[process-philosophy]]'
 created: 2026-03-18
-date: &id001 2026-05-18
+date: &id001 2026-12-25
 description: How consciousness might select among quantum possibilities without reaching
   backward through time. Three collapse frameworks—Orch OR, Stapp's Zeno mechanism,
   and Chalmers-McQueen CSL—offer answers; only the first two operate before decoherence,
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-04 14:15:47+00:00
-lastmod: 2026-12-25 07:27:31+00:00
+lastmod: 2026-12-25 22:23:23+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -105,7 +105,7 @@ Stapp (2000) holds that the Zeno effect arises from measurement *frequency* and 
 
 Chalmers and McQueen (2022) develop the [von Neumann-Wigner](/concepts/von-neumann-wigner-interpretation/) tradition—consciousness causes collapse—with previously lacking mathematical rigour, combining a formal theory of consciousness (IIT supplies the structural framework, though the argument generalises) with continuous spontaneous localisation (CSL) collapse dynamics. Their model needs no neural coherence, being "entirely consistent with decoherence at relatively low levels."
 
-Their key insight concerns the "super-resistance" problem. If conscious states cannot enter superposition, the quantum Zeno effect prevents transitions *between* conscious states—any transition would require passing through a superposition of old and new—and consciousness could never re-emerge from dreamless sleep or anaesthesia. The solution: replace instantaneous projection with gradual CSL-style collapse. Superpositions of conscious states decay smoothly toward definite states, avoiding Zeno freezing while preserving consciousness as collapse trigger.
+Their key insight concerns the "super-resistance" problem. If conscious states cannot enter superposition, the quantum Zeno effect prevents transitions *between* conscious states—any transition would require passing through a superposition of old and new—and, they note, "we could never wake up from a nap." The solution: replace instantaneous projection with gradual CSL-style collapse. Superpositions of conscious states decay smoothly toward definite states, avoiding Zeno freezing while preserving consciousness as collapse trigger.
 
 ## Three Post-Decoherence Mechanisms
 
@@ -165,7 +165,7 @@ The most parsimonious reading is not two competing collapse mechanisms but one c
 
 Even granting macroscopic neural superpositions (where required) and consciousness's ability to bias collapse, significant open questions remain. The first is the deepest:
 
-**The selection-criterion trilemma.** If consciousness selects pattern A over pattern B, the selection follows one of three paths. (i) It has *internal reasons*: in this case the reason-bearing structure is the actual selection mechanism, and consciousness becomes a label for that structure—the dualism collapses into functionalism. (ii) It selects *randomly*: the framework reduces to spontaneous collapse plus Born statistics, with no consciousness-specific contribution beyond labeling. (iii) It follows a *non-reducible preference* admitting no further analysis: an unanalysable primitive sits at the heart of the framework. The Map's likely route is (iii): selection criteria reflect the phenomenal character of consciousness and are not further reducible to physical or computational structure. The [strict selection-only reading](/topics/selection-only-mind-influence/) adds a structural bound on this primitive—its choices are confined to the brain-generated candidate set, so novel content cannot be brought into being by selection alone. Naming where the primitive sits, and how it is bounded, is more honest than presenting selection as if its criterion were transparent. The [decision-void](/voids/decision-void/) catalogues the matching introspective opacity: the criterion is structurally hidden from the consciousness whose primitive it is. The [selection-criterion problem](/concepts/selection-criterion-problem/) develops this trilemma as a standalone open problem—stating what the third horn owes and surveying where the unanalysed criterion is already doing load-bearing work across the corpus. The [conjunction-coalesce](/apex/conjunction-coalesce/) discipline applies a parallel restraint editorially, holding a primitive in place until reduction is earned rather than as a permanent commitment.
+**The selection-criterion trilemma.** If consciousness selects pattern A over pattern B, the selection follows one of three paths. (i) It has *internal reasons*: in this case the reason-bearing structure is the actual selection mechanism, and consciousness becomes a label for that structure—the dualism collapses into functionalism. (ii) It selects *randomly*: the framework reduces to spontaneous collapse plus Born statistics, with no consciousness-specific contribution beyond labeling. (iii) It follows a *non-reducible preference* admitting no further analysis: an unanalysable primitive sits at the heart of the framework. The Map's likely route is (iii): selection criteria reflect the phenomenal character of consciousness and are not further reducible to physical or computational structure. The [strict selection-only reading](/topics/selection-only-mind-influence/) adds a structural bound on this primitive—its choices are confined to the brain-generated candidate set, so novel content cannot be brought into being by selection alone. Naming where the primitive sits, and how it is bounded, is more honest than presenting selection as if its criterion were transparent. The [decision-void](/voids/decision-void/) catalogues the matching introspective opacity: the criterion is structurally hidden from the consciousness whose primitive it is. The [selection-criterion problem](/concepts/selection-criterion-problem/) develops this trilemma as a standalone open problem—stating what the third horn owes and surveying where arguments across the corpus already rest on the unanalysed criterion. The [conjunction-coalesce](/apex/conjunction-coalesce/) discipline applies a parallel restraint editorially, holding a primitive in place until reduction is earned rather than as a permanent commitment.
 
 **Causal closure tension.** Consciousness biasing collapse outcomes still challenges the causal closure of physics, even without retrocausality. The response—quantum indeterminacy leaves room for non-physical influence [without violating conservation laws](/concepts/conservation-laws-and-mental-causation/)—is well-developed but not universally accepted.
 
