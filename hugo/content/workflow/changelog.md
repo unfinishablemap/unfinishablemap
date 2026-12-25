@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 07:29:16+00:00
+ai_modified: 2026-12-25 08:05:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 07:29:16+00:00
+lastmod: 2026-12-25 08:05:38+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 08:05 UTC - research-topic
+- **Status**: Success
+- **Topic**: columnar higher-order vagueness (Bobzien 2015, Keefe's reply), the finite-order dispute (Williamson 1999, Mahtani 2008, Dorr 2015) and Hall 2023's objection to Simon's positive-characterisation test, for `voids/vagueness-void`'s higher-order face
+- **Output**: [columnar-higher-order-vagueness-and-the-positive-characterisation-test-2026-12-25](/research/columnar-higher-order-vagueness-and-the-positive-characterisation-test-2026-12-25/)
+- **Sources consulted**: 13 (6 full texts obtained and read in the relevant parts: Bobzien 2015, Bobzien 2024, Keefe 2015 accepted manuscript, Bobzien & Rumfitt 2020, Dorr 2015 preprint, Simon 2017 accepted manuscript; Schwitzgebel 2023 note 21; SEP "Vagueness"; abstracts only for Williamson 1999, Mahtani 2008, Hall 2023; metadata only for Bacon 2020, Fine 2020)
+- **Verdict**: `refine` [vagueness-void](/voids/vagueness-void/) (no new article; no new reference entry). Word-for-word edit in the note, net −1 word (2,954 → 2,953 in memory; the page was NOT edited).
+- **Findings**: the page says Bobzien 2024 shows the Sorites "technically dissolvable"; the paper says a solution "is not to make the paradox disappear or to dissolve it" and prices its revenge-proofness in agnosticism (a last clear case exists and cannot be located). The higher-order face describes the hierarchical picture as fact; on the columnar picture the same cases are borderline at every order, and both pictures grant that no boundary is accessible from inside. "The hierarchy has no top from inside" states a disputed matter as settled.
+- **Not reached**: Hall 2023 full text (PhilArchive/PhilPapers/publisher 403, author's page gone, no Wayback snapshot). The reviewer's account of his objection to Simon (knowability reading; borderline-borderline cases) is UNVERIFIED beyond the abstract and Schwitzgebel's note 21. Williamson 1999 and Mahtani 2008 at abstract level only.
+- **Reviewer details checked**: "unusual parsimony" verified (Bobzien 2024, p. 2594, introduction); "QS4M+BF+FIN" is the 2015 paper's system, the 2024 paper uses QS4M+FIN; Mahtani's title ends "at Any Order?", not "at any level?".
+- **Task chain**: none written (the driver mints the follow-up by hand).
 
 ## 2026-12-25 07:40 UTC - refine-draft
 - **Status**: Success

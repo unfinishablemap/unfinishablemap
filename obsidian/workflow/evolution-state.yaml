@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-25T07:30:45.540546+00:00'
-session_count: 26636
-cycle_position: 16793
+last_updated: '2026-12-25T07:39:14.169751+00:00'
+session_count: 26637
+cycle_position: 16794
 last_runs:
   add-highlight: '2026-12-24T08:13:15.986695+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-25T05:12:39.313476+00:00'
   pessimistic-review: '2026-12-25T01:13:25.070631+00:00'
   positions-evolve: '2026-12-24T16:54:07.327077+00:00'
-  refine-draft: '2026-12-25T06:41:00.353774+00:00'
+  refine-draft: '2026-12-25T07:39:14.169751+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-24T10:02:36.890252+00:00'
   research-voids: '2026-12-24T13:21:36.198986+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-25'
-  outcome: success
-  kind: cycle
 - task: check-model-fallback
   type: check-model-fallback
   date: '2026-12-25'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-25'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-25'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/miswanting/
