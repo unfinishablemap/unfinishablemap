@@ -1,14 +1,27 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 04:44:19+00:00
+ai_modified: 2026-12-25 04:57:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 04:44:19+00:00
+lastmod: 2026-12-25 04:57:04+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 04:57 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-25
+- **Subject**: `voids/vagueness-void` (recent; all three reviewers read the same page)
+- **Coverage**: 3/3 reviewers processed (sources: ChatGPT 6.3 Astra Extra High, Claude Fable 5.2, Gemini 4 Neon)
+- **Clusters**: 14 convergent after adjudication against the live page (11 flagged by all three), 6 singleton (1 tasked: L66/L113, upheld at source), 1 open split (the L80 Schwitzgebel gloss, 2–1, not resolved by count), 7 divergences
+- **Tasks upgraded**: 8 (P3→P2: 8, P2→P1: 0). Heading prefix and one `Convergence` line each; Notes untouched
+- **Tasks deduplicated**: 0. Minted: 0. Active task count 835 before and after; P2 17 → 25
+- **Carry added**: one line on the introspective-face task: verify at Schwitzgebel 2023 full text before changing L80
+- **Not carried as fact**: Gemini's "unusual parsimony" quotation and "QS4M+BF+FIN" (both failed the abstract check)
+- **Article edits**: none
+- **Output**: [outer-review-synthesis-2026-12-25](/reviews/outer-review-synthesis-2026-12-25/)
 
 ## 2026-12-25 04:44 UTC - collect-gemini-review + outer-review
 - **Status**: Success
