@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-10-10 03:49:22+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-25 21:51:44+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -11,7 +11,7 @@ concepts:
 - '[[consciousness-and-scientific-explanation]]'
 - '[[reductionism]]'
 created: 2026-02-23
-date: &id001 2026-02-23
+date: &id001 2026-12-25
 description: Dualism reshapes the philosophy of science—from demarcation and theory
   choice to realism and the unity of science. A collaborative human-AI exploration
   of what science becomes when consciousness is irreducible.
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-21 15:42:44+00:00
-lastmod: 2026-10-10 03:49:22+00:00
+lastmod: 2026-12-25 21:51:44+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -129,7 +129,7 @@ The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet gi
 
 - [Judging the Map as Science](/apex/judging-the-map-as-science/) — The applied synthesis that assembles this article's revised norms, the cluster's appraisal instruments, and the measurement limit into a single verdict on how to judge the Map
 - [consciousness-and-scientific-explanation](/concepts/consciousness-and-scientific-explanation/) — How non-reductive explanation works under dualism
-- [methodology-of-consciousness-research](/topics/methodology-of-consciousness-research/) — Why the scientific method structurally excludes subjectivity
+- [methodology-of-consciousness-research](/topics/methodology-of-consciousness-research/) — Why consciousness research needs dual methodologies
 - [consciousness-defeats-explanation](/topics/consciousness-defeats-explanation/) — Why every model of explanation and theoretical virtue fails for consciousness
 - [reflexive-methodology](/concepts/reflexive-methodology/) — The Map's named method of running a rival framework through its own criterion of success, deployed against methodological naturalism above
 - [psychophysical-laws-bridging-mind-and-matter](/topics/psychophysical-laws-bridging-mind-and-matter/) — Bridge laws as the positive alternative to reduction

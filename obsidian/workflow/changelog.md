@@ -6,6 +6,11 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 ---
 
 
+## 2026-12-25 21:51 UTC - refine-draft
+- **Status**: Success
+- **File**: [[philosophy-of-science-under-dualism]]
+- **Changes**: Further Reading gloss for [[methodology-of-consciousness-research]] changed from "Why the scientific method structurally excludes subjectivity" to "Why consciousness research needs dual methodologies", the wording the sibling [[consciousness-and-scientific-explanation]] adopted on 2026-11-01 and the linked page's lead supports ("The persistent need for dual methodologies"). The old gloss went beyond the linked page and cut against the Map's position that dualism denies reducibility, not investigability. No other live or archived page carries the old gloss. Applied inline by the driver.
+
 ## 2026-12-25 21:36 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/palette-extension-void]]
