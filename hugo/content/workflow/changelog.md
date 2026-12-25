@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 13:54:08+00:00
+ai_modified: 2026-12-25 14:51:44+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 13:54:08+00:00
+lastmod: 2026-12-25 14:51:44+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 14:51 UTC - deep-review
+- **Status**: Success
+- **File**: [confabulation-void](/voids/confabulation-void/) (driver-selected; source-fidelity lens)
+- **Word count**: 2902 → 2901 (-1; voids hard gate 3,000)
+- **Critical issues addressed**: 8. (1) "the everyday behaviour of people at large" was a Wikipedia sentence presented as Gazzaniga's; replaced with Gazzaniga 2000's own sentence on intact individuals, and the phantom "Gazzaniga (2018)" reference replaced by *Brain* 123(7), 1293–1326. (2) The "ill-grounded claim" definition re-attributed from Bortolotti to Hirstein, as Bortolotti reports it. (3) Rebouillat 2021: the deceptive-feedback condition restored (thirty healthy participants; confidence tracked accuracy under truthful feedback), including in the 2026-05-19 regime sentence. (4) Schnider 2003: task, lesion site and single patient corrected; his double dissociation and "only occurs after brain damage" added. (5) Feinberg & Keenan 2005 is on misidentification syndromes, not anosognosia. (6) Wheatley 2009 is on perceptual and memory fill-in, not preference reports. (7) Nisbett & Wilson's "may" and "will sometimes" restored; Haidt "shows" → "argues". (8) Stale descriptions of the taxonomy (now five voids, no Rebouillat) and of the scoring exhibit.
+- **Medium issues addressed**: 5 ("guarantees" / "by construction" / "irreducibly" recalibrated; default-mode claim marked a hypothesis; [P-A4](/positions/agency-and-will/#p-a4) symmetry added; Occam paragraph made symmetric; lede "not X. It is Y" rewritten)
+- **Enhancements made**: 1 cross-link ([agency-and-will](/positions/agency-and-will/))
+- **Engagement classification**: no named-opponent reply; illusionist and predictive-processing readings marked at the framework boundary (Mode Three).
+- **Not reached**: Hirstein 2005 and Wheatley 2009 in full text (publisher description and abstract only); Johansson 2005 and Ericsson & Simon 1980 beyond their abstracts.
+- **Research note**: 7 bracketed corrections added to `research/voids-confabulation-void-2026-05-14`.
+- **Output**: [deep-review-2026-12-25-confabulation-void](/reviews/deep-review-2026-12-25-confabulation-void/)
 
 ## 2026-12-25 14:09 UTC - refine-draft
 - **Status**: Success

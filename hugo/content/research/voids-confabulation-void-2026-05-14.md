@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-14
-ai_modified: 2026-10-19 22:44:52+00:00
-ai_system: claude-opus-4-7+claude-opus-5-5
+ai_modified: 2026-12-25 14:49:45+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[introspection]]'
@@ -14,7 +14,7 @@ date: &id001 2026-05-14
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-10-19 22:44:52+00:00
+lastmod: 2026-12-25 14:49:45+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -79,7 +79,7 @@ Confabulation — the production of plausible-sounding but ungrounded explanatio
   - In a split-brain patient, when the right hemisphere is shown a snow scene and the left hemisphere a chicken claw, and the patient is asked to point with each hand to a related image (snow shovel for the right hemisphere, chicken for the left), the verbally-dominant left hemisphere — which has no access to *why* the left hand chose the shovel — confabulates an explanation: "you need a shovel to clean out the chicken shed."
   - The left hemisphere does *not* report the correct answer ("I don't know why my left hand pointed to the shovel"). It produces a confidently asserted post-hoc narrative.
   - Gazzaniga: "the left hemisphere is far more inventive in interpreting facts than the right hemisphere's more truthful, literal approach."
-  - The mechanism scales: it "applies to the everyday behaviour of people at large," not only to split-brain patients.
+  - The mechanism scales: it "applies to the everyday behaviour of people at large," not only to split-brain patients. [Correction 2026-12-25: this is a sentence of the Wikipedia article "Left-brain interpreter" ("it has since been shown to apply to the everyday behavior of people at large"), respelled; it is not Gazzaniga's wording. Gazzaniga (2000, *Brain* 123(7), 1293–1326) does extend the interpreter to intact brains, citing Schachter and Singer: "In neurologically intact individuals, the interpreter does not hesitate to generate spurious explanations for sympathetic nervous system arousal." The shovel quotation is patient P.S.'s, reported in the same paper.]
 - **Tenet alignment**: Bidirectional Interaction — the interpreter retrofits agency talk onto outcomes whose actual causal origin is opaque even to itself. If consciousness has any non-physical influence on the physical (Tenet 2), the interpreter is the most likely site at which that influence would be over-reported (every action is given a consciousness-side explanation regardless of how the cause distributed across substrate). Dualism — the interpreter is structurally separable from the witnessing it claims to deliver.
 - **Quote**: "Sensory information is fed into an explanatory module which Gazzaniga calls the Interpreter, residing in the left hemisphere of the brain."
 
@@ -90,7 +90,7 @@ Confabulation — the production of plausible-sounding but ungrounded explanatio
   - Confabulation is "the failure of a normal checking or censoring process in the brain — the failure to recognise that a false answer is fantasy, not reality."
   - The creative production of plausible-sounding response and the checking of that response are *separable* brain processes; confabulation results when production proceeds without checking.
   - Confabulation is dimensional: "delusion-like beliefs and confabulation-like fabrications are commonly seen in healthy individuals, suggesting that the boundary between pathological and nonpathological confabulation is not always clear-cut."
-  - Wheatley's chapter "Everyday confabulation" extends the Hirstein framework to ordinary self-explanation in healthy adults.
+  - Wheatley's chapter "Everyday confabulation" extends the Hirstein framework to ordinary self-explanation in healthy adults. [Correction 2026-12-25: the chapter's abstract (OUP, pp. 203–222) describes demonstrations of "how the healthy brain fills in gaps, alters perceptions of time and space, and subsequently generates false beliefs": perception and memory, not taste, choice or preference reports.]
 - **Tenet alignment**: Dualism — separability of generation and checking maps onto the question of whether either process is consciousness-side. Occam's Razor Has Limits — the production module's parsimony heuristic is what *generates* the felt-simplicity of confabulated explanations, undermining simplicity-as-evidence inferences.
 - **Quote**: "The creative ability to construct a plausible-sounding response and some ability to check that response are separate in the human brain."
 
@@ -100,7 +100,7 @@ Confabulation — the production of plausible-sounding but ungrounded explanatio
 - **Key points**:
   - "Lesions of orbitofrontal areas and anterior cingulate cortex induce confabulations by altering reality monitoring and representation of ongoing reality." Damage to posterior medial OFC (area 13) is the maximal lesion in patients who confuse memory with present reality.
   - "Reality filtering is not about knowing to what episode in the past a memory refers but whether it pertains to present reality or not." Spontaneous confabulators retrieve correct memories but cannot inhibit the irrelevant ones.
-  - In healthy subjects, repeated runs of an associative task activate posterior medial OFC — the same region whose damage produces spontaneous confabulation. The filter is *always running*, sub-personally, in healthy adults.
+  - In healthy subjects, repeated runs of an associative task activate posterior medial OFC — the same region whose damage produces spontaneous confabulation. The filter is *always running*, sub-personally, in healthy adults. [Correction 2026-12-25: Schnider (2003) reports posteromedial orbitofrontal activation in healthy subjects in the second run of a continuous recognition task, which requires separating presently relevant from presently irrelevant memories; "ordinary associative task" and "always running" are not his. He also reports a double dissociation between spontaneous and provoked confabulation and writes that the former "only occurs after brain damage".]
   - Patients act on confabulated content (e.g., believing they need to feed children who have grown up decades ago) — confabulation is not merely verbal report but cognitive commitment.
 - **Tenet alignment**: Dualism — the reality filter operates pre-consciously; what reaches consciousness has already been filtered, and the filtering process is constitutively unwitnessable from inside. Bidirectional Interaction — if consciousness influences the physical via [amplification of small effects](/voids/amplification-void/), the filtering layer between substrate and report is what makes the actual influence-pattern unrecoverable from introspection.
 - **Quote**: "Spontaneous confabulators fail to suppress (inactivate) evoked memories that do not pertain to ongoing reality."
@@ -123,7 +123,7 @@ Confabulation — the production of plausible-sounding but ungrounded explanatio
 - **URL**: https://link.springer.com/article/10.1007/s13164-017-0367-y | https://link.springer.com/article/10.1007/s11245-019-09631-y | https://link.springer.com/article/10.1007/s11245-019-09668-z
 - **Type**: Philosophical-psychological monograph + journal articles
 - **Key points**:
-  - Confabulation as ill-grounded claim: "an ill-grounded claim people make when they do not realise that their claim is ill-grounded." The not-realising is constitutive, not incidental.
+  - Confabulation as ill-grounded claim: "an ill-grounded claim people make when they do not realise that their claim is ill-grounded." The not-realising is constitutive, not incidental. [Correction 2026-12-25: in Bortolotti (2018) this wording reports Hirstein's (2005) definition ("confabulation has been defined as an ill-grounded claim people make when they do not realise that their claim is ill-grounded (Hirsten 2005)", sic); it is not her own formulation. She adds that an ill-grounded claim may be true "by accident".]
   - Bortolotti distinguishes mental-state self-attribution (often roughly correct: I do feel afraid) from causal self-explanation (often confabulated: *because* of X). The Map's translation: the *that*-of mental content is more accessible than the *why* of its production.
   - Confabulation has *epistemic costs* (false beliefs propagate, ill-grounded explanations are taken seriously) and *non-epistemic benefits* (sense of competence, narrative coherence, social functioning). The pervasiveness face is partly defended by these benefits.
   - The mind-shaping framework (Bortolotti & McGeer): rather than confabulation undermining first-person authority, it can be a tool that stabilises self-regulation — but at the cost of accurate self-knowledge.
@@ -145,7 +145,7 @@ Confabulation — the production of plausible-sounding but ungrounded explanatio
 - **Type**: Recent empirical paper + reference encyclopedia + critical philosophical reply
 - **Key points**:
   - **Confidence-accuracy reversal**: "Deceptive cues overturn the classical relationship between confidence and accuracy: introspective failures are associated with higher confidence than genuine introspective reports."
-  - When internal decision evidence is weak, participants show *high* confidence for confabulations. The felt signal that would mark confabulation operates inversely to the criterion it would need to track.
+  - When internal decision evidence is weak, participants show *high* confidence for confabulations. The felt signal that would mark confabulation operates inversely to the criterion it would need to track. [Correction 2026-12-25: the inversion was found only after deceptive feedback (25% of trials; thirty healthy participants reporting which object they had attended, scored against EEG-decoded attention). With informative feedback confidence tracked accuracy, and the authors conclude that introspection is "neither a direct reading of internal variables nor a mere retrospective illusion".]
   - The introspection-illusion framework treats this as one face of a broader phenomenon: people "wrongly think they have direct insight into the origins of their mental states, while treating others' introspections as unreliable" — an asymmetry recognised in social psychology since the 1970s.
   - Some philosophers (Schwitzgebel-style sceptics; the Synthese 2019 reply) argue the inability to distinguish confabulations from accurate self-reports gives "empirically motivated scepticism" about *all* introspective insight into one's own decision-making.
 - **Tenet alignment**: Dualism — the highest-stakes prediction of dualism in this area is that the felt-rightness of an introspective report is generated by a separable system from the report-content itself, so the felt signal cannot mark accuracy. The 2021 finding is exactly this. Occam's Razor Has Limits — high confidence in simple confabulated explanations is what the parsimony heuristic *systematically rewards*.
@@ -193,7 +193,7 @@ Bortolotti's "ill-grounded claim people make when they do not realise that their
 
 #### 3. Pervasiveness Face — The Continuum Cannot Be Self-Located
 
-Hirstein's framework treats confabulation as dimensional: clinical Korsakoff cases at one end, anosognosic confabulation in the middle, ordinary post-hoc rationalisation at the other end, with no clean demarcation. Wheatley's "everyday confabulation" extends the empirical case to healthy adults. Haidt's moral-dumbfounding work shows that even in *strongly held* moral judgements, the reasoning is post hoc — confabulation is the ordinary mode for one entire domain of self-explanation. Bortolotti shows that ill-grounded explanations have non-epistemic benefits that maintain the practice.
+Hirstein's framework treats confabulation as dimensional: clinical Korsakoff cases at one end, anosognosic confabulation in the middle, ordinary post-hoc rationalisation at the other end, with no clean demarcation. Wheatley's "everyday confabulation" extends the empirical case to healthy adults. Haidt's moral-dumbfounding work shows that even in *strongly held* moral judgements, the reasoning is post hoc — confabulation is the ordinary mode for one entire domain of self-explanation. Bortolotti shows that ill-grounded explanations have non-epistemic benefits that maintain the practice. [Correction 2026-12-25: the three-point continuum with "no clean demarcation" was not found at any source reached (the book is access-restricted; the publisher's description supports only "Normal people, too, sometimes have a tendency to confabulate"), and Schnider's double dissociation counts against a single continuum. Wheatley's chapter concerns perceptual and memory fill-in.]
 
 The void in this face is not just that confabulation happens — it is that the *fraction* of one's own self-explanations that are confabulated rather than veridical is unknowable from inside. The detection face guarantees that any sample of one's own introspective reports will *feel* uniformly veridical; the pervasiveness face says that this felt uniformity is uninformative about actual proportion. This is the most epistemically damaging face: it makes any first-person estimate of "how often do I confabulate?" itself a candidate confabulation.
 
@@ -202,7 +202,7 @@ The seam is irreducible. Generation explains *why* there is content where there 
 ### Evidence the Limit is Genuinely Structural (Not Merely Difficult)
 
 - **Replication-survival**: The original Nisbett & Wilson (1977) finding has been re-tested for nearly 50 years and the pattern of dissociation between actual causes and reported causes survives, even where original specific paradigms (e.g., Johansson-Hall choice blindness) have been tightened. The Grassi et al. (2025) replication qualifies the *prevalence* of the Johansson-Hall effect but *strengthens* the structural claim by showing covert (pupillometric) detection alongside overt (verbal) failure. [Superseded 2026-10-19: Grassi et al. themselves conclude the opposite; see the correction under the Johansson entry.]
-- **Lesion convergence**: Schnider's orbitofrontal reality-filter mechanism, Feinberg's right-hemisphere anosognosia, and Gazzaniga's split-brain interpreter all triangulate on the same architecture: a generative module without an integrated checking module produces confident false content. Different lesion patterns produce different confabulation profiles, ruling out a single neural locus, supporting the systemic-architecture interpretation.
+- **Lesion convergence**: Schnider's orbitofrontal reality-filter mechanism, Feinberg's right-hemisphere anosognosia, and Gazzaniga's split-brain interpreter all triangulate on the same architecture: a generative module without an integrated checking module produces confident false content. Different lesion patterns produce different confabulation profiles, ruling out a single neural locus, supporting the systemic-architecture interpretation. [Correction 2026-12-25: Feinberg & Keenan (2005) is about delusional misidentification syndromes (Capgras, asomatognosia), which it ties to frontal and right-hemisphere damage; it is not a study of anosognosia.]
 - **Healthy-adult continuity**: Wheatley, Bortolotti, Haidt, and the introspection-illusion literature show the same structural feature operating in healthy adults — not as a marginal phenomenon but as the ordinary mode for whole domains (moral judgement, choice justification, preference explanation, taste reports).
 - **Confidence-accuracy reversal**: The Rebouillat et al. 2021 finding is the strongest single piece of evidence the felt signal is structurally unavailable as a confabulation-detector. If confidence tracked accuracy in the right direction even weakly, the void would be merely difficult; with the relationship inverted in the conditions that matter, the void is structural.
 
