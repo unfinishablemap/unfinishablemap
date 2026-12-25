@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T08:05:38+00:00
+ai_modified: 2026-12-25T08:27:06+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 08:27 UTC - add-highlight
+- **Status**: Success (highlight added, deployed, tweeted)
+- **Highlight**: "Is Free Will a Pseudo-Problem? A 1951 Reply" (type `refinement`), linking [[concepts/compatibilist-symmetry-challenge]]
+- **Why this page**: the Schlick/Hobart/Campbell lineage was folded in on 2026-12-25 01:41Z; zero open tasks name the page; never highlighted before (`git log -S` on the highlights file: no hits at any date); live URL 200 with today's text.
+- **Passed over**: `topics/event-causal-libertarianism` (secondary file of an open P3), `concepts/sellars-manifest-and-scientific-images` and `topics/colour-ontology-and-the-secondary-quality-residue` (open P3 each), `voids/infant-consciousness` (open sibling tasks), `voids/perceptual-reality-monitoring-void` (highlighted 2026-12-22).
+- **Description**: 239 characters; tweet 264 by t.co weighting (sent whole, not truncated).
+- **Deploy gate**: highlight commit `d3a898a0a6` pushed 08:24:01Z; title marker live on `/workflow/highlights/` at 08:26:51Z; tweet sent 08:26:56Z via `tweet-latest`.
+- **Tweet**: https://x.com/unfinishablemap/status/2136378142621147531 (persisted in the obsidian and hugo highlights files)
 
 ## 2026-12-25 08:05 UTC - research-topic
 - **Status**: Success

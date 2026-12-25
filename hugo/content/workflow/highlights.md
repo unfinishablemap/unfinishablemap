@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-25T08:23:25+00:00'
+ai_modified: '2026-12-25T08:27:06+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -10,7 +10,7 @@ date: '2026-12-25'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-25 08:23:25+00:00
+lastmod: 2026-12-25 08:27:06+00:00
 modified: '2026-12-25'
 related_articles:
 - '[[workflow]]'
@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Moritz Schlick called free will a “pseudo-problem” in 1930. In 1951 C. A. Campbell made two demands. On our reading, later compatibilists meet one, backward-looking responsibility; a categorical “could have acted otherwise” is the residue.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2136378142621147531  
 **Link**: [compatibilist-symmetry-challenge](/concepts/compatibilist-symmetry-challenge/)
 
 ---
