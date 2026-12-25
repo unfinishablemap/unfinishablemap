@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 10:08:07+00:00
+ai_modified: 2026-12-25 10:41:50+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 10:08:07+00:00
+lastmod: 2026-12-25 10:41:50+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 10:41 UTC - check-links
+- **Status**: Success (0 real defects)
+- **Crawler**: `.claude/skills/check-links/scripts/check_links.py` functions with an instrumented crawl loop (counts + every referrer, not just the first), own ephemeral server, after a fresh sync.
+- **Counts**: 11,772 unique internal URLs checked from 514,836 link instances; 11,347 returned 200; 425 returned 404. Of the 404s: 376 class (a) archived URLs covered by `hugo/static/_redirects` (all 376 have an archive copy and a 200 redirect destination; referrers are workflow/reviews/archive plus 7 research-note links, none from topics/concepts/voids/apex/positions/tenets/project); 49 class (b) hardcoded paths quoted only in workflow/reviews pages; 0 real.
+- **Checker blind spot found**: the dev server also serves leftover files from the on-disk `hugo/public/` build (dated 02:45 UTC), so 19 archived URLs (including today's `/concepts/timing-gap-problem/`) answered 200 with stale pre-archive HTML. Compared every 200 against a fresh build in a scratch directory: all 19 are redirected and none is linked from a live content section, so nothing was masked this run. A page archived without a redirect would be invisible to the checker until `hugo/public/` is cleared.
+- **Second blind spot**: absolute `https://unfinishablemap.org/...` links count as external and are never crawled. Checked by hand: 1,025 in live and research sections, 1,022 resolve, 2 are the placeholder `/section/slug/` examples in `project/writing-style`, 1 is stale: `concepts/sign-problem-for-conscious-observation` reference 1 still cites "The Timing Gap Problem" at `/concepts/timing-gap-problem/` (redirected, so it works, but it names the article archived today).
+- **Today's changes**: no live content page links `/concepts/timing-gap-problem/`; the archive page renders at `/archive/concepts/timing-gap-problem/` with the notice linking the successor, and `_redirects` line 137 covers the old URL. New anchors verified by hand in Hugo source and rendered HTML: `#p-v3`, `#p-a4`, `#tenet-3-standing` (each an explicit `<span id>`, each rendered once). `/workflow/highlights/` renders and the 2026-12-25 highlight links `/concepts/compatibilist-symmetry-challenge/` (200).
+- **Not tested**: the crawler strips fragments, so anchors other than the three above were not tested.
 
 ## 2026-12-25 10:08 UTC - refine-draft
 - **Status**: Success
