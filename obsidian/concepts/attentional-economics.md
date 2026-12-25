@@ -2,9 +2,9 @@
 title: "Attentional Economics"
 description: "Agency is the allocation of attention over time. Within the Map's framework, attention training is metaphysically agency-enhancing: freedom scales with skill."
 created: 2026-01-31
-modified: 2026-11-01
+modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-19T17:13:49+00:00
+ai_modified: 2026-12-25T20:53:12+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -31,7 +31,7 @@ last_deep_review: 2026-07-16T18:08:59+00:00
 
 If consciousness influences the physical world through attention—as The Unfinishable Map's [[attention-as-interface|attention-as-interface hypothesis]] proposes—then agency is fundamentally about how attention gets allocated over time. The deepest unit of will is not the discrete "decision" but the *sustained direction of attention*: what gets stabilised, what gets released, what gets held against competing claims. This is attentional economics—the budgeting and investment of a finite conscious resource that shapes which possibilities become actual.
 
-The implication is striking: **freedom scales with attentional skill**. Practices that train attention—meditation, contemplative inquiry, cognitive-behavioural refocusing—are not merely therapeutic tools. They are *metaphysically agency-enhancing* within the Map's framework.
+The implication is striking: **freedom scales with attentional skill**—skill in allocating a narrow channel. Practices that train attention—meditation, contemplative inquiry, cognitive-behavioural refocusing—are not merely therapeutic tools. They are *metaphysically agency-enhancing* within the Map's framework.
 
 ## The Economic Framing
 
@@ -82,7 +82,7 @@ The framework yields a practical corollary: *improving attentional skills increa
 | Meta-awareness | Noticing where attention has gone | Ability to redirect attention deliberately |
 | Cognitive defusion | Separating attention from content | Ability to disengage from unhelpful patterns |
 
-These aren't merely subjective improvements. Within the Map's framework, they are *expansions of conscious causal power*. A meditator who can sustain focus for thirty minutes has more "attentional capital" to invest than someone whose attention scatters every thirty seconds.
+These aren't merely subjective improvements. Within the Map's framework, they are *expansions of conscious causal power*. A meditator who can sustain focus for thirty minutes has more "attentional capital" to invest than someone whose attention scatters every thirty seconds. Training seems not to widen the channel: Zheng and Meister report well-practised motor subjects and memory-contest champions near 10 bits/s. What it changes, on the Map's reading, is allocation: how long a selection is held, at what felt cost, over how many available contents.
 
 [[mental-effort|Mental effort]] phenomenology supports this interpretation. Sustaining attention *feels* effortful—there's a phenomenal cost. This felt effort corresponds to genuine work: whatever the mechanism, sustained attention holds neural patterns stable against competing alternatives. Training reduces the effort required for equivalent focus, which is to say it increases attentional efficiency—more stabilisation per unit of felt cost. Schwartz & Begley (2002) cite OCD patients who completed cognitive-behavioural therapy showing altered caudate metabolism on PET imaging—though the original study had only 18 participants and its metabolic finding has not been replicated with the same method outside the UCLA group; Nakatani et al. (2003) did find a right-caudate decrease after behaviour therapy in 22 patients, measured by blood flow (see [[clinical-neuroplasticity-evidence-for-bidirectional-causation|clinical neuroplasticity evidence]]). The finding is suggestive but the causal role of attentional effort specifically, versus behavioural change more broadly, remains an open question.
 
@@ -122,7 +122,7 @@ The Map's framework inverts this. Training attention *expands conscious causal p
 
 The Bischof-Köhler hypothesis (discussed by Suddendorf & Corballis 2007) proposes that animals cannot anticipate future motivational states they don't currently experience—a limitation of mental time travel. The Map interprets this in attentional-capital terms: vividly representing a future drive state requires holding it in working memory against present states, which is a counterfactual-manipulation task. Read (2008) argues that great apes' working memory for recursive manipulation is limited to roughly two items, constraining this kind of task.
 
-Attentional economics interprets this as a capital constraint. Limited working memory means limited attentional capital for complex deliberation. Training that expands working memory capacity or improves its efficiency expands the space of deliberation—the alternatives that can be genuinely evaluated rather than merely noticed.
+Attentional economics interprets this as a capital constraint. Limited working memory means limited attentional capital for complex deliberation. Training that improved working memory's efficiency would expand the space of deliberation—the alternatives that can be genuinely evaluated rather than merely noticed—though working-memory training gains have not reliably transferred beyond working-memory measures (Melby-Lervåg, Redick & Hulme 2016).
 
 ## Implications for Moral Responsibility
 
@@ -199,7 +199,7 @@ The bandwidth limit constrains *what* consciousness can influence, not *whether*
 
 ## Summary
 
-Attentional economics reframes agency from discrete decisions to the ongoing allocation of a scarce conscious resource. The deepest unit of will is sustained attention—what gets stabilised, what gets released, what competes for limited bandwidth.
+Attentional economics reframes agency from discrete decisions to the ongoing allocation of a scarce conscious resource.
 
 The practical implication is significant: within the Map's framework, **attention training is metaphysically agency-enhancing**. Meditation, contemplative practice, and cognitive-behavioural techniques don't merely improve subjective well-being—they expand the scope and depth of conscious causal power. Freedom scales with attentional skill.
 
@@ -225,3 +225,4 @@ This connects the abstract commitments of the tenets—dualism, bidirectional in
 1. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 1. Suddendorf, T. & Corballis, M.C. (2007). The evolution of foresight: What is mental time travel, and is it unique to humans? *Behavioral and Brain Sciences*, 30(3), 299-313.
 1. Kurzban, R., Duckworth, A., Kable, J.W. & Myers, J. (2013). An opportunity cost model of subjective effort and task performance. *Behavioral and Brain Sciences*, 36(6), 661-679.
+1. Melby-Lervåg, M., Redick, T.S. & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of "far transfer". *Perspectives on Psychological Science*, 11(4), 512-534.
