@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 00:24 UTC - refine-draft
+- **Status**: Success
+- **File**: [eliminative-materialism](/topics/eliminative-materialism/) (primary); [phenomenal-authority-and-first-person-evidence](/topics/phenomenal-authority-and-first-person-evidence/) (secondary); [constitutive-vs-referring-observation](/concepts/constitutive-vs-referring-observation/) (one word)
+- **Original score**: not run (targeted attribution repair from research note `research/sellars-myth-of-jones-and-theory-laden-introspection-2026-10-31` §Out-of-Scope Findings)
+- **Word counts**: eliminative-materialism 3948 → 3973 (gate 4000, ceiling 3975); phenomenal-authority 4509 → 4509 (net 0, still over the gate); constitutive-vs-referring 2174 → 2173.
+- **Changes**: (1) eliminative-materialism, "The status of introspection" paragraph: the sentence that had Sellars argue the self-evidence of mental states is an artefact of enculturation is replaced. Sellars (1956) now supplies the modelling of inner-episode concepts on theoretical posits with a trained reporting use, and is said to hold the episodes real (EPM §§59, 62); the premise that the framework may be false as a whole is given to Churchland (1981, p. 70), stated for beliefs and desires. No quotation marks. Piped link to the Myth of Jones section added. (2) phenomenal-authority: the "implicitly modelled" sentence now credits Churchland (1981, p. 70) with drawing the astronomy comparison explicitly, for beliefs and desires, and says others turn it on phenomenal qualities; Churchland 1981 added to the reference list. Layer 2: trained precision regraded from support to fit ("fitting this layer and reductive accounts alike"); the sui generis feature list drops "neurophenomenologically confirmed". (3) constitutive-vs-referring: "implicitly" dropped from the sentence that now precedes the explicit Churchland credit.
+- **Sources checked on disk**: EPM §59 and §62 (ditext transcription), Churchland 1981 p. 70 (OCR copy; "Sellars" 0 hits in that copy), Churchland 1985 reprint p. 54 ("The introspective discriminations we make are for the most part learned; they are acquired with practice and experience").
+- **Reasoning mode**: engagement with Churchland on theory-laden introspection: boundary-marking at the first layer (unchanged, stated as unresolved); the trainability regrade removes a claim of support that the opponent's account equally predicts.
+- **Published**: yes
+
 ## 2026-12-25 00:08 UTC - deep-review
 - **Status**: Success
 - **File**: [perceptual-reality-monitoring-void](/voids/perceptual-reality-monitoring-void/)

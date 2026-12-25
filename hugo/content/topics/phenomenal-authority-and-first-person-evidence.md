@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-12-14 07:17:39+00:00
+ai_modified: 2026-12-25 00:24:27+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -37,14 +37,14 @@ concepts:
 - '[[mysterianism]]'
 - '[[evidential-status-discipline]]'
 created: 2026-02-09
-date: &id001 2026-10-25
+date: &id001 2026-12-25
 description: First-person reports carry layered epistemic authority — apodictic at
   the core, fallible at the periphery. This structure grounds the Map's case for dualism.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 02:17:48+00:00
-lastmod: 2026-12-14 07:17:39+00:00
+lastmod: 2026-12-25 00:24:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -104,7 +104,7 @@ Phenomenal authority decomposes into layers, each mapping onto Husserl's taxonom
 
 **Layer 1: That experience exists.** The claim that *something it is like* to be you is occurring right now. Authority here approaches incorrigibility (apodictic evidence). Doubting that one is having an experience is itself an experience — the denial is self-refuting. Even introspective sceptics have almost no purchase at this level.
 
-**Layer 2: What attended experience is like.** The qualitative character of pain under focal attention, the redness of red when you are looking at it (adequate/assertoric evidence). Authority here is strong but fallible. Experience predicts accuracy — meditators show greater metacognitive precision than untrained subjects, on a cross-sectional comparison (Fox et al. 2012), and neurophenomenological studies find that trained observers' reports correlate with distinctive neural signatures (Lutz et al. 2004). [Acquaintance](/concepts/phenomenal-acquaintance/) operates most powerfully here: the phenomenal quality is directly presented, not inferred from cues.
+**Layer 2: What attended experience is like.** The qualitative character of pain under focal attention, the redness of red when you are looking at it (adequate/assertoric evidence). Authority here is strong but fallible. Experience predicts accuracy cross-sectionally (Fox et al. 2012) and trained observers' reports correlate with distinctive neural signatures (Lutz et al. 2004), fitting this layer and reductive accounts alike. [Acquaintance](/concepts/phenomenal-acquaintance/) operates most powerfully here: the phenomenal quality is directly presented, not inferred from cues.
 
 **Layer 3: Structural and peripheral features.** The spatial extent of peripheral vision, the constancy of emotional phenomenology, the temporal grain of experience (assertoric/presumptive evidence). Authority is weakest here, and reports at this layer may be no more reliable than careful third-person inference. Schwitzgebel's strongest evidence targets this layer: people give contradictory reports about whether peripheral vision is detailed or whether emotional experience has stable phenomenal signatures.
 
@@ -118,7 +118,7 @@ The layered structure raises a sharper question: *why* is layer 1 apodictic in a
 
 A **referring observation** tracks something existing independently of the observation. Naked-eye astronomy is the paradigm: observation and referent are separable, the relation between them contingent, the report consequently corrigible. A **constitutive observation** is one whose object is constituted by the observing itself. The seeming-that-there-is-something-it-is-like-to-be-in-pain is not a report about a state existing independently of its being seemed; the seeming and the being-of-the-phenomenal-state are not separable items that could come apart. *To be acquainted with phenomenality is, in part, to be undergoing it.*
 
-The distinction matters because the deepest eliminativist arguments invoke "introspection is theory-laden" implicitly modelled on the referring case (see [eliminative-materialism](/topics/eliminative-materialism/)). Just as naked-eye astronomers were wrong about celestial bodies because their reports were saturated with folk theory, the argument runs, so introspectors are wrong about phenomenal qualities. The analogy fails at its load-bearing point. Naked-eye astronomers could be wrong because the bodies existed independently of observation. The phenomenal observer cannot be wrong in the same way about *the existence of phenomenality itself*, because the observation is constitutive of what is observed. Theory-ladenness of introspective *judgement* — about which qualities are present, how they relate, what their structural features are — is real and operative at layers 2 and 3. Theory-ladenness sufficient to overturn layer-1 existence-claims would require that phenomenality be the kind of thing existing independently of being observed, which is the very point at issue.
+The distinction matters because the deepest [eliminativist](/topics/eliminative-materialism/) arguments model "introspection is theory-laden" on the referring case. Churchland (1981, p. 70) does so explicitly for beliefs and desires: introspective certainty may mislead as naked-eye astronomy did; others turn the comparison on phenomenal qualities. The analogy fails at its load-bearing point. Naked-eye astronomers could be wrong because the bodies existed independently of observation. The phenomenal observer cannot be wrong in the same way about *the existence of phenomenality itself*, because the observation is constitutive of what is observed. Theory-ladenness of introspective *judgement* — about which qualities are present, how they relate, what their structural features are — is real and operative at layers 2 and 3. Theory-ladenness sufficient to overturn layer-1 existence-claims would require that phenomenality be the kind of thing existing independently of being observed, which is the very point at issue.
 
 **Honest limitation.** The illusionist denies precisely this — maintaining that the seeming-of-phenomenality is itself a higher-order representational state whose seeming and target *can* come apart. The Map cannot dislodge this view by argument from premises the illusionist already accepts. At this bedrock the constitutive-observation reading and the higher-order-representation reading may be compatible with both readings of the same first-person data, so the dispute appears underdetermined by the evidence available from inside either framework. Defence rests on the broader fit of the dualist framework with layer-1 reports' apodictic standing, the failure of physicalist accounts to close the explanatory gap, and the Moorean asymmetry between phenomenal evidence and any theoretical premise that would overrule it. The distinction identifies the location of bedrock disagreement rather than resolving it from outside.
 
@@ -148,7 +148,7 @@ The acquaintance relation has an ontological counterpart at the mechanism layer:
 
 **[Interpretive sensory access](/concepts/interpretive-sensory-access-theory/)** (Carruthers 2011) holds that knowledge of one's own *attitudes* is interpretive, while perceptual and imagistic states stay introspectible. The Map agrees for sensory states, though not on mechanism; the dispute is whether thought has its own phenomenal character.
 
-The Map's position: introspection is **sui generis** — irreducible to perception, inference, or transparent self-monitoring. Its features include direct phenomenal presentation, fallible judgement about presentation incorrigible in clear cases, domain-variable reliability (strongest for attended content, absent for causal processes), and neurophenomenologically confirmed trainability. Berghofer (2019, 2023) reconstructs Husserl as a precursor to contemporary evidentialism: ultimate evidence consists of *originary presentive intuitions*, placing phenomenological and perceptual evidence on the same footing — both originary presentive, neither requiring further inferential support.
+The Map's position: introspection is **sui generis** — irreducible to perception, inference, or transparent self-monitoring. Its features include direct phenomenal presentation, fallible judgement about presentation incorrigible in clear cases, domain-variable reliability (strongest for attended content, absent for causal processes), and trainability. Berghofer (2019, 2023) reconstructs Husserl as a precursor to contemporary evidentialism: ultimate evidence consists of *originary presentive intuitions*, placing phenomenological and perceptual evidence on the same footing — both originary presentive, neither requiring further inferential support.
 
 ## The Reliability Challenge and Calibration
 
@@ -247,6 +247,7 @@ Varela's [neurophenomenology](/concepts/neurophenomenology-and-contemplative-neu
 1. Byrne, A. (2005). Introspection. *Philosophical Topics*, 33(1), 79-104.
 1. Carruthers, P. (2011). *The Opacity of Mind: An Integrative Theory of Self-Knowledge*. Oxford University Press.
 1. Chalmers, D. J. (2003). The Content and Epistemology of Phenomenal Belief. In Q. Smith & A. Jokic (Eds.), *Consciousness: New Philosophical Perspectives*. Oxford University Press.
+1. Churchland, P. M. (1981). Eliminative Materialism and the Propositional Attitudes. *Journal of Philosophy*, 78(2), 67-90.
 1. Forman, R. K. C. (Ed.). (1990). *The Problem of Pure Consciousness: Mysticism and Philosophy*. Oxford University Press.
 1. Fox, K. C. R., Zakarauskas, P., Dixon, M., Ellamil, M., Thompson, E., & Christoff, K. (2012). Meditation experience predicts introspective accuracy. *PLOS One*, 7(9), e45370.
 1. Huemer, M. (2001). *Skepticism and the Veil of Perception*. Rowman & Littlefield.

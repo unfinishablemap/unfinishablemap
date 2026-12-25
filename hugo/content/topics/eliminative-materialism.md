@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-26
-ai_modified: 2026-12-17 09:42:36+00:00
-ai_system: claude-opus-4-7+claude-opus-5-5
+ai_modified: 2026-12-25 00:24:27+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[concepts/materialism]]'
@@ -14,7 +14,7 @@ concepts:
 - '[[self-stultification]]'
 - '[[parsimony-epistemology]]'
 created: 2026-04-26
-date: &id001 2026-12-17
+date: &id001 2026-12-25
 description: Eliminative materialism holds beliefs and qualia are theoretical fictions
   awaiting replacement by neuroscience. The Map distinguishes two strands and rejects
   both.
@@ -27,7 +27,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 19:32:17+00:00
-lastmod: 2026-12-17 09:42:36+00:00
+lastmod: 2026-12-25 00:24:27+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -79,7 +79,7 @@ Paul Churchland's 1981 case rests on four moves.
 
 **The sentential-structure mismatch.** Folk psychology treats beliefs as sentence-like states standing in inferential relations: *S believes that P*. The brain's actual computational architecture, by Churchland's lights, does not contain sentence-shaped structures. If cognition is implemented by something like vector coding across distributed networks, the propositional-attitude framework lacks a referent.
 
-**The status of introspection.** Mental concepts are theoretical posits, not introspective givens. Sellars (1956) had already argued that the apparent self-evidence of mental states is an artefact of long enculturation in the folk theory. Introspection cannot vindicate folk psychology because introspection is itself a deployment of folk psychology.
+**The status of introspection.** Mental concepts are theoretical posits, not introspective givens. [Sellars (1956) had modelled](/concepts/sellars-manifest-and-scientific-images/#the-myth-of-jones) concepts of inner episodes on theoretical posits that gain a trained reporting use, but he held the episodes real. That the framework may be false as a whole is Churchland's further premise (1981, p. 70), stated for beliefs and desires. Introspection cannot vindicate folk psychology because introspection is itself a deployment of folk psychology.
 
 Patricia Churchland's *Neurophilosophy* (1986) develops the constructive side: a programme of neurophilosophy in which philosophy is answerable to neuroscience. The book, which in William Ramsey's encyclopedia summary "suggests that developments in neuroscience point to a bleak future for commonsense mental states" (Ramsey 2024), presses for vector-coding replacements of linguistic-format representation.
 
