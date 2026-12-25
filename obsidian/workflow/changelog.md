@@ -5,6 +5,13 @@ ai_modified: 2026-12-25T13:54:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-25 14:09 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/objections-to-interactionism]] (primary); [[concepts/pairing-problem]], [[concepts/multi-mind-collapse-problem]], [[topics/evolution-under-dualism]]
+- **Original score**: n/a (targeted recalibration against the positions register; `curate.py review` not run)
+- **Changes**: Pairing over-claims brought to the 2026-10-31 grade (interface locality and co-construction constrain a candidate response; pairing law owed, P-SC2; history is route and evidence, P-CS7; Stapp-Zeno demoted, P-Q4/P-Q10). `objections-to-interactionism` (3,221 → 3,259): lede no longer lists pairing as "decisive on neutral ground"; "This dissolves the pairing problem" → "Location promises an answer"; souls "individuated by their causal histories" → non-overlap posit plus interaction as route and evidence; §The Quantum Fit "provides a natural answer … The pairing is built into the mechanism" → constrains a candidate response, local coupling does not entail a located subject, no mechanism claimed to deliver the pairing (post-decoherence selection first, Stapp-style Zeno second); luck-objection sentence no longer rests on the Zeno mechanism; table cell "locates the pairing" → "localises the coupling"; Site Perspective "addressed by interface locality" regraded. `pairing-problem` (3,463 → 3,457): dropped the "essential causal connections to particular bodies" horn (10-27 pessimistic review Issue 5); field/particle analogy replaced by Hasker's magnet/field and made conditional (Priority 4b); "works for both" neutrality sentence aligned to the property-compatible horn stated on `interactionist-dualism` (Priority 1 tail). `multi-mind-collapse-problem` (2,932 → 2,947): description and four body sentences regraded from "dissolves" to a candidate answer conditional on objective collapse and no brain-to-brain entanglement. `evolution-under-dualism` (3,800 → 3,806): generation reading's "fitness contribution" given the selectability condition. Reasoning-mode record: engagement with Kim: Mode Three with a partial in-framework reply (location, non-overlap); the residue is declared as owed, not refuted.
+- **Published**: yes
+
 ## 2026-12-25 13:54 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/compatibilist-symmetry-challenge]]

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-11-14 23:53:50+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-25 14:09:51+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[quantum-consciousness]]'
@@ -18,14 +18,15 @@ concepts:
 - '[[witness-consciousness]]'
 - '[[combination-problem]]'
 created: 2026-01-18
-date: &id001 2026-01-20
+date: &id001 2026-12-25
 description: When multiple minds observe entangled systems, whose consciousness collapses
-  the wave function? Interface locality dissolves the coordination paradox.
+  the wave function? Interface locality offers a candidate answer, given objective
+  collapse and no cross-brain entanglement.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-24 21:34:04+00:00
-lastmod: 2026-11-14 23:53:50+00:00
+lastmod: 2026-12-25 14:09:51+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -38,7 +39,7 @@ topics:
 
 If consciousness participates in quantum collapse, what happens when multiple minds observe the same system? The Unfinishable Map's [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet holds that consciousness biases quantum outcomes in the brain. But there are other minds. When my consciousness selects among neural firing patterns, and your consciousness does the same, how are these selections reconciled? This "multi-mind collapse problem" poses a serious challenge to any quantum-consciousness framework—one that the Map's existing treatment of [prebiotic-collapse](/concepts/prebiotic-collapse/) and [interface locality](/concepts/brain-interface-boundary/) helps resolve.
 
-The resolution: each consciousness interfaces only with its own brain. Selections are local, not global. There is no coordination problem because there is no coordination needed—each mind modulates collapse within its own neural systems, leaving the rest of the universe to objective physical processes.
+The candidate resolution: each consciousness interfaces only with its own brain. Selections are local, not global. On two conditions stated below (objective collapse, and no brain-to-brain entanglement), no coordination is needed—each mind modulates collapse within its own neural systems, leaving the rest of the universe to objective physical processes.
 
 ## The Problem Stated
 
@@ -83,7 +84,7 @@ Physical mechanisms—gravitational self-collapse (Penrose), spontaneous localiz
 
 What consciousness adds is *modulation*. In systems where collapse interfaces with neural processing, consciousness biases which outcomes become actual. The specific mechanism remains open—proposals include quantum Zeno-like attentional effects (Stapp 2007), orchestrated reduction (Hameroff & Penrose 2014), or yet-unidentified processes. What matters for the multi-mind resolution is not the mechanism but its locality: modulation is brain-specific.
 
-This combination dissolves the multi-mind problem:
+On those conditions, this combination answers the multi-mind problem:
 
 - **External systems collapse physically.** A photon arriving at a beam splitter produces a definite outcome through objective collapse, regardless of observers. Alice and Bob both see the same result because the result was already determined physically.
 
@@ -97,7 +98,7 @@ The key insight: the multi-mind problem assumes consciousness *causes* collapse 
 
 What it denies is two specific further claims, and the denial does metaphysical and empirical work the bare word "causation" obscures:
 
-- **Not sole authorship of definite outcomes.** Universal-cause models make consciousness the *only* thing that turns superpositions into definite states; without observers, nothing collapses. Modulation rejects that monopoly: objective collapse mechanisms (Penrose, GRW, or unknown) produce definite outcomes throughout the universe independently. This is the difference that dissolves the multi-mind and prebiotic problems—coordination is needed only if minds are jointly responsible for every shared outcome, and on the modulation view they are not.
+- **Not sole authorship of definite outcomes.** Universal-cause models make consciousness the *only* thing that turns superpositions into definite states; without observers, nothing collapses. Modulation rejects that monopoly: objective collapse mechanisms (Penrose, GRW, or unknown) produce definite outcomes throughout the universe independently. This is the difference the responses to the multi-mind and prebiotic problems turn on—coordination is needed only if minds are jointly responsible for every shared outcome, and on the modulation view they are not.
 - **Not contribution to the candidate set.** The deeper, genuinely non-verbal distinction is between a *generation channel*, on which mind helps determine *which alternatives* are physically available, and a *[selection-only channel](/concepts/selection-only-channel/)*, on which mind can only redistribute probability over a candidate set fixed entirely by upstream physical dynamics. The Map's interface is selection-only: consciousness picks within a space it did not author. This is not a matter of marketing because it carries falsifiable consequences—a selection-only channel obeys a per-event information ceiling of log₂(N) bits in the brain-prepared candidate set, and preserves [Born-rule statistics](/topics/born-rule-and-the-consciousness-interface/) across many trials, driving the long-run signed influence toward the appearance of noise. A generation channel need obey neither bound. Two channels can produce the same single outcome while differing sharply in these structural invariants.
 
 So the physicalist's challenge succeeds against the weak reading—if "modulation" meant only "non-sole causation," the gain over "causation" would indeed be slight. It fails against the strong reading: the selection-only restriction is a substantive structural claim, evaluable by the physicalist's own information-theoretic standards, not a softer synonym for causing. For the multi-mind resolution specifically, only the first denial is load-bearing—the physical world reaches definite states independently, so consciousness influences *which* definite state its own brain settles into without needing to coordinate with any other mind.
@@ -162,7 +163,7 @@ Only if consciousness affects systems outside its brain. Each consciousness oper
 
 **"Isn't this just adding complexity?"**
 
-The interface locality constraint follows from the mechanism's structure. Consciousness modulates neural processes through attention, which is neurally implemented and therefore local. The restriction predicts itself; that it also dissolves the multi-mind problem is a benefit, not a contrivance.
+The interface locality constraint follows from the mechanism's structure. Consciousness modulates neural processes through attention, which is neurally implemented and therefore local. The restriction predicts itself; that it also answers the multi-mind problem, on the conditions above, is a benefit, not a contrivance.
 
 ## Relation to Site Perspective
 

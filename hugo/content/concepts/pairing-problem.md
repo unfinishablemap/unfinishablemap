@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-12-13 20:41:03+00:00
+ai_modified: 2026-12-25 14:09:51+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -17,7 +17,7 @@ concepts:
 - '[[decoherence]]'
 - '[[nondualistic-interactionism]]'
 created: 2026-01-16
-date: &id001 2026-01-20
+date: &id001 2026-12-25
 description: What connects a particular mind to a particular body? Kim's challenge
   to substance dualism. Interface locality and developmental co-construction constrain
   the Map's candidate answer; the pairing law is still owed.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 22:01:13+00:00
-lastmod: 2026-12-13 20:41:03+00:00
+lastmod: 2026-12-25 14:09:51+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -74,7 +74,7 @@ Location promises to dissolve the pairing problem while maintaining dualism's co
 
 **Kim's counter-objection**: If souls are spatially located, what prevents two intrinsically indiscernible souls from occupying the same brain region? Physical objects can't overlap—matter has impenetrability. Do souls have an analogue? If not, the pairing problem recurs: what distinguishes one spatially-located soul from another at the same location?
 
-**Response to Kim**: The dualist can posit that souls, like matter, cannot overlap—or that souls are individuated by their essential causal connections to particular bodies, making overlap incoherent. Neither move introduces more mystery than physics already contains (consider: what makes this electron distinct from that one?).
+**Response to Kim**: The dualist can posit that souls, like matter, cannot overlap, the principle Bailey, Rasmussen and Van Horn weigh under Response 2. The posit introduces no more mystery than physics already contains (consider: what makes this electron distinct from that one?).
 
 **The developmental refinement**: A further response appeals to [interface locality](/concepts/brain-interface-boundary/): the coupling's specificity to one brain is *built* through neural development rather than stipulated. The mechanism is progressive mutual adaptation. As the nervous system develops, it incrementally meets the [five criteria](/concepts/brain-interface-boundary/#five-criteria-for-an-interface) for a consciousness interface—quantum sensitivity in maturing neural structures, representational capacity as cortical maps form, attention mechanisms as frontoparietal networks wire up, and feedback loops as sensory-motor circuits close. At each stage, the developing interface constrains what consciousness can select among, and what consciousness selects shapes subsequent neural wiring through activity-dependent plasticity. The result is a coupling tuned to *this* brain through billions of iterative interactions. That history is the route to an adequate, paired interface and the evidence for one, not what constitutes the pairing ([P-CS7](/positions/consciousness-scope/#p-cs7)). Taken as the pairing's ground, it would explain mind-brain interaction by mind-brain interaction, since the first iteration already needs *this* consciousness interacting with *this* nervous system—the circle Bailey, Rasmussen and Van Horn avoid by splitting the question (Response 2). Co-construction bears only on the diachronic half, why the coupling stays specific; the pairing law and the pairing's onset stay owed ([P-SC2, P-SC3](/positions/subject-census/)).
 
@@ -122,7 +122,7 @@ The candidate combines elements of multiple responses:
 
 2. **Causal specification**: The causal interface manifests the pairing—M1 causally affects B1's quantum processes specifically—but cannot ground it without the circle noted under Response 1; and since the same subject returns after the interface lapses under anaesthesia ([P-SC3](/positions/subject-census/#p-sc3)), the pairing is a standing relation.
 
-3. **Metaphysical distinctness**: Accepting spatial location doesn't reduce mind to matter. A quantum field is spatially located but ontologically distinct from particles; similarly, consciousness can be spatially located but ontologically distinct from neurons.
+3. **Metaphysical distinctness**: If consciousness is located, location does not reduce mind to matter. Hasker's magnetic field is located where its magnet is yet distinct from it; a located consciousness could likewise be distinct from neurons.
 
 The response is only as complete as the interface's address: saying that M1 affects B1's quantum processes *specifically* presupposes that B1 is a well-defined quantum subsystem, and in Hilbert space which subsystem is the subject's depends on a chosen tensor-product factorisation, so the [quantum factorisation problem](/concepts/quantum-factorisation-problem/) is Kim's "which body" question in that form, and the Map books the answer it still owes as [P-SC2](/positions/subject-census/#p-sc2) rather than reading the interface as having supplied it.
 
@@ -164,7 +164,7 @@ But property dualism has its own costs:
 2. It leaves personal identity dependent on physical continuity
 3. It may collapse into [epiphenomenalism](/concepts/epiphenomenalism/) if the "properties" have no causal powers beyond the physical base
 
-The Map remains neutral between substance and property dualism, but the quantum framework works for both. Whether consciousness is a substance located in the brain or a property of brain states, the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet—consciousness causally affecting quantum outcomes—remains coherent.
+On pairing the Map takes the property-compatible horn and marks the substance-leaning residue unsettled, not resolved ([interactionist dualism](/concepts/interactionist-dualism/)); the costs above stand. On either reading the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet—consciousness causally affecting quantum outcomes—remains coherent.
 
 ## Relation to Site Perspective
 
