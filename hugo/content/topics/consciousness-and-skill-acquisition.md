@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-11-17 09:38:40+00:00
+ai_modified: 2026-12-25 12:51:48+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -32,7 +32,7 @@ concepts:
 - '[[creative-consciousness]]'
 - '[[neuroplasticity]]'
 created: 2026-02-02
-date: &id001 2026-11-17
+date: &id001 2026-12-25
 description: Skill acquisition constrains epiphenomenalism—deliberate practice, flow,
   and restructuring form one pattern with the evidential weight of one finding.
 draft: false
@@ -44,7 +44,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-31 07:42:18+00:00
-lastmod: 2026-11-17 09:38:40+00:00
+lastmod: 2026-12-25 12:51:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -176,7 +176,7 @@ A stronger physicalist position than epiphenomenalism is the eliminativist one: 
 
 ## Relation to Site Perspective
 
-**[Dualism](/tenets/#dualism)**: Skill acquisition reveals a gap between physical description and lived experience that property dualism predicts. Two bodies can be physically identical yet phenomenologically different—one a pianist's body, the other a non-pianist's—because the body schema carries a history of conscious engagement that physical description does not capture. Flow deepens this gap: the most vivid form of consciousness coincides with reduced top-down neural control (Dietrich, 2004—transient hypofrontality), a pattern dualism predicts but materialism must explain away.
+**[Dualism](/tenets/#dualism)**: Skill acquisition displays the gap between physical description and lived experience that the Map reads as irreducibility. Neural accounts describe how a pianist's body differs from a non-pianist's (remapped body schema, consolidated routines, myelination) without saying why the trained body feels as it does from inside. Flow sharpens the contrast: the most vivid form of consciousness coincides with reduced top-down neural control (Dietrich, 2004—transient hypofrontality), a pattern the Map's reading accommodates and Dietrich's own neural account explains, so it illustrates the gap without favouring dualism over its rivals.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: This article's central finding. The neuroscience of deliberate practice provides the Map's strongest empirical case against epiphenomenalism: conscious engagement activates different neural circuits, produces different plasticity, triggers different sleep-dependent consolidation, and drives different structural changes compared to passive exposure. These four lines are instantiations of one evidential move—the *quality* of conscious engagement tracks neural outcome specificity—rather than four independent confirmations; the identity theorist absorbs the whole cluster with the single move of identifying engagement with the relevant neural patterns. The body, in the other direction, constrains consciousness through its existing habitual repertoire. The epiphenomenalist can read the covariation between engagement quality and outcome specificity as a common-cause byproduct, so the cluster corroborates the tenet rather than establishing it. The Map reads this as genuine bidirectional causation—consciousness sculpting the body schema through skilled practice and re-engaging when skills must change.
 

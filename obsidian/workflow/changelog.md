@@ -5,6 +5,11 @@ ai_modified: 2026-12-25T12:47:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-25 12:51 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/consciousness-and-skill-acquisition]]
+- **Task**: tenet-check 2026-10-31 Priority 4 (W4): Dualism paragraph no longer says a pianist's and a non-pianist's bodies are "physically identical", and no longer calls flow "a pattern dualism predicts but materialism must explain away"; it now says the pattern illustrates the gap without favouring dualism over its rivals. Replacement text as prescribed by the report.
+
 ## 2026-12-25 12:46 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/mutation-void]]
