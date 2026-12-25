@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T18:09:58+00:00
+ai_modified: 2026-12-25T18:46:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 18:46 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/three-kinds-of-void]]
+- **Word count**: 2893 → 2892 (-1; voids hard gate 3000)
+- **Critical issues addressed**: 6 — James's "noetic quality" had become "noesis" (0 hits in *Varieties*); dream forgetting by MCH neurons stated as fact (Izawa et al. 2019 is a mouse study of hippocampal memory); Wegner's ironic process "guarantees" the thought (the theory says "may", under load); the Tenet 1 bullet made dualism a precondition of the Unexplorable although McGinn derives closure as a naturalist; the Tenet 5 bullet used the tenet one way ("validates"); cross-cultural convergence "across isolated cultures" against a named page that now says the cultures were never fully isolated
+- **Medium issues addressed**: 6 — descriptions brought back to the named pages as they read now (plenitude-void, the-silence-void, self-maintained-cognitive-limits, transit-void's tip-of-tongue wording, the quantitative comprehension void's cardinality floor, the operation-void family's name used by three of nine members)
+- **Enhancements made**: 1 — one clause recording that, as catalogue entries, the kinds add no weight to any tenet (P-V3)
+- **Not edited**: every sentence owned by the five open tasks that name this page (fusion, mirth, categorical-perception, synesthetic siblings; the blocked taboo-void specification). Eldridge 2020 ("double concealment") not reached; sentence left.
+- **Engagement classification**: materialists on dissolving closure: Mode Three; the page calls the objection serious and answers conditionally on the tenets.
+- **Output**: [[reviews/deep-review-2026-12-25-three-kinds-of-void]]
 
 ## 2026-12-25 18:09 UTC - refine-draft
 - **Status**: Success (one page declined, listed below)
