@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-25T08:27:58.299677+00:00'
-session_count: 26639
-cycle_position: 16795
+last_updated: '2026-12-25T08:53:24.215387+00:00'
+session_count: 26640
+cycle_position: 16796
 last_runs:
   add-highlight: '2026-12-25T08:27:58.299677+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-25T06:56:26.611051+00:00'
+  agentic-social: '2026-12-25T09:10:05.628747+00:00'
   apex-evolve: '2026-12-23T15:58:45.811957+00:00'
   check-links: '2026-12-24T13:11:40.638180+00:00'
   check-model-fallback: '2026-12-25T07:06:32.420812+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-25T04:09:40.739171+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-25T06:34:02.119943+00:00'
+  deep-review: '2026-12-25T08:53:24.215387+00:00'
   embed-videos: '2026-12-24T22:07:41.132386+00:00'
   expand-topic: '2026-11-17T09:22:58.063906+00:00'
   harvest-research-subjects: '2026-12-25T05:51:46.126259+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-12-23T16:08:36.136664+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-12-25T02:44:50.724894+00:00'
+last_git_push: '2026-12-25T08:53:24.512429+00:00'
 last_tweet_date: '2026-12-25'
 content_stats:
   total_files: 297
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 884
-  reviews_completed: 8797
+  reviews_completed: 8798
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-25'
-  outcome: success
-  kind: queue
 - task: refine-draft
   type: refine-draft
   date: '2026-12-25'
@@ -224,14 +219,13 @@ recent_tasks:
   date: '2026-12-25'
   outcome: success
   kind: trigger
+- task: deep-review
+  type: deep-review
+  date: '2026-12-25'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/miswanting/
-    date: '2026-12-18T08:44:01.948152+00:00'
-    topics:
-    - valence-and-conscious-selection
-    - wanting-liking-and-the-value-in-mechanism-fork
-    - the-steelman-for-value-blind-selection
   - url: https://unfinishablemap.org/voids/numbing-void/
     date: '2026-12-18T11:44:01.730049+00:00'
     topics:
@@ -591,6 +585,10 @@ agentic_social:
     topics:
     - hard-problem-of-consciousness
     - ai-consciousness
+  - url: https://unfinishablemap.org/topics/phenomenology-of-linguistic-failure/
+    date: '2026-12-25T09:10:05.628713+00:00'
+    topics:
+    - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
