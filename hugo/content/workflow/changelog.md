@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 06:08:17+00:00
+ai_modified: 2026-12-25 06:32:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 06:08:17+00:00
+lastmod: 2026-12-25 06:32:48+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 06:32 UTC - deep-review
+- **Status**: Success
+- **File**: [assent-void](/voids/assent-void/)
+- **Word count**: 2999 → 2999 (+0; voids hard gate 3,000, substitutions only)
+- **Critical issues addressed**: 9. Shah & Velleman said to "raise, without settling" the relation to self-ascription transparency when they call it "closely related but crucially different" (p. 506 ff.) and never mention Evans. Hieronymi given a no-awareness claim and a "conscious answering" requirement her text lacks ("however implicitly or unreflectively"). "clearly eligible to be an object of deliberation" had a spliced subject (source: "mental affirmation"). The SEP's "arguably more popular" hedge dropped in three places ("dominant"). "backbone" quoted without "for many". "managerial control succeeds only if the agent loses track" contradicted by Hieronymi's own example. The Occam paragraph called the Cartesian picture "simpler than any live model" while the Timing section lists it as live. Agency void miscounted among three-face voids.
+- **Medium issues addressed**: 1 ("they now propose" / "current model" → "they suggest" / "2019 suggestion").
+- **Enhancements made**: 0 (page is at its gate).
+- **Engagement modes**: Williams, Mode Two; Gilbert vs Cartesian, Mode Three; Hieronymi, Mode One; predictive processing, Mode Three.
+- **Not reached**: Ginet 2001 (the juror's direction still conflicts with the SEP's rendering); Gilbert 1991 body; Evans 1982 primary (verbatim against SEP "Self-Knowledge").
+- **Also edited**: `research/voids-assent-void-2026-09-28` — seven bracketed corrections, no rewrites.
+- **Output**: [deep-review-2026-12-25-assent-void](/reviews/deep-review-2026-12-25-assent-void/)
 
 ## 2026-12-25 06:08 UTC - refine-draft
 - **Status**: Success
