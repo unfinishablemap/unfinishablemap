@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-12-25 07:37:32+00:00
+ai_modified: 2026-12-25 09:23:28+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -21,7 +21,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-18 01:47:21+00:00
-lastmod: 2026-12-25 07:37:32+00:00
+lastmod: 2026-12-25 09:23:28+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -47,7 +47,7 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-The Vagueness Void is the structural impossibility, for any mind operating from inside its own conceptual repertoire, of locating where its concepts stop applying. Almost every concept consciousness deploys—*red*, *tall*, *anger*, *person*, *conscious*—admits borderline cases where neither application nor refusal is determinately correct. The void has three structural faces conjoined: third-personal Sorites indeterminacy (no incremental method can fix the cut-off), first-personal introspective indeterminacy (the same fuzz applies to the concepts consciousness uses on its own states), and meta-level higher-order vagueness (the borderlines themselves have borderlines, recursively, with no fixed point accessible from inside). Each face inherits the indeterminacy of the others, and consciousness has no neutral perch from which to fix any of them.
+The Vagueness Void is the structural impossibility, for a mind that must judge with its own vague concepts, of settling their borderline cases from inside. Almost every concept consciousness deploys—*red*, *tall*, *anger*, *person*, *conscious*—has such cases. The impossibility holds whether a cut-off exists and cannot be found, or there is no fact and the mind cannot tell which cases lack one. The void has three faces conjoined: Sorites indeterminacy (no incremental method settles the cases), introspective indeterminacy (likewise for the concepts consciousness applies to its own states), and higher-order vagueness (where the borderline zone starts and ends is inaccessible from inside). Each face inherits the others' unsettled cases, leaving consciousness no neutral perch.
 
 The void is not exotic. It sits beneath every judgement of typicality, every diagnostic [categorisation](/voids/categorical-perception-void/), every introspective report of the form "this is roughly anger." Concepts seem sharp from the centre and dissolve at the edges; incremental refinement *generates* new edges rather than dissolving the old. The Vagueness Void marks the place where that dissolution becomes structural rather than incidental.
 

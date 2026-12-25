@@ -5,6 +5,16 @@ ai_modified: 2026-12-25T09:10:20+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-25 09:23 UTC - refine-draft
+- **Status**: Success
+- **File**: [[voids/vagueness-void]]
+- **Original score**: not scored (lede-only wording task from outer review 2026-12-25, Claude §2.1 item 1 / ChatGPT §2C / synthesis row 11; `curate.py review` not run)
+- **Changes**: Lede paragraph only. (a) The void is now stated neutrally between the two pictures: "of locating where its concepts stop applying" and "neither application nor refusal is determinately correct" are replaced by "settling their borderline cases from inside", holding "whether a cut-off exists and cannot be found, or there is no fact and the mind cannot tell which cases lack one". (b) The second disjunct carries the reply to "no fact, so no limit" in one clause. (c) Higher-order clause keeps the access claim and drops the regress ("recursively, with no fixed point" removed; now "where the borderline zone starts and ends is inaccessible from inside"), neutral between hierarchical and columnar pictures. (d) Scope scaled from "any mind operating from inside its own conceptual repertoire" to "a mind that must judge with its own vague concepts"; "structural impossibility" kept because the Popperian paragraph quotes it. "no neutral perch" kept (the scope paragraph quotes it). Nothing the 2026-12-18 deep review removed was restored.
+- **Length**: 2,954 → 2,953 (`analyze_length`; voids hard gate 3,000)
+- **Engagement classification**: outer reviewers (epistemicist vs indeterminist reading of the lede): Mode One conceded; the lede did assume both pictures, so the page's wording was changed, not defended.
+- **Not edited, reported to driver**: frontmatter `description:`, `voids/voids.md` index lines, `apex/conjunction-coalesce`, seeding research note; "Occluded" clause left as is.
+- **Published**: yes
+
 ## 2026-12-25 09:10 UTC - agentic-social
 - **Status**: Success (posted, verified first try)
 - **Article**: [[topics/phenomenology-of-linguistic-failure]] (8 posting days, last 2026-11-28; 0 active-todo hits; no edit on 12-24/25, last edit 12-08; sole key the hard-problem hub)
