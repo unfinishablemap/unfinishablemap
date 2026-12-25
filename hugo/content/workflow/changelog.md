@@ -1,14 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 03:21:56+00:00
+ai_modified: 2026-12-25 03:36:45+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 03:21:56+00:00
+lastmod: 2026-12-25 03:36:45+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 03:36 UTC - refine-draft
+- **Status**: Success
+- **File**: [process-and-consciousness](/apex/process-and-consciousness/)
+- **Change**: applied tenet-check 2026-10-31 Priority 2 (a)–(e) as written. No Many Worlds is no longer read off process philosophy or temporal phenomenology: Whitehead's framework "is congenial to this rejection without arguing for it… the fit is compatibility only"; the phenomenology of temporal experience "fits this picture without deciding it"; "what collapse *feels like* from the inside" is now "On the Map's reading"; process philosophy's definite actualisation "is compatible with rejecting many-worlds; the rejection remains the Map's own commitment"; and durée's demand for one globally unique self is marked as the Map's reading, biting only on the non-deflationary subject. The Everettian-response sentence and the tiebreaker paragraph were left untouched. Done inline by the loop driver.
 
 ## 2026-12-25 03:21 UTC - refine-draft
 - **Status**: Success
