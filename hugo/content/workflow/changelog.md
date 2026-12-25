@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 15:56 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: interactionist precedents wing, four pages read in full: `concepts/penfield-interactionist-dualism`, `topics/sherrington-dualist-lineage`, `concepts/popper-three-worlds-interactionism`, `concepts/nondualistic-interactionism`. Reports only; no article, register entry or task edited.
+- **Findings**: four ranked priorities. (1) The Penfield page states that stimulation never evoked anything will-like and does not carry Desmurget et al. (2009), which four sibling pages cite; a 143-word paragraph is drafted that narrows the datum (source not opened this run). (2) Zero-word pipe citing [P-F1](/positions/finding-level-calibration/#p-f1) from the Penfield page. (3) Zero-word pipe citing [P-RR4](/positions/replies-to-rivals/#p-rr4) from the Griffin page. (4) Sherrington's 1947 sentence restated as parity, +4 words. [P-F1](/positions/finding-level-calibration/#p-f1) and [P-RR4](/positions/replies-to-rivals/#p-rr4) were orphans.
+- **Output**: [optimistic-2026-12-25-interactionist-precedents-wing](/reviews/optimistic-2026-12-25-interactionist-precedents-wing/)
+
 ## 2026-12-25 15:22 UTC - refine-draft
 - **Status**: Success
 - **File**: [single-cell-proto-agency-and-the-evidence-problem](/topics/single-cell-proto-agency-and-the-evidence-problem/)
