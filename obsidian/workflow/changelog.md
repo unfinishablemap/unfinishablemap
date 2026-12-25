@@ -1,9 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T01:58:14+00:00
+ai_modified: 2026-12-25T03:21:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 03:21 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/phenomenology-of-deliberation-under-uncertainty]]
+- **Change**: applied tenet-check 2026-10-31 Priority 1 as written. The "Estimation does causal work" paragraph no longer sets expert "reliance" testimony against epiphenomenalism: the lead is now "Estimation may do causal work", the common neural cause is said to predict the same improvement with expertise and the same testimony, and P-A4 is cited (no agent can certify its own efficacy by introspection). The Bidirectional Interaction paragraph now says the systematic relationship "corroborates the tenet without establishing it" and that the Map holds the tenet as a commitment. One addition beyond the report, per the task's 2026-12-11 addendum: "in learnable environments" (Kahneman & Klein 2009, already on the page). Done inline by the loop driver.
 
 ## 2026-12-25 02:43 UTC - deep-review
 - **Status**: Success

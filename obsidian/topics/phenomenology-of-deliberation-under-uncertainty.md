@@ -2,9 +2,9 @@
 title: "The Phenomenology of Deliberation Under Uncertainty"
 description: "What it feels like to decide when outcomes are unknowable—the vertigo, estimation, and commitment that reveal consciousness at work."
 created: 2026-02-09
-modified: 2026-04-24
+modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-12T19:09:23.784287+00:00
+ai_modified: 2026-12-25T03:21:56+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -33,7 +33,7 @@ related_articles:
   - "[[trilemma-of-selection]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-02-09
 last_curated:
 last_deep_review: 2026-10-31T05:28:14+00:00
@@ -136,7 +136,7 @@ With this objection addressed, three positive claims emerge:
 
 **Meta-awareness exceeds meta-computation.** The experience of inadequacy requires not just a system that computes its own limits but a *perspective* on those limits—a recognition from a standpoint that is not itself just another computation in the chain. This is what deliberative vertigo provides: consciousness apprehending its own computational situation, not as data but as lived experience.
 
-**Estimation does causal work.** If the felt sense of "this is the right call" were epiphenomenal—causally disconnected from judgment quality—then its systematic improvement with expertise would be coincidental. The epiphenomenalist can appeal to a common neural cause underlying both the phenomenology and the judgment quality. But this explanatory strategy predicts that the phenomenology should be eliminable without affecting performance: strip away the felt sense and the judgment should remain. The testimony of expert practitioners—that they *rely on* the felt sense, that it guides rather than merely accompanies their decisions (Dreyfus, 1997)—sits uncomfortably with this prediction, even if the epiphenomenalist can reinterpret such testimony as itself a product of the common cause.
+**Estimation may do causal work.** On the Map's reading the felt sense of "this is the right call" guides judgment, which is why it improves with expertise. The epiphenomenalist's common neural cause predicts the same improvement, so on neither view is the match a coincidence. Expert practitioners report that they *rely on* the felt sense, that it guides rather than merely accompanies their decisions (Dreyfus, 1997), but the common cause would produce that testimony too, and no agent can certify its own efficacy by introspection ([[positions/agency-and-will#^p-a4|P-A4]]). The testimony fits the Map's reading without discriminating it.
 
 **Commitment selects.** Under deep uncertainty, evidence and algorithm underdetermine the outcome. Stochastic algorithms handle this by randomising, yet commitment feels like *resolution*, not a coin toss. On the Map's [[selection-only-mind-influence|selection-only]] reading the agent brings the choice, not new content: the brain prepares the candidate set, the leap is that set collapsing toward one actualised option, and commitment is how that collapse feels from the inside. The phenomenology fits this third claim without supplying evidence for it: a deterministic settlement, or a subpersonal random one, could feel just as resolved.
 
@@ -146,7 +146,7 @@ The Unfinishable Map's framework illuminates deliberation under uncertainty at s
 
 **[[tenets#^dualism|Dualism]]**: The qualitative character of deliberative vertigo—the specific way it feels to face a decision with inadequate information—resists reduction to neural description. Two systems could process identical uncertain decisions while one experiences vertigo and the other experiences nothing. The phenomenal facts about what uncertainty is like are additional to the computational facts.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: If the phenomenology of estimation does cognitive work—if felt coherence guides judgment in ways that improve with experience—then consciousness causally contributes to decision-making under uncertainty. The alternative is that expert intuition's phenomenal character is epiphenomenal, which sits uneasily with the systematic relationship between phenomenal experience and judgment quality.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: If the phenomenology of estimation does cognitive work—if felt coherence guides judgment in ways that improve with experience—then consciousness causally contributes to decision-making under uncertainty. The systematic relationship between phenomenal experience and judgment quality in learnable environments fits that reading, and the epiphenomenalist's common-cause reply predicts it too, so it corroborates the tenet without establishing it ([[tenets#^tenet-3-standing|Tenet 3's standing]]); the Map holds the tenet as a commitment, not as a result read off expert phenomenology.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Decisions under deep uncertainty may be where consciousness's selection function matters most. That evidence and algorithm underdetermine the outcome is epistemic; whether the relevant neural processes are physically indeterminate is an empirical question the felt uncertainty cannot settle. Where they are, the quantum-level interface would let consciousness bias them toward outcomes reflecting the agent's integrative assessment.
 
