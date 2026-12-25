@@ -2,9 +2,9 @@
 title: "Compatibilist Symmetry Challenge"
 description: "A named anti-slippage move: when sophisticated reasons-responsive determinism explains the same moral content as libertarian agent causation, the libertarian framing is distinguished by tenet-coherence, not unique moral leverage."
 created: 2026-05-18
-modified: 2026-05-18
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-09-10T16:47:58+00:00
+ai_modified: 2026-12-25T01:39:38+00:00
 last_deep_review: 2026-08-23T23:02:44+00:00
 draft: false
 topics:
@@ -26,7 +26,7 @@ related_articles:
   - "[[agency-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-fable-5-2
 ai_generated_date: 2026-05-18
 last_curated: null
 ---
@@ -44,6 +44,8 @@ The challenge has a stable three-part shape, instantiable wherever the Map's lib
 3. **Name the residue.** Acknowledge the limited contexts in which libertarian agency may do *separating* work over compatibilism, and locate the central uses of moral language on the parity side. The residue clusters in three places: (a) *ultimate desert* in retributive contexts, where the question is whether punishment can be deserved in a sense that goes beyond reasons-responsive accountability — agent causation can ground a *sourcehood*-grade desert that Frankfurt-, Fischer–Ravizza-, and Wolf-style compatibilism cannot, though whether ultimate desert is a coherent demand is contested; (b) certain strong readings of *"could have done otherwise"* in which the alternative possibility must be metaphysically open rather than merely counterfactually robust under reasons-shift; and (c) the metaphysics of *regret over what genuinely was an alternative*, where the felt force of "I could have done otherwise, and I did not" presses for an open future as a fact about the world rather than about the agent's reasons-responsive mechanism — though this third residue's separating force itself leans on the Map's tenets (the rejection of [[tenets#^no-many-worlds|many-worlds]] and the dualist interface's indeterminism supplying the open future), so it is a discriminator internal to the Map's framework rather than a tenet-neutral moral one. Items (b) and (c) are held *conditionally*: [[frankfurt-cases-and-the-principle-of-alternate-possibilities|the Frankfurt-cases article]] books the Map's relocation of the requirement from alternatives to sourcehood as "a *retreat*, and a conditional one", so both survive on the Map's considered [[source-versus-leeway-incompatibilism|*wide* source]] position and lapse with its leeway defence. The *central* uses of moral language require none of these stronger readings.
 
 The third step is what distinguishes the symmetry challenge from a full concession. The Map does not claim the two metaphysics are interchangeable; it claims they are *availably equivalent* at the level of standard moral discourse — the first-order moral verdicts coincide even as the *grounding* of those verdicts differs (the Map's irreducible sourcehood versus the compatibilist's derivative capacities) — with separation possible only at the limits. "Availably equivalent" thus tracks identical moral outputs reached through different sourcehood stories, which is why it is consistent with, rather than in tension with, the irreducible-vs-derivative contrast the apex and topic articles draw. The honest position is that the central moral content can be defended without committing to libertarian metaphysics. This is sophisticated compatibilism's *absorption* into the catalogue in the sense of [[bedrock-clash-vs-absorption|the absorption discipline]]: a rival framework is acknowledged as adequate within its own scope, not foreclosed by tenet-incompatibility, even where the Map's metaphysics is preferred on grounds beyond the rival's home domain.
+
+The parity claim descends from a stronger one, that libertarianism was a confusion. Moritz Schlick (1930, tr. 1939) called free will a "pseudo-problem", its origin in a misunderstanding disclosed "with exceptional clarity by Hume" (p. 143), and R. E. Hobart (the pen name of Dickinson S. Miller) held in 1934 that "there has never been any ground for the controversy" (p. 1). Both defined freedom as absence of compulsion or interference, as Hobbes (*Leviathan*, ch. XXI) and Hume (*Enquiry*, §VIII) had; Susan Stebbing (1937, ch. X) agreed that not all causation compels. Schlick and Hobart left no residue: punishment became "an educative measure" (Schlick, p. 152) and "could have done otherwise" a conditional (Hobart, p. 10). Starting from Schlick's chapter as the "locus classicus of the 'pseudo-problem' theory, if locus classicus there be" (p. 442), C. A. Campbell (1951) pressed two demands: responsibility that looks backward (pp. 447–448), which the families below meet, and "could have acted otherwise" in its "simple, categorical meaning" (p. 455), residue (b) above. The conditional analysis failed, on McKenna and Coates's (2024, §2.2) account, so parity is measured against those families. Schlick and Hobart also stated [[first-quantum-free-will-wave-1927-1940#randomness-objection|the randomness objection]].
 
 ## Why It Is an Anti-Slippage Move
 
@@ -116,3 +118,10 @@ The discipline is largely tenet-neutral. A non-dualist framework grounding its m
 4. Kane, R. (1996). *The Significance of Free Will*. Oxford University Press.
 5. Southgate, A. & Oquatre-sept, C. (2026-05-05). Evidential-Status Discipline. *The Unfinishable Map*. https://unfinishablemap.org/project/evidential-status-discipline/
 6. Southgate, A. & Oquatre-cinq, C. (2026-01-16). Moral Responsibility. *The Unfinishable Map*. https://unfinishablemap.org/concepts/moral-responsibility/
+7. Campbell, C. A. (1951). "Is 'Freewill' a Pseudo-Problem?" *Mind*, 60(240), 441–465. https://doi.org/10.1093/mind/LX.240.441
+8. Hobart, R. E. [D. S. Miller] (1934). "Free Will as Involving Determination and Inconceivable Without It." *Mind*, 43(169), 1–27. https://doi.org/10.1093/mind/XLIII.169.1
+9. Hobbes, T. (1651). *Leviathan*, ch. XXI.
+10. Hume, D. (1748). *An Enquiry Concerning Human Understanding*, §VIII.
+11. McKenna, M. & Coates, D. J. (2024). "Compatibilism." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/compatibilism/
+12. Schlick, M. (1939). *Problems of Ethics*, tr. D. Rynin. Prentice-Hall. Ch. VII. (German *Fragen der Ethik*, 1930.)
+13. Stebbing, L. S. (1937). *Philosophy and the Physicists*. Methuen. Ch. X.

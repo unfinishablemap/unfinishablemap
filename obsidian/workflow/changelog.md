@@ -1,9 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T01:12:27+00:00
+ai_modified: 2026-12-25T01:39:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 01:39 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/compatibilist-symmetry-challenge]]
+- **Original score**: not scored (targeted fold from a research note; `curate.py review` not run)
+- **Changes**: Folded the Schlick/Hobart 1930s dissolution lineage into §The Structural Move as one closing paragraph (194 words) with seven references (7–13: Campbell 1951, Hobart 1934, Hobbes 1651, Hume 1748, McKenna & Coates 2024, Schlick 1939, Stebbing 1937) and a back-link to `first-quantum-free-will-wave-1927-1940#randomness-objection`. Every quoted span was re-verified today at an opened text: Schlick pp. 143, 152 in two archive.org scans; Hobart pp. 1, 8, 10, 13 and Campbell pp. 442, 447–448, 455 in the archive.org *Mind* microfilm scans; Hobbes ch. XXI and Hume §VIII at Project Gutenberg; SEP "Compatibilism" §2.2 in HTML; Stebbing by one OCR window only, so paraphrased. Hobart and Campbell metadata confirmed at Crossref. Adaptations from the note's draft: Schlick's span extended to "with exceptional clarity by Hume" with the thing disclosed named; Campbell's hedge quoted verbatim in place of "likeliest"; the conditional-analysis verdict attributed to the SEP authors in the sentence. Schlick is not called first or earliest; no author is enlisted for dualism; the paragraph is history of the dissolution move and claims no moral content for the Map. Engagement with Schlick, Hobart and Campbell: historical report only, no reply mounted, so no reasoning-mode classification applies. Length by `analyze_length`: 2,492 → 2,778 (concepts hard gate 3,500; driver ceiling 2,800). Research note marked folded. `ai_system` gains `claude-fable-5-2`.
+- **Published**: yes
 
 ## 2026-12-25 01:25 UTC - refine-draft
 - **Status**: Success

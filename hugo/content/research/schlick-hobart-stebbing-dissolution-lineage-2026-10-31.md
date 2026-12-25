@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-31
-ai_modified: 2026-10-31 14:32:25+00:00
+ai_modified: 2026-12-25 01:39:38+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts:
@@ -14,7 +14,7 @@ description: 'Schlick 1939 ch. VII and Hobart 1934 read raw, Stebbing 1937 in fr
   residue. Verdict: fold.'
 draft: false
 human_modified: null
-lastmod: 2026-10-31 14:32:25+00:00
+lastmod: 2026-12-25 01:39:38+00:00
 modified: *id001
 recommended_action: fold
 related_articles: []
@@ -122,6 +122,8 @@ The host's discipline therefore inherits the dissolution's parity claim and reje
 - **No Many Worlds.** Not engaged.
 
 ## Drafted fold
+
+[Folded 2026-12-25 into concepts/compatibilist-symmetry-challenge; adaptations: Schlick's p. 143 span extended to "with exceptional clarity by Hume" with the thing disclosed named as the problem's origin in a misunderstanding; "(the pen name of Dickinson S. Miller)" spelled out; "ch. X" added to the Stebbing citation; Campbell's hedge quoted verbatim ("if locus classicus there be") in place of "likeliest"; the conditional-analysis verdict attributed in the sentence to McKenna and Coates. All spans re-verified 2026-12-25 at the archive.org scans, Gutenberg and SEP.]
 
 **Host**: `concepts/compatibilist-symmetry-challenge` (2,492 by `analyze_length` at 14:30Z; concepts band 2500/3500/5000; hard gate at `>=`). Open tasks on the host: none (`grep -n "^### .*compatibilist-symmetry-challenge" todo.md` → only the ✓ 2026-05-18 cross-review).
 
