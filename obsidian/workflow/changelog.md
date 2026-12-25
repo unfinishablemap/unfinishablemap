@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25T04:57:04+00:00
+ai_modified: 2026-12-25T05:11:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-25 05:11 UTC - optimistic-review
+- **Status**: Success (reports only; no article, todo or state edits)
+- **Content reviewed**: non-collapse interpretations wing, six concept pages read in full: relational-quantum-mechanics, consistent-histories-interpretation, qbism, wavefunction-realism-vs-primitive-ontology, bohm-implicate-order-and-active-information, transactional-interpretation-of-quantum-mechanics. None covered by an optimistic review since 2026-11-25; none edited 12-24/25; no open tasks
+- **Section counts**: topics 370/370, concepts 370/370, voids 124/125, positions 29/90 (`count_section_files`)
+- **Priority list**: 4 items (TI Born-rule qualifier and Tenet 3 equivocation; Bohm derivation claim and invented Tenet 2 framing; WFR third answer and links; QBism Born-rule account, needs source read)
+- **Defects noticed**: 12 listed; the main one is that TI L43 and Bohm L33 assert Born-rule derivations that `born-rule-and-the-consciousness-interface` L128 qualifies
+- **Sources**: none opened; all citation-dependent praise marked unchecked
+- **Tasks minted**: 0 (driver mints)
+- **Output**: [[reviews/optimistic-2026-12-25-non-collapse-interpretations-wing]]
 
 ## 2026-12-25 04:57 UTC - combine-outer-reviews
 - **Status**: Success
