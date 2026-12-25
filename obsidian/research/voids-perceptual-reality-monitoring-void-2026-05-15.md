@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Perceptual Reality-Monitoring Void"
 created: 2026-05-15
 modified: 2026-05-15
 human_modified: null
-ai_modified: 2026-05-15T23:43:00+00:00
+ai_modified: 2026-12-25T00:06:54+00:00
 draft: false
 target_section: voids
 topics:
@@ -86,16 +86,16 @@ Consciousness must decide, continuously and in real time, whether a given sensor
 - **Key points**:
   - Perky asked subjects to fixate a point and visualize objects; a faint patch of light was back-projected onto the same point. Subjects mistook the projected image for their own mental imagery.
   - Segal's initial attempts to replicate failed because subjects spontaneously *noticed* the projected stimulus. She had to induce relaxation to recover the effect — the void requires specific epistemic posture.
-  - Segal & Fusella showed modality specificity: imagining visual content selectively impairs visual detection, imagining auditory content selectively impairs auditory detection. The crossover is substrate-locked, not abstract.
-- **Tenet alignment**: This is the *founding empirical evidence* that the discriminator can fail. The effect is over a century old and remains the most striking single demonstration that the void is real, not philosophical.
-- **Quote**: "the subjects ... took the experimenter's slightly visible illuminated patch to be a product of their own imagination" (Perky's original report).
+  - Segal & Fusella showed modality specificity: imagining visual content selectively impairs visual detection, imagining auditory content selectively impairs auditory detection. The crossover is substrate-locked, not abstract. [Corrected 2026-12-24: the relaxation finding is Segal's (Segal & Nathan 1964; Segal 1971), not Segal & Fusella 1970, and the failed replications were her own first attempts. Segal & Fusella 1970 is a signal-detection study: imaging lowered sensitivity in both modalities, more within a modality than across, so the impairment is not selective. Per the archived SEP supplement Segal concluded that the effect does not show images and faint percepts to be inherently indistinguishable.]
+- **Tenet alignment**: This is the *founding empirical evidence* that the discriminator can fail. The effect is over a century old and remains the most striking single demonstration that the void is real, not philosophical. [Corrected 2026-12-24: the effect's standing is contested. Dijkstra & Fleming 2023 (Nat Commun 14:1627) describe a "steady decline and eventual reversal in reports of the Perky effect", allow that Perky's finding may have been a false positive, and found the opposite error in their own data.]
+- **Quote**: "the subjects ... took the experimenter's slightly visible illuminated patch to be a product of their own imagination" (Perky's original report). [Corrected 2026-12-24: this string is in neither Perky 1910 nor the SEP supplement (found 2026-07-19). The supplement, by N. J. T. Thomas, survives only in the SEP archives; its wording is: they "took what they \"saw\" on the screen to be entirely the products of their imagination".]
 
 ### Aru, Suzuki & Larkum (2020) — "Cellular Mechanisms of Conscious Processing" (*Trends in Cognitive Sciences*)
 - **URL**: https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613(20)30175-3
 - **Type**: Theoretical/review article
 - **Key points**:
   - Conscious sensory perception depends on the *conjunction* of two neuronal inputs to the cortex (the apical amplification thesis).
-  - Imagery and perception activate overlapping but not identical patterns; the conjunction-marker is the principled candidate for what reality-monitoring exploits.
+  - Imagery and perception activate overlapping but not identical patterns; the conjunction-marker is the principled candidate for what reality-monitoring exploits. [Corrected 2026-12-24: the paper makes no claim about reality monitoring; it says each column signals whether a feature is present "in the real or imagined world" and lists imagery, dreams and hallucinations under outstanding questions. The candidate reading is the Map's.]
   - Provides the cellular-level account that lets predictive-construction frameworks specify *which* sub-personal signal the discriminator could in principle use.
 - **Tenet alignment**: Bidirectional Interaction — the conjunction-mechanism is a candidate site where top-down influence (imagery, prediction) and bottom-up signal (perception) interact; whether that interface is fully physical or has a non-physical component is the contested question, but the *operation* is opaque to the consciousness it constitutes.
 
@@ -105,7 +105,7 @@ Consciousness must decide, continuously and in real time, whether a given sensor
 - **Key points**:
   - Detection (is anything there?) and discrimination (which thing is there?) recruit different metacognitive circuits.
   - Asymmetry: people are slower, less confident, and less able to identify their own errors in reporting *stimulus absence* than presence.
-  - This grounds the reality-monitoring void in a broader presence/absence asymmetry: the *absent* signal that would indicate "no external cause" is harder to verify than the *present* signal that would indicate "external cause detected."
+  - This grounds the reality-monitoring void in a broader presence/absence asymmetry: the *absent* signal that would indicate "no external cause" is harder to verify than the *present* signal that would indicate "external cause detected." [Corrected 2026-12-24: the study involved no imagery or source judgment; this grounding is the Map's extrapolation. The quote two lines below ("visual nothingness") is not in the eLife text.]
 - **Tenet alignment**: The structural asymmetry between presence and absence reasoning maps onto the [[death-void|death void]]'s structural difficulty with representing one's own absence, and the [[erasure-void|erasure void]]'s inability to inventory losses.
 - **Quote**: "asymmetries in metacognitive sensitivity are more specific to visual nothingness."
 
@@ -115,7 +115,7 @@ Consciousness must decide, continuously and in real time, whether a given sensor
 - **Key points**:
   - Hallucinations situate at the extreme of normal-population perceptual reality-monitoring variation rather than as a discontinuous failure.
   - The same architecture that produces unbidden imagery and absorbed mind-wandering produces, at higher gain, the felt-real of hallucination.
-  - Lapses in sense of reality in psychosis "arise from a convergence of abnormal perceptual processing and reduced metacognitive monitoring of the reliability of these signals."
+  - Lapses in sense of reality in psychosis "arise from a convergence of abnormal perceptual processing and reduced metacognitive monitoring of the reliability of these signals." [Corrected 2026-12-24: sole author is Fazekas; this quotation is not in the paper (found 2026-06-20), which does not use the word "metacognitive" and argues that reality judgements "can also be mistaken even if the reality monitoring system is intact".]
 - **Tenet alignment**: The continuum claim is structurally important: the void is not "only present in pathology"; it is the same void operating at different gain settings across the population.
 
 ### Voss, Frenzel, Koppehele-Gossel & Hobson (2014) — "Dreams, reality and memory: confabulations in lucid dreamers implicate reality-monitoring dysfunction in dream consciousness"
@@ -123,7 +123,7 @@ Consciousness must decide, continuously and in real time, whether a given sensor
 - **Type**: Empirical, *Consciousness and Cognition*
 - **Key points**:
   - Counter-intuitive finding: individuals with high dream awareness committed *more* confabulation errors than individuals with low dream awareness.
-  - Reality-monitoring failure in dreams is not simply a global impairment; the same architecture that gives lucid dreamers heightened in-dream insight gives them weaker source-monitoring at waking.
+  - Reality-monitoring failure in dreams is not simply a global impairment; the same architecture that gives lucid dreamers heightened in-dream insight gives them weaker source-monitoring at waking. [Corrected 2026-12-24: the paper is Corlett, Canavan, Nahum, Appah & Morgan 2014 (Cognitive Neuropsychiatry 19(6):540-553). It compared 18 high and 13 low self-reported dream-awareness healthy adults on a recognition-memory task and found a more liberal acceptance bias with no significant d-prime difference. Cross-sectional: no training, no trade-off shown.]
   - Bridges the dream-state and waking-state versions of the void.
 - **Tenet alignment**: The bidirectional dissociation (more insight one direction → more confabulation the other) suggests reality-monitoring is not a unitary capacity but a balance, and consciousness cannot adjust the balance from inside without leakage.
 
@@ -132,7 +132,7 @@ Consciousness must decide, continuously and in real time, whether a given sensor
 - **Type**: Preprint, computational + VR + psychophysics
 - **Key points**:
   - Used virtual-reality "virtual hallucinations" to vary reality-monitoring inputs parametrically.
-  - Sense of reality varied with virtual-hallucination magnitude and domain — *the felt-real signal is dimension-graded, not binary*.
+  - Sense of reality varied with virtual-hallucination magnitude and domain — *the felt-real signal is dimension-graded, not binary*. [Corrected 2026-12-24: authors are Drori et al. (Salomon lab), not Sandberg. The abstract says only that sense of reality "varied with virtual hallucination magnitude and domain" (exploratory n = 31, preregistered n = 32); "not binary" is a gloss.]
   - Computational model: sense-of-reality judgments arise from comparing current sensory input to an internal model of the world.
 - **Tenet alignment**: Confirms the felt-real signal is constructed — a fluency-of-prediction-match signal, in the noetic-feelings family — rather than read off reality directly.
 
@@ -162,7 +162,7 @@ All three phases are sub-personal. What arrives in consciousness is only the thi
 
 Five lines of evidence support the structural reading:
 
-1. **Perky 1910 / Segal & Fusella 1970**: At low stimulus intensity, imagery and perception become subjectively indistinguishable. Replicable, modality-specific, century-old. The effect is robust enough that lucid-dreaming reality-check apps explicitly exploit it.
+1. **Perky 1910 / Segal & Fusella 1970**: At low stimulus intensity, imagery and perception become subjectively indistinguishable. Replicable, modality-specific, century-old. The effect is robust enough that lucid-dreaming reality-check apps explicitly exploit it. [Corrected 2026-12-24: no source for the apps claim; "replicable" and "robust" overstate, see the bracket under Perky above.]
 2. **Dijkstra & Fleming 2024**: Higher-order confidence does not rescue the discrimination. The same imagery that biases the perceptual decision biases the metacognitive evaluation of the perceptual decision. Two layers fail with the same bias.
 3. **The 2025 *Neuron* paper**: Mid-level visual-cortex activity *level* — a continuous quantity — predicts trial-by-trial confusion. The binary felt-real verdict is downstream of a graded signal the experiencer never sees.
 4. **Sandberg 2025 VR hallucinations**: Parametric variation of reality-monitoring inputs produces graded sense-of-reality outputs in the predicted manner. The felt-real signal is a construct, dimension-graded, not a direct read.
@@ -176,7 +176,7 @@ When the Perky effect occurs in a subject, the subject does not feel *uncertain*
 
 In dreams, the analogous phenomenology runs the other way: while dreaming, the felt-real signal is intact and the verdict is *real*; on waking, the same content is retrospectively recoded as *not real* with no detectable internal transition. The Voss et al. (2014) finding — that lucid dreamers, who can sometimes detect dream-status from inside, are *worse* at waking source-monitoring — suggests the architecture is a balance whose weights cannot be set independently from inside.
 
-In derealization, the phenomenology is the third pattern: the verdict is *real* but the felt-real signal is absent, producing what Billon calls "the problem of reality" as a felt vacancy. The pathology exposes what the rest of us never notice because we always have the signal: the felt-real is a *layer*, not a *property of perception itself*.
+In derealization, the phenomenology is the third pattern: the verdict is *real* but the felt-real signal is absent, producing what Billon calls "the problem of reality" as a felt vacancy. [Corrected 2026-12-24: Billon's "problem of reality" is the clash between a philosophical intuition of unreality and the ordinary intuition of reality, not a name for the patients' experience; he defends the intuition of reality. His subject is depersonalization disorder, with sensorimotor abilities "so far as we know, objectively normal".] The pathology exposes what the rest of us never notice because we always have the signal: the felt-real is a *layer*, not a *property of perception itself*.
 
 ## Approaches to the Edge
 
@@ -190,7 +190,7 @@ The closest direct approach is **post-hoc reconstruction** — debriefing after 
 
 **Pathological windows** are the primary route. Hallucination, derealization, dream-confabulation, and the Perky-effect literature each expose a different sub-component of the architecture by showing what its disruption looks like from inside.
 
-**Parametric VR paradigms** (Sandberg 2025; the Dijkstra "virtual hallucination" line) supply the strongest non-pathological probe: stimuli are constructed to vary just the inputs the discriminator should be using, and reality-monitoring output is measured trial-by-trial.
+**Parametric VR paradigms** (Sandberg 2025; the Dijkstra "virtual hallucination" line) supply the strongest non-pathological probe: stimuli are constructed to vary just the inputs the discriminator should be using, and reality-monitoring output is measured trial-by-trial. [Corrected 2026-12-24: there is no Dijkstra "virtual hallucination" line; the term is Drori et al.'s. Dijkstra's studies use near-threshold gratings in noise.]
 
 **Computational modelling** (the apical-amplification framework, predictive-processing reality-monitoring models): when a model can reproduce the Perky effect, the confidence-decoupling, and the pathological dissociations from a specified architecture, the architectural claim is constrained even if the operation itself remains opaque from inside. This is the same epistemic posture as [[apophatic-cartography|apophatic cartography]] in general: model the boundary by what disrupts traffic across it.
 
@@ -235,7 +235,7 @@ A second viable angle would be a short topic-tier *exhibit* (not a void article)
 ## Gaps in Research
 
 - **Whether the felt-real signal is itself phenomenally varied across persons.** Aphantasia / hyperphantasia data show imagery varies; analogous within-species variation in the felt-real signal is *suggested* by the derealization / high-hallucination-trait populations but has not been characterised as a continuous individual-difference dimension in the healthy population. A research programme analogous to the post-2015 aphantasia rediscovery may be warranted.
-- **Whether the discriminator can be improved by training.** The lucid-dreaming reality-check tradition assumes yes; the Voss et al. (2014) confabulation finding suggests training may shift the balance rather than improve the operation overall. Open question.
+- **Whether the discriminator can be improved by training.** The lucid-dreaming reality-check tradition assumes yes; the Voss et al. (2014) confabulation finding suggests training may shift the balance rather than improve the operation overall. [Corrected 2026-12-24: the 2014 study (Corlett et al., not Voss et al.) tested no training.] Open question.
 - **Whether the operation is dissociable across modalities.** Segal & Fusella showed modality specificity for the Perky effect; whether the discriminator is a single faculty or many parallel ones is empirically open.
 - **The metaphysics of the felt-real signal.** Whether the signal is purely functional (a tag the brain writes for downstream use) or has irreducible phenomenal character is the same contested ground as the broader phenomenal-output / causal-machinery dissociation debate. The void doesn't resolve this; it sits on top of it.
 

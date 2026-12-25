@@ -4,11 +4,25 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-24 23:07:02+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-24'
-lastmod: 2026-12-24 23:07:02+00:00
+date: '2026-12-25'
+lastmod: 2026-12-25 00:00:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 00:08 UTC - deep-review
+- **Status**: Success
+- **File**: [perceptual-reality-monitoring-void](/voids/perceptual-reality-monitoring-void/)
+- **Lens**: source fidelity (driver-selected; `voids/` is outside the automatic selector). Every third-party claim compared with a text opened in the pass; access level recorded per claim.
+- **Word count**: 2768 → 2893 (+125; voids hard gate 3000, brief ceiling 2900). A first draft reached 3070 and was cut back.
+- **Critical issues addressed**: 10. (1) The relaxation finding was credited to Segal and Fusella 1970; it is Segal's own (Segal & Nathan 1964; Segal 1971), per the SEP supplement. (2) "visual imagery selectively impaired visual detection": the 1970 abstract reports sensitivity reduced in both modalities, more within a modality. (3) Dijkstra and Fleming 2023 was cited for "reports of it have declined"; the paper says "steady decline and eventual reversal", allows a false positive, and found the opposite error. (4) Unsourced lucid-dreaming apps claim removed. (5) Mazor, Friston and Fleming 2020 presented as showing a source-discrimination result; the study has no imagery task. (6) Fazekas 2021: "metacognitive monitoring" for the paper's "reality monitoring system". (7) Billon 2024: "the problem of reality" given as his name for the patients' felt vacancy; it names a clash of philosophical intuitions (the 07-19 review had passed this). (8) Corlett et al. 2014: a cross-sectional comparison (18 v 13) stated as a trade-off, and cited for lucid-dream "training" the study never ran. (9) The three-phase scheme credited to Dijkstra, Kok and Fleming 2022; it is the Map's own. (10) "the Dijkstra virtual-hallucination line": the term is Drori et al.'s.
+- **Medium issues addressed**: 6 (Goldenberg "frequently" restored; JoV frequentist hedge added; Drori reworded to the abstract and marked as a preprint; "the relevant" → "a key" first-order signal; the dendritic-integration candidate marked as the Map's reading; Occam paragraph no longer presents accommodation of Perky as the authors' upshot).
+- **References**: SEP supplement (Thomas 2014, archived) added as entry 17; three entries completed (article numbers, *Neuron* authors and pages). No orphans either way after the fix.
+- **Research note**: 12 dated "[Corrected 2026-12-24: …]" brackets added to `research/voids-perceptual-reality-monitoring-void-2026-05-15`.
+- **Not edited (owned by open tasks)**: "necessarily opaque" (L113), "inescapable" (L57), "strengthens the broader claim" (L121): all still live.
+- **Reasoning modes**: none (no named-opponent replies).
+- **Not read in full**: Segal & Fusella 1970, Segal & Nathan 1964, Goldenberg et al. 1995 (abstracts or the SEP supplement only).
+- **Output**: [deep-review-2026-12-24-perceptual-reality-monitoring-void](/reviews/deep-review-2026-12-24-perceptual-reality-monitoring-void/)
 
 ## 2026-12-24 23:26 UTC - refine-draft
 - **Status**: Success
