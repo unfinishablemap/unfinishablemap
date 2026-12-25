@@ -2,9 +2,9 @@
 title: "The Affective-Forecasting Gap and the Selection Currency"
 description: "One candidate resolution of the Map's open anticipated-vs-experienced valence question: the felt quality of anticipating selects, and forecasts conditionally."
 created: 2026-06-18
-modified: 2026-11-11
+modified: 2026-12-25
 human_modified:
-ai_modified: 2026-11-11T06:54:35+00:00
+ai_modified: 2026-12-25T19:36:42+00:00
 last_deep_review: 2026-10-29T03:36:32+00:00
 draft: false
 topics:
@@ -21,7 +21,7 @@ related_articles:
   - "[[anaesthesia-and-the-consciousness-interface]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-06-18
 last_curated:
 ---
@@ -85,7 +85,7 @@ The distinction remains testable, though not by correcting the forecast and watc
 |Shift present affect; forecast, learned value fixed|none|changes|none|via attention|
 |Shift learned value; affect, forecast fixed|changes|none|none|none|
 
-Only the lower two rows separate the models, and each needs the manipulation check the defocusing arm lacked: mood induction, imagery and framing also move attention, episodic retrieval, perceived risk and learned value, so no forecast manipulation shifts phenomenal valence on its own. A row dissociates only with the other inputs measured and held, and only if the effect survives the [[graduated-middle-path-valence-modulated-attention|attentional clamp]] that separates the last two columns—[[valence-and-conscious-selection#the-anticipatory-valence-mechanism|the parent's required dissociation]], and why the register grades the battery *indirect*.
+Only the lower two rows separate the models, and each needs the manipulation check the defocusing arm lacked: mood induction, imagery and framing also move attention, episodic retrieval, perceived risk and learned value, so no forecast manipulation shifts phenomenal valence on its own. A row dissociates only with the other inputs measured and held, and only if the effect survives the [[graduated-middle-path-valence-modulated-attention|attentional clamp]] separating felt valence from the hybrid—[[valence-and-conscious-selection#the-anticipatory-valence-mechanism|the parent's required dissociation]], and why the register grades the battery *indirect*.
 
 Whichever way that fork falls, "anticipated valence drives selection" is a token-grain claim ([[type-token-causation]]) and inherits the register's [[positions/quantum-interface#^mechanism-debt|mechanism debt]] (P-Q3, P-Q10): per [[apex/born-preserving-causal-efficacy]] it is citable as a framework-internal coherence result only, never as established mental causation. The lower rows are accordingly *conditional* tests—deviation conditioned on subject, task or induced affect, horn (a) of the apex trilemma—not a generic outcome-selection effect; "the currency is real" can honestly mean [[positions/value-in-selection|P-VS1]]'s grade: held on prior commitments, credence low.
 

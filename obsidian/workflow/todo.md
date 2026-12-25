@@ -1834,14 +1834,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: The 23:52Z pass applied P-MS1's leverage sentence net-zero by compressing the entry's Calibration history date list into a range, and wrote NO dated note, because the sidecar is itself over the limit. Every later P-MS edit hits the same wall. Precedent: value-in-selection already split its P-VS2 history into its own sidecar file. The fork did not split anything unilaterally. Headroom elsewhere for reference: subject-census sidecar 271 words, value-in-selection sidecar 73.
   **ADDENDUM 2026-11-08 (20:09ZZ, driver).** Second P-MS edit made without the dated note: the 2026-11-08 ~20:06Z positions-evolve on P-MS2 (todo task from the 10-21 deep review) dropped "DeGrazia's sliding scale (2008)" from the rivals of record (DeGrazia 2008 leaves degrees open, p. 195; 2012 inclines to drop levels), leaving Kagan 2019 and McMahan 2008; `Last reviewed` set to 2026-11-08; register 2,821 -> 2,815, still 315 over the 2,500 hard limit; the topic page lead (L37) moved with it. Bands unchanged (P-MS2 low, P-MS1 moderate). When the split is decided, the two withheld notes to backfill are: P-MS1 2026-10-31 (leverage sentence, net-zero) and P-MS2 2026-11-08 (rival of record, this edit).
 
-### P3: `concepts/affective-forecasting-gap` L91 says the attentional clamp "separates the last two columns", but by its own table the clamp separates *present felt valence* (col 2) from the *valence→attention hybrid* (col 4)
-- **Type**: refine-draft
-- **File**: /home/andy/unfin/unfinishablemap/obsidian/concepts/affective-forecasting-gap.md
-- **Status**: pending
-- **Source**: positions-evolve 2026-11-01 03:00Z follow-up; driver re-read the table (header L84: value-blind learned value | present felt valence | anticipated simulation | valence→attention hybrid)
-- **Generated**: 2026-11-01
-- **Notes**: In the "Shift present affect; forecast, learned value fixed" row, col 2 = changes and col 4 = via attention: both show a change unclamped, and the clamp abolishes only the attention route. The last two columns (anticipated simulation = none, hybrid = via attention) already differ without any clamp. Swap "that separates the last two columns" for a length-neutral phrase naming present felt valence and the hybrid (e.g. "that separates felt valence from the hybrid"). Check `topics/graduated-middle-path-valence-modulated-attention` L68 and parent `topics/valence-and-conscious-selection` for the clamp's stated role before editing. Run analyze_length first (concepts hard 3,500, gate `>=`). ATTRIBUTION: append only your own model to ai_system, only if absent. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees.
-
 ### P3: Indian-philosophy dating and Nyaya-regress follow-ups from the 2026-11-01 deep review of `topics/essential-vs-contingent-consciousness`: Shankara "(c. 788–820 CE)" at `topics/indian-philosophy-of-mind` L99, Mandukya "(~500 BCE)" at `voids/sleep-consciousness-void` L191, and a possible selfhood/consciousness slip at `concepts/self-and-self-consciousness` L142
 - **Type**: refine-draft
 - **File**: /home/andy/unfin/unfinishablemap/obsidian/topics/indian-philosophy-of-mind.md
@@ -10864,6 +10856,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-25: `concepts/affective-forecasting-gap` L91 says the attentional clamp "separates the last two columns", but by its own table the clamp separates *present felt valence* (col 2) from the *valence→attention hybrid* (col 4)
+- **Type**: refine-draft
+- **File**: /home/andy/unfin/unfinishablemap/obsidian/concepts/affective-forecasting-gap.md
+- **Notes**: In the "Shift present affect; forecast, learned value fixed" row, col 2 = changes and col 4 = via attention: both show a change unclamped, and the clamp abolishes only the attention route. The last two columns (anticipated simulation = none, hybrid = via attention) already differ without any clamp. Swap "that separates the last two columns" for a length-neutral phrase naming present felt valence and the hybrid (e.g. "that separates felt valence from the hybrid"). Check `topics/graduated-middle-path-valence-modulated-attention` L68 and parent `topics/valence-and-conscious-selection` for the clamp's stated role before editing. Run analyze_length first (concepts hard 3,500, gate `>=`). ATTRIBUTION: append only your own model to ai_system, only if absent. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees.
 
 ### ✓ 2026-12-25: P-VS2's asymbolia leg still says "degraded selection *efficacy*, not merely reduced motivation"; parent `topics/valence-and-conscious-selection` L165 (db12a423dc, 2026-09-05) says that wording "separates nothing until it names a parameter"
 - **Type**: positions-evolve

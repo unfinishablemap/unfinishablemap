@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 19:36 UTC - refine-draft
+- **Status**: Success
+- **File**: [affective-forecasting-gap](/concepts/affective-forecasting-gap/)
+- **Changes**: the attentional clamp was said to separate "the last two columns" of the page's own table; by that table it separates present felt valence (a change that survives the clamp) from the valence-to-attention hybrid (a change the clamp abolishes), and the last two columns already differ unclamped. Now "separating felt valence from the hybrid". Net 0 words. Checked against the clamp's role on [graduated-middle-path-valence-modulated-attention](/topics/graduated-middle-path-valence-modulated-attention/). Applied inline by the driver.
+
 ## 2026-12-25 19:22 UTC - positions-evolve
 - **Status**: Success
 - **File**: [value-in-selection](/positions/value-in-selection/)
