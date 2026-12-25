@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-13
-ai_modified: 2026-11-06 02:52:57+00:00
-ai_system: claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-25 16:36:48+00:00
+ai_system: claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
 - '[[psychophysical-laws]]'
@@ -13,7 +13,7 @@ concepts:
 - '[[evolution-of-consciousness]]'
 - '[[concepts/epiphenomenalism]]'
 created: 2026-10-13
-date: &id001 2026-11-06
+date: &id001 2026-12-25
 description: If conscious selection affects fitness, what does evolution pass on?
   A human-AI analysis separating receiver, eligibility and law, and naming the debts
   that remain open.
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-14 10:38:50+00:00
-lastmod: 2026-11-06 02:52:57+00:00
+lastmod: 2026-12-25 16:36:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -58,7 +58,7 @@ The dilemma reaches beyond the Map, to every interactionist who relies on the ev
 ## Three Things Evolution Could Pass On {#three-inheritables}
 
 - **R, the receiver.** The physical architecture that prepares options, implements the selected one and carries the neural correlates of experience. Genes build it, development tunes it, learning reshapes it.
-- **E, eligibility.** The physical conditions under which a system hosts a subject at all. Being physical, they can evolve; which conditions count is fixed by a rule the Map has not written down.
+- **E, eligibility.** The physical conditions under which a system hosts a subject at all. Being physical, [they can evolve](/topics/consciousness-and-the-major-evolutionary-transitions/#the-phenomenal-transition-thesis); which conditions count is fixed by a rule the Map has not written down.
 - **K, the law.** The psychophysical mapping itself: which physical states present which experiences, and how a subject's selection bears on which option becomes actual.
 
 Bradford Saad's diagnosis shows why selection reaches only R and E. A selectional explanation, he argues, can say why experiential properties are distributed as they are *given* their causal profiles, but it "is of the wrong sort to explain why experiential properties have their causal profiles in the first place" (Saad 2022). Selection sorts physical types under a law; it does not write the law.

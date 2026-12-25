@@ -1,12 +1,12 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-08
-ai_modified: 2026-11-03 13:54:59+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-25 16:36:48+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts: []
 created: 2026-07-08
-date: &id001 2026-07-08
+date: &id001 2026-12-25
 description: Sponges and placozoans coordinate whole-body behaviour with zero neurons—the
   starkest test of where the consciousness-physical interface bottoms out, refined
   through human-AI inquiry.
@@ -19,7 +19,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-20 00:17:00+00:00
-lastmod: 2026-11-03 13:54:59+00:00
+lastmod: 2026-12-25 16:36:48+00:00
 modified: *id001
 related_articles: []
 title: 'Neuron-Less Animals: Sponges, Placozoans, and the Lower Bound of Cognition'
@@ -82,7 +82,7 @@ Neuron-less animals bear most directly on **Tenet 3 (Bidirectional Interaction)*
 
 This is where the Map parts company with Bechtel and Bich, and the split is precise. The Map can *grant the competence*—coordinated feeding is genuine, impressive biological control—while *withholding experience*. Their argument identifies cognition with adaptive chemical coordination; the Map's dualism drives a wedge between coordination-as-function and consciousness-as-felt, and neuron-less animals are the case where that wedge goes in most cleanly. Granting them cognition-as-competence costs the Map nothing; conceding cognition-as-experience is exactly the inference the tenets resist.
 
-**Tenet 5 (Occam's Razor Has Limits)** keeps the conclusion appropriately open. The empirical facts are agreed—rich behaviour, zero neurons—but the interpretation is contested, and the Map does not claim to have proved these animals are non-conscious. It claims something weaker and firmer: their behaviour gives us *no purchase* on the question either way, because the same behaviour is fully generated without the substrate any candidate theory would require. The lower bound of the interface is not settled here. What is settled is that behavioural markers alone will never settle it. The question stays open; these animals sharpen it rather than closing it.
+**Tenet 5 (Occam's Razor Has Limits)** keeps the conclusion appropriately open. The empirical facts are agreed—rich behaviour, zero neurons—but the interpretation is contested, and the Map does not claim to have proved these animals are non-conscious. It claims something weaker and firmer: their behaviour gives us *no purchase* on the question either way, because the same behaviour is fully generated without the substrate any candidate theory would require. The lower bound of the interface is not settled here. What is settled is that [behavioural markers alone will never settle it](/topics/consciousness-and-the-major-evolutionary-transitions/#the-phenomenal-transition-thesis). The question stays open; these animals sharpen it rather than closing it.
 
 ## Further Reading
 

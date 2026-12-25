@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-25 16:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: [inheritance-problem-for-the-psychophysical-law](/topics/inheritance-problem-for-the-psychophysical-law/), [neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition](/topics/neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition/), [evolution-under-dualism](/topics/evolution-under-dualism/)
+- **Changes**: three zero-word piped links to the phenomenal-transition thesis section of [consciousness-and-the-major-evolutionary-transitions](/topics/consciousness-and-the-major-evolutionary-transitions/) (optimistic review 2026-10-31, Priority 4); applied inline by the driver; no wording changed
+
 ## 2026-12-25 16:25 UTC - refine-draft
 - **Status**: Success
 - **File**: [penfield-interactionist-dualism](/concepts/penfield-interactionist-dualism/)

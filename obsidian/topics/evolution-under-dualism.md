@@ -4,7 +4,7 @@ description: "Natural selection works the same whether physicalism or dualism is
 created: 2026-02-12
 modified: 2026-12-25
 human_modified:
-ai_modified: 2026-12-25T14:09:51+00:00
+ai_modified: 2026-12-25T16:36:48+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -148,7 +148,7 @@ The convergence question may be empirically tractable. If convergently evolved n
 
 Does dualism imply that evolution has a direction? Some critics worry that admitting non-physical consciousness into the evolutionary story reintroduces progressive evolution—the discredited idea that evolution moves toward greater complexity or toward humanity as its goal.
 
-The Map rejects progressive evolution. Natural selection has no foresight, no goal, and no preference for complexity. What dualism does imply is that once interface-capable architectures evolved, selection could favour improved interfaces—creating a *local* directional trend in some lineages without implying a universal direction. This is no more mysterious than the trend toward better eyes in lineages where vision improves fitness. Local trends do not require global teleology.
+The Map rejects progressive evolution. Natural selection has no foresight, no goal, and no preference for complexity. What dualism does imply is that [[consciousness-and-the-major-evolutionary-transitions#the-phenomenal-transition-thesis|once interface-capable architectures evolved]], selection could favour improved interfaces—creating a *local* directional trend in some lineages without implying a universal direction. This is no more mysterious than the trend toward better eyes in lineages where vision improves fitness. Local trends do not require global teleology.
 
 ## What Would Challenge This View?
 
