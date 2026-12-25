@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 13:34:20+00:00
+ai_modified: 2026-12-25 13:42:56+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 13:34:20+00:00
+lastmod: 2026-12-25 13:42:56+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 13:42 UTC - pessimistic-review
+- **Status**: Success (reports only; no article, todo or position edited)
+- **Content reviewed**: `concepts/compatibilist-symmetry-challenge` (today's highlight; the 01:41Z Schlick/Hobart/Campbell fold), `concepts/source-versus-leeway-incompatibilism`, `topics/event-causal-libertarianism`
+- **Sources opened**: Campbell 1951, Schlick 1939 ch. VII (two scans) and Hobart 1934 in full text (archive.org OCR); SEP "Compatibilism" (HTML). Not opened: Stebbing 1937, the German Schlick, Frankfurt 1971, Fischer & Ravizza 1998, Wolf 1990.
+- **Findings**: all nine quotations and every page number in the fold verify. "Pressed two demands" is the Map's sorting (Campbell gives four test cases and one argument), and "which the families below meet" conflicts with residue (a): Campbell's backward-looking responsibility includes requital and is tied to contra-causal freedom on the cited p. 447. Three older sentences on the page lag siblings and the register: step 2 ("their conclusions include libertarian agent causation"), residue (a) ("can ground") against [P-A5](/positions/agency-and-will/#p-a5)'s 2026-11-14 Basic Argument audit, and the luck paragraph ("survives") against [P-A2](/positions/agency-and-will/#p-a2).
+- **Tweet**: nothing false of the sources; "made two demands" is a compression that precedes "On our reading". No correction proposed.
+- **Tasks minted**: none (priority list of four for the driver; all on `concepts/compatibilist-symmetry-challenge`, about +65 words against 721 headroom)
+- **Output**: [pessimistic-2026-12-25-compatibilist-symmetry-cluster](/reviews/pessimistic-2026-12-25-compatibilist-symmetry-cluster/)
 
 ## 2026-12-25 13:34 UTC - positions-evolve
 - **Status**: Success (audit mode, full register; first since 2026-09-21)
