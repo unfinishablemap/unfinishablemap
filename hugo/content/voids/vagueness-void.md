@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-12-25 09:37:42+00:00
+ai_modified: 2026-12-25 09:53:23+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -21,7 +21,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-18 01:47:21+00:00
-lastmod: 2026-12-25 09:37:42+00:00
+lastmod: 2026-12-25 09:53:23+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -51,7 +51,7 @@ The Vagueness Void is the structural impossibility, for a mind that must judge w
 
 The void is not exotic. It sits beneath every judgement of typicality, every diagnostic [categorisation](/voids/categorical-perception-void/), every introspective report of the form "this is roughly anger." Concepts seem sharp from the centre and dissolve at the edges; incremental refinement *generates* new edges rather than dissolving the old. The Vagueness Void marks the place where that dissolution becomes structural rather than incidental.
 
-The scope is "almost every," not every, and the exception matters. Formal concepts—mathematical (*two*, *prime*), logical (*and*, *for all*), and self-referential indexical ones (*this very token*)—have determinate extensions and admit no Sorites series; nothing incremental connects *two* to *three* through borderline integers. The void therefore covers the empirically-deployed concepts of mind—perceptual, emotional, social-categorical, and the mental-state concepts consciousness turns on itself—not the formal repertoire a mind can also wield. This is how the "no neutral perch" claim survives: consciousness possesses sharp categories, but none is a vantage point on the vague ones, because fixing the borderline of *anger* requires *anger*-judgements, not arithmetic.
+The scope is "almost every," not every, and the exception matters. Formal concepts fixed by rule—mathematical (*two*, *prime*), logical (*and*, *for all*), and self-referential indexical ones (*this very token*)—have determinate extensions and admit no Sorites series; nothing incremental connects *two* to *three* through borderline integers. The void therefore covers the empirically-deployed concepts of mind—perceptual, emotional, social-categorical, and the mental-state concepts consciousness turns on itself—not the rule-fixed concepts a mind can also wield. This is how the "no neutral perch" claim survives: consciousness possesses sharp categories, but none settles the vague ones, because fixing the borderline of *anger* requires *anger*-judgements, not arithmetic.
 
 <details class="yt-embed" data-video-id="pq0MPe5dmQ0">
 <summary>Video introduction</summary>
@@ -113,11 +113,11 @@ These patterns cannot themselves be sharpened into a determinate mark of borderl
 Direct methods do not work by construction. Stipulating a cut-off does not eliminate vagueness; it fixes one tier of the hierarchy and produces a new vagueness one level up. Indirect methods do better:
 
 - **Apophatic mapping** ([apophatic-cartography](/voids/apophatic-cartography/)): catalogue the cases that are clearly in, clearly out, and the residue that resists classification, treating the residue as structural data rather than as a target to be eliminated.
-- **Margin-for-error reasoning**: Williamson's framework yields determinate negative results—we can say what a knowable cut-off would have to look like and demonstrate that no actual cut-off can satisfy those conditions.
+- **Margin-for-error reasoning**: if Williamson's principles hold (they are debated), epistemicism yields a negative result: a knowable cut-off would have to meet conditions no actual cut-off satisfies.
 - **Multiple precisifications**: establish what holds on every admissible precisification—each sharp, though admissibility may be vague.
 - **Compound failure signatures** ([compound-failure-signatures](/voids/compound-failure-signatures/)): where vagueness compounds with another void—e.g., recognition of one's own emotional state ([recognition-void](/voids/recognition-void/))—the joint failure pattern can be data about cognitive architecture even where each component is individually unmappable.
 
-AI systems with explicit decision thresholds illustrate a disambiguation of vagueness rather than the void this article describes. Such systems have determinate cut-offs at output whose location shifts with prompt and context—context-relative sharpness, not structural indeterminacy—while their representations show graded structure analogous to human typicality. One can audit a model across a Sorites series as one cannot a human, but the audit reveals context-conditional sharpness, not borderline cases that resist resolution from inside the system's own repertoire. Whether AI also instantiates the introspective and higher-order faces—and so the void rather than the neighbouring phenomenon—is not settled by the threshold-shift evidence; [non-human-minds-as-void-explorers](/voids/non-human-minds-as-void-explorers/) earn their keep on the neighbouring phenomenon while leaving the void-instantiation question open.
+AI systems with explicit decision thresholds would illustrate a disambiguation of vagueness rather than the void this article describes. Suppose their output cut-offs are determinate but shift with prompt and context—context-relative sharpness, not structural indeterminacy—while their representations show graded structure like human typicality. One can audit a model across a Sorites series as one cannot a human, but the audit would reveal context-conditional sharpness, not borderline cases that resist resolution from inside the system's own repertoire. Whether AI also instantiates the introspective and higher-order faces—and so the void rather than the neighbouring phenomenon—would not be settled by threshold shifts; [non-human-minds-as-void-explorers](/voids/non-human-minds-as-void-explorers/) earn their keep on the neighbouring phenomenon while leaving the void-instantiation question open.
 
 ## Relation to Site Perspective
 

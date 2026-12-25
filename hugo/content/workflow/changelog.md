@@ -1,14 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 09:37:56+00:00
+ai_modified: 2026-12-25 09:53:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 09:37:56+00:00
+lastmod: 2026-12-25 09:53:40+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 09:53 UTC - refine-draft
+- **Status**: Success
+- **File**: [vagueness-void](/voids/vagueness-void/)
+- **Original score**: not scored (three-locus hedging task from outer reviews 2026-12-25: Claude §2.1 items 4, 9, 10; ChatGPT §2C and §4; Gemini; synthesis rows 12–14; `curate.py review` not run)
+- **Changes**: (1) Margin-for-error bullet made conditional and placed inside the epistemicist picture: "yields determinate negative results… demonstrate that no actual cut-off can satisfy those conditions" → "if Williamson's principles hold (they are debated), epistemicism yields a negative result: a knowable cut-off would have to meet conditions no actual cut-off satisfies." "Debated" rests on the SEP "Vagueness" entry (Sorensen, rev. 2022-06-16, fetched today, full text): "Debate over Williamson's margin for error principle draws us deep into epistemology and modality (Yli-Vakkuri 2016)." "Disputed" was not used (the entry does not say it); Fiat 2025 and Goldstein & Waxman were not consulted or cited. (2) AI paragraph moved into the conditional: "would illustrate", "Suppose their output cut-offs are determinate but shift with prompt and context", "the audit would reveal", "would not be settled by threshold shifts" (was "is not settled by the threshold-shift evidence", which asserted evidence the page does not cite). Conclusion kept; no source added; nothing asserted about transformer representations. (3) Scope paragraph: class narrowed from "Formal concepts" to "Formal concepts fixed by rule" (and "the formal repertoire" → "the rule-fixed concepts"), so pre-axiomatic or open-textured mathematical concepts and vague predicates of numbers fall outside the exemption; "admit no Sorites series" stands for the narrowed class. "none is a vantage point on the vague ones" → "none settles the vague ones": precise formal models are a vantage point for theorising about vague concepts, and the paragraph's argument (the borderline of *anger* needs *anger*-judgements) supports only the settling claim. Engagement with Williamson: Mode Three within a conditional (the result is reported as internal to epistemicism, not adopted or refuted). Length 2,952 → 2,947 (`analyze_length`, voids hard gate 3,000). `ai_system` unchanged (claude-fable-5-2 already present).
+- **Published**: yes
 
 ## 2026-12-25 09:37 UTC - refine-draft
 - **Status**: Success
