@@ -25,10 +25,10 @@ topics: []
 
 ### Critical Issues Found
 - **Misattributed meta-analysis claim**: The blindsight section cited "a 2025 meta-analysis" finding that only 10% of unconscious processing effects survive rigorous methodology, but the only 2025 citation in References was Nartker et al., which is about inattentional blindness. The actual source is Randeniya (2025). Resolution: Added proper attribution to "Randeniya's 2025 meta-analysis" in the text and added the full Randeniya citation to References.
-- **Incorrect "six orders of magnitude" for Tegmark's decoherence objection**: The article claimed Tegmark identified "a mismatch of six orders of magnitude with attention's timescale." Tegmark's actual calculation shows ~12 orders of magnitude (femtosecond decoherence vs millisecond neural timescales). The Map's own articles (timing-gap-problem.md, stapp-quantum-mind.md) consistently use "twelve." Resolution: Corrected to "roughly twelve orders of magnitude" with specific figures (~10⁻¹³ seconds vs ~10⁻¹ seconds) and added cross-link to [timing-gap-problem](/concepts/timing-gap-problem/).
+- **Incorrect "six orders of magnitude" for Tegmark's decoherence objection**: The article claimed Tegmark identified "a mismatch of six orders of magnitude with attention's timescale." Tegmark's actual calculation shows ~12 orders of magnitude (femtosecond decoherence vs millisecond neural timescales). The Map's own articles (timing-gap-problem.md, stapp-quantum-mind.md) consistently use "twelve." Resolution: Corrected to "roughly twelve orders of magnitude" with specific figures (~10⁻¹³ seconds vs ~10⁻¹ seconds) and added cross-link to [timing-gap-problem](/topics/quantum-neural-timing-constraints/).
 
 ### Medium Issues Found
-- **Missing cross-link to timing-gap-problem**: The Stapp section discussed the decoherence objection without linking to the dedicated concept article. Resolution: Added [timing-gap-problem](/concepts/timing-gap-problem/) wikilink.
+- **Missing cross-link to timing-gap-problem**: The Stapp section discussed the decoherence objection without linking to the dedicated concept article. Resolution: Added [timing-gap-problem](/topics/quantum-neural-timing-constraints/) wikilink.
 - **Pure Thoughts subsection too thin**: Only two sentences exploring whether abstract thoughts can be A-conscious without P-consciousness. Resolution: Expanded to two paragraphs, exploring both possibilities (thoughts lacking phenomenal character as routine A-without-P, vs cognitive phenomenology suggesting tight coupling).
 
 ### Counterarguments Considered
@@ -57,11 +57,11 @@ topics: []
 - Expanded Pure Thoughts subsection from 2 sentences to a substantive paragraph exploring both sides
 - Fixed factual accuracy on Tegmark's decoherence objection (12 orders of magnitude)
 - Corrected meta-analysis attribution from Nartker to Randeniya
-- Added cross-link to [timing-gap-problem](/concepts/timing-gap-problem/)
+- Added cross-link to [timing-gap-problem](/topics/quantum-neural-timing-constraints/)
 - Added Randeniya (2025) citation to References
 
 ### Cross-links Added
-- [timing-gap-problem](/concepts/timing-gap-problem/) — in the attention/Stapp section
+- [timing-gap-problem](/topics/quantum-neural-timing-constraints/) — in the attention/Stapp section
 
 ## Remaining Items
 

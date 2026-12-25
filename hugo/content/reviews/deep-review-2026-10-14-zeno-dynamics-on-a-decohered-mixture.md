@@ -51,7 +51,7 @@ Orphan check keyed on (surname, year) in both directions: every inline cite has 
 - Calibration against Tegmark's figure was implicit. The strip-width section said the window "differs from Tegmark's time" but did not say that, on Tegmark's figure, a hold on a firing-versus-not-firing distinction sits deep in the rate regime at any biological projection interval, so Stapp's hold survives only on the strip-width reading. One sentence added at L83 and one clause at L85 making this explicit; both stated as "on that figure", leaving Tegmark's number contestable (the microtubule revision does not reach the ion case, per the open Tegmark-sweep task).
 - Georgiev's simulation regime was described by timing only; the different-basis fact (energy pointer basis vs position projectors) strengthens the article's point and is now stated.
 - Koshino & Shimizu attribute the term "jump time" to a prior reference; "call" → "give ... its usual name".
-- Body cross-links: the article linked [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [quantum-zeno-effect](/concepts/quantum-zeno-effect/), [decoherence](/concepts/decoherence/) and [timing-gap-problem](/concepts/timing-gap-problem/) only from Further Reading or frontmatter. Four piped links installed on existing words (+0).
+- Body cross-links: the article linked [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [quantum-zeno-effect](/concepts/quantum-zeno-effect/), [decoherence](/concepts/decoherence/) and [timing-gap-problem](/topics/quantum-neural-timing-constraints/) only from Further Reading or frontmatter. Four piped links installed on existing words (+0).
 - Integration: the page had two live inbound links (quantum-zeno-effect, motor-control-quantum-zeno); its closest sibling, process-1-specification-problem, names the "open crux" this page works but did not link it. A piped link installed there on "the dispute moves to the grain" (+0 words; 3,086 unchanged; `ai_system` already carries `claude-fable-5-1`).
 
 ### Counterarguments Considered
@@ -80,7 +80,7 @@ Orphan check keyed on (surname, year) in both directions: every inline cite has 
 - Four body piped links; one reciprocal link in the Process 1 page.
 
 ### Cross-links Added
-- [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [quantum-zeno-effect](/concepts/quantum-zeno-effect/), [decoherence](/concepts/decoherence/), [timing-gap-problem](/concepts/timing-gap-problem/) (body, piped). Reciprocal from [process-1-specification-problem](/concepts/process-1-specification-problem/).
+- [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [quantum-zeno-effect](/concepts/quantum-zeno-effect/), [decoherence](/concepts/decoherence/), [timing-gap-problem](/topics/quantum-neural-timing-constraints/) (body, piped). Reciprocal from [process-1-specification-problem](/concepts/process-1-specification-problem/).
 
 ## Remaining Items
 - Stapp 2015 body and Joos 1984 body remain unread (article's own gap list). A future pass with budget could obtain the NeuroQuantology PDF; if Stapp's "simple proof" addresses dynamics during the interval, L92 should be updated.

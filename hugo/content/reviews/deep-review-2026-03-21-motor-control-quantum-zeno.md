@@ -33,7 +33,7 @@ None. Third consecutive review with no critical issues. Attribution accuracy ver
 All six adversarial personas engaged. No new counterarguments beyond those identified in previous reviews. All remain bedrock philosophical disagreements:
 - Eliminative materialist: "selection" could be a functional property of neural competition
 - Physicalist: equivocation between cognitive attention and quantum observation
-- Quantum skeptic: twelve-order-of-magnitude coherence gap (now cross-linked to [timing-gap-problem](/concepts/timing-gap-problem/))
+- Quantum skeptic: twelve-order-of-magnitude coherence gap (now cross-linked to [timing-gap-problem](/topics/quantum-neural-timing-constraints/))
 - Empiricist: falsifiability criteria remain specific and satisfactory
 - MWI defender: indexical argument is a genuine philosophical standoff
 - Buddhist philosopher: persistent agent assumption is metaphysical commitment
@@ -68,7 +68,7 @@ All six adversarial personas engaged. No new counterarguments beyond those ident
 Recent additions (since last review) all verified as valid and valuable:
 - [von-neumann-wigner-interpretation](/concepts/von-neumann-wigner-interpretation/) — historical lineage for Stapp's framework
 - [phenomenology-of-volitional-control](/topics/volitional-control/) — phenomenological structure of agency
-- [timing-gap-problem](/concepts/timing-gap-problem/) — precise characterization of the decoherence challenge
+- [timing-gap-problem](/topics/quantum-neural-timing-constraints/) — precise characterization of the decoherence challenge
 - [amplification-mechanisms-consciousness-physics](/topics/amplification-mechanisms-consciousness-physics/) — bridges quantum-to-macroscopic gap
 
 ## Remaining Items

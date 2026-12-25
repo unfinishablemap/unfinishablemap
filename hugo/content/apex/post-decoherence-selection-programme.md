@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-29
-ai_modified: 2026-12-20 16:42:37+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 apex_last_synthesis: 2026-07-18 21:02:00+00:00
 apex_sources:
@@ -42,14 +42,14 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 21:02:00+00:00
-lastmod: 2026-12-20 16:42:37+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
 - '[[interface-specification-programme]]'
 - '[[what-consciousness-tells-us-about-physics]]'
 - '[[apex-articles]]'
-- '[[timing-gap-problem]]'
+- '[[quantum-neural-timing-constraints]]'
 - '[[comparing-quantum-consciousness-mechanisms]]'
 - '[[conservation-laws-and-mental-causation]]'
 - '[[amplification-void]]'
@@ -64,7 +64,7 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-The strongest empirical objection to quantum consciousness theories is the [timing gap](/concepts/timing-gap-problem/): decoherence destroys quantum superpositions in neural tissue within femtoseconds, while conscious decisions take hundreds of milliseconds. For two decades this objection has seemed decisive. The Unfinishable Map proposes a response that does not dispute the physics but reframes the question. If consciousness acts *after* decoherence—selecting which element of the already-decohered mixture becomes actual—then the coherence-*lifetime* objection loses its force. Throughout this article the *menu* names what decoherence leaves: the decoherence-selected coarse-graining—the mathematically specified set of pointer-state alternatives einselection stabilises. No element of the menu is thereby an actual outcome: actualisation is an additional postulate beyond unitary quantum mechanics, not a choice among already-definite alternatives. That escape is complete only for the atemporal boundary-condition variant below; the primary collapse-at-a-moment reading trades the lifetime objection for an open menu-*refresh* constraint, as ongoing decoherence continuously renews the menu the ~280 ms commitment point selects from. The response is a research programme, not a single hypothesis, assembled from five components: the [post-decoherence selection](/concepts/post-decoherence-selection/) gap that decoherence leaves, [quantum Darwinism's](/topics/quantum-darwinism-and-consciousness/) specification of the menu, [quantum contextuality's](/concepts/contextual-selection-in-quantum-foundations/) structural constraints on what selection can mean, [weak measurement and post-selection's](/concepts/weak-measurement-and-post-selection/) alternative mechanism through boundary conditions, and [stochastic amplification's](/topics/amplification-mechanisms-consciousness-physics/) causal bridge from quantum bias to neural behaviour. These are five parts of one speculative architecture, not five independent lines of evidence: they point the same way because they were assembled *from* a single framework, and several of them (Zurek's quantum Darwinism, Kochen-Specker contextuality) are interpretation-neutral physics whose originators lean Everettian or physicalist, so they do not independently favour the Map's dualist reading. Their alignment is therefore a [common-cause artefact](/project/common-cause-null/), and the honest claim is the weaker one: together the components specify what a complete theory of consciousness acting after decoherence would require—and where the gaps remain.
+The strongest empirical objection to quantum consciousness theories is the [timing gap](/topics/quantum-neural-timing-constraints/): decoherence destroys quantum superpositions in neural tissue within femtoseconds, while conscious decisions take hundreds of milliseconds. For two decades this objection has seemed decisive. The Unfinishable Map proposes a response that does not dispute the physics but reframes the question. If consciousness acts *after* decoherence—selecting which element of the already-decohered mixture becomes actual—then the coherence-*lifetime* objection loses its force. Throughout this article the *menu* names what decoherence leaves: the decoherence-selected coarse-graining—the mathematically specified set of pointer-state alternatives einselection stabilises. No element of the menu is thereby an actual outcome: actualisation is an additional postulate beyond unitary quantum mechanics, not a choice among already-definite alternatives. That escape is complete only for the atemporal boundary-condition variant below; the primary collapse-at-a-moment reading trades the lifetime objection for an open menu-*refresh* constraint, as ongoing decoherence continuously renews the menu the ~280 ms commitment point selects from. The response is a research programme, not a single hypothesis, assembled from five components: the [post-decoherence selection](/concepts/post-decoherence-selection/) gap that decoherence leaves, [quantum Darwinism's](/topics/quantum-darwinism-and-consciousness/) specification of the menu, [quantum contextuality's](/concepts/contextual-selection-in-quantum-foundations/) structural constraints on what selection can mean, [weak measurement and post-selection's](/concepts/weak-measurement-and-post-selection/) alternative mechanism through boundary conditions, and [stochastic amplification's](/topics/amplification-mechanisms-consciousness-physics/) causal bridge from quantum bias to neural behaviour. These are five parts of one speculative architecture, not five independent lines of evidence: they point the same way because they were assembled *from* a single framework, and several of them (Zurek's quantum Darwinism, Kochen-Specker contextuality) are interpretation-neutral physics whose originators lean Everettian or physicalist, so they do not independently favour the Map's dualist reading. Their alignment is therefore a [common-cause artefact](/project/common-cause-null/), and the honest claim is the weaker one: together the components specify what a complete theory of consciousness acting after decoherence would require—and where the gaps remain.
 
 <details class="yt-embed" data-video-id="oWWgbZPoD9Q">
 <summary>Video introduction</summary>

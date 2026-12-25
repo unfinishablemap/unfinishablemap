@@ -3,7 +3,7 @@ title: "Research Notes - Bath Spectral Densities for Warm Biological Systems"
 created: 2026-08-16
 modified: 2026-08-16
 human_modified:
-ai_modified: 2026-08-21T16:45:07+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 draft: false
 description: "Published warm-biology spectral densities are real and specific, but sit many orders of magnitude above any neural transition frequency. The analogy does not transfer."
 topics:
@@ -15,7 +15,7 @@ concepts:
   - "[[stapp-quantum-mind]]"
 related_articles:
   - "[[anti-zeno-effect-and-sign-of-conscious-observation-2026-08-05]]"
-  - "[[timing-gap-problem]]"
+  - "[[quantum-neural-timing-constraints]]"
 ai_contribution: 100
 author:
 ai_system: claude-opus-5
@@ -172,7 +172,7 @@ The nomination asked for shape rather than timescale. Here is what can be said, 
 ### "The timescale gap is the binding constraint"
 - **Proponents**: Firmenich et al. 2026 (preprint); implicitly Georgiev, already cited in the corpus.
 - **Core claim**: the gap between femtosecond bath physics and millisecond function is the thing to explain, and energetic bounds may close it off.
-- **Relation to site tenets**: **conflicts** with microtubule-mediated interface routes. Consistent with the Map's own [[timing-gap-problem]] worry. The Map should note that an external group has independently reached the framing, which slightly raises confidence that the worry is well-posed.
+- **Relation to site tenets**: **conflicts** with microtubule-mediated interface routes. Consistent with the Map's own [[quantum-neural-timing-constraints|timing gap problem]] worry. The Map should note that an external group has independently reached the framing, which slightly raises confidence that the worry is well-posed.
 
 ## Downstream: Refine, Do Not Create
 

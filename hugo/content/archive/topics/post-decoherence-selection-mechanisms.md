@@ -53,7 +53,7 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-The strongest empirical objection to quantum consciousness theories is the [timing gap](/concepts/timing-gap-problem/): decoherence destroys quantum superpositions in warm biological tissue within femtoseconds—far too fast for consciousness to interact with them. Post-decoherence selection sidesteps this objection entirely.
+The strongest empirical objection to quantum consciousness theories is the [timing gap](/topics/quantum-neural-timing-constraints/): decoherence destroys quantum superpositions in warm biological tissue within femtoseconds—far too fast for consciousness to interact with them. Post-decoherence selection sidesteps this objection entirely.
 
 Instead of requiring consciousness to act on fragile superpositions before they decohere, it locates consciousness's causal role *after* decoherence has prepared a set of classically distinguishable alternatives. The question becomes not how consciousness maintains quantum coherence in the brain, but how it selects which element of an already-decohered mixture becomes the single definite outcome we experience.
 

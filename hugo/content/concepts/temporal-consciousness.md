@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-10 00:13:29+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -63,7 +63,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 21:08:52+00:00
-lastmod: 2026-12-10 00:13:29+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -174,7 +174,7 @@ The qualitative texture of each phase fits this mapping without evidencing it: i
 
 The specious present's duration (~100-750ms) may correspond to the temporal scope within which selection operates—a window across which consciousness integrates quantum possibilities. Its expansion and contraction with [attentional engagement](/concepts/attention-as-interface/) implies attention modulates the scope of conscious selection.
 
-A significant challenge is the [timescale gap](/concepts/timing-gap-problem/): quantum decoherence in warm neural tissue occurs on femtosecond-to-picosecond timescales, roughly twelve orders of magnitude faster than the specious present. Proposals range from [Stapp's quantum Zeno framework](/concepts/stapp-quantum-mind/) to orchestrated decoherence models.
+A significant challenge is the [timescale gap](/topics/quantum-neural-timing-constraints/): quantum decoherence in warm neural tissue occurs on femtosecond-to-picosecond timescales, roughly twelve orders of magnitude faster than the specious present. Proposals range from [Stapp's quantum Zeno framework](/concepts/stapp-quantum-mind/) to orchestrated decoherence models.
 
 ### Duration, Flow, and Superposition
 

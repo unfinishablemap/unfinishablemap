@@ -4,7 +4,7 @@ description: "Consciousness flows through time in the specious present—Bergson
 created: 2026-01-14
 modified: 2026-12-10
 human_modified: null
-ai_modified: 2026-12-10T00:13:29+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -169,7 +169,7 @@ The qualitative texture of each phase fits this mapping without evidencing it: i
 
 The specious present's duration (~100-750ms) may correspond to the temporal scope within which selection operates—a window across which consciousness integrates quantum possibilities. Its expansion and contraction with [[attention-as-interface|attentional engagement]] implies attention modulates the scope of conscious selection.
 
-A significant challenge is the [[timing-gap-problem|timescale gap]]: quantum decoherence in warm neural tissue occurs on femtosecond-to-picosecond timescales, roughly twelve orders of magnitude faster than the specious present. Proposals range from [[stapp-quantum-mind|Stapp's quantum Zeno framework]] to orchestrated decoherence models.
+A significant challenge is the [[quantum-neural-timing-constraints|timescale gap]]: quantum decoherence in warm neural tissue occurs on femtosecond-to-picosecond timescales, roughly twelve orders of magnitude faster than the specious present. Proposals range from [[stapp-quantum-mind|Stapp's quantum Zeno framework]] to orchestrated decoherence models.
 
 ### Duration, Flow, and Superposition
 

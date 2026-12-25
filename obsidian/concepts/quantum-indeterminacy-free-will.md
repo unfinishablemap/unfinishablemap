@@ -4,7 +4,7 @@ description: "How quantum indeterminacy opens space for libertarian free will, a
 created: 2026-01-18
 modified: 2026-11-25
 human_modified: null
-ai_modified: 2026-11-25T00:20:00+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -166,7 +166,7 @@ The [[introspection|introspection literature]] identifies where reports fail (ca
 
 ## The Decoherence Challenge
 
-Warm neural tissue [[decoherence|decoheres]] quantum superpositions in femtoseconds (Tegmark 2000), far too fast for attention's ~300ms timescales—the [[timing-gap-problem]]. Three responses:
+Warm neural tissue [[decoherence|decoheres]] quantum superpositions in femtoseconds (Tegmark 2000), far too fast for attention's ~300ms timescales—the [[quantum-neural-timing-constraints|timing gap problem]]. Three responses:
 
 **First**, decoherence does not solve the measurement problem. Something must still select which outcome becomes actual, so the role for consciousness at selection remains open.
 

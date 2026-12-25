@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-05 17:10:58+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -43,7 +43,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 00:47:57+00:00
-lastmod: 2026-12-05 17:10:58+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -135,7 +135,7 @@ Quantum mechanics describes systems in superposition until measured. What causes
 
 **Orchestrated Objective Reduction (Orch OR)**: Penrose and Hameroff propose consciousness originates in quantum computations within microtubules, with collapse events constituting conscious experience itself.
 
-The Map's own view goes further than Stapp's question-choice: consciousness biasing otherwise indeterminate outcomes without violating physical law. The Map does not commit to which proposal is correct, but it does *prefer* one on grounds of tenet fit: post-decoherence selection — consciousness biasing the already-decohered mixture — sidesteps the [decoherence timing objection](/concepts/timing-gap-problem/) that Orch OR must answer, and so ranks ahead of mechanisms requiring sustained neural coherence. Stapp's Zeno model is a fallback ranked below post-decoherence selection, behind the decoherence-timescale and [regime-criterion](/concepts/sign-problem-for-conscious-observation/) gates ([P-Q4](/positions/quantum-interface/#p-q4)). This is a methodological preference ordering, not an empirical verdict; the full ranking is set out in [Comparing Quantum Consciousness Mechanisms](/topics/comparing-quantum-consciousness-mechanisms/#preference-ordering). The [Born rule's resistance to derivation](/topics/born-rule-and-the-consciousness-interface/) across every quantum interpretation is compatible with the rule encoding the consciousness-physics interface, and equally with several non-Map readings. The [consciousness-physics-interface-formalism](/concepts/consciousness-physics-interface-formalism/) defines what any such proposal must satisfy: an experiential state space, a physical state space, and a coupling map respecting five constraints (Born rule preservation, inner product invariance, no-signalling, second-order interference only, and conservation law compatibility).
+The Map's own view goes further than Stapp's question-choice: consciousness biasing otherwise indeterminate outcomes without violating physical law. The Map does not commit to which proposal is correct, but it does *prefer* one on grounds of tenet fit: post-decoherence selection — consciousness biasing the already-decohered mixture — sidesteps the [decoherence timing objection](/topics/quantum-neural-timing-constraints/) that Orch OR must answer, and so ranks ahead of mechanisms requiring sustained neural coherence. Stapp's Zeno model is a fallback ranked below post-decoherence selection, behind the decoherence-timescale and [regime-criterion](/concepts/sign-problem-for-conscious-observation/) gates ([P-Q4](/positions/quantum-interface/#p-q4)). This is a methodological preference ordering, not an empirical verdict; the full ranking is set out in [Comparing Quantum Consciousness Mechanisms](/topics/comparing-quantum-consciousness-mechanisms/#preference-ordering). The [Born rule's resistance to derivation](/topics/born-rule-and-the-consciousness-interface/) across every quantum interpretation is compatible with the rule encoding the consciousness-physics interface, and equally with several non-Map readings. The [consciousness-physics-interface-formalism](/concepts/consciousness-physics-interface-formalism/) defines what any such proposal must satisfy: an experiential state space, a physical state space, and a coupling map respecting five constraints (Born rule preservation, inner product invariance, no-signalling, second-order interference only, and conservation law compatibility).
 
 [Lucid dreaming](/topics/lucid-dreaming-and-dualist-rendering/) shows volitional control covarying with distinctive neural activity, which selection and ordinary neural causation predict alike.
 

@@ -39,7 +39,7 @@ Quantum biology has shifted the burden of proof in consciousness debates. For de
 
 ## The Objection That Collapsed
 
-The "warm, wet, and noisy" objection seemed decisive. Max Tegmark's influential 2000 calculation estimated that [decoherence](/concepts/decoherence/)—the process by which quantum superpositions dissolve through environmental interaction—would destroy any neural quantum states in femtoseconds (10⁻¹³ seconds). Neural processes operate on millisecond timescales, twelve orders of magnitude slower. This [timing gap](/concepts/timing-gap-problem/) appeared unbridgeable.
+The "warm, wet, and noisy" objection seemed decisive. Max Tegmark's influential 2000 calculation estimated that [decoherence](/concepts/decoherence/)—the process by which quantum superpositions dissolve through environmental interaction—would destroy any neural quantum states in femtoseconds (10⁻¹³ seconds). Neural processes operate on millisecond timescales, twelve orders of magnitude slower. This [timing gap](/topics/quantum-neural-timing-constraints/) appeared unbridgeable.
 
 This objection rested on an assumption: that biological systems cannot protect quantum effects from thermal noise. Evolution, the assumption implied, works exclusively in the classical regime.
 

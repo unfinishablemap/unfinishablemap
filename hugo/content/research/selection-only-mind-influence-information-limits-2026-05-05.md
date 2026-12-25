@@ -1,12 +1,12 @@
 ---
 ai_contribution: 100
-ai_modified: 2026-10-28 21:22:47+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1
 concepts: []
 created: 2026-05-05
-date: '2026-10-28'
+date: '2026-12-25'
 draft: false
-lastmod: 2026-10-28 21:22:47+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 related_articles: []
 title: 'Research Notes - Selection-Only Mind-Influence: Information-Transfer Limits
   and Physical-World Signatures'
@@ -395,7 +395,7 @@ Cross-link recommended:
 - `[[contextual-selection-in-quantum-foundations]]` — Kochen-Specker constraints on what selection can mean.
 - `[[weak-measurement-and-post-selection]]` — alternative selection-as-boundary-condition framing.
 - `[[amplification-mechanisms-consciousness-physics]]` — bridges quantum-scale bias to behavioural output.
-- `[[timing-gap-problem]]` — the original objection that the post-decoherence selection programme answers.
+- `[[quantum-neural-timing-constraints|timing gap problem]]` — the original objection that the post-decoherence selection programme answers.
 - `[[possibility-probability-slippage]]` — relevant to the Walach-Atmanspacher decline-effect framing.
 
 ## Gaps in Research

@@ -2,9 +2,9 @@
 title: "Quantum Neural Timing Constraints"
 description: "Quantum decoherence at femtoseconds, neural decisions at hundreds of milliseconds—a twelve-order magnitude gap. Which quantum mechanisms remain viable?"
 created: 2026-01-24
-modified: 2026-12-21
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-12-22T01:14:08+00:00
+ai_modified: 2026-12-25T07:26:30+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -16,20 +16,36 @@ concepts:
   - "[[motor-selection]]"
   - "[[attention-as-interface]]"
   - "[[measurement-problem]]"
+  - "[[sign-problem-for-conscious-observation]]"
 related_articles:
   - "[[tenets]]"
   - "[[quantum-neural-timing-constraints-2026-01-24]]"
   - "[[decoherence-and-macroscopic-superposition]]"
   - "[[testing-consciousness-collapse]]"
+  - "[[comparing-quantum-consciousness-mechanisms]]"
+  - "[[post-decoherence-selection-programme]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-01-24
 last_curated: null
 last_deep_review: 2026-07-25T18:02:31+00:00
+embedded_videos:
+  - id: vxL7OeBmSJM
+    url: https://www.youtube-nocookie.com/embed/vxL7OeBmSJM
+    embedded: 2026-05-03T11:28:31.641445+00:00
+    source: notebooklm/0015-01-timing-gap-problem
+coalesced_from:
+  - "/concepts/timing-gap-problem/"
 ---
 
-Quantum consciousness theories face a timing problem. Neural decisions operate at hundreds of milliseconds; Max Tegmark calculated quantum decoherence at femtoseconds—the [[timing-gap-problem|timing gap]], a chasm of twelve orders of magnitude. If quantum superpositions collapse 10¹² times faster than neurons make decisions, quantum effects cannot influence neural outcomes. Yet this critique depends on specific assumptions that subsequent research has challenged, and different proposed mechanisms have different timing requirements. The question is which physical mechanisms remain viable given what we know about both quantum and neural timescales—and whether The Unfinishable Map's preferred framework, post-decoherence selection, operates at a different level of analysis where timing constraints do not apply.
+Quantum consciousness theories face a timing problem. Neural decisions operate at hundreds of milliseconds; Max Tegmark calculated quantum decoherence at femtoseconds—the **timing gap problem**, a chasm of twelve orders of magnitude on his microtubule figure and nineteen on his ion figure. If quantum superpositions collapse 10¹² times faster than neurons make decisions, quantum effects cannot influence neural outcomes. Yet this critique depends on specific assumptions that subsequent research has challenged, and different proposed mechanisms have different timing requirements. The question is which physical mechanisms remain viable given what we know about both quantum and neural timescales—and whether The Unfinishable Map's preferred framework, post-decoherence selection, operates at a different level of analysis where timing constraints do not apply.
+
+<details class="yt-embed" data-video-id="vxL7OeBmSJM">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/vxL7OeBmSJM">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Timing Hierarchy
 
@@ -93,6 +109,8 @@ Rajan et al. (2019) examined the timing of willed versus instructed attention sh
 - Willed attention is neurally distinct from instructed attention
 - Greater frontoparietal theta-band coherence, with Granger causality raised in both directions, accompanies willed deployment
 
+In humans, cued attentional facilitation peaks approximately 100–175 milliseconds after a peripheral cue and 400–725 milliseconds after a central one—both cue types instructed (Müller & Rabbitt 1989).
+
 The ~500ms timing for willed attention's frontal theta signature is later than the ~280ms motor commitment point, placing it closer to the readiness potential (~550ms). This suggests willed attention and motor commitment operate at different stages of the decision process rather than reflecting a single mechanism—though the [[attention-as-interface|premotor theory of attention]] proposes they share neural resources despite differing timescales.
 
 ### Point of No Return
@@ -108,15 +126,17 @@ This defines the withholding window, at least for cued stops: onset could be can
 1. Neural systems exist in superposition of firing patterns
 2. Mental attention acts as "observation" of these states
 3. Rapid attention holds desired patterns stable
-4. The *rate* of observation corresponds to felt mental effort
+4. The *rate* of observation corresponds to felt [[mental-effort|mental effort]]
 
-This mechanism doesn't require sustained coherence across the full neural decision window (200–500ms). It requires only that observation events occur faster than the relevant decoherence timescale for each observation. If decoherence occurs at microseconds and attention cycles at milliseconds, consciousness would need approximately 1000 observation cycles per decision event. That figure follows from the timescales, not from Stapp: the model he describes uses 10 milliseconds between probing actions, about 100 per second (Stapp 2007, p. 127). The [[consciousness-bandwidth-architecture|bandwidth architecture]] supplies the format-translation account these timing constraints discipline: the question-and-answer mechanism lets consciousness encode attentional targets rather than physical specifications.
+This mechanism doesn't require sustained coherence across the full neural decision window (200–500ms). It requires only that observation events occur faster than the relevant decoherence timescale for each observation. Each observation is instantaneous; the effect accumulates through rapid repetition. At Hagan et al.'s revised 10⁻⁵ to 10⁻⁴ second scale, outpacing decoherence requires 3,000 to 30,000 observations per 300-millisecond decision window. The model Stapp describes runs two orders below even the lower figure: 10 milliseconds between probing actions, about 100 per second (Stapp 2007, p. 127), or some thirty per window; no concrete model supplies events at either rate. Whether the hold must outpace decoherence at all is disputed (see [[zeno-dynamics-on-a-decohered-mixture]]). Denton et al. (2024) modelled Zeno-mediated coherence protection in cryptochrome proteins—a computational study rather than an experimental demonstration—providing a biological precedent for this mechanism (see the [[quantum-zeno-effect]] for the calibrated framing and the earlier Kominis precedent). The [[consciousness-bandwidth-architecture|bandwidth architecture]] supplies the format-translation account these timing constraints discipline: the question-and-answer mechanism lets consciousness encode attentional targets rather than physical specifications.
 
 ### The Key Insight
 
 The Zeno mechanism sidesteps the coherence gap by not requiring continuous coherence. Tegmark's critique assumed quantum effects must maintain superposition for neural timescales. Stapp's mechanism proposes instead that consciousness operates through discrete observation events at neural timescales—each observation collapses and "resets" the quantum state, with the accumulated effect biasing which outcome becomes actual.
 
 This is analogous to taking many snapshots rather than filming continuously. The film requires the scene to persist; the snapshots only require it to exist at the moment of capture. Whether this distinction saves the model from decoherence objections remains debated.
+
+This escape is narrower than it looks, because the observation rate faces a *second* threshold that the decoherence-time comparison does not capture. Being in the Zeno regime at all requires the measurement interval to be short relative to the environment's *correlation* time, not its decoherence time, and the two are distinct quantities. Where the interval is merely comparable to the correlation time, frequent measurement accelerates decay rather than suppressing it—so raising the observation rate does not by itself buy the stabilising side of the effect. Whether a microsecond-scale interval clears that separate bar for warm neural tissue is unknown; no neural correlation time has been measured or computed. The [[sign-problem-for-conscious-observation|sign problem]] develops what this costs the Map's mechanism, and the [[quantum-zeno-effect]] page carries the physics.
 
 ## The Schurger Resolution
 
@@ -128,7 +148,7 @@ This reading, in Maoz et al.'s (2019) phrase, "takes the sting out of the Libet 
 
 ## Which Mechanisms Survive?
 
-Different timing requirements apply to different proposals. The first three are scientific hypotheses about physical mechanisms; the fourth—post-decoherence selection—is a metaphysical interpretation that the timing evidence neither supports nor undermines:
+Different timing requirements apply to different proposals (see [[comparing-quantum-consciousness-mechanisms]] for detailed comparison). The first four are scientific hypotheses about physical mechanisms; the fifth—post-decoherence selection—is a metaphysical interpretation that the timing evidence neither supports nor undermines:
 
 ### Orch OR (Penrose-Hameroff)
 
@@ -148,15 +168,27 @@ Different timing requirements apply to different proposals. The first three are 
 
 **Status**: Tunneling is inherently fast (~femtoseconds). The model doesn't require coherence—it proposes consciousness biases tunneling probabilities at individual release events. Timing constraints are satisfied but the mechanism was challenged by temperature-dependence experiments.
 
+### Nuclear Spins (Fisher)
+
+**Requirement**: Nuclear spin coherence that outlasts neural timescales.
+
+**Status**: Sidesteps the gap. Phosphorus-31 nuclear spins in Posner molecules have predicted coherence times of hours to possibly a day (Fisher, 2015), though subsequent analysis by Swift et al. (2018) derived shorter upper bounds. Even at reduced estimates, nuclear spin coherence far exceeds neural timescales. The challenge for this proposal is not timing but demonstrating that nuclear spin coherence can influence neural computation.
+
 ### Post-Decoherence Selection
 
 **Requirement**: None for coherence maintenance. Consciousness biases outcome selection after decoherence has already selected the measurement basis.
 
 **Status**: Timing-agnostic. If consciousness operates at the moment of definite outcome determination (the [[measurement-problem|measurement problem]]), decoherence timescales are irrelevant—decoherence determines *which basis*, consciousness influences *which outcome*. This is The Unfinishable Map's primary position.
 
-Unlike the three mechanisms above, post-decoherence selection is not a scientific hypothesis about neural timing—it is a metaphysical interpretation of what happens at quantum measurement. Its timing-agnosticism is not a feature that "survives" decoherence objections so much as a consequence of operating at a different level of analysis. The timing debate asks which physical mechanisms can maintain coherence long enough; post-decoherence selection asks what determines outcomes once the physics has run its course. These are different questions, and the empirical timing evidence discussed in this article bears on the first but not the second.
+Unlike the four mechanisms above, post-decoherence selection is not a scientific hypothesis about neural timing—it is a metaphysical interpretation of what happens at quantum measurement. Its timing-agnosticism is not a feature that "survives" decoherence objections so much as a consequence of operating at a different level of analysis. The timing debate asks which physical mechanisms can maintain coherence long enough; post-decoherence selection asks what determines outcomes once the physics has run its course. These are different questions, and the empirical timing evidence discussed in this article bears on the first but not the second.
 
-This must be stated clearly: post-decoherence selection cannot be falsified by timing evidence. That is not a subtle trade-off—it is a direct consequence of the model's metaphysical character. Critics are right that a position immune to the field's dominant empirical objection has reduced empirical content. The Map accepts this cost. The value of post-decoherence selection is conceptual: it clarifies what consciousness-matter interaction would require without making claims about when such interaction occurs in neural processing.
+This must be stated clearly: post-decoherence selection cannot be falsified by timing evidence. That is not a subtle trade-off—it is a direct consequence of the model's metaphysical character. Critics are right that a position immune to the field's dominant empirical objection has reduced empirical content. The Map accepts this cost because the question of what determines measurement outcomes is independently motivated by the [[measurement-problem]], rather than invented to avoid the timing gap. The value of post-decoherence selection is conceptual: it clarifies what consciousness-matter interaction would require without making claims about when such interaction occurs in neural processing.
+
+## Why the Gap Matters
+
+The timing gap problem disciplines quantum consciousness theorising. It prevents vague appeals to "quantum effects in the brain" by demanding specific mechanisms with specific timing requirements. Any proposal must specify: What quantum states are involved? How long must they persist? What neural process do they influence? At what timescale does the interaction occur?
+
+The gap also bears on [[topics/free-will|free will]]. The Map's preferred grounding for [[agent-causation]] runs through quantum indeterminacy—consciousness biasing which outcome becomes actual at moments of genuine choice (see [[quantum-indeterminacy-free-will]]). If the timing gap eliminates quantum consciousness mechanisms, it eliminates this grounding for libertarian free will with them. If quantum consciousness theories cannot address the timing gap, the Map must either identify mechanisms that survive the objection or acknowledge that the quantum interface remains undemonstrated.
 
 ## Relation to Site Perspective
 
@@ -173,6 +205,10 @@ Motor commitment at ~280ms and willed attention theta at ~500ms are neural signa
 ### No Many Worlds
 
 Under the Everett interpretation, all outcomes occur in branching worlds. The Map's outcome selection becomes idle—every possibility is actual somewhere. The timing debate presupposes that some outcomes become actual while others don't. The Map's rejection of many-worlds makes timing compatibility a substantive question rather than a category error.
+
+### Occam's Razor Has Limits
+
+The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet is relevant here: the timing gap is an empirical constraint that demands engagement, not a simplicity argument that can be deflected philosophically. The Map's intellectual honesty requires acknowledging that some quantum consciousness mechanisms (particularly those requiring sustained coherence) face genuine difficulties that revised decoherence estimates have narrowed but not eliminated.
 
 ## Falsification Conditions
 
@@ -194,6 +230,7 @@ What would challenge the Map's metaphysical position is not timing evidence but 
 
 ## Further Reading
 
+- [[post-decoherence-selection-programme|The Post-Decoherence Selection Programme]] — Apex synthesis showing how the timing gap motivates the post-decoherence research programme
 - [[decoherence]] — The decoherence objection and biological precedents
 - [[decoherence-and-macroscopic-superposition]] — Recent experiments pushing the quantum-classical boundary
 - [[stapp-quantum-mind]] — The quantum Zeno mechanism for mental effort
@@ -202,23 +239,29 @@ What would challenge the Map's metaphysical position is not timing evidence but 
 - [[measurement-problem]] — Why decoherence doesn't solve outcome selection
 - [[forward-in-time-conscious-selection]] — Comparative analysis of the three forward-in-time frameworks
 - [[neural-implementation-specifics]] — How timing constraints differ across five quantum neural mechanisms
+- [[comparing-quantum-consciousness-mechanisms]]
+- [[quantum-consciousness]]
+- [[collapse-and-time]]
 
 ## References
 
 1. Beck, F. & Eccles, J.C. (1992). Quantum aspects of brain activity and the role of consciousness. *PNAS*, 89(23), 11357–11361.
 1. Rajan, A., Siegel, S.N., Liu, Y., Bengson, J., Mangun, G.R., & Ding, M. (2019). Theta oscillations index frontal decision-making and mediate reciprocal frontal-parietal interactions in willed attention. *Cerebral Cortex*, 29(7), 2832–2843.
 1. Crick, F. & Koch, C. (1990). Towards a neurobiological theory of consciousness. *Seminars in the Neurosciences*, 2, 263–275.
+1. Denton, M. C. J., Smith, L. D., Xu, W., Pugsley, J., Toghill, A., & Kattnig, D. R. (2024). Magnetosensitivity of tightly bound radical pairs in cryptochrome is enabled by the quantum Zeno effect. *Nature Communications*, 15, 10823.
+1. Fisher, M.P.A. (2015). "Quantum cognition: The possibility of processing with nuclear spins in the brain." *Annals of Physics*, 362, 593-602.
 1. Hagan, S., Hameroff, S., & Tuszynski, J. (2002). Quantum computation in brain microtubules: Decoherence and biological feasibility. *Physical Review E*, 65, 061901.
 1. Hameroff, S. & Penrose, R. (2014). Consciousness in the universe: A review of the 'Orch OR' theory. *Physics of Life Reviews*, 11(1), 39–78.
 1. Libet, B. et al. (1983). Time of conscious intention to act in relation to onset of cerebral activity. *Brain*, 106(3), 623–642.
 1. Maoz, U., Yaffe, G., Koch, C., & Mudrik, L. (2019). Neural precursors of decisions that matter—an ERP study of deliberate and arbitrary choice. *eLife*, 8, e39787.
+1. Müller, H.J., & Rabbitt, P.M.A. (1989). "Reflexive and voluntary orienting of visual attention: Time course of activation and resistance to interruption." *Journal of Experimental Psychology: Human Perception and Performance*, 15(2), 315-330.
 1. Perry, A.L. (2025). Quantum coherence in neural microtubules: A refined & testable framework for understanding gamma oscillation generation. *SSRN* preprint 5379052 (not peer-reviewed).
 1. Perry, A.L. (2026). Quantum coherence in neural microtubules: A unified, empirically grounded, and testable framework for gamma oscillation precision. *Zenodo* preprint, version 9, 21 March 2026 (not peer-reviewed). https://doi.org/10.5281/zenodo.19145944
 1. Sahu, S., Ghosh, S., Fujita, D., & Bandyopadhyay, A. (2014). Live visualizations of single isolated tubulin protein self-assembly via tunneling current: effect of electromagnetic pumping during spontaneous growth of microtubule. *Scientific Reports*, 4, 7303.
 1. Schultze-Kraft, M. et al. (2016). The point of no return in vetoing self-initiated movements. *PNAS*, 113(4), 1080–1085.
 1. Schurger, A., Sitt, J.D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *PNAS*, 109(42), E2904–E2913.
 1. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
-1. Stapp, H.P. (2008). A model of the quantum-classical and mind-brain connections. *arXiv:0803.1633*.
+1. Swift, M. W., Van de Walle, C. G., & Fisher, M.P.A. (2018). "Posner molecules: From atomic structure to nuclear spins." *Physical Chemistry Chemical Physics*, 20(18), 12373-12380.
 1. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194–4206.
 1. Thura, D. & Cisek, P. (2014). Deliberation and commitment in the premotor and primary motor cortex during dynamic decision making. *Neuron*, 81(6), 1401–1416.
 

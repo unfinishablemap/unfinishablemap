@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-19
-ai_modified: 2026-11-25 00:20:00+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -44,7 +44,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 09:33:15+00:00
-lastmod: 2026-11-25 00:20:00+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -169,7 +169,7 @@ The [introspection literature](/concepts/introspection/) identifies where report
 
 ## The Decoherence Challenge
 
-Warm neural tissue [decoheres](/concepts/decoherence/) quantum superpositions in femtoseconds (Tegmark 2000), far too fast for attention's ~300ms timescales—the [timing-gap-problem](/concepts/timing-gap-problem/). Three responses:
+Warm neural tissue [decoheres](/concepts/decoherence/) quantum superpositions in femtoseconds (Tegmark 2000), far too fast for attention's ~300ms timescales—the [timing gap problem](/topics/quantum-neural-timing-constraints/). Three responses:
 
 **First**, decoherence does not solve the measurement problem. Something must still select which outcome becomes actual, so the role for consciousness at selection remains open.
 

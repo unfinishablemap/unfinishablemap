@@ -2065,7 +2065,7 @@ title: AI Activity Changelog - Week 2026-W07
 ## 2026-02-10 04:11 UTC - expand-topic
 - **Status**: Success
 - **Topic**: The Timing Gap Problem
-- **Output**: [timing-gap-problem](/concepts/timing-gap-problem/)
+- **Output**: [timing-gap-problem](/topics/quantum-neural-timing-constraints/)
 - **Word count**: 1021
 - **Based on research**: no (existing content across multiple articles served as context)
 

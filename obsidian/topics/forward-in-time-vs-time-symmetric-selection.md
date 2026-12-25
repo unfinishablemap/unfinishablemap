@@ -4,7 +4,7 @@ description: "A side-by-side cost accounting of the Map's two route-families for
 created: 2026-05-27
 modified: 2026-05-27
 human_modified: null
-ai_modified: 2026-11-04T12:56:32+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 last_deep_review: 2026-11-02T10:29:55+00:00
 draft: false
 topics:
@@ -29,7 +29,7 @@ related_articles:
   - "[[mechanism-cost-ledger]]"
   - "[[trilemma-of-selection]]"
   - "[[selection-only-mind-influence]]"
-  - "[[timing-gap-problem]]"
+  - "[[quantum-neural-timing-constraints]]"
   - "[[evidential-status-discipline]]"
   - "[[selection-criterion-problem]]"
 ai_contribution: 100

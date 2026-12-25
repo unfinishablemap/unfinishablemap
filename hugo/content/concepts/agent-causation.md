@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-11-11 12:54:18+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -36,7 +36,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 23:17:41+00:00
-lastmod: 2026-11-11 12:54:18+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -111,7 +111,7 @@ The Map proposes *where* agent causation meets physics: at quantum indeterminaci
 
 The [causal interface void](/voids/causal-interface/) explains why this interface cannot be observed: the mechanism is systematically invisible from both first-person introspection (which accesses intentions and actions but not their connection) and third-person observation (which sees correlates but not causation)—an opacity *expected* under minimal quantum interaction.
 
-Tegmark's (2000) [decoherence challenge](/concepts/decoherence/)—that warm neural tissue decoheres too fast (the [timing-gap-problem](/concepts/timing-gap-problem/))—assumes quantum effects must persist at computation timescales. The Map requires only that consciousness biases outcomes *at* decoherence; avian magnetoreception supplies precedent for warm quantum effects, not licence for the neural case ([P-Q8](/positions/quantum-interface/#p-q8)).
+Tegmark's (2000) [decoherence challenge](/concepts/decoherence/)—that warm neural tissue decoheres too fast (the [timing gap problem](/topics/quantum-neural-timing-constraints/))—assumes quantum effects must persist at computation timescales. The Map requires only that consciousness biases outcomes *at* decoherence; avian magnetoreception supplies precedent for warm quantum effects, not licence for the neural case ([P-Q8](/positions/quantum-interface/#p-q8)).
 
 ## Sourcehood
 

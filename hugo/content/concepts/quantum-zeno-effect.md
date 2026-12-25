@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-14
-ai_modified: 2026-12-17 12:13:03+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5
 author: null
 concepts:
@@ -18,12 +18,12 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-01 11:47:45+00:00
-lastmod: 2026-12-17 12:13:03+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
 - '[[motor-control-quantum-zeno]]'
-- '[[timing-gap-problem]]'
+- '[[quantum-neural-timing-constraints]]'
 title: The Quantum Zeno Effect
 topics:
 - '[[quantum-biology-and-neural-consciousness]]'
@@ -78,7 +78,7 @@ Stapp's *Mindful Universe* (Springer, 2007) applies the quantum Zeno effect to m
 
 Two interpretive burdens attach to this move. First, quantum projection is not in general energy-conserving, so the claim that conscious selection respects conservation laws is something the interpretation must argue (see [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/)), not a free consequence of the formalism. Second, "observation" in physics ordinarily denotes a physical measurement coupling, whereas Stapp's proposal requires it to denote an agent's attention; equating the two is a substantive commitment. Beside both sits a further debt, the [Process 1 specification problem](/concepts/process-1-specification-problem/): laboratory Zeno experiments fix the projector's basis and grain through apparatus, and Stapp's Process 1 (the mind's choice of which question is put) supplies a rule for picking among projectors and, as stated, an account of neither.
 
-The [decoherence](/concepts/decoherence/) objection sharpens the difficulty. Tegmark's calculations gave about 10⁻²⁰ seconds for superposed neuron firing and 10⁻¹³ seconds for microtubule excitations; Hagan and colleagues (2002) revised the microtubule figure upward to 10⁻⁵ to 10⁻⁴ seconds, though Reimers, McKemmish and colleagues (2009) contest the parameters that estimate rests on, and no comparable revision exists for the ion-channel scale at which Stapp's own proposal locates the quantum uncertainty (Schwartz, Stapp & Beauregard 2005). Even taking the revised microtubule figure as a best case, outpacing decoherence would demand observation intervals of 10⁻⁴ seconds or shorter—at least 3,000 discrete observation events within a single ~300 ms decision window, and 30,000 at the 10⁻⁵-second end; for the ion-channel site no measured coherence time exists, and Tegmark's 10⁻²⁰-second estimate lies far beyond anything these counts describe. The model Stapp describes runs two orders below even the lower figure: 10 milliseconds between probing actions, about 100 per second (Stapp 2007, p. 127), or some thirty per window; no concrete model supplies events at either rate. The [timing gap](/concepts/timing-gap-problem/) relocates rather than closes under Stapp's discrete-event framing. Stapp (2000) rejects the premise that the hold must outpace decoherence, saying the effect [survives when the brain state is a mixture](/concepts/zeno-dynamics-on-a-decohered-mixture/); Georgiev's (2015) reply is that a mind projecting in the decoherence basis is [redundant with it](/concepts/process-1-specification-problem/). Standard Zeno theory gives each claim a regime: a mixture is held only while projections fall inside the quadratic window described in [The Mechanism](#the-mechanism), and not once the environment has resolved the same alternatives. The neural application therefore remains a candidate mechanism, undemonstrated, and separable from the physics that this page otherwise reports as established.
+The [decoherence](/concepts/decoherence/) objection sharpens the difficulty. Tegmark's calculations gave about 10⁻²⁰ seconds for superposed neuron firing and 10⁻¹³ seconds for microtubule excitations; Hagan and colleagues (2002) revised the microtubule figure upward to 10⁻⁵ to 10⁻⁴ seconds, though Reimers, McKemmish and colleagues (2009) contest the parameters that estimate rests on, and no comparable revision exists for the ion-channel scale at which Stapp's own proposal locates the quantum uncertainty (Schwartz, Stapp & Beauregard 2005). Even taking the revised microtubule figure as a best case, outpacing decoherence would demand observation intervals of 10⁻⁴ seconds or shorter—at least 3,000 discrete observation events within a single ~300 ms decision window, and 30,000 at the 10⁻⁵-second end; for the ion-channel site no measured coherence time exists, and Tegmark's 10⁻²⁰-second estimate lies far beyond anything these counts describe. The model Stapp describes runs two orders below even the lower figure: 10 milliseconds between probing actions, about 100 per second (Stapp 2007, p. 127), or some thirty per window; no concrete model supplies events at either rate. The [timing gap](/topics/quantum-neural-timing-constraints/) relocates rather than closes under Stapp's discrete-event framing. Stapp (2000) rejects the premise that the hold must outpace decoherence, saying the effect [survives when the brain state is a mixture](/concepts/zeno-dynamics-on-a-decohered-mixture/); Georgiev's (2015) reply is that a mind projecting in the decoherence basis is [redundant with it](/concepts/process-1-specification-problem/). Standard Zeno theory gives each claim a regime: a mixture is held only while projections fall inside the quadratic window described in [The Mechanism](#the-mechanism), and not once the environment has resolved the same alternatives. The neural application therefore remains a candidate mechanism, undemonstrated, and separable from the physics that this page otherwise reports as established.
 
 ## Relation to Site Perspective
 
@@ -98,7 +98,6 @@ This page is expository: the quantum Zeno effect is real, demonstrated physics, 
 - [sign-problem-for-conscious-observation](/concepts/sign-problem-for-conscious-observation/) — Why the anti-Zeno branch means minimality needs a direction argument as well as a magnitude one
 - [motor-control-quantum-zeno](/topics/motor-control-quantum-zeno/) — The application of the mechanism to motor selection
 - [quantum-consciousness](/concepts/quantum-consciousness/) — The broader family of quantum-consciousness proposals
-- [timing-gap-problem](/concepts/timing-gap-problem/) — The decoherence-timescale obstacle
 - [decoherence](/concepts/decoherence/) — Why warm-brain coherence is contested
 - [von-neumann-wigner-interpretation](/concepts/von-neumann-wigner-interpretation/) — The measurement-axiom lineage the effect relies on
 - [quantum-biology-and-neural-consciousness](/topics/quantum-biology-and-neural-consciousness/) — Warm-biology quantum effects and their transfer to neurons

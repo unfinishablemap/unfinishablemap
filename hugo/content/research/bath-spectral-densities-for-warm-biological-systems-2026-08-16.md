@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-16
-ai_modified: 2026-08-21 16:45:07+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-5
 author: null
 concepts:
@@ -17,11 +17,11 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: null
-lastmod: 2026-08-21 16:45:07+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[anti-zeno-effect-and-sign-of-conscious-observation-2026-08-05]]'
-- '[[timing-gap-problem]]'
+- '[[quantum-neural-timing-constraints]]'
 title: Research Notes - Bath Spectral Densities for Warm Biological Systems
 topics:
 - '[[quantum-biology-and-neural-consciousness]]'
@@ -176,7 +176,7 @@ The nomination asked for shape rather than timescale. Here is what can be said, 
 ### "The timescale gap is the binding constraint"
 - **Proponents**: Firmenich et al. 2026 (preprint); implicitly Georgiev, already cited in the corpus.
 - **Core claim**: the gap between femtosecond bath physics and millisecond function is the thing to explain, and energetic bounds may close it off.
-- **Relation to site tenets**: **conflicts** with microtubule-mediated interface routes. Consistent with the Map's own [timing-gap-problem](/concepts/timing-gap-problem/) worry. The Map should note that an external group has independently reached the framing, which slightly raises confidence that the worry is well-posed.
+- **Relation to site tenets**: **conflicts** with microtubule-mediated interface routes. Consistent with the Map's own [timing gap problem](/topics/quantum-neural-timing-constraints/) worry. The Map should note that an external group has independently reached the framing, which slightly raises confidence that the worry is well-posed.
 
 ## Downstream: Refine, Do Not Create
 

@@ -24,7 +24,7 @@ topics: []
 ## Pessimistic Analysis Summary
 
 ### Critical Issues Found
-- **Incorrect decoherence gap magnitude**: Article claimed Hagan's revised microsecond estimates "still leaves a gap of roughly six orders of magnitude." Microseconds to milliseconds is three orders of magnitude, consistent with the Map's own [timing-gap-problem](/concepts/timing-gap-problem/) article which explicitly states "narrows the gap from twelve orders of magnitude to roughly three." This error was introduced in the 2026-04-05 refinement pass 2. Resolution: corrected to "roughly three orders of magnitude" and added the Stapp/Zeno quantification (~1,000 observations in a 300ms window) from the timing-gap-problem article for consistency.
+- **Incorrect decoherence gap magnitude**: Article claimed Hagan's revised microsecond estimates "still leaves a gap of roughly six orders of magnitude." Microseconds to milliseconds is three orders of magnitude, consistent with the Map's own [timing-gap-problem](/topics/quantum-neural-timing-constraints/) article which explicitly states "narrows the gap from twelve orders of magnitude to roughly three." This error was introduced in the 2026-04-05 refinement pass 2. Resolution: corrected to "roughly three orders of magnitude" and added the Stapp/Zeno quantification (~1,000 observations in a 300ms window) from the timing-gap-problem article for consistency.
 
 ### Medium Issues Found
 - **Stale AI refinement log**: HTML comment from 2026-04-05 refinement passes remained in the article, marked "should be removed after human review." Resolution: removed.
@@ -69,7 +69,7 @@ All cross-links valid and valuable:
 - [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [quantum-consciousness](/concepts/quantum-consciousness/), [libet-experiments](/concepts/libet-experiments/), [agent-causation](/concepts/agent-causation/)
 - [decoherence](/concepts/decoherence/), [von-neumann-wigner-interpretation](/concepts/von-neumann-wigner-interpretation/)
 - [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/), [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/)
-- [timing-gap-problem](/concepts/timing-gap-problem/), [volitional-control](/topics/volitional-control/), [amplification-mechanisms-consciousness-physics](/topics/amplification-mechanisms-consciousness-physics/)
+- [timing-gap-problem](/topics/quantum-neural-timing-constraints/), [volitional-control](/topics/volitional-control/), [amplification-mechanisms-consciousness-physics](/topics/amplification-mechanisms-consciousness-physics/)
 - [phenomenology-mechanism-bridge](/apex/phenomenology-mechanism-bridge/), [tenets](/tenets/)
 
 ## Remaining Items

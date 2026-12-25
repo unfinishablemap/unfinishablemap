@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-17 20:14:13+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-1
 author: null
 coalesced_from:
@@ -36,7 +36,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 20:28:50+00:00
-lastmod: 2026-12-17 20:14:13+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -66,7 +66,7 @@ Decoherence timescales range from seconds (isolated photons) to femtoseconds (mo
 
 The "warm, wet, and noisy" slogan—stated most influentially in Koch and Hepp's *Nature* essay (2006; engaged as a named opponent below)—compresses several logically separable claims:
 
-**Claim 1 (Timescale):** Quantum coherence in neural tissue decays in femtoseconds—orders of magnitude faster than neural processing (the [timing-gap-problem](/concepts/timing-gap-problem/)).
+**Claim 1 (Timescale):** Quantum coherence in neural tissue decays in femtoseconds—orders of magnitude faster than neural processing (the [timing gap problem](/topics/quantum-neural-timing-constraints/)).
 
 **Claim 2 (Necessity):** Quantum consciousness requires sustained coherence across neural decision windows (milliseconds).
 
@@ -104,7 +104,7 @@ The unconceded half: the essay's conclusion covers more than its argument. Rapid
 
 *Targets Claim 1 (Timescale). Strength: Substantial but contested.*
 
-In 2000, Tegmark calculated that quantum coherence in brain microtubules would decay in ~10⁻¹³ seconds—the [timing gap problem](/concepts/timing-gap-problem/) that became the standard objection to Penrose-Hameroff [Orch OR theory](/concepts/quantum-consciousness/).
+In 2000, Tegmark calculated that quantum coherence in brain microtubules would decay in ~10⁻¹³ seconds—the [timing gap problem](/topics/quantum-neural-timing-constraints/) that became the standard objection to Penrose-Hameroff [Orch OR theory](/concepts/quantum-consciousness/).
 
 Hameroff and colleagues challenged this analysis (Hagan et al., 2002): Tegmark addressed a hybrid model rather than actual Orch OR, assumed incorrect superposition separations, and made questionable assumptions about charge interactions. After corrections, decoherence times increased to **10⁻⁵ to 10⁻⁴ seconds**—**eight or more orders of magnitude longer**. Reimers et al. (2009) then argued that the coherent Fröhlich condensation Orch OR needs is inaccessible in biological environments, and McKemmish et al. (2009) that tubulins lack the rapid conformational switching it requires. The dispute is live rather than settled; citing Hagan as a closed rebuttal of Tegmark would be selective citation, and the Map's microtubule-scale interest is tenet-driven rather than empirically forced. The [four proposed protection mechanisms](/concepts/quantum-biology-and-neural-mechanisms/) may extend coherence further but do not, on their own, resolve the parameter dispute.
 

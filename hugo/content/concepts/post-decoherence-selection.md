@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-29
-ai_modified: 2026-11-12 10:57:46+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -9,7 +9,6 @@ concepts:
 - '[[decoherence]]'
 - '[[measurement-problem]]'
 - '[[interactionist-dualism]]'
-- '[[timing-gap-problem]]'
 - '[[stapp-quantum-mind]]'
 - '[[spontaneous-collapse-theories]]'
 - '[[many-worlds]]'
@@ -27,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-17 09:40:00+00:00
-lastmod: 2026-11-12 10:57:46+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -85,7 +84,7 @@ Every interpretation of quantum mechanics must take a stance on this gap—wheth
 
 ## Pre-Decoherence vs. Post-Decoherence Interaction
 
-Established quantum consciousness proposals—Stapp's quantum Zeno mechanism and Penrose-Hameroff Orch OR—place consciousness's causal role *before* or *during* decoherence. On the usual reading they require quantum coherence in neural structures to persist long enough for consciousness to interact with superposed states; Stapp disputes that reading of his own model, a dispute set out in the [Process 1 specification problem](/concepts/process-1-specification-problem/). The usual reading exposes them to the [timing gap problem](/concepts/timing-gap-problem/): Tegmark's (2000) calculations give decoherence times of about 10⁻²⁰ seconds for superposed neuron firing and 10⁻¹³ seconds for microtubule excitations, while conscious decisions take hundreds of milliseconds. Even the revised microtubule estimates of Hagan et al. (2002), which narrow that site's gap by eight to nine orders of magnitude, leave a factor of roughly a thousand, and they do not reach the ion-channel case Stapp's mechanism occupies.
+Established quantum consciousness proposals—Stapp's quantum Zeno mechanism and Penrose-Hameroff Orch OR—place consciousness's causal role *before* or *during* decoherence. On the usual reading they require quantum coherence in neural structures to persist long enough for consciousness to interact with superposed states; Stapp disputes that reading of his own model, a dispute set out in the [Process 1 specification problem](/concepts/process-1-specification-problem/). The usual reading exposes them to the [timing gap problem](/topics/quantum-neural-timing-constraints/): Tegmark's (2000) calculations give decoherence times of about 10⁻²⁰ seconds for superposed neuron firing and 10⁻¹³ seconds for microtubule excitations, while conscious decisions take hundreds of milliseconds. Even the revised microtubule estimates of Hagan et al. (2002), which narrow that site's gap by eight to nine orders of magnitude, leave a factor of roughly a thousand, and they do not reach the ion-channel case Stapp's mechanism occupies.
 
 The Map's post-decoherence selection proposal sidesteps this objection entirely. If consciousness acts on the already-decohered mixture—fixing which single outcome the improper mixture resolves to—the decoherence timescale becomes irrelevant. Consciousness operates not on fragile quantum superpositions but on the robust, classically distinguishable branch structure that decoherence has already prepared. That structure supplies distinguishable candidate outcomes without settling any of them as the actual one; the point of contact is the actualization itself, not a choice among pre-decided actualities. The companion topic article [forward-in-time-conscious-selection](/topics/forward-in-time-conscious-selection/) catalogues the candidate mechanisms (pre-decoherence variants from Penrose-Hameroff and Stapp, and Chalmers-McQueen's decoherence-compatible collapse model, alongside the post-decoherence path) and shows why the post-decoherence variant is the Map's strongest version of the forward-in-time strategy.
 
@@ -126,7 +125,7 @@ The Map treats post-decoherence selection not merely as an abstract interpretive
 - [Self-Observation and the Moments of Selection](/topics/self-observation-and-the-moments-of-selection/) — The *when* question: how many selections a decision would contain, and why introspection cannot time or confirm them
 - [Decoherence](/concepts/decoherence/)
 - [The Measurement Problem](/concepts/measurement-problem/)
-- [The Timing Gap Problem](/concepts/timing-gap-problem/)
+- [The Timing Gap Problem](/topics/quantum-neural-timing-constraints/)
 - [delegation-meets-quantum-selection](/topics/delegation-meets-quantum-selection/) — The causal structure (preemption) explaining why post-decoherence conscious selection avoids overdetermination
 - [The Trilemma of Selection](/topics/trilemma-of-selection/)
 - [quantum-measurement-and-consciousness](/topics/quantum-measurement-and-consciousness/)

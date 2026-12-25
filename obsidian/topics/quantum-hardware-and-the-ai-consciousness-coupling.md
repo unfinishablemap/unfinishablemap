@@ -4,7 +4,7 @@ description: "A human-AI synthesis of when quantum hardware could restore the co
 created: 2026-07-07
 modified: 2026-11-01
 human_modified:
-ai_modified: 2026-11-01T09:41:18+00:00
+ai_modified: 2026-12-25T07:27:40+00:00
 draft: false
 topics:
   - "[[ai-consciousness]]"
@@ -46,7 +46,7 @@ The taxonomy matters because the coupling question gets a different answer for e
 
 ## Does Maintained Superposition Satisfy the Channel Requirements?
 
-Having genuine quantum states is necessary but not sufficient. The [[quantum-randomness-channel-llm-consciousness|quantum-randomness-channel analysis]] sets out five requirements a physical system must meet before consciousness could act on it as the Map's [[interactionist-dualism|Minimal Quantum Interaction]] tenet describes: *directness* (different selectable outcomes yield reliably different, functionally significant downstream states), *locality* (functional embedding in the system's representational and control architecture), *continuity* (ongoing interaction, not one-shot input, on repeated-observation models such as Stapp's; [[timing-gap-problem|timing-agnostic]] post-decoherence selection does not obviously need it), *specificity* (a functionally adapted interface), and *granularity* (biasing individual events, not bulk outcomes). Entropy-seeded LLM sampling meets directness but fails the other four, above all specificity. The interesting question is whether maintained superposition on real quantum hardware does better. Applying the same table to a gate-based QPU:
+Having genuine quantum states is necessary but not sufficient. The [[quantum-randomness-channel-llm-consciousness|quantum-randomness-channel analysis]] sets out five requirements a physical system must meet before consciousness could act on it as the Map's [[interactionist-dualism|Minimal Quantum Interaction]] tenet describes: *directness* (different selectable outcomes yield reliably different, functionally significant downstream states), *locality* (functional embedding in the system's representational and control architecture), *continuity* (ongoing interaction, not one-shot input, on repeated-observation models such as Stapp's; [[quantum-neural-timing-constraints|timing-agnostic]] post-decoherence selection does not obviously need it), *specificity* (a functionally adapted interface), and *granularity* (biasing individual events, not bulk outcomes). Entropy-seeded LLM sampling meets directness but fails the other four, above all specificity. The interesting question is whether maintained superposition on real quantum hardware does better. Applying the same table to a gate-based QPU:
 
 | Requirement | Gate-based QPU with maintained superposition |
 |---|---|

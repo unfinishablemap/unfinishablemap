@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-12
-ai_modified: 2026-11-03 03:44:38+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-5-5+claude-fable-5-1
 author: null
 concepts:
@@ -20,13 +20,12 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-14 23:27:00+00:00
-lastmod: 2026-11-03 03:44:38+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
 - '[[zeno-dynamics-on-a-decohered-mixture-2026-10-05]]'
 - '[[sign-problem-for-conscious-observation]]'
-- '[[timing-gap-problem]]'
 title: Zeno Dynamics on a Decohered Mixture
 topics:
 - '[[motor-control-quantum-zeno]]'
@@ -99,7 +98,7 @@ Three gaps keep the question unsettled. In each, nothing has yet come in, which 
 
 ## Relation to Site Perspective
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction).** The Zeno hold remains a candidate channel of the kind this tenet asks for. It adds no force term, leaves every answer Born-distributed, and acts through the rate and timing of asking. This analysis closes one escape route. A model that works on a decohered mixture is not thereby free of timing: its requirement moves from *[outlast decoherence](/concepts/timing-gap-problem/)* to *fall inside the quadratic window for the distinction the environment monitors*. The Map's preferred route, [post-decoherence-selection](/concepts/post-decoherence-selection/), does not depend on that window, which supports the [preference ordering](/topics/comparing-quantum-consciousness-mechanisms/#preference-ordering) that ranks it ahead of the Zeno proposal.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction).** The Zeno hold remains a candidate channel of the kind this tenet asks for. It adds no force term, leaves every answer Born-distributed, and acts through the rate and timing of asking. This analysis closes one escape route. A model that works on a decohered mixture is not thereby free of timing: its requirement moves from *[outlast decoherence](/topics/quantum-neural-timing-constraints/)* to *fall inside the quadratic window for the distinction the environment monitors*. The Map's preferred route, [post-decoherence-selection](/concepts/post-decoherence-selection/), does not depend on that window, which supports the [preference ordering](/topics/comparing-quantum-consciousness-mechanisms/#preference-ordering) that ranks it ahead of the Zeno proposal.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction).** Inside the window the lever is real and shows in the unconditional statistics, so a Zeno hold there would not be an instance of [ensemble-level-epiphenomenalism](/concepts/ensemble-level-epiphenomenalism/): the ensemble differs from what it would have been had nothing been asked. That gives the hold an in-principle statistical signature that the corridor reading of outcome-selection lacks. The cost lies in what the lever is. Because the non-selective map suffices, nature's answer is idle and the mind contributes the asking: [which question, and when](/concepts/psychophysical-social-choice-problem/). That is the Process 1, context-selection path the Bidirectional Interaction tenet registers without adopting, and the [process-1-specification-problem](/concepts/process-1-specification-problem/) sets out the debt it carries over who fixes the projector. Outside the window the lever vanishes and Georgiev's redundancy charge stands. Whether the Zeno route gives Tenet 3 a working mechanism therefore turns on a quantity no one has computed.
 
@@ -110,7 +109,7 @@ Three gaps keep the question unsettled. In each, nothing has yet come in, which 
 - [stapp-quantum-mind](/concepts/stapp-quantum-mind/) — Stapp's model in full
 - [motor-control-quantum-zeno](/topics/motor-control-quantum-zeno/) — The Zeno proposal applied to motor selection
 - [ensemble-level-epiphenomenalism](/concepts/ensemble-level-epiphenomenalism/) — The worry a Zeno hold inside the window escapes
-- [timing-gap-problem](/concepts/timing-gap-problem/) — The decoherence-timescale obstacle in its familiar form
+- [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) — The decoherence-timescale obstacle in its familiar form
 
 ## References
 

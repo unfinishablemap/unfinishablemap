@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-24 23:07:02+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -29,11 +29,10 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-30 10:44:45+00:00
-lastmod: 2026-12-24 23:07:02+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
-- '[[timing-gap-problem]]'
 - '[[selective-correction-and-reconstruction-paradox]]'
 - '[[neural-refresh-rates-smoothness-problem-2026-03-08]]'
 - '[[grain-mismatch-as-independent-evidence]]'
@@ -160,7 +159,6 @@ The Map's [grain mismatch evidence programme](/topics/grain-mismatch-as-independ
 - [the-binding-problem](/topics/the-binding-problem/)
 - [grain-mismatch-as-independent-evidence](/topics/grain-mismatch-as-independent-evidence/)
 - [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/)
-- [timing-gap-problem](/concepts/timing-gap-problem/)
 - [selective-correction-and-reconstruction-paradox](/concepts/selective-correction-and-reconstruction-paradox/)
 - [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/)
 - [capability-division-problem](/voids/capability-division-problem/)

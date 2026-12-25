@@ -4,7 +4,7 @@ description: "Evidence-grade-tiered survey of quantum biology and consciousness:
 created: 2026-01-27
 modified: 2026-12-17
 human_modified:
-ai_modified: 2026-12-17T20:14:13+00:00
+ai_modified: 2026-12-25T07:27:40+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -48,7 +48,7 @@ The evidence surveyed below is not a uniform support pillar for the Map's [[tene
 
 ## The Warm-Biology Objection
 
-Max Tegmark's 2000 calculation estimated that [[decoherence]] would destroy the neural superpositions orchestrated-objective-reduction (Orch OR) requires—microtubule states (modelled as kinks) in femtoseconds (10⁻¹³ seconds), ten or more orders of magnitude faster than millisecond neural processing, and ion superpositions in open neural membranes in 10⁻²⁰ seconds. The [[timing-gap-problem|timing gap]] appeared unbridgeable. As the [[#the-decoherence-debate-today|decoherence section below]] clarifies, it does not address discrete-event mechanisms (ion-channel tunnelling, synaptic SNARE tunnelling, Stapp-style quantum Zeno events) or weakly coupled Posner-molecule nuclear spins, which face different objections.
+Max Tegmark's 2000 calculation estimated that [[decoherence]] would destroy the neural superpositions orchestrated-objective-reduction (Orch OR) requires—microtubule states (modelled as kinks) in femtoseconds (10⁻¹³ seconds), ten or more orders of magnitude faster than millisecond neural processing, and ion superpositions in open neural membranes in 10⁻²⁰ seconds. The [[quantum-neural-timing-constraints|timing gap]] appeared unbridgeable. As the [[#the-decoherence-debate-today|decoherence section below]] clarifies, it does not address discrete-event mechanisms (ion-channel tunnelling, synaptic SNARE tunnelling, Stapp-style quantum Zeno events) or weakly coupled Posner-molecule nuclear spins, which face different objections.
 
 Warm biology has since offered candidate counterexamples, fewer than once claimed:
 

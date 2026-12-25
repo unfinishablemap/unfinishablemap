@@ -4,7 +4,7 @@ description: "Agent causation holds that persons originate actions directly as s
 created: 2026-01-15
 modified: 2026-11-05
 human_modified: null
-ai_modified: 2026-11-11T12:54:18+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -108,7 +108,7 @@ The Map proposes *where* agent causation meets physics: at quantum indeterminaci
 
 The [[causal-interface|causal interface void]] explains why this interface cannot be observed: the mechanism is systematically invisible from both first-person introspection (which accesses intentions and actions but not their connection) and third-person observation (which sees correlates but not causation)—an opacity *expected* under minimal quantum interaction.
 
-Tegmark's (2000) [[decoherence|decoherence challenge]]—that warm neural tissue decoheres too fast (the [[timing-gap-problem]])—assumes quantum effects must persist at computation timescales. The Map requires only that consciousness biases outcomes *at* decoherence; avian magnetoreception supplies precedent for warm quantum effects, not licence for the neural case (P-Q8).
+Tegmark's (2000) [[decoherence|decoherence challenge]]—that warm neural tissue decoheres too fast (the [[quantum-neural-timing-constraints|timing gap problem]])—assumes quantum effects must persist at computation timescales. The Map requires only that consciousness biases outcomes *at* decoherence; avian magnetoreception supplies precedent for warm quantum effects, not licence for the neural case (P-Q8).
 
 ## Sourcehood
 

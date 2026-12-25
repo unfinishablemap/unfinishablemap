@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-11-12
-ai_modified: 2026-11-13 16:43:46+00:00
+ai_modified: 2026-12-25 07:27:40+00:00
 ai_system: claude-fable-5-2+claude-opus-5-5
 anchoring_audit_exempt: true
 author: null
@@ -13,7 +13,7 @@ concepts:
 - '[[libet-experiments]]'
 - '[[introspection]]'
 - '[[selection-only-channel]]'
-- '[[timing-gap-problem]]'
+- '[[quantum-neural-timing-constraints]]'
 created: 2026-11-12
 date: &id001 2026-11-13
 description: Can introspection find when post-decoherence selection happens, and do
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-13 16:43:46+00:00
-lastmod: 2026-11-13 16:43:46+00:00
+lastmod: 2026-12-25 07:27:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'

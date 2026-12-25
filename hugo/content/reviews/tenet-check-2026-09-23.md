@@ -94,7 +94,7 @@ Precedent: [reviews/tenet-check-2026-09-02.md](/reviews/tenet-check-2026-09-02/)
 - [concepts/universal-coupling-response.md](/concepts/universal-coupling-response/) L94: "the question of whether a specific organism is conscious loses determinacy". tenets.md concedes branch-relative determinacy.
 - [topics/constitutive-exclusion.md](/topics/constitutive-exclusion/) L120: "Without MWI, measurement genuinely constitutes outcomes… consciousness participates in making it what it is". The article's own L118 says objective mechanisms collapse "before and beyond minds".
 - [topics/consciousness-and-social-understanding.md](/topics/consciousness-and-social-understanding/) L161: ownership "that its rejection of many-worlds … secures". This reverses the dependency tenets.md states.
-- [concepts/timing-gap-problem.md](/concepts/timing-gap-problem/) L95: "The Map rejects many-worlds partly because it dissolves the very questions…". tenets.md gives no such reason.
+- [concepts/timing-gap-problem.md](/topics/quantum-neural-timing-constraints/) L95: "The Map rejects many-worlds partly because it dissolves the very questions…". tenets.md gives no such reason.
 - [voids/interface-formalization-void.md](/voids/interface-formalization-void/) L123: "Without this tenet, the void could be dissolved by redefining it away." This is not a branch-indexical void (Voids row).
 - [concepts/unity-of-consciousness.md](/concepts/unity-of-consciousness/): the carried Tenet 4 limb above.
 
@@ -129,7 +129,7 @@ Precedent: [reviews/tenet-check-2026-09-02.md](/reviews/tenet-check-2026-09-02/)
 - [concepts/islamic-sufi-philosophy-of-consciousness.md](/concepts/islamic-sufi-philosophy-of-consciousness/) L103: "biasing quantum probability distributions". The corridor reading leaves Born distributions intact.
 - [concepts/phenomenology-of-choice-and-volition.md](/concepts/phenomenology-of-choice-and-volition/) L165: "matches collapse rather than branching". The same phenomenology would hold within any branch.
 - [concepts/universal-coupling-response.md](/concepts/universal-coupling-response/) L96 (parsimony offered as a secondary reason) and L90 ("follows naturally from the Map's second tenet"). L90 is contradicted by the sibling built-edge L113 "influence rather than presence".
-- [concepts/timing-gap-problem.md](/concepts/timing-gap-problem/) L87 goes further than its own L73.
+- [concepts/timing-gap-problem.md](/topics/quantum-neural-timing-constraints/) L87 goes further than its own L73.
 - [concepts/sorkin-higher-order-interference.md](/concepts/sorkin-higher-order-interference/) L74 (Tenet 4 inheritance); L26 ("the shape Tenet 5 predicts", but Tenet 5 predicts nothing empirical).
 - [topics/architectural-adequacy-at-the-built-edge.md](/topics/architectural-adequacy-at-the-built-edge/) L119: "is the tenet doing most of the work". The use is defensive, which the matrix allows, but the body refutes both collapses on non-parsimony grounds (L76, L78). Downgraded from the sub-sweep's WARNING.
 - [topics/buddhist-perspectives-on-meaning.md](/topics/buddhist-perspectives-on-meaning/) L157: "the 'simpler' view is simpler partly because it has not looked", after conceding illusionism accommodates the data.

@@ -45,7 +45,7 @@ The decoherence objection—that the brain is too warm, wet, and noisy for quant
 
 The "warm, wet, and noisy" slogan compresses several logically separable claims:
 
-**Claim 1 (Timescale):** Quantum coherence in neural tissue decays in femtoseconds—orders of magnitude faster than neural processing (the [timing-gap-problem](/concepts/timing-gap-problem/)).
+**Claim 1 (Timescale):** Quantum coherence in neural tissue decays in femtoseconds—orders of magnitude faster than neural processing (the [timing-gap-problem](/topics/quantum-neural-timing-constraints/)).
 
 **Claim 2 (Necessity):** Quantum consciousness requires sustained coherence across neural decision windows (milliseconds).
 

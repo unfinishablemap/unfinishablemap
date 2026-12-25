@@ -80,7 +80,7 @@ None. This is the third review of a mature article. All critical issues were res
 
 ### Cross-links Added
 
-- [timing-gap-problem](/concepts/timing-gap-problem/) — Decoherence timescale challenge (frontmatter + Further Reading)
+- [timing-gap-problem](/topics/quantum-neural-timing-constraints/) — Decoherence timescale challenge (frontmatter + Further Reading)
 - [time-symmetric-selection-mechanism](/topics/time-symmetric-selection-mechanism/) — Atemporal transaction model (Further Reading)
 - [control-theoretic-will](/concepts/control-theoretic-will/) — Will as control signal (Further Reading)
 - [time-consciousness-growing-block](/apex/time-consciousness-growing-block/) — Apex synthesis (relocated to Further Reading)

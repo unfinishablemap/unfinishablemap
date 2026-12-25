@@ -3,6 +3,9 @@ ai_contribution: 100
 ai_generated_date: 2026-02-10
 ai_modified: 2026-12-21 19:13:10+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+archive_reason: Coalesced into Quantum Neural Timing Constraints
+archived: true
+archived_date: 2026-12-25 07:26:40+00:00
 author: null
 concepts:
 - '[[quantum-consciousness]]'
@@ -25,12 +28,14 @@ last_curated: null
 last_deep_review: 2026-07-25 09:52:35+00:00
 lastmod: 2026-12-21 19:13:10+00:00
 modified: *id001
+original_path: /concepts/timing-gap-problem/
 related_articles:
 - '[[quantum-neural-timing-constraints]]'
 - '[[comparing-quantum-consciousness-mechanisms]]'
 - '[[tenets]]'
 - '[[decoherence-and-macroscopic-superposition]]'
 - '[[post-decoherence-selection-programme]]'
+superseded_by: /topics/quantum-neural-timing-constraints/
 title: The Timing Gap Problem
 topics:
 - '[[hard-problem-of-consciousness]]'

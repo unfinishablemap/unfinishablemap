@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-27
-ai_modified: 2026-11-04 12:56:32+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
 author: null
 concepts:
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-02 10:29:55+00:00
-lastmod: 2026-11-04 12:56:32+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -35,7 +35,7 @@ related_articles:
 - '[[mechanism-cost-ledger]]'
 - '[[trilemma-of-selection]]'
 - '[[selection-only-mind-influence]]'
-- '[[timing-gap-problem]]'
+- '[[quantum-neural-timing-constraints]]'
 - '[[evidential-status-discipline]]'
 - '[[selection-criterion-problem]]'
 title: Forward-in-Time vs Time-Symmetric Selection

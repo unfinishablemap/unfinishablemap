@@ -3,7 +3,7 @@ title: "Research Notes - The Anti-Zeno Effect and the Sign of Conscious Observat
 created: 2026-08-05
 modified: 2026-08-05
 human_modified:
-ai_modified: 2026-08-05T23:12:26+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 draft: false
 description: "Research on the anti-Zeno effect as a self-raised falsifier: whether conscious observation can destabilise as readily as stabilise, and what that costs Minimal Quantum Interaction."
 topics:
@@ -11,7 +11,7 @@ topics:
 concepts:
   - "[[quantum-zeno-effect]]"
   - "[[stapp-quantum-mind]]"
-  - "[[timing-gap-problem]]"
+  - "[[quantum-neural-timing-constraints]]"
 related_articles:
   - "[[motor-control-quantum-zeno]]"
   - "[[structure-of-attention]]"

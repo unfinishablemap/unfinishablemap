@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-10
-ai_modified: 2026-11-28 19:16:13+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5
 author: null
 concepts:
@@ -28,7 +28,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 05:05:10+00:00
-lastmod: 2026-11-28 19:16:13+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -154,7 +154,7 @@ Non-temporal consciousness connects directly to the Map's [tenets](/tenets/):
 
 **[Dualism](/tenets/#dualism)**: If the non-temporal-ground thesis is true, it supports a category-mismatch argument against reductive physicalism. Physical processes presuppose temporal succession; the absolute flow operates outside that order. This is a distinctively elegant route to irreducibility, though conditional on a contested premise the article aims to make plausible, not establish.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The relevant interface is *post-decoherence*, not the moment of wavefunction collapse. Standard consciousness-causes-collapse models inherit the [timing-gap objection](/concepts/timing-gap-problem/): decoherence in warm-wet neural tissue completes in femtoseconds, while conscious processing takes hundreds of milliseconds. The Map's preferred response, developed in [the post-decoherence selection programme](/apex/post-decoherence-selection-programme/), relocates the conscious role to the interface decoherence leaves open: after environmental monitoring selects a preferred basis, the system remains in an improper mixture, and which pointer state becomes actual is a question the quantum formalism does not answer. A non-temporal selector acting there settles which pointer state obtains without acting *at* a specific moment or requiring biologically implausible coherence times. The move does not by itself supply physical dynamics or relax the no-energy-injection, no-Born-statistics-violation, and no-detectable-anomaly constraints the tenet imposes; the [amplification chasm](/voids/amplification-void/) between localised quantum-biological phenomena and macroscopic neural integration remains the empirical gap the programme has yet to bridge. This fits the Map's [time-symmetric selection](/topics/time-symmetric-selection-mechanism/) framework, where outcomes are constrained by past and future boundary conditions.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The relevant interface is *post-decoherence*, not the moment of wavefunction collapse. Standard consciousness-causes-collapse models inherit the [timing-gap objection](/topics/quantum-neural-timing-constraints/): decoherence in warm-wet neural tissue completes in femtoseconds, while conscious processing takes hundreds of milliseconds. The Map's preferred response, developed in [the post-decoherence selection programme](/apex/post-decoherence-selection-programme/), relocates the conscious role to the interface decoherence leaves open: after environmental monitoring selects a preferred basis, the system remains in an improper mixture, and which pointer state becomes actual is a question the quantum formalism does not answer. A non-temporal selector acting there settles which pointer state obtains without acting *at* a specific moment or requiring biologically implausible coherence times. The move does not by itself supply physical dynamics or relax the no-energy-injection, no-Born-statistics-violation, and no-detectable-anomaly constraints the tenet imposes; the [amplification chasm](/voids/amplification-void/) between localised quantum-biological phenomena and macroscopic neural integration remains the empirical gap the programme has yet to bridge. This fits the Map's [time-symmetric selection](/topics/time-symmetric-selection-mechanism/) framework, where outcomes are constrained by past and future boundary conditions.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: If consciousness constitutes temporal structure rather than merely experiencing it, every act of temporal awareness involves consciousness shaping the character of experience, and sustained alert atemporality is one phenomenon a non-temporal-ground reading would explain as downward influence. The phenomenology does not by itself license the downward-causation reading. Following [attention-and-the-consciousness-interface](/topics/attention-and-the-consciousness-interface/)'s separation of registers, sustained meditative attention is equally well explained in the neuroscientific register — predictive-processing and salience-network dynamics among the models on offer. The downward-causation construal is the Map's metaphysical interpretation of that same phenomenon.
 

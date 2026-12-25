@@ -92,7 +92,7 @@ The Contemplative Perspectives section recruits *vipassanā* as evidence for a p
   The error is **self-refuting inside single sentences** at several loci, because they state the numbers alongside the wrong figure:
   - [topics/quantum-holism-and-phenomenal-unity.md](/topics/quantum-holism-and-phenomenal-unity/) L128 — "coherence times of 10⁻⁵ to 10⁻⁴ seconds—**seven orders of magnitude longer** than Tegmark calculated"
   - [concepts/quantum-probability-consciousness.md](/concepts/quantum-probability-consciousness/) L144 — states Tegmark "10⁻¹³ to 10⁻²⁰ seconds" then "estimates seven orders of magnitude longer"
-  - [concepts/prebiotic-collapse.md](/concepts/prebiotic-collapse/) L146, [concepts/timing-gap-problem.md](/concepts/timing-gap-problem/) L60, [topics/amplification-mechanisms-consciousness-physics.md](/topics/amplification-mechanisms-consciousness-physics/) L59, [topics/quantum-neural-timing-constraints.md](/topics/quantum-neural-timing-constraints/) L63 — all give 10⁻⁵–10⁻⁴ s and "seven"
+  - [concepts/prebiotic-collapse.md](/concepts/prebiotic-collapse/) L146, [concepts/timing-gap-problem.md](/topics/quantum-neural-timing-constraints/) L60, [topics/amplification-mechanisms-consciousness-physics.md](/topics/amplification-mechanisms-consciousness-physics/) L59, [topics/quantum-neural-timing-constraints.md](/topics/quantum-neural-timing-constraints/) L63 — all give 10⁻⁵–10⁻⁴ s and "seven"
 
   **Likely single-seed origin** (offered as inference, not established): Tegmark's own reported range is 10⁻¹³–10⁻²⁰ s, a **seven-order span inside his own numbers**. That figure appears to have been mistaken for the size of Hagan's correction and then propagated.
 

@@ -4,7 +4,7 @@ description: "Zurek's quantum Darwinism explains classical reality's emergence t
 created: 2026-03-29
 modified: 2026-03-29
 human_modified:
-ai_modified: 2026-12-19T18:42:49+00:00
+ai_modified: 2026-12-25T07:27:40+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -81,7 +81,7 @@ The Map proposes that consciousness performs this conversion—selecting one ele
 
 This framing—if accepted—clarifies the relationship between quantum Darwinism and the Map's [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet. The proposed intervention is minimal precisely *because* quantum Darwinism has done most of the work. The environment has selected the basis, determined the probabilities, and—where those stronger objectivity conditions hold—secured intersubjective agreement. What would remain for consciousness is the single act of actualisation: determining which pointer state becomes the one that obtains. Whether this "single act" constitutes a genuine causal contribution or a distinction without a difference is the central question the Map's critics press.
 
-A further advantage of this post-decoherence framing: it sidesteps the [[timing-gap-problem|timing gap problem]] that plagues pre-decoherence quantum consciousness proposals. If consciousness acts on the already-decohered mixture rather than on fragile superpositions, the femtosecond decoherence timescale in neural tissue becomes irrelevant. And [[amplification-mechanisms-consciousness-physics|stochastic amplification mechanisms]]—including stochastic resonance, self-organised criticality, and threshold-crossing dynamics—provide a plausible chain by which even a minimal conscious bias on pointer-state selection could cascade into macroscopic neural and behavioural effects.
+A further advantage of this post-decoherence framing: it sidesteps the [[quantum-neural-timing-constraints|timing gap problem]] that plagues pre-decoherence quantum consciousness proposals. If consciousness acts on the already-decohered mixture rather than on fragile superpositions, the femtosecond decoherence timescale in neural tissue becomes irrelevant. And [[amplification-mechanisms-consciousness-physics|stochastic amplification mechanisms]]—including stochastic resonance, self-organised criticality, and threshold-crossing dynamics—provide a plausible chain by which even a minimal conscious bias on pointer-state selection could cascade into macroscopic neural and behavioural effects.
 
 ## Zurek's Own Interpretive Commitments
 

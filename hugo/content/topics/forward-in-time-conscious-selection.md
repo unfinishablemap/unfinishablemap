@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-11-24 15:32:17+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-04 14:15:47+00:00
-lastmod: 2026-11-24 15:32:17+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -55,7 +55,6 @@ related_articles:
 - '[[the-epiphenomenalist-threat]]'
 - '[[philosophical-stakes-of-spontaneous-collapse]]'
 - '[[testing-consciousness-collapse]]'
-- '[[timing-gap-problem]]'
 - '[[decision-void]]'
 - '[[causal-consistency-constraint]]'
 - '[[many-worlds-argument]]'
@@ -68,7 +67,7 @@ topics:
 
 If consciousness selects among quantum possibilities in the brain, must it reach backward through time to do so? The Unfinishable Map has explored [retrocausal selection](/concepts/retrocausality/)—consciousness biasing past quantum events so their causal consequences produce desired outcomes—as one pathway for mind-matter interaction. A distinct family of models locates the intervention forward in time: consciousness acts on superposed or just-decohered neural states *as collapse occurs*. Three collapse frameworks (Penrose-Hameroff Orchestrated Objective Reduction, Stapp's Quantum Zeno mechanism, the Chalmers-McQueen consciousness-collapse model) develop the idea using different physics; the first two are pre-decoherence. A fourth route—post-decoherence selection—targets the residual indeterminacy that decoherence leaves intact, which may sidestep the strongest empirical objection against those two. They disagree on whether new physics is needed and on whether consciousness operates within or outside the quantum formalism. What they share is temporal direction: selection happens now, not retroactively.
 
-The Map treats post-decoherence selection as its primary response to the [timing gap](/concepts/timing-gap-problem/): decoherence destroys quantum superpositions in warm biological tissue within femtoseconds, which seems far too fast for consciousness to interact with them on plausible neural timescales. Pre-decoherence frameworks remain live under contested coherence-time estimates; post-decoherence selection may sidestep the question, though at a cost in falsifiability addressed below.
+The Map treats post-decoherence selection as its primary response to the [timing gap](/topics/quantum-neural-timing-constraints/): decoherence destroys quantum superpositions in warm biological tissue within femtoseconds, which seems far too fast for consciousness to interact with them on plausible neural timescales. Pre-decoherence frameworks remain live under contested coherence-time estimates; post-decoherence selection may sidestep the question, though at a cost in falsifiability addressed below.
 
 ## The Core Distinction
 

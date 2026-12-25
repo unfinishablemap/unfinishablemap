@@ -18,7 +18,7 @@ topics: []
 ---
 
 **Date**: 2026-02-25
-**Article**: [The Timing Gap Problem](/concepts/timing-gap-problem/)
+**Article**: [The Timing Gap Problem](/topics/quantum-neural-timing-constraints/)
 **Previous review**: [2026-02-15](/reviews/deep-review-2026-02-15-timing-gap-problem/)
 
 ## Pessimistic Analysis Summary
@@ -75,15 +75,15 @@ All checks pass:
 
 This was the primary focus of this review. Added `[[timing-gap-problem]]` to 8 articles:
 
-1. **[quantum-consciousness](/concepts/quantum-consciousness/)** — In "The Decoherence Challenge" section: "the [timing gap](/concepts/timing-gap-problem/) is reduced but not eliminated"
-2. **[decoherence](/concepts/decoherence/)** — In "The Tegmark-Hameroff Debate" section: "This twelve-order-of-magnitude disparity—the [timing gap problem](/concepts/timing-gap-problem/)—became the standard objection"
-3. **[stapp-quantum-mind](/concepts/stapp-quantum-mind/)** — In "The Decoherence Objection" section: "This is the [timing-gap-problem](/concepts/timing-gap-problem/)—a twelve-order-of-magnitude mismatch"
-4. **[quantum-neural-mechanisms-and-coherence](/concepts/quantum-biology-and-neural-mechanisms/)** — In "The Decoherence Challenge": "the [timing gap problem](/concepts/timing-gap-problem/), a mismatch of ten billion times"
-5. **[comparing-quantum-consciousness-mechanisms](/topics/comparing-quantum-consciousness-mechanisms/)** — In Evaluation Criteria: "sidestep the [timing gap](/concepts/timing-gap-problem/)"
-6. **[quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/)** — Opening paragraph: "the [timing gap](/concepts/timing-gap-problem/), a chasm of twelve orders of magnitude"
-7. **[quantum-decoherence-objection-responses](/concepts/decoherence/)** — In Claim 1: "(the [timing-gap-problem](/concepts/timing-gap-problem/))"
-8. **[quantum-biology-and-the-consciousness-debate](/topics/quantum-biology-and-neural-consciousness/)** — In "The Objection That Collapsed": "This [timing gap](/concepts/timing-gap-problem/) appeared unbridgeable"
-9. **[agent-causation](/concepts/agent-causation/)** — In "The Map's Framework": "(the [timing-gap-problem](/concepts/timing-gap-problem/))"
+1. **[quantum-consciousness](/concepts/quantum-consciousness/)** — In "The Decoherence Challenge" section: "the [timing gap](/topics/quantum-neural-timing-constraints/) is reduced but not eliminated"
+2. **[decoherence](/concepts/decoherence/)** — In "The Tegmark-Hameroff Debate" section: "This twelve-order-of-magnitude disparity—the [timing gap problem](/topics/quantum-neural-timing-constraints/)—became the standard objection"
+3. **[stapp-quantum-mind](/concepts/stapp-quantum-mind/)** — In "The Decoherence Objection" section: "This is the [timing-gap-problem](/topics/quantum-neural-timing-constraints/)—a twelve-order-of-magnitude mismatch"
+4. **[quantum-neural-mechanisms-and-coherence](/concepts/quantum-biology-and-neural-mechanisms/)** — In "The Decoherence Challenge": "the [timing gap problem](/topics/quantum-neural-timing-constraints/), a mismatch of ten billion times"
+5. **[comparing-quantum-consciousness-mechanisms](/topics/comparing-quantum-consciousness-mechanisms/)** — In Evaluation Criteria: "sidestep the [timing gap](/topics/quantum-neural-timing-constraints/)"
+6. **[quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/)** — Opening paragraph: "the [timing gap](/topics/quantum-neural-timing-constraints/), a chasm of twelve orders of magnitude"
+7. **[quantum-decoherence-objection-responses](/concepts/decoherence/)** — In Claim 1: "(the [timing-gap-problem](/topics/quantum-neural-timing-constraints/))"
+8. **[quantum-biology-and-the-consciousness-debate](/topics/quantum-biology-and-neural-consciousness/)** — In "The Objection That Collapsed": "This [timing gap](/topics/quantum-neural-timing-constraints/) appeared unbridgeable"
+9. **[agent-causation](/concepts/agent-causation/)** — In "The Map's Framework": "(the [timing-gap-problem](/topics/quantum-neural-timing-constraints/))"
 
 ## Remaining Items
 

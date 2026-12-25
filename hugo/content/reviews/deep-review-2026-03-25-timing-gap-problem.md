@@ -18,7 +18,7 @@ topics: []
 ---
 
 **Date**: 2026-03-25
-**Article**: [The Timing Gap Problem](/concepts/timing-gap-problem/)
+**Article**: [The Timing Gap Problem](/topics/quantum-neural-timing-constraints/)
 **Previous review**: [2026-03-01](/reviews/deep-review-2026-03-01-timing-gap-problem/)
 
 ## Pessimistic Analysis Summary

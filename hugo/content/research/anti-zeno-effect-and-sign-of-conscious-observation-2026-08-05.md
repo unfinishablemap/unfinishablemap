@@ -1,13 +1,13 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-05
-ai_modified: 2026-08-05 23:12:26+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-5
 author: null
 concepts:
 - '[[quantum-zeno-effect]]'
 - '[[stapp-quantum-mind]]'
-- '[[timing-gap-problem]]'
+- '[[quantum-neural-timing-constraints]]'
 created: 2026-08-05
 date: &id001 2026-08-05
 description: 'Research on the anti-Zeno effect as a self-raised falsifier: whether
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: null
-lastmod: 2026-08-05 23:12:26+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[motor-control-quantum-zeno]]'

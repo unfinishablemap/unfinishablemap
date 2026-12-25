@@ -4,7 +4,7 @@ description: "Head-to-head evaluation of Orch OR, Stapp's Zeno model, Fisher's n
 created: 2026-02-09
 modified: 2026-02-22
 human_modified:
-ai_modified: 2026-11-12T23:05:18+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 last_deep_review: 2026-07-19T03:28:47+00:00
 draft: false
 topics:
@@ -49,7 +49,7 @@ Four proposals bear on how consciousness might interface with quantum mechanics:
 
 Each mechanism is evaluated along two independent dimensions — scientific standing and philosophical fit. A mechanism's scientific merit does not depend on whether it aligns with any particular philosophical framework, and vice versa.
 
-**Scientific criteria:** (1) **Decoherence vulnerability** — does it require sustained coherence or sidestep the [[timing-gap-problem|timing gap]]? (2) **Empirical status** — what evidence supports or constrains it? (3) **Falsifiability** — can it be distinguished from competitors and classical alternatives?
+**Scientific criteria:** (1) **Decoherence vulnerability** — does it require sustained coherence or sidestep the [[quantum-neural-timing-constraints|timing gap]]? (2) **Empirical status** — what evidence supports or constrains it? (3) **Falsifiability** — can it be distinguished from competitors and classical alternatives?
 
 **Philosophical criteria:** (4) **Phenomenological fit** — does it match what consciousness feels like? This is a philosophical desideratum rather than empirical evidence: matching introspective reports carries different epistemic weight from surviving decoherence calculations or generating novel predictions. It is included because any complete theory of consciousness must eventually address phenomenal character, but high marks here do not substitute for scientific confirmation. (5) **Tenet alignment** — how well does it satisfy the Map's five [[tenets]], particularly [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]?
 
@@ -142,7 +142,7 @@ The Map's relationship to Duch is *convergent-conclusion-opposite-reasoning*: bo
 
 ## What the Comparison Reveals
 
-**The decoherence divide.** Mechanisms divide into those requiring sustained coherence (Orch OR) and those operating through discrete events or modified dynamics (Stapp, Fisher, CSL hybrids). The 2025 QBIT extension partially bridges this — spintronic coherence may be more favourable than Tegmark estimated. [[quantum-darwinism-and-consciousness|Quantum Darwinism]] sharpens the divide: proposals operating on the already-decohered [[#the-post-decoherence-gap|improper mixture]] avoid the [[timing-gap-problem|timing gap]] entirely.
+**The decoherence divide.** Mechanisms divide into those requiring sustained coherence (Orch OR) and those operating through discrete events or modified dynamics (Stapp, Fisher, CSL hybrids). The 2025 QBIT extension partially bridges this — spintronic coherence may be more favourable than Tegmark estimated. [[quantum-darwinism-and-consciousness|Quantum Darwinism]] sharpens the divide: proposals operating on the already-decohered [[#the-post-decoherence-gap|improper mixture]] avoid the [[quantum-neural-timing-constraints|timing gap]] entirely.
 
 **Phenomenology matters.** Stapp's model uniquely accommodates the effortful character of attention, the willed/automatic distinction, and the temporal grain of experience — though these features also have well-established classical neuroscience explanations. Other proposals explain *that* consciousness plays a causal role without explaining *why* it feels as it does. A complete theory must address both, but phenomenological accommodation carries less evidential weight than novel empirical predictions.
 
@@ -156,7 +156,7 @@ The Map's [[tenets|tenets]] state that it "does not commit to any specific mecha
 
 The ordering follows from the [[#the-post-decoherence-gap|post-decoherence gap]] and the decoherence divide:
 
-1. **Post-decoherence selection** (preferred). Consciousness biases which element of the *already-decohered* improper mixture becomes actual. This sidesteps the [[timing-gap-problem|timing gap]] entirely — it requires no quantum coherence to survive at neural timescales. [[post-decoherence-selection-programme|The post-decoherence selection programme]] is the Map's most developed synthesis and the strongest path it currently endorses. CSL-IIT sits naturally inside this preference, read as forward-in-time selection on (or near) the decohered mixture. Stapp states his mechanism on that mixture too, but it sets the question where this path selects the outcome. Read as implementations of this path, both are allies.
+1. **Post-decoherence selection** (preferred). Consciousness biases which element of the *already-decohered* improper mixture becomes actual. This sidesteps the [[quantum-neural-timing-constraints|timing gap]] entirely — it requires no quantum coherence to survive at neural timescales. [[post-decoherence-selection-programme|The post-decoherence selection programme]] is the Map's most developed synthesis and the strongest path it currently endorses. CSL-IIT sits naturally inside this preference, read as forward-in-time selection on (or near) the decohered mixture. Stapp states his mechanism on that mixture too, but it sets the question where this path selects the outcome. Read as implementations of this path, both are allies.
 
 2. **Stapp's quantum Zeno model** and **CSL-IIT hybrids** (co-preferred fallbacks). CSL-IIT satisfies four outright (MQI only on its fallback reading, P-Q2); Stapp's model four. Neither claims to need sustained coherence, though Georgiev (2015) calls Stapp's projection in the decoherence basis redundant. They rank just below the post-decoherence framing because each carries an additional debt the bare post-decoherence move avoids: Stapp's literal-Zeno reading owes the Tenet 3 qualification and attention-rate-dependent signatures not yet exhibited brain-internally, and CSL-IIT's consciousness-modulation component is currently untestable.
 

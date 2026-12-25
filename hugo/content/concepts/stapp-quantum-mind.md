@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-12-20 12:46:48+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -32,7 +32,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 22:55:04+00:00
-lastmod: 2026-12-20 12:46:48+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -115,7 +115,7 @@ This framework avoids standard objections: the selection is *not random* (the qu
 
 ### The Decoherence Objection
 
-The most serious challenge: quantum coherence in warm brains should decay too quickly for the Zeno mechanism to operate at neural timescales (milliseconds). Tegmark calculated 10⁻²⁰ seconds for ion superpositions, at least seventeen orders of magnitude short, and 10⁻¹³ for microtubules, ten to twelve short—the [timing-gap-problem](/concepts/timing-gap-problem/).
+The most serious challenge: quantum coherence in warm brains should decay too quickly for the Zeno mechanism to operate at neural timescales (milliseconds). Tegmark calculated 10⁻²⁰ seconds for ion superpositions, at least seventeen orders of magnitude short, and 10⁻¹³ for microtubules, ten to twelve short—the [timing gap problem](/topics/quantum-neural-timing-constraints/).
 
 **Response**: Several considerations complicate this objection without resolving it. Hagan, Hameroff and Tuszynski (2002) revised the microtubule figure to 10⁻⁵–10⁻⁴ seconds, arguing that Tegmark's model was oversimplified and that ordered water and a counter-ion Debye layer could screen quantum states—a contested rebuttal, favourable to the quantum-mind programme but not independently confirmed. The revision does not reach the ion-channel scale at which Stapp locates the quantum uncertainty (Schwartz, Stapp & Beauregard 2005), where Tegmark's 10⁻²⁰-second figure stands unrevised. More recently, [quantum biology](/concepts/quantum-biology-and-neural-mechanisms/) has found candidate functional quantum effects in warm biological systems—and a 2024 spin-dynamics *modelling* study argued that the Zeno effect itself could enable magnetosensitivity in tightly bound cryptochrome radical pairs. This is a computational proof-of-concept—not an experimental demonstration—that the Zeno mechanism *could* operate in a warm protein microenvironment. It is not a precedent for the state Stapp's model requires: cryptochrome involves spin coherence in a tightly bound two-radical system shielded inside a protein pocket, structurally unlike a delocalised superposition over macroscopic neural firing patterns, and its ~700 ns coherence requirement is still some three orders of magnitude short of the millisecond neural timescale.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-20
-ai_modified: 2026-12-17 20:14:13+00:00
+ai_modified: 2026-12-25 07:27:40+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
 author: null
 coalesced_from:
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-06 02:08:58+00:00
-lastmod: 2026-12-17 20:14:13+00:00
+lastmod: 2026-12-25 07:27:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -51,7 +51,7 @@ The evidence surveyed below is not a uniform support pillar for the Map's [Minim
 
 ## The Warm-Biology Objection
 
-Max Tegmark's 2000 calculation estimated that [decoherence](/concepts/decoherence/) would destroy the neural superpositions orchestrated-objective-reduction (Orch OR) requires—microtubule states (modelled as kinks) in femtoseconds (10⁻¹³ seconds), ten or more orders of magnitude faster than millisecond neural processing, and ion superpositions in open neural membranes in 10⁻²⁰ seconds. The [timing gap](/concepts/timing-gap-problem/) appeared unbridgeable. As the [decoherence section below](#the-decoherence-debate-today) clarifies, it does not address discrete-event mechanisms (ion-channel tunnelling, synaptic SNARE tunnelling, Stapp-style quantum Zeno events) or weakly coupled Posner-molecule nuclear spins, which face different objections.
+Max Tegmark's 2000 calculation estimated that [decoherence](/concepts/decoherence/) would destroy the neural superpositions orchestrated-objective-reduction (Orch OR) requires—microtubule states (modelled as kinks) in femtoseconds (10⁻¹³ seconds), ten or more orders of magnitude faster than millisecond neural processing, and ion superpositions in open neural membranes in 10⁻²⁰ seconds. The [timing gap](/topics/quantum-neural-timing-constraints/) appeared unbridgeable. As the [decoherence section below](#the-decoherence-debate-today) clarifies, it does not address discrete-event mechanisms (ion-channel tunnelling, synaptic SNARE tunnelling, Stapp-style quantum Zeno events) or weakly coupled Posner-molecule nuclear spins, which face different objections.
 
 Warm biology has since offered candidate counterexamples, fewer than once claimed:
 

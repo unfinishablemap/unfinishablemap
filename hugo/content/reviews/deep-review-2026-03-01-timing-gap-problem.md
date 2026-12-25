@@ -18,7 +18,7 @@ topics: []
 ---
 
 **Date**: 2026-03-01
-**Article**: [The Timing Gap Problem](/concepts/timing-gap-problem/)
+**Article**: [The Timing Gap Problem](/topics/quantum-neural-timing-constraints/)
 **Previous review**: [2026-02-25](/reviews/deep-review-2026-02-25-timing-gap-problem/)
 
 ## Pessimistic Analysis Summary
@@ -76,13 +76,13 @@ All checks pass:
 
 Added `[[timing-gap-problem]]` to 7 additional articles, extending the 9 links from the previous review:
 
-1. **[measurement-problem](/concepts/measurement-problem/)** — In Stapp's Quantum Zeno Framework subsection: "creating a [twelve-order-of-magnitude timing gap](/concepts/timing-gap-problem/)"
-2. **[quantum-indeterminacy-free-will](/concepts/quantum-indeterminacy-free-will/)** — In "The Decoherence Challenge" section: "—the [timing-gap-problem](/concepts/timing-gap-problem/)"
-3. **[temporal-phenomenology-quantum-selection](/concepts/temporal-consciousness/)** — Converted "timescale gap" to "[timescale gap](/concepts/timing-gap-problem/)"
-4. **[mental-effort](/concepts/mental-effort/)** — In "The Decoherence Objection" section: "—the [timing-gap-problem](/concepts/timing-gap-problem/)"
-5. **[bidirectional-interaction](/concepts/bidirectional-interaction/)** — In "The Timing Challenge" section: "the [timing gap](/concepts/timing-gap-problem/), a mismatch of twelve orders of magnitude"
-6. **[motor-control-quantum-zeno](/topics/motor-control-quantum-zeno/)** — In "Challenges and Honest Gaps": "a [twelve-order-of-magnitude timing gap](/concepts/timing-gap-problem/)"
-7. **[consciousness-selecting-neural-patterns](/concepts/consciousness-selecting-neural-patterns/)** — Converted "timescale gap" to "[timescale gap](/concepts/timing-gap-problem/)"
+1. **[measurement-problem](/concepts/measurement-problem/)** — In Stapp's Quantum Zeno Framework subsection: "creating a [twelve-order-of-magnitude timing gap](/topics/quantum-neural-timing-constraints/)"
+2. **[quantum-indeterminacy-free-will](/concepts/quantum-indeterminacy-free-will/)** — In "The Decoherence Challenge" section: "—the [timing-gap-problem](/topics/quantum-neural-timing-constraints/)"
+3. **[temporal-phenomenology-quantum-selection](/concepts/temporal-consciousness/)** — Converted "timescale gap" to "[timescale gap](/topics/quantum-neural-timing-constraints/)"
+4. **[mental-effort](/concepts/mental-effort/)** — In "The Decoherence Objection" section: "—the [timing-gap-problem](/topics/quantum-neural-timing-constraints/)"
+5. **[bidirectional-interaction](/concepts/bidirectional-interaction/)** — In "The Timing Challenge" section: "the [timing gap](/topics/quantum-neural-timing-constraints/), a mismatch of twelve orders of magnitude"
+6. **[motor-control-quantum-zeno](/topics/motor-control-quantum-zeno/)** — In "Challenges and Honest Gaps": "a [twelve-order-of-magnitude timing gap](/topics/quantum-neural-timing-constraints/)"
+7. **[consciousness-selecting-neural-patterns](/concepts/consciousness-selecting-neural-patterns/)** — Converted "timescale gap" to "[timescale gap](/topics/quantum-neural-timing-constraints/)"
 
 **Total inbound links**: ~17 content articles now link to timing-gap-problem (10 from previous review + 7 new). The concept is thoroughly integrated into the site navigation.
 

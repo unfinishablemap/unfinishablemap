@@ -4,7 +4,7 @@ description: "Access consciousness makes mental states available for reasoning a
 created: 2026-01-22
 modified: 2026-11-27
 human_modified: null
-ai_modified: 2026-11-27T14:16:35+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 draft: false
 last_deep_review: 2026-07-25T11:05:44+00:00
 topics:
@@ -94,7 +94,7 @@ This connects to [[cognitive-phenomenology]]—whether thinking has experiential
 
 If [[phenomenal-overflow|overflow]] is real, attention selects what becomes A-conscious from a richer phenomenal field—attention doesn't create P-consciousness but determines what reaches access-machinery. This fits the dualist view: phenomenal consciousness exists in parallel with functional access, and attention is the bridge.
 
-**Stapp's quantum mechanism**: [[stapp-quantum-mind|Henry Stapp's model]] proposes that [[attention-as-interface|attention is the interface]] where consciousness influences physical processes through the quantum Zeno effect. Critics like Tegmark argue this requires measurements faster than decoherence timescales—a [[timing-gap-problem|timing gap]] of at least twelve orders of magnitude between quantum decoherence in neural systems (~10⁻¹³ seconds for microtubules, ~10⁻²⁰ for ion superpositions) and conscious attention (~10⁻¹ seconds). The model remains speculative and contested among physicists. See [[motor-selection]] for how selection might work in action.
+**Stapp's quantum mechanism**: [[stapp-quantum-mind|Henry Stapp's model]] proposes that [[attention-as-interface|attention is the interface]] where consciousness influences physical processes through the quantum Zeno effect. Critics like Tegmark argue this requires measurements faster than decoherence timescales—a [[quantum-neural-timing-constraints|timing gap]] of at least twelve orders of magnitude between quantum decoherence in neural systems (~10⁻¹³ seconds for microtubules, ~10⁻²⁰ for ion superpositions) and conscious attention (~10⁻¹ seconds). The model remains speculative and contested among physicists. See [[motor-selection]] for how selection might work in action.
 
 ## Access Consciousness and Dualist Interaction {#interaction}
 

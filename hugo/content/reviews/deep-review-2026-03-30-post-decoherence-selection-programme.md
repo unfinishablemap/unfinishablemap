@@ -29,7 +29,7 @@ None. The article is careful about attribution, clearly marks Map-original synth
 
 ### Medium Issues Found
 
-- **Missing cross-links throughout**: The article discussed many concepts with dedicated pages but didn't link to them. **Resolution**: Added links to [timing-gap-problem](/concepts/timing-gap-problem/), [comparing-quantum-consciousness-mechanisms](/topics/comparing-quantum-consciousness-mechanisms/), [many-worlds](/concepts/many-worlds/), [spontaneous-collapse-theories](/concepts/spontaneous-collapse-theories/), [quantum-indeterminacy-free-will](/concepts/quantum-indeterminacy-free-will/), [amplification-void](/voids/amplification-void/), [evolutionary-case-for-quantum-neural-effects](/topics/evolutionary-case-for-quantum-neural-effects/), and [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/).
+- **Missing cross-links throughout**: The article discussed many concepts with dedicated pages but didn't link to them. **Resolution**: Added links to [timing-gap-problem](/topics/quantum-neural-timing-constraints/), [comparing-quantum-consciousness-mechanisms](/topics/comparing-quantum-consciousness-mechanisms/), [many-worlds](/concepts/many-worlds/), [spontaneous-collapse-theories](/concepts/spontaneous-collapse-theories/), [quantum-indeterminacy-free-will](/concepts/quantum-indeterminacy-free-will/), [amplification-void](/voids/amplification-void/), [evolutionary-case-for-quantum-neural-effects](/topics/evolutionary-case-for-quantum-neural-effects/), and [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/).
 
 - **Zero inbound links (orphaned)**: No article on the site linked to this apex, despite it synthesizing five source articles and connecting to many related concepts. **Resolution**: Added backlinks from all 5 source articles (post-decoherence-selection, quantum-darwinism-and-consciousness, weak-measurement-and-post-selection, contextual-selection-in-quantum-foundations, amplification-mechanisms-consciousness-physics) and 4 key related articles (timing-gap-problem, measurement-problem, quantum-consciousness, comparing-quantum-consciousness-mechanisms). Each backlink added to both `related_articles` frontmatter and Further Reading section with contextual description.
 
@@ -77,7 +77,7 @@ Source articles:
 - [amplification-mechanisms-consciousness-physics](/topics/amplification-mechanisms-consciousness-physics/) (Further Reading + related_articles)
 
 Related articles:
-- [timing-gap-problem](/concepts/timing-gap-problem/) (Further Reading + related_articles)
+- [timing-gap-problem](/topics/quantum-neural-timing-constraints/) (Further Reading + related_articles)
 - [measurement-problem](/concepts/measurement-problem/) (Further Reading + related_articles)
 - [quantum-consciousness](/concepts/quantum-consciousness/) (Further Reading + related_articles)
 - [comparing-quantum-consciousness-mechanisms](/topics/comparing-quantum-consciousness-mechanisms/) (Further Reading + related_articles)

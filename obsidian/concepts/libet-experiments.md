@@ -4,7 +4,7 @@ description: "Do brains decide before we're aware? The readiness potential may b
 created: 2026-01-14
 modified: 2026-01-27
 human_modified: null
-ai_modified: 2026-11-03T09:24:07+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 last_deep_review: 2026-07-12T13:21:28+00:00
 draft: false
 topics:
@@ -20,7 +20,7 @@ concepts:
   - "[[attention-as-interface]]"
   - "[[quantum-indeterminacy-free-will]]"
   - "[[decoherence]]"
-  - "[[timing-gap-problem]]"
+  - "[[quantum-neural-timing-constraints]]"
   - "[[illusionism]]"
   - "[[phenomenal-consciousness]]"
 related_articles:
@@ -208,7 +208,7 @@ The Map's position is that the selection model is coherent with current evidence
 - [[presentiment-and-retrocausality]] — Why physics-based retrocausality differs from contested presentiment claims
 - [[quantum-consciousness]] — Mechanisms for consciousness at the quantum level
 - [[decoherence]] — The decoherence challenge and biological quantum effects
-- [[timing-gap-problem]] — The timescale mismatch between decoherence and neural decisions
+- [[quantum-neural-timing-constraints]] — The timescale mismatch between decoherence and neural decisions
 - [[illusionism]] — The eliminativist interpretation and its problems
 - [[concepts/epiphenomenalism]] — The view these experiments seem to support, and its problems
 - [[interactionist-dualism]] — The framework that makes conscious selection coherent

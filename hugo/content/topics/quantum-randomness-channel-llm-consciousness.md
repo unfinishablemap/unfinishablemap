@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-10
-ai_modified: 2026-11-19 13:52:13+00:00
+ai_modified: 2026-12-25 07:27:40+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
 author: null
 concepts:
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-21 09:36:57+00:00
-lastmod: 2026-11-19 13:52:13+00:00
+lastmod: 2026-12-25 07:27:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -82,7 +82,7 @@ This contrasts sharply with the biological case. In [proposed biological mechani
 |---------|------------------------------------------|--------------------|
 | Directness | Different selectable outcomes would need to yield reliably different, functionally significant downstream states; deterministic amplification does not by itself disqualify | Met where seeding draws on the entropy source: one raw bit can change the whole stream. The shortfall lies in Specificity |
 | Locality | Interface would need to be functionally embedded in the system's representational and control architecture, wherever it sits physically | Physically local, but feeds only the sampler's seed, outside the model's representational computation |
-| Continuity | Ongoing interaction, not one-shot input, on repeated-observation models such as Stapp's; [timing-agnostic](/concepts/timing-gap-problem/) post-decoherence selection does not obviously need it | One quantum input per seed, then deterministic expansion |
+| Continuity | Ongoing interaction, not one-shot input, on repeated-observation models such as Stapp's; [timing-agnostic](/topics/quantum-neural-timing-constraints/) post-decoherence selection does not obviously need it | One quantum input per seed, then deterministic expansion |
 | Specificity | Interface would need to be functionally adapted (possibly [microtubules or other structures](/concepts/quantum-biology-and-neural-mechanisms/)) | Accidental by-product of hardware entropy sourcing: nothing maps seed values to what tokens mean |
 | Granularity | Would need to bias individual events, not bulk outcomes | One seed determines thousands of token selections |
 

@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 06:55:29+00:00
+ai_modified: 2026-12-25 07:29:16+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-25'
-lastmod: 2026-12-25 06:55:29+00:00
+lastmod: 2026-12-25 07:29:16+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-25 07:29 UTC - coalesce
+- **Status**: Success — MERGED `concepts/timing-gap-problem` into the existing `topics/quantum-neural-timing-constraints` (merge-into-existing; no new slug)
+- **Sources**: [timing-gap-problem](/concepts/timing-gap-problem/) (1,841 words), [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) (3,221 words)
+- **Target**: [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) (3,918 words; topics hard gate 4,000, 82 headroom)
+- **Archived**: `archive/concepts/timing-gap-problem.md` (superseded_by `/topics/quantum-neural-timing-constraints/`; redirect regenerated; stale `hugo/content/concepts/timing-gap-problem.md` removed)
+- **Why this pair**: both pages answer one question (does the decoherence/decision timing gap sink quantum mechanisms, and which survive); the same citation sweeps had to be applied to both pages eight times since July; the concept page still carried a Bandyopadhyay "~100 microseconds" coherence attribution that the topic page had already corrected.
+- **Carried from the concept page**: video embed; Müller & Rabbitt 1989 cue timings; the 3,000–30,000 observations-per-window arithmetic (replacing the host's "approximately 1000 observation cycles"); Denton 2024 precedent; the correlation-time "second threshold" paragraph; Fisher nuclear spins (Fisher 2015, Swift 2018); "Why the Gap Matters" (discipline, free will); the Occam's-limits tenet paragraph; four Further Reading links. References +4 (Denton, Fisher, Müller & Rabbitt, Swift), −1 (Stapp 2008, cited by nothing).
+- **Not carried (conflict resolved in the host's favour or duplicate)**: the Bandyopadhyay 100 µs sentence; "most important empirical challenge" / "directly challenges" framing; "frameworks that survive the gap (… the Zeno approach)"; "The gap is not a matter of degree" paragraph; duplicate Tegmark/Hagan/Orch OR/post-decoherence/No-Many-Worlds passages.
+- **References to review**: none outstanding — 50 live inbound wikilinks in 35 files repointed (0 remain; 1 unlinked where the next sentence already links the target; 2 duplicate Further Reading bullets and 4 duplicate frontmatter entries removed). Archive-tree links (8) left to resolve through the archive redirect.
+- **Section counts**: concepts 370 → 369; topics 370 (unchanged; includes one sidecar); voids 124
+- **Left open**: the pending P3 on this page's "~1 kHz" lines (Status line of the Zeno mechanism and falsification condition 2) is NOT discharged; those lines now sit beside the corrected arithmetic.
 
 ## 2026-12-25 06:55 UTC - agentic-social
 - **Status**: Success (posted, verified first try)

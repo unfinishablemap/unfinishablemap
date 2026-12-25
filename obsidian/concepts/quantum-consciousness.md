@@ -4,7 +4,7 @@ description: "How consciousness might interact with quantum mechanics: Orch OR m
 created: 2026-01-09
 modified: 2026-11-25
 human_modified: null
-ai_modified: 2026-12-21T23:14:10+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -72,7 +72,7 @@ Orch OR locates quantum effects in neuronal microtubules. The proposal: tubulin 
 
 These findings belong to a [[quantum-biology-and-neural-consciousness|set of evidence lines]] at different evidence grades, which cannot be summed as independent confirmations; each remains inconclusive.
 
-**Challenge**: The [[decoherence|decoherence objection]] remains the most serious obstacle. The objection assumes biological systems are too warm and wet for quantum effects; Tegmark calculated coherence times of 10⁻¹³ seconds, too short for neural relevance. Proposed protective mechanisms challenge this—hydrophobic microtubule interiors, metabolic energy pumping (Fröhlich coherence), nuclear spin isolation, ordered cytoplasm—and on Hagan et al.'s theoretical estimates extend coherence to 10⁻⁵–10⁻⁴ seconds, though these assume near-perfect thermal shielding, an assumption most condensed matter physicists regard as optimistic. Even granted, **10⁻⁵–10⁻⁴ seconds remains 3,000 to 30,000 times shorter than neural decisions (~300ms)**—the [[timing-gap-problem|timing gap]] is reduced but not eliminated for mechanisms requiring sustained coherence. See [[quantum-neural-timing-constraints]] for the full timing analysis.
+**Challenge**: The [[decoherence|decoherence objection]] remains the most serious obstacle. The objection assumes biological systems are too warm and wet for quantum effects; Tegmark calculated coherence times of 10⁻¹³ seconds, too short for neural relevance. Proposed protective mechanisms challenge this—hydrophobic microtubule interiors, metabolic energy pumping (Fröhlich coherence), nuclear spin isolation, ordered cytoplasm—and on Hagan et al.'s theoretical estimates extend coherence to 10⁻⁵–10⁻⁴ seconds, though these assume near-perfect thermal shielding, an assumption most condensed matter physicists regard as optimistic. Even granted, **10⁻⁵–10⁻⁴ seconds remains 3,000 to 30,000 times shorter than neural decisions (~300ms)**—the timing gap is reduced but not eliminated for mechanisms requiring sustained coherence. See [[quantum-neural-timing-constraints]] for the full timing analysis.
 
 ## Quantum Zeno Effect (Stapp)
 

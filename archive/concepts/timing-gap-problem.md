@@ -32,6 +32,11 @@ embedded_videos:
     url: https://www.youtube-nocookie.com/embed/vxL7OeBmSJM
     embedded: 2026-05-03T11:28:31.641445+00:00
     source: notebooklm/0015-01-timing-gap-problem
+archived: true
+archived_date: 2026-12-25T07:26:40+00:00
+superseded_by: "/topics/quantum-neural-timing-constraints/"
+archive_reason: "Coalesced into Quantum Neural Timing Constraints"
+original_path: "/concepts/timing-gap-problem/"
 ---
 
 The timing gap problem is the mismatch between quantum decoherence timescales and neural decision timescales. Tegmark (2000) calculated that microtubule superpositions collapse in approximately 10⁻¹³ seconds (femtoseconds) and ion superpositions in firing neurons in 10⁻²⁰ seconds, while conscious neural decisions operate at 200-550 milliseconds. This gap of twelve or more orders of magnitude poses a direct challenge to any theory proposing that consciousness interacts with the brain through quantum mechanics: if superpositions vanish trillions of times faster than neurons decide, quantum effects cannot meaningfully influence neural outcomes.

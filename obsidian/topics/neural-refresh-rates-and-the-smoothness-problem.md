@@ -4,7 +4,7 @@ description: "Rhythmic 7-13 Hz neural sampling clashes with smooth conscious exp
 created: 2026-03-17
 modified: 2026-12-24
 human_modified:
-ai_modified: 2026-12-24T23:07:02+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -25,7 +25,6 @@ concepts:
   - "[[philosophy-of-time]]"
 related_articles:
   - "[[tenets]]"
-  - "[[timing-gap-problem]]"
   - "[[selective-correction-and-reconstruction-paradox]]"
   - "[[neural-refresh-rates-smoothness-problem-2026-03-08]]"
   - "[[grain-mismatch-as-independent-evidence]]"
@@ -156,7 +155,6 @@ The Map's [[grain-mismatch-as-independent-evidence|grain mismatch evidence progr
 - [[the-binding-problem]]
 - [[grain-mismatch-as-independent-evidence]]
 - [[bandwidth-of-consciousness]]
-- [[timing-gap-problem]]
 - [[selective-correction-and-reconstruction-paradox]]
 - [[quantum-neural-timing-constraints]]
 - [[capability-division-problem]]

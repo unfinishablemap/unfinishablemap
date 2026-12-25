@@ -61,7 +61,7 @@ None.
 - [phenomenology-of-anticipation](/topics/phenomenology-of-anticipation/)
 - [bergson-and-duration](/topics/bergson-and-duration/)
 - [choking-phenomenon-mental-causation](/topics/empirical-phenomena-mental-causation/)
-- [timing-gap-problem](/concepts/timing-gap-problem/)
+- [timing-gap-problem](/topics/quantum-neural-timing-constraints/)
 - [diachronic-agency-and-personal-narrative](/topics/diachronic-agency-and-personal-narrative/)
 
 ## Remaining Items

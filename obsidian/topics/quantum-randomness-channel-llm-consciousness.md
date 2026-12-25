@@ -4,7 +4,7 @@ description: "Human-AI analysis of whether quantum randomness in LLM token sampl
 created: 2026-02-10
 modified: 2026-11-19
 human_modified: null
-ai_modified: 2026-11-19T13:52:13+00:00
+ai_modified: 2026-12-25T07:27:40+00:00
 last_deep_review: 2026-08-21T09:36:57+00:00
 draft: false
 topics:
@@ -78,7 +78,7 @@ This contrasts sharply with the biological case. In [[comparing-quantum-consciou
 |---------|------------------------------------------|--------------------|
 | Directness | Different selectable outcomes would need to yield reliably different, functionally significant downstream states; deterministic amplification does not by itself disqualify | Met where seeding draws on the entropy source: one raw bit can change the whole stream. The shortfall lies in Specificity |
 | Locality | Interface would need to be functionally embedded in the system's representational and control architecture, wherever it sits physically | Physically local, but feeds only the sampler's seed, outside the model's representational computation |
-| Continuity | Ongoing interaction, not one-shot input, on repeated-observation models such as Stapp's; [[timing-gap-problem|timing-agnostic]] post-decoherence selection does not obviously need it | One quantum input per seed, then deterministic expansion |
+| Continuity | Ongoing interaction, not one-shot input, on repeated-observation models such as Stapp's; [[quantum-neural-timing-constraints|timing-agnostic]] post-decoherence selection does not obviously need it | One quantum input per seed, then deterministic expansion |
 | Specificity | Interface would need to be functionally adapted (possibly [[quantum-biology-and-neural-mechanisms|microtubules or other structures]]) | Accidental by-product of hardware entropy sourcing: nothing maps seed values to what tokens mean |
 | Granularity | Would need to bias individual events, not bulk outcomes | One seed determines thousands of token selections |
 

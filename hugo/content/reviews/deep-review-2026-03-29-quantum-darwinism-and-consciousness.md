@@ -57,7 +57,7 @@ topics: []
 - [contextual-selection-in-quantum-foundations](/concepts/contextual-selection-in-quantum-foundations/)
 - [stochastic-amplification-and-neural-selection](/topics/amplification-mechanisms-consciousness-physics/)
 - [weak-measurement-and-post-selection](/concepts/weak-measurement-and-post-selection/)
-- [timing-gap-problem](/concepts/timing-gap-problem/)
+- [timing-gap-problem](/topics/quantum-neural-timing-constraints/)
 
 ## Remaining Items
 

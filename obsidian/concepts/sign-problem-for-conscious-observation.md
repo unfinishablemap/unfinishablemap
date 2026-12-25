@@ -4,7 +4,7 @@ description: "Minimality fixes how large a conscious influence may be, not which
 created: 2026-08-16
 modified: 2026-08-16
 human_modified:
-ai_modified: 2026-10-30T12:52:56+00:00
+ai_modified: 2026-12-25T07:27:31+00:00
 draft: false
 topics:
   - "[[quantum-biology-and-neural-consciousness]]"
@@ -13,7 +13,7 @@ topics:
 concepts:
   - "[[quantum-zeno-effect]]"
   - "[[stapp-quantum-mind]]"
-  - "[[timing-gap-problem]]"
+  - "[[quantum-neural-timing-constraints]]"
   - "[[mental-effort]]"
   - "[[agency-budget]]"
 related_articles:
@@ -64,7 +64,7 @@ The corpus has never had to distinguish these, because it has been reading "mini
 
 ## Why Discrete Observation Does Not Escape It {#discrete-observation}
 
-The [[timing-gap-problem|timing gap]] discussion treats Stapp's discrete-observation framing (Stapp 2007) as avoiding the coherence requirement: each observation is instantaneous, and 3,000 to 30,000 of them would fit inside a 300-millisecond decision window. That move addresses the wrong threshold. The requirement for *being in the Zeno regime* is set by the bath correlation time, not the decoherence time, and raising the observation rate buys nothing unless the interval clears that separate bar.
+The [[quantum-neural-timing-constraints|timing gap]] discussion treats Stapp's discrete-observation framing (Stapp 2007) as avoiding the coherence requirement: each observation is instantaneous, and 3,000 to 30,000 of them would fit inside a 300-millisecond decision window. That move addresses the wrong threshold. The requirement for *being in the Zeno regime* is set by the bath correlation time, not the decoherence time, and raising the observation rate buys nothing unless the interval clears that separate bar.
 
 An illustrative scale makes the size of the problem visible, with a caveat attached that should travel with the number. The thermal correlation time ħ/k_BT at body temperature (310 K) is roughly 25 femtoseconds. **This is arithmetic performed for the Map, not a measured or published neural parameter**, and no such parameter exists in the literature. If that scale were even approximately right, the Zeno condition would demand observation intervals below ~10⁻¹⁴ s — on the order of 10¹³ discrete events across a 300 ms window rather than the ~10³–10⁴ the corpus contemplates. The qualitative conclusion survives whatever the true figure turns out to be: the regime condition re-imposes a timescale requirement of the same order as the one the discrete-event framing was meant to escape.
 
@@ -96,7 +96,7 @@ The Map does not resolve the dilemma here. Recording it as unresolved is the poi
 
 - [[quantum-zeno-effect]] — The physics, the anti-Zeno regime, and the biological precedents, with calibrated framing
 - [[stapp-quantum-mind]] — The model this objection targets, including prediction 7
-- [[timing-gap-problem]] — Why the discrete-observation move relocates rather than dissolves the timing requirement
+- [[quantum-neural-timing-constraints]] — Why the discrete-observation move relocates rather than dissolves the timing requirement
 - [[motor-control-quantum-zeno]] — Where stabilisation-by-attention does its argumentative work
 - [[mental-effort]] — Effort phenomenology and the monotonicity it implicitly predicts
 - [[structure-of-attention]] — The attention-deployment window and which parameter it actually constrains

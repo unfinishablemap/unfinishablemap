@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-03 09:24:07+00:00
+ai_modified: 2026-12-25 07:27:31+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5
 author: null
 concepts:
@@ -14,7 +14,7 @@ concepts:
 - '[[attention-as-interface]]'
 - '[[quantum-indeterminacy-free-will]]'
 - '[[decoherence]]'
-- '[[timing-gap-problem]]'
+- '[[quantum-neural-timing-constraints]]'
 - '[[illusionism]]'
 - '[[phenomenal-consciousness]]'
 created: 2026-01-14
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-12 13:21:28+00:00
-lastmod: 2026-11-03 09:24:07+00:00
+lastmod: 2026-12-25 07:27:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -211,7 +211,7 @@ The Map's position is that the selection model is coherent with current evidence
 - [presentiment-and-retrocausality](/topics/presentiment-and-retrocausality/) — Why physics-based retrocausality differs from contested presentiment claims
 - [quantum-consciousness](/concepts/quantum-consciousness/) — Mechanisms for consciousness at the quantum level
 - [decoherence](/concepts/decoherence/) — The decoherence challenge and biological quantum effects
-- [timing-gap-problem](/concepts/timing-gap-problem/) — The timescale mismatch between decoherence and neural decisions
+- [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) — The timescale mismatch between decoherence and neural decisions
 - [illusionism](/concepts/illusionism/) — The eliminativist interpretation and its problems
 - [epiphenomenalism](/concepts/epiphenomenalism/) — The view these experiments seem to support, and its problems
 - [interactionist-dualism](/concepts/interactionist-dualism/) — The framework that makes conscious selection coherent
