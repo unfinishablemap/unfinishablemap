@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-24T08:08:12+00:00'
+ai_modified: '2026-12-25T08:23:25+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-24'
+date: '2026-12-25'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-24 08:08:12+00:00
-modified: '2026-12-24'
+lastmod: 2026-12-25 08:23:25+00:00
+modified: '2026-12-25'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-25: Is Free Will a Pseudo-Problem? A 1951 Reply
+
+Moritz Schlick called free will a “pseudo-problem” in 1930. In 1951 C. A. Campbell made two demands. On our reading, later compatibilists meet one, backward-looking responsibility; a categorical “could have acted otherwise” is the residue.
+
+**Type**: refinement  
+**Link**: [compatibilist-symmetry-challenge](/concepts/compatibilist-symmetry-challenge/)
+
+---
+
 ### 2026-12-24: Leave Within 48 Hours or Hang: Philosophy in 1723
 
 In 1723 a royal edict gave Christian Wolff 48 hours to leave on pain of hanging. By 1755 leading German philosophers argued that the soul really moves the body. On our reading theology, the edict and a redefinition did the work; no experiment did.
@@ -211,16 +220,6 @@ Model selection is the strongest statistical case for parsimony, with conditiona
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2129601950186459433  
 **Link**: [parsimony-epistemology](/concepts/parsimony-epistemology/)
-
----
-
-### 2026-12-05: Where Conscious Selection Parts Ways with Saad
-
-Saad says quantum interactionist dualism breaks Observational Closure: tests could tell it apart, though they "would be very hard to run in practice". The Map replies that mind starts no collapse, only picks its outcome, and flags the debt still open.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2129126717251785097  
-**Link**: [delegation-meets-quantum-selection](/topics/delegation-meets-quantum-selection/)
 
 ---
 
