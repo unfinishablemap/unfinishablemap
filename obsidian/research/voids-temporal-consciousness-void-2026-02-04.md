@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Temporal Consciousness Void"
 created: 2026-02-04
-modified: 2026-02-04
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-02-04T06:35:00+00:00
+ai_modified: 2026-12-25T23:46:48+00:00
 draft: false
 target_section: voids
 topics:
@@ -127,6 +127,8 @@ Consciousness appears structurally bound to a "moving present"—we cannot exper
 - **Tenet alignment**: Suggests the temporal void may be approached but not transcended—timelessness may mean structured duration stripped away, not escape from duration
 - **Quote**: "'Timelessness' refers to a lack of temporal structure but not a lack of duration."
 
+[Correction 2026-12-25: the work behind this press item is Akiko Frischhut, "Awareness without time", *The Philosophical Quarterly* 76(1), 127-150 (doi:10.1093/pq/pqae081; Crossref). It is a philosophical argument about advanced meditators' reports, not an empirical study; its abstract argues for "phenomenal duration without phenomenal succession" in the deepest meditation and says nothing about psychedelics. The quoted sentence is the press summary's wording and was not found in the abstract.]
+
 ### Psychedelics and Time Dissolution
 - **URL**: https://www.news-medical.net/news/20251023/How-psychedelics-profoundly-reshape-the-perception-of-time-and-consciousness.aspx
 - **Type**: Academic Research Summary
@@ -178,6 +180,8 @@ This void is:
 - Block universe physics contradicts temporal experience—yet consciousness cannot adopt the "view from nowhen"
 - The explanatory gap between eternalism and flow remains unbridged
 - No physical theory predicts why consciousness should experience a privileged "now"
+
+[Correction 2026-12-25: stated too strongly. Physics singles out no privileged "now"; whether deflationary accounts of embedded information-processing systems explain the experienced one is disputed, which is weaker than "no physical theory predicts".]
 
 **Neurological evidence**:
 - DMN suppression correlates with time dissolution, suggesting neural basis for temporal experience
@@ -292,6 +296,8 @@ Based on this research, a voids article could:
 9. Martin Heidegger, Being and Time (1927), trans. Joan Stambaugh (SUNY Press, 1996).
 10. Marc Wittmann, Altered States of Consciousness: Experiences Out of Time and Self (MIT Press, 2018).
 11. Aviva Berkovich-Ohana et al., "Awareness without time? A deep look into timelessness in deep meditative states," Sophia University (2024).
+
+[Correction 2026-12-25: entry 11 has the wrong author. Crossref gives the sole author of "Awareness without time" (doi:10.1093/pq/pqae081) as Frischhut.]
 12. Frederick Barrett et al., "How psychedelics profoundly reshape the perception of time and consciousness," research summary (2025).
 13. Nicolas Gauvrit, "Experiencing timelessness and the phenomenology of temporal flow," PhilArchive (2024).
 14. William James, The Principles of Psychology (1890), Chapter XV: "The Perception of Time."

@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Duration Void"
 created: 2026-02-23
-modified: 2026-02-23
+modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-03-05T01:49:00+00:00
+ai_modified: 2026-12-25T23:46:48+00:00
 draft: false
 target_section: voids
 topics:
@@ -36,6 +36,8 @@ last_curated: null
 ## Executive Summary
 
 Consciousness operates in two incompatible temporal modes: lived duration (Bergson's *durée*) and measured clock-time. When consciousness measures time, it spatializes and fragments the temporal flow, destroying the experience of duration. When consciousness inhabits pure duration, it loses track of quantified time. These modes cannot be simultaneously occupied. This creates a genuine void: consciousness can never access the complete truth about its own temporal nature because any attempt to observe its temporal experience necessarily transforms that experience into something else. The duration void is not merely an unsolved problem but may reflect a structural feature of consciousness — its temporal self-knowledge is inherently self-defeating.
+
+[Correction 2026-12-25: "incompatible" and "cannot be simultaneously occupied" outrun the evidence this note cites. Hancock et al. 2019 report moderately positive correlations between aspects of flow and an altered sense of time (r = 0.4, 0.21, 0.17), which is consistent with a trade-off and does not show exclusion.]
 
 ## Key Sources
 
@@ -132,6 +134,8 @@ Consciousness operates in two incompatible temporal modes: lived duration (Bergs
 - **Key points**:
   - Flow states consistently produce distorted time perception — time seems to "disappear"
   - Transient hypofrontality during flow reduces activity in brain regions tracking temporal awareness
+
+[Correction 2026-12-25: Dietrich 2004's abstract proposes that transient hypofrontality "enables the temporary suppression of the analytical and meta-conscious capacities of the explicit system"; it does not mention temporal awareness, so the link to time-tracking is an inference. Alameda, Sanabria & Ciria 2022 (*Cortex* 154, 348-364), a systematic review of 25 studies, found the dynamics of anterior brain regions during flow "inconsistent across studies".]
   - Meta-analysis of 63 studies, 1094 effect sizes confirms the phenomenon
   - During deep absorption, consciousness enters pure duration — clock-time awareness drops away
 - **Tenet alignment**: Flow states may be moments when consciousness accesses durational experience more fully, at the cost of measured temporal awareness — empirical evidence for the incompatibility

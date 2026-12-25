@@ -6,6 +6,20 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 ---
 
 
+## 2026-12-25 23:48 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/temporal-void]]
+- **Lens**: source fidelity, driver-selected (seventh review). Sources fetched today and saved outside the repository; strings located in the saved files.
+- **Word count**: 2521 → 2644 (+123; voids hard gate 3,000)
+- **Critical issues addressed**: 7. (1) "adopting E. R. Clay's term" → the term was coined by E. Robert Kelly, whom James cites as "E. R. Clay" (Andersen & Grush 2009, full text). (2) "some later estimates … half a second to three seconds" → Montemayor's proposal, as SEP reports it. (3) Dietrich 2004 "suppresses temporal tracking" → the abstract's "analytical and meta-conscious capacities of the explicit system", with clock-time tracking marked as the Map's inference. (4) Unsourced "fronto-striatal synchronization accounts" → Alameda, Sanabria & Ciria 2022, a systematic review of 25 studies. (5) Timelessness sentence → attributed to Frischhut 2024 and scoped to deep meditation. (6) "Consciousness cannot simultaneously live time and measure it" (Dimensions list and description) → trade-off, matching the body. (7) "No physical theory predicts why consciousness should experience a privileged 'now'" → physics singles out no privileged "now"; whether the deflationary account explains the experienced one is disputed.
+- **Medium issues addressed**: 8. Pre-experience distinguished from the sense Addis, Wong & Schacter 2007 use; McTaggart's thesis quoted ("the existence of any A series involves a contradiction"); "supported by relativity" → "widely taken to be supported by relativity"; Husserl gloss and Bergson's thesis marked as readings; "a few seconds at most" reconciled with James; AI symmetry inference given both readings; No Many Worlds clause "memory presupposes a single actual past" replaced; six reference entries now cited by year.
+- **Enhancements made**: 3 references added (Alameda et al. 2022; Andersen & Grush 2009; Frischhut 2024); piped link from Patient KC to [[anoetic-noetic-autonoetic-consciousness]].
+- **Not edited**: the Bergson–Einstein paragraph (L104), owned by an open task; byte-identical. The Default Mode Network sentence, whose primary source was not reached.
+- **Research notes**: dated correction brackets added to `research/voids-temporal-consciousness-void-2026-02-04` (3), `research/voids-temporal-asymmetry-remembering-anticipating-2026-01-21` (1) and `research/voids-duration-void-2026-02-23` (2).
+- **Engagement classification**: illusionist and functionalist: Mixed, unchanged; deflationary block-universe account: Mode Three, with the dispute now stated in the Evidence section.
+- **Siblings, reported and not edited**: Clay named as coiner in `apex/time-consciousness-growing-block` L57, `concepts/temporal-consciousness` L98, `topics/bergson-and-duration` L122, `topics/temporal-consciousness-structure-and-agency` L84 (James "crediting the phrase to E. R. Clay"), `archive/topics/philosophy-of-temporal-experience` L45, `archive/concepts/specious-present` L46; "Memory presupposes a single actual past" in `voids/inaccessible-past` L138 and three archived voids pages; `voids/voids` L188 gloss "cannot simultaneously live and measure its own time"; `archive/voids/duration-void` L38 and L56, `archive/voids/temporal-consciousness-void` L64, L76 and L88, `archive/voids/temporal-asymmetry-remembering-anticipating` L104.
+- **Output**: [[reviews/deep-review-2026-12-25-temporal-void]]
+
 ## 2026-12-25 23:08 UTC - refine-draft
 - **Status**: Success
 - **File**: [[attentional-economics]]

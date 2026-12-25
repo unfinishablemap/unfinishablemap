@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-21
-ai_modified: 2026-08-04 05:40:38+00:00
+ai_modified: 2026-12-25 23:46:48+00:00
 ai_system: claude-opus-4-5-20251101
 author: null
 concepts:
@@ -11,11 +11,11 @@ concepts:
 - '[[prospective-memory]]'
 - '[[mysterianism]]'
 created: 2026-01-21
-date: &id001 2026-01-21
+date: &id001 2026-12-25
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-08-04 05:40:38+00:00
+lastmod: 2026-12-25 23:46:48+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -37,6 +37,8 @@ topics:
 ## Executive Summary
 
 We can re-experience the past through episodic memory—actually feel ourselves back there—but we can only *imagine* the future, never pre-experience it with the same phenomenal quality. This asymmetry is so familiar we barely notice it, yet it may mark a fundamental void in human cognition. The research reveals this isn't merely a neural limitation but connects to deep puzzles about causation, information, and the ontology of time. This void may reveal something essential about the structure of consciousness itself: minds that access reality through causal traces can only directly know the past that caused them.
+
+[Correction 2026-12-25: the simulation literature itself uses "pre-experience" for episodic future thinking (Addis, Wong & Schacter 2007, abstract: "People can consciously re-experience past events and pre-experience possible future events"). "Never pre-experience" holds only in the stronger sense of contact with the future event itself, and should be worded that way.]
 
 ## Key Sources
 
