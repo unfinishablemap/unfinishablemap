@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-23 10:54:05+00:00
+ai_modified: 2026-12-26 17:07:31+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -18,7 +18,7 @@ concepts:
 - '[[decoherence]]'
 - '[[interactionist-dualism]]'
 created: 2026-03-17
-date: &id001 2026-12-05
+date: &id001 2026-12-26
 description: Gödel's incompleteness and the quantum measurement problem share a common
   mathematical structure—Lawvere's fixed-point theorem—revealing principled limits
   on physical self-description that keep consciousness in play.
@@ -31,7 +31,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-06 16:12:00+00:00
-lastmod: 2026-12-23 10:54:05+00:00
+lastmod: 2026-12-26 17:07:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -139,7 +139,7 @@ The Chalmers and Aaronson criticisms discussed above are valid against a specifi
 
 **[Dualism](/tenets/#dualism):** The formal limits on physical self-description converge with dualism's core claim. If no formal system can fully characterise a system that includes the observer, and consciousness is what makes observation possible, then consciousness involves something the formalism cannot capture. The Lawvere obstruction supplies the mathematical structure of self-referential limits; reading the conscious subject as the place where that boundary falls is the Map's interpretive step, compatible with the formalism rather than forced by it.
 
-**[No Many Worlds](/tenets/#no-many-worlds):** The Frauchiger-Renner result offers three escape routes: abandon quantum theory's universality, abandon definite outcomes, or abandon inter-agent reasoning. Many-worlds takes the second route. The Map takes the first — quantum theory's formalism is incomplete at the measurement interface, which is where consciousness enters. Self-referential limits explain *why* the formalism is incomplete there: the observer cannot be fully absorbed into the system they observe.
+**[No Many Worlds](/tenets/#no-many-worlds):** The Frauchiger-Renner result offers three escape routes: abandon quantum theory's universality, abandon definite outcomes, or abandon inter-agent reasoning. Many-worlds takes the second, which the Map rejects on the indexical objection, itself presupposing a determinate subject. The Map takes the first as a commitment, reading the formalism as incomplete at the measurement interface and placing consciousness there. Self-referential limits are compatible with that reading without forcing it: the observer cannot be fully absorbed into the system they observe.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction):** The self-referential structure identified here leaves room for bidirectional causation without supporting it. The Gödelian obstruction means the physical formalism cannot fully absorb the observer, but a definite result does not show that an observer chose it: Frauchiger and Renner's agents need only use quantum theory, and once objective collapse secures definiteness the measurement problem is no evidence for conscious selection ([background commitments](/tenets/background-commitments/)). If consciousness sits at the epistemic horizon where physical self-description breaks down, it may occupy precisely the position from which causal influence on quantum outcomes becomes structurally possible rather than ad hoc.
 

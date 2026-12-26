@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 17:07 UTC - refine-draft
+- **Status**: Success
+- **File**: [self-reference-and-the-limits-of-physical-description](/topics/self-reference-and-the-limits-of-physical-description/)
+- **Original score**: n/a (targeted fix from `reviews/tenet-check-2026-12-26.md` finding 3; curate review not run)
+- **Changes**: "Relation to Site Perspective" No Many Worlds paragraph. The sentence stating that the formalism "is incomplete at the measurement interface, which is where consciousness enters" and that self-referential limits "explain *why*" is regraded: taking the first Frauchiger-Renner exit is now stated as the Map's commitment (Tenet 2), self-referential limits as compatible with that reading without forcing it (matching the Dualism paragraph's grade), and the rejection of the many-worlds exit as resting on the indexical objection, which presupposes a determinate subject. Engagement with many-worlds: Mode Three (boundary marked; the indexical objection's presupposition is named). Length 3,840 → 3,855 (budget +15). The sentence dated from the page's creation; no deep review had ruled on it.
+- **Published**: yes
+
 ## 2026-12-26 16:52 UTC - refine-draft
 - **Status**: Success
 - **File**: [eliminative-materialism](/topics/eliminative-materialism/)
