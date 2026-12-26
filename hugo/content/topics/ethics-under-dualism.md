@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-14
-ai_modified: 2026-11-17 13:35:33+00:00
+ai_modified: 2026-12-26 06:37:40+00:00
 ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -27,7 +27,7 @@ concepts:
 - '[[the-ownerless-suffering-argument]]'
 - '[[interactionist-dualism]]'
 created: 2026-01-16
-date: &id001 2026-11-17
+date: &id001 2026-12-26
 description: If consciousness is irreducible and causally efficacious, it grounds
   moral status — the criterion is felt valence, not consciousness as such — and can
   unify value, agency, normativity and moral perception, which materialist ethics
@@ -36,7 +36,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-06 01:44:15+00:00
-lastmod: 2026-11-17 13:35:33+00:00
+lastmod: 2026-12-26 06:37:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -123,7 +123,7 @@ Moral patienthood extends to every being capable of valenced experience — expe
 
 ### Moral Uncertainty: When We Don't Know
 
-The [hard problem](/topics/hard-problem-of-consciousness/) makes consciousness attribution fundamentally difficult. Universal precaution trivialises real patienthood; a middle path weights precaution by confidence in consciousness, while status, given valence, is a threshold ([P-MS2](/positions/moral-status/#p-ms2)). Birch's *The Edge of Sentience* (2024) supplies the action layer adopted here — proportionate precaution triggered by credible possibility rather than by proof. That framework is deliberately metaphysics-neutral, and Birch himself assigns non-materialist views low credence, so the Map borrows his decision procedure without claiming him as an ally on the grounding question.
+The [hard problem](/topics/hard-problem-of-consciousness/) makes consciousness attribution fundamentally difficult. Universal precaution trivialises real patienthood; a middle path weights precaution by confidence in consciousness, while status, given valence, is a threshold ([P-MS2](/positions/moral-status/#p-ms2)). Birch's *The Edge of Sentience* (2024) supplies the action layer — proportionate precaution triggered by credible possibility rather than by proof. That framework is deliberately metaphysics-neutral, and Birch himself assigns non-materialist views low credence, so the Map borrows his decision procedure without claiming him as an ally on the grounding question.
 
 | Being | Confidence | Precautionary weight |
 |-------|------------|----------------------|
@@ -133,9 +133,10 @@ The [hard problem](/topics/hard-problem-of-consciousness/) makes consciousness a
 | Fish, cephalopods | Moderate | Significant |
 | Insects | Low | Some |
 | Current AI | Low (framework-internal) | Minimal |
-| Bacteria, rocks | Near-zero | None |
+| Bacteria | Undetermined | None (no actionable test) |
+| Rocks | Near-zero | None |
 
-The AI row is framework-dependent: it tracks the interface criterion stated above, and its confidence is only as strong as the framework itself.
+The AI row tracks the interface criterion above and is only as strong as that framework.
 
 ### Animals: Implications of Consciousness
 

@@ -5,6 +5,14 @@ ai_modified: 2026-12-26T05:41:34+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 06:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/moral-status-of-edge-cases]] (secondary: [[topics/ethics-under-dualism]])
+- **Original score**: not scored (targeted outer-review fix; `scripts/curate.py` does not exist in the repository)
+- **Changes**: Prokaryotic floor brought to P-CS5's strength. Apex floor paragraph (L117): the completeness sentence is now attributed and scoped ("On P-CS5's reading, the stochastic-biochemical account of chemotaxis already generates the behaviour so far measured, leaving no known residual"), replacing "A complete stochastic-biochemical account already generates the full behavioural repertoire". "a decision-maker should treat it as permanent unless the intractability thesis itself falls" is replaced by three statements: no discriminating observable exists today; that none can exist is the Map's hedged thesis (register: *none-by-construction*, defeasible), covering only a coupling that leaves every publicly conditionable frequency unchanged (the scope `topics/single-cell-proto-agency-and-the-evidence-problem` L67 states); meanwhile a decision-maker neither upgrades the bacterium's status nor confidently denies it, and revises if a discriminating observable or a residual behaviour appears (P-CS5's shift conditions). No grade or band changed; the optional grade-misreading clause was not added (L131 already says grade C rates "the floor's mechanistic base", and L131 belongs to other open tasks). Apex +29 words (4,370 → 4,399 by `analyze_length`; hard 5,000). `topics/ethics-under-dualism` precaution table: "Bacteria, rocks | Near-zero | None" split into "Bacteria | Undetermined | None (no actionable test)" and "Rocks | Near-zero | None"; the sentence reading the AI row shortened to "The AI row tracks the interface criterion above and is only as strong as that framework" (now covers the weight as well as the confidence); "adopted here" trimmed from the Birch sentence to pay for the new row. Net 0 (3,972 → 3,972; hard 4,000). No citation added. No named-opponent reply in the edited passages, so no reasoning-mode classification applies.
+- **Follow-ups**: P-CS5's own Asserts wording ("A complete stochastic-biochemical account already generates the full behavioural repertoire") and its unconditional *none-by-construction* band carry the unscoped form (positions-evolve); `topics/single-cell-proto-agency-and-the-evidence-problem` L67 says "the complete mechanism already predicts the full behavioural repertoire"; reviewer literature leads (Keegstra et al. 2017; Sneddon, Pontius & Emonet 2012; Birch 2022; Damasio & Damasio 2022; Andrews 2024; Sebo 2025) unverified and uncited.
+- **Published**: yes
+
 ## 2026-12-26 06:22 UTC - refine-draft
 - **Status**: Success
 - **File**: [[apex/moral-status-of-edge-cases]]
