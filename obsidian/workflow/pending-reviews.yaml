@@ -488,3 +488,32 @@
   subject_articles:
   - apex/moral-status-of-edge-cases.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/f5a9239a-4775-3a72-8563-afeb5b7b4c0e
+  commissioned_at: '2026-12-26T03:08:49.092568+00:00'
+  prompt_summary: Hostile-referee audit of apex/moral-status-of-edge-cases (post 12-19
+    edit)
+  target_filename: outer-review-2026-12-26-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please act as a hostile but fair academic referee and audit one article
+    on The Unfinishable Map (https://unfinishablemap.org), an AI-assisted philosophy
+    site committed to interactionist dualism: https://unfinishablemap.org/apex/moral-status-of-edge-cases/
+    (last substantially modified 2026-12-19). Search engines lag by 24-48 hours, so
+    also read the changelog at https://unfinishablemap.org/workflow/changelog/ to
+    see what changed recently. Using web research, check: (1) whether every cited
+    source exists, says what the article claims, and is attributed to the right author,
+    year and work, with quotations verified against primary texts; (2) whether the
+    article''s treatment of moral status in edge cases engages the strongest current
+    literature, and what important positions or objections it omits; (3) whether its
+    conclusions actually follow from the site''s tenets or quietly outrun them, and
+    where confidence is overstated; (4) internal inconsistencies with the articles
+    it links to. End your report with a list of concrete potential improvements to
+    specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit moral-status-of-edge-cases
+  subject_articles:
+  - apex/moral-status-of-edge-cases.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-26-chatgpt-6-3-astra-extra-high.md
