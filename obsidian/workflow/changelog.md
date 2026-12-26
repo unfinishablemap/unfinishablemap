@@ -5,6 +5,13 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 18:37 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/moral-status-of-edge-cases]]
+- **Original score**: not scored (targeted three-clause carry-through from `reviews/pessimistic-2026-12-26-moral-status-edge-cases-after-nine-edits.md` priority 1; `curate.py review` not run)
+- **Changes**: Three summary sentences brought to the Gutfreund passage's statement that grade B grades the correlates and the step to experience rests on two premises. (1) Marker-graded section opener: "graded by evidence independent of the framework" → "graded by correlate evidence independent of the framework". (2) Implication 4 grade list: "the animal and developmental verdicts (P-CS2, P-CS3) on independent marker science" → "the correlate base of the animal and developmental verdicts (P-CS2, P-CS3), on independent marker science (the step to experience takes two further premises)". (3) Evidential-status paragraph: "support the presence of experience rather than the Map's account of it" → "support the presence of experience, on the two premises above, rather than the Map's account of it". Gutfreund passage byte-identical. Echoes read and left: "an empirical question on which the evidence is real" (true of the correlates), "the animal case's grade-B evidence" (grades the evidence), "moderate credence on external-evidence grade B" / "moderate credence on grade B" (credence stated on the grade, consistent). Length 4,750 → 4,768 (+18; budget +20). No named-opponent reply edited; no mode classification applies.
+- **Published**: yes
+
 ## 2026-12-26 18:23 UTC - positions-evolve
 - **Status**: Success
 - **Mode**: update (wording only)
