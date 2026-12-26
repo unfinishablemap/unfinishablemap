@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-26
-ai_modified: 2026-12-25 00:24:27+00:00
+ai_modified: 2026-12-26 16:52:56+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -14,7 +14,7 @@ concepts:
 - '[[self-stultification]]'
 - '[[parsimony-epistemology]]'
 created: 2026-04-26
-date: &id001 2026-12-25
+date: &id001 2026-12-26
 description: Eliminative materialism holds beliefs and qualia are theoretical fictions
   awaiting replacement by neuroscience. The Map distinguishes two strands and rejects
   both.
@@ -27,7 +27,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 19:32:17+00:00
-lastmod: 2026-12-25 00:24:27+00:00
+lastmod: 2026-12-26 16:52:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -135,7 +135,7 @@ The Unfinishable Map rejects eliminativism about phenomenal consciousness and ac
 
 **The Map's stance on classical eliminativism.** Where eliminativism targets *folk-psychological structure*—the assumption that beliefs are sentence-like, that propositional attitudes carve mental kinds at their joints—the Map is more conciliatory. Folk psychology may be the wrong-grained theory for predicting neural events. Whether the brain implements distributed connectionist representations or sentential ones is a question for cognitive science, not metaphysics. The Map's commitment to [dualism](/concepts/dualism/) concerns phenomenology and causal interface, not the structural format of cognitive representations.
 
-**The Map's first tenet.** [Dualism](/tenets/#dualism) holds that consciousness is not reducible to physical processes. Eliminativism is the limit case of physicalism: it shows what physicalism commits to if pursued consistently. Either eliminate consciousness, or recognise that the failure to eliminate is evidence for what the Map's first tenet asserts. The Map reads the dialectic as forcing this choice and choosing irreducibility.
+**The Map's first tenet.** [Dualism](/tenets/#dualism) holds that consciousness is not reducible to physical processes. The Map reads eliminativism as physicalism's limit case, a reading most physicalists refuse: reductive and nonreductive physicalists accept the phenomenal data and deny that consistency forces elimination. A failure to eliminate tells against eliminativism; it leaves those positions standing and is not by itself evidence for dualism. The tenet is the Map's commitment, motivated by the explanatory gap and argued on that ground.
 
 **The Map's third tenet.** [Bidirectional Interaction](/tenets/#bidirectional-interaction) requires real mental causation. Two commitments need to be distinguished here. First, the *causal-efficacy* commitment: intentional states (whatever their underlying format) make a real causal difference to behaviour. Second, a *structural-format* commitment about whether those states have sentence-shaped, propositional structure. The Map's third tenet bears on the first only. Full phenomenal-and-causal eliminativism denies the first commitment outright: it treats belief-talk as as-if discourse whose usefulness does not require real intentional causation, and the Map rejects this. Mental fictionalism (Toon 2023) needs separating more carefully, because its denial is narrower. Toon argues that we have no *inner mental representations*—belief-attribution is a pretence projected onto complex patterns of behaviour, with intentionality residing in public language rather than in an inner world. That is a denial of representational realism about sentence-like inner items, which is the *structural-format* commitment the Map is already neutral on; it does not by itself require that the physical states the pretence is layered over are causally inert. What the Map rejects is any view—fictionalist or eliminativist—on which nothing the belief-and-desire vocabulary tracks is causally efficacious. Legal systems, moral evaluation, and the practice of giving and asking for reasons presuppose that something that vocabulary tracks does make a real causal difference, and the Map treats the practical indispensability of that something as evidence against any fully non-causal reading. This argument is *neutral* on whether the underlying causally-efficacious states have a sentence-like format or are distributed connectionist representations summarised by the intentional stance. A Frankish-style eliminativist who concedes that physical-functional states cause behaviour, and only denies that those states have *phenomenal* properties, is not refuted by this paragraph; that disagreement is treated separately under the first tenet.
 

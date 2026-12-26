@@ -5,6 +5,17 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 16:52 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/eliminative-materialism]]
+- **Source**: check-tenets 2026-12-26, finding 2 (`reviews/tenet-check-2026-12-26.md`)
+- **Original score**: not run (three-sentence recalibration inside one paragraph of "Relation to Site Perspective")
+- **Changes**: The first-tenet paragraph said in the Map's voice that eliminativism "shows what physicalism commits to if pursued consistently" and offered an either/or in which a failure to eliminate counted as evidence for the first tenet. Rewritten: the limit-case claim is now marked as the Map's reading, one that reductive and nonreductive physicalists refuse (they accept the phenomenal data and deny that consistency forces elimination); a failure to eliminate tells against eliminativism, leaves those positions standing, and is not by itself evidence for dualism; the tenet is stated as the Map's commitment, motivated by the explanatory gap (as `tenets.md` words it). This matches the grade the page's own parsimony paragraph already gives the inference ("at least as much evidence for irreducibility as it is for fictionalism ... the contested point"). The reviewer's proposed wording was not used verbatim. Prior deep reviews (2026-04-26, 2026-04-27) list the limit-case framing as a strength to preserve; the framing is kept and attributed, and no review ruled on the either/or.
+- **Reasoning mode**: engagement with eliminativism (Churchland, Frankish): Mode Three in this paragraph; the paragraph previously presented a framework-boundary choice as if the dialectic forced it. Engagement with non-eliminative physicalists: Mode Three; their position is stated and left standing.
+- **Length**: 3,973 → 3,989 (topics hard gate 4,000; net +16).
+- **Not changed, reported**: Further Reading line "of which eliminativism is the limit case" and "the cleanest physicalist exit" in "Why Eliminativism Persists"; sibling `concepts/status-of-content` states the limit-case claim flat.
+- **Published**: yes
+
 ## 2026-12-26 16:39 UTC - refine-draft
 - **Status**: Success
 - **File**: [[voids/wholeheartedness-void]]
