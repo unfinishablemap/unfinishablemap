@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-09-24 12:01:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-26 03:38:08+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2
 author: null
 coalesced_from:
 - /topics/baseline-cognition/
@@ -30,14 +30,14 @@ concepts:
 - '[[counterfactual-reasoning]]'
 - '[[delegatory-causation]]'
 created: 2026-01-22
-date: &id001 2026-01-25
+date: &id001 2026-12-26
 description: 'Baseline cognition is what neural systems achieve without consciousness.
   Great apes exemplify it: sophisticated but bounded by lack of metarepresentation.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-10 14:24:13+00:00
-lastmod: 2026-09-24 12:01:00+00:00
+lastmod: 2026-12-26 03:38:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -57,7 +57,7 @@ Baseline cognition is what neural systems achieve without substantial conscious 
 
 "Consciousness" here means primarily *phenomenal consciousness*—the qualitative character of experience—not merely information-processing capacity ([access-consciousness](/concepts/access-consciousness/)). The claim is that phenomenal experience enables cognitive operations great apes cannot perform, even if functionalist accounts grant apes sophisticated access consciousness.
 
-The Unfinishable Map proposes that consciousness *amplifies* baseline cognition through flexible deployment, metacognitive monitoring, and counterfactual reasoning—without adding computational power. The [consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) hypothesis treats this as a phase transition in cognitive evolution—a point where consciousness shifts from accompanying cognition to actively reshaping it. This article characterises the starting point; [Consciousness as Intelligence Amplifier](/concepts/consciousness-as-amplifier/) details the transformation. Understanding what baseline cognition can and cannot achieve clarifies what consciousness contributes—and provides evidence against [epiphenomenalism](/concepts/epiphenomenalism/), since the human-ape gap tracks precisely those capacities where consciousness appears causally required.
+The Unfinishable Map proposes that consciousness *amplifies* baseline cognition through flexible deployment, metacognitive monitoring, and counterfactual reasoning—without adding computational power. The [consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) hypothesis reads this as an interface threshold in cognitive evolution—a point where consciousness shifts from accompanying cognition to actively reshaping it—while granting that [the comparative pattern does not by itself decide](/topics/consciousness-and-cognitive-distinctiveness/#what-the-comparative-pattern-can-and-cannot-establish) between threshold and gradual models. This article characterises the starting point; [Consciousness as Intelligence Amplifier](/concepts/consciousness-as-amplifier/) details the transformation. Understanding what baseline cognition can and cannot achieve clarifies what consciousness contributes—and provides evidence against [epiphenomenalism](/concepts/epiphenomenalism/), since the human-ape gap tracks precisely those capacities where consciousness appears causally required.
 
 ## What Baseline Cognition Achieves
 

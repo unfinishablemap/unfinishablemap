@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-11-05 02:12:03+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-26 03:38:08+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[cognitive-phenomenology]]'
@@ -17,14 +17,14 @@ concepts:
 - '[[philosophical-zombies]]'
 - '[[attention-as-interface]]'
 created: 2026-01-22
-date: &id001 2026-01-22
+date: &id001 2026-12-26
 description: Recursive language structure may require phenomenal consciousness. Holding
   embedded clauses demands working memory manipulation that requires conscious access.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-05 02:12:03+00:00
-lastmod: 2026-11-05 02:12:03+00:00
+lastmod: 2026-12-26 03:38:08+00:00
 modified: *id001
 related_articles:
 - '[[consciousness-and-language-interface]]'
@@ -63,9 +63,9 @@ Human WM capacity is often cited as 7±2 items (Miller 1956), though modern esti
 
 Each level of embedding consumes WM slots: depth-1 ("The man ran") needs none; depth-2 ("The man who saw the woman ran") requires holding "the man" while processing the relative clause; each further level adds a held constituent. With 2±1 capacity even depth-2 becomes precarious; with human-level capacity depth-3 or depth-4 becomes manageable, though performance degrades with deeper embedding.
 
-The [consciousness-as-amplifier hypothesis](/concepts/consciousness-as-amplifier/) treats WM expansion as a key mechanism through which consciousness transforms cognition, and the [consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) article argues this expansion marks a phase transition in how consciousness couples with neural architecture. Recursion may be the paradigm case: the expansion from ape to human WM capacity enables recursive structure that would otherwise exceed cognitive bandwidth.
+The [consciousness-as-amplifier hypothesis](/concepts/consciousness-as-amplifier/) treats WM expansion as a key mechanism through which consciousness transforms cognition, and the [consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) article reads this expansion as an interface threshold in how consciousness couples with neural architecture. Recursion may be the paradigm case: the expansion from ape to human WM capacity enables recursive structure that would otherwise exceed cognitive bandwidth.
 
-This threshold answers the sharpest in-framework objection. If consciousness enables recursion, why do conscious non-human animals lack it? The Map grants phenomenal consciousness to many animals (see [animal-consciousness](/topics/animal-consciousness/))—apes, corvids, cetaceans—yet none produce recursive language, which on its face *dissociates* consciousness from recursion. The reply: consciousness is *necessary but not sufficient*. Recursion needs consciousness *plus* the expanded-WM phase transition; at ape-level capacity even depth-2 embedding is precarious, so a conscious ape has the right kind of substrate but not enough of it. Human recursion emerges where conscious access meets that WM expansion. That fit accommodates the objection rather than confirming the account: every non-human in the sample sits below the threshold, and a purely syntactic difference with no consciousness in it predicts the same distribution.
+This threshold answers the sharpest in-framework objection. If consciousness enables recursion, why do conscious non-human animals lack it? The Map grants phenomenal consciousness to many animals (see [animal-consciousness](/topics/animal-consciousness/))—apes, corvids, cetaceans—yet none produce recursive language, which on its face *dissociates* consciousness from recursion. The reply: consciousness is *necessary but not sufficient*. Recursion needs consciousness *plus* the expanded-WM threshold; at ape-level capacity even depth-2 embedding is precarious, so a conscious ape has the right kind of substrate but not enough of it. Human recursion emerges where conscious access meets that WM expansion. That fit accommodates the objection rather than confirming the account: every non-human in the sample sits below the threshold, and a purely syntactic difference with no consciousness in it predicts the same distribution.
 
 ## The Consciousness Connection
 

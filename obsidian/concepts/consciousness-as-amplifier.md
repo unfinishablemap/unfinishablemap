@@ -2,9 +2,9 @@
 title: "Consciousness as Intelligence Amplifier"
 description: "Consciousness amplifies intelligence by enabling flexible deployment of cognitive resources, metacognitive monitoring, and counterfactual reasoning. The human-ape gap is compatible with this reading; the Map holds it on its Bidirectional Interaction tenet."
 created: 2026-01-21
-modified: 2026-11-16
+modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-11-16T20:35:17+00:00
+ai_modified: 2026-12-26T03:38:08+00:00
 last_deep_review: 2026-07-30T11:21:11+00:00
 draft: false
 topics:
@@ -62,7 +62,7 @@ The amplification thesis engages three distinct phenomena that often coincide bu
 
 ## The Baseline Cognition Hypothesis
 
-Great apes represent sophisticated [[baseline-cognition]]—what neurons achieve without substantial conscious contribution. The [[consciousness-and-cognitive-distinctiveness|consciousness threshold]] hypothesis frames this as a phase transition: at a critical level of neural complexity, consciousness shifts from accompanying cognition to actively reshaping it. Great apes likely have genuine phenomenal experience, but the hypothesis proposes their consciousness differs qualitatively in ways that limit cognitive amplification.
+Great apes represent sophisticated [[baseline-cognition]]—what neurons achieve without substantial conscious contribution. The [[consciousness-and-cognitive-distinctiveness|consciousness threshold]] hypothesis reads this as an interface threshold: at a critical level of neural complexity, consciousness shifts from accompanying cognition to actively reshaping it, though the clustering of capacities does not by itself decide between threshold and gradual models. Great apes likely have genuine phenomenal experience, but the hypothesis proposes their consciousness differs qualitatively in ways that limit cognitive amplification.
 
 **Working memory capacity**: Chimpanzee working memory is estimated at 2±1 items (Read, Manrique & Walker 2022). The much-cited Ayumu result (Inoue & Matsuzawa 2007), where a trained juvenile chimpanzee recalled the positions of briefly-masked numeral sequences, is not a competing capacity figure: that review reads it as eidetic or iconic imagery rather than working memory, and humans given equivalent training match or exceed it. Human capacity—7±2 items on Miller's estimate, nearer 4±1 on Cowan's (2001) revision—implies expanded conscious access if manipulation requires consciousness (as [[global-workspace-theory|Global Workspace Theory]] suggests), enabling simultaneous comparison, manipulation, and flexible combination of representations. See [[working-memory#The Capacity Gap|the capacity gap]] for the full treatment.
 

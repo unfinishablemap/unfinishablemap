@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-22
-ai_modified: 2026-12-25 02:41:10+00:00
+ai_modified: 2026-12-26 03:38:08+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -11,7 +11,7 @@ concepts:
 - '[[mysterianism]]'
 - '[[introspection]]'
 created: 2026-03-22
-date: &id001 2026-12-25
+date: &id001 2026-12-26
 description: Human+AI exploration of why our own infant experience is more alien than
   another adult's mind—the paradox of having been a consciousness we can never recover.
 draft: false
@@ -23,7 +23,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-25 02:41:10+00:00
-lastmod: 2026-12-25 02:41:10+00:00
+lastmod: 2026-12-26 03:38:08+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -60,7 +60,7 @@ Alison Gopnik's research reframes infant consciousness as qualitatively differen
 
 This distinction matters because the developmental trajectory traces a transformation from one *kind* of consciousness to another rather than a line from less consciousness to more, involving genuine loss alongside gain. The infant's broad, unfocused awareness captures aspects of experience that adult spotlight consciousness systematically excludes. Gopnik compares infant experience to adult states in which attention spreads wide: travel to an unfamiliar place, and meditation that distributes attention rather than fixing it. But these comparisons are made from within adult consciousness, which is precisely what makes the original mode inaccessible.
 
-The explore-exploit tradeoff illuminates why evolution might have produced this arrangement. On Gopnik's later argument (2020), a long protected childhood allows broad exploration "before the demands of goal-directed exploitation set in". The cognitive flexibility that enables learning in childhood is traded for the focused competence of maturity. The Map, not Gopnik, reads the trade as irreversible. The infant-to-adult transition is the within-species analogue of the [evolutionary consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) — both involve qualitative transformation in how consciousness interfaces with neural architecture, and both suggest phase transitions rather than gradual scaling.
+The explore-exploit tradeoff illuminates why evolution might have produced this arrangement. On Gopnik's later argument (2020), a long protected childhood allows broad exploration "before the demands of goal-directed exploitation set in". The cognitive flexibility that enables learning in childhood is traded for the focused competence of maturity. The Map, not Gopnik, reads the trade as irreversible. The infant-to-adult transition is the within-species analogue of the [evolutionary consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) — both involve qualitative transformation in how consciousness interfaces with neural architecture; the Map reads both as thresholds without excluding gradual scaling.
 
 ## Language Transforms Thought
 
@@ -123,7 +123,7 @@ The infant consciousness void connects to all five of the Map's [tenets](/tenets
 - [transit-void](/voids/transit-void/)
 - [vertiginous-question](/topics/vertiginous-question/)
 - [three-kinds-of-void](/voids/three-kinds-of-void/)
-- [consciousness threshold in cognitive evolution](/topics/consciousness-and-cognitive-distinctiveness/) — The cross-species analogue: evolutionary phase transitions in how consciousness interfaces with neural architecture
+- [consciousness threshold in cognitive evolution](/topics/consciousness-and-cognitive-distinctiveness/) — The cross-species analogue: a threshold in how consciousness interfaces with neural architecture
 - [compound-failure-signatures](/voids/compound-failure-signatures/) — Infant consciousness as a paradigm case of superadditive cognitive closure
 - [voids](/voids/)
 

@@ -2,9 +2,9 @@
 title: "Cumulative Culture"
 description: "Cumulative culture may require metarepresentation—representing knowledge as knowledge—and so phenomenal consciousness. Human exclusivity is now contested."
 created: 2026-01-21
-modified: 2026-01-22
+modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-11-08T19:04:58+00:00
+ai_modified: 2026-12-26T03:38:08+00:00
 draft: false
 topics:
   - "[[animal-consciousness]]"
@@ -27,7 +27,7 @@ related_articles:
   - "[[consciousness-independent-baseline-cognition-2026-01-21]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-01-21
 last_curated: null
 last_deep_review: 2026-07-29T19:39:49+00:00
@@ -141,7 +141,7 @@ Neither result overturns the metarepresentation hypothesis, and neither claims t
 
 Cumulative culture strengthens the evolutionary argument for conscious causation. If consciousness were [[epiphenomenalism|epiphenomenal]]—causally inert—cumulative culture should be achievable through neural complexity alone. Great apes, with brains only slightly smaller than early human ancestors, should show at least proto-cumulative culture. They don't.
 
-If the metarepresentational hypothesis is correct, consciousness enables the capacity cumulative culture requires. Small changes in conscious capacity may have produced the vast cultural gap between species—a gap the [[consciousness-and-cognitive-distinctiveness|consciousness threshold]] article frames as a phase transition, where consciousness becomes sufficiently integrated with neural architecture to enable qualitatively new operations. The pattern fits more naturally with consciousness contributing causally to cognition than with consciousness merely accompanying it—though epiphenomenalists may attribute the gap to as-yet-unidentified neural differences rather than to consciousness itself.
+If the metarepresentational hypothesis is correct, consciousness enables the capacity cumulative culture requires. Small changes in conscious capacity may have produced the vast cultural gap between species—a gap the [[consciousness-and-cognitive-distinctiveness|consciousness threshold]] article reads as an interface threshold, where neural architecture becomes rich enough for consciousness to enable qualitatively new operations, while granting that the clustering does not by itself decide between threshold and gradual models. The pattern fits more naturally with consciousness contributing causally to cognition than with consciousness [[consciousness-and-cognitive-distinctiveness#what-the-comparative-pattern-can-and-cannot-establish|merely accompanying it]]—though epiphenomenalists may attribute the gap to as-yet-unidentified neural differences rather than to consciousness itself.
 
 This supports the [[consciousness-as-amplifier|consciousness-as-amplifier]] thesis: consciousness doesn't add computational power but enables flexible deployment of cognitive resources. Cumulative culture exemplifies this amplification—the same neural resources that produce stable ape traditions produce exponentially more when consciousness enables metarepresentation.
 

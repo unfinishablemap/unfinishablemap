@@ -5,6 +5,14 @@ ai_modified: 2026-12-26T01:23:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 03:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [[cumulative-culture]] (plus [[language-recursion-and-consciousness]], [[baseline-cognition]], [[consciousness-as-amplifier]], [[infant-consciousness]])
+- **Original score**: not run (targeted five-file wording fix; no curate review)
+- **Changes**: Seven loci that attributed a "phase transition" framing to `topics/consciousness-and-cognitive-distinctiveness`, which no longer uses it, reworded to that page's current position: the Map reads the human-ape gap as an interface threshold while granting that the clustering does not by itself decide between threshold and gradual models. cumulative-culture: "frames as a phase transition" to "reads as an interface threshold … while granting…", and "merely accompanying it" piped to the target's comparative-pattern section (+15 words, 3,344 to 3,359). language-recursion-and-consciousness: "argues this expansion marks a phase transition" to "reads this expansion as an interface threshold"; "expanded-WM phase transition" to "expanded-WM threshold" (3,981 to 3,980; no concession clause added for length, the paragraph's closing sentence already carries it). baseline-cognition: "treats this as a phase transition" to "reads this as an interface threshold … while granting that the comparative pattern does not by itself decide", piped to the same section (2,695 to 2,710). consciousness-as-amplifier: "frames this as a phase transition" to "reads this as an interface threshold … though the clustering of capacities does not by itself decide" (3,447 to 3,462). infant-consciousness: body "both suggest phase transitions rather than gradual scaling" to "the Map reads both as thresholds without excluding gradual scaling"; Further Reading gloss "evolutionary phase transitions" to "a threshold" (2,699 to 2,699). No named-opponent reply edited; no new sources.
+- **Siblings (not edited)**: `concepts/working-memory` and `concepts/global-workspace-theory` each still attribute a "phase transition" to the same page.
+- **Published**: yes
+
 ## 2026-12-26 03:21 UTC - refine-draft
 - **Status**: Success
 - **File**: [[free-will]]
