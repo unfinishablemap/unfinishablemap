@@ -5,6 +5,17 @@ ai_modified: 2026-12-26T12:38:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 12:55 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/moral-status-threshold-or-degrees]] (primary); one sentence of [[apex/moral-status-of-edge-cases]]
+- **Original score**: not run (targeted source-qualification under a driver brief; `curate.py review` skipped)
+- **Source access (Wendler 2023, *Life Without Degrees of Moral Status*, OUP)**: ABSTRACT LEVEL ONLY. Crossref-deposited abstracts for DOI suffixes .003.0001–.0010 and the book record were fetched and saved; OUP full text is paywalled (403 to curl), no open copy found. The .003.0003 abstract ("The Possibility of Degrees of Moral Status", pp. 37–49; OUP's contents list numbers it chapter 2, the Introduction being unnumbered) says of Rachels's argument that it "assumes that some individuals are not morally more important than others, raising the need to assess whether this assumption is accurate" (count 1). The .003.0004 abstract (chapter 3, "Are Some Properties Moral Status Enhancing?") gives "five considerations which suggest that no properties are moral status enhancing" (count 1). "equality argument" and "moral individualism": count 0 in all eleven abstracts, so "equality argument" is the Map's label. The Map's "Wendler 2023" is the book (reference 25), not the *Erkenntnis* paper (DOI 10.1007/s10670-023-00737-9, whose abstract could not be fetched: Crossref carries none, Springer returned 503).
+- **Changes (topic, L51)**: the stakes test is now presented as the Map's reconstruction of the argument Wendler develops from Rachels; "bare claim" → "claim", with the hierarchist's claim explicitly left standing; Wendler credited (at abstract level, and said so on the page) with noting that Rachels's argument assumes the point in dispute and with arguing the matter separately in chapter 3; the test said to show what a hierarchist must defend; P-MS2 kept as a commitment, argued and contested. 3,010 → 3,069 words (+59).
+- **Changes (apex, L159, one sentence)**: "(Wendler 2023's equality argument in general form) that is **independently argued** but needs the criterion" → "(the Map's reconstruction of Wendler 2023) that is **independently argued** but assumes the disputed equality and needs the criterion". 4,594 → 4,598 (+4).
+- **Engagement with the hierarchist (Kagan, McMahan as the page's named rivals)**: Mode Three at this locus after the edit; the stakes test locates what the hierarchist must defend and the page no longer presents the leftover claim as refuted by being called bare. The in-framework case (Wendler's five considerations) is credited to him and not reproduced, since only its abstract was read.
+- **Not changed**: `positions/moral-status` L65 still reads "the equality argument in general form after Wendler 2023" (page over its length limit; out of scope). Leads assessed and reported to the driver, not installed: McMahan 2008 n. 9; Kagan 2019 ch. 9.
+- **Published**: yes
+
 ## 2026-12-26 12:37 UTC - refine-draft
 - **Status**: Success
 - **File**: [[apex/moral-status-of-edge-cases]]

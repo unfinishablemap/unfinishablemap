@@ -4,7 +4,7 @@ description: "How to reason about moral standing in the cases where the Map's fr
 created: 2026-09-20
 modified: 2026-12-26
 human_modified:
-ai_modified: 2026-12-26T12:37:38+00:00
+ai_modified: 2026-12-26T12:54:18+00:00
 draft: false
 topics:
   - "[[moral-status-threshold-or-degrees]]"
@@ -156,7 +156,7 @@ It delivers no decision procedure for the case most in need of one. The irrevers
 
 Three lines here are **externally evidenced**: the marker literatures (Andrews, Birch & Sebo 2025; Bayne et al. 2023; Passos-Ferreira 2024), which give P-CS2 and P-CS3 their grade B but support the presence of experience rather than the Map's account of it, and meet P-SC2's circularity gap if used to fix a census; the cognitive-motor-dissociation figures (Bodien et al. 2024), which defeat the inference from unresponsiveness to absence on any view while discriminating neither interface nor production; and the mechanistic completeness of bacterial chemotaxis under P-CS5, though the two-way-underdetermination reading built on it is the Map's own.
 
-The criterion — phenomenal sentientism — is **inherited from Tenet 1**; the threshold reading adds a consistency argument (Wendler 2023's equality argument in general form) that is **independently argued** but needs the criterion to run on; the conation-requirement reply to biocentrism (Feinberg 1974) is independently argued too, and locates the disagreement rather than settling it. The interruption verdicts are **inherited from Tenet 1** in its bare reading through P-CS4, with Tenets 2–3 only at P-CS6's available-not-actual standing, and from P-I1 and a background posit through P-SC3, both preferred interpretations held against live rivals. The AI verdict is **inherited from another synthesis**, [[assessing-ai-consciousness-under-the-map|the AI-assessment piece]], and through it from the quantum-interface register — one argument appearing twice, not two confirmations of a substrate-skeptical conclusion. The four-kind sorting is this synthesis's own and **mutually coherent only**: it organises the register's commitments without adding evidence for any. P-SC2's debt is an inspection result, and it constrains every line above.
+The criterion — phenomenal sentientism — is **inherited from Tenet 1**; the threshold reading adds a consistency argument (the Map's reconstruction of Wendler 2023) that is **independently argued** but assumes the disputed equality and needs the criterion to run on; the conation-requirement reply to biocentrism (Feinberg 1974) is independently argued too, and locates the disagreement rather than settling it. The interruption verdicts are **inherited from Tenet 1** in its bare reading through P-CS4, with Tenets 2–3 only at P-CS6's available-not-actual standing, and from P-I1 and a background posit through P-SC3, both preferred interpretations held against live rivals. The AI verdict is **inherited from another synthesis**, [[assessing-ai-consciousness-under-the-map|the AI-assessment piece]], and through it from the quantum-interface register — one argument appearing twice, not two confirmations of a substrate-skeptical conclusion. The four-kind sorting is this synthesis's own and **mutually coherent only**: it organises the register's commitments without adding evidence for any. P-SC2's debt is an inspection result, and it constrains every line above.
 
 ## Relation to Site Perspective
 

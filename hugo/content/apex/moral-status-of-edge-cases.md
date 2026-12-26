@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-20
-ai_modified: 2026-12-26 12:37:38+00:00
+ai_modified: 2026-12-26 12:54:18+00:00
 ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 apex_decision_context: Moral status for boundary cases — deep coma, late-stage dementia,
   non-human animals, early human development, embodied AI, and the simplest organisms
@@ -57,7 +57,7 @@ description: How to reason about moral standing in the cases where the Map's fra
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-26 12:37:38+00:00
+lastmod: 2026-12-26 12:54:18+00:00
 modified: *id001
 related_articles:
 - '[[moral-architecture-of-consciousness]]'
@@ -165,7 +165,7 @@ It delivers no decision procedure for the case most in need of one. The irrevers
 
 Three lines here are **externally evidenced**: the marker literatures (Andrews, Birch & Sebo 2025; Bayne et al. 2023; Passos-Ferreira 2024), which give [P-CS2](/positions/consciousness-scope/#p-cs2) and [P-CS3](/positions/consciousness-scope/#p-cs3) their grade B but support the presence of experience rather than the Map's account of it, and meet [P-SC2](/positions/subject-census/#p-sc2)'s circularity gap if used to fix a census; the cognitive-motor-dissociation figures (Bodien et al. 2024), which defeat the inference from unresponsiveness to absence on any view while discriminating neither interface nor production; and the mechanistic completeness of bacterial chemotaxis under [P-CS5](/positions/consciousness-scope/#p-cs5), though the two-way-underdetermination reading built on it is the Map's own.
 
-The criterion — phenomenal sentientism — is **inherited from Tenet 1**; the threshold reading adds a consistency argument (Wendler 2023's equality argument in general form) that is **independently argued** but needs the criterion to run on; the conation-requirement reply to biocentrism (Feinberg 1974) is independently argued too, and locates the disagreement rather than settling it. The interruption verdicts are **inherited from Tenet 1** in its bare reading through [P-CS4](/positions/consciousness-scope/#p-cs4), with Tenets 2–3 only at [P-CS6](/positions/consciousness-scope/#p-cs6)'s available-not-actual standing, and from [P-I1](/positions/individuation-and-subjecthood/#p-i1) and a background posit through [P-SC3](/positions/subject-census/#p-sc3), both preferred interpretations held against live rivals. The AI verdict is **inherited from another synthesis**, [the AI-assessment piece](/apex/assessing-ai-consciousness-under-the-map/), and through it from the quantum-interface register — one argument appearing twice, not two confirmations of a substrate-skeptical conclusion. The four-kind sorting is this synthesis's own and **mutually coherent only**: it organises the register's commitments without adding evidence for any. [P-SC2](/positions/subject-census/#p-sc2)'s debt is an inspection result, and it constrains every line above.
+The criterion — phenomenal sentientism — is **inherited from Tenet 1**; the threshold reading adds a consistency argument (the Map's reconstruction of Wendler 2023) that is **independently argued** but assumes the disputed equality and needs the criterion to run on; the conation-requirement reply to biocentrism (Feinberg 1974) is independently argued too, and locates the disagreement rather than settling it. The interruption verdicts are **inherited from Tenet 1** in its bare reading through [P-CS4](/positions/consciousness-scope/#p-cs4), with Tenets 2–3 only at [P-CS6](/positions/consciousness-scope/#p-cs6)'s available-not-actual standing, and from [P-I1](/positions/individuation-and-subjecthood/#p-i1) and a background posit through [P-SC3](/positions/subject-census/#p-sc3), both preferred interpretations held against live rivals. The AI verdict is **inherited from another synthesis**, [the AI-assessment piece](/apex/assessing-ai-consciousness-under-the-map/), and through it from the quantum-interface register — one argument appearing twice, not two confirmations of a substrate-skeptical conclusion. The four-kind sorting is this synthesis's own and **mutually coherent only**: it organises the register's commitments without adding evidence for any. [P-SC2](/positions/subject-census/#p-sc2)'s debt is an inspection result, and it constrains every line above.
 
 ## Relation to Site Perspective
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-06
-ai_modified: 2026-11-08 20:05:28+00:00
-ai_system: claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-26 12:54:18+00:00
+ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[sentientism]]'
@@ -14,7 +14,7 @@ concepts:
 - '[[illusionism]]'
 - '[[integrated-information-theory]]'
 created: 2026-09-06
-date: &id001 2026-11-08
+date: &id001 2026-12-26
 description: 'Human-AI inquiry into whether moral status is a threshold or a magnitude:
   one threshold at valenced experience, everything else graded as stakes, tested against
   Kagan, McMahan and Buchanan.'
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-21 20:35:56+00:00
-lastmod: 2026-11-08 20:05:28+00:00
+lastmod: 2026-12-26 12:54:18+00:00
 modified: *id001
 related_articles:
 - '[[positions/moral-status]]'
@@ -52,7 +52,7 @@ This article adopts Wendler's triad: *status-conferring* properties bring a bein
 
 ## Why Equal: Four Routes and the One the Map Takes {#equality}
 
-The register's consistency argument fixes a reading without arguing for it, and Singer's principle states equality without deriving it. The Map's primary affirmative argument is the one Wendler develops from Rachels's moral individualism (2004): take any property proposed to raise status and ask what work it does. Either it changes what its bearer has at stake, in which case it is action-guiding and the threshold view already counts it, or it does not, and what is left is the bare claim that the same interest counts for more because it is hers. The enhancement pair is one instance; this is the general form.
+The register's consistency argument fixes a reading without arguing for it, and Singer's principle states equality without deriving it. The Map's primary affirmative argument is a stakes test reconstructed from an argument Wendler develops from Rachels's moral individualism (2004): take any property proposed to raise status and ask what work it does. Either it changes what its bearer has at stake, in which case it is action-guiding and the threshold view already counts it, or it does not, and what is left is the claim that the same interest counts for more because it is hers. That claim is left standing: Wendler's chapter 2 abstract notes that Rachels's argument "assumes that some individuals are not morally more important than others", the point in dispute, which chapter 3 argues separately. The test shows what a hierarchist must defend, weight without added stakes; that nothing supplies it is [P-MS2](/positions/moral-status/#p-ms2)'s commitment, argued and contested. The enhancement pair is one instance; this is the general form.
 
 Regan's categorical inherent value — "Inherent value, then, belongs equally to those who are the experiencing subjects of a life" (1985) — has the right shape, subject-of-a-life being a presence property, but its equality is stipulated, which the SEP says a threshold theorist may not rest on. Korsgaard's *Fellow Creatures* (2018) argues that all importance is tethered — nothing can be important without being important to someone — so ranking humans above animals is *nearly* incoherent: there is no perspectiveless standpoint for the comparison (Bernstein 2019). That fits the Map's [phenomenal value realism](/topics/phenomenal-value-realism/), on which value is value *for* a locus, and the Map adopts it as the ground of the translation argument: nothing survives translation because there is no such standpoint. Korsgaard's route is Kantian; the convergence is on the conclusion. Carter's *opacity respect* (2011) grounds basic equality in a range property plus a refusal to evaluate persons' varying capacities. The Map declines it as a ground of status: opacity respect is a norm about agents, and the Map's agent-side norms live in the [responsibility gradient](/topics/responsibility-gradient-from-attentional-capacity/), the desert column [the invertebrate article](/topics/ethics-of-consciousness-invertebrate-question/#moral-status-without-moral-agency) keeps apart from status and stakes.
 
