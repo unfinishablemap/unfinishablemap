@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Bereavement Void"
 created: 2026-11-16
-modified: 2026-11-16
+modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-11-16T11:01:21+00:00
+ai_modified: 2026-12-26T10:04:52+00:00
 draft: false
 target_section: voids
 recommended_action: article
@@ -102,7 +102,7 @@ Every datum here is predicted by a physicalist account of attachment learning an
 - **Quotes**:
   - "Our “emotional immune system,” while promoting our interests by allowing us to continue functioning in the face of trauma, also renders us unable to take in and register fully the significance of our losses." (p. 310) [raw]
   - "Resilience thus seems to deprive us of our ability to care about those we love to their full measure after they are gone, and so deprives us of insight into our own condition." (p. 311) [raw]
-  - "In a sense, resilience is a form of benign—or at least adaptive—blindness." (p. 312) [raw]
+  - "In a sense, resilience is a form of benign—or at least adaptive—blindness." (p. 312) [raw] [Correction 2026-12-26: the sentence before it makes this conditional: "If these remarks are on track, then our adaptive but muted responses prevent us from forming a correct picture of how things really are, value-wise." The remarks are his tentative account ("Perhaps part of it is that emotions sometimes seem to have a role analogous to sense organs") of emotion as a means of perceiving value. Quote the blindness sentence with its condition.]
   - "failing to recognize how great a good we have irretrievably lost means that we are to some extent deluded about our own condition" (p. 312) [raw]
   - Proust, as quoted by Moller at p. 312 from *Within a Budding Grove* (Moncrieff et al. translation, Modern Library, p. 340 per Moller's note 29): what is feared beyond the loss is "not to feel it as a pain at all—to remain indifferent" [raw-secondary; Proust not read].
 - **Page numbers**: assigned from the running heads in the extracted text (the quoted sentence falls between the head for that page and the next). Seen, but by position in a text extraction, not on a page image.
@@ -123,7 +123,7 @@ Every datum here is predicted by a physicalist account of attachment learning an
   - "I will argue that the puzzle eludes a solution, but that there are principled reasons for why that is so." [raw]
   - "I was surprised that only a few weeks after my mother’s death, I could lead my life more or less exactly as I did before her death" [raw]
   - "When we grieve, the thought that we will stop grieving strikes us as the thought that we will no longer care" [raw; the sentence continues after a dash and is cut here]
-  - "we anticipate the end of grief as a failure to adequately respond to our reasons" [raw]
+  - "we anticipate the end of grief as a failure to adequately respond to our reasons" [raw] [Correction 2026-12-26: the sentence opens with a condition this extract drops: "If, in grieving, we understand that our loss will continue to matter, we anticipate the end of grief as a failure to adequately respond to our reasons". He contrasts losses that will stop mattering (a bad relationship, a ruined shirt).]
   - "the diminution of grief does not seem to be primarily a response to a change in the significance or value of the loss but is, rather, occasioned by the needs of the griever" [raw]
   - Freud, as quoted by Marušić from "Mourning and Melancholia" (1917/1999, 243–4 per Marušić): "We rely on its being overcome after a certain lapse of time." [raw-secondary]
 - **Page numbers**: not given. The PDF is two-column and the text extraction interleaves columns, so page positions are unreliable. Each string above was verified whole, but a writer who wants page numbers must open the PDF.
@@ -141,7 +141,7 @@ Every datum here is predicted by a physicalist account of attachment learning an
   - Methodological caveat he states himself: grief is heterogeneous and culturally variable, and the analysis is not normative.
 - **Tenet alignment**: none, and the author should not be enlisted. Fuchs writes from an embodied and intercorporeal phenomenology and treats the self-other overlap as bodily. This paper makes no claim about survival or about mind apart from body.
 - **Quotes**:
-  - "The event cannot be grasped; it has already seized the person before she can realize what it actually means." (p. 45) [raw]
+  - "The event cannot be grasped; it has already seized the person before she can realize what it actually means." (p. 45) [raw] [Correction 2026-12-26: the paragraph is about "The immediate reaction to bereavement, in particular to the sudden and unexpected death of a loved one". Keep that scope when using the quotation.]
   - "the other is lost as a real person, while he is still present in my inmost self-experience" (p. 49) [raw; the sentence ends with a quoted phrase, "cannot be gone", whose quotation marks are garbled in the extraction]
   - "he cannot accept or even realize the pastness of the past" (p. 50) [raw]
   - "the mourner oscillates between the intruding impression of the deceased’s presence and the reality of his irrevocable absence" (p. 54) [raw]
@@ -168,14 +168,14 @@ Every datum here is predicted by a physicalist account of attachment learning an
 - **Type**: Review, *Schizophrenia Bulletin* 46(6): 1367–1381. Nine authors including Ratcliffe. **Read**: full text (Europe PMC XML).
 - **Design**: narrative interdisciplinary review. It reports no pooled estimate.
 - **Result and grade**: "Prevalence estimates of having at least one of these experiences range from 47% to 82% across several studies." [raw] The authors call the findings on correlates "tentative".
-- **What the authors conclude**: these experiences are common, heterogeneous, and unlikely in general to indicate psychopathology. Research on everyday reality testing "suggests preserved reality testing in SED, in the sense that the experiencer knows the deceased has died" [raw]. The attachment "searching" theory fits the early months, but "the theory does not account for SED occurring later" [raw], sometimes years on.
+- **What the authors conclude**: these experiences are common, heterogeneous, and unlikely in general to indicate psychopathology. Research on everyday reality testing "suggests preserved reality testing in SED, in the sense that the experiencer knows the deceased has died" [raw]. [Correction 2026-12-26: this is "Research using the concept of 'mundane' reality testing" (two cited studies), and the same paragraph says "impaired reality testing has been observed in a few cases". State both.] The attachment "searching" theory fits the early months, but "the theory does not account for SED occurring later" [raw], sometimes years on.
 - **Limitations they state**: no agreed definition, self-selected samples recruited by advertisement, and "there is currently no validated measure of SED" [raw].
 - **Tenet alignment**: neutral. The review surveys psychological, cultural and spiritual framings without endorsing a survival reading.
 
 ### Rees (1971), "The Hallucinations of Widowhood"
 
 - **URL**: https://doi.org/10.1136/bmj.4.5778.37 (PMID 5096884; PMCID PMC1799198)
-- **Type**: Paper, *BMJ* 4(5778): 37–41. **Read**: abstract only (the PMC scan could not be fetched as text). Modality figures come from Kamp et al.'s Table 3.
+- **Type**: Paper, *BMJ* 4(5778): 37–41. **Read**: abstract only (the PMC scan could not be fetched as text). Modality figures come from Kamp et al.'s Table 3. [Correction 2026-12-26: the page scan was read as OCR text from an archived copy of the PMC PDF. Rees's own Table IV gives the figures Kamp et al. reproduce: feels presence 115 (39.2%), sees 41 (14.0%), hears 39 (13.3%), speaks to 34 (11.6%), touched 8 (2.7%). 137 of 293 had experiences at some time since bereavement, and 106 still had them at interview; 67 people had been widowed for over 20 years, so the figures are not first-year prevalence. "Most widowed people do not disclose their hallucinations": only 38 (27.7%) of the 137 had told anyone, and "No doctor had been informed". The byline confirms "General Practitioner" (Llanidloes). 52 of 363 widowed residents were excluded as unfit for interview.]
 - **Sample**: "227 widows and 66 widowers" [raw-abs], 293 people, interviewed in a defined area of mid-Wales; 80.7% of all widowed residents and 94.2% of those fit for interview.
 - **Design**: cross-sectional interview survey by a general practitioner. No comparison group.
 - **Result**: "Almost half the people interviewed had hallucinations or illusions of the dead spouse." [raw-abs] By modality, per Kamp et al.'s table: sense of presence 39.2%, visual 14.0%, auditory 13.3%, auditory-verbal 11.6%, tactile 2.7% [raw-secondary]. The experiences often lasted years and were commonest in the first ten. They were more frequent after long and happy marriages and were not related to social isolation or known depressive illness.
@@ -227,7 +227,7 @@ Every datum here is predicted by a physicalist account of attachment learning an
 - **Type**: Paper, *JAMA* 297(7): 716–723. **Read**: abstract only.
 - **Sample and design**: longitudinal cohort (Yale Bereavement Study), "233 bereaved individuals living in Connecticut" [raw-abs], deaths from natural causes, five rater-administered items from 1 to 24 months after the loss.
 - **Result**: "Counter to stage theory, disbelief was not the initial, dominant grief indicator. Acceptance was the most frequently endorsed item and yearning was the dominant negative grief indicator from 1 to 24 months postloss." [raw-abs] Once rescaled, "disbelief decreased from an initial high at 1 month postloss" [raw-abs].
-- **Why it matters here**: it limits the first face. On a single self-report item most bereaved people endorse acceptance from the first month. Whatever lags, explicit assent to the fact is not it.
+- **Why it matters here**: it limits the first face. On a single self-report item most bereaved people endorse acceptance from the first month. Whatever lags, explicit assent to the fact is not it. [Correction 2026-12-26, from an archived copy of the full text: the items are rater-administered interview items, and "from the first month" overstates. Nobody was interviewed within a month, and the 317 enrolled "were interviewed at a mean (SD) of 6.3 (7.0) months after the death"; absolute levels were compared in three periods (1–6, 6–12, 12–24 months). The 233 exclude 58 people who met criteria for complicated grief disorder and 19 who "survived traumatic deaths", and the authors report that both excluded groups "were found in preliminary analyses to have significantly lower levels of acceptance relative to the study sample". 83.8% were spouses, 97.0% white, mean age 62.9. Reading "acceptance" as assent to the fact is the note's inference; the paper also found that the rescaled peaks fit the stage sequence.]
 - **Caution**: Crossref lists a published correction ("Incorrect Example", *JAMA* 297(20): 2200) and an authors' reply to correspondence (*JAMA* 297(24): 2692). Neither was read.
 
 ### Bonanno et al. (2002), "Resilience to loss and chronic grief: A prospective study from preloss to 18-months postloss"
@@ -245,7 +245,7 @@ Every datum here is predicted by a physicalist account of attachment learning an
 - **Sample and design**: re-analysis of the German Socio-Economic Panel, "28 annual waves (1984 – 2011)" [raw], using growth mixture models of yearly *life satisfaction* around spousal loss, divorce and unemployment. The outcome is life satisfaction. Grief was not measured.
 - **Result for spousal loss**: with the earlier studies' specifications the resilient class was largest, "with 75% of the population likely to belong to this sub-group" [raw]. With slope variance estimated, "only 27% of the sample was likely to belong to a resilient trajectory" [raw]. With a multi-phase model and class-specific variances, the solution came out "with 36% and 64% of participants in the Resilient and Recovery sub-groups" [raw].
 - **Authors' conclusion**: rates of resilience depend heavily on model specification; when two assumptions were relaxed "we found that a resilience class was least common" [raw-abs]. They warn against "any categorical statements" about such rates.
-- **Why it matters here**: Moller's and Marušić's empirical premise is contested. Note what the re-analysis leaves standing: in its own models the larger group is a *recovery* class that dips and returns over years. Fading still occurs. What is disputed is how many people never dip.
+- **Why it matters here**: Moller's and Marušić's empirical premise is contested. Note what the re-analysis leaves standing: in its own models the larger group is a *recovery* class that dips and returns over years. Fading still occurs. What is disputed is how many people never dip. [Correction 2026-12-26: the studies re-run are Galatzer-Levy et al. (2010) and Mancini et al. (2011) on the German panel. Bonanno et al. (2002) is not cited or re-analysed, so the re-analysis does not test that study's data. In both relaxed analyses a one-class solution fitted the spousal-loss data best. The result is itself disputed: Galatzer-Levy & Bonanno (2016), "It's Not So Easy to Make Resilience Go Away", *Perspectives on Psychological Science* 11(2): 195–198, https://doi.org/10.1177/1745691615621277 (abstract read), reply that Infurna and Luthar "did not actually replicate our original analyses. They used different data, time points, and parameters" and that "the model specifications in their reanalyses were not optimal". Present the re-analysis as one side of a live dispute.]
 
 ### Not read, used only as leads
 
@@ -365,7 +365,7 @@ Alternative angles:
 - Do not call sensed presence a "hallucination" without noting that the commonest form has no sensory content (Ratcliffe) and that the field's own term is "sensory and quasi-sensory experiences of the deceased".
 - Do not give a single prevalence figure. Give the ranges (30–60%; 47–82%) with the reason they differ, or Rees's own figures with his sample.
 - Do not copy Fuchs's "study of 300" or his "illusions or hallucinations in 14%".
-- Do not write "most bereaved people are resilient" as settled. Bonanno et al. (2002) found the resilient pattern most frequent; Infurna and Luthar (2016) found that result model-dependent on a different outcome measure. Do not give a percentage for Bonanno et al. (2002): the abstract has none.
+- Do not write "most bereaved people are resilient" as settled. Bonanno et al. (2002) found the resilient pattern most frequent; Infurna and Luthar (2016) found that result model-dependent on a different outcome measure. [Correction 2026-12-26: "that result" is wrong. They re-ran later growth-mixture studies of a different data set and do not cite Bonanno et al. (2002); see the correction under Infurna & Luthar above.] Do not give a percentage for Bonanno et al. (2002): the abstract has none.
 - Do not say Moller thinks resilience is bad or that we should grieve longer. He says the benefits are real and the embrace should be uneasy.
 - Do not say Marušić solves the puzzle, and do not say he thinks grief should last. He says the puzzle eludes solution.
 - Do not assert that the full weight of a loss can *never* be held. That is this note's conjecture. No source claims it, and Fuchs's re-integration account points the other way.

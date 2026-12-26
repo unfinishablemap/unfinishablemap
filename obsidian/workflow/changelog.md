@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T08:14:19+00:00
+ai_modified: 2026-12-26T10:06:07+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-26 10:05 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/bereavement-void]]
+- **Word count**: 2978 → 2994 (+16; prose 2595 → 2585, reference apparatus 383 → 409)
+- **Critical issues addressed**: 9 (source-fidelity lens: Infurna & Luthar 2016 stated flat and as if it re-tested Bonanno et al. 2002, with the published Galatzer-Levy & Bonanno 2016 reply missing; Rees 1971 lifetime figures read as early prevalence and "rarely disclosed" against 27.7%; dropped conditions in Marušić, Moller and Fuchs quotations; Kamp et al. "few cases" hedge; Maciejewski et al. 2007 sample limits; abstract-only count)
+- **Medium issues addressed**: 1
+- **Enhancements made**: 3 (Rees and Maciejewski read in full text for the first time; resilience dispute shown as a dispute)
+- **Engagement modes**: Moller, Marušić: exposition with limits, premise held open (Mode Three where the Map differs); resilience literature: both camps at their own strength, no refutation claimed
+- **Also edited**: `research/voids-bereavement-void-2026-11-16` (8 dated bracketed corrections)
+- **Output**: [[reviews/deep-review-2026-12-26-bereavement-void]]
 
 ## 2026-12-26 09:37 UTC - refine-draft
 - **Status**: Success
