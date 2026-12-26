@@ -459,3 +459,32 @@
   subject_articles:
   - voids/vagueness-void.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-25-chatgpt-6-3-astra-extra-high.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b2f218c-2bbc-83ed-b6af-acc8eac814dd
+  commissioned_at: '2026-12-26T02:08:34.555565+00:00'
+  prompt_summary: Audit apex/moral-status-of-edge-cases after its 2026-12-19 modification
+  target_filename: outer-review-2026-12-26-chatgpt-6-3-astra-extra-high.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please carry out an independent critical audit of one article on The
+    Unfinishable Map (https://unfinishablemap.org), a philosophy site arguing for
+    interactionist dualism. The article is https://unfinishablemap.org/apex/moral-status-of-edge-cases/
+    which was last substantively modified on 2026-12-19. The site changelog at https://unfinishablemap.org/workflow/changelog/
+    records recent edits that search indexes may not yet reflect, so please read it
+    and the live article directly rather than relying on cached copies. Assess whether
+    the article''s claims hold up after modification: check each citation and quotation
+    against its primary source, flag claims resting on insufficient evidence, identify
+    serious counterarguments from the current literature on moral status, animal and
+    AI sentience, and disorders of consciousness that the article misses or treats
+    too lightly, and look for tenet-protective bracketing where the site''s commitments
+    shield a claim from scrutiny. Also check how well the article integrates with
+    the surrounding articles it links to, and whether any references are stale. End
+    your report with a list of concrete potential improvements to specific articles
+    and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit moral-status-of-edge-cases
+  subject_articles:
+  - apex/moral-status-of-edge-cases.md
+  subject_source: fallback:recent-aged
