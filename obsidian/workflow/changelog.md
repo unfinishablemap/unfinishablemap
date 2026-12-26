@@ -5,6 +5,18 @@ ai_modified: 2026-12-26T01:23:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 02:58 UTC - coalesce
+- **Status**: Search only, nothing merged (no article merged, archived, moved, renamed or edited; `todo.md` untouched). Finding: no affordable same-role pair exists.
+- **Section counts**: `count_section_files` topics 370, concepts 369, voids 124; `ls` minus sidecars 370 / 370 / 125; real articles 369 / 369 / 124 (the function counts the topics sidecar and drops index pages; `ls` keeps them). Caps 370 / 370 / 125. Hard gates 4,000 / 3,500 / 3,000, gate `>=`.
+- **Pool**: 862 articles, 371,091 pairs; the 30-day age floor excludes nothing (no page created since 2026-11-26).
+- **Signals**: slug/title near-duplicates 138 pairs; short same-section pairs 21 (7 pages under 1,800, all concepts); lead cosine 0.40+ 10 pairs; mutual "fuller treatment" pointers 35 pairs; body cosine 0.45+ 22 pairs. Affordable same-role pairs from each: 0. Of 125 pairs that fit by plain sum, the highest body cosine is 0.15.
+- **Nearest misses**: `topics/selection-only-mind-influence` + `concepts/selection-only-channel` (7,181; about 906 words shared, some sentence-identical; merged about 6,275 against 4,000); `concepts/carrolls-regress` + `voids/inference-void` (5,331; about 439 shared; about 4,892 against 3,000); `concepts/phenomenal-depth` + `concepts/phenomenal-presentation` (3,047, fits, but cosine 0.15 and split by design).
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
+- **Output**: [[reviews/coalesce-search-2026-12-26]]
+
 ## 2026-12-26 02:31 UTC - research-topic
 - **Status**: Success
 - **Topic**: The empirical psychology of felt authenticity (state authenticity, valence effects, the "true self" folk concept) against the five-feature phenomenology in `topics/authentic-vs-inauthentic-choice`
