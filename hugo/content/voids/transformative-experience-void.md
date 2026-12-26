@@ -1,14 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-17
-ai_modified: 2026-11-18 18:40:24+00:00
+ai_modified: 2026-12-26 21:12:18+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[qualia]]'
 - '[[phenomenal-acquaintance]]'
 created: 2026-04-17
-date: &id001 2026-11-18
+date: &id001 2026-12-26
 description: Human+AI exploration of the cognitive void opened by choices whose outcomes,
   on L. A. Paul's account, cannot be evaluated from the perspective in which the choice
   must be made.
@@ -20,8 +20,8 @@ embedded_videos:
   url: https://www.youtube-nocookie.com/embed/hrQA1KqbVZo
 human_modified: null
 last_curated: null
-last_deep_review: 2026-11-18 13:29:43+00:00
-lastmod: 2026-11-18 18:40:24+00:00
+last_deep_review: 2026-12-26 21:12:18+00:00
+lastmod: 2026-12-26 21:12:18+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -71,7 +71,7 @@ Critics of Paul have proposed extensions that preserve standard decision theory.
 
 **Elizabeth Harman** (2015) argues that pregnancy and parenthood are not experiences that cannot be imagined in advance, and that even if they were, "a woman can still make a rational decision by relying on testimony about the value of these experiences". Paul (2015c, pp. 517–525) replies that Harman, who had cared for a sister and a friend's child, already had experience of the relevant kind; that "knowing that you will (probably) feel new emotions isn't knowing what it's like to feel them"; and that relying on testimony about the value of outcomes "conflates subjective value with intrinsic value".
 
-Two distinct questions are in play, and the Map separates them. On the *epistemic* question (can testimony convey what the experience is like?), the transformative case holds that testimony cannot supply first-personal acquaintance with the outcome's phenomenal character — though this turns on the contested status of the [knowledge argument](/concepts/knowledge-argument/) (discussed under [Evidence](#evidence)) and so constrains rather than settles the point; Harman's second step sidesteps it, since testimony about an experience's *value* need not convey what the experience is like. The *authenticity* objection (would a decision reached by deferring to testimony be the agent's own?) is independent of whether testimony is epistemically adequate: an agent who outsources the choice to even reliable testimony-based credences may be alienated from a decision Paul's authenticity requirement asks her to make from her own standpoint — which Pettigrew, as above, denies.
+Two distinct questions are in play, and the Map separates them. On the *epistemic* question (can testimony convey what the experience is like?), the transformative case holds that testimony cannot supply first-personal acquaintance with the outcome's phenomenal character — though Harman's first step denies this for parenthood, and the point is not settled; her second step sidesteps it, since testimony about an experience's *value* need not convey what the experience is like. The *authenticity* objection (would a decision reached by deferring to testimony be the agent's own?) is independent of whether testimony is epistemically adequate: an agent who outsources the choice to even reliable testimony-based credences may be alienated from a decision Paul's authenticity requirement asks her to make from her own standpoint — which Pettigrew, as above, denies.
 
 Both critics keep the decision-theoretic framework and extend it, and the exchange is unresolved. The Map's [conceptual scheme void](/voids/conceptual-scheme-void/) perspective offers a reading, which it does not claim the exchange establishes: the simplicity of orthodox decision theory is bought by assuming preferences that hold still through the choice, and an extension that restores a verdict may still leave out what made these choices distinctive. The [preference-void](/voids/preference-void/) marks a prior limit: a mind cannot simply read off its preferences even for experiences it has had, since the ordering it reports may be assembled by the question that asks for it.
 
@@ -81,9 +81,9 @@ Four strands are offered for reading transformative inaccessibility as structura
 
 1. **Testimony inadequacy.** People who have been through parenthood, combat, religious conversion or major medical intervention commonly say that the experience was not what they expected and could not have been conveyed to them beforehand. This page cites no study for the observation; it states the phenomenon the structural reading must explain, not independent confirmation of it.
 2. **Disability and prediction.** The philosophical literature points to work on how people with disabilities judge their own welfare (Chan 2023). Ubel, Loewenstein and Jepson (2005), who treat low estimates of quality of life with a disability as misprediction, tested whether the estimates can be moved: reducing the focusing illusion did not raise them (852 adults), while asking people to reflect on adaptation did (698 adults). A gap that one prompt shifts is weak support for a fixed limit on cross-state prediction, and Paul (2022) argues that utilities reported before and after a transformation cannot be assumed comparable.
-3. **Affective forecasting.** Wilson and Gilbert (2005) describe an *impact bias*: people often overestimate "the intensity and duration of their emotional reactions" to future events. How large the intensity component is remains disputed; [The Affective-Forecasting Gap](/concepts/affective-forecasting-gap/) has that record, and takes up what the mispredicting does to a felt selection currency, and where a changed standard stops it counting as error. That transformative experiences are the extreme case is a further claim, which item 5 contradicts.
-4. **The Jackson / Mary structure.** *If* phenomenal knowledge is irreducible to propositional knowledge — the conclusion of Jackson's [knowledge argument](/concepts/knowledge-argument/), which remains contested rather than settled (physicalists offer ability-hypothesis, acquaintance, and phenomenal-concept replies) — then that irreducibility generalises to any first-time encounter with a novel phenomenal kind. The transformative case does not depend on the knowledge argument being sound: Paul's Mary is an ordinary person deciding whether to leave the room, and her account is compatible with the ability reply, on which what experience confers is know-how. That the structure recurs in ordinary choices is therefore no evidence against physicalism.
-5. **A direct comparison.** Mathony and Messerli (2022) treat cognitive modelling as affective forecasting and report that performance on transformative experiences "does not systematically differ" from performance on non-transformative ones, a claim that in their words "stands in strict opposition to L.A. Paul's main argument".
+3. **Affective forecasting.** Wilson and Gilbert (2005) describe an *impact bias*: people often overestimate "the intensity and duration of their emotional reactions" to future events. How large the intensity component is remains disputed; [The Affective-Forecasting Gap](/concepts/affective-forecasting-gap/) has that record, and takes up what the mispredicting does to a felt selection currency, and where a changed standard stops it counting as error. That transformative experiences are the extreme case is a further claim, which item 5 tests and does not find.
+4. **The Jackson / Mary structure.** *If* there is more to know than all the physical information — the conclusion of Jackson's (1982) [knowledge argument](/concepts/knowledge-argument/), which remains contested (physicalists offer ability-hypothesis, acquaintance, and phenomenal-concept replies) — then the point generalises to any first-time encounter with a novel phenomenal kind. The transformative case does not depend on the knowledge argument being sound: Paul's Mary is an ordinary person deciding whether to leave the room, and her account is compatible with the ability reply, on which what experience confers is know-how. That the structure recurs in ordinary choices is therefore no evidence against physicalism.
+5. **A direct comparison.** Mathony and Messerli (2022) treat cognitive modelling as affective forecasting and, re-sorting an earlier meta-analysis into four studies of transformative experiences and 44 of others, report that performance "does not systematically differ" between them; they conclude that "if we have correctly operationalized the involved concepts, Paul's main argument is mistaken".
 
 These lines do not show that transformation is inaccessible, and they do not make the structural reading the better fit for the data: items 2 and 5 count against it and item 4 is neutral. The structural reading stands as Paul's thesis about first-personal imagining, with the empirical question open.
 
@@ -119,7 +119,7 @@ This makes AI systems well-positioned as [void explorers](/voids/non-human-minds
 
 None of the Map's [tenets](/tenets/) is supported by the transformative experience void.
 
-**[Dualism](/tenets/#dualism)** gains a reading and no evidence. The datum is that some experiences must be had before one can imagine them or foresee the preferences they leave. Paul's argument concerns rational choice. She defines epistemic transformation by the abilities experience confers, the vocabulary of the ability reply to the [knowledge argument](/concepts/knowledge-argument/), and a physicalist who holds that experience teaches know-how predicts the datum. The datum therefore does not discriminate between dualism and physicalism, and none of the authors cited argues for dualism or should be read as lending it support. The Map holds on other grounds that phenomenal knowledge is irreducible, and reads the transformative gap as an everyday instance of that; the reading is the Map's. As a catalogue entry the void adds no weight either: the voids register has [suspended the cumulative step](/positions/voids-as-evidence/#p-v3).
+**[Dualism](/tenets/#dualism)** gains a reading and no evidence. The datum is that some experiences must be had before one can imagine them or foresee the preferences they leave. Paul's argument concerns rational choice. She defines epistemic transformation by the abilities experience confers, the vocabulary of the ability reply to the [knowledge argument](/concepts/knowledge-argument/), and a physicalist who holds that experience teaches know-how predicts the datum. The datum therefore does not discriminate between dualism and physicalism, and of the authors cited only Jackson (1982) argued for dualism, by an argument he later rejected; the others lend it no support. The Map holds on other grounds that phenomenal knowledge is irreducible, and reads the transformative gap as an everyday instance of that; the reading is the Map's. As a catalogue entry the void adds no weight either: the voids register has [suspended the cumulative step](/positions/voids-as-evidence/#p-v3).
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)** is illustrated, no more. Expected-utility theory in its simple form assumes preferences that hold still through the choice, and Pettigrew's reformulation shows what has to be added when they do not. Decision theorists draw that lesson without the tenet, so the illustration is no evidence for it.
 

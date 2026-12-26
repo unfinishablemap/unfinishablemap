@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 21:13 UTC - deep-review
+- **Status**: Success
+- **File**: [transformative-experience-void](/voids/transformative-experience-void/)
+- **Lens**: source fidelity (driver-selected); 55 items inventoried (16 quotations, 20 paraphrases and claims, 4 Map-internal glosses, 15 references); all 16 quotations re-counted in freshly saved sources (15 at full text or through the quoting work, 1 at abstract level)
+- **Word count**: 2969 → 2981 (+12; voids hard 3,000)
+- **Critical issues addressed**: 4 (Jackson's conclusion misstated as "phenomenal knowledge is irreducible to propositional knowledge", a word his 1982 paper never uses; "none of the authors cited argues for dualism" false of the cited Jackson 1982; Mathony and Messerli's comparison reported without its scope, four studies against 44, or its authors' condition, and called a contradiction; "turns on the contested status of the knowledge argument" contradicted the page's own "does not depend on the knowledge argument being sound")
+- **Medium issues addressed**: 0
+- **Enhancements made**: 0 (Harman 2015, Paul's *Res Philosophica* replies, Ubel et al. 2005 and Mathony and Messerli 2022 upgraded from abstract to full-text verification)
+- **Reasoning modes**: engagement with Pettigrew: mixed, residue declared; engagement with Harman: Paul's in-framework replies reported as hers, the Map's separation labelled as the Map's
+- **Also edited**: `research/voids-transformative-experience-void-2026-04-17` (four bracketed corrections dated 2026-12-26)
+- **Not reached**: text of Paul 2014 and Pettigrew 2019; Wilson and Gilbert 2005 beyond its abstract
+- **Output**: [deep-review-2026-12-26-transformative-experience-void](/reviews/deep-review-2026-12-26-transformative-experience-void/)
+
 ## 2026-12-26 20:38 UTC - refine-draft
 - **Status**: Success
 - **File**: [stapp-quantum-mind](/concepts/stapp-quantum-mind/)
