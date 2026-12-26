@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Memory Void"
 created: 2026-02-01
 modified: 2026-02-01
 human_modified: null
-ai_modified: 2026-08-06T01:12:25+00:00
+ai_modified: 2026-12-26T12:22:35+00:00
 draft: false
 target_section: voids
 topics:
@@ -22,7 +22,7 @@ related_articles:
   - "[[introspection]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-2
 ai_generated_date: 2026-02-01
 last_curated: null
 ---
@@ -124,6 +124,8 @@ The memory void concerns a fundamental question about consciousness and time: Ar
 - **Tenet alignment**: If Bergson is right, the void may be less absolute—but access to the preserved past remains problematic
 - **Quote**: "The past preserves itself automatically."
 
+  > *[Correction, 2026-12-26 — snapshot left as written.]* Wording and work: the sentence is from *Creative Evolution* (1907; Mitchell trans. 1911, ch. 1), "In reality, the past is preserved by itself, automatically", and has 0 hits in *Matter and Memory* (Paul & Palmer trans. 1911), whose nearest phrasing is the "survival of the past *per se*". Bergson continues: "The cerebral mechanism is arranged just so as to drive back into the unconscious almost the whole of this past".
+
 ### Epistemological Problems of Memory (SEP)
 - **URL**: https://plato.stanford.edu/entries/memory-episprob/
 - **Type**: Philosophy encyclopedia
@@ -180,6 +182,8 @@ Three interpretations of the void:
 
 **Identity evidence (Parfit)**: Psychological connectedness weakens over time. If the past self is only weakly connected to the present self, the question "can I access my past experience?" becomes "can I access someone else's experience?"—and we know from the [[other-minds-void]] that other minds are inaccessible.
 
+> *[Correction, 2026-12-26 — snapshot left as written.]* "Can I access someone else's experience?" is this note's gloss. Parfit's quasi-memory (*Reasons and Persons*, 1984: "I have an accurate quasi-memory of a past experience if (1) I seem to remember…", as far as the archive.org snippet shows) separates remembering from the presupposition of identity; he does not say the earlier subject is another person.
+
 **The qualia problem**: Even if propositional content is preserved (I remember *that* the sunset was beautiful), the phenomenal content (the actual experience of beauty) may be unrecoverable. Semantic memory may survive where episodic memory cannot.
 
 ### Phenomenology
@@ -189,6 +193,8 @@ What does approaching the memory void feel like?
 **The vividness gradient**: Recent memories feel vivid, almost present; distant memories feel faded, schematic. This gradient may mark the degree to which simulation replaces access—or it may just be signal degradation.
 
 **The confidence-accuracy gap**: We feel certain about memories that research shows are often wrong. The feeling of remembering is not calibrated to accuracy. This suggests the feeling marks simulation success, not genuine contact.
+
+> *[Correction, 2026-12-26 — snapshot left as written.]* "Marks simulation success, not genuine contact" is this note's inference and no cited source says it. Perrin, Michaelian & Sant'Anna (2020) argue that the feeling of pastness is an epistemic feeling arising from metacognitive monitoring of processing features such as fluency; their paper does not discuss accuracy or contact with the past ("accura" and "contact" have 0 hits in the full text).
 
 **The reconstruction-in-progress**: Sometimes we catch ourselves constructing a memory—filling in what "must have" happened, averaging similar events, inferring from general knowledge. This is the void becoming visible.
 

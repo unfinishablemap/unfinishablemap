@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-11
-ai_modified: 2026-12-11 20:10:30+00:00
+ai_modified: 2026-12-26 12:22:35+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 coalesced_from:
@@ -18,7 +18,7 @@ concepts:
 - '[[parfit-reductionism]]'
 - '[[mysterianism]]'
 created: 2026-01-29
-date: &id001 2026-12-11
+date: &id001 2026-12-26
 description: Past conscious states are structurally inaccessible at every scale —
   within a lifetime, across historical epochs, and at the limit of qualia themselves.
   Memory reconstructs rather than retrieves; if consciousness has a history, its modern
@@ -31,8 +31,8 @@ embedded_videos:
   url: https://www.youtube-nocookie.com/embed/Hi-gVVn9LlQ
 human_modified: null
 last_curated: null
-last_deep_review: 2026-11-16 18:13:23+00:00
-lastmod: 2026-12-11 20:10:30+00:00
+last_deep_review: 2026-12-26 12:22:35+00:00
+lastmod: 2026-12-26 12:22:35+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -64,7 +64,7 @@ topics:
 
 You cannot directly access your own past conscious states — only reconstruct them. When you remember yesterday, you do not re-enter yesterday's mind; you build a present simulation from incomplete traces. The same inaccessibility scales beyond a single lifetime: if consciousness itself has changed over historical time — as Jaynes, Snell, Barfield, Taylor, and McGilchrist have variously argued — then entire past *forms* of consciousness are inaccessible from within the form that succeeded them. Two dimensions compound each other. The experiencing subject changes — within a life, across lives, across epochs — and the prior subject is structurally inaccessible in much the same way other minds are. Phenomenal content may not persist: qualia exist only in being undergone. Memory preserves information *about* experience, not experience itself.
 
-This matters for The Unfinishable Map because of where the loss falls. Calling qualia information promises nothing about preservation: physical information is routinely compressed, corrupted, or overwritten, so lossy memory is what an informational account predicts anyway. What such an account owes is an explanation of *which* information goes missing, and why the loss is total for phenomenal character while the propositional record of the same episode degrades only partially. The void's force lies elsewhere. No amount of stored fidelity delivers [numerical recurrence](/voids/conceptual-metabolism-void/): the "what it is like" of yesterday, or of a Homeric warrior, was undergone from an indexical position that will not come round twice. The inaccessible past is a void we reconstruct around but never enter, at every scale at which "past" applies.
+This matters for The Unfinishable Map because of where the loss falls. Calling qualia information promises nothing about preservation: physical information is routinely compressed, corrupted, or overwritten, so lossy memory is what an informational account predicts anyway. What such an account owes is an explanation of *which* information goes missing, and why the loss is total for phenomenal character while the propositional record of the same episode degrades only partially. The void's force lies elsewhere. No amount of stored fidelity delivers [numerical recurrence](/voids/conceptual-metabolism-void/): the "what it is like" (Nagel 1974) of yesterday, or of a Homeric warrior, was undergone from an indexical position that will not come round twice. The inaccessible past is a void we reconstruct around but never enter, at every scale at which "past" applies.
 
 <details class="yt-embed" data-video-id="Hi-gVVn9LlQ">
 <summary>Video introduction</summary>
@@ -76,7 +76,7 @@ This matters for The Unfinishable Map because of where the loss falls. Calling q
 
 **Identity.** The past self occupies a unique position among the Map's [voids](/voids/) — neither another subject (the [other-minds void](/voids/voids-between-minds/)) nor the present self turning on itself (the [self-reference paradox](/voids/self-opacity/)). It is a self we were but can no longer be. The most radical within-lifetime form is the [infant consciousness void](/voids/infant-consciousness/): synaptic pruning reshapes the circuits that supported infant cognitive modes, plausibly beyond re-entry. The [temporal asymmetry](/voids/temporal-void/) adds a wrinkle: we seem to re-experience the past but only imagine the future, yet even re-experiencing is construction. The "pastness quale" marks something as having happened, but the marked content is reconstructed, not retrieved.
 
-**Content.** Do past qualia still exist somewhere to be accessed, or are they gone the instant experience passes? *Preservationism* (Bergson): the past preserves itself automatically, and the void is merely practical. *Simulationism* (Michaelian 2016): to remember is to imagine the past, reliably; the same constructive machinery that imagines future events also "remembers" past ones, and the feeling of pastness is a metacognitive signal (Perrin et al. 2020), not contact with the past. *Parfitian* ([reductionism](/concepts/parfit-reductionism/)): direct memory connections weaken over time; [quasi-memory](/concepts/quasi-memory-and-the-circularity-objection/), Shoemaker's term (1970), which Parfit made central, allows accurate memory of some past experience without guarantee you are the one who had it. "Can I access my past experience?" becomes "can I access someone else's?"
+**Content.** Do past qualia still exist somewhere to be accessed, or are they gone the instant experience passes? *Preservationism* (Bergson): the past preserves itself automatically, and the void is merely practical. *Simulationism* (Michaelian 2016; Michaelian & Sutton 2017): to remember is to imagine the past, reliably; the same constructive machinery that imagines future events also "remembers" past ones; on a related account the feeling of pastness is an epistemic feeling arising from metacognitive monitoring (Perrin et al. 2020). *Parfitian* ([reductionism](/concepts/parfit-reductionism/)): direct memory connections weaken over time; [quasi-memory](/concepts/quasi-memory-and-the-circularity-objection/), Shoemaker's term (1970), which Parfit made central, allows accurate memory of some past experience without guarantee you are the one who had it.
 
 | Position | Past Qualia | The Void |
 |----------|-------------|----------|
@@ -84,9 +84,11 @@ This matters for The Unfinishable Map because of where the loss falls. Calling q
 | Simulationism | Lost forever | Fundamental |
 | Parfitian | Belonged to someone no longer existing | Ontological |
 
+The two right-hand columns are the Map's inferences from each view.
+
 ## Memory Is Reconstruction, Not Retrieval
 
-Cognitive science treats [episodic memory](/concepts/episodic-memory/) as construction, not playback. Bartlett concluded that remembering is "far more decisively an affair of construction rather than one of mere reproduction" (1932, p. 205); reconsolidation lets the present self's concerns overwrite what was stored, on the gated occasions when [retrieval reopens a trace](/topics/reconsolidation-as-selection-window/). Trauma survivors' recall of [dissociating during the event](/topics/peritraumatic-dissociation/#after-the-fact) drifts with their current symptoms: the present re-scores the past. On Conway's Self-Memory System model the working self's current goals shape what is recalled — the [narrative-void](/voids/narrative-void/) is the same constructive process at a higher level. Even individuals with Highly Superior Autobiographical Memory show susceptibility to false memories (Patihis et al. 2013); if anyone could access past states directly, they would. Semantic and episodic memory can dissociate in brain damage — some patients retain facts about their past without experiential memory of having lived it. What such dissociations show is that re-living is not reliably preserved, and what survives is graded. Propositional report, sensory imagery, affective traces and conditioned, action-guiding memory all outlast the episode in attenuated form: remembered pain can keep something of its sensory quality without being re-felt, and a pain felt a week earlier still shapes what one will accept money to endure (the [cross-state void](/voids/cross-state-void/) sets out the evidence). What none of them supplies is literal phenomenal recurrence; the past state is reconstructed from them rather than re-entered.
+Cognitive science treats [episodic memory](/concepts/episodic-memory/) as construction, not playback. Bartlett concluded that remembering "appears to be far more decisively an affair of construction rather than one of mere reproduction" (1932, p. 205); reconsolidation lets the present self's concerns overwrite what was stored, on the gated occasions when [retrieval reopens a trace](/topics/reconsolidation-as-selection-window/). Trauma survivors' recall of [dissociating during the event](/topics/peritraumatic-dissociation/#after-the-fact) drifts with their current symptoms. On Conway's Self-Memory System model the working self's current goals shape what is recalled — the [narrative-void](/voids/narrative-void/) is the same constructive process at a higher level. Even individuals with Highly Superior Autobiographical Memory were as susceptible as controls to laboratory-induced false memories (Patihis et al. 2013); the authors infer shared reconstructive mechanisms, and note that such individuals' everyday recall stays "abundant and accurate". Semantic and episodic memory can dissociate in brain damage — some patients retain facts about their past without experiential memory of having lived it. What such dissociations show is that re-living is not reliably preserved, and what survives is graded. Propositional report, sensory imagery, affective traces and conditioned, action-guiding memory all outlast the episode in attenuated form: remembered pain can keep something of its sensory quality without being re-felt, and a pain felt a week earlier still shapes what one will accept money to endure (the [cross-state void](/voids/cross-state-void/) sets out the evidence). What none of them supplies is literal phenomenal recurrence.
 
 ## The Proustian Moment
 
@@ -98,7 +100,7 @@ Beyond a single lifetime, the same inaccessibility applies — arguably with gre
 
 ### Evidence for Historical Change
 
-Several lines suggest genuine transformation, not merely redescription. Early Greek lacks terms for concepts modern consciousness treats as basic — Homer "has no one word to characterize the mind or the soul" (Snell 1953), and Snell traces a progressive "discovery" of the mind from Homer to Plato. If experiences require linguistic scaffolding to become introspectively available (a [boundary case](/voids/language-thought-boundary/)), language change may entail phenomenal change. On Snell's reading Homer "does not know genuine personal decisions": where a hero ponders alternatives, a god settles it — a reading Williams (1993) disputes. Jaynes (1976) proposed a pre-1000 BCE "bicameral mind" with no inner monologue but auditory hallucinations interpreted as divine command. Even setting aside Jaynes's specific mechanism, the textual pattern demands explanation. Taylor's *Sources of the Self* (1989) traces modern identity to specific developments — inwardness from Augustine to Descartes and Locke, the affirmation of ordinary life, Romantic expressivism; the modern sense of "consciousness" dates only from the seventeenth century (Locke's *Essay*, 1690). McGilchrist (2009) argues Western civilisation has shifted toward left-hemisphere dominance, changing the texture of experience from participatory to analytical. Donald (1991) describes three cultural-cognitive transitions (mimetic, mythic, theoretic), each producing genuinely new cognitive capacities. Five Western scholars reading the same canon are not independent lines, however, but closer to one evidential move than five, and the one distinct tradition invoked here, the Buddhist analysis below, does not adjudicate: *anicca* describes change within every moment of any consciousness, not a shift in its kind between epochs; the cross-cultural check remains the thin data noted [below](#why-the-void-is-structural).
+Several lines suggest genuine transformation, not merely redescription. Early Greek lacks terms for concepts modern consciousness treats as basic — Homer "has no one word to characterize the mind or the soul" (Snell 1953), and Snell traces a progressive "discovery" of the mind from Homer to Plato. If experiences require linguistic scaffolding to become introspectively available (a [boundary case](/voids/language-thought-boundary/)), language change may entail phenomenal change. On Snell's reading Homer "does not know genuine personal decisions": where a hero ponders alternatives, a god settles it. Jaynes (1976) proposed a pre-1000 BCE "bicameral mind" with no inner monologue but auditory hallucinations interpreted as divine command. Williams (1993) rejects both readings, and the pattern with them: Homer's characters "are constantly wondering what to do, coming to some conclusion, and acting", and where Snell finds no unified soul, "an absence of theory is not a theory of absence". Taylor's *Sources of the Self* (1989) traces modern identity to specific developments — inwardness from Augustine to Descartes and Locke, the affirmation of ordinary life, Romantic expressivism; the modern sense of "consciousness" dates only from the seventeenth century (Locke's *Essay*, 1690). McGilchrist (2009) argues Western civilisation has shifted toward left-hemisphere dominance, changing the texture of experience from participatory to analytical. Donald (1991) describes three cultural-cognitive transitions (mimetic, mythic, theoretic), each producing genuinely new cognitive capacities. Five Western scholars reading the same canon are not independent lines, however, but closer to one evidential move than five, and the one distinct tradition invoked here, the Buddhist analysis below, does not adjudicate: *anicca* describes change within every moment of any consciousness, not a shift in its kind between epochs; the cross-cultural check remains the thin data noted [below](#why-the-void-is-structural).
 
 ### The Double Void
 
@@ -122,7 +124,7 @@ Buddhist phenomenology offers the most radical reading. The teaching of imperman
 
 ## Phenomenology of the Void
 
-Looking at old photos, you recognise yourself as the protagonist but cannot re-enter that perspective — you remember *about* the experience without experiencing it. "Was that really me?" creates autobiographical vertigo: you feel responsible for the past self's actions while unable to access its reasons. We feel certain about memories research shows are often wrong: the feeling of remembering marks simulation success, not contact with preserved experience. Trying to remember a lost loved one's voice, their exact expression, and failing, confronts the void directly: the person existed; the experience happened; it is gone. The reconstructive nature is usually invisible — the [transit-void](/voids/transit-void/) is the same pattern for state transitions, and the [erasure-void](/voids/erasure-void/) is the sharper case where the monitoring system shares fate with what it monitors.
+Looking at old photos, you recognise yourself as the protagonist but cannot re-enter that perspective. "Was that really me?" creates autobiographical vertigo: you feel responsible for the past self's actions while unable to access its reasons. We feel certain about memories research shows are often wrong: a feeling that reports on present processing, as the metacognitive account has it, cannot vouch for contact with preserved experience. Trying to remember a lost loved one's voice, their exact expression, and failing, confronts the void directly: the person existed; the experience happened; it is gone. The reconstructive nature is usually invisible — the [transit-void](/voids/transit-void/) is the same pattern for state transitions, and the [erasure-void](/voids/erasure-void/) is the sharper case where the monitoring system shares fate with what it monitors.
 
 ## Why the Void Is Structural
 
@@ -171,7 +173,7 @@ The thesis would require revision if direct past-state access proved possible; i
 9. Patihis, L. et al. (2013). False memories in highly superior autobiographical memory individuals. *Proceedings of the National Academy of Sciences*, 110(52), 20947-20952.
 10. Proust, M. (1913-1927). *In Search of Lost Time*. Grasset/Gallimard.
 11. Barfield, O. (1928). *Poetic Diction: A Study in Meaning*. Faber & Gwyer.
-12. Stanford Encyclopedia of Philosophy. Memory. https://plato.stanford.edu/entries/memory/
+12. Michaelian, K. & Sutton, J. (2017). Memory. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/memory/
 13. Tulving, E. (1985). Memory and consciousness. *Canadian Psychology*, 26(1), 1-12.
 14. Bodhi, B. (Trans.) (2000). *The Connected Discourses of the Buddha: A Translation of the Saṃyutta Nikāya*. Wisdom Publications.
 15. Jaynes, J. (1976). *The Origin of Consciousness in the Breakdown of the Bicameral Mind*. Houghton Mifflin.

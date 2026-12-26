@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-29
-ai_modified: 2026-08-06 01:12:25+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5
+ai_modified: 2026-12-26 12:22:35+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-2
 author: null
 concepts:
 - '[[episodic-memory]]'
@@ -15,7 +15,7 @@ date: &id001 2026-01-29
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-08-06 01:12:25+00:00
+lastmod: 2026-12-26 12:22:35+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -162,6 +162,8 @@ Multiple lines converge:
    > *[Correction, 2026-08-06 — snapshot left as written.]* "Each retrieval reconstructs anew" is sound, but the article it fed extended it to the claim that each retrieval *destabilises the stored trace*. That extension is unwarranted. Kida (2020, *Proc. Jpn. Acad. Ser. B* 96(3), 95–106): a retrieved memory "is not always destabilized", gated by retrieval duration and memory strength and age. Keep reconstruction and destabilisation separate.
 
 2. **Universal false memory susceptibility**: Even HSAM individuals show memory distortion. If anyone could access past states directly, they would. No one can.
+
+   > *[Correction, 2026-12-26 — snapshot left as written.]* Checked against the paper (Patihis et al. 2013, *PNAS* 110(52), 20947–20952; 20 HSAM participants, 38 age- and sex-matched controls; DRM word lists, a misinformation slideshow, nonexistent news footage). The study tests laboratory-induced distortions, and its authors conclude that HSAM individuals "seem to be using the same reconstructive memory mechanisms that people with typical memory use". It does not test "direct access to past states", and the authors add: "On daily life details from their personal past, HSAM individuals have abundant and accurate recall (20). Our findings do not contradict this." The last two sentences above are this note's inference. In the source entry above, the two quotations beginning "reconstruct their memories using associative grouping" and "The reconstructive memory mechanisms" come from the paper's Significance box; "True and false memories are based on the very same processes" and the **Quote** line ("True and false memories share many features…") do not occur in the paper (0 hits each in the full text) and should not be cited to it.
 
 3. **Parfit's quasi-memory**: You cannot be certain that any memory is genuinely *your* memory of *your* experience. Memory provides evidence of past experience but not identity with the experiencer.
 

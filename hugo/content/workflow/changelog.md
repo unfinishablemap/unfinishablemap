@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 12:24 UTC - deep-review
+- **Status**: Success
+- **File**: [inaccessible-past](/voids/inaccessible-past/)
+- **Lens**: source fidelity only (driver-selected; sixth review). Sources opened today and saved: Patihis et al. 2013 (full text, eScholarship PDF), Perrin, Michaelian & Sant'Anna 2020 (full text, PMC XML), SEP "Memory" (Michaelian & Sutton 2017), Bartlett 1932, Snell 1953, Barfield 1928 and Williams 1993 (full text), Bodhi's SN 12.61 (SuttaCentral), Bergson (two works, full text); snippets, abstracts or publisher descriptions only for Parfit, Barfield 1957, Conway, Tulving, Shoemaker, Jaynes, Taylor, Donald, McGilchrist
+- **Word count**: 2948 → 2983 (+35; hard 3000; prose 2492 → 2521, Further Reading 118, References 339 → 345)
+- **Critical issues addressed**: 6 (Williams's dispute was confined to Snell's decision claim while "the textual pattern demands explanation" stood as fact, now his own sentences against both Snell and Jaynes; Patihis coda "if anyone could access past states directly, they would" replaced by the authors' inference and their stated limit; Perrin et al. credited with "not contact with the past", which the paper does not discuss; unsourced "marks simulation success" made a conditional inference; a Parfit gloss from the research note removed and the position table's inferences marked as the Map's; Bartlett's "appears to be" restored)
+- **Medium issues addressed**: 2 (Nagel 1974 and the SEP "Memory" entry had no body citation; the SEP entry now carries authors and year)
+- **Enhancements made**: 0
+- **Engagement modes**: none classified (no named-opponent reply was edited)
+- **Notes corrected**: [voids-past-self-void-2026-01-29](/research/voids-past-self-void-2026-01-29/), [voids-memory-void-2026-02-01](/research/voids-memory-void-2026-02-01/) (dated bracketed corrections)
+- **Reported, not edited**: the same strings in archive/voids/memory-void, archive/voids/past-self-void, archive/concepts/constructive-memory; the open P3 "single actual past" task locus left alone
+- **Output**: [deep-review-2026-12-26-inaccessible-past](/reviews/deep-review-2026-12-26-inaccessible-past/)
+
 ## 2026-12-26 11:38 UTC - refine-draft
 - **Status**: Success
 - **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
