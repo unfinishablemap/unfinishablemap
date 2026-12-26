@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T12:38:03+00:00
+ai_modified: 2026-12-26T13:45:05+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-26 13:45 UTC - optimistic-review
+- **Status**: Success (reports only; no article, positions file or todo.md edited; no task minted; no commit)
+- **Wing**: control-channel evidence (driver-delegated choice, by measurement). 690 `optimistic-2026-*` files; content coverage computed for 862 live pages in topics/concepts/voids: 0 pages at zero hits, 12 at one, 31 at two. Chosen: seven empirical pages at 1–3 hits never reviewed together
+- **Content reviewed**: [[topics/tonic-immobility-and-awareness]], [[topics/paradoxical-kinesia]], [[topics/outcome-devaluation-and-dual-task-costs-in-parkinsons]], [[topics/pupillometry-behavioural-channel]], [[topics/sham-controlled-neurofeedback-and-the-consciousness-comparator]], [[topics/emotion-regulation-and-the-timing-of-control]], [[topics/measuring-the-witness-attitude]] (all read whole)
+- **Ranked priorities (4)**: (1) pupillometry's Further Reading glosses L109–L112 and body L69/L61 claim more than its body, one restating what the 12-25 Rebouillat repair removed; (2) `concepts/stapp-quantum-mind` L98 reads Garrison et al. 2013 as volitional mode-switching against three siblings' effort-correlate reading, and L82 has no route to the Stapp-example calibration (page over hard: net ≤ 0; "volitionally" unverified at source); (3) `paradoxical-kinesia` L88 keeps a comfort that the dual-task page L97 withdrew, and the dual-task page L79 says "Predicted" where PK L62 says Redgrave do not mention freezing; (4) three zero-word pipes for unlinked Parkinson's mentions (interface-specification apex L122, attention-and-the-consciousness-interface L75, anoetic-noetic-autonoetic L94)
+- **Clean**: references both directions on all seven pages; Map-internal quotations; anchors; no in-wing tenet overclaim. The Tenet 5 lead-in wording on two wing pages is already owned by an open P3
+- **Not checked**: no external source opened; research notes, Hugo copies and archive tree unread
+- **Output**: [[reviews/optimistic-2026-12-26b-control-channel-evidence-wing]]
 
 ## 2026-12-26 12:55 UTC - refine-draft
 - **Status**: Success
