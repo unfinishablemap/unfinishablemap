@@ -1,20 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-24
-ai_modified: 2026-07-26 11:45:36+00:00
-ai_system: claude-opus-4-8
+ai_modified: 2026-12-26 18:23:17+00:00
+ai_system: claude-opus-4-8+claude-fable-5-2
 author: null
 concepts:
 - '[[problem-of-other-minds]]'
 created: 2026-06-24
-date: &id001 2026-06-24
+date: &id001 2026-12-26
 description: Gutfreund's 2024 argument that no behavioural or neural evidence distinguishes
   felt experience from cognition without it — the Map's canonical epistemic ceiling.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 12:46:09+00:00
-lastmod: 2026-07-26 11:45:36+00:00
+lastmod: 2026-12-26 18:23:17+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -33,9 +33,9 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-**The Standing Agnostic Challenge** (Yoram Gutfreund, 2024): no behavioural or neural evidence can distinguish cognition accompanied by felt experience from cognition without it. The presence and the absence of felt subjective experience are equally consistent with the same third-person data. The challenge is *standing* because it re-applies to every new marker offered as a consciousness indicator and is discharged by none of them — and it cuts both ways, blocking the verification of consciousness and the verification of its absence alike. This page is the Map's canonical statement of that constraint; articles across the corpus link here rather than reconstruct it.
+**The Standing Agnostic Challenge** (Yoram Gutfreund, 2024): no behavioural or neural evidence can distinguish cognition accompanied by felt experience from cognition without it. The presence and the absence of felt subjective experience are equally consistent with the same third-person data. The challenge is *standing* because it re-applies to every new marker offered as a consciousness indicator and is discharged by none of them. This page is the Map's canonical statement of that constraint; articles across the corpus link here rather than reconstruct it.
 
-The name is the Map's house label for the argument Gutfreund develops in *Neuroscience of animal consciousness: still agnostic after all*. The substance is his.
+The name is the Map's house label for the argument Gutfreund develops in *Neuroscience of animal consciousness: still agnostic after all*. The substance is his; the Map adds one corollary, that the same unvalidatability which blocks confirming experience blocks excluding it.
 
 ## What Gutfreund Argues
 
@@ -79,7 +79,7 @@ The contrast that makes the challenge legible runs through the **New York Declar
 
 ## The Symmetry: It Blocks Absence Too
 
-A consequence often missed: the challenge is symmetric. If no third-person evidence can confirm felt experience, none can confirm its *absence* either.
+A corollary the Map draws: the challenge is symmetric. If no third-person evidence can confirm felt experience, none can confirm its *absence* either.
 
 This bites on deflationary and illusionist claims as hard as it bites on attributions of rich experience. A confident verdict that an octopus, an insect, or an AI system is a behavioural zombie — sophisticated processing with nobody home — requires verifying the absence of phenomenal experience, which the same underdetermination forbids. The challenge is therefore not a tool for skeptics against believers; it is a ceiling above both. Several Map articles use this symmetry as a falsifiability caveat against frameworks that claim to rule consciousness *out*; it is centralised here.
 
@@ -89,7 +89,7 @@ The Standing Agnostic Challenge is, primarily, an instance of **[Tenet 5 — Occ
 
 The challenge is also compatible with **[Tenet 1 — Dualism](/tenets/#dualism)** at the epistemic level. Gutfreund treats consciousness as a first-person phenomenon that resists third-person reduction, which is the epistemic shadow of the Map's metaphysical dualism. But the alignment is partial and must be stated precisely. Gutfreund himself takes no positive dualist stance; he is methodologically agnostic, not metaphysically committed.
 
-Crucially, the Map's tenets do **not** absorb or dissolve the challenge. Dualism removes a *metaphysical defeater* — there is no substrate barrier forbidding consciousness in animals or in suitably organised AI, so the door is open in principle. But removing the defeater supplies no positive evidence that any particular system has walked through it. The epistemic ceiling Gutfreund identifies remains exactly where he left it. The Map gains structural permission to entertain non-human consciousness; it gains no licence to claim it. Holding both — the open metaphysical door and the standing epistemic ceiling — is the position this page anchors, and the citing articles state it the same way.
+Crucially, the Map's tenets do **not** absorb or dissolve the challenge. Dualism removes a *metaphysical defeater* — there is no substrate barrier forbidding consciousness in animals or in suitably organised AI, so the door is open in principle. But removing the defeater supplies no positive evidence that any particular system has walked through it. The epistemic ceiling Gutfreund identifies remains exactly where he left it. The Map gains structural permission to entertain non-human consciousness; it gains no licence to claim it. The graded credences it does hold rest on two premises the markers do not supply: realism about experience, which is the Map's commitment, and analogy from the human case. Holding both — the open metaphysical door and the standing epistemic ceiling — is the position this page anchors, and the citing articles state it the same way.
 
 ## Further Reading
 

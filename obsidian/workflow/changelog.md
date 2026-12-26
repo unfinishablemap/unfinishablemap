@@ -5,6 +5,15 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 18:23 UTC - positions-evolve
+- **Status**: Success
+- **Mode**: update (wording only)
+- **Position**: P-CS2 in [[positions/consciousness-scope]]; secondary file [[concepts/standing-agnostic-challenge]]
+- **Changes (register)**: P-CS2 Asserts now conditions the marker claim as the apex does: the step from correlate to experience rests on premises the markers do not supply (the Map's realism about experience and analogy from the human case); granted them, markers raise probability. The standing agnostic challenge is stated as retained at Gutfreund's strength as to validation, with his "not a problem of premature science but a fundamental, unsolvable problem", replacing the weaker gloss that a strong framework "still does not settle species-level verdicts". The closing rationale sentence for the moderate credence is folded into that passage. Today's existing `Updated` note is extended by one clause; no second note. Credence (moderate), grade (B), band list and status unchanged. Length 4,563 → 4,597 (budget +35; entry text +17, note +17).
+- **Changes (concept)**: the lead no longer places "it cuts both ways" inside the summary of Gutfreund's argument; the second paragraph and the symmetry section mark the symmetry as the Map's corollary (the paper does not state it). One sentence in "Relation to Site Perspective" names what the Map's graded credences rest on once the ceiling is retained in full: realism about experience, which is the Map's commitment, and analogy from the human case. Length 1,739 → 1,767 (budget +30).
+- **Cascade**: no band or status moved, so no downstream re-audit is needed. P-CS3, P-CS5 and the rest of the register are untouched.
+- **Published**: yes
+
 ## 2026-12-26 17:22 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/baseline-cognition]]
