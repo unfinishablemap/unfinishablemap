@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-22
-ai_modified: 2026-10-22 22:44:51+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-26 00:23:31+00:00
+ai_system: claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[conceivability-possibility-inference]]'
@@ -15,7 +15,7 @@ concepts:
 - '[[phenomenal-concepts-strategy]]'
 - '[[explanatory-gap]]'
 created: 2026-10-22
-date: &id001 2026-10-22
+date: &id001 2026-12-26
 description: 'How we know what is possible: counterfactual, essentialist, empiricist,
   dispositional and theory-based rivals to conceivability, and why the Map''s zombie
   argument rests on contested modal rationalism.'
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-22 22:44:51+00:00
-lastmod: 2026-10-22 22:44:51+00:00
+lastmod: 2026-12-26 00:23:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -60,7 +60,7 @@ Each account is stated in its authors' terms; applications to zombies are labell
 
 ### Counterfactual accounts: Williamson and Hill
 
-Williamson argues that the ordinary capacity to handle counterfactuals "carries with it the cognitive capacity to handle metaphysical modality", so that "the epistemology of metaphysically modal thinking is tantamount to a special case of the epistemology of counterfactual thinking" (2007: 136, 158, as quoted in the SEP). We test a possibility by developing the supposition realistically and seeing whether a contradiction follows, and "part of the general way we develop counterfactual suppositions is to hold such constitutive facts fixed" (2007: 164, as quoted in Roca-Royes 2011). Roca-Royes presses the cost: knowing which facts are constitutive "must generalize to any constitutive fact, or we will get extensionally wrong results by over-generating possibilities" (2011: 549). Nothing here attributes to Williamson a view on zombies or dualism.
+Williamson argues that [the ordinary capacity to handle counterfactuals](/concepts/counterfactual-reasoning/) "carries with it the cognitive capacity to handle metaphysical modality", so that "the epistemology of metaphysically modal thinking is tantamount to a special case of the epistemology of counterfactual thinking" (2007: 136, 158, as quoted in the SEP). We test a possibility by developing the supposition realistically and seeing whether a contradiction follows, and "part of the general way we develop counterfactual suppositions is to hold such constitutive facts fixed" (2007: 164, as quoted in Roca-Royes 2011). Roca-Royes presses the cost: knowing which facts are constitutive "must generalize to any constitutive fact, or we will get extensionally wrong results by over-generating possibilities" (2011: 549). Nothing here attributes to Williamson a view on zombies or dualism.
 
 Applied to the zombie case, as the Map's inference: supposing a physical duplicate without consciousness yields a contradiction just in case the psychophysical link is among the constitutive facts held fixed. If physicalism is true it is; if dualism is true it is not. The method returns whatever one's prior view of the constitutive facts feeds it, and in the zombie case constitutive status is the point in dispute.
 

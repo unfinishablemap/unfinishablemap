@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-28
-ai_modified: 2026-11-13 17:20:14+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_modified: 2026-12-26 00:23:31+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[baseline-cognition]]'
@@ -17,7 +17,7 @@ concepts:
 - '[[creative-consciousness]]'
 - '[[reasons-responsiveness]]'
 created: 2026-01-28
-date: &id001 2026-01-28
+date: &id001 2026-12-26
 description: Counterfactual reasoning imagines what could have been or might be. Strongly
   associated with consciousness, it supports free will—though LLMs present a challenge
   case.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-29 12:08:00+00:00
-lastmod: 2026-11-13 17:20:14+00:00
+lastmod: 2026-12-26 00:23:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -81,11 +81,11 @@ The [baseline cognition hypothesis](/concepts/baseline-cognition/) observes that
 
 The Bischof-Köhler hypothesis proposes that animals cannot act on drive states they don't currently possess. A sated chimpanzee won't store food for future hunger because it cannot consciously represent that future need-state. This limitation reflects restricted counterfactual capacity: the chimpanzee cannot imagine "being hungry tomorrow" with sufficient vividness to motivate present action. The evidence remains debated—some studies show great apes can delay gratification and prepare tools for future use—but even supportive evidence reveals limited temporal horizons compared to human prospection.
 
-Humans transcend this limitation. We plan for need-states we don't currently experience, regret choices we didn't make, and evaluate options against scenarios we've never encountered. This expansion correlates with expanded consciousness—working memory capacity, metarepresentational ability, explicit self-awareness. The [consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) article argues that counterfactual thinking is one of several capacities that appear together at a phase transition in cognitive evolution, rather than emerging incrementally.
+Humans transcend this limitation. We plan for need-states we don't currently experience, regret choices we didn't make, and evaluate options against scenarios we've never encountered. This expansion correlates with expanded consciousness—working memory capacity, metarepresentational ability, explicit self-awareness. The [consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) article reads this expansion as an interface threshold, while granting that the clustering of these capacities does not by itself rule out a gradual model.
 
 ## Counterfactual Reasoning and Free Will
 
-Counterfactual reasoning bears directly on [free will](/topics/free-will/). Libertarian free will requires the capacity to have done otherwise—to genuinely select among alternatives rather than following a single determined path. This requires:
+Counterfactual reasoning bears directly on [free will](/topics/free-will/). Libertarian free will requires [the capacity to have done otherwise](/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities/)—to genuinely select among alternatives rather than following a single determined path. This requires:
 
 1. **Representing alternatives**: You must imagine what would happen under different choices
 2. **Evaluating alternatives**: You must assess the counterfactual scenarios against your values and goals
@@ -138,9 +138,9 @@ If these systems lack consciousness, they seem to provide a counterexample to cl
 
 **The understanding gap**: LLMs may generate counterfactual *text* without counterfactual *reasoning*—they manipulate symbols statistically without grasping the scenarios they describe. But this response risks circularity if we define "genuine" counterfactual reasoning as requiring the conscious grasp LLMs allegedly lack.
 
-**Phenomenal imagination**: Human counterfactual reasoning involves imaginatively inhabiting scenarios—feeling what it would be like if things were different. LLMs may produce structurally similar outputs without this phenomenal dimension. Yet it's unclear whether phenomenal imagination is essential to counterfactual reasoning or merely accompanies it in conscious beings.
+**Phenomenal imagination**: Human counterfactual reasoning involves [imaginatively inhabiting scenarios](/topics/phenomenology-of-imagination/)—feeling what it would be like if things were different. LLMs may produce structurally similar outputs without this phenomenal dimension. Yet it's unclear whether phenomenal imagination is essential to counterfactual reasoning or merely accompanies it in conscious beings.
 
-**Novel scenario generation**: One might argue that humans can generate genuinely novel counterfactuals while LLMs recombine patterns. But the boundary between recombination and genuine novelty is difficult to specify, and human imagination also builds from experiential materials.
+**Novel scenario generation**: One might argue that humans can generate genuinely novel counterfactuals while LLMs recombine patterns. But the boundary between recombination and genuine novelty is difficult to specify, and human imagination also [builds from experiential materials](/voids/counterfactual-void/).
 
 The Map acknowledges LLMs as a genuine challenge case where theoretical predictions are unclear. If LLMs demonstrate increasingly sophisticated counterfactual capacities without consciousness, this would pressure the strong necessity claim. The correlation between consciousness and counterfactual reasoning in biological systems remains robust, but whether consciousness is merely a biological route to this capacity or a constitutive requirement remains an open question.
 
@@ -166,11 +166,11 @@ Counterfactual reasoning connects to multiple [tenets](/tenets/):
 
 **Bidirectional Interaction**: Counterfactual reasoning is how consciousness evaluates options before selecting among them. This evaluation causally influences which action the agent takes. Without counterfactual capacity, consciousness could not contribute to deliberation—it would merely observe neural processing unfold.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The Map proposes consciousness interacts with the physical world through the smallest possible influence on quantum outcomes. Counterfactual reasoning illustrates why this minimal interface suffices: consciousness need not generate neural activity *de novo* but merely bias which of the brain's already-generated possibilities actualises. The cognitive work of generating candidate scenarios remains physical; consciousness contributes evaluation and selection.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The Map proposes consciousness interacts with the physical world through the smallest possible influence on quantum outcomes. Counterfactual reasoning illustrates why this minimal interface suffices: consciousness need not generate neural activity *de novo* but merely bias which of the brain's already-generated possibilities actualises. The brain supplies the candidate scenarios at each step, and consciousness evaluates and selects among them; because each selection changes which candidates arrive next, iterated selection is how consciousness shapes the space of alternatives that the learning section above credits it with generating.
 
 **No Many Worlds**: Counterfactual reasoning presupposes that alternatives are genuinely alternatives—things that *could* happen but *don't* unless selected. If [many-worlds](/concepts/many-worlds/) were true, all alternatives actualise in some branch. Many-worlds proponents respond with decision-theoretic accounts: rational agents can weight branches and act as if choosing, even if all outcomes occur somewhere. But this treats selection as subjective self-location rather than objective determination. The phenomenology of counterfactual reasoning—comparing possibilities that might or might not become real, then *determining* which one becomes actual—does not discriminate between collapse and branching, because an Everettian predicts the same experience in every branch; objective determination rests on the tenet, held as a commitment.
 
-**Occam's Razor Has Limits**: The simplest hypothesis—counterfactual reasoning is just neural pattern matching—struggles with the evidence. The systematic correlation with consciousness-dependent capacities, the working memory demands, the apparent great ape gap all suggest something more than parsimony would predict. Yet epistemic humility is warranted: LLMs demonstrate that some form of counterfactual scenario generation can emerge from sophisticated pattern matching, even if questions remain about whether this constitutes genuine counterfactual *reasoning*.
+**Occam's Razor Has Limits**: The simplest hypothesis—counterfactual reasoning is just neural pattern matching—cannot be settled by simplicity, either way. The systematic correlation with consciousness-dependent capacities, the working memory demands and the apparent great ape gap fit the Map's reading, though [an accompaniment reading predicts them too](/topics/consciousness-and-cognitive-distinctiveness/#what-the-comparative-pattern-can-and-cannot-establish); they corroborate at most. Further humility is warranted: LLMs demonstrate that some form of counterfactual scenario generation can emerge from sophisticated pattern matching, even if questions remain about whether this constitutes genuine counterfactual *reasoning*.
 
 ## Further Reading
 

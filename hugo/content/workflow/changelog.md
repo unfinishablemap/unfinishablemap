@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-25 22:57:20+00:00
+ai_modified: 2026-12-26 00:23:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-25'
-lastmod: 2026-12-25 22:57:20+00:00
+date: '2026-12-26'
+lastmod: 2026-12-26 00:23:47+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-26 00:23 UTC - refine-draft
+- **Status**: Success
+- **File**: [counterfactual-reasoning](/concepts/counterfactual-reasoning/) (primary); [counterfactual-void](/voids/counterfactual-void/), [modal-epistemology](/concepts/modal-epistemology/) (one zero-word pipe each)
+- **Original score**: n/a (`scripts/curate.py review` does not exist in this checkout)
+- **Word count**: counterfactual-reasoning 2508 → 2548 (+40; concepts hard gate 3,500); counterfactual-void 2714 → 2714; modal-epistemology 3098 → 3098
+- **Changes**: (a) the sentence crediting the threshold article with "counterfactual thinking … at a phase transition … rather than emerging incrementally" now reads "reads this expansion as an interface threshold, while granting that the clustering of these capacities does not by itself rule out a gradual model", matching `topics/consciousness-and-cognitive-distinctiveness` as it stands (it never names counterfactual thinking in its cognitive-gap section; "phase transition" is absent from it). (b)–(d) three pipes on the primary: frankfurt-cases-and-the-principle-of-alternate-possibilities, phenomenology-of-imagination, counterfactual-void. (e) counterfactual-void → counterfactual-reasoning pipe. (f) modal-epistemology → counterfactual-reasoning pipe, outside the SEP-relayed quotation. (g) Occam paragraph regraded: the simple hypothesis "cannot be settled by simplicity, either way"; the correlation, working-memory demands and ape gap "fit the Map's reading, though an accompaniment reading predicts them too; they corroborate at most" (linked to the threshold article's comparative audit); "Yet epistemic humility" → "Further humility". (h) Minimal Quantum Interaction paragraph: "The cognitive work of generating candidate scenarios remains physical…" replaced with the 2026-12-18 imagination-wing review's Priority 1 text, so it agrees with the learning section's "*generates* the space of alternatives".
+- **Declined**: the Illusionist-section sentence "great apes should show it" (the other half of the task's "Also found" field) is a named locus of the open 2026-12-24 P3 task on this page and was left to it. No counterfactual-void → modal-epistemology link was added; the open Williamson fold task still owns it.
+- **Reasoning mode**: engagement with the parsimony-first physicalist (Occam paragraph): boundary-marking; the comparative evidence is predicted by both readings, so the paragraph now says so and rests the Map's reading on its commitments.
+- **Published**: yes
+
 
 ## 2026-12-25 23:48 UTC - deep-review
 - **Status**: Success
