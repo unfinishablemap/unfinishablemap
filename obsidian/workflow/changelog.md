@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T00:59:42+00:00
+ai_modified: 2026-12-26T01:23:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-26 01:23 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/panpsychisms-combination-problem]] (primary); [[concepts/combination-problem]] (secondary)
+- **Original score**: n/a (`scripts/curate.py review` not run; row-driven refine from [[reviews/optimistic-2026-12-26-panpsychism-and-combination-wing]] ranked item 1)
+- **Word count**: panpsychisms-combination-problem 3026 → 3085 (+59; topics hard gate 4,000); combination-problem 3193 → 3212 (+19; concepts hard gate 3,500)
+- **Changes**: regraded the verdict blocks so the combination problem reads as a liability for constitutive rivals and never as evidence for dualism, matching P-RR4, `concepts/panpsychism` and the hub's own closing paragraph. Topic page: "strengthens the Map's position" → "bears on … none of them evidence for dualism"; heading "Dualism gains by elimination" → "Two rivals share a gap the Map does not inherit", scoped to constitutive panpsychism, with one added sentence placing the liability with the constitutive rivals; "reinforces this by showing" → "coheres with this by suggesting"; "it must be intrinsic" → conditional on the reading the hub calls "a further bet"; two parsimony sentences softened and made symmetric per the Occam tenet; lead "It reveals" → "On the Map's reading it points to"; frontmatter description regraded. Hub page: lead-in "strengthens the case for" → "bears on … at three tenets"; parsimony sentence ends "so parsimony decides for neither"; Coleman's dilemma "shows" → "presses the charge", with the manyism exception and a body link; Dualism item "may offer a cleaner ontology" → "trades both for the interaction problem" (found on the section re-read; a comparative-simplicity claim against the next item).
+- **Rewording against the review's strings**: row 1b2's "a liability the constitutive rivals carry, not a point scored for" recast as a positive statement; row 1h "presses that" → "presses the charge that" (grammar).
+- **Engagement classification**: constitutive panpsychism (Coleman, phenomenal bonding, fusionism): Mode Two, the rivals help themselves to combinability unearned by the field's standards; manyism: Mode Three residue, noted as an exception. No new attribution added.
+- **Not touched**: the James sentence, the "three independent answers" sentence, the de-combination/"dissociations" sentences, the protophenomenal-zombie sentence, links/P-ids (all held by other open tasks).
+- **Published**: yes
+
 
 ## 2026-12-26 00:59 UTC - optimistic-review
 - **Status**: Success

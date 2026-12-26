@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-08 10:41:36+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-26 01:23:25+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[panpsychism]]'
@@ -17,7 +17,7 @@ concepts:
 - '[[multi-mind-collapse-problem]]'
 - '[[nondualistic-interactionism]]'
 created: 2026-01-15
-date: &id001 2026-12-08
+date: &id001 2026-12-26
 description: If electrons have micro-experiences, how do billions combine into unified
   human consciousness? This problem for panpsychism remains unsolved. Interactionism
   avoids constitutive subject-summing but still owes interface unity.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 00:46:24+00:00
-lastmod: 2026-12-08 10:41:36+00:00
+lastmod: 2026-12-26 01:23:25+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -159,7 +159,7 @@ The difference—if there is one—is in the *type* of problem each faces. The c
 
 The symmetry worry has a sharper form aimed at unity rather than mechanism. If consciousness biases quantum outcomes across billions of spatially distributed tubulin dimers and synaptic junctions, why does that scattered modulation yield one unified field rather than a spray of local nudges—does the Map not simply stipulate the agent's unity and so help itself to the very thing panpsychism cannot earn?
 
-The disanalogy here is genuine. Panpsychism's combination problem is *constitutive*: a macro-subject must be built from many micro-subjects, each already a bearer of experience, and Coleman's dilemma shows that summing bearers into a further bearer is incoherent. The Map posits one bearer whose unity is prior to the interface, not assembled from it. What it owes is not how many subjects become one—there are no micro-subjects to sum—but how a single subject couples to a spatially extended substrate. That is the interaction problem in new clothing rather than the combination problem returning in disguise; constituting a subject from subjects and relating an already-unified subject to distributed matter are different burdens.
+The disanalogy here is genuine. Panpsychism's combination problem is *constitutive*: a macro-subject must be built from many micro-subjects, each already a bearer of experience, and Coleman's dilemma presses the charge that summing bearers into a further bearer is incoherent, unless, with [manyism](/concepts/manyism/), bearers coexist and share experiences. The Map posits one bearer whose unity is prior to the interface, not assembled from it. What it owes is not how many subjects become one—there are no micro-subjects to sum—but how a single subject couples to a spatially extended substrate. That is the interaction problem in new clothing rather than the combination problem returning in disguise; constituting a subject from subjects and relating an already-unified subject to distributed matter are different burdens.
 
 The residue still deserves honest location. The Map's [quantum-holism](/topics/quantum-holism-and-phenomenal-unity/) proposal narrows it: if the neural substrate sustains entangled states, the distributed loci are aspects of one ontologically unified state, so the field couples to something already non-classically singular rather than integrating a crowd. Where that runs out—why the coupling yields one field at all—the question sits nearer bedrock than the "avoids the problem entirely" framing implies. The Map escapes *constitutive* combination without thereby dissolving every question of interface unity.
 
@@ -189,13 +189,13 @@ The disagreement is about *how* consciousness is irreducible—as the intrinsic 
 
 ## Relation to the Map's Perspective
 
-The combination problem strengthens the case for the Map's framework:
+The combination problem bears on the Map's framework at three tenets:
 
-**Dualism**: If both physicalism (hard problem) and panpsychism (combination problem) face intractable challenges, interactionist dualism may offer a cleaner ontology.
+**Dualism**: If both physicalism (hard problem) and panpsychism (combination problem) face intractable challenges, interactionist dualism trades both for the interaction problem.
 
 **Minimal Quantum Interaction**: the Map's framework avoids *constitutive* combination. Consciousness doesn't arise from parts—it interfaces with matter at quantum indeterminacies, providing a locus for interaction even if the detailed mechanism, and the unity of that distributed interface, remain unspecified.
 
-**Occam's Razor Has Limits**: The combination problem exemplifies the [Occam's Razor Has Limits](/tenets/#occams-limits) tenet. Panpsychism seemed simpler than dualism (one kind of stuff), but its combination problem proves no less difficult than dualism's interaction problem.
+**Occam's Razor Has Limits**: The combination problem exemplifies the [Occam's Razor Has Limits](/tenets/#occams-limits) tenet. Panpsychism seemed simpler than dualism (one kind of stuff), but its combination problem has proved no easier to answer than dualism's interaction problem, so parsimony decides for neither.
 
 The combination problem is not an argument *for* the Map's framework, but it shows that alternatives face challenges at least as severe. Interactionism's problems may be empirical rather than conceptual—but whether "empirical and unspecified" represents genuine progress over "conceptual and unresolved" is a question the Map acknowledges rather than presumes to have answered.
 
