@@ -1,9 +1,18 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T11:23:23+00:00
+ai_modified: 2026-12-26T12:38:03+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-26 12:37 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/moral-status-of-edge-cases]]
+- **Original score**: not run (single-sentence relabel under a driver brief; `curate.py review` skipped)
+- **Assessment of the reviewer's logic (ChatGPT 6.3 Astra, 2026-12-26 §2)**: holds against P-MS1's own wording. P-MS1 defines sufficiency as "possessing the capacity is enough", resting on the argument from arbitrariness; neither case in the flag is a being with felt valence denied standing, so neither tests sufficiency. The register's `Would shift if` files a vindicated illusionism as "names no property and the criterion picks out nothing" (a failed presupposition: sufficiency is left vacuous and unrefuted) and the Frankish limb as collapsing "the phenomenal qualification" with the moral circle intact, which is felt valence ceasing to be necessary while sentience functionally read stays necessary. The register never calls either a sufficiency failure; the apex label was the apex's own.
+- **Changes**: cascade flag 2 lead-in relabelled from "If P-MS1's sufficiency direction falls — through a vindicated illusionism, or" to "If P-MS1's phenomenal reading falls — its presupposition failing under a vindicated illusionism, or felt valence, though not sentience, ceasing to be necessary on" (+13 words). "though not sentience" keeps it distinct from the Mogensen flag that follows, where standing arrives without sentience at all. Frankish gloss, parenthesis and consequence clause byte-identical; Frankish 2024 not opened (gloss unchanged), so the two carried quotations stay unverified and unused. Engagement with illusionism / Frankish: Mode Three; the flag states what would follow if the rival were vindicated and claims no refutation. List order unchanged; no Tenet 3 trigger added; "sole support" sites untouched.
+- **Report only**: `concepts/sentientism` L81 already states a verdict on Chalmers's Vulcan ("The Map bites the bullet ... denying them status"), with the continuity argument answered at L83 and the bedrock residue marked at L85.
+- **Published**: yes
 
 ## 2026-12-26 12:24 UTC - deep-review
 - **Status**: Success

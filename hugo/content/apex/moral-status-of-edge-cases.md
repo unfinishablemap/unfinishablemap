@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-20
-ai_modified: 2026-12-26 11:38:42+00:00
+ai_modified: 2026-12-26 12:37:38+00:00
 ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 apex_decision_context: Moral status for boundary cases — deep coma, late-stage dementia,
   non-human animals, early human development, embodied AI, and the simplest organisms
@@ -57,7 +57,7 @@ description: How to reason about moral standing in the cases where the Map's fra
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-26 11:38:42+00:00
+lastmod: 2026-12-26 12:37:38+00:00
 modified: *id001
 related_articles:
 - '[[moral-architecture-of-consciousness]]'
@@ -144,7 +144,7 @@ All five implications below hold conditionally on Tenet 1 ([Dualism](/tenets/#du
 ## Cascade flags
 
 - **If [P-SC3](/positions/subject-census/#p-sc3) is retired** — the interruption cases shown to involve genuine phenomenal cessation with a fresh pairing on waking — the coma and sleeper verdicts lose their bearer, and recommendation 2's distinctive layer would need rebuilding on organismic-disposition grounds the Map has not adopted, though the criterion and its derivation would stand. This is the flag that would most change what this piece recommends.
-- **If [P-MS1](/positions/moral-status/#p-ms1)'s sufficiency direction falls** — through a vindicated illusionism, or a functional reading of sentience surviving the illusionist threat with its rationale intact (Frankish 2024 is the live attempt, not a landed defeater) — the criterion picks out nothing or reverts to mainstream functional sentientism, and every verdict recomputes.
+- **If [P-MS1](/positions/moral-status/#p-ms1)'s phenomenal reading falls** — its presupposition failing under a vindicated illusionism, or felt valence, though not sentience, ceasing to be necessary on a functional reading of sentience surviving the illusionist threat with its rationale intact (Frankish 2024 is the live attempt, not a landed defeater) — the criterion picks out nothing or reverts to mainstream functional sentientism, and every verdict recomputes.
 - **If agency is shown to confer standing without sentience** (Mogensen's autonomy pluralism, *PPR* 2025, is the live attempt; the Map's reply locates the disagreement without settling it), [P-MS1](/positions/moral-status/#p-ms1)'s necessity direction breaks and the embodied-AI case decouples from the substrate analysis: an autonomous system could have standing that [P-AC1](/positions/ai-consciousness-scope/#p-ac1)'s verdict on its experience does not reach.
 - **If [P-MS2](/positions/moral-status/#p-ms2)'s threshold reading gives way to a scalar one** — degrees of the capacity *itself*, not of what it delivers — the status/stakes separation collapses and the irreversible-loss verdict asks how much status remains rather than whether any does.
 - **If [P-SC2](/positions/subject-census/#p-sc2)'s debt is discharged** by a worked pairing law, recommendation 5 is retired and the census questions become answerable; if it is shown uncloseable in principle, the bound hardens into a permanent registered cost.
