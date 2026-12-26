@@ -5,6 +5,15 @@ ai_modified: 2026-12-26T11:23:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 11:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/moral-status-of-edge-cases]]
+- **Original score**: not scored (targeted outer-review fix; `curate.py review` not run)
+- **Source check**: Bodien et al. 2024 (*NEJM* 391(7):598–608) read in full at the PMC author manuscript (PMC7617195, via NCBI efetch) plus the PubMed abstract; Claassen et al. 2019 at its PubMed abstract. Stated at source: 60 of 241 (25%) without observable command-following; 43 of 112 (38%) task responders among bedside command-followers, "62% did not have a response"; "convenience sample of 353" at "six international centers"; previous studies "10 to 20%"; Table 1 counts coma/VS 140, of whom 28 responded. The 20% (28/140) is not stated as a percentage: derived. "largest" appears nowhere in the paper. Claassen: "16 of 104 unresponsive patients (15%)", a consecutive single-ICU series.
+- **Changes**: one sentence in the interface paragraph. (a) "a negative scan shows almost nothing" → "a negative result cannot exclude awareness: the same tests found no response in 62% of Bodien's bedside command-followers" (reconciles the ChatGPT objection with the Claude/Gemini false-negative reading); (b) "in the best cohort to date" → "in a six-centre convenience sample"; (c) both ends of "roughly 15–25%" sourced once (Claassen 2019: 16 of 104; Bodien 2024: 60 of 241); (d) "about 20%" kept with its counts and marked as the Map's derivation. The implications-list "roughly 15–25%" already matched and is unchanged. Net +27 words by whitespace split. Aetiology/site gradient (65% vs 38% trauma; sites 2 to 45%) verified at source but not added (budget).
+- **Not changed, reported**: "decisive" in the next sentence; the topic page's lead still carries "in the best cohort to date" and "A negative test shows almost nothing" (owned by open tasks on that page).
+- **Published**: yes
+
 ## 2026-12-26 11:23 UTC - positions-evolve
 - **Status**: Success
 - **Operation**: update [[consciousness-scope|P-CS2]] (band list and one dated note; credence moderate and external-evidence grade B unchanged; nothing retired)

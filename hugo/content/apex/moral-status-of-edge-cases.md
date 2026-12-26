@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-20
-ai_modified: 2026-12-26 11:22:59+00:00
+ai_modified: 2026-12-26 11:38:42+00:00
 ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 apex_decision_context: Moral status for boundary cases — deep coma, late-stage dementia,
   non-human animals, early human development, embodied AI, and the simplest organisms
@@ -57,7 +57,7 @@ description: How to reason about moral standing in the cases where the Map's fra
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-26 11:22:59+00:00
+lastmod: 2026-12-26 11:38:42+00:00
 modified: *id001
 related_articles:
 - '[[moral-architecture-of-consciousness]]'
@@ -95,7 +95,7 @@ This is the region where the Map is most confident — in clinical guidance any 
 
 Joined to the criterion, this gives a protective verdict. [P-MS1](/positions/moral-status/#p-ms1) reads "capacity" as the *standing* capacity, so a dreamless sleeper keeps moral status ([the consciousness–value connection](/concepts/consciousness-value-connection/) carries the argument), and [the sentientism page](/concepts/sentientism/) extends the verdict to reversible coma, which [P-MS1](/positions/moral-status/#p-ms1) reads as one more interruption although neither [P-CS4](/positions/consciousness-scope/#p-cs4) nor [P-SC3](/positions/subject-census/#p-sc3) names it. Across a non-experiential interval [P-MS1](/positions/moral-status/#p-ms1)'s momentary-locus reading supplies no bearer, so the sleeper and coma verdicts rest on [P-SC3](/positions/subject-census/#p-sc3)'s persisting perspective, and the coma verdict is exactly as secure as [P-SC3](/positions/subject-census/#p-sc3), no more.
 
-The decision-relevant consequence is that absence of report, absence of response, and absence of the usual neural signatures are evidence about the *interface*, not about the bearer. Clinical evidence supports a weaker form of the first two on any view: [cognitive motor dissociation](/topics/covert-consciousness-and-cognitive-motor-dissociation/) studies find command-following on fMRI or EEG in roughly 15–25% of patients who show none at the bedside — about 20% of those clinically in coma or the vegetative state in the best cohort to date (Bodien et al. 2024) — while a negative scan shows almost nothing. That is decisive against inferring absent experience from absent behaviour, an inference no serious rival needs, and it discriminates nothing between interface and production, since CMD is detected *by* preserved brain activity. The full claim, neural signatures included, is the Map's own reading at [P-CS4](/positions/consciousness-scope/#p-cs4)'s grade C. [The anaesthesia analysis](/topics/anaesthesia-and-the-consciousness-interface/) finds agents disabling separable components through specific molecular targets, with graded rather than binary transitions, which both readings fit. The Map reads them as interface components, so unresponsiveness is no evidence the subject is gone; rival accounts protect the same patients by other routes.
+The decision-relevant consequence is that absence of report, absence of response, and absence of the usual neural signatures are evidence about the *interface*, not about the bearer. Clinical evidence supports a weaker form of the first two on any view: [cognitive motor dissociation](/topics/covert-consciousness-and-cognitive-motor-dissociation/) studies find command-following on fMRI or EEG in roughly 15–25% of patients who show none at the bedside (Claassen et al. 2019: 16 of 104; Bodien et al. 2024: 60 of 241 in a six-centre convenience sample, with about 20%, 28 of 140, derived by the Map for those clinically in coma or the vegetative state), while a negative result cannot exclude awareness: the same tests found no response in 62% of Bodien's bedside command-followers. That is decisive against inferring absent experience from absent behaviour, an inference no serious rival needs, and it discriminates nothing between interface and production, since CMD is detected *by* preserved brain activity. The full claim, neural signatures included, is the Map's own reading at [P-CS4](/positions/consciousness-scope/#p-cs4)'s grade C. [The anaesthesia analysis](/topics/anaesthesia-and-the-consciousness-interface/) finds agents disabling separable components through specific molecular targets, with graded rather than binary transitions, which both readings fit. The Map reads them as interface components, so unresponsiveness is no evidence the subject is gone; rival accounts protect the same patients by other routes.
 
 ## A Real Boundary the Map Cannot Locate
 
