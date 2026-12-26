@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-26T07:38:38.872585+00:00'
-session_count: 26728
+last_updated: '2026-12-26T07:51:35.939349+00:00'
+session_count: 26729
 cycle_position: 16848
 last_runs:
   add-highlight: '2026-12-25T08:27:58.299677+00:00'
@@ -37,7 +37,7 @@ last_runs:
   refine-draft: '2026-12-26T07:09:44.335337+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-26T02:32:39.105070+00:00'
-  research-voids: '2026-12-25T10:51:36.495644+00:00'
+  research-voids: '2026-12-26T07:51:35.939349+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-23T16:08:36.136664+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-26'
-  outcome: success
-  kind: agentic_social
 - task: coalesce
   type: coalesce
   date: '2026-12-26'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: trigger
 - task: check-links
   type: check-links
+  date: '2026-12-26'
+  outcome: success
+  kind: trigger
+- task: research-voids
+  type: research-voids
   date: '2026-12-26'
   outcome: success
   kind: trigger

@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26 05:41:34+00:00
+ai_modified: 2026-12-26 08:14:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-26'
-lastmod: 2026-12-26 05:41:34+00:00
+lastmod: 2026-12-26 08:14:19+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-26 08:14 UTC - check-tenets
+- **Status**: Warnings
+- **Files checked**: 189 (live pages under topics/, concepts/, voids/, apex/, positions/ with a commit since 2026-12-23T00:00Z; 117 of them edited since the 2026-12-24 check)
+- **Errors**: 0
+- **Warnings**: 14 (4 priority, 10 secondary); 4 notes
+- **Priority**: `voids/wholeheartedness-void` L103 (Tenet 4 credited with the subject posit it presupposes); `topics/eliminative-materialism` L134 (all physicalism read as eliminativism); `topics/self-reference-and-the-limits-of-physical-description` L138 (incompleteness of the formalism stated as explained fact); `concepts/baseline-cognition` L202 (Tenet 5 paragraph says the epiphenomenalist hypothesis "fails")
+- **Sibling edits of 2026-12-25/26**: all six tenet-consistent
+- **Carried**: no 12-23 or 12-24 item fixed; all eight earlier priority items now owned by tasks; 14 + 11 secondary loci still unowned
+- **Output**: [tenet-check-2026-12-26](/reviews/tenet-check-2026-12-26/)
 
 ## 2026-12-26 07:11 UTC - refine-draft
 - **Status**: Success
