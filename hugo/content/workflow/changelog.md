@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 01:36 UTC - refine-draft
+- **Status**: Success
+- **File**: [authentic-vs-inauthentic-choice](/topics/authentic-vs-inauthentic-choice/)
+- **Changes**: Priority 3 of the 2026-11-01 future-directed-agency review, applied as prescribed. (a) The "Automaticity" bullet implied that owned habits and planned actions are inauthentic; added that automatic execution can still be authentic (a habit earlier choice trained, a distal intention carried out without fresh deliberation), with links to the habit and prospective-memory pages. (b)–(d) three zero-word links: counterfactual-reasoning, the Frankfurt hierarchical-mesh page, the responsibility-gradient page. (e) Description recalibrated from "This distinction has metaphysical weight" to "The Map proposes, speculatively, that", matching the body's own "This remains speculative". Applied inline by the driver.
+
 ## 2026-12-26 01:23 UTC - refine-draft
 - **Status**: Success
 - **File**: [panpsychisms-combination-problem](/topics/panpsychisms-combination-problem/) (primary); [combination-problem](/concepts/combination-problem/) (secondary)

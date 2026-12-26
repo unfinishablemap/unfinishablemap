@@ -1,10 +1,10 @@
 ---
 title: "Phenomenology of Authentic vs. Inauthentic Choice"
-description: "Authentic choice feels like genuine self-expression; inauthentic choice follows external scripts. This distinction has metaphysical weight—only authentic choice engages consciousness's selection function."
+description: "Authentic choice feels like genuine self-expression; inauthentic choice follows external scripts. The Map proposes, speculatively, that only authentic choice engages consciousness's selection function."
 created: 2026-01-30
-modified: 2026-01-30
+modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-12-19T17:13:49+00:00
+ai_modified: 2026-12-26T01:36:51+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[phenomenology-of-moral-life]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-01-30
 last_curated: null
 last_deep_review: 2026-08-20T18:52:01+00:00
@@ -42,7 +42,7 @@ Authentic choice has a distinctive experiential signature. Several features char
 
 **Presence of genuine alternatives.** Authentic choosing involves felt openness—multiple options genuinely available, each with distinct weight. The [[phenomenology-of-choice-and-volition|phenomenology of choice]] describes this: options present themselves as live possibilities you could actualise. Authentic choice adds something: the options feel like *your* possibilities, not just abstract alternatives.
 
-**Effort and engagement.** Authentic choice typically involves [[mental-effort|effort]]—the felt cost of deliberation, the work of holding alternatives in awareness, the strain of resisting easier paths. This effort marks consciousness's genuine engagement with the selection process.
+**Effort and engagement.** Authentic choice typically involves [[mental-effort|effort]]—the felt cost of deliberation, the work of [[counterfactual-reasoning|holding alternatives in awareness]], the strain of resisting easier paths. This effort marks consciousness's genuine engagement with the selection process.
 
 **Ownership of outcome.** After authentic choice, there is strong authorship: "I chose this." The decision is yours to own, including its consequences. This contrasts with the distancing that accompanies inauthentic choice: "I had to," "Everyone does this," "What else could I do?"
 
@@ -56,7 +56,7 @@ Inauthentic choice has its own phenomenology—often harder to notice because it
 
 **Absence of felt alternatives.** Options may technically exist, but they don't feel genuinely open. One path seems obvious, inevitable, or required—an [[noetic-feelings-void|understanding void]] operating in the domain of action, where the feeling of self-evidence forecloses deliberation. The phenomenology of choice—felt openness, genuine deliberation—is attenuated or absent.
 
-**Automaticity.** Inauthentic choice often runs automatically. You find yourself doing something without clear memory of deciding. The action happens through you rather than being initiated by you.
+**Automaticity.** Inauthentic choice often runs automatically. You find yourself doing something without clear memory of deciding. The action happens through you rather than being initiated by you. Automatic execution can still be authentic, though: a [[philosophy-of-habit-under-dualism#the-ethics-of-the-automatic|habit]] that earlier choice trained, or a [[prospective-memory#distal-vs-proximal-intentions|distal intention]] carried out without fresh deliberation, remains yours. What marks inauthenticity is a script you never made your own.
 
 **Displaced ownership.** After inauthentic choice, authorship is weak or denied. "I didn't really have a choice." "That's just how things are." "Anyone would have done the same." The decision is attributed to circumstances, norms, or necessity rather than the self.
 
@@ -177,7 +177,7 @@ The authenticity distinction bears on [[moral-responsibility]] and the [[moral-i
 
 Moral desert presupposes that the agent authored the action. If inauthentic choice is action without genuine authorship—following scripts rather than selecting—it may carry diminished responsibility. "I was just doing what everyone does" expresses this intuition, however self-servingly it's often deployed.
 
-The Map's framework gives this intuition metaphysical grounding. If consciousness didn't engage its selection function, the action occurred through the person rather than being chosen by them. This doesn't eliminate responsibility—one remains responsible for cultivating or neglecting the capacity for authentic choice—but it complicates simple desert attributions.
+The Map's framework gives this intuition metaphysical grounding. If consciousness didn't engage its selection function, the action occurred through the person rather than being chosen by them. This doesn't eliminate responsibility—one remains responsible for cultivating or neglecting the capacity for authentic choice—but it [[responsibility-gradient-from-attentional-capacity|complicates simple desert attributions]].
 
 ### The Duty to Be Authentic
 
@@ -185,7 +185,7 @@ If authenticity is a condition for genuine agency, there may be a derivative dut
 
 Existentialists varied on whether authenticity is morally required. Heidegger avoided moralising the distinction; Sartre's ethics of freedom implies that bad faith is a kind of failure. The Map's framework suggests that inauthenticity involves a metaphysical deficit—the underutilisation of consciousness's causal power—whether or not this deficit is morally culpable.
 
-A compatibilist might object that authenticity can be grounded in reflective endorsement without quantum selection: you choose authentically when you act from values you would endorse on reflection, regardless of whether consciousness biases quantum outcomes. The Map acknowledges that phenomenological authenticity may be necessary but not sufficient for genuine selection—authentic-feeling choices could still be determined. But the combination of authentic phenomenology with the Map's causal mechanism provides a fuller account: not merely acting from endorsed values but genuinely selecting among open possibilities.
+A compatibilist might object that authenticity can be grounded in [[frankfurt-hierarchical-mesh-theory-of-the-will|reflective endorsement]] without quantum selection: you choose authentically when you act from values you would endorse on reflection, regardless of whether consciousness biases quantum outcomes. The Map acknowledges that phenomenological authenticity may be necessary but not sufficient for genuine selection—authentic-feeling choices could still be determined. But the combination of authentic phenomenology with the Map's causal mechanism provides a fuller account: not merely acting from endorsed values but genuinely selecting among open possibilities.
 
 ## Relation to Site Perspective
 
