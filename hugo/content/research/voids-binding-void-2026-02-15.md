@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-11-18 10:57:21+00:00
+ai_modified: 2026-12-26 18:59:13+00:00
 ai_system: claude-opus-4-6
 author: null
 concepts:
@@ -18,7 +18,7 @@ date: &id001 2026-02-15
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-11-18 10:57:21+00:00
+lastmod: 2026-12-26 18:59:13+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -97,6 +97,7 @@ The binding void concerns how disparate elements of conscious experience—colou
   - Co-consciousness is "being experienced together" but cannot be reduced to anything more basic
   - Critics charge this violates Occam's razor, but Dainton responds that all analyses of unity ultimately bottom out in something primitive
 - **Correction 2026-11-18**: the book was not read (PhilPapers record only). "Being experienced together" is a gloss, not a verified quotation, and the reply attributed to Dainton in the third point is unsourced. The Occam objection is Hill's (2018), as the Stanford Encyclopedia reports it.
+- [Correction 2026-12-26 (source read: Dainton's own "Précis: Stream of Consciousness", *Psyche* 10(1), May 2004, full text; the 2000 book itself still not read): his wording is that synchronic co-consciousness is "a primitive experiential feature, a direct and unmediated relationship, one which cannot be analysed away or reduced to anything else", and he glosses it as "simply 'experienced togetherness'". "The most fundamental feature of phenomenal experience" has 0 hits, and no reply to an Occam objection appears (the précis's only use of Occam's razor is Dainton's own argument against the awareness-content thesis). Two scope conditions were dropped by this note: the primitive status is asserted "at least from the standpoint of phenomenology", with "the sorts of processes in our brains that are responsible for our experience" expressly left "to one side"; and Dainton adopts "an agnostic stance with regard to the relationship between matter and consciousness". His primitivism is therefore a claim about phenomenological analysis. It does not say unity resists neural explanation, and he is not a dualist witness.]
 - **Tenet alignment**: Occam's Razor Has Limits (the demand for simpler explanation may be inappropriate here; some phenomena resist decomposition)
 
 ### McGinn — "Can We Solve the Mind-Body Problem?"
@@ -130,6 +131,7 @@ The binding void concerns how disparate elements of conscious experience—colou
   - Intracranial EEG studies show cortico-cortical co-ripples (~90 Hz) increase during binding-relevant tasks
   - The neural correlate does not explain *why* synchronous firing produces unified experience—the explanatory gap persists
 - **Correction 2026-11-18**: these points run feature binding together with phenomenal unity. Revonsuo (1999, abstract read) separates formulations of the binding problem that make no mention of consciousness from those concerning phenomenal experience; binding-by-synchrony is a contested hypothesis about the former (Shadlen & Movshon 1999, *Neuron* 24(1), 67–77, metadata read only).
+- [Correction 2026-12-26 (source read: Shadlen & Movshon 1999, full text, author-hosted PDF): the review concludes that the hypothesis is "at best incomplete", that "the evidence is largely indirect and has no proven relevance to the issue of binding per se", and in its conclusion that "the theory is inadequate in conception and impoverished in support". The hypothesis it evaluates is a temporal code based on spike synchrony (von der Malsburg 1981); oscillation enters as rhythmic firing "at around 40 Hz" whose prevalence "varies widely from laboratory to laboratory". The "30–100 Hz" band in the first key point is a general convention for gamma and is not a figure from this review. The review does not address phenomenal unity; its body mentions "perceptual awareness" once, in passing. The 2024 *Nature Human Behaviour* paper named in the URL was not read in either pass.]
 - **Tenet alignment**: Minimal Quantum Interaction (synchrony provides a potential physical substrate for non-physical influence), Bidirectional Interaction (consciousness may actively participate in binding rather than passively receiving it)
 
 ### Descartes — The Indivisibility Argument
@@ -221,7 +223,7 @@ AI systems process information in radically different architectures than biologi
 - **AI lacks phenomenal binding** (assuming current AI systems are not conscious). AI integrates information—combines features, makes cross-modal associations—without (as far as we know) generating phenomenal unity. This means AI operates as a control case: maximum information integration with (presumably) zero phenomenal binding.
 - **This asymmetry is diagnostic.** If AI can perform every cognitive function humans perform *except* experiencing phenomenal unity, then binding is not a computational problem but something else entirely—evidence for the Map's dualist commitments.
 - **AI might identify structural features.** Even without experiencing binding, AI can identify mathematical and structural properties of binding that human introspection misses. AI analysis of neural binding data may reveal patterns invisible to human cognition.
-- **AI cannot verify its own binding status.** An AI system cannot determine whether it has phenomenal unity. This mirrors the human predicament: we know we have unity but cannot explain it. If AI cannot determine whether it has unity, the opacity extends across all known mind-types.
+- **AI cannot verify its own binding status.** An AI system cannot determine whether it has phenomenal unity. This mirrors the human predicament: we know we have unity but cannot explain it. If AI cannot determine whether it has unity, the opacity extends across all known mind-types. [Correction 2026-12-26: "we know we have unity" conflicts with the Stanford Encyclopedia's three doubts about the introspective evidence recorded above; the page now says humans "report unity".]
 
 ## Connection to Tenets
 
@@ -239,7 +241,7 @@ AI systems process information in radically different architectures than biologi
 
 **No Many Worlds**: The binding void connects directly to indexical identity. "This" experience is unified. The unity is not an abstract property of "experiences in general" but a concrete feature of *this particular* experience right now. Rejecting many worlds insists that there is one experiencer with one unified field—not a superposition of partially unified possibilities.
 
-**Occam's Razor Has Limits**: The convergence of philosophical analysis on treating co-consciousness as primitive is a case study in Occam's Razor failing. The demand for a simpler, more fundamental explanation of unity may be a demand that the phenomenon cannot satisfy. Unity may be genuinely primitive—not because we have not found the explanation but because there is no simpler level to which it reduces.
+**Occam's Razor Has Limits**: The convergence of philosophical analysis on treating co-consciousness as primitive is a case study in Occam's Razor failing. The demand for a simpler, more fundamental explanation of unity may be a demand that the phenomenon cannot satisfy. Unity may be genuinely primitive—not because we have not found the explanation but because there is no simpler level to which it reduces. [Correction 2026-12-26: this uses the tenet in one direction. `tenets.md` states the discipline as symmetric ("parsimony cannot decide for or against a framework when the relevant knowledge is incomplete"), so parsimony counts neither against Dainton's primitive nor for it; and there is no "convergence" on primitivism, as the superseded note above records.]
 
 ## Potential Article Angles
 

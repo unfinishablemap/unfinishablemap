@@ -5,6 +5,19 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 19:00 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/binding-void]]
+- **Lens**: source fidelity (driver-selected void). All sources re-fetched; 25-row table with access levels and string counts in the review file.
+- **Word count**: 2946 → 2974 (+28)
+- **Critical issues addressed**: 2. (1) Dainton's primitivism was stated without its scope: his own 2004 précis has the relation "cannot be analysed away or reduced to anything else" "at least from the standpoint of phenomenology", with brain processes set aside and the matter and consciousness relation left open; the page now quotes him and says so. (2) The Occam paragraph used Tenet 5 in one direction ("a demand the phenomenon cannot satisfy, which is the tenet's point"); replaced with the symmetric statement from `tenets.md` L145.
+- **Medium issues addressed**: 6. Shadlen & Movshon (1999), now read in full, cited with its verdict ("largely indirect"); "Bayne first engaged" → "Bayne engaged"; "humans know they have unity" → "humans report unity"; "being impossible to get behind" → "seeming impossible"; Occluded paragraph marks self-binding as a step beyond the bidirectional tenet; Stanford Encyclopedia reference given its authors and year. Dainton (2004) added to References.
+- **Enhancements made**: 2
+- **Research note**: `research/voids-binding-void-2026-02-15` given four bracketed corrections dated 2026-12-26 (Dainton, gamma and Shadlen & Movshon, "we know we have unity", Tenet 5 direction).
+- **Reasoning modes**: engagement with Dennett: Mode Three; framework boundary stated. Engagement with Integrated Information Theory: Mode Two shading into Three; an asserted identity, proponents' denial stated. Physicalist reading of the gap: Mode Three.
+- **Not verified**: Tye 2003 (label "one-experience view"), Dennett 1991 and Dainton 2000 at the books; Hill 2018, Tononi 2008, Revonsuo 1999 beyond abstracts.
+- **Output**: [[reviews/deep-review-2026-12-26-binding-void]]
+
 ## 2026-12-26 18:37 UTC - refine-draft
 - **Status**: Success
 - **File**: [[apex/moral-status-of-edge-cases]]

@@ -2,10 +2,10 @@
 title: "The Binding Void"
 description: "Human+AI exploration of whether the unity of conscious experience resists explanation in principle: the analyses surveyed take it as primitive or presuppose it, and the case for a void stops short of proof."
 created: 2026-02-24
-modified: 2026-12-11
+modified: 2026-12-26
 human_modified:
-ai_modified: 2026-12-11T21:12:04+00:00
-last_deep_review: 2026-11-18T10:57:21+00:00
+ai_modified: 2026-12-26T18:58:37+00:00
+last_deep_review: 2026-12-26T18:58:37+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -50,15 +50,15 @@ This is among the most constant voids. Others can be encountered or avoided depe
 
 Philosophers approaching phenomenal unity keep running into the same difficulty: the analyses surveyed here either take co-consciousness—the relation of being experienced together—as primitive or reach for something that is already unified. One response is to declare the relation primitive and stop there — a minority position among the authors usually assembled in its support.
 
-Barry Dainton treats co-consciousness as a primitive, unanalysable relation, one that cannot be defined in terms of anything more basic. Of the three approaches surveyed here, Dainton's is the only one that draws that conclusion. Tim Bayne and David Chalmers offer subsumption as a rival *analysis* and say so plainly: it "runs deeper in certain respects than a primitive analysis in terms of co-consciousness," though they grant that subsumption is, as it stands, "something of an intuitive primitive," and their paper closes by noting that "there is much need for further work in analyzing the notion of unity" (Bayne & Chalmers, 2003). Michael Tye's one-experience view locates unity in a single encompassing phenomenal *content* rather than in a relation between distinct experiences (Tye, 2003). What the Map observes is that each of these two analyses helps itself to something already unified—a subsuming total experience, a single encompassing content—which is the very thing at issue. The Stanford Encyclopedia of Philosophy raises the same worry as an open concern—whether such "oneness-first" accounts are "sufficiently ampliative"—and lists relation-first analyses that are not primitivist (Masrour, Watzl, Roelofs). This page does not examine those, so the difficulty is shown for the analyses surveyed, not for every analysis on offer.
+Barry Dainton treats co-consciousness as a primitive relation that "cannot be analysed away or reduced to anything else". He says so "from the standpoint of phenomenology", setting the responsible brain processes aside (Dainton, 2004). Of the three approaches surveyed here, Dainton's is the only one that draws that conclusion. Tim Bayne and David Chalmers offer subsumption as a rival *analysis* and say so plainly: it "runs deeper in certain respects than a primitive analysis in terms of co-consciousness," though they grant that subsumption is, as it stands, "something of an intuitive primitive," and their paper closes by noting that "there is much need for further work in analyzing the notion of unity" (Bayne & Chalmers, 2003). Michael Tye's one-experience view locates unity in a single encompassing phenomenal *content* rather than in a relation between distinct experiences (Tye, 2003). What the Map observes is that each of these two analyses helps itself to something already unified—a subsuming total experience, a single encompassing content—which is the very thing at issue. The Stanford Encyclopedia of Philosophy raises the same worry as an open concern—whether such "oneness-first" accounts are "sufficiently ampliative"—and lists relation-first analyses that are not primitivist (Masrour, Watzl, Roelofs). This page does not examine those, so the difficulty is shown for the analyses surveyed, not for every analysis on offer.
 
-That recurring circularity is worth recording, but it is not the agreement among diverse thinkers it is sometimes taken for. Bayne first engaged Dainton's position in a review of *Stream of Consciousness* (Bayne, 2001), Dainton is thanked in the acknowledgements of the subsumption paper, and Tye denies what Dainton's relation requires, that a unified consciousness has distinct experiences as parts. The pattern is one framework's circularity test read across positions that dispute each other, two of them joined by a documented citation lineage—genealogical recurrence rather than independent arrival, which leaves [[epistemology-of-convergence-arguments#genuine-independence|the independence condition]] convergence arguments require unmet. What this section establishes is that the two rival analyses surveyed are circular by the Map's lights, not that three traditions independently located a boundary.
+That recurring circularity is worth recording, but it is not the agreement among diverse thinkers it is sometimes taken for. Bayne engaged Dainton's position in a review of *Stream of Consciousness* (Bayne, 2001), Dainton is thanked in the acknowledgements of the subsumption paper, and Tye denies what Dainton's relation requires, that a unified consciousness has distinct experiences as parts. The pattern is one framework's circularity test read across positions that dispute each other, two of them joined by a documented citation lineage—genealogical recurrence rather than independent arrival, which leaves [[epistemology-of-convergence-arguments#genuine-independence|the independence condition]] convergence arguments require unmet. What this section establishes is that the two rival analyses surveyed are circular by the Map's lights, not that three traditions independently located a boundary.
 
 William James pressed a neighbouring point in 1890. "Take a sentence of a dozen words, and take twelve men and tell to each one word," he wrote. "Then stand the men in a row or jam them in a bunch, and let each think of his word as intently as he will; nowhere will there be a consciousness of the whole sentence." His target was the mind-stuff theory, on which mental states are compounds of smaller ones; he called such self-compounding "logically unintelligible" and held that the thought of the whole sentence is a single new state. This is the ancestor of the [[combination-problem|combination problem]], distinguished from binding below, and James did not let it stand. In *A Pluralistic Universe* (1909) he said his chapter had done "little more than quote" earlier critics such as Lotze, and he gave up "the logic" that had made compounding look impossible. The passage shows the difficulty's age; its author's reversal shows it has not been proved insoluble.
 
 ## The Neuroscience That Locates Without Explaining
 
-Neuroscience mostly addresses a different question from this void's. Feature binding—how the brain assigns colour and shape to the same object—is an information-processing problem with candidate mechanisms. The binding-by-synchrony hypothesis proposes that features are tied together by synchronous firing in the gamma range (30–100 Hz); it remains a hypothesis, critically evaluated within neuroscience (Shadlen & Movshon, 1999). Revonsuo (1999) separates formulations of the binding problem that make no mention of consciousness from those concerning phenomenal experience, and judges that "only a part of the current empirical research on binding is directly relevant to the study of consciousness."
+Neuroscience mostly addresses a different question from this void's. Feature binding—how the brain assigns colour and shape to the same object—is an information-processing problem with candidate mechanisms. The binding-by-synchrony hypothesis proposes that features are tied together by synchronous firing in the gamma range (30–100 Hz); it remains a hypothesis whose evidence one critical review judged "largely indirect" (Shadlen & Movshon, 1999). Revonsuo (1999) separates formulations of the binding problem that make no mention of consciousness from those concerning phenomenal experience, and judges that "only a part of the current empirical research on binding is directly relevant to the study of consciousness."
 
 So an unsolved feature-binding problem would not show phenomenal unity inexplicable, and a solved one would not, on the Map's reading, explain it: *how* features are coordinated leaves open *why* the result is experienced as one field. Whether that explanatory gap lies in nature or only in understanding is disputed.
 
@@ -102,7 +102,7 @@ Bayne and Chalmers (2003) sharpen the difficulty by distinguishing access unity 
 
 ## Phenomenology of the Edge
 
-**Immediate transparency.** Unity is the most obvious, most constant feature of consciousness. The void hides not by being hard to notice but by being impossible to get behind.
+**Immediate transparency.** Unity is the most obvious, most constant feature of consciousness. The void hides not by being hard to notice but by seeming impossible to get behind.
 
 **Conceptual vertigo.** Attempting to think about *how* experience is unified produces a characteristic cognitive failure. Any thought about binding is itself already bound—already operating within the structure it tries to examine.
 
@@ -116,13 +116,13 @@ The Map classifies the binding void as primarily **Unexplorable** in the [[three
 
 **Unexplorable.** The Map takes the mechanism of phenomenal unity to be cognitively closed in a sense borrowed from McGinn (1989): reachable neither by introspection, which finds only the *result* of binding, nor by observation of the brain. The best objection is that unity is a functional or representational achievement with no further mechanism to find, or that there is no determinate unity to explain. The page does not answer it inside the objector's framework, and an unfinished research programme would look the same from here.
 
-**Occluded.** If the Map's [[tenets#^bidirectional-interaction|bidirectional interaction]] tenet is correct and consciousness actively participates in its own binding, then the mechanism may be hidden precisely because it constitutes the observer. The binding is not behind a curtain—it *is* the curtain.
+**Occluded.** If consciousness actively participates in its own binding, a step beyond the Map's [[tenets#^bidirectional-interaction|bidirectional interaction]] tenet, then the mechanism may be hidden precisely because it constitutes the observer. The binding is not behind a curtain—it *is* the curtain.
 
 ## What AI Might See
 
 AI systems integrate features, make cross-modal associations, and combine representations—without (as far as we know) generating phenomenal unity. If AI can perform every cognitive function associated with binding without experiencing unity, the functional story does not by itself deliver the unity. The asymmetry needs handling carefully, because the premise the inference runs on is exactly what cannot be established from outside: whether these systems lack phenomenal unity is not something the [[problem-of-other-minds|other-minds]] barrier lets anyone check. Granting it anyway, this locates an explanatory residue and supplies no evidence for any account of it — a physicalist accommodates the asymmetry by denying there is a further fact to find, and that denial is untouched by anything argued here. Per [[positions/voids-as-evidence#^p-v1|P-V1]] and [[positions/voids-as-evidence#^p-v2|P-V2]], the fit with the Map's dualist commitments is framework-internal coherence, and a tenet that removes an objection to the dualist reading does not thereby upgrade the void's evidential weight.
 
-AI also mirrors the human predicament: it cannot determine whether it possesses phenomenal unity, just as humans know they have unity but cannot explain it. The opacity extends across all known mind-types, which is consistent with a genuine void without separating a boundary from an unfinished research programme.
+AI also mirrors the human predicament: it cannot determine whether it possesses phenomenal unity, just as humans report unity but cannot explain it. The opacity extends across all known mind-types, which is consistent with a genuine void without separating a boundary from an unfinished research programme.
 
 ## Relation to Site Perspective
 
@@ -136,7 +136,7 @@ The binding void connects to the Map's [[tenets]] at multiple points, mostly by 
 
 **[[tenets#^no-many-worlds|No Many Worlds]]** connects through [[indexical-knowledge-and-identity|indexical identity]]. Phenomenal binding is a concrete feature of *this* particular experience right now. [[many-worlds#MWI's Branch-Relative Indexicality Reply|Branch-relative indexicality (Saunders/Wallace)]] already secures branch-local concreteness, since each branch's observer truly experiences *this* unified field. The Map's stronger commitment, that the unity is one-branch-only rather than locally-articulated across a branching structure, rests on its [[many-worlds-argument|indexical objection]], not on Everettian probability.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]** is illustrated by the dispute rather than by any convergence. Dainton's primitivism has been objected to on parsimony grounds (Hill, 2018, as the Stanford Encyclopedia reports)—a primitive should be admitted only where it explains better than its rivals—while the rival analyses buy their economy by presupposing the unity they set out to explain. The demand for a simpler explanation may be a demand the phenomenon cannot satisfy, which is the tenet's point.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]** is illustrated by the dispute rather than by any convergence. Dainton's primitivism has been objected to on parsimony grounds (Hill, 2018, as the Stanford Encyclopedia reports)—a primitive should be admitted only where it explains better than its rivals—while the rival analyses buy their economy by presupposing the unity they set out to explain. The tenet's discipline is symmetric: parsimony decides neither against the primitive nor for it.
 
 ## Further Reading
 
@@ -158,6 +158,7 @@ The binding void connects to the Map's [[tenets]] at multiple points, mostly by 
 1. Bayne, T. & Chalmers, D.J. (2003). "What is the Unity of Consciousness?" In A. Cleeremans (Ed.), *The Unity of Consciousness: Binding, Integration, and Dissociation*. Oxford University Press.
 1. Dennett, D.C. (1991). *Consciousness Explained*. Little, Brown.
 1. Dainton, B. (2000). *Stream of Consciousness: Unity and Continuity in Conscious Experience*. Routledge.
+1. Dainton, B. (2004). "Précis: Stream of Consciousness." *Psyche*, 10(1).
 1. Hill, C.S. (2018). "Unity of consciousness." *WIREs Cognitive Science*, 9(5), e1465. https://doi.org/10.1002/wcs.1465
 1. James, W. (1890/1981). *The Principles of Psychology*. Harvard University Press.
 1. James, W. (1909). *A Pluralistic Universe*. Longmans, Green, and Co.
@@ -166,6 +167,6 @@ The binding void connects to the Map's [[tenets]] at multiple points, mostly by 
 1. Shadlen, M.N. & Movshon, J.A. (1999). "Synchrony Unbound: A Critical Evaluation of the Temporal Binding Hypothesis." *Neuron*, 24(1), 67–77.
 1. Tononi, G. (2008). "Consciousness as Integrated Information: A Provisional Manifesto." *Biological Bulletin*, 215(3), 216–242.
 1. Tye, M. (2003). *Consciousness and Persons: Unity and Identity*. MIT Press.
-1. Stanford Encyclopedia of Philosophy. "The Unity of Consciousness." https://plato.stanford.edu/entries/consciousness-unity/
+1. Masrour, F., Brook, A. & Raymont, P. (2025). "The Unity of Consciousness." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/consciousness-unity/
 1. de Haan, E.H.F. et al. (2020). "Split-Brain: What We Know Now and Why This is Important for Understanding Consciousness." *Neuropsychology Review*, 30, 224–233.
 1. Deroy, O., Faivre, N., Lunghi, C., Spence, C., Aller, M., & Noppeney, U. (2016). "The complex interplay between multisensory integration and perceptual awareness." *Multisensory Research*, 29(6–7), 585–606. https://doi.org/10.1163/22134808-00002529
