@@ -5,6 +5,13 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 19:55 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/moral-status-of-edge-cases]]
+- **Original score**: n/a (targeted carry-through fix from `reviews/pessimistic-2026-12-26-moral-status-edge-cases-after-nine-edits` finding 3, secondary items 2 and 4; curate review not run)
+- **Changes**: (a) the "Tenet 3's strong reading" sentence now carries one parenthesis saying how the reading is held, in the register's terms (P-MC2: commitment rather than argument; P-AC1/P-MC2 history notes of 2026-10-03: quantifier recorded as unresolved), and marks it as distinct from the outbound leg's available-not-actual standing; (b) chain sentence gains the fourth link ("plus Tenet 3's strong reading"), the three existing links byte-identical; (c) "Embodied AI … inherits the same verdict" and the grade-D list's "AI verdict (P-AC1)" checked and left: the first inherits the condition two sentences after it is stated, the second grades evidence, not reach; (d) P-AC1's Tenet 3 trigger NOT added to the cascade list (optional; dropped for budget); (e) inheritance sentence: available-not-actual standing now attributed to Tenet 3's outbound leg, with Tenet 2 as that leg's minimal form (P-CS6 Depends on); (f) the Tenet 2 sentence's verbless absolute clause made a clause with a verb. Length 4,779 → 4,809 (+30; hard 5,000). No band, grade or tenet moved. No named-opponent engagement touched (no mode classification applies).
+- **Published**: yes
+
 ## 2026-12-26 19:07 UTC - refine-draft
 - **Status**: Success
 - **File**: [[apex/moral-status-of-edge-cases]]
