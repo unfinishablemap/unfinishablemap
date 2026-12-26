@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-26T08:37:53+00:00'
+ai_modified: '2026-12-26T08:41:14+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 “I am unable to multiply one man’s suffering by a hundred million,” said Albert Szent-Györgyi. A finding that we damp feeling for groups when expecting a request for money did not replicate in a 2022 study of 1,177. C. S. Lewis: “no one suffers” the sum.
 
 **Type**: insight  
+**Tweet**: https://x.com/unfinishablemap/status/2136744116184596816  
 **Link**: [numbing-void](/voids/numbing-void/)
 
 ---
