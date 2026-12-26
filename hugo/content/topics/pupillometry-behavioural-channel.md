@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-16
-ai_modified: 2026-12-25 15:10:14+00:00
+ai_modified: 2026-12-26 20:22:35+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
@@ -10,7 +10,7 @@ concepts:
 - '[[metacognition]]'
 - '[[evidential-status-discipline]]'
 created: 2026-05-16
-date: &id001 2026-12-25
+date: &id001 2026-12-26
 description: Human+AI exploration of how pupil-dilation measurements expose the channel-level
   dissociation between verbal report and bodily signal in choice-blindness and adjacent
   paradigms.
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-19 20:17:00+00:00
-lastmod: 2026-12-25 15:10:14+00:00
+lastmod: 2026-12-26 20:22:35+00:00
 modified: *id001
 related_articles:
 - '[[voids/confabulation-void]]'
@@ -62,7 +62,7 @@ The canonical channel-dissociation paradigm is Johansson and Hall's *choice blin
 
 The pupillometric extension is the methodologically critical move, and the evidence for it is recent. Two research groups have recorded pupil size through the swap in computerised versions of the paradigm. Pärnamets and colleagues (2023), in a preprint whose authors include Johansson and Hall, found larger pupil responses and longer response times on manipulated trials that participants accepted as their own than on control trials. Grassi and colleagues (2025) found pupil dilation on manipulated trials whether or not the swap was reported; in their first experiment pupil size sorted single trials into manipulated and control above chance (65.5% accuracy) but did not predict which swaps would be reported at the time. The body registers the swap; the verbal channel does not say so.
 
-What the pupil signal shows is narrower than it first appears. It rules out the simplest deflation, that the swap left no trace in the participant at all, but it does not say what the trace is, and the two groups read it in opposite ways. Pärnamets and colleagues take the dilation on accepted trials to reflect effortful rationalisation, and argue that their data rule out the idea that participants were aware of the manipulation but failed to report it. Grassi and colleagues take it to reflect surprise at a noticed mismatch: nearly all their participants said afterwards that they had noticed manipulations, many had remarked on them during the session, and the authors conclude that their results suggest a hesitance to report rather than a failure of detection, with participants "less introspectively blind than originally portrayed." A third reading — that the mismatch was registered by processing whose output never reached awareness — is the one the Map's introspection-architecture cluster finds most congenial, and it is consistent with Rebouillat and colleagues' (2021) finding that internal decision variables continue to be monitored during choice-blindness episodes. The pupillary data do not select it over the other two. What survives every reading is the channel-level point: the verbal and pupillary channels respond to different things and can come apart on the same trial.
+What the pupil signal shows is narrower than it first appears. It rules out the simplest deflation, that the swap left no trace in the participant at all, but it does not say what the trace is, and the two groups read it in opposite ways. Pärnamets and colleagues take the dilation on accepted trials to reflect effortful rationalisation, and argue that their data rule out the idea that participants were aware of the manipulation but failed to report it. Grassi and colleagues take it to reflect surprise at a noticed mismatch: nearly all their participants said afterwards that they had noticed manipulations, many had remarked on them during the session, and the authors conclude that their results suggest a hesitance to report rather than a failure of detection, with participants "less introspectively blind than originally portrayed." A third reading — that the mismatch was registered by processing whose output never reached awareness — is the one the Map's introspection-architecture cluster finds most congenial, and it is consistent with Rebouillat and colleagues' (2021) finding that internal decision variables continue to be monitored in a task modelled on choice blindness. The pupillary data do not select it over the other two. What survives every reading is the channel-level point: the verbal and pupillary channels respond to different things and can come apart on the same trial.
 
 The evidence base is small and should be read as such. Both studies are computerised rather than the original sleight-of-hand protocol; one remains a preprint; and in Grassi and colleagues' first experiment the swaps never reported at all (sixteen trials) produced only a numerical, non-significant pupil increase. The same study found choice blindness itself strongly modulated by design details: coloured photographs with distinct content almost abolished it. What the record supports is a cautious claim: pupillary dilation is a partial and probabilistic signal, not a trial-level lie-detector — it separates manipulated from control trials in aggregate and modestly at the single trial, and does not tell which swaps will be reported.
 
@@ -70,7 +70,7 @@ The evidence base is small and should be read as such. Both studies are computer
 
 Treating pupillometry as a channel rather than a measurement of introspective accuracy clarifies what the literature actually shows. Three patterns recur:
 
-**Pupil registers, verbal does not.** Unreported choice-blindness swaps, emotional expressions shown to the blind hemifield of [cortically blind patients](/concepts/blindsight/) (Tamietto et al. 2009), and auditory deviants presented while attention is directed elsewhere (Liao et al. 2016) all produce pupillary dilation. The pupil registers events whether or not they enter the verbal report — though, as the choice-blindness case shows, whether such events were unavailable to report or merely unreported is a separate question.
+**Pupil registers, verbal does not.** Choice-blindness swaps unreported at the time (non-significantly for those never reported at all), emotional expressions shown to the blind hemifield of [cortically blind patients](/concepts/blindsight/) (Tamietto et al. 2009), and auditory deviants presented while attention is directed elsewhere (Liao et al. 2016) all produce pupillary dilation. The pupil registers events whether or not they enter the verbal report — though, as the choice-blindness case shows, whether such events were unavailable to report or merely unreported is a separate question.
 
 **Verbal confidence, bodily cost.** In a brain-computer-interface task modelled on choice blindness, failed introspective reports carried *higher* confidence than genuine ones after deceptive feedback about what participants had attended to, and only then (Rebouillat et al. 2021). In a different task, the face-choice paradigm itself, Pärnamets and colleagues found larger pupil responses and longer response times on accepted manipulations than on control trials, which they tentatively read as effortful rationalisation. The two findings come from different tasks, so the pairing is the Map's: the verbal channel can present an account as settled while the bodily channel registers the work of producing it.
 
@@ -110,16 +110,16 @@ The article's case rests on the verbal-channel/bodily-channel dissociation being
 
 ## Further Reading
 
-- [confabulation-void](/voids/confabulation-void/) — the structural opacity of which channel-dissociation is the demonstration
-- [source-attribution-void](/voids/source-attribution-void/) — the origin-tag failure the pupil sometimes flags without verbal registration
-- [noetic-feelings-void](/voids/noetic-feelings-void/) — the felt-rightness signal whose anti-correlation with accuracy the pupillary channel can sometimes index
-- [narrative-void](/voids/narrative-void/) — the storytelling operation the verbal channel runs without bodily-channel confirmation
+- [confabulation-void](/voids/confabulation-void/) — this dissociation is among the evidence on whether its limit is structural
+- [source-attribution-void](/voids/source-attribution-void/) — its choice-blindness case carries both rival readings of the pupil signal
+- [noetic-feelings-void](/voids/noetic-feelings-void/) — the felt-rightness signal, whose inversion after deceptive feedback was found in a different task
+- [narrative-void](/voids/narrative-void/) — the storytelling operation, its choice-blindness evidence contested by the two readings
 - [microphenomenological-interview-method](/topics/microphenomenological-interview-method/) — the verbal-channel discipline that pairs naturally with bodily-channel instrumentation
 - [introspection-architecture-independence-scoring](/topics/introspection-architecture-independence-scoring/) — the methodological exhibit scoring the introspection-architecture cluster against the four criteria
 - [authorship-of-action-divergence](/topics/authorship-of-action-divergence/) — the choice-blindness paradigm as the layer where authorship-tracking fails unnoticed; reads Grassi et al.'s pupil result at the same contested register
 - [heterophenomenology](/concepts/heterophenomenology/) — the third-person methodological tradition that ingests pupillary data on neutral terms
 - [introspection](/concepts/introspection/) — the broader treatment of first-person methods and their contested status
-- [the-second-person-evidential-channel](/topics/the-second-person-evidential-channel/) — the sibling "evidence beyond first-person report" channel; both turn on a contingency signal registered outside verbal report and read channel-level dissociation as structural rather than as global unreliability
+- [the-second-person-evidential-channel](/topics/the-second-person-evidential-channel/) — the sibling "evidence beyond first-person report" channel; both read channel-level dissociation as structural rather than as global unreliability
 - [phenomenal-authority-and-first-person-evidence](/topics/phenomenal-authority-and-first-person-evidence/) — the first-person channel this bodily channel complements, completing the first/second/third-person evidential triangle
 
 ## References

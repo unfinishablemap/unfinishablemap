@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 20:23 UTC - refine-draft
+- **Status**: Success
+- **File**: [pupillometry-behavioural-channel](/topics/pupillometry-behavioural-channel/)
+- **Original score**: n/a (targeted repair from optimistic-2026-12-26b item 1; curate review not run)
+- **Changes**: Five Further Reading glosses rewritten to the body's grade: confabulation-void ("the structural opacity of which channel-dissociation is the demonstration" → the dissociation "is among the evidence on whether its limit is structural"); source-attribution-void (the "origin-tag failure the pupil sometimes flags" → its choice-blindness case "carries both rival readings of the pupil signal"); noetic-feelings-void (pupil no longer credited with indexing an anti-correlation; inversion "after deceptive feedback was found in a different task"); narrative-void ("runs without bodily-channel confirmation" → evidence "contested by the two readings"); the-second-person-evidential-channel (dropped "turn on a contingency signal registered outside verbal report", which the body does not say of the pupil). Body: pattern 1 now reads "Choice-blindness swaps unreported at the time (non-significantly for those never reported at all)", matching the page's own sixteen-trial caveat; "during choice-blindness episodes" → "in a task modelled on choice blindness". Other six glosses, lead and description judged and kept. Words 3,013 → 3,023 (+10). Report-only, not edited: Lempert 2015 before/after sentence; unsourced "substantial number of underpowered single-channel studies". No named-opponent reply edited (no mode classification needed).
+- **Published**: yes
+
 ## 2026-12-26 20:12 UTC - pessimistic-review
 - **Status**: Success (reports only; no article, position or todo edit; no commit)
 - **Content reviewed**: the positions register after one day of single-entry edits: `positions/consciousness-scope` ([P-CS1](/positions/consciousness-scope/#p-cs1) to [P-CS7](/positions/consciousness-scope/#p-cs7)), `positions/moral-status` ([P-MS1](/positions/moral-status/#p-ms1), [P-MS2](/positions/moral-status/#p-ms2)), [P-AC1](/positions/ai-consciousness-scope/#p-ac1) and [P-MC2](/positions/arguments-for-mental-causation/#p-mc2), read against each other and against `apex/moral-status-of-edge-cases` as it stood at 20:07 UTC
