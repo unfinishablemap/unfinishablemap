@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T11:11:13+00:00
+ai_modified: 2026-12-26T11:23:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-26 11:23 UTC - positions-evolve
+- **Status**: Success
+- **Operation**: update [[consciousness-scope|P-CS2]] (band list and one dated note; credence moderate and external-evidence grade B unchanged; nothing retired)
+- **Change**: the *realistic but contested possibility* band now reads "fish, reptiles, amphibians, cephalopods, decapods, and some arthropods"; a dated `Updated 2026-12-26` note records the placement, that no ordering among the three is asserted, the grounding (New York Declaration vertebrate clause, re-opened today; Birch 2024 §12.1 as cited in [[research/reptile-and-amphibian-consciousness-2026-12-22]]; [[topics/fish-sentience-and-the-teleost-pain-debate]]), that no tenet support is claimed, and a shift condition (the placement falls if the midbrain-centred theories on which Birch mainly rests reptile and fish candidature prove untenable). `Last reviewed` 2026-06-22 → 2026-12-26.
+- **Schema**: `positions/positions.md` has no per-clade calibration field; the calibration line is position-level. Clade placement lives in the Asserts band list, which already grades by clade, so no per-clade grade was written.
+- **Apex mirror**: [[apex/moral-status-of-edge-cases]] L105 band list brought to match (+3 words, nothing else in the sentence changed). Implication 4's parenthesis left byte-identical: it offers the bands as examples of "where markers converge", which the research note does not support for amphibians.
+- **Length**: `positions/consciousness-scope` 4,463 → 4,533 (+70; nominal hard 2,500, already over, open operator question); `apex/moral-status-of-edge-cases` 4,551 → 4,554 (+3; hard 5,000)
+- **Owned loci untouched**: P-CS3, P-CS5, and P-CS2's "markers raise probability…" clause and grade-B gloss
+- **Cascade**: none; no band, status or dependency moved. `topics/animal-consciousness` L68 still lists fish but not reptiles or amphibians (research note Part B, net-zero edit drafted there)
 
 ## 2026-12-26 11:11 UTC - pessimistic-review
 - **Status**: Success

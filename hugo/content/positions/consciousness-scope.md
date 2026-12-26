@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-22
-ai_modified: 2026-12-26 06:10:34+00:00
+ai_modified: 2026-12-26 11:22:59+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: Andy Southgate
 concepts:
@@ -20,7 +20,7 @@ description: 'The Map''s positions on where consciousness reaches in biological 
 draft: false
 human_modified: null
 last_curated: 2026-06-22
-lastmod: 2026-12-26 06:10:34+00:00
+lastmod: 2026-12-26 11:22:59+00:00
 modified: *id001
 related_articles:
 - '[[positions]]'
@@ -68,11 +68,12 @@ The organising idea is the **minimal-dualism spine**. The Map's [tenet-dependenc
 
 - **Status**: live <span id="p-cs2"></span>
 - **Calibration** ([multi-axis](/positions/methodology-and-calibration/#calibration-schema)): credence moderate · external-evidence grade B (independent behavioural/anatomical marker science — Andrews, Birch & Sebo 2025 — read as correlate-identification) · structural centrality moderate · model maturity developed · empirical discriminability indirect · framework-internal only: no
-- **Asserts**: The Map holds that consciousness is a realistic, evidentially-supported attribution across a graded range of non-human animals, with the strength of the attribution set by *convergence across behavioural and anatomical markers* rather than by any single capacity — and in particular not gated by language. The case is held *strong* for mammals and birds, a *realistic but contested possibility* for cephalopods, decapods, and some arthropods, and *weak and speculative* for boundary organisms (nematodes, Hydra, slime molds — routed to [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/)). The grading is the position; the Map asserts no determinate cut-off. The marker method (Andrews, Birch & Sebo 2025) is read as *correlate-identification*, consistent with Dualism's commitment that no third-person feature *constitutes* consciousness, so markers raise probability without delivering certainty, and the standing agnostic challenge (a methodologically strong framework still does not settle species-level verdicts) is retained. The instructive negative case is the LLM: linguistic fluency is a strong marker in humans because it correlates with consciousness-relevant capacities, but in LLMs it appears decoupled — which is *why* language cannot be the gate, and why behavioural sophistication transfers no verdict on its own (cross-links to [P-AC1](/positions/ai-consciousness-scope/#p-ac1)). Moderate, not high: the markers are correlates by the Map's own lights, and verifying experience from outside meets the same first-person opacity that limits all behavioural inference.
+- **Asserts**: The Map holds that consciousness is a realistic, evidentially-supported attribution across a graded range of non-human animals, with the strength of the attribution set by *convergence across behavioural and anatomical markers* rather than by any single capacity — and in particular not gated by language. The case is held *strong* for mammals and birds, a *realistic but contested possibility* for fish, reptiles, amphibians, cephalopods, decapods, and some arthropods, and *weak and speculative* for boundary organisms (nematodes, Hydra, slime molds — routed to [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/)). The grading is the position; the Map asserts no determinate cut-off. The marker method (Andrews, Birch & Sebo 2025) is read as *correlate-identification*, consistent with Dualism's commitment that no third-person feature *constitutes* consciousness, so markers raise probability without delivering certainty, and the standing agnostic challenge (a methodologically strong framework still does not settle species-level verdicts) is retained. The instructive negative case is the LLM: linguistic fluency is a strong marker in humans because it correlates with consciousness-relevant capacities, but in LLMs it appears decoupled — which is *why* language cannot be the gate, and why behavioural sophistication transfers no verdict on its own (cross-links to [P-AC1](/positions/ai-consciousness-scope/#p-ac1)). Moderate, not high: the markers are correlates by the Map's own lights, and verifying experience from outside meets the same first-person opacity that limits all behavioural inference.
 - **Depends on**: [P-CS1](/positions/consciousness-scope/#p-cs1) (the substrate-permissive spine); Tenet 1 (markers identify correlates, not constituents); Tenet 5 ([Occam's Razor Has Limits](/tenets/#occams-limits)) — context-dependent marker grading; [minimal-consciousness](/concepts/minimal-consciousness/); [evidential-status-discipline](/project/evidential-status-discipline/); the marker method and UAL framework as correlate-identification, not emergence verdicts
 - **Argued in**: [animal-consciousness](/topics/animal-consciousness/), [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/), [birch-edge-of-sentience-and-the-five-tier-scale](/topics/birch-edge-of-sentience-and-the-five-tier-scale/)
 - **Would shift if**: a marker were shown to *constitute* rather than correlate with consciousness (which would let third-person evidence deliver verdicts and could raise this toward high for the well-attested clades); or convergent markers in a clade currently rated speculative were established, moving that clade up the gradient; or the marker-to-consciousness inference were shown to be systematically confounded across taxa (which would lower this and widen the agnostic challenge).
-- **Last reviewed**: 2026-06-22
+- **Last reviewed**: 2026-12-26
+- **Updated 2026-12-26**: fish, reptiles and amphibians join the middle band, with no ordering among them, on the New York Declaration ("all vertebrates (including reptiles, amphibians, and fishes)"), Birch (2024, §12.1) and [fish-sentience-and-the-teleost-pain-debate](/topics/fish-sentience-and-the-teleost-pain-debate/). Credence and grade unchanged; no marker here discriminates interface from production, so no tenet support is claimed. Would fall if the midbrain-centred theories on which Birch mainly rests reptile and fish candidature proved untenable.
 
 ## P-CS3: Infant and developmental consciousness emerges early, on marker grounds
 
