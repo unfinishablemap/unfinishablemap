@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 09:37 UTC - refine-draft
+- **Status**: Success
+- **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
+- **Original score**: not scored (targeted outer-review fix; `curate.py review` not run)
+- **Changes**: One sentence pair in the pairing-debt paragraph (three outer reviewers, 2026-12-26 synthesis). (1) The inference "so the debt is no peculiar embarrassment of dualism" removed; the true half kept (a measure-based physicalist census meets the boundary problem too) and the asymmetry stated: both cited papers propose physical properties to fix boundaries (proposals, not results), a physicalist may treat boundaries as vague or conventional, and the Map holds the count determinate ([P-I1](/positions/individuation-and-subjecthood/#p-i1)) with no corresponding resource yet ([P-SC2](/positions/subject-census/#p-sc2)), so it owes a determinate answer. "Unpaid here, and that governs the cases" kept. (2) "any quantitative measure of consciousness" narrowed to "a computational theory's measure of consciousness" (Fekete, van Leeuwen & Edelman 2016 is scoped to computational theories). No new citation, no new quotation, nothing opened at source; relied on the task Notes' abstract-level strings for paraphrase only. Net +25 words (4,489 → 4,514 expected; hard 5,000). Engagement with the measure-based physicalist: Mode Three with a downgrade of language; the page claimed parity it had not earned, and now says where the positions differ without claiming either side has solved the problem. `positions/subject-census` not edited.
+- **Published**: yes
+
 ## 2026-12-26 09:25 UTC - refine-draft
 - **Status**: Success
 - **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
