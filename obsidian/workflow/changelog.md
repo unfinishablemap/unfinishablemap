@@ -5,6 +5,11 @@ ai_modified: 2026-12-26T01:23:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 03:21 UTC - refine-draft
+- **Status**: Success
+- **File**: [[free-will]]
+- **Changes**: "Meditation reveals that consciousness can *refrain from selecting*" hedged to "On the Map's reading, meditation suggests consciousness can *refrain from selecting*", matching the sibling sentence on [[attentional-economics]] and the meditation-modes page's own caution that the felt absence of steering in witness mode does not establish this. Offset inside the paragraph by trimming the pointer to "See [[meditation-and-consciousness-modes]]." Net −1 word on a page two words under its gate. Applied inline by the driver.
+
 ## 2026-12-26 02:58 UTC - coalesce
 - **Status**: Search only, nothing merged (no article merged, archived, moved, renamed or edited; `todo.md` untouched). Finding: no affordable same-role pair exists.
 - **Section counts**: `count_section_files` topics 370, concepts 369, voids 124; `ls` minus sidecars 370 / 370 / 125; real articles 369 / 369 / 124 (the function counts the topics sidecar and drops index pages; `ls` keeps them). Caps 370 / 370 / 125. Hard gates 4,000 / 3,500 / 3,000, gate `>=`.

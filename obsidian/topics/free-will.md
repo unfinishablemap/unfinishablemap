@@ -2,9 +2,9 @@
 title: "Free Will and Determinism"
 description: "Can we genuinely author our choices? The Map defends agent-causal libertarian free will, starting from what any account must explain—the felt difference between choosing and merely observing."
 created: 2026-01-08
-modified: 2026-12-20
+modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-12-20T15:12:38+00:00
+ai_modified: 2026-12-26T03:21:49+00:00
 last_deep_review: 2026-07-11T04:20:00+00:00
 draft: false
 topics:
@@ -51,7 +51,7 @@ related_articles:
   - "[[non-temporal-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-01-08
 last_curated: null
 coalesced_from:
@@ -150,7 +150,7 @@ The [[mental-effort|phenomenology of effort]] supports this picture—the felt c
 
 ## The Capacity to Suspend Selection
 
-Meditation reveals that consciousness can *refrain from selecting*. The agent can select among options, refrain from selecting (witness mode), or choose which mode to operate in (meta-level agency). A passive recipient of random events couldn't choose to be passive. See [[meditation-and-consciousness-modes]] for detailed analysis.
+On the Map's reading, meditation suggests consciousness can *refrain from selecting*. The agent can select among options, refrain from selecting (witness mode), or choose which mode to operate in (meta-level agency). A passive recipient of random events couldn't choose to be passive. See [[meditation-and-consciousness-modes]].
 
 ## Motor Selection
 

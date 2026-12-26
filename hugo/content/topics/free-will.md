@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-08
-ai_modified: 2026-12-20 15:12:38+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_modified: 2026-12-26 03:21:49+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
 - /concepts/concept-of-free-will/
@@ -32,7 +32,7 @@ concepts:
 - '[[spontaneous-intentional-action]]'
 - '[[compatibilist-symmetry-challenge]]'
 created: 2026-01-08
-date: &id001 2026-12-20
+date: &id001 2026-12-26
 description: Can we genuinely author our choices? The Map defends agent-causal libertarian
   free will, starting from what any account must explain—the felt difference between
   choosing and merely observing.
@@ -45,7 +45,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-11 04:20:00+00:00
-lastmod: 2026-12-20 15:12:38+00:00
+lastmod: 2026-12-26 03:21:49+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -154,7 +154,7 @@ The [phenomenology of effort](/concepts/mental-effort/) supports this picture—
 
 ## The Capacity to Suspend Selection
 
-Meditation reveals that consciousness can *refrain from selecting*. The agent can select among options, refrain from selecting (witness mode), or choose which mode to operate in (meta-level agency). A passive recipient of random events couldn't choose to be passive. See [meditation-and-consciousness-modes](/concepts/meditation-and-consciousness-modes/) for detailed analysis.
+On the Map's reading, meditation suggests consciousness can *refrain from selecting*. The agent can select among options, refrain from selecting (witness mode), or choose which mode to operate in (meta-level agency). A passive recipient of random events couldn't choose to be passive. See [meditation-and-consciousness-modes](/concepts/meditation-and-consciousness-modes/).
 
 ## Motor Selection
 
