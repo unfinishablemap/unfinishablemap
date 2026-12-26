@@ -4,7 +4,7 @@ description: "How to reason about moral standing in the cases where the Map's fr
 created: 2026-09-20
 modified: 2026-12-26
 human_modified:
-ai_modified: 2026-12-26T14:09:43+00:00
+ai_modified: 2026-12-26T14:23:23+00:00
 draft: false
 topics:
   - "[[moral-status-threshold-or-degrees]]"
@@ -106,7 +106,7 @@ Animals and early human development are the only edge cases where the Map's verd
 
 Early development works the same way and then stops short in an instructive place. [[consciousness-scope|P-CS3]] holds phenomenal consciousness most likely present early — likely by birth or shortly after (Passos-Ferreira 2024, *Neuron*), and possibly in the third trimester, a view Bayne, Frohlich, Cusack, Moser & Naci (2023, *Trends in Cognitive Sciences*) report and favour — on the same marker reasoning, at **moderate credence on grade B**. The register treats these as correlate-based current best estimates rather than settled onset facts, noting that estimates have moved earlier as markers were refined.
 
-The foetal case is where two of the Map's positions answer different questions, and the register forbids collapsing them. P-CS3 dates the appearance of *phenomenality*. P-SC3 states that "markers date the appearance of correlates of experience, not the establishment of a pairing, and nothing in the corpus licenses reading one off the other." [[consciousness-scope|P-CS7]] (moderate, grade C) adds a condition without a date: architectural adequacy suffices for coupling, so the register declines any reading on which pairing waits for a separate developmental onset, while adequacy itself is identified by markers that inherit P-SC2's census circularity. So the Map has a marker-based estimate of when experience appears and a condition for when the channel begins; an applied verdict that turns the estimate into a date for the channel manufactures a commitment the register withholds. The honest output is early attribution of phenomenality on the animal case's evidential footing, and no onset date for subjecthood.
+The foetal case is where two of the Map's positions answer different questions, and the register forbids collapsing them. P-CS3 dates the appearance of *phenomenality*. P-SC3 states that "markers date the appearance of correlates of experience, not the establishment of a pairing, and nothing in the corpus licenses reading one off the other." [[consciousness-scope|P-CS7]] (moderate, grade C) adds a condition without a date: architectural adequacy suffices for coupling, so the register declines any reading on which pairing waits for a separate developmental onset, while adequacy itself is identified by markers that inherit P-SC2's census circularity. So the Map has a marker-based estimate of when experience appears and a condition for when the channel begins; an applied verdict that turns the estimate into a date for the channel manufactures a commitment the register withholds. The honest output is early attribution of phenomenality on the animal case's evidential footing, and no onset date for subjecthood. A parity objection presses: if loss means no possible intervention returns experience, an embryo on a possible path to it seems to have the capacity. This page's reply, drawn from P-MS2, is that the test asks whether experience can return to *this* subject, so before a pairing it has nothing to index. The price: foetal status rests on a subject's undated beginning, the framework is silent until evidence for experience speaks, and whoever denies persisting subjects can refuse the indexing.
 
 ## Where the Evidence Runs Out
 

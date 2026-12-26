@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26 14:10:11+00:00
+ai_modified: 2026-12-26 14:23:23+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-26'
-lastmod: 2026-12-26 14:10:11+00:00
+lastmod: 2026-12-26 14:23:23+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-26 14:23 UTC - refine-draft
+- **Status**: Success (one site; no commit; todo.md untouched; positions files not edited)
+- **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
+- **Original score**: n/a (targeted repair from `reviews/outer-review-2026-12-26-claude-fable-5-2.md` §2.2 item 3, §3 "Foetal status", §4 fix 9; `curate.py review` not run)
+- **Objection answered**: the page reads loss of the capacity modally (no nomologically possible intervention would return valenced experience) and possession as a standing capacity; by parity an embryo with a nomologically possible developmental path to experience would seem to possess it. Order-independent check before editing: "potential" 0, "embryo" 0 in the apex.
+- **Route taken: A** (the subject-indexed reply, with its cost). Register sentences that decided it: [P-MS2](/positions/moral-status/#p-ms2) *Asserts*, "*Irreversible* is read modally and indexed to the subject, not clinically: the capacity is gone when no nomologically possible intervention would return valenced experience to *this* subject, the bearer [P-MS1](/positions/moral-status/#p-ms1) names — a rebuilt substrate with a fresh pairing returns nothing to it"; [P-MS1](/positions/moral-status/#p-ms1) *Asserts*, the interval verdicts "rest on what the derivation does not: the subject [P-SC3](/positions/subject-census/#p-sc3) holds present across an interruption of the interface"; [P-SC3](/positions/subject-census/#p-sc3) *Asserts*, "The Map has no account of *when a channel begins or ends*"; and the [P-MS2](/positions/moral-status/#p-ms2) calibration note of 2026-09-16, which records that "the subject-indexing is what keeps the modal reading from triviality" and that organismic continuity is refused as ground ("evidence about the pairing rather than its ground"). The register applies the indexed test to loss only and nowhere to onset, so the article marks the reply as this page's inference ("drawn from [P-MS2](/positions/moral-status/#p-ms2)") and does not present it as a registered position.
+- **Changes**: three sentences appended to the foetal paragraph after "…and no onset date for subjecthood." (that sentence byte-identical): the objection; the reply (the test asks whether experience can return to *this* subject, so before a pairing it has nothing to index); the cost (foetal status rests on a subject's undated beginning, the framework is silent until evidence for experience speaks, and whoever denies persisting subjects can refuse the indexing). No status or permissibility verdict on the foetus is added.
+- **Engagement classification**: objection from the reviewer (no named opponent in the article). In-framework reply available from the framework's own indexing, then boundary-marking for the residue: the indexing is the Map's premise and an opponent who denies persisting subjects need not grant it. Mixed (in-framework reply, then framework-boundary).
+- **Not done, reported**: Gemini carry (i), that the "no procedure" concession follows from the modal reading, not added (the page's "The Map therefore holds that there is a real boundary and that it cannot say where it is" already derives it from the undated crossing; a sharper clause is a follow-up). Gemini carry (ii), Birch's foetal proposals, not opened and not used; still unverified. Marquis, McMahan, Harman, Warren, Derbyshire & Bockmann, Dehaene-Lambertz not cited.
+- **Length**: 4,615 → 4,695 by `analyze_length` (+80; hard 5,000).
+- **Published**: yes
 
 ## 2026-12-26 14:10 UTC - refine-draft
 - **Status**: Success (source-fidelity repair; no status, credence, grade, dependency or shift-condition logic changed; no commit; todo.md untouched)
