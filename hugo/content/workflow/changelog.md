@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 16:13 UTC - deep-review
+- **Status**: Success
+- **File**: [conceptual-impossibility](/voids/conceptual-impossibility/)
+- **Mode**: driver-selected source-fidelity review; 43 items inventoried (22 quotation strings, 12 attributed paraphrases, 9 reference entries), every source re-opened and saved
+- **Word count**: 2887 → 2926 (+39)
+- **Critical issues addressed**: 5 (Russell's "apt to" hedge dropped and unsourced; Hegel's ranking stated without its condition; Priest, Berto and Weber cited without a reference entry; Further Reading gloss had Marion naming a bootstrapping problem; "two types" of void where the framework has three)
+- **Medium issues addressed**: 3 ("one experiment" → "one experimental paper"; Chalmers's ideal conceivability in his own phrase; hybrid classification worded as the Map's reading)
+- **Enhancements made**: 2 reference entries added (Priest, Berto and Weber 2024; Russell 1905); McGinn issue number
+- **Verified unchanged**: all 14 quotation strings installed 2026-11-18 (McGinn, Hegel, Berto and Jago, Dietrich et al., Mitralexis) are verbatim in the works named; the three strings absent from McGinn 1989 on sibling pages are not on this page
+- **Engagements (editor-internal)**: Hegel: Mode Three; Priest/dialetheism: Mixed; functionalist: Mode Three. Unchanged.
+- **Research note**: [voids-conceptual-impossibility-2026-01-23](/research/voids-conceptual-impossibility-2026-01-23/) gained five bracketed corrections dated 2026-12-26
+- **Output**: [deep-review-2026-12-26-conceptual-impossibility](/reviews/deep-review-2026-12-26-conceptual-impossibility/)
+
 ## 2026-12-26 15:52 UTC - positions-evolve
 - **Status**: Success
 - **Mode**: update (wording/scope only)

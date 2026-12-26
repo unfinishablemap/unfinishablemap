@@ -1,21 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-23
-ai_modified: 2026-11-18 16:08:38+00:00
+ai_modified: 2026-12-26 16:11:43+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-2
 author: null
 concepts:
 - '[[mysterianism]]'
 - '[[cognitive-phenomenology]]'
 created: 2026-01-23
-date: &id001 2026-11-18
+date: &id001 2026-12-26
 description: 'How consciousness meets the formally unthinkable: we can refer to impossibilities,
   yet grasping them seems blocked. Whether that marks a real limit of thought is disputed.'
 draft: false
 human_modified: null
 last_curated: null
-last_deep_review: 2026-11-18 15:42:22+00:00
-lastmod: 2026-11-18 16:08:38+00:00
+last_deep_review: 2026-12-26 16:11:43+00:00
+lastmod: 2026-12-26 16:11:43+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -40,7 +40,7 @@ This is the phenomenology of conceptual impossibility—the experience of encoun
 
 ## The Reference-Comprehension Asymmetry
 
-Alexius Meinong observed that we can refer to impossible objects. "The round square" functions as a grammatical subject. We can assert "the round square is both round and square" and derive logical consequences. Russell objected that such an object would be both round and not round, infringing the law of contradiction. Meinong replied, as Reicher reports, that the law holds for *existents* only. Impossible objects have *sosein* (being-so, character) without *sein* (being, existence).
+Alexius Meinong observed that we can refer to impossible objects. "The round square" functions as a grammatical subject. We can assert "the round square is both round and square" and derive logical consequences. Russell (1905) objected that such objects are "apt to infringe the law of contradiction": the round square would be round and also not round. Meinong replied, as Reicher reports, that the law holds for *existents* only. Impossible objects have *sosein* (being-so, character) without *sein* (being, existence).
 
 This creates what later writers called "Meinong's jungle"—a vast repository of impossible objects with properties but no existence. It also reveals the asymmetry at the heart of conceptual impossibility: **we can refer to what we seemingly cannot conceive**.
 
@@ -70,13 +70,13 @@ Compare to related phenomena:
 
 ## Unexplorable or Occluded?
 
-The [voids](/voids/) framework distinguishes two types of cognitive limits. **Unexplorable voids** arise from structural features of our minds—we weren't built to think certain thoughts. **Occluded voids** involve active blockage—something prevents access to territory that might otherwise be explorable.
+Two of the [voids](/voids/) framework's three kinds of limit bear here. **Unexplorable voids** arise from structural features of our minds—we weren't built to think certain thoughts. **Occluded voids** involve active blockage—something prevents access to territory that might otherwise be explorable.
 
-Conceptual impossibility appears to be both:
+The Map reads conceptual impossibility as both:
 
 **Unexplorable dimension.** Formal contradictions may genuinely resist conception. Colin McGinn (1989) calls a type of mind cognitively closed to a property when "the concept-forming procedures" at its disposal "cannot extend to a grasp of" it: "What is closed to the mind of a rat may be open to the mind of a monkey." His closure concerns real properties a mind cannot reach, applied to the mind-body problem; extending it to impossibilities is the Map's move and an imperfect fit, since a round square is no property awaiting a better mind. On that extension the blockage is structural: no amount of effort will make round squares conceivable if our concept-forming machinery requires non-contradiction as a precondition for generating concepts at all.
 
-**Occluded dimension.** Yet the phenomenology suggests more than passive absence. The experience of *resistance*—the sense that thought "bounces off" rather than finding nothing—points toward active blockage. Something seems to *prevent* rather than merely *fail to enable*. In their survey of impossible worlds, Berto and Jago note that Moritz Schlick claimed the logically impossible—an explicit inconsistency, say—is simply unthinkable. Hegel pushed in the opposite direction: what he called "one of the fundamental prejudices of logic as hitherto understood" is the assumption that contradiction is not as essential and immanent a determination as identity, whereas Hegel takes contradiction to be the profounder of the two. The prejudice he names concerns contradiction's rank, but he reaches thinkability in the paragraphs that follow: among the ways contradiction is kept at a distance he lists the saying that "the contradictory cannot be imagined or thought", and he answers that "speculative thinking consists solely in the fact that thought holds fast contradiction" (Remark 3 to "Contradiction", Miller trans.). His examples are motion and paired opposites, not round squares. If logic's marginalizing of contradiction is inherited prejudice rather than structural necessity, then the felt blockage may be enforced habit rather than hard architecture. And if impossibilities are actively *defended against* rather than merely absent from our architecture, the void shifts from unexplorable to occluded.
+**Occluded dimension.** Yet the phenomenology suggests more than passive absence. The experience of *resistance*—the sense that thought "bounces off" rather than finding nothing—points toward active blockage. Something seems to *prevent* rather than merely *fail to enable*. In their survey of impossible worlds, Berto and Jago note that Moritz Schlick claimed the logically impossible—an explicit inconsistency, say—is simply unthinkable. Hegel pushed in the opposite direction: what he called "one of the fundamental prejudices of logic as hitherto understood" is the assumption that contradiction is not as essential and immanent a determination as identity, whereas, were the two to be graded, Hegel would have contradiction "taken as the profounder determination". The prejudice he names concerns contradiction's rank, but he reaches thinkability in the paragraphs that follow: among the ways contradiction is kept at a distance he lists the saying that "the contradictory cannot be imagined or thought", and he answers that "speculative thinking consists solely in the fact that thought holds fast contradiction" (Remark 3 to "Contradiction", Miller trans.). His examples are motion and paired opposites, not round squares. If logic's marginalizing of contradiction is inherited prejudice rather than structural necessity, then the felt blockage may be enforced habit rather than hard architecture. And if impossibilities are actively *defended against* rather than merely absent from our architecture, the void shifts from unexplorable to occluded.
 
 The distinction matters. If impossibilities are unexplorable, investigating them means understanding our cognitive architecture's constraints. If they're occluded, investigating them means asking *why* access is prevented.
 
@@ -100,7 +100,7 @@ Graham Priest's dialetheism goes further: some contradictions are *true*. Imposs
 
 These approaches successfully *talk about* contradictions. But do they overcome the phenomenological blockage? When Hegel discusses being and nothing sublating into becoming, or Priest formalizes true contradictions, have they *grasped what it's like* for something to be both true and false simultaneously?
 
-The question remains open, and the dialetheist need not accept its terms. As Priest and his co-authors put it, a dialetheist typically holds that only some, usually very specific, sentences are true contradictions (the liar is their worked case); whether a round square can be pictured is no test of that. Perhaps dialectical training genuinely expands what can be conceived. Or perhaps it develops skill at symbolic manipulation that *feels like* grasping because it's fluent—but still operates at the linguistic level where reference succeeds while comprehension fails.
+The question remains open, and the dialetheist need not accept its terms. As Priest, Berto and Weber (2024) put it, a dialetheist typically holds that only some, usually very specific, sentences are true contradictions (the liar is their worked case); whether a round square can be pictured is no test of that. Perhaps dialectical training genuinely expands what can be conceived. Or perhaps it develops skill at symbolic manipulation that *feels like* grasping because it's fluent—but still operates at the linguistic level where reference succeeds while comprehension fails.
 
 ## Epistemic Feelings as Boundary Markers
 
@@ -108,7 +108,7 @@ When consciousness encounters impossibilities, it produces distinctive *epistemi
 
 **Monitoring function.** Vazard and Audrin (2022) propose an account of confusion as a metacognitive, or "noetic", feeling. That it registers *where* processing failed, not just *that* it failed, is the Map's gloss, and the paper leans against it: on its account we have no access to the event that set such a feeling off.
 
-**Regulatory function.** The editorial reports one experiment in which surprise, curiosity and confusion "correlate with and possibly motivate knowledge seeking". At an impossibility the Map suggests the signal runs the other way: "stop pursuing this line of thought" or "recognize you've hit a boundary."
+**Regulatory function.** The editorial reports one experimental paper in which surprise, curiosity and confusion "correlate with and possibly motivate knowledge seeking". At an impossibility the Map suggests the signal runs the other way: "stop pursuing this line of thought" or "recognize you've hit a boundary."
 
 **Phenomenological signature.** On the description given above (a first-person claim that no cited study tests), the *quality* of confusion-at-impossibility differs from confusion-at-difficulty. Impossibility-confusion has a flatter, more final character—confusion tinged with recognition that no breakthrough is possible, rather than anticipation that one might come.
 
@@ -134,7 +134,7 @@ None of the Map's [tenets](/tenets/) is supported by this void. The tenets are t
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)** is illustrated, no more. The simplest logical story says: contradictions are impossible, therefore unthinkable, therefore nothing to investigate. But phenomenology reveals complexity the simple story misses. We *do* engage with impossibilities—refer to them, reason about them, encounter them in thought experiments. When knowledge is incomplete (and we don't know what concepts fundamentally *are*, what comprehension involves, or why logic excludes contradictions), simplicity becomes unreliable. The parsimonious move—dismiss contradictions as meaningless—masks the real question: how can we think about what we cannot think? A physicalist psychology can ask the same question, so the illustration is no evidence for the tenet.
 
-**[Dualism](/tenets/#dualism)** meets this void at the conceivability argument. The reference-comprehension asymmetry is the model for the [confabulation objection](/concepts/conceivability-possibility-inference/#the-confabulation-objection): fluent talk of zombies might be reference without positive conception, as talk of round squares is. The felt wall offers no shortcut. It marks only overt contradictions; hidden ones, like the mathematical falsehoods that seem conceivable until disproved, do not push thought back, so its absence when one imagines a zombie certifies nothing. That is why the Map's argument needs *ideal* positive conceivability (Chalmers 2002), which survives sustained scrutiny. Reading the blockage itself as a non-physical mind meeting the limits of its concept-forming procedures is what the tenets supply, not what the phenomenology shows: a functionalist can describe the same failure as a representational conflict that never resolves into one model. That there is something it is like to fail to conceive a contradiction is a datum every view must accommodate.
+**[Dualism](/tenets/#dualism)** meets this void at the conceivability argument. The reference-comprehension asymmetry is the model for the [confabulation objection](/concepts/conceivability-possibility-inference/#the-confabulation-objection): fluent talk of zombies might be reference without positive conception, as talk of round squares is. The felt wall offers no shortcut. It marks only overt contradictions; hidden ones, like the mathematical falsehoods that seem conceivable until disproved, do not push thought back, so its absence when one imagines a zombie certifies nothing. That is why the Map's argument needs *ideal* positive conceivability (Chalmers 2002): conceivability "on ideal rational reflection". Reading the blockage itself as a non-physical mind meeting the limits of its concept-forming procedures is what the tenets supply, not what the phenomenology shows: a functionalist can describe the same failure as a representational conflict that never resolves into one model. That there is something it is like to fail to conceive a contradiction is a datum every view must accommodate.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)** is given a reading by epistemic feelings' regulatory role. Confusion signals "cognitive obstacle"—and that signal influences subsequent processing. We stop pursuing the blocked line, redirect attention, and recognize "this is unthinkable." *If* these feelings are phenomenal (consciousness experiencing confusion) and causally influence processing (determining what happens next cognitively), then consciousness shapes thought itself, as [interactionist-dualism](/concepts/interactionist-dualism/) claims. A functionalist can redescribe the same monitoring-and-regulation as metacognitive signals biasing subsequent processing within one substrate, so the reading supplies what bidirectional interaction would look like *given the tenets* — a coherence claim, not added support.
 
@@ -161,7 +161,7 @@ The claim that conceptual impossibilities mark genuine cognitive boundaries woul
 - [The Quantitative Comprehension Void — abstract mathematical ceiling](/voids/the-quantitative-comprehension-void/#the-abstract-mathematical-ceiling) — A related limit: comprehension failing where formal manipulation succeeds
 - [Mysterianism and Cognitive Closure](/concepts/mysterianism/) — McGinn's analysis of structural limits
 - [Cognitive Phenomenology](/concepts/cognitive-phenomenology/) — The experiential character of thinking
-- [The Metaphor Void](/voids/metaphor-void/) — The same bootstrapping Marion names, at the level of figure: describing a limit borrows the medium whose limits are in question
+- [The Metaphor Void](/voids/metaphor-void/) — A kindred bootstrapping problem at the level of figure: describing a limit borrows the medium whose limits are in question
 - [The Conceptual Scheme Void](/voids/conceptual-scheme-void/) — A different cognitive gap: missing the categorial *shape* any concept would have to take, rather than a malformed combination of existing categories. Impossibility produces a hard wall; the conceptual scheme void a soft absence.
 
 ## References
@@ -172,6 +172,8 @@ The claim that conceptual impossibilities mark genuine cognitive boundaries woul
 4. Dietrich, E., Fields, C., Hoffman, D. D., & Prentner, R. (2020). "Editorial: Epistemic Feelings: Phenomenology, Implementation, and Role in Cognition." *Frontiers in Psychology*, 11, 606046. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.606046/full
 5. Mitralexis, S. (2026). "Apophaticism in Contemporary Philosophy." In J. R. Betz, R. Van Nieuwenhove & C. Grodecki (eds.), *The Oxford Handbook of Apophatic Theology* (pp. 483–495). Oxford University Press. https://doi.org/10.1093/9780191887017.003.0039 (author copy: https://rprt.northwestern.edu/documents/research-scholar-articles/mitralexis-article-3.pdf)
 6. Priest, G. (2008). *An Introduction to Non-Classical Logic: From If to Is* (2nd ed.). Cambridge University Press.
-7. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98, 349-366.
+7. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
 8. Hegel, G.W.F. (1812-1816). *Science of Logic*. Trans. A.V. Miller (1969). Humanity Books.
 9. Vazard, J. & Audrin, C. (2022). "The noetic feeling of confusion." *Philosophical Psychology*, 35(5), 757-770.
+10. Priest, G., Berto, F. & Weber, Z. (2024). "Dialetheism." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/dialetheism/
+11. Russell, B. (1905). "On Denoting." *Mind*, 14(4), 479-493.
