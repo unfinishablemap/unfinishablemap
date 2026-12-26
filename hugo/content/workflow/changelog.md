@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 07:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
+- **Original score**: not scored (targeted outer-review fix; `scripts/curate.py` does not exist in the repository)
+- **Changes**: Three sentences brought into line with the positions register (reference only, not edited). (1) Honest-accounting paragraph: "inherited from Tenets 1–3 by way of [P-CS4](/positions/consciousness-scope/#p-cs4)'s filter reading and [P-SC3](/positions/subject-census/#p-sc3)'s persistence claim" now reads "inherited from Tenet 1 in its bare reading through [P-CS4](/positions/consciousness-scope/#p-cs4), with Tenets 2–3 only at [P-CS6](/positions/consciousness-scope/#p-cs6)'s available-not-actual standing, and from [P-I1](/positions/individuation-and-subjecthood/#p-i1) and a background posit through [P-SC3](/positions/subject-census/#p-sc3)", matching [P-CS4](/positions/consciousness-scope/#p-cs4) *Depends on* (Tenet 1 bare reading; [P-CS6](/positions/consciousness-scope/#p-cs6); "explicitly *not* the quantum-interface register"), [P-CS6](/positions/consciousness-scope/#p-cs6) (Tenet 3 at available-not-actual standing, Tenet 2 as the outbound leg's minimal form) and [P-SC3](/positions/subject-census/#p-sc3) *Depends on* ([P-I1](/positions/individuation-and-subjecthood/#p-i1), Posit One). (2) Relation to Site Perspective: Tenet 3 no longer "generates the interface reading behind the interruption verdicts"; it "adds an outbound leg to the filter reading behind the interruption verdicts without supporting them" ([P-CS6](/positions/consciousness-scope/#p-cs6): filter evidence bears on Tenet 1 alone; the outbound leg is owed a separate argument). The Tenet 2 sentence now gives [P-CS5](/positions/consciousness-scope/#p-cs5)'s exposed leg as [P-CS5](/positions/consciousness-scope/#p-cs5) does: Tenet 3's interface reading with Tenet 2 restraining what may be posited. (3) Section opener: "most confident" now attaches to the clinical guidance any standing-capacity view shares, "less in the bearer's persistence", so it no longer sits against implication 2's "empirical discriminability *none*". No named-opponent reply edited, so no reasoning-mode classification. Words 4,399 → 4,439 by `analyze_length` (+40: inside the task Headroom budget of +40, over the driver brief's +25; naming three register entries and two standings did not fit shorter). "sole support" (4 sites) and the Wendler sentence untouched.
+- **Published**: yes
+
 ## 2026-12-26 06:38 UTC - refine-draft
 - **Status**: Success
 - **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/) (secondary: [ethics-under-dualism](/topics/ethics-under-dualism/))

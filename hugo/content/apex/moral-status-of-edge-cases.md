@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-20
-ai_modified: 2026-12-26 06:37:40+00:00
+ai_modified: 2026-12-26 07:08:10+00:00
 ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 apex_decision_context: Moral status for boundary cases — deep coma, late-stage dementia,
   non-human animals, early human development, embodied AI, and the simplest organisms
@@ -57,7 +57,7 @@ description: How to reason about moral standing in the cases where the Map's fra
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-26 06:37:40+00:00
+lastmod: 2026-12-26 07:08:10+00:00
 modified: *id001
 related_articles:
 - '[[moral-architecture-of-consciousness]]'
@@ -89,7 +89,7 @@ Sort the six edge cases by what is uncertain in each — not by credence, which 
 
 ## Interruption Is Not Cessation
 
-This is the region where the Map is most confident, and where its account does real protective work.
+This is the region where the Map is most confident — in clinical guidance any standing-capacity view shares, less in the bearer's persistence — and where its account does real protective work.
 
 [P-CS4](/positions/consciousness-scope/#p-cs4) holds, at **moderate credence on grade C**, that the cases standardly read as consciousness fragmenting or switching off — split-brain disconnection, general anaesthesia, dreamless sleep — are better read as disruptions of the *interface* through which consciousness expresses itself than as division or production of consciousness itself. The register is careful about its standing: "the Map's preferred interpretation — *compatible with* the data, not forced by it — held against a live production-model rival rather than as a demonstrated result." [P-SC3](/positions/subject-census/#p-sc3) supplies the diachronic half at **moderate credence**: the same subject is present before and after an interruption of the interface, and this persistence is a real further fact rather than a convention over successive states.
 
@@ -165,11 +165,11 @@ It delivers no decision procedure for the case most in need of one. The irrevers
 
 Three lines here are **externally evidenced**: the marker literatures (Andrews, Birch & Sebo 2025; Bayne et al. 2023; Passos-Ferreira 2024), which give [P-CS2](/positions/consciousness-scope/#p-cs2) and [P-CS3](/positions/consciousness-scope/#p-cs3) their grade B but support the presence of experience rather than the Map's account of it, and meet [P-SC2](/positions/subject-census/#p-sc2)'s circularity gap if used to fix a census; the cognitive-motor-dissociation figures (Bodien et al. 2024), which defeat the inference from unresponsiveness to absence on any view while discriminating neither interface nor production; and the mechanistic completeness of bacterial chemotaxis under [P-CS5](/positions/consciousness-scope/#p-cs5), though the two-way-underdetermination reading built on it is the Map's own.
 
-The criterion — phenomenal sentientism — is **inherited from Tenet 1**; the threshold reading adds a consistency argument (Wendler 2023's equality argument in general form) that is **independently argued** but needs the criterion to run on; the conation-requirement reply to biocentrism (Feinberg 1974) is independently argued too, and locates the disagreement rather than settling it. The interruption verdicts are **inherited from Tenets 1–3** by way of [P-CS4](/positions/consciousness-scope/#p-cs4)'s filter reading and [P-SC3](/positions/subject-census/#p-sc3)'s persistence claim, both preferred interpretations held against live rivals. The AI verdict is **inherited from another synthesis**, [the AI-assessment piece](/apex/assessing-ai-consciousness-under-the-map/), and through it from the quantum-interface register — one argument appearing twice, not two confirmations of a substrate-skeptical conclusion. The four-kind sorting is this synthesis's own and **mutually coherent only**: it organises the register's commitments without adding evidence for any. [P-SC2](/positions/subject-census/#p-sc2)'s debt is an inspection result, and it constrains every line above.
+The criterion — phenomenal sentientism — is **inherited from Tenet 1**; the threshold reading adds a consistency argument (Wendler 2023's equality argument in general form) that is **independently argued** but needs the criterion to run on; the conation-requirement reply to biocentrism (Feinberg 1974) is independently argued too, and locates the disagreement rather than settling it. The interruption verdicts are **inherited from Tenet 1** in its bare reading through [P-CS4](/positions/consciousness-scope/#p-cs4), with Tenets 2–3 only at [P-CS6](/positions/consciousness-scope/#p-cs6)'s available-not-actual standing, and from [P-I1](/positions/individuation-and-subjecthood/#p-i1) and a background posit through [P-SC3](/positions/subject-census/#p-sc3), both preferred interpretations held against live rivals. The AI verdict is **inherited from another synthesis**, [the AI-assessment piece](/apex/assessing-ai-consciousness-under-the-map/), and through it from the quantum-interface register — one argument appearing twice, not two confirmations of a substrate-skeptical conclusion. The four-kind sorting is this synthesis's own and **mutually coherent only**: it organises the register's commitments without adding evidence for any. [P-SC2](/positions/subject-census/#p-sc2)'s debt is an inspection result, and it constrains every line above.
 
 ## Relation to Site Perspective
 
-Tenet 1 ([Dualism](/tenets/#dualism)) supplies the phenomenal reading of valence that makes the criterion the Map's rather than mainstream sentientism's, and is its sole support — which is why grade D follows it through every status verdict here. Tenet 5 ([Occam's Razor Has Limits](/tenets/#occams-limits)) does the most work and is the easiest to over-read: it removes parsimony's authority to settle the floor against minimal minds, and this synthesis is built to stop that removal being cashed as attribution. Tenet 3 ([Bidirectional Interaction](/tenets/#bidirectional-interaction)), at [its registered standing](/tenets/#tenet-3-standing), generates the interface reading behind the interruption verdicts and, through the census requirement, the pairing debt that bounds all of them. Tenet 2 ([Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)) restrains what may be posited where no substrate hosts it, the leg of [P-CS5](/positions/consciousness-scope/#p-cs5) a coherence-only demotion would require re-deriving. Tenet 4 ([No Many Worlds](/tenets/#no-many-worlds)) enters only indirectly, through the indexical seriousness that makes a determinate subject census something the framework owes rather than may leave vague.
+Tenet 1 ([Dualism](/tenets/#dualism)) supplies the phenomenal reading of valence that makes the criterion the Map's rather than mainstream sentientism's, and is its sole support — which is why grade D follows it through every status verdict here. Tenet 5 ([Occam's Razor Has Limits](/tenets/#occams-limits)) does the most work and is the easiest to over-read: it removes parsimony's authority to settle the floor against minimal minds, and this synthesis is built to stop that removal being cashed as attribution. Tenet 3 ([Bidirectional Interaction](/tenets/#bidirectional-interaction)), at [its registered standing](/tenets/#tenet-3-standing), adds an outbound leg to the filter reading behind the interruption verdicts without supporting them and, through the census requirement, generates the pairing debt that bounds all of them. Tenet 2 ([Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)) restrains what may be posited where no substrate hosts it, with Tenet 3's interface reading the leg of [P-CS5](/positions/consciousness-scope/#p-cs5) a coherence-only demotion would require re-deriving. Tenet 4 ([No Many Worlds](/tenets/#no-many-worlds)) enters only indirectly, through the indexical seriousness that makes a determinate subject census something the framework owes rather than may leave vague.
 
 ## Source Articles
 
