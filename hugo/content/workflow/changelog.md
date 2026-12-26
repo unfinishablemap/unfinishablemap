@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26 10:53:38+00:00
+ai_modified: 2026-12-26 11:11:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-26'
-lastmod: 2026-12-26 10:53:38+00:00
+lastmod: 2026-12-26 11:11:13+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-26 11:11 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/), read whole after today's nine edits (eight commits, 06:13–10:54 UTC); internal-coherence lens, no sources re-opened
+- **Findings (priority list, 4)**: (1) L105 now says grade B grades the correlates and the step to experience rests on two premises, while L103, L131 and L157 still attach the grade to the verdict or call the evidence framework-independent; (2) implication 1 (L127) still files "a gap better measurement will close" as a protocol error about the floor, the claim the 06:39 edit removed from L117; (3) the AI verdict needs "Tenet 3's strong reading" (L115) while L161/L165 give Tenet 3 only its available-not-actual standing, with no sentence joining them, no fourth link in the chain sentence and no cascade flag; (4) lead and `apex_thesis` still say "confident in one region" against L83's hedge
+- **Secondary (6)**: [P-CS6](/positions/consciousness-scope/#p-cs6) and [P-I1](/positions/individuation-and-subjecthood/#p-i1) cited but uncounted (L127 "ten of the thirteen"); L161 Tenet 2 standing; "standing-capacity view" before its definition; unparseable L165 clause; three loose antecedents; L115's self-concealing-interface reason
+- **Dissolved**: Gutfreund "both ways" against "lowers credence" (confirmation against credence); AI "open" against "low-probability"; no old-strength strings left
+- **Tasks minted**: none (driver mints); no article, position or todo edit
+- **Output**: [pessimistic-2026-12-26-moral-status-edge-cases-after-nine-edits](/reviews/pessimistic-2026-12-26-moral-status-edge-cases-after-nine-edits/)
 
 ## 2026-12-26 10:53 UTC - refine-draft
 - **Status**: Success
