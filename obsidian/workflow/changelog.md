@@ -5,6 +5,13 @@ ai_modified: 2026-12-26T01:23:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 02:31 UTC - research-topic
+- **Status**: Success
+- **Topic**: The empirical psychology of felt authenticity (state authenticity, valence effects, the "true self" folk concept) against the five-feature phenomenology in `topics/authentic-vs-inauthentic-choice`
+- **Output**: [[research/felt-authenticity-empirical-psychology-2026-12-26]]
+- **Verdict**: `fold` into `topics/authentic-vs-inauthentic-choice`, "What Would Challenge This View?" (150-word proposal in the note; AU 3,135 words, headroom 864). No article edited; no task minted (driver mints the follow-on).
+- **Sources consulted**: 10 (7 at full text, 2 at abstract, 1 not reached and known only through two reviews). Registered Report replication of Newman, Bloom & Knobe 2014 Studies 1–2 read at full text: both supported.
+
 ## 2026-12-26 02:02 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/closure-types-void]]
