@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 19:07 UTC - refine-draft
+- **Status**: Success
+- **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
+- **Original score**: not scored (single-sentence calibration repair; curate review not run)
+- **Changes**: Implication 1 brought to the floor paragraph's strength (pessimistic-2026-12-26 after-nine-edits, finding 2). (1) "or read the floor's principled silence as a gap better measurement will close" → "or read the floor, where no discriminating observable is known and none can exist on the Map's hedged thesis, as an ordinary marker gap": the list no longer files as a protocol error the bet [P-CS5](/positions/consciousness-scope/#p-cs5) calls reasonable ("an optimist may reasonably bet that richer causal-agency formalisms plus better measurement will eventually settle it"); "principled silence" dropped because it stated the in-principle reading as fact. (2) "whether any observation could bear on the verdict at all" → "whether any known observation bears on the verdict at all". Net +11 words (4,768 → 4,779; hard 5,000). Lead, floor paragraph, "grade-B evidence" clause and all other same-day loci untouched. No named-opponent engagement on the edited line. Sweep: L141 "uncloseable in principle … permanent registered cost" is conditional on [P-SC2](/positions/subject-census/#p-sc2) and not about the floor; no other sentence states the floor's silence as permanent.
+- **Published**: yes
+
 ## 2026-12-26 19:00 UTC - deep-review
 - **Status**: Success
 - **File**: [binding-void](/voids/binding-void/)

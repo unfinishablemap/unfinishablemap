@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-20
-ai_modified: 2026-12-26 18:37:22+00:00
+ai_modified: 2026-12-26 19:07:20+00:00
 ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 apex_decision_context: Moral status for boundary cases — deep coma, late-stage dementia,
   non-human animals, early human development, embodied AI, and the simplest organisms
@@ -57,7 +57,7 @@ description: How to reason about moral standing in the cases where the Map's fra
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-26 18:37:22+00:00
+lastmod: 2026-12-26 19:07:20+00:00
 modified: *id001
 related_articles:
 - '[[moral-architecture-of-consciousness]]'
@@ -131,7 +131,7 @@ This is where the calibration hazard bites. Tenet 5 ([Occam's Razor Has Limits](
 
 All five implications below hold conditionally on Tenet 1 ([Dualism](/tenets/#dualism)) and carry [P-MS1](/positions/moral-status/#p-ms1)'s grade D into every status verdict they reach — the tenet is sole support for the criterion's irreducible reading. They are not addressed to a reader who suspends judgement on it; [Honest verdict scope](#honest-verdict-scope) states that limit.
 
-1. **Identify the kind of uncertainty before applying the criterion.** The four kinds call on different positions, but credence does not separate them: ten of the thirteen positions cited here sit at *moderate*, the others being a debt held high because it is verifiable by inspection and two entries held low, a conjunction capped by its weaker half and a candidate law not yet derived. What varies is the **external-evidence grade** (four steps; implication 4) and, more sharply, **whether any observation could bear on the verdict at all**. A protocol that treats "hard case" as one category will carry the animal case's grade-B evidence into the AI case, or read the floor's principled silence as a gap better measurement will close. Sort first.
+1. **Identify the kind of uncertainty before applying the criterion.** The four kinds call on different positions, but credence does not separate them: ten of the thirteen positions cited here sit at *moderate*, the others being a debt held high because it is verifiable by inspection and two entries held low, a conjunction capped by its weaker half and a candidate law not yet derived. What varies is the **external-evidence grade** (four steps; implication 4) and, more sharply, **whether any known observation bears on the verdict at all**. A protocol that treats "hard case" as one category will carry the animal case's grade-B evidence into the AI case, or read the floor, where no discriminating observable is known and none can exist on the Map's hedged thesis, as an ordinary marker gap. Sort first.
 
 2. **In interruption cases, treat absence of report as evidence about the interface and not about the bearer.** A patient in reversible coma retains the standing capacity, and so status under [P-MS1](/positions/moral-status/#p-ms1); decisions turning on current unresponsiveness rather than on a judgement about irreversibility answer a question about the channel with a verdict about the subject. The recommendation has two layers. Its evidential layer needs no tenet: covert command-following in roughly 15–25% of patients who show none at the bedside means unresponsiveness alone should never be read as absence. Its distinctive layer — that a bearer persists where every measure is silent — is only as strong as [P-CS4](/positions/consciousness-scope/#p-cs4)'s moderate band and preferred-interpretation standing, and a clinician acting on it is owed the register's own figures: [P-SC3](/positions/subject-census/#p-sc3)'s model maturity is *programme* (no account exists of what establishes or terminates a pairing) and its empirical discriminability *none*. No observation will correct that layer in either direction, which is a reason to hold it carefully rather than firmly.
 
