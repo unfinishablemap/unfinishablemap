@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-20
-ai_modified: 2026-12-19 01:42:38+00:00
+ai_modified: 2026-12-26 06:10:34+00:00
 ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 apex_decision_context: Moral status for boundary cases — deep coma, late-stage dementia,
   non-human animals, early human development, embodied AI, and the simplest organisms
@@ -50,14 +50,14 @@ concepts:
 - '[[consciousness-value-connection]]'
 - '[[evidential-status-discipline]]'
 created: 2026-09-20
-date: &id001 2026-12-19
+date: &id001 2026-12-26
 description: How to reason about moral standing in the cases where the Map's framework
   gives partial verdicts — coma, late dementia, animals, early development, embodied
   AI, and the prokaryotic floor.
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-19 01:42:38+00:00
+lastmod: 2026-12-26 06:10:34+00:00
 modified: *id001
 related_articles:
 - '[[moral-architecture-of-consciousness]]'
@@ -113,7 +113,7 @@ Animals and early human development are the only edge cases where the Map's verd
 
 [P-CS2](/positions/consciousness-scope/#p-cs2) holds animal consciousness to be graded by marker convergence rather than gated by language, at **moderate credence on external-evidence grade B** — the highest grade in this cluster — because the behavioural and anatomical marker science (Andrews, Birch & Sebo 2025) is independent work read as correlate-identification. The grading is the position: strong for mammals and birds, a realistic but contested possibility for cephalopods, decapods and some arthropods, weaker for boundary organisms, with no determinate cut-off. Markers raise probability without delivering certainty, because on the Map's commitments no third-person feature *constitutes* consciousness, and Gutfreund's (2024) [standing agnostic challenge](/concepts/standing-agnostic-challenge/) — that the inference from consciousness-correlated behaviour to phenomenal experience cannot be scientifically validated, being "not a problem of premature science but a fundamental, unsolvable problem" — is retained rather than answered. That ceiling stands above both directions: if no third-person evidence can confirm felt experience, none can confirm its absence, so sparse markers withhold a verdict rather than deliver a negative one. [The invertebrate case](/topics/ethics-of-consciousness-invertebrate-question/) shows what follows at scale — if trillions of moral patients exist in agricultural systems, the weight of obligation "becomes staggering" — and the Map adopts Birch's proportionate-precaution action layer ([the five-tier scale](/topics/birch-edge-of-sentience-and-the-five-tier-scale/)) without claiming him as an ally on grounding.
 
-Early development works the same way and then stops short in an instructive place. [P-CS3](/positions/consciousness-scope/#p-cs3) holds phenomenal consciousness most likely present early — likely by birth or shortly after, and possibly in the third trimester — on the same marker reasoning, at **moderate credence on grade B** (Bayne, Frohlich, Cusack, Moser & Naci 2023, *Trends in Cognitive Sciences*; Passos-Ferreira 2024, *Neuron*). The register treats these as correlate-based current best estimates rather than settled onset facts, noting that estimates have moved earlier as markers were refined.
+Early development works the same way and then stops short in an instructive place. [P-CS3](/positions/consciousness-scope/#p-cs3) holds phenomenal consciousness most likely present early — likely by birth or shortly after (Passos-Ferreira 2024, *Neuron*), and possibly in the third trimester, a view Bayne, Frohlich, Cusack, Moser & Naci (2023, *Trends in Cognitive Sciences*) report and favour — on the same marker reasoning, at **moderate credence on grade B**. The register treats these as correlate-based current best estimates rather than settled onset facts, noting that estimates have moved earlier as markers were refined.
 
 The foetal case is where two of the Map's positions answer different questions, and the register forbids collapsing them. [P-CS3](/positions/consciousness-scope/#p-cs3) dates the appearance of *phenomenality*. [P-SC3](/positions/subject-census/#p-sc3) states that "markers date the appearance of correlates of experience, not the establishment of a pairing, and nothing in the corpus licenses reading one off the other." [P-CS7](/positions/consciousness-scope/#p-cs7) (moderate, grade C) adds a condition without a date: architectural adequacy suffices for coupling, so the register declines any reading on which pairing waits for a separate developmental onset, while adequacy itself is identified by markers that inherit [P-SC2](/positions/subject-census/#p-sc2)'s census circularity. So the Map has a marker-based estimate of when experience appears and a condition for when the channel begins; an applied verdict that turns the estimate into a date for the channel manufactures a commitment the register withholds. The honest output is early attribution of phenomenality on the animal case's evidential footing, and no onset date for subjecthood.
 

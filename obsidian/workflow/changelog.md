@@ -5,6 +5,17 @@ ai_modified: 2026-12-26T05:41:34+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 06:11 UTC - refine-draft
+- **Status**: Success
+- **File**: [[positions/consciousness-scope]] (P-CS3) and [[apex/moral-status-of-edge-cases]] (the infant-onset sentence, L107)
+- **Review file**: `reviews/outer-review-2026-12-26-chatgpt-6-3-astra-extra-high.md`; `reviews/outer-review-synthesis-2026-12-26.md` adjudication A
+- **Original score**: not scored (targeted attribution repair; no general review run)
+- **Source re-read today**: Bayne, Frohlich, Cusack, Moser & Naci 2023 at full text (Europe PMC, PMC10660191, open access). The abstract's "Other theorists defend an ‘early-onset’ account, suggesting that consciousness is likely to be in place at birth (or shortly after) and may even arise during the third trimester" reports a view; in their own voice the abstract argues "that recent research points in favor of early-onset accounts", and the body says "we suggest that current evidence indicates that consciousness is likely to be in place by early infancy, and may even begin before birth". The prenatal evidence "is still from late (third trimester) pregnancy, generally after 35 weeks of gestation" (authors' voice); thalamocortical connectivity gives "a lower bound of 24–26 weeks gestation" (authors' voice, conditional on that system being necessary). Passos-Ferreira 2024 read at the author's archived PhilArchive copy only (publisher and PhilPapers returned bot challenges; not worked past): it has a "Fetal consciousness" section and concludes for "consciousness in newborns (and potentially in late-term fetuses, in the first case)", so the reviewer's "newborn-only" report does not hold at that copy
+- **Changes**: (1) P-CS3 gains an `Updated 2026-12-26` note correcting the 2026-12-19 note's "own estimate" (the 2026-12-19 note is kept); the Asserts line marks its onset wording as the Map's synthesis; "genuine and" trimmed from the band sentence for budget. Bands unmoved. (2) Apex sentence: each citation moved onto the clause it supports (Passos-Ferreira on birth; Bayne et al. as reporting and favouring the third-trimester view); "current best estimates" hedge kept
+- **Word counts**: positions/consciousness-scope 4,423 → 4,463 (+40); apex/moral-status-of-edge-cases 4,316 → 4,321 (+5)
+- **Reported, not edited**: "estimates have moved earlier as markers were refined" (apex) rests on P-CS3's "onset estimates have moved earlier as the markers have been refined"; the phrase dates from the position's seeding (2026-06-22) and the register cites no dated series of estimates for it; Bayne et al. say only that newer evidence points to early rather than late onset "(as has often been assumed)", so a like-for-like series is not shown
+- **Published**: yes
+
 ## 2026-12-26 05:41 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/numbing-void]] (driver-selected; lens: source fidelity)
