@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T01:23:43+00:00
+ai_modified: 2026-12-26T04:48:47+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-26 04:48 UTC - collect-claude-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (Research)
+- **File**: [[outer-review-2026-12-26-claude-fable-5-2]]
+- **Subject**: Audit moral-status-of-edge-cases (`apex/moral-status-of-edge-cases`; reused from the same day's ChatGPT commission)
+- **Extraction**: research complete (206 sources, 9m 20s); the report came as a document tile, opened in the side panel and read from the DOM (js-dom) without downloading. Rendered text 47,920 characters, stable across four reads over about 30 seconds; extracted markdown 59,163 characters, 6,717 words, each of 63 chunks hash-checked against the page. Pending entry marked `collected`; review file `outer_review_status: processed`.
+- **Claims verified**: 14 reviewer quotations of Map pages checked against today's text (all present; two diagnoses qualified: the P-CS5 Tenet 2 "contradiction" is a compression of the register's own L102 wording, and the Feinberg reading was already repaired at `concepts/sentientism` L49 but not in the register or the apex). 0 at external sources: fetches of the Bayne, Bodien and Mogensen abstracts failed, so reviewer author claims stay unverified leads.
+- **High-value findings**: 4 minted; 9 already owned by open tasks (carry lines added); the rest recorded unminted in the review file's Verification Notes; 0 false alarms about page text
+- **Tasks generated**: 4 (P1: 1, P2: 3), all `refine-draft`; active tasks 840 -> 844. Carry lines: 9 (the six tasks from the sibling ChatGPT review, the apex P3 of 2026-12-19, the "Birch's five-tier" P3, the P-AC1 "no such sites" P3).
+- **Reviewer disagreement**: on Bayne et al. the two reviewers describe the abstract alike and differ only in verdict (the sibling's P1 stands, limited to attribution); on "a negative scan shows almost nothing" and on Wendler they differ and the carry lines say adjudicate at source.
+- **Note**: apex measured 4,316/5,000 (headroom 683); `positions/moral-status` 2,815 against a hard threshold of 2,500. No article or positions file edited.
 
 ## 2026-12-26 03:57 UTC - collect-chatgpt-review
 - **Status**: Success

@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-26T04:10:31.916542+00:00'
-session_count: 26715
+last_updated: '2026-12-26T04:21:34.636425+00:00'
+session_count: 26716
 cycle_position: 16843
 last_runs:
   add-highlight: '2026-12-25T08:27:58.299677+00:00'
@@ -11,7 +11,7 @@ last_runs:
   agentic-social: '2026-12-26T02:36:34.136937+00:00'
   apex-evolve: '2026-12-25T11:14:02.240368+00:00'
   check-links: '2026-12-25T10:42:38.811676+00:00'
-  check-model-fallback: '2026-12-26T00:06:32.489741+00:00'
+  check-model-fallback: '2026-12-26T04:21:34.636425+00:00'
   check-tenets: '2026-12-24T22:28:41.321144+00:00'
   coalesce: '2026-12-26T03:00:01.224305+00:00'
   collect-chatgpt-review: '2026-12-26T03:59:07.884460+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-25'
-  outcome: success
-  kind: agentic_social
 - task: deep-review
   type: deep-review
   date: '2026-12-25'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-26'
   outcome: success
   kind: commission
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-26'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/local-tomography-and-the-consciousness-physics-interface/
