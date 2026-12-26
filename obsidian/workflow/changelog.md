@@ -5,6 +5,16 @@ ai_modified: 2026-12-26T08:14:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 09:25 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/moral-status-of-edge-cases]]
+- **Original score**: not run (targeted outer-review fix; `curate.py review` skipped)
+- **Source read**: Gutfreund 2024, *Front. Psychol.* 15:1456403, full text (Europe PMC JATS XML for PMC11496166, open access; 2,331 words of front matter and body). Verified once each: "not a problem of premature science but a fundamental, unsolvable problem"; "a subject of belief, beyond the reach of scientific validation"; "natural, sensible, and important for guiding decisions about animal welfare". "equally consistent" occurs twice, both of processing without felt experience fitting the data. The paper never states that absence is as unvalidatable as presence: "symmetr", "rule out", "not conscious", "zombie" all 0; the nearest wording is "the question is unresolvable through scientific methods". The symmetry is the Map's extension.
+- **Changes**: the animal paragraph now states one position. The ceiling is quoted as Gutfreund's ("in his words") and stays "retained rather than answered"; grade B is said to grade how well the correlates are established; the step from correlate to experience is placed on premises the markers do not supply (the Map's realism about experience and analogy from the human case), and "markers raise the probability" is made conditional on them. The symmetry sentence now opens "The Map extends Gutfreund's ceiling both ways". "read as correlate-identification" became "the Map reads as"; "weaker for boundary organisms" became the register's "weak and speculative". Implication 4 gained one clause ("held on the human analogy") so its credence sentence agrees with the premise clause. Apex 4,439 to 4,489 by `analyze_length` (hard 5,000). `concepts/standing-agnostic-challenge` and P-CS2 not edited.
+- **Engagement with Gutfreund**: Mode Three with a Mode One consistency repair; the Map accepts his validation ceiling in full and marks that its credences rest on premises outside the marker science, so nothing is claimed as a refutation and he is enlisted neither as a dualist nor as a denier.
+- **Not done**: the band list still runs mammals and birds, then cephalopods, decapods and some arthropods, skipping fish, reptiles and amphibians (owned by the open P3 on P-CS2). P-CS2 itself still says "markers raise probability without delivering certainty" unconditionally and glosses the retained challenge more weakly than the apex now does. The concept page says the ceiling "remains exactly where he left it" but does not say what the Map's graded credences then rest on, and its lead runs the symmetry into the summary of Gutfreund's argument.
+- **Published**: yes
+
 ## 2026-12-26 08:14 UTC - check-tenets
 - **Status**: Warnings
 - **Files checked**: 189 (live pages under topics/, concepts/, voids/, apex/, positions/ with a commit since 2026-12-23T00:00Z; 117 of them edited since the 2026-12-24 check)
