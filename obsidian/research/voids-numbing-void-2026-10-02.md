@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Voids: The Numbing Void"
 created: 2026-10-02
-modified: 2026-10-02
+modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-10-02T16:23:53+00:00
+ai_modified: 2026-12-26T05:39:40+00:00
 draft: false
 target_section: voids
 topics:
@@ -49,7 +49,7 @@ A mind can calculate that a million deaths are a million times one death. It can
   - The paper names two descriptive models. The *psychophysical* model applies Weber–Fechner diminishing sensitivity to lives: "we will likely not “feel” much different, nor value the difference, between saving 87 lives and saving 88". The *collapse* model has affect peaking at N = 1 and falling from N = 2: "Our capacity to feel is limited."
   - Slovic reads Annie Dillard's joke about China's population ("multiply by 1,198,500,000. See? Nothing to it") as a report of a real incapacity: "we are incapable of feeling the humanity behind the number 1,198,500,000. The circuitry in our brain is not up to this task."
   - Slovic reproduces Albert Szent-Györgyi without a reference: "I am unable to multiply one man’s suffering by a hundred million." This is secondary-only and the primary was not traced.
-  - Slovic credits the term "psychic numbing" to Robert J. Lifton (1967), who used it for the protective "turning off" of feeling in Hiroshima rescue workers. Slovic applies it to a numbing that is "not beneficial". The coinage is therefore Lifton's. Slovic popularised the extension.
+  - Slovic credits the term "psychic numbing" to Robert J. Lifton (1967), who used it for the protective "turning off" of feeling in Hiroshima rescue workers. Slovic applies it to a numbing that is "not beneficial". The coinage is therefore Lifton's. Slovic popularised the extension. [Correction 2026-12-26: the "turning off" wording and the rescue workers are Slovic's gloss; a 2026-11-16 phrase search of Lifton's 1967 text found the term used of survivors' lasting cessation of feeling, with no "turning off".]
   - Mechanism: imagery and attention produce the feelings that motivate helping. Attention "is greater for individuals and loses focus and intensity when targeted at groups of people".
   - Dillard's seven-year-old daughter, asked about 138,000 drowned people: "Lots and lots of dots in blue water".
 - **Tenet alignment**: Tenet 5. The normative model (value linear in lives) and the felt model come apart, and the felt one is what drives action.
@@ -57,7 +57,7 @@ A mind can calculate that a million deaths are a million times one death. It can
 
 ### Fetherstonhaugh, D., Slovic, P., Johnson, S. and Friedrich, J. (1997). "Insensitivity to the Value of Human Life: A Study of Psychophysical Numbing." *Journal of Risk and Uncertainty* 14(3): 283–300. DOI: 10.1023/A:1007744326393
 - **Type**: Paper. Metadata verified at Crossref. No abstract is indexed, so the findings are known here only through Slovic (2007)'s description.
-- **Key points** (per Slovic 2007): in a hypothetical $10 million grant decision, the median respondent required 9,000 lives saved when 15,000 were at risk but 100,000 when 290,000 were at risk. "By implication, respondents saw saving 9,000 lives in the “smaller” population as more valuable than saving ten times as many lives in the largest." Proportion carries the feeling and the absolute number does not.
+- **Key points** (per Slovic 2007): in a hypothetical $10 million grant decision, the median respondent required 9,000 lives saved when 15,000 were at risk but 100,000 when 290,000 were at risk. "By implication, respondents saw saving 9,000 lives in the “smaller” population as more valuable than saving ten times as many lives in the largest." Proportion carries the feeling and the absolute number does not. [Correction 2026-12-26: the authors' deposited manuscript (Table 3) gives these medians for the 65% of respondents (n = 107) whose estimates rose with the population at risk; the 28% who held the number constant had a median of 100. "The median respondent" is wrong.]
 - **Tenet alignment**: Tenet 5.
 
 ### Hsee, C. K. and Rottenstreich, Y. (2004). "Music, Pandas, and Muggers: On the Affective Psychology of Value." *Journal of Experimental Psychology: General* 133(1): 23–30. DOI: 10.1037/0096-3445.133.1.23
@@ -157,7 +157,7 @@ Three layers, which an article should keep separate:
 
 1. **The magnitude face (empirical, robust).** Felt concern for others grows with their number roughly as a step function. It registers that someone suffers and loses resolution about how many (Hsee & Rottenstreich 2004; Fetherstonhaugh et al. 1997; Dickert et al. 2015). The replication record (Maier et al. 2024) leaves this layer standing while shrinking the identified-victim layer on top of it.
 
-2. **The regulation face (occluded).** Part of the plateau is produced by the subject. People who expect the demand to be overwhelming dampen their feeling in advance (Cameron & Payne 2011). Because the regulation is proactive, there is no felt act of turning away. There is only less feeling, and it looks like the natural size of one's response. This links the void to [[self-maintained-cognitive-limits]] and [[interested-party-void]]: the mind has a stake in not feeling the full weight, and the stake shapes what is available to feel.
+2. **The regulation face (occluded).** Part of the plateau is produced by the subject. People who expect the demand to be overwhelming dampen their feeling in advance (Cameron & Payne 2011). Because the regulation is proactive, there is no felt act of turning away. There is only less feeling, and it looks like the natural size of one's response. This links the void to [[self-maintained-cognitive-limits]] and [[interested-party-void]]: the mind has a stake in not feeling the full weight, and the stake shapes what is available to feel. [Correction 2026-12-26: Hagman et al. (2022, *Frontiers in Psychology* 13, 801150; N = 1,177, original materials) did not replicate Experiment 1's interaction and found more compassion for eight children than for one in both conditions. Cameron and Payne's own discussion says their studies cannot establish what people are aware of, so "no felt act of turning away" is this note's inference.]
 
 3. **The structural face (unexplorable).** Grant perfect affect, with no attention bottleneck and no regulation. A felt grasp of the *sum* would still need a subject who undergoes the sum, and there is none (Lewis 1940). Any feeling a single mind has about a million sufferers is that one mind's feeling. It is not the million's suffering at a million-fold size. The aggregate exists for calculation and, in Sidgwick's hedged phrase, for "the point of view (if I may say so) of the Universe". It does not exist for any experiencer.
 

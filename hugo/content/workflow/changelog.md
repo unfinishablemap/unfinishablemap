@@ -1,14 +1,28 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26 05:15:04+00:00
+ai_modified: 2026-12-26 05:41:34+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-26'
-lastmod: 2026-12-26 05:15:04+00:00
+lastmod: 2026-12-26 05:41:34+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-26 05:41 UTC - deep-review
+- **Status**: Success
+- **File**: [numbing-void](/voids/numbing-void/) (driver-selected; lens: source fidelity)
+- **Word count**: 2920 → 2958 (+38; voids hard gate 3,000). Prose 2,285 → 2,302; reference apparatus 610 → 632; video embed 40 → 40
+- **Critical issues addressed**: 5. Fetherstonhaugh et al. 1997 medians belong to the 65% of respondents whose estimates rose, not to "the median respondent" (authors' manuscript, Table 3); Cameron & Payne 2011 Experiment 1 did not replicate in Hagman et al. 2022 (N = 1,177, original materials), now stated and the face regraded "contested and occluded if real"; the occlusion claim marked as the Map's inference, with the authors' caveat that their studies cannot establish what people are aware of; Lee & Feeley's r = .05 now paired with Maier et al.'s bias-corrected r = 0.002; Kogut & Ritov's result now carries its failed replication (through Maier et al.)
+- **Medium issues addressed**: 5 (Slovic's linear normative model; "large groups" → "groups"; an over-graded "robust finding" restatement removed; Small et al. attributed directly after reading the paper; "can be moved" → "have been moved in single studies")
+- **Enhancements made**: 0
+- **Sources opened today**: full text for Slovic, Fetherstonhaugh, Cameron & Payne, Hagman, Hsee & Rottenstreich, Kogut & Ritov, Maier, Small, Västfjäll, Karlsson, Piller, Lewis (1940 transcription), Sidgwick; abstracts for Butts, Lee & Feeley, Hsee 2013, Raiyan, Majumder. Not reached: Lifton 1967, Taurek 1977, the 1947 Lewis pagination
+- **Engagement modes**: Lewis and Taurek: Mode Three, the additive rule marked as a framework commitment the page neither derives nor uses to refute them. Physicalist reading of the structural and regulation faces: conceded as equally good on the page
+- **Research note**: three dated bracketed corrections in [voids-numbing-void-2026-10-02](/research/voids-numbing-void-2026-10-02/) (Lifton gloss, Fetherstonhaugh medians, regulation face)
+- **Follow-ups reported, not minted**: direct Majumder et al. 2024 citation; Hsee & Rottenstreich stimuli; five sibling sentences carrying the regulation claim at its old strength (voids index L223 and L324, three-kinds-of-void L99, self-maintained-cognitive-limits L104, emotion-regulation topic L133)
+- **Not done**: no commit; todo.md untouched; no other article or positions file edited
+- **Output**: [deep-review-2026-12-26-numbing-void](/reviews/deep-review-2026-12-26-numbing-void/)
 
 ## 2026-12-26 05:15 UTC - combine-outer-reviews
 - **Status**: Success
