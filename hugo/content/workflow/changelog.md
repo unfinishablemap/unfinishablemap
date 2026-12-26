@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26 10:06:07+00:00
+ai_modified: 2026-12-26 10:53:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-26'
-lastmod: 2026-12-26 10:06:07+00:00
+lastmod: 2026-12-26 10:53:38+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-26 10:53 UTC - refine-draft
+- **Status**: Success
+- **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
+- **Original score**: not scored (targeted fix: items 3 and 4 of `reviews/pessimistic-2026-12-19-moral-status-of-edge-cases.md`, with the 2026-12-26 outer-review carries; item 2, implication 4, skipped as superseded)
+- **Changes**: (A) L89, withdrawal clause. Removed "a framework that reads those transitions as the subject dimming would license withdrawal decisions this one does not" (unsourced comparison; three outer reviewers and the internal review). The sentence now reports the anaesthesia finding as separable components that both readings fit ([P-CS4](/positions/consciousness-scope/#p-cs4): "compatible with — not forced by", "held against a live production-model rival"), marks "interface components" as the Map's reading, states what that reading adds (unresponsiveness is no evidence the subject is gone), and grants that rival accounts protect the same patients by other routes. No citation added. (B) L115, AI verdict. The interface requirement is now said to reach felt experience only on Tenet 3's strong reading ([P-AC1](/positions/ai-consciousness-scope/#p-ac1) Depends on: "Tenet 3 *on its universal-actual-efficacy reading*"; Asserts: "conditional on the strong reading"), and the "evidence in neither direction" sentence now says the AI question apart from the premise is open, which agrees with the L143 cascade flag ("open rather than low-probability"). Cascade flag unchanged: it already matches [P-AC1](/positions/ai-consciousness-scope/#p-ac1)'s Would shift if. [P-AC1](/positions/ai-consciousness-scope/#p-ac1)'s "no such sites" clause not restated.
+- **Engagement classification**: production-view bioethics at L89: Mode Three; the earlier wording claimed a practical advantage it had not earned, and the repair marks the difference as one of reading while granting equal clinical protection.
+- **Length**: 4,516 → 4,551 (+35; apex hard 5,000)
+- **Not done**: implication 4 (owned by other open tasks) left byte-identical; the review's off-list items (valence bridge, floor permanence, "decisive", Bodien 20% derivation) and the reviewers' unverified literature leads (DeGrazia & Millum 2021; Birch 2024 on disorders of consciousness) remain for later passes
+- **Published**: yes
 
 ## 2026-12-26 10:23 UTC - refine-draft
 - **Status**: Success
