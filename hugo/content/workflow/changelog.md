@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 15:52 UTC - positions-evolve
+- **Status**: Success
+- **Mode**: update (wording/scope only)
+- **File**: [consciousness-scope](/positions/consciousness-scope/)
+- **Position**: [P-CS5](/positions/consciousness-scope/#p-cs5)
+- **Changes**: Asserts scoped from a completeness claim about all bacterial behaviour ("the full behavioural repertoire", "no residual behaviour") to what the entry's own calibration line supports: the stochastic-biochemical account of chemotaxis generates the behaviour so far measured, leaving no known residual. The discriminability parenthesis now carries the condition already stated on the single-cell topic page: the in-principle claim covers only a coupling that leaves every publicly conditionable frequency unchanged; one that shifted those frequencies would be hidden only in practice. "none-by-construction" and "defeasible" both remain, so the apex's parenthetical about this entry stays true. Dated `Updated 2026-12-26` note added; Last reviewed 2026-07-17 → 2026-12-26.
+- **Calibration**: unmoved (credence moderate, external-evidence grade C, status live, Depends on unchanged)
+- **Length**: 4533 → 4563 (+30: calibration line +15, Asserts −1, note +16)
+- **Cascade**: none queued. The change narrows [P-CS5](/positions/consciousness-scope/#p-cs5) without moving a band, and no downstream entry was edited. Sibling "full behavioural repertoire" on the single-cell topic page is owned by an open P3 and was left alone.
+
 ## 2026-12-26 15:38 UTC - refine-draft
 - **Status**: Success
 - **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
