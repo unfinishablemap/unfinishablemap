@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 20:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [stapp-quantum-mind](/concepts/stapp-quantum-mind/)
+- **Original score**: not scored (targeted source-fidelity fix; length gate forbids general refinement)
+- **Changes**: (1) "Two Modes of Consciousness": replaced "Adept meditators can volitionally deactivate the PCC, reporting a shift from "efforting" to "effortless doing" (Garrison et al., 2013)" with the cited paper's own finding and sample: in ten adepts given posterior cingulate neurofeedback, deactivation accompanied reports of "effortless doing", activation "efforting" (19 → 19 words). Verified today at full text (PMC3734786, NCBI efetch XML): the cited *Frontiers in Human Neuroscience* 7:440 paper is a grounded-theory analysis of self-reports from ten experienced meditators; it mentions volitional deactivation only in its introduction, as a result of the companion paper (Garrison et al. 2013, *NeuroImage* 81:110–118, PMC3729617, also read: group-level PCC deactivation on instruction in 9 meditators vs 11 novices and in 9 of the same ten adepts, all using focused attention on the breath). The removed sentence spliced the companion's result onto the cited paper's codes; neither paper reports a "shift" on volitional deactivation. Reference entry metadata correct, unchanged. (2) Zero-word link: "Schwartz and Stapp's 2005 collaboration" now pipes to [emotion-regulation-and-the-timing-of-control](/topics/emotion-regulation-and-the-timing-of-control/#stapp-example).
+- **Not changed**: the paragraph's first sentence (focused attention vs open monitoring as two observation rates) is the Zeno reading's own gloss, not a finding; the study gives it no support (concentration fell on the deactivation side). Left as is under the net ≤ 0 limit; reported to the driver.
+- **Length**: 3,987 → 3,987 (`analyze_length`), still over the concepts hard gate; no other condensing by instruction.
+- **Published**: yes
+
 ## 2026-12-26 20:23 UTC - refine-draft
 - **Status**: Success
 - **File**: [pupillometry-behavioural-channel](/topics/pupillometry-behavioural-channel/)

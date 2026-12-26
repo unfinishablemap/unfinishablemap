@@ -2,9 +2,9 @@
 title: "Stapp's Quantum Mind Model"
 description: "Henry Stapp proposes that mental effort acts through the quantum Zeno effect, with rapid attention holding neural patterns against decay—a route for mind-matter interaction."
 created: 2026-01-22
-modified: 2026-12-20
+modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-12-25T07:27:31+00:00
+ai_modified: 2026-12-26T20:38:12+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -79,7 +79,7 @@ Neuroscience draws a related distinction. Willed attention (internally generated
 
 Jeffrey Schwartz developed a cognitive therapy for OCD based on his four-step method (Relabel, Reattribute, Refocus, Revalue), which teaches patients to redirect attention away from obsessive thoughts. PET showed altered caudate metabolism after successful treatment (Schwartz et al., 1996). Important caveats: the original study included only 18 participants (9 new), has not been replicated with the same method outside the UCLA group, and included no comparison with standard exposure-response prevention therapy. The four-step method can be characterised as modified CBT with an added cognitive framing, and the mainstream materialist explanation—that changed behaviour alters neural activation through Hebbian learning—fits the same data.
 
-Schwartz and Stapp's 2005 collaboration proposed that mental effort operates through quantum Zeno mechanisms: repeated attention sustains alternative neural patterns, which strengthen over time while obsessive patterns weaken. The [[clinical-neuroplasticity-evidence-for-bidirectional-causation|clinical neuroplasticity evidence]] from psychotherapy and placebo forms one preferential signature with the OCD data, compatible alike with the Zeno reading and a physical top-down route. Structural change from eight-week mindfulness training, once cited as support, did not replicate (Kral et al., 2022).
+[[emotion-regulation-and-the-timing-of-control#stapp-example|Schwartz and Stapp's 2005 collaboration]] proposed that mental effort operates through quantum Zeno mechanisms: repeated attention sustains alternative neural patterns, which strengthen over time while obsessive patterns weaken. The [[clinical-neuroplasticity-evidence-for-bidirectional-causation|clinical neuroplasticity evidence]] from psychotherapy and placebo forms one preferential signature with the OCD data, compatible alike with the Zeno reading and a physical top-down route. Structural change from eight-week mindfulness training, once cited as support, did not replicate (Kral et al., 2022).
 
 The clinical data is compatible with both the quantum interpretation and classical neural self-modification—cognitive-behavioural intervention has physical consequences either way. The philosophical case for Stapp's mechanism rests on independent arguments about quantum indeterminacy and the measurement problem, not on clinical evidence alone.
 
@@ -95,7 +95,7 @@ The [[attention-as-interface|attention as interface hypothesis]] extends Stapp's
 
 ## Two Modes of Consciousness
 
-On the Zeno reading, meditation modulates observation rate: focused attention (high rate) strengthens Zeno selection, while open monitoring (low rate) cultivates non-reactive awareness with little selection. Adept meditators can volitionally deactivate the PCC, reporting a shift from "efforting" to "effortless doing" (Garrison et al., 2013).
+On the Zeno reading, meditation modulates observation rate: focused attention (high rate) strengthens Zeno selection, while open monitoring (low rate) cultivates non-reactive awareness with little selection. In ten adepts given posterior cingulate neurofeedback, deactivation accompanied reports of "effortless doing", activation "efforting" (Garrison et al., 2013).
 
 The [[witness-consciousness|witness state]] must still steer a little, or it could not cause its own reports. The reports are consonant, not probative: the [[predictive-processing-and-dualism#The Beautiful-Loop Theory: The Strongest Contemporary Rival|beautiful-loop theory]] predicts them too ([[meditation-and-consciousness-modes|fuller treatment]]).
 
