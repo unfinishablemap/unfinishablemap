@@ -4,7 +4,7 @@ description: "How to reason about moral standing in the cases where the Map's fr
 created: 2026-09-20
 modified: 2026-12-26
 human_modified:
-ai_modified: 2026-12-26T14:23:23+00:00
+ai_modified: 2026-12-26T14:55:00+00:00
 draft: false
 topics:
   - "[[moral-status-threshold-or-degrees]]"
@@ -76,7 +76,7 @@ Two things the criterion pointedly does not supply. The first is a **count**: [[
 
 ## Sorting the Cases
 
-Sort the six edge cases by what is uncertain in each — not by credence, which sits at moderate almost everywhere, but by the grade of evidence behind each verdict and whether observation can bear on it at all — and they fall into four kinds. **Interruption** — deep coma, general anaesthesia, dreamless sleep: is a subject still there when the interface goes quiet? **Irreversible loss** — late-stage dementia at the far end, brain death: has a threshold been crossed, and when? **Marker-graded presence** — non-human animals, early human development: an empirical question on which the evidence is real. **Substrate and floor** — embodied AI and the simplest organisms: is the physical system the kind of thing that hosts a subject at all? Reaching for the criterion before the kind is identified treats a case where the framework has a positive account as though it were as open as one where it has registered a debt.
+Sort the six edge cases by what is uncertain in each — not by credence, which sits at moderate almost everywhere, but by the grade of evidence behind each verdict and whether observation can bear on it at all — and they fall into four kinds. **Interruption** — deep coma, general anaesthesia, dreamless sleep: is a subject still there when the interface goes quiet? **Irreversible loss** — brain death, and possibly dementia at its far end: has a threshold been crossed, and when? **Marker-graded presence** — non-human animals, early human development: an empirical question on which the evidence is real. **Substrate and floor** — embodied AI and the simplest organisms: is the physical system the kind of thing that hosts a subject at all? Reaching for the criterion before the kind is identified treats a case where the framework has a positive account as though it were as open as one where it has registered a debt.
 
 ## Interruption Is Not Cessation
 
@@ -92,7 +92,7 @@ The decision-relevant consequence is that absence of report, absence of response
 
 The far end of dementia is where this framework is least comfortable, and the discomfort is structural rather than a gap awaiting research.
 
-P-MS2 is unambiguous about the criterion's consequence: where the capacity for valenced experience is irreversibly gone, intrinsic status goes with it, and what remains owed concerning that person — prior wishes, history, standing relationships — is owed derivatively rather than on a second ground of status. [[moral-status-threshold-or-degrees|The threshold article]] ties this to the refusal of McMahan's respect tier, which would give such a patient a ground of standing the capacity's loss does not touch; declining it is what having a single status-conferring property means.
+P-MS2 is unambiguous about the criterion's consequence: where the capacity for valenced experience is irreversibly gone, intrinsic status goes with it, and what remains owed concerning that person — prior wishes, history, standing relationships — is owed derivatively rather than on a second ground of status. [[moral-status-threshold-or-degrees|The threshold article]] ties this to the refusal of McMahan's respect tier, which would give such a patient a ground of standing the capacity's loss does not touch; declining it is what having a single status-conferring property means. That consequence reaches only patients whose capacity has gone, and advanced dementia is no evidence of that: a clinical review reports more pain in severe than in milder dementia and no reduced vulnerability to it in Alzheimer's or vascular dementia (Achterberg et al. 2020).
 
 Now the part that governs decisions. *Irreversible* in P-MS2 is read **modally and indexed to the subject, not clinically**: the capacity is gone when no nomologically possible intervention would return valenced experience to *this* subject. So status does not move with medical progress, which changes the evidence for the crossing rather than the crossing. And the crossing is **undated** — P-SC3 declines to date the channel's cessation, holding that the interface reading of brain death leaves open how consciousness manifests without saying whether the pairing terminates.
 

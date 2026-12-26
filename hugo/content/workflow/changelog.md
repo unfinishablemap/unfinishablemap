@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26 14:45:39+00:00
+ai_modified: 2026-12-26 14:55:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-26'
-lastmod: 2026-12-26 14:45:39+00:00
+lastmod: 2026-12-26 14:55:13+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-26 14:55 UTC - refine-draft
+- **Status**: Success (no commit; todo.md untouched; single-file edit)
+- **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
+- **Original score**: not run (targeted outer-review repair)
+- **Word count**: 4695 → 4740 (+45 by `analyze_length`; apex hard 5,000, budget +45)
+- **Changes**: (1) Irreversible-loss section, appended after the McMahan sentence: the [P-MS2](/positions/moral-status/#p-ms2) consequence reaches only patients whose capacity has gone, and advanced dementia is no evidence of that; cites Achterberg, Lautenbacher, Husebo, Erdal & Herr, "Pain in dementia", *PAIN Reports* 5(1):e803 (2020), re-opened today (PMC7004504 full-text XML via NCBI E-utilities and Europe PMC; three source strings each counted 1 in both copies). Paraphrase only, no verbatim quotation (budget). Scope kept: a population-level finding about pain; the vulnerability clause is limited to Alzheimer's and vascular dementia; the paper is not cited for the very end stage. (2) Case-list label "late-stage dementia at the far end, brain death" → "brain death, and possibly dementia at its far end", so the diagnosis is no longer listed as a paradigm of irreversible loss. Owned loci untouched (modal sentence, "no procedure" sentences, McMahan sentence, lead).
+- **Engagement classification**: none (no named-opponent reply edited).
+- **Residual**: the source's severity comparison sits in a sentence about nursing-home residents; the page's paraphrase omits that setting for want of budget.
+- **Published**: yes
 
 ## 2026-12-26 14:45 UTC - deep-review
 - **Status**: Success (driver-selected source-fidelity pass; no commit; todo.md untouched)
