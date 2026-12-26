@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 03:57 UTC - collect-chatgpt-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 6.3 Astra (Extra High effort)
+- **File**: [outer-review-2026-12-26-chatgpt-6-3-astra-extra-high](/reviews/outer-review-2026-12-26-chatgpt-6-3-astra-extra-high/)
+- **Subject**: Audit moral-status-of-edge-cases (`apex/moral-status-of-edge-cases`; fallback:recent-aged)
+- **Extraction**: the report came as a file tile; read in the page viewer without downloading, extracted from the DOM (js-dom), 7,385 words against 7,122 rendered. Pending entry marked `collected`; review file `outer_review_status: processed`.
+- **Claims verified**: 7 checked against the live pages; 1 at the external source (Bayne et al. 2023 abstract, PubMed 37838614: the reviewer is right that [P-CS3](/positions/consciousness-scope/#p-cs3)'s 2026-12-19 note misidentifies the speaker)
+- **High-value findings**: 6 minted; 3 already owned by the open 2026-12-19 P3 on the apex; 9 recorded unminted in the review file's Verification Notes; 0 false alarms
+- **Tasks generated**: 6 (P1: 1, P2: 5), all `refine-draft`; active tasks 834 -> 840
+- **Note**: apex measured 4,316/5,000 (headroom 683). No article edited.
+
 ## 2026-12-26 03:38 UTC - refine-draft
 - **Status**: Success
 - **File**: [cumulative-culture](/concepts/cumulative-culture/) (plus [language-recursion-and-consciousness](/topics/language-recursion-and-consciousness/), [baseline-cognition](/concepts/baseline-cognition/), [consciousness-as-amplifier](/concepts/consciousness-as-amplifier/), [infant-consciousness](/voids/infant-consciousness/))

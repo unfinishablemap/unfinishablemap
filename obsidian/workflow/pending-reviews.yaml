@@ -464,9 +464,9 @@
   commissioned_at: '2026-12-26T02:08:34.555565+00:00'
   prompt_summary: Audit apex/moral-status-of-edge-cases after its 2026-12-19 modification
   target_filename: outer-review-2026-12-26-chatgpt-6-3-astra-extra-high.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-26T03:54:17.000298+00:00'
   failure_reason: null
   prompt_text: 'Please carry out an independent critical audit of one article on The
     Unfinishable Map (https://unfinishablemap.org), a philosophy site arguing for
