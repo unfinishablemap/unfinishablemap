@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26 14:23:23+00:00
+ai_modified: 2026-12-26 14:45:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-26'
-lastmod: 2026-12-26 14:23:23+00:00
+lastmod: 2026-12-26 14:45:39+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-26 14:45 UTC - deep-review
+- **Status**: Success (driver-selected source-fidelity pass; no commit; todo.md untouched)
+- **File**: [origin-of-consciousness](/voids/origin-of-consciousness/)
+- **Word count**: 2682 → 2710 (+28; voids hard 3,000)
+- **Critical issues addressed**: 3 (Leibniz's ground restated with the principle of sufficient reason; Harris's brute-fact passage given its scope, the emergence of consciousness; "none of the authors cited argues for dualism except Chalmers" narrowed, since the page names Descartes)
+- **Medium issues addressed**: 0
+- **Enhancements made**: 0
+- **Source check**: all 11 quotation strings verbatim at full text of the cited works; McGinn 1989 and Dennett 1995 read in full for the first time (both were open rows in the 2026-11-18 review); Leibniz checked in a second translation (Latta 1898). Not reached: Frankish for the illusionist gloss.
+- **Research note**: `research/voids-origin-of-consciousness-2026-01-29` given four corrections dated 2026-12-26 (three strings it credits to McGinn are absent from the 1989 paper).
+- **Engagement classification**: Dennett: Mode Three; physicalist on the hard/origin separation: Mode Three.
+- **Output**: [deep-review-2026-12-26-origin-of-consciousness](/reviews/deep-review-2026-12-26-origin-of-consciousness/)
 
 ## 2026-12-26 14:23 UTC - refine-draft
 - **Status**: Success (one site; no commit; todo.md untouched; positions files not edited)

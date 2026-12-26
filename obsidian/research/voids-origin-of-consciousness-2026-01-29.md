@@ -3,7 +3,7 @@ title: "Research Notes - Voids: The Origin of Consciousness"
 created: 2026-01-29
 modified: 2026-01-29
 human_modified: null
-ai_modified: 2026-11-18T08:25:12+00:00
+ai_modified: 2026-12-26T14:44:02+00:00
 draft: false
 target_section: voids
 topics:
@@ -52,6 +52,7 @@ The hard problem of consciousness asks how physical processes produce subjective
 - **URL**: https://www.samharris.org/blog/the-mystery-of-consciousness
 - **Type**: Essay
 - *[Corrected 2026-11-18: the first key point ("illuminated by sentience") is in Part I (11 October 2011) at this URL. The "exceeded only by the mystery" and "brute fact that neglects to explain itself" passages are both in Part II, "The Mystery of Consciousness II" (19 October 2011), https://www.samharris.org/blog/the-mystery-of-consciousness-ii, and are absent from Part I. Harris's brute-fact line is tentative: the next sentence reads "Consciousness might represent a terminus of this sort." The Quote line below omits the closing words "in this universe".]*
+- *[Corrected 2026-12-26: the Tenet alignment line below overreads Harris. Part I says "I do not agree with Descartes's dualism", and Part II's brute-fact passage concerns "the emergence of consciousness" from unconscious processes ("Perhaps the emergence of consciousness is simply incomprehensible in human terms"), not the origin question as this note separates it. He is sympathetic to McGinn's mysterianism and argues for no dualism.]*
 - **Key points**:
   - "Consciousness—the sheer fact that this universe is illuminated by sentience—is precisely what unconsciousness is not"
   - No description of unconscious complexity will fully account for consciousness
@@ -98,6 +99,7 @@ The hard problem of consciousness asks how physical processes produce subjective
 - **URL**: https://plato.stanford.edu/entries/leibniz-mind/
 - **Type**: Encyclopedia
 - *[Corrected 2026-11-18: "Why is there something rather than nothing?" is from *Principles of Nature and Grace* (1714) §7, not the *Monadology*; the mill is *Monadology* §17. Leibniz's ground is that "nothing is simpler and easier than something" (Bennett's rendering); "if nothing existed, no explanation would be needed" is this note's gloss, not his. He held the question has an answer (a necessary being, §8).]*
+- *[Corrected 2026-12-26: Leibniz asks the question on the strength of the principle of sufficient reason, stated in the same section; "simpler and easier" is added in its support. Latta's 1898 translation: "This principle being laid down, the first question we are entitled to put will be -- Why does some thing exist rather than nothing? For 'nothing' is simpler and easier than 'something.'" Quote the simplicity remark with the principle, not as his whole ground.]*
 - **Key points**:
   - Leibniz's mill argument: "perception and that which depends upon it are inexplicable on mechanical grounds"
   - If we entered a machine that thinks, "we should, on examining its interior, find only parts which work one upon another, and never anything by which to explain a perception"
@@ -110,6 +112,7 @@ The hard problem of consciousness asks how physical processes produce subjective
 - **URL**: https://en.wikipedia.org/wiki/Cognitive_closure_(philosophy)
 - **Type**: Encyclopedia
 - *[Corrected 2026-11-18: the quoted strings in this block are from Wikipedia and were not checked against McGinn (1989), whose text could not be obtained. The Quote line ("biological organisms, not angels") is not established as McGinn's wording; do not quote it as his. McGinn holds consciousness to be a natural phenomenon.]*
+- *[Corrected 2026-12-26: McGinn (1989) has now been read in full (scan of the *Mind* printing). In the paper: "A type of mind M is cognitively closed with respect to a property P (or theory T) if and only if the concept-forming procedures at M's disposal cannot extend to a grasp of P (or an understanding of T)"; "Consciousness, in short, must be a natural phenomenon, naturally arising from certain organizations of matter"; "The approach I favour is naturalistic but not constructive"; he classes Cartesian dualism with the supernatural "solutions" he rejects. The problems/mysteries distinction is credited to Chomsky in his footnote 3. Absent from the paper (zero hits, shorter cores tried: "perimeter", "anatomy", "angel", "biological limitations", "permanent and inherent"): "The problem is one of permanent and inherent biological limitations", "The perimeter of our conceptual anatomy making itself felt", and the Quote line. Do not quote any of the three as McGinn 1989. The "Supports Occam's Razor Has Limits" alignment line is this note's, not his.]*
 - **Key points**:
   - A mind can be "cognitively closed" to certain properties—the properties exist but the mind's concept-forming procedures cannot grasp them
   - Draws on Chomsky's distinction between "problems" (solvable in principle) and "mysteries" (human cognition unequipped to understand)
@@ -265,6 +268,8 @@ AI faces the same containment problem as humans. But AI might have *different* c
 AI trained on human discourse inherits human framings of the question. An AI cannot easily think outside the conceptual vocabulary its training provides. The origin void might require conceptual resources neither humans nor current AI possess.
 
 ## Connection to Tenets
+
+*[Corrected 2026-12-26: this section predates the Map's ruling that no tenet is supported by the origin void ([[positions/voids-as-evidence#^p-v3|P-V3]] suspends the cumulative step). Do not re-mine its claims that the void "exemplifies" a tenet, that the simplest assumption "fails", or that indexicality "supports collapse interpretations"; the article now states each tenet as illustrated or not engaged, and treats the difficulty as equally consistent with a hard but ordinary problem.]*
 
 ### Most Relevant Tenet
 

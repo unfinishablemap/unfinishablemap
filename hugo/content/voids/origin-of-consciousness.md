@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-29
-ai_modified: 2026-11-18 08:24:14+00:00
+ai_modified: 2026-12-26 14:43:45+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -11,7 +11,7 @@ concepts:
 - '[[dualism]]'
 - '[[explanatory-gap]]'
 created: 2026-01-29
-date: &id001 2026-01-29
+date: &id001 2026-12-26
 description: Why does any experience exist at all? The Map separates this from the
   hard problem and weighs the contested argument that a questioner inside experience
   cannot answer it.
@@ -23,8 +23,8 @@ embedded_videos:
   url: https://www.youtube-nocookie.com/embed/Lc5N5ne9C_k
 human_modified: null
 last_curated: null
-last_deep_review: 2026-11-18 08:24:14+00:00
-lastmod: 2026-11-18 08:24:14+00:00
+last_deep_review: 2026-12-26 14:43:45+00:00
+lastmod: 2026-12-26 14:43:45+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -53,7 +53,7 @@ The Map classes this void as a candidate for the *unexplorable*, and that classi
 
 ## The Question's Structure
 
-The origin question parallels the one Leibniz posed in *Principles of Nature and Grace* (1714, §7): "Why is there something rather than nothing?" His ground for asking was that "nothing is simpler and easier than something", so the existence of anything calls for a reason. Leibniz thought the question had an answer, a necessary being; the Map borrows the question's form and leaves his answer aside. Applied to consciousness: if a universe physically identical to ours but without experience is coherent (the zombie world of Chalmers 1996, whose conceivability is contested below), then physical structure does not entail consciousness, and its existence calls for a reason of its own.
+The origin question parallels the one Leibniz posed in *Principles of Nature and Grace* (1714, §7): "Why is there something rather than nothing?" He asks it on the strength of the principle of sufficient reason, adding that "nothing is simpler and easier than something", so the existence of anything calls for a reason. Leibniz thought the question had an answer, a necessary being; the Map borrows the question's form and leaves his answer aside. Applied to consciousness: if a universe physically identical to ours but without experience is coherent (the zombie world of Chalmers 1996, whose conceivability is contested below), then physical structure does not entail consciousness, and its existence calls for a reason of its own.
 
 The Map sets the two questions side by side:
 
@@ -84,7 +84,7 @@ Three responses are available.
 
 ### Brute Fact
 
-One response treats consciousness as a brute fact, something that simply is. Sam Harris, sympathetic to those who judge the impasse total, puts the possibility tentatively: "Every chain of explanation must end somewhere—generally with a brute fact that neglects to explain itself. Consciousness might represent a terminus of this sort."
+One response treats consciousness as a brute fact, something that simply is. Sam Harris, sympathetic to those who judge the impasse total, puts the possibility tentatively: "Every chain of explanation must end somewhere—generally with a brute fact that neglects to explain itself. Consciousness might represent a terminus of this sort." His subject there is the emergence of consciousness from unconscious processes; the Map carries the thought over to the origin question.
 
 This is intellectually honest but unsatisfying. Accepting consciousness as brute fact doesn't resolve the question; it declares the question unanswerable. The declaration may be correct. But "brute fact" names the void rather than filling it.
 
@@ -156,7 +156,7 @@ Either way, AI trained on human discourse inherits human framings. The origin vo
 
 None of the Map's [tenets](/tenets/) is supported by the origin void; the voids register has [suspended the cumulative step](/positions/voids-as-evidence/#p-v3) by which a catalogue of such limits would carry evidential weight.
 
-**[Dualism](/tenets/#dualism)** shapes the form the question takes here and gains no evidence from it. The Map holds on other grounds that consciousness is irreducible. On that commitment, whatever explains the physical world does not thereby explain experience, so experience needs an account of its own, which the Map does not have. That is a cost of the commitment. Others read the same limit differently. A physicalist holds that explaining the relevant physical processes would explain why consciousness exists. An illusionist holds that what needs explaining is why it seems to us that our experiences have what-it-is-like properties. McGinn, a naturalist, reads the limit as a fact about human cognition. The difficulty of the question does not discriminate among these readings, and none of the authors cited argues for dualism except Chalmers, whose naturalistic dualism is argued from the hard problem and not from this limit.
+**[Dualism](/tenets/#dualism)** shapes the form the question takes here and gains no evidence from it. The Map holds on other grounds that consciousness is irreducible. On that commitment, whatever explains the physical world does not thereby explain experience, so experience needs an account of its own, which the Map does not have. That is a cost of the commitment. Others read the same limit differently. A physicalist holds that explaining the relevant physical processes would explain why consciousness exists. An illusionist holds that what needs explaining is why it seems to us that our experiences have what-it-is-like properties. McGinn, a naturalist, reads the limit as a fact about human cognition. The difficulty of the question does not discriminate among these readings. Of the authors cited for the difficulty, only Chalmers argues for dualism, and he argues it from the hard problem, not from this limit.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)** is illustrated, no more. The persistence of the question is consistent with reality exceeding our explanatory frameworks, and equally with a hard but ordinary problem; a physicalist can grant the difficulty.
 
