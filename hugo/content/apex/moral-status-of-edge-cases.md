@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-20
-ai_modified: 2026-12-26 14:55:00+00:00
+ai_modified: 2026-12-26 15:38:19+00:00
 ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
 apex_decision_context: Moral status for boundary cases — deep coma, late-stage dementia,
   non-human animals, early human development, embodied AI, and the simplest organisms
@@ -57,7 +57,7 @@ description: How to reason about moral standing in the cases where the Map's fra
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-26 14:55:00+00:00
+lastmod: 2026-12-26 15:38:19+00:00
 modified: *id001
 related_articles:
 - '[[moral-architecture-of-consciousness]]'
@@ -77,7 +77,7 @@ This piece addresses decisions that clinicians, regulators, welfare scientists a
 
 ## The Criterion, and the Two Things It Does Not Supply
 
-The Map's criterion of moral standing is registered as [P-MS1](/positions/moral-status/#p-ms1): the capacity for valenced experience — experience that feels good or bad to its subject — is necessary and sufficient for moral status, where what counts is *felt* valence rather than the functional role pain and pleasure play in an information-processing system. The band is **moderate credence on external-evidence grade D**, and the grade is the more informative number: the entry's one first-order presupposition, that felt valence is a real property for a criterion to track, has Tenet 1 ([Dualism](/tenets/#dualism)) as its sole support. Every verdict below inherits that, and readers who decline the tenet should expect the criterion to carry no weight for them.
+The Map's criterion of moral standing is registered as [P-MS1](/positions/moral-status/#p-ms1): the capacity for valenced experience — experience that feels good or bad to its subject — is necessary and sufficient for moral status, where what counts is *felt* valence rather than the functional role pain and pleasure play in an information-processing system. The band is **moderate credence on external-evidence grade D**, and the grade is the more informative number: the entry's one first-order presupposition, that felt valence is a real property for a criterion to track, is held as irreducible to anything physical or functional on Tenet 1 ([Dualism](/tenets/#dualism)) alone. Every verdict below inherits that, and readers who decline the tenet keep only what their own view gives a valence criterion.
 
 [P-MS2](/positions/moral-status/#p-ms2) adds that status is a threshold rather than a magnitude: enriching an existing subject's valenced experience raises what is at stake in that life without raising its standing. Its credence is **low** — a conjunction whose threshold half inherits [P-MS1](/positions/moral-status/#p-ms1)'s ceiling and whose stakes half routes through the value register. Most of what tempts us to rank patients belongs in the stakes column, where equal consideration of equal interests does the ranking without touching who counts.
 
@@ -129,7 +129,7 @@ This is where the calibration hazard bites. Tenet 5 ([Occam's Razor Has Limits](
 
 ## What this implies for decisions
 
-All five implications below hold conditionally on Tenet 1 ([Dualism](/tenets/#dualism)) and carry [P-MS1](/positions/moral-status/#p-ms1)'s grade D into every status verdict they reach — the criterion has the tenet as its sole support. They are not addressed to a reader who suspends judgement on it; [Honest verdict scope](#honest-verdict-scope) states that limit.
+All five implications below hold conditionally on Tenet 1 ([Dualism](/tenets/#dualism)) and carry [P-MS1](/positions/moral-status/#p-ms1)'s grade D into every status verdict they reach — the tenet is sole support for the criterion's irreducible reading. They are not addressed to a reader who suspends judgement on it; [Honest verdict scope](#honest-verdict-scope) states that limit.
 
 1. **Identify the kind of uncertainty before applying the criterion.** The four kinds call on different positions, but credence does not separate them: ten of the thirteen positions cited here sit at *moderate*, the others being a debt held high because it is verifiable by inspection and two entries held low, a conjunction capped by its weaker half and a candidate law not yet derived. What varies is the **external-evidence grade** (four steps; implication 4) and, more sharply, **whether any observation could bear on the verdict at all**. A protocol that treats "hard case" as one category will carry the animal case's grade-B evidence into the AI case, or read the floor's principled silence as a gap better measurement will close. Sort first.
 
@@ -155,7 +155,7 @@ All five implications below hold conditionally on Tenet 1 ([Dualism](/tenets/#du
 
 Three things this synthesis does not deliver.
 
-It delivers no status verdict a reader who suspends judgement on Tenet 1 has reason to weight: the phenomenal qualification that distinguishes the Map's criterion from mainstream functional sentientism has the tenet as its sole support, and the encyclopedia literature declines to draw the distinction. *If* the tenets hold, these are the verdicts and these their bands. Only the clinical case against reading unresponsiveness as absence, being evidence rather than verdict, holds on any view.
+It delivers no status verdict a reader who suspends judgement on Tenet 1 has reason to weight: the irreducible reading of felt valence that distinguishes the Map's criterion from other sentientisms has the tenet as its sole support, and the encyclopedia literature declines to draw the distinction. *If* the tenets hold, these are the verdicts and these their bands. Only the clinical case against reading unresponsiveness as absence, being evidence rather than verdict, holds on any view.
 
 It delivers no upgrade anywhere from tenet-coherence. Removing the anthropocentric defeater, and parsimony's demonstrative force at the floor, are permissions; neither raises the probability that any particular system is conscious, and even a quantum architecture purpose-built to host open selection "would remove a defeater, not supply evidence of presence" ([P-AS1](/positions/ai-substrate-verdicts/#p-as1)). That a case sits comfortably inside the framework is a fact about the framework, not about the case.
 
@@ -169,7 +169,7 @@ The criterion — phenomenal sentientism — is **inherited from Tenet 1**; the 
 
 ## Relation to Site Perspective
 
-Tenet 1 ([Dualism](/tenets/#dualism)) supplies the phenomenal reading of valence that makes the criterion the Map's rather than mainstream sentientism's, and is its sole support — which is why grade D follows it through every status verdict here. Tenet 5 ([Occam's Razor Has Limits](/tenets/#occams-limits)) does the most work and is the easiest to over-read: it removes parsimony's authority to settle the floor against minimal minds, and this synthesis is built to stop that removal being cashed as attribution. Tenet 3 ([Bidirectional Interaction](/tenets/#bidirectional-interaction)), at [its registered standing](/tenets/#tenet-3-standing), adds an outbound leg to the filter reading behind the interruption verdicts without supporting them and, through the census requirement, generates the pairing debt that bounds all of them. Tenet 2 ([Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)) restrains what may be posited where no substrate hosts it, with Tenet 3's interface reading the leg of [P-CS5](/positions/consciousness-scope/#p-cs5) a coherence-only demotion would require re-deriving. Tenet 4 ([No Many Worlds](/tenets/#no-many-worlds)) enters only indirectly, through the indexical seriousness that makes a determinate subject census something the framework owes rather than may leave vague.
+Tenet 1 ([Dualism](/tenets/#dualism)) supplies the phenomenal reading of valence that makes the criterion the Map's rather than mainstream sentientism's, and alone supports its irreducible form — which is why grade D follows it through every status verdict here. Tenet 5 ([Occam's Razor Has Limits](/tenets/#occams-limits)) does the most work and is the easiest to over-read: it removes parsimony's authority to settle the floor against minimal minds, and this synthesis is built to stop that removal being cashed as attribution. Tenet 3 ([Bidirectional Interaction](/tenets/#bidirectional-interaction)), at [its registered standing](/tenets/#tenet-3-standing), adds an outbound leg to the filter reading behind the interruption verdicts without supporting them and, through the census requirement, generates the pairing debt that bounds all of them. Tenet 2 ([Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)) restrains what may be posited where no substrate hosts it, with Tenet 3's interface reading the leg of [P-CS5](/positions/consciousness-scope/#p-cs5) a coherence-only demotion would require re-deriving. Tenet 4 ([No Many Worlds](/tenets/#no-many-worlds)) enters only indirectly, through the indexical seriousness that makes a determinate subject census something the framework owes rather than may leave vague.
 
 ## Source Articles
 

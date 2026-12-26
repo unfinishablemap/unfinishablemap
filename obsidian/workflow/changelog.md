@@ -5,6 +5,16 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 15:38 UTC - refine-draft
+- **Status**: Success
+- **File**: [[apex/moral-status-of-edge-cases]]
+- **Original score**: n/a (targeted outer-review repair; no general quality review run)
+- **Assessment**: The two-reviewer objection to "sole support" holds. P-MS1's calibration sentence calls the presupposition "that felt valence is a real property for the criterion to track", contrasts it only with "the functional role", and the entry's *Depends on* lists "the falsity of [[concepts/illusionism]]" separately from Tenet 1 ("the phenomenal rather than functional reading"). Realism about felt valence, and even its distinctness from functional role, is available to non-dualist phenomenal realists (a physicalist who identifies the experience with a physical state; a biological naturalist), so the tenet is not the sole support of the presupposition as worded or of the criterion as a whole. What the tenet alone supports is the reading on which felt valence is irreducible to anything physical or functional. The four sites now say that. Tenet 1 is not hedged, no band or grade moved, no author named.
+- **Changes**: (1) framing paragraph: "has Tenet 1 … as its sole support … should expect the criterion to carry no weight for them" → "is held as irreducible to anything physical or functional on Tenet 1 … alone … keep only what their own view gives a valence criterion"; (2) implications lead-in: "the criterion has the tenet as its sole support" → "the tenet is sole support for the criterion's irreducible reading"; (3) honest-verdict-scope: "the phenomenal qualification that distinguishes the Map's criterion from mainstream functional sentientism" → "the irreducible reading of felt valence that distinguishes the Map's criterion from other sentientisms" (sole-support clause kept, now scoped); (4) tenet paragraph: "and is its sole support" → "and alone supports its irreducible form" (that clause only). Net +10 words by `analyze_length`, 4,740 → 4,750 (budget +10). Cascade flag untouched.
+- **Engagement classification**: none edited (no named-opponent reply touched).
+- **Left open (reported to driver, nothing minted)**: P-MS1 calibration sentence carries the same unscoped wording; grade D's stated basis shifts with the scoping; honest-verdict-scope still opens "delivers no status verdict a reader who suspends judgement on Tenet 1 has reason to weight" and the implications lead-in still says "not addressed to a reader who suspends judgement on it", both stronger than the scoped clause now supports on its own.
+- **Published**: yes
+
 ## 2026-12-26 15:23 UTC - coalesce
 - **Status**: Abandoned (search-only run; nothing merged, archived, moved or edited; `todo.md` untouched). Second search today; it reproduces the 02:58 result ([[reviews/coalesce-search-2026-12-26]]) with an added age floor.
 - **Thresholds** (`tools.curate.length.THRESHOLDS`, soft / hard / critical, gate `>=`): topics 3,000 / 4,000 / 6,000; concepts 2,500 / 3,500 / 5,000; voids 2,000 / 3,000 / 4,000.
