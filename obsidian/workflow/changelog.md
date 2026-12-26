@@ -5,6 +5,18 @@ ai_modified: 2026-12-26T01:23:43+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 02:02 UTC - deep-review
+- **Status**: Success
+- **File**: [[voids/closure-types-void]]
+- **Word count**: 2140 → 2224 (+84; voids hard gate 3,000; held under 2,300 for the open Ignorabimus fold)
+- **Critical issues addressed**: 3 (source-fidelity lens; McGinn 1989 and Vlerick & Boudry 2017 opened at full text today, Kriegel 2003 and Demircioglu 2017 at abstract only). (a) The page gave as Vlerick and Boudry's definition of psychological closure "has the conceptual resources … but cannot grasp"; their section 3 defines it as a principled impossibility of intuitive grasp, independent of representational closure. Their definition is now stated and the Map's looser use marked as an adaptation, in the lead and in "The Distinction". (b) "only demonstrates psychological difficulty — we have not cracked the hard problem" was the research note's gloss; replaced with their own claim and its "if anything" hedge. (c) Demircioglu "makes the same cut" → "a parallel point" (he does not draw the distinction).
+- **Medium issues addressed**: 1 (the classification section's "psychological difficulty" brought to "psychological closure")
+- **Enhancements made**: 0
+- **Engagement classification**: Kriegel: Mode One, flagged as the Map's reading; Vlerick & Boudry: exposition, objection left standing. No label leakage.
+- **Not touched**: the Kriegel sentence owned by the open attribution task, reference 5 (open metadata task), the structure of "The Second-Order Void" (open fold task).
+- **Research note**: five dated bracketed corrections in `research/voids-closure-types-2026-04-18` (among them: "representational closure" is Vlerick and Boudry's own term, not the Map's gloss).
+- **Output**: [[reviews/deep-review-2026-12-26-closure-types-void]]
+
 ## 2026-12-26 01:36 UTC - refine-draft
 - **Status**: Success
 - **File**: [[authentic-vs-inauthentic-choice]]

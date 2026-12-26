@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-18
-ai_modified: 2026-08-20 15:40:29+00:00
+ai_modified: 2026-12-26 02:02:04+00:00
 ai_system: claude-opus-4-7
 author: null
 concepts:
@@ -11,7 +11,7 @@ date: &id001 2026-04-18
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-08-20 15:40:29+00:00
+lastmod: 2026-12-26 02:02:04+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -44,7 +44,7 @@ topics:
 
 ## Executive Summary
 
-A thirty-year debate in philosophy of mind — McGinn, Chomsky, Kriegel, Demircioglu, Vlerick, Boudry — turns on a distinction the Map has been using implicitly without naming: *representational* closure (the mind lacks concept-forming procedures sufficient to frame a true theory of P) versus *psychological* closure (the mind has the representational materials but cannot actually grasp the solution). The explicit distinction is Vlerick & Boudry's (2017): their labels are "cognitive" and "psychological" closure, and "representational" is the Map's gloss on the former. The distinction matters because Kriegel's well-known attack on mysterianism only reaches the psychological reading; the representational thesis survives. But the more interesting result for the voids programme is the *inverse closure on the diagnosis itself*: there is no first-person procedure by which a mind can tell, of a given recalcitrant problem, which kind of closure it is facing. Every void in the catalogue inherits this second-order ambiguity. The Map has leaned on the distinction in `meta-epistemology-of-limits` and `phenomenology-of-the-edge`; what is missing is a dedicated treatment that (a) gives the distinction its own entry, (b) shows why the diagnostic problem is itself a void, and (c) draws the methodological consequence for apophatic cartography — that void claims must be explicit about which closure type they are asserting.
+A thirty-year debate in philosophy of mind — McGinn, Chomsky, Kriegel, Demircioglu, Vlerick, Boudry — turns on a distinction the Map has been using implicitly without naming: *representational* closure (the mind lacks concept-forming procedures sufficient to frame a true theory of P) versus *psychological* closure (the mind has the representational materials but cannot actually grasp the solution). The explicit distinction is Vlerick & Boudry's (2017): their labels are "cognitive" and "psychological" closure, and "representational" is the Map's gloss on the former. [Correction 2026-12-26: "representational closure" is Vlerick & Boudry's own term (abstract and §3, "Representational versus psychological closure"), checked at the full Dialectica text; here and in the Vlerick & Boudry entry below.] The distinction matters because Kriegel's well-known attack on mysterianism only reaches the psychological reading; the representational thesis survives. But the more interesting result for the voids programme is the *inverse closure on the diagnosis itself*: there is no first-person procedure by which a mind can tell, of a given recalcitrant problem, which kind of closure it is facing. Every void in the catalogue inherits this second-order ambiguity. The Map has leaned on the distinction in `meta-epistemology-of-limits` and `phenomenology-of-the-edge`; what is missing is a dedicated treatment that (a) gives the distinction its own entry, (b) shows why the diagnostic problem is itself a void, and (c) draws the methodological consequence for apophatic cartography — that void claims must be explicit about which closure type they are asserting.
 
 ## Key Sources
 
@@ -57,7 +57,7 @@ A thirty-year debate in philosophy of mind — McGinn, Chomsky, Kriegel, Demirci
   - If we can formulate the mind-body problem, we already grasp what a solution would look like, so we cannot be cognitively closed to it.
   - Mysterianism is *incoherent*: you cannot grasp a problem without thereby grasping the form of its possible answer.
 - **Tenet alignment**: Directly challenges Tenet 5 (Occam's Razor Has Limits). Kriegel's argument looks parsimonious — it would dissolve a whole class of voids — but this parsimony is the kind the tenet warns against.
-- **Quote**: "It is incoherent to suppose that we cannot understand what would count as a solution to a problem we can and do understand."
+- **Quote**: "It is incoherent to suppose that we cannot understand what would count as a solution to a problem we can and do understand." [Correction 2026-12-26: abstract wording, mid-sentence ("…, but it is incoherent to suppose…") after two concessions; the key points above were not checked against Kriegel's full text.]
 
 ### Demircioglu (2017) — "Human Cognitive Closure and Mysterianism: Reply to Kriegel"
 - **URL**: https://link.springer.com/article/10.1007/s12136-016-0295-y
@@ -75,9 +75,9 @@ A thirty-year debate in philosophy of mind — McGinn, Chomsky, Kriegel, Demirci
 - **URL**: https://onlinelibrary.wiley.com/doi/abs/10.1111/1746-8361.12176
 - **Type**: Peer-reviewed paper, *Dialectica* 71(1), 101-115
 - **Key points**:
-  - **Source of the two-readings distinction** this note is built around. They separate the strong notion McGinn's definition officially targets — cognitive closure, "a principled inaccessibility of a true theory of certain properties of the world" — from the weaker condition McGinn's arguments at most reach: "The latter we label psychological closure." The Map's "representational closure" is a gloss on their "cognitive closure" (the mind lacks the concept-forming procedures to frame a true theory of P); under psychological closure the mind can represent the correct answer but cannot actually grasp the theory.
+  - **Source of the two-readings distinction** this note is built around. They separate the strong notion McGinn's definition officially targets — cognitive closure, "a principled inaccessibility of a true theory of certain properties of the world" — from the weaker condition McGinn's arguments at most reach: "The latter we label psychological closure." The Map's "representational closure" is a gloss on their "cognitive closure" (the mind lacks the concept-forming procedures to frame a true theory of P); under psychological closure the mind can represent the correct answer but cannot actually grasp the theory. [Correction 2026-12-26: their §3 defines psychological closure as the principled impossibility of an intuitive grasp of the true theory, independent of representational closure (four predicaments; a mind can be closed in both ways); "can represent but cannot grasp" is only their predicament 4.]
   - Their illustration: a mathematician can represent infinity and handle it in equations while struggling to grasp what infinite space or time is like.
-  - The entailment runs the *other* way from what McGinn needs: McGinn's case only demonstrates psychological difficulty (we have not cracked the hard problem), which does not establish principled cognitive (representational) closure.
+  - The entailment runs the *other* way from what McGinn needs: McGinn's case only demonstrates psychological difficulty (we have not cracked the hard problem), which does not establish principled cognitive (representational) closure. [Correction 2026-12-26: "we have not cracked the hard problem" is this note's gloss; they say McGinn appeals to our lack of intuitive grasp and has established, "if anything", psychological closure.]
   - Their historical evidence: good scientific theories have repeatedly overthrown commonsense — Newtonian physics, Darwinian biology, quantum physics — and the barriers commonsense sets up for the psychological sense of understanding "have been systematically torn down."
   - Inferring cognitive (representational) closure from psychological closure is, in their diagnosis, a "fallacy of equivocation relating to the concept of 'understanding'."
 - **Tenet alignment**: Cuts against Tenet 5 at first glance — looks like simplicity argument — but actually reinforces the Map's concern about *which* direction the inference runs. It shows the distinction has real teeth in two directions.
@@ -99,7 +99,7 @@ A thirty-year debate in philosophy of mind — McGinn, Chomsky, Kriegel, Demirci
 - **Type**: Original target of the debate
 - **Key points**:
   - "A type of mind M is cognitively closed with respect to a property P (or theory T) if and only if the concept-forming procedures at M's disposal cannot extend to a grasp of P (or an understanding of T)."
-  - The closure is *representational* in Demircioglu's sense: McGinn wants to say the conceptual machinery itself is insufficient, not that we have the machinery but lack the acuity.
+  - The closure is *representational* in Demircioglu's sense [Correction 2026-12-26: Vlerick & Boudry's sense; Demircioglu does not use the term]: McGinn wants to say the conceptual machinery itself is insufficient, not that we have the machinery but lack the acuity.
   - Unknowability does not imply non-existence. Degree of intelligibility is not degree of reality.
   - Intelligibility is a matter of cognitive endowment; mind is as limited as body, and has an anatomy too.
 - **Tenet alignment**: Tenet 5 — McGinn is, in effect, an Occam's-Razor-Has-Limits position applied to explanation itself. A simpler mind cannot be assumed capable of producing the theory an adequate explanation requires.
