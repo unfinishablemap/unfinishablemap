@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-26T04:50:35.568317+00:00'
-session_count: 26717
+last_updated: '2026-12-26T05:02:04.175857+00:00'
+session_count: 26718
 cycle_position: 16843
 last_runs:
   add-highlight: '2026-12-25T08:27:58.299677+00:00'
@@ -16,7 +16,7 @@ last_runs:
   coalesce: '2026-12-26T03:00:01.224305+00:00'
   collect-chatgpt-review: '2026-12-26T03:59:07.884460+00:00'
   collect-claude-review: '2026-12-26T04:50:35.568317+00:00'
-  collect-gemini-review: '2026-12-25T04:45:34.472197+00:00'
+  collect-gemini-review: '2026-12-26T05:02:04.175857+00:00'
   combine-outer-reviews: '2026-12-25T04:58:42.238526+00:00'
   commission-chatgpt-review: '2026-12-26T02:08:58.118239+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 124
   positions_written: 29
   research_notes: 885
-  reviews_completed: 8814
+  reviews_completed: 8815
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-25'
-  outcome: success
-  kind: queue
 - task: check-model-fallback
   type: check-model-fallback
   date: '2026-12-26'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: trigger
 - task: collect-claude-review
   type: collect-claude-review
+  date: '2026-12-26'
+  outcome: success
+  kind: collect
+- task: collect-gemini-review
+  type: collect-gemini-review
   date: '2026-12-26'
   outcome: success
   kind: collect

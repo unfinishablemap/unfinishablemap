@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T05:01:02+00:00
+ai_modified: 2026-12-26T05:15:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-26 05:15 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-26
+- **Coverage**: 3/3 reviewers processed (sources: chatgpt-6-3-astra-extra-high, claude-fable-5-2, gemini-4-neon), all on `apex/moral-status-of-edge-cases` (4,316 words; apex hard 5,000; headroom 683)
+- **Clusters**: 8 agreeing in substance and acted on, 3 agreeing in substance and left at their priority, 6 sharing a topic only, 9 singletons, 5 divergences, 8 reviewer false alarms
+- **Tasks upgraded**: 7 (P3→P2: 3, P2→P1: 4). P2→P1: L105 Gutfreund ceiling beside grade B; L131 "low expected stakes"; prokaryotic floor "treat it as permanent"; L75 "no peculiar embarrassment of dualism". P3→P2: the 2026-12-19 apex task (on its L89 withdrawal clause only); the five-tier scale credited to Birch; the P-CS2 vertebrate bands. Each carries one dated `Convergence (2026-12-26 synthesis)` line
+- **Tasks deduplicated**: 0 deleted; 1 `Superseded-by` line (the 2026-12-19 task's L131 item yields to the L131 task)
+- **Task minted**: 1 (P2, `refine-draft`): "sole support" at apex L71, L123, L149 and L163, raised by ChatGPT and Gemini and previously only a carry line. Active tasks 846 → 847
+- **Adjudicated at source**: Bayne et al. 2023 (PubMed abstract and full text via Europe PMC, PMC10660191): ChatGPT's speaker point confirmed, the authors' own wording is "likely to be in place by early infancy, and may even begin before birth", prenatal evidence "generally after 35 weeks". Gutfreund 2024 (full text, PMC11496166): "a subject of belief, beyond the reach of scientific validation" confirmed. Bodien et al. 2024 (PubMed abstract): 60 of 241 and 43 of 112 confirmed, "convenience sample". Wendler 2023 (chapter abstracts deposited with Crossref): the Rachels-derived argument "assumes that some individuals are not morally more important than others", as ChatGPT reported; the chapter is DOI suffix .003.0003, not necessarily chapter 2
+- **Left open**: which source supplies the 15% end of "roughly 15–25%" (Claassen 2019 per ChatGPT and the topic page; Kondziella 2016 per Claude); the direction of precautionary error at L131 (ChatGPT against Claude)
+- **Not done**: no article or positions file edited; no task Notes rewritten; no `Blocked-by` set; no status changed; no commit
+- **Output**: [[reviews/outer-review-synthesis-2026-12-26]]
 
 ## 2026-12-26 05:00 UTC - collect-gemini-review
 - **Status**: Success
