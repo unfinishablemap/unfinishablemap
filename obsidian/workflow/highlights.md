@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-25T08:27:06+00:00'
+ai_modified: '2026-12-26T08:37:53+00:00'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-25'
+modified: '2026-12-26'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-26: A Million Deaths, and No One Suffers the Sum
+
+“I am unable to multiply one man’s suffering by a hundred million,” said Albert Szent-Györgyi. A finding that we damp feeling for groups when expecting a request for money did not replicate in a 2022 study of 1,177. C. S. Lewis: “no one suffers” the sum.
+
+**Type**: insight  
+**Link**: [[numbing-void]]
+
+---
+
 ### 2026-12-25: Is Free Will a Pseudo-Problem? A 1951 Reply
 
 Moritz Schlick called free will a “pseudo-problem” in 1930. In 1951 C. A. Campbell made two demands. On our reading, later compatibilists meet one, backward-looking responsibility; a categorical “could have acted otherwise” is the residue.
@@ -209,16 +218,6 @@ Deaf signers of Nicaraguan Sign Language with few mental-state signs did worse o
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2129850983018602767  
 **Link**: [[inner-speech-and-anendophasia]]
-
----
-
-### 2026-12-06: Model Selection, Parsimony, and What Dualism Owes
-
-Model selection is the strongest statistical case for parsimony, with conditional guarantees. Sober applies AIC to pain and c-fibre firing and sides with identity theory if dissociations prove rare. The dispute is live; the Map owes a probability model.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2129601950186459433  
-**Link**: [[parsimony-epistemology]]
 
 ---
 
