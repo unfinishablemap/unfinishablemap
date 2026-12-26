@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26 14:55:13+00:00
+ai_modified: 2026-12-26 15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
 date: '2026-12-26'
-lastmod: 2026-12-26 14:55:13+00:00
+lastmod: 2026-12-26 15:23:08+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-26 15:23 UTC - coalesce
+- **Status**: Abandoned (search-only run; nothing merged, archived, moved or edited; `todo.md` untouched). Second search today; it reproduces the 02:58 result ([coalesce-search-2026-12-26](/reviews/coalesce-search-2026-12-26/)) with an added age floor.
+- **Thresholds** (`tools.curate.length.THRESHOLDS`, soft / hard / critical, gate `>=`): topics 3,000 / 4,000 / 6,000; concepts 2,500 / 3,500 / 5,000; voids 2,000 / 3,000 / 4,000.
+- **Pool after filters** (sidecar and index pages out; modified in the last 14 days out; created in the last 30 days out): topics 242 of 371 files (127 recently modified), concepts 257 of 370 (112), voids 51 of 125 (73). The created floor excludes nothing.
+- **Pairs whose plain sum leaves 150 words under the hard gate**: topics 0 (two shortest 2,112 + 2,208 = 4,320 against 3,849), concepts 21, voids 0 (1,914 + 2,220 = 4,134 against 2,849). The 21 are all drawn from the seven concepts pages under 1,800 words.
+- **Best near-miss**: `concepts/phenomenal-depth` (1,475) + `concepts/phenomenal-presentation` (1,572), sum 3,047, 453 under the gate. It fails on subject: the only duplicated material is the boundary paragraphs themselves (presentation L54 and L56, 111 words, against depth L48, 65 words), where each page states the other's definition to mark the split (layered structure within a state against the passive mode in which a state is had). A pending P3 refine-draft (generated 2026-12-04) is also open on presentation L44/L56.
+- **Other pairs read and dropped**: `status-of-content` (a single-paper page on Boghossian 1990) and `the-agent-shaped-hole` (a diagnostic across three frameworks) share a subject with no other short page; `perception` + `visual-consciousness` 3,843 and `transactional-interpretation-of-quantum-mechanics` + `contextual-selection-in-quantum-foundations` 3,702 are over the 3,349 ceiling before any overlap is shown, and are a general concept with one modality and two separate proposals.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
 
 ## 2026-12-26 14:55 UTC - refine-draft
 - **Status**: Success (no commit; todo.md untouched; single-file edit)
