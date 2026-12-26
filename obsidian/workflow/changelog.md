@@ -5,6 +5,12 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 20:12 UTC - pessimistic-review
+- **Status**: Success (reports only; no article, position or todo edit; no commit)
+- **Content reviewed**: the positions register after one day of single-entry edits: `positions/consciousness-scope` (P-CS1 to P-CS7), `positions/moral-status` (P-MS1, P-MS2), P-AC1 and P-MC2, read against each other and against `apex/moral-status-of-edge-cases` as it stood at 20:07 UTC
+- **Findings (priority list, 4)**: (1) P-CS2's Asserts names two premises its credences rest on; its Depends on and Would shift if do not carry them, and a shift condition lives only in the dated note; (2) P-CS3 claims P-CS2's reasoning without its condition, explains the same band differently, and asserts an earlier onset than its Argued in page quotes; (3) P-CS5's Asserts was scoped to "behaviour so far measured" while four places in the entry still say the mechanism is complete, and the in-principle scope is in the calibration line only; (4) P-AC1's reason for discounting behavioural evidence would cover P-CS2's animal markers. Two NEEDS-HUMAN questions (what grade B attaches to; whether "none-by-construction" still fits P-CS5); no band move recommended
+- **Output**: [[reviews/pessimistic-2026-12-26c-positions-register-after-piecemeal-edits]]
+
 ## 2026-12-26 19:55 UTC - refine-draft
 - **Status**: Success
 - **File**: [[apex/moral-status-of-edge-cases]]
