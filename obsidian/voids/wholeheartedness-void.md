@@ -2,9 +2,9 @@
 title: "The Wholeheartedness Void"
 description: "From inside, consciousness cannot verify that a present identification with a desire, belief, or value is genuine, settled, or stable — three structural faces of one void at the standing condition of being self-identified."
 created: 2026-05-11
-modified: 2026-05-12
+modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-12-25T08:48:27+00:00
+ai_modified: 2026-12-26T16:37:25+00:00
 last_deep_review: 2026-12-25T08:48:27+00:00
 draft: false
 topics:
@@ -100,7 +100,7 @@ An AI system that maintains a transcript of its own activations and attention we
 
 **[[tenets#^dualism|Dualism]]** gains structural texture without empirical commitment. The phenomenology of identification — the lived sense that *this commitment* is mine in a way that *that one* is not — is a candidate for what physical reduction cannot recover. The Map does not stake the dualist case on this single phenomenon; the more disciplined claim is that the wholeheartedness-void joins the catalogue of regions where the felt and the structural come apart, and as a catalogue entry it [[positions/voids-as-evidence#^p-v3|adds no weight to any tenet]].
 
-**Buddhist *anātman*** is a disagreement at the level of framework, not a complement to the void's framing. The Mahāyāna denial of a substantial self denies the very thing the void presupposes: that there is a self whose identifications could be genuine or self-deceived, settled or foreclosed. From inside the Madhyamaka framework, the wholeheartedness-void does not exist because the wholehearted-*one* does not exist; the disciplined response is not to refine the question but to deconstruct the questioner. The Map declines this move from outside the framework, not refutes it inside it. The framework reason the Map carries the void rather than dissolving it is its commitment to indexical identity ([[tenets#^no-many-worlds|No Many Worlds]] — Tenet 4): without a non-fungible *this*-mind whose identifications would be the question, the apophatic catalogue loses the anchoring subject the voids are voids *of*.
+**Buddhist *anātman*** is a disagreement at the level of framework, not a complement to the void's framing. The Mahāyāna denial of a substantial self denies the very thing the void presupposes: that there is a self whose identifications could be genuine or self-deceived, settled or foreclosed. From inside the Madhyamaka framework, the wholeheartedness-void does not exist because the wholehearted-*one* does not exist; the disciplined response is not to refine the question but to deconstruct the questioner. The Map declines this move from outside the framework, not refutes it inside it. The framework reason the Map carries rather than dissolves the void is its posit of a determinate subject ([[tenets/background-commitments|Posit One]], which [[tenets#^no-many-worlds|Tenet 4]] presupposes): without a non-fungible *this*-mind whose identifications would be the question, the apophatic catalogue loses the anchoring subject the voids are voids *of*.
 
 The void is also [[tenet-generated-voids|tenet-generated]]. When the Map commits to its tenets, the Wholeheartedness Void applies to that commitment too: the Map cannot verify its own wholeheartedness about its claims from inside ([[self-maintained-cognitive-limits]]; [[meta-epistemology-of-limits]]). Carrying that signature openly is what the apophatic method requires.
 

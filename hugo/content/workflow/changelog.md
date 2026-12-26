@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 16:39 UTC - refine-draft
+- **Status**: Success
+- **File**: [wholeheartedness-void](/voids/wholeheartedness-void/)
+- **Source**: check-tenets 2026-12-26, finding 1 (`reviews/tenet-check-2026-12-26.md`)
+- **Original score**: not run (single-sentence tenet re-attribution; the page was deep-reviewed 2026-12-25)
+- **Changes**: Anātman paragraph, Relation to Site Perspective (L103): the ground for carrying the void was "its commitment to indexical identity (No Many Worlds — Tenet 4)"; it is now "its posit of a determinate subject (Posit One, which Tenet 4 presupposes)", matching `tenets.md` L121 (the Map holds the determinate "I" on independent grounds, as Posit One's subject; the tenet presupposes it). Link to `tenets/background-commitments` added (no fragment: 18 corpus uses of that form, 1 heading-fragment use); Tenet 4 link kept. Paid for inside the sentence ("carries the void rather than dissolving it" → "carries rather than dissolves the void"). Consequence clause unchanged.
+- **Prior rulings**: deep-review 2026-06-05 ratified the Tenet 4 attribution when the paragraph was new; `tenets.md` L121 and Posit One postdate that reading and say the opposite, so this pass departs from it. Pessimistic 2026-12-24 ("Tenet 4 is doing no work there") and deep-review 2026-12-25 left the sentence to a later sweep.
+- **Reasoning mode**: engagement with Madhyamaka no-self: Mode Three (framework-boundary marking); unchanged, and the posit is stated as a posit.
+- **Word count**: 2994 → 2994 (+0; voids hard gate 3000)
+- **Not done**: tenet-check secondary note on L99 (Tenet 5 stated one way) is outside this task.
+- **Published**: yes
+
 ## 2026-12-26 16:13 UTC - deep-review
 - **Status**: Success
 - **File**: [conceptual-impossibility](/voids/conceptual-impossibility/)
