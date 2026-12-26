@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T13:45:05+00:00
+ai_modified: 2026-12-26T14:10:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-26 14:10 UTC - refine-draft
+- **Status**: Success (source-fidelity repair; no status, credence, grade, dependency or shift-condition logic changed; no commit; todo.md untouched)
+- **File**: [[positions/moral-status]] (P-MS1 only); secondary [[apex/moral-status-of-edge-cases]] (two loci)
+- **Original score**: n/a (targeted repair from `reviews/outer-review-2026-12-26-claude-fable-5-2.md`; `curate.py review` not run)
+- **Source check (Mogensen)**: "Desire-fulfilment and consciousness", *Philosophical Studies* 183(2):511–529, DOI 10.1007/s11098-025-02455-0 (Crossref: published online 2025-12-20, issue dated 2026, CC BY). FULL TEXT of the published version read from the Oxford Research Archive copy (Springer returned 503 to curl). The reviewer's report is CONFIRMED. Mogensen shares Kagan's intuition, rejects Kagan's lesson that agency suffices, and says that what does the work is "the attribution to that robot of a kind of mental state that corporations saliently lack ... namely, emotion"; he then draws the opposite conclusion from the Map: taken at face value the case "most naturally suggests ... that agency infused with emotion suffices for moral standing in the absence of a capacity for phenomenal consciousness" (1 occurrence), with a stated caution about the intuition. "at least modest credence" (1 occurrence) is his, attached to the view that emotional states are not inherently bound to consciousness and would suffice for welfare subjectivity and moral status without it. The abstract's thesis is that "some individuals without any capacity for consciousness should be counted as welfare subjects" on stated assumptions. So the diagnosis is his, and the register's "The Map's reply is Mogensen's own diagnosis" hid that he uses it against the necessity of consciousness.
+- **Changes (register, P-MS1)**: *Asserts*: "the Map's conation-requirement reply (Feinberg 1974) locates that disagreement rather than settles it" → "(its narrowing of Feinberg 1974) ... without settling it", matching `concepts/sentientism`, which calls the narrowing to conscious wanting the Map's stipulation on Feinberg's text. *Depends on*: "(Feinberg 1974)" → "(narrowing Feinberg 1974)". *Would shift if*, agency limb: the reply sentence now says the Map borrows Mogensen's diagnosis against his reading that emotion-infused agency can suffice without phenomenal consciousness, and that the feltness of such emotion is this entry's commitment, returning the dispute to the valence draw. The clauses "like the conation reply it locates that disagreement rather than settling it" and "Mogensen granting unconscious emotion at least modest credence" were spent to pay for it; the credence phrase is accurate and was cut on length alone. *Last reviewed* 2026-10-31 → 2026-12-26 with an inline `Updated 2026-12-26` note (one sentence).
+- **Changes (apex)**: cascade flag on agency: adds "his *Philosophical Studies* 2025 paper a second argument on that side" after the *PPR* attempt. Evidential-status paragraph: "(Feinberg 1974)" → "the Map's narrowing of Feinberg's (1974) interest criterion", so "independently argued" no longer reads as Feinberg's argument. The Wendler clause before it and the P-MS1 flag before the agency flag are byte-identical.
+- **Length** (`analyze_length`): register 2,815 → 2,815 for the entry text (net 0), → 2,852 with the Updated note (+37, the note alone); the register was already over its 2,500 advisory (open operator decision). Apex 4,598 → 4,615 (+17; hard 5,000).
+- **Convention note**: this register files its dated notes in `positions/moral-status-calibration-history` (12 there, 0 inline before today). The note was placed inline because the driver brief limited the files in scope and the history page is itself 3,682 against 2,500 with an open NEEDS-HUMAN on the split. Moving it there later would return 37 words to the register.
+- **Engagement classification**: Mogensen: framework-boundary marking (Mode Three); the Map does not refute his reading, it names the premise on which the two part. Feinberg: attribution regrade, no engagement mode.
+- **Not done**: Goldstein & Kirk-Giannini not added (per brief). P-MS2's *Argued in* label "the equality argument in general form after Wendler 2023" lags today's Wendler repair: reported, not touched.
+- **Published**: yes
 
 ## 2026-12-26 13:45 UTC - optimistic-review
 - **Status**: Success (reports only; no article, positions file or todo.md edited; no task minted; no commit)
