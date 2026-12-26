@@ -4,7 +4,7 @@ description: "Prior's 1959 relief argument, the B-theorist replies, Parfit's hos
 created: 2026-09-27
 modified: 2026-11-19
 human_modified:
-ai_modified: 2026-11-19T10:42:14+00:00
+ai_modified: 2026-12-26T07:21:32.466449+00:00
 last_deep_review: 2026-11-19T10:42:14+00:00
 draft: false
 topics:
@@ -28,9 +28,20 @@ author:
 ai_system: claude-opus-5-5+claude-fable-5-2
 ai_generated_date: 2026-09-27
 last_curated:
+embedded_videos:
+  - id: PcSPHT8hwT0
+    url: https://www.youtube-nocookie.com/embed/PcSPHT8hwT0
+    embedded: 2026-12-26T07:21:32.466449+00:00
+    source: notebooklm/0228-01-time-bias-and-thank-goodness-thats-over
 ---
 
 When a painful episode ends we say "Thank goodness that's over," and the relief seems to be *about* the pain's being past. A. N. Prior (1959) used this ordinary remark against tenseless theories of time: no tenseless statement dated or indexed to the utterance says what the relief is relief about. The argument opened two debates. In the metaphysics of time, B-theorists answer that tensed *beliefs* are indispensable but tensed *facts* are not. In the theory of rationality, Derek Parfit's hospital case showed that we prefer pains to be past even when that means more pain overall, and Preston Greene and Meghan Sullivan argue that this "future-bias" cannot survive the arguments most philosophers accept against caring more about the near future. The Map treats the felt, tensed character of relief as a genuine datum that any theory of time and mind must accommodate. The datum does not refute the B-theory, and it does not by itself show that time-bias is rational. What it does is fit the Map's picture comfortably: a single world with a settled past and an open future, and a consciousness for which the passage from open to settled is lived.
+
+<details class="yt-embed" data-video-id="PcSPHT8hwT0">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/PcSPHT8hwT0">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## Prior's Argument {#priors-argument}
 

@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-26T06:52:43.661360+00:00'
-session_count: 26725
-cycle_position: 16847
+last_updated: '2026-12-26T07:09:44.335337+00:00'
+session_count: 26726
+cycle_position: 16848
 last_runs:
   add-highlight: '2026-12-25T08:27:58.299677+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-26T01:01:12.204777+00:00'
   pessimistic-review: '2026-12-25T22:43:21.965125+00:00'
   positions-evolve: '2026-12-25T19:23:27.159005+00:00'
-  refine-draft: '2026-12-26T06:39:15.953623+00:00'
+  refine-draft: '2026-12-26T07:09:44.335337+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-26T02:32:39.105070+00:00'
   research-voids: '2026-12-25T10:51:36.495644+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-26'
-  outcome: success
-  kind: cycle
 - task: commission-chatgpt-review
   type: commission-chatgpt-review
   date: '2026-12-26'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-26'
   outcome: success
   kind: trigger
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-26'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/local-tomography-and-the-consciousness-physics-interface/
