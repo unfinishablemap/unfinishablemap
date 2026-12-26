@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 06:22 UTC - refine-draft
+- **Status**: Success
+- **File**: [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/)
+- **Original score**: not scored (targeted outer-review fix; `curate.py review` not run)
+- **Changes**: Implication 4 (L131), from "At the downward end" to "while looking principled": removed the inference from weak marker convergence to "*low expected stakes*". The passage now says weak convergence delivers no negative verdict and lowers credence only where a sensitive test suited to the organism was run and failed (a list short for want of testing records research effort as much as evidence), and that low credence does not by itself make the stakes low, since stakes also depend on the numbers exposed and the severity of the harm (stated without figures or any asserted census, per implication 5). The direction clause ("a rule that scales precaution to markers and stops there will systematically under-protect marker-poor organisms while looking principled") is carried through byte-identical after a semicolon; it belongs to the open 2026-12-19 task and the reviewers disagree on it. Closing sentence unchanged. The reverse danger (very large speculative populations dominating) was left out entirely for budget; no author named, no reference added. Net +49 words (4,321 → 4,370 by `analyze_length`; apex hard 5,000). No named-opponent reply in the edited passage, so no reasoning-mode classification applies.
+- **Published**: yes
+
 ## 2026-12-26 06:11 UTC - refine-draft
 - **Status**: Success
 - **File**: [consciousness-scope](/positions/consciousness-scope/) ([P-CS3](/positions/consciousness-scope/#p-cs3)) and [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/) (the infant-onset sentence, L107)
