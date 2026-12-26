@@ -1,9 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T04:48:47+00:00
+ai_modified: 2026-12-26T05:01:02+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
+
+## 2026-12-26 05:00 UTC - collect-gemini-review
+- **Status**: Success
+- **Reviewer**: Gemini ("Neon High" with Deep Research; slug `gemini-4-neon`, the "4" inferred)
+- **File**: [[outer-review-2026-12-26-gemini-4-neon]]
+- **Collected from**: https://gemini.google.com/app/414225849bf9f537 (commissioned 04:10Z, report stamped 04:31; DOM extraction, 51 slices checksum-matched; 5,943 words)
+- **Subject**: `apex/moral-status-of-edge-cases` (third review of the same subject today)
+- **Claims verified**: 4 at source (Achterberg et al. 2020; Fekete et al. 2016; Gómez-Emilsson & Percy 2023; New York Declaration bands), 1 unreachable (Andrews, Birch & Sebo 2025, 403); 17 findings checked against the page, 4 reviewer false alarms or misreadings recorded
+- **High-value findings**: 2 untasked by siblings (dementia evidence; L75 boundary-problem parity), 8 sharpening existing tasks
+- **Tasks generated**: 2 (P2: 2), both `refine-draft` on the apex; 8 carry lines on open tasks; active tasks 844 → 846
+- **Not done**: no article or positions file edited; no commit
 
 ## 2026-12-26 04:48 UTC - collect-claude-review
 - **Status**: Success
