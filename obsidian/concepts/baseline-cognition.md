@@ -4,7 +4,7 @@ description: "Baseline cognition is what neural systems achieve without consciou
 created: 2026-01-22
 modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-12-26T03:38:08+00:00
+ai_modified: 2026-12-26T17:22:48+00:00
 last_deep_review: 2026-07-10T14:24:13+00:00
 draft: false
 topics:
@@ -199,7 +199,7 @@ The baseline cognition hypothesis could be undermined by:
 
 **No Many Worlds**: Logical reasoning, counterfactual thinking, and metarepresentation require determinate outcomes. Many-worlds accounts struggle with the phenomenology of settling—reaching *this* conclusion rather than merely existing in a branch where it happened.
 
-**Occam's Razor Has Limits**: The simplest hypothesis—neural complexity alone explains the gap, consciousness is epiphenomenal—fails the systematic pattern, empirical dissociations, and training effects.
+**Occam's Razor Has Limits**: Simplicity cannot settle, either way, whether neural complexity alone explains the gap with consciousness idle. The systematic pattern, dissociations and training effects fit the Map's reading and corroborate Bidirectional Interaction at most: [[consciousness-and-cognitive-distinctiveness#what-the-comparative-pattern-can-and-cannot-establish|an accompaniment reading predicts them too]], crediting each to accompanying neural processes.
 
 ## Further Reading
 

@@ -5,6 +5,13 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-26 17:22 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/baseline-cognition]]
+- **Original score**: n/a (targeted fix from `reviews/tenet-check-2026-12-26.md` finding 4; curate review not run)
+- **Changes**: "Relation to Site Perspective" Occam's Razor Has Limits paragraph. The verdict that the complexity-only, consciousness-idle hypothesis "fails the systematic pattern, empirical dissociations, and training effects" is regraded to the symmetric form used on `concepts/counterfactual-reasoning`: simplicity settles the question for neither reading; the three evidence items fit the Map's reading and corroborate Bidirectional Interaction at most (the grade `tenets.md` gives this evidence), since an accompaniment reading predicts them too by crediting each to the accompanying neural processes (linked to the comparative-pattern section the lead already cites). Engagement with epiphenomenalism in this paragraph: Mode Three (boundary marked, the rival's reply stated; the body's type-specificity argument is untouched). Length 2,710 → 2,735 (budget +25). No deep review had ruled on this paragraph. Not touched: L57/L140 "would be coincidental" framing and the L156/L158 illusionist-section items (owned by open tasks or outside this task's locus).
+- **Published**: yes
+
 ## 2026-12-26 17:07 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/self-reference-and-the-limits-of-physical-description]]
