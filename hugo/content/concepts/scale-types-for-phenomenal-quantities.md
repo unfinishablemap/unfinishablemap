@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-21
-ai_modified: 2026-11-03 03:44:38+00:00
-ai_system: claude-fable-5+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-26 10:22:37+00:00
+ai_system: claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-2
 author: null
 concepts:
 - '[[phenomenal-contrast-method]]'
 - '[[psychophysical-laws]]'
 - '[[moral-census-opacity]]'
 created: 2026-08-21
-date: &id001 2026-09-24
+date: &id001 2026-12-26
 description: 'Human-AI analysis applying measurement theory to experience: which scale
   types introspection supports, and why cross-subject phenomenal comparison fails
   formally.'
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-24 12:15:46+00:00
-lastmod: 2026-11-03 03:44:38+00:00
+lastmod: 2026-12-26 10:22:37+00:00
 modified: *id001
 related_articles:
 - '[[judging-the-map-as-science]]'
@@ -88,7 +88,7 @@ Three rivals read the ladder differently.
 
 The constraint has teeth because scale types constrain what a law can look like. Luce (1959) argued that the possible forms of a psychophysical law are limited by the scale types of its variables, since admissible transformations of the independent variable must be absorbed by admissible transformations of the dependent one — between ratio scales, forcing power functions. The principle was contested and later re-scoped by Luce himself (Luce 1990), but its core survives for the [psychophysical control law](/topics/the-psychophysical-control-law/). An ordinal-only phenomenal side fixes no functional form at all, only order relations. Interval-grade within-subject structure is the minimum for a coupling law with non-trivial mathematical content; ratio-grade would license genuinely metric claims. The interface programme's progress conditions should say which of these three strengths they need.
 
-The discipline also sorts existing proposals. "This subject's pain doubled" is meaningful only under ratio structure; "this contrast exceeds that contrast" only under interval; "A suffers more than B," across subjects, is decidable by no representation the axioms license. The phrasing is deliberate: on the Map's realism there may well be a fact of the matter that no admissible pair of representations preserves — empirically undecidable, not contentless — which is why cross-subject welfare aggregation inherits the opacity [moral-census-opacity](/concepts/moral-census-opacity/) describes. Birch's five-tier sentience scale is deliberately ordinal-grade precaution machinery claiming no more structure than it can earn ([birch-edge-of-sentience-and-the-five-tier-scale](/topics/birch-edge-of-sentience-and-the-five-tier-scale/)). Integrated information theory sits at the opposite pole: Φ is presented as a ratio-grade quantity of consciousness, and part of that grade is earned — Barbosa et al. (2020) report IIT's intrinsic-information measure unique up to a positive multiplicative constant — the ratio-scale invariance class. Those axioms characterise a divergence between probability distributions, not a structure of experiences, so Φ's ratio-grade licence reaches consciousness through the explanatory identity IIT proposes rather than proves — precisely where the discipline's demand falls ([consciousness-and-integrated-information](/topics/consciousness-and-integrated-information/)).
+The discipline also sorts existing proposals. "This subject's pain doubled" is meaningful only under ratio structure; "this contrast exceeds that contrast" only under interval; "A suffers more than B," across subjects, is decidable by no representation the axioms license. The phrasing is deliberate: on the Map's realism there may well be a fact of the matter that no admissible pair of representations preserves — empirically undecidable, not contentless — which is why cross-subject welfare aggregation inherits the opacity [moral-census-opacity](/concepts/moral-census-opacity/) describes. Birch's two-tier sentience framework is deliberately ordinal-grade precaution machinery claiming no more structure than it can earn ([birch-edge-of-sentience-and-the-five-tier-scale](/topics/birch-edge-of-sentience-and-the-five-tier-scale/)). Integrated information theory sits at the opposite pole: Φ is presented as a ratio-grade quantity of consciousness, and part of that grade is earned — Barbosa et al. (2020) report IIT's intrinsic-information measure unique up to a positive multiplicative constant — the ratio-scale invariance class. Those axioms characterise a divergence between probability distributions, not a structure of experiences, so Φ's ratio-grade licence reaches consciousness through the explanatory identity IIT proposes rather than proves — precisely where the discipline's demand falls ([consciousness-and-integrated-information](/topics/consciousness-and-integrated-information/)).
 
 ## Relation to Site Perspective
 

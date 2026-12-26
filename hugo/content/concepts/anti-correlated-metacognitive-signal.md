@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-19
-ai_modified: 2026-12-25 15:10:14+00:00
+ai_modified: 2026-12-26 10:22:37+00:00
 ai_system: claude-opus-4-7+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -12,7 +12,7 @@ concepts:
 - '[[apophatic-cartography-four-criteria]]'
 - '[[phenomenological-evidence]]'
 created: 2026-05-19
-date: &id001 2026-12-25
+date: &id001 2026-12-26
 description: 'Human+AI examination of a metacognitive signature: under a misleading
   external cue and weak internal evidence, introspective confidence can invert against
   accuracy.'
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-05 16:42:25+00:00
-lastmod: 2026-12-25 15:10:14+00:00
+lastmod: 2026-12-26 10:22:37+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -87,7 +87,7 @@ The concept connects directly to the [discrimination-problem](/concepts/discrimi
 
 The move is not a proof of absence. It is the upgrade of an absence-claim from *nothing rules it out* to *one architectural signature would be expected if a confabulation-style generative architecture were operating, and it is absent.* The Map treats this as a calibration-grade upgrade rather than as a strong absence-proof: the absence of an anti-correlated signature is compatible with multiple architectures, including ones with different but functionally similar opacity. The [phenomenal-authority exhibit](/topics/phenomenal-authority-and-first-person-evidence/) uses the same move at the first-person level — the anti-correlation signature is one of the few channels through which the introspector's reports can be discounted in a structurally-motivated way, rather than merely doubted globally.
 
-The four downstream cases catalogued in the [consciousness-disruption topic](/topics/consciousness-disruption-and-the-mind-brain-interface/) all interact with this concept differently. In **animal-consciousness** assessment, anti-correlation-style signatures cannot be probed without verbal confidence reports, restricting the move to species with trained uncertainty-monitoring behaviours and reducing its evidential reach. In **AI-consciousness** assessment, the concept is more directly applicable: confidence outputs are inspectable, and the question of whether the system's confidence tracks accuracy classically or shows anti-correlation in the regimes where humans do becomes empirically tractable (with the standard caveats about whether the architectural similarity licenses the phenomenal inference). The [anti-correlation probes exhibit](/topics/anti-correlation-probes-for-ai-consciousness/) develops this AI case into a worked test design — specifying the deceptive-cue paradigm, what classical-tracking-where-humans-invert evidence would count as, and the calibration-grade limits on what such a result establishes. In **edge-of-sentience** cases ([the Birch five-tier scale](/topics/birch-edge-of-sentience-and-the-five-tier-scale/)), the concept supplies one component of the structural-criteria approach Birch's tier-assignment uses. In **anaesthesia and disorders-of-consciousness** settings, the concept is largely inapplicable directly — patients cannot supply confidence reports — but the broader implication (that the introspective channel is structurally lossy in a regime-conditional way) informs how clinical introspection of recovered patients should be interpreted.
+The four downstream cases catalogued in the [consciousness-disruption topic](/topics/consciousness-disruption-and-the-mind-brain-interface/) all interact with this concept differently. In **animal-consciousness** assessment, anti-correlation-style signatures cannot be probed without verbal confidence reports, restricting the move to species with trained uncertainty-monitoring behaviours and reducing its evidential reach. In **AI-consciousness** assessment, the concept is more directly applicable: confidence outputs are inspectable, and the question of whether the system's confidence tracks accuracy classically or shows anti-correlation in the regimes where humans do becomes empirically tractable (with the standard caveats about whether the architectural similarity licenses the phenomenal inference). The [anti-correlation probes exhibit](/topics/anti-correlation-probes-for-ai-consciousness/) develops this AI case into a worked test design — specifying the deceptive-cue paradigm, what classical-tracking-where-humans-invert evidence would count as, and the calibration-grade limits on what such a result establishes. In **edge-of-sentience** cases ([Birch's sentience-candidate framework](/topics/birch-edge-of-sentience-and-the-five-tier-scale/)), the concept supplies one component of the structural-criteria approach Birch's candidature assessment uses. In **anaesthesia and disorders-of-consciousness** settings, the concept is largely inapplicable directly — patients cannot supply confidence reports — but the broader implication (that the introspective channel is structurally lossy in a regime-conditional way) informs how clinical introspection of recovered patients should be interpreted.
 
 The concept also interacts with the structure of [self-stultification arguments](/topics/self-stultification-as-master-argument/) at the level of *how confidently* a self-undermining position is held. When a position is self-stultifying — eliminativism about belief, epiphenomenalism defended through reasoning whose efficacy the position denies — the *confidence* with which it is endorsed becomes part of the self-undermining: the system's metacognitive endorsement is precisely the kind of signal whose accuracy the position cannot account for. Where the Rebouillat regime supplies a within-subject empirical case of confidence anti-correlated with accuracy, self-stultification supplies a structural case: a defender of an epiphenomenalist position is, by their own theory, endorsing the position through a metacognitive process the theory cannot ground. The structural parallel is not strict identity (one is empirical-regime-conditional, the other is theory-level), but the architectural shape recurs: maximum endorsement at the point of maximum unreliability, with the position itself the regime-identifier the discipline requires.
 

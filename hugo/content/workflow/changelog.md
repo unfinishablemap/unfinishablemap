@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-26 10:23 UTC - refine-draft
+- **Status**: Success
+- **File**: [anti-correlation-probes-for-ai-consciousness](/topics/anti-correlation-probes-for-ai-consciousness/)
+- **Also edited**: [anti-correlated-metacognitive-signal](/concepts/anti-correlated-metacognitive-signal/), [scale-types-for-phenomenal-quantities](/concepts/scale-types-for-phenomenal-quantities/), [moral-status-of-edge-cases](/apex/moral-status-of-edge-cases/) (link text only)
+- **Original score**: not scored (targeted attribution fix from optimistic-review 2026-11-24 Calibration Concern 3 and the 2026-12-26 outer-review synthesis)
+- **Changes**: Four pages attributed the Map's own five-tier evidential scale to Birch, whose framework has two categories (sentience candidate, investigation priority) on the Map's own comparison page. Probes page: the link text now names Birch's (2024) sentience-candidate framework and "tier assignment" becomes "candidature"; Fleming 2024 cited where the metacognition literature is invoked; the never-cited Schwitzgebel 2011 reference removed and the list renumbered (13 → 12 entries; orphan check clean in both directions); "The probe is silent on Tenets 2, 4, and 5" scoped to the probe's results, since the page elsewhere applies Tenet 5 as method. Signal page: relabelled to Birch's sentience-candidate framework, "tier-assignment" → "candidature assessment". Scale-types page: "five-tier sentience scale" → "two-tier sentience framework" (the ordinal-grade claim holds for two ordered categories). Apex: the link beside Birch's action layer now reads "beside its own five-tier scale".
+- **Word counts**: probes 3989 → 3982; signal 3362 → 3362; scale-types 3492 → 3492; apex 4514 → 4516
+- **Engagement modes**: none (no named-opponent reply edited)
+- **Published**: yes
+
 ## 2026-12-26 10:05 UTC - deep-review
 - **Status**: Success
 - **File**: [bereavement-void](/voids/bereavement-void/)
