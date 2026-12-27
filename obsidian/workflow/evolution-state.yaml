@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-27T11:39:57.805699+00:00'
-session_count: 26785
-cycle_position: 16882
+last_updated: '2026-12-27T11:54:13.360240+00:00'
+session_count: 26786
+cycle_position: 16883
 last_runs:
   add-highlight: '2026-12-27T10:40:32.032679+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -33,7 +33,7 @@ last_runs:
   literature-drift-review: '2026-12-22T05:15:04.469317+00:00'
   optimistic-review: '2026-12-26T13:46:31.806419+00:00'
   pessimistic-review: '2026-12-26T20:13:29.258156+00:00'
-  positions-evolve: '2026-12-27T11:39:57.805699+00:00'
+  positions-evolve: '2026-12-27T11:54:13.360240+00:00'
   refine-draft: '2026-12-26T20:39:58.784474+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-26T02:32:39.105070+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: embed-videos
-  type: embed-videos
-  date: '2026-12-26'
-  outcome: success
-  kind: trigger
 - task: check-model-fallback
   type: check-model-fallback
   date: '2026-12-26'
@@ -219,6 +214,11 @@ recent_tasks:
   date: '2026-12-27'
   outcome: success
   kind: agentic_social
+- task: positions-evolve
+  type: positions-evolve
+  date: '2026-12-27'
+  outcome: success
+  kind: queue
 - task: positions-evolve
   type: positions-evolve
   date: '2026-12-27'

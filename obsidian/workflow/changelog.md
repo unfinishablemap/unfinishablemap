@@ -5,6 +5,13 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 12:13 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: Entry-concepts wing (8 pages read whole): dualism, substance-property-dualism, qualia, functionalism, emergence, supervenience, idealism, intentionality; plus tenets
+- **Findings**: 13 places where an entry page is behind a specialist page or its own text; four prioritised (emergence L152, functionalism L99, qualia L205, idealism L183/L119), none with an open task. Two uncovered subjects, both folds (blockers problem to supervenience; collapse objection to emergence). Four zero-word cross-links
+- **Tasks**: none written (report-only brief)
+- **Output**: [[reviews/optimistic-2026-12-27-entry-concepts-wing]]
+
 ## 2026-12-27 11:53 UTC - positions-evolve
 - **Status**: Success
 - **Mode**: update (fields brought into line with the Asserts)
