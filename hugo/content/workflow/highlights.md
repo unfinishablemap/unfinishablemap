@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-26T08:41:14+00:00'
+ai_modified: '2026-12-27T10:39:52.048401'
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-26'
+date: '2026-12-27'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-26 08:41:14+00:00
-modified: '2026-12-26'
+lastmod: 2026-12-27 10:39:52.048401+00:00
+modified: '2026-12-27'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-27: Can You Rationally Choose to Become a Parent?
+
+L. A. Paul argues you can't choose parenthood rationally by imagining what it will be like. Critics disagree, and a 2022 comparison of 4 studies of transformative experiences with 44 others found no systematic difference in how well people forecast. The question stays open.
+
+**Type**: insight  
+**Link**: [transformative-experience-void](/voids/transformative-experience-void/)
+
+---
+
 ### 2026-12-26: A Million Deaths, and No One Suffers the Sum
 
 “I am unable to multiply one man’s suffering by a hundred million,” said Albert Szent-Györgyi. A finding that we damp feeling for groups when expecting a request for money did not replicate in a 2022 study of 1,177. C. S. Lewis: “no one suffers” the sum.
@@ -211,16 +220,6 @@ Unity can't be an illusion, says a familiar reply: an illusion needs one subject
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2130213756315549760  
 **Link**: [unity-of-consciousness](/concepts/unity-of-consciousness/)
-
----
-
-### 2026-12-07: The Map States the Evidence Against Itself
-
-Deaf signers of Nicaraguan Sign Language with few mental-state signs did worse on false-belief tasks; understanding never came first. The Map now states this against itself and revises the reply: language may be needed to build a reflective skill.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2129850983018602767  
-**Link**: [inner-speech-and-anendophasia](/topics/inner-speech-and-anendophasia/)
 
 ---
 
