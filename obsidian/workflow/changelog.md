@@ -5,6 +5,17 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 11:53 UTC - positions-evolve
+- **Status**: Success
+- **Mode**: update (fields brought into line with the Asserts)
+- **Position**: [[positions/consciousness-scope|P-CS2]] and the domain preamble
+- **Changes**: (1) *Depends on*: the two premises the Asserts names are now listed (the Map's realism about experience; analogy from the human case), linked to [[concepts/standing-agnostic-challenge]], which states both. (2) *Would shift if*: new limb for the human analogy failing for a taxon, which unsettles that taxon's placement; the midbrain condition moved here from the dated note, with the fish/reptile placement as its subject (amphibians not covered). (3) "(which would lower this and widen the agnostic challenge)" is now "(which would lower this)": the Asserts retains the challenge as "a fundamental, unsolvable problem" as to validation, so confounding has nothing to widen there; what it would lower is the credence. (4) Preamble: P-CS2 and P-CS3 carry "genuine independent evidence (Grade B), read as correlate-identification". (5) Five small compressions in P-CS2 pay for part of the added words. ai_system: duplicate claude-fable-5-1 dropped.
+- **NEEDS-HUMAN (not decided)**: what does P-CS2's external-evidence grade B attach to? *Reading A, the position*: the schema defines the grade as "strength of *independent* empirical or observational support" for the position, here the attribution of consciousness to animals. The markers support that attribution only given two premises they do not supply, so the operator would need to say whether B stands as support conditional on those premises or needs re-rating; the apex sentence "Grade B grades how well the correlates are established" would need rewording. *Reading B, the correlate base*: B stands as the apex has it, but the schema would need a rule for grading a position by its evidence base, the entry would need to say that the step to experience is ungraded, and P-CS3 (also B) would follow. The preamble wording takes neither side: it keeps "(Grade B)" on "independent evidence" and says how that evidence is read, in the words of P-CS2's calibration line.
+- **Not moved**: status, credence, grade, every other axis; "framework-internal only: no"
+- **Note placement**: the entry's existing 2026-12-26 note extended with a dated clause; no second note
+- **Word count**: 4597 → 4627 (`analyze_length`)
+- **Cascade**: P-CS3 depends on P-CS2 and does not yet name the two premises; its open P2 task covers that. No follow-ups queued.
+
 ## 2026-12-27 11:38 UTC - positions-evolve
 - **Status**: Success
 - **Mode**: update (wording and stated basis only)
