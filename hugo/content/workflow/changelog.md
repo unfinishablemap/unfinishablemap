@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 13:23 UTC - refine-draft
+- **Status**: Success
+- **File**: [emergence](/concepts/emergence/)
+- **Changes**: (1) "Conservation law tests" is now "Born-rule tests". The default reading ([P-Q2](/positions/quantum-interface/#p-q2)) predicts no aggregate deviation: a null neither confirms nor counts against it, a deviation would count against it, and its claim of selection is untestable by this route. The upper-bound language now applies only to the fallback reading that predicts deviations, inside the brain; the refusal of the below-threshold escape is kept. The claim that deviations "would confirm strong emergence" is removed. (2) The answer to Kim is scoped to his argument "as stated above", and closure restated as fixing the chances is said to be untouched, with a link to [born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/). (3) "exclusion argument" now links to [causal-exclusion-argument](/concepts/causal-exclusion-argument/). (4) Section close: "The quantum framework identifies testable predictions" is now "Some quantum readings make testable predictions"
+- **Engagement modes**: Kim, Mixed: Mode One against closure stated as sufficiency; Mode Three against chance-fixing closure, where the causal question is left open
+- **[P-Q2](/positions/quantum-interface/#p-q2) and [P-Q3](/positions/quantum-interface/#p-q3)**: worded on the 2026-10-14 calibration note to [P-Q2](/positions/quantum-interface/#p-q2) (only conditionals on the conscious state itself are free). Pages that attach conditioning on task or subject to the corridor reading are not edited
+- **Word count**: 2995 → 3054 (`analyze_length`)
+- **Not edited**: the "Kim himself diagnosed" sentence. It has no citation; [causal-closure](/concepts/causal-closure/) credits the dilemma to Lowe (2000)
+- **Published**: yes
+
 ## 2026-12-27 13:14 UTC - deep-review
 - **Status**: Success
 - **File**: [mysterianism](/concepts/mysterianism/)

@@ -2,9 +2,9 @@
 title: "Emergence"
 description: "The Map uses strong-emergence vocabulary as a comparative register for its bi-aspectual dualism: consciousness co-fundamental with physical structure, not arising from it."
 created: 2026-01-15
-modified: 2026-11-26
+modified: 2026-12-27
 human_modified: null
-ai_modified: 2026-11-26T20:07:02+00:00
+ai_modified: 2026-12-27T13:22:58+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -33,7 +33,7 @@ related_articles:
   - "[[composition-question-rivals]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-01-15
 last_curated: null
 last_deep_review: 2026-07-25T21:24:36+00:00
@@ -67,7 +67,7 @@ The distinction matters because strong emergence denies [[reductionism|ontologic
 
 ## Kim's Exclusion Argument
 
-Jaegwon Kim's exclusion argument is the most influential contemporary challenge to strong emergentism. It runs:
+Jaegwon Kim's [[causal-exclusion-argument|exclusion argument]] is the most influential contemporary challenge to strong emergentism. It runs:
 
 1. Physical events have sufficient physical causes (causal closure)
 2. Mental events cause physical events (common-sense premise)
@@ -110,7 +110,7 @@ The Map's [[bi-aspectual-ontology|bi-aspectual ontology]] departs from strong em
 
 This identifies a *locus* (quantum indeterminacy) and a *mode* (probability bias), not a fully specified mechanism. The choice of locus is not arbitrary—the [[quantum-measurement-and-consciousness|measurement problem as philosophical problem]] reveals that measurement is where consciousness and physics have always been entangled, where the observer's role becomes formally unavoidable. A complete mechanism would specify which physical variable consciousness couples to, how coupling strength is determined, and what testable predictions follow. The [[psychophysical-laws|psychophysical laws]] article surveys several candidate coupling mechanisms—the developed ones being attention as observation rate (Stapp) and intention as probability weighting (Eccles), while noting that no quantum-level mechanism has been proposed for valence, qualia, or unity—but the Map does not yet endorse one. The coupling problem remains open.
 
-What the Map *does* provide that classical emergentism lacked is a principled answer to Kim's exclusion argument: mental causation operates where physics is genuinely incomplete. No physical law is violated because no physical law determines which quantum outcome occurs. This is a genuine advance over "natural piety," even if the full coupling law remains unspecified. The [[mental-causation-and-downward-causation|mental causation]] article develops this resolution against the full range of objections—conservation challenges, decoherence timescales, specification demands, and the many-worlds alternative—and shows why each fails to close the quantum opening.
+What the Map *does* provide that classical emergentism lacked is a principled answer to Kim's exclusion argument as stated above: mental causation operates where physics is genuinely incomplete. No physical law is violated because no physical law determines which quantum outcome occurs. Closure restated as the laws fixing every outcome's *chances* is untouched, and whether selection within fixed chances counts as causing is [[born-preserving-causal-efficacy|an open problem]]. Locating the opening is still a genuine advance over "natural piety," even if the full coupling law remains unspecified. The [[mental-causation-and-downward-causation|mental causation]] article develops this answer against the full range of objections—conservation challenges, decoherence timescales, specification demands, and the many-worlds alternative—and shows why each fails to close the quantum opening.
 
 | Position | Emergence Type | Interaction Specified? | Causal Closure? |
 |----------|---------------|------------|-----------------|
@@ -149,11 +149,11 @@ Three lines of empirical evidence bear on whether consciousness is strongly emer
 
 **Neural correlates that track phenomenal properties.** If specific neural patterns correlate with specific qualia across subjects, substrates, and conditions, this supports the emergence claim—consciousness depends on physical organization. The [[binding-problem#Testable Commitments|binding problem research]] provides one domain: if phenomenal unity correlates with quantum coherence signatures rather than classical neural synchrony, this would support the quantum locus for strong emergence.
 
-**Conservation law tests.** If consciousness genuinely selects among quantum outcomes, statistical analyses of quantum experiments involving conscious observation might reveal deviations from Born rule probabilities. Such deviations would confirm strong emergence with causal powers. Their absence does real evidential work: each null result at a given sensitivity constrains the *maximum* interaction strength, ruling out any coupling large enough to have shown up at that threshold. The honest cost is that no finite null can drive that ceiling to zero, so the position cannot be refuted outright by absence of signal—and treating "the effect must lie below current detection thresholds" as a standing reply would be an unfalsifiability escape, a theory accommodating any outcome and thereby predicting none. The Map declines that escape: rather than deploying the below-threshold move as a shield, it reads the experimental programme as fixing an ever-tighter upper bound, and accepts that a coupling pushed arbitrarily far below detection would be a genuine cost to the position's empirical content, not a vindication of it.
+**Born-rule tests.** On the Map's default reading, consciousness settles which outcome occurs while outcome frequencies stay [[born-rule-and-the-consciousness-interface|exactly Born-distributed]] ([[positions/quantum-interface#^p-q2|P-Q2]]). It predicts no aggregate deviation, so a null neither confirms nor counts against it, and a deviation would count against it. Only frequencies conditioned on the conscious state itself are left free, and those are unmeasured. The price is plain: exact preservation makes this reading's claim of selection untestable by this route, since physics without selection predicts the same frequencies. The Map's fallback reading, on which efficacy needs a small departure from Born statistics, does predict deviations, though only inside the brain: [[brain-interface-boundary|brain-locality]] predicts a null for external devices on either reading. For the fallback, each brain-internal null at a given sensitivity would constrain the *maximum* interaction strength. No finite null can drive that ceiling to zero, and treating "the effect must lie below current detection thresholds" as a standing reply would be an unfalsifiability escape. The Map declines that escape: it reads such tests as fixing an ever-tighter upper bound on the fallback, and accepts that a coupling pushed arbitrarily far below detection would be a genuine cost to that reading's empirical content, not a vindication.
 
 **Anaesthetic and altered state evidence.** The 2024 microtubule-stabiliser study (epothilone B delaying anaesthetic unconsciousness in rats) tests predictions of quantum consciousness theories. If consciousness depends on quantum processes in microtubules, drugs affecting microtubule integrity should affect consciousness—as this single study tentatively suggests. Classical cytoskeletal mechanisms could account for the same effect, so the evidence is suggestive rather than decisive.
 
-Strong emergence isn't empirically proven, but neither is it empirically immune. The quantum framework identifies testable predictions that ongoing research can evaluate, even though the full coupling mechanism remains to be specified.
+Strong emergence isn't empirically proven, but neither is it empirically immune. Some quantum readings make testable predictions that ongoing research can evaluate, even though the full coupling mechanism remains to be specified.
 
 ## Why This Matters
 
