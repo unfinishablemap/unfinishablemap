@@ -5,6 +5,18 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 18:44 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/epiphenomenalism]]
+- **Word count**: 3486 → 3489 (+3)
+- **Critical issues addressed**: 6 (Grice misreported as requiring "conscious" intention; epiphenomenalism said to predict "no correlation" when it predicts one; the opponent's account of reasoning misdescribed; contemplative and clinical findings offered as an empirical challenge; Jackson's physical-only thesis missing; scope at odds with [[acquaintance-without-causation]], with Chalmers's 2003 constitution reply absent)
+- **Medium issues addressed**: 9, including the open todo item on Goyal et al. and "consistently modulate"
+- **Enhancements made**: James credited for the pleasure/pain argument; Jackson's polar-bear reply; Chalmers's 1997 attitude
+- **Engagement**: bare-correlation epiphenomenalist, mixed (explanatory cost, contested premise stated); Chalmers, conceded on present experience and Mode Three on use and voice; phenomenal-concept strategists and Frankish, Mode Three
+- **Sources**: Huxley, Jackson 1982 and 2003, Chalmers 1997 and 2003, Grice, James, Georgiev and Baysan in full text; Goff in part; DeWall and Goyal by abstract; Kim 1989 and Jackson 1995 by SEP only; Loar, Papineau, Balog and Frankish not opened
+- **Reported, not edited**: `topics/the-epiphenomenalist-threat` L215 (Jackson 2003 note); `topics/hard-problem-of-consciousness` L192 ("steam rising"); `concepts/baseline-cognition` L57 and L140, `topics/evolutionary-case-for-mental-causation` L67 and L87-89, `topics/empirical-evidence-for-consciousness-selecting` L52 and L59 (capacity or valence correlation as evidence against epiphenomenalism); `topics/metaproblem-of-consciousness-under-dualism` L62 ("coincidental"); `topics/contemplative-practice-as-philosophical-evidence` L147; archived `phenomenal-intentionality` L88 (Grice) and `arguments-against-epiphenomenalism`
+- **Output**: [[reviews/deep-review-2026-12-27-epiphenomenalism]]
+
 ## 2026-12-27 18:25 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[topics/panpsychisms-combination-problem]] (3,085 → 3,378), [[concepts/combination-problem]] (3,212 → 3,251), [[concepts/manyism]] (1,992 → 2,087), [[concepts/subject-fusion]] (2,727 → 2,747), [[concepts/panpsychism]] (3,922 → 3,922), [[concepts/composition-and-consciousness]] (2,508 → 2,513)
