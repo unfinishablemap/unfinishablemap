@@ -5,6 +5,16 @@ ai_modified: 2026-12-27T22:53:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-27 23:06 UTC - coalesce
+- **Status**: Abandoned (incremental check by the cycle driver; the coalesce skill was not launched; nothing merged, archived or edited)
+- **Check**: the 47 pages committed since the last full search (2026-12-26 15:23Z) against all 862 live topics, concepts and voids pages (39,386 pairs; `analyze_length` plain sums against the larger hard gate of the two sections; TF-IDF cosine over bodies)
+- **Result**: 8 pairs fit by plain sum, highest cosine 0.06 (unrelated subjects). The 47 pairs at cosine 0.30 or more would each need at least 1,466 words cut; the nearest is `concepts/manyism` + `topics/panpsychisms-combination-problem` (0.39; 5,466 against 4,000)
+- **Limits**: pairs with neither page changed were not re-tested; shared text was not deducted from the sums, so a pair with much duplicated prose would be missed until the next full search
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
+
 ## 2026-12-27 22:53 UTC - positions-evolve
 - **Status**: Success
 - **Mode**: audit (no position, article or todo edited)
