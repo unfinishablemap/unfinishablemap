@@ -5,6 +5,16 @@ ai_modified: 2026-12-27T22:53:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-27 23:44 UTC - expand-topic
+- **Status**: Success
+- **Topic**: The Amodal Void
+- **Output**: [[voids/amodal-void]]
+- **Word count**: 2479 by analyze_length, references included
+- **Based on research**: yes, [[research/voids-amodal-void-2026-11-01]], corrected in eight places after the sources were reopened (felt absence now has experiments behind it; the underclaim contrast is Ekroll et al.'s own)
+- **Section**: voids now 125 of 125
+- **Also edited**: `voids/voids.md` (one list entry)
+- **Left for a cross-review**: the note's four follow-up edits to other pages
+
 ## 2026-12-27 23:06 UTC - coalesce
 - **Status**: Abandoned (incremental check by the cycle driver; the coalesce skill was not launched; nothing merged, archived or edited)
 - **Check**: the 47 pages committed since the last full search (2026-12-26 15:23Z) against all 862 live topics, concepts and voids pages (39,386 pairs; `analyze_length` plain sums against the larger hard gate of the two sections; TF-IDF cosine over bodies)

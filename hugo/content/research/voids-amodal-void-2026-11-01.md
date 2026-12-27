@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-11-01
-ai_modified: 2026-11-01 16:38:06+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-27 23:44:43+00:00
+ai_system: claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[mental-imagery]]'
@@ -10,7 +10,7 @@ concepts:
 - '[[intentionality]]'
 - '[[illusionism]]'
 created: 2026-11-01
-date: &id001 2026-11-01
+date: &id001 2026-12-27
 description: 'Research note on the amodal void: the hidden parts of seen objects are
   felt as present but unseen, the completion works perceptually and against knowledge
   while the percept disowns it, and introspection cannot fix what kind of state the
@@ -18,7 +18,7 @@ description: 'Research note on the amodal void: the hidden parts of seen objects
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-11-01 16:38:06+00:00
+lastmod: 2026-12-27 23:44:43+00:00
 modified: *id001
 proposed_slug: amodal-void
 proposed_title: The Amodal Void
@@ -44,6 +44,19 @@ topics:
 ---
 
 # Research: Voids - The Amodal Void
+
+## Corrections (2026-12-27)
+
+Made while writing [amodal-void](/voids/amodal-void/), after reopening the sources. Where the text below disagrees with this list, this list is right.
+
+1. **Face 4 is no longer demonstration-only.** Three later studies test felt absence: Øhrn et al. 2019 (*i-Perception* 10(6), doi:10.1177/2041669519897681; 121 people, a pen on a hidden support seems to float; about half said so unprompted with a narrow screen); Svalebjørg, Øhrn & Ekroll 2020 (*i-Perception* 11(3), doi:10.1177/2041669520928383; online magic tricks); Forster et al. 2025 (*i-Perception* 16(5), doi:10.1177/20416695251372334; 48 people). All share a co-author with the 2017 paper, and the measures are indirect or may reveal their purpose.
+2. **The overclaim/underclaim contrast belongs to Ekroll et al. 2017**, not to this note, and they hedge it: "One may argue that amodal perception involves a similar systematic failure of visual metacognition." Their contrast case is inattentional and change blindness.
+3. **Face 3's "Ekroll definite, Husserl indeterminate" is a false contrast.** The same 2017 paper says the hidden shape "may be better conceived of as a set of possible shapes rather than a specific one" (after van Lier 1999). Nanay 2018 has attention making hidden properties more determinate.
+4. **Seth 2014** ties presence to the felt reality of the whole object, and says rich models may make the world look determinate. It does not straightforwardly predict face 3's variation.
+5. **Briscoe 2011 is now read in full.** Projected imagery is sufficient, not necessary, for amodal perception. The role given to action ("motoric completion") differs from Noë's account.
+6. **Noë's "Real Presence" (2005) is now read**, in the author's draft of 9 January 2006. *Action in Perception* and Husserl were not reopened and are not cited on the page.
+7. **The disowning is not uniform.** Scherzer & Ekroll 2015 (*Journal of Vision* 15(1):22, abstract) find that people overestimate the visible part of an occluded object. Baykan, Mamassian & Schütz 2026 (*Journal of Vision* 26(1):4, full text) find lowered confidence for completed figures, partly matched by lower accuracy.
+8. **Bidirectional Interaction**: the shortened finger does not show that *felt* presence has effects, since the study does not separate it from the visual processing. The "not causally idle" inference below is withdrawn.
 
 **Date**: 2026-11-01
 **Search queries used**: "amodal perception mental imagery Nanay Philosophical Studies 2010"; "Ekroll Sayim Wagemans 'The other side of magic' psychology of perceiving hidden things"; "Seth 2014 predictive processing sensorimotor contingencies perceptual presence synesthesia counterfactual richness"; "Noë 'Real Presence' Philosophical Topics 2005 tomato perceptual presence"; "pigeons amodal completion prior experience Nagasaka Lazareva Wasserman"; "amodal instance segmentation Li Malik 2016; semantic amodal segmentation Zhu Tian Metaxas Dollár"; "Nanay 2018 'The importance of amodal completion in everyday perception' i-Perception"; "aphantasia amodal completion study occluded objects"; "'Amodal Completion of Occluded Objects in Deep Neural Networks: A Psychophysical Investigation'". Raw-source routes: PMC full text (Nanay 2018), the authors' PDF (Ekroll et al. 2017), arXiv (Li & Malik; Zhu et al.), PubMed and OpenAlex abstracts, the ICLR 2026 virtual page, and Google Books search-within snippets (Noë 2004; Husserl 2001), each run against a control query.

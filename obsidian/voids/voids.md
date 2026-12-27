@@ -2,9 +2,9 @@
 title: "Voids in the Map"
 description: "Human+AI exploration of cognitive dark spaces—the unexplored, unexplorable, and potentially occluded territories where thought cannot go or is blocked from going."
 created: 2026-01-08
-modified: 2026-12-23
+modified: 2026-12-27
 human_modified: 2026-01-08
-ai_modified: 2026-12-23T01:53:04+00:00
+ai_modified: 2026-12-27T23:44:43+00:00
 draft: false
 last_deep_review: 2026-06-04T13:04:10+00:00
 topics: []
@@ -55,7 +55,7 @@ related_articles:
   - "[[research/voids-causal-impression-void-2026-09-27]]"
 ai_contribution: 80
 author: Andy Southgate
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-08
 last_curated: null
 ---
@@ -229,6 +229,7 @@ The apex develops this into a full four-class audit — framework-independent, d
 - [[sour-grapes-void|The Sour-Grapes Void]] — Why a want trimmed to fit what is attainable arrives as an ordinary preference: Elster's adaptation runs "behind my back", Scheler places the deeper revaluation before judgement, and the one operational test, freedom to do otherwise, needs the option the adapted subject lacks; outsiders can detect adaptation and also misjudge it
 - [[bereavement-void|The Bereavement Void]] — Why a death is usually believed soon and absorbed slowly, and why the grief that registered the loss fades while the loss stays the same: two faces (lag / lapse), the first bounded by early acceptance and the second by a contested resilience premise; framework-independent, and sensed presence is not evidence of survival
 - [[learning-void|The Learning Void]] — Why the sense of how well one is learning, formed during practice, follows ease and in several tested cases (interleaving, self-testing, active teaching) favours the worse method: a narrow, practical limit on monitoring with a known way round in a later test scored by method; the feeling is sometimes right, and ordinary cognitive psychology predicts the limit, so no tenet is supported
+- [[amodal-void|The Amodal Void]] — Why the hidden parts of a seen object, like a dog behind a fence, seem present though unseen, while looking inward does not show how much vision contributes or whether the presence is perception, imagery, belief or readiness to move: four faces (credit / kind of state / definiteness / felt absence)
 
 ### Phenomenology of Limits
 
