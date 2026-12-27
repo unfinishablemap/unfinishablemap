@@ -4,7 +4,7 @@ description: "Evaluating quantum neural mechanism evidence. Radical pairs lead a
 created: 2026-02-01
 modified: 2026-12-17
 human_modified:
-ai_modified: 2026-12-17T19:43:09+00:00
+ai_modified: 2026-12-27T21:51:58+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -25,7 +25,7 @@ related_articles:
   - "[[positions/quantum-interface]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-01
 last_curated:
 last_deep_review: 2026-07-25T16:45:57+00:00
@@ -121,13 +121,13 @@ No experimental evidence exists for tunneling in SNARE complexes. The proposal i
 
 ## Posner Molecules: Long Coherence Times, Minimal Evidence
 
-Fisher's 2015 proposal that phosphorus nuclear spins in Posner molecules (Ca₉(PO₄)₆) serve as entangled qubits offers remarkably long coherence times—potentially hours rather than microseconds. The QuBrain project at UCSB is pursuing experimental validation.
+Fisher's 2015 proposal that phosphorus nuclear spins in Posner molecules (Ca₉(PO₄)₆) serve as entangled qubits offers remarkably long estimated coherence times—about a day, on Fisher's figure, rather than microseconds. The QuBrain project at UCSB is pursuing experimental validation.
 
 ### The Evidence So Far
 
 **Lithium isotope effects.** ⁶Li and ⁷Li have different nuclear spins, affecting entanglement. Lithium isotope substitution affects rat maternal behaviour—circumstantial evidence that nuclear spin states influence neural function.
 
-**Disputed coherence times.** Fisher proposed hours to days; Player and Hore (2018) estimate ~37 minutes using spin dynamics modelling. Even the shorter estimate vastly exceeds other mechanisms, but the discrepancy highlights theoretical uncertainty.
+**Disputed coherence times.** Fisher estimated about a day (~10⁵ s), possibly longer; Player and Hore (2018) estimate ~37 minutes using spin dynamics modelling. Simulations of the molecule's asymmetric forms (Agarwal et al. 2023) put entanglement between separate Posner molecules on a subsecond timescale, with calcium phosphate dimers at hundreds of seconds. The spread shows how unsettled the theory is.
 
 ### The Problem
 
@@ -189,7 +189,7 @@ If quantum signatures track consciousness level while classical neural activity 
 | Ion tunneling | Instantaneous events | Femtoseconds (sufficient) | Adequate if real |
 | Radical pairs | Microseconds | ≥10⁻⁶ s (model-inferred) | Leading model, unsettled |
 | Microtubules (revised) | 10-100 μs | 10⁻⁵ to 10⁻⁴ s (disputed) | Plausible |
-| Posner molecules | Hours | Minutes to days (disputed) | Unknown |
+| Posner molecules | Long enough for uptake into neurons | Subsecond to about a day (disputed) | Unknown |
 
 Mechanisms requiring only discrete quantum events (Zeno, tunneling) face far less stringent constraints than those requiring sustained coherence.
 
@@ -258,6 +258,7 @@ None of these has been demonstrated to be the *actual* mechanism of conscious in
 1. Kalra, A. P., et al. (2023). Electronic energy migration in microtubules. *ACS Central Science*, 9(3), 352-361.
 1. Khan, S., et al. (2024). Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats. *eNeuro*, 11(8), ENEURO.0291-24.2024.
 1. Player, T. C., & Hore, P. J. (2018). Posner qubits: spin dynamics of entangled Ca₉(PO₄)₆ molecules and their role in neural processing. *Journal of The Royal Society Interface*, 15(147), 20180494.
+1. Agarwal, S. et al. (2023). The Biological Qubit: Calcium Phosphate Dimers, Not Trimers. *The Journal of Physical Chemistry Letters*, 14(10), 2518–2525. https://doi.org/10.1021/acs.jpclett.2c03945
 1. Qaswal, A. B., et al. (2021). Mathematical modeling of ion quantum tunneling reveals novel properties of voltage-gated channels and quantum aspects of their pathophysiology in excitability-related disorders. *Pathophysiology*, 28(1), 116-154.
 1. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194-4206.
 1. Wiest, M. C. (2025). A quantum microtubule substrate of consciousness is experimentally supported and solves the binding and epiphenomenalism problems. *Neuroscience of Consciousness*, 2025(1), niaf011.

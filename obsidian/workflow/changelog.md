@@ -5,6 +5,11 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 21:51 UTC - refine-draft
+- **Status**: Success
+- **Task**: Posner-molecule coherence estimate on `topics/neural-implementation-specifics` (driver, inline)
+- **Output**: "potentially hours" and "hours to days" replaced by Fisher's own figure (about 10⁵ s, about a day; arXiv 1508.05929); Agarwal et al. (2023) subsecond simulation and reference added; table row corrected. The matching locus on the open Agarwal P3 is marked done.
+
 ## 2026-12-27 21:42 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: emotion and valence wing: nine core pages, `concepts/epiphenomenalism` and the co-optimization reply read; nineteen pages skimmed (report only; no article or todo edited)
