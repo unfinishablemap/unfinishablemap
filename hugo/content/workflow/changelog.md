@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 20:27 UTC - research-topic
+- **Status**: Success
+- **Topic**: The collapse objection to strong emergence: do base dispositions make emergent powers deducible?
+- **Output**: [collapse-objection-to-strong-emergence-2026-12-27](/research/collapse-objection-to-strong-emergence-2026-12-27/)
+- **Verdict**: fold into [emergence](/concepts/emergence/) (one 166-word subsection, three sentence edits, three references; 3,069 to 3,300); no article. The open real-patterns fold (+409) no longer fits alongside it as drafted
+- **Sources consulted**: 11 opened (Broad 1925, O'Connor 1994 and O'Connor & Wong 2005 in manuscript, Howell 2009, Baysan & Wilson 2017, Taylor 2022, Wilson's precis, Fritzman 2024 preprint, Dosanjh, two SEP versions), each in the relevant parts. Taylor 2015 could not be opened and is quoted through Taylor 2022
+
 ## 2026-12-27 20:09 UTC - refine-draft
 - **Status**: Success
 - **File**: [interactionist-dualism](/concepts/interactionist-dualism/) (3,496 → 3,496)
