@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-25 07:27:31+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-27 15:12:46+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[stapp-quantum-mind]]'
@@ -24,14 +24,14 @@ concepts:
 - '[[phenomenology-of-choice-and-volition]]'
 - '[[concepts/cognitive-phenomenology]]'
 created: 2026-01-14
-date: &id001 2026-12-12
+date: &id001 2026-12-27
 description: Why controlling attention feels like work—and what this widely-shared
   phenomenology reveals about consciousness influencing matter.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-30 14:52:44+00:00
-lastmod: 2026-12-25 07:27:31+00:00
+lastmod: 2026-12-27 15:12:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -108,7 +108,7 @@ The Inzlicht and Kurzban process models provide the serious non-epiphenomenalist
 
 CBT produces measurable neural changes following purely psychological treatment. An activation-likelihood-estimation meta-analysis found consistent fronto-limbic activation changes after CBT across psychiatric disorders (Yuan et al., 2022). The broader treatment-mechanism literature characterises this as a dual-process asymmetry — psychological therapies acting primarily top-down on prefrontal regulatory circuits, antidepressants more directly bottom-up on limbic targets — though this divergence remains a working hypothesis rather than a settled finding. [Cognitive reappraisal](/topics/emotion-regulation-and-the-timing-of-control/), less effective when begun late, engages prefrontal regulatory circuits that modulate subcortical processing — see [clinical neuroplasticity evidence](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/) for the full pathway-divergence argument.
 
-Contemplative neuroscience extends the pattern: long-term meditators show functional brain differences (altered activation, gamma synchrony) tracking practice. Structural claims for eight-week MBSR were not replicated by Kral et al. (2022): two combined randomised trials (N=218, meditation-naïve, active controls) found no structural changes; cross-sectional cortical-thickness differences in long-term practitioners went untested. Lutz et al. (2008) document how expertise reshapes the phenomenology: novices require active redirection, while experts maintain stability with diminished effort and finer-grained awareness of effortful/effortless transitions.
+Contemplative neuroscience extends the pattern: long-term meditators show functional brain differences (altered activation, gamma synchrony) tracking practice. Structural claims for eight-week MBSR were not replicated by Kral et al. (2022): two combined randomised trials (N=218, meditation-naïve, active controls) found no structural changes; cross-sectional cortical-thickness differences in long-term practitioners went untested. Lutz et al. (2008) describe how expertise reshapes the phenomenology: novices require active redirection, while experts maintain stability with diminished effort and more readily notice when the mind has wandered.
 
 Schwartz's OCD case adds a specific illustration: patients trained to redirect attention from obsessive thoughts showed altered caudate metabolism on PET (Schwartz et al., 1996). Patients reported the Refocus step as hardest and most effortful, matching phenomenology to causal role — but the original study (N=18, 9 new) has not been replicated with the same method outside the UCLA group (though Nakatani et al., 2003, found a right-caudate decrease after behaviour therapy in 22 patients, measured by blood flow) and cannot bear the broader argument alone.
 
@@ -128,7 +128,7 @@ Other candidates include top-down causation through emergent properties and psyc
 
 The bare regress objection — Tallis's claim that illusions presuppose experience, so that if the feeling is an illusion then the *seeming* to feel must itself be explained — proves nothing against this. It assumes the seeming is itself phenomenal, which is exactly what illusionists deny: a representational system need not instantiate what it represents. The substantive pressure sits instead on the relocation move. The illusionist has traded the question of why trying feels like anything for the question of why the effort-schema *seems* to deliver a feeling, and that trade earns its keep only if the second question is tractable where the first was not. Nothing in the attention-schema mechanism yet shows that it is — but neither side closes the case against the other inside the rival's framework. See [the Map's engagement with AST](/topics/attention-and-the-consciousness-interface/), and [illusionism](/concepts/illusionism/) for the spectrum the objection must be calibrated against.
 
-Contemplative evidence resists too: if effort were illusory, practice should dissolve it; instead meditation *refines* the distinction (Lutz et al., 2008). And even granting illusionism, the *functional* role of effort remains: CBT reduces amygdala reactivity, meditators reshape attentional networks, OCD patients alter caudate metabolism — whether or not there's "something it's like" to try.
+Contemplative evidence fits both views: Lutz et al. (2008) describe advanced practice as needing less effort, up to "effortless concentration", and an illusion of effort could either survive practice or partly yield to it. And even granting illusionism, the *functional* role of effort remains: CBT reduces amygdala reactivity, meditators reshape attentional networks, OCD patients alter caudate metabolism — whether or not there's "something it's like" to try.
 
 ## The Paradox of Effortless Awareness
 

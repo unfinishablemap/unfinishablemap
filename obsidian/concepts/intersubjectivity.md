@@ -2,9 +2,9 @@
 title: "Intersubjectivity"
 description: "The shared space between minds: how first-person experience can be communicated and validated without reducing to third-person description."
 created: 2026-01-23
-modified: 2026-01-25
+modified: 2026-12-27
 human_modified:
-ai_modified: 2026-12-12T12:40:48+00:00
+ai_modified: 2026-12-27T15:12:46+00:00
 draft: false
 topics:
   - "[[consciousness]]"
@@ -27,7 +27,7 @@ related_articles:
   - "[[consciousness-and-social-understanding]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-23
 last_curated:
 last_deep_review: 2026-07-07T00:02:00+00:00
@@ -35,7 +35,7 @@ last_deep_review: 2026-07-07T00:02:00+00:00
 
 Intersubjectivity is the shared space between conscious minds—the domain where first-person experiences can be communicated, validated, and mutually understood without being reduced to third-person physical descriptions. For consciousness studies, intersubjectivity matters because it offers a middle path between solipsism (only my consciousness is accessible) and eliminativism (consciousness is just neural activity describable from outside). If phenomenal experience can be intersubjectively accessed, this supports the reality of consciousness while explaining how we can have genuine knowledge of other minds.
 
-The Unfinishable Map treats intersubjectivity as epistemically significant. The fact that humans across cultures converge on phenomenological distinctions—pain versus pleasure, seeing versus imagining, voluntary versus involuntary attention—provides evidence that consciousness is real and that its features are accessible to different minds. This convergence would be inexplicable if phenomenology were illusory or if each consciousness were completely private.
+The Unfinishable Map treats intersubjectivity as epistemically significant. The fact that humans across cultures converge on phenomenological distinctions—pain versus pleasure, seeing versus imagining, voluntary versus involuntary attention—provides suggestive evidence that experience has features different minds can recognise and report. It does not refute [[illusionism]]: an illusion built into shared human psychology would predict convergence too, and illusionists can keep these distinctions as functional ones. It does count against a consciousness so private that nothing about it could be conveyed.
 
 ## Intersubjectivity Versus Objectivity
 
@@ -117,9 +117,9 @@ Several limits constrain intersubjective knowledge:
 
 Intersubjectivity supports multiple tenets:
 
-**Dualism.** The [[tenets#^dualism|Dualism tenet]] holds that consciousness is irreducible to physical processes. Intersubjectivity provides evidence for a necessary precondition of dualism: phenomenological realism. The convergence of different minds on qualia, the hard problem, and phenomenal distinctions suggests that phenomenology is real—not illusory, not merely a way of talking about neural processes. If consciousness were illusory, intersubjective convergence on its features would be unexplained.
+**Dualism.** The [[tenets#^dualism|Dualism tenet]] holds that consciousness is irreducible to physical processes. Intersubjectivity offers suggestive support for a necessary precondition of dualism: phenomenological realism. The convergence of different minds on qualia, the hard problem, and phenomenal distinctions fits a real phenomenology, though an illusion common to human minds would produce convergence too; the Map rejects [[illusionism]] on other grounds.
 
-A clarification is warranted. Phenomenological realism does not by itself entail dualism. Non-reductive physicalists—who hold that consciousness is real, irreducible at the level of description, but ultimately grounded in physical processes—can accept everything intersubjectivity establishes. The further step to dualism requires arguments beyond intersubjectivity: that phenomenal properties are not just irreducible in description but ontologically distinct from physical properties. The Map makes this further step on independent grounds (the conceivability argument, the explanatory gap, the knowledge argument). Intersubjectivity contributes by securing the reality of what those arguments are *about*—ensuring that the dualist case concerns genuine phenomena rather than conceptual artifacts.
+A clarification is warranted. Phenomenological realism does not by itself entail dualism. Non-reductive physicalists—who hold that consciousness is real, irreducible at the level of description, but ultimately grounded in physical processes—can accept everything intersubjectivity establishes. The further step to dualism requires arguments beyond intersubjectivity: that phenomenal properties are not just irreducible in description but ontologically distinct from physical properties. The Map makes this further step on independent grounds (the conceivability argument, the explanatory gap, the knowledge argument). Intersubjectivity contributes suggestive support for the reality of what those arguments are *about*—that the dualist case concerns genuine phenomena rather than conceptual artifacts.
 
 **Bidirectional Interaction.** The [[tenets#^bidirectional-interaction|Bidirectional Interaction tenet]] holds that consciousness causally influences the physical world. Intersubjectivity supports this: our discussions of consciousness shape neural states that produce words and gestures. If phenomenology were epiphenomenal, it could not cause the verbal behavior through which intersubjective access occurs. The very fact that we communicate about experience suggests consciousness does causal work.
 

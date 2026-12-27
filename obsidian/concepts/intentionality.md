@@ -2,9 +2,9 @@
 title: "Intentionality"
 description: "The aboutness of mental states: why thoughts are directed at objects. Phenomenal intentionality theory holds that content requires consciousness, with implications for AI and the hard problem."
 created: 2026-01-14
-modified: 2026-12-17
+modified: 2026-12-27
 human_modified: null
-ai_modified: 2026-12-17T09:42:36+00:00
+ai_modified: 2026-12-27T15:12:46+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -31,7 +31,7 @@ related_articles:
   - "[[metaphysics-of-information-under-dualism]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-19T17:17:43+00:00
@@ -40,15 +40,15 @@ coalesced_from:
   - "/concepts/phenomenal-intentionality/"
 ---
 
-Intentionality is the "aboutness" of mental states—their directedness toward objects, states of affairs, or contents. When you believe that snow is white, your belief is *about* snow. When you fear a spider, your fear is *directed at* the spider. This directedness is what philosophers call intentionality, and it remains one of [[philosophy-of-mind|philosophy of mind]]'s core puzzles.
+Intentionality is the "aboutness" of mental states—their directedness toward objects, states of affairs, or contents. When you believe that snow is white, your belief is *about* snow. When you fear a spider, your fear is *directed at* the spider. This directedness remains one of [[philosophy-of-mind|philosophy of mind]]'s core puzzles.
 
-Franz Brentano reintroduced the concept to modern philosophy in 1874, claiming that intentionality is "the mark of the mental"—the feature that distinguishes mental phenomena from physical phenomena. A rock is not *about* anything. A thought always is. A growing movement in philosophy of mind—phenomenal intentionality theory (PIT)—argues that this aboutness derives from phenomenal consciousness: genuine intentionality requires "what it's like" to be in a mental state. If PIT is correct, systems without experience cannot have genuine aboutness, with direct implications for [[ai-consciousness|AI consciousness]].
+Franz Brentano reintroduced the concept to modern philosophy in 1874, claiming that intentionality distinguishes mental from physical phenomena, a thesis now labelled "the mark of the mental". A rock is not *about* anything. A thought always is. A growing movement in philosophy of mind—phenomenal intentionality theory (PIT)—argues that this aboutness derives from phenomenal consciousness: genuine intentionality requires "what it's like" to be in a mental state. If PIT is correct, systems without experience cannot have genuine aboutness, with direct implications for [[ai-consciousness|AI consciousness]].
 
 ## The Phenomenological Discovery
 
-[[phenomenology|Phenomenology]]—founded by Husserl and developed by Heidegger, Merleau-Ponty, and Sartre—provides systematic methods for investigating intentionality. Through the *epoché* (methodological suspension of assumptions about the external world), phenomenology reveals consciousness as always directed toward objects, bracketing whether intended objects exist to focus on how they appear.
+[[phenomenology|Phenomenology]]—founded by Husserl and developed by Heidegger, Merleau-Ponty, and Sartre—provides systematic methods for investigating intentionality. Through the *epoché* (suspending assumptions about the external world), phenomenology reveals consciousness as typically directed toward objects, bracketing whether intended objects exist to focus on how they appear.
 
-This confirms Brentano: consciousness is never empty. [[dualist-perception|Perception]] is the paradigm case—the most transparently intentional form of consciousness, directed outward toward objects in a way that resists reduction to causal relations between neurons.
+This largely supports Brentano, though Husserl allowed non-intentional sensations such as pain or dizziness, and some meditators report [[contentless-awareness-evidence|awareness without an object]]. [[dualist-perception|Perception]] is the paradigm case, directed outward in a way that resists reduction to causal relations between neurons.
 
 Phenomenology also reveals the connection between intentionality and first-person irreducibility. Neuroscience might identify which neurons fire when you think about Paris, but it cannot capture the *aboutness*—the way Paris shows up as a meaningful object in experience. This supports both Brentano's thesis and The Unfinishable Map's [[tenets#^dualism|Dualism]] commitment.
 
@@ -58,7 +58,7 @@ Brentano argued that every mental phenomenon exhibits what the medieval Scholast
 
 Three aspects distinguish intentional states:
 
-**Directedness**: Mental states are always *about* something. You cannot simply believe; you believe *that* something is the case.
+**Directedness**: Intentional states are always *about* something. You cannot simply believe; you believe *that* something is the case.
 
 **Aspectuality**: We represent things under particular aspects or descriptions. Oedipus wanted to marry Jocasta, not "his mother," though they were the same person. The intentional content differs even when the object is identical.
 

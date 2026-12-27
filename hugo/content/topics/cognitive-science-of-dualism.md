@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-05
-ai_modified: 2026-11-19 02:50:19+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-27 15:12:46+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/intuitive-dualism/
@@ -19,7 +19,7 @@ concepts:
 - '[[theory-of-mind]]'
 - '[[illusionism]]'
 created: 2026-02-05
-date: &id001 2026-11-19
+date: &id001 2026-12-27
 description: Cognitive science presupposes methodological materialism, yet its own
   findings—variable mind-body intuitions, introspective irreducibility, the persistent
   explanatory gap—resist materialist closure.
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-23 00:15:20+00:00
-lastmod: 2026-11-19 02:50:19+00:00
+lastmod: 2026-12-27 15:12:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -120,7 +120,7 @@ The [hard problem](/topics/hard-problem-of-consciousness/) is a structural featu
 
 This is why even a complete cognitive science of dualist belief would leave the original problem untouched. Suppose the field converges on a full account of *why* people think mind and body come apart — the developmental trajectory, the mentalizing pathway, the cultural transmission dynamics. The explanatory gap between physical description and subjective experience is not a cognitive illusion that better theory-of-mind integration would dissolve. Mary still learns something when she sees red for the first time. [Zombies](/concepts/philosophical-zombies/) remain conceivable. Explaining the belief does not explain the explanandum.
 
-[Illusionists](/concepts/illusionism/) reply that the question is moot — there are no phenomenal properties to be dualist or materialist about, only systematic misrepresentation of our mental states as having qualitative character they lack. The Map rejects illusionism on grounds independent of anything cognitive science has found about intuitions; the argument is set out in full at [illusionism](/concepts/illusionism/). One point belongs here because it is an empirical one: Fox et al. (2012) found that meditation experience predicts introspective accuracy on objective measures rather than merely raising confidence, which is what a training-refines-access model predicts and an illusion model does not.
+[Illusionists](/concepts/illusionism/) reply that the question is moot — there are no phenomenal properties to be dualist or materialist about, only systematic misrepresentation of our mental states as having qualitative character they lack. The Map rejects illusionism on grounds independent of anything cognitive science has found about intuitions; the argument is set out in full at [illusionism](/concepts/illusionism/). One empirical result does not decide the matter: Fox et al. (2012) found, cross-sectionally, that meditation experience predicts how closely ratings of tactile sensitivity match published averages. An illusionist can accept this, since introspective representations could track the body better with nothing phenomenal presented.
 
 Colin McGinn's [cognitive closure](/concepts/mysterianism/) hypothesis takes this further: human cognitive architecture may be constitutionally unable to grasp the property linking brain states to conscious experience. Our concept-forming procedures — perception, [introspection](/concepts/introspection/), inference — may simply lack the resources to bridge the explanatory gap. Cognitive science can study its own limits but not transcend them.
 

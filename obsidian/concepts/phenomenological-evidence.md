@@ -2,9 +2,9 @@
 title: "Phenomenological Evidence"
 description: "First-person experience reports are genuine evidence for consciousness theories when gathered through trained observation, convergence across traditions, and rigorous methods."
 created: 2026-02-01
-modified: 2026-04-19
+modified: 2026-12-27
 human_modified:
-ai_modified: 2026-11-14T19:21:10+00:00
+ai_modified: 2026-12-27T15:12:46+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -41,7 +41,7 @@ related_articles:
   - "[[voids/confabulation-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-06
 last_curated:
 last_deep_review: 2026-07-14T11:39:52+00:00
@@ -163,13 +163,13 @@ The Map endorses neurophenomenological realism. If [[qualia|phenomenal propertie
 
 ## The Reliability Objection
 
-Critics object that phenomenological evidence cannot be trusted. Nisbett and Wilson (1977) showed that people confabulate explanations for their choices; Schwitzgebel (2008) catalogued domains where introspection fails.
+Critics object that phenomenological evidence cannot be trusted. Nisbett and Wilson (1977) showed that people confabulate explanations for their choices; Schwitzgebel (2008) argues that introspection even of current conscious experience is "faulty, untrustworthy, and misleading."
 
-The phenomenological response distinguishes two targets: *cognitive processes* (how we arrive at decisions) and *phenomenal content* (what we are currently experiencing; see [[cognitive-phenomenology]]). Nisbett and Wilson targeted access to cognitive *processes*, not phenomenal *content*. On Ericsson and Simon's model, though, even the sensations and emotions that remain reportable enter report as heeded items, not as descriptions of what they are like, so the critique's limit leaves phenomenal reports unaddressed rather than vindicated ([[protocol-analysis#limits|protocol analysis]]). The reliability critique clarifies rather than defeats phenomenological method: untrained observation of cognitive processes is unreliable, but trained observation of phenomenal content produces convergent evidence. The [[phenomenal-authority-and-first-person-evidence|epistemology of first-person evidence]] argues that introspection is best understood as a sui generis capacity with domain-variable reliability: strongest for attended phenomenal content, weaker for background states, absent for causal processes.
+The phenomenological response distinguishes two targets: *cognitive processes* (how we arrive at decisions) and *phenomenal content* (what we are currently experiencing; see [[cognitive-phenomenology]]). Nisbett and Wilson targeted access to cognitive *processes*, not phenomenal *content*. On Ericsson and Simon's model, though, even the sensations and emotions that remain reportable enter report as heeded items, not as descriptions of what they are like, so the critique's limit leaves phenomenal reports unaddressed rather than vindicated ([[protocol-analysis#limits|protocol analysis]]). Schwitzgebel's critique does target content, and he saw no robust scientific support for hoping that training helps; trained reports converge, but convergence is not accuracy. The critique narrows what phenomenological method can support without defeating it. The [[phenomenal-authority-and-first-person-evidence|epistemology of first-person evidence]] argues that introspection is best understood as a sui generis capacity with domain-variable reliability: strongest for attended phenomenal content, weaker for background states, absent for causal processes.
 
 Thoroughgoing introspective skepticism is self-undermining. The epiphenomenalist trusts their own reasoning about consciousness enough to conclude it lacks causal power—but that conclusion depends on introspective access to the very experiences whose evidential status is being denied. Phenomenological method was designed to discipline introspection beyond naive self-report (Thomasson); dismissing the disciplined version because the naive version fails conflates two different epistemic practices.
 
-Current evidence favours reliability: convergence increases with training, predictions succeed, and diverse traditions report similar structures in deep meditative states.
+Current evidence gives reliability qualified support: some trained reports have predicted neural and behavioural measures, and diverse traditions report similar structures in deep meditative states, though shared architecture could produce that similarity.
 
 ## Limitations
 

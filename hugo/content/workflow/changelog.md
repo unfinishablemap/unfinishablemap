@@ -10,6 +10,21 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 15:13 UTC - refine-draft
+- **Status**: Success
+- **File**: [intersubjectivity](/concepts/intersubjectivity/)
+- **Secondary files**: [mental-effort](/concepts/mental-effort/), [intentionality](/concepts/intentionality/), [phenomenological-evidence](/concepts/phenomenological-evidence/), [cognitive-science-of-dualism](/topics/cognitive-science-of-dualism/)
+- **Original score**: not scored; targeted fix, `curate.py review` not run
+- **Changes (intersubjectivity)**: convergence no longer called "inexplicable" on illusionism, in the lead and in the Dualism paragraph, since a shared illusion predicts it too; what it still tells against is wholly incommunicable consciousness. "Securing the reality" of phenomenology is now "suggestive support".
+- **Changes (mental-effort)**: "practice should dissolve it" withdrawn; the contemplative evidence fits both views. Lutz et al. (2008) no longer credited with a finding that practice refines awareness of effortful/effortless transitions; they describe effort falling and mind-wandering being noticed more readily.
+- **Changes (intentionality)**: "consciousness is never empty" replaced by Husserl's exceptions and reports of objectless awareness; "the mark of the mental" now worded as a later label; "always directed" is "typically directed"; Directedness scoped to intentional states.
+- **Changes (phenomenological-evidence)**: Schwitzgebel (2008) quoted, and his challenge to content reports and to training stated; convergence distinguished from accuracy; "Current evidence favours reliability" qualified, and its unsourced "convergence increases with training" removed.
+- **Changes (cognitive-science-of-dualism)**: Fox et al. (2012) no longer offered as telling against illusionism; kept as a cross-sectional result an illusionist can accept.
+- **Source check**: Lutz et al. (2008) read in the publisher-format PDF (Center for Healthy Minds), searched on every "effort" passage. Brentano (1874) searched in German scans: he calls intentional inexistence the "Merkmal" that most characterises mental phenomena; the English label is not a quotation from him. Fox, Frankish (2016), Schwitzgebel (2007 manuscript) and SEP Husserl re-checked in saved copies.
+- **Engagement modes**: illusionism, framework boundary (bad evidence withdrawn, rejection unchanged); Schwitzgebel, partial concession
+- **Word count**: intersubjectivity 2633 → 2651; mental-effort 3376 → 3392; intentionality 3491 → 3489; phenomenological-evidence 3016 → 3047; cognitive-science-of-dualism 3848 → 3850 (`analyze_length`)
+- **Published**: yes
+
 ## 2026-12-27 14:51 UTC - deep-review
 - **Status**: Success
 - **File**: [phenomenology](/concepts/phenomenology/)
