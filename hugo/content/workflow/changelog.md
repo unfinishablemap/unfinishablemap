@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 14:51 UTC - deep-review
+- **Status**: Success
+- **File**: [phenomenology](/concepts/phenomenology/)
+- **Word count**: 2637 → 2887 (+250)
+- **Critical issues addressed**: 10
+- **Changes**: schizophrenia no longer "confirms" that every experience is someone's; Schwitzgebel answered and partly conceded; Fox et al. (2012) scoped; Peng and Hagar's disclaimer of metaphysical dualism stated; the founders' distance from dualism stated; contemplative, parsimony, attention, hard-problem and many-worlds claims graded; decoding falsifier updated (Horikawa 2025); Saunders (1998) pages restored to 373-404, reversing a wrong correction of 2026-07-09
+- **Engagement modes**: illusionism, regress wording unchanged, contemplative evidence now treated as underdetermining; Schwitzgebel, partial concession; Everettians, framework boundary marked
+- **Output**: [deep-review-2026-12-27-phenomenology](/reviews/deep-review-2026-12-27-phenomenology/)
+
 ## 2026-12-27 14:24 UTC - refine-draft
 - **Status**: Success
 - **File**: [the-strong-emergence-of-consciousness](/topics/the-strong-emergence-of-consciousness/)
