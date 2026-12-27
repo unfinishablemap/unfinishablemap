@@ -1,9 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-26T15:23:08+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-27T22:53:52+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-27 22:53 UTC - positions-evolve
+- **Status**: Success
+- **Mode**: audit (no position, article or todo edited)
+- **Task**: Does the brain-locality exemption survive psi experiments that give participants real-time feedback?
+- **Verdict**: Yes, on the Map's stated commitments. The register already covers the case: P-Q3's note of 2026-09-27 rests the exemption on [[topics/brain-specialness-boundary]], whose Interface Locality section says such feedback is "feedback to a conscious representation of an *already-measured* output". No band moved.
+- **Reasoning**:
+  1. The Map commits to external records being settled before they reach a brain: [[concepts/prebiotic-collapse]] ("Where no interface is present, the physical collapse dynamics also fix *which* pointer state actualises"), [[concepts/multi-mind-collapse-problem]] and [[topics/multi-agent-born-preservation-problem]] (photons "decohere and settle at the *detectors*"). Objective reduction does this, since decoherence alone leaves an improper mixture.
+  2. The collapse-priority debt concerns which process acts first inside an interface-grade brain, so it does not unsettle a camera record. The dependency that does matter is the unconfirmed objective-reduction baseline, already stated as a condition on both multi-observer pages, the second of which P-Q7 cites.
+  3. If a record did reach the brain unsettled, the relevant feature would be that the participant's brain is the first interface it reaches. Real-time feedback is neither necessary nor sufficient: Radin et al. (2012), experiment 4, played back data recorded about three months earlier and seen by nobody.
+  4. Even then, P-Q2's current wording ("Born-exact in every publicly conditionable context") predicts a null for instructed attention, so the null says nothing about whether the interface exists. On the pooled reading, the other option in the open operator decision, a conditioned deviation is allowed but not predicted, and a null would lean towards P-Q3's epiphenomenal horn only slightly, by an amount the Map cannot state. No side taken on that decision.
+- **Correction to the task's premise**: the two nulls it names (Walleczek & von Stillfried 2019; Radin et al. 2021) report one commissioned study, which gave no feedback. The null results with feedback are Guerrer's formal sessions, Radin (2025, abstract only) and Tremblay's corrected re-analysis of the online data.
+- **Firewall page**: "its target is external, so brain-locality predicts a null whether or not the interface exists" stands without a condition.
 
 ## 2026-12-27 22:42 UTC - deep-review
 - **Status**: Success
