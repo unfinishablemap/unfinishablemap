@@ -2,9 +2,9 @@
 title: "Moral Status of Edge Cases"
 description: "How to reason about moral standing in the cases where the Map's framework gives partial verdicts — coma, late dementia, animals, early development, embodied AI, and the prokaryotic floor."
 created: 2026-09-20
-modified: 2026-12-26
+modified: 2026-12-27
 human_modified:
-ai_modified: 2026-12-26T19:53:02+00:00
+ai_modified: 2026-12-27T12:53:06+00:00
 draft: false
 topics:
   - "[[moral-status-threshold-or-degrees]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[positions]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-09-20
 last_curated:
 
@@ -154,7 +154,7 @@ It delivers no decision procedure for the case most in need of one. The irrevers
 
 ## Evidence and Dependency
 
-Three lines here are **externally evidenced**: the marker literatures (Andrews, Birch & Sebo 2025; Bayne et al. 2023; Passos-Ferreira 2024), which give P-CS2 and P-CS3 their grade B but support the presence of experience, on the two premises above, rather than the Map's account of it, and meet P-SC2's circularity gap if used to fix a census; the cognitive-motor-dissociation figures (Bodien et al. 2024), which defeat the inference from unresponsiveness to absence on any view while discriminating neither interface nor production; and the mechanistic completeness of bacterial chemotaxis under P-CS5, though the two-way-underdetermination reading built on it is the Map's own.
+Three lines here are **externally evidenced**: the marker literatures (Andrews, Birch & Sebo 2025; Bayne et al. 2023; Passos-Ferreira 2024), which give P-CS2 and P-CS3 their grade B but support the presence of experience, on the two premises above, rather than the Map's account of it, and meet P-SC2's circularity gap if used to fix a census; the cognitive-motor-dissociation figures (Bodien et al. 2024), which defeat the inference from unresponsiveness to absence on any view while discriminating neither interface nor production; and mechanistic sufficiency for measured bacterial chemotaxis under P-CS5, though the two-way-underdetermination reading built on it is the Map's own.
 
 The criterion — phenomenal sentientism — is **inherited from Tenet 1**; the threshold reading adds a consistency argument (the Map's reconstruction of Wendler 2023) that is **independently argued** but assumes the disputed equality and needs the criterion to run on; the conation-requirement reply to biocentrism, the Map's narrowing of Feinberg's (1974) interest criterion, is independently argued too, and locates the disagreement rather than settling it. The interruption verdicts are **inherited from Tenet 1** in its bare reading through P-CS4, with Tenet 3's outbound leg (Tenet 2 its minimal form) only at P-CS6's available-not-actual standing, and from P-I1 and a background posit through P-SC3, both preferred interpretations held against live rivals. The AI verdict is **inherited from another synthesis**, [[assessing-ai-consciousness-under-the-map|the AI-assessment piece]], and through it from the quantum-interface register — one argument appearing twice, not two confirmations of a substrate-skeptical conclusion. The four-kind sorting is this synthesis's own and **mutually coherent only**: it organises the register's commitments without adding evidence for any. P-SC2's debt is an inspection result, and it constrains every line above.
 

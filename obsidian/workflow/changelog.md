@@ -5,6 +5,17 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 12:53 UTC - positions-evolve
+- **Status**: Success
+- **Mode**: update (fields brought into line with the scoped Asserts)
+- **Position**: [[positions/consciousness-scope|P-CS5]], plus one phrase in [[apex/moral-status-of-edge-cases]]
+- **Changes**: (1) "mechanistic completeness" is now "mechanistic sufficiency" (for measured bacterial chemotaxis) in the grade parenthesis, *Asserts*, *Depends on* and *Would shift if*. In the grade parenthesis "independently attested" is now "independently supported": what the single-cell work measures is the CheY-P fluctuation, which supports sufficiency. (2) *Asserts*: the in-principle claim is limited to couplings leaving every publicly conditionable frequency unchanged, as the calibration line already had it; the optimist's bet is now on settling "the question", since better measurement could expose a frequency-shifting coupling. (3) *Would shift if*: a residual behaviour would take the case outside the in-principle thesis, where the text had it defeating the thesis, because such a residual would itself be a shift in public frequencies. The condition is kept. (4) *Would shift if*: "from complete mechanism" is now "from mechanism alone". (5) Two small cuts in *Asserts* pay for part of the added words: the gloss "(Occam's Razor Has Limits)", still in *Depends on*, and "even" / "unusually". (6) Apex evidential-status paragraph: same phrase, net 0.
+- **NEEDS-HUMAN (not decided)**: does the discriminability band *none-by-construction* still fit P-CS5, whose own parenthesis says a frequency-shifting coupling "would be hidden only in practice"? *Option A, keep the band*: it is read as rating the scoped in-principle thesis, whose couplings are indistinguishable by definition. No count changes; the entry could say that the band rates that case only. *Option B, re-rate* (*in-principle*, "testable given advances", is the nearest schema band): it is read as rating the whole verdict, part of which better measurement could reach. In [[positions/positions|the index]], none-by-construction would go 3 → 2, in-principle 1 → 2, and the inert count eleven → ten of sixty-seven; the high-centrality five would not move, the framework-internal ten would become ten of ten (P-CS5's flag is "no"), and the "three because the framework's own construction forecloses the measurement" gloss would lose its third member. The apex sentence "P-CS5 records discriminability as *none-by-construction*" would also change. Recommendation: no band move.
+- **Not moved**: status, credence, grade, every other axis. [[positions/positions]] untouched: its gloss already says "a claimed in-principle intractability"
+- **Last reviewed**: 2026-12-26 → 2026-12-27; the existing 2026-12-26 note extended, no new note
+- **Word count**: register 4657 → 4668; apex 4809 → 4809 (`analyze_length`)
+- **Cascade**: no position lists P-CS5 under *Depends on*. No follow-ups queued
+
 ## 2026-12-27 12:23 UTC - positions-evolve
 - **Status**: Success
 - **Mode**: update (premises, band reason and *Argued in* gloss)
