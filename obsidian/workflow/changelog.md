@@ -5,6 +5,14 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 16:02 UTC - research-topic
+- **Status**: Success
+- **Topic**: Expected-value reasoning under moral-status uncertainty: numbers, severity and the fanaticism problem
+- **Verdict**: refine (no article; topics 370/370)
+- **Finding**: `topics/ethics-of-possible-ai-consciousness` calls the unbounded calculation "self-defeating" with "no action-guidance"; the sources support that for infinite values only, and the objection gives no discount to a merely low credence. Four repairs drafted; no live article edited.
+- **Output**: [[research/expected-value-under-moral-status-uncertainty-2026-12-27]]
+- **Sources consulted**: 15 (3 by abstract or publisher's summary, 1 by publisher's abstract of an edited volume)
+
 ## 2026-12-27 15:13 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/intersubjectivity]]
