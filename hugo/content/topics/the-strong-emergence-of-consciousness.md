@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-22
-ai_modified: 2026-11-27 14:16:35+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_modified: 2026-12-27 14:24:33+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/consciousness-and-strong-emergence/
@@ -22,14 +22,14 @@ concepts:
 - '[[qualia]]'
 - '[[supervenience]]'
 created: 2026-02-08
-date: &id001 2026-11-27
+date: &id001 2026-12-27
 description: The type of emergence you accept constrains what consciousness can be.
   Consciousness is the case where the reductive induction conspicuously fails to extend.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 23:08:40+00:00
-lastmod: 2026-11-27 14:16:35+00:00
+lastmod: 2026-12-27 14:24:33+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -148,7 +148,7 @@ A common objection: strong emergence is unfalsifiable. The Map's position does f
 
 **What would weaken the position.** If a complete computational model of a brain produced behaviour indistinguishable from conscious behaviour — including detailed, accurate reports of phenomenal states — the physicalist case would strengthen considerably. If decoherence timescales prove definitively too short for any quantum mechanism, the Map's specific causal mechanism would fail, though the philosophical case for strong emergence would survive. If neuroscience develops an account of *why* specific neural patterns produce specific qualia, the explanatory gap would narrow substantially.
 
-**What would support it.** If consciousness genuinely biases quantum outcomes, statistical analyses of neural-level quantum events might reveal deviations from standard Born rule probabilities — outcomes occurring more or less frequently than quantum mechanics predicts, correlated with conscious states. No such deviation has been measured; this would count as support, not a result in hand.
+**What would support it.** No support is in hand. The Map's default reading predicts no aggregate deviation from Born-rule probabilities ([P-Q2](/positions/quantum-interface/#p-q2)). A deviation would count against it, supporting only the Map's fallback reading or other strong-emergence views predicting one; the cost: selection is [untestable by this route](/concepts/emergence/). How free conditioned frequencies remain is unsettled; no deviation has been measured. Phenomenal unity tracking quantum coherence, not classical synchrony, would support a quantum locus, though not selection.
 
 **What raises the prior without supporting it.** A 2024 study found that the microtubule-stabilising drug epothilone B delayed anaesthetic-induced unconsciousness in rats (Khan et al., 2024). The result is consistent with quantum-consciousness theories, but it also admits a classical reading — microtubules traffic the receptors anaesthetics target, so cytoskeletal stabilisation can delay onset without quantum coherence. A datum equally consistent with a classical mechanism cannot support the quantum reading *over* the classical one; it raises the prior on a neural quantum interface rather than establishing one — a precedent, not a licence.
 

@@ -5,6 +5,18 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 14:24 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/the-strong-emergence-of-consciousness]]
+- **Secondary file**: [[concepts/emergence]]
+- **Original score**: not scored; targeted fix, `curate.py review` not run
+- **Changes (the-strong-emergence-of-consciousness)**: "What would support it" no longer offers Born-rule deviations as support for the Map's view. The default reading predicts no aggregate deviation (P-Q2); a deviation would count against it and favour only the fallback reading or other strong-emergence views predicting one; selection is untestable by this route. Conditioned frequencies are called unsettled, with neither reading of P-Q2's quantifier adopted. The one supporting result named (phenomenal unity tracking quantum coherence, from `concepts/emergence`) would support a quantum locus only.
+- **Changes (emergence)**: the "neither too strong nor too weak" closure dilemma is credited to Lowe (2000) instead of Kim, with a reference entry; "The Map resolves this by" is now "The Map answers Kim by", since the preceding sentence is now Lowe's.
+- **Source check**: Lowe (2000) introduction and formulations 1A to 1G read in the publisher's PDF (pp. 571-579), plus n. 18 (p. 581). He presses the dilemma himself (p. 572) and credits no one for it. He cites Kim only for formulations of closure (nn. 14, 18). `concepts/causal-closure` is supported and was not edited. Kim's own books were not read.
+- **Engagement modes**: Kim, unchanged (denial of closure)
+- **Word count**: the-strong-emergence-of-consciousness 3963 → 3983; emergence 3057 → 3067 (`analyze_length`)
+- **Published**: yes
+
 ## 2026-12-27 14:08 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/qualia]]

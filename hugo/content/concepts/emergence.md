@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-27 13:25:08+00:00
+ai_modified: 2026-12-27 14:24:33+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
@@ -31,7 +31,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 21:24:36+00:00
-lastmod: 2026-12-27 13:25:08+00:00
+lastmod: 2026-12-27 14:24:33+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -80,9 +80,9 @@ Jaegwon Kim's [exclusion argument](/concepts/causal-exclusion-argument/) is the 
 
 For strong emergentists—and dualists—this forces a choice: deny that consciousness has causal powers ([epiphenomenalism](/concepts/epiphenomenalism/)), or deny that physics is causally closed. A third option is [causal delegation](/concepts/delegatory-causation/): the physical state delegates its causal work to the experience via [preemption](/concepts/delegatory-causation/), avoiding overdetermination while preserving mental causation.
 
-Kim himself diagnosed the dilemma facing his own argument: the causal closure principle must be neither too strong (begging the question by assuming physicalism) nor too weak (trivially allowing mental causation). Finding this balance proves difficult.
+Lowe (2000) pressed a dilemma for such arguments: closure must be neither too strong (begging the question against dualists) nor too weak (leaving the argument invalid). He judged striking this balance very difficult, if not impossible.
 
-The Map resolves this by denying causal closure—not everywhere, but at the specific points where physics is genuinely incomplete. The [measurement problem](/concepts/measurement-problem/) exposes this incompleteness most precisely: quantum mechanics requires definite outcomes but cannot specify what causes them, creating a [causal closure loophole](/concepts/measurement-problem/#the-causal-closure-loophole) where Born-rule probabilities constrain but do not determine results. The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet identifies this opening as consciousness's point of entry.
+The Map answers Kim by denying causal closure—not everywhere, but at the specific points where physics is genuinely incomplete. The [measurement problem](/concepts/measurement-problem/) exposes this incompleteness most precisely: quantum mechanics requires definite outcomes but cannot specify what causes them, creating a [causal closure loophole](/concepts/measurement-problem/#the-causal-closure-loophole) where Born-rule probabilities constrain but do not determine results. The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet identifies this opening as consciousness's point of entry.
 
 ## Downward Causation
 
@@ -210,6 +210,7 @@ This vocabulary serves comparison rather than canonical self-description: the Ma
 1. Chalmers, D.J. (2006). Strong and Weak Emergence. In P. Clayton & P. Davies (Eds.), *The Re-Emergence of Emergence*. Oxford University Press.
 1. Goff, P. (2017). *Consciousness and Fundamental Reality*. Oxford University Press.
 1. Kim, J. (1998). *Mind in a Physical World*. MIT Press.
+1. Lowe, E.J. (2000). Causal Closure Principles and Emergentism. *Philosophy*, 75(4): 571-585.
 1. O'Connor, T. & Wong, H.Y. (2005). The Metaphysics of Emergence. *Noûs*, 39: 658-678.
 1. Seager, W. (2016). *Theories of Consciousness*. Routledge.
 1. Khan, S., ... Wiest, M. C. et al. (2024). Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats. *eNeuro*, 11(8), ENEURO.0291-24.2024.
