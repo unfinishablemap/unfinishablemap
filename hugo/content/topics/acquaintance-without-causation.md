@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-19
-ai_modified: 2026-11-03 21:22:18+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-27 17:52:03+00:00
+ai_system: claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[self-stultification]]'
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-19 15:17:48+00:00
-lastmod: 2026-11-03 21:22:18+00:00
+lastmod: 2026-12-27 17:52:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -57,7 +57,7 @@ If experience is present to its subject with no intermediary, a causal chain fro
 
 The Map's text contains half a reply. The constitutive-observation article says its claim "concerns seemings, not the beliefs and reports a seeming usually produces", and the acquaintance article separates "the relation from judgements based on it". Acquaintance might then supply evidence without causation while belief forms downstream.
 
-But "produces" and "based on" then carry the whole argument. They amount to a causal theory of *basing*, on which a belief is held on the evidence of acquaintance only if acquaintance causally contributes to it. The Map has stated that theory nowhere, and Chalmers replaces it with constitution for direct phenomenal beliefs. The Map's commitment to [phenomenal intentionality](/concepts/intentionality/#phenomenal-intentionality-theory) makes the replacement harder to resist, since there acquaintance "is the mechanism" that makes a thought about its object, a constitutive role for experience in content. The tension is real, and a careful reading does not remove it.
+But "produces" and "based on" then carry the whole argument. They amount to a causal theory of *basing*, on which a belief is held on the evidence of acquaintance only if acquaintance causally contributes to it. The Map has stated that theory nowhere, and Chalmers replaces it with constitution for direct phenomenal beliefs. The Map's commitment to [phenomenal intentionality](/concepts/intentionality/#phenomenal-intentionality-theory) makes the replacement harder to resist, since there [acquaintance](/concepts/phenomenal-acquaintance/) "is the mechanism" that makes a thought about its object, a constitutive role for experience in content. The tension is real, and a careful reading does not remove it.
 
 ## Chalmers's Reply, 1996 to 2003 {#chalmers-reply}
 

@@ -5,6 +5,13 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 17:52 UTC - refine-draft
+- **Status**: Success (anchoring flag was a false alarm; one link added)
+- **File**: topics/acquaintance-without-causation.md
+- **Task**: "Adopt intentionality calibration in acquaintance-without-causation" (automated anchoring audit)
+- **Finding**: both strong-assertion hits are denials ("Nothing here refutes epiphenomenalism"; "no longer shows that an epiphenomenalist cannot know"). Hedge density is a word count; no hedges were added. Done by the driver without a refine-draft fork.
+- **Also checked**: 16 internal quotations and section names against the live pages: 15 stand on the page credited; "is the mechanism" stands on concepts/phenomenal-acquaintance, not on the linked concepts/intentionality, so the word "acquaintance" now links there (0 words). External quotations were not re-checked.
+
 ## 2026-12-27 17:25 UTC - apex-evolve
 - **Status**: Complete
 - **Article**: [[apex/living-with-the-map]]

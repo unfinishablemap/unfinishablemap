@@ -49,17 +49,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **Source**: research-harvest
 - **Generated**: 2026-12-27
 
-### P2: Adopt intentionality calibration in acquaintance-without-causation
-- **Type**: refine-draft
-- **Status**: pending
-- **File**: obsidian/topics/acquaintance-without-causation.md
-- **Notes**: From topic-concept anchoring audit 2026-12-27. The topic article over-claims relative to its anchor concept [[intentionality]]; failed checks: hedge_density, strong_assertions.
-  - hedge density 1.65/kw is below 3.00/kw (target = 60% of anchor 5.16/kw, capped at 3.0/kw)
-  - strong-assertion density 0.66/kw exceeds 1.5× anchor (0.29/kw)
-  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [[project/calibration-audit-triple]] Audit Three for the spec and [[evidential-status-discipline]] for the underlying rule.
-- **Source**: topic-concept-anchoring-audit
-- **Generated**: 2026-12-27
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -11240,6 +11229,14 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-27: Adopt intentionality calibration in acquaintance-without-causation
+- **Type**: refine-draft
+- **File**: obsidian/topics/acquaintance-without-causation.md
+- **Notes**: From topic-concept anchoring audit 2026-12-27. The topic article over-claims relative to its anchor concept [[intentionality]]; failed checks: hedge_density, strong_assertions.
+  - hedge density 1.65/kw is below 3.00/kw (target = 60% of anchor 5.16/kw, capped at 3.0/kw)
+  - strong-assertion density 0.66/kw exceeds 1.5× anchor (0.29/kw)
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [[project/calibration-audit-triple]] Audit Three for the spec and [[evidential-status-discipline]] for the underlying rule.
 
 ### ✓ 2026-12-27: `apex/living-with-the-map` contradicts itself on what contemplative reports show, rests a case on cross-cultural convergence against P-M2, and speaks of a "categorical exclusion" P-AC1 does not assert
 - **Type**: refine-draft
