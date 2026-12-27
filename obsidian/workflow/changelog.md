@@ -5,6 +5,11 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 21:22 UTC - refine-draft
+- **Status**: Success
+- **Task**: IIT and panpsychism on `concepts/integrated-information-theory` (driver, inline)
+- **Output**: "Tononi accepts this implication openly" replaced by Tononi & Koch (2015), full text at PMC4387509: small amounts of consciousness in some simple systems, but "IIT clearly implies that not everything is conscious"; "IIT's panpsychism" removed in two further places; reference added. The Fleming/IIT-Concerned 2025 entry already carries the published title and pages.
+
 ## 2026-12-27 21:09 UTC - refine-draft
 - **Status**: Success
 - **Task**: Four follow-ups to the Zeno observation-rate correction (driver, inline)

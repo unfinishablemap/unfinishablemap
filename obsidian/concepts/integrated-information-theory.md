@@ -4,7 +4,7 @@ description: "Consciousness as integrated information (phi). IIT takes phenomeno
 created: 2026-01-09
 modified: 2026-01-31
 human_modified: null
-ai_modified: 2026-10-01T23:40:30+00:00
+ai_modified: 2026-12-27T21:22:02+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -28,7 +28,7 @@ related_articles:
   - "[[duhem-quine-underdetermination-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-09
 last_curated: null
 last_deep_review: 2026-07-12T20:10:08+00:00
@@ -80,9 +80,9 @@ The system with the highest phi is the "maximally irreducible conceptual structu
 
 ### Panpsychism
 
-Any system with non-zero phi is conscious to some degree. This includes not just brains but any integrated information structure. Tononi accepts this implication openly. A photodiode might have minimal phi—and thus minimal experience. The universe might be studded with micro-consciousnesses wherever integration exists.
+Any system with non-zero phi is conscious to some degree. A photodiode might have minimal phi—and thus minimal experience. Tononi and Koch (2015) accept that consciousness occurs "in small amounts even in certain simple systems", but, "unlike panpsychism", IIT "clearly implies that not everything is conscious".
 
-This isn't a bug for IIT; it's a feature. If consciousness can't emerge from wholly non-conscious matter (the [[hard-problem-of-consciousness|hard problem]]), then perhaps it was always there, varying in degree rather than appearing from nothing.
+They do share panpsychism's intuition that consciousness is a fundamental property, varying in degree rather than appearing from nothing (see the [[hard-problem-of-consciousness|hard problem]]).
 
 ### Empirical Tests: Minimal Phi in Simple Organisms
 
@@ -96,7 +96,7 @@ But what does minimal Phi predict about minimal consciousness? The *C. elegans* 
 
 **Quantity versus quality**: If a 302-neuron worm has positive Phi, its experience would be vastly simpler than human consciousness. IIT predicts this: Phi scales with integration, so minimal neural systems should have minimal experience. But this makes consciousness appear [[degrees-of-consciousness|graduated rather than threshold-based]]—a counterintuitive implication that IIT embraces.
 
-See [[minimal-consciousness]] for detailed treatment of consciousness in simple organisms and the distribution problem IIT's panpsychism raises.
+See [[minimal-consciousness]] for detailed treatment of consciousness in simple organisms and the distribution problem IIT raises.
 
 ### Substrate Matters
 
@@ -143,7 +143,7 @@ This outcome matters twice over. IIT's mathematical elegance doesn't translate s
 
 IIT takes consciousness seriously as fundamental—not an illusion, not an epiphenomenon, not "mere" information processing. The axioms begin with the undeniable fact of experience. This resonates with the [[tenets#^dualism|Dualism]] tenet's insistence that consciousness is not reducible to physical processes.
 
-IIT's willingness to accept panpsychism also aligns with the [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet. Tononi doesn't reject panpsychism just because it seems strange. The theory follows its logic wherever it leads, even to counterintuitive conclusions.
+Accepting consciousness in very simple systems also aligns with the [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet. The theory follows its logic even to counterintuitive conclusions.
 
 ### Where IIT Conflicts
 
@@ -228,6 +228,7 @@ Neither theory is proven. Both represent serious attempts to take consciousness 
 1. Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience*, 5, 42.
 1. Tononi, G. (2008). Consciousness as integrated information: a provisional manifesto. *Biological Bulletin*, 215(3), 216-242.
 1. Oizumi, M., Albantakis, L., & Tononi, G. (2014). From the phenomenology to the mechanisms of consciousness: Integrated information theory 3.0. *PLOS Computational Biology*, 10(5), e1003588.
+1. Tononi, G., & Koch, C. (2015). Consciousness: here, there and everywhere? *Phil. Trans. R. Soc. B*, 370, 20140167.
 1. Albantakis, L., et al. (2023). Integrated information theory (IIT) 4.0. *PLOS Computational Biology*, 19(10), e1011465.
 1. Aaronson, S. (2014). Why I am not an integrated information theorist (or, the unconscious expander). *Shtetl-Optimized*.
 1. COGITATE Consortium. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*, 642(8066), 133-142. https://doi.org/10.1038/s41586-025-08888-1
