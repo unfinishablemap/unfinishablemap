@@ -5,6 +5,12 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 19:55 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[concepts/interactionist-dualism]] (report only; no article edited)
+- **Findings**: four critical: L121 says Saad (2025) rejects the premise he keeps; L165/L191 answer sufficiency closure but not closure of chances; L91/L145/L201/L240 join two conservation replies that disagree; L99 cites Levine (1983) for a gap that "is not epistemic". Combined fix is net 0 words with L201 deleted.
+- **Output**: [[reviews/pessimistic-2026-12-27-interactionist-dualism]]
+
 ## 2026-12-27 19:11 UTC - research-topic
 - **Status**: Success
 - **Topic**: The blockers problem for supervenience physicalism: minimal physical duplicates, extras and blocking
