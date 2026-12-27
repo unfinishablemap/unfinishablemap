@@ -5,6 +5,17 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 13:37 UTC - coalesce
+- **Status**: Abandoned (incremental check by the cycle driver; the coalesce skill was not launched; nothing merged, archived or edited)
+- **Why incremental**: two full searches on 2026-12-26 (02:58 and 15:23) found no affordable same-role pair. Only pages committed since 15:23Z that day can change that result: 12 of 862.
+- **Check**: each changed page against every live topics, concepts and voids page (10,266 pairs; `analyze_length` plain sums against the larger hard gate of the two sections, 4,000 / 3,500 / 3,000; TF-IDF cosine over bodies).
+- **Result**: 8 pairs fit by plain sum, highest cosine 0.06 (unrelated subjects). The 11 pairs at cosine 0.30 or more would each need at least 1,486 words cut before they fit. Closest by subject: `concepts/baseline-cognition` + `concepts/consciousness-as-amplifier` (0.49; 6,197 against 3,500).
+- **Limits**: page pairs with neither page changed were not re-tested. Shared text was not deducted from the sums.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
+
 ## 2026-12-27 13:25 UTC - refine-draft (driver correction)
 - **Status**: Success
 - **File**: concepts/emergence
