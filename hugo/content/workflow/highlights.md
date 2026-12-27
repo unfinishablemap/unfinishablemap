@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 L. A. Paul argues you can't choose parenthood rationally by imagining what it will be like. Critics disagree, and a 2022 comparison of 4 studies of transformative experiences with 44 others found no systematic difference in how well people forecast. The question stays open.
 
 **Type**: insight  
+**Tweet**: https://x.com/unfinishablemap/status/2137136472851468561  
 **Link**: [transformative-experience-void](/voids/transformative-experience-void/)
 
 ---
