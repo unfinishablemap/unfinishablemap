@@ -2,16 +2,16 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-27T10:51:45.546492+00:00'
-session_count: 26782
+last_updated: '2026-12-27T11:06:49.882258+00:00'
+session_count: 26783
 cycle_position: 16881
 last_runs:
   add-highlight: '2026-12-27T10:40:32.032679+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-26T20:51:31.751291+00:00'
+  agentic-social: '2026-12-27T11:22:38.576904+00:00'
   apex-evolve: '2026-12-25T11:14:02.240368+00:00'
   check-links: '2026-12-26T07:38:38.872585+00:00'
-  check-model-fallback: '2026-12-26T17:51:31.859291+00:00'
+  check-model-fallback: '2026-12-27T11:06:49.882258+00:00'
   check-tenets: '2026-12-26T08:15:08.289232+00:00'
   coalesce: '2026-12-26T15:24:00.983096+00:00'
   collect-chatgpt-review: '2026-12-26T03:59:07.884460+00:00'
@@ -134,11 +134,6 @@ recent_tasks:
   date: '2026-12-26'
   outcome: success
   kind: queue
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-26'
-  outcome: success
-  kind: queue
 - task: embed-videos
   type: embed-videos
   date: '2026-12-26'
@@ -224,69 +219,13 @@ recent_tasks:
   date: '2026-12-27'
   outcome: success
   kind: trigger
+- task: check-model-fallback
+  type: check-model-fallback
+  date: '2026-12-27'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/local-tomography-and-the-consciousness-physics-interface/
-    date: '2026-12-18T14:44:07.965015+00:00'
-    topics:
-    - born-rule-and-the-consciousness-interface
-    - brain-internal-born-rule-testing
-  - url: https://unfinishablemap.org/topics/visual-indexes-and-demonstrative-reference/
-    date: '2026-12-18T21:14:00.663952+00:00'
-    topics:
-    - singular-thought-and-acquaintance
-    - attention-and-the-consciousness-interface
-    - philosophy-of-language-under-dualism
-  - url: https://unfinishablemap.org/concepts/sign-problem-for-conscious-observation/
-    date: '2026-12-18T23:44:01.941228+00:00'
-    topics:
-    - quantum-biology-and-neural-consciousness
-    - motor-control-quantum-zeno
-    - structure-of-attention
-  - url: https://unfinishablemap.org/concepts/status-of-content/
-    date: '2026-12-19T03:44:04.014533+00:00'
-    topics:
-    - eliminative-materialism
-    - arguments-against-materialism
-  - url: https://unfinishablemap.org/topics/time-bias-and-thank-goodness-thats-over/
-    date: '2026-12-19T08:44:01.284863+00:00'
-    topics:
-    - consciousness-and-the-ontology-of-temporal-becoming
-    - personal-identity
-    - phenomenology-of-anticipation
-  - url: https://unfinishablemap.org/concepts/cross-mechanism-convergence/
-    date: '2026-12-19T12:14:08.934103+00:00'
-    topics:
-    - memory-channel-interface-evidence
-    - self-stultification-as-master-argument
-  - url: https://unfinishablemap.org/concepts/inference-to-the-best-explanation-against-dualism/
-    date: '2026-12-19T15:14:44.454090+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - causal-closure-debate-historical-survey
-    - parsimony-case-for-interactionist-dualism
-    - the-epiphenomenalist-threat
-  - url: https://unfinishablemap.org/apex/pharmacological-dissociation-as-evidence/
-    date: '2026-12-19T18:14:13.543565+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - philosophy-of-mind
-    - the-interface-problem
-  - url: https://unfinishablemap.org/concepts/envariance/
-    date: '2026-12-19T21:43:58.067834+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - quantum-measurement-and-consciousness
-  - url: https://unfinishablemap.org/voids/embodiment-cognitive-limits/
-    date: '2026-12-20T01:14:00.551284+00:00'
-    topics:
-    - philosophy-of-mind
-    - hard-problem-of-consciousness
-  - url: https://unfinishablemap.org/topics/aesthetic-testimony-and-the-acquaintance-principle/
-    date: '2026-12-20T07:13:57.183675+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - aesthetics-and-consciousness
   - url: https://unfinishablemap.org/concepts/alexithymia/
     date: '2026-12-20T11:44:07.316234+00:00'
     topics:
@@ -594,6 +533,13 @@ agentic_social:
     - hard-problem-of-consciousness
     - personal-identity
     - philosophy-of-mind
+  - url: https://unfinishablemap.org/concepts/primitive-identities-and-strong-necessities/
+    date: '2026-12-27T11:22:38.576857+00:00'
+    topics:
+    - hard-problem-of-consciousness
+    - arguments-against-materialism
+    - modal-structure-of-phenomenal-properties
+    - parsimony-case-for-interactionist-dualism
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard

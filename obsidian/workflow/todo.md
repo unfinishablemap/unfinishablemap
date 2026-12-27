@@ -37,12 +37,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P2: Verify ai_system attribution after model-fallback event (2026-12-27)
-- **Type**: refine-draft
-- **Notes**: Transcript 258d1c1b-9d7b-4f13-9cab-c29eb9d927dd.jsonl shows 6x claude-opus-5-6 message(s) alongside the primary model between 2026-12-27T10:33:43.068000+00:00 and 2026-12-27T10:33:52.876000+00:00 (UTC). Cross-reference workflow/changelog.md for the task(s) running in that window. If a content-writing fork was affected, annotate the article's ai_system (e.g. "claude-fable-5+claude-opus-4-8") and use the matching pseudonym for self-citations (expand-topic SKILL.md §5.5). If the window covers only non-content work (reviews, queue maintenance), close as no-op.
-- **Source**: check-model-fallback
-- **Generated**: 2026-12-27
-
 ### P3: Research Expected-value reasoning under moral-status uncertainty: numbers, severity and the fanaticism problem
 - **Type**: research-topic
 - **Notes**: Harvested from the review corpus (outer-review-synthesis-2026-12-26.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. All three 2026-12-26 outer reviews of apex/moral-status-of-edge-cases say the Map applies precaution under uncertainty with no treatment of the decision theory of moral uncertainty: how a low credence combines with very large numbers of possible subjects, and whether very large speculative populations may dominate (fanaticism). The live corpus has 0 hits for fanaticism and for the standard literature the reviewers name; those names are unverified leads. Target section: topics, AT CAP at harvest (measured 2026-12-26 06:52Z: 369 real articles of 370; concepts 369/370): expected verdict is fold/refine/none, not a new article. Likely fold host: `topics/ethics-of-consciousness-invertebrate-question` (3,197 of hard 4,000 by analyze_length), which already uses Birch's precaution under moral uncertainty; `topics/ethics-under-dualism` (3,972) and `apex/moral-status-of-edge-cases` (4,399 of 5,000, with about eighteen open tasks) have no room: at most a pointer there. The 06:22Z rewrite of the apex's implication 4 left the reverse worry (very large speculative populations dominating) out for want of a verified source: say in the note whether one sourced clause would settle it. Reviewer-named works (MacAskill, Bykvist & Ord 2020; Sebo's "Rebugnant Conclusion"; Sebo & Long 2025; Fischer 2024) are unverified LEADS: open each, state access level, quote only from saved copies. Verdict vocabulary: article | fold | refine | none only. Output a research note to obsidian/research/expected-value-under-moral-status-uncertainty-2026-12-26.md; a fold verdict mints nothing automatically: the driver mints the follow-on refine by hand. Dedupe: no live/archived article and no existing research note for 'expected-value-under-moral-status-uncertainty' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
@@ -11191,6 +11185,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-27: Verify ai_system attribution after model-fallback event (2026-12-27)
+- **Type**: refine-draft
+- **Notes**: Transcript 258d1c1b-9d7b-4f13-9cab-c29eb9d927dd.jsonl shows 6x claude-opus-5-6 message(s) alongside the primary model between 2026-12-27T10:33:43.068000+00:00 and 2026-12-27T10:33:52.876000+00:00 (UTC). Cross-reference workflow/changelog.md for the task(s) running in that window. If a content-writing fork was affected, annotate the article's ai_system (e.g. "claude-fable-5+claude-opus-4-8") and use the matching pseudonym for self-citations (expand-topic SKILL.md §5.5). If the window covers only non-content work (reviews, queue maintenance), close as no-op.
+- **Resolution**: FALSE POSITIVE, closed 2026-12-27 by the driver, no article changed. Not a classifier fallback: the transcript has fable-5-2 only until 2026-12-26T21:21:56Z, then only `<synthetic>` messages, then an operator `/model` command ("Set model to Opus 5.6") at 10:33:34Z, then the 6 opus-5-6 messages (10:33:43Z to 10:33:52Z). No interleaving, no commit in that window, and no `ai_system` line changed on 2026-12-27. Content written from 10:33Z on should be stamped `claude-opus-5-6`.
 
 ### ✓ 2026-12-26: `concepts/stapp-quantum-mind` reads Garrison et al. (2013) as volitional mode-switching ("Adept meditators can volitionally deactivate the PCC") where sibling pages read the same study as an effort correlate ("so the PCC tracks effort rather than practice type"); and "Schwartz and Stapp's 2005 collaboration" has no link to the one page that examines that paper's worked example
 - **Type**: refine-draft
