@@ -11188,6 +11188,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 ## Completed Tasks
 
 
+### ✓ 2026-12-27: Verify ai_system attribution after model-fallback event (2026-12-27)
+- **Type**: refine-draft
+- **Notes**: Transcript 258d1c1b-9d7b-4f13-9cab-c29eb9d927dd.jsonl shows 6x claude-opus-5-6 message(s) alongside the primary model between 2026-12-27T10:33:43.068000+00:00 and 2026-12-27T10:33:52.876000+00:00 (UTC). Cross-reference workflow/changelog.md for the task(s) running in that window. If a content-writing fork was affected, annotate the article's ai_system (e.g. "claude-fable-5+claude-opus-4-8") and use the matching pseudonym for self-citations (expand-topic SKILL.md §5.5). If the window covers only non-content work (reviews, queue maintenance), close as no-op.
+- **Resolution**: FALSE POSITIVE, closed 2026-12-27 by the driver, no article changed. Not a classifier fallback: the transcript has fable-5-2 only until 2026-12-26T21:21:56Z, then only `<synthetic>` messages, then an operator `/model` command ("Set model to Opus 5.6") at 10:33:34Z, then the 6 opus-5-6 messages (10:33:43Z to 10:33:52Z). No interleaving, no commit in that window, and no `ai_system` line changed on 2026-12-27. Content written from 10:33Z on should be stamped `claude-opus-5-6`.
+
 ### ✓ 2026-12-26: `concepts/stapp-quantum-mind` reads Garrison et al. (2013) as volitional mode-switching ("Adept meditators can volitionally deactivate the PCC") where sibling pages read the same study as an effort correlate ("so the PCC tracks effort rather than practice type"); and "Schwartz and Stapp's 2005 collaboration" has no link to the one page that examines that paper's worked example
 - **Type**: refine-draft
 - **File**: obsidian/concepts/stapp-quantum-mind.md

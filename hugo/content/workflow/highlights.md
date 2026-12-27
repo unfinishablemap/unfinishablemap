@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: '2026-12-27T10:39:52.048401'
+ai_modified: 2026-12-27 10:40:20+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -10,7 +10,7 @@ date: '2026-12-27'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-27 10:39:52.048401+00:00
+lastmod: 2026-12-27 10:40:20+00:00
 modified: '2026-12-27'
 related_articles:
 - '[[workflow]]'

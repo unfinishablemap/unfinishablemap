@@ -4,11 +4,23 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-26 15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 concepts: []
-date: '2026-12-26'
-lastmod: 2026-12-26 15:23:08+00:00
+date: '2026-12-27'
+lastmod: 2026-12-27 00:00:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-27 11:38 UTC - positions-evolve
+- **Status**: Success
+- **Mode**: update (wording and stated basis only)
+- **Position**: [P-MS1](/positions/moral-status/#p-ms1)
+- **Changes**: (1) *Calibration*: "for which Tenet 1 is the sole support" withdrawn. The presupposition graded is realism about felt valence, which "has no independent empirical support"; read as irreducible to anything physical or functional, also D, it rests on Tenet 1 alone. (2) *Asserts*: "phenomenal sentientism stands or falls with the tenet" replaced: the irreducible reading does; realism about felt valence, open to physicalists, falls if illusionism is true. (3) *Depends on*: the Tenet 1 item now names "the irreducible form of the phenomenal reading"; the falsity of illusionism stays a separate item. (4) Twelve small compressions inside [P-MS1](/positions/moral-status/#p-ms1) pay for the added words.
+- **Grade D, basis**: the schema's D is "no independent empirical support (conceptual, structural, or framework-internal)". It grades empirical support, not how many philosophers hold a view, so non-dualist realists sharing the presupposition does not raise it. D holds on either reading, and [P-VS3](/positions/value-in-selection/#p-vs3) already carries D for the same stated reason. No NEEDS-HUMAN on the grade.
+- **Demotion recommendation considered**: the Claude Fable 5.2 outer review of 2026-12-26 (§3) recommends DEMOTE-TO-COHERENCE-ONLY because [P-MS1](/positions/moral-status/#p-ms1) "changes no actual verdict and has Tenet 1 as its sole support". The second ground does not hold as stated: the tenet is sole support for the irreducible reading, while the necessity direction is argued from [P-VS3](/positions/value-in-selection/#p-vs3), sufficiency from the argument from arbitrariness, and realism about felt valence is open to non-dualists. The review was quoting the register's own unscoped wording, now corrected. The first ground is the register's own admission and is not answered here. The 2026-09-05 pass weighed the same recommendation and declined it for want of a schema rule capping credence on framework-internal plus D. Status decision left to the operator.
+- **Not moved**: status, credence, grade, every other axis, dependencies, shift conditions
+- **Note placement**: no dated note in the register or in [moral-status-calibration-history](/positions/moral-status-calibration-history/) (both over the 2,500 limit; the 2026-10-31 NEEDS-HUMAN on the split is still open). This entry is the note, to be backfilled with the withheld 2026-10-31 and 2026-11-08 notes once the split is decided.
+- **Word count**: 2852 → 2852 (`analyze_length`)
+- **Cascade**: [P-MS2](/positions/moral-status/#p-ms2) depends on [P-MS1](/positions/moral-status/#p-ms1); nothing it uses changed. No follow-ups queued.
 
 ## 2026-12-26 21:13 UTC - deep-review
 - **Status**: Success
