@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 17:25 UTC - apex-evolve
+- **Status**: Complete
+- **Article**: [living-with-the-map](/apex/living-with-the-map/)
+- **Changed sources**: ten changed the text (see review)
+- **Word count**: 4,173 → 4,454
+- **Finding**: items (A) to (E) of the open P3 done; claims brought down to what the sources now say on training, counterfactuals, volition, contemplative reports and alignment; four passages that could blame a struggling reader repaired; a paragraph now separates advice that holds regardless from what depends on the Map.
+- **Review**: [apex-evolve-2026-12-27-living-with-the-map](/reviews/apex-evolve-2026-12-27-living-with-the-map/)
+
 ## 2026-12-27 16:27 UTC - research-topic
 - **Status**: Success
 - **Topic**: Emergent (non-constitutive) panpsychism
