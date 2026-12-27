@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 16:27 UTC - research-topic
+- **Status**: Success
+- **Topic**: Emergent (non-constitutive) panpsychism
+- **Verdict**: refine (no article; topics 370/370, concepts 369/370)
+- **Finding**: "emergence under a different name" is unfair to Mørch and Brüntrup, who call their views emergent; Mørch (2014) discusses Seager (2010), so "independently developed" is wrong; Lewtas (2017) rejects emergence. The 2026-12-26 grade holds: emergent panpsychism escapes subject-summing as dualism does. Edits drafted for five pages; no live article edited.
+- **Output**: [emergent-non-constitutive-panpsychism-2026-12-27](/research/emergent-non-constitutive-panpsychism-2026-12-27/)
+- **Sources consulted**: 14 (9 full text, wholly or in the relevant parts; the rest by abstract, handout or secondary source)
+
 ## 2026-12-27 16:08 UTC - refine-draft
 - **Status**: Success
 - **File**: [ethics-of-consciousness-invertebrate-question](/topics/ethics-of-consciousness-invertebrate-question/)
