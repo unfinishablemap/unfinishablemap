@@ -10,6 +10,20 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 21:09 UTC - refine-draft
+- **Status**: Success
+- **Task**: Four follow-ups to the Zeno observation-rate correction (driver, inline)
+- **Output**: `concepts/decoherence` ("sidestep decoherence timing entirely" withdrawn), `topics/quantum-neural-timing-constraints`, `topics/the-epiphenomenalist-threat`, `topics/the-interface-problem` (the requirement that observations outpace decoherence is now marked as the usual but disputed reading)
+
+## 2026-12-27 21:08 UTC - refine-draft
+- **Status**: Success
+- **Files**: [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) (3,918 → 3918); [decoherence](/concepts/decoherence/) (3,485 → 3,480)
+- **Task**: Zeno observation rate of ~1 kHz contradicts the pages' own decoherence figures
+- **Changes**: Topic page: the Zeno Status line no longer says ~1 kHz is compatible with microsecond decoherence. It says ~100 Hz probing (Stapp 2007, p. 127) is too slow to outpace decoherence, that Hagan et al.'s 10⁻⁵ to 10⁻⁴ s requires 10–100 kHz, and that whether it must do so is disputed. Falsification condition 2 now tests the ~100 Hz rate, names a null result as counting against the model, and says a positive result would not settle it. Decoherence page: "approximately 1000 observation events" replaced by 3,000–30,000 per 300ms against some thirty at ~100 Hz; "requires only" recast as a disputed condition.
+- **Engagement**: Stapp: arithmetic correction on the pages' own figures; the dispute over the decohered mixture is left open
+- **Left open**: `concepts/decoherence` still says discrete-event mechanisms "sidestep decoherence timing entirely"; archived carriers unedited
+- **Published**: yes
+
 ## 2026-12-27 20:41 UTC - deep-review
 - **Status**: Success
 - **File**: [explanatory-gap](/concepts/explanatory-gap/)

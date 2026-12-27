@@ -4,7 +4,7 @@ description: "The decoherence objection bundles three independent claims. Five r
 created: 2026-01-14
 modified: 2026-12-17
 human_modified: null
-ai_modified: 2026-12-25T07:27:31+00:00
+ai_modified: 2026-12-27T21:09:43+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -41,7 +41,7 @@ related_articles:
   - "[[topics/animal-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-25T20:28:50+00:00
@@ -128,7 +128,7 @@ Orch OR and similar proposals require superpositions to persist long enough for 
 
 [[stapp-quantum-mind|Stapp's quantum Zeno model]] operates through repeated observation rather than sustained coherence. Conscious attention acts as frequent "measurement" of neural superpositions, each observation collapsing and resetting the quantum state. The accumulated effect of many observations biases which outcome becomes actual.
 
-This mechanism requires only that individual observation events occur faster than decoherence destroys the superposition—not coherence across the full 280–300ms decision window. If decoherence occurs at microseconds and attention cycles at ~1 kHz, consciousness would need approximately 1000 observation events per decision—a snapshot model rather than continuous film.
+This snapshot model, unlike continuous film, needs no coherence across the full 280–300ms decision window. Whether observations must outpace decoherence is [[zeno-dynamics-on-a-decohered-mixture|disputed]]; if so, Hagan's revised times demand 3,000–30,000 per 300ms, against some thirty at the ~100 Hz Stapp describes (2007, p. 127).
 
 The discrete-versus-sustained distinction extends beyond Stapp's model. Radical pair effects, ion channel tunnelling, and synaptic vesicle release all involve near-instantaneous quantum events. See [[quantum-biology-and-neural-mechanisms]] and [[comparing-quantum-consciousness-mechanisms]] for which proposals face the full decoherence objection and which sidestep it.
 
@@ -194,7 +194,7 @@ The Map's position on decoherence would face serious difficulty if:
 
 The Unfinishable Map's [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet proposes that consciousness influences quantum outcomes without injecting energy. The decoherence objection has historically been treated as the principal scientific challenge to this tenet. The five responses show the objection is serious but not the conversation-stopper it is often portrayed as.
 
-The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet depends on a physical mechanism for consciousness to influence the world. The five responses preserve this space: the measurement-problem opening works regardless of decoherence timescales, while discrete-event mechanisms sidestep decoherence timing entirely. The neural decision windows are precisely where [[topics/free-will]] and [[agent-causation]] would need to operate. The [[argument-from-reason]] strengthens the case: if rational thought requires consciousness to influence neural activity, some mechanism for mind-brain interaction must exist. Quantum indeterminacy provides a candidate.
+The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet depends on a physical mechanism for consciousness to influence the world. The five responses preserve this space: the measurement-problem opening works regardless of decoherence timescales, while discrete-event mechanisms need no coherence across the whole decision window. The neural decision windows are precisely where [[topics/free-will]] and [[agent-causation]] would need to operate. The [[argument-from-reason]] strengthens the case: if rational thought requires consciousness to influence neural activity, some mechanism for mind-brain interaction must exist. Quantum indeterminacy provides a candidate.
 
 The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet is directly relevant. The decoherence objection was taken as decisive partly because dismissing quantum consciousness seemed simpler than investigating whether biology might manage decoherence. The discovery of [[quantum-biology-and-neural-mechanisms|quantum biology]]—magnetoreception, enzyme tunnelling—shows that nature's strategies are more resourceful than our assumptions predicted. The categorical claim that biological systems are "too warm" for quantum effects was treated as settled for decades before quantum biology weakened it empirically.
 

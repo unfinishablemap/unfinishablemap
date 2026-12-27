@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-12-25 07:26:30+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-27 21:09:43+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/timing-gap-problem/
@@ -27,7 +27,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 18:02:31+00:00
-lastmod: 2026-12-25 07:26:30+00:00
+lastmod: 2026-12-27 21:09:43+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -131,7 +131,7 @@ This defines the withholding window, at least for cued stops: onset could be can
 3. Rapid attention holds desired patterns stable
 4. The *rate* of observation corresponds to felt [mental effort](/concepts/mental-effort/)
 
-This mechanism doesn't require sustained coherence across the full neural decision window (200–500ms). It requires only that observation events occur faster than the relevant decoherence timescale for each observation. Each observation is instantaneous; the effect accumulates through rapid repetition. At Hagan et al.'s revised 10⁻⁵ to 10⁻⁴ second scale, outpacing decoherence requires 3,000 to 30,000 observations per 300-millisecond decision window. The model Stapp describes runs two orders below even the lower figure: 10 milliseconds between probing actions, about 100 per second (Stapp 2007, p. 127), or some thirty per window; no concrete model supplies events at either rate. Whether the hold must outpace decoherence at all is disputed (see [zeno-dynamics-on-a-decohered-mixture](/concepts/zeno-dynamics-on-a-decohered-mixture/)). Denton et al. (2024) modelled Zeno-mediated coherence protection in cryptochrome proteins—a computational study rather than an experimental demonstration—providing a biological precedent for this mechanism (see the [quantum-zeno-effect](/concepts/quantum-zeno-effect/) for the calibrated framing and the earlier Kominis precedent). The [bandwidth architecture](/concepts/consciousness-bandwidth-architecture/) supplies the format-translation account these timing constraints discipline: the question-and-answer mechanism lets consciousness encode attentional targets rather than physical specifications.
+This mechanism doesn't require sustained coherence across the full neural decision window (200–500ms). On the usual reading, each observation must instead come faster than the relevant decoherence timescale. Each observation is instantaneous; the effect accumulates through rapid repetition. At Hagan et al.'s revised 10⁻⁵ to 10⁻⁴ second scale, outpacing decoherence requires 3,000 to 30,000 observations per 300-millisecond decision window. The model Stapp describes runs two orders below even the lower figure: 10 milliseconds between probing actions, about 100 per second (Stapp 2007, p. 127), or some thirty per window; no concrete model supplies events at either rate. Whether the hold must outpace decoherence at all is disputed (see [zeno-dynamics-on-a-decohered-mixture](/concepts/zeno-dynamics-on-a-decohered-mixture/)). Denton et al. (2024) modelled Zeno-mediated coherence protection in cryptochrome proteins—a computational study rather than an experimental demonstration—providing a biological precedent for this mechanism (see the [quantum-zeno-effect](/concepts/quantum-zeno-effect/) for the calibrated framing and the earlier Kominis precedent). The [bandwidth architecture](/concepts/consciousness-bandwidth-architecture/) supplies the format-translation account these timing constraints discipline: the question-and-answer mechanism lets consciousness encode attentional targets rather than physical specifications.
 
 ### The Key Insight
 
@@ -163,7 +163,7 @@ Different timing requirements apply to different proposals (see [comparing-quant
 
 **Requirement**: Observation cycles faster than decoherence; total observation period matching neural decision windows.
 
-**Status**: Compatible with microsecond decoherence if observation rate is ~1 kHz. This is testable: gamma oscillations at 40 Hz are too slow; higher-frequency neural signatures would be required.
+**Status**: Stapp's ~100 Hz probing is too slow to outpace decoherence; Hagan et al.'s scale requires 10–100 kHz. Whether it must do so is [disputed](/concepts/zeno-dynamics-on-a-decohered-mixture/). Testable (condition 2 below).
 
 ### Synaptic Tunneling (Beck-Eccles)
 
@@ -221,7 +221,7 @@ The timing compatibility question generates testable predictions. An important c
 
 1. **Mesoscopic coherence**: No current calculation yields millisecond network coherence; Perry's revised estimate is about 15 ns. If experiments reliably fail to detect coherence beyond ~100μs in neural tissue, mechanisms requiring millisecond coherence (including Orch OR) are ruled out.
 
-2. **Observation rate signatures**: If the Zeno mechanism requires ~1 kHz observation cycles, or the ~100 Hz probing of the model Stapp describes, neural signatures at that frequency should correlate with willed attention and motor decisions. The 40 Hz gamma band is too slow for either; look for higher frequencies. This tests Stapp's quantum Zeno model specifically.
+2. **Observation rate signatures**: If attention probes at the ~100 Hz Stapp describes, neural signatures near that frequency should correlate with willed attention and motor decisions; 40 Hz gamma is too slow. Reliably finding none would count against his model. Finding them would not settle it: if the hold must outpace decoherence, 10–100 kHz is needed.
 
 3. **Timing precision of conscious influence**: The withholding window closes about 200 ms before onset, but Schultze-Kraft's subjects could still alter movements inside it, so late influence of the shaping kind is already documented. The open question is withholding: if experiments showed onset reliably cancelled by stop signals arriving later than 200 ms before EMG, the stop-signal reaction time would have been beaten and the mechanism would need to act faster than it.
 

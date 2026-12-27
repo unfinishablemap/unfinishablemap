@@ -4,7 +4,7 @@ description: "Epiphenomenalism isn't just one view among many—it's the default
 created: 2026-02-22
 modified: 2026-11-25
 human_modified:
-ai_modified: 2026-12-27T18:56:55+00:00
+ai_modified: 2026-12-27T21:09:43+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -148,7 +148,7 @@ The quantum escape faces a serious empirical objection. [[decoherence|Decoherenc
 
 First, decoherence does not solve the [[measurement-problem|measurement problem]]. Quantum mechanics does not explain why any *particular* outcome occurs. Decoherence selects preferred bases but does not select outcomes within them. The logical opening for consciousness at outcome selection persists regardless of decoherence timescales—provided one rejects Many-Worlds. The *philosophical* gap survives even if the *engineering* gap is unfavourable.
 
-Second, not all quantum consciousness mechanisms require sustained coherence. [[stapp-quantum-mind|Stapp's quantum Zeno model]] operates through rapid discrete observations: each collapses and resets the quantum state, with the cumulative effect biasing outcomes. This requires only that individual observation events occur faster than decoherence—not that coherence persist across the full decision window.
+Second, not all quantum consciousness mechanisms require sustained coherence. [[stapp-quantum-mind|Stapp's quantum Zeno model]] operates through rapid discrete observations: each collapses and resets the quantum state, with the cumulative effect biasing outcomes. On the usual reading, though it is [[zeno-dynamics-on-a-decohered-mixture|disputed]], individual observations must then outpace decoherence; coherence need not persist across the full decision window.
 
 Third, corrected calculations (Hagan et al., 2002) yield decoherence times of 10⁻⁵ to 10⁻⁴ seconds—up to nine orders of magnitude longer than Tegmark's headline, though still short of neural timescales. [[quantum-biology-and-neural-mechanisms|Quantum biology]]—avian magnetoreception, enzyme catalysis—demonstrates that evolution can exploit quantum effects in warm, wet systems, refuting the categorical claim that biological systems are too noisy.
 
