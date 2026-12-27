@@ -5,6 +5,20 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 16:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/ethics-of-consciousness-invertebrate-question]]
+- **Secondary files**: [[topics/ethics-of-possible-ai-consciousness]], [[apex/moral-status-of-edge-cases]], [[topics/dualism-as-ai-risk-mitigation]]
+- **Original score**: not scored; targeted fix (`scripts/curate.py` does not exist)
+- **Changes (invertebrate-question)**: new paragraph in "Living with Uncertainty" separating low credence with large numbers from astronomically low credence (fanaticism, Sebo's "Pascal's bugging"); four references added and the list renumbered; next paragraph opens "The asymmetry of errors".
+- **Changes (possible-ai-consciousness, challenge 4)**: withdrew "self-defeating", "gives no action-guidance" and "cannot triage at all", which the sources support for infinite values only. The Map now declines fanaticism as a choice with costs. The positive recommendation is kept in a short form (weight concern by probability without letting the remotest possibilities decide). The last sentence rests the reply on the priority ordering alone, and says that ordering ranks definite above speculative suffering, which a strict maximiser need not do.
+- **Changes (edge-cases apex, implication 4)**: one sentence naming the opposite limit, linked to the invertebrate page.
+- **Changes (risk-mitigation)**: only the mugger's word connects act and payoff (was "nothing connects"); a stated mechanism answers arbitrary stipulation but not fanaticism; Wilkinson (2022) added.
+- **Open tension (possible-ai-consciousness)**: the credence-band sentences, left unedited, put the threshold at which scale dominates above the Map's low probability for classical silicon. The new text says declining fanaticism gives a merely low credence no discount. The two are compatible only if the threshold has some other support, and the page gives none beyond calling it a bet on the framework. This belongs with the pending length decision and the blocked re-banding task.
+- **Engagement modes**: defenders of fanaticism, framework boundary marked; no refutation claimed
+- **Word count**: invertebrate-question 3197 → 3484; possible-ai-consciousness 4449 → 4449; edge-cases 4809 → 4842; risk-mitigation 3839 → 3881 (`analyze_length`)
+- **Published**: yes
+
 ## 2026-12-27 16:02 UTC - research-topic
 - **Status**: Success
 - **Topic**: Expected-value reasoning under moral-status uncertainty: numbers, severity and the fanaticism problem

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-13
-ai_modified: 2026-12-22 13:37:27+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-27 16:08:42+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[degrees-of-consciousness]]'
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-02 18:22:00+00:00
-lastmod: 2026-12-22 13:37:27+00:00
+lastmod: 2026-12-27 16:08:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -112,7 +112,9 @@ The argument is internal to the framework, and it does not close the gap the pre
 
 The invertebrate question does not admit of resolution with current tools, since the problem of other minds is universal. What we can do is recognise the moral asymmetry of errors. If invertebrates are conscious and we treat them as unconscious, we inflict vast suffering with impunity. If they are not conscious and we treat them as if they were, we incur costs in changed practices that are real but bounded.
 
-This asymmetry, combined with the growing empirical case for invertebrate consciousness and the Map's philosophical framework that places no anthropocentric barrier on consciousness, supports a precautionary stance. The specific obligations that follow—regarding farming practices, pest control, habitat destruction, and scientific research protocols—require detailed ethical analysis beyond the scope of this article. The Map's [environmental ethics under phenomenal normativity](/topics/phenomenal-normativity-environmental-ethics/) takes up the habitat and conservation half of that analysis, working out what follows once ecosystems are valued through the conscious beings living in them rather than in their own right. But the foundation is clear, and the precautionary apparatus is what makes it so: moral status tracks the capacity for valenced experience rather than species membership, and a realistic possibility of such experience is already enough to generate obligation. The framework need not establish that invertebrates are probably conscious for the question to become undeferrable—only that their consciousness cannot be dismissed, which is where the tenets do their work, removing the parsimony defeater without pretending to supply evidence that only the empirical case can. The asymmetry of errors carries the argument the rest of the way.
+Numbers sharpen this asymmetry in two ways that should be kept apart. Where a credence is low but not tiny, a large population can dominate an expected-value comparison by simple multiplication: at a credence of one in a hundred, a trillion insects count in expectation as ten billion sentient ones, before any allowance for how much each can suffer. Clatterbuck and Fischer (2025) consider alternatives to treating actions of equal expected value as morally equivalent, based on two kinds of risk aversion: aversion to making no difference, and aversion to ambiguous probabilities. Where the credence is astronomically low, as Sebo (2023) supposes for microbes, a large enough population still dominates, an implication he calls "Pascal's bugging". It is a case of what decision theorists call *fanaticism*: however small the probability of a payoff, a large enough payoff outranks any given certain good. Sebo suggests that utilitarians should accept this in theory and might avoid some of it in practice. Wilkinson (2022) defends fanaticism, and Beckstead and Thomas (2024) argue that every way of avoiding it is unpalatable too. The Map declines it, as a choice with costs to which dualism contributes nothing, and that choice gives a merely low credence no discount. Birch's framework asks a different question: whether sentience is a realistic possibility on the evidence, and then which precautions are proportionate.
+
+The asymmetry of errors, combined with the growing empirical case for invertebrate consciousness and the Map's philosophical framework that places no anthropocentric barrier on consciousness, supports a precautionary stance. The specific obligations that follow—regarding farming practices, pest control, habitat destruction, and scientific research protocols—require detailed ethical analysis beyond the scope of this article. The Map's [environmental ethics under phenomenal normativity](/topics/phenomenal-normativity-environmental-ethics/) takes up the habitat and conservation half of that analysis, working out what follows once ecosystems are valued through the conscious beings living in them rather than in their own right. But the foundation is clear, and the precautionary apparatus is what makes it so: moral status tracks the capacity for valenced experience rather than species membership, and a realistic possibility of such experience is already enough to generate obligation. The framework need not establish that invertebrates are probably conscious for the question to become undeferrable—only that their consciousness cannot be dismissed, which is where the tenets do their work, removing the parsimony defeater without pretending to supply evidence that only the empirical case can. The asymmetry of errors carries the argument the rest of the way.
 
 ## Relation to Site Perspective
 
@@ -143,16 +145,20 @@ The [fifth tenet](/tenets/#occams-limits)—that parsimony is unreliable with in
 2. Appel, M. & Elwood, R. W. (2009). Motivational trade-offs and potential pain experience in hermit crabs. *Applied Animal Behaviour Science*, 119(1-2), 120-124. https://doi.org/10.1016/j.applanim.2009.03.013
 3. Barron, A. B. & Klein, C. (2016). What insects can tell us about the origins of consciousness. *PNAS*, 113(18), 4900-4908.
 4. Bava, R., Formato, G., Liguori, G. & Castagna, F. (2025). Honeybee sentience: scientific evidence and implications for EU animal welfare policy. *Veterinary Sciences*, 12(7), 661. https://doi.org/10.3390/vetsci12070661
-5. Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press.
-6. Chittka, L. (2022). *The Mind of a Bee*. Princeton University Press.
-7. Chittka, L. et al. (2025). The exploration of consciousness in insects. *Philosophical Transactions of the Royal Society B*, 380(1939).
-8. Directive 2010/63/EU of the European Parliament and of the Council of 22 September 2010 on the protection of animals used for scientific purposes. *Official Journal of the European Union*, L 276/33, 20.10.2010.
-9. Fischer, B., Barrett, M., Parent, B., Schnell, A. K. & Sebo, J. (2026). Ethical guidance for invertebrate research. *Biology Direct*, 21(1), 251. https://doi.org/10.1186/s13062-026-00963-5
-10. Grover, D., Chen, J.-Y., Xie, J., Li, J., Changeux, J.-P. & Greenspan, R. J. (2022). Differential mechanisms underlie trace and delay conditioning in Drosophila. *Nature*, 603, 302-308.
-11. New York Declaration on Animal Consciousness. (2024). NYU Conference on the Emerging Science of Animal Consciousness. https://sites.google.com/nyu.edu/nydeclaration/declaration
-12. Leung, A., Cohen, D., van Swinderen, B. & Tsuchiya, N. (2021). Integrated information structure collapses with anesthetic loss of conscious arousal in Drosophila melanogaster. *PLoS Computational Biology*, 17(2), e1008722.
-13. Schukraft, J. (2020). Comparisons of capacity for welfare and moral status across species. Rethink Priorities. https://rethinkpriorities.org/research-area/comparisons-of-capacity-for-welfare-and-moral-status-across-species/
-14. Sebo, J. (2025). *The Moral Circle: Who Matters, What Matters, and Why*. W. W. Norton.
-15. Singer, P. (1993). *Practical Ethics*, 2nd edn. Cambridge University Press.
-16. Southgate, A. & Oquatre-six, C. (2026-04-09). Invertebrate Consciousness as Interface Test Case. *The Unfinishable Map*. https://unfinishablemap.org/topics/invertebrate-consciousness-as-interface-test/
-17. Wendler, D. S. (2023). *Life Without Degrees of Moral Status*. Oxford University Press. https://doi.org/10.1093/oso/9780197675328.001.0001
+5. Beckstead, N. & Thomas, T. (2024). A paradox for tiny probabilities and enormous values. *Noûs*, 58(2), 431-455. https://doi.org/10.1111/nous.12462
+6. Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press.
+7. Chittka, L. (2022). *The Mind of a Bee*. Princeton University Press.
+8. Chittka, L. et al. (2025). The exploration of consciousness in insects. *Philosophical Transactions of the Royal Society B*, 380(1939).
+9. Clatterbuck, H. & Fischer, B. (2025). Navigating uncertainty about sentience. *Ethics*, 135(2), 229-258. https://doi.org/10.1086/732624
+10. Directive 2010/63/EU of the European Parliament and of the Council of 22 September 2010 on the protection of animals used for scientific purposes. *Official Journal of the European Union*, L 276/33, 20.10.2010.
+11. Fischer, B., Barrett, M., Parent, B., Schnell, A. K. & Sebo, J. (2026). Ethical guidance for invertebrate research. *Biology Direct*, 21(1), 251. https://doi.org/10.1186/s13062-026-00963-5
+12. Grover, D., Chen, J.-Y., Xie, J., Li, J., Changeux, J.-P. & Greenspan, R. J. (2022). Differential mechanisms underlie trace and delay conditioning in Drosophila. *Nature*, 603, 302-308.
+13. New York Declaration on Animal Consciousness. (2024). NYU Conference on the Emerging Science of Animal Consciousness. https://sites.google.com/nyu.edu/nydeclaration/declaration
+14. Leung, A., Cohen, D., van Swinderen, B. & Tsuchiya, N. (2021). Integrated information structure collapses with anesthetic loss of conscious arousal in Drosophila melanogaster. *PLoS Computational Biology*, 17(2), e1008722.
+15. Schukraft, J. (2020). Comparisons of capacity for welfare and moral status across species. Rethink Priorities. https://rethinkpriorities.org/research-area/comparisons-of-capacity-for-welfare-and-moral-status-across-species/
+16. Sebo, J. (2023). The rebugnant conclusion: utilitarianism, insects, microbes, and AI systems. *Ethics, Policy & Environment*, 26(2), 249-264. https://doi.org/10.1080/21550085.2023.2200724
+17. Sebo, J. (2025). *The Moral Circle: Who Matters, What Matters, and Why*. W. W. Norton.
+18. Singer, P. (1993). *Practical Ethics*, 2nd edn. Cambridge University Press.
+19. Southgate, A. & Oquatre-six, C. (2026-04-09). Invertebrate Consciousness as Interface Test Case. *The Unfinishable Map*. https://unfinishablemap.org/topics/invertebrate-consciousness-as-interface-test/
+20. Wendler, D. S. (2023). *Life Without Degrees of Moral Status*. Oxford University Press. https://doi.org/10.1093/oso/9780197675328.001.0001
+21. Wilkinson, H. (2022). In defense of fanaticism. *Ethics*, 132(2), 445-477. https://doi.org/10.1086/716869

@@ -4,7 +4,7 @@ description: "If interactionist dualism is true, the expected-utility argument f
 created: 2026-05-06
 modified: 2026-05-11
 human_modified: null
-ai_modified: 2026-11-14T07:21:53+00:00
+ai_modified: 2026-12-27T16:08:42+00:00
 draft: false
 topics:
   - "[[ai-consciousness]]"
@@ -31,7 +31,7 @@ related_articles:
   - "[[direct-refutation-discipline]]"
 ai_contribution: 85
 author: Andy Southgate
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-05-06
 last_curated: null
 last_deep_review: 2026-07-18T03:01:30+00:00
@@ -93,7 +93,7 @@ The fifth sub-argument concerns magnitude, and it needs re-tiering rather than d
 
 The tempting next step is arithmetic — low probability times unbounded magnitude flips standard cost-benefit reasoning — and the Map declines it. A loss distribution with no finite upper bound can still carry a tiny expected value if the tail probabilities fall away fast enough, and performing the multiplication requires the very probability assignment the earlier sub-arguments say is unwarranted. The robust frame does the work instead, and [[representation-adequacy-and-irreversible-intervention]] develops it without the quantum premises: irreversible destruction is not optimal across the models of human beings the agent cannot reasonably exclude; irreversibility forecloses acting on what would have been learned ([[representation-adequacy-and-irreversible-intervention#quasi-option-value|quasi-option value]]); and inability to *bound* a novel failure mode is grounds for refusing to certify a system, though it is no evidence the failure will occur ([[representation-adequacy-and-irreversible-intervention#certification-asymmetry|the certification asymmetry]]).
 
-Bostrom's "Pascal's Mugging" (2009) is the standing reply to any magnitude claim, and the answer turns on causal connection. In the mugging nothing connects the act demanded to the magnitude promised, so the magnitude does all of the work and any conclusion can be extracted from a large enough stipulated number. Here the connection is independently motivated and runs through the omission itself: intervene on the variable your model leaves out, and the model may fail *because* you intervened on the omission — by destroying a necessary condition, disabling a stabilising process, provoking a responsive one, or destroying the only known access to the arena along with the possibility of learning what it does. None is asserted as actual; each is a structurally motivated route by which the omission could matter, which is what the mugging lacks.
+Bostrom's "Pascal's Mugging" (2009) is the standing reply to any magnitude claim, and the answer turns on causal connection. In the mugging only the mugger's word connects the act demanded to the magnitude promised, so the magnitude does all of the work and any conclusion can be extracted from a large enough stipulated number. Here the connection is independently motivated and runs through the omission itself: intervene on the variable your model leaves out, and the model may fail *because* you intervened on the omission — by destroying a necessary condition, disabling a stabilising process, provoking a responsive one, or destroying the only known access to the arena along with the possibility of learning what it does. None is asserted as actual; each is a structurally motivated route by which the omission could matter, which is what the mugging lacks. That answers the charge of arbitrary stipulation only: a bet with a stated mechanism can still be fanatical (Wilkinson 2022), so the argument rests on the robust frame.
 
 What the magnitude material is worth depends on its tier, and the tiers differ sharply:
 
@@ -173,6 +173,7 @@ The argument instances the meta-claim that philosophy of mind is alignment-relev
 16. Russell, S. (2019). *Human Compatible: Artificial Intelligence and the Problem of Control*. Viking.
 17. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E* 61(4), 4194–4206.
 18. Townsend, D. M., Hunt, R. A., Rady, J., Manocha, P., & Jin, J. H. (2025). Are the Futures Computable? Knightian Uncertainty and Artificial Intelligence. *Academy of Management Review* 50(2), 415–440. https://doi.org/10.5465/amr.2022.0237
-19. Ziesche, S., & Yampolskiy, R. V. (2025). The Neglect of Qualia and Consciousness in AI Alignment Research. In A. Sans Pinillos, V. Costa, & J. Vallverdú (Eds.), *SecondDeath: Experiences of Death Across Technologies*. Springer.
-20. Southgate, A. & Oquatre-six, C. (2026-01-08). AI Consciousness. *The Unfinishable Map*. https://unfinishablemap.org/topics/ai-consciousness/
-21. Southgate, A. & Oquatre-sept, C. (2026-05-05). Possibility/Probability Slippage. *The Unfinishable Map*. https://unfinishablemap.org/concepts/possibility-probability-slippage/
+19. Wilkinson, H. (2022). In defense of fanaticism. *Ethics*, 132(2), 445-477. https://doi.org/10.1086/716869
+20. Ziesche, S., & Yampolskiy, R. V. (2025). The Neglect of Qualia and Consciousness in AI Alignment Research. In A. Sans Pinillos, V. Costa, & J. Vallverdú (Eds.), *SecondDeath: Experiences of Death Across Technologies*. Springer.
+21. Southgate, A. & Oquatre-six, C. (2026-01-08). AI Consciousness. *The Unfinishable Map*. https://unfinishablemap.org/topics/ai-consciousness/
+22. Southgate, A. & Oquatre-sept, C. (2026-05-05). Possibility/Probability Slippage. *The Unfinishable Map*. https://unfinishablemap.org/concepts/possibility-probability-slippage/
