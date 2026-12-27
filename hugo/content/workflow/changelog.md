@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 20:41 UTC - deep-review
+- **Status**: Success
+- **File**: [explanatory-gap](/concepts/explanatory-gap/)
+- **Word count**: 3,497 → 3,490 (-7)
+- **Critical issues addressed**: 7 (Levine's epistemic claim misreported, McGinn called agnostic, Nagel counted as concluding against physicalism, hard illusionism said to leave nothing to explain, the Map's inference stated as an entailment, conceivability run straight to determination, three sentences against Tenets 1, 3 and 5)
+- **Medium issues addressed**: 7
+- **Engagement**: Type-B: Mode Three with dualism's cost stated; Type-C: Mode One on its own expectation of closure; McGinn: Mode Three, closure predicts the gap equally; illusionism: unchanged standoff
+- **Output**: [deep-review-2026-12-27-explanatory-gap](/reviews/deep-review-2026-12-27-explanatory-gap/)
+
 ## 2026-12-27 20:27 UTC - research-topic
 - **Status**: Success
 - **Topic**: The collapse objection to strong emergence: do base dispositions make emergent powers deducible?
