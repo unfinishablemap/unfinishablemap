@@ -5,6 +5,19 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 13:14 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/mysterianism]]
+- **Lens**: does each source support the sentence citing it
+- **Word count**: 3483 → 3479 (-4)
+- **Main fixes**: Vlerick and Boudry were presented as helping mysterianism, though they argue McGinn's case "falters"; Nagel 1974 was credited with a permanent gap on the mind-body problem, which McGinn himself denies of him; McGinn was called neutral on ontology, though he rejects Cartesian dualism; the tool-extension "response" was not McGinn's; "simple and elegant" was not his wording for P; the claim joining Fodor, McGinn and Rescher belonged to none of them; *C. elegans* was called evidence for closure; the category-theory claim was stronger than Szangolies 2018
+- **References**: added Chomsky 2014, Churchland 1996, Fodor 1981, Szangolies 2018; Dennett 1991 is now his review of McGinn; removed McGinn 1999 (uncited) and Rescher 2009 (wrong book for the term, and no support for the claim)
+- **Engagement modes**: Dennett, Mode Three (reply open to McGinn, not a refutation); illusionism unchanged
+- **Open P3 on Kriegel / Demircioglu**: its item (3) on this page is done by its stated fallback ("need not be attained"); full text not reached
+- **Not edited**: the Tallis, "not-yet-built mechanism" and Huemer strings, owned by open tasks
+- **Siblings with the same defects**: [[self-reference-and-the-limits-of-physical-description]] is described as showing "the same self-referential obstruction" in the Further Reading of `topics/consciousness-and-mathematics`; "every synapse, every gap junction mapped" in `concepts/reductionism`; `research/mysterianism-cognitive-closure-2026-01-14` still carries four of the seeding lines
+- **Output**: [[reviews/deep-review-2026-12-27-mysterianism]]
+
 ## 2026-12-27 12:53 UTC - positions-evolve
 - **Status**: Success
 - **Mode**: update (fields brought into line with the scoped Asserts)
