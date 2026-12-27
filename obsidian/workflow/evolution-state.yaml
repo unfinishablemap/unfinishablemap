@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-27T21:44:50.093511+00:00'
-session_count: 26825
-cycle_position: 16908
+last_updated: '2026-12-27T21:52:24.936749+00:00'
+session_count: 26826
+cycle_position: 16909
 last_runs:
   add-highlight: '2026-12-27T10:40:32.032679+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-27T20:52:18.914186+00:00'
+  agentic-social: '2026-12-27T22:06:58.050372+00:00'
   apex-evolve: '2026-12-27T17:28:38.067682+00:00'
   check-links: '2026-12-27T16:54:07.050834+00:00'
   check-model-fallback: '2026-12-27T19:36:41.010969+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-27T21:44:50.093511+00:00'
   pessimistic-review: '2026-12-27T19:57:13.326277+00:00'
   positions-evolve: '2026-12-27T12:54:28.969800+00:00'
-  refine-draft: '2026-12-27T21:22:59.351616+00:00'
+  refine-draft: '2026-12-27T21:52:24.936749+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-27T20:29:30.623269+00:00'
   research-voids: '2026-12-27T17:06:41.254412+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-links
-  type: check-links
-  date: '2026-12-27'
-  outcome: success
-  kind: trigger
 - task: research-voids
   type: research-voids
   date: '2026-12-27'
@@ -224,13 +219,13 @@ recent_tasks:
   date: '2026-12-27'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-27'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/discrimination-problem/
-    date: '2026-12-20T21:44:05.029418+00:00'
-    topics:
-    - hard-problem-of-consciousness
-    - problem-of-other-minds
   - url: https://unfinishablemap.org/topics/consciousness-epistemology-extended-cognition/
     date: '2026-12-21T01:14:06.731323+00:00'
     topics:
@@ -550,6 +545,13 @@ agentic_social:
     date: '2026-12-27T20:52:18.534391+00:00'
     topics:
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/voids/offloading-void/
+    date: '2026-12-27T22:06:58.050338+00:00'
+    topics:
+    - consciousness-epistemology-extended-cognition
+    - consciousness-and-skill-acquisition
+    - philosophy-of-habit-under-dualism
+    - structure-of-attention
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
