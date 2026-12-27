@@ -5,6 +5,11 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 13:25 UTC - refine-draft (driver correction)
+- **Status**: Success
+- **File**: concepts/emergence
+- **Change**: the 13:2x edit said only frequencies conditioned on the conscious state itself are left free. That is one side of the open P1 HUMAN DECISION on P-Q2's quantifier, whose record asks that neither reading be propagated. Replaced with: "How much freedom it leaves in conditioned frequencies is unsettled within the Map, and none has been measured."
+
 ## 2026-12-27 13:23 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/emergence]]

@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 13:25 UTC - refine-draft (driver correction)
+- **Status**: Success
+- **File**: concepts/emergence
+- **Change**: the 13:2x edit said only frequencies conditioned on the conscious state itself are left free. That is one side of the open P1 HUMAN DECISION on [P-Q2](/positions/quantum-interface/#p-q2)'s quantifier, whose record asks that neither reading be propagated. Replaced with: "How much freedom it leaves in conditioned frequencies is unsettled within the Map, and none has been measured."
+
 ## 2026-12-27 13:23 UTC - refine-draft
 - **Status**: Success
 - **File**: [emergence](/concepts/emergence/)

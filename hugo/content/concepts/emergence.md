@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-27 13:22:58+00:00
+ai_modified: 2026-12-27 13:25:08+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
@@ -31,7 +31,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 21:24:36+00:00
-lastmod: 2026-12-27 13:22:58+00:00
+lastmod: 2026-12-27 13:25:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -153,7 +153,7 @@ Three lines of empirical evidence bear on whether consciousness is strongly emer
 
 **Neural correlates that track phenomenal properties.** If specific neural patterns correlate with specific qualia across subjects, substrates, and conditions, this supports the emergence claim—consciousness depends on physical organization. The [binding problem research](/concepts/binding-problem/#testable-commitments) provides one domain: if phenomenal unity correlates with quantum coherence signatures rather than classical neural synchrony, this would support the quantum locus for strong emergence.
 
-**Born-rule tests.** On the Map's default reading, consciousness settles which outcome occurs while outcome frequencies stay [exactly Born-distributed](/topics/born-rule-and-the-consciousness-interface/) ([P-Q2](/positions/quantum-interface/#p-q2)). It predicts no aggregate deviation, so a null neither confirms nor counts against it, and a deviation would count against it. Only frequencies conditioned on the conscious state itself are left free, and those are unmeasured. The price is plain: exact preservation makes this reading's claim of selection untestable by this route, since physics without selection predicts the same frequencies. The Map's fallback reading, on which efficacy needs a small departure from Born statistics, does predict deviations, though only inside the brain: [brain-locality](/concepts/brain-interface-boundary/) predicts a null for external devices on either reading. For the fallback, each brain-internal null at a given sensitivity would constrain the *maximum* interaction strength. No finite null can drive that ceiling to zero, and treating "the effect must lie below current detection thresholds" as a standing reply would be an unfalsifiability escape. The Map declines that escape: it reads such tests as fixing an ever-tighter upper bound on the fallback, and accepts that a coupling pushed arbitrarily far below detection would be a genuine cost to that reading's empirical content, not a vindication.
+**Born-rule tests.** On the Map's default reading, consciousness settles which outcome occurs while outcome frequencies stay [exactly Born-distributed](/topics/born-rule-and-the-consciousness-interface/) ([P-Q2](/positions/quantum-interface/#p-q2)). It predicts no aggregate deviation, so a null neither confirms nor counts against it, and a deviation would count against it. How much freedom it leaves in conditioned frequencies is unsettled within the Map, and none has been measured. The price is plain: exact preservation makes this reading's claim of selection untestable by this route, since physics without selection predicts the same frequencies. The Map's fallback reading, on which efficacy needs a small departure from Born statistics, does predict deviations, though only inside the brain: [brain-locality](/concepts/brain-interface-boundary/) predicts a null for external devices on either reading. For the fallback, each brain-internal null at a given sensitivity would constrain the *maximum* interaction strength. No finite null can drive that ceiling to zero, and treating "the effect must lie below current detection thresholds" as a standing reply would be an unfalsifiability escape. The Map declines that escape: it reads such tests as fixing an ever-tighter upper bound on the fallback, and accepts that a coupling pushed arbitrarily far below detection would be a genuine cost to that reading's empirical content, not a vindication.
 
 **Anaesthetic and altered state evidence.** The 2024 microtubule-stabiliser study (epothilone B delaying anaesthetic unconsciousness in rats) tests predictions of quantum consciousness theories. If consciousness depends on quantum processes in microtubules, drugs affecting microtubule integrity should affect consciousness—as this single study tentatively suggests. Classical cytoskeletal mechanisms could account for the same effect, so the evidence is suggestive rather than decisive.
 
