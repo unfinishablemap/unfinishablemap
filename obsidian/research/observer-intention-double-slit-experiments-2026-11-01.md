@@ -1,9 +1,9 @@
 ---
 title: "Research Notes - Observer-Intention Double-Slit Experiments and Their Replications"
 created: 2026-11-01
-modified: 2026-11-01
+modified: 2026-12-27
 human_modified:
-ai_modified: 2026-11-01T14:38:42+00:00
+ai_modified: 2026-12-27T22:25:01+00:00
 draft: false
 description: "The Radin double-slit intention paradigm (1998–2025): what the primary reports, independent replications, re-analyses and the commissioned-study dispute show, and a drafted fold for the parapsychology firewall."
 topics:
@@ -19,7 +19,7 @@ related_articles:
   - "[[positions/quantum-interface]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5-5
+ai_system: claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-11-01
 last_curated:
 last_deep_review:
@@ -33,6 +33,8 @@ target_slug: parapsychology-firewall
 **Date**: 2026-11-01
 **Recommended action**: `fold` into `topics/parapsychology-firewall`, as one paragraph in §The Demarcation Already in the Tenets plus a six-word consistency edit at L51 (drafted below under [Drafted Fold](#drafted-fold)). No new article. `count_section_files("topics")` returns 368 against a cap of 370. The material changes nothing the Map holds and is best used as a worked case of the firewall's existing logic. The host measures 2,658 by `analyze_length` (topics 3,000 soft / 4,000 hard, gate `>=`), and the fold costs about +455 including seven references.
 **Search queries used**: "Guerrer 2019 Consciousness-related interactions in a double-slit optical system"; "double-slit observer consciousness replication fringe visibility intention 2021 2022 2023 2024 preregistered"; "Ibison Jeffers 1998 double-slit diffraction experiment consciousness-related anomalies"; "Radin Michel Pierce Delorme 2015 single-photon double-slit Quantum Biosystems"; "Radin Delorme double-slit interference attention experiment 2024 2025 2026"; "Jeffers Physics and claims for anomalous effects related to consciousness 2003"; "Observer Influence on Quantum Interference Radin 2025"; "Pinto double-slit replication conscious observer Bial 2018". Metadata was checked by direct Crossref, OpenAlex, OSF and PMC API queries.
+
+> **Correction 2026-12-27** (sources re-read while applying the fold). (1) "Every confirmatory or independently analysed leg since then is null" and "The positive claims that remain come from analyses adopted after planned tests failed" (Executive Summary; repeated in the Drafted Fold) are too strong. The 2012 paper reports a preplanned variable shifting as predicted, the group's 2013 and 2016 reports were also positive, and none has been withdrawn. What holds is narrower: four later checks (Tremblay corrected, the commissioned replication, Guerrer's formal sessions, Radin 2025 pooled) were null on their planned or corrected analyses. (2) Omitted reply: Radin & Delorme (2022, citing Radin et al. 2016, p. 20) say their untrimmed result "remained statistically significant", so they hold that the trimming flaw did not change their interpretation. The 2016 page was not opened. (3) The Drafted Fold has been applied to [[parapsychology-firewall]] in revised form; do not reuse the draft text.
 
 ## Executive Summary
 

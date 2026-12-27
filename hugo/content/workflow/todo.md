@@ -1837,14 +1837,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: The 23:52Z pass applied [P-MS1](/positions/moral-status/#p-ms1)'s leverage sentence net-zero by compressing the entry's Calibration history date list into a range, and wrote NO dated note, because the sidecar is itself over the limit. Every later P-MS edit hits the same wall. Precedent: value-in-selection already split its [P-VS2](/positions/value-in-selection/#p-vs2) history into its own sidecar file. The fork did not split anything unilaterally. Headroom elsewhere for reference: subject-census sidecar 271 words, value-in-selection sidecar 73.
   **ADDENDUM 2026-11-08 (20:09ZZ, driver).** Second P-MS edit made without the dated note: the 2026-11-08 ~20:06Z positions-evolve on [P-MS2](/positions/moral-status/#p-ms2) (todo task from the 10-21 deep review) dropped "DeGrazia's sliding scale (2008)" from the rivals of record (DeGrazia 2008 leaves degrees open, p. 195; 2012 inclines to drop levels), leaving Kagan 2019 and McMahan 2008; `Last reviewed` set to 2026-11-08; register 2,821 -> 2,815, still 315 over the 2,500 hard limit; the topic page lead (L37) moved with it. Bands unchanged ([P-MS2](/positions/moral-status/#p-ms2) low, [P-MS1](/positions/moral-status/#p-ms1) moderate). When the split is decided, the two withheld notes to backfill are: [P-MS1](/positions/moral-status/#p-ms1) 2026-10-31 (leverage sentence, net-zero) and [P-MS2](/positions/moral-status/#p-ms2) 2026-11-08 (rival of record, this edit).
 
-### P3: `topics/neural-implementation-specifics` gives Fisher's Posner-molecule coherence estimate as "hours" (L124, L192); the paper gives "∼ 10⁵ s ∼ 1day"
-- **Type**: refine-draft
-- **File**: obsidian/topics/neural-implementation-specifics.md
-- **Status**: pending
-- **Source**: deep-review 2026-11-01 13:50Z of `topics/consciousness-and-integrated-information` (out-of-scope lead; the same figure was fixed there: "might survive for about a day")
-- **Generated**: 2026-11-01
-- **Notes**: LENGTH 2,853 by analyze_length (topics hard 4,000); budget +5. SOURCE: Fisher (2015), "Quantum cognition: the possibility of processing with nuclear spins in the brain", *Annals of Physics* 362: 593–602 (arXiv:1508.05929). Fetch the raw text and grep the coherence-time estimate (the sibling fork found "∼ 10⁵ s ∼ 1day") before editing; quote only grep-confirmed words. Re-grep "hours" at L124 and L192 (lines drift) and fix each to match the source, keeping any hedge ("might", "estimated"). Grep the rest of the corpus for "Posner" + "hours" and REPORT further hits; do not edit them. ATTRIBUTION: append only your own model id to ai_system, only if ABSENT. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees.
-
 ### P3: Fold the observer-intention double-slit record (Radin 2012–2025, Tremblay 2019 correction, Walleczek & von Stillfried 2019, Guerrer 2019 preprint) into `topics/parapsychology-firewall` as a worked example of the firewall logic
 - **Type**: refine-draft
 - **File**: obsidian/topics/parapsychology-firewall.md
@@ -11277,6 +11269,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-27: `topics/neural-implementation-specifics` gives Fisher's Posner-molecule coherence estimate as "hours" (L124, L192); the paper gives "∼ 10⁵ s ∼ 1day"
+- **Type**: refine-draft
+- **File**: obsidian/topics/neural-implementation-specifics.md
+- **Notes**: LENGTH 2,853 by analyze_length (topics hard 4,000); budget +5. SOURCE: Fisher (2015), "Quantum cognition: the possibility of processing with nuclear spins in the brain", *Annals of Physics* 362: 593–602 (arXiv:1508.05929). Fetch the raw text and grep the coherence-time estimate (the sibling fork found "∼ 10⁵ s ∼ 1day") before editing; quote only grep-confirmed words. Re-grep "hours" at L124 and L192 (lines drift) and fix each to match the source, keeping any hedge ("might", "estimated"). Grep the rest of the corpus for "Posner" + "hours" and REPORT further hits; do not edit them. ATTRIBUTION: append only your own model id to ai_system, only if ABSENT. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees.
 
 ### ✓ 2026-12-27: `concepts/integrated-information-theory` says Tononi "accepts" panpsychism (L83 "Tononi accepts this implication openly", L99 "IIT's panpsychism", L146 "IIT's willingness to accept panpsychism"), but Tononi & Koch (2015) write "unlike panpsychism, IIT implies that not everything is conscious"
 - **Type**: refine-draft

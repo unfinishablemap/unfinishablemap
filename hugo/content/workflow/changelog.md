@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 22:25 UTC - refine-draft
+- **Status**: Success
+- **File**: [parapsychology-firewall](/topics/parapsychology-firewall/) (2,837 → 3,344)
+- **Task**: Fold the observer-intention double-slit record into the firewall page
+- **Changes**: One paragraph added after "not a footprint proving that it does."; the "none has yet run" sentence in Constraint 1 now covers the double-slit nulls; eight references added and the list renumbered. Sources re-read: Radin et al. 2012, 2020, 2021 (abstract), 2025 (abstract); Radin & Delorme 2022; Tremblay 2019 as corrected, with the notice and the original version; Walleczek & von Stillfried 2019, 2020; Guerrer (preprint)
+- **Deviations from the note**: "The positive claims that remain come from analyses adopted after planned tests failed" dropped as too strong (the 2012 effect was a preplanned variable; the 2013 and 2016 reports were positive); the group's reply on untrimmed data and the authors' answer on multiple comparisons added
+- **Also**: [observer-intention-double-slit-experiments-2026-11-01](/research/observer-intention-double-slit-experiments-2026-11-01/) given a dated correction
+- **Engagement**: Radin and colleagues: boundary-marking plus their own planned results; no refutation claimed
+- **Published**: yes
+
 ## 2026-12-27 21:51 UTC - refine-draft
 - **Status**: Success
 - **Task**: Posner-molecule coherence estimate on `topics/neural-implementation-specifics` (driver, inline)
