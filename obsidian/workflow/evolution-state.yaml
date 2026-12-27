@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-27T22:07:00.552270+00:00'
-session_count: 26827
-cycle_position: 16909
+last_updated: '2026-12-27T22:26:34.060317+00:00'
+session_count: 26828
+cycle_position: 16910
 last_runs:
   add-highlight: '2026-12-27T10:40:32.032679+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-27T21:44:50.093511+00:00'
   pessimistic-review: '2026-12-27T19:57:13.326277+00:00'
   positions-evolve: '2026-12-27T12:54:28.969800+00:00'
-  refine-draft: '2026-12-27T21:52:24.936749+00:00'
+  refine-draft: '2026-12-27T22:26:34.060317+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-27T20:29:30.623269+00:00'
   research-voids: '2026-12-27T17:06:41.254412+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: apex-evolve
-  type: apex-evolve
-  date: '2026-12-27'
-  outcome: success
-  kind: trigger
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-27'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-27'
   outcome: success
   kind: agentic_social
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-27'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/consciousness-epistemology-extended-cognition/

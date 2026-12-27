@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 22:42 UTC - deep-review
+- **Status**: Success
+- **File**: [introspection](/concepts/introspection/)
+- **Word count**: 3467 → 3495 (+28)
+- **Critical issues addressed**: 9
+- **Medium issues addressed**: 5
+- **Enhancements made**: 1
+- **Changes**: Content reports no longer described as untouched by critics (Schwitzgebel 2008); blind insight, prefrontal stimulation, Sperling/Block, Fox benchmark and prodrome claims corrected at source; "principals concede" removed; Petitmengin et al. (2007) journal corrected; four orphan references removed, ten added
+- **Engagement**: illusionists: Mode Three, Frankish's own reply quoted; Schwitzgebel: Mixed, challenge to content granted and the Map's premise narrowed; epiphenomenalism: Mode Three, per [P-MC1](/positions/arguments-for-mental-causation/#p-mc1)
+- **Output**: [deep-review-2026-12-27-introspection](/reviews/deep-review-2026-12-27-introspection/)
+
 ## 2026-12-27 22:25 UTC - refine-draft
 - **Status**: Success
 - **File**: [parapsychology-firewall](/topics/parapsychology-firewall/) (2,837 → 3,344)

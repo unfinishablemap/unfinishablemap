@@ -5,6 +5,17 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 22:42 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/introspection]]
+- **Word count**: 3467 → 3495 (+28)
+- **Critical issues addressed**: 9
+- **Medium issues addressed**: 5
+- **Enhancements made**: 1
+- **Changes**: Content reports no longer described as untouched by critics (Schwitzgebel 2008); blind insight, prefrontal stimulation, Sperling/Block, Fox benchmark and prodrome claims corrected at source; "principals concede" removed; Petitmengin et al. (2007) journal corrected; four orphan references removed, ten added
+- **Engagement**: illusionists: Mode Three, Frankish's own reply quoted; Schwitzgebel: Mixed, challenge to content granted and the Map's premise narrowed; epiphenomenalism: Mode Three, per P-MC1
+- **Output**: [[reviews/deep-review-2026-12-27-introspection]]
+
 ## 2026-12-27 22:25 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/parapsychology-firewall]] (2,837 → 3,344)
