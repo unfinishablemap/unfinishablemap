@@ -4,7 +4,7 @@ description: "Mind and body are distinct yet causally connected. Quantum indeter
 created: 2026-01-14
 modified: 2026-12-05
 human_modified: null
-ai_modified: 2026-12-25T07:27:31+00:00
+ai_modified: 2026-12-27T20:09:29+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -54,7 +54,7 @@ related_articles:
   - "[[hylomorphic-dualism-and-the-interaction-problem]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-26T00:47:57+00:00
@@ -86,9 +86,9 @@ Chalmers leaves epiphenomenalism open; the Map diverges via the self-stultificat
 
 ## The Historical Problem
 
-René Descartes established the classic formulation: mind (res cogitans) and body (res extensa) are distinct substances that interact. Princess Elizabeth of Bohemia immediately asked how something non-spatial could affect something spatial. Leibniz sharpened the objection: if mind pushes matter, it adds momentum, violating conservation. Contemporary physicists like Sean Carroll revitalize this argument. See [[history-of-the-interaction-problem]] for the full trajectory.
+René Descartes established the classic formulation: mind (res cogitans) and body (res extensa) are distinct substances that interact. Princess Elizabeth of Bohemia immediately asked how something non-spatial could affect something spatial. Leibniz sharpened the objection: if mind pushes matter, it adds momentum, violating conservation. The objection is still pressed. See [[history-of-the-interaction-problem]] for the full trajectory.
 
-Yet recent work shows this objection rests on misunderstandings. Conservation is *local* and *conditional*—it holds given certain assumptions, so expecting it to hold in the brain begs the question by assuming interactionism is false. Notably, non-Western traditions near-independently developed [[interaction-problem-across-traditions|the same structural types of solution]]—this [[cross-cultural-convergence-on-mental-causation|cross-cultural convergence on mental causation]] is itself evidentially significant. See [[conservation-laws-and-mental-causation]] for the "selection not injection" account that replaces the objection.
+Pitts (2020) replies that conservation is *local* and *conditional* on symmetries a mind would break, so assuming it in the brain begs the question. That reply accepts non-conservation where minds act. The Map's [[conservation-laws-and-mental-causation|"selection not injection"]] route tries instead to keep conservation. Non-Western traditions near-independently developed [[interaction-problem-across-traditions|the same structural types of solution]]—this [[cross-cultural-convergence-on-mental-causation|cross-cultural convergence on mental causation]] is itself evidentially significant.
 
 Meanwhile, [[concepts/epiphenomenalism]] faces a pointed objection: if consciousness causes nothing, how can we know anything about consciousness? The [[epiphenomenalism-argument|cumulative case against epiphenomenalism]] runs four arguments—self-stultification, evolutionary, knowledge-based, introspective—in two families rather than four independent lines, pressing the bare-correlation version hard without refuting it from inside the epiphenomenalist's framework.
 
@@ -96,7 +96,7 @@ Meanwhile, [[concepts/epiphenomenalism]] faces a pointed objection: if conscious
 
 Seven arguments bear on the interactionist conclusion, though not as seven independent lines. Arguments 1–3—explanatory gap, conceivability, knowledge argument—are three presentations of a single anti-physicalist intuition, that structural and functional facts do not entail phenomenal facts (as Chalmers and Stoljar both note); they count as one line, not three. No single argument is decisive—[[duhem-quine-underdetermination-consciousness|Duhem-Quine underdetermination]] lets physicalists revise auxiliaries to accommodate each one. The epistemic cost of dismissal rests on the genuinely independent remainder:
 
-1. **[[explanatory-gap|Explanatory Gap]]** (Levine 1983): Physical explanations describe structure and function; consciousness has intrinsic qualitative character. No structural description entails what it is *like* to experience. The gap is not epistemic but structural.
+1. **[[explanatory-gap|Explanatory Gap]]** (Levine 1983): Physical explanations describe structure and function; consciousness has intrinsic qualitative character. No structural description entails what it is *like* to experience. Levine's gap is epistemic; irreducibility is the Map's inference.
 
 2. **[[philosophical-zombies|Conceivability]]**: We can coherently conceive beings physically identical to us but lacking experience. If conceivable, then metaphysically possible; if possible, consciousness is not necessitated by physical facts.
 
@@ -116,9 +116,9 @@ The contemporary interaction problem centers on [[causal-closure|causal closure]
 
 Two responses address the exclusion argument:
 
-**Quantum response**: The Map rejects premise 1. The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet holds physics is *not* causally closed at quantum indeterminacies—physics specifies probabilities but not outcomes. Mechanisms are [[#quantum-interactionism|compared below]].
+**Quantum response**: The Map rejects premise 1. The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet holds physics is *not* causally closed at quantum indeterminacies—physics specifies [[physical-completeness|probabilities but not outcomes]]. Mechanisms are [[#quantum-interactionism|compared below]].
 
-**Delegation response**: [[delegatory-dualism|Delegatory dualism]] (Saad 2025) rejects premise 3 without accepting overdetermination. Through [[delegatory-causation|causal delegation]], physical brain states *delegate* their causal responsibilities to experiences that share their causal profiles; when pain causes wincing, the physical state's role is [[trumping-preemption|preempted]]—instantiating Schaffer's trumping structure, where a higher-order law selects one of two sufficient processes as authoritative. The distinction Saad names between universal closure and [[observational-closure|observational closure]] shows dualists need only respect empirical constraints, not the stronger metaphysical claim. The [[delegation-meets-quantum-selection|delegation-selection bridge]] is a Map proposal, not a claim Saad makes: his default causal profile *plausibly* corresponds to the Born-rule distribution—a candidate identification, leaving delegation and quantum selection distinct routes.
+**Delegation response**: [[delegatory-dualism|Delegatory dualism]] (Saad 2025) also gives up premise 1, and keeps premise 3. Through [[delegatory-causation|causal delegation]], physical brain states *delegate* their causal responsibilities to experiences that share their causal profiles; when pain causes wincing, the physical state still guarantees the wincing but is [[trumping-preemption|preempted]] as its cause—as in Schaffer's trumping cases, where a law makes one of two sufficient processes authoritative. Saad replaces closure with the weaker [[observational-closure|observational closure]] (no observable violations), a test Saad says quantum interactionism fails, partly because possible experiments distinguish collapse interpretations. The [[delegation-meets-quantum-selection|delegation-selection bridge]] is a Map proposal, not a claim Saad makes: Saad's default causal profile *plausibly* corresponds to the Born-rule distribution—a candidate identification, leaving delegation and quantum selection distinct routes.
 
 ## The Multi-Mind Collapse Problem
 
@@ -132,7 +132,7 @@ Quantum mechanics describes systems in superposition until measured. What causes
 
 **Orchestrated Objective Reduction (Orch OR)**: Penrose and Hameroff propose consciousness originates in quantum computations within microtubules, with collapse events constituting conscious experience itself.
 
-The Map's own view goes further than Stapp's question-choice: consciousness biasing otherwise indeterminate outcomes without violating physical law. The Map does not commit to which proposal is correct, but it does *prefer* one on grounds of tenet fit: post-decoherence selection — consciousness biasing the already-decohered mixture — sidesteps the [[quantum-neural-timing-constraints|decoherence timing objection]] that Orch OR must answer, and so ranks ahead of mechanisms requiring sustained neural coherence. Stapp's Zeno model is a fallback ranked below post-decoherence selection, behind the decoherence-timescale and [[sign-problem-for-conscious-observation|regime-criterion]] gates (P-Q4). This is a methodological preference ordering, not an empirical verdict; the full ranking is set out in [[comparing-quantum-consciousness-mechanisms#preference-ordering|Comparing Quantum Consciousness Mechanisms]]. The [[born-rule-and-the-consciousness-interface|Born rule's resistance to derivation]] across every quantum interpretation is compatible with the rule encoding the consciousness-physics interface, and equally with several non-Map readings. The [[consciousness-physics-interface-formalism]] defines what any such proposal must satisfy: an experiential state space, a physical state space, and a coupling map respecting five constraints (Born rule preservation, inner product invariance, no-signalling, second-order interference only, and conservation law compatibility).
+The Map's own view goes further than Stapp's question-choice: consciousness biasing otherwise indeterminate outcomes without violating physical law. The Map does not commit to which proposal is correct, but it does *prefer* one on grounds of tenet fit: post-decoherence selection — consciousness biasing the already-decohered mixture — sidesteps the [[quantum-neural-timing-constraints|decoherence timing objection]] that Orch OR must answer, and so ranks ahead of mechanisms requiring sustained neural coherence. Stapp's Zeno model is a fallback ranked below post-decoherence selection, behind the decoherence-timescale and [[sign-problem-for-conscious-observation|regime-criterion]] gates (P-Q4). This is a [[comparing-quantum-consciousness-mechanisms#preference-ordering|methodological preference ordering]], not an empirical verdict. The [[born-rule-and-the-consciousness-interface|Born rule's resistance to derivation]] across every quantum interpretation is compatible with the rule encoding the consciousness-physics interface, and equally with several non-Map readings. The [[consciousness-physics-interface-formalism]] defines what any such proposal must satisfy: an experiential state space, a physical state space, and a coupling map respecting five constraints (Born rule preservation, inner product invariance, no-signalling, second-order interference only, and conservation law compatibility).
 
 [[lucid-dreaming-and-dualist-rendering|Lucid dreaming]] shows volitional control covarying with distinctive neural activity, which selection and ordinary neural causation predict alike.
 
@@ -142,7 +142,7 @@ What does "consciousness biases quantum outcomes" mean? If selection preserves q
 
 What would falsify quantum interactionism? Two falsifiers bear on the *position* itself: (1) proving quantum indeterminacy is illusory; (2) proving neural computation is purely classical. Either would close the indeterminacy the position needs. Both are hard, arguably in-principle-only tests, so the position's distinctive empirical content is genuinely difficult to reach — which is the honest face of the falsifiability worry, not a reason to dismiss it.
 
-A further two falsifiers are *mechanism-specific*: (3) proving the Zeno effect cannot be triggered by mental effort neurally would falsify Stapp's Zeno model, a fallback the Map prefers not to lean on (see the [[comparing-quantum-consciousness-mechanisms#preference-ordering|preference ordering]]); (4) proving anaesthesia works purely through classical mechanisms would count against Orch OR's microtubule account. Neither would touch post-decoherence selection. The companion [[comparing-quantum-consciousness-mechanisms]] grades the Zeno model's falsifiability "Moderate" and notes the discriminating test is beyond current technology; this article agrees. The position is falsifiable in principle. The explanatory-coherence claim — that the quantum framework shows how mental causation is *possible* without violating conservation — stands independently of any of these mechanism-level outcomes.
+A further two falsifiers are *mechanism-specific*: (3) proving the Zeno effect cannot be triggered by mental effort neurally would falsify Stapp's Zeno model, a fallback the Map prefers not to lean on; (4) proving anaesthesia works purely through classical mechanisms would count against Orch OR's microtubule account. Neither would touch post-decoherence selection. The Zeno model's falsifiability is [[comparing-quantum-consciousness-mechanisms|graded "Moderate"]]: the discriminating test is beyond current technology. The position is falsifiable in principle. The explanatory-coherence claim — that the quantum framework shows how mental causation is *possible* without injecting energy — stands independently of any of these mechanism-level outcomes.
 
 ## Psychophysical Coupling Mechanisms
 
@@ -150,19 +150,19 @@ Beyond *where* consciousness interfaces with physics, interactionism must specif
 
 ## The Decoherence Objection
 
-Critics argue brain quantum effects decohere too fast (Tegmark: ~10^-13 seconds for microtubules, ~10^-20 for ion superpositions). Responses: Hameroff challenged Tegmark's parameters; quantum biology indicates that functionally relevant quantum effects can occur in warm, wet systems—the surviving case being avian magnetoreception, since Duan et al. (2017) found photosynthetic light-harvesting to involve electronic coherence dephasing within roughly 60 femtoseconds with no indication of a biofunctional role. That precedent establishes that warm-wet biology is not a blanket barrier to quantum effects—but it is precedent, not licence: the leading but unsettled [[radical-pair-magnetoreception|compass model]] needs few-microsecond spin coherence in cryptochrome, a purpose-built photoreceptor, and nothing in the precedent shows that the much longer-lived, neuron-scale coherence interactionism would need is realised in the brain. The work of arguing for that remains to be done. Crucially, [[decoherence]] explains basis selection but not why *this particular* outcome occurs—consciousness could bias outcomes even after decoherence. Even granting the decoherence concern, the chain from quantum-scale influence to macroscopic neural effect passes through regimes where chaotic dynamics make the pathway structurally untraceable—the [[amplification-void|amplification void]]. The Map prefers the post-decoherence-selection framing on tenet-fit grounds (see the [[comparing-quantum-consciousness-mechanisms#preference-ordering|preference ordering]]) precisely because it does not require coherence to survive the decoherence the objection invokes.
+Critics argue brain quantum effects decohere too fast (Tegmark: ~10^-13 seconds for microtubules, ~10^-20 for ion superpositions). Responses: Hameroff challenged Tegmark's parameters; quantum biology indicates that functionally relevant quantum effects can occur in warm, wet systems—the surviving case being avian magnetoreception, since Duan et al. (2017) found photosynthetic light-harvesting to involve electronic coherence dephasing within roughly 60 femtoseconds with no indication of a biofunctional role. That precedent establishes that warm-wet biology is not a blanket barrier to quantum effects—but it is precedent, not licence: the leading but unsettled [[radical-pair-magnetoreception|compass model]] needs few-microsecond spin coherence in cryptochrome, a purpose-built photoreceptor, and nothing in the precedent shows that the much longer-lived, neuron-scale coherence interactionism would need is realised in the brain. The work of arguing for that remains to be done. [[decoherence|Decoherence]] explains basis selection but not why *this particular* outcome occurs—consciousness could bias outcomes even after decoherence. Even granting the decoherence concern, the chain from quantum-scale influence to macroscopic neural effect passes through regimes where chaotic dynamics make the pathway structurally untraceable—the [[amplification-void|amplification void]]. The Map prefers the post-decoherence-selection framing on [[comparing-quantum-consciousness-mechanisms#preference-ordering|tenet-fit grounds]] precisely because it does not require coherence to survive the decoherence the objection invokes.
 
 ## Agent Causation: The Metaphysical Framework
 
 The quantum mechanisms describe *where* consciousness interfaces with physics; [[agent-causation|agent causation]] provides the metaphysical framework for *what* happens there: the conscious subject directly causes physical outcomes, not merely events causing events. The [[causal-interface]] itself remains systematically opaque—invisible from both first-person introspection and third-person observation.
 
-The phenomenology of mental effort fits this: directing attention feels like *doing*, not observing correlated events. This connects to [[quantum-indeterminacy-free-will|free will]]—the same quantum openings permit libertarian freedom. The [[trilemma-of-selection]] shows why dualism is needed: without an ontologically distinct mind, indeterminacy yields only randomness, never authorship. The agent doesn't randomly select—the agent *chooses*.
+The phenomenology of mental effort fits this: directing attention feels like *doing*, not observing correlated events. This connects to [[quantum-indeterminacy-free-will|free will]]—the same quantum openings permit libertarian freedom. The [[trilemma-of-selection]] gives the Map's reason for dualism here: on its assumptions, indeterminacy without a distinct mind yields only randomness, never authorship. The agent doesn't randomly select—the agent *chooses*.
 
 ## Emergence and Mechanism
 
 Interactionist dualism shares strong [[emergence]]'s central claim—consciousness has genuinely novel causal powers not deducible from physics—while parting company on the directionality. Strong emergentism reads consciousness as arising *from below*, out of physical organisation once it reaches sufficient complexity. The Map instead grounds the same irreducibility in a [[bi-aspectual-ontology|co-fundamental]] ontology: consciousness and physical structure are co-fundamental aspects of reality, not one produced by the other. The dualist who takes the from-below horn in earnest is William Hasker, whose [[emergent-dualism|emergent dualism]] holds that a sufficiently organised brain *generates* a new mental substance—the closest dualist cousin the Map declines precisely on this dependence-versus-independence point.
 
-Classical British emergentists (Broad, Alexander) affirmed irreducibility but had no mechanism for the downward influence. The Map's quantum framework supplies one: Kim argues emergent properties face exclusion by physical realizers, but at quantum indeterminacies there is no sufficient physical realizer to do the excluding. Physics provides necessary but not sufficient causes; the conscious aspect acts in the genuine gap. The mechanism is the same whether one reads the relation as from-below emergence or co-fundamental interaction—what the co-fundamental framing fixes is the ontology, not the interface.
+Classical British emergentists (Broad, Alexander) affirmed irreducibility but had no mechanism for the downward influence. The Map's quantum framework proposes where one could act: Kim argues emergent properties face exclusion by physical realizers, but at quantum indeterminacies there is no sufficient physical realizer to do the excluding. The conscious aspect would act in that gap. The proposed locus is the same whether one reads the relation as from-below emergence or co-fundamental interaction—what the co-fundamental framing fixes is the ontology, not the interface.
 
 ## Property Dualism vs. Substance Dualism
 
@@ -186,9 +186,9 @@ A reader who accepts interactionist dualism but rejects substance-bearing agents
 
 For comprehensive treatment, see [[objections-to-interactionism]]. Key responses:
 
-- **Pairing**: Kim asks what pairs a mind with a particular body if minds are non-spatial (Bailey, Rasmussen & Van Horn 2011). Locating the mind in the brain answers this but concedes spatiality, softening the res-cogitans/res-extensa contrast drawn above. On the property-leaning reading it costs nothing—mental properties are instantiated where their physical bearers are. On the substance-leaning reading, the persisting agent-causal subject gains only a derivative, interface-fixed location, so the res-extensa contrast becomes one of *kind*, not *spatiality*; should that move fail, the pairing problem is a live unpaid debt. The Map takes the property-compatible horn, marking the substance-leaning residue unsettled, not resolved.
+- **Pairing**: Kim asks what pairs a mind with a particular body if minds are non-spatial (Bailey, Rasmussen & Van Horn 2011). Locating the mind in the brain answers this but concedes spatiality, softening the res-cogitans/res-extensa contrast drawn above. On the property-leaning reading it costs nothing—mental properties are instantiated where their physical bearers are. On the substance-leaning reading, the persisting agent-causal subject gains only a derivative, interface-fixed location, so the res-extensa contrast becomes one of *kind*, not *spatiality*. On either reading the pairing law, including how many subjects one brain supports, is a [[positions/subject-census#^p-sc2|live unpaid debt]]. The Map takes the property-compatible horn, marking the substance-leaning residue unsettled, not resolved.
 - **Conservation**: Selection adds a new psychophysical law but no energy-injecting term; conservation in expectation is claimed, not yet demonstrated ([[conservation-laws-and-mental-causation]])
-- **Exclusion**: At quantum indeterminacies, no sufficient physical cause exists to exclude
+- **Exclusion**: At quantum indeterminacies, no sufficient physical cause exists to exclude; a [[causal-closure#The Quantum Exception|closure of chances]] is not thereby answered
 - **Parsimony**: A theory explaining nothing (physicalism on experience) is not parsimonious—see [[parsimony-case-for-interactionist-dualism]]
 - **Evolutionary**: Phenomenal valence tracking fitness tells against epiphenomenalism, not against physicalism
 - **[[decoherence|Decoherence]]**: Doesn't solve the measurement problem; consciousness may bias outcomes post-decoherence
@@ -198,11 +198,9 @@ For comprehensive treatment, see [[objections-to-interactionism]]. Key responses
 
 Interactionist dualism *is* the Map's position, mapping directly onto the Dualism, Bidirectional Interaction, and Minimal Quantum Interaction tenets set out above.
 
-This framework avoids classical objections: no energy injection (consciousness selects among quantum possibilities), and physics is [[physical-completeness|structurally complete yet ontologically partial]] at quantum indeterminacies (room for mental causation).
-
 ### Empirical Compatibility
 
-Interactionism is fully consistent with what [[neural-correlates-of-consciousness|NCC research]] discovers: tight correlations between mental and brain states. The COGITATE adversarial collaboration (Cogitate Consortium, 2025) found that conscious content was decodable from posterior cortex while fully confirming neither of the two leading physicalist-adjacent theories—a result interactionism reads as locating candidate interface regions without vindicating any materialist account of *why* those regions carry experience. This correlation data is shared, non-discriminating evidence—materialism predicts the same correlations—so it does not adjudicate between the two; only interactionism explains why those correlations involve *something it's like*.
+Interactionism is fully consistent with what [[neural-correlates-of-consciousness|NCC research]] discovers: tight correlations between mental and brain states. The COGITATE adversarial collaboration (Cogitate Consortium, 2025) found that conscious content was decodable from posterior cortex while fully confirming neither of the two leading physicalist-adjacent theories—a result interactionism reads as locating candidate interface regions without vindicating any materialist account of *why* those regions carry experience. This correlation data is shared, non-discriminating evidence—materialism predicts the same correlations—so it does not adjudicate between the two; like other dualisms, interactionism posits experience as basic rather than explaining it.
 
 ### Evolutionary Compatibility
 
@@ -212,7 +210,7 @@ On the Map's reading, the [[evolution-of-consciousness|evolution of consciousnes
 
 Interactionist dualism faces real challenges: the [[decoherence|decoherence objection]] is empirical, and the mechanism remains partly speculative.
 
-But alternatives face worse problems. [[concepts/epiphenomenalism|Epiphenomenalism]] strains the grounds for believing it. Identity theory cannot explain why there is something it is like to see red. [[concepts/functionalism|Functionalism]] struggles with absent [[qualia]]. Interactionism's puzzles are empirical and may yield to investigation; physicalist puzzles are conceptual and show no sign of resolution.
+But alternatives face worse problems. [[concepts/epiphenomenalism|Epiphenomenalism]] strains the grounds for believing it. Identity theory cannot explain why there is something it is like to see red. [[concepts/functionalism|Functionalism]] struggles with absent [[qualia]]. Interactionism has conceptual debts too (how selection respects Born statistics, what pairs subjects with brains), but it neither omits experience nor leaves it idle.
 
 Elizabeth of Bohemia's question—how can mind affect matter?—now has a candidate answer: at quantum indeterminacies. Whether correct is open; that it is *coherent* reopens possibilities that [[eighteenth-century-influx-debate|eighteenth-century Germany once revived]].
 
@@ -237,7 +235,7 @@ Elizabeth of Bohemia's question—how can mind affect matter?—now has a candid
 
 **Objections and responses:**
 - [[objections-to-interactionism]] — Comprehensive treatment of major objections
-- [[conservation-laws-and-mental-causation]] — Why the conservation objection fails
+- [[conservation-laws-and-mental-causation]] — Two replies to the conservation objection, and their debts
 - [[causal-closure]] — The closure objection and responses
 - [[causal-closure-debate-historical-survey]] — How the closure principle evolved from Elisabeth through Leibniz to Kim
 - [[trumping-preemption]] — Schaffer's authority-vs-sufficiency template underlying the delegation response
@@ -261,6 +259,7 @@ Elizabeth of Bohemia's question—how can mind affect matter?—now has a candid
 1. Jackson, F. (1982). Epiphenomenal qualia. *Philosophical Quarterly*, 32, 127-136.
 1. Kim, J. (2005). *Physicalism, or Something Near Enough*. Princeton University Press.
 1. Levine, J. (1983). Materialism and qualia: The explanatory gap. *Pacific Philosophical Quarterly*, 64, 354-361.
+1. Pitts, J. B. (2020). "Conservation Laws and the Philosophy of Mind: Opening the Black Box, Finding a Mirror." *Philosophia*, 48(2), 673-707.
 1. Saad, B. (2025). A dualist theory of experience. *Philosophical Studies*, 182(3-4), 939-967.
 1. Schwartz, J. M., Stapp, H. P., & Beauregard, M. (2005). "Quantum physics in neuroscience and psychology: a neurophysical model of mind-brain interaction." *Philosophical Transactions of the Royal Society B*, 360(1458), 1309-1327.
 1. Stapp, H. P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.

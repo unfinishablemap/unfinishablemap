@@ -5,6 +5,15 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 20:09 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/interactionist-dualism]] (3,496 → 3,496)
+- **Task**: `concepts/interactionist-dualism` misreports Saad 2025 and Levine 1983, merges two conservation replies, and leaves closure of chances unmentioned
+- **Changes**: Saad (2025) now gives up closure and keeps the no-overdetermination premise, with their verdict that quantum interactionism fails observational closure; exclusion bullet says a closure of chances is not answered, and the emergence section says "proposes where one could act"; Pitts (2020) reply (accepts non-conservation) separated from the Map's selection route (tries to keep it), reference added; Sean Carroll no longer credited with the conservation argument; Levine's gap stated as epistemic; "This framework avoids classical objections" deleted, its `physical-completeness` link moved to the quantum response. Also regraded: NCC explanation claim, "puzzles are empirical", pairing debt (now owed on either reading, linked to P-SC2), trilemma sentence. Cross-reference wording trimmed to pay for it.
+- **Engagement**: Kim (exclusion): Mode One on sufficiency, boundary on closure of chances; Leibniz (conservation): Mode Two via Pitts, with the cost stated
+- **Left for other tasks**: self-stultification and evolutionary bullets; "Six proposed mechanisms"
+- **Published**: yes
+
 ## 2026-12-27 19:55 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [[concepts/interactionist-dualism]] (report only; no article edited)
