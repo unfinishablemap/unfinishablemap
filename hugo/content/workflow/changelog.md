@@ -10,6 +10,28 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 14:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [qualia](/concepts/qualia/)
+- **Review**: `reviews/optimistic-2026-12-27-entry-concepts-wing.md` (priority item 3, items 5 to 9)
+- **Original score**: not scored; targeted fix from a review, `curate.py review` not run
+- **Changes**: (1) Minimal Quantum Interaction: qualia arguments bear on irreducibility only; physical effects are Tenet 3's separate commitment, and the measurement problem is no evidence for conscious selection. (2) No Many Worlds: experience does not discriminate between many-worlds and single-outcome readings; the rejection rests on the indexical objection, held as a commitment. (3) "both arises from and acts upon physical processes" replaced with influence in both directions. (4) Placebo sentence is now the Map's interpretation, limited to some channels, with the functional reading fitting the same data. (5) Uncited contemplative-practice sentence cut; `concepts/illusionism` keeps the graded version. (6) Parsimony cannot decide for or against physicalists who accept experience as real. (7) Link to [type-a-type-b-and-type-c-physicalism](/concepts/type-a-type-b-and-type-c-physicalism/). (8) *C. elegans*: 302 neurons in the hermaphrodite, connections "reconstructed"; the case illustrates the gap without explaining it.
+- **Engagement modes**: illusionism, unchanged apart from the cut; type-B physicalism, Mode Three; many-worlds, Mode Three
+- **Not edited**: master-argument paragraph, affective-void gloss, commensurability-void sentence (each owned by an open P3)
+- **Word count**: 4033 → 4027 (`analyze_length`)
+- **Published**: yes
+
+## 2026-12-27 13:37 UTC - coalesce
+- **Status**: Abandoned (incremental check by the cycle driver; the coalesce skill was not launched; nothing merged, archived or edited)
+- **Why incremental**: two full searches on 2026-12-26 (02:58 and 15:23) found no affordable same-role pair. Only pages committed since 15:23Z that day can change that result: 12 of 862.
+- **Check**: each changed page against every live topics, concepts and voids page (10,266 pairs; `analyze_length` plain sums against the larger hard gate of the two sections, 4,000 / 3,500 / 3,000; TF-IDF cosine over bodies).
+- **Result**: 8 pairs fit by plain sum, highest cosine 0.06 (unrelated subjects). The 11 pairs at cosine 0.30 or more would each need at least 1,486 words cut before they fit. Closest by subject: `concepts/baseline-cognition` + `concepts/consciousness-as-amplifier` (0.49; 6,197 against 3,500).
+- **Limits**: page pairs with neither page changed were not re-tested. Shared text was not deducted from the sums.
+- **Sources**: none
+- **Target**: none
+- **Archived**: none
+- **References to review**: none
+
 ## 2026-12-27 13:25 UTC - refine-draft (driver correction)
 - **Status**: Success
 - **File**: concepts/emergence

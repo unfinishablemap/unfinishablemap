@@ -5,6 +5,17 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 14:08 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/qualia]]
+- **Review**: `reviews/optimistic-2026-12-27-entry-concepts-wing.md` (priority item 3, items 5 to 9)
+- **Original score**: not scored; targeted fix from a review, `curate.py review` not run
+- **Changes**: (1) Minimal Quantum Interaction: qualia arguments bear on irreducibility only; physical effects are Tenet 3's separate commitment, and the measurement problem is no evidence for conscious selection. (2) No Many Worlds: experience does not discriminate between many-worlds and single-outcome readings; the rejection rests on the indexical objection, held as a commitment. (3) "both arises from and acts upon physical processes" replaced with influence in both directions. (4) Placebo sentence is now the Map's interpretation, limited to some channels, with the functional reading fitting the same data. (5) Uncited contemplative-practice sentence cut; `concepts/illusionism` keeps the graded version. (6) Parsimony cannot decide for or against physicalists who accept experience as real. (7) Link to [[type-a-type-b-and-type-c-physicalism]]. (8) *C. elegans*: 302 neurons in the hermaphrodite, connections "reconstructed"; the case illustrates the gap without explaining it.
+- **Engagement modes**: illusionism, unchanged apart from the cut; type-B physicalism, Mode Three; many-worlds, Mode Three
+- **Not edited**: master-argument paragraph, affective-void gloss, commensurability-void sentence (each owned by an open P3)
+- **Word count**: 4033 → 4027 (`analyze_length`)
+- **Published**: yes
+
 ## 2026-12-27 13:37 UTC - coalesce
 - **Status**: Abandoned (incremental check by the cycle driver; the coalesce skill was not launched; nothing merged, archived or edited)
 - **Why incremental**: two full searches on 2026-12-26 (02:58 and 15:23) found no affordable same-role pair. Only pages committed since 15:23Z that day can change that result: 12 of 862.

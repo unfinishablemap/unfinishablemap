@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-09-30 13:22:06+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5
+ai_modified: 2026-12-27 14:08:16+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-6
 author: null
 concepts:
 - '[[phenomenal-consciousness]]'
@@ -34,14 +34,14 @@ concepts:
 - '[[buddhism-and-dualism]]'
 - '[[acquaintance-void]]'
 created: 2026-01-07
-date: &id001 2026-02-28
+date: &id001 2026-12-27
 description: The intrinsic, subjective qualities of conscious experience—the redness
   of red, the painfulness of pain—that resist physical explanation.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 18:54:19+00:00
-lastmod: 2026-09-30 13:22:06+00:00
+lastmod: 2026-12-27 14:08:16+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -62,7 +62,7 @@ Qualia are closely related to [phenomenal-consciousness](/concepts/phenomenal-co
 
 ## Why Qualia Matter
 
-Qualia sit at the heart of the [hard problem of consciousness](/topics/hard-problem-of-consciousness/). We can explain the neurological processes that detect light wavelengths, but no amount of neurological detail tells us *why* there is something it is like to see red rather than nothing at all. The explanatory gap between physical description and subjective experience remains unbridged. [Emotional valence](/topics/emotion-and-dualism/)—the felt badness of pain and goodness of pleasure—provides perhaps the starkest case. These are [evaluative qualia](/concepts/evaluative-phenomenal-character/)—phenomenal experiences whose qualitative character is intrinsically evaluative—and they ground [phenomenal value realism](/topics/phenomenal-value-realism/)'s claim that felt qualities *constitute* intrinsic value rather than merely indicating it. [Pain asymbolia](/concepts/pain-asymbolia/)—nociceptive processing intact, felt awfulness absent—indicates that pain stripped of its felt quality loses motivational force, though how cleanly the two dimensions separate is contested: Griffith and Kind (2024) argue the residue is not pain at all, Duval and Klein (2025) that it probably still is. The case strains accounts making unpleasantness intrinsic to nociception rather than delivering a clean single-variable experiment; [pain-consciousness-and-causal-power](/topics/pain-consciousness-and-causal-power/) develops it as the hardest case for epiphenomenalism. More broadly, [content-specificity](/concepts/content-specificity-of-mental-causation/) demonstrates that specific qualia produce specific causal consequences: different placebo beliefs trigger different neurochemical cascades, and the granularity of the mapping tracks the granularity of phenomenal content.
+Qualia sit at the heart of the [hard problem of consciousness](/topics/hard-problem-of-consciousness/). We can explain the neurological processes that detect light wavelengths, but no amount of neurological detail tells us *why* there is something it is like to see red rather than nothing at all. The explanatory gap between physical description and subjective experience remains unbridged. [Emotional valence](/topics/emotion-and-dualism/)—the felt badness of pain and goodness of pleasure—provides perhaps the starkest case. These are [evaluative qualia](/concepts/evaluative-phenomenal-character/)—phenomenal experiences whose qualitative character is intrinsically evaluative—and they ground [phenomenal value realism](/topics/phenomenal-value-realism/)'s claim that felt qualities *constitute* intrinsic value rather than merely indicating it. [Pain asymbolia](/concepts/pain-asymbolia/)—nociceptive processing intact, felt awfulness absent—indicates that pain stripped of its felt quality loses motivational force, though how cleanly the two dimensions separate is contested: Griffith and Kind (2024) argue the residue is not pain at all, Duval and Klein (2025) that it probably still is. The case strains accounts making unpleasantness intrinsic to nociception rather than delivering a clean single-variable experiment; [pain-consciousness-and-causal-power](/topics/pain-consciousness-and-causal-power/) develops it as the hardest case for epiphenomenalism. More broadly, the Map interprets [content-specificity](/concepts/content-specificity-of-mental-causation/) as phenomenal content at work: in some channels different placebo beliefs trigger different neurochemical cascades, though a purely functional reading of belief content fits the same data.
 
 A neuroscientist's complete account of pain—nerve fibers, neurotransmitter release, brain regions activated—describes pain from the outside. Stubbing your toe involves the quale of pain, the felt quality that makes pain *painful*. These seem fundamentally different kinds of knowledge.
 
@@ -98,9 +98,9 @@ Despite being ineffable to others, qualia are immediately known to the one exper
 
 ## Qualia in Simple Organisms
 
-The question of [qualia in simple organisms](/concepts/minimal-consciousness/) sharpens the hard problem. *C. elegans* has exactly 302 neurons with a completely mapped connectome—yet we cannot determine whether there is something it is like to be this worm. Complete structural knowledge doesn't tell us whether qualia exist.
+The question of [qualia in simple organisms](/concepts/minimal-consciousness/) sharpens the hard problem. The *C. elegans* hermaphrodite has 302 neurons, their connections reconstructed—yet we cannot determine whether there is something it is like to be this worm. That much structure doesn't tell us whether qualia exist.
 
-This illuminates qualia's resistance to physical description: the gap is not about missing details but about the categorical difference between structure and experience. If the worm has qualia, no principled answer exists about whether they're analogous to ours or alien.
+The case illustrates the gap without explaining it: the Map sees a categorical difference between structure and experience, others a theory not yet found. If the worm has qualia, no principled answer exists about whether they're analogous to ours or alien.
 
 The [combination-problem](/concepts/combination-problem/) sharpens when considering proto-qualia—phenomenal properties simpler than human experiences. How would 302 micro-experiences combine into unified worm-experience? The slime mold *Physarum polycephalum* presses the question from the other direction: with no neurons at all, it solves mazes (Nakagaki et al., 2000). Either it has some form of consciousness—a conclusion most functionalists resist—or criteria beyond functional role separate cognitive from conscious systems. See [minimal-consciousness](/concepts/minimal-consciousness/) for the *C. elegans* case and [functionalism](/concepts/functionalism/) for the *Physarum* dilemma in full.
 
@@ -144,7 +144,7 @@ If qualia are intrinsic, private, and ineffable, they resist the standard moves 
 
 The [materialist](/concepts/materialism/) faces a dilemma:
 - **Deny qualia exist**: Eliminativism claims there are no qualia—our introspective reports are systematically mistaken. The natural reply is that this denies the obvious, since the redness is right there, being experienced; but that reply appeals to how things seem, and seemings are precisely what is in dispute—a challenge [the illusionist section](#the-illusionist-challenge) below takes up without assuming the seeming.
-- **Reduce qualia to physical properties**: But how? Identifying a quale with a brain state leaves unexplained why that state has any experiential character at all.
+- **Reduce qualia to physical properties**: But how? [Identifying a quale with a brain state](/concepts/type-a-type-b-and-type-c-physicalism/) leaves unexplained why that state has any experiential character at all.
 - **Accept qualia as emerging from complexity**: But mere complexity doesn't explain why there's something it's like. A billion neurons interacting is still just neurons interacting—where does the felt quality come from?
 
 ### The Illusionist Challenge
@@ -155,7 +155,7 @@ Frankish's positive account deserves serious engagement. He defines "seeming" in
 
 This is a genuine theoretical option, but it faces a structural problem. If "seeming" is stripped of all experiential character, it risks changing the subject. What makes a functional disposition to judge that one is in pain *a seeming* rather than mere information processing? The word implies a perspective from which things appear a certain way. The temptation here is to press the bare regress—that all illusions presuppose experience, so something must be experiencing the seeming. But that move begs the question against illusionism: a representational system need not instantiate what it represents, just as a map represents terrain without being mountainous, and the illusionist is entitled to claim that introspective self-models stand to phenomenal character the same way. The bare regress is therefore a framework-boundary point, not an in-framework refutation; the substantive work lies elsewhere. The real pressure is the *self-representation* objection: "I am phenomenally conscious" targets the representing state itself, where the represented and the representing coincide, and it is there—not in the bare regress—that the illusionist owes a mechanism. [Illusionism](/concepts/illusionism/) develops this in full. If the account eliminates experiential character entirely, it explains why we produce the *reports* we do, but reports are not the phenomenon that makes the hard problem hard.
 
-Further, the seeming has specific character that needs explaining: *why* does quasi-phenomenal redness produce representations *as of* redness rather than blueness? And [zombies](/concepts/philosophical-zombies/) would have identical quasi-phenomenal properties and misrepresentations—yet we can conceive of beings with all these functional representations who lack the seeming itself. Contemplative practice deepens rather than dissolves phenomenal access, better fitting reality than illusion. See [illusionism](/concepts/illusionism/) for detailed treatment.
+Further, the seeming has specific character that needs explaining: *why* does quasi-phenomenal redness produce representations *as of* redness rather than blueness? And [zombies](/concepts/philosophical-zombies/) would have identical quasi-phenomenal properties and misrepresentations—yet we can conceive of beings with all these functional representations who lack the seeming itself. See [illusionism](/concepts/illusionism/) for detailed treatment.
 
 ## The Functionalist Challenge
 
@@ -199,13 +199,13 @@ The [explanatory-gap](/concepts/explanatory-gap/) remains unbridged, and Mary's 
 
 We report our qualia—we say "that looks red" or "this coffee tastes bitter." These reports involve physical speech and writing. If qualia were causally inert (epiphenomenal), how could they influence our mouths and keyboards? The very conversation we're having about qualia—through physical marks on screens and sound waves in air—suggests qualia have causal powers.
 
-The epiphenomenalist must explain why our beliefs about qualia would be systematically accurate if qualia had no causal connection to the brain states producing those beliefs. If the redness of red never affected any neuron, how did neurons come to produce accurate reports about redness? The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet takes this puzzle seriously: consciousness both arises from and acts upon physical processes.
+The epiphenomenalist must explain why our beliefs about qualia would be systematically accurate if qualia had no causal connection to the brain states producing those beliefs. If the redness of red never affected any neuron, how did neurons come to produce accurate reports about redness? The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet takes this puzzle seriously: physical processes affect consciousness, and consciousness causally influences the physical world.
 
 ### Minimal Quantum Interaction
 
 If qualia are irreducible to physical structure yet causally efficacious, *where* does the interaction occur? The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet proposes: at quantum indeterminacies, where physics leaves outcomes undetermined.
 
-Qualia arguments don't directly establish quantum interaction, but they establish that *some* non-physical element enters the causal story. The [decoherence](/concepts/decoherence/) literature shows that [collapse itself](/concepts/measurement-problem/) remains unexplained—something must select outcomes from quantum superpositions. If consciousness is that something, qualia may influence physical outcomes at the point where deterministic physics runs out.
+Qualia arguments bear on irreducibility; that consciousness also has physical effects is the Bidirectional Interaction tenet's separate commitment. [Decoherence](/concepts/decoherence/) does not settle [whether or why only one outcome becomes actual](/concepts/measurement-problem/). If only one does, as the Map holds, consciousness may influence which, though that opening is no evidence that it does.
 
 ### No Many Worlds
 
@@ -213,13 +213,13 @@ Qualia have indexical character: *this* experience of red is mine, not another's
 
 MWI with [decoherence](/concepts/decoherence/) does predict definite qualia within each branch—decoherence ensures that observers in any given branch experience determinate qualities, not superpositions. The problem is not physics but identity. If all branches exist equally, then for every quale you experience, a physically identical copy of you experiences a different one. The question "why am I experiencing *this* red rather than a slightly different red?" has no answer—or rather, every answer is realised somewhere. Indexical identity—the fact that *I* am this particular experiencer and not one of my branching counterparts—becomes either meaningless or an unexplained brute fact.
 
-If MWI dissolves the distinction between the actualised and the merely possible, it undermines the very indexicality that makes qualia resistant to third-person description. Single-outcome interpretations, where consciousness participates in genuine quantum selection, preserve the determinacy that phenomenology demands.
+Since every branch contains definite qualia, experience does not discriminate between many-worlds and single-outcome interpretations. The Map's rejection of many-worlds rests on the indexical objection, held as a commitment.
 
 ### Occam's Razor Has Limits
 
 The apparent parsimony of eliminativism—denying qualia exist—comes at the cost of denying the obvious. The redness is *right there*, being experienced. Dismissing this as "folk intuition" to be outgrown may reflect methodological blindness rather than philosophical sophistication.
 
-The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet cautions against preferring simpler theories when our concepts may be inadequate. With qualia, we face phenomena that resist our theoretical frameworks. The "simpler" physicalist account achieves simplicity by ignoring what most needs explanation—the felt quality of experience. True understanding may require accepting ontological complexity that current physics doesn't capture.
+The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet cautions against preferring simpler theories when our concepts may be inadequate. With qualia, we face phenomena that resist our theoretical frameworks. Many physicalists accept the felt quality of experience as real and hold it to be physical; parsimony cannot decide for or against them. True understanding may require ontological complexity that current physics doesn't capture, though the tenet takes no side.
 
 ## Further Reading
 
