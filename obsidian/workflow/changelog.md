@@ -5,6 +5,17 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 12:23 UTC - positions-evolve
+- **Status**: Success
+- **Mode**: update (premises, band reason and *Argued in* gloss)
+- **Position**: [[positions/consciousness-scope|P-CS3]]
+- **Changes**: (1) *Asserts*: the step to experience now rests on P-CS2's two premises (the Map's realism about experience; analogy from the human case), under the same retained agnostic challenge; the analogy crosses no species gap, so is firmer than for any non-human animal, yet uses markers calibrated on the verbal adult. (2) Band sentence: those premises, unvalidated by the markers, join the scientific debate as reasons; "load-bearing" replaced. (3) *Argued in*: the topic page quotes Bayne et al. 2023's own, weaker estimate; the asserted onset is attributed to Passos-Ferreira 2024 (birth or shortly after) and to a view Bayne et al. report and favour (third trimester). (4) *Depends on*: the P-CS2 item now reads "shared method and premises", since "shared method" alone did not reach premises the markers do not supply. (5) Compressions within P-CS3, including its 2026-09-11 and 2026-10-08 notes, pay for part of the added words. "the marker method identifies when the relevant correlates appear" was cut as covered by "correlate-based" and the new premises sentence.
+- **Would shift if**: no limb added. P-CS2's analogy limb is per taxon and does not reach a within-species case; P-CS3's own limb on a marker tracking non-conscious processing covers failure of the adult-to-infant analogy.
+- **Not moved**: status, credence, grade, every other axis. What grade B attaches to is the NEEDS-HUMAN in the 2026-12-27 11:53 UTC entry, which covers P-CS3; not decided here.
+- **Last reviewed**: 2026-06-22 → 2026-12-27, by the [[positions]] convention that an update bumps it
+- **Word count**: 4627 → 4657 (`analyze_length`)
+- **Cascade**: [[positions/subject-census|P-SC3]] lists P-CS3 "as a *distinct* question, not as support"; onset, credence and grade are unchanged, so nothing it uses moved. No follow-ups queued
+
 ## 2026-12-27 12:13 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: Entry-concepts wing (8 pages read whole): dualism, substance-property-dualism, qualia, functionalism, emergence, supervenience, idealism, intentionality; plus tenets
