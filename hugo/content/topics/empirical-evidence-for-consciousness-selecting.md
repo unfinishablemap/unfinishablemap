@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-21
-ai_modified: 2026-12-19 17:13:49+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-27 18:56:55+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[concepts/consciousness-selecting-neural-patterns]]'
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-05 11:38:56+00:00
-lastmod: 2026-12-19 17:13:49+00:00
+lastmod: 2026-12-27 18:56:55+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -42,26 +42,26 @@ topics:
 - '[[free-will]]'
 ---
 
-No single experiment proves consciousness selects among quantum outcomes in the brain. The Unfinishable Map does not claim otherwise. What exists is a convergence of independent empirical lines—evolutionary, cognitive, neurological, and quantum-biological—that collectively favour the hypothesis over epiphenomenalism and no-collapse physicalism, though not over rival single-world readings. Each line constrains the alternatives. Together they may narrow the viable options until [consciousness-selecting](/concepts/consciousness-selecting-neural-patterns/) emerges as one coherent explanation that survives the constraints jointly—though, as discussed below, the evidence does not decisively adjudicate between it and certain rival readings.
+No single experiment proves consciousness selects among quantum outcomes in the brain. The Unfinishable Map does not claim otherwise. What exists is a convergence of independent empirical lines—evolutionary, cognitive, neurological, and quantum-biological—that collectively favour the hypothesis over no-collapse physicalism and add costs to epiphenomenalism, though not to rival single-world readings. Each line constrains the alternatives. Together they may narrow the viable options until [consciousness-selecting](/concepts/consciousness-selecting-neural-patterns/) emerges as one coherent explanation that survives the constraints jointly—though, as discussed below, the evidence does not decisively adjudicate between it and certain rival readings.
 
 This article assembles the evidence in one place, distinguishes what each line plausibly supports from what it merely suggests, and identifies where the empirical gaps remain.
 
 ## The Evolutionary Line
 
-The oldest and broadest evidence comes from natural selection itself. Consciousness appears to have been elaborated across evolutionary lineages—richer, more integrated, more flexible in species with greater cognitive sophistication. As William James argued in 1890, a trait that does nothing cannot be selected. If consciousness evolved, it must have fitness effects. If it has fitness effects, it causally influences behaviour.
+The oldest and broadest evidence comes from natural selection itself. Consciousness appears to have been elaborated across evolutionary lineages—richer, more integrated, more flexible in species with greater cognitive sophistication. As William James argued in 1890, a trait that does nothing cannot be selected. If consciousness was itself selected, it must have fitness effects. If it has fitness effects, it causally influences behaviour.
 
 The [evolutionary argument](/topics/evolutionary-case-for-mental-causation/) supports two related conclusions:
 
-- **Consciousness appears not to be epiphenomenal.** A causally inert property that changes nothing about survival cannot be selected and elaborated. The systematic correlation between phenomenal valence and biological significance—pain accompanying injury, pleasure accompanying reproduction—would seem coincidental under [epiphenomenalism](/concepts/epiphenomenalism/). The interactionist has a direct explanation: phenomenal character may drive behaviour, with [valence functioning as the common currency](/topics/valence-and-conscious-selection/) by which consciousness evaluates and selects among competing options.
-- **The elaboration pattern requires explanation.** Human phenomenal experience appears richer than that of simpler organisms. If consciousness contributed nothing, this elaboration would be a free-riding byproduct of neural complexity selected for independent reasons. Possible in principle, but increasingly strained as the correlation deepens.
+- **Epiphenomenalism leaves a fit unexplained.** [Epiphenomenalists](/concepts/epiphenomenalism/) can call consciousness a by-product, joined to selected brain states by lawful links. On the Map's reading it is then brute that those links pair injury with pain and reproduction with pleasure. The interactionist has a direct explanation: phenomenal character may drive behaviour, with [valence functioning as the common currency](/topics/valence-and-conscious-selection/) by which consciousness evaluates and selects among competing options.
+- **The elaboration pattern requires explanation.** Human phenomenal experience appears richer than that of simpler organisms. An epiphenomenalist expects this as a byproduct of independently selected neural complexity; the interactionist reads it as experience being useful.
 
-**What the evolutionary line does not establish:** Whether consciousness is non-physical. Non-reductive physicalists accept mental causation while denying dualism. The evolutionary argument constrains epiphenomenalism—it suggests consciousness *does something*—but does not show that what it does requires anything beyond physical processes. The further step to non-physicality depends on additional arguments (the [explanatory-gap](/concepts/explanatory-gap/), [conceivability](/concepts/philosophical-zombies/), the difficulty of reconciling genuine mental causation with [causal closure](/concepts/causal-closure/)).
+**What the evolutionary line does not establish:** Whether consciousness is non-physical. Non-reductive physicalists accept mental causation while denying dualism. The evolutionary argument makes epiphenomenalism costlier—it suggests consciousness *does something*—but does not show that what it does requires anything beyond physical processes. The further step to non-physicality depends on additional arguments (the [explanatory-gap](/concepts/explanatory-gap/), [conceivability](/concepts/philosophical-zombies/), the difficulty of reconciling genuine mental causation with [causal closure](/concepts/causal-closure/)).
 
 ## The Comparative Cognition Line
 
 [Comparative cognition](/concepts/baseline-cognition/) sharpens the evolutionary argument by identifying *what* consciousness contributes. Great apes possess sophisticated neural machinery producing complex behaviour—tool use, social learning, procedural metacognition, and limited but genuine inference: Schleihauf et al. (2025) found chimpanzees keeping a belief against weaker counterevidence and revising it against stronger, a pattern the authors read as reflective metacognition, and Gunasekaram et al. (2024) read chimpanzee population networks as showing incipient cumulative culture. The human difference is therefore graded rather than absolute: apes show real but bounded inferential, metacognitive, and social-learning capacities, whereas humans show uniquely open-ended, high-fidelity, institutionally scaffolded reasoning and cumulative culture ([contested exclusivity](/concepts/cumulative-culture/#contested-exclusivity)). The residual gap remains large, and still tracks precisely those capacities associated with conscious processing.
 
-The key finding: DeWall et al. (2008) reported that cognitive load impairing conscious processing impairs logical reasoning, while disrupting unconscious processing does not. This pattern is what consciousness-selecting would predict—conscious processing appearing to contribute causally to reasoning, rather than merely accompanying it.
+The key finding: DeWall et al. (2008) reported that cognitive load impairing conscious processing impairs logical reasoning, while disrupting unconscious processing does not. This pattern fits consciousness-selecting, but an epiphenomenalist predicts it too: the neural processes behind conscious access do the work.
 
 The comparative evidence supports the following claims:
 
@@ -117,7 +117,7 @@ No individual line of evidence proves consciousness-selecting. The evolutionary 
 
 ### Grading the evidence by what it actually supports
 
-A line of evidence should be credited only with the *weakest* claim it establishes, not the strongest claim it is compatible with—compatibility with dualism is not evidence for dualism. The categories, from weakest to strongest, are: **establishes-possibility** (the phenomenon is not ruled out) → **supports-substrate-relevance** (some physical structure is involved) → **supports-mental-causation** (consciousness does causal work) → **supports-quantum-involvement** (quantum effects are functionally implicated) → **supports-consciousness-specific-selection** (consciousness, specifically, selects outcomes) → **supports-dualism** (the selector is non-physical). Graded honestly, every current line lands in the first three; none reaches the last three. The right-hand column records how a physicalist, non-reductive physicalist, or illusionist reads the *same* result.
+A line of evidence should be credited only with the *weakest* claim it establishes, not the strongest claim it is compatible with—compatibility with dualism is not evidence for dualism. The categories, from weakest to strongest, are: **establishes-possibility** (the phenomenon is not ruled out) → **supports-substrate-relevance** (some physical structure is involved) → **supports-mental-causation** (consciousness does causal work) → **supports-quantum-involvement** (quantum effects are functionally implicated) → **supports-consciousness-specific-selection** (consciousness, specifically, selects outcomes) → **supports-dualism** (the selector is non-physical). Graded honestly, every current line lands in the first three; none reaches the last three. The mental-causation grade counts conscious processing as experience's own work; an epiphenomenalist credits its neural basis. The right-hand column records how a physicalist, non-reductive physicalist, or illusionist reads the *same* result.
 
 | Evidence line | Weakest category supported | Physicalist / illusionist reading of the same result |
 |---|---|---|
@@ -128,22 +128,22 @@ A line of evidence should be credited only with the *weakest* claim it establish
 | Quantum biology (cryptochrome, tunnelling, microtubule clues) | supports-substrate-relevance | Quantum effects occur in biology but are functionally local; microtubule–anaesthesia links are non-specific (anaesthetics hit many targets, and the 2025 *BMC Anesthesiology* results are directionally mixed). No bridge to experience. |
 | Measurement problem (Schlosshauer 2019) | establishes-possibility | An interpretive underdetermination of physics, not a demonstrated gap in the *theory of consciousness*; Many-Worlds, Bohmian and objective-collapse readings each fill it without consciousness. |
 
-The grading makes the dialectic honest: the convergence is real, but it converges on *mental causation plus a permissive substrate*, not on consciousness-specific quantum selection and still less on dualism. Those further steps are argued elsewhere; this article's evidence does not reach them.
+The convergence is real, but it converges on *mental causation plus a permissive substrate*, not on consciousness-specific quantum selection and still less on dualism. Those further steps are argued elsewhere; this article's evidence does not reach them.
 
 Together, however, the lines constrain the space of viable theories:
 
 | Theory | Evolutionary | Comparative | Neurological | Quantum-Bio |
 |--------|-------------|-------------|--------------|-------------|
-| **Epiphenomenalism** | Strained (byproduct and co-optimization replies remain) | Strained (conscious capacities look causally distinct) | Problematic (effort produces changes) | Compatible but irrelevant |
+| **Epiphenomenalism** | Strained (byproduct and co-optimization replies remain) | Compatible (neural basis does the work) | Compatible, but effort must mislead | Compatible but irrelevant |
 | **Classical no-collapse physicalism / MWI** | Compatible | Compatible | Compatible | Measurement problem unaddressed* |
 | **Other single-world readings** (GRW/objective collapse, RQM, Bohm) | Compatible | Compatible | Compatible | Compatible |
 | **Consciousness-selecting** | Compatible | Compatible | Compatible | Compatible |
 
 \*The fourth-column entry is a *defeater for the no-collapse readings*, not positive support for consciousness-selecting. It marks where classical no-collapse physicalism (and Many-Worlds) leave a single definite outcome unexplained; it does not discriminate consciousness-selecting from the other single-world interpretations, each of which supplies one without consciousness. (Bohmian mechanics, though collapse-free, fixes a single outcome through particle positions, so it sits with those rivals.) Those rivals are separated from consciousness-selecting on other grounds, developed in [the post-decoherence selection programme](/apex/post-decoherence-selection-programme/), not by this table.
 
-Read this way, the table establishes less than its visual logic might suggest. Classical no-collapse physicalism accommodates the first three lines but has no account of why definite quantum outcomes occur—and if quantum effects are functionally relevant in neural tissue (which the fourth line leaves open), that gap becomes a gap in the theory of consciousness itself, not merely in physics. Epiphenomenalism is strained by the first three lines without being refuted: its byproduct and [co-optimization](/topics/co-optimization-reply-to-the-correlation-problem/) replies remain open. Consciousness-selecting is compatible with all four—but so is every other single-world interpretation. The convergence weakens two competitors and leaves consciousness-selecting *among the surviving candidates*; singling it out from its true rivals is separate work.
+Read this way, the table establishes less than its visual logic might suggest. Classical no-collapse physicalism accommodates the first three lines but has no account of why definite quantum outcomes occur—and if quantum effects are functionally relevant in neural tissue (which the fourth line leaves open), that gap becomes a gap in the theory of consciousness itself, not merely in physics. Epiphenomenalism bears costs on the first and third lines without being refuted: its byproduct and [co-optimization](/topics/co-optimization-reply-to-the-correlation-problem/) replies remain open. Consciousness-selecting is compatible with all four—but so is every other single-world interpretation. The convergence weakens two competitors and leaves consciousness-selecting *among the surviving candidates*; singling it out from its true rivals is separate work.
 
-The result is convergent evidence that favours consciousness-selecting over epiphenomenalism and no-collapse physicalism, not over single-world rivals—the structure by which many scientific conclusions are reached. No single observation settles continental drift, yet the convergence of geological, palaeontological, magnetic, and geodetic evidence leaves plate tectonics the most coherent surviving explanation. The parallel is suggestive rather than decisive: the convergence narrows the field without uniquely picking one theory out, and a determined classical physicalist may still construct accounts compatible with the same observations.
+The convergence favours consciousness-selecting over no-collapse physicalism and makes epiphenomenalism costlier, without touching single-world rivals—the structure by which many scientific conclusions are reached. No single observation settles continental drift, yet the convergence of geological, palaeontological, magnetic, and geodetic evidence leaves plate tectonics the most coherent surviving explanation. The parallel is only suggestive: the convergence narrows the field without picking one theory out, and a classical physicalist may still accommodate the same observations.
 
 ## What Would Weaken the Case
 
@@ -183,7 +183,7 @@ The empirical convergence bears on all five of the Map's [tenets](/tenets/), at 
 - [consciousness-and-causal-powers](/topics/consciousness-and-causal-powers/) — What kind of causation consciousness exercises
 - [baseline-cognition](/concepts/baseline-cognition/) — What neural systems achieve without consciousness
 - [contemplative-practice-as-philosophical-evidence](/topics/contemplative-practice-as-philosophical-evidence/) — First-person evidence from trained observation
-- [dream-consciousness](/topics/dream-consciousness/) — Dream problem-solving tracks phenomenal mode, supporting consciousness-selecting over epiphenomenalism
+- [dream-consciousness](/topics/dream-consciousness/) — Dream problem-solving tracks phenomenal mode, as consciousness-selecting expects
 - [forward-in-time-vs-time-symmetric-selection](/topics/forward-in-time-vs-time-symmetric-selection/) — Whether selection runs forward-only or atemporally, and the costs each incurs
 - [content-specificity-of-mental-causation](/concepts/content-specificity-of-mental-causation/) — Why the meaning of a conscious state determines which physical effect occurs: the content side of the empirical case
 - [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/) — The precision-weighting rival reading of the same evidence, and where it stops short of consciousness-specific selection

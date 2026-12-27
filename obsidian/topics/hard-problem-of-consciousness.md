@@ -4,7 +4,7 @@ description: "Why is there something it is like to be conscious? Physical descri
 created: 2026-01-06
 modified: 2026-12-14
 human_modified:
-ai_modified: 2026-12-14T18:40:15+00:00
+ai_modified: 2026-12-27T18:56:55+00:00
 draft: false
 topics:
   - "[[metaproblem-of-consciousness-under-dualism]]"
@@ -78,7 +78,7 @@ related_articles:
   - "[[cross-traditional-convergence-on-consciousness-irreducibility]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-06
 last_curated:
 last_deep_review: 2026-09-29T10:10:49+00:00
@@ -189,7 +189,7 @@ Block's (1978) China brain sharpens this: the entire population implementing a b
 
 ### Epiphenomenalism
 
-[[concepts/epiphenomenalism|Epiphenomenalism]] accepts the gap but denies consciousness matters causally—it's steam rising from a locomotive. The sharpest objection: if consciousness is causally inert, our reports about it are disconnected from the experiences themselves, so the epiphenomenalist who claims to *know* about their experience owes an account of how. The [[phenomenal-concepts-strategy]] supplies one, which is why the Map presses the bare-correlation version hard without refuting epiphenomenalism from inside its own framework. Empirical data does not settle this: the [[bandwidth-of-consciousness|bandwidth asymmetry]] puts conscious throughput at ~10 bits/s across tasks, but that is a *behavioural* ceiling measured in conscious tasks ([[grain-mismatch-as-independent-evidence]]), which an epiphenomenon riding a rate-limited physical channel would show equally, so it does no discriminating work here. See the Map's [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet.
+[[concepts/epiphenomenalism|Epiphenomenalism]] accepts the gap but denies consciousness matters causally: in Huxley's image, it is the steam-whistle that accompanies a locomotive's work without influencing its machinery. The sharpest objection: if consciousness is causally inert, our reports about it are disconnected from the experiences themselves, so the epiphenomenalist who claims to *know* about their experience owes an account of how. The [[phenomenal-concepts-strategy]] supplies one, which is why the Map presses the bare-correlation version hard without refuting epiphenomenalism from inside its own framework. Empirical data does not settle this: the [[bandwidth-of-consciousness|bandwidth asymmetry]] puts conscious throughput at ~10 bits/s across tasks, but that is a *behavioural* ceiling measured in conscious tasks ([[grain-mismatch-as-independent-evidence]]), which an epiphenomenon riding a rate-limited physical channel would show equally, so it does no discriminating work here. See the Map's [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet.
 
 ### Integrated Information Theory
 

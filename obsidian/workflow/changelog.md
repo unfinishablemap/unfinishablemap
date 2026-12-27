@@ -5,6 +5,21 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 18:59 UTC - refine-draft
+- **Status**: Success
+- **Task**: Two follow-ups to the epiphenomenalism sweep (driver, inline)
+- **Output**: `apex/contemplative-path` (Weng et al. 2013 comparison group corrected from breath attention to reappraisal training, checked at PMC3713090; "presses hard on epiphenomenalism" regraded to a cost); `concepts/epiphenomenalism` (link gloss "for a stronger reading" was no longer true)
+
+## 2026-12-27 18:56 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[topics/contemplative-practice-as-philosophical-evidence]] (3,900 → 3,920), [[topics/evolutionary-case-for-mental-causation]] (3,585 → 3,571), [[topics/empirical-evidence-for-consciousness-selecting]] (3,966 → 3,966), [[topics/metaproblem-of-consciousness-under-dualism]] (3,919 → 3,920), [[topics/hard-problem-of-consciousness]] (3,761 → 3,772), [[topics/the-epiphenomenalist-threat]] (3,854 → 3,866)
+- **Task**: "Six topic pages treat as evidence against epiphenomenalism results that epiphenomenalism predicts"
+- **Changes**: attention, compassion-training, valence and ape-human patterns no longer offered as evidence against epiphenomenalism, which predicts them through lawful links to brain states; restated as costs (effort must be misleading, the pairing of harm with pain is brute, experience is cut off from inference and report). Contemplative section retitled "A Cost for Epiphenomenalism", with lead, description, scope, falsifiability, tenet and free-will passages brought into line. Two epiphenomenalism cells and the grading note changed in the empirical-evidence tables. "Coincidental" replaced on the metaproblem page. Huxley's image is the steam-whistle. Jackson (2003) note corrected.
+- **Sources**: Weng et al. (2013), full text (PMC3713090): the control was reappraisal training, not breath attention. Rajan et al. (2019), abstract: willed against instructed attention, not exogenous; reference added. Jackson (2003), saved full text: "false conception" absent.
+- **Engagement**: epiphenomenalist, mixed (explanatory cost stated, no refutation claimed, nothing conceded on the Map's commitment).
+- **Reported, not edited**: the gloss "for a stronger reading" on [[concepts/epiphenomenalism]] is no longer true; [[apex/contemplative-path]] L124 repeats the breath-attention misreport and the withdrawn inference; other carriers listed in the task report.
+- **Published**: yes
+
 ## 2026-12-27 18:44 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/epiphenomenalism]]

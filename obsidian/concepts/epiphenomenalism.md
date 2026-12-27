@@ -4,7 +4,7 @@ description: "Consciousness as causally inert byproduct. Self-stultification bur
 created: 2026-01-09
 modified: 2026-12-27
 human_modified: null
-ai_modified: 2026-12-27T18:43:34+00:00
+ai_modified: 2026-12-27T18:59:14+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -147,7 +147,7 @@ The [[consciousness-as-amplifier|consciousness-as-amplifier hypothesis]] reads t
 
 ### The Contemplative Neuroscience Evidence
 
-[[neurophenomenology-and-contemplative-neuroscience|Contemplative neuroscience]] and the [[clinical-neuroplasticity-evidence-for-bidirectional-causation|clinical neuroplasticity evidence]] (OCD self-treatment, psychotherapy, placebo) link intentional mental activity to neural change. Compassion meditation appears to produce different functional patterns than focused attention, an instance of [[content-specificity-of-mental-causation|content-specificity]]. Psychological interventions preferentially modulate brain activity top-down, though treatment routes also converge on shared structures, and Goyal et al. (2014) found no evidence that meditation programmes were better than any active treatment. An epiphenomenalist expects all of this: the brain states underlying intention and practice have effects, and different contents have different neural bases. What the findings add is a cost, since the view must class a vivid, trainable sense of mental effort as misleading. See [[contemplative-practice-as-philosophical-evidence]] for a stronger reading.
+[[neurophenomenology-and-contemplative-neuroscience|Contemplative neuroscience]] and the [[clinical-neuroplasticity-evidence-for-bidirectional-causation|clinical neuroplasticity evidence]] (OCD self-treatment, psychotherapy, placebo) link intentional mental activity to neural change. Compassion meditation appears to produce different functional patterns than focused attention, an instance of [[content-specificity-of-mental-causation|content-specificity]]. Psychological interventions preferentially modulate brain activity top-down, though treatment routes also converge on shared structures, and Goyal et al. (2014) found no evidence that meditation programmes were better than any active treatment. An epiphenomenalist expects all of this: the brain states underlying intention and practice have effects, and different contents have different neural bases. What the findings add is a cost, since the view must class a vivid, trainable sense of mental effort as misleading. See [[contemplative-practice-as-philosophical-evidence]] for the contemplative evidence as a whole.
 
 ## The Knowledge Argument Reversed
 

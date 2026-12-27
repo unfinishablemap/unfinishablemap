@@ -4,7 +4,7 @@ description: "First-person investigation reveals consciousness structures invisi
 created: 2026-01-31
 modified: 2026-12-12
 human_modified: null
-ai_modified: 2026-12-12T14:46:21+00:00
+ai_modified: 2026-12-27T18:59:14+00:00
 last_deep_review: 2026-07-06T23:49:16+00:00
 draft: false
 topics:
@@ -26,7 +26,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-31
 last_curated: null
 
@@ -121,7 +121,7 @@ Contemplative data don't merely describe experience—they distinguish theories.
 
 ### What the Evidence Presses Hardest On
 
-Against [[concepts/epiphenomenalism|epiphenomenalism]]—the claim that consciousness is causally inert—neuroplastic changes from meditation correlate specifically with *phenomenologically engaged* practice. Weng et al. (2013) found that compassion meditation, cultivating felt compassion rather than merely performing exercises, produced brain changes predicting altruistic behaviour; the *content* of intention tracks neural change finely, compassion practice yielding different patterns than breath attention. This presses hard on epiphenomenalism while staying neutral between physicalist and dualist accounts of *how*, since physicalists identify the mental training with the neural training described from another perspective.
+[[concepts/epiphenomenalism|Epiphenomenalism]] claims that consciousness is causally inert. Neuroplastic changes from meditation correlate specifically with *phenomenologically engaged* practice. Weng et al. (2013) found that compassion meditation, cultivating felt compassion rather than merely performing exercises, produced brain changes predicting altruistic behaviour, where training in reappraising stressful events did not. An epiphenomenalist expects such results, since the brain states underlying practice have effects and different contents have different neural bases. What the findings add is a cost: the view must class a vivid, trainable sense of effort as misleading. The cost does not decide between physicalist and dualist accounts of *how* practice works, since physicalists identify the mental training with the neural training described from another perspective.
 
 Microphenomenology adds a complementary line. Claire Petitmengin's disciplined second-person interview procedure elicits reports below the threshold of casual introspection; its strongest demonstration is continuous, hour-scale premonitory experiences in epileptic patients that subjects did not spontaneously report and third-person measurements did not characterise (Petitmengin, Baulac & Navarro 2006; Petitmengin, Navarro & Le Van Quyen 2007). The authors are careful about what this licenses: they report patient testimony about counter-measures rather than outcome data, and judge prodromes "not specific enough for clinical use". Trained first-person inquiry can nonetheless be *ampliative*, surfacing content that casual introspection and external instruments both miss.
 

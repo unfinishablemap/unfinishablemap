@@ -4,7 +4,7 @@ description: "Evolution provides significant evidence that consciousness causall
 created: 2026-02-05
 modified: 2026-12-08
 human_modified: null
-ai_modified: 2026-12-08T20:39:11+00:00
+ai_modified: 2026-12-27T18:56:55+00:00
 draft: false
 last_deep_review: 2026-11-02T23:50:34+00:00
 topics:
@@ -29,12 +29,12 @@ related_articles:
   - "[[consciousness-and-causal-powers]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-05
 last_curated: null
 ---
 
-If consciousness was itself the target of natural selection, it must have causal effects on behaviour, because a causally inert property—one that changes nothing about how organisms interact with their environment—cannot be selected for. This argument, which William James pressed in 1879 and restated in 1890, provides significant evidence that consciousness genuinely contributes to intelligence rather than merely accompanying it. The Unfinishable Map holds that this evolutionary argument, combined with evidence from comparative cognition, makes a strong abductive case that consciousness causally amplifies cognitive capacity. The inference from "consciousness was selected" to "consciousness is causally efficacious" is suggestive rather than demonstrative—the move is underdetermined by the evidence, since the byproduct rejoinder (the selected trait is the neural substrate, with experience riding along) remains live. The argument is accepted by physicalists and dualists alike—where they disagree is whether causal efficacy implies non-physicality, a question the evolutionary argument alone does not settle.
+If consciousness was itself the target of natural selection, it must have causal effects on behaviour, because a causally inert property—one that changes nothing about how organisms interact with their environment—cannot be selected for. This argument, which William James pressed in 1879 and restated in 1890, provides significant evidence that consciousness genuinely contributes to intelligence rather than merely accompanying it. The Unfinishable Map holds that this evolutionary argument makes a strong abductive case that consciousness causally amplifies cognitive capacity, and reads comparative cognition in that light. The inference from "consciousness was selected" to "consciousness is causally efficacious" is suggestive rather than demonstrative—the move is underdetermined by the evidence, since the byproduct rejoinder (the selected trait is the neural substrate, with experience riding along) remains live. The argument is accepted by physicalists and dualists alike—where they disagree is whether causal efficacy implies non-physicality, a question the evolutionary argument alone does not settle.
 
 The argument matters because it addresses consciousness's causal role directly. We can debate whether introspective reports are reliable, whether logical reasoning requires awareness, whether the [[consciousness-as-amplifier|amplification]] story correctly describes the mechanism. But the evolutionary argument operates at a different level: if consciousness exists because evolution preserved it, evolution must have had something to preserve it *for*.
 
@@ -64,13 +64,13 @@ Sophisticated epiphenomenalists respond to the evolutionary argument by noting t
 
 ### The Correlation Problem
 
-If consciousness is causally inert, then the correlation between conscious experience and adaptive value is coincidental. Pleasures happen to accompany behaviours that promote survival (eating, mating, social bonding). Pains happen to accompany behaviours that threaten survival (injury, illness, social rejection). This correlation holds across species and across sensory modalities.
+If consciousness is causally inert, then the correlation between conscious experience and adaptive value needs another explanation. Pleasures accompany behaviours that promote survival (eating, mating, social bonding). Pains accompany behaviours that threaten survival (injury, illness, social rejection). This correlation holds across species and across sensory modalities.
 
 This is James's argument (*Principles*, ch. V), and Klein's reconstruction (2019; 2025, ch. 8) sharpens it. Life-essential pleasures and pains are natively patterned, systematically linked with antecedent brain states, and "universal" among humans; such patterning bears the hallmarks of selection, which an inert experience could not undergo. Klein argues that the standard by-product reply misses this, since James himself distinguished by-products from adaptations. The co-optimization reply below addresses this patterning.
 
-The epiphenomenalist must explain this correlation without invoking mental causation. One option: the neural mechanisms that produce adaptive behaviour also happen to produce corresponding experiences. If experience is entirely inert—doing nothing, influencing nothing—why does it systematically track biological significance?
+The epiphenomenalist must explain this correlation without invoking mental causation. The best option is that lawful links tie experiences to the selected neural mechanisms, so the fit is carried along with them. On the Map's reading, what stays brute is why those links pair harm with pain rather than pleasure.
 
-The interactionist has a straightforward answer: pleasures promote the behaviours they accompany *because* the pleasures cause approach behaviour. Pains prevent the behaviours they accompany *because* the pains cause avoidance. The tracking is not coincidental; it reflects causal connection—[[valence-and-conscious-selection|valence functions as the currency]] through which consciousness selects fitness-promoting outcomes.
+The interactionist has a straightforward answer: pleasures promote the behaviours they accompany *because* the pleasures cause approach behaviour. Pains prevent the behaviours they accompany *because* the pains cause avoidance. On this account the tracking reflects causal connection—[[valence-and-conscious-selection|valence functions as the currency]] through which consciousness selects fitness-promoting outcomes.
 
 Sophisticated epiphenomenalists might respond that neural systems optimized for adaptive behavior would tend to produce corresponding phenomenal states as a byproduct—not by coincidence but by co-optimization (the [[co-optimization-reply-to-the-correlation-problem|co-optimization reply]] develops this rejoinder in full). Yet this response faces its own difficulty. It requires that the *specific character* of experiences (why pain feels bad rather than good) tracks biological significance without that character mattering: the neural system must somehow "know" to pair beneficial behaviors with pleasant experiences and harmful ones with unpleasant ones. If valence were arbitrary, some organisms might experience injury as pleasant and feeding as painful, yet still avoid injury and seek food. Robinson's reference-fixing reply holds that whatever accompanies avoidance is displeasure by the meaning of the word (Robinson 2023, §2.2), which on the Map's reading relocates the question rather than dissolving it; and the interactionist owes its own account of why these neural states present these feelings, a shared debt.
 
@@ -80,15 +80,15 @@ The clinical record shows valence and behaviour failing together rather than any
 
 Consciousness appears not merely to exist but to have become more elaborate in some lineages. Human phenomenal experience seems richer than that of simpler organisms—more modalities, greater integration, deeper self-awareness. If consciousness is causally inert, this elaboration must be explained as a byproduct of neural elaboration that was itself selected for other reasons.
 
-But what other reasons? If the neural complexity produces exactly the same behaviour regardless of whether it generates experience, why would selection favour complexity that happens to generate richer experience? This is logically possible but begins to seem like an implausible coincidence. We would need to explain why neural systems producing richer experience consistently accompany cognitive capacities that confer fitness advantages—logical reasoning, metacognition, counterfactual thinking—without the experience playing any role. The epiphenomenalist is committed to saying that a [[philosophical-zombies|philosophical zombie]]—a being with identical neural complexity but no experience—would behave identically and have identical fitness. So the experience adds nothing, and its elaboration reflects nothing.
+The epiphenomenalist can name those reasons: selection favoured the neural complexity for the cognitive capacities it implements—logical reasoning, metacognition, counterfactual thinking—and lawful links bring richer experience with it. The view then predicts that experience and capacity grow together. What it gives up is any use for the growing richness itself. The epiphenomenalist is committed to saying that a [[philosophical-zombies|philosophical zombie]]—a being with identical neural complexity but no experience—would behave identically and have identical fitness. So the experience adds nothing to fitness, and its elaboration is a side effect, where the interactionist can say what it is for.
 
 ### The Great Ape Evidence
 
-Comparative cognition provides specific evidence against epiphenomenalism. As the [[baseline-cognition]] article details, great apes possess sophisticated neural systems that produce complex behaviour without the full range of human cognitive capacities. The gap between human and great ape cognition tracks precisely those capacities associated with conscious processing: logical reasoning, metacognition, cumulative culture, counterfactual thinking.
+Comparative cognition suggests where consciousness may do its work, though it does not count against epiphenomenalism. As the [[baseline-cognition]] article details, great apes possess sophisticated neural systems that produce complex behaviour without the full range of human cognitive capacities. The gap between human and great ape cognition tracks precisely those capacities associated with conscious processing: logical reasoning, metacognition, cumulative culture, counterfactual thinking.
 
-If consciousness is epiphenomenal, this pattern requires explanation. Why would the capacities distinguishing human from great ape intelligence be exactly the capacities that seem to require conscious access? The epiphenomenalist must argue that whatever neural machinery produces consciousness also independently produces these capacities—but the machinery, not the consciousness, does the cognitive work.
+The interactionist reads this pattern as experience contributing to those capacities. The epiphenomenalist predicts it too: the neural processes behind conscious access do the cognitive work, and experience accompanies them.
 
-Research provides suggestive (though not decisive) evidence. DeWall et al. (2008) found that cognitive load impairing conscious processing impairs logical reasoning, while disruption of unconscious processing does not. This is what the interactionist predicts: conscious processing contributes causally to reasoning. However, the physicalist can accommodate this finding too—if conscious processing and logical reasoning share neural resources, disrupting one disrupts the other without requiring non-physical causation. The finding is more naturally explained by mental causation than by epiphenomenalism, but it does not by itself distinguish interactionist dualism from physicalist accounts of consciousness.
+Experimental work leaves the choice open. DeWall et al. (2008) found that cognitive load impairing conscious processing impairs logical reasoning, while disruption of unconscious processing does not. This is what the interactionist predicts: conscious processing contributes causally to reasoning. However, the physicalist and the epiphenomenalist can accommodate this finding too—if conscious processing and logical reasoning share neural resources, disrupting one disrupts the other without requiring non-physical causation. The finding fits mental causation but does not by itself distinguish interactionist dualism from either rival.
 
 ## The Quantum Dimension
 
@@ -152,7 +152,7 @@ The evolutionary argument could be weakened by several findings:
 
 **Consciousness without elaboration**: If consciousness were constant across species rather than elaborated—if a bacterium had the same richness of experience as a human—selection would not explain the apparent progression.
 
-**Adaptation without consciousness**: If organisms lacking consciousness achieved the same adaptive behaviours as conscious organisms, consciousness would confer no fitness advantage. But the great ape evidence suggests conscious capacities specifically distinguish human cognition.
+**Adaptation without consciousness**: If organisms lacking consciousness achieved the same adaptive behaviours as conscious organisms, consciousness would confer no fitness advantage. The great ape evidence associates human cognition with conscious capacities, though their neural basis could account for that.
 
 **Alternative explanation for correlation**: If the pleasure-pain correlation with adaptive value had an explanation that didn't invoke mental causation—perhaps a deep necessity connecting neural mechanisms to both experience and adaptive behaviour—the argument would weaken. The co-optimization reply (above) is such a proposal; the dissociation evidence constrains it without yet discriminating against it, so this rejoinder remains live.
 

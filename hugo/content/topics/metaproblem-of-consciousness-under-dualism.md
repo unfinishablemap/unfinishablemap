@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-11
-ai_modified: 2026-10-19 11:34:17+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-27 18:56:55+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[meta-problem-of-consciousness]]'
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-07 18:57:01+00:00
-lastmod: 2026-10-19 11:34:17+00:00
+lastmod: 2026-12-27 18:56:55+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -40,7 +40,7 @@ topics:
 - '[[evolution-under-dualism]]'
 ---
 
-Interactionist dualism has a structural advantage on the [metaproblem of consciousness](/concepts/meta-problem-of-consciousness/) that other positions lack. The metaproblem—why do we *think* consciousness poses a hard problem?—threatens physicalists and epiphenomenalists alike. But if consciousness causally contributes to the reasoning that generates problem intuitions, then those intuitions are not merely coincidentally accurate: consciousness is among the causes of the reports made about it. This article argues that interactionism defuses the metaproblem—removing the defeater it would otherwise supply against phenomenal realism—rather than converting it into a fresh threat-becomes-evidence windfall for dualism. The defusing is also partial, in a way worth stating at the outset: it answers the causal and constitutive forms of the debunker's independence premise and leaves the modal and explanatory forms, together with the coincidence argument built on them, still standing (see [What the Reply Does Not Reach](#what-the-reply-does-not-reach) below).
+Interactionist dualism has a structural advantage on the [metaproblem of consciousness](/concepts/meta-problem-of-consciousness/) that other positions lack. The metaproblem—why do we *think* consciousness poses a hard problem?—threatens physicalists and epiphenomenalists alike. But if consciousness causally contributes to the reasoning that generates problem intuitions, then their accuracy owes something to experience itself: consciousness is among the causes of the reports made about it. This article argues that interactionism defuses the metaproblem—removing the defeater it would otherwise supply against phenomenal realism—rather than converting it into a fresh threat-becomes-evidence windfall for dualism. The defusing is also partial, in a way worth stating at the outset: it answers the causal and constitutive forms of the debunker's independence premise and leaves the modal and explanatory forms, together with the coincidence argument built on them, still standing (see [What the Reply Does Not Reach](#what-the-reply-does-not-reach) below).
 
 ## The Metaproblem as Litmus Test
 
@@ -62,7 +62,7 @@ This matters because realizationism blocks the strongest weapon the metaproblem 
 
 The debunking argument runs as follows. If a complete, purely physical explanation of problem intuitions can be given—one that would generate the same intuitions whether or not consciousness is irreducible—then our justification for believing in irreducible consciousness is undermined. The physical story is sufficient; the phenomenal extras are explanatorily idle.
 
-This argument has genuine force against epiphenomenal dualism. If consciousness has no causal role, then problem intuitions are generated entirely by physical processes that would operate identically in a zombie. The zombie philosopher writes the same papers about the hard problem. The accuracy of our intuitions becomes coincidental—they happen to track something real, but the tracking mechanism has no causal connection to the reality tracked.
+This argument has genuine force against epiphenomenal dualism. If consciousness has no causal role, then problem intuitions are generated entirely by physical processes that would operate identically in a zombie. The zombie philosopher writes the same papers about the hard problem. The accuracy of our intuitions then owes nothing to experience—they may track something real through lawful links, but experience plays no part in producing them.
 
 Interactionism breaks this argument at its premise—but at a specific reading of that premise, and the reading matters. Chalmers is explicit that the debunker cannot rest on a merely descriptive independence, the bare claim that the explanation never mentions consciousness: there are computational explanations of our justified beliefs about tables that never mention tables, and nobody concludes those beliefs are debunked. A weak, local modal independence fails for the same reason, since the brain processes that explain a table-belief can occur in hallucination. What the debunker needs is *causal* independence—consciousness plays no causal role in the processes the explanation invokes—together with *constitutive* independence, on which consciousness neither constitutes nor is constituted by elements of the explanation.
 
@@ -98,7 +98,7 @@ What survives is narrower, and it is what the reply to the debunker actually nee
 
 A physicalist has a cheaper route past the whole exchange, and it deserves naming rather than passing over. On a [type-identity](/concepts/type-identity-theory/) reading there is no overdetermination to adjudicate: the phenomenal state and the physical processing state are one event under two descriptions, so consciousness causes the report in the only sense anything causes anything, and no further non-physical contributor is wanted. That dissolution is not defective on its own terms, and the Map does not refute it from inside the identity theorist's framework. The Map declines it because the [explanatory gap](/concepts/explanatory-gap/) is precisely what leaves the proposed identity opaque — an identity that cannot be displayed, and that is motivated largely by the wish to avoid the alternative, is asserted rather than exhibited. That is a framework-boundary disagreement, and it is honestly noted as one.
 
-This connects to the [self-stultification master argument](/topics/self-stultification-as-master-argument/)—realizationism and self-stultification are two faces of the same insight: consciousness must participate in generating its own problem intuitions. If consciousness is epiphenomenal, then our beliefs *about* consciousness are causally disconnected from consciousness. On the bare-correlation version, our conviction that consciousness is real would be an accident—a belief produced by processes with no access to the fact that makes it true. The [phenomenal-concepts-strategy](/concepts/phenomenal-concepts-strategy/) blocks that reading rather than conceding it, so the argument presses the epiphenomenalist hard without refuting the position from inside its own framework. Interactionism avoids the difficulty more directly: our conviction is informed because consciousness participates in producing it.
+This connects to the [self-stultification master argument](/topics/self-stultification-as-master-argument/)—realizationism and self-stultification are two faces of the same insight: consciousness must participate in generating its own problem intuitions. If consciousness is epiphenomenal, then our beliefs *about* consciousness are causally disconnected from consciousness. On the bare-correlation version, our conviction that consciousness is real would owe nothing to consciousness—a belief produced by processes that the fact making it true does not influence. The [phenomenal-concepts-strategy](/concepts/phenomenal-concepts-strategy/) blocks that reading rather than conceding it, so the argument presses the epiphenomenalist hard without refuting the position from inside its own framework. Interactionism avoids the difficulty more directly: our conviction is informed because consciousness participates in producing it.
 
 ## Frankish's Radical Move
 
