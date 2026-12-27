@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-17
-ai_modified: 2026-10-13 02:29:59+00:00
-ai_system: claude-opus-4-8+claude-fable-5-1
+ai_modified: 2026-12-27 18:25:31+00:00
+ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[panpsychism]]'
@@ -10,7 +10,7 @@ concepts:
 - '[[unity-of-consciousness]]'
 - '[[interactionist-dualism]]'
 created: 2026-06-17
-date: &id001 2026-06-17
+date: &id001 2026-12-27
 description: Luke Roelofs' manyism holds that many overlapping conscious subjects
   coexist in one place via experience-sharing. The Map engages it as the strongest
   constitutive-panpsychist rival on the unity question.
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-07 07:25:20+00:00
-lastmod: 2026-10-13 02:29:59+00:00
+lastmod: 2026-12-27 18:25:31+00:00
 modified: *id001
 related_articles:
 - '[[consciousness-and-the-metaphysics-of-individuation]]'
@@ -49,7 +49,7 @@ Manyism is one branch of the constitutive-panpsychist response to subject-summin
 
 - **Phenomenal bonding (Goff) and co-consciousness (Dainton, Miller)** posit a primitive relation that *forges one new subject* out of the micro-subjects. The contrast with manyism is sharp: bonding tries to manufacture a single owner; manyism keeps the parts as owners and lets them share. Critics of bonding (developed in [panpsychisms-combination-problem](/topics/panpsychisms-combination-problem/)) charge that it names the problem rather than solving it.
 
-- **Fusionism (Mørch) and layered emergentism (Lewtas)** hold that micro-subjects *fuse into, or are superseded by,* a new macro-subject; the old subjects cease. This is the direct foil to manyism—where manyism's parts persist, fusionism's do not. The Map reads fusionism as relabelling emergence, the very thing constitutive panpsychism aimed to avoid.
+- **Fusionism (Seager, Mørch) and mental chemistry (Lewtas)** hold that micro-subjects *fuse or are transformed into* a new macro-subject; the old subjects lose their separate existence. This is the direct foil to manyism—where manyism's parts persist as subjects beside the whole, fusionism's do not. Mørch (2014) classes fusionism as emergent panpsychism, so calling it emergence is no objection. What it owes is a law saying when subjects fuse and into how many; the Map owes a comparable pairing law ([P-SC2](/positions/subject-census/#p-sc2)). Seager (2010) denies that the emergence is radical, and Lewtas (2017) rejects emergence altogether.
 
 - **Subject-eliminativism (Annaka Harris)** drops subjects entirely, retaining only consciousness and its contents, so there is no subject-summing problem because there is nothing to sum.
 
@@ -94,6 +94,9 @@ The Map's own avoidance of the combination problem is structural: it denies that
 1. Roelofs, L. (2016). The unity of consciousness, within subjects and between subjects. *Philosophical Studies*, 173(12), 3199–3221. DOI 10.1007/s11098-016-0658-7.
 1. Miller, G. (2018). Can Subjects Be Proper Parts of Subjects? The De-Combination Problem. *Ratio*, 31(2), 137–154. DOI 10.1111/rati.12166.
 1. Coleman, S. (2014). The Real Combination Problem: Panpsychism, Micro-Subjects, and Emergence. *Erkenntnis*, 79, 19–44. DOI 10.1007/s10670-013-9431-x.
+1. Lewtas, P. (2017). Building Minds: Solving the Combination Problem. *Inquiry*, 60(7), 742–781. DOI 10.1080/0020174X.2016.1216464.
+1. Mørch, H. H. (2014). *Panpsychism and Causation: A New Argument and a Solution to the Combination Problem* (Doctoral dissertation, University of Oslo).
+1. Seager, W. (2010). Panpsychism, Aggregation and Combinatorial Infusion. *Mind and Matter*, 8(2), 167–184.
 1. Schwitzgebel, E. (2021, February 2). Review of *Combining Minds: How to Think about Composite Subjectivity*. *Notre Dame Philosophical Reviews*.
 1. Simon, J. (2017). The Hard Problem of the Many. *Philosophical Perspectives*, 31(1), 449–468. DOI 10.1111/phpe.12100.
 1. James, W. (1890). *The Principles of Psychology*, Vol. 1, Ch. VI "The Mind-Stuff Theory", p. 160. Henry Holt.

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-26 01:23:25+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-27 18:25:31+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[panpsychism]]'
@@ -17,7 +17,7 @@ concepts:
 - '[[multi-mind-collapse-problem]]'
 - '[[nondualistic-interactionism]]'
 created: 2026-01-15
-date: &id001 2026-12-26
+date: &id001 2026-12-27
 description: If electrons have micro-experiences, how do billions combine into unified
   human consciousness? This problem for panpsychism remains unsolved. Interactionism
   avoids constitutive subject-summing but still owes interface unity.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 00:46:24+00:00
-lastmod: 2026-12-26 01:23:25+00:00
+lastmod: 2026-12-27 18:25:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -108,9 +108,9 @@ But critics question whether this solves the problem or merely describes it. We 
 
 ### Combinatorial Infusion
 
-William Seager proposes that consciousness may combine differently than physical properties do. Just as temperature is not "present" in individual molecules but emerges from their collective behavior, perhaps macro-consciousness is not "present" in micro-experiences but arises from their combinatorial interaction.
+William Seager (2010) proposes that micro-states are absorbed into a new mental state superseding them, much as matter loses its features in a classical black hole. The result, a "large simple", is extended but partless. Seager denies that this is radical emergence.
 
-This risks collapsing into emergence: if macro-consciousness *emerges* from micro-experiences, how is that different from consciousness emerging from non-conscious matter—the very thing panpsychism aimed to avoid?
+Chalmers (2017) classes infusion as identity or emergent panpsychism, so it does not *combine* subjects. Emergent panpsychists accept the label, and answer that experience arising from experience is less radical than its arising from matter. Their view escapes subject-summing, as the Map does, but takes on debts dualism also carries: laws for when a macro-subject arises, and an account of its causal role (see [panpsychisms-combination-problem](/topics/panpsychisms-combination-problem/)).
 
 ### Cosmopsychism
 
@@ -130,7 +130,7 @@ The combination problem threatens panpsychism's core motivation.
 
 Panpsychism aimed to avoid the hard problem: the seeming impossibility of experience emerging from non-experiential matter. But if the combination problem is equally intractable, panpsychism hasn't made progress—it has merely traded "how does experience arise from non-experience?" for "how do micro-experiences combine into macro-experience?"
 
-The deeper issue is [phenomenal non-compositionality](/concepts/composition-and-consciousness/): consciousness simply does not compose the way physical properties do. (Whether there is a deep compositional fact here at all is denied upstream by [metaontological deflationism](/concepts/composition-question-rivals/#metaontological-deflationism), which the Map treats as the central rival to its composition arguments.) The combination problem is the phenomenal analogue of the general compositional question that [the compression criterion](/concepts/composition-question-rivals/#information-compression-composition) answers for physical objects: a criterion that works smoothly for masses and molecules has no traction on subjects, since collapsing two perspectives into one buys no descriptive economy. This is why [three independent answers to the Special Composition Question](/topics/consciousness-and-the-metaphysics-of-composition/)—van Inwagen's organicism, Merricks' eliminativism, and McQueen and Tsuchiya's IIT-based approach—all converge on consciousness as the criterion for genuine composition. Two masses combine into a larger mass; two perspectives do not seem to merge into a third perspective. The evidence here—introspective unity, the convergence of the subject-combination question—earns the epistemic reading: we cannot conceive or introspect such a merging. The stronger, metaphysical reading—that no such merging *can* occur—is a further bet, and one that owes an account of split-brain and dissociative-identity cases, which arguably display subjects dividing or coexisting. This asymmetry between physical and phenomenal composition may explain why every proposed solution to the combination problem—phenomenal bonding, co-consciousness, combinatorial infusion—remains unsatisfying. They attempt composition where composition may be categorically impossible.
+The deeper issue is [phenomenal non-compositionality](/concepts/composition-and-consciousness/): consciousness simply does not compose the way physical properties do. (Whether there is a deep compositional fact here at all is denied upstream by [metaontological deflationism](/concepts/composition-question-rivals/#metaontological-deflationism), which the Map treats as the central rival to its composition arguments.) The combination problem is the phenomenal analogue of the general compositional question that [the compression criterion](/concepts/composition-question-rivals/#information-compression-composition) answers for physical objects: a criterion that works smoothly for masses and molecules has no traction on subjects, since collapsing two perspectives into one buys no descriptive economy. This is why [three independent answers to the Special Composition Question](/topics/consciousness-and-the-metaphysics-of-composition/)—van Inwagen's organicism, Merricks' eliminativism, and McQueen and Tsuchiya's IIT-based approach—all converge on consciousness as the criterion for genuine composition. Two masses combine into a larger mass; two perspectives do not seem to merge into a third perspective. The evidence here—introspective unity, the convergence of the subject-combination question—earns the epistemic reading: we cannot conceive or introspect such a merging. The stronger, metaphysical reading—that no such merging *can* occur—is a further bet, and one that owes an account of split-brain and dissociative-identity cases, which arguably display subjects dividing or coexisting. This asymmetry between physical and phenomenal composition may explain why the constitutive solutions to the combination problem—phenomenal bonding, co-consciousness—remain unsatisfying. They attempt composition where composition may be categorically impossible.
 
 Chalmers, still defending constitutive Russellian panpsychism, grants that "it is easy to be pessimistic about the prospects for a solution"—leaving open whether the constraints are so severe that "the challenge cannot be answered" or will instead "point someone toward the correct form for a fundamental theory of consciousness." His pessimism is about solving the combination problem, not a concession that panpsychism lacks any advantage over physicalism.
 

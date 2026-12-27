@@ -2,9 +2,9 @@
 title: "Composition and Consciousness"
 description: "When do parts form wholes, and why can't consciousness be assembled from them? The Special Composition Question and phenomenal non-compositionality together place consciousness at the breaking point of mereology."
 created: 2026-03-24
-modified: 2026-06-01
+modified: 2026-12-27
 human_modified:
-ai_modified: 2026-10-28T17:09:13+00:00
+ai_modified: 2026-12-27T18:25:31+00:00
 draft: false
 topics:
   - "[[consciousness-and-the-metaphysics-of-composition]]"
@@ -31,7 +31,7 @@ related_articles:
   - "[[consciousness-metaphysics-of-composition-2026-04-05]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-fable-5-1
+ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-06-01
 last_curated:
 last_deep_review: 2026-09-27T10:05:13+00:00
@@ -76,7 +76,7 @@ The problem is conceptual. We can specify what it means for forces to compose or
 
 ### Compositional Failure Runs Both Ways
 
-The [[combination-problem|combination problem]] for [[panpsychism]] is where phenomenal non-compositionality becomes most visible. If electrons have micro-experiences, how do billions combine into unified human consciousness? Every proposed mechanism—phenomenal bonding, co-consciousness, combinatorial infusion (surveyed in Chalmers 2017)—either names the problem without solving it or collapses back into the emergence it aimed to avoid.
+The [[combination-problem|combination problem]] for [[panpsychism]] is where phenomenal non-compositionality becomes most visible. If electrons have micro-experiences, how do billions combine into unified human consciousness? Phenomenal bonding and co-consciousness (surveyed in Chalmers 2017) name the problem without solving it. Combinatorial infusion avoids summing subjects; Chalmers reads it as identity or emergent panpsychism, each with its own debts.
 
 But non-compositionality is broader than the combination problem. It challenges *any* view that tries to build consciousness from parts:
 

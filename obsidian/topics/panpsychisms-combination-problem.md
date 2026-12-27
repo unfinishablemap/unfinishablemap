@@ -2,9 +2,9 @@
 title: "Panpsychism's Combination Problem in Depth"
 description: "On the Map's reading the combination problem points to something fundamental about subjectivity: consciousness resists both bottom-up composition and top-down fragmentation, which coheres with irreducibility without proving it."
 created: 2026-02-15
-modified: 2026-12-26
+modified: 2026-12-27
 human_modified:
-ai_modified: 2026-12-26T01:23:25+00:00
+ai_modified: 2026-12-27T18:26:47+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -36,13 +36,13 @@ related_articles:
   - "[[open-individualism-and-the-de-combination-problem]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-8+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-15
 last_curated:
 last_deep_review: 2026-11-14T06:59:14+00:00
 ---
 
-The combination problem does more than embarrass panpsychism. On the Map's reading it points to something deep about subjectivity: consciousness resists composition. If billions of micro-experiences cannot intelligibly combine into a unified mind, the problem is not merely that panpsychists lack the right mechanism. The problem is that subjectivity—the having of a perspective, the being of a "someone"—may be the sort of thing that cannot be assembled from parts at all. The Unfinishable Map takes this lesson seriously. Where panpsychism and physicalism both attempt to build consciousness from constituents, the Map treats it as ontologically distinct—something that interacts with matter rather than arising from it.
+The combination problem does more than embarrass panpsychism. On the Map's reading it points to something deep about subjectivity: consciousness resists composition. If billions of micro-experiences cannot intelligibly combine into a unified mind, the problem is not merely that panpsychists lack the right mechanism. The problem is that subjectivity—the having of a perspective, the being of a "someone"—may be the sort of thing that cannot be assembled from parts at all. The Unfinishable Map takes this lesson seriously. Where constitutive panpsychism and physicalism both attempt to build consciousness from constituents, the Map treats it as ontologically distinct—something that interacts with matter rather than arising from it.
 
 ## Why the Problem Runs Deep
 
@@ -86,11 +86,13 @@ The objection is equally direct. Phenomenal bonding names the problem without ex
 
 ### Fusionism
 
-William Seager (2017) and Hedda Hassel Mørch (2014) independently developed "fusionism": when micro-subjects combine, they *fuse* into a macro-subject, ceasing to exist as separate entities. On Seager's version, the post-fusion conscious brain is a simple, entirely lacking parts. On Mørch's version, the macro-experience gains metaphysical priority over its micro-experiential origins.
+William Seager (2010, 2017) and Hedda Hassel Mørch (2014) defend "fusionism": micro-subjects *fuse* into a macro-subject and no longer exist alongside it. Mørch calls Seager's 2010 version "very similar", with one difference: Seager's fused state is a "large simple" without parts, while Mørch's whole has parts but is prior to them. Against Coleman's first horn, Mørch treats a subject as a stream of brief experiences, so several can survive in one successor, as in Derek Parfit's cases of [[subject-fusion|fusion]].
 
-Mørch argues this emergence is partially intelligible rather than fully brute—consciousness-from-consciousness is more intelligible than consciousness-from-non-consciousness, even if not fully transparent. This is Strawson's point refined: partial intelligibility is better than none.
+Mørch classes the view as *emergent panpsychism*. In Chalmers's (2015) terms, constitutive panpsychism grounds macro-experience in micro-experience; emergent panpsychism denies this and holds that macro-experience strongly emerges, perhaps by contingent laws. Godehard Brüntrup (2017) defends such a view as coherent, without claiming it is true. Both think this emergence milder than that of experience from matter. For Mørch, refining Strawson (2006), it is partially intelligible, because micro- and macro-experience are forms of the same stuff. For Brüntrup it is "strong but not superstrong": new individuals appear, but experience was there from the start. Seager denies that fusion involves "radical or ontological emergence" at all.
 
-Fusionism is the most promising panpsychist response, but it raises questions. If micro-subjects cease to exist upon fusion, the process resembles creation more than combination. New subjectivity appears; old subjectivity vanishes. This is emergence under a different name—constrained, perhaps, by the experiential nature of the constituents, but emergence nonetheless.
+Calling fusion emergence is therefore no objection to Mørch or Brüntrup, who say so. It does tell against panpsychists whose motive was to avoid strong emergence, as Seager observes. What remains is a debt: a law saying when micro-subjects fuse, and into how many. Mørch (2019) suggests a modified integrated information theory could supply the physical mark. The Map cannot count the debt in its own favour, since it too lacks a law saying which physical systems are paired with a subject (P-SC2).
+
+On causation, Mørch's macro-subject takes over the work of the micro-subjects that fused. Mørch argues that this fits even microphysical closure, at a cost in elegance below that of dualisms accepting the same closure. Mørch grants that the brain "does not look like a fusion", but holds that science does not settle which things are fundamental objects. Brüntrup allows downward causation. The Map denies that physical causes suffice at quantum indeterminacies, so here it stands nearer to Brüntrup.
 
 ### Cosmopsychism
 
@@ -114,7 +116,7 @@ This avoids the combination problem as stated (no micro-experiences to combine),
 
 ## What the Problem Reveals
 
-The combination problem's persistence across every proposed solution suggests something philosophically important: subjectivity may be *inherently non-compositional* (see [[composition-and-consciousness|phenomenal non-compositionality]] for the Map's fuller treatment of this asymmetry between physical and phenomenal composition).
+The combination problem's persistence across the constitutive proposals suggests something philosophically important: subjectivity may be *inherently non-compositional* (see [[composition-and-consciousness|phenomenal non-compositionality]] for the Map's fuller treatment of this asymmetry between physical and phenomenal composition).
 
 Physical properties compose readily. Two masses combine into a larger mass. Two charges superpose. Two velocities add (relativistic corrections aside). But two perspectives do not combine into a third. Two experiential viewpoints do not merge into a wider viewpoint. This asymmetry between physical composition and phenomenal composition is the combination problem's deepest lesson.
 
@@ -130,15 +132,15 @@ The Map draws exactly this conclusion. The [[tenets#^dualism|Dualism tenet]] hol
 
 The combination problem bears on the Map's position in several ways, none of them evidence for dualism.
 
-**Two rivals share a gap the Map does not inherit.** Both physicalism and constitutive panpsychism attempt to derive consciousness from constituents: non-experiential constituents in one case, experiential in the other. Both face structurally similar explanatory gaps. [[interactionist-dualism|Interactionist dualism]] avoids both gaps by treating consciousness as ontologically distinct. There is nothing to combine because consciousness is not composed. That liability belongs to the constitutive rivals: it scores nothing for the Map's ontology and leaves non-constitutive panpsychisms untouched. The Map escapes *constitutive* combination without thereby dissolving every question of interface unity: it still owes an account of why one subject coupled to a spatially distributed substrate yields one experiential field (see [[combination-problem]] and [[open-individualism-and-the-de-combination-problem]]). (The [[four-quadrant-dualism-taxonomy]] places Russellian panpsychism in its max-mind/max-physical quadrant and the Map's default reading near the min-mind/min-physical one.)
+**Two rivals share a gap the Map does not inherit.** Both physicalism and constitutive panpsychism attempt to derive consciousness from constituents: non-experiential constituents in one case, experiential in the other. Both face structurally similar explanatory gaps. [[interactionist-dualism|Interactionist dualism]] avoids both gaps by treating consciousness as ontologically distinct. There is nothing to combine because consciousness is not composed. That liability belongs to the constitutive rivals: it scores nothing for the Map's ontology, because non-constitutive panpsychisms escape it too. Emergent panpsychism avoids the problem "just as substance dualism does", and "shares many of the disadvantages of substance dualism" (Chalmers 2017). The Map escapes *constitutive* combination without thereby dissolving every question of interface unity: it still owes an account of why one subject coupled to a spatially distributed substrate yields one experiential field (see [[combination-problem]] and [[open-individualism-and-the-de-combination-problem]]). (The [[four-quadrant-dualism-taxonomy]] places Russellian panpsychism in its max-mind/max-physical quadrant and the Map's default reading near the min-mind/min-physical one.)
 
 **The interaction problem is differently structured.** Dualism's classic challenge—how do distinct substances causally interact?—is formidable (see [[history-of-the-interaction-problem]]), but it is at least the sort of problem where empirical discoveries about quantum measurement, neural correlates, and [[stapp-quantum-mind|quantum brain models]] could bear on potential answers. The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet proposes that consciousness biases quantum indeterminacies—a hypothesis constrained by physics even if not yet directly tested. The combination problem, by contrast, is conceptual: we cannot formulate what it would mean for micro-experiences to merge, regardless of what experiments reveal.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies directly. Panpsychism appeared simpler than dualism—one kind of stuff rather than two. But the combination problem suggests that apparent simplicity can conceal deep complexity. Monism about substance does not yield simplicity about explanation. This is a recurring pattern in consciousness science: [[parsimony-epistemology|parsimony arguments against dualism]] often lose force when their own internal tensions are examined, and by the same tenet parsimony cannot decide for the Map either.
 
-**Phenomenal unity as primitive.** The Map's framework treats [[unity-of-consciousness|phenomenal unity]] as a feature of consciousness itself, not an achievement of physical combination. The combination problem shows why: if unity cannot be built from parts (whether physical or experiential)—the metaphysical reading [[combination-problem]] calls "a further bet"—it would be intrinsic to consciousness. This aligns with the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet—consciousness brings its own unity to the neural processes it influences, rather than borrowing unity from physical organisation. Treating unity as primitive is a genuine philosophical cost—it declines to explain something that seems to demand explanation. But the combination problem shows that every attempt at explanation either smuggles in unexplained unity (phenomenal bonding), relabels emergence (fusionism), or dissolves the phenomenon (eliminating subjects). Accepting primitiveness honestly is preferable to concealing it behind a mechanism that does not actually work—though primitive unity of the subject leaves open the interface question noted above, which the Map's [[quantum-holism-and-phenomenal-unity|quantum-holism]] proposal narrows but does not close.
+**Phenomenal unity as primitive.** The Map's framework treats [[unity-of-consciousness|phenomenal unity]] as a feature of consciousness itself, not an achievement of physical combination. The combination problem shows why: if unity cannot be built from parts (whether physical or experiential)—the metaphysical reading [[combination-problem]] calls "a further bet"—it would be intrinsic to consciousness. This aligns with the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet—consciousness brings its own unity to the neural processes it influences, rather than borrowing unity from physical organisation. Treating unity as primitive is a genuine philosophical cost—it declines to explain something that seems to demand explanation. But the combination problem shows that every attempt at explanation either smuggles in unexplained unity (phenomenal bonding), accepts emergence (fusionism), or dissolves the phenomenon (eliminating subjects). Accepting primitiveness honestly is preferable to concealing it behind a mechanism that does not actually work—though primitive unity of the subject leaves open the interface question noted above, which the Map's [[quantum-holism-and-phenomenal-unity|quantum-holism]] proposal narrows but does not close.
 
-The Map recognises what panpsychism gets right: consciousness is fundamental, emergence from non-conscious matter is unintelligible, the hard problem is genuine. The disagreement concerns *how* consciousness is fundamental. Panpsychism distributes it across all matter and faces the combination problem. The Map concentrates it as a distinct category that interacts with matter wherever architectural conditions are met (the [[universal-coupling-response]])—and faces the interaction problem instead. The combination problem's depth and persistence suggest the Map's trade is the more promising one, on the Map's reading—though whether exchanging a conceptual mystery for a locatable but aggregate-undetectable one is genuine progress remains open, and the interaction problem's own difficulties are unresolved.
+The Map recognises what panpsychism gets right: consciousness is fundamental, emergence from non-conscious matter is unintelligible, the hard problem is genuine. The disagreement concerns *how* consciousness is fundamental. Panpsychism distributes it across all matter and, in its constitutive form, faces the combination problem. The Map concentrates it as a distinct category that interacts with matter wherever architectural conditions are met (the [[universal-coupling-response]])—and faces the interaction problem instead. The combination problem's depth and persistence suggest the Map's trade is the more promising one, on the Map's reading—though whether exchanging a conceptual mystery for a locatable but aggregate-undetectable one is genuine progress remains open, and the interaction problem's own difficulties are unresolved.
 
 ## Further Reading
 
@@ -160,6 +162,7 @@ The Map recognises what panpsychism gets right: consciousness is fundamental, em
 
 ## References
 
+1. Brüntrup, G. (2017). Emergent Panpsychism. In G. Brüntrup & L. Jaskolla (Eds.), *Panpsychism: Contemporary Perspectives* (pp. 48-72). Oxford University Press.
 1. Chalmers, D. J. (2015). Panpsychism and Panprotopsychism. In T. Alter & Y. Nagasawa (Eds.), *Consciousness in the Physical World*. Oxford University Press.
 1. Chalmers, D. J. (2017). The Combination Problem for Panpsychism. In G. Brüntrup & L. Jaskolla (Eds.), *Panpsychism: Contemporary Perspectives*. Oxford University Press.
 1. Coleman, S. (2014). The Real Combination Problem: Panpsychism, Micro-Subjects, and Emergence. *Erkenntnis*, 79, 19-44.
@@ -170,9 +173,11 @@ The Map recognises what panpsychism gets right: consciousness is fundamental, em
 1. Maxwell, G. (1978). Rigid Designators and Mind-Brain Identity. In C. W. Savage (Ed.), *Perception and Cognition: Issues in the Foundations of Psychology* (Minnesota Studies in the Philosophy of Science, Vol. 9, pp. 365-403). University of Minnesota Press.
 1. Miller, G. (2018). Can Subjects Be Proper Parts of Subjects? The De-Combination Problem. *Ratio*, 31(2), 137-154.
 1. Mørch, H. H. (2014). *Panpsychism and Causation: A New Argument and a Solution to the Combination Problem* (Doctoral dissertation, University of Oslo).
+1. Mørch, H. H. (2019). Is the Integrated Information Theory of Consciousness Compatible with Russellian Panpsychism? *Erkenntnis*, 84(5), 1065-1085.
 1. Roelofs, L. (2019). *Combining Minds: How to Think about Composite Subjectivity*. Oxford University Press.
 1. Sellars, W. (1962). Philosophy and the Scientific Image of Man. In R. Colodny (Ed.), *Frontiers of Science and Philosophy* (pp. 35-78). University of Pittsburgh Press.
 1. Sellars, W. (1965). The Identity Approach to the Mind-Body Problem. *Review of Metaphysics*, 18(3), 430-451.
+1. Seager, W. (2010). Panpsychism, Aggregation and Combinatorial Infusion. *Mind and Matter*, 8(2), 167-184.
 1. Seager, W. (2017). Panpsychist Infusion. In G. Brüntrup & L. Jaskolla (Eds.), *Panpsychism: Contemporary Perspectives*. Oxford University Press.
 1. Stoljar, D. (2001). Two Conceptions of the Physical. *Philosophy and Phenomenological Research*, 62(2), 253-281.
 1. Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers*, 44(3), 389-437.

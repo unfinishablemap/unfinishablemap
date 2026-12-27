@@ -51,17 +51,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 - **Source**: research-harvest
 - **Generated**: 2026-12-27
 
-### P2: Adopt intentionality calibration in acquaintance-without-causation
-- **Type**: refine-draft
-- **Status**: pending
-- **File**: obsidian/topics/acquaintance-without-causation.md
-- **Notes**: From topic-concept anchoring audit 2026-12-27. The topic article over-claims relative to its anchor concept [intentionality](/concepts/intentionality/); failed checks: hedge_density, strong_assertions.
-  - hedge density 1.65/kw is below 3.00/kw (target = 60% of anchor 5.16/kw, capped at 3.0/kw)
-  - strong-assertion density 0.66/kw exceeds 1.5× anchor (0.29/kw)
-  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
-- **Source**: topic-concept-anchoring-audit
-- **Generated**: 2026-12-27
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -10828,7 +10817,7 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-26
 - **Review file**: `reviews/optimistic-2026-12-26-panpsychism-and-combination-wing.md`
 - **Carry (2026-12-26 01:23Z refine of `topics/panpsychisms-combination-problem`)**: the P2 from the same review has run (PCP is now 3,085; `concepts/combination-problem` 3,212). One sentence on PCP is still over grade and unowned; fix it in this pass, length-neutral: "But the combination problem shows that every attempt at explanation either smuggles in unexplained unity (phenomenal bonding), relabels emergence (fusionism), or dissolves the phenomenon". "shows … every attempt" is stronger than the page's new grade and the list omits manyism, which `concepts/combination-problem` now names as an exception ("unless, with [manyism](/concepts/manyism/), bearers coexist and share experiences"). Regrade to "presses" or "the attempts surveyed here" and keep the interface-unity debt stated in the same paragraph.
-- **Carry (added 2026-12-27)**: on `topics/panpsychisms-combination-problem` change "relabels emergence (fusionism)" to "accepts emergence (fusionism)": Mørch and Brüntrup say it is emergence (Seager denies it is radical emergence). See `research/emergent-non-constitutive-panpsychism-2026-12-27`.
+- **Carry (added 2026-12-27)**: DONE 2026-12-27 by the driver: "relabels emergence (fusionism)" on `topics/panpsychisms-combination-problem` now reads "accepts emergence (fusionism)". Do not repeat; the rest of this task stands.
 - **Notes**: Ranked item 2, rows 2a–2e (about +8 on manyism, +19 on PCP, +2 on RvB). The siblings that already grade it correctly: `topics/open-individualism-and-the-de-combination-problem` (reports Shani 2022 calling the mirror-image view mistaken and says "Grant the point"), `concepts/cosmopsychism` ("may be too quick"; subsumption and filtering, not dissociation), `apex/mereology-of-mind` ("it is an argued thesis rather than a settled result", the phrase given to Miller). Attribute the same-impossibility reading to Miller as those pages do, and describe cosmopsychist grounding as the cosmopsychism page does; name no author a host page does not already cite. If the P2 task from the same review has already edited the PCP sentences nearby, locate by text and keep its wording. Row 2a gives manyism its first link to cosmopsychism. The review file gives each OLD/NEW pair in a table: apply them from the FILE (print each OLD, confirm count 1, re-measure with analyze_length first; topics hard 4,000, concepts 3,500, gate `>=`); if an OLD string has moved, print what stands there and adapt at the review's intent or report. Print the open tasks naming each page and leave their sentences alone. Tenets are commitments; the combination problem is a liability for constitutive rivals, never evidence for dualism; the Map's own pairing and interface-unity debts stay stated. No "This is not X. It is Y." in new prose (several proposed NEW strings contain "X, not Y" tails: rephrase any that read as that construct); no "load-bearing". Bump ai_modified from `date -u` per edited file; append your model to ai_system only if absent; changelog before sync; verify both trees.
 
 ### P3: The protophenomenal-zombie objection carries three grades across the wing: `topics/panpsychisms-combination-problem` says the conceivability argument "returns to undermine panprotopsychism", which `concepts/panprotopsychism` sets out as "A tempting objection" that Chalmers rejects (ranked item 3)
@@ -11242,6 +11231,14 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-27: Adopt intentionality calibration in acquaintance-without-causation
+- **Type**: refine-draft
+- **File**: obsidian/topics/acquaintance-without-causation.md
+- **Notes**: From topic-concept anchoring audit 2026-12-27. The topic article over-claims relative to its anchor concept [intentionality](/concepts/intentionality/); failed checks: hedge_density, strong_assertions.
+  - hedge density 1.65/kw is below 3.00/kw (target = 60% of anchor 5.16/kw, capped at 3.0/kw)
+  - strong-assertion density 0.66/kw exceeds 1.5× anchor (0.29/kw)
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
 
 ### ✓ 2026-12-27: `apex/living-with-the-map` contradicts itself on what contemplative reports show, rests a case on cross-cultural convergence against [P-M2](/positions/methodology-and-calibration/#p-m2), and speaks of a "categorical exclusion" [P-AC1](/positions/ai-consciousness-scope/#p-ac1) does not assert
 - **Type**: refine-draft

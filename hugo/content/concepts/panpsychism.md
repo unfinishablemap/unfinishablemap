@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-08
-ai_modified: 2026-11-12 09:49:23+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-27 18:25:31+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[minimal-consciousness]]'
@@ -19,14 +19,14 @@ concepts:
 - '[[bi-aspectual-ontology]]'
 - '[[composition-and-consciousness|phenomenal non-compositionality]]'
 created: 2026-01-08
-date: &id001 2026-09-27
+date: &id001 2026-12-27
 description: The view that consciousness is fundamental and ubiquitous in nature.
   Shares dualism's anti-emergence insight but faces the combination problem.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 01:32:15+00:00
-lastmod: 2026-11-12 09:49:23+00:00
+lastmod: 2026-12-27 18:25:31+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -115,7 +115,7 @@ Panpsychists have responses. Strawson argues experiential-from-experiential emer
 
 But critics note the combination problem is structurally similar to the hard problem it was meant to solve. We're still asking how experience arises from what lacks that experience—just at a different level.
 
-Constitutive micropsychism—micro-subjects summing into a macro-subject—is only one panpsychist family, and the combination problem bites it hardest. Cosmopsychism starts instead from a conscious whole; continuism, non-combinatory and monadic views deny that macro-experience is built from micro-subjects at all; panprotopsychism and emergent panpsychism weaken the base commitment in different directions. The classic problem therefore indicts constitutive micropsychism, not panpsychism as such (see [panpsychisms-combination-problem](/topics/panpsychisms-combination-problem/) for the subtype-by-subtype treatment). Two current objections press the live programme rather than its easiest historical form. Keith Frankish argues that panpsychism "depsychologizes" consciousness and consigns it to a scientific and ethical limbo, with illusionism the more honest response to the same starting point (Frankish 2021). Umut Baysan challenges the widely claimed advantage that Russellian panpsychism uniquely secures mental causation, arguing the supposed explanation either misses the phenomenon at issue or is matched by rival views with fewer costs (Baysan 2024).
+Constitutive micropsychism—micro-subjects summing into a macro-subject—is only one panpsychist family, and the combination problem bites it hardest. Cosmopsychism starts instead from a conscious whole; continuism, non-combinatory and monadic views deny that macro-experience is built from micro-subjects at all; panprotopsychism weakens the base commitment; emergent panpsychism keeps it, denying constitution. The classic problem therefore indicts constitutive micropsychism, not panpsychism as such (see [panpsychisms-combination-problem](/topics/panpsychisms-combination-problem/) for the subtype-by-subtype treatment). Two current objections press the live programme rather than its easiest historical form. Keith Frankish argues that panpsychism "depsychologizes" consciousness and consigns it to a scientific and ethical limbo, with illusionism the more honest response to the same starting point (Frankish 2021). Umut Baysan challenges the widely claimed advantage that Russellian panpsychism uniquely secures mental causation, arguing the supposed explanation either misses the phenomenon at issue or is matched by rival views with fewer costs (Baysan 2024).
 
 ## The Map's Alternative: Interactionist Dualism
 

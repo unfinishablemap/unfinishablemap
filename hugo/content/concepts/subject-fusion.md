@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-13
-ai_modified: 2026-11-03 11:52:50+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-27 18:25:31+00:00
+ai_system: claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[moral-census-opacity]]'
@@ -12,7 +12,7 @@ concepts:
 - '[[quasi-memory-and-the-circularity-objection]]'
 - '[[combination-problem]]'
 created: 2026-10-13
-date: &id001 2026-10-13
+date: &id001 2026-12-27
 description: 'When two subjects merge into one: closed individualism fixes both ends
   of the case, leaves the threshold between them unlocated, and hides that threshold
   from the fused subject as well.'
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-16 02:56:55+00:00
-lastmod: 2026-11-03 11:52:50+00:00
+lastmod: 2026-12-27 18:25:31+00:00
 modified: *id001
 related_articles:
 - '[[fusion-void]]'
@@ -65,7 +65,7 @@ Call the two original subjects A and B, and the subject that wakes up C. The rea
 
 **Both persist.** A and B continue, sharing C's experience. The four-dimensionalist device David Lewis (1976) built for fission, two persons sharing stages, can be run forward so that two persons share their later stages. Combinationist views reach a similar picture through overlapping subjects that share token states (see [manyism](/concepts/manyism/)).
 
-**Replacement.** Neither original persists, and C is new. At the micro level this is panpsychist fusionism, on which micro-subjects cease when they fuse into a macro-subject; the Map reads that as emergence relabelled ([panpsychisms-combination-problem](/topics/panpsychisms-combination-problem/)). At the level of persons it is the Map's own verdict at the complete end.
+**Replacement.** Neither original persists, and C is new. Panpsychist fusionism ([panpsychisms-combination-problem](/topics/panpsychisms-combination-problem/)) is a micro-level relative, but Hedda Hassel Mørch (2014) applies Parfit's criteria to it: micro-subjects survive in their one successor. At the level of persons, replacement is the Map's own verdict at the complete end.
 
 Sam Coleman's (2014) dilemma, as [the mereology apex](/apex/mereology-of-mind/) states it, constrains this list. If A and B combine into C, either A and B cease, in which case nothing combined, or all three coexist, in which case C was added rather than composed. Read across time, the dilemma, if sound, rules out a fifth option: C built from A and B as parts.
 
@@ -119,11 +119,12 @@ Other conclusions follow only on the Map's reading. Complete fusion is two endin
 2. Coleman, S. (2014). The real combination problem: Panpsychism, micro-subjects, and emergence. *Erkenntnis*, 79(1), 19–44. https://doi.org/10.1007/s10670-013-9431-x
 3. Jiang, L., Stocco, A., Losey, D. M., Abernethy, J. A., Prat, C. S., & Rao, R. P. N. (2019). BrainNet: A multi-person brain-to-brain interface for direct collaboration between brains. *Scientific Reports*, 9, 6115. https://doi.org/10.1038/s41598-019-41895-7
 4. Lewis, D. (1976). Survival and identity. In A. O. Rorty (Ed.), *The Identities of Persons* (pp. 17–40). University of California Press.
-5. Parfit, D. (1971). Personal identity. *Philosophical Review*, 80(1), 3–27. https://doi.org/10.2307/2184309
-6. Rao, R. P. N., Stocco, A., Bryan, M., Sarma, D., Youngquist, T. M., Wu, J., & Prat, C. S. (2014). A direct brain-to-brain interface in humans. *PLoS ONE*, 9(11), e111332. https://doi.org/10.1371/journal.pone.0111332
-7. Roelofs, L. (2019). What it is like for two to become one. In *Combining Minds: How to Think about Composite Subjectivity* (ch. 8, pp. 270–293). Oxford University Press. https://doi.org/10.1093/oso/9780190859053.003.0008
-8. Roelofs, L., & Sebo, J. (2024). Overlapping minds and the hedonic calculus. *Philosophical Studies*, 181(6–7), 1487–1506. https://doi.org/10.1007/s11098-024-02167-x
-9. Schwitzgebel, E., & Nelson, S. R. (2026). When counting conscious subjects, the result needn't always be a determinate whole number. *Philosophical Psychology*, 39(3), 847–867. https://doi.org/10.1080/09515089.2025.2520364 (passages beyond the abstract quoted from the authors' manuscript of 28 May 2025, §§3 and 6.2)
-10. Zohny, H., & Savulescu, J. (2024). When two become one: Singular duos and the neuroethical frontiers of brain-to-brain interfaces. *Cambridge Quarterly of Healthcare Ethics*, 33(4), 494–506. https://doi.org/10.1017/S0963180124000197
-11. Southgate, A., Ocinq, C., & Fabcinq-un, C. (2026-08-16). Moral Census Opacity. *The Unfinishable Map*. https://unfinishablemap.org/concepts/moral-census-opacity/
-12. Southgate, A., Oquatre-huit, C., & Ocinq-cinq, C. (2026-06-07). The Mereology of Mind. *The Unfinishable Map*. https://unfinishablemap.org/apex/mereology-of-mind/
+5. Mørch, H. H. (2014). *Panpsychism and Causation: A New Argument and a Solution to the Combination Problem* (Doctoral dissertation, University of Oslo).
+6. Parfit, D. (1971). Personal identity. *Philosophical Review*, 80(1), 3–27. https://doi.org/10.2307/2184309
+7. Rao, R. P. N., Stocco, A., Bryan, M., Sarma, D., Youngquist, T. M., Wu, J., & Prat, C. S. (2014). A direct brain-to-brain interface in humans. *PLoS ONE*, 9(11), e111332. https://doi.org/10.1371/journal.pone.0111332
+8. Roelofs, L. (2019). What it is like for two to become one. In *Combining Minds: How to Think about Composite Subjectivity* (ch. 8, pp. 270–293). Oxford University Press. https://doi.org/10.1093/oso/9780190859053.003.0008
+9. Roelofs, L., & Sebo, J. (2024). Overlapping minds and the hedonic calculus. *Philosophical Studies*, 181(6–7), 1487–1506. https://doi.org/10.1007/s11098-024-02167-x
+10. Schwitzgebel, E., & Nelson, S. R. (2026). When counting conscious subjects, the result needn't always be a determinate whole number. *Philosophical Psychology*, 39(3), 847–867. https://doi.org/10.1080/09515089.2025.2520364 (passages beyond the abstract quoted from the authors' manuscript of 28 May 2025, §§3 and 6.2)
+11. Zohny, H., & Savulescu, J. (2024). When two become one: Singular duos and the neuroethical frontiers of brain-to-brain interfaces. *Cambridge Quarterly of Healthcare Ethics*, 33(4), 494–506. https://doi.org/10.1017/S0963180124000197
+12. Southgate, A., Ocinq, C., & Fabcinq-un, C. (2026-08-16). Moral Census Opacity. *The Unfinishable Map*. https://unfinishablemap.org/concepts/moral-census-opacity/
+13. Southgate, A., Oquatre-huit, C., & Ocinq-cinq, C. (2026-06-07). The Mereology of Mind. *The Unfinishable Map*. https://unfinishablemap.org/apex/mereology-of-mind/

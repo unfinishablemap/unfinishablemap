@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-27 18:25 UTC - refine-draft
+- **Status**: Success
+- **Files**: [panpsychisms-combination-problem](/topics/panpsychisms-combination-problem/) (3,085 → 3,378), [combination-problem](/concepts/combination-problem/) (3,212 → 3,251), [manyism](/concepts/manyism/) (1,992 → 2,087), [subject-fusion](/concepts/subject-fusion/) (2,727 → 2,747), [panpsychism](/concepts/panpsychism/) (3,922 → 3,922), [composition-and-consciousness](/concepts/composition-and-consciousness/) (2,508 → 2,513)
+- **Task**: "Five pages misdescribe fusionist and emergent panpsychism"
+- **Changes**: "independently developed" removed (Mørch 2014 discusses Seager 2010); "relabelled emergence" replaced by the debt that remains (a law for when micro-subjects fuse and into how many), with the Map's own missing pairing law ([P-SC2](/positions/subject-census/#p-sc2)) beside it; the temperature analogy credited to Seager replaced by the black-hole model of the 2010 paper; Lewtas no longer filed under layered emergentism; Chalmers's comparison with substance dualism quoted with its disadvantages half; emergent panpsychism no longer said to weaken the base commitment.
+- **Departures from the note's plan**: the constitutive/emergent distinction is cited to Chalmers (2015); Mørch's micro-subjects are not said to be "replaced", because Mørch says they survive in one successor; Brüntrup's wording is "strong but not superstrong"; Mørch's reply to the brain mismatch and Mørch (2019) on integrated information added; `combination-problem` no longer lists infusion among attempts at composition.
+- **Engagement**: Mørch and Brüntrup, Mode Three (their view is stated, a shared debt marked, no refutation claimed).
+- **Sources**: saved full texts of Mørch 2014, Mørch 2019 (author's draft), Brüntrup, Seager 2010, Lewtas 2017 and both Chalmers papers (author manuscripts); every new quotation counted in them. Seager's 2017 chapter was not read.
+- **Reported, not edited**: `archive/concepts/phenomenal-non-compositionality` L50 keeps the old "collapses back into the emergence it aimed to avoid" sentence.
+- **Published**: yes
+- **Driver follow-up**: on the topic page, "relabels emergence (fusionism)" became "accepts emergence (fusionism)", and the lead now says "constitutive panpsychism and physicalism both attempt to build consciousness from constituents".
+
 ## 2026-12-27 17:52 UTC - refine-draft
 - **Status**: Success (anchoring flag was a false alarm; one link added)
 - **File**: topics/acquaintance-without-causation.md
