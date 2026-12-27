@@ -5,6 +5,13 @@ ai_modified: 2026-12-26T15:23:08+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 ---
 
+## 2026-12-27 19:11 UTC - research-topic
+- **Status**: Success
+- **Topic**: The blockers problem for supervenience physicalism: minimal physical duplicates, extras and blocking
+- **Output**: [[research/blockers-problem-for-supervenience-physicalism-2026-12-27]]
+- **Verdict**: fold into [[supervenience]] (one subsection of about 350 words, four sentence edits, five references); no article
+- **Sources consulted**: 11 (Lewis 1983, Chalmers 1996 and the two-dimensional paper, Jackson 1998, Leuenberger 2008 manuscript, two SEP entries and a 2026 preprint in full or relevant part; Montero in part; Witmer, Blumson and Tang by abstract). Hawthorne 2002 could not be opened and is reported through others.
+
 ## 2026-12-27 18:59 UTC - refine-draft
 - **Status**: Success
 - **Task**: Two follow-ups to the epiphenomenalism sweep (driver, inline)
