@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 21:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/no-self-objection-to-phenomenal-value` (3495 to 3495)
+- **Changes**: two links added on existing words, to the time-bias and experience-requirement pages.
+
 ## 2026-12-28 21:18 UTC - refine-draft
 - **Status**: Success (driver follow-up to the decoherence deep review)
 - **Files**: `concepts/decoherence` (3473 to 3476), `topics/decoherence-and-macroscopic-superposition` (3390 to 3392)

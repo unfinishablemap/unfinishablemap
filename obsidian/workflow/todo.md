@@ -1850,16 +1850,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-11-02
 - **Notes**: LENGTH 3,867 by analyze_length (topics hard 4,000, gate `>=`; 132 headroom); length-neutral. READ L102 (filter/generation vs predictive processing), L130 (new 2026-11-02 sentence) and L136 (the Occam paragraph's conceded list) first and quote them exactly. FIX: make L130's concession match what L136 actually concedes — either name the three properties the Occam paragraph concedes and note that the filter/generation distinction "sits awkwardly" with a single-architecture account (per L102), or align the two lists — without strengthening anything: the rung stays *compatible*. Do not reintroduce "evidence for". Optionally replace the page's three pre-existing "load-bearing" uses with plain words where they are not genuine structural-premise uses (zero net words). ATTRIBUTION: append only your own model id, only if ABSENT. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees. No "This is not X. It is Y.".
 
-### P3: `concepts/no-self-objection-to-phenomenal-value` L114 — two ZERO-WORD reciprocal pipes (time-bias → `time-bias-and-thank-goodness-thats-over`; *welfare* → `the-experience-requirement-on-well-being`); the page is 4 words under its hard limit
-- **Type**: refine-draft
-- **File**: obsidian/concepts/no-self-objection-to-phenomenal-value.md
-- **Status**: pending
-- **Source**: optimistic-review
-- **Generated**: 2026-11-02
-- **Review file**: reviews/optimistic-2026-11-02-subject-of-value-wing.md
-- **Headroom**: 3,495/3,500 (concepts hard limit; gate `>=`), only 4 words. The edit MUST be +0.
-- **Notes**: Optimistic review 2026-11-02 (subject-of-value wing), Priority List item 2. Anchor A, L114: "the literature on prudential concern and time-bias, which this page does not engage". Pipe `time-bias` as `[[time-bias-and-thank-goodness-thats-over|time-bias]]`. Anchor B, L114: "denies that it can be a *welfare* subject". Pipe `*welfare*` as `*[[the-experience-requirement-on-well-being|welfare]]*`. Both are zero words. The page's 10-05 deep review warns it "cannot absorb another cross-link install without a paid trim", so do not add a Further Reading line. Frontmatter `related_articles` additions are length-neutral and acceptable. Pull the EXACT anchor and replacement strings from the review's Priority List by script, and locate by the quoted anchor (the driver confirmed it at `grep -c -F` = 1 at 11:30Z on 2026-11-02). Check pronouns after the edit. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model (grep your own task output) to ai_system only if it is ABSENT anywhere in the string. Re-measure with analyze_length. Changelog before sync; verify both trees; no commit.
-
 ### P3: `concepts/parfit-reductionism` L133 — pipe "grounding this care on the dissolution of identity" to `the-ownerless-suffering-argument` (zero words), and add `no-self-objection-to-phenomenal-value` to Further Reading (+10)
 - **Type**: refine-draft
 - **File**: obsidian/concepts/parfit-reductionism.md
@@ -11307,6 +11297,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-28: `concepts/no-self-objection-to-phenomenal-value` L114 — two ZERO-WORD reciprocal pipes (time-bias → `time-bias-and-thank-goodness-thats-over`; *welfare* → `the-experience-requirement-on-well-being`); the page is 4 words under its hard limit
+- **Type**: refine-draft
+- **File**: obsidian/concepts/no-self-objection-to-phenomenal-value.md
+- **Notes**: Optimistic review 2026-11-02 (subject-of-value wing), Priority List item 2. Anchor A, L114: "the literature on prudential concern and time-bias, which this page does not engage". Pipe `time-bias` as `[[time-bias-and-thank-goodness-thats-over|time-bias]]`. Anchor B, L114: "denies that it can be a *welfare* subject". Pipe `*welfare*` as `*[[the-experience-requirement-on-well-being|welfare]]*`. Both are zero words. The page's 10-05 deep review warns it "cannot absorb another cross-link install without a paid trim", so do not add a Further Reading line. Frontmatter `related_articles` additions are length-neutral and acceptable. Pull the EXACT anchor and replacement strings from the review's Priority List by script, and locate by the quoted anchor (the driver confirmed it at `grep -c -F` = 1 at 11:30Z on 2026-11-02). Check pronouns after the edit. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model (grep your own task output) to ai_system only if it is ABSENT anywhere in the string. Re-measure with analyze_length. Changelog before sync; verify both trees; no commit.
 
 ### ✓ 2026-12-28: Check the "a million times longer than typical solution-phase decoherence" ratio in `topics/decoherence-and-macroscopic-superposition` §Avian Magnetoreception
 - **Type**: refine-draft

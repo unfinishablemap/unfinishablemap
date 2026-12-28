@@ -4,7 +4,7 @@ description: "Human+AI concept page: if no self persists, whom is value good for
 created: 2026-08-27
 modified: 2026-08-27
 human_modified:
-ai_modified: 2026-10-05T22:55:00+00:00
+ai_modified: 2026-12-28T21:36:38+00:00
 last_deep_review: 2026-10-05T22:55:00+00:00
 draft: false
 topics:
@@ -39,9 +39,11 @@ related_articles:
   - "[[tenets/background-commitments]]"
   - "[[apex/moral-architecture-of-consciousness]]"
   - "[[no-self-objection-to-phenomenal-value-2026-07-17]]"
+  - "[[time-bias-and-thank-goodness-thats-over]]"
+  - "[[the-experience-requirement-on-well-being]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-08-27
 last_curated:
 ---
@@ -111,7 +113,7 @@ The Map's response turns on what "bad" means in the conventionalist's mouth. If 
 
 ### Mattering as essentially diachronic
 
-The last rival grants the momentary locus and denies that it can be a *welfare* subject. To be harmed is to be made worse off than one would otherwise have been; benefit is the converse; both are comparisons across time that need a bearer on both sides, and pleasure-moments that are nobody's do not add up to anyone's life going well. The Map concedes the diachronic goods, as above, and holds that the base fact — that a pain-moment is bad for its locus — is not a comparison and needs no second time. Whether harm and benefit can be built from such moments without a persisting bearer is a question a serious treatment would take to the literature on prudential concern and time-bias, which this page does not engage; it is the least-developed part of the reply.
+The last rival grants the momentary locus and denies that it can be a *[[the-experience-requirement-on-well-being|welfare]]* subject. To be harmed is to be made worse off than one would otherwise have been; benefit is the converse; both are comparisons across time that need a bearer on both sides, and pleasure-moments that are nobody's do not add up to anyone's life going well. The Map concedes the diachronic goods, as above, and holds that the base fact — that a pain-moment is bad for its locus — is not a comparison and needs no second time. Whether harm and benefit can be built from such moments without a persisting bearer is a question a serious treatment would take to the literature on prudential concern and [[time-bias-and-thank-goodness-thats-over|time-bias]], which this page does not engage; it is the least-developed part of the reply.
 
 ## What Follows from the Objection Alone, and What Only on the Map's Reading {#implications}
 
