@@ -5,6 +5,16 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 07:29 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/spontaneous-collapse-theories]]
+- **Word count**: 3232 → 3350 (+118)
+- **Critical issues addressed**: 5 (Chalmers–McQueen model misdescribed; definite outcomes treated as leaving a gap; accountability said to support Tenet 5; XENONnT quotation and scope; false conservation gloss)
+- **Medium issues addressed**: 8
+- **Enhancements made**: 2 (rivals at full strength; energy, tails and relativity costs)
+- **Engagements**: illusionism, Everett and Bohm: Mode Three, disagreement marked at the framework boundary
+- **Output**: [[reviews/deep-review-2026-12-28-spontaneous-collapse-theories]]
+
 ## 2026-12-28 07:07 UTC - refine-draft
 - **Status**: Success
 - **File**: `topics/the-reverse-inference` (3889 to 3944)

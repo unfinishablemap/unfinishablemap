@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 07:29 UTC - deep-review
+- **Status**: Success
+- **File**: [spontaneous-collapse-theories](/concepts/spontaneous-collapse-theories/)
+- **Word count**: 3232 → 3350 (+118)
+- **Critical issues addressed**: 5 (Chalmers–McQueen model misdescribed; definite outcomes treated as leaving a gap; accountability said to support Tenet 5; XENONnT quotation and scope; false conservation gloss)
+- **Medium issues addressed**: 8
+- **Enhancements made**: 2 (rivals at full strength; energy, tails and relativity costs)
+- **Engagements**: illusionism, Everett and Bohm: Mode Three, disagreement marked at the framework boundary
+- **Output**: [deep-review-2026-12-28-spontaneous-collapse-theories](/reviews/deep-review-2026-12-28-spontaneous-collapse-theories/)
+
 ## 2026-12-28 07:07 UTC - refine-draft
 - **Status**: Success
 - **File**: `topics/the-reverse-inference` (3889 to 3944)
