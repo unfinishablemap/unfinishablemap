@@ -5,6 +5,16 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 13:42 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/dynamical-relevance-and-the-verification-boundary]] (cross-review)
+- **Word count**: 3148 → 3198 (+50)
+- **Critical issues addressed**: 4
+- **Medium issues addressed**: 4
+- **Changes**: Replaced two quotations the hardware taxonomy dropped on 2026-11-09; corrected why quantum readout fails; restored two "likely" qualifiers; noted that the closure entailment needs Tenet 3's universal reading. Zero-word links added from P-AC1, the randomness-channel page and the quantum-hardware page; none needed on `positions/ai-substrate-verdicts` or `concepts/causal-closure`. Dated correction line added to the 2026-10-15 research note.
+- **Engagement modes**: Kleiner and Ludwig: Mode Three; the refusal of Definition 3 stays at the framework boundary.
+- **Output**: [[reviews/deep-review-2026-12-28-dynamical-relevance-and-the-verification-boundary]]
+
 ## 2026-12-28 13:34 UTC - research-topic
 - **Status**: Success
 - **Topic**: How robust the "fifth-order" mentalizing ceiling is

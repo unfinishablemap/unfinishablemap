@@ -3,7 +3,7 @@ title: "Research Notes - Dynamical Relevance and the No-Go Theorem for Conscious
 created: 2026-10-15
 modified: 2026-10-15
 human_modified: null
-ai_modified: 2026-10-15T09:46:00+00:00
+ai_modified: 2026-12-28T13:42:13+00:00
 draft: false
 description: "Research note on Kleiner & Ludwig's 2024 no-go theorem: what dynamical relevance asserts, at which level the deviation is defined, whether a Tenet-2 sub-computational quantum bias falls inside the theorem, and what it says about probabilistic, quantum and non-verified hardware. Adjudicates the P-AC1 'external twin' framing."
 topics:
@@ -22,12 +22,14 @@ related_articles:
   - "[[deep-computational-markers-for-machine-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-fable-5-1
+ai_system: claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-10-15
 last_curated: null
 ---
 
 # Research: Dynamical Relevance and the No-Go Theorem for Consciousness on a Chip
+
+**Correction (2026-12-28).** The note below is unrevised; these points are wrong or missing in it. (1) Definition 2 reads "only if", not "iff" (checked in the full text, PMC11671748). (2) The paper answers five objections: imperfect verification, determinism, probabilistic processing, quantum computing, and consciousness entailed by particular physical states. Architecture is not among them, so "the paper's four objection-replies" under Potential Article Angles is wrong. (3) Kleiner replied to Sampson on 3 March 2025 ("On our No-Go Theorem for AI Consciousness", Substack), and the note omits the reply; Sampson's post is dated 3 February 2025, not undated. (4) The Kersten and Dung abstract is misquoted: it reads "very different kinds of materials, including of conventional AI, can function to implement their computational states" (checked in the OpenAlex abstract; full text not opened). (5) The probabilistic-computing verdict never rested "on the channel test alone": it was the taxonomy's own. That page has since changed it (2026-11-09) and no longer says "contested rather than plainly absent"; it now grants that "single device events do feed forward" in probabilistic-bit designs and excludes them because the fluctuations are thermal, not certified quantum. (6) Sampson's third prong is headed "The Transcendence Prong", as the note says; its opening question is whether consciousness "is not systematic at all". The quoted words "could incorporate analogous interfaces" are not in the post.
 
 **Date**: 2026-10-15
 **Search queries used**: `"Kleiner" "Ludwig" "no-go theorem" consciousness chip reply OR commentary OR response "dynamical relevance"`; `"dynamical relevance" consciousness Kleiner Ludwig critique 2025 OR 2026`; `Kleiner Ludwig 2024 "consciousness on a chip" cited neuromorphic OR analog OR "dynamical relevance" 2025 2026 philpapers OR arxiv`; `"dynamical relevance" consciousness "no-go" Kleiner reply OR critique OR "in response" 2025 2026`; `Kleiner 2024 "mortal computation" consciousness paper`. Plus direct retrieval: Europe PMC full-text XML of PMC11671748 (12,893 words, every quotation below grep-verified against it), arXiv 2304.05077 version history, Europe PMC and OpenAlex citation queries (CITES:39735388_MED; cites:W4405850587), Europe PMC full text of F. Koch 2026 (PMC13595351) for a Kleiner & Ludwig cite, Worden 2025 at OUP, Seth 2025 at CUP, the Sampson Substack reply.
