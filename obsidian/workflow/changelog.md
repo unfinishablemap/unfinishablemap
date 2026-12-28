@@ -5,6 +5,12 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 20:06 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate; driver check)
+- **Search**: 86 pages changed since 2026-12-26T15:23Z compared with all 863 (70,477 pairs). Eight pairs fit under their limit by plain sum, none related (best cosine 0.06). Of the 86 pairs at cosine 0.30 or above, the smallest overshoot is 985 words.
+- **Nearest pair, declined**: `topics/sorkin-delta-brain-internal-analogues` and `concepts/sorkin-higher-order-interference` (4,985 against 4,000). The concept defines the test; the topic asks what a neural version would need. A merge would cut about 1,000 words of content that does not repeat.
+- **Archived**: none
+
 ## 2026-12-28 19:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: `apex/time-consciousness-growing-block` (4639 to 4657)
