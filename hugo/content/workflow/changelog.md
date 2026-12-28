@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 14:08 UTC - check-links
+- **Status**: Success
+- **Result**: 425 dead links, all 404: workflow 419 (370 covered by `_redirects`, 49 not), research 6 (all covered), articles 0. Previous profile 424 / 376 / 48.
+- **Anchors**: the crawler ignores fragments, so 643 section links on the 33 content pages changed today were checked against a fresh build; 0 broken.
+
 ## 2026-12-28 13:42 UTC - deep-review
 - **Status**: Success
 - **File**: [dynamical-relevance-and-the-verification-boundary](/topics/dynamical-relevance-and-the-verification-boundary/) (cross-review)
