@@ -2,9 +2,9 @@
 title: "Consciousness and Agency"
 description: "How might consciousness author action in a physical world? By agent-causal selection among possibilities physics leaves open—a framework-internal coherence result grounding free will and responsibility."
 created: 2026-01-24
-modified: 2026-12-21
+modified: 2026-12-28
 human_modified: null
-ai_modified: 2026-12-21T16:13:32+00:00
+ai_modified: 2026-12-28T05:52:52+00:00
 last_deep_review: 2026-07-25T18:17:36+00:00
 draft: false
 topics:
@@ -31,7 +31,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-24
 last_curated: null
 
@@ -160,7 +160,7 @@ The components—agent causation, mental causation, quantum indeterminacy, count
 
 The **hard problem**—argued through zombies, the knowledge argument, and the explanatory gap—needs neither agent causation nor quantum mechanics. The **argument from reason** reaches mental causation with no premise about effort or collapse and survives even if the selector model is wrong. The **neural data** and **clinical neuroplasticity** are findings that do not presuppose the framework, though the latter's foundational study is thin; they overlap, all tapping executive control, and physicalist accounts predict them too, so they show compatibility rather than support. The **phenomenology of effort** and the [[cross-cultural-convergence-on-mental-causation|near-independent cross-cultural convergence]] on substance-causal accounts of persons are real but discounted: the [[cognitive-science-of-dualism|cognitive science of intuitive dualism]] offers a common-cause explanation of why humans everywhere find agent causation natural, which screens off the inference from universal conviction to truth. The convergence claim therefore rests on the subset independent in provenance—the neural and clinical data and the argument from reason—only the last of which argues for the framework rather than fitting it, with the rest contributing coherence.
 
-Around those anchors, counterfactual reasoning and creative generation make selection reasons-responsive rather than arbitrary. Significant uncertainties remain. The amplification mechanism is empirically unresolved and the Born-rule dilemma undischarged: if [[born-preserving-causal-efficacy|Born preservation]] is exact, reasons-guided selection owes a companion law over the distribution of reasons, and value-sensitive selection a compensating tilt elsewhere; the temporal reading is speculative; and the [[agency-void]] adds a limit shared by every account of mental causation—consciousness cannot verify its own causal role from within, since every check is performed by the faculty under investigation. The framework's strength lies in unifying independently grounded claims, not in first-person certainty.
+Around those anchors, counterfactual reasoning and creative generation make selection reasons-responsive rather than arbitrary. Significant uncertainties remain. The amplification mechanism is empirically unresolved and the Born-rule dilemma undischarged: if [[born-preserving-causal-efficacy|Born preservation]] is exact, reasons-guided selection owes a companion law over the distribution of reasons, and value-sensitive selection sometimes a compensating loss elsewhere; the temporal reading is speculative; and the [[agency-void]] adds a limit shared by every account of mental causation—consciousness cannot verify its own causal role from within, since every check is performed by the faculty under investigation. The framework's strength lies in unifying independently grounded claims, not in first-person certainty.
 
 If the framework is correct, you are neither a passive spectator of determined events nor a victim of random fluctuations but an agent—a conscious being who selects among genuinely open possibilities for reasons that matter to you. Your selections constitute your life, shape your character, ground your responsibility. The everyday sense of authorship, so easily dismissed as folk psychology, would track the structure of mind and world.
 

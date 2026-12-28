@@ -1,9 +1,9 @@
 ---
 title: "The Born-Preserving Causal-Efficacy Problem"
 created: 2026-06-22
-modified: 2026-12-05
+modified: 2026-12-28
 human_modified: null
-ai_modified: 2026-12-05T12:39:21+00:00
+ai_modified: 2026-12-28T05:52:52+00:00
 draft: false
 topics:
   - "[[born-rule-and-the-consciousness-interface]]"
@@ -29,7 +29,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-06-22
 last_curated: null
 last_deep_review: 2026-07-20T00:46:05+00:00
@@ -92,13 +92,13 @@ Everything hangs on the gap between the two. Born-preservation constrains the le
 
 **State the level.** The trilemma is unstatable until the Map says over *which* ensemble Born-preservation is asserted: per apparatus, per subject, per task, per time-interval, globally, or only asymptotically. The register's default reading commits to preservation of the *unconditioned* long-run marginal for a measurement type. That commitment is weaker than it first looks, and deliberately so: it leaves the per-subject and per-intention conditionals formally unconstrained, which keeps horn (a) live rather than foreclosed. Asserting preservation at *every* conditional grain would choose horn (b) by stipulation.
 
-**Natural distribution versus intervention.** Stating the physical ensemble is only half of it. The averaging term P(C | X) is the distribution of conscious states that *actually occurs* in that context, and preservation of the marginal over that natural distribution is a much weaker claim than preservation under arbitrary intervention on it — a distinction the Map had not drawn until an outer review (ChatGPT 5.5 Pro, July 2026) pressed it, and one that destabilises horn (c).
+**Natural distribution versus intervention.** Stating the physical ensemble is only half of it. The averaging term P(C | X) is the distribution of conscious states that *actually occurs* in that context, and preservation of the marginal over that natural distribution is a much weaker claim than preservation under arbitrary intervention on it — a distinction an outer review (ChatGPT 5.5 Pro, July 2026) pressed, and one that destabilises horn (c).
 
 The argument is short. If the conditionals genuinely differ and the distribution of intentions can be re-weighted at will, the marginal moves with the re-weighting: a cancellation that balances over natural intending will not survive an ensemble stacked with a single intention. Preservation *under intervention* therefore forces a choice. Either no conditional differs after all — a mixture that holds fixed under every re-weighting requires each conditional to equal the marginal, which is horn (b), with no reason-responsiveness at any grain — or the re-weightings that would unbalance the books are unachievable, which obliges the framework to state a law constraining the distribution of conscious states themselves. The reviewer's name for the second option is *psychophysical superselection*: not every conceivable population of intentions is physically admissible.
 
 Two things follow. Exact Born-preservation cannot be stated as a law over physical outcomes alone; it needs a companion law over the distribution of conscious reasons, and the Map has never written one — [[rollback-argument-against-agent-causation#one-debt|a debt]] the register should carry alongside P-Q10. And the collapse of horn (c) into horn (a) names an experiment: manipulate intention, look for conditional deviation. That branch abandons the corridor's "no deviations by construction" comfort for real empirical exposure. The superselection escape is milder than its name suggests — the restriction falls on the statistics of intending across an ensemble, not on any individual's token choice, so it does not by itself abolish reasons-responsive agency — but it buys that mildness with a second fundamental law.
 
-**The compensation consequence.** A reason-responsive bias — selection tilting toward *intended* outcomes — must, if the marginal is exactly preserved, be offset somewhere: by anti-control in other contexts, maladaptive compensation elsewhere, or a global fine-tuning that keeps the books balanced. The moral version is sharper. If selection is *value-sensitive*, tilting toward better outcomes for a subject, exact preservation demands a compensating tilt toward worse outcomes for someone or somewhen else — a conservation law on outcome-luck the Map would have to own explicitly, and that value-sensitive applied articles inherit rather than discharge. Unless each agent's conditional policy is *separately* Born-preserving, the offset falls on other agents or other periods, so moral agency would carry hidden statistical externalities.
+**The compensation consequence.** If the marginal is exactly preserved, a reason-responsive bias must be offset in outcome *frequencies*, though not always in benefits: what one context makes likelier, others make rarer. Take two equally common contexts, one favouring L and one R, with physics at 50/50. Selection delivering the favoured outcome 75% of the time in each keeps the marginal exact and leaves neither worse off. A lopsided mix shrinks that free gain. Where one ranking of outcomes holds in every context it vanishes, and a gain here is a loss for someone or somewhen else. The example pools its contexts, so it fails where they can be publicly sorted and Born statistics must hold in each. Value-sensitive articles inherit that conditional cost.
 
 **Three things kept distinct.** The formalism separates three claims the Map might be making, which the routes conflate at their peril:
 

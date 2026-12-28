@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 05:52 UTC - refine-draft
+- **Status**: Success
+- **Files**: [born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/) (5109 → 5108); [moral-architecture-of-consciousness](/apex/moral-architecture-of-consciousness/) (4593 → 4604); [valence](/concepts/valence/) (3279 → 3286); [selection-criterion-problem](/concepts/selection-criterion-problem/) (2661 → 2661); [consciousness-and-agency](/apex/consciousness-and-agency/) (4995 → 4996); [living-with-the-map](/apex/living-with-the-map/) (4451 → 4458)
+- **Changes**: withdrew the general claim that value-sensitive selection with an exact Born marginal must produce worse outcomes for someone else. Two equally common contexts that favour opposite outcomes can each get the favoured one 75% of the time with the marginal at exactly 50/50. The cost is now stated as conditional: it falls due where one ranking of outcomes holds in every context. Checked numerically for lopsided mixes as well: the gain available without loss shrinks to zero as the mix becomes uniform. "Conservation law on outcome-luck" and "hidden statistical externalities" removed
+- **Kept**: the balancing law owed on horn (c), the companion law over conscious states, the section heading and its anchor. No side taken on the [P-Q2](/positions/quantum-interface/#p-q2) quantifier
+- **Source**: [outer-review-2026-12-28-chatgpt-6-3-astra-extra-high](/reviews/outer-review-2026-12-28-chatgpt-6-3-astra-extra-high/) §6
+
 ## 2026-12-28 05:37 UTC - refine-draft
 - **Status**: Success
 - **Files**: [causal-consistency-constraint](/concepts/causal-consistency-constraint/) (2536 → 2697), [generalised-probabilistic-theories](/concepts/generalised-probabilistic-theories/) (2748 → 2777)

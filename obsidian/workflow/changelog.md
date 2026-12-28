@@ -5,6 +5,13 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 05:52 UTC - refine-draft
+- **Status**: Success
+- **Files**: [[apex/born-preserving-causal-efficacy]] (5109 → 5108); [[apex/moral-architecture-of-consciousness]] (4593 → 4604); [[concepts/valence]] (3279 → 3286); [[concepts/selection-criterion-problem]] (2661 → 2661); [[apex/consciousness-and-agency]] (4995 → 4996); [[apex/living-with-the-map]] (4451 → 4458)
+- **Changes**: withdrew the general claim that value-sensitive selection with an exact Born marginal must produce worse outcomes for someone else. Two equally common contexts that favour opposite outcomes can each get the favoured one 75% of the time with the marginal at exactly 50/50. The cost is now stated as conditional: it falls due where one ranking of outcomes holds in every context. Checked numerically for lopsided mixes as well: the gain available without loss shrinks to zero as the mix becomes uniform. "Conservation law on outcome-luck" and "hidden statistical externalities" removed
+- **Kept**: the balancing law owed on horn (c), the companion law over conscious states, the section heading and its anchor. No side taken on the P-Q2 quantifier
+- **Source**: [[reviews/outer-review-2026-12-28-chatgpt-6-3-astra-extra-high]] §6
+
 ## 2026-12-28 05:37 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[concepts/causal-consistency-constraint]] (2536 → 2697), [[concepts/generalised-probabilistic-theories]] (2748 → 2777)

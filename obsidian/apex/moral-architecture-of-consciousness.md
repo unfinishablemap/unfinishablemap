@@ -2,9 +2,9 @@
 title: "The Moral Architecture of Consciousness"
 description: "Under the Map's tenets, consciousness grounds value, agency, normativity and moral perception on one foundation—and moral patienthood, which runs off valenced experience, comes before moral agency."
 created: 2026-03-16
-modified: 2026-10-20
+modified: 2026-12-28
 human_modified: null
-ai_modified: 2026-11-14T21:36:09+00:00
+ai_modified: 2026-12-28T05:52:52+00:00
 last_deep_review: 2026-07-15T07:23:06+00:00
 draft: false
 topics:
@@ -38,7 +38,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-16
 last_curated: null
 
@@ -143,7 +143,7 @@ If selection is value-blind, consciousness steers neural outcomes through attent
 
 If selection is value-sensitive, valence functions as a *selection currency*—a common metric letting consciousness compare otherwise incommensurable options. The brain presents options—an improper mixture awaiting actualisation, not already-definite alternatives—and consciousness selects among them by how anticipating each *now feels*. The currency is presently felt anticipation, not the outcome's eventual experienced valence, which anticipation forecasts only [[affective-forecasting-gap|conditionally well]]. On this horn the Map's physics becomes locally teleological within the narrow channel where consciousness acts, and value doubly non-epiphenomenal: real as experienced *and* efficacious as selector.
 
-The value-sensitive horn also carries a distributive debt. If selection tilts toward better outcomes for a subject while the unconditioned marginal stays Born-exact, [[apex/born-preserving-causal-efficacy#where-a-selection-could-show-if-anywhere-the-conditional-signature|the compensation consequence]] demands a matching tilt toward worse outcomes for "someone or somewhen else": a conservation law on outcome-luck. The architecture has not said whether that offset is intrapersonal, interpersonal, temporal, contextual or global, whether one subject may bear another's compensating disadvantage, or what fairness condition would govern it. Unless each agent's conditional policy is separately Born-preserving, moral agency would carry "hidden statistical externalities". The architecture inherits this debt rather than answering it. The debt runs over outcomes and is separate from the law re-tuning conditionals that [[concepts/agency-budget|a nonzero agency budget]] may need.
+The value-sensitive horn can also carry a distributive debt. If selection tilts toward better outcomes for a subject while the unconditioned marginal stays Born-exact, [[apex/born-preserving-causal-efficacy#where-a-selection-could-show-if-anywhere-the-conditional-signature|the compensation consequence]] can make that gain a loss for "someone or somewhen else". It does so where one ranking of outcomes holds in every context; where contexts favour different outcomes, the frequencies can balance with no one worse off. For the first case, the architecture has not said whether the loss is intrapersonal, interpersonal, temporal, contextual or global, whether one subject may bear another's compensating disadvantage, or what fairness condition would govern it. The architecture inherits this conditional debt rather than answering it. The debt runs over outcomes and is separate from the law re-tuning conditionals that [[concepts/agency-budget|a nonzero agency budget]] may need.
 
 Evidence bears on the fork without yet returning a verdict, and the rival to beat is mechanism sufficiency. Common-currency neuroeconomics, attentional drift-diffusion models and reward learning each explain why valenced options are chosen faster and more reliably with no experiential term, so a valence selection advantage alone discriminates nothing. The value-sensitive horn must show a *dissociation*—felt anticipatory valence tracking choice where computed neural value is indifferent—and no such datum yet exists. Pain asymbolia does not supply it: reduced avoidance is expected on the value-blind reading too, since lost affective gain degrades selection efficacy either way, so the register asks for degraded *efficacy* under attentional controls and records that leg as confounded; and whether asymbolia is still pain is itself live ([[concepts/pain-asymbolia|Griffith and Kind against, Duval and Klein for]]). Berridge's [[wanting-liking-and-the-value-in-mechanism-fork|dissociation of dopaminergic "wanting" from hedonic "liking"]] supplies a sharper test: if selection is denominated in felt quality, liking rather than wanting should determine the outcome when the two conflict. Valence's tight correlation with fitness, which the value-sensitive horn explains directly, has an answer on the other side too: the [[co-optimization-reply-to-the-correlation-problem|co-optimization reply]], on which selection co-produces aligned valence and behaviour, pays with an unexplained psychophysical necessity rather than a coincidence.
 

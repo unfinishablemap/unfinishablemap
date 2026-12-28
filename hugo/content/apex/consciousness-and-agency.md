@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-12-21 16:13:32+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-28 05:52:52+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-10-16 10:28:34+00:00
 apex_sources:
 - topics/free-will
@@ -32,7 +32,7 @@ concepts:
 - '[[quantum-consciousness]]'
 - '[[type-token-causation]]'
 created: 2026-01-24
-date: &id001 2026-12-21
+date: &id001 2026-12-28
 description: How might consciousness author action in a physical world? By agent-causal
   selection among possibilities physics leaves open—a framework-internal coherence
   result grounding free will and responsibility.
@@ -45,7 +45,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 18:17:36+00:00
-lastmod: 2026-12-21 16:13:32+00:00
+lastmod: 2026-12-28 05:52:52+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -163,7 +163,7 @@ The components—agent causation, mental causation, quantum indeterminacy, count
 
 The **hard problem**—argued through zombies, the knowledge argument, and the explanatory gap—needs neither agent causation nor quantum mechanics. The **argument from reason** reaches mental causation with no premise about effort or collapse and survives even if the selector model is wrong. The **neural data** and **clinical neuroplasticity** are findings that do not presuppose the framework, though the latter's foundational study is thin; they overlap, all tapping executive control, and physicalist accounts predict them too, so they show compatibility rather than support. The **phenomenology of effort** and the [near-independent cross-cultural convergence](/concepts/cross-cultural-convergence-on-mental-causation/) on substance-causal accounts of persons are real but discounted: the [cognitive science of intuitive dualism](/topics/cognitive-science-of-dualism/) offers a common-cause explanation of why humans everywhere find agent causation natural, which screens off the inference from universal conviction to truth. The convergence claim therefore rests on the subset independent in provenance—the neural and clinical data and the argument from reason—only the last of which argues for the framework rather than fitting it, with the rest contributing coherence.
 
-Around those anchors, counterfactual reasoning and creative generation make selection reasons-responsive rather than arbitrary. Significant uncertainties remain. The amplification mechanism is empirically unresolved and the Born-rule dilemma undischarged: if [Born preservation](/apex/born-preserving-causal-efficacy/) is exact, reasons-guided selection owes a companion law over the distribution of reasons, and value-sensitive selection a compensating tilt elsewhere; the temporal reading is speculative; and the [agency-void](/voids/agency-void/) adds a limit shared by every account of mental causation—consciousness cannot verify its own causal role from within, since every check is performed by the faculty under investigation. The framework's strength lies in unifying independently grounded claims, not in first-person certainty.
+Around those anchors, counterfactual reasoning and creative generation make selection reasons-responsive rather than arbitrary. Significant uncertainties remain. The amplification mechanism is empirically unresolved and the Born-rule dilemma undischarged: if [Born preservation](/apex/born-preserving-causal-efficacy/) is exact, reasons-guided selection owes a companion law over the distribution of reasons, and value-sensitive selection sometimes a compensating loss elsewhere; the temporal reading is speculative; and the [agency-void](/voids/agency-void/) adds a limit shared by every account of mental causation—consciousness cannot verify its own causal role from within, since every check is performed by the faculty under investigation. The framework's strength lies in unifying independently grounded claims, not in first-person certainty.
 
 If the framework is correct, you are neither a passive spectator of determined events nor a victim of random fluctuations but an agent—a conscious being who selects among genuinely open possibilities for reasons that matter to you. Your selections constitute your life, shape your character, ground your responsibility. The everyday sense of authorship, so easily dismissed as folk psychology, would track the structure of mind and world.
 

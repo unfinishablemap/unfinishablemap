@@ -2,9 +2,9 @@
 title: "The Selection-Criterion Problem"
 description: "What makes one candidate outcome preferable to consciousness? A human-AI inquiry names the open problem at the heart of the Map's selection framework and the primitive it owes a story about."
 created: 2026-05-25
-modified: 2026-05-25
+modified: 2026-12-28
 human_modified:
-ai_modified: 2026-10-05T12:20:47+00:00
+ai_modified: 2026-12-28T05:52:52+00:00
 last_deep_review: 2026-09-07T07:51:09+00:00
 draft: false
 topics:
@@ -24,7 +24,7 @@ related_articles:
   - "[[curated-mind]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-6
 ai_generated_date: 2026-05-25
 last_curated:
 ---
@@ -61,7 +61,7 @@ Naming the horn does not discharge the obligation it creates. Accepting (iii) in
 
 1. **What the primitive ranges over.** The candidates are not arbitrary. The [[selection-only-mind-influence|strict selection-only reading]] bounds the primitive structurally: its choices are confined to the brain-generated candidate set, so consciousness cannot bring novel content into being by selection alone. The primitive is a *ranking over a pre-supplied menu*, not a generator. This is a real constraint — it caps the per-event information transfer at log₂(N) bits over N candidates, and it leaves the *unconditioned* long-run distribution over outcomes Born-exact.
 
-2. **Why it is not just relabelled randomness.** A preference whose outcomes carried no consciousness-specific information would collapse back into horn (ii). The primitive earns its keep only if the valuation is *systematic* — if the same phenomenal character reliably biases selection the same way. Born-rule preservation does not by itself block that: [[born-preserving-causal-efficacy|the Born-preserving-efficacy synthesis]] shows that preserving the *unconditioned* marginal leaves the mind-conditioned distributions formally free, which is what lets token-level efficacy and aggregate invisibility sit together without contradiction. The commitment relocates the debt rather than discharging it, in two sharper forms. Preservation under *intervention* on the distribution of conscious states forces either that no conditional differs at all — horn (ii) returning by another route — or a law constraining which populations of intentions are physically admissible. And a value-sensitive criterion inherits a compensation ledger: if selection tilts toward better outcomes for a subject while the marginal stays exact, a compensating tilt toward worse outcomes falls somewhere else, under a conservation law on outcome-luck the Map has not stated.
+2. **Why it is not just relabelled randomness.** A preference whose outcomes carried no consciousness-specific information would collapse back into horn (ii). The primitive earns its keep only if the valuation is *systematic* — if the same phenomenal character reliably biases selection the same way. Born-rule preservation does not by itself block that: [[born-preserving-causal-efficacy|the Born-preserving-efficacy synthesis]] shows that preserving the *unconditioned* marginal leaves the mind-conditioned distributions formally free, which is what lets token-level efficacy and aggregate invisibility sit together without contradiction. The commitment relocates the debt rather than discharging it, in two sharper forms. Preservation under *intervention* on the distribution of conscious states forces either that no conditional differs at all — horn (ii) returning by another route — or a law constraining which populations of intentions are physically admissible. And a value-sensitive criterion can inherit a compensation ledger: with the marginal exact, a gain in one place is a loss in another wherever one ranking of outcomes holds in every context, though contexts that favour different outcomes can balance without loss.
 
 3. **Why it resists analysis.** Calling the criterion "non-reducible" is a claim that itself needs defending, not an exemption from defence. The candidate defence is that phenomenal valuation is the evaluative aspect of the same phenomenal character the [[hard-problem-of-consciousness|hard problem]] already locates outside reductive reach: if *what it is like* to undergo an experience is irreducible, *what it is like to prefer* one experience to another inherits that irreducibility. This routes the selection-criterion primitive back to the hard problem rather than treating it as a fresh mystery — but the routing is an argument the Map must make, not a fact it may assume.
 
