@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-17
-ai_modified: 2026-12-28 09:52:04+00:00
+ai_modified: 2026-12-28 15:51:57+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -32,7 +32,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 23:27:42+00:00
-lastmod: 2026-12-28 09:52:04+00:00
+lastmod: 2026-12-28 15:51:57+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -160,7 +160,7 @@ Whitehead's "actual occasions"—events with physical poles (receiving data) and
 
 Contemplative traditions report that attention can be voluntarily directed and mental content selected—the phenomenal character of willing, not merely belief in free will. Interpretations allowing consciousness-physics interaction accommodate this better.
 
-[Witness consciousness](/concepts/witness-consciousness/)—observing mental events without identification—maps onto the distinction between quantum systems (in superposition) and observing consciousness (that for which collapse occurs). Time-symmetric interpretations make this apt: the witness participates atemporally in which correlations hold. Buddhist [anattā](/concepts/buddhism-and-dualism/) (no-self) does press against this, and a momentary observer does not absorb the pressure. What the traditions share is *mental causation*—mental states make a difference to what happens, which is what [Bidirectional Interaction](/tenets/#bidirectional-interaction) asserts. What they do not share is the [agent-causal](/concepts/agent-causation/) reading the selection mechanism needs: a persisting subject exercising causal powers in its own right, so that there is a subject *whose* selection a given collapse is. An observer reconstituted moment by moment supplies the experience and not that subject; [Non-Temporal Consciousness](/topics/non-temporal-consciousness/) reaches the same verdict from the contemplative side, that a consciousness with no enduring subject cannot collapse a wave function on this mechanism. The divergence is bedrock—the fault line of [P-I1](/positions/individuation-and-subjecthood/#p-i1)'s rejection of empty individualism—and is noted here rather than refuted from inside Madhyamaka's own resources.
+[Witness consciousness](/concepts/witness-consciousness/)—observing mental events without identification—maps onto the distinction between quantum systems (in superposition) and observing consciousness (which, on the Map's reading, selects among outcomes). Time-symmetric interpretations make this apt: the witness participates atemporally in which correlations hold. Buddhist [anattā](/concepts/buddhism-and-dualism/) (no-self) does press against this, and a momentary observer does not absorb the pressure. What the traditions share is *mental causation*—mental states make a difference to what happens, which is what [Bidirectional Interaction](/tenets/#bidirectional-interaction) asserts. What they do not share is the [agent-causal](/concepts/agent-causation/) reading the selection mechanism needs: a persisting subject exercising causal powers in its own right, so that there is a subject *whose* selection a given outcome is. An observer reconstituted moment by moment supplies the experience and not that subject; [Non-Temporal Consciousness](/topics/non-temporal-consciousness/) reaches the same verdict from the contemplative side, that a consciousness with no enduring subject cannot be the selector this mechanism needs. The divergence is bedrock—the fault line of [P-I1](/positions/individuation-and-subjecthood/#p-i1)'s rejection of empty individualism—and is noted here rather than refuted from inside Madhyamaka's own resources.
 
 ## What Would Challenge This View?
 
@@ -168,7 +168,7 @@ The Map's preference for consciousness-inclusive interpretations would face seri
 
 1. **MWI's probability problem is solved convincingly.** If Born rule probabilities can be derived without circularity when all outcomes occur, MWI becomes more viable.
 
-2. **Consciousness-physics interaction is experimentally refuted.** If well-designed experiments consistently found conscious observation produces identical results to unconscious measurement, the consciousness-collapse hypothesis would weaken.
+2. **Consciousness-physics interaction is experimentally refuted.** If well-designed experiments consistently found conscious observation produces identical results to unconscious measurement, the hypothesis that consciousness causes collapse ([Wigner's](/concepts/von-neumann-wigner-interpretation/), revived in [Chalmers and McQueen's model](/topics/consciousness-in-smeared-quantum-states/)) would weaken. The Map's selection reading expects the same null in overall statistics; what could trouble it are tests that sort outcomes by what subjects intend ([P-Q3](/positions/quantum-interface/#mechanism-debt)).
 
 3. **Decoherence timescales prove insurmountable.** Tegmark (2000) estimated neural microtubule coherence would decay in ~10⁻¹³ seconds—too short for millisecond cognition. Hagan, Hameroff, and Tuszyński (2002) challenged the model (non-thermal conditions, dipole interactions) and derived revised estimates of 10⁻⁵ to 10⁻⁴ seconds, but Reimers et al. (2009) and McKemmish et al. (2009) contested that recalibration in turn—the dispute is live, not settled either way. If Tegmark's original holds, conventional quantum-coherence models fail.
 

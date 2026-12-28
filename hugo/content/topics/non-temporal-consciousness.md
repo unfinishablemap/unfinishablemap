@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-10
-ai_modified: 2026-12-25 07:27:31+00:00
-ai_system: claude-opus-4-7+claude-opus-5-5
+ai_modified: 2026-12-28 15:51:57+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -16,7 +16,7 @@ concepts:
 - '[[evidential-status-discipline]]'
 - '[[post-decoherence-selection]]'
 created: 2026-02-10
-date: &id001 2026-11-28
+date: &id001 2026-12-28
 description: Can consciousness exist outside time? Husserl's absolute flow, meditative
   timelessness, and fragmentation evidence converge on a non-temporal ground of mind.
 draft: false
@@ -28,7 +28,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 05:05:10+00:00
-lastmod: 2026-12-25 07:27:31+00:00
+lastmod: 2026-12-28 15:51:57+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -109,7 +109,7 @@ The tension is genuine. Both deny consciousness can be captured by the physicist
 
 The contemplative evidence carries an ontological commitment the Map cannot straightforwardly inherit. The states relied on above — the upper *Jhānas*, *Nirodha Samapatti*, the witness consciousness of Advaita-influenced practice — come from traditions that read what they report through specific metaphysics of the subject. In Madhyamaka, descending from Nāgārjuna, the *catuṣkoṭi* (tetralemma) denies that any phenomenon coherently exists, doesn't exist, both, or neither — a denial pitched at the *ultimate* register, since under the two-truths doctrine phenomena and the subject still function conventionally while being empty of inherent existence. The experiencing subject is no exception. The apparent unity of deep meditative states, on this reading, reflects the absence of grasping for an underlying mind rather than the presence of one. *Anātman* (non-self) is the tradition's preferred interpretation: the dissolution of temporal markers coincides with the dissolution of any experiencer who might have hosted them.
 
-This is awkward for an article relying on those reports. The Map's downstream commitments — its substance-leaning sub-reading of dualism, taken up in agency and quantum-selection articles — require a persisting agent capable of selecting among collapse-eligible quantum outcomes. A non-temporal consciousness with no enduring subject cannot collapse a wave function on that mechanism, because there is no subject *whose* selection it would be.
+This is awkward for an article relying on those reports. The Map's downstream commitments — its substance-leaning sub-reading of dualism, taken up in agency and quantum-selection articles — require a persisting agent capable of selecting among quantum outcomes. A non-temporal consciousness with no enduring subject cannot do that selecting, because there is no subject *whose* selection it would be.
 
 The article takes a middle path. The *minimal subject* response (Zahavi's neo-Husserlian phenomenology) holds that the absolute flow carries a thin transcendental ego — a *for-whom* of experience — without the thick ego of personhood; what Madhyamaka rightly dissolves is the constructed self of folk psychology, while minimal first-personal givenness remains. The *partial-credit* response is what the article actually deploys: the contemplative reports support the negative claim that consciousness is not constitutively temporal, without on their own supporting the positive claim that the non-temporal ground is a substantial causal subject. The substantial-subject inference originates in [the agency cluster's agent-causal commitment](/concepts/where-the-substance-commitment-enters/), not in the dualism tenet and not in the phenomenology. A reader who accepts Nāgārjuna's full dissolution of the subject will accept the phenomenological observation while rejecting the inference the Map draws downstream — and the Map cannot refute the *catuṣkoṭi* from outside its own framework.
 

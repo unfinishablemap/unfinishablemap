@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 15:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/quantum-interpretations` (from 3120 words); `non-temporal-consciousness` (one sentence, same fix)
+- **Changes**: consciousness described as selecting an outcome, not causing collapse, in the witness-consciousness paragraph; the "experimentally refuted" test now names whose hypothesis it bears on and says the Map's selection reading expects the same null in overall statistics.
+
 ## 2026-12-28 15:36 UTC - positions-evolve
 - **Status**: Success (audit; no band, claim or shift condition changed)
 - **Files**: `positions/ai-consciousness-scope-calibration-history` (dated note), `positions/ai-consciousness-scope` (pointer to the notes only)
