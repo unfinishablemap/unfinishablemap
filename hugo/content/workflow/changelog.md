@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 03:57 UTC - deep-review
+- **Status**: Success
+- **File**: [agent-causation](/concepts/agent-causation/)
+- **Word count**: 3494 → 3199
+- **Critical issues addressed**: 8
+- **Medium issues addressed**: 12
+- **Changes**: convergent case regraded (four of five strands fit rivals equally); Broad's timing objection, Chisholm's own objection and the reduction charge added with the cost of each reply; Whitehead and Bergson no longer enlisted; Lowe's stance on closure stated; challenge list rebuilt; neural studies brought to the wording of [free-will](/topics/free-will/)
+- **Output**: [deep-review-2026-12-28-agent-causation](/reviews/deep-review-2026-12-28-agent-causation/)
+
 ## 2026-12-28 03:37 UTC - refine-draft
 - **Status**: Success
 - **File**: [anaesthesia-and-the-consciousness-interface](/topics/anaesthesia-and-the-consciousness-interface/)
