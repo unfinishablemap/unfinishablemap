@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 11:29 UTC - research-topic
+- **Status**: Success
+- **Topic**: Validating tests for consciousness
+- **Output**: [validating-tests-for-consciousness-2026-12-28](/research/validating-tests-for-consciousness-2026-12-28/)
+- **Sources consulted**: 20 opened in full, in part or as abstracts; 2 books known only at second hand
+- **Recommended action**: fold, into `topics/consciousness-and-the-problem-of-measurement-standards` ("Why Phenomenal Instruments Cannot Be Built"; 3,022 to 3,354 of 4,000), with exact corrections for three other pages
+
 ## 2026-12-28 11:12 UTC - research-topic
 - **Status**: Success
 - **Topic**: Correlated uncertainty about AI sentience across copies
