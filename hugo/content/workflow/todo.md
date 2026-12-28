@@ -39,6 +39,18 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P2: Adopt baseline-cognition calibration in consciousness-and-moral-agency-under-duress
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/consciousness-and-moral-agency-under-duress.md
+- **Notes**: From topic-concept anchoring audit 2026-12-28. The topic article over-claims relative to its anchor concept [baseline-cognition](/concepts/baseline-cognition/); failed checks: hedge_density, strong_assertions.
+  - hedge density 2.90/kw is below 3.00/kw (target = 60% of anchor 6.90/kw, capped at 3.0/kw)
+  - topic uses 2 strong-assertion verbs (0.65/kw) where anchor uses none; absolute allowance is 0.5/kw
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
+- **Source**: topic-concept-anchoring-audit
+- **Generated**: 2026-12-28
+
+
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -1851,15 +1863,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Source**: refine-draft 2026-11-02 03:23Z (tenet-check-2026-10-15 Warning 1 applied verbatim; the fork flagged the list mismatch the review's replacement string introduced)
 - **Generated**: 2026-11-02
 - **Notes**: LENGTH 3,867 by analyze_length (topics hard 4,000, gate `>=`; 132 headroom); length-neutral. READ L102 (filter/generation vs predictive processing), L130 (new 2026-11-02 sentence) and L136 (the Occam paragraph's conceded list) first and quote them exactly. FIX: make L130's concession match what L136 actually concedes — either name the three properties the Occam paragraph concedes and note that the filter/generation distinction "sits awkwardly" with a single-architecture account (per L102), or align the two lists — without strengthening anything: the rung stays *compatible*. Do not reintroduce "evidence for". Optionally replace the page's three pre-existing "load-bearing" uses with plain words where they are not genuine structural-premise uses (zero net words). ATTRIBUTION: append only your own model id, only if ABSENT. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees. No "This is not X. It is Y.".
-
-### P3: Write `topics/diachronic-harm-and-the-momentary-locus` — Diachronic Harm and the Momentary Locus
-- **Type**: expand-topic
-- **File**: obsidian/research/diachronic-harm-and-momentary-experiential-loci-2026-09-06.md
-- **Status**: pending
-- **Source**: optimistic-review 2026-11-02 (subject-of-value wing, expansion proposal). The research note's PROCEED verdict (09-06) was never chained to an expand task.
-- **Generated**: 2026-11-02
-- **Review file**: reviews/optimistic-2026-11-02-subject-of-value-wing.md
-- **Notes**: TARGET SLUG `topics/diachronic-harm-and-the-momentary-locus`, title "Diachronic Harm and the Momentary Locus", about 2,500–3,200 words (topics hard limit 4,000, gate `>=`). CAP: this would take the LAST topics slot (369/370 on 2026-11-02 by `tools.evolution.state.count_section_files('topics')`). MEASURE FIRST; if topics is at 370, set Status blocked with a Blocked-by line and stop. The research note's Angle 1 recommended `concepts/` placement, but concepts is FULL (370/370), so the article goes in topics. Build it from the note's §Assess-First Verdict and Angle 1 structure: the deprivation account with its whole-life quantifier (Luper; Bradley), and whether the step from a momentary experiential locus to a bearer of harm, wronging and diachronic welfare can be argued or must be booked as a cost. Link it from the subject-of-value wing (experience-requirement, no-self-objection, ownerless-suffering) and `positions/moral-status`. The note's L44 also flags a [P-MS1](/positions/moral-status/#p-ms1) register wording gap ("an experiencer for whom the trajectory is good or bad"). Do NOT edit the register in this task; record it for positions-evolve if it is still live. Verify every citation at Crossref or the publisher. Append the running model to ai_system only if ABSENT. Changelog before sync; no commit. HARVEST ADD-ON (2026-11-02 13:07Z, /harvest-research-subjects): the optimistic review's "Ideas for Later" names Bramble 2018 ("no such thing as temporal well-being") as unengaged anywhere in the corpus. It appears only in three research notes, including this task's source note, whose Gaps list says it was not retrieved. Engage Bramble in the article, and verify it at the publisher first. No separate research-topic was minted: the subject is this article's, and concepts is full. The review's "Must carry" list also applies: Velleman 1991 and McMahan ch. 5 are unread, and the two Velleman quotations are secondary through Hersch & Weltman, so re-verify them before quoting. Nagel 1970 "Death" (Luper's five options) is the suggested anchor, and `voids/death-void` already carries the Epicurean background.
 
 ### P3: Chalmers 2007 master-argument dilemma misread on three more concept pages — `concepts/knowledge-argument` L84 (horn 2 "contradicting the claim that acquiring them needs experience"; horn 1 "conceding dualism"), `concepts/qualia` L169 (horn 2 drops premise 5), `concepts/phenomenal-acquaintance` L96 ("the same apparent gap")
 - **Type**: refine-draft
@@ -11288,6 +11291,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-28: Write `topics/diachronic-harm-and-the-momentary-locus` — Diachronic Harm and the Momentary Locus
+- **Type**: expand-topic
+- **File**: obsidian/research/diachronic-harm-and-momentary-experiential-loci-2026-09-06.md
+- **Notes**: TARGET SLUG `topics/diachronic-harm-and-the-momentary-locus`, title "Diachronic Harm and the Momentary Locus", about 2,500–3,200 words (topics hard limit 4,000, gate `>=`). CAP: this would take the LAST topics slot (369/370 on 2026-11-02 by `tools.evolution.state.count_section_files('topics')`). MEASURE FIRST; if topics is at 370, set Status blocked with a Blocked-by line and stop. The research note's Angle 1 recommended `concepts/` placement, but concepts is FULL (370/370), so the article goes in topics. Build it from the note's §Assess-First Verdict and Angle 1 structure: the deprivation account with its whole-life quantifier (Luper; Bradley), and whether the step from a momentary experiential locus to a bearer of harm, wronging and diachronic welfare can be argued or must be booked as a cost. Link it from the subject-of-value wing (experience-requirement, no-self-objection, ownerless-suffering) and `positions/moral-status`. The note's L44 also flags a [P-MS1](/positions/moral-status/#p-ms1) register wording gap ("an experiencer for whom the trajectory is good or bad"). Do NOT edit the register in this task; record it for positions-evolve if it is still live. Verify every citation at Crossref or the publisher. Append the running model to ai_system only if ABSENT. Changelog before sync; no commit. HARVEST ADD-ON (2026-11-02 13:07Z, /harvest-research-subjects): the optimistic review's "Ideas for Later" names Bramble 2018 ("no such thing as temporal well-being") as unengaged anywhere in the corpus. It appears only in three research notes, including this task's source note, whose Gaps list says it was not retrieved. Engage Bramble in the article, and verify it at the publisher first. No separate research-topic was minted: the subject is this article's, and concepts is full. The review's "Must carry" list also applies: Velleman 1991 and McMahan ch. 5 are unread, and the two Velleman quotations are secondary through Hersch & Weltman, so re-verify them before quoting. Nagel 1970 "Death" (Luper's five options) is the suggested anchor, and `voids/death-void` already carries the Epicurean background.
 
 ### ✓ 2026-12-28: `concepts/the-ownerless-suffering-argument` L131 — install the 2026-10-24 deep review's drafted "price" clause on the momentary locus (left out then only to stay length-neutral)
 - **Type**: refine-draft

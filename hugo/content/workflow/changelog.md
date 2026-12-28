@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 23:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: `topics/consciousness-and-moral-agency-under-duress` (3099 to 3148)
+- **Changes**: anchoring audit. The two flagged "establishes" were negated (lexical noise). Real overclaims fixed: conscious selection under duress stated as fact, against the page's own open question; apes implied to lack consciousness; retained capacities stated as findings without a source.
+
 ## 2026-12-28 22:42 UTC - refine-draft
 - **Status**: Success
 - **File**: [the-experience-requirement-on-well-being](/topics/the-experience-requirement-on-well-being/)
