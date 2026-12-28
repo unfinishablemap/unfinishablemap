@@ -5,6 +5,17 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 05:19 UTC - collect-gemini-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (Deep Research, full-site audit)
+- **File**: [[reviews/outer-review-2026-12-28-gemini-4-neon]]
+- **Extraction**: read from the open report panel without exporting; 57,134 visible characters on the page, 58,230 as markdown, hash match
+- **Findings**: 30 rows in the verdict table; the main live defects are that `predictive-processing-and-dualism` treats represented probability as physical indeterminacy, that `quantum-interpretations` says the Map favours time-symmetric readings the register ranks as a fallback, and that a research note reports Saunders (2021) backwards
+- **Tasks generated**: 3 (P2: 2, P3: 1); 6 open entries extended; active tasks 880 -> 883
+- **Not done**: combine-outer-reviews (all three legs are now processed); no Telegram summary sent
+
+---
+
 ## 2026-12-28 04:58 UTC - collect-claude-review
 - **Status**: Success
 - **Reviewer**: Claude Opus 5.6 (Research, full-site audit)
