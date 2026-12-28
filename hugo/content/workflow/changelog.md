@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 21:18 UTC - refine-draft
+- **Status**: Success (driver follow-up to the decoherence deep review)
+- **Files**: `concepts/decoherence` (3473 to 3476), `topics/decoherence-and-macroscopic-superposition` (3390 to 3392)
+- **Changes**: unsupported "million times longer" ratio removed; Reimers and McKemmish no longer said to dispute Hagan's dielectric parameters; one unclear pronoun fixed. One task closed, three updated.
+
+## 2026-12-28 21:17 UTC - deep-review
+- **Status**: Success
+- **File**: `concepts/decoherence` (3484 to 3473)
+- **Changes**: the page no longer says that defeating any one of the objection's three claims saves quantum consciousness; rapid decoherence still defeats theories needing lasting coherence. Tegmark's neuron and microtubule figures separated, Hagan's scoped to Orch OR, Craddock and the microtubule-resonance source corrected, Tegmark's strongest argument added, six uncited references removed.
+- **Engagement**: Koch and Hepp mixed; Tegmark conceded in part, with the remaining disagreement marked as a framework boundary
+- **Output**: [deep-review-2026-12-28-decoherence](/reviews/deep-review-2026-12-28-decoherence/)
+
 ## 2026-12-28 20:52 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/time-symmetric-physics` (2363 to 2393), `concepts/prebiotic-collapse` (3611 to 3610), `topics/stochastic-emergence-as-quantum-interface-evidence` (3248 to 3256), `concepts/retrocausality` (3439 to 3442)

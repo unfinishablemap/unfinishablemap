@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-11-14 23:53:50+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_modified: 2026-12-28 21:18:58+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-consciousness]]'
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 01:16:52+00:00
-lastmod: 2026-11-14 23:53:50+00:00
+lastmod: 2026-12-28 21:18:58+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -91,7 +91,7 @@ That reading has since been withdrawn. The long-lived oscillatory signals first 
 
 ### Avian Magnetoreception
 
-Migratory birds navigate using Earth's magnetic field, and the leading explanation is a radical-pair mechanism that exploits quantum spin coherence. On this hypothesis, light triggers electron transfer in cryptochrome proteins, creating radical pairs whose singlet-triplet dynamics depend on external magnetic fields. Spin coherence is inferred to persist for *microseconds*—a million times longer than typical solution-phase decoherence.
+Migratory birds navigate using Earth's magnetic field, and the leading explanation is a radical-pair mechanism that exploits quantum spin coherence. On this hypothesis, light triggers electron transfer in cryptochrome proteins, creating radical pairs whose singlet-triplet dynamics depend on external magnetic fields. Spin coherence is inferred to persist for *microseconds*.
 
 The current radical-pair model cannot explain the strength of the behavioural effects of weak radiofrequency fields (Hiscock et al., 2017). A 2025 computational study (Luo et al.) found that protein and solvent reorganisation stabilises the long-range charge-transfer states that form the radical pairs proposed for magnetoreception.
 
@@ -99,7 +99,7 @@ On the leading [radical-pair account](/concepts/radical-pair-magnetoreception/),
 
 ### Microtubule Quantum Effects
 
-Evidence for quantum effects in neural microtubules remains contested. Direct measurements of tryptophan superradiance (Babcock et al., 2024), anaesthetic effects on microtubule quantum oscillations (Wiest, 2025), and MRI signatures potentially indicating macroscopic entanglement (Kerskens & López Pérez, 2022) suggest quantum effects may be present in neural tissue. Reimers et al. (2009) and McKemmish et al. (2009) challenge the parameter assumptions in Hagan et al.'s (2002) corrections to Tegmark, finding that the dielectric properties required either lack empirical support or specify regimes microtubules do not occupy in living tissue.
+Evidence for quantum effects in neural microtubules remains contested. Direct measurements of tryptophan superradiance (Babcock et al., 2024), anaesthetic effects on microtubule quantum oscillations (Wiest, 2025), and MRI signatures potentially indicating macroscopic entanglement (Kerskens & López Pérez, 2022) suggest quantum effects may be present in neural tissue. Reimers et al. (2009) and McKemmish et al. (2009) challenge Orch OR on other grounds than Hagan et al.'s (2002) recalculation of Tegmark's microtubule figure: the first argues that the coherent condensation the theory needs is inaccessible in biological environments, the second that tubulin lacks the conformational switching it requires.
 
 The [decoherence](/concepts/decoherence/) article examines this multi-sided dispute—Tegmark, Hagan, Reimers, and McKemmish—in detail. The empirical question is live rather than settled, and the Map's microtubule-scale interest is tenet-driven rather than empirically forced. If the radical-pair account holds, magnetoreception refutes the categorical claim that biology *cannot* harness quantum effects; whether the brain does so remains open.
 
