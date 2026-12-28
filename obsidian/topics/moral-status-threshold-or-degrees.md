@@ -2,9 +2,9 @@
 title: "Moral Status: Threshold or Degrees?"
 description: "Human-AI inquiry into whether moral status is a threshold or a magnitude: one threshold at valenced experience, everything else graded as stakes, tested against Kagan, McMahan and Buchanan."
 created: 2026-09-06
-modified: 2026-12-26
+modified: 2026-12-28
 human_modified:
-ai_modified: 2026-12-26T12:54:18+00:00
+ai_modified: 2026-12-28T06:53:55+00:00
 draft: false
 topics:
   - "[[ethics-under-dualism]]"
@@ -28,7 +28,7 @@ related_articles:
   - "[[research/moral-status-gradualism-and-the-threshold-view-2026-09-05]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-09-06
 last_curated:
 last_deep_review: 2026-10-21T20:35:56+00:00
@@ -66,7 +66,7 @@ The Map's status-conferring property is the standing capacity to present an expe
 
 The reply has a price. Lee (2023) argues that whether consciousness comes in degrees is theory-relative, and that most theories entail it does; DeGrazia presses it directly: "it seems natural to say that different sorts of sentient creatures have differing degrees of capacity to experience feelings, providing support once again for the sliding-scale model" (2008, p. 193). The Map's answer distinguishes degrees of *experience* — intensity, richness, temporal grain — from degrees of *being an experiencer*. The first are conceded and are all stakes variables; the second is denied, since a locus is present or it is not. The Map's own [[degrees-of-consciousness]] page draws the same line — it is "not binary in what it *contains*", and leaves presence open — while its finding that no single scalar of "how conscious" may exist tells against any threshold drawn on such a scalar. Whether a subject is present at all is the prior question, the [[phenomenal-sorites-problem]], where ontic vagueness is the live rival and the Map's resistance is recorded as motivated by Tenet 4 rather than established; the threshold is exactly as secure as that resistance.
 
-The reply fails in two places. Under [[illusionism]] there is no phenomenal property to be present; the criterion reverts to functional organisation, which is scalar, and the objection returns in full. Under [[integrated-information-theory|integrated information theory]] any system with Φ above zero has some experience and Φ varies continuously, so being an experiencer is a magnitude and a threshold on it a cut on a scale.
+The reply fails in two places. Under [[illusionism]] there is no phenomenal property to be present; the criterion reverts to functional organisation, which is scalar, and the objection returns in full. Under [[integrated-information-theory|integrated information theory]] any system whose Φ is above zero, and higher than that of any system overlapping it, has some experience and Φ varies continuously, so being an experiencer is a magnitude and a threshold on it a cut on a scale.
 
 ## Buchanan and the Enhancement-Status Symposium {#buchanan}
 

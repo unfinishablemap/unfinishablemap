@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 06:53 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/integrated-information-theory` (3493 to 3497); `topics/consciousness-and-integrated-information` (3996 to 3997); `topics/moral-status-threshold-or-degrees` (3069 to 3079)
+- **Changes**: Claim that IIT is silent on experienced duration replaced with its published account (Comolatti, Grasso & Tononi 2025, open text searched) and the Map's objection, also at two places the task did not list; unsupported "sixth consideration" sentence about IIT 4.0 removed. Positive Phi is necessary, not sufficient: exclusion postulate added (Albantakis et al. 2023, text searched). *C. elegans* claim now cites Antonopoulos et al. (2016; arXiv 1510.07260 read in part): a proxy, on a simulated network. Uncited, authorless encyclopedia reference removed.
+- **Not edited**: `topics/temporal-consciousness-structure-and-agency` L184 cites only the 2016 theory; `topics/moral-status-threshold-or-degrees` L69 conclusion, which exclusion may weaken.
+
 ## 2026-12-28 06:43 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [materialism](/concepts/materialism/) (3287 words) and [reductionism](/concepts/reductionism/) (3423 words), as a pair

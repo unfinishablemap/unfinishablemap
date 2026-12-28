@@ -2,9 +2,9 @@
 title: "Integrated Information Theory"
 description: "Consciousness as integrated information (phi). IIT takes phenomenology seriously but faces the expander graph problem and temporal gap."
 created: 2026-01-09
-modified: 2026-01-31
+modified: 2026-12-28
 human_modified: null
-ai_modified: 2026-12-27T21:22:02+00:00
+ai_modified: 2026-12-28T06:53:55+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -52,7 +52,7 @@ IIT begins with axioms—self-evident truths about experience that anyone can ve
 4. **Integration**: Experience is unified—it cannot be decomposed into independent components. This directly addresses the [[unity-of-consciousness|phenomenal unity]] question.
 5. **Exclusion**: Experience is definite—it has particular borders, a specific content.
 
-IIT 4.0 (2023) implicitly adds a sixth consideration: experience flows through time, connecting the integration axiom to temporal structure. However, as [[temporal-consciousness-structure-and-agency|work on temporal structure]] suggests, this acknowledgment remains superficial—IIT calculates Φ for instantaneous states, missing the extended temporal structure that defines conscious experience.
+IIT's authors have since extended this analysis to the felt flow of time (see [the temporal problem](#the-mathematics)).
 
 These aren't claims about the brain. They're claims about what any conscious experience involves.
 
@@ -74,23 +74,23 @@ IIT provides formulas for calculating phi. Roughly: partition a system in every 
 
 The system with the highest phi is the "maximally irreducible conceptual structure" (MICS)—and this, IIT claims, *is* the conscious experience.
 
-**The temporal problem**: IIT calculates Φ for a system at time *t*—an instantaneous snapshot. But consciousness isn't experienced as instantaneous. The [[temporal-consciousness-structure-and-agency#the-specious-present|specious present]] extends across 1-3 seconds. You hear a melody as a unified whole spanning seconds, not as isolated tones. IIT has no temporal dimension to explain how separate states at t, t+1, t+2 combine into the continuous flow we actually experience. Even accepting that high Φ produces phenomenal character, why would that character have temporal extension? The theory is silent on experienced duration.
+**The temporal problem**: IIT calculates Φ for a system at time *t*—an instantaneous snapshot. But consciousness isn't experienced as instantaneous. The [[temporal-consciousness-structure-and-agency#the-specious-present|specious present]] extends across 1-3 seconds. You hear a melody as a unified whole spanning seconds, not as isolated tones. IIT's answer (Comolatti, Grasso & Tononi 2025) is that felt flow is itself a structure: a system's current state can specify directed relations that order moments within one extended present, giving "an experience of succession, rather than a succession of experiences". The Map's objection is that a structure present at one moment may represent succession without amounting to a felt passage.
 
 ## What IIT Implies
 
 ### Panpsychism
 
-Any system with non-zero phi is conscious to some degree. A photodiode might have minimal phi—and thus minimal experience. Tononi and Koch (2015) accept that consciousness occurs "in small amounts even in certain simple systems", but, "unlike panpsychism", IIT "clearly implies that not everything is conscious".
+Any system with non-zero phi is conscious to some degree, unless a system overlapping it has more (IIT's exclusion postulate). A photodiode might have minimal phi—and thus minimal experience. Tononi and Koch (2015) accept that consciousness occurs "in small amounts even in certain simple systems", but, "unlike panpsychism", IIT "clearly implies that not everything is conscious".
 
 They do share panpsychism's intuition that consciousness is a fundamental property, varying in degree rather than appearing from nothing (see the [[hard-problem-of-consciousness|hard problem]]).
 
 ### Empirical Tests: Minimal Phi in Simple Organisms
 
-IIT's claim that any system with positive Phi is conscious generates testable predictions at life's simplest scales. Computational models of *C. elegans*—the 302-neuron nematode with a fully mapped connectome—show positive Phi values. If IIT is correct, this worm has phenomenal experience. The theory commits to this whether or not it seems intuitively plausible.
+IIT's claim has consequences at life's simplest scales. A simulated network of *C. elegans*, the 302-neuron nematode with a fully mapped connectome, integrates information by Φ<sub>AR</sub>, a statistical stand-in for Phi (Antonopoulos et al. 2016). If some part of the real nervous system is a maximum of Phi, IIT says the worm has phenomenal experience.
 
-But what does minimal Phi predict about minimal consciousness? The *C. elegans* case reveals tensions within IIT:
+The case reveals tensions within IIT:
 
-**Integration without UAL**: *C. elegans* shows positive Phi but fails trace conditioning—a key marker in Unlimited Associative Learning for attributing consciousness. IIT and UAL reach opposite conclusions about the worm's conscious status, both claiming empirical grounding.
+**Integration without UAL**: *C. elegans* fails trace conditioning, a key marker in Unlimited Associative Learning for attributing consciousness. If its Phi is positive, IIT and UAL reach opposite conclusions about the worm.
 
 **The binding question**: IIT's Phi measures integration across the whole system, but *C. elegans* shows relatively modular neural circuits. Does Phi measure the right kind of integration? The worm's connectome is known completely, yet researchers cannot calculate its actual Phi due to computational intractability—they can only estimate it for simplified models.
 
@@ -120,7 +120,7 @@ Tononi accepts this implication. If you built a large expander graph, it would b
 
 ### The Pseudoscience Accusation
 
-On 15 September 2023, 124 scholars—including Dennett, LeDoux, Churchland, and Baars—signed an open letter on PsyArXiv labeling IIT "pseudoscience" on grounds of unfalsifiability. The core claims—that any system with positive phi is conscious—can't be empirically tested for most systems. We can't ask an expander graph what it experiences. A March 2025 *Nature Neuroscience* commentary, "What Makes a Theory of Consciousness Unscientific?", pressed the charge further: IIT lacks well-defined empirically testable consequences while asserting bold non-empirical claims (a sentience-suffused cosmos, the non-existence of neurons).
+On 15 September 2023, 124 scholars—including Dennett, LeDoux, Churchland, and Baars—signed an open letter on PsyArXiv labeling IIT "pseudoscience" on grounds of unfalsifiability. The core claims—that every maximum of positive phi is conscious—can't be empirically tested for most systems. We can't ask an expander graph what it experiences. A March 2025 *Nature Neuroscience* commentary, "What Makes a Theory of Consciousness Unscientific?", pressed the charge further: IIT lacks well-defined empirically testable consequences while asserting bold non-empirical claims (a sentience-suffused cosmos, the non-existence of neurons).
 
 The accusation should not be overstated. An anonymized survey of consciousness-paper authors found only 8% of 60 respondents "fully" agreed with the pseudoscience label, while 20% disagreed entirely—a vocal minority, not field consensus. IIT defenders also note that extrapolation beyond direct testability is inevitable for any comprehensive theory. We can't observe dinosaurs, but paleontology isn't pseudoscience. What matters is whether testable predictions are borne out. The sharpest formal version is the [[the-unfolding-argument-against-causal-structure-theories-of-consciousness|unfolding argument]] (Doerig et al. 2019): any recurrent network can be unfolded into an input-output-equivalent feed-forward one with zero Φ, so IIT is either false or unfalsifiable—if science accesses consciousness only through input-output behaviour.
 
@@ -200,13 +200,13 @@ IIT offers a sophisticated competitor to the Map's interactionist dualism. Both 
 
 The choice depends on whether you find identity or causation more plausible as the mind-matter relation. IIT avoids the interaction problem (how do distinct substances influence each other?) but faces the hard problem in a new form (why is integrated information conscious?). The Map faces the interaction problem and proposes to address it through quantum indeterminacy—though this remains a speculative research programme. It confronts the decoherence objection (biological tissue is too warm and noisy to sustain the quantum superpositions the proposal requires) and currently lacks experimental support. Honesty requires acknowledging that the Map's interaction mechanism is no more empirically established than IIT's identity claim.
 
-Moreover, IIT faces a **temporal consciousness gap**: even accepting that Φ produces phenomenal character, the theory doesn't explain why that character extends across seconds rather than existing only at instants. The Map's quantum framework would supply an answer if the collapse reading holds: [[collapse-and-time|collapse processes]] have duration, and [[retrocausality|retrocausal boundary conditions]] could provide Husserl's retention-protention structure—past collapses constraining present selection, anticipated ones shaping current outcomes. That is a resource IIT's instantaneous Φ lacks, though it inherits the mechanism's unestablished status conceded above. See [[temporal-consciousness-structure-and-agency]] for detailed treatment.
+Moreover, IIT faces a **temporal consciousness gap**: its account of felt flow, as a structure specified at a moment, may capture succession without passage. The Map's quantum framework would supply an answer if the collapse reading holds: [[collapse-and-time|collapse processes]] have duration, and [[retrocausality|retrocausal boundary conditions]] could provide Husserl's retention-protention structure—past collapses constraining present selection, anticipated ones shaping current outcomes. That is a resource IIT lacks, though it inherits the mechanism's unestablished status conceded above.
 
 Neither theory is proven. Both represent serious attempts to take consciousness seriously. IIT deserves engagement as one of the most developed alternatives to interactionist dualism.
 
 ## Further Reading
 
-- [[temporal-consciousness-structure-and-agency]] — IIT's failure to explain multi-second experienced duration despite calculating instantaneous Φ
+- [[temporal-consciousness-structure-and-agency]] — What a theory of experienced duration has to explain
 - [[unity-of-consciousness|phenomenal unity]] — The unity IIT claims to explain via integration
 - [[binding-problem]] — The related puzzle of how features combine
 - [[degrees-of-consciousness]] — How consciousness varies in intensity and complexity — what Φ purports to measure
@@ -230,6 +230,8 @@ Neither theory is proven. Both represent serious attempts to take consciousness 
 1. Oizumi, M., Albantakis, L., & Tononi, G. (2014). From the phenomenology to the mechanisms of consciousness: Integrated information theory 3.0. *PLOS Computational Biology*, 10(5), e1003588.
 1. Tononi, G., & Koch, C. (2015). Consciousness: here, there and everywhere? *Phil. Trans. R. Soc. B*, 370, 20140167.
 1. Albantakis, L., et al. (2023). Integrated information theory (IIT) 4.0. *PLOS Computational Biology*, 19(10), e1011465.
+1. Antonopoulos, C. G., et al. (2016). Dynamical complexity in the C. elegans neural network. *European Physical Journal Special Topics*, 225, 1255-1269.
+1. Comolatti, R., Grasso, M., & Tononi, G. (2025). Why does time feel the way it does? *iScience*, 28(10), 113434. https://doi.org/10.1016/j.isci.2025.113434
 1. Aaronson, S. (2014). Why I am not an integrated information theorist (or, the unconscious expander). *Shtetl-Optimized*.
 1. COGITATE Consortium. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*, 642(8066), 133-142. https://doi.org/10.1038/s41586-025-08888-1
 1. Doerig, A., Schurger, A., Hess, K., & Herzog, M. H. (2019). The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness. *Consciousness and Cognition*, 72, 49-59.
@@ -238,6 +240,5 @@ Neither theory is proven. Both represent serious attempts to take consciousness 
 1. Frankish, K. (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies*, 23(11-12), 11-39.
 1. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
 1. IIT-Concerned. (2025). What makes a theory of consciousness unscientific? *Nature Neuroscience*, 28, 689-693.
-1. Internet Encyclopedia of Philosophy. Integrated Information Theory of Consciousness.
 1. Casarotto, S., et al. (2016). Stratification of unresponsive patients by an independently validated index of brain complexity. *Annals of Neurology*, 80(5), 718-729. https://doi.org/10.1002/ana.24779
 1. Aubinet, C., et al. (2025). Covert consciousness: what's in a name? *Brain*, 148(12), 4248-4252. https://doi.org/10.1093/brain/awaf349

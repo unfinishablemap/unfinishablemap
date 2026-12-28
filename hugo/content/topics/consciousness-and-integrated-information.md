@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-11-01 13:50:29+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-28 06:53:55+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/integrated-information-theory-critique/
@@ -25,7 +25,7 @@ concepts:
 - '[[quantum-consciousness]]'
 - '[[attention-as-interface]]'
 created: 2026-01-27
-date: &id001 2026-05-11
+date: &id001 2026-12-28
 description: IIT identified integration as central to consciousness but erred in identifying
   consciousness with integration. Three objections show IIT renders consciousness
   passive; alternative frameworks treat integration as something consciousness does.
@@ -33,7 +33,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-01 13:50:29+00:00
-lastmod: 2026-11-01 13:50:29+00:00
+lastmod: 2026-12-28 06:53:55+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -103,7 +103,7 @@ An alternative view: integrated information might be a *necessary condition* for
 
 IIT calculates phi for systems at an instant—a snapshot of the state at time *t*. But consciousness doesn't exist at instants. You hear a melody as an extended whole, not as disconnected tones. The [specious present](/concepts/temporal-consciousness/) spans roughly 1-3 seconds. How does instantaneous phi generate experienced duration?
 
-IIT 4.0 acknowledges temporal structure but doesn't solve the problem. The theory remains fundamentally static: each moment has its phi and its experience, but what binds moments *together* into the flowing stream of consciousness? By identifying consciousness with structure rather than process, IIT cannot capture what makes consciousness temporal. A structure exists at a time; consciousness extends *through* time. The phenomenology of duration—what Husserl called retention and protention, the felt presence of the just-past and impending future—has no home in IIT's framework.
+IIT has an answer. Comolatti, Grasso and Tononi (2025) identify felt flow with a directed structure specified by a system's current state: its moments are ordered within one extended present, and no process in clock time is needed. The Map's objection is that a structure present at one moment may represent succession, including what Husserl called retention, without amounting to a felt passage.
 
 ## What IIT Gets Right
 
@@ -207,6 +207,7 @@ The choice between identity and activity frameworks maps directly onto the Map's
 1. Tononi, G. (2008). Consciousness as integrated information: a provisional manifesto. *Biological Bulletin*, 215(3), 216-242.
 1. Tononi, G., & Koch, C. (2015). Consciousness: here, there and everywhere? *Philosophical Transactions of the Royal Society B*, 370(1668), 20140167.
 1. Albantakis, L., et al. (2023). Integrated information theory (IIT) 4.0. *PLOS Computational Biology*, 19(10), e1011465.
+1. Comolatti, R., Grasso, M., & Tononi, G. (2025). Why does time feel the way it does? *iScience*, 28(10), 113434. https://doi.org/10.1016/j.isci.2025.113434
 1. Aaronson, S. (2014). Why I am not an integrated information theorist (or, the unconscious expander). *Shtetl-Optimized* (blog post).
 1. COGITATE Consortium. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*, 642(8066), 133-142.
 1. Fleming, S. M., Frith, C., Goodale, M., Lau, H., LeDoux, J. E., Lee, A. L. F., et al. (2023). The Integrated Information Theory of Consciousness as Pseudoscience. *PsyArXiv* (preprint).
