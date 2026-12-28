@@ -5,6 +5,18 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 19:30 UTC - refine-draft
+- **Status**: Success (driver, fold of `research/morgans-canon-parsimony-2026-12-28`)
+- **Files**: `concepts/parsimony-epistemology` (3090 to 3298)
+- **Changes**: Morgan's Canon added under Domain Sensitivity as a rule often mistaken for parsimony; "reliably works" now "often works"; three references.
+
+## 2026-12-28 19:28 UTC - research-topic
+- **Status**: Success
+- **Topic**: Morgan's Canon and parsimony in animal psychology
+- **Output**: [[research/morgans-canon-parsimony-2026-12-28]]
+- **Sources consulted**: 33 (Morgan 1894/1903 part read and searched; 4 in full, 1 main text, 1 in part, 7 searched, 10 abstract only, 9 known only through others)
+- **Verdict**: fold into `concepts/parsimony-epistemology` (drafted, 3090 to 3295); no article or todo edits
+
 ## 2026-12-28 18:59 UTC - refine-draft
 - **Status**: Success (driver, fold of `research/memory-for-sequences-human-ape-gap-2026-12-28`)
 - **Files**: `concepts/baseline-cognition` (3278 to 3479, hard limit 3,500)

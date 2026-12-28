@@ -37,12 +37,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: Research Morgan's Canon and parsimony in animal psychology
-- **Type**: research-topic
-- **Notes**: Harvested from the review corpus (optimistic-2026-12-28b-comparative-cognition-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. The review finds that the comparative pages often answer deflationary readings of animal behaviour without naming the rule behind them. Leads read only as Crossref abstracts: Fitzpatrick (2008, Mind and Language), critical; Karin-D'Arcy (2005), defending continued use. Sober and de Waal are unverified leads. Check Morgan's own wording and its later qualification at source. SECTION FULL (concepts 369/370, topics 370/370 on 2026-12-28): recommend fold, refine or none, not an article. Fold host concepts/parsimony-epistemology (3,090 of hard 3,500, about 120 words), which has no animal case. Tenet 5 is symmetric: rejecting the Canon as a default gives no support to the richer reading either, and the fold must say so. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/morgans-canon-and-parsimony-in-animal-psychology-2026-12-28.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'morgans-canon-and-parsimony-in-animal-psychology' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
-- **Source**: research-harvest
-- **Generated**: 2026-12-28
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -11360,6 +11354,10 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-28: Research Morgan's Canon and parsimony in animal psychology
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-12-28b-comparative-cognition-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. The review finds that the comparative pages often answer deflationary readings of animal behaviour without naming the rule behind them. Leads read only as Crossref abstracts: Fitzpatrick (2008, Mind and Language), critical; Karin-D'Arcy (2005), defending continued use. Sober and de Waal are unverified leads. Check Morgan's own wording and its later qualification at source. SECTION FULL (concepts 369/370, topics 370/370 on 2026-12-28): recommend fold, refine or none, not an article. Fold host concepts/parsimony-epistemology (3,090 of hard 3,500, about 120 words), which has no animal case. Tenet 5 is symmetric: rejecting the Canon as a default gives no support to the richer reading either, and the fold must say so. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/morgans-canon-and-parsimony-in-animal-psychology-2026-12-28.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'morgans-canon-and-parsimony-in-animal-psychology' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
 
 ### ✓ 2026-12-28: Research Memory for sequences as a rival explanation of the human-ape gap
 - **Type**: research-topic

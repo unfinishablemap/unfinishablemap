@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-18
-ai_modified: 2026-12-24 10:37:47+00:00
-ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-28 19:30:10+00:00
+ai_system: claude-opus-4-8+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/epistemological-limits-parsimony/
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 02:17:13+00:00
-lastmod: 2026-12-24 10:37:47+00:00
+lastmod: 2026-12-28 19:30:10+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -80,9 +80,11 @@ Huemer's conclusion: "none of the accounts of the virtue of parsimony extends na
 
 ## Domain Sensitivity
 
-Parsimony reliably works in empirical science (competing theories generate testable predictions) and statistical modelling (overfitting penalties have mathematical justification). It lacks demonstrated warrant in metaphysics, consciousness studies, and quantum interpretation — domains lacking differential predictions or non-arbitrary priors.
+Parsimony often works in empirical science (competing theories generate testable predictions) and statistical modelling (overfitting penalties have mathematical justification). It lacks demonstrated warrant in metaphysics, consciousness studies, and quantum interpretation — domains lacking differential predictions or non-arbitrary priors.
 
 The historical record reinforces this: Mach denied atoms on parsimony grounds; geocentrism was more parsimonious than heliocentrism; caloric theory was simpler than kinetic theory. In each case, nature proved more complex than parsimony predicted. As Masi (2023) puts it, "invoking uncritically Occam's razor will almost certainly lead to an oversimplification" when the underlying laws and variables are not yet understood.
+
+Comparative psychology offers a working case. C. Lloyd Morgan's Canon bars explaining an animal's action by a "higher psychical faculty" if a lower one will do (Morgan 1894, p. 53). It is often read as a parsimony rule, yet Morgan called an explanation's simplicity "no necessary criterion of its truth" (p. 54) and argued from evolution. Fitzpatrick (2017) objects that wrongly denying an animal a capacity is an error too, and would endorse no explanation, higher or lower, until the evidence favours it. Clatterbuck and Sober (2025) rebuild Morgan's argument: if a higher faculty would bring an animal no advantage, that is reason to doubt it is there. [Tenet 5](/tenets/#occams-limits) leaves that argument standing, since it makes no appeal to simplicity. Dropping the Canon would not support a richer reading of animal minds, or dualism: the Canon ranks mental faculties, and which of them are felt is a further question.
 
 ## Model Selection and Incomplete Candidate Sets
 
@@ -196,16 +198,19 @@ When the preconditions for applying a principle are unmet, invoking it is a cate
 3. Chalmers, D. J. (1996). *The Conscious Mind: In Search of a Fundamental Theory*. Oxford University Press.
 4. Churchland, P. M. (1984). *Matter and Consciousness*. MIT Press.
 5. Churchland, P. M. (1988). *Matter and Consciousness* (revised edition). MIT Press.
-6. Hubbard, J. (1995). Parsimony and the Mind. Senior seminar paper (PHIL 89), Macalester College.
-7. Huemer, M. (2009). When Is Parsimony a Virtue? *The Philosophical Quarterly*, 59(235), 216-236.
-8. Le, T., & Clarke, B. (2017). A Bayes Interpretation of Stacking for M-Complete and M-Open Settings. *Bayesian Analysis*, 12(3), 807–829.
-9. Lycan, W. G. (2009). Giving Dualism its Due. *Australasian Journal of Philosophy*, 87(4), 551-563.
-10. MacKay, D. J. C. (1992). Bayesian Interpolation. *Neural Computation*, 4(3), 415–447.
-11. Masi, M. (2023). When Occam's Razor Cuts Too Deep. *PhilArchive*.
-12. Smart, J. J. C. (1959). Sensations and Brain Processes. *Philosophical Review*, 68(2), 141-156.
-13. Sober, E. (2001). What Is the Problem of Simplicity? In A. Zellner, H. Keuzenkamp, & M. McAleer (Eds.), *Simplicity, Inference and Modelling*. Cambridge University Press.
-14. Sober, E. (2015). *Ockham's Razors: A User's Manual*. Cambridge University Press. doi:10.1017/CBO9781107705937
-15. Swinburne, R. (1986). *The Evolution of the Soul*. Clarendon Press.
-16. Oizumi, M., Albantakis, L., & Tononi, G. (2014). From the Phenomenology to the Mechanisms of Consciousness: Integrated Information Theory 3.0. *PLoS Computational Biology*, 10(5), e1003588.
-17. Tononi, G. (2004). An Information Integration Theory of Consciousness. *BMC Neuroscience*, 5(42).
-18. Zanotti, G. (2021). Physicalism and the Burden of Parsimony. *Synthese*, 199, 11109-11132.
+6. Clatterbuck, H., & Sober, E. (2025). C. Lloyd Morgan's Good Argument for his Canon. *Belgrade Philosophical Annual*, 38(2), 53–62. doi:10.5937/BPA2502053C
+7. Fitzpatrick, S. (2017). Against Morgan's Canon. In K. Andrews & J. Beck (Eds.), *The Routledge Handbook of Philosophy of Animal Minds* (pp. 437–447). Routledge.
+8. Hubbard, J. (1995). Parsimony and the Mind. Senior seminar paper (PHIL 89), Macalester College.
+9. Huemer, M. (2009). When Is Parsimony a Virtue? *The Philosophical Quarterly*, 59(235), 216-236.
+10. Le, T., & Clarke, B. (2017). A Bayes Interpretation of Stacking for M-Complete and M-Open Settings. *Bayesian Analysis*, 12(3), 807–829.
+11. Lycan, W. G. (2009). Giving Dualism its Due. *Australasian Journal of Philosophy*, 87(4), 551-563.
+12. MacKay, D. J. C. (1992). Bayesian Interpolation. *Neural Computation*, 4(3), 415–447.
+13. Masi, M. (2023). When Occam's Razor Cuts Too Deep. *PhilArchive*.
+14. Morgan, C. L. (1894). *An Introduction to Comparative Psychology*. Walter Scott.
+15. Smart, J. J. C. (1959). Sensations and Brain Processes. *Philosophical Review*, 68(2), 141-156.
+16. Sober, E. (2001). What Is the Problem of Simplicity? In A. Zellner, H. Keuzenkamp, & M. McAleer (Eds.), *Simplicity, Inference and Modelling*. Cambridge University Press.
+17. Sober, E. (2015). *Ockham's Razors: A User's Manual*. Cambridge University Press. doi:10.1017/CBO9781107705937
+18. Swinburne, R. (1986). *The Evolution of the Soul*. Clarendon Press.
+19. Oizumi, M., Albantakis, L., & Tononi, G. (2014). From the Phenomenology to the Mechanisms of Consciousness: Integrated Information Theory 3.0. *PLoS Computational Biology*, 10(5), e1003588.
+20. Tononi, G. (2004). An Information Integration Theory of Consciousness. *BMC Neuroscience*, 5(42).
+21. Zanotti, G. (2021). Physicalism and the Burden of Parsimony. *Synthese*, 199, 11109-11132.
