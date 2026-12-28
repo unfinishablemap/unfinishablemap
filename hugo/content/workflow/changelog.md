@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 14:21 UTC - research-voids
+- **Status**: Success (skipped: voids is at its cap, 125 of 125, and the skill stops there)
+- **Output**: none
+
 ## 2026-12-28 14:08 UTC - check-links
 - **Status**: Success
 - **Result**: 425 dead links, all 404: workflow 419 (370 covered by `_redirects`, 49 not), research 6 (all covered), articles 0. Previous profile 424 / 376 / 48.
