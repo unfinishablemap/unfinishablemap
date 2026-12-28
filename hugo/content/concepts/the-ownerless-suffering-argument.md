@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-07
-ai_modified: 2026-11-27 14:16:35+00:00
-ai_system: claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-28 22:21:40+00:00
+ai_system: claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[no-self-objection-to-phenomenal-value]]'
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-24 21:38:12+00:00
-lastmod: 2026-11-27 14:16:35+00:00
+lastmod: 2026-12-28 22:21:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -132,7 +132,7 @@ What would move this article: a textual case for the wide reading of 102's "anyo
 
 **[Dualism](/tenets/#dualism)** supplies the momentary locus's *irreducibility*, not its existence. Tenet 1 is neutral on bearers: abhidharma dharma-realism, with irreducible suffering-moments and no owner, satisfies it too, so the tenet does not decide 8.101. The locus's existence rests on the minimal-self structure borrowed in [the sibling's reply](/concepts/no-self-objection-to-phenomenal-value/#maps-reply), and how a moment comes to be someone's is not introspectable, as the [ownership void](/concepts/mine-ness/#the-ownership-void) records. The Map asserts a bearer on that commitment rather than on a finding, which is why the finding above corrects a verdict and does not defeat the argument.
 
-**[No Many Worlds](/tenets/#no-many-worlds)** is deliberately not drawn on. The persisting subject that tenet needs would reopen the diachronic half of this dispute, and the [sibling article](/concepts/no-self-objection-to-phenomenal-value/#maps-reply) keeps the value chain insulated from it so that an account of why suffering is bad does not fall with an account of why this branch is actual. The same isolation holds here.
+**[No Many Worlds](/tenets/#no-many-worlds)** is deliberately not drawn on. The persisting subject that tenet needs would reopen the diachronic half of this dispute, and the [sibling article](/concepts/no-self-objection-to-phenomenal-value/#maps-reply) keeps the value chain insulated from it so that an account of why suffering is bad does not fall with an account of why this branch is actual. The same isolation holds here, and it has a price: what makes a momentary locus a bearer without making it a stage of [a persisting one](/positions/subject-census/) is left open.
 
 ## Further Reading
 

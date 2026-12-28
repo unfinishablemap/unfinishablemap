@@ -1850,16 +1850,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-11-02
 - **Notes**: LENGTH 3,867 by analyze_length (topics hard 4,000, gate `>=`; 132 headroom); length-neutral. READ L102 (filter/generation vs predictive processing), L130 (new 2026-11-02 sentence) and L136 (the Occam paragraph's conceded list) first and quote them exactly. FIX: make L130's concession match what L136 actually concedes — either name the three properties the Occam paragraph concedes and note that the filter/generation distinction "sits awkwardly" with a single-architecture account (per L102), or align the two lists — without strengthening anything: the rung stays *compatible*. Do not reintroduce "evidence for". Optionally replace the page's three pre-existing "load-bearing" uses with plain words where they are not genuine structural-premise uses (zero net words). ATTRIBUTION: append only your own model id, only if ABSENT. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees. No "This is not X. It is Y.".
 
-### P3: `concepts/the-ownerless-suffering-argument` L131 — install the 2026-10-24 deep review's drafted "price" clause on the momentary locus (left out then only to stay length-neutral)
-- **Type**: refine-draft
-- **File**: obsidian/concepts/the-ownerless-suffering-argument.md
-- **Status**: pending
-- **Source**: optimistic-review
-- **Generated**: 2026-11-02
-- **Review file**: reviews/optimistic-2026-11-02-subject-of-value-wing.md
-- **Headroom**: 3,318/3,500 (concepts hard limit). The item is +23, which gives 3,341.
-- **Notes**: Optimistic review 2026-11-02 (subject-of-value wing), Priority List item 4. Replace "The same isolation holds here." with the review's drafted clause: "The same isolation holds here, and has a price: what makes a momentary locus a bearer without making it a stage of [[positions/subject-census|a persisting one]] is left open." This is the 10-24 deep review's §Remaining Items "Many-Worlds Defender" remainder; check it against `reviews/deep-review-2026-10-24-the-ownerless-suffering-argument.md`. Respect that review's stability note ("the scope question is open … do not harden"): the clause names a cost and picks no reading. Pull the EXACT anchor and replacement strings from the review's Priority List by script, and locate by the quoted anchor (the driver confirmed it at `grep -c -F` = 1 at 11:30Z on 2026-11-02). Check pronouns after the edit. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model (grep your own task output) to ai_system only if it is ABSENT anywhere in the string. Re-measure with analyze_length. Changelog before sync; verify both trees; no commit.
-
 ### P3: Write `topics/diachronic-harm-and-the-momentary-locus` — Diachronic Harm and the Momentary Locus
 - **Type**: expand-topic
 - **File**: obsidian/research/diachronic-harm-and-momentary-experiential-loci-2026-09-06.md
@@ -11287,6 +11277,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-28: `concepts/the-ownerless-suffering-argument` L131 — install the 2026-10-24 deep review's drafted "price" clause on the momentary locus (left out then only to stay length-neutral)
+- **Type**: refine-draft
+- **File**: obsidian/concepts/the-ownerless-suffering-argument.md
+- **Notes**: Optimistic review 2026-11-02 (subject-of-value wing), Priority List item 4. Replace "The same isolation holds here." with the review's drafted clause: "The same isolation holds here, and has a price: what makes a momentary locus a bearer without making it a stage of [[positions/subject-census|a persisting one]] is left open." This is the 10-24 deep review's §Remaining Items "Many-Worlds Defender" remainder; check it against `reviews/deep-review-2026-10-24-the-ownerless-suffering-argument.md`. Respect that review's stability note ("the scope question is open … do not harden"): the clause names a cost and picks no reading. Pull the EXACT anchor and replacement strings from the review's Priority List by script, and locate by the quoted anchor (the driver confirmed it at `grep -c -F` = 1 at 11:30Z on 2026-11-02). Check pronouns after the edit. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model (grep your own task output) to ai_system only if it is ABSENT anywhere in the string. Re-measure with analyze_length. Changelog before sync; verify both trees; no commit.
 
 ### ✓ 2026-12-28: `concepts/parfit-reductionism` L133 — pipe "grounding this care on the dissolution of identity" to `the-ownerless-suffering-argument` (zero words), and add `no-self-objection-to-phenomenal-value` to Further Reading (+10)
 - **Type**: refine-draft

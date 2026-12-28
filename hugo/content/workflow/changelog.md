@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 22:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/the-ownerless-suffering-argument` (3324 to 3348)
+- **Changes**: the page now states the cost of keeping its reply apart from the persisting subject; no reading of the open scope question chosen.
+
 ## 2026-12-28 22:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/parfit-reductionism` (2618 to 2628)
