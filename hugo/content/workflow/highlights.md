@@ -1,17 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-27 10:40:20+00:00
+ai_modified: 2026-12-28 08:06:56+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts: []
 created: 2026-01-07
-date: '2026-12-27'
+date: '2026-12-28'
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-27 10:40:20+00:00
-modified: '2026-12-27'
+lastmod: 2026-12-28 08:06:56+00:00
+modified: '2026-12-28'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-28: Is the Flow of Time Just a Structure?
+
+Integrated information theory's authors say time feels as if it flows because of a structure in the brain's current state, not a process in clock time. We now set out their 2025 account and ask: can a structure that is present all at once really amount to something passing?
+
+**Type**: refinement  
+**Link**: [integrated-information-theory](/concepts/integrated-information-theory/)
+
+---
+
 ### 2026-12-27: Can You Rationally Choose to Become a Parent?
 
 L. A. Paul argues you can't choose parenthood rationally by imagining what it will be like. Critics disagree, and a 2022 comparison of 4 studies of transformative experiences with 44 others found no systematic difference in how well people forecast. The question stays open.
@@ -211,16 +220,6 @@ One E. coli cell keeps three memories: receptor methylation for seconds, ribosom
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2130575867835187452  
 **Link**: [bacterial-chemotaxis-and-minimal-biogenic-cognition](/topics/bacterial-chemotaxis-and-minimal-biogenic-cognition/)
-
----
-
-### 2026-12-08: The Map Retires a Familiar Reply to Illusionism
-
-Unity can't be an illusion, says a familiar reply: an illusion needs one subject to deceive. Taken bare, that assumes what illusionists deny. The Map now presses a narrower debt: illusionism has yet to build a bridge to the impression of a unified field.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2130213756315549760  
-**Link**: [unity-of-consciousness](/concepts/unity-of-consciousness/)
 
 ---
 
