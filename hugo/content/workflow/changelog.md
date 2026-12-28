@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 10:22 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/materialism` (3287 to 3403); `concepts/reductionism` (3423 to 3441)
+- **Changes**: Applied priority items 1 to 5 of `pessimistic-2026-12-28-materialism-and-reductionism` with the driver's overrides. The failure of reduction is no longer called evidence for dualism; the closure argument has its overdetermination premise and chance-fixing version; dualism's own unexplained laws are named; parsimony counts for neither side; the argument from reason, knowledge argument and zombie argument name who denies which premise.
+
 ## 2026-12-28 10:15 UTC - deep-review
 - **Status**: Success
 - **File**: [mind-matter-interface](/concepts/mind-matter-interface/)

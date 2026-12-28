@@ -1,10 +1,10 @@
 ---
 title: "Materialism"
-description: "Why physicalism fails to explain consciousness. The explanatory gap, knowledge argument, and zombie conceivability reveal irreducible phenomenal properties."
+description: "Why the Map rejects physicalism about consciousness: the explanatory gap, the knowledge argument and zombies, how physicalists answer each, and what dualism still owes."
 created: 2026-01-14
-modified: 2026-12-25
+modified: 2026-12-28
 human_modified: null
-ai_modified: 2026-12-25T18:09:35+00:00
+ai_modified: 2026-12-28T10:22:05+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -32,7 +32,7 @@ related_articles:
   - "[[arguments/materialism-argument]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-10T19:37:59+00:00
@@ -86,12 +86,12 @@ Materialism's strongest support comes from the apparent causal closure of physic
 
 1. Every physical event that has a cause has a sufficient physical cause.
 2. Mental events cause physical events (we act on our decisions).
-3. Mental events are not over and above physical events (or there'd be overdetermination).
-4. Therefore, mental events are physical events.
+3. Physical effects are not systematically overdetermined by distinct mental and physical causes.
+4. Therefore, the mental causes of physical events are themselves physical.
 
 This argument underwrites the materialist consensus. If physics is complete—if you don't need to invoke non-physical causes to explain physical effects—then consciousness must be physical or causally irrelevant.
 
-The Map's response targets premise 1. The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet holds that physics is *not* complete at quantum indeterminacies. Consciousness can influence outcomes that physics leaves undetermined without violating physical law. Causal closure is true for determined events but false for indeterminate ones.
+The Map's response targets premise 1 and leaves premise 3 standing. The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet holds that physics is *not* complete at quantum indeterminacies. On indeterministic, single-outcome readings of quantum theory, an individual outcome has no sufficient physical cause, and the Map holds that consciousness can act there. A physicalist can restate closure so that physical causes fix only the *chances* of their effects ([[causal-closure]]). A selection that left those chances intact would not contradict this version, and what it would then add is an [[positions/quantum-interface#^mechanism-debt|unpaid debt]].
 
 ## Why Materialism Fails
 
@@ -105,21 +105,21 @@ Physical descriptions of brain states never explain *why* those states feel like
 
 ### The Knowledge Argument
 
-[[knowledge-argument|Mary's Room]]: Mary, a color scientist in a black-and-white room, knows every physical fact about color vision. Yet when she first sees red, she learns something new—what it's *like* to see red. If physical facts were all facts, she couldn't learn anything. But she does. So there are facts beyond physical facts.
+[[knowledge-argument|Mary's Room]]: Mary, a color scientist in a black-and-white room, knows every physical fact about color vision. Yet when she first sees red, she learns something new—what it's *like* to see red. If physical facts were all facts, she couldn't learn anything. The argument says that she does, and concludes that there are facts beyond physical facts.
 
-Physicalist responses—the ability hypothesis and the phenomenal concepts strategy (engaged under [The Materialist Response](#the-materialist-response) below)—face serious objections the Map judges unmet, though both remain actively defended. Jackson himself later rejected the argument due to epiphenomenalism worries—but this actually supports the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet: if consciousness were causally inert, Mary couldn't form beliefs about her new experiences. See [[knowledge-argument]] for detailed treatment.
+Physicalist responses—the ability hypothesis and the phenomenal concepts strategy (engaged under [The Materialist Response](#the-materialist-response) below)—face serious objections the Map judges unmet, though both remain actively defended. Jackson himself later rejected the argument, at first because he came to think that causally inert qualia could not be known. The Map takes that worry as a reason for [[tenets#^bidirectional-interaction|Bidirectional Interaction]], though not as a refutation of epiphenomenalism. See [[knowledge-argument]] for detailed treatment.
 
 ### The Conceivability Arguments
 
 We can conceive of [[philosophical-zombies]]—beings physically identical to us but without consciousness. If such beings are genuinely conceivable, they're metaphysically possible. And if possible, consciousness is not entailed by physical facts—materialism is false.
 
-Physicalists dispute conceivability or the conceivability-possibility link, but neither response has proven convincing. The burden is on materialists to show why physical duplicates must have identical experiences—and they haven't. See [[philosophical-zombies]] for detailed treatment.
+[[type-a-type-b-and-type-c-physicalism|Type-A physicalists]] deny that zombies are ideally conceivable; Type-B physicalists grant it and deny that possibility follows. The Map finds neither reply convincing, but both have many defenders, and whoever runs the argument owes a defence of the step to possibility. See [[philosophical-zombies]] for detailed treatment.
 
 ### The Self-Stultification Problem
 
-The [[argument-from-reason]]: if physicalism is true, it cannot be *rationally believed*. Rational inference requires tracking normative relationships—recognizing that conclusions *follow from* premises. But physical causation operates via efficient causes that make no reference to these norms.
+The [[argument-from-reason]] contends that if physicalism is true, it cannot be *rationally believed*. Rational inference requires tracking normative relationships—recognizing that conclusions *follow from* premises. But physical causation operates via efficient causes that make no reference to these norms.
 
-If your belief in physicalism is fully explained by nonrational causes (electrochemical processes), it wasn't formed *because* the evidence supports it. The belief might be true, but it wouldn't be rationally justified. The reliabilist response—that evolution made brains truth-tracking—presupposes normative concepts and faces Plantinga's objection that evolution selects for adaptive behavior, not true beliefs.
+If your belief in physicalism is fully explained by nonrational causes (electrochemical processes), it wasn't formed *because* the evidence supports it. The belief might be true, but it wouldn't be rationally justified. Non-reductive physicalists reject this step: following Davidson, they hold that one event can be both a neural cause and a reason, under different descriptions. The reliabilist response—that evolution made brains truth-tracking—presupposes normative concepts and faces Plantinga's objection that evolution selects for adaptive behavior, not true beliefs. The Map counts the argument as strong but not decisive.
 
 See [[argument-from-reason]] for the full development.
 
@@ -151,7 +151,7 @@ Problem: the Map doesn't claim to *explain* consciousness. The [[tenets#^dualism
 
 The interaction problem is genuine and serious. If consciousness is ontologically distinct from the physical, how does it causally engage with neural processes? Descartes located the interaction at the pineal gland, but no anatomical site resolves the conceptual difficulty: causal relations between categorically different relata lack any model or precedent in our experience. The Map's [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet proposes that consciousness biases otherwise undetermined quantum outcomes—but this specifies *where* interaction occurs, not *how* a non-physical entity exerts causal influence on physical systems. The "how" remains genuinely open.
 
-What the Map maintains is that the interaction problem and the hard problem are not symmetrical. The hard problem asks materialism to do something its own framework rules out: derive subjective experience from objective description. The interaction problem asks dualism to explain a causal relationship between two irreducible kinds—difficult, but not the same as explaining how one kind of thing secretly *is* another kind of thing. Causal relations between unlike relata are common (gravity acts between masses and spacetime geometry); what would count as a satisfactory mechanism for mental causation is unclear, but the request is intelligible. In contrast, no one has articulated what would even count as a materialist derivation of experience from non-experiential properties. The asymmetry is not that dualism escapes criticism, but that the two problems differ in kind.
+What the Map maintains is that the interaction problem and the hard problem are not symmetrical. The hard problem asks for a derivation of subjective experience from objective description. Type-A materialists deny that anything is left to derive; Type-B materialists hold an identity without a derivation, a primitive much as the dualist's psychophysical laws are. The interaction problem asks dualism to explain a causal relationship between two irreducible kinds—difficult, but not the same as explaining how one kind of thing secretly *is* another kind of thing. What would count as a satisfactory mechanism for mental causation is unclear, but the request is intelligible. In contrast, no one has articulated what would even count as a materialist derivation of experience from non-experiential properties. The asymmetry is not that dualism escapes criticism, but that the two problems differ in kind.
 
 ### "Phenomenal Concepts"
 
@@ -177,7 +177,7 @@ Materialism is the Map's primary opponent. Understanding its failure motivates t
 
 **Bidirectional Interaction** is needed because rejecting materialism could lead to [[concepts/epiphenomenalism]]—accepting consciousness is non-physical but denying it does anything. The Map rejects this move as a tenet-level commitment: it holds that consciousness causally influences physical outcomes, and takes our ability to discuss experience as evidence against the alternative and its deepest difficulty, though not its refutation ([[tenets#^tenet-3-epiphenomenalism|Tenet 3's standing]]).
 
-**Minimal Quantum Interaction** responds to the causal closure argument. If physics were complete, there'd be no room for mental causation. But physics is not complete at quantum indeterminacies. The Map holds that consciousness acts there, biasing otherwise undetermined outcomes.
+**Minimal Quantum Interaction** responds to the causal closure argument. If physics were complete, there'd be no room for mental causation. The Map holds that physics is not complete at quantum indeterminacies and that consciousness acts there, biasing otherwise undetermined outcomes.
 
 **Occam's Razor Has Limits** explains why materialism's apparent simplicity is misleading. [[parsimony-epistemology|Parsimony epistemology]] shows that "simplicity" fragments into competing dimensions—ontological, syntactic, and explanatory—that yield contradictory verdicts.
 
