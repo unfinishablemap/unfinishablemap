@@ -5,6 +5,14 @@ ai_modified: 2026-12-27T22:53:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 02:26 UTC - check-tenets
+- **Status**: Success
+- **Scope**: 64 pages changed since 824a670c85 (7 read in full, 57 by diff, lead and Relation section); pattern sweep of the rest
+- **Errors**: 0
+- **Warnings**: 14 (6 priority, 8 secondary)
+- **Previous check (2026-12-26)**: 4 of 4 priority items fixed; 10 secondary warnings live and owned by one open sweep
+- **Output**: `reviews/tenet-check-2026-12-28.md`
+
 ## 2026-12-28 01:51 UTC - refine-draft
 - **Status**: Success
 - **File**: [[concepts/direction-of-fit]]
