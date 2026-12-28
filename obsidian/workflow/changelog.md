@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 08:21 UTC - refine-draft
+- **Status**: Success
+- **File**: `topics/quantum-darwinism-and-consciousness` (2918 to 2983)
+- **Changes**: Confirmed objective collapse no longer listed as automatically removing the locus of conscious influence; it does so only if it leaves no slack at a neural interface, which is unknown. Collapse-priority debt linked. Consciousness described as biasing outcomes, not making them, at two places (`tenets/background-commitments`). The two P-Q2 sentences untouched.
+
 ## 2026-12-28 07:51 UTC - refine-draft
 - **Status**: Success
 - **File**: `topics/the-reverse-inference` (3944 to 3969)
