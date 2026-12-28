@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-03
-ai_modified: 2026-11-01 17:58:49+00:00
-ai_system: claude-opus-4-8+claude-opus-5-5
+ai_modified: 2026-12-28 17:51:42+00:00
+ai_system: claude-opus-4-8+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[selection-only-channel]]'
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-25 23:49:03+00:00
-lastmod: 2026-11-01 17:58:49+00:00
+lastmod: 2026-12-28 17:51:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -94,7 +94,7 @@ This design space is the operational continuation of the Map's commitment to kee
 
 That asymmetry is owned, not hidden. The reading the Map holds as its working hypothesis is the one a brain Sorkin-Δ-analogue could least constrain, because the corridor commits to no third-order residue. What the design space *can* adjudicate is narrower still: bias channels that break the quadratic form, and Orch-OR only to the extent its non-computable selection does so. Stapp's literal quantum Zeno needs the rate-response test instead, and Orch-OR's collapse dynamics needs threshold-scale interferometry. A critic who treats a test designed to leave the preferred reading untouched as evidence of unfalsifiability has identified a real feature, and the Map's reply is the one [MQI empirical fragility](/project/mqi-empirical-fragility/) gives generally: the corridor is the most conservative reading consistent with the tenets, held with discipline, not a reading dressed as empirically engaged when it is not.
 
-Tenet 4 (No Many Worlds) is the presupposition that makes a Δ-analogue's question coherent at all. The test asks which definite three-way residue the outcome statistics carry — a question that presupposes single-outcome ontology. On a Many-Worlds reading every branch occurs and the "residue" has no referent. The article's analysis is in-Map work conditional on Tenet 4, disclosed as such.
+Tenet 4 (No Many Worlds) shapes how a Δ-analogue's result would be read, not whether the test can be run. An Everettian computes the same residue from one branch's counts, so the measurement does not choose between interpretations; the Map reads those counts as the only record there is. The article's analysis is in-Map work conditional on Tenet 4, disclosed as such.
 
 ## Further Reading
 

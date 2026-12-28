@@ -5,6 +5,12 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 17:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: `topics/sorkin-delta-brain-internal-analogues` (2689 to 2691)
+- **Changes**: Tenet 4 paragraph no longer says a Many-Worlds reading leaves the residue without a referent; it now matches `concepts/sorkin-higher-order-interference` (an Everettian gets the same counts from one branch).
+- **Also**: `topics/brain-internal-born-rule-testing` (3992 to 3997), same correction: many-worlds removes the referent of "selection event", not the experiments.
+
 ## 2026-12-28 17:27 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/baseline-cognition]]

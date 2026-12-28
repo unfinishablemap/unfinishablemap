@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-14
-ai_modified: 2026-11-13 23:12:23+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-28 17:52:13+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[selection-only-channel]]'
@@ -30,7 +30,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 15:03:20+00:00
-lastmod: 2026-11-13 23:12:23+00:00
+lastmod: 2026-12-28 17:52:13+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -156,7 +156,7 @@ Three tenets bear especially on the present article:
 
 **Tenet 3 (Bidirectional Interaction)** is the commitment the experimental programme catalogued above tests. Without a programme of this kind, Tenet 3 would be a metaphysical commitment immune to empirical challenge. The Map elsewhere registers that bidirectional interaction is a *commitment supported by self-stultification and indirect evidence* rather than a directly tested datum (see [the tenet body](/tenets/) and [the agency void](/voids/agency-void/) on first-person verification of causal power). The present article's experimental design space is the path by which the commitment could be directly tested. The Map should not pretend the path is shorter than it is — first-generation instruments, contested observables, and no settled brain-internal Born-rule observable in the published literature.
 
-**Tenet 4 (No Many Worlds)** is the framework presupposition that makes the article's question coherent. The corridor speaks throughout of "selection between alternatives" and "which definite outcome emerges" — phrasings that presuppose single-outcome ontology. On a Many-Worlds reading, every Born-distributed outcome occurs in some branch, the corridor's "selection event" has no referent, and the entire experimental programme catalogued above frames a question MWI dissolves rather than answers. The disagreement here is foundational rather than empirical. The article's analysis is therefore in-Map work conditional on Tenet 4, openly disclosed as such rather than dressed as framework-neutral analysis. An MWI reader will reject the article's framing at the start, and the article's reply is the [tenet body](/tenets/)'s indexical objection to branching (not a parsimony case: [Tenet 5](/tenets/#occams-limits)) — not a within-MWI refutation, which is not available because the framework boundary is exactly where the disagreement lives.
+**Tenet 4 (No Many Worlds)** is the framework presupposition behind the article's reading of these tests. The corridor speaks throughout of "selection between alternatives" and "which definite outcome emerges" — phrasings that presuppose single-outcome ontology. On a Many-Worlds reading, every Born-distributed outcome occurs in some branch, and the corridor's "selection event" has no referent. The tests themselves survive: an Everettian can run them and gets the same counts from one branch's record. The disagreement here is foundational rather than empirical. The article's analysis is therefore in-Map work conditional on Tenet 4, openly disclosed as such rather than dressed as framework-neutral analysis. An MWI reader will reject the article's framing at the start, and the article's reply is the [tenet body](/tenets/)'s indexical objection to branching (not a parsimony case: [Tenet 5](/tenets/#occams-limits)) — not a within-MWI refutation, which is not available because the framework boundary is exactly where the disagreement lives.
 
 **Tenet 5 (Occam's Razor Has Limits)** anchors the parsimony response. A common objection to the corridor is that postulating consciousness-physics interaction multiplies entities when standard quantum mechanics is empirically adequate. The Map's response: standard quantum mechanics is untested at the brain-internal regime — that is the gap this article catalogues. Extrapolating from photon-regime success to brain-regime adequacy is itself a parsimony move, and Tenet 5 ([parsimony epistemology](/concepts/parsimony-epistemology/)) constrains such moves because simplicity is an unreliable truth-tracker under incomplete knowledge.
 
