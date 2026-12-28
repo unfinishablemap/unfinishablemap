@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 13:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: `topics/phenomenology-of-recursive-self-awareness` (3211 to 3211)
+- **Changes**: Agreement among contemplative traditions now counts as one observation ([P-M2](/positions/methodology-and-calibration/#p-m2)) instead of evidence that self-awareness is structural; List (2023) added to the references (Crossref checked); one repeated sentence cut; links to `witnessing-void` and `self-transcendence-void`.
+
 ## 2026-12-28 12:06 UTC - positions-evolve
 - **Status**: Success
 - **Files**: `positions/quantum-interface` (5997 to 5995; still over its 2,500 limit)
