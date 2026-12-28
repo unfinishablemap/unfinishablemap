@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-11-04 14:08:35+00:00
-ai_system: claude-opus-4-7+claude-opus-5-5
+ai_modified: 2026-12-28 20:52:08+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[retrocausality]]'
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-11 08:23:30+00:00
-lastmod: 2026-11-04 14:08:35+00:00
+lastmod: 2026-12-28 20:52:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -155,7 +155,7 @@ Retrocausality doesn't imply changing established facts. The transaction determi
 
 Time-symmetric interpretations make the same predictions as standard interpretations for currently feasible experiments. This is why interpretation debates persist—empirical distinction remains elusive. But indistinguishability cuts both ways: time-symmetric interpretations cannot be empirically refuted either.
 
-Wheeler's delayed-choice experiments provide indirect support. Measurement choices made *after* a particle passes through a double-slit determine whether it "behaved" as wave or particle *earlier*. Vedovato et al. (2017) extended this to satellite distances over thousands of kilometres. The results are interpretable without retrocausality, but they're also precisely what retrocausal interpretations predict.
+Wheeler's delayed-choice experiments are consistent with this picture but do not favour it. The choice between a wave-type and a particle-type measurement is made while the photon is already in flight, and the statistics still match the measurement chosen. That the later choice *determines* how the photon behaved earlier is the retrocausal reading of this result. Vedovato et al. (2017) extended the test to satellite distances over thousands of kilometres and confirmed the standard quantum predictions, which retrocausal and other interpretations share.
 
 ### "Decoherence Eliminates Quantum Effects"
 

@@ -4,7 +4,7 @@ description: "How quantum wave functions collapsed before conscious observers ex
 created: 2026-01-16
 modified: 2026-12-25
 human_modified: null
-ai_modified: 2026-12-25T17:51:49+00:00
+ai_modified: 2026-12-28T20:52:08+00:00
 draft: false
 coalesced_from:
   - "/topics/collapse-before-minds/"
@@ -31,7 +31,7 @@ related_articles:
   - "[[what-consciousness-tells-us-about-physics]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-16
 last_curated: null
 last_deep_review: 2026-07-26T03:09:01+00:00
@@ -67,7 +67,7 @@ Wigner himself abandoned his view in the 1970s-80s.
 
 John Archibald Wheeler proposed the most radical solution: the universe *did* remain indeterminate until observers evolved, and those observers retroactively collapsed the entire cosmic history. His "participatory anthropic principle" describes a "self-excited circuit" where "beginning with the big bang, the universe expands and cools. After eons of dynamic development, it gives rise to observership. Acts of observer-participancy—via the mechanism of the delayed-choice experiment—in turn give tangible 'reality' to the universe not only now but back to the beginning."
 
-Delayed-choice experiments confirm that measurement choices made *after* a photon's path determine its earlier behavior. Wheeler extended this cosmologically: the universe exists as a quantum superposition of possible histories, with acts of registration selecting which history becomes actual—not moment by moment, but across the entire temporal span.
+On one reading of delayed-choice experiments, a later measurement settles a photon's earlier behavior. Wheeler extended this cosmologically: the universe exists as a quantum superposition of possible histories, with acts of registration selecting which history becomes actual—not moment by moment, but across the entire temporal span.
 
 It resonates with the Map's [[retrocausality]] framework but extends further, and parts company with Wheeler over what does the selecting. He ruled out the mental reading directly: "'Consciousness' has nothing whatsoever to do with the quantum process. We are dealing with an event that makes itself known by an irreversible act of amplification … an act of registration" (Wheeler 1983). His remark that in the participatory universe "ordinary matter and radiation play the dominant roles" belongs to that denial rather than to any later retreat from a consciousness-collapse view he never held. Reading his acts of registration as *conscious* observation is the Map's move. See [[wheelers-participatory-universe-and-it-from-bit]] for full treatment, including how Dembski's informational realism avoids the self-excited circuit's circularity. The participatory universe remains philosophically coherent but highly speculative.
 

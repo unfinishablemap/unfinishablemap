@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 20:52 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/time-symmetric-physics` (2363 to 2393), `concepts/prebiotic-collapse` (3611 to 3610), `topics/stochastic-emergence-as-quantum-interface-evidence` (3248 to 3256), `concepts/retrocausality` (3439 to 3442)
+- **Changes**: delayed-choice results no longer said to show that a later choice determines earlier behaviour; that is the retrocausal reading. Maudlin's objection dated to its 1994 first edition.
+
 ## 2026-12-28 20:36 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/phenomenal-transparency-opacity-spectrum` (3042 to 3052)

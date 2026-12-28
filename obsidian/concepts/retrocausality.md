@@ -4,7 +4,7 @@ description: "Backward causation in time-symmetric quantum mechanics. On retroca
 created: 2026-01-07
 modified: 2026-11-25
 human_modified: null
-ai_modified: 2026-11-25T00:20:00+00:00
+ai_modified: 2026-12-28T20:52:08+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -31,7 +31,7 @@ related_articles:
   - "[[presentiment-and-retrocausality]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-07
 last_curated: null
 last_deep_review: 2026-07-15T09:01:21+00:00
@@ -59,7 +59,7 @@ Retrocausality has serious proponents in physics, and a formal motivation in tim
 
 **The transactional interpretation**: [[transactional-interpretation-of-quantum-mechanics|Cramer's interpretation]] (1986) makes retrocausality explicit. Quantum events involve offer waves propagating forward, confirmation waves propagating backward, and an atemporal "handshake" that creates the transaction. The wave function is physically real; collapse occurs along the entire transaction simultaneously.
 
-Tim Maudlin (2011) mounted the most influential challenge. His "contingent absorber" thought experiment places an absorber whose position depends on whether a particle has already been detected elsewhere. The confirmation wave from the contingent absorber presupposes the outcome it is supposed to help determine, creating a causal loop in which the probabilities become either inconsistent or undefined. This is a genuine problem for Cramer's original formulation.
+Tim Maudlin (1994; 3rd ed. 2011) mounted the most influential challenge. His "contingent absorber" thought experiment places an absorber whose position depends on whether a particle has already been detected elsewhere. The confirmation wave from the contingent absorber presupposes the outcome it is supposed to help determine, creating a causal loop in which the probabilities become either inconsistent or undefined. This is a genuine problem for Cramer's original formulation.
 
 Ruth Kastner's possibilist transactional interpretation (PTI) responds by relocating offer and confirmation waves to a pre-spacetime realm of possibilities rather than actual spacetime (Kastner 2012). On PTI, the contingent absorber setup cannot be constructed as described—macroscopic absorber positions are already determined by prior transactions. Kastner (2016) further argues that extending TI to the relativistic domain eliminates the Maudlin challenge entirely, since composite systems like atoms cannot serve as the slow-moving quantum objects Maudlin's setup requires. Peter Lewis (2013) contested the adequacy of these responses; Kastner (2014) replied. The debate has reached a stable impasse rather than resolution—typical of quantum interpretation disputes, where empirical tests cannot currently distinguish the candidates.
 

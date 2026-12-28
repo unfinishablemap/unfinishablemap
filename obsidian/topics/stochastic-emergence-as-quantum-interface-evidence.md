@@ -4,7 +4,7 @@ description: "A 2025 study found genetically identical mice show anaesthetic-eme
 created: 2026-05-27
 modified: 2026-05-27
 human_modified:
-ai_modified: 2026-06-16T00:00:00+00:00
+ai_modified: 2026-12-28T20:52:08+00:00
 last_deep_review: 2026-07-16T19:17:28+00:00
 draft: false
 topics:
@@ -29,7 +29,7 @@ related_articles:
   - "[[falsification-roadmap-for-the-interface-model]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7
+ai_system: claude-opus-4-7+claude-opus-5-6
 ai_generated_date: 2026-05-27
 last_curated:
 ---
@@ -96,9 +96,9 @@ Stone et al. is one item in a small set of considerations the Map collects on ou
 
 **The Tegmark-Hameroff decoherence debate.** Whether quantum-sensitive substrates survive long enough in warm wet neural tissue to matter is contested. Tegmark (2000, *Physical Review E* 61:4194–4206) calculated decoherence timescales of roughly 10⁻¹³ to 10⁻²⁰ seconds for neural superpositions — far too short to be functionally relevant — concluding the brain's cognitive degrees of freedom are effectively classical. Hagan, Hameroff, and Tuszyński (2002) disputed his parameter choices and obtained microtubule-interior estimates around 10⁻⁵ to 10⁻⁴ seconds, but this counter-calculation remains unreplicated and contested (see [[quantum-biology-and-neural-consciousness]]). If Tegmark is right that the relevant substrates decohere too fast, the interface-indeterministic reading loses its physical substrate and the classical reading is left as the only tenable one. The dispute is unresolved, and the Map does not get to treat its open status as support.
 
-**Delayed-choice and the timing of outcome fixation.** Vedovato et al. (2017, *Science Advances*, "Extending Wheeler's delayed-choice experiment to space") confirmed wave-particle duality at low-Earth-orbit distances, showing the measurement context determines which complementary behaviour manifests even when the choice is made after the photon is in flight. This is a clean confirmation that quantum-outcome fixation is not pinned to a naive prior moment — relevant to the conceptual coherence of an interface that selects outcomes at the moment of measurement. It is a physics result about photons, constraining how one may *think* about outcome timing without adding neural evidence.
+**Delayed-choice and the timing of outcome fixation.** Vedovato et al. (2017, *Science Advances*, "Extending Wheeler's delayed-choice experiment to space") confirmed wave-particle duality at low-Earth-orbit distances, showing the measurement context determines which complementary behaviour manifests even when the choice is made after the photon is in flight. The photon cannot have settled its behaviour in advance to suit the apparatus; when the outcome is fixed is left to interpretation. That is relevant to the conceptual coherence of an interface that selects outcomes at the moment of measurement. It is a physics result about photons, constraining how one may *think* about outcome timing without adding neural evidence.
 
-The integration honours the discipline by keeping the registers separate. The Born-rule results characterise the formal space; the decoherence debate governs whether the physical substrate exists; the delayed-choice work fixes the conceptual structure of outcome timing; and the Stone et al. finding supplies a neural-scale variability the interface reading can interpret but cannot claim as discriminating support. None is positive evidence that the interface reading is correct. Together they show the reading is coherent and physically conceivable — the live-hypothesis verdict, not an upgrade to it. The emergence-not-the-reverse-of-induction structure the Stone et al. finding exhibits is also one member of the [[direction-of-interface-change|family of direction-of-interface-change signatures]] the Map collects across the disruption cluster, where the *direction* of change rather than the substrate state is the load-bearing variable — and where, per that family's own discipline, the members are four views of one architecture, credited once, not four independent confirmations.
+The integration honours the discipline by keeping the registers separate. The Born-rule results characterise the formal space; the decoherence debate governs whether the physical substrate exists; the delayed-choice work limits what can be assumed about outcome timing; and the Stone et al. finding supplies a neural-scale variability the interface reading can interpret but cannot claim as discriminating support. None is positive evidence that the interface reading is correct. Together they show the reading is coherent and physically conceivable — the live-hypothesis verdict, not an upgrade to it. The emergence-not-the-reverse-of-induction structure the Stone et al. finding exhibits is also one member of the [[direction-of-interface-change|family of direction-of-interface-change signatures]] the Map collects across the disruption cluster, where the *direction* of change rather than the substrate state is the load-bearing variable — and where, per that family's own discipline, the members are four views of one architecture, credited once, not four independent confirmations.
 
 ## What This Finding Cannot Do
 
