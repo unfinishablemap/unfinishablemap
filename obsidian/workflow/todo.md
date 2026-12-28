@@ -1841,14 +1841,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: The 23:52Z pass applied P-MS1's leverage sentence net-zero by compressing the entry's Calibration history date list into a range, and wrote NO dated note, because the sidecar is itself over the limit. Every later P-MS edit hits the same wall. Precedent: value-in-selection already split its P-VS2 history into its own sidecar file. The fork did not split anything unilaterally. Headroom elsewhere for reference: subject-census sidecar 271 words, value-in-selection sidecar 73.
   **ADDENDUM 2026-11-08 (20:09ZZ, driver).** Second P-MS edit made without the dated note: the 2026-11-08 ~20:06Z positions-evolve on P-MS2 (todo task from the 10-21 deep review) dropped "DeGrazia's sliding scale (2008)" from the rivals of record (DeGrazia 2008 leaves degrees open, p. 195; 2012 inclines to drop levels), leaving Kagan 2019 and McMahan 2008; `Last reviewed` set to 2026-11-08; register 2,821 -> 2,815, still 315 over the 2,500 hard limit; the topic page lead (L37) moved with it. Bands unchanged (P-MS2 low, P-MS1 moderate). When the split is decided, the two withheld notes to backfill are: P-MS1 2026-10-31 (leverage sentence, net-zero) and P-MS2 2026-11-08 (rival of record, this edit).
 
-### P3: Audit whether P-AC1's "Would shift if" and "falls with it" wording overstate the verdict's fragility on VERIFIED hardware, given the 2026-11-02 finding that the deterministic-spec exclusion follows from verification + Tenet 3 alone
-- **Type**: positions-evolve
-- **File**: obsidian/positions/ai-consciousness-scope.md
-- **Status**: pending
-- **Source**: research-topic 2026-11-02 (`research/iit-no-go-and-the-map-on-recurrent-neuromorphic-hardware-2026-10-15`, possible follow-up flagged, not minted by the fork)
-- **Generated**: 2026-11-02
-- **Notes**: AUDIT first. The note finds that on deterministic specs the Map's non-candidacy verdict follows from the verification identities plus Tenet 3's functional-trajectory requirement, at any level an influence acts, so it does not depend on a quantum substrate; Tenet 2 bears only on stochastic specs, where it weakens the exclusion. READ P-AC1's Calibration line, "Would shift if" clause and any "falls with it" wording (re-grep); decide whether they present the verdict as more fragile than this, or conflate the deterministic and stochastic cases. If so, scope the clause (deterministic vs stochastic specs) length-NEUTRAL — the file is OVER positions hard 2,500 (~3,047 on 2026-11-01): net-negative or zero; the dated note goes to `positions/ai-consciousness-scope-calibration-history.md` (exists). If not, REPORT and change nothing. NO BAND MOVES. ATTRIBUTION: append only your own model id, only if ABSENT. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees.
-
 ### P3: `topics/perceptual-failure-and-the-interface` L130 now says "as the Occam paragraph below concedes, one neural architecture would produce all four", but its four (bandwidth limitation, priority preservation, compensatory generation, filter/generation) are not the Occam paragraph's four (graded loss, priority preservation, compensatory generation, anaesthesia dissociation); L102 says the filter cases "sit awkwardly" with predictive processing — an over-concession
 - **Type**: refine-draft
 - **File**: obsidian/topics/perceptual-failure-and-the-interface.md
@@ -11410,6 +11402,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-28: Audit whether P-AC1's "Would shift if" and "falls with it" wording overstate the verdict's fragility on VERIFIED hardware, given the 2026-11-02 finding that the deterministic-spec exclusion follows from verification + Tenet 3 alone
+- **Type**: positions-evolve
+- **File**: obsidian/positions/ai-consciousness-scope.md
+- **Notes**: AUDIT first. The note finds that on deterministic specs the Map's non-candidacy verdict follows from the verification identities plus Tenet 3's functional-trajectory requirement, at any level an influence acts, so it does not depend on a quantum substrate; Tenet 2 bears only on stochastic specs, where it weakens the exclusion. READ P-AC1's Calibration line, "Would shift if" clause and any "falls with it" wording (re-grep); decide whether they present the verdict as more fragile than this, or conflate the deterministic and stochastic cases. If so, scope the clause (deterministic vs stochastic specs) length-NEUTRAL — the file is OVER positions hard 2,500 (~3,047 on 2026-11-01): net-negative or zero; the dated note goes to `positions/ai-consciousness-scope-calibration-history.md` (exists). If not, REPORT and change nothing. NO BAND MOVES. ATTRIBUTION: append only your own model id, only if ABSENT. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees.
 
 ### ✓ 2026-12-28: `concepts/blindsight` L78 "This interpretation supports property dualism." and L143 "Blindsight provides strong evidence for property dualism." outrun the page's own L177 ("compatible with the Map's reading, not evidence against reductive physicalism"): tenet check 163 W1
 - **Type**: refine-draft

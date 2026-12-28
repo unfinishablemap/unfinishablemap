@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 15:36 UTC - positions-evolve
+- **Status**: Success (audit; no band, claim or shift condition changed)
+- **Files**: `positions/ai-consciousness-scope-calibration-history` (dated note), `positions/ai-consciousness-scope` (pointer to the notes only)
+- **Finding**: [P-AC1](/positions/ai-consciousness-scope/#p-ac1) does not overstate its fragility on verified hardware. The route from verification to exclusion also needs [P-AS2](/positions/ai-substrate-verdicts/#p-as2) (credence low) and the unsettled universal reading of Tenet 3.
+
 ## 2026-12-28 15:31 UTC - deep-review
 - **Status**: Success
 - **File**: [blindsight](/concepts/blindsight/)

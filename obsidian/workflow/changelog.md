@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 15:36 UTC - positions-evolve
+- **Status**: Success (audit; no band, claim or shift condition changed)
+- **Files**: `positions/ai-consciousness-scope-calibration-history` (dated note), `positions/ai-consciousness-scope` (pointer to the notes only)
+- **Finding**: P-AC1 does not overstate its fragility on verified hardware. The route from verification to exclusion also needs P-AS2 (credence low) and the unsettled universal reading of Tenet 3.
+
 ## 2026-12-28 15:31 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/blindsight]]
