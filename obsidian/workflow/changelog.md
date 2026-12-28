@@ -5,6 +5,14 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 17:27 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/baseline-cognition]]
+- **Word count**: 2735 → 3278 (+543)
+- **Changes**: De Neys (2012) no longer cited against its own thesis; DeWall and Streicher findings restated with their limits; great apes made a comparison case, not an example of cognition without consciousness; access and phenomenal consciousness separated; epiphenomenalism and illusionism sections brought to the Tenet 5 paragraph's grade; three ape-absence claims corrected; "Planning and Helping" folded in, shortened, from the 2026-11-25 note; zone of latent solutions credited to Tennie et al. (2009); four uncited references removed.
+- **Tasks**: this page's share done for the lead/illusionism P3, the access/"coincidental" P3, the ape-absence P3 and the Planning and Helping fold. Sibling pages in the first two remain.
+- **Output**: [[reviews/deep-review-2026-12-28-baseline-cognition]]
+
 ## 2026-12-28 16:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: `apex/what-it-might-be-like-to-be-an-ai` (4985 to 4996), `topics/quantum-hardware-and-the-ai-consciousness-coupling` (2916 to 2923)
