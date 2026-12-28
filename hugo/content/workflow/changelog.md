@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 16:27 UTC - refine-draft
+- **Status**: Success (driver, applying `reviews/pessimistic-2026-12-28b-prose-installed-today`)
+- **Files**: `topics/dynamical-relevance-and-the-verification-boundary`, `positions/ai-consciousness-scope-calibration-history`, `concepts/blindsight`, `topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination`, `concepts/quantum-interpretations`
+- **Changes**: all five priority items and five minor ones. Left: `quantum-interpretations` L167 (which result would trouble the Map), [P-AC1](/positions/ai-consciousness-scope/#p-ac1)'s gloss on Tenet 3 (borders on an open operator decision), `cognitive-phenomenology` L111.
+
+## 2026-12-28 16:26 UTC - pessimistic-review
+- **Status**: Success (report only; no article, position or task edited)
+- **Content reviewed**: prose installed on 2026-12-28 in seven pages, including `topics/dynamical-relevance-and-the-verification-boundary`, `concepts/blindsight` and the [P-AC1](/positions/ai-consciousness-scope/#p-ac1) audit note
+- **Findings**: 5 priority items. A table row overstates Kleiner and Ludwig on stochastic hardware; the [P-AC1](/positions/ai-consciousness-scope/#p-ac1) audit note understates Tenet 3, though its conclusion stands; the propagation criterion is credited with covering non-quantum mechanisms; blindsight omits Phillips's reply on detection; the dual-domain page contradicts its own new paragraph.
+- **Output**: [pessimistic-2026-12-28b-prose-installed-today](/reviews/pessimistic-2026-12-28b-prose-installed-today/)
+
 ## 2026-12-28 15:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/quantum-interpretations` (from 3120 words); `non-temporal-consciousness` (one sentence, same fix)

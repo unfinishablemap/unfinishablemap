@@ -2,9 +2,9 @@
 title: "Blindsight"
 description: "Blindsight patients discriminate stimuli they report not seeing. Whether that is vision without experience or degraded, unacknowledged experience is disputed."
 created: 2026-01-23
-modified: 2026-10-22
+modified: 2026-12-28
 human_modified:
-ai_modified: 2026-12-28T15:30:49+00:00
+ai_modified: 2026-12-28T16:27:40+00:00
 last_deep_review: 2026-12-28T15:30:49+00:00
 draft: false
 topics:
@@ -62,11 +62,11 @@ The Map reads blindsight as a candidate ascending-channel case for the [[disconn
 Key findings:
 
 - **Forced-choice success**: GY, the most studied patient, showed "an excellent capacity to discriminate motion direction and orientation in the absence of acknowledged perceptual awareness" (Weiskrantz et al., 1995).
-- **Weaker detection**: For static stimuli, GY was more sensitive when choosing which of two intervals held the stimulus than when answering yes or no, even on measures that correct for response bias (Azzopardi & Cowey, 1997). Detection was impaired, not absent.
+- **Weaker detection**: For static stimuli, GY was more sensitive when choosing which of two intervals held the stimulus than when answering yes or no, even on measures that correct for response bias (Azzopardi & Cowey, 1997). Phillips (2021) attributes the gap to an unstable yes/no criterion, which those measures do not correct for, and Michel and Lau (2021) dispute this. It did not appear for moving stimuli. Detection was not absent on either account.
 - **Awareness and confidence**: With performance matched across the two fields, GY reported awareness on 43% of trials in the sighted field and 3% in the blind field. GY bet high equally often in both, but the bets tracked accuracy less well in the blind field (Persaud et al., 2011, as reported by Michel & Lau, 2021).
 - **Emotional expressions**: GY could also recognise facial expressions in the blind field, which the authors link to a possible route through the superior colliculus and pulvinar (de Gelder et al., 1999).
 - **Two modes**: One person can discriminate with no acknowledged awareness (Type 1) or with "a contentless kind of awareness, a feeling of something happening, albeit not normal seeing" (Type 2; description from Weiskrantz et al., 1995).
-- **Monkeys**: Animals that detected stimuli in the lesioned field very well classed them as blanks once half the trials were blank (Cowey & Stoerig, 1995). That parallels a patient's denial. It cannot show whether the animals had some faint experience.
+- **Monkeys**: Animals that detected stimuli in the lesioned field very well classed them as blanks once half the trials were blank (Cowey & Stoerig, 1995). The authors concluded that this is blindsight "rather than degraded real vision"; a classification response cannot by itself exclude faint experience.
 
 Processing is reduced too. Contrast sensitivity falls by two orders of magnitude and form perception is largely lost (Phillips, 2021), so blindsight is far from normal vision with only the experience removed. [[lucid-dreaming-and-dualist-rendering|Lucid dreaming]] offers a converse case: multisensory experience without corresponding sensory input. This cross-literature contrast, short of a formal [[logic-of-dissociation-inference|double dissociation]], fits the view that phenomenal rendering is distinct from input-driven processing, a separation physicalist theories also predict.
 
@@ -84,7 +84,7 @@ This interpretation fits property dualism without establishing it. If functional
 
 Phillips (2021) argues that blindsight is "severely and qualitatively degraded but nonetheless conscious vision, unacknowledged due to conservative response biases". Reports do shift with the question asked. Patient GR denied seeing most blind-field stimuli on a yes/no measure, but on a four-point scale GR's accuracy rose with reported clarity, as it did in the intact field (Overgaard et al., 2008).
 
-Michel and Lau (2021) grant some awareness for some stimuli but find it elsewhere "clearly impaired relative to the corresponding visual sensitivity". Vague awareness, they argue, cannot explain feature-specific success, and a general conservative bias cannot explain GY's 43% against 3%. Phillips's rejoinder rejects both arguments. A 2026 case study found above-chance orientation discrimination on trials rated as involving no visual experience (Sanchez-Lopez et al., 2026), and Lau and Nakamura (2026), discussing new monkey evidence, still call for tests that match yes/no against forced-choice sensitivity. The dispute is open.
+Michel and Lau (2021) grant some awareness for some stimuli but find it elsewhere "clearly impaired relative to the corresponding visual sensitivity". Vague awareness, they argue, cannot explain feature-specific success, and a general conservative bias cannot explain GY's 43% against 3%. Phillips's rejoinder rejects both arguments. A 2026 case study found above-chance orientation discrimination on trials rated as involving no visual experience (Sanchez-Lopez et al., 2026), and Lau and Nakamura (2026), who treat blindsight as a genuine dissociation, want matched yes/no and forced-choice tests before accepting it in newly lesioned monkeys. The dispute is open.
 
 Healthy observers have not settled it. Lau and Passingham (2006) matched accuracy across two masking conditions and found different rates of "seen" reports, which they called "relative blindsight". A replication abolished the effect with bias-free measures and attributed it to response bias (Balsdon & Azzopardi, 2015).
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-18
-ai_modified: 2026-12-28 14:36:48+00:00
+ai_modified: 2026-12-28 16:27:40+00:00
 ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -14,14 +14,14 @@ concepts:
 - '[[explanatory-gap]]'
 created: 2026-03-18
 date: &id001 2026-12-28
-description: Proprioception and spatial imagination each require contributions from
-  both physical mechanisms and non-physical consciousness—extending the dual-domain
+description: Proprioception and spatial imagination each show a gap between mechanism
+  and felt experience that the Map reads as dual-domain—extending the dual-domain
   pattern beyond memory.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-25 00:52:11+00:00
-lastmod: 2026-12-28 14:36:48+00:00
+lastmod: 2026-12-28 16:27:40+00:00
 modified: *id001
 related_articles:
 - '[[capability-division-problem]]'
@@ -100,7 +100,7 @@ In each case:
 3. **The phenomenal dimension goes with functional differences** in observable behaviour, which the Map reads as functional work and a physicalist reads as the work of its neural correlate
 4. **The [explanatory-gap](/concepts/explanatory-gap/) persists** between mechanism and experience even after the physical side is well understood
 
-The convergence of this pattern across cognitively distinct domains suggests it reflects something about the *architecture* of mind-body interaction rather than the peculiarities of any single cognitive function. One qualification keeps the count honest: the three capabilities share a single upstream — the [explanatory gap](/concepts/explanatory-gap/) itself, which each dissociation presupposes — so they are not three fully independent confirmations of dual-domain architecture so much as one explanatory-gap pattern recurring across three sites. What the recurrence genuinely adds is *substrate divergence*: memory engrams, proprioceptive receptors, and parietal mental-rotation machinery cannot share capability-specific mechanism, so a deflation that explained away the gap in one would not automatically explain it away in the others. That partial independence is real and worth the weight of one cross-substrate pattern, not three; the [capability-division-problem](/voids/capability-division-problem/) anticipated the question it bears on: if consciousness and physical processes make distinguishable contributions to cognition, where exactly does the division fall? Proprioception and spatial imagination provide two further sites where the same division appears.
+The convergence of this pattern across cognitively distinct domains suggests it reflects something about the *architecture* of mind-body interaction rather than the peculiarities of any single cognitive function. One qualification keeps the count honest: the three capabilities share a single upstream — the [explanatory gap](/concepts/explanatory-gap/) itself, which each dissociation presupposes — so they are not three fully independent confirmations of dual-domain architecture so much as one explanatory-gap pattern recurring across three sites. What the recurrence genuinely adds is *substrate divergence*: memory engrams, proprioceptive receptors, and parietal mental-rotation machinery cannot share capability-specific mechanism, so a deflation that worked through one capability's mechanism would not automatically carry over to the others. One that traces the gap to how we conceive of experience ([below](#relation-to-site-perspective)) would reach all three. That partial independence is real and worth the weight of one cross-substrate pattern, not three; the [capability-division-problem](/voids/capability-division-problem/) anticipated the question it bears on: if consciousness and physical processes make distinguishable contributions to cognition, where exactly does the division fall? Proprioception and spatial imagination provide two further sites where the same division appears.
 
 ## Relation to Site Perspective
 
