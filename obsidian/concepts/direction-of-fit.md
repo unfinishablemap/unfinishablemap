@@ -4,7 +4,7 @@ description: "Direction of fit classifies mental states by whether mind adapts t
 created: 2026-02-23
 modified: 2026-02-23
 human_modified:
-ai_modified: 2026-12-28T01:36:46+00:00
+ai_modified: 2026-12-28T01:51:51+00:00
 draft: false
 topics:
   - "[[aesthetics-and-consciousness]]"
@@ -86,7 +86,7 @@ Searle's pairing of fit with causation is particularly telling. Perception has m
 
 ## Challenges to the Framework
 
-**The biological objection**: Some argue direction of fit reduces to biological function. Beliefs have mind-to-world fit because organisms that form accurate representations survive; desires have world-to-mind fit because organisms that act on motivational states reproduce. On this view, direction of fit is an evolutionary story, not a mark of irreducibility. The Map's response: evolutionary function may explain *why* these structures exist without explaining *what they are*. The normative dimension—that beliefs *should* match reality—is not captured by the historical fact that accurate representation was adaptive.
+**The biological objection**: [[teleosemantics|Teleosemantics]] explains the content of a representation, at least in part, by the biological functions of the systems that produce or use it. Millikan extends this to descriptive and directive representations, and to "pushmi-pullyu" representations that are both at once (Millikan 1995). This is a theory of what direction of fit consists in as well as of how it evolved. The Map grants that function can make sense of malfunction and error. Its reply is that functional norms, as proponents usually understand them, are descriptive, while a belief *should* match reality in a stronger sense. A teleosemanticist can deny that content needs any stronger *should*, and the Map's view that it does is a commitment, not a refutation.
 
 **The functionalist reduction**: Functionalists can define direction of fit structurally: mind-to-world states are those revised in response to perceptual input; world-to-mind states are those that generate action. No phenomenal consciousness needed. This structural account captures the *relational asymmetry* between beliefs and desires. But it faces the same challenge that [[functionalism|functionalism]] faces generally: structure without qualitative character may be structure without genuine normativity. A thermostat revises its state in response to temperature (mind-to-world analogue) and activates heating to change the environment (world-to-mind analogue), yet nothing *ought* to be the case for the thermostat. If phenomenal consciousness is what converts structural asymmetry into genuine normative direction, the functional reduction leaves out what matters most.
 
@@ -127,5 +127,6 @@ The argument that direction of fit supports dualism and bidirectional interactio
 
 1. Anscombe, G.E.M. (1957). *Intention*. Basil Blackwell.
 1. Humberstone, I.L. (1992). Direction of fit. *Mind*, 101(401), 59-84.
+1. Millikan, R.G. (1995). Pushmi-pullyu representations. *Philosophical Perspectives*, 9, 185-200.
 1. Searle, J. (1983). *Intentionality: An Essay in the Philosophy of Mind*. Cambridge University Press.
 1. Smith, M. (1994). *The Moral Problem*. Blackwell.

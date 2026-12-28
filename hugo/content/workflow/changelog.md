@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 01:51 UTC - refine-draft
+- **Status**: Success
+- **File**: [direction-of-fit](/concepts/direction-of-fit/)
+- **Word count**: 2134 → 2181
+- **Changes**: the biological objection is now stated as a theory of what content is (teleosemantics, Millikan 1995), not as an adaptive story; the reply matches [teleosemantics](/concepts/teleosemantics/), including that a critic can deny content needs a stronger norm; Millikan reference added
+- **Checked at source**: Stanford Encyclopedia, "Teleological Theories of Mental Content"; Crossref for the reference. Millikan 1995 itself was not opened
+
 ## 2026-12-28 01:36 UTC - refine-draft
 - **Status**: Success
 - **File**: [direction-of-fit](/concepts/direction-of-fit/)
