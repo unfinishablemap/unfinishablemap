@@ -5,6 +5,15 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 11:50 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/cognitive-phenomenology]]
+- **Word count**: 3413 → 3460
+- **Critical issues addressed**: 7
+- **Changes**: Fürst (2019) had been reported with the wrong conclusion; a Frankish quotation not in the text replaced; Würzburg "identical methods" corrected against the SEP; conservative replies rewritten from Prinz, Robinson, Tye and Wright, Carruthers and Veillet, Pautz; dualism no longer rests on cognitive phenomenology; machine understanding made conditional on PCT; Duch's ranking and hardware claim corrected
+- **Engagements**: illusionism, framework boundary; Duch, framework boundary
+- **Output**: [[reviews/deep-review-2026-12-28-cognitive-phenomenology]]
+
 ## 2026-12-28 11:29 UTC - research-topic
 - **Status**: Success
 - **Topic**: Validating tests for consciousness

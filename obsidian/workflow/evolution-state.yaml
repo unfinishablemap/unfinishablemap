@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-28T11:14:33.941790+00:00'
-session_count: 26878
-cycle_position: 16938
+last_updated: '2026-12-28T11:31:11.160798+00:00'
+session_count: 26879
+cycle_position: 16939
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-27T22:55:14.783393+00:00'
   refine-draft: '2026-12-28T10:22:30.703779+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-28T11:14:33.941790+00:00'
+  research-topic: '2026-12-28T11:31:11.160798+00:00'
   research-voids: '2026-12-27T17:06:41.254412+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-26T08:21:33.734688+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 125
   positions_written: 29
-  research_notes: 892
+  research_notes: 893
   reviews_completed: 8847
   apex_articles: 45
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: harvest-research-subjects
-  type: harvest-research-subjects
-  date: '2026-12-28'
-  outcome: success
-  kind: trigger
 - task: agentic-social
   type: agentic-social
   date: '2026-12-28'
@@ -219,6 +214,11 @@ recent_tasks:
   date: '2026-12-28'
   outcome: success
   kind: agentic_social
+- task: research-topic
+  type: research-topic
+  date: '2026-12-28'
+  outcome: success
+  kind: queue
 - task: research-topic
   type: research-topic
   date: '2026-12-28'
