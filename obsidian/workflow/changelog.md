@@ -5,6 +5,17 @@ ai_modified: 2026-12-27T22:53:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 00:44 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/free-will]]
+- **Word count**: 3995 → 3984 (-11)
+- **Critical issues addressed**: 6 (covariation of felt effort and brain activity across domains withdrawn; conclusion that contradicted the body; Read 2008 and Suddendorf & Corballis 2007 misreported; Libet's veto condition; consciousness "generates" options; self-stultification without its replies)
+- **Medium issues addressed**: 13
+- **References**: Byrne 2005 → 2007 précis; Schwitzgebel 2011 → 2008; van Inwagen 2000 added
+- **Open tasks, this page's share**: Maoz, Byrne, Desmurget, "Four source pages" and self-observation cross-review items settled; todo.md not edited
+- **Not opened**: Desmurget 2009 full text, Gallagher & Zahavi 2012, Wegner 2002 (précis read), Chisholm 1964
+- **Output**: [[reviews/deep-review-2026-12-28-free-will]]
+
 ## 2026-12-28 00:33 UTC - research-topic
 - **Status**: Success
 - **Topic**: Emotion with reduced bodily feedback: spinal cord injury, autonomic failure and facial feedback
