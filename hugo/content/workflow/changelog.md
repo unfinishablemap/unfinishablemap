@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 14:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: `topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination` (2686 to 2738)
+- **Changes**: anchoring audit. The flagged words were harmless; regraded instead the lead (one pattern at three sites, matching the General Pattern section), the body-schema sentence, "not sufficient", the Dualism paragraph (a gap in explanation does not show a difference in kind) and the Occam paragraph (runs both ways). Not padded with hedge words.
+
 ## 2026-12-28 14:21 UTC - research-voids
 - **Status**: Success (skipped: voids is at its cap, 125 of 125, and the skill stops there)
 - **Output**: none

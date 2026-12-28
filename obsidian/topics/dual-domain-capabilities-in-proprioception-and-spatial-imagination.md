@@ -2,9 +2,9 @@
 title: "Dual-Domain Capabilities in Proprioception and Spatial Imagination"
 description: "Proprioception and spatial imagination each require contributions from both physical mechanisms and non-physical consciousness—extending the dual-domain pattern beyond memory."
 created: 2026-03-18
-modified: 2026-12-12
+modified: 2026-12-28
 human_modified:
-ai_modified: 2026-12-12T15:18:13+00:00
+ai_modified: 2026-12-28T14:36:48+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -28,19 +28,19 @@ related_articles:
   - "[[interoceptive-consciousness-and-the-interface]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-18
 last_curated:
 last_deep_review: 2026-11-25T00:52:11+00:00
 ---
 
-The Unfinishable Map's [[episodic-memory|dual-domain framework]] argues that memory requires contributions from both physical mechanisms (engrams, reconsolidation) and non-physical consciousness (autonoesis, selectional guidance, phenomenal colouring). Memory is not unique. Proprioception and spatial imagination display the same architecture: physical substrates that encode position data or generate imagery, paired with phenomenal dimensions that the substrates alone cannot explain. The recurrence of this pattern across three cognitively distinct capabilities strengthens the case that dual-domain architecture is a general feature of the mind-body relationship rather than an artefact of how memory happens to work.
+The Unfinishable Map's [[episodic-memory|dual-domain framework]] argues that memory requires contributions from both physical mechanisms (engrams, reconsolidation) and non-physical consciousness (autonoesis, selectional guidance, phenomenal colouring). Memory is not unique. Proprioception and spatial imagination display the same architecture: physical substrates that encode position data or generate imagery, paired with phenomenal dimensions that, on the Map's view, the substrates alone do not explain. The recurrence of this pattern across three cognitively distinct capabilities suggests that it is not an artefact of how memory happens to work. It counts as one explanatory-gap pattern found at three sites, and a purely neural account can accommodate each case.
 
 ## Proprioception: Body Schema and Phenomenal Embodiment
 
-Proprioception tracks the body's position, posture, and movement through muscle spindles, Golgi tendon organs, and joint receptors. The physical mechanisms are well understood: receptor signals travel via afferent neurons to the somatosensory cortex, where they integrate with vestibular and visual data to maintain an internal body model. Neuroscience distinguishes two components: the **body schema**—a non-conscious sensorimotor model that guides action automatically—and the **body image**—the conscious perceptual representation of one's body as an experienced presence. Merleau-Ponty (1945/2012) anticipated this distinction phenomenologically, contrasting the body as an object among objects with the lived body, the "vehicle of being in the world," whose character exceeds any objective description. His aim was to undercut the mind–body dualism the Map defends, not to support it; the Map borrows the distinction, not the conclusion.
+Proprioception tracks the body's position, posture, and movement through muscle spindles, Golgi tendon organs, and joint receptors. The physical mechanisms are well understood: receptor signals travel via afferent neurons to the somatosensory cortex, where they integrate with [[vestibular-consciousness-and-the-interface|vestibular]] and visual data to maintain an internal body model. Neuroscience distinguishes two components: the **body schema**—a non-conscious sensorimotor model that guides action automatically—and the **body image**—the conscious perceptual representation of one's body as an experienced presence. Merleau-Ponty (1945/2012) anticipated this distinction phenomenologically, contrasting the body as an object among objects with the lived body, the "vehicle of being in the world," whose character exceeds any objective description. His aim was to undercut the mind–body dualism the Map defends, not to support it; the Map borrows the distinction, not the conclusion.
 
-This distinction maps directly onto dual-domain architecture. The body schema is physical: it operates without phenomenal awareness, adjusting posture and coordinating movement below the threshold of consciousness. The body image is phenomenal: it constitutes the felt sense of *having* a body, of inhabiting a spatial form from the inside. Oliver Sacks (1985) documented the case of Christina, who lost proprioception to a rare, almost purely sensory polyneuritis. Her motor nerves and her intellect were spared, yet at first she could barely sit up; over months she relearned to move by watching her body, vision substituting for the lost sense. The felt sense of embodiment did not return. She described herself as "disembodied," her body an object to manage rather than a medium to inhabit, and Sacks reports the feeling as severe years later as on the day it began.
+The Map reads this distinction as an instance of dual-domain architecture. The body schema is physical: it operates without phenomenal awareness, adjusting posture and coordinating movement below the threshold of consciousness. The body image is phenomenal: it constitutes the felt sense of *having* a body, of inhabiting a spatial form from the inside. Oliver Sacks (1985) documented the case of Christina, who lost proprioception to a rare, almost purely sensory polyneuritis. Her motor nerves and her intellect were spared, yet at first she could barely sit up; over months she relearned to move by watching her body, vision substituting for the lost sense. The felt sense of embodiment did not return. She described herself as "disembodied," her body an object to manage rather than a medium to inhabit, and Sacks reports the feeling as severe years later as on the day it began.
 
 Christina's case displays the dual-domain structure. Physical proprioceptive processing can be lost while consciousness continues; the phenomenal body can stay lost while physical function is partly rebuilt by another route. Function and feel come apart—the pattern a dual-domain architecture expects. A purely neural account of schema and image expects it too, so the case fits the framework without deciding for it.
 
@@ -91,7 +91,7 @@ Three capabilities—memory, proprioception, and spatial imagination—display t
 | Spatial imagination | Neural reuse, parietal computation | Phenomenal spatial workspace | Aphantasia (rotation succeeds without visual imagery) vs. typical imagery (same task, object-based strategy) |
 
 In each case:
-1. **Physical mechanisms are necessary but not sufficient** for the full capability
+1. **Physical mechanisms are necessary but, on the Map's reading, not sufficient** for the full capability
 2. **Phenomenal contributions are dissociable** from the listed mechanisms (not, on this evidence, from neural activity)
 3. **The phenomenal dimension goes with functional differences** in observable behaviour, which the Map reads as functional work and a physicalist reads as the work of its neural correlate
 4. **The [[explanatory-gap]] persists** between mechanism and experience even after the physical side is well understood
@@ -100,13 +100,13 @@ The convergence of this pattern across cognitively distinct domains suggests it 
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]]** is supported by the persistent explanatory gap in each capability. Physical accounts of proprioception explain receptor signals and cortical maps but not the felt sense of inhabiting a body. Physical accounts of imagination explain neural reuse and computational performance but not the phenomenal three-dimensional workspace. From the Map's perspective, the gap is not diminishing as neuroscience advances—it is becoming sharper, because the physical mechanisms become better understood while no physical account explains *why* these mechanisms produce felt experience. The more precisely we map receptor pathways and cortical representations, the more conspicuous it becomes that mechanism and experience are different kinds of thing.
+**[[tenets#^dualism|Dualism]]** is the Map's reading of the explanatory gap that persists in each capability. Physical accounts of proprioception explain receptor signals and cortical maps but not the felt sense of inhabiting a body. Physical accounts of imagination explain neural reuse and computational performance but not the phenomenal three-dimensional workspace. From the Map's perspective, better knowledge of receptor pathways and cortical representations has so far left the gap in place, because no agreed physical account explains *why* these mechanisms produce felt experience. A gap in explanation does not by itself show that mechanism and experience are different kinds of thing: physicalists who accept the gap trace it to how we conceive of experience. The Map takes the further step as a commitment.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** finds its most intuitive illustration in spatial imagination. The sculptor's chisel follows the imagined form. The athlete's body executes the mentally rehearsed movement. On the Map's reading, phenomenal content generated internally by consciousness causally shapes physical outcomes—the non-physical acting on the physical through the neural interface. The behavioural evidence (mental-practice gains, strategy differences across the imagery spectrum) is equally what a neural-simulation account expects, so it illustrates the tenet without adding evidential weight to it.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** gains no support from these cases; it is only compatible with them. If consciousness biases quantum outcomes in neural systems, nothing confines that interface to cortex—microtubules are found in neurons throughout the nervous system, proprioceptive ones included—so it could reach bodily awareness as well as higher cognition. This is speculative; the dual-domain argument rests on the explanatory gap, not on any specific mechanism.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies directly. Materialist accounts of proprioception and imagination appear parsimonious: receptors fire, cortex computes, behaviour results. But this parsimony purchases simplicity by ignoring the phenomenal dimension entirely. The apparent economy of "it's all neural computation" dissolves once the question shifts from *how* to *why there is something it is like*.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies directly. Materialist accounts of proprioception and imagination appear parsimonious: receptors fire, cortex computes, behaviour results. That economy does not settle the question while it remains open *why there is something it is like* to have a body or to picture a form. The caution runs both ways: the extra domain the Map posits is not made likelier by the limits of parsimony.
 
 ## Further Reading
 
