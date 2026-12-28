@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 22:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/parfit-reductionism` (2618 to 2628)
+- **Changes**: ethics objection linked to the ownerless-suffering page; no-self objection added to Further Reading.
+
 ## 2026-12-28 21:36 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/no-self-objection-to-phenomenal-value` (3495 to 3495)

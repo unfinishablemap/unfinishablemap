@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 22:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/parfit-reductionism` (2618 to 2628)
+- **Changes**: ethics objection linked to the ownerless-suffering page; no-self objection added to Further Reading.
+
 ## 2026-12-28 21:36 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/no-self-objection-to-phenomenal-value` (3495 to 3495)

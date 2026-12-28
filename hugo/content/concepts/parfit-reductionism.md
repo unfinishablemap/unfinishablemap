@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-17
-ai_modified: 2026-11-15 09:35:51+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-28 22:06:40+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[haecceity]]'
@@ -23,10 +23,12 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-20 23:49:37+00:00
-lastmod: 2026-11-15 09:35:51+00:00
+lastmod: 2026-12-28 22:06:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
+- '[[the-ownerless-suffering-argument]]'
+- '[[no-self-objection-to-phenomenal-value]]'
 title: Parfit's Reductionism
 topics:
 - '[[personal-identity]]'
@@ -133,7 +135,7 @@ The rejection of Parfit's reductionism connects to all five tenets and exemplifi
 
 **"Non-reductionism is obscurantist."** The hard problem of consciousness is enough to motivate non-reductionism. If we can't explain why there's something it's like to be you in physical terms, we shouldn't expect to reduce identity to physical terms either.
 
-**"Parfit's view is more ethical—it reduces excessive self-concern."** The Map doesn't deny that we should care about others. But grounding this care on the dissolution of identity seems to rest it on error. We can care about others while also recognizing that we are particular beings with particular identities.
+**"Parfit's view is more ethical—it reduces excessive self-concern."** The Map doesn't deny that we should care about others. But [grounding this care on the dissolution of identity](/concepts/the-ownerless-suffering-argument/) seems to rest it on error. We can care about others while also recognizing that we are particular beings with particular identities.
 
 **"Thought experiments are unreliable guides to metaphysics."** Perhaps. But Parfit's argument *relies* on thought experiments. If we reject them for anti-reductionism, we should reject them for reductionism too.
 
@@ -162,6 +164,7 @@ Parfit's reductionism offers a deflationary view of personal identity: there's n
 - [functional-seeming](/concepts/functional-seeming/) — Frankish's account of how a system can represent itself as phenomenally conscious without being so
 - [witness-consciousness](/concepts/witness-consciousness/) — The bare awareness underlying experience
 - [buddhism-and-dualism](/concepts/buddhism-and-dualism/) — Buddhist perspectives on self and no-self
+- [no-self-objection-to-phenomenal-value](/concepts/no-self-objection-to-phenomenal-value/) — whether the value chain survives Parfit's reduction
 
 ## References
 
