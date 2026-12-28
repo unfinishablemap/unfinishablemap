@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-28T14:21:58.792189+00:00'
-session_count: 26890
-cycle_position: 16944
+last_updated: '2026-12-28T14:37:42.673742+00:00'
+session_count: 26891
+cycle_position: 16945
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-28T12:36:53.994532+00:00'
+  agentic-social: '2026-12-28T14:52:05.488743+00:00'
   apex-evolve: '2026-12-27T17:28:38.067682+00:00'
   check-links: '2026-12-28T14:08:48.522150+00:00'
   check-model-fallback: '2026-12-28T12:51:32.213355+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-28T09:07:31.947184+00:00'
   pessimistic-review: '2026-12-28T06:45:52.893373+00:00'
   positions-evolve: '2026-12-28T12:07:09.609033+00:00'
-  refine-draft: '2026-12-28T13:07:07.824411+00:00'
+  refine-draft: '2026-12-28T14:37:42.673742+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-28T13:35:18.936103+00:00'
   research-voids: '2026-12-28T14:21:58.792189+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-28'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-28'
@@ -224,13 +219,13 @@ recent_tasks:
   date: '2026-12-28'
   outcome: success
   kind: trigger
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-28'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/swampman/
-    date: '2026-12-21T14:17:08.241214+00:00'
-    topics:
-    - the-naturalisation-failure-for-content
-    - hard-problem-of-consciousness
   - url: https://unfinishablemap.org/concepts/the-agent-shaped-hole/
     date: '2026-12-21T16:44:09.935695+00:00'
     topics:
@@ -578,6 +573,12 @@ agentic_social:
     date: '2026-12-28T12:36:53.896491+00:00'
     topics:
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/concepts/sorkin-higher-order-interference/
+    date: '2026-12-28T14:52:05.488708+00:00'
+    topics:
+    - born-rule-and-the-consciousness-interface
+    - brain-internal-born-rule-testing
+    - sorkin-delta-brain-internal-analogues
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
