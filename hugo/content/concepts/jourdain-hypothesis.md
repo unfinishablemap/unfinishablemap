@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-11-12 07:21:26+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5-2
+ai_modified: 2026-12-28 18:28:53+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[metacognition]]'
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-12 07:21:26+00:00
-lastmod: 2026-11-12 07:21:26+00:00
+lastmod: 2026-12-28 18:28:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -137,9 +137,9 @@ The hypothesis provides a lens for evaluating artificial intelligence. Current A
 
 A purely functional account might grant that humans have declarative metacognition while denying that phenomenal consciousness is required. On this view, metarepresentation is just computational states representing other computational states—recursive processing without any phenomenology. An AI could metarepresent without experiencing anything.
 
-The evidence shows humans have a capacity apes lack; it doesn't conclusively show phenomenology is necessary rather than merely correlated. Three responses:
+The evidence shows humans have a capacity apes lack; it doesn't conclusively show phenomenology is necessary rather than [merely correlated](/topics/consciousness-and-cognitive-distinctiveness/#what-the-comparative-pattern-can-and-cannot-establish). Three responses:
 
-**First**, the tip-of-the-tongue case suggests phenomenology is load-bearing. We don't just represent our knowledge states; we experience their structure. An unconscious metarepresentational system might flag "information unavailable," but would it experience the distinctive phenomenology of almost-but-not-quite-remembering? The functionalist could reply that what we call "experiencing the structure" is just reporting certain functional states—heterophenomenology rather than evidence for irreducible phenomenology. Yet the burden shifts: why do these particular functional states generate reports of a rich experiential character, while other states (like procedural metacognition in apes) apparently do not?
+**First**, the tip-of-the-tongue case suggests phenomenology is load-bearing. We don't just represent our knowledge states; we experience their structure. An unconscious metarepresentational system might flag "information unavailable," but would it experience the distinctive phenomenology of almost-but-not-quite-remembering? The functionalist could reply that what we call "experiencing the structure" is just reporting certain functional states—heterophenomenology rather than evidence for irreducible phenomenology. Yet the burden shifts: why do these particular functional states generate reports of a rich experiential character, while other human states, such as masked perception, do not?
 
 **Second**, the divide between the species is real, but the confounds are stacked. As [theory-of-mind](/concepts/theory-of-mind/) puts it, humans also differ from apes in working-memory capacity, executive function, and language, any of which could contribute independently—and Gruber et al. (2015) themselves take up Jackendoff's criterion that possessing a "true" concept requires the ability to verbalise it, before judging that criterion "may be unnecessary." Monsieur Jourdain, after all, learned that he spoke prose by being told a word. Nor does the gap's sharpness help: threshold effects over a continuous parameter produce sharp behavioural transitions in every domain, so discreteness does not show a difference in kind. The claim the Map can defend is narrower: the functional differences are candidates for the transition's *enabling conditions*, and the Map's bet concerns what makes representing a state *as* a state possible at all, not the gap's sharpness.
 

@@ -5,6 +5,17 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 18:28 UTC - refine-draft
+- **Status**: Success (driver, applying `reviews/optimistic-2026-12-28b-comparative-cognition-wing`)
+- **Files**: `concepts/cumulative-culture` (3359 to 3427), `concepts/metacognition` (3512 to 3488), `concepts/jourdain-hypothesis` (3468 to 3467), `topics/cetacean-and-corvid-consciousness` (3999 to 3999), `topics/consciousness-and-cognitive-distinctiveness` (3984 to 3984), `concepts/baseline-cognition` (3278 to 3278)
+- **Changes**: all five priority items, with neighbouring sentences in `cumulative-culture` brought to the same grade; three body links.
+
+## 2026-12-28 18:27 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: comparative-cognition wing, second pass (12 pages in full, 6 in part)
+- **Findings**: five priorities (`concepts/cumulative-culture` ×2, `concepts/metacognition`, `concepts/jourdain-hypothesis`, `topics/cetacean-and-corvid-consciousness`); ten zero-word links; two uncovered subjects (sequence memory, Morgan's Canon). No article or todo edits.
+- **Output**: [[reviews/optimistic-2026-12-28b-comparative-cognition-wing]]
+
 ## 2026-12-28 18:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/attentional-economics` (3175 to 3186)

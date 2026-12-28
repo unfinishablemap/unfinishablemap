@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-12
-ai_modified: 2026-12-22 14:38:41+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-28 18:28:53+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/consciousness-and-intelligence/
@@ -42,7 +42,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-10 17:08:54+00:00
-lastmod: 2026-12-22 14:38:41+00:00
+lastmod: 2026-12-28 18:28:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -93,7 +93,7 @@ Four capacities distinguish human from great ape cognition, each mapping onto wh
 
 **Logical reasoning.** DeWall, Baumeister, and Masicampo (2008) found that imposing conscious cognitive load impaired logical reasoning while nonconscious load did not. Nonconscious priming activated logic-relevant associations but failed to improve actual reasoning. Explicit rule-following depends on conscious access.
 
-The gap is selective rather than uniform. Tomasello & Herrmann (2010) make the point directly: on the Primate Cognition Test Battery they review, great apes and two-and-a-half-year-old children perform comparably on physical cognition—space, quantities, causality—and diverge chiefly on social cognition, which leads them to locate the human difference not in any single cognitive primitive but in *shared intentionality*, the capacity for collaborative activity with joint goals (see [the animal consciousness article](/topics/animal-consciousness/)). Their result supports the selectivity claim while resisting any flat story about ape incapacity: humans dramatically exceed apes on tasks involving explicit representation and deliberate manipulation, while the advantage is modest for perceptual speed and associative learning. Shared intentionality itself demands the metarepresentational step—knowing that you and another are jointly attending, rather than merely attending in parallel—so the social divergence is continuous with the [metarepresentation](/concepts/metacognition/) threshold rather than a rival explanation of it. This selective pattern matches what conscious access would predict. Some corvids with far smaller brains show cognitive flexibility exceeding that of great apes, suggesting that what matters is not raw neural resources but how information becomes available for flexible use.
+The gap is selective rather than uniform. Tomasello & Herrmann (2010) make the point directly: on the Primate Cognition Test Battery they review, great apes and two-and-a-half-year-old children perform comparably on physical cognition—space, quantities, causality—and diverge chiefly on social cognition, which leads them to locate the human difference not in any single cognitive primitive but in *shared intentionality*, the capacity for collaborative activity with joint goals (see [the animal consciousness article](/topics/animal-consciousness/)). Their result supports the selectivity claim while resisting any flat story about ape incapacity: humans dramatically exceed apes on tasks involving explicit representation and deliberate manipulation, while the advantage is modest for perceptual speed and associative learning. Shared intentionality itself demands the metarepresentational step—knowing that you and another are jointly attending, rather than merely attending in parallel—so the social divergence is continuous with the [metarepresentation](/concepts/metacognition/) threshold rather than a rival explanation of it. This selective pattern matches what conscious access would predict. [Some corvids](/topics/cetacean-and-corvid-consciousness/) with far smaller brains show cognitive flexibility rivalling that of great apes, suggesting that what matters is not raw neural resources but how information becomes available for flexible use.
 
 ## What Consciousness Contributes
 

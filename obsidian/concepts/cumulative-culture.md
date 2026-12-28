@@ -4,7 +4,7 @@ description: "Cumulative culture may require metarepresentation—representing k
 created: 2026-01-21
 modified: 2026-12-26
 human_modified: null
-ai_modified: 2026-12-26T03:38:08+00:00
+ai_modified: 2026-12-28T18:28:53+00:00
 draft: false
 topics:
   - "[[animal-consciousness]]"
@@ -27,7 +27,7 @@ related_articles:
   - "[[consciousness-independent-baseline-cognition-2026-01-21]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-21
 last_curated: null
 last_deep_review: 2026-07-29T19:39:49+00:00
@@ -89,15 +89,15 @@ Some ape teaching cases exist—chimpanzee mothers occasionally position offspri
 
 ### Why Social Learning Cannot Sustain the Ratchet
 
-The gap between ape social learning and human cumulative culture is not quantitative but structural. [[teaching-as-metarepresentation|Teaching as metarepresentation]] reveals why.
+On the Map's view, the gap between ape social learning and human cumulative culture is structural, and teaching widens it. Teaching is [[teaching-as-metarepresentation#The Cumulative Culture Connection|useful but not essential]] to the ratchet: in one basket-building experiment, chains of people who only examined earlier baskets improved them as much as taught chains did (Zwirner & Thornton 2015).
 
-**Passive transmission is lossy.** Emulation transmits only what learners can extract by observing. Subtle techniques—the angle of grip, the timing of release—may be invisible to naive observers. Each generation's emulative transmission loses fine details, eroding rather than accumulating improvements.
+**Passive transmission is lossy.** Emulation transmits only what learners can extract by observing. Subtle techniques—the angle of grip, the timing of release—may be invisible to naive observers. Emulative transmission can lose fine details, which may erode improvements in harder skills.
 
 **Teaching transmits the unobservable.** The teacher highlights what observation would miss. "Watch the wrist, not the hammer." Teaching makes explicit what emulation leaves tacit—and the tacit is precisely where innovations often lie.
 
 **Teaching transmits the evaluative.** Beyond technique, teaching transmits *why* a method works—not just "do it this way" but "do it this way because it's better than the old way." This evaluative knowledge enables the learner to become an innovator, recognising current practice as improvable rather than given.
 
-**The metarepresentational requirement.** All three functions require the teacher to stand back from their own expertise and identify what the learner lacks—which is to represent their knowledge *as* knowledge. If apes cannot represent their skills as skills (the [[jourdain-hypothesis|Jourdain Hypothesis]]), they cannot perform that standing-back. Social learning continues; cumulative culture does not.
+**The metarepresentational requirement.** All three functions require the teacher to stand back from their own expertise and identify what the learner lacks—which is to represent their knowledge *as* knowledge. If apes cannot represent their skills as skills (the [[jourdain-hypothesis|Jourdain Hypothesis]]), they cannot perform that standing-back. Social learning continues; cumulative culture stays limited.
 
 **The gradualist objection answered.** Some argue the human-ape difference is merely quantitative—more working memory, better prefrontal connectivity—not qualitatively different. But this misses the structural point. Apes with enhanced learning opportunities (language training, enriched environments, decades of human interaction) still don't achieve cumulative culture. The missing element isn't processing power but the capacity to take one's knowledge as an object of evaluation. That capacity appears to require something computational resources alone don't provide.
 
@@ -139,19 +139,19 @@ Neither result overturns the metarepresentation hypothesis, and neither claims t
 
 ## The Evolutionary Argument
 
-Cumulative culture strengthens the evolutionary argument for conscious causation. If consciousness were [[epiphenomenalism|epiphenomenal]]—causally inert—cumulative culture should be achievable through neural complexity alone. Great apes, with brains only slightly smaller than early human ancestors, should show at least proto-cumulative culture. They don't.
+Cumulative culture bears on the evolutionary argument for conscious causation without settling it. If consciousness were [[epiphenomenalism|epiphenomenal]]—causally inert—neural organisation alone would produce cumulative culture, and a species organised differently would be expected to fall short. Chimpanzees do fall short, though they may show [[#contested-exclusivity|incipient accumulation]].
 
-If the metarepresentational hypothesis is correct, consciousness enables the capacity cumulative culture requires. Small changes in conscious capacity may have produced the vast cultural gap between species—a gap the [[consciousness-and-cognitive-distinctiveness|consciousness threshold]] article reads as an interface threshold, where neural architecture becomes rich enough for consciousness to enable qualitatively new operations, while granting that the clustering does not by itself decide between threshold and gradual models. The pattern fits more naturally with consciousness contributing causally to cognition than with consciousness [[consciousness-and-cognitive-distinctiveness#what-the-comparative-pattern-can-and-cannot-establish|merely accompanying it]]—though epiphenomenalists may attribute the gap to as-yet-unidentified neural differences rather than to consciousness itself.
+If the metarepresentational hypothesis is correct, consciousness enables the capacity cumulative culture requires. Small changes in conscious capacity may have produced the vast cultural gap between species—a gap the [[consciousness-and-cognitive-distinctiveness|consciousness threshold]] article reads as an interface threshold, where neural architecture becomes rich enough for consciousness to enable qualitatively new operations, while granting that the clustering does not by itself decide between threshold and gradual models. The Map reads the pattern as consciousness contributing causally to cognition, not [[consciousness-and-cognitive-distinctiveness#what-the-comparative-pattern-can-and-cannot-establish|merely accompanying it]]—though epiphenomenalists may attribute the gap to as-yet-unidentified neural differences rather than to consciousness itself.
 
-This supports the [[consciousness-as-amplifier|consciousness-as-amplifier]] thesis: consciousness doesn't add computational power but enables flexible deployment of cognitive resources. Cumulative culture exemplifies this amplification—the same neural resources that produce stable ape traditions produce exponentially more when consciousness enables metarepresentation.
+This fits the [[consciousness-as-amplifier|consciousness-as-amplifier]] thesis: consciousness doesn't add computational power but enables flexible deployment of cognitive resources. Cumulative culture exemplifies this amplification—the same neural resources that produce stable ape traditions produce exponentially more when consciousness enables metarepresentation.
 
 ## The Illusionist Challenge
 
 [[illusionism|Illusionists]] might argue that apparent metarepresentation is purely functional processing generating the *illusion* of knowing-that-you-know. On Keith Frankish's quasi-phenomenal framework, what feels like genuine insight into one's own knowledge is merely the brain's introspective mechanisms representing functional states in a certain way—no phenomenal consciousness required.
 
-This response faces several difficulties:
+Three points test this response:
 
-**The ape problem**: If cumulative culture requires only functional processing, why don't great apes achieve it? If metarepresentation is merely computational, nothing prevents apes from computing it. The consistent absence suggests metarepresentation requires something apes lack—plausibly, phenomenal consciousness. Illusionists must explain why ape brains generate no quasi-phenomenal illusions of metarepresentation while human brains do, without appealing to genuine phenomenal differences.
+**The ape comparison**: If cumulative culture requires only functional processing, why don't great apes achieve it at human scale? The illusionist can answer that ape brains lack the required organisation. The Map cannot reply that apes lack experience, since it holds that they [[baseline-cognition#great-ape-phenomenal-consciousness|likely have it]]; its claim is that they make less use of experience in representing what they know. The ape data fit both accounts.
 
 **The regress problem**: For cumulative culture to work, innovators must *experience* their innovations as improvements. Frankish argues this experience is quasi-phenomenal rather than genuinely phenomenal. But explaining the quasi-phenomenal requires explaining why the brain represents improvement-states as it does—and this representation must be about *something*. The regress reinstates the explanatory gap: explaining the illusion requires the same apparatus as explaining genuine experience.
 
@@ -240,3 +240,4 @@ The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet cautions against pr
 1. Wellman, H.M., Cross, D., & Watson, J. (2001). Meta-analysis of theory-of-mind development: The truth about false belief. *Child Development*, 72(3), 655-684.
 1. Gruber, T., Zuberbühler, K., Clément, F., & van Schaik, C. (2015). Apes have culture but may not know that they do. *Frontiers in Psychology*, 6, 91.
 1. Whiten, A., et al. (1999). Cultures in chimpanzees. *Nature*, 399(6737), 682-685.
+1. Zwirner, E., & Thornton, A. (2015). Cognitive requirements of cumulative culture: Teaching is useful but not essential. *Scientific Reports*, 5, 16781.

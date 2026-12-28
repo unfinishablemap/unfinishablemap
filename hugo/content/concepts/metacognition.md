@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-17
-ai_modified: 2026-11-27 02:20:43+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-28 18:28:53+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/metacognition/
@@ -44,7 +44,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 23:42:36+00:00
-lastmod: 2026-11-27 02:20:43+00:00
+lastmod: 2026-12-28 18:28:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -129,7 +129,7 @@ The [Jourdain Hypothesis](/concepts/jourdain-hypothesis/) (Gruber et al. 2015) c
 | **Procedural** | Implicit feelings that guide behaviour | Yes | Yes |
 | **Declarative** | Explicit knowledge of mental states | Limited/Absent | Yes |
 
-A chimpanzee might *feel* uncertain and seek more information, but may not represent that uncertainty *as* uncertainty. Evidence includes: great ape traditions show stability but little cumulative improvement; tip-of-the-tongue assessment of unretrieved knowledge has no documented analogue in great apes. [Teaching](/concepts/teaching-as-metarepresentation/) is the paradigm case—it requires simultaneously maintaining nested levels (knowing something, knowing that you know, representing the learner's knowledge state) and great apes learn through tolerated scrounging rather than deliberate transmission.
+A chimpanzee might *feel* uncertain and seek more information, but may not represent that uncertainty *as* uncertainty. Evidence includes great ape traditions, which show stability but little cumulative improvement. [Teaching](/concepts/teaching-as-metarepresentation/) is the paradigm case—it requires simultaneously maintaining nested levels (knowing something, knowing that you know, representing the learner's knowledge state) and great apes learn through tolerated scrounging rather than deliberate transmission.
 
 The Jourdain transition—from procedural to declarative—marks the **metarepresentation threshold**, the boundary between [baseline](/concepts/baseline-cognition/) and consciousness-amplified cognition.
 
@@ -141,11 +141,11 @@ The metarepresentation threshold is the cognitive boundary between *having* ment
 
 Several lines of evidence suggest the transition is a qualitative shift rather than a smooth continuum.
 
-The comparative record shows no clear intermediate cases among well-studied species: great apes demonstrate procedural metacognition without declarative metarepresentation, and humans demonstrate both. Corvids and cetaceans occasionally invite metarepresentational interpretation, but the evidence remains contested and no species has been shown to occupy an intermediate position. This absence of gradation is striking given the otherwise gradual spectrum of cognitive abilities across species.
+The comparative record shows no clear intermediate cases among well-studied species: great apes demonstrate procedural metacognition, with declarative metarepresentation [limited and disputed](/concepts/baseline-cognition/#declarative-metacognition), and humans demonstrate both. Corvids and cetaceans occasionally invite metarepresentational interpretation, but the evidence remains contested and no species has been shown to occupy an intermediate position.
 
-Neurological evidence points the same way. The aPFC, particularly Brodmann area 10, is disproportionately enlarged in humans, and its grey-matter structure correlates with metacognitive accuracy independent of first-order performance (Fleming et al. 2010)—a dissociation that the causal frontopolar-stimulation result above (Kapetaniou et al. 2025) confirms at the level of intervention. The substrate for metarepresentation appears to be an all-or-nothing anatomical feature rather than a gradually scalable capacity.
+Neurological evidence bears on the substrate. The aPFC, particularly Brodmann area 10, is disproportionately enlarged in humans, and its grey-matter structure correlates with metacognitive accuracy independent of first-order performance (Fleming et al. 2010)—a dissociation that the causal frontopolar-stimulation result above (Kapetaniou et al. 2025) confirms at the level of intervention. Enlargement and correlation are matters of degree, so this evidence does not show an all-or-nothing boundary.
 
-The [baseline cognition hypothesis](/concepts/baseline-cognition/) adds structural evidence. If consciousness were removed from human cognition, the remaining capacities would resemble great ape cognition: working memory of roughly 2±1 items (Read, Manrique & Walker 2022), procedural but not declarative metacognition, product- but not process-oriented social learning. The selective pattern of the human-ape gap—dramatic differences on tasks requiring explicit representation, modest differences on perceptual speed and associative learning—fits a [consciousness-driven threshold](/topics/consciousness-and-cognitive-distinctiveness/), though an expanded-prefrontal-capacity account predicts the same selectivity.
+The [baseline cognition hypothesis](/concepts/baseline-cognition/) adds structural evidence. It proposes that human cognition with little help from consciousness would resemble great ape cognition: working memory of roughly 2±1 items (Read, Manrique & Walker 2022), procedural but not declarative metacognition, product- but not process-oriented social learning. The selective pattern of the human-ape gap—dramatic differences on tasks requiring explicit representation, modest differences on perceptual speed and associative learning—fits a [consciousness-driven threshold](/topics/consciousness-and-cognitive-distinctiveness/), though an expanded-prefrontal-capacity account predicts the same selectivity.
 
 ### Why the Threshold Falls in the Wrong Place for HOT
 

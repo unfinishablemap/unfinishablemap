@@ -4,7 +4,7 @@ description: "Baseline cognition is what neural systems achieve without much hel
 created: 2026-01-22
 modified: 2026-12-28
 human_modified: null
-ai_modified: 2026-12-28T17:26:55+00:00
+ai_modified: 2026-12-28T18:28:53+00:00
 last_deep_review: 2026-12-28T17:26:55+00:00
 draft: false
 topics:
@@ -134,7 +134,7 @@ This connects to *spontaneous intentional action*—generating goal-directed beh
 
 ### Social Cognition: Where the Gap Is Clearest
 
-[[topics/consciousness-and-social-understanding|Social cognition]] gives the clearest version of the contrast. Theory of mind admits of levels tracking the procedural/declarative distinction: behaviour prediction and perception attribution (levels 0-1) operate within baseline cognition, while recursive mindreading (level 3—"she thinks that I think the food is hidden") demands holding multiple nested representations simultaneously. Belief attribution (level 2) sits at the contested boundary.
+[[topics/consciousness-and-social-understanding|Social cognition]] gives the clearest version of the contrast. [[theory-of-mind|Theory of mind]] admits of levels tracking the procedural/declarative distinction: behaviour prediction and perception attribution (levels 0-1) operate within baseline cognition, while recursive mindreading (level 3—"she thinks that I think the food is hidden") demands holding multiple nested representations simultaneously. Belief attribution (level 2) sits at the contested boundary.
 
 Shared intentionality shows a similar pattern. Tomasello and Herrmann (2010) hold that humans share most cognitive skills with other apes but evolved distinctive skills and motives for collaborating and learning in groups. Joint attention, on this view, involves mutual awareness: I know you're attending, you know I'm attending. Empathic concern means feeling *for* another because you understand their situation, beyond catching their emotion. Chimpanzees console victims of aggression, which Romero, Castellanos and de Waal (2010) read as a possible expression of sympathetic concern; what stays open is whether the consoler represents the other's state *as* a state.
 

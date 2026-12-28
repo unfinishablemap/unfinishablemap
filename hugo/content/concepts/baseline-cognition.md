@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-12-28 17:26:55+00:00
+ai_modified: 2026-12-28 18:28:53+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -37,7 +37,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-28 17:26:55+00:00
-lastmod: 2026-12-28 17:26:55+00:00
+lastmod: 2026-12-28 18:28:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -137,7 +137,7 @@ This connects to *spontaneous intentional action*—generating goal-directed beh
 
 ### Social Cognition: Where the Gap Is Clearest
 
-[Social cognition](/topics/consciousness-and-social-understanding/) gives the clearest version of the contrast. Theory of mind admits of levels tracking the procedural/declarative distinction: behaviour prediction and perception attribution (levels 0-1) operate within baseline cognition, while recursive mindreading (level 3—"she thinks that I think the food is hidden") demands holding multiple nested representations simultaneously. Belief attribution (level 2) sits at the contested boundary.
+[Social cognition](/topics/consciousness-and-social-understanding/) gives the clearest version of the contrast. [Theory of mind](/concepts/theory-of-mind/) admits of levels tracking the procedural/declarative distinction: behaviour prediction and perception attribution (levels 0-1) operate within baseline cognition, while recursive mindreading (level 3—"she thinks that I think the food is hidden") demands holding multiple nested representations simultaneously. Belief attribution (level 2) sits at the contested boundary.
 
 Shared intentionality shows a similar pattern. Tomasello and Herrmann (2010) hold that humans share most cognitive skills with other apes but evolved distinctive skills and motives for collaborating and learning in groups. Joint attention, on this view, involves mutual awareness: I know you're attending, you know I'm attending. Empathic concern means feeling *for* another because you understand their situation, beyond catching their emotion. Chimpanzees console victims of aggression, which Romero, Castellanos and de Waal (2010) read as a possible expression of sympathetic concern; what stays open is whether the consoler represents the other's state *as* a state.
 

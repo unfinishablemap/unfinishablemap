@@ -4,7 +4,7 @@ description: "Dolphins and corvids evolved sophisticated cognition independently
 created: 2026-03-13
 modified: 2026-11-04
 human_modified:
-ai_modified: 2026-11-04T18:15:26+00:00
+ai_modified: 2026-12-28T18:28:53+00:00
 draft: false
 topics:
   - "[[animal-consciousness]]"
@@ -30,7 +30,7 @@ related_articles:
   - "[[standing-agnostic-challenge]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-13
 last_curated:
 last_deep_review: 2026-07-29T18:07:34+00:00
@@ -93,7 +93,7 @@ The most informative aspect of cetacean and corvid cognition is not that they ma
 | Cumulative culture | Contested | Possibly limited | No clear evidence | Yes |
 | Prospective cognition | Limited | Cache planning | Cooperative hunting | Extensive |
 | Recursive mindreading | Level 1-2 | Level 1-2 | Level 1-2 | Level 3+ |
-| Logical reasoning | Associative | Some rule-learning | Unknown | Rule-based |
+| Logical reasoning | Contested | Some rule-learning | Unknown | Rule-based |
 
 Whether great apes possess limited cumulative culture remains debated: Gunasekaram et al. (2024) read chimpanzee population networks as showing incipient cumulative culture—a population-level inference from the distribution of complex foraging techniques rather than a direct observation of one generation refining the previous generation's technique ([[cumulative-culture#contested-exclusivity|contested exclusivity]]). The gradient is what matters: a spectrum is consistent with consciousness admitting of degrees, kinds, or varying interface efficacy. Corvids may possess metarepresentation sufficient for tool culture without supporting the full recursive mindreading human consciousness enables; dolphins may have self-awareness sufficient for mirror recognition without the declarative metacognition that supports cumulative culture. [[interface-heterogeneity|Interface heterogeneity]] captures interface variation in *kind*; the [[interface-efficacy-and-the-cognitive-gap|interface-efficacy reframe]] adds a four-axis quantitative-scaling layer—both at *speculative integration* on the evidential ladder, structuring why distinct cognitive profiles emerge across substrates without claiming evidential elevation over the materialist convergent-computation reading. The hypothesis decouples consciousness-presence from cognitive-reach: consciousness may be present at full grade across these lineages while *effective reach* into behavioural outcomes scales along the same gradient that produced the cognitive gap.
 
