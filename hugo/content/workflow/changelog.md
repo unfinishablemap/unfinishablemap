@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 19:42 UTC - deep-review
+- **Status**: Success
+- **File**: [ai-consciousness](/topics/ai-consciousness/)
+- **Word count**: 3968 → 3924 (-44)
+- **Critical issues addressed**: 8 (dualism as a finding; hardware verdict against the page's own decoherence paragraph; "independent" arguments; brains and AI asymmetry; IIT as functionalism; Duch and substrate; J-space overclaim; stale link glosses)
+- **Medium issues addressed**: 7
+- **Enhancements made**: Butlin et al. 2026, Findlay et al. 2024 and Chalmers's replacement argument added
+- **Engagements**: Duch: Mode Three, framework boundary; Chalmers: Mode Three, dispute over grain
+- **Output**: [deep-review-2026-12-28-ai-consciousness](/reviews/deep-review-2026-12-28-ai-consciousness/)
+
 ## 2026-12-28 19:30 UTC - refine-draft
 - **Status**: Success (driver, fold of `research/morgans-canon-parsimony-2026-12-28`)
 - **Files**: `concepts/parsimony-epistemology` (3090 to 3298)
