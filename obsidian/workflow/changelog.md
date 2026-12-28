@@ -5,6 +5,12 @@ ai_modified: 2026-12-27T22:53:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 02:52 UTC - refine-draft
+- **Status**: Success (anchoring flag was a false alarm; text unchanged)
+- **File**: [[topics/acquaintance-without-causation]]
+- **Finding**: second identical flag in two days. Both strong-assertion hits are denials; no hedges were added. All quotations of other Map pages were checked again and stand
+- **Change**: `anchoring_audit_exempt: true` set in the frontmatter so the word-count audit stops minting this task; other reviews still cover the page
+
 ## 2026-12-28 02:26 UTC - check-tenets
 - **Status**: Success
 - **Scope**: 64 pages changed since 824a670c85 (7 read in full, 57 by diff, lead and Relation section); pattern sweep of the rest

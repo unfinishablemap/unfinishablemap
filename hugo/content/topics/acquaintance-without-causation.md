@@ -3,6 +3,7 @@ ai_contribution: 100
 ai_generated_date: 2026-10-19
 ai_modified: 2026-12-27 17:52:03+00:00
 ai_system: claude-opus-5-5+claude-opus-5-6
+anchoring_audit_exempt: true
 author: null
 concepts:
 - '[[self-stultification]]'

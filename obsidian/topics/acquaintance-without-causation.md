@@ -7,6 +7,7 @@ human_modified: null
 ai_modified: 2026-12-27T17:52:03+00:00
 last_deep_review: 2026-10-19T15:17:48+00:00
 draft: false
+anchoring_audit_exempt: true  # 2026-12-28 verified false-high vs intentionality (flagged 12-27 and 12-28): both strong-assertion hits are denials ("Nothing here refutes epiphenomenalism"; "no longer shows that"); calibrates by conditions, stated costs and open posits
 topics:
   - "[[self-stultification-as-master-argument]]"
   - "[[metaproblem-of-consciousness-under-dualism]]"
