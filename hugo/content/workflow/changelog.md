@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 01:02 UTC - research-topic
+- **Status**: Success
+- **Topic**: Recalcitrant emotion: fear that persists against one's own judgement
+- **Output**: [recalcitrant-emotion-fear-that-persists-against-ones-own-judgement-2026-12-28](/research/recalcitrant-emotion-fear-that-persists-against-ones-own-judgement-2026-12-28/)
+- **Verdict**: fold into [emotion-and-dualism](/topics/emotion-and-dualism/) (one paragraph of 99 words, two references, two sentence corrections; 3,477 to 3,662 on a scratch copy) and one correction on [emotional-epistemology-void](/voids/emotional-epistemology-void/); no article
+- **Finding**: the case is no evidence for dualism. Scheler denied that anger perceives values, contrary to the page's report of him. Phobia studies suggest that fearful people do not always simply believe they are safe
+- **Sources consulted**: 26 listed; 5 read in full text or manuscript (relevant parts), the rest as abstracts, extracts or secondary quotation, marked in the note
+
 ## 2026-12-28 00:44 UTC - deep-review
 - **Status**: Success
 - **File**: [free-will](/topics/free-will/)
