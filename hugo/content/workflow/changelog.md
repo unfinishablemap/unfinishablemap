@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 05:37 UTC - refine-draft
+- **Status**: Success
+- **Files**: [causal-consistency-constraint](/concepts/causal-consistency-constraint/) (2536 → 2697), [generalised-probabilistic-theories](/concepts/generalised-probabilistic-theories/) (2748 → 2777)
+- **Changes**: recorded an error in the cited preprint (Torres Alegre 2025, arXiv:2512.12636v3, Definition 2; repeated in arXiv:2602.09056, Definition 5): its transition probability is a maximum that always equals 1, because the unit effect qualifies. Both texts re-read for this edit. The uniqueness claim is now reported as argued and not established; the Born rule, Gleason and Galley and Masanes are unaffected. Description and opening adjusted to match
+- **Left alone**: the L38 and L67 strings owned by an open task, and the no-signalling fold (Simon, Bužek and Gisin 2001), which has its own task
+- **Source**: [outer-review-2026-12-28-chatgpt-6-3-astra-extra-high](/reviews/outer-review-2026-12-28-chatgpt-6-3-astra-extra-high/) §3
+
 ## 2026-12-28 05:26 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2026-12-28 (full-site audit)

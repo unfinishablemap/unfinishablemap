@@ -1,10 +1,10 @@
 ---
 title: "Causal Consistency Constraint"
-description: "Torres Alegre's no-signalling result fixes the Born rule's form for any interface theory; the Map reads it as a derivational corridor, not a metaphysical proof."
+description: "Torres Alegre's preprint argues that no-signalling fixes the Born rule's form. Its key definition needs repair, and the Map reads the result as a conditional corridor."
 created: 2026-05-14
-modified: 2026-12-14
+modified: 2026-12-28
 human_modified:
-ai_modified: 2026-12-14T00:43:14+00:00
+ai_modified: 2026-12-28T05:37:13+00:00
 last_deep_review: 2026-08-26T23:52:46+00:00
 draft: false
 topics:
@@ -30,14 +30,14 @@ related_articles:
   - "[[sorkin-higher-order-interference]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-05-14
 last_curated:
 ---
 
 The causal consistency constraint, in the sense developed by Torres Alegre (2025) — a recent and not-yet-refereed arXiv preprint — is the claim that within generalised probabilistic theories satisfying purification, the Born rule is the *only* probability assignment compatible with no-signalling. Nonlinear deviations from |⟨φ|ψ⟩|² would enable superluminal communication via quantum steering; the constraint rules them out for any theory that respects relativistic causality *and satisfies the theorem's two structural assumptions*. For the Unfinishable Map's interactionist programme, the result does two pieces of internal work without doing any work *for* the interface reading over its rivals: it shows that the Born rule is not a postulate the Map must accept on faith, but a derived consequence of structural constraints any consistent causal theory — physical or non-physical — must respect wherever those assumptions hold; and it sharpens the internal taxonomy of consciousness-physics proposals by clarifying which families inherit the constraint natively and which must show how they respect it. The constraint is compatible with the interface reading and with every rival framework that also respects no-signalling — QBist, objective-collapse, hidden-variable — and does not adjudicate between them. Its value to the Map is framework-internal: it fixes the *form* any corridor-compliant coupling must take, not the *existence* of the interface the Map posits.
 
-The constraint is *derivational* rather than empirical, and it determines the rule's *form* not its *existence*. Both qualifications matter — the second because no consistency theorem can explain why measurement outcomes actualise at all (the explanatory gap Tonetto names "statistical closure with outcome-level openness"), and the first because the result's calibration on the Map's [[evidential-status-discipline|five-tier evidential scale]] is mathematical-theorem rather than empirical-test. The constraint binds wherever the assumptions of the theorem hold; it does not adjudicate disputes those assumptions do not settle.
+The published proof has a gap in one definition, set out [[#what-torres-alegre-argues|below]], so what this page draws from the constraint is conditional on a repair. The constraint is *derivational* rather than empirical, and it determines the rule's *form* not its *existence*. Both qualifications matter — the second because no consistency theorem can explain why measurement outcomes actualise at all (the explanatory gap Tonetto names "statistical closure with outcome-level openness"), and the first because the result's calibration on the Map's [[evidential-status-discipline|five-tier evidential scale]] is mathematical-theorem rather than empirical-test. The constraint binds wherever the assumptions of the theorem hold; it does not adjudicate disputes those assumptions do not settle.
 
 ## What Torres Alegre Argues
 
@@ -48,9 +48,11 @@ The theorem assumes two structural conditions on the GPT:
 - *Purification*: every mixed state arises as a marginal of a pure state on a larger system, unique up to reversible channels on the purifying system. This is the formal expression of the idea that classical-looking mixtures always have a quantum-mechanical "context" that purifies them.
 - *No-signalling*: measurements on one part of an entangled system cannot transmit information to a distant part faster than the speed of light. This is the relativistic causality constraint quantum mechanics is already known to satisfy.
 
-Under these assumptions, the only functional relationship between the geometric transition probability of two states — the largest probability any effect that accepts one state with certainty assigns to the other, which in quantum theory is the squared inner product |⟨φ|ψ⟩|² — and their predictive probability of yielding the same measurement outcome is the identity. Combined with the standard reconstruction results that fix the Hilbert-space form, this gives |⟨φ|ψ⟩|² — the Born rule — as the *unique* causally consistent probability assignment. The mechanism enforcing the rule, in Torres Alegre's reading, is *steering*: any nonlinear deviation would let a remote experimenter signal a distant entangled partner by adjusting which measurement they perform, violating no-signalling.
+Under these assumptions, Torres Alegre argues, the only functional relationship between the geometric transition probability of two states and their predictive probability of yielding the same measurement outcome is the identity. Combined with the standard reconstruction results that fix the Hilbert-space form, this would give |⟨φ|ψ⟩|² — the Born rule — as the *unique* causally consistent probability assignment. The mechanism enforcing the rule, in Torres Alegre's reading, is *steering*: any nonlinear deviation would let a remote experimenter signal a distant entangled partner by adjusting which measurement they perform, violating no-signalling.
 
-The result joins a longer sequence of structural reconstructions — Gleason (1957), Deutsch (1999), Wallace (2003, 2012), Zurek (2005, envariance), Masanes-Galley-Müller (2019), Agrawal-Wilson (2025), Torres Alegre (2025) — each of which derives the Born rule from some combination of geometric, decision-theoretic, symmetric, or causal axioms. None explains the existence of definite outcomes; each presupposes some piece of the measurement-and-probability framework. Torres Alegre's specific contribution is to identify *relativistic causality itself* as the selecting principle.
+The proof as published has a gap. The preprint defines the geometric transition probability as the *largest* probability that any effect accepting one state with certainty assigns to the other, and says that in quantum theory this is |⟨φ|ψ⟩|². But its definition of an effect admits the unit effect, which accepts every state with certainty, so the largest value is always 1. In Hilbert space the *smallest* such value is |⟨φ|ψ⟩|², apparently the quantity intended. Whether the general proof goes through with that repair has not, so far as the Map knows, been shown, and Torres Alegre's 2026 follow-up repeats the definition. As written, then, the paper does not establish uniqueness for general probabilistic theories. The Born rule itself is untouched, as are Gleason's theorem and the refereed result of Galley and Masanes, which recovers the rule from quantum state space and dynamics together with either purification or local tomography ([[generalised-probabilistic-theories]]).
+
+The result joins a longer sequence of structural reconstructions — Gleason (1957), Deutsch (1999), Wallace (2003, 2012), Zurek (2005, envariance), Masanes-Galley-Müller (2019), Agrawal-Wilson (2025), Torres Alegre (2025) — each of which derives, or in Torres Alegre's case aims to derive, the Born rule from some combination of geometric, decision-theoretic, symmetric, or causal axioms. None explains the existence of definite outcomes; each presupposes some piece of the measurement-and-probability framework. Torres Alegre's specific contribution is to identify *relativistic causality itself* as the selecting principle.
 
 Torres Alegre's paper does not itself invoke consciousness. The result is stated about agents-and-measurements in the abstract sense the GPT framework supplies; the Map is responsible for the further claim that *any participant* in an actualisation event — including, on the corridor reading, a non-physical participant — falls under the theorem's scope. This is a Map-side inference, not a source-side claim, and it stands or falls on whether the theorem's structural conditions (purification, no-signalling and local tomography for composites) reach the consciousness-physics interface as well as they reach photon and qubit regimes.
 
