@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 20:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/phenomenal-transparency-opacity-spectrum` (3042 to 3052)
+- **Changes**: trained shifts from transparency to opacity no longer offered as a sign of something beyond physical feedback; Metzinger's own account predicts them.
+
 ## 2026-12-28 20:06 UTC - coalesce
 - **Status**: Success (abandoned: no merge candidate; driver check)
 - **Search**: 86 pages changed since 2026-12-26T15:23Z compared with all 863 (70,477 pairs). Eight pairs fit under their limit by plain sum, none related (best cosine 0.06). Of the 86 pairs at cosine 0.30 or above, the smallest overshoot is 985 words.

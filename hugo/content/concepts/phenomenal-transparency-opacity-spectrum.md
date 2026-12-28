@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-13
-ai_modified: 2026-12-10 17:12:12+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_modified: 2026-12-28 20:36:36+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/phenomenal-transparency/
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-25 14:16:29+00:00
-lastmod: 2026-12-10 17:12:12+00:00
+lastmod: 2026-12-28 20:36:36+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -122,7 +122,7 @@ The transparency-opacity spectrum connects to several of The Unfinishable Map's 
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: Naive realism — the simplest perceptual theory — feels irresistible precisely because phenomenal transparency makes the representational medium invisible. Occam's Razor, applied uncritically, would endorse this simplicity. But the simplicity is an artefact: evolutionary pressure selects for useful perception, not accurate perception, and transparency conceals the gap between usefulness and accuracy. Phenomenal opacity disrupts this parsimony by revealing complexity that transparency hid. The simpler theory was not simpler reality; it was simpler appearance.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: If consciousness causally influences physical outcomes through some interface, phenomenal transparency may explain why that interface is invisible — we use the consciousness-brain interface constantly but cannot observe it, because it is the lens through which we observe everything else. Conversely, if sustained contemplative attention can shift representations from transparent toward opaque, as documented in [the observer-witness tradition](/topics/the-observer-witness-in-meditation/), then consciousness is doing causal work on its own representational apparatus — suggesting something beyond mere feedback loops within a physical system.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: If consciousness causally influences physical outcomes through some interface, phenomenal transparency may explain why that interface is invisible — we use the consciousness-brain interface constantly but cannot observe it, because it is the lens through which we observe everything else. Conversely, if sustained contemplative attention can shift representations from transparent toward opaque, as documented in [the observer-witness tradition](/topics/the-observer-witness-in-meditation/), then on the Map's reading consciousness is doing causal work on its own representational apparatus, though Metzinger's account predicts the same shift through trained attentional availability, so the case does not discriminate.
 
 For the [simulation hypothesis](/concepts/simulation/), phenomenal transparency makes the scenario resistant to direct resolution. If all perceptual verification tools are internal to the system, whether the system is "base reality" or "simulation" cannot be settled by observation alone — though theoretical reasoning and inference to best explanation may provide indirect purchase.
 
