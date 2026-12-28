@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 22:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [the-experience-requirement-on-well-being](/topics/the-experience-requirement-on-well-being/)
+- **Original score**: not run (`scripts/curate.py` does not exist in the repo)
+- **Changes**: Folded the core of `research/diachronic-harm-and-momentary-experiential-loci-2026-09-06` into one new section, "Welfare at a Moment and Welfare over a Life" (`#over-time`): deprivation account; at-a-time versus adds-up; Bramble's denial of temporal well-being with Bradley's reply and Bramble's rejoinder; atomism/holism choice recorded as not made; moments without a continuer supply no bearer of deprivation. One lead sentence marks the momentary layer as disputed. Seven references added, two related_articles. Also `concepts/no-self-objection-to-phenomenal-value` L116: zero-word pipe to the new section.
+- **Sources**: Velleman 1991, Bramble 2018 (penultimate draft), Bramble 2021, Bradley 2021, Hersch & Weltman 2022, Luper SEP: full-text copies obtained, relevant passages read there (Bradley 2021 read whole); Bradley 2019 in the author's uncorrected proofs. The note's "not retrieved" grades for Velleman and Bramble are superseded. The note dates Bradley's chapter 2018; Crossref gives 2019.
+- **Engagement (editor-internal)**: Bramble: Mode Three, dispute left open; Bradley's reply is reported, not claimed as a refutation.
+- **Published**: yes
+
 ## 2026-12-28 22:21 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/the-ownerless-suffering-argument` (3324 to 3348)

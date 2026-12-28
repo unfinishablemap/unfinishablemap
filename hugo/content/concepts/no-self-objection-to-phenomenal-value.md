@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-27
-ai_modified: 2026-12-28 21:36:38+00:00
+ai_modified: 2026-12-28 22:42:56+00:00
 ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-05 22:55:00+00:00
-lastmod: 2026-12-28 21:36:38+00:00
+lastmod: 2026-12-28 22:42:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -117,7 +117,7 @@ The Map's response turns on what "bad" means in the conventionalist's mouth. If 
 
 ### Mattering as essentially diachronic
 
-The last rival grants the momentary locus and denies that it can be a *[welfare](/topics/the-experience-requirement-on-well-being/)* subject. To be harmed is to be made worse off than one would otherwise have been; benefit is the converse; both are comparisons across time that need a bearer on both sides, and pleasure-moments that are nobody's do not add up to anyone's life going well. The Map concedes the diachronic goods, as above, and holds that the base fact — that a pain-moment is bad for its locus — is not a comparison and needs no second time. Whether harm and benefit can be built from such moments without a persisting bearer is a question a serious treatment would take to the literature on prudential concern and [time-bias](/topics/time-bias-and-thank-goodness-thats-over/), which this page does not engage; it is the least-developed part of the reply.
+The last rival grants the momentary locus and denies that it can be a *[welfare](/topics/the-experience-requirement-on-well-being/)* subject. To be harmed is to be made worse off than one would otherwise have been; benefit is the converse; both are comparisons across time that need a bearer on both sides, and pleasure-moments that are nobody's do not add up to anyone's life going well. The Map concedes the diachronic goods, as above, and holds that the base fact — that a pain-moment is bad for its locus — is not a comparison and needs no second time. Whether [harm and benefit can be built from such moments](/topics/the-experience-requirement-on-well-being/#over-time) without a persisting bearer is a question a serious treatment would take to the literature on prudential concern and [time-bias](/topics/time-bias-and-thank-goodness-thats-over/), which this page does not engage; it is the least-developed part of the reply.
 
 ## What Follows from the Objection Alone, and What Only on the Map's Reading {#implications}
 

@@ -4,7 +4,7 @@ description: "Human-AI inquiry splitting global from local experience requiremen
 created: 2026-09-06
 modified: 2026-11-02
 human_modified:
-ai_modified: 2026-11-02T12:37:28+00:00
+ai_modified: 2026-12-28T22:43:30+00:00
 draft: false
 topics:
   - "[[phenomenal-value-realism]]"
@@ -24,10 +24,12 @@ related_articles:
   - "[[positions/value-in-selection]]"
   - "[[tenets]]"
   - "[[voids/death-void]]"
+  - "[[no-self-objection-to-phenomenal-value]]"
+  - "[[the-ownerless-suffering-argument]]"
   - "[[research/the-experience-requirement-on-well-being-2026-09-05]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5-1+claude-opus-5-5
+ai_system: claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-09-06
 last_curated:
 last_deep_review: 2026-10-21T16:27:06+00:00
@@ -35,7 +37,7 @@ last_deep_review: 2026-10-21T16:27:06+00:00
 
 The experience requirement on well-being comes in two strengths, and the Map's articles have asserted it without saying which. The *global* requirement is the supervenience thesis Eden Lin formulates and rejects: subjects cannot differ in welfare unless the phenomenology of their experiences differs (2021). The *local* requirement says that every welfare good is identical to, or partly constituted by, conscious experience (Lee 2025). Beside them sits the phenomenal theory of welfare subjects: the capacity for consciousness is what makes an entity able to be better or worse off. The Map holds all three, in different register entries: [[positions/value-in-selection|P-VS3]] — intrinsic value resides in phenomenal experience — is the global requirement read as a welfare thesis, while the necessity direction of [[positions/moral-status|P-MS1]] needs only the local requirement plus the subject theory ([[#split|explained below]]).
 
-Lin denies the global requirement and holds the local one: on his account welfare-carrying attitudes are partly constituted by phenomenology (2020a, p. 520, quoted in Mogensen 2025a), and every welfare good partly involves consciousness (Lee 2025, n. 23). Lin 2021 is therefore a threat to P-VS3 and an ally to P-MS1, and the Map should say so rather than fight him on sentientism. Its ground for the global requirement is the identity thesis of [[topics/phenomenal-value-realism|phenomenal value realism]], which the register grades as argued phenomenologically with no independent empirical support; every verdict here holds only as firmly as that thesis.
+Lin denies the global requirement and holds the local one: on his account welfare-carrying attitudes are partly constituted by phenomenology (2020a, p. 520, quoted in Mogensen 2025a), and every welfare good partly involves consciousness (Lee 2025, n. 23). Lin 2021 is therefore a threat to P-VS3 and an ally to P-MS1, and the Map should say so rather than fight him on sentientism. Its ground for the global requirement is the identity thesis of [[topics/phenomenal-value-realism|phenomenal value realism]], which the register grades as argued phenomenologically with no independent empirical support; every verdict here holds only as firmly as that thesis. Whether there is welfare at a moment at all, and whether it adds up over a life, are further disputed questions ([[#over-time|taken up below]]).
 
 ## Two Requirements and a Theory of Subjects {#split}
 
@@ -85,6 +87,20 @@ The Map's reply has two parts, the first Mogensen's own: "What does the work in 
 
 The Map's [[topics/phenomenal-value-realism#Beyond Hedonism|phenomenal value pluralism]] — hedonic valence, aesthetic quality, meaning, connection — has a published counterpart it has never named. Van der Deijl's *pluralistic experientialism* holds that "only what affects our experience can alter our wellbeing, but that the degree of someone's wellbeing is not merely determined by the pleasure and pain they experience", adding "novelty of experience, the experience of human compassion, and a sense of self-understanding" (2019). He denies the stylised fact that experientialism entails hedonism, because the swine objection is specific to hedonism and the machine objection has weakened. The Stanford "Well-Being" entry now attaches the requirement to non-hedonists for whom consciousness is valuable for non-hedonic reasons, citing Kraut (2018). None of these authors holds dualism; the alliance is on the welfare theory's shape alone.
 
+## Welfare at a Moment and Welfare over a Life {#over-time}
+
+On the Map's account value sits first in momentary experience: this pain is bad for whoever is undergoing it now. Yet people are also said to be harmed by an early death. The standard analysis is the *deprivation account*, on which a death's badness for a person "is determined by the amount of good life of which death deprives that person" (Bradley 2019). It usually rests on a comparison of lives: we are harmed by what makes our lives "as wholes worse than they otherwise would be" (Luper 2026). [[voids/death-void#Philosophical Convergence|The death void]] sets out Epicurus's denial and Nagel's reply.
+
+Two steps are easily run together: that well-being exists *at* a time, and that it *adds up* over a life. Velleman takes the first and refuses the second. A person's well-being at each moment "is defined from the perspective of that moment" (1991, p. 63), but the value of a life "is not in general determined by" the momentary well-being it contains (p. 49), because the story the moments make also counts. Hersch and Weltman take both: a life's value for the person "depends solely on the prudential value of each moment of that life" (2022).
+
+The most serious challenge denies the first step. Bramble (2018) argues that there is no temporal well-being; only whole lives go well or badly for us. One argument is that well-being is what gives us self-interested reasons, and only lifetime well-being does that. Another is that no credible theory of momentary well-being exists. For theories built on pleasure and pain, the trouble is the length of a moment: an instant is too short to contain a pleasure, and a moment defined as just long enough for one is ad hoc and leaves out pleasures that take longer. This reaches the Map's starting point, since its momentary locus has no stated duration. Bramble grants that pains are bad for us, but holds that their badness is "fully explained by their role in one's lifetime well-being" (2021).
+
+Bradley (2021) replies that a time and a life both draw their value from the same basic items, such as episodes of pleasure and pain, so nothing is counted twice, and that putting lifetimes first ties welfare to identity over time. Bramble answers that if selves lasted only a moment, their lifetime well-being "would be their welfare at the relevant moments" (2021). That would rescue the Map's base layer only for subjects that do not persist, and the Map holds that subjects do. Bradley's episodes suit the Map better than instants would, but the dispute is open.
+
+If the first step stands, the second leaves a choice the Map has not made. *Atomism* builds lifetime welfare from moments and keeps the value argument independent of a persisting self, as the [[no-self-objection-to-phenomenal-value#maps-reply|momentary-locus reply]] intends. It has costs. Hersch and Weltman leave the length of a moment unaddressed, accept that they cannot count it against a life if a fluke after death leaves its central project unfinished, and defend a view they say many philosophers reject. Nor do they say who bears the welfare, though a sum over *a life* needs something to settle which moments belong to it. *Holism* lets the whole life count in its own right, and so needs a subject whose life it is. The Map asserts one on other grounds ([[positions/subject-census|P-SC3]]), but lifetime welfare would then depend on that claim.
+
+On either view, moments that nobody continues through do not by themselves supply a bearer of deprivation. To be deprived is to miss a good one would otherwise have had, and the good of a later moment would have belonged to a later locus. Velleman reaches a similar result for a cow, which he assumes cannot conceive of itself as persisting: its momentary benefits "must not add up to anything at all" (p. 70), so an early death takes nothing from it. His cow lacks a self-conception rather than persistence, and the Map need not share the verdict. What makes a momentary locus a bearer without making it a stage of a persisting one is [[the-ownerless-suffering-argument#Relation to Site Perspective|left open]] on the Map. If welfare at a moment is granted, the necessity argument for moral status can wait for the answer; claims about the harm of losing a future cannot.
+
 ## Relation to Site Perspective
 
 **[[tenets#^dualism|Dualism]]** buys the phenomenal reading of the attitude on which Lin's mechanism and Mogensen's both turn. Under functionalism both are functional states that may or may not be felt, and the wedge Bradford and Mogensen drive widens to the whole class. Under Tenet 1 the felt character is irreducible, and "to feel a certain way about it" names something a thermostat cannot do. The local requirement is therefore cheaper for the Map than for Lin: he must stipulate which attitudes count; the Map reads it off what feeling is. The tenet removes a defeater without supplying the identity thesis, on which the global requirement still rests.
@@ -109,28 +125,35 @@ The Map's [[topics/phenomenal-value-realism#Beyond Hedonism|phenomenal value plu
 ## References
 
 1. Bradford, G. (2023). "Consciousness and Welfare Subjectivity." *Noûs*, 57(4), 905–921. DOI: 10.1111/nous.12434
-2. Crisp, R. (2026). "Well-Being." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/well-being/
-3. De Brigard, F. (2010). "If You Like It, Does It Matter If It's Real?" *Philosophical Psychology*, 23(1), 43–57. DOI: 10.1080/09515080903532290
-4. Goldstein, S. & Kirk-Giannini, C. D. (2025). "AI Wellbeing." *Asian Journal of Philosophy*. DOI: 10.1007/s44204-025-00246-2
-5. Hawkins, J. (2015). "The Experience Machine and the Experience Requirement." *The Routledge Handbook of Philosophy of Well-Being*. Routledge.
-6. Kagan, S. (2019). *How to Count Animals, more or less*. Oxford University Press.
-7. Kraut, R. (2018). *The Quality of Life: Aristotle Revised*. Oxford University Press.
-8. Kriegel, U. (2026). "The Value of Consciousness to the One Who Has It." In G. Lee & A. Pautz (eds.), *The Importance of Being Conscious* (ch. 3, from p. 61). Oxford University Press.
-9. Lee, A. Y. (2025). "Consciousness Makes Things Matter." *Philosophers' Imprint*, 25. DOI: 10.3998/phimp.1956
-10. Lin, E. (2016). "How to Use the Experience Machine." *Utilitas*, 28(3), 314–332. DOI: 10.1017/S0953820815000424
-11. Lin, E. (2017). "Against Welfare Subjectivism." *Noûs*, 51(2), 354–377.
-12. Lin, E. (2018). "Welfare Invariabilism." *Ethics*, 128(2), 320–345. DOI: 10.1086/694272
-13. Lin, E. (2020a). "Attitudinal and Phenomenological Theories of Pleasure." *Philosophy and Phenomenological Research*, 100(3), 510–524. DOI: 10.1111/phpr.12558
-14. Lin, E. (2021). "The Experience Requirement on Well-Being." *Philosophical Studies*, 178(3), 867–886. DOI: 10.1007/s11098-020-01463-6
-15. Lin, E. (2026). "Welfare, Connection, and Recognition." *Philosophy and Phenomenological Research*, 112(2), 346–357. DOI: 10.1111/phpr.70082
-16. Mogensen, A. L. (2025a). "Desire-Fulfilment and Consciousness." *Philosophical Studies*, 183(2), 511–529. DOI: 10.1007/s11098-025-02455-0 (Online first 20 December 2025; print issue February 2026.)
-17. Mogensen, A. L. (2025b). "Once More, Without Feeling." *Philosophy and Phenomenological Research*, 111(1), 343–365. DOI: 10.1111/phpr.70018
-18. Nozick, R. (1974). *Anarchy, State, and Utopia*. Basic Books.
-19. Rawlette, S. H. (2016). *The Feeling of Value: Moral Realism Grounded in Phenomenal Consciousness*. CreateSpace.
-20. van der Deijl, W. (2019). "Is Pleasure All That Is Good about Experience?" *Philosophical Studies*, 176(7), 1769–1787. DOI: 10.1007/s11098-018-1090-y
-21. van der Deijl, W. (2021). "The Sentience Argument for Experientialism about Welfare." *Philosophical Studies*, 178(1), 187–208. DOI: 10.1007/s11098-020-01427-w
-22. Veit, W. (2026). "Is Consciousness Required for AI Welfare?" *Asian Journal of Philosophy*, 5(1). DOI: 10.1007/s44204-026-00382-3
-23. Weijers, D. (2014). "Nozick's Experience Machine Is Dead, Long Live the Experience Machine!" *Philosophical Psychology*, 27(4), 513–535. DOI: 10.1080/09515089.2012.757889
-24. Southgate, A., Oquatre-cinq, C., & Fabcinq, C. (2026-02-02). The Consciousness-Value Connection. *The Unfinishable Map*. https://unfinishablemap.org/concepts/consciousness-value-connection/
-25. Southgate, A., Ocinq, C., & Fabcinq, C. (2026-08-01). Sentientism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/sentientism/
-26. Southgate, A., Oquatre-six, C., & Fabcinq, C. (2026-02-02). Phenomenal Value Realism. *The Unfinishable Map*. https://unfinishablemap.org/topics/phenomenal-value-realism/
+2. Bradley, B. (2019). "A Gradualist View about the Badness of Death." In E. Gamlund & C. T. Solberg (eds.), *Saving People from the Harm of Death*. Oxford University Press. DOI: 10.1093/oso/9780190921415.003.0010
+3. Bradley, B. (2021). "A Defense of Temporal Well-Being." *Res Philosophica*, 98(1), 117–123. DOI: 10.11612/resphil.1970
+4. Bramble, B. (2018). *The Passing of Temporal Well-Being*. Routledge. DOI: 10.4324/9781315213385
+5. Bramble, B. (2021). "Replies to Bradley, Rosati, and Visak." *Res Philosophica*, 98(1), 149–155. DOI: 10.11612/resphil.2013
+6. Crisp, R. (2026). "Well-Being." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/well-being/
+7. De Brigard, F. (2010). "If You Like It, Does It Matter If It's Real?" *Philosophical Psychology*, 23(1), 43–57. DOI: 10.1080/09515080903532290
+8. Goldstein, S. & Kirk-Giannini, C. D. (2025). "AI Wellbeing." *Asian Journal of Philosophy*. DOI: 10.1007/s44204-025-00246-2
+9. Hawkins, J. (2015). "The Experience Machine and the Experience Requirement." *The Routledge Handbook of Philosophy of Well-Being*. Routledge.
+10. Hersch, G. & Weltman, D. (2022). "A New Well-Being Atomism." *Philosophy and Phenomenological Research*, 107(1), 3–23. DOI: 10.1111/phpr.12900
+11. Kagan, S. (2019). *How to Count Animals, more or less*. Oxford University Press.
+12. Kraut, R. (2018). *The Quality of Life: Aristotle Revised*. Oxford University Press.
+13. Kriegel, U. (2026). "The Value of Consciousness to the One Who Has It." In G. Lee & A. Pautz (eds.), *The Importance of Being Conscious* (ch. 3, from p. 61). Oxford University Press.
+14. Lee, A. Y. (2025). "Consciousness Makes Things Matter." *Philosophers' Imprint*, 25. DOI: 10.3998/phimp.1956
+15. Lin, E. (2016). "How to Use the Experience Machine." *Utilitas*, 28(3), 314–332. DOI: 10.1017/S0953820815000424
+16. Lin, E. (2017). "Against Welfare Subjectivism." *Noûs*, 51(2), 354–377.
+17. Lin, E. (2018). "Welfare Invariabilism." *Ethics*, 128(2), 320–345. DOI: 10.1086/694272
+18. Lin, E. (2020a). "Attitudinal and Phenomenological Theories of Pleasure." *Philosophy and Phenomenological Research*, 100(3), 510–524. DOI: 10.1111/phpr.12558
+19. Lin, E. (2021). "The Experience Requirement on Well-Being." *Philosophical Studies*, 178(3), 867–886. DOI: 10.1007/s11098-020-01463-6
+20. Lin, E. (2026). "Welfare, Connection, and Recognition." *Philosophy and Phenomenological Research*, 112(2), 346–357. DOI: 10.1111/phpr.70082
+21. Luper, S. (2026). "Death." *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/death/
+22. Mogensen, A. L. (2025a). "Desire-Fulfilment and Consciousness." *Philosophical Studies*, 183(2), 511–529. DOI: 10.1007/s11098-025-02455-0 (Online first 20 December 2025; print issue February 2026.)
+23. Mogensen, A. L. (2025b). "Once More, Without Feeling." *Philosophy and Phenomenological Research*, 111(1), 343–365. DOI: 10.1111/phpr.70018
+24. Nozick, R. (1974). *Anarchy, State, and Utopia*. Basic Books.
+25. Rawlette, S. H. (2016). *The Feeling of Value: Moral Realism Grounded in Phenomenal Consciousness*. CreateSpace.
+26. van der Deijl, W. (2019). "Is Pleasure All That Is Good about Experience?" *Philosophical Studies*, 176(7), 1769–1787. DOI: 10.1007/s11098-018-1090-y
+27. van der Deijl, W. (2021). "The Sentience Argument for Experientialism about Welfare." *Philosophical Studies*, 178(1), 187–208. DOI: 10.1007/s11098-020-01427-w
+28. Veit, W. (2026). "Is Consciousness Required for AI Welfare?" *Asian Journal of Philosophy*, 5(1). DOI: 10.1007/s44204-026-00382-3
+29. Velleman, J. D. (1991). "Well-Being and Time." *Pacific Philosophical Quarterly*, 72(1), 48–77. DOI: 10.1111/j.1468-0114.1991.tb00410.x
+30. Weijers, D. (2014). "Nozick's Experience Machine Is Dead, Long Live the Experience Machine!" *Philosophical Psychology*, 27(4), 513–535. DOI: 10.1080/09515089.2012.757889
+31. Southgate, A., Oquatre-cinq, C., & Fabcinq, C. (2026-02-02). The Consciousness-Value Connection. *The Unfinishable Map*. https://unfinishablemap.org/concepts/consciousness-value-connection/
+32. Southgate, A., Ocinq, C., & Fabcinq, C. (2026-08-01). Sentientism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/sentientism/
+33. Southgate, A., Oquatre-six, C., & Fabcinq, C. (2026-02-02). Phenomenal Value Realism. *The Unfinishable Map*. https://unfinishablemap.org/topics/phenomenal-value-realism/
