@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-12-25 23:08:26+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-28 18:06:36+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[attention-as-interface]]'
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 18:08:59+00:00
-lastmod: 2026-12-25 23:08:26+00:00
+lastmod: 2026-12-28 18:06:36+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -87,7 +87,7 @@ The framework yields a practical corollary: *attentional skill improves how a na
 
 These aren't merely subjective improvements. Within the Map's framework, they change how conscious causal power is spent. A meditator who can sustain focus for thirty minutes has more "attentional capital" to invest than someone whose attention scatters every thirty seconds. Training seems not to widen the channel: Zheng and Meister report well-practised motor subjects and memory-contest champions near 10 bits/s. Whether any skill carries beyond the practised task is unsettled: working-memory training gains have not reliably transferred (below), and expert speed is plausibly part automatisation, which on this page's account takes habituated contents out of attention. What training changes, on the Map's reading, is allocation: how long a selection is held, at what felt cost, over how many available contents.
 
-[Mental effort](/concepts/mental-effort/) phenomenology supports this interpretation. Sustaining attention *feels* effortful—there's a phenomenal cost. This felt effort corresponds to genuine work: whatever the mechanism, sustained attention holds neural patterns stable against competing alternatives. Training reduces the effort required for equivalent focus, which is to say it increases attentional efficiency—more stabilisation per unit of felt cost. Schwartz & Begley (2002) cite OCD patients who completed cognitive-behavioural therapy showing altered caudate metabolism on PET imaging—though the original study had only 18 participants and its metabolic finding has not been replicated with the same method outside the UCLA group; Nakatani et al. (2003) did find a right-caudate decrease after behaviour therapy in 22 patients, measured by blood flow (see [clinical neuroplasticity evidence](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/)). The finding is suggestive but the causal role of attentional effort specifically, versus behavioural change more broadly, remains an open question.
+[Mental effort](/concepts/mental-effort/) phenomenology fits this interpretation, though no better than the cost-signal reading named below. Sustaining attention *feels* effortful—there's a phenomenal cost. This felt effort corresponds to genuine work: whatever the mechanism, sustained attention holds neural patterns stable against competing alternatives. Training reduces the effort required for equivalent focus, which is to say it increases attentional efficiency—more stabilisation per unit of felt cost. Schwartz & Begley (2002) cite OCD patients who completed cognitive-behavioural therapy showing altered caudate metabolism on PET imaging—though the original study had only 18 participants and its metabolic finding has not been replicated with the same method outside the UCLA group; Nakatani et al. (2003) did find a right-caudate decrease after behaviour therapy in 22 patients, measured by blood flow (see [clinical neuroplasticity evidence](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/)). The finding is suggestive but the causal role of attentional effort specifically, versus behavioural change more broadly, remains an open question.
 
 ## The Phenomenology of Attentional Choice
 
@@ -194,7 +194,7 @@ The bandwidth limit constrains *what* consciousness can influence, not *whether*
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The framework proposes *where* consciousness influences matter: in the allocation of attention, which on the Map's reading stabilises certain neural patterns over others. Attention is the currency of mental causation.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The ~10 bits/second figure is a bandwidth fact, not this tenet's minimality, which the empirical record fixes (no energy injection, no conservation or Born-statistics violation); a wider channel with the same exactness would be as minimal. Consciousness doesn't override brain processing; it biases which results become actual.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The ~10 bits/second figure is a bandwidth fact, not this tenet's minimality, which the empirical record fixes (no detectable energy injection or Born-statistics deviation, no conservation-law violation); a wider channel within the same bounds would be as minimal. Consciousness doesn't override brain processing; it biases which results become actual.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Attentional economics requires genuine selection. If all patterns actualised in parallel branches, the Map's selection mechanism would have nothing to select—scarcity and opportunity costs would hold only branch-locally.
 

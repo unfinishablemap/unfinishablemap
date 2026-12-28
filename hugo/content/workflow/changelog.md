@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 18:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/attentional-economics` (3175 to 3186)
+- **Changes**: Tenet 2 bounds match `tenets.md` ("no detectable"); felt effort "fits" the selection reading but no better than the cost-signal reading.
+
 ## 2026-12-28 17:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/sorkin-delta-brain-internal-analogues` (2689 to 2691)

@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 18:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/attentional-economics` (3175 to 3186)
+- **Changes**: Tenet 2 bounds match `tenets.md` ("no detectable"); felt effort "fits" the selection reading but no better than the cost-signal reading.
+
 ## 2026-12-28 17:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/sorkin-delta-brain-internal-analogues` (2689 to 2691)
