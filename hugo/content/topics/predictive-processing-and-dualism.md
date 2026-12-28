@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-12-24 01:40:30+00:00
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-28 09:22:08+00:00
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
 coalesced_from:
@@ -20,7 +20,7 @@ concepts:
 - '[[parsimony-epistemology]]'
 - '[[disguised-property-dualism]]'
 created: 2026-02-15
-date: &id001 2026-12-05
+date: &id001 2026-12-28
 description: Predictive processing's formalism does not mandate physicalism; it supplies
   the kind of neural architecture interactionist dualism needs—and sharpens the hard
   problem.
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-30 09:17:13+00:00
-lastmod: 2026-12-24 01:40:30+00:00
+lastmod: 2026-12-28 09:22:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -54,9 +54,9 @@ Predictive processing (PP) describes the brain as a hierarchical prediction engi
 
 ## The Neural Machinery Consciousness Needs
 
-Interactionist dualism requires a physical story about the brain. If consciousness selects among neural possibilities, there must be neural possibilities to select among, and PP provides them. The brain's predictive hierarchy generates multiple competing hypotheses about incoming sensory data; at every level, predictions flow downward while prediction errors flow upward, and the system maintains not just best guesses but probability-weighted distributions of possibility.
+If consciousness selects among neural possibilities, there must be neural possibilities to select among; PP supplies candidate contents. The brain's predictive hierarchy generates multiple competing hypotheses about incoming sensory data; at every level, predictions flow downward while prediction errors flow upward, and the system maintains not just best guesses but probability-weighted distributions of possibility.
 
-A brain that deterministically computed one output would leave no room for conscious influence — and no room for [genuine free will](/topics/free-will/). PP describes a brain that generates probability distributions and resolves them through precision weighting. The question is what ultimately does the resolving.
+These distributions are the brain's represented uncertainty, and a fully deterministic brain could compute one and settle it by precision weighting. Room for conscious influence, and for [libertarian free will](/topics/free-will/), would have to come from physical indeterminacy in how neural tissue settles, which PP leaves open.
 
 ## The Metaphysical Neutrality of the Mathematics
 
@@ -94,11 +94,11 @@ The residue is a framework-boundary disagreement, and the Map marks it as such r
 
 ## Precision Weighting as the Causal Interface
 
-PP treats precision — the inverse variance of a probability distribution — as the mechanism governing what reaches awareness and what remains background processing: high-precision prediction errors receive more weight, low-precision ones are suppressed. This is functionally equivalent to attention, the mechanism through which the Map argues consciousness acts on the world. PP describes *what* precision weighting does; the Map proposes *who* does the weighting. [The companion article](/topics/attention-and-the-consciousness-interface/) develops the experiential side: precision-weighting is the computational description of the operation phenomenal attention describes from the first person, and the convergence of attentional and motor selection onto shared substrates specifies where it operates.
+PP treats precision — the inverse variance of a probability distribution — as the mechanism governing what reaches awareness and what remains background processing: high-precision prediction errors receive more weight, low-precision ones are suppressed. This is functionally equivalent to attention, the mechanism through which the Map argues consciousness acts on the world. PP describes what precision weighting does; the Map adds a posit about what settles near-ties. [The companion article](/topics/attention-and-the-consciousness-interface/) develops the experiential side: precision-weighting is the computational description of the operation phenomenal attention describes from the first person, and the convergence of attentional and motor selection onto shared substrates specifies where it operates.
 
-Computational accounts within PP explain precision as itself predicted — the brain learns which signals to trust based on past reliability (Feldman & Friston, 2010). The Map finds this incomplete: it explains how precision *converges* over time but not how it is *resolved* in the moment when competing hypotheses demand incompatible assignments. The physicalist answer is that learned priors and environmental statistics terminate the regress; the Map argues this leaves something out — the felt experience of deliberate attending, concentrating on a conversation in a noisy room, is not captured by describing signal gain adjustment alone.
+Computational accounts within PP explain precision as itself predicted — the brain learns which signals to trust based on past reliability (Feldman & Friston, 2010). When competing hypotheses demand incompatible assignments, a higher level of the same model can settle them: Sandved-Smith et al. (2021) simulate deliberate attention as policy selection over the system's own cognitive states. So the rival can say what does the regulating. What that leaves open, the Map holds, is why concentrating on a conversation in a noisy room is felt at all.
 
-In the moment of resolving competing hypotheses something breaks the symmetry, and the Map proposes consciousness as that factor — selecting among precision assignments the learned priors alone underdetermine. This is the [selection-only reading](/topics/selection-only-mind-influence/): consciousness adds no energy and writes no value the physics forbids, only biasing which physically available precision assignment is realised.
+Where the whole model, higher levels included, leaves assignments nearly tied, neural noise could break the tie. The Map posits that consciousness biases it. This is the [selection-only reading](/topics/selection-only-mind-influence/): consciousness adds no energy and writes no value the physics forbids, only biasing which physically available precision assignment is realised.
 
 ## Active Inference and Bidirectional Interaction
 
@@ -195,7 +195,8 @@ The Unfinishable Map adopts predictive processing as the best available account 
 14. Lageman, J., Fahrenfort, J. J. & Slagter, H. A. (2026). Prediction in action: Toward an empirical science of active inference. *Neuroscience & Biobehavioral Reviews*, 188, 106817. https://doi.org/10.1016/j.neubiorev.2026.106817
 15. Laukkonen, R. E., Friston, K. J. & Chandaria, S. (2025). A beautiful loop: An active inference theory of consciousness. *Neuroscience & Biobehavioral Reviews*, 176, 106296. https://doi.org/10.1016/j.neubiorev.2025.106296
 16. Parr, T., Holmes, E., Friston, K.J., & Pezzulo, G. (2023). Cognitive effort and active inference. *Neuropsychologia*, 184, 108562. https://doi.org/10.1016/j.neuropsychologia.2023.108562
-17. Seth, A. K. (2021). *Being You: A New Science of Consciousness*. Dutton.
-18. Stapp, H. P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
-19. Wiese, W. & Friston, K. J. (2021). Examining the Continuity between Life and Mind: Is There a Continuity between Autopoietic Intentionality and Representationality? *Philosophies*, 6(1), 18. https://doi.org/10.3390/philosophies6010018
-20. Zénon, A., Solopchuk, O. & Pezzulo, G. (2019). "An information-theoretic perspective on the costs of cognition." *Neuropsychologia*, 123, 5-18.
+17. Sandved-Smith, L. et al. (2021). Towards a computational phenomenology of mental action. *Neuroscience of Consciousness*, 2021(1), niab018. https://doi.org/10.1093/nc/niab018
+18. Seth, A. K. (2021). *Being You: A New Science of Consciousness*. Dutton.
+19. Stapp, H. P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
+20. Wiese, W. & Friston, K. J. (2021). Examining the Continuity between Life and Mind: Is There a Continuity between Autopoietic Intentionality and Representationality? *Philosophies*, 6(1), 18. https://doi.org/10.3390/philosophies6010018
+21. Zénon, A., Solopchuk, O. & Pezzulo, G. (2019). "An information-theoretic perspective on the costs of cognition." *Neuropsychologia*, 123, 5-18.

@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 09:22 UTC - refine-draft
+- **Status**: Success
+- **File**: `topics/predictive-processing-and-dualism` (4616 to 4615; still over the 4,000 limit)
+- **Changes**: Probability distributions in the brain are represented uncertainty, compatible with a deterministic brain; room for selection needs physical indeterminacy. The rival's answer to what regulates attention added (Sandved-Smith et al. 2021, open text searched). The Map's near-tie claim stated as a posit.
+
 ## 2026-12-28 09:05 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: `voids/amodal-void`, `voids/vitality-form-void`, `apex/the-predictive-processing-rival`, `topics/self-observation-and-the-moments-of-selection`, `voids/wakefulness-void`, `voids/learning-void`, `voids/stereopsis-void`
