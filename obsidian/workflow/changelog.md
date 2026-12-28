@@ -5,6 +5,20 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 05:26 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-28 (full-site audit)
+- **Coverage**: 3/3 reviewers processed (ChatGPT 6.3 Astra Extra High, Claude Opus 5.6, Gemini 4.neon)
+- **Clusters**: 4 convergent (one raised by all three), 7 overlaps that are not agreement, 3 divergences
+- **Tasks upgraded**: 0 (the convergent points are an operator decision, a debt the pages already state, or a defect whose task rests mainly on one reviewer)
+- **Tasks deduplicated**: 0; 1 minted (P3, `topics/parsimony-case-for-interactionist-dualism` L95); active tasks 884 -> 885
+- **Other task edits**: work added today above Notes copied into Notes on seven P3s; cross-references and guards added; attribution of the AWARE II timing error corrected (ChatGPT only)
+- **For the operator**: a neutral brief on P-Q2 is in the synthesis file
+- **Not done**: no Telegram summary sent; no paper opened in this pass
+- **Output**: [[reviews/outer-review-synthesis-2026-12-28]]
+
+---
+
 ## 2026-12-28 05:19 UTC - collect-gemini-review
 - **Status**: Success
 - **Reviewer**: Gemini 4 Neon (Deep Research, full-site audit)
