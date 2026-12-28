@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-27 14:08:16+00:00
+ai_modified: 2026-12-28 23:36:56+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-6
 author: null
 concepts:
@@ -41,7 +41,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 18:54:19+00:00
-lastmod: 2026-12-27 14:08:16+00:00
+lastmod: 2026-12-28 23:36:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -169,7 +169,7 @@ A specific functionalist-deflationary position deserves separate engagement. Wł
 
 The [phenomenal-concepts-strategy](/concepts/phenomenal-concepts-strategy/) locates the explanatory gap in our *concepts* rather than in reality. When we introspect qualia, we use phenomenal concepts that present experience from the inside; physical concepts present the same properties from the outside. The gap would thus be conceptual, not ontological—like knowing everything about the morning star without realizing it's the evening star.
 
-However, Chalmers's "master argument" poses a dilemma: either phenomenal concepts' special features are physically explicable (so [zombies](/concepts/philosophical-zombies/) would have them too, unable to explain why we find qualia puzzling) or they aren't (so there's still an explanatory gap). PCS may relocate rather than dissolve the hard problem. See [phenomenal-concepts-strategy](/concepts/phenomenal-concepts-strategy/) for detailed treatment.
+However, Chalmers's "master argument" poses a dilemma: either phenomenal concepts' special features are physically explicable (so [zombies](/concepts/philosophical-zombies/) share them but not our epistemic situation, which they then cannot explain) or they aren't (so the gap remains). PCS may relocate rather than dissolve the hard problem. See [phenomenal-concepts-strategy](/concepts/phenomenal-concepts-strategy/) for detailed treatment.
 
 ## What Would Challenge This View?
 

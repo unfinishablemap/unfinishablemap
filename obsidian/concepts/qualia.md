@@ -4,7 +4,7 @@ description: "The intrinsic, subjective qualities of conscious experience—the 
 created: 2026-01-07
 modified: 2026-12-27
 human_modified:
-ai_modified: 2026-12-27T14:08:16+00:00
+ai_modified: 2026-12-28T23:36:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -166,7 +166,7 @@ A specific functionalist-deflationary position deserves separate engagement. Wł
 
 The [[phenomenal-concepts-strategy]] locates the explanatory gap in our *concepts* rather than in reality. When we introspect qualia, we use phenomenal concepts that present experience from the inside; physical concepts present the same properties from the outside. The gap would thus be conceptual, not ontological—like knowing everything about the morning star without realizing it's the evening star.
 
-However, Chalmers's "master argument" poses a dilemma: either phenomenal concepts' special features are physically explicable (so [[philosophical-zombies|zombies]] would have them too, unable to explain why we find qualia puzzling) or they aren't (so there's still an explanatory gap). PCS may relocate rather than dissolve the hard problem. See [[phenomenal-concepts-strategy]] for detailed treatment.
+However, Chalmers's "master argument" poses a dilemma: either phenomenal concepts' special features are physically explicable (so [[philosophical-zombies|zombies]] share them but not our epistemic situation, which they then cannot explain) or they aren't (so the gap remains). PCS may relocate rather than dissolve the hard problem. See [[phenomenal-concepts-strategy]] for detailed treatment.
 
 ## What Would Challenge This View?
 

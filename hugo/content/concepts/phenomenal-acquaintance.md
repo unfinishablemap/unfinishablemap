@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-11-19 16:41:21+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-28 23:36:56+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/acquaintance-knowledge/
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-19 16:41:21+00:00
-lastmod: 2026-11-19 16:41:21+00:00
+lastmod: 2026-12-28 23:36:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -97,7 +97,7 @@ Each response has force; none has achieved consensus. The difficulty is structur
 
 Brian Loar's strongest version of the strategy holds that phenomenal concepts are *direct recognitional concepts*—we identify experiences immediately as "that type of experience" without descriptive intermediary. The directness, on Loar's view, is exactly what physicalism predicts: unmediated recognitional access to brain states from the inside should yield concepts that seem disconnected from physical-theoretical concepts. The epistemic gap is real but ontologically innocent.
 
-This is the core of *non-reductive physicalism*—the dominant position in contemporary philosophy of mind, which accepts that acquaintance is real and epistemically distinctive but denies it requires substance dualism. The dualist response must therefore go beyond establishing that acquaintance is real. Chalmers presses the point: if the directness of phenomenal concepts is physically explicable, a [zombie](/concepts/philosophical-zombies/) would have it too—and would face the same apparent gap. But a zombie, lacking acquaintance, would face no genuine gap. If Loar replies that zombies are inconceivable—that phenomenal concepts cannot exist without genuine phenomenal states—he concedes that phenomenal concepts depend on acquaintance for their character, which is what the acquaintance theorist claims.
+This is the core of *non-reductive physicalism*—the dominant position in contemporary philosophy of mind, which accepts that acquaintance is real and epistemically distinctive but denies it requires substance dualism. The dualist response must therefore go beyond establishing that acquaintance is real. Chalmers presses the point: if the directness of phenomenal concepts is physically explicable, a [zombie](/concepts/philosophical-zombies/) would have it too. Yet a zombie, Chalmers argues, would not share our epistemic situation: its beliefs about consciousness seem false, or less justified than ours. So that directness cannot be what explains the gap. If Loar replies that zombies are inconceivable—that phenomenal concepts cannot exist without genuine phenomenal states—he concedes that phenomenal concepts depend on acquaintance for their character, which is what the acquaintance theorist claims.
 
 Loar's defender can nonetheless hold the line, and marking where the disagreement actually lies is essential to keeping the Map's argument honest. Conceding that phenomenal concepts require phenomenal states is ontologically innocent if those states are themselves physical. The dispute then turns not on whether acquaintance is real and epistemically distinctive—Loar grants both—but on a further premise: that phenomenal character is intrinsic and non-structural, and so falls outside what any physical description can specify. Direct epistemic access and the conclusion that its object lies beyond physical description are therefore separate steps. The second carries the dualist result, and it must be argued rather than read off the first. The recognitional account remains a live rival, not a refuted one; the Map's case rests on contesting its ontological-innocence claim, not on the immediacy of acquaintance alone.
 

@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 23:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/knowledge-argument` (3491 to 3499), `concepts/qualia` (4027 to 4025), `concepts/phenomenal-acquaintance` (3149 to 3164)
+- **Changes**: Chalmers's (2007) master argument restated from his text: zombies would share the physically explicable features but not our epistemic situation (premise 5).
+
 ## 2026-12-28 23:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/consciousness-and-moral-agency-under-duress` (3099 to 3148)

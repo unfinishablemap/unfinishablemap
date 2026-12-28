@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 23:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/knowledge-argument` (3491 to 3499), `concepts/qualia` (4027 to 4025), `concepts/phenomenal-acquaintance` (3149 to 3164)
+- **Changes**: Chalmers's (2007) master argument restated from his text: zombies would share the physically explicable features but not our epistemic situation (premise 5).
+
 ## 2026-12-28 23:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/consciousness-and-moral-agency-under-duress` (3099 to 3148)

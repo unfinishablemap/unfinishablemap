@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-11-17 12:21:57+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-28 23:36:56+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[dualism]]'
@@ -27,7 +27,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 18:20:42+00:00
-lastmod: 2026-11-17 12:21:57+00:00
+lastmod: 2026-12-28 23:36:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -84,7 +84,7 @@ But abilities are neither necessary nor sufficient for phenomenal knowledge. Som
 
 Brian Loar, David Papineau, and others argue that Mary gains new *concepts*, not new facts. The same fact can be grasped under physical concepts ("C-fiber activation") or phenomenal concepts ("this reddish feeling")—locating the gap in our concepts rather than reality.
 
-David Chalmers raises a dilemma discussed in [phenomenal-concepts-strategy](/concepts/phenomenal-concepts-strategy/): either phenomenal concepts are themselves physical (so [zombies](/concepts/philosophical-zombies/) could have them, contradicting the claim that acquiring them needs experience) or they involve something non-physical (conceding dualism). Type-B physicalists take the first horn and must show that concepts zombies share explain the gap.
+David Chalmers raises a dilemma discussed in [phenomenal-concepts-strategy](/concepts/phenomenal-concepts-strategy/): either phenomenal concepts' special features are physically explicable (so [zombies](/concepts/philosophical-zombies/) share them, though their beliefs about consciousness seem false or less justified than ours) or they are not (so the gap has only moved). Type-B physicalists take the first horn and must show that features zombies share explain our situation.
 
 The strongest live physicalist rejoinder to the dilemma comes from Carruthers and Veillet (2007), who charge Chalmers with equivocating between *first-person* phenomenal concepts, deployed from within experience, and *third-person* ones deployed about it. A zombie and its conscious twin then share the same epistemic situation—the same recognitional isolation of phenomenal from physical concepts—while the contents differ, and isolation of that kind is physically explicable. [phenomenal-concepts-strategy](/concepts/phenomenal-concepts-strategy/) presses the cost rather than declaring the reply defeated: the from-the-inside character the charge needs to tell the two concepts apart is precisely what dualists claim physics omits, so the reply relocates the disagreement rather than dissolving it. The exchange remains open (Sasaki 2025).
 

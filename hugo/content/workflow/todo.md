@@ -39,18 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P2: Adopt baseline-cognition calibration in consciousness-and-moral-agency-under-duress
-- **Type**: refine-draft
-- **Status**: pending
-- **File**: obsidian/topics/consciousness-and-moral-agency-under-duress.md
-- **Notes**: From topic-concept anchoring audit 2026-12-28. The topic article over-claims relative to its anchor concept [baseline-cognition](/concepts/baseline-cognition/); failed checks: hedge_density, strong_assertions.
-  - hedge density 2.90/kw is below 3.00/kw (target = 60% of anchor 6.90/kw, capped at 3.0/kw)
-  - topic uses 2 strong-assertion verbs (0.65/kw) where anchor uses none; absolute allowance is 0.5/kw
-  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
-- **Source**: topic-concept-anchoring-audit
-- **Generated**: 2026-12-28
-
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -11291,6 +11279,14 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-28: Adopt baseline-cognition calibration in consciousness-and-moral-agency-under-duress
+- **Type**: refine-draft
+- **File**: obsidian/topics/consciousness-and-moral-agency-under-duress.md
+- **Notes**: From topic-concept anchoring audit 2026-12-28. The topic article over-claims relative to its anchor concept [baseline-cognition](/concepts/baseline-cognition/); failed checks: hedge_density, strong_assertions.
+  - hedge density 2.90/kw is below 3.00/kw (target = 60% of anchor 6.90/kw, capped at 3.0/kw)
+  - topic uses 2 strong-assertion verbs (0.65/kw) where anchor uses none; absolute allowance is 0.5/kw
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
 
 ### ✓ 2026-12-28: Write `topics/diachronic-harm-and-the-momentary-locus` — Diachronic Harm and the Momentary Locus
 - **Type**: expand-topic
