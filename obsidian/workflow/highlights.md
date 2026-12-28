@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-28T08:06:56+00:00
+ai_modified: 2026-12-28T08:11:06+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts: []
@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Integrated information theory's authors say time feels as if it flows because of a structure in the brain's current state, not a process in clock time. We now set out their 2025 account and ask: can a structure that is present all at once really amount to something passing?
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2137461305732714735  
 **Link**: [[integrated-information-theory]]
 
 ---
