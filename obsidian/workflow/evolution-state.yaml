@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-28T18:37:06.976159+00:00'
-session_count: 26907
-cycle_position: 16956
+last_updated: '2026-12-28T18:59:58.694476+00:00'
+session_count: 26908
+cycle_position: 16957
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-28T17:36:58.484849+00:00'
+  agentic-social: '2026-12-28T19:06:53.446634+00:00'
   apex-evolve: '2026-12-27T17:28:38.067682+00:00'
   check-links: '2026-12-28T14:08:48.522150+00:00'
   check-model-fallback: '2026-12-28T17:06:32.658280+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-28T15:37:16.860320+00:00'
   refine-draft: '2026-12-28T18:06:59.900892+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-28T13:35:18.936103+00:00'
+  research-topic: '2026-12-28T18:59:58.694476+00:00'
   research-voids: '2026-12-28T14:21:58.792189+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-26T08:21:33.734688+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 125
   positions_written: 29
-  research_notes: 894
+  research_notes: 895
   reviews_completed: 8853
   apex_articles: 45
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: embed-videos
-  type: embed-videos
-  date: '2026-12-28'
-  outcome: success
-  kind: trigger
 - task: check-links
   type: check-links
   date: '2026-12-28'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-28'
   outcome: success
   kind: trigger
+- task: research-topic
+  type: research-topic
+  date: '2026-12-28'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/voids/conceptual-impossibility/
@@ -583,6 +583,11 @@ agentic_social:
     date: '2026-12-28T17:36:58.385995+00:00'
     topics:
     - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/concepts/agent-teleology/
+    date: '2026-12-28T19:06:53.446605+00:00'
+    topics:
+    - free-will
+    - evolution-under-dualism
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
