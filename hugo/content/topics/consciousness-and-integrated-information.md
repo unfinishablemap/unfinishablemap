@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-12-28 06:53:55+00:00
+ai_modified: 2026-12-28 16:36:42+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -33,7 +33,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-01 13:50:29+00:00
-lastmod: 2026-12-28 06:53:55+00:00
+lastmod: 2026-12-28 16:36:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -83,11 +83,11 @@ At the **type level**, consciousness doesn't change statistical regularities. If
 
 At the **token level**, consciousness determines *which particular outcome* actualises in *this* specific instance. The Born rule says the electron has 50% probability of spin-up and 50% spin-down—but something determines which one *actually happens* in this measurement, now, to me. On the Map's view, that's consciousness selecting. On the physics-alone view, it's... what? "Objective chance"? "Brute randomness"? These are labels, not explanations. Kim's exclusion problem does not arise here because the physical laws themselves leave the token outcome undetermined—there is no sufficient physical cause for consciousness to compete with.
 
-Why does token-level determination matter? Because token-level causation is *genuine* causation—it satisfies what philosophers call "difference-making." The specific pattern of quantum outcomes determines the course of my life and is where [the moral weight of *this* suffering](/topics/phenomenal-value-realism/#against-epiphenomenal-value) lives. If consciousness resolves quantum indeterminacies in my nervous system—even without altering their statistical distribution—then it is genuinely shaping my future. That unconditioned frequency counts wouldn't detect this influence doesn't make it causally inert; it makes the causation experimentally invisible at the type level while metaphysically real at the token level.
+Why does token-level determination matter? Because token-level causation is *genuine* causation—it satisfies what philosophers call "difference-making." The specific pattern of quantum outcomes determines the course of my life and is where [the moral weight of *this* suffering](/topics/phenomenal-value-realism/#against-epiphenomenal-value) lives. If consciousness resolves quantum indeterminacies in my nervous system—even without altering their statistical distribution—then it is genuinely shaping my future. That unconditioned frequency counts wouldn't detect this influence doesn't show it causally inert, though whether undetectable token-level settling is causation or sits close to epiphenomenalism is what [P-Q3](/positions/quantum-interface/#mechanism-debt) leaves open.
 
 A critic might object that token-level determination without type-level effects is too thin to count as genuine causation—that "real" causes should make a statistical difference. But this standard would also eliminate quantum chance itself as a cause, since chance by definition produces no statistical bias beyond the probabilities. If quantum indeterminacy genuinely shapes the world (as collapse and other indeterministic interpretations hold), then whatever resolves it is genuinely causal. The question is only *what* resolves it.
 
-IIT cannot make this move. If consciousness just *is* the integrated information structure, there's no room for consciousness to determine anything—not at the type level, not at the token level. The structure is what it is; it doesn't select among alternatives because there are no alternatives for it to select among. The Map's quantum selection faces epistemological challenges (how would we detect token-level causation?), while IIT faces a metaphysical limitation (there's nothing for consciousness to causally do).
+IIT cannot make this move. If consciousness just *is* the integrated information structure, there's no room for consciousness to determine anything—not at the type level, not at the token level. The structure is what it is; it doesn't select among alternatives because there are no alternatives for it to select among. The Map's quantum selection faces detection challenges and [P-Q3](/positions/quantum-interface/#p-q3)'s near-epiphenomenalism pressure, while IIT faces a metaphysical limitation (there's nothing for consciousness to causally do).
 
 ## The Expander Graph Problem
 
@@ -159,7 +159,7 @@ IIT cannot fully capture this. Although IIT 4.0 computes phi over the system's c
 
 Lopez and Montemayor (2025) press a related gap: IIT, they argue, needs an account of attention it lacks, because without one it cannot explain why perception is more informative than dreaming when only information intrinsic to the system counts. Their conclusion is internal to IIT's own commitments—it does not reach for a non-physical attender—but it sharpens the Map's point: the integration that distinguishes one experience from another is selective, and selection is something a subject does, not a property a structure has.
 
-This selective character is what the Map's framework predicts. If consciousness operates by biasing quantum indeterminacies in neural systems, then integration involves consciousness selecting which neural patterns become actual from among the possibilities the brain presents. The same reading does work elsewhere: the [ape-human cognitive threshold](/topics/consciousness-and-cognitive-distinctiveness/#the-intelligence-threshold) is the point where the neural interface becomes rich enough for this selective integration to operate.
+This selective character fits the Map's framework, though attention-based accounts predict it too. If consciousness operates by biasing quantum indeterminacies in neural systems, then integration involves consciousness selecting which neural patterns become actual from among the possibilities the brain presents. The same reading does work elsewhere: the [ape-human cognitive threshold](/topics/consciousness-and-cognitive-distinctiveness/#the-intelligence-threshold) is the point where the neural interface becomes rich enough for this selective integration to operate.
 
 The decoherence objection is serious. Tegmark (2000) calculated that quantum superpositions in neural systems decohere within 10⁻²⁰ to 10⁻¹³ seconds—far faster than the millisecond timescales of neural processing. If quantum coherence vanishes that fast, what is there for consciousness to select among? First, the Map's framework requires only that quantum *indeterminacy* persist at the moment of measurement, not that large-scale *coherence* be maintained; individual quantum events (ion channel openings, synaptic vesicle releases) involve genuine indeterminacy regardless of decoherence. Second, Tegmark's calculations targeted large-scale coherent superpositions—superposed neuron firing, and the microtubule states Penrose-Hameroff require; the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet asks for far less—biasing individual quantum events, not maintaining macroscopic superpositions. Third, whether neural quantum events are amplified to affect cognition remains empirically open; Fisher (2015) speculatively proposed that nuclear spin coherence in Posner molecules might survive for about a day. The [quantum-biology article's calibration table](/topics/quantum-biology-and-neural-consciousness/#the-calibration-table) gives this response its wider home: pre-decoherence-coherence mechanisms (Orch OR, Fröhlich-microtubule) need the timescales to favour them, while post-decoherence-selection—consciousness biasing which outcome becomes actual from the improper reduced-state mixture *after* decoherence completes—is consistent with even the shortest estimates. The conceptual point—that integration as activity better captures the selective character of experience than integration as structural property—stands independently of which quantum mechanism, if any, turns out correct.
 

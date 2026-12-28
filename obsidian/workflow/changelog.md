@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 16:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: `topics/consciousness-and-integrated-information` (3997 to 3999, hard limit 4,000)
+- **Changes**: token-level selection no longer called "metaphysically real" causation; P-Q3's near-epiphenomenalism pressure stated; selective character "fits" the framework, and attention-based accounts predict it too (tenet check 159 W1).
+
 ## 2026-12-28 16:27 UTC - refine-draft
 - **Status**: Success (driver, applying `reviews/pessimistic-2026-12-28b-prose-installed-today`)
 - **Files**: `topics/dynamical-relevance-and-the-verification-boundary`, `positions/ai-consciousness-scope-calibration-history`, `concepts/blindsight`, `topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination`, `concepts/quantum-interpretations`
