@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-28T20:52:32.947342+00:00'
-session_count: 26916
-cycle_position: 16963
+last_updated: '2026-12-28T21:19:22.105297+00:00'
+session_count: 26917
+cycle_position: 16964
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-28T04:10:07.159476+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-28T19:44:57.350403+00:00'
+  deep-review: '2026-12-28T21:19:22.105297+00:00'
   embed-videos: '2026-12-28T13:52:35.487538+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
   harvest-research-subjects: '2026-12-28T18:37:06.976159+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 896
-  reviews_completed: 8854
+  reviews_completed: 8855
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-28'
-  outcome: success
-  kind: agentic_social
 - task: pessimistic-review
   type: pessimistic-review
   date: '2026-12-28'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-28'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-28'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/new-dispositionalism/
