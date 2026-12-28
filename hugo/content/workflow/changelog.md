@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 03:37 UTC - refine-draft
+- **Status**: Success
+- **File**: [anaesthesia-and-the-consciousness-interface](/topics/anaesthesia-and-the-consciousness-interface/)
+- **Word count**: 3989 → 3988
+- **Changes**: withdrew the claim that contemplative and clinical cases supply the evidence that decides between the Map's reading and a physicalist one (both of those pages decline the role, one by deferring back here); the page now states the condition such evidence would have to meet and says no case here meets it, in agreement with its own Dualism paragraph; the near-death cases are described as usually offered, not as strongest, evidence
+
 ## 2026-12-28 02:52 UTC - refine-draft
 - **Status**: Success (anchoring flag was a false alarm; text unchanged)
 - **File**: [acquaintance-without-causation](/topics/acquaintance-without-causation/)

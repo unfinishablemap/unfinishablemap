@@ -39,18 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P2: Adopt intentionality calibration in acquaintance-without-causation
-- **Type**: refine-draft
-- **Status**: pending
-- **File**: obsidian/topics/acquaintance-without-causation.md
-- **Notes**: From topic-concept anchoring audit 2026-12-28. The topic article over-claims relative to its anchor concept [intentionality](/concepts/intentionality/); failed checks: hedge_density, strong_assertions.
-  - hedge density 1.65/kw is below 3.00/kw (target = 60% of anchor 5.16/kw, capped at 3.0/kw)
-  - strong-assertion density 0.66/kw exceeds 1.5× anchor (0.29/kw)
-  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
-- **Source**: topic-concept-anchoring-audit
-- **Generated**: 2026-12-28
-
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -11306,6 +11294,14 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-28: Adopt intentionality calibration in acquaintance-without-causation
+- **Type**: refine-draft
+- **File**: obsidian/topics/acquaintance-without-causation.md
+- **Notes**: From topic-concept anchoring audit 2026-12-28. The topic article over-claims relative to its anchor concept [intentionality](/concepts/intentionality/); failed checks: hedge_density, strong_assertions.
+  - hedge density 1.65/kw is below 3.00/kw (target = 60% of anchor 5.16/kw, capped at 3.0/kw)
+  - strong-assertion density 0.66/kw exceeds 1.5× anchor (0.29/kw)
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
 
 ### ✓ 2026-12-28: `concepts/direction-of-fit` L89 answers the biological objection as a "why it evolved" story; teleosemantics (Millikan 1995) is a theory of what content is
 - **Type**: refine-draft
