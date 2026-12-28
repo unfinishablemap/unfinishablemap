@@ -5,6 +5,13 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 13:34 UTC - research-topic
+- **Status**: Success
+- **Topic**: How robust the "fifth-order" mentalizing ceiling is
+- **Output**: [[research/fifth-order-mentalizing-ceiling-robustness-2026-12-28]]
+- **Sources consulted**: 14 (1 main text in full, 10 in part, 2 abstract only, 1 secondary only)
+- **Finding**: The figure is an average from one family of story tests; studies count levels differently and redesigned tests move it both ways. Recommended action: refine, with exact replacement strings for 14 pages.
+
 ## 2026-12-28 13:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/phenomenology-of-recursive-self-awareness` (3211 to 3211)

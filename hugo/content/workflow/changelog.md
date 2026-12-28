@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 13:34 UTC - research-topic
+- **Status**: Success
+- **Topic**: How robust the "fifth-order" mentalizing ceiling is
+- **Output**: [fifth-order-mentalizing-ceiling-robustness-2026-12-28](/research/fifth-order-mentalizing-ceiling-robustness-2026-12-28/)
+- **Sources consulted**: 14 (1 main text in full, 10 in part, 2 abstract only, 1 secondary only)
+- **Finding**: The figure is an average from one family of story tests; studies count levels differently and redesigned tests move it both ways. Recommended action: refine, with exact replacement strings for 14 pages.
+
 ## 2026-12-28 13:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/phenomenology-of-recursive-self-awareness` (3211 to 3211)
