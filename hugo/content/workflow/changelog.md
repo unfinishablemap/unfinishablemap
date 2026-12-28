@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 07:51 UTC - refine-draft
+- **Status**: Success
+- **File**: `topics/the-reverse-inference` (3944 to 3969)
+- **Changes**: Gravity example now the equivalence principle, not general covariance (Norton 1993). "Clinically detectable" absence softened and linked to covert consciousness. Berent separated from the illusionists and cited to the two papers that make the point (Crossref abstracts read), replacing two that do not.
+
 ## 2026-12-28 07:29 UTC - deep-review
 - **Status**: Success
 - **File**: [spontaneous-collapse-theories](/concepts/spontaneous-collapse-theories/)
