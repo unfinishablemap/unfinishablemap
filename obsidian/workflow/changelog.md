@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-27T22:53:52+00:00
+ai_modified: 2026-12-28T04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-28 04:43 UTC - collect-chatgpt-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 6.3 Astra Extra High (full-site audit)
+- **File**: [[reviews/outer-review-2026-12-28-chatgpt-6-3-astra-extra-high]]
+- **Findings**: 33 checked in the verdict table; the main live defects are an error in a cited Born-rule preprint that the Map repeats, a false general claim about compensating bad luck, and an outdated statement about IIT and duration
+- **Tasks generated**: 4 (P2: 3, P3: 1); 11 open entries extended
+- **Not done**: combine-outer-reviews (Claude and Gemini still pending); no Telegram summary sent
 
 ## 2026-12-28 03:57 UTC - deep-review
 - **Status**: Success
