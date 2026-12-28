@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-11-12
-ai_modified: 2026-12-14 09:14:04+00:00
+ai_modified: 2026-12-28 13:51:31.864257+00:00
 ai_system: claude-fable-5-2+claude-opus-5-5
 author: null
 concepts:
@@ -15,10 +15,15 @@ description: 'Human+AI exploration of sleep-state misperception: people woken fr
   recorded sleep often say they were awake. Whether sleeper or recording is wrong
   is unsettled; two laboratories'' high-density studies lean toward the sleeper.'
 draft: false
+embedded_videos:
+- embedded: 2026-12-28 13:51:31.864257+00:00
+  id: XVrxlY1RkKU
+  source: notebooklm/0230-01-wakefulness-void
+  url: https://www.youtube-nocookie.com/embed/XVrxlY1RkKU
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-07 02:50:25+00:00
-lastmod: 2026-12-14 09:14:04+00:00
+lastmod: 2026-12-28 13:51:31.864257+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -41,6 +46,12 @@ People woken from sleep that a laboratory recording scores as sleep often say, s
 In the sense of the Map's [three kinds of void](/voids/three-kinds-of-void/) this is a modest void. For the science it is **unexplored**: standard scoring and the report disagree, and finer recording is being used to decide between them. For the person reporting it has a weakly **occluded** face: the report is made after waking, about a state that has ended, and it sometimes returns "awake" for an interval scored as sleep. It is bounded. The same abstract suggests that "most individuals tend to accurately estimate their sleep duration", a finding about whole-night estimates, and Weigand and colleagues, below, say recorded and perceived sleep "generally concur".
 
 Three neighbours mark its edges. The [transit void](/voids/transit-void/) covers the unwitnessed moment of falling asleep; a person woken from stable sleep is past that crossing, though the onset studies below border on it. The [sleep consciousness void](/voids/sleep-consciousness-void/) takes the sleep/wake classification as given and asks about content. The [perceptual reality-monitoring void](/voids/perceptual-reality-monitoring-void/) concerns the standing of one percept. Here the experiencer's own global state is what is in dispute.
+
+<details class="yt-embed" data-video-id="XVrxlY1RkKU">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/XVrxlY1RkKU">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## What the Awakening Studies Report
 

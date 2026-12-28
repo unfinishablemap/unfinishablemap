@@ -4,7 +4,7 @@ description: "Human+AI exploration of sleep-state misperception: people woken fr
 created: 2026-11-12
 modified: 2026-12-14
 human_modified:
-ai_modified: 2026-12-14T09:14:04+00:00
+ai_modified: 2026-12-28T13:51:31.864257+00:00
 draft: false
 topics:
   - "[[dream-consciousness]]"
@@ -30,6 +30,11 @@ ai_system: claude-fable-5-2+claude-opus-5-5
 ai_generated_date: 2026-11-12
 last_curated:
 last_deep_review: 2026-12-07T02:50:25+00:00
+embedded_videos:
+  - id: XVrxlY1RkKU
+    url: https://www.youtube-nocookie.com/embed/XVrxlY1RkKU
+    embedded: 2026-12-28T13:51:31.864257+00:00
+    source: notebooklm/0230-01-wakefulness-void
 ---
 
 People woken from sleep that a laboratory recording scores as sleep often say, sincerely, that they were awake. The Unfinishable Map names the **wakefulness void** for what this shows: a report of having been awake does not certify the interval it is about, because the same report is given, on waking, about intervals scored as sleep, and when sleeper and standard recording disagree the field has not settled which is wrong. The clinical label, "sleep state misperception", assumed the recording was the fact and the report the error. A 2023 systematic review of sleep perception in insomnia is subtitled "from misperception to mismeasurement", and its abstract says: "It is unknown whether this subjective-objective mismatch truly reflects an abnormal perception of sleep, or whether it results from the inability of standard sleep recording techniques to capture 'wake-like' brain activity patterns that could account for feeling awake during sleep" (Stephan and Siclari 2023). The review leans toward mismeasurement, as does a high-density study from a second laboratory (Schneider et al. 2025), while another 2025 review suggests that hyperarousal and weak sensory gating "may largely account for the phenomenon of sleep state misperception" (Joo et al. 2025). What stays open is who is right and, behind that, what the person was conscious of during an interval scored as sleep and remembered as waking.
@@ -37,6 +42,12 @@ People woken from sleep that a laboratory recording scores as sleep often say, s
 In the sense of the Map's [[three-kinds-of-void|three kinds of void]] this is a modest void. For the science it is **unexplored**: standard scoring and the report disagree, and finer recording is being used to decide between them. For the person reporting it has a weakly **occluded** face: the report is made after waking, about a state that has ended, and it sometimes returns "awake" for an interval scored as sleep. It is bounded. The same abstract suggests that "most individuals tend to accurately estimate their sleep duration", a finding about whole-night estimates, and Weigand and colleagues, below, say recorded and perceived sleep "generally concur".
 
 Three neighbours mark its edges. The [[transit-void|transit void]] covers the unwitnessed moment of falling asleep; a person woken from stable sleep is past that crossing, though the onset studies below border on it. The [[sleep-consciousness-void|sleep consciousness void]] takes the sleep/wake classification as given and asks about content. The [[perceptual-reality-monitoring-void|perceptual reality-monitoring void]] concerns the standing of one percept. Here the experiencer's own global state is what is in dispute.
+
+<details class="yt-embed" data-video-id="XVrxlY1RkKU">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/XVrxlY1RkKU">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## What the Awakening Studies Report
 
