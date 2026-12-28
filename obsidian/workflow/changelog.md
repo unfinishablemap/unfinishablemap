@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 07:07 UTC - refine-draft
+- **Status**: Success
+- **File**: `topics/the-reverse-inference` (3889 to 3944)
+- **Changes**: Only the existence of consciousness is called certain; irreducibility is the Map's commitment. No Many Worlds is a premise, matching the apex. Type-B physicalism replaces the claim that denying the constraint means eliminativism. Selection requires one actual, not predetermined outcome; real collapse is the Map's working reading.
+
 ## 2026-12-28 06:53 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/integrated-information-theory` (3493 to 3497); `topics/consciousness-and-integrated-information` (3996 to 3997); `topics/moral-status-threshold-or-degrees` (3069 to 3079)
