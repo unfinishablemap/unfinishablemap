@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 15:07 UTC - refine-draft
+- **Status**: Success
+- **Files**: `topics/dynamical-relevance-and-the-verification-boundary` (3206 to 3751)
+- **Changes**: new section "One Substrate, Three Verdicts" from `research/iit-no-go-and-the-map-on-recurrent-neuromorphic-hardware-2026-10-15`. All quotations matched to the source texts. Departures from the note's draft: Findlay et al.'s condition is integrated chips with one-to-one links (wired or not), Young et al. (abstract only) and Tononi and Koch cut, the Tenet 3 step replaced by the propagation criterion.
+
 ## 2026-12-28 14:36 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination` (2686 to 2738)
