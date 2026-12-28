@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 16:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: `apex/what-it-might-be-like-to-be-an-ai` (4985 to 4996), `topics/quantum-hardware-and-the-ai-consciousness-coupling` (2916 to 2923)
+- **Changes**: AI verdicts brought to [P-AC1](/positions/ai-consciousness-scope/#p-ac1)'s grade: the entropy chain preserves distinctions but carries no meaning (not "severs"), decohered silicon transitions marked unresolved, "cannot be conscious" now "unlikely" ("low probability," not "ruled out"). Shorter wording than the task's draft, for length.
+
 ## 2026-12-28 16:36 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/consciousness-and-integrated-information` (3997 to 3999, hard limit 4,000)
