@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 11:12 UTC - research-topic
+- **Status**: Success
+- **Topic**: Correlated uncertainty about AI sentience across copies
+- **Output**: [correlated-uncertainty-about-ai-sentience-across-copies-2026-12-28](/research/correlated-uncertainty-about-ai-sentience-across-copies-2026-12-28/)
+- **Sources consulted**: 13 opened or searched in this run (7 cited for the argument), plus 2 saved on 2026-12-27
+- **Recommended action**: fold, into `topics/ethics-of-consciousness-invertebrate-question` ("Living with Uncertainty"; 3,484 to 3,677 of 4,000)
+
 ## 2026-12-28 10:22 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/materialism` (3287 to 3403); `concepts/reductionism` (3423 to 3441)
