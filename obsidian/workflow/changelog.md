@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 19:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: `apex/time-consciousness-growing-block` (4639 to 4657)
+- **Changes**: two claims that felt time is "evidence" physical description misses something, brought to the grade in the page's own evidence section.
+
 ## 2026-12-28 19:42 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/ai-consciousness]]

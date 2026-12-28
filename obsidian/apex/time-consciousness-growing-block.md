@@ -4,7 +4,7 @@ description: "Ordinary consciousness requires temporal structure and participate
 created: 2026-02-01
 modified: 2026-11-19
 human_modified:
-ai_modified: 2026-11-19T14:37:26+00:00
+ai_modified: 2026-12-28T19:51:35+00:00
 last_deep_review: 2026-06-25T01:11:39+00:00
 draft: false
 topics:
@@ -29,7 +29,7 @@ related_articles:
 
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-fable-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-01
 last_curated:
 
@@ -70,7 +70,7 @@ Both options presuppose something Dennett's [[multiple-drafts-model|multiple-dra
 
 The specious present also appears to be modulated by [[attention-as-interface|attentional engagement]]: its scope expands and contracts with the intensity of conscious selection. [[temporal-consciousness-structure-and-agency|Concentrated focus]] compresses experienced duration—an hour of absorbed problem-solving passes "in minutes"—while anxious waiting stretches it, each moment thinning out as attention monitors time itself. Flow states dissolve temporal boundaries altogether. These are different modes of temporal experience rather than failures of time estimation, and their variation creates a specific instance of the hard problem: materialist "internal clock" models explain the *direction* of distortion but not the *phenomenology*. The felt quality of stretched waiting has no counterpart in pulse-counting.
 
-Henri Bergson went further with his concept of [[temporal-consciousness|durée]]. Clock time treats moments as positions on a line—discrete, externally related, quantifiable. Lived time interpenetrates: the past permeates the present, the future is already anticipated. Bergson called this "qualitative multiplicity"—elements distinguishable yet not separable, each coloured by every other. Duration cannot be measured because it cannot be divided without destroying what it is: cut a melody into separate notes and you have frequencies, not music. As [[temporal-consciousness-structure-and-agency|Kent and Wittmann argue]] in their 2021 analysis, major consciousness theories focus on "functional moments" of 100-300 milliseconds while experienced time extends to seconds. That gap between what theories explain and what consciousness involves may be evidence of something functional accounts cannot capture rather than a temporary limitation.
+Henri Bergson went further with his concept of [[temporal-consciousness|durée]]. Clock time treats moments as positions on a line—discrete, externally related, quantifiable. Lived time interpenetrates: the past permeates the present, the future is already anticipated. Bergson called this "qualitative multiplicity"—elements distinguishable yet not separable, each coloured by every other. Duration cannot be measured because it cannot be divided without destroying what it is: cut a melody into separate notes and you have frequencies, not music. As [[temporal-consciousness-structure-and-agency|Kent and Wittmann argue]] in their 2021 analysis, major consciousness theories focus on "functional moments" of 100-300 milliseconds while experienced time extends to seconds. That gap between what theories explain and what consciousness involves may mark something functional accounts cannot capture, or only a temporary limitation; the data do not say which.
 
 ## Time's Arrow and Collapse
 
@@ -130,7 +130,7 @@ The exclusion should therefore be stated with care: what such systems lack is th
 
 The [[hard-problem-of-consciousness|hard problem]] asks why physical processes should give rise to subjective experience. The temporal version asks why sequences of brain states should feel like flow. The local-participation thesis does not license the strong circularity argument—physics presupposes time, consciousness constitutes time, so reducing consciousness to physics is circular—because the cosmic arrow is objective and prebiotic: physics presupposes nothing consciousness supplies at the cosmological level.
 
-What survives is narrower and concerns *experienced* succession rather than temporal direction as such. The [[temporal-consciousness|argument from temporal thickness]] gives it a focused form. Physical descriptions consist of states at times and transition rules between them. No collection of instantaneous states contains the *experience of succession*—the felt passage from one moment to the next. The specious present is precisely this: temporally thick, extended, containing within it the sense of transition. The gap between *duration as measured* (a number of seconds between events) and *duration as experienced* (the felt thickness of now) parallels the gap between wavelength and colour—evidence of something physical description systematically misses.
+What survives is narrower and concerns *experienced* succession rather than temporal direction as such. The [[temporal-consciousness|argument from temporal thickness]] gives it a focused form. Physical descriptions consist of states at times and transition rules between them. No collection of instantaneous states contains the *experience of succession*—the felt passage from one moment to the next. The specious present is precisely this: temporally thick, extended, containing within it the sense of transition. The gap between *duration as measured* (a number of seconds between events) and *duration as experienced* (the felt thickness of now) parallels the gap between wavelength and colour, and marks something physical description misses only on a premise a physicalist refuses (see [[#Evidence and Dependency|Evidence and Dependency]] below).
 
 Short of proving dualism, experienced succession opens a gap in the temporal dimension parallel to the familiar qualia gap; and where consciousness participates in collapse, it is woven into the *felt* structure of lived temporal reality rather than arriving late as a readout of neural complexity.
 

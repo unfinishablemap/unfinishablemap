@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 19:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: `apex/time-consciousness-growing-block` (4639 to 4657)
+- **Changes**: two claims that felt time is "evidence" physical description misses something, brought to the grade in the page's own evidence section.
+
 ## 2026-12-28 19:42 UTC - deep-review
 - **Status**: Success
 - **File**: [ai-consciousness](/topics/ai-consciousness/)
