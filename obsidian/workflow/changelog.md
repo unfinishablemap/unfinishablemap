@@ -5,6 +5,15 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 10:15 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/mind-matter-interface]]
+- **Word count**: 2681 → 3098
+- **Critical issues addressed**: 12
+- **Changes**: Layer 2 matched to the positions register (post-decoherence selection preferred, Stapp a fallback, no worked mechanism); definite outcomes, the hard problem and tenet fit no longer offered as support; interaction-problem section added with Papineau's closure of chances; James and Tonetto quotations corrected at source; magnetoreception, psychedelic imaging, conservation and "Seven" amplification mechanisms corrected.
+- **Engagements**: Papineau, framework boundary; illusionism, framework boundary
+- **Output**: [[reviews/deep-review-2026-12-28-mind-matter-interface]]
+
 ## 2026-12-28 09:52 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/quantum-interpretations` (3015 to 3100); `research/probability-decision-theory-against-many-worlds-2026-03-04` (2889 to 2963)
