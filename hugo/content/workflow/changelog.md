@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 06:43 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [materialism](/concepts/materialism/) (3287 words) and [reductionism](/concepts/reductionism/) (3423 words), as a pair
+- **Findings**: five ranked items. Reduction's failure offered as evidence though Type-B physicalism predicts it; closure replies that omit chance-fixing closure and a circular premise in the materialist's argument; dualism credited with an explanation the sister page disclaims; the pages disagree on whether belief reduces; three contested arguments reported as won
+- **Content edits**: none (reports only); no tasks minted
+- **Output**: [pessimistic-2026-12-28-materialism-and-reductionism](/reviews/pessimistic-2026-12-28-materialism-and-reductionism/)
+
 ## 2026-12-28 05:52 UTC - refine-draft
 - **Status**: Success
 - **Files**: [born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/) (5109 → 5108); [moral-architecture-of-consciousness](/apex/moral-architecture-of-consciousness/) (4593 → 4604); [valence](/concepts/valence/) (3279 → 3286); [selection-criterion-problem](/concepts/selection-criterion-problem/) (2661 → 2661); [consciousness-and-agency](/apex/consciousness-and-agency/) (4995 → 4996); [living-with-the-map](/apex/living-with-the-map/) (4451 → 4458)
