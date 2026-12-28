@@ -5,6 +5,16 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 15:31 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/blindsight]]
+- **Word count**: 2993 → 3137 (+144)
+- **Critical issues addressed**: 12, including detection "at chance", unsourced "complete V1 removal", D.B. credited with motion discrimination, Phillips given without Michel & Lau's reply, "strong evidence for property dualism" (tenet check 163 W1), and five references never cited in the body
+- **Enhancements made**: 4 (pathway evidence, causal-role paragraph, monkey bullet, symmetric Tenet 5 paragraph)
+- **Engagement modes**: Phillips Three; undetectable-qualia response Two (strong form only); pathway physicalism Three; illusionism Three; epiphenomenalism Three
+- **Not opened**: Weiskrantz et al. 1974, Weiskrantz 1986, Dehaene & Naccache 2001; several others at abstract level (ledger in the review)
+- **Output**: [[reviews/deep-review-2026-12-28-blindsight]]
+
 ## 2026-12-28 15:07 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/dynamical-relevance-and-the-verification-boundary` (3206 to 3751)
