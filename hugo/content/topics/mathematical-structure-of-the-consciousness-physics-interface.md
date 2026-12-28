@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-18
-ai_modified: 2026-12-13 14:41:32+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-28 01:21:55+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[measurement-problem]]'
@@ -28,7 +28,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-03 12:03:40+00:00
-lastmod: 2026-12-13 14:41:32+00:00
+lastmod: 2026-12-28 01:21:55+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -67,7 +67,7 @@ That derivation is under live published challenge: Kent (2023; peer-reviewed as 
 
 For the consciousness-physics interface, this uniqueness is a powerful *conditional* constraint. The [interpretation-invariance analysis](/topics/born-rule-and-the-consciousness-interface/) extends the result: the Born rule is, where the derivation holds, also interpretation-invariant—appearing in every major framework (hidden-variable, collapse, retrocausal, categorical, gravitational) without being derivable from any. Within the regime where the four Masanes-Galley-Müller postulates hold, if consciousness acts at the point of measurement it cannot alter the probability rule; it can bias *which* outcome actualises among the possibilities, but the ensemble statistics must remain Born-rule compliant.
 
-That regime is broad. It includes every physical system where the Born rule has been directly tested—photon optics, atomic systems, superconducting qubits, triple-slit interferometry, and, more recently, proposed high-energy-collision tests. It has not been tested inside a living brain during a conscious selection event (see [empirical status research](/research/born-rule-violation-brain-interface-empirical-status-2026-04-23/)). If consciousness-physics interaction happens precisely where one of the postulates fails—for instance, where the finite-parameter assumption breaks because a conscious observer is itself the measuring apparatus, or where compositional neutrality fails because the E × P coupling is active—the derivation does not apply there. Mathematics constrains models that satisfy its premises; it cannot legislate which premises physical reality satisfies in regimes where we have not measured. A theory proposing that consciousness reshapes quantum probabilities wholesale *while leaving the postulate structure intact* is ruled out mathematically; a theory proposing a postulate-breaking interaction confined to the brain-internal regime is not, and must be evaluated empirically.
+That regime is broad. It includes every physical system where the Born rule has been directly tested—photon optics, atomic systems, superconducting qubits, and triple-slit interferometry. High-energy collisions have so far yielded one preprint constraint, on [a different quantity](/concepts/sorkin-higher-order-interference/) from third-order interference. The Born rule has not been tested inside a living brain during a conscious selection event (see [empirical status research](/research/born-rule-violation-brain-interface-empirical-status-2026-04-23/)). If consciousness-physics interaction happens precisely where one of the postulates fails—for instance, where the finite-parameter assumption breaks because a conscious observer is itself the measuring apparatus, or where compositional neutrality fails because the E × P coupling is active—the derivation does not apply there. Mathematics constrains models that satisfy its premises; it cannot legislate which premises physical reality satisfies in regimes where we have not measured. A theory proposing that consciousness reshapes quantum probabilities wholesale *while leaving the postulate structure intact* is ruled out mathematically; a theory proposing a postulate-breaking interaction confined to the brain-internal regime is not, and must be evaluated empirically.
 
 ### Inner Product Uniqueness
 
@@ -77,9 +77,9 @@ This result is critical but, like the Born rule derivation, conditional. Pati's 
 
 ### Second-Order Interference
 
-Sorkin (1994) showed that the Born rule implies the absence of third-order interference: when three paths are available, the interference pattern is completely determined by the pairwise interference terms. Triple-slit experiments (Sinha et al. 2009-2010) have bounded any third-order contribution at roughly 10⁻² of the expected second-order signal, with subsequent atomic and high-energy tests tightening the bound further.
+Sorkin (1994) showed that the Born rule implies the absence of third-order interference: when three paths are available, the interference pattern is completely determined by the pairwise interference terms. Triple-slit experiments with light (Sinha et al. 2010) bounded any third-order contribution at roughly 10⁻² of the expected second-order signal, and a five-path optical interferometer (Kauten et al. 2017) has since put it more than four orders of magnitude below that signal.
 
-This means quantum probability is "second-order" in a precise mathematical sense *within the tested regime*. If consciousness introduced effects that created higher-order interference terms there, they should be empirically detectable against these bounds. The absence of such effects in optical, atomic, and high-energy systems constrains consciousness-mediated selection to operate within the second-order structure—biasing outcomes without introducing new interference pathways—wherever those tested conditions obtain. The bound holds only within the domain it has been checked in; brain-internal neural tissue during conscious selection has not been probed this way.
+This means quantum probability is "second-order" in a precise mathematical sense *within the tested regime*. If consciousness introduced effects that created higher-order interference terms there, they should be empirically detectable against these bounds. The absence of such terms in these optical experiments constrains consciousness-mediated selection to operate within the second-order structure—biasing outcomes without introducing new interference pathways—wherever those tested conditions obtain. The bound holds only within the domain it has been checked in; brain-internal neural tissue during conscious selection has not been probed this way.
 
 ### The Corridor Defined
 
@@ -216,3 +216,5 @@ The mathematical structure of the consciousness-physics interface connects direc
 17. Stacey, B.C. (2022, rev. 2023). "Masanes-Galley-Müller and the State-Update Postulate." arXiv:2211.03299 (arXiv comment, not peer-reviewed).
 
 18. Masanes, L., Galley, T.D. & Müller, M.P. (2025). "Response to 'The measurement postulates of quantum mechanics are not redundant'." *Quantum*, 9, 1592.
+
+19. Kauten, T. et al. (2017). "Obtaining Tight Bounds on Higher-Order Interferences with a 5-Path Interferometer." *New Journal of Physics*, 19, 033017.

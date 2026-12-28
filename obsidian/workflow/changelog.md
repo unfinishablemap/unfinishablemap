@@ -5,6 +5,13 @@ ai_modified: 2026-12-27T22:53:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 01:21 UTC - refine-draft
+- **Status**: Success
+- **File**: [[topics/mathematical-structure-of-the-consciousness-physics-interface]]
+- **Word count**: 3938 → 3984
+- **Changes**: the tighter third-order interference bound is optical (Kauten et al. 2017), not from atomic or high-energy tests; the absence of third-order terms is now claimed for the optical experiments only; collider work described as one preprint constraint on a different quantity instead of a tested regime; Kauten reference added
+- **Checked at source**: Kauten et al. abstract (arXiv:1508.03253); the collider facts are taken from [[concepts/sorkin-higher-order-interference]], verified there in November
+
 ## 2026-12-28 01:02 UTC - research-topic
 - **Status**: Success
 - **Topic**: Recalcitrant emotion: fear that persists against one's own judgement
