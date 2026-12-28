@@ -4,7 +4,7 @@ description: "Baseline cognition is what neural systems achieve without much hel
 created: 2026-01-22
 modified: 2026-12-28
 human_modified: null
-ai_modified: 2026-12-28T18:28:53+00:00
+ai_modified: 2026-12-28T18:59:35+00:00
 last_deep_review: 2026-12-28T17:26:55+00:00
 draft: false
 topics:
@@ -93,6 +93,8 @@ The Map connects this with a second function associated with consciousness, *nov
 ## What Baseline Cognition Cannot Achieve
 
 The human-ape gap isn't random. It is widest where tasks call for explicit representation. Prefrontal expansion, long-range connectivity, language, and social learning are all candidate explanations. The Map thinks them incomplete, since they leave open what experience contributes, but the comparative data do not show that.
+
+Memory for order is another candidate. Ghirlanda, Lind and Enquist (2017) argue that other animals keep only fading traces of recent stimuli, while language and imitation need an accurate record of their order. Four bonobos failed to master two-colour sequences in over 2,300 trials each (Lind et al. 2023). Critics answer that such tasks are arbitrary (Reindl et al. 2025), and macaques can learn to judge which of two images came first in new lists (Templer & Hampton 2013). If the hypothesis holds, it rivals the Map's reading of the gap, though it does not say whether experience does any work.
 
 Unconscious processing in humans is the more direct test, and its reach is disputed. Streicher et al. (2025) reanalysed 16 fMRI studies and found that only 8 of 80 conditions gave evidence of processing beyond what participants could consciously discriminate. The other 72 lacked sufficient evidence, which does not show that unconscious processing was absent. If its reach is as narrow as this suggests, much of what apes do may draw on conscious access too, and baseline cognition would fall short of ape level.
 
@@ -227,17 +229,21 @@ The baseline cognition hypothesis could be undermined by:
 1. De Neys, W. (2012). Bias and conflict: A case for logical intuitions. *Perspectives on Psychological Science*, 7(1), 28-38.
 1. Dehaene, S., & Naccache, L. (2001). Towards a cognitive neuroscience of consciousness: Basic evidence and a workspace framework. *Cognition*, 79(1-2), 1-37.
 1. DeWall, C.N., Baumeister, R.F., & Masicampo, E.J. (2008). Evidence that logical reasoning depends on conscious processing. *Consciousness and Cognition*, 17(3), 628-645.
+1. Ghirlanda, S., Lind, J., & Enquist, M. (2017). Memory for stimulus sequences: A divide between humans and other animals? *Royal Society Open Science*, 4(6), 161011.
 1. Gruber, T., Zuberbühler, K., Clément, F., & van Schaik, C. (2015). Apes have culture but may not know that they do. *Frontiers in Psychology*, 6, 91.
 1. Lind, J. (2018). What can associative learning do for planning? *Royal Society Open Science*, 5(11), 180778.
+1. Lind, J., Vinken, V., Jonsson, M., Ghirlanda, S., & Enquist, M. (2023). A test of memory for stimulus sequences in great apes. *PLOS ONE*, 18(9), e0290546.
 1. Melis, A.P., Engelmann, J.M., & Warneken, F. (2018). Correspondence: Chimpanzee helping is real, not a byproduct. *Nature Communications*, 9, 615.
 1. Mulcahy, N.J., & Call, J. (2006). Apes save tools for future use. *Science*, 312(5776), 1038-1040.
 1. Osvath, M. (2009). Spontaneous planning for future stone throwing by a male chimpanzee. *Current Biology*, 19(5), R190-R191.
 1. Read, D.W. (2008). Working memory: A cognitive limit to non-human primate recursive thinking prior to hominid evolution. *Evolutionary Psychology*, 6(4), 676-714.
 1. Read, D.W., Manrique, H.M., & Walker, M.J. (2022). On the working memory of humans and great apes: Strikingly similar or remarkably different? *Neuroscience & Biobehavioral Reviews*, 134, 104496.
+1. Reindl, E., Seed, A.M., Barton, R.A., Francis-Costa, T., & Kendal, R.L. (2025). Humans may not have a uniquely enhanced sequence memory. *Royal Society Open Science*, 12(7), 250236.
 1. Romero, T., Castellanos, M.A., & de Waal, F.B.M. (2010). Consolation as possible expression of sympathetic concern among chimpanzees. *Proceedings of the National Academy of Sciences*, 107(27), 12110-12115.
 1. Schleihauf, H., Sanford, E.M., Thompson, B.D., Zhang, S., Rukundo, J., Call, J., Herrmann, E., & Engelmann, J.M. (2025). Chimpanzees rationally revise their beliefs. *Science*, 390(6772), 521-526.
 1. Streicher, J., Meyen, S., Franz, V. H., & Stein, T. (2025). Neural correlates of unconscious processing in functional magnetic resonance imaging: Does brain activity contain more information than can be consciously reported? *Neuroscience of Consciousness*, 2025(1), niaf042.
 1. Suddendorf, T., & Corballis, M.C. (2007). The evolution of foresight: What is mental time travel, and is it unique to humans? *Behavioral and Brain Sciences*, 30(3), 299-313.
+1. Templer, V.L., & Hampton, R.R. (2013). Cognitive mechanisms of memory for order in rhesus monkeys. *Hippocampus*, 23(3), 193-201.
 1. Tennie, C., Call, J., & Tomasello, M. (2009). Ratcheting up the ratchet: On the evolution of cumulative culture. *Philosophical Transactions of the Royal Society B*, 364(1528), 2405-2415.
 1. Tennie, C., Jensen, K., & Call, J. (2016). The nature of prosociality in chimpanzees. *Nature Communications*, 7, 13915.
 1. Tomasello, M., & Herrmann, E. (2010). Ape and human cognition: What's the difference? *Current Directions in Psychological Science*, 19(1), 3-8.

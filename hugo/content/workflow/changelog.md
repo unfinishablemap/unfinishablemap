@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 18:59 UTC - refine-draft
+- **Status**: Success (driver, fold of `research/memory-for-sequences-human-ape-gap-2026-12-28`)
+- **Files**: `concepts/baseline-cognition` (3278 to 3479, hard limit 3,500)
+- **Changes**: memory for order added as a rival explanation of the human-ape gap, with the critics' reply; four references.
+
+## 2026-12-28 18:57 UTC - research-topic
+- **Status**: Success
+- **Topic**: Memory for sequences as a rival explanation of the human-ape gap
+- **Output**: [memory-for-sequences-human-ape-gap-2026-12-28](/research/memory-for-sequences-human-ape-gap-2026-12-28/)
+- **Sources consulted**: 22 (8 in full, 2 in part, 3 searched, 7 abstract only, 2 not seen)
+- **Verdict**: fold into `concepts/baseline-cognition` (drafted, 3278 to 3473); no article or todo edits
+
 ## 2026-12-28 18:28 UTC - refine-draft
 - **Status**: Success (driver, applying `reviews/optimistic-2026-12-28b-comparative-cognition-wing`)
 - **Files**: `concepts/cumulative-culture` (3359 to 3427), `concepts/metacognition` (3512 to 3488), `concepts/jourdain-hypothesis` (3468 to 3467), `topics/cetacean-and-corvid-consciousness` (3999 to 3999), `topics/consciousness-and-cognitive-distinctiveness` (3984 to 3984), `concepts/baseline-cognition` (3278 to 3278)
