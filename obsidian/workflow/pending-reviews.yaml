@@ -553,3 +553,31 @@
   subject_articles:
   - apex/moral-status-of-edge-cases.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-26-chatgpt-6-3-astra-extra-high.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b31cb75-108c-83eb-be6a-18ef2fc80b5a
+  commissioned_at: '2026-12-28T02:38:06.225436+00:00'
+  prompt_summary: 'Full-site critical audit: contradictions, overclaims, citations,
+    rivals'
+  target_filename: outer-review-2026-12-28-chatgpt-6-3-astra-extra-high.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Please carry out an independent critical audit of the whole of The
+    Unfinishable Map, https://unfinishablemap.org, a philosophy site about consciousness
+    that argues from five stated tenets. Read the site''s pages directly, sampling
+    widely across its sections, and consult the changelog at https://unfinishablemap.org/workflow/changelog/
+    for recent edits that search indexes may not yet show. Look for: contradictions
+    between clusters of articles; claims that outrun their evidence; misused, misquoted
+    or outdated citations, checked against the original sources where you can; strong
+    rival positions that are missing or treated too weakly; and useful insights or
+    inferences the site has not yet stated. For each problem, give the page URL, quote
+    the sentence at fault and explain why it is wrong. Say which pages you read, and
+    mark clearly anything you could not open or verify. Leave aside the site''s automation
+    and production process. Put the whole report in your reply itself, not in an attached
+    file or separate document. End your report with a list of concrete potential improvements
+    to specific articles and to the site''s methodology, ranked by importance.'
+  subject_type: site
+  subject_title: Full-site audit
+  subject_articles: []
+  subject_source: fallback:site-stale-7d
