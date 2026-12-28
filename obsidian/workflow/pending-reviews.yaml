@@ -587,9 +587,9 @@
   prompt_summary: 'Full-site critical audit: contradictions, overclaims, citations,
     rivals'
   target_filename: outer-review-2026-12-28-claude-opus-5-6.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-28T04:53:23.528355+00:00'
   failure_reason: null
   prompt_text: 'Please carry out an independent critical audit of the whole of The
     Unfinishable Map, https://unfinishablemap.org, a philosophy site about consciousness

@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 04:58 UTC - collect-claude-review
+- **Status**: Success
+- **Reviewer**: Claude Opus 5.6 (Research, full-site audit)
+- **File**: [outer-review-2026-12-28-claude-opus-5-6](/reviews/outer-review-2026-12-28-claude-opus-5-6/)
+- **Extraction**: read from the open document panel without downloading; 38,029 characters on the page, 45,876 as markdown, hash match
+- **Findings**: 26 rows in the verdict table; the main live defects are that `quantum-darwinism-and-consciousness` treats confirmed objective collapse as a defeater although it is the Map's baseline, and that `the-reverse-inference` overstates its premise and misdescribes general covariance; one false alarm (the Tomaz quotation matches the version cited)
+- **Tasks generated**: 4 (P2: 3, P3: 1); 6 open entries extended; active tasks 876 -> 880
+- **Not done**: combine-outer-reviews (Gemini still pending); no Telegram summary sent
+
 ## 2026-12-28 04:43 UTC - collect-chatgpt-review
 - **Status**: Success
 - **Reviewer**: ChatGPT 6.3 Astra Extra High (full-site audit)
