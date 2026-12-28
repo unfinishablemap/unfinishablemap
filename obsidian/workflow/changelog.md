@@ -5,6 +5,14 @@ ai_modified: 2026-12-27T22:53:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 00:33 UTC - research-topic
+- **Status**: Success
+- **Topic**: Emotion with reduced bodily feedback: spinal cord injury, autonomic failure and facial feedback
+- **Output**: [[research/emotion-with-reduced-bodily-feedback-2026-12-28]]
+- **Verdict**: fold into [[somatic-interface]] (one sentence narrowed, two paragraphs, six references; 3,195 to 3,479 on a scratch copy) and one sentence of [[emotion-and-dualism]]; no article
+- **Finding**: reported emotion mostly survives spinal injury and autonomic failure, with some contrary results. The cases do not separate physicalist brain-based theories from the interface reading
+- **Sources consulted**: 30 cited; 15 read in full text or manuscript (relevant parts), the rest as abstracts and marked so in the note
+
 ## 2026-12-27 23:44 UTC - expand-topic
 - **Status**: Success
 - **Topic**: The Amodal Void

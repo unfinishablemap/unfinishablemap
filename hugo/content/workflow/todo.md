@@ -11269,6 +11269,17 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-27
 - **Notes**: FOUR FILES: report each by name. Read `voids/amodal-void` in full first. (1) reconstruction paradox: one clause, amodal completion fills a gap but leaves it marked as unseen. (2) plenitude void: zero-word piped link only. (3) empathy: zero-word piped link. (4) reality-monitoring void: one short sentence on Nanay's (2018) view that everyday perception mixes stimulation-driven perception with imagery, credited to Nanay as a view, with a reference only if it fits. CALIBRATION: the amodal void is not evidence for dualism, and the claim that experience under-reports vision's work is a proposal from mainly one research group (Ekroll and colleagues). Also check that `voids/amodal-void` agrees with each page, and report any conflict. Changelog, sync, verify both trees.
 
+### P3: Fold the reduced-bodily-feedback evidence (spinal injury, pure autonomic failure, facial feedback) into `concepts/somatic-interface` after the "Cardiac interoception" paragraph, and narrow that paragraph's last sentence, which claims for the interface reading a view James and Barrett share
+- **Type**: refine-draft
+- **File**: obsidian/concepts/somatic-interface.md
+- **Secondary files**: obsidian/topics/emotion-and-dualism.md
+- **Status**: pending
+- **Review file**: research/emotion-with-reduced-bodily-feedback-2026-12-28.md
+- **Headroom**: `concepts/somatic-interface` 3,195 of 3,500, planned 3,479; `topics/emotion-and-dualism` 3,477 of 4,000, planned +17. RE-MEASURE: two other open P3s edit `somatic-interface` and would leave too little room; if so drop the Many Smiles sentence and its reference first.
+- **Source**: research-topic 2026-12-28 00:3xZ (recommended_action: fold), hand-minted
+- **Generated**: 2026-12-28
+- **Notes**: Apply the note's "Fold Plan": exact OLD/NEW text, insertion point and references are there. TWO FILES: report each by name. DRIVER CORRECTION to the draft: "so weaker signals should mean weaker emotion" is an INFERENCE; James (1884) states a prediction only for TOTAL loss of feedback (strong emotion then "would completely overthrow our case"). Write, for example, "which suggests, though James does not say so, that weaker signals mean weaker emotion". Keep the attribution of "most later controlled studies" to Reisenzein and Stephan (2014), who are critics of James and speak of studies that induced emotion in the laboratory with reasonably matched controls. The driver confirmed at source: the James quotation, Hohmann, the Reisenzein and Stephan sentence, and the Critchley (2001) rating statement (28 patients against 13 with Parkinson's disease, disability as covariate). Heims (2004) was read as an abstract only. Do not quote Critchley's printed group means (they do not fit the reported t). CALIBRATION: central physicalist, predictive and interface readings all expect emotion to be largely preserved, so nothing here favours dualism. On `emotion-and-dualism`, first check whether the asymbolia P3 or the irreducibility P3 has moved the passage. No "This is not X. It is Y."; no "load-bearing". ai_system: append your own model only if ABSENT. Changelog, sync, verify both trees.
+
 ## Completed Tasks
 
 
