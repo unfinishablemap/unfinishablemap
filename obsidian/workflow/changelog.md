@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 12:06 UTC - positions-evolve
+- **Status**: Success
+- **Files**: `positions/quantum-interface` (5997 to 5995; still over its 2,500 limit)
+- **Changes**: The 2026-08-24 note now says the contemplative-pathology page carried a locality premise *until* 2026-11-01, when that page's review removed it. No band moved.
+
 ## 2026-12-28 11:50 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/cognitive-phenomenology]]

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-04
-ai_modified: 2026-12-14 14:40:58+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-28 12:06:47+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: Andy Southgate
 concepts:
 - '[[post-decoherence-selection]]'
@@ -11,13 +11,13 @@ concepts:
 - '[[interactionist-dualism]]'
 - '[[evidential-status-discipline]]'
 created: 2026-06-04
-date: &id001 2026-06-04
+date: &id001 2026-12-28
 description: 'The Map''s positions on the consciousness–quantum interface: mechanism
   preference, Born-rule treatment, MQI scope, and what is currently unsettled.'
 draft: false
 human_modified: 2026-06-04
 last_curated: 2026-06-04
-lastmod: 2026-12-14 14:40:58+00:00
+lastmod: 2026-12-28 12:06:47+00:00
 modified: *id001
 related_articles:
 - '[[positions]]'
@@ -46,7 +46,7 @@ These positions cover what the Map currently holds about the mechanism by which 
 
 **Mechanism-debt convention.** [P-Q3](/positions/quantum-interface/#p-q3) (the bias-without-deviation dilemma) and [P-Q10](/positions/quantum-interface/#p-q10) (no worked toy model) together constitute the Map's *mechanism debt*. Any downstream article that asserts consciousness "does causal work" and builds a practical or normative conclusion on it inherits this debt rather than discharging it, and should not read more confident than the register does upstream. The criterion is that *use*, not membership of a domain list: agency, motor selection, value-sensitive selection, placebo and functional neurological disorder are where it has bitten so far, not the extent of what it binds. An outer-review convergence (2026-08-13, all three reviewers; the Claude review's bottom-line verdict was demote-to-coherence-only on the self-concealing-interface causal-selection thesis) tightened that comparative discipline into an explicit **citation grade**: the causal-selection thesis — that token-level selection is genuinely causal while exactly Born-preserving, and self-concealing in the aggregate because of it — is citable downstream as a *framework-internal coherence result only*, never as established mental causation, until the toy-model desiderata in [born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/) are met. No band moved: the cluster already sits at that grade ([P-Q1](/positions/quantum-interface/#p-q1) low-edge moderate, framework-internal; [P-Q9](/positions/quantum-interface/#p-q9) credence moderate, grade D). What changed is that the concession now binds the citation verdict rather than accompanying it — the review's charge was precisely that a disclosed defect was being neutralised as a finding while the thesis kept doing load-bearing downstream work. Audit findings: [positions-audit-2026-08-13](/reviews/positions-audit-2026-08-13/). The stable target `[[positions/quantum-interface#^mechanism-debt]]` resolves to the [P-Q3](/positions/quantum-interface/#p-q3) framing below, so a downstream page can deep-link the crux rather than recite it; [ensemble-level-epiphenomenalism](/concepts/ensemble-level-epiphenomenalism/) is the developed route-by-route treatment, and [born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/) the programme-level synthesis stating the dilemma, the candidate routes, the toy-model desiderata, and what would count as progress. [P-Q3](/positions/quantum-interface/#p-q3) and [P-Q9](/positions/quantum-interface/#p-q9) state honestly what the debt costs.
 
-- **Updated 2026-08-24**: two scope/labelling changes; no band moved, no position added. (1) The convention above now leads with a criterion, the five domains demoted to examples. Provenance: an outer review found [ethics-of-cognitive-enhancement-under-dualism](/topics/ethics-of-cognitive-enhancement-under-dualism/) fits the criterion but no listed domain, and that the 2026-08-13 tightening landed the day after that article's last deep review, so nothing carried the debt to it. Listing propagates nothing either — [marginal-organism-scope-of-value-sensitive-selection](/topics/marginal-organism-scope-of-value-sensitive-selection/) builds a moral-scope conclusion on a *listed* domain while citing no position, its calibration resting on authorial care. A criterion reaches articles not yet written; a list rots as they are written. (2) The scope limit above answers a second finding: the enhancement article's implant-bypass argument imported a neuroanatomical-locality premise the register does not carry. That article withdrew the argument the same day, and [contemplative-pathology-and-interface-malfunction](/topics/contemplative-pathology-and-interface-malfunction/) carries a conditional second instance, so the limit is recorded here rather than left to per-article fixes. Grading a localization claim was declined — that would be a new position, not a labelling fix.
+- **Updated 2026-08-24**: two scope/labelling changes; no band moved, no position added. (1) The convention above now leads with a criterion, the five domains demoted to examples. Provenance: an outer review found [ethics-of-cognitive-enhancement-under-dualism](/topics/ethics-of-cognitive-enhancement-under-dualism/) fits the criterion but no listed domain, and that the 2026-08-13 tightening landed the day after that article's last deep review, so nothing carried the debt to it. Listing propagates nothing either — [marginal-organism-scope-of-value-sensitive-selection](/topics/marginal-organism-scope-of-value-sensitive-selection/) builds a moral-scope conclusion on a *listed* domain while citing no position, its calibration resting on authorial care. A criterion reaches articles not yet written; a list rots as they are written. (2) The scope limit above answers a second finding: the enhancement article's implant-bypass argument imported a neuroanatomical-locality premise the register does not carry. That article withdrew the argument the same day, and [contemplative-pathology-and-interface-malfunction](/topics/contemplative-pathology-and-interface-malfunction/) carried a conditional second instance until 2026-11-01, so the limit is recorded here, not left to per-article fixes. Grading a localization claim was declined as a new position, not a labelling fix.
 
 ## Positions
 

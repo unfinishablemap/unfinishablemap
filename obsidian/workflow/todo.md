@@ -1841,14 +1841,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: The 23:52Z pass applied P-MS1's leverage sentence net-zero by compressing the entry's Calibration history date list into a range, and wrote NO dated note, because the sidecar is itself over the limit. Every later P-MS edit hits the same wall. Precedent: value-in-selection already split its P-VS2 history into its own sidecar file. The fork did not split anything unilaterally. Headroom elsewhere for reference: subject-census sidecar 271 words, value-in-selection sidecar 73.
   **ADDENDUM 2026-11-08 (20:09ZZ, driver).** Second P-MS edit made without the dated note: the 2026-11-08 ~20:06Z positions-evolve on P-MS2 (todo task from the 10-21 deep review) dropped "DeGrazia's sliding scale (2008)" from the rivals of record (DeGrazia 2008 leaves degrees open, p. 195; 2012 inclines to drop levels), leaving Kagan 2019 and McMahan 2008; `Last reviewed` set to 2026-11-08; register 2,821 -> 2,815, still 315 over the 2,500 hard limit; the topic page lead (L37) moved with it. Bands unchanged (P-MS2 low, P-MS1 moderate). When the split is decided, the two withheld notes to backfill are: P-MS1 2026-10-31 (leverage sentence, net-zero) and P-MS2 2026-11-08 (rival of record, this edit).
 
-### P3: `positions/quantum-interface` L47 (note dated 2026-08-24) still says `topics/contemplative-pathology-and-interface-malfunction` "carries a conditional second instance" of the locality premise; the 2026-11-01 deep review removed it from that page's L95
-- **Type**: positions-evolve
-- **File**: obsidian/positions/quantum-interface.md
-- **Status**: pending
-- **Source**: deep-review 2026-11-01 20:48Z of `topics/contemplative-pathology-and-interface-malfunction` (out-of-scope lead 3)
-- **Generated**: 2026-11-01
-- **Notes**: The 20:48Z review dropped "at specific neural sites" (the locality premise the register says the page does not carry) and "decoherence rates" from that page's L95 Minimal Quantum Interaction paragraph and made it conditional ("The tenet permits this reading; the contemplative record does not test it"). The register's L47 note (re-grep "carries a conditional second instance") is now stale. FIX: update or retire the clause so the register no longer counts that page as an instance, length-neutral; if the positions-register convention requires a dated Updated note, check lengths first (positions hard 2,500, gate `>=`). Measured 2026-11-01 21:00Z: quantum-interface **5,997** (far OVER hard, so the entry edit must be net-negative); quantum-interface-calibration-history **3,995** (also over). REPORT rather than split if neither has room. NO BAND MOVES. ATTRIBUTION: append only your own model id, only if ABSENT. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees.
-
 ### P3: `topics/phenomenology-of-recursive-self-awareness` L137 counts cross-tradition contemplative convergence as evidence (carry-forward of the 10-26 sweep, which did not reach this page; P-M2), and L145 cites "List's (2023)" with no References entry (recursive-self wing, Priority 3; +0)
 - **Type**: refine-draft
 - **File**: obsidian/topics/phenomenology-of-recursive-self-awareness.md
@@ -11446,6 +11438,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-28: `positions/quantum-interface` L47 (note dated 2026-08-24) still says `topics/contemplative-pathology-and-interface-malfunction` "carries a conditional second instance" of the locality premise; the 2026-11-01 deep review removed it from that page's L95
+- **Type**: positions-evolve
+- **File**: obsidian/positions/quantum-interface.md
+- **Notes**: The 20:48Z review dropped "at specific neural sites" (the locality premise the register says the page does not carry) and "decoherence rates" from that page's L95 Minimal Quantum Interaction paragraph and made it conditional ("The tenet permits this reading; the contemplative record does not test it"). The register's L47 note (re-grep "carries a conditional second instance") is now stale. FIX: update or retire the clause so the register no longer counts that page as an instance, length-neutral; if the positions-register convention requires a dated Updated note, check lengths first (positions hard 2,500, gate `>=`). Measured 2026-11-01 21:00Z: quantum-interface **5,997** (far OVER hard, so the entry edit must be net-negative); quantum-interface-calibration-history **3,995** (also over). REPORT rather than split if neither has room. NO BAND MOVES. ATTRIBUTION: append only your own model id, only if ABSENT. Set ai_modified from `date -u`; changelog before sync; `uv run python scripts/sync.py`; verify both trees.
 
 ### ✓ 2026-12-28: `concepts/cognitive-phenomenology` says aphantasic understanding and other dissociation cases "show" and "expose" non-sensory phenomenal character (L85, L111), where its own sources give a contested argument about "some" thoughts and the page elsewhere calls that reading contested
 - **Type**: refine-draft
