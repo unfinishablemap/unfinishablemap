@@ -1,10 +1,10 @@
 ---
 title: "Interpretations of Quantum Mechanics"
-description: "Survey of quantum interpretations and their consciousness implications. Why the Map favors time-symmetric collapse over Many-Worlds or Bohmian mechanics."
+description: "Survey of quantum interpretations and their consciousness implications. Why the Map declines Many-Worlds and Bohmian mechanics, and keeps time-symmetric readings as a fallback."
 created: 2026-01-17
-modified: 2026-10-15
+modified: 2026-12-28
 human_modified: null
-ai_modified: 2026-11-02T03:37:47+00:00
+ai_modified: 2026-12-28T09:52:04+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -37,7 +37,7 @@ related_articles:
   - "[[post-decoherence-selection-programme]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-17
 last_curated: null
 last_deep_review: 2026-07-18T23:27:42+00:00
@@ -93,7 +93,7 @@ These interpretations take seriously the [[time-symmetric-physics|time-symmetry 
 
 **Consciousness role:** Significant. Time-symmetric interpretations allow consciousness to select "which transaction completes" through [[atemporal-causation|atemporal causation]]—not causing collapse *at* a moment, but participating in which correlations hold across time.
 
-**Site compatibility:** **High.** These align with the Map's use of [[retrocausality]] to resolve the Libet problem. If consciousness operates atemporally, TI/TSVF provide the physics. The [[collapse-and-time]] article draws on this framework.
+**Site compatibility:** **High as conceptual fit, low on mechanism.** They would suit the Map's [[retrocausality|retrocausal]] reading of the Libet findings if consciousness operates atemporally. That reading is a fallback: the Map prefers [[post-decoherence-selection|forward-in-time post-decoherence selection]]. The [[collapse-and-time]] article draws on this framework.
 
 ### Objective Collapse Theories (GRW, CSL, Penrose)
 
@@ -118,13 +118,13 @@ The Map proposes that Born probabilities describe the objective structure of the
 | MWI | No (global) | Yes | None (all outcomes occur) | **Rejected** (five arguments) |
 | QBism | Epistemic only | N/A | Agent-centered but anti-realist | **Low** |
 | Relational QM | Relational | No | **None** (observer = any physical system) | **Low** |
-| **Transactional/TSVF** | Via transaction | No | **Atemporal selection** | **High** |
+| **Transactional/TSVF** | Via transaction | No | **Atemporal selection** | **High** (conceptual fit; fallback) |
 | GRW/CSL | Physical process | No | None (standard) / Modulation (variants) | Moderate-High |
 | Penrose OR | Gravitational | No | Constituted by collapse | Moderate |
 
-## Why the Map Favors Time-Symmetric Interpretations
+## What Time-Symmetric Interpretations Would Offer
 
-TI and TSVF align with several site commitments. They resolve the [[libet-experiments|Libet problem]]: atemporal selection determines which temporal sequence becomes real, including the neural activity that "preceded" the decision. They supply the [[topics/free-will|free will]] mechanism: consciousness selects which transaction completes. And they dissolve the collapse-timing problem—the selection isn't at a moment but determines which moments exist.
+The Map's preferred candidate is [[forward-in-time-conscious-selection|forward-in-time selection]] after decoherence, which needs no retrocausality. TI and TSVF are its fallback ([[positions/quantum-interface|P-Q1]]): they resonate with several commitments, but no account yet says how consciousness would act through them. If one were found, they could answer the [[libet-experiments|Libet problem]], since atemporal selection would determine which temporal sequence becomes real, including the neural activity that "preceded" the decision. They could give [[topics/free-will|free will]] a mechanism, with consciousness selecting which transaction completes. And they could dissolve the collapse-timing problem, because the selection would not happen at a moment.
 
 ## Why the Map Rejects MWI
 
@@ -134,7 +134,7 @@ The [[concepts/many-worlds]] article presents five arguments; see also [[many-wo
 
 The most serious modern response to the indexical problem is the self-locating uncertainty (SLU) account (Vaidman, Saunders, Wallace). Before measurement, I am uncertain which post-branching observer-stage I will be; Wallace's *The Emergent Multiverse* (2012) argues via a decision-theoretic representation theorem that rational agents facing this uncertainty must weight their preferences by the Born rule.
 
-The Map's objection is not that SLU is incoherent but that it redescribes rather than dissolves the problem. SLU presupposes that successor-stages are individuated robustly enough to be referents of indexical belief—and on MWI that individuation is approximate and observer-relative. If branching is emergent and vague at the required scale, the probability distribution over "which branch am I on" is defined on a vague sample space, and decision-theoretic rationality cannot by itself make a vague sample space sharp. SLU transfers the indexical problem from ontology to the branching criterion, where it reappears as the preferred-basis problem. That is not a defeater of MWI, but it means the indexical argument in [[concepts/many-worlds]] has been relocated, not answered.
+The Map's objection is not that SLU is incoherent but that it redescribes rather than dissolves the problem. SLU presupposes that successor-stages are individuated robustly enough to be referents of indexical belief—and on MWI that individuation is approximate and observer-relative. If branching is emergent and vague at the required scale, the probability distribution over "which branch am I on" is defined on a vague sample space, and decision-theoretic rationality cannot by itself make a vague sample space sharp. Saunders (2021) answers that a rule built on decoherent histories defines ratios of branch numbers without convention, and that they agree with the Born rule; the Map [[probability-problem-in-many-worlds|replies]] that such a rule already encodes amplitude. SLU transfers the indexical problem from ontology to the branching criterion, where it reappears as the preferred-basis problem. That is not a defeater of MWI, but it means the indexical argument in [[concepts/many-worlds]] has been relocated, not answered.
 
 The deepest conflict remains: MWI provides no role for consciousness in physics. The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet holds the opposite; [[tenets#^no-many-worlds|No Many Worlds]] encodes this incompatibility.
 
@@ -239,4 +239,4 @@ The choice of quantum interpretation bears directly on all five [[tenets]]:
 1. Stanford Encyclopedia of Philosophy. "Retrocausality in Quantum Mechanics."
 1. Stanford Encyclopedia of Philosophy. "Collapse Theories."
 1. Duan, H.-G., Prokhorenko, V. I., Cogdell, R. J., Ashraf, K., Stevens, A. L., Thorwart, M., & Miller, R. J. D. (2017). Nature does not rely on long-lived electronic quantum coherence for photosynthetic energy transfer. *Proceedings of the National Academy of Sciences USA*, 114(32), 8493-8498. https://doi.org/10.1073/pnas.1702261114
-
+1. Saunders, S. (2021). Branch-counting in the Everett interpretation of quantum mechanics. *Proceedings of the Royal Society A*, 477, 20210600. https://arxiv.org/abs/2201.06087

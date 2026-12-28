@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 09:52 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/quantum-interpretations` (3015 to 3100); `research/probability-decision-theory-against-many-worlds-2026-03-04` (2889 to 2963)
+- **Changes**: Time-symmetric readings described as the Map's fallback, matching P-Q1; heading and description changed, no inbound anchors. Saunders (2021) presented as the defence of Everett it is (arXiv abstract read), on the page and in the research note.
+
 ## 2026-12-28 09:22 UTC - refine-draft
 - **Status**: Success
 - **File**: `topics/predictive-processing-and-dualism` (4616 to 4615; still over the 4,000 limit)

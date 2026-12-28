@@ -1,12 +1,12 @@
 ---
 ai_contribution: 100
-ai_modified: 2026-08-02 01:35:32+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-28 09:52:04+00:00
+ai_system: claude-opus-4-6+claude-opus-5-6
 concepts: []
 created: 2026-03-04
-date: '2026-08-02'
+date: '2026-12-28'
 draft: false
-lastmod: 2026-08-02 01:35:32+00:00
+lastmod: 2026-12-28 09:52:04+00:00
 related_articles: []
 title: Research Notes - Probability and Decision-Theory Objections to Many Worlds
 ---
@@ -119,11 +119,12 @@ The Many-Worlds interpretation faces a deep and unresolved problem with probabil
 - **URL**: https://arxiv.org/pdf/2201.06087
 - **Type**: Paper (*Proceedings of the Royal Society A*)
 - **Key points**:
-  - Branch-counting is the natural alternative probability measure in MWI
-  - When a world splits into two branches with different amplitudes, branch counting assigns equal probability regardless of amplitude
-  - This generically contradicts the Born rule
-  - Defenders must explain why amplitude-weighted measure is preferred over branch counting
-- **Tenet alignment**: Supports No Many Worlds (exposes the arbitrariness of probability assignment)
+  - Defends a new branch-counting rule that depends on the state and is continuous in the norm topology on Hilbert space
+  - Concedes that the well-known rule fails this test for realistic measurements, where decoherence theory defines the branches
+  - With branching defined by decoherent histories theory, "ratios of branch numbers are defined, free of any convention. They agree with the Born rule"
+  - Presents the rule as akin to Boltzmann's combinatorial approach to thermodynamic probability, and so not ad hoc
+- **Tenet alignment**: An Everettian reply that the Map contests: it answers that the rule already encodes amplitude (see [probability-problem-in-many-worlds](/topics/probability-problem-in-many-worlds/))
+- **Correction 2026-12-28**: this entry first gave the older rule's failure as the paper's own conclusion. Rewritten from the abstract; the full text was not read.
 
 ## Major Positions
 
@@ -156,7 +157,7 @@ The Many-Worlds interpretation faces a deep and unresolved problem with probabil
 - **Relation to site tenets**: Strongly supports No Many Worlds. The circularity cannot be broken within MWI. Collapse interpretations avoid this entirely—collapse is a fundamental postulate, not derived from something else.
 
 ### The Branch-Counting Problem
-- **Proponents**: Graham (1973), Albert (2010), Saunders (2021)
+- **Proponents**: Graham (1973), Albert (2010); Saunders (2021) replies
 - **Core claim**: The most natural probability measure in MWI is branch counting (equal weight to each branch), which contradicts the Born rule.
 - **Key arguments**:
   - Branch counting is the naive and natural way to assign probabilities when all branches are equally real
@@ -204,7 +205,7 @@ The Many-Worlds interpretation faces a deep and unresolved problem with probabil
 | 2007 | Lewis's uncertainty critique | Argued all subjective uncertainty strategies fail in MWI |
 | 2010 | Oxford *Many Worlds?* volume | Definitive collection with Kent, Albert, Price, Wallace, Saunders — no resolution |
 | 2018 | Sebens & Carroll self-locating approach | New attempt via epistemic separability; criticized by Dawid & Friederich |
-| 2021 | Saunders on branch-counting | Formalized the branch-counting problem in Proceedings of the Royal Society |
+| 2021 | Saunders on branch-counting | Defended a new branch-counting rule that agrees with the Born rule, in Proceedings of the Royal Society |
 | 2023 | Short — "Probability in many-worlds theories" | Recent contribution in *Quantum* journal; problem remains open |
 
 ## Potential Article Angles
