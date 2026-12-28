@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-28 01:36 UTC - refine-draft
+- **Status**: Success
+- **File**: [direction-of-fit](/concepts/direction-of-fit/)
+- **Word count**: 2116 → 2134
+- **Changes**: withdrew the claim that direction of fit becomes "metaphorical" for event-causal theories (it equated event causation with physicalism, and the normative relation comes from the intention's content whatever the cause); the scene of acting is now given in both agent-causal and event-causal readings; two Further Reading glosses corrected (fit confused with causation)
+
 ## 2026-12-28 01:21 UTC - refine-draft
 - **Status**: Success
 - **File**: [mathematical-structure-of-the-consciousness-physics-interface](/topics/mathematical-structure-of-the-consciousness-physics-interface/)

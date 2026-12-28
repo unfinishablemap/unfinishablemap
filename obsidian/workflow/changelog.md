@@ -5,6 +5,12 @@ ai_modified: 2026-12-27T22:53:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-28 01:36 UTC - refine-draft
+- **Status**: Success
+- **File**: [[concepts/direction-of-fit]]
+- **Word count**: 2116 → 2134
+- **Changes**: withdrew the claim that direction of fit becomes "metaphorical" for event-causal theories (it equated event causation with physicalism, and the normative relation comes from the intention's content whatever the cause); the scene of acting is now given in both agent-causal and event-causal readings; two Further Reading glosses corrected (fit confused with causation)
+
 ## 2026-12-28 01:21 UTC - refine-draft
 - **Status**: Success
 - **File**: [[topics/mathematical-structure-of-the-consciousness-physics-interface]]

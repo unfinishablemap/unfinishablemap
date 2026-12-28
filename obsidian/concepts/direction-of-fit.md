@@ -4,7 +4,7 @@ description: "Direction of fit classifies mental states by whether mind adapts t
 created: 2026-02-23
 modified: 2026-02-23
 human_modified:
-ai_modified: 2026-11-01T20:07:17+00:00
+ai_modified: 2026-12-28T01:36:46+00:00
 draft: false
 topics:
   - "[[aesthetics-and-consciousness]]"
@@ -22,7 +22,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-23
 last_curated:
 last_deep_review: 2026-09-16T19:56:00+00:00
@@ -78,9 +78,9 @@ The [[empirical-phenomena-mental-causation|placebo effect]] provides suggestive 
 
 ## Direction of Fit and Agent Causation
 
-[[agent-causation|Agent causation]] gains clarity through the lens of direction of fit. When an agent acts, they exercise world-to-mind fit: they hold an intention whose content specifies a not-yet-actual state of affairs, and they cause that state to become actual. This is precisely what substances exercising causal powers looks like from the intentional perspective.
+[[agent-causation|Agent causation]] gains clarity through the lens of direction of fit. When an agent acts, they hold an intention with world-to-mind fit, whose content specifies a not-yet-actual state of affairs, and they cause that state to become actual. Agent-causal theorists read this as a substance exercising causal power; event-causal theorists read the same scene as the intention causing the outcome.
 
-Event-causal theories struggle here. If desires are just neural events causing other neural events, the "direction" of fit becomes metaphorical—one physical event leading to another, with no genuine normative relation between representation and world. Agent causation preserves the literal directedness: the agent genuinely intends a future state and brings it about through the exercise of causal power.
+Direction of fit does not by itself decide between them, because the *should* in an intention's fit comes from its content, whichever kind of cause carries it out. What the Map adds is the normativity argument above: if neural description does not yield that *should*, an event-causal story told wholly in neural terms leaves it out, while an interactionist or agent-causal story need not.
 
 Searle's pairing of fit with causation is particularly telling. Perception has mind-to-world fit and world-to-mind causation; an intention in action has world-to-mind fit and mind-to-world causation, and is satisfied only if it causes the very movement it represents. Read together, the two cases already describe two-way traffic between mind and world, and they map onto the Map's picture: consciousness both registers physical states (perception) and selects among possible physical outcomes (action). What Searle's framework leaves open, and the Map's tenets fill in, is whether the causation running mind-to-world is exercised by phenomenal content itself or only by its neural realiser—Searle, a biological naturalist, would say the latter.
 
@@ -113,14 +113,14 @@ The argument that direction of fit supports dualism and bidirectional interactio
 ## Further Reading
 
 - [[intentionality]] — The broader phenomenon of mental directedness that direction of fit classifies
-- [[agent-causation]] — How agents exercise world-to-mind causal power
+- [[agent-causation]] — The view that agents themselves cause what they intend
 - [[aesthetics-and-consciousness]] — Direction of fit in artistic creation, where the reversal from appreciation to creation makes causation explicit
 - [[mental-causation-and-downward-causation|mental causation]] — The problem direction of fit helps frame
 - [[empirical-phenomena-mental-causation|placebo effect]] — Suggestive evidence that belief content shapes physiological outcomes
 - [[temporal-consciousness-structure-and-agency]] — Intentions' inherent temporal directedness connects direction of fit to temporal consciousness
 - [[cognitive-phenomenology]] — The phenomenal character of thought that may ground direction of fit
 - [[subjective-aim]] — Whitehead's process-metaphysics account of directedness toward "satisfaction," the world-to-mind fit of an occasion steering its own becoming
-- [[epiphenomenalism]] — The view that world-to-mind fit challenges
+- [[epiphenomenalism]] — The view that intention's causal self-reference challenges
 - [[epistemic-emotions]] — Emotions such as curiosity and doubt whose mixed directedness sharpens the emotion problem
 
 ## References
