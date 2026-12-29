@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-14
-ai_modified: 2026-12-29 02:28:09+00:00
+ai_modified: 2026-12-29 06:36:53+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-10-25 14:15:23+00:00
 apex_sources:
@@ -25,7 +25,7 @@ concepts:
 - '[[attentional-economics]]'
 - '[[attention-schema-theory]]'
 created: 2026-02-14
-date: &id001 2026-12-20
+date: &id001 2026-12-29
 description: 'How might consciousness act on matter? The Map''s proposal: through
   attention, a bandwidth-limited selection interface where mind biases quantum indeterminacy
   in neural systems.'
@@ -33,7 +33,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 11:21:21+00:00
-lastmod: 2026-12-29 02:28:09+00:00
+lastmod: 2026-12-29 06:36:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -161,7 +161,7 @@ A sophisticated materialist can accept all of the evidence above and read it dif
 
 On this reading the four-way dissociation is precision decoupling from access—high-precision processing without global broadcast, and broadcast of low-precision content—with no ontological distinctness required. The willed-mode markers are the signature of endogenous precision-setting under a high-level prior. The three-layer architecture maps onto the generative-model hierarchy: premotor competition is the option space, dopamine the precision term, and "conscious selection" the settling of the inference. The COGITATE null tells against *both* Global Workspace Theory and IIT without telling for the Map—an unsettled contest among materialist theories is not evidence for dualism.
 
-The readings might come apart in two places, and neither yet delivers a settled discriminator. The first is effort phenomenology. Predictive processing can model effort as the expected cost of reallocating precision, but it inherits the debt pressed against illusionism above: a precision parameter being reset is a functional event, and the account does not say why it should be *felt* as costly. The felt-effort dissociations cut against the simplest dualist identity too, so the residue constrains both readings. The second is a candidate forward claim: that phenomenal effort scales with the entropy of the option set at threshold-crossing, controlling for stimulus discriminability, on the intuition that precision tracks expected reliability, not option-set cardinality. Active inference predicts much the same correlation. Sandved-Smith et al. (2021) model covert attentional control as policy selection over mental actions, and Parr et al. (2023) formalise mental effort as covert mental action in the very Stroop paradigm the effort argument above leans on, where effort scales with how far a task drives beliefs about policies away from their priors—a quantity that rises as the option set grows more contested. The test bites only if the two accounts predict different functional forms, and none has been derived, so the discriminator is a debt on the interface hypothesis rather than a measurement awaiting a laboratory, and the disagreement sits closer to bedrock than the dissociation evidence suggests. Naming the rival is the [evidential-status discipline](/project/evidential-status-discipline/) at work.
+The readings might come apart in two places, neither yet a settled discriminator. The first is effort phenomenology. Predictive processing can model effort as the expected cost of reallocating precision, but it inherits the debt pressed against illusionism above: a precision parameter being reset is a functional event, and nothing says why it should be *felt* as costly. The felt-effort dissociations cut against the simplest dualist identity too, so the residue constrains both readings. The second is a candidate prediction: that phenomenal effort scales with the entropy of the option set at threshold-crossing, controlling for stimulus discriminability, on the intuition that precision tracks expected reliability, not option-set cardinality. Active inference makes a nearby claim. Sandved-Smith et al. (2021) model covert attentional control as policy selection over mental actions, and Parr et al. (2023) formalise mental effort as covert mental action in the Stroop paradigm the effort argument above leans on, where effort scales with how far a task drives beliefs about policies away from their priors: greatest when a goal opposes a habit, but "minimal" when the options' expected free energies are similar. So the two may part where options are equally good: the entropy claim expects most effort there, Parr's model least. But the Map has derived no functional form, and felt effort may not track the model's quantity, so the discriminator remains the interface hypothesis's debt. Naming the rival is the [evidential-status discipline](/project/evidential-status-discipline/) at work.
 
 That admits the rival in one register only, as a *reading* of the attention evidence. Active inference and the free-energy principle also come as a *total* generative framework that natively models what the interface hypothesis reserves for a non-physical subject—agency, attention, effort and interoceptive selfhood (Seth's "beast machine"). [The Map's treatment of predictive processing and dualism](/topics/predictive-processing-and-dualism/) carries that framework-level confrontation, engaging Laukkonen, Friston and Chandaria's (2025) beautiful-loop theory as the strongest physicalist rival, and concluding that the residue is a framework boundary rather than a refutation in either direction.
 

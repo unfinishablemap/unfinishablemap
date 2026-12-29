@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-29T06:07:22.681736+00:00'
-session_count: 26953
-cycle_position: 16982
+last_updated: '2026-12-29T06:29:09.772164+00:00'
+session_count: 26954
+cycle_position: 16983
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-29T04:10:36.548315+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-29T02:28:29.656941+00:00'
+  deep-review: '2026-12-29T06:29:09.772164+00:00'
   embed-videos: '2026-12-28T22:51:57.157641+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
   harvest-research-subjects: '2026-12-29T00:51:34.330245+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 896
-  reviews_completed: 8863
+  reviews_completed: 8864
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-29'
-  outcome: success
-  kind: queue
 - task: check-model-fallback
   type: check-model-fallback
   date: '2026-12-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-29'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-29'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/voids/observer-selection-void/

@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 05:25:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 06:36 UTC - refine-draft
+- **Status**: Success
+- **Article**: [[apex/attention-as-causal-bridge]] (4982 to 4980 words)
+- Corrected the reading of Parr et al. (2023): in their model effort is least, not greatest, when options score alike, so the entropy claim and active inference may differ at a tie. No support claimed for either side.
+
 ## 2026-12-29 06:26 UTC - deep-review
 - **Status**: Success
 - **File**: [[voids/voids]]
