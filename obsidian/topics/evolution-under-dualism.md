@@ -2,9 +2,9 @@
 title: "Evolution Under Dualism"
 description: "Natural selection works the same whether physicalism or dualism is true—but dualism changes what evolution means. Three models of what 'evolves' yield different predictions about animal minds and human uniqueness."
 created: 2026-02-12
-modified: 2026-12-25
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-12-25T16:36:48+00:00
+ai_modified: 2026-12-29T21:51:43+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -40,7 +40,7 @@ related_articles:
   - "[[metaproblem-of-consciousness-under-dualism]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-12
 last_curated:
 last_deep_review: 2026-09-28T08:50:13+00:00
@@ -128,7 +128,7 @@ The [[evolutionary-case-for-mental-causation|evolutionary case for mental causat
 
 What would selection for interface quality look like? Several features of brain evolution become suggestive:
 
-**Neural coherence**: If consciousness interfaces with quantum processes in neural tissue, brains that maintain [[quantum-biology-and-neural-mechanisms|quantum coherence]] in behaviourally relevant circuits would have fitness advantages. The [[decoherence|decoherence objection]]—that warm biological tissue destroys quantum coherence too rapidly—remains the primary challenge, but [[quantum-biology-and-neural-mechanisms|quantum biology]] has found evidence that avian magnetoreception exploits quantum spin effects in a warm environment—the [[radical-pair-magnetoreception|leading account]] of the bird compass, though still unsettled in vivo. Photosynthesis, long cited beside it, no longer serves as a precedent: its electronic coherence decays within about 60 femtoseconds at ambient temperature and shows no biofunctional role (Duan et al., 2017). No coherence-time calculation currently supports the neural cases, however, which distinguishes them from the magnetoreception case. The evolution of microtubule organisation, myelination patterns, and synaptic architecture might reflect selection for quantum-friendly structures alongside selection for computational efficiency. The [[evolutionary-case-for-quantum-neural-effects|evolutionary case for quantum neural effects]] develops this argument systematically: if evolution optimised quantum effects for bird navigation and enzyme catalysis, the same selective logic applies to neural systems where computational payoffs are far greater.
+**Neural coherence**: If consciousness interfaces with quantum processes in neural tissue, brains that maintain [[quantum-biology-and-neural-mechanisms|quantum coherence]] in behaviourally relevant circuits would have fitness advantages. The [[decoherence|decoherence objection]]—that warm biological tissue destroys quantum coherence too rapidly—remains the primary challenge, but [[quantum-biology-and-neural-mechanisms|quantum biology]] has found evidence that avian magnetoreception exploits quantum spin effects in a warm environment—the [[radical-pair-magnetoreception|leading account]] of the bird compass, though still unsettled in vivo. Photosynthesis, long cited beside it, no longer serves as a precedent: its electronic coherence decays within about 60 femtoseconds at ambient temperature and shows no biofunctional role (Duan et al., 2017). No coherence-time calculation currently supports the neural cases, however, which distinguishes them from the magnetoreception case. The evolution of microtubule organisation, myelination patterns, and synaptic architecture might reflect selection for quantum-friendly structures alongside selection for computational efficiency. The [[evolutionary-case-for-quantum-neural-effects|evolutionary case for quantum neural effects]] sets out the case and its limits: if selection retained quantum effects in the avian compass, as the leading account holds, and in enzymes, where tunnelling occurs but selection for it is contested, it could retain them in neural systems too. That makes neural quantum effects a possibility to test; no neural computation has yet been shown to gain from them.
 
 **Attentional systems**: The [[attention-as-interface|attention-as-interface]] hypothesis suggests that attention is the mechanism through which consciousness engages with neural processing. The elaborate attentional systems found in mammals and birds are consistent with selection for richer conscious access to neural content. Computational accounts explain attentional complexity in terms of information processing demands, and the interface hypothesis does not predict features that those accounts cannot also accommodate—but the sophistication of attention is what both accounts would expect if consciousness plays a functional role.
 

@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 21:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/evolution-under-dualism]]
+- Neural-coherence paragraph: the claim that evolution optimised quantum effects for bird navigation and enzymes is now conditional and graded to P-Q8 and to the linked evolutionary-case page; the claim of far greater neural payoffs is replaced by the statement that no such gain has been shown
+
 ## 2026-12-29 21:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/the-enteric-nervous-system-and-the-gut-brain-distributed-interface-question]]
