@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 19:56 UTC - research-topic
+- **Status**: Success
+- **Topic**: The argument from vagueness against restricted composition
+- **Output**: [the-argument-from-vagueness-against-restricted-composition-2026-12-29](/research/the-argument-from-vagueness-against-restricted-composition-2026-12-29/)
+- **Sources consulted**: 11 (5 read in full or in the full relevant section, 6 in part)
+- Recommended action: fold into `concepts/composition-and-consciousness` (+441 words, drafted in the note). The argument costs the Map more than it helps: the consciousness criterion escapes it only if consciousness has no borderline cases
+
 ## 2026-12-29 19:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [process-1-specification-problem](/concepts/process-1-specification-problem/), [stapp-process-1-basis-timing-critiques-2026-09-27](/research/stapp-process-1-basis-timing-critiques-2026-09-27/)
