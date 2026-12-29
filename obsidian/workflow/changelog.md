@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 05:25:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 09:07 UTC - refine-draft
+- **Status**: Success
+- **Article**: [[phenomenology-of-anticipation]] (3445 to 3541 words)
+- Added Bogotá and Djebbara (2023), who model Husserl's living present in active inference; the Map's dispute is now limited to why that structure is felt
+
 ## 2026-12-29 08:36 UTC - refine-draft
 - **Status**: Success
 - **Source**: outer review 2026-12-29 (Claude)

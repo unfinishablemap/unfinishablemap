@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-12-20 21:15:09+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-29 09:07:08+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[temporal-consciousness]]'
@@ -17,7 +17,7 @@ concepts:
 - '[[philosophical-zombies]]'
 - '[[mysterianism]]'
 created: 2026-02-09
-date: &id001 2026-12-12
+date: &id001 2026-12-29
 description: Protention—the forward-directed structure of present experience—shapes
   consciousness before events arrive, revealing how minds inhabit futures they cannot
   know.
@@ -30,7 +30,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-24 16:30:00+00:00
-lastmod: 2026-12-20 21:15:09+00:00
+lastmod: 2026-12-29 09:07:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -86,9 +86,9 @@ Protention is difficult to isolate phenomenologically because it operates below 
 
 ## Protention Is Not Prediction
 
-A crucial distinction separates protention from cognitive prediction. Predictive processing models in neuroscience (Clark, Friston) describe the brain as generating top-down predictions against which incoming signals are compared. This is informative but captures only the computational aspect. Protention names the *phenomenological* dimension—what forward-directedness feels like from inside.
+A crucial distinction separates protention from cognitive prediction. Predictive processing models in neuroscience (Clark, Friston) describe the brain as generating top-down predictions against which incoming signals are compared. This is informative but captures only the computational aspect. That aspect can include a good deal of the structure Husserl described. Bogotá and Djebbara (2023) argue that active inference's belief updating integrates retention and protention as his living present does, and conclude that active inference, "on a temporal note, qualifies as a computational model for phenomenological investigations". They do not take up why such a structure is felt. That is the part the Map contests, and "protention" here names the *felt* dimension: what forward-directedness is like from inside.
 
-The difference matters. A thermostat "predicts" in the sense that its current state is calibrated to expected temperature changes. A predictive processing model generates probability distributions over future inputs. Neither has protention, because protention is a feature of *experience*, not of information processing. It is the felt incompleteness of the present moment, its experiential directedness toward a continuation that consciousness cannot yet inhabit but already reaches toward.
+The difference matters. A thermostat "predicts" in the sense that its current state is calibrated to expected temperature changes. A predictive processing model generates probability distributions over future inputs. On the Map's reading neither has protention, because protention is a feature of *experience*, not of information processing. It is the felt incompleteness of the present moment, its experiential directedness toward a continuation that consciousness cannot yet inhabit but already reaches toward.
 
 A functionalist might object that a sufficiently complex predictive processing system just *would* have protention—that the phenomenological distinction marks a difference in descriptive vocabulary, not in ontology. That objection now has a framework-strength form. Laukkonen, Friston and Chandaria (2025) offer three conditions which, they argue, show that active inference can model consciousness, and which together form a "beautiful loop" by which a system's inference turns back on itself: an *epistemic field* (the system simulates a world model fixing what can be known or acted upon), *Bayesian binding* (only inferences that coherently reduce long-term uncertainty win competitive entry to that model), and *epistemic depth* (the system's beliefs are recurrently shared throughout it, so the world model comes to contain the knowledge that it exists). The authors call the conditions ones that "seem necessary" for consciousness, but the functionalist reading their theory invites goes further: where a predictive architecture satisfies all three, the recursion *is* the experience. On that reading felt forward-directedness is not left out of the computational story—it just *is* a precision-weighted generative expectation, the model's weighted reach toward the next moment, felt from inside because the reaching system recursively models itself reaching. Protention would be what active inference is like at the interface, with nothing further—physical or non-physical—needing to be supplied.
 
@@ -193,6 +193,7 @@ Protention supports and illuminates several of the Map's foundational commitment
 1. Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. *Behavioral and Brain Sciences*, 36(3), 181-204.
 1. Friston, K. (2010). The free-energy principle: A unified brain theory? *Nature Reviews Neuroscience*, 11(2), 127-138.
 1. Laukkonen, R. E., Friston, K. J. & Chandaria, S. (2025). A beautiful loop: An active inference theory of consciousness. *Neuroscience & Biobehavioral Reviews*, 176, 106296. https://doi.org/10.1016/j.neubiorev.2025.106296
+1. Bogotá, J. D. & Djebbara, Z. (2023). Time-consciousness in computational phenomenology: a temporal analysis of active inference. *Neuroscience of Consciousness*, 2023(1), niad004. https://doi.org/10.1093/nc/niad004
 1. Frischhut, A. (2026). Awareness without Time? *The Philosophical Quarterly*, 76(1), 127–150. https://doi.org/10.1093/pq/pqae081
 1. Gallagher, S. (2011). Time in action. In C. Callender (Ed.), *The Oxford Handbook of Philosophy of Time* (pp. 420-438). Oxford University Press.
 1. Varela, F.J. (1999). Present-time consciousness. *Journal of Consciousness Studies*, 6(2-3), 111-140.
