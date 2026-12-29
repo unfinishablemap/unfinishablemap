@@ -1,19 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-01-14 13:00:00+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2026-12-29 08:36:45+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-6
 author: null
 concepts:
 - '[[global-workspace-theory]]'
 - '[[attention-as-interface]]'
 - '[[concepts/functionalism]]'
 created: 2026-01-14
-date: &id001 2026-01-14
+date: &id001 2026-12-29
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-01-14 13:00:00+00:00
+lastmod: 2026-12-29 08:36:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -98,7 +98,7 @@ Even proponents acknowledge limitations. The free energy principle "in and of it
 
 ### The "Beautiful Loop" Theory (2025)
 
-Recent work proposes consciousness arises "at the interface between continuous sensory perception and discrete, counterfactual policy selection processes." Conscious contents correspond to precise posterior beliefs about hidden states—temporally abstracted from immediate fluctuations and sufficiently precise to drive action selection.
+A view the beautiful-loop authors cite as complementary to their own (Whyte and Smith, 2021; Whyte et al., 2024) proposes consciousness arises "at the interface between continuous sensory perception and discrete, counterfactual policy selection processes." Conscious contents correspond to precise posterior beliefs about hidden states—temporally abstracted from immediate fluctuations and sufficiently precise to drive action selection.
 
 ### Minimal Phenomenal States
 

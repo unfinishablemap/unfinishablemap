@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-20 22:42:43+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-29 08:36:45+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[global-workspace-theory]]'
@@ -23,14 +23,14 @@ concepts:
 - '[[the-naturalisation-failure-for-content]]'
 - '[[concepts/intentionality]]'
 created: 2026-01-14
-date: &id001 2026-12-20
+date: &id001 2026-12-29
 description: 'The brain as prediction engine: hierarchical Bayesian inference, perception
   as controlled hallucination, and why this framework doesn''t solve the hard problem.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 14:19:48+00:00
-lastmod: 2026-12-20 22:42:43+00:00
+lastmod: 2026-12-29 08:36:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -86,7 +86,7 @@ Mark Solms locates elemental consciousness in the brainstem's affective mechanis
 
 ### The Meta-Problem
 
-Clark, Friston, and Wilkinson address why we *think* consciousness is hard to explain. Bayesian agents with limited self-access will inevitably infer they possess puzzling "qualitative awareness." This doesn't solve the hard problem but might explain its compelling nature.
+Clark, Friston, and Wilkinson address why we *think* consciousness is hard to explain. Bayesian agents that hold mid-level sensory states as highly certain, whatever caused them, will find those states puzzling. This doesn't solve the hard problem but might explain its compelling nature.
 
 ## Does PP Solve the Hard Problem?
 
@@ -128,7 +128,7 @@ PP has strong affinities with [illusionism](/concepts/illusionism/)—the view t
 
 **Contemplative challenge.** Meditation practices cultivate direct observation of prediction error in action—watching expectations arise and dissolve. Trained contemplatives report that this observation is itself phenomenally rich. [witness-consciousness](/concepts/witness-consciousness/) traditions specifically distinguish the observing awareness from the content observed. PP might explain how contents are generated without explaining the witness that observes them.
 
-**The functional asymmetry.** Humans discuss phenomenal consciousness; weather models do not. The contrast proves little: weather models lack a self-model and any precision control over their own inference, which is exactly what active-inference theories of consciousness require. The [beautiful-loop theory](/topics/predictive-processing-and-dualism/) of Laukkonen, Friston and Chandaria (2025) names the requirement *epistemic depth*—beliefs recurrently shared until the model contains the knowledge that it exists—and predicts the asymmetry. It cannot decide between the views: a system with epistemic depth would report itself conscious whether or not anything is felt, so the argument reduces to the [meta-problem](#the-meta-problem) reply.
+**The functional asymmetry.** Humans discuss phenomenal consciousness; weather models do not. The contrast proves little: weather models lack a self-model and any precision control over their own inference, which is exactly what active-inference theories of consciousness require. The [beautiful-loop theory](/topics/predictive-processing-and-dualism/) of Laukkonen, Friston and Chandaria (2025) names the requirement *epistemic depth*—beliefs recurrently shared until the model contains the knowledge that it exists—and helps explain the asymmetry. It cannot decide between the views: on either, a verbal system with epistemic depth could report itself conscious, so the argument reduces to the [meta-problem](#the-meta-problem) reply.
 
 ## Dreams as Evidence for Controlled Hallucination
 
@@ -156,7 +156,7 @@ Alfred North Whitehead's process philosophy frames PP's relationship to consciou
 
 ## Contemplative Evidence
 
-Beyond the [contemplative challenge](#the-illusionist-challenge) above, two further observations from trained [introspection](/concepts/introspection/) bear on PP. [Focused attention practices](/concepts/meditation-and-consciousness-modes/) seem to involve voluntarily adjusting precision weighting, yet PP cannot explain why adjusting precision *feels* different. *Nirodha samāpatti* (cessation of perception and feeling) discriminates less than it seems. Reports of a kind of awareness even of the absence fit the [beautiful-loop account](/apex/the-predictive-processing-rival/) of minimal phenomenal experience as maximal epistemic depth over a maximally simplified reality model; full cessation fits its account of binding failing to reach global coherence. Buddhist traditions themselves debate which description is right, so the evidence locates the disagreement rather than settling it.
+Beyond the [contemplative challenge](#the-illusionist-challenge) above, two further observations from trained [introspection](/concepts/introspection/) bear on PP. [Focused attention practices](/concepts/meditation-and-consciousness-modes/) seem to involve voluntarily adjusting precision weighting, yet PP cannot explain why adjusting precision *feels* different. *Nirodha samāpatti* (cessation of perception and feeling) discriminates less than it seems. The [beautiful-loop account](/apex/the-predictive-processing-rival/) reads it as the world model unbinding, so that "no experience occurs", allows rarer reports of knowing the absence, and treats vivid contentless awareness as a separate state. Buddhist traditions themselves debate which description is right, so the evidence locates the disagreement rather than settling it.
 
 ## What Would Challenge This View?
 

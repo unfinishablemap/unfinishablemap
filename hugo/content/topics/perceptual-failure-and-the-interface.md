@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-09
-ai_modified: 2026-11-12 03:21:43+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-29 08:36:45+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/perceptual-degradation-and-the-interface/
@@ -26,14 +26,14 @@ concepts:
 - '[[selective-correction-and-reconstruction-paradox]]'
 - '[[consciousness-bandwidth-architecture]]'
 created: 2026-03-09
-date: &id001 2026-03-14
+date: &id001 2026-12-29
 description: 'Perceptual degradation reveals the consciousness-brain interface: its
   bandwidth architecture, its blur paradox, and its filter-like behaviour under stress.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-12 03:21:43+00:00
-lastmod: 2026-11-12 03:21:43+00:00
+lastmod: 2026-12-29 08:36:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -100,7 +100,7 @@ Several features of perceptual degradation are consistent with [bandwidth limita
 
 The serious computational rival is not a generic distributed network but [predictive processing](/concepts/predictive-processing/) with active inference—the framework that co-opts this article's evidence base most directly. On that account perception minimises the error between top-down predictions and incoming signal, with the precision (reliability) of each weighted dynamically. Run the bandwidth signatures against it. Graded loss becomes lowered sensory precision: as the signal degrades, its prediction error is down-weighted and experience leans on the prior. Priority preservation becomes precision-weighting under a learned model—high-contrast edges and motion are the features the model has learned to trust, so they survive when low-precision detail is discarded. Compensatory generation becomes the top-down model running with reduced sensory constraint: Charles Bonnet hallucinations are unchecked priors, eigengrau the model's default. And squinting, reaching for one's glasses, adjusting focal distance are textbook active inference—action deployed to gather the evidence that would sharpen a low-precision estimate. Predictive processing does not stumble on the pattern; it predicts it.
 
-The honest conclusion is therefore not that perceptual failure refutes predictive processing—it does not. What the failure signatures supply is evidence for an architecture that is *interface-compatible*: information transmitted under finite precision, prioritised by a model, actively maintained rather than passively relayed. Predictive processing describes that architecture in computational terms the Map can largely adopt, so the disagreement does not live in the bandwidth signatures both frameworks accommodate. It lives one level down, at the hard problem: predictive processing specifies the inferential machinery without specifying why the model's estimates are *felt*—why a low-precision posterior over edge locations should have the soft, hazy phenomenal character of blur. By the framework's own mechanistic standards that question stays open. Two further failure modes are treated below: the anaesthesia dissociation, a categorically different pattern from graded precision loss, and the filter-theory cases (Selective Preservation and the Filter) where degradation *expands* phenomenal content. Predictive-processing and complexity accounts have their own readings of both—dissociable subsystems, relaxed priors—so neither adds leverage against them, and the disagreement with the Map stays at the hard problem.
+The honest conclusion is therefore not that perceptual failure refutes predictive processing—it does not. What the failure signatures supply is evidence for an architecture that is *interface-compatible*: information transmitted under finite precision, prioritised by a model, actively maintained rather than passively relayed. Predictive processing describes that architecture in computational terms the Map can largely adopt, so the disagreement does not live in the bandwidth signatures both frameworks accommodate. It lives one level down, at the hard problem: predictive processing specifies the inferential machinery without specifying why the model's estimates are *felt*—why a low-precision posterior over edge locations should have the soft, hazy phenomenal character of blur. That question stays open, and the Map, which posits the felt side, does not derive it either. Two further failure modes are treated below: the anaesthesia dissociation, a categorically different pattern from graded precision loss, and the filter-theory cases (Selective Preservation and the Filter) where degradation *expands* phenomenal content. Predictive-processing and complexity accounts have their own readings of both—dissociable subsystems, relaxed priors—so neither adds leverage against them, and the disagreement with the Map stays at the hard problem.
 
 ## What Anaesthesia Reveals
 

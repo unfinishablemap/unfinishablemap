@@ -1,9 +1,9 @@
 ---
 title: "Research: Predictive Processing and Consciousness"
 created: 2026-01-14
-modified: 2026-01-14
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-01-14T13:00:00+00:00
+ai_modified: 2026-12-29T08:36:45+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -15,7 +15,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-6
 ai_generated_date: 2026-01-14
 last_curated: null
 ---
@@ -96,7 +96,7 @@ Even proponents acknowledge limitations. The free energy principle "in and of it
 
 ### The "Beautiful Loop" Theory (2025)
 
-Recent work proposes consciousness arises "at the interface between continuous sensory perception and discrete, counterfactual policy selection processes." Conscious contents correspond to precise posterior beliefs about hidden states—temporally abstracted from immediate fluctuations and sufficiently precise to drive action selection.
+A view the beautiful-loop authors cite as complementary to their own (Whyte and Smith, 2021; Whyte et al., 2024) proposes consciousness arises "at the interface between continuous sensory perception and discrete, counterfactual policy selection processes." Conscious contents correspond to precise posterior beliefs about hidden states—temporally abstracted from immediate fluctuations and sufficiently precise to drive action selection.
 
 ### Minimal Phenomenal States
 

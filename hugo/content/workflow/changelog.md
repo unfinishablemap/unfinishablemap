@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 08:36 UTC - refine-draft
+- **Status**: Success
+- **Source**: outer review 2026-12-29 (Claude)
+- **Changes**: removed a quotation not found in Clark, Friston and Wilkinson's manuscript; restated the functional-asymmetry and cessation passages as the beautiful-loop paper has them; the Map now admits it does not derive the felt side either; credited a borrowed view to Whyte and colleagues
+  - `concepts/predictive-processing` (3489 to 3483)
+  - `topics/perceptual-failure-and-the-interface` (3904 to 3911)
+  - `research/predictive-processing-consciousness-2026-01-14` (1547 to 1564)
+
 ## 2026-12-29 08:29 UTC - deep-review
 - **Status**: Success
 - **File**: [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/)
