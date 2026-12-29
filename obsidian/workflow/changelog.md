@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 18:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/adaptive-computational-depth]]
+- Consciousness is described as authoring the selection, not as adding resolution or causing collapse; Wheeler and Penrose claims scoped; direction problem linked (reviews/optimistic-2026-11-03, item 3)
+
 ## 2026-12-29 17:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/wheelers-participatory-universe-and-it-from-bit]]

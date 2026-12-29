@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 18:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [adaptive-computational-depth](/concepts/adaptive-computational-depth/)
+- Consciousness is described as authoring the selection, not as adding resolution or causing collapse; Wheeler and Penrose claims scoped; direction problem linked (reviews/optimistic-2026-11-03, item 3)
+
 ## 2026-12-29 17:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [wheelers-participatory-universe-and-it-from-bit](/topics/wheelers-participatory-universe-and-it-from-bit/)
