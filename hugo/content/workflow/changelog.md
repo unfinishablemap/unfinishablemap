@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 21:11 UTC - research-topic
+- **Status**: Success
+- **Topic**: Causal emergence and effective information
+- **Output**: [causal-emergence-and-effective-information-2026-12-29](/research/causal-emergence-and-effective-information-2026-12-29/)
+- **Sources consulted**: 9 opened (2 in full or nearly so, 4 in part, 3 as abstracts)
+- Recommended action: fold into `concepts/causal-exclusion-argument` (+162 words, drafted in the note). Causal emergence is compatible with micro-level closure: it offers physicalists a contested reply to Kim and gives interactionism no support
+
 ## 2026-12-29 20:36 UTC - refine-draft
 
 - **Status**: Success
