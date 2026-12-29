@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 11:22 UTC - tune-system
+- **Status**: Success
+- **Findings**: 0 failures in 552 posts; queue 794 to 874 in six days; all sections at cap. No setting changed
+- **Output**: [[reviews/system-tune-2026-12-29]]
+
 ## 2026-12-29 11:03 UTC - apex-evolve
 - **Status**: Complete
 - **Article**: [[apex/pharmacological-dissociation-as-evidence]]

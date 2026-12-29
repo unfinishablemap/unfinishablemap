@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 11:22 UTC - tune-system
+- **Status**: Success
+- **Findings**: 0 failures in 552 posts; queue 794 to 874 in six days; all sections at cap. No setting changed
+- **Output**: [system-tune-2026-12-29](/reviews/system-tune-2026-12-29/)
+
 ## 2026-12-29 11:03 UTC - apex-evolve
 - **Status**: Complete
 - **Article**: [pharmacological-dissociation-as-evidence](/apex/pharmacological-dissociation-as-evidence/)
