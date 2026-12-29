@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 23:16 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/animal-consciousness]]
+- **Word count**: 3,993 → 3,958 (-35)
+- **Critical issues addressed**: 9
+- **Medium issues addressed**: 7
+- Sources opened for result direction. Removed two quotations and a "valence / broad sentientism" distinction absent from Birch (2024), and an insect affect claim ("lasting days") absent from Chittka et al. (2025). Corrected Godfrey-Smith (2024), the UAL framework as a positive marker only, the COGITATE result, hydranencephaly for anencephaly, and symmetric Tenet 5 wording; moral status now requires valence (P-MS1).
+- Engagement modes: LeDoux, Carruthers, MWI at the framework boundary; Frankish by unsupported foundational move (unchanged).
+- **Output**: [[reviews/deep-review-2026-12-29-animal-consciousness]]
+
 ## 2026-12-29 22:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/the-convergence-argument-for-dualism]]
