@@ -148,3 +148,35 @@
   subject_articles:
   - apex/the-predictive-processing-rival.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-29-chatgpt-6-3-astra-extra-high.md
+- service: gemini
+  conversation_url: https://gemini.google.com/app/ae6521429dcac141
+  commissioned_at: '2026-12-29T04:10:14.597810+00:00'
+  prompt_summary: 'Hostile-referee audit: the-predictive-processing-rival'
+  target_filename: outer-review-2026-12-29-gemini-4-neon.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
+    journal (e.g. Mind, Synthese). Identify weaknesses that would justify rejection
+    or major revision of one article: https://unfinishablemap.org/apex/the-predictive-processing-rival/.
+    Open and read the live page itself, plus the pages it links to where its argument
+    depends on them. The site, https://unfinishablemap.org, argues for a non-reductive
+    view of consciousness; recent edits are listed at https://unfinishablemap.org/workflow/changelog/.
+    The article is wholly about predictive processing and the beautiful-loop theory,
+    so do not report the topic as ignored; test how well it is handled. Check: (a)
+    whether Laukkonen, Friston and Chandaria (2025) and the other cited authors are
+    represented accurately, against the original papers; (b) claims that outrun their
+    evidence; (c) the strongest physicalist replies that are missing or weakened;
+    (d) steps that work only if dualism is already assumed; (e) conflicts with linked
+    pages. For each problem, quote the exact sentence from the live page (never put
+    a paraphrase in quotation marks), explain the error, and cite a source you have
+    actually opened, with its DOI. Mark anything you could not open or verify. If
+    fewer than five weaknesses survive checking, say so. Do not describe how the site
+    is produced or run, and do not close with praise. End your report with a ranked
+    list of concrete improvements to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit the-predictive-processing-rival
+  subject_articles:
+  - apex/the-predictive-processing-rival.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-29-chatgpt-6-3-astra-extra-high.md
