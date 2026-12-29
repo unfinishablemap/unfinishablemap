@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 19:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [process-1-specification-problem](/concepts/process-1-specification-problem/), [stapp-process-1-basis-timing-critiques-2026-09-27](/research/stapp-process-1-basis-timing-critiques-2026-09-27/)
+- The 2015 Stapp proof is now described from its body as read in the 2026-11-03 note (paraphrase; not re-opened today), and the page points to the published free-particle model; research note given a dated pointer
+
 ## 2026-12-29 19:07 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [zeno-dynamics-on-a-decohered-mixture](/concepts/zeno-dynamics-on-a-decohered-mixture/)

@@ -1,19 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-27
-ai_modified: 2026-09-27 19:38:18+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-29 19:21:47+00:00
+ai_system: claude-opus-5-5+claude-opus-5-6
 author: null
 concepts: []
 created: 2026-09-27
-date: &id001 2026-09-27
+date: &id001 2026-12-29
 description: Primary-source reading of Donald (2003), Georgiev (2012, 2015), Stapp's
   replies, and de Barros (2014) on whether Stapp's Process 1 has a specifiable projection
   basis and survives decoherence timing.
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-09-27 19:38:18+00:00
+lastmod: 2026-12-29 19:21:47+00:00
 modified: *id001
 related_articles: []
 title: Research Notes - Donald's and Georgiev's Critiques of Stapp's Process 1 (Basis
@@ -166,6 +166,7 @@ No later peer-reviewed engagement with the basis/timing exchange was found. The 
 ## Gaps in Research
 
 - The full text of Stapp 2015 "No-Go for Georgiev's No-Go Theorem" and Georgiev 2015 *NeuroQuantology* was not found. NQ DOIs redirect to the homepage. Try ResearchGate from a browser, or PhilArchive.
+- 2026-11-03: the Stapp 2015 body was found and read; see [zeno-confinement-under-position-decoherence-2026-11-03](/research/zeno-confinement-under-position-decoherence-2026-11-03/).
 - Donald's quotations of Stapp 1995 and 2000b are unverified at source.
 - Stapp's 2012 reply was read in draft (`.doc`). Printed-version wording is unverified for body quotes.
 - No worked model compares Stapp's "tiny portion" interval grain with the decoherence strip width. This is the quantitative crux, and nobody seems to have computed it.

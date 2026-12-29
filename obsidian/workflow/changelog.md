@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 19:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [[concepts/process-1-specification-problem]], [[research/stapp-process-1-basis-timing-critiques-2026-09-27]]
+- The 2015 Stapp proof is now described from its body as read in the 2026-11-03 note (paraphrase; not re-opened today), and the page points to the published free-particle model; research note given a dated pointer
+
 ## 2026-12-29 19:07 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/zeno-dynamics-on-a-decohered-mixture]]
