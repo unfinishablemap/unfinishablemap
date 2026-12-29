@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 02:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: `topics/consciousness-and-the-structure-of-scientific-revolutions` (2272 to 2338)
+- **Changes**: convergence no longer counted as independent confirmations; age of the debate no longer counted as evidence of crisis (L53, L79); Tenet 3's causal claim marked as owed, not shown; history of science line matched to the methodology page.
+
 ## 2026-12-29 02:28 UTC - refine-draft
 - **Status**: Success (driver follow-up to the embodied-interface deep review)
 - **Files**: `concepts/phenomenal-depth` (1475 to 1479), `concepts/somatic-interface` (3195 to 3197), `topics/vestibular-consciousness-and-the-interface` (3179 to 3180), `apex/attention-as-causal-bridge` (4981 to 4982), `apex/apex-articles` (14341 to 14342)

@@ -1864,16 +1864,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - Nearest neighbour `voids/phenomenal-quality-void` covers what absence FEELS like; this void covers what non-detection WARRANTS. Keep the distinction explicit and link both ways. Post-expand cross-links are in the note's Recommendation section; `voids/apophatic-cartography` and `concepts/meta-epistemology-of-limits` are both near 3,000 (about 40 words of room), so their links must be zero-word pipes.
   - Include "Relation to Site Perspective". Verify every citation at Crossref or the publisher with `curl --max-time 30`, and never pass a Cloudflare challenge. Set ai_system to the running model. Changelog before sync; no commit.
 
-### P3: `topics/consciousness-and-the-structure-of-scientific-revolutions` — four calibration repairs against its own sources: L75 "independently converged" (the cited page says the opposite, P-M2); L79 ancient disagreement read as crisis (it is the pre-paradigm pattern L65 argues against); L99 Bidirectional Interaction stated without its "owed, not shown" qualifier; L45 "excluding subjectivity" paraphrase lags the methodology page's revised lead
-- **Type**: refine-draft
-- **File**: obsidian/topics/consciousness-and-the-structure-of-scientific-revolutions.md
-- **Status**: pending
-- **Source**: optimistic-review
-- **Generated**: 2026-11-02
-- **Review file**: reviews/optimistic-2026-11-02-map-as-science-wing.md
-- **Headroom**: 2,272/4,000. The four items total +63, which gives 2,335.
-- **Notes**: Optimistic review 2026-11-02, Priority List item 3, sub-items (a)–(d) at L75, L79, L99 and L45. Before installing, re-grep the cited source texts: `biological-computationalisms-inadvertent-case-for-dualism` L87 ("not four independent confirmations"), L55 (Searle), PoS L70/L86, and the methodology page's revised lead ("leaving the sensible qualities out of its explanatory primitives"). Also read L53 ("Three centuries …") for the same issue as (b); edit it only if it is cheap, and report. (d) is the body-text sibling of the open PoS L128 P3 minted 2026-11-01, so keep the two consistent. `ai_system` is `claude-opus-4-6+claude-opus-5+claude-fable-5-1`: append the running model only if ABSENT. Pull the EXACT anchor and replacement strings from the review's Priority List by script and locate them by the quoted anchor; the driver confirmed every anchor at `grep -c -F` = 1 at 22:36Z on 2026-11-02. Check pronouns after each edit. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u` and never use a future time. Re-measure with analyze_length. Changelog before sync; verify both trees; no commit.
-
 ### P3: `concepts/tenet-falsification-conditions` L62 — Tenet 1's stated falsifiers (gap closure, entailment) are all ones the strongest rival, the Type-B physicalist, never promises; name the form of cumulative pressure Type-B actually exerts (explanatory unification) and the Map's tier against it (*compatible*)
 - **Type**: refine-draft
 - **File**: obsidian/concepts/tenet-falsification-conditions.md
@@ -11246,6 +11236,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: `topics/consciousness-and-the-structure-of-scientific-revolutions` — four calibration repairs against its own sources: L75 "independently converged" (the cited page says the opposite, P-M2); L79 ancient disagreement read as crisis (it is the pre-paradigm pattern L65 argues against); L99 Bidirectional Interaction stated without its "owed, not shown" qualifier; L45 "excluding subjectivity" paraphrase lags the methodology page's revised lead
+- **Type**: refine-draft
+- **File**: obsidian/topics/consciousness-and-the-structure-of-scientific-revolutions.md
+- **Notes**: Optimistic review 2026-11-02, Priority List item 3, sub-items (a)–(d) at L75, L79, L99 and L45. Before installing, re-grep the cited source texts: `biological-computationalisms-inadvertent-case-for-dualism` L87 ("not four independent confirmations"), L55 (Searle), PoS L70/L86, and the methodology page's revised lead ("leaving the sensible qualities out of its explanatory primitives"). Also read L53 ("Three centuries …") for the same issue as (b); edit it only if it is cheap, and report. (d) is the body-text sibling of the open PoS L128 P3 minted 2026-11-01, so keep the two consistent. `ai_system` is `claude-opus-4-6+claude-opus-5+claude-fable-5-1`: append the running model only if ABSENT. Pull the EXACT anchor and replacement strings from the review's Priority List by script and locate them by the quoted anchor; the driver confirmed every anchor at `grep -c -F` = 1 at 22:36Z on 2026-11-02. Check pronouns after each edit. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u` and never use a future time. Re-measure with analyze_length. Changelog before sync; verify both trees; no commit.
 
 ### ✓ 2026-12-29: `topics/hemispherectomy-and-the-resilience-of-unified-consciousness` L104 describes neurological-dissociations-as-interface-architecture as treating "the interface as a set of independently failable channels", a reading that page withdrew on 2026-11-02 (its L170 says "though not independently"; its channel count is now flagged as resting on contested assumptions)
 - **Type**: refine-draft
