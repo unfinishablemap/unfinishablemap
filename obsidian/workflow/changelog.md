@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 05:25:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 08:29 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/conservation-laws-and-mental-causation]]
+- **Word count**: 3623 → 3482 (-141; now under the 3,500 hard limit)
+- **Critical issues addressed**: 7 (incompatible replies presented as joint; Noether converse; Carroll's argument is not a conservation argument; ensemble energy overstated; sufficiency over-conceded; Stapp's mechanism said to need coherence; Beck-Eccles bias changes Born weights)
+- **Medium issues addressed**: 8, including this page's part of two open P3s (log₂(N) "on average"; the conservation wording and Saad's verdict on observational closure)
+- **Sources**: Carroll 2021, Carroll & Lodman, Cucu & Pitts, Pitts 2020 and 2022, Stapp 2000 and others opened; quotations verbatim. Bennett 1982, Saad 2025 and Stapp 2000 added to references.
+- **Reply modes**: Carroll mixed (unchanged); Leibnizian objection answered on its own terms
+- **Output**: [[reviews/deep-review-2026-12-29-conservation-laws-and-mental-causation]]
+
 ## 2026-12-29 07:51 UTC - refine-draft
 - **Status**: Success
 - **Source**: optimistic review of the everyday-will wing, items 1 and 3
