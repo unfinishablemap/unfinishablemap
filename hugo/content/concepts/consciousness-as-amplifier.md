@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-21
-ai_modified: 2026-12-29 23:37:21+00:00
+ai_modified: 2026-12-29 23:52:12+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -36,7 +36,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-30 11:21:11+00:00
-lastmod: 2026-12-29 23:37:21+00:00
+lastmod: 2026-12-29 23:52:12+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -75,7 +75,7 @@ Great apes represent sophisticated [baseline-cognition](/concepts/baseline-cogni
 
 **The Jourdain Hypothesis**: Great apes have culture but may not *know* they have culture (Gruber et al. 2015). [Cumulative culture](/concepts/cumulative-culture/) requires [metarepresentation](/concepts/metacognition/): treating knowledge as knowledge that can be improved and taught. Without this, cultural innovation remains within the "zone of latent solutions" (Tennie, Call & Tomasello 2009).
 
-**Logical reasoning under conscious load (DeWall et al. 2008)**: The study found that a cognitive load preoccupying conscious processing substantially impaired logical reasoning, while hampering the unconscious system left reasoning intact. Detection, though, is not the bottleneck: De Neys and Glumicic (2008) showed that reasoners register the conflict between a heuristic answer and the base rates implicitly—longer latencies, more reviewing, better recall—even when they never verbalise it and still answer wrongly. Noticing runs without conscious access; overriding does not. On the amplification hypothesis, explicit rule-following requires conscious manipulation of representations.
+**Logical reasoning under conscious load (DeWall et al. 2008)**: The study found that a cognitive load preoccupying conscious processing substantially impaired logical reasoning, while hampering the unconscious system left reasoning intact. Whether detection is the bottleneck depends on the task. On base-rate problems, reasoners register the conflict implicitly—longer latencies, more reviewing, better recall—even when they never verbalise it and still answer wrongly (De Neys & Glumicic 2008). There, noticing runs without conscious access; overriding does not. On problems of the bat-and-ball type, mouse-tracking found no such signal in those who answered intuitively (Travers, Rolison & Feeney 2016), though lowered confidence suggests some (De Neys, Rossi & Houdé 2013). On the amplification hypothesis, explicit rule-following requires conscious manipulation of representations.
 
 ## How Consciousness Amplifies
 
@@ -87,7 +87,7 @@ The amplification isn't magical. It operates through identifiable mechanisms:
 
 ### Working Memory Manipulation
 
-The [maintenance/manipulation distinction](/concepts/working-memory/#the-maintenancemanipulation-distinction) is crucial. Unconscious processing can *maintain* information, but *manipulation* appears to need conscious access—comparing items, rearranging mental images, combining concepts into novel structures. The expansion from the ape estimate to the human range isn't just more storage—it's exponentially more possible combinations, comparisons, and transformations.
+The [maintenance/manipulation distinction](/concepts/working-memory/#the-maintenancemanipulation-distinction) is crucial. Unconscious processing can *maintain* information, but *manipulation* appears to need conscious access—comparing items, rearranging mental images, combining concepts into novel structures. The expansion from the ape estimate to the human range brings many more possible combinations, comparisons, and transformations.
 
 ### Metacognitive Monitoring
 
@@ -119,7 +119,7 @@ So the [common-cause null](/project/common-cause-null/) applies to the amplifier
 
 Illusionism is the deflationary reading tightened into a positive thesis. [Illusionists](/concepts/illusionism/) might respond that conscious amplification is really unconscious processing generating the *illusion* of conscious contribution. This faces several difficulties:
 
-**The empirical evidence**: Disrupting conscious processing specifically impairs logical reasoning; disrupting unconscious processing does not (DeWall et al. 2008). That tells against reasoning being unconscious in the access sense, which the illusionist need not claim: illusionism denies phenomenal properties, and the load manipulation does not separate those from executive capacity (above). The evidence narrows the illusionist thesis without refuting it, and implicit conflict *detection* (De Neys & Glumicic 2008) does not move the work back to unconscious processing: what fails without conscious engagement is the override, and the override is where the reasoning happens.
+**The empirical evidence**: Disrupting conscious processing specifically impairs logical reasoning; disrupting unconscious processing does not (DeWall et al. 2008). That tells against reasoning being unconscious in the access sense, which the illusionist need not claim: illusionism denies phenomenal properties, and the load manipulation does not separate those from executive capacity (above). The evidence narrows the illusionist thesis without refuting it. Implicit conflict detection, on the base-rate problems that show it (De Neys & Glumicic 2008), does not move the work back to unconscious processing: what fails there without conscious engagement is the override.
 
 **The training problem**: If conscious amplification is illusory, deliberate attention to conscious states should not track metacognitive skill at all. The contemplative evidence is correlational rather than experimental, but the direction it points is the one illusionism has to explain away.
 
@@ -212,10 +212,9 @@ The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet cautions against pr
 1. Baars, B.J. (1988). *A Cognitive Theory of Consciousness*. Cambridge University Press.
 1. Baars, B.J., & Franklin, S. (2003). How conscious experience and working memory interact. *Trends in Cognitive Sciences*, 7(4), 166-172.
 1. Beck, F. & Eccles, J.C. (1992). Quantum aspects of brain activity and the role of consciousness. *Proceedings of the National Academy of Sciences*, 89(23), 11357-11361.
-1. Chalmers, D. (1996). *The Conscious Mind*. Oxford University Press.
 1. Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. *Behavioral and Brain Sciences*, 24(1), 87-114.
 1. De Neys, W., & Glumicic, T. (2008). Conflict monitoring in dual process theories of thinking. *Cognition*, 106(3), 1248-1299.
-1. Dehaene, S. (2014). *Consciousness and the Brain*. Viking Press.
+1. De Neys, W., Rossi, S., & Houdé, O. (2013). Bats, balls, and substitution sensitivity. *Psychonomic Bulletin & Review*, 20(2), 269-273.
 1. Fox, K.C.R., et al. (2012). Meditation experience predicts introspective accuracy. *PLOS One*, 7(9), e45370.
 1. Frankish, K. (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies*, 23(11-12), 11-39.
 1. Georgiev, D.D. (2024). Evolution of consciousness. *Life*, 14(1), 48.
@@ -233,6 +232,5 @@ The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet cautions against pr
 1. Tennie, C., Call, J., & Tomasello, M. (2009). Ratcheting up the ratchet: On the evolution of cumulative culture. *Philosophical Transactions of the Royal Society B*, 364(1528), 2405-2415. https://doi.org/10.1098/rstb.2009.0052
 1. Tomasello, M., & Herrmann, E. (2010). Ape and human cognition: What's the difference? *Current Directions in Psychological Science*, 19(1), 3-8.
 1. Tomasello, M., Kruger, A.C., & Ratner, H.H. (1993). Cultural learning. *Behavioral and Brain Sciences*, 16(3), 495-511.
-1. Walker, E.H. (2000). *The Physics of Consciousness: The Quantum Mind and the Meaning of Life*. Perseus.
-1. Whitehead, A.N. (1929). *Process and Reality*. Macmillan.
+1. Travers, E., Rolison, J.J., & Feeney, A. (2016). The time course of conflict on the Cognitive Reflection Test. *Cognition*, 150, 109-118.
 1. Gruber, T., Zuberbühler, K., Clément, F., & van Schaik, C. (2015). Apes have culture but may not know that they do. *Frontiers in Psychology*, 6, 91.

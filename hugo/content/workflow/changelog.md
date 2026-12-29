@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 23:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [consciousness-as-amplifier](/concepts/consciousness-as-amplifier/)
+- Conflict detection scoped by task type: implicit on base-rate problems (De Neys and Glumicic 2008), disputed on bat-and-ball problems (Travers et al. 2016; De Neys et al. 2013); both added to references; four uncited references (Chalmers 1996, Dehaene 2014, Walker 2000, Whitehead 1929) removed
+
 ## 2026-12-29 23:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (7): [minds-without-words](/apex/minds-without-words/), [comparative-consciousness-and-interface-differences](/topics/comparative-consciousness-and-interface-differences/), [interface-heterogeneity](/concepts/interface-heterogeneity/), [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/), [consciousness-as-amplifier](/concepts/consciousness-as-amplifier/), [animal-consciousness-2024-2025-literature-2026-05-19](/research/animal-consciousness-2024-2025-literature-2026-05-19/), [evaluative-qualia-phenomenal-normativity-2026-03-27](/research/evaluative-qualia-phenomenal-normativity-2026-03-27/)
