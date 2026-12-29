@@ -1,10 +1,10 @@
 ---
 title: "Dream Consciousness"
-description: "Dreams provide the most accessible everyday evidence for the filter model: consciousness freed from sensory constraint operates productively, generating immersive worlds and solving problems waking cognition cannot."
+description: "Dreams show vivid experience persisting while sensory input is gated and the brain reorganises. The Map reads this through the filter model; production accounts fit the same evidence."
 created: 2026-01-21
-modified: 2026-12-23
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-23T21:25:19+00:00
+ai_modified: 2026-12-29T21:30:31+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -49,14 +49,13 @@ related_articles:
   - "[[lucid-dreaming-and-dualist-rendering]]"
   - "[[hypnagogic-phenomenology-and-interface-modulation]]"
   - "[[incubation-effect-and-unconscious-processing]]"
-  - "[[consciousness-and-cognitive-distinctiveness|consciousness and intelligence]]"
   - "[[consciousness-and-memory]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-23
 last_curated: null
-last_deep_review: 2026-07-14T04:39:14+00:00
+last_deep_review: 2026-12-29T21:30:31+00:00
 coalesced_from:
   - "/topics/lucid-dreaming-and-consciousness/"
   - "/topics/dreams-problem-solving-and-consciousness/"
@@ -71,9 +70,9 @@ embedded_videos:
     source: notebooklm/0081-01-dream-consciousness
 ---
 
-Every night, consciousness does something production models of the brain struggle to explain: it generates fully immersive experiential worlds while sensory input is suppressed and large-scale neural activity reorganises into patterns fundamentally different from waking. The Unfinishable Map's [[filter-theory|filter model]]—the view that the brain constrains consciousness rather than producing it—offers a distinctive interpretation. Dreams are what happens when the filter loosens its grip: consciousness operating with the brain's representational tools but freed from the narrow channel of sensory constraint.
+Every night, vivid experiential worlds arise while sensory input is largely gated and the brain settles into patterns unlike waking. Production models have a ready account: an internal generative model runs without sensory correction. What they leave open, for waking too, is why any of it is experienced. The Unfinishable Map's [[filter-theory|filter model]]—the view that the brain constrains consciousness rather than producing it—offers a different interpretation: in dreams, consciousness operates with the brain's representational tools while the constraint of the senses is loosened.
 
-Three converging lines of evidence make dream consciousness central to the Map's framework. First, lucid dreaming appears to be a distinct consciousness state—not a blend of waking and REM—where consciousness voluntarily modulates its own operating mode. Second, dreams may solve problems that resist waking cognition, suggesting consciousness contributes causally during sleep rather than passively decorating unconscious processing. Third, two-way communication with lucid dreamers indicates real-time conscious processing during verified REM sleep. Together, these findings are compatible with the view that consciousness is not reducible to any particular brain configuration but uses brain states as varying interfaces, though neither this reading nor the production reading is forced by the data alone.
+Three lines of evidence bear on that interpretation. First, lucid dreaming differs from ordinary REM sleep in metacognition and in source-level brain activity, while remaining a form of REM. Second, in one small study, puzzles that entered dreams were solved more often the next morning. Third, two-way communication with lucid dreamers shows conscious processing in real time during verified REM sleep. These findings are compatible with consciousness using brain states as varying interfaces, though neither this reading nor the production reading is forced by the data alone.
 
 <details class="yt-embed" data-video-id="si0cvasjl6Q">
 <summary>Video introduction</summary>
@@ -83,90 +82,90 @@ Three converging lines of evidence make dream consciousness central to the Map's
 
 ## Dreams as Genuine Experience
 
-Contemporary philosophy accepts that dreams are conscious experiences occurring during sleep, rejecting Norman Malcolm's 1956 argument that consciousness during sleep is a logical contradiction. Signal-verified lucid dreaming (LaBerge, 1990) proved temporally extended experience occurs during REM, and two-way communication experiments (Konkoly et al. 2021) demonstrated real-time information processing by dreaming subjects. These findings also refute Dennett's "cassette theory" — the proposal that dreams might be instantaneous memory insertions at awakening rather than temporally extended experiences.
+Most contemporary philosophers accept that dreams are conscious experiences occurring during sleep, against Norman Malcolm's (1956) argument that being conscious is logically incompatible with being sound asleep. Signal-verified lucid dreaming (LaBerge, 1990) showed temporally extended experience during REM. For lucid dreams at least, this counts against Dennett's "cassette theory", the proposal that dreams are memories inserted at the moment of awakening.
 
 ## The Filter Model and Dreams
 
-Filter theory and production theory interpret the same neuroscience differently. Both accept that REM sleep involves dramatic neural reorganisation: sensory gating blocks external input, the dorsolateral prefrontal cortex deactivates, the [[default-mode-network]] shifts its activity patterns, and cholinergic systems dominate while aminergic modulation drops.
+Filter theory and production theory interpret the same neuroscience differently. Both accept that REM sleep involves dramatic neural reorganisation: sensory gating reduces external input, the dorsolateral prefrontal cortex (DLPFC) is usually found to quieten, the [[default-mode-network]] shifts its activity patterns, and cholinergic systems dominate while aminergic modulation drops.
 
-On **production models**, this reorganised activity *generates* dream experience. Hobson's activation-synthesis and protoconsciousness theories explain dream vividness through pontine brainstem activation driving visual and limbic systems. Yet a puzzle remains: *why* activation that deactivates executive oversight should produce experiences more emotionally vivid than many waking moments.
+On **production models**, this reorganised activity *generates* dream experience. Hobson's activation-synthesis and protoconsciousness theories (Hobson, 2009) trace dreaming to brainstem activation driving visual and limbic systems. Imaging fits: REM selectively activates extrastriate visual, limbic and paralimbic regions while frontal association areas quieten (Braun et al. 1998).
 
-On the **filter model**, REM reorganisation *changes what the filter transmits*. With sensory gating and prefrontal deactivation removing major constraints, consciousness may operate more freely through the brain's representational systems. Dream vividness is predicted on this reading, not anomalous.
+On the **filter model**, REM reorganisation *changes what the filter transmits*. With sensory gating and prefrontal deactivation removing major constraints, consciousness may operate more freely through the brain's representational systems.
 
-The divergence is sharpest here: production models explain vividness through disinhibition — prefrontal withdrawal releases imagery circuits from executive suppression — and this mechanism is neurologically straightforward. But disinhibition does not, on the filter reading, explain why this neural activity should be *experienced* at all, let alone more vividly than when the full apparatus is engaged. Bilzer & Monzel (2025) found dream imagery significantly more vivid than voluntary waking imagination, especially in emotional and visual content — a [[lucid-dreaming-and-dualist-rendering|vividness surplus]] the filter framing reads as puzzling if the same neural system produces richer output with fewer resources. Filter theory addresses this: vividness may increase because constraints on consciousness decrease—the same pattern seen with psychedelics, where decreased default mode network activity coincides with expanded experience. Production theorists give the parallel reading: the disinhibited state simply produces a different output profile. The evidence does not adjudicate between these framings.
+Vividness fits both. Bilzer & Monzel (2025), with 226 participants, found emotional and visual imagery more vivid in dreams than in voluntary waking imagination, but auditory, olfactory, gustatory and tactile imagery more vivid in waking imagination. Production explains the dream advantage directly, since the [[lucid-dreaming-and-dualist-rendering#The Vividness Surplus|vividness surplus]] falls in the channels where REM is selectively active. Filter theory links vividness to loosened constraint, as in psilocybin states, where [[psychedelics-and-the-filter-model|cortex-wide desynchronization]] accompanies expanded experience; it does not predict which channels will gain and which will not. The evidence does not adjudicate.
 
 ### Dream Phenomena Under the Filter Lens
 
-**Sensory independence.** During REM, thalamic gating substantially reduces sensory input reaching cortex, yet consciousness constructs detailed visual, auditory, tactile, and olfactory experience. On the filter model, consciousness always had access to rich experiential content; the brain's normal role is to narrow that content to what the senses report.
+**Sensory independence.** Thalamic gating substantially reduces sensory input to cortex during REM, yet dreams include detailed visual, auditory and tactile experience. On the filter model, consciousness always had access to rich experiential content; the brain's normal role is to narrow that content to what the senses report.
 
-**Optical constraints persist.** The brain's visual processing pathways impose characteristic constraints on dream imagery—spatial relationships and processing limitations transfer from waking to dreaming. The [[mind-brain-separation|rendering engine analogy]] clarifies: consciousness operates *through* the brain's representational systems, not independently of them.
-
-**Dreams transcend physical law.** While optical constraints persist, dreams routinely violate physical law—flight, teleportation, spatial impossibilities—without puzzlement. Architectural constraints persist because consciousness operates *through* the brain's processing systems, while content constraints (physical law, logical consistency) dissolve because they are imposed by the sensory filter, not by the architecture itself.
+**What persists and what loosens.** Dream imagery seems to keep the spatial character of waking vision, while physical law gives way: flight, teleportation and impossible spaces usually pass without puzzlement. On the filter reading, the first comes with the brain's [[mind-brain-separation|rendering architecture]], through which consciousness operates, and the second was being enforced by sensory input. A production theorist describes the same contrast as a generative model running uncorrected.
 
 ## Dreams as Natural Experiment
 
-Dreams change three variables simultaneously in ways waking experiments cannot replicate: thalamic gating suppresses sensory input, the dorsolateral prefrontal cortex selectively deactivates (Sebastián, 2014), and neurochemistry shifts from aminergic to cholinergic dominance. If consciousness were identical to a fixed neural pattern, these radical changes should either extinguish it or produce a degraded remnant. Instead, dreams demonstrate consciousness that is qualitatively different from waking but not obviously lesser.
+Dreams change three variables together: thalamic gating suppresses sensory input, the DLPFC appears to be selectively deactivated (Sebastián, 2014), and neurochemistry shifts from aminergic to cholinergic dominance. Experience survives, qualitatively different from waking but not obviously lesser. That tells against tying consciousness to the waking configuration, though not against identity theories.
 
-The dream evidence reveals an interface that admits multiple stable configurations:
+In the Map's terms, the interface has several stable configurations:
 
 | State | Configuration | Cognitive profile |
 |-------|--------------|-------------------|
 | Waking | Full sensory input, executive active, aminergic | Logical, constrained, reality-tested |
 | Non-lucid REM | Input gated, executive offline, cholinergic | Associative, emotional, unconstrained |
-| Lucid REM | Input gated, executive partial, cholinergic + gamma | Metacognitive, creative, partially controlled |
-| [[hypnagogic-phenomenology-and-interface-modulation|N1 hypnagogia]] | Input reducing, executive loosening, transitional | Maximally creative, loosely directed |
+| Lucid REM | Input gated, executive partial, cholinergic | Metacognitive, partially controlled |
+| [[hypnagogic-phenomenology-and-interface-modulation|N1 hypnagogia]] | Input reducing, executive loosening, transitional | Associative, loosely directed |
 
-Each configuration yields distinct cognitive capabilities—a pattern the Map's [[capability-division-problem|capability division problem]] identifies as fundamental to interactionist dualism. On the Map's reading, the brain provides different computational tools in each state and consciousness may contribute phenomenal engagement, selectional guidance, and metacognitive oversight to varying degrees. The interface appears to admit reconfiguration without dissolution, consistent with the Map's [[interactionist-dualism|interactionist]] framework — though as with the DMN evidence, this pattern is compatible with both interpretations and does not by itself adjudicate between them.
+The Map's [[capability-division-problem|capability division problem]] asks what the brain and consciousness each contribute to such profiles. The pattern itself is compatible with both interpretations.
 
 ## Lucid Dreaming as Distinct State
 
-Lucid dreaming—becoming aware that one is dreaming while the dream continues—represents a distinct state of consciousness. The 2025 Demirel study provided strong evidence: source-level EEG analysis showed lucid dreams have unique neural signatures (gamma power increases in right temporo-occipital regions, distinct interhemispheric connectivity) differing from both ordinary REM and waking. Voss et al. (2014) provided causal evidence: frontal transcranial alternating current stimulation at gamma frequencies (25–40 Hz) during REM selectively induced lucid dreaming, while other frequencies had no effect. Baird, Tononi & LaBerge (2022) later showed the frontolateral 40 Hz signature reported for lucid REM to be a saccadic-spike artefact (a Bayesian null after correction); the stimulation result stands separately, not on a verified spectral marker. The [[lucid-dreaming-and-dualist-rendering|capability evidence]] article examines what this reveals about the brain-mind division.
+Lucid dreaming—becoming aware that one is dreaming while the dream continues—is REM sleep with a distinctive profile. Pooling recordings across laboratories, Demirel et al. (2025) found "minimal" sensor-level differences from non-lucid REM. Source-level analysis did separate them: lower beta power in right central and parietal areas, higher alpha-band connectivity and, around the eye signals that mark lucidity, higher gamma power in right temporo-occipital regions. Baird, Tononi & LaBerge (2022), analysing fourteen signal-verified lucid dreams from six people, place lucidity within activated REM. They trace the frontolateral 40 Hz signature, once used to call it a hybrid of sleep and waking, to a saccadic-spike artefact.
 
-The transition from non-lucid to lucid REM reveals that [[phenomenal-consciousness|phenomenal]] and [[access-consciousness|access]] consciousness are separable. During ordinary REM, the DLPFC is deactivated—removing neural correlates of cognitive access—yet rich phenomenal experience persists. This dissociation challenges [[higher-order-theories|Higher-Order Thought theory]], which predicts no consciousness without higher-order representation. Non-lucid dreams contradict this: they are unambiguously conscious without the metacognitive overlay. [[metacognition]] relates to consciousness as a *modulator*, not a *constituter*.
+Causal evidence is unsettled. Voss et al. (2014) reported that frontal stimulation in the lower gamma band during REM induced self-reflective awareness in dreams, while other frequencies did not. A later attempt with alternating current obtained signal-verified lucid dreams, but the sham procedure did too (Blanchette-Carrière et al. 2020).
+
+Non-lucid dreams have been used to argue that [[phenomenal-consciousness|phenomenal]] and [[access-consciousness|access]] consciousness come apart. Sebastián (2014) reasons that cognitive access appears to depend on the DLPFC, that this region is strongly deactivated in REM, and that dreams are experienced all the same. He calls it the "most favorable hypothesis" that consciousness does not require cognitive access, while asking for further experiments. Both the deactivation and its link to access are debated (Windt, 2026). The argument presses on [[higher-order-theories|Higher-Order Thought theory]], whose defenders can locate the higher-order state outside the DLPFC, or hold that dreamers have one without recognising that they dream. What non-lucid dreams do suggest is that vivid experience does not need insight into one's own state, so that this form of [[metacognition]] *modulates* consciousness rather than constituting it.
 
 ### Metacognition and Prefrontal Connectivity
 
-Lucid dreaming involves [[anoetic-noetic-autonoetic-consciousness|autonoetic awareness]]: the dreamer becomes aware not just of dream content but of themselves *as the one dreaming*. Frequent lucid dreamers show **increased functional connectivity** between aPFC and temporoparietal regions, with no structural difference (Baird et al., 2018)—the connectivity pattern associated with waking metacognition. The design is cross-sectional: connectivity may facilitate lucidity, lucidity may alter connectivity, or a third trait may drive both.
+Lucid dreaming involves [[anoetic-noetic-autonoetic-consciousness|autonoetic awareness]]: the dreamer becomes aware not just of dream content but of themselves *as the one dreaming*. Fourteen frequent lucid dreamers, scanned at rest, showed **increased functional connectivity** between left anterior prefrontal cortex and temporoparietal regions than matched controls, with no significant structural difference (Baird et al., 2018). The design is cross-sectional, so the direction of influence is open.
 
 ### Voluntary Control
 
-Lucid dreamers report varying degrees of dream control—flying, transforming objects, changing locations. The [[phenomenology-of-choice-and-volition|phenomenology of these choices]] mirrors waking voluntary action, supporting the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet. Control is not guaranteed: many lucid dreamers achieve lucidity without control, suggesting the interface is negotiated rather than dominated. On the filter model, this is partial filter reactivation: some executive constraint returns while sensory constraint remains absent, and the [[attention-as-interface|attention-as-interface]] hypothesis proposes consciousness interacts through attentional mechanisms that only partially reactivate during lucid REM.
+Lucid dreamers report varying degrees of control, such as flying or changing location. The [[phenomenology-of-choice-and-volition|phenomenology of these choices]] mirrors waking voluntary action. That fits [[tenets#^bidirectional-interaction|Bidirectional Interaction]], and equally fits prefrontal intention circuits modulating imagery circuits. Control is not guaranteed: many dreamers are lucid without it. On the filter model, some executive constraint returns while sensory constraint remains absent, and the [[attention-as-interface|attention]] through which consciousness is proposed to act only partly re-engages.
 
-## Problem-Solving: Dreams That Outperform Waking
+## Problem-Solving in Dreams
 
-Dreams may solve problems that resist waking cognition. The Konkoly et al. 2026 study offers early causal evidence: when researchers played puzzle-associated soundtracks during REM sleep for 20 participants with lucid dreaming experience, dreamers who incorporated those puzzles into their dreams solved them at more than double the rate of non-incorporated puzzles (42% versus 17%). Dreamers generated novel approaches to brain-teasers they had failed while awake.
+Dreams may help with problems that resisted waking effort. In Konkoly et al. (2026), twenty participants slept after failing to solve several puzzles, each with its own soundtrack, and half of those soundtracks were played during REM sleep. The cues made dreams of their puzzles more likely, and puzzles that entered dreams were solved the next morning at more than double the rate of the rest (42% versus 17%). That is a within-subject contrast, not a randomised effect: cueing, the part that was manipulated, had no significant main effect on solving. Post hoc, cues did help the twelve participants who dreamed more of cued puzzles.
 
-**Important caveats.** This is a small study (N=20) using participants selected for lucid dreaming experience—not a representative sample. The incorporation effect is significant in the paper's main regression model (p = .037) but only a non-significant trend (p = .057) in a simpler chi-square framing, and the 42%-versus-17% headline rests on modest puzzle counts without published confidence intervals. It has not been independently replicated.
+**Important caveats.** The sample is small (N=20) and was selected for lucid dreaming experience, so it is not representative. Incorporation predicts solving in one model (β = 1.24, 95% CI 0.07 to 2.40, p = .037) but is only a non-significant trend (p = .057) once cueing and its interaction are added. Lucidity did not help: puzzles met in lucid dreams were solved less often (1 of 9) than those met in non-lucid ones (6 of 13), on counts too small for a robust test. The authors say that the benefits "still cannot be disentangled from processing occurring in the interim between dreaming and subsequent testing". The result has not been independently replicated.
 
-### Convergent Evidence
+### Other Sleep Studies
 
-The Konkoly study builds on convergent findings: MIT's Dormio device (Haar Horowitz et al. 2023) showed targeted dream incubation at sleep onset significantly increased subsequent creative performance across three tasks relative to control conditions; Lacaux et al. (2021) found that participants accumulating at least fifteen seconds in N1 sleep were about three times as likely to discover a hidden rule in a mathematical task (83% versus 30%), fifteen seconds being the minimum criterion for classifying an N1 episode rather than an administered dose; Cai et al. (2009) demonstrated REM specifically enhanced creative problem-solving by priming associative networks.
+Other studies do not all point the same way. Haar Horowitz et al. (2023; 49 participants) used MIT's Dormio device to incubate a theme at sleep onset. On a composite of three theme-related creativity tasks, that group outscored a nap without incubation and two waking conditions, and scores rose with the theme's presence in reports. Lacaux et al. (2021) found that participants accumulating at least fifteen seconds in N1 sleep were about three times as likely to discover a hidden rule in a mathematical task as those who stayed awake (83% versus 30%), fifteen seconds being the minimum criterion for classifying an N1 episode rather than an administered dose. Yet "neither hypnagogic experiences in general" nor task-related ones "had an effect on insight". Cai et al. (2009) found that REM improved associative problem-solving more than quiet rest or non-REM sleep. In a later riddle study REM restructured associations but "alone did not boost problem-solving success" (Bieth et al. 2026).
 
 ### Why Dreams Might Solve What Waking Cannot
 
-During REM, prefrontal deactivation loosens executive control while the [[default-mode-network]] operates extensively, enabling remote associative thinking. Problems may be re-encoded with different emotional salience, and immersive dream environments make spatial cognition available for problems waking cognition approached abstractly. Filter theory explains this: with certain constraints removed, consciousness accesses solution spaces the waking filter screens out.
+During REM, reduced prefrontal control may loosen executive constraint while the [[default-mode-network]] operates extensively, favouring remote associations. A production theorist can stop there. The filter reading adds that consciousness then reaches solution spaces the waking filter screens out, an addition none of these studies tests.
 
 ### Two-Way Communication
 
-The Konkoly et al. (2021) two-way communication study demonstrated that across four laboratories, experimenters communicated with lucid dreamers during verified REM sleep. Dreamers perceived novel questions, performed arithmetic, and responded using pre-arranged eye movements and facial contractions—receiving, processing, and responding to information while the body is paralysed and the sensorium largely offline.
+Working in four laboratories with 36 people, Konkoly et al. (2021) questioned lucid dreamers during verified REM sleep. Six gave correct answers to new questions, including simple arithmetic, on 29 occasions in all, using eye movements and facial contractions.
 
 ## The Phenomenal Mode Tracking Pattern
 
-The problem-solving evidence reveals a graded relationship between phenomenal mode and cognitive outcome. Creative problem-solving during sleep depends on the *kind* of experience occurring:
+The Map asks whether cognitive outcomes during sleep track the *kind* of experience occurring. The results so far:
 
 | Mode | Phenomenal Character | Cognitive Outcome |
 |------|---------------------|-------------------|
-| Sleep with no dream report | Reported absent — though absence of report is not established absence | Consolidation but no creative benefit (Cai et al. 2009) |
-| Non-lucid REM | Vivid, associative | Creative enhancement via associative priming |
+| Sleep with no dream report | Reported absent — though absence of report is not established absence | Not tested as such; non-REM sleep, grouped by stage, gave less creative benefit than REM (Cai et al. 2009) |
+| Non-lucid REM | Vivid, associative | Creative enhancement via associative priming (Cai et al. 2009, by stage) |
 | Content-incorporating dreams | Problem appears in experience | More than double solving rate (42% vs 17%, Konkoly 2026) |
-| Hypnagogic N1 (a NREM stage) | Loosely directed, maximally creative | Tripled hidden-rule discovery in a math task (Lacaux et al. 2021) |
-| Lucid REM | Metacognitive, partially controlled | Deliberate information processing, two-way communication |
+| Hypnagogic N1 (a NREM stage) | Loosely directed imagery | Tripled hidden-rule discovery in a math task, unrelated to reported imagery (Lacaux et al. 2021) |
+| Lucid REM | Metacognitive, partially controlled | Two-way communication; incorporated puzzles solved less often than in non-lucid dreams (Konkoly 2026) |
 
-Cognitive outcomes track this phenomenal gradient, not simply whether the brain is "processing." Slow-wave sleep involves substantial brain activity—including the hippocampal-cortical replay that drives [[consciousness-and-memory|memory consolidation]]—yet the periods characterised by vivid experience are the ones that carry the creative benefit (Cai et al. 2009).
+Richer experience does not simply bring better results: the lucid row fared worst among incorporated puzzles, and the N1 benefit did not depend on reported imagery. The case for a role for experience is narrower: in two small studies, dreams *about* the problem or theme went with better performance, which the neural processing behind such dreams could also explain.
 
-The gradient has to be read phenomenally rather than by sleep stage, because the stage labels do not track experience closely enough to stand in for it. Dreaming occurs during NREM as well as REM, correlating with reduced slow-wave activity in the posterior cortical "hot zone" rather than with stage as such (Siclari et al. 2017), so "dreamless" NREM is defined by absence of report rather than by established absence of experience. [[sleep-and-consciousness|The Map's own treatment of sleep]] holds the same line: consciousness diminishes during NREM but rarely vanishes entirely, and the awake-means-conscious dichotomy is false. The table's N1 row makes the point sharply—N1 is polysomnographically NREM, and it delivers exactly the creative benefit the REM/NREM division reserves for REM. Where the architectural label and the experience come apart, the benefit follows the experience.
+Any such pattern has to be tested against experience rather than sleep stage, because the stage labels do not track experience closely enough to stand in for it. Dreaming occurs during NREM as well as REM, correlating with reduced slow-wave activity in the posterior cortical "hot zone" rather than with stage as such (Siclari et al. 2017), so "dreamless" NREM is defined by absence of report rather than by established absence of experience. [[sleep-and-consciousness|The Map's treatment of sleep]] agrees. The table's N1 row shows the stage division failing—N1 is polysomnographically NREM, and it delivered the kind of benefit the REM/NREM division reserves for REM. It does not show the benefit following the experience, since Lacaux et al. looked for that link and found none.
 
-The [[consciousness-and-cognitive-distinctiveness|consciousness and intelligence]] debate often focuses on waking cognition; the dream evidence shows consciousness contributes through the *mode shifts* it undergoes during sleep—different filter configurations allowing different cognitive access. The [[incubation-effect-and-unconscious-processing|incubation effect]] explores the complementary waking side of this creative cycle.
+On the Map's reading, consciousness may contribute to [[consciousness-and-cognitive-distinctiveness|human intelligence]] partly through such *mode shifts*. The [[incubation-effect-and-unconscious-processing|incubation effect]] explores the complementary waking side of this creative cycle.
 
 ## Challenges: Illusionism and Epiphenomenalism
 
@@ -174,27 +173,25 @@ The [[consciousness-and-cognitive-distinctiveness|consciousness and intelligence
 
 [[illusionism|Illusionists]] might argue that lucid dreaming supports their position: lucid dreamers recognise their experience is "not real." This mistakes the target. The lucid dreamer discovers that dream *content* [[clinical-insight-presented-and-judged-unreality|doesn't correspond to external reality]], not that dream *experience* is illusory.
 
-Keith Frankish's quasi-phenomenal properties face two difficulties here. First, the distinctive phenomenology of "becoming lucid" relocates the puzzle rather than dissolving it. Second, for there to be an illusion of experience, something must undergo the illusion—and that something has experience.
+A second reply asks what undergoes the illusion. Keith Frankish answers that a representational system need not instantiate what it represents, so this regress is a pressure point rather than a refutation, and a self-model that comes to represent "this is a dream" could explain "becoming lucid" in functional terms. The Map's reply has [[positions/replies-to-rivals#^p-rr1|a stated grade]]: the mechanism the view owes is not yet built, the illusionist declines the datum that experience is what we know most directly, and functional roles underdetermine experience. Past these the disagreement is a boundary between frameworks, not a refutation.
 
-The [[philosophical-zombies|zombie]] dreamer sharpens the point: a zombie functionally identical to a human dreamer but with no phenomenal experience. The verified functional profile of dreaming (temporal extension, emotional engagement, creative problem-solving, two-way communication) makes the additional claim that "nothing is really experienced" explanatorily empty.
+A [[philosophical-zombies|zombie]] dreamer, functionally identical to a human one but without experience, would show the same verified functional profile (temporal extension, two-way communication). That profile cannot settle whether anything is really experienced.
 
 ### The Epiphenomenalist Challenge
 
-A committed epiphenomenalist could argue that dream problem-solving is entirely neural—the dream is merely the phenomenal shadow of processing that contributes nothing. The phenomenal mode tracking pattern creates three difficulties, though none is individually decisive.
+An epiphenomenalist could argue that dream problem-solving is entirely neural, the dream being its phenomenal shadow. The sleep evidence raises two questions for this view, neither decisive.
 
-**The specificity problem.** If dreams are epiphenomenal, dream *content* should be irrelevant to outcomes. Konkoly found puzzle-incorporation into dream content predicted solving success (42% versus 17%). The epiphenomenalist can respond that the neural processes generating dream content and solving problems are the *same* processes. But this requires explaining why neural computation that produces dream imagery about a puzzle is more than twice as effective as computation that does not, while insisting the representations contribute nothing.
+**The specificity problem.** Konkoly found that puzzle-incorporation into dream content predicted solving success (42% versus 17%). The epiphenomenalist can respond that the neural processes generating dream content about a puzzle are the *same* processes that work on it, so the correlation is expected and the experience need add nothing. That answer is adequate to these data. What remains is a general difficulty: saying why reports of experience track experience if experience never causes them ([[self-stultification]]).
 
-**The mode problem.** Both REM and NREM involve substantial brain activity, including hippocampal-cortical replay, yet the creative benefit in Cai et al. (2009) attached to REM and not to NREM. As noted above, the stage division is a poor proxy for the presence of experience, so what the result supports depends on how it is read. Read phenomenally, the sleep period reliably characterised by vivid experience carried the creative benefit while the period usually reported as experientially thin did not, and the epiphenomenalist must explain why the mode that produces vivid experience also produces creative benefits while insisting the experience contributes nothing. Read architecturally, as a claim about REM machinery against NREM machinery, it says considerably less, and the epiphenomenalist is entitled to that weaker reading until the comparison is run on experience reports rather than stage scoring.
+**The mode problem.** Both REM and NREM involve substantial brain activity, including hippocampal-cortical replay, yet in Cai et al. (2009) the creative benefit attached to REM. Read phenomenally, the stage most reliably rich in vivid experience carried the benefit, and the epiphenomenalist must give the same answer again. Read architecturally, as a claim about REM machinery against NREM machinery, it says considerably less, and the epiphenomenalist is entitled to that weaker reading until the comparison is run on experience reports rather than stage scoring. At sleep onset, the reports Lacaux et al. collected favour the epiphenomenalist.
 
-**The gradient problem.** The graded relationship—dreamless sleep < non-lucid dreaming < content-incorporating dreams < lucid dreaming—maps onto a gradient of phenomenal richness. The tight coupling between phenomenal and cognitive gradients is more naturally explained by interactionism than by the epiphenomenalist claim that they merely co-vary.
-
-Type-B physicalists can respond that phenomenal properties are identical to neural properties, so "tracking phenomenal mode" just *is* tracking neural mode. This identity response has force but faces the standard challenge: if phenomenal properties are identical to neural properties, we should be able to deduce what dreaming is like from a complete neural description of REM. We cannot. The [[explanatory-gap|explanatory gap]] remains unbridged.
+Type-B physicalists hold that phenomenal properties are identical to neural properties, so "tracking phenomenal mode" just *is* tracking neural mode. They grant that what dreaming is like cannot be deduced from a neural description of REM, and deny that this [[explanatory-gap|explanatory gap]] reveals a second kind of property. The Map disagrees, on general grounds the dream data leave untouched.
 
 ## Contemplative Connections
 
-Tibetan Buddhist traditions have cultivated lucid dreaming ("dream yoga") for centuries—though they draw different conclusions, using dream analysis to demonstrate that *all* experience is constructed (śūnyatā) rather than to prove consciousness is independent. Advanced practitioners describe maintaining [[witness-consciousness|witness awareness]] across waking-sleep-dream transitions, and some traditions claim consciousness persists even during dreamless sleep.
+Tibetan Buddhist traditions have cultivated lucid dreaming ("dream yoga") for centuries, using it to show that *all* experience is constructed (śūnyatā) rather than to prove consciousness independent. Some practitioners describe maintaining [[witness-consciousness|witness awareness]] across waking, dreams and even dreamless sleep.
 
-Integration with [[meditation-and-consciousness-modes|meditation]] is instructive: lucid dreaming training uses reality testing ("Is this a dream?"), resembling meditation techniques that cultivate metacognitive awareness. Both develop the capacity to recognise experience *as* experience—supporting the view that consciousness has trainable parameters.
+Lucid dreaming training uses reality testing ("Is this a dream?"), resembling [[meditation-and-consciousness-modes|meditation]] techniques that cultivate metacognitive awareness. The Map reads both as training parameters of consciousness; ordinary neural learning would explain them too.
 
 ## What Would Challenge This View
 
@@ -204,53 +201,38 @@ The Map's interpretation of dream consciousness would face difficulty if:
 
 2. **Dream content proves irrelevant to problem-solving.** If targeted memory reactivation improved solving rates equally regardless of whether puzzles appeared in dreams, the phenomenal dimension would be unnecessary.
 
-3. **Artificial induction of lucidity.** If lucid dreaming were reliably induced by purely physical intervention (drugs, stimulation) without metacognitive training, the state would appear fully determined by brain activity.
+3. **Artificial induction of lucidity.** If lucid dreaming were reliably induced by purely physical intervention (drugs, stimulation) without metacognitive training, the state would look like a product of brain activity. This is partly met: 42% of participants reported a lucid dream on 8 mg of galantamine against 14% on placebo, though all also practised a mental induction technique (LaBerge et al. 2018). The test is weaker than it looks, since a filter model also expects drugs to change the interface.
 
-4. **Problem-solving occurred equally in sleep without experience.** If sleep periods that generated no experience at all produced the same creative improvements as dreaming ones, consciousness during sleep would be inessential. The test has to be run on phenomenal reports rather than on sleep-stage labels, which do not track experience closely enough to stand in for it. Stated architecturally — as "NREM matches REM" — the condition is arguably part-met by evidence cited above: Lacaux et al. (2021) is an N1 result, and N1 is polysomnographically NREM, while Löwe et al. (2025), a preregistered study of ninety participants on a perceptual insight task, found no N1 advantage over waking (p = 0.75) and located the benefit at N2 instead (p = 0.038) — a NREM stage deeper still. Neither overturns Cai et al. (2009), whose REM finding is untouched, because Löwe's twenty-minute nap protocol had no REM arm; what they establish is that this falsifier cannot be run on stage labels at all. Stated phenomenally it remains open, since no study in this literature has gathered the experience reports the comparison requires.
+4. **Problem-solving occurred equally in sleep without experience.** If sleep periods that generated no experience at all produced the same creative improvements as dreaming ones, consciousness during sleep would be inessential. The test has to be run on phenomenal reports rather than on sleep-stage labels. Stated architecturally — as "NREM matches REM" — the condition is arguably part-met by evidence cited above: Lacaux et al. (2021) is an N1 result, and N1 is polysomnographically NREM, while Löwe et al. (2025), a preregistered study of ninety participants on a perceptual insight task, found no N1 advantage over waking (p = 0.75) and, in an exploratory comparison with waking, located the benefit at N2 instead (p = 0.038) — a NREM stage deeper still. Neither overturns Cai et al. (2009), whose REM finding is untouched, because Löwe's twenty-minute nap protocol had no REM arm; what they establish is that this falsifier cannot be run on stage labels at all. Stated phenomenally it remains open for REM and deeper sleep. At sleep onset one result goes against the Map: in Lacaux et al., having hypnagogic imagery made no difference to insight (p = 0.71).
 
 5. **Dreams prove fully predictable from neural states.** If brain imaging achieved precise dream decoding, production models would gain ground over filter models. Current decoders show limited success with coarse categories.
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]]**: Dreams demonstrate consciousness generating experiential worlds while operating in a radically different neural configuration—prefrontal cortex largely offline, neurochemistry shifted, sensory input gated. This flexibility is compatible with consciousness using brain states as varying interfaces, but identity theories already map different experiences to different states, so it does not discriminate filter from production ([[positions/consciousness-scope#^p-cs6|P-CS6]]).
+**[[tenets#^dualism|Dualism]]**: In dreams, experience continues in a very different neural configuration—prefrontal control reduced, neurochemistry shifted, sensory input gated. This is compatible with consciousness using brain states as varying interfaces, but identity theories already map different experiences to different states, so it does not discriminate filter from production ([[positions/consciousness-scope#^p-cs4|P-CS4]]).
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Dream problem-solving provides suggestive evidence that consciousness contributes causally to cognitive outcomes. Lucid dreaming provides direct evidence: the dreamer's conscious intention causes changes in the experiential world, demonstrable through pre-agreed laboratory tasks.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Dream problem-solving and lucid control are compatible with consciousness contributing causally, without establishing it. The Map reads a lucid dreamer's intention, and the changes and pre-agreed signals that follow it, as mental causation; a physicalism that grants consciousness causal work expects the same, and an epiphenomenalist traces both to neural causes. The tenet rests mainly on [[self-stultification|the self-stultification argument]], not on dreams.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Relaxed executive control during REM could speculatively widen the selection window, allowing consciousness to bias quantum-indeterminate outcomes across a broader neural landscape. The incomplete reliability of dream control fits: consciousness influences outcomes within the margin quantum indeterminacy allows. This connection remains conjectural.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Relaxed executive control during REM could speculatively widen the selection window, allowing consciousness to bias quantum-indeterminate outcomes across a broader neural landscape. Incomplete dream control fits, as it also does if ordinary circuits only partly re-engage. This connection remains conjectural.
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: Dream control involves the felt sense of *selecting* one outcome and *foreclosing* others. The lucid dreamer who chooses to fly experiences the non-flying option as genuinely not taken. That phenomenology does not by itself support collapse: a branching ontology predicts it equally well, since each branch's dreamer lives exactly one course of events with no access to the others, so felt closure of the unchosen option is what branch-local experience would look like anyway. The Map still reads dream selection as genuine foreclosure rather than branch-locality, but that reading rests on the indexical objection argued in [[many-worlds-argument|the Map's case for one-world actuality]]—decisive against branch-egalitarian readings, supplementary only against first-personally centred variants ([[positions/individuation-and-subjecthood|P-I5]])—and is a clash of foundational commitments rather than a result the dream phenomenology delivers.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The "simpler" explanation—brain produces dreams—begs the hard problem. Producing experience from neural activity is not simple; it is unexplained. Filter theory adds one postulate (consciousness exists independently) but resolves why disruption can enhance experience.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: That the brain simply produces dreams may look like the simpler explanation, but how neural activity yields experience is unexplained. Filter theory's extra postulate (consciousness is not produced by the brain) moves that puzzle onto how consciousness couples to the brain. The tenet cuts both ways: parsimony cannot decide for or against either reading.
 
 ## Further Reading
 
-- [[filter-theory]] — The filter/transmission model of consciousness
 - [[sleep-consciousness-void]] — The epistemic boundary between waking and dreaming
-- [[degrees-of-consciousness]] — How consciousness varies in intensity, richness, and complexity — dreaming as a distinct configuration
-- [[sleep-and-consciousness]] — Consciousness gradations during sleep stages
-- [[consciousness-and-cognitive-distinctiveness|consciousness and creative distinctiveness]] — The creative loop and consciousness's role in novel combination
-- [[mind-brain-separation]] — The rendering engine analogy
-- [[attention-as-interface]] — How attention mediates the consciousness-brain interface
-- [[conscious-vs-unconscious-processing]] — Empirical evidence on consciousness-requiring functions
-- [[metacognition]] — Metacognition's role in consciousness
-- [[hypnagogic-phenomenology-and-interface-modulation]] — The sleep-onset transition as graded interface modulation
+- [[degrees-of-consciousness]] — How consciousness varies in intensity, richness, and complexity
 - [[altered-states-of-consciousness]] — Interface configurations across altered states
-- [[phenomenology-of-choice-and-volition]] — The qualitative character of voluntary selection
-- [[higher-order-theories]] — Higher-Order Thought theories challenged by non-lucid dream consciousness
-- [[capability-division-problem]] — Which capabilities belong to the brain and which to consciousness
-- [[episodic-memory]] — Memory as a dual-domain capability requiring both physical and non-physical contributions
-- [[lucid-dreaming-and-dualist-rendering]] — Lucid dreaming as evidence for the capability division and mind-side rendering
-- [[incubation-effect-and-unconscious-processing]] — The creative cycle and consciousness's role in incubation
-- [[consciousness-and-cognitive-distinctiveness|consciousness and intelligence]] — The broader case for consciousness enabling human-level cognition
+- [[lucid-dreaming-and-dualist-rendering]] — What lucid dreaming does and does not show about the capability division
 - [[altered-states-as-interface-evidence|Altered States as Systematic Interface Evidence]] — Apex synthesis: dreams as one of six windows into the multi-channel interface architecture
-- [[comparative-consciousness-and-interface-differences]] — Dreams as coupling variation: same consciousness, different interface configuration
 
 ## References
 
 1. Baird, B., Castelnovo, A., Gosseries, O., & Tononi, G. (2018). Frequent lucid dreaming associated with increased functional connectivity between frontopolar cortex and temporoparietal association areas. *Scientific Reports*, 8, 17798.
 1. Cai, D. J., Mednick, S. A., Harrison, E. M., Kanady, J. C., & Mednick, S. C. (2009). REM, not incubation, improves creativity by priming associative networks. *Proceedings of the National Academy of Sciences*, 106(25), 10130-10134.
 1. Bilzer, M., & Monzel, M. (2025). The phenomenology of offline perception: Multisensory profiles of voluntary mental imagery and dream imagery. *Vision*, 9(2), 37.
-1. Demirel, Ç. et al. (2025). Electrophysiological Correlates of Lucid Dreaming: Sensor and Source Level Signatures. *Journal of Neuroscience*, 45(20).
+1. Demirel, Ç. et al. (2025). Electrophysiological Correlates of Lucid Dreaming: Sensor and Source Level Signatures. *Journal of Neuroscience*, 45(20), e2237242025.
 1. Haar Horowitz, A., Esfahany, K., Gálvez, T., Maes, P., & Stickgold, R. (2023). Targeted dream incubation at sleep onset increases post-sleep creative performance. *Scientific Reports*, 13, 7319.
 1. Hobson, J.A. (2009). REM sleep and dreaming: towards a theory of protoconsciousness. *Nature Reviews Neuroscience*, 10(11), 803-813.
 1. Konkoly, K. R., Appel, K., Chabani, E., et al. (2021). Real-time dialogue between experimenters and dreamers during REM sleep. *Current Biology*, 31(7), 1417-1427.
@@ -259,7 +241,12 @@ The Map's interpretation of dream consciousness would face difficulty if:
 1. LaBerge, S. (1990). Lucid dreaming: Psychophysiological studies of consciousness during REM sleep. In R.R. Bootzin, J.F. Kihlstrom, & D.L. Schacter (Eds.), *Sleep and Cognition* (pp. 109-126). American Psychological Association.
 1. Sebastián, M. A. (2014). Dreams: An empirical way to settle the discussion between cognitive and non-cognitive theories of consciousness. *Synthese*, 191(2), 263–285.
 1. Lacaux, C., Andrillon, T., Bastoul, C., et al. (2021). Sleep onset is a creative sweet spot. *Science Advances*, 7(50), eabj5866.
-1. Löwe, A. T., Petzka, M., Tzegka, M. M. & Schuck, N. W. (2025). N2 sleep promotes the occurrence of 'aha' moments in a perceptual insight task. *PLOS Biology*, 23(6), e3003185. https://doi.org/10.1371/journal.pbio.3003185
-1. Siclari, F., Baird, B., Perogamvros, L., Bernardi, G., LaRocque, J. J., Riedner, B., Boly, M., Postle, B. R., & Tononi, G. (2017). The neural correlates of dreaming. *Nature Neuroscience*, 20, 872-878. https://doi.org/10.1038/nn.4545
+1. Löwe, A. T., Petzka, M., Tzegka, M. M. & Schuck, N. W. (2025). N2 sleep promotes the occurrence of 'aha' moments in a perceptual insight task. *PLOS Biology*, 23(6), e3003185.
+1. Siclari, F., Baird, B., Perogamvros, L., et al. (2017). The neural correlates of dreaming. *Nature Neuroscience*, 20, 872-878.
 1. Voss, U., Holzmann, R., Hobson, A., et al. (2014). Induction of self awareness in dreams through frontal low current stimulation of gamma activity. *Nature Neuroscience*, 17(6), 810–812.
 1. Baird, B., Tononi, G., & LaBerge, S. (2022). Lucid dreaming occurs in activated rapid eye movement sleep, not a mixture of sleep and wakefulness. *Sleep*, 45(4), zsab294.
+1. Bieth, T., Decat, N., Kenett, Y. N., et al. (2026). REM sleep favors the restructuring of problem-related semantic associations. *Communications Biology*, 9, 1171.
+1. Blanchette-Carrière, C., Julien, S.-H., Picard-Deland, C., et al. (2020). Attempted induction of signalled lucid dreaming by transcranial alternating current stimulation. *Consciousness and Cognition*, 83, 102957.
+1. Braun, A. R., Balkin, T. J., Wesensten, N. J., et al. (1998). Dissociated pattern of activity in visual cortices and their projections during human rapid eye movement sleep. *Science*, 279(5347), 91-95.
+1. LaBerge, S., LaMarca, K., & Baird, B. (2018). Pre-sleep treatment with galantamine stimulates lucid dreaming: A double-blind, placebo-controlled, crossover study. *PLoS ONE*, 13(8), e0201246.
+1. Windt, J. M. (2026). Dreams and Dreaming. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/dreams-dreaming/

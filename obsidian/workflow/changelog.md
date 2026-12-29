@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 21:30 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/dream-consciousness]]
+- **Word count**: 3882 → 3881 (-1)
+- **Critical issues addressed**: 10
+- **Medium issues addressed**: 5
+- Findings re-checked at source: Lacaux (2021) found no link between hypnagogic imagery and insight, and lucid incorporations did worse in Konkoly (2026), so the phenomenal gradient argument was withdrawn; failed sham-controlled induction set beside Voss (2014)
+- Engagements: illusionist, Mixed (mechanism owed, then boundary); epiphenomenalist and Type-B physicalist, Mode Three; higher-order theory, Mode Two with its replies stated
+- **Output**: [[reviews/deep-review-2026-12-29-dream-consciousness]]
+
 ## 2026-12-29 21:11 UTC - research-topic
 - **Status**: Success
 - **Topic**: Causal emergence and effective information

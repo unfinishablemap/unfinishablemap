@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-18
-ai_modified: 2026-12-16 20:14:39+00:00
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-29 21:32:24+00:00
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/lucid-dreaming-as-capability-evidence/
@@ -17,7 +17,7 @@ concepts:
 - '[[qualia]]'
 - '[[episodic-memory]]'
 created: 2026-03-09
-date: &id001 2026-12-16
+date: &id001 2026-12-29
 description: 'Lucid dreaming poses a rendering dilemma: capability signatures, vividness
   surplus, degradation asymmetry. Mind-side generation is the Map''s preferred reading,
   held against a live production-model rival.'
@@ -30,7 +30,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 18:15:07+00:00
-lastmod: 2026-12-16 20:14:39+00:00
+lastmod: 2026-12-29 21:32:24+00:00
 modified: *id001
 related_articles:
 - '[[capability-division-problem]]'
@@ -98,7 +98,7 @@ Lucid dreaming reveals specific capabilities that raise the question of brain-si
 
 In lucid dreams, beliefs and expectations directly shape the dream world. Baird et al. (2019) note that "because dream experience is not constrained by sensory input or other limits of waking experience, beliefs and expectations play a key role in determining the form of and behavior occurring within a lucid dream." The lucid dreamer who decides to fly experiences the dream environment reconfiguring in response to intention.
 
-This is mental causation operating on phenomenal content. Will alters phenomenal reality — not by moving physical objects but by reshaping the experienced world. The physicalist must explain it as neural processes responding to other neural processes — prefrontal intention-representing circuits modulating sensory-simulating circuits. The explanation is available in principle, but it leaves the hard problem untouched: why does this neural modulation produce the *experience* of willing a wall to dissolve and feeling it give way? The qualitative character of intention-to-world causation in lucid dreams — the felt directedness, the sense of authoring what appears — is precisely what the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet describes: consciousness selecting among possibilities and experiencing the selection as genuine agency.
+The Map reads this as mental causation operating on phenomenal content. Will alters phenomenal reality — not by moving physical objects but by reshaping the experienced world. The physicalist must explain it as neural processes responding to other neural processes — prefrontal intention-representing circuits modulating sensory-simulating circuits. The explanation is available in principle, but it leaves the hard problem untouched: why does this neural modulation produce the *experience* of willing a wall to dissolve and feeling it give way? The qualitative character of intention-to-world causation in lucid dreams — the felt directedness, the sense of authoring what appears — is precisely what the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet describes: consciousness selecting among possibilities and experiencing the selection as genuine agency.
 
 Notably, lucid dream control is imperfect. Many lucid dreamers achieve awareness without control; others find certain dream elements resistant to manipulation. On the filter model this is expected: consciousness operates *through* neural architecture, which has its own constraints and dynamics.
 
