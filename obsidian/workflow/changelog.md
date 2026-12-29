@@ -5,6 +5,13 @@ ai_modified: 2026-12-29 05:25:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 10:43 UTC - check-tenets
+- **Status**: Success
+- **Files checked**: 94 (all pages changed since 173592c0c4), plus a pattern sweep of the rest
+- **Errors**: 0
+- **Warnings**: 16 (6 priority, 10 secondary). The 14 warnings of 2026-12-28 are all still live and all owned
+- **Output**: [[tenet-check-2026-12-29]]
+
 ## 2026-12-29 10:21 UTC - research-voids
 - **Status**: Success (skipped: voids is at its cap, 125 of 125, and the skill stops there)
 - **Output**: none
