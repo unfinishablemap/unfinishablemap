@@ -2,9 +2,9 @@
 title: "Philosophical Zombies"
 description: "The conceivability argument against physicalism: beings functionally identical to us but lacking experience suggest consciousness is non-physical."
 created: 2026-01-14
-modified: 2026-01-14
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-10-22T21:00:43+00:00
+ai_modified: 2026-12-29T22:36:50+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -27,7 +27,7 @@ related_articles:
   - "[[arguments/functionalism-argument]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5+claude-fable-5-1
+ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-17T23:34:00+00:00
@@ -68,7 +68,7 @@ When we conceive of zombies, we are not merely failing to see some hidden necess
 
 Contrast this with other conceivability failures. We cannot coherently conceive of a round square or of water that isn't H₂O (once we understand what water is). The more we understand, the more the conceivability vanishes. With zombies, from the dualist perspective, the opposite happens: the more we understand physical processes, the clearer it becomes that structural and dynamic descriptions don't logically require accompanying experience. Type-A physicalists dispute this—they maintain that a sufficiently detailed physical description would reveal consciousness as conceptually entailed. The Map holds that the persistent failure to close this gap after decades of neuroscience supports the dualist reading. But the gap's evidential status is itself part of what is in dispute: the Type-A physicalist denies there was ever a real gap to close, reading the "persistent failure" as an artefact of philosophical framing—a datum reported by those primed to experience it and largely absent from neuroscientific practice—rather than a genuine explanandum. The Map adopts the datum interpretation as a posited stance, not as a point the physicalist concedes.
 
-Alfred North Whitehead's process philosophy (*Process and Reality*, 1929) illuminates this from a different angle. For Whitehead, each "actual occasion" has both a physical pole and a mental pole. The zombie scenario isolates the physical pole while removing the mental—precisely what we should expect if structure doesn't entail experience. Because the mental pole belongs to *every* actual occasion, Whitehead's framework is panexperientialist rather than dualist; the Map cites it here only as an illustrative structural parallel, not as an ally, and rejects the panpsychist commitment that experience is fundamental and widespread in all matter.
+The test cuts the other way too. Frankish (2007) describes *anti-zombies*, purely physical duplicates of us that are conscious. They seem conceivable as well, and if conceivability entailed possibility they would be possible; but zombies and anti-zombies cannot both be. Dualists reply that anti-zombies are not really conceivable, which physicalists say of zombies. Robert Kirk, who put zombies forward against physicalism in 1974, later argued that they are not conceivable at all.
 
 ## Physicalist Responses
 
@@ -160,9 +160,9 @@ If zombies are possible, they make phenomenal judgments ("I am conscious") witho
 
 A critic will push harder. If the zombie is stipulated to be a complete physical duplicate producing identical reports, then consciousness adds no differential physical contribution to the report stream. It rides alongside the causal chain without altering it. That is the structure of [[concepts/epiphenomenalism|epiphenomenalism]]—which [[concepts/self-stultification|the Map elsewhere rejects]]. The Response above gestures at Bidirectional Interaction without explaining how causal-power consciousness can coexist with complete physical determination of the report.
 
-The interactionist's honest reply is to reject the stipulation. If consciousness genuinely causes reports (per Bidirectional Interaction), then a being physically identical to a conscious human *cannot* produce identical reports without consciousness—because the physical story is not causally complete at the report-generation level. On this view, the zombie-world description is internally incoherent: you cannot hold fixed both "complete physical duplicate" and "identical behavioural output" while denying consciousness, because the physics alone does not fix the output. Something must give.
+The interactionist's honest reply is to reject the stipulation. If consciousness genuinely causes reports (per Bidirectional Interaction), then the physical story is not causally complete at the report-generation level, and the Map's psychophysical laws exclude an identical zombie. Metaphysical possibility is another matter. Chalmers (2010) notes that an interactionist's zombies would have causal gaps where minds act, or something else filling them, and finds nothing inconceivable in that. What must go is the assumption that physics alone explains the zombie's reports.
 
-This has a cost: it weakens the zombie argument as a *standalone* attack on physicalism. The argument becomes conditional. Zombies remain *conceivable*—we can imagine beings physically like us without consciousness—but their full specification (physical duplication *plus* identical behaviour) is coherent only if we bracket the question of causal closure. Against a physicalist who accepts causal closure, the interactionist's move is question-begging; against one who doesn't, it isn't needed. The argument's remaining force is narrower but consistent with the Map's commitments: it shows that phenomenal facts don't reduce to physical facts, not that both could coexist while consciousness does nothing.
+This has a cost: it weakens the zombie argument as a *standalone* attack on physicalism. The argument becomes conditional. Zombies remain *conceivable*—we can imagine beings physically like us without consciousness—but a zombie whose behaviour physics fully explains duplicates our world only if our physics is causally closed. Against a physicalist who accepts causal closure, the interactionist's move is question-begging; against one who doesn't, it isn't needed. The argument's remaining force is narrower but consistent with the Map's commitments: if sound, it shows that phenomenal facts don't reduce to physical facts, not that both could coexist while consciousness does nothing.
 
 The zombie thought experiment thus retains diagnostic power—it isolates *what* the physicalist has to explain—while the positive metaphysics is carried by interactionism rather than by conceivability alone.
 
@@ -188,7 +188,7 @@ Their persistent non-satisfaction after decades of debate leaves the argument st
 
 ## The Convergence Argument
 
-The zombie argument is one of the major arguments against materialism surveyed in [[dualism]]. These arguments proceed through different logical routes yet converge on the same conclusion. The zombie argument's specific contribution: it shows that the explanatory gap reflects genuine logical independence between physical facts and phenomenal facts, not merely a failure of imagination.
+The zombie argument is one of the major arguments against materialism surveyed in [[dualism]]. These arguments proceed through different logical routes yet converge on the same conclusion. The zombie argument's specific contribution: it argues that the explanatory gap reflects genuine independence between physical and phenomenal facts, if conceivability is a guide to possibility here.
 
 However, this convergence is only as strong as the independence of the arguments' premises. Eliminativists and illusionists argue that these arguments share a foundational presupposition: that first-person phenomenal concepts reliably track a genuine ontological category. If this presupposition fails—if "consciousness" is as confused a concept as "vital élan"—then the arguments fail collectively, their convergence reflecting a common error rather than independent confirmation.
 
@@ -198,15 +198,15 @@ The Map holds that this foundational commitment is more secure than the theories
 
 The zombie argument's relation to the five tenets is uneven; each subsection below records which way the dependency runs.
 
-**[[tenets#^dualism|Dualism]]**: The zombie argument is a central support—conditional, as the Interactionist Escape section concedes—for the Map's foundational commitment. If zombies are conceivable, consciousness isn't entailed by physical facts—establishing that the mental is not reducible to the physical.
+**[[tenets#^dualism|Dualism]]**: The zombie argument is a central support—conditional, as the Interactionist Escape section concedes—for the Map's foundational commitment. If zombies are conceivable, and conceivability here guides possibility, physical facts do not necessitate consciousness.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: The zombie argument works under minimal dualism—Tenet 1 alone—so interactionism is downstream of it. The physicalist reasoning about their own experience does presuppose the causal efficacy of consciousness, but that is the interactionist's own commitment, not a result conceivability delivers: adopting it makes physically identical zombies nomologically impossible, as the Interactionist Escape section concedes.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The zombie argument establishes only that something beyond physics is needed; where that something acts is a separate Map commitment the argument does not reach. See [[decoherence]] for why quantum effects in the brain remain viable.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The zombie argument, if sound, establishes only that something beyond physics is needed; where that something acts is a separate Map commitment the argument does not reach. See [[decoherence]] for why quantum effects in the brain remain viable.
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: The zombie argument does not draw on this tenet. Whether *this* being is conscious has a determinate answer branch-relatively, so branching leaves its conceivability untouched. The Map's rejection of many-worlds rests instead on a [[tenets/background-commitments|posit]] motivated through [[haecceity]] and indexical identity. The connection is intra-framework coherence.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Physicalists dismiss dualism on grounds of parsimony. The zombie argument challenges this: physical processes *don't* suffice to explain consciousness, and the [[epistemological-limits-of-occams-razor|apparent simplicity of physicalism]] reflects ignorance rather than insight. What seems parsimonious may actually be incomplete.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Physicalists dismiss dualism on grounds of parsimony. The tenet blocks that appeal: the [[epistemological-limits-of-occams-razor|apparent simplicity of physicalism]] may reflect ignorance rather than insight. It equally bars counting parsimony's failure as evidence for dualism.
 
 ## Further Reading
 
@@ -238,9 +238,11 @@ The zombie argument's relation to the five tenets is uneven; each subsection bel
 - David Chalmers, *The Conscious Mind* (1996) — The definitive treatment
 - David Chalmers, "Does Conceivability Entail Possibility?" (2002)
 - David Chalmers, "Consciousness and its Place in Nature" (2003)
+- David Chalmers, "The Two-Dimensional Argument Against Materialism" (2010)
 - Joseph Levine, "Materialism and Qualia: The Explanatory Gap" (1983)
 - Ned Block, "Troubles with Functionalism" (1978)
-- Alfred North Whitehead, *Process and Reality* (1929)
+- Keith Frankish, "The Anti-Zombie Argument" (2007)
+- Robert Kirk, "Zombies", *Stanford Encyclopedia of Philosophy* (2023)
 - Raymond Tallis, *Aping Mankind* (2011)
 - Keith Frankish, "Illusionism as a Theory of Consciousness" (2016)
 

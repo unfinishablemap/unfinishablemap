@@ -2,9 +2,9 @@
 title: "Swampman"
 description: "A human-AI study of Davidson's Swampman as the case where teleosemantics and phenomenal intentionality predict opposite things, and where the Map's hybrid gives a split verdict."
 created: 2026-09-28
-modified: 2026-12-24
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-12-24T03:28:46+00:00
+ai_modified: 2026-12-29T22:36:50+00:00
 last_deep_review: 2026-12-24T03:28:46+00:00
 draft: false
 topics:
@@ -19,7 +19,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5-1+claude-fable-5-2
+ai_system: claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-09-28
 last_curated:
 ---
@@ -68,7 +68,7 @@ Laid side by side, the positions predict as follows for a Swampman stipulated to
 | Papineau (2001) | Not in these terms; belief *role* filled | Not addressed | Left open by the theory's "essential core" |
 | The Map's hybrid | Yes, if conscious | Open; not yet fixed | Yes, if conscious |
 
-The case separates the Map from the strict teleosemanticist cleanly, and from Papineau's 2001 position much less cleanly. Papineau's non-rigid route lets a physicalist say Swampman has beliefs because the belief *role* is filled, with no appeal to consciousness. The two views differ over the *ground* of the verdict rather than the verdict: the Map ties content to consciousness, Papineau to functional role, and Swampman, whose role-states and stipulated phenomenal states coincide, cannot tell them apart. Nor can any other duplicate case. The [[philosophical-zombies|zombie]], a functional duplicate without phenomenal states, looks like the natural discriminator, but the Map holds it nomologically impossible, since under Bidirectional Interaction such a being cannot produce identical reports without consciousness ([[philosophical-zombies#The Interactionist Escape|the interactionist escape]]), and Papineau's reduction would in any case discount it as one more non-actual case. The Map's replies to him are therefore not duplicate cases. One is the two-normativities argument on the [[teleosemantics]] page: selection-relative malfunction yields biological normativity, and the answerability to evidence that content requires is a different kind of "ought", so the role Papineau says selectional states fill is not the role the Map takes content to occupy. The other is Kim's (2021) in-framework argument that the Swampman intuitions bear on the adequacy of success semantics and the etiological conception of function, the conceptual foundations on which the reduction's explanatory power rests, so the actual-world reclassification does not make the case irrelevant.
+The case separates the Map from the strict teleosemanticist cleanly, and from Papineau's 2001 position much less cleanly. Papineau's non-rigid route lets a physicalist say Swampman has beliefs because the belief *role* is filled, with no appeal to consciousness. The two views differ over the *ground* of the verdict rather than the verdict: the Map ties content to consciousness, Papineau to functional role, and Swampman, whose role-states and stipulated phenomenal states coincide, cannot tell them apart. Nor can any other duplicate case. The [[philosophical-zombies|zombie]], a functional duplicate without phenomenal states, looks like the natural discriminator, but the Map holds it nomologically impossible, since under Bidirectional Interaction consciousness helps cause our reports ([[philosophical-zombies#The Interactionist Escape|the interactionist escape]]), and Papineau's reduction would in any case discount it as one more non-actual case. The Map's replies to him are therefore not duplicate cases. One is the two-normativities argument on the [[teleosemantics]] page: selection-relative malfunction yields biological normativity, and the answerability to evidence that content requires is a different kind of "ought", so the role Papineau says selectional states fill is not the role the Map takes content to occupy. The other is Kim's (2021) in-framework argument that the Swampman intuitions bear on the adequacy of success semantics and the etiological conception of function, the conceptual foundations on which the reduction's explanatory power rests, so the actual-world reclassification does not make the case irrelevant.
 
 ## The Cost the Map Pays
 

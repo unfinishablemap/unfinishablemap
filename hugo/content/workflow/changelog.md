@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 22:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [philosophical-zombies](/concepts/philosophical-zombies/), [swampman](/concepts/swampman/)
+- Zombie world no longer called incoherent under interactionism: excluded on the laws the Map proposes, metaphysical possibility left open (Chalmers 2010, checked at consc.net). Five verdict sentences made conditional; anti-zombie parity argument and the later reversal by Kirk added in place of the Whitehead parallel. Frankish 2007 read through secondary sources only
+
 ## 2026-12-29 22:26 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [philosophical-zombies](/concepts/philosophical-zombies/), [the-convergence-argument-for-dualism](/topics/the-convergence-argument-for-dualism/)
