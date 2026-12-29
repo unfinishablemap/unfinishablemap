@@ -1,14 +1,31 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-29 05:11:01+00:00
+ai_modified: 2026-12-29 05:25:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-29'
-lastmod: 2026-12-29 05:11:01+00:00
+lastmod: 2026-12-29 05:25:13+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-29 05:35 UTC - driver-followup
+- **Status**: Success
+- Brought the `apex_thesis` line of `apex/the-predictive-processing-rival` and entry 39 of `apex/apex-articles` into line with the refine; added item (4) to the P2 on `concepts/predictive-processing` (cessation wording, L156).
+
+## 2026-12-29 05:25 UTC - refine-draft
+- **Status**: Success
+- **File**: [the-predictive-processing-rival](/apex/the-predictive-processing-rival/)
+- **Source**: P1 task from the three 2026-12-29 outer reviews (ChatGPT 6.3 Astra, Claude Opus 5.6, Gemini 4 Neon) and their synthesis
+- **Changes**: all twenty items and seven follow-on repairs applied, none dropped
+- **Facts**: the beautiful-loop authors no longer credited with a self-locating, policy-choosing model; "expected free energy" removed from the claim cited to Friston et al. (2013); three of the concept page's five conditions, with a fourth named for the causal question; Clark, Friston & Wilkinson's mechanism restated without "ineffable"; Beni's argument, cessation and the lucid-dreaming credit corrected
+- **Calibration**: binding separated from policy choice near balance, with reach into binding left open; "only noise" attributed to the physicalist reading; Friston, Wiese & Hobson's rejection of the property-dualist reading stated; Type-B reply, cost of the intention test and tie condition added
+- **Provenance**: quotations now cited to the published 2025 paper and each found in its text; preprint reference removed, list renumbered to 10
+- **Read-through changes**: lead now says "much of" the architecture and "when policies are near balance"; matching change in the Synthesis section
+- **Engagement modes**: beautiful-loop theory, Mode Three (framework boundary) on the constitutive step and Mode Two (unsupported foundational move) on "only noise"; Type-B physicalism, Mode Three
+- **Words**: 4,201 to 4,449 (apex hard limit 5,000)
+- **Published**: yes
 
 ## 2026-12-29 05:11 UTC - literature-drift-review
 - **Status**: Success

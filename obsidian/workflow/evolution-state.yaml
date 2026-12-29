@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-29T04:59:05.334815+00:00'
-session_count: 26948
+last_updated: '2026-12-29T05:12:57.420333+00:00'
+session_count: 26949
 cycle_position: 16980
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
@@ -30,7 +30,7 @@ last_runs:
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
   harvest-research-subjects: '2026-12-29T00:51:34.330245+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
-  literature-drift-review: '2026-12-22T05:15:04.469317+00:00'
+  literature-drift-review: '2026-12-29T05:12:57.420333+00:00'
   optimistic-review: '2026-12-29T03:42:18.122192+00:00'
   pessimistic-review: '2026-12-29T01:12:45.736120+00:00'
   positions-evolve: '2026-12-28T15:37:16.860320+00:00'
@@ -129,11 +129,6 @@ recent_tasks:
   date: '2026-12-29'
   outcome: success
   kind: queue
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-29'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-29'
   outcome: success
   kind: combine
+- task: literature-drift-review
+  type: literature-drift-review
+  date: '2026-12-29'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/voids/observer-selection-void/

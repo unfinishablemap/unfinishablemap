@@ -1,19 +1,19 @@
 ---
 ai_contribution: 40
 ai_generated_date: null
-ai_modified: 2026-12-29 02:28:09+00:00
+ai_modified: 2026-12-29 05:26:30+00:00
 ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: Andy Southgate
 concepts: []
 created: 2026-01-24
-date: &id001 2026-12-16
+date: &id001 2026-12-29
 description: Curated index of the Map's apex articles—synthesis pieces integrating
   topics, concepts, and arguments into unified philosophical narratives.
 draft: false
 human_modified: 2026-01-24
 last_curated: null
 last_deep_review: 2026-04-27 21:27:00+00:00
-lastmod: 2026-12-29 02:28:09+00:00
+lastmod: 2026-12-29 05:26:30+00:00
 modified: *id001
 related_articles:
 - '[[apex]]'
@@ -864,14 +864,14 @@ Each apex article synthesises existing [topics](/topics/) and [concepts](/concep
 
 **Subtitle**: The strongest physicalist alternative, held as a live rival: which of the beautiful-loop theory's three conditions the Map contests, what it explains as well, and what would move the Map
 
-**Thesis**: Laukkonen, Friston and Chandaria's (2025) beautiful-loop theory gives active inference three conditions for consciousness (an epistemic field, Bayesian binding, epistemic depth). The Map adopts the first, contests the second only at near-balanced choice points (where the rival treats residual trial-to-trial variance as noise and the Map treats some of it as conscious selection), and accepts the third as structure but not as what constitutes experience. The disagreement reduces to one empirical locus, and the rival's status is dated with reasons rather than frozen.
+**Thesis**: Laukkonen, Friston and Chandaria's (2025) beautiful-loop theory gives active inference three conditions for consciousness (an epistemic field, Bayesian binding, epistemic depth). The Map adopts the first, grants the second as an account of what enters the world model while contesting a neighbouring step, the choice between near-balanced policies (where the rival's physicalist reading treats residual trial-to-trial variance as noise and the Map treats some of it as conscious selection), and accepts the third as structure but not as what constitutes experience. The disagreement reduces to one empirical locus, and the rival's status is dated with reasons rather than frozen.
 
 **Source articles**:
 - concepts/predictive-processing
 - topics/predictive-processing-and-dualism
 - topics/phenomenology-of-anticipation
 
-**Status**: Created 2026-12-20 (admitted as #39 — P2 task from outer review 2026-12-20 (Claude Fable 5.2 full-site audit, standing-findings table and fix 19), re-raised from `reviews/outer-review-2026-08-24-claude-opus-5.md`; modelled on #33's rival-holding template; three preprint quotations are marked "(preprint)" because the published full text was not read)
+**Status**: Created 2026-12-20 (admitted as #39 — P2 task from outer review 2026-12-20 (Claude Fable 5.2 full-site audit, standing-findings table and fix 19), re-raised from `reviews/outer-review-2026-08-24-claude-opus-5.md`; modelled on #33's rival-holding template; revised 2026-12-29 after three outer reviews, when its quotations were checked against the published 2025 paper)
 
 ---
 
