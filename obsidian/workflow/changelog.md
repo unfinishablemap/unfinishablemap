@@ -5,6 +5,12 @@ ai_modified: 2026-12-29 05:25:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 07:07 UTC - harvest-research-subjects
+- **Status**: Success
+- **Reviews scanned**: 5 (four outer-review files of 2026-12-29, optimistic everyday-will wing)
+- **Minted**: P2 research, neurorepresentationalism (fold, refine or none; sections full)
+- **Not minted**: expected value of control (already queued as a refine), computational phenomenology of protention and Type-B physicalism (owned or done), allostatic selfhood (12 live pages). Three aesthetics subjects stay held.
+
 ## 2026-12-29 06:52 UTC - coalesce
 - **Status**: Success (abandoned: no merge candidate; driver check)
 - **Search**: 29 pages changed since 2026-12-28T20:06Z compared with all 863 (24,592 pairs). 41 pairs fit under their limit by plain sum; best cosine 0.15. Of 37 pairs at cosine 0.30 or above, the smallest overshoot is 652 words.

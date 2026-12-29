@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-29T06:37:13.941305+00:00'
-session_count: 26955
-cycle_position: 16984
+last_updated: '2026-12-29T06:52:26.621218+00:00'
+session_count: 26956
+cycle_position: 16985
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -13,7 +13,7 @@ last_runs:
   check-links: '2026-12-28T14:08:48.522150+00:00'
   check-model-fallback: '2026-12-29T05:51:35.677683+00:00'
   check-tenets: '2026-12-28T02:28:02.414420+00:00'
-  coalesce: '2026-12-28T20:07:11.871563+00:00'
+  coalesce: '2026-12-29T06:52:26.621218+00:00'
   collect-chatgpt-review: '2026-12-29T04:04:08.309566+00:00'
   collect-claude-review: '2026-12-29T04:29:24.612285+00:00'
   collect-gemini-review: '2026-12-29T04:49:34.803130+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-29'
-  outcome: success
-  kind: queue
 - task: commission-chatgpt-review
   type: commission-chatgpt-review
   date: '2026-12-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-29'
   outcome: success
   kind: queue
+- task: coalesce
+  type: coalesce
+  date: '2026-12-29'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/voids/observer-selection-void/
