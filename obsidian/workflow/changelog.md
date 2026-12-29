@@ -5,6 +5,15 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 16:58 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/materialism]]
+- **Word count**: 3403 → 3489 (+86)
+- **Critical issues addressed**: 8
+- **Medium issues addressed**: 4
+- **Enhancements made**: 5 cross-links
+- **Output**: [[reviews/deep-review-2026-12-29-materialism]]
+
 ## 2026-12-29 16:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/meditation-and-consciousness-modes]]
