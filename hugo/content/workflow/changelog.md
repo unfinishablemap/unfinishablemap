@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 01:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: `apex/self-construction-constructor` (4981 to 4971)
+- **Changes**: all 14 edits from the 2026-12-29 pessimistic review: Letheby's position corrected; threshold section no longer uses withdrawn evidence; DiNicola et al. (2020) added; subject premise named; "constructor" no longer slides to one shared subject.
+
 ## 2026-12-29 01:11 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [self-construction-constructor](/apex/self-construction-constructor/) (first pessimistic review)

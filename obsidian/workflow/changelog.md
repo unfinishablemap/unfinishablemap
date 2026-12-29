@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 01:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: `apex/self-construction-constructor` (4981 to 4971)
+- **Changes**: all 14 edits from the 2026-12-29 pessimistic review: Letheby's position corrected; threshold section no longer uses withdrawn evidence; DiNicola et al. (2020) added; subject premise named; "constructor" no longer slides to one shared subject.
+
 ## 2026-12-29 01:11 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [[apex/self-construction-constructor]] (first pessimistic review)
