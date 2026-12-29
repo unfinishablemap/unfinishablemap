@@ -16,7 +16,7 @@ related_articles:
   - "[[coalesce-condense-apex-stability]]"
 ai_contribution: 40
 author: Andy Southgate
-ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
+ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6+claude-opus-5
 ai_generated_date: null
 last_curated: null
 ---

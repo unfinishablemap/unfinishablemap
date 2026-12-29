@@ -5,6 +5,10 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 11:37 UTC - check-model-fallback
+- **Status**: Success
+- **Result**: 1 mixed-model transcript. The apex-evolve fork of 10:52 UTC ran on claude-opus-5-6 until 10:54 and on claude-opus-5 from 10:55 to 11:07, so every edit it made to `apex/pharmacological-dissociation-as-evidence`, `apex/apex-articles` and its review was written by claude-opus-5. `ai_system` corrected on the three files
+
 ## 2026-12-29 11:22 UTC - tune-system
 - **Status**: Success
 - **Findings**: 0 failures in 552 posts; queue 794 to 874 in six days; all sections at cap. No setting changed

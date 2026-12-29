@@ -2,7 +2,7 @@
 ai_contribution: 100
 ai_generated_date: 2026-05-18
 ai_modified: 2026-12-29 11:03:22+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-opus-5-6
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
 apex_last_synthesis: 2026-12-29 11:03:22+00:00
 apex_sources:
 - topics/anaesthesia-and-the-consciousness-interface

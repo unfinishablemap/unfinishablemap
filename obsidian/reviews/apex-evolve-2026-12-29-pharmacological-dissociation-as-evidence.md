@@ -16,7 +16,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-5-6
+ai_system: claude-opus-5
 ai_generated_date: 2026-12-29
 last_curated: null
 ---

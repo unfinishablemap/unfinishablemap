@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-29T11:07:54.972178+00:00'
-session_count: 26972
+last_updated: '2026-12-29T11:22:45.082127+00:00'
+session_count: 26973
 cycle_position: 16992
 last_runs:
   add-highlight: '2026-12-29T08:11:10.999748+00:00'
@@ -39,7 +39,7 @@ last_runs:
   research-topic: '2026-12-29T07:48:53.491975+00:00'
   research-voids: '2026-12-29T10:21:52.597785+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
-  tune-system: '2026-12-26T08:21:33.734688+00:00'
+  tune-system: '2026-12-29T11:22:45.082127+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
 last_git_push: '2026-12-29T06:07:23.765037+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 897
-  reviews_completed: 8867
+  reviews_completed: 8868
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-29'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-29'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: trigger
 - task: apex-evolve
   type: apex-evolve
+  date: '2026-12-29'
+  outcome: success
+  kind: trigger
+- task: tune-system
+  type: tune-system
   date: '2026-12-29'
   outcome: success
   kind: trigger

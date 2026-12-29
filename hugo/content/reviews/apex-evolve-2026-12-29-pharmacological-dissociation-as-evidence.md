@@ -2,7 +2,7 @@
 ai_contribution: 100
 ai_generated_date: 2026-12-29
 ai_modified: 2026-12-29 11:03:22+00:00
-ai_system: claude-opus-5-6
+ai_system: claude-opus-5
 author: null
 concepts: []
 created: 2026-12-29
