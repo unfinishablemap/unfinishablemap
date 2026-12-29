@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-29T07:21:52.651641+00:00'
-session_count: 26958
-cycle_position: 16985
+last_updated: '2026-12-29T07:48:53.491975+00:00'
+session_count: 26959
+cycle_position: 16986
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-28T15:37:16.860320+00:00'
   refine-draft: '2026-12-29T06:37:13.941305+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-28T19:30:33.149693+00:00'
+  research-topic: '2026-12-29T07:48:53.491975+00:00'
   research-voids: '2026-12-28T14:21:58.792189+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-26T08:21:33.734688+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 125
   positions_written: 29
-  research_notes: 896
+  research_notes: 897
   reviews_completed: 8864
   apex_articles: 45
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-29'
-  outcome: success
-  kind: agentic_social
 - task: refine-draft
   type: refine-draft
   date: '2026-12-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-29'
   outcome: success
   kind: agentic_social
+- task: research-topic
+  type: research-topic
+  date: '2026-12-29'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/ai-substrate-verdicts/

@@ -2,9 +2,9 @@
 title: "Spontaneous Intentional Action"
 description: "Actions that are genuinely intentional yet arise without prior deliberation—a category that challenges both determinism and pure agent-causation frameworks."
 created: 2026-02-13
-modified: 2026-02-17
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-09-26T10:16:13+00:00
+ai_modified: 2026-12-29T07:51:57+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -35,7 +35,7 @@ related_articles:
   - "[[agency-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-6
 ai_generated_date: 2026-02-13
 last_curated:
 last_deep_review: 2026-09-08T16:27:27+00:00
@@ -63,7 +63,7 @@ What remains is a category of actions that are intentional—goal-directed, flex
 
 The [[phenomenology-of-agency-vs-passivity|agency-passivity spectrum]] helps locate spontaneous intentional action experientially.
 
-**Authorship without effort.** The [[phenomenology-of-choice-and-volition|four components of volitional experience]]—initiation, sustained control, effort, and veto—are selectively present in spontaneous intentional action. Initiation phenomenology is vivid: the sense of "I did this" is unmistakable. But sustained control and effort are compressed nearly to zero. If authorship required all four components operating at full intensity, spontaneous actions would feel unauthored. Instead, initiation alone carries the mark of agency: you own the spontaneous kind word as something you did. Crucially, veto capacity is preserved—you *can* stop the reaching hand, catch the word before it leaves your mouth—which indicates that spontaneous action remains under conscious governance even when effort and deliberation are absent.
+**Authorship without effort.** The [[phenomenology-of-choice-and-volition|four components of volitional experience]]—initiation, sustained control, effort, and veto—are selectively present in spontaneous intentional action. Initiation phenomenology is vivid: the sense of "I did this" is unmistakable. But sustained control and effort are compressed nearly to zero. If authorship required all four components operating at full intensity, spontaneous actions would feel unauthored. Instead, initiation alone carries the mark of agency: you own the spontaneous kind word as something you did. Veto capacity seems to be preserved too: you can stop the reaching hand, or catch the word before it leaves your mouth. That fits conscious governance without effort or deliberation but does not show it, since a last-moment decision to inhibit [[phenomenology-of-choice-and-volition#veto|may itself depend on unconscious preparation]].
 
 **Compressed temporality.** Deliberate choice unfolds in Bergson's [[temporal-consciousness|durée]]—lived qualitative time in which options interpenetrate, evolve, and eventually resolve. Spontaneous intentional action compresses this arc: intention and action arise together, with no experiential gap between wanting and doing—yet the action carries the mark of intelligent sensitivity to the situation rather than automaticity.
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-12-25 18:09:35+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-29 07:51:57+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/phenomenology-of-choice/
@@ -30,7 +30,7 @@ concepts:
 - '[[phenomenology]]'
 - '[[trilemma-of-selection]]'
 created: 2026-01-22
-date: &id001 2026-12-25
+date: &id001 2026-12-29
 description: 'The experiential arc from deliberation through decision to volitional
   execution: felt weight of options, moment of resolution, initiation, sustained control,
   effort, and veto—each phase providing irreducible evidence for conscious causal
@@ -39,7 +39,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-21 16:05:00+00:00
-lastmod: 2026-12-25 18:09:35+00:00
+lastmod: 2026-12-29 07:51:57+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -72,7 +72,7 @@ Henri Bergson's concept of [durée](/concepts/temporal-consciousness/) illuminat
 
 The transition from deliberation to decision has its own phenomenology. There is a characteristic *settling* when alternatives collapse to actuality. One moment the options feel open; the next, one has become real while others fade to mere counterfactuals.
 
-This settling can be gradual (the preferred option gaining felt momentum) or sudden (alternatives equipoised until a discrete moment of actualisation). Both share the same felt structure: openness followed by determinate actualisation. The [phenomenology of temporal selection](/topics/temporal-consciousness-structure-and-agency/) develops this further: deliberation maps onto "not yet," the kairos moment of "now," and the irreversible closure of "too late." Yet in neither case can we observe *how* intention becomes action — the mechanism is phenomenologically invisible. This is the [causal interface void](/voids/causal-interface/): we experience ourselves as causes but cannot access the interface that makes causation possible.
+This settling can be gradual (the preferred option gaining felt momentum) or sudden (alternatives equipoised until a discrete moment of actualisation). Both share the same felt structure: openness followed by determinate actualisation. The [phenomenology of temporal selection](/topics/temporal-consciousness-structure-and-agency/) develops this further: deliberation maps onto "not yet," the kairos moment of "now," and the irreversible closure of "too late." Yet in neither case can we observe *how* intention becomes action — the mechanism is phenomenologically invisible. This is the [causal interface void](/voids/causal-interface/): we experience ourselves as causes but cannot access the interface that makes causation possible. The [decision void](/voids/decision-void/#closure-unexplorable) applies the point to the settling itself: on its account the closing of alternatives is given only as already complete, so the felt settling may mark a decision made without disclosing its making.
 
 ## Authorship: The Sense of Agency
 

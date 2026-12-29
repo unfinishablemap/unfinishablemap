@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 05:25:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 07:51 UTC - refine-draft
+- **Status**: Success
+- **Source**: optimistic review of the everyday-will wing, items 1 and 3
+- **Changes**: two pages no longer claim more than the choice page does (effort as evidence; veto as proof of conscious governance); three pages linked on the closing of a decision, seen only once complete
+  - [[self-control-as-skill-and-scaffolding]] (3038 to 3052)
+  - [[spontaneous-intentional-action]] (2702 to 2716)
+  - [[phenomenology-of-choice-and-volition]] (3339 to 3375)
+  - [[phenomenology-of-deliberation-under-uncertainty]] (3119 to 3131)
+  - [[decision-void]] (2986 to 2986)
+
 ## 2026-12-29 07:47 UTC - research-topic
 - **Status**: Success
 - **Topic**: Neurorepresentationalism (Pennartz; Lee and Pennartz on computational functionalism)

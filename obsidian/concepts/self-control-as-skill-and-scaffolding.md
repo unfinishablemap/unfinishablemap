@@ -2,9 +2,9 @@
 title: "Self-Control as Skill and Scaffolding"
 description: "Self-control research has moved from in-the-moment inhibition to strategy, habit and skill. What the evidence shows, where it relocates a conscious selector, and what it costs felt effort as evidence."
 created: 2026-10-04
-modified: 2026-11-10
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-11-10T23:07:41+00:00
+ai_modified: 2026-12-29T07:51:57+00:00
 last_deep_review: 2026-10-05T08:39:44+00:00
 draft: false
 topics:
@@ -24,7 +24,7 @@ related_articles:
   - "[[positions/methodology-and-calibration]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-10-04
 last_curated:
 ---
@@ -91,7 +91,7 @@ Relocation also leaves the [[the-divided-will#luck-objection|luck objection]] wh
 
 ## What the Effort-as-Evidence Argument Loses {#effort-as-evidence}
 
-[[phenomenology-of-choice-and-volition]] holds that the brain-only account owes an explanation of why felt effort attaches to exactly the contested selections, and reads that distribution as evidence of conscious causal contribution.
+[[phenomenology-of-choice-and-volition#effort|The Map's account of willing]] reads the attachment of felt effort to contested selections as consciousness doing work at the interface, and grants that the distribution fits that reading without being evidence for it. This section sets out why the concession is owed.
 
 The skill literature offers a brain-only derivation of part of that distribution. Bermúdez treats the feeling of mental effort as what Kurzban and colleagues call "the conscious, experienced measurement" of cost (Kurzban et al. 2013, p. 662), here the cost of implementing a control strategy: the cost-signal reading that [[mental-effort#modulation|the mental-effort article]] already files on the materialist side. On that reading, felt effort attaches to contested selections because scaffolding failed to prevent them and control is costly there.
 

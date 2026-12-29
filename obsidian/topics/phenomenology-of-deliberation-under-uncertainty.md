@@ -2,9 +2,9 @@
 title: "The Phenomenology of Deliberation Under Uncertainty"
 description: "What it feels like to decide when outcomes are unknowable—the vertigo, estimation, and commitment that reveal consciousness at work."
 created: 2026-02-09
-modified: 2026-12-25
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-12-25T03:21:56+00:00
+ai_modified: 2026-12-29T07:51:57+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -33,7 +33,7 @@ related_articles:
   - "[[trilemma-of-selection]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-09
 last_curated:
 last_deep_review: 2026-10-31T05:28:14+00:00
@@ -138,7 +138,7 @@ With this objection addressed, three positive claims emerge:
 
 **Estimation may do causal work.** On the Map's reading the felt sense of "this is the right call" guides judgment, which is why it improves with expertise. The epiphenomenalist's common neural cause predicts the same improvement, so on neither view is the match a coincidence. Expert practitioners report that they *rely on* the felt sense, that it guides rather than merely accompanies their decisions (Dreyfus, 1997), but the common cause would produce that testimony too, and no agent can certify its own efficacy by introspection ([[positions/agency-and-will#^p-a4|P-A4]]). The testimony fits the Map's reading without discriminating it.
 
-**Commitment selects.** Under deep uncertainty, evidence and algorithm underdetermine the outcome. Stochastic algorithms handle this by randomising, yet commitment feels like *resolution*, not a coin toss. On the Map's [[selection-only-mind-influence|selection-only]] reading the agent brings the choice, not new content: the brain prepares the candidate set, the leap is that set collapsing toward one actualised option, and commitment is how that collapse feels from the inside. The phenomenology fits this third claim without supplying evidence for it: a deterministic settlement, or a subpersonal random one, could feel just as resolved.
+**Commitment selects.** Under deep uncertainty, evidence and algorithm underdetermine the outcome. Stochastic algorithms handle this by randomising, yet commitment feels like *resolution*, not a coin toss. On the Map's [[selection-only-mind-influence|selection-only]] reading the agent brings the choice, not new content: the brain prepares the candidate set, the leap is that set collapsing toward one actualised option, and the feeling of commitment accompanies that collapse without displaying it, since the closing of alternatives [[decision-void#closure-unexplorable|is met only as already closed]]. The phenomenology fits this third claim without supplying evidence for it: a deterministic settlement, or a subpersonal random one, could feel just as resolved.
 
 ## Relation to Site Perspective
 

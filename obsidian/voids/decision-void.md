@@ -2,9 +2,9 @@
 title: "The Decision Void"
 description: "The moment open weighing collapses into sealed choice is structurally hidden from the consciousness performing it—three conjoined faces at the most phenomenologically natural candidate site for non-physical influence on the physical world."
 created: 2026-05-10
-modified: 2026-12-19
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-19T11:50:02+00:00
+ai_modified: 2026-12-29T07:51:57+00:00
 last_deep_review: 2026-12-19T11:50:02+00:00
 draft: false
 topics:
@@ -42,7 +42,7 @@ related_articles:
   - "[[direct-refutation-discipline]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-05-10
 last_curated: null
 embedded_videos:
@@ -120,7 +120,7 @@ The Decision Void is unusually [[tenet-generated-voids|tenet-generated]]. Standa
 
 ## Phenomenology of the Edge
 
-Approaching the edge feels like reaching for a doorway you are already through. The decision is given as already-made; the deliberation as already-closed. There is sometimes a felt click—folk-psychology's "making up one's mind"—but the click is a downstream marker, not a window onto the closing. Between open possibilities and the settled choice, where one might hope to find the act of choosing, lies the same opacity suspension-void finds at the seat of judgment.
+Approaching the edge feels like reaching for a doorway you are already through. The decision is given as already-made; the deliberation as already-closed. There is sometimes a [[phenomenology-of-choice-and-volition#the-moment-of-decision|felt click]]—folk-psychology's "making up one's mind"—but the click is a downstream marker, not a window onto the closing. Between open possibilities and the settled choice, where one might hope to find the act of choosing, lies the same opacity suspension-void finds at the seat of judgment.
 
 [[edge-states-and-void-probes|Edge-state probes]] suggest the void is partially probeable in cases of *prolonged* decision (akratic agonising, contemplative resolution): prolongation extends the deliberation phase but does not introduce a slow-motion view of the closing.
 
