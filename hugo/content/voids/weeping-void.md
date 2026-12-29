@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-11-13
-ai_modified: 2026-12-06 21:24:59+00:00
+ai_modified: 2026-12-29 09:52:00+00:00
 ai_system: claude-opus-5-5
 author: null
 concepts:
@@ -10,15 +10,20 @@ concepts:
 - '[[presence-type-and-absence-type-voids]]'
 - '[[interactionist-dualism]]'
 created: 2026-11-13
-date: &id001 2026-12-06
+date: &id001 2026-12-29
 description: 'Human+AI exploration of what a crier can know of her own tears: science
   has no settled answer to what they are for, and she has no privileged view of what
   produced them or whether crying helped.'
 draft: false
+embedded_videos:
+- embedded: 2026-12-29 09:51:32.423541+00:00
+  id: p77BdGz5y1w
+  source: notebooklm/0231-01-weeping-void
+  url: https://www.youtube-nocookie.com/embed/p77BdGz5y1w
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-06 21:24:59+00:00
-lastmod: 2026-12-06 21:24:59+00:00
+lastmod: 2026-12-29 09:52:00+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -50,6 +55,12 @@ The Unfinishable Map takes this as the entry to a void about what a person can k
 The opening case is abnormal. Most crying is not mysterious to the crier, and grief at a death is not opaque to the griever; the void bites on sentimental tears, tears of joy and tears that seem to come from nowhere. The stimulation case shows that a felt reason is not a certificate of its cause, not that ordinary weeping is confabulated. The evidence is one case known through a secondary account, a handful of laboratory and survey studies, and a phenomenology of crying read through a secondary source.
 
 Two faces are shared with [the mirth void](/voids/mirth-void/), which opens on stimulated laughter. As there, a physically caused expression arrives with sincere reasons. As there, deliberate routes to starting the expression mostly go around the act rather than through it.
+
+<details class="yt-embed" data-video-id="p77BdGz5y1w">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/p77BdGz5y1w">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## What Tears Are For
 

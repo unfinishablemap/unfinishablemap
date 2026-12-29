@@ -39,6 +39,18 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P2: Adopt explanatory-gap calibration in dual-domain-capabilities-in-proprioception-and-spatial-imagination
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination.md
+- **Notes**: From topic-concept anchoring audit 2026-12-29. The topic article over-claims relative to its anchor concept [explanatory-gap](/concepts/explanatory-gap/); failed checks: hedge_density, strong_assertions.
+  - hedge density 2.90/kw is below 3.00/kw (target = 60% of anchor 5.44/kw, capped at 3.0/kw)
+  - strong-assertion density 0.73/kw exceeds 1.5× anchor (0.29/kw)
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
+- **Source**: topic-concept-anchoring-audit
+- **Generated**: 2026-12-29
+
+
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -11266,15 +11278,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   REPORT ONLY: `archive/topics/predictive-processing-and-the-maps-framework` carries the same gloss with the same quotation marks; the page is archived.
   Never concede epiphenomenalism. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the model that actually runs to `ai_system` only if ABSENT anywhere in the string. Re-measure with analyze_length. Changelog, sync, grep the hugo copies. No browser tools.
 
-### P2: `apex/taxonomy-of-voids` lets the convergence on the consciousness-matter interface cover the framework-independent voids, but the voids index now counts at most six of those twenty-six as interface voids
-- **Type**: refine-draft
-- **File**: obsidian/apex/taxonomy-of-voids.md
-- **Status**: pending
-- **Review file**: `reviews/deep-review-2026-12-29-voids.md`
-- **Source**: deep-review of voids/voids (driver follow-up)
-- **Generated**: 2026-12-29
-- **Notes**: On 2026-12-29 `voids/voids` (Framework-Independent Voids) answered its own question "does the framework-independent set still cluster at the consciousness-physics interface?" with "As the list stands, no": at most 6 of 26 bear on the interface or on where consciousness begins, ends or is located (origin, binding, other minds, death, dreamless sleep, indexical); some 16 concern what a mind can read of its own states and operations; 4 concern number, logic, concepts or space. ASSESS FIRST: recount from the index list and disagree in the report if your count differs. Then on the apex (4,922 of hard 5,000, so about 77 free; aim for net <= +40): (1) description, OLD "Over a hundred cognitive voids (twenty-six indexed as framework-independent) cluster at the consciousness-matter interface" (count 1): move the parenthesis so that it does not say the twenty-six cluster there. (2) Void Clustering Audit, the paragraph containing "These are the only candidates for a cumulative inference," (count 1): add one sentence giving the index's rough count and its consequence, that the subset shows a concentration on self-knowledge, which physicalists also expect, so it does not support the interface reading even as a candidate. (3) Check `apex_thesis` and the table row "The Map" for the same slip. The convergence stays coherence only ([P-V1](/positions/voids-as-evidence/#p-v1)); do not raise or lower any band. Keep the figures 23 entries and 26 voids and the phrase "despite-commitments", which [P-V3](/positions/voids-as-evidence/#p-v3) shares. INFORMATION for the open P3 on [P-V3](/positions/voids-as-evidence/#p-v3) (`positions/voids-as-evidence`, 2,484 of 2,500): the same count bears on its "structured-clustering signal"; do not edit the register here. SMALL SIBLING: `concepts/degrees-of-consciousness` contains "still cluster"; check whether it is about voids before touching it. Tenets are commitments; Tenet 5 binds parsimony on either side. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
-
 ### P3: `voids/voids` Research-Stage register has no line for about thirty research notes dated since 2026-08-06, eleven of which already have live articles
 - **Type**: refine-draft
 - **File**: obsidian/voids/voids.md
@@ -11321,6 +11324,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: `apex/taxonomy-of-voids` lets the convergence on the consciousness-matter interface cover the framework-independent voids, but the voids index now counts at most six of those twenty-six as interface voids
+- **Type**: refine-draft
+- **File**: obsidian/apex/taxonomy-of-voids.md
+- **Notes**: On 2026-12-29 `voids/voids` (Framework-Independent Voids) answered its own question "does the framework-independent set still cluster at the consciousness-physics interface?" with "As the list stands, no": at most 6 of 26 bear on the interface or on where consciousness begins, ends or is located (origin, binding, other minds, death, dreamless sleep, indexical); some 16 concern what a mind can read of its own states and operations; 4 concern number, logic, concepts or space. ASSESS FIRST: recount from the index list and disagree in the report if your count differs. Then on the apex (4,922 of hard 5,000, so about 77 free; aim for net <= +40): (1) description, OLD "Over a hundred cognitive voids (twenty-six indexed as framework-independent) cluster at the consciousness-matter interface" (count 1): move the parenthesis so that it does not say the twenty-six cluster there. (2) Void Clustering Audit, the paragraph containing "These are the only candidates for a cumulative inference," (count 1): add one sentence giving the index's rough count and its consequence, that the subset shows a concentration on self-knowledge, which physicalists also expect, so it does not support the interface reading even as a candidate. (3) Check `apex_thesis` and the table row "The Map" for the same slip. The convergence stays coherence only ([P-V1](/positions/voids-as-evidence/#p-v1)); do not raise or lower any band. Keep the figures 23 entries and 26 voids and the phrase "despite-commitments", which [P-V3](/positions/voids-as-evidence/#p-v3) shares. INFORMATION for the open P3 on [P-V3](/positions/voids-as-evidence/#p-v3) (`positions/voids-as-evidence`, 2,484 of 2,500): the same count bears on its "structured-clustering signal"; do not edit the register here. SMALL SIBLING: `concepts/degrees-of-consciousness` contains "still cluster"; check whether it is about voids before touching it. Tenets are commitments; Tenet 5 binds parsimony on either side. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
 
 ### ✓ 2026-12-29: `topics/fish-sentience-and-the-teleost-pain-debate` credits Key (2016) with an "everted" telencephalon he never mentions, stops the pallium story before the 2026 goldfish sensory maps that bear on a condition he set, and says fish pain behaviour "reverses under painkillers" where a 2025 review finds the surgical evidence mixed
 - **Type**: refine-draft

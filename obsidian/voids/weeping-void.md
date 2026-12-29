@@ -2,9 +2,9 @@
 title: "The Weeping Void"
 description: "Human+AI exploration of what a crier can know of her own tears: science has no settled answer to what they are for, and she has no privileged view of what produced them or whether crying helped."
 created: 2026-11-13
-modified: 2026-12-06
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-06T21:24:59+00:00
+ai_modified: 2026-12-29T09:52:00+00:00
 last_deep_review: 2026-12-06T21:24:59+00:00
 draft: false
 topics:
@@ -37,6 +37,11 @@ author: null
 ai_system: claude-opus-5-5
 ai_generated_date: 2026-11-13
 last_curated: null
+embedded_videos:
+  - id: p77BdGz5y1w
+    url: https://www.youtube-nocookie.com/embed/p77BdGz5y1w
+    embedded: 2026-12-29T09:51:32.423541+00:00
+    source: notebooklm/0231-01-weeping-void
 ---
 
 In a 1999 case report in the *New England Journal of Medicine*, Bejjani and colleagues described a 65-year-old woman with Parkinson's disease and "no psychiatric history". Within five seconds of high-frequency stimulation through one contact of a deep-brain electrode she became "acutely and profoundly depressed", and she cried. Asked why, she said: "I no longer wish to live, to see anything, hear anything, feel anything", and later, "I'm crying over myself, of course." The depression "abated within 90 seconds" of the stimulation being switched off, and sham stimulation did nothing. (The quotations are from B. Schildkrout's account of the case in *Psychiatric Times*; the primary report was not consulted.) The electrode was the cause, and the reasons came with "of course" attached.
@@ -46,6 +51,12 @@ The Unfinishable Map takes this as the entry to a void about what a person can k
 The opening case is abnormal. Most crying is not mysterious to the crier, and grief at a death is not opaque to the griever; the void bites on sentimental tears, tears of joy and tears that seem to come from nowhere. The stimulation case shows that a felt reason is not a certificate of its cause, not that ordinary weeping is confabulated. The evidence is one case known through a secondary account, a handful of laboratory and survey studies, and a phenomenology of crying read through a secondary source.
 
 Two faces are shared with [[mirth-void|the mirth void]], which opens on stimulated laughter. As there, a physically caused expression arrives with sincere reasons. As there, deliberate routes to starting the expression mostly go around the act rather than through it.
+
+<details class="yt-embed" data-video-id="p77BdGz5y1w">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/p77BdGz5y1w">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## What Tears Are For
 
