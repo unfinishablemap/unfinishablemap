@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 00:07 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/self-stultification` (3483 to 3497)
+- **Changes**: narrower conclusion carried through the page: classic reading labelled as such, the knowing claim made conditional, Chalmers's acquaintance route added, and the parsimony paragraph made even-handed.
+
 ## 2026-12-29 00:03 UTC - refine-draft
 - **Status**: Success (driver follow-up to the episodic-memory deep review)
 - **Files**: `concepts/episodic-memory` (3455 to 3465), `topics/phenomenology-of-memory-and-the-self` (3996 to 3993), `concepts/semanticisation` (3490 to 3494), `concepts/anoetic-noetic-autonoetic-consciousness` (3224 to 3252)
