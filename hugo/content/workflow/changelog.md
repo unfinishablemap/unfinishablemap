@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 06:26 UTC - deep-review
+- **Status**: Success
+- **File**: [voids](/voids/)
+- **Word count**: 8,723 → 8,784
+- **Critical issues addressed**: 5 (unsupported clustering claim; outdated "two axes" note; glosses stronger than their pages; stale register counts; assent void's seam-test status)
+- **Medium issues addressed**: 3
+- **Enhancements made**: 21 live void articles added to the Navigating section; three repeat listings merged
+- **Glosses regraded**: meta-epistemology, inference, interface formalization, affective, normative, witnessing, death, sleep, observation, simulation detection, minimal consciousness, decision, thrownness, counterfactual, noetic feelings, confabulation, resolution, self-transcendence, necessary opacity, preference, attention, expertise, appetitive, mutation, surplus, conceptual metabolism, conceptual impossibility, vagueness, nomic, voids between minds, consciousness-only territories
+- **Also edited**: [conjunction-coalesce](/apex/conjunction-coalesce/) (assent void label), [apex-articles](/apex/apex-articles/) (types and domains in the taxonomy entry)
+- **Engagement modes**: none (no named-opponent reply on the page)
+- **Output**: [deep-review-2026-12-29-voids](/reviews/deep-review-2026-12-29-voids/)
+
 ## 2026-12-29 06:06 UTC - refine-draft
 - **Status**: Success
 - **Article**: [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/) (P1, outer reviews 2026-12-29), with a one-word consequence in [disguised-property-dualism](/concepts/disguised-property-dualism/)

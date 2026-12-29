@@ -2,9 +2,9 @@
 title: "The Conjunction-Coalesce"
 description: "When two voids are conjoined at a structural level, merging them into one article should keep the seam visible—because the seam itself is the claim. A methodological discipline distinct from standard coalesce."
 created: 2026-04-27
-modified: 2026-11-26
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-11-26T00:26:17+00:00
+ai_modified: 2026-12-29T06:26:23+00:00
 last_deep_review: 2026-07-19T16:09:07+00:00
 draft: false
 topics:
@@ -42,7 +42,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-04-27
 last_curated: null
 
@@ -224,7 +224,7 @@ This synthesis's source ledger: every internal source appears here with its cano
 - [[vagueness-void|The Vagueness Void]] (2026-04-30) — Sorites / introspective / higher-order faces with a reflexive seam. https://unfinishablemap.org/voids/vagueness-void/
 - [[wholeheartedness-void|The Wholeheartedness Void]] (2026-05-11) — Regress / disownability / ambivalence-detection; second modal-categorical exemplar. https://unfinishablemap.org/voids/wholeheartedness-void/
 - [[decision-void|The Decision Void]] — Cognate outside the exemplar six: closure / latency / reconstruction. https://unfinishablemap.org/voids/decision-void/
-- [[assent-void|The Assent Void]] — Candidate, seam test pending: two faces share one source. https://unfinishablemap.org/voids/assent-void/
+- [[assent-void|The Assent Void]] — Fails the seam test: two faces share one source. https://unfinishablemap.org/voids/assent-void/
 - [[transit-void|The Transit Void]] (coalesced 2026-07-06) — The discipline's boundary case: six sub-voids merged into three faces under one in-flight-access architecture. https://unfinishablemap.org/voids/transit-void/
 - [[thrownness-void|The Thrownness Void]] — Cluster candidate: inaccessibility of the founding moment. https://unfinishablemap.org/voids/thrownness-void/
 - [[temporal-void|The Temporal Void]] — Cluster candidate: confinement, duration paradox, memory-anticipation asymmetry. https://unfinishablemap.org/voids/temporal-void/

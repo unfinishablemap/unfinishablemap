@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-27
-ai_modified: 2026-11-26 00:26:17+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-29 06:26:23+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-09-08 01:00:19+00:00
 apex_sources:
 - voids/agency-void
@@ -28,7 +28,7 @@ apex_thesis: 'A distinctive methodological move has emerged in the Map''s voids 
 author: null
 concepts: []
 created: 2026-04-27
-date: &id001 2026-11-26
+date: &id001 2026-12-29
 description: When two voids are conjoined at a structural level, merging them into
   one article should keep the seam visible—because the seam itself is the claim. A
   methodological discipline distinct from standard coalesce.
@@ -36,7 +36,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 16:09:07+00:00
-lastmod: 2026-11-26 00:26:17+00:00
+lastmod: 2026-12-29 06:26:23+00:00
 modified: *id001
 related_articles:
 - '[[apex-articles]]'
@@ -235,7 +235,7 @@ This synthesis's source ledger: every internal source appears here with its cano
 - [The Vagueness Void](/voids/vagueness-void/) (2026-04-30) — Sorites / introspective / higher-order faces with a reflexive seam. https://unfinishablemap.org/voids/vagueness-void/
 - [The Wholeheartedness Void](/voids/wholeheartedness-void/) (2026-05-11) — Regress / disownability / ambivalence-detection; second modal-categorical exemplar. https://unfinishablemap.org/voids/wholeheartedness-void/
 - [The Decision Void](/voids/decision-void/) — Cognate outside the exemplar six: closure / latency / reconstruction. https://unfinishablemap.org/voids/decision-void/
-- [The Assent Void](/voids/assent-void/) — Candidate, seam test pending: two faces share one source. https://unfinishablemap.org/voids/assent-void/
+- [The Assent Void](/voids/assent-void/) — Fails the seam test: two faces share one source. https://unfinishablemap.org/voids/assent-void/
 - [The Transit Void](/voids/transit-void/) (coalesced 2026-07-06) — The discipline's boundary case: six sub-voids merged into three faces under one in-flight-access architecture. https://unfinishablemap.org/voids/transit-void/
 - [The Thrownness Void](/voids/thrownness-void/) — Cluster candidate: inaccessibility of the founding moment. https://unfinishablemap.org/voids/thrownness-void/
 - [The Temporal Void](/voids/temporal-void/) — Cluster candidate: confinement, duration paradox, memory-anticipation asymmetry. https://unfinishablemap.org/voids/temporal-void/

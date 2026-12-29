@@ -4,7 +4,7 @@ description: "Curated index of the Map's apex articles—synthesis pieces integr
 created: 2026-01-24
 modified: 2026-12-29
 human_modified: 2026-01-24
-ai_modified: 2026-12-29T05:26:30+00:00
+ai_modified: 2026-12-29T06:26:23+00:00
 last_deep_review: 2026-04-27T21:27:00+00:00
 draft: false
 social_eligible: false  # section index, not an article — off-voice for the social network
@@ -309,7 +309,7 @@ Each apex article synthesises existing [[topics|topics]] and [[concepts|concepts
 
 **Subtitle**: What cognitive limits reveal about the minds doing the mapping
 
-**Thesis**: The Map's hundred-plus cognitive voids form a structured taxonomy that reveals the architecture of the minds doing the mapping. Organised by type (architectural, adaptive, naturally occluded, deliberately occluded), by domain (perceptual, introspective, phenomenological, social, formal), and by failure signature, the voids converge on a single boundary—the interface where consciousness meets the physical world. The convergence is coherence, not confirmation: the catalogue's units of count were defined by the framework the convergence is taken to support, so part of the pattern may be a framework-generated sampling artefact. And bare dualism predicts nothing of the kind—the predictive work is done by the full tenet-package (dualism combined with minimal quantum interaction and a naturally occluded interface). The taxonomy thus fits the Map's package without lending dualism evidential weight; even the twenty-six voids indexed as framework-independent, the only candidates for a cumulative step, have that step suspended.
+**Thesis**: The Map's hundred-plus cognitive voids form a structured taxonomy that reveals the architecture of the minds doing the mapping. Organised by type (unexplored, unexplorable, occluded, naturally occluded), by domain (self-knowledge, phenomenological, access, interpersonal, formal), and by failure signature, the voids converge on a single boundary—the interface where consciousness meets the physical world. The convergence is coherence, not confirmation: the catalogue's units of count were defined by the framework the convergence is taken to support, so part of the pattern may be a framework-generated sampling artefact. And bare dualism predicts nothing of the kind—the predictive work is done by the full tenet-package (dualism combined with minimal quantum interaction and a naturally occluded interface). The taxonomy thus fits the Map's package without lending dualism evidential weight; even the twenty-six voids indexed as framework-independent, the only candidates for a cumulative step, have that step suspended.
 
 **Source articles**:
 - voids/voids
