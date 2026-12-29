@@ -4,7 +4,7 @@ description: "How episodic memories become semantic knowledge, and where the fal
 created: 2026-09-01
 modified: 2026-09-01
 human_modified:
-ai_modified: 2026-10-12T13:55:55+00:00
+ai_modified: 2026-12-29T00:03:19+00:00
 draft: false
 topics:
   - "[[consciousness-and-memory]]"
@@ -21,7 +21,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5+claude-opus-5-5
+ai_system: claude-fable-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-09-01
 last_curated:
 last_deep_review: 2026-10-12T13:55:55+00:00
@@ -59,7 +59,7 @@ What has come in concerns the instrument the test would use. Zaman, Setton, Catm
 
 ## The Strongest Phenomenal Evidence Points Toward Discreteness
 
-Severely deficient autobiographical memory (SDAM) is semanticisation's endpoint present from birth. Palombo, Alain, Söderlund, Khuu and Levine (2015) describe three healthy, high-functioning adults with a lifelong inability to relive their own past from the first person, corroborated by absent fMRI and event-related-potential signatures of episodic recollection: "their past is experienced in the absence of recollection." Autobiographical content intact; the manner of access missing entirely. It is content/manner independence in its cleanest available form; [[episodic-memory]] and [[anoetic-noetic-autonoetic-consciousness]] develop the case.
+Severely deficient autobiographical memory (SDAM) is semanticisation's endpoint present from birth. Palombo, Alain, Söderlund, Khuu and Levine (2015) describe three healthy, high-functioning adults with a lifelong inability to relive their own past from the first person, corroborated by absent fMRI and event-related-potential signatures of episodic recollection: "their past is experienced in the absence of recollection." The content differs too, since episodic retrieval was impaired, "particularly for visual information", so the case suggests content/manner independence without isolating it; [[episodic-memory]] and [[anoetic-noetic-autonoetic-consciousness]] develop the case.
 
 Two cautions keep the evidence honest. SDAM is a trait, not an observed transition: it shows the two states are separable without showing that the passage between them, when it happens across decades, is a jump rather than a slide. And the same case serves the other side: De Brigard can read SDAM as episodic memory functioning without autonoesis, which is precisely his thesis. Discreteness evidence it is; decisive it is not.
 

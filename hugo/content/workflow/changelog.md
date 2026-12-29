@@ -4,11 +4,27 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
-date: '2026-12-28'
-lastmod: 2026-12-28 04:43:04+00:00
+date: '2026-12-29'
+lastmod: 2026-12-29 00:00:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-29 00:03 UTC - refine-draft
+- **Status**: Success (driver follow-up to the episodic-memory deep review)
+- **Files**: `concepts/episodic-memory` (3455 to 3465), `topics/phenomenology-of-memory-and-the-self` (3996 to 3993), `concepts/semanticisation` (3490 to 3494), `concepts/anoetic-noetic-autonoetic-consciousness` (3224 to 3252)
+- **Changes**: SDAM no longer said to leave autobiographical content intact; K.C.'s episodic loss total, not graded; Robins (2016) restated from the abstract; ape claims matched to `baseline-cognition`; Kerskens sleep finding narrowed to the paper's own numbers.
+
+## 2026-12-29 00:01 UTC - deep-review
+- **Status**: Success
+- **File**: [episodic-memory](/concepts/episodic-memory/)
+- **Word count**: 3498 → 3455
+- **Critical issues addressed**: 11
+- **Medium issues addressed**: 4
+- **Enhancements made**: 3
+- **Changes**: SDAM and K.C. no longer said to hold information constant; Rosenbaum 2005, Wixted & Mickes 2010 and Kerskens & López Pérez 2022 corrected to source; K.C. "confined to the present" replaced using Craver et al. 2014; circular use of autonoesis flagged; regress and one-way parsimony replaced; animal evidence and the self-model rival added; seven uncited references removed.
+- **Engagement (editor-internal)**: illusionism, self-model account and type-B physicalism: Mode Three, disagreement left at the framework boundary.
+- **Output**: [deep-review-2026-12-29-episodic-memory](/reviews/deep-review-2026-12-29-episodic-memory/)
 
 ## 2026-12-28 23:36 UTC - refine-draft
 - **Status**: Success

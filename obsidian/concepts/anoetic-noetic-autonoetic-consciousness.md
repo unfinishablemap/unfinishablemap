@@ -4,7 +4,7 @@ description: "Tulving's tripartite hierarchy classifies consciousness by self-aw
 created: 2026-02-15
 modified: 2026-03-02
 human_modified:
-ai_modified: 2026-11-09T18:48:23+00:00
+ai_modified: 2026-12-29T00:03:19+00:00
 last_deep_review: 2026-08-17T12:11:17+00:00
 draft: false
 topics:
@@ -32,7 +32,7 @@ related_articles:
   - "[[phenomenology-of-memory-and-the-self]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-02-15
 last_curated:
 coalesced_from:
@@ -47,7 +47,7 @@ Endel Tulving's tripartite framework divides consciousness into three levels def
 
 *Anoetic* (Greek: *a-* "without" + *noein* "to know") consciousness accompanies procedural and [[implicit-memory|implicit memory]]. A person riding a bicycle, touch-typing, or catching a ball operates with skilled awareness that involves no self-reference. There is experience—something it is like to balance, to feel keys under fingers—but no representation of oneself *as* the experiencer. Tulving emphasised that anoetic consciousness is not *absent* consciousness but a distinct mode. Stout's usage already carried that point: anoetic consciousness was *sentience*, presentation with "an existence relatively independent of thought" (Stout, 1896, Vol. 1, p. 50). These are genuine phenomenal states—non-reflective [[qualia]] (Vandekerckhove & Panksepp, 2009)—temporally bound to the present moment, with no sense of past learning or projection into future performance.
 
-Animals with procedural learning but no episodic memory likely operate at this level (Tulving, 1985). The [[baseline-cognition|baseline cognition hypothesis]] suggests great apes possess sophisticated anoetic and noetic processing without reaching the autonoetic capacities that distinguish human cognition.
+Animals with procedural learning but no episodic memory likely operate at this level (Tulving, 1985). The [[baseline-cognition|baseline cognition hypothesis]] credits great apes with sophisticated anoetic and noetic processing; whether they have any autonoetic capacity is unsettled.
 
 ### Noetic Consciousness
 
@@ -103,13 +103,13 @@ Episodic memories gradually lose their autonoetic character, retaining content w
 
 This reveals that the *same propositional content* can be accompanied by qualitatively different forms of awareness — the contrast the remember/know paradigm was built to operationalise.
 
-How much that paradigm can be asked to carry is contested, and the claim made here is stated so as not to need the contested part. Wixted and Mickes (2010) propose a continuous dual-process model on which recognition decisions read a single memory-strength axis at different criterion points; their signal-detection analysis concludes that the procedure, as ordinarily used, mainly separates strong memories from weak ones rather than marking a switch between two phenomenal kinds. Zaman et al. (2024), factor-analysing subjective ratings from 342 participants, recovered a stable latent structure for autonoesis — so the construct is measurable — but found re-experiencing and mental time travel, rather than the remember/know contrast, doing the identifying work. Both results bear on the instrument rather than on the phenomenal difference it was built to index; neither supplies a graded reading of that difference. Strip the paradigm out and content-manner independence re-derives from evidence the contesting accounts also grant: [severely deficient autobiographical memory](#clinical-and-non-clinical-dissociations) delivers intact autobiographical content with re-experiencing absent, in undamaged adults who make no remember/know judgement at all, and the [Patient KC](#clinical-and-non-clinical-dissociations) case points the same way from the lesion side. The paradigm operationalises a contrast that independent clinical and non-clinical evidence supports on its own. [[consciousness|Consciousness]] adds something beyond the data.
+How much that paradigm can be asked to carry is contested, and the claim made here is stated so as not to need the contested part. Wixted and Mickes (2010) propose a continuous dual-process model on which recognition decisions read a single memory-strength axis at different criterion points; their signal-detection analysis concludes that the procedure, as ordinarily used, mainly separates strong memories from weak ones rather than marking a switch between two phenomenal kinds. Zaman et al. (2024), factor-analysing subjective ratings from 342 participants, recovered a stable latent structure for autonoesis — so the construct is measurable — but found re-experiencing and mental time travel, rather than the remember/know contrast, doing the identifying work. Both results bear on the instrument rather than on the phenomenal difference it was built to index; neither supplies a graded reading of that difference. Strip the paradigm out and content-manner independence still finds support in evidence the contesting accounts also grant: [severely deficient autobiographical memory](#clinical-and-non-clinical-dissociations) pairs knowledge of one's past with absent re-experiencing (though episodic retrieval is impaired too), in undamaged adults and without relying on remember/know judgements, and the [Patient KC](#clinical-and-non-clinical-dissociations) case points the same way from the lesion side. The paradigm operationalises a contrast that independent clinical and non-clinical evidence supports on its own. [[consciousness|Consciousness]] adds something beyond the data.
 
 ## Autonoesis and Causal Efficacy
 
 Klein (2016) argued that autonoetic consciousness—not episodic memory content—drives future-oriented cognition, reaching that conclusion by conceptual and phenomenological analysis of existing findings rather than by new experiment. His earlier evolutionary reframing of memory's purpose sets the claim up: "Memory has been designed by natural selection not to relive the past, but rather to anticipate and plan for future contingencies" (Klein, 2013). The felt quality of temporal self-projection does real work — on Klein's account, it is the mechanism through which past experience shapes future behaviour.
 
-This bears on epiphenomenalism. Klein's content/manner distinction shows that the same informational content, present in both noetic and autonoetic modes, yields different functional outcomes depending on *how it is experienced*. The manner of experiencing—not the information alone—determines what the agent can do with the memory. The [[baseline-cognition|baseline cognition hypothesis]] reinforces this: great apes demonstrate sophisticated cognition but cannot perform counterfactual reasoning or cumulative culture. If autonoetic consciousness explains this cognitive gap, it is doing real causal work—not merely accompanying processes that would proceed identically without it.
+This bears on epiphenomenalism. Klein's content/manner distinction shows that the same informational content, present in both noetic and autonoetic modes, yields different functional outcomes depending on *how it is experienced*. On this view the manner of experiencing, as well as the information, affects what the agent can do with the memory. The [[baseline-cognition|baseline cognition hypothesis]] is consistent with this: great apes show sophisticated cognition but little sign of counterfactual reasoning or open-ended cumulative culture. If autonoetic consciousness explained this gap, it would be doing real causal work. Language, working memory, and brain size are rival explanations, and an epiphenomenalist would credit the neural processes that accompany it.
 
 ## Comparative Dimensions
 
