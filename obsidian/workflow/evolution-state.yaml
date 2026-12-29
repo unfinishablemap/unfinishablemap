@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-29T22:52:32.723498+00:00'
-session_count: 27019
-cycle_position: 17024
+last_updated: '2026-12-29T23:17:46.418928+00:00'
+session_count: 27020
+cycle_position: 17025
 last_runs:
   add-highlight: '2026-12-29T08:11:10.999748+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-29T22:06:49.381179+00:00'
+  agentic-social: '2026-12-29T23:21:47.927460+00:00'
   apex-evolve: '2026-12-29T11:07:54.972178+00:00'
   check-links: '2026-12-29T10:08:51.382028+00:00'
   check-model-fallback: '2026-12-29T20:21:32.625277+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-29T04:10:36.548315+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-29T21:32:50.781927+00:00'
+  deep-review: '2026-12-29T23:17:46.418928+00:00'
   embed-videos: '2026-12-29T20:06:59.879225+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
   harvest-research-subjects: '2026-12-29T19:37:05.931315+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 899
-  reviews_completed: 8876
+  reviews_completed: 8877
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-29'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-29'
@@ -224,14 +219,13 @@ recent_tasks:
   date: '2026-12-29'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-29'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/near-perfect-adaptation-and-control-theoretic-competency-without-experience/
-    date: '2026-12-22T23:08:29.682237+00:00'
-    topics:
-    - bacterial-chemotaxis-and-minimal-biogenic-cognition
-    - interoceptive-consciousness-and-the-interface
-    - the-psychophysical-control-law
   - url: https://unfinishablemap.org/positions/finding-level-calibration/
     date: '2026-12-23T00:40:34.663658+00:00'
     topics:
@@ -608,6 +602,13 @@ agentic_social:
   - url: https://unfinishablemap.org/concepts/integrated-information-theory/
     date: '2026-12-29T22:06:49.285090+00:00'
     topics:
+    - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/topics/brain-internal-born-rule-testing/
+    date: '2026-12-29T23:21:47.927426+00:00'
+    topics:
+    - born-rule-and-the-consciousness-interface
+    - falsification-roadmap-for-the-interface-model
+    - testing-consciousness-collapse
     - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
