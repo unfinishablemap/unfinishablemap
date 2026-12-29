@@ -2,9 +2,9 @@
 title: "Quantum Measurement and Consciousness"
 description: "Under single-world collapse realism, the measurement problem and the hard problem are structurally parallel: both concern where first-person facts resist absorption into third-person descriptions. The Map reads them as two faces of the consciousness-physics interface."
 created: 2026-02-01
-modified: 2026-12-21
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-12-21T15:12:34+00:00
+ai_modified: 2026-12-29T14:06:46+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -44,7 +44,7 @@ related_articles:
   - "[[testing-consciousness-collapse]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-03-17
 last_curated:
 last_deep_review: 2026-07-12T15:00:19+00:00
@@ -65,7 +65,7 @@ Three aspects make this problematic. The mathematics is discontinuous: standard 
 
 J.S. Bell made this point sharply in "Against 'Measurement'" (1990): the concept smuggles the observer into the foundations of physics while pretending they are absent. Von Neumann (1932) showed mathematically that the formalism allows placing collapse anywhere along the measurement chain—from photon hitting detector to brain registering result. Nothing in the physics determines where. The movability of this "Heisenberg cut" reveals that "measurement" is not a physical category at all. The [[von-neumann-wigner-interpretation|von Neumann–Wigner interpretation]] drew the conclusion: if the cut can be moved all the way up the chain, consciousness is the only element that cannot itself be placed into quantum superposition—making it a candidate for terminating the chain.
 
-Wigner's friend thought experiment sharpens the point. If a physicist performs a measurement inside a sealed laboratory, does her consciousness collapse the wave function, or does the system remain in superposition until an outside observer looks? The fact that this question has no agreed answer—and that Frauchiger and Renner (2018) showed that universal quantum theory, consistent cross-agent reasoning and single outcomes cannot all hold, so any single-world view must restrict universality—indicates that "measurement" cannot be analysed apart from the observer's role, though their agents need only use quantum theory, not be conscious, so the result binds conscious-observer and rival readings alike.
+Wigner's friend thought experiment sharpens the point. If a physicist performs a measurement inside a sealed laboratory, does her consciousness collapse the wave function, or does the system remain in superposition until an outside observer looks? The fact that this question has no agreed answer—and that Frauchiger and Renner (2018) showed that universal quantum theory, consistent cross-agent reasoning and single outcomes cannot all hold, so a single-world view must either restrict universality, as collapse theories do, or give up cross-agent consistency, as QBism and relational quantum mechanics do—indicates that "measurement" cannot be analysed apart from the observer's role, though their agents need only use quantum theory, not be conscious, so the result binds conscious-observer and rival readings alike.
 
 ## The Structural Identity with the Hard Problem
 
@@ -83,7 +83,7 @@ This parallel is interpretation-relative, and the qualification matters. On [[co
 
 Which reading is correct is not settled by the experimental record. The interpretations that leave the dynamics alone—collapse-as-postulate, Bohmian mechanics, Everettian branching, and the epistemic readings—are empirically equivalent by construction: each was built to reproduce the predictions of standard quantum mechanics exactly, and no experiment performed to date discriminates among them. That cuts symmetrically, against the Map's reading as much as against its rivals: adopting single-world collapse realism is a choice made under underdetermination rather than a conclusion the evidence forces. Underdetermination is symmetric and by itself licenses neither side—it shows that no current experiment eliminates a programme, not that the surviving programmes stand on equal evidential footing (see [[duhem-quine-underdetermination-consciousness|the Map's treatment of underdetermination]]). The equivalence is not permanent in principle: objective-collapse models with modified dynamics do depart from unitary quantum mechanics, and the [[testing-consciousness-collapse|three-tier prediction hierarchy]] is where the tie might eventually break. Until those tests are available, what recommends collapse realism is the theoretical work it does—preserving indexical identity, keeping mental causation available, matching the first-person structure the hard problem already exhibits—which is a claim about programme-level fruitfulness rather than evidential support the rivals lack.
 
-The [[knowledge-argument|knowledge argument]] applies to both cases with minimal modification, again conditional on collapse realism. Mary knows all physical facts about colour vision but learns something new when she first sees red. A physicist who accepts that one outcome becomes actual knows the complete quantum state of a system but not which outcome will obtain *for this observer*. In both cases, the first-person fact is logically independent of the third-person description.
+The [[knowledge-argument|knowledge argument]] applies to both cases with minimal modification, again conditional on collapse realism. Mary knows all physical facts about colour vision but learns something new when she first sees red. A physicist who accepts that one outcome becomes actual knows the complete quantum state of a system but not which outcome will obtain *for this observer*. In both cases, the description available beforehand leaves something out. The match is partial: once an outcome is actual it is a public record, which another observer can report to the physicist, whereas no report gives Mary the experience.
 
 If the hard problem reveals something fundamental about the mind-body relation, the same structure in measurement—on collapse-realist assumptions—reveals something fundamental about the observer-physics relation. The measurement problem, so construed, stands to the hard problem as a specific instance of a general structural feature. The [[the-reverse-inference|reverse inference]] exploits this structural identity methodologically: if consciousness is the more secure datum, it should constrain our interpretation of measurement rather than the reverse.
 
@@ -123,7 +123,7 @@ This immediately raises a puzzle: what selected outcomes during the 13.8 billion
 
 ### Deny the Gap: Many-Worlds
 
-The [[concepts/many-worlds|Many-Worlds Interpretation]] denies that one outcome becomes actual—all outcomes occur in branching universes. The strongest version of this response develops *self-locating uncertainty* (Saunders 2010; Wallace 2012; Sebens and Carroll 2018): after branching but before observing the outcome, a branch-inhabitant does not know which branch they occupy, and the Born rule emerges as rational credence under that uncertainty. On this account, "why am I experiencing *this* branch?" receives the same treatment as "why this moment in time?"—indexical but not metaphysically puzzling. The question does not ask for a fact beyond the specification of which space-time region the subject occupies.
+The [[concepts/many-worlds|Many-Worlds Interpretation]] denies that one outcome becomes actual—all outcomes occur in branching universes. The strongest versions of this response differ on where probability enters. Sebens and Carroll (2018) use *self-locating uncertainty*: after branching but before observing the outcome, a branch-inhabitant does not know which branch they occupy, and the Born rule gives the rational credence under that uncertainty. Saunders (2010) puts the uncertainty before branching, by treating a person as part of one whole branch. Wallace (2012) instead derives the rule from constraints on rational preference. On the self-locating accounts, "why am I experiencing *this* branch?" receives the same treatment as "why this moment in time?"—indexical but not metaphysically puzzling. The question does not ask for a fact beyond the specification of which space-time region the subject occupies.
 
 The Map [[tenets#^no-many-worlds|rejects Many-Worlds]] while acknowledging that self-locating uncertainty is more developed than the bare indexical objection can defeat. Two concerns remain. First, the move converts an ontological question (which outcome is real?) into an epistemic one (which branch am I in?); the collapse realist reads the experience of a single outcome as actualisation, not credence, and treats this dissolution as changing the subject rather than answering it. Second, outcome-selecting [[mental-causation-and-downward-causation|mental causation]] is idle independently of whether probability is rescued: if every choice branches into all alternatives, preferring one cannot differentially bring it about, since each alternative is realised. See [[indexical-identity-quantum-measurement]] and [[qm-interpretations-beyond-many-worlds]] for extended engagement.
 

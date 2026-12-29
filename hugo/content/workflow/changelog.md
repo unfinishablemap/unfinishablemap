@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 14:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [quantum-measurement-and-consciousness](/topics/quantum-measurement-and-consciousness/), [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/)
+- Pessimistic-review 2026-12-29b priority findings 1 to 4: Frauchiger-Renner options, three Everettian accounts separated, limit of the Mary parallel stated, the Map's own primitive booked
+
 ## 2026-12-29 13:55 UTC - pessimistic-review
 - **Status**: Success (reports only)
 - **Content reviewed**: [quantum-measurement-and-consciousness](/topics/quantum-measurement-and-consciousness/), [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/)

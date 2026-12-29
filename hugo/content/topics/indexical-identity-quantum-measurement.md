@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-23
-ai_modified: 2026-11-18 22:35:25+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-29 14:06:46+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[haecceity]]'
@@ -14,14 +14,14 @@ concepts:
 - '[[quantum-probability-consciousness]]'
 - '[[indexical-knowledge-and-identity]]'
 created: 2026-01-23
-date: &id001 2026-11-18
+date: &id001 2026-12-29
 description: Why does *this* consciousness experience *this* outcome? The indexical
   gap connects quantum measurement directly to the hard problem of consciousness.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-12 17:12:22+00:00
-lastmod: 2026-11-18 22:35:25+00:00
+lastmod: 2026-12-29 14:06:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -149,7 +149,7 @@ These tenets suggest an account where consciousness doesn't cause collapse unive
 
 **Consciousness as outcome-selector, with the indexical fact riding on it**: Physical mechanisms (decoherence, spontaneous localization, or unknown processes) fix which outcomes are possible and supply baseline collapse wherever no mind is involved. At its own neural interface, consciousness biases which of the physically possible, already-decohered outcomes becomes actual—and that outcome is actual for everyone, not merely for this subject. The Born rule describes the unconditioned probabilities at the interface where consciousness meets quantum indeterminacy; what the indexical reading adds is that the one outcome selected is the outcome *this experiencing subject* lives through, not a second, subject-indexed probability measure.
 
-This differs from consciousness-collapse by not claiming consciousness triggers collapse in any global sense. Collapse happens physically. What consciousness contributes is a bias on which outcome becomes actual at its own interface—a selection that is thereby also indexical, making it the case that *this* subject experiences *this* outcome. Haecceity—the primitive thisness of individual consciousness—is irreducible.
+This differs from consciousness-collapse by not claiming consciousness triggers collapse in any global sense. Collapse happens physically. What consciousness contributes is a bias on which outcome becomes actual at its own interface—a selection that is thereby also indexical, making it the case that *this* subject experiences *this* outcome. Haecceity—the primitive thisness of individual consciousness—is irreducible. The account takes it as given. It does not say why this subject, rather than another, is here to select, so it owes the same explanation the sections above ask of its rivals, a debt [the One-World Wager](/apex/one-world-wager/) records.
 
 **Connecting to conservation laws**: If consciousness selects which already-possible outcome actualizes (rather than injecting energy), no energy conservation violation occurs. Consciousness doesn't add energy; it biases which of the energetically-equivalent possibilities becomes actual, and so which is experienced. This addresses the objection that mental causation violates physical conservation laws—a topic for separate treatment in [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction).
 
