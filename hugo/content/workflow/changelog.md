@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 15:41 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: binding and composition wing (6 pages, read against today's IIT rewrite)
+- **Summary**: Four priority recommendations: the composition convergence is not independent (McQueen and Tsuchiya build on Merricks and van Inwagen); two IIT misstatements on the same page; IIT's causal reply missing from two pages; the Map's two answers on whether reductions close gaps. Two uncovered subjects. No article or task changed.
+- **Output**: [optimistic-2026-12-29b-binding-and-composition-wing](/reviews/optimistic-2026-12-29b-binding-and-composition-wing/)
+
 ## 2026-12-29 15:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [philosophy-of-science-under-dualism](/concepts/philosophy-of-science-under-dualism/), [is-conscious-being-a-natural-kind](/concepts/is-conscious-being-a-natural-kind/)
