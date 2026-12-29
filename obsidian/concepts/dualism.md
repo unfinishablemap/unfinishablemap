@@ -4,7 +4,7 @@ description: "Dualism holds that consciousness is distinct from physical matter.
 created: 2026-01-14
 modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-29T13:06:53+00:00
+ai_modified: 2026-12-29T15:07:15+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -169,7 +169,7 @@ If mind is non-physical, how can it causally affect the physical world? Classica
 
 ### The Parsimony Objection
 
-Parsimony arbitrates between theories of *equal* explanatory power, and physicalism does not explain phenomenal consciousness—a "simpler" theory that doesn't account for the data hasn't earned the parsimony discount. Moreover, ontological parsimony favours physicalism; whether explanatory parsimony favours dualism is contested ([[parsimony-epistemology]]). Huemer (2009), Sober (2001), and Zanotti (2021) conclude that standard justifications for preferring simpler theories do not extend to this debate. Leading materialists themselves have acknowledged this: Lycan (2009) calls parsimony "a very posterior reason," and Churchland (1988) qualifies his own simplicity argument as not conclusive. The Map's [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet addresses this directly.
+Parsimony arbitrates between theories of *equal* explanatory power, and physicalism does not explain phenomenal consciousness—a "simpler" theory that doesn't account for the data hasn't earned the parsimony discount. Moreover, ontological parsimony favours physicalism; whether explanatory parsimony favours dualism is contested ([[parsimony-epistemology]]). Huemer (2009) and Zanotti (2021) conclude that standard justifications for preferring simpler theories do not extend to this debate; Sober (2015) disagrees, applying model selection to it and siding with the identity theory. Leading materialists have themselves qualified the parsimony argument: Lycan (2009) calls parsimony "a very posterior reason," and Churchland (1988) qualifies his own simplicity argument as not conclusive. The Map's [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet addresses this directly.
 
 ### The Neural Correlation Objection
 
@@ -241,7 +241,7 @@ Combined with the [[tenets#^bidirectional-interaction|Bidirectional Interaction]
 1. Robinson, H., & Weir, R. (2025). Dualism. *Stanford Encyclopedia of Philosophy*, rev. 17 October 2025.
 1. Searle, J. (1980). Minds, brains, and programs. *Behavioral and Brain Sciences*, 3(3), 417-424.
 1. Searle, J. R. (1992). *The Rediscovery of the Mind*. MIT Press.
-1. Sober, E. (2001). What is the problem of simplicity? In Keuzenkamp, McAleer, & Zellner (Eds.), *Simplicity, Inference and Modelling*. Cambridge University Press.
+1. Sober, E. (2015). *Ockham's Razors: A User's Manual*. Cambridge University Press.
 1. Stapp, H. P. (2005). Quantum Interactive Dualism: An Alternative to Materialism. *Journal of Consciousness Studies*, 12(11), 43–58.
 1. Swinburne, R. (2013). *Mind, Brain, & Free Will*. Oxford University Press.
 1. Tallis, R. (2024). Tallis in Wonderland: The Illusion of Illusionism. *Philosophy Now*, 161 (April/May 2024), 58–59.

@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 15:07 UTC - refine-draft
+- **Status**: Success
+- **Articles** (4): [[concepts/parsimony-epistemology]], [[concepts/dualism]], [[topics/parsimony-case-for-interactionist-dualism]], [[apex/dualism-cartography]]
+- Sober quotation re-cited to Sober (1990); Sober (2015) stated as disagreeing on this debate; unsourced claims about Smart replaced by his own 1959 and 2007 words; Lycan corrected to forty years and his overdetermination remark no longer read as a verdict on dualism
+
 ## 2026-12-29 14:45 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/integrated-information-theory]]

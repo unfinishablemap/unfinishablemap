@@ -2,9 +2,9 @@
 title: "Parsimony Epistemology"
 description: "Why Occam's Razor lacks epistemic warrant in the consciousness debate—human+AI analysis of when simplicity guides truth, its formal failure conditions, hostile witnesses from the materialist camp, and why all three preconditions collapse in the mind-body problem."
 created: 2026-03-18
-modified: 2026-12-24
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-12-28T19:30:10+00:00
+ai_modified: 2026-12-29T15:07:15+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -71,7 +71,7 @@ Michael Huemer (2009) surveyed four contemporary justifications for preferring s
 3. **Prior probability**: simpler theories deserve higher priors — but prior assignment in metaphysics is arbitrary, with no neutral way to weigh "one substance" against "two" without begging the question.
 4. **Pragmatic**: simpler theories are easier to work with — which justifies methodological preference, not truth-tracking.
 
-Huemer's conclusion: "none of the accounts of the virtue of parsimony extends naturally" to philosophical cases like physicalism versus dualism. Elliott Sober (2001) converges from a different direction, arguing that parsimony's legitimacy depends on "subject matter specific (and a posteriori) considerations" rather than any domain-general principle.
+Huemer's conclusion: "none of the accounts of the virtue of parsimony extends naturally" to philosophical cases like physicalism versus dualism. Elliott Sober (1990) converges from a different direction, arguing that parsimony's legitimacy depends on "subject matter specific (and a posteriori) considerations" rather than any domain-general principle.
 
 ## Domain Sensitivity
 
@@ -117,11 +117,11 @@ The most revealing evidence that the preconditions fail comes from philosophers 
 
 ### Smart's Abandoned Defence
 
-J. J. C. Smart's 1959 "Sensations and Brain Processes" was the most influential deployment of Occam's Razor in the mind-body debate. His appeal to the razor drew sustained criticism, and he never mounted an adequate defence — a silence from the philosopher who made the argument famous that signals structural weakness.
+J. J. C. Smart's 1959 "Sensations and Brain Processes" was the most influential deployment of Occam's Razor in the mind-body debate. He stated the razor's precondition himself: parsimony decides the matter "if the brain process theory and dualism are equally consistent with the facts." His later *Stanford Encyclopedia* entry says that, given David Lewis's causal-role argument and Robert Kirk's case against zombies, "there is no need for explicit use of Ockham's Razor as in Smart (1959)" (Smart 2007). The philosopher who made the argument famous came to treat it as dispensable, without saying it had failed.
 
 ### Lycan's Concession
 
-William Lycan (2009), a committed materialist of over forty years, reviewed the standard objections to dualism — interaction, neural dependence, parsimony — and concluded none is "very convincing." On parsimony, he grants there is "no evidence against" the view that physical events are overdetermined by physical and nonphysical causes — "it only offends parsimony." He calls parsimony "a very posterior reason" that should only break ties when all else is equal. A long-standing materialist admitting that the *only* thing dualism offends is "a very posterior reason" has conceded that the reason is insufficient.
+William Lycan (2009), a materialist about the mind for forty years, reviewed the standard objections to dualism — interaction, neural dependence, parsimony — and concluded none is "very convincing." On parsimony, he grants there is "no evidence against" the view that physical events are overdetermined by physical and nonphysical causes — "it only offends parsimony." He calls parsimony "a very posterior reason" that should only break ties when all else is equal. A long-standing materialist who ranks parsimony that low has conceded that it is insufficient alone, though Lycan still rejects dualism.
 
 ### Churchland's Qualification
 
@@ -159,7 +159,7 @@ Specific conditions under which the position would weaken or collapse:
 
 - **If differential predictions emerged.** Distinct testable predictions — about the quantum measurement chain, or specific neural correlates present under one view but absent under the other — would give Huemer's curve-fitting and likelihoodist accounts genuine purchase here.
 
-- **If the hostile witnesses reversed their concessions.** If Lycan repudiated his "very posterior reason" admission, if Sober's domain-sensitivity argument were answered, or if Smart's argument received an adequate defence, the inductive weight of the hostile-witness evidence would dissolve.
+- **If the hostile witnesses reversed their concessions.** If Lycan's "very posterior reason" admission, Churchland's qualification or Smart's later view proved to be misread here, the inductive weight of the hostile-witness evidence would dissolve.
 
 - **If mathematical-structural parsimony carried demonstrable metaphysical weight.** A successful Deutsch-Tegmark argument that elegant fundamental formalism tracks metaphysical truth, and excludes consciousness as fundamental, would revise Precondition 3.
 
@@ -203,9 +203,10 @@ When the preconditions for applying a principle are unmet, invoking it is a cate
 13. Masi, M. (2023). When Occam's Razor Cuts Too Deep. *PhilArchive*.
 14. Morgan, C. L. (1894). *An Introduction to Comparative Psychology*. Walter Scott.
 15. Smart, J. J. C. (1959). Sensations and Brain Processes. *Philosophical Review*, 68(2), 141-156.
-16. Sober, E. (2001). What Is the Problem of Simplicity? In A. Zellner, H. Keuzenkamp, & M. McAleer (Eds.), *Simplicity, Inference and Modelling*. Cambridge University Press.
-17. Sober, E. (2015). *Ockham's Razors: A User's Manual*. Cambridge University Press. doi:10.1017/CBO9781107705937
-18. Swinburne, R. (1986). *The Evolution of the Soul*. Clarendon Press.
-19. Oizumi, M., Albantakis, L., & Tononi, G. (2014). From the Phenomenology to the Mechanisms of Consciousness: Integrated Information Theory 3.0. *PLoS Computational Biology*, 10(5), e1003588.
-20. Tononi, G. (2004). An Information Integration Theory of Consciousness. *BMC Neuroscience*, 5(42).
-21. Zanotti, G. (2021). Physicalism and the Burden of Parsimony. *Synthese*, 199, 11109-11132.
+16. Smart, J. J. C. (2007). The Mind/Brain Identity Theory. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/mind-identity/
+17. Sober, E. (1990). Explanation in Biology: Let's Razor Ockham's Razor. *Royal Institute of Philosophy Supplement*, 27, 73-93. doi:10.1017/S1358246100005051
+18. Sober, E. (2015). *Ockham's Razors: A User's Manual*. Cambridge University Press. doi:10.1017/CBO9781107705937
+19. Swinburne, R. (1986). *The Evolution of the Soul*. Clarendon Press.
+20. Oizumi, M., Albantakis, L., & Tononi, G. (2014). From the Phenomenology to the Mechanisms of Consciousness: Integrated Information Theory 3.0. *PLoS Computational Biology*, 10(5), e1003588.
+21. Tononi, G. (2004). An Information Integration Theory of Consciousness. *BMC Neuroscience*, 5(42).
+22. Zanotti, G. (2021). Physicalism and the Burden of Parsimony. *Synthese*, 199, 11109-11132.

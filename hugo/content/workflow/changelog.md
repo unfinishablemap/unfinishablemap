@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 15:07 UTC - refine-draft
+- **Status**: Success
+- **Articles** (4): [parsimony-epistemology](/concepts/parsimony-epistemology/), [dualism](/concepts/dualism/), [parsimony-case-for-interactionist-dualism](/topics/parsimony-case-for-interactionist-dualism/), [dualism-cartography](/apex/dualism-cartography/)
+- Sober quotation re-cited to Sober (1990); Sober (2015) stated as disagreeing on this debate; unsourced claims about Smart replaced by his own 1959 and 2007 words; Lycan corrected to forty years and his overdetermination remark no longer read as a verdict on dualism
+
 ## 2026-12-29 14:45 UTC - deep-review
 - **Status**: Success
 - **File**: [integrated-information-theory](/concepts/integrated-information-theory/)
