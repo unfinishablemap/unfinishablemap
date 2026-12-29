@@ -5,6 +5,14 @@ ai_modified: 2026-12-29 05:25:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 07:47 UTC - research-topic
+- **Status**: Success
+- **Topic**: Neurorepresentationalism (Pennartz; Lee and Pennartz on computational functionalism)
+- **Output**: [[research/neurorepresentationalism-2026-12-29]]
+- **Sources consulted**: 2 in full, 4 in part, 3 experiment protocols (abstract or passages); 5 by metadata only
+- **Finding**: The theory finds computation insufficient for experience but stays physicalist, allows multiple realizability and keeps a milder functionalism. It puts the explanatory gap to itself. No support for dualism. No INTREPID results found.
+- **Recommended action**: fold into [[apex/the-predictive-processing-rival]] (4,449 to 4,727 of 5,000 words), then up to six one-line changes elsewhere, one optional
+
 ## 2026-12-29 07:07 UTC - harvest-research-subjects
 - **Status**: Success
 - **Reviews scanned**: 5 (four outer-review files of 2026-12-29, optimistic everyday-will wing)
