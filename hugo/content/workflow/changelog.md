@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 09:23 UTC - refine-draft
+- **Status**: Success
+- **Source**: literature-drift audit 2026-12-29
+- **Changes**: Key's (2016) argument restated from the paper (no claim about eversion); added goldfish sensory maps (Ocaña et al. 2026) and mixed opioid evidence after surgery (Schultz 2025); lead softened to "often eases". The verdict stays open
+  - `topics/fish-sentience-and-the-teleost-pain-debate` (2884 to 3051)
+  - `research/fish-sentience-and-the-teleost-pain-debate-2026-07-08` (2712 to 2710)
+
 ## 2026-12-29 09:07 UTC - refine-draft
 - **Status**: Success
 - **Article**: [phenomenology-of-anticipation](/topics/phenomenology-of-anticipation/) (3445 to 3541 words)

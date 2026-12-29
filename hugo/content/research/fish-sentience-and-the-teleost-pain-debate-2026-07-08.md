@@ -1,11 +1,11 @@
 ---
 ai_contribution: 100
-ai_system: claude-opus-4-8
+ai_system: claude-opus-4-8+claude-opus-5-6
 concepts: []
 created: 2026-07-08
-date: '2026-07-08'
+date: '2026-12-29'
 draft: false
-lastmod: 2026-07-08 00:00:00+00:00
+lastmod: 2026-12-29 00:00:00+00:00
 related_articles: []
 title: Research Notes - Fish Sentience and the Teleost Pain Debate
 ---
@@ -93,7 +93,7 @@ No article names Key, Rose, Braithwaite, or the teleost pallium/neocortex-homolo
 ### Skeptical / cortical-necessity (Rose, Key)
 - **Proponents**: James D. Rose, Brian Key.
 - **Core claim**: Conscious/felt pain requires specific cortical (neocortex-like) architecture; fish lack it; therefore fish nociception is unfelt. "Structure determines function" (Key); comparative neuroanatomy shows fish absence of the relevant cortex (Rose).
-- **Key arguments**: human pain experience localises to specific cortical networks; the fish telencephalon is non-laminated and everted, with no neocortical homologue; behavioural markers are underdetermined between felt pain and nonconscious nociceptive control.
+- **Key arguments**: human pain experience localises to specific cortical networks; the fish telencephalon is non-laminated and only diffusely interconnected; behavioural markers are underdetermined between felt pain and nonconscious nociceptive control.
 - **Relation to site tenets**: **Directly contests Tenet 1.** The argument's entire force rests on identifying felt pain with a physical architecture — the reductive identity the Map denies. The Map's counter: if consciousness is not constituted by neural structure, the *absence* of a structure that in mammals correlates with pain does not entail the absence of the feeling; the interface could couple to fish nervous systems on a different architectural plan. This does not prove fish feel pain — it removes the skeptics' *entailment* and returns the question to open, marker-based (and Map-wise, interface-based) evidence.
 
 ### Precautionary / welfare-decision reading (Birch; New York Declaration lineage)
