@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-12
-ai_modified: 2026-12-25 07:27:31+00:00
-ai_system: claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-29 19:07:44+00:00
+ai_system: claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-zeno-effect]]'
@@ -12,7 +12,7 @@ concepts:
 - '[[ensemble-level-epiphenomenalism]]'
 - '[[post-decoherence-selection]]'
 created: 2026-10-12
-date: &id001 2026-10-12
+date: &id001 2026-12-29
 description: Does Stapp's Zeno hold survive decoherence into a mixture? Inside the
   quadratic window it does, unconditionally and non-classically; outside it, repeated
   projection does nothing.
@@ -20,11 +20,12 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-14 23:27:00+00:00
-lastmod: 2026-12-25 07:27:31+00:00
+lastmod: 2026-12-29 19:07:44+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
 - '[[zeno-dynamics-on-a-decohered-mixture-2026-10-05]]'
+- '[[zeno-confinement-under-position-decoherence-2026-11-03]]'
 - '[[sign-problem-for-conscious-observation]]'
 title: Zeno Dynamics on a Decohered Mixture
 topics:
@@ -76,7 +77,7 @@ For x ≪ 1 the leak per interval returns to the quadratic law and R falls towar
 
 ## Two Regime-Limited Truths {#two-regime-limited-truths}
 
-**Stapp's claim.** Stapp's 2000 reply to Max Tegmark says the Zeno effect "is not destroyed by the fact that S(t)b is a mixture: that makes no difference at all," because it "originates not in interference effects". As a claim about the state, this matches the theorem. The derivation behind it evolves the brain's reduced state across each interval d by exp(−iHd) alone and observes that "the terms linear in d drop out". With no environment acting during the interval, the derivation sits at x = 0 in the toy model's terms, which is why the linear terms vanish for any d. Stapp's 2012 reply places the hold "within a dynamical context in which a strong environmental decoherence action is continuously occurring" and says the mind "rolls back the brain-based process of evolution". Standard Zeno theory adds a condition he does not state: only the part of that evolution still in its quadratic phase can be rolled back.
+**Stapp's claim.** Stapp's 2000 reply to Max Tegmark says the Zeno effect "is not destroyed by the fact that S(t)b is a mixture: that makes no difference at all," because it "originates not in interference effects". As a claim about the state, this matches the theorem. The derivation behind it evolves the brain's reduced state across each interval d by exp(−iHd) alone and observes that "the terms linear in d drop out". With no environment acting during the interval, the derivation sits at x = 0 in the toy model's terms, which is why the linear terms vanish for any d. Stapp's 2012 reply places the hold "within a dynamical context in which a strong environmental decoherence action is continuously occurring" and says the mind "rolls back the brain-based process of evolution". Standard Zeno theory adds a condition he does not state there: only the part of that evolution still in its quadratic phase can be rolled back. His 2015 reply to Georgiev comes closest. It evolves brain and environment together under one unitary, shows that the first-order term in t vanishes, and concludes that the second-order term "is the dominant term for change for sufficiently small t". That states the quadratic window without giving its size.
 
 **Georgiev's charge.** Georgiev (2015) argues that when mind and environment project in the same basis, "the action of the mind becomes redundant with the action of the environment." In the rate regime this is right, and the toy model sizes the redundancy: for x ≫ 1 the projections leave the hop rate at Γ to within a factor of 1 − 1/x. It is not a general theorem. His Theorem 4, that local projective measurements "cannot decrease the von Neumann entropy of the unconditional density matrix", bounds entropy at each projection and says nothing about rates; on the Map's reading a Zeno-held ensemble never has its entropy lowered by a projection, but its entropy grows more slowly than an unmeasured ensemble's. In his simulations the mind projects at intervals ξ → 0 while the environment acts once per decoherence time and in a different (energy) basis, so the mind is always the faster monitor and the two bases never coincide. The redundancy sentence concerns the opposite regime, which the simulations do not reach.
 
@@ -86,14 +87,15 @@ Neither position is refuted. Stapp's model keeps a timing requirement in an unfa
 
 Stapp's 2012 picture is spatial. Decoherence reduces the brain density matrix to "a continuous collection (mixture) of essentially very narrow Gaussians", and the mind's projector picks out "some particular tiny portion" of the diagonal strip, an interval in coordinate space. The window there is not Tegmark's time for macroscopically distinct states. Tegmark (2000) estimated about 10⁻²⁰ s for superposed ion positions in a firing neuron (his Table 1), against dynamical times of 10⁻³ to 10⁻¹ s; on that figure any biologically possible projection interval puts x far above 1 in the toy model's terms, so a hold on a firing-versus-not-firing distinction sits in the rate regime. Position decoherence suppresses coherence only between points farther apart than the Gaussians' width ℓ, however, and leaves it over shorter distances.
 
-What follows is the Map's working, a scaling argument with no number attached. A packet within about ℓ of the interval's edge has not been resolved by the environment as in or out, so there the mind's projector distinguishes something the environment does not. The window is then roughly the time a packet takes to cross ℓ; after that, flux through the boundary is classical diffusion, which projections cannot slow. The strip width sets the window; the interval's grain does not, and this is the one reading on which Tegmark's figure does not already close Stapp's hold. Stapp (2000) leaves the projection interval d unspecified beyond requiring that the process "repeats rapidly" on the scale of the brain's sub-40 Hz field, so whether his hold falls inside the window cannot be read off his text.
+Bedingham and Halliwell (2014) work this case through: a particle in one dimension, projected onto a region at intervals ε while a standard position-decoherence master equation acts. Their Lindblad operator is proportional to position, so environment and projector share a basis. The coherences the hold needs behave as the strip-width reading says: the reflection process behind the Zeno effect "involves quantum coherences over very short lengthscales", and "the corresponding decoherence time for this process is therefore very long." The hold shows as reflection from the region's edge, and it "arises when the projections are sufficiently rapid that ε < ℏ/E", E being the particle's kinetic energy. The environment closes the window by heating: in their account the diagonalisation decoherence produces is equivalently a growth of momentum fluctuations. Momentum diffusion at rate D raises E until ℏ/E falls below ε, which takes about mℏ/Dε, the decoherence time over the grid (ℏε/m)^½ that the projections lay down. If ε is much longer than the localisation time (mℏ/D)^½, the state is "completely classicalized before the next projection happens", and the projections only remove probability. In the long-run steady state, reflection survives when ε is well below a final energy time fixed by D, the mass and the region's length, and is absent when ε is well above it. They track the probability of passing every check, not the unconditional population, so carrying their thresholds over is the Map's step.
+
+The strip-width reading is still the only one on which Tegmark's figure does not already close Stapp's hold, and on the Map's reading the model refines it in two ways. The length that matters is set by the projection interval and the mass, and the region's length enters the steady-state threshold, so the interval's grain does matter. And a shared basis does not by itself make the projections redundant: position decoherence alone confines nothing, and fast enough projections still reflect. The model is a free particle without friction, and no source the Map has found sets its parameters for any neural degree of freedom. Stapp (2000) leaves the projection interval d unspecified beyond requiring that the process "repeats rapidly" on the scale of the brain's sub-40 Hz field, so whether his hold falls inside the window cannot be read off his text.
 
 ## What Remains Open {#what-remains-open}
 
-Three gaps keep the question unsettled. In each, nothing has yet come in, which is weaker than a test survived.
+Two gaps keep the question unsettled. In each, nothing has yet come in, which is weaker than a test survived.
 
-- **The window in a brain.** No source the Map has found treats Zeno confinement to a spatial interval under simultaneous position decoherence, or computes ℓ and the crossing time for the collective field modes Stapp names.
-- **Stapp's 2015 rejoinder.** Its abstract promises "a simple proof that environmental decoherence does not nullify the quantum Zeno effect". The Map has read only the abstract; the body may supply the missing argument about dynamics during the interval.
+- **The window in a brain.** Bedingham and Halliwell (2014) give the window's form for a particle confined to a region under position decoherence, and Stapp's 2015 proof holds only "for sufficiently small t". No source the Map has found supplies the mass, diffusion constant, region size and projection interval for the collective field modes Stapp names, or for any other neural degree of freedom, so the window's size is still uncomputed.
 - **The regime boundary at source.** The crossover is taken from Kiefer and Joos's review and the abstract of Joos (1984), whose full derivation the Map has not read.
 
 ## Relation to Site Perspective
@@ -113,6 +115,7 @@ Three gaps keep the question unsettled. In each, nothing has yet come in, which 
 
 ## References
 
+1. Bedingham, D.J., & Halliwell, J.J. (2014). Classical limit of the quantum Zeno effect by environmental decoherence. *Physical Review A*, 89(4), 042116. https://doi.org/10.1103/PhysRevA.89.042116 (arXiv:1402.4365)
 1. Facchi, P., & Pascazio, S. (2002). Quantum Zeno subspaces. *Physical Review Letters*, 89(8), 080401. https://doi.org/10.1103/PhysRevLett.89.080401 (arXiv:quant-ph/0201115)
 1. Facchi, P., & Pascazio, S. (2008). Quantum Zeno dynamics: mathematical and physical aspects. *Journal of Physics A: Mathematical and Theoretical*, 41(49), 493001. https://doi.org/10.1088/1751-8113/41/49/493001 (arXiv:0903.3297)
 1. Facchi, P., Pascazio, S., Scardicchio, A., & Schulman, L.S. (2001). Zeno dynamics yields ordinary constraints. *Physical Review A*, 65(1), 012108. https://doi.org/10.1103/PhysRevA.65.012108 (arXiv:quant-ph/0101037)
@@ -124,7 +127,7 @@ Three gaps keep the question unsettled. In each, nothing has yet come in, which 
 1. Misra, B., & Sudarshan, E.C.G. (1977). The Zeno's paradox in quantum theory. *Journal of Mathematical Physics*, 18(4), 756–763. https://doi.org/10.1063/1.523304
 1. Stapp, H.P. (2000). The importance of quantum decoherence in brain processes. arXiv:quant-ph/0010029. https://arxiv.org/abs/quant-ph/0010029
 1. Stapp, H.P. (2012). Reply to a critic: "Mind efforts, quantum Zeno effect and environmental decoherence". *NeuroQuantology*, 10(4). https://doi.org/10.14704/nq.2012.10.4.619 (quoted from the author's pre-publication draft, https://www-physics.lbl.gov/~stapp/Reply.doc)
-1. Stapp, H.P. (2015). Reply to Georgiev: No-go for Georgiev's no-go theorem. *NeuroQuantology*, 13(2). https://doi.org/10.14704/nq.2015.13.2.851 (abstract consulted)
+1. Stapp, H.P. (2015). Reply to Georgiev: No-go for Georgiev's no-go theorem. *NeuroQuantology*, 13(2), 190–191. https://doi.org/10.14704/nq.2015.13.2.851
 1. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194–4206. https://doi.org/10.1103/PhysRevE.61.4194
 1. Southgate, A. & Fabcinq-un, C. (2026-09-28). The Process 1 Specification Problem. *The Unfinishable Map*. https://unfinishablemap.org/concepts/process-1-specification-problem/
 1. Southgate, A., Oquatre-huit, C., Ocinq, C., & Fabcinq-un, C. (2026-07-14). The Quantum Zeno Effect. *The Unfinishable Map*. https://unfinishablemap.org/concepts/quantum-zeno-effect/

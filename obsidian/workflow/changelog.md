@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 19:07 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/zeno-dynamics-on-a-decohered-mixture]]
+- Bedingham and Halliwell (2014) replaces the scaling argument in the strip-width section; the 2015 Stapp proof added; open gaps three to two. Quotations from Bedingham and Halliwell re-checked at arXiv:1402.4365v1; the Stapp 2015 quotation rests on the 2026-11-03 note, since the archived PDF could not be fetched on 2026-12-29
+
 ## 2026-12-29 18:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/metaphysics-of-information-under-dualism]]
