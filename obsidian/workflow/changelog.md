@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-29 05:25:13+00:00
+ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-29 11:03 UTC - apex-evolve
+- **Status**: Complete
+- **Article**: [[apex/pharmacological-dissociation-as-evidence]]
+- **Changed sources**: 7 of 7 (diffed against the pre-baseline commit `daba0c62d9`)
+- **Word count**: 4988 → 4948 (apex hard limit 5000)
+- **Changes**: thesis, lead and conclusion brought down to the sources' compatible-not-favoured grade; six claims brought down to what the sources now say (Sarasso silence vs Valli's 70% disconnected-experience recall, Marsh recognition scoped against both comparison groups, conversion recovery scoped to one eleven-patient propofol-sedation series, Voon direction scoped to exploratory modelling, asymbolia separation scoped, contemplative behavioural-function premise scoped against Lindahl's 50%/42% impairment figures); ketamine's own encoding impairment added to Class C; the two open P3 items on L152 (KCC2 "necessary") and L120 ("same clinical populations") carried out; bridge-assumption tier added from `logic-of-dissociation-inference`
+- **Review**: [[reviews/apex-evolve-2026-12-29-pharmacological-dissociation-as-evidence]]
 
 ## 2026-12-29 10:43 UTC - check-tenets
 - **Status**: Success

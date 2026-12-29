@@ -1,7 +1,7 @@
 ---
 ai_contribution: 40
 ai_generated_date: null
-ai_modified: 2026-12-29 06:26:23+00:00
+ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: Andy Southgate
 concepts: []
@@ -13,7 +13,7 @@ draft: false
 human_modified: 2026-01-24
 last_curated: null
 last_deep_review: 2026-04-27 21:27:00+00:00
-lastmod: 2026-12-29 06:26:23+00:00
+lastmod: 2026-12-29 11:03:22+00:00
 modified: *id001
 related_articles:
 - '[[apex]]'
@@ -580,9 +580,9 @@ Each apex article synthesises existing [topics](/topics/) and [concepts](/concep
 
 **Slug**: `pharmacological-dissociation-as-evidence`
 
-**Subtitle**: How same-target, different-target, and same-behaviour drug contrasts furnish a Map-distinctive evidence pattern for structured interface architecture
+**Subtitle**: How same-target, different-target, and same-behaviour drug contrasts furnish a Map-distinctive evidence pattern for separable consciousness-related components
 
-**Thesis**: Pharmacological dissociation furnishes evidence for a structured, multi-channel consciousness-brain interface in three distinguishable classes — same target / opposite outcome, different targets / convergent outcome, same behavioural depth / different mechanism / different phenomenology — each of which constrains the simplest identity reading rather than establishing the Map's interactionist version, with cumulative force coming from convergence across pharmacology, neurology, clinical dissociation, and contemplative practice.
+**Thesis**: Pharmacological dissociation shows that components of consciousness-related function fail separately, in three distinguishable classes — same target / opposite outcome, different targets / convergent outcome, same behavioural depth / different mechanism / different phenomenology — each of which constrains the simplest identity reading while leaving the Map's interface reading of the separability compatible rather than favoured, since the parallel literatures it converges with are all read through one framework.
 
 **Source articles**:
 - topics/anaesthesia-and-the-consciousness-interface
