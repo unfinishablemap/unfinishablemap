@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 22:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [the-convergence-argument-for-dualism](/topics/the-convergence-argument-for-dualism/)
+- The comparison with physicalism is no longer awarded to dualism: physicalism is given its own convergence case, the parsimony paragraph states the fifth tenet symmetrically, and the single-explanation claim is shared by both sides. Independence of the unity prong left to the [P-D1](/positions/arguments-for-dualism/#p-d1) task
+
 ## 2026-12-29 22:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [philosophical-zombies](/concepts/philosophical-zombies/), [swampman](/concepts/swampman/)

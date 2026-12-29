@@ -1,10 +1,10 @@
 ---
 title: "The Convergence Argument for Dualism"
-description: "Arguments converge on dualism from different starting points—a pattern that itself argues for dualism, though Bayesian cluster analysis shows they are not all independent."
+description: "Arguments from different starting points converge on the irreducibility of consciousness. Cluster analysis shows they are not all independent, and physicalism has a convergence case too."
 created: 2026-02-18
-modified: 2026-11-18
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-12-22T16:26:03+00:00
+ai_modified: 2026-12-29T22:51:44+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -39,7 +39,7 @@ related_articles:
   - "[[apex/taxonomy-of-voids]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-18
 last_curated:
 last_deep_review: 2026-07-17T21:41:12+00:00
@@ -92,7 +92,7 @@ Its variants fare differently against the cluster analysis. Loar's (1990) *recog
 
 This bears directly on Cluster 3, whose purchase depends on whether unity and intentionality reduce to reports-about-phenomenal-contents; the binding-problem prong, establishable from third-person psychophysics, resists that reduction. The recognitional variant has little to say about a third-person explanandum, while the quotational variant retains some traction. So the strategy's failure against the convergence pattern is *contested rather than established* — Chalmers's master argument (no physical account of phenomenal concepts can itself leave the phenomenal facts conceivably fixed) and the strategy's defenders both hold live positions, and the assessment belongs to the *open posterior balance* between dualism and physicalism, not the converged-upon conclusion. A second burden remains on every variant: explaining why these illusions are so robust across traditions, methods, and frameworks. Here the strategy has a ready answer — beings with phenomenal-concept-forming architectures will report the same illusions whatever their culture — so the cross-cultural recurrence (addressed below) is consistent with it and does not decide against it.
 
-Dualism, by contrast, provides a single explanation: consciousness genuinely has features physical description cannot capture. The arguments converge because they track the same underlying reality from different directions.
+Irreducibility offers a single explanation too: the arguments track one feature that physical description leaves out.
 
 ## The Common-Cause Objection
 
@@ -166,7 +166,7 @@ The disanalogy is genuine but not unlimited: [[type-specificity|type-specific]] 
 
 **Assessing independence is difficult.** As the Bayesian section details, the arguments cluster around shared assumptions that reduce effective independence. Cumulative force is real but more modest than a naive count would suggest.
 
-**Convergence is comparative, not absolute.** The argument shows dualism explains the pattern of philosophical evidence better than physicalism *given our current understanding*, not that dualism is certainly true. A future conceptual revolution genuinely dissolving the hard problem rather than denying it could change the picture.
+**Convergence is comparative, not absolute.** Physicalism has its own convergence: experience varies with lesion and anaesthesia, the causal argument runs from physical completeness, and past reductions succeeded. Those lines share premises too, and dualists expect the dependence. The Map judges irreducibility the better reading *given our current understanding*; the comparison is contested. A future conceptual revolution genuinely dissolving the hard problem rather than denying it could change the picture.
 
 **The empirical landscape constrains both sides symmetrically.** The Cogitate Consortium's pre-registered adversarial test (2025, *Nature*; n=256) confirmed neither Global Neuronal Workspace Theory nor Integrated Information Theory, and both leading physicalist theories took empirical damage. By the [[project/evidential-status-discipline|constrain-vs-establish discipline]] this neither confirms dualism nor is the "physicalism predicts the gaps will close" vindication: a result striking against specific physicalist mechanisms does not establish a non-physical one, and the philosophical convergence this article tracks is untouched by setbacks for particular neural theories.
 
@@ -174,7 +174,7 @@ The disanalogy is genuine but not unlimited: [[type-specificity|type-specific]] 
 
 The convergence argument supports the [[tenets#^dualism|Dualism tenet]] at a meta-level: rather than adding another first-order argument to the catalogue, it explains why the accumulation of arguments matters epistemologically. The Map holds that consciousness is not reducible to physical processes — and the convergence of partly independent routes to it is part of why.
 
-The [[tenets#^occams-limits|Occam's Razor Has Limits tenet]] is directly relevant. Physicalism's appeal rests partly on parsimony — one kind of stuff is simpler than two — but parsimony is a tiebreaker between theories of equal explanatory power. When multiple substantially independent lines of evidence favor dualism, physicalism's parsimony advantage is outweighed by its explanatory disadvantage. Dualism offers a unified explanation for the convergence pattern; physicalism must provide either a single counter-explanation (such as the phenomenal concept strategy, which faces its own difficulties) or separate responses to each independent cluster.
+The [[tenets#^occams-limits|Occam's Razor Has Limits tenet]] is directly relevant. Physicalism's appeal rests partly on parsimony — one kind of stuff is simpler than two — but parsimony is a tiebreaker between theories of equal explanatory power. The tenet is symmetric: parsimony cannot decide for or against dualism here. Nor does the pattern decide it, since the phenomenal concept strategy offers physicalism one explanation too.
 
 The [[tenets#^no-many-worlds|No Many Worlds tenet]] connects through the [[indexical-identity-quantum-measurement|indexical identity]] problem: the measurement problem — why we observe definite outcomes from indeterminate superpositions — intersects with consciousness when many-worlds-avoiding interpretations are taken seriously. Whether this is a genuinely independent convergence point or a downstream implication of the dualist commitments above is debatable, but it represents a domain (physics) at least *compatible with* a role for consciousness.
 

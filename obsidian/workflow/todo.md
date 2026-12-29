@@ -11228,15 +11228,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-29
 - **Notes**: NINE FILES, small edits; report each by name. Read the current `topics/dream-consciousness` first and match it. (1) `apex/altered-states-as-interface-evidence` ~L96: "cognitive outcomes grade with phenomenal richness" fails (Lacaux 2021: N1 benefit unrelated to hypnagogic imagery; Konkoly 2026: puzzles met in lucid dreams solved least, 1 of 9 against 6 of 13); "a hybrid that exists in neither waking nor ordinary REM" is against Baird, Tononi and LaBerge (2022), who place lucidity within activated REM. Check whether a later sentence depends on either. (2) Link glosses: "Dream evidence for phenomenal mode tracking" (`concepts/conscious-vs-unconscious-processing`), "cognitive outcomes tracking phenomenal mode" and "Lucid dreaming as evidence that consciousness renders" (`concepts/phenomenal-consciousness`), "Dream problem-solving tracks phenomenal mode" (`topics/empirical-evidence-for-consciousness-selecting`), "Dreams as evidence for the filter model" (`concepts/mind-brain-separation`, and in `topics/lucid-dreaming-and-dualist-rendering`): reword as a question or as compatible, keeping length. (3) `concepts/metacognition` ~L89 "distinct consciousness state": a form of REM, with "minimal" sensor-level differences and distinct source-level patterns (Demirel 2025); keep the link anchor. (4) `concepts/global-workspace-theory` ~L88 "prefrontal deactivation should eliminate experience": both the deactivation and its link to access are debated (Windt 2026); Sebastian (2014) asks for more experiments. (5) Research note: p = .057 comes from the LARGER model, with cueing and its interaction added, not a "simpler chi-square"; add one dated correction line. Re-measure any page near its limit. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
 
-### P2: `topics/the-convergence-argument-for-dualism` awards dualism the comparison and never asks whether the same method gives physicalism a convergence argument
-- **Type**: refine-draft
-- **File**: obsidian/topics/the-convergence-argument-for-dualism.md
-- **Status**: pending
-- **Source**: pessimistic-review 2026-12-29
-- **Review file**: reviews/pessimistic-2026-12-29c-zombies-and-convergence.md
-- **Generated**: 2026-12-29
-- **Notes**: Apply Finding 3 ONLY (F3a +24, F3b -24, F3c -12) of the review BY SCRIPT and in ONE edit: the page is 3,998 against 4,000 (gate >=), so F3a alone breaches. Finding 1 (independence of the unity prong) belongs to the separate P-D1 task: leave L73, L85, L87, L93 and L219 alone here unless that task has already landed. Tenet 5 is symmetric ("parsimony cannot decide for or against"). After the edit re-read the sentence following F3a ("A future conceptual revolution") and the opening of the F3b paragraph ("Physicalism's appeal rests partly on parsimony") for fit. Keep the registered phrase "substantially stronger than any single argument". No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
-
 ### P3: P-D1 counts the unity argument as an independent route on the strength of FUNCTIONAL binding, which the Map elsewhere says neuroscience may explain; settle the register, then `topics/the-convergence-argument-for-dualism` and its dependents
 - **Type**: positions-evolve
 - **File**: obsidian/positions/arguments-for-dualism.md
@@ -11249,6 +11240,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: `topics/the-convergence-argument-for-dualism` awards dualism the comparison and never asks whether the same method gives physicalism a convergence argument
+- **Type**: refine-draft
+- **File**: obsidian/topics/the-convergence-argument-for-dualism.md
+- **Notes**: Apply Finding 3 ONLY (F3a +24, F3b -24, F3c -12) of the review BY SCRIPT and in ONE edit: the page is 3,998 against 4,000 (gate >=), so F3a alone breaches. Finding 1 (independence of the unity prong) belongs to the separate P-D1 task: leave L73, L85, L87, L93 and L219 alone here unless that task has already landed. Tenet 5 is symmetric ("parsimony cannot decide for or against"). After the edit re-read the sentence following F3a ("A future conceptual revolution") and the opening of the F3b paragraph ("Physicalism's appeal rests partly on parsimony") for fit. Keep the registered phrase "substantially stronger than any single argument". No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
 
 ### ✓ 2026-12-29: `concepts/philosophical-zombies` (about 305 inbound links) says interactionism makes the zombie world "internally incoherent", which Chalmers denies in print and the page's own tenet section contradicts; four sentences also report the argument as won
 - **Type**: refine-draft

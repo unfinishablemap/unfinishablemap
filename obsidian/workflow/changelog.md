@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 22:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/the-convergence-argument-for-dualism]]
+- The comparison with physicalism is no longer awarded to dualism: physicalism is given its own convergence case, the parsimony paragraph states the fifth tenet symmetrically, and the single-explanation claim is shared by both sides. Independence of the unity prong left to the P-D1 task
+
 ## 2026-12-29 22:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [[concepts/philosophical-zombies]], [[concepts/swampman]]
