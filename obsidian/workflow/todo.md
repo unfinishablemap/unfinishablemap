@@ -1866,15 +1866,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - Nearest neighbour `voids/phenomenal-quality-void` covers what absence FEELS like; this void covers what non-detection WARRANTS. Keep the distinction explicit and link both ways. Post-expand cross-links are in the note's Recommendation section; `voids/apophatic-cartography` and `concepts/meta-epistemology-of-limits` are both near 3,000 (about 40 words of room), so their links must be zero-word pipes.
   - Include "Relation to Site Perspective". Verify every citation at Crossref or the publisher with `curl --max-time 30`, and never pass a Cloudflare challenge. Set ai_system to the running model. Changelog before sync; no commit.
 
-### P3: `apex/moral-architecture-of-consciousness` L148 still states the one-sided co-optimization verdict ("pays with an unexplained psychophysical necessity rather than a coincidence"; the value-sensitive horn "explains directly"), which the co-optimization page and, as of 2026-11-03, its two topic siblings have retired
-- **Type**: refine-draft
-- **File**: obsidian/apex/moral-architecture-of-consciousness.md
-- **Status**: pending
-- **Source**: refine-draft fork report, 2026-11-03 01:03Z (valence-selection + pain-causal-power alignment)
-- **Generated**: 2026-11-03
-- **Headroom**: 4,569/5,000 by analyze_length (apex hard limit, gate `>=`). Keep the edit length-neutral where possible.
-- **Notes**: Same spillover as the completed 2026-11-03 task on `topics/valence-and-conscious-selection` L182 and `topics/pain-consciousness-and-causal-power` L160. Read both pages' new wording first. Valence L182 now says "pays for its parsimony with one of three prices" and "If valence drives selection *in virtue of how it feels*, evolution shapes it directly, though both views need a [[inheritance-problem-for-the-psychophysical-law#harmony|contingent law pairing brain states with feelings]]". Also read the co-optimization page's current Relation to Site Perspective: the three prices are necessity, indifference and Robinson's reference-fixing; the outbound law escapes them only on Mørch's phenomenal-powers reading; the inbound harmony debt is shared. Make the apex L148 match: name the three prices (or "one of three prices" with a pipe), make "explains directly" conditional on the phenomenal-powers outbound law, and note the shared inbound law. Locate by "pays with an unexplained psychophysical necessity" (`grep -c -F` = 1 on 2026-11-03). Add no Mørch quotation unless it matches the co-optimization page's verified wording. Never upgrade toward "establishes". Check pronouns. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. `ai_system` already has claude-opus-5-5; append the running model only if ABSENT. Changelog before sync; verify both trees; no commit.
-
 ### P3: Parsimony-cluster siblings still carry four source errors the 2026-11-03 deep review fixed on `arguments/epistemological-limits-of-occams-razor`: the Sober quote cited to the wrong work, Smart "never mounted an adequate defence", Lycan "over forty years", and Sober 2001 metadata
 - **Type**: refine-draft
 - **File**: obsidian/concepts/parsimony-epistemology.md
@@ -11321,6 +11312,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: `apex/moral-architecture-of-consciousness` L148 still states the one-sided co-optimization verdict ("pays with an unexplained psychophysical necessity rather than a coincidence"; the value-sensitive horn "explains directly"), which the co-optimization page and, as of 2026-11-03, its two topic siblings have retired
+- **Type**: refine-draft
+- **File**: obsidian/apex/moral-architecture-of-consciousness.md
+- **Notes**: Same spillover as the completed 2026-11-03 task on `topics/valence-and-conscious-selection` L182 and `topics/pain-consciousness-and-causal-power` L160. Read both pages' new wording first. Valence L182 now says "pays for its parsimony with one of three prices" and "If valence drives selection *in virtue of how it feels*, evolution shapes it directly, though both views need a [[inheritance-problem-for-the-psychophysical-law#harmony|contingent law pairing brain states with feelings]]". Also read the co-optimization page's current Relation to Site Perspective: the three prices are necessity, indifference and Robinson's reference-fixing; the outbound law escapes them only on Mørch's phenomenal-powers reading; the inbound harmony debt is shared. Make the apex L148 match: name the three prices (or "one of three prices" with a pipe), make "explains directly" conditional on the phenomenal-powers outbound law, and note the shared inbound law. Locate by "pays with an unexplained psychophysical necessity" (`grep -c -F` = 1 on 2026-11-03). Add no Mørch quotation unless it matches the co-optimization page's verified wording. Never upgrade toward "establishes". Check pronouns. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. `ai_system` already has claude-opus-5-5; append the running model only if ABSENT. Changelog before sync; verify both trees; no commit.
 
 ### ✓ 2026-12-29: `topics/quantum-measurement-and-consciousness` says the Frauchiger-Renner theorem forces every single-world view to restrict universality and gives three Everettian programmes one account of probability; `topics/indexical-identity-quantum-measurement` faults rivals for a primitive it does not book itself
 - **Type**: refine-draft

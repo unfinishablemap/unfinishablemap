@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-16
-ai_modified: 2026-12-28 05:52:52+00:00
+ai_modified: 2026-12-29 14:21:39+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-09-23 23:47:26+00:00
 apex_sources:
@@ -29,7 +29,7 @@ concepts:
 - '[[compatibilist-symmetry-challenge]]'
 - '[[sentientism]]'
 created: 2026-03-16
-date: &id001 2026-12-28
+date: &id001 2026-12-29
 description: Under the Map's tenets, consciousness grounds value, agency, normativity
   and moral perception on one foundation—and moral patienthood, which runs off valenced
   experience, comes before moral agency.
@@ -42,7 +42,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-15 07:23:06+00:00
-lastmod: 2026-12-28 05:52:52+00:00
+lastmod: 2026-12-29 14:21:39+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -151,7 +151,7 @@ If selection is value-sensitive, valence functions as a *selection currency*—a
 
 The value-sensitive horn can also carry a distributive debt. If selection tilts toward better outcomes for a subject while the unconditioned marginal stays Born-exact, [the compensation consequence](/apex/born-preserving-causal-efficacy/#where-a-selection-could-show-if-anywhere-the-conditional-signature) can make that gain a loss for "someone or somewhen else". It does so where one ranking of outcomes holds in every context; where contexts favour different outcomes, the frequencies can balance with no one worse off. For the first case, the architecture has not said whether the loss is intrapersonal, interpersonal, temporal, contextual or global, whether one subject may bear another's compensating disadvantage, or what fairness condition would govern it. The architecture inherits this conditional debt rather than answering it. The debt runs over outcomes and is separate from the law re-tuning conditionals that [a nonzero agency budget](/concepts/agency-budget/) may need.
 
-Evidence bears on the fork without yet returning a verdict, and the rival to beat is mechanism sufficiency. Common-currency neuroeconomics, attentional drift-diffusion models and reward learning each explain why valenced options are chosen faster and more reliably with no experiential term, so a valence selection advantage alone discriminates nothing. The value-sensitive horn must show a *dissociation*—felt anticipatory valence tracking choice where computed neural value is indifferent—and no such datum yet exists. Pain asymbolia does not supply it: reduced avoidance is expected on the value-blind reading too, since lost affective gain degrades selection efficacy either way, so the register asks for degraded *efficacy* under attentional controls and records that leg as confounded; and whether asymbolia is still pain is itself live ([Griffith and Kind against, Duval and Klein for](/concepts/pain-asymbolia/)). Berridge's [dissociation of dopaminergic "wanting" from hedonic "liking"](/topics/wanting-liking-and-the-value-in-mechanism-fork/) supplies a sharper test: if selection is denominated in felt quality, liking rather than wanting should determine the outcome when the two conflict. Valence's tight correlation with fitness, which the value-sensitive horn explains directly, has an answer on the other side too: the [co-optimization reply](/topics/co-optimization-reply-to-the-correlation-problem/), on which selection co-produces aligned valence and behaviour, pays with an unexplained psychophysical necessity rather than a coincidence.
+Evidence bears on the fork without yet returning a verdict, and the rival to beat is mechanism sufficiency. Common-currency neuroeconomics, attentional drift-diffusion models and reward learning each explain why valenced options are chosen faster and more reliably with no experiential term, so a valence selection advantage alone discriminates nothing. The value-sensitive horn must show a *dissociation*—felt anticipatory valence tracking choice where computed neural value is indifferent—and no such datum yet exists. Pain asymbolia does not supply it: reduced avoidance is expected on the value-blind reading too, since lost affective gain degrades selection efficacy either way, so the register asks for degraded *efficacy* under attentional controls and records that leg as confounded; and whether asymbolia is still pain is itself live ([Griffith and Kind against, Duval and Klein for](/concepts/pain-asymbolia/)). Berridge's [dissociation of dopaminergic "wanting" from hedonic "liking"](/topics/wanting-liking-and-the-value-in-mechanism-fork/) supplies a sharper test: if selection is denominated in felt quality, liking rather than wanting should determine the outcome when the two conflict. The value-sensitive horn can explain valence's tight correlation with fitness if feelings push behaviour in virtue of how they feel. The correlation has an answer on the other side too: the [co-optimization reply](/topics/co-optimization-reply-to-the-correlation-problem/), on which selection co-produces aligned valence and behaviour, avoids the coincidence but pays one of three prices: a brute necessity, an alignment permitted but unexplained, or a merely relational valence. Both sides also owe a [contingent law pairing brain states with feelings](/topics/inheritance-problem-for-the-psychophysical-law/#harmony).
 
 The most defensible current stance is the [graduated middle path](/topics/graduated-middle-path-valence-modulated-attention/): valence modulates attention, which drives selection. Even this leaves the fundamental selection law value-blind unless a direct valence coupling is specified, and whether indirect relevance through attention suffices for value's full non-epiphenomenality is an open question on which the architecture's strongest reading depends.
 

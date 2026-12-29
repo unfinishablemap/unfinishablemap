@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 14:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [moral-architecture-of-consciousness](/apex/moral-architecture-of-consciousness/)
+- Fitness-correlation sentence matched to the co-optimization page: value-sensitive explanation made conditional, three prices named, shared inbound law stated
+
 ## 2026-12-29 14:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [quantum-measurement-and-consciousness](/topics/quantum-measurement-and-consciousness/), [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/)
