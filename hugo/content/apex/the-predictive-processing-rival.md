@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-12-20
-ai_modified: 2026-12-29 05:26:30+00:00
+ai_modified: 2026-12-29 12:22:03+00:00
 ai_system: claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 apex_last_synthesis: 2026-12-20 21:15:09+00:00
 apex_sources:
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: null
-lastmod: 2026-12-29 05:26:30+00:00
+lastmod: 2026-12-29 12:22:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -77,6 +77,12 @@ This is a rival claim about the same residue, and the Map does not treat active 
 The theory's most sophisticated defence makes this objection sharper. Following Clark, Friston and Wilkinson (2019), its defenders can argue that a system with epistemic depth will *represent* some of its own states as irreducibly special. It holds certain mid-level re-codings of sensory input as highly certain while its higher-level beliefs about their causes vary, and the seeming of experience falls out of that inference. That predicts the conviction of consciousness equally well whether or not the conviction tracks anything. As [the concept page](/concepts/predictive-processing/#the-meta-problem) puts it, the meta-problem account explains why organisms *talk* about qualia without explaining the qualia.
 
 What remains is a disagreement at the framework boundary. Both sides can accept much of the architecture: a unified world model, integrated and recursively deep. The authors build in no subject: for them, "a first person perspective, self-modeling, and agency, are not prerequisites of awareness" (2025). The two sides part on what completes the architecture. On the functionalist reading, the closing of the loop is the experience. For the Map, the closed loop is the physical side of an interface whose felt side the recursion specifies but does not generate. The Map's position here comes from [Tenet 1](/tenets/#dualism), which it chooses and states as its own starting point. That tenet removes a defeater for the Map's reading. It does not count as evidence against the rival.
+
+### A Predictive-Processing Theory That Contests Computational Functionalism
+
+The reply above answers the functionalist reading only. Pennartz's neurorepresentationalism uses the same predictive machinery and takes conscious experience to be a multimodal survey of the subject's situation. Yet Lee and Pennartz (2025) argue that "current computational functionalism as such cannot explain how qualitative, multimodal richness arises in experience". Their view stays physicalist, allows multiple realizability and keeps "a milder, non-eliminative form of functionalism". It also puts the Map's question to itself: why neural coding of this kind "would give rise to consciousness in the first place" (Pennartz, 2022). Its answer is that experience emerges at the highest level of representation, without being identical to its substrate, and that the gap reflects "the limitations of our own imagination".
+
+The flight simulator does not touch that view. The explanatory gap still does, on the Map's reading: the correspondence between levels is posited, and showing what a survey is for does not show why it is felt. A defender can reply that the Map derives no bridge either, and that there is no need for mental causation as something separate from physical causation (Pennartz & Engeser, 2026). There the views part. The theory's quarrel with computation is no support for dualism.
 
 ## The Contest the Rival Leads
 
@@ -136,7 +142,7 @@ So the Map can adopt much of the rival without contradiction: the epistemic fiel
 
 ## Evidence and Dependency
 
-This synthesis rests on lines of support that differ in kind. The description of the rival is externally evidenced: it comes from the authors' published paper, together with the cited reviews of active inference's mechanistic and empirical record. The neutrality of the formalism is independently argued, following Beni, and needs only the premise that a model does not settle the metaphysics of whatever it models. The objection to epistemic depth as constitutive of experience is inherited from Tenet 1 by way of the explanatory gap, and the Map gives it no evidential weight; that the rival has no reachable win condition on the phenomenal question follows from the same premise and adds none. The claim that some of the residue is selection is inherited from Tenets 2 and 3, and from the bias-without-deviation reading developed in the [Born-preserving synthesis](/apex/born-preserving-causal-efficacy/), so it should not be counted twice alongside that piece; its one named test, the intention-conditioned deviation, is inherited from the same piece and unmeasured. The suggestion that protention is what selecting a future feels like is mutually coherent only: it fits the framework and carries no independent weight, since the rival reads the same phenomenology as policy selection. The shared data listed above are shared explananda and support neither side.
+This synthesis rests on lines of support that differ in kind. The description of the rival is externally evidenced: it comes from the authors' published paper, together with the cited reviews of active inference's mechanistic and empirical record. The short account of neurorepresentationalism rests on its authors' own papers, one of them a preprint. The neutrality of the formalism is independently argued, following Beni, and needs only the premise that a model does not settle the metaphysics of whatever it models. The objection to epistemic depth as constitutive of experience is inherited from Tenet 1 by way of the explanatory gap, and the Map gives it no evidential weight; that the rival has no reachable win condition on the phenomenal question follows from the same premise and adds none. The claim that some of the residue is selection is inherited from Tenets 2 and 3, and from the bias-without-deviation reading developed in the [Born-preserving synthesis](/apex/born-preserving-causal-efficacy/), so it should not be counted twice alongside that piece; its one named test, the intention-conditioned deviation, is inherited from the same piece and unmeasured. The suggestion that protention is what selecting a future feels like is mutually coherent only: it fits the framework and carries no independent weight, since the rival reads the same phenomenology as policy selection. The shared data listed above are shared explananda and support neither side.
 
 ## Relation to Site Perspective
 
@@ -170,3 +176,6 @@ This synthesis draws together:
 8. Laukkonen, R. E., Friston, K. J. & Chandaria, S. (2025). A beautiful loop: An active inference theory of consciousness. *Neuroscience & Biobehavioral Reviews*, 176, 106296. https://doi.org/10.1016/j.neubiorev.2025.106296
 9. Parr, T., Holmes, E., Friston, K. J. & Pezzulo, G. (2023). Cognitive effort and active inference. *Neuropsychologia*, 184, 108562. https://doi.org/10.1016/j.neuropsychologia.2023.108562
 10. Zénon, A., Solopchuk, O. & Pezzulo, G. (2019). An information-theoretic perspective on the costs of cognition. *Neuropsychologia*, 123, 5–18.
+11. Lee, K. & Pennartz, C. M. A. (2025). Predictive processing, neurorepresentationalism and the trouble with computational functionalism. *PsyArXiv* (preprint, version 3). https://doi.org/10.31234/osf.io/a6znq_v3
+12. Pennartz, C. M. A. (2022). What is neurorepresentationalism? From neural activity and predictive processing to multi-level representations and consciousness. *Behavioural Brain Research*, 432, 113969. https://doi.org/10.1016/j.bbr.2022.113969
+13. Pennartz, C. M. A. & Engeser, M. (2026). Could we perceive the world differently than we do? Neuroscience-based emergentism and the biological function of consciousness. *Consciousness and Cognition*, 143, 104077. https://doi.org/10.1016/j.concog.2026.104077

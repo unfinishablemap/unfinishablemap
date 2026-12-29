@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-29 08:36:45+00:00
+ai_modified: 2026-12-29 12:22:03+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 14:19:48+00:00
-lastmod: 2026-12-29 08:36:45+00:00
+lastmod: 2026-12-29 12:22:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -92,7 +92,7 @@ Clark, Friston, and Wilkinson address why we *think* consciousness is hard to ex
 
 ### The Functionalist Limitation
 
-PP offers a sophisticated [functionalist](/concepts/functionalism/) account. But like other functionalist theories, it faces the standard objection: why should any computational process, however complex, be accompanied by phenomenal experience? (See [cognitive-science-of-dualism](/topics/cognitive-science-of-dualism/) for how this limitation extends across cognitive science generally: the field's formalisms describe what the brain *computes* while remaining silent on what it *experiences*.)
+On one reading PP is a sophisticated [functionalist](/concepts/functionalism/) account. Like other functionalist theories, it then faces the standard objection: why should any computational process, however complex, be accompanied by phenomenal experience? (See [cognitive-science-of-dualism](/topics/cognitive-science-of-dualism/) for how this limitation extends across cognitive science generally: the field's formalisms describe what the brain *computes* while remaining silent on what it *experiences*.)
 
 Critics note that "we seem to experience moderate-sized specimens of dry goods, not probability density distributions." Mathematical prediction error minimization doesn't obviously generate [qualia](/concepts/qualia/).
 
@@ -176,7 +176,7 @@ PP is methodologically powerful but philosophically neutral. The following would
 
 PP relates to The Unfinishable Map's [tenets](/tenets/) substantively:
 
-**[Dualism](/tenets/#dualism)**: PP is typically physicalist—consciousness emerges from neural computation. But the framework is methodologically neutral and could describe the *physical side* of mind-body interaction without claiming consciousness reduces to computation. The Map holds that PP captures important truths about neural information processing while missing what makes that processing experiential. Prediction error minimization is the brain's contribution; consciousness—irreducible to the predictions—is what experiences the errors. That PP leaves an [explanatory gap](/concepts/explanatory-gap/) is the Map's diagnosis, not something its proponents concede.
+**[Dualism](/tenets/#dualism)**: PP is typically physicalist—consciousness emerges from neural computation. But the framework is methodologically neutral and could describe the *physical side* of mind-body interaction without claiming consciousness reduces to computation. The Map holds that PP captures important truths about neural information processing while missing what makes that processing experiential. Prediction error minimization is the brain's contribution; consciousness—irreducible to the predictions—is what experiences the errors. That PP leaves an [explanatory gap](/concepts/explanatory-gap/) is the Map's diagnosis, though [one PP theory](/apex/the-predictive-processing-rival/) raises the question itself.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: PP says nothing about quantum mechanics, but the [attention as interface hypothesis](/concepts/attention-as-interface/) connects them. Precision weighting doesn't specify *how* certain signals become salient—it just posits that some prediction errors receive more weight than others. Quantum selection could fill this gap: consciousness might influence which prediction errors receive precision through [post-decoherence selection](/concepts/post-decoherence-selection/), fixing which decohered neural outcome becomes actual, rather than Stapp's quantum Zeno route, which [P-Q4](/positions/quantum-interface/#p-q4) currently demotes. The brain generates predictions; consciousness selects which predictions matter.
 

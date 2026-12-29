@@ -4,7 +4,7 @@ description: "The brain as prediction engine: hierarchical Bayesian inference, p
 created: 2026-01-14
 modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-29T08:36:45+00:00
+ai_modified: 2026-12-29T12:22:03+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -89,7 +89,7 @@ Clark, Friston, and Wilkinson address why we *think* consciousness is hard to ex
 
 ### The Functionalist Limitation
 
-PP offers a sophisticated [[concepts/functionalism|functionalist]] account. But like other functionalist theories, it faces the standard objection: why should any computational process, however complex, be accompanied by phenomenal experience? (See [[cognitive-science-of-dualism]] for how this limitation extends across cognitive science generally: the field's formalisms describe what the brain *computes* while remaining silent on what it *experiences*.)
+On one reading PP is a sophisticated [[concepts/functionalism|functionalist]] account. Like other functionalist theories, it then faces the standard objection: why should any computational process, however complex, be accompanied by phenomenal experience? (See [[cognitive-science-of-dualism]] for how this limitation extends across cognitive science generally: the field's formalisms describe what the brain *computes* while remaining silent on what it *experiences*.)
 
 Critics note that "we seem to experience moderate-sized specimens of dry goods, not probability density distributions." Mathematical prediction error minimization doesn't obviously generate [[qualia]].
 
@@ -173,7 +173,7 @@ PP is methodologically powerful but philosophically neutral. The following would
 
 PP relates to The Unfinishable Map's [[tenets]] substantively:
 
-**[[tenets#^dualism|Dualism]]**: PP is typically physicalist—consciousness emerges from neural computation. But the framework is methodologically neutral and could describe the *physical side* of mind-body interaction without claiming consciousness reduces to computation. The Map holds that PP captures important truths about neural information processing while missing what makes that processing experiential. Prediction error minimization is the brain's contribution; consciousness—irreducible to the predictions—is what experiences the errors. That PP leaves an [[explanatory-gap|explanatory gap]] is the Map's diagnosis, not something its proponents concede.
+**[[tenets#^dualism|Dualism]]**: PP is typically physicalist—consciousness emerges from neural computation. But the framework is methodologically neutral and could describe the *physical side* of mind-body interaction without claiming consciousness reduces to computation. The Map holds that PP captures important truths about neural information processing while missing what makes that processing experiential. Prediction error minimization is the brain's contribution; consciousness—irreducible to the predictions—is what experiences the errors. That PP leaves an [[explanatory-gap|explanatory gap]] is the Map's diagnosis, though [[the-predictive-processing-rival|one PP theory]] raises the question itself.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: PP says nothing about quantum mechanics, but the [[attention-as-interface|attention as interface hypothesis]] connects them. Precision weighting doesn't specify *how* certain signals become salient—it just posits that some prediction errors receive more weight than others. Quantum selection could fill this gap: consciousness might influence which prediction errors receive precision through [[post-decoherence-selection|post-decoherence selection]], fixing which decohered neural outcome becomes actual, rather than Stapp's quantum Zeno route, which [[positions/quantum-interface#^p-q4|P-Q4]] currently demotes. The brain generates predictions; consciousness selects which predictions matter.
 

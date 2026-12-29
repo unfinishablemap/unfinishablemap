@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 12:22 UTC - refine-draft
+- **Status**: Success
+- **Article**: [the-predictive-processing-rival](/apex/the-predictive-processing-rival/) (4449→4750 words): new section on Pennartz's neurorepresentationalism, three references, one sourcing sentence in Evidence
+- **Also**: one-line corrections in concepts/predictive-processing (2), concepts/functionalism (2), topics/predictive-processing-and-dualism, topics/consciousness-and-integrated-information
+- **Source note**: research/neurorepresentationalism-2026-12-29
+
 ## 2026-12-29 11:51 UTC - refine-draft
 - **Status**: Success (no edit)
 - **Article**: [dual-domain-capabilities-in-proprioception-and-spatial-imagination](/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination/)

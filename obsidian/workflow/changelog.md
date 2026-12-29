@@ -5,6 +5,12 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 12:22 UTC - refine-draft
+- **Status**: Success
+- **Article**: [[apex/the-predictive-processing-rival]] (4449→4750 words): new section on Pennartz's neurorepresentationalism, three references, one sourcing sentence in Evidence
+- **Also**: one-line corrections in concepts/predictive-processing (2), concepts/functionalism (2), topics/predictive-processing-and-dualism, topics/consciousness-and-integrated-information
+- **Source note**: research/neurorepresentationalism-2026-12-29
+
 ## 2026-12-29 11:51 UTC - refine-draft
 - **Status**: Success (no edit)
 - **Article**: [[dual-domain-capabilities-in-proprioception-and-spatial-imagination]]

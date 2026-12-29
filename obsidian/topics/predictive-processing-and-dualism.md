@@ -4,7 +4,7 @@ description: "Predictive processing's formalism does not mandate physicalism; it
 created: 2026-02-15
 modified: 2026-12-29
 human_modified:
-ai_modified: 2026-12-29T06:06:58+00:00
+ai_modified: 2026-12-29T12:22:03+00:00
 anchoring_audit_exempt: true  # 2026-11-24 verified lexical false-high vs predictive-processing: both counted strong-assertion hits are negated ("Neither side refutes the other", "marks rather than refutes"), so the true strong-assertion count is 0; hedge density is low because the page states its limits structurally ("does not mandate physicalism", "a framework-boundary disagreement the Map marks", beautiful-loop account a live rival per P-RR2) rather than with hedge words. No prose change made; do not pad hedges.
 draft: false
 topics:
@@ -166,7 +166,7 @@ The Unfinishable Map adopts predictive processing as the best available account 
 - [[bandwidth-of-consciousness]] — Bandwidth limits and the interface
 - [[perceptual-failure-and-the-interface]] — The four bandwidth signatures run against active inference
 - [[empirical-phenomena-mental-causation|placebo effect]] — Why placebo is compatible-with, not support-for, the dualist reading
-- [[concepts/functionalism]] — The philosophical tradition PP inherits
+- [[concepts/functionalism]] — The PP reading contested above
 - [[parsimony-epistemology]] — Why simplicity cannot settle the consciousness debate
 - [[psychedelics-and-the-filter-model]] — REBUS and predictive self-binding: PP under dualism applied to altered states
 - [[entropic-brain-hypothesis]] — The dynamical signature (neural entropy, criticality) REBUS folds into the PP frame

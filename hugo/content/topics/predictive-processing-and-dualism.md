@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-12-29 06:06:58+00:00
+ai_modified: 2026-12-29 12:22:03+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-30 09:17:13+00:00
-lastmod: 2026-12-29 06:06:58+00:00
+lastmod: 2026-12-29 12:22:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -170,7 +170,7 @@ The Unfinishable Map adopts predictive processing as the best available account 
 - [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/) — Bandwidth limits and the interface
 - [perceptual-failure-and-the-interface](/topics/perceptual-failure-and-the-interface/) — The four bandwidth signatures run against active inference
 - [placebo effect](/topics/empirical-phenomena-mental-causation/) — Why placebo is compatible-with, not support-for, the dualist reading
-- [functionalism](/concepts/functionalism/) — The philosophical tradition PP inherits
+- [functionalism](/concepts/functionalism/) — The PP reading contested above
 - [parsimony-epistemology](/concepts/parsimony-epistemology/) — Why simplicity cannot settle the consciousness debate
 - [psychedelics-and-the-filter-model](/topics/psychedelics-and-the-filter-model/) — REBUS and predictive self-binding: PP under dualism applied to altered states
 - [entropic-brain-hypothesis](/concepts/entropic-brain-hypothesis/) — The dynamical signature (neural entropy, criticality) REBUS folds into the PP frame

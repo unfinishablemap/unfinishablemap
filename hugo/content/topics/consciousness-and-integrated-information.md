@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-12-28 16:36:42+00:00
+ai_modified: 2026-12-29 12:22:03+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -25,7 +25,7 @@ concepts:
 - '[[quantum-consciousness]]'
 - '[[attention-as-interface]]'
 created: 2026-01-27
-date: &id001 2026-12-28
+date: &id001 2026-12-29
 description: IIT identified integration as central to consciousness but erred in identifying
   consciousness with integration. Three objections show IIT renders consciousness
   passive; alternative frameworks treat integration as something consciousness does.
@@ -33,7 +33,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-01 13:50:29+00:00
-lastmod: 2026-12-28 16:36:42+00:00
+lastmod: 2026-12-29 12:22:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -141,7 +141,7 @@ Integration here is about *reach*, not internal structure. The 2025 COGITATE adv
 
 Karl Friston's free energy principle formalises this as the minimisation of surprise. But minimising surprise describes what the neural system does computationally. The question remains: who or what adjudicates when the system must choose between competing hypotheses of similar probability? Predictive processing provides the machinery; it does not explain what uses it. The Map proposes that consciousness is the user.
 
-A 2026 adversarial collaborative review by Corcoran and colleagues—Tononi and Friston among the principals—compared IIT with Active Inference and Neurorepresentationalism and set out contrasting predictions for multi-site experiments still to be run (Corcoran et al., 2026). The exchange does nothing to vindicate the Map's interactionist reading; its narrower relevance is that predictive integration and IIT-style integration remain rival characterisations of the same neural facts, leaving open the prior question of what adjudicates between competing hypotheses.
+A 2026 adversarial collaborative review by Corcoran and colleagues—Tononi and Friston among the principals—compared IIT with Active Inference and Neurorepresentationalism and set out contrasting predictions for multi-site experiments then being conducted (Corcoran et al., 2026). The exchange does nothing to vindicate the Map's interactionist reading; its narrower relevance is that predictive integration and IIT-style integration remain rival characterisations of the same neural facts, leaving open the prior question of what adjudicates between competing hypotheses.
 
 ### Process-Philosophical Prehension
 

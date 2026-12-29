@@ -2,9 +2,9 @@
 title: "Functionalism"
 description: "Mental states defined by causal roles, not substrate. Absent qualia, inverted spectra, and the Chinese Room show functional identity misses phenomenal character."
 created: 2026-01-09
-modified: 2026-01-09
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-11-15T01:04:12+00:00
+ai_modified: 2026-12-29T12:22:03+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -42,7 +42,7 @@ related_articles:
   - "[[biological-computationalisms-inadvertent-case-for-dualism]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-09
 last_curated: null
 last_deep_review: 2026-07-26T03:24:24+00:00
@@ -68,13 +68,13 @@ Putnam's own trajectory continued past rejecting functionalism toward "pragmatic
 
 ## Modern Functionalist Frameworks
 
-[[predictive-processing|Predictive processing]] describes the brain as continuously generating predictions about incoming sensory information—Anil Seth's "controlled hallucination." [[global-workspace-theory|Global Workspace Theory]] proposes consciousness arises when information broadcasts to a "global workspace" accessible across brain regions. Both inherit functionalism's core limitation: explaining how information is processed or globally available doesn't explain why processing feels like anything—the gap Ned Block's distinction between "access consciousness" and "phenomenal consciousness" captures. The COGITATE adversarial collaboration tested GWT against IIT (protocol: Melloni et al., 2023; results: Cogitate Consortium / Melloni et al., 2025); neither theory's predictions were fully confirmed.
+[[predictive-processing|Predictive processing]] describes the brain as continuously generating predictions about incoming sensory information—Anil Seth's "controlled hallucination." [[global-workspace-theory|Global Workspace Theory]] proposes consciousness arises when information broadcasts to a "global workspace" accessible across brain regions. Read as functionalist theories of consciousness, both inherit functionalism's core limitation: explaining how information is processed or globally available doesn't explain why processing feels like anything—the gap Ned Block's distinction between "access consciousness" and "phenomenal consciousness" captures. The COGITATE adversarial collaboration tested GWT against IIT (protocol: Melloni et al., 2023; results: Cogitate Consortium / Melloni et al., 2025); neither theory's predictions were fully confirmed.
 
 ### A Physicalist Rejection of Functionalism
 
 [[integrated-information-theory|Integrated Information Theory (IIT)]] rejects functionalism from within [[concepts/materialism|physicalism]]: consciousness depends on *how* a system is physically organized, not just what function it computes. A feed-forward network and a recurrent network with the same input-output function can have very different integrated information (Φ).
 
-This matters because rejecting functionalism isn't merely a dualist move. The Map and IIT agree that substrate matters, though they disagree on *why*: IIT claims consciousness is identical to integrated physical structure, while the Map holds that the right physical structure enables non-physical consciousness to interact with the brain. See [[metaphysics-of-information-under-dualism|metaphysics of information under dualism]] for development.
+This matters because rejecting functionalism isn't merely a dualist move. Neurorepresentationalism, a predictive-processing theory, [[the-predictive-processing-rival|argues from physicalism]] that computation as such cannot explain experience's qualities, while keeping a milder functionalism. The Map and IIT agree that substrate matters, though they disagree on *why*: IIT claims consciousness is identical to integrated physical structure, while the Map holds that the right physical structure enables non-physical consciousness to interact with the brain. See [[metaphysics-of-information-under-dualism|metaphysics of information under dualism]] for development.
 
 [[biological-computationalisms-inadvertent-case-for-dualism|Biological computationalism]] (Milinkovic & Aru, 2026) pushes further: biological computation is hybrid discrete-continuous, metabolically grounded, inseparable from its fluidic substrate—"the algorithm *is* the substrate." This narrows consciousness-capable computation so drastically that classical functionalism's substrate neutrality is abandoned. The Map reads this too as [[concession-convergence|concession convergence]], with the same caveat as the Putnam case: substrate-dependence is fully compatible with physicalism, and a committed physicalist sees it as physicalism getting *more* precise about which physical systems are conscious. What the narrowing establishes neutrally is only that functional sufficiency—the substrate-neutral claim—has been given up.
 
