@@ -120,3 +120,31 @@
   subject_articles:
   - apex/the-predictive-processing-rival.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/0e8d4fc5-ca3e-3aa0-86df-a3a007b6fbb3
+  commissioned_at: '2026-12-29T03:08:37.253669+00:00'
+  prompt_summary: 'Independent critical audit: the-predictive-processing-rival'
+  target_filename: outer-review-2026-12-29-claude-opus-5-6.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Write an independent critical audit of one article on The Unfinishable
+    Map (https://unfinishablemap.org): https://unfinishablemap.org/apex/the-predictive-processing-rival/.
+    Open and read the live page, plus the pages it links to where its argument depends
+    on them. Recent edits are at https://unfinishablemap.org/workflow/changelog/,
+    but that page is very large and may be cut off: what the live page says now overrides
+    earlier notes or remembered findings. The article is wholly about predictive processing,
+    so do not report the topic as ignored. Check quotations and representations of
+    Laukkonen, Friston and Chandaria and other cited authors against the original
+    papers. Look for claims that outrun evidence, strong physicalist replies missing
+    or weakened, steps that work only if dualism is assumed, and conflicts with linked
+    pages. For each problem, quote the exact live sentence, explain the error and
+    cite a source. Mark anything you could not open or verify. Leave aside the site''s
+    automation. End your report with a ranked list of concrete potential improvements
+    to specific articles and to the site''s methodology.'
+  subject_type: recent
+  subject_title: Audit the-predictive-processing-rival
+  subject_articles:
+  - apex/the-predictive-processing-rival.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-29-chatgpt-6-3-astra-extra-high.md
