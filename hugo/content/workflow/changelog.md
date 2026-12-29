@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 16:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [consciousness-and-the-metaphysics-of-composition](/topics/consciousness-and-the-metaphysics-of-composition/), [mereology-of-mind](/apex/mereology-of-mind/)
+- McQueen and Tsuchiya build on Merricks and van Inwagen, so the three composition routes are no longer presented as independent; their claims about dyads, water molecules and panpsychism corrected (reviews/optimistic-2026-12-29b, recommendations 1 and 2)
+
 ## 2026-12-29 15:41 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: binding and composition wing (6 pages, read against today's IIT rewrite)

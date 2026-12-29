@@ -2,9 +2,9 @@
 title: "Consciousness and the Metaphysics of Composition"
 description: "Several answers to the Special Composition Question cluster near the domain where consciousness occurs—a convergence the Map reads as suggestive support for dualism, not proof."
 created: 2026-04-09
-modified: 2026-04-09
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-09-27T10:20:21+00:00
+ai_modified: 2026-12-29T16:06:49+00:00
 last_deep_review: 2026-07-19T07:58:07+00:00
 draft: false
 topics:
@@ -27,7 +27,7 @@ related_articles:
   - "[[consciousness-metaphysics-of-composition-2026-04-05]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6
+ai_system: claude-opus-4-6+claude-opus-5-6
 ai_generated_date: 2026-04-09
 last_curated:
 ---
@@ -64,15 +64,15 @@ The criterion for genuine composition, on Merricks' view, is possession of irred
 
 ### McQueen and Tsuchiya's IIT-Based Restriction
 
-McQueen and Tsuchiya (2023) approach the SCQ from a different direction. They propose the integrated information measure of Integrated Information Theory (IIT) as the restriction on mereological composition: composition occurs when integrated information (Φ) is maximised—when the whole constrains its past and future states more than its parts do individually.
+McQueen and Tsuchiya (2023) refine the other two routes. They propose the integrated information measure of Integrated Information Theory (IIT) as the restriction on mereological composition: composition occurs when integrated information (Φ) is maximised—when the whole constrains its past and future states more than its parts do individually.
 
-This criterion is formally precise where other restricted-composition proposals are vague—but precision is not yet computability. McQueen and Tsuchiya themselves note that exact Φ is infeasible to compute for realistic biological systems, and the framework's extension to continuous systems and its sensitivity to how a physical system is carved into elements (the implementation problem) remain unresolved. Crucially, though, McQueen and Tsuchiya decouple their composition criterion from consciousness. Φ-maximisation answers the *composition* question—it determines which things exist as genuine wholes—and they are explicitly neutral on whether Φ also serves as the criterion for *consciousness*: "merely having non-zero φ relative to a complex is insufficient for having consciousness, but it is sufficient for existence." On their view a simple feedback dyad or an isolated water molecule can be a genuine composite—a real whole, not a mere aggregate—without being conscious. Their destination is therefore the integrated-information structure that *may* underlie consciousness, not consciousness itself—a more cautious neighbour to the other two routes than a quick reading suggests.
+This criterion is formally precise where other restricted-composition proposals are vague—but precision is not yet computability. McQueen and Tsuchiya themselves note that exact Φ is infeasible to compute for realistic biological systems, and the framework's extension to continuous systems and its sensitivity to how a physical system is carved into elements (the implementation problem) remain unresolved. Crucially, though, McQueen and Tsuchiya decouple their composition criterion from consciousness. Φ-maximisation answers the *composition* question—it determines which things exist as genuine wholes—and they are explicitly neutral on whether Φ also serves as the criterion for *consciousness*: "merely having non-zero φ relative to a complex is insufficient for having consciousness, but it is sufficient for existence." That sentence concerns parts of a larger complex. A feedback dyad, or an isolated water molecule (which they suspect has "some small amount of Φ"), would itself be a complex, which IIT's "usual interpretation" counts as conscious, though their paper stays neutral. Their destination is therefore the integrated-information structure that *may* underlie consciousness, not consciousness itself—a more cautious neighbour to the other two routes than a quick reading suggests.
 
 IIT's broader framework does identify consciousness with integrated information, but their composition paper deliberately does not lean on that identification. IIT's empirical standing is in any case contested. A 2023 open letter (Fleming et al., PsyArXiv) signed by some 124 researchers did not claim the theory is untestable in principle; its narrower charge was that the empirical tests run so far had targeted idiosyncratic predictions rather than IIT's core, and that the "pseudoscience" label is warranted only until the theory as a whole is rendered testable. That letter was itself disputed, with IIT defenders rejecting both its diagnosis and its label. The 2025 COGITATE adversarial collaboration (Cogitate Consortium, *Nature* 642(8066):133-142) then delivered a genuinely mixed verdict that neither vindicated nor refuted IIT. The consortium's own summary was that the results "align with some predictions of IIT and GNWT, while substantially challenging key tenets of both theories"; for IIT specifically, "a lack of sustained synchronization within the posterior cortex" contradicted the prediction that network connectivity in the posterior hot zone specifies consciousness. The stronger claim often credited to the study—that posterior cortex proved *sufficient* for conscious content—belongs to the IIT proponents' supplementary interpretation rather than to the consortium, which located content information in "visual, ventrotemporal and inferior frontal cortex." Both IIT and global neuronal workspace theory emerged challenged, and the dispute remains live. Following Leung and Tsuchiya's distinction between strong IIT (consciousness *is* maximal Φ) and weak IIT (integrated structure *tracks* aspects of consciousness without the identity claim), the Map's reliance here is a weak-IIT one: the proposal that composition tracks the integrated structure consciousness is *suspected* to track—rather than transparent physical aggregation—does the metaphysical work without requiring Φ to be the correct empirical measure or strong IIT's identity thesis to hold. What it does inherit is weak IIT's core conjecture that integrated structure is the right thing to track at all; abandon that framing wholesale, not merely its specific measure, and the insight loses its grounding.
 
 ## The Convergence
 
-These three positions arrive at the same destination by different paths:
+These positions reach a common neighbourhood by different, partly connected paths:
 
 | Philosopher | Starting Point | Route | Destination |
 |-------------|---------------|-------|-------------|
@@ -80,9 +80,9 @@ These three positions arrive at the same destination by different paths:
 | Merricks | What has irreducible causal powers? | Causal redundancy | Conscious beings alone escape elimination |
 | McQueen & Tsuchiya | What maximises integrated information? | Information integration | Φ-maximisation determines which wholes exist—explicitly decoupled from consciousness |
 
-The convergence is striking because these philosophers disagree about almost everything else: van Inwagen is a materialist organicist, Merricks an eliminativist who denies most physical objects, McQueen and Tsuchiya theorists working within a computational account of consciousness. Yet all three land in the neighbourhood of consciousness, or the integrated structure associated with it, as central to genuine composition—with the qualifications that van Inwagen reaches life-unity and McQueen and Tsuchiya leave the consciousness link open.
+The convergence is notable because these philosophers disagree about almost everything else: van Inwagen is a materialist organicist, Merricks an eliminativist who denies most physical objects, McQueen and Tsuchiya theorists working within a causal-structure account of consciousness. Yet all three land in the neighbourhood of consciousness, or the integrated structure associated with it, as central to genuine composition—with the qualifications that van Inwagen reaches life-unity and McQueen and Tsuchiya leave the consciousness link open.
 
-A natural objection is that this convergence reflects a selection effect—these philosophers work in the same analytic tradition and may have influenced each other. The objection has real force and is not fully neutralised by what follows. Still, it arguably understates how different their methods are. The conceptual distance between a life criterion, a causal-powers criterion, and an integrated-information criterion is large enough that arriving at a common neighbourhood may carry some evidential weight rather than none. Such convergence from divergent methods is often treated as a marker of philosophical progress, though it is suggestive rather than probative: it is consistent with a shared truth and equally with a shared blind spot, the present case deciding between neither.
+A natural objection is that the routes are not independent: these philosophers share an analytic tradition, and McQueen and Tsuchiya start from the other two. They judge that Merricks' and van Inwagen's proposals "hold the most promise", define causal irreducibility in terms of integrated information and connect self-maintenance to feedback connectivity. Their route refines the others and is no separate confirmation. The objection has real force and is not fully neutralised. Still, the distance between a life criterion and a causal-powers criterion may carry some evidential weight rather than none. Such convergence from divergent methods is often treated as a marker of philosophical progress, though it is suggestive rather than probative: it is consistent with a shared truth and equally with a shared blind spot, the present case deciding between neither.
 
 ## Is the Question Even Deep? Deflationism and the Rivals
 
@@ -92,7 +92,7 @@ A parallel rival operates one level in, granting the question is real but denyin
 
 ## The Monist Rival: Why Not Constitutive Panpsychism?
 
-The criterion that consciousness tracks genuine composition does not point uniquely to dualism. Its most natural destination is arguably a *monist* one: constitutive panpsychism, on which composite minds are built up from fundamental micro-experiences (Goff, *Galileo's Error*, 2019), or cosmopsychism, on which individual subjects are aspects of one cosmic consciousness (Nagasawa & Wager 2016). If consciousness is what makes wholes genuine, the simplest reading is that it is already present in the parts and composes upward—the constitutive panpsychist's thesis, for which the IIT/maximal-Φ route is the standard Russellian vehicle. These positions are the Map's chief rivals, and the compositional facts do not by themselves adjudicate between them and interactionism.
+The criterion that consciousness tracks genuine composition does not point uniquely to dualism. Its most natural destination is arguably a *monist* one: constitutive panpsychism, on which composite minds are built up from fundamental micro-experiences (Goff, *Galileo's Error*, 2019), or cosmopsychism, on which individual subjects are aspects of one cosmic consciousness (Nagasawa & Wager 2016). If consciousness is what makes wholes genuine, the simplest reading is that it is already present in the parts and composes upward—the constitutive panpsychist's thesis. (IIT is no ready vehicle for it: exclusion denies consciousness to a complex's parts.) These two positions are the Map's chief rivals, and the compositional facts do not by themselves adjudicate between them and interactionism.
 
 The Map's reply is not that the compositional evidence defeats constitutive panpsychism—the two readings are observationally matched on that evidence, and saying otherwise would overclaim. The honest reply has two parts. First, the monist does not arrive at composition for free: subject-combination is its own unsolved internal problem—the very [[combination-problem]] this article relies on cuts against the monist as much as it constrains the dualist. Luke Roelofs offers the leading contemporary defence that subjects *can* combine (Roelofs 2020; *Combining Minds*, 2019), arguing for a [[manyism|"manyism"]] on which many overlapping conscious subjects coexist wherever we assumed one. But that combination is *intelligible* remains contested rather than secured; the monist helps itself to combinability without having earned it by the field's own standards, just as the article holds phenomenal non-compositionality against the physicalist.
 
@@ -126,7 +126,7 @@ Hasker's emergent dualism pushes this further. The soul is an emergent substance
 
 The convergence of composition theories on consciousness lends suggestive support to several of the Map's tenets.
 
-**Dualism.** If consciousness is the criterion for genuine composition—as the three routes severally suggest—then it occupies a privileged position physicalism struggles to accommodate, and the [[tenets#^dualism|Dualism tenet]]'s claim that consciousness is irreducible gains support: which objects exist cannot be answered without reference to it.
+**Dualism.** If consciousness is the criterion for genuine composition—as these partly connected routes suggest—then it occupies a privileged position physicalism struggles to accommodate, and the [[tenets#^dualism|Dualism tenet]]'s claim that consciousness is irreducible gains support: which objects exist cannot be answered without reference to it.
 
 **Bidirectional Interaction.** Merricks' argument bears directly on the [[tenets#^bidirectional-interaction|Bidirectional Interaction tenet]]. If conscious beings escape causal elimination because consciousness confers irreducible causal powers, then it is not epiphenomenal—it is what makes certain composites causally real, aligning the Map's insistence that consciousness influences the physical world with one SCQ answer.
 

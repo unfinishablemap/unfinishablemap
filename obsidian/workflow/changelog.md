@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 16:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [[topics/consciousness-and-the-metaphysics-of-composition]], [[apex/mereology-of-mind]]
+- McQueen and Tsuchiya build on Merricks and van Inwagen, so the three composition routes are no longer presented as independent; their claims about dyads, water molecules and panpsychism corrected (reviews/optimistic-2026-12-29b, recommendations 1 and 2)
+
 ## 2026-12-29 15:41 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: binding and composition wing (6 pages, read against today's IIT rewrite)

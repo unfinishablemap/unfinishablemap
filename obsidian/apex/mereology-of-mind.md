@@ -1,9 +1,9 @@
 ---
 title: "The Mereology of Mind"
 created: 2026-06-07
-modified: 2026-11-20
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-11-20T12:33:29+00:00
+ai_modified: 2026-12-29T16:06:49+00:00
 draft: false
 topics:
   - "[[consciousness-and-the-metaphysics-of-composition]]"
@@ -22,7 +22,7 @@ related_articles:
 description: "Composition and individuation are two faces of one mereological question; the de-combination problem is the hinge where consciousness resists the part-whole relation both ways."
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-06-07
 last_curated:
 last_deep_review: 2026-07-16T00:08:06+00:00
@@ -58,7 +58,7 @@ The claim is deliberately calibrated. The Map reads the convergence of compositi
 
 The Special Composition Question — Peter van Inwagen's name (*Material Beings*, 1990) for the question of when some objects compose a further object — has three broad families of answer. *Universalism* says any collection composes something, generating an ontology in which your shoe and a distant galaxy form an object. *Nihilism* says composition never happens: there are only simples "arranged tablewise," and no genuine wholes at all. *Restricted composition* says some collections compose and others do not, and owes an account of the restriction that does not collapse into arbitrariness.
 
-What makes the restricted answer interesting for the philosophy of mind is where its most serious proposals land. As [[consciousness-and-the-metaphysics-of-composition]] sets out in full, three programmes that share almost no premises arrive in a common neighbourhood. Van Inwagen's organicism restricts composition to cases where the activity of simples constitutes a *life*. Trenton Merricks' eliminativism (*Objects and Persons*, 2001) keeps only composites with irreducible causal powers, and argues that conscious organisms alone escape elimination because consciousness fails even to globally supervene on the microphysical. Kelvin McQueen and Naotsugu Tsuchiya (2023) make composition track maximised integrated information (Φ) — the integrated structure that consciousness is *suspected* to involve — though they pointedly decouple that composition criterion from consciousness itself.
+What makes the restricted answer interesting for the philosophy of mind is where its most serious proposals land. As [[consciousness-and-the-metaphysics-of-composition]] sets out in full, three programmes, the third built partly on the other two, arrive in a common neighbourhood. Van Inwagen's organicism restricts composition to cases where the activity of simples constitutes a *life*. Trenton Merricks' eliminativism (*Objects and Persons*, 2001) keeps only composites with irreducible causal powers, and argues that conscious organisms alone escape elimination because consciousness fails even to globally supervene on the microphysical. Kelvin McQueen and Naotsugu Tsuchiya (2023) make composition track maximised integrated information (Φ) — the integrated structure that consciousness is *suspected* to involve — though they pointedly decouple that composition criterion from consciousness itself.
 
 The convergence is real only after abstraction: van Inwagen reaches organic life-unity, McQueen and Tsuchiya reach an information measure they refuse to identify with experience, and only Merricks names consciousness directly. The honest reading is that these heterogeneous criteria cluster around *the domain where consciousness tends to occur*, not that they jointly prove consciousness is the criterion. And the convergence faces strong [[composition-question-rivals|rivals the Map does not defeat on neutral ground]]. The first is [[composition-question-rivals#information-compression-composition|information-compression composition]]: Alexander Bird's thesis (2023) that parts compose exactly when treating them as one compresses the world's description — a fully non-conscious, ostensibly objective answer, refined by Majid Beni's thermodynamic-depth constraint (2025). The second, deeper, rival is [[composition-question-rivals#metaontological-deflationism|metaontological deflationism]]: Amie Thomasson's easy ontology and Eli Hirsch's quantifier variance hold that there is no deep compositional fact for *any* criterion to track. If the deflationist is right, the convergence dissolves into an artefact of how disputants regiment the word "object." The Map's reply to both is a framework-boundary one, not a refutation — it presses the standing burden of explaining why our compositional intuitions cluster so persistently around organised, integrated systems, while granting that pressing a burden is not winning the argument.
 
@@ -106,7 +106,7 @@ The lines of support here carry different weights and should not be summed. The 
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] and [[tenets#^no-many-worlds|No Many Worlds]].** These tenets do the tie-breaking work the mereology cannot. Where the compositional data leave dualist interaction and panpsychist constitution matched, the Map's reading of consciousness as a distinct interacting category — biasing quantum indeterminacies at an interface, in a single definite world with [[consciousness-and-the-metaphysics-of-individuation|determinate subjects]] rather than branch-relative ones — is a constrained commitment, openly tenet-driven, not a result the metaphysics of composition secures on its own.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]].** Universalism and nihilism are simpler than restricted composition; empty individualism is simpler than primitive thisness; monism is simpler than dualism. In each case the simpler answer purchases its economy by eliminating or redescribing the phenomenon — the conscious subject — whose mereological behaviour is the thing to be explained. The Map's refusal to let the simpler ontology settle a phenomenon several independent analyses treat as fundamental is the fifth tenet in action.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]].** Universalism and nihilism are simpler than restricted composition; empty individualism is simpler than primitive thisness; monism is simpler than dualism. In each case the simpler answer purchases its economy by eliminating or redescribing the phenomenon — the conscious subject — whose mereological behaviour is the thing to be explained. The Map's refusal to let the simpler ontology settle a phenomenon several analyses treat as fundamental is the fifth tenet in action.
 
 ## Source Articles
 
