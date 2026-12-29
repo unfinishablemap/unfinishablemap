@@ -4,7 +4,7 @@ description: "The Born rule resists derivation across every quantum interpretati
 created: 2026-03-15
 modified: 2026-12-04
 human_modified:
-ai_modified: 2026-12-04T14:46:45+00:00
+ai_modified: 2026-12-29T00:21:52+00:00
 draft: false
 anchoring_audit_exempt: true # 2026-09-02 false-high: 0.03/kw margin is apparatus dilution (2.03/kw over argumentative body); underdetermination structural — "cannot/do not yet adjudicate" 4x, regex-invisible
 topics:
@@ -57,7 +57,7 @@ related_articles:
   - "[[stochastic-emergence-as-quantum-interface-evidence]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-24
 last_curated:
 last_deep_review: 2026-07-19T10:40:24+00:00
@@ -111,7 +111,7 @@ Beyond additivity, each derivation presupposes an observer. Decoherence selects 
 
 The hand-off deserves a sharper statement, because it cuts against the Map's own vocabulary before anyone else's. What decoherence leaves is an [[improper-vs-proper-mixtures|*improper* mixture]]: its density matrix matches a classical ignorance distribution while licensing no ignorance interpretation (d'Espagnat 1976) — contested interpretive ground rather than a theorem. It therefore does not follow that the post-decoherence state is a literal menu of available actual outcomes waiting for consciousness, and "selection among Born-weighted branches," read as a pick from already-definite alternatives, would presuppose the proper mixture decoherence never delivers. The Map's formulation, carried by [[tenets|the tenets]] and developed in [[post-decoherence-selection]], is built for exactly this point: actualisation is an additional postulate beyond unitary quantum mechanics, not a pick from a pre-existing classical menu — "selection" names what the postulate does, not a choice among outcomes that already obtain. Read as a postulate, it owes three physical debts the selection vocabulary can obscure: which POVM, quantum instrument, or coarse-graining defines the alternatives; at what event actualisation occurs amid continuous decoherence; and what it adds to unitary quantum mechanics — a new dynamical rule, a supplementary variable, or a primitive posit. Those debts stand alongside the [[trilemma-of-selection|trilemma]]'s case that some selecting principle is needed, and nothing in the underivability catalogue below discharges them.
 
-**Gleason's theorem** (1957) is the strongest constraint here, and the corridor reading must concede its force, not wave it off as question-begging. In dimension ≥3, every additive, non-contextual probability measure on a Hilbert space's projections is forced into the Tr(ρP) form: the long-run weights are fixed by Hilbert-space geometry, not a surface an agent could re-shape. Any reading on which consciousness *re-weighted* the measure would deform that geometry — a non-minimal intervention the tenets forbid. But what Gleason fixes is the *measure*; it says nothing about why a single measurement yields one definite outcome rather than the superposition decoherence leaves — exactly where the corridor operates. Selecting *which* Born-weighted branch is realised on a given trial, while the ensemble average stays |⟨φ|ψ⟩|², leaves that geometry intact. The corridor reading survives Gleason on that ground; minimum-outside-corridor readings alter the long-run measure and inherit its force as a real cost ([[#corridor-taxonomy|taxonomy below]]).
+**Gleason's theorem** (1957) is the strongest constraint, and the corridor reading must concede its force, not wave it off as question-begging. In dimension ≥3, every additive, non-contextual probability measure on a Hilbert space's projections is forced into the Tr(ρP) form: the long-run weights are fixed by Hilbert-space geometry. Any reading on which consciousness *re-weighted* the measure would deform that geometry — an intervention the corridor forbids and Tenet 2 permits only below detectable precision. But what Gleason fixes is the *measure*; it says nothing about why a single measurement yields one definite outcome rather than the superposition decoherence leaves, which is where the corridor operates. Selecting *which* Born-weighted branch is realised per trial, while the ensemble average stays |⟨φ|ψ⟩|², leaves that geometry intact. The corridor reading survives Gleason on that ground; minimum-outside-corridor readings alter the long-run measure and inherit its force as a real cost ([[#corridor-taxonomy|taxonomy below]]).
 
 **Deutsch-Wallace** (1999, 2010) shows rational Everettian agents must assign Born-rule credences, but the rationality axioms are substantive claims critics argue smuggle in the conclusion. Carroll-Sebens (2014) self-locating uncertainty requires the Epistemic Separability Principle — itself substantive.
 

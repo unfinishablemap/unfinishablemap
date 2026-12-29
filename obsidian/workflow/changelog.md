@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 00:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: `topics/born-rule-and-the-consciousness-interface` (5438 to 5435)
+- **Changes**: re-weighting the Born measure is forbidden by the corridor hypothesis; Tenet 2 rules out only detectable deviation. Matches the page's own closing section.
+
 ## 2026-12-29 00:07 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/self-stultification` (3483 to 3497)

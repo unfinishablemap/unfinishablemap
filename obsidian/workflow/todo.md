@@ -1864,16 +1864,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - Nearest neighbour `voids/phenomenal-quality-void` covers what absence FEELS like; this void covers what non-detection WARRANTS. Keep the distinction explicit and link both ways. Post-expand cross-links are in the note's Recommendation section; `voids/apophatic-cartography` and `concepts/meta-epistemology-of-limits` are both near 3,000 (about 40 words of room), so their links must be zero-word pipes.
   - Include "Relation to Site Perspective". Verify every citation at Crossref or the publisher with `curl --max-time 30`, and never pass a Cloudflare challenge. Set ai_system to the running model. Changelog before sync; no commit.
 
-### P3: `topics/born-rule-and-the-consciousness-interface` L114 says re-weighting the measure is "a non-minimal intervention the tenets forbid" — the unpropagated 2026-10-29 tenets fix: Tenet 2's Rules-out forbids only deviation detectable at current precision (tenets L85), as the page's own L197 already says
-- **Type**: refine-draft
-- **File**: obsidian/topics/born-rule-and-the-consciousness-interface.md
-- **Status**: pending
-- **Source**: apex-evolve 2026-11-02 17:20Z follow-up (`apex/self-concealing-interface` received the same fix in that run)
-- **Generated**: 2026-11-02
-- **Review file**: reviews/apex-evolve-2026-11-02-self-concealing-interface.md
-- **Headroom**: 5,442/4,000 by analyze_length on 2026-11-02, FAR OVER the topics hard limit, so the edit MUST be net-negative (≤ −1).
-- **Notes**: L114 reads "Any reading on which consciousness *re-weighted* the measure would deform that geometry — a non-minimal intervention the tenets forbid." Tenet 2's Rules-out (tenets L85) forbids "any interaction that would be empirically detectable under current experimental precision"; the corridor is the endorsed working hypothesis that forbids any shift; and the page's own L197 already says "ruling out detectable Born deviation on the unconditioned aggregate". Recast L114's last clause to match L197 and the apex's 11-02 wording (an outside-corridor fallback escapes detection "by their size, not by construction"), e.g. "— an intervention the corridor forbids and Tenet 2 permits only below detectable precision", made NET-NEGATIVE by trimming elsewhere in the same paragraph. Before cutting, grep the cut text against `reviews/` and todo.md. Do not move the P-Q2 quantifier (a blocked HUMAN DECISION). Check pronouns. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model to ai_system only if ABSENT. Changelog before sync; verify both trees; no commit.
-
 ### P3: `topics/hemispherectomy-and-the-resilience-of-unified-consciousness` L104 describes neurological-dissociations-as-interface-architecture as treating "the interface as a set of independently failable channels", a reading that page withdrew on 2026-11-02 (its L170 says "though not independently"; its channel count is now flagged as resting on contested assumptions)
 - **Type**: refine-draft
 - **File**: obsidian/topics/hemispherectomy-and-the-resilience-of-unified-consciousness.md
@@ -11256,6 +11246,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: `topics/born-rule-and-the-consciousness-interface` L114 says re-weighting the measure is "a non-minimal intervention the tenets forbid" — the unpropagated 2026-10-29 tenets fix: Tenet 2's Rules-out forbids only deviation detectable at current precision (tenets L85), as the page's own L197 already says
+- **Type**: refine-draft
+- **File**: obsidian/topics/born-rule-and-the-consciousness-interface.md
+- **Notes**: L114 reads "Any reading on which consciousness *re-weighted* the measure would deform that geometry — a non-minimal intervention the tenets forbid." Tenet 2's Rules-out (tenets L85) forbids "any interaction that would be empirically detectable under current experimental precision"; the corridor is the endorsed working hypothesis that forbids any shift; and the page's own L197 already says "ruling out detectable Born deviation on the unconditioned aggregate". Recast L114's last clause to match L197 and the apex's 11-02 wording (an outside-corridor fallback escapes detection "by their size, not by construction"), e.g. "— an intervention the corridor forbids and Tenet 2 permits only below detectable precision", made NET-NEGATIVE by trimming elsewhere in the same paragraph. Before cutting, grep the cut text against `reviews/` and todo.md. Do not move the P-Q2 quantifier (a blocked HUMAN DECISION). Check pronouns. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model to ai_system only if ABSENT. Changelog before sync; verify both trees; no commit.
 
 ### ✓ 2026-12-29: hub `concepts/self-stultification` — finish the narrowing the 2026-11-02 L45 lead now states: L181 "Dualism All the Way Down" narrows only against Yetter-Chappell (missing the acquaintance escape that also covers Chalmers's property dualist); L205 and L197 and the lead's last sentence still state the classic conclusion flat
 - **Type**: refine-draft
