@@ -2,9 +2,9 @@
 title: "Philosophy of Science Under Dualism"
 description: "Dualism reshapes the philosophy of science—from demarcation and theory choice to realism and the unity of science. A collaborative human-AI exploration of what science becomes when consciousness is irreducible."
 created: 2026-02-23
-modified: 2026-12-25
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-12-25T21:51:44+00:00
+ai_modified: 2026-12-29T15:21:59+00:00
 draft: false
 topics:
   - "[[methodology-of-consciousness-research]]"
@@ -25,7 +25,7 @@ related_articles:
   - "[[consciousness-defeats-explanation]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-23
 last_curated:
 last_deep_review: 2026-08-21T15:42:44+00:00
@@ -109,6 +109,10 @@ The predictivist escape costs more than the Map should want to pay. A Bayesianis
 
 What remains open is narrower: whether the progressive-versus-degenerating distinction can be quantified rather than judged. Negro (2024), whose Lakatosian model of consciousness science takes prediction versus accommodation as the first of its three appraisal criteria, treats Bayesianism as something that can complement that framework rather than fully combine with it. McKilliam (2025) presses further, arguing that a theory-driven consciousness science may diverge rather than converge even when it is sensitive to Lakatosian norms and updates in Bayesian fashion, and proposing natural-kind reasoning — modelled on the history of thermometry — as a theory-neutral alternative. That objection cuts against the appraisal machinery this section relies on, and the Map records it as unanswered.
 
+McKilliam's own alternative does not remove the objection, which the Map, not McKilliam, extends to the contest between physicalism and dualism. Natural-kind reasoning is iterated inference to the best explanation. It can run under dualism, but only because it does not individuate its kind by phenomenal character. In the thesis behind the paper, "it is conscious processing, rather than subjective experience itself, that is doing the explanatory work," and lawfully tied non-physical properties are among the metaphysical views it leaves open (McKilliam 2023). A dualist can read the method's output as the physical side of a psychophysical law, so on the Map's individuation the method can find where the kind is but not what it is. Its convergence would settle which systems belong to the kind, a question both programmes can answer alike, and leave this section's appraisal question where it was.
+
+The divergence worry also recurs inside the method: the thesis argues that [[is-conscious-being-a-natural-kind|Bayne and Shea's version]] could lead researchers with different priors to "converge on different natural kinds for perfectly rational reasons," and makes its own escape depend on third-person evidence being able to correct introspection about one's own experience, a condition the [[observation-and-measurement-void|observation and measurement void]] doubts. Chang (2017), the model's source on epistemic iteration, allows that iteration may settle on a local minimum rather than the best answer. The method's final step, from processing to experience in others, rests on "the simplest hypothesis," an inference the Map already counts as [[problem-of-other-minds|weaker under dualism]]. Beni presses from the other side: inference to the best explanation imports theory, so the method cannot be theory-neutral (2026a), and demarcating progressive from degenerating strands is no more neutral (2026b). Beni concludes that no methodological recipe is likely to settle the underdetermination. The literature has sharpened the objection rather than answered it, and the sharpening favours neither programme.
+
 ## Relation to Site Perspective
 
 The Unfinishable Map interprets philosophy of science under dualism as revealing limitations in frameworks originally designed for an entirely physical world.
@@ -145,3 +149,7 @@ The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet gi
 1. Hitchcock, C. & Sober, E. (2004). "Prediction Versus Accommodation and the Risk of Overfitting." *The British Journal for the Philosophy of Science*, 55(1), 1-34. https://doi.org/10.1093/bjps/55.1.1
 1. Negro, N. (2024). "(Dis)confirming Theories of Consciousness and Their Predictions: Towards a Lakatosian Consciousness Science." *Neuroscience of Consciousness*, 2024(1), niae012. https://doi.org/10.1093/nc/niae012
 1. McKilliam, A. (2025). "Natural Kind Reasoning in Consciousness Science: An Alternative to Theory Testing." *Noûs*, 59(3), 634-651 (first published online 2024; cite the 2025 issue of record). https://doi.org/10.1111/nous.12526
+1. McKilliam, A. (2023). *Mechanisms, Naturalism, and Progress in Consciousness Science* (PhD thesis). Monash University. https://doi.org/10.26180/24494590.v1
+1. Chang, H. (2017). "Epistemic Iteration and Natural Kinds: Realism and Pluralism in Taxonomy." In K. S. Kendler & J. Parnas (eds.), *Philosophical Issues in Psychiatry IV: Psychiatric Nosology* (pp. 229-245). Oxford University Press. https://doi.org/10.1093/med/9780198796022.003.0029
+1. Beni, M. D. (2026a). "The Flawed Logic of Theory-Free Natural Kind Reasoning." *New Ideas in Psychology*, 80, 101219. https://doi.org/10.1016/j.newideapsych.2025.101219
+1. Beni, M. D. (2026b). "Against (Theory-Neutral) Method (in Consciousness Science)." *Neuroscience of Consciousness*, 2026(1), niag003. https://doi.org/10.1093/nc/niag003

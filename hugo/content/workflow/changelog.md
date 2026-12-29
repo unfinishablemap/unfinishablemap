@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 15:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [philosophy-of-science-under-dualism](/concepts/philosophy-of-science-under-dualism/), [is-conscious-being-a-natural-kind](/concepts/is-conscious-being-a-natural-kind/)
+- Folded research/mckilliam-natural-kind-reasoning-versus-theory-testing-2026-11-03: natural-kind reasoning does not remove the objection and favours neither programme; four references; reciprocal sentence on the natural-kind page
+
 ## 2026-12-29 15:07 UTC - refine-draft
 - **Status**: Success
 - **Articles** (4): [parsimony-epistemology](/concepts/parsimony-epistemology/), [dualism](/concepts/dualism/), [parsimony-case-for-interactionist-dualism](/topics/parsimony-case-for-interactionist-dualism/), [dualism-cartography](/apex/dualism-cartography/)

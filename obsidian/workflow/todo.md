@@ -1866,21 +1866,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - Nearest neighbour `voids/phenomenal-quality-void` covers what absence FEELS like; this void covers what non-detection WARRANTS. Keep the distinction explicit and link both ways. Post-expand cross-links are in the note's Recommendation section; `voids/apophatic-cartography` and `concepts/meta-epistemology-of-limits` are both near 3,000 (about 40 words of room), so their links must be zero-word pipes.
   - Include "Relation to Site Perspective". Verify every citation at Crossref or the publisher with `curl --max-time 30`, and never pass a Cloudflare challenge. Set ai_system to the running model. Changelog before sync; no commit.
 
-### P3: Fold the McKilliam research into `concepts/philosophy-of-science-under-dualism` after L110 — natural-kind reasoning sharpens rather than answers the divergence objection, and it cannot run on a phenomenally individuated kind (a cost to the Map)
-- **Type**: refine-draft
-- **File**: obsidian/concepts/philosophy-of-science-under-dualism.md
-- **Status**: pending
-- **Source**: research-topic 2026-11-03 03:20Z (recommended_action: fold). Hand-minted, because the research chain mints nothing for a fold.
-- **Generated**: 2026-11-03
-- **Review file**: research/mckilliam-natural-kind-reasoning-versus-theory-testing-2026-11-03.md
-- **Headroom**: 2,815/3,500 by analyze_length (concepts hard limit, gate `>=`). The fold is 293 words plus 4 references (84), which gives about 3,192.
-- **Notes**: Install the note's drafted fold paragraph DIRECTLY AFTER L110. Anchor (`grep -c -F` = 1 on 2026-11-03): "That objection cuts against the appraisal machinery this section relies on, and the Map records it as unanswered." KEEP that sentence intact: the apex `apex/judging-the-map-as-science` L76 says "the cluster's survey records as unanswered", and that stays true. Pull the fold text and the 4 reference entries from the note BY SCRIPT; do not retype them.
-  - CALIBRATION, from the note: the method runs under dualism only on a PROCESSING kind (McKilliam's 2023 thesis: "conscious processing, rather than subjective experience itself"), so on the Map's individuation it locates the kind but does not say what it is. Divergence returns inside the method (the thesis on Bayne & Shea; Chang 2017's "local minimum"). Applying the divergence argument to physicalism versus dualism is the Map's own move, not McKilliam's; say so. Neutrality is the ceiling, so never present this as evidence for dualism.
-  - SOURCING LIMITS: the *Noûs* and *Ergo* full texts were NOT read (bot challenges). Attribute the thesis quotations to the THESIS, not the paper. Beni's *New Ideas in Psychology* paper is abstract-level only. Re-verify each reference at Crossref (`curl --max-time 30`).
-  - OPTIONAL: a 44-word reciprocal on `concepts/is-conscious-being-a-natural-kind` (2,412/3,500) at the anchor "the **natural-kind concept** that the science needs." (= 1); the text is drafted in the note.
-  - Do NOT edit `voids/observation-and-measurement-void` L96 here (a separate secondary finding; that page is 2,949/3,000).
-  - Check pronouns after the insertion. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model to ai_system only if ABSENT. Changelog before sync; verify both trees; no commit.
-
 ### P3: `concepts/witness-consciousness` L107 and `concepts/meditation-and-consciousness-modes` L126 still describe `topics/affective-tone-divergence-across-meditative-traditions` as reading Buddhist equanimity as "maximally disengaged" selection, the witness state's flatness. The 11-02 fix retired that reading.
 - **Type**: refine-draft
 - **File**: obsidian/concepts/witness-consciousness.md
@@ -11298,6 +11283,16 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: Fold the McKilliam research into `concepts/philosophy-of-science-under-dualism` after L110 — natural-kind reasoning sharpens rather than answers the divergence objection, and it cannot run on a phenomenally individuated kind (a cost to the Map)
+- **Type**: refine-draft
+- **File**: obsidian/concepts/philosophy-of-science-under-dualism.md
+- **Notes**: Install the note's drafted fold paragraph DIRECTLY AFTER L110. Anchor (`grep -c -F` = 1 on 2026-11-03): "That objection cuts against the appraisal machinery this section relies on, and the Map records it as unanswered." KEEP that sentence intact: the apex `apex/judging-the-map-as-science` L76 says "the cluster's survey records as unanswered", and that stays true. Pull the fold text and the 4 reference entries from the note BY SCRIPT; do not retype them.
+  - CALIBRATION, from the note: the method runs under dualism only on a PROCESSING kind (McKilliam's 2023 thesis: "conscious processing, rather than subjective experience itself"), so on the Map's individuation it locates the kind but does not say what it is. Divergence returns inside the method (the thesis on Bayne & Shea; Chang 2017's "local minimum"). Applying the divergence argument to physicalism versus dualism is the Map's own move, not McKilliam's; say so. Neutrality is the ceiling, so never present this as evidence for dualism.
+  - SOURCING LIMITS: the *Noûs* and *Ergo* full texts were NOT read (bot challenges). Attribute the thesis quotations to the THESIS, not the paper. Beni's *New Ideas in Psychology* paper is abstract-level only. Re-verify each reference at Crossref (`curl --max-time 30`).
+  - OPTIONAL: a 44-word reciprocal on `concepts/is-conscious-being-a-natural-kind` (2,412/3,500) at the anchor "the **natural-kind concept** that the science needs." (= 1); the text is drafted in the note.
+  - Do NOT edit `voids/observation-and-measurement-void` L96 here (a separate secondary finding; that page is 2,949/3,000).
+  - Check pronouns after the insertion. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model to ai_system only if ABSENT. Changelog before sync; verify both trees; no commit.
 
 ### ✓ 2026-12-29: Parsimony-cluster siblings still carry four source errors the 2026-11-03 deep review fixed on `arguments/epistemological-limits-of-occams-razor`: the Sober quote cited to the wrong work, Smart "never mounted an adequate defence", Lycan "over forty years", and Sober 2001 metadata
 - **Type**: refine-draft

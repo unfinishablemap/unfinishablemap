@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-15
-ai_modified: 2026-11-09 01:02:49+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-29 15:21:59+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[phenomenal-sorites-problem]]'
@@ -10,7 +10,7 @@ concepts:
 - '[[degrees-of-consciousness]]'
 - '[[phenomenal-consciousness]]'
 created: 2026-07-15
-date: &id001 2026-11-05
+date: &id001 2026-12-29
 description: A human-AI synthesis testing whether 'conscious being' is a Boyd-style
   homeostatic property cluster or a sharp, essence-like joint — and what the choice
   implies for dualism.
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-05 15:18:50+00:00
-lastmod: 2026-11-09 01:02:49+00:00
+lastmod: 2026-12-29 15:21:59+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -58,7 +58,7 @@ The template has a second application inside the Map. [Whether valence is a natu
 
 ## Can consciousness be a natural kind at all?
 
-The closest existing work to this article's question is Nicholas Shea's "Methodological Encounters with the Phenomenal Kind" (2012), which argues that phenomenal consciousness **can and should be studied as a natural kind**. Shea frames it through "nomological clusters" — properties clustering under natural laws — a natural-kind *methodology* closely related to HPC but not labelled as such, and one that needs no intrinsic essence, only reliable inductive support. Bayne and Shea's "Consciousness, Concepts, and Natural Kinds" (2020) develops the practical payoff: treating consciousness as a natural kind is among the most promising routes to *validating measures of consciousness* in hard cases — infants, brain-damaged patients, non-human animals, and AI — and they carefully distinguish the **phenomenal concept** of consciousness from the **natural-kind concept** that the science needs.
+The closest existing work to this article's question is Nicholas Shea's "Methodological Encounters with the Phenomenal Kind" (2012), which argues that phenomenal consciousness **can and should be studied as a natural kind**. Shea frames it through "nomological clusters" — properties clustering under natural laws — a natural-kind *methodology* closely related to HPC but not labelled as such, and one that needs no intrinsic essence, only reliable inductive support. Bayne and Shea's "Consciousness, Concepts, and Natural Kinds" (2020) develops the practical payoff: treating consciousness as a natural kind is among the most promising routes to *validating measures of consciousness* in hard cases — infants, brain-damaged patients, non-human animals, and AI — and they carefully distinguish the **phenomenal concept** of consciousness from the **natural-kind concept** that the science needs. That distinction lets the method run under dualism, and it also limits what the method can deliver: cluster evidence is graded, so in borderline cases it cannot by itself locate the sharp on/off joint argued for below. [McKilliam's iterative version](/concepts/philosophy-of-science-under-dualism/#can-bayesian-confirmation-break-the-deadlock) meets the same limit.
 
 This is where the novelty of the present article has to be scoped honestly. Shea and Bayne–Shea have already argued that consciousness can be a natural kind. What they have *not* done is run that thesis through Boyd's specific HPC apparatus and read the result as a fork between materialism and dualism. Their verdict is materialist-friendly and essence-free, and it does not engage the dualist sharp-boundary alternative at all. The claim to novelty here is narrow and specific: the wiring of **HPC's constitutive boundary-vagueness** to the **sharpness intuition** to a **dualist ground for sharpness**. Every component is borrowed; only the circuit is new.
 

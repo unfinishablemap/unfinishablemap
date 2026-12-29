@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 15:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [[concepts/philosophy-of-science-under-dualism]], [[concepts/is-conscious-being-a-natural-kind]]
+- Folded research/mckilliam-natural-kind-reasoning-versus-theory-testing-2026-11-03: natural-kind reasoning does not remove the objection and favours neither programme; four references; reciprocal sentence on the natural-kind page
+
 ## 2026-12-29 15:07 UTC - refine-draft
 - **Status**: Success
 - **Articles** (4): [[concepts/parsimony-epistemology]], [[concepts/dualism]], [[topics/parsimony-case-for-interactionist-dualism]], [[apex/dualism-cartography]]
