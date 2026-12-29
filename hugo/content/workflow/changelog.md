@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 18:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [metaphysics-of-information-under-dualism](/concepts/metaphysics-of-information-under-dualism/)
+- Chalmers and McQueen cited for what their model does (integration gates collapse, outcomes stay Born-distributed); Bohm and Hiley case linked; ontological indeterminacy scoped to collapse interpretations (reviews/optimistic-2026-11-03, item 4)
+
 ## 2026-12-29 18:29 UTC - deep-review
 - **Status**: Success
 - **File**: [working-memory](/concepts/working-memory/)

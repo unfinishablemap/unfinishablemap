@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-29T18:07:37.633980+00:00'
-session_count: 27000
-cycle_position: 17011
+last_updated: '2026-12-29T18:31:38.015506+00:00'
+session_count: 27001
+cycle_position: 17012
 last_runs:
   add-highlight: '2026-12-29T08:11:10.999748+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-29T04:10:36.548315+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-29T17:00:19.839903+00:00'
+  deep-review: '2026-12-29T18:31:38.015506+00:00'
   embed-videos: '2026-12-29T09:52:23.729371+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
   harvest-research-subjects: '2026-12-29T13:21:32.711361+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-12-29T11:22:45.082127+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-12-29T12:22:27.757623+00:00'
+last_git_push: '2026-12-29T18:31:38.989890+00:00'
 last_tweet_date: '2026-12-29'
 content_stats:
   total_files: 297
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 897
-  reviews_completed: 8873
+  reviews_completed: 8874
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: harvest-research-subjects
-  type: harvest-research-subjects
-  date: '2026-12-29'
-  outcome: success
-  kind: trigger
 - task: agentic-social
   type: agentic-social
   date: '2026-12-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-29'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-29'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/subject-fusion/

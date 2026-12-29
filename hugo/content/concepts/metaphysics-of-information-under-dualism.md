@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-11-20 01:01:35+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-29 18:36:44+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -16,7 +16,7 @@ concepts:
 - '[[symbol-grounding-problem]]'
 - '[[teleosemantics]]'
 created: 2026-02-23
-date: &id001 2026-02-23
+date: &id001 2026-12-29
 description: What is information's ontological status when mind and matter are genuinely
   distinct? Exploring whether information is physical, mental, neutral, or a bridge
   category under dualist metaphysics.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-20 01:01:35+00:00
-lastmod: 2026-11-20 01:01:35+00:00
+lastmod: 2026-12-29 18:36:44+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -95,7 +95,7 @@ The interface-medium position faces its own serious challenges:
 
 **The specification problem.** Saying information is the "medium" of interaction relocates rather than solves [the interface specification problem](/topics/the-interface-problem/). Which physical information states serve as interface points? What determines which neural patterns have phenomenal correlates and which do not? The view needs selection criteria it does not yet provide.
 
-**Proximity to [neutral monism](/concepts/neutral-monism/).** If information is the structural correspondence between physical and phenomenal, a critic can ask: what distinguishes this from Option 3 with different labelling? The Map's answer is that information-as-interface is a *relation* between two irreducible domains, not a *substance* underlying them. But this distinction is subtle, and the view must continually demonstrate it rather than merely assert it.
+**Proximity to [neutral monism](/concepts/neutral-monism/).** If information is the structural correspondence between physical and phenomenal, a critic can ask: what distinguishes this from Option 3 with different labelling? The Map's answer is that information-as-interface is a *relation* between two irreducible domains, not a *substance* underlying them. But this distinction is subtle, and the view must continually demonstrate it rather than merely assert it. [Bohm and Hiley's active information](/concepts/bohm-implicate-order-and-active-information/) is one place the demonstration is run: Pylkkänen reads active information as the bridge between mind and matter, its authors read it monistically, and the Map borrows the channel while declining the monism.
 
 **The direction problem.** The view claims consciousness biases which physical information states become actual. But "biasing" is itself an informational notion—it involves selecting among alternatives. If the interface medium is what makes selection possible, and selection is what produces the interface, the account risks circularity. Breaking this circle requires showing that the psychophysical laws governing the interface are fundamental rather than derived from either domain.
 
@@ -131,9 +131,9 @@ A persistent objection to interactionist dualism is the *causal exclusion proble
 
 The sharpened objection: physical information processing in the brain is causally complete. Every neural state follows from prior neural states according to physical law. Consciousness is informationally redundant—the brain's physical information is sufficient to determine its behaviour.
 
-The response from the Map's framework: physical information processing is *not* causally complete at quantum indeterminacies. Where quantum mechanics leaves outcomes undetermined, no amount of physical information determines which outcome occurs. Consciousness acts at precisely these gaps—biasing which of several physically permitted outcomes becomes actual (Chalmers & McQueen 2022 develop this connection between consciousness and collapse in detail). The information contributed by consciousness is not redundant because the physical information was *insufficient*. For how this plays out through attention as the selection mechanism, see [the attention-as-causal-bridge model](/apex/attention-as-causal-bridge/).
+The response from the Map's framework: physical information processing is *not* causally complete at quantum indeterminacies. Where quantum mechanics leaves outcomes undetermined, no amount of physical information determines which outcome occurs. Consciousness acts at precisely these gaps—biasing which of several physically permitted outcomes becomes actual. The information contributed by consciousness is not redundant because the physical information was *insufficient*. For how this plays out through attention as the selection mechanism, see [the attention-as-causal-bridge model](/apex/attention-as-causal-bridge/).
 
-The gaps consciousness fills are not due to ignorance of physical law but are structural features of quantum mechanics itself. The indeterminacy is not epistemic (we don't know the outcome) but ontological (there is no fact about the outcome until measurement). Consciousness fills a genuine ontological vacancy, not an epistemic one. The standard objection—that [decoherence](/concepts/decoherence/) destroys quantum superpositions too rapidly for neural-scale effects—targets the *mechanism* but not the *principle*: even after decoherence selects a measurement basis, the outcome within that basis remains undetermined and available for conscious selection (see [consciousness-and-causal-powers](/topics/consciousness-and-causal-powers/) for the detailed framework). A harder challenge, which the Map holds open, is whether a contribution that leaves Born statistics exact is selection at all ([P-Q3](/positions/quantum-interface/#p-q3)).
+The gaps consciousness fills are not due to ignorance of physical law but are structural features of quantum mechanics itself. On collapse interpretations the indeterminacy is ontological rather than epistemic: there is no fact about the outcome until measurement, not merely a fact we do not know. Consciousness fills a genuine ontological vacancy, not an epistemic one. The standard objection—that [decoherence](/concepts/decoherence/) destroys quantum superpositions too rapidly for neural-scale effects—targets the *mechanism* but not the *principle*: even after decoherence selects a measurement basis, the outcome within that basis remains undetermined and available for conscious selection (see [consciousness-and-causal-powers](/topics/consciousness-and-causal-powers/) for the detailed framework). A harder challenge, which the Map holds open, is whether a contribution that leaves Born statistics exact is selection at all ([P-Q3](/positions/quantum-interface/#p-q3)).
 
 ## What Information Cannot Be Under Dualism
 
@@ -141,7 +141,7 @@ Several popular positions on information become untenable if dualism is true:
 
 **Information cannot be substrate-independent in the strong sense.** The functionalist claim that "the same information" can be realised in any physical substrate implies that information is purely structural—and if purely structural, it cannot carry phenomenal content. Under dualism, the *physical* aspect of information may be substrate-independent (a bit is a bit whether stored in silicon or carbon), but the *phenomenal* aspect is tied to the specific interface between consciousness and its physical substrate. This is why the Map challenges [organisational invariance](/concepts/functionalism/)—a widely held principle—arguing that substrate matters because the mind-matter interface depends on the specific physics of the substrate.
 
-**Information cannot be identical to consciousness.** [Integrated Information Theory](/concepts/integrated-information-theory/) identifies consciousness with integrated information (Φ). Under dualism, this is a category error. Consciousness is ontologically distinct from any physical quantity, however sophisticated. IIT's Φ may *correlate* with consciousness—may even be a necessary condition for consciousness to interface with a physical system—but it cannot *be* consciousness.
+**Information cannot be identical to consciousness.** [Integrated Information Theory](/concepts/integrated-information-theory/) identifies consciousness with integrated information (Φ). Under dualism, this is a category error. Consciousness is ontologically distinct from any physical quantity, however sophisticated. IIT's Φ may *correlate* with consciousness—may even be a necessary condition for consciousness to interface with a physical system—but it cannot *be* consciousness. Chalmers and McQueen (2022) give integration a role of this sort in physics: in their model, integration structure [gates when collapse occurs](/topics/born-rule-and-the-consciousness-interface/#corridor-taxonomy) while outcomes stay Born-distributed, and they hold that the consciousness-collapse thesis need not lead to dualism.
 
 **Information cannot be ontologically fundamental in a way that dissolves the mind-matter distinction.** If information is the fundamental substance and mind and matter are both "made of" information, dualism collapses into a form of neutral monism. The Map holds that the mind-matter distinction is real, not a perspectival artefact of some deeper informational unity.
 

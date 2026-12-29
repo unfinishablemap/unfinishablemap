@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 18:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/metaphysics-of-information-under-dualism]]
+- Chalmers and McQueen cited for what their model does (integration gates collapse, outcomes stay Born-distributed); Bohm and Hiley case linked; ontological indeterminacy scoped to collapse interpretations (reviews/optimistic-2026-11-03, item 4)
+
 ## 2026-12-29 18:29 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/working-memory]]
