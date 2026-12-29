@@ -2,9 +2,9 @@
 title: "Meditation and Consciousness Modes"
 description: "Active selection and passive witnessing as two consciousness modes. Neuroscience tracks an effortful/effortless axis rather than two separate brain signatures."
 created: 2026-01-18
-modified: 2026-12-16
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-16T12:43:44+00:00
+ai_modified: 2026-12-29T16:36:39+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -28,7 +28,7 @@ related_articles:
   - "[[altered-states-of-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-18
 last_curated: null
 last_deep_review: 2026-07-25T19:35:30+00:00
@@ -124,7 +124,7 @@ The Zen tradition's *shikantaza* ("just sitting") represents radical witness mod
 
 These traditions are not independent witnesses—the Tibetan stages descend from Asaṅga's Indian scheme, Zen from Chan and Chan from Indian Buddhism—so the convergence carries the weight of one lineage's pattern in regional variants rather than of several confirmations.
 
-The [[comparative-phenomenology-of-meditative-traditions|comparative phenomenology of meditative traditions]] extends this analysis to three convergence zones and their divergences; [[affective-tone-divergence-across-meditative-traditions|affective tone divergence]] applies the two-mode framework to one of them, reading Buddhist flatness as the signature of maximally disengaged selection—a serious-but-unconfirmed hypothesis.
+The [[comparative-phenomenology-of-meditative-traditions|comparative phenomenology of meditative traditions]] extends this analysis to three convergence zones and their divergences; [[affective-tone-divergence-across-meditative-traditions|affective tone divergence]] applies the two-mode framework to one of them, reading fourth-*jhāna* flatness as the signature of selection thinning out—a serious-but-unconfirmed hypothesis.
 
 ## Relation to the Quantum Zeno Mechanism
 

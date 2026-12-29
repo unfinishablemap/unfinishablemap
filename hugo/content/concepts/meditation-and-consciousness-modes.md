@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-16 12:43:44+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-29 16:36:39+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[attention-as-interface]]'
@@ -17,14 +17,14 @@ concepts:
 - '[[default-mode-network]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-18
-date: &id001 2026-12-16
+date: &id001 2026-12-29
 description: Active selection and passive witnessing as two consciousness modes. Neuroscience
   tracks an effortful/effortless axis rather than two separate brain signatures.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 19:35:30+00:00
-lastmod: 2026-12-16 12:43:44+00:00
+lastmod: 2026-12-29 16:36:39+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -127,7 +127,7 @@ The Zen tradition's *shikantaza* ("just sitting") represents radical witness mod
 
 These traditions are not independent witnesses—the Tibetan stages descend from Asaṅga's Indian scheme, Zen from Chan and Chan from Indian Buddhism—so the convergence carries the weight of one lineage's pattern in regional variants rather than of several confirmations.
 
-The [comparative phenomenology of meditative traditions](/topics/comparative-phenomenology-of-meditative-traditions/) extends this analysis to three convergence zones and their divergences; [affective tone divergence](/topics/affective-tone-divergence-across-meditative-traditions/) applies the two-mode framework to one of them, reading Buddhist flatness as the signature of maximally disengaged selection—a serious-but-unconfirmed hypothesis.
+The [comparative phenomenology of meditative traditions](/topics/comparative-phenomenology-of-meditative-traditions/) extends this analysis to three convergence zones and their divergences; [affective tone divergence](/topics/affective-tone-divergence-across-meditative-traditions/) applies the two-mode framework to one of them, reading fourth-*jhāna* flatness as the signature of selection thinning out—a serious-but-unconfirmed hypothesis.
 
 ## Relation to the Quantum Zeno Mechanism
 

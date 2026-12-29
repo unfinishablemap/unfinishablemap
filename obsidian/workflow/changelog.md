@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 16:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/meditation-and-consciousness-modes]]
+- Gloss of the affective-tone page brought into line with its corrected text: fourth-jhāna flatness read as selection thinning out, not as maximal disengagement
+
 ## 2026-12-29 16:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [[topics/consciousness-and-the-metaphysics-of-composition]], [[apex/mereology-of-mind]]

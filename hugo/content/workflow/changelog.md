@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 16:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [meditation-and-consciousness-modes](/concepts/meditation-and-consciousness-modes/)
+- Gloss of the affective-tone page brought into line with its corrected text: fourth-jhāna flatness read as selection thinning out, not as maximal disengagement
+
 ## 2026-12-29 16:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [consciousness-and-the-metaphysics-of-composition](/topics/consciousness-and-the-metaphysics-of-composition/), [mereology-of-mind](/apex/mereology-of-mind/)
