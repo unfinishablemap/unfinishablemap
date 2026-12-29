@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-29T04:49:34.803130+00:00'
-session_count: 26947
+last_updated: '2026-12-29T04:59:05.334815+00:00'
+session_count: 26948
 cycle_position: 16980
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2026-12-29T04:04:08.309566+00:00'
   collect-claude-review: '2026-12-29T04:29:24.612285+00:00'
   collect-gemini-review: '2026-12-29T04:49:34.803130+00:00'
-  combine-outer-reviews: '2026-12-28T05:28:25.374246+00:00'
+  combine-outer-reviews: '2026-12-29T04:59:05.334815+00:00'
   commission-chatgpt-review: '2026-12-29T02:09:00.257586+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-29T03:08:55.375651+00:00'
@@ -78,8 +78,8 @@ audit_triple:
     - predictive-processing
     - anaesthesia
     clean_audits: 9
-    flagged_audits: 15
-    last_audit_date: '2026-12-22'
+    flagged_audits: 16
+    last_audit_date: '2026-12-29'
     median_year_lag_threshold: 5
     missing_citation_threshold: 2
     recently_audited:
@@ -93,12 +93,12 @@ audit_triple:
     - basal-and-bioelectric-cognition
     - plant-cognition-and-the-plant-neurobiology-debate
     - ethics-of-consciousness-invertebrate-question
-    - fish-sentience-and-the-teleost-pain-debate
     - neuron-less-animals-sponges-placozoans-and-the-lower-bound-of-cognition
     - bacterial-chemotaxis-and-minimal-biogenic-cognition
     - animal-consciousness
     - brain-organoids-and-the-organoid-intelligence-question
-    total_audits: 24
+    - fish-sentience-and-the-teleost-pain-debate
+    total_audits: 25
   topic_concept_anchoring:
     run_every_n_cycles: 1
 convergence_targets:
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 896
-  reviews_completed: 8862
+  reviews_completed: 8863
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-29'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-29'
   outcome: success
   kind: collect
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2026-12-29'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/voids/observer-selection-void/

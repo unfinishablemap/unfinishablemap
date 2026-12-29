@@ -1,14 +1,29 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-29 04:57:21+00:00
+ai_modified: 2026-12-29 05:11:01+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-29'
-lastmod: 2026-12-29 04:57:21+00:00
+lastmod: 2026-12-29 05:11:01+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-29 05:11 UTC - literature-drift-review
+- **Status**: Success
+- **Article**: [fish-sentience-and-the-teleost-pain-debate](/topics/fish-sentience-and-the-teleost-pain-debate/)
+- **Research area**: fish-sentience
+- **Selection**: every matching page is on `recently_audited`, so the 30-day rule was applied to real audit dates. This page has the oldest `ai_modified` (2026-11-24; last audited the same day) once `plant-cognition` (2026-09-18) is skipped, because its open P3 already owns the citation update
+- **Search**: one WebSearch (extended) on fish pain, analgesia, trade-offs and the pallium; then Europe PMC and Crossref lookups
+- **Median citation year**: 2016 (10 years behind ai_modified). Check 1 fires, but the old citations are the founding papers of the debate and would not justify a task alone
+- **Recent papers found**: 4 peer-reviewed (Ocaña et al. 2026; Schultz 2025; Sneddon, Carlsson & Valentim 2026, abstract only; Gutjahr et al. 2025 on layered goby pallium), plus one opinion paper and one preprint not counted
+- **Missing topically-appropriate**: 2 (Ocaña et al. 2026, goldfish pallial sensory maps, found through Europe PMC and not the WebSearch; Schultz 2025, mixed evidence on surgical opioids). Full text of both opened and the relevant sections read
+- **Empirical-record currency**: 0 `find_superlative_claims` hits; "the first such demonstration in a fish" (Sneddon et al. 2003) checked and stands
+- **Also found**: L60 credits Key (2016) with calling the fish telencephalon "everted"; the word is not in his article
+- **Outcome**: drift-flagged (check 2)
+- **Task generated**: P2 refine-draft on `topics/fish-sentience-and-the-teleost-pain-debate` (Key attribution, 2026 sensory maps, analgesia wording); active tasks 871 to 872
+- **Counters**: total 25, flagged 16, clean 9 (64%, inside the 20–80% window)
 
 ## 2026-12-29 04:57 UTC - combine-outer-reviews
 - **Status**: Success
