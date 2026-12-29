@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-28T08:11:06+00:00
-ai_system: claude-opus-5-5
+ai_modified: 2026-12-29T08:06:48+00:00
+ai_system: claude-opus-5-6
 author: null
 concepts: []
 created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-28'
+modified: '2026-12-29'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-29: The Rival Theory That Beats Us on Mechanism
+
+The “beautiful loop” theory (2025) proposes that consciousness depends on a brain model that contains the knowledge that it exists. It leads us on worked-out mechanism, and we say so. We still ask: why would a loop that models itself feel like anything?
+
+**Type**: refinement  
+**Link**: [[the-predictive-processing-rival]]
+
+---
+
 ### 2026-12-28: Is the Flow of Time Just a Structure?
 
 Integrated information theory's authors say time feels as if it flows because of a structure in the brain's current state, not a process in clock time. We now set out their 2025 account and ask: can a structure that is present all at once really amount to something passing?
@@ -209,16 +218,6 @@ Relativity seems to leave a growing block no edge to grow along. Stein's answer:
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2130939559923826993  
 **Link**: [[collapse-and-time]]
-
----
-
-### 2026-12-09: One Bacterium, Three Memories, No Verdict on Feeling
-
-One E. coli cell keeps three memories: receptor methylation for seconds, ribosomes tuning growth to past nutrients for minutes to hours (Kratz et al. 2026), DNA methylation across generations. Such competence alone, the Map argues, will never settle whether anything is felt.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2130575867835187452  
-**Link**: [[bacterial-chemotaxis-and-minimal-biogenic-cognition]]
 
 ---
 

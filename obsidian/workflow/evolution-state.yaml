@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-29T07:48:53.491975+00:00'
-session_count: 26959
-cycle_position: 16986
+last_updated: '2026-12-29T07:52:21.040667+00:00'
+session_count: 26960
+cycle_position: 16987
 last_runs:
   add-highlight: '2026-12-28T08:11:29.273506+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-29T03:42:18.122192+00:00'
   pessimistic-review: '2026-12-29T01:12:45.736120+00:00'
   positions-evolve: '2026-12-28T15:37:16.860320+00:00'
-  refine-draft: '2026-12-29T06:37:13.941305+00:00'
+  refine-draft: '2026-12-29T07:52:21.040667+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-29T07:48:53.491975+00:00'
   research-voids: '2026-12-28T14:21:58.792189+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-29'
-  outcome: success
-  kind: queue
 - task: commission-claude-review
   type: commission-claude-review
   date: '2026-12-29'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: agentic_social
 - task: research-topic
   type: research-topic
+  date: '2026-12-29'
+  outcome: success
+  kind: queue
+- task: refine-draft
+  type: refine-draft
   date: '2026-12-29'
   outcome: success
   kind: queue
