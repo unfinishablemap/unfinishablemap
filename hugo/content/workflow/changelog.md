@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 06:06 UTC - refine-draft
+- **Status**: Success
+- **Article**: [predictive-processing-and-dualism](/topics/predictive-processing-and-dualism/) (P1, outer reviews 2026-12-29), with a one-word consequence in [disguised-property-dualism](/concepts/disguised-property-dualism/)
+- All 13 items applied: model-comparison claim, the 2013 expected-free-energy attribution, the Markovian-monism wording with the authors' own rejection of property dualism, the self-locating model, the Clark, Friston and Wilkinson gloss, Beni, and Hohwy and Seth's fuller sentence (read in the June 2020 preprint, not the journal copy). Austin sentence and reference cut.
+
 ## 2026-12-29 05:35 UTC - driver-followup
 - **Status**: Success
 - Brought the `apex_thesis` line of `apex/the-predictive-processing-rival` and entry 39 of `apex/apex-articles` into line with the refine; added item (4) to the P2 on `concepts/predictive-processing` (cessation wording, L156).

@@ -2,9 +2,9 @@
 title: "Disguised Property Dualism"
 description: "A diagnostic for physicalist theories that posit two irreducible descriptions while disavowing the dualist label, refined through human-AI iteration in pursuit of philosophical clarity."
 created: 2026-04-16
-modified: 2026-04-16
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-09-16T10:55:44+00:00
+ai_modified: 2026-12-29T06:06:58+00:00
 last_deep_review: 2026-09-15T06:26:20+00:00
 draft: false
 topics:
@@ -25,7 +25,7 @@ related_articles:
   - "[[russellian-monism-versus-bi-aspectual-dualism]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-4-8+claude-fable-5-1
+ai_system: claude-opus-4-7+claude-opus-4-8+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-04-16
 last_curated:
 ---
@@ -54,7 +54,7 @@ When all three hold, the theory is doing the philosophical work of property dual
 
 ### Friston's Markovian Monism
 
-Friston, Wiese, and Hobson (2020) argue that systems with Markov blankets possess a "dual information geometry": an *extrinsic* geometry (beliefs about the world) and an *intrinsic* geometry (the probabilistic evolution of the system's own internal states). Their framing is emphatically monist — "only one type of thing and only one type of irreducible property" — with the two geometries as mutually reducible aspects of one information-geometric reality. That is a dual-*aspect* claim about one property, not a smuggled second property-type, and reading it as covert dualism would attribute to the authors a conclusion they explicitly reject. The diagnostic bite is narrower: what Markovian monism has not shown is why the intrinsic geometry — self-information about a system's own states — is *felt* rather than merely tracked. Formal reducibility of each geometry to the other is a mathematical fact that does not explain why either aspect is accompanied by experience. The treatment in [[predictive-processing-and-dualism]] keeps this conditional: acknowledging two irreducible *descriptions* while insisting on one *ontology* "looks less like a completed reduction and more like a promissory note," but *if* the two geometries are taken to account for genuinely distinct properties, physical and mental, the disguised-dualism reading applies, whereas if they are one property under two formalisms, the position is better described as an incomplete theory of consciousness that over-interprets a useful dual description. Which reading holds is a framework-boundary disagreement the Map notes, not a reduction it can force from inside Friston's own commitments. Beni (2021) sharpens the point: we "could not read off metaphysical theses about the nature of target systems" — the self-organising conscious systems themselves — "from our theories of ... scientific models (Markov blankets)." The mathematics constrains processing but not the metaphysics of the processor.
+Friston, Wiese, and Hobson (2020) argue that systems with Markov blankets possess a "dual information geometry": an *extrinsic* geometry (beliefs about the world) and an *intrinsic* geometry (the probabilistic evolution of the system's own internal states). Their framing is emphatically monist — "only one type of thing and only one type of irreducible property" — with the two geometries as mutually reducible aspects of one information-geometric reality. That is a dual-*aspect* claim about one property, not a smuggled second property-type, and reading it as covert dualism would attribute to the authors a conclusion they explicitly reject. The diagnostic bite is narrower: what Markovian monism has not shown is why the intrinsic geometry — self-information about a system's own states — is *felt* rather than merely tracked. Formal reducibility of each geometry to the other is a mathematical fact that does not explain why either aspect is accompanied by experience. The treatment in [[predictive-processing-and-dualism]] keeps this conditional: acknowledging two non-identical *descriptions* while insisting on one *ontology* "looks less like a completed reduction and more like a promissory note," but *if* the two geometries are taken to account for genuinely distinct properties, physical and mental, the disguised-dualism reading applies, whereas if they are one property under two formalisms, the position is better described as an incomplete theory of consciousness that over-interprets a useful dual description. Which reading holds is a framework-boundary disagreement the Map notes, not a reduction it can force from inside Friston's own commitments. Beni (2021) sharpens the point: we "could not read off metaphysical theses about the nature of target systems" — the self-organising conscious systems themselves — "from our theories of ... scientific models (Markov blankets)." The mathematics constrains processing but not the metaphysics of the processor.
 
 ### Russellian Monism
 
