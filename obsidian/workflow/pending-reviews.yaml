@@ -153,9 +153,9 @@
   commissioned_at: '2026-12-29T04:10:14.597810+00:00'
   prompt_summary: 'Hostile-referee audit: the-predictive-processing-rival'
   target_filename: outer-review-2026-12-29-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-29T04:47:48.746376+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a top-tier philosophy
     journal (e.g. Mind, Synthese). Identify weaknesses that would justify rejection

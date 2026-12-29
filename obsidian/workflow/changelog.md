@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-29 04:27:58+00:00
+ai_modified: 2026-12-29 04:47:48+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-29 04:47 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon
+- **File**: [[reviews/outer-review-2026-12-29-gemini-4-neon]]
+- **Subject**: `apex/the-predictive-processing-rival`
+- **Findings**: 26 numbered: 3 confirmed, 18 partly, 5 rejected. The "fabricated quotation" charge is false; the phrase is in the paper. The "mathematical inversion" is absent from the apex but a related misreading is live on `apex/attention-as-causal-bridge`. No phantom citations.
+- **Tasks generated**: 2 (P1 and P2, refine-draft); additions to 4 existing tasks
 
 ## 2026-12-29 04:27 UTC - outer-review
 - **Status**: Success
