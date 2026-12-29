@@ -37,18 +37,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P2: Adopt explanatory-gap calibration in dual-domain-capabilities-in-proprioception-and-spatial-imagination
-- **Type**: refine-draft
-- **Status**: pending
-- **File**: obsidian/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination.md
-- **Notes**: From topic-concept anchoring audit 2026-12-29. The topic article over-claims relative to its anchor concept [[explanatory-gap]]; failed checks: hedge_density, strong_assertions.
-  - hedge density 2.90/kw is below 3.00/kw (target = 60% of anchor 5.44/kw, capped at 3.0/kw)
-  - strong-assertion density 0.73/kw exceeds 1.5× anchor (0.29/kw)
-  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [[project/calibration-audit-triple]] Audit Three for the spec and [[evidential-status-discipline]] for the underlying rule.
-- **Source**: topic-concept-anchoring-audit
-- **Generated**: 2026-12-29
-
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -11352,6 +11340,14 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: Adopt explanatory-gap calibration in dual-domain-capabilities-in-proprioception-and-spatial-imagination
+- **Type**: refine-draft
+- **File**: obsidian/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination.md
+- **Notes**: From topic-concept anchoring audit 2026-12-29. The topic article over-claims relative to its anchor concept [[explanatory-gap]]; failed checks: hedge_density, strong_assertions.
+  - hedge density 2.90/kw is below 3.00/kw (target = 60% of anchor 5.44/kw, capped at 3.0/kw)
+  - strong-assertion density 0.73/kw exceeds 1.5× anchor (0.29/kw)
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [[project/calibration-audit-triple]] Audit Three for the spec and [[evidential-status-discipline]] for the underlying rule.
 
 ### ✓ 2026-12-29: `apex/taxonomy-of-voids` lets the convergence on the consciousness-matter interface cover the framework-independent voids, but the voids index now counts at most six of those twenty-six as interface voids
 - **Type**: refine-draft

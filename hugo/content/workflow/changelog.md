@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 11:51 UTC - refine-draft
+- **Status**: Success (no edit)
+- **Article**: [dual-domain-capabilities-in-proprioception-and-spatial-imagination](/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination/)
+- Anchoring-audit flag read in full and closed: the counted strong verbs report experimental findings, and each argued step already states what a physicalist would say. The page was calibrated against the same anchor on 2026-12-28; hedge density 2.90 against a 3.00 floor
+
 ## 2026-12-29 11:37 UTC - check-model-fallback
 - **Status**: Success
 - **Result**: 1 mixed-model transcript. The apex-evolve fork of 10:52 UTC ran on claude-opus-5-6 until 10:54 and on claude-opus-5 from 10:55 to 11:07, so every edit it made to `apex/pharmacological-dissociation-as-evidence`, `apex/apex-articles` and its review was written by claude-opus-5. `ai_system` corrected on the three files
