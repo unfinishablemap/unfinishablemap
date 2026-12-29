@@ -2,9 +2,9 @@
 title: "Physical Completeness"
 description: "Physics is structurally complete as far as the no-go theorems reach, yet ontologically partial. The structural-ontological gap is where the Map locates consciousness."
 created: 2026-03-19
-modified: 2026-03-19
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-11-14T21:51:58+00:00
+ai_modified: 2026-12-29T12:51:54+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -25,7 +25,7 @@ related_articles:
   - "[[completeness-in-physics-epr-bell-2026-03-17]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-19
 last_curated:
 last_deep_review: 2026-08-04T00:56:48+00:00
@@ -122,7 +122,7 @@ The structural-ontological gap is a foundational concept for the Map's framework
 - [[causal-closure]] — Why causal closure fails at quantum indeterminacies
 - [[bi-aspectual-ontology]] — Structure and actuality as two irreducible aspects of reality
 - [[measurement-problem]] — The quantum puzzle at the heart of the gap
-- [[conservation-laws-and-mental-causation]] — Why consciousness can act within physics without violating conservation laws
+- [[conservation-laws-and-mental-causation]] — Why conservation does not refute mental causation
 - [[intrinsic-nature-void]] — Why the gap between structure and intrinsic nature is unfillable in principle
 - [[russellian-monism]] — Shares the structural premise but draws a monist rather than dualist conclusion
 

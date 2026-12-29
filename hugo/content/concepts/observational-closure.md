@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-13
-ai_modified: 2026-11-14 12:56:12+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-29 12:51:54+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[causal-closure]]'
@@ -15,7 +15,7 @@ concepts:
 - '[[epiphenomenalism]]'
 - '[[mysterianism]]'
 created: 2026-03-13
-date: &id001 2026-11-14
+date: &id001 2026-12-29
 description: Observational closure distinguishes empirical from metaphysical causal
   completeness. Physics appears complete in laboratories—but this doesn't prove no
   mental causes exist.
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-31 04:20:24+00:00
-lastmod: 2026-11-14 12:56:12+00:00
+lastmod: 2026-12-29 12:51:54+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -126,7 +126,7 @@ The distinction also bears on testability. Observational closure sets a floor, n
 - [one-structure-three-vocabularies](/topics/one-structure-three-vocabularies/) — How much of the delegation theory rests on the default causal profile as a postulate
 - [mental causation](/concepts/mental-causation-and-downward-causation/) — The problem observational closure helps resolve
 - [stapp-quantum-mind](/concepts/stapp-quantum-mind/) — Quantum Zeno framework satisfying observational closure via statistical invisibility
-- [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) — Why mental causation violates neither conservation laws nor observational closure
+- [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) — Why conservation does not refute mental causation
 - [mysterianism](/concepts/mysterianism/) — Cognitive closure and the broader mysterian position on limits of human understanding
 - [interactionist-dualism](/concepts/interactionist-dualism/) — The framework observational closure defends
 - [the-reverse-inference](/topics/the-reverse-inference/) — The epistemic argument: consciousness constrains physics within observational closure's bounds

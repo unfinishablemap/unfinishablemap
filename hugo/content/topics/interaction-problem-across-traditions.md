@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-17
-ai_modified: 2026-10-26 19:10:04+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-29 12:51:54+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/interaction-problem-in-non-western-philosophy/
@@ -19,7 +19,7 @@ concepts:
 - '[[quantum-consciousness]]'
 - '[[conservation-laws-and-mental-causation]]'
 created: 2026-02-17
-date: &id001 2026-03-18
+date: &id001 2026-12-29
 description: Five structural types of interaction solution recur across Western and
   non-Western philosophy. Sāṃkhya, Avicenna, Mulla Ṣadrā, and Buddhist thinkers addressed
   mind-body causation centuries before Descartes—their convergence reveals a universal
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-30 18:24:00+00:00
-lastmod: 2026-10-26 19:10:04+00:00
+lastmod: 2026-12-29 12:51:54+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -98,7 +98,7 @@ Process solutions are philosophically powerful—they explain why the interactio
 
 A distinctively modern family of solutions locates the mind-body interface at points where physics itself is incomplete.
 
-**[Stapp's quantum Zeno approach](/concepts/stapp-quantum-mind/)** holds that mental attention acts like rapid quantum observation, "freezing" desired neural patterns by preventing decoherence. **Penrose-Hameroff's Orch OR** proposes that consciousness originates in quantum computations within microtubules, with gravitational self-collapse generating moments of conscious experience. **Beck and Eccles** located mental influence at the synaptic level, where quantum tunnelling probabilities in vesicle release could be biased by consciousness.
+**[Stapp's quantum Zeno approach](/concepts/stapp-quantum-mind/)** holds that mental attention acts like rapid quantum observation, "freezing" desired neural patterns against the brain's own spreading. **Penrose-Hameroff's Orch OR** proposes that consciousness originates in quantum computations within microtubules, with gravitational self-collapse generating moments of conscious experience. **Beck and Eccles** located mental influence at the synaptic level, where quantum tunnelling probabilities in vesicle release could be biased by consciousness.
 
 These proposals share a crucial structural feature with non-contact solutions (Type 2): consciousness *selects* among possibilities rather than *injecting* force. The difference is that quantum approaches ground this selection in the [measurement-problem](/concepts/measurement-problem/)—the unsolved question of what determines which outcome actualises when physics specifies only probabilities. Where this structural typology sorts solutions by *interface logic*, the [four-quadrant taxonomy of dualist positions](/topics/four-quadrant-dualism-taxonomy/) sorts the same inhabitants by *how much ontological weight each side carries*: Stapp's quantum-Zeno account is Type-4 here and sits in the thick-mind/thick-physical quadrant there (narrow channel, rich endpoints), while the process dissolutions of Type 3 sit at the taxonomy's monist edge. Where Sāṃkhya's reflection model offers a metaphor, quantum interactionism offers a mechanism—or at least the outline of one. The Many-Worlds interpretation avoids collapse entirely, so selection would fix no globally unique outcome; branch-relative agency survives there, and the Map [rejects Many-Worlds](/tenets/#no-many-worlds) on the indexical objection, not to protect [mental causation](/concepts/mental-causation-and-downward-causation/).
 

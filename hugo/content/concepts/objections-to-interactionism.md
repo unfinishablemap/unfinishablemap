@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-25 14:09:51+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-29 12:51:54+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -19,14 +19,14 @@ concepts:
 - '[[observational-closure]]'
 - '[[delegatory-causation]]'
 created: 2026-01-18
-date: &id001 2026-12-25
+date: &id001 2026-12-29
 description: Six challenges to dualism—pairing, conservation, parsimony, decoherence,
   evolution, exclusion—with responses honestly rated as in-framework or framework-boundary.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 13:32:31+00:00
-lastmod: 2026-12-25 14:09:51+00:00
+lastmod: 2026-12-29 12:51:54+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -77,7 +77,7 @@ The symmetry cuts both ways, and it is worth being honest about its reach. This 
 
 ### Response 2: Selection Not Injection
 
-The Map's primary response: at quantum indeterminacies, consciousness *selects* among possible outcomes without *injecting* energy. All outcomes are already present in the wavefunction with their associated energies. Physics determines that *one* will become actual, with probabilities for each, but doesn't determine *which*. Consciousness selects without energy injection—no new dynamical terms enter, and energy is conserved in expectation, as in ordinary collapse.
+The Map's primary response: at quantum indeterminacies, consciousness *selects* among possible outcomes without *injecting* energy. All outcomes are already present in the wavefunction with their associated energies. Physics determines that *one* will become actual, with probabilities for each, but doesn't determine *which*. Consciousness selects without energy injection—no new dynamical terms enter, and expected energy is claimed to be whatever ordinary collapse gives.
 
 Quantum entanglement provides precedent: Bell's theorem shows correlations between distant particles that no local hidden-variable theory can reproduce. If physics permits such non-local correlations without energy transfer, conceptual space exists for mind-matter interaction without energy injection.
 

@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 12:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (8): [consciousness-physics-interface-formalism](/concepts/consciousness-physics-interface-formalism/), [objections-to-interactionism](/concepts/objections-to-interactionism/), [interaction-problem-across-traditions](/topics/interaction-problem-across-traditions/), [dualism-channel-width-axis](/topics/dualism-channel-width-axis/), [channel-class-taxonomy](/concepts/channel-class-taxonomy/), [observational-closure](/concepts/observational-closure/), [overdetermination-dissolution-under-selection-only-interactionism](/topics/overdetermination-dissolution-under-selection-only-interactionism/), [physical-completeness](/concepts/physical-completeness/)
+- Conservation wording brought to the grade of conservation-laws-and-mental-causation: selection is claimed to add no imbalance beyond collapse's own; the thermodynamic debt stays open. Stapp's Zeno effect no longer described as preventing decoherence
+
 ## 2026-12-29 12:44 UTC - deep-review
 - **Status**: Success
 - **File**: [witness-consciousness](/concepts/witness-consciousness/)

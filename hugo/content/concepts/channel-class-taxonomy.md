@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-12
-ai_modified: 2026-11-13 23:12:23+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-29 12:51:54+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[selection-only-channel]]'
@@ -15,14 +15,14 @@ concepts:
 - '[[post-decoherence-selection]]'
 - '[[psychophysical-laws]]'
 created: 2026-05-12
-date: &id001 2026-11-13
+date: &id001 2026-12-29
 description: 'A Shannon-channel taxonomy of mind-physical coupling: five classes ordered
   by what they license, with their conservation, Born, and no-signalling commitments.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-06 18:52:00+00:00
-lastmod: 2026-11-13 23:12:23+00:00
+lastmod: 2026-12-29 12:51:54+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -140,7 +140,7 @@ The Map treats the class hierarchy as a *menu, not a verdict*. Which class is co
 - [mathematical-structure-of-the-consciousness-physics-interface](/topics/mathematical-structure-of-the-consciousness-physics-interface/) — Survey of how existing frameworks instantiate the formalism
 - [stapp-quantum-mind](/concepts/stapp-quantum-mind/) — Detailed treatment of basis-choice (Class 3)
 - [post-decoherence-selection](/concepts/post-decoherence-selection/) — Where in the physics the channel acts
-- [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) — Why classes 1–4 satisfy conservation
+- [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) — How selection aims to respect conservation, and what stays open
 - [born-rule-and-the-consciousness-interface](/topics/born-rule-and-the-consciousness-interface/) — Why Born preservation is the key constraint
 - [interactionist-dualism](/concepts/interactionist-dualism/) — The metaphysical framework the taxonomy formalises
 - [interface-threshold](/concepts/interface-threshold/) — Architectural conditions for any class to operate

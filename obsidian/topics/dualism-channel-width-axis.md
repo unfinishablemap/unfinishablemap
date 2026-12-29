@@ -2,9 +2,9 @@
 title: "Channel Width: The Third Axis of the Dualism-Thickness Taxonomy"
 description: "A third locating axis for dualist positions — how narrow the mind-physical interaction interface is — that orders the canonical positions, separates cases the two-axis grid conflates, and turns out to have its own structurally-forbidden vacant cell."
 created: 2026-05-27
-modified: 2026-11-28
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-11-28T20:44:25+00:00
+ai_modified: 2026-12-29T12:51:54+00:00
 draft: false
 topics:
   - dualism
@@ -30,7 +30,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: "claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2"
+ai_system: "claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6"
 ai_generated_date: 2026-05-27
 last_curated:
 last_deep_review: 2026-09-19T22:26:00+00:00
@@ -138,7 +138,7 @@ This is what the third axis clarifies that the two-axis grid blurred. The grid p
 
 Three disciplinary cautions, in keeping with [[evidential-status-discipline]]. First, that MQI maps onto "minimum channel width" is a structural restatement of a tenet, not an argument that the channel *is* narrow in nature; naming its axis does not upgrade it to a finding, and treating the elegance of the framing as evidence *for* MQI would be exactly the [[possibility-probability-slippage|slippage]] the discipline guards against. Second, that the wide-channel/thin-pole cell is mostly forbidden is *not* evidence for the Map's narrow channel: ruling out one region of logical space does not raise the probability of the Map's region; it only sharpens what the alternatives are. Third, the channel-width ordering inherits the open empirical question its narrowest member already carries — whether brain-scale quantum indeterminacies exist for a narrow channel to exploit at all (Tegmark's decoherence objection). Channel width locates positions in logical space; it does not certify that the floor of the axis is physically occupiable.
 
-The Map's tenets also leave the contingent-gap sliver untouched: the conservation-denying thin Cartesian variant is not a position the Map occupies or needs. The Map's conservation engagement runs through selection-without-injection ([[conservation-laws-and-mental-causation|conservation laws and mental causation]]), keeping the channel narrow so that no conservation debt is incurred. The Map sits at the opposite end of the axis from the vacant cell, paying its conservation bill at the floor rather than denying the bill at the ceiling.
+The Map's tenets also leave the contingent-gap sliver untouched: the conservation-denying thin Cartesian variant is not a position the Map occupies or needs. The Map's conservation engagement runs through selection-without-injection ([[conservation-laws-and-mental-causation|conservation laws and mental causation]]), which leaves a thermodynamic debt open. The Map sits at the opposite end of the axis from the vacant cell, facing its conservation bill at the floor rather than denying the bill at the ceiling.
 
 ## Where This Axis Points Next {#points-next}
 
@@ -160,7 +160,7 @@ Several open questions follow from holding channel width separate.
 - [[selection-only-channel]] — the formalisation of the channel-width floor and the channel-operation taxonomy (selection-only, probability-bias, basis-choice, candidate-generation, energy-injection) the forcing argument runs on
 - [[stapp-quantum-mind]] — the quantum-Zeno mechanism whose narrow channel and thick endpoints force the third axis
 - [[delegatory-causation]] — Saad's mechanism, whose Born reading inhabits the floor
-- [[conservation-laws-and-mental-causation]] — how the Map pays its conservation bill at the floor rather than denying it at the ceiling
+- [[conservation-laws-and-mental-causation]] — how the Map faces its conservation bill at the floor rather than denying it at the ceiling
 - [[evidential-status-discipline]] — why locating a tenet on an axis, or ruling out a cell, charts the map without moving the territory
 
 ## References

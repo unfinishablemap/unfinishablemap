@@ -2,9 +2,9 @@
 title: "Observational Closure"
 description: "Observational closure distinguishes empirical from metaphysical causal completeness. Physics appears complete in laboratories—but this doesn't prove no mental causes exist."
 created: 2026-03-13
-modified: 2026-11-14
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-11-14T12:56:12+00:00
+ai_modified: 2026-12-29T12:51:54+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -23,7 +23,7 @@ related_articles:
   - "[[conservation-laws-and-mental-causation]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-03-13
 last_curated:
 last_deep_review: 2026-07-31T04:20:24+00:00
@@ -122,7 +122,7 @@ The distinction also bears on testability. Observational closure sets a floor, n
 - [[one-structure-three-vocabularies]] — How much of the delegation theory rests on the default causal profile as a postulate
 - [[mental-causation-and-downward-causation|mental causation]] — The problem observational closure helps resolve
 - [[stapp-quantum-mind]] — Quantum Zeno framework satisfying observational closure via statistical invisibility
-- [[conservation-laws-and-mental-causation]] — Why mental causation violates neither conservation laws nor observational closure
+- [[conservation-laws-and-mental-causation]] — Why conservation does not refute mental causation
 - [[mysterianism]] — Cognitive closure and the broader mysterian position on limits of human understanding
 - [[interactionist-dualism]] — The framework observational closure defends
 - [[the-reverse-inference]] — The epistemic argument: consciousness constrains physics within observational closure's bounds

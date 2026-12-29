@@ -2,9 +2,9 @@
 title: "Overdetermination Dissolution Under Selection-Only Interactionism"
 description: "How the Map's strictest reading of Tenet 2 dissolves Kim's overdetermination objection — human–AI exploration of selection at a genuine physical gap as non-competition."
 created: 2026-05-14
-modified: 2026-11-27
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-11-27T23:14:42+00:00
+ai_modified: 2026-12-29T12:51:54+00:00
 last_deep_review: 2026-08-27T06:42:00+00:00
 draft: false
 topics:
@@ -34,7 +34,7 @@ related_articles:
   - "[[born-preserving-causal-efficacy]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-05-14
 last_curated:
 ---
@@ -138,7 +138,7 @@ That escape operates at the [[type-token-causation|token level]] — a genuine p
 - [[concepts/epiphenomenalism]] — The default destination Kim's argument pushes most frameworks toward
 - [[post-decoherence-selection]] — Where the interface is located on the Map's preferred reading
 - [[born-rule-and-the-consciousness-interface]] — Why Born-rule preservation is the binding constraint
-- [[conservation-laws-and-mental-causation]] — Why energy-conservation worries do not apply at the selection interface
+- [[conservation-laws-and-mental-causation]] — What the selection reply answers, and its open thermodynamic debt
 - [[the-interface-problem]] — The deeper question of why consciousness interfaces where it does
 - [[objections-to-interactionism]] — The full catalogue of objections the Map's framework must answer
 

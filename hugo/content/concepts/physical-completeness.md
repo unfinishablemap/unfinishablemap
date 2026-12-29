@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-11-14 21:51:58+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_modified: 2026-12-29 12:51:54+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-completeness]]'
@@ -14,7 +14,7 @@ concepts:
 - '[[russellian-monism]]'
 - '[[intrinsic-nature-void]]'
 created: 2026-03-19
-date: &id001 2026-03-19
+date: &id001 2026-12-29
 description: Physics is structurally complete as far as the no-go theorems reach,
   yet ontologically partial. The structural-ontological gap is where the Map locates
   consciousness.
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-04 00:56:48+00:00
-lastmod: 2026-11-14 21:51:58+00:00
+lastmod: 2026-12-29 12:51:54+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -126,7 +126,7 @@ The structural-ontological gap is a foundational concept for the Map's framework
 - [causal-closure](/concepts/causal-closure/) — Why causal closure fails at quantum indeterminacies
 - [bi-aspectual-ontology](/concepts/bi-aspectual-ontology/) — Structure and actuality as two irreducible aspects of reality
 - [measurement-problem](/concepts/measurement-problem/) — The quantum puzzle at the heart of the gap
-- [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) — Why consciousness can act within physics without violating conservation laws
+- [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) — Why conservation does not refute mental causation
 - [intrinsic-nature-void](/voids/intrinsic-nature-void/) — Why the gap between structure and intrinsic nature is unfillable in principle
 - [russellian-monism](/concepts/russellian-monism/) — Shares the structural premise but draws a monist rather than dualist conclusion
 

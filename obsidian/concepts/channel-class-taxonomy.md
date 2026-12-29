@@ -2,9 +2,9 @@
 title: "Channel-Class Taxonomy"
 description: "A Shannon-channel taxonomy of mind-physical coupling: five classes ordered by what they license, with their conservation, Born, and no-signalling commitments."
 created: 2026-05-12
-modified: 2026-11-13
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-11-13T23:12:23+00:00
+ai_modified: 2026-12-29T12:51:54+00:00
 last_deep_review: 2026-10-06T18:52:00+00:00
 draft: false
 topics:
@@ -32,7 +32,7 @@ related_articles:
   - "[[brain-internal-born-rule-testing]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-05-12
 last_curated:
 ---
@@ -137,7 +137,7 @@ The Map treats the class hierarchy as a *menu, not a verdict*. Which class is co
 - [[mathematical-structure-of-the-consciousness-physics-interface]] — Survey of how existing frameworks instantiate the formalism
 - [[stapp-quantum-mind]] — Detailed treatment of basis-choice (Class 3)
 - [[post-decoherence-selection]] — Where in the physics the channel acts
-- [[conservation-laws-and-mental-causation]] — Why classes 1–4 satisfy conservation
+- [[conservation-laws-and-mental-causation]] — How selection aims to respect conservation, and what stays open
 - [[born-rule-and-the-consciousness-interface]] — Why Born preservation is the key constraint
 - [[interactionist-dualism]] — The metaphysical framework the taxonomy formalises
 - [[interface-threshold]] — Architectural conditions for any class to operate

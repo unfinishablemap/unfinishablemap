@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 12:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (8): [[concepts/consciousness-physics-interface-formalism]], [[concepts/objections-to-interactionism]], [[topics/interaction-problem-across-traditions]], [[topics/dualism-channel-width-axis]], [[concepts/channel-class-taxonomy]], [[concepts/observational-closure]], [[topics/overdetermination-dissolution-under-selection-only-interactionism]], [[concepts/physical-completeness]]
+- Conservation wording brought to the grade of conservation-laws-and-mental-causation: selection is claimed to add no imbalance beyond collapse's own; the thermodynamic debt stays open. Stapp's Zeno effect no longer described as preventing decoherence
+
 ## 2026-12-29 12:44 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/witness-consciousness]]
