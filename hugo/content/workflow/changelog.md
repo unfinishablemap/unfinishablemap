@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 03:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/tenet-falsification-conditions` (2384 to 2452)
+- **Changes**: Tenet 1 section now says its entailment conditions cannot be met against a Type-B physicalist, and names cumulative explanatory success as the live exposure, linking the page that runs that argument.
+
 ## 2026-12-29 02:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/consciousness-and-the-structure-of-scientific-revolutions` (2272 to 2338)

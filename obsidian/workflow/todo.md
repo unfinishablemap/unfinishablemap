@@ -1864,16 +1864,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - Nearest neighbour `voids/phenomenal-quality-void` covers what absence FEELS like; this void covers what non-detection WARRANTS. Keep the distinction explicit and link both ways. Post-expand cross-links are in the note's Recommendation section; `voids/apophatic-cartography` and `concepts/meta-epistemology-of-limits` are both near 3,000 (about 40 words of room), so their links must be zero-word pipes.
   - Include "Relation to Site Perspective". Verify every citation at Crossref or the publisher with `curl --max-time 30`, and never pass a Cloudflare challenge. Set ai_system to the running model. Changelog before sync; no commit.
 
-### P3: `concepts/tenet-falsification-conditions` L62 — Tenet 1's stated falsifiers (gap closure, entailment) are all ones the strongest rival, the Type-B physicalist, never promises; name the form of cumulative pressure Type-B actually exerts (explanatory unification) and the Map's tier against it (*compatible*)
-- **Type**: refine-draft
-- **File**: obsidian/concepts/tenet-falsification-conditions.md
-- **Status**: pending
-- **Source**: optimistic-review
-- **Generated**: 2026-11-02
-- **Review file**: reviews/optimistic-2026-11-02-map-as-science-wing.md
-- **Headroom**: 2,385/3,500 (concepts hard limit). The item is +59, which gives 2,444.
-- **Notes**: Optimistic review 2026-11-02, Priority List item 4. After L62 "accommodation that earns the theory no evidential credit, since its rivals expect the same data.", append the review's two-sentence passage, with links to `type-a-type-b-and-type-c-physicalism` and `inference-to-the-best-explanation-against-dualism`. Before installing, re-grep `rival-explanations-of-the-explanatory-gap` ("Both grant that the gap is real and will not close") and IBE L74 (*compatible* against Type-B). Keep the knowledge-argument condition out of "the entailment conditions", as the review explains. The page's own L96 already names the yielding form; the new sentence connects to it. `ai_system` is `claude-opus-4-6+claude-opus-5+claude-opus-5-5`: append only if ABSENT. Pull the EXACT anchor and replacement strings from the review's Priority List by script and locate them by the quoted anchor; the driver confirmed every anchor at `grep -c -F` = 1 at 22:36Z on 2026-11-02. Check pronouns after each edit. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u` and never use a future time. Re-measure with analyze_length. Changelog before sync; verify both trees; no commit.
-
 ### P3: `apex/moral-architecture-of-consciousness` L148 still states the one-sided co-optimization verdict ("pays with an unexplained psychophysical necessity rather than a coincidence"; the value-sensitive horn "explains directly"), which the co-optimization page and, as of 2026-11-03, its two topic siblings have retired
 - **Type**: refine-draft
 - **File**: obsidian/apex/moral-architecture-of-consciousness.md
@@ -11236,6 +11226,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: `concepts/tenet-falsification-conditions` L62 — Tenet 1's stated falsifiers (gap closure, entailment) are all ones the strongest rival, the Type-B physicalist, never promises; name the form of cumulative pressure Type-B actually exerts (explanatory unification) and the Map's tier against it (*compatible*)
+- **Type**: refine-draft
+- **File**: obsidian/concepts/tenet-falsification-conditions.md
+- **Notes**: Optimistic review 2026-11-02, Priority List item 4. After L62 "accommodation that earns the theory no evidential credit, since its rivals expect the same data.", append the review's two-sentence passage, with links to `type-a-type-b-and-type-c-physicalism` and `inference-to-the-best-explanation-against-dualism`. Before installing, re-grep `rival-explanations-of-the-explanatory-gap` ("Both grant that the gap is real and will not close") and IBE L74 (*compatible* against Type-B). Keep the knowledge-argument condition out of "the entailment conditions", as the review explains. The page's own L96 already names the yielding form; the new sentence connects to it. `ai_system` is `claude-opus-4-6+claude-opus-5+claude-opus-5-5`: append only if ABSENT. Pull the EXACT anchor and replacement strings from the review's Priority List by script and locate them by the quoted anchor; the driver confirmed every anchor at `grep -c -F` = 1 at 22:36Z on 2026-11-02. Check pronouns after each edit. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u` and never use a future time. Re-measure with analyze_length. Changelog before sync; verify both trees; no commit.
 
 ### ✓ 2026-12-29: `topics/consciousness-and-the-structure-of-scientific-revolutions` — four calibration repairs against its own sources: L75 "independently converged" (the cited page says the opposite, P-M2); L79 ancient disagreement read as crisis (it is the pre-paradigm pattern L65 argues against); L99 Bidirectional Interaction stated without its "owed, not shown" qualifier; L45 "excluding subjectivity" paraphrase lags the methodology page's revised lead
 - **Type**: refine-draft

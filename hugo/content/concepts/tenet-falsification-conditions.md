@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-15
-ai_modified: 2026-11-13 16:27:10+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-29 03:21:43+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-12 20:30:00+00:00
-lastmod: 2026-11-13 16:27:10+00:00
+lastmod: 2026-12-29 03:21:43+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -64,6 +64,8 @@ Each tenet sits at a different point on the falsifiability spectrum. The followi
 **Type**: Framework commitment subject to cumulative pressure.
 
 What would count: a physical explanation that *entails* phenomenal experience—not merely correlates with it. A principled resolution of the [knowledge argument](/concepts/knowledge-argument/) showing phenomenal knowledge is physical knowledge. Demonstration that [conceivability arguments](/concepts/philosophical-zombies/) fail because consciousness is logically entailed by physical structure. What would not count: more neural correlates, evidence that brain damage affects consciousness, or anaesthesia eliminating experience. Interactionist dualism already accommodates all of these through the interface—accommodation that earns the theory no evidential credit, since its rivals expect the same data.
+
+The entailment conditions suit a rival who expects the gap to close. The [Type-B](/concepts/type-a-type-b-and-type-c-physicalism/) physicalist grants that it will not, and argues instead by [explanatory unification](/concepts/inference-to-the-best-explanation-against-dualism/): physicalism explains the wider record that a dualist ontology only accommodates. Against that rival the entailment conditions could never be met, so the real exposure is to cumulative explanatory success. There the Map currently rates its own case *compatible* and no higher.
 
 ### Minimal Quantum Interaction
 

@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 03:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: `concepts/tenet-falsification-conditions` (2384 to 2452)
+- **Changes**: Tenet 1 section now says its entailment conditions cannot be met against a Type-B physicalist, and names cumulative explanatory success as the live exposure, linking the page that runs that argument.
+
 ## 2026-12-29 02:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/consciousness-and-the-structure-of-scientific-revolutions` (2272 to 2338)
