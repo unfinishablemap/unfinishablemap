@@ -5,6 +5,11 @@ ai_modified: 2026-12-28 04:43:04+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 01:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: `topics/hemispherectomy-and-the-resilience-of-unified-consciousness` (2881 to 2882)
+- **Changes**: L104 now matches the channel page, which says channels can fail separately but are not independently identified. Exact phrase has no other live use; `conversion-disorder-as-consciousness-side-fault` L45 and L121 use "independently-failable" for its own claim about one channel, left alone.
+
 ## 2026-12-29 01:21 UTC - refine-draft
 - **Status**: Success
 - **Files**: `apex/self-construction-constructor` (4981 to 4971)

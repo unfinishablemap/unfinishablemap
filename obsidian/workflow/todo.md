@@ -1864,15 +1864,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - Nearest neighbour `voids/phenomenal-quality-void` covers what absence FEELS like; this void covers what non-detection WARRANTS. Keep the distinction explicit and link both ways. Post-expand cross-links are in the note's Recommendation section; `voids/apophatic-cartography` and `concepts/meta-epistemology-of-limits` are both near 3,000 (about 40 words of room), so their links must be zero-word pipes.
   - Include "Relation to Site Perspective". Verify every citation at Crossref or the publisher with `curl --max-time 30`, and never pass a Cloudflare challenge. Set ai_system to the running model. Changelog before sync; no commit.
 
-### P3: `topics/hemispherectomy-and-the-resilience-of-unified-consciousness` L104 describes neurological-dissociations-as-interface-architecture as treating "the interface as a set of independently failable channels", a reading that page withdrew on 2026-11-02 (its L170 says "though not independently"; its channel count is now flagged as resting on contested assumptions)
-- **Type**: refine-draft
-- **File**: obsidian/topics/hemispherectomy-and-the-resilience-of-unified-consciousness.md
-- **Status**: pending
-- **Source**: refine-draft fork report, 2026-11-02 21:46Z (neurological-dissociations tier-calibration pass)
-- **Generated**: 2026-11-02
-- **Headroom**: 2,881/4,000 by analyze_length (topics hard limit). Make it length-neutral where possible.
-- **Notes**: Map-internal description gone stale. Re-read the CURRENT `topics/neurological-dissociations-as-interface-architecture`, especially L170 ("though not independently"), the new Occam paragraph at L202 ("the Map's count of six channels, one read off each syndrome, … rests on contested assumptions") and L128 ("can fail separately"). Then recast hemispherectomy L104's "independently failable channels" gloss to match, e.g. "a set of separately failing channels", at zero or negative word cost. Locate by the phrase (`grep -c -F` = 1 on 2026-11-02). Grep the rest of `obsidian/` (excluding reviews/ and workflow/) for other live quotations of "independently failable" and report any hits. Check pronouns. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. `ai_system` is currently `claude-opus-4-8+claude-opus-5`; append the running model only if ABSENT. Changelog before sync; verify both trees; no commit.
-
 ### P3: `topics/consciousness-and-the-structure-of-scientific-revolutions` — four calibration repairs against its own sources: L75 "independently converged" (the cited page says the opposite, P-M2); L79 ancient disagreement read as crisis (it is the pre-paradigm pattern L65 argues against); L99 Bidirectional Interaction stated without its "owed, not shown" qualifier; L45 "excluding subjectivity" paraphrase lags the methodology page's revised lead
 - **Type**: refine-draft
 - **File**: obsidian/topics/consciousness-and-the-structure-of-scientific-revolutions.md
@@ -11255,6 +11246,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: `topics/hemispherectomy-and-the-resilience-of-unified-consciousness` L104 describes neurological-dissociations-as-interface-architecture as treating "the interface as a set of independently failable channels", a reading that page withdrew on 2026-11-02 (its L170 says "though not independently"; its channel count is now flagged as resting on contested assumptions)
+- **Type**: refine-draft
+- **File**: obsidian/topics/hemispherectomy-and-the-resilience-of-unified-consciousness.md
+- **Notes**: Map-internal description gone stale. Re-read the CURRENT `topics/neurological-dissociations-as-interface-architecture`, especially L170 ("though not independently"), the new Occam paragraph at L202 ("the Map's count of six channels, one read off each syndrome, … rests on contested assumptions") and L128 ("can fail separately"). Then recast hemispherectomy L104's "independently failable channels" gloss to match, e.g. "a set of separately failing channels", at zero or negative word cost. Locate by the phrase (`grep -c -F` = 1 on 2026-11-02). Grep the rest of `obsidian/` (excluding reviews/ and workflow/) for other live quotations of "independently failable" and report any hits. Check pronouns. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. `ai_system` is currently `claude-opus-4-8+claude-opus-5`; append the running model only if ABSENT. Changelog before sync; verify both trees; no commit.
 
 ### ✓ 2026-12-29: `apex/self-construction-constructor` says Letheby grants for-someone-ness, but Letheby (2020) argues it is "clearly absent" from some ego dissolutions; L117 also revives evidence L111 and L115 withdrew
 - **Type**: refine-draft
