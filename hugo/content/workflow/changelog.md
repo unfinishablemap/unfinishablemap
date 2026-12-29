@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 10:08 UTC - check-links
+- **Status**: Success
+- **Result**: 425 dead links, all 404: workflow 419 (370 covered by `_redirects`, 49 not), research 6 (all covered), articles 0. Same profile as 2026-12-28.
+- **Anchors**: 6,401 section links checked against a fresh build on every page outside workflow, reviews and archive; 0 broken in articles, 6 in research notes, each naming a section the target page does not have (death-and-consciousness, supervenience, emotional-epistemology-void, where-the-substance-commitment-enters, simulation-theory-of-memory, emergence). Not edited.
+
 ## 2026-12-29 09:36 UTC - refine-draft
 - **Status**: Success
 - **Article**: [taxonomy-of-voids](/apex/taxonomy-of-voids/) (4922 to 4969 words)
