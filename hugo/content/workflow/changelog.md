@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 03:40 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: everyday-will wing (nine pages on effort, habit, akrasia, self-control and choice)
+- **Result**: 3 ranked repairs, 1 uncovered subject with a fold host; no article or todo edits
+- **Output**: [optimistic-2026-12-29-everyday-will-wing](/reviews/optimistic-2026-12-29-everyday-will-wing/)
+
 ## 2026-12-29 03:21 UTC - refine-draft
 - **Status**: Success
 - **Files**: `concepts/tenet-falsification-conditions` (2384 to 2452)

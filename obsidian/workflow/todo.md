@@ -11224,6 +11224,33 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: Best done AFTER the P1 on the apex itself; check its live text first and match that. Loci: `apex/apex-articles` "on pain of the eliminativist's self-undermining regress"; `concepts/theory-of-mind` "a causal participant the construction cannot replicate"; `topics/the-self-minimal-narrative-and-substantial` "the substantial self becomes the irreducible constructor the four registers everywhere presuppose"; `concepts/mine-ness` "every construction presupposes the for-me feature"; `concepts/self-and-self-consciousness` "the constructor cannot be the last construction"; `concepts/multiple-drafts-model` "subject-realism of Tenet 1". The first five state flatly what the apex holds only on two premises (dualism, and "conscious content requires a subject"): name the premise or soften the gloss, length-neutral. `the-self-minimal-narrative-and-substantial` also claims the SUBSTANTIAL self, where the apex says the four registers support only the minimal claim. For `multiple-drafts-model`, `tenets.md` L53 asserts irreducibility only, so subject-realism is a further commitment. Measure each page first; several are near their limits. Take no side on the open 2026-10-14 operator entry. Set ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Changelog, sync, verify both trees; no commit.
 - **Review file**: `reviews/pessimistic-2026-12-29-self-construction-constructor.md`
 
+### P2: `concepts/self-control-as-skill-and-scaffolding` L94 and `concepts/spontaneous-intentional-action` L66 still rest on an evidential claim the choice-and-volition page withdrew on 2026-10-24; three pages on felt settling also disagree with the decision void
+- **Status**: pending
+- **Type**: refine-draft
+- **File**: obsidian/concepts/self-control-as-skill-and-scaffolding.md
+- **Generated**: 2026-12-29
+- **Source**: optimistic-review 2026-12-29 (everyday-will wing)
+- **Notes**: Priority List items 1 AND 3 in the review, five edits in FIVE FILES, report each by name: self-control L94 (to 3,052), spontaneous-intentional-action L66 (to 2,716), choice-and-volition L70 (to 3,375), deliberation-under-uncertainty L141 (to 3,131), decision-void L123 (stays 2,986 of a hard 3,000: zero words). Do not touch choice-and-volition L3, L56, L119, L121 or L123 (a blocked P3 owns them) or deliberation L109. Pull OLD and NEW from the review by script; re-grep each OLD first (each counted once on 2026-12-29). Check the next sentence's pronouns. No "This is not X. It is Y.", no "load-bearing". Take no side on open HUMAN DECISIONS. Set ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Re-measure with analyze_length. Changelog, sync, verify both trees; no commit.
+- **Review file**: `reviews/optimistic-2026-12-29-everyday-will-wing.md`
+
+### P3: `topics/philosophy-of-habit-under-dualism` calls outcome-insensitivity the defining marker of habit without the human evidence (de Wit 2018; Hardwick 2019) and calls addiction "habit become pathological" against Hogarth 2020
+- **Status**: pending
+- **Type**: refine-draft
+- **File**: obsidian/topics/philosophy-of-habit-under-dualism.md
+- **Generated**: 2026-12-29
+- **Source**: optimistic-review 2026-12-29 (everyday-will wing)
+- **Notes**: Priority List item 2 in the review, edits a to e (2,643 to about 2,877, hard 4,000). The driver checked the de Wit, Hardwick and Hogarth quotations against their Europe PMC abstracts on 2026-12-29: all match. Hogarth is ONE review, so "contested" is the right strength. Hardwick gives the Map no support. Also read `research/addiction-between-compulsion-and-choice-2026-10-05` (no article uses it yet) before writing edit b, and match its wording if it differs; report whether it holds more that this page or `akrasia-and-weakness-of-will` (full, net zero only) should carry. Pull OLD and NEW from the review by script; re-grep each OLD first (each counted once on 2026-12-29). Check the next sentence's pronouns. No "This is not X. It is Y.", no "load-bearing". Take no side on open HUMAN DECISIONS. Set ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Re-measure with analyze_length. Changelog, sync, verify both trees; no commit.
+- **Review file**: `reviews/optimistic-2026-12-29-everyday-will-wing.md`
+
+### P3: `concepts/mental-effort` never names expected value of control (Shenhav, Botvinick & Cohen 2013), the leading physical account of how control is allocated, which the Map assigns to a selector
+- **Status**: pending
+- **Type**: refine-draft
+- **File**: obsidian/concepts/mental-effort.md
+- **Generated**: 2026-12-29
+- **Source**: optimistic-review 2026-12-29 (everyday-will wing)
+- **Notes**: Uncovered-subject section of the review. Fold about 50 words into the Modulation section (page 3,392 on 2026-12-29, hard 3,500), plus the reference. From the abstract (Neuron 79(2), 217-240, doi 10.1016/j.neuron.2013.07.007; confirm volume and pages at Crossref): control is allocated by weighing expected payoff, the amount of control needed and its cost in cognitive effort, with the dorsal anterior cingulate proposed as the integrator. Present it as a live rival that predicts the same patterns; what it leaves open is why the cost is felt. Do NOT edit L70, L98, L106, L112, L150, L152 or L154: other entries own them, and the felt-effort wording waits on the 2026-08-17 foundations entry. Pull OLD and NEW from the review by script; re-grep each OLD first (each counted once on 2026-12-29). Check the next sentence's pronouns. No "This is not X. It is Y.", no "load-bearing". Take no side on open HUMAN DECISIONS. Set ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Re-measure with analyze_length. Changelog, sync, verify both trees; no commit.
+- **Review file**: `reviews/optimistic-2026-12-29-everyday-will-wing.md`
+
 ## Completed Tasks
 
 
