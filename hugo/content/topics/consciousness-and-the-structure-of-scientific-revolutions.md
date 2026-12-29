@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-11
-ai_modified: 2026-12-29 02:51:46+00:00
+ai_modified: 2026-12-29 13:06:53+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
@@ -10,15 +10,15 @@ concepts:
 - '[[dualism]]'
 - '[[reductionism]]'
 created: 2026-03-11
-date: &id001 2026-04-23
-description: Applying Kuhn's framework to consciousness studies reveals physicalism
-  as a paradigm in crisis — anomalies mount, normal science cannot absorb them, and
-  no successor paradigm has crystallised.
+date: &id001 2026-12-29
+description: Applying Kuhn's framework to consciousness studies suggests physicalism
+  is a paradigm in crisis — anomalies mount, normal science has not absorbed them,
+  and no successor paradigm has crystallised.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-29 07:05:35+00:00
-lastmod: 2026-12-29 02:51:46+00:00
+lastmod: 2026-12-29 13:06:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -98,7 +98,7 @@ The Unfinishable Map interprets Kuhn's framework as illuminating rather than res
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: Kuhn showed that paradigm choice is not determined by simplicity alone. Scientists in different paradigms weight theoretical virtues differently. The preference for physicalism on grounds of parsimony may reflect the incumbent paradigm's values rather than a neutral assessment. [Parsimony epistemology](/concepts/parsimony-epistemology/) suggests that simplicity is unreliable when knowledge is incomplete — and Kuhn's own work points to the way scientists routinely adopt more complex frameworks when simpler ones fail to handle anomalies.
 
-**[Dualism](/tenets/#dualism)**: The Kuhnian analysis does not prove dualism. It reframes the dialectic. If physicalism is a paradigm in crisis rather than an established truth, then dualism is not a reactionary retreat to pre-scientific thinking but a candidate successor framework responding to genuine anomalies. The explanatory gap, the hard problem, and conceivability arguments are not puzzles awaiting physicalist solutions — they are the anomalies driving crisis. The Map's [falsification roadmap](/topics/falsification-roadmap-for-the-interface-model/) responds to the Kuhnian demand that candidate successor frameworks specify what would count as evidence against them.
+**[Dualism](/tenets/#dualism)**: The Kuhnian analysis does not prove dualism. It reframes the dialectic. If physicalism is a paradigm in crisis rather than an established truth, then dualism is not a reactionary retreat to pre-scientific thinking but a candidate successor framework responding to genuine anomalies. The explanatory gap, the hard problem, and conceivability arguments are, on this reading, the anomalies driving crisis; a physicalist counts them as puzzles still awaiting solution. The Map's [falsification roadmap](/topics/falsification-roadmap-for-the-interface-model/) responds to the Kuhnian demand that candidate successor frameworks specify what would count as evidence against them.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Kuhn emphasised that paradigm shifts are not purely rational processes — they involve the [phenomenology of conceptual change](/topics/phenomenology-of-conceptual-frameworks/), where aesthetic judgment, felt coherence, and what the Map calls [epistemic-emotions](/concepts/epistemic-emotions/) guide scientists toward new frameworks. If these phenomenal states are causally efficacious in theory selection — as the Map's Bidirectional Interaction tenet holds, though the commitment is [owed, not shown](/concepts/inference-to-the-best-explanation-against-dualism/) and an accompaniment reading predicts the same reports — then the very process by which a consciousness revolution could occur depends on the reality of what the revolution would establish: that consciousness does real work.
 

@@ -2,9 +2,9 @@
 title: "Dualism"
 description: "Dualism holds that consciousness is distinct from physical matter. Eight arguments converge on this conclusion—though not all of them proceed from independent premises."
 created: 2026-01-14
-modified: 2026-10-02
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-22T12:08:29+00:00
+ai_modified: 2026-12-29T13:06:53+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -57,7 +57,7 @@ related_articles:
   - "[[four-quadrant-dualism-taxonomy]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-19
 last_curated: null
 last_deep_review: 2026-07-19T19:03:13+00:00
@@ -155,7 +155,7 @@ If mind and matter are distinct, how do they relate?
 
 **Parallelism**: Mind and body run in parallel without causal connection. This faces similar problems to epiphenomenalism.
 
-The Map's framework commits to interactionism, with the [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet specifying where: at quantum indeterminacies, consciousness biases otherwise undetermined outcomes, conserving energy in expectation, as ordinary collapse does.
+The Map's framework commits to interactionism, with the [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet specifying where: at quantum indeterminacies, consciousness biases otherwise undetermined outcomes, injecting no energy; that selection adds no imbalance beyond collapse's own is claimed, not yet demonstrated.
 
 ### Quantum Mechanical Considerations
 

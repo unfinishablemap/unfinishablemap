@@ -2,9 +2,9 @@
 title: "Cumulative Culture"
 description: "Cumulative culture may require metarepresentation—representing knowledge as knowledge—and so phenomenal consciousness. Human exclusivity is now contested."
 created: 2026-01-21
-modified: 2026-12-26
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-28T18:28:53+00:00
+ai_modified: 2026-12-29T13:06:53+00:00
 draft: false
 topics:
   - "[[animal-consciousness]]"
@@ -33,7 +33,7 @@ last_curated: null
 last_deep_review: 2026-07-29T19:39:49+00:00
 ---
 
-Cumulative culture is the ratchet effect whereby each generation builds on the innovations of previous generations, producing knowledge and technology that no individual could create alone. Humans achieve it at a scale no other species approaches, though the once-standard claim that they achieve it *alone* is now contested ([[#contested-exclusivity|contested exclusivity]], below). Great apes have culture—tool-use traditions, grooming patterns, food preferences that vary between groups—but their cultural knowledge remains largely stable across generations rather than accumulating. The Unfinishable Map proposes that cumulative culture requires [[metacognition|metarepresentation]]—representing your knowledge as knowledge, your practices as practices—and that metarepresentation requires phenomenal consciousness. If correct, cumulative culture provides strong evidence for the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet: consciousness doesn't merely accompany human cognition but causally enables our most distinctive achievement.
+Cumulative culture is the ratchet effect whereby each generation builds on the innovations of previous generations, producing knowledge and technology that no individual could create alone. Humans achieve it at a scale no other species approaches, though the once-standard claim that they achieve it *alone* is now contested ([[#contested-exclusivity|contested exclusivity]], below). Great apes have culture—tool-use traditions, grooming patterns, food preferences that vary between groups—but their cultural knowledge remains largely stable across generations rather than accumulating. The Unfinishable Map proposes that cumulative culture requires [[metacognition|metarepresentation]]—representing your knowledge as knowledge, your practices as practices—and that metarepresentation requires phenomenal consciousness. If correct, cumulative culture fits the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet, on which consciousness causally enables our most distinctive achievement; a view on which consciousness only accompanies the processing predicts the same pattern.
 
 ## The Ratchet Effect
 
@@ -193,7 +193,7 @@ The [[tenets#^dualism|Dualism]] tenet asserts consciousness is irreducible to ph
 
 ### Bidirectional Interaction
 
-The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet claims consciousness causally influences the physical world. Cumulative culture provides a candidate mechanism: consciousness enables organisms to represent their knowledge as knowledge, take their practices as objects of evaluation, and deliberately improve upon what previous generations achieved. Without metarepresentational capacity, cultural accumulation is impossible. If metarepresentation requires consciousness—the article's central conjecture rather than an established claim—then consciousness causally enables humanity's most distinctive achievement.
+The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet claims consciousness causally influences the physical world. Cumulative culture provides a candidate mechanism: consciousness enables organisms to represent their knowledge as knowledge, take their practices as objects of evaluation, and deliberately improve upon what previous generations achieved. On the Map's conjecture, accumulation at human scale needs metarepresentational capacity. If metarepresentation requires consciousness—the article's central conjecture rather than an established claim—then consciousness causally enables humanity's most distinctive achievement.
 
 ### No Many Worlds
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-19
-ai_modified: 2026-12-22 12:08:29+00:00
-ai_system: claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-29 13:06:53+00:00
+ai_system: claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/the-case-for-dualism/
@@ -43,7 +43,7 @@ concepts:
 - '[[concepts/functionalism]]'
 - '[[meta-problem-of-consciousness]]'
 created: 2026-01-14
-date: &id001 2026-10-02
+date: &id001 2026-12-29
 description: Dualism holds that consciousness is distinct from physical matter. Eight
   arguments converge on this conclusion—though not all of them proceed from independent
   premises.
@@ -51,7 +51,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 19:03:13+00:00
-lastmod: 2026-12-22 12:08:29+00:00
+lastmod: 2026-12-29 13:06:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -159,7 +159,7 @@ If mind and matter are distinct, how do they relate?
 
 **Parallelism**: Mind and body run in parallel without causal connection. This faces similar problems to epiphenomenalism.
 
-The Map's framework commits to interactionism, with the [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet specifying where: at quantum indeterminacies, consciousness biases otherwise undetermined outcomes, conserving energy in expectation, as ordinary collapse does.
+The Map's framework commits to interactionism, with the [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet specifying where: at quantum indeterminacies, consciousness biases otherwise undetermined outcomes, injecting no energy; that selection adds no imbalance beyond collapse's own is claimed, not yet demonstrated.
 
 ### Quantum Mechanical Considerations
 

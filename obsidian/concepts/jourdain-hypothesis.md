@@ -2,9 +2,9 @@
 title: "The Jourdain Hypothesis"
 description: "Apes have culture but may not know they have culture. The gap between having mental states and representing them reveals consciousness's causal role."
 created: 2026-01-22
-modified: 2026-01-22
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-28T18:28:53+00:00
+ai_modified: 2026-12-29T13:06:53+00:00
 draft: false
 topics:
   - "[[animal-consciousness]]"
@@ -34,7 +34,7 @@ last_deep_review: 2026-11-12T07:21:26+00:00
 
 Apes have culture but may not know they have culture. This is the Jourdain Hypothesis, named after Monsieur Jourdain in Molière's *Le Bourgeois Gentilhomme*, who discovers to his astonishment that he has been speaking prose all his life. The hypothesis, articulated by Gruber, Zuberbühler, Clément and van Schaik (2015), captures a crucial distinction: having mental states versus representing oneself as having them. Great apes possess cultural traditions—tool-use techniques, grooming patterns, food preferences that vary between groups—but may not represent these as "our way of doing things" subject to deliberate evaluation and modification.
 
-The Unfinishable Map takes this distinction as evidence for the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet. If the difference between procedural and declarative metacognition marks [[metacognition#the-metarepresentation-threshold|the boundary]] between [[baseline-cognition|baseline]] and consciousness-amplified cognition, and if metarepresentation requires phenomenal consciousness, then consciousness causally enables capacities humans possess and apes lack—including [[cumulative-culture|cumulative culture]], explicit reasoning, and deliberate self-improvement.
+The Unfinishable Map reads this distinction through the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet. If the difference between procedural and declarative metacognition marks [[metacognition#the-metarepresentation-threshold|the boundary]] between [[baseline-cognition|baseline]] and consciousness-amplified cognition, and if metarepresentation requires phenomenal consciousness, then consciousness causally enables capacities humans possess and apes lack—including [[cumulative-culture|cumulative culture]], explicit reasoning, and deliberate self-improvement.
 
 ## The Literary Reference
 
@@ -122,7 +122,7 @@ Procedural metacognition enables flexible responding to uncertainty; declarative
 
 If the Jourdain Hypothesis is correct, it identifies a specific cognitive capacity—declarative metacognition—that distinguishes human from great ape cognition. The crucial question is whether this capacity requires phenomenal consciousness.
 
-**Why metarepresentation might require phenomenology**: To represent a mental state *as* a mental state (not just to have one), something must distinguish that state as belonging to the category "mental state" rather than "world state." The most parsimonious marker is the phenomenal character itself—the "what it's like" quality. To represent "this is an uncertainty state" requires experiencing uncertainty *as* a mental state quality, not merely generating uncertainty-appropriate behaviour. Without phenomenology, there's only functional processing; with it, states can be represented under the aspect of "this is how my mind is, not how the world is."
+**Why metarepresentation might require phenomenology**: To represent a mental state *as* a mental state (not just to have one), something must distinguish that state as belonging to the category "mental state" rather than "world state." One candidate marker is the phenomenal character itself—the "what it's like" quality. To represent "this is an uncertainty state" requires experiencing uncertainty *as* a mental state quality, not merely generating uncertainty-appropriate behaviour. Without phenomenology, there's only functional processing; with it, states can be represented under the aspect of "this is how my mind is, not how the world is."
 
 This isn't conclusive, but it suggests why declarative metacognition might be impossible without phenomenal consciousness. If correct, the human-ape gap provides evidence that consciousness causally contributes to intelligence.
 
@@ -174,7 +174,7 @@ The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet holds 
 
 ### Dualism
 
-The [[tenets#^dualism|Dualism]] tenet holds that consciousness is irreducible to physical processes. The Jourdain transition, if it genuinely requires phenomenal consciousness, provides evidence: great apes possess sophisticated neural machinery for culture, social learning, and metacognitive monitoring, yet lack the declarative capacity that humans possess. On one reading, the discreteness—procedural metacognition present, declarative metacognition absent—suggests something qualitatively new is required rather than more of the same; but language, working memory and executive function can produce a discrete gap too, so the tenet's support here is the having-versus-representing distinction itself, not the sharpness of the gap.
+The [[tenets#^dualism|Dualism]] tenet holds that consciousness is irreducible to physical processes. The Jourdain transition, if it genuinely requires phenomenal consciousness, fits this: great apes possess sophisticated neural machinery for culture, social learning, and metacognitive monitoring, yet lack the declarative capacity that humans possess. On one reading, the discreteness—procedural metacognition present, declarative metacognition absent—suggests something qualitatively new is required rather than more of the same; but language, working memory and executive function can produce a discrete gap too, so what bears on the tenet is the having-versus-representing distinction itself, not the sharpness of the gap.
 
 ### Occam's Razor Has Limits
 

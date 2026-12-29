@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 13:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (6): [dualism](/concepts/dualism/), [cumulative-culture](/concepts/cumulative-culture/), [consciousness-and-integrated-information](/topics/consciousness-and-integrated-information/), [metacognition](/concepts/metacognition/), [jourdain-hypothesis](/concepts/jourdain-hypothesis/), [consciousness-and-the-structure-of-scientific-revolutions](/topics/consciousness-and-the-structure-of-scientific-revolutions/)
+- Tenet-check 2026-12-29 priority items 1 to 6 applied, plus the symmetric Tenet 5 clause on the integrated-information page. Support, inertness and crisis claims brought down to the pages' own grade
+
 ## 2026-12-29 12:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (8): [consciousness-physics-interface-formalism](/concepts/consciousness-physics-interface-formalism/), [objections-to-interactionism](/concepts/objections-to-interactionism/), [interaction-problem-across-traditions](/topics/interaction-problem-across-traditions/), [dualism-channel-width-axis](/topics/dualism-channel-width-axis/), [channel-class-taxonomy](/concepts/channel-class-taxonomy/), [observational-closure](/concepts/observational-closure/), [overdetermination-dissolution-under-selection-only-interactionism](/topics/overdetermination-dissolution-under-selection-only-interactionism/), [physical-completeness](/concepts/physical-completeness/)

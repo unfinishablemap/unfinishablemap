@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 13:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (6): [[concepts/dualism]], [[concepts/cumulative-culture]], [[topics/consciousness-and-integrated-information]], [[concepts/metacognition]], [[concepts/jourdain-hypothesis]], [[topics/consciousness-and-the-structure-of-scientific-revolutions]]
+- Tenet-check 2026-12-29 priority items 1 to 6 applied, plus the symmetric Tenet 5 clause on the integrated-information page. Support, inertness and crisis claims brought down to the pages' own grade
+
 ## 2026-12-29 12:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (8): [[concepts/consciousness-physics-interface-formalism]], [[concepts/objections-to-interactionism]], [[topics/interaction-problem-across-traditions]], [[topics/dualism-channel-width-axis]], [[concepts/channel-class-taxonomy]], [[concepts/observational-closure]], [[topics/overdetermination-dissolution-under-selection-only-interactionism]], [[concepts/physical-completeness]]

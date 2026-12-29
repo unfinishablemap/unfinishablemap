@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-12-29 12:22:03+00:00
+ai_modified: 2026-12-29 13:06:53+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -27,13 +27,14 @@ concepts:
 created: 2026-01-27
 date: &id001 2026-12-29
 description: IIT identified integration as central to consciousness but erred in identifying
-  consciousness with integration. Three objections show IIT renders consciousness
-  passive; alternative frameworks treat integration as something consciousness does.
+  consciousness with integration. Three objections press that IIT leaves consciousness
+  no autonomous role; alternative frameworks treat integration as something consciousness
+  does.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-01 13:50:29+00:00
-lastmod: 2026-12-29 12:22:03+00:00
+lastmod: 2026-12-29 13:06:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -53,7 +54,7 @@ topics:
 - '[[the-binding-problem]]'
 ---
 
-Integrated Information Theory (IIT) is the most mathematically sophisticated theory of consciousness available. It starts from phenomenology, takes experience seriously, and provides a quantitative measure (phi) for consciousness. The Unfinishable Map agrees with IIT on a key insight: consciousness and integration are intimately connected. Experience is unified—you do not hear the trumpet separately from seeing the performer's fingers move. But IIT made a philosophical move that does not follow from this observation: it identified consciousness *with* integrated information. This identity thesis renders consciousness causally inert—a fatal flaw from the Map's interactionist perspective. Integration is better understood as something consciousness *does*, not what consciousness *is*.
+Integrated Information Theory (IIT) is the most mathematically sophisticated theory of consciousness available. It starts from phenomenology, takes experience seriously, and provides a quantitative measure (phi) for consciousness. The Unfinishable Map agrees with IIT on a key insight: consciousness and integration are intimately connected. Experience is unified—you do not hear the trumpet separately from seeing the performer's fingers move. But IIT made a philosophical move that does not follow from this observation: it identified consciousness *with* integrated information. This identity thesis leaves consciousness no autonomous causal role—unacceptable from the Map's interactionist perspective. Integration is better understood as something consciousness *does*, not what consciousness *is*.
 
 This article presents three objections to IIT's identity thesis, surveys alternative frameworks that treat integration as activity, and develops the Map's position that consciousness integrates through selective action on physical systems.
 
@@ -61,7 +62,7 @@ This article presents three objections to IIT's identity thesis, surveys alterna
 
 IIT's central claim is an identity thesis: consciousness *is* integrated information. The phi-structure doesn't cause neural events; it constitutes them. If consciousness is identical to certain physical arrangements, it doesn't *do* anything over and above what physics does. The integrated information just *is* the conscious experience; it doesn't additionally influence subsequent states. Your feeling of choosing is real—it's part of the phi-structure—but the choice itself is determined by the same causal chains that would operate in any purely physical system.
 
-This is [epiphenomenalism](/concepts/epiphenomenalism/) by another name. Classical epiphenomenalism says consciousness is caused by but doesn't cause physical events. IIT says consciousness *is* certain physical events. Either way, consciousness doesn't influence what happens next except through its physical constitution—which means physics alone does all the causal work.
+This comes close to [epiphenomenalism](/concepts/epiphenomenalism/). Classical epiphenomenalism says consciousness is caused by but doesn't cause physical events. IIT says consciousness *is* certain physical events. Either way, consciousness doesn't influence what happens next except through its physical constitution—which means physics alone does all the causal work.
 
 The Map's [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet exists because bare-correlation epiphenomenalism strains the grounds for believing it. If consciousness cannot influence neurons, then our discussions *about* consciousness are caused entirely by physical processes with no input from consciousness itself—[causal closure](/concepts/causal-closure/) doing the work. Why should these discussions be accurate? IIT inherits this problem. Our beliefs about integrated information are themselves just more integrated information—physically constituted states caused by prior physical states. The theory owes an account of why we reliably track phenomenal facts that have no autonomous causal role.
 
@@ -183,7 +184,7 @@ The choice between identity and activity frameworks maps directly onto the Map's
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: If consciousness selects among quantum possibilities, many-worlds would render all branches actual and no genuine selection would occur. The activity thesis requires that quantum selection be genuine—one outcome becomes actual while alternatives do not.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The identity thesis seems simpler than positing a separate integrating agent. But as IIT's difficulties show—passivity, the expander graph, the temporal gap—the apparently simpler identification creates problems that the activity thesis avoids.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The identity thesis seems simpler than positing a separate integrator. But IIT has difficulties (passivity, the expander graph, the temporal gap) and the activity thesis owes a mechanism, so simplicity decides for neither.
 
 ## Further Reading
 

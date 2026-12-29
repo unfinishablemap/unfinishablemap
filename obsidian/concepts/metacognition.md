@@ -2,9 +2,9 @@
 title: "Metacognition, Metarepresentation, and Consciousness"
 description: "Metacognition and metarepresentation are cognitive tools consciousness enables, not what consciousness is. Dissociation evidence and comparative cognition reveal their distinct but interrelated roles."
 created: 2026-01-18
-modified: 2026-11-27
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-28T18:28:53+00:00
+ai_modified: 2026-12-29T13:06:53+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -177,7 +177,7 @@ Metarepresentation, by contrast, develops late and gradually in children: joint 
 
 ## Relation to Site Perspective
 
-**[[tenets#^dualism|Dualism]]**: Metacognition's dissociability from consciousness fits irreducibility without evidencing it. Consciousness can exist without metacognitive access (blindsight) and metacognitive discrimination without conscious awareness (blind insight), so consciousness is not metacognitive function; first-order physicalism predicts the same double dissociation, and the step to irreducibility is the Map's commitment.
+**[[tenets#^dualism|Dualism]]**: Metacognition's dissociability from consciousness would fit irreducibility without evidencing it. Task performance and metacognitive sensitivity come apart in both directions (blindsight, blind insight); neither case tests consciousness without metacognition, first-order physicalism predicts the same dissociation, and the step to irreducibility is the Map's commitment.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Metacognitive trainability is consistent with consciousness causally influencing physical processes, but practice changes the brain on every view, so the datum fits the tenet without evidencing it ([[tenets#^tenet-3-standing|Tenet 3's standing]]). The Map posits that [[cumulative-culture|cumulative culture]], explicit reasoning and deliberate self-improvement depend on that influence.
 

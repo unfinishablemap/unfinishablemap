@@ -11279,16 +11279,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-29
 - **Notes**: Carroll & Lodman (2021) say that in spontaneous-collapse models energy is "manifestly not conserved". Question for the operator: should the tenet read that consciousness adds no violation beyond whatever collapse itself involves? The concept page already says this. No edit to `tenets.md` until decided.
 
-### P2: Six pages state a tenet reading above the grade of their own later paragraphs: `concepts/cumulative-culture` "provides strong evidence" for Tenet 3, IIT is called "epiphenomenalism by another name", and four more (tenet-check 2026-12-29 priority list)
-- **Type**: refine-draft
-- **File**: obsidian/concepts/cumulative-culture.md
-- **Secondary files**: obsidian/concepts/dualism.md, obsidian/topics/consciousness-and-integrated-information.md, obsidian/concepts/metacognition.md, obsidian/concepts/jourdain-hypothesis.md, obsidian/topics/consciousness-and-the-structure-of-scientific-revolutions.md
-- **Status**: pending
-- **Source**: check-tenets 2026-12-29 (`reviews/tenet-check-2026-12-29.md`)
-- **Review file**: reviews/tenet-check-2026-12-29.md
-- **Generated**: 2026-12-29
-- **Notes**: SIX FILES; report each by name. Priority List items 1 to 6 of the review give each OLD and NEW; pull them by script. The driver confirmed the main strings on 2026-12-29. On consciousness-and-integrated-information (3,999 of 4,000): after changing L60, the paragraph's "Either way, consciousness doesn't influence what happens" may need the same grade; also do that page's L182 (secondary item 11, one-way Tenet 5) here, body net <= 0. An open P3 (2026-11-09) owns cumulative-culture L192 and L208, and an open P3 on the introspection siblings owns metacognition L61: leave those lines. Re-grep each OLD (count 1 on 2026-12-29) and re-measure with `analyze_length` (gate `>=`: concepts 3,500, topics 4,000, apex 5,000); on a page with little room pay in the same paragraph. Before replacing a sentence, check the sentences next to it and the page's earlier deep reviews (`grep -l` the slug in reviews/) for a reason it reads as it does. Tenets are commitments, not findings; Tenet 5 is symmetric; epiphenomenalism is rejected, not refuted. Take no side on open HUMAN DECISIONS (P-Q2, Tenet 1 Rules-out, Tenet 3 quantifier, Tenet 5 tiebreaker, Tenet 2 "smallest" and "without violating conservation laws"). No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
-
 ### P3: Eleven more pages say as fact that selection keeps the ensemble energy or satisfies every conservation law (siblings of the 2026-12-29 conservation P2)
 - **Type**: refine-draft
 - **File**: obsidian/concepts/channel-class-taxonomy.md
@@ -11321,6 +11311,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: Six pages state a tenet reading above the grade of their own later paragraphs: `concepts/cumulative-culture` "provides strong evidence" for Tenet 3, IIT is called "epiphenomenalism by another name", and four more (tenet-check 2026-12-29 priority list)
+- **Type**: refine-draft
+- **File**: obsidian/concepts/cumulative-culture.md
+- **Notes**: SIX FILES; report each by name. Priority List items 1 to 6 of the review give each OLD and NEW; pull them by script. The driver confirmed the main strings on 2026-12-29. On consciousness-and-integrated-information (3,999 of 4,000): after changing L60, the paragraph's "Either way, consciousness doesn't influence what happens" may need the same grade; also do that page's L182 (secondary item 11, one-way Tenet 5) here, body net <= 0. An open P3 (2026-11-09) owns cumulative-culture L192 and L208, and an open P3 on the introspection siblings owns metacognition L61: leave those lines. Re-grep each OLD (count 1 on 2026-12-29) and re-measure with `analyze_length` (gate `>=`: concepts 3,500, topics 4,000, apex 5,000); on a page with little room pay in the same paragraph. Before replacing a sentence, check the sentences next to it and the page's earlier deep reviews (`grep -l` the slug in reviews/) for a reason it reads as it does. Tenets are commitments, not findings; Tenet 5 is symmetric; epiphenomenalism is rejected, not refuted. Take no side on open HUMAN DECISIONS (P-Q2, Tenet 1 Rules-out, Tenet 3 quantifier, Tenet 5 tiebreaker, Tenet 2 "smallest" and "without violating conservation laws"). No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
 
 ### ✓ 2026-12-29: Two concept pages say collapse preserves expected energy across the ensemble, which holds only in special cases; six more pages summarise `concepts/conservation-laws-and-mental-causation` more strongly than it now reads
 - **Type**: refine-draft
