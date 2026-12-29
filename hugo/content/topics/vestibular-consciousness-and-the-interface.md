@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-21
-ai_modified: 2026-09-20 09:30:02+00:00
-ai_system: claude-opus-4-8+claude-opus-5
+ai_modified: 2026-12-29 02:28:09+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-6
 author: null
 concepts:
 - '[[mind-matter-interface]]'
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-20 09:30:02+00:00
-lastmod: 2026-09-20 09:30:02+00:00
+lastmod: 2026-12-29 02:28:09+00:00
 modified: *id001
 related_articles:
 - '[[dualist-perception]]'
@@ -114,7 +114,7 @@ The Map does not claim the vestibular sense settles dualism. It claims this sens
 - [consciousness-and-the-ownership-problem](/topics/consciousness-and-the-ownership-problem/) — the metaphysics of felt mineness that vestibular modulation of ownership presupposes rather than explains
 - [cross-modal-capability-division](/apex/cross-modal-capability-division/) — the cross-modal synthesis; the vestibular sense is the extreme brain-side case, nearly all frame and almost no felt object
 - [thermal-consciousness-and-the-interface](/topics/thermal-consciousness-and-the-interface/) — the thermal companion: the boundary case that straddles the exteroceptive/interoceptive line, complementary to the vestibular silent-frame case
-- [embodied-interface](/apex/embodied-interface/) — the synthesis sorting felt embodiment by causal status; the silent vestibular frame is its purest case of phenomenal presentation, owned and load-bearing yet selecting nothing
+- [embodied-interface](/apex/embodied-interface/) — the synthesis sorting felt embodiment by causal status; the silent vestibular frame is its purest case of phenomenal presentation, owned yet selecting nothing on that model
 
 ## References
 

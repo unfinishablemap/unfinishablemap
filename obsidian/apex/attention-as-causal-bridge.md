@@ -4,7 +4,7 @@ description: "How might consciousness act on matter? The Map's proposal: through
 created: 2026-02-14
 modified: 2026-12-20
 human_modified: null
-ai_modified: 2026-12-20T12:46:48+00:00
+ai_modified: 2026-12-29T02:28:09+00:00
 last_deep_review: 2026-07-19T11:21:21+00:00
 draft: false
 topics:
@@ -34,7 +34,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-14
 last_curated: null
 
@@ -164,7 +164,7 @@ That admits the rival in one register only, as a *reading* of the attention evid
 
 Every interface has limits. [[attention-and-consciousness|Attention creates voids]] as a structural necessity: to attend to anything is to render something else unattendable. Gestalt figure-ground, Husserl's thematic field and margin, and James's unfocusable fringes share one structure—the periphery cannot be promoted to the centre without creating a new periphery.
 
-Selectivity is constitutive of engagement rather than a design flaw to be overcome: a consciousness that attended to everything at once would not be attending at all. On this picture agency is bounded not by lack of will but by the structure of the bridge through which will operates. A corollary the [[embodied-interface|embodied-interface synthesis]] draws out: the searchlight illuminates only a small region of the felt body, so most passive felt experience does no selective work at all.
+Selectivity is constitutive of engagement rather than a design flaw to be overcome: a consciousness that attended to everything at once would not be attending at all. On this picture agency is bounded not by lack of will but by the structure of the bridge through which will operates. A corollary the [[embodied-interface|embodied-interface synthesis]] draws out: the searchlight illuminates only a small region of the felt body, so on this model most passive felt experience does no selective work.
 
 ## Synthesis
 

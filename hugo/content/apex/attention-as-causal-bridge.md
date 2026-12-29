@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-14
-ai_modified: 2026-12-20 12:46:48+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-29 02:28:09+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-10-25 14:15:23+00:00
 apex_sources:
 - concepts/attention-as-interface
@@ -33,7 +33,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 11:21:21+00:00
-lastmod: 2026-12-20 12:46:48+00:00
+lastmod: 2026-12-29 02:28:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -169,7 +169,7 @@ That admits the rival in one register only, as a *reading* of the attention evid
 
 Every interface has limits. [Attention creates voids](/voids/attention-and-consciousness/) as a structural necessity: to attend to anything is to render something else unattendable. Gestalt figure-ground, Husserl's thematic field and margin, and James's unfocusable fringes share one structure—the periphery cannot be promoted to the centre without creating a new periphery.
 
-Selectivity is constitutive of engagement rather than a design flaw to be overcome: a consciousness that attended to everything at once would not be attending at all. On this picture agency is bounded not by lack of will but by the structure of the bridge through which will operates. A corollary the [embodied-interface synthesis](/apex/embodied-interface/) draws out: the searchlight illuminates only a small region of the felt body, so most passive felt experience does no selective work at all.
+Selectivity is constitutive of engagement rather than a design flaw to be overcome: a consciousness that attended to everything at once would not be attending at all. On this picture agency is bounded not by lack of will but by the structure of the bridge through which will operates. A corollary the [embodied-interface synthesis](/apex/embodied-interface/) draws out: the searchlight illuminates only a small region of the felt body, so on this model most passive felt experience does no selective work.
 
 ## Synthesis
 

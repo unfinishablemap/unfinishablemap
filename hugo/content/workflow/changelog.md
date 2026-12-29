@@ -10,6 +10,20 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 02:28 UTC - refine-draft
+- **Status**: Success (driver follow-up to the embodied-interface deep review)
+- **Files**: `concepts/phenomenal-depth` (1475 to 1479), `concepts/somatic-interface` (3195 to 3197), `topics/vestibular-consciousness-and-the-interface` (3179 to 3180), `apex/attention-as-causal-bridge` (4981 to 4982), `apex/apex-articles` (14341 to 14342)
+- **Changes**: five pages matched to the current text of the pages they describe; the open Tenet 3 record in todo.md updated with this page's present wording.
+
+## 2026-12-29 02:26 UTC - deep-review
+- **Status**: Success
+- **File**: [embodied-interface](/apex/embodied-interface/)
+- **Word count**: 4338 → 4601 (+263)
+- **Critical issues addressed**: 5 (stale [P-VS2](/positions/value-in-selection/#p-vs2) wording; pain inseparability scoped to ordinary pain; AI decision guidance; vividness example contradicted the page; References section added)
+- **Medium issues addressed**: 7 (overflow premise surfaced; neural rival stated in its best form; [P-VS1](/positions/value-in-selection/#p-vs1) currency; others in the review)
+- **Engagement**: predictive-processing account of attention: Mode Three; the rival is granted the bodily data
+- **Output**: [deep-review-2026-12-29-embodied-interface](/reviews/deep-review-2026-12-29-embodied-interface/)
+
 ## 2026-12-29 01:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/hemispherectomy-and-the-resilience-of-unified-consciousness` (2881 to 2882)

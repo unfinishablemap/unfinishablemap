@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-13
-ai_modified: 2026-09-25 21:46:38+00:00
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-29 02:28:09+00:00
+ai_system: claude-opus-4-6+claude-opus-5-6
 author: null
 concepts:
 - '[[qualia]]'
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-25 21:46:38+00:00
-lastmod: 2026-09-25 21:46:38+00:00
+lastmod: 2026-12-29 02:28:09+00:00
 modified: *id001
 related_articles:
 - '[[visual-consciousness]]'
@@ -46,7 +46,7 @@ Conscious experience is not flat. A single moment of seeing a sunset, tasting wi
 
 Phenomenal depth is the property of conscious states whereby they contain more qualitative structure than any single act of attention or introspective report can capture. Consider the experience of listening to an orchestra. At the surface level, there is the overall sound—a wash of melody and harmony. Attend more carefully and individual instruments emerge. Attend further and one notices the grain of a particular violin, the breath of a particular oboist, the way the room's acoustics colour every note. Each layer seems to have been there in the original experience rather than added by closer attention. The claim concerns content—what the experience is of—not the [medium](/concepts/phenomenal-transparency-opacity-spectrum/) carrying it, which ordinary attention does not expose (sustained contemplative training may partially reveal it). Even for content the seeming is disputed: the [inflation objection](/concepts/phenomenal-overflow/#deflationary) holds that being able to access a layer on demand is mistaken for having experienced it all along.
 
-This is what phenomenal depth names: the experience, taken at its word, was always richer than what one initially accessed. The Map takes the seeming at face value for the reason [phenomenal-overflow](/concepts/phenomenal-overflow/) gives against the deflationary reading—dismissing it requires subjects to be systematically wrong about their own experience—while granting that the dispute is not settled.
+This is what phenomenal depth names: the experience, taken at its word, was always richer than what one initially accessed. The Map takes the seeming at face value as a working choice. The deflationary reading needs an error theory of such reports, which [phenomenal-overflow](/concepts/phenomenal-overflow/) counts as a cost but not a disqualifying one, and the dispute is not settled.
 
 The concept is related to but distinct from [phenomenal-overflow](/concepts/phenomenal-overflow/). Overflow concerns the *breadth* of experience—that we are conscious of more items than we can report at any given moment. Depth concerns *structure within individual experiences*—that each phenomenal state contains qualitative layers that unfold under closer attention. A visual scene may overflow access (breadth), and each element within that scene may possess depth (layered qualitative detail).
 

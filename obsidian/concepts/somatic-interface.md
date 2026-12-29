@@ -4,7 +4,7 @@ description: "Human+AI exploration of the body's internal sensing channels as th
 created: 2026-02-23
 modified: 2026-06-21T22:06:00+00:00
 human_modified:
-ai_modified: 2026-10-22T11:45:59+00:00
+ai_modified: 2026-12-29T02:28:09+00:00
 last_deep_review: 2026-09-17T13:53:10+00:00
 draft: false
 topics:
@@ -31,7 +31,7 @@ related_articles:
   - "[[embodied-interface]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-23
 last_curated:
 ---
@@ -66,7 +66,7 @@ The partition also sharpens claims made elsewhere on this page. When the interfa
 
 Proprioception is the sense of the body's position, posture, and movement in space. Unlike interoception's focus on internal states, proprioception tracks the body as a moving structure within an environment. Oliver Sacks documented the case of Christina, a woman who lost proprioception through illness: she described herself as "disembodied," unable to feel her body as her own, moving only by watching her limbs. She retained consciousness, motor ability, and intelligence—but the felt sense of *having* a body vanished.
 
-Christina's case reveals what proprioception contributes to the somatic interface: the background sense of physical selfhood. Without it, consciousness remains but loses its anchorage. The body becomes an object to be managed rather than a medium to inhabit. As with the other dissociations, materialism reads this as modular neural architecture; the interface reading redescribes the same modularity as channel structure. The [[dual-domain-capabilities-in-proprioception-and-spatial-imagination|dual-domain analysis of proprioception]] develops this dissociation further, showing that the body schema (physical) and body image (phenomenal) map directly onto the same dual-domain architecture found in episodic memory.
+Christina's case reveals what proprioception contributes to the somatic interface: the background sense of physical selfhood. Without it, consciousness remains but loses its anchorage. The body becomes an object to be managed rather than a medium to inhabit. As with the other dissociations, materialism reads this as modular neural architecture; the interface reading redescribes the same modularity as channel structure. The [[dual-domain-capabilities-in-proprioception-and-spatial-imagination|dual-domain analysis of proprioception]] develops this dissociation further, reading the body schema (physical) and body image (phenomenal) as an instance of the dual-domain architecture the Map also proposes for episodic memory.
 
 The phenomenological distinction between the *lived body* (Husserl's *Leib*) and the *objectified body* (*Körper*) — developed extensively by Merleau-Ponty as *corps propre* versus *corps objectif*, and stated canonically at [[lived-objectified-body-distinction]] — becomes concrete: proprioception is what makes the body lived rather than merely observed. The [[embodied-consciousness|phenomenology of embodiment]] develops this distinction in full, showing how the structures of bodily experience—ownership, agency, pre-reflective awareness, bodily absence—reveal a subject that inhabits the body without being reducible to it.
 
