@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 The “beautiful loop” theory (2025) proposes that consciousness depends on a brain model that contains the knowledge that it exists. It leads us on worked-out mechanism, and we say so. We still ask: why would a loop that models itself feel like anything?
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2137823633619722284  
 **Link**: [the-predictive-processing-rival](/apex/the-predictive-processing-rival/)
 
 ---
