@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 12:44 UTC - deep-review
+- **Status**: Success
+- **File**: [witness-consciousness](/concepts/witness-consciousness/)
+- **Word count**: 3495 → 3495
+- **Critical issues addressed**: 7 (Advaita sakshi presented as individual; unsupported al-Junayd paraphrase; murāqaba misdescribed; rigpa misglossed; unsourced "dorsal shift" removed; subject-object and cross-tradition contradictions; retired affective-tone reading)
+- **Medium issues addressed**: 10
+- **Engagement modes**: illusionists Mode Three (page concedes same predictions); beautiful-loop Modes Two and Three
+- **Open tasks**: settles this page's share of the affective-tone P3, the 2026-12-06 irreducibility-grade P3 and the "dorsal shift" P3
+- **Output**: [deep-review-2026-12-29-witness-consciousness](/reviews/deep-review-2026-12-29-witness-consciousness/)
+
 ## 2026-12-29 12:22 UTC - refine-draft
 - **Status**: Success
 - **Article**: [the-predictive-processing-rival](/apex/the-predictive-processing-rival/) (4449→4750 words): new section on Pennartz's neurorepresentationalism, three references, one sourcing sentence in Evidence

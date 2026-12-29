@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 12:44 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/witness-consciousness]]
+- **Word count**: 3495 → 3495
+- **Critical issues addressed**: 7 (Advaita sakshi presented as individual; unsupported al-Junayd paraphrase; murāqaba misdescribed; rigpa misglossed; unsourced "dorsal shift" removed; subject-object and cross-tradition contradictions; retired affective-tone reading)
+- **Medium issues addressed**: 10
+- **Engagement modes**: illusionists Mode Three (page concedes same predictions); beautiful-loop Modes Two and Three
+- **Open tasks**: settles this page's share of the affective-tone P3, the 2026-12-06 irreducibility-grade P3 and the "dorsal shift" P3
+- **Output**: [[reviews/deep-review-2026-12-29-witness-consciousness]]
+
 ## 2026-12-29 12:22 UTC - refine-draft
 - **Status**: Success
 - **Article**: [[apex/the-predictive-processing-rival]] (4449→4750 words): new section on Pennartz's neurorepresentationalism, three references, one sourcing sentence in Evidence

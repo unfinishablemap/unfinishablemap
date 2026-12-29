@@ -1,10 +1,10 @@
 ---
 title: "Witness Consciousness"
-description: "Awareness that observes mental contents without identifying with them. The witness cannot become an object, revealing the subject-object structure of experience."
+description: "Awareness that observes mental contents without identifying with them. The witness cannot become an object, revealing the subject-object structure of ordinary experience."
 created: 2026-01-18
-modified: 2026-12-25
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-25T18:09:35+00:00
+ai_modified: 2026-12-29T12:44:12+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -35,33 +35,33 @@ related_articles:
   - "[[witnessing-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-18
 last_curated: null
-last_deep_review: 2026-07-12T14:04:40+00:00
+last_deep_review: 2026-12-29T12:44:12+00:00
 ---
 
-Witness consciousness—Sanskrit *sakshi*, the "seer" or "observer"—refers to a mode of awareness that observes mental contents without identifying with them. Thoughts, sensations, and emotions arise and pass; the witness remains unchanged, a pure awareness that perceives without participating. This concept, central to Advaita Vedanta and other contemplative traditions, carries significant implications for understanding the subject-object structure of consciousness: it supports the [[tenets#^dualism|irreducibility]] of consciousness to its contents, though not the two-relata structure [[tenets#^bidirectional-interaction|interactionism]] needs.
+Witness consciousness—Sanskrit *sakshi*, "witness"—refers to a mode of awareness that observes mental contents without identifying with them. Thoughts, sensations, and emotions arise and pass; the witness remains unchanged, a pure awareness that perceives without participating. This concept, central to Advaita Vedanta and other contemplative traditions, carries significant implications for understanding the subject-object structure of consciousness: it supports the [[tenets#^dualism|irreducibility]] of consciousness to its contents, though not the two-relata structure [[tenets#^bidirectional-interaction|interactionism]] needs.
 
-The witness concept suggests consciousness is not identical to its contents. If you can observe a thought as an object, then "you"—the observer—are distinct from that thought. This structural feature of experience, accessible through introspection and meditation, provides phenomenological evidence for the irreducibility of consciousness to mental content. Contemplative traditions constitute [[contemplative-path|millennia of systematic first-person investigation]]—disciplined phenomenological method predating Husserl.
+The witness concept suggests consciousness is not identical to its contents. If you can observe a thought as an object, then "you"—the observer—are distinct from that thought. This structural feature of experience, accessible through introspection and meditation, provides phenomenological evidence for the irreducibility of consciousness to mental content. Contemplative traditions constitute [[contemplative-path|millennia of systematic first-person investigation]]—disciplined phenomenological method predating Husserl, though doctrine may shape the reports.
 
 ## The Witness in Contemplative Traditions
 
 ### Advaita Vedanta: Sakshi
 
-In Advaita Vedanta, the *sakshi* (witness-self) is pure awareness that observes without acting—self-luminous (*svayam-prakasha*), unchanging (*kutastha*), and never an object of observation. Shankara identifies the sakshi with Brahman—pure awareness beyond all mental modification. That identification bounds what the witness can be recruited for: [[eastern-philosophy-consciousness|Advaita is better read as a nondual anti-physicalist rival than as a dualism-friendly ally]]—with the Map against reduction, against it on the structure interactionism requires. Bina Gupta characterises the sakshi as a disinterested witness—"the phenomenologically pure observer, the observer who observes without bringing anything to the observation"—comparing it with kindred notions in Kant and Husserl, yet distinguishing the Advaita witness as the ground of experience rather than one more object within the world. The self-luminous, never-objectifiable sakshi is what carries the Advaita reading of dreamless sleep: it is the witness present throughout the blank that lets "I knew nothing" report a *known* absence rather than a mere gap. That move is the load-bearing premise of the [[essential-vs-contingent-consciousness|essential-consciousness thesis]]—that the non-physical aspect cannot exist unconscious—against the Nyaya view that consciousness is an adventitious quality the self can lack. Whether that "known absence" can actually serve as evidence, given that the reporting apparatus is offline in the very state at issue, is examined in [[contentless-awareness-evidence|what could count as evidence for contentless awareness]].
+In Advaita Vedanta, the *sakshi* (witness-self) is pure awareness that observes without acting—self-luminous (*svayam-prakasha*), unchanging (*kutastha*), and never an object of observation. Shankara calls consciousness a witness only from the empirical standpoint; at the absolute level he strips even that status away and identifies what remains with Brahman (Dalal 2021). That identification bounds what the witness can be recruited for: [[eastern-philosophy-consciousness|Advaita is better read as a nondual anti-physicalist rival than as a dualism-friendly ally]]—with the Map against reduction, against it on the structure interactionism requires. Bina Gupta characterises the sakshi as a disinterested witness—"the phenomenologically pure observer, the observer who observes without bringing anything to the observation"—comparing it with kindred notions in Kant and Husserl, yet distinguishing the Advaita witness as the ground of experience rather than one more object within the world. The self-luminous, never-objectifiable sakshi is what carries the Advaita reading of dreamless sleep: it is the witness present throughout the blank that lets "I knew nothing" report a *known* absence rather than a mere gap. That move is the load-bearing premise of the [[essential-vs-contingent-consciousness|essential-consciousness thesis]]—that the non-physical aspect cannot exist unconscious—against the Nyaya view that consciousness is an adventitious quality the self can lack. Whether that "known absence" can serve as evidence, given that the reporting apparatus is offline in the very state at issue, is examined in [[contentless-awareness-evidence|what could count as evidence for contentless awareness]].
 
 ### Buddhist Perspectives
 
 Buddhism's *anattā* (no-self) doctrine seems incompatible with an eternal witness, yet Buddhist meditation cultivates the capacity to observe mental contents without identification. The witness itself, though, is an Advaita category with no Abhidhamma counterpart: no observer stands apart from the momentary *cittas*, and *sati* (mindfulness) is a mental factor (*cetasika*) arising with them, not a watcher of them. Buddhist practice shares the sakshi's phenomenology of non-identification, not its metaphysics. The resolution the Map draws, scoped to Abhidharma realism rather than Buddhism as such: [[buddhism-and-dualism#The Compatibility Thesis|irreducibility and impermanence are logically independent]]. Awareness can be irreducible at each moment while impermanent across moments—an event dualism of mental and material dharmas. (For the deeper Madhyamaka challenge—whether the witness itself is empty of inherent existence—see [[buddhism-and-dualism#emptiness-challenge|the emptiness response]].)
 
-Buddhism doesn't claim "consciousness is an illusion" (that would be eliminativism); it denies a self that *owns* or controls consciousness—not only a permanent one. SN 22.59 finds no aggregate, consciousness included, that answers to "Let my consciousness be thus" or is fit to be regarded as "This is mine, this is I, this is my self" ([[buddhism-and-dualism#What Buddhism Actually Denies|what Buddhism actually denies]]). Whether what [[self-and-self-consciousness|Zahavi calls]] the minimal self's "for-me-ness" survives that wider critique is contested.
+Early Buddhism doesn't deny that consciousness occurs (that would be eliminativism), though SN 22.95 likens it to "a magic trick"; it denies a self that *owns* or controls consciousness—not only a permanent one. SN 22.59 finds no aggregate, consciousness included, that answers to "Let my consciousness be thus" or is fit to be regarded as "This is mine, this is I, this is my self" ([[buddhism-and-dualism#What Buddhism Actually Denies|what Buddhism actually denies]]). Whether what [[self-and-self-consciousness|Zahavi calls]] the minimal self's "for-me-ness" survives that wider critique is contested.
 
-The witness concept appears with striking consistency across independent traditions—a pattern the [[comparative-phenomenology-of-meditative-traditions|comparative phenomenology of meditative traditions]] examines in detail, mapping where traditions converge on the witness's phenomenological structure while diverging on its metaphysical status. This is one instance of the broader [[cross-traditional-convergence-on-consciousness-irreducibility|cross-traditional convergence on consciousness irreducibility]].
+Observing without identifying recurs across traditions, not all of them independent. The [[comparative-phenomenology-of-meditative-traditions|comparative phenomenology of meditative traditions]] maps where they converge and where they disagree, including on whether any witness is there at all. This is one instance of the broader [[cross-traditional-convergence-on-consciousness-irreducibility|cross-traditional convergence on consciousness irreducibility]].
 
 ### Sufi Murāqaba: Watchful Awareness
 
-The [[islamic-sufi-philosophy-of-consciousness|Islamic Sufi tradition]] developed its own witness practice through *murāqaba* (watchful awareness)—sustained self-observation monitoring the arising and passing of mental states without intervention. The structural parallel to Buddhist *vipassanā* and Husserlian bracketing is striking. The Sufi concept of *fanā'* (annihilation of the ego-self) pushes further: practitioners report awareness continuing without the ordinary self-referential structure—awareness without an experiencer. Al-Junayd of Baghdad described this as the passing away of one's awareness of one's own attributes, not the cessation of awareness itself.
+The [[islamic-sufi-philosophy-of-consciousness|Islamic Sufi tradition]] developed its own watchful practice, *murāqaba*, which al-Qushayri defines as the servant's knowledge that the Lord is always watching them. Self-scrutiny precedes it, so *vipassanā* offers a parallel, but a partial one: here the practitioner is also the one observed. *Fanā'* (annihilation of the ego-self) pushes further. The last of al-Junayd's three stages is "the obliteration of the consciousness of having attained the vision of God," when "your individuality has departed" and one exists only in God (Abdel-Kader 1962). Reading this as awareness without an experiencer is the Map's gloss.
 
 ### Krishnamurti: Choiceless Awareness
 
@@ -71,15 +71,15 @@ Advanced contemplatives across traditions report something more radical: the wit
 
 ## The Structural Limitation: Why the Witness Cannot Be Examined
 
-[[self-opacity|The Unobservable Self]] addresses this directly: the observing self cannot observe itself observing. Attempt to observe your own observing: you become aware of awareness, but now there are two layers, and each attempt creates another; the regression has no endpoint. The [[phenomenology-of-recursive-self-awareness|phenomenology of recursive self-awareness]] maps this layered structure in detail—Level 0 perception, Level 1 thought, Level 2 recursive awareness—and explores why the tower doesn't extend indefinitely with equal clarity at each level.
+[[self-opacity|The Unobservable Self]] addresses this directly: the observing self cannot observe itself observing. Attempt to observe your own observing: you become aware of awareness, but now there are two layers, and each attempt creates another; the regression has no endpoint. The [[phenomenology-of-recursive-self-awareness|phenomenology of recursive self-awareness]] maps this layered structure in detail: Level 0 perception, Level 1 thought, Level 2 recursive awareness.
 
 David Hume: "I never can catch myself at any time without a perception." Hume concluded the self is a bundle of perceptions; the Map reads the catcher as uncaught, not absent. The [[witnessing-void]] maps this structural impossibility as a void in its own right: witnessing *qua occurrent operation* cannot be objectified at the first order, not merely at high recursive depth.
 
-This connects to why the [[hard-problem-of-consciousness|hard problem]] is hard structurally, not contingently. The structure of consciousness precludes the observation that would generate a complete theory. The contemplative instruction to "look at the looker" (*rigpa* in Dzogchen) is not meant to find something but to *exhaust* the search—to rest in the looking without needing to locate what looks.
+On the Map's reading, this connects to why the [[hard-problem-of-consciousness|hard problem]] is hard: a theory built from observed objects omits witnessing as it occurs. The contemplative instruction to look at the looker (in Dzogchen, toward recognising *rigpa*, pure awareness) aims less to find something than to *exhaust* the search—to rest in the looking.
 
 ## The Subject-Object Structure
 
-Witness consciousness reveals the inherent subject-object structure of experience: that which experiences (subject), that which is experienced (object), and the experiencing itself. When you observe your thoughts, the thought is object; you are subject. No physical description captures this division. The [[the-subject-object-distinction-as-philosophical-discovery|subject-object distinction as philosophical discovery]] traces how this structural feature was uncovered—from Descartes' *cogito* through Husserl's reduction—and argues it is a genuine discovery rather than a cultural construction.
+Witness consciousness reveals the subject-object structure of ordinary experience: that which experiences (subject), that which is experienced (object), and the experiencing itself. The nondual reports above say it can lapse. When you observe your thoughts, the thought is object; you are subject. On the Map's reading, no physical description captures this division. The [[the-subject-object-distinction-as-philosophical-discovery|subject-object distinction as philosophical discovery]] traces how this structural feature was uncovered—from Descartes' *cogito* through Husserl's reduction.
 
 The subject-object structure supports irreducibility to content, which the Map reads as [[tenets#^dualism|Dualism]]:
 
@@ -104,19 +104,19 @@ The [[meditation-and-consciousness-modes|meditation literature]] reveals two mod
 
 The mechanism column uses Stapp's Zeno vocabulary, which the [[positions/quantum-interface|positions register]] ranks below [[post-decoherence-selection|post-decoherence selection]] on decoherence-timing grounds (P-Q4 against P-Q1). These are modes consciousness *can adopt*, not essential definitions. When consciousness operates as witness: thoughts slow (less feedback to the brain's option-generation), [[mental-effort|effort]] disappears (little choosing), and the self-narrative quiets (no amplification of "me"-thoughts).
 
-The witness register may also carry a characteristic *affective* signature. [[affective-tone-divergence-across-meditative-traditions|Affective tone divergence across meditative traditions]] reads Buddhist equanimity (*upekkhā*)—neither pleasant nor unpleasant—as the felt tone of selection at its most disengaged, contrasting it with devotional traditions where the interface runs hot on a beloved object. On that reading the flatness of the witness state is the valence-signature of disengaged selection rather than affective poverty—a serious-but-unconfirmed hypothesis, not something the divergence data establishes.
+Modes may also carry *affective* signatures. [[affective-tone-divergence-across-meditative-traditions|Affective tone divergence across meditative traditions]] reads the equanimity (*upekkhā*) of the fourth Buddhist *jhāna*—neither pleasant nor unpleasant—as the tone of selection thinning out in concentrative absorption, contrasting it with devotional traditions where the interface runs hot on a beloved object. The *sakshi*'s own tradition complicates this: Advaita's *sat-chit-ānanda* makes bliss belong to consciousness itself. The reading is a serious-but-unconfirmed hypothesis, not something the divergence data establishes.
 
 The witness mode extends rather than contradicts [[tenets#^bidirectional-interaction|Bidirectional Interaction]]. The capacity for interaction includes the capacity to reduce it—an extension this article proposes; the tenet reads "consciousness is not a passive observer."
 
 ## Decentering and Minimal Phenomenal Experience
 
-Research identifies *[[measuring-the-witness-attitude|decentering]]* as the metacognitive capacity witnessing cultivates: meta-awareness, disidentification from mental contents, and reduced reactivity. Neurally, this involves a "dorsal shift" from the Default Mode Network to the Central Executive Network. The witness steps back from the self-narrative rather than fighting it.
+Mindfulness research studies a neighbouring capacity, *[[measuring-the-witness-attitude|decentering]]*: meta-awareness, disidentification from mental contents, and reduced reactivity. The witness steps back from the self-narrative rather than fighting it.
 
-Thomas Metzinger's research on *minimal phenomenal experience* explores what remains when the phenomenal self-model is stripped away entirely—a "zero-person perspective" where awareness continues without subject-object structure. This extends rather than contradicts the witness concept: if consciousness can operate stripped of all content yet remain vividly aware, awareness itself is more fundamental than any structure it takes. ([[edge-states-and-void-probes|The Phenomenology of the Edge]] develops this.)
+Thomas Metzinger's research on *minimal phenomenal experience* explores what remains when the phenomenal self-model is stripped away—a "zero-person perspective" where awareness continues without subject-object structure. Metzinger distinguishes this from witness consciousness, which "still retains the duality of world and witness," and finds it "more than plausible" that the minimal experience "has a true physical description," while leaving its metaphysics open. On the Map's reading, awareness that outlasts its structure would be more fundamental than that structure. ([[edge-states-and-void-probes|The Phenomenology of the Edge]] develops this.)
 
-The naturalist rival reads the same data the other way. On the Map's reading of Chris Letheby's predictive-self-binding account, any "witnessing" reported in deep dissolution is a self-model component that fuller relaxation would dissolve—so the residual witness is residue, not bedrock. The Map predicts the opposite: pre-reflective for-me-ness persists because it is a feature of any conscious state rather than a model component that relaxation can remove. [[predictive-self-binding-and-the-naturalist-challenge]] sets out Letheby's own published position.
+The naturalist rival reads the same data the other way. On the Map's reading of Chris Letheby's predictive-self-binding account, any "witnessing" reported in deep dissolution is a self-model component that fuller relaxation would dissolve—so the residual witness is residue, not bedrock. The Map predicts the opposite: pre-reflective for-me-ness persists because it is a feature of any conscious state rather than a model component that relaxation can remove; reports of wholly selfless states press against that. [[predictive-self-binding-and-the-naturalist-challenge]] sets out Letheby's own published position.
 
-The strongest form of the rival is the beautiful-loop theory of Laukkonen, Friston and Chandaria (2025). It models minimal phenomenal experience as maximal *epistemic depth*—beliefs recurrently shared until the model contains the knowledge that it exists—over a maximally simplified reality model, and makes "Bayesian binding," a competitive selection of inferences into one coherent estimate, the physical selection that admits contents to consciousness. Vivid, contentless, self-aware awareness is what the theory predicts once content is stripped out, so the witness reports are consonant with the Map's reading rather than probative against the rival. The Map's [[predictive-processing-and-dualism#The Beautiful-Loop Theory: The Strongest Contemporary Rival|reply]] reads the loop, without discriminating evidence, as the interface's neural side and denies only that recursive self-evidencing, however deep, has been shown to be felt experience.
+The strongest form of the rival is the beautiful-loop theory of Laukkonen, Friston and Chandaria (2025). It models minimal phenomenal experience as maximal *epistemic depth*—beliefs recurrently shared until the model contains the knowledge that it exists—over a maximally simplified reality model, and makes "Bayesian binding," a competition among inferences to enter the world model, its "selection for consciousness." Vivid, contentless, self-aware awareness is what the theory predicts once content is stripped out, so the witness reports are consonant with the Map's reading rather than probative against the rival. The Map's [[predictive-processing-and-dualism#The Beautiful-Loop Theory: The Strongest Contemporary Rival|reply]] reads the loop, without discriminating evidence, as the interface's neural side and denies only that recursive self-evidencing, however deep, has been shown to be felt experience.
 
 What witnessing *consists in* remains contested, and the rival analyses sit where each does its work. Subjectless awareness runs through Krishnamurti's choiceless awareness and Sufi *fanā'* above; attentional decentring and self-model attenuation are treated here, via Metzinger's zero-person perspective and Letheby; reflexive awareness is the self-luminosity (*svayam-prakasha*) reply to the Regress Objection below. A fifth rival, [[higher-order-theories|higher-order thought theory]], analyses observing a thought as a higher-order representation targeting it—cognitive architecture where the Map reads phenomenal structure.
 
@@ -127,11 +127,11 @@ Neuroscience delivers an effortful/effortless axis, not a signature per mode:
 | Mode | Neural correlate (effort axis) |
 |------|-------------------------------|
 | **Active selection** | Posterior cingulate active with reported "efforting" (Garrison et al., 2013); alpha-theta harmonicity highest in arithmetic (Rodriguez-Larios et al., 2020) |
-| **Passive witnessing** | PCC deactivated with "undistracted awareness"; harmonicity below rest |
+| **Passive witnessing** | PCC deactivated with "effortless doing"; harmonicity in meditation below rest |
 
-Correlates once cited as witness-specific are not: Brewer et al. (2011) found default-mode-network deactivation across all practice types, concentration included, with *stronger* posterior-cingulate–prefrontal coupling in meditators; Lomas, Ivtzan and Fu's (2015) 56-study review found mindfulness most commonly raised alpha *and* theta power; and frontal executive amplitude follows an inverted U over expertise (Brefczynski-Lewis et al., 2007), indexing practitioner effort rather than mode. None of this reduces witness consciousness to brain states; contemplative reports still track measurable neural differences.
+Correlates once cited as witness-specific are not: Brewer et al. (2011) found default-mode-network deactivation across all practice types, concentration included, with *stronger* posterior-cingulate–prefrontal coupling in meditators; Lomas, Ivtzan and Fu's (2015) 56-study review found mindfulness most commonly raised alpha *and* theta power; and in concentration meditators, activation of sustained-attention regions follows an inverted U over expertise (Brefczynski-Lewis et al., 2007), which suggests practitioner effort rather than mode. None of this reduces witness consciousness to brain states; contemplative reports still track measurable neural differences.
 
-## The Witness Cannot Be the Brain
+## Why the Map Holds the Witness Is Not the Brain
 
 A physicalist might argue: the "witness" is just another brain state—the brain modeling its own activity. But if the witness is a brain state, then when you witness your thoughts one brain state represents another, and both are equally physical: why does one get to be the observer while the other is observed? [[higher-order-theories|Higher-order theory]] answers functionally: the representing state is the observer.
 
@@ -149,11 +149,11 @@ More directly: traditions report that practice deepens the witness's clarity whi
 
 ## Process Philosophy Perspective
 
-Whitehead's process philosophy explains why the witness *cannot* become an object: the subjective aspect of an "actual occasion" is never available as an object to that same occasion, since objectification always involves past occasions being taken up by present ones. The immunity is structural, not mystical.
+Whitehead, who rejected both dualism and materialism, offers a structural account of why the witness *cannot* become an object: the subjective aspect of an "actual occasion" is never available as an object to that same occasion, since objectification always involves past occasions being taken up by present ones.
 
 ## The Witness and Haecceity
 
-The witness concept connects to [[haecceity]]—being *this* particular thing rather than another qualitatively identical thing. The sakshi is not "a" witness but *this* witness, your irreducible first-person perspective. Contemplative traditions report that witness consciousness reveals rather than obscures this particularity.
+The witness concept connects to [[haecceity]]—being *this* particular thing rather than another qualitatively identical thing. On the Map's reading the witness is not "a" witness but *this* one, your irreducible first-person perspective. The traditions do not say so: Advaita's *sakshi* is ultimately no individual's, and Metzinger describes an "impersonal" presence.
 
 This fits the [[tenets#^no-many-worlds|No Many Worlds]] tenet's indexical concern without counting against branching: many-worlds would have the witness branch into equally real continuations, but [[many-worlds#MWI's Branch-Relative Indexicality Reply|predicts *unitary* awareness within each]].
 
@@ -189,15 +189,15 @@ The witness experiences itself as *singular*. Many-worlds would have this awaren
 
 ### Occam's Razor Has Limits
 
-Illusionist and attention-schema accounts, which explain the witness reports rather than ignoring them, look simpler; with knowledge of witnessing this incomplete, parsimony is unreliable for both sides. Cross-tradition persistence of the witness/witnessed distinction counts as one introspective observation (P-M2).
+Illusionist and attention-schema accounts, which explain the witness reports rather than ignoring them, look simpler; with knowledge of witnessing this incomplete, parsimony is unreliable for both sides. Cross-tradition recurrence of non-identifying observation counts as one introspective observation (P-M2).
 
 ## Summary
 
-Witness consciousness—observing mental contents without identification—reveals the subject-object structure of experience. The witness cannot become an object; it is the condition for there being objects. This supports irreducibility—consciousness is not identical to any content it can observe—though not, on its own, the two-relata structure interactionism needs.
+Witness consciousness—observing mental contents without identification—reveals the subject-object structure of ordinary experience. The witness cannot become an object; it is the condition for there being objects. This supports irreducibility—consciousness is not identical to any content it can observe—though not, on its own, the two-relata structure interactionism needs.
 
-The witness mode complements rather than contradicts the selection framework: consciousness can select among neural options or observe while selecting little; neither capacity exhausts its nature.
+The witness mode complements rather than contradicts the selection framework: consciousness can select among neural options or observe while selecting little.
 
-What contemplatives discovered through practice, phenomenology articulates through analysis: the difference between being observed and being the observer points beyond physical description.
+What contemplatives discovered through practice, phenomenology articulates through analysis: the difference between being observed and being the observer points, on the Map's reading, beyond physical description.
 
 ## Further Reading
 
@@ -222,9 +222,10 @@ What contemplatives discovered through practice, phenomenology articulates throu
 
 ## References
 
+1. Abdel-Kader, A. H. (1962). *The Life, Personality and Writings of al-Junayd*. Luzac.
 1. Brefczynski-Lewis, J. A., et al. (2007). Neural correlates of attentional expertise in long-term meditation practitioners. *PNAS*, 104(27), 11483-11488.
 1. Brewer, J. A., et al. (2011). Meditation experience is associated with differences in default mode network activity and connectivity. *PNAS*, 108(50), 20254-20259.
-1. Dennett, D. C. (1991). *Consciousness Explained*. Little, Brown.
+1. Dalal, N. (2021). "Śaṅkara." *Stanford Encyclopedia of Philosophy*.
 1. Frankish, K. (2016). "Illusionism as a Theory of Consciousness." *Journal of Consciousness Studies*, 23(11-12), 11-39.
 1. Gupta, B. (1998). *The Disinterested Witness: A Fragment of Advaita Vedanta Phenomenology*. Northwestern University Press.
 1. Hume, D. (1739). *A Treatise of Human Nature*. Book I, Part IV, Section 6.
@@ -232,14 +233,12 @@ What contemplatives discovered through practice, phenomenology articulates throu
 1. Laukkonen, R. E., Friston, K. J. & Chandaria, S. (2025). A beautiful loop: An active inference theory of consciousness. *Neuroscience & Biobehavioral Reviews*, 176, 106296. https://doi.org/10.1016/j.neubiorev.2025.106296
 1. Krishnamurti, J. (1954). *The First and Last Freedom*. Harper & Brothers.
 1. Lomas, T., Ivtzan, I., & Fu, C. H. Y. (2015). A systematic review of the neurophysiology of mindfulness on EEG oscillations. *Neuroscience & Biobehavioral Reviews*, 57, 401-410.
-1. Yang, W. F. Z., Chowdhury, A., Sparby, T., & Sacchet, M. D. (2025). Deconstructing the self and reshaping perceptions: An intensive whole-brain 7T MRI case study of the stages of insight during advanced investigative insight meditation. *NeuroImage*, 305, 120968.
-1. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98, 349-366.
 1. Metzinger, T. (2024). *The Elephant and the Blind: The Experience of Pure Consciousness*. MIT Press.
 1. Stapp, H. P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
-1. Tallis, R. (2011). *Aping Mankind: Neuromania, Darwinitis and the Misrepresentation of Humanity*. Acumen.
 1. Tallis, R. (2024). "The Illusion of Illusionism." *Philosophy Now*.
-1. Treves, I. N., et al. (2024). The Mindful Brain: Neural Correlates of Trait Mindfulness. *Journal of Cognitive Neuroscience*.
 1. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
+1. al-Qushayri. *Epistle on Sufism*. Trans. A. D. Knysh (2007). Garnet.
 1. Rodriguez-Larios, J., et al. (2020). From thoughtless awareness to effortful cognition: alpha-theta cross-frequency dynamics in experienced meditators during meditation, rest and arithmetic. *Scientific Reports*, 10, 5419.
 1. Zahavi, D. (2005). *Subjectivity and Selfhood: Investigating the First-Person Perspective*. MIT Press.
 1. Ñāṇamoli Thera (trans.). *Anattalakkhana Sutta: The Discourse on the Not-self Characteristic* (SN 22.59). Access to Insight. https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.059.nymo.html
+1. Thanissaro Bhikkhu (trans.). *Phena Sutta: Foam* (SN 22.95). Access to Insight.
