@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 14:45 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/integrated-information-theory]]
+- **Word count**: 3497 → 3495 (-2)
+- **Critical issues addressed**: 9
+- **Medium issues addressed**: 4
+- **Summary**: IIT 4.0 axioms and phi terms; COGITATE reported by prediction, including IIT's two passes; unsourced quotation removed; survey and open letter corrected at source; IIT's causal reply added.
+- **Engagement**: IIT identity thesis: framework boundary, stated as the Map's objection; illusionists: framework boundary.
+- **Output**: [[reviews/deep-review-2026-12-29-integrated-information-theory]]
+
 ## 2026-12-29 14:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[apex/moral-architecture-of-consciousness]]
