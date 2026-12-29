@@ -1866,16 +1866,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   - Nearest neighbour `voids/phenomenal-quality-void` covers what absence FEELS like; this void covers what non-detection WARRANTS. Keep the distinction explicit and link both ways. Post-expand cross-links are in the note's Recommendation section; `voids/apophatic-cartography` and `concepts/meta-epistemology-of-limits` are both near 3,000 (about 40 words of room), so their links must be zero-word pipes.
   - Include "Relation to Site Perspective". Verify every citation at Crossref or the publisher with `curl --max-time 30`, and never pass a Cloudflare challenge. Set ai_system to the running model. Changelog before sync; no commit.
 
-### P3: `topics/born-rule-and-the-consciousness-interface` L114 says re-weighting the measure is "a non-minimal intervention the tenets forbid" — the unpropagated 2026-10-29 tenets fix: Tenet 2's Rules-out forbids only deviation detectable at current precision (tenets L85), as the page's own L197 already says
-- **Type**: refine-draft
-- **File**: obsidian/topics/born-rule-and-the-consciousness-interface.md
-- **Status**: pending
-- **Source**: apex-evolve 2026-11-02 17:20Z follow-up (`apex/self-concealing-interface` received the same fix in that run)
-- **Generated**: 2026-11-02
-- **Review file**: reviews/apex-evolve-2026-11-02-self-concealing-interface.md
-- **Headroom**: 5,442/4,000 by analyze_length on 2026-11-02, FAR OVER the topics hard limit, so the edit MUST be net-negative (≤ −1).
-- **Notes**: L114 reads "Any reading on which consciousness *re-weighted* the measure would deform that geometry — a non-minimal intervention the tenets forbid." Tenet 2's Rules-out (tenets L85) forbids "any interaction that would be empirically detectable under current experimental precision"; the corridor is the endorsed working hypothesis that forbids any shift; and the page's own L197 already says "ruling out detectable Born deviation on the unconditioned aggregate". Recast L114's last clause to match L197 and the apex's 11-02 wording (an outside-corridor fallback escapes detection "by their size, not by construction"), e.g. "— an intervention the corridor forbids and Tenet 2 permits only below detectable precision", made NET-NEGATIVE by trimming elsewhere in the same paragraph. Before cutting, grep the cut text against `reviews/` and todo.md. Do not move the [P-Q2](/positions/quantum-interface/#p-q2) quantifier (a blocked HUMAN DECISION). Check pronouns. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model to ai_system only if ABSENT. Changelog before sync; verify both trees; no commit.
-
 ### P3: `topics/hemispherectomy-and-the-resilience-of-unified-consciousness` L104 describes neurological-dissociations-as-interface-architecture as treating "the interface as a set of independently failable channels", a reading that page withdrew on 2026-11-02 (its L170 says "though not independently"; its channel count is now flagged as resting on contested assumptions)
 - **Type**: refine-draft
 - **File**: obsidian/topics/hemispherectomy-and-the-resilience-of-unified-consciousness.md
@@ -11256,8 +11246,31 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-28
 - **Notes**: [P-MS1](/positions/moral-status/#p-ms1) says "normative teleology requires an experiencer for whom the trajectory is good or bad", while the bearer it supplies is a momentary locus ("whoever this pain is bad for, now"). In `sentientism` L57 the word means an organism's directed development, set against "descriptive teleology is everywhere in biology", so this is a wording gap and not a changed claim: "for whom its states are good or bad" would close it. Keep the credence, the grade and the biocentrist contrast. Do not add a claim about lifetime welfare; `topics/the-experience-requirement-on-well-being#over-time` now covers that, and says the harm of losing a future waits on an open question. ALSO CHECK: [P-MS1](/positions/moral-status/#p-ms1)'s L42 cites `consciousness-value-connection` for this sentence, but that page contains neither "teleolog" nor "trajector"; `sentientism` L57 has it. Re-grep all strings first. Measure with analyze_length (positions hard limit 2,500) and keep the edit length-neutral.
 
+### P1: `apex/self-construction-constructor` says Letheby grants for-someone-ness, but Letheby (2020) argues it is "clearly absent" from some ego dissolutions; L117 also revives evidence L111 and L115 withdrew
+- **Status**: pending
+- **Type**: refine-draft
+- **File**: obsidian/apex/self-construction-constructor.md
+- **Generated**: 2026-12-29
+- **Source**: pessimistic-review 2026-12-29 (driver-checked: Letheby's abstract and DiNicola et al. 2020 read at source)
+- **Notes**: Apply ALL the edits under "Ranked Tasks" in `reviews/pessimistic-2026-12-29-self-construction-constructor.md` (1a to 4e; OLD and NEW strings are given there, each OLD counted once on 2026-12-29) in ONE pass: together they are about -1 word, and the page is at 4,981 against a hard 5,000, so the parts do not all fit separately. Re-grep each OLD first. After inserting DiNicola et al. (2020) as reference 4, renumber the later entries. Print each edited paragraph and check the following sentence's pronouns. Two sentences the 2026-06-22 deep review praised ("one machine", "phenomenal anatomy") go: the review gives the reasons. The retitle and the apex-outranks-its-sources entry (NEEDS-HUMAN 2026-10-14) stay OPEN: do not retitle and take no side. Take no side on the Tenet 3 quantifier. No "This is not X. It is Y.", no "load-bearing". Set ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Final count MUST be under 5,000. Changelog, sync, verify both trees; no commit.
+- **Review file**: `reviews/pessimistic-2026-12-29-self-construction-constructor.md`
+
+### P3: six pages describe `apex/self-construction-constructor` more strongly than it now speaks, or call subject-realism part of Tenet 1
+- **Status**: pending
+- **Type**: refine-draft
+- **File**: obsidian/apex/apex-articles.md
+- **Generated**: 2026-12-29
+- **Source**: pessimistic-review 2026-12-29
+- **Notes**: Best done AFTER the P1 on the apex itself; check its live text first and match that. Loci: `apex/apex-articles` "on pain of the eliminativist's self-undermining regress"; `concepts/theory-of-mind` "a causal participant the construction cannot replicate"; `topics/the-self-minimal-narrative-and-substantial` "the substantial self becomes the irreducible constructor the four registers everywhere presuppose"; `concepts/mine-ness` "every construction presupposes the for-me feature"; `concepts/self-and-self-consciousness` "the constructor cannot be the last construction"; `concepts/multiple-drafts-model` "subject-realism of Tenet 1". The first five state flatly what the apex holds only on two premises (dualism, and "conscious content requires a subject"): name the premise or soften the gloss, length-neutral. `the-self-minimal-narrative-and-substantial` also claims the SUBSTANTIAL self, where the apex says the four registers support only the minimal claim. For `multiple-drafts-model`, `tenets.md` L53 asserts irreducibility only, so subject-realism is a further commitment. Measure each page first; several are near their limits. Take no side on the open 2026-10-14 operator entry. Set ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Changelog, sync, verify both trees; no commit.
+- **Review file**: `reviews/pessimistic-2026-12-29-self-construction-constructor.md`
+
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: `topics/born-rule-and-the-consciousness-interface` L114 says re-weighting the measure is "a non-minimal intervention the tenets forbid" — the unpropagated 2026-10-29 tenets fix: Tenet 2's Rules-out forbids only deviation detectable at current precision (tenets L85), as the page's own L197 already says
+- **Type**: refine-draft
+- **File**: obsidian/topics/born-rule-and-the-consciousness-interface.md
+- **Notes**: L114 reads "Any reading on which consciousness *re-weighted* the measure would deform that geometry — a non-minimal intervention the tenets forbid." Tenet 2's Rules-out (tenets L85) forbids "any interaction that would be empirically detectable under current experimental precision"; the corridor is the endorsed working hypothesis that forbids any shift; and the page's own L197 already says "ruling out detectable Born deviation on the unconditioned aggregate". Recast L114's last clause to match L197 and the apex's 11-02 wording (an outside-corridor fallback escapes detection "by their size, not by construction"), e.g. "— an intervention the corridor forbids and Tenet 2 permits only below detectable precision", made NET-NEGATIVE by trimming elsewhere in the same paragraph. Before cutting, grep the cut text against `reviews/` and todo.md. Do not move the [P-Q2](/positions/quantum-interface/#p-q2) quantifier (a blocked HUMAN DECISION). Check pronouns. No "This is not X. It is Y.", no "load-bearing", no mode labels. Set ai_modified from `date -u`. Append the running model to ai_system only if ABSENT. Changelog before sync; verify both trees; no commit.
 
 ### ✓ 2026-12-29: hub `concepts/self-stultification` — finish the narrowing the 2026-11-02 L45 lead now states: L181 "Dualism All the Way Down" narrows only against Yetter-Chappell (missing the acquaintance escape that also covers Chalmers's property dualist); L205 and L197 and the lead's last sentence still state the classic conclusion flat
 - **Type**: refine-draft

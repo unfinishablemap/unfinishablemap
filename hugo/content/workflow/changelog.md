@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 01:11 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [self-construction-constructor](/apex/self-construction-constructor/) (first pessimistic review)
+- **Findings**: Letheby (2020) denies the for-me-ness the page says he grants; L117 reasserts evidence that L111 and L115 withdraw; "one machine" contradicted by DiNicola et al. (2020); social register overstated; key premise credited to Tenet 1; "constructor" slides from operator to subject.
+- **Tasks**: 4 proposed in the review (net −1 word); none added to todo.md
+- **Output**: [pessimistic-2026-12-29-self-construction-constructor](/reviews/pessimistic-2026-12-29-self-construction-constructor/)
+
 ## 2026-12-29 00:21 UTC - refine-draft
 - **Status**: Success
 - **Files**: `topics/born-rule-and-the-consciousness-interface` (5438 to 5435)

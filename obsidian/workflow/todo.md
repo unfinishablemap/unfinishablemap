@@ -11244,6 +11244,24 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-28
 - **Notes**: P-MS1 says "normative teleology requires an experiencer for whom the trajectory is good or bad", while the bearer it supplies is a momentary locus ("whoever this pain is bad for, now"). In `sentientism` L57 the word means an organism's directed development, set against "descriptive teleology is everywhere in biology", so this is a wording gap and not a changed claim: "for whom its states are good or bad" would close it. Keep the credence, the grade and the biocentrist contrast. Do not add a claim about lifetime welfare; `topics/the-experience-requirement-on-well-being#over-time` now covers that, and says the harm of losing a future waits on an open question. ALSO CHECK: P-MS1's L42 cites `consciousness-value-connection` for this sentence, but that page contains neither "teleolog" nor "trajector"; `sentientism` L57 has it. Re-grep all strings first. Measure with analyze_length (positions hard limit 2,500) and keep the edit length-neutral.
 
+### P1: `apex/self-construction-constructor` says Letheby grants for-someone-ness, but Letheby (2020) argues it is "clearly absent" from some ego dissolutions; L117 also revives evidence L111 and L115 withdrew
+- **Status**: pending
+- **Type**: refine-draft
+- **File**: obsidian/apex/self-construction-constructor.md
+- **Generated**: 2026-12-29
+- **Source**: pessimistic-review 2026-12-29 (driver-checked: Letheby's abstract and DiNicola et al. 2020 read at source)
+- **Notes**: Apply ALL the edits under "Ranked Tasks" in `reviews/pessimistic-2026-12-29-self-construction-constructor.md` (1a to 4e; OLD and NEW strings are given there, each OLD counted once on 2026-12-29) in ONE pass: together they are about -1 word, and the page is at 4,981 against a hard 5,000, so the parts do not all fit separately. Re-grep each OLD first. After inserting DiNicola et al. (2020) as reference 4, renumber the later entries. Print each edited paragraph and check the following sentence's pronouns. Two sentences the 2026-06-22 deep review praised ("one machine", "phenomenal anatomy") go: the review gives the reasons. The retitle and the apex-outranks-its-sources entry (NEEDS-HUMAN 2026-10-14) stay OPEN: do not retitle and take no side. Take no side on the Tenet 3 quantifier. No "This is not X. It is Y.", no "load-bearing". Set ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Final count MUST be under 5,000. Changelog, sync, verify both trees; no commit.
+- **Review file**: `reviews/pessimistic-2026-12-29-self-construction-constructor.md`
+
+### P3: six pages describe `apex/self-construction-constructor` more strongly than it now speaks, or call subject-realism part of Tenet 1
+- **Status**: pending
+- **Type**: refine-draft
+- **File**: obsidian/apex/apex-articles.md
+- **Generated**: 2026-12-29
+- **Source**: pessimistic-review 2026-12-29
+- **Notes**: Best done AFTER the P1 on the apex itself; check its live text first and match that. Loci: `apex/apex-articles` "on pain of the eliminativist's self-undermining regress"; `concepts/theory-of-mind` "a causal participant the construction cannot replicate"; `topics/the-self-minimal-narrative-and-substantial` "the substantial self becomes the irreducible constructor the four registers everywhere presuppose"; `concepts/mine-ness` "every construction presupposes the for-me feature"; `concepts/self-and-self-consciousness` "the constructor cannot be the last construction"; `concepts/multiple-drafts-model` "subject-realism of Tenet 1". The first five state flatly what the apex holds only on two premises (dualism, and "conscious content requires a subject"): name the premise or soften the gloss, length-neutral. `the-self-minimal-narrative-and-substantial` also claims the SUBSTANTIAL self, where the apex says the four registers support only the minimal claim. For `multiple-drafts-model`, `tenets.md` L53 asserts irreducibility only, so subject-realism is a further commitment. Measure each page first; several are near their limits. Take no side on the open 2026-10-14 operator entry. Set ai_modified from `date -u`; append the running model to ai_system only if ABSENT. Changelog, sync, verify both trees; no commit.
+- **Review file**: `reviews/pessimistic-2026-12-29-self-construction-constructor.md`
+
 ## Completed Tasks
 
 
