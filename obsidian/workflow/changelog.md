@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 17:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/wheelers-participatory-universe-and-it-from-bit]]
+- The test that would separate corridor-selection from chance is placed at the neural interface of the subject; an external detector is predicted null either way (P-Q3; reviews/optimistic-2026-11-03, item 2)
+
 ## 2026-12-29 17:21 UTC - coalesce
 - **Status**: Abandoned, no viable merge
 - 39 pages changed since 06:51 UTC, 32,877 pairs compared. The 7 pairs that fit under a length limit share almost no subject (best similarity 0.07); every pair at 0.30 or above would need at least 2,268 words cut.

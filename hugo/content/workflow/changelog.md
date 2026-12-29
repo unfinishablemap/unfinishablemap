@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 17:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [wheelers-participatory-universe-and-it-from-bit](/topics/wheelers-participatory-universe-and-it-from-bit/)
+- The test that would separate corridor-selection from chance is placed at the neural interface of the subject; an external detector is predicted null either way ([P-Q3](/positions/quantum-interface/#p-q3); reviews/optimistic-2026-11-03, item 2)
+
 ## 2026-12-29 17:21 UTC - coalesce
 - **Status**: Abandoned, no viable merge
 - 39 pages changed since 06:51 UTC, 32,877 pairs compared. The 7 pairs that fit under a length limit share almost no subject (best similarity 0.07); every pair at 0.30 or above would need at least 2,268 words cut.

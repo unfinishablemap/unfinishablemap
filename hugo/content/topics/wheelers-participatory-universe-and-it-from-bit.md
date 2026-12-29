@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-22
-ai_modified: 2026-11-24 18:18:56+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-29 17:52:03+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/it-from-bit-and-participatory-ontology/
@@ -19,7 +19,7 @@ concepts:
 - '[[measurement-problem]]'
 - '[[metaphysics-of-information-under-dualism]]'
 created: 2026-02-22
-date: &id001 2026-09-29
+date: &id001 2026-12-29
 description: Wheeler's twin theses — that observers constitute reality through measurement
   and that information is ontologically prior to matter — explored alongside their
   descendants, critics, and implications for dualist metaphysics.
@@ -32,7 +32,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-29 10:10:49+00:00
-lastmod: 2026-11-24 18:18:56+00:00
+lastmod: 2026-12-29 17:52:03+00:00
 modified: *id001
 related_articles:
 - '[[comparing-quantum-consciousness-mechanisms]]'
@@ -179,7 +179,7 @@ The participatory universe and "it from bit" framework would face serious challe
 
 4. **Collapse-free physics proving empirically superior.** If many-worlds or other no-collapse interpretations made novel predictions that collapse theories could not match, the participatory universe's requirement of definite measurement outcomes would be undermined.
 
-5. **Discriminating the corridor reading from pure Born randomness.** The Map's own most exposed commitment is not Wheeler's framework but the "corridor" reading invoked [above](#quantum-information-foundations): consciousness selecting which permitted outcome actualises *without* altering the Born statistics across an ensemble. By construction, an ensemble experiment cannot tell corridor-selection apart from no selection at all — the distribution is identical either way. What would discriminate the two is a within-trial signature: a detectable correlation between a measured outcome and the conscious state of an observing system at the moment of registration, surviving when ensemble statistics are held fixed (for instance, sequential single-trial outcomes covarying with deliberate attentional state in a way no decoherence-plus-Born model predicts). Absent such a signature, corridor-selection is currently empirically indistinguishable from chance, a cost the Map states rather than hides — it is why the corridor reading is held as the endorsed branch, with two fallbacks (minimum-outside-corridor modification, which *would* leave a statistical signature, and trumping causation), rather than as a settled commitment. See [born-rule-and-the-consciousness-interface](/topics/born-rule-and-the-consciousness-interface/) for the experimental state of testing these branches.
+5. **Discriminating the corridor reading from pure Born randomness.** The Map's own most exposed commitment is not Wheeler's framework but the "corridor" reading invoked [above](#quantum-information-foundations): consciousness selecting which permitted outcome actualises *without* altering the Born statistics across an ensemble. By construction, an ensemble experiment cannot tell corridor-selection apart from no selection at all. What would discriminate the two is a [within-trial signature](/positions/quantum-interface/#p-q3): a detectable correlation between outcomes at the subject's own neural interface and the subject's conscious state, surviving when ensemble statistics are held fixed (for instance, single-trial outcomes covarying with deliberate attentional state in a way no decoherence-plus-Born model predicts). An external detector would show nothing either way: the Map's [scope clause](/topics/brain-specialness-boundary/) confines selection to the subject's brain. Absent such a signature, corridor-selection is currently empirically indistinguishable from chance, a cost the Map states rather than hides — it is why the corridor reading is held as the endorsed branch, with two fallbacks (minimum-outside-corridor modification, which *would* leave a statistical signature, and trumping causation), rather than as a settled commitment.
 
 ## Further Reading
 
