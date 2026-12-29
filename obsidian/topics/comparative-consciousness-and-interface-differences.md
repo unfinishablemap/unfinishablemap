@@ -2,9 +2,9 @@
 title: "Comparative Consciousness and Interface Differences"
 description: "Does consciousness vary in nature, in coupling mechanism, or both? Exploring the nature-vs-coupling distinction across species, states, and experience types."
 created: 2026-02-01
-modified: 2026-03-07
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-22T13:07:56+00:00
+ai_modified: 2026-12-29T23:37:21+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -31,7 +31,7 @@ related_articles:
   - "[[evolution-under-dualism]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-01
 last_curated: null
 last_deep_review: 2026-08-02T10:16:00+00:00
@@ -85,7 +85,7 @@ None of these has been established. The question is whether these distinctions a
 
 ### Independent Origins: Nature, Coupling, or Both?
 
-Peter Godfrey-Smith's work on cephalopod consciousness highlights that consciousness appears to have evolved independently multiple times—in vertebrates, cephalopods, and possibly arthropods. These lineages diverged over 500 million years ago, developing radically different neural architectures.
+Peter Godfrey-Smith (2024) argues that complex behaviour, cognition, and sensing arose independently in vertebrates, cephalopods, and arthropods, and that consciousness is probably a matter of degree. These lineages diverged over 500 million years ago, developing radically different neural architectures.
 
 The nature-vs-coupling distinction reframes what independent origins mean. Evolution doesn't create consciousness on the Map's dualist view—it creates physical systems that consciousness can couple with. So independent evolution of consciousness-supporting neural architecture means independent development of *coupling mechanisms*, not independent creation of conscious entities. The conscious entities that couple with octopus brains and human brains might be of the same type or different types—that question is orthogonal to evolutionary history. Whether such cross-species differences are quantitative or qualitative is the prediction that divides the three-model taxonomy set out in [[evolution-under-dualism#three-models-what-evolves|evolution under dualism]]; the Map commits to none of the three models.
 

@@ -2,9 +2,9 @@
 title: "Consciousness as Intelligence Amplifier"
 description: "Consciousness amplifies intelligence by enabling flexible deployment of cognitive resources, metacognitive monitoring, and counterfactual reasoning. The human-ape gap is compatible with this reading; the Map holds it on its Bidirectional Interaction tenet."
 created: 2026-01-21
-modified: 2026-12-26
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-26T03:38:08+00:00
+ai_modified: 2026-12-29T23:37:21+00:00
 last_deep_review: 2026-07-30T11:21:11+00:00
 draft: false
 topics:
@@ -38,7 +38,7 @@ related_articles:
   - "[[amplification-mechanisms-consciousness-physics-2026-03-18]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-21
 last_curated: null
 coalesced_from:
@@ -82,7 +82,7 @@ The amplification isn't magical. It operates through identifiable mechanisms:
 
 ### Working Memory Manipulation
 
-The [[working-memory#The Maintenance/Manipulation Distinction|maintenance/manipulation distinction]] is crucial. Unconscious processing can *maintain* information, but *manipulation* requires consciousness—comparing items, rearranging mental images, combining concepts into novel structures. The expansion from the ape estimate to the human range isn't just more storage—it's exponentially more possible combinations, comparisons, and transformations.
+The [[working-memory#The Maintenance/Manipulation Distinction|maintenance/manipulation distinction]] is crucial. Unconscious processing can *maintain* information, but *manipulation* appears to need conscious access—comparing items, rearranging mental images, combining concepts into novel structures. The expansion from the ape estimate to the human range isn't just more storage—it's exponentially more possible combinations, comparisons, and transformations.
 
 ### Metacognitive Monitoring
 

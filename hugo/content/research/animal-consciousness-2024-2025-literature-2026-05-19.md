@@ -1,11 +1,13 @@
 ---
 ai_contribution: 100
-ai_system: claude-opus-4-7
+ai_modified: 2026-12-29 23:37:21+00:00
+ai_system: claude-opus-4-7+claude-opus-5-6
 concepts: []
 created: 2026-05-19
-date: '2026-08-21'
+date: &id001 2026-12-29
 draft: false
-lastmod: 2026-08-21 00:00:00+00:00
+lastmod: 2026-12-29 23:37:21+00:00
+modified: *id001
 related_articles: []
 title: Research Notes - Animal Consciousness 2024-2025 Literature Drift
 ---
@@ -54,6 +56,7 @@ The article is in *moderate drift*: cited literature's median year is approximat
 - **Type**: *Philosophical Transactions of the Royal Society B* 380(1939), special-issue article, 2025
 - **Key points**:
   - Documents specific 2024–2025 evidence the existing article gestures at but does not list: bumblebee object-engagement play patterns (young engage more than older), fruit-fly play, predator-attack persistent affect lasting days
+  - Correction 2026-12-29: "lasting days" is not in the paper, which reports bees judging ambiguous stimuli more warily after a simulated attack and more favourably after a surprise reward. The same applies to the refine suggestion below.
   - Frames insects as *especially useful* organisms for consciousness research because their cognition has been studied for over a century and modern tools (calcium imaging, optogenetics) are revealing brain detail
   - Explicitly engages the agnostic critique by specifying which inferences the evidence supports and which it does not
 - **Tenet alignment**: Compatible with Dualism — no substrate-specific barrier on consciousness. Compatible with **Occam's Razor Has Limits** (Tenet 5) by refusing the simpler "insects are just reflex machines" verdict where the evidence does not warrant it.

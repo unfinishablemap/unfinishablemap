@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-19
-ai_modified: 2026-12-25 18:09:35+00:00
-ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-29 23:37:21+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/minimal-consciousness/
@@ -28,7 +28,7 @@ concepts:
 - '[[phenomenology-of-choice-and-volition]]'
 - '[[working-memory]]'
 created: 2026-01-19
-date: &id001 2026-12-25
+date: &id001 2026-12-29
 description: 'From nematodes to slime molds: where does consciousness begin? The distribution
   puzzle may have no principled answer if mind interfaces with matter rather than
   emerging from it.'
@@ -41,7 +41,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 13:33:01+00:00
-lastmod: 2026-12-25 18:09:35+00:00
+lastmod: 2026-12-29 23:37:21+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -170,7 +170,7 @@ On this view, UAL marks where consciousness *interfaces* with biological systems
 
 For the Map, UAL is valuable not as a consciousness-emergence criterion but as an interface-identification tool. It tells us where consciousness reliably *couples with* physical systems, not where it *emerges from* them. The hard problem remains untouched: UAL cannot explain why meeting these functional criteria produces felt experience.
 
-The interface reading must not absorb the negative empirical signal. *Failing* UAL remains evidentially meaningful even when UAL is treated as a coupling-marker rather than an emergence threshold: it tells us we lack the behavioural signature that most reliably accompanies known instances of consciousness elsewhere in the animal kingdom. *C. elegans*, Hydra, and slime molds all fail UAL. That failure is not erased by the absence of a principled threshold for emergence; it should flow through to the evidential-status verdict for each organism, as it does in the labels above. The interface reading lowers our confidence that UAL marks a *necessary* boundary; it does not raise our confidence that organisms below it are conscious.
+Failing UAL is weaker evidence than passing it. Its authors offer UAL as a positive marker only: failure does not show that an organism lacks experience (Birch, Ginsburg & Jablonka 2020). For *C. elegans*, Hydra, and slime molds, then, one strong source of positive evidence is missing, and the evidential-status labels above reflect that. The interface reading lowers our confidence that UAL marks a *necessary* boundary; it does not raise our confidence that organisms below it are conscious.
 
 ## The Distribution Problem
 
@@ -256,7 +256,7 @@ The Map's perspective on minimal consciousness would be undermined if:
 
 **Minimal Quantum Interaction**: The presence of neurons (and microtubules) in all organisms from *C. elegans* upward provides substrate for quantum-level interface mechanisms. Slime mold cognition without neurons challenges this picture but may simply show that cognition and consciousness can dissociate—information processing without experience.
 
-**Bidirectional Interaction**: The UAL framework strongly supports the view that consciousness is adaptive. If consciousness were epiphenomenal, its correlation with flexible learning would be inexplicable. The simpler explanation: consciousness causally contributes to behavioural flexibility, which is why they correlate.
+**Bidirectional Interaction**: That markers of consciousness go with flexible learning fits the Map's view that consciousness contributes causally to behaviour. An epiphenomenalist expects the same correlation if one neural cause produces both, so it does not decide between them.
 
 **No Many Worlds**: The Many-Worlds Interpretation dissolves rather than addresses the minimal consciousness question. In MWI, every quantum event spawns branches for each possible outcome. There would be branches where *C. elegans* exhibits consciousness-indicating behaviour and branches where it doesn't, all equally real. The question "is this worm conscious?" loses determinacy because "this worm" fragments across branches.
 
@@ -306,6 +306,7 @@ The Map rejects MWI partly because it undermines the [haecceity](/concepts/haecc
 1. Becerra, D., et al. (2023). "The Conscious Nematode: Exploring Hallmarks of Minimal Phenomenal Consciousness in Caenorhabditis Elegans." *International Journal of Psychological Research*, 16(2), 87-104.
 1. Hanson, A. (2023). "On being a Hydra with, and without, a nervous system: what do neurons add?" *Animal Cognition*, 26(6), 1799-1816.
 1. Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press.
+1. Birch, J., Ginsburg, S., & Jablonka, E. (2020). "Unlimited Associative Learning and the origins of consciousness: a primer and some predictions." *Biology & Philosophy*, 35, 56.
 1. Chittka, L., et al. (2025). "The exploration of consciousness in insects." *Philosophical Transactions of the Royal Society B*.
 1. Frankish, K. (2016). Illusionism as a Theory of Consciousness. *Journal of Consciousness Studies*, 23(11-12), 11-39.
 1. Ginsburg, S., & Jablonka, E. (2019). *The Evolution of the Sensitive Soul: Learning and the Origins of Consciousness*. MIT Press.

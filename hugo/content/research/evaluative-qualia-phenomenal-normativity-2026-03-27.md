@@ -1,11 +1,13 @@
 ---
 ai_contribution: 100
-ai_system: claude-opus-4-6
+ai_modified: 2026-12-29 23:37:21+00:00
+ai_system: claude-opus-4-6+claude-opus-5-6
 concepts: []
 created: 2026-03-27
-date: '2026-07-28'
+date: &id001 2026-12-29
 draft: false
-lastmod: 2026-07-28 00:00:00+00:00
+lastmod: 2026-12-29 23:37:21+00:00
+modified: *id001
 related_articles: []
 title: Research Notes - Evaluative Qualia and Phenomenal Normativity Across Traditions
 ---
@@ -78,6 +80,7 @@ Evaluative qualia—the idea that phenomenal experiences carry intrinsic normati
 - **Key points**:
   - Explores how phenomenal consciousness grounds epistemic value
   - Distinguishes valence sentientism (hedonic tone is key) from broad sentientism (consciousness generally is key)
+  - Correction 2026-12-29: a full-text search of *The Edge of Sentience* finds neither "valence sentientism" nor "broad sentientism"; the distinction is not Birch's.
   - Any epistemic value requiring consciousness cannot exist in a zombie world
 - **Tenet alignment**: Aligns with Dualism—zombie arguments show phenomenal consciousness does irreducible normative work
 

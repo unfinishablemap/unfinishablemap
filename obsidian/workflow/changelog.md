@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 23:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (7): [[apex/minds-without-words]], [[topics/comparative-consciousness-and-interface-differences]], [[concepts/interface-heterogeneity]], [[topics/consciousness-in-simple-organisms]], [[concepts/consciousness-as-amplifier]], [[research/animal-consciousness-2024-2025-literature-2026-05-19]], [[research/evaluative-qualia-phenomenal-normativity-2026-03-27]]
+- Claims withdrawn from the animal-consciousness hub on 2026-12-29 removed from the pages that shared them: a reading of Birch (2024) not in the book, bee mood changes said to last days, an origins claim not made by Godfrey-Smith (2024); failing the UAL test no longer counted as negative evidence; two research notes corrected
+
 ## 2026-12-29 23:16 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/animal-consciousness]]

@@ -2,9 +2,9 @@
 title: "Minds Without Words"
 description: "Non-linguistic consciousness from animals to simple organisms. The marker method, standing agnostic challenge, and constrain-vs-establish discipline structure the catalogue's evidential claims."
 created: 2026-01-31
-modified: 2026-11-28
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-11-28T14:55:21+00:00
+ai_modified: 2026-12-29T23:37:21+00:00
 last_deep_review: 2026-07-19T12:13:24+00:00
 draft: false
 topics:
@@ -27,7 +27,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-31
 last_curated: null
 
@@ -72,7 +72,7 @@ Dualism removes a defeater — the move "simpler nervous systems are merely unco
 
 ## Multiple Independent Origins
 
-The [[evolution-of-consciousness|evolution of consciousness]] appears to have happened independently multiple times. Godfrey-Smith's (2024) neural-dynamics-of-subjectivity framework highlights three radically different architectures: vertebrates (mammalian neocortex, cetacean cortex lacking layer IV, avian pallium without cortical layers); cephalopods (~500 million neurons distributed across eight arms with their own processing centres); arthropods (tiny brains potentially meeting the criteria for unlimited associative learning). What matters, on this view, are large-scale dynamic patterns rather than specific anatomical structures.
+Complex behaviour, cognition, and sensing arose independently several times, which bears on the [[evolution-of-consciousness|evolution of consciousness]]. Godfrey-Smith (2024), who thinks consciousness is probably a matter of degree, compares three radically different architectures: vertebrates (mammalian neocortex, cetacean cortex lacking layer IV, avian pallium without cortical layers); cephalopods (~500 million neurons distributed across eight arms with their own processing centres); arthropods (tiny brains potentially meeting the criteria for unlimited associative learning). What matters, on this view, are large-scale dynamic patterns rather than specific anatomical structures.
 
 The pattern coheres with the Map's dualist position: if consciousness *interfaces with* physical systems rather than being *produced by* specific structures, we should expect it to appear wherever the relevant organisational properties exist, regardless of phylogenetic lineage. The [[universal-coupling-response|universal coupling response]] makes this expectation explicit. But the coherence runs one direction only — convergent evolution removes a defeater for cephalopod and arthropod consciousness; it does not, on its own, raise the evidential status of those lineages above *realistic possibility, contested*. [[interface-heterogeneity|Interface heterogeneity]] remains a live possibility: different lineages may couple through different physical mechanisms.
 
@@ -80,7 +80,7 @@ Even within vertebrates, convergence is striking. [[cetacean-and-corvid-consciou
 
 ### Insect Consciousness: The Expanding Frontier
 
-The marker method's empirical bite is sharpest at the contested invertebrate frontier. Chittka et al. (2025, *Philosophical Transactions B*) catalogue the specific evidence the *Mind of a Bee* (2022) anticipated: young bumblebees engage with objects more frequently than older bees — a pattern that parallels vertebrate play, where age-graded engagement is itself a marker; comparable play-like behaviour has now been documented in fruit flies; bees attacked by a simulated predator show persistent affect-like state changes lasting days, exceeding what stimulus-bound reflex models predict. Each item is incremental — none individually settles the case — and Chittka et al. themselves frame the evidence in marker terms rather than constitutive ones. The catalogue raises the prior considerably above bare baseline cognition; the standing agnostic challenge applies in full force.
+The marker method's empirical bite is sharpest at the contested invertebrate frontier. Chittka et al. (2025, *Philosophical Transactions B*) catalogue the specific evidence the *Mind of a Bee* (2022) anticipated: young bumblebees engage with objects more frequently than older bees — a pattern that parallels vertebrate play, where age-graded engagement is itself a marker; comparable play-like behaviour has now been documented in fruit flies; bees judge ambiguous stimuli more warily after a simulated predator attack and more favourably after a surprise reward. The review adds a caution: learned helplessness, which looks like misery, can be induced in decapitated cockroaches. Each item is incremental — none individually settles the case — and Chittka et al. themselves frame the evidence in marker terms rather than constitutive ones. The catalogue raises the prior considerably above bare baseline cognition; the standing agnostic challenge applies in full force.
 
 ## Baseline Cognition: What Neural Processing Achieves Without Consciousness
 
@@ -110,7 +110,7 @@ Perhaps nowhere is consciousness more vivid than in emotional experience. The ba
 
 Why does pain feel *bad* rather than merely different? The hedonic account treats valence as an intrinsic qualitative property of experience — the badness is not *about* anything external but a property of the pain itself. The evaluativist account (Carruthers 2018) argues valence represents value in the world. **Pain asymbolia narrows this specific dispute**: patients with damage to specific brain regions can represent tissue damage without feeling the badness. They report the pain exists but does not bother them; motivation collapses. The dissociation is between sensory and affective dimensions *within* cortical processing, which rules out identifying valence with damage detection, though evaluativists predict the same dissociation ([[valence]]). Asymbolia does *not* settle the separate Panksepp-LeDoux question about subcortical phenomenal consciousness, where asymbolics' intact cortical higher-order representations make the case consistent with LeDoux rather than against him.
 
-Panksepp's affective neuroscience identifies seven primary emotional systems in ancient subcortical structures. His key evidence — decorticate rats still play and show distress, anencephalic infants show comparable facial-expression responses — Panksepp reads as "an evolutionary birthright" of subcortical phenomenal consciousness. Birch (2024) is careful here: he reads the same evidence as confirming *behavioural markers of pain-like states* without confirming *valenced experience*. LeDoux's rejoinder is that the responses are reflexive — neither rat nor anencephalic infant has the cortical higher-order representation he argues conscious feelings require. The honest verdict: subcortical valenced experience sits at *realistic possibility, contested*, with the anencephalic-infant evidence raising the prior against pure reflex but not refuting LeDoux's claim. That *some* phenomenal valence extends beyond humans is *strongly supported* for mammals and birds; *how deep* into the phylogenetic tree it reaches remains genuinely open.
+Panksepp's (1998) affective neuroscience identifies seven primary emotional systems in ancient subcortical structures, citing rats that still play after their neocortex is removed. Solms and Panksepp (2012) add children with hydranencephaly, whose cortex is largely destroyed before birth yet who smile, laugh, and cry in context, and conclude that affect is felt subcortically. LeDoux's rejoinder is that subcortical circuits control such responses without consciousness: neither the rats nor the children have the cortical higher-order representation LeDoux argues conscious feelings require. Birch (2024) judges that the evidence is unlikely to sway such an opponent, who can grant the coordinated behaviour and deny the feeling: "Another impasse". The honest verdict: subcortical valenced experience sits at *realistic possibility, contested*. That *some* phenomenal valence extends beyond humans is *strongly supported* for mammals and birds; *how deep* into the phylogenetic tree it reaches remains genuinely open.
 
 The felt quality matters morally and, on the Map's reading, causally, though asymbolia fits [[tenets#^bidirectional-interaction|Bidirectional Interaction]] without evidencing it. Morally, a valence-based [[sentientism]] makes the capacity for valenced experience necessary and sufficient for moral status — Birch (2024) defines sentience as that capacity — against a broader criterion counting any phenomenal consciousness morally significant. [[topics/phenomenal-value-realism|Phenomenal value realism]] strengthens the valence-based version: if the felt badness of suffering *constitutes* intrinsic badness, animal suffering instantiates the same value property as human suffering, not merely an analogue. Max Scheler's "Wertnehmung" — value-perception — treats emotions as perceiving values directly, as vision perceives colours; whether such knowledge can be verified without circularity is the [[emotional-epistemology-void|emotional epistemology void]]'s question.
 
@@ -207,3 +207,4 @@ This synthesis draws on:
 24. Silberberg, A. & Kearns, D. (2009). Memory for the order of briefly presented numerals in humans as a function of practice. *Animal Cognition*, 12(2), 405–407.
 25. Cook, P. & Wilson, M. (2010). Do young chimpanzees have extraordinary working memory? *Psychonomic Bulletin & Review*, 17(4), 599–600.
 26. Saad, B. (2025). A dualist theory of experience. *Philosophical Studies*, 182(3-4), 939–967. https://doi.org/10.1007/s11098-025-02290-3
+27. Solms, M., & Panksepp, J. (2012). The "Id" knows more than the "Ego" admits. *Brain Sciences*, 2(2), 147–175.

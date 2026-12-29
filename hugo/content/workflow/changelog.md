@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 23:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (7): [minds-without-words](/apex/minds-without-words/), [comparative-consciousness-and-interface-differences](/topics/comparative-consciousness-and-interface-differences/), [interface-heterogeneity](/concepts/interface-heterogeneity/), [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/), [consciousness-as-amplifier](/concepts/consciousness-as-amplifier/), [animal-consciousness-2024-2025-literature-2026-05-19](/research/animal-consciousness-2024-2025-literature-2026-05-19/), [evaluative-qualia-phenomenal-normativity-2026-03-27](/research/evaluative-qualia-phenomenal-normativity-2026-03-27/)
+- Claims withdrawn from the animal-consciousness hub on 2026-12-29 removed from the pages that shared them: a reading of Birch (2024) not in the book, bee mood changes said to last days, an origins claim not made by Godfrey-Smith (2024); failing the UAL test no longer counted as negative evidence; two research notes corrected
+
 ## 2026-12-29 23:16 UTC - deep-review
 - **Status**: Success
 - **File**: [animal-consciousness](/topics/animal-consciousness/)

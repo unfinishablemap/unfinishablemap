@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-11-11 16:05:29+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-29 23:37:21+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-consciousness]]'
@@ -13,7 +13,7 @@ concepts:
 - '[[degrees-of-consciousness]]'
 - '[[substrate-independence]]'
 created: 2026-03-17
-date: &id001 2026-03-17
+date: &id001 2026-12-29
 description: The possibility that different conscious systems couple with matter through
   different mechanisms—a key open question for dualist frameworks exploring comparative
   consciousness.
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-11 16:05:29+00:00
-lastmod: 2026-11-11 16:05:29+00:00
+lastmod: 2026-12-29 23:37:21+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -58,7 +58,7 @@ The parsimony objection is immediate: why posit multiple coupling mechanisms whe
 
 ### Convergent Evolution of Neural Architecture
 
-Consciousness-supporting architecture appears to have evolved independently in vertebrates, cephalopods, and possibly arthropods—lineages that diverged over 500 million years ago. These lineages developed radically different neural architectures. The vertebrate brain centralises processing in layered cortex; the octopus distributes two-thirds of its neurons across semi-autonomous arms (Godfrey-Smith 2016); insect brains achieve sophisticated behaviour with under a million neurons rather than billions.
+Architecture that may support consciousness appears to have evolved independently in vertebrates, cephalopods, and possibly arthropods—lineages that diverged over 500 million years ago. These lineages developed radically different neural architectures. The vertebrate brain centralises processing in layered cortex; the octopus distributes two-thirds of its neurons across semi-autonomous arms (Godfrey-Smith 2016); insect brains achieve sophisticated behaviour with under a million neurons rather than billions.
 
 On the Map's dualist view, evolution doesn't create consciousness—it creates physical systems consciousness can couple with. Independent evolution of consciousness-supporting architecture makes independent coupling mechanisms possible, not inevitable, because a candidate substrate can be shared across the divergence: microtubules, the substrate Orch OR proposes, run through squid axons (Vale et al. 1985) and fruit-fly neurons (Stone et al. 2008) as through mammalian ones. What would fix a system's coupling is its present physical character, of which lineage is evidence, never a condition. While convergent evolution sometimes hits identical solutions (the camera eye evolved independently in vertebrates and cephalopods), it often finds different paths to the same function, as with flight, and coupling might show similar diversity.
 

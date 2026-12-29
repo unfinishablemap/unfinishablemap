@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-21
-ai_modified: 2026-12-26 03:38:08+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-29 23:37:21+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/consciousness-as-amplifier/
@@ -27,7 +27,7 @@ concepts:
 - '[[amplification-void]]'
 - '[[cumulative-culture]]'
 created: 2026-01-21
-date: &id001 2026-12-26
+date: &id001 2026-12-29
 description: Consciousness amplifies intelligence by enabling flexible deployment
   of cognitive resources, metacognitive monitoring, and counterfactual reasoning.
   The human-ape gap is compatible with this reading; the Map holds it on its Bidirectional
@@ -36,7 +36,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-30 11:21:11+00:00
-lastmod: 2026-12-26 03:38:08+00:00
+lastmod: 2026-12-29 23:37:21+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -87,7 +87,7 @@ The amplification isn't magical. It operates through identifiable mechanisms:
 
 ### Working Memory Manipulation
 
-The [maintenance/manipulation distinction](/concepts/working-memory/#the-maintenancemanipulation-distinction) is crucial. Unconscious processing can *maintain* information, but *manipulation* requires consciousness—comparing items, rearranging mental images, combining concepts into novel structures. The expansion from the ape estimate to the human range isn't just more storage—it's exponentially more possible combinations, comparisons, and transformations.
+The [maintenance/manipulation distinction](/concepts/working-memory/#the-maintenancemanipulation-distinction) is crucial. Unconscious processing can *maintain* information, but *manipulation* appears to need conscious access—comparing items, rearranging mental images, combining concepts into novel structures. The expansion from the ape estimate to the human range isn't just more storage—it's exponentially more possible combinations, comparisons, and transformations.
 
 ### Metacognitive Monitoring
 
