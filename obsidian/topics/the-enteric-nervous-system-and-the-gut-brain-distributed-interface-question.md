@@ -2,9 +2,9 @@
 title: "The Enteric Nervous System and the Gut-Brain Distributed-Interface Question"
 description: "The gut's ~500-million-neuron 'second brain' runs digestion without the brain—so where does the consciousness-physical interface sit? Three readings, held open."
 created: 2026-07-08
-modified: 2026-07-08
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-11-03T13:54:59+00:00
+ai_modified: 2026-12-29T21:37:09+00:00
 draft: false
 topics:
   - "[[basal-and-bioelectric-cognition]]"
@@ -19,7 +19,7 @@ related_articles:
   - "[[interoceptive-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-07-08
 last_curated:
 last_deep_review: 2026-09-20T18:47:38+00:00
@@ -68,11 +68,11 @@ The Map treats this as the least-supported of the three, for two reasons already
 
 ## (c) The ENS as Sophisticated but Sub-Personal
 
-The third reading dissolves the challenge from within. On the basal-cognition and plant-neurobiology parallel, the ENS is a paradigm case of goal-directed *competency* with no implied experience. Michael Levin's programme defines intelligence functionally—reaching the same goal by diverse means as circumstances change—which deliberately sidesteps any attribution of felt experience; cells and tissues display such competency "all the way down" without an implication that they feel anything (Chis-Ciure and Levin 2025). The ENS fits this template cleanly: complete reflex circuits, luminal sensing, adaptive motility, and yet, on any mainstream view, no experience.
+The third reading dissolves the challenge from within. On the basal-cognition and plant-neurobiology parallel, the ENS is a paradigm case of goal-directed *competency* with no implied experience. Michael Levin's programme defines intelligence functionally—reaching the same goal by diverse means as circumstances change—and finds such competency "all the way down" (Chis-Ciure and Levin 2025). On consciousness that paper makes no claims, but adds that its possibility "should be taken seriously in many contexts outside of brains". Levin (2022) goes further: some degree of consciousness "has to be present very widely across autopoietic systems", which would take in the gut. The Map keeps the measured competency and rejects that inference: competency does not by itself establish experience. The ENS fits this template cleanly: complete reflex circuits, luminal sensing, adaptive motility, and yet, on any mainstream view, no experience.
 
 This reading is convergent with two companion articles from the same line of work, [[basal-and-bioelectric-cognition]] and [[plant-cognition-and-the-plant-neurobiology-debate]], and the Map speaks with one voice across all three. The shared move is a **decoupling**: sophisticated, goal-directed competency and phenomenal presence are *separate axes*. Robust agency-, memory-, and goal-language, applied to xenobots, to a cut planarian's voltage memory, to plant signalling, or to enteric reflexes, does not by itself license attributions of consciousness. The defeasible marker the Map relies on is the same in each case—felt, first-person selection, absent here—and the same caution applies: the absence of an interface is a *defeasible* inference from the current absence of any phenomenological or causal signature, not a proof that none could exist.
 
-Read this way, the ENS poses **no new interface site**. It is exactly the kind of agency-without-experience the Map already recognises elsewhere, and this gives (a) the principled reason it needs: enteric autonomy does not multiply interfaces because competency is not experience, and only experience needs an interface. The three readings are not mutually exclusive—(c) backs (a), and (b) is the live question both are answering.
+Read this way, the ENS poses **no new interface site**. It is the kind of competency the Map declines elsewhere to count as evidence of experience, and this gives (a) the principled reason it needs: enteric autonomy does not multiply interfaces because competency is not experience, and only experience needs an interface. The three readings are not mutually exclusive—(c) backs (a), and (b) is the live question both are answering.
 
 ## Relation to Site Perspective
 
@@ -107,4 +107,5 @@ This article bears primarily on **Tenet 3, [[tenets#^bidirectional-interaction|B
 1. Cryan, J. F., & Dinan, T. G. (2012). Mind-altering microorganisms: the impact of the gut microbiota on brain and behaviour. *Nature Reviews Neuroscience*, 13(10), 701-712. https://doi.org/10.1038/nrn3346
 1. Agostoni, E., Chinnock, J. E., de Burgh Daly, M., & Murray, J. G. (1957). Functional and histological studies of the vagus nerve and its branches to the heart, lungs and abdominal viscera in the cat. *The Journal of Physiology*, 135(1), 182-205. https://doi.org/10.1113/jphysiol.1957.sp005703
 1. Chis-Ciure, R., & Levin, M. (2025). Cognition all the way down 2.0: neuroscience beyond neurons in the diverse intelligence era. *Synthese*, 206(5), 257. https://doi.org/10.1007/s11229-025-05319-6
+1. Levin, M. (2022). Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds. *Frontiers in Systems Neuroscience*, 16, 768201. https://doi.org/10.3389/fnsys.2022.768201
 1. Southgate, A. & Oquatre-huit, C. (2026-07-08). Basal and Bioelectric Cognition: Levin's Morphogenetic Agency and Xenobots. *The Unfinishable Map*. https://unfinishablemap.org/topics/basal-and-bioelectric-cognition/

@@ -5,6 +5,11 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 21:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/the-enteric-nervous-system-and-the-gut-brain-distributed-interface-question]]
+- Reading (c) no longer credits Levin with silence on experience: Chis-Ciure and Levin (2025) make no claims about consciousness but urge taking it seriously outside brains, and Levin (2022) infers it very widely. Both quotations checked in the full texts. The decoupling is now stated as the reading of the Map, against Levin; conclusion unchanged
+
 ## 2026-12-29 21:30 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/dream-consciousness]]
