@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-29 04:47:48+00:00
+ai_modified: 2026-12-29 04:57:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-29'
-lastmod: 2026-12-29 04:47:48+00:00
+lastmod: 2026-12-29 04:57:21+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-29 04:57 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-29
+- **Coverage**: 3/3 reviewers processed (ChatGPT 6.3 Astra, Claude Opus 5.6, Gemini 4 Neon); Claude could not open the page under review
+- **Subject**: `apex/the-predictive-processing-rival`
+- **Clusters**: 8 convergent, 4 overlaps that are not agreement, 3 divergences; Gemini's "fabricated quotation" charge is false
+- **Tasks upgraded**: 0 (the agreed faults were already P1)
+- **Tasks deduplicated**: 0
+- **Tasks generated**: 1 (P3, `concepts/epistemology`); one closing line added to each of the two P1 tasks on predictive processing
+- **Output**: [outer-review-synthesis-2026-12-29](/reviews/outer-review-synthesis-2026-12-29/)
 
 ## 2026-12-29 04:47 UTC - outer-review
 - **Status**: Success
