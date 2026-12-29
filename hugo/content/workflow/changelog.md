@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-28 04:43:04+00:00
+ai_modified: 2026-12-29 04:27:58+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-29'
-lastmod: 2026-12-29 00:00:00+00:00
+lastmod: 2026-12-29 04:27:58+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-29 04:27 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: Claude Opus 5.6
+- **File**: [outer-review-2026-12-29-claude-opus-5-6](/reviews/outer-review-2026-12-29-claude-opus-5-6/)
+- **Subject**: `apex/the-predictive-processing-rival` (the reviewer could not open it and worked from extracts)
+- **Findings**: 8 numbered: 2 confirmed, 4 partly, 2 rejected; one stale quotation. A quotation it recommends is absent from the published paper. Checking its sources turned up a phrase in quotation marks that Clark, Friston & Wilkinson do not use.
+- **Tasks generated**: 1 (P2, refine-draft); information added to 4 existing records
 
 ## 2026-12-29 04:02 UTC - outer-review
 - **Status**: Success

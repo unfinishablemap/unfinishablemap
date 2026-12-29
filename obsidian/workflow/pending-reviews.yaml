@@ -125,9 +125,9 @@
   commissioned_at: '2026-12-29T03:08:37.253669+00:00'
   prompt_summary: 'Independent critical audit: the-predictive-processing-rival'
   target_filename: outer-review-2026-12-29-claude-opus-5-6.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-29T04:23:34.010455+00:00'
   failure_reason: null
   prompt_text: 'Write an independent critical audit of one article on The Unfinishable
     Map (https://unfinishablemap.org): https://unfinishablemap.org/apex/the-predictive-processing-rival/.
