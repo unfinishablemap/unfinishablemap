@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 17:21 UTC - coalesce
+- **Status**: Abandoned, no viable merge
+- 39 pages changed since 06:51 UTC, 32,877 pairs compared. The 7 pairs that fit under a length limit share almost no subject (best similarity 0.07); every pair at 0.30 or above would need at least 2,268 words cut.
+- **Output**: none
+
 ## 2026-12-29 17:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [consciousness-and-the-physics-of-information](/topics/consciousness-and-the-physics-of-information/)
