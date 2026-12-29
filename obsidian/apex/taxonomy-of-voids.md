@@ -1,11 +1,11 @@
 ---
 title: "A Taxonomy of Voids"
 created: 2026-03-10
-modified: 2026-12-18
+modified: 2026-12-29
 human_modified: null
-ai_modified: 2026-12-18T00:42:44+00:00
+ai_modified: 2026-12-29T09:36:51+00:00
 draft: false
-description: "Over a hundred cognitive voids (twenty-six indexed as framework-independent) cluster at the consciousness-matter interface—a structured taxonomy read as framework-internal coherence with the Map's tenet-package, lending dualism no evidential weight."
+description: "Over a hundred cognitive voids cluster at the consciousness-matter interface, though the twenty-six indexed as framework-independent do not—a structured taxonomy read as framework-internal coherence with the Map's tenet-package, lending dualism no evidential weight."
 last_deep_review: 2026-07-19T14:05:19+00:00
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -74,7 +74,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-03-10
 last_curated: null
 
@@ -89,7 +89,7 @@ apex_sources:
   - voids/tenet-generated-voids
   - voids/meta-epistemology-of-limits
 apex_last_synthesis: 2026-11-17T08:22:10+00:00
-apex_thesis: "The hundred-plus cognitive voids catalogued by the Map (twenty-six of them indexed as framework-independent, the only subset that could carry weight under the common-cause null) form a structured taxonomy that reveals the architecture of the minds doing the mapping, converging on the interface where consciousness meets the physical world—a convergence mutually coherent with the Map's tenet-package (not bare dualism) rather than independent evidence for it, with the selection-effect worry acknowledged explicitly and the common-cause null setting the calibration ceiling: the convergence is largely framework-internal coherence, and even the framework-independent subset's cumulative weight stays suspended pending the candidate ledger."
+apex_thesis: "The hundred-plus cognitive voids catalogued by the Map (twenty-six of them indexed as framework-independent, the only subset that could carry weight under the common-cause null) form a structured taxonomy that reveals the architecture of the minds doing the mapping, converging on the interface where consciousness meets the physical world—a convergence mutually coherent with the Map's tenet-package (not bare dualism) rather than independent evidence for it, with the selection-effect worry acknowledged explicitly and the common-cause null setting the calibration ceiling: the convergence is largely framework-internal coherence, and the framework-independent subset, which does not itself cluster there, has its cumulative weight suspended pending the candidate ledger."
 ---
 
 The Unfinishable Map catalogues over a hundred cognitive voids—places where understanding breaks down in structured, repeatable ways. Taken individually, each might be dismissed as a puzzle awaiting a cleverer philosopher; taken together, they cluster around a single boundary: the point where consciousness meets the physical world—a pattern the Map's [[positions/voids-as-evidence|positions register]] reads as largely framework-internal coherence, its cumulative evidential weight suspended. They sort into types by *why* thought fails, into domains by *where*, and into signatures by *how*. This taxonomy reveals the architecture of the minds doing the mapping. The Map also reads the pattern as fitting its picture of the territory being mapped—a second, contested move it holds as coherence rather than evidence.
@@ -174,7 +174,7 @@ The catalogue carries worked exhibits this synthesis cites rather than re-derivi
 
 The audit separates the voids into four origin-classes so that none is counted as an independent confirmation when its origin is constitutive of the framework being supported—the calibration [[project/evidential-status-discipline|the evidential-status discipline]] and [[project/common-cause-null|the common-cause null]] jointly require. The split *is* the per-cluster scoring the [[project/voids-circularity-discount|voids-circularity discount]] specifies, with its central concession—*convergence-with-self is not triangulation*—and its prohibition on counting tenet-generated voids; this section applies the discount to the live catalogue.
 
-**Framework-independent voids** are those any serious consciousness framework—physicalist, functionalist, panpsychist, idealist, dualist—has to acknowledge; the [[voids#framework-independent-voids|voids index]] lists twenty-three entries naming twenty-six voids (the [[origin-of-consciousness|origin]], [[binding-void|binding]], [[voids-between-minds|other-minds]], [[self-opacity|introspective-opacity]], [[inference-void|inference]], [[formal-cognitive-limits|formal]], [[the-quantitative-comprehension-void|cardinality-floor]], [[death-void|death]], [[vertiginous-question|indexical]], and [[temporal-void|temporal]] voids among them; later entries such as the [[assent-void|assent]] and [[handedness-void|handedness]] voids were added because a physicalist and a dualist describe the same blank in the same place). [[positions/voids-as-evidence#^p-v3|P-V3]] records the same count, taken 2026-11-18. These are the only candidates for a cumulative inference, their anchors being *despite-commitments* rather than *because-prediction* observation, and P-V3 has suspended that step. The partition is itself the index's "Map-made carving rather than a neutral arbitration between rivals".
+**Framework-independent voids** are those any serious consciousness framework—physicalist, functionalist, panpsychist, idealist, dualist—has to acknowledge; the [[voids#framework-independent-voids|voids index]] lists twenty-three entries naming twenty-six voids (the [[origin-of-consciousness|origin]], [[binding-void|binding]], [[voids-between-minds|other-minds]], [[self-opacity|introspective-opacity]], [[inference-void|inference]], [[formal-cognitive-limits|formal]], [[the-quantitative-comprehension-void|cardinality-floor]], [[death-void|death]], [[vertiginous-question|indexical]], and [[temporal-void|temporal]] voids among them; later entries such as the [[assent-void|assent]] and [[handedness-void|handedness]] voids were added because a physicalist and a dualist describe the same blank in the same place). [[positions/voids-as-evidence#^p-v3|P-V3]] records the same count, taken 2026-11-18. These are the only candidates for a cumulative inference, their anchors being *despite-commitments* rather than *because-prediction* observation, and P-V3 has suspended that step. Nor do they cluster at the interface. On the index's rough count at most six of the twenty-six bear on it, or on where consciousness begins, ends or is located; some sixteen concern what a mind can read of its own workings, a concentration physicalists expect too. The partition is itself the index's "Map-made carving rather than a neutral arbitration between rivals".
 
 **Dualism-specific voids**—the [[causal-interface|causal-interface]], [[interface-formalization-void|interface-formalization]], [[amplification-void|amplification]], and [[the-surplus-void|surplus]] voids—the Map can articulate only because its commitments make them voids; illusionism denies the surplus, materialism dissolves the amplification regress, the interface voids presuppose two domains in contact. They earn framework-internal weight but not N-fold force, and reading each as one more confirmation is exactly the slippage [[project/evidential-status-discipline#coherence-vs-evidential-status|the coherence-vs-evidential-status discipline]] forbids.
 

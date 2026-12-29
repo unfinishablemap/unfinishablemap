@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 09:36 UTC - refine-draft
+- **Status**: Success
+- **Article**: [taxonomy-of-voids](/apex/taxonomy-of-voids/) (4922 to 4969 words)
+- The description, thesis and audit no longer imply that the 26 framework-independent voids cluster at the interface (recount agrees with the index: 6 / 16 / 4). No band changed
+
 ## 2026-12-29 09:23 UTC - refine-draft
 - **Status**: Success
 - **Source**: literature-drift audit 2026-12-29
