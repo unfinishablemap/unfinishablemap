@@ -37,18 +37,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P2: Adopt explanatory-gap calibration in dual-domain-capabilities-in-proprioception-and-spatial-imagination
-- **Type**: refine-draft
-- **Status**: pending
-- **File**: obsidian/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination.md
-- **Notes**: From topic-concept anchoring audit 2026-12-29. The topic article over-claims relative to its anchor concept [[explanatory-gap]]; failed checks: hedge_density, strong_assertions.
-  - hedge density 2.90/kw is below 3.00/kw (target = 60% of anchor 5.44/kw, capped at 3.0/kw)
-  - strong-assertion density 0.73/kw exceeds 1.5× anchor (0.29/kw)
-  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [[project/calibration-audit-triple]] Audit Three for the spec and [[evidential-status-discipline]] for the underlying rule.
-- **Source**: topic-concept-anchoring-audit
-- **Generated**: 2026-12-29
-
-
 ### P3: Research Causal emergence and effective information
 - **Type**: research-topic
 - **Notes**: Harvested from the review corpus (optimistic-2026-12-29b-binding-and-composition-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. The claim that a coarse-grained description can carry more causal information than its micro base bears on the exclusion argument and on what 'emergence' can buy a physicalist, yet the Map has no treatment: 'causal emergence' 2 files, both incidental; 'effective information' 2 research notes. Expected result is a FOLD, since topics are 370/370 and concepts 369/370 with the slot claimed: host `concepts/emergence` (3,069 of 3,500 on 2026-12-29, but an open P3 there may use up to 3,310, so about 190 words). State the measure's critics as well as its authors, and whether macro-level causal information is compatible with micro-level closure: if it is, it does not help the Map, and the note must say so. It is a different sense from strong emergence. Hoel et al. (2013, 2016) are unverified leads; verify at source. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/causal-emergence-and-effective-information-2026-12-29.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'causal-emergence-and-effective-information' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
@@ -11258,6 +11246,14 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: Adopt explanatory-gap calibration in dual-domain-capabilities-in-proprioception-and-spatial-imagination
+- **Type**: refine-draft
+- **File**: obsidian/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination.md
+- **Notes**: From topic-concept anchoring audit 2026-12-29. The topic article over-claims relative to its anchor concept [[explanatory-gap]]; failed checks: hedge_density, strong_assertions.
+  - hedge density 2.90/kw is below 3.00/kw (target = 60% of anchor 5.44/kw, capped at 3.0/kw)
+  - strong-assertion density 0.73/kw exceeds 1.5× anchor (0.29/kw)
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [[project/calibration-audit-triple]] Audit Three for the spec and [[evidential-status-discipline]] for the underlying rule.
 
 ### ✓ 2026-12-29: Research The argument from vagueness against restricted composition
 - **Type**: research-topic

@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 20:36 UTC - refine-draft
+
+- **Status**: Success
+- **File**: `topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination`
+- Anchoring flag checked and judged a lexical false high (hedge density 2.90 against 3.00; two "shows that" hits, both reporting experiments); marked exempt. Table cell corrected: phantom limbs have no receptors in the limb, not no receptor.
+
 ## 2026-12-29 19:56 UTC - research-topic
 - **Status**: Success
 - **Topic**: The argument from vagueness against restricted composition

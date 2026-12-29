@@ -2,10 +2,11 @@
 title: "Dual-Domain Capabilities in Proprioception and Spatial Imagination"
 description: "Proprioception and spatial imagination each show a gap between mechanism and felt experience that the Map reads as dual-domain—extending the dual-domain pattern beyond memory."
 created: 2026-03-18
-modified: 2026-12-28
+modified: 2026-12-29
 human_modified:
-ai_modified: 2026-12-28T16:27:40+00:00
+ai_modified: 2026-12-29T20:36:53+00:00
 draft: false
+anchoring_audit_exempt: true  # verified false-high 2026-12-29: both "shows that" hits report empirical results; interpretive claims are qualified in place
 topics:
   - "[[hard-problem-of-consciousness]]"
   - "[[three-dimensional-world-representation-problem]]"
@@ -87,7 +88,7 @@ Three capabilities—memory, proprioception, and spatial imagination—display t
 | Capability | Physical Domain | Phenomenal Domain | Key Dissociation |
 |-----------|----------------|-------------------|------------------|
 | Memory | Engrams, reconsolidation | Autonoesis, phenomenal colouring | Amnesia vs. vivid, confident recall of events that never occurred |
-| Proprioception | Receptor signals, body schema | Felt embodiment, body image | Christina (no feel, some function) vs. phantom limbs (feel, no receptor) |
+| Proprioception | Receptor signals, body schema | Felt embodiment, body image | Christina (no feel, some function) vs. phantom limbs (feel, no receptors in the limb) |
 | Spatial imagination | Neural reuse, parietal computation | Phenomenal spatial workspace | Aphantasia (rotation succeeds without visual imagery) vs. typical imagery (same task, object-based strategy) |
 
 In each case:

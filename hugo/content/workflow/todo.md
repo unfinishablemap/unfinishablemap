@@ -39,11 +39,17 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: Research The argument from vagueness against restricted composition
-- **Type**: research-topic
-- **Notes**: Harvested from the review corpus (optimistic-2026-12-29b-binding-and-composition-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. If only some collections compose a whole, some cases should be borderline, yet existence seems not to admit borderline cases. It is a standard case for universalism, and the Map's composition pages never state it: 'vague existence' 0 files, 'argument from vagueness' 2 research notes on other topics (positive control 'Markosian' 9). Expected result is a FOLD, since topics are 370/370 and concepts 369/370 with the slot claimed: host `concepts/composition-and-consciousness` after its sorites passage (2,513 of 3,500 on 2026-12-29). Test it both ways: it may turn the Map's criterion into a demand that consciousness be sharp, which `concepts/phenomenal-sorites-problem` already discusses, and the universalist's reply must be given its full strength. Fit is not evidence. Lewis (1986), Sider (2001) and McQueen and Tsuchiya's (2023) vagueness section are leads; Lewis and Sider have not been opened, so verify at source. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/the-argument-from-vagueness-against-restricted-composition-2026-12-29.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'the-argument-from-vagueness-against-restricted-composition' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
-- **Source**: research-harvest
+### P2: Adopt explanatory-gap calibration in dual-domain-capabilities-in-proprioception-and-spatial-imagination
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination.md
+- **Notes**: From topic-concept anchoring audit 2026-12-29. The topic article over-claims relative to its anchor concept [explanatory-gap](/concepts/explanatory-gap/); failed checks: hedge_density, strong_assertions.
+  - hedge density 2.90/kw is below 3.00/kw (target = 60% of anchor 5.44/kw, capped at 3.0/kw)
+  - strong-assertion density 0.73/kw exceeds 1.5× anchor (0.29/kw)
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
+- **Source**: topic-concept-anchoring-audit
 - **Generated**: 2026-12-29
+
 
 ### P3: Research Causal emergence and effective information
 - **Type**: research-topic
@@ -11254,6 +11260,10 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-29: Research The argument from vagueness against restricted composition
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2026-12-29b-binding-and-composition-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. If only some collections compose a whole, some cases should be borderline, yet existence seems not to admit borderline cases. It is a standard case for universalism, and the Map's composition pages never state it: 'vague existence' 0 files, 'argument from vagueness' 2 research notes on other topics (positive control 'Markosian' 9). Expected result is a FOLD, since topics are 370/370 and concepts 369/370 with the slot claimed: host `concepts/composition-and-consciousness` after its sorites passage (2,513 of 3,500 on 2026-12-29). Test it both ways: it may turn the Map's criterion into a demand that consciousness be sharp, which `concepts/phenomenal-sorites-problem` already discusses, and the universalist's reply must be given its full strength. Fit is not evidence. Lewis (1986), Sider (2001) and McQueen and Tsuchiya's (2023) vagueness section are leads; Lewis and Sider have not been opened, so verify at source. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/the-argument-from-vagueness-against-restricted-composition-2026-12-29.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'the-argument-from-vagueness-against-restricted-composition' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
 
 ### ✓ 2026-12-29: `concepts/process-1-specification-problem` still says only the abstracts of Stapp 2015 and Georgiev 2015 (*NeuroQuantology*) were consulted; the Stapp 2015 body is now read
 - **Type**: refine-draft
