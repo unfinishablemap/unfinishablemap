@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-17
-ai_modified: 2026-11-13 20:37:34+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_modified: 2026-12-29 18:29:14+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/working-memory/
@@ -27,15 +27,15 @@ concepts:
 - '[[interface-friction]]'
 - '[[phenomenal-overflow]]'
 created: 2026-01-17
-date: &id001 2026-02-02
-description: Working memory manipulation is far more tightly bound to consciousness
-  than maintenance. This asymmetry reveals how consciousness participates in cognition,
-  with expanded capacity enabling recursive thought and cumulative culture.
+date: &id001 2026-12-29
+description: Manipulating the contents of working memory appears more tightly bound
+  to conscious access than merely maintaining them. The Map reads this asymmetry as
+  consciousness at work in cognition; functionalist rivals read it differently.
 draft: false
 human_modified: null
 last_curated: null
-last_deep_review: 2026-07-12 23:50:00+00:00
-lastmod: 2026-11-13 20:37:34+00:00
+last_deep_review: 2026-12-29 18:29:14+00:00
+lastmod: 2026-12-29 18:29:14+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -46,99 +46,92 @@ topics:
 - '[[consciousness-and-cognitive-distinctiveness]]'
 ---
 
-Working memory (WM) is the cognitive system that holds and manipulates information over brief periods—typically seconds. Research reveals a crucial asymmetry: manipulation is far more tightly bound to conscious access than maintenance. (Whether maintenance can be *fully* unconscious is contested; unseen cues are weakly maintained, as discussed below.) This distinction matters because if manipulation requires consciousness and WM capacity has expanded dramatically in humans, then consciousness participates constitutively in the cognitive operations that distinguish human minds.
+Working memory (WM) is the cognitive system that holds and manipulates information over brief periods, typically seconds. The evidence suggests an asymmetry: manipulation is more tightly bound to conscious access than maintenance, although unseen cues are weakly maintained and whether either process can run fully unconsciously is contested (see below). The Unfinishable Map reads the asymmetry as a sign that consciousness takes part in the operations that distinguish human minds. That is an interpretation: the experiments concern reportable access, and rivals explain them without giving experience a causal role.
 
-The Unfinishable Map proposes that [attention functions as the interface](/concepts/attention-as-interface/) between consciousness and neural systems. Working memory may be the neural workspace where this interface operates—the "holding space" where consciousness engages with cognitive content.
+The Map also proposes that [attention functions as the interface](/concepts/attention-as-interface/) between consciousness and neural systems. Working memory may be the workspace where this interface operates—the "holding space" where consciousness engages with cognitive content.
 
 ## Baddeley's Multicomponent Model
 
-The dominant WM model (Baddeley & Hitch 1974, updated through 2025) proposes four components: the **central executive** (attentional control), **phonological loop** (verbal rehearsal), **visuospatial sketchpad** (visual/spatial maintenance), and **episodic buffer** (multimodal storage).
+The dominant WM model (Baddeley & Hitch 1974; Hitch, Allen & Baddeley 2025) proposes four components: the **central executive** (attentional control), **phonological loop** (verbal rehearsal), **visuospatial sketchpad** (visual/spatial maintenance), and **episodic buffer** (multimodal storage).
 
-The episodic buffer is significant for consciousness research—and connects to broader questions about [episodic memory and autonoetic consciousness](/concepts/episodic-memory/). It holds bound representations but is "not itself responsible for the process of binding" (Baddeley et al. 2010). This mirrors the [binding problem](/concepts/binding-problem/): how do segregated neural processes combine into unified experience? Baddeley (2000) assumed conscious awareness to be "the principal mode of retrieval from the buffer," but something else must do the accessing.
+For consciousness and [episodic memory](/concepts/episodic-memory/) the buffer matters most. Baddeley (2000) assumed conscious awareness to be "the principal mode of retrieval from the buffer." Later work found it to be a passive store of bound features, "not itself responsible for the process of binding" (Baddeley et al. 2010). Where that binding happens, and how it relates to the [unity of experience](/concepts/binding-problem/), the model leaves open. That something beyond the neural store does the accessing is the Map's gloss, not Baddeley's claim.
 
 ## The Maintenance/Manipulation Distinction
 
-Research from 2011-2025 reveals a fundamental asymmetry in WM processing:
+**Maintenance without reported awareness is weak and contested.** Soto, Mäntylä, and Silvanto (2011) found that observers performed above chance on orientation cues they reported not seeing, even with visible distractors, suggesting that information was in WM without reaching awareness. The strength of this evidence has since been questioned. Gambarota et al. (2022) meta-analysed the unconscious-WM literature and found support for the effect, but Franco-Martínez et al. (2026), re-analysing that dataset for publication bias, recovered a bias-corrected estimate (≈0.16, credible interval spanning zero) that "only provides inconclusive evidence for the existence of such an effect." Their 19-laboratory replication of Soto's task found .55 accuracy on trials reported as unseen, correlating positively with detection sensitivity (r = .228), and a regression intercept above chance (β₀ = .521): even zero sensitivity predicts above-chance performance. WM, the authors suggest, "can operate on unconscious representations, although it remains positively associated with perceptual sensitivity." That replication tested maintenance alone.
 
-**Maintenance can be unconscious—though how cleanly is contested.** Studies by Soto, Mäntylä, and Silvanto (2011) showed that observers could encode and maintain subliminal orientation cues—holding them "online" even with visible distractors—and perform above chance in subsequent tasks, suggesting information was in WM but never reached awareness. The strength of this evidence has since been questioned. Gambarota et al. (2022) meta-analysed the unconscious-WM literature and found a medium effect, but Franco-Martínez et al. (2026), re-analysing that dataset for publication bias, recovered a bias-corrected estimate (≈0.16, credible interval spanning zero) that "only provides inconclusive evidence for the existence of such an effect." Their 19-laboratory replication of Soto's task found .55 accuracy on trials reported as unseen, correlating positively with detection sensitivity (r = .228), and a regression intercept above chance (β₀ = .521): even zero sensitivity predicts above-chance performance. WM, the authors suggest, "can operate on unconscious representations, although it remains positively associated with perceptual sensitivity." The maintenance/manipulation asymmetry is best read as a robust *gradient*; this study tested maintenance alone.
+On the "activity-silent" account (Stokes 2015), maintenance need not involve sustained neural firing. Residual calcium at synaptic terminals can leave a trace lasting roughly one to two seconds, and longer delays presumably need periodic refreshing.
 
-This is supported by "activity-silent" WM research. Traditional theory assumed WM maintenance requires sustained neural firing. New evidence shows information can be maintained through short-term synaptic plasticity—residual calcium at synaptic terminals, rapid changes in synaptic weights—without sustained activity. These traces persist for roughly one second, spanning typical WM delays.
+**Manipulation appears to need conscious access.** The main evidence is Trübutschek et al. (2019), who had participants mentally rotate the location of briefly shown targets. Participants placed the rotated location above chance even for targets they reported not seeing. At the time of rotation, however, brain recordings showed reactivated content and an alpha/beta desynchronisation the authors treat as a signature of consciousness. They conclude that "non-conscious, activity-silent maintenance is a genuine phenomenon but should be termed 'activity-silent short-term memory'; when *using* a memory, a reactivation, associated with conscious reportability, is necessary." The inference runs from neural signatures; behaviour alone looked like unconscious manipulation. Nakano & Ishihara (2020) likewise found above-chance comparison of two masked targets, and suggest that the central executive could be activated unconsciously, though performance was no longer reliably above chance once trials with non-visual conscious experience of the target were removed.
 
-**Manipulation requires consciousness.** The activity-silent framework (Stokes 2015) is actively developed and the manipulation-needs-awareness side of the asymmetry is well supported; the contested part is specifically the *non-conscious* extension. Trübutschek et al. (2019) argued that "non-conscious, activity-silent maintenance is a genuine phenomenon but should be termed 'activity-silent short-term memory'; when *using* a memory, a reactivation, associated with conscious reportability, is necessary." The reactivation-for-use claim is the durable part; the evidence above suggests weak non-conscious maintenance. With that caveat, the asymmetry aligns with the broader evidence in [conscious-vs-unconscious-processing](/concepts/conscious-vs-unconscious-processing/) showing that consciousness enables specific functions—robust maintenance, novel combinations, and spontaneous intentional action—that unconscious processing cannot match.
+The asymmetry is therefore best read as a *gradient*, and as the dominant reading of the evidence, not a settled one (see [conscious-vs-unconscious-processing](/concepts/conscious-vs-unconscious-processing/)). It also concerns access. That *phenomenal* consciousness does the work is the Map's further claim.
 
-This maps onto the Map's framework:
-- **Storage** might be purely neural—synaptic traces maintaining patterns without consciousness
-- **Use** requires conscious reactivation—bringing content into awareness to manipulate it
-- The [phenomenology of mental effort](/concepts/mental-effort/) may track exactly this distinction: maintenance is easy (often unconscious), manipulation is effortful (requires consciousness)
-- [Motor imagery research](/concepts/mental-imagery/) exemplifies manipulation: athletes mentally rehearsing movements engage WM manipulation to transform imagery into motor plans
+On the Map's reading:
+- **Storage** might be purely neural, with synaptic traces maintaining patterns without consciousness
+- **Use** involves conscious reactivation, bringing content into awareness to manipulate it
+- The [phenomenology of mental effort](/concepts/mental-effort/) may track this distinction, since manipulation feels effortful in a way that passive holding often does not
 
 ## The Capacity Gap
 
-Chimpanzee working memory is estimated at approximately 2±1 items—the conclusion of Read, Manrique & Walker's (2022) review of the comparative literature, not of any single experiment. Miller (1956) famously estimated human working memory at 7±2 items, though Cowan (2001) revised this to approximately 4±1 items for pure capacity without chunking strategies. The apparent counter-case is Inoue & Matsuzawa (2007), where one extensively-trained juvenile chimpanzee recalled the ordinal positions of briefly-masked numerals at ~80% accuracy; that review argues the performance reflects eidetic or iconic imagery rather than working memory, and humans given the same training reach 90% (Silberberg & Kearns 2009; Cook & Wilson 2010). The ratio should therefore be held loosely: humans *can* deploy substantially more manipulable capacity, but no fixed multiple separates the species. The [consciousness threshold](/topics/consciousness-and-cognitive-distinctiveness/) hypothesis treats this capacity gap as evidence for a phase transition in cognitive evolution.
+Chimpanzee working memory is estimated at 2±1 items. The figure is the conclusion of Read, Manrique & Walker's (2022) review, not a direct measurement: it assumes that a task demands the same capacity of a chimpanzee as of the children who first manage it. They set it against Miller's (1956) 7±2 for humans; Cowan (2001) puts the limit without chunking or rehearsal nearer four. The apparent counter-case is Inoue & Matsuzawa (2007), where an extensively practised juvenile chimpanzee recalled the position and order of five briefly shown numerals with about 79% accuracy, well above unpractised humans. Given practice, two humans matched that accuracy (Silberberg & Kearns 2009) and two others substantially exceeded it (Cook & Wilson 2010). Read and colleagues add that the performance may reflect eidetic or camera-like imagery and so not measure working memory at all. The ratio should be held loosely: no fixed multiple separates the species.
 
-With 2 items, you can compare them. With 4-7 items, you can hold multiple comparisons simultaneously, track intermediate results, and manipulate nested structures. The difference is combinatorial: even four items yield six pairwise comparisons plus the ability to hold some in mind while making others.
+Nor does the gap show that apes lack experience. The same review puts chimpanzee performance level with that of children of four or five, who are plainly conscious. The Map reads the gap as an [interface threshold](/topics/consciousness-and-cognitive-distinctiveness/), a point where consciousness can do more with what is held, while granting that the clustering of abilities does not by itself decide between threshold and gradual models.
 
-Why attribute this expansion to consciousness rather than neural complexity alone? Because manipulation requires consciousness while maintenance doesn't.
+With 2 items, you can compare them. With four or more, you can hold several comparisons at once, track intermediate results, and manipulate nested structures. The difference is combinatorial: four items yield six pairwise comparisons.
 
-Chimpanzees excel at pattern recognition, spatial memory, and procedural skill acquisition—capacities that don't require holding multiple items for simultaneous manipulation. They struggle with precisely the tasks that demand extended working memory: logical reasoning, [counterfactual thinking](/concepts/counterfactual-reasoning/), cumulative cultural innovation.
+Why bring consciousness into this rather than neural complexity alone? The capacity figures do not require it. A functionalist can treat the gap as growth in a processing resource, and an [accompaniment reading](/topics/consciousness-and-cognitive-distinctiveness/#what-the-comparative-pattern-can-and-cannot-establish) predicts the same pattern. The Map's case rests on the claim that manipulation needs consciousness, together with its prior commitment that consciousness acts.
 
 ## The Manipulation Requirement
 
-Manipulation involves operating on representations as representations—taking working memory contents as objects of thought rather than merely having them present. Comparing two items requires holding both while attending to their relationship. Transforming an item (rotating a mental image, negating a proposition) requires tracking both original and transformation. Combining items into novel structures requires representing the combination as distinct from its parts.
+Manipulation involves operating on representations as representations—taking working memory contents as objects of thought rather than merely having them present. Comparing two items requires holding both while attending to their relationship. Transforming an item (rotating a [mental image](/concepts/mental-imagery/), negating a proposition) requires tracking both original and transformation. Combining items into novel structures requires representing the combination as distinct from its parts.
 
-These operations have the structure of [metarepresentation](/concepts/metacognition/)—representing representations. You cannot take something as an object of thought without being conscious of it; otherwise, it's not an object for you but merely a state you're in. The [phenomenology of deliberate manipulation](/concepts/phenomenology-of-choice-and-volition/)—holding alternatives, comparing them, settling on one—reflects this structure.
+These operations have the structure of [metarepresentation](/concepts/metacognition/)—representing representations. The Map holds that taking something as an object of thought, rather than merely being in a state about it, involves being conscious of it. [Higher-order theorists](/concepts/higher-order-theories/) have a direct reply: on their standard account the higher-order thought is typically not itself conscious, so representing a representation does not by itself bring awareness of doing so. The [phenomenology of deliberate manipulation](/concepts/phenomenology-of-choice-and-volition/)—holding alternatives, comparing them, settling on one—fits the Map's reading without deciding against theirs.
 
 ## Recursive Cognition and Language
 
-[Recursive linguistic structure](/topics/language-recursion-and-consciousness/) provides the clearest case for working memory as consciousness amplifier.
+[Recursive linguistic structure](/topics/language-recursion-and-consciousness/) offers a clear case for working memory as consciousness amplifier.
 
-Recursion—embedding structures within structures of the same type—requires holding incomplete representations while processing embedded content. Parsing "The man who saw the woman who chased the dog ran" requires holding "The man" incomplete while processing "who saw the woman" incomplete while processing "who chased the dog," then unwinding the stack to attach predicates to subjects.
+Recursion—embedding structures within structures of the same type—requires holding incomplete representations while processing embedded content. Parsing "The man who saw the woman who chased the dog ran" means holding "The man" until "ran" arrives, across both intervening clauses.
 
-Read (2008) argues that ape-scale working memory cannot sustain recursive embedding beyond the shallowest level, while expanded human capacity makes depth three or four manageable. The Map takes the qualitative point, not the slot arithmetic the estimates above cannot carry: recursion demands holding incomplete structures *while manipulating* embedded ones, and manipulation is the consciousness-requiring operation. Human language routinely involves such embedding; great ape communication shows no recursive structure.
+Read (2008) argues that ape working memory, at two or at most three concepts, is too small or at best marginal for recursive thinking. The human range has limits too: Karlsson (2007) puts the maximum depth of clausal centre-embedding in written language at three, with multiple centre-embedding practically absent from speech. The Map takes the qualitative point, not the slot arithmetic the estimates above cannot carry: recursion demands holding incomplete structures *while manipulating* embedded ones, and manipulation is the operation most closely tied to consciousness.
 
-The relationship is bidirectional. Language scaffolds working memory—verbal rehearsal extends capacity beyond what visual-spatial systems alone provide. And working memory enables language—recursive parsing requires the manipulation capacity language presupposes. The coevolution of expanded working memory and linguistic recursion may constitute the cognitive leap distinguishing human minds.
+The relationship runs both ways. Verbal rehearsal extends working memory, and recursive parsing requires the manipulation capacity working memory supplies. Their coevolution may have contributed to the cognitive leap distinguishing human minds.
 
 ## Counterfactual and Hypothetical Thought
 
-[Counterfactual reasoning](/concepts/counterfactual-reasoning/)—considering what might have been or could be—requires holding the actual and the hypothetical simultaneously. You must represent how things are while also representing how they might be otherwise, tracking the relationship between these representations.
+[Counterfactual reasoning](/concepts/counterfactual-reasoning/)—considering what might have been or could be—requires representing how things are, how they might be otherwise, and the relationship between the two. This is working memory manipulation par excellence. On the low ape estimate even simple counterfactuals would strain available resources, while human capacity leaves room for complex hypothetical reasoning.
 
-This is working memory manipulation par excellence. The actual situation occupies some capacity; the counterfactual variation occupies more; tracking their relationship requires yet more. On the low ape estimate even simple counterfactuals exhaust available resources, while expanded human capacity makes complex hypothetical reasoning possible.
-
-The Bischof-Köhler hypothesis (Bischof-Köhler 1985) proposes that non-human animals cannot act on drive states they don't currently experience—a sated animal won't store food for future hunger because it cannot represent that future state while currently sated. Human [prospective cognition](/concepts/prospective-memory/) transcends this limitation through working memory manipulation: we can hold present states, simulate future states, and compare them to guide current action.
+The Bischof-Köhler hypothesis, first offered by Suddendorf and Corballis (1997) and named after Doris Bischof-Köhler (1985), holds that animals cannot anticipate needs or drive states they do not currently have. It is disputed: apes save tools for tasks hours away, though critics argue that association could explain this (see [the planning studies](/concepts/baseline-cognition/#planning-and-helping-present-but-limited)). Human [prospective cognition](/concepts/prospective-memory/) clearly goes further, holding present states, simulating future ones, and comparing them to guide action.
 
 ## Cumulative Culture
 
-Human culture accumulates across generations—each generation builds on previous achievements, producing technologies and knowledge no individual could develop alone. Great ape culture exists (tool traditions, grooming patterns, vocalisations) but on the standard reading does not accumulate: cultural practices remain largely within what Tennie, Call, and Tomasello (2009) call the "zone of latent solutions," rarely exceeding what single individuals could rediscover. That reading is weaker in the 2020s than it was in the 2000s. Comparing chimpanzee population networks built from genetic markers of recent migration against networks built from shared cultural traits, Gunasekaram et al. (2024) argue that limited group connectivity favoured "the emergence of a few instances of cumulative culture in chimpanzees"—incipient, on the authors' own term, and inferred at population level rather than observed as one generation refining the previous generation's technique. The Map therefore holds the contrast as unmatched degree rather than sole possession (see [contested exclusivity](/concepts/cumulative-culture/#contested-exclusivity)); the argument below needs only that ape culture accumulates far less, not that it never does.
+Human culture accumulates across generations, producing technologies and knowledge no individual could develop alone. Great ape traditions, on the standard reading, remain largely within what Tennie, Call, and Tomasello (2009) call the "zone of latent solutions," rarely exceeding what single individuals could rediscover. That reading is weaker than it was. Comparing genetic and cultural population networks, Gunasekaram et al. (2024) argue that limited group connectivity favoured "the emergence of a few instances of cumulative culture in chimpanzees"—incipient, on the authors' own term, and inferred at population level. The Map therefore holds the contrast as unmatched degree rather than sole possession (see [contested exclusivity](/concepts/cumulative-culture/#contested-exclusivity)).
 
-Why does great ape culture accumulate so little? The [baseline cognition hypothesis](/concepts/consciousness-as-amplifier/#the-baseline-cognition-hypothesis) proposes that accumulation requires [metarepresentation](/concepts/metacognition/)—treating knowledge as knowledge that can be improved, transmitted, and built upon. This demands holding current practice and possible modifications simultaneously, then comparing them to select improvements. On the ape capacity estimate, this approaches the limit. The cognitive operations cumulative culture requires are exactly those expanded working memory enables.
+Why does great ape culture accumulate so little? The [baseline cognition hypothesis](/concepts/consciousness-as-amplifier/#the-baseline-cognition-hypothesis) proposes that accumulation requires [metarepresentation](/concepts/metacognition/)—treating knowledge as knowledge that can be improved, transmitted, and built upon. This demands holding current practice and possible modifications together and comparing them, which on the ape capacity estimate approaches the limit. Tennie and colleagues explain the difference socially, by process-oriented copying, teaching and conformity.
 
 ## Working Memory and the Specious Present
 
-The 100ms–5s "experienced moment" in temporal perception corresponds precisely to WM maintenance capacity. WM may provide the temporal bridge creating the [specious present](/concepts/temporal-consciousness/)—the experienced duration of "now" that extends beyond the mathematical instant. What we experience as "now" may be what working memory feels like from inside.
+Pöppel (1997) proposes perceptual units of about three seconds and uses them to define the subjective present. Short working-memory delays fall in the same range, and the Map conjectures that working memory helps bridge successive moments into the [specious present](/concepts/temporal-consciousness/). Similar durations do not establish a shared mechanism.
 
 ## Working Memory and Global Workspace Theory
 
-[Global Workspace Theory](/concepts/global-workspace-theory/) (GWT) treats the global workspace as a form of working memory, with information "broadcast" to specialised processors. The COGITATE adversarial collaboration tested this picture directly and largely declined to confirm it: the Cogitate Consortium (2025) reported results that "align with some predictions of IIT and GNWT, while substantially challenging key tenets of both theories," with GNWT's predicted prefrontal ignition at stimulus offset largely absent. The frequently repeated line that "neither the involvement of PFC nor global broadcasting are necessary" is not the consortium's; it comes from the IIT proponents' supplementary interpretation, one adversary's reading offered inside an adversarial collaboration. The consortium itself found conscious content in "visual, ventrotemporal and inferior frontal cortex," so the clean posterior verdict often credited to it is not what it reported. What survives still fits the Map's framework: the broadcasting prediction GWT depends on was challenged, leaving prefrontal regions a role in control and report the study did not establish as constitutive, and attention-as-interface operates where holding and manipulation systems meet. But the framework should claim that challenge, not a posterior-sufficiency finding the data did not deliver.
+[Global Workspace Theory](/concepts/global-workspace-theory/) (GWT; Baars 1988) explains conscious access as the broadcast of information to specialised processors. Its neuronal version (GNWT) offers a strong rival account of the asymmetry. Trübutschek's team, which includes GNWT's Stanislas Dehaene, predicted from theory that activity-silent states permit only passive storage, so that using content means restoring it to an active state. On that account the functional role does the work and nothing further about experience is needed. The Map replies that this explains access and leaves open why access is accompanied by experience.
 
-## Connection to Binding
-
-WM binding resembles perceptual binding: both integrate multimodal information, both make bound representations available to consciousness, and both face the [combination problem](/concepts/binding-problem/). The Map's quantum binding hypothesis could explain both—if binding requires quantum-level integration, then episodic and perceptual binding may share mechanisms.
+The COGITATE collaboration tested GNWT on conscious perception, not on working memory. The Cogitate Consortium (2025) reported results that "align with some predictions of IIT and GNWT, while substantially challenging key tenets of both theories." Information about conscious content appeared in "visual, ventrotemporal and inferior frontal cortex," not the clean posterior verdict often credited to the study, while GNWT's predicted prefrontal ignition at stimulus offset was generally absent—a prediction its proponents [say was never core](/concepts/global-workspace-theory/). The claim that neither prefrontal cortex nor broadcast is necessary is [the IIT proponents' reading](/concepts/recurrent-processing-theory/), not the consortium's. None of this confirms or excludes attention-as-interface.
 
 ## The Interface at Work
 
-The [attention-as-interface](/concepts/attention-as-interface/) hypothesis proposes that consciousness influences neural systems through attention. Working memory may be where this interface operates most intensively. The relationship is bidirectional: attention determines what enters working memory, and held contents direct subsequent attention—creating a feedback loop between consciousness and cognition.
+On the [attention-as-interface](/concepts/attention-as-interface/) hypothesis, traffic between attention and working memory runs both ways: attention shapes what enters, and held contents direct subsequent attention.
 
-**Bandwidth constraint**: Zheng & Meister (2025) argue, by aggregating information-rate estimates across many human behaviours, that overall cognitive throughput sits near ~10 bits/second despite sensory input arriving orders of magnitude faster. The Map glosses this slow inner rate as a candidate measure of consciousness's *causal* bandwidth—an interpretive move belonging to the Map's [coupling law research](/concepts/psychophysical-laws/), not to Zheng & Meister's paper—and explores it further in [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/). Zheng & Meister find the rate unchanged when working-memory demands rise from 10 s to 300 s, so WM capacity does not set it. The [attentional-economics](/concepts/attentional-economics/) framework treats WM capacity as "attentional capital"—the liquid assets available for manipulation within any given moment.
+**Bandwidth constraint**: Zheng & Meister (2025) estimate human behavioural throughput at about 10 bits/second, against vastly faster sensory input. They measure behaviour, not consciousness; reading the rate as a clue to consciousness's *causal* bandwidth is the Map's move, explored in [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/). They find the rate roughly unchanged when working-memory demands rise from 10 s to 300 s, so the length of time information must be held does not set it. The [attentional-economics](/concepts/attentional-economics/) framework treats WM capacity as "attentional capital."
 
-**Effort asymmetry**: For the Map, the maintenance/manipulation distinction explains why some cognitive processes feel effortful. Mental effort corresponds to conscious manipulation through the interface—what the Map calls [interface-friction](/concepts/interface-friction/)—while passive maintenance operates without consciousness and without effort.
+**Effort asymmetry**: For the Map, the maintenance/manipulation distinction helps explain why some cognitive processes feel effortful. Mental effort corresponds to conscious manipulation through the interface—what the Map calls [interface-friction](/concepts/interface-friction/)—while passive maintenance may proceed with little effort and perhaps, in weak form, without awareness.
 
-**Executive functions**: If WM manipulation requires consciousness while maintenance doesn't, then executive functions (shifting, updating, inhibiting) may be where consciousness participates in cognition. The prefrontal executive isn't consciousness itself, but it may be where consciousness engages neural content.
+**Executive functions**: If manipulation requires consciousness, then executive functions (shifting, updating, inhibiting) may be where consciousness participates in cognition.
 
 ## Semantic Retrieval and Working Memory
 
-The maintenance/manipulation distinction illuminates memory retrieval. When you *know* something ("Paris is in France"), retrieval resembles passive maintenance—the fact is available without active work. When you *remember* something (reliving your first day in Paris), retrieval involves active manipulation: binding multimodal features into a coherent scene, manipulating perspective. This maps onto the noetic/[autonoetic](/concepts/anoetic-noetic-autonoetic-consciousness/) distinction in memory research.
-
-The tip-of-the-tongue phenomenon exemplifies effortful manipulation: you're actively searching through semantic associates, verifying candidates—consciousness working to assemble a complete representation. See [semantic-memory](/concepts/semantic-memory/) for detailed analysis of how WM operations relate to memory phenomenology.
+The distinction suggests an analogy for memory retrieval. When you *know* something ("Paris is in France"), the fact is available without felt work. When you *remember* something (reliving your first day in Paris), retrieval looks more like manipulation: binding multimodal features into a coherent scene. This parallels the noetic/[autonoetic](/concepts/anoetic-noetic-autonoetic-consciousness/) distinction in memory research. The tip-of-the-tongue state, where you search through associates and reject candidates, is an effortful case (see [semantic-memory](/concepts/semantic-memory/)).
 
 ## What Working Memory Is Not
 
@@ -148,82 +141,66 @@ The tip-of-the-tongue phenomenon exemplifies effortful manipulation: you're acti
 
 **WM capacity doesn't measure consciousness.** Individual differences in WM capacity don't imply differences in consciousness quality or intensity. Capacity limits may reflect neural implementation, not consciousness itself. The [phenomenal-overflow](/concepts/phenomenal-overflow/) debate—whether conscious experience exceeds what WM can access—reinforces this distinction.
 
-**Not just more storage.** The human/ape expansion enables qualitatively different operations. A few extra slots isn't like adding disk space—it's the difference between basic comparison and multi-level nested reasoning.
-
-**Not uniquely human.** Other species may have expanded working memory relative to great apes—corvids, cetaceans, elephants show cognitive capacities suggesting enlarged manipulation scope. The question is whether working memory expansion tracks consciousness expansion across species, not whether humans alone possess it.
+**Not uniquely human.** The comparison above covers great apes. Corvids, cetaceans, and elephants may have expanded working memory of their own, and whether capacity tracks consciousness across species is an open question.
 
 ## The Illusionist Challenge
 
-The [illusionist](/concepts/illusionism/) offers a deflationary reading: the maintenance/manipulation distinction merely shows that stronger neural activation is needed for certain operations, not that consciousness contributes anything special.
+The [illusionist](/concepts/illusionism/) offers a deflationary reading: the maintenance/manipulation distinction merely shows that certain operations need stronger neural activation, not that consciousness contributes anything special. The reading has modelling support. In recurrent networks trained on working-memory tasks, persistent activity emerged where information had to be manipulated, and its amount scaled with the manipulation required (Masse et al. 2019). Nothing in that result mentions experience.
 
-The obvious reply is a regress: if manipulation merely *seems* to require consciousness, something must be doing the seeming. Taken bare it proves nothing—it assumes the seeming is itself phenomenal, precisely what illusionists deny, and a representational system need not instantiate what it represents. The pressure sits on the trade: relocating "why is mental arithmetic effortful?" to "why does it *seem* effortful?" earns its keep only if the second question is tractable where the first was not, which is asserted rather than shown. A [zombie](/concepts/philosophical-zombies/) could perform WM operations functionally, and whether the phenomenal character of effortful cognition is constitutive or [epiphenomenal](/concepts/epiphenomenalism/) is what divides the frameworks; neither side closes the case inside the rival's.
+The obvious reply is a regress: if manipulation merely *seems* to require consciousness, something must be doing the seeming. Taken bare it proves nothing—it assumes the seeming is itself phenomenal, precisely what illusionists deny, and a representational system need not instantiate what it represents. The pressure sits on the trade: relocating "why is mental arithmetic effortful?" to "why does it *seem* effortful?" earns its keep only if the second question is tractable where the first was not, which is asserted rather than shown. Whether the phenomenal character of effortful cognition is constitutive, [epiphenomenal](/concepts/epiphenomenalism/), or, as the illusionist holds, only represented is what divides the frameworks; neither side closes the case inside the rival's.
 
 ## Relation to Site Tenets
 
-**[Dualism](/tenets/#dualism)**: The maintenance/manipulation asymmetry suggests consciousness contributes something beyond neural storage. If manipulation requires conscious reactivation and expanded manipulation capacity explains the human cognitive leap, consciousness participates constitutively—not merely accompanying neural processes but necessary for certain cognitive operations. The great ape-human gap becomes explicable: similar neural architecture, different conscious access, different cognitive capacity.
+**[Dualism](/tenets/#dualism)**: On the Map's reading, consciousness contributes something beyond neural storage: if manipulation requires conscious reactivation, consciousness is necessary for certain cognitive operations and does not merely accompany them. The asymmetry fits this commitment and does not establish it, since a physicalist who identifies conscious access with a neural state predicts the same data.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: WM operates at neural timescales (seconds), while quantum effects occur at much shorter timescales (nanoseconds to microseconds). The activity-silent hypothesis—synaptic calcium traces ~1 second—may bridge these scales. Quantum effects at synapses during manipulation could, speculatively, scale up to WM-level phenomena. One proposed mechanism is the quantum Zeno effect: conscious attention repeatedly "observing" quantum states might hold desired neural patterns against decoherence. This remains highly speculative—the Map's core argument for consciousness participating in WM manipulation doesn't depend on quantum mechanisms.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: If consciousness selects among neural outcomes during manipulation, the Map places that influence at the quantum level. Proposed mechanisms, such as the [quantum Zeno effect](/concepts/quantum-zeno-effect/), remain highly speculative, and the working-memory evidence neither tests nor depends on them.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: WM manipulation is *consistent with* downward causation. Conscious intent to manipulate WM content is accompanied by measurable neural changes; on the Map's reading, information flows from consciousness to brain when we actively work with WM contents. The epiphenomenalist reads the same correlation the other way—the neural changes produce both the manipulation and the felt intent—so the pattern corroborates the tenet rather than establishing it. The [phenomenology of choosing](/concepts/phenomenology-of-choice-and-volition/) maps directly onto WM manipulation: both involve effortful engagement rather than passive observation, both have the qualitative character of *doing* rather than *undergoing*.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: WM manipulation is *consistent with* downward causation. Conscious intent to manipulate WM content is accompanied by measurable neural changes; on the Map's reading, information flows from consciousness to brain when we actively work with WM contents. The epiphenomenalist reads the same correlation the other way—the neural changes produce both the manipulation and the felt intent—so the pattern corroborates the tenet rather than establishing it. Deliberate manipulation, like choosing, has the felt character of *doing* rather than *undergoing*.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: WM manipulation presupposes determinate content. When you hold "5 + 3" in working memory and manipulate it to get "8," the answer is determinate—not superposed across branches. Many-Worlds leaves that determinacy intact, since a classical computation of 5 + 3 yields 8 on every branch, so the tenet bears on working memory as coherence only.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The simple picture—WM is just neural storage—fails to explain why manipulation requires something maintenance doesn't. That manipulation requires consciousness is the dominant reading, not a settled one, and simplicity cannot decide it.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: That manipulation requires consciousness is the dominant reading, not a settled one, and simplicity cannot decide the matter for either side: neither the thrift of a purely neural account nor the neatness of the Map's.
 
 ## What Would Challenge This View?
 
-Several findings would weaken this interpretation: (1) WM manipulation performed without any phenomenal correlate—not just reduced experience but complete absence; (2) artificial systems achieving genuine feature binding without phenomenal substrate; (3) dissolution of the maintenance/manipulation distinction into continuous rather than categorical difference; (4) alternative explanations for the human/ape capacity gap through purely neural factors.
+Several findings would weaken this interpretation: (1) WM manipulation performed with neither reported awareness nor any neural signature of conscious access; (2) dissolution of the maintenance/manipulation distinction into a continuous difference; (3) an explanation of the human/ape capacity gap through purely neural factors.
 
-None currently obtains. The asymmetry persists across studies; binding remains computationally unexplained; the capacity gap tracks consciousness-requiring operations. WM research continues to support consciousness participating constitutively in cognitive manipulation.
+Each is a live possibility. The masked-target studies above press on the first, though their authors read similar results differently. The gradient reading goes part of the way to the second. For the third, expansion of a functional resource predicts the capacity gap as well as the Map's reading does. The evidence so far is compatible with consciousness taking part in manipulation and does not establish it.
 
 ## Further Reading
 
 - [phenomenology-of-intellectual-life](/topics/phenomenology-of-intellectual-life/) — How multiple meanings are held and woven into unified understanding
-- [consciousness-as-amplifier](/concepts/consciousness-as-amplifier/) — How WM expansion enables cognitive amplification
-- [language-recursion-and-consciousness](/topics/language-recursion-and-consciousness/) — How recursive linguistic structure depends on expanded WM capacity
-- [attention-as-interface](/concepts/attention-as-interface/) — Attention as the causal bridge between consciousness and neural systems
-- [mental-effort](/concepts/mental-effort/) — The phenomenology of effortful cognition
-- [temporal-consciousness](/concepts/temporal-consciousness/) — The experienced duration of "now" and WM's role
-- [binding-problem](/concepts/binding-problem/) — The unity problem in both perception and memory
-- [semantic-memory](/concepts/semantic-memory/) — Noetic consciousness and semantic retrieval
-- [metacognition](/concepts/metacognition/) — Self-monitoring as consciousness-enabled capacity
-- [theory-of-mind](/concepts/theory-of-mind/) — How expanded WM capacity enables recursive mindreading
+- [theory-of-mind](/concepts/theory-of-mind/) — How expanded WM capacity may enable recursive mindreading
 - [baseline-cognition](/concepts/baseline-cognition/) — What neural systems achieve without conscious amplification
-- [counterfactual-reasoning](/concepts/counterfactual-reasoning/) — Thinking about what might have been
-- [bandwidth-of-consciousness](/topics/bandwidth-of-consciousness/) — The throughput limits of conscious processing
-- [interface-friction](/concepts/interface-friction/) — The felt cost of consciousness-matter interaction
-- [episodic-memory](/concepts/episodic-memory/) — Autonoetic consciousness and the episodic buffer
-- [prospective-memory](/concepts/prospective-memory/) — Future-oriented cognition and WM manipulation
-- [phenomenal-overflow](/concepts/phenomenal-overflow/) — Whether experience exceeds WM access
 - [consciousness-and-memory](/topics/consciousness-and-memory/) — Broader relationship between consciousness and memory systems
-- [epiphenomenalism](/concepts/epiphenomenalism/) — Why the maintenance/manipulation asymmetry challenges causal inertness
 - [consciousness-working-memory-2026-01-17](/research/consciousness-working-memory-2026-01-17/) — Detailed research notes
 
 ## References
 
+1. Baars, B.J. (1988). *A Cognitive Theory of Consciousness*. Cambridge University Press.
 1. Baddeley, A.D. & Hitch, G.J. (1974). Working memory. *Psychology of Learning and Motivation*, 8, 47-89.
 1. Baddeley, A.D. (2000). The episodic buffer: A new component of working memory? *Trends in Cognitive Sciences*, 4(11), 417-423.
 1. Baddeley, A.D., Allen, R.J., & Hitch, G.J. (2010). Investigating the episodic buffer. *Psychologica Belgica*, 50(3-4), 223-243. https://doi.org/10.5334/pb-50-3-4-223
-1. Baars, B.J. (1988). *A Cognitive Theory of Consciousness*. Cambridge University Press.
 1. Bischof-Köhler, D. (1985). Zur Phylogenese menschlicher Motivation [On the phylogeny of human motivation]. In L.H. Eckensberger & E.-D. Lantermann (Eds.), *Emotion und Reflexivität* (pp. 3-47). Urban & Schwarzenberg.
-1. Hitch, G.J., Allen, R.J., & Baddeley, A.D. (2025). The multicomponent model of working memory fifty years on. *Quarterly Journal of Experimental Psychology*.
-1. Inoue, S. & Matsuzawa, T. (2007). Working memory of numerals in chimpanzees. *Current Biology*, 17(23), R1004-R1005.
 1. Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*, 642, 133-142. https://doi.org/10.1038/s41586-025-08888-1
 1. Cook, P. & Wilson, M. (2010). Do young chimpanzees have extraordinary working memory? *Psychonomic Bulletin & Review*, 17(4), 599-600. https://doi.org/10.3758/PBR.17.4.599
 1. Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. *Behavioral and Brain Sciences*, 24(1), 87-114.
-1. DeWall, C.N., Baumeister, R.F., & Masicampo, E.J. (2008). Evidence that logical reasoning depends on conscious processing. *Consciousness and Cognition*, 17(3), 628-645.
 1. Franco-Martínez, A., et al. (2026). Replicating the unconscious working memory effect: A multisite Registered Report. *Neuroscience of Consciousness*, 2026(1), niaf046. https://doi.org/10.1093/nc/niaf046
 1. Gambarota, F., Tsuchiya, N., Pastore, M., Di Polito, N., & Sessa, P. (2022). Unconscious visual working memory: A critical review and Bayesian meta-analysis. *Neuroscience & Biobehavioral Reviews*, 136, 104618. https://doi.org/10.1016/j.neubiorev.2022.104618
-1. Gunasekaram, C., Battiston, F., Sadekar, O., Padilla-Iglesias, C., van Noordwijk, M.A., Furrer, R., Manica, A., Bertranpetit, J., Whiten, A., van Schaik, C.P., Vinicius, L., & Migliano, A.B. (2024). Population connectivity shapes the distribution and complexity of chimpanzee cumulative culture. *Science*, 386(6724), 920-925. https://doi.org/10.1126/science.adk3381
+1. Gunasekaram, C., Battiston, F., Sadekar, O., et al. (2024). Population connectivity shapes the distribution and complexity of chimpanzee cumulative culture. *Science*, 386(6724), 920-925. https://doi.org/10.1126/science.adk3381
+1. Hitch, G.J., Allen, R.J., & Baddeley, A.D. (2025). The multicomponent model of working memory fifty years on. *Quarterly Journal of Experimental Psychology*, 78(2), 222-239.
+1. Inoue, S. & Matsuzawa, T. (2007). Working memory of numerals in chimpanzees. *Current Biology*, 17(23), R1004-R1005.
+1. Karlsson, F. (2007). Constraints on multiple center-embedding of clauses. *Journal of Linguistics*, 43(2), 365-392.
+1. Masse, N.Y., Yang, G.R., Song, H.F., Wang, X.-J., & Freedman, D.J. (2019). Circuit mechanisms for the maintenance and manipulation of information in working memory. *Nature Neuroscience*, 22(7), 1159-1167.
 1. Miller, G.A. (1956). The magical number seven, plus or minus two. *Psychological Review*, 63(2), 81-97.
+1. Nakano, S. & Ishihara, M. (2020). Working memory can compare two visual items without accessing visual consciousness. *Consciousness and Cognition*, 78, 102859.
 1. Pöppel, E. (1997). A hierarchical model of temporal perception. *Trends in Cognitive Sciences*, 1(2), 56-61.
 1. Read, D.W. (2008). Working memory: A cognitive limit to non-human primate recursive thinking prior to hominid evolution. *Evolutionary Psychology*, 6(4), 676-714. https://doi.org/10.1177/147470490800600413
 1. Read, D.W., Manrique, H.M., & Walker, M.J. (2022). On the working memory of humans and great apes: Strikingly similar or remarkably different? *Neuroscience & Biobehavioral Reviews*, 134, 104496. https://doi.org/10.1016/j.neubiorev.2021.12.019
 1. Silberberg, A. & Kearns, D. (2009). Memory for the order of briefly presented numerals in humans as a function of practice. *Animal Cognition*, 12(2), 405-407.
 1. Soto, D., Mäntylä, T., & Silvanto, J. (2011). Working memory without consciousness. *Current Biology*, 21(22), R912-R913.
 1. Stokes, M.G. (2015). 'Activity-silent' working memory in prefrontal cortex: A dynamic coding framework. *Trends in Cognitive Sciences*, 19(7), 394-405.
+1. Suddendorf, T. & Corballis, M.C. (1997). Mental time travel and the evolution of the human mind. *Genetic, Social, and General Psychology Monographs*, 123(2), 133-167.
 1. Tennie, C., Call, J., & Tomasello, M. (2009). Ratcheting up the ratchet: On the evolution of cumulative culture. *Philosophical Transactions of the Royal Society B*, 364(1528), 2405-2415.
-1. Tomasello, M. & Herrmann, E. (2010). Ape and human cognition: What's the difference? *Current Directions in Psychological Science*, 19(1), 3-8.
 1. Trübutschek, D., Marti, S., Ueberschär, H., & Dehaene, S. (2019). Probing the limits of activity-silent non-conscious working memory. *Proceedings of the National Academy of Sciences*, 116(28), 14358-14367.
-1. Tulving, E. (2002). Episodic memory: From mind to brain. *Annual Review of Psychology*, 53, 1-25.
 1. Zheng, J. & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192-204. https://doi.org/10.1016/j.neuron.2024.11.008

@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 18:29 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/working-memory]]
+- **Word count**: 3702 → 3474 (-228)
+- **Critical issues addressed**: 6
+- **Medium issues addressed**: 6
+- Manipulation evidence now reports the above-chance results for unseen targets; the ape/human gap no longer argues for consciousness; an unsupported recursion depth credited to Read (2008) removed
+- Engagements: illusionist, Mode Three (rival's modelling support stated); workspace theory, Mode Three (explains access); higher-order theory, reply stated without refutation
+- **Output**: [[reviews/deep-review-2026-12-29-working-memory]]
+
 ## 2026-12-29 18:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/adaptive-computational-depth]]

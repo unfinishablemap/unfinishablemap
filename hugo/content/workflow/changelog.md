@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 18:29 UTC - deep-review
+- **Status**: Success
+- **File**: [working-memory](/concepts/working-memory/)
+- **Word count**: 3702 → 3474 (-228)
+- **Critical issues addressed**: 6
+- **Medium issues addressed**: 6
+- Manipulation evidence now reports the above-chance results for unseen targets; the ape/human gap no longer argues for consciousness; an unsupported recursion depth credited to Read (2008) removed
+- Engagements: illusionist, Mode Three (rival's modelling support stated); workspace theory, Mode Three (explains access); higher-order theory, reply stated without refutation
+- **Output**: [deep-review-2026-12-29-working-memory](/reviews/deep-review-2026-12-29-working-memory/)
+
 ## 2026-12-29 18:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [adaptive-computational-depth](/concepts/adaptive-computational-depth/)
