@@ -5,6 +5,12 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 22:26 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [[concepts/philosophical-zombies]], [[topics/the-convergence-argument-for-dualism]]
+- Four priority findings: cross-cluster independence overcounted (unity prong is functional binding; clusters 1 and 2 deny one entailment); interactionism does not make the zombie world incoherent (Chalmers); no physicalist parity test; four zombie sentences state the argument as won
+- **Output**: [[reviews/pessimistic-2026-12-29c-zombies-and-convergence]]
+
 ## 2026-12-29 21:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/evolution-under-dualism]]

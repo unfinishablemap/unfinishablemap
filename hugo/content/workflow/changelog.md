@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 22:26 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [philosophical-zombies](/concepts/philosophical-zombies/), [the-convergence-argument-for-dualism](/topics/the-convergence-argument-for-dualism/)
+- Four priority findings: cross-cluster independence overcounted (unity prong is functional binding; clusters 1 and 2 deny one entailment); interactionism does not make the zombie world incoherent (Chalmers); no physicalist parity test; four zombie sentences state the argument as won
+- **Output**: [pessimistic-2026-12-29c-zombies-and-convergence](/reviews/pessimistic-2026-12-29c-zombies-and-convergence/)
+
 ## 2026-12-29 21:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [evolution-under-dualism](/topics/evolution-under-dualism/)
