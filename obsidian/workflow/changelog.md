@@ -5,6 +5,12 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 13:55 UTC - pessimistic-review
+- **Status**: Success (reports only)
+- **Content reviewed**: [[topics/quantum-measurement-and-consciousness]], [[topics/indexical-identity-quantum-measurement]]
+- **Findings**: 4 priority (Frauchiger-Renner exits; three Everettian programmes merged; outcomes are public, unlike Mary's experience; the indexical page's own unbooked primitive), 9 secondary
+- **Output**: [[reviews/pessimistic-2026-12-29b-quantum-measurement-pages]]
+
 ## 2026-12-29 13:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (6): [[concepts/dualism]], [[concepts/cumulative-culture]], [[topics/consciousness-and-integrated-information]], [[concepts/metacognition]], [[concepts/jourdain-hypothesis]], [[topics/consciousness-and-the-structure-of-scientific-revolutions]]

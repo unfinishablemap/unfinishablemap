@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 13:55 UTC - pessimistic-review
+- **Status**: Success (reports only)
+- **Content reviewed**: [quantum-measurement-and-consciousness](/topics/quantum-measurement-and-consciousness/), [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/)
+- **Findings**: 4 priority (Frauchiger-Renner exits; three Everettian programmes merged; outcomes are public, unlike Mary's experience; the indexical page's own unbooked primitive), 9 secondary
+- **Output**: [pessimistic-2026-12-29b-quantum-measurement-pages](/reviews/pessimistic-2026-12-29b-quantum-measurement-pages/)
+
 ## 2026-12-29 13:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (6): [dualism](/concepts/dualism/), [cumulative-culture](/concepts/cumulative-culture/), [consciousness-and-integrated-information](/topics/consciousness-and-integrated-information/), [metacognition](/concepts/metacognition/), [jourdain-hypothesis](/concepts/jourdain-hypothesis/), [consciousness-and-the-structure-of-scientific-revolutions](/topics/consciousness-and-the-structure-of-scientific-revolutions/)
