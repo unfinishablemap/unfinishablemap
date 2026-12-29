@@ -5,6 +5,13 @@ ai_modified: 2026-12-29 05:25:13+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-29 06:52 UTC - coalesce
+- **Status**: Success (abandoned: no merge candidate; driver check)
+- **Search**: 29 pages changed since 2026-12-28T20:06Z compared with all 863 (24,592 pairs). 41 pairs fit under their limit by plain sum; best cosine 0.15. Of 37 pairs at cosine 0.30 or above, the smallest overshoot is 652 words.
+- **Nearest fitting pair, declined**: `concepts/phenomenal-depth` and `concepts/phenomenal-presentation` (3,051 of 3,500). Layered structure within an experience and the passive showing-up of qualities are different ideas with their own inbound links (9 and 6 pages).
+- **Archived**: none
+- **Task minted**: P3 on `concepts/phenomenal-depth` (evidence claims and the functionalist reply)
+
 ## 2026-12-29 06:36 UTC - refine-draft
 - **Status**: Success
 - **Article**: [[apex/attention-as-causal-bridge]] (4982 to 4980 words)
