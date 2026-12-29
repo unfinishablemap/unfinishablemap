@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-12-23 08:22:33+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-29 17:06:52+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[integrated-information-theory]]'
@@ -15,14 +15,14 @@ concepts:
 - '[[attention-as-interface]]'
 - '[[adaptive-computational-depth]]'
 created: 2026-02-15
-date: &id001 2026-03-17
+date: &id001 2026-12-29
 description: If information is physically fundamental, consciousness may sit at the
   centre of physics, not its periphery. An interactionist case.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-02 09:13:38+00:00
-lastmod: 2026-12-23 08:22:33+00:00
+lastmod: 2026-12-29 17:06:52+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -92,23 +92,25 @@ Landauer's principle has a provocative implication for consciousness. Landauer s
 
 This does not reduce consciousness to thermodynamics. The Map's position is that consciousness is not identical to neural information processing—it operates *through* neural information processing via [quantum interaction](/concepts/quantum-consciousness/). But the neural systems through which consciousness acts are subject to Landauer's constraints. The brain cannot process unlimited information for free, and this bounds the bandwidth available to the [mind-matter interface](/topics/consciousness-and-causal-powers/).
 
-This may explain why conscious experience is limited in scope. We are aware of a tiny fraction of the information our brains process. The thermodynamic cost of neural computation—combined with whatever additional constraints the quantum interface imposes—makes consciousness naturally bandwidth-limited. The narrowness of [attention](/concepts/attention-as-interface/) may reflect a physical constraint on how much information the conscious interface can handle, rather than a failure of evolution's design.
+That bound does not by itself explain why conscious experience is so narrow. We are aware of a tiny fraction of the information our brains process, yet the brain pays the thermodynamic cost of all of it: on the figures in [the metaphysics of information](/concepts/metaphysics-of-information-under-dualism/#relation-to-site-perspective), roughly 10⁹ bits per second at the sensory periphery against about 10 bits per second of behavioural throughput. A metabolic ceiling predicts *a* limit, not that one, as [the bandwidth of consciousness](/topics/bandwidth-of-consciousness/#why-ten-specifically) notes. If the narrowness of [attention](/concepts/attention-as-interface/) reflects a physical constraint, it is a constraint of architecture or of the interface rather than of thermodynamic cost; the physicalist literature behind those figures places it in neural architecture, and the interface reading is the Map's own.
+
+Landauer's principle bears on the interface more sharply elsewhere. It is the principle by which Maxwell's demon was exorcised, the demon's information processing charged to the entropy ledger. A selector that kept every outcome at its Born frequency but chose by context could in principle convert fluctuations into stored work, and no theorem yet shows either that admissible selection policies can do this or that they cannot. The Map [records this as open debt](/concepts/conservation-laws-and-mental-causation/#extractable-work): selection without injection offers a reply to the conservation objection's energy-accounting form, not yet to its thermodynamic form.
 
 ## The Black Hole Information Paradox as Diagnostic
 
 The black hole information paradox—the conflict between quantum mechanics (which demands information preservation) and general relativity (which suggests information is destroyed at singularities)—reveals how seriously physics now takes information conservation. The resolution, most physicists believe, requires that information is never truly lost, even when matter falls into a black hole.
 
-This commitment has implications for consciousness. If information cannot be destroyed, what happens to the information constituting a conscious experience? This is not the same as asking whether consciousness survives death—the information in a brain is physical information, and the Map holds that consciousness is not identical to that information. But it raises the question of whether the *interface* between consciousness and physical information leaves traces. If consciousness biases quantum outcomes, those biased outcomes carry information about the act of biasing. That information, according to physics' deepest commitments, is never lost.
+This commitment has implications for consciousness. If information cannot be destroyed, what happens to the information constituting a conscious experience? This is not the same as asking whether consciousness survives death—the information in a brain is physical information, and the Map holds that consciousness is not identical to that information. But it raises the question of whether the *interface* between consciousness and physical information leaves traces. If consciousness biases quantum outcomes, those biased outcomes carry information about the act of biasing. On a unitary physics that information would never be lost, but the Map cannot borrow that guarantee: its framework [needs a non-unitary collapse baseline](/concepts/post-decoherence-selection/#absolute-outcomes-and-the-local-friendliness-theorem), and non-unitary collapse is a process the paradox's premise of information preservation excludes.
 
-The Map treats this as a suggestive observation, not a load-bearing argument. The more modest point: physics' commitment to information conservation creates a diagnostic for [epiphenomenalism](/concepts/epiphenomenalism/). If consciousness leaves no informational trace, it is invisible to physics—consistent with epiphenomenalism but hard to reconcile with our ability to discuss consciousness at all. If it does leave a trace, physics demands that trace be conserved. Either consciousness participates in the physical information economy, or it stands entirely outside it.
+The Map treats this as a suggestive observation, not a load-bearing argument. The more modest point needs ordinary records rather than unitarity, and it gives a diagnostic for [epiphenomenalism](/concepts/epiphenomenalism/). If consciousness leaves no informational trace, it is invisible to physics—consistent with epiphenomenalism but hard to reconcile with our ability to discuss consciousness at all. If it does leave a trace, that trace is a physical record, open to inquiry like any other. Either consciousness participates in the physical information economy, or it stands entirely outside it.
 
 ## Relation to Site Perspective
 
-The physics of information provides the strongest available framework for the Map's [interactionist-dualism](/concepts/interactionist-dualism/).
+The physics of information gives the Map's [interactionist-dualism](/concepts/interactionist-dualism/) its most natural vocabulary: a source of motivation rather than of evidence.
 
 The **Dualism** tenet holds that consciousness is not reducible to physical processes. The informational turn in physics does not contradict this—it reveals that even physics itself may not bottom out in "stuff" but in something more abstract. If the physical world is informational rather than material, the dualism at stake is not between mind and matter but between mind and information-structure. This is a more tractable distinction: information-structure describes *what* without capturing *how it feels*, and consciousness supplies what structure alone cannot.
 
-The **Minimal Quantum Interaction** and **Bidirectional Interaction** tenets gain support from treating information as the interface medium. Quantum measurement is already an informational event—the transition from superposition to definite outcome is the acquisition of a bit. If consciousness participates in measurement, it participates through information. The thermodynamic costs of the neural computation through which consciousness acts are paid by the brain's metabolic energy, not injected from outside—see [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) for how the Map addresses the energy conservation objection.
+The **Minimal Quantum Interaction** and **Bidirectional Interaction** tenets gain a shared vocabulary from treating information as the interface medium. Quantum measurement is already an informational event—the transition from superposition to definite outcome is the acquisition of a bit. If consciousness participates in measurement, it participates through information. The thermodynamic costs of the neural computation through which consciousness acts are paid by the brain's metabolic energy, not injected from outside—see [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) for how the Map addresses the energy conservation objection.
 
 The **No Many Worlds** tenet connects directly. Many-worlds avoids collapse by treating all outcomes as real, which means all informational branches persist. The Map insists that one outcome becomes actual—that a definite bit is acquired. Wheeler's late-career position aligned with this: his "it from bit" frames measurement as producing a single answer to a yes-or-no question, not a superposition of answers. (Wheeler's relationship with many-worlds was complicated—as Everett's PhD advisor he initially supported the interpretation before distancing himself from it, calling it "too great a load of metaphysical baggage" in 1980. His "it from bit" framework, developed later, emphasises definite measurement outcomes.)
 

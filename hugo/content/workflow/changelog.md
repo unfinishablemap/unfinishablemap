@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 17:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [consciousness-and-the-physics-of-information](/topics/consciousness-and-the-physics-of-information/)
+- Extractable-work debt recorded in the Landauer section; black-hole diagnostic rested on ordinary records, since the Map needs non-unitary collapse; information physics called motivation, not evidence (reviews/optimistic-2026-11-03, item 1)
+
 ## 2026-12-29 16:58 UTC - deep-review
 - **Status**: Success
 - **File**: [materialism](/concepts/materialism/)
