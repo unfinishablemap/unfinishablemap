@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-29 04:02 UTC - outer-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 6.3 Astra (Extra High)
+- **File**: [outer-review-2026-12-29-chatgpt-6-3-astra-extra-high](/reviews/outer-review-2026-12-29-chatgpt-6-3-astra-extra-high/)
+- **Subject**: `apex/the-predictive-processing-rival`
+- **Findings**: 11 confirmed, 15 partly, 4 rejected, 1 noted as an open debt; no invented quotations. The 2025 paper was read in its published version, and the Map's quotations from the preprint all survive.
+- **Tasks generated**: 2 (both P1, refine-draft); information added to 5 existing records
+
 ## 2026-12-29 03:40 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: everyday-will wing (nine pages on effort, habit, akrasia, self-control and choice)
