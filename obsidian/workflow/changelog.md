@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T19:11:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 19:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [[topics/qm-interpretations-beyond-many-worlds]] (4,540 -> 4,540, already over the 4,000 limit), [[concepts/atemporal-causation]] (3,481 -> 3,493; uncited Price and Wharton 2013 reference removed)
+- Two-state vector formalism credited to Aharonov and Vaidman (1990), building on Aharonov, Bergmann and Lebowitz (1964); all-at-once models to Wharton (2014); on the atemporal page the Libet reply is conditional, minimality is a bid and parsimony is symmetric
+
 ## 2026-12-30 19:12 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [[concepts/types-of-consciousness]], [[topics/structural-varieties-of-consciousness-and-ai-phenomenology]]

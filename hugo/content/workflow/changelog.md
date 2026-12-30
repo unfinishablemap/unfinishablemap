@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 19:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [qm-interpretations-beyond-many-worlds](/topics/qm-interpretations-beyond-many-worlds/) (4,540 -> 4,540, already over the 4,000 limit), [atemporal-causation](/concepts/atemporal-causation/) (3,481 -> 3,493; uncited Price and Wharton 2013 reference removed)
+- Two-state vector formalism credited to Aharonov and Vaidman (1990), building on Aharonov, Bergmann and Lebowitz (1964); all-at-once models to Wharton (2014); on the atemporal page the Libet reply is conditional, minimality is a bid and parsimony is symmetric
+
 ## 2026-12-30 19:12 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [types-of-consciousness](/concepts/types-of-consciousness/), [structural-varieties-of-consciousness-and-ai-phenomenology](/topics/structural-varieties-of-consciousness-and-ai-phenomenology/)

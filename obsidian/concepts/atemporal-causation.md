@@ -2,9 +2,9 @@
 title: "Atemporal Causation"
 description: "Causation outside temporal sequence — consciousness selects which quantum history becomes actual, dissolving the Libet timing puzzle. Non-violation of physical law is a design constraint, not a demonstrated result."
 created: 2026-02-14
-modified: 2026-11-15
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-11-15T23:49:39+00:00
+ai_modified: 2026-12-30T19:37:20+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -31,7 +31,7 @@ related_articles:
   - "[[causal-consistency-constraint]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-14
 last_curated:
 last_deep_review: 2026-07-15T05:32:00+00:00
@@ -68,15 +68,15 @@ The Map adapts this framework for consciousness: consciousness operates in Kastn
 
 ### Post-Selection (Aharonov/TSVF)
 
-Aharonov, Bergmann, and Lebowitz (1964) showed that for quantum systems with both pre-selection and post-selection, a two-state description yields information the forward-evolving state alone does not capture. One vector evolves forward from preparation, the other backward from post-selection. Physical properties at intermediate times depend on both boundary conditions. Weak measurements reveal "weak values" that depend on both temporal directions simultaneously.
+Aharonov, Bergmann, and Lebowitz (1964) showed that for quantum systems with both pre-selection and post-selection, the probabilities of intermediate results depend on both boundary conditions. The two-state description built on this (Aharonov & Vaidman, 1990) pairs a vector evolving forward from preparation with one evolving backward from post-selection. Weak measurements reveal "weak values" that depend on both temporal directions simultaneously.
 
-This makes time-symmetry mathematically explicit, and on the Map's reading, points toward atemporality. The system's description is defined by constraints at both temporal ends. What happens "in between" is determined by these joint boundary conditions — not by forward-running causal sequence alone. Atemporal causation casts consciousness as the source of post-selection conditions in neural systems — determining which future boundary condition applies, and thereby retroactively constraining which outcomes were possible.
+This makes time-symmetry mathematically explicit, and on the Map's reading, points toward atemporality. The system's description is defined by constraints at both temporal ends. What happens "in between" is determined by these joint boundary conditions. Atemporal causation casts consciousness as the source of post-selection conditions in neural systems — determining which future boundary condition applies, and thereby retroactively constraining which outcomes were possible.
 
 Aharonov, Cohen, and Shushi (2015) show this framework is explicitly compatible with free will: quantum indeterminism masks future states from present access, so backward influence does not entail fatalism.
 
 ### Constraint Selection (Wharton/Price)
 
-Wharton's all-at-once models treat measurements as constraints on Hamilton's action integral, with solutions emerging "en bloc" rather than evolving forward in time. Price argues that if fundamental laws are CPT-invariant, time-asymmetric causation requires special justification. Neither Wharton nor Price invoke consciousness in their models, but on the Map's reading, consciousness functions as a constraint within this framework — the lightest possible intervention, compatible with the minimality tenet.
+Wharton's (2014) all-at-once models treat measurements as boundary constraints, with whole histories solved together rather than evolving forward in time. Price argues that if fundamental laws are CPT-invariant, time-asymmetric causation requires special justification. Neither Wharton nor Price invoke consciousness in their models, but on the Map's reading, consciousness functions as a constraint within this framework — the lightest possible intervention, compatible with the minimality tenet.
 
 Adlam (2022) argues that retrocausality follows naturally from accepting nonlocality without a preferred reference frame. This structural retrocausality — constraint satisfaction across spacetime rather than signals traveling backward — is more coherent than dynamical backward causation and more compatible with the Map's [[philosophy-of-time|growing-block time]] position.
 
@@ -186,15 +186,15 @@ None of these currently succeeds, but they mark conditions under which the frame
 
 Atemporal causation connects to each of the Map's tenets:
 
-**[[tenets#^dualism|Dualism]]**: If consciousness participates in atemporal selection, it operates at a level that physics alone does not describe — in Kastner's pre-spacetime realm or as Aharonov's post-selection conditions. Its non-physical character is built into these frameworks rather than awkwardly appended. The selecting activity isn't itself a physical event within the transaction, positioning consciousness as constitutive of physical definiteness rather than merely accompanying it.
+**[[tenets#^dualism|Dualism]]**: If consciousness participates in atemporal selection, it operates at a level that physics alone does not describe — in Kastner's pre-spacetime realm or as Aharonov's post-selection conditions. Its non-physical character is built into these frameworks rather than awkwardly appended. The selecting activity isn't itself a physical event within the transaction, positioning consciousness as constitutive of physical definiteness.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Atemporal constraint satisfaction is maximally minimal — no energy injection, no law violations, no events at moments, just determination of what physics leaves underdetermined. The 2025 all-or-nothing result means "minimal" refers to the type of interaction (selection among pre-existing possibilities), not its scope.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Atemporal constraint satisfaction is a bid for minimality — no energy injection, no law violations, no events at moments, just determination of what physics leaves underdetermined. The 2025 all-or-nothing result means "minimal" refers to the type of interaction (selection among pre-existing possibilities), not its scope.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Atemporal causation receives its strongest support here. The Libet timing objection — the most pointed empirical challenge to bidirectional interaction — dissolves entirely under atemporal selection. Consciousness can genuinely cause physical outcomes even when awareness follows neural preparation in linear time. The positive mechanism of non-physical participation in quantum transactions remains an open problem (see the section on explanatory limits above), but the timing objection is removed.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: The Libet timing objection — the most pointed empirical challenge to bidirectional interaction — would dissolve under atemporal selection. Consciousness could genuinely cause physical outcomes even when awareness follows neural preparation in linear time. The positive mechanism of non-physical participation in quantum transactions remains an open problem (see the section on explanatory limits above), but the timing objection would be removed.
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: Atemporal selection requires collapse to be real. On the Many-Worlds Interpretation, all outcomes occur — there is nothing for atemporal causation to select. The transactional interpretation produces one actual history through one handshake; atemporal selection determines which history becomes real rather than generating parallel branches. The framework presupposes that one possibility becomes actual and others are genuinely eliminated.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Causation outside temporal sequence sounds exotic. But the time-symmetric equations underlying it are well-established physics, and the interpretive frameworks that draw on them — the transactional interpretation, TSVF, all-at-once models — are mathematically developed even if not widely adopted. The apparent simplicity of requiring all causation to flow forward in time may reflect cognitive habit rather than metaphysical necessity.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Causation outside temporal sequence sounds exotic. But the time-symmetric equations underlying it are well-established physics, and the interpretive frameworks that draw on them — the transactional interpretation, TSVF, all-at-once models — are mathematically developed even if not widely adopted. The apparent simplicity of requiring all causation to flow forward in time may reflect cognitive habit; simplicity decides neither way.
 
 ## Further Reading
 
@@ -214,14 +214,15 @@ Atemporal causation connects to each of the Map's tenets:
 
 ## References
 
-1. Aharonov, Y., Bergmann, P. G., & Lebowitz, J. L. (1964). Time symmetry in the quantum process of measurement. *Physical Review*, 134(6B), B1410.
-2. Aharonov, Y., Cohen, E., & Shushi, T. (2015). Accommodating retrocausality with free will. *Quanta*, 5(1), 53-60. *arXiv:1512.06689*.
-3. Adlam, E. (2022). Two roads to retrocausality. *Synthese*, 200, 422.
-4. Cramer, J. G. (1986). The transactional interpretation of quantum mechanics. *Reviews of Modern Physics*, 58(3), 647.
-5. Frank, A. (2025). Time symmetry, retrocausality and the emergent arrow of time: The Quantum Time-Symmetric Interpretation (QTSI). *arXiv:2508.19301*.
-6. Kastner, R. E. (2012). *The Transactional Interpretation of Quantum Mechanics: The Reality of Possibility*. Cambridge University Press.
-7. Price, H. (2012). Does time-symmetry imply retrocausality? *Studies in History and Philosophy of Science Part B*, 43(2), 75-83.
-8. Price, H. & Wharton, K. (2013). Dispelling the quantum spooks. *arXiv:1307.7744*.
+1. Adlam, E. (2022). Two roads to retrocausality. *Synthese*, 200, 422.
+2. Aharonov, Y., Bergmann, P. G., & Lebowitz, J. L. (1964). Time symmetry in the quantum process of measurement. *Physical Review*, 134(6B), B1410.
+3. Aharonov, Y., Cohen, E., & Shushi, T. (2015). Accommodating retrocausality with free will. *Quanta*, 5(1), 53-60. *arXiv:1512.06689*.
+4. Aharonov, Y., & Vaidman, L. (1990). Properties of a quantum system during the time interval between two measurements. *Physical Review A*, 41(1), 11-20.
+5. Cramer, J. G. (1986). The transactional interpretation of quantum mechanics. *Reviews of Modern Physics*, 58(3), 647.
+6. Frank, A. (2025). Time symmetry, retrocausality and the emergent arrow of time: The Quantum Time-Symmetric Interpretation (QTSI). *arXiv:2508.19301*.
+7. Kastner, R. E. (2012). *The Transactional Interpretation of Quantum Mechanics: The Reality of Possibility*. Cambridge University Press.
+8. Price, H. (2012). Does time-symmetry imply retrocausality? How the quantum world says "Maybe"? *Studies in History and Philosophy of Science Part B*, 43(2), 75-83.
 9. Schurger, A., Sitt, J.D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *PNAS*, 109(42), E2904-E2913.
 10. Vieira, C., Ramanathan, R., & Cabello, A. (2025). Test of the physical significance of Bell non-locality. *Nature Communications*, 16, 4390. https://doi.org/10.1038/s41467-025-59247-7
-11. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
+11. Wharton, K. (2014). Quantum states as ordinary information. *Information*, 5(1), 190-208.
+12. Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
