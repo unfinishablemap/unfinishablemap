@@ -2,9 +2,9 @@
 title: "Quantum Consciousness Mechanisms"
 description: "How consciousness might interact with quantum mechanics: Orch OR microtubule collapse, Stapp's quantum Zeno effect, and Fisher's nuclear spin entanglement."
 created: 2026-01-09
-modified: 2026-11-25
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-25T07:27:31+00:00
+ai_modified: 2026-12-30T17:13:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -39,7 +39,7 @@ related_articles:
   - "[[research/wlodzislaw-duch-consciousness-2026-05-02]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-09
 last_curated: null
 last_deep_review: 2026-07-26T08:33:15+00:00
@@ -133,7 +133,7 @@ The theories differ in [[coupling-modes|coupling mode]]: Orch OR implies probabi
 
 Two objections arise: what caused collapse before conscious observers existed, and whose consciousness counts when multiple observers are involved?
 
-The [[prebiotic-collapse|prebiotic collapse]] problem distinguishes two timelines. The *cosmological* timeline spans 13.8 billion years before any minds—star formation, chemical evolution, early Earth. The *phylogenetic* timeline concerns when consciousness emerged in biological evolution. Objective reduction handles the cosmological question; consciousness-collapse interfacing addresses the phylogenetic one.
+The [[prebiotic-collapse|prebiotic collapse]] problem distinguishes two timelines. The *cosmological* timeline spans billions of years before any minds—star formation, chemical evolution, early Earth. The *phylogenetic* timeline concerns when consciousness emerged in biological evolution. Objective reduction handles the cosmological question; consciousness-collapse interfacing addresses the phylogenetic one.
 
 The Map resolves both through **objective reduction with consciousness modulation**: gravitational collapse and GRW spontaneous localization supply baseline collapse while consciousness adds *local modulation* within its own neural interface. See [[spontaneous-collapse-theories]] for GRW, CSL, and Penrose OR models, and [[prebiotic-collapse]] and [[multi-mind-collapse-problem]] for how the Map deploys them.
 

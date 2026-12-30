@@ -4,7 +4,7 @@ description: "The consciousness-causes-collapse interpretation of quantum mechan
 created: 2026-03-20
 modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-30T01:36:42+00:00
+ai_modified: 2026-12-30T17:13:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -73,7 +73,7 @@ The von Neumann–Wigner interpretation has genuine philosophical virtues:
 
 Several objections have shaped the interpretation's reception:
 
-**The prebiotic problem.** If consciousness causes collapse, what determined quantum outcomes for the ~13.8 billion years before conscious observers existed? Stars formed, chemistry proceeded, and evolution unfolded—all requiring definite physical outcomes. See [[prebiotic-collapse]] for the Map's resolution through objective reduction with consciousness modulation.
+**The prebiotic problem.** If consciousness causes collapse, what determined quantum outcomes for the billions of years before conscious observers existed? Stars formed, chemistry proceeded, and evolution unfolded—all requiring definite physical outcomes. See [[prebiotic-collapse]] for the Map's resolution through objective reduction with consciousness modulation.
 
 **The multi-observer problem.** When multiple conscious observers measure the same system, whose consciousness collapses the wave function? If Alice and Bob observe correlated quantum systems, their results must agree—but the interpretation provides no mechanism for coordinating independent conscious collapses. The [[multi-mind-collapse-problem]] develops this challenge in detail. More broadly, the question "whose consciousness?" is one instance of the [[indexical-identity-quantum-measurement|indexical gap]]—the unsolved question of why *this* particular consciousness experiences *this* particular outcome.
 

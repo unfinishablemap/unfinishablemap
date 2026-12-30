@@ -2,9 +2,9 @@
 title: "Interpretations of Quantum Mechanics"
 description: "Survey of quantum interpretations and their consciousness implications. Why the Map declines Many-Worlds and Bohmian mechanics, and keeps time-symmetric readings as a fallback."
 created: 2026-01-17
-modified: 2026-12-28
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-28T16:27:40+00:00
+ai_modified: 2026-12-30T17:13:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -99,7 +99,7 @@ These interpretations take seriously the [[time-symmetric-physics|time-symmetry 
 
 **Core claims:** Wave function collapse is a real physical process occurring spontaneously—no observer required. GRW: random spontaneous localization. CSL: continuous localization driven by noise. Penrose: gravitational self-energy threshold triggers collapse. See [[spontaneous-collapse-theories]] for detailed treatment. These theories also resolve the [[prebiotic-collapse|prebiotic collapse problem]] by providing consciousness-independent baseline collapse.
 
-**Consciousness role:** Standard variants: Low—collapse happens physically. Consciousness-integrated CSL (Kremnizer-Ranchin, Okon-Sebastian): integrated information (Φ) affects collapse rate; consciousness modulates rather than causes. Penrose-Hameroff: objective reduction occurs at gravitational threshold, but consciousness is what the reduction *produces*—collapse constitutes consciousness rather than being caused by it.
+**Consciousness role:** Standard variants: Low—collapse happens physically. Consciousness-integrated CSL: the collapse rate (Kremnizer-Ranchin) or the collapse operator (Okon-Sebastian) depends on integrated information; consciousness modulates rather than causes. Penrose-Hameroff: objective reduction occurs at gravitational threshold, but consciousness is what the reduction *produces*—collapse constitutes consciousness rather than being caused by it.
 
 **Site compatibility:** Moderate to High. On the Map's own ordering consciousness initiates no collapse; it preempts outcomes within one ([[post-decoherence-selection]]). What matters is that consciousness participates in determining definite outcomes—as selector, not as collapse's cause.
 

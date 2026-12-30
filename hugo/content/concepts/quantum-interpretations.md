@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-17
-ai_modified: 2026-12-28 16:27:40+00:00
+ai_modified: 2026-12-30 17:13:09+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -24,7 +24,7 @@ concepts:
 - '[[probability-problem-in-many-worlds]]'
 - '[[quantum-completeness]]'
 created: 2026-01-17
-date: &id001 2026-12-28
+date: &id001 2026-12-30
 description: Survey of quantum interpretations and their consciousness implications.
   Why the Map declines Many-Worlds and Bohmian mechanics, and keeps time-symmetric
   readings as a fallback.
@@ -32,7 +32,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 23:27:42+00:00
-lastmod: 2026-12-28 16:27:40+00:00
+lastmod: 2026-12-30 17:13:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -103,7 +103,7 @@ These interpretations take seriously the [time-symmetry of fundamental physics](
 
 **Core claims:** Wave function collapse is a real physical process occurring spontaneously—no observer required. GRW: random spontaneous localization. CSL: continuous localization driven by noise. Penrose: gravitational self-energy threshold triggers collapse. See [spontaneous-collapse-theories](/concepts/spontaneous-collapse-theories/) for detailed treatment. These theories also resolve the [prebiotic collapse problem](/concepts/prebiotic-collapse/) by providing consciousness-independent baseline collapse.
 
-**Consciousness role:** Standard variants: Low—collapse happens physically. Consciousness-integrated CSL (Kremnizer-Ranchin, Okon-Sebastian): integrated information (Φ) affects collapse rate; consciousness modulates rather than causes. Penrose-Hameroff: objective reduction occurs at gravitational threshold, but consciousness is what the reduction *produces*—collapse constitutes consciousness rather than being caused by it.
+**Consciousness role:** Standard variants: Low—collapse happens physically. Consciousness-integrated CSL: the collapse rate (Kremnizer-Ranchin) or the collapse operator (Okon-Sebastian) depends on integrated information; consciousness modulates rather than causes. Penrose-Hameroff: objective reduction occurs at gravitational threshold, but consciousness is what the reduction *produces*—collapse constitutes consciousness rather than being caused by it.
 
 **Site compatibility:** Moderate to High. On the Map's own ordering consciousness initiates no collapse; it preempts outcomes within one ([post-decoherence-selection](/concepts/post-decoherence-selection/)). What matters is that consciousness participates in determining definite outcomes—as selector, not as collapse's cause.
 

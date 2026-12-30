@@ -1,8 +1,8 @@
 ---
 ai_contribution: 85
 ai_generated_date: 2026-03-14
-ai_modified: 2026-11-15 14:04:02+00:00
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-30 17:13:09+00:00
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-11-15 14:04:02+00:00
 apex_sources:
 - concepts/measurement-problem
@@ -42,7 +42,7 @@ concepts:
 - '[[post-decoherence-selection]]'
 - '[[diverging-worlds-everettianism]]'
 created: 2026-03-14
-date: &id001 2026-11-15
+date: &id001 2026-12-30
 description: If consciousness participates in quantum outcomes, quantum mechanics
   is structurally partial—complete about possibilities, silent about actuality. The
   reverse inference from mind to matter constrains what physics can be.
@@ -55,7 +55,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-20 01:22:52+00:00
-lastmod: 2026-11-15 14:04:02+00:00
+lastmod: 2026-12-30 17:13:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -171,7 +171,7 @@ The interface resists direct observation from either side. The [causal interface
 
 If this picture is correct, a theory of everything would need to be *bi-aspectual*, describing structure, actuality and the interface between them. It would need to:
 
-**Explain [prebiotic collapse](/concepts/prebiotic-collapse/).** For 13.8 billion years before consciousness evolved, quantum outcomes resolved somehow. Objective collapse provides the baseline; a complete theory would show how consciousness *modulates* it rather than replacing it, and which of the two transition processes—physical reduction or conscious selection—acts first in an interface-grade brain, a [collapse-priority debt](/concepts/prebiotic-collapse/#the-completeness-tension) no combined law yet discharges.
+**Explain [prebiotic collapse](/concepts/prebiotic-collapse/).** For billions of years before consciousness evolved, quantum outcomes resolved somehow. Objective collapse provides the baseline; a complete theory would show how consciousness *modulates* it rather than replacing it, and which of the two transition processes—physical reduction or conscious selection—acts first in an interface-grade brain, a [collapse-priority debt](/concepts/prebiotic-collapse/#the-completeness-tension) no combined law yet discharges.
 
 **Specify the coupling.** The Map's leading candidate, [post-decoherence selection](/concepts/post-decoherence-selection/), and the [coupling modes](/concepts/coupling-modes/) describe *how* consciousness might meet quantum events; a deeper theory would show *why* those modes are possible. Stapp's [quantum Zeno model](/concepts/stapp-quantum-mind/), the best-developed alternative, is the tenets' nearest neighbour rather than an implementation of them: it supplies Process 1—which question is put, and when—leaves the answer to the orthodox statistical rule, and so declines the outcome-selection the Map asserts, while owing its own [specification debt](/concepts/process-1-specification-problem/) over what fixes the basis chosen. Its one warm-biology precedent is narrow. Denton et al. (2024) *modelled*, rather than measured, Zeno-enabled magnetosensitivity in cryptochrome radical pairs, on a sub-microsecond coherence budget some three orders of magnitude short of neural timescales, and the measurement doing the Zeno work there is a spin-selective recombination reaction—a physical decay channel with no observer involved. Stapp's model needs an observation that is not merely another physical coupling, since that would decohere the state rather than protect it, so the precedent leaves the observer-involving variant unexemplified.
 

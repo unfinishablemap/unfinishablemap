@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-06
-ai_modified: 2026-12-27 18:56:55+00:00
+ai_modified: 2026-12-30 17:12:40+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -49,7 +49,7 @@ concepts:
 - '[[meta-problem-of-consciousness]]'
 - '[[phenomenal-concepts-strategy]]'
 created: 2026-01-06
-date: &id001 2026-12-14
+date: &id001 2026-12-30
 description: Why is there something it is like to be conscious? Physical descriptions,
   however complete, leave experience unexplained. This is the hard problem.
 draft: false
@@ -61,7 +61,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-29 10:10:49+00:00
-lastmod: 2026-12-27 18:56:55+00:00
+lastmod: 2026-12-30 17:12:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -241,7 +241,7 @@ If physical explanation cannot reach consciousness, the scientific worldview is 
 
 ## Open Problems for the Map's Framework
 
-The Map does not claim to have solved the hard problem—it claims to take it seriously. Interactionist dualism faces its own challenges: the *interaction problem* (how non-physical consciousness causally engages with physical systems), the *causal closure objection* (whether physics leaves genuine causal gaps), and the [prebiotic collapse problem](/concepts/prebiotic-collapse/) (how quantum outcomes were determinate for 13.8 billion years before minds existed). These are acknowledged as open questions, not dismissed—the combination problem table in the previous section makes clear that *every* framework carries an analogous burden.
+The Map does not claim to have solved the hard problem—it claims to take it seriously. Interactionist dualism faces its own challenges: the *interaction problem* (how non-physical consciousness causally engages with physical systems), the *causal closure objection* (whether physics leaves genuine causal gaps), and the [prebiotic collapse problem](/concepts/prebiotic-collapse/) (how quantum outcomes were determinate for billions of years before minds existed). These are acknowledged as open questions, not dismissed—the combination problem table in the previous section makes clear that *every* framework carries an analogous burden.
 
 ## Relation to the Map's Perspective
 

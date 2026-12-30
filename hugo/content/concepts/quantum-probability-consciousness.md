@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-11-25 00:20:00+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-30 17:13:09+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/quantum-probability-and-consciousness/
@@ -22,7 +22,7 @@ concepts:
 - '[[prebiotic-collapse]]'
 - '[[probability-problem-in-many-worlds]]'
 created: 2026-01-23
-date: &id001 2026-11-25
+date: &id001 2026-12-30
 description: 'Born probabilities describe the consciousness-quantum interface: not
   purely subjective beliefs, not observer-independent facts, but the structure where
   mind meets indeterminacy.'
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 13:17:16+00:00
-lastmod: 2026-11-25 00:20:00+00:00
+lastmod: 2026-12-30 17:13:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -143,7 +143,7 @@ Von Neumann (1932) allowed that collapse could occur anywhere along the measurem
 
 Decoherence explains why quantum interference becomes unobservable at macroscopic scales. But as Zurek (2003) emphasises, it selects the *basis* (position vs. momentum) but not the *outcome*—the system remains in a mixed state, and something must still convert "and" (superposition) to "or" (definite result).
 
-The Map's position differs from universal consciousness-collapse: physical mechanisms handle the vast majority of "collapse" throughout the universe—including the 13.8 billion years before consciousness existed (see [prebiotic-collapse](/concepts/prebiotic-collapse/)). Consciousness determines *which outcome actualises for this subject* at the neural interface, and the unselected alternatives are nonactual full stop, not actual elsewhere. The Born rule describes probabilities at this final selection—not for "the universe" but for *this experiencing subject*.
+The Map's position differs from universal consciousness-collapse: physical mechanisms handle the vast majority of "collapse" throughout the universe—including the billions of years before consciousness existed (see [prebiotic-collapse](/concepts/prebiotic-collapse/)). Consciousness determines *which outcome actualises for this subject* at the neural interface, and the unselected alternatives are nonactual full stop, not actual elsewhere. The Born rule describes probabilities at this final selection—not for "the universe" but for *this experiencing subject*.
 
 ## The Decoherence Challenge
 

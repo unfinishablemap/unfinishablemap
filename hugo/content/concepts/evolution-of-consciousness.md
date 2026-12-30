@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-19
-ai_modified: 2026-11-16 13:47:47+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-30 17:13:09+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[minimal-consciousness]]'
@@ -18,7 +18,7 @@ concepts:
 - '[[quantum-consciousness]]'
 - '[[consciousness-as-amplifier]]'
 created: 2026-01-19
-date: &id001 2026-11-16
+date: &id001 2026-12-30
 description: 'When did consciousness arise? Dualism trades the strong emergence puzzle
   for brute coupling laws: on the Map''s view brains evolved as interfaces for consciousness,
   not producers of it.'
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 08:48:51+00:00
-lastmod: 2026-11-16 13:47:47+00:00
+lastmod: 2026-12-30 17:13:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -130,7 +130,7 @@ On this view, the evolution of consciousness is the evolution of *interfaces* be
 
 ### The Prebiotic Connection
 
-The [prebiotic collapse problem](/concepts/prebiotic-collapse/) poses a distinct, *cosmological* question: what collapsed wavefunctions during the 13.8 billion years before any minds existed? The *phylogenetic* question—when consciousness emerged in the history of life—operates within an already-collapsing physics.
+The [prebiotic collapse problem](/concepts/prebiotic-collapse/) poses a distinct, *cosmological* question: what collapsed wavefunctions during the billions of years before any minds existed? The *phylogenetic* question—when consciousness emerged in the history of life—operates within an already-collapsing physics.
 
 The Map's answer is **objective reduction**: GRW/CSL spontaneous localization, or Penrose-style gravitational collapse with a free regularisation length, since experiment excluded the parameter-free Diósi–Penrose model ([P-Q6](/positions/quantum-interface/#p-q6)). Objective reduction fixes when, where and in which basis every collapse occurs, and which outcome actualizes wherever no interface is present; in an interface-grade brain, consciousness preempts that token selection inside the Born corridor, leaving the unconditioned Born statistics intact. What secures that ordering when both are present is an open [collapse-priority debt](/concepts/prebiotic-collapse/#the-completeness-tension).
 

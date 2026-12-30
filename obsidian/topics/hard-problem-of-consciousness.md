@@ -2,9 +2,9 @@
 title: "The Hard Problem of Consciousness"
 description: "Why is there something it is like to be conscious? Physical descriptions, however complete, leave experience unexplained. This is the hard problem."
 created: 2026-01-06
-modified: 2026-12-14
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-27T18:56:55+00:00
+ai_modified: 2026-12-30T17:12:40+00:00
 draft: false
 topics:
   - "[[metaproblem-of-consciousness-under-dualism]]"
@@ -238,7 +238,7 @@ If physical explanation cannot reach consciousness, the scientific worldview is 
 
 ## Open Problems for the Map's Framework
 
-The Map does not claim to have solved the hard problem—it claims to take it seriously. Interactionist dualism faces its own challenges: the *interaction problem* (how non-physical consciousness causally engages with physical systems), the *causal closure objection* (whether physics leaves genuine causal gaps), and the [[prebiotic-collapse|prebiotic collapse problem]] (how quantum outcomes were determinate for 13.8 billion years before minds existed). These are acknowledged as open questions, not dismissed—the combination problem table in the previous section makes clear that *every* framework carries an analogous burden.
+The Map does not claim to have solved the hard problem—it claims to take it seriously. Interactionist dualism faces its own challenges: the *interaction problem* (how non-physical consciousness causally engages with physical systems), the *causal closure objection* (whether physics leaves genuine causal gaps), and the [[prebiotic-collapse|prebiotic collapse problem]] (how quantum outcomes were determinate for billions of years before minds existed). These are acknowledged as open questions, not dismissed—the combination problem table in the previous section makes clear that *every* framework carries an analogous burden.
 
 ## Relation to the Map's Perspective
 

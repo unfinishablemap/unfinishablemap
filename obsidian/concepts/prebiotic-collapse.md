@@ -2,9 +2,9 @@
 title: "Prebiotic Collapse: What Selected Outcomes Before Minds?"
 description: "How quantum wave functions collapsed before conscious observers existed. Objective reduction provides baseline collapse; consciousness preempts outcomes."
 created: 2026-01-16
-modified: 2026-12-25
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-28T20:52:08+00:00
+ai_modified: 2026-12-30T17:13:09+00:00
 draft: false
 coalesced_from:
   - "/topics/collapse-before-minds/"
@@ -43,7 +43,7 @@ This approach [[correlationism-and-the-ancestrality-argument|preserves prebiotic
 
 ## Two Distinct Timeline Questions
 
-The prebiotic collapse problem addresses the *cosmological* timeline: what collapsed wavefunctions during the 13.8 billion years before any minds existed? But there's a related question about the *phylogenetic* timeline: when did consciousness emerge in the history of life on Earth?
+The prebiotic collapse problem addresses the *cosmological* timeline: what collapsed wavefunctions during the billions of years before any minds existed? But there's a related question about the *phylogenetic* timeline: when did consciousness emerge in the history of life on Earth?
 
 - **Prebiotic collapse** concerns the period before any life existed—star formation, chemical evolution, early Earth geology. No plausible account places consciousness this early (panpsychism aside), so the question is what *other than consciousness* caused collapse.
 

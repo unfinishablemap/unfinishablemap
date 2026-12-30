@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-12-28 20:52:08+00:00
+ai_modified: 2026-12-30 17:13:09+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -22,14 +22,14 @@ concepts:
 - '[[combination-problem]]'
 - '[[mental-causation-and-downward-causation]]'
 created: 2026-01-16
-date: &id001 2026-12-25
+date: &id001 2026-12-30
 description: How quantum wave functions collapsed before conscious observers existed.
   Objective reduction provides baseline collapse; consciousness preempts outcomes.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 03:09:01+00:00
-lastmod: 2026-12-28 20:52:08+00:00
+lastmod: 2026-12-30 17:13:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -46,7 +46,7 @@ This approach [preserves prebiotic cosmology](/topics/correlationism-and-the-anc
 
 ## Two Distinct Timeline Questions
 
-The prebiotic collapse problem addresses the *cosmological* timeline: what collapsed wavefunctions during the 13.8 billion years before any minds existed? But there's a related question about the *phylogenetic* timeline: when did consciousness emerge in the history of life on Earth?
+The prebiotic collapse problem addresses the *cosmological* timeline: what collapsed wavefunctions during the billions of years before any minds existed? But there's a related question about the *phylogenetic* timeline: when did consciousness emerge in the history of life on Earth?
 
 - **Prebiotic collapse** concerns the period before any life existed—star formation, chemical evolution, early Earth geology. No plausible account places consciousness this early (panpsychism aside), so the question is what *other than consciousness* caused collapse.
 

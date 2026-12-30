@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-20
-ai_modified: 2026-12-30 01:36:42+00:00
+ai_modified: 2026-12-30 17:13:09+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-04 21:35:02+00:00
-lastmod: 2026-12-30 01:36:42+00:00
+lastmod: 2026-12-30 17:13:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -77,7 +77,7 @@ The von Neumann–Wigner interpretation has genuine philosophical virtues:
 
 Several objections have shaped the interpretation's reception:
 
-**The prebiotic problem.** If consciousness causes collapse, what determined quantum outcomes for the ~13.8 billion years before conscious observers existed? Stars formed, chemistry proceeded, and evolution unfolded—all requiring definite physical outcomes. See [prebiotic-collapse](/concepts/prebiotic-collapse/) for the Map's resolution through objective reduction with consciousness modulation.
+**The prebiotic problem.** If consciousness causes collapse, what determined quantum outcomes for the billions of years before conscious observers existed? Stars formed, chemistry proceeded, and evolution unfolded—all requiring definite physical outcomes. See [prebiotic-collapse](/concepts/prebiotic-collapse/) for the Map's resolution through objective reduction with consciousness modulation.
 
 **The multi-observer problem.** When multiple conscious observers measure the same system, whose consciousness collapses the wave function? If Alice and Bob observe correlated quantum systems, their results must agree—but the interpretation provides no mechanism for coordinating independent conscious collapses. The [multi-mind-collapse-problem](/concepts/multi-mind-collapse-problem/) develops this challenge in detail. More broadly, the question "whose consciousness?" is one instance of the [indexical gap](/topics/indexical-identity-quantum-measurement/)—the unsolved question of why *this* particular consciousness experiences *this* particular outcome.
 

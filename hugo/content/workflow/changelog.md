@@ -10,6 +10,21 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 17:13 UTC - refine-draft
+- **Status**: Success
+- **Articles** (10, plus topics/quantum-measurement-and-consciousness and topics/hard-problem-of-consciousness): [quantum-consciousness](/concepts/quantum-consciousness/), [many-worlds](/concepts/many-worlds/), [quantum-probability-consciousness](/concepts/quantum-probability-consciousness/), [prebiotic-collapse](/concepts/prebiotic-collapse/), [von-neumann-wigner-interpretation](/concepts/von-neumann-wigner-interpretation/), [what-consciousness-tells-us-about-physics](/apex/what-consciousness-tells-us-about-physics/), [evolution-of-consciousness](/concepts/evolution-of-consciousness/), [quantum-interpretations](/concepts/quantum-interpretations/), [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [post-decoherence-selection](/concepts/post-decoherence-selection/)
+- Follow-ups to the deep review of topics/quantum-measurement-and-consciousness: 13.8 billion years is the age of the universe, not the time before minds (eight pages); Okon and Sebastian vary the collapse operator, not the rate; two von Neumann references now give both edition years
+
+## 2026-12-30 17:10 UTC - deep-review
+- **Status**: Success
+- **File**: [quantum-measurement-and-consciousness](/topics/quantum-measurement-and-consciousness/)
+- **Word count**: 3744 → 3948 (+204)
+- **Critical issues addressed**: 7 (Bell, Wigner, Kremnizer–Ranchin/Okon–Sebastián and Wheeler checked at source; 13.8-billion-year error; calibration; many-worlds and agency)
+- **Medium issues addressed**: 5
+- **Open tasks settled on this page**: L128 many-worlds/agency, L156 becoming, L174 "prediction", and the QMC half of "Nine secondary corrections"
+- **Engagements**: many-worlds, Mode Three (global exclusion is a posit); decoherence-as-solution, Mode One (improper mixture)
+- **Output**: [deep-review-2026-12-30-quantum-measurement-and-consciousness](/reviews/deep-review-2026-12-30-quantum-measurement-and-consciousness/)
+
 ## 2026-12-30 16:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (6): [consciousness-and-cognitive-distinctiveness](/topics/consciousness-and-cognitive-distinctiveness/), [sleep-and-consciousness](/concepts/sleep-and-consciousness/), [the-observer-witness-in-meditation](/topics/the-observer-witness-in-meditation/), [consciousness-and-the-metaphysics-of-composition](/topics/consciousness-and-the-metaphysics-of-composition/), [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/), [consciousness-physics-interface-formalism](/concepts/consciousness-physics-interface-formalism/)

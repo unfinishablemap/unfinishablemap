@@ -5,6 +5,21 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 17:13 UTC - refine-draft
+- **Status**: Success
+- **Articles** (10, plus topics/quantum-measurement-and-consciousness and topics/hard-problem-of-consciousness): [[concepts/quantum-consciousness]], [[concepts/many-worlds]], [[concepts/quantum-probability-consciousness]], [[concepts/prebiotic-collapse]], [[concepts/von-neumann-wigner-interpretation]], [[apex/what-consciousness-tells-us-about-physics]], [[concepts/evolution-of-consciousness]], [[concepts/quantum-interpretations]], [[concepts/stapp-quantum-mind]], [[concepts/post-decoherence-selection]]
+- Follow-ups to the deep review of topics/quantum-measurement-and-consciousness: 13.8 billion years is the age of the universe, not the time before minds (eight pages); Okon and Sebastian vary the collapse operator, not the rate; two von Neumann references now give both edition years
+
+## 2026-12-30 17:10 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/quantum-measurement-and-consciousness]]
+- **Word count**: 3744 → 3948 (+204)
+- **Critical issues addressed**: 7 (Bell, Wigner, Kremnizer–Ranchin/Okon–Sebastián and Wheeler checked at source; 13.8-billion-year error; calibration; many-worlds and agency)
+- **Medium issues addressed**: 5
+- **Open tasks settled on this page**: L128 many-worlds/agency, L156 becoming, L174 "prediction", and the QMC half of "Nine secondary corrections"
+- **Engagements**: many-worlds, Mode Three (global exclusion is a posit); decoherence-as-solution, Mode One (improper mixture)
+- **Output**: [[reviews/deep-review-2026-12-30-quantum-measurement-and-consciousness]]
+
 ## 2026-12-30 16:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (6): [[topics/consciousness-and-cognitive-distinctiveness]], [[concepts/sleep-and-consciousness]], [[topics/the-observer-witness-in-meditation]], [[topics/consciousness-and-the-metaphysics-of-composition]], [[topics/quantum-neural-timing-constraints]], [[concepts/consciousness-physics-interface-formalism]]

@@ -2,9 +2,9 @@
 title: "Stapp's Quantum Mind Model"
 description: "Henry Stapp proposes that mental effort acts through the quantum Zeno effect, with rapid attention holding neural patterns against decay—a route for mind-matter interaction."
 created: 2026-01-22
-modified: 2026-12-26
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-26T20:38:12+00:00
+ai_modified: 2026-12-30T17:13:09+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -36,7 +36,7 @@ related_articles:
   - "[[born-rule-and-the-consciousness-interface]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-22
 last_curated: null
 last_deep_review: 2026-07-16T22:55:04+00:00
@@ -220,5 +220,5 @@ Predictions 1, 2, 3, 5 and 6 test the attention-and-effort layer the model share
 1. Stapp, H.P. (2004). Quantum leaps in philosophy of mind: Reply to Bourget's critique. Lawrence Berkeley National Laboratory report LBNL-55887.
 1. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 1. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61, 4194-4206.
-1. von Neumann, J. (1932). *Mathematical Foundations of Quantum Mechanics*. Princeton University Press.
+1. von Neumann, J. (1932/1955). *Mathematical Foundations of Quantum Mechanics*. Princeton University Press.
 1. Zheng, J. & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192–204.

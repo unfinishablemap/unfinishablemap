@@ -2,9 +2,9 @@
 title: "The Many-Worlds Interpretation"
 description: "Why the Map rejects MWI: caring for every successor settles how to bet but not which successor I become. Born-rule recoveries stay contested; consciousness stays unexplained."
 created: 2026-01-19
-modified: 2026-12-14
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-14T23:42:32+00:00
+ai_modified: 2026-12-30T17:13:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -36,7 +36,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-01-19
 last_curated: null
 last_deep_review: 2026-08-20T21:12:00+00:00
@@ -151,7 +151,7 @@ These are genuine virtues; the Map rejects MWI not as obviously wrong but as too
 
 ## Viable Alternatives to MWI
 
-MWI also claims to dissolve the [[prebiotic-collapse|prebiotic collapse problem]]—what selected quantum outcomes during 13.8 billion years before consciousness. If all outcomes occur, nothing needed selecting. But the Map's alternative is more conservative: objective reduction handled prebiotic collapse; consciousness modulates collapse only in neural systems.
+MWI also claims to dissolve the [[prebiotic-collapse|prebiotic collapse problem]]—what selected quantum outcomes during billions of years before consciousness. If all outcomes occur, nothing needed selecting. But the Map's alternative is more conservative: objective reduction handled prebiotic collapse; consciousness modulates collapse only in neural systems.
 
 The case against MWI only succeeds if scientifically respectable alternatives exist. They do. The [[qm-interpretations-beyond-many-worlds|comprehensive survey of quantum interpretations]] establishes five major alternatives: Copenhagen, Bohmian mechanics, QBism, transactional/time-symmetric approaches, and objective collapse theories. One mainstream attempt to keep MWI's no-collapse physics while answering the indexical objection is the [[many-minds-interpretation|Many-Minds Interpretation]], which holds physical reality single and unbranching but multiplies the observer's *minds*; on the Map's reading it relocates rather than dissolves the indexical puzzle—nothing yet picks out which mind is the continuing "I." The interpretive landscape is genuinely open—surveys consistently show deep disagreement (Schlosshauer et al., 2013). The Map's favored hybrid—objective collapse as baseline mechanism plus consciousness biasing outcomes, Born statistics intact, in neural systems—differs from [[von-neumann-wigner-interpretation|von Neumann–Wigner's]] "consciousness causes collapse" headline: collapse no longer waits on consciousness, and consciousness biases what would have happened anyway.
 

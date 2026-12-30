@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-29
-ai_modified: 2026-12-25 07:27:31+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-30 17:13:09+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-consciousness]]'
@@ -18,7 +18,7 @@ concepts:
 - '[[causal-consistency-constraint]]'
 - '[[consistent-histories-interpretation]]'
 created: 2026-03-29
-date: &id001 2026-10-05
+date: &id001 2026-12-30
 description: Post-decoherence selection is whatever actualizes one outcome from a
   decohered mixture. On the Map's view, objective reduction normally does it; in interface-grade
   brains, consciousness preempts that selection.
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-17 09:40:00+00:00
-lastmod: 2026-12-25 07:27:31+00:00
+lastmod: 2026-12-30 17:13:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -141,7 +141,7 @@ The Map treats post-decoherence selection not merely as an abstract interpretive
 1. Schlosshauer, M. (2004). Decoherence, the measurement problem, and interpretations of quantum mechanics. *Reviews of Modern Physics*, 76(4), 1267.
 2. d'Espagnat, B. (1976). *Conceptual Foundations of Quantum Mechanics* (2nd ed.). Benjamin.
 3. Colanero, K. (2012). Decoherence and definite outcomes. arXiv:1208.0904.
-4. Von Neumann, J. (1932). *Mathematical Foundations of Quantum Mechanics*. Princeton University Press.
+4. Von Neumann, J. (1932/1955). *Mathematical Foundations of Quantum Mechanics*. Princeton University Press.
 5. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194.
 6. Stapp, H. P. (1993). *Mind, Matter, and Quantum Mechanics*. Springer.
 7. Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopic and macroscopic systems. *Physical Review D*, 34(2), 470.

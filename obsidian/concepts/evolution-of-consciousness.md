@@ -2,9 +2,9 @@
 title: "Evolution of Consciousness"
 description: "When did consciousness arise? Dualism trades the strong emergence puzzle for brute coupling laws: on the Map's view brains evolved as interfaces for consciousness, not producers of it."
 created: 2026-01-19
-modified: 2026-11-16
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-11-16T13:47:47+00:00
+ai_modified: 2026-12-30T17:13:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -30,7 +30,7 @@ related_articles:
   - "[[interface-efficacy-and-the-cognitive-gap]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-19
 last_curated: null
 last_deep_review: 2026-07-26T08:48:51+00:00
@@ -126,7 +126,7 @@ On this view, the evolution of consciousness is the evolution of *interfaces* be
 
 ### The Prebiotic Connection
 
-The [[prebiotic-collapse|prebiotic collapse problem]] poses a distinct, *cosmological* question: what collapsed wavefunctions during the 13.8 billion years before any minds existed? The *phylogenetic* question—when consciousness emerged in the history of life—operates within an already-collapsing physics.
+The [[prebiotic-collapse|prebiotic collapse problem]] poses a distinct, *cosmological* question: what collapsed wavefunctions during the billions of years before any minds existed? The *phylogenetic* question—when consciousness emerged in the history of life—operates within an already-collapsing physics.
 
 The Map's answer is **objective reduction**: GRW/CSL spontaneous localization, or Penrose-style gravitational collapse with a free regularisation length, since experiment excluded the parameter-free Diósi–Penrose model ([[positions/quantum-interface#^p-q6|P-Q6]]). Objective reduction fixes when, where and in which basis every collapse occurs, and which outcome actualizes wherever no interface is present; in an interface-grade brain, consciousness preempts that token selection inside the Born corridor, leaving the unconditioned Born statistics intact. What secures that ordering when both are present is an open [[prebiotic-collapse#the-completeness-tension|collapse-priority debt]].
 
