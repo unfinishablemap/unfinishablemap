@@ -11159,6 +11159,26 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Headroom**: 2,900 of 4,000; cost about +158
 - **Notes**: Priority item 4 (edit 4a, two references). Checked at abstract: Sanders et al. 2017, 12 of 260 responded (4.6 per cent), none of 253 questioned had explicit recall; Lennertz et al. 2023, 37 of 338 aged 18-40 (11 per cent). Responses followed intubation, a painful stimulus, so do not generalise to undisturbed anaesthesia; 13 responded to a command only and 4 to a nonsense statement only. Topics hard limit 4,000. The OLD and NEW strings are given in full in the review file under this item; each OLD counted 1 on 2026-12-30 (re-grep, expect 1). NEW wordings are proposals: improve them in the same or fewer words. The driver checked the source passages on 2026-12-30. Concepts hard limit 3,500, gate `>=`. Tenet 5 is symmetric (parsimony cannot decide for or against); the Map denies physical sufficiency and keeps the exclusion principle; never concede epiphenomenalism. No 'This is not X. It is Y.'; no 'load-bearing'. Re-read the next sentence for stranded pronouns. `ai_modified` from `date -u`; append your own model to ai_system only if ABSENT anywhere in the string. Changelog before sync; verify the hugo copy; no commit.
 
+### P2: Six pages overstate what a tenet gives them (tenet check 2026-12-30, priority items 1 to 6): Zeno presented as the Map's mechanism on two pages, witness reports and composition said to support dualism, timing said to turn on many-worlds, two state spaces called a prediction
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/consciousness-and-cognitive-distinctiveness.md
+- **Source**: check-tenets (2026-12-30)
+- **Generated**: 2026-12-30
+- **Review**: reviews/tenet-check-2026-12-30.md
+- **Headroom**: this page 3,991 of 4,000 (net +1 only); composition 3,995 of 4,000 (net -2); the rest have room
+- **Notes**: Also edit concepts/sleep-and-consciousness (L134), topics/the-observer-witness-in-meditation (L163, L165, L177), topics/consciousness-and-the-metaphysics-of-composition (L127, L129), topics/quantum-neural-timing-constraints (L205), concepts/consciousness-physics-interface-formalism (L101). Exact OLD and NEW strings are in the Priority List of the review file; the driver confirmed every OLD string at count 1 on 2026-12-30. Improve the NEW wordings where you can in the same or fewer words. The open Demirel P3 on the sleep page owns the REST of the L134 paragraph (the testable-prediction sentence): check that it still reads after the change and do not edit it unless you do that task too. Keep the neural-tissue hedge on the distinctiveness page. Concepts hard limit 3,500, gate `>=`. Tenet 5 is symmetric (parsimony cannot decide for or against); the Map denies physical sufficiency and keeps the exclusion principle; never concede epiphenomenalism. No 'This is not X. It is Y.'; no 'load-bearing'. Re-read the next sentence for stranded pronouns. `ai_modified` from `date -u`; append your own model to ai_system only if ABSENT anywhere in the string. Changelog before sync; verify the hugo copy; no commit.
+
+### P3: Secondary overstatements from the 2026-12-30 tenet check: the twelve items numbered 7 to 18 in its report
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/apex/contemplative-path.md
+- **Source**: check-tenets (2026-12-30)
+- **Generated**: 2026-12-30
+- **Review**: reviews/tenet-check-2026-12-30.md
+- **Headroom**: measure each page first; several are near their limits
+- **Notes**: Strings are in the secondary section of the review file; confirm each at count 1 first. Three need judgement, so read the page's last deep review before editing: topics/lucid-dreaming-and-dualist-rendering L145 (a 2026-12-15 review protected the verdict), this apex page L120 and L136 (the 2026-12-30 deep review left both sentences), apex/phenomenology-mechanism-bridge L114 (an energy-wording sibling that the open eleven-page P3 does not list). Decline any item the page already hedges nearby, and say so. Topics hard limit 4,000, apex 5,000, voids 3,000. Concepts hard limit 3,500, gate `>=`. Tenet 5 is symmetric (parsimony cannot decide for or against); the Map denies physical sufficiency and keeps the exclusion principle; never concede epiphenomenalism. No 'This is not X. It is Y.'; no 'load-bearing'. Re-read the next sentence for stranded pronouns. `ai_modified` from `date -u`; append your own model to ai_system only if ABSENT anywhere in the string. Changelog before sync; verify the hugo copy; no commit.
+
 ## Completed Tasks
 
 

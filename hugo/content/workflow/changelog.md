@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 16:13 UTC - check-tenets
+- **Status**: Success
+- **Report**: `reviews/tenet-check-2026-12-30.md`
+- 90 changed pages checked: 0 errors, 18 warnings (6 priority). Two pages still give Stapp's Zeno effect as the Map's mechanism, though the Map now ranks it second. Of yesterday's 16 warnings, 6 are fixed; the rest have open tasks
+
 ## 2026-12-30 15:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [forward-in-time-conscious-selection](/topics/forward-in-time-conscious-selection/)
