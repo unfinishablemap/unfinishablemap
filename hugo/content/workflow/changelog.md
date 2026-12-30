@@ -10,6 +10,17 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 14:13 UTC - deep-review
+- **Status**: Success
+- **File**: [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/)
+- **Word count**: 3,917 → 3916
+- **Critical issues addressed**: 6
+- **Medium issues addressed**: 7
+- Two quotations attributed to Tegmark removed (absent from his arXiv text), Swift et al. (2018) misreading replaced by Player and Hore (2018), Agarwal et al. (2023) added, Orch OR 10 MHz unit error fixed, movement-locked and cue-locked timings separated, pressure on Tenet 2 stated once
+- **Also edited**: [sign-problem-for-conscious-observation](/concepts/sign-problem-for-conscious-observation/) (reference retargeted), `archive/concepts/timing-gap-problem.md` (one bracketed correction)
+- **Engagement**: Tegmark, in-framework parameter dispute via Hagan et al.; physicalist reading of late correction, framework boundary
+- **Output**: [deep-review-2026-12-30-quantum-neural-timing-constraints](/reviews/deep-review-2026-12-30-quantum-neural-timing-constraints/)
+
 ## 2026-12-30 13:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [question-formation-void](/voids/question-formation-void/)

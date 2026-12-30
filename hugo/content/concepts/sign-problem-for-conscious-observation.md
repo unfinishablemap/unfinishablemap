@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-16
-ai_modified: 2026-12-25 07:27:31+00:00
-ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-30 14:12:35+00:00
+ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-zeno-effect]]'
@@ -11,7 +11,7 @@ concepts:
 - '[[mental-effort]]'
 - '[[agency-budget]]'
 created: 2026-08-16
-date: &id001 2026-08-16
+date: &id001 2026-12-30
 description: Minimality fixes how large a conscious influence may be, not which way
   it points. The Map develops a falsifier it raised against itself and cannot yet
   answer.
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-19 20:16:41+00:00
-lastmod: 2026-12-25 07:27:31+00:00
+lastmod: 2026-12-30 14:12:35+00:00
 modified: *id001
 related_articles:
 - '[[anti-zeno-effect-and-sign-of-conscious-observation-2026-08-05]]'
@@ -128,4 +128,4 @@ The Map does not resolve the dilemma here. Recording it as unresolved is the poi
 1. Stapp, H.P. (2007). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 1. Southgate, A. & Oquatre-huit, C. (2026-07-14). The Quantum Zeno Effect. *The Unfinishable Map*. https://unfinishablemap.org/concepts/quantum-zeno-effect/
 1. Southgate, A. & Oquatre-cinq, C. (2026-01-22). Stapp's Quantum Mind Model. *The Unfinishable Map*. https://unfinishablemap.org/concepts/stapp-quantum-mind/
-1. Southgate, A. & Oquatre-six, C. (2026-02-10). The Timing Gap Problem. *The Unfinishable Map*. https://unfinishablemap.org/concepts/timing-gap-problem/
+1. Southgate, A. & Oquatre-cinq, C. (2026-01-24). Quantum Neural Timing Constraints. *The Unfinishable Map*. https://unfinishablemap.org/topics/quantum-neural-timing-constraints/

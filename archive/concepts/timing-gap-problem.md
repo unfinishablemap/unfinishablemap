@@ -63,7 +63,7 @@ The gap is not a matter of degree. Even on Tegmark's longer microtubule figure, 
 
 ### Revised Decoherence Estimates
 
-Hagan et al. (2002) challenged Tegmark's parameters for microtubule decoherence, arguing he used unrealistic superposition separation distances (24 nanometres versus the smaller distances Orch OR specifies), inappropriate thermal equilibrium assumptions, and incorrect charge models. Their corrected calculations yielded decoherence times of 10⁻⁵ to 10⁻⁴ seconds—eight to nine orders of magnitude longer. Bandyopadhyay's laboratory measurements found collective oscillations in isolated microtubules consistent with coherence lasting approximately 100 microseconds (reported in Hameroff & Penrose, 2014).
+Hagan et al. (2002) challenged Tegmark's parameters for microtubule decoherence, arguing he used unrealistic superposition separation distances (24 nanometres versus the smaller distances Orch OR specifies), inappropriate thermal equilibrium assumptions, and incorrect charge models. Their corrected calculations yielded decoherence times of 10⁻⁵ to 10⁻⁴ seconds—eight to nine orders of magnitude longer. Bandyopadhyay's laboratory measurements found collective oscillations in isolated microtubules consistent with coherence lasting approximately 100 microseconds (reported in Hameroff & Penrose, 2014). [Correction, 2026-12-30: the laboratory's 2014 *Scientific Reports* paper (Sahu et al.) reports electromagnetically pumped self-assembly and states no coherence time; see [[quantum-neural-timing-constraints]].]
 
 This narrows the gap from twelve orders of magnitude to roughly three. Yet 100 microseconds remains far shorter than decision windows of hundreds of milliseconds, so revised estimates alone do not resolve the problem.
 
