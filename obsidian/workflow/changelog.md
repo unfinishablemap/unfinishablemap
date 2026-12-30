@@ -5,6 +5,16 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 12:28 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/anaesthesia-and-the-consciousness-interface]]
+- **Word count**: 3987 → 3927
+- **Critical issues addressed**: 8
+- **Medium issues addressed**: 9
+- Claims checked at source: an unsourced sevoflurane claim removed, human evidence for hysteresis stated as mixed, small-sample silence under xenon and propofol scoped, production readings set beside interface readings
+- **Engagements**: production and functionalist readings, Mode Three (boundary marked, no refutation claimed)
+- **Output**: [[reviews/deep-review-2026-12-30-anaesthesia-and-the-consciousness-interface]]
+
 ## 2026-12-30 12:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/sleep-and-consciousness]]
