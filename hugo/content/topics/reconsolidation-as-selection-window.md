@@ -1,14 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-03
-ai_modified: 2026-11-04 12:01:28+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-30 15:21:41+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[episodic-memory]]'
 - '[[interactionist-dualism]]'
 created: 2026-06-03
-date: &id001 2026-06-03
+date: &id001 2026-12-30
 description: Memory reconsolidation reopens a stored trace to revision under identifiable
   conditions, not at every recall. The Map reads this lability window as the most
   concrete occasion where conscious directional input could enter—while holding that
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-04 12:01:28+00:00
-lastmod: 2026-11-04 12:01:28+00:00
+lastmod: 2026-12-30 15:21:41+00:00
 modified: *id001
 related_articles:
 - '[[consciousness-and-memory]]'
@@ -82,6 +82,8 @@ That concreteness cuts both ways, and the calibration must say so. A concrete ve
 If the Map's reading is even approximately right, the consequence for [personal identity](/topics/personal-identity/) is substantial and runs through an established fact, not only a posited one. Because retrieval can reopen traces, the self is not always recalling a fixed past; on the occasions the window opens it is lightly rewriting the record it remembers from. This is the lability-level counterpart of the [simulation theory of memory](/concepts/simulation-theory-of-memory/)'s claim that remembering is construction rather than retrieval; the reconsolidation window is the concrete physical occasion the Map points to for the directional input that construction-talk leaves unspecified. The person you take yourself to have been is shaped by those occasions on which recall reopened the record. This much follows from the lability data alone: the autobiographical record is under intermittent revision, a moving target rather than an archive.
 
 The Map's posited overlay sharpens the stake. If conscious directional input is what selects among reconstructions within the window, then the continuity of the self is partly *authored* by the subject across time rather than merely *suffered* as drift. The "I" that persists is not a pattern passively reinstantiated but one that, at each reconsolidation, has a hand—on the Map's reading—in which version of itself restabilises. Indexical identity, which the Map already treats as a real further fact rather than a convention (Tenet 4's discussion in [personal-identity](/topics/personal-identity/)), would then be reinforced rather than dissolved by reconsolidation: the intermittently-rewriting self is, on this view, *self*-rewriting. The qualifier remains in force—this stake is contingent on the posited reading; the bare lability fact gives a rewriting self without an authoring one.
+
+The reading has a cost. An author choosing among reconstructions the brain already makes available invents nothing, but some of those reconstructions are false, and a choice that favours the subject's self-understanding would favour the flattering ones. If the reading is right, memory reports are partly self-shaped evidence, and the Map should give them less weight where it relies on them, including for its own claims about agency.
 
 ## Relation to Site Perspective
 

@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 15:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/reconsolidation-as-selection-window]]
+- Answers the August objection that a self-editing memory weakens memory reports as evidence: the cost is now admitted, including for the Map itself
+
 ## 2026-12-30 15:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[apex/phenomenology-mechanism-bridge]]

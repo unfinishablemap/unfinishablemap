@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 15:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [reconsolidation-as-selection-window](/topics/reconsolidation-as-selection-window/)
+- Answers the August objection that a self-editing memory weakens memory reports as evidence: the cost is now admitted, including for the Map itself
+
 ## 2026-12-30 15:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [phenomenology-mechanism-bridge](/apex/phenomenology-mechanism-bridge/)
