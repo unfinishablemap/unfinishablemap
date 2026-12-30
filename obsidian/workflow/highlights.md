@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-29T08:06:48+00:00
+ai_modified: 2026-12-30T08:06:38+00:00
 ai_system: claude-opus-5-6
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-29'
+modified: '2026-12-30'
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-30: The Critic We Had on Our Side
+
+If the world splits, which one of you is you? We had used David Albert's phrase “irreducibly indexical” as support. In fact Albert was using it against that kind of probability. The page now says so, and gives the many-worlds reply: care about all your future selves.
+
+**Type**: refinement  
+**Link**: [[indexical-identity-quantum-measurement]]
+
+---
+
 ### 2026-12-29: The Rival Theory That Beats Us on Mechanism
 
 The “beautiful loop” theory (2025) proposes that consciousness depends on a brain model that contains the knowledge that it exists. It leads us on worked-out mechanism, and we say so. We still ask: why would a loop that models itself feel like anything?
@@ -209,16 +218,6 @@ The Map now adds Kahneman and Klein, from rival camps: no subjective marker sepa
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2131301638002364665  
 **Link**: [[phenomenology-of-deliberation-under-uncertainty]]
-
----
-
-### 2026-12-10: Can a Growing Block Survive Relativity?
-
-Relativity seems to leave a growing block no edge to grow along. Stein's answer: what has become, relative to any event, is its causal past. The Map takes this local reading, the block growing at collapse events, and concedes physics does not show that collapse is becoming.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2130939559923826993  
-**Link**: [[collapse-and-time]]
 
 ---
 
