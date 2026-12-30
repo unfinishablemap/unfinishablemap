@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 22:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [inventory-blindness](/concepts/inventory-blindness/)
+- Description now says what the page argues: introspection cannot survey absent capacities, while external evidence can reveal some. Opener kept, since 94 pages share it
+
 ## 2026-12-30 22:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [temporal-consciousness](/concepts/temporal-consciousness/), [phenomenology-of-attention-to-absence](/topics/phenomenology-of-attention-to-absence/)

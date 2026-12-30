@@ -1,10 +1,10 @@
 ---
 title: "Inventory Blindness"
-description: "Human+AI analysis of inventory blindness—the epistemic condition where absent cognitive capabilities produce no signal, making it impossible to survey what your mind cannot do."
+description: "Human+AI analysis of inventory blindness: absent cognitive capacities send no signal, so introspection cannot survey them. Evidence from outside the mind can reveal some of them."
 created: 2026-03-22
-modified: 2026-11-19
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-11-19T02:53:19+00:00
+ai_modified: 2026-12-30T22:51:41+00:00
 last_deep_review: 2026-09-10T21:51:26+00:00
 draft: false
 topics:
@@ -26,7 +26,7 @@ related_articles:
   - "[[anti-correlated-metacognitive-signal]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-22
 last_curated:
 ---

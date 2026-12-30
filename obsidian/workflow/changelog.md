@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T20:12:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 22:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/inventory-blindness]]
+- Description now says what the page argues: introspection cannot survey absent capacities, while external evidence can reveal some. Opener kept, since 94 pages share it
+
 ## 2026-12-30 22:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [[concepts/temporal-consciousness]], [[topics/phenomenology-of-attention-to-absence]]

@@ -1,22 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-22
-ai_modified: 2026-11-19 02:53:19+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-30 22:51:41+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[mysterianism]]'
 - '[[recognition-void]]'
 created: 2026-03-22
-date: &id001 2026-11-19
-description: Human+AI analysis of inventory blindness—the epistemic condition where
-  absent cognitive capabilities produce no signal, making it impossible to survey
-  what your mind cannot do.
+date: &id001 2026-12-30
+description: 'Human+AI analysis of inventory blindness: absent cognitive capacities
+  send no signal, so introspection cannot survey them. Evidence from outside the mind
+  can reveal some of them.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-10 21:51:26+00:00
-lastmod: 2026-11-19 02:53:19+00:00
+lastmod: 2026-12-30 22:51:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
