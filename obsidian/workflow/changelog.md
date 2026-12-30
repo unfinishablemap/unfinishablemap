@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 01:27 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/consciousness-selecting-neural-patterns]]
+- **Word count**: 3496 → 3492 (-4)
+- **Critical issues addressed**: 10
+- **Medium issues addressed**: 4
+- **Result**: Stapp and Chalmers-McQueen no longer presented as outcome selection; source claims corrected for Keppler, Wiest, Zheng and Meister, Schlosshauer; luck, Occam and No Many Worlds passages regraded; three uncited references removed
+- **Engagement modes**: active inference Mode Three; illusionists Mode Three (they can decline the dilemma on their own terms); Everettians Mode Three
+- **Output**: [[reviews/deep-review-2026-12-30-consciousness-selecting-neural-patterns]]
+
 ## 2026-12-30 00:15 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: evidence and mechanism method wing (epistemology of mechanism, cross-mechanism convergence, grain mismatch as independent evidence, direction of fit, predictive self-binding), with the convergence argument for dualism as neighbour
