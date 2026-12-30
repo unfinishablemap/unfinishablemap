@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 16:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (6): [consciousness-and-cognitive-distinctiveness](/topics/consciousness-and-cognitive-distinctiveness/), [sleep-and-consciousness](/concepts/sleep-and-consciousness/), [the-observer-witness-in-meditation](/topics/the-observer-witness-in-meditation/), [consciousness-and-the-metaphysics-of-composition](/topics/consciousness-and-the-metaphysics-of-composition/), [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/), [consciousness-physics-interface-formalism](/concepts/consciousness-physics-interface-formalism/)
+- Tenet check 2026-12-30, six priority items: Zeno no longer given as the preferred mechanism on two pages; witness reports and composition fit rather than support dualism; timing results separated from the branching question; two state spaces called an assumption, not a prediction
+
 ## 2026-12-30 16:21 UTC - refine-draft
 - **Status**: Success, no text change
 - **File**: [frankfurt-cases-and-the-principle-of-alternate-possibilities](/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities/)

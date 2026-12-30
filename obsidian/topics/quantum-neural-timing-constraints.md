@@ -4,7 +4,7 @@ description: "Quantum decoherence at femtoseconds, neural decisions at hundreds 
 created: 2026-01-24
 modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-30T14:13:20+00:00
+ai_modified: 2026-12-30T16:51:58+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -202,7 +202,7 @@ Motor commitment (~280ms before movement) and willed-attention theta (~500ms aft
 
 ### No Many Worlds
 
-Under the Everett interpretation, all outcomes occur in branching worlds. The Map's outcome selection becomes idle—every possibility is actual somewhere. The timing debate presupposes that some outcomes become actual while others don't. The Map's rejection of many-worlds makes timing compatibility a substantive question rather than a category error.
+Under the Everett interpretation, all outcomes occur in branching worlds. The Map's outcome selection becomes idle—every possibility is actual somewhere. Decoherence times are the same with or without branching, so the timing results do not bear on whether worlds branch. What the Map's rejection of many-worlds adds is a further question: when a selection among outcomes could occur.
 
 ### Occam's Razor Has Limits
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-12
-ai_modified: 2026-12-30 12:37:24+00:00
+ai_modified: 2026-12-30 16:51:58+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -42,7 +42,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-10 17:08:54+00:00
-lastmod: 2026-12-30 12:37:24+00:00
+lastmod: 2026-12-30 16:51:58+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -187,7 +187,7 @@ The consciousness-intelligence-creativity thesis would weaken if:
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The systematic correspondence between consciousness-requiring functions and the human-ape gap is part of what drew the Map to this tenet. By the [constrain-vs-establish discipline](/project/evidential-status-discipline/) the correspondence constrains the space of viable accounts without establishing this one—[as audited above](#what-the-comparative-pattern-can-and-cannot-establish), the accompaniment and common-cause readings survive it intact. What the creative loop supplies is an account of *how* the tenet would be implemented if it holds: consciousness orchestrates network switching, selects through attention, and generates through imagination. The amplification hypothesis specifies the same at the functional level—flexible deployment, metacognitive monitoring, and counterfactual simulation.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The quantum Zeno mechanism satisfies minimality—operating at quantum indeterminacies without injecting energy. Whether neural tissue can host such effects is the empirical question that [quantum biology and neural consciousness](/topics/quantum-biology-and-neural-consciousness/) surveys; the threshold argument here is consistent with the post-decoherence-selection reading developed there, which does not require sustained coherence at neural timescales. The ~10 bits/second bandwidth of conscious processing matches the grain at which both deliberate reasoning and creative selection operate.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Selection at quantum indeterminacies is the minimal form the Map proposes, with [post-decoherence selection](/concepts/post-decoherence-selection/) ranked above Stapp's Zeno mechanism. Whether neural tissue can host such effects is the empirical question that [quantum biology and neural consciousness](/topics/quantum-biology-and-neural-consciousness/) surveys; the threshold argument here is consistent with the post-decoherence-selection reading developed there, which does not require sustained coherence at neural timescales. Selection would need little bandwidth: measured [behavioural throughput](/concepts/consciousness-bandwidth-architecture/) is ~10 bits/second.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Genuine creativity presupposes that some possibilities actualise while others remain merely possible. Many-worlds eliminates this distinction. The phenomenology of creative choice—the felt stakes, the relief or regret after selection—presupposes that possibilities were genuinely narrowed.
 

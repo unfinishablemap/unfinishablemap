@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-09
-ai_modified: 2026-12-29 16:06:49+00:00
+ai_modified: 2026-12-30 16:51:58+00:00
 ai_system: claude-opus-4-6+claude-opus-5-6
 author: null
 concepts:
@@ -14,7 +14,7 @@ concepts:
 - '[[integrated-information-theory]]'
 - '[[binding-problem]]'
 created: 2026-04-09
-date: &id001 2026-12-29
+date: &id001 2026-12-30
 description: Several answers to the Special Composition Question cluster near the
   domain where consciousness occurs—a convergence the Map reads as suggestive support
   for dualism, not proof.
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 07:58:07+00:00
-lastmod: 2026-12-29 16:06:49+00:00
+lastmod: 2026-12-30 16:51:58+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -128,9 +128,9 @@ Hasker's emergent dualism pushes this further. The soul is an emergent substance
 
 ## Relation to Site Perspective
 
-The convergence of composition theories on consciousness lends suggestive support to several of the Map's tenets.
+The convergence of composition theories on consciousness fits several of the Map's tenets without testing them.
 
-**Dualism.** If consciousness is the criterion for genuine composition—as these partly connected routes suggest—then it occupies a privileged position physicalism struggles to accommodate, and the [Dualism tenet](/tenets/#dualism)'s claim that consciousness is irreducible gains support: which objects exist cannot be answered without reference to it.
+**Dualism.** If consciousness is the criterion for genuine composition—as these partly connected routes suggest—then which objects exist cannot be settled without reference to it. That fits the [Dualism tenet](/tenets/#dualism) without supporting it, since each route can also be read in physicalist terms.
 
 **Bidirectional Interaction.** Merricks' argument bears directly on the [Bidirectional Interaction tenet](/tenets/#bidirectional-interaction). If conscious beings escape causal elimination because consciousness confers irreducible causal powers, then it is not epiphenomenal—it is what makes certain composites causally real, aligning the Map's insistence that consciousness influences the physical world with one SCQ answer.
 

@@ -2,9 +2,9 @@
 title: "Consciousness-Physics Interface Formalism"
 description: "The formal mathematical components and constraints any theory of consciousness-physics interaction must satisfy: state spaces, coupling maps, and the five non-negotiable bounds from quantum foundations."
 created: 2026-03-19
-modified: 2026-12-29
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-29T12:51:54+00:00
+ai_modified: 2026-12-30T16:51:58+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -98,7 +98,7 @@ This gap is not merely a matter of insufficient data. It may reflect a structura
 
 The interface formalism concept connects directly to the Map's foundational commitments.
 
-**[[tenets#^dualism|Dualism]]** is expressed formally by the requirement that E and P are independent mathematical spaces — E is not a subspace of P, not derivable from P, and not reducible to physical description. The need for two distinct state spaces is what dualism predicts; the formalism makes this prediction precise.
+**[[tenets#^dualism|Dualism]]** is expressed formally by the requirement that E and P are independent mathematical spaces — E is not a subspace of P, not derivable from P, and not reducible to physical description. The two distinct state spaces are the tenet restated as an assumption; the formalism makes it precise and does not test it.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** is given formal content by the five constraints, which specify what minimality would require without showing that any coupling meets them. If some coupling map meets all five, any consciousness-mediated effect it carries is minimal in a formally precise sense: it preserves ensemble statistics, geometric structure, locality, interference order, and conservation laws, adding information without energy. Whether such a coupling exists is open: the Map has no worked toy model of the mechanism (P-Q10, part of the [[positions/quantum-interface#^mechanism-debt|mechanism debt]]), and no theorem yet shows that selection-only coupling meets the [[conservation-laws-and-mental-causation|thermodynamic conditions]] beyond energy accounting.
 

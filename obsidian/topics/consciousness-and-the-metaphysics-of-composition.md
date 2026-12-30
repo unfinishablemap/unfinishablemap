@@ -2,9 +2,9 @@
 title: "Consciousness and the Metaphysics of Composition"
 description: "Several answers to the Special Composition Question cluster near the domain where consciousness occurs—a convergence the Map reads as suggestive support for dualism, not proof."
 created: 2026-04-09
-modified: 2026-12-29
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-29T16:06:49+00:00
+ai_modified: 2026-12-30T16:51:58+00:00
 last_deep_review: 2026-07-19T07:58:07+00:00
 draft: false
 topics:
@@ -124,9 +124,9 @@ Hasker's emergent dualism pushes this further. The soul is an emergent substance
 
 ## Relation to Site Perspective
 
-The convergence of composition theories on consciousness lends suggestive support to several of the Map's tenets.
+The convergence of composition theories on consciousness fits several of the Map's tenets without testing them.
 
-**Dualism.** If consciousness is the criterion for genuine composition—as these partly connected routes suggest—then it occupies a privileged position physicalism struggles to accommodate, and the [[tenets#^dualism|Dualism tenet]]'s claim that consciousness is irreducible gains support: which objects exist cannot be answered without reference to it.
+**Dualism.** If consciousness is the criterion for genuine composition—as these partly connected routes suggest—then which objects exist cannot be settled without reference to it. That fits the [[tenets#^dualism|Dualism tenet]] without supporting it, since each route can also be read in physicalist terms.
 
 **Bidirectional Interaction.** Merricks' argument bears directly on the [[tenets#^bidirectional-interaction|Bidirectional Interaction tenet]]. If conscious beings escape causal elimination because consciousness confers irreducible causal powers, then it is not epiphenomenal—it is what makes certain composites causally real, aligning the Map's insistence that consciousness influences the physical world with one SCQ answer.
 

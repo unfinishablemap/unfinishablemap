@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-12-30 14:13:20+00:00
+ai_modified: 2026-12-30 16:51:58+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -27,7 +27,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-30 14:13:20+00:00
-lastmod: 2026-12-30 14:13:20+00:00
+lastmod: 2026-12-30 16:51:58+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -205,7 +205,7 @@ Motor commitment (~280ms before movement) and willed-attention theta (~500ms aft
 
 ### No Many Worlds
 
-Under the Everett interpretation, all outcomes occur in branching worlds. The Map's outcome selection becomes idle—every possibility is actual somewhere. The timing debate presupposes that some outcomes become actual while others don't. The Map's rejection of many-worlds makes timing compatibility a substantive question rather than a category error.
+Under the Everett interpretation, all outcomes occur in branching worlds. The Map's outcome selection becomes idle—every possibility is actual somewhere. Decoherence times are the same with or without branching, so the timing results do not bear on whether worlds branch. What the Map's rejection of many-worlds adds is a further question: when a selection among outcomes could occur.
 
 ### Occam's Razor Has Limits
 

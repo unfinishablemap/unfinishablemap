@@ -4,7 +4,7 @@ description: "Consciousness operates in gradations during sleep. Memory consolid
 created: 2026-01-18
 modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-30T12:06:42+00:00
+ai_modified: 2026-12-30T16:51:58+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -131,7 +131,7 @@ Sleep illuminates each of the Map's [[tenets]]:
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Lucid dreaming is the case where consciousness would operate causally during an offline state. The epiphenomenalist reads the trainability of lucidity as neuroplasticity: MILD-style induction regimes reshape prefrontal circuits, and the phenomenal accompaniment shifts along with them. The narrower point the Map presses is what initiates the regime—the practitioner's intention to notice, formed before the neural accommodation exists. That consideration is suggestive rather than decisive.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The Map proposes consciousness operates through attention-mediated [[decoherence#Discrete Observation Mechanisms|quantum Zeno selection]]. During NREM, this mechanism disengages; REM partially reengages it; lucid REM represents fuller engagement. This makes a testable prediction: lucid dreams should show neural signatures closer to waking attention, which the 2025 findings bear out. That signature is equally predicted by any theory on which metacognition returns during REM, so it is compatible with both interpretations and does not by itself adjudicate between them.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The Map's preferred candidate is [[post-decoherence-selection|post-decoherence selection]], ranked above attention-mediated [[decoherence#Discrete Observation Mechanisms|quantum Zeno selection]]; neither has been shown to operate in brains. On either, the Map conjectures that selection disengages during NREM, partially reengages in REM and engages more fully in lucid REM. This makes a testable prediction: lucid dreams should show neural signatures closer to waking attention, which the 2025 findings bear out. That signature is equally predicted by any theory on which metacognition returns during REM, so it is compatible with both interpretations and does not by itself adjudicate between them.
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: Where is the indexical "I" when consciousness fully withdraws? Felt continuity on waking cannot answer—every Everett successor feels it too—and if consciousness provides [[haecceity|indexical localization]] yet no selection occurred through dreamless sleep, the selection mechanism above faces either hours of unselected branching or selection without consciousness. Sleep is an open problem for the Map's indexical commitments rather than support for them; the [[sleep-consciousness-void#The Lockean Identity Puzzle|sleep consciousness void]] carries the question.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-19
-ai_modified: 2026-12-29 12:51:54+00:00
+ai_modified: 2026-12-30 16:51:58+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -13,7 +13,7 @@ concepts:
 - '[[causal-closure]]'
 - '[[causal-consistency-constraint]]'
 created: 2026-03-19
-date: &id001 2026-12-29
+date: &id001 2026-12-30
 description: 'The formal mathematical components and constraints any theory of consciousness-physics
   interaction must satisfy: state spaces, coupling maps, and the five non-negotiable
   bounds from quantum foundations.'
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-27 22:35:12+00:00
-lastmod: 2026-12-29 12:51:54+00:00
+lastmod: 2026-12-30 16:51:58+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -102,7 +102,7 @@ This gap is not merely a matter of insufficient data. It may reflect a structura
 
 The interface formalism concept connects directly to the Map's foundational commitments.
 
-**[Dualism](/tenets/#dualism)** is expressed formally by the requirement that E and P are independent mathematical spaces — E is not a subspace of P, not derivable from P, and not reducible to physical description. The need for two distinct state spaces is what dualism predicts; the formalism makes this prediction precise.
+**[Dualism](/tenets/#dualism)** is expressed formally by the requirement that E and P are independent mathematical spaces — E is not a subspace of P, not derivable from P, and not reducible to physical description. The two distinct state spaces are the tenet restated as an assumption; the formalism makes it precise and does not test it.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** is given formal content by the five constraints, which specify what minimality would require without showing that any coupling meets them. If some coupling map meets all five, any consciousness-mediated effect it carries is minimal in a formally precise sense: it preserves ensemble statistics, geometric structure, locality, interference order, and conservation laws, adding information without energy. Whether such a coupling exists is open: the Map has no worked toy model of the mechanism ([P-Q10](/positions/quantum-interface/#p-q10), part of the [mechanism debt](/positions/quantum-interface/#mechanism-debt)), and no theorem yet shows that selection-only coupling meets the [thermodynamic conditions](/concepts/conservation-laws-and-mental-causation/) beyond energy accounting.
 

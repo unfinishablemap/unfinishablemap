@@ -4,7 +4,7 @@ description: "What meditation's witness state reveals about consciousness: prese
 created: 2026-02-05
 modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-30T09:51:37+00:00
+ai_modified: 2026-12-30T16:51:58+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -160,9 +160,9 @@ The dualist interpretation of the witness would face difficulty if: (1) neural c
 
 ### Dualism
 
-The witness phenomenon supports [[tenets#^dualism|Dualism]] by revealing consciousness as phenomenologically distinct from its contents. If the witness can observe any thought, sensation, or self-representation, then consciousness is not identical to any of these contents—the observing is structurally different from the observed (a non-identity with contents, not yet with the brain).
+The Map reads the witness phenomenon through [[tenets#^dualism|Dualism]]: consciousness appears phenomenologically distinct from its contents. If the witness can observe any thought, sensation, or self-representation, then consciousness is not identical to any of these contents—the observing is structurally different from the observed (a non-identity with contents, not yet with the brain).
 
-This is primarily phenomenological argument—it shows how consciousness appears from within. A physicalist can accept the phenomenology while explaining it differently: the brain's self-model distinguishes "observer" from "observed" as a feature of its representational architecture, not as a metaphysical division. The Map's further claim is that this phenomenological distinction tracks a real metaphysical one—that qualitative awareness is not exhausted by any physical account of self-modeling. This claim goes beyond what the witness phenomenon alone can warrant, but the phenomenon provides the evidential base: any adequate theory must accommodate the witness's structural position as observer of mental contents.
+This is primarily phenomenological argument—it shows how consciousness appears from within. A physicalist can accept the phenomenology while explaining it differently: the brain's self-model distinguishes "observer" from "observed" as a feature of its representational architecture, not as a metaphysical division. The Map's further claim is that this phenomenological distinction tracks a real metaphysical one—that qualitative awareness is not exhausted by any physical account of self-modeling. This claim goes beyond what the witness phenomenon can warrant, since the self-model account predicts the same reports; any adequate theory must accommodate the witness's structural position as observer of mental contents.
 
 ### Bidirectional Interaction
 
@@ -174,7 +174,7 @@ The witness mode may represent consciousness at its most minimal interface. If s
 
 ### Occam's Razor Has Limits
 
-The two-mode framework adds complexity beyond simple selection theories. But phenomenology requires it: we experience both effortful choosing and effortless observing. The simpler theory that recognizes only one mode fails the evidence.
+The two-mode framework adds complexity beyond simple selection theories. Phenomenology prompts it: we experience both effortful choosing and effortless observing. A theory with one graded mode may cover the same reports, and with knowledge this incomplete parsimony decides for neither.
 
 ## Practical Significance
 
