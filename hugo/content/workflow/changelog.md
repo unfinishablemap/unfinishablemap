@@ -1,14 +1,30 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-30 20:12:21+00:00
+ai_modified: 2026-12-30 23:10:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-30'
-lastmod: 2026-12-30 20:12:21+00:00
+lastmod: 2026-12-30 23:10:38+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-30 23:11 UTC - refine-draft
+- **Status**: Success
+- **Articles** (3): [taxonomy-of-voids](/apex/taxonomy-of-voids/), [what-voids-reveal](/voids/what-voids-reveal/), [self-reference-and-the-limits-of-physical-description](/topics/self-reference-and-the-limits-of-physical-description/)
+- Two pages updated to the narrower finding of topics/cross-domain-void-comparison (the signature inventories partly overlap); Lawvere fixed-point theorem stated the right way round (checked in Yanofsky 2003 and Szangolies 2018)
+
+## 2026-12-30 23:10 UTC - deep-review
+- **Status**: Success
+- **File**: [cross-domain-void-comparison](/topics/cross-domain-void-comparison/)
+- **Word count**: 3544 → 2794 (-750)
+- **Critical issues addressed**: 7
+- **Medium issues addressed**: 2
+- **Enhancements made**: 2 (scoring table; what a fair test would need)
+- Verdict narrowed: spanning is shared with physics, the signature inventories partly overlap, and the deflationary reading stays open. SEP and IEP citations corrected
+- **Reasoning modes**: no named opponent refuted; physicalist and illusionist readings stated as fitting the same data
+- **Output**: [deep-review-2026-12-30-cross-domain-void-comparison](/reviews/deep-review-2026-12-30-cross-domain-void-comparison/)
 
 ## 2026-12-30 22:51 UTC - refine-draft
 - **Status**: Success

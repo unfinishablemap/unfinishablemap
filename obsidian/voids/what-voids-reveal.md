@@ -2,9 +2,9 @@
 title: "What Cognitive Voids Reveal"
 description: "Cognitive limits are doubly informative: their shape reveals mental architecture, while the void catalogue's clustering counts as framework-internal coherence, not evidence for dualism."
 created: 2026-01-16
-modified: 2026-12-19
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-19T16:15:19+00:00
+ai_modified: 2026-12-30T23:11:56+00:00
 last_deep_review: 2026-12-19T16:15:19+00:00
 draft: false
 topics:
@@ -47,7 +47,7 @@ related_articles:
   - "[[cross-domain-void-comparison]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-04-28
 last_curated: null
 coalesced_from:
@@ -168,7 +168,7 @@ For the methodological argument:
 For the coherence argument:
 
 4. **The families dissolve under scrutiny.** If the groupings are artefacts of classificatory choices, the convergence is imposed rather than found.
-5. **Non-consciousness voids show the same convergence.** If mathematical or cosmological voids converged on one boundary with shared signatures, consciousness would not be special. The [[cross-domain-void-comparison|cross-domain comparison]] runs this test and finds largely *disjoint* signature inventories, so the condition does not currently obtain—though, the inventory being built from consciousness cases, the result does not discriminate dualism from physicalism.
+5. **Non-consciousness voids show the same convergence.** If mathematical or cosmological voids converged on one boundary with shared signatures, consciousness would not be special. The [[cross-domain-void-comparison|cross-domain comparison]] runs this test by hand and finds partly overlapping signatures, so the condition is partly met; what stays distinctive follows from self-examination and does not discriminate dualism from physicalism.
 6. **Progress closes voids across family lines.** One breakthrough dissolving voids in several families at once would reveal them as facets of a single solvable problem.
 7. **A compelling phenomenal concept strategy emerges** that explains not just individual gaps but the clustering pattern and the metarepresentational structure of questioning.
 8. **The clusters collapse under independence weighting.** If the families surviving the common-cause discount reduce to a single pattern with no residue, even the coherence claim thins into a restatement of the hard problem under other names.

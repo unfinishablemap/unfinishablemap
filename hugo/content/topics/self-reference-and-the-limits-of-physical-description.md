@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-26 17:07:31+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-30 23:11:56+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/self-reference-and-the-limits-of-physical-description/
@@ -18,7 +18,7 @@ concepts:
 - '[[decoherence]]'
 - '[[interactionist-dualism]]'
 created: 2026-03-17
-date: &id001 2026-12-26
+date: &id001 2026-12-30
 description: Gödel's incompleteness and the quantum measurement problem share a common
   mathematical structure—Lawvere's fixed-point theorem—revealing principled limits
   on physical self-description that keep consciousness in play.
@@ -31,7 +31,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-06 16:12:00+00:00
-lastmod: 2026-12-26 17:07:31+00:00
+lastmod: 2026-12-30 23:11:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -73,7 +73,7 @@ The Frauchiger-Renner paradox (2018) sharpens this structural parallel. In an ex
 
 ### Formal Unification
 
-Szangolies (2018) provides the most rigorous bridge. Rather than drawing parallels, he identifies a *single mathematical structure* — Lawvere's fixed-point theorem in Cartesian closed categories — that he proposes underlies both domains of incompleteness. Lawvere's theorem is a category-theoretic generalisation that unifies Gödel's incompleteness, Turing's halting problem, Cantor's diagonal argument, and Tarski's undefinability of truth as instances of the same fixed-point obstruction. A surjective morphism in a Cartesian closed category that admits a fixed point produces, in every case, a proposition the system cannot consistently evaluate.
+Szangolies (2018) provides the most rigorous bridge. Rather than drawing parallels, he identifies a *single mathematical structure* — Lawvere's fixed-point theorem in Cartesian closed categories — that he proposes underlies both domains of incompleteness. Lawvere's theorem is a category-theoretic generalisation that unifies Gödel's incompleteness, Turing's halting problem, Cantor's diagonal argument, and Tarski's undefinability of truth as instances of the same fixed-point obstruction. It says that if a system could represent all of its own maps into some object, every transformation of that object would have a fixed point. Negation has none, so in each case complete self-representation fails.
 
 Szangolies argues that this structure yields measurement outcomes unpredictable from a system's state, and phenomena "closely paralleling the quantum phenomena of superposition, complementarity, and the uncertainty principle". He offers paradoxical self-reference as "a possible origin" of quantum theory's "epistemic horizons" — in-principle restrictions on information available about a system — and disclaims anything stronger: "it is not proposed that quantum indeterminacy is due, in any direct sense, to Gödel's theorem", nor does he "claim to have achieved a reconstruction of the full quantum formalism".
 

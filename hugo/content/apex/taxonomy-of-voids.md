@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-10
-ai_modified: 2026-12-29 09:36:51+00:00
+ai_modified: 2026-12-30 23:11:56+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 apex_last_synthesis: 2026-11-17 08:22:10+00:00
 apex_sources:
@@ -31,7 +31,7 @@ concepts:
 - '[[introspection]]'
 - '[[simulation]]'
 created: 2026-03-10
-date: &id001 2026-12-29
+date: &id001 2026-12-30
 description: Over a hundred cognitive voids cluster at the consciousness-matter interface,
   though the twenty-six indexed as framework-independent do not—a structured taxonomy
   read as framework-internal coherence with the Map's tenet-package, lending dualism
@@ -40,7 +40,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 14:05:19+00:00
-lastmod: 2026-12-29 09:36:51+00:00
+lastmod: 2026-12-30 23:11:56+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -170,9 +170,9 @@ The specificity matters: were every void to produce the same generic failure, th
 
 ## The Convergence Pattern
 
-The [convergence analysis](/voids/what-voids-reveal/) finds the taxonomy's most striking feature in its distribution rather than its entries. Physics has interpretive difficulties and mathematics foundational limits, and the [cross-domain comparison](/topics/cross-domain-void-comparison/) catalogues both at matched grain: it finds those voids sit overwhelmingly in the single *unexplorable* kind with a largely disjoint failure-signature inventory, and that the deepest physics and mathematics voids share a Lawvere fixed-point spine, so are less independent of each other than they look, while the phenomenal core of the consciousness cluster stands outside even that spine. Consciousness-related voids behave differently: they organise into five families—phenomenal core, self-knowledge, intersubjectivity, cognitive architecture, framework reflexivity—each sharing structural logic and distinct failure signatures, all converging directionally on the single boundary where first-person reality meets third-person description. (The [recognition void](/voids/recognition-void/) implies this undercounts: absent capacities produce no signal.)
+The [convergence analysis](/voids/what-voids-reveal/) finds the taxonomy's most striking feature in its distribution rather than its entries. Physics has interpretive difficulties and mathematics foundational limits, and the [cross-domain comparison](/topics/cross-domain-void-comparison/) catalogues both at matched grain: it finds that some of those voids also span kinds and match signatures on the inventory, so the contrast is smaller than it first appears, and that the deepest physics and mathematics voids share a Lawvere fixed-point spine, so are less independent of each other than they look, while the phenomenal core of the consciousness cluster stands outside even that spine. Consciousness-related voids organise into five families—phenomenal core, self-knowledge, intersubjectivity, cognitive architecture, framework reflexivity—each sharing structural logic and distinct failure signatures, all converging directionally on the single boundary where first-person reality meets third-person description. (The [recognition void](/voids/recognition-void/) implies this undercounts: absent capacities produce no signal.)
 
-A selection-effect worry sits at the heart of this convergence claim. The Map was built around consciousness and its curation criteria privilege cognitive voids, so finding them cluster around consciousness risks being the observation that the Map is about what the Map is about. What remains diagnostic is the *structured* character of the clustering—distinct failure signatures, family relationships, specific sub-cluster topology—which a pure curation bias would not predict; three partial exceptions (the [temporal void](/voids/temporal-void/), dream consciousness void, and silence void) sit partly outside the main structure—a check on construction, not support for a conclusion, since the same framework individuates them too. The structure bounds the curation worry without restoring an abductive step.
+A selection-effect worry sits at the heart of this convergence claim. The Map was built around consciousness and its curation criteria privilege cognitive voids, so finding them cluster around consciousness risks being the observation that the Map is about what the Map is about. The Map's reply is the *structured* character of the clustering—distinct failure signatures, family relationships, specific sub-cluster topology—which a pure curation bias would not predict; three partial exceptions (the [temporal void](/voids/temporal-void/), dream consciousness void, and silence void) sit partly outside the main structure—a check on construction, not support for a conclusion, since the same framework individuates them too. The structure bounds the curation worry without restoring an abductive step. The cross-domain comparison gives the reply little help.
 
 The [common-cause-null](/project/common-cause-null/) discipline sharpens the worry: if the voids share an upstream architecture—one introspective channel, one framework that pre-shaped what counts as a void—the bulk of the convergence is currently framework-internal coherence rather than framework-independent triangulation; the convergence analysis discounts its own five families to "perhaps two approximately independent clusters". The remedy is per-cluster independence scoring, separating *despite-commitments* from *because-prediction* observation; [the project's countermeasures](/project/coherence-inflation-countermeasures/) formalise the discipline, and the audit below applies it.
 
