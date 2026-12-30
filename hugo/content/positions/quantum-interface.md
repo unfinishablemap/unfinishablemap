@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-04
-ai_modified: 2026-12-28 12:06:47+00:00
+ai_modified: 2026-12-30 17:22:07+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: Andy Southgate
 concepts:
@@ -11,13 +11,13 @@ concepts:
 - '[[interactionist-dualism]]'
 - '[[evidential-status-discipline]]'
 created: 2026-06-04
-date: &id001 2026-12-28
+date: &id001 2026-12-30
 description: 'The Map''s positions on the consciousness–quantum interface: mechanism
   preference, Born-rule treatment, MQI scope, and what is currently unsettled.'
 draft: false
 human_modified: 2026-06-04
 last_curated: 2026-06-04
-lastmod: 2026-12-28 12:06:47+00:00
+lastmod: 2026-12-30 17:22:07+00:00
 modified: *id001
 related_articles:
 - '[[positions]]'
@@ -58,11 +58,11 @@ These positions cover what the Map currently holds about the mechanism by which 
 - **Depends on**: Tenets 2 and 3; [post-decoherence-selection](/concepts/post-decoherence-selection/); the decoherence-timescale argument; [P-Q3](/positions/quantum-interface/#p-q3) (inherits its open dilemma); the born-preserving conditional-signature trilemma ([born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/))
 - **Argued in**: [post-decoherence-selection-programme](/apex/post-decoherence-selection-programme/), [forward-in-time-conscious-selection](/topics/forward-in-time-conscious-selection/), [comparing-quantum-consciousness-mechanisms](/topics/comparing-quantum-consciousness-mechanisms/)
 - **Would shift if**: a working coherence-time calculation supporting pre-decoherence proposals in neural tissue lands; or post-decoherence selection turns out to require a mechanism (e.g., a retrocausal or final-boundary structure) that itself faces fatal physical objections; or a fourth mechanism class emerges that handles the decoherence problem with fewer commitments. **Falls to *low* credence** if the born-preserving conditional signature — horn (a): P(O | do(C), X) ≠ q(O | X) for some specifiable context X — proves unspecifiable or unrealizable in principle and horn (b) obtains: if no grain of conditioning ever separates a selected from an unselected outcome, "selection" collapses to an epiphenomenal redescription of chance and the mechanism preference loses its content ([born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/)). **Also falls to *low* credence** if the Map commits *exclusively* to Route 1 (trumping) and forecloses Route 2 (minimum-outside-corridor): a sole-Route-1 framework realizes horn (b) in practice, since the flagship itself concedes that under corridor-plus-trumping the causal and the epiphenomenal readings make no predictively distinct claims at any scale, leaving the distinction entirely metaphysical. The mechanism preference would then rank routes none of which is even in-principle interface-discriminating, losing the horn-(a) support the low-edge moderate rests on. The moderate band is therefore held partly *because* the Map keeps Route 2 open.
-- **Subordination scope (2026-06-10, 2026-06-14)**: where the Map expresses a *how*-of-selection preference it favours forward-in-time post-decoherence selection, so time-symmetric / retrocausal readings are subordinate fallbacks — both the weakly-held *atemporal-selection* fallback carried by [agency-and-will](/positions/agency-and-will/) [P-A3](/positions/agency-and-will/#p-a3) (Libet timing) and the transactional-interpretation / two-state-vector-formalism route in [qm-interpretations-beyond-many-worlds](/topics/qm-interpretations-beyond-many-worlds/) (high conceptual resonance, low mechanism specificity).
-- **Band rationale (2026-07-16, 2026-07-27)**: two convergent outer reviews pressed a vacuity charge. It is answered *in principle* — horn (a) is specifiable ([born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/), "Where a Selection Could Show, If Anywhere") — so the credence was not cratered to *low*. But the honest residue forces a notch down within *moderate*: the signature is currently **unmeasured**, horn (b) remains live, [P-Q10](/positions/quantum-interface/#p-q10) stands, and bounded Occam / Tenet 5 licenses humility rather than a firm preference ordering. The schema's credence axis has no sub-moderate band, so that notch is carried by the low-edge conditionalization rather than a relabel. The 2026-07-27 trumping concession does not *by itself* force a further drop: its empirical silence is already priced into the low-edge pin, and this entry ranks mechanisms on the *decoherence-timescale* axis, so the efficacy-indistinguishability concession bears primarily on [P-Q3](/positions/quantum-interface/#p-q3), with its downstream reach already capped by the mechanism-debt convention.
-- **Calibration history**: [notes of 2026-06-05, 2026-07-16, 2026-07-25 and 2026-07-27](/positions/quantum-interface-calibration-history/#p-q1) — the band-rationale narrative and two clarifications now in Asserts. No note changed a band.
-- **Updated 2026-11-26**: Stapp-Zeno's pre-decoherence label marked disputed ([tenet-generated-voids](/voids/tenet-generated-voids/)); no band moved.
-- **Last reviewed**: 2026-11-26
+- **Subordination scope (2026-06-10, 2026-06-14, 2026-12-30)**: the Map's *how*-of-selection preference is forward-in-time post-decoherence selection, so time-symmetric / retrocausal readings are subordinate: the *atemporal-selection* fallback in [agency-and-will](/positions/agency-and-will/) [P-A3](/positions/agency-and-will/#p-a3) and the transactional / two-state-vector route in [qm-interpretations-beyond-many-worlds](/topics/qm-interpretations-beyond-many-worlds/). The ground is [tenet-fit](/topics/comparing-quantum-consciousness-mechanisms/#preference-ordering), chiefly minimality (one intervention at one moment: [forward-in-time-conscious-selection](/topics/forward-in-time-conscious-selection/)), not evidence or the decoherence-timescale axis, on which the routes tie.
+- **Band rationale (2026-07-16, 2026-07-27)**: two convergent outer reviews pressed a vacuity charge. It is answered *in principle* — horn (a) is specifiable ([born-preserving-causal-efficacy](/apex/born-preserving-causal-efficacy/), "Where a Selection Could Show, If Anywhere") — so the credence was not cratered to *low*. But the honest residue forces a notch down within *moderate*: the signature is currently **unmeasured**, horn (b) remains live, [P-Q10](/positions/quantum-interface/#p-q10) stands, and bounded Occam / Tenet 5 licenses humility rather than a firm preference ordering. The schema's credence axis has no sub-moderate band, so that notch is carried by the low-edge conditionalization rather than a relabel. The 2026-07-27 trumping concession does not *by itself* force a further drop: its empirical silence is already priced into the low-edge pin, and its headline ranking is on the *decoherence-timescale* axis, so the efficacy-indistinguishability concession bears primarily on [P-Q3](/positions/quantum-interface/#p-q3), with its downstream reach already capped by the mechanism-debt convention.
+- **Calibration history**: [notes of 2026-06-05, 2026-07-16, 2026-07-25 and 2026-07-27](/positions/quantum-interface-calibration-history/#p-q1). No note changed a band.
+- **Updated 2026-12-30**: subordination ground named. 2026-11-26: Stapp-Zeno label marked disputed ([tenet-generated-voids](/voids/tenet-generated-voids/)). No band moved.
+- **Last reviewed**: 2026-12-30
 
 ## P-Q2: The default reading of MQI preserves Born statistics exactly
 

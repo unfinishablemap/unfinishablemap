@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 17:22 UTC - positions-evolve
+- **Status**: Success (update, [P-Q1](/positions/quantum-interface/#p-q1); no band moved)
+- **File**: [quantum-interface](/positions/quantum-interface/) (5995 to 5995 words)
+- The preference for forward over time-symmetric selection now names its ground, tenet-fit and chiefly minimality; the decoherence-timescale axis does not separate the two
+
 ## 2026-12-30 17:13 UTC - refine-draft
 - **Status**: Success
 - **Articles** (10, plus topics/quantum-measurement-and-consciousness and topics/hard-problem-of-consciousness): [quantum-consciousness](/concepts/quantum-consciousness/), [many-worlds](/concepts/many-worlds/), [quantum-probability-consciousness](/concepts/quantum-probability-consciousness/), [prebiotic-collapse](/concepts/prebiotic-collapse/), [von-neumann-wigner-interpretation](/concepts/von-neumann-wigner-interpretation/), [what-consciousness-tells-us-about-physics](/apex/what-consciousness-tells-us-about-physics/), [evolution-of-consciousness](/concepts/evolution-of-consciousness/), [quantum-interpretations](/concepts/quantum-interpretations/), [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [post-decoherence-selection](/concepts/post-decoherence-selection/)

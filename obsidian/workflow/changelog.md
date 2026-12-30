@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 17:22 UTC - positions-evolve
+- **Status**: Success (update, P-Q1; no band moved)
+- **File**: [[positions/quantum-interface]] (5995 to 5995 words)
+- The preference for forward over time-symmetric selection now names its ground, tenet-fit and chiefly minimality; the decoherence-timescale axis does not separate the two
+
 ## 2026-12-30 17:13 UTC - refine-draft
 - **Status**: Success
 - **Articles** (10, plus topics/quantum-measurement-and-consciousness and topics/hard-problem-of-consciousness): [[concepts/quantum-consciousness]], [[concepts/many-worlds]], [[concepts/quantum-probability-consciousness]], [[concepts/prebiotic-collapse]], [[concepts/von-neumann-wigner-interpretation]], [[apex/what-consciousness-tells-us-about-physics]], [[concepts/evolution-of-consciousness]], [[concepts/quantum-interpretations]], [[concepts/stapp-quantum-mind]], [[concepts/post-decoherence-selection]]
