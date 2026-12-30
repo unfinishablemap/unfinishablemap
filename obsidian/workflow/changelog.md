@@ -5,6 +5,12 @@ ai_modified: 2026-12-30T20:12:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 22:07 UTC - coalesce
+- **Status**: Abandoned, no viable merge
+- 43 pages changed since 12:51 UTC, 36,163 pairs compared. The 6 pairs that fit under a length limit share almost no subject (best similarity 0.06). Of 73 pairs at 0.30 or above, the nearest was time-symmetric-physics with transactional-interpretation-of-quantum-mechanics (741 words over): a general principle and one theory built on it, kept apart
+- Added the missing zero-word link from [[concepts/transactional-interpretation-of-quantum-mechanics]] to the other page
+- **Output**: none
+
 ## 2026-12-30 21:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/phenomenology-of-anticipation]]

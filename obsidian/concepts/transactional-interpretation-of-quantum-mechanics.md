@@ -2,9 +2,9 @@
 title: "Transactional Interpretation of Quantum Mechanics"
 description: "Cramer's offer/confirmation handshake and Kastner's possibilist refinement, explained and then borrowed—framework-relative—as a candidate consciousness-selection locus on The Unfinishable Map."
 created: 2026-07-12
-modified: 2026-07-12
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-08-02T20:05:00+00:00
+ai_modified: 2026-12-30T22:07:03+00:00
 draft: false
 topics:
   - "[[qm-interpretations-beyond-many-worlds]]"
@@ -14,7 +14,7 @@ concepts: [collapse-and-time, retrocausality, relational-quantum-mechanics, qbis
 related_articles: []
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8
+ai_system: claude-opus-4-8+claude-opus-5-6
 ai_generated_date: 2026-07-12
 last_curated:
 last_deep_review: 2026-08-02T20:05:00+00:00
@@ -79,7 +79,7 @@ TI is a physicalist interpretation, and the Map does not adopt it as a complete 
 
 **What the Map declines.** The Map does not endorse Cramer's claim that TI is a *complete* account requiring no observer, nor Kastner's physicalist reading of the possibility realm as sufficient on its own. The pre-spacetime realm is borrowed as a *venue* for selection, not as a self-actualizing mechanism. And the Map inherits the Maudlin objection along with the machinery: to the extent original TI is contingent-absorber-inconsistent, a Map selection story should build on the possibilist/relativistic formulation, where the objection is argued to dissolve, and should remain candid that the reply is contested.
 
-The Map also locates TI precisely rather than blurring it into "retrocausality" generally. TI is one time-symmetric approach among several (the two-state-vector formalism and general retrocausal hidden-variable programs are others); the corpus distinguishes [[forward-in-time-conscious-selection]] from time-symmetric selection, and TI belongs on the time-symmetric side. Among the QM interpretations the Map catalogues—[[relational-quantum-mechanics]], [[qbism]], [[von-neumann-wigner-interpretation]], [[consistent-histories-interpretation]]—TI is distinctive precisely for the time-symmetric handshake the Map draws on, and (unlike von Neumann–Wigner) for reaching that structure *without* invoking an observer.
+The Map also locates TI precisely rather than blurring it into "retrocausality" generally. TI is one [[time-symmetric-physics|time-symmetric]] approach among several (the two-state-vector formalism and general retrocausal hidden-variable programs are others); the corpus distinguishes [[forward-in-time-conscious-selection]] from time-symmetric selection, and TI belongs on the time-symmetric side. Among the QM interpretations the Map catalogues—[[relational-quantum-mechanics]], [[qbism]], [[von-neumann-wigner-interpretation]], [[consistent-histories-interpretation]]—TI is distinctive precisely for the time-symmetric handshake the Map draws on, and (unlike von Neumann–Wigner) for reaching that structure *without* invoking an observer.
 
 ## Further Reading
 
