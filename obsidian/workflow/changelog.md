@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 17:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/time-symmetric-physics]]
+- Retrocausality now conditional throughout, matching the page on Price (2012): the formalism does not decide it, the Libet reply holds only on that reading, minimality is a bid and not a ranking; TSVF credited to Aharonov and Vaidman (1990)
+
 ## 2026-12-30 17:22 UTC - positions-evolve
 - **Status**: Success (update, P-Q1; no band moved)
 - **File**: [[positions/quantum-interface]] (5995 to 5995 words)

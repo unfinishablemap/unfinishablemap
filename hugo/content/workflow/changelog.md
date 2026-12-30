@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 17:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [time-symmetric-physics](/concepts/time-symmetric-physics/)
+- Retrocausality now conditional throughout, matching the page on Price (2012): the formalism does not decide it, the Libet reply holds only on that reading, minimality is a bid and not a ranking; TSVF credited to Aharonov and Vaidman (1990)
+
 ## 2026-12-30 17:22 UTC - positions-evolve
 - **Status**: Success (update, [P-Q1](/positions/quantum-interface/#p-q1); no band moved)
 - **File**: [quantum-interface](/positions/quantum-interface/) (5995 to 5995 words)

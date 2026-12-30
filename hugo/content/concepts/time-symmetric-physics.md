@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-12-28 20:52:08+00:00
+ai_modified: 2026-12-30 17:51:47+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -15,7 +15,7 @@ concepts:
 - '[[weak-measurement-and-post-selection]]'
 - '[[post-decoherence-selection]]'
 created: 2026-02-01
-date: &id001 2026-02-02
+date: &id001 2026-12-30
 description: Fundamental physics equations work equally well forward and backward
   in time. This symmetry grounds retrocausal interpretations of quantum mechanics
   relevant to consciousness.
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-11 08:23:30+00:00
-lastmod: 2026-12-28 20:52:08+00:00
+lastmod: 2026-12-30 17:51:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -104,14 +104,14 @@ Ruth Kastner's possibilist transactional interpretation (2012) refines this: off
 
 ### Two-State Vector Formalism
 
-Aharonov, Bergmann, and Lebowitz (1964) developed the Two-State Vector Formalism (TSVF). Complete physical description of a quantum system requires both:
+The Two-State Vector Formalism (TSVF) was formulated by Aharonov and Vaidman (1990), building on Aharonov, Bergmann, and Lebowitz (1964). On it, complete physical description of a quantum system requires both:
 
 - A forward-evolving state vector (from initial preparation)
 - A backward-evolving state vector (from final post-selection)
 
 Neither vector alone provides complete information. [Weak measurements](/concepts/weak-measurement-and-post-selection/)—gentle probes that don't fully collapse the system—can reveal "weak values" inaccessible to standard measurement. These weak values can lie outside the eigenvalue spectrum, suggesting that the backward-evolving vector contributes genuine physical content.
 
-TSVF makes [retrocausality](/concepts/retrocausality/) mathematically explicit rather than interpretively optional. The formalism works; whether to take its retrocausal implications seriously is a philosophical choice.
+TSVF writes a backward-evolving state into the mathematics. The formalism works; whether to read that state as [retrocausal](/concepts/retrocausality/) influence is a philosophical choice.
 
 ### Price's Argument
 
@@ -127,7 +127,7 @@ Price's argument therefore yields a conditional rather than a verdict. If the on
 
 [Benjamin Libet's experiments](/concepts/libet-experiments/) (1983) showed that neural "readiness potentials" precede conscious awareness of deciding by hundreds of milliseconds. If causation runs only forward, consciousness appears to arrive too late to cause the brain activity it supposedly controls.
 
-Time-symmetric physics dissolves this objection. If future boundary conditions constrain past states, consciousness needn't temporally precede neural activity to causally influence it. The selection of which outcome becomes actual can operate atemporally—determining which correlations hold across the entire temporal sequence, including the "preparatory" neural activity.
+On a retrocausal reading, time-symmetric physics would dissolve this objection. If future boundary conditions constrain past states, consciousness needn't temporally precede neural activity to causally influence it. The selection of which outcome becomes actual can operate atemporally—determining which correlations hold across the entire temporal sequence, including the "preparatory" neural activity.
 
 This time-symmetric route is not the only available response. The Map also develops a [forward-in-time conscious selection](/topics/forward-in-time-conscious-selection/) family of mechanisms that addresses the Libet timing problem without retrocausality—relocating the conscious role to post-decoherence selection. Decoherence fixes the preferred basis and suppresses interference, but what it hands over is an improper mixture rather than a menu of already-localized actualities waiting for one to be picked out; reading it as such a menu, with consciousness choosing one pre-existing outcome from it, is a category error. What selection names on that route is the transition *from* that mixture *to* a single actual outcome, effected forward in time rather than through a future boundary condition. The forward and time-symmetric routes are genuine alternatives within the Map's interactionist commitments rather than rivals: each carries different mechanistic costs (see [mechanism-costs-cartography](/project/mechanism-costs-cartography/) and [the post-decoherence selection programme](/apex/post-decoherence-selection-programme/)). The [forward-in-time vs time-symmetric selection comparison](/topics/forward-in-time-vs-time-symmetric-selection/) gathers that cost accounting at full resolution, reading off what each route owes metaphysically, physically, and empirically without adjudicating between them.
 
@@ -171,13 +171,13 @@ Time-symmetric physics connects to the Map's [tenets](/tenets/) in several ways:
 
 **[Dualism](/tenets/#dualism)**: If consciousness participates in atemporal selection—determining which transactions complete—it operates at a level physics alone doesn't describe. This positions consciousness as constitutive of physical outcomes, not reducible to them.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Time-symmetric selection is maximally minimal. Consciousness doesn't inject energy, override laws, or cause events at moments. It satisfies constraints physics leaves underdetermined. The interaction point is precisely where physics provides indeterminacy: measurement, collapse, transaction completion.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Time-symmetric selection is a bid for minimality, though the [cost comparison](/topics/forward-in-time-vs-time-symmetric-selection/) has no scale on which to rank it against the forward route. Consciousness doesn't inject energy, override laws, or cause events at moments. It satisfies constraints physics leaves underdetermined. The interaction point is precisely where physics provides indeterminacy: measurement, collapse, transaction completion.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Time-symmetric physics makes bidirectional causation natural rather than mysterious. If fundamental laws are symmetric, backward-pointing influence has the same physical status as forward-pointing. Consciousness affecting what becomes actual—including past neural preparation—follows from physics's own structure.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Time-symmetric physics makes bidirectional causation natural rather than mysterious. If fundamental laws are symmetric, backward-pointing influence has the same physical status as forward-pointing. On a retrocausal reading of those laws, consciousness affecting what becomes actual, including past neural preparation, would fit physics's own structure. The tenet does not require that reading, and the Map's modified growing block relies on collapse realism instead.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Time-symmetric interpretations typically involve real collapse (transaction completion actualises one possibility). This contrasts with many-worlds, where no selection occurs—all outcomes exist in branching worlds. The Map's rejection of many-worlds aligns with interpretations that preserve genuine selection.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: Time-symmetry seems exotic from our forward-looking perspective. But the "simplicity" of forward-only causation may reflect cognitive limitation, not physical reality. Fundamental physics provides no privileged temporal direction; adding one requires justification that physics doesn't supply.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: Time-symmetry seems exotic from our forward-looking perspective. But the "simplicity" of forward-only causation may reflect cognitive limitation, not physical reality. The dynamical laws provide no privileged temporal direction, though collapse realism supplies one at measurement. Simplicity alone settles neither reading.
 
 ## Further Reading
 
@@ -201,6 +201,7 @@ Time-symmetric physics connects to the Map's [tenets](/tenets/) in several ways:
 ## References
 
 1. Aharonov, Y., Bergmann, P. G., & Lebowitz, J. L. (1964). Time symmetry in the quantum process of measurement. *Physical Review*, 134(6B), B1410.
+1. Aharonov, Y., & Vaidman, L. (1990). Properties of a quantum system during the time interval between two measurements. *Physical Review A*, 41(1), 11-20.
 1. Cramer, J. G. (1986). The transactional interpretation of quantum mechanics. *Reviews of Modern Physics*, 58(3), 647.
 1. Kastner, R. E. (2012). *The Transactional Interpretation of Quantum Mechanics: The Reality of Possibility*. Cambridge University Press.
 1. Price, H. (1996). *Time's Arrow and Archimedes' Point*. Oxford University Press.
