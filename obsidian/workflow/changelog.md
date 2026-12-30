@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 13:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[voids/question-formation-void]]
+- Question-formation void: hindsight caveat on the oh-that-is-what-I-meant report, Kuhn (1983) on learning an older vocabulary, and the map metaphor added to the listed blind spots
+
 ## 2026-12-30 13:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[voids/metaphor-void]]

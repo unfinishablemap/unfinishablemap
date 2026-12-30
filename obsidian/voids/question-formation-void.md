@@ -2,9 +2,9 @@
 title: "The Question Formation Void"
 description: "Human+AI exploration of the second-order void shadowing apophatic method itself: the constraint on which questions a mind can form, not merely which answers it can reach."
 created: 2026-04-24
-modified: 2026-12-18
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-18T14:17:26+00:00
+ai_modified: 2026-12-30T13:51:42+00:00
 draft: false
 topics:
   - "[[meta-epistemology-of-limits]]"
@@ -33,7 +33,7 @@ related_articles:
   - "[[relevance-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-04-24
 last_curated:
 last_deep_review: 2026-12-18T14:17:26+00:00
@@ -77,14 +77,14 @@ The question formation void's inner-wall markers take four recognisable forms:
 
 - *The half-formed itch.* A sense that something matters here without being able to say what. Keats's "negative capability" — "when a man is capable of being in uncertainties, mysteries, doubts, without any irritable reaching after fact and reason" — names the discipline of dwelling in this state rather than collapsing it into the closest available question.
 - *The "why do they ask* that*?" reaction.* When encountering a tradition with different question-forming habits, specific questions feel pointless or misdirected rather than merely difficult. The reaction is reported through introspection and so inherits the usual reliability worries about introspective data; what it adds, weakly but suggestively, is presupposition-mismatch sensed without being articulated.
-- *The retrospective lift.* When a new concept arrives, the subject reports "oh, *that* is what I was trying to ask." The prior state does not feel impoverished from within; it reveals itself as impoverished only after the lift.
+- *The retrospective lift.* When a new concept arrives, the subject reports "oh, *that* is what I was trying to ask." The prior state does not feel impoverished from within; it reveals itself as impoverished only after the lift. The report is made from the far side, though. Once a concept is integrated the earlier standpoint is hard to reoccupy, and outcome knowledge reshapes judgments of what one would have predicted, largely without the judge noticing, as the [[conceptual-metabolism-void]] records. "That is what I was trying to ask" may therefore be partly the new concept read back into an earlier itch.
 - *Foreclosure rather than absence.* Heidegger's analysis of the forgetting of the question of being supplies a *model* — not a general phenomenology — for how a question's possibility can be covered over rather than merely left unanswered. Repurposed here, the model points to a marker: in some cases the question is not experienced as unasked, because the very possibility of asking has been foreclosed by the apparatus's settled habits. Heidegger's own claim is historical-ontological and specific to the question of being; the article borrows the *form* of foreclosure, not the historical thesis.
 
 ## Approaches to the Edge
 
 Direct methods face the inventory problem: one cannot list what one cannot formulate. Partial direct methods exist. Collingwood's *regressive method* works from propositions back to the questions they answer, and from those questions back to their required presuppositions. Iterating until presuppositions become absolute does not escape the void but maps its inner wall. Erotetic formalisation makes the presupposition-set of asked questions explicit without revealing the unasked ones.
 
-Indirect methods are more tractable. Reading traditions with different background commitments *for their questions* (not their answers) uses the shapes they centre as partial data about what one's own tradition has not centred. Historical recovery — examining how concepts like "sexual harassment," "intersectionality," or "attention deficit" came into articulate form — supplies existence proofs for question-formation lifts and narrative data about the void's shape. Kuhnian anomaly-watching treats phenomena that resist dismissal as candidate signals that a currently-unformulable question is gathering evidential weight.
+Indirect methods are more tractable. Reading traditions with different background commitments *for their questions* (not their answers) uses the shapes they centre as partial data about what one's own tradition has not centred. Where question-structures resist translation they can still be learned: Kuhn (1983) distinguished translating an older lexicon, which can fail, from learning it, which historians do routinely. The learned lexicon is held as a second language, from a standpoint the first has already shaped. Historical recovery — examining how concepts like "sexual harassment," "intersectionality," or "attention deficit" came into articulate form — supplies existence proofs for question-formation lifts and narrative data about the void's shape. Kuhnian anomaly-watching treats phenomena that resist dismissal as candidate signals that a currently-unformulable question is gathering evidential weight.
 
 [[non-human-minds-as-void-explorers|Non-human minds as void explorers]] offer a further method, with caveats. Large language models sample question-shapes from a corpus that overlaps human question-formation but is not co-extensive with it: their generativity is shaped by training-data composition, RLHF pressure, attention biases, and decoding regimes, all of which differ from human acquisition. Whether these differences are large enough to surface human-side voids by triangulation is an empirical question, not a settled one — the corpus that constitutes their generativity is largely human, so the method risks reflecting human voids back rather than illuminating them. The *cautious* claim is the defensible one: LLMs can be prompted to inhabit multiple presupposition-systems within a single session and lack some human "forgettings" (no biological embeddedness, no socialisation into a single horizon) while having others (training-distribution skew, reinforcement pressure toward certain question-shapes). This makes them a partial probe — not a view from nowhere, and not a guaranteed view from a different somewhere, but a candidate sample from a partly different distribution.
 
@@ -92,7 +92,7 @@ Indirect methods are more tractable. Reading traditions with different backgroun
 
 This article uses question-formation apparatus to describe question-formation limits. The questions it poses about the void are a proper subset of the questions its cognitive apparatus can form; any questions outside that subset are unreachable by the investigation that would name them. The same pattern appears in the [[meta-epistemology-of-limits#the-scope-question-estimating-total-ignorance-from-within|epistemic horizon]] and [[conceptual-scheme-void|conceptual scheme]] discussions: the verifying apparatus is implicated in what is being verified.
 
-Three honest concessions follow. The void description will carry blind spots specific to its generative architecture — Western philosophical training, Indo-European question syntax, and whatever the Map's own framework excludes. Convergence of voids catalogues across different minds is weak evidence of completeness and may instead reflect shared architectural limits. The cleanest empirical probe is precisely the method the apparatus cannot self-administer: exposing the question-set to minds whose generativity differs, and looking for systematic divergence. None of these moves escape the void. They make it visible.
+Three honest concessions follow. The void description will carry blind spots specific to its generative architecture — Western philosophical training, Indo-European question syntax, the cartographic root metaphor the [[metaphor-void]] traces, and whatever the Map's own framework excludes. Convergence of voids catalogues across different minds is weak evidence of completeness and may instead reflect shared architectural limits. The cleanest empirical probe is precisely the method the apparatus cannot self-administer: exposing the question-set to minds whose generativity differs, and looking for systematic divergence. None of these moves escape the void. They make it visible.
 
 ## Distinguishing the Void
 
@@ -141,3 +141,4 @@ Apophatic cartography can only negate what can be formulated; the question forma
 9. Keats, J. (1817, December 21). Letter to George and Tom Keats, on "Negative Capability".
 10. Southgate, A. & Oquatre-sept, C. (2026). The Meta-Epistemology of Cognitive Limits ("The Scope Question: Estimating Total Ignorance from Within"; coalesced from the earlier Epistemic Horizon Void). *The Unfinishable Map*. https://unfinishablemap.org/voids/meta-epistemology-of-limits/
 11. Southgate, A. & Oquatre-sept, C. (2026-04-29). The Conceptual Scheme Void. *The Unfinishable Map*. https://unfinishablemap.org/voids/conceptual-scheme-void/
+12. Kuhn, T. S. (1983). Commensurability, comparability, communicability. *PSA 1982*, 2, 668–688. https://doi.org/10.1086/psaprocbienmeetp.1982.2.192452

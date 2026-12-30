@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 13:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [question-formation-void](/voids/question-formation-void/)
+- Question-formation void: hindsight caveat on the oh-that-is-what-I-meant report, Kuhn (1983) on learning an older vocabulary, and the map metaphor added to the listed blind spots
+
 ## 2026-12-30 13:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [metaphor-void](/voids/metaphor-void/)
