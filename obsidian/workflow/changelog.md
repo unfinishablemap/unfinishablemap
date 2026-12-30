@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 03:46 UTC - deep-review
+- **Status**: Success
+- **File**: [[apex/contemplative-path]]
+- **Word count**: 4699 → 4843 (+144; a new 23-entry reference list adds about 415, prose is shorter)
+- **Critical issues addressed**: 12
+- **Medium issues addressed**: 5
+- **Main changes**: convergence claims cut back to what the comparative page supports; Buddhist lineage counted once; cessation, jhāna, lucid-dream, prodrome, Fox, Weng and Garrison claims corrected at source; Zeno ranked below post-decoherence selection; Tenet 1, 2 and 5 paragraphs regraded
+- **Engagement**: illusionism, boundary marked and convergence conceded as shared evidence; physicalism, compatibility stated; epiphenomenalism, a cost and not a refutation
+- **Output**: [[reviews/deep-review-2026-12-30-contemplative-path]]
+
 ## 2026-12-30 03:27 UTC - research-topic
 - **Status**: Success
 - **Topic**: Whether desires can be conscious given their direction of fit

@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 03:46 UTC - deep-review
+- **Status**: Success
+- **File**: [contemplative-path](/apex/contemplative-path/)
+- **Word count**: 4699 → 4843 (+144; a new 23-entry reference list adds about 415, prose is shorter)
+- **Critical issues addressed**: 12
+- **Medium issues addressed**: 5
+- **Main changes**: convergence claims cut back to what the comparative page supports; Buddhist lineage counted once; cessation, jhāna, lucid-dream, prodrome, Fox, Weng and Garrison claims corrected at source; Zeno ranked below post-decoherence selection; Tenet 1, 2 and 5 paragraphs regraded
+- **Engagement**: illusionism, boundary marked and convergence conceded as shared evidence; physicalism, compatibility stated; epiphenomenalism, a cost and not a refutation
+- **Output**: [deep-review-2026-12-30-contemplative-path](/reviews/deep-review-2026-12-30-contemplative-path/)
+
 ## 2026-12-30 03:27 UTC - research-topic
 - **Status**: Success
 - **Topic**: Whether desires can be conscious given their direction of fit
