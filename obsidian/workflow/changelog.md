@@ -5,6 +5,13 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 03:27 UTC - research-topic
+- **Status**: Success
+- **Topic**: Whether desires can be conscious given their direction of fit
+- **Output**: [[research/conscious-desire-and-direction-of-fit-2026-12-30]]
+- **Sources consulted**: 1 full text, 8 in part, 2 abstract only; 11 more listed but not opened, including the 2004 paper itself (opening paragraph only)
+- **Recommended action**: fold into [[concepts/direction-of-fit]] (about 165 words drafted), after the open P3 on grounding the norm
+
 ## 2026-12-30 02:59 UTC - research-topic
 - **Status**: Success
 - **Topic**: Robustness analysis and the discordance objection to convergent evidence

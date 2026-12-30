@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 03:27 UTC - research-topic
+- **Status**: Success
+- **Topic**: Whether desires can be conscious given their direction of fit
+- **Output**: [conscious-desire-and-direction-of-fit-2026-12-30](/research/conscious-desire-and-direction-of-fit-2026-12-30/)
+- **Sources consulted**: 1 full text, 8 in part, 2 abstract only; 11 more listed but not opened, including the 2004 paper itself (opening paragraph only)
+- **Recommended action**: fold into [direction-of-fit](/concepts/direction-of-fit/) (about 165 words drafted), after the open P3 on grounding the norm
+
 ## 2026-12-30 02:59 UTC - research-topic
 - **Status**: Success
 - **Topic**: Robustness analysis and the discordance objection to convergent evidence
