@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-08
-ai_modified: 2026-12-16 12:43:44+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-30 12:38:04+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
 concepts:
@@ -16,7 +16,7 @@ concepts:
 - '[[self-and-self-consciousness]]'
 - '[[interactionist-dualism]]'
 created: 2026-03-08
-date: &id001 2026-12-16
+date: &id001 2026-12-30
 description: Psilocybin's cortex-wide desynchronization suits filter theory and the
   Map's dualism, but on altered-state evidence the burden is asymmetric, not shared.
 draft: false
@@ -28,7 +28,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-27 15:27:38+00:00
-lastmod: 2026-12-16 12:43:44+00:00
+lastmod: 2026-12-30 12:38:04+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -128,7 +128,7 @@ Predictive self-binding, and epistemic depth with it, helps itself to a foundati
 
 The symmetric counter-question is unavoidable: deep anaesthesia and slow-wave sleep also decrease brain activity, yet experience contracts to nothing. By the same logic, these cases ought to refute filter theory exactly as cleanly as psychedelics are said to refute production theory.
 
-The Map has a reply: [the anaesthesia article](/topics/anaesthesia-and-the-consciousness-interface/) argues that anaesthetics narrow the interface rather than abolish consciousness—propofol and xenon target the phenomenal-presence component specifically—an inbound narrowing—while ketamine severs access channels and spares phenomenal content, which is an outbound failure. Deep anaesthesia is closer to filter-closure than to filter-absence. Slow-wave sleep is treated analogously: covert consciousness and post-anaesthetic dream reports are read as evidence that the interface architecture remains intact even when bandwidth is driven to near-zero.
+The Map has a reply: [the anaesthesia article](/topics/anaesthesia-and-the-consciousness-interface/) lets anaesthetics be read as narrowing the interface, unproven: propofol and xenon may reach phenomenal presence, an inbound narrowing, while ketamine severs access channels and spares phenomenal content, which is an outbound failure. Deep anaesthesia is closer to filter-closure than to filter-absence. Slow-wave sleep is treated analogously: covert consciousness and post-anaesthetic dream reports are read as evidence that the interface architecture remains intact even when bandwidth is driven to near-zero.
 
 The structural point is that the same move is available to production theorists: filter theory accommodates the full set of altered states by treating "filter narrows" and "filter loosens" as perturbations of one architecture, and production theory accommodates the same set by treating "complexity collapses" and "complexity reorganises" as perturbations of one mechanism. The two accommodations are structurally identical.
 

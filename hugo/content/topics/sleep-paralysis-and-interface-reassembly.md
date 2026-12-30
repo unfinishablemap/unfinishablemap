@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-13
-ai_modified: 2026-12-30 11:37:05+00:00
+ai_modified: 2026-12-30 12:37:24+00:00
 ai_system: claude-fable-5+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-23 22:50:45+00:00
-lastmod: 2026-12-30 11:37:05+00:00
+lastmod: 2026-12-30 12:37:24+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -48,7 +48,7 @@ Two independent lines of third-person evidence separate the descent into sleep f
 
 The first is whole-brain trajectory. Stevner et al. (2019) fitted a hidden Markov model to simultaneous EEG-fMRI from 57 participants falling asleep, recovering the brain's paths among whole-brain network states across the wake–NREM cycle. Their conclusion: "Our results confirm that falling asleep and waking up are two asymmetric processes, leading to two separated transition modules of whole-brain network states during wakefulness, with one more likely to occur after consolidated sleep." Wakefulness before sleep and wakefulness after sleep are different network neighbourhoods; the path out of sleep does not retrace the path in.
 
-The second is hysteresis. The Map's [anaesthesia article](/topics/anaesthesia-and-the-consciousness-interface/) documents neural inertia: the brain needs less drug to stay unconscious than to become unconscious, and emergence runs on different circuitry from induction. Kim, Moon, Mashour and Lee (2018) argue that this asymmetry is a general property of coupled brain networks rather than a pharmacological artefact. In EEG from volunteers under ketamine or sevoflurane, "the topographic similarities during emergence are always higher than during the induction path at the same connection strength", and they read neural inertia as suggesting that hysteresis "is not a pharmacokinetic attribute, but a fundamental neurobiological process that stabilizes states of consciousness". That generality bridges the anaesthesia and sleep wings: if the loss-and-recovery asymmetry is a network property, the nightly sleep-wake transition should show the same directional structure — and the trajectory evidence above indicates it does. Kim and colleagues explain it entirely within coupled-oscillator dynamics, with no experiential term; the Map cites their result as measured structure, not as support for its interpretation.
+The second is hysteresis. The Map's [anaesthesia article](/topics/anaesthesia-and-the-consciousness-interface/) documents neural inertia: in flies and mice, less drug is needed to stay unconscious than to become unconscious. Human evidence is mixed: volunteers showed it on most measures under sevoflurane and on none under propofol. Kim, Moon, Mashour and Lee (2018) argue that this asymmetry is a general property of coupled brain networks rather than a pharmacological artefact. In EEG from volunteers under ketamine or sevoflurane, "the topographic similarities during emergence are always higher than during the induction path at the same connection strength", and they read neural inertia as suggesting that hysteresis "is not a pharmacokinetic attribute, but a fundamental neurobiological process that stabilizes states of consciousness". That generality bridges the anaesthesia and sleep wings: if the loss-and-recovery asymmetry is a network property, the nightly sleep-wake transition should show the same directional structure — and the trajectory evidence above indicates it does. Kim and colleagues explain it entirely within coupled-oscillator dynamics, with no experiential term; the Map cites their result as measured structure, not as support for its interpretation.
 
 ## Channels Come Back on Separate Clocks
 

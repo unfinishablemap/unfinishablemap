@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 12:38 UTC - refine-draft
+- **Status**: Success
+- **Articles** (8): [[apex/altered-states-as-interface-evidence]], [[concepts/active-reboot]], [[concepts/filter-theory]], [[apex/pharmacological-dissociation-as-evidence]], [[topics/consciousness-and-cognitive-distinctiveness]], [[topics/sleep-paralysis-and-interface-reassembly]], [[topics/memory-channel-interface-evidence]], [[topics/psychedelics-and-the-filter-model]]
+- Anaesthesia claims brought into line with the page corrected earlier today: hysteresis scoped to flies and mice with mixed human evidence, xenon silence scoped to six volunteers, unsourced time-fragmenting and midazolam claims removed, active reboot credited to the paper summary
+
 ## 2026-12-30 12:28 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/anaesthesia-and-the-consciousness-interface]]

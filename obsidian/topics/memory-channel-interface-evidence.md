@@ -2,9 +2,9 @@
 title: "Memory-Channel Interface Evidence: Vulnerability Ordering and Recovery-Order Asymmetry"
 description: "Whether memory channels fail in a fixed order across anaesthesia, sleep, hemispherectomy, terminal lucidity, and dissociation — a Map conjecture extending Tulving's episodic-fragility claim — why recovery is not the mirror of degradation, and what both patterns argue about the mind-brain interface."
 created: 2026-05-19
-modified: 2026-06-16
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-11-03T16:22:33+00:00
+ai_modified: 2026-12-30T12:37:24+00:00
 last_deep_review: 2026-10-27T00:58:54+00:00
 draft: false
 topics:
@@ -44,7 +44,7 @@ related_articles:
   - "[[reconsolidation-as-selection-window]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-05-19
 last_curated:
 coalesced_from:
@@ -119,7 +119,7 @@ The filter reading derives the ordering more directly, though not for free. Chan
 
 Production accounts that explain degradation and recovery from one substrate-vulnerability profile leave the *direction* of travel no explanatory role; the cross-state data give it one, in three cases.
 
-**Anaesthesia: induction is not the reverse of emergence.** The asymmetry shows first in the *hysteresis* of state transition: Sepúlveda et al. (2019) characterise *neural inertia* as the resistance of circuits to changing state — inducing unconsciousness requires higher concentrations than restoring it, so the loss- and recovery-of-consciousness thresholds do not coincide, and the brain at a given concentration is in a *different* state depending on direction of travel. Channel order, by contrast, roughly mirrors induction's — autonoetic encoding is the first casualty and the last to stabilise — so here the asymmetry lies in thresholds and timing. Stone et al. (2025) found genetically identical mice under identical protocols emerging at times varying by at least two orders of magnitude — a stochastic neuronal-dynamics model fit where a deterministic pharmacokinetic one failed. Emergence is also *active* rather than passive drug washout: Hu et al. (2023), again in mice, traced it to ubiquitin-mediated degradation of the KCC2 cotransporter in one thalamic nucleus, a route that runs independently of which anaesthetic was given. Induction tracks drug concentration; emergence is separately mechanised and stochastically timed, its timing *not* fixed by macroscopic substrate state. Its *interpretation* is held at a live-hypothesis tier — equally compatible with classical noise and interface indeterminacy ([[stochastic-emergence-as-quantum-interface-evidence|stochastic-emergence article]]); the robust point is narrower: emergence is not the deterministic reverse of induction.
+**Anaesthesia: induction is not the reverse of emergence.** The asymmetry shows first in the *hysteresis* of state transition: Sepúlveda et al. (2019) characterise *neural inertia* as the resistance of circuits to changing state — in flies and mice (human evidence is [[anaesthesia-and-the-consciousness-interface|mixed]]), inducing unconsciousness requires higher concentrations than restoring it, so the loss- and recovery-of-consciousness thresholds do not coincide, and the brain at a given concentration is in a *different* state depending on direction of travel. Channel order, by contrast, roughly mirrors induction's — autonoetic encoding is the first casualty and the last to stabilise — so here the asymmetry lies in thresholds and timing. Stone et al. (2025) found genetically identical mice under identical protocols emerging at times varying by at least two orders of magnitude — a stochastic neuronal-dynamics model fit where a deterministic pharmacokinetic one failed. Emergence is also *active* rather than passive drug washout: Hu et al. (2023), again in mice, traced it to ubiquitin-mediated degradation of the KCC2 cotransporter in one thalamic nucleus, a route that runs independently of which anaesthetic was given. Induction tracks drug concentration; emergence is separately mechanised and stochastically timed, its timing *not* fixed by macroscopic substrate state. Its *interpretation* is held at a live-hypothesis tier — equally compatible with classical noise and interface indeterminacy ([[stochastic-emergence-as-quantum-interface-evidence|stochastic-emergence article]]); the robust point is narrower: emergence is not the deterministic reverse of induction.
 
 **Terminal lucidity: recovery under continuing degradation.** The most striking case, because the *direction of substrate change* and the *direction of conscious change* point opposite ways. In deep-anaesthesia emergence the autonoetic channel returns *last*; in terminal lucidity autonoetic recollection is reported to return *first and most prominently*. If the reports have that sequence right — and the caveat above is the strongest reason to doubt it — two recoveries of the same channel proceed in opposite order, one on a rising substrate trajectory, the other on a *falling* one.
 

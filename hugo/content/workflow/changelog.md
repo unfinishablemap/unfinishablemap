@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 12:38 UTC - refine-draft
+- **Status**: Success
+- **Articles** (8): [altered-states-as-interface-evidence](/apex/altered-states-as-interface-evidence/), [active-reboot](/concepts/active-reboot/), [filter-theory](/concepts/filter-theory/), [pharmacological-dissociation-as-evidence](/apex/pharmacological-dissociation-as-evidence/), [consciousness-and-cognitive-distinctiveness](/topics/consciousness-and-cognitive-distinctiveness/), [sleep-paralysis-and-interface-reassembly](/topics/sleep-paralysis-and-interface-reassembly/), [memory-channel-interface-evidence](/topics/memory-channel-interface-evidence/), [psychedelics-and-the-filter-model](/topics/psychedelics-and-the-filter-model/)
+- Anaesthesia claims brought into line with the page corrected earlier today: hysteresis scoped to flies and mice with mixed human evidence, xenon silence scoped to six volunteers, unsourced time-fragmenting and midazolam claims removed, active reboot credited to the paper summary
+
 ## 2026-12-30 12:28 UTC - deep-review
 - **Status**: Success
 - **File**: [anaesthesia-and-the-consciousness-interface](/topics/anaesthesia-and-the-consciousness-interface/)

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-17 22:13:06+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-30 12:37:24+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[altered-states-of-consciousness]]'
@@ -30,7 +30,7 @@ concepts:
 - '[[baseline-cognition]]'
 - '[[disconnection-neuroscience]]'
 created: 2026-01-15
-date: &id001 2026-12-17
+date: &id001 2026-12-30
 description: Filter theory reads the brain as transmitting and constraining consciousness
   rather than producing it. Correlation doesn't prove production—but it doesn't refute
   it either.
@@ -38,7 +38,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-26 16:01:03+00:00
-lastmod: 2026-12-17 22:13:06+00:00
+lastmod: 2026-12-30 12:37:24+00:00
 modified: *id001
 related_articles:
 - '[[filter-vs-interface-distinction]]'
@@ -94,11 +94,11 @@ A metabolic caveat checks the "filter doing less work" inference at its weakest 
 
 ### The Anesthetic Divergence
 
-Different anaesthetics produce identical behavioural outputs—unresponsiveness, amnesia—while generating radically different conscious experiences. Montupil et al. (2023) distinguish at least three states under anaesthesia: connected consciousness, disconnected consciousness (vivid internal experience), and unconsciousness. Clinical effectiveness requires only disconnecting the patient from the environment, not extinguishing experience.
+Different anaesthetics produce identical behavioural outputs—unresponsiveness, amnesia—while generating radically different conscious experiences. Montupil et al. (2023) distinguish at least three states under anaesthesia: connected consciousness, disconnected consciousness (vivid internal experience), and unconsciousness. Some anaesthesiologists propose that disconnecting the patient suffices, without extinguishing experience.
 
 Sarasso et al. (2015) compared brain complexity under propofol, xenon, and ketamine. Propofol and xenon both abolished reported experience through mechanistically distinct neural signatures; ketamine preserved wakefulness-like complexity despite equivalent behavioural unresponsiveness, with subjects reporting long, vivid dreams. Three agents, three neural signatures, two radically different phenomenological outcomes: a pattern that refutes naive unified-switch physicalism but not sophisticated functionalism, which accommodates dissociability by positing consciousness realised in coupled subsystems. Filter theory attributes the same dissociable pattern to separable interface components; the [anesthesia void](/voids/anesthesia-void/) examines how the first-person gap underdetermines which decomposition is correct.
 
-Consciousness under anaesthesia does not switch off at a threshold; it narrows continuously as dosage increases—the profile of a progressively constricting filter, and equally of a generator whose output degrades by degrees rather than by switch. The [full pharmacological analysis](/topics/anaesthesia-and-the-consciousness-interface/) separates at least four interface components that can be disrupted independently—**phenomenal presence**, **behavioural access**, **temporal binding**, and **memory encoding**—each pairing with characteristic pharmacology: the propofol/xenon/ketamine divergence above maps onto the first two, volatile agents fragment temporal binding, and midazolam isolates memory encoding "almost surgically". That vocabulary is the filter framework's concept-level commitment about what the interface *is*: semi-independent channels pharmacology can engage selectively, not a single dimmer. Sensory information reaches sensory cortex during light sedation but is not perceived (Noreika et al. 2011)—the interface blocks transmission.
+Consciousness under anaesthesia does not switch off at a threshold; it narrows continuously as dosage increases—the profile of a progressively constricting filter, and equally of a generator whose output degrades by degrees rather than by switch. The [full pharmacological analysis](/topics/anaesthesia-and-the-consciousness-interface/) suggests three separable interface components—**phenomenal presence**, **behavioural access** and **memory encoding**—and conjectures a fourth, **temporal binding**. The propofol/xenon/ketamine divergence above maps onto the first two; at equal sedation midazolam and propofol impair memory and fentanyl does not. That vocabulary is the filter framework's concept-level commitment about what the interface *is*: semi-independent channels pharmacology can engage selectively, not a single dimmer. Sensory information reaches sensory cortex during light sedation but is not perceived (Noreika et al. 2011)—the interface blocks transmission.
 
 ### Hypnagogic Loosening
 

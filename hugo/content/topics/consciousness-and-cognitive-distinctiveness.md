@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-12
-ai_modified: 2026-12-28 18:28:53+00:00
+ai_modified: 2026-12-30 12:37:24+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -34,7 +34,7 @@ concepts:
 - '[[mental-imagery]]'
 - '[[philosophical-zombies]]'
 created: 2026-01-29
-date: &id001 2026-11-27
+date: &id001 2026-12-30
 description: The ape–human cognitive gap admits three rival readings. The Map defends
   phenomenal causation, concedes the comparative data cannot decide, and proposes
   a test.
@@ -42,7 +42,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-10 17:08:54+00:00
-lastmod: 2026-12-28 18:28:53+00:00
+lastmod: 2026-12-30 12:37:24+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -142,7 +142,7 @@ Where the disagreement sits is worth marking rather than blurring. The second an
 
 Because the comparative axis does not vary phenomenality, a discriminating observation has to come from a paradigm that does. Two shapes are specifiable in advance.
 
-**A dissociation test.** Hold the metarepresentational architecture fixed, vary phenomenal presence, and ask which of the two a metarepresentational operation follows. Anaesthesia supplies the lever: xenon extinguishes phenomenal experience while ketamine spares it and severs access channels instead, though both act on NMDA receptors ([anaesthesia and the consciousness interface](/topics/anaesthesia-and-the-consciousness-interface/)). Suppose a second-order operation—tracking an agent's belief about a belief, or registering that a rule has changed—survives phenomenality-preserving disconnection and fails in a state matched for architectural integrity with phenomenality extinguished. That would put the operation with experience rather than architecture; the common-cause reading predicts the reverse, that conditioned on the architectural measure the operation is indifferent to whether phenomenality was present.
+**A dissociation test.** Hold the metarepresentational architecture fixed, vary phenomenal presence, and ask which of the two a metarepresentational operation follows. Anaesthesia may supply the lever: in small groups xenon left no reported experience and ketamine vivid reports, though both act on NMDA receptors ([anaesthesia and the consciousness interface](/topics/anaesthesia-and-the-consciousness-interface/)). Silence on waking does not prove extinction. Suppose a second-order operation—tracking an agent's belief about a belief, or registering that a rule has changed—survives phenomenality-preserving disconnection and fails in a state matched for architectural integrity with phenomenality extinguished. That would put the operation with experience rather than architecture; the common-cause reading predicts the reverse, that conditioned on the architectural measure the operation is indifferent to whether phenomenality was present.
 
 **A residual-selection test.** The Map's proposed mechanism is specific enough to make a statistical prediction ([consciousness selecting neural patterns](/concepts/consciousness-selecting-neural-patterns/)). In a balanced competition between candidate neural patterns, which candidate crosses threshold should carry structure that the pre-decision physical state does not fix, and that structure should align with reported phenomenal salience. Common cause forbids exactly this: conditioned on the architecture, residual variation in the outcome should be noise-shaped with respect to phenomenal report.
 

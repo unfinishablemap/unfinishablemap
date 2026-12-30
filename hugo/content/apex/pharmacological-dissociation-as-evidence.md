@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-18
-ai_modified: 2026-12-29 11:03:22+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-30 12:37:24+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-12-29 11:03:22+00:00
 apex_sources:
 - topics/anaesthesia-and-the-consciousness-interface
@@ -29,7 +29,7 @@ concepts:
 - '[[mind-matter-interface]]'
 - '[[phenomenal-consciousness]]'
 created: 2026-05-18
-date: &id001 2026-12-29
+date: &id001 2026-12-30
 description: Three classes of pharmacological dissociation—same-target-opposite-outcome,
   different-target-convergent-outcome, same-behaviour-different-mechanism-different-phenomenology—jointly
   specify what the Map asks pharmacology to do, with anaesthesia as the worked exhibit
@@ -44,7 +44,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-06-24 10:55:00+00:00
-lastmod: 2026-12-29 11:03:22+00:00
+lastmod: 2026-12-30 12:37:24+00:00
 modified: *id001
 related_articles:
 - '[[apex]]'
@@ -95,7 +95,7 @@ The discipline matters because pharmacology is full of correlations that are not
 
 **The structure.** Two drugs act on the same primary receptor; their phenomenological outcomes diverge in direction (not just magnitude). The receptor-level commonality predicts shared phenomenology under any model that locates consciousness in the receptor's activity. Divergent phenomenology localises a component the receptor itself does not exhaust.
 
-**The anaesthetic exhibit: xenon-ketamine.** Both xenon and ketamine are NMDA receptor antagonists. Both render patients behaviourally unresponsive at anaesthetic doses. The reported outcomes diverge sharply: xenon leaves no reportable experience on waking—no dreams, no sense of time—while ketamine patients report vivid first-person content, with elaborate dream-like journeys and perceived encounters. Sarasso et al. (2015) measured the underlying neural patterns: propofol and xenon converge on slow-wave collapse; ketamine retains wakefulness-like complex activation despite matched unresponsiveness. A leading explanation of the divergence is xenon's additional action on two-pore potassium channels, a second site ketamine does not engage. Class C's lesson (below) applies here too: drugs can sever memory encoding while experience continues, so absence of report on waking does not settle absence of experience, and the xenon arm is partly an encoding question.
+**The anaesthetic exhibit: xenon-ketamine.** Both xenon and ketamine are NMDA receptor antagonists. Both render patients behaviourally unresponsive at anaesthetic doses. The reported outcomes diverge: in Sarasso et al. (2015), with six volunteers per drug, xenon left no reported experience, while ketamine left vivid first-person content (other studies do record dreams after xenon). They also measured the underlying neural patterns: propofol and xenon converge on slow-wave collapse; ketamine retains wakefulness-like complex activation despite matched unresponsiveness. A leading explanation of the divergence is xenon's additional action on two-pore potassium channels, a second site ketamine does not engage. Class C's lesson (below) applies here too: drugs can sever memory encoding while experience continues, so absence of report on waking does not settle absence of experience, and the xenon arm is partly an encoding question.
 
 **What the contrast establishes.** Reportable interior and behavioural responsiveness are pharmacologically separable, and primary-receptor classification does not predict phenomenology. That conclusion does not require the Map's interactionist version of structured components; sophisticated functionalism predicts the same modular dissociation. What the contrast forecloses is the simplest reading—identity of consciousness with receptor activity at the implicated site—leaving open what is decomposing: subsystems whose coupling constitutes consciousness, or channels connecting it to brain mechanisms of content and access.
 
@@ -105,7 +105,7 @@ The discipline matters because pharmacology is full of correlations that are not
 
 **The structure.** Two drugs act on mechanistically distinct molecular targets and produce the same phenomenological outcome. The mechanistic distinctness rules out a single-pathway explanation; the convergence localises a higher-level component that multiple pathways can reach.
 
-**The anaesthetic exhibit: propofol-xenon.** Propofol acts via GABA-A receptors; xenon via NMDA receptor antagonism plus two-pore potassium channels. Two receptor systems with no shared primary target. Both abolish reportable experience. Sarasso et al. (2015) showed neural patterns differ strikingly—propofol produces a low-amplitude, spatially local slow wave; xenon a high-amplitude, spatially global one—yet the reported outcome is the same. Silence on waking is not extinction: the anaesthesia article now records experiences, mostly disconnected and dream-like, in about 70% of interviews after propofol- or dexmedetomidine-induced unresponsiveness, albeit at near-threshold rather than surgical doses. What the convergence localises is therefore a component whose loss removes reportable experience, not demonstrably experience itself, and it is consistent with one such component, neural or interface, reachable by several molecular routes. The same study's headline result is the counter-datum: a single complexity measure (PCI) stayed high under ketamine and fell under propofol and xenon, tracking reportable experience across three agents and two primary receptor systems. That is what a unified neural correlate predicts, and it does not discriminate the interface reading from its rival.
+**The anaesthetic exhibit: propofol-xenon.** Propofol acts via GABA-A receptors; xenon via NMDA receptor antagonism plus two-pore potassium channels. Two receptor systems with no shared primary target. In the same small groups, neither left reported experience. Sarasso et al. (2015) showed neural patterns differ strikingly—propofol produces a low-amplitude, spatially local slow wave; xenon a high-amplitude, spatially global one—yet the reported outcome is the same. Silence on waking is not extinction: the anaesthesia article now records experiences, mostly disconnected and dream-like, in about 70% of interviews after propofol- or dexmedetomidine-induced unresponsiveness, albeit at near-threshold rather than surgical doses. What the convergence localises is therefore a component whose loss removes reportable experience, not demonstrably experience itself, and it is consistent with one such component, neural or interface, reachable by several molecular routes. The same study's headline result is the counter-datum: a single complexity measure (PCI) stayed high under ketamine and fell under propofol and xenon, tracking reportable experience across three agents and two primary receptor systems. That is what a unified neural correlate predicts, and it does not discriminate the interface reading from its rival.
 
 **The shared-emergence extension.** Hu et al. (2023) found, in mice, that ubiquitin-driven degradation of the KCC2 cotransporter in the ventral posteromedial thalamus is a common emergence mechanism across propofol, pentobarbital, isoflurane, and ketamine—on the authors' own grouping three GABA-A-acting agents and one NMDA antagonist, a two-class span rather than a four-target one. Their endpoints were behavioural: the righting reflex and a behavioural scale on which the anaesthetised animal sits at a "minimum responsive state". Because ketamine is among the four, and Class A holds that ketamine leaves a reportable interior intact, what KCC2 restores is responsiveness rather than phenomenal presence: different routes abolish responsiveness, and one shared mechanism restores it. That fits the lesson of Classes A and C, that responsiveness and experience come apart, and gives no warrant for reading the pathway as a phenomenal channel reopening—a gloss [active reboot](/concepts/active-reboot/) declines to treat as established.
 
@@ -119,7 +119,7 @@ That cross-route convergence is what the [epistemology of convergence arguments]
 
 **The structure.** Two drugs produce matched behavioural depth—comparable apparent sedation, unresponsiveness, or task impairment—but their underlying mechanisms differ and their first-person interiors diverge. The matched behaviour predicts matched phenomenology on any view that takes behaviour as a proxy for consciousness. Divergent phenomenology under matched behaviour exposes the proxy as inadequate and puts the weight on the underlying mechanism.
 
-**The anaesthetic exhibit: ketamine-midazolam at sub-anaesthetic doses.** Ketamine (NMDA antagonist) and midazolam (benzodiazepine, GABA-A positive modulator) at sub-anaesthetic doses can each leave patients responsive and capable of conversation and simple tasks. From that shared surface the phenomenological outcomes, drawn from the separate clinical literatures on each agent, diverge. Ketamine at this depth often preserves vivid experiential content with dissociative quality. Midazolam produces profound amnesia with minimal sedation, isolating memory encoding almost surgically: a patient may converse, follow instructions, and hold content in working memory across seconds—then form no lasting memory of the interval at all. Ketamine at sub-anaesthetic doses impairs episodic encoding too, so the split is one of degree and profile rather than a clean severance against a spared channel. Experiential content survives in both cases; what diverges most is the encoding channel, and the same behavioural surface conceals different configurations.
+**The anaesthetic exhibit: ketamine-midazolam at sub-anaesthetic doses.** Ketamine (NMDA antagonist) and midazolam (benzodiazepine, GABA-A positive modulator) at sub-anaesthetic doses can each leave patients responsive and capable of conversation and simple tasks. From that shared surface the phenomenological outcomes, drawn from the separate clinical literatures on each agent, diverge. Ketamine at this depth often preserves vivid experiential content with dissociative quality. Midazolam produces marked amnesia, though propofol does as much at equal sedation: a patient may converse, follow instructions, and hold content in working memory across seconds—then form no lasting memory of the interval at all. Ketamine at sub-anaesthetic doses impairs episodic encoding too, so the split is one of degree and profile rather than a clean severance against a spared channel. Experiential content survives in both cases; what diverges most is the encoding channel, and the same behavioural surface conceals different configurations.
 
 **What the contrast establishes.** Behavioural-level matching is not a reliable proxy for interface-level matching. Phenomenal presence (intact), access (intact), and memory encoding (severed) can hold at once, and the concurrent behavioural surface does not reveal which—delayed recall does, so what fails as a proxy is behaviour at the time rather than behaviour as such.
 
