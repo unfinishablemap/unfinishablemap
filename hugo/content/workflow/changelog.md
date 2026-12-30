@@ -4,11 +4,17 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
-date: '2026-12-29'
-lastmod: 2026-12-29 11:03:22+00:00
+date: '2026-12-30'
+lastmod: 2026-12-30 00:00:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-30 00:15 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: evidence and mechanism method wing (epistemology of mechanism, cross-mechanism convergence, grain mismatch as independent evidence, direction of fit, predictive self-binding), with the convergence argument for dualism as neighbour
+- **Result**: four recommendations (overlapping exhibits and drift on cross-mechanism convergence; a charge against Letheby that the 2021 book answers; the informational grain leg; an unargued verdict on the epistemology page); two uncovered subjects with fold hosts. Reports only; no article or todo edit
+- **Output**: [optimistic-2026-12-30-evidence-and-method-wing](/reviews/optimistic-2026-12-30-evidence-and-method-wing/)
 
 ## 2026-12-29 23:52 UTC - refine-draft
 - **Status**: Success
