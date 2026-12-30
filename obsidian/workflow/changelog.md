@@ -5,6 +5,10 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 14:36 UTC - harvest-research-subjects
+- **Status**: Success
+- 1 review scanned (sleep and anaesthesia wing), 0 subjects minted: it proposes no new article. Three aesthetics subjects stay held until the open aesthetics-and-consciousness task lands.
+
 ## 2026-12-30 14:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [[concepts/somatic-interface]], [[concepts/valence]]

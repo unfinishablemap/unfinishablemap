@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 14:36 UTC - harvest-research-subjects
+- **Status**: Success
+- 1 review scanned (sleep and anaesthesia wing), 0 subjects minted: it proposes no new article. Three aesthetics subjects stay held until the open aesthetics-and-consciousness task lands.
+
 ## 2026-12-30 14:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [somatic-interface](/concepts/somatic-interface/), [valence](/concepts/valence/)
