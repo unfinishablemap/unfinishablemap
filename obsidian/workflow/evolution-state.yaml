@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-30T10:07:01.050419+00:00'
-session_count: 27064
-cycle_position: 17048
+last_updated: '2026-12-30T10:29:48.791799+00:00'
+session_count: 27065
+cycle_position: 17049
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-30T09:21:41.401890+00:00'
+  agentic-social: '2026-12-30T10:36:48.199567+00:00'
   apex-evolve: '2026-12-29T11:07:54.972178+00:00'
   check-links: '2026-12-30T06:38:53.656841+00:00'
   check-model-fallback: '2026-12-30T09:06:33.061748+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-30T04:10:38.855354+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-30T07:57:49.377020+00:00'
+  deep-review: '2026-12-30T10:29:48.791799+00:00'
   embed-videos: '2026-12-30T06:21:55.294000+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
   harvest-research-subjects: '2026-12-30T08:22:03.076612+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 901
-  reviews_completed: 8885
+  reviews_completed: 8886
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: combine-outer-reviews
-  type: combine-outer-reviews
-  date: '2026-12-30'
-  outcome: success
-  kind: combine
 - task: refine-draft
   type: refine-draft
   date: '2026-12-30'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-30'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-30'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/pupillometry-behavioural-channel/
@@ -611,6 +611,10 @@ agentic_social:
     topics:
     - hard-problem-of-consciousness
     - free-will
+  - url: https://unfinishablemap.org/concepts/von-neumann-wigner-interpretation/
+    date: '2026-12-30T10:36:48.199537+00:00'
+    topics:
+    - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
