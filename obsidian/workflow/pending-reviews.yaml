@@ -221,9 +221,9 @@
   commissioned_at: '2026-12-30T04:09:45.348271+00:00'
   prompt_summary: 'Hostile-referee audit: phenomenology-of-returning-attention'
   target_filename: outer-review-2026-12-30-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-30T04:38:39.458693+00:00'
   failure_reason: null
   prompt_text: 'You are a hostile pre-publication referee for a leading philosophy
     of mind journal. Find the weaknesses that would justify rejecting, or requiring

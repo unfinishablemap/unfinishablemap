@@ -1,13 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-30 04:09:52+00:00
+ai_modified: 2026-12-30 04:46:27+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-30'
-lastmod: 2026-12-30 04:09:52+00:00
+lastmod: 2026-12-30 04:46:27+00:00
 related_articles: []
 title: Changelog
+---
+
+## 2026-12-30 04:46 UTC - collect-gemini-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon, High, Deep Research (subject: `topics/phenomenology-of-returning-attention`, reused from the ChatGPT leg)
+- **File**: [outer-review-2026-12-30-gemini-4-neon](/reviews/outer-review-2026-12-30-gemini-4-neon/)
+- **Findings**: ten weaknesses, 20 rows in the verdict table; most confirmed in whole or part and shared with ChatGPT. New here: open monitoring misdescribed, attention schema theory unnamed, and Zeno wording on a linked page. The expert groups of four behind the inverted-U claim, left unchecked in the ChatGPT pass, are confirmed
+- **Tasks generated**: 2 (P2: 2); 5 open entries extended
+- **Not done**: combine-outer-reviews (runs separately); no Telegram summary sent
+
 ---
 
 ## 2026-12-30 04:21 UTC - refine-draft
