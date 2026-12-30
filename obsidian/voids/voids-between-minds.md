@@ -2,9 +2,9 @@
 title: "The Voids Between Minds"
 description: "Three structural limits on access between consciousnesses—existence, encounter, and sharing—and how social epistemic mechanisms compound the divisions they cannot close."
 created: 2026-01-27
-modified: 2026-12-15
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-15T00:10:17+00:00
+ai_modified: 2026-12-30T21:26:41+00:00
 last_deep_review: 2026-12-12T12:21:03+00:00
 draft: false
 topics:
@@ -47,7 +47,7 @@ related_articles:
   - "[[conjunction-coalesce]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-04-18
 last_curated: null
 coalesced_from:
@@ -92,7 +92,7 @@ Philosophy has proposed several responses to the existence question, none fully 
 
 The [[consciousness-and-testimony|testimony problem]] deepens this predicament: testimony is our primary epistemic bridge across the void, yet testimony's authority presupposes that the speaker is conscious—precisely what the void puts in question.
 
-**Husserl's paradox.** Husserl grounds the other's otherness in "verifiable accessibility of what is not originally accessible." The other appears in experience as *another subject*—someone with their own inner life that I cannot enter. The very constitution of the other as other requires recognising what I cannot access. If I could directly access your experience, you would not be another subject; you would be an extension of me. The void is constitutive of intersubjectivity itself. Empathy (Husserl's *Einfühlung*) operates through this structure: we "feel into" the other, imagining their perspective while knowing we imagine rather than share it. Whether this constitutive inaccessibility makes consciousness fundamentally solitary or always-already intersubjective is the [[consciousness-and-intersubjectivity|priority question]] this article will not settle.
+**Husserl's paradox.** Husserl grounds the other's otherness in "verifiable accessibility of what is not originally accessible." The other appears in experience as *another subject*—someone with their own inner life that I cannot enter. The very constitution of the other as other requires recognising what I cannot access. If I could directly access your experience, you would not be another subject; you would be an extension of me. The void is constitutive of [[intersubjectivity|intersubjectivity itself]]. Empathy (Husserl's *Einfühlung*) operates through this structure: we "feel into" the other, imagining their perspective while knowing we imagine rather than share it. Whether this constitutive inaccessibility makes consciousness fundamentally solitary or always-already intersubjective is the [[consciousness-and-intersubjectivity|priority question]] this article will not settle.
 
 ## Encounter: The Second-Person Void
 

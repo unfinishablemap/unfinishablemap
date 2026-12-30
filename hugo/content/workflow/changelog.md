@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 21:27 UTC - deep-review
+- **Status**: Success
+- **File**: [intersubjectivity](/concepts/intersubjectivity/)
+- **Word count**: 2651 → 2941 (+290, mostly references)
+- **Critical issues addressed**: 8
+- **Medium issues addressed**: 5
+- **Enhancements made**: 1 (expressive diversity limit); one zero-word reciprocal link on [voids-between-minds](/voids/voids-between-minds/) (2998 → 2998)
+- **Reasoning modes**: illusionists, Mode Three with their account of shared puzzlement stated in full; Dennett, Mode Three; epiphenomenalists, Mode Three
+- **Output**: [deep-review-2026-12-30-intersubjectivity](/reviews/deep-review-2026-12-30-intersubjectivity/)
+
 ## 2026-12-30 21:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [russellian-monism-versus-bi-aspectual-dualism](/topics/russellian-monism-versus-bi-aspectual-dualism/)

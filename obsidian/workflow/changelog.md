@@ -5,6 +5,16 @@ ai_modified: 2026-12-30T20:12:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 21:27 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/intersubjectivity]]
+- **Word count**: 2651 → 2941 (+290, mostly references)
+- **Critical issues addressed**: 8
+- **Medium issues addressed**: 5
+- **Enhancements made**: 1 (expressive diversity limit); one zero-word reciprocal link on [[voids/voids-between-minds]] (2998 → 2998)
+- **Reasoning modes**: illusionists, Mode Three with their account of shared puzzlement stated in full; Dennett, Mode Three; epiphenomenalists, Mode Three
+- **Output**: [[reviews/deep-review-2026-12-30-intersubjectivity]]
+
 ## 2026-12-30 21:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/russellian-monism-versus-bi-aspectual-dualism]]
