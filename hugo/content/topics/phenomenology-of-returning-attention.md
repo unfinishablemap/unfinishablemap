@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-10
-ai_modified: 2026-12-30 08:36:56+00:00
+ai_modified: 2026-12-30 08:51:41+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-24 18:18:07+00:00
-lastmod: 2026-12-30 08:36:56+00:00
+lastmod: 2026-12-30 08:51:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -90,9 +90,9 @@ Meditation training is reported to transform all three phases. Practice-driven n
 
 **Softening the noticing**: Beginners often experience noticing with self-criticism — "I wandered again, I'm doing this wrong." Advanced practitioners describe noticing without judgement, a bare registering that attention has moved. By their account the emotional charge diminishes; whether recognition also becomes more accurate is a separate question. Such noticing parallels the development of [witness consciousness](/concepts/witness-consciousness/): a capacity to observe without evaluating.
 
-**Effortless returning**: Early in practice, returning attention requires muscular effort — a sense of hauling the mind back. Later, returning becomes gentler, more like releasing a grip than forcing a shift. The [FA-to-OM progression](/concepts/meditation-and-consciousness-modes/) mirrors this: initial effortful selection gives way to a lighter mode of re-engagement.
+**Effortless returning**: Early in practice, returning attention requires muscular effort — a sense of hauling the mind back. Later, returning becomes gentler, more like releasing a grip than forcing a shift. Lutz et al. (2008) say the skills of monitoring, disengaging and redirecting are "invoked less and less frequently" as focused attention advances. The [FA-to-OM progression](/concepts/meditation-and-consciousness-modes/) goes further: effortful selection of an object gives way to an awareness sustained without selecting one.
 
-These changes have neural correlates, though not a simple monotonic one. Brefczynski-Lewis et al. (2007) found an inverted-U pattern in sustained-attention regions: expert meditators averaging 19,000 hours of practice showed *more* activation than novices, while those averaging 44,000 hours showed *less*. The reduced activation at the highest levels of practice is consistent with the reported ease, but the intermediate rise shows that expertise does not map onto neural economy in a straight line.
+These changes have neural correlates, though not a simple monotonic one. Brefczynski-Lewis et al. (2007) found an inverted-U pattern in sustained-attention regions: expert meditators averaging 19,000 hours of practice showed *more* activation than novices, while those averaging 44,000 hours showed *less*. The reduced activation at the highest levels of practice is consistent with the reported ease, but the intermediate rise suggests that expertise does not map onto neural economy in a straight line. The comparison set four experts against four, during sustained concentration rather than returning as such, and the authors inferred lower effort from the brain responses.
 
 ## The Authorship Question
 

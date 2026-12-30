@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 08:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)
+- Brefczynski-Lewis: four against four, sustained concentration, effort inferred; open monitoring described as awareness without a selected object, with the closer Lutz et al. 2008 statement on focused attention. Task 6 of 7 in the 2026-12-30 synthesis plan
+
 ## 2026-12-30 08:37 UTC - refine-draft
 - **Status**: Success
 - **Output** (2): topics/phenomenology-of-returning-attention (3,703 words), concepts/meditation-and-consciousness-modes (3,498)
