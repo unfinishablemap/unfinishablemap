@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 07:07 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/diachronic-agency-and-personal-narrative]]
+- Calibration (anchoring audit 2026-12-30 and the open P3 of 2026-12-22): breakdown cases no longer said to favour dualism, authorship of the narrative left open by the phenomenology, parsimony settles nothing either way, depression sentence graded as a reading
+
 ## 2026-12-30 06:51 UTC - research-voids
 - **Status**: Success (skipped: voids is at its cap, 125 of 125, and the skill stops there)
 - **Output**: none

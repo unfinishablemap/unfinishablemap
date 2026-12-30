@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 07:07 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [diachronic-agency-and-personal-narrative](/topics/diachronic-agency-and-personal-narrative/)
+- Calibration (anchoring audit 2026-12-30 and the open P3 of 2026-12-22): breakdown cases no longer said to favour dualism, authorship of the narrative left open by the phenomenology, parsimony settles nothing either way, depression sentence graded as a reading
+
 ## 2026-12-30 06:51 UTC - research-voids
 - **Status**: Success (skipped: voids is at its cap, 125 of 125, and the skill stops there)
 - **Output**: none
