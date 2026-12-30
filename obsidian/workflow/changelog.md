@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 11:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (4): [[topics/sleep-paralysis-and-interface-reassembly]], [[topics/anaesthesia-and-the-consciousness-interface]], [[concepts/active-reboot]], [[apex/altered-states-as-interface-evidence]]
+- Mashour et al. (2021) restated on four pages from the full text: the executive test was among the first to recover, with a simple motor task, while working memory lagged; Balkin et al. (2002) added on ordinary waking
+
 ## 2026-12-30 11:26 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: sleep, anaesthesia and return-of-consciousness wing (10 pages)

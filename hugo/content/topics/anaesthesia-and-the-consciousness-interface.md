@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-12-28 03:37:00+00:00
+ai_modified: 2026-12-30 11:37:05+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
@@ -21,7 +21,7 @@ concepts:
 - '[[direction-of-fit]]'
 - '[[degrees-of-consciousness]]'
 created: 2026-02-23
-date: &id001 2026-11-15
+date: &id001 2026-12-30
 description: Anaesthetic agents disrupt separable components of consciousness — phenomenal
   presence, access, binding, memory. The architecture constrains theories of the mind-brain
   relation without discriminating between them.
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-27 12:44:00+00:00
-lastmod: 2026-12-28 03:37:00+00:00
+lastmod: 2026-12-30 11:37:05+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -103,7 +103,7 @@ The cases usually offered as discriminating come from the boundary between anaes
 
 ## Recovery: What Emergence Reveals
 
-Recovery is not induction in reverse. The brain requires lower drug concentrations to stay unconscious than to become unconscious, and executive function returns before simpler capacities. The asymmetry is empirically robust across human, primate, and rodent studies — it is the framing's interpretation of it as evidence about the interface, not the asymmetry itself, that remains a live hypothesis. Mashour (2024) makes it explicit: emergence is an active process running on different neural circuitry from induction, not its mirror image, and may therefore be more informative, revealing the "core elements" of consciousness as interface components come back online one by one. It is one member of a broader family of [direction-of-interface-change signatures](/topics/memory-channel-interface-evidence/) the Map reads as constraining substrate-symmetric production accounts.
+Recovery is not induction in reverse. The brain requires lower drug concentrations to stay unconscious than to become unconscious, and recovery has its own order (below). The asymmetry is reported across human, primate, and rodent studies — it is the framing's interpretation of it as evidence about the interface, not the asymmetry itself, that remains a live hypothesis. Mashour (2024) makes it explicit: emergence is an active process running on different neural circuitry from induction, not its mirror image, and may therefore be more informative, revealing the "core elements" of consciousness as interface components come back online one by one. It is one member of a broader family of [direction-of-interface-change signatures](/topics/memory-channel-interface-evidence/) the Map reads as constraining substrate-symmetric production accounts.
 
 ### Neural Inertia
 
@@ -113,7 +113,7 @@ Hysteresis need not puzzle production models: the bistable switch above explains
 
 ### The Active Reboot
 
-Mashour et al. (2021) tracked cognitive reconstitution across three hours of isoflurane anaesthesia in healthy volunteers: frontal-parietal dynamics returned to baseline just prior to recovery of consciousness, and executive function returned first, before reaction time and simpler sensorimotor tasks, inverting the expected order if consciousness were building from simple to complex. Redinbaugh et al. (2020) bear on the substrate: deep cortical layers and central-lateral thalamus are the most sensitive to changes in consciousness level, and stimulating that thalamocortical loop reinstates wake-like dynamics — so the channel emergence reopens is anatomically specific, not a diffuse generator. Lewis et al.'s transient pre-emergence cortical state (below) is the closer evidence that the recovery transition is comparatively discrete rather than a smooth power-up. Early prefrontal re-engagement fits global neuronal workspace theory, but the Map reframes it: dynamics normalising *just prior to* connected consciousness suggests the neural side prepares a channel that consciousness then re-enters, consistent with [attention's role as interface](/concepts/attention-as-interface/). On the interface reading the workspace must be inhabited, not merely activated.
+Mashour et al. (2021) tracked cognitive reconstitution across three hours of isoflurane anaesthesia in healthy volunteers: frontal-parietal dynamics returned to baseline just prior to recovery of consciousness, and a test of executive function, expected last, was among the first to recover; a simple motor task was also early, working memory late. Redinbaugh et al. (2020) bear on the substrate: deep cortical layers and central-lateral thalamus are the most sensitive to changes in consciousness level, and stimulating that thalamocortical loop reinstates wake-like dynamics — so the channel emergence reopens is anatomically specific, not a diffuse generator. Lewis et al.'s transient pre-emergence cortical state (below) is the closer evidence that the recovery transition is comparatively discrete rather than a smooth power-up. Early prefrontal re-engagement fits global neuronal workspace theory, but the Map reframes it: dynamics normalising *just prior to* connected consciousness suggests the neural side prepares a channel that consciousness then re-enters, consistent with [attention's role as interface](/concepts/attention-as-interface/). On the interface reading the workspace must be inhabited, not merely activated.
 
 Hu et al. (2023) identified, in mice, a common emergence mechanism: rapid ubiquitin-driven degradation of the K+/Cl− cotransporter KCC2 in the ventral posteromedial thalamus, mediated by the ubiquitin ligase Fbxl4. KCC2 downregulation produces GABA-A-mediated disinhibition that drives emergence. The authors write that emergence, "once assumed to be a passive process, is now considered as an active and controllable process," and that the recovery pathway they identify "is an active process and occurs independent of anesthetic choice." *Active reboot* is the Map's name for the mechanism class, not theirs: a coordinated molecular response to reopen the channel rather than passive drug clearance. That the same KCC2 mechanism operates across the four agents they tested — propofol and pentobarbital (GABA-A potentiation at distinct binding sites), isoflurane (volatile actions), and ketamine (NMDA antagonism) — is the key point: the interface has a dedicated reopening pathway that is mechanism-shared even where closing pathways were mechanism-distinct. That span is three mechanism classes plus one within-class replication, a weaker convergence claim than a four-class reading would make and the one the study supports — see [cross-mechanism-convergence](/concepts/cross-mechanism-convergence/). Integration-type measures can come apart from behavioural responsiveness: under ketamine-induced unresponsiveness a spontaneous-EEG fluidity measure groups with wakefulness in a fifteen-subject dataset (Breyton et al. 2025) and the connectome-harmonic signature aligns with psychedelic states, not propofol sedation (Van Maldegem et al. 2025); but these studies compare states rather than time-resolve recovery, so whether integration recovers *before* behaviour in a timed emergence sequence is a live hypothesis they do not resolve. The one report of a neural state preceding behavioural recovery is older and mechanistically distinct: Lewis et al. (2018) identified a transient sleep-like cortical state with K-complex-like sensory responses in the minutes before return of consciousness — sensory gating rather than integration recovery, but the genuine anchor for the prepared-in-advance intuition.
 

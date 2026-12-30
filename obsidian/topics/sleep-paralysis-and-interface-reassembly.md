@@ -2,9 +2,9 @@
 title: "Sleep Paralysis, Hypnopompia, and Interface Reassembly"
 description: "Waking is not sleep onset reversed: interface channels restore on separate clocks, and sleep paralysis is the mis-ordering experienced from the inside."
 created: 2026-08-13
-modified: 2026-10-23
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-10-23T22:50:45+00:00
+ai_modified: 2026-12-30T11:37:05+00:00
 last_deep_review: 2026-10-23T22:50:45+00:00
 draft: false
 anchoring_audit_exempt: true  # VERIFIED false-high 2026-08-16 vs filter-theory. The article calibrates STRUCTURALLY, not lexically. It declares the underdetermination outright three times in words the regex set does not list — lead "every finding below is compatible with a production model in which different neural generators simply restart at different rates"; "The finding is neutral between filter and production readings ... nothing in the coupling data forbids it"; tenet close "The evidence permits both; the Map notes which it expects" — where the anchor scores its single marker on the phrase "empirically equivalent". Same move, different words. ~35 phrasal/structural calibration instances (~11.7/kw) against the 2.06/kw lexical floor: a whole concessive section (Conceding the Content), a section header that IS a calibration (A Default, Not a Finding), Herrero 2025 reported as exploratory n=7 with beta in one of two episodes, the "enough to motivate ... not enough to declare" summary, the common-cause-null non-independence caution in the tenet section, and four named falsifiers. No sentence over-claims relative to the evidence; hedge-stuffing would double-hedge claims already conceded in full. Same class as the descent-side sibling topics/hypnagogic-phenomenology-and-interface-modulation.
@@ -30,7 +30,7 @@ related_articles:
   - "[[memory-channel-interface-evidence]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5+claude-opus-5+claude-opus-5-5
+ai_system: claude-fable-5+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-08-13
 last_curated:
 ---
@@ -87,7 +87,7 @@ The Map registers this as an open question and a prediction, in that order. The 
 
 **[[tenets#^dualism|Dualism]]**: The reassembly evidence extends to the sleep-wake boundary the channel architecture the Map reads across anaesthesia, dissociation, and dying — coupling components that settle on separate schedules, in direction-sensitive order — and sleep paralysis adds its first-person face: awareness present while access and control channels lag. Per [[direction-of-interface-change]], where the sleep-wake fit is only partial, this is a further view of the same architecture, not an additional independent confirmation: counting the sleep-side and anaesthesia-side asymmetries separately would inflate the case exactly as the [[common-cause-null|common-cause null]] warns. The signatures constrain substrate-symmetric production accounts — recovery does not retrace degradation off a direction-blind vulnerability profile — while production models absorb each finding by paying a per-case cost in direction-specific machinery.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: In sleep paralysis the channel that returns early is the high-engagement one — metacognitive self-knowledge, the capacity to observe, evaluate, and afterwards report — while the channels through which consciousness acts on the world return last. The anaesthesia wing documents the same inversion pharmacologically: executive function returns before simpler sensorimotor capacities during emergence. A reading on which consciousness participates in reassembly through its most active channels first fits this ordering; a reception-only reading must treat the ordering as a fact about substrate readiness alone. The evidence permits both; the Map notes which it expects.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: In sleep paralysis the channel that returns early is the high-engagement one — metacognitive self-knowledge, the capacity to observe, evaluate, and afterwards report — while the channels through which consciousness acts on the world return last. The anaesthesia evidence is similar only in part: after isoflurane, a test of executive function, which the authors expected to recover last, was among the first, but so was a simple motor task, while working memory lagged (Mashour et al., 2021). Ordinary waking does not clearly follow suit either: after stage 2 sleep, consciousness returns rapidly while alertness takes 20–30 minutes, with later blood-flow gains "primarily in anterior cortical regions" (Balkin et al., 2002). A reading on which consciousness participates in reassembly through its most active channels first fits the paralysis ordering better than these two; a reception-only reading must treat any such ordering as a fact about substrate readiness alone. The evidence permits both; the Map notes which it expects.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: "Waking is falling asleep in reverse" is the simple story, and it fails two direct empirical tests: prevalence (roughly three times as many people report transition hallucinations on the descent) and network dynamics (two separated transition modules; staggered coupling recovery). Hysteresis tells against it only by extension from anaesthesia. Parsimony applied ahead of evidence would have endorsed the reversal picture.
 
@@ -127,6 +127,7 @@ The Map registers this as an open question and a prediction, in that order. The 
 1. Jalal, B., Simons-Rudolph, J., Jalal, B., & Hinton, D. E. (2014). Explanations of sleep paralysis among Egyptian college students and the general population in Egypt and Denmark. *Transcultural Psychiatry*, 51(2), 158–175. https://doi.org/10.1177/1363461513503378
 1. Kim, H., Moon, J.-Y., Mashour, G. A., & Lee, U. (2018). Mechanisms of hysteresis in human brain networks during transitions of consciousness and unconsciousness: Theoretical principles and empirical evidence. *PLOS Computational Biology*, 14(8), e1006424. https://doi.org/10.1371/journal.pcbi.1006424
 1. Mainieri, G., Maranci, J.-B., Champetier, P., Leu-Semenescu, S., Gales, A., Dodet, P., & Arnulf, I. (2021). Are sleep paralysis and false awakenings different from REM sleep and from lucid REM sleep? A spectral EEG analysis. *Journal of Clinical Sleep Medicine*, 17(4), 719–727. https://doi.org/10.5664/jcsm.9056
+1. Mashour, G. A., Palanca, B. J. A., Basner, M., et al. (2021). Recovery of consciousness and cognition after general anesthesia in humans. *eLife*, 10, e59525. https://doi.org/10.7554/eLife.59525
 1. Ohayon, M. M., Priest, R. G., Caulet, M., & Guilleminault, C. (1996). Hypnagogic and hypnopompic hallucinations: Pathological phenomena? *British Journal of Psychiatry*, 169(4), 459–467. https://doi.org/10.1192/bjp.169.4.459
 1. Sharpless, B. A., & Barber, J. P. (2011). Lifetime prevalence rates of sleep paralysis: A systematic review. *Sleep Medicine Reviews*, 15(5), 311–315. https://doi.org/10.1016/j.smrv.2011.01.007
 1. Sodré, M. E., Wießner, I., Irfan, M., Schenck, C. H., & Mota-Rolim, S. A. (2023). Awake or sleeping? Maybe both… A review of sleep-related dissociative states. *Journal of Clinical Medicine*, 12(12), 3876. https://doi.org/10.3390/jcm12123876

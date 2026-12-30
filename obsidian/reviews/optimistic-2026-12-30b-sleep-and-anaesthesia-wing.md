@@ -103,6 +103,9 @@ Neural evidence also bears on it. Siclari et al. (2017) found that forgotten exp
 
 ### 1. "Executive function first" is overstated, and the sleep-side source that differs is not mentioned
 
+> **Applied 2026-12-30 with different wording.** The full text shows that the early test was one abstraction task, and that a working-memory task, also prefrontal, was among the slowest. Do not reuse the NEW strings for 1a to 1e below; see the pages.
+
+
 Mashour et al. (2021; full text searched, results and discussion passages read): 30 of 60 healthy volunteers had three hours of isoflurane. The abstract says "executive function returned first", against the authors' hypothesis. The discussion says tests of "processing speed, attention, and reaction time had a more prolonged recovery". The simplest sensorimotor test, Motor Praxis, also recovered early: in one Bayesian analysis its accuracy returned more than 30 minutes before three cognitive tests (posterior probability 93%, 97%, 99%), and its speed before vigilance (81%). Executive before motor accuracy had only 65%, in the other analysis. "Before reaction time" is supported; "before simpler sensorimotor capacities" is not. A published review comment adds that the result cannot be generalised beyond isoflurane.
 
 Balkin et al. (2002; abstract only) describe waking from stage 2 sleep as "rapid re-establishment of consciousness followed by the relatively slow (20-30 min later) re-establishment of alertness", with later blood-flow increases "primarily in anterior cortical regions". The page cites this paper at L52 for thalamus-first only.

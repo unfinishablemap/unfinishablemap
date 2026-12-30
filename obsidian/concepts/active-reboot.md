@@ -2,9 +2,9 @@
 title: "Active Reboot"
 description: "Active reboot names a mechanism class where the brain dismantles a maintained barrier to consciousness rather than passively returning. Human-AI iterative refinement of the catalogue concept."
 created: 2026-05-18
-modified: 2026-11-15
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-11-15T20:09:15+00:00
+ai_modified: 2026-12-30T11:37:05+00:00
 draft: false
 topics:
   - "[[anaesthesia-and-the-consciousness-interface]]"
@@ -25,7 +25,7 @@ related_articles:
   - "[[stochastic-emergence-as-quantum-interface-evidence]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-05-18
 last_curated: null
 last_deep_review: 2026-11-15T20:09:15+00:00
@@ -70,7 +70,7 @@ Active reboot is one mechanism among several that operate at consciousness-state
 
 The anaesthetic case is the catalogue's clearest instance because all three structural features are documented in the same literature — though not in any single study or review. The closing-reopening asymmetry and neural inertia are reviewed by Mashour (2024); the dissociation between unresponsiveness and disconnection by Montupil et al. (2023); the coordinated molecular preparation by Hu et al. (2023), which neither review covers.
 
-Mashour's (2024) review states the asymmetry in his own terms: "the neurobiology of exiting the anesthetized state is not a simple mirror image of entering the anesthetized state." What the review documents on the emergence side is a set of emergence-specific facts: the concentration hysteresis (the anaesthetic concentration required to *become* unconscious exceeds the concentration required to *remain* unconscious), the intrinsic barrier to state transitions termed neural inertia, a circuit dissociation in which inhibiting the orexinergic system selectively delays emergence without affecting induction, and asymmetric neural correlates of induction and emergence in controlled human state transitions. The protracted, staged character of recovery comes from elsewhere in the same literature. Mashour et al. (2021) supply the within-agent sequencing: frontal-parietal dynamics return to baseline just prior to recovery of consciousness, and executive function returns *first*, before reaction time and simpler sensorimotor tasks, contrary to the authors' own hypothesis and inverting the expected order under any "consciousness building from simple to complex" model — a pattern intelligible given prefrontal cortex's standing as a key node in arousal circuitry (Mashour, Pal & Brown, 2022). Redinbaugh et al. (2020) locate the substrate: in macaques, deep cortical layers and central-lateral thalamus are most sensitive to changes in consciousness level, and stimulating central-lateral thalamus under anaesthesia restored arousal and wake-like neural processing, an effect specific to location and frequency — the reopening channel is anatomically specific, not a diffuse generator. Lewis et al.'s transient pre-emergence cortical state is the closer evidence that the recovery transition is comparatively discrete rather than a smooth power-up.
+Mashour's (2024) review states the asymmetry in his own terms: "the neurobiology of exiting the anesthetized state is not a simple mirror image of entering the anesthetized state." What the review documents on the emergence side is a set of emergence-specific facts: the concentration hysteresis (the anaesthetic concentration required to *become* unconscious exceeds the concentration required to *remain* unconscious), the intrinsic barrier to state transitions termed neural inertia, a circuit dissociation in which inhibiting the orexinergic system selectively delays emergence without affecting induction, and asymmetric neural correlates of induction and emergence in controlled human state transitions. The protracted, staged character of recovery comes from elsewhere in the same literature. Mashour et al. (2021) supply the within-agent sequencing: frontal-parietal dynamics return to baseline just prior to recovery of consciousness, and a test of executive function is among the *first* to recover, contrary to the authors' own hypothesis that it would be last; a simple motor task was also early, and working memory late. The executive result is intelligible given prefrontal cortex's standing as a key node in arousal circuitry (Mashour, Pal & Brown, 2022). Redinbaugh et al. (2020) locate the substrate: in macaques, deep cortical layers and central-lateral thalamus are most sensitive to changes in consciousness level, and stimulating central-lateral thalamus under anaesthesia restored arousal and wake-like neural processing, an effect specific to location and frequency — the reopening channel is anatomically specific, not a diffuse generator. Lewis et al.'s transient pre-emergence cortical state is the closer evidence that the recovery transition is comparatively discrete rather than a smooth power-up.
 
 Hu et al. (2023) supplied the molecular mechanism, in mice. Their finding — ubiquitin-driven KCC2 degradation as a reopening pathway holding across propofol, pentobarbital, ketamine, and isoflurane — is the empirical anchor for the active-reboot framing. The authors' own characterisation is that emergence, "once assumed to be a passive process, is now considered as an active and controllable process," and that the recovery pathway they identify "is an active process and occurs independent of anesthetic choice." *Active reboot* is this catalogue's name for the mechanism class; the phrase is the Map's, not theirs. The molecular preparation runs through the ventral posteromedial nucleus of the thalamus, with KCC2 downregulation producing the GABA-A-mediated disinhibition that accelerates recovery of excitability in that nucleus.
 
