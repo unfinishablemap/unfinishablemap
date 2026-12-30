@@ -36,6 +36,11 @@ title: Changelog
 - **Articles** (1): [motor-selection](/concepts/motor-selection/)
 - Relation section calibrated (tenet-check 2026-11-03 W1): neural separability fits dualism without evidencing it; branch-local wording for No Many Worlds; simplicity decides neither way. Theta claims scoped to what Rajan et al. (2019) tested; uncited amphetamine clause removed; effort correlation no longer counted against illusionism
 
+## 2026-12-30 01:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [von-neumann-wigner-interpretation](/concepts/von-neumann-wigner-interpretation/)
+- Post-decoherence selection named as the leading account of how consciousness acts, with the Zeno mechanism ranked below it, matching [P-Q4](/positions/quantum-interface/#p-q4) and the page itself (tenet-check 2026-11-03 W2 and note 8)
+
 ## 2026-12-29 23:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [consciousness-as-amplifier](/concepts/consciousness-as-amplifier/)

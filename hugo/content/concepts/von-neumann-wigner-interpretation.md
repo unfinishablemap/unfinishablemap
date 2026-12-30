@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-20
-ai_modified: 2026-11-05 10:08:42+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-30 01:36:42+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[measurement-problem]]'
@@ -16,7 +16,7 @@ concepts:
 - '[[consciousness-physics-interface-formalism]]'
 - '[[brain-interface-boundary]]'
 created: 2026-03-20
-date: &id001 2026-11-05
+date: &id001 2026-12-30
 description: The consciousness-causes-collapse interpretation of quantum mechanics.
   How von Neumann's movable cut and Wigner's consciousness thesis shaped the Map's
   framework.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-04 21:35:02+00:00
-lastmod: 2026-11-05 10:08:42+00:00
+lastmod: 2026-12-30 01:36:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -113,9 +113,9 @@ With those clarifications in place, the Map inherits three commitments from V-N-
 
 **From Wigner:** Consciousness occupies a unique position in the measurement chain—the one element that resists quantum-mechanical treatment. The Map's [Dualism](/tenets/#dualism) tenet affirms this irreducibility, and the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet affirms that consciousness does causal work.
 
-**Beyond both:** The Map addresses von Neumann–Wigner's weaknesses through objective collapse theories that provide [baseline collapse](/concepts/prebiotic-collapse/) before consciousness, [interface locality](/concepts/brain-interface-boundary/) that resolves the [multi-observer problem](/concepts/multi-mind-collapse-problem/), and Stapp's quantum Zeno mechanism that specifies *how* consciousness acts. Where von Neumann–Wigner left "consciousness causes collapse" as an unanalysed primitive, the Map pursues a detailed [interface specification](/topics/the-interface-problem/).
+**Beyond both:** The Map addresses von Neumann–Wigner's weaknesses through objective collapse theories that provide [baseline collapse](/concepts/prebiotic-collapse/) before consciousness, [interface locality](/concepts/brain-interface-boundary/) that resolves the [multi-observer problem](/concepts/multi-mind-collapse-problem/), and candidate accounts of *how* consciousness acts, led by [post-decoherence selection](/concepts/post-decoherence-selection/), with Stapp's question-selecting Zeno mechanism ranked below it ([P-Q4](/positions/quantum-interface/#p-q4)). Where von Neumann–Wigner left "consciousness causes collapse" as an unanalysed primitive, the Map pursues a detailed [interface specification](/topics/the-interface-problem/).
 
-The interpretation also connects to [No Many Worlds](/tenets/#no-many-worlds): Many-Worlds was motivated partly as an escape from the von Neumann–Wigner conclusion. If consciousness causes collapse, and this seems problematic, eliminate collapse entirely. The Map rejects this move—the measurement problem's openness to consciousness is a feature, not a bug.
+The interpretation also connects to [No Many Worlds](/tenets/#no-many-worlds): Many-Worlds was motivated partly as an escape from the von Neumann–Wigner conclusion. If consciousness causes collapse, and this seems problematic, eliminate collapse entirely. The Map declines this move. The openness of the measurement problem leaves room for consciousness to act, but is no evidence that it does.
 
 ## Where the Modulation Framing Appears
 
