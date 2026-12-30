@@ -5,6 +5,15 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 10:28 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/neurophenomenology-and-contemplative-neuroscience]]
+- **Word count**: 3468 → 3450 (-18)
+- **Critical issues addressed**: 13 (two wrong-author citations; Weng, Lutz 2008, Bremer, Fox and MBSR findings misreported; illusionism, epiphenomenalism and Stapp passages recalibrated)
+- **Tasks done**: cessation gloss P3; Kral scope P3; this page's part of the introspection-siblings P3
+- **Engagements**: Frankish, Dennett and the epiphenomenalist: framework-boundary marking
+- **Output**: [[reviews/deep-review-2026-12-30-neurophenomenology-and-contemplative-neuroscience]]
+
 ## 2026-12-30 10:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/argument-from-mechanism]]
