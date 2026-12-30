@@ -2,9 +2,9 @@
 title: "The Argument from Mechanism"
 description: "A Map-named non-sequitur: showing a mechanism is sufficient to produce a phenomenon does not show it is necessary or exhaustive. Disciplined symmetrically, it cuts against materialist over-reach and dualist argument-from-ignorance alike."
 created: 2026-06-24
-modified: 2026-06-24
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-09-02T17:52:30+00:00
+ai_modified: 2026-12-30T10:06:38+00:00
 last_deep_review: 2026-09-02T17:52:30+00:00
 draft: false
 topics:
@@ -23,7 +23,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-6
 ai_generated_date: 2026-06-24
 last_curated:
 ---
@@ -72,7 +72,7 @@ The pattern recurs wherever a phenomenon can be induced — though the premise m
 
 Near-death research supplies the genuine article. Dying-brain models map overlapping NDE features onto hypoxia, REM intrusion and related mechanisms, and Mobbs and Watt (2011) assemble them under the flat conclusion of their title — "there is nothing paranormal about near-death experiences" — recasting the experiences as "normal brain function gone awry." The mechanisms are real and some are surely operative. What the assembly cannot deliver is the exhaustiveness the conclusion asserts: a sufficient route, established for some tokens, read as the only route for all.
 
-Crucially, this is a recognised error inside the source literature, not a Map invention. Yoshihara and Yoshihara (2018) document in neuroscience itself how "sufficient" — in optogenetics and command-neuron debates — is routinely misread as "necessary," distorting circuit-function conclusions. They recommend replacing the loaded phrase "necessary and sufficient" with "indispensable and inducing" precisely to block the slide. Their domain is circuit neuroscience and optogenetics rather than consciousness debates directly, so the citation establishes that the *logical pattern* is a known methodological problem — not that they wrote about OBEs or near-death experiences.
+A related error is already criticised in the source literature, though the match is partial. Yoshihara and Yoshihara (2018) object to calling a gene or neuron "necessary and sufficient," because activating it and removing it test different conditionals. One of their examples has the anatomy described here: artificially expressing the fly gene *eyeless* is sufficient to induce retinal development but not necessary for it. Their other complaints differ. In optogenetics, "sufficient" wrongly suggests that nothing else is needed; in the command-neuron debate, a strict necessity test led researchers to discount neurons that may matter. They suggest "indispensable and inducing" as a clearer phrase, and would rather authors spell out the limits of what an experiment shows. Their domain is genetics and circuit neuroscience, so the citation supports only this much: confusing the two conditions is a known methodological problem in biology. They did not write about OBEs or near-death experiences.
 
 ### Dualist over-reach
 

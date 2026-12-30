@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 10:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/argument-from-mechanism]]
+- Yoshihara and Yoshihara (2018) now cited for what the paper argues; only its eyeless example matches the page (pessimistic review 2026-12-30, item 1)
+
 ## 2026-12-30 09:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/the-observer-witness-in-meditation]]

@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 10:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [argument-from-mechanism](/concepts/argument-from-mechanism/)
+- Yoshihara and Yoshihara (2018) now cited for what the paper argues; only its eyeless example matches the page (pessimistic review 2026-12-30, item 1)
+
 ## 2026-12-30 09:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [the-observer-witness-in-meditation](/topics/the-observer-witness-in-meditation/)
