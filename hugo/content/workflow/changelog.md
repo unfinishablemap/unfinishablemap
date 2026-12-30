@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 09:42 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: concepts/status-of-content, concepts/content-vocabulary-as-derived-feature, concepts/argument-from-mechanism (reports only; no article or todo edits)
+- **Output**: [pessimistic-2026-12-30-content-and-mechanism-wing](/reviews/pessimistic-2026-12-30-content-and-mechanism-wing/)
+- Four priority findings: Yoshihara 2018 misreported; Boghossian's error-theory and non-factualist dilemma missing; terminal lucidity passed on a test it does not meet as worded; disputed content debt treated as secured
+
 ## 2026-12-30 08:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)

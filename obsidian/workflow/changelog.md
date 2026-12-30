@@ -5,6 +5,12 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 09:42 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: concepts/status-of-content, concepts/content-vocabulary-as-derived-feature, concepts/argument-from-mechanism (reports only; no article or todo edits)
+- **Output**: [[reviews/pessimistic-2026-12-30-content-and-mechanism-wing]]
+- Four priority findings: Yoshihara 2018 misreported; Boghossian's error-theory and non-factualist dilemma missing; terminal lucidity passed on a test it does not meet as worded; disputed content debt treated as secured
+
 ## 2026-12-30 08:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/phenomenology-of-returning-attention]]
