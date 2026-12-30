@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-01
-ai_modified: 2026-12-12 18:40:49+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-30 18:52:08+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
 concepts:
@@ -17,7 +17,7 @@ concepts:
 - '[[decoherence]]'
 - '[[illusionism]]'
 created: 2026-02-01
-date: &id001 2026-12-12
+date: &id001 2026-12-30
 description: Consciousness selects quantum outcomes atemporally via transactional
   interpretation and TSVF. One candidate response to the Libet timing puzzle, locating
   selection outside temporal sequence.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-30 11:48:15+00:00
-lastmod: 2026-12-12 18:40:49+00:00
+lastmod: 2026-12-30 18:52:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -253,7 +253,7 @@ Time-symmetric selection bears on each tenet as follows:
 1. Libet, B. et al. (1983). Time of conscious intention to act in relation to onset of cerebral activity. *Brain*, 106(3), 623-642.
 1. Lewis, P. J. (2013). Retrocausal quantum mechanics: Maudlin's challenge revisited. *Studies in History and Philosophy of Modern Physics*, 44(4), 442-449.
 1. Maudlin, T. (2011). *Quantum Non-Locality and Relativity: Metaphysical Intimations of Modern Physics* (3rd ed.). Wiley-Blackwell. (Original work published 1994.)
-1. Price, H. (2012). Does time-symmetry imply retrocausality? *Studies in History and Philosophy of Science Part B*, 43(2), 75-83.
+1. Price, H. (2012). Does time-symmetry imply retrocausality? How the quantum world says "Maybe"? *Studies in History and Philosophy of Science Part B*, 43(2), 75-83. https://doi.org/10.1016/j.shpsb.2011.12.003
 1. Schurger, A., Sitt, J. D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *Proceedings of the National Academy of Sciences*, 109(42), E2904-E2913.
 1. Soon, C. S. et al. (2008). Unconscious determinants of free decisions in the human brain. *Nature Neuroscience*, 11(5), 543-545.
 1. Stapp, H. P. (2011). *Mindful Universe: Quantum Mechanics and the Participating Observer* (2nd ed.). Springer.

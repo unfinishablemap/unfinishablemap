@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 18:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [[topics/time-symmetric-selection-mechanism]], [[concepts/collapse-and-time]]
+- Price (2012) reference completed on both pages and its claim made conditional; all-at-once framework credited to Wharton (2014), read at arXiv 1403.2374, replacing Price and Wharton (2013), which does not use the phrase; pointwise becoming credited to Ellis (2006), as Ellis and Rothman do
+
 ## 2026-12-30 18:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/consciousness-as-perceptual-architect]]

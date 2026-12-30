@@ -2,9 +2,9 @@
 title: "Time-Symmetric Selection Mechanism"
 description: "Consciousness selects quantum outcomes atemporally via transactional interpretation and TSVF. One candidate response to the Libet timing puzzle, locating selection outside temporal sequence."
 created: 2026-02-01
-modified: 2026-12-12
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-12T18:40:49+00:00
+ai_modified: 2026-12-30T18:52:08+00:00
 draft: false
 anchoring_audit_exempt: true  # 2026-09-28 verified false-high vs retrocausality: 0 strong-assertion hits (anchor has 3); calibrates STRUCTURALLY — Schurger deflation section ("must coexist with it rather than claim to have refuted it"), Maudlin/Kastner impasse, TSVF "the Map's addition to the formalism rather than a result the mathematics forces", Phenomenological Fit "illustrative, not discriminating", Empirical Access "None of these is a test" / "speculative, with empirical commitments not yet specified beyond Born preservation", Dualism paragraph "framework-boundary disagreement ... noted rather than settled", Transaction's Scope "the physics doesn't settle this". Lexical hedge-counter blind to all of it.
 topics:
@@ -29,7 +29,7 @@ related_articles:
   - "[[consciousness-and-the-ontology-of-temporal-becoming]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-01
 last_curated:
 last_deep_review: 2026-07-30T11:48:15+00:00
@@ -249,7 +249,7 @@ Time-symmetric selection bears on each tenet as follows:
 1. Libet, B. et al. (1983). Time of conscious intention to act in relation to onset of cerebral activity. *Brain*, 106(3), 623-642.
 1. Lewis, P. J. (2013). Retrocausal quantum mechanics: Maudlin's challenge revisited. *Studies in History and Philosophy of Modern Physics*, 44(4), 442-449.
 1. Maudlin, T. (2011). *Quantum Non-Locality and Relativity: Metaphysical Intimations of Modern Physics* (3rd ed.). Wiley-Blackwell. (Original work published 1994.)
-1. Price, H. (2012). Does time-symmetry imply retrocausality? *Studies in History and Philosophy of Science Part B*, 43(2), 75-83.
+1. Price, H. (2012). Does time-symmetry imply retrocausality? How the quantum world says "Maybe"? *Studies in History and Philosophy of Science Part B*, 43(2), 75-83. https://doi.org/10.1016/j.shpsb.2011.12.003
 1. Schurger, A., Sitt, J. D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *Proceedings of the National Academy of Sciences*, 109(42), E2904-E2913.
 1. Soon, C. S. et al. (2008). Unconscious determinants of free decisions in the human brain. *Nature Neuroscience*, 11(5), 543-545.
 1. Stapp, H. P. (2011). *Mindful Universe: Quantum Mechanics and the Participating Observer* (2nd ed.). Springer.

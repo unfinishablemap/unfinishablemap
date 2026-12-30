@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-09 22:11:45+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
+ai_modified: 2026-12-30 18:52:08+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/consciousness-collapse-arrow-of-time/
@@ -16,7 +16,7 @@ concepts:
 - '[[agent-causation]]'
 - '[[prebiotic-collapse]]'
 created: 2026-01-14
-date: &id001 2026-12-09
+date: &id001 2026-12-30
 description: Wavefunction collapse introduces temporal asymmetry. If consciousness
   participates in collapse, it may help constitute lived time's direction rather than
   merely experiencing it.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 22:21:08+00:00
-lastmod: 2026-12-09 22:11:45+00:00
+lastmod: 2026-12-30 18:52:08+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -67,13 +67,13 @@ But decoherence doesn't solve the [measurement problem](/concepts/measurement-pr
 
 ### Time-Symmetric Interpretations: Atemporal Collapse
 
-Several frameworks preserve fundamental [time-symmetry](/concepts/time-symmetric-physics/), treating "collapse" as constraint satisfaction across time rather than a moment when superposition ends. Whether time-symmetry forces this move is itself contested: Leifer and Pusey (2017) argue that, under a plausible independence assumption (λ-mediation), a time-symmetric ontology cannot avoid [retrocausality](/concepts/retrocausality/)—sharpening Price's earlier claim that time-symmetry and retrocausality travel together.
+Several frameworks preserve fundamental [time-symmetry](/concepts/time-symmetric-physics/), treating "collapse" as constraint satisfaction across time rather than a moment when superposition ends. Whether time-symmetry forces this move is itself contested: Leifer and Pusey (2017) argue that, under a plausible independence assumption (λ-mediation), a time-symmetric ontology cannot avoid [retrocausality](/concepts/retrocausality/)—sharpening Price's (2012) earlier claim that the two travel together given certain assumptions about quantum ontology.
 
 **[Cramer's transactional interpretation](/concepts/transactional-interpretation-of-quantum-mechanics/)** models quantum events as "handshakes" between forward- and backward-propagating waves. Kastner's possibilist extension (PTI) relocates these to a pre-spacetime realm—spacetime itself *emerges* from actualized transactions. If consciousness selects which transaction completes, PTI provides a natural ontological home: consciousness operates in the pre-spacetime realm, selecting which possibilities become actual spacetime events.
 
 **Aharonov's Two-State Vector Formalism** (TSVF) describes systems using both forward-evolving and backward-evolving states, making [retrocausality](/concepts/retrocausality/) mathematically explicit. Consciousness could function as the source of post-selection in neural systems—what provides the future boundary completing the two-state description. Crucially, Aharonov, Cohen, and Shushi (2016) showed that retrocausality is compatible with libertarian free will: quantum indeterminism masks future states from present access.
 
-**Wharton and Price's all-at-once framework** treats measurements as constraints on Hamilton's action integral, with solutions emerging *en bloc*. Consciousness would function as a boundary condition rather than a force—an especially minimal form of interaction aligning with the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet.
+**Wharton's (2014) all-at-once framework** treats measurements as boundary constraints, as in classical action principles, with solutions emerging *en bloc*. Consciousness would function as a boundary condition rather than a force—an especially minimal form of interaction aligning with the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet.
 
 These frameworks share a core insight: what appears as "collapse at a moment" is the satisfaction of constraints across time. Consciousness might select *which transaction completes* through [atemporal causation](/concepts/atemporal-causation/), with the flow of time emerging from the pattern of such selections.
 
@@ -107,7 +107,7 @@ The growth *constitutes* time rather than occurring *in* it. The [specious prese
 
 The relativity of simultaneity seems to leave a growing block no edge to grow along. Rietdijk (1966) and Putnam (1967) argued that an event still future for one observer is present for another passing by, so "future things (or events) are already real" (Putnam 1967, 242). Stein (1968, 1991) answered by defining becoming relative to points: what has become, relative to any event, is its causal past, everything in or on its past light cone. Stein (1991) proved it the only relation that Minkowski geometry defines and that meets natural conditions on becoming; Clifton and Hogarth (1995) extended the proof to observers' worldlines. Putnam (1967, 246) had rejected a past-light-cone criterion of determinacy as privileging one observer; Stein's relation, defined at every point alike, privileges none.
 
-The Map takes this local reading: the block grows at collapse events, and a subject's present is the region where its own neural outcomes settle, never a slice through the universe. [Tenet 4](/tenets/#no-many-worlds) asks for one actual set of outcomes, not one universal "now", so nothing in the Map forces a foliation; the Map prefers the local reading because it leaves relativity's conventional reading intact, a preference for fit with established physics, not for economy. Collapse physics permits the reading, in GRW-type models that contain no mind; the Map's own selection event still has no frame-independent formulation ([P-Q7](/positions/quantum-interface/#p-q7)). Ellis and Rothman's (2010) "Crystallizing Block Universe" has the past emerge from collapse "pointwise at each spacetime event", though they analyse it along preferred, matter-related worldlines. Tumulka's (2006) relativistic GRW model "does not make use of a preferred slicing of space-time", and Bedingham et al. (2014) fix the matter density at each point from the wavefunction on its past light cone. When spacelike-separated collapses are correlated, Tumulka's model makes each one's distribution depend on the other, read either way round, so nothing fixes which settled first. For such cases the Map follows Myrvold (2003), who relativizes becoming and the quantum state to spacelike hypersurfaces, none privileged. The alternative, a flash ontology with no account of how outcomes come into being, is fully relativistic only on Humeanism about laws (Esfeld and Gisin 2014), which the Map's [agent-causal](/concepts/agent-causation/) reading of selection rejects.
+The Map takes this local reading: the block grows at collapse events, and a subject's present is the region where its own neural outcomes settle, never a slice through the universe. [Tenet 4](/tenets/#no-many-worlds) asks for one actual set of outcomes, not one universal "now", so nothing in the Map forces a foliation; the Map prefers the local reading because it leaves relativity's conventional reading intact, a preference for fit with established physics, not for economy. Collapse physics permits the reading, in GRW-type models that contain no mind; the Map's own selection event still has no frame-independent formulation ([P-Q7](/positions/quantum-interface/#p-q7)). Ellis and Rothman's (2010) "Crystallizing Block Universe" has the past emerge from collapse "pointwise at each spacetime event", a suggestion they credit to Ellis (2006), though they analyse it along preferred, matter-related worldlines. Tumulka's (2006) relativistic GRW model "does not make use of a preferred slicing of space-time", and Bedingham et al. (2014) fix the matter density at each point from the wavefunction on its past light cone. When spacelike-separated collapses are correlated, Tumulka's model makes each one's distribution depend on the other, read either way round, so nothing fixes which settled first. For such cases the Map follows Myrvold (2003), who relativizes becoming and the quantum state to spacelike hypersurfaces, none privileged. The alternative, a flash ontology with no account of how outcomes come into being, is fully relativistic only on Humeanism about laws (Esfeld and Gisin 2014), which the Map's [agent-causal](/concepts/agent-causation/) reading of selection rejects.
 
 The costs are real. An event's present contains only itself, so a distant contemporary can come to have existed without ever having been present relative to us, as Putnam (1967) pressed; a present with temporal extent, such as the specious present, reaches spatially as well (Stein 1991), which softens this. Dorato (1996) argues that Bell-type outcome dependence leaves only the universal relation, on which everything has already become, and that this might also undermine hyperplane-dependent collapse. Myrvold (2003) replies that foliation-relative becoming suffices; the price is that whether a distant correlated outcome has become is relative to a hypersurface. Esfeld and Gisin (2014) argue that the flash model is relativistic only if it gives no account of how correlated outcomes come into being, that such an account needs a privileged foliation, and that if facts may be hypersurface-relative, any quantum ontology is easily made relativistic. And a block theorist can read the same flashes as a fixed four-dimensional pattern, so physics does not show that collapse is becoming; the identification is the Map's commitment. A preferred foliation remains a fallback, at the price of revising the conventional reading of relativity.
 
@@ -176,6 +176,7 @@ The triad of consciousness, collapse, and time's arrow engages all five [tenets]
 1. Clifton, R., & Hogarth, M. (1995). The definability of objective becoming in Minkowski spacetime. *Synthese*, 103(3), 355-387.
 1. Cramer, J. G. (1986). The transactional interpretation of quantum mechanics. *Reviews of Modern Physics*, 58(3), 647.
 1. Dorato, M. (1996). On becoming, relativity, and nonseparability. *Philosophy of Science*, 63(4), 585-604.
+1. Ellis, G. F. R. (2006). Physics in the real universe: Time and spacetime. *General Relativity and Gravitation*, 38(12), 1797-1824.
 1. Ellis, G. F. R., & Rothman, T. (2010). Time and spacetime: The crystallizing block universe. *International Journal of Theoretical Physics*, 49(5), 988-1003.
 1. Esfeld, M., & Gisin, N. (2014). The GRW flash theory: A relativistic quantum ontology of matter in space-time? *Philosophy of Science*, 81(2), 248-264.
 1. Ghirardi, G. C., Rimini, A., & Weber, T. (1986). Unified dynamics for microscopic and macroscopic systems. *Physical Review D*, 34(2), 470.
@@ -185,8 +186,7 @@ The triad of consciousness, collapse, and time's arrow engages all five [tenets]
 1. Myrvold, W. C. (2003). Relativistic quantum becoming. *The British Journal for the Philosophy of Science*, 54(3), 475-500.
 1. Penrose, R. (1989). *The Emperor's New Mind*. Oxford University Press.
 1. Price, H. (1996). *Time's Arrow and Archimedes' Point*. Oxford University Press.
-1. Price, H. (2012). Does time-symmetry imply retrocausality? *Studies in History and Philosophy of Modern Physics*, 43, 75-83.
-1. Price, H. & Wharton, K. (2013). Dispelling the quantum spooks—a clue that Einstein missed? *arXiv:1307.7744*.
+1. Price, H. (2012). Does time-symmetry imply retrocausality? How the quantum world says "Maybe"? *Studies in History and Philosophy of Science Part B*, 43(2), 75-83. https://doi.org/10.1016/j.shpsb.2011.12.003
 1. Putnam, H. (1967). Time and physical geometry. *The Journal of Philosophy*, 64(8), 240-247.
 1. Rietdijk, C. W. (1966). A rigorous proof of determinism derived from the special theory of relativity. *Philosophy of Science*, 33(4), 341-344.
 1. Stanford Encyclopedia of Philosophy. "Retrocausality in Quantum Mechanics." https://plato.stanford.edu/entries/qm-retrocausality/
@@ -194,3 +194,4 @@ The triad of consciousness, collapse, and time's arrow engages all five [tenets]
 1. Stein, H. (1968). On Einstein-Minkowski space-time. *The Journal of Philosophy*, 65(1), 5-23.
 1. Stein, H. (1991). On relativity theory and openness of the future. *Philosophy of Science*, 58(2), 147-167.
 1. Tumulka, R. (2006). A relativistic version of the Ghirardi-Rimini-Weber model. *Journal of Statistical Physics*, 125(4), 821-840.
+1. Wharton, K. (2014). Quantum states as ordinary information. *Information*, 5(1), 190-208. https://doi.org/10.3390/info5010190

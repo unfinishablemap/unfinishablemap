@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 18:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [time-symmetric-selection-mechanism](/topics/time-symmetric-selection-mechanism/), [collapse-and-time](/concepts/collapse-and-time/)
+- Price (2012) reference completed on both pages and its claim made conditional; all-at-once framework credited to Wharton (2014), read at arXiv 1403.2374, replacing Price and Wharton (2013), which does not use the phrase; pointwise becoming credited to Ellis (2006), as Ellis and Rothman do
+
 ## 2026-12-30 18:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [consciousness-as-perceptual-architect](/topics/consciousness-as-perceptual-architect/)
