@@ -5,6 +5,16 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 07:56 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/indexical-identity-quantum-measurement]]
+- **Word count**: 3,462 → 3,851
+- **Critical issues addressed**: 6 (Vaidman's uncertainty is post-split; "spurious" horn returned to P. J. Lewis; caring reply stated from Greaves and Wallace; Albert's phrase reframed as an objection; uncredited wording removed; QBism on belief and participation)
+- **Medium issues addressed**: 6
+- **Engagements**: Greaves, Wallace, Sebens and Carroll, Lockwood: Mode Three (framework boundary); QBism: Mode Two, hedged
+- **Not done**: Tappenden and McQueen–Vaidman omitted (sources refused access); Wigner, energy, decoherence and Schwarz loci left to their open P3s
+- **Output**: [[reviews/deep-review-2026-12-30-indexical-identity-quantum-measurement]]
+
 ## 2026-12-30 07:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/phenomenology-of-returning-attention]]

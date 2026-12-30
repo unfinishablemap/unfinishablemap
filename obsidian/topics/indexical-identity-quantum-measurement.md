@@ -2,9 +2,9 @@
 title: "Indexical Identity and Quantum Measurement"
 description: "Why does *this* consciousness experience *this* outcome? The indexical gap connects quantum measurement directly to the hard problem of consciousness."
 created: 2026-01-23
-modified: 2026-12-29
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-29T14:06:46+00:00
+ai_modified: 2026-12-30T07:56:17+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -31,12 +31,12 @@ author:
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-23
 last_curated:
-last_deep_review: 2026-07-12T17:12:22+00:00
+last_deep_review: 2026-12-30T07:56:17+00:00
 ---
 
-Every interpretation of quantum mechanics faces the same unresolved question: why does *this* particular consciousness experience *this* particular measurement outcome? The [[measurement-problem]] asks why we observe definite outcomes rather than superpositions. But even granting that definite outcomes occur, a deeper problem remains—what determines which outcome *I* experience, and why am *I* experiencing any outcome at all? This is the indexical gap, and it connects quantum mechanics directly to the [[hard-problem-of-consciousness]].
+On the Map's reading, every interpretation of quantum mechanics leaves the same question open: why does *this* particular consciousness experience *this* particular measurement outcome? The [[measurement-problem]] asks why we observe definite outcomes rather than superpositions. But even granting that definite outcomes occur, a deeper problem remains—what determines which outcome *I* experience, and why am *I* experiencing any outcome at all? This is the indexical gap, and it connects quantum mechanics directly to the [[hard-problem-of-consciousness]].
 
-The indexical gap reveals a blind spot across all major interpretations. [[#qbism|QBism]] treats probabilities as subjective beliefs but cannot explain why consciousness has determinate content to begin with. Consciousness-collapse theories explain how collapse happens but not why *this* consciousness exists to trigger it. [[concepts/many-worlds|Many-Worlds]] makes every outcome equally real and leaves which branch "I" occupy primitive—though Everettians deny there is anything here to explain, which is where the real dispute lies. [[#relational|Relational quantum mechanics]] denies consciousness any privileged role, treating "observer" as synonymous with "physical system." Each interpretation addresses the measurement problem while leaving the indexical problem untouched.
+The indexical gap reveals a blind spot across all major interpretations. [[#qbism|QBism]] treats probabilities as subjective beliefs but does not explain why consciousness has determinate content to begin with. Consciousness-collapse theories explain how collapse happens but not why *this* consciousness exists to trigger it. [[concepts/many-worlds|Many-Worlds]] makes every outcome equally real and leaves which branch "I" occupy primitive—though Everettians deny there is anything here to explain, which is where the real dispute lies. [[#relational|Relational quantum mechanics]] denies consciousness any privileged role, treating "observer" as synonymous with "physical system." Each interpretation addresses the measurement problem while leaving the indexical problem untouched.
 
 ## The Indexical Problem Stated
 
@@ -52,25 +52,25 @@ The second question presupposes what philosophers call [[haecceity]]—the quali
 
 Here we must distinguish two claims that are often conflated:
 
-**The epistemic thesis**: Indexical *knowledge* is irreducibly first-personal. No amount of impersonal information tells you which subject you are. David Albert, analysing probability in Many-Worlds, presses a version of this point: indexical claims cannot be reduced to third-person facts about which observer has which properties.
+**The epistemic thesis**: Indexical *knowledge* is irreducibly first-personal. No amount of impersonal information tells you which subject you are.
 
 **The metaphysical thesis**: Indexical *facts* are ontologically real—not merely a mode of knowing impersonal facts, but genuine features of reality that impersonal description doesn't capture.
 
-The epistemic thesis is widely accepted; the metaphysical thesis is controversial. Perry's supermarket case and Lewis's Two Gods establish the epistemic thesis clearly. But a critic could argue the gods merely lack a cognitive *relation* to impersonal facts, not knowledge of additional facts. When the mountain god learns "I am the mountain god," perhaps the world hasn't changed—only the god's representational relation to it.
+The epistemic thesis is widely accepted; the metaphysical thesis is controversial. Perry's supermarket case and David Lewis's Two Gods establish the epistemic thesis clearly. But a critic could argue the gods merely lack a cognitive *relation* to impersonal facts, not knowledge of additional facts. When the mountain god learns "I am the mountain god," perhaps the world hasn't changed—only the god's representational relation to it.
 
-The Map's position requires the metaphysical thesis. If indexical facts are merely modes of knowing impersonal facts, then the indexical question reduces to an epistemic puzzle about self-representation. The question "why does *this* consciousness experience *this* outcome?" would have a deflationary answer: *this* consciousness just is whatever system is asking the question. The metaphysical thesis grounds the question's depth—it asks about something real, not merely about how representations work. Arguments for the metaphysical thesis are developed in [[indexical-knowledge-and-identity#from-epistemic-to-metaphysical|the concept article on indexical knowledge and identity]].
+The Map's position requires the metaphysical thesis. If indexical facts are merely modes of knowing impersonal facts, then the indexical question reduces to an epistemic puzzle about self-representation. The question "why does *this* consciousness experience *this* outcome?" would have a deflationary answer: *this* consciousness just is whatever system is asking the question. The metaphysical thesis grounds the question's depth—it asks about something real, not merely about how representations work. Arguments for the metaphysical thesis are developed in [[indexical-knowledge-and-identity#from-epistemic-to-metaphysical|the concept article on indexical knowledge and identity]], which grants that the deflationary accounts have not been answered.
 
-## How Each Interpretation Fails {#interpretations}
+## What Each Interpretation Leaves Open {#interpretations}
 
 ### QBism: Epistemic Without Explaining Experience {#qbism}
 
-[[qm-interpretations-beyond-many-worlds#QBism: Agent-Centered but Non-Realist About the State|QBism]] (Quantum Bayesianism) interprets quantum probabilities as personal degrees of belief. The wave function describes an agent's knowledge, not physical reality. Measurement "creates" outcomes rather than revealing pre-existing values. Collapse is merely updating beliefs.
+[[qm-interpretations-beyond-many-worlds#QBism: Agent-Centered but Non-Realist About the State|QBism]] (Quantum Bayesianism) interprets quantum probabilities as personal degrees of belief. The wave function encodes an agent's degrees of belief about future experiences, not a physical state. Measurement "creates" outcomes rather than revealing pre-existing values. Collapse is merely updating beliefs.
 
-Christopher Fuchs, QBism's founder, holds that the wave function tracks an agent's expectations rather than the world—a position his *Quanta Magazine* interviewer glossed as the claim that "the wave function does not describe the world — it describes the observer" (Gefter 2015). Born probabilities are subjective Bayesian degrees of belief, constrained by normative coherence requirements analogous to Dutch-book coherence.
+Christopher Fuchs, QBism's founder, holds that the wave function tracks an agent's expectations rather than the world—a position his *Quanta Magazine* interviewer glossed as the claim that "the wave function does not describe the world — it describes the observer" (Gefter 2015). Born probabilities are subjective Bayesian degrees of belief, constrained by a normative requirement added to ordinary Dutch-book coherence (see the Stanford Encyclopedia's "Quantum-Bayesian and Pragmatist Views" entry).
 
 **The indexical gap**: QBism presupposes that conscious agents have determinate experiences to update beliefs *about*. If quantum probabilities are beliefs about future experiences, the theory requires that consciousness already has definite experiential content. But whence this content? QBism treats consciousness as an epistemic stance—a user of quantum theory—without explaining why consciousness exists or why it experiences anything definite.
 
-Saying "belief updating occurs after measurement" assumes measurement yields an experience to form beliefs about. But having beliefs is itself an experiential state—there is something it is like to expect spin-up rather than spin-down. QBism's subjective probabilities thus presuppose the very phenomenal determinacy they cannot explain. The theory provides no account of why there is an experiencing subject in the first place, let alone why *this* subject has *this* experience.
+Saying "belief updating occurs after measurement" assumes measurement yields an experience to form beliefs about. Expecting spin-up rather than spin-down is arguably itself an experiential state. If so, QBism's subjective probabilities presuppose a phenomenal determinacy they do not explain.
 
 Note that QBism's gap is primarily about the existence and content of consciousness, not specifically about the epistemic vs metaphysical thesis regarding indexical facts. A QBist might accept the epistemic thesis (indexical knowledge is irreducible) while denying the metaphysical thesis (indexical facts exist). But even on this weaker reading, QBism leaves unexplained why there is a knower here at all.
 
@@ -82,7 +82,7 @@ Von Neumann (1932) allowed that collapse could occur anywhere along the measurem
 
 Wigner himself abandoned consciousness-collapse by the 1970s-80s, citing its solipsistic implications. He was convinced by Zeh's work (1970) on decoherence that environmental interaction, not consciousness, explains apparent collapse. But the deeper problem remains regardless: consciousness-collapse theories explain how collapse happens (conscious observation) without addressing why any particular conscious subject exists to observe.
 
-Furthermore, as the Stanford Encyclopedia's "Quantum Approaches to Consciousness" entry notes, "introducing mental states as the essential missing link is highly speculative from a contemporary perspective." The theory conflates two different questions: why collapse occurs (mechanism) and why *this* subject experiences *this* collapsed state (indexical identity).
+Furthermore, as the Stanford Encyclopedia's "Quantum Approaches to Consciousness" entry notes, "introducing mental states as the essential missing link is highly speculative from a contemporary perspective." The theory also answers at most one of two questions: why collapse occurs (mechanism), and not why *this* subject experiences *this* collapsed state (indexical identity).
 
 ### Relational Quantum Mechanics: Consciousness Demoted {#relational}
 
@@ -96,17 +96,21 @@ Rovelli (1996) explicitly rejects reading his interpretation as consciousness-de
 
 Many-Worlds holds that every quantum measurement causes the universe to split into branches for each possible outcome. All branches are equally real. There is no collapse—the wave function evolves unitarily forever.
 
-**The indexical gap**: If all outcomes occur, probability seems meaningless—a crisis examined in detail in [[probability-problem-in-many-worlds]], where circularity objections leave every major recovery strategy (decision-theoretic, self-locating uncertainty, [[envariance]]) contested rather than refuted. But even setting the probability crisis aside, a separate problem remains. The response from many-worlds theorists involves [[observer-selection-void|self-locating uncertainty]] (Vaidman 1998): *before* the split, you don't know which branch you'll find yourself on *after*. Born probabilities describe the measure of branches where you observe spin-up versus spin-down.
+**The indexical gap**: If all outcomes occur, probability seems meaningless—a crisis examined in detail in [[probability-problem-in-many-worlds]], where circularity objections leave every major recovery strategy (decision-theoretic, self-locating uncertainty, [[envariance]]) contested rather than refuted. But even setting the probability crisis aside, a separate problem remains. One response from many-worlds theorists is [[observer-selection-void|self-locating uncertainty]], which Vaidman (1998) places *after* the split: someone who sleeps through the measurement and wakes with eyes still closed is in one branch and does not know which. That is ignorance of a fact; in that paper it is a further postulate that credence should follow the branches' Born weights.
 
-But as Albert argues, self-location claims are "irreducibly indexical." The fact that *I* find myself in this branch cannot be reduced to third-person facts about which observer-copies have which properties. From the first-person perspective, it is inherently clear who "I" refers to—there is no need to find any objective difference between "me" and "the other copy" because "I" is primitively identified by the perspective centre. The indexical is given, not derived.
+David Albert, in a 2022 lecture quoted by Vaidman (2025), concludes that claims about such probabilities are "irreducibly indexical": evidence could confirm them only for the subject who has it. Albert counts this against them, since it would shrink the objective ambitions of science. Vaidman agrees that the probabilities are intrinsically subjective and defends them anyway. Neither draws the Map's conclusion, that *my* being in this branch is a further fact.
 
-Many-Worlds makes indexical identity primitive—a brute fact not explained by the theory. Critics (Dawid and Friederich) argue that self-locating uncertainty is either spurious or presupposes the Born rule rather than deriving it. MWI defenders like Wallace (2012) respond with decision-theoretic derivations: a rational agent facing quantum uncertainty should weight branches by squared amplitude because of rationality constraints on preferences, not because of facts about which branch contains "you." Yet these derivations arguably presuppose a subject whose preferences are being rationalised—the very indexical identity in question.
+On the Map's reading, Many-Worlds therefore leaves indexical identity primitive: a brute fact the theory does not explain. Published objections to the probability programme are narrower. P. J. Lewis (2007) finds the uncertainty claimed *before* branching spurious. The uncertainty after it Lewis calls "genuine, unproblematic", but it "seems to be in the wrong place to play any role in decision". Dawid and Friederich (2022) argue that the derivation by Sebens and Carroll (2018) rests on a principle that only the empirical success of quantum mechanics, Born rule included, can motivate.
+
+Decision-theoretic derivations take another route. For Wallace (2012), a rational agent should weight branches by squared amplitude because of rationality constraints on preferences, not because of facts about which branch contains "you." What this presupposes is weaker than indexical identity. Greaves (2004) dispenses with "primitive identity over time": given Parfit's view of what matters, "I-now must care about each appropriately related successor as one of my future selves". Wallace (2010) grounds the relation to a future self in "causal, structural, dynamical relations", assuming there is "no indivisible, immaterial soul". Sebens and Carroll also treat the choice made before branching as one "about how to distribute goods among her successors", though they grant that matching it to the successors' preferences "must be justified". If the choice rests on care, it needs no prior uncertainty, and the objection about timing has no target; Lewis explicitly leaves this strategy unassessed. Why care should follow Born weight is a separate question, on which critics such as Albert (2010) press.
+
+The Map can grant the decision rule and still deny that it exhausts what the pre-branching subject has at stake. If which successor one becomes is a further fact, care spread across every successor settles what to do but not what one will undergo. The Everettian answers that nothing is left over, so the disagreement sits at the framework boundary.
 
 The debate here intersects the epistemic/metaphysical distinction. MWI defenders might argue they only need the epistemic thesis: each branch-version has self-locating *knowledge* about their branch, but no branch-transcendent indexical *fact* determines which version you "really" are. Branch-relative identity is all the identity there is. This is a sophisticated response that effectively denies the metaphysical thesis.
 
-The [[many-minds-interpretation|Many-Minds Interpretation]] is the sharpest test of whether *adding minds* to Everett can close the indexical gap. It keeps physical reality single and unbranching but gives each observer a continuum of minds that distribute across outcomes. Yet nothing in the formalism picks out which of the post-measurement minds is the actual continuant "I"—the interpretation multiplies the indexical problem rather than solving it. That MMI fails here, despite writing minds directly into the theory, supports the present article's diagnosis: the indexical gap is untouched by the physics of how outcomes are populated.
+The [[many-minds-interpretation|Many-Minds Interpretation]] is the sharpest test of whether *adding minds* to Everett can close the indexical gap. It keeps physical reality single and unbranching but gives each observer a continuum of minds that distribute across outcomes. Yet nothing in the formalism says which of those minds is *mine*. On the Map's reading the interpretation relocates the indexical question, though a theorist such as Lockwood, who rejects the identity of individual minds over time, can call the question ill-formed.
 
-The Map does not accept this move, but the grounds need stating carefully, because the obvious objection does not work—and on the [[diverging-worlds-everettianism|diverging-worlds reading]], which denies that one subject splits, the fission form of the question lapses entirely. Anticipating *one* future rather than many is preserved under Everett: each branch-version anticipates a single outcome and gets a single outcome, so the felt meaningfulness of "which branch will I be in?" is exactly what a branch-relative subject would report either way. Branch-local phenomenology does not discriminate between the readings. What branching cannot supply is counterfactual exclusion — that the outcomes this subject does not experience be *globally* nonactual rather than merely absent from this subject's branch. That the unchosen alternatives be excluded globally is a [[tenets/background-commitments|posit the Map adopts]] rather than a conclusion the phenomenology delivers, and the [[tenets#no-many-worlds|No Many Worlds]] tenet rests on it. The disagreement with the branch-relative reply therefore sits at the framework boundary. What the Map does argue for independently — that the indexical fact is metaphysical rather than merely epistemic — is developed in [[indexical-knowledge-and-identity]].
+The Map does not accept the branch-relative reply, but the grounds need stating carefully, because the obvious objection does not work—and on the [[diverging-worlds-everettianism|diverging-worlds reading]], which denies that one subject splits, the fission form of the question lapses entirely. Anticipating *one* future rather than many is preserved under Everett: each branch-version anticipates a single outcome and gets a single outcome, so the felt meaningfulness of "which branch will I be in?" is exactly what a branch-relative subject would report either way. Branch-local phenomenology does not discriminate between the readings. What branching cannot supply is counterfactual exclusion — that the outcomes this subject does not experience be *globally* nonactual rather than merely absent from this subject's branch. That the unchosen alternatives be excluded globally is a [[tenets/background-commitments|posit the Map adopts]] rather than a conclusion the phenomenology delivers, and the [[tenets#no-many-worlds|No Many Worlds]] tenet rests on it. The disagreement with the branch-relative reply therefore sits at the framework boundary. What the Map does argue for independently — that the indexical fact is metaphysical rather than merely epistemic — is developed in [[indexical-knowledge-and-identity]].
 
 ## The Participatory Realism Ambiguity
 
@@ -114,7 +118,7 @@ John [[wheelers-participatory-universe-and-it-from-bit|Wheeler's "participatory 
 
 Fuchs writes that participatory realism represents "attempts to make a deep statement about the nature of reality"—far from instrumentalism or antirealism.
 
-**The ambiguity**: "Participation" could be epistemic (QBism-style belief updating) or ontic (consciousness actually constituting facts through collapse). If epistemic, we face QBism's indexical gap. If ontic, we face consciousness-collapse's gap. Participatory realism recognizes that the first-person perspective matters but remains ambiguous about *how* it matters—whether consciousness changes reality or merely represents it.
+**The ambiguity**: "Participation" could be epistemic (agents update beliefs) or ontic (agents help constitute facts). Fuchs intends more than the first: QBism "agrees with Wheeler" that measurement "gives rise to new creation within the universe". That is no claim that consciousness causes collapse, and on either reading the indexical gap remains: nothing says why *this* agent has *this* experience. Participatory realism recognizes that the first-person perspective matters; what it leaves open, on the Map's reading, is what *consciousness* contributes.
 
 ## Three Readings of Quantum Probability
 
@@ -126,7 +130,7 @@ The indexical gap has implications for understanding what quantum probabilities 
 
 **Indexical reading**: Born probabilities describe the relationship between *this* consciousness and possible outcomes—not "probability that spin-up occurs" but "probability that *I* experience spin-up." The first-person perspective becomes constitutive of what probability means.
 
-The indexical reading makes explicit what the indexical gap reveals: standard interpretations either ignore the first-person perspective entirely (objective reading, relational QM) or presuppose it without explanation (QBism, consciousness-collapse). The indexical reading builds the first-person perspective into the foundations. The [[born-rule-and-the-consciousness-interface|interpretation-invariance of Born rule derivation failures]] strengthens this point: across every quantum framework, the rule's justification presupposes an observer who encounters outcomes.
+The indexical reading makes explicit what the indexical gap reveals: standard interpretations either ignore the first-person perspective entirely (objective reading, relational QM) or presuppose it without explanation (QBism, consciousness-collapse). The indexical reading builds the first-person perspective into the foundations. The [[born-rule-and-the-consciousness-interface|interpretation-invariance of Born rule derivation failures]] bears on this point: the linked article argues that the major derivations each presuppose definite outcomes or an observer who encounters them, a pattern several consciousness-free readings also accommodate.
 
 This connects directly to [[haecceity]]. If Born probabilities describe probabilities for *this* particular subject, they invoke the primitive thisness that distinguishes this consciousness from any other qualitatively identical one. Haecceity isn't merely relevant to the indexical gap—it may be what Born probabilities ultimately describe.
 
@@ -134,7 +138,7 @@ This connects directly to [[haecceity]]. If Born probabilities describe probabil
 
 The [[tenets]] commit this site to positions that bear directly on the indexical gap:
 
-**Dualism**: Consciousness is not reducible to physical processes. This means the indexical fact—why *this* consciousness experiences *this* outcome—cannot be derived from physical facts alone.
+**Dualism**: Consciousness is not reducible to physical processes. Joined to the metaphysical thesis above, this implies that the indexical fact—why *this* consciousness experiences *this* outcome—cannot be derived from physical facts alone.
 
 **Minimal Quantum Interaction**: Consciousness influences quantum outcomes minimally, biasing indeterminate results without injecting energy. This requires specifying *what* consciousness does at quantum indeterminacies.
 
@@ -215,3 +219,13 @@ This topic intersects all five tenets:
 13. "Quantum Approaches to Consciousness." Stanford Encyclopedia of Philosophy.
 
 14. "Relational Quantum Mechanics." Stanford Encyclopedia of Philosophy.
+
+15. Greaves, H. (2004). "Understanding Deutsch's Probability in a Deterministic Multiverse." *Studies in History and Philosophy of Modern Physics*, 35(3), 423–456. arXiv:quant-ph/0312136.
+
+16. Lewis, P. J. (2007). "Uncertainty and Probability for Branching Selves." *Studies in History and Philosophy of Modern Physics*, 38(1), 1–14. Quoted from the preprint.
+
+17. Wallace, D. (2010). "How to Prove the Born Rule." In Saunders et al. (eds.), *Many Worlds?* (as entry 7), pp. 227–263. Quoted from the preprint, arXiv:0906.2718.
+
+18. Sebens, C. T. & Carroll, S. M. (2018). "Self-locating Uncertainty and the Origin of Probability in Everettian Quantum Mechanics." *British Journal for the Philosophy of Science*, 69(1), 25–74. arXiv:1405.7577.
+
+19. Vaidman, L. (2025). "Probability of Self-Location in the Framework of the Many-Worlds Interpretation." *Entropy*, 27(4), 416.
