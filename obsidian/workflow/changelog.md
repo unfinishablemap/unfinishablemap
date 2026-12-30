@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 12:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/sleep-and-consciousness]]
+- Sleep page: memory consolidation is now described as unreported, not as unfelt; physicalist accounts of the contrast stated fairly
+
 ## 2026-12-30 11:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (4): [[topics/sleep-paralysis-and-interface-reassembly]], [[topics/anaesthesia-and-the-consciousness-interface]], [[concepts/active-reboot]], [[apex/altered-states-as-interface-evidence]]

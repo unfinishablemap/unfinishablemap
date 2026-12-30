@@ -2,9 +2,9 @@
 title: "Sleep and Consciousness"
 description: "Consciousness operates in gradations during sleep. Memory consolidation bypasses the conscious bottleneck; lucid dreaming suggests a trainable interface."
 created: 2026-01-18
-modified: 2026-01-20
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-11-24T16:32:25+00:00
+ai_modified: 2026-12-30T12:06:42+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -33,7 +33,7 @@ related_articles:
   - "[[consciousness-and-memory]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-18
 last_curated: null
 last_deep_review: 2026-07-11T10:11:00+00:00
@@ -82,7 +82,7 @@ For [[filter-theory|filter theory]], propofol reads as breaking the interface's 
 
 ## The Binding Problem During Sleep
 
-[[binding-problem|The binding problem]]—how distributed neural processes combine into unified experience—takes a different form during sleep. Memory consolidation requires binding operations without generating unified experience. This reveals two distinct aspects:
+[[binding-problem|The binding problem]]—how distributed neural processes combine into unified experience—takes a different form during sleep. Memory consolidation requires binding operations without any reported unified experience. This reveals two distinct aspects:
 
 1. **Computational binding**: The neural operations that integrate distributed information
 2. **Phenomenal binding**: The unified experiential result
@@ -91,13 +91,13 @@ Sleep is the clearest case of computational binding proceeding without *reported
 
 ### Implications for the Interface Hypothesis
 
-The [[attention-as-interface|attention-as-interface]] hypothesis proposes consciousness interfaces with the brain through attention-mediated mechanisms. Sleep reveals what happens when this interface partially disengages: NREM without dream report (interface minimally engaged, computational binding only), NREM with dreams (partial engagement without metacognition), REM (perceptual synthesis without executive control), and lucid REM (fuller engagement with restored metacognition). The interface isn't binary—its components engage independently.
+The [[attention-as-interface|attention-as-interface]] hypothesis proposes consciousness interfaces with the brain through attention-mediated mechanisms. Sleep reveals what happens when this interface partially disengages: NREM without dream report (on the Map's reading, interface minimally engaged), NREM with dreams (partial engagement without metacognition), REM (perceptual synthesis without executive control), and lucid REM (fuller engagement with restored metacognition). The interface isn't binary—its components engage independently.
 
-## Memory Consolidation Without Consciousness
+## Memory Consolidation Without Reported Consciousness
 
-Memory consolidation involves coordinated interaction between hippocampal sharp-wave ripples, thalamocortical sleep spindles, and cortical slow oscillations. A 2023 Nature Neuroscience study confirmed their causal role by showing that augmenting hippocampal-prefrontal synchrony enhanced consolidation. None of this is experienced, so far as report can tell—the process is computationally complex but phenomenally silent. This dissociation exemplifies the Map's [[capability-division-problem|capability division problem]]: consolidation is a brain-side capability that proceeds autonomously, while the selectional and phenomenal contributions of consciousness—the [[episodic-memory|mind-side of memory]]—disengage entirely. [[consciousness-and-memory|Consciousness and memory]] develops these themes: encoding's dependence on attention, consolidation's independence from it, and the reconsolidation cycle in which waking retrieval reopens memories to conscious influence.
+Memory consolidation involves coordinated interaction between hippocampal sharp-wave ripples, thalamocortical sleep spindles, and cortical slow oscillations. A 2023 Nature Neuroscience study confirmed their causal role by showing that augmenting hippocampal-prefrontal synchrony enhanced consolidation. None of this is reported as experienced, which leaves open whether any of it is felt. The dissociation of processing from report fits the Map's [[capability-division-problem|capability division problem]]: consolidation is a brain-side capability that proceeds autonomously, while the selectional and phenomenal contributions of consciousness—the [[episodic-memory|mind-side of memory]]—appear, so far as report shows, to disengage. [[consciousness-and-memory|Consciousness and memory]] develops these themes: encoding's dependence on attention, consolidation's independence from it, and the reconsolidation cycle in which waking retrieval reopens memories to conscious influence.
 
-If consciousness were identical to neural computation, this would be mysterious. The [[hard-problem-of-consciousness|hard problem]] sharpens: why does some neural computation produce experience while other computation, equally complex, produces nothing? The interface framework answers: consciousness interfaces with the brain through specific mechanisms ([[attention-as-interface|attention]], [[working-memory|working memory]], [[global-workspace-theory|global broadcast]]). When these are offline, computation proceeds without consciousness.
+If the unreported processing is also unfelt, any theory owes an account of why some neural computation comes with experience and some does not. Physicalist theories offer candidates, such as integration or global broadcast; the [[hard-problem-of-consciousness|hard problem]] asks why meeting those conditions should feel like anything. The interface framework answers: consciousness interfaces with the brain through specific mechanisms ([[attention-as-interface|attention]], [[working-memory|working memory]], [[global-workspace-theory|global broadcast]]). When these are offline, computation proceeds without reported consciousness, as those rivals also expect.
 
 ## Lucid Dreaming as Interface Reactivation
 
@@ -168,7 +168,7 @@ The Map's interpretation would face difficulty if:
 - [[altered-states-of-consciousness]] — Sleep within the broader taxonomy of ASCs
 - [[sleep-memory-consolidation-consciousness-2026-01-18]] — Detailed research notes
 - [[capability-division-problem]] — Which capabilities belong to the brain and which to consciousness
-- [[sleep-consciousness-void|The Dream Consciousness Void]] — Why waking cannot access dreaming and dreaming cannot access waking
+- [[sleep-consciousness-void|The Sleep Consciousness Void]] — Why waking cannot access dreaming and dreaming cannot access waking
 
 ## References
 

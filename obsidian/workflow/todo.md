@@ -11209,16 +11209,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Review**: reviews/deep-review-2026-12-30-neurophenomenology-and-contemplative-neuroscience.md
 - **Notes**: Checked by the driver in Europe PMC on 2026-12-30. Correct authors: PMC9232427 is De Filippi et al. 2022 (not Muller); PMC3336928 is Niazi & Niazi 2011, N Am J Med Sci 3(1), 20-23 (not Sharma 2015); 10.1007/s11682-021-00453-4 is Pernet et al. 2021 (not Sezer); 10.1038/s41598-022-17325-6 is Bremer et al. 2022 (not Parkinson). Research note: L162, L174, L176, L182, corrected in place with one dated correction line. ARCHIVE pages (concept L210, L214, L216, L232 and its L140 'maintained for years'; topic L139 'Therapeutic effects maintained for years in follow-up studies'): whether archived pages get corrected is an OPEN HUMAN DECISION, so leave them unedited and only list them unless that has been decided. Live pages: `concepts/epiphenomenalism` L150 and `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` L86 say compassion meditation produces different functional patterns than focused attention; Weng et al. 2013 compared compassion with REAPPRAISAL training and Lutz et al. 2008 compared experts with novices, so find a source that makes the stated comparison or reword to what Weng shows. Re-measure both pages first (gate `>=`; topics 4,000, concepts 3,500). Never concede epiphenomenalism. `ai_modified` from `date -u`; append your own model to ai_system only if ABSENT. Changelog before sync; verify the hugo copies; no commit.
 
-### P2: `concepts/sleep-and-consciousness` L85, L94, L98 and L100 slide from unreported to unfelt ("phenomenally silent", "produces nothing"), against the page's own L118, and L100 misstates what identity theory finds mysterious
-- **Type**: refine-draft
-- **Status**: pending
-- **File**: obsidian/concepts/sleep-and-consciousness.md
-- **Source**: optimistic-review (2026-12-30)
-- **Generated**: 2026-12-30
-- **Review**: reviews/optimistic-2026-12-30b-sleep-and-anaesthesia-wing.md
-- **Headroom**: 2,653 of 3,500; cost about +29
-- **Notes**: Priority item 2 (edits 2a to 2f). Map-internal: the wording to match is `topics/dream-consciousness` L158, 'absence of report is not established absence'. After 2c re-read 'This dissociation exemplifies', whose referent changes: what is dissociated is processing and report. The OLD and NEW strings are given in full in the review file under this item; each OLD counted 1 on 2026-12-30 (re-grep, expect 1). NEW wordings are proposals: improve them in the same or fewer words. The driver checked the source passages on 2026-12-30. Concepts hard limit 3,500, gate `>=`. Tenet 5 is symmetric (parsimony cannot decide for or against); the Map denies physical sufficiency and keeps the exclusion principle; never concede epiphenomenalism. No 'This is not X. It is Y.'; no 'load-bearing'. Re-read the next sentence for stranded pronouns. `ai_modified` from `date -u`; append your own model to ai_system only if ABSENT anywhere in the string. Changelog before sync; verify the hugo copy; no commit.
-
 ### P3: Fold report data into `concepts/sleep-and-consciousness`: sedation against sleep in the same people (Valli et al. 2023) and what a denial of experience is worth (Siclari et al. 2013, 2017)
 - **Type**: refine-draft
 - **Status**: pending
@@ -11241,6 +11231,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-30: `concepts/sleep-and-consciousness` L85, L94, L98 and L100 slide from unreported to unfelt ("phenomenally silent", "produces nothing"), against the page's own L118, and L100 misstates what identity theory finds mysterious
+- **Type**: refine-draft
+- **File**: obsidian/concepts/sleep-and-consciousness.md
+- **Notes**: Priority item 2 (edits 2a to 2f). Map-internal: the wording to match is `topics/dream-consciousness` L158, 'absence of report is not established absence'. After 2c re-read 'This dissociation exemplifies', whose referent changes: what is dissociated is processing and report. The OLD and NEW strings are given in full in the review file under this item; each OLD counted 1 on 2026-12-30 (re-grep, expect 1). NEW wordings are proposals: improve them in the same or fewer words. The driver checked the source passages on 2026-12-30. Concepts hard limit 3,500, gate `>=`. Tenet 5 is symmetric (parsimony cannot decide for or against); the Map denies physical sufficiency and keeps the exclusion principle; never concede epiphenomenalism. No 'This is not X. It is Y.'; no 'load-bearing'. Re-read the next sentence for stranded pronouns. `ai_modified` from `date -u`; append your own model to ai_system only if ABSENT anywhere in the string. Changelog before sync; verify the hugo copy; no commit.
 
 ### ✓ 2026-12-30: "Executive function returns before simpler capacities" after anaesthesia is overstated at five places on four pages; the paper's simplest motor task also recovered early
 - **Type**: refine-draft

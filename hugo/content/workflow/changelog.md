@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 12:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [sleep-and-consciousness](/concepts/sleep-and-consciousness/)
+- Sleep page: memory consolidation is now described as unreported, not as unfelt; physicalist accounts of the contrast stated fairly
+
 ## 2026-12-30 11:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (4): [sleep-paralysis-and-interface-reassembly](/topics/sleep-paralysis-and-interface-reassembly/), [anaesthesia-and-the-consciousness-interface](/topics/anaesthesia-and-the-consciousness-interface/), [active-reboot](/concepts/active-reboot/), [altered-states-as-interface-evidence](/apex/altered-states-as-interface-evidence/)
