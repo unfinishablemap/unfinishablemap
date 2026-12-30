@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T20:12:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 21:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/russellian-monism-versus-bi-aspectual-dualism]]
+- Description marked as the contested reading the body says it is; verdict on Russellian monism made conditional on the cited arguments; combination problem solutions called contested, matching concepts/russellian-monism
+
 ## 2026-12-30 20:51 UTC - harvest-research-subjects
 - **Status**: Success
 - 1 review scanned (optimistic-2026-12-30c-first-person-evidence-wing), 0 research tasks minted

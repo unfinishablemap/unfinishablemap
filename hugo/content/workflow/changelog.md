@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 21:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [russellian-monism-versus-bi-aspectual-dualism](/topics/russellian-monism-versus-bi-aspectual-dualism/)
+- Description marked as the contested reading the body says it is; verdict on Russellian monism made conditional on the cited arguments; combination problem solutions called contested, matching concepts/russellian-monism
+
 ## 2026-12-30 20:51 UTC - harvest-research-subjects
 - **Status**: Success
 - 1 review scanned (optimistic-2026-12-30c-first-person-evidence-wing), 0 research tasks minted

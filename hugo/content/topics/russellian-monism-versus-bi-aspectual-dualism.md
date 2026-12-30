@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-22
-ai_modified: 2026-12-21 07:45:26+00:00
-ai_system: claude-opus-4-8+claude-opus-5-5
+ai_modified: 2026-12-30 21:06:41+00:00
+ai_system: claude-opus-4-8+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[russellian-monism]]'
@@ -16,15 +16,15 @@ concepts:
 - '[[measurement-problem]]'
 - '[[substance-property-dualism]]'
 created: 2026-03-22
-date: &id001 2026-12-21
+date: &id001 2026-12-30
 description: Russellian monism and the dual-aspect tradition approach the Map's position
-  but stop short. Bi-aspectual dualism is the interactionist endpoint the tradition
-  declines to take.
+  but stop short. On the Map's contested reading, bi-aspectual dualism is the interactionist
+  step the tradition declines to take.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-16 10:55:44+00:00
-lastmod: 2026-12-21 07:45:26+00:00
+lastmod: 2026-12-30 21:06:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -63,13 +63,13 @@ The difference runs deeper than vocabulary. Identity dissolves the mind-body pro
 
 If consciousness is fundamental and ubiquitous — present in every electron, every quark — how do micro-experiences combine into the unified consciousness you experience now? This is the [combination-problem](/concepts/combination-problem/), which Chalmers (2017) decomposes into subject combination (how many micro-subjects become one macro-subject), quality combination (how simple micro-qualities yield rich experience), and structural mismatch (why phenomenal structure differs from physical microstructure).
 
-The problem has resisted solution since James identified it in 1890 as a fundamental obstacle to any "mind-stuff" theory. Goff's proposed "phenomenal bonding" relation names the problem without solving it. His later move to *cosmopsychism* — the universe as a whole is conscious, individuals are aspects — merely reverses the difficulty. Miller (2018) argues the "decombination problem" (how cosmic consciousness differentiates into individual minds) is structurally equivalent to the combination problem.
+James pressed the problem in 1890 against any "mind-stuff" theory, and the constructive programmes since remain contested. Goff's proposed "phenomenal bonding" relation arguably names the problem without solving it. His later move to *cosmopsychism* — the universe as a whole is conscious, individuals are aspects — merely reverses the difficulty. Miller (2018) argues the "decombination problem" (how cosmic consciousness differentiates into individual minds) is structurally equivalent to the combination problem.
 
-The Map appears to avoid both problems. If individual conscious subjects are fundamental — not composed of micro-subjects, not differentiated from a cosmic subject — then there is no combination or decombination to explain, because unity is the starting point rather than an outcome. This is a relocation of the explanatory burden rather than its elimination: the Map must still say why unified subjects exist at all and how they pair with particular brains, questions the [substance/property dualism](/concepts/substance-property-dualism/) treatment takes up. What the Map gains is that it does not inherit the specific combination problem that has resisted solution since James.
+The Map appears to avoid both problems. If individual conscious subjects are fundamental — not composed of micro-subjects, not differentiated from a cosmic subject — then there is no combination or decombination to explain, because unity is the starting point rather than an outcome. This is a relocation of the explanatory burden rather than its elimination: the Map must still say why unified subjects exist at all and how they pair with particular brains, questions the [substance/property dualism](/concepts/substance-property-dualism/) treatment takes up. What the Map gains is that it does not inherit the specific combination problem, whose proposed solutions remain contested.
 
 ### Instability
 
-Cutter (2019) argues that Russellian monism is not a stable resting place between physicalism and dualism. The epistemic arguments that motivate rejecting physicalism — the conceivability of [zombies](/concepts/philosophical-zombies/), the [knowledge argument](/concepts/knowledge-argument/) — apply equally to Russellian monism. If structural-functional duplicates could lack consciousness (against physicalism), then quiddity-structural duplicates could also lack consciousness (against Russellian monism). Kind (2015) reaches a related conclusion through different reasoning: she is inclined to see Russellian monism as "dividing into a version of dualism and a version of physicalism, both of which would be nontraditional in important respects." The [Revelation](/concepts/revelation-thesis/) literature adds a third line of pressure: Lin (2025, abstract) argues that the essence-versus-grounds defence of panpsychism under Revelation either fails to genuinely rescue it or rescues physicalism equally. The programme does not break free of the divide it claims to transcend.
+Cutter (2019) argues that Russellian monism is not a stable resting place between physicalism and dualism. The epistemic arguments that motivate rejecting physicalism — the conceivability of [zombies](/concepts/philosophical-zombies/), the [knowledge argument](/concepts/knowledge-argument/) — apply equally to Russellian monism. If structural-functional duplicates could lack consciousness (against physicalism), then quiddity-structural duplicates could also lack consciousness (against Russellian monism). Kind (2015) reaches a related conclusion through different reasoning: Kind is inclined to see Russellian monism as "dividing into a version of dualism and a version of physicalism, both of which would be nontraditional in important respects." The [Revelation](/concepts/revelation-thesis/) literature adds a third line of pressure: Lin (2025, abstract) argues that the essence-versus-grounds defence of panpsychism under Revelation either fails to genuinely rescue it or rescues physicalism equally. If these arguments hold, the programme stays within the divide it claims to transcend.
 
 In Cutter's framing, Russellian monism offers no comfortable resting place: one must turn back to physicalism or else march on to [dualism](/concepts/dualism/) (Cutter 2019). The Map has marched on.
 
