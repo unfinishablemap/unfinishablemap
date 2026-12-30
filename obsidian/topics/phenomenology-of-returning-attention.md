@@ -2,9 +2,9 @@
 title: "Phenomenology of Returning Attention"
 description: "The moment attention returns from wandering reveals a micro-structure of consciousness that materialism explains only by omitting its phenomenal character and illusionism must explain away."
 created: 2026-02-10
-modified: 2026-12-23
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-23T01:08:05+00:00
+ai_modified: 2026-12-30T05:37:09+00:00
 draft: false
 anchoring_audit_exempt: true  # 2026-09-24 audit flag verified false-high: 4 strong-assertion hits all calibrated (empirical, negated, or conceded); calibration is structural (illusionist boundary, identity-theory concession, Zeno ranked below post-decoherence selection, 'Neither is established'; comment refreshed 2026-12-23)
 topics:
@@ -30,7 +30,7 @@ related_articles:
   - "[[phenomenology-of-anticipation]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-10
 last_curated:
 last_deep_review: 2026-09-24T18:18:07+00:00
@@ -52,13 +52,13 @@ This is phenomenologically significant. During wandering, there is still experie
 
 Suddenly, you realise you have wandered. This moment — the noticing — has a distinctive phenomenal signature. It arrives with a quality of surprise or recognition: "Oh, I've been thinking about work." The noticing is typically not a decision. You did not choose to notice. It interrupts the wandering stream with a meta-cognitive flash that was not planned or directed.
 
-Hasenkamp et al. (2012) identified this moment in fMRI studies of meditators, who pressed a button whenever they realised they had wandered. Salience-network regions — anterior insula and anterior cingulate cortex — were active in the awareness interval, which precedes the shift in which executive-network regions re-engage. The brain's conflict-detection system fires first: something has gone wrong relative to the intention.
+Hasenkamp et al. (2012) identified this moment in fMRI studies of meditators, who pressed a button whenever they realised they had wandered. Salience-network regions — anterior insula and anterior cingulate cortex — were active in the awareness interval, which precedes the shift in which executive-network regions re-engage. The authors treat this activity as the act of detecting the lapse, but cannot say "with certainty" that it is not the cause of the detection.
 
 The phenomenology here is paradoxical. If consciousness was absorbed in wandering, who or what noticed the wandering? The noticing seems to emerge from a layer of awareness that was operative even during the absence of meta-awareness — a background monitoring that does not appear in experience until the moment it surfaces.
 
 ### Phase Three: Returning
 
-After noticing, you deliberately bring attention back to the intended object. This phase feels effortful. It has the character of [[phenomenology-of-agency-vs-passivity|agency]] — you are doing something, not merely undergoing it. The contrast with Phase Two is stark: noticing happened *to* you; returning is something *you do*.
+Typically, after noticing, you deliberately bring attention back to the intended object. This phase feels effortful. It has the character of [[phenomenology-of-agency-vs-passivity|agency]] — you are doing something, not merely undergoing it. The contrast with Phase Two is stark: noticing happened *to* you; returning is something *you do*.
 
 Neurally, Hasenkamp et al. found this shifting phase engaged elements of the executive network, including dorsolateral prefrontal cortex. Whether the [[attention-as-interface|frontal theta signature]] of willed attention marks the return is not shown: theta rose during self-reported mind-wandering in a 12-subject breath-counting study (Braboszcz & Delorme 2011), while expert meditators showed more frontal midline theta in meditation than in mind-wandering (Brandmeyer & Delorme 2018), both correlational contrasts between states.
 
@@ -76,7 +76,7 @@ Three possible accounts:
 
 The threshold account is the strongest physicalist alternative. But it faces its own version of the hard problem: why does crossing a neural threshold produce *that* phenomenal character — the distinctive surprise of recognition — rather than something else or nothing at all? Threshold-crossing explains *when* meta-awareness returns but not *what it is like* when it does. The gap in explanation mirrors the gap in experience.
 
-The Map favours the selection account. It preserves consciousness as genuinely involved in the noticing — not merely informed post hoc — while acknowledging that the noticing depends on neural mismatch signals. Consciousness and brain collaborate: the brain detects the mismatch; consciousness recognises it as mattering. Empirically, the three accounts predict similar neural and behavioural data: salience network activation followed by executive re-engagement. Because the observable signature is the same on all three readings, the choice among them is underdetermined by the evidence; it turns on whether phenomenal character is explanatorily relevant — and the Map holds that it is. The phenomenology of the return is compatible with both the selection reading and the threshold reading, and the Map's preference is a stance taken within that underdetermination, not a result forced by the data.
+The Map favours the selection account. It preserves consciousness as genuinely involved in the noticing — not merely informed post hoc — while acknowledging that the noticing depends on neural mismatch signals. Consciousness and brain collaborate: the brain detects the mismatch; consciousness recognises it as mattering. Empirically, the three accounts predict similar neural and behavioural data: salience network activation typically followed by executive re-engagement. Because the observable signature is the same on all three readings, the choice among them is underdetermined by the evidence; it turns on whether phenomenal character is explanatorily relevant — and the Map holds that it is. The phenomenology of the return is compatible with both the selection reading and the threshold reading, and the Map's preference is a stance taken within that underdetermination, not a result forced by the data.
 
 ## Contemplative Refinement
 
@@ -98,9 +98,11 @@ The Map's framework handles this naturally. Noticing is the brain presenting inf
 
 The asymmetry also illuminates why returning attention feels like genuine agency. It is not mere stimulus-response. Between noticing and returning, there is a moment — often very brief — where it seems the meditator could do something else: follow the new thought, give up the practice, shift to a different object. The returning is experienced as a choice, however rapid, and carries the [[phenomenology-of-choice-and-volition|phenomenal signature of choosing]].
 
+That sense could also arrive late. One of three possibilities in Schooler et al. (2011) is that wandering ends for other reasons, such as an unconscious monitoring process, and is then reconstructed, so that the sense of having caught it "could be an illusion of control". Extending this from catching the lapse to authoring the return is a further step, and it denies no experience, unlike the illusionism below. Some episodes may run this way; how a return feels cannot certify which ([[positions/agency-and-will#^p-a4|P-A4]]).
+
 ## What Returns?
 
-The phrase "returning attention" conceals an ambiguity. What exactly returns? Several things shift in sequence:
+The phrase "returning attention" conceals an ambiguity. What exactly returns? Several things shift, typically in sequence:
 
 - **Focus**: The perceptual spotlight narrows back to the intended object
 - **Meta-awareness**: The monitoring function re-engages
@@ -108,7 +110,7 @@ The phrase "returning attention" conceals an ambiguity. What exactly returns? Se
 - **Effort**: The phenomenal sense of trying reappears
 - **Temporal orientation**: Experience shifts from absorption in content (timeless wandering) to directed engagement (future-oriented attending) — the more profound form of alert atemporality cultivated in sustained practice is treated in [[non-temporal-consciousness]], where it bears on whether the deepest level of mind is constitutively temporal at all
 
-These aspects re-engage in the order the phases describe rather than all at once: meta-awareness with the noticing, then focus and effort with the return, within moments. The datum is the coupling: the order is fixed and the set is complete. A production theorist explains this as the salience network handing control from default-mode to executive regions. The order fits that reading as well as the Map's, which is a stance the sequence does not force: what returns is an entire mode of consciousness rather than a single faculty, a change in how consciousness relates to the brain.
+In a typical successful cycle, these aspects re-engage in the order the phases describe rather than all at once: meta-awareness with the noticing, then focus and effort with the return, within moments. That order is an idealisation: Hasenkamp et al. (2012) deny that the states "always occur in a strict serial manner", and a noticed lapse can end in renewed distraction. The datum is the usual coupling. A production theorist explains this as the salience network handing control from default-mode to executive regions. The usual order fits that reading as well as the Map's, which is a stance the sequence does not force: what returns, when the cycle completes, is an entire mode of consciousness rather than a single faculty, a change in how consciousness relates to the brain.
 
 This connects to the [[meditation-and-consciousness-modes|two-mode framework]]. Wandering is a partial version of passive mode — consciousness absorbed in content without active selection. Returning is the re-engagement of active selection mode. Each return in meditation is a micro-instance of the fundamental transition between witnessing and selecting.
 
@@ -174,4 +176,5 @@ What the return cycle does supply is the training gradient documented above. Dis
 1. Hasenkamp, W., Wilson-Mendenhall, C.D., Duncan, E. & Barsalou, L.W. (2012). Mind wandering and attention during focused meditation: A fine-grained temporal analysis of fluctuating cognitive states. *NeuroImage*, 59(1), 750-760.
 1. Lutz, A., Slagter, H.A., Dunne, J.D. & Davidson, R.J. (2008). Attention regulation and monitoring in meditation. *Trends in Cognitive Sciences*, 12(4), 163-169.
 1. Schooler, J.W. (2002). Re-representing consciousness: Dissociations between experience and meta-consciousness. *Trends in Cognitive Sciences*, 6(8), 339-344.
+1. Schooler, J.W., Smallwood, J., Christoff, K., Handy, T.C., Reichle, E.D. & Sayette, M.A. (2011). Meta-awareness, perceptual decoupling and the wandering mind. *Trends in Cognitive Sciences*, 15(7), 319-326.
 1. Smallwood, J. & Schooler, J.W. (2015). The science of mind wandering: Empirically navigating the stream of consciousness. *Annual Review of Psychology*, 66, 487-518.

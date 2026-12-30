@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 05:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/phenomenology-of-returning-attention]]
+- Return cycle presented as typical, not fixed in order; the claim that conflict detection fires first replaced by the authors own caveat (Hasenkamp et al. 2012); added the possibility that recovery precedes noticing (Schooler et al. 2011). Task 1 of 7 in the 2026-12-30 synthesis plan
+
 ## 2026-12-30 05:25 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2026-12-30
