@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-29 16:36:39+00:00
+ai_modified: 2026-12-30 08:37:05+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -17,14 +17,14 @@ concepts:
 - '[[default-mode-network]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-18
-date: &id001 2026-12-29
+date: &id001 2026-12-30
 description: Active selection and passive witnessing as two consciousness modes. Neuroscience
   tracks an effortful/effortless axis rather than two separate brain signatures.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 19:35:30+00:00
-lastmod: 2026-12-29 16:36:39+00:00
+lastmod: 2026-12-30 08:37:05+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -65,7 +65,7 @@ Meditation research distinguishes two broad families of practice that map onto t
 
 ### Focused Attention (FA) Meditation
 
-FA meditation—concentration on a single object like the breath or a mantra—engages active selection. The meditator notices when attention wanders and redirects it; the [micro-phenomenology of that return](/topics/phenomenology-of-returning-attention/)—wandering, noticing, returning—exhibits the passive-to-active mode transition in miniature.
+FA meditation—concentration on a single object like the breath or a mantra—engages active selection. The meditator notices when attention wanders and redirects it; the [micro-phenomenology of that return](/topics/phenomenology-of-returning-attention/)—wandering, noticing, returning—exhibits renewed active selection in miniature.
 
 Its attention-network engagement carries the expertise caveat above, and its theta increase is shared with open monitoring (Lomas et al., 2015), so theta marks meditation rather than selection.
 

@@ -4,7 +4,7 @@ description: "What happens when a wandering mind notices and returns: the phases
 created: 2026-02-10
 modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-30T07:36:44+00:00
+ai_modified: 2026-12-30T08:36:56+00:00
 draft: false
 anchoring_audit_exempt: true  # 2026-09-24 audit flag verified false-high: 4 strong-assertion hits all calibrated (empirical, negated, or conceded); calibration is structural (illusionist boundary, identity-theory concession, Zeno ranked below post-decoherence selection, 'Neither is established'; comment refreshed 2026-12-23)
 topics:
@@ -44,9 +44,9 @@ Careful introspective observation, particularly as trained in focused-attention 
 
 ### Phase One: Wandering
 
-Attention drifts from its intended object. In meditation, you set out to watch the breath, and at some point you are instead rehearsing a conversation or planning dinner. The crucial feature of this phase is *absence of awareness of the drift itself*. You do not experience the transition from focused to wandering — it simply happens without being noticed, a case of [[attention-and-the-consciousness-interface|attention-consciousness dissociation]] in miniature and a micro-instance of the [[transit-void|transit void]]: the cognitive stance required to observe the departure is the focused attention whose loss constitutes the departure. That article examines this unwitnessed capture in detail, showing how ERP timing (MMN, P3a, P3b) and probe-caught paradigms give third-person grain to a first-person dark event.
+Attention drifts from its intended object. In meditation, you set out to watch the breath, and at some point you are instead rehearsing a conversation or planning dinner. Wandering can also be intended, or noticed while it goes on; this article concerns drift that is neither. The crucial feature of this phase is *absence of awareness of the drift itself*. You do not experience the transition from focused to wandering — it simply happens without being noticed, a case of [[attention-and-the-consciousness-interface|attention-consciousness dissociation]] in miniature and a micro-instance of the [[transit-void|transit void]]: the cognitive stance required to observe the departure is the focused attention whose loss constitutes the departure. That article examines this unwitnessed capture in detail, showing how ERP timing (MMN, P3a, P3b) and probe-caught paradigms give third-person grain to a first-person dark event.
 
-This is phenomenologically significant. During wandering, there is still experience — you are thinking, imagining, worrying — but [[witness-consciousness|meta-awareness]] is absent. (The broader relationship between [[metacognition]], metarepresentation, and consciousness clarifies why this dissociation is possible: meta-awareness is a capacity consciousness enables, not consciousness itself.) You are absorbed in the content without monitoring whether the content is what you intended to attend to — a micro-instance of the [[disappearance-voids|absorption void]], where the immersive character of experience blocks the very stance needed to observe it. The [[default-mode-network]] is active, generating self-referential narratives, but the oversight function has disengaged. Schooler (2002) calls this the dissociation between experience and *meta-consciousness*: you are conscious, but not conscious *of* being conscious in the relevant monitoring sense.
+This is phenomenologically significant. During wandering, there is still experience — you are thinking, imagining, worrying — but [[witness-consciousness|meta-awareness]] is absent. (The broader relationship between [[metacognition]], metarepresentation, and consciousness clarifies why this dissociation is possible: meta-awareness is a capacity consciousness enables, not consciousness itself.) You are absorbed in the content without monitoring whether the content is what you intended to attend to — a micro-instance of the [[disappearance-voids|absorption void]], where the immersive character of experience blocks the very stance needed to observe it. The [[default-mode-network]] is active, generating self-referential narratives, but monitoring of where attention is has lapsed. Schooler (2002) calls this the dissociation between experience and *meta-consciousness*: you are conscious, but not conscious *of* being conscious in the relevant monitoring sense.
 
 ### Phase Two: Noticing
 
@@ -64,7 +64,7 @@ Neurally, Hasenkamp et al. found this shifting phase engaged elements of the exe
 
 ## Why the Gap Matters
 
-The transition from Phase One to Phase Two contains a philosophical puzzle. During wandering, meta-awareness was absent. Then, without any deliberate act, meta-awareness returned. What bridged the gap?
+The transition from Phase One to Phase Two contains a philosophical puzzle. During unnoticed wandering, meta-awareness was absent. Then, without any deliberate act, meta-awareness returned. What bridged the gap?
 
 Three possible accounts:
 
@@ -80,11 +80,11 @@ The Map favours the selection account. It preserves consciousness as genuinely i
 
 ## Contemplative Refinement
 
-Meditation training progressively transforms all three phases. Practice-driven neural restructuring accounts for this transformation on a physicalist view, so the selection reading interprets the change without evidencing the Map's tenets.
+Meditation training is reported to transform all three phases. Practice-driven neural restructuring accounts for any such transformation on a physicalist view, so the selection reading interprets the change without evidencing the Map's tenets.
 
-**Shortening the gap**: Experienced meditators report that the wandering phase grows shorter with practice. The interval between losing and noticing diminishes, and Lutz et al. (2008) describe advanced practitioners as having an especially acute ability to notice when the mind has wandered. Hasenkamp et al. (2012) found that activation across the phases of the cycle was modulated by lifetime meditation experience, with default-mode activity in high-practice meditators falling below baseline after noticing, which the authors read as faster disengagement. The meta-awareness function becomes more responsive, as though practice strengthens the background monitoring.
+**Shortening the gap**: Experienced meditators report that the wandering phase grows shorter with practice. Lutz et al. (2008), in a review, describe advanced practitioners as having an especially acute ability to notice when the mind has wandered. Hasenkamp et al. (2012) found that activation across the phases of the cycle was modulated by lifetime meditation experience, with default-mode activity in high-practice meditators falling below baseline after noticing, which the authors read as faster disengagement. Their design could not measure the interval itself, since nothing marks when wandering begins. Evidence on how often attention lapses is mixed: experts reported less frequent wandering than non-experts (Brandmeyer & Delorme 2018), while eight weeks of training did not reduce lapses in a pre-registered study of 41 people (Rodriguez-Larios, Foong Wong & Lim 2024).
 
-**Softening the noticing**: Beginners often experience noticing with self-criticism — "I wandered again, I'm doing this wrong." Advanced practitioners describe noticing without judgement, a bare registering that attention has moved. The emotional charge diminishes while the clarity of recognition increases. This parallels the development of [[witness-consciousness|witness consciousness]]: a capacity to observe without evaluating.
+**Softening the noticing**: Beginners often experience noticing with self-criticism — "I wandered again, I'm doing this wrong." Advanced practitioners describe noticing without judgement, a bare registering that attention has moved. By their account the emotional charge diminishes; whether recognition also becomes more accurate is a separate question. Such noticing parallels the development of [[witness-consciousness|witness consciousness]]: a capacity to observe without evaluating.
 
 **Effortless returning**: Early in practice, returning attention requires muscular effort — a sense of hauling the mind back. Later, returning becomes gentler, more like releasing a grip than forcing a shift. The [[meditation-and-consciousness-modes|FA-to-OM progression]] mirrors this: initial effortful selection gives way to a lighter mode of re-engagement.
 
@@ -108,11 +108,11 @@ The phrase "returning attention" conceals an ambiguity. What exactly returns? Se
 - **Meta-awareness**: The monitoring function re-engages
 - **Intention**: The original plan ("watch the breath") reasserts itself
 - **Effort**: The phenomenal sense of trying reappears
-- **Temporal orientation**: Experience shifts from absorption in content (timeless wandering) to directed engagement (future-oriented attending) — the more profound form of alert atemporality cultivated in sustained practice is treated in [[non-temporal-consciousness]], where it bears on whether the deepest level of mind is constitutively temporal at all
+- **Temporal orientation**: Experience shifts from absorption in content (wandering that loses track of time) to directed engagement (future-oriented attending) — the more profound form of alert atemporality cultivated in sustained practice is treated in [[non-temporal-consciousness]], where it bears on whether the deepest level of mind is constitutively temporal at all
 
 In a typical successful cycle, these aspects re-engage in the order the phases describe rather than all at once: meta-awareness with the noticing, then focus and effort with the return, within moments. That order is an idealisation: Hasenkamp et al. (2012) deny that the states "always occur in a strict serial manner", and a noticed lapse can end in renewed distraction. The datum is the usual coupling. A production theorist explains this as the salience network handing control from default-mode to executive regions. The usual order fits that reading as well as the Map's, which is a stance the sequence does not force: what returns, when the cycle completes, is an entire mode of consciousness rather than a single faculty, a change in how consciousness relates to the brain.
 
-This connects to the [[meditation-and-consciousness-modes|two-mode framework]]. Wandering is a partial version of passive mode — consciousness absorbed in content without active selection. Returning is the re-engagement of active selection mode. Each return in meditation is a micro-instance of the fundamental transition between witnessing and selecting.
+This connects to the [[meditation-and-consciousness-modes|two-mode framework]]. Wandering shares with passive mode a lack of deliberate selection, but it lacks what defines witnessing: contents are observed there without absorption, whereas a wandering mind is absorbed in them. Returning is the re-engagement of active selection mode. Each return in meditation is a micro-instance of the transition from undirected experience to selecting.
 
 ## The Meditator's Laboratory
 
@@ -137,7 +137,7 @@ The objection cannot be closed by insisting that something must undergo the illu
 
 Illusionism's own account is unfinished, though: Gorbachev & Frankish report "no consensus among illusionists as to the exact nature" of the distortion and encourage empirical research on it. Practice may bear on their dispellability dimension. On the Map's suggestion, if training dispelled the distortion, expert reports might drift toward functional description, though vocabulary can outlast an illusion.
 
-What the return cycle does supply is the training gradient reported above: a shorter gap, a noticing without its evaluative charge, an effort softened into release. Some of this is a change in the state reported, and none of it shows a gain in accuracy about phenomenal character. An illusionist can grant that practice improves the discrimination of focused from wandering states, and a self-model trained on a tradition's vocabulary [[meditation-and-consciousness-modes|would sharpen whether or not it tracks anything]]. The gradient is therefore consonant with the Map's reading without telling against illusionism. The neural correlates cited above track the functional transitions, which the illusionist already grants; nothing in them shows that the refined reports track phenomenal rather than quasi-phenomenal properties, and an illusionist who holds that refined reports track refined misrepresentation is not thereby refuted. The disagreement sits at the framework boundary.
+What the return cycle does supply is the training gradient reported above: a gap said to shorten, a noticing without its evaluative charge, an effort softened into release. Some of this is a change in the state reported, and none of it shows a gain in accuracy about phenomenal character. An illusionist can grant that practice improves the discrimination of focused from wandering states, and a self-model trained on a tradition's vocabulary [[meditation-and-consciousness-modes|would sharpen whether or not it tracks anything]]. The gradient is therefore consonant with the Map's reading without telling against illusionism. The neural correlates cited above track the functional transitions, which the illusionist already grants; nothing in them shows that the refined reports track phenomenal rather than quasi-phenomenal properties, and an illusionist who holds that refined reports track refined misrepresentation is not thereby refuted. The disagreement sits at the framework boundary.
 
 ## Relation to Site Perspective
 
@@ -175,6 +175,7 @@ What the return cycle does supply is the training gradient reported above: a sho
 1. Gorbachev, M. & Frankish, K. (2025). Illusionism and the distortion thesis. *Synthese*, 205(6), 247.
 1. Hasenkamp, W., Wilson-Mendenhall, C.D., Duncan, E. & Barsalou, L.W. (2012). Mind wandering and attention during focused meditation: A fine-grained temporal analysis of fluctuating cognitive states. *NeuroImage*, 59(1), 750-760.
 1. Lutz, A., Slagter, H.A., Dunne, J.D. & Davidson, R.J. (2008). Attention regulation and monitoring in meditation. *Trends in Cognitive Sciences*, 12(4), 163-169.
+1. Rodriguez-Larios, J., Foong Wong, K. & Lim, J. (2024). Assessing the effects of an 8-week mindfulness training program on neural oscillations and self-reports during meditation practice. *PLOS ONE*, 19(6), e0299275.
 1. Sandved-Smith, L., Hesp, C., Mattout, J., Friston, K., Lutz, A. & Ramstead, M.J.D. (2021). Towards a computational phenomenology of mental action: modelling meta-awareness and attentional control with deep parametric active inference. *Neuroscience of Consciousness*, 2021(1), niab018.
 1. Schooler, J.W. (2002). Re-representing consciousness: Dissociations between experience and meta-consciousness. *Trends in Cognitive Sciences*, 6(8), 339-344.
 1. Schooler, J.W., Smallwood, J., Christoff, K., Handy, T.C., Reichle, E.D. & Sayette, M.A. (2011). Meta-awareness, perceptual decoupling and the wandering mind. *Trends in Cognitive Sciences*, 15(7), 319-326.

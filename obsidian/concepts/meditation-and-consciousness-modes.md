@@ -2,9 +2,9 @@
 title: "Meditation and Consciousness Modes"
 description: "Active selection and passive witnessing as two consciousness modes. Neuroscience tracks an effortful/effortless axis rather than two separate brain signatures."
 created: 2026-01-18
-modified: 2026-12-29
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-29T16:36:39+00:00
+ai_modified: 2026-12-30T08:37:05+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -62,7 +62,7 @@ Meditation research distinguishes two broad families of practice that map onto t
 
 ### Focused Attention (FA) Meditation
 
-FA meditation—concentration on a single object like the breath or a mantra—engages active selection. The meditator notices when attention wanders and redirects it; the [[phenomenology-of-returning-attention|micro-phenomenology of that return]]—wandering, noticing, returning—exhibits the passive-to-active mode transition in miniature.
+FA meditation—concentration on a single object like the breath or a mantra—engages active selection. The meditator notices when attention wanders and redirects it; the [[phenomenology-of-returning-attention|micro-phenomenology of that return]]—wandering, noticing, returning—exhibits renewed active selection in miniature.
 
 Its attention-network engagement carries the expertise caveat above, and its theta increase is shared with open monitoring (Lomas et al., 2015), so theta marks meditation rather than selection.
 

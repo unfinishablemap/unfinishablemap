@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 08:37 UTC - refine-draft
+- **Status**: Success
+- **Output** (2): topics/phenomenology-of-returning-attention (3,703 words), concepts/meditation-and-consciousness-modes (3,498)
+- Shorter interval now given as practitioner report, with mixed evidence on lapse frequency (Rodriguez-Larios, Foong Wong and Lim 2024 added, abstract read); absorbed wandering no longer classed as witnessing; scope limited to unnoticed drift. One matching phrase changed in meditation-and-consciousness-modes. Task 5 of 7 in the 2026-12-30 synthesis plan
+
 ## 2026-12-30 08:21 UTC - harvest-research-subjects
 - **Status**: Success
 - **Output**: none (3 outer reviews of 2026-12-30 scanned, 0 subjects minted: the gaps they name are faults on topics/phenomenology-of-returning-attention with open or finished tasks, and attention schema theory, active inference and cross-traditional comparison already have pages)
