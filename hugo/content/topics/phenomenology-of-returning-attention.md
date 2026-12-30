@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-10
-ai_modified: 2026-12-30 05:37:09+00:00
+ai_modified: 2026-12-30 05:51:37+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-24 18:18:07+00:00
-lastmod: 2026-12-30 05:37:09+00:00
+lastmod: 2026-12-30 05:51:37+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -98,7 +98,7 @@ These changes have neural correlates, though not a simple monotonic one. Brefczy
 
 A central question: who is the author of the return? Phase Three — the deliberate re-engagement — feels authored. But Phase Two — the noticing — does not. This asymmetry within a single micro-event challenges accounts that treat all of attention as either fully voluntary or fully automatic.
 
-The Map's framework handles this naturally. Noticing is the brain presenting information to consciousness: "attention has wandered." This is the ascending, physical-to-mental direction. Returning is consciousness acting on that information: "redirect to the breath." This is the descending, mental-to-physical direction. This two-directional structure within a single attentional event is what the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet would lead one to expect—though the neural and threshold accounts below accommodate the same structure, so the fit is consistency with the tenet rather than a prediction the tenet alone makes.
+The Map's framework handles this naturally. Noticing is the brain presenting information to consciousness: "attention has wandered." This is the ascending, physical-to-mental direction. Returning is consciousness acting on that information: "redirect to the breath." This is the descending, mental-to-physical direction. This two-directional structure within a single attentional event is what the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet would lead one to expect—though the neural and threshold accounts above accommodate the same structure, so the fit is consistency with the tenet rather than a prediction the tenet alone makes.
 
 The asymmetry also illuminates why returning attention feels like genuine agency. It is not mere stimulus-response. Between noticing and returning, there is a moment — often very brief — where it seems the meditator could do something else: follow the new thought, give up the practice, shift to a different object. The returning is experienced as a choice, however rapid, and carries the [phenomenal signature of choosing](/concepts/phenomenology-of-choice-and-volition/).
 
@@ -147,9 +147,9 @@ What the return cycle does supply is the training gradient documented above. Dis
 
 **[Dualism](/tenets/#dualism)**: The gap between wandering and noticing shows that experience and meta-awareness come apart: the meditator was conscious throughout wandering, yet the monitoring relation was missing. An identity theorist can map this onto the disengagement of particular monitoring networks, so the dissociation alone does not refute identity. What the Map draws from it is a structural point: consciousness is not identical to the stream of thought but can stand in different relations to that stream, and the return is a change in that relation rather than merely a change in content.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: On the Map's reading, the three-phase structure exemplifies bidirectional causation within a single attentional event. The brain generates the mismatch signal (physical to mental). Consciousness recognises and acts on it (mental to physical). Neither direction alone produces the return.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: On the Map's reading, the three-phase structure exemplifies bidirectional causation within a single attentional event. The brain generates the mismatch signal (physical to mental). Consciousness recognises and acts on it (mental to physical). On this reading, neither direction alone produces the return.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The effortful quality of Phase Three — returning attention to its object — is consistent with consciousness biasing otherwise indeterminate neural outcomes. The Map's leading candidate for that bias is [post-decoherence selection](/apex/post-decoherence-selection-programme/); the [quantum Zeno effect](/concepts/mental-effort/) is ranked below it ([P-Q4](/positions/quantum-interface/#p-q4)) and faces challenges from decoherence timescales. Neither is established. The phenomenology shows that returning feels like intervention; it cannot certify that consciousness does the work, or that it idles, since the faculty in question would run the check ([P-A4](/positions/agency-and-will/#p-a4)). The progression from effortful to effortless returning with practice suggests that the neural substrate becomes better trained to maintain intended patterns, requiring less conscious intervention over time.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The effortful quality of Phase Three — returning attention to its object — is consistent with consciousness biasing otherwise indeterminate neural outcomes. The Map's leading candidate for that bias is [post-decoherence selection](/apex/post-decoherence-selection-programme/); the [quantum Zeno effect](/concepts/mental-effort/) is ranked below it ([P-Q4](/positions/quantum-interface/#p-q4)) and faces challenges from decoherence timescales. Neither is established. The phenomenology shows that returning feels like intervention; it cannot certify that consciousness does the work, or that it idles, since the faculty in question would run the check ([P-A4](/positions/agency-and-will/#p-a4)). The reported progression from effortful to effortless returning is compatible with a trained substrate needing less intervention, with selection that continues against less resistance, and with automatisation; felt ease cannot tell these apart, for the same reason.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: The Map reads each return as a genuine selection: consciousness directs attention *here* rather than *there*. Many-worlds defenders argue that selection remains real within each branch — the version of you who returned genuinely chose to return. Felt openness cannot decide between the two pictures, since a branch-relative agent would feel the same. The Map's rejection rests on the indexical objection: under MWI every return happens in some branch, and nothing in the formalism makes *this* return the one I made rather than a counterpart's.
 

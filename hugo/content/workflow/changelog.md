@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 05:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)
+- Effortless returning is no longer read as evidence of less conscious intervention: three compatible readings are given, and felt ease cannot tell them apart. Task 2 of 7 in the 2026-12-30 synthesis plan
+
 ## 2026-12-30 05:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)
