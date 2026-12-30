@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 11:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [marginal-organism-scope-of-value-sensitive-selection](/topics/marginal-organism-scope-of-value-sensitive-selection/)
+- Levin no longer said to decline to assert experience: the measurements leave it open, and Levin infers consciousness is very widely present, which the Map declines
+
 ## 2026-12-30 10:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [status-of-content](/concepts/status-of-content/)

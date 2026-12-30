@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-05
-ai_modified: 2026-11-09 14:20:29+00:00
-ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1
+ai_modified: 2026-12-30 11:06:42+00:00
+ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[minimal-consciousness]]'
@@ -11,7 +11,7 @@ concepts:
 - '[[explanatory-gap]]'
 - '[[evidential-status-discipline]]'
 created: 2026-06-05
-date: &id001 2026-08-27
+date: &id001 2026-12-30
 description: Where does valence-denominated conscious selection bottom out—rat, nematode,
   Hydra, slime mould? A calibrated boundary problem the Map cannot yet resolve, only
   constrain.
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-27 10:49:43+00:00
-lastmod: 2026-11-09 14:20:29+00:00
+lastmod: 2026-12-30 11:06:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -72,7 +72,7 @@ The acellular slime mould *Physarum polycephalum*—a single giant multinucleate
 
 The slime mould forces a clean disjunction. *Either* valenced-looking behaviour can be produced by wholly value-blind, mechanistic processes—in which case approach/avoidance is **not** a reliable marker of value-sensitive selection anywhere, weakening the inference up the whole ladder—*or* the Map must extend conscious value-sensitive selection to a brainless cell, which strains the framework past any specified interface on either reading—present affect shrinks the ask to a brainless cell that *feels*, but the interface it needs is no better specified. The Map takes the first horn: *Physarum* demonstrates that valence-*like* behaviour underdetermines value-*sensitive selection*—the most defensible reading, and one that cuts against over-attribution.
 
-Between *Hydra*'s diffuse net and *Physarum*'s single cell sits a rung this ladder skips: the **multicellular, non-neural** case. [Plants](/topics/plant-cognition-and-the-plant-neurobiology-debate/) fill it—many-celled organisms that count (the Venus flytrap's action-potential tally), hold short-term electrical memory, and run systemic wound signalling, all without neurons, yet with even less claim to experience than the slime mould. They press the same disjunction from richer territory: more sophisticated non-neural processing, still no evidence of felt value. And [Levin's bioelectric programme](/topics/basal-and-bioelectric-cognition/) presses it from the opposite side—flatworm voltage memory and self-replicating xenobots supply engineering-grade *agency* whose *experience* even the principal investigator declines to assert, hardening the case that goal-directed behaviour is no reliable marker of value-sensitive selection.
+Between *Hydra*'s diffuse net and *Physarum*'s single cell sits a rung this ladder skips: the **multicellular, non-neural** case. [Plants](/topics/plant-cognition-and-the-plant-neurobiology-debate/) fill it—many-celled organisms that count (the Venus flytrap's action-potential tally), hold short-term electrical memory, and run systemic wound signalling, all without neurons, yet with even less claim to experience than the slime mould. They press the same disjunction from richer territory: more sophisticated non-neural processing, still no evidence of felt value. And [Levin's bioelectric programme](/topics/basal-and-bioelectric-cognition/) presses it from the opposite side—flatworm voltage memory and self-replicating xenobots supply engineering-grade *agency* while the measurements leave *experience* open. Levin infers that consciousness of some degree is very widely present, an inference the Map declines. On the Map's reading the case hardens the point that goal-directed behaviour is no reliable marker of value-sensitive selection.
 
 An orthogonal rung sits beside this descent: [teleost fish](/topics/fish-sentience-and-the-teleost-pain-debate/) are full vertebrates—nervous system, nociceptors, flexible behaviour present—so they remove no prerequisite. What they vary is neural *architecture*: fish lack the laminated neocortex that houses the mammalian pain network, and skeptics infer from that absence that fish nociception is unfelt. That inference is the cortical-necessity premise in its sharpest published form, and the ladder's cleanest test of whether a specific structure, rather than neural processing in general, is necessary for felt value.
 

@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 11:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/marginal-organism-scope-of-value-sensitive-selection]]
+- Levin no longer said to decline to assert experience: the measurements leave it open, and Levin infers consciousness is very widely present, which the Map declines
+
 ## 2026-12-30 10:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/status-of-content]]
