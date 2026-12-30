@@ -37,6 +37,18 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P3: Research Robustness analysis and the discordance objection to convergent evidence
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (outer/optimistic review) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-30-evidence-and-method-wing.md, uncovered subject 1: the Map presents cross-mechanism convergence as its own pattern, but philosophy of science has a literature on robustness and a standard objection, that varied evidence is often discordant and that robustness arguments can mislead (Stegenga 2009, read in abstract only). FOLD, not a new article: sections are full; host concepts/cross-mechanism-convergence (2,731 of 3,500 on 2026-12-30), after its paragraph on what the pattern adds to replication. The ketamine row, which inverts the memory ordering, is a discordant case on the host page itself. Also test topics/epistemology-of-convergence-arguments as the better host. Wimsatt, Levins and Orzack and Sober are unverified LEADS. Report whether the objection weakens the Map argument; do not assume it can be answered. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/robustness-analysis-and-discordant-evidence-2026-12-30.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'robustness-analysis-and-discordant-evidence' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-12-30
+
+### P3: Research Whether desires can be conscious given their direction of fit
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (outer/optimistic review) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. optimistic-2026-12-30-evidence-and-method-wing.md, uncovered subject 2: Hulse, Read and Schroeder (2004), The impossibility of conscious desire, are reported in the SEP entry Desire as arguing that the direction of fit of desire is incompatible with that of elements of consciousness. This bears on concepts/direction-of-fit, which suggests that phenomenal character grounds fit. FOLD, not a new article: sections are full; host concepts/direction-of-fit (2,181 of 3,500 on 2026-12-30), Challenges section. Check first whether the open P3 on grounding the norm (that page, L67 and L109) has landed; the fold should follow it. Only the SEP report has been read: open the paper and published replies, state the argument fairly, and say if it goes unanswered. Target section: concepts (cap headroom confirmed at harvest). Output a research note to obsidian/research/conscious-desire-and-direction-of-fit-2026-12-30.md; the research→expand-topic chain may then create a new concepts/ article. Dedupe: no live/archived article and no existing research note for 'conscious-desire-and-direction-of-fit' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
+- **Source**: research-harvest
+- **Generated**: 2026-12-30
+
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
