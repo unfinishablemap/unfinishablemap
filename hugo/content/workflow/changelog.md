@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 06:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)
+- Active-inference model of the return cycle (Sandved-Smith et al. 2021) named as the strongest physicalist rival; neural account no longer treated as making noticing inert; non-conscious monitoring stated; the selection account said not to derive the felt character either. Task 3 of 7 in the 2026-12-30 synthesis plan
+
 ## 2026-12-30 05:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)

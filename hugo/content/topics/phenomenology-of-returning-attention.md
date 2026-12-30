@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-10
-ai_modified: 2026-12-30 05:51:37+00:00
+ai_modified: 2026-12-30 06:06:54+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-24 18:18:07+00:00
-lastmod: 2026-12-30 05:51:37+00:00
+lastmod: 2026-12-30 06:06:54+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -58,7 +58,7 @@ Suddenly, you realise you have wandered. This moment — the noticing — has a 
 
 Hasenkamp et al. (2012) identified this moment in fMRI studies of meditators, who pressed a button whenever they realised they had wandered. Salience-network regions — anterior insula and anterior cingulate cortex — were active in the awareness interval, which precedes the shift in which executive-network regions re-engage. The authors treat this activity as the act of detecting the lapse, but cannot say "with certainty" that it is not the cause of the detection.
 
-The phenomenology here is paradoxical. If consciousness was absorbed in wandering, who or what noticed the wandering? The noticing seems to emerge from a layer of awareness that was operative even during the absence of meta-awareness — a background monitoring that does not appear in experience until the moment it surfaces.
+The phenomenology here is paradoxical. If consciousness was absorbed in wandering, who or what noticed the wandering? The noticing seems to emerge from something operative even during the absence of meta-awareness — a background monitoring that does not appear in experience until the moment it surfaces. Schooler (2002) takes the monitor to be a "tacit system", outside consciousness.
 
 ### Phase Three: Returning
 
@@ -72,13 +72,13 @@ The transition from Phase One to Phase Two contains a philosophical puzzle. Duri
 
 Three possible accounts:
 
-**The neural account**: The salience network detected a mismatch between current activity (mind-wandering) and the maintained intention (watch the breath). No consciousness required for the detection — the brain's conflict-monitoring systems did the work, and consciousness was merely informed of the result. But this account makes the noticing phenomenologically inert — a message arriving at a passive receiver — and struggles to explain why noticing carries the distinctive quality of *recognition*, as though something that was already oriented toward the breath detected the deviation.
+**The neural account**: The salience network detected a mismatch between current activity (mind-wandering) and the maintained intention (watch the breath). No consciousness required for the detection — the brain's conflict-monitoring systems did the work, and consciousness was merely informed of the result. If conscious noticing then does nothing, it is a message arriving at a passive receiver; but a physicalist can hold that the noticing is itself a neural process that redirects behaviour. Either way the account struggles to explain why noticing carries the distinctive quality of *recognition*, as though something that was already oriented toward the breath detected the deviation.
 
 **The threshold account**: Meta-awareness was partially operative throughout wandering but below an experiential threshold. When the mismatch signal grew strong enough, it crossed into experience. On this view, the gap in awareness is a gap in *reportable* awareness, not a gap in awareness itself.
 
-**The selection account**: Consciousness maintained a background orientation — a "standing intention" to watch the breath — that operated even during wandering. When the brain's option-generation presented the contrast between current state and intention, consciousness recognised the mismatch and surfaced it into meta-awareness. The noticing is the moment consciousness re-engages with its own interface.
+**The selection account**: Consciousness maintained a background orientation — a "standing intention" to watch the breath — that operated even during wandering, though a rival can say it was kept without awareness, and [reports of background states](/concepts/contemplative-epistemology/) are weak evidence. When the brain's option-generation presented the contrast between current state and intention, consciousness recognised the mismatch and surfaced it into meta-awareness. The noticing is the moment consciousness re-engages with its own interface.
 
-The threshold account is the strongest physicalist alternative. But it faces its own version of the hard problem: why does crossing a neural threshold produce *that* phenomenal character — the distinctive surprise of recognition — rather than something else or nothing at all? Threshold-crossing explains *when* meta-awareness returns but not *what it is like* when it does. The gap in explanation mirrors the gap in experience.
+The strongest physicalist alternative is more developed than the threshold account. Sandved-Smith et al. (2021) simulate the cycle in [active inference](/apex/the-predictive-processing-rival/), with meta-awareness as a third level that sets how precisely attentional states are tracked. Their agent "does not realize their mind has wandered until the contents of their perception changes", and then redirects attention. The model awaits fitting to behavioural and neural data. It and its neighbour, [attention schema theory](/concepts/attention-schema-theory/), face a version of the hard problem: why does crossing a threshold, or updating an estimate, produce *that* phenomenal character — the distinctive surprise of recognition — rather than something else or nothing at all? Such models address *when* meta-awareness returns but not *what it is like* when it does. The selection account does not derive that character either.
 
 The Map favours the selection account. It preserves consciousness as genuinely involved in the noticing — not merely informed post hoc — while acknowledging that the noticing depends on neural mismatch signals. Consciousness and brain collaborate: the brain detects the mismatch; consciousness recognises it as mattering. Empirically, the three accounts predict similar neural and behavioural data: salience network activation typically followed by executive re-engagement. Because the observable signature is the same on all three readings, the choice among them is underdetermined by the evidence; it turns on whether phenomenal character is explanatorily relevant — and the Map holds that it is. The phenomenology of the return is compatible with both the selection reading and the threshold reading, and the Map's preference is a stance taken within that underdetermination, not a result forced by the data.
 
@@ -96,7 +96,7 @@ These changes have neural correlates, though not a simple monotonic one. Brefczy
 
 ## The Authorship Question
 
-A central question: who is the author of the return? Phase Three — the deliberate re-engagement — feels authored. But Phase Two — the noticing — does not. This asymmetry within a single micro-event challenges accounts that treat all of attention as either fully voluntary or fully automatic.
+A central question: who is the author of the return? Phase Three — the deliberate re-engagement — feels authored. But Phase Two — the noticing — does not. This asymmetry within a single micro-event sits badly with any account that treats all of attention as either fully voluntary or fully automatic.
 
 The Map's framework handles this naturally. Noticing is the brain presenting information to consciousness: "attention has wandered." This is the ascending, physical-to-mental direction. Returning is consciousness acting on that information: "redirect to the breath." This is the descending, mental-to-physical direction. This two-directional structure within a single attentional event is what the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet would lead one to expect—though the neural and threshold accounts above accommodate the same structure, so the fit is consistency with the tenet rather than a prediction the tenet alone makes.
 
@@ -153,7 +153,7 @@ What the return cycle does supply is the training gradient documented above. Dis
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: The Map reads each return as a genuine selection: consciousness directs attention *here* rather than *there*. Many-worlds defenders argue that selection remains real within each branch — the version of you who returned genuinely chose to return. Felt openness cannot decide between the two pictures, since a branch-relative agent would feel the same. The Map's rejection rests on the indexical objection: under MWI every return happens in some branch, and nothing in the formalism makes *this* return the one I made rather than a counterpart's.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: A purely neural account of the return cycle is possible in principle — mismatch detection triggers executive control resets, no consciousness required. But this account leaves unexplained why the noticing *feels like* surprise, why the returning *feels like* effort, and why the noticing represents the interval just past as absence. The phenomenal character of these moments is precisely what physical description omits, and the economy of dismissing it as explanatorily irrelevant decides nothing.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: A purely neural account of the return cycle is possible in principle — mismatch detection triggers executive control resets, no consciousness required. But this account leaves unexplained why the noticing *feels like* surprise and why the returning *feels like* effort. The phenomenal character of these moments is precisely what physical description omits, and the economy of dismissing it as explanatorily irrelevant decides nothing.
 
 ## Further Reading
 
@@ -179,6 +179,7 @@ What the return cycle does supply is the training gradient documented above. Dis
 1. Gorbachev, M. & Frankish, K. (2025). Illusionism and the distortion thesis. *Synthese*, 205(6), 247.
 1. Hasenkamp, W., Wilson-Mendenhall, C.D., Duncan, E. & Barsalou, L.W. (2012). Mind wandering and attention during focused meditation: A fine-grained temporal analysis of fluctuating cognitive states. *NeuroImage*, 59(1), 750-760.
 1. Lutz, A., Slagter, H.A., Dunne, J.D. & Davidson, R.J. (2008). Attention regulation and monitoring in meditation. *Trends in Cognitive Sciences*, 12(4), 163-169.
+1. Sandved-Smith, L., Hesp, C., Mattout, J., Friston, K., Lutz, A. & Ramstead, M.J.D. (2021). Towards a computational phenomenology of mental action: modelling meta-awareness and attentional control with deep parametric active inference. *Neuroscience of Consciousness*, 2021(1), niab018.
 1. Schooler, J.W. (2002). Re-representing consciousness: Dissociations between experience and meta-consciousness. *Trends in Cognitive Sciences*, 6(8), 339-344.
 1. Schooler, J.W., Smallwood, J., Christoff, K., Handy, T.C., Reichle, E.D. & Sayette, M.A. (2011). Meta-awareness, perceptual decoupling and the wandering mind. *Trends in Cognitive Sciences*, 15(7), 319-326.
 1. Smallwood, J. & Schooler, J.W. (2015). The science of mind wandering: Empirically navigating the stream of consciousness. *Annual Review of Psychology*, 66, 487-518.
