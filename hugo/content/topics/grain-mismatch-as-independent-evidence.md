@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-07
-ai_modified: 2026-12-24 23:07:02+00:00
-ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-30 00:21:46+00:00
+ai_system: claude-opus-4-8+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[grain-mismatch]]'
@@ -13,7 +13,7 @@ concepts:
 - '[[interface-heterogeneity]]'
 - '[[causal-closure]]'
 created: 2026-04-07
-date: &id001 2026-12-24
+date: &id001 2026-12-30
 description: 'Spatial, temporal, and informational grain mismatches support dualism:
   independent in their falsifiers, though one shared phenomenal source discounts the
   count.'
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-11 09:44:33+00:00
-lastmod: 2026-12-24 23:07:02+00:00
+lastmod: 2026-12-30 00:21:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -59,13 +59,13 @@ Peripheral sensory capacity runs at roughly 10⁹ bits per second. Conscious dec
 
 This third mismatch is independent of the first two: even if phenomenal space were discrete and phenomenal time periodic, dissolving both, the compression ratio would remain.
 
-The informational mismatch generates its own prediction. If the compression ratio is a property of the mind-brain *interface* rather than of neural architecture, brain-side optimisation should not change it. Zheng and Meister's survey is consistent with this: well-practised subjects and world-record holders still land near 10 bits per second. Sauerbrei and Pruszynski (2025) add that unconscious processing for real-time motor control substantially exceeds the limit, which appears to hold for high-level cognitive functions — so it is no brain-wide ceiling but sits where consciousness participates. Both teams are physicalists who locate that ceiling in neural architecture, and a fixed neural bottleneck would also resist training; the interface reading is the Map's, and only interventions that alter the architecture itself (Prediction 2 below) could separate the two.
+The informational mismatch generates its own prediction. If the compression ratio is a property of the mind-brain *interface* rather than of neural architecture, brain-side optimisation should not change it. Zheng and Meister's survey is consistent with this: well-practised subjects and world-record holders still land near 10 bits per second. Sauerbrei and Pruszynski (2025) add that unconscious processing for real-time motor control substantially exceeds the limit, which appears to hold for high-level cognitive functions — so it is no brain-wide ceiling but sits where consciousness participates. Both teams seek a neural explanation of that ceiling, and a fixed neural bottleneck would also resist training; the interface reading is the Map's, and only interventions that alter the architecture itself (Prediction 2 below) could separate the two.
 
 ## Why Convergence Matters
 
 Any single grain mismatch might be explained away. The spatial mismatch might reflect our ignorance of the right level of neural description. The temporal mismatch might dissolve under a correct theory of temporal binding. The informational mismatch might turn out to be a contingent feature of human neural architecture rather than a principled interface constraint.
 
-What resists easy dissolution is the convergence. Three domains — space, time, information — each exhibit a structural mismatch between conscious and neural grain. Each mismatch was discovered through different empirical methods (neuroanatomy, oscillation measurement, information-theoretic analysis). Most physicalist responses would reach only one of them. Some would reach two: the vehicle/content reply above, or a demonstration that experience is finely discrete (see [What Would Dissolve the Programme](#what-would-dissolve-the-programme)), would take the spatial and temporal legs together. No such shared response yet touches the informational leg.
+What resists easy dissolution is the convergence. Three domains — space, time, information — each exhibit a structural mismatch between conscious and neural grain. Each mismatch was discovered through different empirical methods (neuroanatomy, oscillation measurement, information-theoretic analysis). Most physicalist responses would reach only one of them. Some would reach two: the vehicle/content reply above, or a demonstration that experience is finely discrete (see [What Would Dissolve the Programme](#what-would-dissolve-the-programme)), would take the spatial and temporal legs together. The informational leg escapes that response for a reason that limits it: it opposes no two properties. It is a ratio between sensory intake and behavioural output, both measured, and an identity theorist can accept it without contradiction.
 
 When multiple genuinely independent measurements point to the same structural feature, the probability of all being systematically misleading is multiplicatively low. Whether the grain programme earns that arithmetic depends on how independent the three mismatches are — independent in their falsifiers, as the next paragraph argues, but not fully in their source. The continental-drift comparison marks both the aspiration and the gap. Geological, palaeontological, and geomagnetic data were individually contestable but jointly decisive, and they came from independent records — rocks, fossils, magnetised strata — whereas the phenomenal side of every grain mismatch is drawn from one consciousness. The Map does not claim that level of decisiveness, and this disanalogy is one reason the multiplicative arithmetic cannot simply be borrowed.
 
@@ -91,7 +91,7 @@ The evidence programme would be substantially weakened by:
 
 **Demonstration that phenomenal experience is discrete at neural grain.** If the question Lee leaves open were closed — if it were shown that phenomenal experience is discrete at a fine grain matching neural architecture — the spatial and temporal mismatches would dissolve at their foundation. The informational mismatch would survive (discrete conscious experience could still be informationally coarser than its sensory intake), but the programme would lose two of its three pillars.
 
-**A physicalist theory that *predicts* the grain ratios.** Currently, physicalist accounts explain that *some* compression exists ([Global Workspace Theory's](/concepts/global-workspace-theory/) serial broadcasting, for instance) without explaining why the compression has the specific magnitude it does. A theory that derived the ~10 bits/second figure from neural architecture — and explained why that specific bottleneck occurs at conscious access rather than elsewhere — would provide the kind of explanatory resource the programme claims physicalism lacks.
+**A physicalist theory that *predicts* the grain ratios.** Currently, physicalist accounts explain that *some* compression exists ([Global Workspace Theory's](/concepts/global-workspace-theory/) serial broadcasting, for instance) without explaining why the compression has the specific magnitude it does. A theory that derived the ~10 bits/second figure from neural architecture — and explained why that specific bottleneck occurs at conscious access rather than elsewhere — would provide the kind of explanatory resource the programme claims physicalism lacks. The interface reading does not derive the figure either, so for now the missing explanation counts against neither side.
 
 ## Is Compositional Grain a Fourth Mismatch?
 

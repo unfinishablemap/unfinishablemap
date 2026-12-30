@@ -11,6 +11,11 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 - **Result**: four recommendations (overlapping exhibits and drift on cross-mechanism convergence; a charge against Letheby that the 2021 book answers; the informational grain leg; an unargued verdict on the epistemology page); two uncovered subjects with fold hosts. Reports only; no article or todo edit
 - **Output**: [[reviews/optimistic-2026-12-30-evidence-and-method-wing]]
 
+## 2026-12-30 00:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (4): [[concepts/cross-mechanism-convergence]], [[topics/predictive-self-binding-and-the-naturalist-challenge]], [[topics/grain-mismatch-as-independent-evidence]], [[topics/epistemology-of-mechanism-at-the-consciousness-matter-interface]]
+- Evidence-and-method review 2026-12-30, recommendations 1 to 4 applied: overlapping exhibits no longer counted as four rows for the interface; Letheby (2021) no longer charged with claiming a solution to the hard problem; informational grain mismatch opposes no two properties; the physicalist alternative left open where the page had not argued against it
+
 ## 2026-12-29 23:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/consciousness-as-amplifier]]

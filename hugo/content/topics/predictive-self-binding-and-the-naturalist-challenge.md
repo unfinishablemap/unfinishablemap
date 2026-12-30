@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-22
-ai_modified: 2026-12-10 21:44:49+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-30 00:21:46+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[predictive-processing]]'
@@ -11,7 +11,7 @@ concepts:
 - '[[altered-states-of-consciousness]]'
 - '[[interactionist-dualism]]'
 created: 2026-06-22
-date: &id001 2026-06-22
+date: &id001 2026-12-30
 description: Chris Letheby's predictive self-binding is the strongest naturalist rival
   to the Map's dualism. This article presents it at full strength, then replies on
   three fronts.
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-08 18:43:16+00:00
-lastmod: 2026-12-10 21:44:49+00:00
+lastmod: 2026-12-30 00:21:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -74,7 +74,7 @@ Predictive self-binding helps itself to a move predictive processing has never p
 
 This is not a peripheral worry. The 2019 Brains Blog symposium on "Self unbound" pressed it from several directions. Hipólito raised homunculus and causal-efficacy concerns: how a postulated self that does no causal work "knows" what to bind. Michael asked why the resulting structure should be a *Cartesian* self rather than a Humean bundle, given that self-prioritisation is graded rather than sharp—information about friends and family is prioritised much as self-information is. Millière pressed the equivocation hardest: "self-binding" in the source literature (Sui and Humphreys) concerns the self-reference effect—enhanced processing of self-related stimuli—not the binding of contents into a unified self that underlies experience. The shared thread: the formalism reaches functional and behavioural self-prioritisation, but whether it reaches phenomenality at all is unestablished.
 
-Letheby can fairly reply that filter theory inherits a parallel debt—positing extra-cerebral consciousness for the brain to filter only relocates the question of what makes *that* consciousness phenomenal. The honest position is that neither account discharges the hard problem; both inherit it. But that symmetry is itself the Map's point. The naturalist conclusion is sold as the parsimonious, scientifically responsible default, and by the Map's [fifth tenet](/tenets/#occams-limits), parsimony is an unreliable guide to truth where our conceptual tools may be inadequate—as they manifestly are at the explanatory gap. The self-binding account does not *win* on the hard problem; it postpones it while presenting the postponement as a solution.
+Letheby can fairly reply that filter theory inherits a parallel debt—positing extra-cerebral consciousness for the brain to filter only relocates the question of what makes *that* consciousness phenomenal. The honest position is that neither account discharges the hard problem; both inherit it. But that symmetry is itself the Map's point. The naturalist conclusion is often presented as the parsimonious, scientifically responsible default, and by the Map's [fifth tenet](/tenets/#occams-limits), parsimony is an unreliable guide to truth where our conceptual tools may be inadequate—as they manifestly are at the explanatory gap. The self-binding account does not *win* on the hard problem, and Letheby does not claim that it does: the 2021 book says its theory of consciousness "does not constitute a solution to the Hard Problem of Consciousness: that remains unsolved" (p. 105, quoted in Sjöstedt-Hughes 2022).
 
 ### The Persistent Minimal Self
 
@@ -88,7 +88,7 @@ First-person reports underdetermine the choice. The dismantled metacognitive ins
 
 ### The Comforting-Delusion Reversal
 
-Letheby's CDO presupposes that naturalism is the responsible default and non-naturalist beliefs are the epistemic risks. Sjöstedt-Hughes (2022) presses the obvious rejoinder: naturalism is not a neutral baseline but one contentious metaphysics among live rivals—panpsychism, idealism, Spinozism, and some dualisms are empirically compatible with the same data. Under several of these, psychedelic insights into unity and connectedness could be *veridical* rather than delusional. If so, calling them a "comforting delusion" presupposes the very naturalism in dispute.
+Letheby's CDO presupposes that naturalism is the responsible default and non-naturalist beliefs are the epistemic risks. Sjöstedt-Hughes (2022) presses the obvious rejoinder: naturalism is not a neutral baseline but one proposed metaphysics among several, Spinozism and panpsychism among them. The Map adds some dualisms to that list. Under several of these, psychedelic insights into unity and connectedness could be *veridical* rather than delusional. If so, calling them a "comforting delusion" presupposes the very naturalism in dispute.
 
 This flips the objection. The CDO charges the non-naturalist with prescribing comfort over truth. But if the truth of naturalism is unsettled—and the unsolved hard problem is good reason to think it is—then labelling mystical insight a delusion is a metaphysical commitment presented as the cautious, evidence-respecting move. Sjöstedt-Hughes adds a sharper internal tension: predictive processing casts *all* experience as "controlled hallucination," which sits awkwardly with Letheby's emphasis on genuine connectedness. If every experience is internally constructed simulation, the naturalist owes an account of how psychedelic connection is *real* rather than just another well-formed hallucination—and that account is not obviously available within the framework.
 

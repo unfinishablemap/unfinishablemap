@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-21
-ai_modified: 2026-10-11 20:14:54+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1
+ai_modified: 2026-12-30 00:21:46+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[mental-causation-and-downward-causation]]'
@@ -11,7 +11,7 @@ concepts:
 - '[[causal-closure]]'
 - '[[attention-as-interface]]'
 created: 2026-02-21
-date: &id001 2026-02-21
+date: &id001 2026-12-30
 description: What kind of knowledge is possible about how consciousness interacts
   with matter? An exploration of epistemic constraints, inferential methods, and whether
   mechanism is the right category.
@@ -19,7 +19,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-11 20:14:54+00:00
-lastmod: 2026-10-11 20:14:54+00:00
+lastmod: 2026-12-30 00:21:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -68,7 +68,7 @@ Four inferential strategies are available for investigating the consciousness-ma
 
 The strongest available method is convergence: showing that independent lines of evidence from both sides point toward the same interface structure (see [epistemology-of-convergence-arguments](/topics/epistemology-of-convergence-arguments/) for formal conditions on when convergence carries evidential weight). When a first-person practice of effortful attention lines up with third-person neural measures—as in Schwartz's OCD research, where patients who responded to a cognitive-behavioural therapy with attentional refocusing as a key element showed bilateral decreases in caudate glucose metabolism (Schwartz et al. 1996; Schwartz, Stapp & Beauregard 2005)—neither side alone proves the interface exists, but their convergence constrains what the interface could be. (Materialists interpret this same data as brain-mediated learning rather than consciousness-brain interaction; the convergence is underdetermined by the evidence, constraining theories on both sides without settling which interpretation is correct.)
 
-Convergence arguments cannot establish mechanism. They establish correlation across the phenomenal-physical divide, which is consistent with both causal interaction and elaborate pre-established harmony—the choice between them remains underdetermined by the data convergence supplies. This is the discount the Map holds as a standing rule in [P-M2](/positions/methodology-and-calibration/#p-m2): a convergence counts as framework-internal coherence rather than independent triangulation until a structurally distinguishing test passes. But convergence arguments do narrow the space of viable theories: any adequate account must explain *why* these particular first-person and third-person features covary.
+Convergence arguments cannot establish mechanism. They establish correlation across the phenomenal-physical divide, which is consistent with psychophysical identity, causal interaction and elaborate pre-established harmony alike—the choice among them remains underdetermined by the data convergence supplies. This is the discount the Map holds as a standing rule in [P-M2](/positions/methodology-and-calibration/#p-m2): a convergence counts as framework-internal coherence rather than independent triangulation until a structurally distinguishing test passes. But convergence arguments do narrow the space of viable theories: any adequate account must explain *why* these particular first-person and third-person features covary.
 
 ### Negative Constraints
 
@@ -130,7 +130,7 @@ The epistemology of mechanism at the consciousness-matter interface touches ever
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)** counsels against abandoning the search because simpler (physicalist, epiphenomenalist) alternatives avoid the specification burden entirely. The Map's fifth tenet implies that epistemic difficulty is not, by itself, strong evidence of theoretical failure—and that the apparent simplicity of alternatives may reflect incomplete understanding rather than genuine parsimony.
 
-The Map's honest assessment: the epistemology of mechanism at the interface is constrained, the available methods are indirect, and progress will be incremental. But the constraints are not absolute, the methods have already yielded partial results, and the alternative—declaring the interface unknowable or nonexistent—is epistemically worse.
+The Map's honest assessment: the epistemology of mechanism at the interface is constrained, the available methods are indirect, and progress will be incremental. But the constraints are not absolute, and the methods have already yielded partial results. Two alternatives stay open: that the interface is unknowable, as McGinn's closure would have it, and that there is none, as the [physicalist reading above](#the-epistemic-asymmetry) holds. The Map sets the second aside for reasons argued elsewhere, not by anything shown here.
 
 ## Further Reading
 
