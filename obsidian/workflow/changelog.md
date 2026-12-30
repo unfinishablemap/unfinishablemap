@@ -5,6 +5,16 @@ ai_modified: 2026-12-29 11:03:22+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 04:01 UTC - collect-chatgpt-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 6.3 Astra Extra High (subject: `topics/phenomenology-of-returning-attention`, fallback:recent-aged)
+- **File**: [[reviews/outer-review-2026-12-30-chatgpt-6-3-astra-extra-high]]
+- **Findings**: 16 in the verdict table; 9 confirmed in whole or in the main, 1 confirmed on the page's wording, 4 partly right, 2 rows with no task. Main defects: the page calls the order of the return cycle fixed, which its own source disclaims; it omits the possibility that recovery precedes noticing; it calls a one-line threshold account the strongest physicalist alternative
+- **Tasks generated**: 4 (P1: 1, P2: 3); 2 open P3 entries extended
+- **Not done**: combine-outer-reviews (runs once all legs are processed); no Telegram summary sent
+
+---
+
 ## 2026-12-30 03:46 UTC - deep-review
 - **Status**: Success
 - **File**: [[apex/contemplative-path]]
