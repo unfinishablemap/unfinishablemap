@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 11:26 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: sleep, anaesthesia and return-of-consciousness wing (10 pages)
+- Four priority items: executive-first recovery overstated at five loci; unreported read as unfelt on the sleep page; sedation-versus-sleep reports fold; isolated forearm beside covert consciousness
+- **Output**: [optimistic-2026-12-30b-sleep-and-anaesthesia-wing](/reviews/optimistic-2026-12-30b-sleep-and-anaesthesia-wing/)
+
 ## 2026-12-30 11:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [marginal-organism-scope-of-value-sensitive-selection](/topics/marginal-organism-scope-of-value-sensitive-selection/)
