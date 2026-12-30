@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 16:21 UTC - refine-draft
+- **Status**: Success, no text change
+- **File**: [[topics/frankfurt-cases-and-the-principle-of-alternate-possibilities]]
+- Anchoring audit false-high: read in full; both flagged phrases are conditional and the page states its limits plainly. Exempt marker added.
+
 ## 2026-12-30 16:13 UTC - check-tenets
 - **Status**: Success
 - **Report**: `reviews/tenet-check-2026-12-30.md`

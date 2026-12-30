@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 16:21 UTC - refine-draft
+- **Status**: Success, no text change
+- **File**: [frankfurt-cases-and-the-principle-of-alternate-possibilities](/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities/)
+- Anchoring audit false-high: read in full; both flagged phrases are conditional and the page states its limits plainly. Exempt marker added.
+
 ## 2026-12-30 16:13 UTC - check-tenets
 - **Status**: Success
 - **Report**: `reviews/tenet-check-2026-12-30.md`

@@ -6,6 +6,7 @@ modified: 2026-12-17
 human_modified:
 ai_modified: 2026-12-17T10:42:33+00:00
 draft: false
+anchoring_audit_exempt: true  # 2026-12-30 verified false-high vs agent-causation: both strong-assertion hits are conditional ("Whether Frankfurt refutes PAP"; "If Frankfurt shows that"); calibrates in its own words ("unresolved", "contested", "not settled", two honesty notes)
 topics:
   - "[[free-will]]"
 concepts:
