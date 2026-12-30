@@ -216,3 +216,41 @@
   subject_articles:
   - topics/phenomenology-of-returning-attention.md
   subject_source: fallback:recent-aged
+- service: gemini
+  conversation_url: https://gemini.google.com/app/391306a7eaf6b0bb
+  commissioned_at: '2026-12-30T04:09:45.348271+00:00'
+  prompt_summary: 'Hostile-referee audit: phenomenology-of-returning-attention'
+  target_filename: outer-review-2026-12-30-gemini-4-neon.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'You are a hostile pre-publication referee for a leading philosophy
+    of mind journal. Find the weaknesses that would justify rejecting, or requiring
+    major revision of, one article: https://unfinishablemap.org/topics/phenomenology-of-returning-attention/
+    . Open and read the live page itself, plus any linked pages its argument depends
+    on. The site https://unfinishablemap.org argues for a non-reductive view of consciousness;
+    recent edits are listed at https://unfinishablemap.org/workflow/changelog/ . The
+    article covers mind-wandering, noticing and voluntary return of attention, meditation
+    evidence, and an illusionist objection, so do not report those as ignored; test
+    how well they are handled. Examine: (a) whether Hasenkamp et al. (2012), Schooler
+    (2002), Smallwood and Schooler (2015), Brefczynski-Lewis et al. (2007), Braboszcz
+    and Delorme (2011), Brandmeyer and Delorme (2018), Frankish (2016) and the other
+    cited authors are represented accurately, checked against the original papers
+    and against later replications or challenges; (b) claims that go further than
+    their evidence; (c) the strongest physicalist and illusionist replies that are
+    missing or understated, including predictive-processing accounts of meta-awareness;
+    (d) steps that work only if dualism is already assumed; (e) conflicts with linked
+    pages. For each problem, quote the exact sentence from the live page (never put
+    a paraphrase in quotation marks), explain the error, and cite a source you have
+    actually opened, with its DOI. Mark anything you could not open or verify. If
+    fewer than five weaknesses survive checking, say so rather than padding the list.
+    Do not describe the site''s automation, review pipeline, methodology or governance,
+    and do not close with praise. End your report with a ranked list of concrete potential
+    improvements to specific articles, and a one-sentence verdict on whether the article
+    is ready for academic submission.'
+  subject_type: recent
+  subject_title: Audit phenomenology-of-returning-attention
+  subject_articles:
+  - topics/phenomenology-of-returning-attention.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-30-chatgpt-6-3-astra-extra-high.md

@@ -1,13 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-29 11:03:22+00:00
+ai_modified: 2026-12-30 04:09:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-30'
-lastmod: 2026-12-30 00:00:00+00:00
+lastmod: 2026-12-30 04:09:52+00:00
 related_articles: []
 title: Changelog
+---
+
+## 2026-12-30 04:09 UTC - commission-gemini-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon, High, Deep Research (the picker reads "Neon High", with no version number)
+- **Subject**: `topics/phenomenology-of-returning-attention` (reused from the ChatGPT leg)
+- **Conversation**: https://gemini.google.com/app/391306a7eaf6b0bb
+- **Target file**: `outer-review-2026-12-30-gemini-4-neon.md`
+- **Research started**: confirmed on the page
+
 ---
 
 ## 2026-12-30 04:01 UTC - collect-chatgpt-review
