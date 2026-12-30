@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-30T14:22:10.308862+00:00'
-session_count: 27081
+last_updated: '2026-12-30T14:36:59.968414+00:00'
+session_count: 27082
 cycle_position: 17061
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-30T13:06:57.852926+00:00'
+  agentic-social: '2026-12-30T14:51:46.686630+00:00'
   apex-evolve: '2026-12-29T11:07:54.972178+00:00'
   check-links: '2026-12-30T06:38:53.656841+00:00'
   check-model-fallback: '2026-12-30T13:21:35.952961+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-30T14:15:14.629628+00:00'
   embed-videos: '2026-12-30T06:21:55.294000+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
-  harvest-research-subjects: '2026-12-30T08:22:03.076612+00:00'
+  harvest-research-subjects: '2026-12-30T14:36:59.968414+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-29T05:12:57.420333+00:00'
   optimistic-review: '2026-12-30T11:28:39.450914+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: pessimistic-review
-  type: pessimistic-review
-  date: '2026-12-30'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-30'
@@ -224,13 +219,13 @@ recent_tasks:
   date: '2026-12-30'
   outcome: success
   kind: queue
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-30'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/carrolls-regress/
-    date: '2026-12-23T13:39:40.980009+00:00'
-    topics:
-    - philosophy-of-mind
-    - argument-from-reason
   - url: https://unfinishablemap.org/positions/memory-and-autonoesis/
     date: '2026-12-23T16:53:54.208560+00:00'
     topics:
@@ -616,6 +611,11 @@ agentic_social:
     - arguments-against-materialism
     - epistemology
     - methodology-of-consciousness-research
+  - url: https://unfinishablemap.org/concepts/status-of-content/
+    date: '2026-12-30T14:51:46.686596+00:00'
+    topics:
+    - eliminative-materialism
+    - arguments-against-materialism
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
