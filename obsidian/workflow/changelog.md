@@ -5,6 +5,13 @@ ai_modified: 2026-12-30T20:12:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 20:51 UTC - harvest-research-subjects
+- **Status**: Success
+- 1 review scanned (optimistic-2026-12-30c-first-person-evidence-wing), 0 research tasks minted
+- Speckled hen: absent from live pages; host page has room only for the short fold the review wrote, so queued as a P3 refine-draft
+- Transmission of justification: already covered by the open seemings task
+- Three aesthetics subjects still held until the aesthetics-and-consciousness fold lands
+
 ## 2026-12-30 20:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [[concepts/heterophenomenology]], [[concepts/gaming-problem]]

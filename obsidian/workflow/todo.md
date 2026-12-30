@@ -11093,6 +11093,15 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-30
 - **Notes**: Also edit, and report by name: apex/ai-as-introspection-control.md, apex/introspection-architecture-void-cluster.md, voids/confabulation-void.md. Apply (4a) to (4f). Then `is what dualism predicts:` at `apex/introspection-architecture-void-cluster` L139 and `voids/confabulation-void` L105 becomes `fits dualism:`. On `apex/ai-as-introspection-control` L147 `falsifies` is also too strong: use a word such as `counts against`. The apex is at 4,986 of 5,000, and `source-attribution-divergence` is over its 4,000 limit (about 4,113), so neither may grow. Leave `empirically falsified across the cohort` alone; an earlier review protects it. Exact OLD and NEW strings are in the review file; confirm each OLD at count 1 first. All were counted at 20:2xZ on 2026-12-30. Limits by `analyze_length` (gate `>=`): concepts 3,500, topics 4,000, apex 5,000. Tenets are commitments that evidence fits and never proves; Tenet 5 is symmetric. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog with before/after counts, sync, verify both trees; no commit.
 
+### P3: `concepts/phenomenal-acquaintance` never meets the speckled hen, the standard objection that being acquainted with a feature does not by itself justify a belief about it
+- **Type**: refine-draft
+- **File**: obsidian/concepts/phenomenal-acquaintance.md
+- **Status**: pending
+- **Source**: harvest 2026-12-30, from optimistic-review 2026-12-30 (first-person evidence)
+- **Review file**: obsidian/reviews/optimistic-2026-12-30c-first-person-evidence-wing.md
+- **Generated**: 2026-12-30
+- **Notes**: Apply (6a) and (6b) from the review file (about +73 words); confirm each OLD at count 1. The page is at 3164 of 3,500 and another open task on it (the fold crediting Ryle and extending the Lewis paragraph) needs about 206 words, so keep to 73. Open the Stanford Encyclopedia entry (Hasan and Fumerton), section 7.2, before installing: confirm the number of speckles it uses and that it attributes the attention condition to defenders of acquaintance. Say what the objection leaves standing: it presses acquaintance as a source of justified belief about features, and does not touch the claim that experience occurs. Sosa, Poston and Markie are unopened leads: name none of them unless opened. A research task was considered and declined, since the page has no room for more. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
+
 ## Completed Tasks
 
 

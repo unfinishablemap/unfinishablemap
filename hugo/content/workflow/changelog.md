@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 20:51 UTC - harvest-research-subjects
+- **Status**: Success
+- 1 review scanned (optimistic-2026-12-30c-first-person-evidence-wing), 0 research tasks minted
+- Speckled hen: absent from live pages; host page has room only for the short fold the review wrote, so queued as a P3 refine-draft
+- Transmission of justification: already covered by the open seemings task
+- Three aesthetics subjects still held until the aesthetics-and-consciousness fold lands
+
 ## 2026-12-30 20:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [heterophenomenology](/concepts/heterophenomenology/), [gaming-problem](/concepts/gaming-problem/)
