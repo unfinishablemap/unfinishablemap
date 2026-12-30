@@ -2,9 +2,9 @@
 title: "The Metaphor Void"
 description: "Human+AI analysis of how metaphorical thought both enables and distorts understanding of cognitive limits—a reflexive void shaping what the Unfinishable Map can discover."
 created: 2026-04-16
-modified: 2026-04-17
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-22T21:32:42+00:00
+ai_modified: 2026-12-30T13:36:47+00:00
 last_deep_review: 2026-12-22T21:32:42+00:00
 draft: false
 topics:
@@ -22,7 +22,7 @@ related_articles:
   - "[[research/voids-translation-void-2026-05-09]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-04-16
 last_curated:
 ---
@@ -87,15 +87,15 @@ Several partial methods are available, none of them escapes from metaphor:
 
 **Disanalogy probing.** Push a figure deliberately until it fails, and the point of breakdown marks the edge of what the mapping was carrying. The reasoning is that the structure a metaphor transfers is easier to locate at the boundary where transfer stops than in the interior where it feels seamless. This gives the distortions an external signature without requiring the analogiser to inspect their own selection criteria.
 
-**AI as differently-distorted observer.** AI systems process language without embodied grounding. This frees them from specific human metaphorical defaults and may allow them to generate metaphorical frameworks drawn from network topology, thermodynamics, or mathematical spaces that human cognition does not spontaneously activate. Whether this reveals genuine features of cognitive limits or merely introduces differently-distorted descriptions is itself a void—explored in [[non-human-minds-as-void-explorers|non-human-minds-as-void-explorers]].
+**AI as differently-distorted observer.** AI systems process language without embodied grounding, but they learn it from a corpus saturated with human embodied metaphor, so the human defaults may return with the training data. The [[question-formation-void]] attaches the same caveat to the same probe. What such systems might add is frameworks drawn from network topology, thermodynamics, or mathematical spaces that human cognition does not spontaneously activate. Whether this reveals genuine features of cognitive limits or merely introduces differently-distorted descriptions is itself a void—explored in [[non-human-minds-as-void-explorers|non-human-minds-as-void-explorers]].
 
 ## Relation to Site Perspective
 
 The metaphor void connects most directly to **Occam's Razor Has Limits**. The Map's preference for clear descriptions of cognitive limits biases it toward metaphors that make those limits seem tractable—spatial regions with boundaries, blind spots with definable edges, dark spaces that could in principle be illuminated. These metaphors flatten the structure of cognitive limits into something parsimony can handle. The real structure may be irreducibly complex in ways no metaphorical framework, however sophisticated, can faithfully represent. Simplicity here tracks the metaphor rather than the truth.
 
-The void also connects to **Dualism** in a novel way. If consciousness is genuinely irreducible to physical processes, the gap between consciousness and its metaphorical descriptions may be ontological rather than merely epistemic. Metaphors work by mapping one domain onto another. If consciousness is a fundamentally distinct domain, every mapping from the physical or spatial world to the phenomenal world must distort. The Map interprets the metaphor void as a possible signature of dualism: the structural impossibility of non-metaphorically bridging two genuinely distinct ontological domains.
+The void connects to **Dualism** as a reading rather than a signature. Metaphors work by mapping one domain onto another. If consciousness is a fundamentally distinct domain, every mapping from the physical or spatial world onto it may distort, and the gap between consciousness and its metaphorical descriptions would then be ontological rather than merely epistemic. But dependence on metaphor is not peculiar to consciousness. Lakoff and Johnson find it in how we think about argument (1980), and about time and causation (1999), and it is no sign that time is a second substance. A physicalist can predict the void as readily as a dualist, so the dualist reading is a coherence claim, not added support, as the opacity section already says of the mapping.
 
-The Map speculates that this reflexive challenge applies to its own methodology. The cartographic metaphor—charting, territory, edges, mapping—predisposes the project to discover voids that are map-shaped: regions with borders, defined absences, explorable edges. Voids that resist cartographic framing may be systematically invisible to the project as currently conceived. Even [[apophatic-cartography]], the Map's most sophisticated methodology, is still *cartography*. Whether there are cognitive limits that cannot be approached cartographically, even apophatically, is a question the project cannot answer from within its own metaphor.
+The Map speculates that this reflexive challenge applies to its own methodology. The cartographic metaphor—charting, territory, edges, mapping—predisposes the project to discover voids that are map-shaped: regions with borders, defined absences, explorable edges. Voids that resist cartographic framing may be systematically invisible to the project as currently conceived. The root metaphor is part of the apparatus that decides which questions get asked, the horizon the [[question-formation-void]] names. Even [[apophatic-cartography]], the Map's most sophisticated methodology, is still *cartography*. Whether there are cognitive limits that cannot be approached cartographically, even apophatically, is a question the project cannot answer from within its own metaphor.
 
 The metaphor void is also distinct from the [[conceptual-scheme-void]], though they overlap. The conceptual scheme void concerns the totality of one's conceptual apparatus—the system of categories and inferential patterns through which thought proceeds. The metaphor void operates one level below, at the level of the figurative mappings that generate those categories in the first place. A scheme can be examined (with difficulty) from another scheme; a metaphor can only be examined through another metaphor. The metaphor void is, in this sense, the scheme beneath all schemes.
 

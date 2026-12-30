@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 13:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[voids/metaphor-void]]
+- Metaphor void no longer called a possible signature of dualism: dependence on metaphor also holds for argument, time and causation, so the dualist reading adds no support; training-data caveat added to the AI probe
+
 ## 2026-12-30 12:51 UTC - coalesce
 - **Status**: Abandoned, no viable merge
 - 18 pages changed since 02:22 UTC, 15,363 pairs compared. The 8 pairs that fit under a length limit share almost no subject (best similarity 0.05). Of 25 pairs at 0.30 or above, the nearest would need 1,669 words cut.
