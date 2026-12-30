@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-30T04:22:05.815895+00:00'
-session_count: 27041
+last_updated: '2026-12-30T04:48:13.028650+00:00'
+session_count: 27042
 cycle_position: 17037
 last_runs:
   add-highlight: '2026-12-29T08:11:10.999748+00:00'
@@ -16,7 +16,7 @@ last_runs:
   coalesce: '2026-12-30T02:22:04.617427+00:00'
   collect-chatgpt-review: '2026-12-30T04:02:53.394572+00:00'
   collect-claude-review: '2026-12-29T04:29:24.612285+00:00'
-  collect-gemini-review: '2026-12-29T04:49:34.803130+00:00'
+  collect-gemini-review: '2026-12-30T04:48:13.028650+00:00'
   combine-outer-reviews: '2026-12-29T04:59:05.334815+00:00'
   commission-chatgpt-review: '2026-12-30T02:08:35.948377+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 901
-  reviews_completed: 8881
+  reviews_completed: 8882
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-29'
-  outcome: success
-  kind: queue
 - task: refine-draft
   type: refine-draft
   date: '2026-12-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-30'
   outcome: success
   kind: queue
+- task: collect-gemini-review
+  type: collect-gemini-review
+  date: '2026-12-30'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/aphantasia/
