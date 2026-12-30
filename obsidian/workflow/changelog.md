@@ -16,6 +16,11 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 - **Articles** (4): [[concepts/cross-mechanism-convergence]], [[topics/predictive-self-binding-and-the-naturalist-challenge]], [[topics/grain-mismatch-as-independent-evidence]], [[topics/epistemology-of-mechanism-at-the-consciousness-matter-interface]]
 - Evidence-and-method review 2026-12-30, recommendations 1 to 4 applied: overlapping exhibits no longer counted as four rows for the interface; Letheby (2021) no longer charged with claiming a solution to the hard problem; informational grain mismatch opposes no two properties; the physicalist alternative left open where the page had not argued against it
 
+## 2026-12-30 01:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/motor-selection]]
+- Relation section calibrated (tenet-check 2026-11-03 W1): neural separability fits dualism without evidencing it; branch-local wording for No Many Worlds; simplicity decides neither way. Theta claims scoped to what Rajan et al. (2019) tested; uncited amphetamine clause removed; effort correlation no longer counted against illusionism
+
 ## 2026-12-29 23:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/consciousness-as-amplifier]]

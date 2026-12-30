@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-20 12:46:48+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-30 01:06:53+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/motor-selection/
@@ -24,14 +24,14 @@ concepts:
 - '[[illusionism]]'
 - '[[mental-causation-and-downward-causation]]'
 created: 2026-01-18
-date: &id001 2026-12-20
+date: &id001 2026-12-30
 description: Motor control and attention share neural substrates; dopamine marks salience
   and sets thresholds. Where conscious selection could enter, and how, stays open.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 20:49:10+00:00
-lastmod: 2026-12-20 12:46:48+00:00
+lastmod: 2026-12-30 01:06:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -131,11 +131,11 @@ A 2024 *Nature* study used a genetic knockout—removing the release-site organi
 
 A 2023 *Nature Communications* study found that striatal dopamine regulates decision thresholds in action selection. In drift-diffusion models, evidence for competing options accumulates until one crosses threshold. Dopamine modulates how much evidence is needed—not which option is correct.
 
-Dopamine's threshold reduction is value-blind: it lowers how much evidence any option needs, making decisions faster but not more accurate (Chakroun et al. 2023). What biases the race toward rewarded options is the learned-value signal carried by the drift rate—reflected in amphetamine improving performance on rewarding trials. Dopamine sets the "stakes" and marks which options accumulate fastest; which of two closely matched options wins the race is where a conscious bias would enter.
+Dopamine's threshold reduction is value-blind: it lowers how much evidence any option needs, making decisions faster but not more accurate (Chakroun et al. 2023). What biases the race toward rewarded options is the learned-value signal carried by the drift rate. Dopamine sets the "stakes" and marks which options accumulate fastest; which of two closely matched options wins the race is where a conscious bias would enter.
 
 ### Dopamine and Theta Oscillations
 
-A 2024 *Brain* study found that both dopamine and deep brain stimulation shorten the latency between motor intention and execution by shifting oscillatory dynamics from antikinetic beta rhythms (13-35 Hz) to prokinetic theta rhythms (4-10 Hz). Frontal theta oscillations mark both willed attention (Rajan et al. 2019) and motor preparation. Dopamine facilitates the theta state—the same timing substrate where both attentional and motor selection events occur.
+A 2024 *Brain* study found that both dopamine and deep brain stimulation shorten the latency between motor intention and execution, alongside a shift from antikinetic beta rhythms (13-35 Hz) to prokinetic theta rhythms (4-10 Hz). Frontal theta is also greater in willed than instructed attention (Rajan et al. 2019). Dopamine facilitates the theta state—a candidate timing substrate for both attentional and motor selection.
 
 ## The Libet Challenge Weakened
 
@@ -190,7 +190,7 @@ Stapp describes consciousness holding a "template for action" stable; the phenom
 
 [Illusionists](/concepts/illusionism/) argue that motor selection phenomenology—effort, authorship, veto—is representational fiction. Tallis replies that illusions presuppose experience, which assumes the seeming is phenomenal—what illusionists deny. The Map [rejects illusionism](/positions/replies-to-rivals/#p-rr1) for its not-yet-built mechanism.
 
-The correlation between felt effort and motor difficulty poses a problem for illusionism. Novel movements feel harder than practiced ones; complex sequences feel harder than simple actions. On the Zeno reading, difficult actions would require more frequent observation events, producing greater felt effort. If phenomenology were disconnected from motor processing, this correlation would be coincidental.
+The correlation between felt effort and motor difficulty does not decide against illusionism: a represented effort signal could track load too. Novel movements feel harder than practiced ones; complex sequences feel harder than simple actions. On the Zeno reading, difficult actions would require more frequent observation events, producing greater felt effort.
 
 The zombie reformulation sharpens the challenge: a zombie would show the same willed-versus-instructed neural signatures without any phenomenal experience—so either the signatures cause phenomenology (contradicting illusionism) or the correlation is unexplained.
 
@@ -198,11 +198,11 @@ The zombie reformulation sharpens the challenge: a zombie would show the same wi
 
 ### Dualism
 
-A surviving attention-motor unification would support the [Dualism](/tenets/#dualism) tenet. The dissociation between intention (parietal) and execution (premotor) suggests something contributes to intention that is not identical to motor execution machinery. Both willed attention and willed action feel like *you* doing something, suggesting a common agent behind both.
+A surviving attention-motor unification would fit the [Dualism](/tenets/#dualism) tenet without evidencing it. The dissociation between intention (parietal) and execution (premotor) is neural separability, which materialism predicts equally well. Willed attention and willed action both feel like *you* doing something, which fits a common agent without showing one.
 
 ### Minimal Quantum Interaction
 
-Motor selection fits the [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) constraint: consciousness doesn't generate motor force—it would bias selection among patterns the brain already generates. The bandwidth constraint (~10 bits/second for conscious processing) matches policy-level operation: you select "reach for Y," not individual motor neuron firings.
+Motor selection fits the [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) constraint: consciousness doesn't generate motor force—it would bias selection among patterns the brain already generates. The bandwidth constraint (~10 bits/second of behavioural throughput) fits policy-level operation: you select "reach for Y," not individual motor neuron firings.
 
 ### Bidirectional Interaction
 
@@ -210,11 +210,11 @@ The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet finds 
 
 ### No Many Worlds
 
-Both candidate mechanisms—Zeno probing and post-decoherence outcome selection—require one alternative to become genuinely actual. If all branches actualize (many-worlds interpretation), these mechanisms have nothing to select—motor programs would execute in all branches, and consciousness would merely find itself in one. The [No Many Worlds](/tenets/#no-many-worlds) tenet preserves motor selection as genuine choice, not branch-discovery.
+Both candidate mechanisms—Zeno probing and post-decoherence outcome selection—require one alternative to become genuinely actual. If all branches actualize (many-worlds interpretation), these mechanisms have nothing to select. Within a branch, the agent still chooses among motor programs. What branching cannot supply is the global exclusion of the alternatives, which the Map adopts with [No Many Worlds](/tenets/#no-many-worlds) as a [posit](/tenets/background-commitments/).
 
 ### Occam's Razor Has Limits
 
-The "simpler" neural-determinism view still owes an account of why the willed/instructed distinction exists neurally (why maintain it if epiphenomenal?) and why accurate effort phenomenology would evolve if causally inert. The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet explains: parsimony is unreliable when our knowledge is incomplete.
+The simpler neural-determinism view readily explains the willed/instructed neural difference as added decision load, and why effort tracks difficulty; why that tracking is felt at all sits at the framework boundary, where the [Occam's Razor Has Limits](/tenets/#occams-limits) tenet bars simplicity from deciding.
 
 ### An Honest Gap
 
