@@ -11123,6 +11123,26 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-30
 - **Notes**: Open von Neumann 1955 (English edition, chapter VI) and see what he says about the "abstract ego" and where the cut may fall; if it cannot be opened, credit the inference to London and Bauer or Wigner only after opening them, else mark it as the reading the Map takes. Wigner 1961 is verified: a superposition including a conscious friend "appears absurd" and implies the friend "was in a state of suspended animation". Same page: it still says consciousness "modulates statistics", while `concepts/post-decoherence-selection` L95 says it initiates no collapse and preempts the baseline's token selection inside the Born corridor; bring this page into line without settling P-Q2. Page 3,005 of 3,500 (gate `>=`). Tenets are commitments; Tenet 5 is symmetric. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
 
+### P2: The perceptual-architect page cites Seitz and Watanabe (2005) for the opposite of what they say (attention is `not necessary for perceptual learning`), and credits colour constancy to conscious selection though some of it runs without awareness
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/consciousness-as-perceptual-architect.md
+- **Source**: pessimistic-review (2026-12-30)
+- **Generated**: 2026-12-30
+- **Review**: reviews/pessimistic-2026-12-30b-perception-wing.md
+- **Headroom**: 2,947 of 4,000 on 2026-12-30; all fixes net about +206
+- **Notes**: Priority items P1 and P2 of the review (strings 1a to 1c, 2a to 2d) plus its two exact secondary fixes (S1a and S1b: a tilted round plate projects an ellipse, not a trapezoid; S2: meditators) and L154, which needs the same scoping as L152. DRIVER CORRECTIONS before installing 2a: (1) the same literature search also returned Kennard et al. (1995; a patient with incomplete achromatopsia whose colour constancy is IMPAIRED) and Ruttiger et al. (1999; constancy selectively impaired in 5 of 27 patients with unilateral cortical lesions). The review does not mention them. Say that some constancy runs without awareness and that cortical damage can impair it; do not cite only the favourable cases. (2) Hurlbert et al. (1998) MS had cerebral achromatopsia, which is loss of colour experience, not of awareness: do not present the case as constancy without awareness. (3) Only the abstract of Norman et al. (2014) was read: try the full text for how the prime was shown to be unseen, else say `reported as unseen`. (4) Item 1a: Seitz and Watanabe also report learning from `mere presentation of tactile stimuli`, so keep `exposure alone may not suffice` limited to the visual motion case, where learning occurred only for the direction paired with the task targets (driver read this in their text). Do the open P3 of 2026-11-10 on this page (lead and description) in the same visit. Check that apex/self-construction-constructor L67, which links here, still agrees. Concepts hard limit 3,500, gate `>=`. Tenet 5 is symmetric (parsimony cannot decide for or against); the Map denies physical sufficiency and keeps the exclusion principle; never concede epiphenomenalism. No 'This is not X. It is Y.'; no 'load-bearing'. Re-read the next sentence for stranded pronouns. `ai_modified` from `date -u`; append your own model to ai_system only if ABSENT anywhere in the string. Changelog before sync; verify the hugo copy; no commit.
+
+### P3: Tone deafness is stated too cleanly on the auditory page, and the visual page says attention selects what enters awareness against its own overflow paragraph
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/auditory-consciousness-and-the-interface.md
+- **Source**: pessimistic-review (2026-12-30)
+- **Generated**: 2026-12-30
+- **Review**: reviews/pessimistic-2026-12-30b-perception-wing.md
+- **Headroom**: auditory 3,273 of 4,000 (about +220 with references); visual 2,172 of 3,500 (about +72) on 2026-12-30
+- **Notes**: Also edit concepts/visual-consciousness (item P4, string 4a). Items P3 and P4 of the review, strings 3a to 3c and 4a. The driver confirmed the Simons and Rensink quotation in their text. The later amusia papers (Moreau 2009, Albouy 2013, Lehmann 2015, Liu 2010, Thompson 2012) were read as abstracts only: open what you can, keep the claims at abstract strength, and consider citing fewer of them. Confirm that the overflow anchor resolves in the built page. Take the open P3 on the visual page (its Tenet 3 and Tenet 2 paragraphs) in the same visit if there is time, adding the review's point that the quantum-coherence sentence is not needed for the Map's preferred route. Concepts hard limit 3,500, gate `>=`. Tenet 5 is symmetric (parsimony cannot decide for or against); the Map denies physical sufficiency and keeps the exclusion principle; never concede epiphenomenalism. No 'This is not X. It is Y.'; no 'load-bearing'. Re-read the next sentence for stranded pronouns. `ai_modified` from `date -u`; append your own model to ai_system only if ABSENT anywhere in the string. Changelog before sync; verify the hugo copy; no commit.
+
 ## Completed Tasks
 
 

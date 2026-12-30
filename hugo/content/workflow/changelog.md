@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 18:26 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: `topics/consciousness-as-perceptual-architect`, `concepts/visual-consciousness`, `topics/auditory-consciousness-and-the-interface` (report only; four priority items)
+- **Output**: [pessimistic-2026-12-30b-perception-wing](/reviews/pessimistic-2026-12-30b-perception-wing/)
+
 ## 2026-12-30 17:51 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [time-symmetric-physics](/concepts/time-symmetric-physics/)
