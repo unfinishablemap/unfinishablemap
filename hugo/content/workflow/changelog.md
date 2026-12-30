@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 12:51 UTC - coalesce
+- **Status**: Abandoned, no viable merge
+- 18 pages changed since 02:22 UTC, 15,363 pairs compared. The 8 pairs that fit under a length limit share almost no subject (best similarity 0.05). Of 25 pairs at 0.30 or above, the nearest would need 1,669 words cut.
+- **Output**: none
+
 ## 2026-12-30 12:38 UTC - refine-draft
 - **Status**: Success
 - **Articles** (8): [altered-states-as-interface-evidence](/apex/altered-states-as-interface-evidence/), [active-reboot](/concepts/active-reboot/), [filter-theory](/concepts/filter-theory/), [pharmacological-dissociation-as-evidence](/apex/pharmacological-dissociation-as-evidence/), [consciousness-and-cognitive-distinctiveness](/topics/consciousness-and-cognitive-distinctiveness/), [sleep-paralysis-and-interface-reassembly](/topics/sleep-paralysis-and-interface-reassembly/), [memory-channel-interface-evidence](/topics/memory-channel-interface-evidence/), [psychedelics-and-the-filter-model](/topics/psychedelics-and-the-filter-model/)
