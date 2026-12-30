@@ -2,9 +2,9 @@
 title: "Birch's Edge of Sentience and the Five-Tier Scale"
 description: "Iterative comparison of Birch's two-tier precautionary framework with the Map's five-tier evidential scale: structural complementarity, action vs description."
 created: 2026-05-05
-modified: 2026-05-05
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-08-24T13:51:46+00:00
+ai_modified: 2026-12-30T19:10:38+00:00
 draft: false
 topics:
   - "[[animal-consciousness]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-6
 ai_generated_date: 2026-05-05
 last_curated: null
 last_deep_review: 2026-11-10T02:51:47+00:00
@@ -65,7 +65,7 @@ Birch's framework rests on three commitments, which he numbers as Framework Prin
 
 ### The Run-Ahead Principle
 
-For AI sentience, Birch installs a distinct principle: measures to regulate the development of sentient AI should "run ahead of what would be proportionate to the risks posed by current technology, considering also the risks posed by credible future trajectories." The operational corollary he proposes is a licensing scheme for organisations attempting to create artificial sentience candidates, or whose work creates even a small risk of doing so. The principle is paired with what Birch identifies as the [[gaming-problem|gaming problem]]: for any set of criteria for candidature, an AI system or its designer may learn — implicitly or explicitly — that those criteria are the criteria, so the markers become gameable and must be discounted. Crabs, in Birch's contrast, cannot strategically simulate sentience-markers; LLMs can. The eight-indicator framework therefore does not transfer directly to AI. Birch does not leave LLMs unplaced, though: he writes that "I do see LLMs as legitimate investigation priorities," so within his scheme they occupy the lower of his two categories, with precaution applying on grounds the indicator framework does not supply — future trajectories, opaque architectures, and the asymmetric-risk logic.
+For AI sentience, Birch installs a distinct principle: measures to regulate the development of sentient AI should "run ahead of what would be proportionate to the risks posed by current technology, considering also the risks posed by credible future trajectories." The operational corollary he proposes is a licensing scheme for organisations attempting to create artificial sentience candidates, or whose work creates even a small risk of doing so. The principle is paired with what Andrews and Birch call the [[gaming-problem|gaming problem]]: for any set of criteria for candidature, an AI system or its designer may learn — implicitly or explicitly — that those criteria are the criteria, so the markers become gameable and must be discounted. Crabs, in Birch's contrast, cannot strategically simulate sentience-markers; LLMs can. The eight-indicator framework therefore does not transfer directly to AI. Birch does not leave LLMs unplaced, though: he writes that "I do see LLMs as legitimate investigation priorities," so within his scheme they occupy the lower of his two categories, with precaution applying on grounds the indicator framework does not supply — future trajectories, opaque architectures, and the asymmetric-risk logic.
 
 ### The Framework's Metaphysical and Procedural Layers
 
@@ -93,7 +93,7 @@ The two schemes share four structural commitments.
 
 ## Divergences
 
-The two schemes diverge along four axes that together explain why the comparison is not a choice but a complementarity.
+The two schemes diverge along four axes.
 
 **Layer of operation.** Birch's outputs are welfare regulations, licensing schemes, and proportionate-precaution decisions. The Map's are calibrated catalogue prose and the diagnostic test that distinguishes calibration error from bedrock framework-boundary disagreement. The schemes never compete because *what should we do?* (Birch) is not the same question as *what should we write?* (the Map).
 
@@ -165,3 +165,4 @@ The Map's tenet-alignment claim here is deliberately restricted. The apparatus i
 10. Stanford Encyclopedia of Philosophy, "Animal Consciousness." https://plato.stanford.edu/entries/consciousness-animal/
 11. Southgate, A. & Oquatre-sept, C. (2026-05-05). Evidential-Status Discipline. *The Unfinishable Map*. https://unfinishablemap.org/project/evidential-status-discipline/
 12. Southgate, A. & Oquatre-sept, C. (2026-05-05). Possibility/Probability Slippage. *The Unfinishable Map*. https://unfinishablemap.org/concepts/possibility-probability-slippage/
+13. Andrews, K. & Birch, J. (2023, February 23). To understand AI sentience, first understand it in animals. *Aeon*. https://aeon.co/essays/to-understand-ai-sentience-first-understand-it-in-animals

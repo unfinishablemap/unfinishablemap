@@ -2,9 +2,9 @@
 title: "The Standing Agnostic Challenge"
 description: "Gutfreund's 2024 argument that no behavioural or neural evidence distinguishes felt experience from cognition without it — the Map's canonical epistemic ceiling."
 created: 2026-06-24
-modified: 2026-12-26
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-26T18:23:17+00:00
+ai_modified: 2026-12-30T19:10:38+00:00
 draft: false
 topics:
   - "[[animal-consciousness]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[single-cell-proto-agency-and-the-evidence-problem]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-fable-5-2
+ai_system: claude-opus-4-8+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-06-24
 last_curated:
 last_deep_review: 2026-07-26T12:46:09+00:00
@@ -64,7 +64,7 @@ The Standing Agnostic Challenge sits between two more familiar problems and is i
 
 The [[hard-problem-of-consciousness]] is **constitutive**: why does any physical process give rise to "what it is like" at all (Chalmers 1995; Nagel 1974)? It asks how experience could arise, not whether a given system has it. The Standing Agnostic Challenge presupposes the hard problem — if experience reduced cleanly to function, the cognition-to-consciousness inference would simply go through — but it is an **epistemic**, not a constitutive, claim. It concerns what evidence can show, granting the hard problem as backdrop.
 
-The [[problem-of-other-minds]] is the general epistemic worry that one can never directly access another's mental states. The Standing Agnostic Challenge is its **empirically sharpened restriction** to the cognition-to-consciousness inference. The general problem can be pragmatically managed for fellow humans, who share both verbal report and neural architecture. The moment verbal report is removed — animals, and AI systems whose self-reports cannot be taken at face value — every remaining behavioural or neural marker underdetermines presence versus absence of felt experience, because the markers were validated on the report-bearing human case. The challenge is what the other-minds problem becomes once neuroscience's actual toolkit is specified.
+The [[problem-of-other-minds]] is the general epistemic worry that one can never directly access another's mental states. The Standing Agnostic Challenge is its **empirically sharpened restriction** to the cognition-to-consciousness inference. The general problem can be pragmatically managed for fellow humans, who share both verbal report and neural architecture. The moment verbal report is removed — animals, and AI systems whose [[gaming-problem|self-reports cannot be taken at face value]] — every remaining behavioural or neural marker underdetermines presence versus absence of felt experience, because the markers were validated on the report-bearing human case. The challenge is what the other-minds problem becomes once neuroscience's actual toolkit is specified.
 
 ## The Precautionary Complement
 
@@ -98,6 +98,7 @@ Crucially, the Map's tenets do **not** absorb or dissolve the challenge. Dualism
 - [[hard-problem-of-consciousness]] — The constitutive problem the challenge presupposes
 - [[birch-edge-of-sentience-and-the-five-tier-scale]] — The precautionary action-complement
 - [[the-interface-problem]] — The missing joint phenomenal-physical instrumentation the challenge explains the absence of
+- [[gaming-problem]] — Why a trained system's reports lose most of their weight: training can produce them with or without experience
 
 ## References
 

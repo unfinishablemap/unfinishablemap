@@ -1,9 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-30T05:25:26+00:00
+ai_modified: 2026-12-30T19:11:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-30 19:12 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [[concepts/types-of-consciousness]], [[topics/structural-varieties-of-consciousness-and-ai-phenomenology]]
+- Birch, AI Consciousness: A Centrist Manifesto dated 2025 (Crossref: posted 2025-09-01), not 2026; found by the gaming-problem deep review
+
+## 2026-12-30 19:11 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/gaming-problem]]
+- **Word count**: 1867 → 2498 (+631)
+- **Critical issues addressed**: 7
+- **Medium issues addressed**: 4
+- **Also edited**: [[concepts/standing-agnostic-challenge]] (1767 → 1788), [[topics/deep-computational-markers-for-machine-consciousness]] (3511 → 3511), [[topics/birch-edge-of-sentience-and-the-five-tier-scale]] (3979 → 3986)
+- Coinage credited to Andrews and Birch (2023); imitation and approval separated, RLHF marked as the Map's gloss; Carroll quotation corrected; "no evidence either way" replaced by a sharp loss of weight; Keeling et al. (2024) and Perez and Long (2023) added
+- Engagement with Perez and Long: Mode Three on the step from functional self-knowledge to feeling; with Birch's computational markers: Mode Three, dualism named as the ground
+- **Output**: [[reviews/deep-review-2026-12-30-gaming-problem]]
 
 ## 2026-12-30 18:52 UTC - refine-draft
 - **Status**: Success
