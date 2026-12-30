@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 15:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [forward-in-time-conscious-selection](/topics/forward-in-time-conscious-selection/)
+- Dropped a rate formula withdrawn on the selection-only page; time-symmetric route now described as constraint satisfaction, as on its sibling page
+
 ## 2026-12-30 15:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [reconsolidation-as-selection-window](/topics/reconsolidation-as-selection-window/)

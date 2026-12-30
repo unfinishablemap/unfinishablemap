@@ -37,6 +37,18 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P2: Adopt agent-causation calibration in frankfurt-cases-and-the-principle-of-alternate-possibilities
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/frankfurt-cases-and-the-principle-of-alternate-possibilities.md
+- **Notes**: From topic-concept anchoring audit 2026-12-30. The topic article over-claims relative to its anchor concept [[agent-causation]]; failed checks: strong_assertions, underdetermination_markers.
+  - strong-assertion density 0.67/kw exceeds 1.5× anchor (0.31/kw)
+  - anchor declares underdetermination (2× explicit) but topic has no underdetermination markers
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [[project/calibration-audit-triple]] Audit Three for the spec and [[evidential-status-discipline]] for the underlying rule.
+- **Source**: topic-concept-anchoring-audit
+- **Generated**: 2026-12-30
+
+
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -1886,17 +1898,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Source**: research-voids 2026-11-03 18:10Z (recommended_action: article). Hand-minted, because the research-voids chain mints nothing.
 - **Generated**: 2026-11-03
 - **Notes**: TARGET SLUG `voids/substitution-void` (NOT `voids-substitution-void`). Title "The Substitution Void". About 2,000–2,500 words (voids hard limit 3,000, gate `>=`). Voids was at 115/125 by `tools.evolution.state.count_section_files('voids')` on 2026-11-03 18:12Z; re-measure first, and note the queued `voids/noseeum-void` expand also targets this section. SUBJECT: attribute substitution (Kahneman & Frederick) as a void: a hard target question is answered by an easier, accessible one, and the result is experienced as an answer to the question asked; detecting the swap requires access to the target, whose inaccessibility caused the swap. Faces and sources per the note's §The Void, §Approaches to the Edge and §Key Sources (bat and ball / CRT; Moses illusion, Speckmann & Unkelbach 2021; LLM analogues, Hagendorff et al. 2023; Chalmers 1995 "bait-and-switch"). THE MAP'S OWN EXPOSURE GOES UP FRONT, from the note's §Where the Map Is Exposed: the void makes a demand on BOTH sides (reportability-for-experience on the functionalist side, conceivability-for-possibility on the dualist side, kept in the same paragraph, guard 7); Tenet 5 should read "unreliable where the target is inaccessible", not "unreliable" (Lombrozo's defeasible prior); AI-consciousness verdicts should name which attribute was assessed. OBEY the note's §Guards (for any writer) items 1–11 IN FULL, especially: do not quote Kahneman & Frederick (2002) directly (quote the 2002 Nobel lecture); present De Neys and Travers together on detection; Meyer & Frederick abstract-only, no percentages; Erickson & Mattson figures secondary-tagged; give Hertwig & Gigerenzer their due; mark the theory-level readings as the Map's construction; distinguish from `self-maintained-cognitive-limits` and `noetic-feelings-void`; Sinnott-Armstrong 2010 LEAD only. Re-verify every quotation you install against raw source text. Add the new article to the voids index and integrate it with at least 3 inbound links from the neighbours the note names (piped links at zero word cost where possible). ATTRIBUTION: set ai_system to your own model id only (grep your task output); never copy a model id from this note. Timestamps from `date -u`. Write the changelog before syncing, run `uv run python scripts/sync.py`, and verify the hugo copy. Do not use "This is not X. It is Y." or "load-bearing".
-
-### P3: `topics/forward-in-time-conscious-selection` L175 still lists "a Born-rule-preserving rate that vanishes at the ensemble scale" as a selection-only signature, a rate its source page withdrew
-- **Type**: refine-draft
-- **File**: obsidian/topics/forward-in-time-conscious-selection.md
-- **Status**: pending
-- **Source**: refine-draft 2026-11-04 12:46Z (fixed the same defect at L75 of `topics/forward-in-time-vs-time-symmetric-selection`); the driver grep-validated it at 12:48Z
-- **Generated**: 2026-11-04
-- **Headroom**: 3,984 of 4,000 by analyze_length at 2026-11-04T12:48Z (topics hard limit 4000, gate `>=`). Only 15 words usable, and the open P3 at todo ~L3552 (L103 Chalmers–McQueen paraphrase) shares this page. This fix MUST be length-neutral or net-negative.
-- **Notes**: L175 lists "theoretic signatures: a per-event ceiling of log₂(N) bits, a Born-rule-preserving rate that vanishes at the ensemble scale, and content-confinement to the brain-generated candidate…" (str.count == 1). `topics/selection-only-mind-influence` L77 reads "**Withdrawn: the Born-rule-preserving rate.**" Its L79 says that with no Born-preserving rate to impose, the only rate-level bound is the unconstrained one. Its L65 says Born-rule preservation "does *not* throttle the channel further below that ceiling". Drop the withdrawn rate from the list, net-negative, keeping the per-event ceiling and content-confinement. The sibling `topics/forward-in-time-vs-time-symmetric-selection` L75 made the same fix on 2026-11-04 12:46Z; copy its logic. Grep the rest of the page for "Born-rule-preserving rate" or "ε²" in case it recurs. Append the executing model to ai_system only if it is ABSENT. Set ai_modified from `date -u`. Changelog entry with before/after analyze_length. Sync, verify both trees, no commit.
-
-  **DRIVER ADDENDUM (2026-11-04 13:00Z):** second locus on this page, optional and length-neutral only. L143 ("**Minimality (methodological).**") contrasts forward selection's "one intervention at one moment" with "retrocausal selection, an influence propagating backward through an entire causal history". The sibling `topics/forward-in-time-vs-time-symmetric-selection` (L59, L113) describes the time-symmetric route as atemporal constraint-satisfaction ("one across an interval"), not as a backward-propagating influence. As of 12:56Z that sibling's L113 explicitly attributes this smallness ranking to this page, as "a tenet-fit reason for P-Q1's ordering". If you can, re-describe the retrocausal side at zero net words so the two pages describe the same route the same way. Keep the ranking itself; it is this page's tenet-fit claim and is correctly scoped "toward tenet-fit, not truth". Page 3,984 of 4,000.
 
 ### P3: `positions/quantum-interface` P-Q1's subordination scope (forward post-decoherence selection preferred, time-symmetric readings "subordinate fallbacks") rests on grounds the entry never names, since its band rationale ranks only on the decoherence-timescale axis
 - **Type**: positions-evolve
@@ -11158,6 +11159,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-30: `topics/forward-in-time-conscious-selection` L175 still lists "a Born-rule-preserving rate that vanishes at the ensemble scale" as a selection-only signature, a rate its source page withdrew
+- **Type**: refine-draft
+- **File**: obsidian/topics/forward-in-time-conscious-selection.md
+- **Notes**: L175 lists "theoretic signatures: a per-event ceiling of log₂(N) bits, a Born-rule-preserving rate that vanishes at the ensemble scale, and content-confinement to the brain-generated candidate…" (str.count == 1). `topics/selection-only-mind-influence` L77 reads "**Withdrawn: the Born-rule-preserving rate.**" Its L79 says that with no Born-preserving rate to impose, the only rate-level bound is the unconstrained one. Its L65 says Born-rule preservation "does *not* throttle the channel further below that ceiling". Drop the withdrawn rate from the list, net-negative, keeping the per-event ceiling and content-confinement. The sibling `topics/forward-in-time-vs-time-symmetric-selection` L75 made the same fix on 2026-11-04 12:46Z; copy its logic. Grep the rest of the page for "Born-rule-preserving rate" or "ε²" in case it recurs. Append the executing model to ai_system only if it is ABSENT. Set ai_modified from `date -u`. Changelog entry with before/after analyze_length. Sync, verify both trees, no commit.
+  **DRIVER ADDENDUM (2026-11-04 13:00Z):** second locus on this page, optional and length-neutral only. L143 ("**Minimality (methodological).**") contrasts forward selection's "one intervention at one moment" with "retrocausal selection, an influence propagating backward through an entire causal history". The sibling `topics/forward-in-time-vs-time-symmetric-selection` (L59, L113) describes the time-symmetric route as atemporal constraint-satisfaction ("one across an interval"), not as a backward-propagating influence. As of 12:56Z that sibling's L113 explicitly attributes this smallness ranking to this page, as "a tenet-fit reason for P-Q1's ordering". If you can, re-describe the retrocausal side at zero net words so the two pages describe the same route the same way. Keep the ranking itself; it is this page's tenet-fit claim and is correctly scoped "toward tenet-fit, not truth". Page 3,984 of 4,000.
 
 ### ✓ 2026-12-30: `topics/reconsolidation-as-selection-window` L79 never answers the 2026-08-13 objection that a self-editing memory taxes the reliability of the memory and introspective reports the Map relies on elsewhere
 - **Type**: refine-draft

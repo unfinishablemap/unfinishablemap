@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 15:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/forward-in-time-conscious-selection]]
+- Dropped a rate formula withdrawn on the selection-only page; time-symmetric route now described as constraint satisfaction, as on its sibling page
+
 ## 2026-12-30 15:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/reconsolidation-as-selection-window]]

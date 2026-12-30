@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-30
-ai_modified: 2026-12-25 22:23:23+00:00
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-30 15:36:42+00:00
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/non-retrocausal-conscious-selection-models/
@@ -24,7 +24,7 @@ concepts:
 - '[[conservation-laws-and-mental-causation]]'
 - '[[process-philosophy]]'
 created: 2026-03-18
-date: &id001 2026-12-25
+date: &id001 2026-12-30
 description: How consciousness might select among quantum possibilities without reaching
   backward through time. Three collapse frameworks—Orch OR, Stapp's Zeno mechanism,
   and Chalmers-McQueen CSL—offer answers; only the first two operate before decoherence,
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-04 14:15:47+00:00
-lastmod: 2026-12-25 22:23:23+00:00
+lastmod: 2026-12-30 15:36:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -145,7 +145,7 @@ A more thoroughgoing dissent (Duch 2005, 2019) reads the same decoherence facts 
 
 Five considerations favour forward-in-time over retrocausal selection, varying in strength.
 
-**Minimality (methodological).** Forward-in-time selection requires one intervention at one moment; retrocausal selection, an influence propagating backward through an entire causal history. Both meet [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)'s empirical constraints; smallness counts toward [tenet-fit](/topics/comparing-quantum-consciousness-mechanisms/#preference-ordering), not truth. The [causal consistency constraint](/concepts/causal-consistency-constraint/) sharpens what "minimal" means for the post-decoherence variant: selection-only coupling preserves Born statistics by construction, so the relativistic-causality requirement that Torres Alegre (2025) — a recent arXiv preprint, not yet independently confirmed — argues for, and that the Map extends to any participant in measurement outcomes, is satisfied without further argument.
+**Minimality (methodological).** Forward-in-time selection requires one intervention at one moment; retrocausal selection, a constraint satisfied across an entire causal history. Both meet [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)'s empirical constraints; smallness counts toward [tenet-fit](/topics/comparing-quantum-consciousness-mechanisms/#preference-ordering), not truth. The [causal consistency constraint](/concepts/causal-consistency-constraint/) sharpens what "minimal" means for the post-decoherence variant: selection-only coupling preserves Born statistics by construction, so the relativistic-causality requirement that Torres Alegre (2025) — a recent arXiv preprint, not yet independently confirmed — argues for, and that the Map extends to any participant in measurement outcomes, is satisfied without further argument.
 
 **Phenomenological fit (weak).** Conscious experience presents itself as choosing among present possibilities, but this is non-conclusive: MWI satisfies it (each branch instantiates a choice), and so does epiphenomenalism. At best a tie-breaker.
 
@@ -177,7 +177,7 @@ The Map's framework is compatible with both retrocausal and forward-in-time sele
 
 The [Dualism](/tenets/#dualism) tenet is served because post-decoherence selection, on the Map's reading, requires something beyond the physical formalism: physics produces the improper mixture but, on this reading, not the definite outcome. A deflationary reading that takes the mixture to settle the outcome on its own is coherent with rather than evidenced by the same formalism, so the dualist gloss is a commitment the Map adds, not one the physics compels (the [possibility/probability slippage](/concepts/possibility-probability-slippage/) discipline names this coherent-with-versus-evidenced-by boundary).
 
-The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet finds its strongest expression in the post-decoherence variant. On the usual reading (Stapp dissents), pre-decoherence models require consciousness to maintain coherence against environmental pressure; post-decoherence selection asks consciousness only to choose among the pointer-basis alternatives [quantum Darwinism](/topics/quantum-darwinism-and-consciousness/) has already prepared, within Born statistics. The strict [selection-only reading](/topics/selection-only-mind-influence/) supplies information-theoretic signatures: a per-event ceiling of log₂(N) bits, a Born-rule-preserving rate that vanishes at the ensemble scale, and content-confinement to the brain-generated candidate set.
+The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet finds its strongest expression in the post-decoherence variant. On the usual reading (Stapp dissents), pre-decoherence models require consciousness to maintain coherence against environmental pressure; post-decoherence selection asks consciousness only to choose among the pointer-basis alternatives [quantum Darwinism](/topics/quantum-darwinism-and-consciousness/) has already prepared, within Born statistics. The strict [selection-only reading](/topics/selection-only-mind-influence/) supplies information-theoretic signatures: an average ceiling of log₂(N) bits per event and content-confinement to the brain-generated candidate set.
 
 The [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet is enacted: the brain presents decohered alternatives (world-to-mind); consciousness selects among them (mind-to-world). This two-way traffic is instantiated by the framework's construction rather than derived from the post-decoherence opening—the separability of consciousness from the brain that lets the presentation-and-selection traffic occur is the dualist commitment the framework is built on, not a result the improper mixture forces. The [trilemma of selection](/topics/trilemma-of-selection/) argues that, given that commitment, directed resolution of genuine indeterminacy is the only framework preserving authorship—neither determinism nor randomness can deliver it. The asymmetry between third-person measurability of commitment-relevant signal and first-person opacity of the closing-itself—catalogued as the [decision-void](/voids/decision-void/)—is what an interface doing causal work at a primitive seam predicts: the cause cannot be observed from inside the system whose cause it is.
 
