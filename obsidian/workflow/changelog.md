@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T20:12:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 21:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/phenomenology-of-anticipation]]
+- Surprise section brought back to the boundary the page draws with active inference (it no longer assumes that a computing system lacks experience); No Many Worlds paragraph allows several open candidates; Tenet 5 made symmetric
+
 ## 2026-12-30 21:27 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/intersubjectivity]]

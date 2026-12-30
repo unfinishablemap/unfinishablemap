@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 21:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [phenomenology-of-anticipation](/topics/phenomenology-of-anticipation/)
+- Surprise section brought back to the boundary the page draws with active inference (it no longer assumes that a computing system lacks experience); No Many Worlds paragraph allows several open candidates; Tenet 5 made symmetric
+
 ## 2026-12-30 21:27 UTC - deep-review
 - **Status**: Success
 - **File**: [intersubjectivity](/concepts/intersubjectivity/)

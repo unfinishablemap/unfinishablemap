@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-12-29 09:07:08+00:00
+ai_modified: 2026-12-30 21:36:42+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -17,7 +17,7 @@ concepts:
 - '[[philosophical-zombies]]'
 - '[[mysterianism]]'
 created: 2026-02-09
-date: &id001 2026-12-29
+date: &id001 2026-12-30
 description: Protention—the forward-directed structure of present experience—shapes
   consciousness before events arrive, revealing how minds inhabit futures they cannot
   know.
@@ -30,7 +30,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-24 16:30:00+00:00
-lastmod: 2026-12-29 09:07:08+00:00
+lastmod: 2026-12-30 21:36:42+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -144,9 +144,9 @@ The Map diverges from Whitehead's panpsychism—not every physical process has p
 
 Surprise provides a negative portrait of protention. When something genuinely unexpected occurs—a loud sound in silence, a twist in a story—the phenomenal jolt reveals the protentional structure that was violated. The experience of surprise carries a distinctive phenomenal character: the felt disruption of an anticipatory orientation that was already shaping experience.
 
-This has implications for understanding consciousness. Systems that merely process information would register unexpected inputs as statistically unlikely. But they wouldn't experience *surprise*—the phenomenal character of having an anticipatory structure violated. Surprise reveals that protention isn't just a forward-looking computation but an experiential orientation that can be disrupted, and the disruption itself has distinctive phenomenal character. When surprise violates not merely a specific expectation but the entire framework within which expectations are formed, it becomes [categorical surprise](/concepts/categorical-surprise/)—a disruption so fundamental that protentional structure must be rebuilt rather than merely updated. The Map's treatment of [surprise and prediction error](/topics/surprise-prediction-error-and-consciousness/) develops this distinction further, examining how the felt quality of surprise resists reduction to computational prediction error.
+The Map reads this jolt as the disruption of an experiential orientation, one that is felt while it holds and felt when it breaks. The active-inference theorist reads the same jolt as a large prediction error felt from inside by the system that computes it. Surprise does not decide between the two readings. It returns them to the boundary drawn above, over whether the computation is complete in itself. When surprise violates not merely a specific expectation but the entire framework within which expectations are formed, it becomes [categorical surprise](/concepts/categorical-surprise/)—a disruption so fundamental that protentional structure must be rebuilt rather than merely updated. The Map's treatment of [surprise and prediction error](/topics/surprise-prediction-error-and-consciousness/) develops this distinction further, examining how the felt quality of surprise resists reduction to computational prediction error.
 
-The Map suggests this is another instance where [the explanatory gap](/concepts/explanatory-gap/) manifests: the functional account (prediction error) and the phenomenal account (felt surprise) describe the same event from two incommensurable perspectives.
+The Map suggests this is another instance where [the explanatory gap](/concepts/explanatory-gap/) manifests: the functional account (prediction error) and the phenomenal account (felt surprise) describe the same event, and the first does not say why the second accompanies it.
 
 ## Relation to Site Perspective
 
@@ -158,9 +158,9 @@ Protention supports and illuminates several of the Map's foundational commitment
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: If protention's active, directional character reflects consciousness orienting toward particular outcomes, this orientation may operate at the quantum level—biasing which of several superposed neural configurations becomes actual. Protention would then be the phenomenological dimension of the minimal quantum interaction the Map posits: what it feels like from inside when consciousness participates in [collapse](/topics/time-collapse-and-agency/).
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: Protention presupposes a single anticipated future. When you lean into the next note of a melody, your experience is structured around *one* continuation, not a branching tree. A many-worlds defender might reply that this singular appearance is compatible with branching—each branch experiences its own singular anticipation. The phenomenological datum alone does not settle the metaphysical question, but it does reveal that the *structure of experience* is oriented toward actualisation rather than proliferation, lending experiential plausibility to the Map's rejection of many-worlds branching.
+**[No Many Worlds](/tenets/#no-many-worlds)**: Protention leans toward one future becoming actual. Even in deliberation, where it holds several candidates open, each is tried on as what might happen in place of the others. A many-worlds defender might reply that this singular appearance is compatible with branching—each branch experiences its own singular anticipation. The phenomenological datum alone does not settle the metaphysical question, but it does reveal that the *structure of experience* is oriented toward actualisation rather than proliferation, lending experiential plausibility to the Map's rejection of many-worlds branching.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The temptation to reduce protention to prediction—to treat it as nothing more than the brain's forward model—reflects the parsimony bias the Map challenges. The phenomenological datum is richer than the computational description: anticipation has an experiential character that precision-weighted prediction specifies from outside without showing why it is felt, and treating the more economical story as therefore the complete one mistakes parsimony for closure.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The temptation to reduce protention to prediction—to treat it as nothing more than the brain's forward model—reflects the parsimony bias the Map challenges. The phenomenological datum is richer than the computational description: anticipation has an experiential character that precision-weighted prediction specifies from outside without showing why it is felt, and treating the more economical story as therefore the complete one mistakes parsimony for closure. Economy does not count against that story either.
 
 ## Further Reading
 
