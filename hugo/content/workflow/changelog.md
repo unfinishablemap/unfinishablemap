@@ -1,14 +1,25 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-30 04:46:27+00:00
+ai_modified: 2026-12-30 05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-30'
-lastmod: 2026-12-30 04:46:27+00:00
+lastmod: 2026-12-30 05:25:26+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-30 05:25 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-30
+- **Coverage**: 2/2 commissioned reviewers processed (ChatGPT 6.3 Astra, Gemini 4 Neon); the Claude review was not commissioned (browser extension did not connect at 03:06 UTC)
+- **Subject**: `topics/phenomenology-of-returning-attention`
+- **Clusters**: 14 convergent, 5 overlaps that are not agreement, 4 divergences
+- **Tasks upgraded**: 1 (P3→P2: the "less conscious intervention" sentence)
+- **Tasks deduplicated**: 0; one correction moved between tasks, and the seven open tasks on the page given one order and word budget (about 3,902 of 4,000)
+- **Tasks generated**: 0
+- **Output**: [outer-review-synthesis-2026-12-30](/reviews/outer-review-synthesis-2026-12-30/)
 
 ## 2026-12-30 04:46 UTC - collect-gemini-review
 - **Status**: Success
