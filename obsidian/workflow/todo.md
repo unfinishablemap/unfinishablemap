@@ -11063,6 +11063,45 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-30
 - **Notes**: Report each file by name. The exact strings and lines are in the review's sibling list; confirm each at count 1. Read `concepts/gaming-problem` first. Three points to carry over: (1) imitation of human text is the basic route and is present before any reward training; approval training (RLHF) is a second route, and naming RLHF is the Map's gloss, since Birch 2024 does not mention it; (2) a gamed marker loses most of its evidential weight, not all of it; (3) trained denials are no better evidence than trained avowals. The cheapest repair is usually `training teaches a model to produce` for `training selects for`. On the Birch comparison page L68 `cannot strategically simulate` is the Map's wording and not Birch's: attribute it so. That page is 3,986 of 4,000 and `apex/machine-question` is over the apex limit of 5,000, so edits there must not add words; re-measure all with `analyze_length` (gate `>=`: concepts 3,500, topics 4,000). The Map rates present systems low probability, not ruled out (P-AC1). No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog, sync, verify both trees; no commit.
 
+### P2: `concepts/heterophenomenology` contradicts its neighbours in three places (neutrality as hidden denial, the bare regress against illusionism, first-person access to causal processes) and never links the gaming problem
+- **Type**: refine-draft
+- **File**: obsidian/concepts/heterophenomenology.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-30 (first-person evidence)
+- **Review file**: obsidian/reviews/optimistic-2026-12-30c-first-person-evidence-wing.md
+- **Generated**: 2026-12-30
+- **Notes**: Apply (2a) to (2d), plus (5d) on `concepts/gaming-problem`. The driver confirmed the clash between L94 here and `topics/phenomenal-authority-and-first-person-evidence` L189. Also soften two phrases in the same pass: L116 `that there is something it's like to see remains undeniable` (the illusionist does deny it, so say the Map takes it as its datum) and L130 `is undermined at its foundation` (say the claim is weakened or lacks support). In (2c) the last sentence should name the quarrel the page itself names, the policy on first-person evidence, and not only reducibility. L140 belongs to another open task: leave it. Re-check that text after each replacement still has clear pronouns. Exact OLD and NEW strings are in the review file; confirm each OLD at count 1 first. All were counted at 20:2xZ on 2026-12-30. Limits by `analyze_length` (gate `>=`): concepts 3,500, topics 4,000, apex 5,000. Tenets are commitments that evidence fits and never proves; Tenet 5 is symmetric. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog with before/after counts, sync, verify both trees; no commit.
+
+### P3: Phenomenal conservatism credits seemings AGAINST dualism as much as for it: say so on `concepts/seemings`, and compare like with like on `topics/phenomenal-authority-and-first-person-evidence`
+- **Type**: refine-draft
+- **File**: obsidian/concepts/seemings.md
+- **Secondary files**: topics/phenomenal-authority-and-first-person-evidence.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-30 (first-person evidence)
+- **Review file**: obsidian/reviews/optimistic-2026-12-30c-first-person-evidence-wing.md
+- **Generated**: 2026-12-30
+- **Notes**: Also edit, and report by name: topics/phenomenal-authority-and-first-person-evidence.md. Apply (1a) to (1d). Open before installing: Barrett et al. 2021 at least in abstract, to confirm the claim about most responses in six populations (the review took it from `topics/cognitive-science-of-dualism` L60); and the Stanford Encyclopedia entry for the attribution to Wright. `phenomenal-authority` is over its 4,000 limit and must not grow. While there, L213 `excludes the evidence rather than explaining it` uses parsimony on one side only: make it even-handed at zero net words. Exact OLD and NEW strings are in the review file; confirm each OLD at count 1 first. All were counted at 20:2xZ on 2026-12-30. Limits by `analyze_length` (gate `>=`): concepts 3,500, topics 4,000, apex 5,000. Tenets are commitments that evidence fits and never proves; Tenet 5 is symmetric. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog with before/after counts, sync, verify both trees; no commit.
+
+### P3: `concepts/interpretive-sensory-access-theory` never says which of the Map's first-person arguments would survive if the theory is right
+- **Type**: refine-draft
+- **File**: obsidian/concepts/interpretive-sensory-access-theory.md
+- **Secondary files**: concepts/seemings.md, concepts/introspection.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-30 (first-person evidence)
+- **Review file**: obsidian/reviews/optimistic-2026-12-30c-first-person-evidence-wing.md
+- **Generated**: 2026-12-30
+- **Notes**: Also edit, and report by name: concepts/seemings.md, concepts/introspection.md. Apply (3a) to (3c). `concepts/introspection` would end at 3,498 of 3,500: skip (3c) if the page has grown. CAUTION on (3a): the review did not open Carruthers, and Carruthers may allow concepts to be bound into broadcast sensory states, which would give the thick seeming a vehicle. Check this in a paper by Carruthers or in a review of The Opacity of Mind before writing `ISA has no clear place for`; if it cannot be checked, write that the point is open. Keep the page's neutrality on attitudes, which its stability note protects. Exact OLD and NEW strings are in the review file; confirm each OLD at count 1 first. All were counted at 20:2xZ on 2026-12-30. Limits by `analyze_length` (gate `>=`): concepts 3,500, topics 4,000, apex 5,000. Tenets are commitments that evidence fits and never proves; Tenet 5 is symmetric. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog with before/after counts, sync, verify both trees; no commit.
+
+### P3: Four pages say dualism predicts that the mind is opaque to itself, while P-V1 records that illusionism predicts it: say dualism accommodates it
+- **Type**: refine-draft
+- **File**: obsidian/topics/source-attribution-divergence.md
+- **Secondary files**: apex/ai-as-introspection-control.md, apex/introspection-architecture-void-cluster.md, voids/confabulation-void.md
+- **Status**: pending
+- **Source**: optimistic-review 2026-12-30 (first-person evidence)
+- **Review file**: obsidian/reviews/optimistic-2026-12-30c-first-person-evidence-wing.md
+- **Generated**: 2026-12-30
+- **Notes**: Also edit, and report by name: apex/ai-as-introspection-control.md, apex/introspection-architecture-void-cluster.md, voids/confabulation-void.md. Apply (4a) to (4f). Then `is what dualism predicts:` at `apex/introspection-architecture-void-cluster` L139 and `voids/confabulation-void` L105 becomes `fits dualism:`. On `apex/ai-as-introspection-control` L147 `falsifies` is also too strong: use a word such as `counts against`. The apex is at 4,986 of 5,000, and `source-attribution-divergence` is over its 4,000 limit (about 4,113), so neither may grow. Leave `empirically falsified across the cohort` alone; an earlier review protects it. Exact OLD and NEW strings are in the review file; confirm each OLD at count 1 first. All were counted at 20:2xZ on 2026-12-30. Limits by `analyze_length` (gate `>=`): concepts 3,500, topics 4,000, apex 5,000. Tenets are commitments that evidence fits and never proves; Tenet 5 is symmetric. No "This is not X. It is Y."; no "load-bearing". `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if absent. Changelog with before/after counts, sync, verify both trees; no commit.
+
 ## Completed Tasks
 
 

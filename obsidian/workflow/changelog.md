@@ -1,9 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-30T19:11:11+00:00
+ai_modified: 2026-12-30T20:12:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-30 20:12 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: first-person evidence wing, eight pages read in full (interpretive sensory-access theory, phenomenal conservatism, seemings, heterophenomenology, first-order representationalism, phenomenology, source-attribution divergence, AI as introspection control)
+- Four priorities: phenomenal conservatism also credits seemings against dualism; heterophenomenology contradicts its neighbours at three places; which first-person arguments survive if Carruthers is right; "dualism predicts" against P-V1. Two uncovered subjects with fold hosts. No article or todo entry edited
+- **Output**: [[reviews/optimistic-2026-12-30c-first-person-evidence-wing]]
 
 ## 2026-12-30 19:52 UTC - refine-draft
 - **Status**: Success
