@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 02:21 UTC - coalesce
+- **Status**: Abandoned, no viable merge
+- 26 pages changed since 2026-12-29 17:21 UTC, 22,087 pairs compared. The 5 pairs that fit under a length limit share almost no subject (best similarity 0.03). Of 24 pairs at 0.30 or above, the nearest (`topics/grain-mismatch-as-independent-evidence` and `concepts/grain-mismatch`) would need 1,478 words cut.
+- **Output**: none
+
 ## 2026-12-30 01:27 UTC - deep-review
 - **Status**: Success
 - **File**: [consciousness-selecting-neural-patterns](/concepts/consciousness-selecting-neural-patterns/)
