@@ -2,9 +2,9 @@
 title: "Valence"
 description: "The positive-negative dimension of experience—why pain feels bad and pleasure good—and the argued, contested case that valence is intrinsic phenomenal character."
 created: 2026-02-15
-modified: 2026-12-28
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-28T05:52:52+00:00
+ai_modified: 2026-12-30T14:21:45+00:00
 draft: false
 topics:
   - "[[emotion-and-dualism]]"
@@ -104,7 +104,7 @@ The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet co
 - [[concepts/epiphenomenalism]] — The view that consciousness has no causal efficacy
 - [[valence-void]] — The case that the evaluative dimension of experience resists explanation
 - [[valence-and-conscious-selection]] — Whether valence participates directly in selection and how it may function as the common metric
-- [[pain-consciousness-and-causal-power]] — Pain, suffering, and the inseparability of phenomenal character and causal power
+- [[pain-consciousness-and-causal-power]] — Pain, suffering, and a felt quality ordinarily lived as inseparable from the action it urges
 - [[evaluative-phenomenal-character]] — The broader category of intrinsic evaluative character that grounds both normative claims and evaluative experience beyond hedonic valence
 - [[topics/valence-as-a-natural-kind]] — Whether the pleasant-unpleasant dimension is one kind, and what constructed emotion takes and leaves
 

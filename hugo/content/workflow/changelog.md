@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 14:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [somatic-interface](/concepts/somatic-interface/), [valence](/concepts/valence/)
+- Somatic data now illustrate the interface reading rather than instantiate it, matching the neutrality stated at the top of the page; link descriptions no longer say pain and its causal power are inseparable outright
+
 ## 2026-12-30 14:13 UTC - deep-review
 - **Status**: Success
 - **File**: [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/)

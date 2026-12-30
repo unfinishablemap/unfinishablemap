@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 14:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [[concepts/somatic-interface]], [[concepts/valence]]
+- Somatic data now illustrate the interface reading rather than instantiate it, matching the neutrality stated at the top of the page; link descriptions no longer say pain and its causal power are inseparable outright
+
 ## 2026-12-30 14:13 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/quantum-neural-timing-constraints]]

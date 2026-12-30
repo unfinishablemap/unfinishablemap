@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-12-29 02:28:09+00:00
+ai_modified: 2026-12-30 14:21:45+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -12,14 +12,14 @@ concepts:
 - '[[interactionist-dualism]]'
 - '[[attention-as-interface]]'
 created: 2026-02-23
-date: &id001 2026-06-21 22:06:00+00:00
+date: &id001 2026-12-30
 description: Human+AI exploration of the body's internal sensing channels as the structured
   substrate through which consciousness engages physical reality.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-17 13:53:10+00:00
-lastmod: 2026-12-29 02:28:09+00:00
+lastmod: 2026-12-30 14:21:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -109,7 +109,7 @@ Several properties of the somatic interface matter for the Map's framework.
 
 **The interface has persistence beyond current bodily state.** Phantom limb phenomena (above) show a structural map outlasting the body it represents.
 
-Three of these properties — layered, phenomenal-character-shaping, bidirectional — instantiate the narrow-probabilistic-channel reading at the embodiment level. The [Map's cell in the mechanism-costs cartography](/topics/mechanism-costs-dualism-thickness-quadrants/#map-position) specifies the corresponding mechanism profile: physical-thin, mind-medium, narrow probabilistic interface. The somatic interface gives that cell its anatomy.
+Three of these properties — layered, phenomenal-character-shaping, bidirectional — illustrate the narrow-probabilistic-channel reading at the embodiment level. The [Map's cell in the mechanism-costs cartography](/topics/mechanism-costs-dualism-thickness-quadrants/#map-position) specifies the corresponding mechanism profile: physical-thin, mind-medium, narrow probabilistic interface. The somatic interface shows what that cell would look like in a body.
 
 ## Relation to Site Perspective
 
@@ -131,13 +131,13 @@ Three of these properties — layered, phenomenal-character-shaping, bidirection
 - [The Acquaintance Void](/voids/acquaintance-void/) — Knowledge that precedes conceptual articulation
 - [attention-as-interface](/concepts/attention-as-interface/) — Attention as the control surface for consciousness
 - [dual-domain-capabilities-in-proprioception-and-spatial-imagination](/topics/dual-domain-capabilities-in-proprioception-and-spatial-imagination/) — Proprioception and spatial imagination as dual-domain capabilities extending the memory framework
-- [pain-consciousness-and-causal-power](/topics/pain-consciousness-and-causal-power/) — Pain's resistance to reduction and the inseparability of phenomenal character from causal power
+- [pain-consciousness-and-causal-power](/topics/pain-consciousness-and-causal-power/) — Pain's resistance to reduction, and a felt quality ordinarily lived as inseparable from the action it urges
 - [tactile-consciousness-and-the-interface](/topics/tactile-consciousness-and-the-interface/) — The skin as a structured channel: discriminative versus affective touch, and how cutaneous dissociations mirror the somatic interface's layered pattern
 - [interoceptive-void](/voids/interoceptive-void/) — The structural opacity of the body's interior to the consciousness that occupies it
 - [interoceptive-consciousness-and-the-interface](/topics/interoceptive-consciousness-and-the-interface/) — How the accessible visceral channels divide brain-side from mind-side labour, and how interoception inverts the cross-modal capability-division asymmetry
 - [phenomenal-authority-and-first-person-evidence](/topics/phenomenal-authority-and-first-person-evidence/) — Three-layer decomposition of warranted trust in first-person reports, parallel in register to the channel structure here
 - [mechanism-costs-dualism-thickness-quadrants](/topics/mechanism-costs-dualism-thickness-quadrants/) — The Map's narrow-probabilistic-channel cell whose anatomy the somatic interface populates
-- [embodied-interface](/apex/embodied-interface/) — The synthesis that sorts the somatic interface's channels by causal status: which felt states select, which are inseparable from the work they drive, and which are merely presented
+- [embodied-interface](/apex/embodied-interface/) — The synthesis that sorts the somatic interface's channels by causal status: which felt states select, which are ordinarily lived as inseparable from the action they urge, and which are merely presented
 - [alexithymia](/concepts/alexithymia/) — The interoceptive pathology developed as a trait-level dial: recent evidence relocates its divergence from objective accuracy to the report and metacognition layer
 - [the-enteric-nervous-system-and-the-gut-brain-distributed-interface-question](/topics/the-enteric-nervous-system-and-the-gut-brain-distributed-interface-question/) — The gut's semi-autonomous "second brain" as a stress-test for where the consciousness-physical interface sits
 - [thermal-consciousness-and-the-interface](/topics/thermal-consciousness-and-the-interface/) — The thermal channel named above, developed as its own spoke with the accommodation-not-proof discipline

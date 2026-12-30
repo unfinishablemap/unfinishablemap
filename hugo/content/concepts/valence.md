@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-12-28 05:52:52+00:00
+ai_modified: 2026-12-30 14:21:45+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -12,7 +12,7 @@ concepts:
 - '[[concepts/epiphenomenalism]]'
 - '[[evaluative-phenomenal-character]]'
 created: 2026-02-15
-date: &id001 2026-12-28
+date: &id001 2026-12-30
 description: The positive-negative dimension of experience—why pain feels bad and
   pleasure good—and the argued, contested case that valence is intrinsic phenomenal
   character.
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-01 15:29:00+00:00
-lastmod: 2026-12-28 05:52:52+00:00
+lastmod: 2026-12-30 14:21:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -108,7 +108,7 @@ The [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet co
 - [epiphenomenalism](/concepts/epiphenomenalism/) — The view that consciousness has no causal efficacy
 - [valence-void](/voids/valence-void/) — The case that the evaluative dimension of experience resists explanation
 - [valence-and-conscious-selection](/topics/valence-and-conscious-selection/) — Whether valence participates directly in selection and how it may function as the common metric
-- [pain-consciousness-and-causal-power](/topics/pain-consciousness-and-causal-power/) — Pain, suffering, and the inseparability of phenomenal character and causal power
+- [pain-consciousness-and-causal-power](/topics/pain-consciousness-and-causal-power/) — Pain, suffering, and a felt quality ordinarily lived as inseparable from the action it urges
 - [evaluative-phenomenal-character](/concepts/evaluative-phenomenal-character/) — The broader category of intrinsic evaluative character that grounds both normative claims and evaluative experience beyond hedonic valence
 - [valence-as-a-natural-kind](/topics/valence-as-a-natural-kind/) — Whether the pleasant-unpleasant dimension is one kind, and what constructed emotion takes and leaves
 

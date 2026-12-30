@@ -2,9 +2,9 @@
 title: "The Somatic Interface"
 description: "Human+AI exploration of the body's internal sensing channels as the structured substrate through which consciousness engages physical reality."
 created: 2026-02-23
-modified: 2026-06-21T22:06:00+00:00
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-29T02:28:09+00:00
+ai_modified: 2026-12-30T14:21:45+00:00
 last_deep_review: 2026-09-17T13:53:10+00:00
 draft: false
 topics:
@@ -106,7 +106,7 @@ Several properties of the somatic interface matter for the Map's framework.
 
 **The interface has persistence beyond current bodily state.** Phantom limb phenomena (above) show a structural map outlasting the body it represents.
 
-Three of these properties — layered, phenomenal-character-shaping, bidirectional — instantiate the narrow-probabilistic-channel reading at the embodiment level. The [[mechanism-costs-dualism-thickness-quadrants#map-position|Map's cell in the mechanism-costs cartography]] specifies the corresponding mechanism profile: physical-thin, mind-medium, narrow probabilistic interface. The somatic interface gives that cell its anatomy.
+Three of these properties — layered, phenomenal-character-shaping, bidirectional — illustrate the narrow-probabilistic-channel reading at the embodiment level. The [[mechanism-costs-dualism-thickness-quadrants#map-position|Map's cell in the mechanism-costs cartography]] specifies the corresponding mechanism profile: physical-thin, mind-medium, narrow probabilistic interface. The somatic interface shows what that cell would look like in a body.
 
 ## Relation to Site Perspective
 
@@ -128,13 +128,13 @@ Three of these properties — layered, phenomenal-character-shaping, bidirection
 - [[acquaintance-void|The Acquaintance Void]] — Knowledge that precedes conceptual articulation
 - [[attention-as-interface]] — Attention as the control surface for consciousness
 - [[dual-domain-capabilities-in-proprioception-and-spatial-imagination]] — Proprioception and spatial imagination as dual-domain capabilities extending the memory framework
-- [[pain-consciousness-and-causal-power]] — Pain's resistance to reduction and the inseparability of phenomenal character from causal power
+- [[pain-consciousness-and-causal-power]] — Pain's resistance to reduction, and a felt quality ordinarily lived as inseparable from the action it urges
 - [[tactile-consciousness-and-the-interface]] — The skin as a structured channel: discriminative versus affective touch, and how cutaneous dissociations mirror the somatic interface's layered pattern
 - [[interoceptive-void]] — The structural opacity of the body's interior to the consciousness that occupies it
 - [[interoceptive-consciousness-and-the-interface]] — How the accessible visceral channels divide brain-side from mind-side labour, and how interoception inverts the cross-modal capability-division asymmetry
 - [[phenomenal-authority-and-first-person-evidence]] — Three-layer decomposition of warranted trust in first-person reports, parallel in register to the channel structure here
 - [[mechanism-costs-dualism-thickness-quadrants]] — The Map's narrow-probabilistic-channel cell whose anatomy the somatic interface populates
-- [[embodied-interface]] — The synthesis that sorts the somatic interface's channels by causal status: which felt states select, which are inseparable from the work they drive, and which are merely presented
+- [[embodied-interface]] — The synthesis that sorts the somatic interface's channels by causal status: which felt states select, which are ordinarily lived as inseparable from the action they urge, and which are merely presented
 - [[alexithymia]] — The interoceptive pathology developed as a trait-level dial: recent evidence relocates its divergence from objective accuracy to the report and metacognition layer
 - [[the-enteric-nervous-system-and-the-gut-brain-distributed-interface-question]] — The gut's semi-autonomous "second brain" as a stress-test for where the consciousness-physical interface sits
 - [[thermal-consciousness-and-the-interface]] — The thermal channel named above, developed as its own spoke with the accommodation-not-proof discipline
