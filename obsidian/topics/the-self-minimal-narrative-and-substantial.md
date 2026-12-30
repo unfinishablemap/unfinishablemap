@@ -2,9 +2,9 @@
 title: "The Self: Minimal, Narrative, and Substantial"
 description: "What kind of thing are you? Three answers compete—bare perspective, life story, genuine entity. The Map argues all three are real, but only one grounds the others."
 created: 2026-02-08
-modified: 2026-02-08
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-22T23:27:15+00:00
+ai_modified: 2026-12-30T15:52:04+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -42,11 +42,22 @@ ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
 ai_generated_date: 2026-02-08
 last_curated:
 last_deep_review: 2026-07-25T09:23:32+00:00
+embedded_videos:
+  - id: rDbOWV035rk
+    url: https://www.youtube-nocookie.com/embed/rDbOWV035rk
+    embedded: 2026-12-30T15:51:34.377809+00:00
+    source: notebooklm/0232-01-the-self-minimal-narrative-and-substantial
 ---
 
 What kind of thing are you? Not what makes you persist over time—that is the question of [[personal-identity]]—but what you *are*, right now, at this moment. Three philosophical traditions offer competing answers. The **minimal self** says you are a bare first-person perspective, the structural "for-me-ness" that makes experience somebody's rather than nobody's. The **narrative self** says you are a story—an autobiographical construction woven from memory, intention, and cultural context. The **substantial self** says you are a genuine entity, an irreducible particular whose existence is not exhausted by perspective or story. This question matters because whatever the self turns out to be determines what [[topics/free-will|free will]] requires, what [[death-and-consciousness|death]] threatens, and whether the [[hard-problem-of-consciousness|hard problem of consciousness]] has a subject or only a puzzle.
 
 The Unfinishable Map argues that all three are real, but they are not equal. The substantial self—the irreducible conscious particular that grounds both the minimal self (consciousness's form) and the narrative self (a construction built upon it)—is what you fundamentally are.
+
+<details class="yt-embed" data-video-id="rDbOWV035rk">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/rDbOWV035rk">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Minimal Self: Perspective Without Content
 

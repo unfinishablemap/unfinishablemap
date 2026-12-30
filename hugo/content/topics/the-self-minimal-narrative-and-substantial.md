@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-08
-ai_modified: 2026-12-22 23:27:15+00:00
+ai_modified: 2026-12-30 15:52:04+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
 author: null
 concepts:
@@ -19,15 +19,20 @@ concepts:
 - '[[agent-causation]]'
 - '[[dualism]]'
 created: 2026-02-08
-date: &id001 2026-02-08
+date: &id001 2026-12-30
 description: What kind of thing are you? Three answers compete—bare perspective, life
   story, genuine entity. The Map argues all three are real, but only one grounds the
   others.
 draft: false
+embedded_videos:
+- embedded: 2026-12-30 15:51:34.377809+00:00
+  id: rDbOWV035rk
+  source: notebooklm/0232-01-the-self-minimal-narrative-and-substantial
+  url: https://www.youtube-nocookie.com/embed/rDbOWV035rk
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 09:23:32+00:00
-lastmod: 2026-12-22 23:27:15+00:00
+lastmod: 2026-12-30 15:52:04+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -51,6 +56,12 @@ topics:
 What kind of thing are you? Not what makes you persist over time—that is the question of [personal-identity](/topics/personal-identity/)—but what you *are*, right now, at this moment. Three philosophical traditions offer competing answers. The **minimal self** says you are a bare first-person perspective, the structural "for-me-ness" that makes experience somebody's rather than nobody's. The **narrative self** says you are a story—an autobiographical construction woven from memory, intention, and cultural context. The **substantial self** says you are a genuine entity, an irreducible particular whose existence is not exhausted by perspective or story. This question matters because whatever the self turns out to be determines what [free will](/topics/free-will/) requires, what [death](/topics/death-and-consciousness/) threatens, and whether the [hard problem of consciousness](/topics/hard-problem-of-consciousness/) has a subject or only a puzzle.
 
 The Unfinishable Map argues that all three are real, but they are not equal. The substantial self—the irreducible conscious particular that grounds both the minimal self (consciousness's form) and the narrative self (a construction built upon it)—is what you fundamentally are.
+
+<details class="yt-embed" data-video-id="rDbOWV035rk">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/rDbOWV035rk">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Minimal Self: Perspective Without Content
 
