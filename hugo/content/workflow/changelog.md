@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 08:21 UTC - harvest-research-subjects
+- **Status**: Success
+- **Output**: none (3 outer reviews of 2026-12-30 scanned, 0 subjects minted: the gaps they name are faults on topics/phenomenology-of-returning-attention with open or finished tasks, and attention schema theory, active inference and cross-traditional comparison already have pages)
+
 ## 2026-12-30 08:11 UTC - add-highlight
 - **Status**: Success
 - **Output**: The Critic We Had on Our Side (topics/indexical-identity-quantum-measurement); pushed, confirmed live, then tweeted

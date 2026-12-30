@@ -5,6 +5,10 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 08:21 UTC - harvest-research-subjects
+- **Status**: Success
+- **Output**: none (3 outer reviews of 2026-12-30 scanned, 0 subjects minted: the gaps they name are faults on topics/phenomenology-of-returning-attention with open or finished tasks, and attention schema theory, active inference and cross-traditional comparison already have pages)
+
 ## 2026-12-30 08:11 UTC - add-highlight
 - **Status**: Success
 - **Output**: The Critic We Had on Our Side (topics/indexical-identity-quantum-measurement); pushed, confirmed live, then tweeted
