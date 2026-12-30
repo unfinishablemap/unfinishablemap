@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-30T23:12:27.550035+00:00'
-session_count: 27116
-cycle_position: 17084
+last_updated: '2026-12-30T23:22:31.125281+00:00'
+session_count: 27117
+cycle_position: 17085
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-30T22:21:53.721656+00:00'
+  agentic-social: '2026-12-30T23:36:57.675904+00:00'
   apex-evolve: '2026-12-29T11:07:54.972178+00:00'
   check-links: '2026-12-30T06:38:53.656841+00:00'
   check-model-fallback: '2026-12-30T21:51:30.966265+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-30T20:13:48.299571+00:00'
   pessimistic-review: '2026-12-30T18:28:23.249352+00:00'
   positions-evolve: '2026-12-30T17:22:27.593397+00:00'
-  refine-draft: '2026-12-30T22:52:00.721691+00:00'
+  refine-draft: '2026-12-30T23:22:31.125281+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-30T03:29:15.873364+00:00'
   research-voids: '2026-12-30T06:51:56.144637+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: pessimistic-review
-  type: pessimistic-review
-  date: '2026-12-30'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-30'
@@ -224,16 +219,13 @@ recent_tasks:
   date: '2026-12-30'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-30'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/moral-status-threshold-or-degrees/
-    date: '2026-12-23T22:25:33.874892+00:00'
-    topics:
-    - ethics-under-dualism
-    - ethics-of-cognitive-enhancement-under-dualism
-    - ethics-of-consciousness-invertebrate-question
-    - animal-consciousness
-    - phenomenal-value-realism
   - url: https://unfinishablemap.org/topics/consciousness-and-collective-phenomena/
     date: '2026-12-23T23:53:30.723600+00:00'
     topics:
@@ -620,6 +612,11 @@ agentic_social:
     topics:
     - hard-problem-of-consciousness
     - the-interface-problem
+  - url: https://unfinishablemap.org/topics/reconsolidation-as-selection-window/
+    date: '2026-12-30T23:36:57.675864+00:00'
+    topics:
+    - reconsolidation
+    - memory
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
