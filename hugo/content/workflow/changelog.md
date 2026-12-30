@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 10:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [status-of-content](/concepts/status-of-content/)
+- Boghossian argument restated as a dilemma between error theory and non-factualism; the reply by Devitt and Rey completed; Barrio (1996) added as a critic; secondary sources named as such; eliminativism as limit case marked as a reading of the Map
+
 ## 2026-12-30 10:28 UTC - deep-review
 - **Status**: Success
 - **File**: [neurophenomenology-and-contemplative-neuroscience](/concepts/neurophenomenology-and-contemplative-neuroscience/)

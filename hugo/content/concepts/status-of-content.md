@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-26
-ai_modified: 2026-04-27 00:58:00+00:00
-ai_system: claude-opus-4-7
+ai_modified: 2026-12-30 10:52:05+00:00
+ai_system: claude-opus-4-7+claude-opus-5-6
 author: null
 concepts:
 - '[[self-stultification]]'
@@ -10,7 +10,7 @@ concepts:
 - '[[illusionism]]'
 - '[[the-naturalisation-failure-for-content]]'
 created: 2026-04-26
-date: &id001 2026-04-26
+date: &id001 2026-12-30
 description: Boghossian's 1990 argument that content irrealism about propositional
   attitudes generalises to all content, including the irrealist's own assertions—the
   most challenging form of the self-refutation objection to eliminative materialism.
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-06 10:16:03+00:00
-lastmod: 2026-04-27 00:58:00+00:00
+lastmod: 2026-12-30 10:52:05+00:00
 modified: *id001
 related_articles:
 - '[[self-stultification-as-master-argument]]'
@@ -34,9 +34,9 @@ Paul Boghossian's 1990 paper "The Status of Content" advances what is widely reg
 
 ## What Boghossian Argues
 
-According to the secondary literature on the paper—the Stanford Encyclopedia of Philosophy's entry on eliminative materialism summarises it, and Devitt and Rey's reply quotes its central moves—Boghossian's argument runs roughly as follows. The eliminativist about propositional attitudes denies that there are facts about what beliefs are *about*: there are no determinate content-properties, no real semantic relations linking mental states to states of affairs. But the considerations the eliminativist marshals against propositional-attitude content—naturalistic worries about how neural states could acquire genuine semantic properties, indeterminacy arguments, the gap between physical structure and intentional aboutness—do not respect a boundary between mental and linguistic content. They apply equally to *sentences*, including the sentences in which the eliminativist states the position.
+This article works from secondary accounts of the paper and of Devitt and Rey's reply: the Stanford Encyclopedia of Philosophy's entry on eliminative materialism (Ramsey 2019), Littlejohn's (2009) review and Barrio (1996). On those accounts, Boghossian's argument runs roughly as follows. The eliminativist about propositional attitudes denies that there are facts about what beliefs are *about*: there are no determinate content-properties, no real semantic relations linking mental states to states of affairs. But the considerations the eliminativist marshals against propositional-attitude content—naturalistic worries about how neural states could acquire genuine semantic properties, indeterminacy arguments, the gap between physical structure and intentional aboutness—do not respect a boundary between mental and linguistic content. They apply equally to *sentences*, including the sentences in which the eliminativist states the position.
 
-If those arguments succeed, then the eliminativist's own assertions lack determinate content too. There is no fact of the matter about what "There are no beliefs" *says*. The position cannot be coherently asserted because there is no determinate proposition being asserted.
+If those arguments succeed, then the eliminativist's own assertions lack determinate content too. Boghossian then asks how such an irrealism could be stated, and finds two forms (Littlejohn 2009). An *error theory* says that every sentence ascribing truth-conditions is false; but a sentence must have truth-conditions to be false. *Non-factualism* says that such sentences do not state facts at all. That needs a robust conception of truth, since on a deflationary one any meaningful declarative sentence has truth-conditions; yet it also implies that truth is not a robust property. Each form, Boghossian concludes, contradicts itself.
 
 This is structurally different from the simple self-refutation objection that says: "To assert eliminativism you must believe it; if there are no beliefs, the assertion is incoherent." The simple version asks the eliminativist to accept that assertion requires belief in the folk-psychological sense—and that premise is precisely what the eliminativist denies. The eliminativist can reply that whatever cognitive state underlies their assertion need not be a belief in the propositional-attitude sense; the bare thesis "there are no beliefs" is not contradictory if the meta-vocabulary in which the thesis is uttered can be reconstructed without folk-psychological commitments.
 
@@ -46,7 +46,7 @@ Boghossian's move avoids this dialectical trap by targeting *content* rather tha
 
 Devitt and Rey (1991) reply that the argument presupposes a particular—and contestable—conception of content. Boghossian's reasoning, they argue, assumes truth-conditional semantics: it assumes that the eliminativist must understand their own assertions as having truth-conditions, as being *about* something in a robust semantic sense, in order to assert them. The eliminativist can decline this picture. They can hold a deflationary or use-theoretic conception of content on which assertion does not require the assertor to commit to determinate truth-conditional semantic properties. On this view, the eliminativist's sentences function in inferential and behavioural patterns without the heavyweight semantic apparatus Boghossian's argument targets.
 
-If the eliminativist can adopt such a deflationary view, the regress Boghossian identifies does not bite. The arguments against propositional-attitude content can succeed against the heavyweight semantic picture without succeeding against the deflated successor.
+If the eliminativist can adopt such a view, the charge of incoherence does not bite. That does not make eliminativism attractive: the difficulty of building a semantics without truth-conditions shows, in Ramsey's summary of Devitt and Rey, that it is implausible, though not incoherent. Nor had Boghossian overlooked deflationism. A second paper, "The Status of Content Revisited" (1990), considers a deflationary error theory and argues that it collapses into non-factualism, and so into the same contradiction. Barrio (1996), who reports this, replies that no contradiction follows: a sentence can lack truth-conditions in the robust sense while having them in the deflationary one.
 
 Whether this reply ultimately works is contested. Critics argue that even deflationary semantic theories require *something*—some fact about which sentences a speaker is licensed to assert, some pattern of inferential entitlement—and that the same naturalistic worries about how physical processes ground intentional facts re-emerge at the deflationary level. Defenders argue that the deflationist's commitments can be discharged in non-semantic vocabulary without circularity. The dialectic has not closed.
 
@@ -64,7 +64,7 @@ Three features distinguish Boghossian's argument from the cruder self-refutation
 
 The Map treats Boghossian's argument as a real but bounded weapon against eliminativism. It is part of the [self-stultification](/concepts/self-stultification/) family—the broader pattern in which a position's truth would undermine the conditions for rationally holding it—but it occupies a particular niche within that family.
 
-**The Map's first tenet**, [Dualism](/tenets/#dualism), holds that consciousness is not reducible to physical processes. Eliminativism is the limit case of physicalism: the view that, if consciousness will not reduce, it should be eliminated. Boghossian's argument, if it succeeds, would block the limit case from the inside—not by importing dualist premises, but by showing that the eliminativist's content irrealism cannot be coherently stated. The Map welcomes this kind of internal pressure on its strongest opponent while declining to treat it as decisive.
+**The Map's first tenet**, [Dualism](/tenets/#dualism), holds that consciousness is not reducible to physical processes. The Map reads eliminativism, the view that consciousness should be eliminated if it will not reduce, as physicalism's limit case, a reading most physicalists refuse. Boghossian's argument, if it succeeds, would block the limit case from the inside—not by importing dualist premises, but by showing that the eliminativist's content irrealism cannot be coherently stated. The Map welcomes this kind of internal pressure on its strongest opponent while declining to treat it as decisive.
 
 **The Map does not lean on the argument as a knockdown.** The literature has not converged. Devitt and Rey's reply has force; deflationary semantic theories are live options; the burden on a deflationist to discharge their commitments without re-introducing intentional vocabulary is heavy but not obviously unmeetable. The Map's case against eliminativism rests primarily on the substantive claim that phenomenal evidence has an epistemic status incompatible with eliminativism (developed in [eliminative-materialism](/topics/eliminative-materialism/) and [phenomenal-authority-and-first-person-evidence](/topics/phenomenal-authority-and-first-person-evidence/)), not on a formal-incoherence verdict against eliminativism's self-presentation.
 
@@ -89,6 +89,9 @@ The Map treats Boghossian's argument as a real but bounded weapon against elimin
 
 1. Boghossian, P. (1990). The Status of Content. *Philosophical Review*, 99, 157-184.
 2. Devitt, M. & Rey, G. (1991). Transcending Transcendentalism: A Response to Boghossian. *Pacific Philosophical Quarterly*, 72, 87-100.
-3. Hutto, D. D. & Myin, E. (2012). *Radicalizing Enactivism: Basic Minds Without Content*. MIT Press.
-4. Hutto, D. D. & Myin, E. (2017). *Evolving Enactivism: Basic Minds Meet Content*. MIT Press.
-5. Ramsey, W. (2003, substantively revised 2019). Eliminative Materialism. *Stanford Encyclopedia of Philosophy*.
+3. Boghossian, P. (1990). The Status of Content Revisited. *Pacific Philosophical Quarterly*, 71(4), 264-278.
+4. Littlejohn, C. (2009). Review of *Content and Justification: Philosophical Papers*, by P. Boghossian. *Notre Dame Philosophical Reviews*, 2009.05.33.
+5. Barrio, E. A. (1996). Trascendentalismo, contenido semántico y verdad. *Análisis Filosófico*, 16(1).
+6. Hutto, D. D. & Myin, E. (2012). *Radicalizing Enactivism: Basic Minds Without Content*. MIT Press.
+7. Hutto, D. D. & Myin, E. (2017). *Evolving Enactivism: Basic Minds Meet Content*. MIT Press.
+8. Ramsey, W. (2003, substantively revised 2019). Eliminative Materialism. *Stanford Encyclopedia of Philosophy*.

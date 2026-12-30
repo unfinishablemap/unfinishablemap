@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 10:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/status-of-content]]
+- Boghossian argument restated as a dilemma between error theory and non-factualism; the reply by Devitt and Rey completed; Barrio (1996) added as a critic; secondary sources named as such; eliminativism as limit case marked as a reading of the Map
+
 ## 2026-12-30 10:28 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/neurophenomenology-and-contemplative-neuroscience]]
