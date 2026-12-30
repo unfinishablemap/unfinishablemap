@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 09:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [the-observer-witness-in-meditation](/topics/the-observer-witness-in-meditation/)
+- Zeno effect now one candidate mechanism, ranked below post-decoherence selection as in [P-Q4](/positions/quantum-interface/#p-q4) and [P-Q1](/positions/quantum-interface/#p-q1) (outer review 2026-12-30, Gemini weakness 10)
+
 ## 2026-12-30 09:42 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: concepts/status-of-content, concepts/content-vocabulary-as-derived-feature, concepts/argument-from-mechanism (reports only; no article or todo edits)

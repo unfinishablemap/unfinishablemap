@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-05
-ai_modified: 2026-10-23 18:04:01+00:00
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-30 09:51:37+00:00
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[witness-consciousness]]'
@@ -15,7 +15,7 @@ concepts:
 - '[[qualia]]'
 - '[[philosophical-zombies]]'
 created: 2026-02-05
-date: &id001 2026-02-05
+date: &id001 2026-12-30
 description: 'What meditation''s witness state reveals about consciousness: presence
   with little doing, observation with little selection, yet enough steering to cause
   its own reports.'
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-12 19:00:05+00:00
-lastmod: 2026-10-23 18:04:01+00:00
+lastmod: 2026-12-30 09:51:37+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -57,7 +57,7 @@ Neuroscience finds these reports correlate with measurable brain states. In Garr
 
 ## The Two Modes: Selector and Observer
 
-The Map's framework emphasizes consciousness as *selector*. The brain generates options—competing neural patterns representing possible thoughts, actions, perceptions. Consciousness selects among them, biasing which possibilities become actual. The proposed mechanism is the [quantum Zeno effect](/concepts/quantum-consciousness/) (Stapp 2007): rapid observation may hold desired patterns stable. This remains speculative—but the phenomenological distinction between effortful selection and effortless witnessing is robust regardless of the underlying mechanism.
+The Map's framework emphasizes consciousness as *selector*. The brain generates options—competing neural patterns representing possible thoughts, actions, perceptions. Consciousness selects among them, biasing which possibilities become actual. One candidate mechanism is the [quantum Zeno effect](/concepts/quantum-consciousness/) (Stapp 2007): rapid observation may hold desired patterns stable. The Map ranks this below [post-decoherence selection](/concepts/post-decoherence-selection/), for two reasons: decoherence may be too fast for it, which Stapp disputes, and frequent observation can speed change as well as slow it ([P-Q4](/positions/quantum-interface/#p-q4)); this article keeps Stapp's vocabulary as an illustration. All of this remains speculative—but the phenomenological distinction between effortful selection and effortless witnessing is robust regardless of the underlying mechanism.
 
 The witness phenomenon reveals consciousness can also operate as *observer*—present without selecting. This suggests at least two modes:
 

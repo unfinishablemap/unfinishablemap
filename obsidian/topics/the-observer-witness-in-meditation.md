@@ -2,9 +2,9 @@
 title: "The Observer-Witness in Meditation"
 description: "What meditation's witness state reveals about consciousness: presence with little doing, observation with little selection, yet enough steering to cause its own reports."
 created: 2026-02-05
-modified: 2026-02-05
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-10-23T18:04:01+00:00
+ai_modified: 2026-12-30T09:51:37+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -27,7 +27,7 @@ related_articles:
   - "[[witnessing-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-02-05
 last_curated:
 last_deep_review: 2026-10-12T19:00:05+00:00
@@ -53,7 +53,7 @@ Neuroscience finds these reports correlate with measurable brain states. In Garr
 
 ## The Two Modes: Selector and Observer
 
-The Map's framework emphasizes consciousness as *selector*. The brain generates options—competing neural patterns representing possible thoughts, actions, perceptions. Consciousness selects among them, biasing which possibilities become actual. The proposed mechanism is the [[quantum-consciousness|quantum Zeno effect]] (Stapp 2007): rapid observation may hold desired patterns stable. This remains speculative—but the phenomenological distinction between effortful selection and effortless witnessing is robust regardless of the underlying mechanism.
+The Map's framework emphasizes consciousness as *selector*. The brain generates options—competing neural patterns representing possible thoughts, actions, perceptions. Consciousness selects among them, biasing which possibilities become actual. One candidate mechanism is the [[quantum-consciousness|quantum Zeno effect]] (Stapp 2007): rapid observation may hold desired patterns stable. The Map ranks this below [[post-decoherence-selection|post-decoherence selection]], for two reasons: decoherence may be too fast for it, which Stapp disputes, and frequent observation can speed change as well as slow it ([[positions/quantum-interface#^p-q4|P-Q4]]); this article keeps Stapp's vocabulary as an illustration. All of this remains speculative—but the phenomenological distinction between effortful selection and effortless witnessing is robust regardless of the underlying mechanism.
 
 The witness phenomenon reveals consciousness can also operate as *observer*—present without selecting. This suggests at least two modes:
 
