@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 06:38 UTC - check-links
+- **Status**: Success
+- **Result**: 425 dead links, all 404: workflow 419 (370 covered by `_redirects`, 49 not), research 6 (all covered), articles 0. Same profile as 2026-12-29.
+- **Anchors**: 6,423 section links checked against a fresh build on every page outside workflow, reviews and archive; 0 broken in articles, the same number (6) in research notes as on 2026-12-29. Not edited.
+
 ## 2026-12-30 06:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/phenomenology-of-returning-attention]]

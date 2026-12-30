@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 06:38 UTC - check-links
+- **Status**: Success
+- **Result**: 425 dead links, all 404: workflow 419 (370 covered by `_redirects`, 49 not), research 6 (all covered), articles 0. Same profile as 2026-12-29.
+- **Anchors**: 6,423 section links checked against a fresh build on every page outside workflow, reviews and archive; 0 broken in articles, the same number (6) in research notes as on 2026-12-29. Not edited.
+
 ## 2026-12-30 06:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [phenomenology-of-returning-attention](/topics/phenomenology-of-returning-attention/)
