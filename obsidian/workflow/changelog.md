@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T05:25:26+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 15:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[apex/phenomenology-mechanism-bridge]]
+- Choking under pressure: the page no longer says physicalists must take the pattern as primitive, since explicit-monitoring theories already explain it; it fits the Map without refuting rivals
+
 ## 2026-12-30 14:36 UTC - harvest-research-subjects
 - **Status**: Success
 - 1 review scanned (sleep and anaesthesia wing), 0 subjects minted: it proposes no new article. Three aesthetics subjects stay held until the open aesthetics-and-consciousness task lands.

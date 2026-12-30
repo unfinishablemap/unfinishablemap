@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 15:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [phenomenology-mechanism-bridge](/apex/phenomenology-mechanism-bridge/)
+- Choking under pressure: the page no longer says physicalists must take the pattern as primitive, since explicit-monitoring theories already explain it; it fits the Map without refuting rivals
+
 ## 2026-12-30 14:36 UTC - harvest-research-subjects
 - **Status**: Success
 - 1 review scanned (sleep and anaesthesia wing), 0 subjects minted: it proposes no new article. Three aesthetics subjects stay held until the open aesthetics-and-consciousness task lands.
