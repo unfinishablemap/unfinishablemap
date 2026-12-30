@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-13
-ai_modified: 2026-12-28 18:28:53+00:00
+ai_modified: 2026-12-30 23:22:11+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -15,15 +15,15 @@ concepts:
 - '[[counterfactual-reasoning]]'
 - '[[phenomenal-consciousness]]'
 created: 2026-03-13
-date: &id001 2026-11-04
+date: &id001 2026-12-30
 description: Dolphins and corvids evolved sophisticated cognition independently from
   primates, providing convergent test cases for the consciousness-as-amplifier hypothesis
-  across radically different neural architectures.
+  across differently organised brains.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-29 18:07:34+00:00
-lastmod: 2026-12-28 18:28:53+00:00
+lastmod: 2026-12-30 23:22:11+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -40,7 +40,7 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-The [amplification hypothesis](/concepts/consciousness-as-amplifier/)—that consciousness transforms baseline cognition into flexible, metarepresentational intelligence—draws its primary evidence from the great ape-human comparison. But primates are a single lineage. If consciousness genuinely amplifies cognition, the effect should appear wherever consciousness interfaces with sufficiently complex neural systems, regardless of evolutionary history—the [universal coupling response](/concepts/universal-coupling-response/) formalises exactly this prediction. Cetaceans (dolphins, whales) and corvids (crows, ravens, jays) provide this test. Both lineages evolved sophisticated cognition independently from primates, through radically different neural architectures, yet both display capacities the amplification hypothesis links to consciousness.
+The [amplification hypothesis](/concepts/consciousness-as-amplifier/)—that consciousness transforms baseline cognition into flexible, metarepresentational intelligence—draws its primary evidence from the great ape-human comparison. But primates are a single lineage. If consciousness genuinely amplifies cognition, the effect should appear wherever consciousness interfaces with sufficiently complex neural systems, regardless of evolutionary history—the [universal coupling response](/concepts/universal-coupling-response/) formalises exactly this prediction. Cetaceans (dolphins, whales) and corvids (crows, ravens, jays) provide this test. Both lineages evolved sophisticated cognition independently from primates, in differently organised brains, yet both display capacities the amplification hypothesis links to consciousness.
 
 The convergent capacities are real and surprising; whether they license the inference *to* phenomenal consciousness is the contested step. The species-by-species verdicts below track the same five-tier evidential calibration used in [animal-consciousness](/topics/animal-consciousness/) and [consciousness-in-simple-organisms](/topics/consciousness-in-simple-organisms/)—*established → strongly supported → realistic possibility → live hypothesis → speculative integration*. Cetaceans and corvids sit at **realistic possibility, contested** for phenomenal consciousness; the amplification hypothesis itself sits at **live hypothesis**, since it depends on the cognition→experience inference the [standing agnostic challenge](#the-standing-agnostic-challenge) denies the field can presently make. The Map's tenets remove a defeater (no substrate-specific barrier on consciousness); they do not, by themselves, raise evidence-grade.
 
@@ -74,11 +74,11 @@ The Bischof-Köhler hypothesis—that animals cannot act on drive states they do
 
 Dolphins and corvids both show evidence of understanding others' perceptual and knowledge states:
 
-**Dolphins** follow human pointing gestures, understand symbolic commands with basic syntax (Herman 2010), and adjust communication based on audience—producing more whistles when companions are present versus absent. Bottlenose dolphins use individually distinctive "signature whistles" that function as names, and they can learn and use others' signature whistles to call specific individuals (King & Janik 2013). The cooperative hunting noted above sits inside a wider social structure: Shark Bay males form a three-tiered alliance network in which cooperative relationships *between* second-order alliances, rather than alliance size, predict access to contested females—the largest known multilevel alliance network outside humans, and on the authors' reading a plausible selection pressure for enhanced social cognition (Connor et al. 2022).
+**Dolphins** follow human pointing gestures, understand symbolic commands with basic syntax (Herman 2010), and adjust communication based on audience—producing more whistles when companions are present versus absent. Bottlenose dolphins use individually distinctive "signature whistles" that function as names, and they can learn and use others' signature whistles to call specific individuals (King & Janik 2013). Shark Bay males form a three-tiered alliance network in which cooperative relationships *between* second-order alliances, rather than alliance size, predict access to contested females—the largest known multilevel alliance network outside humans, and on the authors' reading a plausible selection pressure for enhanced social cognition (Connor et al. 2022).
 
-**Corvids** track what competitors have seen, adjust caching behaviour accordingly, and in some experiments appear to attribute knowledge states to others. Ravens engage in tactical deception—concealing food discoveries from dominant individuals while revealing them to allies (Bugnyar & Heinrich 2005). This requires representing what the other bird knows and anticipating their response, moving toward the recursive mindreading the amplification framework links to consciousness.
+**Corvids** appear in some experiments to track what others know. Ravens guard caches differently against competitors who did or did not see the caching (Bugnyar & Heinrich 2005), and one subordinate raven repeatedly led a dominant away from food (Bugnyar & Kotrschal 2004). Neither shows recursive mindreading, and learned cues remain a rival.
 
-Whether these capacities reach the Level 3 recursive mindreading ("she thinks I think...") that [social cognition research](/topics/consciousness-and-social-understanding/) ties to consciousness remains debated. But they clearly exceed Level 0 behaviour prediction, placing cetaceans and corvids in the contested territory between baseline and consciousness-amplified social cognition.
+Whether these capacities reach the Level 3 recursive mindreading ("she thinks I think...") that [social cognition research](/topics/consciousness-and-social-understanding/) ties to consciousness remains debated. But they appear to exceed Level 0 behaviour prediction, placing cetaceans and corvids in the contested territory between baseline and consciousness-amplified social cognition.
 
 ## The Convergent Evolution Argument
 
@@ -145,7 +145,7 @@ The honest position: the framework supplies a falsification structure whose appl
 
 ## Relation to Site Perspective
 
-**[Dualism](/tenets/#dualism)**: Convergent capacities across radically different architectures are *consistent with* the Map's position that consciousness is not reducible to a specific physical substrate—if dolphin neocortex, corvid pallium, and primate cortex all support consciousness-amplified cognition, consciousness interfaces with neural systems rather than being identical to any particular neural arrangement. The materialist convergent-computation reading is also internally consistent with the data; the choice between readings is settled outside this article.
+**[Dualism](/tenets/#dualism)**: Convergent capacities across differently organised brains are *consistent with* the Map's position that consciousness is not reducible to a specific physical substrate—if dolphin neocortex, corvid pallium, and primate cortex all support consciousness-amplified cognition, consciousness interfaces with neural systems rather than being identical to any particular neural arrangement. The materialist convergent-computation reading is also internally consistent with the data; the choice between readings is settled outside this article.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The convergent appearance of amplified cognition is consistent with consciousness interfacing through a conserved cellular mechanism, such as the candidate microtubule site all three lineages share—subject to the live [decoherence dispute](/concepts/decoherence/) and the architecture-independence prediction the body treats above.
 
@@ -174,6 +174,7 @@ The honest position: the framework supplies a falsification structure whose appl
 
 1. Boeckle, M., Schiestl, M., Frohnwieser, A., Gruber, R., Miller, R., Suddendorf, T., Gray, R.D., Taylor, A.H. & Clayton, N.S. (2020). New Caledonian crows plan for specific future tool use. *Proceedings of the Royal Society B*, 287(1938), 20201490. https://doi.org/10.1098/rspb.2020.1490
 1. Bugnyar, T. & Heinrich, B. (2005). Ravens, *Corvus corax*, differentiate between knowledgeable and ignorant competitors. *Proceedings of the Royal Society B*, 272(1573), 1641-1646.
+1. Bugnyar, T. & Kotrschal, K. (2004). Leading a conspecific away from food in ravens (*Corvus corax*)? *Animal Cognition*, 7(2), 69-76. https://doi.org/10.1007/s10071-003-0189-4
 1. Clayton, N.S., Dally, J.M. & Emery, N.J. (2007). Social cognition by food-caching corvids: The western scrub-jay as a natural psychologist. *Philosophical Transactions of the Royal Society B*, 362(1480), 507-522.
 1. Connor, R.C., Krützen, M., Allen, S.J., Sherwin, W.B. & King, S.L. (2022). Strategic intergroup alliances increase access to a contested resource in male bottlenose dolphins. *Proceedings of the National Academy of Sciences*, 119(36), e2121723119. https://doi.org/10.1073/pnas.2121723119
 1. Correia, S.P.C., Dickinson, A. & Clayton, N.S. (2007). Western scrub-jays anticipate future needs independently of their current motivational state. *Current Biology*, 17(10), 856-861.

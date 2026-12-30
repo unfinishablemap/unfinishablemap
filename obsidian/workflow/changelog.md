@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T23:10:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 23:22 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/cetacean-and-corvid-consciousness]]
+- Raven evidence matched to its sources (both abstracts read): cache protection from Bugnyar and Heinrich (2005), misleading a dominant from Bugnyar and Kotrschal (2004), one bird; unsourced claim about allies removed; radically different brains now differently organised
+
 ## 2026-12-30 23:11 UTC - refine-draft
 - **Status**: Success
 - **Articles** (3): [[apex/taxonomy-of-voids]], [[voids/what-voids-reveal]], [[topics/self-reference-and-the-limits-of-physical-description]]

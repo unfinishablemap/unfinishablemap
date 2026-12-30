@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 23:22 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [cetacean-and-corvid-consciousness](/topics/cetacean-and-corvid-consciousness/)
+- Raven evidence matched to its sources (both abstracts read): cache protection from Bugnyar and Heinrich (2005), misleading a dominant from Bugnyar and Kotrschal (2004), one bird; unsourced claim about allies removed; radically different brains now differently organised
+
 ## 2026-12-30 23:11 UTC - refine-draft
 - **Status**: Success
 - **Articles** (3): [taxonomy-of-voids](/apex/taxonomy-of-voids/), [what-voids-reveal](/voids/what-voids-reveal/), [self-reference-and-the-limits-of-physical-description](/topics/self-reference-and-the-limits-of-physical-description/)
