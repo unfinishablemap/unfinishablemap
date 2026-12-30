@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 02:59 UTC - research-topic
+- **Status**: Success
+- **Topic**: Robustness analysis and the discordance objection to convergent evidence
+- **Output**: [robustness-analysis-and-discordant-evidence-2026-12-30](/research/robustness-analysis-and-discordant-evidence-2026-12-30/)
+- **Sources consulted**: 13 opened (1 full text, 5 in part, 7 abstract only); 6 more listed but not opened
+- **Recommended action**: fold into [cross-mechanism-convergence](/concepts/cross-mechanism-convergence/) (198 words drafted). The objection weakens the Map's use of convergence
+
 ## 2026-12-30 02:21 UTC - coalesce
 - **Status**: Abandoned, no viable merge
 - 26 pages changed since 2026-12-29 17:21 UTC, 22,087 pairs compared. The 5 pairs that fit under a length limit share almost no subject (best similarity 0.03). Of 24 pairs at 0.30 or above, the nearest (`topics/grain-mismatch-as-independent-evidence` and `concepts/grain-mismatch`) would need 1,478 words cut.
