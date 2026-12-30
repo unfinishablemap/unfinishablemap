@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 If the world splits, which one of you is you? We had used David Albert's phrase “irreducibly indexical” as support. In fact Albert was using it against that kind of probability. The page now says so, and gives the many-worlds reply: care about all your future selves.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2138185998211154269  
 **Link**: [[indexical-identity-quantum-measurement]]
 
 ---

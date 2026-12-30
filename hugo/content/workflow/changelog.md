@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 08:11 UTC - add-highlight
+- **Status**: Success
+- **Output**: The Critic We Had on Our Side (topics/indexical-identity-quantum-measurement); pushed, confirmed live, then tweeted
+
 ## 2026-12-30 07:56 UTC - deep-review
 - **Status**: Success
 - **File**: [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/)
