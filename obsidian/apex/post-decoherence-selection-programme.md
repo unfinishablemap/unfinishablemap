@@ -1,9 +1,9 @@
 ---
 title: "The Post-Decoherence Selection Programme"
 created: 2026-03-29
-modified: 2026-12-20
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-25T07:27:31+00:00
+ai_modified: 2026-12-30T19:52:06+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -34,7 +34,7 @@ related_articles:
 
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-03-29
 last_curated: null
 last_deep_review: 2026-07-18T21:02:00+00:00
@@ -110,11 +110,11 @@ Contextuality is also compatible with the Map's account of [[quantum-indetermina
 
 The standard picture of consciousness causing collapse—von Neumann, Wigner, Stapp—places the causal act at the moment of measurement. [[weak-measurement-and-post-selection|Aharonov's Two-State Vector Formalism]] (TSVF) suggests a different picture: consciousness as boundary-condition selector.
 
-In TSVF, the complete description of a quantum system between two measurements requires two state vectors—one evolving forward from preparation, one evolving backward from the final measurement outcome. Three claims need separating. Experimentally, anomalous weak values far outside the eigenvalue range produce real pointer shifts in pre- and post-selected ensembles (Hosten & Kwiat 2008; Lundeen et al. 2011). The time-symmetric formalism represents those statistics. That the backward-evolving state is physically real, so future boundary conditions shape what obtains at intermediate times, is TSVF's realist reading; weak values also have standard non-retrocausal analyses as conditional statistics.
+In TSVF, the complete description of a quantum system between two measurements requires two state vectors—one evolving forward from preparation, one evolving backward from the final measurement outcome. Three claims need separating. Experimentally, anomalous weak values far outside the eigenvalue range produce real pointer shifts in pre- and post-selected ensembles (Pryde et al. 2005; Hosten & Kwiat 2008). The time-symmetric formalism represents those statistics. That the backward-evolving state is physically real, so future boundary conditions shape what obtains at intermediate times, is TSVF's realist reading; weak values also have standard non-retrocausal analyses as conditional statistics.
 
-The link between the backward-evolving boundary condition and agency is not original to the Map. Aharonov and Gruss (2005) explicitly identify the destiny vector—the final boundary condition of the universe—with "the free choice of the agent," apply the construction to cerebral quantum measurements, and present it as a realisation of genuine free will; Aharonov and Tollaksen (2007) develop the same destiny generalisation as "consistent with free-will." What the Map adds is narrower and should be stated as such: an *interactionist-dualist packaging* of that structure. For Aharonov the destiny vector is a physical cosmological boundary condition—a *causa sui* final state of the universe that fixes outcomes from within physics. The Map's contribution is to read the post-selection boundary as supplied by a separate, non-physical mind rather than by a physical final condition: consciousness functions as the source of the boundary condition, determining which final state the neural system's history converges toward. The neural system evolves according to its own dynamics; consciousness specifies the target. The formal post-selection-as-agent-choice structure is Aharonov's; the dualist interpretation of who or what does the selecting is the Map's.
+The link between the backward-evolving boundary condition and agency is not original to the Map. Aharonov and Gruss (2005) consider the case where an agent's destiny vector corresponds to "the free choice of the agent" and determines the outcomes of cerebral measurements, which "would constitute" genuine free will; Aharonov and Tollaksen (2007) develop the same destiny generalisation as "consistent with free-will." What the Map adds is narrower and should be stated as such: an *interactionist-dualist packaging* of that structure. For Aharonov and Gruss that vector belongs to the universe's physical final boundary condition, though they call the choice *causa sui*. The Map's contribution is to read the post-selection boundary as supplied by a separate, non-physical mind rather than by a physical final condition: consciousness functions as the source of the boundary condition, determining which final state the neural system's history converges toward. The neural system evolves according to its own dynamics; consciousness specifies the target. The formal post-selection-as-agent-choice structure is Aharonov's; the dualist interpretation of who or what does the selecting is the Map's.
 
-This reframing carries two advantages for the post-decoherence programme. First, it decouples conscious selection from any specific moment in time. A boundary condition is a constraint on the whole history, not a force applied at an instant. This dissolves the timing problem entirely—not by placing consciousness after decoherence in the temporal sequence, but outside it altogether.
+This reframing carries two advantages for the post-decoherence programme. First, it decouples conscious selection from any specific moment in time. A boundary condition is a constraint on the whole history, not a force applied at an instant. This would dissolve the timing problem—not by placing consciousness after decoherence in the temporal sequence, but outside it altogether.
 
 Second, the post-selection boundary can be specified at the level of already-decohered, classically distinguishable neural states. Consciousness need not interact with fragile quantum superpositions. What decoherence hands over is an improper mixture over the menu, not a set of already-localized actualities waiting for one to be picked out; reading the menu's elements as pre-existing outcomes for consciousness to choose among is a category error. The boundary condition names the transition *from* that mixture *to* a single actual outcome, not the reading-off of an alternative the physics has already settled as distinct. On the realist reading, specifying the final state has causal consequences for intermediate physics.
 
@@ -200,7 +200,7 @@ See also [[self-observation-and-the-moments-of-selection|self-observation]].
 6. Kochen, S. & Specker, E. P. (1967). The Problem of Hidden Variables in Quantum Mechanics. *Journal of Mathematics and Mechanics*, 17(1), 59-87.
 7. Aharonov, Y., Albert, D. Z., & Vaidman, L. (1988). How the result of a measurement of a component of the spin of a spin-1/2 particle can turn out to be 100. *Physical Review Letters*, 60(14), 1351.
 8. Hosten, O. & Kwiat, P. (2008). Observation of the spin Hall effect of light via weak measurements. *Science*, 319(5864), 787-790.
-9. Lundeen, J. S., Sutherland, B., Patel, A., Stewart, C., & Bamber, C. (2011). Direct measurement of the quantum wavefunction. *Nature*, 474(7350), 188-191.
+9. Pryde, G. J., O'Brien, J. L., White, A. G., Ralph, T. C., & Wiseman, H. M. (2005). Measurement of quantum weak values of photon polarization. *Physical Review Letters*, 94(22), 220405.
 10. Mainen, Z. F. & Sejnowski, T. J. (1995). Reliability of spike timing in neocortical neurons. *Science*, 268(5216), 1503-1506.
 11. Thura, D. & Cisek, P. (2014). Deliberation and commitment in the premotor and primary motor cortex during dynamic decision making. *Neuron*, 81(6), 1401-1416.
 12. Chalmers, D. J. & McQueen, K. J. (2022). Consciousness and the Collapse of the Wave Function. In S. Gao (Ed.), *Consciousness and Quantum Mechanics* (pp. 11-63). Oxford University Press. (arXiv:2105.02314)

@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T19:11:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 19:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[apex/post-decoherence-selection-programme]]
+- Aharonov and Gruss (2005) read conditionally, with causa sui applied to the choice (arXiv text checked); anomalous weak values cited to Pryde et al. (2005) in place of Lundeen et al. (2011), a wavefunction measurement; the timing reply made conditional
+
 ## 2026-12-30 19:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [[topics/qm-interpretations-beyond-many-worlds]] (4,540 -> 4,540, already over the 4,000 limit), [[concepts/atemporal-causation]] (3,481 -> 3,493; uncited Price and Wharton 2013 reference removed)
