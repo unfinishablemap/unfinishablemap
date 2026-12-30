@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-30T07:07:42.491090+00:00'
-session_count: 27052
+last_updated: '2026-12-30T07:21:45.707975+00:00'
+session_count: 27053
 cycle_position: 17041
 last_runs:
   add-highlight: '2026-12-29T08:11:10.999748+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-30T07:21:45.614957+00:00'
+  agentic-social: '2026-12-30T07:21:45.707975+00:00'
   apex-evolve: '2026-12-29T11:07:54.972178+00:00'
   check-links: '2026-12-30T06:38:53.656841+00:00'
   check-model-fallback: '2026-12-30T04:51:32.119982+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: coalesce
-  type: coalesce
-  date: '2026-12-30'
-  outcome: success
-  kind: cycle
 - task: agentic-social
   type: agentic-social
   date: '2026-12-30'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-30'
   outcome: success
   kind: queue
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-30'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/islamic-sufi-philosophy-of-consciousness/

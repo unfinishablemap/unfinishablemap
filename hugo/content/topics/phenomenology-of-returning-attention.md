@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-10
-ai_modified: 2026-12-30 06:06:54+00:00
+ai_modified: 2026-12-30 07:36:44+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
@@ -18,14 +18,14 @@ concepts:
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-02-10
 date: &id001 2026-12-30
-description: The moment attention returns from wandering reveals a micro-structure
-  of consciousness that materialism explains only by omitting its phenomenal character
-  and illusionism must explain away.
+description: 'What happens when a wandering mind notices and returns: the phases,
+  the brain evidence, the Map''s selection reading, and the physicalist and illusionist
+  rivals that fit the same data.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-24 18:18:07+00:00
-lastmod: 2026-12-30 06:06:54+00:00
+lastmod: 2026-12-30 07:36:44+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -131,17 +131,17 @@ Lutz et al. (2008) identified three regulative skills exercised in focused atten
 
 The cycle's value lies in the return itself rather than in the sustained focus that follows, which is unstable and temporary. Each return exercises the full circuit of meta-awareness, agency, and voluntary control. The meditator's skill is not the ability to never wander but the ability to return efficiently, gently, and without self-recrimination.
 
-This has implications for the [contemplative epistemology](/concepts/contemplative-epistemology/) the Map endorses. Trained meditators become expert at observing through [introspection](/concepts/introspection/) the micro-structure of their own attention. Their reports about the three phases — the absence of meta-awareness during wandering, the surprise of noticing, the effort of returning — match the traditional accounts the cited studies draw on, and they fit the experimental literature reviewed by Smallwood & Schooler (2015), which ties the functional outcomes of mind wandering to its relation with meta-cognition. Contemplative testimony, that literature and [neurophenomenological](/concepts/neurophenomenology-and-contemplative-neuroscience/) research all rest on first-person report: one observation, plus neural covariation. That observation suggests real phenomenological structure rather than cultural narrative, but Schooler's (2002) translation dissociation, where re-representation "misrepresents the original experience", predicts convergent reports without convergent experience.
+This has implications for the [contemplative epistemology](/concepts/contemplative-epistemology/) the Map endorses. Trained meditators become expert at observing through [introspection](/concepts/introspection/) the micro-structure of their own attention. Their reports about the three phases — the absence of meta-awareness during wandering, the surprise of noticing, the effort of returning — match the traditional accounts the cited studies draw on, and they fit the experimental literature reviewed by Smallwood & Schooler (2015), which ties the functional outcomes of mind wandering to its relation with meta-cognition. Contemplative testimony, that literature and [neurophenomenological](/concepts/neurophenomenology-and-contemplative-neuroscience/) research all rest on first-person report: one observation, plus neural covariation. That observation fits real phenomenological structure, but Schooler's (2002) translation dissociation, where re-representation "misrepresents the original experience", allows convergent reports without convergent experience, given a shared bias or vocabulary. Smallwood and Schooler add that sampling experience "carries the risk that introspection changes the nature of the state that is being assessed".
 
 ## The Illusionist Objection
 
-Cross-traditional convergence answers the charge that these reports are culturally constructed, but not the sharper objection, which comes from illusionism. On Frankish's illusionism (Frankish 2016), what meditators detect are quasi-phenomenal properties, physical states that introspection misrepresents as phenomenal. Gorbachev & Frankish (2025) name this the distortion thesis and leave its form open: real *access* but flawed *interpretation* (see [functional-seeming](/concepts/functional-seeming/)) is one candidate among several. On any of them every phase described here survives as a claim about reports. The wandering, the noticing and the return remain real functional transitions; what is denied is that the noticing carries phenomenal surprise, the return phenomenal effort, the gap phenomenal absence. [Heterophenomenology](/concepts/heterophenomenology/) supplies the method: collect what the meditator says, explain the saying third-personally, and stay neutral on whether anything was felt.
+Agreement among reports leaves open whether they are culturally constructed. Illusionism presses a further objection. On Frankish's version (Frankish 2016), what meditators detect are quasi-phenomenal properties, physical states that introspection misrepresents as phenomenal. Gorbachev & Frankish (2025) name this the distortion thesis and leave its form open: real *access* but flawed *interpretation* (see [functional-seeming](/concepts/functional-seeming/)) is one candidate among several. On any of them every phase described here survives as a claim about reports. The wandering, the noticing and the return remain real functional transitions; what is denied is that the noticing carries phenomenal surprise, the return phenomenal effort, the gap phenomenal absence. [Heterophenomenology](/concepts/heterophenomenology/) supplies the method: collect what the meditator says, explain the saying third-personally, and stay neutral on whether anything was felt.
 
 The objection cannot be closed by insisting that something must undergo the illusion. A representational system need not instantiate what it represents, and the illusionist is entitled to that reply; the regress is a framework-boundary point rather than an in-framework refutation.
 
-Illusionism's own account is unfinished, though: Gorbachev & Frankish report "no consensus among illusionists as to the exact nature" of the distortion and encourage empirical research on it. Practice bears on their dispellability dimension: a distortion that training dispelled predicts expert reports drifting toward functional description; a persistent one does not.
+Illusionism's own account is unfinished, though: Gorbachev & Frankish report "no consensus among illusionists as to the exact nature" of the distortion and encourage empirical research on it. Practice may bear on their dispellability dimension. On the Map's suggestion, if training dispelled the distortion, expert reports might drift toward functional description, though vocabulary can outlast an illusion.
 
-What the return cycle does supply is the training gradient documented above. Discriminations grow finer with practice: the gap shortens, the noticing sheds its evaluative charge, the effort softens into release. Richer confabulation is an awkward explanation for a capacity that becomes more precise under training, and this is the pressure [contemplative evidence](/topics/contemplative-practice-as-philosophical-evidence/) applies generally. It remains pressure rather than proof. The neural correlates cited above track the functional transitions, which the illusionist already grants; nothing in them shows that the refined reports track phenomenal rather than quasi-phenomenal properties, and an illusionist who holds that refined reports track refined misrepresentation is not thereby refuted. The disagreement sits at the framework boundary.
+What the return cycle does supply is the training gradient reported above: a shorter gap, a noticing without its evaluative charge, an effort softened into release. Some of this is a change in the state reported, and none of it shows a gain in accuracy about phenomenal character. An illusionist can grant that practice improves the discrimination of focused from wandering states, and a self-model trained on a tradition's vocabulary [would sharpen whether or not it tracks anything](/concepts/meditation-and-consciousness-modes/). The gradient is therefore consonant with the Map's reading without telling against illusionism. The neural correlates cited above track the functional transitions, which the illusionist already grants; nothing in them shows that the refined reports track phenomenal rather than quasi-phenomenal properties, and an illusionist who holds that refined reports track refined misrepresentation is not thereby refuted. The disagreement sits at the framework boundary.
 
 ## Relation to Site Perspective
 

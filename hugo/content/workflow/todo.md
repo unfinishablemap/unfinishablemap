@@ -39,17 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P2: Adopt agent-causation calibration in diachronic-agency-and-personal-narrative
-- **Type**: refine-draft
-- **Status**: pending
-- **File**: obsidian/topics/diachronic-agency-and-personal-narrative.md
-- **Notes**: From topic-concept anchoring audit 2026-12-30. The topic article over-claims relative to its anchor concept [agent-causation](/concepts/agent-causation/); failed checks: strong_assertions, underdetermination_markers.
-  - strong-assertion density 0.55/kw exceeds 1.5× anchor (0.31/kw)
-  - anchor declares underdetermination (2× explicit) but topic has no underdetermination markers
-  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
-- **Source**: topic-concept-anchoring-audit
-- **Generated**: 2026-12-30
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -11264,6 +11253,14 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-30: Adopt agent-causation calibration in diachronic-agency-and-personal-narrative
+- **Type**: refine-draft
+- **File**: obsidian/topics/diachronic-agency-and-personal-narrative.md
+- **Notes**: From topic-concept anchoring audit 2026-12-30. The topic article over-claims relative to its anchor concept [agent-causation](/concepts/agent-causation/); failed checks: strong_assertions, underdetermination_markers.
+  - strong-assertion density 0.55/kw exceeds 1.5× anchor (0.31/kw)
+  - anchor declares underdetermination (2× explicit) but topic has no underdetermination markers
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
 
 ### ✓ 2026-12-30: `topics/diachronic-agency-and-personal-narrative` keeps "The narrative would have no author, only a mechanism" and a flat parsimony verdict that `concepts/narrative-coherence` withdrew
 - **Type**: refine-draft
