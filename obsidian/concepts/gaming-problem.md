@@ -4,7 +4,7 @@ description: "Andrews and Birch's gaming problem: AI trained on human data can p
 created: 2026-06-04
 modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-30T19:10:38+00:00
+ai_modified: 2026-12-30T20:21:37+00:00
 last_deep_review: 2026-12-30T19:10:38+00:00
 draft: false
 topics:
@@ -83,7 +83,7 @@ The Map [[ai-consciousness|extends the analogy to AI]]: a model may produce meta
 
 Whether a system has crossed the [[metacognition#the-metarepresentation-threshold|metarepresentation threshold]], representing its own states *as* mental states and not merely producing outputs that describe them, is a question on which gaming damages our evidence. The Map's metacognition page already notes that a system "can *model* metarepresentation—producing outputs describing its own processing states—without *having* it".
 
-Ordinarily, articulate self-modelling would shift our credence that the threshold had been crossed. When the corpus is full of articulate self-modelling, it shifts credence far less. Self-report is among the best tools we have for studying awareness in humans, and it is the tool gaming compromises most.
+Ordinarily, articulate self-modelling would shift our credence that the threshold had been crossed. When the corpus is full of articulate self-modelling, it shifts credence far less. [[heterophenomenology|Self-report]] is among the best tools we have for studying awareness in humans, and it is the tool gaming compromises most.
 
 ## How Much Evidence Survives?
 

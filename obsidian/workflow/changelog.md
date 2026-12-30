@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T20:12:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 20:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [[concepts/heterophenomenology]], [[concepts/gaming-problem]]
+- Heterophenomenology read as a policy about evidence and not a hidden denial; bare regress reply dropped; no claim of first-person access to causal processes (P-A4); gaming problem linked both ways; three further sentences aligned with the new reading, including a symmetric use of Tenet 5 (final count 3166); description and lead aligned
+
 ## 2026-12-30 20:12 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: first-person evidence wing, eight pages read in full (interpretive sensory-access theory, phenomenal conservatism, seemings, heterophenomenology, first-order representationalism, phenomenology, source-attribution divergence, AI as introspection control)

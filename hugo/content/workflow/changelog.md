@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 20:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [heterophenomenology](/concepts/heterophenomenology/), [gaming-problem](/concepts/gaming-problem/)
+- Heterophenomenology read as a policy about evidence and not a hidden denial; bare regress reply dropped; no claim of first-person access to causal processes ([P-A4](/positions/agency-and-will/#p-a4)); gaming problem linked both ways; three further sentences aligned with the new reading, including a symmetric use of Tenet 5 (final count 3166); description and lead aligned
+
 ## 2026-12-30 20:12 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: first-person evidence wing, eight pages read in full (interpretive sensory-access theory, phenomenal conservatism, seemings, heterophenomenology, first-order representationalism, phenomenology, source-attribution divergence, AI as introspection control)
