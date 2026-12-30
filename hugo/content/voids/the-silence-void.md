@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-17
-ai_modified: 2026-12-22 19:01:27+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-30 23:51:49+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[phenomenology]]'
@@ -11,7 +11,7 @@ concepts:
 - '[[introspection]]'
 - '[[mysterianism]]'
 created: 2026-02-17
-date: &id001 2026-02-17
+date: &id001 2026-12-30
 description: Human+AI exploration of why cognitive silence—the cessation of thought—may
   access truths that mapping, reasoning, and language structurally cannot reach.
 draft: false
@@ -23,7 +23,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-22 19:01:27+00:00
-lastmod: 2026-12-22 19:01:27+00:00
+lastmod: 2026-12-30 23:51:49+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -75,13 +75,13 @@ This debate remains unresolved, and the testimony gathered here is less independ
 
 ## The Structure of the Void
 
-The silence void combines features of two void categories from the Map's [taxonomy](/voids/three-kinds-of-void/).
+The silence void combines features of two void categories from the Map's [taxonomy](/voids/three-kinds-of-void/). On the cross-cutting [presence/absence axis](/concepts/presence-type-and-absence-type-voids/) it divides by report. Its claimed knowing has the presence-type shape: it cannot be stated, and the state that carries it ends when analysis returns. *Nirodha samāpatti*, by contrast, reports experience stopping, an absence the subject cannot occupy.
 
 **As unexplorable territory**: If genuine epistemic access requires the cessation of cognition, then no cognitive process—mapping, describing, arguing, even negating—can reach this territory. The observer is excluded by the requirement of observation. This is stronger than the [apophatic](/concepts/apophatic-approaches/) strategy, which still employs reasoning through systematic denial. The silence void claims that even denial must stop.
 
-**As occluded territory**: The void may be actively maintained. The *Cloud of Unknowing* implies that the "cloud of forgetting" must be deliberately placed because the mind naturally resists cessation, flooding silence with thoughts. Buddhist accounts reserve nirodha for the most advanced practitioners, as though the cognitive system has built-in defences against its own quieting. If consciousness is non-physical (as the Map's [dualism tenet](/tenets/#dualism) holds), these defences might serve a function: protecting the interface between consciousness and the physical world from disruption.
+**As occluded territory**: The void may be actively maintained. The *Cloud of Unknowing* implies that the "cloud of forgetting" must be deliberately placed because the mind naturally resists cessation, flooding silence with thoughts. Buddhist accounts reserve nirodha for the most advanced practitioners, as though the cognitive system has built-in defences against its own quieting. If consciousness is non-physical (as the Map's [dualism tenet](/tenets/#dualism) holds), these defences might protect the interface between consciousness and the physical world from disruption. A plainer account needs no function: a brain whose resting state is spontaneous activity resists being quieted. The tenet makes the protective reading coherent without favouring it.
 
-**The reporting paradox**: Practitioners can allegedly enter the silence void but cannot report from within it. Every report is post-silence—a reconstruction after the event. The "knowledge" gained is described as transformative (lasting changes in perception and understanding) but non-propositional (it cannot be stated as a claim). This creates a distinctive epistemological problem: how does one evaluate evidence that, by its nature, resists articulation? A Dennett-style heterophenomenologist will press the case further—post-hoc reports may be confabulation, retrospective narrative woven over a gap that contained no experience at all. The silence void can absorb this critique only in part: the question is not whether *experience continued* during cessation but whether the *post-cessation transformation* is reliably caused by the practice, and that latter claim is open in principle to third-person measurement, though Laukkonen et al. still report it as practitioner testimony. Even a confirmed transformation would show that the practice changes the practitioner; whether the change amounts to knowledge is a further question that measurement alone cannot settle.
+**The reporting paradox**: Practitioners can allegedly enter the silence void but cannot report from within it. Every report is post-silence—a reconstruction after the event. On the cessation reports there is not even a felt gap to reconstruct. Experiencing an absence needs retained and expected content spanning it, as the [phenomenology of attention to absence](/topics/phenomenology-of-attention-to-absence/) argues for the missing clock-tick, and where experience itself stops nothing spans the interval. That fits the report that no time seems to have passed, and it fits a production reading as well as an interface one. The "knowledge" gained is described as transformative (lasting changes in perception and understanding) but non-propositional (it cannot be stated as a claim). This creates a distinctive epistemological problem: how does one evaluate evidence that, by its nature, resists articulation? A Dennett-style heterophenomenologist will press the case further—post-hoc reports may be confabulation, retrospective narrative woven over a gap that contained no experience at all. The silence void can absorb this critique only in part: the question is not whether *experience continued* during cessation but whether the *post-cessation transformation* is reliably caused by the practice, and that latter claim is open in principle to third-person measurement, though Laukkonen et al. still report it as practitioner testimony. Even a confirmed transformation would show that the practice changes the practitioner; whether the change amounts to knowledge is a further question that measurement alone cannot settle.
 
 ## Approaching the Edge
 
@@ -91,7 +91,7 @@ The silence void cannot be entered through cognition, but its boundary can be tr
 
 **Negative convergence**: By cataloguing what the silence void is *not*—not sleep, not ordinary relaxation, not death, and set apart from anaesthesia chiefly by being self-induced—its boundaries become visible through triangulation. Sans Pinillos (2023), writing about perceptual and social silence and not about contemplative cessation, analyses silence as "a resource for coping with ambiguity" in the face of epistemic disruption, and treats it as a cognitive tool. The Map borrows only the suggestion that silence appears where the usual ways of making sense run out. That cognition itself must stop is the contemplatives' claim, and the paper does not make it.
 
-**Neuroscientific probing**: Brain imaging during nirodha samāpatti and similar states can characterise what the brain does when practitioners report cessation. The neural signature is real and distinctive, even if the subjective correlate resists description. This provides third-person evidence for a first-person territory—the kind of evidence [contemplative epistemology](/concepts/contemplative-epistemology/) argues should be taken seriously.
+**Neuroscientific probing**: Brain imaging during nirodha samāpatti and similar states can characterise what the brain does when practitioners report cessation. The first such data, the EEG recordings described above, each from a single adept, show a signature Laukkonen et al. compare to anaesthetic unconsciousness, so whether it is distinctive of cessation remains open. They are still third-person evidence that something happens when practitioners report cessation, the kind of evidence [contemplative epistemology](/concepts/contemplative-epistemology/) argues should be taken seriously, though not yet evidence that a territory opens there.
 
 **Wittgenstein's boundary marker**: The *Tractatus* ends, in Ogden's translation, "Whereof one cannot speak, thereof one must be silent." The line marks a boundary and dismisses nothing. Wittgenstein distinguishes what can be *said* from what can be *shown*, and proposition 6.522 reads, in the Pears–McGuinness translation, "There are, indeed, things that cannot be put into words. They make themselves manifest." The silence void may contain what can only be shown, never said.
 

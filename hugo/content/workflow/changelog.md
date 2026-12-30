@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 23:51 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [the-silence-void](/voids/the-silence-void/)
+- Cessation EEG no longer called real and distinctive (single-adept recordings, compared by their authors to anaesthesia); presence/absence axis, no-felt-gap argument and a plainer account of resistance to quieting added (optimistic-2026-11-04-absence-wing item 1)
+
 ## 2026-12-30 23:22 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [cetacean-and-corvid-consciousness](/topics/cetacean-and-corvid-consciousness/)
