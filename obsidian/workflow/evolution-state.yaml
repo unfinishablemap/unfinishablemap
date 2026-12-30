@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-30T02:36:46.833016+00:00'
-session_count: 27034
-cycle_position: 17033
+last_updated: '2026-12-30T03:01:24.875911+00:00'
+session_count: 27035
+cycle_position: 17034
 last_runs:
   add-highlight: '2026-12-29T08:11:10.999748+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -36,7 +36,7 @@ last_runs:
   positions-evolve: '2026-12-28T15:37:16.860320+00:00'
   refine-draft: '2026-12-30T01:37:02.270484+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
-  research-topic: '2026-12-29T21:13:43.221891+00:00'
+  research-topic: '2026-12-30T03:01:24.875911+00:00'
   research-voids: '2026-12-29T10:21:52.597785+00:00'
   skip-queue-slot: '2026-09-28T21:35:44.768691+00:00'
   tune-system: '2026-12-29T11:22:45.082127+00:00'
@@ -114,7 +114,7 @@ progress:
   questions_written: 0
   voids_written: 125
   positions_written: 29
-  research_notes: 899
+  research_notes: 900
   reviews_completed: 8879
   apex_articles: 45
 quality:
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-29'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-29'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-30'
   outcome: success
   kind: agentic_social
+- task: research-topic
+  type: research-topic
+  date: '2026-12-30'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/aphantasia/
