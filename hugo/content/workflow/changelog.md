@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 18:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [consciousness-as-perceptual-architect](/topics/consciousness-as-perceptual-architect/)
+- Seitz and Watanabe (2005) no longer cited for the opposite of their conclusion; constancy no longer credited to conscious selection (Norman et al. 2014, abstract; Ruttiger et al. 1999, abstract); lead, description and tenet section brought into line; tilted plate is an ellipse; meditation structure claim made contested; parsimony symmetric
+
 ## 2026-12-30 18:26 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: `topics/consciousness-as-perceptual-architect`, `concepts/visual-consciousness`, `topics/auditory-consciousness-and-the-interface` (report only; four priority items)
