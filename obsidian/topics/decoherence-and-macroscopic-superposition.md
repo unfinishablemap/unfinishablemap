@@ -2,9 +2,9 @@
 title: "Decoherence and Macroscopic Superposition"
 description: "The quantum-classical boundary keeps receding. Hot cat states, nanoparticle interference, and biological quantum effects challenge assumptions about where coherence ends."
 created: 2026-01-27
-modified: 2026-11-14
+modified: 2026-12-30
 human_modified:
-ai_modified: 2026-12-28T21:18:58+00:00
+ai_modified: 2026-12-30T04:21:41+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -135,7 +135,7 @@ The [[tenets#^no-many-worlds|No Many Worlds tenet]] connects to why the boundary
 
 But if collapse is real (as the Map holds), something must trigger it. [[spontaneous-collapse-theories|Spontaneous collapse theories]] like GRW and Penrose's gravitational collapse provide physical mechanisms; the Map's position adds that consciousness may modulate these mechanisms in neural systems. The boundary question becomes: where does the world become determinate? The receding boundary suggests the answer is not "at the atomic scale" but something more subtle.
 
-The Map's defense of [[topics/free-will|free will]] gains support from this picture. If consciousness can bias quantum outcomes at neural decision points, this provides a mechanism for agent causation—genuinely open futures that conscious choices help determine. The receding quantum-classical boundary expands the domain where such choices could operate.
+The Map's defense of [[topics/free-will|free will]] is consistent with this picture without gaining support from it. If consciousness can bias quantum outcomes at neural decision points, agent causation would have a candidate locus—open futures that conscious choices help determine—but a boundary receding in laboratory systems does not show that neural tissue supplies one (below).
 
 The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction tenet]] is freed of one objection as the boundary recedes, though not positively confirmed by it. The receding boundary removes the categorical dismissal—warm systems cannot be quantum at all—that would have ruled the interface out in advance. It does not supply positive evidence for the interface, which rests on the measurement-problem argument that decoherence leaves the outcome question open rather than on any demonstration of neural coherence. A leading quantum-coherence account of the avian compass (magnetoreception) and a contested one of neural processing (microtubule effects) show the door is not closed a priori—not that consciousness walks through it.
 

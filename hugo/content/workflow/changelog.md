@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 04:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [decoherence-and-macroscopic-superposition](/topics/decoherence-and-macroscopic-superposition/)
+- Free will is now called consistent with the receding quantum-classical boundary, without gaining support from it, matching the paragraph that follows (tenet-check 2026-11-03 W3)
+
 ## 2026-12-30 04:09 UTC - commission-gemini-review
 - **Status**: Success
 - **Reviewer**: Gemini 4 Neon, High, Deep Research (the picker reads "Neon High", with no version number)

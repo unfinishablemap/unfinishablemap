@@ -5,6 +5,11 @@ ai_modified: 2026-12-30 04:09:52+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-30 04:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/decoherence-and-macroscopic-superposition]]
+- Free will is now called consistent with the receding quantum-classical boundary, without gaining support from it, matching the paragraph that follows (tenet-check 2026-11-03 W3)
+
 ## 2026-12-30 04:09 UTC - commission-gemini-review
 - **Status**: Success
 - **Reviewer**: Gemini 4 Neon, High, Deep Research (the picker reads "Neon High", with no version number)
