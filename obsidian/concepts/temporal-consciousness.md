@@ -2,9 +2,9 @@
 title: "Temporal Consciousness"
 description: "Consciousness flows through time in the specious present—Bergson's durée. Moments vary in temporal thickness, and protention gives every present its forward momentum. This temporal structure resists physical description and may be constitutive of time itself."
 created: 2026-01-14
-modified: 2026-12-10
+modified: 2026-12-30
 human_modified: null
-ai_modified: 2026-12-25T07:27:31+00:00
+ai_modified: 2026-12-30T22:36:46+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -74,7 +74,7 @@ related_articles:
   - "[[phenomenology-of-musical-understanding]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-25T21:08:52+00:00
@@ -127,13 +127,13 @@ Temporal thickness does significant work in the Map's treatment of [[authentic-v
 
 ## Protention and Anticipatory Structure
 
-Protention is Husserl's term for the forward-directed dimension of every conscious moment—the structural anticipation that makes the present open toward what comes next. The Map treats protention as evidence that consciousness is constitutively temporal: minds inhabit a present already shaped by anticipatory openness, not an inert now projected forward.
+Protention is Husserl's term for the forward-directed dimension of every moment of ordinary experience—the structural anticipation that makes the present open toward what comes next. The Map reads protention as a sign that the organisation of ordinary experience is constitutively temporal: we inhabit a present already shaped by anticipatory openness.
 
 Protention differs from prediction. Predictive processing models (Clark, Friston) capture the computational dimension of anticipation but leave untouched the phenomenological one. Protention is a feature of *experience*—the felt incompleteness of the present moment, its qualitative directedness toward a continuation consciousness cannot yet inhabit but already reaches toward.
 
 Protention and retention are phenomenologically asymmetric. Retention preserves what has actually been experienced—fading in what Husserl called *Abklang*. Protention opens toward what has not been experienced, carrying only a directional structure shaped by what has been retained. This asymmetry connects to the [[consciousness-and-the-ontology-of-temporal-becoming|impossibility of pre-experience]]. Without protention, the specious present would be a trailing smear of fading past; protention gives it forward momentum.
 
-Protention connects to the [[phenomenology-of-choice-and-volition|phenomenology of choice]]: deliberation requires protentional inhabitation of possible futures, connecting to [[agent-causation|agent-causal]] accounts of free will and the Map's claim that consciousness selects among quantum possibilities. Unlike [[prospective-memory]] (deliberate future simulation), protention is the anticipatory structure that makes deliberation possible.
+Protention connects to the [[phenomenology-of-choice-and-volition|phenomenology of choice]]: deliberation requires protentional inhabitation of possible futures, connecting to [[agent-causation|agent-causal]] accounts of free will and the Map's claim that consciousness selects among quantum possibilities. Unlike [[prospective-memory]] (remembering to act later), protention is the anticipatory structure that makes deliberation possible.
 
 ## Neural Correlates and Temporal Binding
 

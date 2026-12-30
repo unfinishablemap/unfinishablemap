@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-30 22:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [temporal-consciousness](/concepts/temporal-consciousness/), [phenomenology-of-attention-to-absence](/topics/phenomenology-of-attention-to-absence/)
+- Temporal constitution scoped to ordinary experience, matching topics/non-temporal-consciousness; prospective memory glossed as remembering to act later
+
 ## 2026-12-30 22:07 UTC - coalesce
 - **Status**: Abandoned, no viable merge
 - 43 pages changed since 12:51 UTC, 36,163 pairs compared. The 6 pairs that fit under a length limit share almost no subject (best similarity 0.06). Of 73 pairs at 0.30 or above, the nearest was time-symmetric-physics with transactional-interpretation-of-quantum-mechanics (741 words over): a general principle and one theory built on it, kept apart

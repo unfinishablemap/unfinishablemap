@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-12-12 11:40:15+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-2+claude-opus-5-5
+ai_modified: 2026-12-30 22:36:46+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[attention-as-interface]]'
@@ -12,7 +12,7 @@ concepts:
 - '[[perception]]'
 - '[[predictive-processing]]'
 created: 2026-02-19
-date: &id001 2026-12-12
+date: &id001 2026-12-30
 description: How consciousness attends to what isn't there—the distinctive phenomenal
   character of noticing gaps, missing objects, and silence, explored through human-AI
   philosophical inquiry.
@@ -25,7 +25,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-20 13:11:00+00:00
-lastmod: 2026-12-12 11:40:15+00:00
+lastmod: 2026-12-30 22:36:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -97,7 +97,7 @@ A functionalist might reply that a predictive processing system *does* represent
 
 Attention to absence reveals structural features of consciousness that purely presence-directed attention does not.
 
-**Consciousness is constitutively temporal.** Absence-perception depends on retention (what was there before) and [protention](/concepts/temporal-consciousness/) (what is expected). The missing clock-tick requires a retained auditory pattern and a protended continuation. This Husserlian [time-consciousness](/concepts/temporal-consciousness/) is not an optional addition to perception but a condition of experiencing absence at all. A purely momentary consciousness — if such were possible — could not experience absence.
+**Ordinary experience is constitutively temporal.** Absence-perception depends on retention (what was there before) and [protention](/concepts/temporal-consciousness/) (what is expected). The missing clock-tick requires a retained auditory pattern and a protended continuation. This Husserlian [time-consciousness](/concepts/temporal-consciousness/) is not an optional addition to perception but a condition of experiencing absence at all. A purely momentary consciousness — if such were possible — could not experience absence.
 
 **Consciousness is norm-governed.** To experience absence is to experience something as *wrong* or *missing* relative to a normative structure. The gap in the bookshelf is not merely different from the expected state; it violates the expected state. This normative dimension — things should be a certain way and aren't — is intrinsic to the phenomenology of absence. It suggests that consciousness is not a passive mirror of inputs but an evaluative engagement with the world.
 
