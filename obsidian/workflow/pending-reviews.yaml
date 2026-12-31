@@ -340,9 +340,9 @@
   commissioned_at: '2026-12-31T04:09:22.456498+00:00'
   prompt_summary: 'Hostile referee report: brain-interface-boundary'
   target_filename: outer-review-2026-12-31-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-31T05:11:16.010154+00:00'
   failure_reason: null
   prompt_text: 'Write a hostile pre-publication referee report, as a philosopher of
     mind with a physics background, on one article: https://unfinishablemap.org/concepts/brain-interface-boundary/
