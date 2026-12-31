@@ -2,9 +2,9 @@
 title: "Atemporal Causation"
 description: "Causation outside temporal sequence — consciousness selects which quantum history becomes actual, dissolving the Libet timing puzzle. Non-violation of physical law is a design constraint, not a demonstrated result."
 created: 2026-02-14
-modified: 2026-12-30
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-30T19:37:20+00:00
+ai_modified: 2026-12-31T22:51:47+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -186,7 +186,7 @@ None of these currently succeeds, but they mark conditions under which the frame
 
 Atemporal causation connects to each of the Map's tenets:
 
-**[[tenets#^dualism|Dualism]]**: If consciousness participates in atemporal selection, it operates at a level that physics alone does not describe — in Kastner's pre-spacetime realm or as Aharonov's post-selection conditions. Its non-physical character is built into these frameworks rather than awkwardly appended. The selecting activity isn't itself a physical event within the transaction, positioning consciousness as constitutive of physical definiteness.
+**[[tenets#^dualism|Dualism]]**: If consciousness participates in atemporal selection, it operates at a level that physics alone does not describe — in Kastner's pre-spacetime realm or as Aharonov's post-selection conditions. Neither framework requires a non-physical selector; supplying one is the Map's step. The selecting activity isn't itself a physical event within the transaction, but definiteness as such does not depend on it ([[prebiotic-collapse]]).
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Atemporal constraint satisfaction is a bid for minimality — no energy injection, no law violations, no events at moments, just determination of what physics leaves underdetermined. The 2025 all-or-nothing result means "minimal" refers to the type of interaction (selection among pre-existing possibilities), not its scope.
 

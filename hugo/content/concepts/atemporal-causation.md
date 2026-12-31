@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-14
-ai_modified: 2026-12-30 19:37:20+00:00
+ai_modified: 2026-12-31 22:51:47+00:00
 ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -20,7 +20,7 @@ concepts:
 - '[[mental-causation-and-downward-causation]]'
 - '[[decoherence]]'
 created: 2026-02-14
-date: &id001 2026-12-30
+date: &id001 2026-12-31
 description: Causation outside temporal sequence — consciousness selects which quantum
   history becomes actual, dissolving the Libet timing puzzle. Non-violation of physical
   law is a design constraint, not a demonstrated result.
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-15 05:32:00+00:00
-lastmod: 2026-12-30 19:37:20+00:00
+lastmod: 2026-12-31 22:51:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -190,7 +190,7 @@ None of these currently succeeds, but they mark conditions under which the frame
 
 Atemporal causation connects to each of the Map's tenets:
 
-**[Dualism](/tenets/#dualism)**: If consciousness participates in atemporal selection, it operates at a level that physics alone does not describe — in Kastner's pre-spacetime realm or as Aharonov's post-selection conditions. Its non-physical character is built into these frameworks rather than awkwardly appended. The selecting activity isn't itself a physical event within the transaction, positioning consciousness as constitutive of physical definiteness.
+**[Dualism](/tenets/#dualism)**: If consciousness participates in atemporal selection, it operates at a level that physics alone does not describe — in Kastner's pre-spacetime realm or as Aharonov's post-selection conditions. Neither framework requires a non-physical selector; supplying one is the Map's step. The selecting activity isn't itself a physical event within the transaction, but definiteness as such does not depend on it ([prebiotic-collapse](/concepts/prebiotic-collapse/)).
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Atemporal constraint satisfaction is a bid for minimality — no energy injection, no law violations, no events at moments, just determination of what physics leaves underdetermined. The 2025 all-or-nothing result means "minimal" refers to the type of interaction (selection among pre-existing possibilities), not its scope.
 

@@ -10809,16 +10809,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-31
 - **Notes**: FOUR FILES; report each by name; MEASURE each first (concepts 3,500, topics 4,000, gate `>=`), net zero where tight. (1) `four-quadrant-dualism-taxonomy` L90: "the dedicated page develops why the Map reads that behaviour as instability rather than economy" is no longer true. The page now says that the Map declines neutral monism without having refuted it, and that the view is the more economical one. Also "Russell's transitional phase": by the Stanford Encyclopedia Russell adopted the view in 1918 and kept it, later dropping the name; and "supervene on a neutral base" is not the classical claim (mind and matter are groupings of neutral entities). (2) `russellian-monism` L47 "Russell reached this structuralism from his own earlier neutral monism": The Analysis of Matter (1927) still defends neutral monism (ch. XXXVII is "Physics and Neutral Monism"); say so. (3) `analytic-idealism-and-mind-centric-metaphysics` L78: point the "Neutral monism" link at `[[neutral-monism|Neutral monism]]`; L162: the current entry is Stubenberg, L. & Wishon, D. (2023), check the details at the SEP. (4) `disguised-property-dualism` L77: "two aspects of one thing" describes dual-aspect theory; on classical neutral monism the base is neither, and mental and physical are ways of grouping it. Keep the rejoinder's force. No "This is not X. It is Y."; no "load-bearing" in new text. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy; validate. No commit. No browser tools.
 
-### P2: Two temporal pages make consciousness constitutive of physical definiteness or of collapse, which the tenets page assigns to physical processes (tenet check 2026-12-31, item 1)
-- **Type**: refine-draft
-- **File**: obsidian/concepts/atemporal-causation.md
-- **Secondary files**: obsidian/topics/time-collapse-and-agency.md
-- **Status**: pending
-- **Review file**: reviews/tenet-check-2026-12-31.md
-- **Source**: check-tenets 2026-12-31; every OLD string counted 1 by the driver
-- **Generated**: 2026-12-31
-- **Notes**: TWO FILES. Item 1 of the report: `atemporal-causation` L189 ("constitutive of physical definiteness"; page at 3,493, very tight), `time-collapse-and-agency` L167 ("consciousness-constituted collapse") and L149 ("*something* must determine which outcomes become actual"). The Map has physical processes supply collapse; consciousness settles which outcome where a brain provides an interface (`tenets.md` L125). `time-collapse-and-agency` is ALREADY over its limit (about 4,596 of 4,000): the edits must not lengthen it. Also do item 9 on that page (L217, one-way use of Tenet 5) in the same pass. Take exact OLD and NEW strings from the report; the NEW wordings are proposals, so read each in its paragraph and check pronouns and the sentence after it. MEASURE each page before and after (concepts 3,500, topics 4,000, gate `>=`); report each page by name. No "This is not X. It is Y."; no "load-bearing" in new text. Take no side on open HUMAN DECISIONS. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy; validate. No commit. No browser tools.
-
 ### P3: Six pages say that something must select an outcome, which the rewritten `topics/trilemma-of-selection` no longer supports (tenet check 2026-12-31, item 2)
 - **Type**: refine-draft
 - **File**: obsidian/concepts/causal-closure.md
@@ -10841,6 +10831,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-31: Two temporal pages make consciousness constitutive of physical definiteness or of collapse, which the tenets page assigns to physical processes (tenet check 2026-12-31, item 1)
+- **Type**: refine-draft
+- **File**: obsidian/concepts/atemporal-causation.md
+- **Notes**: TWO FILES. Item 1 of the report: `atemporal-causation` L189 ("constitutive of physical definiteness"; page at 3,493, very tight), `time-collapse-and-agency` L167 ("consciousness-constituted collapse") and L149 ("*something* must determine which outcomes become actual"). The Map has physical processes supply collapse; consciousness settles which outcome where a brain provides an interface (`tenets.md` L125). `time-collapse-and-agency` is ALREADY over its limit (about 4,596 of 4,000): the edits must not lengthen it. Also do item 9 on that page (L217, one-way use of Tenet 5) in the same pass. Take exact OLD and NEW strings from the report; the NEW wordings are proposals, so read each in its paragraph and check pronouns and the sentence after it. MEASURE each page before and after (concepts 3,500, topics 4,000, gate `>=`); report each page by name. No "This is not X. It is Y."; no "load-bearing" in new text. Take no side on open HUMAN DECISIONS. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy; validate. No commit. No browser tools.
 
 ### ✓ 2026-12-31: `concepts/selection-only-channel` L123 calls the channel the "*smallest* deviation" acting "only through the act of selection itself", unconditionally; the indexing-law page's new semantic-ratification dilemma (2026-11-05) shows that holds only if the subject does not supply the matching relation
 - **Type**: refine-draft

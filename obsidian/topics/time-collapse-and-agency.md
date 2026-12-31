@@ -4,7 +4,7 @@ description: "Free will, quantum collapse, and time's arrow interlink. If consci
 created: 2026-01-16
 modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-31T01:37:36+00:00
+ai_modified: 2026-12-31T22:51:47+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -146,7 +146,7 @@ The framework offers three responses:
 
 **The structural point.** Even if consciousness were "merely" an introspective representation, the question of how collapse introduces temporal asymmetry remains physical, independent of whether we correctly interpret our phenomenology. The framework adds that consciousness-involving collapse shapes the temporal structure of experience where it occurs. This is a claim about physics, not about the accuracy of phenomenal reports.
 
-**The selection remains.** Illusionism doesn't eliminate the need for selection at quantum indeterminacies. Even with no phenomenal consciousness, *something* must determine which outcomes become actual. The framework proposes that whatever performs this selection—call it consciousness, information processing, what you will—is implicated in temporal structure through its collapse-constitutive role. The phenomenology is consistent with this role and does not establish it.
+**The indeterminacy remains.** Illusionism leaves open which outcome occurs at a quantum indeterminacy. One becomes actual, by chance or by selection, and an illusionist can settle for chance. The framework proposes that where consciousness does the selecting, it helps shape the structure of experienced time. The phenomenology is consistent with this role and does not establish it.
 
 ## Process Philosophy Perspective
 
@@ -164,7 +164,7 @@ If it holds, this metaphysics would support the [[topics/free-will|free will]] p
 
 **Sourcehood without prior causes**: Agent causation holds that the agent, not prior events, is the ultimate source of action. The [[agent-causation#Substance Causation: The Metaphysical Foundation|substance-causation framework]] developed by Lowe provides the grounding: substances exercise causal powers directly, and events are what substances *do*. If consciousness constitutes temporal structure, the picture gains force: on the retrocausal reading, selection helps fix which past is actual, so prior causes do not settle the act in advance.
 
-**Alternative possibilities**: Free will traditionally requires that we could have done otherwise. In the growing-block picture with consciousness-constituted collapse, alternatives genuinely existed as superposed possibilities before selection—metaphysically open, not hidden or illusory.
+**Alternative possibilities**: Free will traditionally requires that we could have done otherwise. In the growing-block picture with real collapse, alternatives genuinely existed as superposed possibilities before selection—metaphysically open, not hidden or illusory.
 
 **Non-random selection**: Critics argue quantum indeterminacy gives us random will, not free will. But if selection is atemporal and involves consciousness's constraints across time, it need not be random: on the Map's view it expresses what matters to the agent, though outcome statistics alone would not show this.
 
@@ -214,7 +214,7 @@ The escalation must be made carefully, because two distinct claims are in play. 
 
 **[[tenets#^no-many-worlds|No Many Worlds]]**: The entire framework depends on collapse being real. Many-worlds denies real collapse, claiming all outcomes occur in branching worlds. On MWI, consciousness doesn't select—it merely discovers which branch it's in. But then consciousness doesn't constitute temporal structure; it passively experiences pre-existing branches. The phenomenology of temporal flow becomes discovery of location rather than creative constitution. [[haecceity|Indexical identity]]—being *this* consciousness rather than a copy—requires definite facts about which outcomes occurred. If all outcomes occur, there's no selection and no constitution. The framework requires collapse realism.
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: This metaphysics is more complex than naive presentism or simple eternalism. But temporal experience resists simpler pictures. Eliminativist parsimony—time is illusion, consciousness is epiphenomenal, free will doesn't exist—achieves simplicity by denying phenomena rather than explaining them. The arrow of time remains one of physics' deepest puzzles; we lack the concepts to judge simplicity correctly here. When past, future, consciousness, collapse, and identity interweave this tightly, demanding that the account be simple is asking reality to conform to our preference for ease.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: This metaphysics is more complex than naive presentism or simple eternalism. But temporal experience resists simpler pictures. Eliminativist parsimony—time is illusion, consciousness is epiphenomenal, free will doesn't exist—achieves simplicity by denying phenomena rather than explaining them. The arrow of time remains one of physics' deepest puzzles; we lack the concepts to judge simplicity correctly here. When past, future, consciousness, collapse, and identity interweave this tightly, simplicity cannot decide against the account, and complexity earns it nothing.
 
 ## Further Reading
 

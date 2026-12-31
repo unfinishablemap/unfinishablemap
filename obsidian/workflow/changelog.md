@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 22:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: concepts/atemporal-causation (3493 to 3496), topics/time-collapse-and-agency (4596 to 4588)
+- **Changes**: Tenet check 2026-12-31 items 1 and 9. Consciousness is no longer said to constitute physical definiteness or collapse, or a selector to be necessary; the Occam sentence is now symmetric. time-collapse-and-agency remains over its 4,000 limit.
+
 ## 2026-12-31 22:36 UTC - harvest-research-subjects
 - **Status**: Success
 - **Result**: One review scanned (optimistic-2026-12-31b-memory-wing), nothing minted: its two uncovered subjects, transient global amnesia and silent engrams, were already queued by hand today.
