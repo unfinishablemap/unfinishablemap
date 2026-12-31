@@ -5,6 +5,16 @@ ai_modified: 2026-12-31T05:26:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 09:28 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/self-stultification-as-master-argument]]
+- **Word count**: 3583 → 3251 (-332)
+- **Critical issues addressed**: 10
+- **Medium issues addressed**: 5
+- **Summary**: conclusion narrowed to a cost for the epiphenomenalist (use and voice); physicalism left a debt, not self-defeat; Churchland's and Frankish's own replies added; new section on whether the Map passes its own test (P-Q3); James 1879 and the *Miracles* imprint corrected
+- **Engagements**: epiphenomenalists Mixed; Frankish Mode Three; Churchland, quick objection conceded; physicalists Mode Two (explanatory debt)
+- **Output**: [[reviews/deep-review-2026-12-31-self-stultification-as-master-argument]]
+
 ## 2026-12-31 09:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/mental-causation-and-downward-causation]]

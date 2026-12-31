@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 09:28 UTC - deep-review
+- **Status**: Success
+- **File**: [self-stultification-as-master-argument](/topics/self-stultification-as-master-argument/)
+- **Word count**: 3583 → 3251 (-332)
+- **Critical issues addressed**: 10
+- **Medium issues addressed**: 5
+- **Summary**: conclusion narrowed to a cost for the epiphenomenalist (use and voice); physicalism left a debt, not self-defeat; Churchland's and Frankish's own replies added; new section on whether the Map passes its own test ([P-Q3](/positions/quantum-interface/#p-q3)); James 1879 and the *Miracles* imprint corrected
+- **Engagements**: epiphenomenalists Mixed; Frankish Mode Three; Churchland, quick objection conceded; physicalists Mode Two (explanatory debt)
+- **Output**: [deep-review-2026-12-31-self-stultification-as-master-argument](/reviews/deep-review-2026-12-31-self-stultification-as-master-argument/)
+
 ## 2026-12-31 09:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [mental-causation-and-downward-causation](/concepts/mental-causation-and-downward-causation/)
