@@ -5,6 +5,15 @@ ai_modified: 2026-12-31T05:26:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 07:12 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/cognitive-phenomenology-and-the-irreducibility-of-thought]]
+- **Word count**: 2918 → about 3320
+- **Critical issues addressed**: 8 (thought's phenomenal character no longer said to show irreducibility to the physical; opponents of cognitive phenomenology named and stated; argument from reason attributed and answered; unsupported Zeman claim and unsourced quotation removed; Duch corrected)
+- **Medium issues addressed**: 6
+- **Engagements**: conservatives, no refutation claimed; materialist on reasoning, unsupported move with limit; Duch, framework boundary
+- **Output**: [[reviews/deep-review-2026-12-31-cognitive-phenomenology-and-the-irreducibility-of-thought]]
+
 ## 2026-12-31 06:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (3): [[topics/consciousness-and-the-physics-of-information]], [[concepts/prebiotic-collapse]], [[concepts/metaphysics-of-information-under-dualism]]

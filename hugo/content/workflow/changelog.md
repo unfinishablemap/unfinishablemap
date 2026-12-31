@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 07:12 UTC - deep-review
+- **Status**: Success
+- **File**: [cognitive-phenomenology-and-the-irreducibility-of-thought](/topics/cognitive-phenomenology-and-the-irreducibility-of-thought/)
+- **Word count**: 2918 → about 3320
+- **Critical issues addressed**: 8 (thought's phenomenal character no longer said to show irreducibility to the physical; opponents of cognitive phenomenology named and stated; argument from reason attributed and answered; unsupported Zeman claim and unsourced quotation removed; Duch corrected)
+- **Medium issues addressed**: 6
+- **Engagements**: conservatives, no refutation claimed; materialist on reasoning, unsupported move with limit; Duch, framework boundary
+- **Output**: [deep-review-2026-12-31-cognitive-phenomenology-and-the-irreducibility-of-thought](/reviews/deep-review-2026-12-31-cognitive-phenomenology-and-the-irreducibility-of-thought/)
+
 ## 2026-12-31 06:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (3): [consciousness-and-the-physics-of-information](/topics/consciousness-and-the-physics-of-information/), [prebiotic-collapse](/concepts/prebiotic-collapse/), [metaphysics-of-information-under-dualism](/concepts/metaphysics-of-information-under-dualism/)
