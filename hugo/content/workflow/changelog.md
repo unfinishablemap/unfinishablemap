@@ -1,14 +1,23 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31 15:36:51+00:00
+ai_modified: 2026-12-31 16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-31'
-lastmod: 2026-12-31 15:36:51+00:00
+lastmod: 2026-12-31 16:13:15+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-31 16:13 UTC - deep-review
+- **Status**: Success
+- **File**: [the-epiphenomenalist-threat](/topics/the-epiphenomenalist-threat/)
+- **Word count**: 3870 → 3324
+- **Critical issues addressed**: 12
+- **Medium issues addressed**: 3
+- **Output**: [deep-review-2026-12-31-the-epiphenomenalist-threat](/reviews/deep-review-2026-12-31-the-epiphenomenalist-threat/)
+- **Engagements**: identity theorist, illusionist and functionalist: Mode Three; Key and Brown: Mixed; non-reductive physicalists: Mode Three
 
 ## 2026-12-31 15:36 UTC - positions-evolve
 - **Status**: Success
