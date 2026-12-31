@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 21:39 UTC - check-links
+- **Status**: Success
+- **Result**: 425 broken links, unchanged from the baseline; 6 bad section links out of 6,463, all in research notes. First attempt failed because the test server did not start while a second Hugo build was running; the rerun alone succeeded.
+
 ## 2026-12-31 21:06 UTC - refine-draft
 - **Status**: Success
 - **File**: concepts/selection-only-channel.md (3234 to 3281 words)
