@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 05:42 UTC - refine-draft
+- **Status**: Success
+- **File**: [brain-interface-boundary](/concepts/brain-interface-boundary/)
+- **Original score**: not scored (task-driven rewrite)
+- **Changes**: one rewrite for seven open tasks from the 2026-12-31 outer reviews. Brain-locality is now a clause of the proposed coupling law, not a result of the four constraints or of the Zeno mechanism; PEAR is no longer called null and the 0.01 threshold is gone; decoherence figures are matched to their systems; selection is placed on the objective-reduction baseline; the Markov-blanket section gives Friston's condition, Kiverstein and Kirchhoff's reply and the Map's own debts; falsifiers 1 to 3 restated; replies to illusionism and identity theory restated.
+- **Length**: 3,397 to 3,490 (hard gate 3,500)
+- **References**: added Biehl 2021, Bösch 2006, Kiverstein and Kirchhoff 2022, McKemmish 2009, Reimers 2009, Schwartz, Stapp and Beauregard 2005; removed Raja 2021 (full text unread, claim withdrawn) and Stapp 2007 (not cited in the body)
+- **Engagement**: illusionists: Mode Three, the shared ground is limited to the processes behind reports; identity theory: Mode Two, with the matching debt granted; functionalism: Mode Three; Markov-blanket realists: Mode Two on which model tracks the boundary, then Mode Three on the phenomenal boundary
+- **Published**: yes
+
 ## 2026-12-31 05:26 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2026-12-31
