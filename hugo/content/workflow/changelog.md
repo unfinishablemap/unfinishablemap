@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 19:58 UTC - deep-review
+- **Status**: Success
+- **File**: [neutral-monism](/concepts/neutral-monism/)
+- **Word count**: 2416 → 2601 (+185)
+- **Changes**: The page now says the Map declines neutral monism and has not refuted it. The instability argument is set out in steps with the neutral monist's replies. Withdrawn: that the view leaves consciousness idle, that it has no room for a quantum locus (Russell suggested one in 1927), that its economy counts against it, and that the Map's own quadrant grid is evidence. Quotations from Mach, James and Russell checked against the printed texts.
+- **Opponents (editor's record)**: classical neutral monists, framework boundary; Banks and late Russell, own-terms; Coleman, open obstacle stated.
+- **Critical issues addressed**: 8
+- **Medium issues addressed**: 5
+- **Output**: [deep-review-2026-12-31-neutral-monism](/reviews/deep-review-2026-12-31-neutral-monism/)
+
 ## 2026-12-31 19:36 UTC - refine-draft
 - **Status**: Success
 - **File**: topics/vestibular-consciousness-and-the-interface.md (3180 to 3219 words)
