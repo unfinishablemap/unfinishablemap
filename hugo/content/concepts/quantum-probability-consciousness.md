@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-12-30 17:13:09+00:00
+ai_modified: 2026-12-31 07:52:09+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -22,7 +22,7 @@ concepts:
 - '[[prebiotic-collapse]]'
 - '[[probability-problem-in-many-worlds]]'
 created: 2026-01-23
-date: &id001 2026-12-30
+date: &id001 2026-12-31
 description: 'Born probabilities describe the consciousness-quantum interface: not
   purely subjective beliefs, not observer-independent facts, but the structure where
   mind meets indeterminacy.'
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 13:17:16+00:00
-lastmod: 2026-12-30 17:13:09+00:00
+lastmod: 2026-12-31 07:52:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -139,9 +139,9 @@ This connects to [haecceity](/concepts/haecceity/)—the quality of being *this*
 
 ## Consciousness-Collapse Without Solipsism
 
-Von Neumann (1932) allowed that collapse could occur anywhere along the measurement chain; Wigner (1961) made consciousness explicit. But Wigner abandoned the idea after Zeh's [decoherence](/concepts/decoherence/) work showed that environmental interaction suppresses interference without invoking consciousness.
+Von Neumann (1932) allowed that collapse could occur anywhere along the measurement chain; Wigner (1961) made consciousness explicit. But Wigner [later retreated](/concepts/von-neumann-wigner-interpretation/), pressed by Zeh's (1970) argument that macroscopic systems are never isolated and by the charge of solipsism, and proposed that state reduction is a physical process, independent of any observer's consciousness.
 
-Decoherence explains why quantum interference becomes unobservable at macroscopic scales. But as Zurek (2003) emphasises, it selects the *basis* (position vs. momentum) but not the *outcome*—the system remains in a mixed state, and something must still convert "and" (superposition) to "or" (definite result).
+[Decoherence](/concepts/decoherence/) explains why quantum interference becomes unobservable at macroscopic scales. But as Zurek (2003) emphasises, it selects the *basis* (position vs. momentum) but not the *outcome*—the system remains in a mixed state, and something must still convert "and" (superposition) to "or" (definite result).
 
 The Map's position differs from universal consciousness-collapse: physical mechanisms handle the vast majority of "collapse" throughout the universe—including the billions of years before consciousness existed (see [prebiotic-collapse](/concepts/prebiotic-collapse/)). Consciousness determines *which outcome actualises for this subject* at the neural interface, and the unselected alternatives are nonactual full stop, not actual elsewhere. The Born rule describes probabilities at this final selection—not for "the universe" but for *this experiencing subject*.
 

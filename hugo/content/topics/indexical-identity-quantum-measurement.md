@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-23
-ai_modified: 2026-12-30 07:56:17+00:00
+ai_modified: 2026-12-31 07:52:09+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -14,14 +14,14 @@ concepts:
 - '[[quantum-probability-consciousness]]'
 - '[[indexical-knowledge-and-identity]]'
 created: 2026-01-23
-date: &id001 2026-12-30
+date: &id001 2026-12-31
 description: Why does *this* consciousness experience *this* outcome? The indexical
   gap connects quantum measurement directly to the hard problem of consciousness.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-30 07:56:17+00:00
-lastmod: 2026-12-30 07:56:17+00:00
+lastmod: 2026-12-31 07:52:09+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -83,7 +83,7 @@ Von Neumann (1932) allowed that collapse could occur anywhere along the measurem
 
 **The indexical gap**: Even if consciousness causes collapse, this doesn't explain why *this* consciousness exists. Suppose consciousness triggers collapse from superposition to definite outcome. Why is there a consciousness here to trigger anything? What determines which consciousness triggers which collapse?
 
-Wigner himself abandoned consciousness-collapse by the 1970s-80s, citing its solipsistic implications. He was convinced by Zeh's work (1970) on decoherence that environmental interaction, not consciousness, explains apparent collapse. But the deeper problem remains regardless: consciousness-collapse theories explain how collapse happens (conscious observation) without addressing why any particular conscious subject exists to observe.
+Wigner himself abandoned consciousness-collapse by the 1970s-80s, citing its solipsistic implications. He backed the publication of Zeh's (1970) argument that macroscopic systems are never isolated, and later proposed that state reduction is a physical process, independent of any observer's consciousness. But the deeper problem remains regardless: consciousness-collapse theories explain how collapse happens (conscious observation) without addressing why any particular conscious subject exists to observe.
 
 Furthermore, as the Stanford Encyclopedia's "Quantum Approaches to Consciousness" entry notes, "introducing mental states as the essential missing link is highly speculative from a contemporary perspective." The theory also answers at most one of two questions: why collapse occurs (mechanism), and not why *this* subject experiences *this* collapsed state (indexical identity).
 
@@ -151,11 +151,11 @@ The [tenets](/tenets/) commit this site to positions that bear directly on the i
 
 These tenets suggest an account where consciousness doesn't cause collapse universally (avoiding Wigner's solipsism trap) but does, at its own neural interface, bias which outcome becomes actual—and thereby which outcome *this subject* experiences. The proposal:
 
-**Consciousness as outcome-selector, with the indexical fact riding on it**: Physical mechanisms (decoherence, spontaneous localization, or unknown processes) fix which outcomes are possible and supply baseline collapse wherever no mind is involved. At its own neural interface, consciousness biases which of the physically possible, already-decohered outcomes becomes actual—and that outcome is actual for everyone, not merely for this subject. The Born rule describes the unconditioned probabilities at the interface where consciousness meets quantum indeterminacy; what the indexical reading adds is that the one outcome selected is the outcome *this experiencing subject* lives through, not a second, subject-indexed probability measure.
+**Consciousness as outcome-selector, with the indexical fact riding on it**: Decoherence fixes which outcomes are possible, and a physical collapse process (spontaneous localization, or one not yet known) supplies baseline collapse wherever no mind is involved. At its own neural interface, consciousness biases which of the physically possible, already-decohered outcomes becomes actual—and that outcome is actual for everyone, not merely for this subject. The Born rule describes the unconditioned probabilities at the interface where consciousness meets quantum indeterminacy; what the indexical reading adds is that the one outcome selected is the outcome *this experiencing subject* lives through, not a second, subject-indexed probability measure.
 
 This differs from consciousness-collapse by not claiming consciousness triggers collapse in any global sense. Collapse happens physically. What consciousness contributes is a bias on which outcome becomes actual at its own interface—a selection that is thereby also indexical, making it the case that *this* subject experiences *this* outcome. Haecceity—the primitive thisness of individual consciousness—is irreducible. The account takes it as given. It does not say why this subject, rather than another, is here to select, so it owes the same explanation the sections above ask of its rivals, a debt [the One-World Wager](/apex/one-world-wager/) records.
 
-**Connecting to conservation laws**: If consciousness selects which already-possible outcome actualizes (rather than injecting energy), no energy conservation violation occurs. Consciousness doesn't add energy; it biases which of the energetically-equivalent possibilities becomes actual, and so which is experienced. This addresses the objection that mental causation violates physical conservation laws—a topic for separate treatment in [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction).
+**Connecting to conservation laws**: If consciousness selects which already-possible outcome actualizes (rather than injecting energy), it need add no energy imbalance beyond collapse's own, which is not always zero. The Map claims this and has not demonstrated it. It is the Map's reply to the objection that mental causation violates physical conservation laws—a topic for separate treatment in [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction).
 
 **Empirical status**: This proposal is currently metaphysical rather than empirically testable. Standard quantum mechanics, the indexical reading, and purely objective interpretations all predict identical experimental outcomes under any unconditioned test. The indexical reading's value lies in its explanatory coherence—it makes explicit what other interpretations leave obscure—not in novel predictions. Whether future developments might distinguish these interpretations empirically [remains an open question](/topics/kants-paralogisms-and-the-maps-subject/#what-escapes).
 
@@ -171,7 +171,7 @@ This topic intersects all five tenets:
 
 **No Many Worlds**: The indexical question is treated as real rather than dissolved by branch-counting. That one outcome actualizes for this subject, with the alternatives *globally* nonactual rather than merely absent from this branch, is a [posit the Map adopts](/tenets/background-commitments/); the Everettian who grants only branch-local actualisation disagrees at the framework boundary rather than over a shared premise.
 
-**Occam's Razor Has Limits**: QBism and relational QM seem simpler by avoiding consciousness's causal role. But this apparent simplicity leaves the indexical gap untreated. A theory that cannot explain why *I* experience anything is incomplete regardless of its parsimony.
+**Occam's Razor Has Limits**: QBism and relational QM seem simpler by avoiding consciousness's causal role. The tenet denies that this decides for them, and it equally gives the Map no credit for a richer picture. The indexical gap stays open on every side: the Map names *this* subject without explaining why it is this one.
 
 ## Further Reading
 

@@ -2,9 +2,9 @@
 title: "Quantum Probability and Consciousness"
 description: "Born probabilities describe the consciousness-quantum interface: not purely subjective beliefs, not observer-independent facts, but the structure where mind meets indeterminacy."
 created: 2026-01-23
-modified: 2026-12-30
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-30T17:13:09+00:00
+ai_modified: 2026-12-31T07:52:09+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -135,9 +135,9 @@ This connects to [[haecceity]]—the quality of being *this* particular consciou
 
 ## Consciousness-Collapse Without Solipsism
 
-Von Neumann (1932) allowed that collapse could occur anywhere along the measurement chain; Wigner (1961) made consciousness explicit. But Wigner abandoned the idea after Zeh's [[decoherence]] work showed that environmental interaction suppresses interference without invoking consciousness.
+Von Neumann (1932) allowed that collapse could occur anywhere along the measurement chain; Wigner (1961) made consciousness explicit. But Wigner [[von-neumann-wigner-interpretation|later retreated]], pressed by Zeh's (1970) argument that macroscopic systems are never isolated and by the charge of solipsism, and proposed that state reduction is a physical process, independent of any observer's consciousness.
 
-Decoherence explains why quantum interference becomes unobservable at macroscopic scales. But as Zurek (2003) emphasises, it selects the *basis* (position vs. momentum) but not the *outcome*—the system remains in a mixed state, and something must still convert "and" (superposition) to "or" (definite result).
+[[decoherence|Decoherence]] explains why quantum interference becomes unobservable at macroscopic scales. But as Zurek (2003) emphasises, it selects the *basis* (position vs. momentum) but not the *outcome*—the system remains in a mixed state, and something must still convert "and" (superposition) to "or" (definite result).
 
 The Map's position differs from universal consciousness-collapse: physical mechanisms handle the vast majority of "collapse" throughout the universe—including the billions of years before consciousness existed (see [[prebiotic-collapse]]). Consciousness determines *which outcome actualises for this subject* at the neural interface, and the unselected alternatives are nonactual full stop, not actual elsewhere. The Born rule describes probabilities at this final selection—not for "the universe" but for *this experiencing subject*.
 

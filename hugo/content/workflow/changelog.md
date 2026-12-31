@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 07:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [quantum-probability-consciousness](/concepts/quantum-probability-consciousness/), [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/)
+- Wigner on collapse corrected on two pages (he proposed physical state reduction, not decoherence as the explanation); on the indexical page decoherence no longer supplies collapse, the energy claim is marked undemonstrated, and the Occam bullet binds both sides. Sources as in reviews/pessimistic-2026-12-29b-quantum-measurement-pages.md
+
 ## 2026-12-31 07:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (3): [consciousness-and-integrated-information](/topics/consciousness-and-integrated-information/), [interface-threshold](/concepts/interface-threshold/), [phenomenal-value-realism](/topics/phenomenal-value-realism/)
