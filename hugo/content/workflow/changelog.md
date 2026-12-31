@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 09:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [self-stultification](/concepts/self-stultification/)
+- Self-stultification concept page aligned with the rewritten master-argument page: a cost and no refutation, further premises named for each target, the doubly self-stultifying claim withdrawn, the Yetter-Chappell answer on speech stated, the test for the Map itself added
+
 ## 2026-12-31 09:36 UTC - harvest-research-subjects
 - **Status**: Success
 - Five reviews scanned (three outer reviews, their synthesis, the meaning-in-life wing); three P3 research tasks added, all as folds: cosmic significance (Kahane), the afterlife conjecture (Scheffler), the psychology of meaning in life. The outer reviews named fixes only
