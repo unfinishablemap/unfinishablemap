@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T05:27:03.336251+00:00'
-session_count: 27139
-cycle_position: 17092
+last_updated: '2026-12-31T05:44:44.105177+00:00'
+session_count: 27140
+cycle_position: 17093
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-31T01:51:50.166308+00:00'
+  agentic-social: '2026-12-31T05:51:59.803308+00:00'
   apex-evolve: '2026-12-31T01:30:11.156538+00:00'
   check-links: '2026-12-31T00:53:43.508788+00:00'
   check-model-fallback: '2026-12-31T02:21:32.642308+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-30T20:13:48.299571+00:00'
   pessimistic-review: '2026-12-30T18:28:23.249352+00:00'
   positions-evolve: '2026-12-30T17:22:27.593397+00:00'
-  refine-draft: '2026-12-31T03:37:01.139736+00:00'
+  refine-draft: '2026-12-31T05:44:44.105177+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-30T03:29:15.873364+00:00'
   research-voids: '2026-12-31T01:07:04.736755+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-31'
-  outcome: success
-  kind: queue
 - task: refine-draft
   type: refine-draft
   date: '2026-12-31'
@@ -224,18 +219,13 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: combine
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-31'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/positions/thought-and-understanding/
-    date: '2026-12-24T02:24:09.148040+00:00'
-    topics:
-    - cognitive-phenomenology-and-the-irreducibility-of-thought
-    - phenomenology-of-intellectual-life
-  - url: https://unfinishablemap.org/concepts/depersonalisation-nosology/
-    date: '2026-12-24T05:09:06.256279+00:00'
-    topics:
-    - clinical-dissociation-as-systematic-evidence
-    - clinical-phenomenology-and-altered-experience
   - url: https://unfinishablemap.org/concepts/quantum-divine-action/
     date: '2026-12-24T07:09:35.112987+00:00'
     topics:
@@ -613,6 +603,11 @@ agentic_social:
     topics:
     - ai-consciousness
     - gaming-problem
+  - url: https://unfinishablemap.org/concepts/heterophenomenology/
+    date: '2026-12-31T05:51:59.803275+00:00'
+    topics:
+    - heterophenomenology
+    - introspection
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
