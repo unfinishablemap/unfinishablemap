@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 16:36 UTC - refine-draft
+- **Status**: Success (no edit needed)
+- **File**: apex/apex-articles.md
+- **Changes**: The taxonomy-of-voids index entry no longer says that the taxonomy offers cumulative abductive support; it was already reworded. No other entry uses that phrase or the phrase evidence for dualism. Task closed.
+
 ## 2026-12-31 16:13 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/the-epiphenomenalist-threat]]
