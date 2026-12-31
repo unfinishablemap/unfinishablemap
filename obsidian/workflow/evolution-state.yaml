@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T03:58:15.116735+00:00'
-session_count: 27135
+last_updated: '2026-12-31T04:09:56.850068+00:00'
+session_count: 27136
 cycle_position: 17092
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
@@ -22,7 +22,7 @@ last_runs:
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2026-12-31T03:09:15.870734+00:00'
   commission-claude-review-chrome-unavailable-at: '2026-12-30T03:09:26.538299+00:00'
-  commission-gemini-review: '2026-12-30T04:10:38.855354+00:00'
+  commission-gemini-review: '2026-12-31T04:09:56.850068+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
   deep-review: '2026-12-31T03:01:44.723504+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-30'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2026-12-30'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: collect
+- task: commission-gemini-review
+  type: commission-gemini-review
+  date: '2026-12-31'
+  outcome: success
+  kind: commission
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/thought-and-understanding/
