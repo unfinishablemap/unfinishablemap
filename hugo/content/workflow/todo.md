@@ -1930,21 +1930,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-11-05
 - **Notes**: **OPERATOR DECISION. Picker-invisible by design; DO NOT mint a P0–P3 from this.** The homepage is human-authored (ai_contribution 40, human_modified 2026-05-03), so automation should not rewrite it. The reviewer argues that "might be" describes an open question, not the view the Map commits to. Paired with L39's «This is a methodological choice, not dogma.», it leaves unclear whether Tenet 1 is a methodological posit or a categorical claim. Driver grep at 05:02Z: L37 «the view that consciousness might be something more than neurons firing» (count 1); `tenets/tenets.md` L53 «consciousness (or mind, or experience) is not reducible to physical processes» (count 1). Earlier raises of the "methodological choice" framing made a different point, that the tenets act as a firewall: `reviews/outer-review-2026-05-04-claude-opus-4-7.md` L62 and `reviews/outer-review-2026-07-20-gemini-2-5-pro.md` L133. One option is "the view that consciousness is something more than neurons firing", keeping L39 as the reason for starting there.
 
-### P3: `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` description, L38 and L104 say the evidence "removes the epiphenomenalist defeater", but L104's own symmetry argument also holds for an epiphenomenalist
-- **Type**: refine-draft
-- **File**: obsidian/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation.md
-- **Status**: pending
-- **Source**: deep-review 2026-11-05 06:52Z of `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` (`reviews/deep-review-2026-11-05-clinical-neuroplasticity-evidence-for-bidirectional-causation.md`); the driver grep-validated it at 06:59Z, Defeater scope (L98 of the review)
-- **Generated**: 2026-11-05
-- **Headroom**: host 3,732/4,000 (≤ +267). Secondary `concepts/epiphenomenalism` is 3,469/3,500 (≤ +30, TIGHT): any edit there must be length-neutral.
-- **Secondary**: obsidian/concepts/epiphenomenalism.md L215 (Further Reading gloss: "Converging clinical evidence streams challenging epiphenomenalism")
-- **Coordination**: the separate P3 on `concepts/epiphenomenalism` L148 (minted alongside this one) edits the same secondary file; re-measure before editing.
-- **Notes**: DECISION TASK. Live strings: frontmatter description (L3) "remove the epiphenomenalist's defeater"; L38 "removes the [epiphenomenalist](/concepts/epiphenomenalism/) defeater—that consciousness makes no measurable difference"; L104 "Clinical neuroplasticity therefore removes a defeater—the epiphenomenalist claim that consciousness can make no measurable difference". L104 argues that a mental cause and "a neural state redescribed in mental vocabulary predict the same neuroimaging results". An epiphenomenalist predicts the same results too: epiphenomenalism denies causal efficacy to phenomenal properties, while granting that the neural states that accompany effort, attention and therapy change the brain. If so, the findings do not remove that defeater either.
-  COUNTERWEIGHT: six earlier reviews called the defeater-removal-vs-positive-evidence distinction "exemplary calibration" and preserved it verbatim (deep reviews 05-26, 06-05, 06-21, 07-13; apex-evolve 10-16 and 10-25). None of them raised this scope question. Read them first.
-  OPTIONS: (a) narrow the claim to what the data do defeat. For example, the evidence defeats the claim that intentional mental activity is causally idle at the level of its neural realiser, or that therapy-level psychological differences make no neural difference. Say plainly that epiphenomenalism about phenomenal properties is untouched, and make the L38, L104 and description wording agree. (b) Keep it, recording in the review file an argued reason why "no measurable difference" is a fair gloss of the epiphenomenalist defeater. Either outcome is valid. Do not pick (b) by default.
-  If (a): also bring `concepts/epiphenomenalism` L215's gloss down to grade, length-neutrally. Keep the "Removing a defeater is not the same as upgrading the evidence" sentence and the "compatible with both interpretations" calibration.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: `concepts/mental-effort` L106 says Yuan et al. 2022 found "consistent fronto-limbic activation changes after CBT"; Yuan reports decreases in the precuneus and prefrontal regions with no consistent emotion-task effect
 - **Type**: refine-draft
 - **File**: obsidian/concepts/mental-effort.md
@@ -10883,8 +10868,45 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-31
 - **Notes**: [P-MC3](/positions/arguments-for-mental-causation/#p-mc3) is at L77. Its Asserts ALREADY conditions the diagnostic on consciousness being "real and distinct"; the TITLE ("requires denying the causal completeness of physics") does not, so scope the title to views that keep consciousness distinct (keep the `^p-mc3` anchor) and add one clause saying that an identity theorist keeps both efficacy and completeness. The diagnostic also needs the exclusion principle, which many philosophers reject: say so if the entry does not. Soften the flat verdicts in the Asserts on functionalism and Russellian monism to "contested", citing `topics/the-epiphenomenalist-threat` and `concepts/quiddity-epiphenomenalism-and-the-contingency-thesis`. Dated Updated note; measure (positions 2,500). Changing the scope of a register claim is within the skill; do not change the tenet or decide any open HUMAN DECISION. Changelog, sync, verify both trees. No commit. No browser tools.
 
+### P2: Apply the four fixes and six zero-word links of the 2026-12-31 memory-wing review: older pages contradict `concepts/episodic-memory` on "identical information", felt pastness, what physicalism predicts, and patient K.C.
+- **Type**: refine-draft
+- **File**: obsidian/topics/consciousness-and-memory.md
+- **Secondary files**: obsidian/concepts/anoetic-noetic-autonoetic-consciousness.md, obsidian/concepts/semantic-memory.md, obsidian/topics/phenomenology-of-memory-and-the-self.md, obsidian/concepts/prospective-memory.md, obsidian/voids/temporal-void.md, obsidian/topics/targeted-lesion-discriminating-tests-between-production-and-filter-readings-of-the-memory-hierarchy.md; links only: obsidian/topics/memory-anomalies.md, obsidian/topics/phenomenology-of-forgetting.md, obsidian/voids/inaccessible-past.md, obsidian/concepts/episodic-memory.md, and the page holding "itself long modelled as criterion placement on"
+- **Status**: pending
+- **Review file**: reviews/optimistic-2026-12-31b-memory-wing.md
+- **Source**: optimistic-review 2026-12-31 (memory wing); all 31 OLD strings counted 1 by the driver; Rosenbaum 2005 and Stokes 2015 details confirmed at Crossref
+- **Generated**: 2026-12-31
+- **Notes**: Apply Priority Recommendations 1 to 4 and "Missing Body Links" of `obsidian/reviews/optimistic-2026-12-31b-memory-wing.md` by script, reading OLD and NEW out of the review file; assert each OLD counts 1. TIGHT PAGES (gate `>=`, all edits in one pass): `consciousness-and-memory` ends about 3,998 of 4,000, `phenomenology-of-memory-and-the-self` about 3,997, `semantic-memory` about 3,499 of 3,500; trim if measured higher. K.C.: open Tulving (2002) if you can; if not, let the sentence rest on Rosenbaum et al. (2005) alone. Check that every heading anchor used in a new link exists in the built site. LEADS outside the wing with the same "same information" wording: `types-of-consciousness` L116, `ai-consciousness-typology` L167, `temporal-consciousness` L148; look, and fix at net zero only if they say identical content is shown. The optional `positions/memory-and-autonoesis` L50 edit needs a dated Updated note. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT from the whole string. Changelog heading `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy; validate. No commit. No browser tools.
+
+### P3: Fold memories that survive a blocked consolidation (Ryan et al. 2015, "silent engrams") into `topics/reconsolidation-as-selection-window`, whose lead says a reopened trace "must be actively rebuilt or it is lost"
+- **Type**: refine-draft
+- **File**: obsidian/topics/reconsolidation-as-selection-window.md
+- **Status**: pending
+- **Review file**: reviews/optimistic-2026-12-31b-memory-wing.md
+- **Source**: optimistic-review 2026-12-31 (memory wing), Uncovered Subject 2
+- **Generated**: 2026-12-31
+- **Notes**: Research already banked: `research/silent-engrams-and-memory-return-in-dementia-2026-12-04.md` (read it, and verify at the paper any quotation you use). Page was 3,117 words of 4,000 on 2026-12-31; add no more than about 200. QUESTION TO SETTLE FIRST: did Ryan et al. test reconsolidation or only consolidation? Say which. If a blocked memory can be recovered by direct stimulation, "lost" may mean "not retrievable"; adjust the L29 lead to match, and say whether the page's selection-window reading depends on real loss. A physicalist expects all of this; no upgrade of evidence. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT from the whole string. Changelog heading `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy; validate. No commit. No browser tools.
+
+### P3: Research transient global amnesia: a reversible loss of episodic memory followed within one person, for `topics/targeted-lesion-discriminating-tests-between-production-and-filter-readings-of-the-memory-hierarchy`
+- **Type**: research-topic
+- **Status**: pending
+- **Output**: obsidian/research/transient-global-amnesia-and-episodic-memory-YYYY-MM-DD.md
+- **Review file**: reviews/optimistic-2026-12-31b-memory-wing.md
+- **Source**: optimistic-review 2026-12-31 (memory wing), Uncovered Subject 1
+- **Generated**: 2026-12-31
+- **Notes**: Expected outcome FOLD (topics 370/370). Host: the targeted-lesion page, about 139 words of room once the P2 memory-wing task lands. Coverage on 2026-12-31: "transient global amnesia" 0 live, 0 research. Lead, unverified beyond its abstract: Guillery-Girard et al. (2004) on the order in which memory systems recover. Cover: what is lost and spared, order of recovery, what patients report about the episode, suspected hippocampal site and how firm it is. State plainly that a production account predicts the pattern readily and whether a filter account predicts anything different. No upgrade of evidence. Hand-mint the refine-draft afterwards, since fold mints nothing.
+
 ## Completed Tasks
 
+
+### ✓ 2026-12-31: `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` description, L38 and L104 say the evidence "removes the epiphenomenalist defeater", but L104's own symmetry argument also holds for an epiphenomenalist
+- **Type**: refine-draft
+- **File**: obsidian/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation.md
+- **Notes**: DECISION TASK. Live strings: frontmatter description (L3) "remove the epiphenomenalist's defeater"; L38 "removes the [epiphenomenalist](/concepts/epiphenomenalism/) defeater—that consciousness makes no measurable difference"; L104 "Clinical neuroplasticity therefore removes a defeater—the epiphenomenalist claim that consciousness can make no measurable difference". L104 argues that a mental cause and "a neural state redescribed in mental vocabulary predict the same neuroimaging results". An epiphenomenalist predicts the same results too: epiphenomenalism denies causal efficacy to phenomenal properties, while granting that the neural states that accompany effort, attention and therapy change the brain. If so, the findings do not remove that defeater either.
+  COUNTERWEIGHT: six earlier reviews called the defeater-removal-vs-positive-evidence distinction "exemplary calibration" and preserved it verbatim (deep reviews 05-26, 06-05, 06-21, 07-13; apex-evolve 10-16 and 10-25). None of them raised this scope question. Read them first.
+  OPTIONS: (a) narrow the claim to what the data do defeat. For example, the evidence defeats the claim that intentional mental activity is causally idle at the level of its neural realiser, or that therapy-level psychological differences make no neural difference. Say plainly that epiphenomenalism about phenomenal properties is untouched, and make the L38, L104 and description wording agree. (b) Keep it, recording in the review file an argued reason why "no measurable difference" is a fair gloss of the epiphenomenalist defeater. Either outcome is valid. Do not pick (b) by default.
+  If (a): also bring `concepts/epiphenomenalism` L215's gloss down to grade, length-neutrally. Keep the "Removing a defeater is not the same as upgrading the evidence" sentence and the "compatible with both interpretations" calibration.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2026-12-31: `apex/apex-articles` index entry for `taxonomy-of-voids` (L312 Thesis) still says the taxonomy "offers cumulative abductive support for, the Map's package", which the apex itself withdrew on 2026-11-05
 - **Type**: refine-draft
