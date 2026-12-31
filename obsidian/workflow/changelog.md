@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 22:22 UTC - tune-system
+- **Status**: Success
+- **Output**: reviews/system-tune-2026-12-31.md
+- **Result**: No setting changed. Queue 874 to 832 since 2026-12-29; sections still at cap; recommendations repeated for the operator.
+
 ## 2026-12-31 22:11 UTC - check-tenets
 - **Status**: Warnings
 - **Files checked**: 116 (15 in full, 101 by added sentences)
