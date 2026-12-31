@@ -39,18 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P2: Adopt mental-causation-and-downward-causation calibration in self-stultification-as-master-argument
-- **Type**: refine-draft
-- **Status**: pending
-- **File**: obsidian/topics/self-stultification-as-master-argument.md
-- **Notes**: From topic-concept anchoring audit 2026-12-31. The topic article over-claims relative to its anchor concept [mental-causation-and-downward-causation](/concepts/mental-causation-and-downward-causation/); failed checks: strong_assertions, underdetermination_markers.
-  - topic uses 3 strong-assertion verbs (0.92/kw) where anchor uses none; absolute allowance is 0.5/kw
-  - anchor declares underdetermination (2× explicit) but topic has no underdetermination markers
-  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
-- **Source**: topic-concept-anchoring-audit
-- **Generated**: 2026-12-31
-
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -10952,6 +10940,14 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-31: Adopt mental-causation-and-downward-causation calibration in self-stultification-as-master-argument
+- **Type**: refine-draft
+- **File**: obsidian/topics/self-stultification-as-master-argument.md
+- **Notes**: From topic-concept anchoring audit 2026-12-31. The topic article over-claims relative to its anchor concept [mental-causation-and-downward-causation](/concepts/mental-causation-and-downward-causation/); failed checks: strong_assertions, underdetermination_markers.
+  - topic uses 3 strong-assertion verbs (0.92/kw) where anchor uses none; absolute allowance is 0.5/kw
+  - anchor declares underdetermination (2× explicit) but topic has no underdetermination markers
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
 
 ### ✓ 2026-12-31: `topics/language-recursion-and-consciousness` L102 calls Strawson's understanding-experience case "a fluent bilingual"; Strawson's example is two monoglots (Jack and Jacques)
 - **Type**: refine-draft
