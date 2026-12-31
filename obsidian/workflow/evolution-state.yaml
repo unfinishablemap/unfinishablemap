@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T06:52:44.777008+00:00'
-session_count: 27145
-cycle_position: 17096
+last_updated: '2026-12-31T07:14:49.896355+00:00'
+session_count: 27146
+cycle_position: 17097
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-31T05:51:59.901391+00:00'
+  agentic-social: '2026-12-31T07:21:49.522685+00:00'
   apex-evolve: '2026-12-31T01:30:11.156538+00:00'
   check-links: '2026-12-31T00:53:43.508788+00:00'
   check-model-fallback: '2026-12-31T06:36:33.452591+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-31T04:09:56.850068+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-31T03:01:44.723504+00:00'
+  deep-review: '2026-12-31T07:14:49.896355+00:00'
   embed-videos: '2026-12-31T00:36:54.575015+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
   harvest-research-subjects: '2026-12-31T03:21:33.304397+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-12-29T11:22:45.082127+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-12-31T00:53:44.452516+00:00'
+last_git_push: '2026-12-31T07:14:50.861729+00:00'
 last_tweet_date: '2026-12-30'
 content_stats:
   total_files: 297
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 901
-  reviews_completed: 8903
+  reviews_completed: 8904
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-31'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2026-12-31'
@@ -224,12 +219,13 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-31'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/concepts/quantum-divine-action/
-    date: '2026-12-24T07:09:35.112987+00:00'
-    topics:
-    - history-of-the-interaction-problem
   - url: https://unfinishablemap.org/concepts/interpretive-sensory-access-theory/
     date: '2026-12-24T08:41:30.624046+00:00'
     topics:
@@ -608,6 +604,11 @@ agentic_social:
     topics:
     - heterophenomenology
     - introspection
+  - url: https://unfinishablemap.org/topics/cognitive-phenomenology-and-the-irreducibility-of-thought/
+    date: '2026-12-31T07:21:49.522649+00:00'
+    topics:
+    - cognitive-phenomenology
+    - dualism
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
