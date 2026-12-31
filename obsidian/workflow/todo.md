@@ -1941,18 +1941,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
   DRIVER ADDENDUM (2026-11-05 12:44Z, after commit f8e8f45a): the research note half-reads Elga. Its L47 and L89 say Elga dissolves instability "without" the indifference principle. The 12:41Z refine checked the Elga 2025 *PPR* full text (Wayback PDF of doi 10.1111/phpr.70014, §5 "let us consider what happens either way") and found the no-instability result holds on BOTH branches. If this article is ever written, credit the claim that refusing indifference dissolves instability to Dogramaci and Schoenfield (2025), not to Elga. Take the Elga wording from `voids/observer-selection-void` L67, which now quotes the published paper.
 
-### P3: `concepts/selection-only-channel` L123 calls the channel the "*smallest* deviation" acting "only through the act of selection itself", unconditionally; the indexing-law page's new semantic-ratification dilemma (2026-11-05) shows that holds only if the subject does not supply the matching relation
-- **Type**: refine-draft
-- **File**: obsidian/concepts/selection-only-channel.md
-- **Status**: pending
-- **Source**: refine-draft 2026-11-05 09:25Z of `concepts/psychophysical-indexing-law` (commit 5c30d201, from `reviews/outer-review-2026-11-05-chatgpt-5-6-sol-pro.md` §3.2 / items 9–10), proposed follow-up; the driver grep-validated it at 09:29Z
-- **Generated**: 2026-11-05
-- **Headroom**: `concepts/selection-only-channel` 3,133/3,500 (≤ +40 here). Secondary `concepts/selection-criterion-problem` 2,661/3,500 (≤ +10).
-- **Secondary**: obsidian/concepts/selection-criterion-problem.md L99 (optional)
-- **Coordination**: do NOT edit `apex/interface-specification-programme` L146 ("Minimality cannot rest on bit-rate alone while the mapping that assigns willed meanings to physical options is unspecified", count 1), although review item 9 asks for the dilemma there too. That apex is 5,106/5,000, over its hard limit.
-- **Notes**: Live at 09:29Z, each `grep -c -F` = 1: L123 "It commits to the *smallest* deviation from physical dynamics" and "The interface acts only through the act of selection itself." The new `psychophysical-indexing-law` paragraph after its L97 sets out three horns for the matching relation *M(C, aᵢ)*. If the subject supplies *M*, "the interface carries a structured content-to-physical mapping, richer than one that 'acts only through the act of selection itself' ([[selection-only-channel]])". FIX: add one conditional clause at L123. Bare selection is the smallest deviation only if the brain computes the matching, or if it is a primitive law; if the subject supplies it, the channel carries more. Link back to [[psychophysical-indexing-law]], and do not restate the dilemma. Keep "the candidate set, the Born-rule distribution, and the energetic balance are all left untouched", which holds on every horn. OPTIONAL secondary: `selection-criterion-problem` L99 calls Tenet 5 "the methodological permission to keep the primitive on the books" (count 1). That is accurate. Add a short "not a waiver of its cost" qualifier only if a careful reading shows L99 implies a waiver; otherwise leave it and say why.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: `apex/authority-of-form` L90 says Lawvere's fixed-point theorem "places Gödelian incompleteness, Tarski's undefinability of truth, and quantum epistemic horizons under one mechanism", unhedged; Szangolies proposes the quantum member only as a possible origin
 - **Type**: refine-draft
 - **File**: obsidian/apex/authority-of-form.md
@@ -10823,6 +10811,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-31: `concepts/selection-only-channel` L123 calls the channel the "*smallest* deviation" acting "only through the act of selection itself", unconditionally; the indexing-law page's new semantic-ratification dilemma (2026-11-05) shows that holds only if the subject does not supply the matching relation
+- **Type**: refine-draft
+- **File**: obsidian/concepts/selection-only-channel.md
+- **Notes**: Live at 09:29Z, each `grep -c -F` = 1: L123 "It commits to the *smallest* deviation from physical dynamics" and "The interface acts only through the act of selection itself." The new `psychophysical-indexing-law` paragraph after its L97 sets out three horns for the matching relation *M(C, aᵢ)*. If the subject supplies *M*, "the interface carries a structured content-to-physical mapping, richer than one that 'acts only through the act of selection itself' ([[selection-only-channel]])". FIX: add one conditional clause at L123. Bare selection is the smallest deviation only if the brain computes the matching, or if it is a primitive law; if the subject supplies it, the channel carries more. Link back to [[psychophysical-indexing-law]], and do not restate the dilemma. Keep "the candidate set, the Born-rule distribution, and the energetic balance are all left untouched", which holds on every horn. OPTIONAL secondary: `selection-criterion-problem` L99 calls Tenet 5 "the methodological permission to keep the primitive on the books" (count 1). That is accurate. Add a short "not a waiver of its cost" qualifier only if a careful reading shows L99 implies a waiver; otherwise leave it and say why.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2026-12-31: `apex/process-and-consciousness` still reads Tenet 3 off process thought (L115 "strongly supports … generalizes it", L123 "what bidirectional interaction looks like from the inside") and frames process thought as illuminating "all five" tenets (L49, L169, description, apex_thesis, index entry)
 - **Type**: refine-draft

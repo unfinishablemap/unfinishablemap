@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 21:06 UTC - refine-draft
+- **Status**: Success
+- **File**: concepts/selection-only-channel.md (3234 to 3281 words)
+- **Changes**: Made the "acts only through selection" claim conditional on who supplies the content-to-candidate match, linking psychophysical-indexing-law. concepts/selection-criterion-problem L99 left alone: the next paragraph calls the primitive an unpaid debt, so no waiver is implied.
+
 ## 2026-12-31 20:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: apex/process-and-consciousness (4301 to 4339), apex/apex-articles (14364 to 14372)

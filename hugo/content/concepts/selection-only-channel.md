@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-11
-ai_modified: 2026-11-13 08:21:00+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 21:06:45+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -14,14 +14,14 @@ concepts:
 - '[[consciousness-bandwidth-architecture]]'
 - '[[stapp-quantum-mind]]'
 created: 2026-05-11
-date: &id001 2026-05-11
+date: &id001 2026-12-31
 description: 'Information-channel framing of selection-only mind-influence: per-event
   capacity, Born-rule preservation, and content-confinement, in human–AI dialogue.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-11 06:11:41+00:00
-lastmod: 2026-11-13 08:21:00+00:00
+lastmod: 2026-12-31 21:06:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -123,7 +123,7 @@ The asymmetry is intrinsic: the forward and reverse channels have different capa
 
 ## Relation to Site Perspective
 
-The selection-only channel is the cleanest formal expression of the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet. It commits to the *smallest* deviation from physical dynamics — one whose channel-theoretic signature is that the candidate set, the Born-rule distribution, and the energetic balance are all left untouched. The interface acts only through the act of selection itself.
+The selection-only channel is the cleanest formal expression of the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet. It commits to the *smallest* deviation from physical dynamics — one whose channel-theoretic signature is that the candidate set, the Born-rule distribution, and the energetic balance are all left untouched. The interface acts only through the act of selection itself. That describes all it carries only if the brain, or a primitive law, supplies the [match between a conscious content and the candidate that expresses it](/concepts/psychophysical-indexing-law/). If the subject supplies the match, the channel carries more, though the physics is still left untouched in those three respects.
 
 [Tenet 3 (Bidirectional Interaction)](/tenets/#bidirectional-interaction) is preserved as channel direction: information flows from mind to physical (the realised candidate) and from physical to mind (the candidate set the mind can choose from). The forward and reverse directions are both genuine information channels; they are bounded differently. The content-confinement constraint expresses the reverse direction's bound; the per-event capacity and Born-preservation constraints express the forward direction's bound. Placing a *divine* rather than a creaturely selector at this same channel yields [quantum-divine-action](/concepts/quantum-divine-action/), the Map's closest live rival: it accepts every constraint above and differs only on who does the selecting.
 
