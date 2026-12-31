@@ -5,6 +5,16 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 18:14 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/trilemma-of-selection]]
+- **Word count**: 3601 → 3143 (-458)
+- **Changes**: Body rewritten. The page now says what the trilemma assumes (four premises, each with its opponents), what it shows (a conditional) and what it leaves open. New subsections turn the luck argument on the Map's own third horn and say that selection would look random from outside on the default reading. Compatibilist, event-causal, non-causal and naturalist agent-causal views are stated at strength. Post-decoherence selection precedes the Zeno model. Occam paragraph made symmetric. Provenance clause removed from the description.
+- **Opponents (editor's record)**: compatibilism and many worlds, framework boundary; event-causal, own-terms reply that also presses the Map; non-causal, Ginet's own concession; naturalist agent causation, conceded as not excluded by the trilemma.
+- **Critical issues addressed**: 9
+- **Medium issues addressed**: 5
+- **Output**: [[reviews/deep-review-2026-12-31-trilemma-of-selection]]
+
 ## 2026-12-31 17:51 UTC - refine-draft
 - **Status**: Success
 - **File**: concepts/mental-effort.md (3392 to 3411 words)
