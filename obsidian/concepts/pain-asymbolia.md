@@ -2,9 +2,9 @@
 title: "Pain Asymbolia"
 description: "Pain asymbolia dissociates nociceptive sensation from affective suffering, straining accounts that make unpleasantness intrinsic to nociceptive processing."
 created: 2026-02-15
-modified: 2026-11-11
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-10T13:10:51+00:00
+ai_modified: 2026-12-31T20:36:53+00:00
 draft: false
 topics:
   - "[[pain-consciousness-and-causal-power]]"
@@ -26,7 +26,7 @@ related_articles:
   - "[[cross-modal-capability-division]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-15
 last_curated:
 last_deep_review: 2026-10-08T01:40:28+00:00
@@ -110,7 +110,9 @@ Asymbolia gains additional significance when paired with complementary condition
 
 **Hypnotic analgesia** indicates that top-down conscious processes can preferentially suppress pain's affective dimension while preserving sensory detection. Rainville et al. (1997) used PET to show that hypnotic suggestions altering unpleasantness without changing perceived intensity modulate anterior cingulate activity while leaving primary somatosensory activation unaltered, and Rainville et al. (1999) showed psychophysically that unpleasantness ratings can be shifted largely independently of intensity ratings—a pattern resembling asymbolia, though the reduction is typically partial, so the parallel is a graded approximation.
 
-Together, these dissociations show that pain's dimensions can be modulated separately—sensation without suffering, unpleasantness without pain sensation, suffering without local tissue damage, affect suppressed while sensation persists—and that behaviour and reported pain dissociate in both directions. That supports a distributed decomposition of pain processing, which the Map accepts, and weakens any inference from one-directional dissociation to a separable phenomenal cause.
+**[[tactile-consciousness-and-the-interface|Affective touch]]** offers a parallel outside pain. In one patient who lacked large myelinated afferents, the fibres that carry fine tactile detail, stimulating the unmyelinated C-tactile fibres produced "a faint sensation of pleasant touch" (Olausson et al. 2002). Asymbolia keeps the detail and loses the hurt; here a faint pleasantness remains when most of the detail is gone. The case is a single patient, and the spared pleasantness has its own nerve fibres, which is a physical mechanism. It shows that feeling-tone and discrimination can come apart in the body, and gives no evidence of a non-physical contribution.
+
+Together, the pain cases show that pain's dimensions can be modulated separately—sensation without suffering, unpleasantness without pain sensation, suffering without local tissue damage, affect suppressed while sensation persists—and that behaviour and reported pain dissociate in both directions. That supports a distributed decomposition of pain processing, which the Map accepts, and weakens any inference from one-directional dissociation to a separable phenomenal cause.
 
 ## Relation to Site Perspective
 
@@ -151,6 +153,7 @@ Together, these dissociations show that pain's dimensions can be modulated separ
 1. Hagiwara, K., Garcia-Larrea, L., Tremblay, L., Montavont, A., Catenoix, H., Rheims, S., Guénot, M., & Isnard, J. (2020). "Pain Behavior Without Pain Sensation: An Epileptic Syndrome of 'Symbolism for Pain'?" *Pain*, 161(3), 502–508. https://doi.org/10.1097/j.pain.0000000000001741
 1. Klein, C. (2015). "What Pain Asymbolia Really Shows." *Mind*, 124(494), 493–516. https://doi.org/10.1093/mind/fzu185
 1. Melzack, R., & Wall, P. D. (1965). "Pain Mechanisms: A New Theory." *Science*, 150(3699), 971–979. https://doi.org/10.1126/science.150.3699.971
+1. Olausson, H., Lamarre, Y., Backlund, H., et al. (2002). "Unmyelinated Tactile Afferents Signal Touch and Project to Insular Cortex." *Nature Neuroscience*, 5(9), 900–904. https://doi.org/10.1038/nn896
 1. Ploner, M., Freund, H.-J., & Schnitzler, A. (1999). "Pain Affect Without Pain Sensation in a Patient with a Postcentral Lesion." *Pain*, 81(1–2), 211–214. https://doi.org/10.1016/S0304-3959(99)00012-3
 1. Rainville, P., Duncan, G. H., Price, D. D., Carrier, B., & Bushnell, M. C. (1997). "Pain Affect Encoded in Human Anterior Cingulate But Not Somatosensory Cortex." *Science*, 277(5328), 968–971. https://doi.org/10.1126/science.277.5328.968
 1. Rainville, P., Carrier, B., Hofbauer, R. K., Bushnell, M. C., & Duncan, G. H. (1999). "Dissociation of Sensory and Affective Dimensions of Pain Using Hypnotic Modulation." *Pain*, 82(2), 159–171.

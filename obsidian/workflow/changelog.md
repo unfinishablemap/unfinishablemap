@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 20:36 UTC - cross-review
+- **Status**: Success
+- **File**: concepts/pain-asymbolia.md (3315 to 3438 words)
+- **Changes**: Added the C-tactile patient (Olausson et al. 2002, checked against the abstract) to Complementary Dissociations as a parallel from touch, with its single-patient limit and physicalist mechanism stated; linked the tactile page. Section only; not a full deep review, so last_deep_review is unchanged.
+
 ## 2026-12-31 20:06 UTC - refine-draft
 - **Status**: Success
 - **File**: concepts/evaluative-phenomenal-character.md (3489 to 3493 words)
