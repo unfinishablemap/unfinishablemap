@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 14:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [four-category-ontology](/concepts/four-category-ontology/), [agent-causation-and-acting-for-reasons](/topics/agent-causation-and-acting-for-reasons/)
+- **Notes**: Lowe 2008 quotation now cited to p. 12, not to the abstract; the point about basic action cited to p. 7 and the word regress credited to Griffith. Pages 12 and 7 confirmed by a phrase search in Google Books; the text itself was hidden by its viewing limit
+
 ## 2026-12-31 13:58 UTC - deep-review
 - **Status**: Success
 - **File**: [sleep-and-consciousness](/concepts/sleep-and-consciousness/)

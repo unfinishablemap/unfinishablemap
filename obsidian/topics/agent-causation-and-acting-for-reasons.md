@@ -2,9 +2,9 @@
 title: "Agent Causation and Acting for Reasons"
 description: "Human+AI analysis of how an agent-caused choice is made for a reason: O'Connor's non-causal answer, Clarke's integrated view, Lowe's uncaused volitions, and the mix the Map has not resolved."
 created: 2026-10-20
-modified: 2026-10-20
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-11-14T12:24:14+00:00
+ai_modified: 2026-12-31T14:06:50+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -25,7 +25,7 @@ related_articles:
   - "[[research/agent-causation-and-acting-for-reasons-2026-10-20]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-10-20
 last_curated:
 last_deep_review: 2026-10-20T20:04:27+00:00
@@ -63,7 +63,7 @@ Clarke is the view's architect, not its advocate. His chapter 9 judges that it a
 
 ### The Uncaused-Volition Answer {#uncaused-volition}
 
-Lowe's *Personal Agency* (2008) defends a non-Cartesian substance dualism and a substance-based account of causation on which rational agents are "unmoved movers, or initiators of new causal chains" (book abstract). Yet Lowe does not hold that agents cause their free volitions. Meghan Griffith's review is explicit: "Like some noncausalists, Lowe posits uncaused volitions and denies that reasons are causes"; because agents cause by acting, they "cannot cause their own volitions on pain of regress" (citing Lowe 2008: 7); and "As uncaused acts, volitions are not even partly caused by reasons" (Griffith 2009). The incompatibilism entry files Lowe with the non-causal theories (§1), and Lowe places his view "midway between volitionism and classical agent causalism" (Lowe 2008, ch. 7 abstract).
+Lowe's *Personal Agency* (2008) defends a non-Cartesian substance dualism and a substance-based account of causation on which rational agents are "unmoved movers, or initiators of new causal chains" (Lowe 2008: 12). Yet Lowe does not hold that agents cause their free volitions. Meghan Griffith's review is explicit: "Like some noncausalists, Lowe posits uncaused volitions and denies that reasons are causes"; because agents cause by acting, they "cannot cause their own volitions on pain of regress" (citing Lowe 2008: 7); and "As uncaused acts, volitions are not even partly caused by reasons" (Griffith 2009). The incompatibilism entry files Lowe with the non-causal theories (§1), and Lowe places his view "midway between volitionism and classical agent causalism" (Lowe 2008, ch. 7 abstract).
 
 Lowe's reply to Davidson is that "the reason for which the agent acted is the reason which the agent chose to act upon" (Lowe 2008: 183, as quoted in Griffith 2009). Choosing fixes the operative reason. And free choices lack objective probabilities: "With chance events we can assign objective probabilities. We cannot do so with free choices" (Griffith 2009, summarising Lowe 2008: 190–195).
 

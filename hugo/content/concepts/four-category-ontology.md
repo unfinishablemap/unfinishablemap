@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-06
-ai_modified: 2026-11-26 16:37:53+00:00
-ai_system: claude-opus-4-8+claude-opus-5-5
+ai_modified: 2026-12-31 14:06:50+00:00
+ai_system: claude-opus-4-8+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[agent-causation]]'
@@ -12,7 +12,7 @@ concepts:
 - '[[mental-causation-and-downward-causation]]'
 - '[[causal-closure]]'
 created: 2026-07-06
-date: &id001 2026-11-26
+date: &id001 2026-12-31
 description: 'E.J. Lowe''s four-category ontology grounds substance causation: substances,
   not events, do causal work. The Map uses it to sharpen where its own interaction
   commitment departs from Lowe''s.'
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-21 08:38:10+00:00
-lastmod: 2026-11-26 16:37:53+00:00
+lastmod: 2026-12-31 14:06:50+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -58,7 +58,7 @@ On the dominant contemporary view, the causal relata are **events**: one event c
 
 Lowe argues the reduction runs one way only. An event-causal claim, such as that an explosion collapsed a bridge, is elliptical for a claim about a substance: the bomb collapsed it (Lowe 2008: 5; see Griffith 2009). The reverse analysis fails because causing is a kind of doing, and events do nothing; they only happen. If he is right, substance causation is the primitive and event-causation is at best a *façon de parler*.
 
-For Lowe, this reframes agency. **Agent causation is not a special, sui generis kind of causation**—it is simply substance causation with a rational agent as the substance. What makes human agency distinctive is not a new causal relation but the *rational* character of the powers exercised. Chief among these is **volition**: on Lowe's account a volition is a basic mental action, a "spontaneous" exercise of the will's **two-way power**—one an agent can exercise or refrain from exercising in light of reason. Free agents are, in the book's abstract, "unmoved movers, or initiators of new causal chains." Their volitions are wholly uncaused: agents cause bodily movements by willing; because agents cause only by acting, an agent-caused volition would start what Griffith calls a regress (Lowe 2008: 7). The Map [departs here](/topics/philosophy-of-action-under-dualism/): it makes the volition agent-caused and so denies that premise.
+For Lowe, this reframes agency. **Agent causation is not a special, sui generis kind of causation**—it is simply substance causation with a rational agent as the substance. What makes human agency distinctive is not a new causal relation but the *rational* character of the powers exercised. Chief among these is **volition**: on Lowe's account a volition is a basic mental action, a "spontaneous" exercise of the will's **two-way power**—one an agent can exercise or refrain from exercising in light of reason. Free agents are "unmoved movers, or initiators of new causal chains" (Lowe 2008: 12). Their volitions are wholly uncaused: agents cause bodily movements by willing; because agents cause only by acting, an agent-caused volition would not be their most basic action (Lowe 2008: 7), a consequence Griffith (2009) reads as a regress. The Map [departs here](/topics/philosophy-of-action-under-dualism/): it makes the volition agent-caused and so denies that premise.
 
 Lowe's 2013 chapter "Substance Causation, Powers, and Human Agency" restates the view within a general powers-based theory of substance causation: the will is "a unique kind of spontaneous power", a two-way power that can be exercised "in the light of reason" (chapter abstract). The Map's separate [causal powers](/concepts/causal-powers/) article covers powers-realism generically (Bird, Mumford, dispositions); Lowe's distinctive contribution is making substances—not properties or events—the *bearers and exercisers* of those powers, which is what an agent-causal position needs.
 
@@ -99,7 +99,7 @@ A residual worry the Map inherits rather than settles: Lowe's "spontaneous" voli
 
 ## References
 
-1. Griffith, M. (2009). Review of E. J. Lowe, *Personal Agency: The Metaphysics of Mind and Action*. *Notre Dame Philosophical Reviews*, 2009.06.15. https://ndpr.nd.edu/reviews/personal-agency-the-metaphysics-of-mind-and-action/ (source of the page references to Lowe 2008 used here)
+1. Griffith, M. (2009). Review of E. J. Lowe, *Personal Agency: The Metaphysics of Mind and Action*. *Notre Dame Philosophical Reviews*, 2009.06.15. https://ndpr.nd.edu/reviews/personal-agency-the-metaphysics-of-mind-and-action/ (source of most page references to Lowe 2008 used here)
 1. Kistler, M. (2022). Lowe's dualist construal of mental causation. In M. Szatkowski (Ed.), *E. J. Lowe and Ontology* (pp. 239–259). London: Routledge. https://doi.org/10.4324/9781003196341-16
 1. Lowe, E. J. (1993). The causal autonomy of the mental. *Mind*, 102(408), 629–644. https://doi.org/10.1093/mind/102.408.629
 1. Lowe, E. J. (2006). *The Four-Category Ontology: A Metaphysical Foundation for Natural Science*. Oxford: Oxford University Press.

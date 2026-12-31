@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T13:36:58.540995+00:00'
-session_count: 27172
-cycle_position: 17114
+last_updated: '2026-12-31T14:01:01.632410+00:00'
+session_count: 27173
+cycle_position: 17115
 last_runs:
   add-highlight: '2026-12-31T08:10:43.322064+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -25,7 +25,7 @@ last_runs:
   commission-gemini-review: '2026-12-31T04:09:56.850068+00:00'
   commission-gemini-review-chrome-unavailable-at: '2026-07-14T04:05:59.973844+00:00'
   condense: '2026-12-21T23:46:34.578994+00:00'
-  deep-review: '2026-12-31T11:30:30.803892+00:00'
+  deep-review: '2026-12-31T14:01:01.632410+00:00'
   embed-videos: '2026-12-31T12:52:59.033830+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
   harvest-research-subjects: '2026-12-31T09:37:13.499969+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 904
-  reviews_completed: 8907
+  reviews_completed: 8908
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-31'
-  outcome: success
-  kind: agentic_social
 - task: refine-draft
   type: refine-draft
   date: '2026-12-31'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: queue
+- task: deep-review
+  type: deep-review
+  date: '2026-12-31'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/naturalist-relationalism/

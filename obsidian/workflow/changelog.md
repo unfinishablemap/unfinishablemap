@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T13:36:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 14:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): [[concepts/four-category-ontology]], [[topics/agent-causation-and-acting-for-reasons]]
+- **Notes**: Lowe 2008 quotation now cited to p. 12, not to the abstract; the point about basic action cited to p. 7 and the word regress credited to Griffith. Pages 12 and 7 confirmed by a phrase search in Google Books; the text itself was hidden by its viewing limit
+
 ## 2026-12-31 13:58 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/sleep-and-consciousness]]
