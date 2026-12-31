@@ -1,9 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31T12:06:39+00:00
+ai_modified: 2026-12-31T12:21:37+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-31 12:21 UTC - refine-draft
+- **Status**: Success (no edit needed)
+- **File**: apex/phenomenal-output-causal-machinery-dissociation.md
+- **Changes**: none. The Polanyi quotation already reads "We can know more than we can tell" in both trees, and no live page has the wrong form.
 
 ## 2026-12-31 12:06 UTC - refine-draft
 - **Status**: Success
