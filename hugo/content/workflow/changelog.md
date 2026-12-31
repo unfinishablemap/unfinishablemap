@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 06:11 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [consciousness-and-the-physics-of-information](/topics/consciousness-and-the-physics-of-information/) (first pessimistic review)
+- **Findings**: 8 (3 high): a Chalmers quotation credited to the 1996 book is from the 1995 paper; the informational-trace dilemma contradicts the corridor reading; Wheeler said to support an interface view his 1983 essay rejects; Landauer's principle overstated; a bandwidth bound with no practical force; IIT mislabelled and cited to the wrong version; "a bit" per measurement; quantum information history
+- **Tasks generated**: 0 (reports only; the driver queues them)
+- **Output**: [pessimistic-2026-12-31-consciousness-and-the-physics-of-information](/reviews/pessimistic-2026-12-31-consciousness-and-the-physics-of-information/)
+
 ## 2026-12-31 05:42 UTC - refine-draft
 - **Status**: Success
 - **File**: [brain-interface-boundary](/concepts/brain-interface-boundary/)
