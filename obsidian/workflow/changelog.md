@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T05:26:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 07:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (3): [[topics/consciousness-and-integrated-information]], [[concepts/interface-threshold]], [[topics/phenomenal-value-realism]]
+- Exclusion argument on the IIT page limited to closure as sufficiency (chance-fixing closure is untouched); type-token links on three pages now name what the target covers
+
 ## 2026-12-31 07:12 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/cognitive-phenomenology-and-the-irreducibility-of-thought]]

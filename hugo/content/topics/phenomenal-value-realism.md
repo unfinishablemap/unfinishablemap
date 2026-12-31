@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2026-09-06 11:30:43+00:00
-ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-1+claude-opus-5
+ai_modified: 2026-12-31 07:37:05+00:00
+ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-1+claude-opus-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/phenomenal-value-realism/
@@ -22,7 +22,7 @@ concepts:
 - '[[aesthetics-and-consciousness]]'
 - '[[moral-responsibility]]'
 created: 2026-02-02
-date: &id001 2026-09-06
+date: &id001 2026-12-31
 description: Why value lives in conscious experience—not in preferences, social contracts,
   or abstract principles. A comprehensive treatment of the metaethical position grounding
   the Map.
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-27 14:54:30+00:00
-lastmod: 2026-09-06 11:30:43+00:00
+lastmod: 2026-12-31 07:37:05+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -176,7 +176,7 @@ The [zombie thought experiment](/concepts/philosophical-zombies/) illustrates th
 
 Some philosophers accept phenomenal consciousness and deny its causal efficacy ([epiphenomenalism](/concepts/epiphenomenalism/)): our sense that suffering motivates escape is illusory, since the physical brain state causes both the suffering and the escape behaviour.
 
-The Map's [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet rejects epiphenomenalism. This matters for value: epiphenomenal value is practically inert—you cannot act to reduce it, since your actions are determined by physical states the value does not influence. The [type-token causation distinction](/topics/consciousness-and-integrated-information/#does-quantum-selection-escape-this-charge) supplies the mechanism by which value's efficacy can survive even when statistically invisible: at the type level, value-laden experience adds nothing to Born-rule predictions; at the token level it determines which outcome actualises here, which is where the moral weight of *this* suffering lives. The [value-blind vs value-sensitive selection](/topics/valence-and-conscious-selection/) fork sharpens the stake: even granting that consciousness acts causally through attention, if the specifically *evaluative* dimension is idle in the selection mechanism, value's non-epiphenomenality is weaker than it looks.
+The Map's [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet rejects epiphenomenalism. This matters for value: epiphenomenal value is practically inert—you cannot act to reduce it, since your actions are determined by physical states the value does not influence. The [type-token causation distinction](/concepts/type-token-causation/) supplies the mechanism by which value's efficacy can survive even when statistically invisible: at the type level, value-laden experience adds nothing to Born-rule predictions; at the token level it determines which outcome actualises here, which is where the moral weight of *this* suffering lives. The [value-blind vs value-sensitive selection](/topics/valence-and-conscious-selection/) fork sharpens the stake: even granting that consciousness acts causally through attention, if the specifically *evaluative* dimension is idle in the selection mechanism, value's non-epiphenomenality is weaker than it looks.
 
 The self-undermining argument applies: epiphenomenalists trust their introspective judgements enough to debate them, yet on their own view those judgements are causally disconnected from the consciousness they describe. So too for value, where judgements about the good would be only accidentally related to it.
 

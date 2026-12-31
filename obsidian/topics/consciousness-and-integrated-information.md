@@ -2,9 +2,9 @@
 title: "Consciousness and Integrated Information"
 description: "IIT identified integration as central to consciousness but erred in identifying consciousness with integration. Three objections press that IIT leaves consciousness no autonomous role; alternative frameworks treat integration as something consciousness does."
 created: 2026-01-27
-modified: 2026-12-29
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-29T13:06:53+00:00
+ai_modified: 2026-12-31T07:37:05+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -73,11 +73,11 @@ The identity thesis has drawn a parallel objection from inside the physicalist l
 
 Intellectual honesty requires acknowledging that critics level the same objection against the Map's quantum selection framework. If consciousness operates only at quantum indeterminacies—selecting among outcomes that physics makes equally probable—then what does consciousness *add*? The statistical distribution of outcomes remains unchanged; Born rule predictions hold. In what sense is consciousness doing anything that physics plus quantum chance wouldn't accomplish?
 
-The answer lies in distinguishing **type-level** from **token-level** causation. Jaegwon Kim's influential analysis of mental causation (Kim, 2005) argues that higher-level properties face an "exclusion problem": if every physical event already has a sufficient physical cause, mental causation appears redundant. Kim's framework assumes that mental causation must compete with physical causation for the same effect. The Map's quantum selection sidesteps this by operating where physics provides no sufficient cause—at genuine quantum indeterminacies.
+The answer lies in distinguishing [[type-token-causation|**type-level** from **token-level** causation]]. Jaegwon Kim's influential analysis of mental causation (Kim, 2005) argues that higher-level properties face an "exclusion problem": if every physical event already has a sufficient physical cause, mental causation appears redundant. Kim's framework assumes that mental causation must compete with physical causation for the same effect. The Map's quantum selection sidesteps this by operating where physics provides no sufficient cause—at genuine quantum indeterminacies.
 
 At the **type level**, consciousness doesn't change statistical regularities. If you ran my life a thousand times, the distribution of outcomes would match Born rule predictions, and no unconditioned frequency test could detect consciousness's influence (intention-conditioned tests remain open). In this sense, Kim's exclusion argument applies: at the type level, consciousness adds nothing beyond what physics predicts.
 
-At the **token level**, consciousness determines *which particular outcome* actualises in *this* specific instance. The Born rule says the electron has 50% probability of spin-up and 50% spin-down—but something determines which one *actually happens* in this measurement, now, to me. On the Map's view, that's consciousness selecting. On the physics-alone view, it's... what? "Objective chance"? "Brute randomness"? These are labels, not explanations. Kim's exclusion problem does not arise here because the physical laws themselves leave the token outcome undetermined—there is no sufficient physical cause for consciousness to compete with.
+At the **token level**, consciousness determines *which particular outcome* actualises in *this* specific instance. The Born rule says the electron has 50% probability of spin-up and 50% spin-down—but something determines which one *actually happens* in this measurement, now, to me. On the Map's view, that's consciousness selecting. On the physics-alone view, it's... what? "Objective chance"? "Brute randomness"? These are labels, not explanations. Kim's exclusion problem, stated as sufficiency, does not arise: physical laws leave the token outcome open, so no sufficient cause competes. Closure stated as chance-fixing is untouched.
 
 Why does token-level determination matter? Because token-level causation is *genuine* causation—it satisfies what philosophers call "difference-making." The specific pattern of quantum outcomes determines the course of my life and is where [[topics/phenomenal-value-realism#against-epiphenomenal-value|the moral weight of *this* suffering]] lives. If consciousness resolves quantum indeterminacies in my nervous system—even without altering their statistical distribution—then it is genuinely shaping my future. That unconditioned frequency counts wouldn't detect this influence doesn't show it causally inert, though whether undetectable token-level settling is causation or sits close to epiphenomenalism is what [[positions/quantum-interface#^mechanism-debt|P-Q3]] leaves open.
 

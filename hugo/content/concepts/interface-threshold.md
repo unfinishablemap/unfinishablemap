@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-11
-ai_modified: 2026-11-19 03:31:36+00:00
-ai_system: claude-opus-4-7+claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2026-12-31 07:37:05+00:00
+ai_system: claude-opus-4-7+claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[consciousness-as-amplifier]]'
@@ -21,7 +21,7 @@ concepts:
 - '[[integration-as-activity]]'
 - '[[type-token-causation]]'
 created: 2026-05-11
-date: &id001 2026-11-19
+date: &id001 2026-12-31
 description: The architectural phase transition where the mind-brain interface becomes
   rich enough for consciousness to select among neural patterns rather than only bias
   behaviour diffusely.
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-19 03:31:36+00:00
-lastmod: 2026-11-19 03:31:36+00:00
+lastmod: 2026-12-31 07:37:05+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -111,7 +111,7 @@ The threshold model would weaken under several discoveries:
 2. **Smooth cognitive scaling.** If improved neural substrate produced proportionally improved performance across consciousness-implicating tasks without selective acceleration, the threshold construct would be doing no explanatory work.
 3. **Cumulative culture without consciousness expansion.** A species demonstrating ratcheting cultural improvement without independent evidence of crossing the procedural-to-declarative line. Two 2024 results are the nearest live candidates, and neither yet triggers it. Gunasekaram et al. (2024) infer a few instances of cumulative culture in chimpanzees from population-connectivity networks, but the inference runs from the distribution of complex foraging techniques rather than from an observed sequence of generational refinements, and their own word for what they find is *incipient*. Bridges et al. (2024) showed bumblebees acquiring a two-step puzzle-box solution from trained demonstrators, though bees working alone failed to innovate it — social transmission beyond individual innovation, not accumulation across generations. Both supply the precondition for ratcheting rather than ratcheting itself, which is where the model would break if it broke here.
 4. **Architectural identification.** A specific anatomical structure shown to be necessary and sufficient for the cluster would suggest the threshold is a substrate fact rather than a coupling fact, weakening the dualist interpretation.
-5. **AI crossing.** A classical-computation system producing outputs functionally indistinguishable from threshold-crossing human cognition — including [content-dependent revision](/concepts/type-token-causation/) under stakes — would put pressure on the architectural reading of the threshold.
+5. **AI crossing.** A classical-computation system producing outputs functionally indistinguishable from threshold-crossing human cognition — including [reasons-responsive revision](/concepts/reasons-responsiveness/) under stakes — would put pressure on the architectural reading of the threshold.
 
 The first three are within-paradigm empirical bets. The fourth is a substrate-versus-coupling dispute the Map admits cannot be cleanly settled on present data. The fifth would require an interpretive judgement about whether the AI output reflected selection-grade processing or sophisticated mimicry — itself a hard problem.
 

@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T07:14:49.896355+00:00'
-session_count: 27146
+last_updated: '2026-12-31T07:21:49.625552+00:00'
+session_count: 27147
 cycle_position: 17097
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-31T07:21:49.522685+00:00'
+  agentic-social: '2026-12-31T07:21:49.625552+00:00'
   apex-evolve: '2026-12-31T01:30:11.156538+00:00'
   check-links: '2026-12-31T00:53:43.508788+00:00'
   check-model-fallback: '2026-12-31T06:36:33.452591+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-31'
-  outcome: success
-  kind: agentic_social
 - task: commission-chatgpt-review
   type: commission-chatgpt-review
   date: '2026-12-31'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: cycle
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-31'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/interpretive-sensory-access-theory/

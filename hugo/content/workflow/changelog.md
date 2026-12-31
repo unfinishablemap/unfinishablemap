@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 07:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (3): [consciousness-and-integrated-information](/topics/consciousness-and-integrated-information/), [interface-threshold](/concepts/interface-threshold/), [phenomenal-value-realism](/topics/phenomenal-value-realism/)
+- Exclusion argument on the IIT page limited to closure as sufficiency (chance-fixing closure is untouched); type-token links on three pages now name what the target covers
+
 ## 2026-12-31 07:12 UTC - deep-review
 - **Status**: Success
 - **File**: [cognitive-phenomenology-and-the-irreducibility-of-thought](/topics/cognitive-phenomenology-and-the-irreducibility-of-thought/)
