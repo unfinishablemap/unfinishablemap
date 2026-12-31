@@ -2,9 +2,9 @@
 title: "Vestibular Consciousness and the Interface"
 description: "The vestibular sense is nearly silent and has no primary cortex, yet it supplies the felt spatial frame of the self—a modality that shapes experience while barely appearing as an experienced object."
 created: 2026-06-21
-modified: 2026-06-21
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-29T02:28:09+00:00
+ai_modified: 2026-12-31T19:36:47+00:00
 last_deep_review: 2026-09-20T09:30:02+00:00
 draft: false
 topics:
@@ -85,7 +85,7 @@ The [[project/common-cause-null|common-cause null]] the Map applies across the m
 
 The residue is the explanatory-gap question, posed in an unusual register. For colour or pain the gap is "why is this physical state accompanied by *this* quale rather than another." The vestibular sense has scarcely any quale to attach the question to—and that is what makes the residue interesting. The question it leaves is: why is there a felt first-person perspective, oriented within a spatial frame, at all? The Bayesian estimator computes a head-relative-to-gravity estimate and the integration network fuses inputs into a self-location coordinate; both are functional descriptions of information processing. Neither states why any of it is *experienced from a point of view*—why there is a someone for whom there is an up and a heading. The vestibular case isolates this residue cleanly precisely because it strips away the distracting richness of a proprietary quale. The frame is felt as *had by a viewpoint*, and the viewpoint is what the functional story does not deliver.
 
-The depersonalization and OBE data press on the boundary of this claim, and the Map marks the boundary rather than papering over it. One reading is that scrambling the vestibular reference removes only the subject's spatial situatedness—the *where* of the self—while the subject persists. Another is that the spatial frame is partly constitutive of subjecthood, so that disturbing it disturbs the experiencing self itself. This parallels the question the interoceptive article marks between a body that is merely *had* by consciousness and a body partly *constitutive* of it. The evidence does not adjudicate it. The depersonalization findings indicate that the felt unity of the self has a vestibular dependency; they do not show whether that dependency is on a condition of experience or on a component of the subject. The Map holds this open at the framework boundary, consistent with its [[evidential-status-discipline|discipline]] of not reading mechanism as metaphysics.
+The depersonalization and OBE data press on the boundary of this claim, and the Map marks the boundary rather than papering over it. One reading is that scrambling the vestibular reference removes only the subject's spatial situatedness—the *where* of the self—while the subject persists. Another is that the spatial frame is partly constitutive of subjecthood, so that disturbing it disturbs the experiencing self itself. Since that frame is supplied by the brain, the second reading is the spatial counterpart of [[interoceptive-consciousness-and-the-interface#The Constitutive Reading the Map Does Not Share|the constitutive reading of the felt body]], which the interoceptive article declines as a rival. The Map's commitment there, that the body is *had* by consciousness, carries over and favours the first. The evidence does not adjudicate between them. The depersonalization findings indicate that the felt unity of the self has a vestibular dependency; they do not show whether that dependency is on a condition of experience or on a component of the subject. The Map therefore takes its side by commitment and marks the disagreement at the framework boundary, consistent with its [[evidential-status-discipline|discipline]] of not reading mechanism as metaphysics.
 
 ## Relation to Site Perspective
 

@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 19:36 UTC - refine-draft
+- **Status**: Success
+- **File**: topics/vestibular-consciousness-and-the-interface.md (3180 to 3219 words)
+- **Changes**: Decision task, option (a): the spatial frame is the brain-side vestibular reference, so the reading on which it partly constitutes the subject is the spatial counterpart of the constitutive-body rival. The page now says that the Map declines it by commitment and that the evidence does not decide, in agreement with the interoceptive article.
+
 ## 2026-12-31 19:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): concepts/cosmopsychism (2613 to 2631); topics/open-individualism-and-the-de-combination-problem (3926 to 3938)
