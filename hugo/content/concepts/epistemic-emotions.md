@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-21
-ai_modified: 2026-12-23 13:08:03+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 13:36:38+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[metacognition]]'
@@ -16,14 +16,15 @@ concepts:
 - '[[emotion-and-dualism]]'
 - '[[philosophical-zombies]]'
 created: 2026-01-21
-date: &id001 2026-01-21
-description: 'Curiosity, doubt, certainty, insight: feelings directed at knowledge
-  itself. Their irreducible phenomenal character challenges functionalism.'
+date: &id001 2026-12-31
+description: Curiosity, doubt, certainty and insight are feelings directed at knowledge
+  itself. They guide inquiry, and their apparent felt character presses a challenge
+  to functionalism that has to be argued for.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-20 06:29:33+00:00
-lastmod: 2026-12-23 13:08:03+00:00
+lastmod: 2026-12-31 13:36:38+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'

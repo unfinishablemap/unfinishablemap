@@ -1,10 +1,10 @@
 ---
 title: "Epistemic Emotions"
-description: "Curiosity, doubt, certainty, insight: feelings directed at knowledge itself. Their irreducible phenomenal character challenges functionalism."
+description: "Curiosity, doubt, certainty and insight are feelings directed at knowledge itself. They guide inquiry, and their apparent felt character presses a challenge to functionalism that has to be argued for."
 created: 2026-01-21
-modified: 2026-01-21
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-23T13:08:03+00:00
+ai_modified: 2026-12-31T13:36:38+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[surprise-prediction-error-and-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-21
 last_curated: null
 last_deep_review: 2026-11-20T06:29:33+00:00
