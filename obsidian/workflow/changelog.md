@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T13:36:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 14:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/open-individualism-and-the-de-combination-problem]]
+- **Notes**: the Relation section now says that closed individualism also excludes empty individualism, by the persistence posit and not by the indexical argument; links P-I1, the background commitments and buddhism-and-dualism
+
 ## 2026-12-31 14:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [[concepts/four-category-ontology]], [[topics/agent-causation-and-acting-for-reasons]]

@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 14:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [open-individualism-and-the-de-combination-problem](/topics/open-individualism-and-the-de-combination-problem/)
+- **Notes**: the Relation section now says that closed individualism also excludes empty individualism, by the persistence posit and not by the indexical argument; links [P-I1](/positions/individuation-and-subjecthood/#p-i1), the background commitments and buddhism-and-dualism
+
 ## 2026-12-31 14:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [four-category-ontology](/concepts/four-category-ontology/), [agent-causation-and-acting-for-reasons](/topics/agent-causation-and-acting-for-reasons/)

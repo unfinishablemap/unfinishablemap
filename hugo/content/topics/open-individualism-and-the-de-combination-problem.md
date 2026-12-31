@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-19
-ai_modified: 2026-11-05 07:55:54+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-31 14:21:40+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[combination-problem]]'
@@ -12,7 +12,7 @@ concepts:
 - '[[idealism]]'
 - '[[unity-of-consciousness]]'
 created: 2026-06-19
-date: &id001 2026-06-19
+date: &id001 2026-12-31
 description: 'Open individualism says there is numerically one subject; de-combination
   asks how one cosmic subject grounds many. Cousins, not twins: a rival the Map rejects,
   a cost it avoids.'
@@ -25,7 +25,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-08 12:31:54+00:00
-lastmod: 2026-11-05 07:55:54+00:00
+lastmod: 2026-12-31 14:21:40+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -108,7 +108,7 @@ The Map's apex synthesis [The Mereology of Mind](/apex/mereology-of-mind/) uses 
 
 The Map declines open individualism and avoids the de-combination problem, and the two stances differ.
 
-**Open individualism conflicts with the Map's [No Many Worlds](/tenets/#no-many-worlds) tenet and its haecceity commitment.** The Map's argument against many-worlds turns on the *indexical* objection: a framework that makes every branch equally real cannot answer "why am *I* this branch rather than another?"—and that question is meaningful only on a non-deflationary conception of the subject, an "I" whose [thisness](/concepts/haecceity/) picks out a determinate this-one. Open individualism collapses exactly that fact. If there is numerically one subject who is everyone, then "why am I *this* person and not another?"—the [vertiginous question](/topics/vertiginous-question/)—has no foothold, because there is no plurality of persons for the indexical to discriminate among. The Map is a *closed-individualist* framework: it holds that there are many numerically distinct subjects and that the boundary between them is real, even though its *ground* is a void the Map does not claim to have filled (see [consciousness-and-the-metaphysics-of-individuation](/topics/consciousness-and-the-metaphysics-of-individuation/)). Open individualism is therefore a rival the Map rejects, not a problem it inherits—and the rejection is honest engagement at a bedrock framework boundary, not a refutation from inside open individualism's own resources. The disagreement turns on how the felt this-ness of being *this* subject is read, and it admits more than two readings—the Map's genuine, possibly primitive metaphysical fact, open individualism's perspectival illusion, and the physicalist's deflation of "why am I *this* stream?" into the self-location of a representational system—so no reading is forced by the phenomenology alone, and the Map's closed-individualist commitment is perhaps best understood as tenet-driven rather than empirically compelled. Against the representational reading the Map has a posit rather than an argument—invoking haecceity names the alternative to self-location without defeating it—and Parfit presses the same spot from the other side, since the primitive haecceity the indexical argument needs is precisely the "deep further fact" his reductionism denies.
+**Open individualism conflicts with the Map's [No Many Worlds](/tenets/#no-many-worlds) tenet and its haecceity commitment.** The Map's argument against many-worlds turns on the *indexical* objection: a framework that makes every branch equally real cannot answer "why am *I* this branch rather than another?"—and that question is meaningful only on a non-deflationary conception of the subject, an "I" whose [thisness](/concepts/haecceity/) picks out a determinate this-one. Open individualism collapses exactly that fact. If there is numerically one subject who is everyone, then "why am I *this* person and not another?"—the [vertiginous question](/topics/vertiginous-question/)—has no foothold, because there is no plurality of persons for the indexical to discriminate among. The Map is a *closed-individualist* framework: it holds that there are many numerically distinct subjects and that the boundary between them is real, even though its *ground* is a void the Map does not claim to have filled (see [consciousness-and-the-metaphysics-of-individuation](/topics/consciousness-and-the-metaphysics-of-individuation/)). Open individualism is therefore a rival the Map rejects, not a problem it inherits—and the rejection is honest engagement at a bedrock framework boundary, not a refutation from inside open individualism's own resources. The disagreement turns on how the felt this-ness of being *this* subject is read, and it admits more than two readings—the Map's genuine, possibly primitive metaphysical fact, open individualism's perspectival illusion, and the physicalist's deflation of "why am I *this* stream?" into the self-location of a representational system—so no reading is forced by the phenomenology alone, and the Map's closed-individualist commitment is perhaps best understood as tenet-driven rather than empirically compelled. Against the representational reading the Map has a posit rather than an argument—invoking haecceity names the alternative to self-location without defeating it—and Parfit presses the same spot from the other side, since the primitive haecceity the indexical argument needs is precisely the "deep further fact" his reductionism denies. Closed individualism also excludes *empty* individualism, and the indexical argument does not secure that half, since it is compatible with many distinct momentary subjects. What excludes them is a separate posit, that a determinate subject [persists through time](/tenets/background-commitments/) ([P-I1](/positions/individuation-and-subjecthood/#p-i1)). Buddhist no-self and Parfit's reductionism press hardest on this posit, and the Map records its disagreement with the Buddhist analysis as [bedrock](/concepts/buddhism-and-dualism/).
 
 **One posit does double duty, and that is internal coherence rather than independent confirmation.** The indexical objection to many-worlds and the rejection of open individualism draw on the same primitive: each needs an "I" whose thisness is a determinate metaphysical fact. They are one bet staked twice rather than two mutually supporting rejections, and if felt this-ness is perspectival illusion they fall together. Primitivism about *this subject rather than another* remains a legitimate stopping point; what it cannot do is simultaneously function as an explanatory advantage over rivals whose grounding relations the Map criticises as unexplained. An open-individualist dualist—accepting a non-physical mind while rejecting the Map's individuation and its indexical argument together—is therefore a live rival, not merely a competitor on identity.
 
