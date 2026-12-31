@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 23:21 UTC - refine-draft
+- **Status**: Success
+- **File**: apex/authority-of-form.md (4380 to 4418 words)
+- **Changes**: The quantum member of the Lawvere unification is marked as Szangolies's proposal (wording re-checked in arXiv:1805.10668v2); undecidability no longer said to defeat causal closure, which is weakened only because the Born rule leaves individual outcomes unfixed. Duplicate model id removed from ai_system.
+
 ## 2026-12-31 22:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: concepts/atemporal-causation (3493 to 3496), topics/time-collapse-and-agency (4596 to 4588)
