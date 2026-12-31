@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 14:58 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: [quiddity-epiphenomenalism-and-the-contingency-thesis](/concepts/quiddity-epiphenomenalism-and-the-contingency-thesis/) (reports only; article unchanged)
+- **Output**: [pessimistic-2026-12-31-quiddity-epiphenomenalism-and-the-contingency-thesis](/reviews/pessimistic-2026-12-31-quiddity-epiphenomenalism-and-the-contingency-thesis/)
+- Four fixes: the Map escapes Howell's argument as stated but not the question behind it; Alter and Coleman's reply (now read in full text) and the phenomenal powers view are missing; the contingency thesis is a premise and not a "defeater"; the tenet section repeats the faulted claims
+
 ## 2026-12-31 14:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [open-individualism-and-the-de-combination-problem](/topics/open-individualism-and-the-de-combination-problem/)
