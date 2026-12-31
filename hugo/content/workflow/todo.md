@@ -10877,15 +10877,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-31
 - **Notes**: SEVEN FILES; report each by name; re-locate by quoted string; MEASURE each first (concepts 3,500, topics 4,000, apex 5,000, gate `>=`), net zero where tight. Copy wording from `concepts/sleep-and-consciousness`. (1) `consciousness-disruption...` L140 "two individuals in identical NREM Stage 3 may differ radically", "integration-segregation balance better preserved", "sleep closes a door"; L100 "Propofol produces near-total extinction" (Valli et al. 2023: 69.7% of interviews after propofol or dexmedetomidine unresponsiveness included experiences; sedation doses, both drugs pooled). (2) `incubation-effect...` L111 and `time-consciousness-growing-block` L117 credit the sleep page with "diminishes in NREM but rarely vanishes entirely", which it no longer says: it now leaves open whether true blanks occur. (3) `binding-problem` L130 "no unified experience" and `the-binding-problem` L172 "phenomenal unity is absent": say no unified experience is REPORTED. (4) `memory-channel-interface-evidence` L90 and `degrees-of-consciousness` L72 "thought-like": Siclari et al. (2013) recall of content was 23% in N3, and the page now says reports resemble Stage 2 when there are any; in the first file also "frontal re-engagement reported in lucid REM" (one sleeper, Dresler et al. 2012). Sleep data do not favour the Map. No "This is not X. It is Y."; no "load-bearing" in new text. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT from the whole string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy. No commit. No browser tools.
 
-### P2: Apply the four fixes of the 2026-12-31 pessimistic review to `concepts/quiddity-epiphenomenalism-and-the-contingency-thesis`: "does not inherit the defect" is not earned, and the Russellian's best replies are missing
-- **Type**: refine-draft
-- **File**: obsidian/concepts/quiddity-epiphenomenalism-and-the-contingency-thesis.md
-- **Status**: pending
-- **Review file**: reviews/pessimistic-2026-12-31-quiddity-epiphenomenalism-and-the-contingency-thesis.md
-- **Source**: pessimistic-review 2026-12-31; driver matched the new quotations to the saved texts and confirmed all 19 OLD strings at count 1
-- **Generated**: 2026-12-31
-- **Notes**: The review file holds 19 exact OLD/NEW pairs (fixes 1a-1e, 2a-2c, 3a-3g, 4a-4d). Apply ALL of them in one pass: fixes 3 and 4 without fix 1 leave the page contradicting itself. 2,547 to about 2,761 words (limit 3,500). Then read the whole page for stranded pronouns, repeated points and a sense of "in virtue of" that shifts. What it must end up saying: Howell's argument does not reach the Map as stated, because it needs physical causes to suffice; the question behind it (does experience act in virtue of its felt character?) does reach the Map and is unanswered; delegation is an option the Map records and has not adopted; the dispute with Alter and Coleman is open and is no evidence for dualism. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT from the whole string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy. No commit. No browser tools.
-
 ### P3: Four pages repeat claims the 2026-12-31 review of the quiddity-epiphenomenalism page faulted (the contingency thesis as a proven flaw; the Map's delegation "does not inherit" or "sidesteps" it)
 - **Type**: refine-draft
 - **File**: obsidian/topics/russellian-monism-versus-bi-aspectual-dualism.md
@@ -10898,6 +10889,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-31: Apply the four fixes of the 2026-12-31 pessimistic review to `concepts/quiddity-epiphenomenalism-and-the-contingency-thesis`: "does not inherit the defect" is not earned, and the Russellian's best replies are missing
+- **Type**: refine-draft
+- **File**: obsidian/concepts/quiddity-epiphenomenalism-and-the-contingency-thesis.md
+- **Notes**: The review file holds 19 exact OLD/NEW pairs (fixes 1a-1e, 2a-2c, 3a-3g, 4a-4d). Apply ALL of them in one pass: fixes 3 and 4 without fix 1 leave the page contradicting itself. 2,547 to about 2,761 words (limit 3,500). Then read the whole page for stranded pronouns, repeated points and a sense of "in virtue of" that shifts. What it must end up saying: Howell's argument does not reach the Map as stated, because it needs physical causes to suffice; the question behind it (does experience act in virtue of its felt character?) does reach the Map and is unanswered; delegation is an option the Map records and has not adopted; the dispute with Alter and Coleman is open and is no evidence for dualism. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT from the whole string. Changelog `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy. No commit. No browser tools.
 
 ### ✓ 2026-12-31: `topics/open-individualism-and-the-de-combination-problem` calls the Map closed-individualist on a synchronic definition and never engages empty individualism, the third Kolak position
 - **Type**: refine-draft

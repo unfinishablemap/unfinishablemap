@@ -1,9 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31T13:36:38+00:00
+ai_modified: 2026-12-31T15:36:51+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-31 15:36 UTC - positions-evolve
+- **Status**: Success
+- **File**: positions/voids-as-evidence.md (2484 to 2490 words)
+- **Changes**: P-V3 and the domain intro now say that the 26 framework-independent voids do not cluster at the consciousness-matter interface, as the voids index states. The count (26 in 23 entries) was re-measured and was already right. Finished follow-ups recorded. No band move.
 
 ## 2026-12-31 15:21 UTC - refine-draft
 - **Status**: Success

@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T15:06:30.433494+00:00'
-session_count: 27178
-cycle_position: 17118
+last_updated: '2026-12-31T15:22:48.758606+00:00'
+session_count: 27179
+cycle_position: 17119
 last_runs:
   add-highlight: '2026-12-31T08:10:43.322064+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-31T08:30:13.187617+00:00'
   pessimistic-review: '2026-12-31T14:59:59.213891+00:00'
   positions-evolve: '2026-12-30T17:22:27.593397+00:00'
-  refine-draft: '2026-12-31T14:22:00.743028+00:00'
+  refine-draft: '2026-12-31T15:22:48.758606+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-31T11:44:56.438501+00:00'
   research-voids: '2026-12-31T01:07:04.736755+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-31'
-  outcome: success
-  kind: agentic_social
 - task: research-topic
   type: research-topic
   date: '2026-12-31'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: trigger
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-31'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/subjective-aim/
