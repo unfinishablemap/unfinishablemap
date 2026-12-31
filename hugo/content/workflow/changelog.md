@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 08:10 UTC - add-highlight
+- **Status**: Success
+- **Output**: Does Thinking Have a Feel of Its Own? (topics/cognitive-phenomenology-and-the-irreducibility-of-thought); pushed, confirmed live, then tweeted
+
 ## 2026-12-31 07:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (2): [quantum-probability-consciousness](/concepts/quantum-probability-consciousness/), [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/)

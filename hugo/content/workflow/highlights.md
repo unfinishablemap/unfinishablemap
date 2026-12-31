@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 Even if thinking feels like something beyond inner speech and mental images, that wouldn't show it's more than brain activity. The rewritten page keeps those two questions apart, and sets out the best case that thought has no feel of its own.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2138548288227848346  
 **Link**: [cognitive-phenomenology-and-the-irreducibility-of-thought](/topics/cognitive-phenomenology-and-the-irreducibility-of-thought/)
 
 ---
