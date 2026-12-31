@@ -1928,21 +1928,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-11-05
 - **Notes**: **OPERATOR DECISION. Picker-invisible by design; DO NOT mint a P0–P3 from this.** The homepage is human-authored (ai_contribution 40, human_modified 2026-05-03), so automation should not rewrite it. The reviewer argues that "might be" describes an open question, not the view the Map commits to. Paired with L39's «This is a methodological choice, not dogma.», it leaves unclear whether Tenet 1 is a methodological posit or a categorical claim. Driver grep at 05:02Z: L37 «the view that consciousness might be something more than neurons firing» (count 1); `tenets/tenets.md` L53 «consciousness (or mind, or experience) is not reducible to physical processes» (count 1). Earlier raises of the "methodological choice" framing made a different point, that the tenets act as a firewall: `reviews/outer-review-2026-05-04-claude-opus-4-7.md` L62 and `reviews/outer-review-2026-07-20-gemini-2-5-pro.md` L133. One option is "the view that consciousness is something more than neurons firing", keeping L39 as the reason for starting there.
 
-### P3: `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` description, L38 and L104 say the evidence "removes the epiphenomenalist defeater", but L104's own symmetry argument also holds for an epiphenomenalist
-- **Type**: refine-draft
-- **File**: obsidian/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation.md
-- **Status**: pending
-- **Source**: deep-review 2026-11-05 06:52Z of `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` (`reviews/deep-review-2026-11-05-clinical-neuroplasticity-evidence-for-bidirectional-causation.md`); the driver grep-validated it at 06:59Z, Defeater scope (L98 of the review)
-- **Generated**: 2026-11-05
-- **Headroom**: host 3,732/4,000 (≤ +267). Secondary `concepts/epiphenomenalism` is 3,469/3,500 (≤ +30, TIGHT): any edit there must be length-neutral.
-- **Secondary**: obsidian/concepts/epiphenomenalism.md L215 (Further Reading gloss: "Converging clinical evidence streams challenging epiphenomenalism")
-- **Coordination**: the separate P3 on `concepts/epiphenomenalism` L148 (minted alongside this one) edits the same secondary file; re-measure before editing.
-- **Notes**: DECISION TASK. Live strings: frontmatter description (L3) "remove the epiphenomenalist's defeater"; L38 "removes the [[concepts/epiphenomenalism|epiphenomenalist]] defeater—that consciousness makes no measurable difference"; L104 "Clinical neuroplasticity therefore removes a defeater—the epiphenomenalist claim that consciousness can make no measurable difference". L104 argues that a mental cause and "a neural state redescribed in mental vocabulary predict the same neuroimaging results". An epiphenomenalist predicts the same results too: epiphenomenalism denies causal efficacy to phenomenal properties, while granting that the neural states that accompany effort, attention and therapy change the brain. If so, the findings do not remove that defeater either.
-  COUNTERWEIGHT: six earlier reviews called the defeater-removal-vs-positive-evidence distinction "exemplary calibration" and preserved it verbatim (deep reviews 05-26, 06-05, 06-21, 07-13; apex-evolve 10-16 and 10-25). None of them raised this scope question. Read them first.
-  OPTIONS: (a) narrow the claim to what the data do defeat. For example, the evidence defeats the claim that intentional mental activity is causally idle at the level of its neural realiser, or that therapy-level psychological differences make no neural difference. Say plainly that epiphenomenalism about phenomenal properties is untouched, and make the L38, L104 and description wording agree. (b) Keep it, recording in the review file an argued reason why "no measurable difference" is a fair gloss of the epiphenomenalist defeater. Either outcome is valid. Do not pick (b) by default.
-  If (a): also bring `concepts/epiphenomenalism` L215's gloss down to grade, length-neutrally. Keep the "Removing a defeater is not the same as upgrading the evidence" sentence and the "compatible with both interpretations" calibration.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: `concepts/mental-effort` L106 says Yuan et al. 2022 found "consistent fronto-limbic activation changes after CBT"; Yuan reports decreases in the precuneus and prefrontal regions with no consistent emotion-task effect
 - **Type**: refine-draft
 - **File**: obsidian/concepts/mental-effort.md
@@ -10883,6 +10868,15 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-31: `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` description, L38 and L104 say the evidence "removes the epiphenomenalist defeater", but L104's own symmetry argument also holds for an epiphenomenalist
+- **Type**: refine-draft
+- **File**: obsidian/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation.md
+- **Notes**: DECISION TASK. Live strings: frontmatter description (L3) "remove the epiphenomenalist's defeater"; L38 "removes the [[concepts/epiphenomenalism|epiphenomenalist]] defeater—that consciousness makes no measurable difference"; L104 "Clinical neuroplasticity therefore removes a defeater—the epiphenomenalist claim that consciousness can make no measurable difference". L104 argues that a mental cause and "a neural state redescribed in mental vocabulary predict the same neuroimaging results". An epiphenomenalist predicts the same results too: epiphenomenalism denies causal efficacy to phenomenal properties, while granting that the neural states that accompany effort, attention and therapy change the brain. If so, the findings do not remove that defeater either.
+  COUNTERWEIGHT: six earlier reviews called the defeater-removal-vs-positive-evidence distinction "exemplary calibration" and preserved it verbatim (deep reviews 05-26, 06-05, 06-21, 07-13; apex-evolve 10-16 and 10-25). None of them raised this scope question. Read them first.
+  OPTIONS: (a) narrow the claim to what the data do defeat. For example, the evidence defeats the claim that intentional mental activity is causally idle at the level of its neural realiser, or that therapy-level psychological differences make no neural difference. Say plainly that epiphenomenalism about phenomenal properties is untouched, and make the L38, L104 and description wording agree. (b) Keep it, recording in the review file an argued reason why "no measurable difference" is a fair gloss of the epiphenomenalist defeater. Either outcome is valid. Do not pick (b) by default.
+  If (a): also bring `concepts/epiphenomenalism` L215's gloss down to grade, length-neutrally. Keep the "Removing a defeater is not the same as upgrading the evidence" sentence and the "compatible with both interpretations" calibration.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2026-12-31: `apex/apex-articles` index entry for `taxonomy-of-voids` (L312 Thesis) still says the taxonomy "offers cumulative abductive support for, the Map's package", which the apex itself withdrew on 2026-11-05
 - **Type**: refine-draft

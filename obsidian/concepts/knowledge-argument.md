@@ -2,9 +2,9 @@
 title: "The Knowledge Argument (Mary's Room)"
 description: "Mary knows all physical facts about color but seems to learn something new seeing red. If the learning intuition holds, physicalism faces a serious challenge."
 created: 2026-01-15
-modified: 2026-11-17
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-28T23:36:56+00:00
+ai_modified: 2026-12-31T16:52:05+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -111,7 +111,7 @@ Frank Jackson, the argument's creator, now rejects it. By 2003 he embraced physi
 
 The self-knowledge objection to epiphenomenalism is a separate thread, and an earlier one. Jackson (1995) pressed it against his own position: if qualia have no causal power, they cannot cause our beliefs about them, so knowledge of qualia looks unobtainable. That objection persuaded him something had gone wrong in the knowledge argument, but it did not tell him what had; the representationalist diagnosis of 2003 is his answer to that further question. The distinction matters here, because the self-knowledge objection is a constraint any epiphenomenalist owes a reply to, whereas Jackson's actual ground for abandoning the argument is a physicalist account of experience that the Map rejects on independent grounds.
 
-Jackson's rejection doesn't settle the debate—arguments stand or fall on their logic. Chalmers, Nida-Rümelin, and Alter continue to defend it. The 1995 epiphenomenalism worry, taken on its own, supports the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet: consciousness must causally influence our beliefs about it. The [[epiphenomenalism-argument|cumulative case against epiphenomenalism]] develops this as a reversal—Mary's changed behaviour after seeing red is best explained by phenomenal knowledge causing those changes. [[clinical-neuroplasticity-evidence-for-bidirectional-causation|Clinical neuroplasticity research]] is compatible with that reversal and suggestive of it, and the Map's treatment of that evidence grades it no higher: the findings remove a defeater—the epiphenomenalist claim that consciousness makes no measurable difference—without discriminating mind-to-brain from brain-to-brain causation. Removing a defeater is not the same as upgrading the evidence.
+Jackson's rejection doesn't settle the debate—arguments stand or fall on their logic. Chalmers, Nida-Rümelin, and Alter continue to defend it. The 1995 epiphenomenalism worry, taken on its own, supports the [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet: consciousness must causally influence our beliefs about it. The [[epiphenomenalism-argument|cumulative case against epiphenomenalism]] develops this as a reversal—Mary's changed behaviour after seeing red is best explained by phenomenal knowledge causing those changes. [[clinical-neuroplasticity-evidence-for-bidirectional-causation|Clinical neuroplasticity research]] is compatible with that reversal, and the Map's treatment of that evidence grades it no higher: an epiphenomenalist expects the same findings, crediting them to underlying brain states, and they do not discriminate mind-to-brain from brain-to-brain causation.
 
 ## Connection to Related Arguments
 

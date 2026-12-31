@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-28 23:36:56+00:00
+ai_modified: 2026-12-31 16:52:05+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -20,14 +20,14 @@ concepts:
 - '[[objectivity-and-consciousness]]'
 - '[[phenomenology-vs-function-axis]]'
 created: 2026-01-15
-date: &id001 2026-11-17
+date: &id001 2026-12-31
 description: Mary knows all physical facts about color but seems to learn something
   new seeing red. If the learning intuition holds, physicalism faces a serious challenge.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 18:20:42+00:00
-lastmod: 2026-12-28 23:36:56+00:00
+lastmod: 2026-12-31 16:52:05+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -114,7 +114,7 @@ Frank Jackson, the argument's creator, now rejects it. By 2003 he embraced physi
 
 The self-knowledge objection to epiphenomenalism is a separate thread, and an earlier one. Jackson (1995) pressed it against his own position: if qualia have no causal power, they cannot cause our beliefs about them, so knowledge of qualia looks unobtainable. That objection persuaded him something had gone wrong in the knowledge argument, but it did not tell him what had; the representationalist diagnosis of 2003 is his answer to that further question. The distinction matters here, because the self-knowledge objection is a constraint any epiphenomenalist owes a reply to, whereas Jackson's actual ground for abandoning the argument is a physicalist account of experience that the Map rejects on independent grounds.
 
-Jackson's rejection doesn't settle the debate—arguments stand or fall on their logic. Chalmers, Nida-Rümelin, and Alter continue to defend it. The 1995 epiphenomenalism worry, taken on its own, supports the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet: consciousness must causally influence our beliefs about it. The [cumulative case against epiphenomenalism](/arguments/epiphenomenalism-argument/) develops this as a reversal—Mary's changed behaviour after seeing red is best explained by phenomenal knowledge causing those changes. [Clinical neuroplasticity research](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/) is compatible with that reversal and suggestive of it, and the Map's treatment of that evidence grades it no higher: the findings remove a defeater—the epiphenomenalist claim that consciousness makes no measurable difference—without discriminating mind-to-brain from brain-to-brain causation. Removing a defeater is not the same as upgrading the evidence.
+Jackson's rejection doesn't settle the debate—arguments stand or fall on their logic. Chalmers, Nida-Rümelin, and Alter continue to defend it. The 1995 epiphenomenalism worry, taken on its own, supports the [Bidirectional Interaction](/tenets/#bidirectional-interaction) tenet: consciousness must causally influence our beliefs about it. The [cumulative case against epiphenomenalism](/arguments/epiphenomenalism-argument/) develops this as a reversal—Mary's changed behaviour after seeing red is best explained by phenomenal knowledge causing those changes. [Clinical neuroplasticity research](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/) is compatible with that reversal, and the Map's treatment of that evidence grades it no higher: an epiphenomenalist expects the same findings, crediting them to underlying brain states, and they do not discriminate mind-to-brain from brain-to-brain causation.
 
 ## Connection to Related Arguments
 

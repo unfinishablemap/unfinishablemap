@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 16:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (4): topics/phenomenal-authority-and-first-person-evidence (4509 to 4516 words); topics/clinical-neuroplasticity-evidence-for-bidirectional-causation (3853 to 3897 words); concepts/knowledge-argument (3499 to 3487 words); apex/consciousness-and-agency (4996 to 4992 words)
+- **Changes**: Decision task, option (a): the clinical findings do not remove the epiphenomenalist defeater, because an epiphenomenalist credits every measured change to the brain states underlying effort and attention. Description, lead and calibration paragraph now agree; two pages quoting the old grade follow. concepts/epiphenomenalism already said this, so it was not edited.
+
 ## 2026-12-31 16:36 UTC - refine-draft
 - **Status**: Success (no edit needed)
 - **File**: apex/apex-articles.md

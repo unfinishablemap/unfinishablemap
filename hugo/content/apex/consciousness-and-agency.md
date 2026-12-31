@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-24
-ai_modified: 2026-12-28 05:52:52+00:00
+ai_modified: 2026-12-31 16:52:05+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-10-16 10:28:34+00:00
 apex_sources:
@@ -32,7 +32,7 @@ concepts:
 - '[[quantum-consciousness]]'
 - '[[type-token-causation]]'
 created: 2026-01-24
-date: &id001 2026-12-28
+date: &id001 2026-12-31
 description: How might consciousness author action in a physical world? By agent-causal
   selection among possibilities physics leaves open—a framework-internal coherence
   result grounding free will and responsibility.
@@ -45,7 +45,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 18:17:36+00:00
-lastmod: 2026-12-28 05:52:52+00:00
+lastmod: 2026-12-31 16:52:05+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -135,7 +135,7 @@ The first response carries the Map's [mechanism debt](/positions/quantum-interfa
 
 The second response draws on Bradford Saad's [delegatory dualism](/topics/delegatory-dualism/) (2025): experiences *[preempt](/concepts/delegatory-causation/)* rather than overdetermine the default causal profile of brain states, and the distinction Saad names between *universal* and *[observational closure](/concepts/observational-closure/)* parallels the quantum framework—mental causation can be genuine without producing detectable anomalies. Preemption can run either way, though: which side preempts is a framework commitment.
 
-[Clinical neuroplasticity](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/) adds third-personal data. Meta-analyses find CBT and medication achieving comparable outcomes through *preferentially* different neural pathways—top-down cortical-to-limbic versus bottom-up neurochemical—though the routes also converge on shared nodes such as the amygdala and caudate. That different inputs take different routes does not by itself fix the direction of propagation, but a detailed enough physical account can absorb even a robust directional tendency. The clinical article's own grade is that the findings are compatible with both readings: they remove the epiphenomenalist's defeater—that consciousness makes no measurable difference—without discriminating mental from neural causation. Schwartz's foundational OCD study was also small, lacks same-method replication outside the UCLA group, and its protocol overlaps with standard exposure therapy.
+[Clinical neuroplasticity](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/) adds third-personal data. Meta-analyses find CBT and medication achieving comparable outcomes through *preferentially* different neural pathways—top-down cortical-to-limbic versus bottom-up neurochemical—though the routes also converge on shared nodes such as the amygdala and caudate. That different inputs take different routes does not by itself fix the direction of propagation, but a detailed enough physical account can absorb even a robust directional tendency. The clinical article's own grade is that the findings are compatible with both readings, and with epiphenomenalism: they do not discriminate mental from neural causation. Schwartz's foundational OCD study was also small, lacks same-method replication outside the UCLA group, and its protocol overlaps with standard exposure therapy.
 
 The [argument from reason](/topics/argument-from-reason/) offers a route to mental causation that depends neither on the phenomenology of effort nor on any quantum premise. Rational inference requires tracking normative relationships—what follows from what—whereas neurons fire because of electrochemical gradients, not because firing would be *justified*. If all beliefs are fully explained by nonrational physical causes, no belief is rationally justified, physicalism included. The argument does presuppose the [phenomenal intentionality thesis](/concepts/intentionality/#phenomenal-intentionality-theory)—that grasping a conclusion as *following from* premises requires phenomenal consciousness—but on that premise it is the framework's failsafe: were the effort phenomenology doubted and the neural signatures contested, rationality itself would still argue, though not decisively, that consciousness causes something. Anscombe's reply, that nonrational causes and good reasons are compatible, lives on in non-reductive physicalism, and against that opponent the dispute bottoms out in whether content, *as content*, can be causally relevant under supervenience. Nor does the argument need belief to be chosen. On the involuntarist view, dominant though contested, nobody believes at will because belief answers to truth rather than to practical reasons ([doxastic voluntarism](/concepts/doxastic-voluntarism/)), and libertarianism about action is consistent with that. The point answers an objector who asks why a mind that moves matter cannot make itself believe, but it adds no evidence: control by evaluating what is true is fully compatible with physicalism.
 

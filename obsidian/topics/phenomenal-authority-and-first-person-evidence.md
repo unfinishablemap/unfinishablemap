@@ -2,9 +2,9 @@
 title: "Phenomenal Authority and First-Person Evidence"
 description: "First-person reports carry layered epistemic authority — apodictic at the core, fallible at the periphery. This structure grounds the Map's case for dualism."
 created: 2026-02-09
-modified: 2026-12-25
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-25T15:10:14+00:00
+ai_modified: 2026-12-31T16:52:40+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -65,7 +65,7 @@ related_articles:
   - "[[mechanism-costs-dualism-thickness-quadrants]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-09
 last_curated:
 last_deep_review: 2026-07-26T02:17:48+00:00
@@ -208,7 +208,7 @@ Varela's [[neurophenomenology-and-contemplative-neuroscience|neurophenomenology]
 
 **[[tenets#^dualism|Dualism]]**: Phenomenal authority provides the evidential foundation for the Map's dualism. The layered structure suggests that core arguments — the hard problem, the knowledge argument, the conceivability argument — draw on layers where authority is strongest. The hard problem is grounded in apodictic evidence: the indubitable existence of experience combined with the systematic failure of physical description to capture its qualitative character. Schwitzgebel's scepticism does not undermine dualism because it targets the wrong level — background and peripheral states, not the attended phenomenal content from which the hard problem draws its force. Deflating phenomenal authority to protect physicalism requires denying evidence at the apodictic level, where denial is self-refuting.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Experience presents itself as causally efficacious — willing precedes action, attention modifies experience, reasoning shapes belief. Training-dependent improvement of introspective accuracy is *compatible with* bidirectional interaction and illustrates what mental causation would look like if real, but it does not discriminate that reading from its rivals: physical attentional and metacognitive mechanisms reshaped by training, whose phenomenal correlates might be epiphenomenal, predict the same measurable improvement in reporting accuracy. The Map's own [[tenets#^bidirectional-interaction|Tenet 3]] treatment concedes this common-cause reply and locates bidirectional interaction as an indirect, framework-level commitment rather than a directly introspectible datum. What the training evidence removes is a defeater — the epiphenomenalist claim that deliberate mental effort can make no measurable difference — without thereby upgrading the dualist reading over its physicalist rival.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Experience presents itself as causally efficacious — willing precedes action, attention modifies experience, reasoning shapes belief. Training-dependent improvement of introspective accuracy is *compatible with* bidirectional interaction and illustrates what mental causation would look like if real, but it does not discriminate that reading from its rivals: physical attentional and metacognitive mechanisms reshaped by training, whose phenomenal correlates might be epiphenomenal, predict the same measurable improvement in reporting accuracy. The Map's own [[tenets#^bidirectional-interaction|Tenet 3]] treatment concedes this common-cause reply and locates bidirectional interaction as an indirect, framework-level commitment rather than a directly introspectible datum. The training evidence shows that deliberate mental effort goes with measurable change. It does not favour the dualist reading over its rivals, since a physicalist and an epiphenomenalist both credit that change to the brain states underlying the effort.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Deflating phenomenal authority is the parsimonious move — it avoids positing irreducible phenomenal states. But parsimony achieved by discounting evidence is not a guide to truth. Heterophenomenology appears simpler precisely because it excludes the evidence rather than explaining it.
 
