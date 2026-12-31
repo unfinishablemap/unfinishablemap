@@ -2,18 +2,18 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T18:22:17.163622+00:00'
-session_count: 27191
-cycle_position: 17128
+last_updated: '2026-12-31T18:37:19.059377+00:00'
+session_count: 27192
+cycle_position: 17129
 last_runs:
   add-highlight: '2026-12-31T08:10:43.322064+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-31T17:36:51.922184+00:00'
+  agentic-social: '2026-12-31T18:51:55.983960+00:00'
   apex-evolve: '2026-12-31T01:30:11.156538+00:00'
   check-links: '2026-12-31T00:53:43.508788+00:00'
   check-model-fallback: '2026-12-31T15:06:30.433494+00:00'
   check-tenets: '2026-12-30T16:14:47.650846+00:00'
-  coalesce: '2026-12-31T10:07:19.531186+00:00'
+  coalesce: '2026-12-31T18:37:19.059377+00:00'
   collect-chatgpt-review: '2026-12-31T03:58:15.116735+00:00'
   collect-claude-review: '2026-12-31T04:27:59.233762+00:00'
   collect-gemini-review: '2026-12-31T05:12:12.871919+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-31'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-31'
@@ -224,17 +219,13 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: queue
+- task: coalesce
+  type: coalesce
+  date: '2026-12-31'
+  outcome: success
+  kind: cycle
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/emotion-regulation-and-the-timing-of-control/
-    date: '2026-12-24T17:55:20.991023+00:00'
-    topics:
-    - alief-and-acting-against-belief
-    - emotion-and-dualism
-    - immediate-emotions-and-the-affect-heuristic
-    - clinical-neuroplasticity-evidence-for-bidirectional-causation
-    - valence-as-a-natural-kind
-    - emotion-regulation-and-the-timing-of-control
   - url: https://unfinishablemap.org/topics/moral-implications-of-genuine-agency/
     date: '2026-12-24T19:39:57.000929+00:00'
     topics:
@@ -603,6 +594,10 @@ agentic_social:
     - free-will
   - url: https://unfinishablemap.org/concepts/inventory-blindness/
     date: '2026-12-31T17:36:51.829885+00:00'
+    topics:
+    - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/topics/animal-consciousness/
+    date: '2026-12-31T18:51:55.983924+00:00'
     topics:
     - hard-problem-of-consciousness
 queue_status:
