@@ -1,10 +1,10 @@
 ---
 title: "Sleep and Consciousness"
-description: "Consciousness operates in gradations during sleep. Memory consolidation bypasses the conscious bottleneck; lucid dreaming suggests a trainable interface."
+description: "Sleepers report experience from every stage of sleep. The interface reading fits these reports but is not favoured by them; physicalist accounts expect the same pattern."
 created: 2026-01-18
-modified: 2026-12-30
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-30T16:51:58+00:00
+ai_modified: 2026-12-31T13:58:18+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -36,153 +36,149 @@ author: null
 ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-18
 last_curated: null
-last_deep_review: 2026-07-11T10:11:00+00:00
+last_deep_review: 2026-12-31T13:58:18+00:00
 ---
 
-Sleep reveals that consciousness operates in gradations, not as a binary switch. During NREM slow-wave sleep, consciousness diminishes but rarely vanishes entirely—dreaming can occur in any sleep stage, correlating with reduced slow waves in the posterior cortical "hot zone." During REM, vivid experience returns while metacognition remains suppressed. [[dream-consciousness#Lucid Dreaming as Distinct State|Lucid dreaming]] restores metacognitive awareness by reactivating prefrontal regions normally quiescent during sleep. Most remarkably, memory consolidation during sleep operates *outside* the consciousness channel entirely—the brain's offline processing bypasses the ~10 bits/second ceiling on serial conscious *behavioural throughput* (Zheng & Meister's bound on what conscious agents do, not a measured bandwidth of phenomenal experience itself), replaying multiple memory traces in parallel. This reveals the consciousness-brain interface as having multiple modes: waking selective attention, sleeping offline processing, and dreaming partial engagement.
+Sleep does not divide neatly into conscious and unconscious stages. Woken sleepers report experiences from every stage, most often from REM and least often from deep NREM sleep, and within a stage the reports vary with local activity at the back of the cortex. Almost all of this evidence arrives as reports made on waking, so three things have to be kept apart: having no experience, having no memory of one, and making no report. Memory consolidation goes on without being reported; [[dream-consciousness#Lucid Dreaming as Distinct State|lucid dreaming]] restores insight and some control within REM. The Unfinishable Map reads sleep as a change in the interface between consciousness and brain. That reading accommodates the sleep data and is not favoured by them: physicalist accounts expect experience to fade when cortex enters slow-wave activity, and explain more of the detail.
 
 ## The Evolutionary Puzzle
 
-Sleep's enormous fitness cost—vulnerability to predators, inability to feed or mate—demands enormous benefits. Three functions dominate: memory consolidation (hippocampal-to-cortical transfer), synaptic homeostasis (downscaling synaptic weights for the next day's learning; Tononi & Cirelli 2014), and metabolic clearance (glymphatic waste removal). All three require the brain to operate *offline*, and all occur in states with reduced or absent report of experience—a fact about brain state, not yet about experience.
+Sleep's fitness cost (vulnerability to predators, no feeding or mating) suggests large benefits. Proposals include memory consolidation, synaptic homeostasis (renormalising synaptic strength after a day's learning; Tononi & Cirelli 2014) and metabolic clearance, though a study in mice found clearance reduced during sleep (Miao et al. 2024). Each concerns what a brain does while disconnected from its surroundings. These are facts about brain state, not yet about experience.
+
+Alternating sleep stages recur in a lineage that split from vertebrates more than 500 million years ago. [[comparative-consciousness-and-interface-differences#The Cephalopod Case|Octopuses]] interrupt long quiet-sleep bouts with brief, periodic active sleep: rapid eye movements, shifting skin patterns, raised arousal thresholds (Medeiros et al. 2021). In *Octopus laqueus* active sleep rebounds after deprivation and shows wake-like neural activity; its function is open, perhaps skin-pattern refinement or reactivation of waking neural activity (Pophale et al. 2023). Both groups judge the resemblance to vertebrate two-stage sleep probably convergent, and neither paper claims octopuses dream. Without report, the comparative case stays on the brain-state side of that line: it bears on what complex brains may need offline, does not by itself mark consciousness, and is neutral between production and interface readings.
 
 ## Why the Serial Channel Withdraws
 
-The serial conscious channel has a strikingly low throughput—Zheng & Meister (2025) calculated ~10 bits per second for what conscious agents deliberately do, a behavioural ceiling rather than a measured bandwidth of phenomenal experience. During waking, this bottleneck serves survival by filtering the relevant from the irrelevant. But memory consolidation requires different operations: parallel replay of multiple memory traces via hippocampal sharp-wave ripples, widespread schema integration, and cross-memory linking. These parallel processes would overwhelm the serial channel, so the serial *selectional* function goes offline as a functional requirement of consolidation. That story is neutral between production and interface readings: it explains why serial operation must pause, not why what the channel carries must cease to be experienced—see the binding section.
+Waking behaviour is slow and largely serial. Zheng & Meister (2025) put its information throughput at about 10 bits per second. The figure concerns behaviour, not the richness of experience, and they leave dreaming out as an activity whose throughput "would be hard to define, let alone measure". It therefore sets no limit that sleep could be said to bypass.
+
+A looser point survives. Consolidation may need the brain offline. On the synaptic homeostasis hypothesis, sleep is "the price the brain pays for plasticity": disconnected from new input, spontaneous activity can sample and rebalance what was learned (Tononi & Cirelli 2014). Deliberate selection is suspended meanwhile. This is a complete functional story, and a physicalist can stop there. It says why serial operation might pause, not whether anything is experienced while it does.
 
 ## Gradations of Sleep Consciousness
 
-The traditional dichotomy—awake means conscious, asleep means unconscious—is false. Reported experience varies across a graded series of sleep states.
-
 ### The Posterior Hot Zone
 
-High-density EEG (Siclari et al. 2017) shows that [[dream-consciousness|dreaming]] during NREM correlates with reduced slow-wave activity in posterior cortical regions—the posterior "hot zone." COGITATE's (2025) adversarial test of waking conscious content does not confirm the hot zone: the consortium found information about conscious content in "visual, ventrotemporal and inferior frontal cortex," [[working-memory|not the posterior verdict often credited to it]]. Two people in identical NREM Stage 3 may differ radically in consciousness depending on posterior hot zone activity.
+Siclari et al. (2017) woke sleepers repeatedly under 256-channel EEG and compared awakenings followed by reports of experience with those followed by denials. In NREM (32 people) and REM (10), [[dream-consciousness|dream reports]] followed lower low-frequency power in a posterior cortical "hot zone". In seven further people, waking them from NREM when activity there crossed a threshold predicted the report correctly in 87% of 62 usable awakenings: 33 of 36 predicted experiences and 21 of 26 predicted absences. What was predicted is the report. A blinded test on nine other sleepers, using EEG spectral power, did no better than chance (Wong et al. 2020).
 
-### The Consciousness Spectrum in Sleep
+COGITATE's (2025) adversarial test of waking conscious content does not confirm the hot zone: the consortium found information about conscious content in "visual, ventrotemporal and inferior frontal cortex," [[working-memory|not the posterior verdict often credited to it]].
 
-| State | Typical Experience | Neural Signature |
-|-------|-------------------|------------------|
-| N1 (hypnagogia) | Loosely directed imagery, bizarre associations | Alpha dropout, theta onset |
-| NREM Stage 2 | Minimal, fragmentary | Sleep spindles, K-complexes |
-| NREM Stage 3 (dreamless) | No recall; phenomenal status contested | High-amplitude slow waves in posterior cortex |
-| NREM Stage 3 (dreaming) | Thought-like, less vivid than REM | Slow waves sparing posterior hot zone |
-| REM (non-lucid) | Vivid, immersive, bizarre | Desynchronized activity, PGO waves, prefrontal deactivation |
-| REM (lucid) | Vivid with metacognitive awareness | Prefrontal reactivation, beta/gamma resonance |
+### The Spectrum of Reports
 
-The gradient runs from the [[hypnagogic-phenomenology-and-interface-modulation|hypnagogic transition]] at sleep onset—where consciousness loosens but has not yet disengaged—through dreamless NREM (no recall, when slow waves dominate the hot zone), thought-like NREM dreaming, immersive REM, to metacognitively enriched lucid REM. Consciousness doesn't switch off during sleep—it modulates through states.
+The second column gives how often seven sleepers recalled content when questioned (Siclari et al. 2013). N1 is the [[hypnagogic-phenomenology-and-interface-modulation|hypnagogic transition]].
 
-### Why Slow Waves Disrupt Consciousness
+| State | Content recalled | Typical report | EEG |
+|-------|------------------|----------------|-----|
+| N1 | 77% (few awakenings) | Loosely directed imagery | Alpha gives way to theta |
+| NREM Stage 2 | 42% | Shorter and less rich than REM | Spindles, K-complexes |
+| NREM Stage 3 | 23% | As Stage 2, when anything is recalled | High-amplitude slow waves |
+| REM (non-lucid) | 82% | Rich, perceptual, little insight | Low-voltage fast activity |
+| REM (lucid) | Not sampled | Insight that one is dreaming, sometimes control | REM, with source-level differences (below) |
 
-Integrated Information Theory (IIT) offers an explanation. During slow-wave sleep, neurons alternate between "up states" and "down states," fragmenting causal interactions. IIT holds that consciousness requires integrated information—differentiated, unified processing. Slow-wave bistability breaks this integration. TMS confirms (Massimini et al. 2005): during waking, TMS produces complex responses across cortex; during NREM, responses are simple and stereotyped.
+### Why Slow Waves Might Disrupt Consciousness
 
-## Sleep Versus Anesthesia
+During NREM sleep cortical neurons alternate between active "up states" and silent "down states". Massimini et al. (2005) stimulated premotor cortex magnetically: in quiet wakefulness the response spread to connected areas several centimetres away, while in NREM sleep it was stronger at first, quickly extinguished, and did not propagate. They suggest that the fading of consciousness "may be related to a breakdown in cortical effective connectivity".
 
-Sleep and anesthesia differ in neural dynamics, but the comparison is narrower than it looks. Lu et al. (2025) found that propofol altered pulvinar-cortical connections while transitions into light sleep engaged different thalamic nuclei; their sleep arm sampled only N1 and N2—no N3, no REM—so the study says nothing about deep sleep, and nothing about dreaming.
+Three accounts open to a physicalist build on such facts. Integrated Information Theory holds that consciousness is integrated information, which bistable cortex cannot sustain. [[global-workspace-theory|Workspace theories]] hold that content becomes conscious when globally broadcast, and broadcast fails when activity stays local. Synaptic accounts offer to explain why the slow waves occur at all. Together they predict that experience should fade in slow-wave sleep, return in REM, and survive in NREM where slow waves locally relent. The Map's reading fits these facts only after the event. It says the interface narrows when cortex becomes bistable, and it borrows that detail from the neuroscience.
 
-For [[filter-theory|filter theory]], propofol reads as breaking the interface's hinges where sleep merely closes a door. The metaphor is agent-specific: [[anaesthesia-and-the-consciousness-interface#Content Without Access|ketamine anaesthesia]] yields vivid dreams while severing behavioural access, so anaesthesia as a class does not contrast uniformly with sleep.
+## Sleep Versus Anaesthesia
 
-## The Binding Problem During Sleep
+Sleep and anaesthesia differ in neural dynamics, but the comparison is narrower than it looks. Lu et al. (2025) found that propofol altered pulvinar-cortical connections while transitions into light sleep engaged other thalamic nuclei. Their sleep arm sampled only N1 and N2, so the study says nothing about deep sleep or REM.
 
-[[binding-problem|The binding problem]]—how distributed neural processes combine into unified experience—takes a different form during sleep. Memory consolidation requires binding operations without any reported unified experience. This reveals two distinct aspects:
+On reports, the two can look alike. Valli et al. (2023) interviewed the same healthy men after propofol- or dexmedetomidine-induced unresponsiveness (76 interviews) and, some 18 weeks later, after NREM sleep (73). Experiences were reported in 69.7% and 64.4%, not a significant difference, and awareness of the surroundings was rare in both. The doses amounted to sedation rather than surgical anaesthesia, and the sleep followed 30 hours of deprivation, so the match does not extend to the operating theatre. Agents also differ: [[anaesthesia-and-the-consciousness-interface#Content Without Access|ketamine]] often leaves vivid dreams in unresponsive patients.
 
-1. **Computational binding**: The neural operations that integrate distributed information
-2. **Phenomenal binding**: The unified experiential result
+## Binding and Memory Without Reported Experience
 
-Sleep is the clearest case of computational binding proceeding without *reported* phenomenal binding (condition 2 marks the limit). The serial conscious channel—whose ~10 bits/second ceiling bounds deliberate behaviour rather than the richness of experience itself—produces reported phenomenal binding precisely by excluding the parallel processing that consolidation requires.
+Consolidation is thought to depend on coordination between cortical slow oscillations, thalamocortical spindles and hippocampal ripples. Geva-Sagiv et al. (2023) gave causal evidence in patients with epilepsy who had implanted electrodes. Prefrontal stimulation timed to slow waves in the medial temporal lobe strengthened that coordination, and recognition memory improved in all six patients who received it, though memory for which items had been paired did not reliably change.
 
-### Implications for the Interface Hypothesis
+None of this is reported as experienced, which leaves open whether any of it is felt. [[binding-problem|Binding]] can accordingly be split in two:
 
-The [[attention-as-interface|attention-as-interface]] hypothesis proposes consciousness interfaces with the brain through attention-mediated mechanisms. Sleep reveals what happens when this interface partially disengages: NREM without dream report (on the Map's reading, interface minimally engaged), NREM with dreams (partial engagement without metacognition), REM (perceptual synthesis without executive control), and lucid REM (fuller engagement with restored metacognition). The interface isn't binary—its components engage independently.
+1. **Computational binding**: the neural operations that integrate distributed information
+2. **Phenomenal binding**: the unity of an experience
 
-## Memory Consolidation Without Reported Consciousness
+Sleep looks like a case of the first without *reported* instances of the second. The Map reads this through its [[capability-division-problem|capability division]]: consolidation is brain-side work, and what consciousness contributes to [[consciousness-and-memory|memory]] appears, so far as report shows, to disengage. The physicalist reads it at least as easily, since on workspace and integration theories most processing is unconscious and local replay is the sort that should be. Any theory owes an account of why some computation comes with experience and some does not. Physicalist theories offer candidates; the [[hard-problem-of-consciousness|hard problem]] asks why meeting their conditions should feel like anything. That question is as pressing awake as asleep.
 
-Memory consolidation involves coordinated interaction between hippocampal sharp-wave ripples, thalamocortical sleep spindles, and cortical slow oscillations. A 2023 Nature Neuroscience study confirmed their causal role by showing that augmenting hippocampal-prefrontal synchrony enhanced consolidation. None of this is reported as experienced, which leaves open whether any of it is felt. The dissociation of processing from report fits the Map's [[capability-division-problem|capability division problem]]: consolidation is a brain-side capability that proceeds autonomously, while the selectional and phenomenal contributions of consciousness—the [[episodic-memory|mind-side of memory]]—appear, so far as report shows, to disengage. [[consciousness-and-memory|Consciousness and memory]] develops these themes: encoding's dependence on attention, consolidation's independence from it, and the reconsolidation cycle in which waking retrieval reopens memories to conscious influence.
+On the Map's [[attention-as-interface|attention-as-interface]] hypothesis, NREM without dream report would be the interface minimally engaged, NREM with dreams partly engaged, and lucid REM engaged with some executive control restored. These are descriptions in the Map's terms, not measurements.
 
-If the unreported processing is also unfelt, any theory owes an account of why some neural computation comes with experience and some does not. Physicalist theories offer candidates, such as integration or global broadcast; the [[hard-problem-of-consciousness|hard problem]] asks why meeting those conditions should feel like anything. The interface framework answers: consciousness interfaces with the brain through specific mechanisms ([[attention-as-interface|attention]], [[working-memory|working memory]], [[global-workspace-theory|global broadcast]]). When these are offline, computation proceeds without reported consciousness, as those rivals also expect.
+## Lucid Dreaming
 
-## Lucid Dreaming as Interface Reactivation
+In lucid dreams people realise that they are dreaming, and some can signal it with agreed eye movements. Pooling recordings across laboratories, Demirel et al. (2025) found "minimal" sensor-level differences from non-lucid REM. At source level beta power was lower in right central and parietal areas, alpha-band connectivity was higher than in non-lucid REM, and gamma power rose in right temporo-occipital regions, including the precuneus, around the first eye signals. Against wakefulness, power was reduced broadly from low alpha to gamma. Prefrontal reactivation is often cited too, but the imaging evidence for it is one sleeper with two lucid episodes (Dresler et al. 2012).
 
-[[dream-consciousness|Lucid dreaming]] demonstrates that the consciousness interface can reactivate during sleep through training. Prefrontal regions normally quiescent during REM come back online, restoring metacognitive awareness while preserving dream immersion. The 2025 Demirel findings characterized lucid dreaming as a distinct state: beta/gamma resonance, precuneus and insula activation, and coherence between default mode and salience networks. The [[lucid-dreaming-and-dualist-rendering|capability signatures visible in lucid dreams]]—intention-responsiveness, vividness surplus, phenomenal completeness, and metacognitive sovereignty—map the division between brain-side architecture and mind-side rendering.
+These findings describe REM sleep with a different profile, in which insight returns; none of them shows an interface reactivating. The [[lucid-dreaming-and-dualist-rendering|capability signatures]] the Map discusses, such as intention-responsiveness and metacognition, support a reading of what brain and consciousness each contribute, not a measured division between them.
 
-This supports the view that the interface has trainable parameters—the boundary between sleep states appears plastic. For The Unfinishable Map's framework, this has implications for [[meditation-and-consciousness-modes|meditation]]: if the interface can be reactivated during sleep, the same mechanisms may underlie contemplative development during waking.
+Lucidity is described as learnable, but a systematic review of 35 studies judged their quality relatively low and found no technique verified to work "reliably and consistently" (Stumbrys et al. 2012). If training does shift it, ordinary learning explains that as well as a trainable interface would, and the same holds for [[meditation-and-consciousness-modes|meditation]].
 
-## Contemplative Evidence: Sleep Yoga
+## Contemplative Reports
 
-Tibetan Buddhist "sleep yoga" (*mi-lam*; Evans-Wentz 1935) aims to maintain [[witness-consciousness|witness awareness]] through dreamless sleep. Reports describe: awareness without content (knowing one remains conscious with nothing to be conscious *of*), voluntary disengagement (consciousness stepping back rather than being pushed offline), and transformation upon return (insights unavailable during normal filtered operation).
+Some Tibetan Buddhist teachings pair dream yoga (*mi-lam*) with a yoga of the clear light, which aims at recognition of the "Clear Light" in deep sleep (Evans-Wentz 1935). [[sleep-consciousness-void#The Vedantic Alternative|Advaita Vedanta]] argues that the [[witness-consciousness|witness]] is present in ordinary deep sleep, from the waking report "I slept peacefully and I did not know anything"; the Nyaya school replies that the report is an inference. These are claims within traditions, supported by practice and argument rather than by sleep recordings.
 
-These reports remain difficult to verify. Nor are they confined to one tradition: the [[sleep-consciousness-void#The Vedantic Alternative|Advaita analysis]] of *sushupti* posits a witnessing *turiya* through deep sleep, and Alcaraz-Sánchez (2021) elicited comparable "awareness in the void" reports by micro-phenomenological interview—though Thompson (2014, ch. 8) treats "Are we conscious in deep sleep?" as unsettled. They align with [[filter-theory|filter theory]]: if the brain constrains rather than produces consciousness, states where the constraint is minimally active should reveal consciousness in a less mediated form.
+Modern evidence is slight. Alcaraz-Sánchez (2021) interviewed five people who reported [[contentless-awareness-evidence|awareness without an object]] during sleep, some episodes up to six months old. There were no sleep recordings, so the stage is unknown, and the paper says its results cannot be generalised. Windt, Nielsen & Thompson (2016) argue that it is an oversimplification to say consciousness disappears in dreamless sleep, and Thompson (2014, ch. 8) treats the question at length. [[filter-theory|Filter theory]] can welcome such reports, but a sleeping brain that keeps a minimal self-model would produce them too.
+
+## What a Blank Report Shows
+
+Asked 741 times through the night, in all states including brief wakefulness, seven sleepers reported content on 45% of occasions, an experience whose content they could not recall on 33%, and no experience on 22% (Siclari et al. 2013). The last two differ in the brain as well. In 20 people, experiences without recalled content followed lower posterior low-frequency power than denials did, though high-frequency power did not differ, and the authors take the hot zone to be "a marker of experiences themselves, rather than of the recall of experiences" (Siclari et al. 2017). A denial therefore carries some information. It is not decisive, since the marker was itself identified through reports, and Valli et al. caution that a report lacking recall shows amnesia, not unconsciousness. Whether a true blank ever occurs in sleep stays open, and the Map claims neither that it does nor that it does not.
 
 ## The Illusionist Challenge
 
-[[illusionism|Illusionists]] might argue that sleep supports their position: consciousness "withdraws" during NREM, consolidation proceeds without phenomenal accompaniment—all interpretable as evidence that consciousness is simply the brain's self-model.
+[[illusionism|Illusionists]] hold that experiences only seem to have phenomenal properties. Sleep suits them: the seeming comes and goes with the brain's self-monitoring.
 
-Dreamless sleep itself cannot be enlisted against this reading. No recall and no felt duration on waking is an epistemic fact that does not settle whether experience occurred. Siclari et al. (2017) report "white dream" awakenings—subjects affirm having experienced *something* without recallable content—and Windt, Nielsen & Thompson (2016) argue that equating dreamless with unconscious is unwarranted. The Map's [[sleep-consciousness-void|sleep consciousness void]] develops the presence reading: we forget dreamless sleep not because consciousness was absent but because the "I" that would claim the memory was not present to encode it. This article follows that reading: temporal collapse is not evidence that consciousness *wasn't present*.
+One reply is that seeming already involves experience. Raymond Tallis (2024) writes that "all illusions presuppose experience". Frankish (2016) anticipates the point: an illusion needs an audience, but this "need not amount to an observer, still less a conscious one", only a system that represents its own states inaccurately. The exchange marks a pressure point, not a refutation; the Map's reply has [[positions/replies-to-rivals#^p-rr1|a stated grade]].
 
-What resists the illusionist reading is narrower. **The regress problem**: the illusionist must explain what experiences the "seeming" of consciousness. As Raymond Tallis argues, illusions presuppose experience—though Frankish replies that a representational system need not instantiate what it represents, so the regress marks a pressure point rather than a stand-alone refutation.
-
-**Lucid dreaming and contemplative reports** mark a framework boundary rather than a refutation. Illusionism (Frankish 2016) denies phenomenal properties, not capacities: a trainable metacognitive habit—"notice that you are dreaming"—is what an introspective self-model predicts, and its trainability is silent on whether what it accesses is phenomenal. A self-model can likewise represent awareness-as-such with no first-order content, which is how the illusionist reads sleep yoga's "awareness without content". The Map reads lucidity as an interface parameter and contentless awareness as consciousness less mediated; illusionism reads both as self-model outputs. The data do not choose, and the disagreement is noted honestly as a framework-boundary one, not refuted within illusionism's own terms.
-
-On what sustained first-person investigation should yield, Frankish's illusionism predicts that introspection goes on representing experience as phenomenal however carefully one looks—the illusion is exposed by a theory of those introspective representations, not dissolved by contemplative examination. [[filter-theory|Filter theory]] predicts that reduced filtering reveals consciousness more clearly. Contemplative reports are consistent with the latter, but the illusionist accommodates them as self-model output, and remain hard to verify independently, so confirm neither side.
+Sleep adds nothing decisive to it. A habit of noticing that one is dreaming is what a self-model could learn, and a self-model could represent bare awareness with no other content. Nor do contemplative reports separate the views. Frankish expects the illusion to survive theoretical disbelief, yet allows that meditation might partly dispel it; filter theory expects practice to reveal consciousness more clearly. Practitioners' reports can be read either way, and the disagreement lies between frameworks.
 
 ## Relation to Site Perspective
 
-Sleep illuminates each of the Map's [[tenets]]:
+**[[tenets#^dualism|Dualism]]**: The same sleep stage can accompany reported experience or its denial, depending on local slow-wave activity. That is a success for the search for neural correlates, not a dissociation from neural activity. The Map's dualism is a commitment resting on other arguments, and it is compatible with these data ([[positions/consciousness-scope#^p-cs4|P-CS4]]).
 
-**[[tenets#^dualism|Dualism]]**: The same gross EEG stage—NREM Stage 3—can accompany reported experience or its absence, depending on local slow-wave distribution. That is a success for the neural-correlate programme, not a dissociation from neural activity: experience tracks local dynamics where coarse staging failed, as every production theory also predicts. The dualist reading rests elsewhere—on the computational/phenomenal binding distinction (within the limit condition 2 marks) and on the interface's independently engaging components, which resist identifying consciousness with one brain state.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: The Map reads a lucid dreamer's intention, and the signal that follows it, as mental causation. A physicalism that grants consciousness causal work expects the same, and an epiphenomenalist traces both to neural causes. The tenet rests mainly on the [[self-stultification|self-stultification argument]], not on sleep.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Lucid dreaming is the case where consciousness would operate causally during an offline state. The epiphenomenalist reads the trainability of lucidity as neuroplasticity: MILD-style induction regimes reshape prefrontal circuits, and the phenomenal accompaniment shifts along with them. The narrower point the Map presses is what initiates the regime—the practitioner's intention to notice, formed before the neural accommodation exists. That consideration is suggestive rather than decisive.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The Map conjectures that consciousness selects among outcomes physics leaves open, without causing collapse. Its preferred candidate is [[post-decoherence-selection|post-decoherence selection]], ranked above attention-mediated [[decoherence#Discrete Observation Mechanisms|quantum Zeno selection]]; neither has been shown to operate in brains. That selection lapses in dreamless sleep and resumes in REM is a further conjecture. It suggests that lucid dreams should look closer to waking attention than ordinary REM does. Demirel et al. found broad power reductions against wakefulness and minimal sensor-level differences from ordinary REM, which does not bear that out. Any theory on which insight returns could have shared the expectation, so the result counts little either way.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The Map's preferred candidate is [[post-decoherence-selection|post-decoherence selection]], ranked above attention-mediated [[decoherence#Discrete Observation Mechanisms|quantum Zeno selection]]; neither has been shown to operate in brains. On either, the Map conjectures that selection disengages during NREM, partially reengages in REM and engages more fully in lucid REM. This makes a testable prediction: lucid dreams should show neural signatures closer to waking attention, which the 2025 findings bear out. That signature is equally predicted by any theory on which metacognition returns during REM, so it is compatible with both interpretations and does not by itself adjudicate between them.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: Where is the indexical "I" if consciousness fully withdraws? Felt continuity on waking cannot answer, since every Everettian successor feels it too. If consciousness provides [[haecceity|indexical localisation]] and sleep has true blanks, then outcomes go unselected for hours or are settled without consciousness. The Map already allows [[prebiotic-collapse|collapse without observers]], so the second is available to it, but what then anchors the sleeper is an open problem. The [[sleep-consciousness-void#The Lockean Identity Puzzle|sleep consciousness void]] carries the question.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: Where is the indexical "I" when consciousness fully withdraws? Felt continuity on waking cannot answer—every Everett successor feels it too—and if consciousness provides [[haecceity|indexical localization]] yet no selection occurred through dreamless sleep, the selection mechanism above faces either hours of unselected branching or selection without consciousness. Sleep is an open problem for the Map's indexical commitments rather than support for them; the [[sleep-consciousness-void#The Lockean Identity Puzzle|sleep consciousness void]] carries the question.
-
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The complexity of sleep defies simple models. "Sleep is unconsciousness" is false. Whether experience is reported depends on local slow-wave distribution, not stage label—a distinction simple models would miss. Contemplative reports of awareness through "unconscious" states suggest evidence third-person methods may not detect.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: "Sleep is unconsciousness" is simple and, on the reports, wrong. That was settled by evidence, not by a preference for complexity. Where reports run out, parsimony cannot decide for or against awareness in dreamless sleep, or for or against the Map's reading.
 
 ## What Would Challenge This View?
 
-The Map's interpretation would face difficulty if:
+Because the interface reading adapts to whatever correlates are found, most sleep results cannot test it. These would count against it, or against parts of it:
 
-1. **The posterior hot zone correlation breaks down.** If dreaming occurs without hot zone activation, or hot zone activity without dreaming is common, the dissociation argument weakens.
+1. **Blanks prove real.** If a validated marker of experience, tested where report is possible, showed that experience is wholly absent in some sleep, the view that sleep only disconnects consciousness would lose ground.
 
-2. **Memory consolidation proves to require experience.** If evidence emerged that consolidation involves fleeting micro-experiences, the dissociation collapses.
+2. **A physicalist theory predicts the details.** If one theory predicted in advance, from neural data alone, when experience occurs in sleep and what it is like, the interface would have nothing left to explain here except the hard problem.
 
-3. **Sleep yoga reports prove systematically unreliable.** If neuroimaging showed claimed "awareness during dreamless sleep" involved undetected dreaming or waking, the filter theory's most distinctive first-person evidence—currently unverified—would collapse.
+3. **Contemplative reports fail under recording.** If claimed awareness in deep sleep always coincided with waking or dreaming activity, filter theory would lose its most distinctive evidence from sleep, which is already weak.
 
-4. **Lucid dreaming proves untrainable beyond placebo.** If lucid dreaming frequency reflects stable traits rather than learnable skills, the evidence for bidirectional interaction weakens.
+4. **Consolidation proves to involve experience.** That would remove the example of computational binding without phenomenal binding, though no present method separates unfelt processing from processing felt but unreported.
 
-5. **The bandwidth limitation proves contingent.** If dreams involve genuinely parallel experience, the ~10 bits/second limitation would be waking-specific rather than consciousness-intrinsic.
+A breakdown of the hot-zone correlation would trouble the neural account more than the Map's.
 
 ## Further Reading
 
-- [[dream-consciousness]] — The phenomenology and philosophy of dream experience
-- [[consciousness-disruption-and-the-mind-brain-interface]] — How unconsciousness illuminates mind-brain relationships
-- [[episodic-memory]] — Memory systems affected by sleep consolidation, treated as a dual-domain capability across physical and non-physical sides
-- [[binding-problem]] — How distributed processing becomes unified experience
-- [[attention-as-interface]] — The proposed mechanism for consciousness-brain interaction
-- [[filter-theory]] — The transmission model that sleep evidence supports
-- [[illusionism]] — The eliminativist challenge and how sleep evidence bears on it
-- [[introspection]] — First-person access and its reliability across states
-- [[witness-consciousness]] — The observer that may persist through sleep yoga
-- [[decoherence]] — Quantum Zeno mechanism and sleep state transitions
-- [[haecceity]] — Indexical identity through the sleep-wake gap
-- [[hypnagogic-phenomenology-and-interface-modulation]] — The sleep-onset transition as a window into interface modulation
-- [[altered-states-of-consciousness]] — Sleep within the broader taxonomy of ASCs
-- [[sleep-memory-consolidation-consciousness-2026-01-18]] — Detailed research notes
-- [[capability-division-problem]] — Which capabilities belong to the brain and which to consciousness
-- [[sleep-consciousness-void|The Sleep Consciousness Void]] — Why waking cannot access dreaming and dreaming cannot access waking
+- [[consciousness-disruption-and-the-mind-brain-interface]] — How unconsciousness bears on mind-brain relationships
+- [[sleep-paralysis-and-interface-reassembly]] — The waking side of the transition
+- [[wakefulness-void]] — Reports of having been awake during recorded sleep
+- [[altered-states-of-consciousness]] — Sleep within the broader taxonomy
+- [[sleep-memory-consolidation-consciousness-2026-01-18]] — Research notes
 
 ## References
 
 1. Alcaraz-Sánchez, A. (2021). Awareness in the void: a micro-phenomenological exploration of conscious dreamless sleep. *Phenomenology and the Cognitive Sciences*, 22(4), 867-905. https://doi.org/10.1007/s11097-021-09743-0
-1. Demirel, Ç. et al. (2025). Electrophysiological correlates of lucid dreaming: Sensor and source level signatures. *Journal of Neuroscience*, 45(20), e2237242025.
-1. Evans-Wentz, W. Y. (1935). *Tibetan Yoga and Secret Doctrines*.
-1. Frankish, K. (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies*, 23(11-12), 11-39.
-1. Zheng, J., & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192-204.
 1. Cogitate Consortium (Ferrante, O., Gorska-Klimowska, U., et al.) (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*, 642(8066), 133-142. https://www.nature.com/articles/s41586-025-08888-1
-1. Siclari, F. et al. (2017). The neural correlates of dreaming. *Nature Neuroscience*, 20, 872-878.
+1. Demirel, Ç. et al. (2025). Electrophysiological correlates of lucid dreaming: Sensor and source level signatures. *Journal of Neuroscience*, 45(20), e2237242025.
+1. Dresler, M. et al. (2012). Neural correlates of dream lucidity obtained from contrasting lucid versus non-lucid REM sleep: A combined EEG/fMRI case study. *Sleep*, 35(7), 1017-1020. https://doi.org/10.5665/sleep.1974
+1. Evans-Wentz, W. Y. (1935). *Tibetan Yoga and Secret Doctrines*. Oxford University Press.
+1. Frankish, K. (2016). Illusionism as a theory of consciousness. *Journal of Consciousness Studies*, 23(11-12), 11-39.
 1. Geva-Sagiv, M., Mankin, E. A. et al. (2023). Augmenting hippocampal–prefrontal neuronal synchrony during sleep enhances memory consolidation in humans. *Nature Neuroscience*, 26, 1100-1110.
-1. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*.
+1. Lu, F. et al. (2025). Differential engagement of thalamic nuclei orchestrates consciousness states across anesthesia, sleep, and disorders of consciousness. *Communications Biology*, 8, 1784.
+1. Massimini, M. et al. (2005). Breakdown of cortical effective connectivity during sleep. *Science*, 309(5744), 2228-2232.
+1. Medeiros, S. L. S. et al. (2021). Cyclic alternation of quiet and active sleep states in the octopus. *iScience*, 24(4), 102223. https://doi.org/10.1016/j.isci.2021.102223
+1. Miao, A. et al. (2024). Brain clearance is reduced during sleep and anesthesia. *Nature Neuroscience*, 27(6), 1046-1050. https://doi.org/10.1038/s41593-024-01638-y
+1. Pophale, A. et al. (2023). Wake-like skin patterning and neural activity during octopus sleep. *Nature*, 619(7968), 129-134. https://doi.org/10.1038/s41586-023-06203-4
+1. Siclari, F., LaRocque, J. J., Postle, B. R., & Tononi, G. (2013). Assessing sleep consciousness within subjects using a serial awakening paradigm. *Frontiers in Psychology*, 4, 542. https://doi.org/10.3389/fpsyg.2013.00542
+1. Siclari, F. et al. (2017). The neural correlates of dreaming. *Nature Neuroscience*, 20, 872-878.
+1. Stumbrys, T., Erlacher, D., Schädlich, M., & Schredl, M. (2012). Induction of lucid dreams: A systematic review of evidence. *Consciousness and Cognition*, 21(3), 1456-1475. https://doi.org/10.1016/j.concog.2012.07.003
+1. Tallis, R. (2024). The Illusion of Illusionism. *Philosophy Now*, 161.
 1. Thompson, E. (2014). *Waking, Dreaming, Being: Self and Consciousness in Neuroscience, Meditation, and Philosophy*. Columbia University Press. Ch. 8, "Sleeping: Are We Conscious in Deep Sleep?"
 1. Tononi, G. & Cirelli, C. (2014). Sleep and the price of plasticity. *Neuron*, 81(1), 12-34.
-1. Massimini, M. et al. (2005). Breakdown of cortical effective connectivity during sleep. *Science*, 309(5744), 2228-2232.
-1. Lu, F. et al. (2025). Differential engagement of thalamic nuclei orchestrates consciousness states across anesthesia, sleep, and disorders of consciousness. *Communications Biology*, 8, 1784.
+1. Valli, K. et al. (2023). Subjective experiences during dexmedetomidine- or propofol-induced unresponsiveness and non-rapid eye movement sleep in healthy male subjects. *British Journal of Anaesthesia*, 131(2), 348-359. https://doi.org/10.1016/j.bja.2023.04.026
 1. Windt, J. M., Nielsen, T., & Thompson, E. (2016). Does consciousness disappear in dreamless sleep? *Trends in Cognitive Sciences*, 20(12), 871-882. https://doi.org/10.1016/j.tics.2016.09.006
+1. Wong, W. et al. (2020). The Dream Catcher experiment: blinded analyses failed to detect markers of dreaming consciousness in EEG spectral power. *Neuroscience of Consciousness*, 2020(1), niaa006. https://doi.org/10.1093/nc/niaa006
+1. Zheng, J., & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192-204.

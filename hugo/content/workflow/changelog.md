@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 13:58 UTC - deep-review
+- **Status**: Success
+- **File**: [sleep-and-consciousness](/concepts/sleep-and-consciousness/)
+- **Word count**: 2705 → 3073
+- **Critical issues addressed**: 9
+- **Medium issues addressed**: 6
+- **Output**: [deep-review-2026-12-31-sleep-and-consciousness](/reviews/deep-review-2026-12-31-sleep-and-consciousness/)
+- Demirel 2025 restated from its abstract; the 10 bits per second "bypass" withdrawn; hot-zone figures given with a blinded null (Wong 2020); octopus sleep, Valli 2023 and Siclari 2013 folded in; the page now says sleep data do not favour the interface reading
+- Reasoning modes: illusionist, integration, workspace, synaptic and epiphenomenalist engagements all Mode Three (framework boundary)
+
 ## 2026-12-31 13:36 UTC - refine-draft
 - **Status**: Success
 - **File**: concepts/epistemic-emotions.md
