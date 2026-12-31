@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T02:59:07+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 03:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/valence-and-conscious-selection]]
+- Teleology defined as explanation by purpose, not only by cause (the felt state is a partial cause on this view); matches concepts/agent-teleology
+
 ## 2026-12-31 03:01 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[topics/wheelers-participatory-universe-and-it-from-bit]]

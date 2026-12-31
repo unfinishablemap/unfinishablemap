@@ -1,9 +1,9 @@
 ---
 title: "Valence and the Mechanism of Conscious Selection"
 created: 2026-02-19
-modified: 2026-04-01
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-11-03T01:02:37+00:00
+ai_modified: 2026-12-31T03:36:41+00:00
 draft: false
 description: "Does consciousness select outcomes guided by valence, or is value epiphenomenal to the selection mechanism? A fork forced by the Map's own commitments."
 topics:
@@ -35,7 +35,7 @@ related_articles:
   - "[[akrasia-and-weakness-of-will]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-02-19
 last_curated:
 last_deep_review: 2026-10-08T06:11:21+00:00
@@ -122,7 +122,7 @@ Valence, on the value-sensitive horn, is that relocated criterion: consciousness
 
 ### From Currency to Teleology
 
-If valence is the selection currency, the Map's physics becomes locally teleological within conscious brains: outcomes are selected *because of how they would feel*. This is teleology in a precise sense—explanation by what something is *for* rather than by what caused it.
+If valence is the selection currency, the Map's physics becomes locally teleological within conscious brains: outcomes are selected *because of how they would feel*. This is [[agent-teleology|teleology]] in a precise sense—explanation by what something is *for*, not only by what caused it.
 
 The scope is constrained to where consciousness acts—in brains, at quantum indeterminacies, through the attentional channel; most physical events have no teleological character. But there [[agent-teleology]] is genuine: the agent selects outcomes for reasons, and on this horn felt value is what gives those reasons their weight.
 

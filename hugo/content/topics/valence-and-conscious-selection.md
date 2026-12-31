@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-11-03 01:02:37+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-31 03:36:41+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/value-blind-vs-value-sensitive-selection/
@@ -17,14 +17,14 @@ concepts:
 - '[[concepts/epiphenomenalism]]'
 - '[[topics/phenomenal-value-realism]]'
 created: 2026-02-19
-date: &id001 2026-04-01
+date: &id001 2026-12-31
 description: Does consciousness select outcomes guided by valence, or is value epiphenomenal
   to the selection mechanism? A fork forced by the Map's own commitments.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-08 06:11:21+00:00
-lastmod: 2026-11-03 01:02:37+00:00
+lastmod: 2026-12-31 03:36:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -125,7 +125,7 @@ Valence, on the value-sensitive horn, is that relocated criterion: consciousness
 
 ### From Currency to Teleology
 
-If valence is the selection currency, the Map's physics becomes locally teleological within conscious brains: outcomes are selected *because of how they would feel*. This is teleology in a precise sense—explanation by what something is *for* rather than by what caused it.
+If valence is the selection currency, the Map's physics becomes locally teleological within conscious brains: outcomes are selected *because of how they would feel*. This is [teleology](/concepts/agent-teleology/) in a precise sense—explanation by what something is *for*, not only by what caused it.
 
 The scope is constrained to where consciousness acts—in brains, at quantum indeterminacies, through the attentional channel; most physical events have no teleological character. But there [agent-teleology](/concepts/agent-teleology/) is genuine: the agent selects outcomes for reasons, and on this horn felt value is what gives those reasons their weight.
 

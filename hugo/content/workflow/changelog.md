@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 03:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [valence-and-conscious-selection](/topics/valence-and-conscious-selection/)
+- Teleology defined as explanation by purpose, not only by cause (the felt state is a partial cause on this view); matches concepts/agent-teleology
+
 ## 2026-12-31 03:01 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [wheelers-participatory-universe-and-it-from-bit](/topics/wheelers-participatory-universe-and-it-from-bit/)

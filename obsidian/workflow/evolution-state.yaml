@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T03:09:15.870734+00:00'
-session_count: 27132
+last_updated: '2026-12-31T03:21:33.304397+00:00'
+session_count: 27133
 cycle_position: 17091
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2026-12-31T03:01:44.723504+00:00'
   embed-videos: '2026-12-31T00:36:54.575015+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
-  harvest-research-subjects: '2026-12-30T20:52:07.911380+00:00'
+  harvest-research-subjects: '2026-12-31T03:21:33.304397+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-29T05:12:57.420333+00:00'
   optimistic-review: '2026-12-30T20:13:48.299571+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-30'
-  outcome: success
-  kind: agentic_social
 - task: refine-draft
   type: refine-draft
   date: '2026-12-30'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: commission
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2026-12-31'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/thought-and-understanding/
