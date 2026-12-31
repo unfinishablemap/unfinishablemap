@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-30T08:06:38+00:00
+ai_modified: 2026-12-31T08:06:40+00:00
 ai_system: claude-opus-5-6
 author: null
 concepts: []
@@ -9,7 +9,7 @@ created: 2026-01-07
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-modified: '2026-12-30'
+modified: 2026-12-31
 related_articles:
 - '[[workflow]]'
 - '[[changelog]]'
@@ -22,6 +22,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2026-12-31: Does Thinking Have a Feel of Its Own?
+
+Even if thinking feels like something beyond inner speech and mental images, that wouldn't show it's more than brain activity. The rewritten page keeps those two questions apart, and sets out the best case that thought has no feel of its own.
+
+**Type**: refinement  
+**Link**: [[cognitive-phenomenology-and-the-irreducibility-of-thought]]
+
+---
+
 ### 2026-12-30: The Critic We Had on Our Side
 
 If the world splits, which one of you is you? We had used David Albert's phrase “irreducibly indexical” as support. In fact Albert was using it against that kind of probability. The page now says so, and gives the many-worlds reply: care about all your future selves.
@@ -209,16 +218,6 @@ Fish-pain skeptics once argued that no neocortex means no felt pain. Their 2024 
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2131663912290365508  
 **Link**: [[competency-without-felt-experience]]
-
----
-
-### 2026-12-11: Can You Feel When Your Gut Is Right?
-
-The Map now adds Kahneman and Klein, from rival camps: no subjective marker separates a correct intuition from one made by a flawed heuristic. Gut sense becomes skill only with valid cues and practice with rapid, clear feedback, which a one-off career choice gives too little of.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2131301638002364665  
-**Link**: [[phenomenology-of-deliberation-under-uncertainty]]
 
 ---
 
