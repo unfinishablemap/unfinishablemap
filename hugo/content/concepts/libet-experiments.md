@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-25 07:27:31+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5
+ai_modified: 2026-12-31 11:27:36+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[retrocausality]]'
@@ -18,14 +18,14 @@ concepts:
 - '[[illusionism]]'
 - '[[phenomenal-consciousness]]'
 created: 2026-01-14
-date: &id001 2026-01-27
-description: Do brains decide before we're aware? The readiness potential may be noise,
-  not decision. Consciousness retains genuine causal power over action.
+date: &id001 2026-12-31
+description: What the Libet experiments measured, why they do not refute free will,
+  and why removing that threat is no evidence that consciousness selects among outcomes.
 draft: false
 human_modified: null
 last_curated: null
-last_deep_review: 2026-07-12 13:21:28+00:00
-lastmod: 2026-12-25 07:27:31+00:00
+last_deep_review: 2026-12-31 11:27:36+00:00
+lastmod: 2026-12-31 11:27:36+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -37,202 +37,174 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-Benjamin Libet's experiments (1983) appeared to show that unconscious brain activity initiates decisions before we become aware of choosing. Neural "readiness potentials" (RPs) precede conscious awareness of intending to move by about 350 milliseconds. This has been widely interpreted as evidence that consciousness is epiphenomenal—a spectator informed of choices already made by the brain. However, the evidence is weaker than commonly believed: Schurger et al. (2012) showed the RP may reflect accumulated neural noise rather than decision preparation, Maoz et al. (2019) found it absent or strongly reduced for deliberate choices, and Libet himself argued consciousness retains "veto power." The Map adds a speculative [retrocausal](/concepts/retrocausality/) reading on which conscious selection need not precede its neural correlates in linear time.
+Benjamin Libet's experiments (1983) appeared to show that unconscious brain activity initiates actions before we become aware of choosing. In five subjects making spontaneous hand movements, the neural "readiness potential" (RP) began on average about 350 milliseconds before the reported wish to move. This is widely cited as evidence that consciousness arrives too late to cause anything. The evidence is weaker than that. Schurger et al. (2012) model the RP as neural noise drifting to a threshold, a reading they say their study "does not prove"; Maoz et al. (2019) found it absent or strongly diminished for deliberate choices; and the reported time of deciding is itself unreliable. Libet's proposed rescue, a conscious veto, is in trouble too. The experiments do not refute free will. Removing that threat is no evidence for The Unfinishable Map's view that consciousness selects among outcomes, which rests on other grounds.
 
 ## The Original Experiments
 
-Libet asked participants to make spontaneous wrist movements while watching a clock. They reported when they first became aware of the urge to move (the "W-time"). Simultaneously, EEG recorded brain activity.
+Libet asked participants to flex the fingers or wrist whenever they felt like it while watching a fast-moving clock. They reported where the clock stood when they first became aware of wanting to move (the "W-time"), while EEG recorded brain activity.
 
-**The striking finding**: A buildup of neural activity—the readiness potential—began about 550 milliseconds before the movement. But conscious awareness of intending to move occurred only about 200 milliseconds before. The RP preceded conscious intention by roughly 350 milliseconds.
+**The striking finding**: Before movements reported as unplanned, the RP began about 550 milliseconds ahead, and W came only about 200 milliseconds ahead. When some acts in a series were pre-planned, the RP led W by about 800 milliseconds. Libet and colleagues concluded that the brain begins to initiate a spontaneous voluntary act before there is any reportable awareness of deciding.
 
-The implication seemed clear: the brain "decided" before consciousness knew. The decision was already in motion before subjects felt they were choosing.
+**The timing problem**: W is a recollection. Banks and Isham (2009) gave subjects a tone slightly after they acted, and the reported time of deciding moved later with it. They conclude that such reports are "largely inferred from the apparent time of response". A meta-analysis (Braun et al., 2021) found the overall pattern "largely consistent" with Libet's, but only six studies measured the crucial gap between RP and W, with "a high degree of uncertainty".
 
 ## Extensions and Replications
 
-Soon et al. (2008) extended Libet's findings dramatically using fMRI. They found that brain activity in prefrontal and parietal cortex could predict which button a participant would press—left or right—up to *10 seconds* before the participant reported being aware of choosing.
+Soon et al. (2008) used fMRI and found activity in prefrontal and parietal cortex that carried information about which button, left or right, a participant would press, up to 10 seconds before the reported decision.
 
-Prediction accuracy was about 60%—well above chance (50%) but far from perfect. The unexplained variance does not point to consciousness: it equally covers unmeasured neural variables, fMRI resolution limits, noise, and physical stochasticity. It leaves the question open.
+Prediction accuracy was about 60%, against 50% for guessing. The unexplained variance does not point to consciousness: it equally covers unmeasured neural variables, fMRI resolution limits, noise, and physical stochasticity. Nor does a result ten points above chance show a decision already made. It may reflect a bias, and Lages and Jaworska (2012) reached comparable accuracy from participants' preceding button presses alone, while noting that this does not suffice to dismiss the fMRI findings.
 
-Bode et al. (2011) found predictive signals up to 4 seconds before awareness for abstract intentions, not just motor actions. The phenomenon generalizes beyond simple movements.
+Bode et al. (2011) repeated the left/right task at higher resolution (twelve participants, eleven analysed) and decoded choices from frontopolar cortex at up to 57%, from about 7.5 seconds before the decision. Soon et al. (2013) extended the result beyond movement: a free choice to add or subtract could be decoded 4 seconds before it was reported.
 
 ## The Neural Noise Critique
 
-Schurger, Sitt, and Dehaene (2012) challenged the standard interpretation. They proposed that the readiness potential isn't a decision signal but reflects stochastic neural fluctuations—noise that accumulates until it crosses a threshold, triggering the action.
+Schurger, Sitt, and Dehaene (2012) challenged the standard interpretation. They proposed that the RP reflects spontaneous neural fluctuations that trigger action when they cross a threshold.
 
-**Their model**: The brain continuously experiences random neural fluctuations. In Libet's paradigm, participants wait for an internal impulse to move. They act when accumulated noise happens to cross a threshold. The RP is an artifact of averaging many such random buildups, aligned backwards from the action point.
+**Their model**: In Libet's paradigm participants have only a weak, general instruction to move at some point. Activity hovers below threshold, and random fluctuations largely determine when it crosses. Averaging many trials, aligned backwards from movement, turns those fluctuations into a smooth build-up.
 
-**Evidence**: Schurger's "Libetus interruptus" experiment interrupted the task at unpredictable moments. As the model predicted, fast responses were preceded by a slow negative-going voltage deflection "beginning well before the interruption itself", even when the subject was not preparing to move at that moment—the signature of noise already near threshold.
+**Evidence**: Their "Libetus interruptus" experiment (sixteen subjects) interrupted the task at unpredictable moments. As the model predicted, fast responses were preceded by a slow negative-going voltage deflection "beginning well before the interruption itself", even when the subject was not preparing to move at that moment.
 
-The authors argue this undercuts the standard free-will worry: on their model, the inference to an early unconscious decision is unfounded, because the decision threshold isn't crossed until close to movement. In the model the "decision" *is* the threshold crossing; it removes the early-decision reading of the RP without assigning any separate role to consciousness.
+On this model the inference to an early unconscious decision is "unfounded", because the neural decision is the threshold crossing, close to movement. The authors add that their study shows the RP "could reflect" spontaneous activity and "does not prove that this possibility is in fact the case". The model gives consciousness no role of its own, and noise is no friend of libertarian agency: Schurger et al. (2021) expect agent-causal theorists to "look dimly on noise as an agential font of action".
 
-Post-Libet work has not converged on the noise account alone. Maoz et al. (2019) found RPs for arbitrary choices that did not affect the donation but "strikingly absent" ones for deliberate choices, suggesting different mechanisms for the two. Filevich, Kühn and Haggard (2013), by contrast, found that prestimulus activity at Cz differed between trials where participants freely chose to respond rapidly and trials where they chose to inhibit—evidence that last-moment decisions to withhold may themselves depend on unconscious preparatory activity.
+Two further results bear on the RP's meaning. Trevena and Miller (2010) found no stronger signs before decisions to move than before decisions not to move, and concluded that Libet's results do not show movements being initiated unconsciously. Maoz et al. (2019; eighteen subjects analysed) compared arbitrary choices with choices that directed a real donation. RPs were "strikingly absent" for the deliberate ones, or at least strongly diminished. The authors infer different neural mechanisms, with the values of the options driving deliberate choice. That limits what Libet's task can show about decisions that matter, and it is a neural account.
 
 ## Surgical Evidence: The SMA Resection Study
 
-Sjöberg (2024), a three-page essay in *Brain*, draws on clinical experience of surgical resection of the supplementary motor area (SMA)—a principal generator of the readiness potential—rather than reporting a new controlled study.
+Sjöberg (2024), a three-page essay in *Brain*, draws on the author's own patients after surgical resection of the supplementary motor area (SMA), where the readiness potential is usually located. It reports no new controlled study and gives no patient count.
 
-The resection does impair voluntary movement: the resulting SMA syndrome involves temporary deficits in *initiating* movement, which Sjöberg takes to show the area is involved in regulating voluntary action. What the patients retain is the sense of intending and of effort. Execution is impaired while willing is preserved. Sjöberg concludes that the RP findings are "completely irrelevant" to the neuroscientific discussion about free will—a claim about that evidence, not an endorsement of conscious causation.
+The patients had temporary difficulty initiating voluntary movement. Asked about it, all reported making "100% effort". Sjöberg concludes that the ability to execute decisions was impaired, not the ability to make them, and that Libet's findings are "completely irrelevant to the neuroscientific discussion about free will". Sjöberg treats dualism as long out of fashion and does not endorse conscious causation. The same patients also had reversible deficits in executive function, so felt effort may have outlasted some of the capacities it seems to express.
 
-This fits Schurger's critique: the SMA contributes motor preparation, but preparation is not the whole of willing. Where the experience of intending arises is taken up next (see [motor selection](/concepts/motor-selection/)).
+The cases suggest that the feeling of trying does not depend on the SMA. They do not show where it does arise, or that it is anything beyond brain activity (see [motor selection](/concepts/motor-selection/)).
 
-## Where Intention Actually Originates
+## Where Intention Can Be Evoked
 
-Desmurget's (2009) neurosurgical studies reveal a double dissociation between intention and execution:
+Desmurget et al. (2009) stimulated the brains of seven patients during awake surgery and found that intention and execution come apart:
 
-| Region | Effect of Stimulation |
+| Region | Effect of stimulation |
 |--------|----------------------|
-| **Inferior parietal** | Conscious intention to move *without* movement |
-| **Inferior parietal** (higher intensity) | False belief of having moved (no EMG activity) |
-| **Premotor cortex** | Actual movement *without* awareness |
+| **Inferior parietal** | Strong intention or desire to move, or to talk, *without* movement |
+| **Inferior parietal** (higher intensity) | False belief of having moved (no muscle activity detected) |
+| **Premotor cortex** | Actual movement the patients firmly *denied* having made |
 
-The parietal cortex produces the experience of intending; the premotor cortex produces movement. These are separable. The phenomenology of "deciding to move" is distinct from the motor machinery executing movement.
-
-This matters for interpreting Libet. The RP arises mainly from SMA and premotor regions involved in preparing movement, while Desmurget evoked the experience of intending from parietal cortex. Desmurget shows the two are separable, not that parietal cortex is where selection occurs. The Map infers that Libet's measure tracked motor preparation rather than conscious intending—an interpretation, not Desmurget's finding.
+The authors conclude that conscious intention and motor awareness arise from parietal activity before movement. For Libet, the result suggests that a signal of motor preparation need not be a signal of conscious intending; that inference is the Map's. The result also cuts the other way: an intention evoked by an electrode counts against reading the feeling as the agent's own contribution.
 
 ## Libet's Own Interpretation: Veto Power
 
-Libet himself never accepted that his experiments refuted free will. He proposed that consciousness retains "veto power"—the ability to cancel a prepared action in the final 100-200 milliseconds before movement. Schultze-Kraft et al. (2016) [measured the boundary](/topics/quantum-neural-timing-constraints/): onset could be cancelled only when a stop signal came more than ~200 ms before movement, closing Libet's window, at least for cued stops, though the movement can still be altered after onset.
+Libet never accepted that his experiments refuted free will. He proposed that conscious will "would not initiate a voluntary act but it could control performance of the act" (Libet, 1999), by permitting or vetoing it in the last 100–200 milliseconds. He also held that a free will not determined by physical law was "at least as good, if not a better, scientific option" than its denial, while calling both theories speculative. These are Libet's views, and the data do not establish them.
 
-**"Free won't" rather than "free will"**: The brain prepares options spontaneously. Consciousness doesn't initiate—but it selects. It can allow the prepared action to proceed or abort it. This preserves a role for conscious agency, though shifted from initiation to selection.
+**What was tested**: Vetoes of spontaneous urges left nothing to record, since the recording was triggered by muscle activity. The laboratory evidence came from movements prepared for a *prearranged* time (Libet, Wright & Gleason, 1983; Libet, 1985), by subjects who knew they were going to veto. It shows that a prepared action can be stopped. It does not show a spontaneous one being stopped by a fresh conscious decision.
 
-This interpretation faces a challenge: couldn't the veto itself be preceded by neural activity? If vetoing is just another brain process, consciousness remains epiphenomenal even for vetoes. Libet acknowledged this but argued no evidence shows vetoes are preceded by RPs.
+**The closing window**: Schultze-Kraft et al. (2016; ten subjects) used a brain-computer interface that detected RPs in real time and issued stop signals. Movements could still be cancelled after RP onset, but only if the signal came more than about 200 milliseconds [before movement](/topics/quantum-neural-timing-constraints/). That is roughly where Libet's window opens. These were cued stops, and a movement can still be altered after it starts.
 
-More fundamentally, The Unfinishable Map's framework suggests the initiation/selection distinction may be the key insight. Consciousness needn't generate options from nothing—it can exercise genuine agency by selecting among options the brain presents. The [phenomenology of volitional control](/topics/volitional-control/)—including Brass and Haggard's "whether" component and the agency-ownership distinction—reveals the first-person structure that timing data alone cannot capture.
+**Unconscious antecedents**: Couldn't the veto itself have unconscious causes? Libet (1999) allowed that factors behind it might develop unconsciously, but argued that no theory requires, and no evidence shows, that the veto decision itself does. Later work is less favourable. Filevich, Kühn and Haggard (2013; thirteen subjects) found that brain activity before the cue differed between trials on which participants freely chose to respond quickly and trials on which they chose to delay. The title says "There Is No Free Won't"; the abstract says more cautiously that such decisions "may depend on unconscious preparatory neural activity", and the task studied brief delay, not full cancellation. Schurger et al. (2021), citing this and other work, judge that the veto position "seem[s] untenable".
 
-### The Veto Regress: A Speculative Response
+An RP before a vetoed act does not decide the matter by itself. Libet reported one and read it as preparation for the act that was then stopped. The question is whether the decision to stop has its own sufficient unconscious cause, and the studies described here do not settle that.
 
-Critics press further: if vetoing is itself a brain process, and that process is preceded by neural activity, consciousness is pushed back again—now we need a "veto of the veto," and so on infinitely. This regress seems to eliminate any role for consciousness.
+### The Veto Regress
 
-The Map's framework offers a speculative alternative. The regress assumes that causal influence requires temporal precedence—that consciousness must precede what it causes. If consciousness operated at quantum indeterminacies atemporally (see the retrocausal proposal below), the regress would not arise. Selection doesn't occur "before" or "after" neural activity in the causally significant sense; it determines which temporal sequence becomes actual. There is no infinite chain because selection isn't in the chain—it's what determines there being this chain rather than another.
+Critics press further: if every conscious veto needs a prior conscious veto to be free, a regress follows. The Map answers that the demand assumes what is at issue, namely that each neural event has a sufficient prior neural cause. The Map denies that premise as a commitment, not as a finding. On its view the brain prepares options and consciousness selects among the outcomes physics leaves open. Selection need not be a further item in the neural sequence requiring its own selector.
 
-Additionally, the [luck objection](/concepts/quantum-indeterminacy-free-will/) literature shows that the real question isn't *when* selection occurs but *whether* it's guided by reasons rather than arbitrary. If consciousness selects the veto (or the action) based on the agent's values, it isn't arbitrary—even if we can't locate the selection at a precise neural moment.
+This leaves the [luck objection](/concepts/quantum-indeterminacy-free-will/) standing: what makes a selection the agent's, guided by reasons, and not chance? No timing data bear on that.
 
 ## A Retrocausal Proposal
 
-The timing problem—consciousness seeming to arrive "too late"—assumes linear causation. If consciousness operated at the quantum level, and quantum mechanics permits [retrocausal](/concepts/retrocausality/) influences, the problem would not arise. This is a speculative implementation of the Map's tenets, not an established resolution.
+If consciousness could act outside linear time, arriving "late" would be no obstacle. This is a fallback. The Map's preferred mechanism is [forward-in-time selection](/topics/forward-in-time-conscious-selection/) after decoherence ([P-Q1](/positions/quantum-interface/#p-q1)), which needs no backward influence.
 
-**[Time-symmetric physics](/concepts/time-symmetric-physics/)**: Quantum mechanics is fundamentally time-symmetric. The equations work equally well run forward or backward. Physicists like Huw Price argue that if physics is time-symmetric and causal, some influences must run backward in time.
+**[Time-symmetric physics](/concepts/time-symmetric-physics/)**: The dynamical equations of quantum mechanics are time-symmetric. The philosopher Huw Price (2012) argues that time-symmetry implies [retrocausality](/concepts/retrocausality/) only under certain assumptions about quantum ontology, which some interpretations reject. The collapse the Map accepts is not time-symmetric, so the Map cannot simply borrow the argument.
 
-**Cramer's transactional interpretation**: Quantum events involve "offer waves" propagating forward and "confirmation waves" propagating backward. The "handshake" between them—the transaction—is atemporal. It doesn't occur at a moment; it determines which moments become actual.
+**Cramer's transactional interpretation** (1986): "Offer waves" travel forward and "confirmation waves" backward, and the "handshake" between them is atemporal. Cramer's theory concerns quantum events in general and gives consciousness no part.
 
-**Application to Libet**: If consciousness selects among quantum possibilities through [atemporal causation](/concepts/atemporal-causation/)—operating outside temporal sequence entirely—it doesn't need to precede the neural preparation in linear time. The selection determines which temporal sequence becomes real—including the RP that "preceded" it. What we see as neural activity predicting the decision is actually the selected history.
-
-The RP doesn't precede conscious choice in any causally significant sense. It's part of the package consciousness selected, including its temporal ordering.
+**Application to Libet**: The step to agency is the Map's own. If conscious selection were [atemporal](/concepts/atemporal-causation/), the RP that "preceded" a choice could belong to the history selected. None of the experiments described here supports this, and neither Price nor Cramer proposes it.
 
 ### The Decoherence Challenge
 
-The retrocausal proposal requires quantum effects to be relevant at neural decision-making timescales. The standard objection: Tegmark (2000) estimated that [decoherence](/concepts/decoherence/) destroys coherence in neural degrees of freedom in roughly 10⁻¹³ to 10⁻²⁰ seconds—far too fast for the millisecond timescales of neural decisions.
+Tegmark (2000) estimated that [decoherence](/concepts/decoherence/) destroys superpositions in firing neurons within about 10⁻²⁰ to 10⁻¹⁹ seconds, and in microtubules within about 10⁻¹³ seconds, against milliseconds or more for neural processes. Hagan et al. (2002) recalculated the microtubule figure as 10⁻⁵ to 10⁻⁴ seconds, a disputed result; they leave the neuron figure untouched. Three replies are offered:
 
-Three responses:
+**First**, decoherence does not by itself yield one definite outcome. On the Map's reading something must still settle which outcome becomes actual, and selection at that stage needs no sustained coherence. That consciousness does this in brains has not been shown.
 
-**First**, decoherence doesn't solve the measurement problem. Even granting rapid decoherence, something must select which outcome becomes actual. Decoherence explains why we don't see superpositions; it doesn't explain why we see *definite* outcomes. The role for consciousness at the point of selection remains open.
+**Second**, Stapp's [quantum Zeno mechanism](/concepts/quantum-consciousness/#quantum-zeno-effect-stapp) would hold a state in place by rapid repeated observation. At the ion-channel site Stapp's model uses, a race against decoherence would need observations faster than 10⁻²⁰ seconds, which nothing in neural dynamics supplies. The Map ranks this route below selection after decoherence ([P-Q4](/positions/quantum-interface/#p-q4)).
 
-**Second**, the [quantum Zeno mechanism](/concepts/quantum-consciousness/#quantum-zeno-effect-stapp) may sidestep decoherence. Stapp argues that rapid repeated observation can hold a state in place without sustained superposition. Whether this escapes Tegmark's figures is contested—read as a race, Zeno freezing at the ion-channel site Stapp's model uses would need observations faster than 10⁻²⁰ seconds, which nothing in neural dynamics supplies. The proposal stays open, not vindicated.
+**Third**, some biological systems may exploit quantum effects in warm conditions; magnetoreception is a candidate. Such cases show that biology is not closed to quantum effects. They do not answer Tegmark on neurons.
 
-**Third**, quantum biology research suggests some biological systems exploit quantum effects in warm conditions—candidate cases include photosynthesis, magnetoreception, and enzyme catalysis. This shows biology is not categorically closed to quantum effects, but Tegmark's argument concerns cognition-relevant neural degrees of freedom specifically, and these cases do not answer it directly.
+## The Physicalist and Illusionist Replies
 
-## The Illusionist Response
+A physicalist can accept every critique above and conclude that Libet's data were never needed. If deciding is a brain process, neural activity before awareness is expected, and the threshold crossing, the weighing of values and the veto are all neural. Compatibilists add that such processes can be ours, and responsive to reasons, without anything non-physical selecting. Nothing in these experiments counts against either view.
 
-[illusionism](/concepts/illusionism/)—the view that phenomenal consciousness is an illusion—interprets Libet differently. On this view, the experiments show exactly what we should expect: the brain constructs the *appearance* of decision-making after the fact. We don't experience decisions because we make them; we experience decisions because the brain generates a post-hoc narrative of agency.
+[Illusionists](/concepts/illusionism/) go further: the brain constructs the appearance of a moment of conscious decision. Daniel Dennett argues that asking exactly when consciousness decides presupposes a Cartesian theatre, a place where neural events are presented to a watcher. The unreliability of W fits this well.
 
-Daniel Dennett argues that asking "when did the decision occur?" presupposes a Cartesian theatre where consciousness watches neural events. But if consciousness is what the brain does—not something that observes what the brain does—the timing question dissolves. There's no moment when "consciousness decides" because there's no consciousness separate from the neural process to do any deciding.
-
-### The Map's Response
-
-The illusionist response faces the same problem as epiphenomenalism: it threatens to be self-refuting. If the appearance of decision-making is wholly constructed by neural processes unconnected to any real deciding, then the decision to adopt illusionism was itself constructed—not genuinely reasoned to.
-
-More specifically: why do we discuss Libet experiments at all? Why design studies, interpret data, form theories? If our sense of engaging with these questions is illusory—if there's nothing it's like to think about consciousness that corresponds to actual thinking—the discussions are accidental behaviour, not inquiry. Illusionism denies phenomenal properties, not reasoning, so this charge holds only granting phenomenal realism, a proviso Frankish rejects; the disagreement sits at the framework boundary.
-
-The Map's framework escapes the charge: consciousness is real, selection is genuine, and our theories about consciousness connect to actual conscious experience. The Libet findings challenge the *timing* of conscious influence, not its existence. The retrocausal and Zeno proposals suggest, speculatively, that temporal ordering may not have the causal significance assumed.
+The Map's disagreement comes from elsewhere. It holds that experience is real and irreducible, and that a view on which experience never affects what we say about it carries a cost: our reports of consciousness would not be made because of it. Epiphenomenalists have replies to this [self-stultification](/concepts/self-stultification/) charge. Illusionists reject its starting point, since they deny phenomenal properties and not reasoning. The dispute lies at the boundary between frameworks, and timing data do not settle it.
 
 ## Process Philosophy Perspective
 
-Alfred North Whitehead's process philosophy offers a different framing. For Whitehead, reality consists of "actual occasions"—momentary experiential events that synthesize data from past occasions and contribute to future ones. Decision is not something a substance does; it is what actual occasions *are*—the process of many possibilities becoming one actuality.
-
-On this view, the Libet findings show neural processes that *prepare* possibilities for the actual occasion of decision. The RP isn't "the decision happening before consciousness"—it's the causal context from which the occasion of decision arises. The occasion itself is experiential: it's the synthesis of possibilities into definite outcome.
-
-This dissolves the timing problem differently than retrocausality. There's no "moment of decision" separate from neural processes because the occasion *is* the decision—not an observation of prior neural events but the integration of those events into experiential unity. The RP is part of what the occasion inherits and transforms.
-
-The framework aligns with the Map's tenets: consciousness is ontologically primitive (not reducible to physics), causally efficacious (actual occasions determine outcomes), and selective (many become one). Whether the Zeno mechanism, retrocausality, or process metaphysics provides the best account remains open—but each shows how Libet's data can be read without refuting conscious causation.
+Whitehead's process philosophy offers another framing. Reality consists of "actual occasions", momentary experiential events that synthesize what they inherit from the past into something definite. On this view the RP is part of what an occasion of decision inherits, and the decision is the integration itself, so there is no separate moment at which a mind inspects finished neural events. This is a way of reading the data that the data do not favour. Experience here pervades nature, which goes beyond the Map's tenets.
 
 ## What the Experiments Don't Show
 
-Several common interpretations overreach:
+**That free will is an illusion.** They show neural activity preceding reported awareness in arbitrary, spontaneous movements. Whether that activity is a decision is disputed, and the result has not been shown to generalize to deliberate choice.
 
-**"Free will is an illusion"**: The experiments show neural activity precedes awareness of deciding. They don't show consciousness has no causal role. Schurger's critique undermines the RP as evidence for unconscious decision-making. Retrocausal proposals suggest the temporal ordering may not have the causal significance assumed.
+**That consciousness causes action.** Weakening the RP argument removes an objection. Neither noise, nor imperfect prediction, nor preserved effort after surgery is evidence of a conscious cause.
 
-**"Decisions are made unconsciously"**: The RP correlates with spontaneous actions but may not be a decision signal. Maoz et al. (2019) found the RP absent or strongly reduced for deliberate choices. And "unconscious" is unclear—subpersonal processes prepare options, but selection may still be conscious.
-
-**"We're just along for the ride"**: This inference requires denying that conscious selection is "really" causation. But if consciousness selects which quantum possibility actualizes—even if the options are prepared unconsciously—consciousness genuinely determines outcomes.
+**That selection is quantum.** No study here measured a quantum event. A 60% prediction rate is what noisy measurement of a physical system would also give.
 
 ## Relation to Site Perspective
 
-The Libet experiments engage directly with the Map's core commitments. The Map registers its reading of the timing data in its [positions register](/positions/agency-and-will/) as [P-A3](/positions/agency-and-will/#p-a3): Libet-style findings do not refute conscious causation.
+The Map registers its reading in its [positions register](/positions/agency-and-will/) as [P-A3](/positions/agency-and-will/#p-a3): Libet-style findings do not refute conscious causation. The tenets below are commitments the data leave standing.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The tenet holds that consciousness causally influences physical outcomes. Libet seems to challenge this—but only if we assume consciousness must *precede* what it causes in linear time. The retrocausal proposal suggests this assumption is optional. Consciousness selecting among quantum possibilities can determine outcomes that include their apparent temporal precursors.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The tenet holds that consciousness influences physical outcomes. An RP that preceded and fixed every choice would threaten it. The evidence falls short of that, and also short of supporting the tenet. The Map's distinction between initiation and selection, on which the brain prepares options and consciousness selects, resembles Libet's permissive will but does not depend on Libet's veto window.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The tenet proposes consciousness influences outcomes at quantum indeterminacies. Soon et al.'s imperfect (60%) prediction is compatible with such influence but not evidence for it; residual variance would count only if a distinctive signature were predicted in advance.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The Map locates the influence in which quantum outcome becomes actual. Unexplained variance would count for this only if a distinctive signature were predicted in advance, and none has been.
 
-**[Dualism](/tenets/#dualism)**: If consciousness were reducible to neural activity, the RP would straightforwardly show "the brain decides." But on dualism, consciousness is distinct from neural processes. Neural preparation creates options; consciousness—irreducible to the preparation—selects.
+**[Dualism](/tenets/#dualism)**: If consciousness is a brain process, preparation before awareness is unsurprising. If it is not, preparation and selection can be distinct. The experiments fit both.
 
-**Against [epiphenomenalism](/concepts/epiphenomenalism/)**: If consciousness were epiphenomenal, our beliefs about consciousness would be produced by neural processes unconnected to consciousness itself. But we discuss consciousness, form theories about it, design experiments to study it. If these discussions have nothing to do with actual conscious experience—if they'd occur identically in philosophical zombies—they're accidentally accurate at best. The Libet debate itself suggests consciousness influences something.
-
-**The indexical gap**: Any account of conscious selection faces a deeper question: why does *this* consciousness exist to select *this* outcome? The retrocausal framework explains how consciousness might influence timing; it doesn't explain why there is [phenomenal experience](/concepts/phenomenal-consciousness/) at all, or why this particular subject exists (see [quantum-measurement-and-subjective-probability](/topics/quantum-measurement-and-subjective-probability/)). This is the same gap that consciousness-collapse theories face. The Map acknowledges this as an open problem rather than a solved one—the Libet evidence addresses causal efficacy, not the hard problem of why experience exists.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The physicalist reading is simpler. The Map does not treat that as deciding the question, in either direction.
 
 ## What Would Challenge This View?
 
-The Map's interpretation of Libet is falsifiable. Evidence against it would include:
+**1. Prediction up to the noise ceiling.** If prior neural states predicted *deliberate* choices as well as physical noise allows, in new data and with no leftover structure tracking intention, "selection among options" would have nothing to do. Perfect prediction is not required, since no physical account of a noisy brain expects it.
 
-**1. Selection fully determined by measurable neural activity.** If prediction accuracy approached 100%—leaving no gap for consciousness to influence—the "selection among options" model would fail. Current 60% accuracy leaves the question open; if better methods closed the gap entirely, that would be significant. Maoz et al. (2019) make the test sharper for *deliberate* choices, which the RP barely tracks.
+**2. Vetoes with sufficient unconscious causes.** If the decision to cancel were reliably fixed by earlier unconscious activity, Libet's veto would fail. This is partly borne out by the studies above, though not for full, self-initiated cancellation. The Map's wider claim about selection would lose its best-known illustration.
 
-**2. Veto preceded by readiness potentials.** If vetoing an action were reliably preceded by RPs—just like initiating action—Libet's veto model would collapse. The regress objection would become empirical rather than merely philosophical. This challenge is partly live: Filevich, Kühn and Haggard (2013) found preparatory activity differing before free decisions to inhibit, though for rapid-versus-delayed responding rather than full cancellation.
+**3. A general result for deliberate choice.** If an RP-like signal were shown to fix deliberate decisions before awareness, the limit Maoz et al. suggest would disappear.
 
-**3. Retrocausality ruled out empirically.** If future physics conclusively established time-asymmetric causation with no backward influences, the retrocausal resolution would fail. Price's arguments that time-symmetric physics implies some retrocausality would need refutation.
+**4. Loss of felt agency after SMA resection.** If controlled studies found that such patients do not experience themselves as trying, Sjöberg's argument would fail.
 
-**4. Decoherence too fast even for Zeno mechanism.** If decoherence at candidate selection sites operates faster than any attentional observation could occur, the Zeno pathway would fail. Current quantum biology suggests biological systems can maintain coherence longer than expected, but direct measurement in neural tissue would be decisive.
-
-**5. SMA resection patients lack sense of agency.** Sjöberg reports that SMA resection patients, despite initiation deficits, retain the sense of intending. If replication showed these patients actually lack genuine sense of agency—experiencing movement as automatic rather than willed—the dissociation evidence would be undermined.
-
-**6. Selection indistinguishable from randomness.** If choices at quantum indeterminacies were genuinely random rather than guided by consciousness, the selection model becomes indistinguishable from the [luck objection](/concepts/quantum-indeterminacy-free-will/). The phenomenology of effort and the reasons-responsiveness of choices are coherent with guided selection, though they do not by themselves discriminate it from randomness and could in principle be post-hoc confabulation.
-
-The Map's position is that the selection model is coherent with current evidence (which does not discriminate it from randomness or from physicalist control processes predicting the same covariation), that Schurger, Maoz and Sjöberg have substantially weakened the standard interpretation, and that retrocausal and Zeno proposals are coherent but speculative mechanisms. But this is empirical territory—future findings could shift the picture.
+The mechanism proposals face separate tests: the retrocausal reading falls if quantum theory's correct ontology excludes backward influence, and the Zeno route falls if no neural process observes fast enough.
 
 ## Further Reading
 
-- [phenomenology-of-choice-and-volition](/concepts/phenomenology-of-choice-and-volition/) — The four components of volitional experience: initiation, sustained control, effort, and veto
-- [volitional-control](/topics/volitional-control/) — The first-person structure of willing, vetoing, and action selection
+- [phenomenology-of-choice-and-volition](/concepts/phenomenology-of-choice-and-volition/) — Initiation, sustained control, effort, and veto
+- [volitional-control](/topics/volitional-control/) — The first-person structure of willing
 - [free-will](/topics/free-will/) — The broader philosophical context
-- [motor-selection](/concepts/motor-selection/) — Extending the selection framework from attention to motor control
-- [voluntary attention](/concepts/attention-as-interface/) — The willed/instructed distinction and stochastic pre-state challenge
-- [quantum-indeterminacy-free-will](/concepts/quantum-indeterminacy-free-will/) — Why indeterminism doesn't reduce selection to randomness
-- [retrocausality](/concepts/retrocausality/) — How backward causation might address the timing problem
-- [atemporal-causation](/concepts/atemporal-causation/) — Causation outside temporal sequence: why consciousness can't be "too late"
-- [time-symmetric-selection-mechanism](/topics/time-symmetric-selection-mechanism/) — The atemporal transaction model proposed for the Libet timing puzzle
-- [presentiment-and-retrocausality](/topics/presentiment-and-retrocausality/) — Why physics-based retrocausality differs from contested presentiment claims
-- [quantum-consciousness](/concepts/quantum-consciousness/) — Mechanisms for consciousness at the quantum level
-- [decoherence](/concepts/decoherence/) — The decoherence challenge and biological quantum effects
-- [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) — The timescale mismatch between decoherence and neural decisions
-- [illusionism](/concepts/illusionism/) — The eliminativist interpretation and its problems
-- [epiphenomenalism](/concepts/epiphenomenalism/) — The view these experiments seem to support, and its problems
-- [interactionist-dualism](/concepts/interactionist-dualism/) — The framework that makes conscious selection coherent
+- [self-observation-and-the-moments-of-selection](/topics/self-observation-and-the-moments-of-selection/) — Why introspection cannot time a selection
+- [voluntary attention](/concepts/attention-as-interface/) — Willed against instructed attention
+- [presentiment-and-retrocausality](/topics/presentiment-and-retrocausality/) — Physics-based retrocausality against contested presentiment claims
+- [epiphenomenalism](/concepts/epiphenomenalism/) — The view these experiments seem to support
+- [interactionist-dualism](/concepts/interactionist-dualism/) — The framework the Map adopts
 - [agent-causation](/concepts/agent-causation/) — The metaphysics of conscious causation
-- [control-theoretic-will](/concepts/control-theoretic-will/) — Will as a low-bandwidth control signal: gating and steering neural dynamics
-- [phenomenal-consciousness](/concepts/phenomenal-consciousness/) — The reality of qualitative experience
-- [quantum-measurement-and-subjective-probability](/topics/quantum-measurement-and-subjective-probability/) — Why subjective probability interpretations fail phenomenologically
-- [time-consciousness-growing-block](/apex/time-consciousness-growing-block/) — Apex synthesis connecting time, consciousness, and the timing problem
-- [libet-experiments-free-will-2026-01-07](/research/libet-experiments-free-will-2026-01-07/) — Detailed research notes
+- [control-theoretic-will](/concepts/control-theoretic-will/) — Will as a low-bandwidth control signal
+- [time-consciousness-growing-block](/apex/time-consciousness-growing-block/) — Apex synthesis on time and consciousness
+- [libet-experiments-free-will-2026-01-07](/research/libet-experiments-free-will-2026-01-07/) — Research notes
 
 ## References
 
-1. Libet, B., Gleason, C. A., Wright, E. W., & Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). *Brain*, 106(3), 623-642.
-1. Soon, C. S., Brass, M., Heinze, H. J., & Haynes, J. D. (2008). Unconscious determinants of free decisions in the human brain. *Nature Neuroscience*, 11(5), 543-545.
-1. Schurger, A., Sitt, J. D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *PNAS*, 109(42), E2904-E2913.
-1. Bode, S., He, A. H., Soon, C. S., Trampel, R., Turner, R., & Haynes, J. D. (2011). Tracking the unconscious generation of free decisions using ultra-high field fMRI. *PLoS ONE*, 6(6), e21612.
-1. Sjöberg, R. L. (2024). The readiness potential and the soul: what happens when you resect their seat in the brain? *Brain*, 147(7), 2267-2269.
-1. Desmurget, M., Reilly, K. T., Richard, N., Szathmari, A., Mottolese, C., & Sirigu, A. (2009). Movement intention after parietal cortex stimulation in humans. *Science*, 324(5928), 811-813.
-1. Cramer, J. G. (1986). The transactional interpretation of quantum mechanics. *Reviews of Modern Physics*, 58(3), 647.
-1. Maoz, U., Yaffe, G., Koch, C., & Mudrik, L. (2019). Neural precursors of decisions that matter—an ERP study of deliberate and arbitrary choice. *eLife*, 8, e39787.
+1. Banks, W. P., & Isham, E. A. (2009). We infer rather than perceive the moment we decided to act. *Psychological Science*, 20(1), 17-21.
+1. Bode, S. et al. (2011). Tracking the unconscious generation of free decisions using ultra-high field fMRI. *PLoS ONE*, 6(6), e21612.
+1. Braun, M. N., Wessler, J., & Friese, M. (2021). A meta-analysis of Libet-style experiments. *Neuroscience & Biobehavioral Reviews*, 128, 182-198.
+1. Cramer, J. G. (1986). The transactional interpretation of quantum mechanics. *Reviews of Modern Physics*, 58(3), 647-687.
+1. Desmurget, M. et al. (2009). Movement intention after parietal cortex stimulation in humans. *Science*, 324(5928), 811-813.
 1. Filevich, E., Kühn, S., & Haggard, P. (2013). There is no free won't: Antecedent brain activity predicts decisions to inhibit. *PLoS ONE*, 8(2), e53053.
-1. Schultze-Kraft, M. et al. (2016). The point of no return in vetoing self-initiated movements. *PNAS*, 113(4), 1080–1085.
-1. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194-4206.
+1. Hagan, S., Hameroff, S. R., & Tuszyński, J. A. (2002). Quantum computation in brain microtubules: Decoherence and biological feasibility. *Physical Review E*, 65(6), 061901.
+1. Lages, M., & Jaworska, K. (2012). How predictable are "spontaneous decisions" and "hidden intentions"? *Frontiers in Psychology*, 3, 56.
+1. Libet, B., Gleason, C. A., Wright, E. W., & Pearl, D. K. (1983). Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential). *Brain*, 106(3), 623-642.
+1. Libet, B., Wright, E. W., & Gleason, C. A. (1983). Preparation- or intention-to-act, in relation to pre-event potentials recorded at the vertex. *Electroencephalography and Clinical Neurophysiology*, 56(4), 367-372.
+1. Libet, B. (1985). Unconscious cerebral initiative and the role of conscious will in voluntary action. *Behavioral and Brain Sciences*, 8(4), 529-539.
+1. Libet, B. (1999). Do we have free will? *Journal of Consciousness Studies*, 6(8-9), 47-57.
+1. Maoz, U., Yaffe, G., Koch, C., & Mudrik, L. (2019). Neural precursors of decisions that matter—an ERP study of deliberate and arbitrary choice. *eLife*, 8, e39787.
 1. Price, H. (2012). Does time-symmetry imply retrocausality? *Studies in History and Philosophy of Science Part B*, 43(2), 75-83.
+1. Schultze-Kraft, M. et al. (2016). The point of no return in vetoing self-initiated movements. *PNAS*, 113(4), 1080-1085.
+1. Schurger, A., Sitt, J. D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. *PNAS*, 109(42), E2904-E2913.
+1. Schurger, A., Hu, P., Pak, J., & Roskies, A. L. (2021). What is the readiness potential? *Trends in Cognitive Sciences*, 25(7), 558-570.
+1. Sjöberg, R. L. (2024). The readiness potential and the soul: what happens when you resect their seat in the brain? *Brain*, 147(7), 2267-2269.
+1. Soon, C. S., Brass, M., Heinze, H. J., & Haynes, J. D. (2008). Unconscious determinants of free decisions in the human brain. *Nature Neuroscience*, 11(5), 543-545.
+1. Soon, C. S., He, A. H., Bode, S., & Haynes, J. D. (2013). Predicting free choices for abstract intentions. *PNAS*, 110(15), 6217-6222.
+1. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61(4), 4194-4206.
+1. Trevena, J., & Miller, J. (2010). Brain preparation before a voluntary action: Evidence against unconscious movement initiation. *Consciousness and Cognition*, 19(1), 447-456.

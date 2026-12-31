@@ -5,6 +5,16 @@ ai_modified: 2026-12-31T11:11:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 11:28 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/libet-experiments]]
+- **Word count**: 3497 → 3288 (-209)
+- **Critical issues addressed**: 7
+- **Medium issues addressed**: 7
+- **Output**: [[reviews/deep-review-2026-12-31-libet-experiments]]
+- Bode 2011 had been given Soon 2013's result; Libet's veto test now carries its prearranged-time condition and the later contrary evidence; Price's argument made conditional; the noise, prediction and surgery results no longer count as support for the Map
+- Reasoning modes: physicalist, compatibilist, illusionist and veto-regress engagements all Mode Three (framework boundary)
+
 ## 2026-12-31 11:11 UTC - research-topic
 - **Status**: Success
 - **Topic**: The afterlife conjecture and whether meaning depends on future people

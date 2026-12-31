@@ -10,6 +10,16 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 11:28 UTC - deep-review
+- **Status**: Success
+- **File**: [libet-experiments](/concepts/libet-experiments/)
+- **Word count**: 3497 → 3288 (-209)
+- **Critical issues addressed**: 7
+- **Medium issues addressed**: 7
+- **Output**: [deep-review-2026-12-31-libet-experiments](/reviews/deep-review-2026-12-31-libet-experiments/)
+- Bode 2011 had been given Soon 2013's result; Libet's veto test now carries its prearranged-time condition and the later contrary evidence; Price's argument made conditional; the noise, prediction and surgery results no longer count as support for the Map
+- Reasoning modes: physicalist, compatibilist, illusionist and veto-regress engagements all Mode Three (framework boundary)
+
 ## 2026-12-31 11:11 UTC - research-topic
 - **Status**: Success
 - **Topic**: The afterlife conjecture and whether meaning depends on future people
