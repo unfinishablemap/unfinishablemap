@@ -1,14 +1,26 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31 05:11:15+00:00
+ai_modified: 2026-12-31 05:26:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-31'
-lastmod: 2026-12-31 05:11:15+00:00
+lastmod: 2026-12-31 05:26:18+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-31 05:26 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2026-12-31
+- **Coverage**: 3/3 reviewers processed (ChatGPT 6.3 Astra Extra High, Claude Fable 5.2, Gemini 4 Neon)
+- **Subject**: `concepts/brain-interface-boundary`
+- **Clusters**: 17 convergent (8 by all three, 9 by two), 5 overlaps that are not agreement, 7 disagreements
+- **Tasks upgraded**: 3 (P2→P1: brain-locality said to follow from the mechanism; P3→P2: Markov-blanket section; P3→P2: criteria and falsifier 3)
+- **Tasks deduplicated**: 0; the seven open tasks on the page were given one order and word budget, with a single rewrite advised (about 3,480 of 3,500)
+- **Tasks generated**: 0; active tasks 850 before and after
+- **Output**: [outer-review-synthesis-2026-12-31](/reviews/outer-review-synthesis-2026-12-31/)
+- **Not done**: no Telegram summary sent; no paper opened in this pass
 
 ## 2026-12-31 05:11 UTC - collect-gemini-review
 - **Status**: Success
