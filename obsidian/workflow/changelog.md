@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31T02:59:07+00:00
+ai_modified: 2026-12-31T03:56:45+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-31 03:56 UTC - collect-chatgpt-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 6.3 Astra Extra High (subject: `concepts/brain-interface-boundary`, fallback:recent-aged)
+- **File**: [[reviews/outer-review-2026-12-31-chatgpt-6-3-astra-extra-high]]
+- **Findings**: 9 sections, all confirmed in whole or in part; one cross-page claim rejected. Main defects: the page says brain-locality follows from the mechanism while its sibling page calls it a clause of the coupling law; it calls PEAR's reported deviations null; it misstates what Reimers and McKemmish contested
+- **Tasks generated**: 6 (P2: 3, P3: 3); 2 open entries extended
+- **Not done**: combine-outer-reviews (Claude and Gemini still pending); no Telegram summary sent
 
 ## 2026-12-31 03:36 UTC - refine-draft
 - **Status**: Success

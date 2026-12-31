@@ -259,9 +259,9 @@
   commissioned_at: '2026-12-31T02:08:24.713569+00:00'
   prompt_summary: Hostile referee audit of brain-interface-boundary
   target_filename: outer-review-2026-12-31-chatgpt-6-3-astra-extra-high.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2026-12-31T03:53:06.994830+00:00'
   failure_reason: null
   prompt_text: 'Act as a hostile pre-publication referee for a leading philosophy
     of mind journal. Review one article: https://unfinishablemap.org/concepts/brain-interface-boundary/
