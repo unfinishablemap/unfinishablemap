@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-12-28 11:51:32+00:00
+ai_modified: 2026-12-31 10:06:56+00:00
 ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -32,7 +32,7 @@ concepts:
 - '[[knowledge-argument]]'
 - '[[phenomenology-vs-function-axis]]'
 created: 2026-01-16
-date: &id001 2026-12-28
+date: &id001 2026-12-31
 description: Is there something it's like to think, beyond sensory accompaniments?
   The debate bears on whether understanding requires phenomenal experience LLMs may
   lack.
@@ -40,7 +40,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-28 11:51:32+00:00
-lastmod: 2026-12-28 11:51:32+00:00
+lastmod: 2026-12-31 10:06:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -70,7 +70,7 @@ topics:
 
 Is there something it's like to *think*—not just to see, hear, or feel, but to understand, grasp a concept, or have a sudden insight? The debate over cognitive phenomenology asks whether thinking has phenomenal character irreducible to sensory accompaniments like inner speech or mental imagery. The question is open; the Map holds, tentatively, that it does.
 
-Two things do not follow from a yes. One is dualism: being irreducible to the *sensory* is not being irreducible to the *physical*. A physicalist can accept cognitive phenomenology, and a dualist can reject it, as William Robinson does (2004, 2011). The other is a verdict on machines, which needs the further premise that understanding *requires* a distinctive "what it's like" to grasping meaning ([discussed below](#the-phenomenal-constitution-thesis)).
+Two things do not follow from a yes. One is dualism: [being irreducible to the *sensory* is not being irreducible to the *physical*](/topics/cognitive-phenomenology-and-the-irreducibility-of-thought/). A physicalist can accept cognitive phenomenology, and a dualist can reject it, as William Robinson does (2004, 2011). The other is a verdict on machines, which needs the further premise that understanding *requires* a distinctive "what it's like" to grasping meaning ([discussed below](#the-phenomenal-constitution-thesis)).
 
 The case for cognitive phenomenology rests on phenomenal contrasts and dissociation cases, whose interpretation is contested. The Map's conclusions about AI and comparative cognition ([baseline-cognition](/concepts/baseline-cognition/)) are not evidence in it.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-23
-ai_modified: 2026-12-31 07:52:09+00:00
+ai_modified: 2026-12-31 10:06:56+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-30 07:56:17+00:00
-lastmod: 2026-12-31 07:52:09+00:00
+lastmod: 2026-12-31 10:06:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -73,7 +73,7 @@ Christopher Fuchs, QBism's founder, holds that the wave function tracks an agent
 
 **The indexical gap**: QBism presupposes that conscious agents have determinate experiences to update beliefs *about*. If quantum probabilities are beliefs about future experiences, the theory requires that consciousness already has definite experiential content. But whence this content? QBism treats consciousness as an epistemic stance—a user of quantum theory—without explaining why consciousness exists or why it experiences anything definite.
 
-Saying "belief updating occurs after measurement" assumes measurement yields an experience to form beliefs about. Expecting spin-up rather than spin-down is arguably itself an experiential state. If so, QBism's subjective probabilities presuppose a phenomenal determinacy they do not explain.
+Saying "belief updating occurs after measurement" assumes measurement yields an experience to form beliefs about. Expecting spin-up rather than spin-down is arguably itself an experiential state. If so, QBism's [subjective probabilities](/topics/quantum-measurement-and-subjective-probability/) presuppose a phenomenal determinacy they do not explain.
 
 Note that QBism's gap is primarily about the existence and content of consciousness, not specifically about the epistemic vs metaphysical thesis regarding indexical facts. A QBist might accept the epistemic thesis (indexical knowledge is irreducible) while denying the metaphysical thesis (indexical facts exist). But even on this weaker reading, QBism leaves unexplained why there is a knower here at all.
 

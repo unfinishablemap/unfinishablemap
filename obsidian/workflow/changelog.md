@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T05:26:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 10:06 UTC - coalesce
+- **Status**: Success
+- **Articles** (4): [[concepts/cognitive-phenomenology]], [[topics/indexical-identity-quantum-measurement]], [[concepts/pairing-problem]], [[topics/consciousness-and-integrated-information]]
+- Coalesce: no viable merge. 36 pages changed since 2026-12-30 22:07 UTC, 30,402 pairs compared; the 7 that fit a length limit share almost no subject (best similarity 0.06); of 37 at 0.30 or above the nearest is 741 words over (transactional-interpretation with time-symmetric-physics, kept apart before). Four close pairs that linked one way only now link both ways, at no word cost
+
 ## 2026-12-31 09:52 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/self-stultification]]

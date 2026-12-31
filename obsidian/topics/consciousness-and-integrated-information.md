@@ -4,7 +4,7 @@ description: "IIT identified integration as central to consciousness but erred i
 created: 2026-01-27
 modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-31T07:37:05+00:00
+ai_modified: 2026-12-31T10:06:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -147,7 +147,7 @@ Whitehead's framework treats integration as ontologically basic—not a property
 
 ## Integration as Selective Activity
 
-These frameworks converge on a view the Map endorses: integration is better understood as an activity of consciousness than as a definition of it.
+These frameworks converge on a view the Map endorses: integration is better understood as [[integration-as-activity|an activity of consciousness]] than as a definition of it.
 
 Consider what happens when you listen to a symphony. You integrate the timbre of violins with the rhythm of percussion, the current phrase with your memory of the theme stated earlier. This integration requires attention, selection, and active synthesis. You can choose to focus on the violin line or attend to the rhythmic structure. The integrated experience you have depends on what you *do* with the information available.
 

@@ -4,7 +4,7 @@ description: "Why does *this* consciousness experience *this* outcome? The index
 created: 2026-01-23
 modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-31T07:52:09+00:00
+ai_modified: 2026-12-31T10:06:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -70,7 +70,7 @@ Christopher Fuchs, QBism's founder, holds that the wave function tracks an agent
 
 **The indexical gap**: QBism presupposes that conscious agents have determinate experiences to update beliefs *about*. If quantum probabilities are beliefs about future experiences, the theory requires that consciousness already has definite experiential content. But whence this content? QBism treats consciousness as an epistemic stance—a user of quantum theory—without explaining why consciousness exists or why it experiences anything definite.
 
-Saying "belief updating occurs after measurement" assumes measurement yields an experience to form beliefs about. Expecting spin-up rather than spin-down is arguably itself an experiential state. If so, QBism's subjective probabilities presuppose a phenomenal determinacy they do not explain.
+Saying "belief updating occurs after measurement" assumes measurement yields an experience to form beliefs about. Expecting spin-up rather than spin-down is arguably itself an experiential state. If so, QBism's [[quantum-measurement-and-subjective-probability|subjective probabilities]] presuppose a phenomenal determinacy they do not explain.
 
 Note that QBism's gap is primarily about the existence and content of consciousness, not specifically about the epistemic vs metaphysical thesis regarding indexical facts. A QBist might accept the epistemic thesis (indexical knowledge is irreducible) while denying the metaphysical thesis (indexical facts exist). But even on this weaker reading, QBism leaves unexplained why there is a knower here at all.
 

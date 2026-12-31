@@ -4,7 +4,7 @@ description: "What connects a particular mind to a particular body? Kim's challe
 created: 2026-01-16
 modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-31T06:22:10+00:00
+ai_modified: 2026-12-31T10:06:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -170,7 +170,7 @@ The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet ho
 
 The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet requires that consciousness causally affects physical outcomes. The pairing problem asks how *this* consciousness affects *this* brain rather than another. The Map's candidate answer: interface locality and developmental co-construction. The pairing's *specificity* is built; its ground is owed ([[positions/subject-census|P-SC2]]).
 
-[[tenets#^no-many-worlds|No Many Worlds]] removes branch-multiplied successors but does not supply the pairing law: duplicate brains, fission, split brains and uncertain subject boundaries can arise in one world too. The Map books these as open boundary conditions on the selection law ([[positions/subject-census|P-SC1, P-SC2]]), and teletransporter copies raise the same which-one question as branches ([[many-worlds-argument#The Parfit Convergence|Parfit convergence]]). The tenet narrows the pairing problem without discharging it.
+[[tenets#^no-many-worlds|No Many Worlds]] removes branch-multiplied successors but does not supply the [[psychophysical-indexing-law|pairing law]]: duplicate brains, fission, split brains and uncertain subject boundaries can arise in one world too. The Map books these as open boundary conditions on the selection law ([[positions/subject-census|P-SC1, P-SC2]]), and teletransporter copies raise the same which-one question as branches ([[many-worlds-argument#The Parfit Convergence|Parfit convergence]]). The tenet narrows the pairing problem without discharging it.
 
 The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet is relevant because critics might dismiss haecceity as an unnecessarily complex addition. But if consciousness is genuine and not reducible to physical processes ([[tenets#^dualism|Dualism]]), then some individuation principle is required. Parsimony cannot eliminate what the data demands.
 
