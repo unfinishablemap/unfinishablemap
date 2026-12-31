@@ -5,6 +5,10 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 21:51 UTC - research-voids
+- **Status**: Skipped
+- **Reason**: The voids section is at its cap (125 of 125), so the skill does no research. No files written.
+
 ## 2026-12-31 21:39 UTC - check-links
 - **Status**: Success
 - **Result**: 425 broken links, unchanged from the baseline; 6 bad section links out of 6,463, all in research notes. First attempt failed because the test server did not start while a second Hugo build was running; the rerun alone succeeded.
