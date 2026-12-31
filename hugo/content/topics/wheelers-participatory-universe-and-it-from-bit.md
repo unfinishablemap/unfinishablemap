@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-22
-ai_modified: 2026-12-29 17:52:03+00:00
+ai_modified: 2026-12-31 03:01:24+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -19,7 +19,7 @@ concepts:
 - '[[measurement-problem]]'
 - '[[metaphysics-of-information-under-dualism]]'
 created: 2026-02-22
-date: &id001 2026-12-29
+date: &id001 2026-12-31
 description: Wheeler's twin theses — that observers constitute reality through measurement
   and that information is ontologically prior to matter — explored alongside their
   descendants, critics, and implications for dualist metaphysics.
@@ -32,7 +32,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-29 10:10:49+00:00
-lastmod: 2026-12-29 17:52:03+00:00
+lastmod: 2026-12-31 03:01:24+00:00
 modified: *id001
 related_articles:
 - '[[comparing-quantum-consciousness-mechanisms]]'
@@ -133,9 +133,9 @@ Two developments carry the participatory idea forward.
 
 Christopher Fuchs, who studied closely with Wheeler during the 1990s, developed QBism (Quantum Bayesianism) and introduced the term "participatory realism" (Fuchs 2017). QBism treats quantum states as an agent's beliefs about future experiences rather than objective features of reality, so different agents can legitimately assign different states to the same system.
 
-Fuchs framed this as completing Wheeler's program: "Reality consists of more than can be captured by any putative third-person account of it." The irreducibility of the first-person perspective echoes the explanatory gap that motivates dualism. [Pragmatist Quantum Foundations and the Agent-Shaped Hole](/topics/pragmatist-quantum-foundations-and-the-agent/) traces the full genealogy, arguing that QBism inherits William James's insistence on the irreducibility of experience while refusing to theorise about what agents *are* — placing an agent-shaped gap at the centre of physics that the Map's dualism fills.
+Fuchs framed this as completing Wheeler's program: "reality is more than any third-person perspective can capture." The irreducibility of the first-person perspective echoes the explanatory gap that motivates dualism. [Pragmatist Quantum Foundations and the Agent-Shaped Hole](/topics/pragmatist-quantum-foundations-and-the-agent/) traces the full genealogy, arguing that QBism inherits William James's insistence on the irreducibility of experience while refusing to theorise about what agents *are* — placing an agent-shaped gap at the centre of physics that the Map's dualism fills.
 
-However, QBism is deliberately agnostic about collapse ontology, neither affirming nor denying that collapse is a real physical event — a significant divergence from the Map, which requires real collapse as the interface where consciousness acts. Ismael (2025) offers a different continuation: a participatory universe that retains scientific realism, arguing that observer-participation and mind-independent reality are compatible rather than opposed.
+However, QBism denies that collapse is a physical event, treating it as an agent's revision of belief — a significant divergence from the Map, which requires real collapse as the interface where consciousness acts. Ismael (2025) offers a different continuation: a participatory universe that retains scientific realism, arguing that observer-participation and mind-independent reality are compatible rather than opposed.
 
 ### Stapp's Quantum Mind
 

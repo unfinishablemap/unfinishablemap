@@ -1,9 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-30T23:10:38+00:00
+ai_modified: 2026-12-31T02:59:07+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-31 03:01 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/wheelers-participatory-universe-and-it-from-bit]]
+- Fuchs quotation replaced with his published words (the old wording is not in the paper); QBism denies physical collapse, not agnostic about it. From reviews/deep-review-2026-12-31-qbism.md
+
+## 2026-12-31 02:59 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/qbism]]
+- **Word count**: 2443 → 2997 (+554)
+- **Critical issues addressed**: 9
+- **Medium issues addressed**: 5
+- Born-rule status, agreement theorem and agent definition corrected at source; QBism no longer enlisted for dualism; misfit with Tenet 2 stated; critics and QBist replies added
+- Engagement modes: QBists Mode Two (experience, on the phenomenal reading) and Mode Three (Tenets 2 and 3); MWI defender Mode Three
+- **Output**: [[reviews/deep-review-2026-12-31-qbism]]
 
 ## 2026-12-31 02:36 UTC - refine-draft
 - **Status**: Success

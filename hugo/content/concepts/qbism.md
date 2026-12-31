@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-28
-ai_modified: 2026-10-31 19:22:24+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_modified: 2026-12-31 02:59:07+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-interpretations]]'
@@ -12,15 +12,15 @@ concepts:
 - '[[relational-quantum-mechanics]]'
 - '[[quantum-completeness]]'
 created: 2026-01-28
-date: &id001 2026-01-28
-description: QBism interprets quantum states as subjective beliefs, not objective
-  reality. It centers the agent yet leaves consciousness unexplained—a gap dualist
-  frameworks address.
+date: &id001 2026-12-31
+description: QBism reads quantum states as an agent's beliefs, not features of the
+  world. How it treats agents, agreement and the Born rule, and where the Map parts
+  from it.
 draft: false
 human_modified: null
 last_curated: null
-last_deep_review: 2026-07-09 19:43:00+00:00
-lastmod: 2026-10-31 19:22:24+00:00
+last_deep_review: 2026-12-31 02:59:07+00:00
+lastmod: 2026-12-31 02:59:07+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -32,11 +32,11 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-QBism (Quantum Bayesianism) is an interpretation of quantum mechanics that treats quantum states as representing an agent's subjective beliefs rather than objective features of reality. Developed primarily by Christopher Fuchs, Carlton Caves, and Rüdiger Schack, QBism dissolves the [measurement-problem](/concepts/measurement-problem/) by denying there was ever an objective wave function to collapse. "Collapse" is simply belief-updating—the agent learns something and revises their expectations.
+QBism (Quantum Bayesianism) is an interpretation of quantum mechanics that treats quantum states as representing an agent's subjective beliefs rather than objective features of reality. It grew out of work by Carlton Caves, Christopher Fuchs and Rüdiger Schack, though Caves no longer counts himself a QBist (Healey, SEP). QBism dissolves the [measurement-problem](/concepts/measurement-problem/) by denying there was ever an objective wave function to collapse. "Collapse" is simply belief-updating—the agent learns something and revises their expectations.
 
-Fuchs explicitly positioned QBism as furthering Wheeler's [participatory universe](/topics/wheelers-participatory-universe-and-it-from-bit/) program and its ["it from bit"](/topics/wheelers-participatory-universe-and-it-from-bit/) thesis, coining the term "participatory realism" in 2017 to mark the connection. He has also been explicit that QBism's philosophical roots lie in classical American [pragmatism](/concepts/pragmatism/): in the preface to the collected correspondence in which QBism took shape, he calls William James "the veritable mascot of this volume" (Fuchs 2014). QBism is one member of a broader [pragmatist family in quantum foundations](/topics/pragmatist-quantum-foundations-and-the-agent/) (alongside Healey, Brukner-Zeilinger, and Stapp), where its Jamesian genealogy and the [agent-shaped hole](/concepts/the-agent-shaped-hole/) it leaves are treated in dedicated detail.
+Fuchs credits John Wheeler's [participatory universe](/topics/wheelers-participatory-universe-and-it-from-bit/) as a major influence. In 2015 correspondence, published in an essay posted in 2016, he proposed the name "participatory realism" for a family of views that includes QBism and Rovelli's relational reading, on which "reality is more than any third-person perspective can capture" (Fuchs 2017a). He insists that these are realist views. QBism denies that the quantum state describes the world; it does not deny the world. Fuchs also ties QBism to classical American [pragmatism](/concepts/pragmatism/): introducing the collected correspondence in which it took shape, he calls William James "the veritable mascot of this volume" (Fuchs 2014). The wider [pragmatist family](/topics/pragmatist-quantum-foundations-and-the-agent/) and the [agent-shaped hole](/concepts/the-agent-shaped-hole/) the Map finds in it have their own articles.
 
-For The Unfinishable Map, QBism presents a paradox: it makes agents epistemically central to quantum mechanics yet provides no account of what agents *are*. QBism presupposes that agents have determinate experiences to form beliefs about, treating the source of such experience as given rather than explained. The Map holds that this is precisely what requires explanation.
+For The Unfinishable Map, QBism is a puzzle. It makes agents central to quantum mechanics and says in broad functional terms what an agent is, but it leaves open why any agent has experience ([explained below](#the-agent-problem)). QBists regard that question as outside the theory's subject matter. The Map holds that it is the one most in need of an answer.
 
 ## Core Claims
 
@@ -46,121 +46,123 @@ QBism rests on several interconnected commitments:
 
 **Probabilities are subjective.** Born rule probabilities are Bayesian credences—degrees of belief—not objective propensities or frequencies. When you assign 70% probability to spin-up, you're expressing your expectation, not describing a feature of the electron.
 
-**Measurement is belief-updating.** There is no physical "collapse." When measurement yields a result, the agent updates their quantum state accordingly, just as one updates any probabilistic belief in light of new evidence.
+**Measurement is an action.** A measurement is "an action on the world by an agent that results in the creation of an outcome — a new experience for that agent" (Fuchs, Mermin & Schack 2014). There is no physical "collapse", only the agent revising a state assignment in the light of that experience.
 
-**No view from nowhere.** QBism rejects the ideal of describing reality from no particular perspective. All quantum descriptions are *from somewhere*—from the perspective of some agent situated in the world.
+**No view from nowhere.** QBism rejects the ideal of representing reality from no particular perspective (Fuchs 2014, taking the phrase from Nagel). All quantum descriptions are *from somewhere*—from the perspective of some agent situated in the world.
 
 ## QBism and the Measurement Problem
 
-Traditional interpretations struggle with why measurement produces definite outcomes from superposition. QBism sidesteps this: there never was an objective superposition, only the agent's uncertainty about what they would find. The "measurement problem" was generated by mistaking belief-states for reality-states.
+Why does measurement produce definite outcomes from superposition? QBism sidesteps the question: there never was an objective superposition, only the agent's uncertainty about what they would find.
 
-This dissolution is elegant but comes at a cost. QBism explains why we *describe* definite outcomes (because we experience them and update beliefs accordingly) without explaining why we *have* definite experiences in the first place. The shift from "the electron is in superposition" to "I'm uncertain about the electron" relocates the mystery without resolving it.
+QBism explains why we *describe* definite outcomes (we experience them and update accordingly) without explaining why we *have* definite experiences in the first place. On the Map's reading, the shift from "the electron is in superposition" to "I'm uncertain about the electron" relocates the mystery. QBists see no failure in leaving unexplained why this outcome came up rather than that one: they hold that nothing external to the agent fixed it in advance (Fuchs & Schack 2015).
 
 ## The Agent Problem
 
-QBism's deepest tension concerns its central concept: the agent.
+**What is an agent?** QBists answer this question at one level and decline it at another. Their working definition is functional and broad: agents are "entities that can take actions freely on parts of the world external to themselves, so that the consequences of their actions matter for them". It "does not rule out attributing agency to dogs, euglenas, or artificial life", but it excludes a program that picks its actions from a look-up table (DeBrota, Fuchs & Schack 2020). What they decline to do is derive agents from the formalism. Within probability theory, Fuchs and Schack (2014) write, the notion of an agent is "primitive and irreducible", and they say the same of quantum theory. That is a claim about what such a theory can be asked to deliver, not that agents are irreducible in nature.
 
-**What is an agent?** QBism requires agents to hold beliefs, make predictions, and experience measurement outcomes. These beliefs must cohere into a unified perspective—what philosophers call [phenomenal unity](/concepts/unity-of-consciousness/)—yet QBism provides no account of what makes something an agent rather than a mere physical system. Fuchs explicitly declines to define agency in physical terms, treating it as primitive—holding that agents are a basic category not reducible to anything more fundamental (Fuchs 2017).
+**The experience presupposition.** QBist outcomes are an agent's experiences, so the view takes experience for granted. Whether that means consciousness is where its proponents hold back. Zwirn (2022), a sympathetic critic, reports them as saying that experience is needed and consciousness is not, while granting that the two are hard to separate. He argues that they owe a clearer account. If "experience" is meant phenomenally, QBism starts from what the [hard-problem-of-consciousness](/topics/hard-problem-of-consciousness/) asks us to explain. If it is meant more thinly, it does not.
 
-**The experience presupposition.** For an agent to update beliefs upon measurement, they must have determinate experiences—they must *find* something, not merely exist in correlation with outcomes. QBism takes for granted exactly what the [hard-problem-of-consciousness](/topics/hard-problem-of-consciousness/) asks us to explain: why there is something it is like to be an agent at all.
-
-**Consciousness is assumed, not explained.** QBism's agents aren't rocks or thermostats; they're subjects with experiences. The interpretation works only because such subjects exist. But QBism offers no resources for understanding *why* they exist or how experience arises. The difficulty is not merely theoretical. In the best cohort to date, a quarter of patients without observable command-following showed [command-following on brain imaging](/topics/covert-consciousness-and-cognitive-motor-dissociation/#the-numbers-and-their-denominators), evidence of probable consciousness that bedside behaviour had missed, yet the same imaging tests fail in most patients who can follow commands. Behaviour alone under-detects agents, and no available test settles who is one—exactly the gap QBism's primitive-agent stance leaves open.
+**Agency is not a test of consciousness.** In the best cohort to date, a quarter of patients without observable command-following showed [command-following on brain imaging or EEG](/topics/covert-consciousness-and-cognitive-motor-dissociation/#the-numbers-and-their-denominators), evidence of probable consciousness that bedside behaviour had missed, yet the same tests fail in most patients who can follow commands. This is no objection to QBism, which offers no test of its own, but it shows how much a theory for agents leaves unsaid about who is conscious.
 
 ## QBism Versus Other Interpretations
 
 ### Versus Copenhagen
 
-Copenhagen also treats measurement pragmatically but retains a dual ontology: quantum states are objective mathematical objects, yet their connection to reality requires an undefined "measurement" event performed by a classical apparatus. QBism dissolves this duality—there is no objective state, and "measurement" is just whatever an agent calls measurement. Where Copenhagen awkwardly straddles the subjective-objective divide, QBism commits fully to the subjective side.
+QBists deny that there is one Copenhagen interpretation to compare; the unified version, they say, "was a myth of the 1950s" (DeBrota & Stacey 2019). The clearest contrast is with Landau and Lifshitz, who place measuring devices in a separate classical domain and define measurement as occurring "apart from and independently of any observer" (quoted in Fuchs, Mermin & Schack 2014). QBism has no classical domain. An agent may apply quantum theory to anything outside herself, other agents included, and exempts only her own experience. The line between quantum and classical gives way to one between an agent and her external world.
 
 ### Versus Relational Quantum Mechanics
 
-[RQM](/concepts/relational-quantum-mechanics/) shares QBism's perspectivalism—facts are relative to observers. But RQM treats *any* physical system as a potential observer, explicitly eliminating consciousness's special status. QBism, by contrast, centres agents with experiences, even while refusing to explain what makes them experiencers.
+[RQM](/concepts/relational-quantum-mechanics/) shares QBism's perspectivalism: facts are relative to observers. But RQM lets *any* physical system be an observer, so consciousness has no special status in it. QBism reserves outcomes for agents who experience them. The two also differ over probability: QBists read RQM as assigning one correct state relative to each observer, where they hold that no assignment is correct in that sense (DeBrota & Stacey 2019).
 
 ### Versus Many-Worlds
 
-[Many-Worlds](/concepts/many-worlds/) eliminates collapse by positing that all outcomes occur. QBism eliminates collapse by denying objective states. Both avoid the measurement problem, but differently: MWI multiplies reality; QBism deflates it. For the Map, both leave consciousness unexplained—MWI by making all branches equally real (so why do I experience *this* one?), QBism by presupposing experience without explaining it.
-
-MWI defenders respond that the indexical question is no more mysterious than asking "why am I this person rather than another?"—both are selection effects, not metaphysical puzzles. But the Map holds that indexical identity is precisely what requires explanation (see [haecceity](/concepts/haecceity/) and the [vertiginous-question](/topics/vertiginous-question/)), not what explains things away. The question "why this branch?" is meaningful whether or not we can answer it.
+[Many-Worlds](/concepts/many-worlds/) eliminates collapse by positing that all outcomes occur. QBism eliminates collapse by denying objective states. MWI multiplies reality; QBism takes the quantum state out of it. The Map asks why I experience *this* branch if all are equally real. MWI defenders reply that this is no more mysterious than "why am I this person?" The Map holds that both questions need an answer (see [haecceity](/concepts/haecceity/) and the [vertiginous-question](/topics/vertiginous-question/)).
 
 ### Versus Consciousness-Collapse
 
-Consciousness-collapse interpretations posit that conscious observation causes wave function collapse. QBism agrees that agents are central but denies there's any objective collapse to cause. Where consciousness-collapse gives consciousness a physical role, QBism gives it an epistemic role: consciousness doesn't collapse the wave function; it's what beliefs are *for*. QBism also sidesteps the [prebiotic collapse problem](/concepts/prebiotic-collapse/)—since wave functions are beliefs rather than reality, there's nothing to collapse before agents existed—but only by leaving unexplained why agents with experiences exist at all. Whether any objective collapse process exists is partly an experimental question, not only an interpretive one: [the philosophical stakes of spontaneous collapse](/topics/philosophical-stakes-of-spontaneous-collapse/) map what the GRW, CSL, and objective-reduction tests would settle. Of the two positions contrasted here, only consciousness-collapse has anything at stake in the outcome: a null result costs QBism nothing, since it posited no objective collapse to begin with.
+Consciousness-collapse interpretations posit that conscious observation causes wave function collapse. QBism denies any objective collapse, and gives experience a different role: it is what quantum probabilities are *about*. QBism also sidesteps the [prebiotic collapse problem](/concepts/prebiotic-collapse/)—since wave functions are beliefs rather than reality, there was nothing to collapse before agents existed. Whether objective collapse occurs is partly an experimental question (see [the philosophical stakes of spontaneous collapse](/topics/philosophical-stakes-of-spontaneous-collapse/)). Only consciousness-collapse has anything at stake in a null result, since QBism posited no objective collapse to begin with.
 
 ## Intersubjective Agreement
 
-A challenge for QBism: if quantum states are purely subjective, why do different agents converge on the same statistical predictions? When Alice and Bob both measure many identically-prepared electrons, they find the same frequencies. How can purely subjective beliefs explain this intersubjective agreement?
+If quantum states are purely subjective, why do different agents converge on the same statistical predictions? When Alice and Bob both measure many identically prepared electrons, they find the same frequencies.
 
-QBism responds that agents share a world and are subject to similar experiences. Agreement emerges from shared reality constraining beliefs, not from beliefs tracking an objective wave function. The world teaches agents what to expect, even if their expectations aren't descriptions of the world itself. More technically, QBism appeals to Dutch-book coherence: rational agents whose beliefs satisfy certain consistency constraints (formalized by de Finetti) will converge on Born-rule statistics as they accumulate experience, regardless of their starting priors (Caves, Fuchs, & Schack 2002).
+QBism responds that agents share a world, and the world teaches them what to expect, even though their expectations describe no objective wave function. Two technical results are relevant, and they do different work.
 
-Critics find this insufficient. Dutch-book arguments show that *rational* agents must be *consistent*, but they don't explain why the world cooperates—why experience reliably confirms Born statistics rather than some other pattern. If the world constrains beliefs so reliably that all agents converge, something objective seems to be doing the constraining. QBism's response—that this "something" is the world itself, not the wave function—may seem like distinction without difference.
+**Agreement on states.** Caves, Fuchs and Schack (2002b) prove a quantum version of de Finetti's theorem. Suppose two observers each judge a series of systems *exchangeable* (order never matters, however long the series), and neither has ruled out in advance the state the data come to favour. Enough sufficiently informative measurements will then bring them to the same state assignment for further systems. Their priors may differ, but not without limit. The theorem uses the Born rule to update on the data; it does not show agents converging on the rule itself.
+
+**The status of the Born rule.** In 2002 the same authors derived the rule from Gleason's theorem, given the Hilbert-space structure of quantum questions, Dutch-book consistency (never accepting bets that guarantee a loss) and noncontextual probabilities (Caves, Fuchs & Schack 2002a). The later QBist position is that ordinary coherence yields only the probability calculus, and that the Born rule is an empirically motivated norm "in addition to usual Dutch-book coherence" (Fuchs & Schack 2013). It binds one agent at a time and "says nothing about consistency between the probability and quantum state assignments of different agents" (DeBrota, Fuchs & Schack 2020). Schack (2024) accordingly treats agreement about outcomes as something agents can work towards, never a necessity.
+
+Critics ask why the world cooperates. A coherence norm tells agents how to bet, but not why bets placed that way do so well. Something objective seems to be doing the constraining. QBists agree, and deny that it is a quantum state. Fuchs (2017b) says the norms "cannot be independent of the character of the underlying primal stuff" and makes explaining them a task for the research programme.
+
+## Three Standing Objections
+
+**Solipsism.** The charge is common but weak. Timpson (2008), otherwise a critic of QBism's forerunner, argues that it fails, and QBists reply that a measurement is an action on an external world that can surprise the agent (DeBrota, Fuchs & Schack 2020). A narrower worry survives: each user's quantum theory seems to concern only that user's own experiences (Healey, SEP).
+
+**Wigner's friend.** When the friend has measured and Wigner has not, QBism says there is an outcome in the friend's experience and none yet in Wigner's; "reality differs from one agent to another" (Fuchs, Mermin & Schack 2014). Frauchiger and Renner (2018) show that three assumptions cannot all hold: the universal validity of quantum predictions, consistent reasoning between agents, and single outcomes. They class QBism as giving up the second. DeBrota and Stacey (2019) reply that the argument has an agent place herself in a superposition, which to them makes no sense. The Map, which takes outcomes to be settled absolutely, cannot borrow this way out.
+
+**Explanation.** Timpson's stronger objection is that when we ask why sodium conducts, we are not asking about "agents' expectation that matter structured like sodium would conduct". Fuchs and Schack (2015) answer that quantum theory explains as probability theory does, by showing why an agent with given priors should expect what she expects. Healey (SEP) judges that this leaves part of the problem unanswered, since a QBist still cannot cite a physical quantum state in explaining the phenomenon.
 
 ## The First-Person Gap
 
-QBism's most interesting feature, from the Map's perspective, is its treatment of the first-person.
+Standard quantum mechanics is written in third-person terms: "the system is in state ψ." QBism makes this explicitly first-person: "*I* assign state ψ." Quantum descriptions are always *someone's*. If QBism's agents are conscious subjects, each raises the question of ["thisness"](/concepts/haecceity/) the Map takes seriously: what it is to be *this* particular experiencing subject.
 
-Standard quantum mechanics is written in third-person terms: "the system is in state ψ." QBism makes this explicitly first-person: "*I* assign state ψ." This perspectival shift is philosophically significant—it acknowledges that quantum descriptions are always *someone's* descriptions.
+The overlap is limited. QBism's claim concerns how quantum theory is used. The Map's claim concerns what there is: first-person facts are irreducible to third-person descriptions. The first is no evidence for the second.
 
-But QBism stops short of explaining the first-person perspective itself. It requires agents with subjective viewpoints—beings for whom there is something it is like to make predictions and be surprised by outcomes. This is exactly the ["thisness"](/concepts/haecceity/) the Map takes seriously: the brute fact of being *this* particular experiencing subject.
-
-QBism thus implicitly supports the Map's claim that first-person facts are irreducible to third-person descriptions. But where QBism simply assumes such facts, the Map asks what grounds them.
-
-A caution against over-reading the affinity: QBism's primitive agent is not a dualist subject in disguise. Fuchs's agent is a Bayesian decision-maker whose primitivity is methodological—a placeholder the formalism declines to analyse—not a metaphysical commitment to an irreducible experiencer. QBism is officially neutral on the mind-body question and would reject the dualist substrate. The Map's move is therefore an avowed reinterpretation, not an extraction of something QBism already holds: it reads the agent-shaped hole as best filled by a conscious subject, while granting that a QBist can consistently treat the agent in a thinner, deflationary sense that incurs no such obligation. Reading Fuchs's agent as already a Cartesian subject would co-opt QBism rather than engage it (see [pragmatist-quantum-foundations-and-the-agent](/topics/pragmatist-quantum-foundations-and-the-agent/) for the full thin-versus-phenomenal distinction).
+Nor is QBism's primitive agent a dualist subject in disguise. Its primitivity is methodological, a starting point the formalism declines to analyse. Where Fuchs ventures an ontology, he looks to James's "pure experience" and accepts Ruth Anna Putnam's label "neutral pluralism" for it, a view that rejects mind/matter dualism along with materialism and idealism (Fuchs 2017b). The Map's move is therefore an avowed reinterpretation: it reads the agent-shaped hole as best filled by a conscious subject, while granting that a QBist can consistently treat the agent in a thinner sense that incurs no such obligation (see [pragmatist-quantum-foundations-and-the-agent](/topics/pragmatist-quantum-foundations-and-the-agent/)).
 
 ## Relation to Site Perspective
 
-QBism's relationship to the Map's [tenets](/tenets/) is complex:
+The Map's [tenets](/tenets/) are commitments, and QBism neither confirms nor refutes them. It fits some of them badly:
 
-**[Dualism](/tenets/#dualism):** QBism is officially neutral on mind-body metaphysics—it's an interpretation of quantum mechanics, not a philosophy of mind. But its agent-centrality sits uneasily with physicalism. If agents with experiences are primitive and unexplained, QBism implicitly concedes that physics alone doesn't account for what matters most: the subjects doing the physics. This creates space for dualism even if QBism doesn't endorse it.
+**[Dualism](/tenets/#dualism):** QBism offers no support here. The ontology Fuchs favours rejects dualism. That the theory leaves its agents unexplained is no sign that they are irreducible.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction):** QBism denies that consciousness causes collapse because it denies objective collapse. But it grants consciousness an irreducible epistemic role: experience is what makes quantum states meaningful, since they encode expectations *for* experience. This is weaker than the Map's claim that consciousness causally influences physical outcomes, but it acknowledges consciousness's centrality rather than eliminating it.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction):** QBist agents act on the world, and their actions elicit outcomes that did not exist beforehand. But the consequences are "beyond the agent's control" (DeBrota, Fuchs & Schack 2020). The agent chooses the question and the world answers. This tenet asserts what that picture leaves out: an influence of consciousness on which outcome occurs.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction):** Since QBism denies objective quantum states, there's nothing for consciousness to "interact with" at the quantum level. The tenet presupposes quantum realism that QBism rejects. However, QBism's emphasis on the agent's perspective can be reframed: whatever happens at measurement, it happens *for* an experiencing subject. The Map suggests this "for" requires explanation QBism doesn't provide.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction):** This is the worst fit. The tenet needs real physical indeterminacy, settled by a real event that consciousness could bias. QBism denies that quantum states are physical and that any physical collapse occurs, so if it is right, the interface the Map describes has nothing to work on. The Map's realism here is a commitment, and nothing in QBism's stress on the agent narrows the gap.
 
-**[No Many Worlds](/tenets/#no-many-worlds):** QBism agrees—it explicitly rejects MWI. There is one world in which agents hold beliefs and have experiences, not a branching multiverse of equally real outcomes. And like all interpretations, QBism relocates the Born rule — treating it as a normative coherence constraint on subjective credences — without deriving it from non-probabilistic premises, as the [interpretation-invariance analysis](/topics/born-rule-and-the-consciousness-interface/) confirms.
+**[No Many Worlds](/tenets/#no-many-worlds):** QBists call their view and the Everettian ones "genuinely contradictory" (DeBrota & Stacey 2019): with no physical state for the universe, there is nothing to branch. The Map's reason is different (indexical identity), and outcomes personal to each agent are not the single settled history it affirms. Like other interpretations, QBism relocates the Born rule without deriving it from non-probabilistic premises, as the [interpretation-invariance analysis](/topics/born-rule-and-the-consciousness-interface/) argues. DeBrota et al. (2021) show that violating it exposes an agent to a sure loss, but only given added assumptions about what makes a system quantum, in a form that relies on a reference measurement conjectured to exist in every dimension.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits):** QBism might seem parsimonious: no objective collapse, no branching worlds, just agents and their beliefs. But this parsimony is achieved by taking agents as primitive. The Map's tenet reminds us that apparent simplicity may hide unexplained complexity. QBism's "simple" ontology includes experiential subjects without explaining them—hardly a reduction in mystery.
+**[Occam's Razor Has Limits](/tenets/#occams-limits):** QBism can look parsimonious (no collapse, no branching worlds) or costly (it takes agents as primitive). The tenet applies both ways: neither appearance decides the matter.
 
 ## What QBism Gets Right
 
-Despite its limitations, QBism contributes several insights the Map affirms:
+**The first person matters.** Physics is done by subjects, and QBism builds that into how the theory is read, where other presentations leave "measurement" undefined.
 
-**The first-person matters.** Quantum mechanics describes what agents can expect, not a view from nowhere. Physics is done by subjects, and this isn't eliminable.
-
-**Probability needs a subject.** Born probabilities describe expectations for *someone*. The question "70% probable for whom?" has an answer on QBism (the agent assigning the probability), unlike interpretations that leave probability floating free of any perspective.
-
-**The observer problem is real.** QBism takes seriously that "observer" can't be defined in purely physical terms—something traditional interpretations obscure by leaving "measurement" undefined.
+**Probability needs a subject.** Born probabilities describe expectations for *someone*. The question "70% probable for whom?" has an answer on QBism (the agent assigning the probability), where objective-chance readings answer without mentioning anyone.
 
 ## What QBism Misses
 
-**Why agents exist.** QBism presupposes experiencing subjects without explaining them. The Map asks: what makes something an agent? What grounds the distinction between systems that merely correlate with outcomes and systems that *experience* outcomes?
+**Why agents experience.** What distinguishes systems that merely correlate with outcomes from systems that *experience* them? A definition by free action and mattering does not say.
 
-**The hard problem.** Fuchs acknowledges that QBism doesn't solve the hard problem of consciousness. One might object that *all* physics leaves consciousness unexplained—why single out QBism? The answer: other interpretations don't *require* consciousness at their foundations. Copenhagen can treat "observer" as an undefined placeholder; Many-Worlds needs no observers at all; even Bohmian mechanics runs without reference to experience. QBism alone *needs* experiencing agents to make sense—agents who form beliefs, are surprised by outcomes, update expectations. When an interpretation places agents at its center while refusing to explain what agents are, [the gap isn't incidental but structural](/topics/quantum-measurement-and-subjective-probability/). An interpretation that makes agents fundamental while leaving agency unexplained has located the mystery rather than dissolved it.
+**The hard problem.** No interpretation of quantum mechanics solves the hard problem of consciousness, so why single out QBism? The difference is where the silence falls. Many-Worlds and Bohmian mechanics state their physics without mentioning experience; QBism defines measurement outcomes as experiences. It is not alone, since consciousness-collapse theories need conscious observers by definition. And the dependence on consciousness holds only if QBist experience is phenomenal experience. On that reading [the gap is structural](/topics/quantum-measurement-and-subjective-probability/), and QBism has located the mystery rather than dissolved it. On the thinner reading there is no such gap, and the Map's complaint lapses.
 
-**Causal efficacy.** QBism gives consciousness an epistemic role but not a causal one. The Map holds that consciousness doesn't just *track* physical outcomes but *influences* them. QBism's agent updates beliefs; the Map's agent selects realities.
+**Causal efficacy.** QBism's agent chooses what to do and then updates on what happens. The Map posits that consciousness also selects among outcomes physics leaves open. Its [favoured version](/apex/post-decoherence-selection-programme/) places the selection after decoherence and leaves the overall Born statistics intact; consciousness does not cause the collapse. Nothing has yet been shown to work this way in brains.
 
 ## Further Reading
 
-- [pragmatist-quantum-foundations-and-the-agent](/topics/pragmatist-quantum-foundations-and-the-agent/) — QBism's Jamesian genealogy and the agent-shaped hole, situated within the broader pragmatist family (Healey, Brukner-Zeilinger, Stapp) and reread under dualism
-- [the-agent-shaped-hole](/concepts/the-agent-shaped-hole/) — The cross-framework diagnostic itself: theories that place an agent at the centre while declining to say what the agent is
 - [quantum-interpretations](/concepts/quantum-interpretations/) — Survey of interpretations and their consciousness implications
 - [qm-interpretations-beyond-many-worlds](/topics/qm-interpretations-beyond-many-worlds/) — QBism evaluated alongside other interpretations for consciousness compatibility
-- [measurement-problem](/concepts/measurement-problem/) — The puzzle QBism claims to dissolve
 - [quantum-probability-consciousness](/concepts/quantum-probability-consciousness/) — How probability treatment reveals interpretive commitments
-- [relational-quantum-mechanics](/concepts/relational-quantum-mechanics/) — Another perspectival interpretation with different implications
-- [haecceity](/concepts/haecceity/) — The "thisness" QBism implicitly invokes but doesn't explain
-- [vertiginous-question](/topics/vertiginous-question/) — The cognitive boundary where first-person identity resists explanation; QBism presupposes what this void questions
-- [hard-problem-of-consciousness](/topics/hard-problem-of-consciousness/) — What QBism's agents presuppose
-- [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/) — The indexical gap QBism's agent presupposition instantiates
-- [phenomenal unity](/concepts/unity-of-consciousness/) — The unified experience QBism's agents must possess
-- [binding-problem](/concepts/binding-problem/) — The challenge of explaining unified experience from distributed processing
-- [experimental-consciousness-science-2025-2026](/topics/experimental-consciousness-science-2025-2026/) — 2025-2026 experiments sharpening QBism's agent presupposition
-- [quantum-completeness](/concepts/quantum-completeness/) — The completeness debate QBism's anti-realism engages
+- [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/) — The indexical gap across interpretations, QBism included
+- [experimental-consciousness-science-2025-2026](/topics/experimental-consciousness-science-2025-2026/) — 2025-2026 experiments on consciousness and its detection
+- [quantum-completeness](/concepts/quantum-completeness/) — The completeness debate, which QBism's view of the quantum state bears on
 
 ## References
 
-1. Fuchs, C. A., Mermin, N. D., & Schack, R. (2014). "An Introduction to QBism with an Application to the Locality of Quantum Mechanics." *American Journal of Physics*, 82(8), 749-754.
-1. Fuchs, C. A. (2017). "Notwithstanding Bohr, the Reasons for QBism." *Mind and Matter*, 15(2), 245-300.
-1. Fuchs, C. A. (2017). "On Participatory Realism." In I. T. Durham & D. Rickles (Eds.), *Information and Interaction: Eddington, Wheeler, and the Limits of Knowledge* (pp. 113-134). Springer.
-1. Caves, C. M., Fuchs, C. A., & Schack, R. (2002). "Quantum Probabilities as Bayesian Probabilities." *Physical Review A*, 65(2), 022305.
+1. Caves, C. M., Fuchs, C. A., & Schack, R. (2002a). "Quantum Probabilities as Bayesian Probabilities." *Physical Review A*, 65(2), 022305.
+1. Caves, C. M., Fuchs, C. A., & Schack, R. (2002b). "Unknown Quantum States: The Quantum de Finetti Representation." *Journal of Mathematical Physics*, 43(9), 4537-4559.
+1. DeBrota, J. B., Fuchs, C. A., Pienaar, J. L., & Stacey, B. C. (2021). "Born's Rule as a Quantum Extension of Bayesian Coherence." *Physical Review A*, 104(2), 022207.
 1. DeBrota, J. B., Fuchs, C. A., & Schack, R. (2020). "Respecting One's Fellow: QBism's Analysis of Wigner's Friend." *Foundations of Physics*, 50, 1859-1874.
+1. DeBrota, J. B., & Stacey, B. C. (2019). "FAQBism." arXiv:1810.13401.
+1. Frauchiger, D., & Renner, R. (2018). "Quantum Theory Cannot Consistently Describe the Use of Itself." *Nature Communications*, 9, 3711.
 1. Fuchs, C. A. (2014). *My Struggles with the Block Universe*. B. C. Stacey (Ed.), foreword by M. Schlosshauer. arXiv:1405.2390.
+1. Fuchs, C. A. (2017a). "On Participatory Realism." In I. T. Durham & D. Rickles (Eds.), *Information and Interaction: Eddington, Wheeler, and the Limits of Knowledge* (pp. 113-134). Springer. arXiv:1601.04360.
+1. Fuchs, C. A. (2017b). "Notwithstanding Bohr, the Reasons for QBism." *Mind and Matter*, 15(2), 245-300.
+1. Fuchs, C. A., Mermin, N. D., & Schack, R. (2014). "An Introduction to QBism with an Application to the Locality of Quantum Mechanics." *American Journal of Physics*, 82(8), 749-754.
+1. Fuchs, C. A., & Schack, R. (2013). "Quantum-Bayesian Coherence." *Reviews of Modern Physics*, 85(4), 1693-1715.
+1. Fuchs, C. A., & Schack, R. (2014). "Quantum Measurement and the Paulian Idea." In H. Atmanspacher & C. A. Fuchs (Eds.), *The Pauli-Jung Conjecture and Its Impact Today* (pp. 93-107). Imprint Academic. arXiv:1412.4209.
+1. Fuchs, C. A., & Schack, R. (2015). "QBism and the Greeks: Why a Quantum State Does Not Represent an Element of Physical Reality." *Physica Scripta*, 90(1), 015104.
+1. Healey, R. "Quantum-Bayesian and Pragmatist Views of Quantum Theory." *Stanford Encyclopedia of Philosophy* (first published 2016; revised 2026).
+1. Schack, R. (2024). "When Will Two Agents Agree on a Quantum Measurement Outcome? Intersubjective Agreement in QBism." *International Journal of Theoretical Physics*, 63, 254.
+1. Timpson, C. G. (2008). "Quantum Bayesianism: A Study." *Studies in History and Philosophy of Modern Physics*, 39(3), 579-609.
+1. Zwirn, H. (2022). "Is QBism a Possible Solution to the Conceptual Problems of Quantum Mechanics?" In O. Freire Jr. (Ed.), *The Oxford Handbook of the History of Quantum Interpretations* (pp. 1006-1030). Oxford University Press.
