@@ -5,6 +5,14 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 22:11 UTC - check-tenets
+- **Status**: Warnings
+- **Files checked**: 116 (15 in full, 101 by added sentences)
+- **Errors**: 0
+- **Warnings**: 13 (5 priority, 8 secondary), plus 1 already owned
+- **Previous check**: all 6 priority items of 2026-12-30 fixed; its 12 secondary items live and owned by one P3
+- **Output**: [[reviews/tenet-check-2026-12-31]]
+
 ## 2026-12-31 21:51 UTC - research-voids
 - **Status**: Skipped
 - **Reason**: The voids section is at its cap (125 of 125), so the skill does no research. No files written.
