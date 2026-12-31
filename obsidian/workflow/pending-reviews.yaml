@@ -293,3 +293,45 @@
   subject_articles:
   - concepts/brain-interface-boundary.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/47f4762f-7b92-3a32-8d47-ba3544713962
+  commissioned_at: '2026-12-31T03:08:41.855754+00:00'
+  prompt_summary: 'Hostile referee report: brain-interface-boundary'
+  target_filename: outer-review-2026-12-31-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Write a hostile pre-publication referee report, as a philosopher of
+    mind with a physics background, on one article: https://unfinishablemap.org/concepts/brain-interface-boundary/
+    (site: https://unfinishablemap.org ; recent edits: https://unfinishablemap.org/workflow/changelog/
+    ). Open and read the live page first, then the linked pages its argument depends
+    on. If you cannot open the live page, say so in your first line, and do not present
+    search extracts or earlier reviews as a reading of it. Judge the live text only;
+    do not rely on earlier audits or stored notes about this site. The article already
+    covers functionalist, illusionist, decoherence and Markov-blanket challenges and
+    admits its five criteria are descriptive: do not report these as ignored, but
+    test how well they are handled. Examine: (a) whether the five criteria do any
+    explanatory work or are read off brains, and whether animal nervous systems, organoids,
+    immune systems, digital hardware or quantum devices meet them; (b) whether the
+    four boundary constraints exclude mind-over-matter effects for a principled reason,
+    on each of the two mechanisms the page names (the Zeno effect, and selection after
+    decoherence), or by stipulation; (c) the physics: quantum sensitivity, decoherence
+    times, the Zeno argument, and the use of Tegmark (2000), Hagan et al. (2002),
+    Fisher (2015), Stapp (2007), Schlosshauer (2004) and Khan et al. (2024); (d) the
+    Markov-blanket section against Bruineberg et al. (2022), Kirchhoff & Kiverstein
+    (2019), Raja et al. (2021) and Friston (2013); (e) steps that work only if dualism
+    is already assumed, claims beyond their evidence, and conflicts with linked pages.
+    For each problem: quote the exact sentence from the live page (never a paraphrase
+    in quotation marks), explain the error, cite a source you actually opened, with
+    its DOI, and mark anything you could not open. If fewer than five weaknesses survive
+    checking, say so rather than padding. Do not describe the site''s automation,
+    review pipeline or governance, and do not add closing praise. End your report
+    with a list of concrete potential improvements to specific articles and to the
+    site''s methodology of argument and sourcing, ranked by importance, then a one-sentence
+    verdict on readiness for academic submission.'
+  subject_type: recent
+  subject_title: Audit brain-interface-boundary
+  subject_articles:
+  - concepts/brain-interface-boundary.md
+  subject_source: reuse:pending-reviews:outer-review-2026-12-31-chatgpt-6-3-astra-extra-high.md
