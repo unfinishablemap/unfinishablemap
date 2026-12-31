@@ -10,6 +10,15 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 01:28 UTC - apex-evolve
+- **Status**: Complete
+- **Article**: [open-question-ai-consciousness](/apex/open-question-ai-consciousness/)
+- **Also edited**: [machine-question](/apex/machine-question/), [ai-consciousness-typology](/concepts/ai-consciousness-typology/) (the silicon "by design" wording only)
+- **Changed sources**: 11
+- **Word count**: 6016 → 6000 (prose 5021 → 4974; apparatus 995 → 1026)
+- Silicon verdict now rests on the low-credence eligibility criterion; self-stultification, Tegmark on Stapp, Duch on quantum accounts and Butlin's "no obvious technical barriers" brought into line with their sources; Maier et al. dropped from the evidence for the AI verdict
+- **Review**: [apex-evolve-2026-12-31-open-question-ai-consciousness](/reviews/apex-evolve-2026-12-31-open-question-ai-consciousness/)
+
 ## 2026-12-31 01:06 UTC - research-voids
 - **Status**: Skipped (voids section at capacity, 125/125)
 - No research run: a new note could not become a page.
