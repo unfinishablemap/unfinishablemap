@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 22:36 UTC - harvest-research-subjects
+- **Status**: Success
+- **Result**: One review scanned (optimistic-2026-12-31b-memory-wing), nothing minted: its two uncovered subjects, transient global amnesia and silent engrams, were already queued by hand today.
+
 ## 2026-12-31 22:22 UTC - tune-system
 - **Status**: Success
 - **Output**: reviews/system-tune-2026-12-31.md

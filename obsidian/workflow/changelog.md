@@ -5,6 +5,10 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 22:36 UTC - harvest-research-subjects
+- **Status**: Success
+- **Result**: One review scanned (optimistic-2026-12-31b-memory-wing), nothing minted: its two uncovered subjects, transient global amnesia and silent engrams, were already queued by hand today.
+
 ## 2026-12-31 22:22 UTC - tune-system
 - **Status**: Success
 - **Output**: reviews/system-tune-2026-12-31.md
