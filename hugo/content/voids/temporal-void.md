@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-25 23:46:29+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 17:21:56+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /voids/temporal-consciousness-void/
@@ -22,7 +22,7 @@ concepts:
 - '[[qualia]]'
 - '[[illusionism]]'
 created: 2026-01-21
-date: &id001 2026-12-25
+date: &id001 2026-12-31
 description: Why consciousness is confined to a moving present, seems to trade living
   its own time against measuring it, and can re-experience the past but only imagine
   the future.
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-25 23:46:29+00:00
-lastmod: 2026-12-25 23:46:29+00:00
+lastmod: 2026-12-31 17:21:56+00:00
 modified: *id001
 related_articles:
 - '[[voids]]'
@@ -91,7 +91,7 @@ When you remember yesterday's conversation, you don't merely retrieve informatio
 
 On the Map's account future simulation differs in kind — the imagined future feels *constructed* rather than *contacted* — though not in vividness. In an early fMRI study whose past and future events did not differ in rated detail or emotionality, constructing future events uniquely engaged the right hippocampus, possibly through novelty; the left hippocampus was common to both, and elaboration overlapped almost entirely (Addis, Wong & Schacter, 2007). Later multivariate work complicates the picture further — hippocampal engagement appears to track constructive demand, vividness, and recombination largely independent of temporal direction, so the finding illustrates rather than confirms the asymmetry. [Patient KC](/concepts/anoetic-noetic-autonoetic-consciousness/), who lost episodic memory, also lost the ability to imagine his personal future — shared neural machinery, phenomenologically distinct products.
 
-What would pre-experience even be? The simulation literature does speak of people who "pre-experience possible future events" (Addis, Wong & Schacter, 2007); it means vivid construction, where the sense at issue here is contact with the future event itself. The pastness quale marks causal contact with the past. Applying it to the future is a category error. Colin McGinn's (1989) [mysterianism](/concepts/mysterianism/) distinguishes problems that are difficult from those that are cognitively closed. Pre-experience may be neither: not difficult, not cognitively closed, but *conceptually empty*.
+What would pre-experience even be? The simulation literature does speak of people who "pre-experience possible future events" (Addis, Wong & Schacter, 2007); it means vivid construction, where the sense at issue here is contact with the future event itself. The pastness quale presents its object as past, rightly in genuine memory and wrongly in déjà vu. Applying it to the future is a category error. Colin McGinn's (1989) [mysterianism](/concepts/mysterianism/) distinguishes problems that are difficult from those that are cognitively closed. Pre-experience may be neither: not difficult, not cognitively closed, but *conceptually empty*.
 
 ## The Illusionist Challenge
 
@@ -99,7 +99,7 @@ What would pre-experience even be? The simulation literature does speak of peopl
 
 First, the illusionist relocates the question from "pastness itself" to "seeming pastness" without removing it: the seeming, whatever its nature, is still generated only for the past, and the second and third replies explain why.
 
-Second, even granting pastness as a functional marker, why can it be constructed only for past events? The answer returns to causation: the marker tracks causal contact. Future events haven't caused anything yet.
+Second, even granting pastness as a functional marker, why can it be constructed only for past events? The answer returns to causation: the marker's proper cause is contact with what happened. Future events haven't caused anything yet.
 
 Third, the core claim does not depend on qualia being irreducible (though the Map endorses this). Minds embedded in causal webs cannot pre-experience futures regardless of how we cash out "experience" — the asymmetry derives from time's causal structure.
 

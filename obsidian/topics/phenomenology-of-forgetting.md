@@ -2,9 +2,9 @@
 title: "The Phenomenology of Forgetting"
 description: "Forgetting is often an act, not a failure. The Map examines the felt experience of letting a memory go—and why volitional forgetting is a candidate case of consciousness reshaping a physical trace."
 created: 2026-06-20
-modified: 2026-11-19
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-11-19T00:30:55+00:00
+ai_modified: 2026-12-31T17:21:56+00:00
 draft: false
 topics:
   - "[[consciousness-and-memory]]"
@@ -25,7 +25,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-2+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-06-20
 last_curated:
 last_deep_review: 2026-11-19T00:30:55+00:00
@@ -80,7 +80,7 @@ The science describes the *correlate* of controlled forgetting—prefrontal acti
 
 **Letting a memory go.** Distinct from pushing away is *releasing*—the gentler act of declining to hold onto something, allowing it to recede. This is closest to what Ricoeur (2004), drawing on Husserlian phenomenology, treats under the heading of a *forgetting held in reserve*: forgetting and remembering as reciprocal rather than opposed, with letting go functioning less as loss than as a condition of a mind that can move on. Ricoeur poses, but does not simply affirm, the question of whether there can be a "happy forgetting" paralleling happy memory; he is wary of any *ars oblivionis* that would license complacency before the wearing-away of time. The releasing texture this article names is the experiential side of that reserve, not a claim that forgetting is straightforwardly happy.
 
-**A name dissolving.** The tip-of-the-tongue state is the phenomenology of *incipient* forgetting—a memory caught in the act of slipping. William James (1890) described it as a gap that is intensely active, "a sort of wraith of the name" beckoning in a particular direction. The felt quality is positive, not a blank: a shaped absence with edges, a metacognitive *feeling of knowing* distinct from the (failed) retrieval itself.
+**A name dissolving.** The tip-of-the-tongue state is the phenomenology of *incipient* forgetting—a memory caught in the act of slipping. William James (1890) described it as a gap that is intensely active, "a sort of wraith of the name" beckoning in a particular direction. The felt quality is positive, not a blank: a shaped absence with edges, a metacognitive [[semantic-memory#feeling-of-knowing|feeling of knowing]] distinct from the (failed) retrieval itself.
 
 **The effort that has no object.** Hardest to report is the act of suppression *when it works*. One sets out not to think of something and, if successful, there is increasingly less to be aware of suppressing. The phenomenology thins toward vanishing—which is exactly why successful forgetting is so difficult to study from the first person, and where this article brushes against the erasure void.
 

@@ -2,9 +2,9 @@
 title: "Consciousness and Memory"
 description: "Memory is not storage but structured re-experiencing—and the hierarchy of memory systems maps directly onto levels of consciousness, with sleep consolidation revealing where the mind-brain interface disengages."
 created: 2026-02-08
-modified: 2026-11-16
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-11-16T22:04:01+00:00
+ai_modified: 2026-12-31T17:21:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -47,7 +47,7 @@ related_articles:
   - "[[phenomenal-output-causal-machinery-dissociation]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-08
 last_curated:
 last_deep_review: 2026-08-06T21:46:03+00:00
@@ -67,7 +67,7 @@ Tulving's taxonomy of memory systems is, at its core, a taxonomy of conscious mo
 
 **[[semantic-memory|Noetic consciousness]]** accompanies semantic memory. Knowing that Paris is the capital of France involves a form of awareness—the *feeling of knowing*—distinct from both unreflective skill and vivid personal recall. Tip-of-the-tongue states, where a word hovers at the edge of retrieval, demonstrate that semantic access has its own phenomenology. Understanding itself feels like something, even when no personal episode is being re-experienced.
 
-**[[episodic-memory|Autonoetic consciousness]]** accompanies episodic memory and its future-directed counterpart, [[prospective-memory|episodic future thinking]]. Remembering a childhood afternoon is not retrieving a file; it is re-inhabiting a perspective, with a felt sense of *pastness* that functions as a temporal quale—the [[phenomenology-of-memory-and-the-self|phenomenology of memory and the self]] examines this double presence in detail. Imagining a future event may involve a parallel phenomenal orientation—what the Map's [[prospective-memory]] article terms *futuricity*—though whether this constitutes a genuine temporal quale or a cognitive marker remains debated (the [[anoetic-noetic-autonoetic-consciousness]] article argues against a symmetrical futuricity quale). In both directions, the self appears twice: as the present experiencer and as the remembered or anticipated protagonist. This double appearance connects to [[self-and-self-consciousness|the minimal self]]: the for-me-ness that structures each moment of experience provides the perspectival anchor that mental time travel extends across time.
+**[[episodic-memory|Autonoetic consciousness]]** accompanies episodic memory and its future-directed counterpart, [[prospective-memory|episodic future thinking]]. Remembering a childhood afternoon is not retrieving a file; it is re-inhabiting a perspective, with a felt sense of *pastness* that functions as a temporal quale—the [[phenomenology-of-memory-and-the-self|phenomenology of memory and the self]] examines this double presence in detail. Imagining a future event may involve a parallel phenomenal orientation—what the Map's [[prospective-memory]] article terms *futuricity*—though whether this constitutes a genuine temporal quale or a cognitive marker remains debated ([[temporal-void]] argues against a symmetrical quale). In both directions, the self appears twice: as the present experiencer and as the remembered or anticipated protagonist. This double appearance connects to [[self-and-self-consciousness|the minimal self]]: the for-me-ness that structures each moment of experience provides the perspectival anchor that mental time travel extends across time.
 
 **[[working-memory|Working memory]]** engages consciousness through active holding and manipulation of information in an experienced present. [[prospective-memory|Prospective memory]]—remembering to act in the future—extends autonoetic consciousness forward in time, programming the interface for future re-engagement.
 
@@ -75,7 +75,7 @@ This hierarchy makes a claim: **the complexity of memory scales with the complex
 
 ## Asymmetries That Resist Reduction
 
-If memory were pure information processing, certain asymmetries would not exist. Their presence points beyond mechanism.
+The Map reads certain asymmetries in memory as pointing beyond mechanism, though functionalist rivals predict several.
 
 ### The Encoding-Consolidation Split
 
@@ -127,7 +127,7 @@ For [[personal-identity|personal identity]], reconsolidation means the self rewr
 
 ## The Phenomenological Trajectory
 
-A memory's phenomenal character changes through consolidation along a distinctive trajectory—an instance of [[phenomenal-contrast-method|phenomenal contrast]], where the same informational content produces radically different qualitative experiences depending on consolidation stage.
+A memory's phenomenal character changes through consolidation along a distinctive trajectory—an instance of [[phenomenal-contrast-method|phenomenal contrast]], where a memory's propositional core comes with very different qualitative experience depending on consolidation stage.
 
 **Hours after encoding**: The memory is vivid and emotionally intense. Retrieval approaches re-experiencing—autonoetic consciousness at its strongest. Sensory details dominate: colours, textures, spatial arrangements.
 
@@ -169,7 +169,7 @@ The [[inaccessible-past|memory void]] asks whether past experiences are genuinel
 
 For dualism, this creates both a challenge and an opportunity. The challenge: if qualia cannot persist as stored traces, what is the relationship between present experience and its physical encoding? This is the temporal dimension of the [[episodic-memory|dual-domain]] pattern: propositional content—the *that* of what happened—persists in neural traces across time, while phenomenal content—*what it was like*—does not seem to persist as such and must be reconstituted at each act of recall.
 
-The opportunity: dualism removes any expectation of persistence. If qualia are not identical to physical states, there is no reason to expect them to persist when the physical substrate changes. The information is preserved; the experience is not. Materialists must explain why conscious experience—supposedly physical—fails to persist as other physical states do. Dualists have a ready answer: phenomenal properties are not the kind of thing that gets stored in synapses.
+The opportunity is narrower: dualism fits non-persistence without gaining support from it. A materialist expects the same loss, since brain processes end and [[inaccessible-past|lossy memory is what an informational account predicts anyway]]. What that account still owes is why any of the processing is felt. On the Map's reading phenomenal properties are not the kind of thing that gets stored in synapses, but their absence from the record does not show it.
 
 The [[memory-anomalies|memory anomalies cluster]]—déjà vu, jamais vu, and cryptomnesia—shows a related dissociation along a different axis: not the persistence of past phenomenology but the independence of present phenomenal output from its causal source. Each anomaly produces felt pastness, alienness, or ownership without the corresponding source machinery firing as it normally would, exhibiting at the level of present experience what the consolidation trajectory exhibits across time.
 
@@ -232,7 +232,7 @@ Memory bears unevenly on the commitments, and the cases below [[positions/method
 1. Beilock, S. L., & Carr, T. H. (2001). On the fragility of skilled performance. *Journal of Experimental Psychology: General*, 130(4), 701–725.
 1. Masters, R. S. W. (1992). Knowledge, knerves and know-how: The role of explicit versus implicit knowledge in the breakdown of a complex motor skill under pressure. *British Journal of Psychology*, 83(3), 343–358.
 1. Schacter, D. L., & Addis, D. R. (2007). The cognitive neuroscience of constructive memory. *Philosophical Transactions of the Royal Society B*, 362(1481), 773–786.
-1. Stokes, M. G. (2015). 'Activity-silent' working memory in prefrontal cortex. *Trends in Cognitive Sciences*, 19(10), 590–594.
+1. Stokes, M. G. (2015). 'Activity-silent' working memory in prefrontal cortex. *Trends in Cognitive Sciences*, 19(7), 394–405.
 1. Zheng, J. & Meister, M. (2025). The unbearable slowness of being: Why do we live at 10 bits/s? *Neuron*, 113(2), 192–204.
 1. Geva-Sagiv, M. et al. (2023). Augmenting hippocampal–prefrontal neuronal synchrony during sleep enhances memory consolidation in humans. *Nature Neuroscience*, 26(6), 1100–1110.
 1. Hu, X. et al. (2020). Promoting memory consolidation during sleep: A meta-analysis of targeted memory reactivation. *Psychological Bulletin*, 146(3), 218–244.

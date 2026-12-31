@@ -2,9 +2,9 @@
 title: "Temporal Consciousness"
 description: "Consciousness flows through time in the specious present—Bergson's durée. Moments vary in temporal thickness, and protention gives every present its forward momentum. This temporal structure resists physical description and may be constitutive of time itself."
 created: 2026-01-14
-modified: 2026-12-30
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-30T22:36:46+00:00
+ai_modified: 2026-12-31T17:21:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -145,7 +145,7 @@ Temporal perception is distributed and multi-scale: the SMA, prefrontal cortex, 
 
 [[anoetic-noetic-autonoetic-consciousness|Autonoetic consciousness]] extends temporal phenomenology beyond the specious present. Memory carries a "feeling of pastness"—a genuine temporal quale—while future simulation lacks equivalent phenomenal weight. This [[temporal-void|asymmetry]] may be conceptually necessary, since pre-experience would require the pastness quale applied to something that hasn't happened.
 
-Klein (2016) argued that autonoetic consciousness—not memory content—is the causally determinative factor in future self-projection: the same propositional content yields different functional outcomes depending on whether it is experienced autonoetically (with felt temporal self-presence) or merely known noetically. Semanticisation confirms this independence: episodic memories gradually shed their autonoetic character, retaining content while losing the felt quality of re-experiencing. As with the specious present, no information-processing description captures the difference between remembering and merely knowing.
+Klein (2016) argued that autonoetic consciousness—not memory content—is the causally determinative factor in future self-projection: the same propositional content yields different functional outcomes depending on whether it is experienced autonoetically (with felt temporal self-presence) or merely known noetically. Semanticisation fits the proposal without proving it: episodic memories gradually shed their autonoetic character and much detail, keeping a core of content. As with the specious present, no information-processing description captures the difference between remembering and merely knowing.
 
 [[prospective-memory|Prospective memory]] extends autonoetic temporality into the future—conscious simulation of possible futures causally shapes present decisions, supporting [[tenets#^bidirectional-interaction|Bidirectional Interaction]].
 

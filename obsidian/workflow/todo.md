@@ -10866,16 +10866,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-12-31
 - **Notes**: P-MC3 is at L77. Its Asserts ALREADY conditions the diagnostic on consciousness being "real and distinct"; the TITLE ("requires denying the causal completeness of physics") does not, so scope the title to views that keep consciousness distinct (keep the `^p-mc3` anchor) and add one clause saying that an identity theorist keeps both efficacy and completeness. The diagnostic also needs the exclusion principle, which many philosophers reject: say so if the entry does not. Soften the flat verdicts in the Asserts on functionalism and Russellian monism to "contested", citing `topics/the-epiphenomenalist-threat` and `concepts/quiddity-epiphenomenalism-and-the-contingency-thesis`. Dated Updated note; measure (positions 2,500). Changing the scope of a register claim is within the skill; do not change the tenet or decide any open HUMAN DECISION. Changelog, sync, verify both trees. No commit. No browser tools.
 
-### P2: Apply the four fixes and six zero-word links of the 2026-12-31 memory-wing review: older pages contradict `concepts/episodic-memory` on "identical information", felt pastness, what physicalism predicts, and patient K.C.
-- **Type**: refine-draft
-- **File**: obsidian/topics/consciousness-and-memory.md
-- **Secondary files**: obsidian/concepts/anoetic-noetic-autonoetic-consciousness.md, obsidian/concepts/semantic-memory.md, obsidian/topics/phenomenology-of-memory-and-the-self.md, obsidian/concepts/prospective-memory.md, obsidian/voids/temporal-void.md, obsidian/topics/targeted-lesion-discriminating-tests-between-production-and-filter-readings-of-the-memory-hierarchy.md; links only: obsidian/topics/memory-anomalies.md, obsidian/topics/phenomenology-of-forgetting.md, obsidian/voids/inaccessible-past.md, obsidian/concepts/episodic-memory.md, and the page holding "itself long modelled as criterion placement on"
-- **Status**: pending
-- **Review file**: reviews/optimistic-2026-12-31b-memory-wing.md
-- **Source**: optimistic-review 2026-12-31 (memory wing); all 31 OLD strings counted 1 by the driver; Rosenbaum 2005 and Stokes 2015 details confirmed at Crossref
-- **Generated**: 2026-12-31
-- **Notes**: Apply Priority Recommendations 1 to 4 and "Missing Body Links" of `obsidian/reviews/optimistic-2026-12-31b-memory-wing.md` by script, reading OLD and NEW out of the review file; assert each OLD counts 1. TIGHT PAGES (gate `>=`, all edits in one pass): `consciousness-and-memory` ends about 3,998 of 4,000, `phenomenology-of-memory-and-the-self` about 3,997, `semantic-memory` about 3,499 of 3,500; trim if measured higher. K.C.: open Tulving (2002) if you can; if not, let the sentence rest on Rosenbaum et al. (2005) alone. Check that every heading anchor used in a new link exists in the built site. LEADS outside the wing with the same "same information" wording: `types-of-consciousness` L116, `ai-consciousness-typology` L167, `temporal-consciousness` L148; look, and fix at net zero only if they say identical content is shown. The optional `positions/memory-and-autonoesis` L50 edit needs a dated Updated note. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT from the whole string. Changelog heading `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy; validate. No commit. No browser tools.
-
 ### P3: Fold memories that survive a blocked consolidation (Ryan et al. 2015, "silent engrams") into `topics/reconsolidation-as-selection-window`, whose lead says a reopened trace "must be actively rebuilt or it is lost"
 - **Type**: refine-draft
 - **File**: obsidian/topics/reconsolidation-as-selection-window.md
@@ -10896,6 +10886,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-31: Apply the four fixes and six zero-word links of the 2026-12-31 memory-wing review: older pages contradict `concepts/episodic-memory` on "identical information", felt pastness, what physicalism predicts, and patient K.C.
+- **Type**: refine-draft
+- **File**: obsidian/topics/consciousness-and-memory.md
+- **Notes**: Apply Priority Recommendations 1 to 4 and "Missing Body Links" of `obsidian/reviews/optimistic-2026-12-31b-memory-wing.md` by script, reading OLD and NEW out of the review file; assert each OLD counts 1. TIGHT PAGES (gate `>=`, all edits in one pass): `consciousness-and-memory` ends about 3,998 of 4,000, `phenomenology-of-memory-and-the-self` about 3,997, `semantic-memory` about 3,499 of 3,500; trim if measured higher. K.C.: open Tulving (2002) if you can; if not, let the sentence rest on Rosenbaum et al. (2005) alone. Check that every heading anchor used in a new link exists in the built site. LEADS outside the wing with the same "same information" wording: `types-of-consciousness` L116, `ai-consciousness-typology` L167, `temporal-consciousness` L148; look, and fix at net zero only if they say identical content is shown. The optional `positions/memory-and-autonoesis` L50 edit needs a dated Updated note. `modified`/`ai_modified` from `date -u`; append the running model to `ai_system` only if ABSENT from the whole string. Changelog heading `## YYYY-MM-DD HH:MM UTC - refine-draft`; sync; verify every Hugo copy; validate. No commit. No browser tools.
 
 ### ✓ 2026-12-31: `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` description, L38 and L104 say the evidence "removes the epiphenomenalist defeater", but L104's own symmetry argument also holds for an epiphenomenalist
 - **Type**: refine-draft

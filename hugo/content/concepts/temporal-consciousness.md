@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-30 22:36:46+00:00
+ai_modified: 2026-12-31 17:21:56+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -54,7 +54,7 @@ concepts:
 - '[[prehension]]'
 - '[[philosophical-zombies]]'
 created: 2026-01-14
-date: &id001 2026-12-30
+date: &id001 2026-12-31
 description: Consciousness flows through time in the specious present—Bergson's durée.
   Moments vary in temporal thickness, and protention gives every present its forward
   momentum. This temporal structure resists physical description and may be constitutive
@@ -63,7 +63,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 21:08:52+00:00
-lastmod: 2026-12-30 22:36:46+00:00
+lastmod: 2026-12-31 17:21:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -150,7 +150,7 @@ Temporal perception is distributed and multi-scale: the SMA, prefrontal cortex, 
 
 [Autonoetic consciousness](/concepts/anoetic-noetic-autonoetic-consciousness/) extends temporal phenomenology beyond the specious present. Memory carries a "feeling of pastness"—a genuine temporal quale—while future simulation lacks equivalent phenomenal weight. This [asymmetry](/voids/temporal-void/) may be conceptually necessary, since pre-experience would require the pastness quale applied to something that hasn't happened.
 
-Klein (2016) argued that autonoetic consciousness—not memory content—is the causally determinative factor in future self-projection: the same propositional content yields different functional outcomes depending on whether it is experienced autonoetically (with felt temporal self-presence) or merely known noetically. Semanticisation confirms this independence: episodic memories gradually shed their autonoetic character, retaining content while losing the felt quality of re-experiencing. As with the specious present, no information-processing description captures the difference between remembering and merely knowing.
+Klein (2016) argued that autonoetic consciousness—not memory content—is the causally determinative factor in future self-projection: the same propositional content yields different functional outcomes depending on whether it is experienced autonoetically (with felt temporal self-presence) or merely known noetically. Semanticisation fits the proposal without proving it: episodic memories gradually shed their autonoetic character and much detail, keeping a core of content. As with the specious present, no information-processing description captures the difference between remembering and merely knowing.
 
 [Prospective memory](/concepts/prospective-memory/) extends autonoetic temporality into the future—conscious simulation of possible futures causally shapes present decisions, supporting [Bidirectional Interaction](/tenets/#bidirectional-interaction).
 

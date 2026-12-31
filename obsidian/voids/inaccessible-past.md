@@ -2,9 +2,9 @@
 title: "The Inaccessible Past"
 description: "Past conscious states are structurally inaccessible at every scale — within a lifetime, across historical epochs, and at the limit of qualia themselves. Memory reconstructs rather than retrieves; if consciousness has a history, its modern form projects itself onto past forms it cannot re-enter."
 created: 2026-01-29
-modified: 2026-12-26
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-26T12:22:35+00:00
+ai_modified: 2026-12-31T17:21:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -42,7 +42,7 @@ related_articles:
   - "[[conceptual-metabolism-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-05-11
 last_curated: null
 last_deep_review: 2026-12-26T12:22:35+00:00
@@ -71,7 +71,7 @@ This matters for The Unfinishable Map because of where the loss falls. Calling q
 
 **Identity.** The past self occupies a unique position among the Map's [[voids]] — neither another subject (the [[voids-between-minds|other-minds void]]) nor the present self turning on itself (the [[self-opacity|self-reference paradox]]). It is a self we were but can no longer be. The most radical within-lifetime form is the [[infant-consciousness|infant consciousness void]]: synaptic pruning reshapes the circuits that supported infant cognitive modes, plausibly beyond re-entry. The [[temporal-void|temporal asymmetry]] adds a wrinkle: we seem to re-experience the past but only imagine the future, yet even re-experiencing is construction. The "pastness quale" marks something as having happened, but the marked content is reconstructed, not retrieved.
 
-**Content.** Do past qualia still exist somewhere to be accessed, or are they gone the instant experience passes? *Preservationism* (Bergson): the past preserves itself automatically, and the void is merely practical. *Simulationism* (Michaelian 2016; Michaelian & Sutton 2017): to remember is to imagine the past, reliably; the same constructive machinery that imagines future events also "remembers" past ones; on a related account the feeling of pastness is an epistemic feeling arising from metacognitive monitoring (Perrin et al. 2020). *Parfitian* ([[parfit-reductionism|reductionism]]): direct memory connections weaken over time; [[quasi-memory-and-the-circularity-objection|quasi-memory]], Shoemaker's term (1970), which Parfit made central, allows accurate memory of some past experience without guarantee you are the one who had it.
+**Content.** Do past qualia still exist somewhere to be accessed, or are they gone the instant experience passes? *Preservationism* (Bergson): the past preserves itself automatically, and the void is merely practical. *Simulationism* (Michaelian 2016; Michaelian & Sutton 2017): [[simulation-theory-of-memory|to remember is to imagine the past]], reliably; the same constructive machinery that imagines future events also "remembers" past ones; on a related account the feeling of pastness is an epistemic feeling arising from metacognitive monitoring (Perrin et al. 2020). *Parfitian* ([[parfit-reductionism|reductionism]]): direct memory connections weaken over time; [[quasi-memory-and-the-circularity-objection|quasi-memory]], Shoemaker's term (1970), which Parfit made central, allows accurate memory of some past experience without guarantee you are the one who had it.
 
 | Position | Past Qualia | The Void |
 |----------|-------------|----------|

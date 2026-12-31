@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-12-29 00:03:19+00:00
+ai_modified: 2026-12-31 17:21:56+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 coalesced_from:
@@ -21,7 +21,7 @@ concepts:
 - '[[temporal-consciousness]]'
 - '[[self-and-self-consciousness]]'
 created: 2026-02-15
-date: &id001 2026-03-02
+date: &id001 2026-12-31
 description: 'Tulving''s tripartite hierarchy classifies consciousness by self-awareness
   depth: anoetic (procedural), noetic (knowing), autonoetic (self-knowing). The qualitative
   transitions and the constitutive role of autonoetic phenomenology resist reductive
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-17 12:11:17+00:00
-lastmod: 2026-12-29 00:03:19+00:00
+lastmod: 2026-12-31 17:21:56+00:00
 modified: *id001
 related_articles:
 - '[[personal-identity]]'
@@ -64,7 +64,7 @@ Noetic consciousness introduces a reflexive dimension absent from anoetic awaren
 
 *Autonoetic* (Greek: *autos* "self" + *noein* "to know") consciousness accompanies [episodic memory](/concepts/episodic-memory/) and enables mental time travel. When remembering a past event, the autonoetic subject is simultaneously present as the rememberer *here now* and as the protagonist *there then*. This double presence of self, the felt sense of pastness, and the qualitative character of re-living distinguish autonoetic from noetic awareness.
 
-Wheeler, Stuss, and Tulving (1997) defined autonoetic consciousness as "the capacity that allows adult humans to mentally represent and to become aware of their protracted existence across subjective time" — subjectively experienced time, not the physical time a calendar measures. Reviewing the developmental evidence, Suddendorf and Corballis (2007) find the capacity not reliably in place until around age four; before that, children operate in anoetic and noetic modes without the temporal self-projection that defines adult cognition. The [infant consciousness void](/voids/infant-consciousness/) explores the consequence: the pre-autonoetic mode of experience is permanently inaccessible to the adult who has developed it, because the very apparatus of autonoetic self-awareness prevents simulating its absence. The *remember/know* paradigm operationalises this distinction: subjects who "remember" an item re-experience its encoding context (autonoetic), while those who "know" it recognise it without re-experiencing (noetic)—same information, different [phenomenal](/concepts/phenomenal-consciousness/) accompaniment—though whether those responses mark a threshold recollection process or criterion placements on one continuous strength signal is contested (Wixted & Mickes, 2010), a dispute [addressed below](#the-semanticisation-problem).
+Wheeler, Stuss, and Tulving (1997) defined autonoetic consciousness as "the capacity that allows adult humans to mentally represent and to become aware of their protracted existence across subjective time" — subjectively experienced time, not the physical time a calendar measures. Reviewing the developmental evidence, Suddendorf and Corballis (2007) find the capacity not reliably in place until around age four; before that, children operate in anoetic and noetic modes without the temporal self-projection that defines adult cognition. The [infant consciousness void](/voids/infant-consciousness/) explores the consequence: the pre-autonoetic mode of experience is permanently inaccessible to the adult who has developed it, because the very apparatus of autonoetic self-awareness prevents simulating its absence. The *remember/know* paradigm operationalises this distinction: subjects who "remember" an item re-experience its encoding context (autonoetic), while those who "know" it recognise it without re-experiencing (noetic)—a difference in [phenomenal](/concepts/phenomenal-consciousness/) accompaniment, and often in detail too—though whether those responses mark a threshold recollection process or criterion placements on one continuous strength signal is contested (Wixted & Mickes, 2010), a dispute [addressed below](#the-semanticisation-problem).
 
 ## The Constitutive-Contingent Debate
 
@@ -106,7 +106,7 @@ These dissociations show that each level depends on distinct neural substrates a
 
 Episodic memories gradually lose their autonoetic character, retaining content while shedding the phenomenal quality of re-experiencing. You may know you went to a particular school without being able to re-inhabit any specific day there. The information migrates from episodic to semantic storage—from autonoetic to noetic consciousness. The Map's treatment of [consciousness and memory](/topics/consciousness-and-memory/) traces this phenomenal trajectory in detail: vivid re-experiencing within hours of encoding, thinning detail over days, progressive schematisation over months, and near-complete semantic absorption over decades—with the qualitative shift tracking hippocampal involvement rather than information content. [The semanticisation article](/concepts/semanticisation/) reports the current standing of the phenomenological test this transformation makes available.
 
-This reveals that the *same propositional content* can be accompanied by qualitatively different forms of awareness — the contrast the remember/know paradigm was built to operationalise.
+A shared propositional core can thus come with qualitatively different forms of awareness, though detail usually fades along with the reliving, and no case here holds content fixed. That difference in awareness is the contrast the remember/know paradigm was built to operationalise.
 
 How much that paradigm can be asked to carry is contested, and the claim made here is stated so as not to need the contested part. Wixted and Mickes (2010) propose a continuous dual-process model on which recognition decisions read a single memory-strength axis at different criterion points; their signal-detection analysis concludes that the procedure, as ordinarily used, mainly separates strong memories from weak ones rather than marking a switch between two phenomenal kinds. Zaman et al. (2024), factor-analysing subjective ratings from 342 participants, recovered a stable latent structure for autonoesis — so the construct is measurable — but found re-experiencing and mental time travel, rather than the remember/know contrast, doing the identifying work. Both results bear on the instrument rather than on the phenomenal difference it was built to index; neither supplies a graded reading of that difference. Strip the paradigm out and content-manner independence still finds support in evidence the contesting accounts also grant: [severely deficient autobiographical memory](#clinical-and-non-clinical-dissociations) pairs knowledge of one's past with absent re-experiencing (though episodic retrieval is impaired too), in undamaged adults and without relying on remember/know judgements, and the [Patient KC](#clinical-and-non-clinical-dissociations) case points the same way from the lesion side. The paradigm operationalises a contrast that independent clinical and non-clinical evidence supports on its own. [Consciousness](/concepts/consciousness/) adds something beyond the data.
 
@@ -114,7 +114,7 @@ How much that paradigm can be asked to carry is contested, and the claim made he
 
 Klein (2016) argued that autonoetic consciousness—not episodic memory content—drives future-oriented cognition, reaching that conclusion by conceptual and phenomenological analysis of existing findings rather than by new experiment. His earlier evolutionary reframing of memory's purpose sets the claim up: "Memory has been designed by natural selection not to relive the past, but rather to anticipate and plan for future contingencies" (Klein, 2013). The felt quality of temporal self-projection does real work — on Klein's account, it is the mechanism through which past experience shapes future behaviour.
 
-This bears on epiphenomenalism. Klein's content/manner distinction shows that the same informational content, present in both noetic and autonoetic modes, yields different functional outcomes depending on *how it is experienced*. On this view the manner of experiencing, as well as the information, affects what the agent can do with the memory. The [baseline cognition hypothesis](/concepts/baseline-cognition/) is consistent with this: great apes show sophisticated cognition but little sign of counterfactual reasoning or open-ended cumulative culture. If autonoetic consciousness explained this gap, it would be doing real causal work. Language, working memory, and brain size are rival explanations, and an epiphenomenalist would credit the neural processes that accompany it.
+This bears on epiphenomenalism. Klein's content/manner distinction proposes that the same informational content, present in both noetic and autonoetic modes, yields different functional outcomes depending on *how it is experienced*. The proposal is conceptual: the matched-content comparison that would test it is [listed below](#what-would-challenge-this-view) as not yet reported. On this view the manner of experiencing, as well as the information, affects what the agent can do with the memory. The [baseline cognition hypothesis](/concepts/baseline-cognition/) is consistent with this: great apes show sophisticated cognition but little sign of counterfactual reasoning or open-ended cumulative culture. If autonoetic consciousness explained this gap, it would be doing real causal work. Language, working memory, and brain size are rival explanations, and an epiphenomenalist would credit the neural processes that accompany it.
 
 ## Comparative Dimensions
 
@@ -134,7 +134,7 @@ Whether any non-human animals achieve genuine autonoetic consciousness remains d
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Autonoetic consciousness presupposes a determinate personal history and a singular future self. Klein and Nichols (2012) tie the *sense* of personal identity directly to autonoetic ownership—the felt mineness of a remembered episode, not merely its content, is what grounds the subject's identification with their past self. Many-worlds fragmentation—where every quantum event spawns branching versions of the subject—undermines the indexical "I" that this ownership requires. If every plan is executed by countless branching copies, the felt urgency of deliberation loses its rational basis.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The "simpler" explanation—that all three levels are just different complexities of information processing—fails to account for the qualitative character each introduces. Semanticisation demonstrates that identical propositional content can shift between consciousness levels. Parsimony that ignores phenomenal data purchases simplicity at the cost of explanatory adequacy.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The "simpler" explanation—that all three levels are just different complexities of information processing—fails to account for the qualitative character each introduces. Semanticisation suggests that a propositional core can outlast the reliving that once came with it, which a physicalist can also grant. While that felt character remains unexplained, parsimony cannot decide for or against either view.
 
 ## What Would Challenge This View?
 

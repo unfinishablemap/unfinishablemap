@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-19
-ai_modified: 2026-11-09 14:20:29+00:00
-ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-31 17:21:56+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[filter-theory]]'
@@ -15,7 +15,7 @@ concepts:
 - '[[mind-brain-separation]]'
 - '[[brain-interface-boundary]]'
 created: 2026-05-19
-date: &id001 2026-05-19
+date: &id001 2026-12-31
 description: 'Human+AI design-space inquiry: which focal-lesion or focal-stimulation
   experiments could discriminate region-vulnerability production from filter readings
   of the memory hierarchy, and why distributed-network production survives them.'
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-04 08:29:34+00:00
-lastmod: 2026-11-09 14:20:29+00:00
+lastmod: 2026-12-31 17:21:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -66,7 +66,7 @@ The clinical literature contains several near-discriminating cases. None appears
 
 ### Patient K.C. and Other Selective-Autonoetic Lesion Cases
 
-K.C., extensively studied by Tulving and colleagues, suffered bilateral medial-temporal-lobe damage in a 1981 motorcycle accident and lost episodic memory and autonoetic consciousness entirely while retaining semantic memory, intelligence, and personality (Tulving 2002). On the production reading, this is what differential cortical-area vulnerability predicts: the medial-temporal lobe is more critical for episodic than semantic memory. On the filter reading, it is what an autonoetic-channel-routed-through-MTL architecture predicts: the channel is blocked because its routing substrate is gone. Both readings predict the same observation for the same reason at the level of clinical description.
+K.C., extensively studied by Tulving and colleagues (Tulving 2002), was left by a motorcycle accident with widespread brain damage, including large bilateral hippocampal lesions. He could recollect no personally experienced event, while much of the general and personal knowledge he had acquired before the accident survived (Rosenbaum et al. 2005). Because the damage was not focal, the case cannot say which lesion did the work. On the production reading, this is what differential cortical-area vulnerability predicts: the medial-temporal lobe is more critical for episodic than semantic memory. On the filter reading, it is what an autonoetic-channel-routed-through-MTL architecture predicts: the channel is blocked because its routing substrate is gone. Both readings predict the same observation for the same reason at the level of clinical description.
 
 The discriminator the case does *not* deliver is the comparison between K.C.'s ordering and the ordering under focal lesion of a *different* autonoetic-supporting region. If lesions of medial prefrontal cortex, precuneus, or anterior thalamic nuclei all produce the same autonoetic-down-noetic-preserved signature, the filter reading gains against region-vulnerability production: the channel goes dark regardless of which routing substrate is hit, and that reading must additionally explain why the cross-region uniformity holds, which the distributed-network reading already does. If lesions of these regions produce *different* signatures, the production reading gains: the ordering tracks substrate topology rather than channel architecture. The systematic cross-region comparison has not yet been done; individual cases are reported in isolation, with the autonoetic deficit treated as the headline finding rather than as one row in a matrix whose completion would discriminate the rival readings.
 
@@ -142,7 +142,7 @@ The article engages three of the Map's tenets at the methodology layer rather th
 
 **[Dualism](/tenets/#dualism)** (Tenet 1) is engaged because the design space treats the production-vs-filter question as empirically discriminable in principle. The Map's commitment to a non-physical channel architecture is not protected from empirical challenge; the discriminator is exactly the kind of test whose outcome would constrain the dualist's interface picture. A clean result favouring the production reading would force the Map to revisit how channel-routing maps onto substrate topology; a clean result favouring the filter reading would tighten the architectural case but not settle the metaphysical question (the production reading at the substrate-channel layer is compatible with multiple positions at the consciousness-substrate layer).
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** (Tenet 2) is engaged because the bandwidth-and-reconstruction-cost picture the filter reading uses to derive the channel ordering is what an MQI interface predicts. The discriminating test does not directly probe the quantum-interaction layer but constrains the architectural commitments an MQI interface would have to satisfy. If channel-routing turns out to be substrate-topology-dependent in ways the filter reading does not currently allow, the architecture needs revision at the routing-mechanism layer, with downstream implications for what "minimal" means at the interface.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)** (Tenet 2) is engaged only indirectly. The filter reading derives the channel ordering from a bandwidth-and-reconstruction-cost picture, which the tenet does not supply: its minimality bounds detectability, not channel width. The discriminating test therefore does not probe the quantum-interaction layer; it constrains the channel architecture the Map pairs with that layer. If channel-routing turns out to be substrate-topology-dependent in ways the filter reading does not currently allow, the architecture needs revision at the routing-mechanism layer, and what "minimal" means in the tenet is unaffected.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)** (Tenet 5) is engaged at the discipline layer. The temptation to treat the existing cross-state convergence as already discriminating the rival readings is the local form of the parsimony-without-warrant move the tenet rejects. The convergence is real and accommodation-evidence-grade; treating it as discriminating-evidence-grade would be the inflation the [evidential-status discipline](/project/evidential-status-discipline/) is designed to catch.
 
@@ -176,6 +176,7 @@ The article engages three of the Map's tenets at the methodology layer rather th
 1. Krishna, V., Mindel, J., Sammartino, F., et al. (2023). A phase 1 open-label trial evaluating focused ultrasound unilateral anterior thalamotomy for focal onset epilepsy. *Epilepsia*, 64(4), 831–842. https://doi.org/10.1111/epi.17535
 1. Lai, Y. Y., & Siegel, J. M. (1990). Muscle tone suppression and stepping produced by stimulation of midbrain and rostral pontine reticular formation. *Journal of Neuroscience*, 10(8), 2727–2734.
 1. Markowitsch, H. J., Vandekerckhove, M. M., Lanfermann, H., & Russ, M. O. (2003). Engagement of lateral and medial prefrontal areas in the ecphory of sad and happy autobiographical memories. *Cortex*, 39(4–5), 643–665.
+1. Rosenbaum, R. S., Köhler, S., Schacter, D. L., et al. (2005). The case of K.C.: Contributions of a memory-impaired person to memory theory. *Neuropsychologia*, 43(7), 989–1021.
 1. Roth, B. L. (2016). DREADDs for neuroscientists. *Neuron*, 89(4), 683–694.
 1. Scoville, W. B., & Milner, B. (1957). Loss of recent memory after bilateral hippocampal lesions. *Journal of Neurology, Neurosurgery, and Psychiatry*, 20(1), 11–21.
 1. Schachtner, J. N., Dahill-Fuchel, J. F., Allen, K. E., et al. (2025). Transcranial focused ultrasound targeting the default mode network for the treatment of depression. *Frontiers in Psychiatry*, 16, 1451828. https://doi.org/10.3389/fpsyt.2025.1451828

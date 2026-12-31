@@ -2,9 +2,9 @@
 title: "Prospective Memory and Future-Oriented Consciousness"
 description: "Remembering to act in the future: how intentions persist and episodic future thinking shapes present decisions."
 created: 2026-01-17
-modified: 2026-11-17
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-11-17T11:19:46+00:00
+ai_modified: 2026-12-31T17:21:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -35,7 +35,7 @@ related_articles:
   - "[[topics/diachronic-agency-and-personal-narrative]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-17
 last_curated: null
 last_deep_review: 2026-11-11T22:05:01+00:00
@@ -89,15 +89,15 @@ If the posit holds, futuricity differs from pastness in modal character: memorie
 
 ### The Impossibility of Anticipatory Qualia
 
-The [[temporal-void|asymmetry between remembering and anticipating]] runs deeper than phenomenological difference—it may mark a conceptual impossibility. The pastness quale tracks *causal contact*: when you remember your wedding, the feeling of having-been-there arises because that event actually caused your present brain states. The future, having caused nothing yet, leaves no traces to contact.
+The [[temporal-void|asymmetry between remembering and anticipating]] runs deeper than phenomenological difference—it may mark a conceptual impossibility. Genuine remembering involves *causal contact*: when you remember your wedding, that event helped cause your present brain states. The pastness quale presents such contact without [[episodic-memory|certifying it]], since in [[memory-anomalies|déjà vu]] the feeling arises with no past to match. The future, having caused nothing yet, leaves no traces to contact.
 
 This explains why the "pop" of prospective retrieval differs from episodic re-experiencing. When "buy milk" surfaces as you pass the shop, you don't *re-experience* forming that plan—it's reminding, not reliving.
 
 On this causal-trace account, three implications follow:
 
-1. **Consciousness operates through traces.** Episodic memory's pastness quale marks causal contact; future simulation manipulates elements derived from past traces but cannot contact future reality.
+1. **Consciousness operates through traces.** Genuine episodic memory has causal contact with its event, whether or not the pastness quale detects it; future simulation manipulates elements derived from past traces but cannot contact future reality.
 
-2. **Future simulation is imagination repurposed.** Memory and future thinking share neural substrate but produce different phenomenal products because memory has actual events as causal source while future simulation has only abstracted patterns. This is why [[counterfactual-reasoning]]—imagining what might have been—shares phenomenological features with future simulation: both manipulate elements without causal contact with the imagined scenario.
+2. **Future simulation is imagination repurposed.** Memory and future thinking share neural substrate but differ in source, which does not by itself fix how they feel, since false memories can feel genuine: remembering has actual events behind it, while future simulation has only recombined patterns. This is why [[counterfactual-reasoning]]—imagining what might have been—shares phenomenological features with future simulation: both manipulate elements without causal contact with the imagined scenario.
 
 3. **The void is structural.** Pre-experience—genuinely re-experiencing events that haven't occurred—would require causal contact a mind cannot have with what does not yet exist. Minds can access what has touched them but cannot reach forward to what hasn't.
 

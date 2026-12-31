@@ -2,9 +2,9 @@
 title: "Episodic Memory and Autonoetic Consciousness"
 description: "Episodic memory is constructive re-experiencing, not data retrieval. The Map reads memory as a dual-domain capability: physical traces carry information while consciousness contributes autonoesis, selectional guidance, and phenomenal colouring."
 created: 2026-01-17
-modified: 2026-12-29
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-29T00:03:19+00:00
+ai_modified: 2026-12-31T17:21:56+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -143,7 +143,7 @@ This mechanism is speculative, and the signal says nothing about microtubules or
 
 ## Hippocampal Binding
 
-The hippocampus binds disparate features—objects, locations, temporal context, emotional tone—into unified episodes. The [[binding-problem|binding problem]] in consciousness and the binding problem in memory may be one problem: if the same processes that encode unified memories generate unified conscious experience, memory formation is closely tied to consciousness. K.C. tells against a simple version: with almost no hippocampus left, he was, in Tulving's words, "clearly" conscious.
+The hippocampus binds disparate features—objects, locations, temporal context, emotional tone—into unified episodes. The [[binding-problem|binding problem]] in consciousness and the binding problem in memory may be one problem: if the same processes that encode unified memories generate unified conscious experience, [[consciousness-and-memory|memory formation is closely tied to consciousness]]. K.C. tells against a simple version: with almost no hippocampus left, he was, in Tulving's words, "clearly" conscious.
 
 ## Working Memory and Mental Time Travel
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-17
-ai_modified: 2026-12-29 00:03:19+00:00
+ai_modified: 2026-12-31 17:21:56+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -38,7 +38,7 @@ concepts:
 - '[[interactionist-dualism]]'
 - '[[explanatory-gap]]'
 created: 2026-01-17
-date: &id001 2026-12-29
+date: &id001 2026-12-31
 description: 'Episodic memory is constructive re-experiencing, not data retrieval.
   The Map reads memory as a dual-domain capability: physical traces carry information
   while consciousness contributes autonoesis, selectional guidance, and phenomenal
@@ -47,7 +47,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-29 00:01:00+00:00
-lastmod: 2026-12-29 00:03:19+00:00
+lastmod: 2026-12-31 17:21:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -148,7 +148,7 @@ This mechanism is speculative, and the signal says nothing about microtubules or
 
 ## Hippocampal Binding
 
-The hippocampus binds disparate features—objects, locations, temporal context, emotional tone—into unified episodes. The [binding problem](/concepts/binding-problem/) in consciousness and the binding problem in memory may be one problem: if the same processes that encode unified memories generate unified conscious experience, memory formation is closely tied to consciousness. K.C. tells against a simple version: with almost no hippocampus left, he was, in Tulving's words, "clearly" conscious.
+The hippocampus binds disparate features—objects, locations, temporal context, emotional tone—into unified episodes. The [binding problem](/concepts/binding-problem/) in consciousness and the binding problem in memory may be one problem: if the same processes that encode unified memories generate unified conscious experience, [memory formation is closely tied to consciousness](/topics/consciousness-and-memory/). K.C. tells against a simple version: with almost no hippocampus left, he was, in Tulving's words, "clearly" conscious.
 
 ## Working Memory and Mental Time Travel
 

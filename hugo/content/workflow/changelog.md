@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 17:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (16): concepts/anoetic-noetic-autonoetic-consciousness (3252 to 3302); concepts/semantic-memory (3495 to 3499); topics/phenomenology-of-memory-and-the-self (3993 to 3997); topics/consciousness-and-memory (3998 to 3998); concepts/prospective-memory (3255 to 3291); voids/temporal-void (2644 to 2656); topics/targeted-lesion-discriminating-tests-between-production-and-filter-readings-of-the-memory-hierarchy (3796 to 3860); topics/memory-anomalies (3610 to 3610); topics/phenomenology-of-forgetting (2689 to 2689); voids/inaccessible-past (2983 to 2983); concepts/episodic-memory (3465 to 3465); concepts/semanticisation (3494 to 3494); concepts/types-of-consciousness (2531 to 2531); concepts/ai-consciousness-typology (3492 to 3491); concepts/temporal-consciousness (3288 to 3290); positions/memory-and-autonoesis (2221 to 2258)
+- **Changes**: Applied the memory-wing review of 2026-12-31. Pages no longer say that remembering and knowing carry identical information, that felt pastness tracks a real past, or that physicalism fails to predict lossy memory; the K.C. description now follows Rosenbaum et al. (2005); six links added; Stokes (2015) pages corrected.
+
 ## 2026-12-31 17:12 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: the memory wing (sixteen pages read in full; last reviewed as a wing 2026-11-16)

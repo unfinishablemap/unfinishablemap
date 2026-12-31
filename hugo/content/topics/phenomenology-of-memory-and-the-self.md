@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-13
-ai_modified: 2026-12-29 00:03:19+00:00
+ai_modified: 2026-12-31 17:21:56+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
@@ -19,7 +19,7 @@ concepts:
 - '[[self-model-theory-of-subjectivity]]'
 - '[[semanticisation]]'
 created: 2026-02-13
-date: &id001 2026-02-15
+date: &id001 2026-12-31
 description: Remembering is not retrieving stored data but re-inhabiting a perspective—and
   the self that emerges through this act is both constituted and endangered by it.
 draft: false
@@ -31,7 +31,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-27 22:56:00+00:00
-lastmod: 2026-12-29 00:03:19+00:00
+lastmod: 2026-12-31 17:21:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -118,7 +118,7 @@ A related challenge is discrimination: pastness must distinguish genuine memory 
 
 The felt pastness of genuine memories—the qualitative sense that "this happened to me, back then"—is where the Map's reading and its rivals part company. A computer can represent that an event occurred at time T; whether anything phenomenal must accompany that representation is the question at issue. Functional, source-monitoring and metacognitive accounts identify mechanisms correlated with rememberedness—hippocampal pattern completion, prefrontal monitoring, source-attribution—but none has yet *derived* why mechanism-output is experienced *as* re-encountering one's own past. On the Map's reading that residue is the [hard problem](/topics/hard-problem-of-consciousness/) in the temporal domain, and [the rehabilitation of introspective evidence](/topics/phenomenal-authority-and-first-person-evidence/) licenses treating it as a datum rather than an illusion awaiting debunking.
 
-The contrast with [noetic consciousness](/concepts/semantic-memory/) sharpens the point. Knowing that you graduated in 2015 and *remembering* walking across the stage share content but not phenomenology: the autonoetic version carries the pastness quale, the ownership sense, and the double presence; the noetic version does not. The difference lies in the *mode of consciousness* rather than the information processed ([anoetic-noetic-autonoetic-consciousness](/concepts/anoetic-noetic-autonoetic-consciousness/)).
+The contrast with [noetic consciousness](/concepts/semantic-memory/) sharpens the point. Knowing that you graduated in 2015 and *remembering* walking across the stage share a core of content but not phenomenology: the autonoetic version carries the pastness quale, the ownership sense, and the double presence; the noetic version does not. On the Map's reading the difference that matters lies in the *mode of consciousness* ([anoetic-noetic-autonoetic-consciousness](/concepts/anoetic-noetic-autonoetic-consciousness/)).
 
 The relocation reply used against the deflationary readings is not free, and the cost has to be paid here. Applied without limit, the claim that identifying a mechanism moves the phenomenal fact rather than dissolving it disqualifies every mechanistic result in advance—and an argument shielded that thoroughly earns nothing distinctive from memory science, resting on the general hard-problem premise and nothing more. So the limit must be stated. Two findings often offered as falsifiers fall on the wrong side of it: a successful computational account of mental time travel, and a functionalist account of semanticisation. Both specify how the state is produced; neither addresses why its output is experienced, so relocation absorbs both. Naming them as falsifiers while holding the relocation reply would be decorative, and the [evidential-status discipline](/project/evidential-status-discipline/) rules that out.
 

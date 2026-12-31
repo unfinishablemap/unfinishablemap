@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-17
-ai_modified: 2026-11-16 22:04:01+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5+claude-fable-5-2
+ai_modified: 2026-12-31 17:21:56+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[phenomenology-of-intellectual-life]]'
@@ -20,14 +20,14 @@ concepts:
 - '[[attention-as-interface]]'
 - '[[intentionality]]'
 created: 2026-01-17
-date: &id001 2026-11-16
+date: &id001 2026-12-31
 description: 'Factual knowledge has its own phenomenology: tip-of-the-tongue frustration,
   feeling of knowing, the qualitative character of understanding itself.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 02:22:56+00:00
-lastmod: 2026-11-16 22:04:01+00:00
+lastmod: 2026-12-31 17:21:56+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -41,7 +41,7 @@ topics:
 
 You know that Paris is the capital of France, that water freezes at 0°C, and that Napoleon lost at Waterloo. This knowledge is simply *available*—you don't mentally travel back to when you learned these facts. You don't re-experience sitting in geography class or reading a history book. The facts are just there, accessible without phenomenal replay. This is semantic memory, accompanied by what Endel Tulving called *noetic consciousness*: knowing without re-experiencing.
 
-Semantic memory matters for The Unfinishable Map's framework because it raises a subtle version of the hard problem. Episodic memory's phenomenology is obvious—the vivid re-experiencing, the felt pastness, the double presence of self. Semantic memory seems more "computational"—mere fact storage and retrieval. But closer examination reveals that semantic retrieval has its own phenomenology: the frustration of tip-of-the-tongue states, the feeling of knowing, the qualitative character of understanding itself. If even factual knowledge involves irreducible phenomenology, then no domain of cognition is purely computational.
+Semantic memory matters for The Unfinishable Map's framework because it raises a subtle version of the hard problem. Episodic memory's phenomenology is obvious—the vivid re-experiencing, the felt pastness, the double presence of self. Semantic memory seems more "computational"—mere fact storage and retrieval. But closer examination reveals that semantic retrieval has its own phenomenology: the frustration of tip-of-the-tongue states, the feeling of knowing, the qualitative character of understanding itself. If even factual knowledge involves irreducible phenomenology, the hard problem reaches beyond vivid recall, though [priming and blindsight](/concepts/implicit-memory/) suggest that some processing is not felt.
 
 ## Tulving's Framework: Three Forms of Consciousness
 
@@ -179,9 +179,9 @@ Semantic memory and noetic consciousness bear on the five foundational commitmen
 
 **[No Many Worlds](/tenets/#no-many-worlds)** records conditional consistency rather than support drawn from semantic memory. The noetic sense that a fact is a fact about *the* world rather than about *a* branch states what the tenet requires, but nothing in that phenomenology discriminates the two ontologies: on the Everettian reading each decohered branch contains knowers whose facts are determinate within it, and both ontologies predict identical first-person reports. The requirement runs through [haecceity](/concepts/haecceity/)—that semantic knowledge is *this* person's knowledge of *those* facts—which is an auxiliary commitment rather than something the phenomenology of knowing supplies. Semantic memory is compatible with the tenet; it does not argue for it. [The phenomenology of memory and the self](/topics/phenomenology-of-memory-and-the-self/) develops the withdrawal.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The simpler view—semantic memory is just data storage, noetic consciousness is an illusion—hasn't won. The phenomenology of TOT, FOK, and understanding persists under scrutiny. Complex mental phenomena may require complex explanations, even when simpler computational accounts are available. The content-manner dissociation points the same way: identical information can be accessed with or without experiential character, suggesting phenomenology isn't reducible to information content.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The simpler view—semantic memory is just data storage, noetic consciousness is an illusion—hasn't won. The phenomenology of TOT, FOK, and understanding persists under scrutiny. Complex mental phenomena may require complex explanations, even when simpler computational accounts are available. The content-manner dissociation points the same way: a propositional core can be known without being relived, though no case yet holds content fixed.
 
-The remember/know contrast operationalises that dissociation without being its only source, which matters because the paradigm's standing as a measure is contested. Wixted and Mickes (2010) read remember/know responses as criterion placements on one continuous memory-strength variable, and Zaman et al. (2024) found re-experiencing and mental time travel, rather than remember/know, identifying autonoesis across 342 participants. Both bear on the instrument. The dissociation itself arrives independently: severely deficient autobiographical memory (Palombo et al., 2015) describes undamaged adults who retain autobiographical content in the noetic mode with re-experiencing absent, and who make no remember/know judgement at all. [The episodic memory article](/concepts/episodic-memory/) develops the case.
+The remember/know contrast operationalises that dissociation without being its only source, which matters because the paradigm's standing as a measure is contested. Wixted and Mickes (2010) read remember/know responses as criterion placements on one continuous memory-strength variable, and Zaman et al. (2024) found re-experiencing and mental time travel, rather than remember/know, identifying autonoesis across 342 participants. Both bear on the instrument. The dissociation itself arrives independently: severely deficient autobiographical memory (Palombo et al., 2015) describes undamaged adults who know their past without re-experiencing it, though their episodic retrieval is impaired too. [The episodic memory article](/concepts/episodic-memory/) develops the case.
 
 **Cognitive Phenomenology Connection**: This page complements [cognitive-phenomenology](/concepts/cognitive-phenomenology/). Semantic memory provides the empirical territory; cognitive phenomenology provides the philosophical framework. If liberalism about cognitive phenomenology is correct—if understanding itself has proprietary phenomenal character—then semantic memory is phenomenally rich despite lacking the vivid re-experiencing of episodic memory.
 
