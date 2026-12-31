@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-05
-ai_modified: 2026-11-18 22:35:25+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 06:21:57+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -13,7 +13,7 @@ concepts:
 - '[[embodied-cognition]]'
 - '[[locality]]'
 created: 2026-02-05
-date: &id001 2026-11-18
+date: &id001 2026-12-31
 description: If consciousness biases quantum outcomes in the brain, why can't it move
   objects at a distance? The boundary is a scope clause in the Map's coupling law,
   not an ad hoc restriction.
@@ -21,7 +21,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 19:27:44+00:00
-lastmod: 2026-11-18 22:35:25+00:00
+lastmod: 2026-12-31 06:21:57+00:00
 modified: *id001
 related_articles:
 - '[[amplification-mechanisms-consciousness-physics]]'
@@ -48,7 +48,7 @@ The Map's framework proposes that [consciousness selects among quantum-indetermi
 
 But if consciousness can bias quantum outcomes at all, critics ask, why only in brains? Quantum indeterminacy exists everywhere. Random number generators, radioactive decay, photon polarisation—all involve genuine quantum indeterminacy. Why can't consciousness bias these too?
 
-Parapsychology research has claimed to detect such effects. The PEAR laboratory at Princeton studied micro-psychokinesis for 28 years (1979-2007), reporting small but statistically significant deviations in random number generators correlated with operator intention. The most comprehensive independent assessment, a meta-analysis of 380 RNG studies, found a small overall effect that the authors judged could not be unambiguously distinguished from publication bias and small-study effects (Bösch, Steinkamp & Boller, 2006); a later large-sample Bayesian quantum-RNG experiment found evidence *against* psychokinetic biasing (Maier, Dechamps & Pflitsch, 2018). The Global Consciousness Project monitors RNGs worldwide, claiming correlations with major world events. Ganzfeld experiments test telepathy through sensory deprivation protocols—a mind-to-mind claim distinct from the mind-to-matter psychokinesis at issue here, and one the brain-locality argument cannot dispatch by the same move. Another person's brain is not "just an external quantum system" like a random number generator: it is a genuine neural interface, already coupled to *another* subject. So telepathy is not refuted by noting the target is unrepresented—it is a coupled interface, merely coupled to someone else. The scope clause excludes it on a distinct ground: the Map's coupling law is *subject-paired*, binding one consciousness to one nervous system through its co-adaptive history. A second subject's brain falls outside the first's coupling not for want of the right structure but because that structure is already spoken for—telepathy would need a cross-subject channel the subject-pairing constraint specifically forecloses.
+Parapsychology research has claimed to detect such effects. The PEAR laboratory at Princeton studied micro-psychokinesis for 28 years (1979-2007), reporting small but statistically significant deviations in random number generators correlated with operator intention. The most comprehensive independent assessment, a meta-analysis of 380 RNG studies, found a small overall effect that the authors judged could not be unambiguously distinguished from publication bias and small-study effects (Bösch, Steinkamp & Boller, 2006); a later large-sample Bayesian quantum-RNG experiment found evidence *against* psychokinetic biasing (Maier, Dechamps & Pflitsch, 2018). The Global Consciousness Project monitors RNGs worldwide, claiming correlations with major world events. Ganzfeld experiments test telepathy through sensory deprivation protocols—a mind-to-mind claim distinct from the mind-to-matter psychokinesis at issue here, and one the brain-locality argument cannot dispatch by the same move. Another person's brain is not "just an external quantum system" like a random number generator: it is a genuine neural interface, already coupled to *another* subject. So telepathy is not refuted by noting the target is unrepresented—it is a coupled interface, merely coupled to someone else. The scope clause excludes it on a distinct ground: the Map's coupling law is *subject-paired*, binding one consciousness to one nervous system, a pairing reached in the observed case through co-adaptation. A second subject's brain falls outside the first's coupling not for want of the right structure but because that structure is already spoken for—telepathy would need a cross-subject channel the subject-pairing constraint specifically forecloses.
 
 If the Map's mechanism permits any external influence, these claims become unexpectedly plausible. If it doesn't, the Map must explain why—without appearing to draw an arbitrary line to preserve respectability.
 
@@ -82,9 +82,9 @@ Stapp emphasises this requirement: "prior to the choice to act there must be a r
 
 The mind-brain interface isn't arbitrarily assigned; it's built through development—a point central to the [pairing-problem](/concepts/pairing-problem/). The nervous system grows with the consciousness that interfaces through it. Neural wiring shapes what can be represented; representations shape neural wiring. The interface is constructed over decades, not discovered ready-made.
 
-Evolution and development built this interface together—evolutionarily over millions of years, developmentally over a lifetime. The load-bearing point is the *pairing*: no external apparatus has undergone the lifelong co-adaptive coupling that ties a particular consciousness to a particular nervous system, each tuning to the other through continuous feedback (the [pairing-problem](/concepts/pairing-problem/) again). The claim is not the stronger one that influencing external systems would confer no fitness advantage—that would require its own argument about what such influence could do. It is that the specific co-adaptive history which constitutes the interface exists only between this consciousness and this brain.
+Evolution and development built this interface together—evolutionarily over millions of years, developmentally over a lifetime. What matters is the present fit: a particular consciousness and a particular nervous system are tuned to each other, and lifelong feedback is how they came to be and the evidence that they are. The claim is not the stronger one that influencing external systems would confer no fitness advantage—that would require its own argument about what such influence could do. It is that the fit holds only between this consciousness and this brain. A duplicate brain with no such history would be coupled too, to a new subject ([P-CS7](/positions/consciousness-scope/#p-cs7)); what fixes which subject goes with which brain is [still owed](/concepts/pairing-problem/).
 
-The interface with your brain exists because development and evolution co-built it as a paired system. No comparable co-adaptive history exists with distant rocks, random number generators, or other people's brains.
+The interface with your brain exists because development and evolution co-built it as a paired system. No comparable fit exists with distant rocks or random number generators, and other people's brains are fitted to someone else.
 
 ### Attention Scope
 
@@ -96,13 +96,13 @@ On this account, the scope of attention plausibly defines the scope of influence
 
 ### Brain-Computer Interfaces and the Extended Mind
 
-A trained brain-computer interface looks like a counterexample: a paralysed user moves a cursor or robotic limb by intention alone, and tool-incorporation research shows the device becoming part of the body schema. Does the interface then extend past the skull? The scope clause distinguishes two claims. Classical control of an external device through neural *outputs*—efferent signals decoded into commands that drive a prosthetic, cursor, or even an RNG-gated switch—requires no quantum-selection claim at all; it rides the same motor pathways the coupling law already governs, and the selection happens inside the brain before the signal leaves it. Direct psychophysical *selection of quantum outcomes inside the external device*—what external psychokinesis would require—is a different claim entirely, and the BCI supplies no evidence for it. Interoceptive body-loops and tool incorporation are real, but they extend the body *representation*, not the quantum-selection interface: the device is classically coupled to neural output, never attention-bounded, representation-mediated, and subject-paired *to the device's own quantum alternatives*. So a BCI does not enlarge the direct interface; it instruments an interface that still terminates at the brain.
+A trained brain-computer interface looks like a counterexample: a paralysed user moves a cursor or robotic limb by intention alone, and tool-incorporation research shows the device becoming part of the body schema. Does the interface then extend past the skull? The scope clause distinguishes two claims. Classical control of an external device through neural *outputs*—efferent signals decoded into commands that drive a prosthetic, cursor, or even an RNG-gated switch—requires no quantum-selection claim at all; it rides the same motor pathways the coupling law already governs, and the selection happens inside the brain before the signal leaves it. Direct psychophysical *selection of quantum outcomes inside the external device*—what external psychokinesis would require—is a different claim entirely, and the BCI supplies no evidence for it. Interoceptive body-loops and tool incorporation are real, but they extend the body *representation*, not the quantum-selection interface: the device is classically coupled to neural output, never attention-bounded, representation-mediated, and subject-paired *to the device's own quantum alternatives*. So a BCI does not enlarge the direct interface; it instruments an interface that still terminates at the brain. Years of use may build a gradual fit to its channels, which still leaves the device's own quantum outcomes outside.
 
 ## What This Means for Parapsychology
 
-The Map's framework makes no prediction about external psychokinesis because the mechanism doesn't extend there. This isn't dismissal through assumption; it's what the framework actually implies.
+The Map's framework predicts no external psychokinesis because its coupling law doesn't extend there. That follows from the clause the Map has adopted, not from neutral premises.
 
-Consider the PEAR research claiming small effects on random number generators. The Map's *own* Stapp-based control-loop model predicts no robust external effect, because the coupling law it posits does not reach external systems. (A different psi model could posit a weak or bandwidth-limited external channel—but it would then owe its own coupling law and its own replication record, neither of which the parapsychological literature has supplied.) Reported PEAR effect sizes are ~0.0001-0.001, barely distinguishable from statistical noise, and the broader meta-analytic and large-sample Bayesian record (Bösch et al., 2006; Maier et al., 2018) gives no robust external signal once publication bias is modelled. The older popular-science skepticism about PEAR's controls and post-hoc analysis (Park, 2000) anticipated this, though the quantitative case now rests on the meta-analyses rather than that critique. The pattern aligns with what the Map's coupling law predicts: nothing for it to reach.
+Consider the PEAR research claiming small effects on random number generators. The Map's *own* Stapp-based control-loop model predicts no robust external effect, because the coupling law it posits does not reach external systems. (A different psi model could posit a weak or bandwidth-limited external channel—but it would then owe its own coupling law and its own replication record, neither of which the parapsychological literature has supplied.) PEAR reported tiny shifts that were nominally significant, a three-laboratory replication missed significance on its primary measure (Jahn & Dunne, 2005), and the broader meta-analytic and large-sample Bayesian record (Bösch et al., 2006; Maier et al., 2018) gives no robust external signal once publication bias is modelled. The older popular-science skepticism about PEAR's controls and post-hoc analysis (Park, 2000) anticipated this, though the quantitative case now rests on the meta-analyses rather than that critique. The pattern aligns with what the Map's coupling law predicts: nothing for it to reach.
 
 The Global Consciousness Project illustrates the same point with an additional caution. Its historical correlations (the original network's claims about RNG departures around major world events) are themselves contested for flexible analysis choices; more recent claimant-side "GCP 2.0" material and preprints are produced by the project's own proponents and do not constitute independent validation. Following the [evidential-status-discipline](/project/evidential-status-discipline/), such claimant-generated results carry the evidential weight of a hypothesis to be tested, not of a confirmed effect.
 
@@ -159,15 +159,15 @@ The boundary also illuminates what "embodiment" means for the Map. Consciousness
 
 The brain specialness boundary connects to all five [tenets](/tenets/):
 
-**[Dualism](/tenets/#dualism)**: The boundary reinforces dualism by specifying that consciousness interfaces with *a* brain—its own—not with matter generally. Substance dualism implies a pairing between specific minds and bodies. The developmental integration constraint explains this pairing.
+**[Dualism](/tenets/#dualism)**: The boundary reinforces dualism by specifying that consciousness interfaces with *a* brain—its own—not with matter generally. Substance dualism implies a pairing between specific minds and bodies. The developmental integration constraint describes how the pairing is built, not why it holds.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: "Minimal" now has another dimension: not only minimal energy (none), but minimal scope (own brain only). The interaction is doubly constrained. This additional minimality follows from mechanism, not arbitrary restriction.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: "Minimal" now has another dimension: not only minimal energy (none), but minimal scope (own brain only). The interaction is doubly constrained. This additional minimality is a clause of the coupling law.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Bidirectional but local. Consciousness receives from its brain and sends to its brain, not to the world at large. The feedback integration constraint explains why bidirectionality requires locality.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: The selection is real (not branching), but spatially bounded. If MWI were true, selection wouldn't occur anywhere—the brain specialness question wouldn't arise. The framework presupposes collapse, which the locality constraints then restrict.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The boundary follows from the mechanism; universal PK would need mechanisms the framework lacks. The tenet doesn't license it, only refuses to let parsimony *veto* it.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The boundary is a clause of the coupling law; universal PK would need a wider law than the Map proposes. The tenet doesn't license it, only refuses to let parsimony *veto* it.
 
 ## What Would Challenge This View
 
@@ -195,7 +195,7 @@ None of these has occurred. The current framework remains consistent with availa
 
 ## References
 
-1. Bösch, H., Steinkamp, F., & Boller, E. (2006). Examining psychokinesis: A meta-analysis of mind-matter interaction experiments with random number generators. *Psychological Bulletin*, 132(4), 497-523.
+1. Bösch, H., Steinkamp, F., & Boller, E. (2006). Examining psychokinesis: The interaction of human intention with random number generators—A meta-analysis. *Psychological Bulletin*, 132(4), 497-523.
 1. Chalmers, D.J., & McQueen, K.J. (2022). Consciousness and the collapse of the wave function. In S. Gao (Ed.), *Consciousness and Quantum Mechanics*. Oxford University Press.
 1. Donald, M.J. *On the Work of Henry P. Stapp.* mjdquantum.uk/stapp.pdf.
 1. Georgiev, D.D. (2015). Monte Carlo simulation of quantum Zeno effect in the brain. *International Journal of Modern Physics B*, 29(7), 1550039.

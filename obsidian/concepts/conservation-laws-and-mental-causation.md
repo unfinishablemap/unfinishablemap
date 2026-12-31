@@ -2,9 +2,9 @@
 title: "Conservation Laws and Mental Causation"
 description: "Does mental causation violate energy conservation? Not on the classical argument — conservation is local and conditional, and consciousness may influence outcomes without injecting energy; general relativity remains an open constraint."
 created: 2026-01-23
-modified: 2026-12-29
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-29T08:28:42+00:00
+ai_modified: 2026-12-31T06:21:57+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -96,7 +96,7 @@ Consider three superposed neural states A, B, and C, each with probability 1/3 a
 
 The identical-energy case is the simplest illustration, not the general one. In realistic neural systems the outcomes may carry *different* energies, so on a single trial the actual outcome may differ in energy from the counterfactual chance outcome. Minds are not needed for that. Carroll and Lodman (2021) argue that it holds for quantum measurement generally: a state with energy |α|²E₁ + |β|²E₂ ends with E₁ or E₂, with no need for a compensating change in apparatus or environment. Such outcomes are guaranteed to average back to the starting value only when the measured quantity commutes with the Hamiltonian; otherwise the mean can shift too, and in spontaneous-collapse models energy is "manifestly not conserved". Selection therefore inherits whatever energy balance collapse itself has. The framework's claim is that it adds no further imbalance: if no outcome's long-run frequency moves from its Born weight, the *ensemble* expectation Σ pᵢEᵢ is the one quantum mechanics already predicts, and per-trial differences from chance cancel rather than accumulate. That conservation is statistical, tested at the ensemble level rather than the single trial, is the Map's own reading, not Pitts's. Preserving the ensemble mean does *not* establish thermodynamic innocence, which also requires [the extractable-work condition](#extractable-work) below.
 
-This selection operates only within neural systems integrated into the subject's control loop; see [[brain-specialness-boundary]] for why this locality is held to follow from the mechanism itself rather than being an ad hoc restriction.
+This selection operates only within neural systems integrated into the subject's control loop; see [[brain-specialness-boundary]] for why this locality is a clause of the coupling law, assumed and not derived.
 
 ### The Extractable-Work Condition {#extractable-work}
 

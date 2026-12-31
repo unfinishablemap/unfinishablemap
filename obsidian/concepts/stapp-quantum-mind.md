@@ -2,9 +2,9 @@
 title: "Stapp's Quantum Mind Model"
 description: "Henry Stapp proposes that mental effort acts through the quantum Zeno effect, with rapid attention holding neural patterns against decay—a route for mind-matter interaction."
 created: 2026-01-22
-modified: 2026-12-30
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-30T17:13:09+00:00
+ai_modified: 2026-12-31T06:22:10+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -105,7 +105,7 @@ Stapp's model provides what libertarian free will requires: genuine indeterminac
 
 The quantum Zeno mechanism satisfies all three. At quantum branch points, physics provides probabilities without determining particulars. The agent's attention fixes which question is put and, by rapid repetition, holds a pattern once nature has answered "Yes"; it does not weight any single answer. The choice follows from reasons because deliberation directs which questions attention poses—selection implements reasoning, not bypasses it. Whether this satisfies Kane's second condition depends on reading "influence" as influence over what persists rather than over what nature returns: the agent cannot make a pattern appear, only keep one that has.
 
-This framework avoids standard objections: the selection is *not random* (the questions follow from deliberation), *not arbitrary* (locality follows from how attention works), and specified at the level of question-choice and holding—though how a mental choice fixes Process 1 is left primitive. See [[agent-causation]] for fuller treatment.
+This framework avoids standard objections: the selection is *not random* (the questions follow from deliberation), *not arbitrary* (locality fits how attention works), and specified at the level of question-choice and holding—though how a mental choice fixes Process 1 is left primitive. See [[agent-causation]] for fuller treatment.
 
 ## Objections and Responses
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-18
-ai_modified: 2026-12-25 14:09:51+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 06:21:57+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-consciousness]]'
@@ -18,7 +18,7 @@ concepts:
 - '[[witness-consciousness]]'
 - '[[combination-problem]]'
 created: 2026-01-18
-date: &id001 2026-12-25
+date: &id001 2026-12-31
 description: When multiple minds observe entangled systems, whose consciousness collapses
   the wave function? Interface locality offers a candidate answer, given objective
   collapse and no cross-brain entanglement.
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-24 21:34:04+00:00
-lastmod: 2026-12-25 14:09:51+00:00
+lastmod: 2026-12-31 06:21:57+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -69,7 +69,7 @@ Elegant, but at a price the Map cannot pay. Rovelli removes any special role for
 
 ### 3. Interface Locality
 
-The Map's [interface locality](/concepts/brain-interface-boundary/) concept offers a different resolution: consciousness can only influence quantum outcomes within neural systems already integrated into its control loop. This boundary follows from the mechanism:
+The Map's [interface locality](/concepts/brain-interface-boundary/) concept offers a different resolution: consciousness can only influence quantum outcomes within neural systems already integrated into its control loop. This boundary is a clause of the proposed coupling law, spelled out as follows:
 
 - **Attention is neurally implemented.** You cannot attend to distant quantum systems the way you attend to your own neural states.
 - **Development creates the interface.** The mind-brain connection is built through neural development. You can only influence what you've grown into.
@@ -163,7 +163,7 @@ Only if consciousness affects systems outside its brain. Each consciousness oper
 
 **"Isn't this just adding complexity?"**
 
-The interface locality constraint follows from the mechanism's structure. Consciousness modulates neural processes through attention, which is neurally implemented and therefore local. The restriction predicts itself; that it also answers the multi-mind problem, on the conditions above, is a benefit, not a contrivance.
+The interface locality constraint is a clause of the proposed coupling law. It fits the mechanism, since attention is neurally implemented, but is not derived from it. That the clause also answers the multi-mind problem, on the conditions above, is a benefit, not independent support.
 
 ## Relation to Site Perspective
 

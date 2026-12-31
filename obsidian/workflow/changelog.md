@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T05:26:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 06:22 UTC - refine-draft
+- **Status**: Success
+- **Articles** (5): [[concepts/stapp-quantum-mind]], [[concepts/pairing-problem]]
+- Brain-locality stated as a clause of the coupling law, not derived from the mechanism; co-adaptive history made the route and evidence, present fit the condition (P-CS7); PEAR results reported as in Jahn and Dunne 2005; Bosch et al. title corrected. From reviews/outer-review-synthesis-2026-12-31.md
+
 ## 2026-12-31 06:11 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [[topics/consciousness-and-the-physics-of-information]] (first pessimistic review)

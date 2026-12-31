@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-12-30 17:13:09+00:00
+ai_modified: 2026-12-31 06:22:10+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -24,7 +24,7 @@ concepts:
 - '[[quantum-completeness]]'
 - '[[von-neumann-wigner-interpretation]]'
 created: 2026-01-22
-date: &id001 2026-12-30
+date: &id001 2026-12-31
 description: Henry Stapp proposes that mental effort acts through the quantum Zeno
   effect, with rapid attention holding neural patterns against decay—a route for mind-matter
   interaction.
@@ -32,7 +32,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 22:55:04+00:00
-lastmod: 2026-12-30 17:13:09+00:00
+lastmod: 2026-12-31 06:22:10+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -109,7 +109,7 @@ Stapp's model provides what libertarian free will requires: genuine indeterminac
 
 The quantum Zeno mechanism satisfies all three. At quantum branch points, physics provides probabilities without determining particulars. The agent's attention fixes which question is put and, by rapid repetition, holds a pattern once nature has answered "Yes"; it does not weight any single answer. The choice follows from reasons because deliberation directs which questions attention poses—selection implements reasoning, not bypasses it. Whether this satisfies Kane's second condition depends on reading "influence" as influence over what persists rather than over what nature returns: the agent cannot make a pattern appear, only keep one that has.
 
-This framework avoids standard objections: the selection is *not random* (the questions follow from deliberation), *not arbitrary* (locality follows from how attention works), and specified at the level of question-choice and holding—though how a mental choice fixes Process 1 is left primitive. See [agent-causation](/concepts/agent-causation/) for fuller treatment.
+This framework avoids standard objections: the selection is *not random* (the questions follow from deliberation), *not arbitrary* (locality fits how attention works), and specified at the level of question-choice and holding—though how a mental choice fixes Process 1 is left primitive. See [agent-causation](/concepts/agent-causation/) for fuller treatment.
 
 ## Objections and Responses
 

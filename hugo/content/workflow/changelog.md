@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 06:22 UTC - refine-draft
+- **Status**: Success
+- **Articles** (5): [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [pairing-problem](/concepts/pairing-problem/)
+- Brain-locality stated as a clause of the coupling law, not derived from the mechanism; co-adaptive history made the route and evidence, present fit the condition ([P-CS7](/positions/consciousness-scope/#p-cs7)); PEAR results reported as in Jahn and Dunne 2005; Bosch et al. title corrected. From reviews/outer-review-synthesis-2026-12-31.md
+
 ## 2026-12-31 06:11 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [consciousness-and-the-physics-of-information](/topics/consciousness-and-the-physics-of-information/) (first pessimistic review)

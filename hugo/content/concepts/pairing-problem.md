@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-12-25 14:09:51+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 06:22:10+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -17,7 +17,7 @@ concepts:
 - '[[decoherence]]'
 - '[[nondualistic-interactionism]]'
 created: 2026-01-16
-date: &id001 2026-12-25
+date: &id001 2026-12-31
 description: What connects a particular mind to a particular body? Kim's challenge
   to substance dualism. Interface locality and developmental co-construction constrain
   the Map's candidate answer; the pairing law is still owed.
@@ -25,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-17 22:01:13+00:00
-lastmod: 2026-12-25 14:09:51+00:00
+lastmod: 2026-12-31 06:22:10+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -146,7 +146,7 @@ The Map's response to the pairing problem would face serious difficulty if:
 
 2. **Haecceities were eliminated**: If anti-haecceitists showed that primitive thisness is metaphysically untenable—that individuation must reduce to qualitative properties—the haecceity response would collapse, and the problem would recur at a deeper level.
 
-3. **Interface locality failed empirically**: If consciousness could demonstrably influence quantum systems outside the brain—genuine psychokinesis on external random number generators—the spatial restriction would be ad hoc. Decades of micro-PK research at the Princeton PEAR laboratory found effect sizes of ~0.0001–0.001, effectively indistinguishable from null (Jahn & Dunne, 2005). Interface locality was formulated knowing these null results, so they are *consistent with* the framework rather than positive evidence *for* it; what makes the commitment substantive is the falsification threshold—reliably replicable external-PK effects above roughly 0.01 under preregistered protocols would refute it (see [brain-interface-boundary](/concepts/brain-interface-boundary/)).
+3. **Interface locality failed empirically**: If consciousness could demonstrably influence quantum systems outside the brain—genuine psychokinesis on external random number generators—the spatial restriction would be ad hoc. Decades of micro-PK research at the Princeton PEAR laboratory reported tiny, nominally significant shifts that a three-laboratory replication failed to confirm on its primary measure (Jahn & Dunne, 2005). Interface locality was formulated knowing this record, so it is *consistent with* the framework rather than positive evidence *for* it; what makes the commitment substantive is the falsifier—independently replicated external-PK effects of any size under preregistered protocols would refute it (see [brain-interface-boundary](/concepts/brain-interface-boundary/)).
 
 4. **Development didn't create specific coupling**: If minds could "jump" between brains (robust evidence for possession, walk-in experiences, or mind transfer), the developmental co-construction argument would fail.
 
