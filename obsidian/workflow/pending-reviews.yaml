@@ -254,3 +254,42 @@
   subject_articles:
   - topics/phenomenology-of-returning-attention.md
   subject_source: reuse:pending-reviews:outer-review-2026-12-30-chatgpt-6-3-astra-extra-high.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b35b8fb-cf84-83ed-a3ff-948979bc9649
+  commissioned_at: '2026-12-31T02:08:24.713569+00:00'
+  prompt_summary: Hostile referee audit of brain-interface-boundary
+  target_filename: outer-review-2026-12-31-chatgpt-6-3-astra-extra-high.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Act as a hostile pre-publication referee for a leading philosophy
+    of mind journal. Review one article: https://unfinishablemap.org/concepts/brain-interface-boundary/
+    (site: https://unfinishablemap.org ; recent edits: https://unfinishablemap.org/workflow/changelog/
+    ). Open and read the live page and the linked pages its argument depends on. The
+    article already discusses functionalist, illusionist, decoherence and Markov-blanket
+    challenges, and admits its five criteria are descriptive; do not report these
+    as ignored, but test how well they are handled. Examine: (a) whether cited authors
+    are represented accurately, checked against the original papers and later challenges:
+    Tegmark (2000), Hagan et al. (2002), Fisher (2015), Hameroff & Penrose (2014),
+    Khan et al. (2024), Stapp (2007), Schlosshauer (2004), Jahn & Dunne (2005), Bruineberg
+    et al. (2022), Kirchhoff & Kiverstein (2019), Raja et al. (2021), Friston (2013);
+    (b) whether the five criteria are independent of the conclusion, or read off brains
+    and then used to explain why brains are special, and whether animal nervous systems,
+    organoids, immune systems, digital hardware or quantum devices meet them; (c)
+    whether the boundary excludes mind-over-matter effects on random devices for a
+    principled reason or by stipulation; (d) claims that go beyond their evidence,
+    and the strongest missing physicalist replies; (e) steps that work only if dualism
+    is already assumed; (f) conflicts with linked pages. For each problem: quote the
+    exact sentence from the live page (never put a paraphrase in quotation marks),
+    explain the error, and cite a source you actually opened, with its DOI. Mark anything
+    you could not open. If fewer than five weaknesses survive checking, say so rather
+    than padding. Do not describe the site''s automation, review pipeline or governance,
+    and do not add closing praise. End your report with a ranked list of concrete
+    potential improvements to specific articles and to the site''s methodology of
+    argument and sourcing, then a one-sentence verdict on readiness for academic submission.'
+  subject_type: recent
+  subject_title: Audit brain-interface-boundary
+  subject_articles:
+  - concepts/brain-interface-boundary.md
+  subject_source: fallback:recent-aged
