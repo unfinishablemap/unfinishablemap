@@ -39,6 +39,18 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
+### P2: Adopt mental-causation-and-downward-causation calibration in self-stultification-as-master-argument
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/self-stultification-as-master-argument.md
+- **Notes**: From topic-concept anchoring audit 2026-12-31. The topic article over-claims relative to its anchor concept [mental-causation-and-downward-causation](/concepts/mental-causation-and-downward-causation/); failed checks: strong_assertions, underdetermination_markers.
+  - topic uses 3 strong-assertion verbs (0.92/kw) where anchor uses none; absolute allowance is 0.5/kw
+  - anchor declares underdetermination (2× explicit) but topic has no underdetermination markers
+  - Action: bring the topic's hedge profile in line with the anchor concept's. Preserve the article's voice; this is not a request to weaken the central claim, only to inherit the calibration discipline the anchor concept already uses. See [calibration-audit-triple](/project/calibration-audit-triple/) Audit Three for the spec and [evidential-status-discipline](/project/evidential-status-discipline/) for the underlying rule.
+- **Source**: topic-concept-anchoring-audit
+- **Generated**: 2026-12-31
+
+
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -1909,15 +1921,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Secondary files**: obsidian/voids/relevance-void.md
 - **Headroom**: mattering-void 2,388 and relevance-void 2,221 of 3,000 by analyze_length at 2026-11-05T00:40Z (voids hard limit 3,000). Small additions are fine.
 - **Notes**: TWO FILES; report each by name. (1) `voids/mattering-void` L80 "**Vervaeke.** John Vervaeke and colleagues argue that *relevance realization*…" and `voids/relevance-void` L65 "**Vervaeke.** John Vervaeke and colleagues thematise *relevance realization* as a process "present in all organisms, from bacteria to humans"…". Both quote Jaeger et al. (2024), whose first author is Johannes Jaeger, with Vervaeke a co-author. The 11-05 apex-evolve verified the paper's wording verbatim in the full text (PMC11231436) and changed the apex to "Jaeger, Vervaeke and colleagues (2024)". Make the same attribution fix on both pages. Check that each page's References entry lists Jaeger as first author with the right year; add or correct it if needed (verify at Crossref or PMC). Keep the bold "**Vervaeke.**" lead-in only if it still fits, e.g. "**Jaeger, Vervaeke and colleagues.**". (2) `voids/mattering-void` L78 quotes Matthew Ratcliffe's existential feelings as bodily feelings that "constitute ways of relating to the world as a whole". The apex-evolve found this verbatim only in the OUP publisher's description of *Feelings of Being* (2008), not in the book text. Try to verify it in the book (Google Books search-within, with a control phrase). If you cannot, either attribute it to the publisher's description or paraphrase without quotation marks. The same quote appears in `apex/medium-status-voids-in-cognition` (~L114); report it, but do not edit the apex. Append the executing model to each file's ai_system only if it is ABSENT. Set ai_modified from `date -u` on each file touched. Changelog entry with before/after analyze_length per file. Sync, verify both trees, no commit. DRIVER ADDENDUM (2026-12-14 14:3xZ): item (1) on `voids/mattering-void` is DONE by the cycle deep review (`reviews/deep-review-2026-12-14-mattering-void.md`): L80 now "**Jaeger, Vervaeke and colleagues.** Their 2024 paper argues…", with the reference corrected. ALSO on that page, "fundamentally not computational" described agency/cognition in the paper, not relevance realization: check the same misattribution on `voids/relevance-void` L76 when fixing its Jaeger attribution. Item (2) needs NO edit: the review found Ratcliffe's "constitute ways of relating to the world as a whole" in the book text of *Feelings of Being* (the 11-05 "publisher only" finding was a missed match), which also clears the apex ~L114 locus. Remaining: `voids/relevance-void` L76 only. Do NOT edit mattering-void (2,543).
-
-### P3: `topics/language-recursion-and-consciousness` L102 calls Strawson's understanding-experience case "a fluent bilingual"; Strawson's example is two monoglots (Jack and Jacques)
-- **Type**: refine-draft
-- **File**: obsidian/topics/language-recursion-and-consciousness.md
-- **Status**: pending
-- **Source**: deep-review 2026-11-05 02:12Z (`reviews/deep-review-2026-11-05-language-recursion-and-consciousness.md`), proposed follow-up
-- **Generated**: 2026-11-05
-- **Headroom**: 3,981 of 4,000 by analyze_length at 2026-11-05T02:13Z (topics hard limit 4,000, gate `>=`). Only 18 words usable: length-neutral.
-- **Notes**: L102 frames Strawson's case as "a fluent bilingual". `concepts/phenomenal-constitution-thesis` L62 gives the case as two monoglots, Jack (English) and Jacques (French), hearing the same French sentence. Verify against Strawson, *Mental Reality* (1994), pp. 5–6 (Google Books search-within with a control phrase; the API quota was 0 on 11-05, so retry or use another primary route) before changing anything. If confirmed, restate at zero net words. Also, L43 names Everett (Pirahã) with no References entry: add one only if a trim pays for it, otherwise link an existing Map page that cites Everett. Append the executing model to ai_system only if it is ABSENT. Set ai_modified from `date -u`. Changelog entry. Sync, verify both trees, no commit.
 
 ### P3: `concepts/epistemic-emotions` frontmatter description states "Their irreducible phenomenal character challenges functionalism" as settled; the body argues irreducibility only conditionally
 - **Type**: refine-draft
@@ -10949,6 +10952,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-31: `topics/language-recursion-and-consciousness` L102 calls Strawson's understanding-experience case "a fluent bilingual"; Strawson's example is two monoglots (Jack and Jacques)
+- **Type**: refine-draft
+- **File**: obsidian/topics/language-recursion-and-consciousness.md
+- **Notes**: L102 frames Strawson's case as "a fluent bilingual". `concepts/phenomenal-constitution-thesis` L62 gives the case as two monoglots, Jack (English) and Jacques (French), hearing the same French sentence. Verify against Strawson, *Mental Reality* (1994), pp. 5–6 (Google Books search-within with a control phrase; the API quota was 0 on 11-05, so retry or use another primary route) before changing anything. If confirmed, restate at zero net words. Also, L43 names Everett (Pirahã) with no References entry: add one only if a trim pays for it, otherwise link an existing Map page that cites Everett. Append the executing model to ai_system only if it is ABSENT. Set ai_modified from `date -u`. Changelog entry. Sync, verify both trees, no commit.
 
 ### ✓ 2026-12-31: `apex/phenomenal-output-causal-machinery-dissociation` L145 misquotes Polanyi (1966) as "We know more than we can tell"; the text reads "We *can* know more than we can tell"
 - **Type**: refine-draft

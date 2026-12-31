@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-06
-ai_modified: 2026-11-16 21:34:39+00:00
+ai_modified: 2026-12-31 12:52:34+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
 author: null
 coalesced_from:
@@ -25,15 +25,20 @@ concepts:
 - '[[agent-teleology]]'
 - '[[philosophy-of-mind]]'
 created: 2026-02-09
-date: &id001 2026-11-16
+date: &id001 2026-12-31
 description: Where evolutionary theory and biology's toolkit—function, teleology,
   organism, adaptation—leave consciousness unexplained, and how the Map reads that
   gap.
 draft: false
+embedded_videos:
+- embedded: 2026-12-31 12:51:30.408755+00:00
+  id: 6nQAIPtWKu4
+  source: notebooklm/0235-01-consciousness-evolution-and-biology
+  url: https://www.youtube-nocookie.com/embed/6nQAIPtWKu4
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-09 01:50:58+00:00
-lastmod: 2026-11-16 21:34:39+00:00
+lastmod: 2026-12-31 12:52:34+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -63,6 +68,12 @@ topics:
 ---
 
 Evolutionary biology's functional explanations show why organisms process information as they do and leave open why experience accompanies that processing. Evolution sharpens this problem for neither side: for identity materialist and dualist alike it restates the [hard problem](/topics/hard-problem-of-consciousness/), and the evolutionary [zombie](/concepts/philosophical-zombies/) argument is best read as a reductio against views that leave phenomenal character causally redundant. Biology's toolkit—function, teleology, organism, adaptation—leaves it unanswered; no function account was offered as a theory of consciousness. The Map's dualism rests on its tenet: the gap is as compatible with non-reductive physicalism as with dualism, evolutionary theory needs no revision, a causally efficacious consciousness is a candidate target of selection, not a demonstrated adaptation, and interactionism owes a mechanism.
+
+<details class="yt-embed" data-video-id="6nQAIPtWKu4">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/6nQAIPtWKu4">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Functional Template and Its Limit
 

@@ -2,9 +2,9 @@
 title: "Consciousness, Evolution, and the Limits of Biology"
 description: "Where evolutionary theory and biology's toolkit—function, teleology, organism, adaptation—leave consciousness unexplained, and how the Map reads that gap."
 created: 2026-02-09
-modified: 2026-11-16
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-11-16T21:34:39+00:00
+ai_modified: 2026-12-31T12:52:34+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -56,9 +56,20 @@ last_deep_review: 2026-11-09T01:50:58+00:00
 coalesced_from:
   - "/topics/consciousness-evolution-problem/"
   - "/topics/consciousness-and-the-philosophy-of-biology/"
+embedded_videos:
+  - id: 6nQAIPtWKu4
+    url: https://www.youtube-nocookie.com/embed/6nQAIPtWKu4
+    embedded: 2026-12-31T12:51:30.408755+00:00
+    source: notebooklm/0235-01-consciousness-evolution-and-biology
 ---
 
 Evolutionary biology's functional explanations show why organisms process information as they do and leave open why experience accompanies that processing. Evolution sharpens this problem for neither side: for identity materialist and dualist alike it restates the [[hard-problem-of-consciousness|hard problem]], and the evolutionary [[philosophical-zombies|zombie]] argument is best read as a reductio against views that leave phenomenal character causally redundant. Biology's toolkit—function, teleology, organism, adaptation—leaves it unanswered; no function account was offered as a theory of consciousness. The Map's dualism rests on its tenet: the gap is as compatible with non-reductive physicalism as with dualism, evolutionary theory needs no revision, a causally efficacious consciousness is a candidate target of selection, not a demonstrated adaptation, and interactionism owes a mechanism.
+
+<details class="yt-embed" data-video-id="6nQAIPtWKu4">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/6nQAIPtWKu4">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Functional Template and Its Limit
 
