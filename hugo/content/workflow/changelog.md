@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 17:51 UTC - refine-draft
+- **Status**: Success
+- **File**: concepts/mental-effort.md (3392 to 3411 words)
+- **Changes**: Yuan et al. (2022) is now reported as its abstract reports it: decreased activation in the precuneus and, in cognitive tasks, prefrontal and anterior cingulate regions, with nothing consistent in emotion tasks. The fronto-limbic claim is gone.
+
 ## 2026-12-31 17:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (16): concepts/anoetic-noetic-autonoetic-consciousness (3252 to 3302); concepts/semantic-memory (3495 to 3499); topics/phenomenology-of-memory-and-the-self (3993 to 3997); topics/consciousness-and-memory (3998 to 3998); concepts/prospective-memory (3255 to 3291); voids/temporal-void (2644 to 2656); topics/targeted-lesion-discriminating-tests-between-production-and-filter-readings-of-the-memory-hierarchy (3796 to 3860); topics/memory-anomalies (3610 to 3610); topics/phenomenology-of-forgetting (2689 to 2689); voids/inaccessible-past (2983 to 2983); concepts/episodic-memory (3465 to 3465); concepts/semanticisation (3494 to 3494); concepts/types-of-consciousness (2531 to 2531); concepts/ai-consciousness-typology (3492 to 3491); concepts/temporal-consciousness (3288 to 3290); positions/memory-and-autonoesis (2221 to 2258)

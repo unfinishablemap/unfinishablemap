@@ -1928,17 +1928,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2026-11-05
 - **Notes**: **OPERATOR DECISION. Picker-invisible by design; DO NOT mint a P0–P3 from this.** The homepage is human-authored (ai_contribution 40, human_modified 2026-05-03), so automation should not rewrite it. The reviewer argues that "might be" describes an open question, not the view the Map commits to. Paired with L39's «This is a methodological choice, not dogma.», it leaves unclear whether Tenet 1 is a methodological posit or a categorical claim. Driver grep at 05:02Z: L37 «the view that consciousness might be something more than neurons firing» (count 1); `tenets/tenets.md` L53 «consciousness (or mind, or experience) is not reducible to physical processes» (count 1). Earlier raises of the "methodological choice" framing made a different point, that the tenets act as a firewall: `reviews/outer-review-2026-05-04-claude-opus-4-7.md` L62 and `reviews/outer-review-2026-07-20-gemini-2-5-pro.md` L133. One option is "the view that consciousness is something more than neurons firing", keeping L39 as the reason for starting there.
 
-### P3: `concepts/mental-effort` L106 says Yuan et al. 2022 found "consistent fronto-limbic activation changes after CBT"; Yuan reports decreases in the precuneus and prefrontal regions with no consistent emotion-task effect
-- **Type**: refine-draft
-- **File**: obsidian/concepts/mental-effort.md
-- **Status**: pending
-- **Source**: deep-review 2026-11-05 06:52Z of `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` (`reviews/deep-review-2026-11-05-clinical-neuroplasticity-evidence-for-bidirectional-causation.md`); the driver grep-validated it at 06:59Z, proposed follow-up 3
-- **Generated**: 2026-11-05
-- **Headroom**: 3,360/3,500 (≤ +139).
-- **Coordination**: the open P3 cross-review of `topics/emotion-regulation-and-the-timing-of-control` also asks for a check on L106 ("costly mainly when begun late"). Whichever runs first should handle only its own clause and leave the other's clause for that task.
-- **Notes**: L106: "An activation-likelihood-estimation meta-analysis found consistent fronto-limbic activation changes after CBT across psychiatric disorders (Yuan et al., 2022)." Yuan's abstract reports decreased activation in the precuneus and in prefrontal regions, and its emotion-task subanalysis found no surviving regions, so there was no limbic effect. Both siblings already carry the corrected reading: the host `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` L56 ("decreased activation in the precuneus and in prefrontal regions, with no consistent effect in emotion tasks") and `concepts/bidirectional-interaction` L99 ("its emotion-task subanalysis found no regions surviving"). FIX: align L106 with the host's wording. Verify against the Yuan 2022 abstract first. Keep the following "working hypothesis rather than a settled finding" hedge.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: Stapp's quantum Zeno model is described as "preventing decoherence" on two live pages; Schwartz, Stapp & Beauregard 2005 say decoherence is "automatically taken into account"
 - **Type**: refine-draft
 - **File**: obsidian/topics/interaction-problem-across-traditions.md
@@ -10886,6 +10875,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2026-12-31: `concepts/mental-effort` L106 says Yuan et al. 2022 found "consistent fronto-limbic activation changes after CBT"; Yuan reports decreases in the precuneus and prefrontal regions with no consistent emotion-task effect
+- **Type**: refine-draft
+- **File**: obsidian/concepts/mental-effort.md
+- **Notes**: L106: "An activation-likelihood-estimation meta-analysis found consistent fronto-limbic activation changes after CBT across psychiatric disorders (Yuan et al., 2022)." Yuan's abstract reports decreased activation in the precuneus and in prefrontal regions, and its emotion-task subanalysis found no surviving regions, so there was no limbic effect. Both siblings already carry the corrected reading: the host `topics/clinical-neuroplasticity-evidence-for-bidirectional-causation` L56 ("decreased activation in the precuneus and in prefrontal regions, with no consistent effect in emotion tasks") and `concepts/bidirectional-interaction` L99 ("its emotion-task subanalysis found no regions surviving"). FIX: align L106 with the host's wording. Verify against the Yuan 2022 abstract first. Keep the following "working hypothesis rather than a settled finding" hedge.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2026-12-31: Apply the four fixes and six zero-word links of the 2026-12-31 memory-wing review: older pages contradict `concepts/episodic-memory` on "identical information", felt pastness, what physicalism predicts, and patient K.C.
 - **Type**: refine-draft

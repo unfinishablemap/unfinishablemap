@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-27 15:12:46+00:00
+ai_modified: 2026-12-31 17:51:46+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -24,14 +24,14 @@ concepts:
 - '[[phenomenology-of-choice-and-volition]]'
 - '[[concepts/cognitive-phenomenology]]'
 created: 2026-01-14
-date: &id001 2026-12-27
+date: &id001 2026-12-31
 description: Why controlling attention feels like work—and what this widely-shared
   phenomenology reveals about consciousness influencing matter.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-30 14:52:44+00:00
-lastmod: 2026-12-27 15:12:46+00:00
+lastmod: 2026-12-31 17:51:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -106,7 +106,7 @@ The Inzlicht and Kurzban process models provide the serious non-epiphenomenalist
 
 [Neuroplasticity research](/concepts/neuroplasticity/) across psychotherapy, contemplative practice, and clinical case studies fits an interactionist reading of effort but fits a materialist one equally well.
 
-CBT produces measurable neural changes following purely psychological treatment. An activation-likelihood-estimation meta-analysis found consistent fronto-limbic activation changes after CBT across psychiatric disorders (Yuan et al., 2022). The broader treatment-mechanism literature characterises this as a dual-process asymmetry — psychological therapies acting primarily top-down on prefrontal regulatory circuits, antidepressants more directly bottom-up on limbic targets — though this divergence remains a working hypothesis rather than a settled finding. [Cognitive reappraisal](/topics/emotion-regulation-and-the-timing-of-control/), less effective when begun late, engages prefrontal regulatory circuits that modulate subcortical processing — see [clinical neuroplasticity evidence](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/) for the full pathway-divergence argument.
+CBT produces measurable neural changes following purely psychological treatment. An activation-likelihood-estimation meta-analysis of 13 studies across psychiatric disorders found decreased activation after CBT in the precuneus and, in cognitive tasks, in prefrontal and anterior cingulate regions, with no consistent effect in emotion tasks (Yuan et al., 2022). The broader treatment-mechanism literature proposes a dual-process asymmetry — psychological therapies acting primarily top-down on prefrontal regulatory circuits, antidepressants more directly bottom-up on limbic targets — though this divergence remains a working hypothesis rather than a settled finding. [Cognitive reappraisal](/topics/emotion-regulation-and-the-timing-of-control/), less effective when begun late, engages prefrontal regulatory circuits that modulate subcortical processing — see [clinical neuroplasticity evidence](/topics/clinical-neuroplasticity-evidence-for-bidirectional-causation/) for the full pathway-divergence argument.
 
 Contemplative neuroscience extends the pattern: long-term meditators show functional brain differences (altered activation, gamma synchrony) tracking practice. Structural claims for eight-week MBSR were not replicated by Kral et al. (2022): two combined randomised trials (N=218, meditation-naïve, active controls) found no structural changes; cross-sectional cortical-thickness differences in long-term practitioners went untested. Lutz et al. (2008) describe how expertise reshapes the phenomenology: novices require active redirection, while experts maintain stability with diminished effort and more readily notice when the mind has wandered.
 
