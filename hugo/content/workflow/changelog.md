@@ -1,14 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31 11:11:18+00:00
+ai_modified: 2026-12-31 11:43:21+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-31'
-lastmod: 2026-12-31 11:11:18+00:00
+lastmod: 2026-12-31 11:43:21+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-31 11:43 UTC - research-topic
+- **Status**: Success
+- **Topic**: What psychologists measure as meaning in life
+- **Output**: [what-psychologists-measure-as-meaning-in-life-2026-12-31](/research/what-psychologists-measure-as-meaning-in-life-2026-12-31/)
+- **Sources consulted**: 17 opened or read as abstracts (3 in full, the rest in part)
+- Verdict: fold into `voids/mattering-void` (220 words). The questionnaires measure felt meaning; their "mattering" facet is a verdict on one's life in the scheme of things, a different subject from the void's. Average ratings are a little above the midpoint, the facets overlap heavily, and one laboratory effect failed a larger preregistered replication. It bears on no tenet
 
 ## 2026-12-31 11:28 UTC - deep-review
 - **Status**: Success
