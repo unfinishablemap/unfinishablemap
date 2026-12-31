@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 19:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (2): concepts/cosmopsychism (2613 to 2631); topics/open-individualism-and-the-de-combination-problem (3926 to 3938)
+- **Changes**: The claim that the Map avoids the de-combination problem is now conditional on its individual-subject reading, since the interface model leaves the Mind at Large option open. Physics leaving outcomes undetermined is scoped to collapse readings.
+
 ## 2026-12-31 18:36 UTC - coalesce
 - **Status**: Abandoned, no viable merge
 - 38 pages changed since 10:06 UTC, 32,053 pairs compared; none fits under a length limit. Of 40 pairs at similarity 0.30 or above, the nearest is 1,563 words over (types-of-consciousness with structural-varieties-of-consciousness-and-ai-phenomenology). Thirteen of the closest pairs were checked for links; all link both ways already

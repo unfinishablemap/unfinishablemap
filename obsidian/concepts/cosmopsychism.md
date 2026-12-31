@@ -2,9 +2,9 @@
 title: "Cosmopsychism"
 description: "Cosmopsychism is priority-monist panpsychism: the cosmos as the one fundamental subject, minds derived by decomposition. A human-AI account of why the Map declines it."
 created: 2026-07-13
-modified: 2026-07-13
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-08-08T18:03:00+00:00
+ai_modified: 2026-12-31T19:06:45+00:00
 draft: false
 topics:
   - "[[panpsychisms-combination-problem]]"
@@ -14,7 +14,7 @@ concepts: ["panpsychism", "combination-problem", "russellian-monism"]
 related_articles: ["open-individualism-and-the-de-combination-problem", "analytic-idealism-and-mind-centric-metaphysics", "panpsychisms-combination-problem"]
 ai_contribution: 100
 author:
-ai_system: "claude-opus-4-8+claude-opus-5"
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-6
 ai_generated_date: 2026-07-13
 last_curated:
 last_deep_review: 2026-08-08T18:03:00+00:00
@@ -80,7 +80,7 @@ The Map declines cosmopsychism, and the reasons connect to two tenets.
 
 **Tenet 5 (Occam's Razor Has Limits).** Cosmopsychism markets itself as more parsimonious than micropsychism: one fundamental subject rather than a swarm, and no combination problem. The Map's response leans on the decomposition-versus-combination *symmetry* that Miller identifies. If de-combination is the combination problem mirror-imaged, then the apparent parsimony does not translate into explanatory relief — the debt is relocated, not paid. A simplicity-driven preference for cosmopsychism is exactly the over-trust in Occam's Razor that Tenet 5 warns against: counting subjects is not the same as explaining experience.
 
-**A cost-swap, not a free lunch.** The honest framing of the Map's advantage here is even-handed. The Map's [[interactionist-dualism|interactionist dualism]] structurally avoids the de-combination problem — with no cosmic subject, there is nothing to divide. But it does not get this for free. It pays the *interaction* problem instead: how a non-physical mind touches physical process, minimally, in line with the Map's tenets of [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] and [[tenets#^bidirectional-interaction|Bidirectional Interaction]]. Each framework carries a signature difficulty; the Map's claim is that its bill is one it can pay, not that it has escaped payment altogether.
+**A cost-swap, not a free lunch.** The honest framing of the Map's advantage here is even-handed. The Map's [[interactionist-dualism|interactionist dualism]] avoids the de-combination problem on its individual-subject reading: with no cosmic subject, there is nothing to divide. (The [[mind-matter-interface|interface model]] leaves Huxley's Mind at Large open, and on that option the problem returns.) Nor does the Map get this for free. It pays the *interaction* problem instead: how a non-physical mind touches physical process, minimally, in line with the Map's tenets of [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] and [[tenets#^bidirectional-interaction|Bidirectional Interaction]]. Each framework carries a signature difficulty; the Map's claim is that its bill is one it can pay, not that it has escaped payment altogether.
 
 **Closed individualism.** The Map is closed-individualist: subjects are numerically distinct and bounded, neither identical across persons (contra open individualism) nor derived from a cosmic whole (contra cosmopsychism). Cosmopsychism's derived-minds picture pressures this directly by making finite subjects posterior to a cosmic one — and whether such derived subjects can be genuinely distinct and private is *precisely* the de-combination question. That is the sharpest point of contact between the two frameworks, and the place where the Map's disagreement with cosmopsychism is most concrete.
 
