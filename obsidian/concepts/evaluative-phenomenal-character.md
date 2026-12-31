@@ -2,9 +2,9 @@
 title: "Evaluative Phenomenal Character"
 description: "The Map holds that conscious experience carries intrinsic evaluative character—felt goodness, badness, beauty, wrongness—and that this extends the hard problem into value."
 created: 2026-01-16
-modified: 2026-12-19
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-19T13:42:42+00:00
+ai_modified: 2026-12-31T20:06:56+00:00
 draft: false
 topics:
   - "[[meaning-of-life]]"
@@ -55,7 +55,7 @@ related_articles:
   - "[[predictive-processing-and-dualism]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-04-06
 last_curated:
 last_deep_review: 2026-10-25T10:48:33+00:00
@@ -103,7 +103,7 @@ While hedonic [[valence]] matters, the Map holds it is not the only thing that m
 
 This pluralist move trades metaphysical strength for broader applicability. The hedonic identity thesis has the force of strict identity. Extending value to agency, understanding, and connection weakens this to a genus-species relationship. The Map accepts this trade because pure hedonism fails phenomenologically: the value of understanding a proof or choosing courageously is not exhausted by any accompanying pleasure.
 
-The cleanest perceptual exemplar of constitutive valence comes from touch. [[topics/tactile-consciousness-and-the-interface|Affective C-tactile touch and pain]] separate at the point of contact into two distinct channels carried by distinct fibres: a discriminative channel reporting *what* and *where*, and an affective channel whose pleasantness or aversiveness arrives *with* the touch rather than as a verdict pronounced on a neutral percept afterward. Because the same skin event splits experimentally into a neutral discriminative report and a valenced affective tone, touch supplies a worked dissociable case for the thesis that some phenomenal character is constitutively evaluative rather than neutral-then-judged.
+The cleanest perceptual exemplar of constitutive valence comes from touch. [[topics/tactile-consciousness-and-the-interface|Affective C-tactile touch and pain]] separate at the point of contact into two distinct channels carried by distinct fibres: a discriminative channel reporting *what* and *where*, and an affective channel whose pleasantness or aversiveness arrives *with* the touch rather than as a verdict pronounced on a neutral percept afterward. Here some phenomenal character looks constitutively evaluative. [[thermal-consciousness-and-the-interface|Felt temperature]] varies with bodily need: cool water pleases an overheated body and repels a chilled one. That fits the thesis without evidencing it, since a later verdict could also use body state.
 
 ## Normative Phenomenology as Method
 

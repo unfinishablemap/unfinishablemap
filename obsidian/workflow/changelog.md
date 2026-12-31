@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 20:06 UTC - refine-draft
+- **Status**: Success
+- **File**: concepts/evaluative-phenomenal-character.md (3489 to 3493 words)
+- **Changes**: Added felt temperature as the state-indexed case beside touch, with the concession that it fits the thesis without evidencing it. Paid for by compressing a restated sentence in the same paragraph.
+
 ## 2026-12-31 19:58 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/neutral-monism]]
