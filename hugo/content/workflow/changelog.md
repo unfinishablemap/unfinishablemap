@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 00:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [phenomenology-of-attention-to-absence](/topics/phenomenology-of-attention-to-absence/)
+- Cessation as the limit case of absence added (Laukkonen et al. 2023, checked in the PDF); bidirectional-interaction claim now fits the tenet without evidencing it; attention to absence bears on dualism (was: supports) (optimistic-2026-11-04-absence-wing item 3)
+
 ## 2026-12-31 00:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [presence-type-and-absence-type-voids](/concepts/presence-type-and-absence-type-voids/)

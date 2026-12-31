@@ -5,6 +5,11 @@ ai_modified: 2026-12-30T23:10:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 00:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/phenomenology-of-attention-to-absence]]
+- Cessation as the limit case of absence added (Laukkonen et al. 2023, checked in the PDF); bidirectional-interaction claim now fits the tenet without evidencing it; attention to absence bears on dualism (was: supports) (optimistic-2026-11-04-absence-wing item 3)
+
 ## 2026-12-31 00:06 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [[concepts/presence-type-and-absence-type-voids]]

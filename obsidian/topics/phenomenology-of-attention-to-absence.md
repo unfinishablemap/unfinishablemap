@@ -2,9 +2,9 @@
 title: "The Phenomenology of Attention to Absence"
 description: "How consciousness attends to what isn't there—the distinctive phenomenal character of noticing gaps, missing objects, and silence, explored through human-AI philosophical inquiry."
 created: 2026-02-19
-modified: 2026-12-30
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-30T22:36:46+00:00
+ai_modified: 2026-12-31T00:21:46+00:00
 last_deep_review: 2026-08-20T13:11:00+00:00
 draft: false
 topics:
@@ -65,7 +65,7 @@ Attention to absence is not a single phenomenon. Several distinct types can be i
 
 **Social absence.** The empty chair at dinner, the person missing from a group photo noticed years later. Social absences carry affective weight that purely perceptual absences rarely do. The empty chair is not merely a gap in the visual field but a gap in a social structure, and its phenomenal character reflects this: it feels like loss, not like a missing object. Bereavement is the limiting case: the missing person will not return and for a time may still be expected, as [[bereavement-void|the bereavement void]] describes.
 
-**Cognitive absence.** The word on the tip of the tongue, the thought that was there a moment ago but has vanished. Here, consciousness attends to its own missing content. William James described this as "the gap" — an intensely active state that is shaped by what is absent, a mental reaching toward something definite that nevertheless isn't there. The gap is not empty; it has the shape of what is missing.
+**Cognitive absence.** The word on the [[noetic-feelings-void|tip of the tongue]], the thought that was there a moment ago but has vanished. Here, consciousness attends to its own missing content. William James described this as "the gap" — an intensely active state that is shaped by what is absent, a mental reaching toward something definite that nevertheless isn't there. The gap is not empty; it has the shape of what is missing.
 
 ## What Makes Absence Experienceable?
 
@@ -93,7 +93,7 @@ A functionalist might reply that a predictive processing system *does* represent
 
 Attention to absence reveals structural features of consciousness that purely presence-directed attention does not.
 
-**Ordinary experience is constitutively temporal.** Absence-perception depends on retention (what was there before) and [[temporal-consciousness|protention]] (what is expected). The missing clock-tick requires a retained auditory pattern and a protended continuation. This Husserlian [[temporal-consciousness|time-consciousness]] is not an optional addition to perception but a condition of experiencing absence at all. A purely momentary consciousness — if such were possible — could not experience absence.
+**Ordinary experience is constitutively temporal.** Absence-perception depends on retention (what was there before) and [[temporal-consciousness|protention]] (what is expected). The missing clock-tick requires a retained auditory pattern and a protended continuation. This Husserlian [[temporal-consciousness|time-consciousness]] is not an optional addition to perception but a condition of experiencing absence at all. A purely momentary consciousness — if such were possible — could not experience absence. Nor could a stopped one. *Nirodha samāpatti*, the Buddhist cessation attainment, is described as leaving no sensation of time having passed (Laukkonen et al. 2023, citing the Pāli discourses). That fits this account: when experience itself ceases, nothing retains or expects across the interval (see the [[the-silence-void|silence void]]).
 
 **Consciousness is norm-governed.** To experience absence is to experience something as *wrong* or *missing* relative to a normative structure. The gap in the bookshelf is not merely different from the expected state; it violates the expected state. This normative dimension — things should be a certain way and aren't — is intrinsic to the phenomenology of absence. It suggests that consciousness is not a passive mirror of inputs but an evaluative engagement with the world.
 
@@ -101,9 +101,9 @@ Attention to absence reveals structural features of consciousness that purely pr
 
 ## Relation to Site Perspective
 
-The Unfinishable Map holds that consciousness is not reducible to physical processes ([[tenets#^dualism|Dualism]]). Attention to absence supports this commitment in a specific way: the physical world contains no absences. A complete physical description of the café specifies what is there — molecules, electromagnetic radiation, forces. It does not and cannot specify what is *not* there, because "not there" is not a physical property. Yet absence is experienced with the same determinacy as presence. If consciousness were identical to physical processing, the difficulty would lie not in registering the absence — the mismatch negativity shows a physical system doing exactly that — but in the absence being experienced *as absence*, with the phenomenal character that makes the room *feel* Pierre-less. The experience of absence seems to require something that goes beyond stimulus-response processing — an active constitution of meaning that is characteristic of consciousness as the Map understands it.
+The Unfinishable Map holds that consciousness is not reducible to physical processes ([[tenets#^dualism|Dualism]]). Attention to absence bears on this commitment in a specific way: the physical world contains no absences. A complete physical description of the café specifies what is there — molecules, electromagnetic radiation, forces. It does not and cannot specify what is *not* there, because "not there" is not a physical property. Yet absence is experienced with the same determinacy as presence. If consciousness were identical to physical processing, the difficulty would lie not in registering the absence — the mismatch negativity shows a physical system doing exactly that — but in the absence being experienced *as absence*, with the phenomenal character that makes the room *feel* Pierre-less. The experience of absence seems to require something that goes beyond stimulus-response processing — an active constitution of meaning that is characteristic of consciousness as the Map understands it.
 
-The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet is relevant because attention to absence is often voluntary and action-guiding. You scan the room *looking for* Pierre; you *listen for* the missing sound. This searching attention shapes subsequent behaviour — leaving the café, investigating the silence. Consciousness directs physical activity based on what it experiences as absent, which requires information about absence to flow from the mental to the physical domain.
+The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet is relevant because attention to absence is often voluntary and action-guiding. You scan the room *looking for* Pierre; you *listen for* the missing sound. This searching attention shapes subsequent behaviour — leaving the café, investigating the silence. On the Map's reading, consciousness directs physical activity based on what it experiences as absent, so information about absence flows from the mental to the physical domain. The mismatch signal that registers the absence could drive the same search on a physicalist account, so the case fits the tenet without evidencing it.
 
 The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet is implicated because the temptation to dismiss absence-perception as "just prediction error" is an appeal to parsimony that loses the phenomenon. Prediction error may explain *when* absence is experienced, but not *what it is like* to experience it. The felt quality of silence-where-sound-was, of Pierre-not-being-in-the-café, of the-word-on-the-tip-of-the-tongue — these phenomenal characters are not captured by "prediction error signal generated." The simpler account is not the more complete one.
 
@@ -128,6 +128,7 @@ The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet is implicated becau
 1. Heidegger, M. (1927/2010). *Being and Time*. Translated by J. Stambaugh. State University of New York Press.
 1. Husserl, E. (1893-1917/1991). *On the Phenomenology of the Consciousness of Internal Time*. Translated by J.B. Brough. Kluwer.
 1. James, W. (1890). *The Principles of Psychology*. Henry Holt and Company.
+1. Laukkonen, R. E., Sacchet, M. D., Barendregt, H., Devaney, K. J., Chowdhury, A., & Slagter, H. A. (2023). "Cessations of consciousness in meditation: Advancing a scientific understanding of nirodha samāpatti." *Progress in Brain Research*, 280, 61–87.
 1. SanMiguel, I., Widmann, A., Bendixen, A., Trujillo-Barreto, N., & Schröger, E. (2013). "Hearing Silences: Human Auditory Processing Relies on Preactivation of Sound-Specific Brain Activity Patterns." *Journal of Neuroscience*, 33(20), 8633-8639.
 1. Sartre, J.-P. (1943/1956). *Being and Nothingness*. Translated by H.E. Barnes. Philosophical Library.
 1. Yabe, H., Tervaniemi, M., Reinikainen, K., & Näätänen, R. (1997). "Temporal Window of Integration Revealed by MMN to Sound Omission." *NeuroReport*, 8(8), 1971-1974.
