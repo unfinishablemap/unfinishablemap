@@ -5,6 +5,10 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 18:36 UTC - coalesce
+- **Status**: Abandoned, no viable merge
+- 38 pages changed since 10:06 UTC, 32,053 pairs compared; none fits under a length limit. Of 40 pairs at similarity 0.30 or above, the nearest is 1,563 words over (types-of-consciousness with structural-varieties-of-consciousness-and-ai-phenomenology). Thirteen of the closest pairs were checked for links; all link both ways already
+
 ## 2026-12-31 18:21 UTC - refine-draft
 - **Status**: Success
 - **Articles** (3): topics/consciousness-and-causal-powers (3978 to 3994); concepts/causal-closure (3494 to 3494); concepts/quantum-biology-and-neural-mechanisms (3489 to 3493)
