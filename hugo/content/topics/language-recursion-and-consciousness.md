@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-22
-ai_modified: 2026-12-26 03:38:08+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 12:37:27+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[cognitive-phenomenology]]'
@@ -17,14 +17,14 @@ concepts:
 - '[[philosophical-zombies]]'
 - '[[attention-as-interface]]'
 created: 2026-01-22
-date: &id001 2026-12-26
+date: &id001 2026-12-31
 description: Recursive language structure may require phenomenal consciousness. Holding
   embedded clauses demands working memory manipulation that requires conscious access.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-05 02:12:03+00:00
-lastmod: 2026-12-26 03:38:08+00:00
+lastmod: 2026-12-31 12:37:27+00:00
 modified: *id001
 related_articles:
 - '[[consciousness-and-language-interface]]'
@@ -43,7 +43,7 @@ The Unfinishable Map proposes that recursive linguistic structure depends on phe
 
 ### What Makes Human Language Unique
 
-Noam Chomsky identified recursion as the key property distinguishing human language from animal communication. The "merge" operation—combining elements into larger structures that can themselves be combined—generates the infinite expressiveness of human language from finite means. (Daniel Everett's claim that Pirahã lacks recursion has prompted debate about its universality, but many linguists hold that recursion remains a universal *capacity* even where cultural norms discourage exploiting it syntactically.)
+Noam Chomsky identified recursion as the key property distinguishing human language from animal communication. The "merge" operation—combining elements into larger structures that can themselves be combined—generates the infinite expressiveness of human language from finite means. (Daniel Everett's (2005) claim that Pirahã lacks recursion is disputed; many linguists hold that recursion remains a universal *capacity* even where a language leaves it unused.)
 
 Animal communication systems lack this property. Vervet monkey alarm calls distinguish predator types (eagle, leopard, snake) but cannot combine into "the leopard that scared the eagle"; bee dances encode direction and distance but cannot embed one dance within another; even trained great apes produce strings of signs rather than recursive structures.
 
@@ -102,7 +102,7 @@ Recursive language has nested intentionality. "John believes that Mary thinks th
 
 ### The Understanding Experience
 
-Galen Strawson's foreign language argument: a monolingual English speaker and a fluent bilingual both hear the same French sentence—identical sounds, but only the bilingual understands. The phenomenal difference between understanding and not understanding cannot be auditory; understanding carries its own phenomenal character. Strawson establishes that much, but not that this phenomenal character *constitutes* understanding rather than reliably *accompanying* it—a functionalist grants the felt difference while locating the understanding in the functional state the feeling tracks. The case opens the constitution question rather than closing it; the Map's case for constitution rests on the binding and intentionality considerations.
+Galen Strawson's foreign language argument: an English speaker who knows no French and a native French speaker hear the same French sentence. The sounds are identical, but only the second understands. The phenomenal difference cannot be auditory; understanding carries its own phenomenal character. Strawson establishes that much, but not that this phenomenal character *constitutes* understanding rather than reliably *accompanying* it—a functionalist grants the felt difference while locating the understanding in the functional state the feeling tracks. That leaves constitution open; the Map's case for it rests on binding and intentionality.
 
 For recursive sentences this phenomenal character has structure: understanding "The man ran" feels different from "The man who saw the woman ran," which feels different again from the deeper embedding—the increasing phenomenal complexity tracks structural complexity.
 
@@ -212,6 +212,7 @@ Language, recursion, and consciousness connect to all five tenets:
 1. Batterink, L., & Neville, H.J. (2013). The human brain processes syntax in the absence of conscious awareness. *Journal of Neuroscience*, 33(19), 8528-8533. https://doi.org/10.1523/JNEUROSCI.0618-13.2013
 1. Chomsky, N. (2002). On Nature and Language. Cambridge University Press.
 1. Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. *Behavioral and Brain Sciences*, 24(1), 87-114.
+1. Everett, D.L. (2005). Cultural constraints on grammar and cognition in Pirahã. *Current Anthropology*, 46(4), 621-646.
 1. Franco-Martínez, A., et al. (2026). Replicating the unconscious working memory effect: a multisite Registered Report. *Neuroscience of Consciousness*, 2026(1), niaf046. https://doi.org/10.1093/nc/niaf046
 1. Hauser, M.D., Chomsky, N., & Fitch, W.T. (2002). The faculty of language: What is it, who has it, and how did it evolve? *Science*, 298(5598), 1569-1579.
 1. Horgan, T. & Tienson, J. (2002). The intentionality of phenomenology and the phenomenology of intentionality. In D. Chalmers (ed.), *Philosophy of Mind*. Oxford University Press.

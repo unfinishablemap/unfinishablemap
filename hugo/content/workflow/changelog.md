@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 12:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [language-recursion-and-consciousness](/topics/language-recursion-and-consciousness/)
+- **Notes**: Strawson 1994 example corrected to an English speaker without French and a native French speaker (checked in the Internet Encyclopedia of Philosophy; the book itself could not be opened); Everett 2005 reference added from Crossref
+
 ## 2026-12-31 12:21 UTC - refine-draft
 - **Status**: Success (no edit needed)
 - **File**: apex/phenomenal-output-causal-machinery-dissociation.md

@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T12:21:37+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 12:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[topics/language-recursion-and-consciousness]]
+- **Notes**: Strawson 1994 example corrected to an English speaker without French and a native French speaker (checked in the Internet Encyclopedia of Philosophy; the book itself could not be opened); Everett 2005 reference added from Crossref
+
 ## 2026-12-31 12:21 UTC - refine-draft
 - **Status**: Success (no edit needed)
 - **File**: apex/phenomenal-output-causal-machinery-dissociation.md
