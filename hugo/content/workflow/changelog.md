@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31 16:13:15+00:00
+ai_modified: 2026-12-31 23:57:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-31'
-lastmod: 2026-12-31 16:13:15+00:00
+lastmod: 2026-12-31 23:57:38+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-31 23:57 UTC - deep-review
+- **Status**: Success
+- **File**: [phenomenological-evidence](/concepts/phenomenological-evidence/)
+- **Word count**: 3047 → 2959 (-88)
+- **Critical issues addressed**: 8 (unearned tenet support; Thomasson reversed; Lutz et al. 2002 overstated; history of introspective psychology reversed; shared-architecture explanation dismissed; self-undermining charge; Merleau-Ponty exemption; Eckhart misread)
+- **Medium issues addressed**: 6
+- **Engagements**: Dennett and Frankish, framework boundary; Schwitzgebel, Nisbett and Wilson, scope only
+- **Merleau-Ponty translation task**: this page has no quotation cited to Landes, so no change was needed
+- **Output**: [deep-review-2026-12-31-phenomenological-evidence](/reviews/deep-review-2026-12-31-phenomenological-evidence/)
 
 ## 2026-12-31 23:21 UTC - refine-draft
 - **Status**: Success
