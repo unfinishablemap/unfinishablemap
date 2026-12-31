@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-21 11:12:49+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 18:21:51+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/observational-closure/
@@ -25,14 +25,14 @@ concepts:
 - '[[physical-completeness]]'
 - '[[phenomenal-concepts-strategy]]'
 created: 2026-01-14
-date: &id001 2026-12-21
+date: &id001 2026-12-31
 description: 'Causal closure claims every physical event has sufficient physical cause.
   The Map rejects this: quantum indeterminacy leaves room for consciousness to act.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-20 03:24:48+00:00
-lastmod: 2026-12-21 11:12:49+00:00
+lastmod: 2026-12-31 18:21:51+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -152,7 +152,7 @@ This means: *not every physical event has a sufficient physical cause*. When a r
 
 [Henry Stapp's quantum Zeno framework](/concepts/stapp-quantum-mind/) offers the most detailed proposal for how consciousness operates at quantum indeterminacies. The key insight: the quantum Zeno effect allows attention to stabilize desired neural states through repeated observation, without injecting energy. Consciousness fills a genuine gap (physics specifies probabilities but not which outcome actualizes) rather than competing with physical causes. Stapp reads the "effort of attention" William James described as repeated quantum measurement—what attention *feels like* matches what the Zeno effect *does*.
 
-**The [decoherence challenge](/concepts/decoherence/)** is serious: critics object that quantum coherence cannot survive in warm biological systems. But decoherence timescales remain disputed, [decoherence doesn't solve the measurement problem](/concepts/decoherence/) (something must still select which outcome becomes actual), and the quantum Zeno effect may *sustain* coherence through repeated measurement. See [decoherence](/concepts/decoherence/) for detailed treatment, including five responses targeting different premises of the objection.
+**The [decoherence challenge](/concepts/decoherence/)** is serious: critics object that quantum coherence cannot survive in warm biological systems. But decoherence timescales remain disputed, [decoherence doesn't solve the measurement problem](/concepts/decoherence/) (something must still select which outcome becomes actual), and post-decoherence selection, the Map's preferred route, needs no sustained coherence. See [decoherence](/concepts/decoherence/) for detailed treatment, including five responses targeting different premises of the objection.
 
 This argument appears in formal premise-conclusion form in the [argument for interactionist dualism](/concepts/interactionist-dualism/). The [connection between the measurement problem and the hard problem](/topics/quantum-measurement-and-consciousness/) develops it further: both share a structure where third-person descriptions fail to capture first-person facts.
 

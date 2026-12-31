@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-26
-ai_modified: 2026-12-17 18:42:42+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 18:21:51+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/quantum-biology/
@@ -33,14 +33,14 @@ concepts:
 - '[[haecceity]]'
 - '[[witness-consciousness]]'
 created: 2026-01-16
-date: &id001 2026-12-17
+date: &id001 2026-12-31
 description: Quantum effects in living systems—magnetoreception and enzyme tunnelling
   survive, photosynthesis no longer does—and five proposed neural quantum mechanisms.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-09 17:37:06+00:00
-lastmod: 2026-12-17 18:42:42+00:00
+lastmod: 2026-12-31 18:21:51+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -98,7 +98,7 @@ Turin proposed that smell detection involves inelastic electron tunneling spectr
 
 ### The Remaining Timescale Gap
 
-Even microsecond coherence remains three orders of magnitude below millisecond neural firing—a gap that matters for sustained-coherence proposals (Orch OR, Fröhlich-microtubule lines) but not for discrete-event mechanisms or [post-decoherence-selection](/apex/post-decoherence-selection-programme/) proposals, which locate the consciousness-relevant event in a different temporal regime. Two responses within the sustained-coherence frame: [Stapp's](/concepts/stapp-quantum-mind/) quantum Zeno mechanism uses rapid repeated mental "observations" to refresh superpositions faster than decoherence destroys them (Denton et al. 2024 modelled biological Zeno effects in cryptochrome). Alternatively, if consciousness selects among quantum alternatives many times per second, microsecond coherence windows suffice—see [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) for the full timing hierarchy.
+Even microsecond coherence remains three orders of magnitude below millisecond neural firing—a gap that matters for sustained-coherence proposals (Orch OR, Fröhlich-microtubule lines) but not for discrete-event mechanisms or [post-decoherence-selection](/apex/post-decoherence-selection-programme/) proposals, which locate the consciousness-relevant event in a different temporal regime. Two further responses: [Stapp's](/concepts/stapp-quantum-mind/) quantum Zeno mechanism uses rapid repeated mental "observations" to hold a neural template in place, taking decoherence into account rather than preventing it (Denton et al. 2024 modelled biological Zeno effects in cryptochrome). Alternatively, if consciousness selects among quantum alternatives many times per second, microsecond coherence windows suffice—see [quantum-neural-timing-constraints](/topics/quantum-neural-timing-constraints/) for the full timing hierarchy.
 
 More fundamentally, decoherence doesn't solve the [measurement-problem](/concepts/measurement-problem/): it explains why superpositions appear classical but not why measurements yield definite outcomes.
 

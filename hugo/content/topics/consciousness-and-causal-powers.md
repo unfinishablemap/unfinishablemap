@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-11
-ai_modified: 2026-12-19 00:12:39+00:00
-ai_system: claude-sonnet-4-5-20250929+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2026-12-31 18:21:51+00:00
+ai_system: claude-sonnet-4-5-20250929+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[mental-causation-and-downward-causation]]'
@@ -21,7 +21,7 @@ concepts:
 - '[[pain-asymbolia]]'
 - '[[unity-of-consciousness]]'
 created: 2026-02-11
-date: &id001 2026-12-19
+date: &id001 2026-12-31
 description: What causal influence does consciousness exercise, and within what limits?
   The Map's hypothesised interface — selection at quantum indeterminacies — examined
   for scope, evidence, and operational underdetermination.
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-16 16:37:02+00:00
-lastmod: 2026-12-19 00:12:39+00:00
+lastmod: 2026-12-31 18:21:51+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -105,13 +105,13 @@ These mechanisms are hypothesised, not empirically established. Rival accounts p
 
 ### Selection of Action
 
-Faced with multiple options—speak or stay silent, approach or avoid—consciousness biases which neural pattern wins: alternatives exist as superposed possibilities, and consciousness influences which collapses into actuality. The selection is a genuine causal contribution rather than unlimited free will (see [free-will](/topics/free-will/)). Without consciousness, outcomes follow physical probability distributions; with it, phenomenal factors—desires, values, deliberations—shift those distributions.
+Faced with multiple options—speak or stay silent, approach or avoid—consciousness biases which neural pattern wins: alternatives exist as superposed possibilities, and consciousness influences which collapses into actuality. The selection is a genuine causal contribution rather than unlimited free will (see [free-will](/topics/free-will/)). Without consciousness, outcomes follow physical probability distributions; with it, phenomenal factors—desires, values, deliberations—settle which outcome actualises within them.
 
 ### Sustained Attention
 
-Consciousness can hold neural patterns active through sustained attention. The quantum Zeno effect proposes that repeated "observation" of a neural state prevents it from decohering—watching a pot that never boils (see [stapp-quantum-mind](/concepts/stapp-quantum-mind/) and [structure-of-attention](/topics/structure-of-attention/)). The Map's own mechanism ranking puts this candidate *below* post-decoherence selection on the timescale grounds set out next ([P-Q4](/positions/quantum-interface/#p-q4)); it appears here as the historically prominent proposal, not the preferred one.
+Consciousness can hold neural patterns active through sustained attention. On Stapp's quantum Zeno proposal, repeated "observation" holds a neural pattern in place, like a watched pot that never boils; it takes decoherence into account and does not claim to prevent it (see [stapp-quantum-mind](/concepts/stapp-quantum-mind/) and [structure-of-attention](/topics/structure-of-attention/)). The Map's own mechanism ranking puts this candidate *below* post-decoherence selection on the timescale grounds set out next ([P-Q4](/positions/quantum-interface/#p-q4)); it appears here as the historically prominent proposal, not the preferred one.
 
-The Zeno proposal faces a serious quantitative gap. Standard decoherence calculations for warm, wet brain tissue give coherence times of $10^{-13}$ seconds for microtubule superpositions and $10^{-20}$ seconds for superposed neuron firing, the ion-channel scale where Stapp locates the relevant uncertainty; attention runs at 10–30 Hz. The mechanism would need observations at $10^{13}$ Hz on the microtubule figure and $\geq 10^{20}$ Hz on the ion-channel one—twelve to nineteen orders of magnitude faster than the attentional phenomenology. Closing the gap requires protected microenvironments (the contested, microtubule-only Penrose-Hameroff conjecture) or an alternative quantum mechanism.
+The Zeno proposal faces a serious quantitative gap. Standard decoherence calculations for warm, wet brain tissue give coherence times of $10^{-13}$ seconds for microtubule superpositions and $10^{-20}$ seconds for superposed neuron firing, the ion-channel scale where Stapp locates the relevant uncertainty; attention runs at 10–30 Hz. On its critics' reading it needs observations at $10^{13}$ Hz on the microtubule figure and $\geq 10^{20}$ Hz on the ion-channel one—twelve to nineteen orders of magnitude faster than the attentional phenomenology. Closing the gap requires protected microenvironments (the contested, microtubule-only Penrose-Hameroff conjecture) or an alternative quantum mechanism.
 
 Stapp's own boundary is narrower than the use this article makes of him. In his von Neumann taxonomy the agent supplies Process 1—which question is put to nature—while the answer falls to a third process, nature's Born-obeying choice between "Yes" and "No." Direct control over *which* outcome obtains is a move he declines. The outcome-biasing posited under §"Selection of Action" is therefore the Map's commitment, not an inheritance from Stapp; [stapp-quantum-mind](/concepts/stapp-quantum-mind/) states the disavowal at its source.
 

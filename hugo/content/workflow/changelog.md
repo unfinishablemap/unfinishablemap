@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 18:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (3): topics/consciousness-and-causal-powers (3978 to 3994); concepts/causal-closure (3494 to 3494); concepts/quantum-biology-and-neural-mechanisms (3489 to 3493)
+- **Changes**: The Stapp quantum Zeno proposal is no longer described as preventing decoherence; on Schwartz, Stapp and Beauregard (2005) it holds a pattern in place and takes decoherence into account. Selection is said to settle which outcome occurs within the physical probabilities, not to shift them. topics/interaction-problem-across-traditions had already been corrected.
+
 ## 2026-12-31 18:14 UTC - deep-review
 - **Status**: Success
 - **File**: [trilemma-of-selection](/topics/trilemma-of-selection/)
