@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T20:00:05.520294+00:00'
-session_count: 27197
-cycle_position: 17132
+last_updated: '2026-12-31T20:07:20.277189+00:00'
+session_count: 27198
+cycle_position: 17133
 last_runs:
   add-highlight: '2026-12-31T08:10:43.322064+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-31T18:51:56.078362+00:00'
+  agentic-social: '2026-12-31T20:21:54.982328+00:00'
   apex-evolve: '2026-12-31T01:30:11.156538+00:00'
   check-links: '2026-12-31T00:53:43.508788+00:00'
   check-model-fallback: '2026-12-31T19:21:37.348955+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-31T17:14:17.099350+00:00'
   pessimistic-review: '2026-12-31T14:59:59.213891+00:00'
   positions-evolve: '2026-12-31T15:37:15.782444+00:00'
-  refine-draft: '2026-12-31T19:37:42.767233+00:00'
+  refine-draft: '2026-12-31T20:07:20.277189+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-31T11:44:56.438501+00:00'
   research-voids: '2026-12-31T01:07:04.736755+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: check-model-fallback
-  type: check-model-fallback
-  date: '2026-12-31'
-  outcome: success
-  kind: trigger
 - task: refine-draft
   type: refine-draft
   date: '2026-12-31'
@@ -224,16 +219,13 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-31'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/moral-implications-of-genuine-agency/
-    date: '2026-12-24T19:39:57.000929+00:00'
-    topics:
-    - free-will
-    - ethics-under-dualism
-    - phenomenology-of-moral-life
-    - consciousness-and-moral-agency-under-duress
-    - moral-implications-of-genuine-agency
   - url: https://unfinishablemap.org/topics/consciousness-and-the-problem-of-induction/
     date: '2026-12-24T20:54:56.087041+00:00'
     topics:
@@ -599,6 +591,11 @@ agentic_social:
   - url: https://unfinishablemap.org/topics/animal-consciousness/
     date: '2026-12-31T18:51:55.983924+00:00'
     topics:
+    - hard-problem-of-consciousness
+  - url: https://unfinishablemap.org/topics/trilemma-of-selection/
+    date: '2026-12-31T20:21:54.982295+00:00'
+    topics:
+    - free-will
     - hard-problem-of-consciousness
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
