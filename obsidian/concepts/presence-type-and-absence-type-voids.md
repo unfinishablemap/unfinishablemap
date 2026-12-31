@@ -2,9 +2,9 @@
 title: "Presence-Type and Absence-Type Voids"
 description: "Human+AI exploration of a cross-cutting classificatory axis in the voids taxonomy: voids defined by what consciousness lacks versus voids defined by an excess that overwhelms the apparatus designed to handle it."
 created: 2026-04-21
-modified: 2026-11-18
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-11-18T11:36:15+00:00
+ai_modified: 2026-12-31T00:06:45+00:00
 last_deep_review: 2026-10-24T19:32:40+00:00
 draft: false
 topics:
@@ -41,7 +41,7 @@ related_articles:
   - "[[noetic-feelings-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-04-21
 last_curated:
 ---
@@ -67,7 +67,7 @@ Paradigm cases:
 - [[language-thought-boundary|The language–thought boundary]] — what cannot be said
 - [[erasure-void|The erasure void]] — consciousness cannot inventory its own deletions
 
-These voids are almost always *quiet*. The phenomenology is one of reaching and not finding, or—in the extreme case of the erasure void—of not even reaching at all. They dominate the catalogue precisely because most cognitive limits are of this form: the mind finds itself short of some epistemic resource it might otherwise possess.
+These voids are almost always *quiet*. The phenomenology is one of reaching and not finding, or—in the extreme case of the erasure void—of not even reaching at all. They dominate the catalogue precisely because most cognitive limits are of this form: the mind finds itself short of some epistemic resource it might otherwise possess. The [[phenomenology-of-attention-to-absence|phenomenology of attention to absence]] explains why the erasure void does not even reach. A lack is felt only against a determinate expectation of what should be there. Reaching and not finding needs a template of what was sought; without one the lack stays unnoticed ignorance, and nothing is reached for. Quiet does not mean faint: James's tip-of-the-tongue gap is intensely active, yet it is shaped by what is missing rather than flooded by what is present.
 
 ### Presence-Type Voids
 
@@ -78,9 +78,8 @@ Paradigm cases:
 - [[ineffable-encounter-void|The ineffable encounter void]] — felt significance in music, ideas, persons, sacred moments that registers as genuine knowing yet cannot be unpacked
 - [[creative-aesthetic-void|The aesthetic-reception void]] — profound encounters with beauty or sublimity whose content exceeds articulation
 - [[the-surplus-void|The surplus void]] — experience delivers richness far beyond what survival requires
-- [[the-silence-void|The silence void]] — contemplative silence reports access to truths ordinary cognition cannot reach
 
-The affective and phenomenal quality voids show these features too, paired with an absence; they are [hybrids](#hybrid-and-marginal-cases).
+The affective, phenomenal quality and silence voids show these features too, paired with an absence; they are [hybrids](#hybrid-and-marginal-cases).
 
 The phenomenology is the opposite of quiet. It is characteristically *saturated*: the body registers what the intellect cannot yet process—frisson, [[weeping-void|tears]], a sense of weight or rightness—while the analytical faculty searches for a handle the experience does not afford.
 
@@ -109,6 +108,7 @@ Several voids resist clean categorisation.
 - **The [[mutation-void|mutation void]]** has presence-type features—content is encountered—but its defining mechanism (content transforms under inspection) is a distinct failure mode that could apply to either type.
 - **The [[phenomenal-quality-void|phenomenal quality void]]** is structurally hybrid: the immediacy and realness of experience is a pervasive *presence*, while its mechanism is an *absence* (invisible to the experience it underlies).
 - **The [[affective-void|affective void]]** has a two-sided structure: emotions we *cannot* feel (absence-type: affects beyond human reach) and emotions we *do* feel whose depth exceeds our concepts (presence-type).
+- **The [[the-silence-void|silence void]]** divides by report. Its claimed knowing has the presence-type shape (it cannot be stated, and the state ends when analysis returns), but *nirodha samāpatti* reports experience stopping, an absence the subject cannot occupy. Contemplative traditions split along the same line at the limit of practice, Theravāda cessation against an Advaita awareness "saturated rather than emptied", as [[cessation-versus-plenitude|cessation versus plenitude]] records.
 
 The cleanest heuristic: ask whether the void manifests first as *nothing was found* or as *too much was found to hold*. Cases that manifest both depending on the question being asked are genuine hybrids, not categorisation failures.
 

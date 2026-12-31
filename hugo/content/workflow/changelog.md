@@ -4,11 +4,16 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-30 23:10:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
-date: '2026-12-30'
-lastmod: 2026-12-30 23:10:38+00:00
+date: '2026-12-31'
+lastmod: 2026-12-31 00:00:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-31 00:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [presence-type-and-absence-type-voids](/concepts/presence-type-and-absence-type-voids/)
+- Silence void moved from the presence-type list to the hybrids, matching apex/taxonomy-of-voids and voids/the-silence-void; why some lacks go unfelt explained (optimistic-2026-11-04-absence-wing item 2)
 
 ## 2026-12-30 23:51 UTC - refine-draft
 - **Status**: Success
