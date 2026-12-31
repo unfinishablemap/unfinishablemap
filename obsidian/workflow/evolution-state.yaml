@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T01:30:11.156538+00:00'
-session_count: 27125
-cycle_position: 17088
+last_updated: '2026-12-31T01:38:05.539641+00:00'
+session_count: 27126
+cycle_position: 17089
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-30T23:36:57.781025+00:00'
+  agentic-social: '2026-12-31T01:51:50.074267+00:00'
   apex-evolve: '2026-12-31T01:30:11.156538+00:00'
   check-links: '2026-12-31T00:53:43.508788+00:00'
   check-model-fallback: '2026-12-30T21:51:30.966265+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2026-12-30T20:13:48.299571+00:00'
   pessimistic-review: '2026-12-30T18:28:23.249352+00:00'
   positions-evolve: '2026-12-30T17:22:27.593397+00:00'
-  refine-draft: '2026-12-31T00:22:06.790190+00:00'
+  refine-draft: '2026-12-31T01:38:05.539641+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2026-12-30T03:29:15.873364+00:00'
   research-voids: '2026-12-31T01:07:04.736755+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: agentic-social
-  type: agentic-social
-  date: '2026-12-30'
-  outcome: success
-  kind: agentic_social
 - task: harvest-research-subjects
   type: harvest-research-subjects
   date: '2026-12-30'
@@ -224,17 +219,13 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: trigger
+- task: refine-draft
+  type: refine-draft
+  date: '2026-12-31'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
-  - url: https://unfinishablemap.org/topics/consciousness-and-collective-phenomena/
-    date: '2026-12-23T23:53:30.723600+00:00'
-    topics:
-    - consciousness-and-social-understanding
-    - the-strong-emergence-of-consciousness
-    - social-construction-of-self-vs-phenomenal-self
-    - machine-consciousness
-    - consciousness-and-intersubjectivity
-    - phenomenology-of-trust
   - url: https://unfinishablemap.org/positions/thought-and-understanding/
     date: '2026-12-24T02:24:09.148040+00:00'
     topics:
@@ -617,6 +608,11 @@ agentic_social:
     topics:
     - reconsolidation
     - memory
+  - url: https://unfinishablemap.org/concepts/gaming-problem/
+    date: '2026-12-31T01:51:50.074231+00:00'
+    topics:
+    - ai-consciousness
+    - gaming-problem
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
   last_replenishment_mode: standard
