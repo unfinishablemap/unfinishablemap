@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T05:26:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 09:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [[concepts/mental-causation-and-downward-causation]]
+- Mental causation page: indeterminism scoped to collapse readings (L111), self-knowledge cost made conditional (L198), No Many Worlds required for the selection mechanism only (L202), conservation gloss (L222)
+
 ## 2026-12-31 08:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (3): [[concepts/nihilism-and-existentialism]], [[topics/meaning-of-life]], [[apex/living-with-the-map]]

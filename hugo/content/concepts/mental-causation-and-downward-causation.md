@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-30
-ai_modified: 2026-11-25 00:20:00+00:00
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2026-12-31 09:06:47+00:00
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/mental-causation/
@@ -36,14 +36,14 @@ concepts:
 - '[[trumping-preemption]]'
 - '[[selection-only-mind-influence]]'
 created: 2026-01-15
-date: &id001 2026-11-25
+date: &id001 2026-12-31
 description: How mental states cause physical effects despite Kim's exclusion argument.
   Downward causation acts at quantum indeterminacies collapse readings leave open.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 16:37:29+00:00
-lastmod: 2026-11-25 00:20:00+00:00
+lastmod: 2026-12-31 09:06:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -111,7 +111,7 @@ The Map provides what classical emergentism lacks: a mechanism for downward caus
 
 ### Why Quantum Mechanics Matters
 
-Classical physics was deterministic—every physical event had sufficient physical causes, leaving no opening for higher-level causation. Quantum mechanics is fundamentally indeterministic: it specifies which outcomes *might* occur and with what probability, but not *which* actualises. Since Kim's argument depends on physical causes being *sufficient*, the quantum case is the opening downward causation requires, though only against closure stated as sufficiency: closure stated as chance-fixing—"every physical effect has a physical cause that fixes its chance"—survives indeterminism ([causal-closure](/concepts/causal-closure/)).
+Classical physics was deterministic—every physical event had sufficient physical causes, leaving no opening for higher-level causation. On collapse readings, quantum mechanics is indeterministic: it specifies which outcomes *might* occur and with what probability, but not *which* actualises. Since Kim's argument depends on physical causes being *sufficient*, the quantum case is the opening downward causation requires, though only against closure stated as sufficiency: closure stated as chance-fixing—"every physical effect has a physical cause that fixes its chance"—survives indeterminism ([causal-closure](/concepts/causal-closure/)).
 
 ### The Minimal Quantum Interaction Mechanism
 
@@ -198,11 +198,11 @@ Mental causation and downward causation are central to the Map's framework.
 
 **[Dualism](/tenets/#dualism)**: The Map holds consciousness is irreducible, making mental causation a genuine philosophical problem rather than a question of redescription.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: This tenet's affirmation that consciousness causally influences physical outcomes *just is* downward causation for mental properties (developed in [bidirectional-interaction](/concepts/bidirectional-interaction/)). Against [epiphenomenalism](/concepts/epiphenomenalism/): if consciousness causes nothing, our reports and beliefs about experience are causally disconnected from actual experiences, and we lose epistemic access to our own minds.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: This tenet's affirmation that consciousness causally influences physical outcomes *just is* downward causation for mental properties (developed in [bidirectional-interaction](/concepts/bidirectional-interaction/)). Against [epiphenomenalism](/concepts/epiphenomenalism/): if consciousness causes nothing, reports about experience are causally disconnected from it, costing self-knowledge if knowing requires causal traffic ([the tenet's concession](/tenets/#tenet-3-epiphenomenalism)).
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Names the proposed locus. Consciousness acts at quantum indeterminacies, selecting among outcomes physics leaves open without altering their long-run frequencies ([P-Q2](/positions/quantum-interface/#p-q2)), respecting causal closure's spirit while denying its letter.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: Required for mental causation to be possible. If every outcome actualises in branching universes, there's no selection for consciousness to perform.
+**[No Many Worlds](/tenets/#no-many-worlds)**: Required for the Map's selection mechanism, since nothing is selected if every outcome actualises; branch-relative mental causation survives ([Posit Three](/tenets/background-commitments/)).
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: The apparent simplicity of epiphenomenalism—one less causal relation—hides the cost of making consciousness explanatorily irrelevant to everything we say and believe about it.
 
@@ -222,7 +222,7 @@ Mental causation and downward causation are central to the Map's framework.
 - [emergence](/concepts/emergence/) — Mental causation as strong emergence with mechanism
 - [agent-causation](/concepts/agent-causation/) — Agent causation as substance causation
 - [consciousness-as-activity](/topics/consciousness-as-activity/) — Why an activity (unlike a property) cannot be epiphenomenal, removing one defeater for mental causation
-- [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) — Why conservation laws don't block mental causation
+- [conservation-laws-and-mental-causation](/concepts/conservation-laws-and-mental-causation/) — Where conservation laws constrain mental causation
 - [decoherence](/concepts/decoherence/) — The physics challenge to the quantum opening
 - [mind-matter-interface](/concepts/mind-matter-interface/) — The unified two-layer architecture
 - [consciousness-bandwidth-architecture](/concepts/consciousness-bandwidth-architecture/) — Whether the mind-body channel carries enough information

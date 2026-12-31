@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 09:06 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [mental-causation-and-downward-causation](/concepts/mental-causation-and-downward-causation/)
+- Mental causation page: indeterminism scoped to collapse readings (L111), self-knowledge cost made conditional (L198), No Many Worlds required for the selection mechanism only (L202), conservation gloss (L222)
+
 ## 2026-12-31 08:36 UTC - refine-draft
 - **Status**: Success
 - **Articles** (3): [nihilism-and-existentialism](/concepts/nihilism-and-existentialism/), [meaning-of-life](/topics/meaning-of-life/), [living-with-the-map](/apex/living-with-the-map/)
