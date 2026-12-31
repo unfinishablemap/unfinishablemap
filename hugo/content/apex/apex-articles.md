@@ -1,19 +1,19 @@
 ---
 ai_contribution: 40
 ai_generated_date: null
-ai_modified: 2026-12-29 11:03:22+00:00
+ai_modified: 2026-12-31 20:51:46+00:00
 ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6+claude-opus-5
 author: Andy Southgate
 concepts: []
 created: 2026-01-24
-date: &id001 2026-12-29
+date: &id001 2026-12-31
 description: Curated index of the Map's apex articles—synthesis pieces integrating
   topics, concepts, and arguments into unified philosophical narratives.
 draft: false
 human_modified: 2026-01-24
 last_curated: null
 last_deep_review: 2026-04-27 21:27:00+00:00
-lastmod: 2026-12-29 11:03:22+00:00
+lastmod: 2026-12-31 20:51:46+00:00
 modified: *id001
 related_articles:
 - '[[apex]]'
@@ -176,7 +176,7 @@ Each apex article synthesises existing [topics](/topics/) and [concepts](/concep
 
 **Subtitle**: Reality as becoming, not being
 
-**Thesis**: Process philosophy—reality as dynamic becoming rather than static substance—provides conceptual resources for the Map's dualist framework, illuminating how consciousness is irreducible, temporally structured, and causally efficacious.
+**Thesis**: Process philosophy—reality as dynamic becoming rather than static substance—offers the Map's dualist framework a vocabulary for time, agency and experience, and models of how consciousness could be causally efficacious, without establishing the Map's tenets.
 
 **Source articles**:
 - concepts/process-philosophy

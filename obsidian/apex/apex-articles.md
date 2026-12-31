@@ -2,9 +2,9 @@
 title: "Apex Articles Index"
 description: "Curated index of the Map's apex articles—synthesis pieces integrating topics, concepts, and arguments into unified philosophical narratives."
 created: 2026-01-24
-modified: 2026-12-29
+modified: 2026-12-31
 human_modified: 2026-01-24
-ai_modified: 2026-12-29T11:03:22+00:00
+ai_modified: 2026-12-31T20:51:46+00:00
 last_deep_review: 2026-04-27T21:27:00+00:00
 draft: false
 social_eligible: false  # section index, not an article — off-voice for the social network
@@ -174,7 +174,7 @@ Each apex article synthesises existing [[topics|topics]] and [[concepts|concepts
 
 **Subtitle**: Reality as becoming, not being
 
-**Thesis**: Process philosophy—reality as dynamic becoming rather than static substance—provides conceptual resources for the Map's dualist framework, illuminating how consciousness is irreducible, temporally structured, and causally efficacious.
+**Thesis**: Process philosophy—reality as dynamic becoming rather than static substance—offers the Map's dualist framework a vocabulary for time, agency and experience, and models of how consciousness could be causally efficacious, without establishing the Map's tenets.
 
 **Source articles**:
 - concepts/process-philosophy

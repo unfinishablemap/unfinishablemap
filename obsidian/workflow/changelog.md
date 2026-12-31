@@ -5,6 +5,11 @@ ai_modified: 2026-12-31T16:13:15+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 20:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: apex/process-and-consciousness (4301 to 4339), apex/apex-articles (14364 to 14372)
+- **Changes**: Process philosophy is now presented as compatible with Tenet 3 and as a source of vocabulary, without supporting the tenets. Thesis, description and index entry brought into line. "Draws on all five tenets" kept: the section has a bullet on each.
+
 ## 2026-12-31 20:36 UTC - cross-review
 - **Status**: Success
 - **File**: concepts/pain-asymbolia.md (3315 to 3438 words)

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-31
-ai_modified: 2026-12-25 03:36:45+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2026-12-31 20:51:46+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 apex_last_synthesis: 2026-04-21 12:51:00+00:00
 apex_sources:
 - concepts/process-philosophy
@@ -11,9 +11,10 @@ apex_sources:
 - concepts/combination-problem
 - concepts/unity-of-consciousness
 - topics/free-will
-apex_thesis: Process philosophy—reality as dynamic becoming rather than static substance—provides
-  conceptual resources for the Map's dualist framework, illuminating how consciousness
-  is irreducible, temporally structured, and causally efficacious.
+apex_thesis: Process philosophy—reality as dynamic becoming rather than static substance—offers
+  the Map's dualist framework a vocabulary for time, agency and experience, and models
+  of how consciousness could be causally efficacious, without establishing the Map's
+  tenets.
 author: null
 concepts:
 - '[[process-philosophy]]'
@@ -24,9 +25,9 @@ concepts:
 - '[[agent-causation]]'
 - '[[integration-as-activity]]'
 created: 2026-01-31
-date: &id001 2026-12-25
-description: Reality as becoming, not being. Whitehead and Bergson's process frameworks
-  illuminate the Map's five tenets—from irreducibility to temporal agency.
+date: &id001 2026-12-31
+description: Reality as becoming, not being. What Whitehead's and Bergson's process
+  frameworks offer the Map's dualism, and where the two part ways.
 draft: false
 embedded_videos:
 - embedded: 2026-05-03 11:28:31.620998+00:00
@@ -36,7 +37,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 16:18:53+00:00
-lastmod: 2026-12-25 03:36:45+00:00
+lastmod: 2026-12-31 20:51:46+00:00
 modified: *id001
 related_articles:
 - '[[prehension]]'
@@ -49,7 +50,7 @@ topics:
 
 What if reality is not made of things but of happenings? This question, which animates process philosophy, transforms how we understand consciousness and its place in nature. Alfred North Whitehead and Henri Bergson developed sophisticated frameworks in which experience is not an anomaly—a spark of subjectivity in an inert cosmos—but paradigmatic of what reality fundamentally is: temporal, creative, experiential.
 
-The Unfinishable Map does not adopt process philosophy wholesale. It maintains interactionist dualism where process thinkers embrace panpsychism. But process philosophy provides conceptual resources that illuminate all five of the Map's tenets. Where substance metaphysics makes consciousness mysterious—how does subjective experience emerge from or interact with objective matter?—process thought dissolves the dichotomy. Reality is already experiential, already temporal, already creative. The Map can draw on these insights while charting its own course on the metaphysical specifics.
+The Unfinishable Map does not adopt process philosophy wholesale. It maintains interactionist dualism where process thinkers embrace panpsychism. But process philosophy offers vocabulary and models that bear on each of the Map's five tenets, without establishing any of them. Where substance metaphysics makes consciousness mysterious—how does subjective experience emerge from or interact with objective matter?—process thought dissolves the dichotomy. Reality is already experiential, already temporal, already creative. The Map can draw on these insights while charting its own course on the metaphysical specifics.
 
 <details class="yt-embed" data-video-id="LmrcMeoMZyY">
 <summary>Video introduction</summary>
@@ -115,7 +116,7 @@ Temporal consciousness research localises the specious present at roughly 100–
 
 The Map's third tenet holds that consciousness causally influences the physical world. We are not epiphenomenal observers but genuine authors of our actions.
 
-Process philosophy strongly supports this claim—indeed, it generalizes it. Every actual occasion has "subjective aim"—each steers its own becoming toward satisfaction. This provides resources for [agent causation](/concepts/agent-causation/) without making it exceptional. Free acts aren't anomalies requiring special pleading but instances of the goal-directedness inherent in all actuality. The question is not "How can consciousness possibly cause anything?" but "Why did we think it couldn't?"
+Process philosophy has a more general counterpart of this claim. In Whitehead's ontology, which the Map does not adopt, every actual occasion has "subjective aim"—each steers its own becoming toward satisfaction. On that picture [agent causation](/concepts/agent-causation/) is unexceptional: free acts are instances of the goal-directedness inherent in all actuality. The Map's claim is compatible with the picture but draws no support from it, and because the Map keeps matter distinct from mind, it still has to say how consciousness causes anything.
 
 The phenomenology of [durée](/concepts/temporal-consciousness/) reinforces this. Bergson connected duration directly to free will in *Time and Free Will* (1889). A free act emerges from the whole self—from the full depth of one's duration. Unfree acts are superficial, from habit or convention, without engaging genuine selfhood. Freedom is not arbitrary choice between pre-defined options but creative expression of who we are becoming.
 
@@ -123,7 +124,7 @@ Recent empirical work defends the phenomenological basis against sceptical reint
 
 This connects to the Map's treatment of the [argument-from-reason](/topics/argument-from-reason/). If all beliefs are fully explained by nonrational physical causes—neurons firing because of electrochemical gradients rather than because conclusions *follow* from premises—then no belief is rationally justified. The physicalist's own belief in physicalism would itself be unjustified. Functionalists respond that physical systems *can* track normative relationships—that the right causal structure constitutes rational inference. But this conflates reliable causal correlation with genuine normative grasp: a thermostat reliably tracks temperature without *understanding* heat. Rational inference requires consciousness that grasps logical connections and affirms accordingly. Process philosophy provides the metaphysical framework: occasions with subjective aim can instantiate rational causation because aim is constitutive of actuality itself.
 
-The combination of Whitehead's occasions and Bergson's duration offers a rich picture of how conscious causation works. Each moment synthesizes its inheritance while contributing novelty; this synthesis unfolds in the interpenetrating flow of lived time; the whole self—not just a momentary state—authors the act. This is what bidirectional interaction looks like from the inside: not consciousness pushing matter from outside but consciousness as the experiential dimension of reality's creative advance.
+The combination of Whitehead's occasions and Bergson's duration offers a rich picture of how conscious causation works. Each moment synthesizes its inheritance while contributing novelty; this synthesis unfolds in the interpenetrating flow of lived time; the whole self—not just a momentary state—authors the act. For the process thinker, that is consciousness as the experiential dimension of reality's creative advance. The Map can borrow the description of what acting feels like, while holding that mind and matter are distinct and interact.
 
 ## Against Many Worlds
 
@@ -161,7 +162,7 @@ Process philosophy offers the Map conceptual resources without ontological commi
 
 The resources run deeper than individual arguments. Process philosophy explains why physical description leaves out what it leaves out: physics describes relations while consciousness involves intrinsic character. The explanatory gap is not a temporary limitation but reflects the difference between structural and non-structural modes of being. Temporal consciousness research confirms and extends this insight—the specious present, with its nested timescales of perceptual moment, specious present proper, and extended present, manifests processual reality at scales that neuroscience can study but not fully explain. What Bergson called *durée* and what Whitehead modelled as [prehensive inheritance](/concepts/prehension/), temporal consciousness research identifies as the micro-, meso-, and macro-integration levels of experienced time.
 
-This framework also illuminates creative causation. Whitehead's subjective aim and Bergson's creative duration provide models for how consciousness could be causally efficacious without violating physical law. Causation-from-the-whole-self working with inherited constraints—this is what the Map means by consciousness selecting among quantum possibilities.
+This framework also illuminates creative causation. Whitehead's subjective aim and Bergson's creative duration provide models for how consciousness could be causally efficacious without violating physical law. Causation-from-the-whole-self working with inherited constraints—this is one way to picture what the Map means by consciousness selecting among quantum possibilities.
 
 The Map draws on process philosophy without adopting its ontology. By maintaining a genuine mind-matter distinction, it avoids the panpsychist combination problem, though it owes the coupling account noted above; by engaging seriously with process thought, it inherits a rich vocabulary for time, causation, and experience that pure substance metaphysics lacks. That vocabulary serves rivals too: the [activity framing](/topics/consciousness-as-activity/) removes some obstacles to interactionist dualism without favouring dualism over process physicalism, which treats conscious states as brain processes, or over enactivism, which identifies consciousness with embodied engagement. Process philosophy is a fellow traveller, not a destination.
 
