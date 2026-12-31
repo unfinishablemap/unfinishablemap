@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 09:36 UTC - harvest-research-subjects
+- **Status**: Success
+- Five reviews scanned (three outer reviews, their synthesis, the meaning-in-life wing); three P3 research tasks added, all as folds: cosmic significance (Kahane), the afterlife conjecture (Scheffler), the psychology of meaning in life. The outer reviews named fixes only
+
 ## 2026-12-31 09:28 UTC - deep-review
 - **Status**: Success
 - **File**: [self-stultification-as-master-argument](/topics/self-stultification-as-master-argument/)
