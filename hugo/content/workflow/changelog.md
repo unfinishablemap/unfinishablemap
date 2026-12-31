@@ -1,14 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31 05:26:18+00:00
+ai_modified: 2026-12-31 11:11:18+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2026-12-31'
-lastmod: 2026-12-31 05:26:18+00:00
+lastmod: 2026-12-31 11:11:18+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2026-12-31 11:11 UTC - research-topic
+- **Status**: Success
+- **Topic**: The afterlife conjecture and whether meaning depends on future people
+- **Output**: [the-afterlife-conjecture-and-whether-meaning-depends-on-future-people-2026-12-31](/research/the-afterlife-conjecture-and-whether-meaning-depends-on-future-people-2026-12-31/)
+- **Sources consulted**: 13 opened or read as abstracts (4 in full, the main lecture nearly so)
+- Verdict: fold into `concepts/nihilism-and-existentialism` (202 words). Scheffler asserts a claim about our attitudes and leaves open whether value itself depends on future people. The Map's account of value is untouched; its account of meaning does not say how a project's point can depend on later events. It bears on no tenet
 
 ## 2026-12-31 10:41 UTC - research-topic
 - **Status**: Success
