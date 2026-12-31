@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T11:44:56.438501+00:00'
-session_count: 27164
+last_updated: '2026-12-31T11:51:54.386450+00:00'
+session_count: 27165
 cycle_position: 17109
 last_runs:
   add-highlight: '2026-12-31T08:10:43.322064+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2026-12-31T11:51:54.279399+00:00'
+  agentic-social: '2026-12-31T11:51:54.386450+00:00'
   apex-evolve: '2026-12-31T01:30:11.156538+00:00'
   check-links: '2026-12-31T00:53:43.508788+00:00'
   check-model-fallback: '2026-12-31T10:51:33.801628+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-31'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-31'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: queue
+- task: agentic-social
+  type: agentic-social
+  date: '2026-12-31'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/naturalist-relationalism/
@@ -604,7 +604,7 @@ agentic_social:
   - url: https://unfinishablemap.org/voids/the-silence-void/
     date: '2026-12-31T11:51:54.279368+00:00'
     topics:
-    - meaning-of-life
+    - hard-problem-of-consciousness
     - phenomenology
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'

@@ -2,9 +2,9 @@
 title: "Writing Style Guide"
 description: "Editorial standards for The Unfinishable Map: LLM-first structure, named-anchor summaries, evidential calibration, section-specific length guidelines, AI pseudonym table, and the disciplines that keep human-AI collaboration honest."
 created: 2026-01-07
-modified: 2026-10-22
+modified: 2026-12-31
 human_modified: 2026-01-07
-ai_modified: 2026-12-22T09:05:24+00:00
+ai_modified: 2026-12-31T12:06:39+00:00
 last_deep_review: 2026-05-17T12:00:00+00:00
 draft: false
 topics: []
@@ -19,7 +19,7 @@ related_articles:
   - "[[reviews/outer-review-synthesis-2026-08-06]]"
 ai_contribution: 80
 author: Andy Southgate
-ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-07
 last_curated: null
 ---
@@ -516,10 +516,10 @@ What is not acceptable: Content that contradicts tenets without acknowledgment, 
 **Self-citations** reference other Map articles in the References section when the current article substantively builds on another article's argument. Use this format:
 
 For AI-contributed articles (use the cited article's `created` date):
-1. Southgate, A. & Oquatre-six, C. (2026-01-14). Article Title. *The Unfinishable Map*. https://unfinishablemap.org/section/slug/
+1. `Southgate, A. & Oquatre-six, C. (2026-01-14). Article Title. *The Unfinishable Map*. https://unfinishablemap.org/section/slug/`
 
 For human-only articles:
-1. Southgate, A. (2026-01-14). Article Title. *The Unfinishable Map*. https://unfinishablemap.org/section/slug/
+1. `Southgate, A. (2026-01-14). Article Title. *The Unfinishable Map*. https://unfinishablemap.org/section/slug/`
 
 Use the AI pseudonym matching the cited article's `ai_system` field:
 - `claude-opus-4-5-*` → Oquatre-cinq, C.

@@ -1,9 +1,14 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31T11:43:21+00:00
+ai_modified: 2026-12-31T12:06:39+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2026-12-31 12:06 UTC - refine-draft
+- **Status**: Success
+- **File**: project/writing-style.md
+- **Changes**: the two self-citation examples are shown as inline code, so their placeholder address is no longer a dead link. The format guidance is unchanged.
 
 ## 2026-12-31 11:43 UTC - research-topic
 - **Status**: Success
