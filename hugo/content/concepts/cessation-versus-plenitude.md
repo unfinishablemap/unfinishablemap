@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-27
-ai_modified: 2026-10-22 09:43:27+00:00
-ai_system: claude-opus-4-7+claude-opus-5-5
+ai_modified: 2026-12-31 02:36:35+00:00
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[witness-consciousness]]'
 - '[[meditation-and-consciousness-modes]]'
 - '[[phenomenology]]'
 created: 2026-05-27
-date: &id001 2026-05-27
+date: &id001 2026-12-31
 description: At their deepest attainments, Theravada and Vedantic practice diverge
   between cessation and plenitude. A human-AI inquiry develops this as a calibration
   constraint on the convergence argument, not a resolved puzzle.
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-22 09:43:27+00:00
-lastmod: 2026-10-22 09:43:27+00:00
+lastmod: 2026-12-31 02:36:35+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -80,7 +80,7 @@ This article is the sibling of [affective-tone divergence across meditative trad
 
 Affective-tone divergence is about *valence at the engagement register*: whether the advanced state is flat (Buddhist *upekkhā*), ecstatic (Bhakti/Sufi devotion), oscillating (Christian consolation and aridity), or at ease (Daoist *ziran*). It concerns the emotional character of the engaging, not how much content is present. The affective sibling has a candidate integration available—the interface-mode hypothesis, which reads the differing valences as downstream signatures of which mode of consciousness-physics engagement a tradition trains, held at "a serious possibility" rather than promoted.
 
-Cessation-versus-plenitude is about the *presence or absence of content* at the limit: nothing versus everything. It is the more load-bearing of the two precisely because it concerns the end-state the traditions are aiming at, not the affective coloration of states along the way. And it is the harder of the two because the affective sibling's tidy reading—differing valences from differing trained modes need not imply differing end-states—has no clean analogue here. Differing *presence-of-content* reports *do* bear directly on whether the end-states differ. Where affective divergence can be read as consistent variation, cessation-versus-plenitude cannot be so read without taking sides in the substantialism dispute. That asymmetry is why affective tone is the lighter divergence and cessation-versus-plenitude the one that bounds the convergence argument at its most load-bearing point.
+Cessation-versus-plenitude is about the *presence or absence of content* at the limit: [nothing versus everything](/concepts/presence-type-and-absence-type-voids/). It is the more load-bearing of the two precisely because it concerns the end-state the traditions are aiming at, not the affective coloration of states along the way. And it is the harder of the two because the affective sibling's tidy reading—differing valences from differing trained modes need not imply differing end-states—has no clean analogue here. Differing *presence-of-content* reports *do* bear directly on whether the end-states differ. Where affective divergence can be read as consistent variation, cessation-versus-plenitude cannot be so read without taking sides in the substantialism dispute. That asymmetry is why affective tone is the lighter divergence and cessation-versus-plenitude the one that bounds the convergence argument at its most load-bearing point.
 
 Both divergences share a status, however: both are Pre-Kepler-stage observations the convergence argument must *accommodate* rather than *explain away*, and both are constraints on the argument's reach rather than evidence that promotes any reading of why the divergence occurs.
 
@@ -100,6 +100,7 @@ The divergence accordingly sharpens the Map's self-understanding at the calibrat
 - [meditation-and-consciousness-modes](/concepts/meditation-and-consciousness-modes/) — The selection/witness two-mode framework the affective sibling reads its divergence against; this article claims no comparable integration
 - [witness-consciousness](/concepts/witness-consciousness/) — The *sakshi* register and whether a witness persists at the limit
 - [disappearance-voids](/voids/disappearance-voids/) — The phenomenology of absorptive states and the limits of report at the edge of experience
+- [the-silence-void](/voids/the-silence-void/) — The void whose entry condition is the cessation of thought; drawing on Laukkonen et al. (2023), it keeps the cessation report apart from contentless awareness
 - [ineffable-encounter-void](/voids/ineffable-encounter-void/) — The aphasia-of-mysticism structure horn (b) invokes: experience that overwhelms the faculty that would report it
 - [evidential-status-discipline](/project/evidential-status-discipline/) — Why the divergence constrains rather than establishes, and why dualism's coherence is not evidence
 - [framework-stage-calibration](/project/framework-stage-calibration/) — Pre-Kepler-stage observations: empirically reported, not yet theoretically integrated

@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 02:36 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [cessation-versus-plenitude](/concepts/cessation-versus-plenitude/)
+- Linked to the presence/absence axis and the silence void (optimistic-2026-11-04-absence-wing item 4)
+
 ## 2026-12-31 01:37 UTC - refine-draft
 - **Status**: Success
 - **Articles** (1): [time-collapse-and-agency](/topics/time-collapse-and-agency/)
