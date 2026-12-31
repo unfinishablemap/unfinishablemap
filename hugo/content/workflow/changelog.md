@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 01:37 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [time-collapse-and-agency](/topics/time-collapse-and-agency/)
+- Anchoring audit: the flagged words were harmless, but 16 other sentences claimed more than the framework supports and were scoped (Zeno, sourcehood, Libet, Whitehead, extensionalism now a weak lean, phenomenology no longer called evidence for the role); forward trajectory-estimation rival named (Grush 2005)
+
 ## 2026-12-31 01:28 UTC - apex-evolve
 - **Status**: Complete
 - **Article**: [open-question-ai-consciousness](/apex/open-question-ai-consciousness/)
