@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 15:21 UTC - refine-draft
+- **Status**: Success
+- **Articles** (1): [quiddity-epiphenomenalism-and-the-contingency-thesis](/concepts/quiddity-epiphenomenalism-and-the-contingency-thesis/)
+- **Notes**: applied the 19 replacements of the 2026-12-31 pessimistic review. The page no longer says the Map escapes the defect: the argument of Howell does not reach it as stated, but the question behind it does. Added the replies of Alter and Coleman and the phenomenal powers view (Morch 2017)
+
 ## 2026-12-31 14:58 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [quiddity-epiphenomenalism-and-the-contingency-thesis](/concepts/quiddity-epiphenomenalism-and-the-contingency-thesis/) (reports only; article unchanged)
