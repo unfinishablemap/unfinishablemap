@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 06:52 UTC - refine-draft
+- **Status**: Success
+- **Articles** (3): [consciousness-and-the-physics-of-information](/topics/consciousness-and-the-physics-of-information/), [prebiotic-collapse](/concepts/prebiotic-collapse/), [metaphysics-of-information-under-dualism](/concepts/metaphysics-of-information-under-dualism/)
+- Physics-of-information page: Chalmers 1995 credited, Wheeler no longer said to support the interface reading, trace dilemma withdrawn, Landauer and IIT claims scoped; consciousness authors selection and adds no detail (three pages). From reviews/pessimistic-2026-12-31-consciousness-and-the-physics-of-information.md
+
 ## 2026-12-31 06:22 UTC - refine-draft
 - **Status**: Success
 - **Articles** (5): [stapp-quantum-mind](/concepts/stapp-quantum-mind/), [pairing-problem](/concepts/pairing-problem/)

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-12-30 17:13:09+00:00
+ai_modified: 2026-12-31 06:52:10+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -22,14 +22,14 @@ concepts:
 - '[[combination-problem]]'
 - '[[mental-causation-and-downward-causation]]'
 created: 2026-01-16
-date: &id001 2026-12-30
+date: &id001 2026-12-31
 description: How quantum wave functions collapsed before conscious observers existed.
   Objective reduction provides baseline collapse; consciousness preempts outcomes.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 03:09:01+00:00
-lastmod: 2026-12-30 17:13:09+00:00
+lastmod: 2026-12-31 06:52:10+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -122,7 +122,7 @@ The Map separates two claims that often get conflated:
 
 But (2) does not entail that consciousness is *universally required* for collapse. Objective reduction—Penrose-style gravity-induced collapse, GRW spontaneous localization, or some yet-unknown mechanism—provides the baseline: collapse happens throughout the universe, before and beyond minds, through physical processes.
 
-What consciousness adds is *preemption*. Where collapse interfaces with neural processing—particularly where the [selection of neural patterns](/concepts/consciousness-selecting-neural-patterns/) matters for behavior—consciousness biases which outcomes become actual, an application of [adaptive computational depth](/concepts/adaptive-computational-depth/) to collapse: baseline resolution everywhere, deeper determination where minds engage. Consciousness initiates no collapse; via [attention](/concepts/attention-as-interface/) it preempts the outcome, selecting *within* an already-collapsing physics rather than sourcing the collapse.
+What consciousness adds is *preemption*. Where collapse interfaces with neural processing—particularly where the [selection of neural patterns](/concepts/consciousness-selecting-neural-patterns/) matters for behavior—consciousness biases which outcomes become actual, an application of [adaptive computational depth](/concepts/adaptive-computational-depth/) to collapse: physical selection everywhere, conscious selection where minds engage. Consciousness initiates no collapse; via [attention](/concepts/attention-as-interface/) it preempts the outcome, selecting *within* an already-collapsing physics rather than sourcing the collapse.
 
 ### The Completeness Tension
 

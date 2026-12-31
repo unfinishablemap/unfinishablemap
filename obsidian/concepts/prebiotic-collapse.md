@@ -2,9 +2,9 @@
 title: "Prebiotic Collapse: What Selected Outcomes Before Minds?"
 description: "How quantum wave functions collapsed before conscious observers existed. Objective reduction provides baseline collapse; consciousness preempts outcomes."
 created: 2026-01-16
-modified: 2026-12-30
+modified: 2026-12-31
 human_modified: null
-ai_modified: 2026-12-30T17:13:09+00:00
+ai_modified: 2026-12-31T06:52:10+00:00
 draft: false
 coalesced_from:
   - "/topics/collapse-before-minds/"
@@ -119,7 +119,7 @@ The Map separates two claims that often get conflated:
 
 But (2) does not entail that consciousness is *universally required* for collapse. Objective reduction—Penrose-style gravity-induced collapse, GRW spontaneous localization, or some yet-unknown mechanism—provides the baseline: collapse happens throughout the universe, before and beyond minds, through physical processes.
 
-What consciousness adds is *preemption*. Where collapse interfaces with neural processing—particularly where the [[concepts/consciousness-selecting-neural-patterns|selection of neural patterns]] matters for behavior—consciousness biases which outcomes become actual, an application of [[adaptive-computational-depth|adaptive computational depth]] to collapse: baseline resolution everywhere, deeper determination where minds engage. Consciousness initiates no collapse; via [[attention-as-interface|attention]] it preempts the outcome, selecting *within* an already-collapsing physics rather than sourcing the collapse.
+What consciousness adds is *preemption*. Where collapse interfaces with neural processing—particularly where the [[concepts/consciousness-selecting-neural-patterns|selection of neural patterns]] matters for behavior—consciousness biases which outcomes become actual, an application of [[adaptive-computational-depth|adaptive computational depth]] to collapse: physical selection everywhere, conscious selection where minds engage. Consciousness initiates no collapse; via [[attention-as-interface|attention]] it preempts the outcome, selecting *within* an already-collapsing physics rather than sourcing the collapse.
 
 ### The Completeness Tension
 

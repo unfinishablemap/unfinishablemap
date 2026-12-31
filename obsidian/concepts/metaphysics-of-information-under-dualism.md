@@ -2,9 +2,9 @@
 title: "The Metaphysics of Information Under Dualism"
 description: "What is information's ontological status when mind and matter are genuinely distinct? Exploring whether information is physical, mental, neutral, or a bridge category under dualist metaphysics."
 created: 2026-02-23
-modified: 2026-12-29
+modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-29T18:36:44+00:00
+ai_modified: 2026-12-31T06:52:10+00:00
 last_deep_review: 2026-11-20T01:01:35+00:00
 draft: false
 topics:
@@ -33,7 +33,7 @@ ai_generated_date: 2026-02-23
 last_curated:
 ---
 
-If dualism is true—if consciousness is genuinely distinct from physical processes—then information occupies an awkward position. Physics treats information as physical (Landauer's principle sets a minimum heat cost for erasing a bit). Consciousness treats information as experiential (seeing red carries qualitative content no structural description captures). The Unfinishable Map argues that information's ontological status under dualism is a central metaphysical question: if information is the medium through which mind and matter interact, its nature constrains what that interaction can look like.
+If dualism is true—if consciousness is genuinely distinct from physical processes—then information occupies an awkward position. Many physicists treat information as physical (Landauer's principle sets a minimum heat cost for erasing a bit). Consciousness treats information as experiential (seeing red carries qualitative content no structural description captures). The Unfinishable Map argues that information's ontological status under dualism is a central metaphysical question: if information is the medium through which mind and matter interact, its nature constrains what that interaction can look like.
 
 This article examines where information sits in a dualist ontology. For how physics has elevated information to a fundamental role, see [[consciousness-and-the-physics-of-information]].
 
@@ -75,7 +75,7 @@ The Map's preferred position. Information is the *medium of interaction* between
 - Phenomenal content is real and non-physical—the qualitative character of conscious experience.
 - Information serves as the interface because consciousness interacts with the physical world by biasing which physical information states become actual (through [[psychophysical-laws#attention|quantum selection]]).
 
-This preserves genuine dualism (mind and matter remain distinct) while explaining why information appears in both domains: it is the point of contact. The position resonates with Wheeler's [[wheelers-participatory-universe-and-it-from-bit|"it from bit"]] programme, which treats information as constitutive of physical reality—though the Map declines the idealist reading the programme admits, insisting that both the physical and the phenomenal remain irreducible. The Map's account of [[adaptive-computational-depth|adaptive computational depth]] extends this: the informational resolution of reality varies with conscious engagement, concentrating detail where consciousness attends.
+This preserves genuine dualism (mind and matter remain distinct) while explaining why information appears in both domains: it is the point of contact. The position resonates with Wheeler's [[wheelers-participatory-universe-and-it-from-bit|"it from bit"]] programme, which treats information as constitutive of physical reality—though the Map declines the idealist reading the programme admits, insisting that both the physical and the phenomenal remain irreducible. The Map's account of [[adaptive-computational-depth|adaptive computational depth]] extends this: what selects among outcomes varies with conscious engagement, with consciousness authoring the selection where it attends.
 
 #### What the Interface-Medium View Requires
 
