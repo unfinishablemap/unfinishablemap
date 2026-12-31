@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T03:37:01.139736+00:00'
-session_count: 27134
+last_updated: '2026-12-31T03:58:15.116735+00:00'
+session_count: 27135
 cycle_position: 17092
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
@@ -14,7 +14,7 @@ last_runs:
   check-model-fallback: '2026-12-31T02:21:32.642308+00:00'
   check-tenets: '2026-12-30T16:14:47.650846+00:00'
   coalesce: '2026-12-30T22:07:23.898513+00:00'
-  collect-chatgpt-review: '2026-12-30T04:02:53.394572+00:00'
+  collect-chatgpt-review: '2026-12-31T03:58:15.116735+00:00'
   collect-claude-review: '2026-12-29T04:29:24.612285+00:00'
   collect-gemini-review: '2026-12-30T04:48:13.028650+00:00'
   combine-outer-reviews: '2026-12-30T05:26:50.125486+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 901
-  reviews_completed: 8898
+  reviews_completed: 8899
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-30'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2026-12-30'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2026-12-31'
   outcome: success
   kind: queue
+- task: collect-chatgpt-review
+  type: collect-chatgpt-review
+  date: '2026-12-31'
+  outcome: success
+  kind: collect
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/positions/thought-and-understanding/
