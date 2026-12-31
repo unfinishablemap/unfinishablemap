@@ -4,9 +4,10 @@ description: "Self-stultification is the Map's main argument against epiphenomen
 created: 2026-02-23
 modified: 2026-12-31
 human_modified:
-ai_modified: 2026-12-31T09:28:20+00:00
+ai_modified: 2026-12-31T13:06:49+00:00
 last_deep_review: 2026-12-31T09:28:20+00:00
 draft: false
+anchoring_audit_exempt: true  # verified false-high 2026-12-31: the 3 strong-verb hits are a reported joke, an experimental result and a conditional; the page calls its argument a cost, not a refutation
 topics:
   - "[[hard-problem-of-consciousness]]"
   - "[[free-will]]"

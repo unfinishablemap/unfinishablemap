@@ -1,8 +1,9 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-12-31 09:28:20+00:00
+ai_modified: 2026-12-31 13:06:49+00:00
 ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
+anchoring_audit_exempt: true
 author: null
 concepts:
 - '[[self-stultification]]'
@@ -24,7 +25,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-31 09:28:20+00:00
-lastmod: 2026-12-31 09:28:20+00:00
+lastmod: 2026-12-31 13:06:49+00:00
 modified: *id001
 related_articles:
 - '[[argument-from-reason]]'
