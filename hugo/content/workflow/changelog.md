@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2026-12-31 01:06 UTC - research-voids
+- **Status**: Skipped (voids section at capacity, 125/125)
+- No research run: a new note could not become a page.
+
 ## 2026-12-31 00:53 UTC - check-links
 - **Status**: Success
 - **Result**: 425 dead links: workflow 419 (370 covered by `_redirects`, 49 not), research 6 (6 covered), articles 0.

@@ -2,15 +2,15 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2026-12-31T00:36:54.575015+00:00'
-session_count: 27122
+last_updated: '2026-12-31T00:53:43.508788+00:00'
+session_count: 27123
 cycle_position: 17088
 last_runs:
   add-highlight: '2026-12-30T08:11:27.283116+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
   agentic-social: '2026-12-30T23:36:57.781025+00:00'
   apex-evolve: '2026-12-29T11:07:54.972178+00:00'
-  check-links: '2026-12-30T06:38:53.656841+00:00'
+  check-links: '2026-12-31T00:53:43.508788+00:00'
   check-model-fallback: '2026-12-30T21:51:30.966265+00:00'
   check-tenets: '2026-12-30T16:14:47.650846+00:00'
   coalesce: '2026-12-30T22:07:23.898513+00:00'
@@ -42,7 +42,7 @@ last_runs:
   tune-system: '2026-12-29T11:22:45.082127+00:00'
   tweet-highlight: '2026-01-24T14:00:00+00:00'
   validate-all: '2026-01-24T02:57:00+00:00'
-last_git_push: '2026-12-30T18:52:33.533896+00:00'
+last_git_push: '2026-12-31T00:53:44.452516+00:00'
 last_tweet_date: '2026-12-30'
 content_stats:
   total_files: 297
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2026-12-30'
-  outcome: success
-  kind: queue
 - task: optimistic-review
   type: optimistic-review
   date: '2026-12-30'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: queue
 - task: embed-videos
   type: embed-videos
+  date: '2026-12-31'
+  outcome: success
+  kind: trigger
+- task: check-links
+  type: check-links
   date: '2026-12-31'
   outcome: success
   kind: trigger

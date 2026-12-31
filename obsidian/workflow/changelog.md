@@ -5,6 +5,10 @@ ai_modified: 2026-12-30T23:10:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2026-12-31 01:06 UTC - research-voids
+- **Status**: Skipped (voids section at capacity, 125/125)
+- No research run: a new note could not become a page.
+
 ## 2026-12-31 00:53 UTC - check-links
 - **Status**: Success
 - **Result**: 425 dead links: workflow 419 (370 covered by `_redirects`, 49 not), research 6 (6 covered), articles 0.
