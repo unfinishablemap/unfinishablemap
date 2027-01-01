@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T21:00:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 22:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: bi-aspectual-ontology (3,123 to 3,158)
+- **Changes**: The section on integrated information theory no longer says that theory leaves consciousness idle. It reports the authors own view that subjects cause their actions (arXiv:2206.02069, abstract read) and places the disagreement in whether consciousness is a further factor beyond the structure.
+
 ## 2027-01-01 21:58 UTC - deep-review
 - **Status**: Success
 - **File**: [[apex/time-consciousness-growing-block]]

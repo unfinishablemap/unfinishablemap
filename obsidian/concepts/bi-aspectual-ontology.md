@@ -2,9 +2,9 @@
 title: "Bi-Aspectual Ontology"
 description: "Reality has two irreducible aspects — structure (physics) and actuality, which consciousness supplies at neural interfaces. How the Map's dualism differs from every major dual-aspect tradition."
 created: 2026-03-15
-modified: 2026-03-15
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-11-05T19:40:37+00:00
+ai_modified: 2027-01-01T22:21:51+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -29,7 +29,7 @@ related_articles:
   - "[[russellian-monism-versus-bi-aspectual-dualism]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-15
 last_curated:
 last_deep_review: 2026-09-17T23:26:00+00:00
@@ -107,9 +107,9 @@ The aspect picture declines a second stuff but is silent on what makes a subject
 
 ## Distinguished from Integrated Information Theory
 
-[[integrated-information-theory|Integrated Information Theory (IIT)]] (Tononi 2008) shares the Map's insistence that consciousness is fundamental and irreducible. Both positions reject eliminativism and take the hard problem seriously. But IIT identifies consciousness *with* a physical property — integrated information (Φ) — rather than treating it as ontologically distinct from physical structure. On IIT, consciousness is what high-Φ systems *are* from the inside; there is no causal role for consciousness beyond what the physical structure already determines.
+[[integrated-information-theory|Integrated Information Theory (IIT)]] (Tononi 2008) shares the Map's insistence that consciousness is fundamental and irreducible. Both positions reject eliminativism and take the hard problem seriously. But IIT identifies consciousness *with* a physical property — integrated information (Φ) — rather than treating it as ontologically distinct from physical structure. On IIT, consciousness is what high-Φ systems *are* from the inside, so its causal power is that structure's own and nothing further.
 
-The Map requires more. The [[tenets#^bidirectional-interaction|Bidirectional Interaction tenet]] demands that consciousness causally influence physical outcomes — not merely accompany them. IIT's consciousness is structurally determined: given the physical configuration, Φ is fixed. There is no room for consciousness to select among physically permitted alternatives, because the alternatives are already settled by the integrated information structure. IIT is therefore physicalist about consciousness's *causal role* — consciousness accompanies but does not select — regardless of how IIT classifies its own ontology.
+That does not make it causally idle. IIT's authors hold that "only what exists can cause", that conscious subjects are what truly exist, and so that we, not our neurons, cause our willed actions (Tononi et al. 2022). The Map parts company over what does the causing. Its [[tenets#^bidirectional-interaction|Bidirectional Interaction tenet]] has consciousness influence physical outcomes as something distinct from the physical structure. On IIT, fixing the cause–effect structure fixes the experience, so consciousness cannot be a further factor selecting among the outcomes that structure leaves open. An IIT proponent would answer that no further factor is needed.
 
 ## Distinguished from QBism
 
@@ -176,3 +176,4 @@ Bi-aspectual ontology is the Map's foundational metaphysical picture, connecting
 13. Tononi, G. (2008). Consciousness as Integrated Information: A Provisional Manifesto. *Biological Bulletin*, 215(3), 216-242.
 14. Fuchs, C.A. (2017). Notwithstanding Bohr, the Reasons for QBism. *Mind and Matter*, 15(2), 245-300.
 15. Alter, T. & Pereboom, D. (2023). Russellian Monism. *Stanford Encyclopedia of Philosophy* (substantive revision 4 July 2023). https://plato.stanford.edu/entries/russellian-monism/
+16. Tononi, G., et al. (2022). Only what exists can cause: An intrinsic powers view of free will. arXiv:2206.02069.

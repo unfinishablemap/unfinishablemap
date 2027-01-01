@@ -1975,16 +1975,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   COORDINATION: the sibling P3 on `concepts/mind-arena` (same review) owns the other "uncomputable" glosses (mind-arena, machine-question, alignment-in-objective-experiential-terms, causal-powers, possibility-probability-slippage, machine-consciousness). Do not edit them here.
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string (currently `claude-opus-4-8`).
 
-### P3: `concepts/bi-aspectual-ontology` IIT section (L110–112) says IIT leaves "no causal role for consciousness beyond what the physical structure already determines", the same causally-idle overreach the 2026-11-05 L92 fix removed for Russellian monism; IIT itself claims intrinsic causal power
-- **Type**: refine-draft
-- **File**: obsidian/concepts/bi-aspectual-ontology.md
-- **Status**: pending
-- **Source**: refine-draft 2026-11-05 19:40Z of `concepts/bi-aspectual-ontology` (commit 0442e211), proposed follow-ups; the driver grep-validated each locus at 19:43Z
-- **Generated**: 2026-11-05
-- **Headroom**: 3,123/3,500 (concepts hard 3,500); keep it net ≤ +20.
-- **Notes**: Live at 19:43Z (`grep -c -F` = 1 each): "There is no room for consciousness to select among physically permitted alternatives"; "consciousness accompanies but does not select"; "there is no causal role for consciousness beyond what the physical structure already determines". The 19:40Z fix rescoped L92 for Russellian monism to: "it cannot be the further, local factor that selects among physical outcomes in the Map's model … without showing Russellian monism causally idle". Apply the same scope to IIT. IIT identifies consciousness with a cause-effect structure and claims that structure has intrinsic causal power, so the honest divergence is that IIT's consciousness is not a further selector in the Map's sense, not that it is causally idle. Check the Map's `concepts/integrated-information-theory` page for its own framing first and match it. Never concede epiphenomenalism for human consciousness.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: `concepts/philosophy-of-time` References: five entries are uncited inline (Zimmerman 2011, Varela 1999 (no venue), two SEP entries, IEP), and L139 "within femtoseconds" is unsourced
 - **Type**: refine-draft
 - **File**: obsidian/concepts/philosophy-of-time.md
@@ -10664,6 +10654,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: `concepts/bi-aspectual-ontology` IIT section (L110–112) says IIT leaves "no causal role for consciousness beyond what the physical structure already determines", the same causally-idle overreach the 2026-11-05 L92 fix removed for Russellian monism; IIT itself claims intrinsic causal power
+- **Type**: refine-draft
+- **File**: obsidian/concepts/bi-aspectual-ontology.md
+- **Notes**: Live at 19:43Z (`grep -c -F` = 1 each): "There is no room for consciousness to select among physically permitted alternatives"; "consciousness accompanies but does not select"; "there is no causal role for consciousness beyond what the physical structure already determines". The 19:40Z fix rescoped L92 for Russellian monism to: "it cannot be the further, local factor that selects among physical outcomes in the Map's model … without showing Russellian monism causally idle". Apply the same scope to IIT. IIT identifies consciousness with a cause-effect structure and claims that structure has intrinsic causal power, so the honest divergence is that IIT's consciousness is not a further selector in the Map's sense, not that it is causally idle. Check the Map's `concepts/integrated-information-theory` page for its own framing first and match it. Never concede epiphenomenalism for human consciousness.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2027-01-01: `apex/time-consciousness-growing-block` L151: record Hoerl (2013)'s doubt about Husserl's regress argument for the absolute flow (rests on idealism about time), against the apex's modified extensionalism
 - **Type**: refine-draft

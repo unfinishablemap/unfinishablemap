@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 22:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: bi-aspectual-ontology (3,123 to 3,158)
+- **Changes**: The section on integrated information theory no longer says that theory leaves consciousness idle. It reports the authors own view that subjects cause their actions (arXiv:2206.02069, abstract read) and places the disagreement in whether consciousness is a further factor beyond the structure.
+
 ## 2027-01-01 21:58 UTC - deep-review
 - **Status**: Success
 - **File**: [time-consciousness-growing-block](/apex/time-consciousness-growing-block/)
