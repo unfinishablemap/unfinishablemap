@@ -4,7 +4,7 @@ description: "Two complementary lenses for analysing AI consciousness: six logic
 created: 2026-03-19
 modified: 2027-01-01
 human_modified:
-ai_modified: 2027-01-01T01:21:47+00:00
+ai_modified: 2027-01-01T20:12:47+00:00
 last_deep_review: 2026-11-09T20:08:24+00:00
 draft: false
 topics:
@@ -193,7 +193,7 @@ The Tulving lens deepens the asymmetry. The same propositional content — "I vi
 - [[anti-correlation-probes-for-ai-consciousness]] — A behavioural detection design built to resist the gaming that defeats naive probes
 - [[deep-computational-markers-for-machine-consciousness]] — Interpretability-grade structural markers as a non-behavioural detection route
 - [[apex/what-it-might-be-like-to-be-an-ai]] — Synthesis of what the typology implies for AI experience
-- [[claude-constitution-consciousness-uncertainty]] — The typology applied: how Anthropic's Constitution slides between behavioural, access, and phenomenal markers of "wellbeing"
+- [[claude-constitution-consciousness-uncertainty]] — The typology applied: how Anthropic's Constitution leaves "wellbeing" unsorted among behavioural, access, and phenomenal markers
 
 ## References
 

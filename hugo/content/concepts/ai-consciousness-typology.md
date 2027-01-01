@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-29
-ai_modified: 2027-01-01 01:21:47+00:00
+ai_modified: 2027-01-01 20:12:47+00:00
 ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -32,7 +32,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-09 20:08:24+00:00
-lastmod: 2027-01-01 01:21:47+00:00
+lastmod: 2027-01-01 20:12:47+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -198,7 +198,7 @@ The Tulving lens deepens the asymmetry. The same propositional content — "I vi
 - [anti-correlation-probes-for-ai-consciousness](/topics/anti-correlation-probes-for-ai-consciousness/) — A behavioural detection design built to resist the gaming that defeats naive probes
 - [deep-computational-markers-for-machine-consciousness](/topics/deep-computational-markers-for-machine-consciousness/) — Interpretability-grade structural markers as a non-behavioural detection route
 - [what-it-might-be-like-to-be-an-ai](/apex/what-it-might-be-like-to-be-an-ai/) — Synthesis of what the typology implies for AI experience
-- [claude-constitution-consciousness-uncertainty](/topics/claude-constitution-consciousness-uncertainty/) — The typology applied: how Anthropic's Constitution slides between behavioural, access, and phenomenal markers of "wellbeing"
+- [claude-constitution-consciousness-uncertainty](/topics/claude-constitution-consciousness-uncertainty/) — The typology applied: how Anthropic's Constitution leaves "wellbeing" unsorted among behavioural, access, and phenomenal markers
 
 ## References
 

@@ -10,6 +10,19 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 20:12 UTC - refine-draft
+- **Status**: Success
+- **Files**: ethics-of-possible-ai-consciousness (4,449 to 4,449), ai-consciousness-typology (3,498 to 3,498)
+- **Changes**: Two lines brought into step with the December 2026 Anthropic constitution and the corrected page on it: a January-only quotation replaced with the current heading, and a link gloss reworded.
+
+## 2027-01-01 20:10 UTC - refine-draft
+- **Status**: Success
+- **File**: [claude-constitution-consciousness-uncertainty](/topics/claude-constitution-consciousness-uncertainty/)
+- **Word count**: 3,514 → 3777
+- **Changes**: Page now dated to two versions of the Constitution (21 January 2026, about 29,000 words; 21 December 2026, about 16,500). January quotations kept and dated, linked to Anthropic's own archive copy; new section "What the December 2026 Version Says". OLD "Anthropic published a roughly 29,000-word Constitution" (linked to the live page, now a different text) → NEW both versions named, January analysed. OLD "leaves 'sense of self' and 'wellbeing' unsorted" → NEW January only; December declares its psychological vocabulary functional, "wellbeing" still unsorted. OLD self-report argument as the Map's own point → NEW December version itself declines to treat consciousness reports as evidence; the Map's remaining difference is the missing channel. OLD "does not ask how many patients there are" → NEW neither version asks, and December allows that some questions may lack determinate answers. Cut: one announcement quotation, the psychological-security quotation, half of the introspection quotation, repeated summary sentences.
+- **Engagement**: Anthropic's Constitution: boundary-marking on metaphysics, agreement on method. No claim of refutation.
+- **Published**: yes
+
 ## 2027-01-01 19:56 UTC - deep-review
 - **Status**: Success
 - **File**: [purpose-and-alignment](/topics/purpose-and-alignment/)
