@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 14:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: conscious-vs-unconscious-processing (3,492 to 3,494)
+- **Changes**: Six blindsight statements now marked as the standard reading, with the Phillips dispute left open.
+
 ## 2027-01-01 13:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: ai-hardware-substrate-taxonomy (3,466 to 3,484), hoel-llm-consciousness-continual-learning (3,284 to 3,326), what-it-might-be-like-to-be-an-ai (4,996 to 4,996)

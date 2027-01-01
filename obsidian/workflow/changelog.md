@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 14:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: conscious-vs-unconscious-processing (3,492 to 3,494)
+- **Changes**: Six blindsight statements now marked as the standard reading, with the Phillips dispute left open.
+
 ## 2027-01-01 13:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: ai-hardware-substrate-taxonomy (3,466 to 3,484), hoel-llm-consciousness-continual-learning (3,284 to 3,326), what-it-might-be-like-to-be-an-ai (4,996 to 4,996)

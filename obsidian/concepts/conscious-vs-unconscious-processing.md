@@ -2,9 +2,9 @@
 title: "Conscious vs Unconscious Processing"
 description: "Consciousness enables specific functions unconscious processing cannot match: robust maintenance, novel combinations, and spontaneous intentional action."
 created: 2026-01-23
-modified: 2026-12-04
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-04T18:12:11+00:00
+ai_modified: 2027-01-01T14:21:53+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -35,7 +35,7 @@ related_articles:
   - "[[concepts/epiphenomenalism]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-23
 last_curated: null
 last_deep_review: 2026-07-25T18:48:49+00:00
@@ -45,7 +45,7 @@ coalesced_from:
 
 If conscious processing were merely along for the ride, then unconscious processes should achieve everything conscious ones can. Yet a 2025 reanalysis of 80 conditions from 16 fMRI studies found that only 10% supported the neuroimaging inference to unconscious processing. Conscious access appears to enable functions unconscious processing has not been shown to match: sustaining [[working-memory|working memory]] across time, combining operations in novel ways, and generating voluntary action. The very fact that you are reading and understanding these words—integrating meaning across sentences, holding context, deciding whether to continue—demonstrates consciousness at work.
 
-These findings are consistent with [[tenets#^bidirectional-interaction|Bidirectional Interaction]]: conscious access makes a causal difference to cognition and behavior; whether phenomenal experience does is [left open](#implications-for-dualism). [[dualist-perception|Perceptual dissociations]]—blindsight, inattentional blindness, subliminal processing—provide the clearest empirical cases of this conscious/unconscious divide.
+These findings are consistent with [[tenets#^bidirectional-interaction|Bidirectional Interaction]]: conscious access makes a causal difference to cognition and behavior; whether phenomenal experience does is [left open](#implications-for-dualism). [[dualist-perception|Perceptual dissociations]]—blindsight, inattentional blindness, subliminal processing—are standardly read as clear cases of unconscious processing.
 
 ## The Standard Picture (and Its Problems)
 
@@ -101,7 +101,7 @@ The spontaneous generation of goal-directed behavior—acting without external t
 The mechanism: voluntary action requires maintaining future goals while selecting appropriate motor programs. This temporal bridging between current state and desired outcome requires the sustained, flexible representations that only conscious access provides.
 
 Evidence:
-- [[blindsight]] patients can respond to visual stimuli but cannot spontaneously use blind-field information to guide self-initiated action
+- [[blindsight]] patients, as standardly read, respond to unseen stimuli but do not spontaneously use them to guide action
 - Subliminal primes can bias ongoing decisions but cannot initiate decisions de novo
 - Disorders of volition (akinetic mutism, abulia) correlate with disrupted conscious access, not motor function per se
 - You cannot subliminally instruct someone to write a paragraph or solve a novel problem
@@ -118,7 +118,7 @@ For the Map's argument here, the functional evidence for [[tenets#^bidirectional
 
 ## Blindsight: The Paradigm Case
 
-On the orthodox reading, [[blindsight]] provides the clearest evidence that consciousness adds functionality beyond unconscious processing; [[visual-consciousness]] traces its access-versus-phenomenal divide through colour qualia, binding, and posterior-cortex correlates. Phillips (2021) reads blindsight as qualitatively degraded conscious vision under a conservative report criterion; Michel & Lau (2021) dispute this. If he is right, the limitations below track signal quality, not consciousness, and the [masking evidence](#the-2025-fmri-reanalysis) carries the case.
+On the orthodox reading, [[blindsight]] provides the clearest evidence that consciousness adds functionality beyond unconscious processing; [[visual-consciousness]] traces its access-versus-phenomenal divide through colour qualia, binding, and posterior-cortex correlates. Phillips (2021) reads blindsight as qualitatively degraded conscious vision under a conservative report criterion; Michel & Lau (2021) dispute this. If Phillips is right, the limitations below track signal quality, not consciousness, and the [masking evidence](#the-2025-fmri-reanalysis) carries the case.
 
 Patients with V1 damage report being completely blind in portions of their visual field.
 
@@ -131,13 +131,13 @@ Patients with V1 damage report being completely blind in portions of their visua
 - Spontaneous use of visual information
 - Integration with explicit reasoning
 - Flexible response to blind-field stimuli
-- Subjective visual experience
+- Reported visual experience
 
-Patient DB could correctly point to targets in his blind field but never spontaneously used blind-field information—he required experimenter prompts. The information was available to motor systems but not to the self.
+Patient DB could correctly point to targets in his blind field but never spontaneously used blind-field information—he required experimenter prompts. As standardly read, the information reached motor systems but not the self.
 
 ### The Functionality Gap
 
-On the orthodox reading, blindsight shows that consciousness, far from passively observing processing that would occur anyway, enables qualitatively different engagement with information:
+On the orthodox reading, blindsight shows that consciousness, far from passively observing, enables qualitatively different engagement with information:
 
 - **With consciousness**: Information available for reasoning, planning, flexible combination with other knowledge, spontaneous action
 - **Without consciousness**: Information guides automatic responses through fixed pathways but cannot be deployed voluntarily
@@ -218,7 +218,7 @@ The functional necessity of consciousness would be undermined if:
 
 1. **Unconscious integration was demonstrated reliably.** If complex novel combinations could be performed subliminally, the "novel combinations" criterion would fall. Current evidence suggests this has not been achieved (Zher-Wen & Yu, 2023).
 
-2. **Blindsight achieved spontaneous action.** If blindsight patients could spontaneously use blind-field information without prompting, consciousness would be less functionally necessary. Current evidence: they cannot.
+2. **Blindsight achieved spontaneous action.** If patients could use blind-field information unprompted, consciousness would be less functionally necessary. Current evidence: they cannot. On Phillips's reading, blindsight is no test of unconscious capacity.
 
 3. **Working memory operated subliminally.** Partly met: unseen cues survive a 2-second delay, so "durable maintenance" [marks a difference of degree](#1-durable-information-maintenance).
 
@@ -260,7 +260,7 @@ The 2025 reanalysis reveals that decades of "simpler" interpretations (extensive
 - [[argument-from-reason]] — Why reasoning about consciousness requires consciousness to be causally efficacious
 - [[consciousness]] — The core concept and its varieties
 - [[neural-correlates-of-consciousness]] — Where consciousness correlates map in the brain
-- [[blindsight]] — The paradigm case of perception without consciousness
+- [[blindsight]] — Perception without consciousness, as standardly read
 - [[baseline-cognition]] — What cognition looks like without full consciousness
 - [[access-consciousness]] — Consciousness as availability for reasoning and report
 - [[phenomenal-consciousness]] — Consciousness as subjective experience
