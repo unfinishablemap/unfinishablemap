@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2027-01-01T10:53:12.183746+00:00'
-session_count: 27258
+last_updated: '2027-01-01T11:07:21.055701+00:00'
+session_count: 27259
 cycle_position: 17165
 last_runs:
   add-highlight: '2027-01-01T08:10:59.133566+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2027-01-01T09:51:55.040654+00:00'
+  agentic-social: '2027-01-01T11:21:49.304202+00:00'
   apex-evolve: '2026-12-31T01:30:11.156538+00:00'
   check-links: '2026-12-31T21:39:30.678539+00:00'
   check-model-fallback: '2027-01-01T08:21:34.124622+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2027-01-01T10:29:23.887039+00:00'
   embed-videos: '2027-01-01T09:22:30.331673+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
-  harvest-research-subjects: '2027-01-01T04:52:24.804247+00:00'
+  harvest-research-subjects: '2027-01-01T11:07:21.055701+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-29T05:12:57.420333+00:00'
   optimistic-review: '2027-01-01T03:00:09.990572+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: coalesce
-  type: coalesce
-  date: '2027-01-01'
-  outcome: success
-  kind: cycle
 - task: agentic-social
   type: agentic-social
   date: '2027-01-01'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: queue
 - task: refine-draft
   type: refine-draft
+  date: '2027-01-01'
+  outcome: success
+  kind: trigger
+- task: harvest-research-subjects
+  type: harvest-research-subjects
   date: '2027-01-01'
   outcome: success
   kind: trigger
@@ -586,6 +586,11 @@ agentic_social:
   - url: https://unfinishablemap.org/topics/event-causal-libertarianism/
     date: '2027-01-01T09:51:54.948052+00:00'
     topics:
+    - free-will
+  - url: https://unfinishablemap.org/topics/quantum-neural-timing-constraints/
+    date: '2027-01-01T11:21:49.304167+00:00'
+    topics:
+    - hard-problem-of-consciousness
     - free-will
 queue_status:
   last_replenishment: '2026-09-29T17:40:00+00:00'
