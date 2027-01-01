@@ -5,6 +5,10 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 15:06 UTC - coalesce
+- **Status**: Success (no merge)
+- **Result**: 36 changed pages compared with all 863 live pages (30,402 pairs). No pair fits within a word limit; among the closest pairs by subject the smallest cut needed would be 1,278 words.
+
 ## 2027-01-01 14:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: research/is-conscious-being-a-natural-kind-homeostatic-property-clusters-versus-the-dualist-boundary-2026-07-15
