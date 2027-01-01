@@ -4,7 +4,7 @@ description: "Head-to-head evaluation of Orch OR, Stapp's Zeno model, Fisher's n
 created: 2026-02-09
 modified: 2027-01-01
 human_modified:
-ai_modified: 2027-01-01T02:22:03+00:00
+ai_modified: 2027-01-01T23:06:57+00:00
 last_deep_review: 2026-07-19T03:28:47+00:00
 draft: false
 topics:
@@ -79,7 +79,7 @@ Penrose and Hameroff propose that tubulin proteins in microtubules sustain quant
 
 Henry Stapp proposes that consciousness operates through orthodox quantum mechanics. Multiple neural firing patterns coexist as alternatives; mental effort acts as repeated quantum observation, exploiting the Zeno effect to hold desired patterns stable. No new physics is required — it uses standard von Neumann quantum mechanics with the observer-system boundary placed within the brain.
 
-**Decoherence vulnerability: Low (Stapp); contested.** Stapp holds discrete observations, not sustained coherence, suffice; the model he describes probes every 10 ms (Stapp 2007, p. 127). Zeno confinement survives mixing, but only inside the short quadratic window before the environment resolves the alternatives; beyond it observation changes nothing (Georgiev 2015). Where brains sit is uncomputed. The 2024 cryptochrome Zeno effect modelling (Denton et al.) provides a biological precedent, though in [[radical-pair-magnetoreception|magnetoreception]] rather than neural decision-making.
+**Decoherence vulnerability: Low (Stapp); contested.** Stapp holds discrete observations, not sustained coherence, suffice; the model he describes probes every 10 ms (Stapp 2007, p. 127). Zeno confinement survives mixing, but only inside the short quadratic window before the environment resolves the alternatives; beyond it observation changes nothing (Georgiev 2015). [[sign-problem-for-conscious-observation|Where brains sit]] is uncomputed. The 2024 cryptochrome Zeno effect modelling (Denton et al.) provides a biological precedent, though in [[radical-pair-magnetoreception|magnetoreception]] rather than neural decision-making.
 
 **Phenomenological fit: Strong (accommodative).** The model accommodates what attention feels like: sustained effort, continuous re-engagement, fatigue. William James observed that "sustained voluntary attention is a repetition of successive efforts" — precisely the Zeno phenomenology. Willed attention requires conscious observation (high Zeno rate); automatic processes proceed without it. Schwartz's neuroplasticity findings — OCD patients reshaping circuits through directed effort — are consistent with this picture. However, Stapp began with James's phenomenology and identified a quantum mechanism that could be interpreted to match it — this is accommodation of known phenomena, not a novel prediction derived independently from the theory. Classical neuroscience accounts (prefrontal sustained firing, anterior cingulate conflict monitoring, executive resource depletion) explain the same phenomenological features without quantum supplementation.
 
@@ -169,7 +169,7 @@ This ordering nests inside a **four-layer dependency structure**, and conflating
 - **Layer 1 — Core metaphysical commitment.** [[tenets#^dualism|Dualism]] plus [[agent-causation|agent causation]]: consciousness is irreducible and a genuine selector. *Not negotiable; not a mechanism.*
 - **Layer 2 — Interface constraint.** [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]: the influence is the smallest possible, located where physics leaves outcomes undetermined. *A constraint on mechanisms, satisfied most cleanly by post-decoherence selection.*
 - **Layer 3 — Mechanism family.** The post-decoherence / Stapp-Zeno / CSL-IIT / Orch-OR proposals. *This is where the preference ordering lives — and where the Map declines to commit.*
-- **Layer 4 — Empirical sub-reading.** The specific signature each mechanism would produce (attention-rate-dependent Born deviation, Φ-dependent collapse statistics, microtubule coherence), catalogued in [[brain-internal-born-rule-testing]] and the [[falsification-roadmap-for-the-interface-model|falsification roadmap]]. *Where future evidence would move the Layer-3 ordering.*
+- **Layer 4 — Empirical sub-reading.** The specific signature each mechanism would produce (attention-rate-dependent persistence of attended states, Φ-dependent collapse statistics, microtubule coherence), catalogued in [[brain-internal-born-rule-testing]] and the [[falsification-roadmap-for-the-interface-model|falsification roadmap]]. *Where future evidence would move the Layer-3 ordering.*
 
 The tenet-level "no commitment" lives at Layer 3 and below; the preference lives there too, as an ordering *within* the uncommitted set. Layers 1 and 2 are not in play — they are the fixed frame the Layer-3 candidates compete inside. Reading the Map as endorsing "all mechanisms equally" mistakes a deliberate refusal-to-commit-on-truth for an absence-of-preference-on-fit; reading it as committed to post-decoherence selection mistakes a fit-preference for a truth-claim.
 

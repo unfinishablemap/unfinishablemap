@@ -2,9 +2,9 @@
 title: "Brain-Internal Born-Rule Testing — What Would Make the Corridor Empirically Superfluous"
 description: "The corridor reading of Tenet 2 predicts no unconditioned Born-statistical signature by construction. What would make it empirically superfluous: coordinated brain-internal observables, mechanism-specific signatures, and theoretical work on the definite-outcome problem."
 created: 2026-05-14
-modified: 2026-11-13
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-28T17:52:13+00:00
+ai_modified: 2027-01-01T23:06:57+00:00
 draft: false
 topics:
   - "[[born-rule-and-the-consciousness-interface]]"
@@ -117,7 +117,7 @@ The strict corridor reading by construction predicts no unconditioned Born-stati
 
 **Refutation of related mechanisms — rules out empirically committed corridor realisations.** A null on brain-internal coherence at consciously-relevant timescales would refute Orch-OR, the Penrose-Hameroff microtubule family, and Keppler's (2025) zero-point-field cortical-microcolumn coupling proposal. Kerskens-López Pérez-style entanglement-witness signals would have to be cleanly classically explained or fail to replicate at higher precision; the Wiest-surveyed microtubule coherence claims would have to be ruled out at the relevant mass-time scale (MAQRO-class precision in the appropriate regime). This criterion would refute the *mechanisms* articulated for instantiating a corridor selection; the strict corridor itself could in principle survive at sub-Tegmark-decoherence scales using a mechanism not yet articulated. The criterion rules out the empirically committed readings of the corridor, not the limit-case strict reading.
 
-**Consistency criterion — constrains probability-bias readings, leaves the strict corridor unmoved.** A clean negative on every viable selection signature in brain-coupled quantum systems — Nirvanic-style protocols scaled and replicated, finding no statistically detectable difference between conscious-attention and unconscious-attention conditions in the behaviour of brain-coupled qubits — would constrain the probability-bias reading at the brain-internal scale. The strict corridor by construction predicts the null and is therefore consistent with it; the criterion is one the corridor expects to pass. It forecloses probability-bias and leaves the strict corridor unrefuted (because the strict reading commits to *no* signature, the null is exactly what it expects).
+**Consistency criterion — constrains probability-bias readings, leaves the strict corridor unmoved.** A clean negative on every viable selection signature in brain-coupled quantum systems — Nirvanic-style protocols scaled and replicated, finding no statistically detectable difference between conscious-attention and unconscious-attention conditions in the behaviour of brain-coupled qubits — would constrain the probability-bias reading at the brain-internal scale. By construction the strict corridor predicts only that counts pooled over both conditions stay Born-exact. A difference between conditions inside the brain would test it ([[positions/quantum-interface#^mechanism-debt|P-Q3]]); qubits outside the brain fall beyond [[brain-interface-boundary|brain-locality]], so their null leaves it untouched.
 
 **Theoretical supersession — removes the selection space the corridor needs.** If decoherence is shown — not merely assumed — to be sufficient for definite outcomes, the selection space the corridor needs to occupy disappears. This is a theoretical falsifier rather than an experimental one. Schlosshauer's (2004, 2019) "problem of outcomes" remains open in the literature, and the corridor reading is presently coherent with this openness. A complete decoherence-only resolution would render the corridor explanatorily superfluous — not refuted, but Occam-shaved. The corridor would remain consistent with the data; only the motivation for postulating it would be removed.
 

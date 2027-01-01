@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T21:00:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 23:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: penrose-gravity-induced-collapse-empirical-prospects (3,941 to 3,985), comparing-quantum-consciousness-mechanisms (3,996 to 3,998), brain-internal-born-rule-testing (3,997 to 3,989)
+- **Changes**: Three collapse-testing pages now agree with P-Q2 that selection leaves pooled Born statistics unchanged, and say where a conditioned difference would test it. The Penrose page also records the 2026 exclusion of a generalised Karolyhazy model (abstract read, arXiv:2601.00651).
+
 ## 2027-01-01 22:56 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: collapse-testing wing (testing-consciousness-collapse, brain-internal-born-rule-testing, penrose-gravity-induced-collapse-empirical-prospects, comparing-quantum-consciousness-mechanisms, sorkin-delta-brain-internal-analogues)

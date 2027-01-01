@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-15
-ai_modified: 2026-12-23 10:54:05+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2027-01-01 23:06:57+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[spontaneous-collapse-theories]]'
@@ -10,14 +10,14 @@ concepts:
 - '[[prebiotic-collapse]]'
 - '[[quantum-consciousness]]'
 created: 2026-03-15
-date: &id001 2026-03-15
+date: &id001 2027-01-01
 description: Penrose argues spacetime instability causes quantum collapse—a gravity-grounded
   alternative to many-worlds, squeezed from both sides by current experiments.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-23 20:47:55+00:00
-lastmod: 2026-12-23 10:54:05+00:00
+lastmod: 2027-01-01 23:06:57+00:00
 modified: *id001
 related_articles:
 - '[[what-consciousness-tells-us-about-physics]]'
@@ -50,7 +50,7 @@ The Majorana Demonstrator, principally a white-CSL search, reinterpreted the sam
 
 The modified DP model, with R₀ demoted to a free parameter, survives only above the XENONnT bound. A regularisation length tuned to atomic dimensions to survive these searches costs the model its distinguishing claim: the *natural* macroscopic quantum-classical boundary, fixed by gravity alone with no adjustable scale, that the instability argument above advertises. Derakhshani, Diósi, Laubenstein, Piscicchia, and Curceanu (2022) sharpen the cost: clearing the spontaneous-radiation bounds pins R₀ at the atomic scale (~10⁻¹⁰ m), and at that separation their analysis finds the Orch OR reading of DP "highly implausible in all the cases analyzed." They note that further-modified collapse models could leave the door open, so this constrains the simplest DP–Orch OR pairing rather than excluding it categorically.
 
-A second cost comes from the *other* end of the range: how large can R₀ grow before collapse is too weak to do the job the model was built for? Figurato and colleagues (2024) searched for an upper bound "coming from the request that the collapse is effective enough to guarantee classicality at the macroscopic scale," and report that "not all macroscopic systems collapse effectively" within the surviving window; relaxing that requirement yields what they call a "reasonable (although to some degree arbitrary)" bound of R₀ ≲ 10⁶ Å. The free-parameter model is therefore squeezed from both sides—by spontaneous-radiation experiments from below, by its own explanatory purpose from above. This is a live constraint on the model's adequacy rather than a second falsification; the authors present it as a guide for future experiments. But the dialectical position has weakened.
+A second cost comes from the *other* end of the range: how large can R₀ grow before collapse is too weak to do the job the model was built for? Figurato and colleagues (2024) searched for an upper bound "coming from the request that the collapse is effective enough to guarantee classicality at the macroscopic scale," and report that "not all macroscopic systems collapse effectively" within the surviving window; relaxing that requirement yields what they call a "reasonable (although to some degree arbitrary)" bound of R₀ ≲ 10⁶ Å. The free-parameter model is therefore squeezed from both sides—by spontaneous-radiation experiments from below, by its own explanatory purpose from above. This is a live constraint on the model's adequacy rather than a second falsification; the authors present it as a guide for future experiments. Such a squeeze can close. For a generalised Károlyházy model of gravity-induced decoherence, a relative of DP, Gran Sasso data put the correlation length above 4.64 m where macroscopic localisation needs it below 1.98 m (Bortolotti et al. 2026).
 
 McQueen (2023) argues the DP falsification does not apply to Orch OR at all, since the experiments targeted generic gravitational collapse in bulk matter rather than the biologically orchestrated process Penrose and Hameroff propose. This is structurally a rescue of the kind Donadi flagged: the falsifying conditions are relocated to a regime current experiments cannot reach. Testing whether the distinction itself holds would require collapse experiments specifically targeting biological microtubule networks, a target the [falsification roadmap](/topics/falsification-roadmap-for-the-interface-model/) discusses.
 
@@ -92,7 +92,7 @@ Penrose himself is not a dualist: he seeks consciousness within physics, through
 
 ## From Collapse Mechanism to Consciousness Modulation
 
-A conceptual gap separates Penrose's proposal from the Map's use of it. Gravitational OR determines *when* collapse occurs—the timescale τ ≈ ℏ/E_Δ is fixed by physics—but not *which outcome* it selects; that remains statistically constrained by the Born rule, confirmed to high precision. The Map's proposal that consciousness biases outcome selection therefore commits to a deviation from Born statistics subtle enough per-trial to evade existing constraints yet cumulative enough to do real cognitive work—an empirical commitment, not a free parameter (see [Born rule and the consciousness interface](/topics/born-rule-and-the-consciousness-interface/) for what such a bias would and would not produce).
+A conceptual gap separates Penrose's proposal from the Map's use of it. Gravitational OR determines *when* collapse occurs—the timescale τ ≈ ℏ/E_Δ is fixed by physics—but not *which outcome* it selects; that remains statistically constrained by the Born rule, [confirmed to high precision](/concepts/sorkin-higher-order-interference/). On the Map's default reading, consciousness selects the outcome and pooled frequencies stay Born-exact ([P-Q2](/positions/quantum-interface/#p-q2)), so that record neither threatens the Map's proposal nor supports it. A deviation in pooled counts belongs only to the fallback reading (see [Born rule and the consciousness interface](/topics/born-rule-and-the-consciousness-interface/)).
 
 The framework accordingly treats gravitational OR as providing the *occasion* for collapse while consciousness, in neural systems, influences the *selection* among Born-permitted outcomes—the same division of labour by which [GRW and CSL](/concepts/spontaneous-collapse-theories/) provide baseline collapse that consciousness modulates rather than creates. On the Map's ordering that selection preempts the outcome after collapse, not its rate or timing ([post-decoherence-selection](/concepts/post-decoherence-selection/)); attentional holding ([Stapp's Zeno model](/concepts/stapp-quantum-mind/)) and parameter modulation in high-Φ systems (the [CSL-IIT hybrid](/topics/comparing-quantum-consciousness-mechanisms/)) are demoted fallbacks ([P-Q4](/positions/quantum-interface/#p-q4), [P-Q2](/positions/quantum-interface/#p-q2)); [forward-in-time-conscious-selection](/topics/forward-in-time-conscious-selection/) compares them.
 
@@ -160,3 +160,4 @@ The falsification of Penrose's own version is instructive for the Map's [fifth t
 25. Bild, M. et al. (2023). "Schrödinger cat states of a 16-microgram mechanical oscillator." *Science*, 380, 274-278.
 26. Danielson, D.L., Satishchandran, G., & Wald, R.M. (2022). "Black holes decohere quantum superpositions." *International Journal of Modern Physics D*, 31(14), 2241003. https://doi.org/10.1142/S0218271822410036 — and (2023), "Killing horizons decohere quantum superpositions," *Physical Review D*, 108, 025007. https://doi.org/10.1103/PhysRevD.108.025007 — and (2025), "Local description of decoherence of quantum superpositions by black holes and other bodies," *Physical Review D*, 111, 025014. https://doi.org/10.1103/PhysRevD.111.025014 Challenged by Fahn, M.J. & Pesci, A. (2025), "Effects of quantum geometry on the decoherence induced by black holes," *Physical Review D*, 112, L121502. https://doi.org/10.1103/279x-zgl1
 27. Di Bartolomeo, G. et al. (2023). "Linear-friction many-body equation for dissipative spontaneous wave-function collapse." *Physical Review A*, 108, 012202. https://doi.org/10.1103/PhysRevA.108.012202 — and Di Bartolomeo, G. & Carlesso, M. (2024), "Experimental bounds on linear-friction dissipative collapse models from levitated optomechanics," *New Journal of Physics*, 26, 043006. https://doi.org/10.1088/1367-2630/ad3842
+28. Bortolotti, N. et al. (2026). "Experimental exclusion of a generalized Károlyházy gravity-induced decoherence model." *New Journal of Physics*, 28, 064511. https://doi.org/10.1088/1367-2630/ae774c

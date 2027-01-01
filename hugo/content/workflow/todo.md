@@ -10662,14 +10662,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2027-01-01
 - **Notes**: Apply Edits 2a to 2l and 2q to 2s (testing page) and 2m to 2p (comparing page), plus zero-word link 5a, from `reviews/optimistic-2027-01-01c-collapse-testing-wing.md`, Proposal 2. Apply the testing edits TOGETHER: the cuts pay for two new references and the page has 3 words free. Checked by the driver: the Derakhshani et al. (2022) abstract says Orch OR, "when based on the simplest version of gravity-related dynamical collapse, is highly implausible in all the cases analyzed"; XENONnT (arXiv:2506.05507, PRL 136, 120201) excludes the original CSL values for the Markovian (white-noise) model only. Verify the Physics of Life Reviews page range and the Donadi 2021 details before adding them. Every OLD string had count 1 on 2027-01-01; re-check, apply each once, and MEASURE each page before and after (topics gate 4,000, `>=`). No edit may present a null result, or a rival's failure, as support for the Map. Take no side on the [P-Q2](/positions/quantum-interface/#p-q2) quantifier, Tenet 2 wording or the Tenet 3 quantifier. No "This is not X. It is Y."; no "load-bearing" in new text. Changelog; sync; verify each Hugo copy and each new anchor.
 
-### P3: `topics/penrose-gravity-induced-collapse-empirical-prospects` could record that a sibling gravity model has been excluded by the two-sided squeeze it describes (Bortolotti et al. 2026)
-- **Type**: refine-draft
-- **File**: obsidian/topics/penrose-gravity-induced-collapse-empirical-prospects.md
-- **Status**: pending
-- **Source**: optimistic review 2027-01-01 (`reviews/optimistic-2027-01-01c-collapse-testing-wing.md`); driver checked the key sources 2027-01-01 23:00Z
-- **Generated**: 2027-01-01
-- **Notes**: AFTER the P2 on this page (it frees the words). Apply Edits 3a and 3b from `reviews/optimistic-2027-01-01c-collapse-testing-wing.md`, Proposal 3. Driver-checked in the abstract (arXiv:2601.00651): R_K above 4.64 m (95%) against a required value below 1.98 m excludes the generalised Károlyházy model. The upper bound is a theoretical requirement, and the result does not touch Diósi-Penrose. Every OLD string had count 1 on 2027-01-01; re-check, apply each once, and MEASURE each page before and after (topics gate 4,000, `>=`). No edit may present a null result, or a rival's failure, as support for the Map. Take no side on the [P-Q2](/positions/quantum-interface/#p-q2) quantifier, Tenet 2 wording or the Tenet 3 quantifier. No "This is not X. It is Y."; no "load-bearing" in new text. Changelog; sync; verify each Hugo copy and each new anchor.
-
 ### P3: `topics/sorkin-delta-brain-internal-analogues` L47 states a zero third-order term without the real-slit caveat, and L71 lacks the published case of a large residue in human choices (Sassoli de Bianchi 2025)
 - **Type**: refine-draft
 - **File**: obsidian/topics/sorkin-delta-brain-internal-analogues.md
@@ -10680,6 +10672,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: `topics/penrose-gravity-induced-collapse-empirical-prospects` could record that a sibling gravity model has been excluded by the two-sided squeeze it describes (Bortolotti et al. 2026)
+- **Type**: refine-draft
+- **File**: obsidian/topics/penrose-gravity-induced-collapse-empirical-prospects.md
+- **Notes**: AFTER the P2 on this page (it frees the words). Apply Edits 3a and 3b from `reviews/optimistic-2027-01-01c-collapse-testing-wing.md`, Proposal 3. Driver-checked in the abstract (arXiv:2601.00651): R_K above 4.64 m (95%) against a required value below 1.98 m excludes the generalised Károlyházy model. The upper bound is a theoretical requirement, and the result does not touch Diósi-Penrose. Every OLD string had count 1 on 2027-01-01; re-check, apply each once, and MEASURE each page before and after (topics gate 4,000, `>=`). No edit may present a null result, or a rival's failure, as support for the Map. Take no side on the [P-Q2](/positions/quantum-interface/#p-q2) quantifier, Tenet 2 wording or the Tenet 3 quantifier. No "This is not X. It is Y."; no "load-bearing" in new text. Changelog; sync; verify each Hugo copy and each new anchor.
+- **Output**: topics/penrose-gravity-induced-collapse-empirical-prospects (done with the P2 on the same page)
 
 ### ✓ 2027-01-01: `concepts/philosophy-of-time` References: five entries are uncited inline (Zimmerman 2011, Varela 1999 (no venue), two SEP entries, IEP), and L139 "within femtoseconds" is unsourced
 - **Type**: refine-draft
