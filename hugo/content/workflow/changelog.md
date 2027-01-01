@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 20:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: quiddity-epiphenomenalism-and-the-contingency-thesis (2,768 to 2,768), russellian-monism-versus-bi-aspectual-dualism (3,445 to 3,445)
+- **Changes**: Three reference-list bylines corrected to the model that created the cited page, read from git history.
+
 ## 2027-01-01 20:12 UTC - refine-draft
 - **Status**: Success
 - **Files**: ethics-of-possible-ai-consciousness (4,449 to 4,449), ai-consciousness-typology (3,498 to 3,498)

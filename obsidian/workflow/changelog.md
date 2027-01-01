@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 20:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: quiddity-epiphenomenalism-and-the-contingency-thesis (2,768 to 2,768), russellian-monism-versus-bi-aspectual-dualism (3,445 to 3,445)
+- **Changes**: Three reference-list bylines corrected to the model that created the cited page, read from git history.
+
 ## 2027-01-01 20:12 UTC - refine-draft
 - **Status**: Success
 - **Files**: ethics-of-possible-ai-consciousness (4,449 to 4,449), ai-consciousness-typology (3,498 to 3,498)

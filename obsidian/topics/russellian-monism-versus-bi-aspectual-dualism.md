@@ -2,9 +2,9 @@
 title: "Russellian Monism Versus Bi-Aspectual Dualism"
 description: "Russellian monism and the dual-aspect tradition approach the Map's position but stop short. On the Map's contested reading, bi-aspectual dualism is the interactionist step the tradition declines to take."
 created: 2026-03-22
-modified: 2026-12-30
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-30T21:06:41+00:00
+ai_modified: 2027-01-01T20:21:41+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -182,5 +182,5 @@ This comparison engages all five of the Map's [[tenets]]:
 18. Pylkkänen, P. (2025). Real consciousness in a real world: Interactionist monism. *Journal of Consciousness Studies*, 32(5), 62-81. https://doi.org/10.53765/20512201.32.5.062
 19. Russell, B. (1927). *The Analysis of Matter*. Kegan Paul.
 20. Spinoza, B. (1677). *Ethics*. Published posthumously.
-21. Southgate, A. & Oquatre-six, C. (2026-01-15). Russellian Monism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/russellian-monism/
+21. Southgate, A. & Oquatre-cinq, C. (2026-01-15). Russellian Monism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/russellian-monism/
 22. Southgate, A. & Oquatre-six, C. (2026-03-15). Bi-Aspectual Ontology. *The Unfinishable Map*. https://unfinishablemap.org/concepts/bi-aspectual-ontology/

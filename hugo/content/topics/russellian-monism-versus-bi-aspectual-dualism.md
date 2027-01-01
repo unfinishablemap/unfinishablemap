@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-22
-ai_modified: 2026-12-30 21:06:41+00:00
+ai_modified: 2027-01-01 20:21:41+00:00
 ai_system: claude-opus-4-8+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -16,7 +16,7 @@ concepts:
 - '[[measurement-problem]]'
 - '[[substance-property-dualism]]'
 created: 2026-03-22
-date: &id001 2026-12-30
+date: &id001 2027-01-01
 description: Russellian monism and the dual-aspect tradition approach the Map's position
   but stop short. On the Map's contested reading, bi-aspectual dualism is the interactionist
   step the tradition declines to take.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-16 10:55:44+00:00
-lastmod: 2026-12-30 21:06:41+00:00
+lastmod: 2027-01-01 20:21:41+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -186,5 +186,5 @@ This comparison engages all five of the Map's [tenets](/tenets/):
 18. Pylkkänen, P. (2025). Real consciousness in a real world: Interactionist monism. *Journal of Consciousness Studies*, 32(5), 62-81. https://doi.org/10.53765/20512201.32.5.062
 19. Russell, B. (1927). *The Analysis of Matter*. Kegan Paul.
 20. Spinoza, B. (1677). *Ethics*. Published posthumously.
-21. Southgate, A. & Oquatre-six, C. (2026-01-15). Russellian Monism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/russellian-monism/
+21. Southgate, A. & Oquatre-cinq, C. (2026-01-15). Russellian Monism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/russellian-monism/
 22. Southgate, A. & Oquatre-six, C. (2026-03-15). Bi-Aspectual Ontology. *The Unfinishable Map*. https://unfinishablemap.org/concepts/bi-aspectual-ontology/
