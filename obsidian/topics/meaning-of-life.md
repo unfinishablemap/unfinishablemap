@@ -1,10 +1,10 @@
 ---
 title: "The Meaning of Life"
-description: "What makes life meaningful? The Map suggests meaning is grounded in the intrinsic significance of conscious experience itself—neither God nor mere preference."
+description: "What makes life meaningful? The Map grounds meaning in the intrinsic value of conscious experience, and says where that answer is assumed, costly or unfinished."
 created: 2026-01-08
-modified: 2026-12-31
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-31T08:36:46+00:00
+ai_modified: 2027-01-01T16:13:26+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -35,7 +35,7 @@ author: null
 ai_system: claude-opus-4-6+claude-opus-5-6
 ai_generated_date: 2026-01-08
 last_curated: null
-last_deep_review: 2026-07-09T12:42:50+00:00
+last_deep_review: 2027-01-01T16:11:18+00:00
 embedded_videos:
   - id: p1W88KY7okM
     url: https://www.youtube-nocookie.com/embed/p1W88KY7okM
@@ -43,7 +43,7 @@ embedded_videos:
     source: notebooklm/0082-01-meaning-of-life
 ---
 
-What makes a life meaningful? Answers range from divine purpose to self-created projects to the claim that meaning is impossible. The Unfinishable Map's framework—built on the conviction that consciousness is fundamental and causally efficacious—suggests a distinctive answer: meaning is grounded neither in God nor in subjective preference alone, but in the intrinsic significance of conscious experience.
+What makes a life meaningful? Answers range from divine purpose to self-created projects to the claim that meaning is impossible. The Unfinishable Map holds that consciousness is fundamental and makes a difference to the world. It suggests a distinctive answer: meaning is grounded neither in God nor in preference alone, but in the intrinsic value of conscious experience. That value is a premise here, and it does not by itself settle which lives mean more than others.
 
 <details class="yt-embed" data-video-id="p1W88KY7okM">
 <summary>Video introduction</summary>
@@ -57,68 +57,67 @@ Theories of meaning cluster into four camps.
 
 ### Supernaturalism
 
-Meaning requires something beyond the physical—a God who assigns purpose, an eternal soul, or both. William Lane Craig argues God alone can ground objective values; Richard Swinburne connects meaning to immortality. If God has purposes for us, meaning is objective and secure. But does meaning require infinity, when a finite good seems still good—and does divine command confer meaning or merely announce it?
+Meaning requires something beyond the physical: a God who assigns purpose, an eternal soul, or both. William Lane Craig (2008) argues that without God and immortality life has no ultimate meaning, value or purpose. Richard Swinburne (2016) makes a more moderate claim, that God gives our lives a *cosmic* significance instead of a very limited one. But why should meaning require infinity, when a finite good still seems good? And does divine command confer value or merely announce it?
 
 ### Objective Naturalism
 
-Meaning exists in the natural world, grounded in mind-independent values. On Susan Wolf's formulation, meaning arises "when subjective attraction meets objective attractiveness"—you must engage something actually worth engaging, so passionately counting grass blades isn't meaningful. Thaddeus Metz locates meaning in using one's rational nature to engage the fundamental conditions of human existence (confronted below). These preserve objectivity without God, but where do the mind-independent values come from? Wolf admits her view "presupposes objective values" without explaining their source—a gap the Map fills with consciousness.
-
+Meaning exists in the natural world, grounded in values that do not depend on what anyone wants. In Susan Wolf's (2010) formulation, meaning arises "when subjective attraction meets objective attractiveness": devotion to a big ball of string is not enough. Thaddeus Metz (2013) locates meaning in the exceptional exercise of our rational nature. These views keep objectivity without God, but where do the values come from? Wolf relies on objective value without offering a theory of it. The Map offers an identity: some felt qualities *are* good or bad. That says what value is; why it should be so is left as basic.
 
 ### Subjective Naturalism
 
-Meaning derives from our attitudes—what we care about or find fulfilling. Harry Frankfurt emphasizes caring; Richard Taylor, desire-satisfaction. There is no external standard.
+Meaning derives from our attitudes. Harry Frankfurt (1988) emphasizes caring; Richard Taylor (1970), desire. There is no external standard.
 
-Sophisticated subjectivists do not rest on bare desire; the strongest version must be met first. They add a structural constraint: meaning attaches to *categorical* desires (ends one would not trade away, in Williams's sense), to desires surviving *reflective endorsement*, or to pro-attitudes standing in a *fitting* relation to their objects. These screen off trivial cases—an idle hair-counting urge dissolves under reflection, failing the categorical and reflective tests with no appeal to mind-independent value.
+Sophisticated subjectivists do not rest on bare desire. They tie meaning to *categorical* desires (those not conditional on staying alive, in Bernard Williams's (1973) sense, which give a reason to go on living), to desires surviving *reflective endorsement*, or to attitudes that *fit* their objects. An idle urge to count hairs gives no one a reason to live and dissolves under reflection, with no appeal to objective value.
 
-The Map's disagreement is not that subjectivism licenses absurd projects but that even an idealised, reflectively-stable pro-attitude leaves a question it cannot answer from inside—*what is it about the object that the fitting attitude is fitting to?* The structure secures consistency, not contact with anything that matters. Meaning requires that what we care about actually matters—and the Map locates that "actually matters" in the intrinsic character of the conscious engagement, not the agent's stance toward it.
+The Map's disagreement is that even an idealised, stable attitude leaves a question open: what is it about the object that makes the attitude fitting? Consistency is not yet contact with anything that matters. The Map locates what matters in the character of experience, one's own or anyone else's, rather than in the agent's stance.
 
 ### Nihilism
 
-No life achieves genuine meaning—because objective values don't exist (error theory), cosmic scale renders lives negligible (axiological), or without free will we can't author meaning (ontological). A "sunny" variant softens this: the absence of cosmic purpose leaves life neutral rather than bad. The cosmic strand the Map engages most directly, under [[#against-cosmic-insignificance|Against Cosmic Insignificance]] below.
+No life achieves genuine meaning, because objective values don't exist ([[nihilism-and-existentialism|error theory]]), because cosmic scale renders lives negligible, or because without free will we can't author meaning. A "sunny" variant says the absence of cosmic purpose leaves life neutral rather than bad. Replies come [[#responding-to-nihilism|below]].
 
 ## The Map's Position
 
-The position the Map defends here is Sharon Hewitt Rawlette's metaethics extended to meaning. In *The Feeling of Value* (2016) Rawlette argues, via analytic descriptivism, that phenomenal pleasantness *constitutes* intrinsic goodness rather than merely correlating with it—when we feel pleasure, we feel goodness itself. The Map takes that identity of phenomenal character with value as its foundation, parting company in two ways Rawlette need not endorse: she is a hedonistic monist, where the Map extends the identity to a phenomenal-value *pluralism* (developed in [[topics/phenomenal-value-realism]]); and the identity does not itself require interactionist dualism, which the Map adds. Her identity claim is also lightly engaged in mainstream metaethics—taken up largely in the hedonistic-utilitarian literature—so it is a live, contested position the Map builds on, not settled territory.
+The Map extends Sharon Hewitt Rawlette's metaethics to meaning. In *The Feeling of Value* (2016) Rawlette defends a version of analytic descriptivism: our concept of intrinsic goodness gets its content from experiences such as pleasure, which are instances of value and not signs of it. "When we feel pleasure, we are feeling intrinsic goodness itself," as Rawlette's summary of the book puts it. The Map takes this identity as its foundation and adds two things Rawlette need not endorse. Rawlette is a hedonist, where the Map holds that several kinds of felt quality carry value ([[topics/phenomenal-value-realism]]); and the Map joins the view to interactionist dualism, which the identity does not require. The identity is a contested position, not settled territory.
 
-Read as objective grounding, the view is a phenomenal-value *implementation* of objective naturalism rather than a fifth taxonomic category beyond Metz's four-way split, distinguished from Wolf's fitting-fulfilment and Metz's fundamentality theory at the level of the value-*bearer*: value is the qualitative character of conscious experience rather than mind-independent attractiveness-facts or rational-nature engagement. The distinctive contribution is dualism's *ontology*, not a new taxonomic slot—though one honest sense leaves the view outside Metz's map, requiring his argument be confronted directly.
-
-Metz, the debate's representative objective naturalist, excludes experientialist accounts by stipulation: meaning, he insists, is not happiness—a life on [[the-experience-requirement-on-well-being#experience-machine|Nozick's experience machine]] would be pleasant yet "surely" no candidate for meaningfulness, ruling out felt quality at the definitional stage. The Map's answer is that the experience-machine intuition bites against *hedonism* and only hedonism. What it isolates is that mere pleasantness, severed from engagement, understanding, and connection, leaves us cold—precisely the diagnosis a phenomenal-value *pluralist* shares. The machine fails because it counterfeits the relational and cognitive phenomenal modes (the felt quality of grasping a proof, of being known, of a life's narrative cohering) that hedonism cannot register but the Map's pluralism makes central. So Metz's intuition discriminates *among* experiences rather than excluding experientialist meaning, rejecting exactly those the Map's value-theory also ranks lowest, on an intuition that is itself contested. Where this stops short of refutation the residue is terminological: if "meaning" is fixed by stipulation to whatever the machine lacks, the Map may be grounding *lived significance* rather than Metz's "meaning"—a boundary marked, not argued away.
+The view sits closest to objective naturalism, since value does not depend on anyone's preferences. It differs from Wolf and Metz over what *bears* value: the felt quality of experience, rather than worthwhile objects or the use of reason.
 
 ### Conscious Experience Has Intrinsic Value
 
-The [[tenets#^dualism|Dualism]] tenet holds consciousness fundamental, and if fundamental it needs no external grounding—meaning is objective without the supernaturalist's God, grounded in the intrinsic nature of experience, neither invented by subjects nor floating free as abstract value (the [[consciousness-value-connection]] makes the case: value requires mattering, mattering requires experience). Such experiences have a qualitative character—[[qualia]]—that seems intrinsically significant; a sunset needs no divine plan to be valuable, and that value across every conscious moment yields a universe shot through with significance (Whitehead's "actual occasions"—each a [[haecceity|unique achievement of value]]—offer a congenial model). The nihilist denies exactly this identity, so the Map carries it openly as a premise rather than establishing it against the nihilist's own commitments.
+The value claim rests on the identity, not on [[tenets#^dualism|Dualism]]. That something is fundamental does not make it good, and a physicalist can hold that experience is valuable. What supports the identity is reflection on cases: agony seems bad because of how it feels, and a sunset needs no divine plan for the seeing of it to be worth having. The [[consciousness-value-connection]] adds an argument that value requires someone for whom things go well or badly. Dualism adds that [[qualia]] are irreducible, so value of this kind would be part of what fundamentally exists. The nihilist denies the identity, and the Map holds it as a premise.
+
+### Value Is Not Yet Meaning
+
+A long, pleasant drift can be good to live through and mean little. A hard life spent caring for others can mean a great deal. So "experience has intrinsic value" does not entail "this life is meaningful". The Map's claim is that without felt value nothing could matter, and that a life's meaning is [[topics/phenomenal-value-realism#Beyond Hedonism|built from]] felt significance together with agency, understanding, connection and a story that coheres. It has no finished account of how these combine. It explains where worth comes from better than it explains why one life means more than another.
+
+[[the-experience-requirement-on-well-being#experience-machine|Nozick's experience machine]] (1974) makes the gap vivid. Metz (2021) observes that a life in it "would surely be a happy one, but very few take it to be a prima facie candidate for meaningfulness". Counting more than pleasure does not remove the problem. A perfect machine would also supply the felt quality of grasping a proof or of being known, so a view that puts all value in experience must score the life inside as no worse, for the person living it, than its real twin.
+
+What the machine lacks is *someone else's* experience. No friend is there, glad of you, and no one is helped by what you do. The world therefore holds less value, and the Map takes the intuition to track that loss. The cost should be stated plainly. Anyone who judges that the *life* is less meaningful, and not only that the world is poorer, is asking for something felt quality alone does not supply: real contact with other people and with the truth. If that judgement is right, experience is necessary for meaning but not sufficient. The Map's premise about value would survive; its account of meaning would need a further part.
 
 ### Choices Matter Because Consciousness Matters
 
-The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet holds that consciousness causally influences the physical world—our choices shape what happens, rather than passively observing a predetermined show (connecting to [[topics/free-will]] and [[agent-causation]]). The Map's quantum framework proposes that consciousness biases quantum outcomes at moments of genuine indeterminacy without violating physical law—a contested interpretive proposal facing the open [[decoherence]] question in warm neural tissue, a candidate mechanism rather than a fact the argument leans on.
+The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet holds that consciousness influences the physical world, so our choices shape what happens (see [[topics/free-will]]). The Map's quantum framework proposes that consciousness biases outcomes at moments of genuine indeterminacy, and aims to do so within physical law. It is a contested proposal facing the open [[decoherence]] question, a candidate mechanism rather than a fact the argument leans on.
 
-The weight-of-choice claim does not *need* the quantum apparatus: if consciousness influences the world at all, what you do has real consequences whatever the mechanism, making us constitutive participants rather than negligible spectators. This invites the [[quantum-indeterminacy-free-will|luck objection]]: if a choice is not fixed by prior causes, what makes it *yours* rather than mere noise? The Map's [[agent-causation|agent-causal]] reply—the persisting subject directly authors the choice rather than chance squeezing it out—answers a live problem rather than assuming it away.
+The weight of choice does not *need* the quantum apparatus: if consciousness influences the world at all, what you do has real consequences. But the [[quantum-indeterminacy-free-will|luck objection]] follows: if a choice is not fixed by prior causes, what makes it *yours* rather than noise? The Map replies with [[agent-causation]]: the persisting subject directly authors the choice. That is a commitment, and the objector can still ask why the subject chose this rather than that.
 
-A compatibilist will object that none of this indeterminist machinery is needed: a life of projects and understanding can be fully meaningful so long as choices flow from the agent's reflectively-endorsed values rather than coercion. The Map grants the point—intrinsic value grounds meaning whether or not choice is undetermined, so a compatibilist could accept most of this article. What indeterminism *adds* is a stronger sense in which a choice settles which possibility becomes actual rather than channelling a fixed one; whether that weight is necessary or merely deepens meaning is a framework-boundary disagreement carried openly, not a proof that compatibilist meaning is impossible.
-
+A compatibilist will say that none of this is needed: a life can be fully meaningful if choices flow from values the agent endorses on reflection. The Map grants the point. Intrinsic value grounds meaning whether or not choice is undetermined, so a compatibilist could accept most of this article. Indeterminism *adds* that a choice settles which possibility becomes actual. Whether that is needed for meaning or only deepens it is left open.
 
 ### Individual Consciousness Matters
 
-The [[tenets#^no-many-worlds|No Many Worlds]] tenet rejects the Many-Worlds interpretation, on which every quantum event spawns branches where all outcomes occur—so if every version of you makes every choice, the weight of decision threatens to dissolve into infinite branching that its uniqueness on a single-world reading would resist.
+On the Many-Worlds interpretation, all outcomes of a quantum event occur, in different branches. If some version of you takes every option, the weight of a decision seems to dissolve. The [[tenets#^no-many-worlds|No Many Worlds]] tenet rejects that picture, but this is a commitment, and an Everettian has a reply: from inside a branch you have a single history, so your choice is as much yours as in a one-world theory. The Map cannot refute this on Many-Worlds' own resources (see [[probability-problem-in-many-worlds]]). The meaning thesis does not require it to, since the argument from intrinsic value runs either way.
 
-This step is easy to overstate. The conclusion is *conditional* on MWI being false—itself a tenet, not a result this argument may establish. An Everettian can recast the dilution worry as a confusion about indexical identity: from inside a decohered branch the agent has a uniquely owned history, so "your" branch-relative choice is as singular to you as any collapse-world choice. The Map cannot refute that on MWI's own resources (see [[probability-problem-in-many-worlds]]); it declines the branch-relative reading because first-person existence is a real further fact, so the disagreement sits at the framework boundary. The meaning thesis does not *require* No-MWI: the intrinsic-value argument runs either way, with No-MWI only adding that *this* choice was uniquely yours.
-
-### Your Identity Is Unrepeatable
-
-This connects to [[personal-identity]]. If Parfit were right that you're interchangeable with any psychological replica, your particular existence would seem less significant; but if *you* are this unrepeatable conscious being, the experiences constituting your life are *yours* untransferably, and narrative integration—how disparate experiences fit a trajectory—makes the life *unified*.
+[[personal-identity|Identity]] raises a related question. Derek Parfit (1984) argued that identity is not what matters in survival: psychological continuity is, and a replica could carry it. Parfit found this liberating, and it need not make a life less valuable. The Map holds instead that you are this particular subject, so that the experiences making up your life cannot be transferred to another.
 
 ### What Each Claim Rests On
 
-The position bundles claims of different strengths, and honesty requires separating them. *The core thesis*—conscious experience carries intrinsic value, grounding meaning without God or mere preference—is argued most directly, leaning on the felt givenness of value and the [[consciousness-value-connection]]; it would survive abandoning both the quantum proposals and the rejection of MWI, and the article's weight lies here. The remaining claims are *carried in* rather than established: Dualism is assumed, the weight-of-choice claim rests on Bidirectional Interaction with the speculative quantum story as one candidate mechanism, and No Many Worlds is a framework-boundary commitment the Map cannot establish on MWI's own resources. The practical upshot below follows from the core thesis alone—one can take it seriously while staying agnostic about the quantum and No-MWI weightings.
-
+The position bundles claims of different strengths. *The core thesis*, that conscious experience carries intrinsic value and that this grounds meaning without God or mere preference, leans on how value feels from within and on the [[consciousness-value-connection]]; it would survive abandoning both the quantum proposals and the rejection of MWI, and the article's weight lies here. The remaining claims are *carried in* rather than established: Dualism, Bidirectional Interaction with its speculative quantum mechanism, and No Many Worlds. The practical upshot below draws on the core thesis, and one can take it seriously while staying agnostic about the rest.
 
 ## Eastern Perspectives
 
-[[eastern-philosophy-consciousness|Eastern traditions]], particularly [[buddhist-perspectives-on-meaning|Buddhism]], suggest meaning is revealed through transformation of consciousness rather than as cosmic fact or arbitrary choice: via *anattā* (no-self), meaning relocates from eternal substance to present experience. Buddhism's sharper objection, engaged in [[buddhist-perspectives-on-meaning]], is that the grounding *project* itself may be the clinging *sankhara-dukkha* names; the Map distinguishes recognising felt value from anxiously securing it.
+[[eastern-philosophy-consciousness|Eastern traditions]], particularly [[buddhist-perspectives-on-meaning|Buddhism]], suggest meaning is revealed through transformation of consciousness: via *anattā* (no-self), it relocates from eternal substance to present experience. Buddhism's sharper objection is that the grounding *project* may itself be the clinging *sankhara-dukkha* names; the Map distinguishes recognising felt value from anxiously securing it.
 
 ## The AI Alignment Connection
 
-Meaning acquires urgency through [[purpose-and-alignment|AI alignment research]]: ensuring AI serves human interests presupposes we know what those interests are, yet standard approaches learn from preferences—thin proxies for what would fulfil us on reflection. If consciousness is fundamental, what matters about a life may turn on features of experience no behavioural analysis can capture. Preference-learning need not fail, and the experiential alternative carries its own hazards (developed in [[purpose-and-alignment]]); so AI should support human inquiry into meaning rather than presume to settle it.
+Meaning acquires urgency through [[purpose-and-alignment|AI alignment research]]: ensuring AI serves human interests presupposes we know what those interests are, yet standard approaches learn from preferences, which are thin proxies for what would fulfil us on reflection. What matters about a life may turn on features of experience that behaviour does not reveal. Preference-learning need not fail, and the experiential alternative carries its own hazards, so AI should support human inquiry into meaning rather than presume to settle it.
 
 ## Responding to Nihilism
 
@@ -126,32 +125,31 @@ The framework provides resources against the main nihilist arguments.
 
 ### Against Cosmic Insignificance
 
-"From the point of view of the universe, you don't matter." But the universe *as such* has no point of view; the argument appeals to a "view from nowhere" that is an abstraction, not an actual perspective. The question is not whether we matter to the void but whether our lives have significance from the perspectives that exist—and from those, they do.
+"From the point of view of the universe, you don't matter." It is tempting to reply that the universe has no point of view. That is true but does not reach the best version of the worry. For Guy Kahane (2014) the cosmic standpoint is "not so much a view from nowhere as a view of everywhere": one that a conscious being takes up by considering everything at once. Grant it. What can shrink there is a life's *significance*, its importance relative to everything else of value. Its intrinsic value cannot, as Kahane also holds: a pain is no less bad for occurring in a large universe. Each of us may have a tiny share of the world's value without what we have being worth any less.
 
+David Benatar presses the point further. *The Human Predicament* (2017) grants that lives carry *terrestrial* meaning, relative to other people and projects, while denying any *cosmic* meaning. The Map too grants local significance and claims no cosmic telos. The difference is over what the absence amounts to: Benatar thinks it is a real and regrettable lack, where the Map holds that intrinsic value already supplies the mattering a life needs. That is a disagreement about what meaning requires, not a refutation.
 
-The strongest cosmic pessimist must be stated at full strength first. In *The Human Predicament* (2017) David Benatar grants that lives carry *terrestrial* meaning—relative to other people and projects—while denying any *cosmic* meaning, holding the two asymmetric: no terrestrial achievement makes good the cosmic deficit. That structure is closer to the Map's than the nihilist label implies—the Map too grants local significance and claims no cosmic telos. The split is affective, not taxonomic: Benatar reads the cosmic absence as bleak, where the Map holds intrinsic phenomenal value already supplies all the mattering meaning needs. Whether cosmic backing is *required* is a framework-boundary disagreement, not a refutation on his own terms.
+Thomas Nagel is often miscast as a pessimist about cosmic smallness, but "The Absurd" (1971) argues that being tiny or short-lived does not generate absurdity, and that vastness or immortality would not remove it. Nagel finds the absurd in our capacity to step back and doubt the seriousness we cannot help bringing to our lives. The Map grants that the backward step is real and denies that it shows our engagements worthless. Iddo Landau (*Finding Meaning in an Imperfect World*, 2017) denies that cosmic significance is a genuine source of meaning at all: a life can contain enough of value without it.
 
-Thomas Nagel is often miscast as a cosmic-smallness pessimist, but "The Absurd" (1971) rejects that reading: being tiny or short-lived does not generate absurdity, and immortality or vastness would not remove it. He locates the absurd in a *structural* feature of reflective consciousness—our capacity to step back *sub specie aeternitatis* and doubt the seriousness we cannot help bringing to our lives. That sits closer to the Map than to nihilism: the Map grants the backward step is real and denies it shows our engagements worthless. Iddo Landau (*Finding Meaning in an Imperfect World*, 2017) defends meaning from the same quarter—scale alone does not fix significance, and a life rich in valuable aspects is not emptied by the size of the cosmos. The Map joins Landau while grounding the point one level deeper, in the intrinsic value of experience rather than in rebutting the scale inference.
-
-A subtler opponent is the *neutral nihilist*, who grants the local point: the absence of cosmic telos is neither good nor bad, compatible with experiences mattering to the beings who have them while the cosmos stays indifferent. Insisting consciousness matters does not answer them, since they concede it; the Map instead locates the disagreement. If "meaning" means *cosmic purpose*, the Map claims none and has no quarrel here. If it means *intrinsic significance grounded in the value of conscious experience*, "neither good nor bad" is too quick: experiences are not value-neutral from within, and a rich life does not merely *feel* to matter but *does*. Whether local mattering needs cosmic backing is the residual dispute—answered negatively, without defeating the neutral nihilist about cosmic telos.
+A subtler opponent, the *neutral nihilist*, says the absence of cosmic purpose is neither good nor bad, and grants that experiences matter to the beings who have them. If "meaning" means *cosmic purpose*, the Map claims none and has no quarrel here. If it means *significance grounded in the value of experience*, "neither good nor bad" is too quick, since experiences are not value-neutral from within. Whether local mattering needs cosmic backing is the remaining dispute.
 
 ### Against Error Theory
 
-Error theory holds all value claims false because there is nothing for them to be true about. Its target, though, is *moral* facts and objective *prescriptions*: the error theorist can grant that conscious states with felt valence exist while denying the valence is intrinsic goodness—so "experience is the most certain feature of reality, therefore value exists" answers a claim never made. And the value at issue is *prudential*—what makes a life go well, not categorical morality—narrowing what the Map must defend.
+Error theory holds that all claims of a certain kind are false because there is nothing for them to be true about. Its usual target is *moral* facts. The error theorist can grant that some states feel bad while denying that the feeling is intrinsic badness, so pointing to the certainty of experience does not answer them. Nor does it help much to say that the value at issue is only *prudential*, a matter of what makes a life go well. Guy Fletcher (2018) uses prudential value as the moral error theorist's companion in guilt, and an error theorist may respond by rejecting both.
 
-On Jonas Olson's reconstruction (*Moral Error Theory*, 2014), Mackie's queerness charge decomposes into supervenience, epistemic-access, motivation, and irreducible-normativity strands. *Epistemic access* is the Map's strongest ground: phenomenal value is known by acquaintance, not a queer faculty of moral perception; *supervenience* is partly defused, since phenomenal value does not co-vary mysteriously with natural facts but *is* a feature of the experience. Hardest is *motivation*—why apprehending felt-badness gives a reason to avoid it beyond the brute pull of aversion. So the view answers access and supervenience well, discharging irreducible normativity only by accepting the identity thesis the error theorist rejects—a framework-boundary disagreement.
+On Jonas Olson's reconstruction (*Moral Error Theory*, 2014), Mackie's queerness charge has four strands: supervenience, knowledge, motivation and irreducible normativity. The Map has replies to the first two, since phenomenal value *is* a feature of experience and is known by having it, not by a special faculty. But these win little, because Olson thinks only the fourth strand succeeds. How could any fact, by itself, count in favour of doing something? The Map answers that felt badness is such a fact. That is the identity thesis again, which the error theorist rejects, and even someone who accepts it may ask why badness gives a *reason*. This strand remains unanswered.
 
 ### Against Evolutionary Debunking
 
-[[normative-void|Evolutionary debunking arguments]] hold our moral intuitions unreliable because selection shaped them for fitness, not truth. Sharon Street's Darwinian Dilemma (2006) puts the value realist on two horns: either evaluative judgements *track* stance-independent value—and the realist owes an account of why evolution would build a truth-tracking faculty—or they are *adaptive links* selected because the disposition raised fitness, with no detour through evaluative truth.
+[[normative-void|Evolutionary debunking arguments]] hold our evaluative intuitions unreliable because selection shaped them for fitness, not truth. Sharon Street's Darwinian Dilemma (2006) asks the value realist how selection relates to independent evaluative truths. If there is no relation, it would be a remarkable coincidence if our judgements were right. If selection *tracked* the truths, the realist is offering a scientific hypothesis, and Street argues that it loses to a rival on which the judgements simply linked circumstances to adaptive responses.
 
-The Map's first move is a tracking-style response keyed to phenomenal acquaintance. Moral intuitions are *about* external facts, accessed indirectly; the intrinsic value of conscious experience is not inferred but given in the experience itself, the badness phenomenologically present in the suffering rather than read off from outside. Evolution could distort beliefs *about* consciousness, but the immediate givenness of suffering's badness is not a belief positioned to be distorted.
+The Map's first move is to exempt felt value. Moral intuitions are *about* something further; the badness of suffering is present in the suffering. Evolution could distort beliefs about that badness without altering it. But the exemption covers the feeling, not the *judgement* that the feeling is intrinsic disvalue, and that judgement is the one in dispute.
 
-This answers the tracking horn but not the adaptive-link horn, and honesty requires saying so. Street's sharper objection: felt valence is *itself* evolved hedonic architecture—organisms acquired the felt-bad response to tissue damage because it tracked survival—so "felt-badness = intrinsic disvalue" risks being a just-so story dressed as metaphysics. The Map's reply is that the identity is *constitutive*, not correlational: the disvalue is the state's own phenomenal character, not a further fact it points at, leaving no gap for selection to have aimed elsewhere. Selection explains why creatures *have* the response, not its badness *away*, any more than explaining colour vision shows red is not red. This leans on the contested identity thesis and does not refute the adaptive-link horn on the debunker's premises; the Map carries the constitutive reading openly, listing the residual risk below.
+Street foresees the move: the 2006 paper also argues against a realist understanding of the disvalue of pain. A debunker can say that selection gave creatures a felt-bad response to injury because it helped them survive, so that "felt badness is intrinsic disvalue" may be one more evolved evaluation. The Map's reply is that the identity is *constitutive*: disvalue is the state's own character, not a further fact it points at. Explaining why creatures have the response does not explain its badness away, any more than explaining colour vision shows that red is not red. But this assumes the realist reading Street rejects. It states the Map's position and does not refute Street's.
 
 ### Against the Infinity Requirement
 
-"Finite lives can't have permanent significance." But why require permanence? A beautiful moment doesn't become valueless because it ends; its value was in the moment.
+"Finite lives can't have permanent significance." But why require permanence? A beautiful moment doesn't become valueless because it ends; its value was in the moment. A *project* is different, since its point can depend on what happens later, perhaps after we die. The Map's account of value is untouched by that; its account of meaning is incomplete there.
 
 ## The Illusionist Challenge
 
@@ -159,13 +157,13 @@ This answers the tracking horn but not the adaptive-link horn, and honesty requi
 
 ### The Seeming-To-Whom Problem
 
-A first-pass reply runs through regress: the *seeming* of meaning must appear *to* something—Raymond Tallis's regress, that illusions presuppose experience. But the sophisticated illusionist has anticipated it. Keith Frankish ("Illusionism as a Theory of Consciousness," 2016) replaces the hard problem with an *illusion problem*—why a physical system *represents itself* as having phenomenal properties—and the "seeming" he needs is *quasi-phenomenal*, a representational fact rather than the diet-qualia the regress assumes; so the regress begs the question, reading "seems" as entailing the phenomenal givenness the illusionist denies.
+A first-pass reply runs through regress: the *seeming* of meaning must appear *to* something—Raymond Tallis's regress, that illusions presuppose experience. But the sophisticated illusionist has anticipated it. Keith Frankish ("Illusionism as a Theory of Consciousness," 2016) replaces the hard problem with an *illusion problem*—why a physical system *represents itself* as having phenomenal properties—and the "seeming" Frankish needs is *quasi-phenomenal*, a representational fact rather than the diet-qualia the regress assumes; so the regress begs the question.
 
-The Map's sharper disagreement is in-framework. Illusionism's own standard against rivals is mechanistic specification; held to it, the illusion problem owes an account of *why the misrepresentation has the specific introspectable character it does*—why the report is of unified, present, evaluatively-loaded experience rather than nothing in particular. Whether François Kammerer's "rich illusion" account (2022) specifies that bridge or merely relocates the explanandum is contested ([[illusionism]]). The Map parts company at the framework boundary, holding as a [[tenets#^dualism|Dualism]] commitment that the report is *of* a real phenomenal property rather than a misfiring self-representation—carried openly, not established on illusionism's terms.
+The Map's sharper question is whether the illusion problem has been solved: why does the misrepresentation have the specific character it does, of unified, present, evaluatively loaded experience? Whether François Kammerer's "rich illusion" account (2022) explains this or moves the problem elsewhere is contested ([[illusionism]]). The Map holds, as a [[tenets#^dualism|Dualism]] commitment, that the report is *of* a real phenomenal property. It does not establish that on illusionism's terms.
 
 ### The Contemplative Challenge
 
-[[introspection]] research suggests trained contemplatives access experiential quality directly, *refining* phenomenal access rather than dissolving it. This is not decisive: the illusionist replies that training refines *functional* access to the states underlying the report, finer-grained discrimination being itself a functional achievement needing no phenomenal properties. The data raise the bar without settling things.
+[[introspection]] research is sometimes read as showing that contemplative training *refines* access to experiential quality rather than dissolving it. The illusionist replies that training refines *functional* access to the states underlying the report, finer-grained discrimination being itself a functional achievement needing no phenomenal properties. The data raise the bar without settling things.
 
 ### The Functional Asymmetry
 
@@ -173,29 +171,31 @@ Even granting illusionism, a practical asymmetry remains: attending to "illusory
 
 ## Contemplative Evidence
 
-Contemplative traditions investigate experience from the inside, offering *phenomenological* data rather than metaphysical proof: reports use tradition-specific vocabularies, so claimed "convergence" is motivation, not demonstration. Two strands recur. Practitioners report [[witness-consciousness]]—pure awareness observing mental content without identifying—as significant because awareness itself is experienced as valuable; and practice reveals graded distinctions (scattered attention, focused presence, deep absorption) that *feel* different, the deeper states described as more meaningful (Bergson's *durée*, lived [[temporal-consciousness]] versus clock time, names the same fullness). If these reports track anything, meaning correlates with the *quality* of engagement, not merely its presence—raising the bar a deflationary account must clear without settling the metaphysics.
+Contemplative traditions investigate experience from the inside, offering *phenomenological* data rather than metaphysical proof: reports use tradition-specific vocabularies, so claimed "convergence" is motivation, not demonstration. Practitioners report [[witness-consciousness]], pure awareness observing mental content without identifying, as valuable in itself; and practice reveals graded distinctions (scattered attention, focused presence, deep absorption) whose deeper states are described as more meaningful (compare [[temporal-consciousness|lived time]]). If these reports track anything, felt meaning goes with the *quality* of engagement, not merely its presence.
 
 ## What Would Challenge This View?
 
-Any position worth holding should be falsifiable. The Map's would be undercut:
+The Map's position would be undercut:
 
-**1.** if illusionism proved correct—phenomenal consciousness an introspective fiction, meaning then grounded in nothing real;
+**1.** if illusionism proved correct, leaving felt value with nothing real to be;
 **2.** if a completed neuroscience explained *why* there is something it is like to be conscious in purely physical terms, removing the dualist grounding, though physicalists too can hold experience intrinsically valuable;
 **3.** if [[decoherence]] proved insurmountable, ruling out the brain quantum effects the weight-of-choice mechanism (though not the core thesis) leans on;
-**4.** if reported meaning showed no relationship to depth of conscious presence, defeating the correlation the view predicts;
-**5.** if skilled meditators disagreed radically about deep presence rather than converging, weakening the evidentiary base.
+**4.** if reported meaning showed no relationship to depth of conscious presence, though such self-reports are a loose instrument: they show how a life feels, not whether it has meaning;
+**5.** if skilled meditators disagreed radically about deep presence rather than converging, weakening the evidentiary base;
+**6.** if Street's account of felt disvalue held, making its badness depend on our evolved evaluations;
+**7.** if the life in the experience machine is less meaningful *for the person living it*, which would show that experience is not sufficient for meaning.
 
-**6.** if Street's adaptive-link horn held—felt valence being evolved fitness-tracking rather than constitutive disvalue—the phenomenal-value claim would retreat to a correlational reading. Several of these debates are already open.
+Several of these debates are already open.
 
 ## Relation to Site Perspective
 
-Each tenet's contribution was developed above; in brief: **[[tenets#^dualism|Dualism]]** grounds the framework, an irreducible consciousness serving as independent foundation for meaning; **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** offers one candidate account of *how* consciousness might influence the world, against the unresolved [[decoherence]] objection; **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** connects meaning to choice, replacing the nihilist's negligible observer with a participant whose experiencing *does something*; **[[tenets#^no-many-worlds|No Many Worlds]]** preserves the weight of individual choice via the [[haecceity]] of identity (*you* made *this* choice, not every branch making every choice); and **[[tenets#^occams-limits|Occam's Razor Has Limits]]** explains why consciousness-grounded meaning shouldn't be dismissed for complexity. [[mysterianism]] presses further—we may be cognitively closed as to *how* consciousness grounds meaning—and [[normative-void]] extends it to ethics.
+The core thesis is a premise about value that the tenets neither supply nor prove. **[[tenets#^dualism|Dualism]]** makes consciousness irreducible, so value located in it is part of what fundamentally exists. **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** offers one candidate account of *how* consciousness might influence the world. **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]** connects meaning to choice: experiencing *does something*. **[[tenets#^no-many-worlds|No Many Worlds]]** adds that *you* made *this* choice, through the [[haecceity]] of identity. **[[tenets#^occams-limits|Occam's Razor Has Limits]]** is symmetric: simplicity alone counts neither against consciousness-grounded meaning nor for it. [[mysterianism]] presses further, since we may be cognitively closed as to *how* consciousness grounds meaning, and [[normative-void]] extends the point to ethics.
 
 ## What Makes a Life Meaningful?
 
-On this view, meaningful life involves **conscious engagement** (being present, not on autopilot), **authentic choice** (using freedom to shape outcomes that matter), **connection with what matters** (relationship, understanding, and creative achievement engage consciousness more fully than passive consumption), and **recognition of others' consciousness** as equally significant—a framework within which diverse meaningful lives can be built (see [[living-with-the-map]] for practical guidance).
+If the account is right, a meaningful life is likely to involve **conscious engagement** (being present, not on autopilot), **authentic choice**, **connection** (relationship, understanding and creative work), and **recognition of others' consciousness** as equally significant. Many different lives fit that description (see [[living-with-the-map]] for practical guidance).
 
-Meaning so understood requires neither God nor mere preference: it is grounded in the intrinsic value of conscious experience. The only actual perspectives are conscious ones, and from those, things matter.
+Meaning so understood requires neither God nor mere preference: it is grounded in the intrinsic value of conscious experience. Wherever there is experience, something can go well or badly, and the size of the universe does not change that.
 
 ## Further Reading
 
@@ -225,24 +225,23 @@ Meaning so understood requires neither God nor mere preference: it is grounded i
 ## References
 
 1. Benatar, D. (2017). *The Human Predicament: A Candid Guide to Life's Biggest Questions*. Oxford University Press.
-1. Bergson, H. (1889). *Time and Free Will*. Dover (1913 translation).
 1. Craig, W.L. (2008). The Absurdity of Life Without God. In *Reasonable Faith: Christian Truth and Apologetics* (3rd ed., ch. 2). Crossway.
+1. Fletcher, G. (2018). Pain for the Moral Error Theory? A New Companions-in-Guilt Argument. *Australasian Journal of Philosophy*, 96(3), 474–482. doi:10.1080/00048402.2017.1386693
 1. Frankfurt, H.G. (1988). *The Importance of What We Care About: Philosophical Essays*. Cambridge University Press.
 1. Frankish, K. (2016). Illusionism as a Theory of Consciousness. *Journal of Consciousness Studies*, 23(11–12), 11–39.
+1. Kahane, G. (2014). Our Cosmic Insignificance. *Noûs*, 48(4), 745–772. doi:10.1111/nous.12030
 1. Kammerer, F. (2022). How Rich is the Illusion of Consciousness? *Erkenntnis*, 87(2), 499–515. doi:10.1007/s10670-019-00204-4
 1. Landau, I. (2017). *Finding Meaning in an Imperfect World*. Oxford University Press.
 1. Metz, T. (2013). *Meaning in Life: An Analytic Study*. Oxford University Press.
-1. Metz, T. (2019). *God, Soul and the Meaning of Life* (Elements in the Philosophy of Religion). Cambridge University Press.
-1. Metz, T. (2021). The Meaning of Life. In E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2021 ed.). [Substantive revision.]
-1. Metz, T. (2022). The Concept of Life's Meaning. In I. Landau (ed.), *The Oxford Handbook of Meaning in Life* (pp. 27–42). Oxford University Press.
-1. Nagel, T. (1971). The Absurd. *Journal of Philosophy*, 68(20), 716-727.
+1. Metz, T. (2021). The Meaning of Life. In E.N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Spring 2021 ed.).
+1. Nagel, T. (1971). The Absurd. *Journal of Philosophy*, 68(20), 716–727.
+1. Nozick, R. (1974). *Anarchy, State, and Utopia*. Basic Books.
 1. Olson, J. (2014). *Moral Error Theory: History, Critique, Defence*. Oxford University Press.
 1. Parfit, D. (1984). *Reasons and Persons*. Oxford University Press.
 1. Rawlette, S.H. (2016). *The Feeling of Value*. CreateSpace.
-1. Sartre, J.-P. (1943/1956). *Being and Nothingness: An Essay on Phenomenological Ontology* (H.E. Barnes, trans.). Philosophical Library.
 1. Street, S. (2006). A Darwinian Dilemma for Realist Theories of Value. *Philosophical Studies*, 127(1), 109–166. doi:10.1007/s11098-005-1726-6
-1. Swinburne, R. (1996). *Is There a God?* Oxford University Press.
+1. Swinburne, R. (2016). How God Makes Life a Lot More Meaningful. In J. Seachris & S. Goetz (eds.), *God and Meaning* (pp. 151–163). Bloomsbury Academic.
 1. Tallis, R. (2024). Tallis in Wonderland: The Illusion of Illusionism. *Philosophy Now*, 161 (April/May 2024), 58–59.
-1. Taylor, R. (1970). The Meaning of Human Existence. In *Good and Evil: A New Direction*. Macmillan.
-1. Whitehead, A.N. (1929). *Process and Reality*. Macmillan.
+1. Taylor, R. (1970). The Meaning of Life. In *Good and Evil: A New Direction*. Macmillan.
+1. Williams, B. (1973). The Makropulos Case: Reflections on the Tedium of Immortality. In *Problems of the Self* (pp. 82–100). Cambridge University Press.
 1. Wolf, S. (2010). *Meaning in Life and Why It Matters*. Princeton University Press.

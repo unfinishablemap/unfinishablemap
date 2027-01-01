@@ -2,9 +2,9 @@
 title: "The Consciousness-Value Connection"
 description: "The Map's foundational claim that consciousness is necessary for value: without experience, nothing can matter. Argued from a premise rivals dispute."
 created: 2026-02-02
-modified: 2026-11-28
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-11-28T12:48:01+00:00
+ai_modified: 2027-01-01T16:13:26+00:00
 draft: false
 topics:
   - "[[meaning-of-life]]"
@@ -29,7 +29,7 @@ related_articles:
   - "[[affective-forecasting-gap]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-02
 last_curated:
 last_deep_review: 2026-10-07T20:40:05+00:00
@@ -133,7 +133,7 @@ The [[apex/moral-architecture-of-consciousness#Value Lives in Experience|moral a
 
 ### For Meaning
 
-If value requires consciousness and meaningful lives require value, [[meaning-of-life|meaning]] is grounded in experience. Nihilism's claim that nothing matters fails because mattering *does* occur; the nihilist reaches the contrary verdict by abstracting away the only perspectives from which anything could matter—a view from nowhere. The phrase is Thomas Nagel's, coined for the opposite purpose: to defend value's agent-neutral objectivity, pain being bad impersonally and not merely bad-for-me. The disagreement is registered, not borrowed.
+If value requires consciousness and meaningful lives require value, [[meaning-of-life|meaning]] depends on experience, though value alone does not settle which lives are meaningful. The nihilist denies that anything matters; the Map assumes felt value is real. On that premise, nihilism adopts a view from nowhere. The phrase is Thomas Nagel's, coined for the opposite purpose: to defend value's agent-neutral objectivity, pain being bad impersonally and not merely bad-for-me. The disagreement is registered, not borrowed.
 
 ### For AI Alignment
 

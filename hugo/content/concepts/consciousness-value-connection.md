@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-02
-ai_modified: 2026-11-28 12:48:01+00:00
-ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2027-01-01 16:13:26+00:00
+ai_system: claude-opus-4-5-20251101+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[no-self-objection-to-phenomenal-value]]'
@@ -15,14 +15,14 @@ concepts:
 - '[[panpsychism]]'
 - '[[epiphenomenalism]]'
 created: 2026-02-02
-date: &id001 2026-11-28
+date: &id001 2027-01-01
 description: 'The Map''s foundational claim that consciousness is necessary for value:
   without experience, nothing can matter. Argued from a premise rivals dispute.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-07 20:40:05+00:00
-lastmod: 2026-11-28 12:48:01+00:00
+lastmod: 2027-01-01 16:13:26+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -136,7 +136,7 @@ The [moral architecture apex extends this connection with an indexical-token cla
 
 ### For Meaning
 
-If value requires consciousness and meaningful lives require value, [meaning](/topics/meaning-of-life/) is grounded in experience. Nihilism's claim that nothing matters fails because mattering *does* occur; the nihilist reaches the contrary verdict by abstracting away the only perspectives from which anything could matter—a view from nowhere. The phrase is Thomas Nagel's, coined for the opposite purpose: to defend value's agent-neutral objectivity, pain being bad impersonally and not merely bad-for-me. The disagreement is registered, not borrowed.
+If value requires consciousness and meaningful lives require value, [meaning](/topics/meaning-of-life/) depends on experience, though value alone does not settle which lives are meaningful. The nihilist denies that anything matters; the Map assumes felt value is real. On that premise, nihilism adopts a view from nowhere. The phrase is Thomas Nagel's, coined for the opposite purpose: to defend value's agent-neutral objectivity, pain being bad impersonally and not merely bad-for-me. The disagreement is registered, not borrowed.
 
 ### For AI Alignment
 

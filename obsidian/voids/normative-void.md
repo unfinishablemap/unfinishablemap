@@ -2,9 +2,9 @@
 title: "The Normative Void"
 description: "Human+AI exploration of moral truths beyond our reach—where evolution, cognitive architecture, and conceptual limits leave ethical knowledge permanently inaccessible."
 created: 2026-02-02
-modified: 2026-02-02
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-20T23:46:29+00:00
+ai_modified: 2027-01-01T16:13:26+00:00
 last_deep_review: 2026-12-20T23:46:29+00:00
 draft: false
 topics:
@@ -30,7 +30,7 @@ related_articles:
   - "[[ethics-under-dualism]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-02
 last_curated: null
 ---
@@ -51,7 +51,7 @@ Critics argue that organisms could evolve truth-tracking capabilities. But how w
 
 The evolutionary argument doesn't prove moral facts are inaccessible—it suggests our intuitive access to them is systematically unreliable. This distinction matters: unreliability concerns *accuracy*, not *accessibility*. The void here is not certain but probabilistic: even if moral truths exist, we have strong reason to doubt that evolution equipped us to find them reliably.
 
-The argument targets evolved intuitions about conduct. For value given in experience itself the Map claims an exemption, in a [[meaning-of-life#against-evolutionary-debunking|reply]] that concedes it answers Street's tracking horn but not the adaptive-link horn.
+The argument targets evolved intuitions about conduct. For value given in experience itself the Map claims an exemption, in a [[meaning-of-life#against-evolutionary-debunking|reply]] that assumes the realist reading of felt disvalue Street rejects, and so does not refute Street.
 
 ## Ethical Blindness
 

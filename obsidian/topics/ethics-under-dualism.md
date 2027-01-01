@@ -2,9 +2,9 @@
 title: "Ethics Under Dualism"
 description: "If consciousness is irreducible and causally efficacious, it grounds moral status — the criterion is felt valence, not consciousness as such — and can unify value, agency, normativity and moral perception, which materialist ethics fragments."
 created: 2026-01-16
-modified: 2026-12-26
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-26T06:37:40+00:00
+ai_modified: 2027-01-01T16:13:26+00:00
 last_deep_review: 2026-10-06T01:44:15+00:00
 draft: false
 topics:
@@ -44,7 +44,7 @@ related_articles:
   - "[[ethics-of-possible-ai-consciousness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-fable-5-1+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-05-14
 last_curated: null
 coalesced_from:
@@ -90,7 +90,7 @@ Materialist accounts must bridge a gap between descriptive facts and normative f
 
 ### Moral Perception Is Direct
 
-[[evaluative-phenomenal-character|Moral perception]] — the direct apprehension of ethical properties — may become more intelligible under dualism. The [[phenomenology-of-moral-life]] suggests that wrongness organises an entire perceptual scene, arriving with something closer to the speed and involuntariness of sensory perception than to the deliberation of inference. If evaluative properties genuinely characterise conscious experience, the projectivist objection loses much of its force: moral perception would apprehend real features rather than projecting fictional properties onto a value-free world. Whether the phenomenology genuinely tracks such properties or merely feels as though it does is itself contested; the Map's [[meaning-of-life#against-evolutionary-debunking|reply to evolutionary debunking]] meets its tracking horn but leaves the adaptive-link horn open.
+[[evaluative-phenomenal-character|Moral perception]] — the direct apprehension of ethical properties — may become more intelligible under dualism. The [[phenomenology-of-moral-life]] suggests that wrongness organises an entire perceptual scene, arriving with something closer to the speed and involuntariness of sensory perception than to the deliberation of inference. If evaluative properties genuinely characterise conscious experience, the projectivist objection loses much of its force: moral perception would apprehend real features rather than projecting fictional properties onto a value-free world. Whether the phenomenology genuinely tracks such properties or merely feels as though it does is itself contested; the Map's [[meaning-of-life#against-evolutionary-debunking|reply to evolutionary debunking]] assumes a realism about felt value that debunkers reject.
 
 ### The Unity Argument
 

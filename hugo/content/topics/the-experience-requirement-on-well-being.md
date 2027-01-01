@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-06
-ai_modified: 2026-12-28 22:43:30+00:00
+ai_modified: 2027-01-01 16:13:26+00:00
 ai_system: claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -12,7 +12,7 @@ concepts:
 - '[[no-self-objection-to-phenomenal-value]]'
 - '[[illusionism]]'
 created: 2026-09-06
-date: &id001 2026-11-02
+date: &id001 2027-01-01
 description: Human-AI inquiry splitting global from local experience requirements
   on welfare, testing the Map's value premise against Lin, Lee and the experience
   machine.
@@ -20,7 +20,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-21 16:27:06+00:00
-lastmod: 2026-12-28 22:43:30+00:00
+lastmod: 2027-01-01 16:13:26+00:00
 modified: *id001
 related_articles:
 - '[[positions/moral-status]]'
@@ -67,7 +67,7 @@ Nozick's machine (1974) is the standing objection to any experientialism. Offere
 
 The argument has been weakened and then renewed. Told they were already plugged in, De Brigard's (2010) participants split roughly evenly, and 87% stayed when real life was a prison; Weijers (2014), controlling for status-quo bias, found much the same. Van der Deijl judges the objection's force "much less strong than it has long been seen", granting that Lin (2016) argued some of that force survives (2019). Hawkins diagnoses Nozick's set-up as unable to separate self-interested from non-self-interested reasons for declining without begging the question against the hedonist (2015). Rawlette's reply is instrumental: the machine severs one from information about one's future welfare and from any action promoting it (2016). The renewal is Lin's (2026): he uses the machine to argue for a *social* basic good, and his candidates are defined in terms of consciousness — connection, two beings conscious of each other, and recognition, another being veridically conscious of you as conscious.
 
-On phenomenal value realism, the deficit Lin identifies is itself a deficit of *experience* — someone else's. In the machine no second subject is conscious of you; the friendships are counterfeits with one experiencer where two were wanted. The machine world contains less felt value than the real one, and the sense that something is missing tracks a real difference — in the world's experience, not in yours. So read, the machine shows the world's value differing while one subject's phenomenology does not, which is no counter-example to value's residing in experience; [the meaning article](/topics/meaning-of-life/) makes the sibling move against hedonism.
+On phenomenal value realism, the deficit Lin identifies is itself a deficit of *experience* — someone else's. In the machine no second subject is conscious of you; the friendships are counterfeits with one experiencer where two were wanted. The machine world contains less felt value than the real one, and the sense that something is missing tracks a real difference — in the world's experience, not in yours. So read, the machine shows the world's value differing while one subject's phenomenology does not, which is no counter-example to value's residing in experience; [the meaning article](/topics/meaning-of-life/) makes the same move and counts its cost for meaning.
 
 The cost is stated plainly. The machine asks about *the subject's* welfare, and the Map has answered a question about value in the world. If the intuition is stubbornly first-personal — I would be worse off, not merely the world — then either welfare is a share in the world's felt value, which a welfare theorist will call a change of subject, or the global requirement is false and the Map must retreat to the local one. The Map takes the first reading, because on the identity thesis a first-personal welfare difference can consist in nothing but a difference in some experience; the answer is exactly as strong as that thesis, which is where Lin can say the question is begged. The disagreement lies at the identity thesis and its tests, not at sentientism.
 
