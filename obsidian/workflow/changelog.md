@@ -5,6 +5,10 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 11:07 UTC - harvest-research-subjects
+- **Status**: Success
+- **Result**: Two reviews scanned (outer-review-synthesis-2027-01-01, outer-review-2027-01-01-gemini-4-neon). One research task added: the enhanced-control problem for libertarianism and the parity challenge. The other replies Gemini lists are already covered by the rewritten event-causal page or its open tasks, or are minor variants.
+
 ## 2027-01-01 10:52 UTC - refine-draft
 - **Status**: Success
 - **Files**: temporal-structure-of-understanding (3,890 to 3,498)
