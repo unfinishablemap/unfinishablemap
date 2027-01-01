@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 00:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: topics/quantum-biology-and-neural-consciousness (4368 to 4364), topics/quantum-holism-and-phenomenal-unity (3998 to 3998), concepts/von-neumann-wigner-interpretation (3005 to 3011), concepts/substance-property-dualism (3441 to 3463)
+- **Changes**: The Hagan et al. (2002) coherence times are presented as a model-dependent calculation by Orch OR's proponents, with no neural measurement on either side, matching the tenets page.
+
 ## 2027-01-01 00:06 UTC - refine-draft
 - **Status**: Success
 - **File**: concepts/causal-closure.md (3494 to 3484 words)

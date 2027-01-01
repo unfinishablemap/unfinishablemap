@@ -2,9 +2,9 @@
 title: "Quantum Biology and Neural Consciousness"
 description: "Evidence-grade-tiered survey of quantum biology and consciousness: warm-biology precedent is real; neural quantum relevance remains an open, contested question."
 created: 2026-01-27
-modified: 2026-12-17
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-25T07:27:40+00:00
+ai_modified: 2027-01-01T00:21:55+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -32,7 +32,7 @@ related_articles:
   - "[[consciousness-and-cognitive-distinctiveness]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-20
 last_curated:
 last_deep_review: 2026-11-06T02:08:58+00:00
@@ -162,13 +162,13 @@ Two readings the table prevents. *First*, treating the cluster as multiple indep
 
 ## The Decoherence Debate Today
 
-Tegmark's estimates covered microtubules and ion superpositions in open membranes—the least protected environment. Subsequent calculations yield very different results; the literature has not converged:
+Tegmark's estimates covered microtubules and ion superpositions in open membranes—the least protected environment. Later figures differ because each models a different state and environment; none has been measured in neurons:
 
-- Hagan et al. (2002): Disputed Tegmark's parameter choices for microtubule interiors, obtaining revised estimates around 10⁻⁵ to 10⁻⁴ seconds. But this is one counter-calculation by Hameroff collaborators, unreplicated and still contested—an unresolved dispute, not a settled rebuttal.
+- Hagan et al. (2002): Recalculated for the microtubule state Orch OR assumes, obtaining 10⁻⁵ to 10⁻⁴ seconds. This is one unreplicated calculation by Hameroff and collaborators, defending their own model.
 - Radical pairs: [[radical-pair-magnetoreception|compass models]] require microsecond-scale coherence—in cryptochrome's specific molecular architecture, not neural tissue.
 - QBIT theory: Axon initial segment provides structural protection; spintronic coherence may evade the original calculation.
 
-Across these proposals, estimates span roughly 10⁻¹³ to 10⁻⁴ seconds depending on disputed parameters, leaving a gap between even 100 microseconds and the ~300 milliseconds of neural decisions. But this gap matters only for candidates requiring *pre-decoherence* coherence at neural scales (Orch OR, Fröhlich-microtubule lines). [[apex/post-decoherence-selection-programme|Post-decoherence-selection]] proposals locate the consciousness-relevant event *after* decoherence completes—as Schlosshauer's 2019 review notes, decoherence suppresses interference but leaves the system in a mixture of outcomes without saying why only one is measured—and so do not depend on sustained coherence. The role for consciousness at measurement stays open regardless of coherence timescales, and that openness is what Tenet 2 commits to.
+Across these proposals, modelled estimates run from 10⁻¹³ to 10⁻⁴ seconds, leaving a gap between even 100 microseconds and the ~300 milliseconds of neural decisions. But this gap matters only for candidates requiring *pre-decoherence* coherence at neural scales (Orch OR, Fröhlich-microtubule lines). [[apex/post-decoherence-selection-programme|Post-decoherence-selection]] proposals locate the consciousness-relevant event *after* decoherence completes—as Schlosshauer's 2019 review notes, decoherence suppresses interference but leaves the system in a mixture of outcomes without saying why only one is measured—and so do not depend on sustained coherence. The role for consciousness at measurement stays open regardless of coherence timescales, and that openness is what Tenet 2 commits to.
 
 ## Relation to Site Perspective
 

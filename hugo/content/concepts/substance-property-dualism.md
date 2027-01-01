@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-11-14 23:53:50+00:00
-ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2027-01-01 00:21:55+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -22,7 +22,7 @@ concepts:
 - '[[emergence]]'
 - '[[panpsychism]]'
 created: 2026-01-14
-date: &id001 2026-11-14
+date: &id001 2027-01-01
 description: 'Two forms of dualism: separate mental substances versus irreducible
   phenomenal properties. The Dualism tenet accepts either; what matters is consciousness''s
   irreducibility.'
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-30 21:59:29+00:00
-lastmod: 2026-11-14 23:53:50+00:00
+lastmod: 2027-01-01 00:21:55+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -130,7 +130,7 @@ Tegmark (2000) calculated decoherence times of 10⁻¹³ seconds for microtubule
 
 ### Three Considerations
 
-**Disputed timescales:** Hagan et al. (2002) challenged Tegmark's parameters, yielding estimates eight to nine orders of magnitude longer (10⁻⁵ to 10⁻⁴ seconds). **Biological quantum effects indicate feasibility:** on the leading but unsettled model, [avian magnetoreception](/concepts/radical-pair-magnetoreception/) needs spin coherence in cryptochrome, though the current model cannot explain the strength of the behavioural effects (Hiscock et al. 2017). The avian compass radical pair's spin-coherence lifetime has not been measured; broadband radiofrequency experiments on migratory birds suggest roughly 2–10 µs (Kobylkov et al. 2019), two to three orders of magnitude below the millisecond timescales of neural signalling, and the older "at least tens of microseconds" (Gauger et al. 2011) depends on a single-frequency result that has not replicated (Schwarze et al. 2016). If evolution can optimise quantum effects for navigation, it might for consciousness, though cryptochrome's specific architecture does not by itself license neural-scale coherence. **Decoherence doesn't solve collapse:** it suppresses superpositions and selects preferred bases, but leaves the system in a mixture without determining which outcome is measured; a consciousness-sensitive selection among the remaining outcomes therefore stays formulable, constrained by Born-rule preservation ([P-Q2](/positions/quantum-interface/#p-q2)) and developed at [post-decoherence-selection](/concepts/post-decoherence-selection/). That is a framework possibility rather than mitigating evidence: an open measurement problem is not itself evidence that the interface is feasible. See [decoherence](/concepts/decoherence/) for the full treatment.
+**Disputed timescales:** Hagan et al. (2002) challenged Tegmark's parameters, yielding estimates eight to nine orders of magnitude longer (10⁻⁵ to 10⁻⁴ seconds). They were defending the microtubule state their own Orch OR model needs, and no one has measured such a state in neurons. **Biological quantum effects indicate feasibility:** on the leading but unsettled model, [avian magnetoreception](/concepts/radical-pair-magnetoreception/) needs spin coherence in cryptochrome, though the current model cannot explain the strength of the behavioural effects (Hiscock et al. 2017). The avian compass radical pair's spin-coherence lifetime has not been measured; broadband radiofrequency experiments on migratory birds suggest roughly 2–10 µs (Kobylkov et al. 2019), two to three orders of magnitude below the millisecond timescales of neural signalling, and the older "at least tens of microseconds" (Gauger et al. 2011) depends on a single-frequency result that has not replicated (Schwarze et al. 2016). If evolution can optimise quantum effects for navigation, it might for consciousness, though cryptochrome's specific architecture does not by itself license neural-scale coherence. **Decoherence doesn't solve collapse:** it suppresses superpositions and selects preferred bases, but leaves the system in a mixture without determining which outcome is measured; a consciousness-sensitive selection among the remaining outcomes therefore stays formulable, constrained by Born-rule preservation ([P-Q2](/positions/quantum-interface/#p-q2)) and developed at [post-decoherence-selection](/concepts/post-decoherence-selection/). That is a framework possibility rather than mitigating evidence: an open measurement problem is not itself evidence that the interface is feasible. See [decoherence](/concepts/decoherence/) for the full treatment.
 
 ### Implications for the Distinction
 
