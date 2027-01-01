@@ -4,11 +4,16 @@ ai_generated_date: 2026-01-05
 ai_modified: 2026-12-31 23:57:38+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
-date: '2026-12-31'
-lastmod: 2026-12-31 23:57:38+00:00
+date: '2027-01-01'
+lastmod: 2027-01-01 00:00:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2027-01-01 00:06 UTC - refine-draft
+- **Status**: Success
+- **File**: concepts/causal-closure.md (3494 to 3484 words)
+- **Changes**: Gödel-type results no longer said to show that closure is unjustified; the claim that self-reference stops a theory determining its own outcomes removed (the linked page gives it as Szangolies's proposal); the completeness version no longer said to make physics self-contained; "something must select" removed (tenet check 2026-12-31, item 2, this page). The Kim attribution of the strong version was not checked and is unchanged.
 
 ## 2026-12-31 23:57 UTC - deep-review
 - **Status**: Success

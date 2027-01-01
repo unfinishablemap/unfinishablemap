@@ -2,9 +2,9 @@
 title: "Causal Closure of the Physical"
 description: "Causal closure claims every physical event has sufficient physical cause. The Map rejects this: quantum indeterminacy leaves room for consciousness to act."
 created: 2026-01-14
-modified: 2026-12-31
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-31T18:21:51+00:00
+ai_modified: 2027-01-01T00:06:54+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -60,7 +60,7 @@ The thesis admits several formulations of varying strength:
 
 **Moderate version (Montero):** Every physical phenomenon that has a sufficient cause has a sufficient *physical* cause. Weaker forms allow that physical events might also have non-physical causes—they just require that physical causes are always available.
 
-**Completeness version:** Every physical event has a physical cause. This doesn't exclude other causes but ensures the physical story is always self-contained.
+**Completeness version:** Every physical event has a physical cause. This doesn't exclude other causes, or ensure that the physical ones are enough.
 
 The differences matter. Strong closure rules out mental causation directly; moderate versions create overdetermination problems (two sufficient causes for one effect); completeness alone might allow room for consciousness to act.
 
@@ -131,7 +131,7 @@ This is the Map's primary response: quantum mechanics violates causal closure as
 
 In quantum mechanics, physical systems evolve deterministically under the Schrödinger equation—until measurement. Under collapse interpretations, the system "collapses" from superposition to a definite state. Physics specifies the *probabilities* of outcomes but not *which* outcome occurs. The theory is fundamentally stochastic.
 
-This means: *not every physical event has a sufficient physical cause*. When a radioactive atom decays, physics tells us the probability it will decay in the next hour, but nothing physical determines *whether* it will. The physical causes are insufficient. (This argument depends on collapse interpretations; decoherence-based approaches claim to explain definite outcomes without invoking collapse—though they face their own difficulties with the measurement problem.) The formal case runs deeper than quantum stochasticity alone: [[self-reference-and-the-limits-of-physical-description|Gödel-type results and Lawvere's fixed-point theorem]] show that the assumption of complete physical explanation is formally unjustified—self-referential obstruction prevents any sufficiently rich physical theory from determining its own measurement outcomes.
+This means: *not every physical event has a sufficient physical cause*. When a radioactive atom decays, physics tells us the probability it will decay in the next hour, but nothing physical determines *whether* it will. The physical causes are insufficient. (This argument depends on collapse interpretations; decoherence-based approaches claim to explain definite outcomes without invoking collapse—though they face their own difficulties with the measurement problem.) [[self-reference-and-the-limits-of-physical-description|Gödel-type results]] add less than they may seem to: a deterministic machine fixes its every step even where no proof settles whether it halts, so undecidability alone does not breach closure.
 
 **Objection from hidden variables**: Hidden variable theories (like Bohmian mechanics) could restore determinism, but they add unobservable machinery. Occam's Razor cuts both ways: consciousness (which we directly experience) is no less parsimonious than hidden variables (which we don't). Whether Bohmian mechanics faces indexical problems parallel to Many-Worlds via its empty wave packets is itself contested; the Map's disfavouring of hidden variables is a defeasible parsimony comparison that leaves that dispute open (see [[tenets#^no-many-worlds|Tenet 4]]).
 
@@ -149,7 +149,7 @@ This means: *not every physical event has a sufficient physical cause*. When a r
 
 [[stapp-quantum-mind|Henry Stapp's quantum Zeno framework]] offers the most detailed proposal for how consciousness operates at quantum indeterminacies. The key insight: the quantum Zeno effect allows attention to stabilize desired neural states through repeated observation, without injecting energy. Consciousness fills a genuine gap (physics specifies probabilities but not which outcome actualizes) rather than competing with physical causes. Stapp reads the "effort of attention" William James described as repeated quantum measurement—what attention *feels like* matches what the Zeno effect *does*.
 
-**The [[decoherence|decoherence challenge]]** is serious: critics object that quantum coherence cannot survive in warm biological systems. But decoherence timescales remain disputed, [[decoherence|decoherence doesn't solve the measurement problem]] (something must still select which outcome becomes actual), and post-decoherence selection, the Map's preferred route, needs no sustained coherence. See [[decoherence]] for detailed treatment, including five responses targeting different premises of the objection.
+**The [[decoherence|decoherence challenge]]** is serious: critics object that quantum coherence cannot survive in warm biological systems. But decoherence timescales remain disputed, [[decoherence|decoherence doesn't solve the measurement problem]] (which outcome becomes actual stays open), and post-decoherence selection, the Map's preferred route, needs no sustained coherence. See [[decoherence]] for detailed treatment, including five responses targeting different premises of the objection.
 
 This argument appears in formal premise-conclusion form in the [[interactionist-dualism|argument for interactionist dualism]]. The [[quantum-measurement-and-consciousness|connection between the measurement problem and the hard problem]] develops it further: both share a structure where third-person descriptions fail to capture first-person facts.
 
